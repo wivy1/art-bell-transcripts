@@ -438,7 +438,7 @@ Well, yeah. See, that's the whole thing. I can't say, oh yeah, I was an Egyptian
 So was I.
 
 [00:34:53] Caller 6:  
-But there was always an experience there that I have not experienced in in my life now, and in some of these, I was a guy.
+But there was always an experience there that I have not experienced in my life now, and in some of these, I was a guy.
 
 [00:35:03] Art Bell:  
 You were a guy.
@@ -491,7 +491,7 @@ Oh yeah, definitely.
 Enough already.
 
 [00:36:08] Caller 6:  
-Oh, they they play it constantly.
+Oh, they play it constantly.
 
 [00:36:10] Art Bell:  
 And now now it's going to be March until they make a decision. My God, I don't know if I can stand it. They've got to decide before March because I can't stand it.
@@ -617,7 +617,7 @@ If it was not, if the event itself was not apocryphal, if it was real, yes, it w
 Maybe not, but would you be able to actually determine whether or not Jesus did return to life? Because we've talked about how you see people who are dead. You know, you've done searches for people who are no longer alive. So wouldn't a return to life be a big event in the chain of things?
 
 [00:48:40] Edward A. Dames:  
-It would be art, but we we have not succeeded in in remote viewing and in maintaining chain of custody when someone dies, we cannot track a person's essence after they die.
+It would be art, but we we have not succeeded in remote viewing and in maintaining chain of custody when someone dies, we cannot track a person's essence after they die.
 
 [00:48:53] Art Bell:  
 In other words, I got you. In other words, you don't really see anything for them when they're gone. That's it. You don't see anything.
@@ -629,7 +629,7 @@ Well, there's something, but it's not there. It isn't anything that really regis
 Very interesting. We have some limitations. In other words, actually, and you have no reference for trying to do that because there's been no other occurrence of it. I see
 
 [00:49:55] Edward A. Dames:  
-Nothing that I have looked at. Art, 10 years of experience in in PSI TECH, and then another five in remote viewing unit. We've run up against things like this. That's why I'm able to say we can't maintain chain of custody. But I don't have a lot of experience in in looking at something like that.
+Nothing that I have looked at. Art, 10 years of experience in PSI TECH, and then another five in remote viewing unit. We've run up against things like this. That's why I'm able to say we can't maintain chain of custody. But I don't have a lot of experience in looking at something like that.
 
 [00:50:16] Art Bell:  
 Okay. You attempted to remote view Satan. I can't let go of this. I thought that was one really, really dangerous project, as you know. And you did do it. And if my recollection is even close to correct, you, you, you, you, you saw four of his. I don't know what the right word would be. Disciples? Does Satan have disciples, representatives, lieutenants, whatever you would call them?
@@ -717,7 +717,7 @@ Yes. Take a look at that when you get a chance.
 I will.
 
 [01:02:35] Edward A. Dames:  
-So there is there is a linkage between the sun, the sun's behavior, and the weather on Earth that I've talked about before via the Earth's ionosphere being pumped by the sun. That meteorologists have not divined yet. They're not. They they don't realize how strong that linkage is.
+So there is there is a linkage between the sun, the sun's behavior, and the weather on Earth that I've talked about before via the Earth's ionosphere being pumped by the sun. That meteorologists have not divined yet. They're not. They don't realize how strong that linkage is.
 
 [01:02:58] Art Bell:  
 We just had four C-class flares.
@@ -803,7 +803,7 @@ We're the cancer?
 Yeah, it appears that and that's one analogy. One analogy. It's hard and cold in terms of us, but as individuals, who are we? You know, we're just you know dust specks, and the planet is is a garden. It grows a lot of souls, and these last few generations are have really have really prevented or or we're destroying the environment, and we we know that we are.
 
 [01:09:45] Art Bell:  
-Can you can you tell me how this will proceed? They will. Of course, you have said they'll get much worse and much the weather much weirder, the storms much stronger. But will it culminate in in some catastrophic event? Will it culminate in intervention? Will it culminate in, or will we just pass through it to another cycle of some sort?
+Can you can you tell me how this will proceed? They will. Of course, you have said they'll get much worse and much the weather much weirder, the storms much stronger. But will it culminate in some catastrophic event? Will it culminate in intervention? Will it culminate in, or will we just pass through it to another cycle of some sort?
 
 [01:10:12] Edward A. Dames:  
 I'm not sure, but it's a two pronged attack. That I am sure of. One is one is weather as a function of solar behavior, and the other is a microbial attack. So it's two pronged. The microbial attack is is on plants as well as animals, so food crops. It's going after the attacker is going after our food.
@@ -848,7 +848,7 @@ You know, you read the Constitution, Bill of Rights. It's all about that kind of
 Yes, I think we have to relinquish control. It's like again the teenage son saying, "Okay, Dad, I think I better give these keys back to you." You know, I've.
 
 [01:14:29] Art Bell:  
-You can see they they really don't do that. It's more like give those damn keys back. Now this is going to cost your allowance for the next hundred years. Have you seen that car? So it's the keys are taken back, not so much given back usually, not by a teenage boy.
+You can see they really don't do that. It's more like give those damn keys back. Now this is going to cost your allowance for the next hundred years. Have you seen that car? So it's the keys are taken back, not so much given back usually, not by a teenage boy.
 
 [01:14:46] Edward A. Dames:  
 Actually, that appears to be the best analogy. That one right there.
@@ -884,7 +884,7 @@ No, oh no! In fact, she was so good, I hired her. In fact, she worked the O.J. S
 She didn't say a word.
 
 [01:16:13] Edward A. Dames:  
-She she is superb, and one of the reasons she was such a good remote viewer is because she is so educated and she's so disciplined. I've found that college professors. She's a professor emerita at UCLA. They, people who have been grading papers and burning the midnight oil for years or decades, they're very disciplined, self-disciplined, and that kind of discipline really pays off in remote viewing. In addition to her knowledge base, because when she remote views something conceptually, the concepts and ideas can find immediate connection in a left brain sense with things that she knows about because she knows so much, and so she can sketch and describe any number of details at a target site, a murder scene or something like that that that you and I would miss.
+She is superb, and one of the reasons she was such a good remote viewer is because she is so educated and she's so disciplined. I've found that college professors. She's a professor emerita at UCLA. They, people who have been grading papers and burning the midnight oil for years or decades, they're very disciplined, self-disciplined, and that kind of discipline really pays off in remote viewing. In addition to her knowledge base, because when she remote views something conceptually, the concepts and ideas can find immediate connection in a left brain sense with things that she knows about because she knows so much, and so she can sketch and describe any number of details at a target site, a murder scene or something like that that that you and I would miss.
 
 [01:17:08] Art Bell:  
 Then Ed, it must be true that a lot of the graduates and the really stellar performers that have come through PSI TECH's training course don't make that information public. In other words, they generally just use it privately to complement their work and or their life or whatever. They just they're not very public about it. They just use it.
@@ -898,7 +898,7 @@ In fact, I am I am leaving PSI TECH in the next few months. I'm stepping aside. 
 So in other words, you're going to you're going to leave the company that you have formed, PSI TECH. You're going to form a new company and you're going to begin teaching again at the master's level. That means in person, right?
 
 [01:18:14] Edward A. Dames:  
-Yes, I missed the classroom. I've had I founded PSI TECH 10 years ago. It's been it's been great. The public has now been been made aware of what remote viewing is and training opportunities available to them. But I I want to get back in the classroom with professionals again, Nobel laureates, Rhodes scholars, Pulitzer Prize winners, and and train people in in in specialty areas.
+Yes, I missed the classroom. I've had I founded PSI TECH 10 years ago. It's been it's been great. The public has now been been made aware of what remote viewing is and training opportunities available to them. But I I want to get back in the classroom with professionals again, Nobel laureates, Rhodes scholars, Pulitzer Prize winners, and and train people in specialty areas.
 
 [01:18:41] Art Bell:  
 Are you going to do this from Hawaii?
@@ -907,7 +907,7 @@ Are you going to do this from Hawaii?
 It will be Hawaii, Los Angeles, and New York initially.
 
 [01:18:48] Art Bell:  
-Holy smokes, Ed! That's quite an announcement. So you'll have. I know you have an office in in in in Los Angeles area, and are you going to get one in New York as well?
+Holy smokes, Ed! That's quite an announcement. So you'll have. I know you have an office in Los Angeles area, and are you going to get one in New York as well?
 
 [01:19:04] Edward A. Dames:  
 Yes, that's correct. So I won't be there all the time, just training, as until I have a cadre that can train, and that is why I'm putting together a master's program. But these will be engineers, scientists, and physicians, and I will be training in the areas where technical remote viewing has proved most successful, and we will be eschewing the areas where it has either failed to produce or is weak.
@@ -1389,7 +1389,7 @@ No, I don't think I would open it because I I I think it's just a matter of resp
 But it would be ethical to show the world where it is.
 
 [01:53:56] Edward A. Dames:  
-It appears to be art because I'm locking on to a location, and I would not be able to do that if if it were not if it were not the arc itself, or the original arc. So I would just get I would be off in in a place that had nothing to do with the arc. For instance, a good example, a really good example, is when I professionally remote viewed the cause of you leaving the air, and got this scenario of you laying in the crypt in the in the tomb on the Giza plateau.
+It appears to be art because I'm locking on to a location, and I would not be able to do that if if it were not if it were not the arc itself, or the original arc. So I would just get I would be off in a place that had nothing to do with the arc. For instance, a good example, a really good example, is when I professionally remote viewed the cause of you leaving the air, and got this scenario of you laying in the crypt in the in the tomb on the Giza plateau.
 
 [01:54:30] Art Bell:  
 I remember, yes.
@@ -1504,7 +1504,7 @@ That's right. The source.
 Yes, I believe in Brad Steiger's book, "Returning from the Light," which is one of his great many books. He talks about this whole section very simply in showing that Sa Dash Tan is really an ancient Chaldean word that came into the Hebrew language around 800 BC, and it actually means the opposers. And when Christ turned to Peter in the garden and said, "Get thee behind me, Satan," that is really an interpolation. He's really saying, "Get thee behind me," a person who opposes or disagrees with me, that word has been misconstrued into the idea that it means a single deity in the last two to three centuries, when it is it absolutely does not mean that.
 
 [02:04:42] Edward A. Dames:  
-Well, let let me elaborate upon this a little bit in in terms of information science, and and let's use contemporary examples. And the internet, you can you you can develop a pointer that points to another internet site. Well, this is a good analogy for what happens in language, in in terms of how the collective unconscious references data. If a pointer can be directed from a term, right or wrong, Satan, to a to this entity, a pointer can be developed that goes to this new pattern of information, and and that that is more recent than the these older ideas. The language evolves, and so does the pointers. The pointers switch around and start looking in other directions. If I were to remote, here's a good example. The in basic remote viewing training, the city of Athens, we would always get for a city a right angled ideogram in stage one. Stage one is where we draw these little ideographic symbols that we decode. They represent a gestalt of information. But for Athens, you do not get the remote viewer. Does not get a right angle curve at first. They get what it what it amounts to a hill, because Athens is still referred to in the collective unconscious, the matrix, as the city on a hill, and that hasn't changed. But this pointer to Satan appears to have changed. If what you're saying is correct,
+Well, let let me elaborate upon this a little bit in terms of information science, and and let's use contemporary examples. And the internet, you can you you can develop a pointer that points to another internet site. Well, this is a good analogy for what happens in language, in terms of how the collective unconscious references data. If a pointer can be directed from a term, right or wrong, Satan, to a to this entity, a pointer can be developed that goes to this new pattern of information, and and that that is more recent than the these older ideas. The language evolves, and so does the pointers. The pointers switch around and start looking in other directions. If I were to remote, here's a good example. The in basic remote viewing training, the city of Athens, we would always get for a city a right angled ideogram in stage one. Stage one is where we draw these little ideographic symbols that we decode. They represent a gestalt of information. But for Athens, you do not get the remote viewer. Does not get a right angle curve at first. They get what it what it amounts to a hill, because Athens is still referred to in the collective unconscious, the matrix, as the city on a hill, and that hasn't changed. But this pointer to Satan appears to have changed. If what you're saying is correct,
 
 [02:06:22] Caller 7 (Gordon):  
 I have done a number of years in research into this, and I'll let you gentlemen go. One last thing I wanted to also say, Major Dames, was remember that angels are they have blossomed into this idea of these angelic beings, but angels stems from the Greek angelos, which simply means celestial messenger.
@@ -1946,7 +1946,7 @@ Why aren't we being told about this?
 The answer is that geophysicists and meteorologists have not constructed a model for how the sun, how the linkage between the sun's behavior and weather, that model is not extant. And so, if
 
 [02:34:54] Art Bell:  
-In other words, if they don't know, they they obviously can't tell us. That's
+In other words, if they don't know, they obviously can't tell us. That's
 
 [02:34:57] Edward A. Dames:  
 Right. Same thing with UFOs. You know, the UFOs may may be real, but a government is not going to talk about it because a government can't. The last thing in the world a responsible government is going to tell its citizens is we don't know.

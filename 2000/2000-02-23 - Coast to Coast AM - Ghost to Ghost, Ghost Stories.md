@@ -397,7 +397,7 @@ Okay, my best shot is one that actually happened to me. I was with a friend of m
 Sure.
 
 [00:41:50] Caller 3 (Corey):  
-I don't know if that's actually true or not. I've not had been able to find out any authenticity of that, but we were on what would be described like as a logging road, and we were walking down through there. We were talking about the possibility of graves around there and stuff. And we looked up, and there were a pair of boots that were, you know, we saw them at first. They they started walking towards us, and all they were were boots.
+I don't know if that's actually true or not. I've not had been able to find out any authenticity of that, but we were on what would be described like as a logging road, and we were walking down through there. We were talking about the possibility of graves around there and stuff. And we looked up, and there were a pair of boots that were, you know, we saw them at first. They started walking towards us, and all they were were boots.
 
 [00:42:20] Unknown Speaker 1:  
 I know.
@@ -430,7 +430,7 @@ Into thin air. They were gone. We looked at each other again, and then that's wh
 Run, yeah, run. I'm with you there.
 
 [00:43:35] Caller 3 (Corey):  
-We ran back to the house, and that was the last we went up onto that that area. We, you know, we we were on motorbikes up in the woods. We ran back to them. We went back to the house, and that was it.
+We ran back to the house, and that was the last we went up onto that that area. We, you know, we were on motorbikes up in the woods. We ran back to them. We went back to the house, and that was it.
 
 [00:43:46] Art Bell:  
 That's one hell of a story.
@@ -1437,7 +1437,7 @@ Okay. Anyway, I said I need something. I need a sign, Bruce. I need something dr
 Oh, great way to keep renters around.
 
 [01:25:10] Caller 11:  
-Well, they they had already had some experience apparently with ghosts in the past, and anyway, they had a two-year-old daughter, and after living with them for thirty days, oh, about maybe no a week or two after they moved in, their little daughter. I was staying in one of the back rooms, and they were in the living room, and their little daughter, all of a sudden, looks into the empty room where the wood burning stove glass had blew out, and she started waving bye bye, and then she said bye bye, and we all looked at her and looked at the room. There was absolutely nothing there. Another. Then this was about Christmas time.
+Well, they had already had some experience apparently with ghosts in the past, and anyway, they had a two-year-old daughter, and after living with them for thirty days, oh, about maybe no a week or two after they moved in, their little daughter. I was staying in one of the back rooms, and they were in the living room, and their little daughter, all of a sudden, looks into the empty room where the wood burning stove glass had blew out, and she started waving bye bye, and then she said bye bye, and we all looked at her and looked at the room. There was absolutely nothing there. Another. Then this was about Christmas time.
 
 [01:25:51] Art Bell:  
 We're going to have to hold it right there, sir.
@@ -1565,7 +1565,7 @@ And so someone said, "Well, let's see if we can call up Lucifer."
 Oh, good choice.
 
 [01:31:21] Caller 13:  
-We we had no idea, you know, how were we going to do this, and so we all sat in a circle, you know, on the floor, and a candle in the middle of the of the circle, turned all the lights out, and so we started challenging.
+We had no idea, you know, how were we going to do this, and so we all sat in a circle, you know, on the floor, and a candle in the middle of the of the circle, turned all the lights out, and so we started challenging.
 
 [01:31:36] Art Bell:  
 Of all the possible people, though, that you you decide to conjure.
@@ -1859,7 +1859,7 @@ Yeah, he had a lot of horses.
 Okay, you're picking up some hay.
 
 [01:43:07] Caller 15:  
-So we we drove all about 15 miles away. We're getting some hay, and we're just talking, and he'd tell me about these stories every so often. And you know, I just think that you know he was you know just off a little. Yeah. Well, or we're
+So we drove all about 15 miles away. We're getting some hay, and we're just talking, and he'd tell me about these stories every so often. And you know, I just think that you know he was you know just off a little. Yeah. Well, or we're
 
 [01:43:21] Art Bell:  
 So short on time, so you've got to you've got to get to it real quick.

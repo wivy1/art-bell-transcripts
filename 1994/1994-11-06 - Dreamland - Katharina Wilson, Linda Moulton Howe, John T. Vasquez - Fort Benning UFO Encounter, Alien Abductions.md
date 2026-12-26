@@ -379,7 +379,7 @@ Well, yeah. What happened was my memory told me that there was a doctor, vague-l
 
 And the next day, I had this little scab on my arm, and it healed just very quickly. And there was like what I described to Budd Hopkins my scars. He said, "You have any unusual scars?" And I described mine as looking like craters on the moon. And I said, "Well, I have these little scars, but mine look like little craters on the moon." And this is what, you know, the the one on my arm looks like. It's in the photograph and in the book.
 
-And what I did the next day, of course, was I wanted to show my mother. And I I went up to my mother and said, "Oh, look, look, look, look! Isn't this neat?" And I want you to see this little hole in my arm. And she she wouldn't even look at it. She she became almost hysterical, you know, from my point of view, and refused to look at it. Kind of threw her arms up and just got away from me as fast as she could.
+And what I did the next day, of course, was I wanted to show my mother. And I I went up to my mother and said, "Oh, look, look, look, look! Isn't this neat?" And I want you to see this little hole in my arm. And she wouldn't even look at it. She she became almost hysterical, you know, from my point of view, and refused to look at it. Kind of threw her arms up and just got away from me as fast as she could.
 
 [00:35:20] Art Bell:  
 Wow, how odd!
@@ -440,7 +440,7 @@ Right.
 You know, I said, "Well, hospitals are always losing people's babies." Where, where did I get that idea? You know.
 
 [00:40:05] Katharina Wilson:  
-And so I went to another room and there was a woman, a human woman, lying in a bed. And there was another glass box, you know, 2 to 3 feet square. And she had a child in in her box, and and I picked him up. He had blonde, white hair, and I picked him up and he opened his eyes and they were gold, golden eyes.
+And so I went to another room and there was a woman, a human woman, lying in a bed. And there was another glass box, you know, 2 to 3 feet square. And she had a child in her box, and and I picked him up. He had blonde, white hair, and I picked him up and he opened his eyes and they were gold, golden eyes.
 
 [00:40:26] Art Bell:  
 Wow.
@@ -1285,7 +1285,7 @@ That's right.
 [01:37:49] Katharina Wilson:  
 They let them die so they could study syphilis. We gave, you know, radiation tablets to infants. I mean, to me, if you can experiment on an infant, anything goes. So, I mean, I'm certainly fair game.
 
-And I ask myself, did these experiments stop? Is this part of a continuation of what Marchetti and Marks talk about the Manchurian Candidate or the cult of the CIA, you know, cult of intelligence. The book about the CIA, the CIA and the Cult of Intelligence. I mean, we we experiment on humans just like everybody else.
+And I ask myself, did these experiments stop? Is this part of a continuation of what Marchetti and Marks talk about the Manchurian Candidate or the cult of the CIA, you know, cult of intelligence. The book about the CIA, the CIA and the Cult of Intelligence. I mean, we experiment on humans just like everybody else.
 
 [01:38:28] Art Bell:  
 All right. The caller also asked about a couple of my recent guests, Karla Turner and Leah Haley. Do you know them?
@@ -1541,7 +1541,7 @@ That would bring a person to tears.
 [01:55:13] Katharina Wilson:  
 He was- he broke down. Sure. And I had no idea this person had anything like this. I mean, I don't even recall why I asked him the question, but that's an example.
 
-I mean, and to know that you're missing hours out of your day can can you know be upsetting. You know, for a lot of people, it's, "Oh gee, that's odd," and they go about doing what they were doing, and maybe 20 years later, it gets upsetting. Then they they for some reason you know they put two and two together. They they remember something they didn't remember before, and they go, "Oh my God, that didn't make sense. Where did those five hours go or two hours?"
+I mean, and to know that you're missing hours out of your day can can you know be upsetting. You know, for a lot of people, it's, "Oh gee, that's odd," and they go about doing what they were doing, and maybe 20 years later, it gets upsetting. Then they they for some reason you know they put two and two together. They remember something they didn't remember before, and they go, "Oh my God, that didn't make sense. Where did those five hours go or two hours?"
 
 [01:55:53] Art Bell:  
 Interesting. Interestingly, Katharina, a lot of the best researchers in ufology for years and years researched and looked into sightings. They finally, most of them, became satisfied the sightings were real, the craft really were here. Now they have turned to people like you as the best avenue, they say, of continued research: abductees. Do you agree with that?

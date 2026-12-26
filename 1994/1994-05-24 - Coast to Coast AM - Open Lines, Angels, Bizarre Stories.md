@@ -978,7 +978,7 @@ Right,
 And it's kind of scary. You know, it's getting real scary, and you hear more and more people taking up this thought.
 
 [01:08:38] Art Bell:  
-And everybody who would who would fight our government one way or the other, and the government-in other words, every side in in what would amount to a war-would claim they're doing it for the Constitution.
+And everybody who would who would fight our government one way or the other, and the government-in other words, every side in what would amount to a war-would claim they're doing it for the Constitution.
 
 [01:08:49] Caller 11:  
 Alan, you know you you once took an oath to uphold the Constitution.
@@ -1215,7 +1215,7 @@ Oh I certainly agree with that aspect
 But he still got title to that property
 
 [01:21:00] Art Bell:  
-Well I don't know about that they they may have legally taken that or perhaps there will be a trial about exactly that. I'm sure it's going to go to court.
+Well I don't know about that they may have legally taken that or perhaps there will be a trial about exactly that. I'm sure it's going to go to court.
 
 [01:21:08] Caller 15:  
 Ah, boy! I tell you, I hope so, and I hope he gets triple damages for what they've done to him.
@@ -2725,7 +2725,7 @@ Of course,
 We can't question that aspect of it.
 
 [02:33:03] Art Bell:  
-I think that arguing about this one scene is not really productive. I think that the overall tape that she she had was devastating. I think that what happened at Waco was devastating, and I'm sorry. There's a great dispute about this one scene because.
+I think that arguing about this one scene is not really productive. I think that the overall tape that she had was devastating. I think that what happened at Waco was devastating, and I'm sorry. There's a great dispute about this one scene because.
 
 [02:33:19] Caller 31:  
 Right. Well, can I make a suggestion for yourself and anybody else out there who is listening that has the tape? Is that I'm sure for you yourself, being in broadcasting as many years as you have, you probably know somebody who works at a TV station or a production facility, and if there's anybody out there who would like to call their local TV stations or whatever and see if they can go down and take a look at it for themselves, that might at least for themselves.

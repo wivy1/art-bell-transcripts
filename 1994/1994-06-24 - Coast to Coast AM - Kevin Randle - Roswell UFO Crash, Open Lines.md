@@ -123,7 +123,7 @@ It'd be good.
 He came forward, corroborated some of that testimony for it. We have Major Edwin Easley, the Provost Marshal, who talked about the creatures, who talked about the site north of Roswell, who gave us good ideas of what was going on on the site. So we have a wide range of individuals that can provide us with eyewitness testimony that leads us to the conclusion that what was found was extraterrestrial. Edwin Easley, as I said, told me specifically that it was extraterrestrial in origin.
 
 [00:11:47] Art Bell:  
-Give me an example in, in some detail, if you can, of what you would consider to be some of the best firsthand testimony of exactly what they said they saw.
+Give me an example in some detail, if you can, of what you would consider to be some of the best firsthand testimony of exactly what they said they saw.
 
 [00:12:22] Kevin Randle:  
 They saw a craft that was more heel-shaped than saucer-shaped.
@@ -260,7 +260,7 @@ We're going to research.
 There's another case from Ubatuba, Brazil, in 1957 where bits of metal were picked up and analyzed by the Brazilian government, who said it was magnesium of a purity unobtainable at Earth at the time. Those, that metal was analyzed again by Condon, who, who said, "Well, the sample we looked at wasn't that pure. Therefore, the whole, all the samples were not that pure," which is a conclusion that scientifically they couldn't draw.
 
 [00:21:40] Art Bell:  
-All right, so all right, we're at the bottom of the hour, Kevin. We've got to pause here. So, in, in conclusion for this half hour, Roswell is definitely the best documented case, yes?
+All right, so all right, we're at the bottom of the hour, Kevin. We've got to pause here. So, in conclusion for this half hour, Roswell is definitely the best documented case, yes?
 
 [00:21:48] Kevin Randle:  
 Absolutely. Yes.
@@ -1237,7 +1237,7 @@ Now you could assume that maybe the 12-year-old misunderstood what she was being
 
 Glenn Dennis, the Roswell mortician, was told he'd be picking his bones out of the sand. Sheriff Wilcox's family. Sheriff Wilcox was told that if he talked about it, his family would be killed. One of the deputies that we found still alive said he wouldn't talk to us because he didn't want to get shot.
 
-So we can document through the testimony of the people involved that they they clearly were threatened. And it's absolutely correct. Why, if it's just a weather balloon, or even if it's a secret project, why are they threatening people with those kinds of dire consequences when other secrets have not been guarded with that kind of savagery?
+So we can document through the testimony of the people involved that they clearly were threatened. And it's absolutely correct. Why, if it's just a weather balloon, or even if it's a secret project, why are they threatening people with those kinds of dire consequences when other secrets have not been guarded with that kind of savagery?
 
 [01:21:27] Art Bell:  
 Well, if if all of that is true and they were threatening to shoot people for looking into it, what makes you think you're not going to attract some lead?
@@ -1280,7 +1280,7 @@ You're talking about the Horten brothers' designs.
 I'm not sure about that.
 
 [01:22:47] Kevin Randle:  
-They they had a number of flying wings designs. They also had what was called the Komet, which is sort of a tailless aircraft, as they called it.
+They had a number of flying wings designs. They also had what was called the Komet, which is sort of a tailless aircraft, as they called it.
 
 A lot of the German scientists ended up at White Sands or, sorry, Alamogordo through Operation Paperclip at the end of World War II.
 
@@ -1403,7 +1403,7 @@ Now, what brought this on? Well, a whole raft of things brought it on. The 911 t
 
 Now, the evidence. Are you ready for even more changes? Remember the bloody ski mask? Doesn't exist. They've got a blue ski cap they might have found there, but not a ski mask. No blood on it. Remember the bloody clothing yesterday? Yesterday's story was supposed to be in the washing machine in his house? Well, the LAPD has thus far had no comment on that evidence at all. Remember the supposed army entrenching tool that was found as the murder weapon? L.A. Times, Daily News, rather, reported that LAPD denies it. No entrenching tool, no murder weapon. Remember the report of blood in the golf bag? LAPD now denies it. Not true. Remember the report of scratches on Simpson's hand? Incredibly, Shapiro denies it. Not even a scratch. Maybe just one little mark where he had a broken glass. Nothing more, they say, than paper cuts. Paper cuts. Credible. Remember the concealed hand? The hand under the bag, all the way to Chicago? The flight attendant now denies she ever said anything like that, and in fact the passenger who sat all that time with O.J. also didn't see it. Then of course there's Garcetti, one of the prosecutors who said, well, he wouldn't be surprised. Last Sunday on Brinkley, he wouldn't be surprised to see a confession forthcoming from O.J.
 
-The pre-trial hearing, in other words, the prosecution of O.J. is now going to go forward, but I don't know where it's going to go. Where's the meat? Where's the evidence? There'll be a pre-trial hearing on Thursday. Can he possibly get a fair trial? I'm beginning to wonder if, in fact, he can. You know, in, in a lot of cases, they say, well, it's going to be hard, but oh, we'll get a jury. And they got one for Rodney King. Maybe they're going to get one for O.J. But I, I just don't see how this man can get a fair trial anywhere in the Western Hemisphere. And I'm not even so sure we could change the venue to Europe and get a fair trial. Do you think he actually might beat the charge? Might beat it? On Thursday, in this pre-trial hearing, they will decide whether or not there is enough evidence to even bring him to trial. And I guess I've got to ask, where indeed is the evidence? Remember the groundskeeper? There is another one. Kaelin, I think his name is. Kato Kaelin. He's going to testify for O.J., not against O.J. So what's going to happen on Thursday? Well, I'll tell you, the prosecution had better have it, its evidence together, or that judge could set O.J. free. Might have to set him free. Without a DNA test against Simpson, do they have any case at all? I'm beginning to wonder. And so, what began at the beginning of the week as what seemed like overwhelming evidence against O.J., we end the week with anything but overwhelming evidence. In fact, a question in my mind about whether even they even have enough evidence to bound him over, hold him over for trial.
+The pre-trial hearing, in other words, the prosecution of O.J. is now going to go forward, but I don't know where it's going to go. Where's the meat? Where's the evidence? There'll be a pre-trial hearing on Thursday. Can he possibly get a fair trial? I'm beginning to wonder if, in fact, he can. You know, in a lot of cases, they say, well, it's going to be hard, but oh, we'll get a jury. And they got one for Rodney King. Maybe they're going to get one for O.J. But I, I just don't see how this man can get a fair trial anywhere in the Western Hemisphere. And I'm not even so sure we could change the venue to Europe and get a fair trial. Do you think he actually might beat the charge? Might beat it? On Thursday, in this pre-trial hearing, they will decide whether or not there is enough evidence to even bring him to trial. And I guess I've got to ask, where indeed is the evidence? Remember the groundskeeper? There is another one. Kaelin, I think his name is. Kato Kaelin. He's going to testify for O.J., not against O.J. So what's going to happen on Thursday? Well, I'll tell you, the prosecution had better have it, its evidence together, or that judge could set O.J. free. Might have to set him free. Without a DNA test against Simpson, do they have any case at all? I'm beginning to wonder. And so, what began at the beginning of the week as what seemed like overwhelming evidence against O.J., we end the week with anything but overwhelming evidence. In fact, a question in my mind about whether even they even have enough evidence to bound him over, hold him over for trial.
 
 And have you heard the latest? Now, O.J.'s very capable attorney is aided by none other than Alan Dershowitz and Melvin Belli. That's right, Melvin Belli, actively involved. Boy, what a character he is, Melvin. Something else, very effective. So is Dershowitz. It's almost the equivalent of a, of the hand of the creator coming down on O.J.'s legal defense team side or something. It's unbelievable the power of the attorneys on his side, and I'm frankly beginning to wonder where they are with this case. So that's where the O.J. Simpson story sits this morning, and it is nothing other than incredible. So if you have comments, they're welcome, of course.
 

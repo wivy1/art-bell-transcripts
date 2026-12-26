@@ -309,7 +309,7 @@ Okay, hold on. That's a good hook. Let me take a break here. We'll be right back
 [00:33:23] Bruce Goldberg:  
 I've been let me tell you what happened. This attorney wanted to know what his ideal future was, so he was was using my progression tapes that I always give a patient when I work with them, and he perceived himself having his ideal future where his wife was going to die in a car accident on the Capital Beltway in Washington in a snowy February night. And he said, Doctor, he says this is a great frequency, but my wife dies. And I said, Well, it's your choice, he says. Well, is this like murder? And I said, no. I mean, your wife, she chooses her death. If that's what you want, she will choose her death. You don't you don't let the brake line of a of a car. You just you just progress yourself into the future.
 
-Well, as it turned out, he chose that ideal future, and then I moved to the West Coast and I didn't hear from him for a few years. And finally, he called me, and he said, you know, doctor, my life has completely turned around. Everything is fine. I said, well, how is your wife? And he said, oh, well, that's one thing I have to tell you. She did die in February. This is about a year or two before that, in in the Capital Beltway on a snowy night, just like he perceived in his in his age progression.
+Well, as it turned out, he chose that ideal future, and then I moved to the West Coast and I didn't hear from him for a few years. And finally, he called me, and he said, you know, doctor, my life has completely turned around. Everything is fine. I said, well, how is your wife? And he said, oh, well, that's one thing I have to tell you. She did die in February. This is about a year or two before that, in the Capital Beltway on a snowy night, just like he perceived in his in his age progression.
 
 [00:34:21] Art Bell:  
 Oh my God!
@@ -393,7 +393,7 @@ Now, when they do actually come true, like a precognitive dream, or when you re-
 Have said that the random firing of synapses.
 
 [00:40:39] Bruce Goldberg:  
-Well, I mean, do you think people all want to take a swan dive into some fjord? I mean, a lot of these dreams, which are really nothing but out of body experiences, are when people are floating in the air and they they feel like they're they're they go into the splat on the ground, but they never quite splat. You know, they just sort of like fall, but they keep on falling. And these beautiful dreams. Some.
+Well, I mean, do you think people all want to take a swan dive into some fjord? I mean, a lot of these dreams, which are really nothing but out of body experiences, are when people are floating in the air and they feel like they're they're they go into the splat on the ground, but they never quite splat. You know, they just sort of like fall, but they keep on falling. And these beautiful dreams. Some.
 
 What about the sexual dreams? Does that mean that all these sexual dreams people have, they're trying to do have to county? I mean, you know, it's not quite. Some of them are just wishful thinking, sure. Some of them are actual reviews of real past and future experiences, and some of them are nothing but a big, you might say, antipasto of just things that are going on in different levels. So I wouldn't I wouldn't sell the farm, based on a dream.
 
@@ -951,7 +951,7 @@ Now the light people. Remember, evolutionary-wise, the ultimate evolution of our
 
 Well, the light people represent going back literally a couple of million years ago, in regressions that I've done, I've had these light people come up over various periods of time from places like Alpha Centauri and other systems of the galaxies. And what these people were, they were they were pure energy beings, extraterrestrials, if you will, who had no physical body. They came to the Earth and have been coming many, many times apparently. And what they did was they decided to play and say, you know, it would be kind of nice to occupy that nice physical body of a human being just to see what it's like to feel the emotions, to almost like just like just like anything else.
 
-And and that is apparently one of the theories that I that I put forth in Past Lives, Future Lives, my older book, because I've had a lot of clinical evidence to support that that these people they they came here and they took over the body and instead of just playing with it, just you know experiencing it, they misused the physical body. And that originally is how the karmic cycle was created, apparently. And I've done literally hundreds and hundreds of these light people regressions over the years since I've done over thirty thousand of them. And this matter, this parent, this material comes up over and over again. The chapter in Past Lives, Future Lives called Bob and the Light People, is a perfect example of how that manifested and how this man's energy frequency vibrational rate was reduced when he entered the physical body and how he had to work his way out of it in order to perfect himself, which of course he wasn't when he saw me.
+And and that is apparently one of the theories that I that I put forth in Past Lives, Future Lives, my older book, because I've had a lot of clinical evidence to support that that these people they came here and they took over the body and instead of just playing with it, just you know experiencing it, they misused the physical body. And that originally is how the karmic cycle was created, apparently. And I've done literally hundreds and hundreds of these light people regressions over the years since I've done over thirty thousand of them. And this matter, this parent, this material comes up over and over again. The chapter in Past Lives, Future Lives called Bob and the Light People, is a perfect example of how that manifested and how this man's energy frequency vibrational rate was reduced when he entered the physical body and how he had to work his way out of it in order to perfect himself, which of course he wasn't when he saw me.
 
 And this is an example of light people regressions occur in between 3 to 5% of the regressions. If anybody does this a lot, they're going to have these come up, and this is the one of the explanations as as the extraterrestrial origin of all of us. So technically, none of us are purebred. We're all extraterrestrial in our energy, in our origin.
 
@@ -1338,7 +1338,7 @@ All right.
 [01:42:34] Bruce Goldberg:  
 Well, the devil really, you know, we don't really have any evidence of a devil other than certain reports and things of theological nature. Basically, what the devil could represent is the negative thoughts people have when they read too many newspaper articles that are negative, or when they watch the eleven o'clock news too many times, or just listen to the naysayers that say the world's going to end and the sky is going to fall and all that kind of stuff. The devil really doesn't exist. The God concept does exist as perfect energy, but I'm not a believer in the demonic aspects or the devil. I've never seen it.
 
-Even the attached entities that I work with with my patients, who've you know not been very nice to them, but they haven't made them spit up split pea soup and they haven't taken their soul away and they haven't put them into some dungeon of hell for eternity. I have not seen any evidence of that. So to me, the devil is is just in in your mind if you allow it to be, or if you happen to watch old Flip Wilson Flip Wilson TV shows, you know.
+Even the attached entities that I work with with my patients, who've you know not been very nice to them, but they haven't made them spit up split pea soup and they haven't taken their soul away and they haven't put them into some dungeon of hell for eternity. I have not seen any evidence of that. So to me, the devil is is just in your mind if you allow it to be, or if you happen to watch old Flip Wilson Flip Wilson TV shows, you know.
 
 [01:43:28] Art Bell:  
 All right. What about what about talk radio, Doctor? Now you didn't mention that, but I'll mention it. Talk radio concentrates mainly on the negative, because we concentrate on the news, and if you read the news, the news is mainly negative, and we talk about these things. Right. Well, then is it is it demonic?
@@ -1358,7 +1358,7 @@ Well, basically nobody wants to read about how somebody had a good day or somebo
 You're right. So so then we crave the negative.
 
 [01:44:33] Bruce Goldberg:  
-Right, but then again, I guess what I'm saying is that we we do crave the negative, and that of course represents television ratings and newspaper sales and things like that.
+Right, but then again, I guess what I'm saying is that we do crave the negative, and that of course represents television ratings and newspaper sales and things like that.
 
 But you see, I think it's because society has been programmed for negativity. You see, society by definition has literally not empowered people, but made them codependent. That's the big evil word here, and and the codependency when people need like why do people need to go to a therapist every week? They don't. Why do they have to go to a chiropractor to get their back straightened out every week? They don't. Why do they have to have Coca-Cola or coffee every day or cocaine or any other drug they're using? They don't. But if they're convinced that they do and they become codependent, then that codependency marries itself to things like negative news.
 
@@ -1422,7 +1422,7 @@ Well actually, let me go into it though with you. Basically, what it is is all I
 All right,
 
 [01:47:46] Caller 14 (Todd):  
-And then it shifts to where they they have finished performing though, and one of the members comes down and just by coincidence, I remember this person dying a few years ago anyway, or quite a few years ago,
+And then it shifts to where they have finished performing though, and one of the members comes down and just by coincidence, I remember this person dying a few years ago anyway, or quite a few years ago,
 
 [01:48:01] Bruce Goldberg:  
 Did they die in a dream?

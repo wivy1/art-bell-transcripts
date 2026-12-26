@@ -316,7 +316,7 @@ You know, and
 But did she?
 
 [00:30:26] Michael Horn:  
-She came out afterwards, after they separated, divorced, and said, "Oh, it's all a fake. He he faked it." Unfortunately for her, there is a recording and a video of her talking about the ships and the reality of the whole case prior to that. So what we have to say here is, I don't rest the proof of the case on simply what Billy Meier says or Mrs. the ex Mrs. Meier says, there are higher standards. But I wanted to I want to present that so the people can look at this. I I give you a couple photographic experts. Let's just for a second go to this, and then maybe the guy who's who knows that this case is a you know a big hoax, maybe he'll have an answer for this, and maybe also what he'll do is attempt to do what the professional skeptics have attempted and failed to do after three years, and that's to duplicate any of the evidence. So let me quote a little bit here. I told you that metal samples had been turned over to Marcel Vogel at IBM. Correct.
+She came out afterwards, after they separated, divorced, and said, "Oh, it's all a fake. He he faked it." Unfortunately for her, there is a recording and a video of her talking about the ships and the reality of the whole case prior to that. So what we have to say here is, I don't rest the proof of the case on simply what Billy Meier says or Mrs. the ex Mrs. Meier says, there are higher standards. But I wanted to I want to present that so the people can look at this. I give you a couple photographic experts. Let's just for a second go to this, and then maybe the guy who's who knows that this case is a you know a big hoax, maybe he'll have an answer for this, and maybe also what he'll do is attempt to do what the professional skeptics have attempted and failed to do after three years, and that's to duplicate any of the evidence. So let me quote a little bit here. I told you that metal samples had been turned over to Marcel Vogel at IBM. Correct.
 
 [00:31:20] Art Bell:  
 Yes.
@@ -898,7 +898,7 @@ Well, I'm going to jump for a second. We'll come back. But Art, I think you may 
 Yes, please.
 
 [01:21:58] Michael Horn:  
-Okay, I I put them in front of me here, and I do have them. Okay, Meier predicted the following. You can find this. Some of it's you know a little cryptic, but some of it's very direct. The strike or the attack by the U.S. and its president, meaning Iraq. Meier had said on a broader scale, expect the strike by the USA and its you know expect the strike involving USA and its president that will stun the entire world. Now, when we attacked Iraq, do you remember what that attack was called?
+Okay, I put them in front of me here, and I do have them. Okay, Meier predicted the following. You can find this. Some of it's you know a little cryptic, but some of it's very direct. The strike or the attack by the U.S. and its president, meaning Iraq. Meier had said on a broader scale, expect the strike by the USA and its you know expect the strike involving USA and its president that will stun the entire world. Now, when we attacked Iraq, do you remember what that attack was called?
 
 [01:22:29] Art Bell:  
 Which one?
@@ -1152,7 +1152,7 @@ Well, they actually he has written about that. He's called them, you know, depra
 Well, of course not all of Islam. Everybody knows that not right now.
 
 [01:51:51] Michael Horn:  
-They talked about the fanatics, the people who and he's criticized Yasser Arafat and the and the the Palestinians, the Israelis, the Iraqis. When the Serb, you know, when the war in Yugoslavia was going on, they were calling all these people wannabe Rambos and and insane people. I'm focusing on this stuff because this now is the information that appears, and is is here for us to either disregard if we we don't like it, we can just ignore it.
+They talked about the fanatics, the people who and he's criticized Yasser Arafat and the and the the Palestinians, the Israelis, the Iraqis. When the Serb, you know, when the war in Yugoslavia was going on, they were calling all these people wannabe Rambos and and insane people. I'm focusing on this stuff because this now is the information that appears, and is is here for us to either disregard if we don't like it, we can just ignore it.
 
 [01:52:18] Art Bell:  
 I know.

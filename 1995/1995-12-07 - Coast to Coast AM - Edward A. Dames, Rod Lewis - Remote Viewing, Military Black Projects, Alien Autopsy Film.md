@@ -410,7 +410,7 @@ Second point is that Stargate was not the was only the last six months to two ye
 Well, that's quite all right. You say whatever you want. First of all, how effective is remote viewing? A lot of people don't even know what remote viewing is. A lot of the audience doesn't. They probably didn't see Nightline. What is it and how effective actually is it?
 
 [00:48:41] Edward A. Dames:  
-Let me let me give you some background. The the reason that those of us in Army intelligence in in the 80s could not use natural psychics was that natural psychics when they were on target they were really on the best of the best, and there were about five or six of them in the United States. But when they were off target, they were really off, and it was that lack of consistency that that disallowed them from being used on operations in support of operations where deadly force would be used or where life or death situations prevail.
+Let me let me give you some background. The the reason that those of us in Army intelligence in the 80s could not use natural psychics was that natural psychics when they were on target they were really on the best of the best, and there were about five or six of them in the United States. But when they were off target, they were really off, and it was that lack of consistency that that disallowed them from being used on operations in support of operations where deadly force would be used or where life or death situations prevail.
 
 [00:49:16] Art Bell:  
 Sure, but I'm sure you had to crunch numbers, and they demanded numbers. I mean, how else do you prove it? They're right x number percent of the time and wrong some percent.
@@ -466,7 +466,7 @@ Yes, I'll give you an overview, without going into. The course is a nine-day, ve
 Okay.
 
 [00:54:08] Edward A. Dames:  
-But basically, we we acquire a target. We are able to turn our conscious attention and our unconscious mind to the target via a series of stages. It takes about 20 minutes for us to go as remote viewers to go through these stages to a point where we can accurately begin to perceive correctly elements about a target, a person, place, a thing, or an event. These stages are there are six stages. Each one is is tantamount to increasingly increasingly greater target contact. First, at first we and this is done in the state of high attention. It is not like the old days where we use altered states, laid down in a bed in a dark room,
+But basically, we acquire a target. We are able to turn our conscious attention and our unconscious mind to the target via a series of stages. It takes about 20 minutes for us to go as remote viewers to go through these stages to a point where we can accurately begin to perceive correctly elements about a target, a person, place, a thing, or an event. These stages are there are six stages. Each one is is tantamount to increasingly increasingly greater target contact. First, at first we and this is done in the state of high attention. It is not like the old days where we use altered states, laid down in a bed in a dark room,
 
 [00:54:54] Art Bell:  
 Right?
@@ -497,7 +497,7 @@ Major, is it possible to beyond reading somebody, in essence, or remote viewing?
 I don't know what you mean by reading, actually.
 
 [00:58:04] Art Bell:  
-Well, intuitively reading through them in in the remote viewing process. What I'm asking is, is it possible to go to beyond that and actually control another mind?
+Well, intuitively reading through them in the remote viewing process. What I'm asking is, is it possible to go to beyond that and actually control another mind?
 
 [00:58:22] Edward A. Dames:  
 We have never been able to do that. Our Soviet counterparts, the KGB team known as the Extra Sensors-that was the Russian term-they attempted to they attempted those kinds of things, mostly unsuccessfully. They tried to stop hearts by experimenting with frogs, stopping frogs' hearts, and attempting to move up and up the ante, but they were fairly unsuccessful. We never attempted anything like that, and as far as I know, we we wouldn't be able to do it. I would not engage in that kind of thing.
@@ -870,7 +870,7 @@ Says
 UFO type viewing encounters two types of entities: aliens and angels. Angels, or excuse me, aliens are more physical with quasi physical type craft. They are in trouble and need our resources, which they take. And if humans are involved, they receive mental impressions to confuse what is really going on. And this has to do with the alien abduction phenomenon. I think he's referring to this.
 
 [01:32:42] Art Bell:  
-Doctor, in in what area is your doctorate?
+Doctor, in what area is your doctorate?
 
 [01:32:44] Dr. Rod Lewis:  
 My doctorate is in dentistry, and I also have a master's degree in psychology.
@@ -1122,7 +1122,7 @@ That's part of it. Tetrahedral physics is one aspect. Chaos theory, nonlinear dy
 All right, I've got a fax here, unsigned. Not surprising. Dear Mr. Bell and Guest, I worked on the remote sensing project at UCSD, where they were working, looking at the neural networks to operate jet fighting equipment. Does that sound like a project you've heard about?
 
 [01:51:25] Dr. Rod Lewis:  
-Well, this this is something that we've worked on in our spare time. We we have a neural network artificial intelligence program. These are basically software programs that can teach themselves. They can learn through example, learn by training, and yes, this is something that's part of this new physics.
+Well, this this is something that we've worked on in our spare time. We have a neural network artificial intelligence program. These are basically software programs that can teach themselves. They can learn through example, learn by training, and yes, this is something that's part of this new physics.
 
 [01:51:43] Art Bell:  
 Would you be willing to take a few phone calls from listeners?
@@ -1194,7 +1194,7 @@ What I'm wondering about is if alien beings or out of the body entities are capa
 All right. Thank you. Sure. Good question. How do we know? How are we able to verify the validity of the information we get through these kinds of sources?
 
 [01:54:08] Dr. Rod Lewis:  
-Well, we're not, and that's part of the problem. Is that as Mr. Dames pointed out, these people aren't always correct. And also, if you you talk with people who claim to be victims of the alien abduction phenomenon-they are fed usually constant streams of information, particularly about eschatology or the end of the world-and many of these events never come true. So you're right that that there doesn't seem to be any consistency in in the veracity of what people are being told as far as their communications or or whatever they're engaged in.
+Well, we're not, and that's part of the problem. Is that as Mr. Dames pointed out, these people aren't always correct. And also, if you you talk with people who claim to be victims of the alien abduction phenomenon-they are fed usually constant streams of information, particularly about eschatology or the end of the world-and many of these events never come true. So you're right that that there doesn't seem to be any consistency in the veracity of what people are being told as far as their communications or or whatever they're engaged in.
 
 [01:54:48] Art Bell:  
 Okay, the retired major didn't seem inclined to go much into the UFO aspect, and I understand that you are. Yeah, and your qualifications are very impressive. Your academic background very impressive. Dr. John Mack at Harvard has sort of been dragged across the bottom of the ship academically for his look see into these sorts of areas. Aren't you afraid of being barnacles?
@@ -1272,7 +1272,7 @@ Right, but weather modification was one of the. In fact, they called local weath
 Well, you know, I talked to Alaskans. We're on the air all over Alaska right right now, and the Alaskans are telling me it's cold as hell. That's normal, but there's no snow on the ground. There's no snow virtually in Fairbanks and Anchorage and all the places where there ought to be snow, there isn't.
 
 [02:00:50] Dr. Rod Lewis:  
-Well, there's no doubt about it, Arthur. The world, the global weather situation is is changing, and and I'm not I'm not sure why people are so surprised at this. I think what it was is for the last 50 years, historically we've had relatively stable weather. I mean, the Earth's climate is is very, very variable and extremely variable and unpredictable. And I think what we experienced from about 1940 to 1990, roughly, was a fairly stable period in in the Earth's climate. And this is abruptly coming to an end. And we're seeing changes in weather.
+Well, there's no doubt about it, Arthur. The world, the global weather situation is is changing, and and I'm not I'm not sure why people are so surprised at this. I think what it was is for the last 50 years, historically we've had relatively stable weather. I mean, the Earth's climate is is very, very variable and extremely variable and unpredictable. And I think what we experienced from about 1940 to 1990, roughly, was a fairly stable period in the Earth's climate. And this is abruptly coming to an end. And we're seeing changes in weather.
 
 [02:01:28] Art Bell:  
 We are.
@@ -1290,10 +1290,10 @@ And I'm not sure
 Because everything is, in effect, is stabilizing, which is another word for chaos.
 
 [02:01:38] Dr. Rod Lewis:  
-Right. Exactly. We're moving from that boundary of stability to the normal. Actually, I think the normal situation is is a a sort of chaotic environment. but but the weather situation. If you go back as early as the late 1800s, we had a mini ice age in Europe. In fact, in the United States, there was the what they called the summer that never was, where we had basically no growing season. So we we just may be coming upon on something that that for a long period of time we had stability for the past 50 years, and now we're just moving back into a more normal pattern of variability.
+Right. Exactly. We're moving from that boundary of stability to the normal. Actually, I think the normal situation is is a a sort of chaotic environment. but but the weather situation. If you go back as early as the late 1800s, we had a mini ice age in Europe. In fact, in the United States, there was the what they called the summer that never was, where we had basically no growing season. So we just may be coming upon on something that that for a long period of time we had stability for the past 50 years, and now we're just moving back into a more normal pattern of variability.
 
 [02:02:26] Art Bell:  
-When you refer to human beings in in the way you did earlier, would you think that that is or the process of acceleration we're now experiencing is a result of so many more human beings being on the planet. In other words, a function of numbers, or our behavior, or I'm reaching here trying to come up with a reason for what seems to be occurring.
+When you refer to human beings in the way you did earlier, would you think that that is or the process of acceleration we're now experiencing is a result of so many more human beings being on the planet. In other words, a function of numbers, or our behavior, or I'm reaching here trying to come up with a reason for what seems to be occurring.
 
 [02:02:55] Dr. Rod Lewis:  
 Well, I follow you, and I think it's two things. I think number one, it's numbers. Optimaly, the the number of human beings on Earth has has stayed within a narrow narrow range of between 500 million and 1.5 billion,
@@ -1488,7 +1488,7 @@ Well, when I saw the Nightline program the other night, I, you know, this whole 
 Well, I believe them. Oddly enough, I believe it. 90%,
 
 [02:16:18] Art Bell:  
-Maybe so. But in in a way, the program the other night on Nightline reminded me of that explanation. It's like all of a sudden, here we are announcing, "Yes, our government has been doing this kind of work, but we're not doing it now."
+Maybe so. But in a way, the program the other night on Nightline reminded me of that explanation. It's like all of a sudden, here we are announcing, "Yes, our government has been doing this kind of work, but we're not doing it now."
 
 [02:16:32] Dr. Rod Lewis:  
 Right?
@@ -1539,7 +1539,7 @@ Well, my point is, I'm really interested in how could you. I'm very open. I'm re
 All right. Well, I'll let you answer it, Doctor.
 
 [02:19:16] Dr. Rod Lewis:  
-Well, the thing is, there's plenty of data. I mean, there there's no dearth of hard data suggesting that that this type of phenomenon exists. In fact, the the doctor who was the co-author of Stargate-I forgot her last name-it starts with the U-but she's a statistician, and she said that there's overwhelming statistical information or statistical data that that this exists, this phenomenon exists. I think it's just that there are very many people that are threatened by the idea that would put an end, a premature end, to their careers, especially all those people that are they're grounded in in Newtonian physics. It's not unlike the psychiatry field, where for years and years they had the psychoanalytic view, and now we have a bio behavioral view.
+Well, the thing is, there's plenty of data. I mean, there there's no dearth of hard data suggesting that that this type of phenomenon exists. In fact, the the doctor who was the co-author of Stargate-I forgot her last name-it starts with the U-but she's a statistician, and she said that there's overwhelming statistical information or statistical data that that this exists, this phenomenon exists. I think it's just that there are very many people that are threatened by the idea that would put an end, a premature end, to their careers, especially all those people that are they're grounded in Newtonian physics. It's not unlike the psychiatry field, where for years and years they had the psychoanalytic view, and now we have a bio behavioral view.
 
 [02:20:03] Art Bell:  
 I'm not so sure. I'm not threatened by it. I said that to the major. He said himself, "It's going to be a very different kind of world." Now I don't know whether it's going to be good. He said that you can train somebody or a group to be 80 or 90% accurate. Now that means they can look at somebody or into somebody's mind or through their eyes or however it is done with remote viewing. And if it's real, it is going to change the world. And I don't know whether it's going to be for the better or not.
@@ -1617,7 +1617,7 @@ Right?
 So it's very much it is very much the same, really. There are many paths to this to this knowledge or to this contact with whatever it is, and we're not really sure, are we, exactly what it is that we're reaching out and sort of touching?
 
 [02:22:34] Dr. Rod Lewis:  
-No, and I don't think we're going to know, Art, until we we look at it in hindsight. It's going to be 2020
+No, and I don't think we're going to know, Art, until we look at it in hindsight. It's going to be 2020
 
 [02:22:40] Art Bell:  
 Hindsight, yes,
@@ -1692,7 +1692,7 @@ All right, in one more moment, we'll do another half hour of phones with Dr. Rod
 All right, back now to Houston and Dr. Rod Lewis. And Doctor, here's an interesting fax. Brings up an interesting point. "Art, as you know, many of our military contractors are California based companies. Could you please ask your guest if he has any knowledge of their concerns or strategic concerns in planning by the U.S. military in the event of a catastrophic event on the West Coast?"
 
 [02:26:47] Dr. Rod Lewis:  
-Well, unfortunately, I think most of them are probably not aware because they are operating on a need-to-know basis, and basically, in in intelligence parlance or military parlance, that just means we tell you what you need to know to do your job. So I think they're pretty ignorant as far as actually knowing what's going on. Now, the people who do know, of course, we have this thing called continuity of government, and these underground facilities that basically honeycomb the desert Southwest.
+Well, unfortunately, I think most of them are probably not aware because they are operating on a need-to-know basis, and basically, in intelligence parlance or military parlance, that just means we tell you what you need to know to do your job. So I think they're pretty ignorant as far as actually knowing what's going on. Now, the people who do know, of course, we have this thing called continuity of government, and these underground facilities that basically honeycomb the desert Southwest.
 
 [02:27:17] Art Bell:  
 Yes,
@@ -1863,7 +1863,7 @@ What I'm trying to say is is I don't believe that there's. I believe that there'
 Well, that's part of it, though. In my estimation, thank you. In other words, the doctor just said that children are experiencing an acceleration as well, and I guess that would be one protective psychological attitude you could take about what's occurring, Jimmy Jimmy Crackorn, and I don't care.
 
 [02:37:33] Dr. Rod Lewis:  
-Certainly, kids today have a very nihilistic view of the world. It's almost it's very frightening because they they perceive that they don't have a future, And I think what you're seeing manifested in in things like body piercing, self mutilation, drug abuse, a lot of the societal problems that we're seeing in in kids today, there seems to be a rather dearth of hope. No,
+Certainly, kids today have a very nihilistic view of the world. It's almost it's very frightening because they perceive that they don't have a future, And I think what you're seeing manifested in things like body piercing, self mutilation, drug abuse, a lot of the societal problems that we're seeing in kids today, there seems to be a rather dearth of hope. No,
 
 [02:38:02] Art Bell:  
 I agree, Doctor. Here's a good example. I've used this on the air, and it's so true. There was a time in America, earlier, even in my life, when there was a sort of honor among thieves. In other words, a guy would go into a convenience store or a liquor store, and he'd hold up a gun, say, "Give me your cash." The guy would give him the cash, and the guy would leave. These days, in 1995, he goes in with a gun, says, "Give me your cash." The guy gives him the cash. The guy with gun shoots the guy behind the counter, just for the hell of it.
@@ -1914,10 +1914,10 @@ Right.
 I don't know if you can answer this or not, but I was wondering if you can elaborate more on the non-human intelligence that the government was trying to contact. What are these? Are
 
 [02:39:33] Art Bell:  
-Right. Well, the answer, I guess, is it's a good question, but they they don't know what they're contacting, do they?
+Right. Well, the answer, I guess, is it's a good question, but they don't know what they're contacting, do they?
 
 [02:39:40] Dr. Rod Lewis:  
-No, they have no idea what they're dealing with. Now, of course, the the immediate speculation is they're probably dealing with some sort of something in what we call the demonic realm. Which, if you look at the word demon, that's just a Greek word for disembodied intelligence. It doesn't really connotate anything evil. It's just a disembodied intelligence. But there appears to be some things out there. We we have no idea what we're dealing with, and apparently it's something that they take very seriously. And unfortunately, they're trying to use it again for military and defense purposes.
+No, they have no idea what they're dealing with. Now, of course, the the immediate speculation is they're probably dealing with some sort of something in what we call the demonic realm. Which, if you look at the word demon, that's just a Greek word for disembodied intelligence. It doesn't really connotate anything evil. It's just a disembodied intelligence. But there appears to be some things out there. We have no idea what we're dealing with, and apparently it's something that they take very seriously. And unfortunately, they're trying to use it again for military and defense purposes.
 
 [02:40:16] Art Bell:  
 East of the Rockies, you're on the air with Dr. Rod Lewis. Hi.

@@ -763,7 +763,7 @@ That there will be crop circle-like images will appear on the White House lawn.
 That would be so cool.
 
 [00:50:22] Caller 16 (John):  
-I don't understand it. I I can't get it out of my dreams. I don't know what it is.
+I don't understand it. I can't get it out of my dreams. I don't know what it is.
 
 [00:50:28] Art Bell:  
 Okay. I'm definitely recording this crop circles on White House lawn. I love it.
@@ -1452,7 +1452,7 @@ That's correct.
 Do you have one in the morning?
 
 [01:40:44] Art Bell:  
-I I absolutely do.
+I absolutely do.
 
 [01:40:46] Caller 35 (Bud):  
 Well, see
@@ -1673,7 +1673,7 @@ My prediction is there's going to be a lot of shark attacks this year in the in 
 Any idea why? Is it just a psychic feeling, or do you do you have any reason why it might occur?
 
 [01:54:02] Caller 41 (Mike):  
-Well, we go to the Pacific a lot to surf, and it just seems like there's been more and more every year. It hasn't been a lot in in the news, but just have a feeling that's going to be bad this year.
+Well, we go to the Pacific a lot to surf, and it just seems like there's been more and more every year. It hasn't been a lot in the news, but just have a feeling that's going to be bad this year.
 
 [01:54:13] Art Bell:  
 Okay, another interesting prediction. It is number ninety three.

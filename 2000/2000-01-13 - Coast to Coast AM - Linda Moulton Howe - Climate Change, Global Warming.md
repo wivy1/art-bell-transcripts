@@ -1377,13 +1377,13 @@ It's good to have you back. This is Chris in Eugene. Listening to you on 1120 KP
 Yes, sir.
 
 [02:09:46] Caller 12 (Chris):  
-Hey, I just want to let you know. I kind of moved out here to the West Coast to experiment and with riding my bicycle and not riding, you know, not driving my car and stuff because I'm environmentally conscious. Yes, and it's interesting because everybody's driving these four wheel drive vehicles all around, and the weather is kind of weird. And I I live between two rivers, the Willamette and the McKenzie.
+Hey, I just want to let you know. I kind of moved out here to the West Coast to experiment and with riding my bicycle and not riding, you know, not driving my car and stuff because I'm environmentally conscious. Yes, and it's interesting because everybody's driving these four wheel drive vehicles all around, and the weather is kind of weird. And I live between two rivers, the Willamette and the McKenzie.
 
 [02:10:14] Art Bell:  
 Right.
 
 [02:10:14] Caller 12 (Chris):  
-And honestly, I I wanted to call and tell you this because it's kind of weird that when I lie in bed and listen to you, I actually feel the ground shake. It feels like many earthquakes almost every night. It's really interesting.
+And honestly, I wanted to call and tell you this because it's kind of weird that when I lie in bed and listen to you, I actually feel the ground shake. It feels like many earthquakes almost every night. It's really interesting.
 
 [02:10:27] Art Bell:  
 Well, that is weird.
@@ -1554,7 +1554,7 @@ AccuWeather, IonWeather has been making our weather with chemicals. It's been mo
 Why would the Italian real estate developers pick up Nazi technology to change the weather?
 
 [02:16:18] Caller 15:  
-Well, the Italian real estate developers they make the weather so that if they want a piece of, if they want a farm, if they want, see, they work like 5 to 10 years ahead of time, and when they they want certain area to build in, and now this is all over the United States. This is not just one place. They use single engine planes spraying chemicals to make the weather. So if the farmer can't get rain, he doesn't have any. He doesn't get any crops, and so therefore he.
+Well, the Italian real estate developers they make the weather so that if they want a piece of, if they want a farm, if they want, see, they work like 5 to 10 years ahead of time, and when they want certain area to build in, and now this is all over the United States. This is not just one place. They use single engine planes spraying chemicals to make the weather. So if the farmer can't get rain, he doesn't have any. He doesn't get any crops, and so therefore he.
 
 [02:16:50] Art Bell:  
 So
@@ -1914,7 +1914,7 @@ Thank you very much, and take care.
 You too.
 
 [02:36:56] Art Bell:  
-And the one thing I would say about New York is, if you haven't been to New York in a long time, and you go, it's going to blow your mind. They have really cleaned up Manhattan. I mean, it's like a whole new place. It's unbelievable. From the last time I was there, just truly unbelievable. I I don't know how they did it. They must have been done a year at a time, and I don't know. I guess the political leadership somehow in Manhattan. In fact, it would be an interesting story. Maybe somebody out there really knows. Somehow encouraged, you know, the various building owners and street vendors. I mean, you see people cleaning up now during the day. It's just an entirely different kind of place. It's really, it's just absolutely amazing. If you see it, if you've seen it 10 or 20 years ago and see it again, it will blow your mind. It was kind of a proud moment, frankly, to see Manhattan in the shape it's in now. It really is an amazing city, rivaling, in my opinion, some of the very clean, beautiful European cities that you can see, like Paris, for example. It's just absolutely awesome. It's clean, and you know, I kind of came back from Paris once, wondering why we couldn't do that here. Well, we have done it now in Manhattan, and it's a pretty pleasing thing to see. East of the Rockies, you're on the air. Hi.
+And the one thing I would say about New York is, if you haven't been to New York in a long time, and you go, it's going to blow your mind. They have really cleaned up Manhattan. I mean, it's like a whole new place. It's unbelievable. From the last time I was there, just truly unbelievable. I don't know how they did it. They must have been done a year at a time, and I don't know. I guess the political leadership somehow in Manhattan. In fact, it would be an interesting story. Maybe somebody out there really knows. Somehow encouraged, you know, the various building owners and street vendors. I mean, you see people cleaning up now during the day. It's just an entirely different kind of place. It's really, it's just absolutely amazing. If you see it, if you've seen it 10 or 20 years ago and see it again, it will blow your mind. It was kind of a proud moment, frankly, to see Manhattan in the shape it's in now. It really is an amazing city, rivaling, in my opinion, some of the very clean, beautiful European cities that you can see, like Paris, for example. It's just absolutely awesome. It's clean, and you know, I kind of came back from Paris once, wondering why we couldn't do that here. Well, we have done it now in Manhattan, and it's a pretty pleasing thing to see. East of the Rockies, you're on the air. Hi.
 
 [02:38:35] Caller 21 (Marty):  
 Yeah, Art. This is Marty from Arlington, Texas.

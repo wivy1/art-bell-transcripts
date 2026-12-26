@@ -143,7 +143,7 @@ And that's reason for immediate suspicion. The rest of it was all internet rumor
 Well, we do have our NSA source who we have talked to. You know, I talked to him just earlier this evening. There is interesting and curious and rather remarkable behavior of police agencies of the FBI, of as I said, well
 
 [00:15:48] Art Bell:  
-The FBI is doing a kind of a weird thing anyway, Richard. They they have this, and I forget the operational name called
+The FBI is doing a kind of a weird thing anyway, Richard. They have this, and I forget the operational name called
 
 [00:15:55] Richard C. Hoagland:  
 Operation Megiddo.

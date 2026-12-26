@@ -158,7 +158,7 @@ I wonder also, based upon what we stand by, what my company stands by in this re
 So somebody doesn't want us there looking.
 
 [00:13:11] Edward A. Dames:  
-It doesn't appear. It doesn't appear that they do. There were two really two key events that happened. One was the inadvertent electronic disabling of the spacecraft. In another separate event, something was fired. An actual something that simulated a meteorite hit was was one might think that an advanced civilization doesn't need to fire projectiles. They could use any number of various directed energy weapons, or but in in fact something was fired from another platform that simulated a meteor meteoroid, and it punctured went right through and physically destroyed the spacecraft. The coup de grace.
+It doesn't appear. It doesn't appear that they do. There were two really two key events that happened. One was the inadvertent electronic disabling of the spacecraft. In another separate event, something was fired. An actual something that simulated a meteorite hit was was one might think that an advanced civilization doesn't need to fire projectiles. They could use any number of various directed energy weapons, or but in fact something was fired from another platform that simulated a meteor meteoroid, and it punctured went right through and physically destroyed the spacecraft. The coup de grace.
 
 [00:13:52] Art Bell:  
 Well, yeah. Before anybody thinks you're crazy, in fact, there was that report. There was that final photograph. Something did they think hit that spacecraft? Something or another?
@@ -224,7 +224,7 @@ We make these reports available to the public now for a nominal price, and that 
 I see. All right. Just very briefly, because it is so important and You said to me during a previous interview that during your military years, you began as sort of a side look to pick up images of many babies dying and the jet stream coming down to the surface. And these were things that you just picked up during the military years and did not really concentrate on because they were not your assignment. So you you sort of dismissed them, which is understandable. You had a specific job to do. It must have been a disturbing vision to get then. Is that is there anything new on that? Have you looked further into that since we last talked? We
 
 [00:20:58] Edward A. Dames:  
-Have not, Art. We've been concentrating on one thing at a time, and it will be a while before we go into those subjects with as much detail as we we have, for instance, on this particular report. I I think that the reason that we're concentrating on real time events or near real time events is because there are physical observables involved. It's and this does two things. This this these incidents at Mars that are about to be in in a short period of time validated are very important things. These of the our relationship to others in the universe, and as a validation to to technical remote viewing, the techniques that we use in the company, and they're near real time. The events, the other events, are going to be are a little bit further out and not so real time. Although those the kinds of things that are happening now that fosters those catastrophes are available to any scientist who really turns their scrutiny in a general way to the to ecological problems at hand. It's only PSI TECH can do the work that we did vis-a-vis the Mars Phobos 2 loss. But any any good ecologist can come up with some of the same conclusions that we do vis-a-vis ecology. So we tend to concentrate on things where only technical remote viewing can solve the problem or provide pieces of the puzzle.
+Have not, Art. We've been concentrating on one thing at a time, and it will be a while before we go into those subjects with as much detail as we we have, for instance, on this particular report. I I think that the reason that we're concentrating on real time events or near real time events is because there are physical observables involved. It's and this does two things. This this these incidents at Mars that are about to be in a short period of time validated are very important things. These of the our relationship to others in the universe, and as a validation to to technical remote viewing, the techniques that we use in the company, and they're near real time. The events, the other events, are going to be are a little bit further out and not so real time. Although those the kinds of things that are happening now that fosters those catastrophes are available to any scientist who really turns their scrutiny in a general way to the to ecological problems at hand. It's only PSI TECH can do the work that we did vis-a-vis the Mars Phobos 2 loss. But any any good ecologist can come up with some of the same conclusions that we do vis-a-vis ecology. So we tend to concentrate on things where only technical remote viewing can solve the problem or provide pieces of the puzzle.
 
 [00:22:38] Art Bell:  
 All right, an irresistible target, and you had not done any work, and may still not have on it, would be Flight 800. It has everybody totally puzzled. No answers, no technical answers. They pull more wreckage every day. They've got quite a bit now. They have no idea yet what brought down this 747 aircraft, and there are you know equal weight theories given to mechanical failure, the possibility of a missile. As a matter of fact, I've got a photograph of something that might be one.
@@ -320,7 +320,7 @@ We pick the best viewers,
 Of course. What system is used for keeping the target unknown to the viewer during the training exercises,
 
 [00:31:33] Edward A. Dames:  
-We we choose random numbers that are associated with a target folder, and that's all that the trainees are provided with. Their unconscious is trained to do the work. In other words, we'll choose a target. For instance, I think a good example would be I was told by one of my officers that while I was in Europe, you you had somebody do an ESP exercise where they attempted to describe something that was in front of you.
+We choose random numbers that are associated with a target folder, and that's all that the trainees are provided with. Their unconscious is trained to do the work. In other words, we'll choose a target. For instance, I think a good example would be I was told by one of my officers that while I was in Europe, you you had somebody do an ESP exercise where they attempted to describe something that was in front of you.
 
 [00:32:05] Art Bell:  
 That's right.
@@ -401,10 +401,10 @@ Yes, Scott.
 And my question is, if something very disastrous is about to happen, would he inform us that it is going to happen, like within a week or a month or so?
 
 [00:40:41] Art Bell:  
-Good question. So, yes, in in a sense, you have already done that with respect to the mother's milk, the baby's dying, the jet stream coming down on deck. But if you saw something really near term, really disastrous, what would you do?
+Good question. So, yes, in a sense, you have already done that with respect to the mother's milk, the baby's dying, the jet stream coming down on deck. But if you saw something really near term, really disastrous, what would you do?
 
 [00:40:59] Edward A. Dames:  
-We would subject it to further study. We're not going to put anything on. My company is not going to put anything on the streets that we're not certain about. Otherwise, the public will lose their confidence in our in our work. We we have to be sure. Sometimes that may mean that we missed the boat. And that has occurred in the past. But we would have to be we'd have to be certain. Those are those are my requirement as president of the company.
+We would subject it to further study. We're not going to put anything on. My company is not going to put anything on the streets that we're not certain about. Otherwise, the public will lose their confidence in our in our work. We have to be sure. Sometimes that may mean that we missed the boat. And that has occurred in the past. But we would have to be we'd have to be certain. Those are those are my requirement as president of the company.
 
 [00:41:26] Art Bell:  
 I understand you've got to maintain the reputation of the company because that is everything that you are, and so when you say something, you've got to be very certain of it. Would you care to comment on anything that you knew about beforehand, but were hesitant or not sure enough to announce publicly, and then did occur?
@@ -491,7 +491,7 @@ Doesn't it? But that-that's the very bottom of the food chain, and in the in the
 For those who don't know, by the way, we are in the mid latitudes. For your reference, those of you who are listening in the U.S. We're in the mid latitudes, so that affects us. So a very serious environmental crisis ahead. Avertible? No, no.
 
 [00:47:21] Edward A. Dames:  
-Perhaps it may have been in the past. If we would have had the prescience and the foresight to, and even if we had the prescience and the foresight to predict what would would happen if we continued to abuse our environment, we we are not together as a as a group of nations enough to to agree to have prevented the problem. There's no. There would have been no remedial action that would have been practical. Do
+Perhaps it may have been in the past. If we would have had the prescience and the foresight to, and even if we had the prescience and the foresight to predict what would would happen if we continued to abuse our environment, we are not together as a as a group of nations enough to to agree to have prevented the problem. There's no. There would have been no remedial action that would have been practical. Do
 
 [00:47:51] Art Bell:  
 You have any idea when we pass the point of no return?
@@ -644,7 +644,7 @@ Paradise, California. All right. Let's say you had a top secret government proje
 Ah, interesting question.
 
 [01:00:30] Edward A. Dames:  
-There's no way to block it. There's there's no way to block it. There's plenty of ways to find out that they are doing that and what they know, but there isn't any way to block it. We actually ran into this in in the 70s when the Secret Service who who had gotten the whole of a Defense Intelligence Agency report on Soviet psychotronics, walked into our unit and asked if President Reagan was under any threat by a foreign government, Czechs or the Russians at that time psychotronically. What I did was order our team to turn our attention to hunting down other agencies like ourselves, other units like ourselves, and we. That's how we found our Russian counterparts that way. What we discovered was that even though they were training and attempting to stop hearts and do other things like that using minds, unsuccessfully, they were not doing that, but they were they were successful in gaining information the same way and similar fashion that our team was used. So we reported back to the Secret Service that President Reagan's life or physical well being was not being threatened, but that everything he was doing could be discerned. And they were very happy with that and went back home because that was not their particular concern about whether or not the secrets were being lost. They were worried about about the president's well being.
+There's no way to block it. There's there's no way to block it. There's plenty of ways to find out that they are doing that and what they know, but there isn't any way to block it. We actually ran into this in the 70s when the Secret Service who who had gotten the whole of a Defense Intelligence Agency report on Soviet psychotronics, walked into our unit and asked if President Reagan was under any threat by a foreign government, Czechs or the Russians at that time psychotronically. What I did was order our team to turn our attention to hunting down other agencies like ourselves, other units like ourselves, and we. That's how we found our Russian counterparts that way. What we discovered was that even though they were training and attempting to stop hearts and do other things like that using minds, unsuccessfully, they were not doing that, but they were they were successful in gaining information the same way and similar fashion that our team was used. So we reported back to the Secret Service that President Reagan's life or physical well being was not being threatened, but that everything he was doing could be discerned. And they were very happy with that and went back home because that was not their particular concern about whether or not the secrets were being lost. They were worried about about the president's well being.
 
 [01:02:00] Art Bell:  
 His physical well being, yes.
@@ -686,7 +686,7 @@ Knowledge. Could you could you restate that for me, please?
 Ah, what do you think happened with Flight 800? In view of the fact that 200 people, four of whom I heard say that they saw something that looked like a missile heading toward it right before it blew up.
 
 [01:03:31] Edward A. Dames:  
-When we use our techniques to investigate an event, we go into the problem absolutely unbiased. We did this with the Lockerbie Scotland accident, and our team was the one that that actually tracked down culprits in that in that event. What we we do not assume anything. We are totally objective, and that's the way we go into the problem. We let the unconscious sort out the problem for us. So I may have my own biases. For you, not it's pretty difficult not to have a bias when you see the kinds of photos that are up on, let's say, Art's website. But nevertheless, when we go into the problem as professional remote viewers, we we do not go in with a but with with any biases whatsoever about what may have happened. Could have been an altercation in the cabin. It could have been any number of things. Wind shear. We we have no preconceived concepts.
+When we use our techniques to investigate an event, we go into the problem absolutely unbiased. We did this with the Lockerbie Scotland accident, and our team was the one that that actually tracked down culprits in that in that event. What we we do not assume anything. We are totally objective, and that's the way we go into the problem. We let the unconscious sort out the problem for us. So I may have my own biases. For you, not it's pretty difficult not to have a bias when you see the kinds of photos that are up on, let's say, Art's website. But nevertheless, when we go into the problem as professional remote viewers, we do not go in with a but with with any biases whatsoever about what may have happened. Could have been an altercation in the cabin. It could have been any number of things. Wind shear. We we have no preconceived concepts.
 
 [01:04:26] Art Bell:  
 They're dangerous. They detract from what you do and how you do it, of course. So I can imagine you wouldn't want any preconceptions.
@@ -755,10 +755,10 @@ Canine.
 It was canine, and it mutated into the simian community. So that helps microbiologists and virologists, to some degree, to get an edge on on how, on the origin of the virus itself, the origin of the disease as an epidemic or pandemic, we've looked at also, and the although we're certain that it started in Africa, we are still not we we have not devoted enough work to see how the disease began in terms of epidemiological factor. Did it escape from a laboratory? Was it part of? You know, we just don't know. We know how it was distributed. It was distributed as a social disease, but we don't know its origin as a disease.
 
 [01:08:50] Art Bell:  
-All right. Well, another thing we don't really know about AIDS is how many are infected. They have guesses. They they really don't seem to know, and of course, AIDS hides for many, many, many, many years. So we're only guessing at how many are actually infected. Do you have any idea?
+All right. Well, another thing we don't really know about AIDS is how many are infected. They have guesses. They really don't seem to know, and of course, AIDS hides for many, many, many, many years. So we're only guessing at how many are actually infected. Do you have any idea?
 
 [01:09:09] Edward A. Dames:  
-No, I don't. We we spend most of our time looking at cures and things like that. Our our our free time in house, and that is one of our in house projects. And we're pursuing several aspects. We have to be careful when you do this, because if you're looking for a technology, let's say a technology in terms of a an antivirus or the sense against AIDS, you have to be careful where you are in time. If you go to if you're if you're focused on a cure for AIDS and you're two or three generations of microbiological technology out there, it doesn't do any good for the next two generations of AIDS victims, and so we have to bring the cure, the idea of cure, is closer to home. When we do that, we can discern several different positive avenues that are being pursued now. One of them is what appears to be kind of a decoy, another type of a sera, a sera, or or something that is circulates in the body that's injected and circulates in the body and somehow acts as a decoy. The AIDS essentially goes after the decoy rather than deteriorating cells in the body, and we're looking to see who is produce who is going to produce that because this this these people particular institute or person that is working on that tact, may not know that they have the answer. Do
+No, I don't. We spend most of our time looking at cures and things like that. Our our our free time in house, and that is one of our in house projects. And we're pursuing several aspects. We have to be careful when you do this, because if you're looking for a technology, let's say a technology in terms of a an antivirus or the sense against AIDS, you have to be careful where you are in time. If you go to if you're if you're focused on a cure for AIDS and you're two or three generations of microbiological technology out there, it doesn't do any good for the next two generations of AIDS victims, and so we have to bring the cure, the idea of cure, is closer to home. When we do that, we can discern several different positive avenues that are being pursued now. One of them is what appears to be kind of a decoy, another type of a sera, a sera, or or something that is circulates in the body that's injected and circulates in the body and somehow acts as a decoy. The AIDS essentially goes after the decoy rather than deteriorating cells in the body, and we're looking to see who is produce who is going to produce that because this this these people particular institute or person that is working on that tact, may not know that they have the answer. Do
 
 [01:10:36] Art Bell:  
 You have any idea how how far away we are from some positive news
@@ -788,7 +788,7 @@ Well, as I mentioned before, the first major earth changes are happening now, an
 If you if you were giving out advice to people, would you say store food, or is that just a useless short term thing to do in the larger scheme.
 
 [01:12:48] Edward A. Dames:  
-I think in the in the long term, storing food may not be the way to go. Although that certainly has survival value in in in terms of waiting out the storm until you can procure some more food, but rather finding ways to grow it oneself and in artificial conditions, privatized.
+I think in the in the long term, storing food may not be the way to go. Although that certainly has survival value in terms of waiting out the storm until you can procure some more food, but rather finding ways to grow it oneself and in artificial conditions, privatized.
 
 [01:13:11] Art Bell:  
 In other words, the old thing versus giving a fellow a fish or teaching him how to fish. If you can grow food, you may make it.
@@ -1082,7 +1082,7 @@ And I was wondering if either you or your guest had been listening to Paul Harve
 Well, you know what we're talking about, then, Major. I had not heard that story, but I take her on her word that Paul Harvey did report on it. That's an amazing story. Again, we come back to the. I think the Chupacabra. There is something out there, Major. There's
 
 [01:35:17] Edward A. Dames:  
-Something that that is that esoteric in nature. We we can pin it down. We'll take some work, but a report like this, that this is an actual event, would would be a very attractive thing for my company to do. This is the kind of enigma and the kind of serious event that we would turn our attention to. I would drop our ongoing Chupacabra work if this were a real event that police agencies could not solve.
+Something that that is that esoteric in nature. We can pin it down. We'll take some work, but a report like this, that this is an actual event, would would be a very attractive thing for my company to do. This is the kind of enigma and the kind of serious event that we would turn our attention to. I would drop our ongoing Chupacabra work if this were a real event that police agencies could not solve.
 
 [01:35:54] Unknown Speaker 3:  
 Wow.
@@ -1133,13 +1133,13 @@ It's extremely disturbing for me. It reminds me of the situation vis-a-vis clair
 What was Nostradamus doing?
 
 [01:39:40] Edward A. Dames:  
-I don't know what Nostradamus was doing in terms of Clairvoyant activity in terms of his mind, but we, my company is going to publish a series of reports, and I think you'll be very interested in that. Where we are, we're going to call that series of reports through his eyes, where we use modern technical remote viewing methods to take a look at the most controversial quatrains that Nostradamus put out cryptically to protect his own hide, of course. Sure, and put those in in twenty first century terms and see what he was really looking at. We we can do this fairly
+I don't know what Nostradamus was doing in terms of Clairvoyant activity in terms of his mind, but we, my company is going to publish a series of reports, and I think you'll be very interested in that. Where we are, we're going to call that series of reports through his eyes, where we use modern technical remote viewing methods to take a look at the most controversial quatrains that Nostradamus put out cryptically to protect his own hide, of course. Sure, and put those in twenty first century terms and see what he was really looking at. We can do this fairly
 
 [01:40:22] Art Bell:  
 Easily. Is there? We do live in a very different age, and you don't have to couch your results as he did in quatrains. However, are there dangers for you in this modern day and age? If not being burned at the stake physically, you can certainly be burned at the stake in the media.
 
 [01:40:43] Edward A. Dames:  
-Actually, I'm fairly used to that. But because of the replicability, the actual competence, fact that we have in our work and our ability to do things the right way, we can counteract any negative media because we can produce real results. Sure, we can demonstrate it for the camera. In fact, we're doing that with several documentaries. We're demonstrating for the camera that what the actuality and the validity of remote viewing work in the in the next year, of course, on things like the work that we're doing now will help to to support that. Yes, we we will continue to be burned. The vultures are hovering. This is an extremely controversial discipline that's ahead of its time in some ways, but but in other ways it's not. It's people who tend to criticize technical remote viewing are being left behind. There's too much support. There's too much truth in what's going on, and people are discerning it.
+Actually, I'm fairly used to that. But because of the replicability, the actual competence, fact that we have in our work and our ability to do things the right way, we can counteract any negative media because we can produce real results. Sure, we can demonstrate it for the camera. In fact, we're doing that with several documentaries. We're demonstrating for the camera that what the actuality and the validity of remote viewing work in the in the next year, of course, on things like the work that we're doing now will help to to support that. Yes, we will continue to be burned. The vultures are hovering. This is an extremely controversial discipline that's ahead of its time in some ways, but but in other ways it's not. It's people who tend to criticize technical remote viewing are being left behind. There's too much support. There's too much truth in what's going on, and people are discerning it.
 
 [01:41:47] Art Bell:  
 All right, Wildcard Line, you're on the air with Major Ed Dames.
@@ -1169,7 +1169,7 @@ Read the book.
 Yeah, okay. That particular working group, which was third or fourth hand information to Howard Blum. Yes, I was a member of that working group.
 
 [01:42:24] Caller 13 (Ron):  
-In in as far as being a member of that group, did you at any time or or have you verified the existence or validity of either the MJ12 group and or documents?
+In as far as being a member of that group, did you at any time or or have you verified the existence or validity of either the MJ12 group and or documents?
 
 [01:42:35] Edward A. Dames:  
 No, not as far as as we're concerned. What what we know to be true is this. the MJ12, the terms MJ12 and Aquarius, appeared to have been trapdoors. I think I've covered this story several times, so I'll go over it briefly again. Because of certain events that had occurred at Socorro in New Mexico in a nuclear nuclear weapon storage depot that dealt with unusual phenomena, UFO-related, the operations security officer, a colonel in the Air Force at the time, Air Force Office of Special Investigations, was tasked with coming up with answers to what had violated physical security of storage bunkers. Because civilian scientists were thought at the time to have more knowledge about UFO phenomena than military officers. Those particular operation, the security people had to go out on the streets and try to squeeze information, get obtain information about the about those events without giving away the fact that security had been compromised at Socorro. And so, certain things were invented. Certain documents were ginned up and released. Some of them were came in the form of MJ12 and Aquarius, where if someone spoke the words MJ12 and Aquarius on the phone, certain lights and bells and whistles would go off, and individuals would be followed and or observed to see if they had more information on what penetrated security.
@@ -1196,7 +1196,7 @@ I do have some assistance, maybe, on this. In my perusal on the web, can I menti
 Sure.
 
 [01:44:53] Caller 13 (Ron):  
-I ran across now. I don't know the validity of this, mean yay or nay, but there is reputedly and allegedly, Gray's having their own website, particularly ZetaTalk, Z E T A ZetaTalk dot com, and that site is extensive. In fact, it is so extensive you can order a book that is the HTML pages of the website and produce it your own convenience, or if you don't have a computer. But anyway, they concur, you know, in in line with everything that you said that you found, and there there their comments in as far as what that is is that they propose that the human consciousness is going or or the what have you is going to be changed into what they refer to as a fourth the fourth density, where we go from being individual persons to being a collective. You know, like like you mentioned yourself, the collective
+I ran across now. I don't know the validity of this, mean yay or nay, but there is reputedly and allegedly, Gray's having their own website, particularly ZetaTalk, Z E T A ZetaTalk dot com, and that site is extensive. In fact, it is so extensive you can order a book that is the HTML pages of the website and produce it your own convenience, or if you don't have a computer. But anyway, they concur, you know, in line with everything that you said that you found, and there there their comments in as far as what that is is that they propose that the human consciousness is going or or the what have you is going to be changed into what they refer to as a fourth the fourth density, where we go from being individual persons to being a collective. You know, like like you mentioned yourself, the collective
 
 [01:45:51] Art Bell:  
 Entity.
@@ -1259,7 +1259,7 @@ If you sent a searchlight up into a dark dimension, and the searchlight invite i
 I'm not surprised at your answer. I'm really not surprised. Please ask the major if he or his firm has ever targeted either of the following: Art's Parts, those parts delivered to me, and I well know you have, or the near death experience. Now let's forget about Art's Parts for a moment, and what about the near death experience?
 
 [01:51:00] Edward A. Dames:  
-We have not targeted that as a as an event. We we know a lot about that because there were a lot of background studies that went into the work we did in the military. I had to investigate many many different types. I was given carte blanche to investigate many many different areas of phenomenology and the occult.
+We have not targeted that as a as an event. We know a lot about that because there were a lot of background studies that went into the work we did in the military. I had to investigate many many different types. I was given carte blanche to investigate many many different areas of phenomenology and the occult.
 
 [01:51:19] Art Bell:  
 Have you looked at it enough to know that the near death experience is real?
@@ -1277,7 +1277,7 @@ This is CBC.
 Back now to PSI TECH's Major Ed Dames, Major. I was kind of joking around a minute ago, but then it occurred to me to ask you about remote viewing and health. In other words, there are people who claim to be healers. It would seem to me remote viewing might have a lot of application in diagnostics.
 
 [01:52:42] Edward A. Dames:  
-Indeed, it does. We we spend a lot of time doing that, both in the classroom and out of the classroom.
+Indeed, it does. We spend a lot of time doing that, both in the classroom and out of the classroom.
 
 [01:52:48] Art Bell:  
 Really. So you can actually look at somebody internally and determine where there is a problem. Are you led there automatically, or does it require on the part of the student or the viewer almost a medical knowledge?
@@ -1328,7 +1328,7 @@ Interesting little item for you, Major. I and I remembered what you said when I 
 It hasn't happened.
 
 [01:56:05] Art Bell:  
-Well, actually, it has happened, but in in my memory prior to that, it had not happened. There was a very great deal of damage in parts of Arizona, and it was due to 120 mile an hour winds, and when I heard that, I remembered what you said. Now, now somebody else writes: When the major was last on your show, you asked him what he saw regarding earth changes, earthquakes. There was a long pause before he answered. " Quote: Beyond all that, humans are more durable. We appear to undergo some changes." Then he expanded on the durability of future generations and stated, in terms of earth changes, only what my company stands by. In other words, high winds and other atmospheric, geological changes he previously discussed. It appeared to me from the major's long pause and comment regarding human durability that he was specifically sidestepping the earthquake question, Major.
+Well, actually, it has happened, but in my memory prior to that, it had not happened. There was a very great deal of damage in parts of Arizona, and it was due to 120 mile an hour winds, and when I heard that, I remembered what you said. Now, now somebody else writes: When the major was last on your show, you asked him what he saw regarding earth changes, earthquakes. There was a long pause before he answered. " Quote: Beyond all that, humans are more durable. We appear to undergo some changes." Then he expanded on the durability of future generations and stated, in terms of earth changes, only what my company stands by. In other words, high winds and other atmospheric, geological changes he previously discussed. It appeared to me from the major's long pause and comment regarding human durability that he was specifically sidestepping the earthquake question, Major.
 
 [01:57:04] Edward A. Dames:  
 That was not what I was pausing about in terms of human durability. The pause was because it appears that there's a genetic change in humans, and I don't know what the source of that genetic change is. That was the cause for pause in terms of earthquakes. We're not perceiving and describing anything that is outside of the norm. Yes, we get some big quakes here and there, but I think statistically, no no greater frequency and no greater magnitudes than we have
@@ -1403,7 +1403,7 @@ And we can walk into that specific person and say, "You have the answer to this 
 In other words, resources resources are important, and if you set your people to work, your company to work on a project, and you have no support for that, you are in essence doing charity work. Yeah, we're
 
 [02:02:56] Edward A. Dames:  
-Capacity constrained, sure, and we we do business like any other business, and there are very few corporate contracts that I will accept these days. Most of the time, as I've said in the past, in the earlier years of this company, I founded it in 1989, that we did a lot of corporate contracts. But now I almost insist that corporations send their chief scientists, engineers, or researchers to take the course of the problems are solved in house, and I send back a PSI TECH acting as a cadre. I send back trained professionals. But in some cases where we would anticipate a very important piece of work, for instance, a solution to the AIDS problem,
+Capacity constrained, sure, and we do business like any other business, and there are very few corporate contracts that I will accept these days. Most of the time, as I've said in the past, in the earlier years of this company, I founded it in 1989, that we did a lot of corporate contracts. But now I almost insist that corporations send their chief scientists, engineers, or researchers to take the course of the problems are solved in house, and I send back a PSI TECH acting as a cadre. I send back trained professionals. But in some cases where we would anticipate a very important piece of work, for instance, a solution to the AIDS problem,
 
 [02:03:41] Art Bell:  
 Yes,
@@ -1454,7 +1454,7 @@ One, how do you go about applying for his training? And number two, what is his 
 Good question. How do you go about applying to take your course?
 
 [02:06:00] Edward A. Dames:  
-We we will send out. People can either write us, email us, or write to P.O. Box three seven six two, Beverly Hills, California nine zero two one two. They can write us a letter stating that they would like information about training. We'll send them a training packet to describe what training is and application procedures.
+We will send out. People can either write us, email us, or write to P.O. Box three seven six two, Beverly Hills, California nine zero two one two. They can write us a letter stating that they would like information about training. We'll send them a training packet to describe what training is and application procedures.
 
 [02:06:27] Art Bell:  
 All right, that's
@@ -1484,7 +1484,7 @@ Correct.
 Okay. I'm sorry. I didn't mean to interrupt, but I have to do that, or people drive me crazy. So, continue.
 
 [02:07:12] Edward A. Dames:  
-Okay. Time. Time for us as material creatures appears to be linear. In that experience is memories. Experience appear to be important to us as creatures. Time in terms of remote viewing, technical remote viewing appears to drop out of the equation, and it appears to be sort of planar in nature. We could look at a person's life as a fixed type of a timeline and perceive lots of different events in that person's life concurrently, if you would. But that's a real short answer to a complex problem. We cover this in our lectures in in the course, and our ideas of time, even right now, our theoretical physicists are still not grasping the essence of time.
+Okay. Time. Time for us as material creatures appears to be linear. In that experience is memories. Experience appear to be important to us as creatures. Time in terms of remote viewing, technical remote viewing appears to drop out of the equation, and it appears to be sort of planar in nature. We could look at a person's life as a fixed type of a timeline and perceive lots of different events in that person's life concurrently, if you would. But that's a real short answer to a complex problem. We cover this in our lectures in the course, and our ideas of time, even right now, our theoretical physicists are still not grasping the essence of time.
 
 [02:08:11] Art Bell:  
 Really, must be an ultimate question for a remote viewer that look from the past to the present to the future-that must be a central question for you, the very nature of time itself, because you travel through it so frequently.
@@ -1538,7 +1538,7 @@ Not
 Not quite as right. Another generation of metallurgical technology ahead.
 
 [02:11:38] Art Bell:  
-Let me tell you, a very prestigious research lab undertook trying to duplicate what I have, and they they made something, but compared to what we've got, it was crude and not even close. so there you are. A little
+Let me tell you, a very prestigious research lab undertook trying to duplicate what I have, and they made something, but compared to what we've got, it was crude and not even close. so there you are. A little
 
 [02:12:02] Edward A. Dames:  
 Bit more time. That's
@@ -1682,7 +1682,7 @@ Lots of different bases, and you know, but nothing that, nothing akin to a hollo
 Right, fair answer. Art, after reading your guest's partial resume, which was contained, by the way, in our last newsletter, I'm left with a question. I too was among other agencies, a member of the Army Security Agency. In the process of my participation in these groups, I was required to put a signature to a document that affirmed that I would not divulge anything of a classified nature. This was under penalty of being a custodial guest of some federal detention center. As a proof of my participation, let me say my schooling in this organization was at a facility in Virginia. To further clarify, the first two words of this facility were Vint Hill. Whatever that is, this name should ring a bell for your guest. I've never known the government to declassify anything that has a valid use. So, my question for your guest is: if this procedure does indeed work, how do you get around the wording of the document that I know that he would have had to have signed?
 
 [02:20:40] Edward A. Dames:  
-Well, I remember Vint Hill Farms from my young days with ASA and NSA. So we we were in the same outfit when 30 years ago. How do I get around that? It's simply that this technique, the techniques that we evolved over many, many long years of hard work were about to be thrown out by the government because of controversy, and so I took the techniques and my commission and went into the civilian world with them. That's how I got around it. If the government is not going to use these for any reason, they're such that such a powerful tool. It's in my mind as great as as significant as the discovery of fire. I've said that before. I'll say it again. Or the rediscovery of fire. In this case, we may be resurrecting things that have come and gone any number of times, and I am not about to to to keep that in the hands of a Department of Defense or a small coterie of people or anybody else. It's going out on the streets.
+Well, I remember Vint Hill Farms from my young days with ASA and NSA. So we were in the same outfit when 30 years ago. How do I get around that? It's simply that this technique, the techniques that we evolved over many, many long years of hard work were about to be thrown out by the government because of controversy, and so I took the techniques and my commission and went into the civilian world with them. That's how I got around it. If the government is not going to use these for any reason, they're such that such a powerful tool. It's in my mind as great as as significant as the discovery of fire. I've said that before. I'll say it again. Or the rediscovery of fire. In this case, we may be resurrecting things that have come and gone any number of times, and I am not about to to to keep that in the hands of a Department of Defense or a small coterie of people or anybody else. It's going out on the streets.
 
 [02:21:47] Art Bell:  
 Are you are you at risk for that?

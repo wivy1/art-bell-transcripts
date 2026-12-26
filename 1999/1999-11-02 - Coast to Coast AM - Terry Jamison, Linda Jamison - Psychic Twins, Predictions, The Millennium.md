@@ -323,7 +323,7 @@ Hey, you missed my package. I imagine you left a day early. Did you get the cont
 Ah, no, but I imagine that it awaits me with the mail we're about to open.
 
 [00:37:05] Caller 5:  
-Ah, well, the contrail photo is in with the video package in the box, and I used to do a lot of photographs of concerts, and I missed your Gordon Lightfoot one, but I I sent you a couple of photos of them in their heyday, so you know, especially the Linda Ronstadt, you might enjoy.
+Ah, well, the contrail photo is in with the video package in the box, and I used to do a lot of photographs of concerts, and I missed your Gordon Lightfoot one, but I sent you a couple of photos of them in their heyday, so you know, especially the Linda Ronstadt, you might enjoy.
 
 [00:37:22] Art Bell:  
 Oh, I'm sure I will.
@@ -1142,7 +1142,7 @@ I think it certainly is a very important thing that we're twins because we can e
 Have you ever wondered though whether the information that you're gleaning is not coming through one of you and being telepathically transferred to the other.
 
 [01:26:22] Terry Jamison:  
-We've thought of that. That has occurred to us. One time we we conducted an experiment, and Linda followed me all around the kitchen for maybe 20 minutes, and she gave me seven directions telepathically, and I performed every single one of them correctly. So I know I'm a good receiver.
+We've thought of that. That has occurred to us. One time we conducted an experiment, and Linda followed me all around the kitchen for maybe 20 minutes, and she gave me seven directions telepathically, and I performed every single one of them correctly. So I know I'm a good receiver.
 
 [01:26:45] Art Bell:  
 Well, okay, then then what did you conclude from that?
@@ -1415,7 +1415,7 @@ Well, I don't know. I guess either one is good. In other words, is there? Do you
 I believe it's true.
 
 [01:40:47] Art Bell:  
-And is it, as they have said, so awful, whatever it is, that they they can't or won't relate it?
+And is it, as they have said, so awful, whatever it is, that they can't or won't relate it?
 
 [01:40:57] Caller 13 (Freddie):  
 I see. I do believe it's true. I believe it exists, and I believe it's in their possession. I don't see it happening.
@@ -1789,7 +1789,7 @@ It's Sitchin's work. he thinks that the human race originated from the visitatio
 I don't. I don't see that returning at all. Do you, Linda?
 
 [01:56:39] Linda Jamison:  
-No, I don't. I I know that Lyra was a planet that was thought to inhabit Earth, colonize Earth five times. I don't know if that's related, but I don't really see this tenth planet thing bearing out.
+No, I don't. I know that Lyra was a planet that was thought to inhabit Earth, colonize Earth five times. I don't know if that's related, but I don't really see this tenth planet thing bearing out.
 
 [01:56:55] Art Bell:  
 Mm-hmm. All right. Good. All we can do is ask. East of the Rockies, you're on the air with the Jamison twins. Hi.
@@ -2016,7 +2016,7 @@ I have a question, but I have something about the Miami Circle. Would they have 
 Well,
 
 [02:02:42] Art Bell:  
-That's actually, sir, that's a reaffirmation. They they already had done carbon dating that took it back 2,000 years.
+That's actually, sir, that's a reaffirmation. They already had done carbon dating that took it back 2,000 years.
 
 [02:02:49] Caller 25 (Jim):  
 Right. Well, and then they say that by today it will go beyond that even.
@@ -2564,7 +2564,7 @@ Well,
 It's kind of a big topic. I can't mention anything. But well, then
 
 [02:24:52] Art Bell:  
-I I can't help you.
+I can't help you.
 
 [02:24:53] Caller 33 (Joe):  
 Right. Also wanted to mention one other thing. I work at a bookstore.
@@ -2648,7 +2648,7 @@ And what do you think?
 Me, I think this is the only time in the in my entire life that I trust the federal government because they'll lock it up forever. I mean, I'm sorry, I don't trust them, but this is the one time because I love that land.
 
 [02:28:57] Art Bell:  
-All right. Well, I understand how you feel. Believe me, I I have a lot of land out by me that I don't want to see developed. It's BLM land, and I don't want to see encroachment, and I don't want to see it paved over, and I don't want to see it changed, but I temper that with an understanding that that is a view of somebody who has already developed his land. And so I have, you know, I have mixed thoughts about it. On the one hand, you want to see that which remains about you pristine, and on the other hand, you've got to consider the plight of those who wish to develop and get out and away from the city and, you know, develop some of the land that's out here. So, selfishly, I don't want to see it developed because I've already got mine. And I think that's pretty much the way everybody feels. They just don't say it. First time caller line, you're on the air. Hi.
+All right. Well, I understand how you feel. Believe me, I have a lot of land out by me that I don't want to see developed. It's BLM land, and I don't want to see encroachment, and I don't want to see it paved over, and I don't want to see it changed, but I temper that with an understanding that that is a view of somebody who has already developed his land. And so I have, you know, I have mixed thoughts about it. On the one hand, you want to see that which remains about you pristine, and on the other hand, you've got to consider the plight of those who wish to develop and get out and away from the city and, you know, develop some of the land that's out here. So, selfishly, I don't want to see it developed because I've already got mine. And I think that's pretty much the way everybody feels. They just don't say it. First time caller line, you're on the air. Hi.
 
 [02:29:55] Caller 35:  
 Hi, Mr. Bill.
@@ -2894,7 +2894,7 @@ Yes, I'm aware of that. They had a report that was there for a while, saying the
 Yeah, I thought it was weird that they were denying that, and I thought, plus they only found one body. Maybe they offloaded everybody there and sent an empty plane to New York, and then on.
 
 [02:43:00] Art Bell:  
-I I rather doubt that. Again, I think the Occam's Razor principle is operative here. Early in the day, I posted a Chicago Tribune story that I thought was right on the money, on my website, and then I thought that was rather confirmed by the CNN story indicating that there was a thrust reversal right up, and it was disabled. They said in Los Angeles. Now, you never know about these stories, but It would seem to me if the thrust reverser were deployed in mid-flight, it is one thing that could do exactly what occurred, and that is take an airplane at 33,000 feet, moving five hundred and fifty miles an hour or so, and send it straight down to the sea in 36 seconds. It would do that, but not too many other things in the world would. East of the Rockies, you're on the air. Hello.
+I rather doubt that. Again, I think the Occam's Razor principle is operative here. Early in the day, I posted a Chicago Tribune story that I thought was right on the money, on my website, and then I thought that was rather confirmed by the CNN story indicating that there was a thrust reversal right up, and it was disabled. They said in Los Angeles. Now, you never know about these stories, but It would seem to me if the thrust reverser were deployed in mid-flight, it is one thing that could do exactly what occurred, and that is take an airplane at 33,000 feet, moving five hundred and fifty miles an hour or so, and send it straight down to the sea in 36 seconds. It would do that, but not too many other things in the world would. East of the Rockies, you're on the air. Hello.
 
 [02:44:00] Caller 41 (Brian):  
 Hello. Hello. Hi. Hi. Is Arthur?
@@ -2990,7 +2990,7 @@ I'm not a.
 Well, how would they actually be able to tell? Like it's you. That's what I don't know. Well, he just kind of walked. He didn't flash a card. No, I know. Kind of walked
 
 [02:46:01] Art Bell:  
-Out. I know. I I guess I can see where you're coming from, but it sounds awfully convenient.
+Out. I know. I guess I can see where you're coming from, but it sounds awfully convenient.
 
 [02:46:10] Caller 41 (Brian):  
 Well, yeah, but the convenience is, you know, where's the balance between convenience and you'll be damned and go to hell if you do this, you

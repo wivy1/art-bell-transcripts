@@ -430,7 +430,7 @@ Well, you may have heard early in the program there was a lady who called from A
 Oh, I heard. Wait a minute.
 
 [00:14:50] Art Bell:  
-She she was worried about going to sleep. She wanted.
+She was worried about going to sleep. She wanted.
 
 [00:14:52] Dan Doty:  
 I believe she said she was a hundred miles south of it.

@@ -318,7 +318,7 @@ Do you think that the communications was one of the targets? In other words, tha
 No, my estimation is that this was strictly a political gesture, and that the real damage was was purely secondary. It was designed to demonstrate, and it certainly did effectively, that terrorism was no longer something that happened over there; it was something that did happen in the United States.
 
 [00:36:14] Art Bell:  
-Do you expect us to suffer more at the hands of the terrorists in in the next number of years?
+Do you expect us to suffer more at the hands of the terrorists in the next number of years?
 
 [00:36:22] John B. Alexander:  
 In my estimation, yes. I think terrorism is going to be a very cost effective way if you're an adversary. I think that Desert Storm was tremendously effective, but it also sent a message around the world that if you want to test us, you don't do it head to head.
@@ -479,7 +479,7 @@ Yeah. I've also seen it done, and I forget whether it was at Los Alamos or White
 Again, you can do this. The less air you have, the better. We estimated that at ground level. I used to work in one of my jobs in the chief of advanced systems concept. They had all of the directed energy systems that the army was working on at the time from a technology perspective. And we looked at lasers. We always wanted a laser weapon as an air defense system. I mean, that was going to be the ideal deep magazine you could dwell on planes and move it about quickly and whatnot. And it turns out that at about three kilometers, the amount of energy that is needed to push any further is starts rising almost exponentially. And it just got to where you couldn't do it if you're operating anywhere near sea level. Higher altitudes, you can get a little bit farther. That's why an airborne system, where you're above most of Earth's atmosphere, does make sense.
 
 [00:58:42] Art Bell:  
-What doesn't make sense to me is you tell me we can use lasers in space and make lateral shots at ICBMs. It might be, for example, in in the boost phase, and and bring them down. And we are not doing that, or at least publicly, we're not doing it.
+What doesn't make sense to me is you tell me we can use lasers in space and make lateral shots at ICBMs. It might be, for example, in the boost phase, and and bring them down. And we are not doing that, or at least publicly, we're not doing it.
 
 [00:59:04] John B. Alexander:  
 No, I think we are.
@@ -1496,7 +1496,7 @@ Interesting.
 Yes.
 
 [02:42:21] John B. Alexander:  
-Yeah. Tom actually got that from me, and as a matter of fact, the first raid in Debt of Honor is a total non-lethal weapons thing that we had. This I feed him stuff like that, and what he actually in using the light as he did there-that was at the an airport in Japan, and it was showing that the fallibility of non-lethal weapons because the plane crashes and over they blinded the pilot and he couldn't land. As far as pulsing, the problem with that is that you epileptic seizures, but predominantly in people who are predisposed. It's one of the problems you've had in discos and whatnot, where you have strobe lights. If you find people who've had EEGs and you see delta waves that are embedded in there, you can trigger them, but it's more. It gets back to the problem of using any system against people. They they will work on one person and not on the next.
+Yeah. Tom actually got that from me, and as a matter of fact, the first raid in Debt of Honor is a total non-lethal weapons thing that we had. This I feed him stuff like that, and what he actually in using the light as he did there-that was at the an airport in Japan, and it was showing that the fallibility of non-lethal weapons because the plane crashes and over they blinded the pilot and he couldn't land. As far as pulsing, the problem with that is that you epileptic seizures, but predominantly in people who are predisposed. It's one of the problems you've had in discos and whatnot, where you have strobe lights. If you find people who've had EEGs and you see delta waves that are embedded in there, you can trigger them, but it's more. It gets back to the problem of using any system against people. They will work on one person and not on the next.
 
 [02:43:29] Art Bell:  
 And presumably, if that was a weapon of choice, you wouldn't have pilots subject to epileptic seizure.
@@ -2255,7 +2255,7 @@ And I have a tip for.
 Okay.
 
 [03:18:29] Caller 24 (Robert):  
-Okay. If you put a 120 tape in the Reel-Talk, guess what? It drags. Yeah, they they they do not recommend it, but let me tell you this, Art: If you put it in a conventional tape player and fast wind it, okay, fast forward once, rewind, fast forward, rewind. Guess what?
+Okay. If you put a 120 tape in the Reel-Talk, guess what? It drags. Yeah, they do not recommend it, but let me tell you this, Art: If you put it in a conventional tape player and fast wind it, okay, fast forward once, rewind, fast forward, rewind. Guess what?
 
 [03:18:53] Art Bell:  
 It loosens up and then it plays okay?

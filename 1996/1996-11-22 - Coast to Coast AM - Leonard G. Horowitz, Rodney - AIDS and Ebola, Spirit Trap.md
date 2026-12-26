@@ -20,7 +20,7 @@ You are presently on the road, I take it-book signing or something?
 Yes, I'm speaking tomorrow, actually a Monday night at the. Let's see, where am I? Monday night at the Deep River Bookstore in West Hollywood, Santa Monica, Hollywood, California.
 
 [00:02:10] Art Bell:  
-I see. Well, at least it has dried up for you. It's been very wet through California in in my area. It's finally beginning to dry up a little. Doctor, what in the world got you interested in viruses? The tough one, tough ones, AIDS, Ebola, level four, I think they call them.
+I see. Well, at least it has dried up for you. It's been very wet through California in my area. It's finally beginning to dry up a little. Doctor, what in the world got you interested in viruses? The tough one, tough ones, AIDS, Ebola, level four, I think they call them.
 
 [00:02:27] Leonard G. Horowitz:  
 Yeah. Well, you remember the case of the Florida dentist who infected his patients with the AIDS virus? Of
@@ -515,7 +515,7 @@ There is a toll free number that people can call to get the book. It's one eight
 I know it has. It's a big book too, five hundred and sixty three pages hardback.
 
 [00:37:58] Leonard G. Horowitz:  
-Right, and you know we we produced it. It's a beautiful kind of library quality book.
+Right, and you know we produced it. It's a beautiful kind of library quality book.
 
 [00:38:03] Art Bell:  
 It absolutely is. Yes.
@@ -882,7 +882,7 @@ Of course, what you've got to do is prove at what level that that knowledge reac
 Well, you know what you should do: go out. If you're in New York, you can go out to your newsstands right now and you can get the New York Magazine, the title of which, the cover is " Bad Blood," and goes into how still to this very day New Yorkers are being contaminated like massively from the New York City Blood Bank, as well as they're shipping it overseas as well, and that the Vice President is still associated with that, or the Vice President of Chase Manhattan Bank is still virtually running that organization. That's in this week's New York Magazine.
 
 [01:10:56] Art Bell:  
-What can you tell me about Hepatitis C? I have an acquaintance who just found out that she she has Hepatitis C, and has apparently quite a bit of damage to her liver, and she believes that she acquired around 1970 before they, I guess, really had a good test for it, and it's spreading like crazy too, isn't it?
+What can you tell me about Hepatitis C? I have an acquaintance who just found out that she has Hepatitis C, and has apparently quite a bit of damage to her liver, and she believes that she acquired around 1970 before they, I guess, really had a good test for it, and it's spreading like crazy too, isn't it?
 
 [01:11:20] Leonard G. Horowitz:  
 Yes, yeah. All the hepatitis viruses are, are you know, coming about again. You know, here's the here's the story, history on hepatitis in the United States, hepatitis virus research, and this relates to the AIDS issue tremendously. And I'll now tell you how the vaccine that most plausibly brought AIDS to the world got contaminated.
@@ -1738,7 +1738,7 @@ Mean like a portable unit?
 Right. And by the way, I've never seen Ghostbusters. I rented Independence Day tonight, and didn't think about it until after I'd rented it that I should have got Ghostbusters. But I've never seen that.
 
 [02:04:17] Art Bell:  
-Well, yes, they they kept entities in a magnetic magnetically controlled field, and you're keeping the entity controlled with ultrasonic. I think it's ultrasonic. Right, right, right. And it just doesn't like them, or do you think it has more of an ability than even that? In other words, even though it wouldn't like these sounds, you would think to get free, it would just burst through if it had to. So there must be some greater factor controlling it.
+Well, yes, they kept entities in a magnetic magnetically controlled field, and you're keeping the entity controlled with ultrasonic. I think it's ultrasonic. Right, right, right. And it just doesn't like them, or do you think it has more of an ability than even that? In other words, even though it wouldn't like these sounds, you would think to get free, it would just burst through if it had to. So there must be some greater factor controlling it.
 
 [02:04:48] Rodney:  
 Well, I'll tell you what. In the email that I sent you, I told you three things that it has communicated to my wife. But it's done two more things since that. One of the things is that it said that it's not trapped; that it can leave on its own free will; that we could turn off the units. And I don't want to believe that.
@@ -2517,7 +2517,7 @@ Yeah.
 Funny thing happened to me. I was I was sitting here thinking it sounds to me like it might not really be a ghost. It might just be some old guy who's been sitting out trying to astrally. Asterly project, and he was just running around.
 
 [02:27:43] Art Bell:  
-I never thought of that. I never. In other words, somebody who went through sleep paralysis left his body. It could be Ed Dames. And got and got trapped in in in Rodney's little trap. Yep. And so there's somewhere there's a body sitting there waiting for it to be snapped back, and nothing snapping back.
+I never thought of that. I never. In other words, somebody who went through sleep paralysis left his body. It could be Ed Dames. And got and got trapped in Rodney's little trap. Yep. And so there's somewhere there's a body sitting there waiting for it to be snapped back, and nothing snapping back.
 
 [02:28:01] Caller 16 (Chuck):  
 I can imagine that poor soul.
@@ -2808,7 +2808,7 @@ Right? It's a gospel station. I see.
 I shouldn't laugh. All right,
 
 [02:34:42] Caller 18 (Randy):  
-And they go, they they can go through a house, and you know, several of the elders,
+And they go, they can go through a house, and you know, several of the elders,
 
 [02:34:47] Art Bell:  
 Yeah,
@@ -2838,7 +2838,7 @@ Right. Anyway, that's as best advice I can do. But I have actually seen petite w
 No, no offense, but living right there in Fort Smith, with all you've told me about the hanging judge and all the rest of it, you believe Rodney?
 
 [02:35:33] Caller 18 (Randy):  
-Oh, I believe Rodney. I'm at work right now, and I work about 200 yards from the graveyard. They they buried most of them. the people that were hanging, and it's just cold as everything in there, and you know the heater's
+Oh, I believe Rodney. I'm at work right now, and I work about 200 yards from the graveyard. They buried most of them. the people that were hanging, and it's just cold as everything in there, and you know the heater's
 
 [02:35:51] Art Bell:  
 Right. Well, thank you very much for the call. There's somebody right in your own hometown. Rodney certainly believes you. East of the Rockies, you're on the air with Rodney. Hello.
@@ -3242,7 +3242,7 @@ About thousand seven hundred before.
 All right, sir. But that may or may not relate to what. Well,
 
 [02:49:06] Caller 24:  
-Anyway, they they apparently were a blond, white people. They're related to the Finno-Uralic people. But my question now is, these this engineer alleges they did actually get a picture of these three spirits.
+Anyway, they apparently were a blond, white people. They're related to the Finno-Uralic people. But my question now is, these this engineer alleges they did actually get a picture of these three spirits.
 
 [02:49:19] Art Bell:  
 Cool.
@@ -3377,7 +3377,7 @@ Been to your show for about oh maybe a month now, not quite a month. A great sho
 Thank you.
 
 [02:54:04] Caller 26 (Mike):  
-I was going to tell Rodney one thing that I have the I have what's called a Pest Raider three. I have five of them in my house because we live in a low lying area and we have pests. You know, we did have constantly until I got these in. They work great. Mine send them out in two directions and they don't go through walls or anything like that. They they do bounce around and according to I got my manual right here and and it says it's safe on pets. We've got a little kitten named Pockets in here, and then had no effect on it. My question was, has he tried using a digital camera? We just got a digital camera recently, and I've been, you know, taking pictures like crazy. And on our printouts, you know, all of the kids have these like little fuzzy. It's strange. It sounds stupid, but they have these little fuzzy things around them. I guess what you'd call ears or something. But we took it to the shop to get fixed because obviously, you know, there's something wrong with it. They said there's absolutely nothing wrong with this thing. It doesn't do it on everybody, but I was thinking, you know, if by some really bizarre thing that that might be an aura, maybe he might try using a digital camera.
+I was going to tell Rodney one thing that I have the I have what's called a Pest Raider three. I have five of them in my house because we live in a low lying area and we have pests. You know, we did have constantly until I got these in. They work great. Mine send them out in two directions and they don't go through walls or anything like that. They do bounce around and according to I got my manual right here and and it says it's safe on pets. We've got a little kitten named Pockets in here, and then had no effect on it. My question was, has he tried using a digital camera? We just got a digital camera recently, and I've been, you know, taking pictures like crazy. And on our printouts, you know, all of the kids have these like little fuzzy. It's strange. It sounds stupid, but they have these little fuzzy things around them. I guess what you'd call ears or something. But we took it to the shop to get fixed because obviously, you know, there's something wrong with it. They said there's absolutely nothing wrong with this thing. It doesn't do it on everybody, but I was thinking, you know, if by some really bizarre thing that that might be an aura, maybe he might try using a digital camera.
 
 [02:55:17] Art Bell:  
 A digital camera. All right. Well, that's a good suggestion. Boy, We've had many. It's you know after listening to all the callers, it's like being between a rock and a hard place on this because half of them say you should set it free, and the other half say don't. You'll die in a car crash or your house will burn down or something.
@@ -3455,7 +3455,7 @@ Yes.
 Well, all right. Here's a good way to check it. Before you ever trapped this thing and turned the power on, that is, did you have the thermostat there when your wife was channeling this thing in?
 
 [02:57:55] Rodney:  
-No, because we didn't realize that it was cold at the time. Until she said that it was cold in in that area, we never thought there'd be a need to.
+No, because we didn't realize that it was cold at the time. Until she said that it was cold in that area, we never thought there'd be a need to.
 
 [02:58:03] Art Bell:  
 What What I'm asking is, did she sense that before you turned the power on?

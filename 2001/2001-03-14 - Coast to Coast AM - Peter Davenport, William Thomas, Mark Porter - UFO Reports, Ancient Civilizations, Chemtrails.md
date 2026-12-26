@@ -1248,7 +1248,7 @@ Will, uh, my stepfather was a flight training instructor, Pensacola NAS. I've be
 I take it you have seen them by now, right?
 
 [02:28:24] Caller 11 (John):  
-Yes, sir. I see them over Jacksonville all the time. They're like you said. They're not the normal trails. They seem to be forming an X. I've always been curious. I'm like you, Will and Art. I I tend to hope that the federal government wouldn't do anything intentionally to harm anyone. Although I think that with when you mention the aluminum, now I do know that they do use aluminum in the form of, I believe they call it chaff.
+Yes, sir. I see them over Jacksonville all the time. They're like you said. They're not the normal trails. They seem to be forming an X. I've always been curious. I'm like you, Will and Art. I tend to hope that the federal government wouldn't do anything intentionally to harm anyone. Although I think that with when you mention the aluminum, now I do know that they do use aluminum in the form of, I believe they call it chaff.
 
 [02:28:53] Art Bell:  
 Chaff. Chaff. Yes, radar chaff

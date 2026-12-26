@@ -379,7 +379,7 @@ Your mention of virus is exactly what what I'm afraid of. If they're if they're 
 It's well, that too is a good point. I mean, once it's too late, it's too late. Particularly if they have nothing, they can do about it.
 
 [00:38:16] Caller 6 (Derek):  
-Right. I mean, we were supposed to have won the war, or we're still in, we're still technically at war. But we left Saddam Hussein there. We backed out. We, you know, we we went in there and then we backed out and we left him. One of the main things the the United States was saying is we're going to take Saddam out. We're going to take him out. We're going to take him out. You know, we were adamant about it.
+Right. I mean, we were supposed to have won the war, or we're still in, we're still technically at war. But we left Saddam Hussein there. We backed out. We, you know, we went in there and then we backed out and we left him. One of the main things the the United States was saying is we're going to take Saddam out. We're going to take him out. We're going to take him out. You know, we were adamant about it.
 
 [00:38:37] Art Bell:  
 Well, look, let's use let's use a little logic here. We all know quite a bit about Saddam. You know, he has his relatives killed. That kind of he's that kind of guy, right? So we're in the middle of kicking his ass in the Gulf War, and we were really kicking.
@@ -4349,7 +4349,7 @@ I feel really compelled to clear up a couple of misconceptions about cloning.
 Okay.
 
 [03:33:16] Caller 87 (Tim):  
-What the scientists did was not create life. They took a zygote that was already created by a male and female sheep, and they just swapped out the DNA. So they didn't create the life itself. That was already created by whatever you believe creates life. They they merely took the life that was already created.
+What the scientists did was not create life. They took a zygote that was already created by a male and female sheep, and they just swapped out the DNA. So they didn't create the life itself. That was already created by whatever you believe creates life. They merely took the life that was already created.
 
 [03:33:37] Art Bell:  
 No, that can that can easily be argued. When when you're doing in vitro in vitro fertilization. you could argue, as you are now arguing, when you're able to actually take the DNA strands and put them in a blank slate, essentially, and clone, then you are creating life because.

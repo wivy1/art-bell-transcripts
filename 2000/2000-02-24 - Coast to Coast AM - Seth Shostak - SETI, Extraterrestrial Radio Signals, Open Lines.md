@@ -497,7 +497,7 @@ I'm forty three, and I'm married now, and I have I have two stepchildren. I have
 Well, congratulations! As I'll tell you, as difficult a time as modern medicine has with paranoid schizophrenia in terms of treating it, if you are doing anything at all that's working, then you're doing something that medical science is not having a lot of luck with otherwise.
 
 [00:36:40] Caller 5 (Wally):  
-Yeah, that's right. Well, you know, it's just it's something that this is hard to deal with. One thing is, you know, when when they talk about it on TV and so, I mean, a lot of people don't have a lot of sympathy for it. They they they don't understand it a lot. They seem to
+Yeah, that's right. Well, you know, it's just it's something that this is hard to deal with. One thing is, you know, when when they talk about it on TV and so, I mean, a lot of people don't have a lot of sympathy for it. They don't understand it a lot. They seem to
 
 [00:36:57] Art Bell:  
 Oh sure nobody understands it a lot. That's the point I was trying to make. Modern medical science doesn't really understand a very much about it, or let's put it this way: enough to in many cases actually successfully treat it. There are some really new, good new drugs they're trying, but it's a tough one. All right, so if you're having luck yourself, then you may be onto something. All right, in the next minutes, we're going to try to connect to Arecibo in Puerto Rico, and Seth Shostak, who directs the SETI program, it's really something. I'm going to go to Puerto Rico, and I am going to see that dish. I really want to stand there where Jodie Foster did in the movie and look at that dish and think about the world. That's something I'm going to do.
@@ -1022,7 +1022,7 @@ You've looked at 500 stars out of 500 billion.
 Yeah, that's about the size of it. So this is early days to say that.
 
 [01:13:59] Art Bell:  
-Yeah, it really is. It really is. And and how long have you been? In in in in in the more modern terms, since you've had good computers to look at multiple frequencies, how how long have we been looking? How many years?
+Yeah, it really is. It really is. And and how long have you been? In the more modern terms, since you've had good computers to look at multiple frequencies, how how long have we been looking? How many years?
 
 [01:14:15] Seth Shostak:  
 Well, the first modern experiment was done almost exactly 40 years ago by Frank Drake in West Virginia. But you know, the experiments keep getting better because they're largely based on developments in computer technology. It's kind of like you know that PC you've got on your desktop there is probably more powerful than all the previous PCs that have ever sat on that desktop, right?
@@ -1406,7 +1406,7 @@ To spend my time. I'm just a good love and rambling man. Hey, buddy, can you spa
 It is indeed, and Seth Shostak, who is talking to you from Arecibo in the control room, the very same Arecibo you saw in the movie Contact, and his partner has. Oh no, there she is. She's back in the photograph again because we've got a live webcam, actually a pair of them, SetiCam A A and SetiCam B, looking right at them as we conduct the interview tonight, which will resume in a moment. All right, once again the same discussion for a second. That is, everybody listening, nobody transmitting, and I play around on the six meter band too, and that has rare openings, but they happen. And everybody's sitting there listening, waiting for a signal, and save the occasional beacon that you can find that's on 24 hours, letting you know when the band really does open if you're lucky enough to hear it. You know, everybody's listening, and a lot of times when you'll transmit, you'll suddenly get an answer, but only because you transmitted.
 
 [01:41:00] Seth Shostak:  
-Well, all right. I think that that's a you know that's a that's a it's a pretty good argument for transmitting, and people have made that argument. They've also said that one of the advantages of making a deliberate transmission is that you might learn something about how to improve your receiving experiment because you'll know some of the problems involved in in building a transmitter that stays on for long periods of time, that has a lot of power, that's maybe directed at nearby stars,
+Well, all right. I think that that's a you know that's a that's a it's a pretty good argument for transmitting, and people have made that argument. They've also said that one of the advantages of making a deliberate transmission is that you might learn something about how to improve your receiving experiment because you'll know some of the problems involved in building a transmitter that stays on for long periods of time, that has a lot of power, that's maybe directed at nearby stars,
 
 [01:41:26] Art Bell:  
 Sure,
@@ -1745,7 +1745,7 @@ Well.
 It wouldn't be that much different than the movie. You'd have guys in there with guns.
 
 [01:59:05] Seth Shostak:  
-Yeah. Well, they they don't know the difficulties of the local roads. That's
+Yeah. Well, they don't know the difficulties of the local roads. That's
 
 [01:59:09] Art Bell:  
 For sure.

@@ -212,7 +212,7 @@ Right.
 [00:21:36] Richard Boylan:  
 Well, subsequent to that, 47 years later, the Air Force a couple Fridays ago, said that they lied the last 47 years, that it wasn't a balloon with a radar target dangling from the bottom of it. It was a balloon with a high-altitude particle sniffer hanging from the bottom of it to detect if the Russians had recently set off nuclear weapons tests. That's right. Two problems with that. Well, three actually.
 
-The first one is that several years ago, Air Force General DuBose went public and said that we, we concocted the weather balloon story to cover up the fact that we we had to get that disc and those dead bodies out of there. We need to buy time. We need money. Everybody crawling all over the place, so we put out the weather balloon story.
+The first one is that several years ago, Air Force General DuBose went public and said that we, we concocted the weather balloon story to cover up the fact that we had to get that disc and those dead bodies out of there. We need to buy time. We need money. Everybody crawling all over the place, so we put out the weather balloon story.
 
 The second problem with it is that, as I understand, the Russians did not begin atomic bomb testing until 1949, so it didn't make much sense to be setting up a detector for tests in 1947.
 
@@ -380,7 +380,7 @@ Yes, indeed.
 Good. Of all these 130 now cases that you've studied, is there any case that you would like to take the time to relay to us? You know, to give us some details on one that you find particularly intriguing.
 
 [00:43:50] Richard Boylan:  
-Sure, and I think I'll stick with one from one of the people who chose to go public in the book, so that they they already understand that it's okay to talk about their case.
+Sure, and I think I'll stick with one from one of the people who chose to go public in the book, so that they already understand that it's okay to talk about their case.
 
 One that really kind of strikes me is a fellow who was very typical, kind of a kid living in a rural area, and one day he was outside. There was kind of a cloud blowing up, and he thought maybe a windstorm or a rainstorm was going to happen. His mother called him to come out and see the beautiful clouds. His brother and his his two brothers and his father were in front of the TV set and didn't choose to move and come out there. But he went out with mother to see the sky, and then things began. Things began to get very strange and different. Wind began to swirl. Their dog began to act very erratic, and he noticed a lead-colored cylinder coming down out of the cloud. His mother became frantic at this and called him to come back to her. And he, of course, being a curious little boy, looked, looking and looking at the cylinder. He noticed mother had a look of dread on her, and all of a sudden, the cylinder came down very close to the ground, and there were four beings which floated up a long hill towards his mother and him. His mother turned to him in a utter state of fright and screamed for him to run, and and began to run herself, but being closed in on her, and and she kind of froze up and and floated her off behind their garage.
 
@@ -423,7 +423,7 @@ And then they - after that, they went a little farther up in the clearing, and h
 Wow.
 
 [00:54:27] Richard Boylan:  
-And his guess, what was going on? And his brother said, "You're being initiated." His brother had had previous ET contact. They were then surrounded by some several beings of 4 feet tall or slightly less size, who were dressed in hooded black robes with the put over their heads so that their faces were in the shadows. They they put their hands on his body, and he immediately was lifted up to the tops of the trees and kind of rotated around up in the air, and a kind of a giddy ride, if you will.
+And his guess, what was going on? And his brother said, "You're being initiated." His brother had had previous ET contact. They were then surrounded by some several beings of 4 feet tall or slightly less size, who were dressed in hooded black robes with the put over their heads so that their faces were in the shadows. They put their hands on his body, and he immediately was lifted up to the tops of the trees and kind of rotated around up in the air, and a kind of a giddy ride, if you will.
 
 This was a very straight-laced kind of guy. It's almost like the ETs were telling him, loosen up and kind of go with it.
 
@@ -463,13 +463,13 @@ That that they have some ability. Obviously, a telekinesis can move things that 
 
 And but these are rather commonplace among them, and they use these for the purpose of going around to different planets, in this case Earth, that are at an earlier stage of development, and helping them to make the transition through the awkward stage we're at now, where we're just bright enough to be dangerous to ourselves, that we've stumbled on nuclear power, we - and space travel, and we now have instant global communications and extremely powerful space-based weaponry. We could we could either move to the 21st century with an increasing mental and spiritual and cultural development to match our high-tech hardware, or we could blow ourselves up.
 
-And they would like to see us advance less materialistically, more with more mental and spiritual, cultural development, more concerned for the planet's ecology, more concerned for each other, not letting wars of decimation go on, not letting those kind of silent wars of mass famine going on. But but come together as a people. They they want to meet us, but they want to meet us as one human race, planet Earth, not a bunch of warring duchies and dukedoms and narrow-minded countries. They want to deal with us as Earthlings.
+And they would like to see us advance less materialistically, more with more mental and spiritual, cultural development, more concerned for the planet's ecology, more concerned for each other, not letting wars of decimation go on, not letting those kind of silent wars of mass famine going on. But but come together as a people. They want to meet us, but they want to meet us as one human race, planet Earth, not a bunch of warring duchies and dukedoms and narrow-minded countries. They want to deal with us as Earthlings.
 
 [01:00:08] Art Bell:  
 Your message to everybody in your book, and I guess whenever you talk on the subject, is that their visits here are either friendly or, at minimum, benign, not threatening, not something to be frightened of. You stick by that?
 
 [01:00:26] Richard Boylan:  
-Yes, yes. It's really clear to anybody who stops to think about it that if they were here for conquest, they they could have done that a long time ago, and certainly on a military science basis, it would have been smart for them to do it a long time ago.
+Yes, yes. It's really clear to anybody who stops to think about it that if they were here for conquest, they could have done that a long time ago, and certainly on a military science basis, it would have been smart for them to do it a long time ago.
 
 There is, in my view, substantial evidence going back into the archaeological record of extraterrestrial contact. I think many of your viewers are well aware of a number of researchers and writers who've talked about evidence in you know primitive cave paintings, rock drawings by the people showing people wearing helmets and the ancient traditions of Native Americans in this country, particularly Hopi and Sioux and so the Sioux traditions of star people coming down, the Aboriginals in Australia having a similar tradition, and so forth around the world.
 

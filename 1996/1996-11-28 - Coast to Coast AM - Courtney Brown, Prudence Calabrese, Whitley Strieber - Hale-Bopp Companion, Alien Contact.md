@@ -769,7 +769,7 @@ And and the first the first point is that the object is is spheroid, so it it's 
 Is there a way from the light that it is emitting to determine that it is artificial and not a star? In other words, is there any difference between the light being emitted by this object and that of a star?
 
 [01:11:55] Prudence Calabrese:  
-No, I am not sure what what exactly the light type is being emitted from this object. I don't have that information, but the fact that this object is moving with the comet would indicate that it's not a star because they they just don't move around like that.
+No, I am not sure what what exactly the light type is being emitted from this object. I don't have that information, but the fact that this object is moving with the comet would indicate that it's not a star because they just don't move around like that.
 
 [01:12:13] Art Bell:  
 It also is not moving precisely with the comet, is it?
@@ -805,7 +805,7 @@ Relation to the Earth, and at that at that point, you know, Hale-Bopp is still s
 123 million miles. Correct.
 
 [01:13:49] Prudence Calabrese:  
-Exactly. That that we wouldn't we we would be able to see it visually, but it wouldn't have that kind of effect on Earth. Now, we don't know if this object is going to disappear. it it sometimes is seen, sometimes it isn't seen. We we don't know if it's going to change its course all of a sudden and go somewhere else, or if it's going to come closer. and we we don't understand the complete nature of this object. It could be something that that breaks apart into multiple pieces as well. There are just so many unknowns that it it is just impossible to predict what this thing is going to do.
+Exactly. That that we wouldn't we we would be able to see it visually, but it wouldn't have that kind of effect on Earth. Now, we don't know if this object is going to disappear. it it sometimes is seen, sometimes it isn't seen. We don't know if it's going to change its course all of a sudden and go somewhere else, or if it's going to come closer. and we don't understand the complete nature of this object. It could be something that that breaks apart into multiple pieces as well. There are just so many unknowns that it it is just impossible to predict what this thing is going to do.
 
 [01:14:32] Art Bell:  
 All right, you are also a trained remote viewer. Aside from your scientific background, you're a trained remote viewer. Are you comfortable that this object has benign intentions?
@@ -1078,7 +1078,7 @@ All right, it's a good question. What will the nature of the press conference be
 Well, my my my feeling on that, and and and really, I have no way of knowing that for sure. But but if he decides, you know, for certain to come forward, a person of his credentials and stature would certainly, it would be CNN type of news. It certainly would be. This would be something that everyone would want to know because of his credentials and his background and the evidence that he's amassing at this point. So I would expect that if this press conference happens, as we we are really hoping that it does, that that it will be big news and you won't miss it. Now,
 
 [01:35:31] Caller 3:  
-If if the if the comet comes close enough in in April, is I guess would the networks cover it more towards then or
+If if the if the comet comes close enough in April, is I guess would the networks cover it more towards then or
 
 [01:35:43] Art Bell:  
 Oh, with regard to the the coverage of the comet, there's absolutely no question. In March and April of '97, there's going to be aside from everything else, all the news you're hearing this morning. The coverage of the comet will be intense in that time period. Correct, Prudence?
@@ -1246,10 +1246,10 @@ All right. Here are several good questions by fax from Jeff in Burbank, Californ
 Absolutely. Most likely, the government already knows who this fellow is. It's no secret in some astronomical circles who he is.
 
 [01:46:20] Art Bell:  
-Exactly. And the audience needs to know, Prudence, that everybody involved-myself, yourself, Professor Brown, Whitley-we're all honoring, and we we really must honor our word to this man to keep our mouths shut through, at least next week, while he talks to his family. There is a moral imperative, and I think that is the one.
+Exactly. And the audience needs to know, Prudence, that everybody involved-myself, yourself, Professor Brown, Whitley-we're all honoring, and we really must honor our word to this man to keep our mouths shut through, at least next week, while he talks to his family. There is a moral imperative, and I think that is the one.
 
 [01:46:43] Prudence Calabrese:  
-Absolutely, because we don't know, what what group would be interested in silencing him. We don't know who would try to discredit him or debunk him. So we we need to leave it completely up to him whether or not he wants to go through what would be quite a grueling experience.
+Absolutely, because we don't know, what what group would be interested in silencing him. We don't know who would try to discredit him or debunk him. So we need to leave it completely up to him whether or not he wants to go through what would be quite a grueling experience.
 
 [01:47:06] Art Bell:  
 Prudence of the time that we have been observing this companion, or or more accurately, people in major universes in major universities, have how long has it been observable? Can you tell us?
@@ -1608,7 +1608,7 @@ No, I've written about plenty of negative encounters, and I think that I think o
 All right. Well, that's speaking to the great masses out there. What do you think our government's position? And we have the most powerful government on the face of the earth with the most powerful weapons. What do you think our government's reaction to this is, or will be?
 
 [02:20:03] Whitley Strieber:  
-Well, it's very clear that there's been a lot of secrecy. That a whole a whole system of secrecy has evolved around this, supported by a culture of denial that has been been promoted from within by propaganda experts and so forth, and it's been very very unfortunate. I think the best thing to do is just to try to forget that. That mistake was made. It's a it's a it's a it's a it's a fossil of the Cold War at this point. It still goes on because people are afraid in the government of admitting how much money was spent and how how little came out of that expenditure, and the fact that they lied to the public for years and years. They're afraid to admit all that thing, that kind of thing. But, the same time, it looks like we now got something four or five times the size of the Earth coming into our solar system. I think they should just, we we should go back to the policy drawing boards on this thing.
+Well, it's very clear that there's been a lot of secrecy. That a whole a whole system of secrecy has evolved around this, supported by a culture of denial that has been been promoted from within by propaganda experts and so forth, and it's been very very unfortunate. I think the best thing to do is just to try to forget that. That mistake was made. It's a it's a it's a it's a it's a fossil of the Cold War at this point. It still goes on because people are afraid in the government of admitting how much money was spent and how how little came out of that expenditure, and the fact that they lied to the public for years and years. They're afraid to admit all that thing, that kind of thing. But, the same time, it looks like we now got something four or five times the size of the Earth coming into our solar system. I think they should just, we should go back to the policy drawing boards on this thing.
 
 [02:21:14] Art Bell:  
 All right. On that note, hold up, relax for a minute, Whitley. We're going to take a break. It's the bottom of the hour. My guest is Whitley Strieber. And there will be more, on this momentous evening. I'm Art Bell, and you're listening to the American CBC Radio Network. Stay right where you are.
@@ -1704,7 +1704,7 @@ Yeah, and I'll tell you why.
 All right,
 
 [02:33:02] Whitley Strieber:  
-We don't know. First of all, we don't know what the object is. It could be a starship filled with filled with creatures, and they and and and they could be coming in great droves. I know that Peter Davenport of the UFO Hotline, the UFO Sighting Center, told me just yesterday that he's having absolutely a wave of sightings being reported worldwide since November the fifteenth, and I noticed that from Southern Florida up into the Atlantic to Europe and the Pyrenees, there have been all kinds of aerial explosions heard. There are meteoric events taking place. There's activity, UFO activity, building up again in Mexico. There's been a huge wave of UFO sightings in Australia. There has been now a big UFO scene and videoed in in Korea. This is probably the most extensive period of UFO sightings in history taking place right now since November the fifteenth.
+We don't know. First of all, we don't know what the object is. It could be a starship filled with filled with creatures, and they and and and they could be coming in great droves. I know that Peter Davenport of the UFO Hotline, the UFO Sighting Center, told me just yesterday that he's having absolutely a wave of sightings being reported worldwide since November the fifteenth, and I noticed that from Southern Florida up into the Atlantic to Europe and the Pyrenees, there have been all kinds of aerial explosions heard. There are meteoric events taking place. There's activity, UFO activity, building up again in Mexico. There's been a huge wave of UFO sightings in Australia. There has been now a big UFO scene and videoed in Korea. This is probably the most extensive period of UFO sightings in history taking place right now since November the fifteenth.
 
 [02:34:08] Art Bell:  
 How about your sense, Whitley? Your personal sense? We talked on the phone privately before the program. We both express the same sense, strong sense that something big is about to happen.
@@ -1941,7 +1941,7 @@ My name is Sid. I live in Oklahoma City.
 All right.
 
 [02:57:25] Caller 12 (Sid):  
-And Whitley, I just wanted to relate a story that I called the other night and told Art a little bit about this. When I was a kid, I was 11 years old, and I had a very vivid experience where I was taken and shown all kinds of things about what's happening with the UFOs? And they said that that aliens brought us here in in a big ship like this, and that there may be a time in the future that they'd be coming to pick us back up. And
+And Whitley, I just wanted to relate a story that I called the other night and told Art a little bit about this. When I was a kid, I was 11 years old, and I had a very vivid experience where I was taken and shown all kinds of things about what's happening with the UFOs? And they said that that aliens brought us here in a big ship like this, and that there may be a time in the future that they'd be coming to pick us back up. And
 
 [02:57:56] Whitley Strieber:  
 Oh my, the abduction to end all abductions. Yeah. Well, let me tell you this. I was talking with one of the actually was a physicist about this this afternoon, and we were speculating about if if it's if it's four times the size of the Earth, and it's a Dyson sphere, which means a gigantic sphere with all of the all of the planetary surfaces on the inside. Something that's been created, built.
@@ -2025,7 +2025,7 @@ They're part of our soul. Yeah,
 Exactly.
 
 [03:06:26] Art Bell:  
-Part of what we are. And if this change comes about, then of course there will be a change in the arts, in in what is reflected from us. Sure. Yes. All right. West of the Rockies. You're on the air with Whitley Strieber and Art Bell. Hi.
+Part of what we are. And if this change comes about, then of course there will be a change in the arts, in what is reflected from us. Sure. Yes. All right. West of the Rockies. You're on the air with Whitley Strieber and Art Bell. Hi.
 
 [03:06:39] Caller 14 (Andy):  
 Hello, Art. Hi. My name is Andy. I'm from Pasco. I called a while ago, and I got cut off on the radio because my idiot buddies wouldn't turn it off.

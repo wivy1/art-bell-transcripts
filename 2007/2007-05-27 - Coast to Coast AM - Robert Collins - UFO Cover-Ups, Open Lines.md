@@ -51,7 +51,7 @@ Okay.
 All right, I just have two things for you, real quick. One, when Asia Rayne makes her way to you, make sure you get plenty of sleep this week.
 
 [00:16:45] Art Bell:  
-Well, you know what we're going to do? We're on this, you know, because of the work I do, we're on a stay up late, get up late kind of deal, and we've got to get up at eight o'clock on Friday morning to go in and do all this, and then, of course, obviously once Asia Rayne gets home, we're going to be up all the time. So I I take a lot of meaning from what you say.
+Well, you know what we're going to do? We're on this, you know, because of the work I do, we're on a stay up late, get up late kind of deal, and we've got to get up at eight o'clock on Friday morning to go in and do all this, and then, of course, obviously once Asia Rayne gets home, we're going to be up all the time. So I take a lot of meaning from what you say.
 
 [00:17:09] Caller 2 (Mike):  
 Yeah, I had all the warning in the world, never thought twice about it, but once my son was here, look out.
@@ -522,7 +522,7 @@ Right.
 So there was another incident, and then you tried to confirm these, and I'll be very interested in what you did. So, what is the other one?
 
 [00:46:13] Robert Collins:  
-Well, according to what he said, there is a compound on Sandia Base that back in the early 60s that was used to do chemical testing on animals, and it's right across the street from where Lovelace is today. If you go down to Sandia Base, if you get on the base, on the south end of the base, there's an this called the Lovelace Institute, and they do they do testing on animals. You can hear the dogs barking in the back of the compound, so they they test on dogs too. The back in '64, they were doing testing on horses and monkeys and other exotic or different types. I don't remember all the different types of animals, but Ernie and his friend Bob was in this compound, and according to what he told me, they were doing chemical testing on alien body parts, radiation testing.
+Well, according to what he said, there is a compound on Sandia Base that back in the early 60s that was used to do chemical testing on animals, and it's right across the street from where Lovelace is today. If you go down to Sandia Base, if you get on the base, on the south end of the base, there's an this called the Lovelace Institute, and they do they do testing on animals. You can hear the dogs barking in the back of the compound, so they test on dogs too. The back in '64, they were doing testing on horses and monkeys and other exotic or different types. I don't remember all the different types of animals, but Ernie and his friend Bob was in this compound, and according to what he told me, they were doing chemical testing on alien body parts, radiation testing.
 
 [00:47:08] Art Bell:  
 My God!
@@ -1194,7 +1194,7 @@ Maybe you have an answer.
 I believe it's in the it's in a section called Group C at NSA.
 
 [01:24:07] Art Bell:  
-Okay, maybe you have an answer for this, Robert. But if we had all of this reverse engineered technology, some of it, no doubt, applicable to weaponry, we'd be using it to protect our young men and women in in Iraq. And if we're not, why not?
+Okay, maybe you have an answer for this, Robert. But if we had all of this reverse engineered technology, some of it, no doubt, applicable to weaponry, we'd be using it to protect our young men and women in Iraq. And if we're not, why not?
 
 [01:24:24] Robert Collins:  
 Because what the sources or the scientists at Los Alamos tell me, you know, and they tell me indirectly, of course, because to protect themselves, is that the materials they're having a real tough time with materials on the craft because the materials are not we can't make any material on this planet that would match anything on these craft. And the second problem is they can't properly configure the propulsion system so that the craft are stable. In other words, the ones that we make, we have we have ones that do fly. They call them ARVs. They repeatedly have stability problems with them and they crash. Been having those problems for over some roughly since 19 I believe 1956 up to the present, where everything they've tried didn't succeed. And what I was told is that we had to go back to the drawing board and learn the alien physics, and that's what the sources are telling me.
@@ -1203,7 +1203,7 @@ Because what the sources or the scientists at Los Alamos tell me, you know, and 
 Is there anything about the alien physics that differ is can be differentiated and explained from what we understand as our world's physics?
 
 [01:25:42] Robert Collins:  
-Well, it's just like looking at that crystal rectangle, and what I briefly described there with the crystal rectangle. Our scientists don't understand that. That's again, that's covered in the documents in the book. And so they, what they do with these kind of things is they they go as far with them as they can. They test them. This crystal rectangle was was flown on shuttle missions and brought to the space station before the Columbia disaster. And we don't know if the Columbia had one of these crystal rectangles because there's more than one. There's a couple of them, and they use them to obviously they from the testing they've done they they give tremendous power output and it can there's no power limit as to what as far as the demand is concerned.
+Well, it's just like looking at that crystal rectangle, and what I briefly described there with the crystal rectangle. Our scientists don't understand that. That's again, that's covered in the documents in the book. And so they, what they do with these kind of things is they go as far with them as they can. They test them. This crystal rectangle was was flown on shuttle missions and brought to the space station before the Columbia disaster. And we don't know if the Columbia had one of these crystal rectangles because there's more than one. There's a couple of them, and they use them to obviously they from the testing they've done they they give tremendous power output and it can there's no power limit as to what as far as the demand is concerned.
 
 [01:26:34] Art Bell:  
 Crystal rectangles. I didn't know a thing about them. So
@@ -2301,7 +2301,7 @@ Yeah. Well, this surprised me, and this is around the time I started listening t
 Oh, I know it well.
 
 [02:23:19] Caller 36 (Sandra):  
-It was two days after 9/11. Now, I work, and for 20 years, I have worked as a professional psychic and medium, and it runs in my family. So this caught me by surprise. There was an announcement on WTAM. It was probably a little bit before 1 p.m. Eastern, and I heard it in the car radio, where they said if there are any psychics, remote viewers, mediums, they they had a list of categories, and they said if there is anyone with these abilities who who would think they can help us with information about this, and they're referring to 9/11, would you please call the local office of your FBI. They specified FBI. Now, if you remember the atmosphere around nine eleven,
+It was two days after 9/11. Now, I work, and for 20 years, I have worked as a professional psychic and medium, and it runs in my family. So this caught me by surprise. There was an announcement on WTAM. It was probably a little bit before 1 p.m. Eastern, and I heard it in the car radio, where they said if there are any psychics, remote viewers, mediums, they had a list of categories, and they said if there is anyone with these abilities who who would think they can help us with information about this, and they're referring to 9/11, would you please call the local office of your FBI. They specified FBI. Now, if you remember the atmosphere around nine eleven,
 
 [02:24:05] Art Bell:  
 Oh yeah, that's very well.

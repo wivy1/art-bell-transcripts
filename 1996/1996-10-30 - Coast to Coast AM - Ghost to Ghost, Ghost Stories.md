@@ -1938,7 +1938,7 @@ Now through time, I tried to communicate with him and find out. I did not do any
 Sure, is that when he disappeared?
 
 [01:41:48] Caller 20:  
-He never did. We we moved out of the place, but he communicated with us until the time we moved, and he told me he was killed in a fire in the home. I said, "Well, where was this fire supposed to be?"
+He never did. We moved out of the place, but he communicated with us until the time we moved, and he told me he was killed in a fire in the home. I said, "Well, where was this fire supposed to be?"
 
 [01:42:02] Art Bell:  
 And you never researched it?
@@ -1988,7 +1988,7 @@ And my friend Conrad is making notes on a pad of paper, and I was sitting there,
 
 Well, then Conrad got a weird feeling. We went back to the truck. The girls were sitting there, kind of shook up, and then Conrad went and sat in that chair, and he had the papers still in his hand, and he started writing, and he wrote three pages of what would look like, at the time I thought like maybe kind of Chinese, and then later I found out it looks like what the Lakota Sioux writing used to look like, and we don't know what it was going on.
 
-We we knew there was a spirit there or something, and I says, "You know, let's get out of here," and so we started picking up our stuff and putting in the truck, and Conrad's wife, who was slight in stature, all of a sudden jumped out of the truck and was standing there like she was a man. Big, her arms flexed out to her side, and her voice came out in this low voice. And she started talking to us in English. And I don't remember everything that she said because we talked to this spirit that was coming through Barbara for a long time. But basically, what we found out was there was a hunting party of Indians up in this Box Canyon.
+We knew there was a spirit there or something, and I says, "You know, let's get out of here," and so we started picking up our stuff and putting in the truck, and Conrad's wife, who was slight in stature, all of a sudden jumped out of the truck and was standing there like she was a man. Big, her arms flexed out to her side, and her voice came out in this low voice. And she started talking to us in English. And I don't remember everything that she said because we talked to this spirit that was coming through Barbara for a long time. But basically, what we found out was there was a hunting party of Indians up in this Box Canyon.
 
 [01:46:10] Art Bell:  
 Yes.
@@ -3492,7 +3492,7 @@ You mean right before her eyes?
 [02:52:16] Caller 39 (Marcy):  
 Right.
 
-And later on she found out that the woman had had a priest come in. She she never babysat for them again. She told them she's never going to babysit again. A priest had come into the house and blessed the house. Tried to rid it of the evil spirit, and there was a Ouija board involved. The woman threw it out the door, but eventually the house became abandoned and no one had lived in it for, I would say, about 10 years.
+And later on she found out that the woman had had a priest come in. She never babysat for them again. She told them she's never going to babysit again. A priest had come into the house and blessed the house. Tried to rid it of the evil spirit, and there was a Ouija board involved. The woman threw it out the door, but eventually the house became abandoned and no one had lived in it for, I would say, about 10 years.
 
 [02:52:43] Art Bell:  
 Story of the babysitter. All right, thank you, dear. From Juneau, Alaska. That's the capital, by the way, of Alaska. You can only get to it by air or water. Did you know that about Juneau and Alaska? I'm Art Bell, and this is CBC.

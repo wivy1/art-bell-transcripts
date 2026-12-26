@@ -527,7 +527,7 @@ Actually, I would say that probably 90% or even more of the photographs or even 
 Yeah, about 99% you can explain as either hoaxes or natural phenomena that people are misinterpreting.
 
 [01:03:43] Art Bell:  
-All right, What about that 1%? What about let's see? How can I explain this to you? I I have had a very close experience with an unidentified flying object, a triangle. I was with my wife so close I could have thrown a rock at this thing. I mean, it just silently floated above my head. It was very large, a triangle, and just floated out across the valley. Now, we may well have anti-gravity technology. We may have noise masking technology, but I must tell you, gentlemen, that short of that, what I saw was completely inexplicable, and it was not a trick of light and shadow. I assure you.
+All right, What about that 1%? What about let's see? How can I explain this to you? I have had a very close experience with an unidentified flying object, a triangle. I was with my wife so close I could have thrown a rock at this thing. I mean, it just silently floated above my head. It was very large, a triangle, and just floated out across the valley. Now, we may well have anti-gravity technology. We may have noise masking technology, but I must tell you, gentlemen, that short of that, what I saw was completely inexplicable, and it was not a trick of light and shadow. I assure you.
 
 [01:04:32] Hugh Ross:  
 Well, I have to know such things as the date, time, and place that you saw the thing, whether other observers saw the event as well. You know, that's the kind of data you need to really help identify or say, wait a minute, this is in that 1% category.

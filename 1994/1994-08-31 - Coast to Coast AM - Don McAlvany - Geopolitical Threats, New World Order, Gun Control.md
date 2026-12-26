@@ -156,7 +156,7 @@ Oh, incredibly, incredibly, it was accelerating incredibly with George Bush. But
 Yes.
 
 [00:19:50] Don McAlvany:  
-Clinton is simply continuing it. But Clinton is a radical socialist, and everyone has sold Bill Clinton short. While everybody looks at Whitewater and the Vince Foster murder, and I believe it was a murder, and you know all the shenanigans and all the things, and and they they always count Bill Clinton out, and you know Bill Clinton is down for the count, and then miraculously Bill Clinton comes jumping back up, and you know and scores another victory.
+Clinton is simply continuing it. But Clinton is a radical socialist, and everyone has sold Bill Clinton short. While everybody looks at Whitewater and the Vince Foster murder, and I believe it was a murder, and you know all the shenanigans and all the things, and and they always count Bill Clinton out, and you know Bill Clinton is down for the count, and then miraculously Bill Clinton comes jumping back up, and you know and scores another victory.
 
 [00:20:17] Art Bell:  
 Most recently with the crime bill, which I want to talk to you about.
@@ -236,7 +236,7 @@ Well, one view of the UN is that they have been very, very ineffectual in almost
 [00:28:46] Don McAlvany:  
 Yes and no. I think what you have said is essentially true. From about 1945 until maybe three or four years ago, you know, the genesis of the UN was it was basically put together by leftist globalists. Alger Hiss was our representative. He turned out to be a Soviet spy. He was the Under Secretary of State. So was Harry Dexter White, Under Secretary of Treasury. They put together this thing out in 1945 in San Francisco. Hiss was the Under Secretary General for the Formation Committee. He sets up sixty-six agencies, staffs them with five hundred of his own handpicked people. We find out a few years later he's been a Soviet spy the entire time.
 
-The United Nations was geared to be a vehicle for world government. They they set up an agreement, a side agreement, that every commander of every military operation, the UN would always be always be a Russian general officer, and that's why the ChiComs, the North Koreans, always knew what MacArthur was going to do in Korea before our troops did because it was being fed back through Russia. And so this thing has stirred the pot, and it's been kind of a Trojan horse. But as you say, a very ineffectual Trojan horse. Well, look at look at East River.
+The United Nations was geared to be a vehicle for world government. They set up an agreement, a side agreement, that every commander of every military operation, the UN would always be always be a Russian general officer, and that's why the ChiComs, the North Koreans, always knew what MacArthur was going to do in Korea before our troops did because it was being fed back through Russia. And so this thing has stirred the pot, and it's been kind of a Trojan horse. But as you say, a very ineffectual Trojan horse. Well, look at look at East River.
 
 [00:29:59] Art Bell:  
 Yeah, look at Somalia. I mean, the UN finally got themselves in big trouble in Somalia. They were doing the whole wrong approach. They were with the way they were trying to get things done. Finally, we had a big incident. Clinton had to back away, and even appeared for a time to be angry at what the UN was doing, and sort of threatened to do everything unilaterally.
@@ -602,7 +602,7 @@ If you could get out of- now, I'm speaking to a lot of people in a lot of cities
 [01:10:06] Don McAlvany:  
 Yeah, I I certainly would. Let me tell you what I did a few years ago. I had a I had my precious metals company and my in my publishing company in Denver. I really began to get nervous. I mean, the crime, the gang warfare, the you know, it was just you know, it was getting bad. And as you know, 90% of Americans live in major cities, and that's where the the New World Order is going to try to control them. It's going to be easier to bottle up and control people in the cities. Much harder in the countryside.
 
-So I bit the bullet and I moved about 50 miles out of Denver. I moved out in the country. I wasn't that far out. I commuted. It took me about forty-five minutes to an hour, depending on traffic, to get into town. I drive kind of fast, and and and. But we we got 10 acres. I cut my I cut my real estate buster my mortgage payment by probably 60% because real estate was cheaper in the country, and I got a smaller house. I didn't need as big a house, so I still had a mortgage, but I you know I cut it way down. You know, my kids were able to get horses. When I lived in town, I couldn't let my kids play in the front yard because they kidnapped people and and stuff. So that was a great step.
+So I bit the bullet and I moved about 50 miles out of Denver. I moved out in the country. I wasn't that far out. I commuted. It took me about forty-five minutes to an hour, depending on traffic, to get into town. I drive kind of fast, and and and. But we got 10 acres. I cut my I cut my real estate buster my mortgage payment by probably 60% because real estate was cheaper in the country, and I got a smaller house. I didn't need as big a house, so I still had a mortgage, but I you know I cut it way down. You know, my kids were able to get horses. When I lived in town, I couldn't let my kids play in the front yard because they kidnapped people and and stuff. So that was a great step.
 
 And anybody anybody who says, well, I got I got I work in downtown Las Vegas or Portland, Oregon or Dallas, or whatever, and I, you know, and I can't give up my job. Okay, I understand. If you can't, you probably could, but people think they can't, and because they're in their comfort zone, they don't want to move out. Fine, but you could still move an hour away, and you could take the effort to commute in. You can listen to tapes on the radio.
 
@@ -654,7 +654,7 @@ I don't know. This thing is moving very rapidly and I wish I could be a Pollyann
 
 I don't know. I that's why my news newsletter says America at the crossroads: freedom or slavery. Unless we have a tremendous awakening, and it happens very quickly, I think between now and the end of the decade, we will lose our freedom. You know, we we you know we all took it. We all thought, oh my gosh, maybe we're turning this thing, when we, when we won the first vote in the crime bill here about three weeks ago, and then they turned around and they they trounced us. You know, over the next week or two, we you look at the makeup of the Congress, you look at the makeup of the administration, you look at how the left owns the lever.
 
-See, the political left in this country is a minority. They they probably are no more than 5% of the country, and the elitists who are pushing the New World Order are a very very small minority. You know, way less than 1%.
+See, the political left in this country is a minority. They probably are no more than 5% of the country, and the elitists who are pushing the New World Order are a very very small minority. You know, way less than 1%.
 
 [01:18:11] Art Bell:  
 Yeah, but they're a very loud decibel level.
@@ -680,7 +680,7 @@ The political left control the levers of power in this country, but they only ha
 
 Okay, and and so so our side has 5 or 10%. Now, unfortunately, in the middle are the 80 to 90% of the sheeple, the sheep, the people who don't think. The masses. Every civilization which is in decline has the great majority who don't think, and so the balance of power either goes between our 5 or 10% or their 5 or 10%. The difference is they control all the levers of power right now, and we don't. We do we do not control power in the United States. Our side, but we have made major inroads in the communications area and the homeschooling area.
 
-They they they don't know how to disarm the American people. They're going to try, and they're going to run run flat into a brick wall when they try. I believe, and so there are major obstacles, and and as as you and I both have agreed, major confrontation is coming over the next three or four years. How it will turn out, I don't know. As George Washington said, the event is in the hand of God. I don't know how it's going to turn out, but I do believe that if if more Americans don't wake up, we could very well lose all of our freedom and be served in the New World Order.
+They don't know how to disarm the American people. They're going to try, and they're going to run run flat into a brick wall when they try. I believe, and so there are major obstacles, and and as as you and I both have agreed, major confrontation is coming over the next three or four years. How it will turn out, I don't know. As George Washington said, the event is in the hand of God. I don't know how it's going to turn out, but I do believe that if if more Americans don't wake up, we could very well lose all of our freedom and be served in the New World Order.
 
 [01:21:15] Art Bell:  
 Well, on the negative, on the negative side of things, what worries me is I'm going to drag you back to Waco for a second. Waco occurred. These people were literally burned out. I've felt that if they had a cross on top of that building, they never could have stood the pictures of the tanks crushing a building with a cross. But nevertheless, they did. The burning occurred. It was awful. In my opinion, it was murder.
@@ -816,7 +816,7 @@ You guys have got to be willing to give up some of your freedoms to bring about 
 
 In any case, a friend of mine who is very high up in the Treasury Department pointed out to me that for the last three or four months, there's been an operation going on over in Puerto Rico, a test case, if you will, where they have been going into all kinds of public housing projects all over and doing house-to-house searches for guns, no warrants, et cetera, et cetera. U.S. police have been involved from the mainland, have been involved in this, and you've had U.S. police officials and federal officials and National Guard officials going down and watching the operation.
 
-And so, kind of a training exercise, if you will, has been going on for some months in in that part of the country, or not the country, but in that territory of Puerto Rico.
+And so, kind of a training exercise, if you will, has been going on for some months in that part of the country, or not the country, but in that territory of Puerto Rico.
 
 Friends of mine in the police, but who have good intelligence contacts with naval intelligence, told me that told me earlier in the summer that they were expecting to have these kinds of sweeps for firearms down in the Tucson area. I'm not aware that that's happened yet, but I think you're going to start to see this in a lot of parts of the country. They're going to do some test runs at it. They're already doing test runs, Puerto Rico, Chicago, etc. And so, I don't know if this communiqué is accurate, but I will say that this sort of thing is on the drawing boards. Surely the National Guard has been practicing for house-to-house searches for firearms and drugs for several years.
 
@@ -925,7 +925,7 @@ I think Christians. I'm a Christian. Okay, no apologies for that. Most of the Ch
 Fat, dumb, and happy is the phrase.
 
 [01:46:46] Don McAlvany:  
-Fat, dumb, happy, lazy, whatever you want to call it. Okay, but the point is they've missed the point. They they understand Jesus Christ, and I agree with your caller 100%. They've missed the point that that the Bible also has a great deal to say about taking a stand against evil.
+Fat, dumb, happy, lazy, whatever you want to call it. Okay, but the point is they've missed the point. They understand Jesus Christ, and I agree with your caller 100%. They've missed the point that that the Bible also has a great deal to say about taking a stand against evil.
 
 [01:47:01] Art Bell:  
 That's it.
@@ -996,7 +996,7 @@ You look at the cover up. The cover up is like the Waco cover up when they when 
 How much faith do you have in Kenneth Starr?
 
 [01:56:10] Don McAlvany:  
-I don't know that much about the man. He sounds like he's a pretty dramatic improvement over I believe it was Fiske was the last guy, and it sounds like this will be a dramatic improvement. But we'll have to see. It may just be a continuation of the cover up. These things, they they have the ability to cover these things up a lot better than than we would suppose.
+I don't know that much about the man. He sounds like he's a pretty dramatic improvement over I believe it was Fiske was the last guy, and it sounds like this will be a dramatic improvement. But we'll have to see. It may just be a continuation of the cover up. These things, they have the ability to cover these things up a lot better than than we would suppose.
 
 The massive amount of when they when they go into his office and they start all of this, you know, cutting up, shredding of the papers and evidence and so forth. Immediately thereafter, they've scrambled so hard to cover it up that it. Remember, it was the Watergate cover up that nailed Nixon. It wasn't Watergate per se, which was a relatively minor infraction of the Watergate cover up. Well, there's been the same kind of scramble to cover up this Whitewater thing, and I think there's growing growing evidence that the man was murdered by who I'm not ready to say, and I don't think anybody can say. But I think there's some obvious hunches that you might jump to.
 

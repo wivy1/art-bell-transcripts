@@ -152,7 +152,7 @@ Catholic? You returned.
 I returned to the church very quickly in 1983 after after this dream I had, and in which I saw an evil face.
 
 [00:14:47] Art Bell:  
-Why? All right, yeah. Let's talk about that a little. Oh, an evil face. So your dream? Yeah. Tell us about your dream. I guess we we ought to understand what it is that made you turn this corner so dramatically.
+Why? All right, yeah. Let's talk about that a little. Oh, an evil face. So your dream? Yeah. Tell us about your dream. I guess we ought to understand what it is that made you turn this corner so dramatically.
 
 [00:14:58] Michael H. Brown:  
 Well, again, this is a part of really a series of events that occurred over several months. But one night, I was coming back from socializing down in the- actually, in the lower East Village of Manhattan, and it's Friday night, single at the time, and I came home. Again, it was it was fast lane stuff, you know. And again, it was right at the- towards the end of this mafia book I was writing.
@@ -252,7 +252,7 @@ And what I found, really, Art, is that is that scientists have no idea what happ
 How long do you think we've been on Earth? Man, that is.
 
 [00:25:37] Michael H. Brown:  
-I don't know. I mean, if if you if you believe in their dating techniques, radiocarbon dating and thermoluminescence, I mean, you could, I guess you could argue that modern man, anatomically modern man, has been around for 100,000 to 200,000 years, and and in in kind of an ape-man form for hundreds of thousands of years previous.
+I don't know. I mean, if if you if you believe in their dating techniques, radiocarbon dating and thermoluminescence, I mean, you could, I guess you could argue that modern man, anatomically modern man, has been around for 100,000 to 200,000 years, and and in kind of an ape-man form for hundreds of thousands of years previous.
 
 [00:25:59] Art Bell:  
 Well, you're an investigative journalist. Do you believe that generally, or do you believe that man has only been here, say, 6,000 years?
@@ -340,7 +340,7 @@ Something is happening in California. Los Angeles, since 1992, has only has gone
 That's right.
 
 [00:32:31] Michael H. Brown:  
-And I, if you look, matter of fact, if you look at the ten, the ten most costly disasters in American history, in all of American history, going back to the Great Chicago Fire or the 1906 San Francisco earthquake or whatever you want to consider, and adjusting for inflation and change in value of the dollar, of the top ten worst disasters in American history monetarily, six or seven, might be seven now in in light of the recent flooding, of these disasters, of these ten disasters, have occurred since 1989, and four or five since 1992.
+And I, if you look, matter of fact, if you look at the ten, the ten most costly disasters in American history, in all of American history, going back to the Great Chicago Fire or the 1906 San Francisco earthquake or whatever you want to consider, and adjusting for inflation and change in value of the dollar, of the top ten worst disasters in American history monetarily, six or seven, might be seven now in light of the recent flooding, of these disasters, of these ten disasters, have occurred since 1989, and four or five since 1992.
 
 Something seems to be afoot, and a lot of the activity is in California. And and what I see is that this is building momentum and building momentum until we're going to have perhaps one of these major earthquakes or a major storm of unprecedented proportion, whether in California or on the East Coast here or wherever.
 
@@ -370,14 +370,14 @@ I-
 And we can discuss that later if you want. But-
 
 [00:35:09] Art Bell:  
-Yes, indeed. A lot of the prophets I talk to, again, and I talk to many of them, seem to suggest that prophecy is not a done deal. Scallion said it. Others have said it. That there are many possible courses or roads that we could, or realities or dimensions, or however you want to phrase it, that we can move down, and that we we don't have to move down the one toward the big disaster.
+Yes, indeed. A lot of the prophets I talk to, again, and I talk to many of them, seem to suggest that prophecy is not a done deal. Scallion said it. Others have said it. That there are many possible courses or roads that we could, or realities or dimensions, or however you want to phrase it, that we can move down, and that we don't have to move down the one toward the big disaster.
 
 [00:35:33] Michael H. Brown:  
 That's true. We believe that from the Catholic perspective, also. We see we're told that now. I know that there are a lot of non-Catholics who who have all kinds of misgivings about apparitions that we claim come from the Virgin Mary, and I understand some of their complaints and considerations and so forth.
 
 But I've been to a lot of these places from, like you said, the former Soviet Union to Medjugorje to South America, and I at some of these places, the Virgin Mary gives secrets that seem to pertain to future events, and sometimes she is she directly prophesies, and this is what she says: this is exactly what she says that these are events that will come if we continue what we're doing now.
 
-There's always that if. They're conditional prophecies. They they can be changed, just like in the Bible, prophecies could be changed. When Jonah warned Nineveh, it was if Nineveh did not repent, it would be destroyed, and Nineveh at least initially did repent, wasn't destroyed. I think we're at the same place right now.
+There's always that if. They're conditional prophecies. They can be changed, just like in the Bible, prophecies could be changed. When Jonah warned Nineveh, it was if Nineveh did not repent, it would be destroyed, and Nineveh at least initially did repent, wasn't destroyed. I think we're at the same place right now.
 
 [00:36:41] Art Bell:  
 Yes.
@@ -399,7 +399,7 @@ Ah. So, how much of what's going on right now do you think is that? How much is 
 [00:37:36] Michael H. Brown:  
 Well, you know, a lot of it is millennial madness. A lot of it is psychological. I don't associate it with the year 2000 so much as a change of era that could occur after the year 2000 or before. It could could occur tomorrow for all we know. We have to be careful because these are human time frames and and things don't work like that in the supernatural.
 
-There are - if you hear a prophecy that gives specific dates, usually it turns out to be a joke, something wrong, kind of a deception. And and so I don't put too much stock in in the year 2000, but I do believe that in the next few years or few decades, we are really going to see some enormous events, unless unless things change very rapidly.
+There are - if you hear a prophecy that gives specific dates, usually it turns out to be a joke, something wrong, kind of a deception. And and so I don't put too much stock in the year 2000, but I do believe that in the next few years or few decades, we are really going to see some enormous events, unless unless things change very rapidly.
 
 [00:38:22] Art Bell:  
 All right, you actually went to the physical locations and investigated some of these events regarding the Virgin Mary that the rest of us, Michael, have only heard rumors and talk and stories about. Was it real?
@@ -503,7 +503,7 @@ And I think if you look at the descriptions, that they're classic. It's classic 
 It's true.
 
 [00:50:32] Michael H. Brown:  
-And they come through. They they can go through the wall. They haunt you the rest of your lives. It's not like a craft landing from some other planetary system and visiting you once, taking a sample, and then heading back for home. But rather, it's an ongoing spiritual phenomenon.
+And they come through. They can go through the wall. They haunt you the rest of your lives. It's not like a craft landing from some other planetary system and visiting you once, taking a sample, and then heading back for home. But rather, it's an ongoing spiritual phenomenon.
 
 And therefore, I think that it's part of this supernatural episode. I think that we are seeing our actual manifestation and materialization of forces of good and evil in direct combat, and we're on that battleground. We're in the middle of that crossfire right now, and that's why there are - that's why there's a tremendous interest right now among the American people in this phenomena because they're seeing it. 79 percent of the American people believe in miracles, according to the Gallup survey last December.
 
@@ -543,7 +543,7 @@ But it it often isn't. Often, again, often you got to be careful because it can 
 Is there - isn't there a danger, Michael, that coming from the Christian perspective, you would tend to perhaps miss something that is real and has a scientific explanation, and that you would miss it and tend to label it from the dark side?
 
 [00:54:12] Michael H. Brown:  
-Yeah, I mean, I think that can happen. I think that anyone from any perspective is - none of us have the whole picture, and we we are narrow in our own ways. And I probably have done that in cases. But I'll tell you, Art. I mean, when you when you're talking about something like the Ouija board, I've been there. I've seen it. I know what happens with that. It's not good.
+Yeah, I mean, I think that can happen. I think that anyone from any perspective is - none of us have the whole picture, and we are narrow in our own ways. And I probably have done that in cases. But I'll tell you, Art. I mean, when you when you're talking about something like the Ouija board, I've been there. I've seen it. I know what happens with that. It's not good.
 
 [00:54:38] Art Bell:  
 For example, if extraterrestrials, or what what some would think as extraterrestrials were actually to ever land, and the door opens up, and the little green or gray guys, whatever they are, walk out, I am convinced that enough Christians in this country would be would be absolutely convinced they were devils, that they'd be filled full of lead and they'd never make it to the bottom of the ramp.
@@ -682,7 +682,7 @@ I think there's too much consistency. Whether it's with Charles Manson and all o
 
 I think your caller is right that a positive way of looking at things does- can transcend a negative experience. We call positive thinking faith, and I think with faith you can get above that. And I don't think that we should overly dwell on evil, but you do have to expose certain problems in order to find a remedy.
 
-And I think that saying that that we we construct our own reality, well, I mean it's true to a certain extent. Through the way you act in life, you create your own reality. But I think you can go a little bit too far with that. There are certain things that exist; they're time honored, whether or not they're spoken of in in Moses' time or in our own time. There are tremendous similarities in the spiritual realm, and I'm telling you right now that if the caller could have seen some of the things I've investigated, I don't think he'd have any doubt about the existence of an actual metaphysical force.
+And I think that saying that that we construct our own reality, well, I mean it's true to a certain extent. Through the way you act in life, you create your own reality. But I think you can go a little bit too far with that. There are certain things that exist; they're time honored, whether or not they're spoken of in in Moses' time or in our own time. There are tremendous similarities in the spiritual realm, and I'm telling you right now that if the caller could have seen some of the things I've investigated, I don't think he'd have any doubt about the existence of an actual metaphysical force.
 
 [01:05:53] Art Bell:  
 All right. Well, if that's true, then you, you, you mentioned Charlie Manson, and I've always thought he, too. When you look at him, that man is evil. He's the embodiment of evil. There's no question about it. But then, should there not be a defense in the American justice system that basically says, “The devil made me do it”?
@@ -756,7 +756,7 @@ I don't know. I still would feel a little more comfortable, I guess, with the li
 Well, and, and then there's one other aspect that we haven't touched on yet with the near-death experiences. And they're not told, Michael. They're rarely told, but there are people who have near-death experiences that don't involve the light. They don't involve a good experience. In fact, just the opposite. They involve something very frightening, Michael.
 
 [01:11:58] Michael H. Brown:  
-That's right, that's right. And what do they see? They, when they have these experiences in that tunnel, instead of seeing an angel of light, they they see demonic faces and beast-like claws heading towards them, and they usually come back and change their lives. Matter of fact, there's- I just read a book that's out now about a woman who had an experience that seemed like very close to hell. So there are positive and negative experiences after life, just like there are during life.
+That's right, that's right. And what do they see? They, when they have these experiences in that tunnel, instead of seeing an angel of light, they see demonic faces and beast-like claws heading towards them, and they usually come back and change their lives. Matter of fact, there's- I just read a book that's out now about a woman who had an experience that seemed like very close to hell. So there are positive and negative experiences after life, just like there are during life.
 
 [01:12:28] Art Bell:  
 Isn't that a little like the experience you had with that dream?
@@ -903,7 +903,7 @@ Charlotte, up in Portland, Michael. Oh, wait a minute. Let's press the button. M
 [01:23:24] Michael H. Brown:  
 Yeah, I don't know. I really don't know anything about gemstones and all that. But it it makes me a little bit wary because it gets into all this crystal New Age-type things, and I, I don't know. I mean, I guess I'm Christian enough that what I- if I'm going to wear something, it's going to be a cross, a crucifix. But I I really don't know. It's something that may make him feel anxious because it's tied into- some of it can be tied into the occult.
 
-Again, this gets back to ancient pagan practices, and you know they they call it New Age, but it's old age in a new in a new bottle. It's just a rehashed occultism, and we have to be careful.
+Again, this gets back to ancient pagan practices, and you know they call it New Age, but it's old age in a new in a new bottle. It's just a rehashed occultism, and we have to be careful.
 
 [01:24:02] Art Bell:  
 A new label.
@@ -1235,7 +1235,7 @@ Yeah. And anyway, what I'm calling about is that I personally I feel that I've h
 
 One was when I was 11 years old. It was in December of '69. It only lasted for a short time, but it was after a church service. By the way, I'm my background is Lutheran. That's not to say to say that I'm a particularly good Lutheran, but you know I've always taken it seriously.
 
-But the second time that it happened was in January of '93. And earlier in that day, I was in my university. I'm a graduate student, and anyhow, I talked. We we were talking in class about the possibility of supernatural events being considered in histories, and anyhow, I I did I mentioned about Medjugorje that this was something that you you had to take seriously. Not that I was any expert on it, but I knew a little bit about it. You know, particularly the fact that there were predictions of a war, and of course this was in Bosnia, and we all know what happened there.
+But the second time that it happened was in January of '93. And earlier in that day, I was in my university. I'm a graduate student, and anyhow, I talked. We were talking in class about the possibility of supernatural events being considered in histories, and anyhow, I I did I mentioned about Medjugorje that this was something that you you had to take seriously. Not that I was any expert on it, but I knew a little bit about it. You know, particularly the fact that there were predictions of a war, and of course this was in Bosnia, and we all know what happened there.
 
 So anyhow, I remember at the at the point that I started talking about that, there was a certain feeling of warmth that that I felt within myself. And later on, when I came back home from class, I felt very I really did feel like there was an angelic presence, incredible feeling of warmth, love, peacefulness, and it stayed with me for, I would say, over an hour, and after that, after that, I actually ended up writing a beautiful poem, which was published in a local publication, which had quite a bit of, what you might call, subtle religious imagery. But at any rate, I just basically wanted to come out of the closet and say that yeah, this is for real.
 
@@ -1259,7 +1259,7 @@ So, I mean, I think in our lifetimes, if we're in our forties and fifties, certa
 
 And I think I got to tell you, Art, I'll tell you straight from the shoulder because that's the way I like to talk when I get in this realm. If America doesn't change course, and it's a good country with good people with a good heart and a good spirit, it was founded on Christianity and even Washington had an alleged apparition of a angelic or a female being, a beautiful being. If it doesn't change current course, America as we know it is going to basically dissemble. It's going to it's going to fall apart. It's not going to be recognizable in 25 to 30 years through through not just natural disasters, but through societal chaos and rioting and economic problems.
 
-And I and I think that I think you're going to see some very interesting economic things in the in the in the future as well as all of these other events. I would again keep an eye on all kinds of events occurring in in parts of the country as being precursors for larger storms and larger, larger societal chaos, larger crimes.
+And I and I think that I think you're going to see some very interesting economic things in the in the in the future as well as all of these other events. I would again keep an eye on all kinds of events occurring in parts of the country as being precursors for larger storms and larger, larger societal chaos, larger crimes.
 
 [01:58:19] Art Bell:  
 The knocks on the door will get more frequent, more urgent, and louder until the door itself is blown in.

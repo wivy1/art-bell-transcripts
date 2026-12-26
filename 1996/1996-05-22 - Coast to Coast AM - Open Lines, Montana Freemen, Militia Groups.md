@@ -139,7 +139,7 @@ Yes, and then on. Do you know that on Sunday we're on CFUN in Vancouver?
 On night Dreamland.
 
 [00:28:56] Art Bell:  
-CFUN, yes. They run Dreamland in its entirety on Sunday now in in Vancouver.
+CFUN, yes. They run Dreamland in its entirety on Sunday now in Vancouver.
 
 [00:29:02] Caller 3:  
 Wonderful. And do you know if they'll be running you at nighttime like you are now?
@@ -295,7 +295,7 @@ Yes, sir.
 And they're trying to copy from the big cities. They're putting every kind of regulation on anything and everything you can't. So they got a zoning commission. You can't build what you want to build on your own property till they until they okay it. Then you got to have a permit then to do it, and then you got to have your property perked tested for a septic tank and all that, and they got to inspect all that.
 
 [00:35:14] Art Bell:  
-But you know there are reasons for that. other words, sir, when you, for example, let's take both instances, all right? Protest. Let's say that you're going to have a septic tank. A community, in its own interest, lays down rules that this man complained about, and people are frustrated by them. But really, now, do you want to drink groundwater contaminated with somebody else's fecal matter? I don't think so. I don't think so anyway. I certainly don't. And so you've got to pay attention to how many of these ground dispersing septic tanks you want to have, and the test is to ensure that you are not consuming wastes, human wastes that have gone through the ground. So, see, to me that makes sense. It's not outrageous. It's for the public health. Now, I know governments go too far. Some covenants and restrictions go too far, and they make people angry. We worry about one little turtle. Turtle lands is in the wrong place on your land. You're a cook, man. You you paid for that land, and now you can't use it. So there's some insanity going on. I understand that frustration, and government has gone too far. But the people who are now getting to the point where they're going to pick up guns are dead wrong, dead wrong, in in a literal and probably literal and certainly metaphorical sense. West of the Rockies, you're on the air.
+But you know there are reasons for that. other words, sir, when you, for example, let's take both instances, all right? Protest. Let's say that you're going to have a septic tank. A community, in its own interest, lays down rules that this man complained about, and people are frustrated by them. But really, now, do you want to drink groundwater contaminated with somebody else's fecal matter? I don't think so. I don't think so anyway. I certainly don't. And so you've got to pay attention to how many of these ground dispersing septic tanks you want to have, and the test is to ensure that you are not consuming wastes, human wastes that have gone through the ground. So, see, to me that makes sense. It's not outrageous. It's for the public health. Now, I know governments go too far. Some covenants and restrictions go too far, and they make people angry. We worry about one little turtle. Turtle lands is in the wrong place on your land. You're a cook, man. You you paid for that land, and now you can't use it. So there's some insanity going on. I understand that frustration, and government has gone too far. But the people who are now getting to the point where they're going to pick up guns are dead wrong, dead wrong, in a literal and probably literal and certainly metaphorical sense. West of the Rockies, you're on the air.
 
 [00:37:14] Caller 6:  
 Hey.
@@ -522,7 +522,7 @@ No,
 Okay.
 
 [00:51:49] Caller 8 (Bob):  
-Now we do have a land of tyranny, and the tyranny exists when you. Thomas Jefferson explained it like this. Thomas Jefferson said, "When you see a change in administration, but no change in the policies of the government, then you have tyranny." And we have seen a long train since 1944. We instituted the Bretton Woods Agreement, which debased our currency and actually put us into a world monetary system. We we see on a daily basis. You know, people don't even understand the tax situation, and basically the freemen are trying to point out the fraud that's been going on in this country since 1913.
+Now we do have a land of tyranny, and the tyranny exists when you. Thomas Jefferson explained it like this. Thomas Jefferson said, "When you see a change in administration, but no change in the policies of the government, then you have tyranny." And we have seen a long train since 1944. We instituted the Bretton Woods Agreement, which debased our currency and actually put us into a world monetary system. We see on a daily basis. You know, people don't even understand the tax situation, and basically the freemen are trying to point out the fraud that's been going on in this country since 1913.
 
 [00:52:25] Caller 9 (Steve):  
 But do you think allowing any group that decides they want to rebel, have their own way, is going to reduce the tyranny? I think it's going to increase the tyranny.
@@ -1550,7 +1550,7 @@ Well, they were they were both about 28 years old. They were both. They were bot
 You mean Elizabeth?
 
 [01:48:52] Caller 20:  
-Yeah, Elizabeth. There you go. I got that mixed up. Elizabeth is. She was discussing. She was also out of it too. She she thought that the Freeman actually thought they were. I think they know that what they're doing is wrong.
+Yeah, Elizabeth. There you go. I got that mixed up. Elizabeth is. She was discussing. She was also out of it too. She thought that the Freeman actually thought they were. I think they know that what they're doing is wrong.
 
 [01:49:11] Art Bell:  
 All right. Thank you. I'm not exactly sure. I followed the line of your criticism. A couple of those debates were superb yesterday, actually. Absolutely superb. It got off into some Yahweh discussion of Yahweh and all the rest of it. Wildcard line, you're on the air. Hello.

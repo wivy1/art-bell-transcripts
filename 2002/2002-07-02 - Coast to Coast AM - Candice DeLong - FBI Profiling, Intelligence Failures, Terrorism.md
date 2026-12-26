@@ -14,7 +14,7 @@ Well, there is something pretty unusual happening here in Little Pahrump, Nevada
 Let me tell you something. I think a lot of people, maybe even me included, if they actually did have a time machine, they could be selective about it and they could actually go back and film something. Even I might pick that exact thing to go back first and verify. Even I might do that. I have the usual atheist on the line that I always have. You know, he's going to be dialing a mile a minute for something like this, right? And of course, he his comments were as predicted, or it could be easily predicted, why Art they don't have a time machine? Because there never was crucifixion. Because there never was Christ. Because the whole thing's a lie, right? So even he, even even our atheist friend up there in the Northeast, he might be tempted to go back first and see if he should revise his views in any way.
 
 [00:24:05] Art Bell:  
-Right, into the night. Open lines right up until the top of the hour. And by the way, at the top of the hour tonight, we're going to have Candice DeLong. She was an FBI agent, retired now. Incidentally, during the time between now and the top of the hour, since you're going to go to website anyway and probably look at this time machine story, the Vatican time machine story, you might check out tonight's guest and then take a look at my guest coming up tonight. I, you know, I interviewed Candice one time previously, and I had never, I never seen her photograph. And somebody tonight prior to the interview sent me the photograph of Candice. Oh my goodness! Clarice, big time, Look at her! Aye aye aye! What a photograph! That'll be in in the next hour. So we're going to plunge into open lines right now. East of the Rockies, you're on the air. Top of the morning.
+Right, into the night. Open lines right up until the top of the hour. And by the way, at the top of the hour tonight, we're going to have Candice DeLong. She was an FBI agent, retired now. Incidentally, during the time between now and the top of the hour, since you're going to go to website anyway and probably look at this time machine story, the Vatican time machine story, you might check out tonight's guest and then take a look at my guest coming up tonight. I, you know, I interviewed Candice one time previously, and I had never, I never seen her photograph. And somebody tonight prior to the interview sent me the photograph of Candice. Oh my goodness! Clarice, big time, Look at her! Aye aye aye! What a photograph! That'll be in the next hour. So we're going to plunge into open lines right now. East of the Rockies, you're on the air. Top of the morning.
 
 [00:24:58] Caller 1 (Jeff):  
 Hello.
@@ -137,7 +137,7 @@ I think he may say a little bit after what I say. Right now in California, the s
 Well, that's theoretical. That's theoretical.
 
 [00:32:37] Caller 3:  
-That's right, but the scientific aspects is it kills microbes and stuff. But what happens right now is they they stop spraying us for about three months now, and now what I see is dead birds on rooftops and all over the place. And now the news is saying West Nile virus warning. Get your animals shots of West Nile now. Really? They stop spraying us, and now we have that West Nile virus.
+That's right, but the scientific aspects is it kills microbes and stuff. But what happens right now is they stop spraying us for about three months now, and now what I see is dead birds on rooftops and all over the place. And now the news is saying West Nile virus warning. Get your animals shots of West Nile now. Really? They stop spraying us, and now we have that West Nile virus.
 
 [00:32:56] Art Bell:  
 In California?
@@ -152,7 +152,7 @@ And where exactly are you in California again?
 Right now I'm in L.A. and I've driven to Oceanside. I spent a day out in Oceanside and I've seen a couple dead birds on rooftops. I've seen some on the highways, and they're telling people to get their horses shots because of this. And I'm thinking a correlation between them not spraying, you know, those chem spray stuffs, and this virus has now come out.
 
 [00:33:31] Art Bell:  
-Well, okay, they may be. Thank you very much. Two separate stories, but I I appreciate your reporting to us. Anyway, I I don't know that I would connect the apparent cessation of the chemtrail activity with the death of the birds-that might be a bit of a reach. In fact, both-I want to know about the death of the birds. He mentioned Oceanside and other areas in Southern California. Said he was in L.A. now. So, if anybody else out there is confirming those stories, I'd like to obviously follow up on it. The first part he said certainly is accurate. I've received a lot of information indicating that chemtrail activity seems to have either lessened or stopped. So it's something I'm monitoring very carefully. Thank you. A wild card line-you're on the air. Good morning. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
+Well, okay, they may be. Thank you very much. Two separate stories, but I appreciate your reporting to us. Anyway, I don't know that I would connect the apparent cessation of the chemtrail activity with the death of the birds-that might be a bit of a reach. In fact, both-I want to know about the death of the birds. He mentioned Oceanside and other areas in Southern California. Said he was in L.A. now. So, if anybody else out there is confirming those stories, I'd like to obviously follow up on it. The first part he said certainly is accurate. I've received a lot of information indicating that chemtrail activity seems to have either lessened or stopped. So it's something I'm monitoring very carefully. Thank you. A wild card line-you're on the air. Good morning. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
 
 [00:34:28] Caller 4 (Terry):  
 Hello.
@@ -200,7 +200,7 @@ Yeah, and so they would say those are demons.
 Well, I won't get into that aspect of it.
 
 [00:36:15] Art Bell:  
-Well, that's what they would say. I mean, they they don't brush it off entirely. They say you're just mistaking what you're seeing, and they're demons.
+Well, that's what they would say. I mean, they don't brush it off entirely. They say you're just mistaking what you're seeing, and they're demons.
 
 [00:36:21] Caller 5 (Art):  
 But then there's other people who have, you know, including my mother, have had realistic experiences where they seem to communicate with departed loved ones. I got a theory to bring the two camps together.
@@ -350,7 +350,7 @@ Well, you had a lot to do with that.
 Well, thank you. I hope so. I hope it helped, and apparently something did it. So, for those who did not hear our first program, just give everybody sort of the one-on-one on your life in the FBI.
 
 [00:49:52] Candice DeLong:  
-Well, I I have been a psychiatric nurse for 10 years, and then when I was in my late twenties, I met an FBI agent, and he suggested that I try to be one. At the time, I didn't even know they took women. This is back in the late seventies, and so I applied and I got in, and I spent the next 20 years doing some pretty exciting and interesting things.
+Well, I have been a psychiatric nurse for 10 years, and then when I was in my late twenties, I met an FBI agent, and he suggested that I try to be one. At the time, I didn't even know they took women. This is back in the late seventies, and so I applied and I got in, and I spent the next 20 years doing some pretty exciting and interesting things.
 
 [00:50:16] Art Bell:  
 A lot of the movies I've seen about women in the FBI, of course, they they you know they do a lot of comedy on that subject. But the women really have kind of a tough way to go. Was that true when you got in?
@@ -430,7 +430,7 @@ It would be too tempting, too easy to make a mistake, wouldn't it?
 Right, right, and then I'd have a close friend in trouble. Can't have that.
 
 [00:53:55] Art Bell:  
-Uh huh. Since nine eleven, America has really changed, Candice. I mean, we're we're living, we're living in in a different place. Here's a here's an interesting article in the San Francisco Chronicle, long article, but its headline is FBI checking out Americans' reading habits for the first time since Cold War. The FBI is visiting public libraries, keep tabs on the reading habits of people the government considers dangerous. The searches of some records kept by libraries and bookstores were authorized in an obscure provision of the USA Patriot Act, quietly approved by Congress six weeks after September 11th. So you know they're monitoring what people are even reading. They're monitoring the internet. They're monitoring telephones. You know, it's like we're living in a different place here.
+Uh huh. Since nine eleven, America has really changed, Candice. I mean, we're we're living, we're living in a different place. Here's a here's an interesting article in the San Francisco Chronicle, long article, but its headline is FBI checking out Americans' reading habits for the first time since Cold War. The FBI is visiting public libraries, keep tabs on the reading habits of people the government considers dangerous. The searches of some records kept by libraries and bookstores were authorized in an obscure provision of the USA Patriot Act, quietly approved by Congress six weeks after September 11th. So you know they're monitoring what people are even reading. They're monitoring the internet. They're monitoring telephones. You know, it's like we're living in a different place here.
 
 [00:54:44] Candice DeLong:  
 I can tell you that when I was working on the Unabomber case, after Kaczynski had been identified as probably the prime suspect, and I was doing library checks because he listed four books in his manifesto, and I was trying to get information. Actually, what I was I was in the going from one library to another in Montana,
@@ -508,7 +508,7 @@ That's what this story sounds like, though.
 Well,
 
 [00:57:39] Art Bell:  
-Now, how would you? I mean, if let's just what if? What if the story is true? If it's true, would that give you pause? In other words, I understand we're in a war, and and and it's going to be hard to know when we've gone too far, when we have begun to destroy the very things we we say we're fighting to protect. Right,
+Now, how would you? I mean, if let's just what if? What if the story is true? If it's true, would that give you pause? In other words, I understand we're in a war, and and and it's going to be hard to know when we've gone too far, when we have begun to destroy the very things we say we're fighting to protect. Right,
 
 [00:58:02] Candice DeLong:  
 Right. I you know, what I'm thinking is that, and this I'm just this is a guesstimate here, based on 20 years with the bureau and having been involved in library projects myself.
@@ -652,7 +652,7 @@ Well, since your last on Candice, we've been getting, you know, the threats have
 Oh yes.
 
 [01:11:52] Art Bell:  
-I, I, you know, I'd be interested in in in what you think America's future is going to be. In other words, if we've got to put up with this constant threat, whether it's dirty bombs, real atomic bombs, biological dispersals that would be suicidal even for those who let it all loose, but you know that's what they do-they kill themselves,
+I, I, you know, I'd be interested in what you think America's future is going to be. In other words, if we've got to put up with this constant threat, whether it's dirty bombs, real atomic bombs, biological dispersals that would be suicidal even for those who let it all loose, but you know that's what they do-they kill themselves,
 
 [01:12:16] Candice DeLong:  
 Right?
@@ -850,7 +850,7 @@ I think there's some things that have to change that Director Mueller might not 
 And Mueller did not come up through the FBI; he's been in the prosecutor's seat all of his career. There are policies and procedures that management engages in that must stop or must change, must change, if you are going to be able to sleep better at night. And things like, you're going to be shocked when I tell you the three things about FBI management. One of them is, okay, here's I'm hanging, I'm hanging my hat on that management's the problem. If you ask any FBI agent that's been in 20 years or or 20 days, in one word, can you sum up what's wrong with the FBI? You're going to get a one-word answer: management. Why? Why is management such a problem? Here's a few things that I witnessed repeatedly in my 20 years. An FBI agent that wants to be a manager, and many of them do, can throw their hat in the ring to be a supervisor, with only three years experience out of the out of the FBI Academy, Art. That is like having a letting a third year medical student do brain surgery without the attending physician standing there.
 
 [01:25:41] Art Bell:  
-Candice, we're at the top of the hour. Hold tight. In in the military, that's probably the equivalent of getting a brand new first lieutenant. You know, to take you into a firefight.
+Candice, we're at the top of the hour. Hold tight. In the military, that's probably the equivalent of getting a brand new first lieutenant. You know, to take you into a firefight.
 
 [01:27:52] Art Bell:  
 This is a guest you want to listen to, Candice DeLong, with the FBI 20 years now retired and talking. I'm Art Bell. Stay right where you are.
@@ -948,7 +948,7 @@ Something like that.
 I think that's a good thing.
 
 [01:38:32] Art Bell:  
-Well, okay. I want to ask now about something else. I heard a story today that about 200 people are complaining that they're getting sick from irradiated mail in Washington. Now, I want to talk a little bit about the anthrax because you know there's a big story out there, Candice, right now about the anthrax case and a missing biochemist, and and that the truth about what's going on or who perpetrated this anthrax thing is somehow wrapped up in in national security in some way that we're never going to hear who the hell did this to us.
+Well, okay. I want to ask now about something else. I heard a story today that about 200 people are complaining that they're getting sick from irradiated mail in Washington. Now, I want to talk a little bit about the anthrax because you know there's a big story out there, Candice, right now about the anthrax case and a missing biochemist, and and that the truth about what's going on or who perpetrated this anthrax thing is somehow wrapped up in national security in some way that we're never going to hear who the hell did this to us.
 
 [01:39:20] Art Bell:  
 Hear anything about that?
@@ -978,7 +978,7 @@ I don't mean to sound.
 You're the profiler.
 
 [01:40:36] Candice DeLong:  
-Okay, I I would say this as a profiler and as a just an observer and as a woman, I would say this. There's way, way, way too much testosterone in the world, and it makes people aggressive. Men are more aggressive than women. I'm not saying that's a bad thing or a good thing. It's just a difference. And women just don't don't get into these crimes. They don't don't they don't think the same way men do. They don't feel the same things men feel.
+Okay, I would say this as a profiler and as a just an observer and as a woman, I would say this. There's way, way, way too much testosterone in the world, and it makes people aggressive. Men are more aggressive than women. I'm not saying that's a bad thing or a good thing. It's just a difference. And women just don't don't get into these crimes. They don't don't they don't think the same way men do. They don't feel the same things men feel.
 
 [01:41:04] Art Bell:  
 So same reason that a lot of men wouldn't partner with a woman, huh? Right, basically.
@@ -1145,7 +1145,7 @@ Yes.
 Care to describe? Well, of course, it was Unabomber, but I mean, any any foreign type involvements.
 
 [01:53:55] Candice DeLong:  
-Well, back in the early '80s, there was a group of Puerto Rican independence extremists, and their initials for their group, the underground group, was the FALN. And they were very active in Puerto Rico, New York, and Chicago. And prior to, they were the most successful terrorist group this country had ever seen. Very few people have heard of them outside of New York, Puerto Rico, and Chicago. But they successfully placed over 120 pipe bombs, and and the one most deadly was put down at Fraunces Tavern on Wall Street on a Friday at lunch and killed five people and injured 60. And then they took credit for it, and they were eventually, 11 of them were apprehended in in the spring of 1980 in Chicago. And a little old lady was looking outside her window and decided not to mind her own business and made a phone call of some suspicious people outside and that that arrest resulted in eleven of them and then several years later another group of them were arrested and and back in those days when I was chasing terrorists around Chicago we didn't have cell phones with you know I don't even think we all had beepers it was just good old fashioned learn the subway and there was this one guy we were following took us a year we we knew he was leaving his house every Tuesday to go somewhere but we kept losing him he'd get on the subway system and he was he was engaging in behaviors that we call dry cleaning he was engaging in behaviors to lose a tail not because he saw a tail, just assumed that he was being watched, and that told us he was going somewhere that he really did not want anyone to follow him. And so, for a year almost of Tuesday nights, we followed him, and every Tuesday night took him a little bit farther, a little bit farther, and then finally took him to the safe house. We figured he was going to some safe house, meeting with his comrades or something. And it turns out, when we went got a search warrant for the safe house after he left, we found 24 pounds of unstable dynamite, 48 blasting caps, and 3,000 rounds of ammo.
+Well, back in the early '80s, there was a group of Puerto Rican independence extremists, and their initials for their group, the underground group, was the FALN. And they were very active in Puerto Rico, New York, and Chicago. And prior to, they were the most successful terrorist group this country had ever seen. Very few people have heard of them outside of New York, Puerto Rico, and Chicago. But they successfully placed over 120 pipe bombs, and and the one most deadly was put down at Fraunces Tavern on Wall Street on a Friday at lunch and killed five people and injured 60. And then they took credit for it, and they were eventually, 11 of them were apprehended in the spring of 1980 in Chicago. And a little old lady was looking outside her window and decided not to mind her own business and made a phone call of some suspicious people outside and that that arrest resulted in eleven of them and then several years later another group of them were arrested and and back in those days when I was chasing terrorists around Chicago we didn't have cell phones with you know I don't even think we all had beepers it was just good old fashioned learn the subway and there was this one guy we were following took us a year we we knew he was leaving his house every Tuesday to go somewhere but we kept losing him he'd get on the subway system and he was he was engaging in behaviors that we call dry cleaning he was engaging in behaviors to lose a tail not because he saw a tail, just assumed that he was being watched, and that told us he was going somewhere that he really did not want anyone to follow him. And so, for a year almost of Tuesday nights, we followed him, and every Tuesday night took him a little bit farther, a little bit farther, and then finally took him to the safe house. We figured he was going to some safe house, meeting with his comrades or something. And it turns out, when we went got a search warrant for the safe house after he left, we found 24 pounds of unstable dynamite, 48 blasting caps, and 3,000 rounds of ammo.
 
 [01:56:07] Art Bell:  
 My God.
@@ -1310,7 +1310,7 @@ Yes. I'll tell you what. Not enough was made of that. Art, if he had gone into t
 Yes.
 
 [02:08:03] Candice DeLong:  
-That plane would be in the Atlantic, and that was December twenty third. We'd still be looking for the pieces. It would have been determined within hours who Robert Reid was, the problems that he had had gotten on the plane. British intelligence knew that he was he was running around in in the mosque with a with one of the with Moussaoui, Zacarias Moussaoui. They went to the same mosque. We would have known what I'm saying if that flight 63, I think it was, had gone down, and it would have gone down if he'd gone in the lavatory. And I don't think enough was made of that. I think that you you would have seen air travel all over the world just grind to a halt for the Christmas season, no less. And I just don't think enough was made of it. I you know, and here's this doofus guy. What the heck was he doing? Why did they have him do it? And we know from previous people that have been arrested that it was one of their plans to guy, Ramzi Yousef, who was convicted, one of the eleven, the leaders of the group in New York. It was he was the one that masterminded the first World Trade Center attack in 1993. He was after he fled a bomb factory that he was in when a bomb accidentally went off. He fled it, and the Filipino secret intelligence service found information that they shared with us his plan. He was making plastic explosives into small compartments, like in the band of a hat or the sole of a shoe.
+That plane would be in the Atlantic, and that was December twenty third. We'd still be looking for the pieces. It would have been determined within hours who Robert Reid was, the problems that he had had gotten on the plane. British intelligence knew that he was he was running around in the mosque with a with one of the with Moussaoui, Zacarias Moussaoui. They went to the same mosque. We would have known what I'm saying if that flight 63, I think it was, had gone down, and it would have gone down if he'd gone in the lavatory. And I don't think enough was made of that. I think that you you would have seen air travel all over the world just grind to a halt for the Christmas season, no less. And I just don't think enough was made of it. I you know, and here's this doofus guy. What the heck was he doing? Why did they have him do it? And we know from previous people that have been arrested that it was one of their plans to guy, Ramzi Yousef, who was convicted, one of the eleven, the leaders of the group in New York. It was he was the one that masterminded the first World Trade Center attack in 1993. He was after he fled a bomb factory that he was in when a bomb accidentally went off. He fled it, and the Filipino secret intelligence service found information that they shared with us his plan. He was making plastic explosives into small compartments, like in the band of a hat or the sole of a shoe.
 
 [02:09:35] Art Bell:  
 Right.
@@ -1448,7 +1448,7 @@ If I was the leader of a terrorist group, that's exactly what I would do. I woul
 Well, that's what terrorism does, right? Yeah. Why do you think that, as of yet, the homicide bombers, which is I think a preferable way to refer to them, the homicide bombers have restricted what they've done mostly to Israel. Isn't it likely to arrive on our shore like any minute?
 
 [02:21:36] Candice DeLong:  
-Art, I'm surprised it hasn't happened. After the war started, or before the war started, I I really thought and I said it to many people, that we were going to start seeing car bombings and suicide or homicide bombings, as you call it, in the United States. I thought it was going to happen as soon as the war started, and I'm surprised that it hasn't.
+Art, I'm surprised it hasn't happened. After the war started, or before the war started, I really thought and I said it to many people, that we were going to start seeing car bombings and suicide or homicide bombings, as you call it, in the United States. I thought it was going to happen as soon as the war started, and I'm surprised that it hasn't.
 
 [02:22:01] Art Bell:  
 He made a point about our borders. We have this long, long border with Canada and Mexico, and you just can't watch these. You know, it's just too much territory.
@@ -1535,7 +1535,7 @@ Well,
 And that happens to be Middle Eastern men.
 
 [02:26:32] Art Bell:  
-Yeah, Israel's beginning to get rather proactive themselves. They fired a missile here a couple days ago and dispatched a a bomb maker, one of the top bomb makers for you know the suicide bomber, one one of the real experts. I mean, they just put up a helicopter and fired a missile, and it was you know they they had a car and that was it. Is that what we should be doing?
+Yeah, Israel's beginning to get rather proactive themselves. They fired a missile here a couple days ago and dispatched a a bomb maker, one of the top bomb makers for you know the suicide bomber, one one of the real experts. I mean, they just put up a helicopter and fired a missile, and it was you know they had a car and that was it. Is that what we should be doing?
 
 [02:27:01] Candice DeLong:  
 Well, we definitely need to locate them. I don't think we can. I'm not in favor of executing people. I think when we get away from charging, giving due process, a trial, when we get too far afield of that, we have really lost our way.
@@ -1547,7 +1547,7 @@ Yeah, I know. And I don't want to see that happen.
 That's what I was talking about earlier. But I mean, that's what's at risk. And you know, sometimes in war, this is a war. Sometimes in war, you've got to kill the enemy. I mean, you just got to kill them. Assassination is a word, but if you know that there's a guy, you know, in southern Lebanon, for example, that's driving in a car with lots of bombs made up and ready to go to dispatch to bombers that'll come across our borders, and you have a chance to send out an F-15 or something, and you know, send one up his tailpipe. You do you do that or not? You say not, huh?
 
 [02:28:08] Candice DeLong:  
-I would say not, but let me let me tell you why. Not that I don't want to get them. When you execute someone or or you kill them or you you have just dried up a source, a source of information. I I say get grab them, get all the information you can out of them, find out who they've been calling, who's been calling them, where have they been, trace their credit card usage, and you're going to find more bad guys.
+I would say not, but let me let me tell you why. Not that I don't want to get them. When you execute someone or or you kill them or you you have just dried up a source, a source of information. I say get grab them, get all the information you can out of them, find out who they've been calling, who's been calling them, where have they been, trace their credit card usage, and you're going to find more bad guys.
 
 [02:28:37] Art Bell:  
 Let's go with what you've just said, because I'll give you another hard question. Let's say that we get the guy, and so now we've got him in the box, we've got him in a room somewhere. How heroic would you imagine the efforts in that room might get to be to extract the information that he's probably not going to want to give? Oh,
@@ -1592,7 +1592,7 @@ Yes, I heard earlier on the program the former FBI guest mentioned that the anth
 All right, sir. All right. All right. All right. All right. Hold it right there. I think we've got the idea. Now you saw where he was going-that we would have essentially done this to ourselves to frame frame Iraq and give us just a public justification, political justification to go in and finish the job in Iraq. I've always rebelled against such thoughts. What about you?
 
 [02:36:40] Candice DeLong:  
-Well, I I have to say I I disagree with the caller in that everything he said at the beginning was accurate in regarding Doctor Rosenberg. Sure. If if the goal, if there were high level government officials involved, and the goal was to frame Iraq, they didn't do it, did they?
+Well, I have to say I disagree with the caller in that everything he said at the beginning was accurate in regarding Doctor Rosenberg. Sure. If if the goal, if there were high level government officials involved, and the goal was to frame Iraq, they didn't do it, did they?
 
 [02:37:00] Art Bell:  
 No.
@@ -1700,7 +1700,7 @@ Yeah, pretty much. If it's found, just without question, that that somebody knew
 Candice,
 
 [02:41:08] Candice DeLong:  
-You know, I think that we in not related to this film that you're talking about, but in response to what you just said, you know, how would people respond? I think we just went through that in May when the fur started flying, about what did the White House know? When did they know it? What did the FBI know? What did the CIA know? And no, and you saw what happened. There's this flurry of activity, Congress passes a bunch of new laws, we have a new government agency is going to be formed, Homeland Security is turned into a cabinet level position, and there's all these knee-jerk responses, and then it all went away. I I would be surprised to find out that with absolute certainty, the administration knew exactly what was going to happen when because I was in government work long enough to know, two government employees can't keep a secret, and that would just be a secret that is way too, too hot to handle. It would it would have gotten out. I admit it looks suspicious.
+You know, I think that we in not related to this film that you're talking about, but in response to what you just said, you know, how would people respond? I think we just went through that in May when the fur started flying, about what did the White House know? When did they know it? What did the FBI know? What did the CIA know? And no, and you saw what happened. There's this flurry of activity, Congress passes a bunch of new laws, we have a new government agency is going to be formed, Homeland Security is turned into a cabinet level position, and there's all these knee-jerk responses, and then it all went away. I would be surprised to find out that with absolute certainty, the administration knew exactly what was going to happen when because I was in government work long enough to know, two government employees can't keep a secret, and that would just be a secret that is way too, too hot to handle. It would it would have gotten out. I admit it looks suspicious.
 
 [02:42:12] Art Bell:  
 Yeah, you know, I mean, a lot of people believe that it was well known that we were going to be attacked at Pearl Harbor, and it was allowed to occur. So,
@@ -1709,7 +1709,7 @@ Yeah, you know, I mean, a lot of people believe that it was well known that we w
 Right,
 
 [02:42:22] Art Bell:  
-This is not really that far from that category of kind of question. And it's I I I never believed it about Pearl Harbor, which will get me a lot of emails, and I don't really believe it about this either. And maybe that's just hopeful patriotism, but I don't think so. I I think you know there had been real knowledge at high places. There would have been something done, right?
+This is not really that far from that category of kind of question. And it's I I I never believed it about Pearl Harbor, which will get me a lot of emails, and I don't really believe it about this either. And maybe that's just hopeful patriotism, but I don't think so. I think you know there had been real knowledge at high places. There would have been something done, right?
 
 [02:42:44] Candice DeLong:  
 Mhm. How could it possibly have been in Bush's best interest to allow something like this to happen? Now I've heard people say, "Well, he wanted that oil pipeline, or he wanted this." Come on, you're not going to be president of the United States and allow.
@@ -1775,7 +1775,7 @@ The flight 800.
 Thank you, Art.
 
 [02:46:44] Art Bell:  
-No, all right, Candice. You know, I I have questions about Flight 800, too, myself. I
+No, all right, Candice. You know, I have questions about Flight 800, too, myself. I
 
 [02:46:51] Candice DeLong:  
 The the it's my understanding there was absolutely no evidence whatsoever recovered, and the plane was almost 100% recovered. That's why the man in charge of the investigation, Jim Kallstrom, was adamant that the that no findings be made until all as much of the plane of all of the plane, if possible, was recovered. There's no indication whatsoever that an explosive device went into that plane. What a lot of people saw burning in the sky-that was a projectile-was a part of the plane shooting from the plane down to the water. So, if you looked across the dark sky and you saw a glowing projectile and just lasted a matter of seconds before it was in the water, it could have been interpreted as something going from the ground level up to the plane, as opposed to the something when the plane exploded the gas tanks. That's how they've determined it happened, and a piece of the plane shooting down to the ocean. I know there was another rumor.
@@ -1835,7 +1835,7 @@ One more quick question, perhaps. East of the Rockies, you're on air with Candic
 Yeah, I would like to ask Candice how she feels about biological attacks. I worry about that-a silent attack being next. Yeah.
 
 [02:51:19] Candice DeLong:  
-Well, it's scary. I I was reading. There's a book out called I forget the author, but it's called Germs, and it came out right around nine eleven, and in many ways it was very reassuring. You know, for one thing, the delivery system that would be necessary, like, say, if you were going to put a bunch of Ebola or anthrax on a missile. When the missile explodes, you're going to destroy the vast majority, some like 99% of your agent, your chemical or your bi- your biological agent.
+Well, it's scary. I was reading. There's a book out called I forget the author, but it's called Germs, and it came out right around nine eleven, and in many ways it was very reassuring. You know, for one thing, the delivery system that would be necessary, like, say, if you were going to put a bunch of Ebola or anthrax on a missile. When the missile explodes, you're going to destroy the vast majority, some like 99% of your agent, your chemical or your bi- your biological agent.
 
 [02:51:54] Art Bell:  
 If it's in a missile, yeah. If

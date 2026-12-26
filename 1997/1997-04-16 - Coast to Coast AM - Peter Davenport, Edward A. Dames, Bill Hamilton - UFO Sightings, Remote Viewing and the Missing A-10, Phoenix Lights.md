@@ -5,7 +5,7 @@
 **Topics:** UFO Sightings, Remote Viewing and the Missing A-10, Phoenix Lights
 
 [00:00:23] Art Bell:  
-The High Desert and the Great American Southwest. I bid you good evening or good morning, as the case may be, and welcome to Coast to Coast AM, heard from the Hawaiian and Tahitian island chains in the west, all the way east to the Caribbean and the U.S. Virgin Islands. Good morning out there, south into South America, north well to the pole, I'm Art Bell, and as a matter of fact, worldwide on the internet. I shouldn't forget that. Thank you, AudioNet. It's great to be there. I've got a lot of information for you this morning. There's a lot going on, and a lot of it is certainly highly strange. And so we'll get to all of that. Peter Davenport from the UFO Reporting Center in Seattle is with us because we've got some very very strange photographs. Anyway, I'll begin to unwind this story in a moment, and you can put the pieces together as you will. NORAD is on alert. Let me tell you that much. NORAD is on alert, and reasons why are not particularly clear, but that's not all. There's much more. So hang tight. A lot of information coming your way. Where to begin? Officially from CNN, the U.S. Air Force Space Command headquarters in Colorado has tightened security. They're on alert as a result of a reported threat against that facility. Concrete barriers have been placed in the road leading to the installation. An identification is being checked by all people approaching the base, or for all people. The public tours have all been cancelled. The blockade has been set up about a quarter of a mile from the facility at the main entrance. The Cheyenne Mountain facility is home, of course, to the U.S. Space Command and the North American Aerospace Defense Command, or NORAD, assigned to protect the U.S. and Canada against missile and air attack. Now, that news began breaking on CNN in the early afternoon, and I began to try to reach out to figure out what was going on at NORAD? I can't tell you that I now know, but I may have some pretty good guesses. Now, check me if I'm wrong here. CNN reported, reported in in the early afternoon, and as the afternoon wore on, that that this alert was in fact ongoing, but said that categorically said it was not related to the coming anniversary of Waco on the 19th, nor the missing A-10 aircraft. Now, I don't know. I've never been to NORAD, Cheyenne Mountain, But my sense is they would not be concerned by the possibility of an A ten hitting it with 500 pound bombs, or for that matter even even plowing into it. Cheyenne Mountain is hardened against a nuclear attack, or at least that was always my take on what they were. Moreover, NORAD does not concern itself with things other than space things or strategic matters, ICBMs, that sort of thing. That is my understanding, and indeed this explanation of the reason for their existence, correct? So I would not imagine they'd have a lot to fear from any sort of domestic terror that anybody could concoct, short of a nuclear device. So their alert, to some degree, does not make sense. Now, here is more information, which of course I cannot confirm, but I'm going to give it to you anyway.
+The High Desert and the Great American Southwest. I bid you good evening or good morning, as the case may be, and welcome to Coast to Coast AM, heard from the Hawaiian and Tahitian island chains in the west, all the way east to the Caribbean and the U.S. Virgin Islands. Good morning out there, south into South America, north well to the pole, I'm Art Bell, and as a matter of fact, worldwide on the internet. I shouldn't forget that. Thank you, AudioNet. It's great to be there. I've got a lot of information for you this morning. There's a lot going on, and a lot of it is certainly highly strange. And so we'll get to all of that. Peter Davenport from the UFO Reporting Center in Seattle is with us because we've got some very very strange photographs. Anyway, I'll begin to unwind this story in a moment, and you can put the pieces together as you will. NORAD is on alert. Let me tell you that much. NORAD is on alert, and reasons why are not particularly clear, but that's not all. There's much more. So hang tight. A lot of information coming your way. Where to begin? Officially from CNN, the U.S. Air Force Space Command headquarters in Colorado has tightened security. They're on alert as a result of a reported threat against that facility. Concrete barriers have been placed in the road leading to the installation. An identification is being checked by all people approaching the base, or for all people. The public tours have all been cancelled. The blockade has been set up about a quarter of a mile from the facility at the main entrance. The Cheyenne Mountain facility is home, of course, to the U.S. Space Command and the North American Aerospace Defense Command, or NORAD, assigned to protect the U.S. and Canada against missile and air attack. Now, that news began breaking on CNN in the early afternoon, and I began to try to reach out to figure out what was going on at NORAD? I can't tell you that I now know, but I may have some pretty good guesses. Now, check me if I'm wrong here. CNN reported, reported in the early afternoon, and as the afternoon wore on, that that this alert was in fact ongoing, but said that categorically said it was not related to the coming anniversary of Waco on the 19th, nor the missing A-10 aircraft. Now, I don't know. I've never been to NORAD, Cheyenne Mountain, But my sense is they would not be concerned by the possibility of an A ten hitting it with 500 pound bombs, or for that matter even even plowing into it. Cheyenne Mountain is hardened against a nuclear attack, or at least that was always my take on what they were. Moreover, NORAD does not concern itself with things other than space things or strategic matters, ICBMs, that sort of thing. That is my understanding, and indeed this explanation of the reason for their existence, correct? So I would not imagine they'd have a lot to fear from any sort of domestic terror that anybody could concoct, short of a nuclear device. So their alert, to some degree, does not make sense. Now, here is more information, which of course I cannot confirm, but I'm going to give it to you anyway.
 
 [00:04:48] Art Bell:  
 Earlier in the day, I had a call from a friend who said, "God, there is all kinds of military activity going on in Northern California, and I won't specify where, but just all kinds. C-5As, a big aircraft taking off in in greatly unusual amounts." So I called Richard Hoagland, who's going to be my guest, by the way, Thursday night, Friday morning, and he said that he had sources at CNN who thought that maybe a U-2 or an SR-71 might have gone off down off the coast of California, someplace. Now, mark that in your mind: off the coast of California, not far from San Francisco. That came from Richard Hoagland, and that was a you know an inside tip, I guess, from CNN. They ran no story, as far as I know. He said more that I will not relate here.
@@ -479,7 +479,7 @@ The West Coast. I'd rather not say exactly where, due to the nature of my call.
 All right.
 
 [00:50:13] Caller 4:  
-I have a friend who is affiliated with NORAD through the military, an ex-air force buddy of mine. I'm no longer in. He still is, and we regularly talk about different things that are going on in the world and the the U.S. And we just had a conversation this evening. I asked him what his speculation was on the A10 situation, and he said he doesn't know either way, and he hasn't been briefed either way, intelligence-wise. But what did come up is, and this is what prompted my call. He says that he had heard that Cheyenne was on a heightened state of alert because of a bomb threat, and I said, well, that's what they're telling you. That it's the same hype we're hearing in the media, and even their inside people that that are located in in remote locations, not at Cheyenne Mountain, but their their their outside locations are being told that that's why the heightened state of alert. I don't know if I believe it personally, but that's what even their controllers are being told.
+I have a friend who is affiliated with NORAD through the military, an ex-air force buddy of mine. I'm no longer in. He still is, and we regularly talk about different things that are going on in the world and the the U.S. And we just had a conversation this evening. I asked him what his speculation was on the A10 situation, and he said he doesn't know either way, and he hasn't been briefed either way, intelligence-wise. But what did come up is, and this is what prompted my call. He says that he had heard that Cheyenne was on a heightened state of alert because of a bomb threat, and I said, well, that's what they're telling you. That it's the same hype we're hearing in the media, and even their inside people that that are located in remote locations, not at Cheyenne Mountain, but their their their outside locations are being told that that's why the heightened state of alert. I don't know if I believe it personally, but that's what even their controllers are being told.
 
 [00:51:13] Art Bell:  
 Well, I'm certainly not sure I believe it either. And CNN did report that the FBI had passed on some sort of bomb threat, but after all, Cheyenne Mountain, as I keep saying, is hardened against nuclear attack. For heaven's sake!
@@ -962,7 +962,7 @@ No, I think I'm going to duck that one too.
 Yeah, me too.
 
 [01:15:30] Peter Davenport:  
-I'd go back to the first question, though. I I agree with you, Art, that these sightings are not occurring over rural areas. Go to our website. Anybody can go to our website. Look at the 17th of November, 1995. An object went right over New York City, and it went all the way down the East Coast. It must have passed over the heads of tens of millions of people. Anybody who believes that UFO sightings take place over only in rural areas just is not familiar with the data.
+I'd go back to the first question, though. I agree with you, Art, that these sightings are not occurring over rural areas. Go to our website. Anybody can go to our website. Look at the 17th of November, 1995. An object went right over New York City, and it went all the way down the East Coast. It must have passed over the heads of tens of millions of people. Anybody who believes that UFO sightings take place over only in rural areas just is not familiar with the data.
 
 [01:15:56] Art Bell:  
 They're simply more likely to be seen in rural areas because there is less light, and there's more reason to look up than there is when you're in the city, where you're concerned with what's right in front of you.
@@ -1121,7 +1121,7 @@ Is there anything that you can tell us about? Well, let me begin and cast away e
 All right, we broke away from a couple of our operations. We're running in-house operations to take a look at the A10. We thought it would be a good break in the action, so we ran four professional remote viewing sessions against it. And our initial take is that the pilot is dead, the airplane crashed, his aircraft. It is not in Colorado. It looks like it's in the our best cut right now. In terms of an interim report, is that the pilot's body and the aircraft, with the aircraft wreckage, are in a snowy high mountain area in northeastern Arizona, not Colorado.
 
 [01:27:13] Art Bell:  
-A snowy high mountain area in in northeast Arizona.
+A snowy high mountain area in northeast Arizona.
 
 [01:27:16] Edward A. Dames:  
 Right.
@@ -1148,7 +1148,7 @@ We would not report this to the Secretary of the Air Force unless we ran about t
 Okay. Now, let us deal with some of this other wild information that we've got. I don't know whether you've had access to my website or not.
 
 [01:28:21] Edward A. Dames:  
-I I took a look at it earlier this evening.
+I took a look at it earlier this evening.
 
 [01:28:23] Art Bell:  
 Ah. We have these military photographs, these Goznein photographs, of something apparently very large. I mean, there it is in infrared and analog. Any thoughts?
@@ -1178,7 +1178,7 @@ Now, where would they be at this juncture? We have most of the land-based system
 That is an interesting question. My understanding is that a lot of the Russian subs are dry docked. Some of them remain active. I guess some of the top of the line stuff remains active for whatever reason. And that's about all I could tell you. I, you know, it's kind of information out of Russia is very scattered, and I don't know what they're doing militarily.
 
 [01:31:03] Edward A. Dames:  
-The Russians were no slumps when it came to military technology, as you know, yes, they they lost the economic war, but they did not by any by any means lose the strategic war. In fact, some of their some of their military capabilities were were extremely brilliant. The SS eighteen is is a good case in point. One of the best ICBMs ever made was one of the most formidable threats to this country until the end of the Cold War. But the Soviets had their own SDI program, or really a response to our SDI program.
+The Russians were no slumps when it came to military technology, as you know, yes, they lost the economic war, but they did not by any by any means lose the strategic war. In fact, some of their some of their military capabilities were were extremely brilliant. The SS eighteen is is a good case in point. One of the best ICBMs ever made was one of the most formidable threats to this country until the end of the Cold War. But the Soviets had their own SDI program, or really a response to our SDI program.
 
 [01:31:44] Art Bell:  
 Right.
@@ -1196,7 +1196,7 @@ Other things out there.
 Now there have been reports over the last several days of a lot of active work going on in Russia digging very deep bunkers. I mean that that work is still going on actively right now, despite their financial hardships. And you've got to scratch your head about that one a little bit too. Why would they be spending precious money, rubles, on digging hardened bunkers when all the war is supposed to be over?
 
 [01:32:35] Edward A. Dames:  
-Well, it's still a very very dangerous world. It's more dangerous than it was during the mutually assured destruction period in in many ways. And for continuity of government purposes, you'd still, in order to have a country left after a possible war, you'd have to have a command structure, command control, communications, computers, and intelligence. All of those things are in very deep bunkers, similar to Cheyenne Mountain. We have ours, and the Cold War is over.
+Well, it's still a very very dangerous world. It's more dangerous than it was during the mutually assured destruction period in many ways. And for continuity of government purposes, you'd still, in order to have a country left after a possible war, you'd have to have a command structure, command control, communications, computers, and intelligence. All of those things are in very deep bunkers, similar to Cheyenne Mountain. We have ours, and the Cold War is over.
 
 [01:33:07] Art Bell:  
 We do, but they're still digging like crazy, and you've got to wonder, scratch your head about that a little bit. All right, we have also a rash, and I mean a rash, of sightings that began in March, about mid-March. Certainly, the Phoenix sightings were extraordinary. There were no flares, and we seem to be in a period of very, very heightened sightings of all kinds of things crossing our skies that don't make sense. So, as a general question, do you make anything out of that?
@@ -1319,7 +1319,7 @@ That might be a good guess.
 That's all I'm doing is guessing. Well, I know you've got a busy night, and I want to thank you for coming on the air. I'd be glad to hold you over half hour and let you take some calls if you want them, but it's up to you.
 
 [01:40:20] Edward A. Dames:  
-I think the calls would probably be of asking me about operational questions, and I and I I don't think in this particular case, Art, I really would be able to answer them.
+I think the calls would probably be of asking me about operational questions, and I and I don't think in this particular case, Art, I really would be able to answer them.
 
 [01:40:33] Art Bell:  
 Okay, so you've given us basically as much as you can.
@@ -1430,7 +1430,7 @@ And
 I think some of it was also seen on Extra.
 
 [01:50:52] Art Bell:  
-On Extra? Oh, that-that's where I saw it. That's where I saw it on Extra. All right. I I don't know even what to make of all that. But add to that now the high strangeness we have of this alert going on 13 hours that I know of.
+On Extra? Oh, that-that's where I saw it. That's where I saw it on Extra. All right. I don't know even what to make of all that. But add to that now the high strangeness we have of this alert going on 13 hours that I know of.
 
 [01:51:09] Bill Hamilton:  
 Yeah.
@@ -1466,7 +1466,7 @@ What do you think? You heard Peter Davenport describing his contact on these.
 Well, if this is an actual object, its dimensions are incredible, and what's it doing in our atmosphere? What is it? Where did it come from? What's it here for? Is it still around, or did deploy something that the military is very concerned about? These would be my questions. Well, if this is an actual object.
 
 [01:53:26] Art Bell:  
-Now I'm just a talk show host, and I I don't even know a lot about NORAD and what provokes it, but I understand they are concerned with matters of space and strategic matters, whether they be submarines or strategic launches from somewhere in the world, that would get to us. That's what NORAD's all about, I guess.
+Now I'm just a talk show host, and I don't even know a lot about NORAD and what provokes it, but I understand they are concerned with matters of space and strategic matters, whether they be submarines or strategic launches from somewhere in the world, that would get to us. That's what NORAD's all about, I guess.
 
 [01:53:44] Bill Hamilton:  
 Yeah.
@@ -1475,7 +1475,7 @@ Yeah.
 Now, I can imagine they would be much more concerned with an object like we apparently have photographs of here, than they would be about some guy with a truck bomb, for example, or even even an A ten, for example.
 
 [01:54:01] Bill Hamilton:  
-I I would think I mean that that's their mission is to be concerned with air defense and Space Command. I know which is located in the same location is concerned with what they're picking up with the defense satellites.
+I would think I mean that that's their mission is to be concerned with air defense and Space Command. I know which is located in the same location is concerned with what they're picking up with the defense satellites.
 
 [01:54:22] Art Bell:  
 All right. Again, a similar question to you as the others. Would it be your feeling, Bill, that if something serious was going on, which it must be for this alert to be going on, that we would be told the truth about the reason for the alert?
@@ -1723,7 +1723,7 @@ My wife's brother is not in the service, but he's been with the government for a
 Yes,
 
 [02:10:52] Caller 19:  
-And he basically said, "Take mom and the rest of the family and get out of Louisville for this weekend." I don't know whether you realize or not, but Louisville has a derby festival this weekend. A what? It's a Kentucky Derby coming up in May. Right. We have a derby festival this weekend, and every year we have the biggest fireworks show in in the country, and that's coming up this on the nineteenth, coincidentally. Also this year, we're having the biggest air show in history on Saturday the nineteenth. Now, what is very odd is with this, ATN been missing, and we're having an air show. You know, what's to say this thing can't just come by, and people think we're gonna we're gonna draw well over a million people within a 3-mile radius.
+And he basically said, "Take mom and the rest of the family and get out of Louisville for this weekend." I don't know whether you realize or not, but Louisville has a derby festival this weekend. A what? It's a Kentucky Derby coming up in May. Right. We have a derby festival this weekend, and every year we have the biggest fireworks show in the country, and that's coming up this on the nineteenth, coincidentally. Also this year, we're having the biggest air show in history on Saturday the nineteenth. Now, what is very odd is with this, ATN been missing, and we're having an air show. You know, what's to say this thing can't just come by, and people think we're gonna we're gonna draw well over a million people within a 3-mile radius.
 
 [02:11:39] Art Bell:  
 Yeah,
@@ -1738,7 +1738,7 @@ Well, thanks for scaring the hell out of everybody in Louisville.
 Yeah, well, better they know than not knowing, you know.
 
 [02:12:22] Art Bell:  
-I I appreciate the call, thank you. And again, I want to warn the audience: what you're hearing is from the general public. I have no way of verifying what that man said. I I I don't doubt his sincerity. Sounded sincere, but you never ever know. It's it is the nature of open line talk radio. First time caller line, you're on the air. Good morning.
+I appreciate the call, thank you. And again, I want to warn the audience: what you're hearing is from the general public. I have no way of verifying what that man said. I I I don't doubt his sincerity. Sounded sincere, but you never ever know. It's it is the nature of open line talk radio. First time caller line, you're on the air. Good morning.
 
 [02:12:50] Caller 20:  
 Hey Art, I'm calling from Colorado.
@@ -1786,7 +1786,7 @@ Yeah, that's what we need to hope. All right, I thank you for the call.
 Thanks.
 
 [02:14:08] Art Bell:  
-Take care. But it has been an odd period so far this spring, hasn't it? I I have no idea how to explain the Goes nine photographs that we've got up on the website right now. No idea. Can't possibly explain it to you. I got a call that they were there from Peter Davenport. and they're up there. You can go look at them, tear them apart, pixelate them, do whatever you want. I can't begin to explain, nor am I going to try what they are. I'm just going to tell you it's part of what's occurring. Can't you feel it? Things quickening, things beginning to move faster and faster at an exponential rate. Yes, I know you can. Hello, Art. I thought you might find this interesting. Bruce, listening in Denver, says, " I've been attempting to get a radar picture from stations along the west coast over the Internet, every radar site that I tried said radar data temporarily unavailable. Site I was trying were on the Weather Channel website. Usually, I have no problem getting an up-to-date radar image, but tonight, nothing is working. I've not tried other sites in the U.S. yet. I'm going to do that now, but I thought that you might want to know about this, so I dropped you. I dropped offline to let you know. Thank you, Bruce. East of the Rockies, you're on the air. Good morning.
+Take care. But it has been an odd period so far this spring, hasn't it? I have no idea how to explain the Goes nine photographs that we've got up on the website right now. No idea. Can't possibly explain it to you. I got a call that they were there from Peter Davenport. and they're up there. You can go look at them, tear them apart, pixelate them, do whatever you want. I can't begin to explain, nor am I going to try what they are. I'm just going to tell you it's part of what's occurring. Can't you feel it? Things quickening, things beginning to move faster and faster at an exponential rate. Yes, I know you can. Hello, Art. I thought you might find this interesting. Bruce, listening in Denver, says, " I've been attempting to get a radar picture from stations along the west coast over the Internet, every radar site that I tried said radar data temporarily unavailable. Site I was trying were on the Weather Channel website. Usually, I have no problem getting an up-to-date radar image, but tonight, nothing is working. I've not tried other sites in the U.S. yet. I'm going to do that now, but I thought that you might want to know about this, so I dropped you. I dropped offline to let you know. Thank you, Bruce. East of the Rockies, you're on the air. Good morning.
 
 [02:15:57] Caller 21 (Pat):  
 Hi, Art. This is Pat from Fort Worth.
@@ -2275,7 +2275,7 @@ This is Les in Alaska.
 Yes, sir.
 
 [02:39:58] Caller 30 (Les):  
-And well, I want to. I used to live in Arizona myself. Yes. In in Cottonwood, Northern Arizona, and I've seen a few things a long time ago, though you know, just unexplainable things. And my grandmother, I was raised with my grandparents. She used to work at Fort Wingate in New Mexico.
+And well, I want to. I used to live in Arizona myself. Yes. In Cottonwood, Northern Arizona, and I've seen a few things a long time ago, though you know, just unexplainable things. And my grandmother, I was raised with my grandparents. She used to work at Fort Wingate in New Mexico.
 
 [02:40:19] Art Bell:  
 Right.

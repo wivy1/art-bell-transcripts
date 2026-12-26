@@ -582,7 +582,7 @@ Well, yeah, store food, but we're going to have to, as a as a country, start rea
 It's true. There's a horrendous drought in the Midwest. What can you forecast for that? Is there going to be relief, or it just continues to worsen?
 
 [01:14:18] Edward A. Dames:  
-The crop shortages and the price of food is going. They're both going to become aggravated by this situation to the point where we are either going to have to grow food underground or in hermetically sealed above ground units. Crops need light, so we're going to have to have. They're going to have to have light. We're running. We're going to run into some serious problems. We'll probably have to, in in a number of years, import food from climates that are not covered, that are not dust clouded or dust enshrouded, and that's north, predominantly the southern hemispheres. But they'll have their own problems because you know the dust is both a blessing and a curse. The ozone, as the ozone holes, I say not just one hole, but holes begin to occur. This is kind of a metastasis and and the a cancer that's eating away at the upper levels of the atmosphere that I don't think scientists have detected yet. When this begins to occur, the dust cover in North America and in Europe and in the mid latitudes will prevent us from receiving the deleterious effects of UVB. But the light, all the light that's required to grow crops normally will be in the southern latitudes, and there those crops will be exposed to UVB high levels of ionizing radiation. And it's kind of a damned-if-you-do, damned-if-you-don't situation. The very bottom of the food chain will begin to die off in those latitudes because of the ionizing radiation. So we're in for some grim times,
+The crop shortages and the price of food is going. They're both going to become aggravated by this situation to the point where we are either going to have to grow food underground or in hermetically sealed above ground units. Crops need light, so we're going to have to have. They're going to have to have light. We're running. We're going to run into some serious problems. We'll probably have to, in a number of years, import food from climates that are not covered, that are not dust clouded or dust enshrouded, and that's north, predominantly the southern hemispheres. But they'll have their own problems because you know the dust is both a blessing and a curse. The ozone, as the ozone holes, I say not just one hole, but holes begin to occur. This is kind of a metastasis and and the a cancer that's eating away at the upper levels of the atmosphere that I don't think scientists have detected yet. When this begins to occur, the dust cover in North America and in Europe and in the mid latitudes will prevent us from receiving the deleterious effects of UVB. But the light, all the light that's required to grow crops normally will be in the southern latitudes, and there those crops will be exposed to UVB high levels of ionizing radiation. And it's kind of a damned-if-you-do, damned-if-you-don't situation. The very bottom of the food chain will begin to die off in those latitudes because of the ionizing radiation. So we're in for some grim times,
 
 [01:15:54] Art Bell:  
 Major. When did you begin coming to these conclusions? At when did this data begin to harden for you?
@@ -1344,7 +1344,7 @@ No, I'm in Nebraska.
 Nebraska. Yeah. I saw the ones. Oh my God.
 
 [02:27:14] Caller 18:  
-That same cell came right over us too. Well, while we were having tornado watches or warnings, I saw the film on the TV set about those. In in Colorado.
+That same cell came right over us too. Well, while we were having tornado watches or warnings, I saw the film on the TV set about those. In Colorado.
 
 [02:27:24] Art Bell:  
 Oh, that must have been great.
@@ -1385,7 +1385,7 @@ Glad you didn't too.
 I saw about seven or eight funnel clouds too, drop out of the sky and go back up.
 
 [02:28:07] Art Bell:  
-A lot, a lot of times, a lot of tornadoes. Now they're finding that more and more now because of Doppler radar. Something we talked with Lynn about the other night. But there are a lot more tornadoes than are ever reported because of exactly that. They drop out of the cloud, they never touch the ground, but they they definitely are there. And I'm thinking even with the additional reporting, We are entering strange times.
+A lot, a lot of times, a lot of tornadoes. Now they're finding that more and more now because of Doppler radar. Something we talked with Lynn about the other night. But there are a lot more tornadoes than are ever reported because of exactly that. They drop out of the cloud, they never touch the ground, but they definitely are there. And I'm thinking even with the additional reporting, We are entering strange times.
 
 [02:28:33] Caller 18:  
 Very well. I, I was going to say. I remember we had a tornado warning or a tornado drill in school back in, and it was eight o'clock in the morning and I was in biology class. My biology teacher said that tornadoes in the morning time are very very rare.

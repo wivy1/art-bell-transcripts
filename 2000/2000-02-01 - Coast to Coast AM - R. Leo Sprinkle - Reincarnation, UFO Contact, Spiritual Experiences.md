@@ -119,7 +119,7 @@ And so this is the kind of experience that any UFO investigator will have over a
 All right. Well, you're a professor in counseling psychology. That's where your PhD is. So let me ask you this: If there was general knowledge, professor, about our astronauts, by our astronauts, that indeed these things that we see on occasional shuttle mission videos and so forth and so on, these things really are going on, and they all know it and they can't talk about it. The history of our astronauts is a rather interesting one, full of life difficulties, psychological problems, drinking problems. Is it possible that they are holding information that they are forced to hold, and that it's affecting their lives in a very, very negative way?
 
 [00:15:57] R. Leo Sprinkle:  
-I would think so. Yes, that seems to be true of any anybody who has a dark secret, whether it's of the UFOs or anything else. I I would agree with the view that sooner or later, the attempt to cover up information results in difficulty for the individual, and also represents what sociologists would see as moral or problems of the kind of morality as well as the sense of morale within the society, and that's where I think that the last few years, the the Cold War difficulties, I think, is a indication that we all, as a society, know underneath that E.T.s are here, but we are reluctant to let ourselves consciously be aware of it. And I think that's one reason why we experience some of the social difficulties.
+I would think so. Yes, that seems to be true of any anybody who has a dark secret, whether it's of the UFOs or anything else. I would agree with the view that sooner or later, the attempt to cover up information results in difficulty for the individual, and also represents what sociologists would see as moral or problems of the kind of morality as well as the sense of morale within the society, and that's where I think that the last few years, the the Cold War difficulties, I think, is a indication that we all, as a society, know underneath that E.T.s are here, but we are reluctant to let ourselves consciously be aware of it. And I think that's one reason why we experience some of the social difficulties.
 
 [00:16:55] Art Bell:  
 Even Neil Armstrong, who seems quite well grounded, at a Christmas party at the White House, made some really intriguing statements that were obviously designed to try and get you to look between the lines while still staying over on the safe side of not really blowing it. Just sort of intriguing. You got to read between the lines of what I'm saying here, folks. Kind of statement.
@@ -173,7 +173,7 @@ And then the movie that he and his wife wrote, of course, showed what his game h
 Hiding the physical evidence. What's the best? I I hold on to some physical evidence myself, Professor, and have had it for quite some time. It's material that nobody can explain, nobody can duplicate. Really, an interesting material. How much more physical evidence is out there?
 
 [00:24:35] R. Leo Sprinkle:  
-I don't know personally. I've seen some artifacts of the the National Enquirer UFO panel: J. Allen Hynek and Harder and Salisbury others. We we would get artifacts from time to time, and the various laboratories would not be able to explain what the metallic substances were.
+I don't know personally. I've seen some artifacts of the the National Enquirer UFO panel: J. Allen Hynek and Harder and Salisbury others. We would get artifacts from time to time, and the various laboratories would not be able to explain what the metallic substances were.
 
 [00:24:55] Art Bell:  
 Precisely.
@@ -230,10 +230,10 @@ Yes, although there are also conventional physicists like Dr. Hal Puthoff and ot
 Would that be like a quantum computer? Development of a quantum computer, something along those lines.
 
 [00:30:49] R. Leo Sprinkle:  
-It could well be, and I I just regret that I don't have the capacity to understand it. But he's applied many of his theories along with others in Physical Review and the other conventional literature for physicists. So it's potential which I think someday engineers as well as physicists will be able to realize.
+It could well be, and I just regret that I don't have the capacity to understand it. But he's applied many of his theories along with others in Physical Review and the other conventional literature for physicists. So it's potential which I think someday engineers as well as physicists will be able to realize.
 
 [00:31:19] Art Bell:  
-I want to tell you something, Doctor, and you're the one that I I think it would be proper for me to tell. And maybe you can help me out here. I am going to in June I'll be 55 years old.
+I want to tell you something, Doctor, and you're the one that I think it would be proper for me to tell. And maybe you can help me out here. I am going to in June I'll be 55 years old.
 
 [00:31:31] R. Leo Sprinkle:  
 Yeah,
@@ -257,7 +257,7 @@ I don't either,
 Some people describe the feeling that they are more than one set of personality characteristics, and all of us share to some extent a variety of selves or identities that we subsume under you know the name or the ego. And it may well be that you're having those kind of experiences, or it may be something beyond. But that's fascinating. I hope you keep track of it, and maybe someday you'll have a label for it.
 
 [00:33:37] Art Bell:  
-I I yeah I don't know I have no idea what it is. I I just know that it's new to me. It's about two months old, and it's been going on consistently, and it's so vivid, Doctor, that I can awaken and I can describe buildings and towns. I can name people's names. I can tell you what I was doing in this life, and it's. Do you
+I I yeah I don't know I have no idea what it is. I just know that it's new to me. It's about two months old, and it's been going on consistently, and it's so vivid, Doctor, that I can awaken and I can describe buildings and towns. I can name people's names. I can tell you what I was doing in this life, and it's. Do you
 
 [00:33:59] R. Leo Sprinkle:  
 Have a sense of time when, when.
@@ -284,7 +284,7 @@ Oh, it's very strong. I'll just mention some of the lines, and then if it's of i
 Until it was voted out. I hear
 
 [00:35:37] R. Leo Sprinkle:  
-Until right in 500. Well, the there was a council that was supposed to meet with both the Eastern Pope and the Western Pope, and they they were going to consider the possibility of eliminating the philosophy of a guy named Origen, O-R-I-G-E-N, marvelous name. And one of the popes wasn't able to attend, according to the documents, and so Christians were left with kind of a chasm between belief and disbelief. Because some people say that Origen's philosophy was was cast out. Some say that it wasn't, and others didn't know. And so many formal doctrines have been described. Of course, later on, one of the emperors decided that reincarnation was out, and so the Cathars in France and other places were punished, tortured, killed, and that seems to be.
+Until right in 500. Well, the there was a council that was supposed to meet with both the Eastern Pope and the Western Pope, and they were going to consider the possibility of eliminating the philosophy of a guy named Origen, O-R-I-G-E-N, marvelous name. And one of the popes wasn't able to attend, according to the documents, and so Christians were left with kind of a chasm between belief and disbelief. Because some people say that Origen's philosophy was was cast out. Some say that it wasn't, and others didn't know. And so many formal doctrines have been described. Of course, later on, one of the emperors decided that reincarnation was out, and so the Cathars in France and other places were punished, tortured, killed, and that seems to be.
 
 [00:36:42] Art Bell:  
 Wouldn't that be an expected act of government? to cast that out. In other words, if there's reincarnation, then there is not the control of the fear of God and the burning pit of hell and all the rest of that. Right.
@@ -338,7 +338,7 @@ Yes, I've seen the TV announcement. I haven't seen the program.
 Right. Is there a barrier, in your opinion, between the living and between those who have passed away? Is there a period of time between lives, a period of time when one might be on what we call the other side, or in some great celestial waiting room of souls, or something like that? In other words, the nature, I guess, of this multiple life thing.
 
 [00:41:39] R. Leo Sprinkle:  
-Yes, there seems to be a lot of evidence to support that. I was thinking of a book that Canadian psychiatrist wrote. I'm having trouble remembering his name about in between lives. Also, Dr. Let's see, Newton, Michael Newton, I believe it is, written a book called "Journey of Souls," describing what seems to go on between lives, my wife and I have done a couple of hundred workshops in the last 20 years with a couple of thousand people, based upon the work of Helen Wambach. She was a clinical psychologist who did a lot of workshops. Dr. Chet Snow in France did a lot of workshops, and the evidence is interesting. No matter what culture, no matter what group of people, there are similar kinds of evidence that people describe in what they think is a period of waiting in between lives, where lessons go on and people draw up their plans for the next incarnation and how they'll handle themselves and their relationships and amount of information is fascinating. And of course, a person who is skeptical can try it himself or herself see if they get some results. But it does seem as if there's an ongoing aspect of our soul or our higher self that has a much higher view or or perspective than what we have in in our generally day-to-day human life.
+Yes, there seems to be a lot of evidence to support that. I was thinking of a book that Canadian psychiatrist wrote. I'm having trouble remembering his name about in between lives. Also, Dr. Let's see, Newton, Michael Newton, I believe it is, written a book called "Journey of Souls," describing what seems to go on between lives, my wife and I have done a couple of hundred workshops in the last 20 years with a couple of thousand people, based upon the work of Helen Wambach. She was a clinical psychologist who did a lot of workshops. Dr. Chet Snow in France did a lot of workshops, and the evidence is interesting. No matter what culture, no matter what group of people, there are similar kinds of evidence that people describe in what they think is a period of waiting in between lives, where lessons go on and people draw up their plans for the next incarnation and how they'll handle themselves and their relationships and amount of information is fascinating. And of course, a person who is skeptical can try it himself or herself see if they get some results. But it does seem as if there's an ongoing aspect of our soul or our higher self that has a much higher view or or perspective than what we have in our generally day-to-day human life.
 
 [00:43:08] Art Bell:  
 There are people who claim that they have some knowledge or contact on the other side. Have you looked into these people?
@@ -458,7 +458,7 @@ I interviewed probably for more hours than anybody else in the media, Colonel Co
 Interesting.
 
 [00:52:20] Art Bell:  
-And the guy was telling the truth. Yes. I mean, there's simply no question about it. He was telling the truth. Now. I put a period at the end of that. The guy was telling the truth, so so that tells me that this really is going on within our government and has been for some time. But how? I mean, our government is not. On the one hand, I I generally believe, and everybody said, "Oh, come on, couldn't be," because no government could keep that secret for that long. Couldn't happen. How do you respond to that?
+And the guy was telling the truth. Yes. I mean, there's simply no question about it. He was telling the truth. Now. I put a period at the end of that. The guy was telling the truth, so so that tells me that this really is going on within our government and has been for some time. But how? I mean, our government is not. On the one hand, I generally believe, and everybody said, "Oh, come on, couldn't be," because no government could keep that secret for that long. Couldn't happen. How do you respond to that?
 
 [00:52:58] R. Leo Sprinkle:  
 And I respond in the way professors do: ye and nay. Yes, governments can keep secrets, but no, they can't keep a big secret. And so the way to deal with it is disinformation: to provide some information that's true and some information that isn't true.
@@ -756,7 +756,7 @@ So good for you that you can talk about it.
 Yes, but I had something that Art Bell has spoken about many times, and that is about space travel, and you can't do it because if we have space travel, how are we going to get there, and so forth and so on. And at one time, I had a poltergeist. That's not important, but the experiences that I had were things disappearing and then coming back. And I went to UCLA and sought help from a doctor Anna, who was with Doctor Stella Morse at that time. That was in
 
 [01:24:27] Art Bell:  
-1972\. And they they examined you.
+1972\. And they examined you.
 
 [01:24:28] Caller 1:  
 Yes, and he said I was sensitive, and I said, Well, how do I get rid of this? And he said, He said it's a gift, and I said I call it a curse. And he said, No, you should learn how to get more of it, but also learn to direct your energy someplace
@@ -885,7 +885,7 @@ Listen, my dad was a colonel in the Air Force, retired out of Bergstrom Air Forc
 Yes.
 
 [01:30:29] Caller 3 (Jeff Waller):  
-And my comment is, a couple of times, I actually had an occasion to speak with him. On occasion, actually, only one time, actually, he actually divulges these these this information to me. But in one occasion, he was as a fighter pilot instructor, he was observing his squadron on the deck at of at a Nevada Nellis Air Force Base, I believe, and he observed an object come upon his wingtip. And these are things he told me. And only after I asked him, after knowledge of, I actually had to ask him under these questions, he told me that he saw these things come upon his wingtip one time, and it followed him for five to seven minutes. He was on the deck in a T-33. This thing took off at a 45 degree angle, accelerated at a speed that he estimated in in excess of 10,000 miles an hour, made a right angle turn in the atmosphere at that rate of speed, of course, he did everything he could as he told me to keep him flying into a mountain, and landed it and went immediately to ops. He told me he was debriefed. He made no bones about it. The fact that the they recorded the information, it was a an instructional flight, and all the information was sent on to the powers that be. And on another occasion, after this, of course, I was born in '60, and this was late '50s, and I was born in '60, and he was he was on at the Pentagon, and he had an occasion to to to get to know one of the women in Project Blue Book at the Pentagon, at the actual office in the Pentagon, which and was quite alarming to understand that there were only five or eight or nine people involved in that actual project directly,
+And my comment is, a couple of times, I actually had an occasion to speak with him. On occasion, actually, only one time, actually, he actually divulges these these this information to me. But in one occasion, he was as a fighter pilot instructor, he was observing his squadron on the deck at of at a Nevada Nellis Air Force Base, I believe, and he observed an object come upon his wingtip. And these are things he told me. And only after I asked him, after knowledge of, I actually had to ask him under these questions, he told me that he saw these things come upon his wingtip one time, and it followed him for five to seven minutes. He was on the deck in a T-33. This thing took off at a 45 degree angle, accelerated at a speed that he estimated in excess of 10,000 miles an hour, made a right angle turn in the atmosphere at that rate of speed, of course, he did everything he could as he told me to keep him flying into a mountain, and landed it and went immediately to ops. He told me he was debriefed. He made no bones about it. The fact that the they recorded the information, it was a an instructional flight, and all the information was sent on to the powers that be. And on another occasion, after this, of course, I was born in '60, and this was late '50s, and I was born in '60, and he was he was on at the Pentagon, and he had an occasion to to to get to know one of the women in Project Blue Book at the Pentagon, at the actual office in the Pentagon, which and was quite alarming to understand that there were only five or eight or nine people involved in that actual project directly,
 
 [01:32:24] Caller 3 (Jeff Waller):  
 And one of the people was a woman who was the secretary, and he kind of humorously took her out on occasion and on occasion got her kind of tipsy at the officers' club, and the only time I ever saw my dad's goosebumps raise on his arms was when he told me what he what she said after after she got a little bit drunk, and she told him, Bob, all I do is shred papers, and you would freak out if I told you what I read and shred.
@@ -1455,7 +1455,7 @@ Chicago, Chicago Sun-Times, huh?
 Yes.
 
 [02:11:15] Art Bell:  
-All right, I appreciate the call, sir. Thank you. What am I to say about that? The media is the mainstream media can't avoid the temptation to smirk and laugh and deride, and that's what they do. They have to do it because, I mean, think about it a little bit. If they didn't do that, that would mean they'd have to deal with it straight on as a serious story, huh? And they they couldn't have that, could they? So you've got to do one or the other, and I suppose it's a whole lot easier to smirk than it is to dispatch somebody to get proof. International line, you're on the air. Hello.
+All right, I appreciate the call, sir. Thank you. What am I to say about that? The media is the mainstream media can't avoid the temptation to smirk and laugh and deride, and that's what they do. They have to do it because, I mean, think about it a little bit. If they didn't do that, that would mean they'd have to deal with it straight on as a serious story, huh? And they couldn't have that, could they? So you've got to do one or the other, and I suppose it's a whole lot easier to smirk than it is to dispatch somebody to get proof. International line, you're on the air. Hello.
 
 [02:12:05] Caller 12:  
 Art, I have one thing for you here.
@@ -1551,7 +1551,7 @@ Right. And it seems that more that that may be the more simple answer that that 
 Okay. I disagree with that.
 
 [02:15:01] Caller 13:  
-Okay, well, I mean, I I hope I'm wrong. Honestly, I hope I'm wrong. But it just seems that we're so addicted from Hollywood. All the movies that we see-they're so exciting-and and you know, we're like grown up, you know, to think that we're so special and we can be movie stars and all this stuff.
+Okay, well, I mean, I hope I'm wrong. Honestly, I hope I'm wrong. But it just seems that we're so addicted from Hollywood. All the movies that we see-they're so exciting-and and you know, we're like grown up, you know, to think that we're so special and we can be movie stars and all this stuff.
 
 [02:15:19] Art Bell:  
 Yeah.
@@ -1785,7 +1785,7 @@ Huh. Yeah, I didn't think much of much of what happened with that, but I've hear
 Do you know if there's any truth to that?
 
 [02:25:39] Art Bell:  
-Oh yeah, sure. They had a very serious Y two K problem at the Pentagon, which they actually announced that New Year's Eve. They actually came on CNN and said that they they had had some satellites, very important ones, go down, and yes, oh yes, and computers. They had quite a bit of trouble. The one thing I will notice about Y two K, despite the fact that by and large there was no problem, there have been an awful lot of things that have gone wrong, and every single one of them always times it, no matter what it is, no matter what went down, no matter what computers has developed, they always say, "But it's not Y2K related." I don't care what it is. Even in the radio industry, the ratings are late. Now normally the ratings should have been out like three weeks ago, but something happened to the computers and the diaries they call them, and but it's not Y2K related. That was latest, and I don't know how many of those I've heard. It's a standard disclaimer line, but not Y2K related. International line, you're on the air. Hi.
+Oh yeah, sure. They had a very serious Y two K problem at the Pentagon, which they actually announced that New Year's Eve. They actually came on CNN and said that they had had some satellites, very important ones, go down, and yes, oh yes, and computers. They had quite a bit of trouble. The one thing I will notice about Y two K, despite the fact that by and large there was no problem, there have been an awful lot of things that have gone wrong, and every single one of them always times it, no matter what it is, no matter what went down, no matter what computers has developed, they always say, "But it's not Y2K related." I don't care what it is. Even in the radio industry, the ratings are late. Now normally the ratings should have been out like three weeks ago, but something happened to the computers and the diaries they call them, and but it's not Y2K related. That was latest, and I don't know how many of those I've heard. It's a standard disclaimer line, but not Y2K related. International line, you're on the air. Hi.
 
 [02:26:58] Caller 18:  
 Hi, Mr. Bell. I was wondering if you could get a guest on. It's you're

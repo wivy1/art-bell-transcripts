@@ -398,7 +398,7 @@ I just think this guy's doing an honorable thing by defending this man. He has a
 He does. It's true. Yes,
 
 [00:27:16] Caller 4:  
-Absolutely. And and it's a shame that these people in in Oklahoma had to be killed. But but no matter how many people that he killed in Oklahoma, it's nothing worse than what the government did to those people in Waco.
+Absolutely. And and it's a shame that these people in Oklahoma had to be killed. But but no matter how many people that he killed in Oklahoma, it's nothing worse than what the government did to those people in Waco.
 
 [00:27:30] Art Bell:  
 I keep hearing that again and again, as though one justifies the other. It doesn't justify it. Why do we still have to live in this? Then why do you say it? Either one of you.
@@ -1688,7 +1688,7 @@ Douglas.
 Yes.
 
 [01:33:06] Caller 26 (Sam):  
-I was interested in finding out. Or actually, one of my arguments is, is that if you're so passionately interested in in what McVeigh is doing, and if you really believe what he is believing, wouldn't you think that that would jeopardize the quality of defense that you could give him?
+I was interested in finding out. Or actually, one of my arguments is, is that if you're so passionately interested in what McVeigh is doing, and if you really believe what he is believing, wouldn't you think that that would jeopardize the quality of defense that you could give him?
 
 [01:33:25] Douglas Palaschak:  
 No, I'll tell you why. It's been my experience when I have defended people whose views were a little off the wall, but in agreement with mine, I'm more empathetic. I'm thinking what they're thinking, and you know, nobody likes to do wrong. Everybody, generally speaking, who does something usually thinks it's right, or or they lost control, as in the case of somebody who shoots somebody in argument. McVeigh, more than most people, was morally committed to the righteousness of his activity, I believe.
@@ -2176,7 +2176,7 @@ So you see, he's trying to accuse me of not believing in conspiracies, and, sir,
 
 There's a lot of lawlessness going on. There are a lot of sick, sick people out there, like Mr. McVeigh, should he be the one who committed that act, who think they're killing in the name of correcting some injustice in a government whose very basis is set up to redress those kind of things properly and within the system. So, do I leap to conspiracies? No, I don't. Do I do I take a good practical look at what's occurring? Yes, our rights are being eroded. No, it's not some grand conspiracy.
 
-America is not any longer a moral place. America is not any more any longer, what it once was, ladies and gentlemen. And it was once great. And if we're moving away from greatness, it's not because of what government's doing. It's because of we are government. Don't you understand? We are government. Each individual person in America, if this is going to work, is government. We are. We're all part of the same. You're all in the same pool here, you know. So we're beginning to get to the point where we're out of control. We're lawless. The government, by definition, should be stepping in. It is their job to step in and prevent the innocent, the killing of innocent civilians. Their job to prevent people from raping and robbing banks and doing things that, as a civilized society, we we know we must have laws against. So the government is reacting. There's a danger it may overreact, but they're reacting properly, in my opinion. Not everything they've done is proper. That's for doggone sure, and that includes Waco and Ruby Ridge.
+America is not any longer a moral place. America is not any more any longer, what it once was, ladies and gentlemen. And it was once great. And if we're moving away from greatness, it's not because of what government's doing. It's because of we are government. Don't you understand? We are government. Each individual person in America, if this is going to work, is government. We are. We're all part of the same. You're all in the same pool here, you know. So we're beginning to get to the point where we're out of control. We're lawless. The government, by definition, should be stepping in. It is their job to step in and prevent the innocent, the killing of innocent civilians. Their job to prevent people from raping and robbing banks and doing things that, as a civilized society, we know we must have laws against. So the government is reacting. There's a danger it may overreact, but they're reacting properly, in my opinion. Not everything they've done is proper. That's for doggone sure, and that includes Waco and Ruby Ridge.
 
 Anyway, I did find it curious the president officially named Larry Potts as the FBI's brand new deputy director, the very man who is now in charge of the Oklahoma City bombing. Incredibly, the same man who was just censured, which is a very serious thing in the FBI, for his role in the Randy Weaver siege, in which Mr. Weaver's wife was indeed shot with a baby in her arms. And he was involved in Waco. This man is not considered to be a friend of militias.
 
@@ -2523,7 +2523,7 @@ You think? You think our own government blew up that building? Is that what you-
 I'm not going to say. I'm not going to answer that question. That's got to come out in court. But-
 
 [02:32:18] Art Bell:  
-Well, I think by your lack of an answer, we we can assume your answer.
+Well, I think by your lack of an answer, we can assume your answer.
 
 [02:32:22] Caller 44:  
 No, you can't assume my answer. You can't assume my answer.
@@ -2712,7 +2712,7 @@ You've got a good point. A very good point. Thank you very much for the call, an
 
 Yeah, I can't recall ever a more difficult time in talk radio. And you know, the moment I heard about that bombing in Oklahoma City, I began to pray that it wasn't domestic. I knew what was coming. If it was domestic, I knew what was coming, and it's here now. And it's really serious. You know, it's really serious.
 
-How do we begin to get cooler heads to prevail? We appeal to those who call themselves patriots and are going to, you know, pick up the gun and carry the Constitution, go marching off as to war and blowing up buildings and whatever. Do we appeal to the government not to put people in in positions that are going to overreact, or that may even have grudges to bear. How do we appeal to get this stopped? How do we keep our America? These are some pretty important questions, aren't they? First time caller line, you're on the air.
+How do we begin to get cooler heads to prevail? We appeal to those who call themselves patriots and are going to, you know, pick up the gun and carry the Constitution, go marching off as to war and blowing up buildings and whatever. Do we appeal to the government not to put people in positions that are going to overreact, or that may even have grudges to bear. How do we appeal to get this stopped? How do we keep our America? These are some pretty important questions, aren't they? First time caller line, you're on the air.
 
 [02:52:52] Caller 48 (Dave):  
 Good morning, Art. This is Dave calling from Tucson.
@@ -2995,7 +2995,7 @@ And speaking of such, you know,
 It. I mean, it does its job. Not only does it terrorize the people, but it makes the government react in a way the government has no choice but to react in. Of course. Yeah, and the rest is obvious.
 
 [03:04:48] Caller 51 (John):  
-And you know, I was thinking about that too. What McBay done, and you know, it's a good thing. And I don't mean it in a morbid sense. But listen to my premise. It's a good thing that he didn't place that bomb outside that building at 12 o'clock at night. Because if he'd have done that, he wouldn't have killed all those people. I don't think that we would have had the same intensity. The FBI surely would have gone after him, but I think it would have sent a more cohesive message to these people that are on the fringe, saying that well, yeah, we can attack you whenever we want, see what we can do, but when there was personal lives, especially children, involved, I think us people in in America all banded together and say, well, these people are so evil, let's get after them.
+And you know, I was thinking about that too. What McBay done, and you know, it's a good thing. And I don't mean it in a morbid sense. But listen to my premise. It's a good thing that he didn't place that bomb outside that building at 12 o'clock at night. Because if he'd have done that, he wouldn't have killed all those people. I don't think that we would have had the same intensity. The FBI surely would have gone after him, but I think it would have sent a more cohesive message to these people that are on the fringe, saying that well, yeah, we can attack you whenever we want, see what we can do, but when there was personal lives, especially children, involved, I think us people in America all banded together and say, well, these people are so evil, let's get after them.
 
 [03:05:37] Art Bell:  
 You make a- you make a very good point. Thank you, sir. He really does make a very good point. It sounds a little sick, unless, unless, you know, you're listening very carefully. He's saying, I guess, that had they done this, say at midnight, when there would have been minimal, certainly there still would have been loss of life. I mean, there's no question about it. But it would have been very minimal compared to nine o'clock in the morning, huh?

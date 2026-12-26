@@ -69,7 +69,7 @@ But I must say I take a much more outrageous and robust view. I do not believe t
 Yes,
 
 [00:09:24] Larry Dossey:  
-I I think that it it may well mediate those kinds of experiences, but there's much more to this than just simply what those receptor sites and chemicals in the brain happen to be doing.
+I think that it it may well mediate those kinds of experiences, but there's much more to this than just simply what those receptor sites and chemicals in the brain happen to be doing.
 
 [00:09:35] Art Bell:  
 Are you familiar? You say you say you are with the research they're doing now on that part of the brain, which would seem I've heard rumors that with the proper stimulation of that part of the brain, people have what they describe as an out-of-body experience, an epiphany, a near-death experience, whatever. How much have they really done? Is that really true? That
@@ -99,7 +99,7 @@ And so what we need is a comprehensive model that doesn't force us to deny our o
 I hope we can. Well, we definitely can. All right. Our own, our consciousness, as we generally describe it, depends on space and time having certain laws that are repeatable and scientific, and and time being a linear thing that we can measure. We have clocks. We look at it. Time passes. We get old. We die, and so forth and so on. A linear time scale. But in the non-localized area of the mind, this same linear time isn't-it isn't the same, is it?
 
 [00:15:50] Larry Dossey:  
-No, it isn't. The experience of it is totally different. I suppose the commonest experience that people have of this non-linear, non-local aspect of space and time is during dreams. For example, during dreams, there's the sense that things take place. I mean, we we have dream events, but there's no sense that time is going anywhere. This is completely unlike the sense of flowing time that dominates waking experience. And this is viewed, of course, as a kind of a bogus experience of time as as not real and so on. But there are other areas of the world where where people dwell very comfortably with this non-local, non-linear, non-flowing sense of time. If you get past the Suez Canal, it's not difficult to, you know, traveling eastward to find culture after culture where they believe that that view of time is the real one, and that the one we experience in our waking life is the illusion.
+No, it isn't. The experience of it is totally different. I suppose the commonest experience that people have of this non-linear, non-local aspect of space and time is during dreams. For example, during dreams, there's the sense that things take place. I mean, we have dream events, but there's no sense that time is going anywhere. This is completely unlike the sense of flowing time that dominates waking experience. And this is viewed, of course, as a kind of a bogus experience of time as as not real and so on. But there are other areas of the world where where people dwell very comfortably with this non-local, non-linear, non-flowing sense of time. If you get past the Suez Canal, it's not difficult to, you know, traveling eastward to find culture after culture where they believe that that view of time is the real one, and that the one we experience in our waking life is the illusion.
 
 [00:16:52] Art Bell:  
 Which sort of is like the movie Matrix, right?
@@ -117,7 +117,7 @@ Yes, that's right. And I know that this has been belittled by skeptics and cynic
 Is that what he said?
 
 [00:18:03] Larry Dossey:  
-Yeah, this was in a moment of you know brazen honesty, and so Feynman told it like it was. This is a huge debate in in physics these days. You know there are these titanic arguments and struggles about what time is, and one of my favorite commentaries on this subject is the physicist Paul Davies, who writes books for lay people about the new physics. And Davies is quick to say in one of his books called Space and Time in the Modern Universe that there has never been an experiment in the entire history of modern science that shows that time flows. That's the fact of the matter, but yet we bring into these discussions of time all of these assumptions about time being linear and that just being the way it is. Well,
+Yeah, this was in a moment of you know brazen honesty, and so Feynman told it like it was. This is a huge debate in physics these days. You know there are these titanic arguments and struggles about what time is, and one of my favorite commentaries on this subject is the physicist Paul Davies, who writes books for lay people about the new physics. And Davies is quick to say in one of his books called Space and Time in the Modern Universe that there has never been an experiment in the entire history of modern science that shows that time flows. That's the fact of the matter, but yet we bring into these discussions of time all of these assumptions about time being linear and that just being the way it is. Well,
 
 [00:18:51] Art Bell:  
 Yet in Fort Collins, Colorado, we have an atomic clock that keeps a very, very accurate-I don't know-record, I guess, of how time, in fact, is passing in a very linear fashion, right down to the billionths of a second. Right. They've got that. So I mean, there, there really is, there really is a linear time, and it's hard to imagine. Hold on, Doctor. We're at the bottom of the hour. We'll come right back to this. I'm Art Bell, and this is Coast to Coast AM with Doctor Larry Dossey.
@@ -215,7 +215,7 @@ And that's when I stopped because I thought, I don't know what the hell I'm doin
 [00:31:24] Larry Dossey:  
 Well, I share your hesitation about this. As a matter of fact, I share it so much I wrote a book about this. called " Be Careful What You Pray For," and the the thrust of that book was to say, listen, there are some great unknowns here. We are not smart enough to try to micromanage the universe by our own agendas.
 
-And my contention in that book was that even though we're ignorant and we we we should really be careful, that doesn't mean we have to give up our power. And I rationalize this in this way: I think that there's a way to use our intentions and our wishes and our thoughts and our prayers by putting our wishes and thoughts and so on in the hands of a superior wisdom. In other words, I think it's probably better to say, well, when it comes to the weather, I have the power to influence it, but I'm not going to try to dictate how the universe ought to behave. I'm just going to say, may the best thing happen in this situation, may the best outcome prevail, or when it comes to prayer, I might pray, may Thy will be done. So I instigate an outcome, but I don't tell the world what to do. I share your hesitation in doing that.
+And my contention in that book was that even though we're ignorant and we should really be careful, that doesn't mean we have to give up our power. And I rationalize this in this way: I think that there's a way to use our intentions and our wishes and our thoughts and our prayers by putting our wishes and thoughts and so on in the hands of a superior wisdom. In other words, I think it's probably better to say, well, when it comes to the weather, I have the power to influence it, but I'm not going to try to dictate how the universe ought to behave. I'm just going to say, may the best thing happen in this situation, may the best outcome prevail, or when it comes to prayer, I might pray, may Thy will be done. So I instigate an outcome, but I don't tell the world what to do. I share your hesitation in doing that.
 
 [00:32:43] Art Bell:  
 Then of course, it begs this question too, and that is, while I've seen these things happen, I have no question about it. I know they happen. I know it can be done. I don't know how it's being done. In other words, is this Message or prayer, if you want to call it that, being received by a creator who is answering in some affirmative manner, or is it simply millions of minds and and as you have pointed out, the a power of consciousness that we have that doesn't have anything to do with God other than the fact that it might be God given that we can utilize, or is it intervention, divine intervention, the answering of prayers?
@@ -260,7 +260,7 @@ Well, let me just sort of suggest how complicated this really is. Back in 1988, 
 Right.
 
 [00:36:46] Larry Dossey:  
-Well, the thing worked, and so this suggested to people that boy, you know, born again Christians, they they really pack the gear. You know, if I'm sick, I want them to pray for me, that sort of thing.
+Well, the thing worked, and so this suggested to people that boy, you know, born again Christians, they really pack the gear. You know, if I'm sick, I want them to pray for me, that sort of thing.
 
 [00:36:57] Art Bell:  
 Right.
@@ -323,7 +323,7 @@ Yeah.
 Well, had you been sitting in Jodie Foster's seat, and asked if you believe in the God of the Bible, if you could carry that word forth for humanity, and put in her position, how would you have answered in any different way than she did?
 
 [00:38:41] Larry Dossey:  
-I must tell you that I was raised in that kind of Bible milieu. I I grew up in Central Texas, which we call the buckle of the Bible Belt.
+I must tell you that I was raised in that kind of Bible milieu. I grew up in Central Texas, which we call the buckle of the Bible Belt.
 
 [00:38:53] Art Bell:  
 Mm-hmm.
@@ -351,7 +351,7 @@ I've got a fax I would like to read you, doctor. It says, "I I put an offer in f
 And so that takes us into an interesting area, and that is, of course, whether I mean on the one hand we've been discussing things that seem to be products of living brains, you know, the effect on the weather or prayer for a person and the double-blind studies you've been talking about, but what about this aspect of consciousness, whether it survives physical death, any thoughts?
 
 [00:43:35] Larry Dossey:  
-You know, I I think that if we were to try to look at the implications of the studies showing that the brain or the consciousness can act beyond the brain, or as in these healing studies, what we see here, I think, is clear evidence that there is some quality or factor of the mind that can extend beyond the brain, which is to say that it's more than the brain. I think the logic is straight as an arrow here. What we're talking about is is a quality of consciousness that cannot be restricted to the physical. This has all sorts of what I think are fairly wonderful implications for survival of bodily death. I must say that it doesn't really concern me personally or professionally what form that takes. And in that sense, I don't line up with a lot of people who really want to know if their personality carries forward. That doesn't interest me in the least. What I want to know is flatly whether there's anything carried over. Period. Or is this the end? And I happen to believe that the implications of these studies show that there is some sort of a non-local immortal aspect of who we are that has no intentions of signing off with the death of the body.
+You know, I think that if we were to try to look at the implications of the studies showing that the brain or the consciousness can act beyond the brain, or as in these healing studies, what we see here, I think, is clear evidence that there is some quality or factor of the mind that can extend beyond the brain, which is to say that it's more than the brain. I think the logic is straight as an arrow here. What we're talking about is is a quality of consciousness that cannot be restricted to the physical. This has all sorts of what I think are fairly wonderful implications for survival of bodily death. I must say that it doesn't really concern me personally or professionally what form that takes. And in that sense, I don't line up with a lot of people who really want to know if their personality carries forward. That doesn't interest me in the least. What I want to know is flatly whether there's anything carried over. Period. Or is this the end? And I happen to believe that the implications of these studies show that there is some sort of a non-local immortal aspect of who we are that has no intentions of signing off with the death of the body.
 
 [00:44:49] Art Bell:  
 But isn't there a distinction between non-local, in other words, an artifact of an active living brain, and then what we talk about broadly when we talk about the other side. I mean, there there may be a kind of a leap there that you've got to make.
@@ -428,7 +428,7 @@ Boy, that's a thought.
 Well, I think that there's a real ethical dimension here that we haven't come to terms with. What do you give up when you ignore this? If you're a physician, how do you put your patients at risk and their children, as in this instance, by ignoring this sort of thing? So we see here this ability of consciousness to reach out non locally and bring back information that does have value for us and for those we love. So I think you're right to use this term protection.
 
 [00:51:07] Art Bell:  
-Then, what does that say about the nature of time? If there could be intervention, in other words, if somebody had a premonition and they, who knows, put some kind of medical guard began to monitor the baby's vitals and had alarms set up and all the rest of it because of this premonition, and you could save that baby's life, then what have you? What does that say about the nature of time itself? Is it? Does that mean that events in the time stream are malleable and we we can change them.
+Then, what does that say about the nature of time? If there could be intervention, in other words, if somebody had a premonition and they, who knows, put some kind of medical guard began to monitor the baby's vitals and had alarms set up and all the rest of it because of this premonition, and you could save that baby's life, then what have you? What does that say about the nature of time itself? Is it? Does that mean that events in the time stream are malleable and we can change them.
 
 [00:51:46] Larry Dossey:  
 What it means, in my judgment, is that time for this factor of the consciousness is not absolute; it's entirely relative. It is not linear and unidirectional. Time may be absolute and linear for that atomic clock you were describing earlier in the program, but for this aspect of the mind, timelessness, not time, is the premier factor.
@@ -481,7 +481,7 @@ Not many.
 That's right.
 
 [00:55:51] Larry Dossey:  
-Because I think that we have stigmatized this art, and we we said that you know this is a silly, irrational way to run your life. And look at the downside for the patient. In those fifth parents, in every case, they were ridiculed by their physician. So, you know, the survey showed that 75% of patients who merely use alternative therapies refuse to tell their patients they're doing so because they don't want to be hassled.
+Because I think that we have stigmatized this art, and we said that you know this is a silly, irrational way to run your life. And look at the downside for the patient. In those fifth parents, in every case, they were ridiculed by their physician. So, you know, the survey showed that 75% of patients who merely use alternative therapies refuse to tell their patients they're doing so because they don't want to be hassled.
 
 [00:56:21] Art Bell:  
 Wow!
@@ -637,7 +637,7 @@ as it turns out, Art, he wasn't the only president who died on that particular d
 No, to those people, you have to come at them with the Duke type studies, and even then, I would imagine there's still some consternation and disbelief. And well, we've got to do a lot more testing. The sample's not big enough. I'm sure I could you know sound just like they do.
 
 [01:10:22] Larry Dossey:  
-Well, that's exactly right, and I think that you know this has been called the rubber ruler. You know, they they they have sort of selective criteria for judging the study. You know they'll let something under the wire a lot more easily if they love it, but the bar keeps getting raised higher and higher for if they don't like
+Well, that's exactly right, and I think that you know this has been called the rubber ruler. You know, they have sort of selective criteria for judging the study. You know they'll let something under the wire a lot more easily if they love it, but the bar keeps getting raised higher and higher for if they don't like
 
 [01:10:42] Larry Dossey:  
 It. If they don't
@@ -858,13 +858,13 @@ Well, dear lady, that's why I'm having the good doctor on after
 After Matt. That's right. Well, I'm calling because there is a question when you were last in Richmond, Virginia, that I asked you, Dr. Dossey, and you could not really quite answer it. Of course, we were all surrounded by people who were essentially worshiping at the feet of Carl Jung and all of Carl Jung's psychologists, and I think they were fairly agnostic in their own approach to God or a creator. And what I asked you, then you couldn't quite answer, but maybe you can now, these years later. And that is that since these prayer experiments really seem, you know, show scientifically that they work, and since we have taken, when we have taken prayer out of the schools, how the schools have fallen down so incredibly badly, doesn't it make sense that we re-establish prayer back in school?
 
 [01:28:25] Larry Dossey:  
-Well, I I don't know if I've gotten any smarter over the years or not. I probably can't answer it very well now either. My opinion about prayer has somewhat changed. I'm in favor of prayer in schools, but I'm in favor of it being silent prayer. I don't know any way to have a spoken prayer without enshrining some religion to the extent, in some people's eyes, of putting down other religions. You know, there have been all sorts of proposals about rotating prayer and religions and formal prayer ceremonies in schools, and so. I think if people want to pray in schools, they ought to do it silently.
+Well, I don't know if I've gotten any smarter over the years or not. I probably can't answer it very well now either. My opinion about prayer has somewhat changed. I'm in favor of prayer in schools, but I'm in favor of it being silent prayer. I don't know any way to have a spoken prayer without enshrining some religion to the extent, in some people's eyes, of putting down other religions. You know, there have been all sorts of proposals about rotating prayer and religions and formal prayer ceremonies in schools, and so. I think if people want to pray in schools, they ought to do it silently.
 
 [01:29:05] Art Bell:  
 But her point is well taken, and that is that even if it's silent contemplation and prayer without specific religions involved. Could that affect the society in general? Could such a mass action as removing prayer from school affect society in general? Could that be one answer to the mindless, violent crimes and deterioration in our school system that we've seen? She is right.
 
 [01:29:42] Larry Dossey:  
-Yes, I think that there's a very strong possibility that that's a factor in in social deterioration. Art, I presume that you you know about these experiments in mass meditation, which for which there is some published evidence that when a certain number of people, a certain percentage of the population, come together and meditate in a certain way. The quality of life in that surrounding area changes for the better.
+Yes, I think that there's a very strong possibility that that's a factor in social deterioration. Art, I presume that you you know about these experiments in mass meditation, which for which there is some published evidence that when a certain number of people, a certain percentage of the population, come together and meditate in a certain way. The quality of life in that surrounding area changes for the better.
 
 [01:30:09] Art Bell:  
 I was not aware. No,
@@ -1066,7 +1066,7 @@ And I think this is one of the things that we're dealing with. This is like a sp
 Well,
 
 [01:44:25] Art Bell:  
-Let me let me pose a question based on what you just said. That is, Doctor, how long do you suppose it might be? And I I know it's just a wild guess before alternative methods, the kind of thing we're talking about tonight, would be included in any school curriculum.
+Let me let me pose a question based on what you just said. That is, Doctor, how long do you suppose it might be? And I know it's just a wild guess before alternative methods, the kind of thing we're talking about tonight, would be included in any school curriculum.
 
 [01:44:45] Larry Dossey:  
 Let me give you the data.

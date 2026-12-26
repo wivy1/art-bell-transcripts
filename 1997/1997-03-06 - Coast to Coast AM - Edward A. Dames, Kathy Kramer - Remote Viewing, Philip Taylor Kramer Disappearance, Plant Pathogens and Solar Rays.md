@@ -56,7 +56,7 @@ Right.
 Since the last program, Kathy, that we did, or the program we did with you, I take it that our show produced quite a number of leads.
 
 [00:07:31] Kathy Kramer:  
-I ended up probably with over 500 calls, and as many as I could, I sent out flyers to different people and spoke with some people, and but but but still, we we just don't. We had one group of people that are art dealers in San Diego that said that they would gather and and dispense flyers and everything. We had a very supportive response from a lot of people.
+I ended up probably with over 500 calls, and as many as I could, I sent out flyers to different people and spoke with some people, and but but but still, we just don't. We had one group of people that are art dealers in San Diego that said that they would gather and and dispense flyers and everything. We had a very supportive response from a lot of people.
 
 [00:08:00] Art Bell:  
 Well, that's wonderful. I understand that we actually produced more calls than the TV shows.
@@ -86,7 +86,7 @@ Art, the the short version is what we what my company does for a living, and tha
 By the way, Ed, this really is important because there are a lot of people who will criticize you when you say you were part of the military program. Listen to me, folks. Say what you will, but I have a copy of Ed's complete military record, and what he's telling you is exactly correct. So I just I want to set everybody straight on that particular point. Your military record, Ed, was absolutely exemplary.
 
 [00:10:30] Edward A. Dames:  
-I had a fairly sterling career, but I stepped down from very celestial levels of intelligence to take the job of operations and training officer in in the remote viewing unit because it was to me the most significant and the best intelligence collection tool that that I had. And so I stepped down from a as a targeting officer, an engineer of intelligence operations, to being a participant in just one of the the many aspects of intelligence. But this one was a very unique one. And what we did was to use this tool to locate terrorists, hostages, to accurately describe the not only the locations, but the mind states and the health states of both the both the terrorists and the hostages.
+I had a fairly sterling career, but I stepped down from very celestial levels of intelligence to take the job of operations and training officer in the remote viewing unit because it was to me the most significant and the best intelligence collection tool that that I had. And so I stepped down from a as a targeting officer, an engineer of intelligence operations, to being a participant in just one of the the many aspects of intelligence. But this one was a very unique one. And what we did was to use this tool to locate terrorists, hostages, to accurately describe the not only the locations, but the mind states and the health states of both the both the terrorists and the hostages.
 
 We Located down aircraft in various wars, and any number of things, in support of not only intelligence operations but in support of regular military operations, both tactical and strategic.
 
@@ -100,7 +100,7 @@ A psychic is a person who is naturally gifted to the right on a bell curve of na
 All right, and your company, when it undertakes a project, it is not Ed Dames alone who goes into a room and goes into some sort of altered state and comes up with the answers. It is a group of remote viewers who are given random numbers as target information, and in order for a commercial contract to be completed with 100 accuracy, there's a whole group involved. Correct?
 
 [00:13:37] Edward A. Dames:  
-There are six to eight team members. I have about 30 individuals that work for the company, and we divide them up to teams depending upon an operation. We we usually use six to eight team members, and they work individually and they work independently. And they are most of the time the individuals do not know what the target is when they first start. But remember, these are trained psychics. Technical remote viewers are trained. So after about 20 or 40 minutes of working, they're going to know where they're at. So of when they start out in the blind, so to speak, and that's the term that we use. Eventually, they're going to know what they're working, whether it's the TWA 800 explosion or a missing person.
+There are six to eight team members. I have about 30 individuals that work for the company, and we divide them up to teams depending upon an operation. We usually use six to eight team members, and they work individually and they work independently. And they are most of the time the individuals do not know what the target is when they first start. But remember, these are trained psychics. Technical remote viewers are trained. So after about 20 or 40 minutes of working, they're going to know where they're at. So of when they start out in the blind, so to speak, and that's the term that we use. Eventually, they're going to know what they're working, whether it's the TWA 800 explosion or a missing person.
 
 [00:14:23] Art Bell:  
 All right, it is possible, Ed, to remote view an object or a person or an event in current time, in our present timeline, or in the future or in the past. And obviously, it's possible then to remote view the location of what was a person, somebody who has now passed away. Is that correct?
@@ -298,7 +298,7 @@ Business involvements, you know, different things.
 Yeah, yeah, that kind of thing.
 
 [00:28:51] Edward A. Dames:  
-That is the kind of thing I mean, as well as others, and that I don't want to go into. But very very pertinent to solving the case. There's something that's also important that I that I need to make clear, dear Miss Kramer. I know that you believe that your brother should have been subject to an all points bulletin by virtue of the work he was doing. I used to hire people like your brother. I employed them in in technology operations. So let me explain to you why, if if you if you desire, why your brother was not, why the the FBI and other agencies were not hot on the trail of your brother when he turned up missing. It's because of his clearance levels. He did not have a high enough clearance. Although he was involved in an extremely important science to the military industrial community, the community that I used to belong to, very important science. He was not privy to how that science was applied at the technology levels in a program. you might have deduced how his science was was engineered into certain technologies, but he was never privy to the actual weapon systems, which are very very secret. And your brother did not have access to that. If he did, within 24 hours, the FBI would have been looking for him as well as other agencies. And that's the reason that they did not pursue him more forcefully.
+That is the kind of thing I mean, as well as others, and that I don't want to go into. But very very pertinent to solving the case. There's something that's also important that I that I need to make clear, dear Miss Kramer. I know that you believe that your brother should have been subject to an all points bulletin by virtue of the work he was doing. I used to hire people like your brother. I employed them in technology operations. So let me explain to you why, if if you if you desire, why your brother was not, why the the FBI and other agencies were not hot on the trail of your brother when he turned up missing. It's because of his clearance levels. He did not have a high enough clearance. Although he was involved in an extremely important science to the military industrial community, the community that I used to belong to, very important science. He was not privy to how that science was applied at the technology levels in a program. you might have deduced how his science was was engineered into certain technologies, but he was never privy to the actual weapon systems, which are very very secret. And your brother did not have access to that. If he did, within 24 hours, the FBI would have been looking for him as well as other agencies. And that's the reason that they did not pursue him more forcefully.
 
 [00:30:28] Art Bell:  
 That makes sense, Kathy.
@@ -421,7 +421,7 @@ I'd love to respond. In fact, I've been trying to get a hold of Mr. Amazing Rand
 And a lot of money. It's a lot of money.
 
 [00:45:08] Edward A. Dames:  
-Well, yeah, it's a lot of money, but I mean, you know, very frankly, we we could turn this into a media event and make as much money off off of the media as we could, you know, relieving Mr. Randi of his mill. So it's not just the money. It's proving this is a very very important technology. If PSI TECH fails and technical remote viewing is found to be ineffective, we've set back our cause probably another hundred years, and we don't have a hundred years left. So we we do it for the fun and for the validation. So I would love to talk with Mr. Randi. Can you call him up right now and we'll talk with him?
+Well, yeah, it's a lot of money, but I mean, you know, very frankly, we could turn this into a media event and make as much money off off of the media as we could, you know, relieving Mr. Randi of his mill. So it's not just the money. It's proving this is a very very important technology. If PSI TECH fails and technical remote viewing is found to be ineffective, we've set back our cause probably another hundred years, and we don't have a hundred years left. So we we do it for the fun and for the validation. So I would love to talk with Mr. Randi. Can you call him up right now and we'll talk with him?
 
 [00:45:48] Art Bell:  
 Well, does he want to do that? No, he doesn't want to do that, Ed. He's he's in I think he's in Florida.
@@ -535,7 +535,7 @@ What we're talking about, I understand the question, but as a simple man, I am t
 We're talking about the summer of ninety eight, and we're not talking about a maybe; we're talking about a commercial-sized investigation targeting of this that you have done. So it is not a 70% probability, as far as you're concerned. It's an eventuality.
 
 [00:55:46] Edward A. Dames:  
-We're facing in in the summer of ninety-eight the beginning of a global economic collapse, not not caused by war or other or other things, but by disease.
+We're facing in the summer of ninety-eight the beginning of a global economic collapse, not not caused by war or other or other things, but by disease.
 
 [00:55:58] Art Bell:  
 And to be fair, not only the you know what's produced by the plant pathogen, but a lot of other disease. Can you be any more specific beyond the pathogen part?
@@ -604,7 +604,7 @@ I think about October fifteenth sticks in my name. I have to go to sticks in my 
 Okay.
 
 [01:09:21] Edward A. Dames:  
-But as you know, they're still putting Humpty Dumpty back together again in a warehouse, and it's that kind. We we think that they'll do that. They the NTSB has requested an additional seventeen million from Congress, which I think they got, and they're going to put the aircraft back together again. And I'm sure the results will will reflect our own results.
+But as you know, they're still putting Humpty Dumpty back together again in a warehouse, and it's that kind. We think that they'll do that. They the NTSB has requested an additional seventeen million from Congress, which I think they got, and they're going to put the aircraft back together again. And I'm sure the results will will reflect our own results.
 
 [01:09:45] Art Bell:  
 So you believe there will be some sort of relatively definitive answer from the NTSB about what actually did occur?
@@ -742,7 +742,7 @@ And so we're talking L.A. modified by the idea of a major earthquake. And when w
 Sure.
 
 [01:27:40] Edward A. Dames:  
-Okay, so we can in in higher stages, determine where we're at in a in a ballpark sense in time. We can go out and say, okay, we are about generally speaking in in in an analog sense. This is about five months past my next birthday or five months past Christmas. Anything that has emotional meaning, and we can actually find it and locate it by using an analog sense of time.
+Okay, so we can in higher stages, determine where we're at in a in a ballpark sense in time. We can go out and say, okay, we are about generally speaking in an analog sense. This is about five months past my next birthday or five months past Christmas. Anything that has emotional meaning, and we can actually find it and locate it by using an analog sense of time.
 
 [01:28:10] Art Bell:  
 A kind of kind of emotional landmarks.
@@ -760,7 +760,7 @@ No. Now psychics can sometimes, natural psychics will sometimes have that occur 
 Sure.
 
 [01:29:41] Edward A. Dames:  
-So what we do as remote viewers is, once we lock on to an event and we're not sure where we are in time, we go into a higher stage in an advanced tool and we sketch the relative positions of planets vis a vis our star, the sun. Oh, fascinating! And then we go further. We sketch on that particular time when this event is occurring the phase of the moon and its position in the sky and so on. And by using physical reference points like that, we we can extrapolate, we can interpolate the hour and the day.
+So what we do as remote viewers is, once we lock on to an event and we're not sure where we are in time, we go into a higher stage in an advanced tool and we sketch the relative positions of planets vis a vis our star, the sun. Oh, fascinating! And then we go further. We sketch on that particular time when this event is occurring the phase of the moon and its position in the sky and so on. And by using physical reference points like that, we can extrapolate, we can interpolate the hour and the day.
 
 [01:30:16] Art Bell:  
 Oh, so you can really you can refine it. What a fascinating way to do so. All right. Since we're on the subject of L.A. and you're being heard in L.A., people there are concerned, not overwrought with, but concerned about the possibility of an earthquake. Do you know anything specific?
@@ -1021,7 +1021,7 @@ And my my my comment. I really rather just lay it to rest by saying that people 
 Can you tell me the date when you're going to shut the doors, close PSI TECH, and head west?
 
 [01:50:33] Edward A. Dames:  
-Well, it'll be 98, where we will no longer be training in Beverly Hills office in 97. We'll pack up and move in 98, but we we will be on the World Wide Web training young people. Where I'm particularly interested in young people.
+Well, it'll be 98, where we will no longer be training in Beverly Hills office in 97. We'll pack up and move in 98, but we will be on the World Wide Web training young people. Where I'm particularly interested in young people.
 
 [01:50:49] Art Bell:  
 So wherever you are, you'll be on the web.
@@ -1695,7 +1695,7 @@ That's right. I mean, I we'd probably be strangling each other if they don't do 
 Well, if you maybe they can get it up to where it tastes like quarter pounder, there'd be no problem.
 
 [02:36:40] Edward A. Dames:  
-But I'm very serious about. I know you are many years. I know you are to identify this particular food source, and because it is so cheap and it's so readily available, and it's already it's it was recognized as a potential food source 20 years ago, and it's just there were so many things that are are much more tasty that we we don't turn to it as a food, but it does. It is extremely healthy.
+But I'm very serious about. I know you are many years. I know you are to identify this particular food source, and because it is so cheap and it's so readily available, and it's already it's it was recognized as a potential food source 20 years ago, and it's just there were so many things that are are much more tasty that we don't turn to it as a food, but it does. It is extremely healthy.
 
 [02:37:05] Art Bell:  
 Well, I just I thought it was worth reading from the professor. Basically, you know, he was shocked and decided to back you up right away, saying you're absolutely right. Under those conditions, that would be the food source that would work. So you apparently are right about that.

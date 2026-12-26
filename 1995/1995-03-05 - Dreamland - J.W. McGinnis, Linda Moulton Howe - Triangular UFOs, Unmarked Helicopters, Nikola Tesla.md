@@ -158,7 +158,7 @@ It is indeed. Two other numbers for you. One is the East of the Rockies number w
 And now J.W. McGinnis, once again. Oh, wait a minute. We'll put you over here, Mr. McGinnis. There we are, Mr. McGinnis. You're back on the air again.
 
 [00:19:10] J.W. McGinnis:  
-Okay. I, in in a quick summary, our organization was founded 10 years ago, with the with the focus on bringing some recognition to Tesla in areas where he's not given the true credit that he deserves. And as we, as an organization, grew with a lot of help from our volunteers who just seem to come to the plate all the time. We decided to expand ourselves and start publishing a magazine, and then to go further and open up a bookstore where people could get the materials that aren't- you just can't normally get through normal channels when you reach out to get books, especially those books that would fall into what we would call the scientific field.
+Okay. I, in a quick summary, our organization was founded 10 years ago, with the with the focus on bringing some recognition to Tesla in areas where he's not given the true credit that he deserves. And as we, as an organization, grew with a lot of help from our volunteers who just seem to come to the plate all the time. We decided to expand ourselves and start publishing a magazine, and then to go further and open up a bookstore where people could get the materials that aren't- you just can't normally get through normal channels when you reach out to get books, especially those books that would fall into what we would call the scientific field.
 
 Although the bookstore now carries hundreds and hundreds and hundreds of titles, we do have one of the best selections of scientific material that you can find anywhere.
 
@@ -580,7 +580,7 @@ Unfortunately, they couldn't carry out their test in this country.
 Naturally,
 
 [00:49:28] J.W. McGinnis:  
-They bring them over in Belgium at the request of the king over there or the queen, whatever it is, but they want to get this technology and we stifle it so many times. You know, when people are in these dilemmas where they they don't have a choice. I mean, tomorrow may not come, so why don't you let them try it?
+They bring them over in Belgium at the request of the king over there or the queen, whatever it is, but they want to get this technology and we stifle it so many times. You know, when people are in these dilemmas where they don't have a choice. I mean, tomorrow may not come, so why don't you let them try it?
 
 We find people that are withholding technology under the premise that it could have long-term degenerative effect. Well, if you're not alive, you're not going to worry about that long-term thing. And often, what we're demonstrating is that these people that are on the alternative rim, these people that have been told they're cuckoo, that they just might have something, and that that even the most critical disease can be dealt with with an alternative approach that goes into our diet, into our supplements, and into the electricity around us.
 
@@ -785,7 +785,7 @@ But that that device itself, I use it myself. I have one that I suspend over my 
 Yeah. No offense, Mr. McGinnis, but you know this sounds a little like the kind of thing the FDA agents usually rush in and raid and haul away and call the people quacks. I've seen these kinds of things.
 
 [01:04:13] J.W. McGinnis:  
-Well, this is a device that they they certainly wouldn't raid because it isn't powered with anything. Number one, but number two,
+Well, this is a device that they certainly wouldn't raid because it isn't powered with anything. Number one, but number two,
 
 [01:04:20] Art Bell:  
 Not even a nine-volt battery, huh?
@@ -906,7 +906,7 @@ You bet.
 All right.
 
 [01:11:17] Caller 3 (Ray):  
-It's been a while, Mr. McGinnis. In in the area of energy and production of energy by the Earth, I was wondering if you've been following any of any of the research that's being done that they talk about. When I was living in Alaska, apparently two years ago, Senator Stevens got a large appropriation for about $25 million to buy a Cray supercomputer for the University of Fairbanks, and they were studying. There's an Asian professor up there by the name of Doctor Naguchi or something like that that's been studying the possibility of extracting energy from the aurora borealis. Have you been following that at all?
+It's been a while, Mr. McGinnis. In the area of energy and production of energy by the Earth, I was wondering if you've been following any of any of the research that's being done that they talk about. When I was living in Alaska, apparently two years ago, Senator Stevens got a large appropriation for about $25 million to buy a Cray supercomputer for the University of Fairbanks, and they were studying. There's an Asian professor up there by the name of Doctor Naguchi or something like that that's been studying the possibility of extracting energy from the aurora borealis. Have you been following that at all?
 
 [01:11:59] J.W. McGinnis:  
 Well, I have been in that particular subject. covers a lot of area. goes right into HAARP. But basically, what the what they're talking about here, when you're seeing those northern lights, this is all cosmic energy that is coming into the Earth. You see what happens when the sun is radiating all of this energy. Much of it is being obfuscated by the magnetic field of the Earth itself. But when we get to those areas where the poles are, that's where this cosmic energy can then enter into, which it does, and then it is swept up. Now, what these are are electrons with no nucleus, so they're very free flowing. And when you look at those aurora boreal, pardon the word-

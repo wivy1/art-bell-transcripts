@@ -680,7 +680,7 @@ Yes, it is.
 Where can a body get a copy of that?
 
 [00:50:55] Michael Theroux:  
-I I really don't know. Occasionally, one of the you know big TV channels runs the movie in its entirety, and you just have to wait for it to come on and record it or whatever. But I don't know who owns the rights to that film.
+I really don't know. Occasionally, one of the you know big TV channels runs the movie in its entirety, and you just have to wait for it to come on and record it or whatever. But I don't know who owns the rights to that film.
 
 [00:51:13] Art Bell:  
 Huh. All right. How much do you know? First of all, is it in- prop- Is it not proper to talk about consciousness when you're referring to plants? I mean, that seems kind of a stretch. Consciousness, my God, that implies to me awareness of self. Yes?

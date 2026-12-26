@@ -245,7 +245,7 @@ Or a meteor. There are very few other things. Perhaps a bolt of lightning, but e
 Like what?
 
 [00:14:38] Peter Davenport:  
-Of course, they they presumed that the meteorite had burrowed through the ice or had melted its way through, and then the residual heat from this hot rock had melted a ring. It's all sort of sort of absurd. In point of fact, what many of them, perhaps all of them, did not realize is that almost invariably, a fragment from a meteorite is not hot; it is cold. In fact, it is very cold because the ambient background temperature of the universe, of the space around the planet Earth, is about four degrees above absolute zero.
+Of course, they presumed that the meteorite had burrowed through the ice or had melted its way through, and then the residual heat from this hot rock had melted a ring. It's all sort of sort of absurd. In point of fact, what many of them, perhaps all of them, did not realize is that almost invariably, a fragment from a meteorite is not hot; it is cold. In fact, it is very cold because the ambient background temperature of the universe, of the space around the planet Earth, is about four degrees above absolute zero.
 
 [00:15:13] Art Bell:  
 Right, but wouldn't it? People think it would heat coming through the atmosphere.
@@ -1096,7 +1096,7 @@ Well, he didn't disagree.
 Nothing more than a high.
 
 [01:05:52] Kathleen A. Keating:  
-No. And the reason that he didn't say anything else, I found out later from this woman who was referring to a writer in England who was writing on the same serious subject matter as I was, and at this particular venture, the man knocked on her door, and he was accompanied by a guy dressed in army fatigues. They had both gotten out of a beamer that was parked at her curb. I think she was in London, and she opened the door, and she was startled by the guy. And the army, the guy dressed in the fatigues, turned to this man who was dressed again in in terrific clothing. Go ahead, the door is open, and the suave gentleman looked at the army guy and said, "I can't get in," and the guy said. course you can get in. The door is open. He said, No, I can't. And and then he turned to the woman and said, How would you like a better life? I would like to give you a much better life than you're used to.
+No. And the reason that he didn't say anything else, I found out later from this woman who was referring to a writer in England who was writing on the same serious subject matter as I was, and at this particular venture, the man knocked on her door, and he was accompanied by a guy dressed in army fatigues. They had both gotten out of a beamer that was parked at her curb. I think she was in London, and she opened the door, and she was startled by the guy. And the army, the guy dressed in the fatigues, turned to this man who was dressed again in terrific clothing. Go ahead, the door is open, and the suave gentleman looked at the army guy and said, "I can't get in," and the guy said. course you can get in. The door is open. He said, No, I can't. And and then he turned to the woman and said, How would you like a better life? I would like to give you a much better life than you're used to.
 
 [01:07:01] Art Bell:  
 Yes.
@@ -1706,7 +1706,7 @@ Yes and no, but it's a debate as to how many people are going to go where.
 And so your instruction is to the people who would like to end up in the better place.
 
 [01:45:13] Kathleen A. Keating:  
-Yes, and I think we all would if we knew what was waiting for us. And but we're all going to get a glimpse of that in the warning. We're all going to see what hell is like because we're going to feel an intense heat when we we see our sins the way God sees us. Not with any well, I did that because of this, or I wasn't thinking when I did that, or I was young. You know, we're not going to have any excuses during the warning. We're going to see it exactly the way it is, and we're going to see what we deserve. And it's a very terrifying experience to to witness hell, but we're going to see it. But God's giving this time for us to change.
+Yes, and I think we all would if we knew what was waiting for us. And but we're all going to get a glimpse of that in the warning. We're all going to see what hell is like because we're going to feel an intense heat when we see our sins the way God sees us. Not with any well, I did that because of this, or I wasn't thinking when I did that, or I was young. You know, we're not going to have any excuses during the warning. We're going to see it exactly the way it is, and we're going to see what we deserve. And it's a very terrifying experience to to witness hell, but we're going to see it. But God's giving this time for us to change.
 
 [01:45:54] Art Bell:  
 Do you have any idea or concept of what hell is?
@@ -1868,7 +1868,7 @@ Well, that's a really good question. The the Antichrist is can be a group of peo
 Here's another one that says, "Art, it is not that God is vengeful; it is that He is the face of truth, and we are confronted with that truth." Does that sound right?
 
 [01:55:40] Kathleen A. Keating:  
-It does. I don't think I think you know. People say that God sends people to hell. He doesn't. We send ourselves at that realization of that perfect being, that that the truth and the light. It's all right there. His life is there for us to see, and we are exposed, and we we become so ashamed at our lies and whatever we do on Earth that we run towards hell because we've just messed up with God. We can't stand it. Our souls flee to hell.
+It does. I don't think I think you know. People say that God sends people to hell. He doesn't. We send ourselves at that realization of that perfect being, that that the truth and the light. It's all right there. His life is there for us to see, and we are exposed, and we become so ashamed at our lies and whatever we do on Earth that we run towards hell because we've just messed up with God. We can't stand it. Our souls flee to hell.
 
 [01:56:13] Art Bell:  
 Did you Again, here I go off to my movie movie parallels. But there was a movie about a woman who thought that Judgment Day was coming, and she took her son out into the desert. Do you know that movie I'm talking about?
@@ -2023,7 +2023,7 @@ Right,
 Wouldn't he be immediately, nearly immediately, in the modern way crucified? I mean, the world the world is waiting and expecting the Antichrist.
 
 [02:03:40] Kathleen A. Keating:  
-Right, but don't we crucify Jesus every day by our actions? Doesn't he get re crucified? you know, we we think that God doesn't feel because with Jesus was crucified, he died and resurrected, and he's supposedly immune to all the pain, and the sin that's on earth, but he's not. He continues to feel that, and the pain that the the eternal Father feels is to see Jesus suffer again and again with the abominations throughout the Christian Church. Is it isn't just the Catholic Church, that is throwing God away?
+Right, but don't we crucify Jesus every day by our actions? Doesn't he get re crucified? you know, we think that God doesn't feel because with Jesus was crucified, he died and resurrected, and he's supposedly immune to all the pain, and the sin that's on earth, but he's not. He continues to feel that, and the pain that the the eternal Father feels is to see Jesus suffer again and again with the abominations throughout the Christian Church. Is it isn't just the Catholic Church, that is throwing God away?
 
 [02:04:12] Art Bell:  
 Will it be clear enough that we will understand? We really won't, will we? In other words, we will think that Christ has returned. That that'll be the nature of the Antichrist.
@@ -2235,7 +2235,7 @@ No, it isn't. In Gorbachev's own words, he said that there will be no significan
 Yes, especially that one.
 
 [02:15:40] Kathleen A. Keating:  
-Now, prophecy has has said in in recent years, and even before Gorbachev opened his mouth, That this whole thing was a setup. That they are going to come after us, and we better pay attention.
+Now, prophecy has has said in recent years, and even before Gorbachev opened his mouth, That this whole thing was a setup. That they are going to come after us, and we better pay attention.
 
 [02:15:52] Art Bell:  
 All right, here we go again. First time caller line, you're on the air with Kathleen Keating. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air with Kathleen Keating.
@@ -2333,7 +2333,7 @@ All right, all right. Let me ask Kathleen about your situation now. Kathleen, ho
 You mean demonic revelation?
 
 [02:21:43] Art Bell:  
-No, either creative. revelation or demonic revelation. In other words, how do we separate? This was a problem that Father Malachi Martin had in in trying to decide whether or not to do an exorcism.
+No, either creative. revelation or demonic revelation. In other words, how do we separate? This was a problem that Father Malachi Martin had in trying to decide whether or not to do an exorcism.
 
 [02:21:57] Kathleen A. Keating:  
 Right. I mean, there is some sense of a physical imbalance, a chemical thing that could be going on. A lot of people believe, and I know Father Malachi did, in certain extent, that it is a demonic thing, but not in all cases. So it's very hard to tell. I think when the caller said that they have control over him, it's best to try not to to give the dark side too much credit. Don't give them that control. They can't take it unless you give it and if if it's a chemical thing, you need to be working with a physician for that.
@@ -3388,7 +3388,7 @@ Have. So I I found myself really having a hard time dealing with aliens. And and
 That's the whole idea behind it.
 
 [03:09:18] Caller 20 (Marla):  
-And I think that's the whole exactly the whole idea behind it. And so it's kind of like, okay, now I I understand it a little bit more. I mean, my husband totally believes in in this sort of thing and and reincarnation. I don't believe in reincarnation either. It doesn't square with the Catholic religion.
+And I think that's the whole exactly the whole idea behind it. And so it's kind of like, okay, now I I understand it a little bit more. I mean, my husband totally believes in this sort of thing and and reincarnation. I don't believe in reincarnation either. It doesn't square with the Catholic religion.
 
 [03:09:40] Art Bell:  
 And I'm sorry to have to break it off, but we are out of time, Kathleen. It has been amazing having you on tonight.

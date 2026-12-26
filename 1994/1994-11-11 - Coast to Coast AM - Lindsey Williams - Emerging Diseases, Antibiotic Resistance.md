@@ -416,7 +416,7 @@ Right? And it seems that the gland begins to produce it again when a certain for
 I've got you. All right. How is anybody able to document an improvement or a degradation of the immune system until something hits you? How do you know?
 
 [00:38:10] Lindsey Williams:  
-Well, you and I come in contact with so many things every day. I, especially, traveling in in aircraft and being in so many large audiences, I can know when my immune system is strong because I don't get anything, and let it become weak, and immediately I'm picking up everything from colds on. So a person can know themselves how they feel. Listen to the body, so to speak.
+Well, you and I come in contact with so many things every day. I, especially, traveling in aircraft and being in so many large audiences, I can know when my immune system is strong because I don't get anything, and let it become weak, and immediately I'm picking up everything from colds on. So a person can know themselves how they feel. Listen to the body, so to speak.
 
 [00:38:31] Art Bell:  
 I've got a question for you, Lindsey. There was an earlier time in my life when I used to catch a lot of colds. Now I work from my home, and so I don't come in contact with a lot of people. But I do come in contact with people, and I haven't had a cold in years, and that almost scares me, Lindsey, because I always thought that getting a cold or the flu actually built the immune system because the immune system would be activated and would fight back, producing these various antibodies. And I've been a little worried that I haven't been getting sick.
@@ -547,7 +547,7 @@ So in other words, as the percentage of oxygen in the world drops, the possibili
 Oh, I think so, very definitely. In fact, I have an article in front of me. It's the Journal of the American Medical Association. It's dated October the 19th, 1994. This is very recent, and the article is entitled "Cholera Is Walking." Now, this likewise is coming out of a semi-rainforest area in South America, and I quote just one or two sentences here. Since it began in January of 1991 in Peru, the cholera epidemic- Now I'm quoting right out of the Journal of the American Medical Association. The cholera epidemic has steadily expanded throughout the continent, as well Mexico and Central America, fatalities ratio from 1991 through 1993: 606,653 in Peru, 31,655 cases in Bolivia, 2,623 cases in Argentina, and it is coming to our back door through Mexico. They already have cases reported in Mexico.
 
 [00:51:25] Art Bell:  
-All right. Here's a question that I think you'll understand why I'm asking it. In, in human history, we have a- at least modern history, we have a fairly well-documented idea of what disease has done. Some of it has been awful for the human race. Is there any example in nature, Lindsey, of an animal population, any species that has been, in fact, wiped out by any disease?
+All right. Here's a question that I think you'll understand why I'm asking it. In human history, we have a- at least modern history, we have a fairly well-documented idea of what disease has done. Some of it has been awful for the human race. Is there any example in nature, Lindsey, of an animal population, any species that has been, in fact, wiped out by any disease?
 
 [00:51:55] Lindsey Williams:  
 I have never heard of a documented case.
@@ -1050,7 +1050,7 @@ And Mr. Williams. Well, first of all, let me say you've covered so many things. 
 Congratulations, Ron.
 
 [01:35:18] Caller 8 (Ron):  
-Yeah, thank you. One thing in in regards to that for the audience,
+Yeah, thank you. One thing in regards to that for the audience,
 
 [01:35:23] Art Bell:  
 Colin, I want to ask a question.

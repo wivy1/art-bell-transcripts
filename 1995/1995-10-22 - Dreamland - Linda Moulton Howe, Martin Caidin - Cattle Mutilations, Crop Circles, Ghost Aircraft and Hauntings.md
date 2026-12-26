@@ -331,7 +331,7 @@ You've just named all of them that are included, plus more. The point to make is
 Well, I don't know what else you'd call that, but ghosts of the air.
 
 [00:33:25] Martin Caidin:  
-Exactly what it is. The that's one type of case. There's another one in the museum up in Ohio, where they have a B-24 bomber from World War Two. It's called the Strawberry Bitch, and the airplane is still in pretty good condition. It flew about 70 missions in World War Two, and they used to report strange lights in the museum at night, when there were no lights turned on, and so they went into the museum and hid during the day and waited till night, and sure enough, in the nose of the B-24, which was closed and nobody was in the airplane, a light began to appear, and these men were armed and moved toward the nose of B-24, and in the nose section where the bombardier would sit, all glassed in, appeared a bright light, and they saw a man sitting on the bombardier seat, and they they they all spoke to him and said, we don't know what you're doing up there, but come on down, and that's an order, and he smiled at them and he said, I was killed in this airplane, your gun would mean nothing to me, and he faded out of sight. There were seven witnesses to this. That was another one. Takes place like that. There, there are cases like this that just went on and on and on. Airplanes that disappeared in World War One, usually a BE8 Bristol. There was one where a British air marshal in World War Two, in the beginning of the Battle of Britain, so was flying along the coast of England, along the eastern coast, saw an old biplane in front of him, and immediately pursued it. Now, old biplanes are not that unusual because people rebuild airplanes,
+Exactly what it is. The that's one type of case. There's another one in the museum up in Ohio, where they have a B-24 bomber from World War Two. It's called the Strawberry Bitch, and the airplane is still in pretty good condition. It flew about 70 missions in World War Two, and they used to report strange lights in the museum at night, when there were no lights turned on, and so they went into the museum and hid during the day and waited till night, and sure enough, in the nose of the B-24, which was closed and nobody was in the airplane, a light began to appear, and these men were armed and moved toward the nose of B-24, and in the nose section where the bombardier would sit, all glassed in, appeared a bright light, and they saw a man sitting on the bombardier seat, and they all spoke to him and said, we don't know what you're doing up there, but come on down, and that's an order, and he smiled at them and he said, I was killed in this airplane, your gun would mean nothing to me, and he faded out of sight. There were seven witnesses to this. That was another one. Takes place like that. There, there are cases like this that just went on and on and on. Airplanes that disappeared in World War One, usually a BE8 Bristol. There was one where a British air marshal in World War Two, in the beginning of the Battle of Britain, so was flying along the coast of England, along the eastern coast, saw an old biplane in front of him, and immediately pursued it. Now, old biplanes are not that unusual because people rebuild airplanes,
 
 [00:35:08] Art Bell:  
 Sure,
@@ -518,7 +518,7 @@ Now, when they took the the ten bodies out of the airplane, it burst into flames
 Now, maybe this will take you out of your field, or maybe not. But when you relate these kind of stories about things that have occurred in the air, do you think that odd things like this are more frequent in the world of aviation than they are here on the ground? Because we get a million ghost stories every year. I mean, is it something that just is occurring everywhere, or more frequent in aviation?
 
 [00:53:32] Martin Caidin:  
-It is much more frequent in aviation. There is a matter of the tremendous energy that's set off by airplanes moving at 200 to 600 thousand miles an hour, and that causes fluctuations in whatever field of energy in which we exist. And it's happening so many times, and happening again and again and again. Look, I flew through the Bermuda Triangle, maybe 500. Maybe 500 times, 497 were absolutely calm. The other three were hell on wheels. We we came the last time we did this was in a a Consolidated PBY Catalina flying boat. We flew a B7. We flew the PBY over to Europe to reenact the flight of the NC-4 in 1919. And on the way back from the Azores, we stopped in Bermuda. I picked up my wife and and some other guy's wife, and we continued on toward Jacksonville. We were about two hours out of Jacksonville when suddenly the sky began to turn yellow, and and weather had been perfect all this time.
+It is much more frequent in aviation. There is a matter of the tremendous energy that's set off by airplanes moving at 200 to 600 thousand miles an hour, and that causes fluctuations in whatever field of energy in which we exist. And it's happening so many times, and happening again and again and again. Look, I flew through the Bermuda Triangle, maybe 500. Maybe 500 times, 497 were absolutely calm. The other three were hell on wheels. We came the last time we did this was in a a Consolidated PBY Catalina flying boat. We flew a B7. We flew the PBY over to Europe to reenact the flight of the NC-4 in 1919. And on the way back from the Azores, we stopped in Bermuda. I picked up my wife and and some other guy's wife, and we continued on toward Jacksonville. We were about two hours out of Jacksonville when suddenly the sky began to turn yellow, and and weather had been perfect all this time.
 
 [00:54:42] Art Bell:  
 Yellow,
@@ -530,7 +530,7 @@ Yellow, like murk, like flying on the inside of a lemon meringue pie. We had $2 
 Brother,
 
 [00:54:57] Martin Caidin:  
-And we had no autopilot, so we still were not that concerned. One, because the sun was low on the horizon, and we we headed toward that light spot, and we kept flying that way. All our instruments were dead. All every instruments aboard the airplane, except those run by air pressure, rolled over and died. $2 million worth. So we kept going, and we said, well, let's go down see how low we can get and still see the ocean.
+And we had no autopilot, so we still were not that concerned. One, because the sun was low on the horizon, and we headed toward that light spot, and we kept flying that way. All our instruments were dead. All every instruments aboard the airplane, except those run by air pressure, rolled over and died. $2 million worth. So we kept going, and we said, well, let's go down see how low we can get and still see the ocean.
 
 [00:55:24] Art Bell:  
 Sure.
@@ -548,7 +548,7 @@ Now you know, people were saying to us, "Well, that really can't have happened."
 What do you think you went through?
 
 [00:56:27] Martin Caidin:  
-We don't know. We we think it is. We found out later the area was a same specific area, the Bermuda Triangle, where the American Skylab space station, the third stage of a Saturn V, had orbited for several months, and just about every time we went through this one particular area, all the instruments stopped working. So we think it's a force field of some kind, and that's all we know about it right now. We we were we were just dazzled by the thing.
+We don't know. We think it is. We found out later the area was a same specific area, the Bermuda Triangle, where the American Skylab space station, the third stage of a Saturn V, had orbited for several months, and just about every time we went through this one particular area, all the instruments stopped working. So we think it's a force field of some kind, and that's all we know about it right now. We we were we were just dazzled by the thing.
 
 [00:56:55] Art Bell:  
 Well, you know, there was a thing on 20/20. Linda Moulton Howe mentioned it on crop circles. One of the people speculating, one of the scientists, was talking about possible very strong, very narrow, focused magnetic energy that either emanates from or to the Earth that causes these, and and that there are definite areas where things occur on the Earth magnetically anomalous areas.
@@ -586,7 +586,7 @@ And I wish we had more time tonight, and I'll come back with you on this because
 Really?
 
 [01:03:12] Martin Caidin:  
-Chased them in B-25s, and they're extraordinary. Now, some of the astronauts reported strange, like tube-shaped objects in space. Well, they turned out to be hoses that came off the ship. As other ones cannot be explained, and so we we have to walk a middle road. But the key I want to make so clear is that not being able to understand or explain does not give us the right to draw a conclusion that's final.
+Chased them in B-25s, and they're extraordinary. Now, some of the astronauts reported strange, like tube-shaped objects in space. Well, they turned out to be hoses that came off the ship. As other ones cannot be explained, and so we have to walk a middle road. But the key I want to make so clear is that not being able to understand or explain does not give us the right to draw a conclusion that's final.
 
 [01:03:40] Art Bell:  
 Right.
@@ -886,7 +886,7 @@ The big yellow.
 Oh, well, I'm glad you know what he's talking about. What is
 
 [01:18:42] Martin Caidin:  
-David Gower, who's now in Saint Louis, I believe, is a very large and very husky marine, and was leading a patrol into the bush in Vietnam. They were being followed by what they reported to be very large, hairy, about seven foot tall, strange beings that were more animal than human. And the being and they they tried to get away from them, and suddenly they were attacked by them. And David went down on one knee and emptied his BAR into this one creature. Most of the slugs were seen going through the creature without any damage. Several hit him directly in the head and the chest because David was a marksman. And still the creature came at him. That's when David threw away his gun and started to run.
+David Gower, who's now in Saint Louis, I believe, is a very large and very husky marine, and was leading a patrol into the bush in Vietnam. They were being followed by what they reported to be very large, hairy, about seven foot tall, strange beings that were more animal than human. And the being and they tried to get away from them, and suddenly they were attacked by them. And David went down on one knee and emptied his BAR into this one creature. Most of the slugs were seen going through the creature without any damage. Several hit him directly in the head and the chest because David was a marksman. And still the creature came at him. That's when David threw away his gun and started to run.
 
 [01:19:31] Art Bell:  
 Now that I understand.
@@ -898,7 +898,7 @@ Right. The thing came after him, and he was running for a powerboat in the river
 My God.
 
 [01:19:48] Martin Caidin:  
-Now he didn't get hurt from that, but they they poured the power to the boat and took off into mid river and saw these three three creatures standing on the deck behind them. They're not the only ones to have seen this, but since I didn't talk to anybody else who did see it, I refused to put into the book that's told by a friend of a friend of a friend. I don't believe in that. But this one was someone I knew personally, and we got confirmation from one other person, with that.
+Now he didn't get hurt from that, but they poured the power to the boat and took off into mid river and saw these three three creatures standing on the deck behind them. They're not the only ones to have seen this, but since I didn't talk to anybody else who did see it, I refused to put into the book that's told by a friend of a friend of a friend. I don't believe in that. But this one was someone I knew personally, and we got confirmation from one other person, with that.
 
 [01:20:16] Art Bell:  
 Well, that sounds like what somebody else might call Bigfoot.
@@ -1030,7 +1030,7 @@ It's going to be fun.
 And it's going to get harder and harder as we go, I'm sure.
 
 [01:37:10] Martin Caidin:  
-We we were talking about that flight I made up from South Texas, where I was declared a UFO, and I think that's only as fair to everybody to say what happened.
+We were talking about that flight I made up from South Texas, where I was declared a UFO, and I think that's only as fair to everybody to say what happened.
 
 [01:37:21] Art Bell:  
 What did happen?

@@ -390,7 +390,7 @@ Which is the proposition that they've always been here, or they've been here one
 Absolutely.
 
 [00:38:59] Michael Lindemann:  
-And, and today, as we all know, abduction is the centerpiece issue of UFO research. And anyone, even the very conservative organization such as the Center for UFO Studies in, in Chicago, which, you know, by any stretch is a conservative UFO research group, they're, they're, you know, they're on the bandwagon with abduction. Today we have the most astounding abduction tales being taken very seriously by Harvard professors and so forth. And so we have to say, well, this this topic has come of age.
+And, and today, as we all know, abduction is the centerpiece issue of UFO research. And anyone, even the very conservative organization such as the Center for UFO Studies in Chicago, which, you know, by any stretch is a conservative UFO research group, they're, they're, you know, they're on the bandwagon with abduction. Today we have the most astounding abduction tales being taken very seriously by Harvard professors and so forth. And so we have to say, well, this this topic has come of age.
 
 [00:39:31] Art Bell:  
 By the way, John Mack is going to be a guest on the program in the next few weeks.
@@ -1221,7 +1221,7 @@ Grants Pass, Oregon. Yes.
 [01:43:09] Caller 9:  
 I personally think that aliens are a lot of garbage, and the reason being that the human mind, I see, is the most powerful tool in the universe, and because of its power, it can create or conjure up, or any number of ways you want to express it, phenomenon.
 
-Now, the other thing is that, in, in addition to that, I see that man has always been in the universe on the earth, and because of that, there have been many cultures, there have been many civilizations, and, and quite possibly these artifacts and phenomenon that we've been finding are a result of these past civilizations.
+Now, the other thing is that, in addition to that, I see that man has always been in the universe on the earth, and because of that, there have been many cultures, there have been many civilizations, and, and quite possibly these artifacts and phenomenon that we've been finding are a result of these past civilizations.
 
 [01:44:06] Art Bell:  
 All right. What about it, Michael? Monsters from the id?
@@ -1595,7 +1595,7 @@ Can I comment on that?
 Yeah, please go right. It's a good one. And by the way, some of the people he mentioned are not at the center of the scientific community investigating this phenomenon. That is true. Go ahead, Michael.
 
 [02:03:25] Michael Lindemann:  
-All right. Bottom line, I have great respect for Jacques Vallée. Jacques Vallée is an important, you might say, an almost a dissident voice in, in UFO research today. But he, but he operates at an almost unique level of subtlety, and for that reason, he cannot be ignored. Even if he is making statements that make everybody angry, and he does that on a regular basis, but the fact is that Dr. Vallée is basically saying our, our analysis tends to be too simplistic, too linear, too Western scientistic. We are trying too hard to squeeze a round peg in a square hole. This ufology business is not a bunch of aliens that look approximately like us driving around in Toyota spacecraft. It isn't like that at all.
+All right. Bottom line, I have great respect for Jacques Vallée. Jacques Vallée is an important, you might say, an almost a dissident voice in UFO research today. But he, but he operates at an almost unique level of subtlety, and for that reason, he cannot be ignored. Even if he is making statements that make everybody angry, and he does that on a regular basis, but the fact is that Dr. Vallée is basically saying our, our analysis tends to be too simplistic, too linear, too Western scientistic. We are trying too hard to squeeze a round peg in a square hole. This ufology business is not a bunch of aliens that look approximately like us driving around in Toyota spacecraft. It isn't like that at all.
 
 He says it's much more complicated, much more subtle, and he's right. I'm convinced he's right. Now that does not mean that everything he says is right. I think Dr. Vallée takes potshots sometimes because he's aggravated at the stupidity of some ufologists. So I would say read his book with respect, but also take it with a grain of salt. Revelations, in particular, is a book flawed by a number of simple factual inaccuracies, which he has had the graciousness to cop to on a few occasions. But Dr. Vallée, if nothing else, has done us a service by saying, "Look, it isn't all that simple." Guess again, and he's also pointed out that there may be a control system operating in which the aliens themselves are manipulating our perception of who they are.
 

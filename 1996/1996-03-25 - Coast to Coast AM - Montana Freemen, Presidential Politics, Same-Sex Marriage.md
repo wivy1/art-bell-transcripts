@@ -31,7 +31,7 @@ Let me tell you about just one more item, and that is an alleged standoff going 
 [00:20:35] Art Bell:  
 Hi, everybody. All right, I've got some news for you. Ready to turn this loose now? Talked to Richard Hoagland earlier today. He had a four-hour, I say again, four-hour meeting with Sarah McClendon. He's going back to the press club at her invitation this coming Wednesday, where he will meet with a group of reporters for an extended period of time, presenting all the evidence, but that's not it. I am now prepared to do what I promised you I would do. The photographs Richard Hoagland promised, including the Russian photographs that were not presented at the news conference, are as of this moment, according to my webmaster Keith, now up on my web page. Now, what I'm afraid of is it's going to go into absolute utter gridlock the moment I say this. But I guess that's all we can do. So, the photographs that were promised by Richard Hoagland are now on my web page. Now, how do you get to that? You go. My web page is easy to get to if you have a web browser of some sort. Just put in the name Art Bell, A R T B E L L. It'll get you there. If you must put in the entire address, put in `www.artbell.com`. Actually, you're supposed to put in the HTTP colon forward slash forward slash `www.artbell.com`. But the promised photographs are there as of about five minutes ago. They were dispensed by Richard Hoagland and have been uploaded by my webmaster, and they should be there for your downloading pleasure. Now, I have not yet seen them, so you will see them before I do. They were actually uploaded to the web page during the period of time that I sat here talking to you in the first half hour. So there you go. 
 
-And also, I want to thank the people that provided the IRC chat channel. I got a fax. It was a bit of anarchy that went up there. That's the nature of IRC. But I do want to thank them, and they they did a hell of a lot of work trying to get the log of the press conference up, which they did. I might add, no other medium is able to provide the kind of live interactive forum that IRC does, and so it is it is good. It was clogged up with some people making uncalled for remarks, but that's always the case with IRC. In the meantime, ladies and gentlemen, IRC has been a big help to us. I want to thank all of those involved, and particularly Buzz up there. He calls himself Buzz, the Radio Spy. Thanks, Buzz. I appreciate all the help you gave, and as a result of that and all that went on, there will now be more from Richard Hoagland. Sarah McClendon has embraced him, and she is sort of the, I guess Sarah is the, the queen of the the news corps. Would that be fair? and so back to the press club he goes. In the meantime, the photographs you wanted are now on my web page, so go get them. `www.artbell.com`, and let me know what you think, including the Russian photographs that did not get presented at the press conference because of time. 
+And also, I want to thank the people that provided the IRC chat channel. I got a fax. It was a bit of anarchy that went up there. That's the nature of IRC. But I do want to thank them, and they did a hell of a lot of work trying to get the log of the press conference up, which they did. I might add, no other medium is able to provide the kind of live interactive forum that IRC does, and so it is it is good. It was clogged up with some people making uncalled for remarks, but that's always the case with IRC. In the meantime, ladies and gentlemen, IRC has been a big help to us. I want to thank all of those involved, and particularly Buzz up there. He calls himself Buzz, the Radio Spy. Thanks, Buzz. I appreciate all the help you gave, and as a result of that and all that went on, there will now be more from Richard Hoagland. Sarah McClendon has embraced him, and she is sort of the, I guess Sarah is the, the queen of the the news corps. Would that be fair? and so back to the press club he goes. In the meantime, the photographs you wanted are now on my web page, so go get them. `www.artbell.com`, and let me know what you think, including the Russian photographs that did not get presented at the press conference because of time. 
 
 East of the Rockies, you are on the air. Good good morning. No, you're not. Let's instead go west of the Rockies. You're on the air. Hello.
 
@@ -533,7 +533,7 @@ My position for a long time, I was another thing. Lady took me to task for in a 
 [00:59:55] Art Bell:  
 Live talk radio in the nighttime because it's better. example, this just in, latest off the Associated Press: two leaders of an anti-government group have been arrested in Montana while negotiations continue with other members of the group holed up for more than a year at a remote farm. The U.S. attorney for the region declines to elaborate on the reported negotiations with members of the fugitive group known as the Freemen. The group is heavily armed. Authorities have held off for months on any arrest attempt to avoid a violent confrontation. Officials say two leaders of the group, 57-year-old Leroy Schweitzer, Schwitzer, I guess it is, and 53-year-old Daniel Peterson, were arrested without incident. They've they're charged now in a federal grand jury indictment along with ten others in schemes involving issuance of fraudulent checks and money orders. Officials say both also face state charges involving the advocacy of violence for political aims. And that's as much as we know. Sounds like the official release, but it does confirm what I said earlier. There is a standoff going on right now. We'll see what happens.
 
-On same-sex marriage, I agree with the faxer on polygamy and polyandry. No reason to prohibit these if we allow gays to marry. Regarding rights for gay couples, especially adoption, does a six-month-old child have a choice whether to be adopted by a gay couple? The kids have a right to a standard in in parents, Mike. I don't know. We may do a debate on this very subject. A big ceremony in San Francisco earlier today by Willie Brown. A court challenge in Hawaii that may bring same-sex marriage to all of America, unless the state of Hawaii can figure out why it should not be so. West of the Rockies, you're on the air. Hello.
+On same-sex marriage, I agree with the faxer on polygamy and polyandry. No reason to prohibit these if we allow gays to marry. Regarding rights for gay couples, especially adoption, does a six-month-old child have a choice whether to be adopted by a gay couple? The kids have a right to a standard in parents, Mike. I don't know. We may do a debate on this very subject. A big ceremony in San Francisco earlier today by Willie Brown. A court challenge in Hawaii that may bring same-sex marriage to all of America, unless the state of Hawaii can figure out why it should not be so. West of the Rockies, you're on the air. Hello.
 
 [01:02:02] Caller 9:  
 Hello. Hi. Is this Art?
@@ -599,7 +599,7 @@ What do you think it is?
 I think it has to do with spirituality, in a sort of way. You know, the theory that people's health, their bodies are kept healthy by their spirit, and the spirit is fueled by some energy that comes from outside their body. Well, I think that due to overpopulation, this spiritual energy that people draw upon is is kind of wearing thin. You know, I mean, used out. So that it-
 
 [01:10:13] Art Bell:  
-Well, you know, we we tend to attribute things to that when we don't know what it is. Whether it's the sperm count or AIDS, for example, that we have no cure for. A lot of people said AIDS was God's vengeance on the homosexuals, and that has been true of nearly every terrible disease we've had. Until we find a biological cause for it, we attribute it to God.
+Well, you know, we tend to attribute things to that when we don't know what it is. Whether it's the sperm count or AIDS, for example, that we have no cure for. A lot of people said AIDS was God's vengeance on the homosexuals, and that has been true of nearly every terrible disease we've had. Until we find a biological cause for it, we attribute it to God.
 
 [01:10:39] Caller 11:  
 Well, there's not really nothing you can attribute to the poisons in the environment. I don't really can't think can explain the drop in the sperm count.
@@ -916,7 +916,7 @@ Do with it.
 Either do I. So what? There are a lot of artists that are homosexual. That is not the question. The question is homosexual marriage.
 
 [01:23:15] Caller 16 (John):  
-Right? And the point being is, for one thing, I don't think you did a very good job in in defending your Christianity. But I'm not going to. I believe in Jesus Christ being love anyway. But I think if you check out the Old Testament in the Bible, you'll find that some of the statements I'm making are pretty accurate. But also, let's go back into the idea of freedom as far as going back into government. Okay. Why should I sanctify something that I don't believe in? Should well, gee, I like women, so should I be able to have five or six wives? Is that right?
+Right? And the point being is, for one thing, I don't think you did a very good job in defending your Christianity. But I'm not going to. I believe in Jesus Christ being love anyway. But I think if you check out the Old Testament in the Bible, you'll find that some of the statements I'm making are pretty accurate. But also, let's go back into the idea of freedom as far as going back into government. Okay. Why should I sanctify something that I don't believe in? Should well, gee, I like women, so should I be able to have five or six wives? Is that right?
 
 [01:23:43] Caller 15 (Ryan):  
 Do I think so?
@@ -1651,7 +1651,7 @@ I sure would.
 Yep.
 
 [01:50:56] Caller 20 (Scott):  
-All right. I'm in a situation here as a divorced noncustodial parent, I'm here in Spokane, Washington, and my four-year-old and my 19-month-old daughter are back with their mother and grandmother in in Ohio. There's no basis, as far as communication goes, for being able to reason with a with these two ladies because they they cannot comprehend that children need a father and a mother. The conversations that you've had on tonight, because I'm an insomniac, don't sleep too much, so I listen to you.
+All right. I'm in a situation here as a divorced noncustodial parent, I'm here in Spokane, Washington, and my four-year-old and my 19-month-old daughter are back with their mother and grandmother in Ohio. There's no basis, as far as communication goes, for being able to reason with a with these two ladies because they cannot comprehend that children need a father and a mother. The conversations that you've had on tonight, because I'm an insomniac, don't sleep too much, so I listen to you.
 
 [01:51:39] Art Bell:  
 Right.
@@ -1687,7 +1687,7 @@ To buy attorneys back there, you got buy attorneys here.
 I
 
 [01:53:36] Caller 20 (Scott):  
-Know. And I'm going back to school to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in in a situation like this. Most most women that I have met, most women who who call in to somebody like you, who get on the radio or get on the talk shows, their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
+Know. And I'm going back to school to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in a situation like this. Most most women that I have met, most women who who call in to somebody like you, who get on the radio or get on the talk shows, their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
 
 [01:54:16] Art Bell:  
 Well, look, she's probably manifesting her dislike, active dislike, even hatred for you, by punishing you by not allowing you to see the children. So I don't think you're going to get anywhere with her. You're doing the right thing. Get yourself a career going, afford a lawyer, hire one in Ohio, and go after her. That's all you can do.
@@ -1846,7 +1846,7 @@ Of course, as you as you well know by my moniker, I'm a Bible believing Christia
 Yeah. All right. So you've got the answers. Give them.
 
 [02:03:18] Caller 23 (Mitch):  
-Well, hands down. I mean, in in the scriptures, what we call and we revere as as the written word of God, what has come down to us today, say the King James version, which is about 350 years old now, it's clear it's clearly stated in both the Old Testaments and the New Testaments that it's an unacceptable, sinful behavior. And as for the, you know, thou shalt not judge. You know, you have to take everything in context.
+Well, hands down. I mean, in the scriptures, what we call and we revere as as the written word of God, what has come down to us today, say the King James version, which is about 350 years old now, it's clear it's clearly stated in both the Old Testaments and the New Testaments that it's an unacceptable, sinful behavior. And as for the, you know, thou shalt not judge. You know, you have to take everything in context.
 
 [02:03:43] Art Bell:  
 Okay, Mitch, the magic Christian, or whatever you are, let's think about it this way: sinful, wrong. You may believe that; I may believe that. However, marriage today is not only conducted in a church; it's conducted in front of a civilly, in front of a justice of the peace.
@@ -2134,7 +2134,7 @@ That child is going to be beneficial to that child and and therefore to society.
 Well, the burden of proof is only met by demonstration. In other words, by allowing them to adopt and then show they have raised a well-balanced contribution to society.
 
 [02:12:20] Caller 26 (Tim):  
-Well, aren't there examples of people who have raised children in in that context?
+Well, aren't there examples of people who have raised children in that context?
 
 [02:12:26] Art Bell:  
 Yes.
@@ -2382,7 +2382,7 @@ Yeah, I caught that. I caught that. A couple of things, just just a few things, 
 Yes, sir.
 
 [02:25:08] Caller 29 (Mike):  
-You know, in anything, and and either a male and a male or female and a female cannot be blessed, and the definition of blessed is to be made happy. You know, by the giver of life, because there's going to be no life given. You know, in in you know strictly in in that type of relationship,
+You know, in anything, and and either a male and a male or female and a female cannot be blessed, and the definition of blessed is to be made happy. You know, by the giver of life, because there's going to be no life given. You know, in in you know strictly in that type of relationship,
 
 [02:25:28] Art Bell:  
 In the strictest sense, yes, correct.

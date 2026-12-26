@@ -1344,7 +1344,7 @@ Yeah. Well, it just is when the people see this sleazy stuff, they don't like it
 Resurrecting the word sleazy from the old Jim Wright days, are you, Doc?
 
 [01:47:20] Caller 24 (Doctor Democrat):  
-Well, certainly, and he had to go, so that's why, in in the name of fairness, Newt Gingrich has to go.
+Well, certainly, and he had to go, so that's why, in the name of fairness, Newt Gingrich has to go.
 
 [01:47:26] Art Bell:  
 Yeah.
@@ -1510,7 +1510,7 @@ The seventh. Okay. Now, what I was going to say was that when that happened, Dec
 Try and give me a sense of why we're reviewing all this history.
 
 [01:51:43] Caller 26:  
-Well, just one thing: when they invaded Denmark and Norway, Belgium, Holland, and France, 1940, France was out of it, and England was fighting alone. And when we got into the war, December the 7th, 1941, because they they have the nerve to criticize Mr. Roosevelt, the Japanese already had the whole east coast of China, they had all of Southeast Asia practically, and the Germans were occupying at least 15 countries on the European continent.
+Well, just one thing: when they invaded Denmark and Norway, Belgium, Holland, and France, 1940, France was out of it, and England was fighting alone. And when we got into the war, December the 7th, 1941, because they have the nerve to criticize Mr. Roosevelt, the Japanese already had the whole east coast of China, they had all of Southeast Asia practically, and the Germans were occupying at least 15 countries on the European continent.
 
 [01:52:11] Art Bell:  
 Okay,
@@ -1540,7 +1540,7 @@ Ah, good morning, RKEX. Great to get through. Kind of comment on Bosnia.
 Sure.
 
 [01:53:49] Caller 27:  
-But before that, I got a quick one-liner I just heard on CB radio-a lawyer line, a lawyer jab. What do you get when you cross a crooked lawyer with a crooked politician, Chelsea. I'm sorry. Anyway, that's terrible. All right, on this Bosnia thing, Monday night here in Portland on the ABC affiliate, they showed the troop dispersal, and I haven't heard you talk about it. Here's what they showed, and they they showed the graphics: twenty thousand to these are Americans, twenty thousand to Bosnia,
+But before that, I got a quick one-liner I just heard on CB radio-a lawyer line, a lawyer jab. What do you get when you cross a crooked lawyer with a crooked politician, Chelsea. I'm sorry. Anyway, that's terrible. All right, on this Bosnia thing, Monday night here in Portland on the ABC affiliate, they showed the troop dispersal, and I haven't heard you talk about it. Here's what they showed, and they showed the graphics: twenty thousand to these are Americans, twenty thousand to Bosnia,
 
 [01:54:27] Art Bell:  
 Yes,
@@ -1558,7 +1558,7 @@ Well, yesterday they said twenty thousand and eighteen thousand in support of th
 I know we're approaching forty thousand. I agree.
 
 [01:55:00] Caller 27:  
-But but Art, what concerns me is what if North Korea, Iraq, some of these characters decide to drop the hammer? What are we going to do? We we don't have that many active divisions anymore.
+But but Art, what concerns me is what if North Korea, Iraq, some of these characters decide to drop the hammer? What are we going to do? We don't have that many active divisions anymore.
 
 [01:55:12] Art Bell:  
 Our military is now one third smaller than it was after Desert Storm.

@@ -1666,7 +1666,7 @@ Well, if everybody was like Doctor Kevorkian and could just make decisions on pu
 Again, you're quoting the Bible, and you're citing as your authority and your source for your belief the Bible. It was not the intention of the founders of this country to anchor the Constitution of this country upon any religion, whether it be Bible-based or any other basis.
 
 [01:56:08] Caller 22 (Dave):  
-Oh, that's why I contest that, because our country was founded on the gospel and God. Clear back to Thomas Jefferson, who quoted the Bible many times. That's what our Constitution was founded on, and people still lay their hand on the Bible when they go into the courtroom to swear that they, upon the Bible, that they will tell the whole truth and nothing but the truth. Everywhere you turn, you see God in this country, and I think it's just it's silly for people to go around because they they think it's okay to take their life or aid in taking someone else's life. I don't see how they could have a conscience to rest at night time to think about the life they've taken or be a participant in any such matter like that.
+Oh, that's why I contest that, because our country was founded on the gospel and God. Clear back to Thomas Jefferson, who quoted the Bible many times. That's what our Constitution was founded on, and people still lay their hand on the Bible when they go into the courtroom to swear that they, upon the Bible, that they will tell the whole truth and nothing but the truth. Everywhere you turn, you see God in this country, and I think it's just it's silly for people to go around because they think it's okay to take their life or aid in taking someone else's life. I don't see how they could have a conscience to rest at night time to think about the life they've taken or be a participant in any such matter like that.
 
 [01:56:52] Caller 23 (John):  
 Well, I'm not aware that Dr. Kevorkian specifically has actually taken anyone's life. He may have assisted that, only upon request of a person in a in a witnessed situation.
@@ -2724,7 +2724,7 @@ And I'm working that side of the coin now, also. I'm- right now, I'm a head nurs
 That's true.
 
 [03:03:55] Caller 34 (Stephen):  
-We we don't let these people make that kind of decision. We don't discharge them out to the street by themselves, where they won't be taken care of. And you're absolutely right. Those decisions are usually made by competent people along with their family and physicians.
+We don't let these people make that kind of decision. We don't discharge them out to the street by themselves, where they won't be taken care of. And you're absolutely right. Those decisions are usually made by competent people along with their family and physicians.
 
 [03:04:15] Art Bell:  
 Sure.

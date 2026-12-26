@@ -618,7 +618,7 @@ This. Well, you had a call. They called in talking about green clouds before.
 That's right.
 
 [00:35:06] Caller 10:  
-I I have not seen them, but if you could get some more information on that, I think that would be pretty interesting.
+I have not seen them, but if you could get some more information on that, I think that would be pretty interesting.
 
 [00:35:11] Art Bell:  
 Well, I am open to it. I have you know, people can get me on the computer, email, or of course here on the phone. And I'd like to hear other reports of that myself. Thank you very much. People are going to, of course, have to be careful about the possibility of tornadoes. I think there have been several warning areas right now with regard to tornadoes. But the bulk of the tornado action probably is going to occur tomorrow and the following day as the storm moves north, if it does as forecast, which we're not exactly sure about right now. East of the Rockies, you're on the air. Where are you, please?
@@ -2038,7 +2038,7 @@ And I would like to have your comments on two things.
 Okay.
 
 [02:50:08] Caller 20 (Jim):  
-First, in in the late 40s and into the 50s and 60s, we did some upper atmospheric nuclear testing.
+First, in the late 40s and into the 50s and 60s, we did some upper atmospheric nuclear testing.
 
 [02:50:16] Sean David Morton:  
 Yes,
@@ -2053,7 +2053,7 @@ Well, I know that for example, everybody on the planet right now has strontium n
 All right, that horrible little piece of information aside, he did ask about whether there was any profound effect.
 
 [02:50:51] Sean David Morton:  
-Absolutely, and and and as I said at the beginning of this program, those upper atmosphere and the low and you know the things we did underground in Nevada and China and cobalt and nuclear tests, I I firmly believe have knocked the planet slightly off kilter, if you will, and are responsible for a dramatic change in the electromagnetic fields of the planet, which is beginning to speed up. That when the electromagnetic north and true north meet, as the military believes, and I think this is what they think is the greatest threat between 2012 and 2014, and there's a direct prophecy about it in you know in the Mayan pyramid of Chichen Itza. There's a direct what they call the River of Fire, which is a trough between 2012 and 2014 in the Great Pyramid of Giza. I mean, all of these things once again, Art, from 2005 to 2012, a 7-year tribulation period. I mean, there are and let me finish this out on the positive side to answer this as well. Even though there are dire consequences and earthquakes and fires and hurricanes. This is going to grab people by the scruff of the neck and it's going to shake out the fleas, so to speak, and it's going to drive them into new communities and new paradigms. And at the same time, the bad guys are doing all this horrible, terrible-you know-trying to take away everybody's freedom. You are going to have a revolt against that. One of the most amazing, I think, spiritual and mental and intellectual revolutions that this planet has ever seen. That-that the great pyramids and the Mayan prophecies and they've predicted are coming. I mean,
+Absolutely, and and and as I said at the beginning of this program, those upper atmosphere and the low and you know the things we did underground in Nevada and China and cobalt and nuclear tests, I firmly believe have knocked the planet slightly off kilter, if you will, and are responsible for a dramatic change in the electromagnetic fields of the planet, which is beginning to speed up. That when the electromagnetic north and true north meet, as the military believes, and I think this is what they think is the greatest threat between 2012 and 2014, and there's a direct prophecy about it in you know in the Mayan pyramid of Chichen Itza. There's a direct what they call the River of Fire, which is a trough between 2012 and 2014 in the Great Pyramid of Giza. I mean, all of these things once again, Art, from 2005 to 2012, a 7-year tribulation period. I mean, there are and let me finish this out on the positive side to answer this as well. Even though there are dire consequences and earthquakes and fires and hurricanes. This is going to grab people by the scruff of the neck and it's going to shake out the fleas, so to speak, and it's going to drive them into new communities and new paradigms. And at the same time, the bad guys are doing all this horrible, terrible-you know-trying to take away everybody's freedom. You are going to have a revolt against that. One of the most amazing, I think, spiritual and mental and intellectual revolutions that this planet has ever seen. That-that the great pyramids and the Mayan prophecies and they've predicted are coming. I mean,
 
 [02:52:17] Art Bell:  
 I wonder how far it'll go before we get that revolt.

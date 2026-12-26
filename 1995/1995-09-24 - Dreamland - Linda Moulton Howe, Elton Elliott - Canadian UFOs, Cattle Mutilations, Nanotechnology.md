@@ -755,7 +755,7 @@ Yes.
 I now a computer stores data in the binary code on a disk or on hard drive or whatever. And you're talking about downloading information from a human brain. And what I'm missing here is where has it ever been proven that that information is stored in the brain in hard form like that? Well, this is exactly what cells don't have. Yes or no binary code thing.
 
 [00:58:27] Elton Elliott:  
-This is exactly my concern. This is exactly my concern. When I said that a photograph of a sunset is not a sunset. It's an image of something. And and absolutely that absolutely our minds don't necessarily operate on on off switches. And of course on the other hand with the new work in in DNA computers, and if you really want to look at it, which which don't operate on on off but operate off of the the four amino acid bases that's in DNA. If you look at DNA, DNA is in a sense the computer that runs our bodies. So our bodies do operate on different processes.
+This is exactly my concern. This is exactly my concern. When I said that a photograph of a sunset is not a sunset. It's an image of something. And and absolutely that absolutely our minds don't necessarily operate on on off switches. And of course on the other hand with the new work in DNA computers, and if you really want to look at it, which which don't operate on on off but operate off of the the four amino acid bases that's in DNA. If you look at DNA, DNA is in a sense the computer that runs our bodies. So our bodies do operate on different processes.
 
 [00:59:01] Caller 7:  
 It runs a frog's body.
@@ -907,7 +907,7 @@ For instance, well, for instance, in the biotechnology field, before that, nanot
 Comments, Elton.
 
 [01:07:02] Elton Elliott:  
-Well, once again, I once again, I think that I think that in terms of how in terms of how understanding how the cell operates, I think we're I think we're a lot further along. Obviously, if if what you're saying is correct, and it's you know much ado about very little, then then fine. No, I mean fine. It that that that doesn't particularly bother me. In in some ways, in some ways, it would be a relief. It would be comforting.
+Well, once again, I once again, I think that I think that in terms of how in terms of how understanding how the cell operates, I think we're I think we're a lot further along. Obviously, if if what you're saying is correct, and it's you know much ado about very little, then then fine. No, I mean fine. It that that that doesn't particularly bother me. In some ways, in some ways, it would be a relief. It would be comforting.
 
 [01:07:30] Art Bell:  
 I agree. Oh yeah. And I utterly, utterly disagree with the last caller. He's wrong. I think he's wishing and hoping. He's not looking at reality. I
@@ -1051,7 +1051,7 @@ No, the biosphere of the planet.
 Even worse.
 
 [01:15:00] Elton Elliott:  
-I mean, I mean, you could do it with oxygen. You could do it with hydrogen, or what have you. I mean, you know, that's the danger in terms of see, we we don't need to create something like like Terminator Two, okay? I mean, the two creatures in there. We don't have to create anything like a robot or something. Just create small invisible machines that disassemble your enemies atom by atom, molecule by molecule.
+I mean, I mean, you could do it with oxygen. You could do it with hydrogen, or what have you. I mean, you know, that's the danger in terms of see, we don't need to create something like like Terminator Two, okay? I mean, the two creatures in there. We don't have to create anything like a robot or something. Just create small invisible machines that disassemble your enemies atom by atom, molecule by molecule.
 
 [01:15:20] Art Bell:  
 All right. Somebody sent a fax here. It says, please comment on this. Reference 1986, a book apparently called Engines of Creation.
@@ -1327,7 +1327,7 @@ I'm already overwhelmed, and I can't figure out whether it means that we're livi
 This, I'll tell you something. I, I, in some ways, maybe both. In some ways, maybe maybe that's not a self contradictory concept.
 
 [01:36:50] Art Bell:  
-Gee, maybe we'll be looking back at these as the good old days, back when we we had social problems and every now and then somebody got killed by a gang or something or another.
+Gee, maybe we'll be looking back at these as the good old days, back when we had social problems and every now and then somebody got killed by a gang or something or another.
 
 [01:36:59] Elton Elliott:  
 Well, I don't know if that would be considered good,

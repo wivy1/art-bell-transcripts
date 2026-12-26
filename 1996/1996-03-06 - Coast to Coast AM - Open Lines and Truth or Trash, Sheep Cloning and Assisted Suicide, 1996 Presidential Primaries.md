@@ -1927,13 +1927,13 @@ And simultaneously, unbeknownst to me, there was another man who worked for the 
 Yes.
 
 [01:55:25] Caller 43 (Dolores):  
-He was murdered. I started getting strange calls and visitors. Yes. And the police came into my house in in April of 1985, and they confiscated every written scrap of paper they could find in my house.
+He was murdered. I started getting strange calls and visitors. Yes. And the police came into my house in April of 1985, and they confiscated every written scrap of paper they could find in my house.
 
 [01:55:41] Art Bell:  
 Oh my gosh.
 
 [01:55:42] Caller 43 (Dolores):  
-Are typed and they carried it out. They they took all then three of my children away.
+Are typed and they carried it out. They took all then three of my children away.
 
 [01:55:52] Art Bell:  
 They took your children.
@@ -2683,7 +2683,7 @@ So we kind of crept down this precipice in the in the dank and dark jungle is th
 Oh yes.
 
 [02:21:41] Caller 64 (Milo):  
-And there were the bones. There was the bones of some body in that temple. And for four-year-old, five-year-old children, it was a terrorizing experience. We dashed out of there. We thought that the person was chasing us. We we ran or climbed back up and beyond the bamboo and back in the house. And I've never told anybody about this until now.
+And there were the bones. There was the bones of some body in that temple. And for four-year-old, five-year-old children, it was a terrorizing experience. We dashed out of there. We thought that the person was chasing us. We ran or climbed back up and beyond the bamboo and back in the house. And I've never told anybody about this until now.
 
 [02:22:08] Art Bell:  
 All right, Milo, stand by. Bones and bamboo. That's Milo's story on the island of Okinawa. I could make a comment right now, but it would color how this will turn out. So I am not going to do that. I am simply going to go to the lines. And say, what do you think about Milo's story, Bones and Bamboo? East of the Rockies, you're on the air. What do you think of Milo's story, Truth or Trash?

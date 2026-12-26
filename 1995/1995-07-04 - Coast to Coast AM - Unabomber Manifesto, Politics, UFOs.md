@@ -33,7 +33,7 @@ This Fourth of July, 31.8 million of you out there are out on the streets drivin
 
 It does not mean, as the snide anchor on NBC seemed to imply by his refusal to comment on this, ah, that men are dumber than women when it comes to fireworks. I mean, more guys set off fireworks. Girls just they like watching. Ooh, you know that's pretty, but they don't enjoy lighting the fuse and running. Now that's the fun part of it: lighting the fuse and running. Or if you're a real fool, do what I usually do, and that's get a Coke bottle and launch bottle rockets, holding it in your hand. You know, and you end up with sort of a blackened, singed hand when it's all over. Or they blow up in your face. Guys are possibly dumber.
 
-Fireworks are banned in ten of the U.S. states. Elsewhere, varying forms of them are legal. Here in in my county in Nevada, we have legal bang-type fireworks. We are one of the few where you can still buy those. Matter of fact, they've got one fireworks place here, sells them year round. Tells you how big they are here. So there you have it, July Fourth. The question, of course, we're 219 now. How much older do you think we will get? Is a good question.
+Fireworks are banned in ten of the U.S. states. Elsewhere, varying forms of them are legal. Here in my county in Nevada, we have legal bang-type fireworks. We are one of the few where you can still buy those. Matter of fact, they've got one fireworks place here, sells them year round. Tells you how big they are here. So there you have it, July Fourth. The question, of course, we're 219 now. How much older do you think we will get? Is a good question.
 
 The people of Oklahoma City used the day to thank America for all the help given during the tragedy there. The American flag in Oklahoma City raised to full staff again for the first time today. Now you'll recall immediately after the bombing, our president said justice would be swift, certain, and severe. And that was the solace some of the victims' families in Oklahoma were taking today. I would like to ask you if you think, in fact, justice will be swift, fast, in other words, certain and severe. I think all three categories are not unnecessarily likely. Swift, well, it's already moving very slowly. Trial will probably take forever, citing O.J. Certain, is it certain you get a conviction when you kill your parents with a shotgun? No, no. Is it certain you get a conviction when you are accused of killing your wife and some other guy? No, not at all certain. So, is justice certain? No. Severe. Well, that depends on whether it is certain, doesn't it? I imagine if there would be a conviction, yes, that part of it might be true. It would be severe. There would be a severe sentence.
 
@@ -415,7 +415,7 @@ Yeah. And my family has mice living around our house.
 Mice. Mice. Well, then you need a cat living under your house.
 
 [00:50:00] Caller 6 (Shannon):  
-Well, we we have four cats, but they're living right next to where the where the dog we have lives, and so the cats won't go in there and get the mice.
+Well, we have four cats, but they're living right next to where the where the dog we have lives, and so the cats won't go in there and get the mice.
 
 [00:50:11] Art Bell:  
 Well, what good are they?
@@ -448,7 +448,7 @@ One of your neighbors, probably, huh?
 Oh yeah, sorta.
 
 [00:50:41] Art Bell:  
-All right. Well, look, I've got to run. We're way out of time here. I yeah, I've trapped a couple of mice, and I don't kill them. I generally put them in a little bottle with a hole punched in it, and carry them as far away as I can from my house, and let them run free in the field. I don't believe in in killing. I just don't, and I know that puts me at odds with many. But to me, life is life, and it is really precious, and I really mean it.
+All right. Well, look, I've got to run. We're way out of time here. I yeah, I've trapped a couple of mice, and I don't kill them. I generally put them in a little bottle with a hole punched in it, and carry them as far away as I can from my house, and let them run free in the field. I don't believe in killing. I just don't, and I know that puts me at odds with many. But to me, life is life, and it is really precious, and I really mean it.
 
 [01:00:44] Art Bell:  
 Well, now we're 119 going on 100. Excuse me, to 119 going on 220. It's hard to think of those sorts of ages, isn't it? Even though it's short, it's long compared to human life. 219 years for a nation. We're but a kitten, a kitten in nationhood.
@@ -1031,7 +1031,7 @@ It's gonna. It has been doing great box office, but it is going to do better box
 Why?
 
 [01:40:46] Caller 15 (Pete):  
-Because America's mood has changed, and we no longer are so frustrated. We we yearn for an apocalypse. I really believe that.
+Because America's mood has changed, and we no longer are so frustrated. We yearn for an apocalypse. I really believe that.
 
 [01:40:54] Art Bell:  
 I think the- I think the- well, I know it. It beat Pocahontas, and everybody thought that was going to do it.
@@ -1388,7 +1388,7 @@ Hey, Art. This is Madison, Wisconsin, calling.
 Well, how you doing?
 
 [02:11:24] Caller 20:  
-Well, pretty good. Listen, I want to talk about this Unabomber thing in in a kind of a larger context because I've been trying to call you for days about the the Supreme Court decision about the Endangered Species Act.
+Well, pretty good. Listen, I want to talk about this Unabomber thing in a kind of a larger context because I've been trying to call you for days about the the Supreme Court decision about the Endangered Species Act.
 
 [02:11:37] Art Bell:  
 Yes. All right.
@@ -2280,7 +2280,7 @@ I, I got a feeling they got something to do with that bombing.
 Oh, oh, not the bombing.
 
 [03:22:19] Caller 30:  
-Hey, did you hear about that girl that got caned in, in Tennessee? No Tennessee court.
+Hey, did you hear about that girl that got caned in Tennessee? No Tennessee court.
 
 [03:22:25] Art Bell:  
 No.

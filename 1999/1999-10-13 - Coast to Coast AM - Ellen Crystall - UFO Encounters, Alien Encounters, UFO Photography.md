@@ -804,7 +804,7 @@ No, the photographs are in here, but they for some reason the publishers I've de
 Well, now what the hell's the matter with Saint Martin?
 
 [01:07:59] Ellen Crystall:  
-I I don't know. I fought with everybody on this.
+I don't know. I fought with everybody on this.
 
 [01:08:03] Art Bell:  
 I know what you're talking about. I know it is expensive to put in photographs and color photographs even more so, but it's important to your story.

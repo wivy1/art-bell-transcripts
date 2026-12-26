@@ -605,7 +605,7 @@ Now here is Dr. Lopez. Doctor, welcome to the program.
 Good evening, Art.
 
 [00:47:39] Art Bell:  
-Good evening. You come on the program on an interesting evening. You know, as we have this incredible photograph of a gigantic explosion at the sun. It's my understanding. Fortunately, it's not aimed at Earth, but kind of like a recent asteroid path, a pass that I guess, as usual, they found out about. You know these asteroids that zip by Earth, two days after the fact, a day or two after the fact, they always say, "Well, we had a really close call," and the really close calls are never known about until after the fact. With the sun, we get a little bit of warning. I mean, we've got this satellite out there that looks at the sun, and it sees the kind of takes kind of photographs that we've got up on our website tonight, and we we get a little bit of warning. But is this one spectacular photograph or what?
+Good evening. You come on the program on an interesting evening. You know, as we have this incredible photograph of a gigantic explosion at the sun. It's my understanding. Fortunately, it's not aimed at Earth, but kind of like a recent asteroid path, a pass that I guess, as usual, they found out about. You know these asteroids that zip by Earth, two days after the fact, a day or two after the fact, they always say, "Well, we had a really close call," and the really close calls are never known about until after the fact. With the sun, we get a little bit of warning. I mean, we've got this satellite out there that looks at the sun, and it sees the kind of takes kind of photographs that we've got up on our website tonight, and we get a little bit of warning. But is this one spectacular photograph or what?
 
 [00:48:28] Ramon E. Lopez:  
 It's a really marvelous prominence, and I hope that all of your listeners go and check out your website. The picture was taken by a satellite called SOHO, which sits a million miles upstream of the Earth at the point where the Earth's gravity and the sun's gravity balance, and so it sits there and looks at the sun and takes pictures and is beaming these pictures back constantly.
@@ -830,7 +830,7 @@ Yes, I am. That was a Japanese space science satellite that was on its way to Ma
 It just got wounded, huh?
 
 [01:06:16] Ramon E. Lopez:  
-It got wounded. It lost its communications and some of its scientific instruments were short circuited, but they they have been able to restore communication and some functioning of that particular probe. But that got zapped by a solar flare that went off on the sun.
+It got wounded. It lost its communications and some of its scientific instruments were short circuited, but they have been able to restore communication and some functioning of that particular probe. But that got zapped by a solar flare that went off on the sun.
 
 [01:06:34] Art Bell:  
 Oh well, then here's an interesting question. We're contemplating, in fact, we're talking about in the first hour with Richard C. Hoagland, the possibility of a manned mission to Mars. Now, if there had been men in a rocket on the way to Mars, and they had been roughly where that Japanese satellite was. What would be the probable biological effect on men?
@@ -917,7 +917,7 @@ That's correct.
 All right now, all right, a few things there. Our magnetic field has been doing some interesting wandering lately. I mean, serious wandering. In fact, I saw a story that said, if it continues to wander as it is now, it's going to be well into Russia in the next fifty or hundred years or something.
 
 [01:11:28] Ramon E. Lopez:  
-That could very well be. I I haven't kept track of exactly where the North Magnetic Pole is these days, but it's moving. I do know that it is wandering, and the Earth's field is also weakening.
+That could very well be. I haven't kept track of exactly where the North Magnetic Pole is these days, but it's moving. I do know that it is wandering, and the Earth's field is also weakening.
 
 [01:11:37] Art Bell:  
 Yeah, that's right. So, there are even scientists who say it's possible that we could go through a pole reversal, or we could go into a period where there would be no magnetic field prior to some sort of reversal or change. That's possible?
@@ -968,7 +968,7 @@ That's right.
 Or that climate change, and maybe those things had something to do with it. Maybe the dinosaurs were having a rough time. But we do know that this very large object whacked the Earth, and that must have been very bad indeed.
 
 [01:15:56] Art Bell:  
-Ah, it indeed must have been. Ah, the climate here on Earth. I think most people now are agreed that we seem to be going through a really big climate change at the moment. I mean, whether you want to argue, and there's a great argument about whether it's man's hand and greenhouse gases, or whether it's a normal cyclical event. You know that that argument is. You know, I I put it over there on the shelf, and I say, look, our climate is changing. We're not getting as much snow in the mountains. We're not getting as much rain where it ought to be. It's all moving north. Higher temperatures are moving north. We're beginning to get all kinds of changes in climate right now. And do you think that some of that could be attributed to our sun?
+Ah, it indeed must have been. Ah, the climate here on Earth. I think most people now are agreed that we seem to be going through a really big climate change at the moment. I mean, whether you want to argue, and there's a great argument about whether it's man's hand and greenhouse gases, or whether it's a normal cyclical event. You know that that argument is. You know, I put it over there on the shelf, and I say, look, our climate is changing. We're not getting as much snow in the mountains. We're not getting as much rain where it ought to be. It's all moving north. Higher temperatures are moving north. We're beginning to get all kinds of changes in climate right now. And do you think that some of that could be attributed to our sun?
 
 [01:16:49] Ramon E. Lopez:  
 I think it's very likely. Yes, the Earth is getting warmer. The data are very clear on that. And yes, humans have been pumping a lot of greenhouse gases into the atmosphere, and that will warm up the Earth. But the sun also changes, and that's something that we don't have any control over. We can just watch and see what happens. Throughout this century, the peak in the number of sunspots, because the number goes up and down with this eleven-year cycle that you mentioned earlier.
@@ -1145,7 +1145,7 @@ That's right, and there are a lot of other difficulties as well. How do you keep
 There are, yeah, there's a lot of people who think there's evidence of the fact that there was life on Mars, and that we're seeing that now in satellite photography, which is getting better and better and better with more missions, non non manned missions to Mars. And of course, we have some wonderful controversies going. But you really do think we will find that there was life or is life?
 
 [01:33:26] Ramon E. Lopez:  
-Was or is? Yeah, bacterial life. I I would be surprised if there was anything that would leave large fossils. But bacteria leave their own kind of fossils, and I think that we will find that there was bacterial life on Mars, and there may still be bacterial life on Mars. I think that when we go to Europa, one of the moons of Jupiter, that has an ocean underneath a layer of ice, we we are going to go there. We are going to get something to drill through the ice or melt its way through the ice and explore that ocean. I think we're going to find life there too.
+Was or is? Yeah, bacterial life. I would be surprised if there was anything that would leave large fossils. But bacteria leave their own kind of fossils, and I think that we will find that there was bacterial life on Mars, and there may still be bacterial life on Mars. I think that when we go to Europa, one of the moons of Jupiter, that has an ocean underneath a layer of ice, we are going to go there. We are going to get something to drill through the ice or melt its way through the ice and explore that ocean. I think we're going to find life there too.
 
 [01:33:58] Art Bell:  
 There was this story about I don't know three weeks a month ago, doctor, that said that it's possible that Mars ice caps are going to melt. And I was thinking about that. And did you happen to see that story?
@@ -1430,7 +1430,7 @@ I don't know. I don't know. I've heard you know I've heard a lot of these anecdo
 Statistics are sort of anecdotal.
 
 [01:58:39] Ramon E. Lopez:  
-Well, you know, I I don't know whether there whether anyone has done a serious study to really establish what are correlations here, and then if you get a correlation, have you got some kind of mechanism?
+Well, you know, I don't know whether there whether anyone has done a serious study to really establish what are correlations here, and then if you get a correlation, have you got some kind of mechanism?
 
 [01:58:51] Art Bell:  
 Well, how much anecdotal evidence do you need to create a statistic?
@@ -1442,7 +1442,7 @@ Hard to say. Very hard to say.
 Maybe it's just one of those things that people know and they don't go out and try and prove. I don't know why.
 
 [01:59:05] Ramon E. Lopez:  
-Yeah, but I I have heard of people who have who have looked at. In fact, there was some study in Moscow looking at things like suicide rates and the lunar cycle, and they found a correlation. So maybe there is something there, but what what do you mean by something is there? That's the real question. Is that what is is there cause and effect? Are there other things that are playing out that cause these two things to operate in in cycles? You know, so the sunspot number is a very good example of that. That people try to correlate that with everything from the stock market to whatever you can think of. They try to look at is there a correlation between human behavior and human behavior or whatever. The most famous correlation with the sunspot cycle was the level of lake in Tanzania, and for a couple of decades, the data were very clear. I mean, it was very closely tied to the sunspot cycle, and so the researchers published a paper saying, you know, we've got 20 some years of data, and this looks really good. And people looked at it and said, yeah, this looks really good. And shortly after that paper was published, the correlation went away. Even though for 20 years it had been in cycle, in phase, at a very high confidence level, it just went away. Something else was happening.
+Yeah, but I have heard of people who have who have looked at. In fact, there was some study in Moscow looking at things like suicide rates and the lunar cycle, and they found a correlation. So maybe there is something there, but what what do you mean by something is there? That's the real question. Is that what is is there cause and effect? Are there other things that are playing out that cause these two things to operate in in cycles? You know, so the sunspot number is a very good example of that. That people try to correlate that with everything from the stock market to whatever you can think of. They try to look at is there a correlation between human behavior and human behavior or whatever. The most famous correlation with the sunspot cycle was the level of lake in Tanzania, and for a couple of decades, the data were very clear. I mean, it was very closely tied to the sunspot cycle, and so the researchers published a paper saying, you know, we've got 20 some years of data, and this looks really good. And people looked at it and said, yeah, this looks really good. And shortly after that paper was published, the correlation went away. Even though for 20 years it had been in cycle, in phase, at a very high confidence level, it just went away. Something else was happening.
 
 [02:00:35] Art Bell:  
 Well, maybe there is a relationship between the sun cycle, for example, or what the sun's doing, and the stock market. In which case, the Enron and WorldCom execs could point to the sun as
@@ -1664,7 +1664,7 @@ Well, I don't know very much about bees, although I have read that some bees do 
 Let's talk ozone for a second, because I have a lot of friends in Australia, New Zealand, and I'm told that the children there are required to wear head cover. They're actually required to wear head cover because, of course, toward the Antarctic, getting closer and closer, there's not as much ozone, and so radiation is just blasting through to the degree that it becomes dangerous for people on the ground. Doctor,
 
 [02:19:01] Ramon E. Lopez:  
-Yeah, anytime you're getting a lot of sunlight, actually, you you do have to be careful, and I I always put on you know sunscreen when when I go to the beach and stuff like that.
+Yeah, anytime you're getting a lot of sunlight, actually, you you do have to be careful, and I always put on you know sunscreen when when I go to the beach and stuff like that.
 
 [02:19:10] Art Bell:  
 Yeah, but and the ozone hole has actually made it to above you.
@@ -1688,7 +1688,7 @@ Mario Molina, Mexican American, by the way. Oh,
 Oh, very good. How long, as a matter of curiosity, do the scientists, do you fellows feel that we have to wait before the turnaround begins to occur? And if it's all true, how big is that hole going to get before it starts getting smaller,
 
 [02:21:01] Ramon E. Lopez:  
-I I don't know, not my area of expertise. I have read some things about it saying that they're that the freon and those things will cycle out of the atmosphere, but I don't remember the timescales by which that would happen. But that is independent of any solar cycle effect. And again, as the sunspot number increases, it seems that there's some kind of effect on.
+I don't know, not my area of expertise. I have read some things about it saying that they're that the freon and those things will cycle out of the atmosphere, but I don't remember the timescales by which that would happen. But that is independent of any solar cycle effect. And again, as the sunspot number increases, it seems that there's some kind of effect on.
 
 [02:21:24] Art Bell:  
 Well, again, though that would depend on whether you're under one of these holes. I mean, if there's if the solar cycle is very very active and you happen to be under one of these holes, wouldn't there be a possibility of getting an increased amount of radiation? I mean, even above and beyond what you're getting because you're under the hole.
@@ -1703,7 +1703,7 @@ Which have been…
 How much? I don't know. I don't know. The increase in skin cancer rates are probably, you know, overall pretty small in terms of total number of additional incidences. It's not something that's acute. It's not immediately threatening. It's there though, and people do have to be aware of it.
 
 [02:22:18] Art Bell:  
-Well, I I can't remember the stat, but there was a stat saying that for every percentile of loss of ozone above even North America, where we are, there would be x number of additional cancers per year. I think, right?
+Well, I can't remember the stat, but there was a stat saying that for every percentile of loss of ozone above even North America, where we are, there would be x number of additional cancers per year. I think, right?
 
 [02:22:34] Ramon E. Lopez:  
 Yeah, probably somebody's done that kind of a calculation, but I'm not aware what those numbers are.
@@ -1772,7 +1772,7 @@ I'm in St. Louis.
 Yes.
 
 [02:25:40] Caller 3:  
-Hi, Dr. Lopez. I I wondered if it's true that it takes a million years for energy to go from the core before it leaves the surface of the sun. And I had another question.
+Hi, Dr. Lopez. I wondered if it's true that it takes a million years for energy to go from the core before it leaves the surface of the sun. And I had another question.
 
 [02:25:54] Ramon E. Lopez:  
 Yeah, the million year number is probably the most widely accepted number. There was a paper a few years ago that argued that it was much shorter, like maybe fifty or hundred thousand years. But I think that that most solar scientists are sticking with the million year number at this point.

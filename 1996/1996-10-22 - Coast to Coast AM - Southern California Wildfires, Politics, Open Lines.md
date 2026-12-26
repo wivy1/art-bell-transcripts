@@ -2784,13 +2784,13 @@ Well, it was part of the itinerary down to Buenos Aires, which was our destinati
 To their benefit, they did not return Mr. Ortega to power. Thank goodness.
 
 [02:05:15] Caller 41:  
-But you know what was really amazing was we we were airlifted back by the American embassy. They took a lot of people. They took us back out to
+But you know what was really amazing was we were airlifted back by the American embassy. They took a lot of people. They took us back out to
 
 [02:05:23] Art Bell:  
 Sure to
 
 [02:05:24] Caller 41:  
-Guasalpa. I guess we we had an airbase there or something going on there before we started helping the contras later, but anyway, they. I noticed in a photo that I saw in a in a pre and a periodical, what do you call it, a newspaper down there, they had a Violeta Chamorro, who became the president. She rode into town in the victory procession, alongside of Daniel Ortega.
+Guasalpa. I guess we had an airbase there or something going on there before we started helping the contras later, but anyway, they. I noticed in a photo that I saw in a in a pre and a periodical, what do you call it, a newspaper down there, they had a Violeta Chamorro, who became the president. She rode into town in the victory procession, alongside of Daniel Ortega.
 
 [02:05:57] Art Bell:  
 That's right, I recall that. Thank you very much for the call. I recall that. And the elections in Nicaragua are definitely a bright spot. If we can just do something about Cuba, the world will indeed, in many ways, be a better place. East of the Rockies, you're on the air. Hello.

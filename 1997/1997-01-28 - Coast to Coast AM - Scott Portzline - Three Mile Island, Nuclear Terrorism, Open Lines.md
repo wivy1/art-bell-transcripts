@@ -686,7 +686,7 @@ Yes, sir. How you doing, John? In Houston. Hi, John. Yes, there's one. Is he mak
 Is a reasonable question, John. Seismic activity, Scott. How many nuclear reactors do we have in this country that are in seismically unsafe locations?
 
 [01:13:24] Scott Portzline:  
-I can't answer that question, and I don't know a great deal about the safety aspects of nuclear plants. I've spent many years going into great detail about sabotage. But what I do know is I see reports every week from the NRC saying that certain equipment at this or that plant, and the names of plants all around the country, have not had sufficient checks for a certain piece of equipment against an earthquake, and things will shake apart. In fact, there's just a fine issue today against a nuclear power plant. I can't name it, so I won't. Where they they altered their plan and did not take into account what would happen if the dam on the river broke due to an earthquake and the water level went down, and they would lose the river water intake because of that earthquake.
+I can't answer that question, and I don't know a great deal about the safety aspects of nuclear plants. I've spent many years going into great detail about sabotage. But what I do know is I see reports every week from the NRC saying that certain equipment at this or that plant, and the names of plants all around the country, have not had sufficient checks for a certain piece of equipment against an earthquake, and things will shake apart. In fact, there's just a fine issue today against a nuclear power plant. I can't name it, so I won't. Where they altered their plan and did not take into account what would happen if the dam on the river broke due to an earthquake and the water level went down, and they would lose the river water intake because of that earthquake.
 
 [01:14:12] Art Bell:  
 Mm-hmm. West of the Rockies, you're on the air with Scott Portzline. Hi.
@@ -829,7 +829,7 @@ Oh sure. Oh sure, no doubt about that. And spent
 Fuel is the weak point. And these cans, by the way, have just been found to have faults, and they are no longer approved by the NRC. What's that now? The cans have just been found to have faults and are no longer approved. They're shipping. You're double checking that. You need to stay current. I have
 
 [01:21:34] Art Bell:  
-Been stay current, man. All right. Well, to me, frankly, it doesn't sound like the two of you disagree very much at all. And on the most important point of all, frankly, and that is with respect to the possibility of terrorism and how open we are to the possibility of terrorism. Whatever occurred at Three Mile Island, we we agree it occurred. And so, if you agree with Scott that we are open to the possibility of nuclear sabotage and a plant going up with 100,000 people dying, then that's what we're here to talk about. And there'll be more of it in a moment.
+Been stay current, man. All right. Well, to me, frankly, it doesn't sound like the two of you disagree very much at all. And on the most important point of all, frankly, and that is with respect to the possibility of terrorism and how open we are to the possibility of terrorism. Whatever occurred at Three Mile Island, we agree it occurred. And so, if you agree with Scott that we are open to the possibility of nuclear sabotage and a plant going up with 100,000 people dying, then that's what we're here to talk about. And there'll be more of it in a moment.
 
 [01:22:35] Art Bell:  
 My guest is Scott Portzline. For 13 years, he has studied the Three Mile Island accident slash sabotage, whatever it was. That's controversial. Not controversial, apparently, is the threat to our nuclear facilities from those who would do us damage. And there are many of those people in the world. If you have questions for Scott on these subjects, we'll do another hour coming up. right, back now to Scott Portzline. Scott knows about things nuclear. He's been looking into Three Mile Island for 13 years, covering more than 30,000 pages of documents, testimony, memorandums. He has testified to the U.S. Senate, Pennsylvania House of Representatives, the U.S. Nuclear Regulatory Commission, the Advisory Committee on Reactor Safeguards. Following a vehicle intrusion at Three Mile Island, he has his own website. We have a link to that website, and if you want to see something that will chill your bones, go on up to my website now, and link. You'll see the link to Scott's right there. In the meantime, back now to Scott. Are you there?
@@ -1351,7 +1351,7 @@ That sounds like something to
 Do with the pumping of the intake water supply through the river, lake, ocean,
 
 [01:56:54] Caller 21 (Clark):  
-Etc. Yeah. Well, you know, they put me through this rigorous screening. I had to go through a metal detector. They they searched my truck. In fact, the lady that was searching my truck said that you know some truck drivers come through with a bad attitude and they figure, well, heck, you know this is all we got to do all day, and you're trying to get out of here. But you know, it was just amazing how I had one person that was literally with me the whole time. That's good. I'm sorry. That's good. That's the way it should be. Oh, hey, you know, because I was kind of saying, you mean there are people in this country or in the world that would want to do this to
+Etc. Yeah. Well, you know, they put me through this rigorous screening. I had to go through a metal detector. They searched my truck. In fact, the lady that was searching my truck said that you know some truck drivers come through with a bad attitude and they figure, well, heck, you know this is all we got to do all day, and you're trying to get out of here. But you know, it was just amazing how I had one person that was literally with me the whole time. That's good. I'm sorry. That's good. That's the way it should be. Oh, hey, you know, because I was kind of saying, you mean there are people in this country or in the world that would want to do this to
 
 [01:57:26] Scott Portzline:  
 Us? It happens every other month. There's an insider act of sabotage every other month.
@@ -1492,7 +1492,7 @@ Yes, sir. At the time we made that movie at the old Columbia Studios, it was 10 
 I remember that coincidence. Yes. Yes, Sir.
 
 [02:10:19] Caller 25 (Robert):  
-Well, we we were not stating in the film prior or after that that type of an accident could occur. We were trying to alarm the people to the fact that there could be accidents. And as far as this gentleman earlier, your guest Scott, he is correct as far as the cover up of accidents. I'm in the process now of preparing to come out with a, I wouldn't call it a sequel. Jim Bridges, who wrote the screenplay, he is deceased. But we gathered sufficient evidence, information. We think that it's important to bring out new evidence in a new film as to what is occurring. We feel that we have now reached a point with research that we need to replace these nuclear power plants.
+Well, we were not stating in the film prior or after that that type of an accident could occur. We were trying to alarm the people to the fact that there could be accidents. And as far as this gentleman earlier, your guest Scott, he is correct as far as the cover up of accidents. I'm in the process now of preparing to come out with a, I wouldn't call it a sequel. Jim Bridges, who wrote the screenplay, he is deceased. But we gathered sufficient evidence, information. We think that it's important to bring out new evidence in a new film as to what is occurring. We feel that we have now reached a point with research that we need to replace these nuclear power plants.
 
 [02:11:16] Art Bell:  
 Well, I'll look forward to your progress, and I hope you'll keep us informed. I thought what Scott had to say was very, very important, and I am personally a lot more concerned. You know, there are safety issues that are valid. Yes, sir. But boy, I'll tell you, if somebody really sets out to, I mean, you worry about somebody bringing a nuclear weapon into the U.S. I think this is a much bigger worry, and that is intentional sabotage or, worse yet, terrorism at a plant.
@@ -1687,7 +1687,7 @@ Right.
 Yes, and on that show they showed an actual photograph that was taken at the moment of death, which showed Daisy something floating
 
 [02:20:48] Art Bell:  
-Upward from the body. They also referenced, I believe, the report that I've got up on the web page. Yes, they did. They they mentioned that extensively and use that right and use that as the basis of what they did. I would very much like to see that, and somebody out there somewhere has it. There's one gentleman who had it in Super VHS or whatever it is, which is not compatible with normal VHS, unfortunately. But I'm sure we'll get a copy.
+Upward from the body. They also referenced, I believe, the report that I've got up on the web page. Yes, they did. They mentioned that extensively and use that right and use that as the basis of what they did. I would very much like to see that, and somebody out there somewhere has it. There's one gentleman who had it in Super VHS or whatever it is, which is not compatible with normal VHS, unfortunately. But I'm sure we'll get a copy.
 
 [02:21:17] Unknown Speaker 9:  
 You're
@@ -1953,7 +1953,7 @@ Yes, it was the aurora was hovering over the Pink Floyd laser light show the sec
 Why would they want to take a chance at hovering in such a public location?
 
 [02:38:26] Caller 36 (Doc):  
-Because they they expected anybody that was going to look up at a Pink Floyd concert who was going to believe them.
+Because they expected anybody that was going to look up at a Pink Floyd concert who was going to believe them.
 
 [02:38:33] Art Bell:  
 You've got a very good point there.

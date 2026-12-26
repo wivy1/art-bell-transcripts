@@ -2882,7 +2882,7 @@ I know. But we shouldn't be. We should have real solace in this, knowing that wh
 Well, you know,
 
 [03:17:44] Caller 22 (Dan):  
-where were you in in 2000? You know,
+where were you in 2000? You know,
 
 [03:17:47] Art Bell:  
 yeah, you know, you know, in a way, the big sleep isn't that bad a notion. It isn't that bad, really.

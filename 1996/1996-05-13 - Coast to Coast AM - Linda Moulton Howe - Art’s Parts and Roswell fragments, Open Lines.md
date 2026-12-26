@@ -1640,7 +1640,7 @@ It's entirely possible.
 Yeah. Well, thanks, Art.
 
 [01:58:20] Art Bell:  
-Thank you, sir. Take care. Who knows what it is? I don't, but I have a sufficient number of reports from literally all over the hemisphere now, and I've seen these animals, and I'm telling you, there is in fact something. Believe what you want to believe, but I know of no animal that leaves two marks and takes the blood from bodies. Do you? Do you? I think not. There are bats, but they they would never do what this does, and it has been explained that bats actually bite into the neck and then I know it's gross, but lap up the blood. They don't actually take the blood from the body. There is something new out there, and it's awful. Wildcard line, you're on the air.
+Thank you, sir. Take care. Who knows what it is? I don't, but I have a sufficient number of reports from literally all over the hemisphere now, and I've seen these animals, and I'm telling you, there is in fact something. Believe what you want to believe, but I know of no animal that leaves two marks and takes the blood from bodies. Do you? Do you? I think not. There are bats, but they would never do what this does, and it has been explained that bats actually bite into the neck and then I know it's gross, but lap up the blood. They don't actually take the blood from the body. There is something new out there, and it's awful. Wildcard line, you're on the air.
 
 [01:59:08] Caller 37 (Rittmeister Gerhard):  
 Oh, I'm sorry. I wanted the antichrist line.
@@ -2496,7 +2496,7 @@ And I wanted to say something about Mr. Clinton.
 Yes, sir.
 
 [02:37:43] Caller 52 (Reuben):  
-I there's this scene about that Mr. Clinton was well about how he didn't want to go to Vietnam, correct? But what what I say is that there's there's many many Americans who who legally avoided Vietnam. Also, he was not the only one. Now the the argument is, well, then then the other Americans should not shouldn't be running for any political office. But but how many members of our Congress avoided legally avoided serving in in any war for that matter?
+I there's this scene about that Mr. Clinton was well about how he didn't want to go to Vietnam, correct? But what what I say is that there's there's many many Americans who who legally avoided Vietnam. Also, he was not the only one. Now the the argument is, well, then then the other Americans should not shouldn't be running for any political office. But but how many members of our Congress avoided legally avoided serving in any war for that matter?
 
 [02:38:22] Art Bell:  
 Probably many.

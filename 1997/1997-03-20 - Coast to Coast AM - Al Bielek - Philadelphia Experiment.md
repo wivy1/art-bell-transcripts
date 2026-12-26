@@ -172,7 +172,7 @@ Do you know any details of those results?
 No, at this point, I do not. I was not part of those tests at that time.
 
 [00:15:15] Art Bell:  
-So they they observed some effect on solid material, some kind of effect.
+So they observed some effect on solid material, some kind of effect.
 
 [00:15:19] Al Bielek:  
 Yes, and they continued work at the institute in 1940. September, if I remember correctly, they had the first really successful test with a small navy ship. Was a tender, small, about 250, 300 tons at Brooklyn Navy Yard, and using utilizing the same basic technical approach, it was fully successful. The important point was, while the ship became optically invisible to camera into the eye, There was no one on board that ship. They conducted it with a ship totally empty of any personnel.
@@ -271,7 +271,7 @@ All right, and the gravity field was rotating at two.
 The gravity field actually was not rotating per se; it was being interacted with and interlocked by the two rotating fields of the electric and magnetic field. The mathematics which says why this will happen has long since escaped me. It was very complex, and it was John von Neumann's mathematics, basically.
 
 [00:19:18] Art Bell:  
-Okay, let me come back to the RF for a second. In in that year, in 1940, a hundred and sixty megahertz was pretty exotic stuff, wasn't it? That far back?
+Okay, let me come back to the RF for a second. In that year, in 1940, a hundred and sixty megahertz was pretty exotic stuff, wasn't it? That far back?
 
 [00:19:28] Al Bielek:  
 Not really. It exotic, but it's but not beyond the range of let us say practical reality, because the Navy was already working with radar systems running at 200 megahertz.

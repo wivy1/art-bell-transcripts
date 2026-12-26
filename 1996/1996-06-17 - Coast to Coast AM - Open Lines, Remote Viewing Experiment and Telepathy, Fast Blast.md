@@ -258,7 +258,7 @@ I'm afraid I don't have much to offer you, sir.
 All right.
 
 [00:31:16] Caller 3 (Charlie):  
-Well, that we're really concerned about the public and how they're being treated here. We understood that that there's two issues that are being worked pretty heavily in the San Francisco area in the media, on the radio and on television. And they are an issue the new reformulated gasoline and this enhanced IM program, which we we perceive as a as a car crushing program or a vehicle confiscation program.
+Well, that we're really concerned about the public and how they're being treated here. We understood that that there's two issues that are being worked pretty heavily in the San Francisco area in the media, on the radio and on television. And they are an issue the new reformulated gasoline and this enhanced IM program, which we perceive as a as a car crushing program or a vehicle confiscation program.
 
 [00:31:40] Art Bell:  
 Well, there are a lot of cars out there that ought to be crushed.
@@ -333,7 +333,7 @@ You think so?
 Hillary.
 
 [00:33:19] Art Bell:  
-Hillary, Well, Hillary is indeed the one that's going to be the target of all of this, and I've been saying that I think for about a year, a year and a half. And the question is, if it turns out that she obstructed justice, that is a very serious thing to have done, and she will be in very big trouble. The question is, what will the prez do? Stand by his woman? Give her perhaps some sort of pardon, he could do that, you know, or let her twist slowly in the breeze. You know, you know how they begin that, right? They they say the president will come out and say, "Well, I have a hundred percent confidence in Hillary," right? That'll be on day one. Oh yeah. Then on day two, well, I'm sure that Hillary didn't do anything wrong, and I still have confidence in her. By day three, and then day four, it's drop her like a hot rock.
+Hillary, Well, Hillary is indeed the one that's going to be the target of all of this, and I've been saying that I think for about a year, a year and a half. And the question is, if it turns out that she obstructed justice, that is a very serious thing to have done, and she will be in very big trouble. The question is, what will the prez do? Stand by his woman? Give her perhaps some sort of pardon, he could do that, you know, or let her twist slowly in the breeze. You know, you know how they begin that, right? They say the president will come out and say, "Well, I have a hundred percent confidence in Hillary," right? That'll be on day one. Oh yeah. Then on day two, well, I'm sure that Hillary didn't do anything wrong, and I still have confidence in her. By day three, and then day four, it's drop her like a hot rock.
 
 [00:34:11] Caller 4:  
 And then maybe weeks later, we get the old Jerry Ford, and there was no deal beforehand.
@@ -4480,7 +4480,7 @@ That's right.
 Hung up. I thought Nazis were braver than that. West of the Rockies, you're on the air.
 
 [03:00:51] Caller 189:  
-Hi, I just want to make a comment. Billy Graham is one of the greatest Christians on earth, and he never offends anyone. That's because he respects everyone's opinion. And. I just these people that come up with this horrible Jesus as Lord that what they're doing is is they're just they've got an attitude and they they forget that people would die for their faith and it says Jesus like the humble and contrite heart and that's all I have to say.
+Hi, I just want to make a comment. Billy Graham is one of the greatest Christians on earth, and he never offends anyone. That's because he respects everyone's opinion. And. I just these people that come up with this horrible Jesus as Lord that what they're doing is is they're just they've got an attitude and they forget that people would die for their faith and it says Jesus like the humble and contrite heart and that's all I have to say.
 
 [03:01:24] Art Bell:  
 All right, well there's there's nothing wrong. I I you know what's the matter with saying Jesus is Lord? We've got a sign here in our town. When you come in town, says Jesus is Lord over Pahrump. So what? Why is why would that be offensive to anybody? Wildcard line, you're on the air. Hello.

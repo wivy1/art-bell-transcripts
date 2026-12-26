@@ -526,7 +526,7 @@ You mean something bigger than the Federal Reserve systems?
 Oh yes. It is called the City of London, and Register Bank, and it is it is off the record. No one knows of its existence, and I'm not even supposed to tell about it. But I can because the Supreme Commandant has told me to reveal these things.
 
 [00:52:40] Art Bell:  
-All right, Stephen. Well, listen, I I appreciate the update. So it sounds like the British are still, have been, always have been, and still are running things. I don't think I buy that, Steve. We're very rebellious here. At least we were. We'd never let the British run things. The British are okay, but have you ever heard their radio? For example, do you know what they have on the radio over there? Gardening shows. It's like the most exciting thing that you can hear in Britain. If you're a Brit, is a show about gardening. My God, they take those shows seriously. Now, how could a country like this take over the U.S.? Come on, or have some secret control over us? More worried about their begonias. West of the Rockies, you're on the air.
+All right, Stephen. Well, listen, I appreciate the update. So it sounds like the British are still, have been, always have been, and still are running things. I don't think I buy that, Steve. We're very rebellious here. At least we were. We'd never let the British run things. The British are okay, but have you ever heard their radio? For example, do you know what they have on the radio over there? Gardening shows. It's like the most exciting thing that you can hear in Britain. If you're a Brit, is a show about gardening. My God, they take those shows seriously. Now, how could a country like this take over the U.S.? Come on, or have some secret control over us? More worried about their begonias. West of the Rockies, you're on the air.
 
 [00:53:38] Caller 5 (Quincy):  
 Oh, hi, Art. My name's Quincy. I'm calling from Portland.
@@ -685,7 +685,7 @@ You're referring, I take it, to my earlier callers who are suggesting that some 
 Certainly, and you pointed out some.
 
 [01:03:26] Art Bell:  
-Well, that's because I read the internet, you know, so I I know what they're talking about.
+Well, that's because I read the internet, you know, so I know what they're talking about.
 
 [01:03:30] Caller 7:  
 Okay. Well, the problem is this would be an excellent forum, but it's so hard to authenticate the people that are calling in that are claiming to be federal agents. Or,
@@ -1096,7 +1096,7 @@ If God is so powerful, can He make a rock that He Himself can't lift? They used 
 Yeah, that's a terrible question. There's another one you asked, something about if God were to take acid, would He see people?
 
 [01:28:30] George Carlin:  
-Wow, that's nice. I I love switches like that. Simple humor switches. I never thought of that one.
+Wow, that's nice. I love switches like that. Simple humor switches. I never thought of that one.
 
 [01:28:36] Art Bell:  
 No?
@@ -1126,7 +1126,7 @@ I can't believe that there's a man in the sky keeping score, who watches everyth
 Yeah. The fear God thing-I don't buy into that.
 
 [01:29:16] George Carlin:  
-Oh my! I mean, it's-it's. I think it's very limiting. I think the belief in God is a form of mental illness. It's a very limiting form of the intellect, the wonderful intellect that nature has given us. I use the word nature has given us is compromised by surrendering things to the will of God. You know that we don't have any say. Well, well, it didn't happen. My prayer didn't come through. It must be God's will, and and that relieves you of responsibility. I I don't believe that.
+Oh my! I mean, it's-it's. I think it's very limiting. I think the belief in God is a form of mental illness. It's a very limiting form of the intellect, the wonderful intellect that nature has given us. I use the word nature has given us is compromised by surrendering things to the will of God. You know that we don't have any say. Well, well, it didn't happen. My prayer didn't come through. It must be God's will, and and that relieves you of responsibility. I don't believe that.
 
 [01:29:44] Art Bell:  
 But you think there is something. In other words, there is some sort of order, and that means there has to be something, right?
@@ -1285,7 +1285,7 @@ Oh, yes.
 Yeah.
 
 [01:39:17] George Carlin:  
-And I don't know if it's a function of age or intellect. You know, all of our intellect it is to be hoped, sharpen a little bit with age, and we we get our perceptions a little clearer and and what it is we need from the world clearer. But in my case, I can say it's happened that way, and I find that I'm in love now with a woman. I'm engaged to a woman, Sally, who—well, let me put it this way. Let me let me bring you back just a few years. I had a wonderful marriage with my wife Brenda for 35, 36 years. Well, we were together about 37 years, and and Brenda died about two years ago, and now I've fallen in love with Sally, and we are kind of separate from the world. We have our own little circle of—it's like about three people.
+And I don't know if it's a function of age or intellect. You know, all of our intellect it is to be hoped, sharpen a little bit with age, and we get our perceptions a little clearer and and what it is we need from the world clearer. But in my case, I can say it's happened that way, and I find that I'm in love now with a woman. I'm engaged to a woman, Sally, who—well, let me put it this way. Let me let me bring you back just a few years. I had a wonderful marriage with my wife Brenda for 35, 36 years. Well, we were together about 37 years, and and Brenda died about two years ago, and now I've fallen in love with Sally, and we are kind of separate from the world. We have our own little circle of—it's like about three people.
 
 [01:40:06] Art Bell:  
 Yeah.
@@ -1336,7 +1336,7 @@ You know it.
 Yeah. So I think a lot of people are like that. They just they they don't admit it.
 
 [01:44:09] George Carlin:  
-No, there are a lot of things like that that they don't admit. But I I understand that they think they have to live up to something.
+No, there are a lot of things like that that they don't admit. But I understand that they think they have to live up to something.
 
 [01:44:15] Art Bell:  
 Anyway, you do have some positive outlook about something, right?
@@ -1351,7 +1351,7 @@ If you've lost it, it couldn't have been too profound.
 Well, it was a profound connection, but I lost the connection. What I think.
 
 [01:44:37] Art Bell:  
-Well, we'll see if we can get back to it. I I note on your HBO specials that you now you do a lot of politics.
+Well, we'll see if we can get back to it. I note on your HBO specials that you now you do a lot of politics.
 
 [01:44:45] George Carlin:  
 Well, I call them social issues rather than because politics to me means Democrat Republican, and I don't do much of that. No. You know, I don't do a lot of topical stuff, but I do do things that are timely. You know, race and love and war and hate and those kind of things. But it's not partisan. I don't talk about you know specific people.
@@ -1384,7 +1384,7 @@ Absolutely, but but I think let me just try and make a pass at the positive thin
 Are you not though somewhat in contradiction with yourself though? Because you you earlier said that until we erase the borders, the nationalism, all the rest of it. Well, once you've done all that, you've got a bunch of people that are holding hands and you know talking about love, and that's it.
 
 [01:46:47] George Carlin:  
-Well, maybe not. And maybe we're destined to do that. I mean, I can't sketch out the exact outcome that I would like. What I would love to see is that we get beyond these things that limit the human mind. Now, I think we put we put restrictions on ourselves with these boundaries, not just political boundaries, but intellectual boundaries. I would love to see a completely anarchistic human race where everybody really gets to pursue everything they would like to. I I don't know how that would ever work. We might need 10 million years. I don't think it's in the cards. I think we're a cursed species. I think we're a we're a chemical accident, and I don't think there's any hope for us. The other thing, the other part of me is just a wish part. That's just oh, wouldn't it be nice? Wouldn't it be great? I don't believe it really can happen.
+Well, maybe not. And maybe we're destined to do that. I mean, I can't sketch out the exact outcome that I would like. What I would love to see is that we get beyond these things that limit the human mind. Now, I think we put we put restrictions on ourselves with these boundaries, not just political boundaries, but intellectual boundaries. I would love to see a completely anarchistic human race where everybody really gets to pursue everything they would like to. I don't know how that would ever work. We might need 10 million years. I don't think it's in the cards. I think we're a cursed species. I think we're a we're a chemical accident, and I don't think there's any hope for us. The other thing, the other part of me is just a wish part. That's just oh, wouldn't it be nice? Wouldn't it be great? I don't believe it really can happen.
 
 [01:47:37] Art Bell:  
 A chemical accident. We crawled, in other words, way back when, out of some mud puddle or the ocean to become what we are now.
@@ -1432,10 +1432,10 @@ Yeah.
 Microbial life, everything.
 
 [01:49:42] George Carlin:  
-Would would this allow for a good fossil record to be to be left? Because I I don't know how the fossil record that we have matches that scenario as well as it might match the one.
+Would would this allow for a good fossil record to be to be left? Because I don't know how the fossil record that we have matches that scenario as well as it might match the one.
 
 [01:49:52] Art Bell:  
-Well, we we might be future fuel.
+Well, we might be future fuel.
 
 [01:49:55] George Carlin:  
 Well,
@@ -1636,7 +1636,7 @@ Ah, yeah, the light dome. Yep. Well, I'm over here under the light dome, Art, an
 Well, you get sixty-five miles away from that city, and you will see stars. You'll see the Milky Way from one side, all the way to the other side of the horizon.
 
 [01:56:44] George Carlin:  
-Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and take a good look. I do know about the about the names of about sixty five stars. I I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
+Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and take a good look. I do know about the about the names of about sixty five stars. I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
 
 [01:57:28] Art Bell:  
 Have you ever seen anything in that great sky that you cannot explain?
@@ -1825,7 +1825,7 @@ No.
 Really?
 
 [02:17:00] George Carlin:  
-No. First of all, I I own all of my own record albums and masters. I have made 18 records. I own them all, and I own all my 12 HBO shows. I've had a very good, solid career that's sustained very well, and I own all of these things. I am an independent contractor, and I make a show. HBO gives me a little advance, or it's not so little actually, and I make a show, and when I deliver that show, they give me the rest of the money, you know, my profit.
+No. First of all, I own all of my own record albums and masters. I have made 18 records. I own them all, and I own all my 12 HBO shows. I've had a very good, solid career that's sustained very well, and I own all of these things. I am an independent contractor, and I make a show. HBO gives me a little advance, or it's not so little actually, and I make a show, and when I deliver that show, they give me the rest of the money, you know, my profit.
 
 [02:17:29] Art Bell:  
 Sure.
@@ -1891,7 +1891,7 @@ That I've written everything, and that I don't need help. This is a self-contain
 Do you ever wonder? And I ask a lot of famous people about this because Ted Turner once said on a Pinnacle show I saw him, and he said, you know, having all this money, having everything, the CNN, the whole thing that I've got, he said at the end of the day, it's all kind of an empty bag. That's what he said. It's kind of an empty bag. He's got so much money, so much everything, it doesn't mean much to him anymore. It's an empty bag.
 
 [02:21:56] George Carlin:  
-Well, that sounds as if as if he doesn't get much joy from the process that he's in. I'm assuming he didn't think to mention that part. No, I I consider myself lucky and privileged to have been able to use my natural gifts in a way that satisfied me without, you know, but doing it all on my own terms and being rewarded for it, not just with money, but with this, you know. Oh, that's the positive thing I was going to say a long time back. Here's what it is.
+Well, that sounds as if as if he doesn't get much joy from the process that he's in. I'm assuming he didn't think to mention that part. No, I consider myself lucky and privileged to have been able to use my natural gifts in a way that satisfied me without, you know, but doing it all on my own terms and being rewarded for it, not just with money, but with this, you know. Oh, that's the positive thing I was going to say a long time back. Here's what it is.
 
 [02:22:28] Art Bell:  
 Yes.
@@ -2065,7 +2065,7 @@ Yeah.
 That's quite a project. So, really, you always knew... you were always who you are now. You're just sort of a progression of what you were.
 
 [02:32:20] George Carlin:  
-That's right. When I was 11 years old in fifth grade, they they said we wrote little autobiographies. I think 11 is a good year for that. And the last page was, "What do you want to be?" You know, "What about your future?" And I I still know mine. I still have it. Actually, I have the little piece of paper. It says, "I want to be an actor, comedian, impersonator, disc jockey, radio announcer, or trumpet player." I always knew what I wanted, and I planned I planned my life when I was about fourteen or fifteen. I planned how I would go about it. I'd become a disc jockey, and then that would get me into comedy.
+That's right. When I was 11 years old in fifth grade, they said we wrote little autobiographies. I think 11 is a good year for that. And the last page was, "What do you want to be?" You know, "What about your future?" And I I still know mine. I still have it. Actually, I have the little piece of paper. It says, "I want to be an actor, comedian, impersonator, disc jockey, radio announcer, or trumpet player." I always knew what I wanted, and I planned I planned my life when I was about fourteen or fifteen. I planned how I would go about it. I'd become a disc jockey, and then that would get me into comedy.
 
 [02:32:55] Art Bell:  
 Is that what you did?
@@ -2077,7 +2077,7 @@ You mean I followed the plan?
 Yeah. In other words, did you become a disc jockey?
 
 [02:33:00] George Carlin:  
-Yes. I I got into disc jockeying when I was nineteen. I was in the air force down in Shreveport, Louisiana. I was on the number one station in a nine station market. I had a fifty two share, Art.
+Yes. I got into disc jockeying when I was nineteen. I was in the air force down in Shreveport, Louisiana. I was on the number one station in a nine station market. I had a fifty two share, Art.
 
 [02:33:11] Art Bell:  
 Fifty two share?
@@ -2638,7 +2638,7 @@ Well, she took my Onk. She took my necklace from me. Just by it, it flew right t
 Yes.
 
 [03:01:27] Caller 14:  
-And I moved away from it because it was getting like to the point where it was turning white hot. And this was gold, and it was still holding its shape. So came and picked it up. Nobody really opened fire. We were just in amazement. The dogs had calmed down, and that's when they they just started attacking everyone in the group. They just saw that we were, you know, I don't know, by not responding, they just, you know, I guess they expected us to leave.
+And I moved away from it because it was getting like to the point where it was turning white hot. And this was gold, and it was still holding its shape. So came and picked it up. Nobody really opened fire. We were just in amazement. The dogs had calmed down, and that's when they just started attacking everyone in the group. They just saw that we were, you know, I don't know, by not responding, they just, you know, I guess they expected us to leave.
 
 [03:01:58] Art Bell:  
 Okay, I don't have a lot of time, so we've got to wrap this up. Okay. So what did you take? You did you take what was yours back?
@@ -2662,7 +2662,7 @@ I don't know. I they they left again.
 What'd you do with it?
 
 [03:02:38] Caller 14:  
-Well, we went to a fourth level security code. The base was shut down. The the black Blackhawks came in and I was surrounded by probably about ten Humvees, and that's when I had to go into debriefing. And they pulled me they pulled me in and they sat me down with a team of people. They probed me and they they really wanted to know what was going on. They had some artist render sketches, and they became very concerned. And evidently, there is a race of alien species that that maybe is from another planet, but they definitely are are involved in the politics of mankind on an international scale. Apparently, that's one of the the dual purposes of NATO is is also for some of these you know some of these things that happen, and it's pretty scary to see how advanced we are as a culture technically already, and some things that we don't do for the inhabitants of the planet. I just began to become upset thinking that you know I didn't have the IQ some of these people had, and they knew all these things. And see, I have a degree. I'm educated.
+Well, we went to a fourth level security code. The base was shut down. The the black Blackhawks came in and I was surrounded by probably about ten Humvees, and that's when I had to go into debriefing. And they pulled me they pulled me in and they sat me down with a team of people. They probed me and they really wanted to know what was going on. They had some artist render sketches, and they became very concerned. And evidently, there is a race of alien species that that maybe is from another planet, but they definitely are are involved in the politics of mankind on an international scale. Apparently, that's one of the the dual purposes of NATO is is also for some of these you know some of these things that happen, and it's pretty scary to see how advanced we are as a culture technically already, and some things that we don't do for the inhabitants of the planet. I just began to become upset thinking that you know I didn't have the IQ some of these people had, and they knew all these things. And see, I have a degree. I'm educated.
 
 [03:04:03] Art Bell:  
 Okay, so we've got to get down to it. So you you left the organization with the purple crystal in tow, I take it, and so that's what got you threatened.
@@ -2692,7 +2692,7 @@ Well, that that to some degree is a little bit of a bit of hype.
 Yeah, but not too much.
 
 [03:04:38] Caller 14:  
-Well, I I don't know. I I just think that.
+Well, I don't know. I I just think that.
 
 [03:04:41] Art Bell:  
 Oh, listen. All right, I've got to run because we're out of time. But I'll tell you this: a lot of it wasn't hype. A lot of it was true, and a lot of it was even understated. In other words, what they can track from satellite would cause you heartaches if you knew. The way they can listen in to a conversation in what you think is a private area would blow your mind. The ability in the modern day and age, this modern day and age, I think I saw an ad for it, and they said the more electronics, the more modern conveniences you have, the more of an opportunity they have to keep track of every everything you do, everything you say, all your private moments, if they want to. And I believe the majority of that is true. Well, I don't know what to say about that man who just called. Hell of a story. Might be true. He told it like it happened. It really happened. My B.S. detector wasn't going off too strongly. It might be. You never know about this line. That's why I opened that line because you just simply never know what you're going to hear. It's really weird. East of the Rockies, you're on the air. Hi.
@@ -2785,7 +2785,7 @@ But how does that prove it? I mean, a lot of magazines say a lot of things.
 Well, it's not. It's not a magazine. It's a magazine, but it's a radio station, and they have their facts straight. Everything that they everything they say is backed up by comments from people, and I don't have time to get into it, you know.
 
 [03:07:48] Art Bell:  
-Well, okay. I I don't know how you could know it's all true. I mean, it may be that you say it's true because you agree with it, but that doesn't necessarily make it a fact. Well, yeah, that's true. In other words, they're sort of backing up what you're saying, reinforcing your own belief, and so you're sitting there saying, "Right on, got to be the truth." That doesn't necessarily mean it is the truth.
+Well, okay. I don't know how you could know it's all true. I mean, it may be that you say it's true because you agree with it, but that doesn't necessarily make it a fact. Well, yeah, that's true. In other words, they're sort of backing up what you're saying, reinforcing your own belief, and so you're sitting there saying, "Right on, got to be the truth." That doesn't necessarily mean it is the truth.
 
 [03:08:14] Caller 15:  
 Yeah, yeah, you're right. But I, I don't, I don't believe everything they say.

@@ -984,7 +984,7 @@ In Seattle. Seattle, Washington. Listening to KOMO. Yes. And you had a comment a
 No, I remember. Well, it's really interesting because I'm a liberal black guy. I always listen to your station. I always listen to your show, and I just wanted to make a comment about Louis Farrakhan and also.
 
 [01:43:38] Art Bell:  
-Oh, okay. Let me tell you. Let me tell you. I am pursuing that with all vigor. I spoke with Minister Keith X. Day before yesterday. Mm-hmm. I faxed them all the information, and he promises me he will try and pursue an interview with me for with Louis Farrakhan in in the very near future, so it is in the works. I did my part. It's up to them now.
+Oh, okay. Let me tell you. Let me tell you. I am pursuing that with all vigor. I spoke with Minister Keith X. Day before yesterday. Mm-hmm. I faxed them all the information, and he promises me he will try and pursue an interview with me for with Louis Farrakhan in the very near future, so it is in the works. I did my part. It's up to them now.
 
 [01:44:08] Caller 18:  
 And I just wanted to clarify something. A while back you had a show. It was about it was about the race issue in the United States.
@@ -2013,7 +2013,7 @@ God, that's great. And and let me add to it. As long as we're going to do that, 
 Yeah.
 
 [02:44:16] Art Bell:  
-In in many counties here. Uh huh. So why not have the government go into prostitution too? I mean, there's really no difference, and they could, you know, you know, the government's cut from prostitutes. That'd be big.
+In many counties here. Uh huh. So why not have the government go into prostitution too? I mean, there's really no difference, and they could, you know, you know, the government's cut from prostitutes. That'd be big.
 
 [02:44:31] Caller 34 (Robert):  
 Yeah.
@@ -2210,7 +2210,7 @@ Yeah, those polls. Yeah, they're polling America. Anyway, on the ark, you had a 
 I do conclude that.
 
 [02:51:27] Caller 37:  
-And it's what's really amazing. And another lady called in. It was about the cubits, which they're not precisely sure about. And she she could actually be correct with her measurements on that. A lot of people say you know 450 feet long, but it might be longer. They're not sure about that. So this is really a fascinating story. Art, I wanted to ask you, what was the date that they that they said that that showed up on the satellite?
+And it's what's really amazing. And another lady called in. It was about the cubits, which they're not precisely sure about. And she could actually be correct with her measurements on that. A lot of people say you know 450 feet long, but it might be longer. They're not sure about that. So this is really a fascinating story. Art, I wanted to ask you, what was the date that they that they said that that showed up on the satellite?
 
 [02:51:57] Art Bell:  
 Well, people are confusing that. the the actual The way I understand the story is the very day of the creation of Israel, 1948. There was an earthquake.
@@ -2600,7 +2600,7 @@ Right.
 That's what I thought.
 
 [03:08:14] Caller 43 (Sandy):  
-Yes. So people should not be sarcastic unless they they hear the words, but they don't listen to what they really are.
+Yes. So people should not be sarcastic unless they hear the words, but they don't listen to what they really are.
 
 [03:08:23] Art Bell:  
 Well, he qualified it.

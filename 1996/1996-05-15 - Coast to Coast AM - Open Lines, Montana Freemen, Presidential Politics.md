@@ -481,7 +481,7 @@ Hi. I'd like to make a comment about the men that are holding out.
 Yes.
 
 [00:49:24] Caller 10 (Kate):  
-I have a theory about that. I think the federal government is is just playing to the American audience. They want the American audience to understand that they've tried everything under the sun. I know. Once the public gets impatient with these people because they they don't make peace, I think they'll move in and they'll really lower the boom on them.
+I have a theory about that. I think the federal government is is just playing to the American audience. They want the American audience to understand that they've tried everything under the sun. I know. Once the public gets impatient with these people because they don't make peace, I think they'll move in and they'll really lower the boom on them.
 
 [00:49:43] Art Bell:  
 There are initial signs that that may be close to occurring, because public sentiment seems to have shifted and a lot of the public is beginning to get impatient. I mean, there is the law, you know, and and you know damn well if you broke it, they wouldn't think twice about moving in on you.
@@ -607,7 +607,7 @@ Right.
 Yes. Those who reside near him, his neighbors, and who are well acquainted with his character and situation in life.
 
 [00:54:53] Art Bell:  
-Well, all right, that would be then the people of and around Jordan, or in in Montana. Exactly. And I would say that doesn't mean necessarily sympathetic to their to their views.
+Well, all right, that would be then the people of and around Jordan, or in Montana. Exactly. And I would say that doesn't mean necessarily sympathetic to their to their views.
 
 [00:55:06] Caller 12 (Ken):  
 Well,
@@ -1036,7 +1036,7 @@ That's right.
 I kind of think. Why has it in the past, and with this deal too, has the the FBI and ATF? Why have they not captured or apprehended these people, you know, right off the street instead of having to go out and make a big force show of themselves, anyway?
 
 [01:17:38] Art Bell:  
-Well, as you must know, sir, they did apprehend a couple, Schweitzer, when he went to the post office, I believe, as well as the other man. But there are many involved in this, so they they took the two most important people, you know, the old cut off the head of the snake thing. So they did do that this time.
+Well, as you must know, sir, they did apprehend a couple, Schweitzer, when he went to the post office, I believe, as well as the other man. But there are many involved in this, so they took the two most important people, you know, the old cut off the head of the snake thing. So they did do that this time.
 
 [01:17:57] Caller 19:  
 Oh, I see. Why did I hadn't heard that? Okay. Well, thank you, bunch.
@@ -2581,7 +2581,7 @@ AIDS, cancer, corns-you name it. Marijuana is good for anything, huh?
 Ah well, I don't know about corns, but yeah, any anything other than that. For example, body aches, nausea, headaches-all that. Me personally.
 
 [02:33:23] Art Bell:  
-All right. Oh, look, I appreciate your call, but I maybe you're referring to AIDS, and there is there is some reason believe that marijuana or THC has a beneficial effect on nausea, which is produced by cancer treatments, a nausea that is attendant with certain AIDS-related diseases, that sort of thing. But I think you're beginning to run away with it a little bit when you start talking about the flu and the common cold and everything but corns. I threw that in. That's just not, not even a good argument. The argument that I think prevails easily with regard to marijuana is the argument that says we should not lie about it. That is to say, its relative dangers versus other harder drugs, and that lying, that official lying, is detrimental, dangerous, and causes people to say to themselves after they have tried it, “Why, they lied to me. My brain didn't fry; I lived through it. It was mildly interesting. They lied to me,” and then they go on and they try something else because once told a lie, then I'm twice shy. And so then they go on and they they try something else, and then they try something really damaging, and they get hooked, and they got hooked because we lied to them. The thing.
+All right. Oh, look, I appreciate your call, but I maybe you're referring to AIDS, and there is there is some reason believe that marijuana or THC has a beneficial effect on nausea, which is produced by cancer treatments, a nausea that is attendant with certain AIDS-related diseases, that sort of thing. But I think you're beginning to run away with it a little bit when you start talking about the flu and the common cold and everything but corns. I threw that in. That's just not, not even a good argument. The argument that I think prevails easily with regard to marijuana is the argument that says we should not lie about it. That is to say, its relative dangers versus other harder drugs, and that lying, that official lying, is detrimental, dangerous, and causes people to say to themselves after they have tried it, “Why, they lied to me. My brain didn't fry; I lived through it. It was mildly interesting. They lied to me,” and then they go on and they try something else because once told a lie, then I'm twice shy. And so then they go on and they try something else, and then they try something really damaging, and they get hooked, and they got hooked because we lied to them. The thing.
 
 [02:37:02] Art Bell:  
 Art, the best thing to do is just leave the Freemen alone now. At least as far as media coverage goes, because to tell you the truth, I'm very tired of hearing about it. These guys are not any militia; they don't represent true patriots. They're just criminals who advocate criminal behavior, and they don't deserve the coverage they're getting. Jason San Clemente, and a lot of people probably feel that way-that the Freemen are giving the patriot movement a bad name. You know, well that's true. Then there is this, Art K N News Radio, down in L.A. at 210. According to a Sydney News Service report, says they have discovered a lake under the Antarctic. I said a lake. It is about 2.3 to 2.6 miles under the ice, or glacial field. It is about 1,600 feet deep. They think it'll contain microorganisms, millions of them, from millions of years ago. What else might be in there? They're going to drill down to it soon. Forget the moon. This is fascinating. Well, I've got to agree. That is fascinating. Can you imagine drilling down below the Antarctic to a lake that will go down 1,600 feet? What might be down there? Well, something that handles the cold very well and the dark very well, and probably nothing that a gal in a low-cut blouse would want to meet. West of the Rockies, you're on the air. Hello.
@@ -3097,7 +3097,7 @@ Virginia Weaver. Okay. Now, what if these things they're like walking syringes? 
 Yeah.
 
 [02:58:38] Caller 49 (Dave):  
-Okay, what if they're like bees, almost, and they're taking it back to the to the queen, whatever it is. Okay, and if somebody wanted to find where, you know, and be able to trap one of these, maybe if they got together with somebody that was, you know, dealt with like insects, where they're dealt with a queen and they they kind of plot out where these things are and where they're going. Maybe they can find a general area where they're taking all this blood back to something.
+Okay, what if they're like bees, almost, and they're taking it back to the to the queen, whatever it is. Okay, and if somebody wanted to find where, you know, and be able to trap one of these, maybe if they got together with somebody that was, you know, dealt with like insects, where they're dealt with a queen and they kind of plot out where these things are and where they're going. Maybe they can find a general area where they're taking all this blood back to something.
 
 [02:59:11] Art Bell:  
 Yeah, strange. This whole thing is weird and getting weirder by the day. It just, to me, it figures along with everything else, imposters on AOL, in chat rooms, people trying to assume my identity, and now this. Along with everything else weird that's going on today, strange. Wildcard line, you're on the air. Hello.
@@ -3145,7 +3145,7 @@ Well, I would like this to be my last call on the Chupacabra because I'm getting
 Well, I think he's made a brilliant move, Elizabeth, and and you're kind of taking a Charlie approach to it here.
 
 [03:01:30] Caller 50 (Elizabeth):  
-I just don't see how he can make the transition because he's just too much a part of the Washington inside. But about Clinton, you know, I've never been a very strong Clinton supporter, but but I disagree that he is dangerous to us because even though he is sexually impulsive, he has a classical mind, and we have never been safer as far as foreign policy is concerned than with Clinton and Gore. They have classical trained minds, and I can't imagine what you're using as evidence for you know this argument that we're in some sort of danger because we have Clinton and Dole in office. I don't see that at all. In fact, I don't see. Excuse me, Clinton and Gore. I don't see Dole as superior in in that sense.
+I just don't see how he can make the transition because he's just too much a part of the Washington inside. But about Clinton, you know, I've never been a very strong Clinton supporter, but but I disagree that he is dangerous to us because even though he is sexually impulsive, he has a classical mind, and we have never been safer as far as foreign policy is concerned than with Clinton and Gore. They have classical trained minds, and I can't imagine what you're using as evidence for you know this argument that we're in some sort of danger because we have Clinton and Dole in office. I don't see that at all. In fact, I don't see. Excuse me, Clinton and Gore. I don't see Dole as superior in that sense.
 
 [03:02:17] Art Bell:  
 Oh well, with regard to foreign policy decisions and use of the military, Elizabeth, There's not even a contest.
@@ -3451,7 +3451,7 @@ What
 What about writing hot checks now?
 
 [03:14:11] Caller 56:  
-They they set up their own bank. Oh. And then they.
+They set up their own bank. Oh. And then they.
 
 [03:14:18] Art Bell:  
 Well, in other words, in other words, look. If I set up my own bank, all right, and I wrote a lien against some state senator, a senator I didn't like, or something like that. And you and wait a minute, let me finish. And and you came over to my house, and you did a bunch of work for me, and I paid you with this check, and you took it to your bank, and they laughed at you and said, "There's no money to pay you out of this." Now, would you feel that I did something wrong to you?

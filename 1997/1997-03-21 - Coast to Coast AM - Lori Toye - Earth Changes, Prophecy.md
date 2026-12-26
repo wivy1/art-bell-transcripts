@@ -761,7 +761,7 @@ I don't know. The masters never indicated anything about that we were too popula
 All right. Here's the classic question. I'd be interested in how you will answer it, Lori. Most of the people who have ever existed are alive right now. So how do you reconcile this fact with the notion of reincarnation? If reincarnation is true, then only a small percentage of the population could ever have been reincarnated. That's from Tom in Missoula, Montana.
 
 [01:08:56] Lori Toye:  
-Well, as I understand it, on the the wheel of life, death, and and rebirth, is that sometimes we do take breaks, and we might stay in other dimensions or go to other solar systems and reincarnate there, or or stay in the other dimensions, not take physical forms, stay in spirit world, and sometimes we we might wait as long as two to five hundred years before we, you know, reincarnate. Some some people claim that reincarnation is a very fast process. Again, I'm no authority on this topic, so. But but that's just some what I do understand about it. So that might kind of play into that fact that, you know, we're not all here at once.
+Well, as I understand it, on the the wheel of life, death, and and rebirth, is that sometimes we do take breaks, and we might stay in other dimensions or go to other solar systems and reincarnate there, or or stay in the other dimensions, not take physical forms, stay in spirit world, and sometimes we might wait as long as two to five hundred years before we, you know, reincarnate. Some some people claim that reincarnation is a very fast process. Again, I'm no authority on this topic, so. But but that's just some what I do understand about it. So that might kind of play into that fact that, you know, we're not all here at once.
 
 [01:09:41] Art Bell:  
 Well, you know what, Lori? The last time I did an interview with you, it seemed a difficult notion to grasp because, as far as we were concerned, and this was only a few years ago, and it tells you how we are quickening. We knew of no other life anywhere. The notion was fantastic, and now all of a sudden, oh, gee, microbial life on Mars, so close by, and the very high probability of life on Jupiter's moons. By the way, NASA just went by and took a whole bunch of photographs of Jupiter's moons, and for some unknown reason, they are not releasing those photographs to the public. So the notion of life suddenly elsewhere is common, not uncommon, as it was the last time I talked to you. So then the notion of beings intelligent, perhaps, is not only probable but damn near, in my estimation, absolute. So you can imagine that there would be souls beyond the Earth. That conflicts, I know, with a lot of traditional religion, but it doesn't conflict for me with common sense.
@@ -803,7 +803,7 @@ It's most likely very possible.
 See, I'm outdoing you in the doom and gloom area here. I can actually outdo you. I really think it's coming, and I do believe there will be a better day. And I don't think mankind will be totally wiped out. But the fact of the matter is, I think most of us will.
 
 [01:14:19] Lori Toye:  
-Well, ultimately, good will come from all of it, all all of it. But I do agree with you. You know that we we do have to be practical too. We have to think about what is ahead, and how how do we properly plan? Of course, you know what we just were talking about. We're talking about spiritual preparation, but you know there is the other side of actual physical preparation. You know, are we living in the right place? Are we living where we should be living?
+Well, ultimately, good will come from all of it, all all of it. But I do agree with you. You know that we do have to be practical too. We have to think about what is ahead, and how how do we properly plan? Of course, you know what we just were talking about. We're talking about spiritual preparation, but you know there is the other side of actual physical preparation. You know, are we living in the right place? Are we living where we should be living?
 
 [01:14:42] Art Bell:  
 Good. Let's talk about that. A lot of times, you know, I mean, we live in a practical world. You're talking to a lot of people living in Los Angeles right now, Lori. They have jobs, they have families, they have careers. They just can't pick up and move so easily. I mean, what do you say to these people?
@@ -1235,7 +1235,7 @@ Well, you know, we've had people who've written our office who have seen the sam
 Oh, really?
 
 [01:35:29] Lori Toye:  
-So what what she is describing is not unusual at all. We we do get letters along this line, people, you know, who not only see the changes but they also see the rebuilding of the planet, and they're often very beautiful.
+So what what she is describing is not unusual at all. We do get letters along this line, people, you know, who not only see the changes but they also see the rebuilding of the planet, and they're often very beautiful.
 
 [01:35:43] Art Bell:  
 So many people are seeing these things, Lori, and I wonder if there's anybody keeping track. I've asked this before, sort of mass dreams of the future, prophecy. I think is not unique to people like yourself. I think
@@ -1352,7 +1352,7 @@ Well, I feel the it's important to get the information out. The time is now, and
 Yeah. Wow. How do you survive?
 
 [01:44:52] Lori Toye:  
-Well, it's been feast and famine for us. That's the way it is. I think for most people who do this type of work, of course, our motivation is not money anyway. Our motivation is our work and our message. I sometimes I think we we survive with trust and faith.
+Well, it's been feast and famine for us. That's the way it is. I think for most people who do this type of work, of course, our motivation is not money anyway. Our motivation is our work and our message. I sometimes I think we survive with trust and faith.
 
 [01:45:08] Art Bell:  
 Listen, just for the record here, somebody can buy a map, right?
@@ -1727,7 +1727,7 @@ Think that explains it for me. How I'm suddenly, I don't know. Once there was a,
 All right, just one other note, and again, to save myself endless grief, I realize the immensity of the information you're hearing this morning, and I know a lot of you want a copy of the program, and I'm getting a lot of faxes. It's simple. There's, when we have a guest and you want a copy of the program, for example, this one, a four-hour show, call 1-800-917-4278, 24 hours a day. That's 1-800-917-4278. And I will do this for Lori because she's not doing much for herself, she has an 800 number. She will send you a free newsletter regarding her prophecy. For the, 1-800-930-1341 is the number. That's 1-800-930-1341. Moreover, on her website, she's printed the map. It's in the catalog section. You may not be able to get in there right away because the website right now is totally consumed. But I think that I should ask Lori a very important question right now, which comes from San Diego, and I think it's appropriate. Art, given that there are human beings that are spiritually evolved to a much higher order, Lori is certainly one of them. Among other things, she gives away her information and offers an 800 number. Every call costs her money. Will she accept contributions from those who wish to make them, Lori?
 
 [02:05:24] Lori Toye:  
-Well, in fact, that's the way that we do exist, exist, and how we're able to be here. We we get contributions all the time. We see our work as a service, and so that is primarily the way that we do exist.
+Well, in fact, that's the way that we do exist, exist, and how we're able to be here. We get contributions all the time. We see our work as a service, and so that is primarily the way that we do exist.
 
 [02:05:42] Art Bell:  
 So you do.

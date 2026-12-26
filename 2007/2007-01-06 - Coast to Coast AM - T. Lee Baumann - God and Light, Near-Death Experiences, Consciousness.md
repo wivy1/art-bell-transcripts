@@ -1311,7 +1311,7 @@ Well, Lawrence, I, you know, I yours. reminds me how each time I hear a differen
 Well, he suggested they were in some sort of cosmic binjo ditch, running along, waiting to get recycled.
 
 [02:28:21] T. Lee Baumann:  
-Well, I have actually heard descriptions of gray spirits that appeared confused, shuffling feet, that type of thing, in in other NDEs, and that is certainly a possibility.
+Well, I have actually heard descriptions of gray spirits that appeared confused, shuffling feet, that type of thing, in other NDEs, and that is certainly a possibility.
 
 [02:28:35] Art Bell:  
 Wildcard line, Ivan in Houston, Texas. You're on with Dr. Baumann.

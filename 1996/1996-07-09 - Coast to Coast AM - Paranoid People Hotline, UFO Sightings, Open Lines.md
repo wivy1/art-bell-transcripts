@@ -144,7 +144,7 @@ I just wonder if there's a million reasons why they would keep it secret, sir. S
 Well, but if if they threaten and say, if we find out you did this, we will destroy you. And what other thing would the government have?
 
 [00:28:00] Art Bell:  
-Here's how you're going to know. Do you remember? Do you remember over in in Iraq when they were tying people to targets?
+Here's how you're going to know. Do you remember? Do you remember over in Iraq when they were tying people to targets?
 
 [00:28:09] Caller 1 (Jim):  
 Yeah.
@@ -1138,7 +1138,7 @@ Yes, but it doesn't require that they notify me of it.
 No, it doesn't. But what do you imagine they were telling the judge to give?
 
 [01:04:22] Art Bell:  
-No, we we have doubled the number of legal wiretaps this year in America that we are doing. I said legal. How many not sanctioned wiretaps. Do you think we're doing?
+No, we have doubled the number of legal wiretaps this year in America that we are doing. I said legal. How many not sanctioned wiretaps. Do you think we're doing?
 
 [01:04:32] Caller 16:  
 Well, I would hope none.
@@ -3294,7 +3294,7 @@ Take care.
 Take care.
 
 [02:19:17] Art Bell:  
-Bye bye. Yeah, we we take a lot of hits on the webpage. Matter of fact, I was talking to I was talking to Keith earlier, and this will amaze you. My website `www.artbell.com` takes, I think it was in May. May it took 1.8 million hits. 1.8 million hits. Can you imagine that? And it varies around 1.4, 1.5, 1.7, 1.8, somewhere in there. Million hits a month. That's a lot of people. West of the Rockies, you're on the air. Hello.
+Bye bye. Yeah, we take a lot of hits on the webpage. Matter of fact, I was talking to I was talking to Keith earlier, and this will amaze you. My website `www.artbell.com` takes, I think it was in May. May it took 1.8 million hits. 1.8 million hits. Can you imagine that? And it varies around 1.4, 1.5, 1.7, 1.8, somewhere in there. Million hits a month. That's a lot of people. West of the Rockies, you're on the air. Hello.
 
 [02:19:58] Caller 42 (Doc):  
 Hello, Art Bell.
@@ -3520,7 +3520,7 @@ Yes.
 That the Bureau of Alcohol, Tobacco, and Firearms is compiling a government database on the ownership of firearms in the United States.
 
 [02:28:16] Art Bell:  
-Oh. Well, they've been doing that for a long time. Now they've had records from people who have a license to sell firearms, and they've always held those records in ever-growing boxes. and now they are simply going to put those on on computers, so they they have reference to it.
+Oh. Well, they've been doing that for a long time. Now they've had records from people who have a license to sell firearms, and they've always held those records in ever-growing boxes. and now they are simply going to put those on on computers, so they have reference to it.
 
 [02:28:37] Caller 45:  
 Well, I've got to tell you, I'm paranoid because in every case in history, registration followed was followed with confiscation.

@@ -799,7 +799,7 @@ Yes, yes, Claude. Well, I took that-that's a very recent photograph of Comet. An
 Right,
 
 [01:12:04] Art Bell:  
-But we we put a lot of weight on that little guy.
+But we put a lot of weight on that little guy.
 
 [01:12:08] Caller 12 (Claude):  
 Well, his head looked so small in proportion to his
@@ -829,7 +829,7 @@ Right.
 And I picked up that phone. The lights blinking, and it's totally dead. I realize it's a perfect phone, but in a power failure, I had to go into the room and grab the plain old twenty nine ninety five.
 
 [01:13:06] Art Bell:  
-Well, you're absolutely right, and that is true of any any any portable phones, sir. They, you know, power failure. Obviously, they they have no electricity to transmit with, and so they go away.
+Well, you're absolutely right, and that is true of any any any portable phones, sir. They, you know, power failure. Obviously, they have no electricity to transmit with, and so they go away.
 
 [01:13:18] Caller 12 (Claude):  
 That's it. Now, belated happy birthday to Ramona.
@@ -1086,7 +1086,7 @@ Ah, you know, I don't know. There's so much in America today going on. I just I 
 Well, having said all that, if the sun didn't come up tomorrow morning, what would you conclude?
 
 [01:25:19] Caller 15:  
-I would I would think something was drastically wrong. I would think somebody probably put a great big shield up. Somehow they they did some mirrors or something and and—
+I would I would think something was drastically wrong. I would think somebody probably put a great big shield up. Somehow they did some mirrors or something and and—
 
 [01:25:32] Art Bell:  
 Cut our sun off.
@@ -1560,7 +1560,7 @@ But I've had, you know, in my years past, I've always had a handgun at home when
 Sure. And
 
 [01:48:26] Caller 21 (Mary):  
-I'm a level-headed school secretary, you know, church-going, normal, you know, everyday American woman. I, I don't really feel like like it's fair for the government to be able to say that we can't have handguns. At this point in my life, I'm driving trucks now with my husband, and we go to and from Canada every night. Awesome. And interesting enough, we can't have the guns with us going in, and yet the East Indian people that are in Canada can carry their crazy huge knives, you know, swatch whatever you call them. Sure. Anyway, and they they call it a religion. So I figure the answer for us is evidently we need to have a religion for people that want to be able to still have handguns for protection of their families.
+I'm a level-headed school secretary, you know, church-going, normal, you know, everyday American woman. I, I don't really feel like like it's fair for the government to be able to say that we can't have handguns. At this point in my life, I'm driving trucks now with my husband, and we go to and from Canada every night. Awesome. And interesting enough, we can't have the guns with us going in, and yet the East Indian people that are in Canada can carry their crazy huge knives, you know, swatch whatever you call them. Sure. Anyway, and they call it a religion. So I figure the answer for us is evidently we need to have a religion for people that want to be able to still have handguns for protection of their families.
 
 [01:49:10] Art Bell:  
 You may be onto it.
@@ -2134,7 +2134,7 @@ Was, uh, Daryl in Mukilteo, and we've never found that spoon ever.
 Well,
 
 [02:26:12] Caller 30:  
-I wonder. We we searched everywhere. We tore that whole thing apart, including the shelves and everything, and it really was gone.
+I wonder. We searched everywhere. We tore that whole thing apart, including the shelves and everything, and it really was gone.
 
 [02:26:19] Art Bell:  
 Well, you're just verifying what Madman said. Now, I'm afraid Madman might be gone.
@@ -2974,7 +2974,7 @@ Well,
 And I don't whether that's a coincidence or a factor.
 
 [03:01:42] Art Bell:  
-I haven't heard much about acid rain lately, but you are correct. I remember the concern about it, but it was mainly for deforestation, and they were, I believe, noting less foliage toward the top of mountains in in more exposed areas, where there was a lot of acid rain,
+I haven't heard much about acid rain lately, but you are correct. I remember the concern about it, but it was mainly for deforestation, and they were, I believe, noting less foliage toward the top of mountains in more exposed areas, where there was a lot of acid rain,
 
 [03:01:59] Caller 43:  
 But

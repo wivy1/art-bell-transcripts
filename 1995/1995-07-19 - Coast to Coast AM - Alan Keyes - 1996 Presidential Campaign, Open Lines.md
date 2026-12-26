@@ -302,7 +302,7 @@ Well, as I just said, I think if you are worried about the disadvantages that ha
 That's correct,
 
 [00:26:09] Alan Keyes:  
-Then target those disadvantages. Go to those areas where you have low-income people, where you have poor educational systems, where you have you know people who have been you know deprived maybe in in terms of educational opportunities in the past, and target those disadvantages.
+Then target those disadvantages. Go to those areas where you have low-income people, where you have poor educational systems, where you have you know people who have been you know deprived maybe in terms of educational opportunities in the past, and target those disadvantages.
 
 But the mere fact that my children, for instance, are black children, should not mean that in spite of their you know favorable economic circumstances, they get special privileges in the society and special consideration. It is wrong.
 
@@ -2284,7 +2284,7 @@ I'm in Montana.
 Montana, okay.
 
 [02:43:33] Caller 26:  
-And I believe in reembodiment and mercy and, and justice. And I like to talk about the Smith murders. I think that in, in any case, anybody who's impaired by being insane on a permanent or temporary basis is still responsible for their actions.
+And I believe in reembodiment and mercy and, and justice. And I like to talk about the Smith murders. I think that in any case, anybody who's impaired by being insane on a permanent or temporary basis is still responsible for their actions.
 
 [02:43:55] Art Bell:  
 Well, that's the argument, of course. Are they?
@@ -2865,7 +2865,7 @@ Well then, Stupak has got to keep building. I. How much bigger than Stupak's tow
 I can't answer that. I don't really know how many.
 
 [03:05:08] Art Bell:  
-Probably, probably classified because, you know, they they know that if they were to tell Stupak how big it's going to be, Stupak would go beg for a foot or two more.
+Probably, probably classified because, you know, they know that if they were to tell Stupak how big it's going to be, Stupak would go beg for a foot or two more.
 
 [03:05:20] Caller 35:  
 Right.
@@ -2946,7 +2946,7 @@ I wanted to get him the both of them.
 Right.
 
 [03:08:38] Caller 36:  
-So I called up to find out, you know, the price, and they said it was $29.95. Plus, they charge you for the shipping and handling, and that costs me more than it does to buy, buy them here in, in Fresno.
+So I called up to find out, you know, the price, and they said it was $29.95. Plus, they charge you for the shipping and handling, and that costs me more than it does to buy, buy them here in Fresno.
 
 [03:08:51] Art Bell:  
 Of course, CDs though. You're buying CDs. CDs.

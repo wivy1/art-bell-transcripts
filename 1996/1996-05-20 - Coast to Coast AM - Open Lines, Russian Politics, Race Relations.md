@@ -181,7 +181,7 @@ I wanted to possibly suggest a guest for your show, Jacques Cousteau. He visited
 You know, it's strange. I've heard a lot of stories about things being in Lake Tahoe, and I don't know what it is down there, but there apparently is something.
 
 [00:31:26] Caller 3 (Russell):  
-Many divers that go into Lake Tahoe will not dive there again because they they say it's a very scary experience.
+Many divers that go into Lake Tahoe will not dive there again because they say it's a very scary experience.
 
 [00:31:35] Art Bell:  
 Yep. Well, it's also very cold.
@@ -864,7 +864,7 @@ Yes, I know. I know that is true in St. Petersburg, but that is also because of 
 What about Moscow?
 
 [01:07:43] Art Bell:  
-Well, they showed a number of the hospitals in Moscow. They they gave us stats about how many Russians are dying versus those being born. There are now two abortions in Russia for every live birth.
+Well, they showed a number of the hospitals in Moscow. They gave us stats about how many Russians are dying versus those being born. There are now two abortions in Russia for every live birth.
 
 [01:08:00] Caller 16 (Dmitri):  
 Well,
@@ -873,7 +873,7 @@ Well,
 How long has it been since you've been home?
 
 [01:08:04] Caller 16 (Dmitri):  
-I've been living in the United States for a year and a half, but my relatives they all live in Russia, and I talk to them every week, and they actually are very optimistic. My father is a lawyer, and he says the situation is getting better every day. The business life is reviving, and many people are actually better off now than they were during the communism. Especially those people who can work, who are willing to work. Unfortunately, that welfare system that existed during the communism era in in the former Soviet Union, it actually destroyed in people the desire to work hard, to earn hard, like the people in the United States. They
+I've been living in the United States for a year and a half, but my relatives they all live in Russia, and I talk to them every week, and they actually are very optimistic. My father is a lawyer, and he says the situation is getting better every day. The business life is reviving, and many people are actually better off now than they were during the communism. Especially those people who can work, who are willing to work. Unfortunately, that welfare system that existed during the communism era in the former Soviet Union, it actually destroyed in people the desire to work hard, to earn hard, like the people in the United States. They
 
 [01:08:52] Art Bell:  
 Well, yes, we know that. Believe me, we know what communism did. But it looks now like the election next month will bring a communist back.

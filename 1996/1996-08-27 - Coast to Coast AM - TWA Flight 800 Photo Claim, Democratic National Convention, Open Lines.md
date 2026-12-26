@@ -1366,7 +1366,7 @@ It sounded like they were taking them away down to the pound or something.
 Yeah. Well, I hope they don't. I mean, these are. I suppose you could love a rat. I don't. I don't know how, but I guess you could. And and and the story going around Billings was really that this guy was kissing his rats.
 
 [01:58:52] Caller 26 (Mike):  
-Yeah, they they said that there was. I think it got exaggerated with each telling, but that was right from the beginning, so I believe that's probably true.
+Yeah, they said that there was. I think it got exaggerated with each telling, but that was right from the beginning, so I believe that's probably true.
 
 [01:59:04] Art Bell:  
 It just brings back to me that that old saying in the movie: "No tongues, no tongues." All right. Well, thank you very much for the call and and take care. I mean, kissing rats. Wildcard line, you're on the air. Good morning.
@@ -2957,7 +2957,7 @@ It does,
 And unlike yes.
 
 [03:16:50] Art Bell:  
-But McDonnell Douglas and R. J. Reynolds, they they give a lot of jobs to people.
+But McDonnell Douglas and R. J. Reynolds, they give a lot of jobs to people.
 
 [03:16:54] Caller 49:  
 The rainforest has trickled up for 23 years or whatever.

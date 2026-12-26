@@ -770,7 +770,7 @@ And these are coming in in tightly bound helical streamers.
 Okay.
 
 [00:40:43] James McCanney:  
-The one we have 17 individual streamers of water cycling in in a magnetic helical pattern into the comet nucleus, and it's tremendously hot.
+The one we have 17 individual streamers of water cycling in a magnetic helical pattern into the comet nucleus, and it's tremendously hot.
 
 [00:40:55] Art Bell:  
 All right. Now here's a very important point, and again I'm going to say this, and I want a good straight answer. Other than the fact that it would ruin some astronomer's pet theory or even paradigm, there has to be a motivation why NASA would lie and lie and lie and lie, as you accuse, about all of this, about the objects, about so many other things, as so many lies that it would unravel before our eyes. Why would they do that, gentlemen?

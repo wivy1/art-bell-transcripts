@@ -107,7 +107,7 @@ I recall.
 We would send unmanned spacecraft in the Mariner series to Mars, and I remember vividly one experience late afternoon in La Cañada, which is a little town next to JPL, next to Pasadena. We were-I had just come off the off the Apollo Eleven beat down at Rockwell, where a whole bunch of us had spent an extraordinary experience covering Neil Armstrong and Buzz Aldrin's first landing on the moon.
 
 [00:09:18] Richard C. Hoagland:  
-And then we packed up our stuff and we moved north to the foot of the San Gabriel Mountains to hang out, waiting for the flybys of two little unmanned spacecraft, Mariner Six and Mariner Seven, that were going to fly by Mars about a week later. We're having lunch, you know, hanging out with you know the in crowd, you know, because we all talked to each other and we went to parties and we you know drank too much booze and we we basically had a lot of fun and we also got the job done. So we're hanging out at this little place, this little bar down the street from JPL. And one of the public affairs guys that we were, you know, there with, his beeper went off.
+And then we packed up our stuff and we moved north to the foot of the San Gabriel Mountains to hang out, waiting for the flybys of two little unmanned spacecraft, Mariner Six and Mariner Seven, that were going to fly by Mars about a week later. We're having lunch, you know, hanging out with you know the in crowd, you know, because we all talked to each other and we went to parties and we you know drank too much booze and we basically had a lot of fun and we also got the job done. So we're hanging out at this little place, this little bar down the street from JPL. And one of the public affairs guys that we were, you know, there with, his beeper went off.
 
 [00:09:55] Richard C. Hoagland:  
 So in those days, you know, you had to literally-it wasn't alphanumeric. It just went beep beep, and you had to go to find a phone.
@@ -902,7 +902,7 @@ The cliche we see in the Indiana Jones movies is not a cliche. It's real. They a
 I really believe I've seen quite a bit on that. I think you're right. Yeah.
 
 [01:26:22] Richard C. Hoagland:  
-So this is not a secret. What is astonishing, of course, given that we have found a pattern encompassing two key numbers in these ritual alignments: nineteen and a half degrees and thirty-three, over and over and over again. What is absolutely astonishing is to discover that out in that damn desert, in the middle of nowhere, when von Braun set up his test site, they they named and and numbered their launch site for the V twos launch site thirty three. It was
+So this is not a secret. What is astonishing, of course, given that we have found a pattern encompassing two key numbers in these ritual alignments: nineteen and a half degrees and thirty-three, over and over and over again. What is absolutely astonishing is to discover that out in that damn desert, in the middle of nowhere, when von Braun set up his test site, they named and and numbered their launch site for the V twos launch site thirty three. It was
 
 [01:26:54] Art Bell:  
 The only one. Even all of this, Richard, going back to the Faxon's original contention with the Europeans, the Chinese, the Japanese, others planning Mars missions, at some point, you know, it's going to fall apart. It's going to fall apart.
@@ -962,7 +962,7 @@ She is absolutely willing to come on the air. In fact, she's in Texas tonight, p
 All right, we will pick up on this when we get back. We're near the bottom of the hour. I'm Art Bell. How many trillion to one? Are you listening out there? I'm Art Bell. By the way, this from Florida today. Space Online, dated December seventh, yesterday, entitled "By the Light of a Communist Moon: Landmark Launch Shakes the World." Indulging in a bit of jingoistic hyperbole, the China Daily headline proudly proclaims launch and recovery of the Shenzhou spacecraft, China's entry into the exclusive club of human spaceflight. While few governments or scholars were actually shaken by this great leap forward, the launch of this manned precursor has positioned China to become a major player in space as the 21st century dawns. and while not an event of Sputnik-like proportions, despite Chinese boast to the contrary, the flight of Shenzhou or the vessel of the gods demonstrates China's willingness to make a substantial investment required to use space achievements as a projection of national power and prestige. Goals very similar, of course, to those of the U.S. and the Soviet Union during the heated years of the space race. So there's the story on the on the Chinese, Richard.
 
 [01:32:01] Richard C. Hoagland:  
-I just got an interesting fact myself, and I think it deserves reading because people, you know, they they look to what are called opinion makers to make up their minds.
+I just got an interesting fact myself, and I think it deserves reading because people, you know, they look to what are called opinion makers to make up their minds.
 
 [01:32:11] Art Bell:  
 Sure.
@@ -1703,7 +1703,7 @@ What you may not know is it took me two years, but through one of our aerospace 
 I'm going to really introduce you to somebody, Richard. I had somebody at the house, and I showed them that video. I think I've told you this before. Yes, you have. And this person said, "Oh my God, I worked on that." Yep. I mean, that was the exact immediate comment.
 
 [02:10:13] Richard C. Hoagland:  
-Anyway, that flight was delayed, and here's the punchline: so that all of these events took place exactly according to this flight plan on orbit one nine five. When this pattern is is realized fully realized as a as a forensic tool, we have a mechanism to nail who these guys are and what they're up to. We just have to apply it. And what I've said in in Las Vegas, and I'll say tonight on the air, is the more of you people who use Redshift and begin to look at this separately and come up with your own analyses and follow them to us through the web to Enterprise and to Lunar Anomalies and to Art, the better it is. Because ultimately, with all these eyes watching, nothing will happen that doesn't ring a bell in terms of this pattern. If the pattern is there.
+Anyway, that flight was delayed, and here's the punchline: so that all of these events took place exactly according to this flight plan on orbit one nine five. When this pattern is is realized fully realized as a as a forensic tool, we have a mechanism to nail who these guys are and what they're up to. We just have to apply it. And what I've said in Las Vegas, and I'll say tonight on the air, is the more of you people who use Redshift and begin to look at this separately and come up with your own analyses and follow them to us through the web to Enterprise and to Lunar Anomalies and to Art, the better it is. Because ultimately, with all these eyes watching, nothing will happen that doesn't ring a bell in terms of this pattern. If the pattern is there.
 
 [02:11:00] Art Bell:  
 All right. First time caller line. You're on the air with Richard C. Hoagland. Hi.
@@ -1802,7 +1802,7 @@ Well, you know, Art, you tapped on something important here because in any consp
 That's right.
 
 [02:16:27] Richard C. Hoagland:  
-There are other folks that will go along with the program because their objectives are also satisfied. They may not be directly involved in the conspiracy, but they don't speak up and they don't say anything because, as long as it's going along in that direction, their ox is not being gored or their particular view is not being being attacked or or or assaulted. And in in this sense, you have a lot of people who I think have suspected there are weird things going on, but they haven't really wanted to blow the whistle because it might turn out not to be too good for their particular paradigm or their particular belief. And let things leave well enough alone.
+There are other folks that will go along with the program because their objectives are also satisfied. They may not be directly involved in the conspiracy, but they don't speak up and they don't say anything because, as long as it's going along in that direction, their ox is not being gored or their particular view is not being being attacked or or or assaulted. And in this sense, you have a lot of people who I think have suspected there are weird things going on, but they haven't really wanted to blow the whistle because it might turn out not to be too good for their particular paradigm or their particular belief. And let things leave well enough alone.
 
 [02:17:10] Art Bell:  
 All right, west of the Rockies, you're on the air with Richard C. Hoagland, and not a lot of time. Hello,
@@ -1829,7 +1829,7 @@ Oh yes, yes. In fact, I was going to announce that at the top of the show.
 Oh man, it was a great movie. Just saw the trailer and it said, and they sum up the trailer very well. They say, for all time, people, men have been looking for the answers to the origins of life on Earth, but they've just been looking on the wrong planet.
 
 [02:17:49] Richard C. Hoagland:  
-Oh, I have something better, sir. All right. Remember, we have a Hollywood movie based on our work, which is at Universal, which is being given a very close hearing. I mean, the actual head of Universal called a few weeks ago and said that they they love the script. They absolutely find the script enthralling, and now they're discussing practicalities of budget and stuff like that. So we'll wait with bated breath to see which way they decide. But as part of this research, we've been looking at all these other sudden Mars movies coming out of Hollywood, and you know, Art, there's a big one next spring, supposed to be debuting in March, called Mission to Mars.
+Oh, I have something better, sir. All right. Remember, we have a Hollywood movie based on our work, which is at Universal, which is being given a very close hearing. I mean, the actual head of Universal called a few weeks ago and said that they love the script. They absolutely find the script enthralling, and now they're discussing practicalities of budget and stuff like that. So we'll wait with bated breath to see which way they decide. But as part of this research, we've been looking at all these other sudden Mars movies coming out of Hollywood, and you know, Art, there's a big one next spring, supposed to be debuting in March, called Mission to Mars.
 
 [02:18:24] Art Bell:  
 Yes,

@@ -416,7 +416,7 @@ They call it the Stockholm syndrome.
 Exactly, exactly, and so the mind is a very, very powerful tool, and we can use it as either healer or slayer, and each of us has to take responsibility for how we direct it, and hopefully we do not fall in the hands of someone that operates at such a low level.
 
 [00:41:52] Art Bell:  
-Are there many people in your field, or even any? And I certainly don't want names. Thanks. Who you would consider to be less than ethical in in the way they practice?
+Are there many people in your field, or even any? And I certainly don't want names. Thanks. Who you would consider to be less than ethical in the way they practice?
 
 [00:42:07] Elaine Stevens:  
 Ah, I think that there are people who use hypnosis as a power tool, who who do not really communicate accurately how the tool works and does not explain to their client or subject that it is the subject's mind that is being worked with, with techniques that the hypnotist knows. And any changes that are effected, if, if you go to a hypnotist to stop smoking, the hypnotist it can't, it can't lock you in a closet and keep you there to keep you from smoking. The suggestions are planted in your mind, and you then act on those suggestions. So I think that I think the probably the thing that I see.
@@ -1271,7 +1271,7 @@ I'll tell you what. Do this, Elaine. He needs to write you a letter or get his t
 Thank you.
 
 [01:29:34] Art Bell:  
-It implies. Let me guess at what it implies. That these whispers in in our current mind come from past or future lives. Is that is that where that came from?
+It implies. Let me guess at what it implies. That these whispers in our current mind come from past or future lives. Is that is that where that came from?
 
 [01:29:46] Elaine Stevens:  
 Yes. I sat up one night until midnight with a friend who's a writer, conjuring up that title, and we hit on that and loved it.

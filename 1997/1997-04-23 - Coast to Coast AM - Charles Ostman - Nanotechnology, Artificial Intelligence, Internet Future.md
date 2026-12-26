@@ -649,7 +649,7 @@ But they've got a very big chunk of their budget in nanotech. I don't even know 
 What are they trying to do?
 
 [01:06:10] Charles Ostman:  
-Well, I I have no doubt molecular computing is big on their list, but specialized materials in general. And I want to jump ahead just a little bit because we we talked just earlier about the idea that if we suddenly get off this planetary surface, we're going to be in somebody else's backyard. Maybe I don't like that so much, and that's why they're dropping the visitus now. Well, the nanotech realm is what facilitates that. Why? Because there's a whole plethora of physicists and theoreticians out there who've come up with some very nice, very doable, in my belief, models, mathematical models of how to contrive a gravity well, or how to do a time space manipulation. Wait,
+Well, I have no doubt molecular computing is big on their list, but specialized materials in general. And I want to jump ahead just a little bit because we we talked just earlier about the idea that if we suddenly get off this planetary surface, we're going to be in somebody else's backyard. Maybe I don't like that so much, and that's why they're dropping the visitus now. Well, the nanotech realm is what facilitates that. Why? Because there's a whole plethora of physicists and theoreticians out there who've come up with some very nice, very doable, in my belief, models, mathematical models of how to contrive a gravity well, or how to do a time space manipulation. Wait,
 
 [01:06:49] Art Bell:  
 Wait, wait! How to contrive a gravity well?
@@ -709,7 +709,7 @@ Well, this is where it gets fuzzy. I know what you're getting at. I understand c
 Well, I think we're actually already past the plug pulling point with the internet. We're way past.
 
 [01:10:26] Charles Ostman:  
-Oh yeah, no, I I completely understand what you're saying. What I'm trying to get across here, though, is as follows: the reason I was so bent on socioeconomic questions and the economies of the near future and the revaluation away from hard assets to virtual assets and all that stuff is because when you have this kind of a functionality being brought online and accessible to the general audience, or supposedly so, how do you establish the valuation of commodities and goods? In a sense, the software is the thing that has the value. The stuff that it creates is valueless. A very kind of clunky analogy would be: if all the diamonds that exist in the world were suddenly dumped into the marketplace, the diamonds would have the value of beach sand. That's right. Okay, so you apply the sort of nano domain to that same logic form. Well, gee whiz, folks! Guess what? So, in this short-term interim sort of this chaos manifold that we're about to be thrust through, something's going to have to be sorted out. Where a new, a whole new paradigm of valuation systems has to be established to determine what has value, and by what new methodologies of measure can different kinds of business entities and socioeconomic systems can be established. We don't know that yet. This is where I see the failure point. If not so much will the thinking machine run amok, or will we? You want to hear something else far out? I mean, I've only given you a couple of examples.
+Oh yeah, no, I completely understand what you're saying. What I'm trying to get across here, though, is as follows: the reason I was so bent on socioeconomic questions and the economies of the near future and the revaluation away from hard assets to virtual assets and all that stuff is because when you have this kind of a functionality being brought online and accessible to the general audience, or supposedly so, how do you establish the valuation of commodities and goods? In a sense, the software is the thing that has the value. The stuff that it creates is valueless. A very kind of clunky analogy would be: if all the diamonds that exist in the world were suddenly dumped into the marketplace, the diamonds would have the value of beach sand. That's right. Okay, so you apply the sort of nano domain to that same logic form. Well, gee whiz, folks! Guess what? So, in this short-term interim sort of this chaos manifold that we're about to be thrust through, something's going to have to be sorted out. Where a new, a whole new paradigm of valuation systems has to be established to determine what has value, and by what new methodologies of measure can different kinds of business entities and socioeconomic systems can be established. We don't know that yet. This is where I see the failure point. If not so much will the thinking machine run amok, or will we? You want to hear something else far out? I mean, I've only given you a couple of examples.
 
 [01:11:51] Art Bell:  
 Go ahead.
@@ -739,7 +739,7 @@ When the virus happens to run into the cell that it's designed to mate with, it 
 AIDS AIDS virus is a good
 
 [01:12:42] Charles Ostman:  
-Example. Exactly. Goes to the cytoplasm, finds those ribosomes, and what the ribosomes do is they're like the chemical foundry for the cell. They spit out more RNA and they sort of maintain a metabolic process engine of sorts. And in fact, most all diseases, including aging itself, is the result of those metabolisms failing for some reason. They they cannot supply some missing ingredient as part of the chemical stew that keeps that cell functioning.
+Example. Exactly. Goes to the cytoplasm, finds those ribosomes, and what the ribosomes do is they're like the chemical foundry for the cell. They spit out more RNA and they sort of maintain a metabolic process engine of sorts. And in fact, most all diseases, including aging itself, is the result of those metabolisms failing for some reason. They cannot supply some missing ingredient as part of the chemical stew that keeps that cell functioning.
 
 [01:13:10] Art Bell:  
 So then, for example, you might suggest nanotechnology developed eventually could reverse or stop the aging process.
@@ -1342,13 +1342,13 @@ Yeah, I know.
 Here in the desert.
 
 [01:47:42] Charles Ostman:  
-I know. I I have some friends up there living area as well, and I know the whole.
+I know. I have some friends up there living area as well, and I know the whole.
 
 [01:47:45] Art Bell:  
 And this nuclear waste will last for tens of thousands of years.
 
 [01:47:51] Charles Ostman:  
-That's right. I know. I I helped make some of that stuff. I have to confess. I worked in the very lab where some of that stuff came from. So here's the point. We tried to solve this problem.
+That's right. I know. I helped make some of that stuff. I have to confess. I worked in the very lab where some of that stuff came from. So here's the point. We tried to solve this problem.
 
 [01:47:59] Art Bell:  
 Wait a minute. Do you want to apologize for that?
@@ -1873,7 +1873,7 @@ Osgood, what do you think the timeline is before these? I'm sure many of these t
 All right. The first question, one thing at a time here. The timeline to something like you described that. Well, that
 
 [02:23:11] Charles Ostman:  
-Material exists, and I mean, in fact, we did enough. can't talk anymore. It has existed for some time. They keep producing better versions of it because the lifetime of the material is UV sensitive and so on. It degrades two or three seasons worth of exposure and essentially falls apart. But it's so cheap that you can just replace it and throw the old ones away. So that's just a matter of degree. In in terms of the larger picture, the decentralization of these control systems, and I think that's what the guest is.
+Material exists, and I mean, in fact, we did enough. can't talk anymore. It has existed for some time. They keep producing better versions of it because the lifetime of the material is UV sensitive and so on. It degrades two or three seasons worth of exposure and essentially falls apart. But it's so cheap that you can just replace it and throw the old ones away. So that's just a matter of degree. In terms of the larger picture, the decentralization of these control systems, and I think that's what the guest is.
 
 [02:23:41] Art Bell:  
 You're the guest. He's the client.
@@ -2302,10 +2302,10 @@ And sorry, what kind of a device?
 The intelligent molecular interdimensional machine.
 
 [02:48:41] Charles Ostman:  
-I I couldn't really say.
+I couldn't really say.
 
 [02:48:44] Caller 19 (Andrew):  
-Well, I I feel that in the first chapter of Ezekiel that he describes something very similar to this.
+Well, I feel that in the first chapter of Ezekiel that he describes something very similar to this.
 
 [02:48:51] Art Bell:  
 Wheels within wheels, eh?
@@ -2323,7 +2323,7 @@ Hi. Hi, Art. This is Don in Austin, Texas.
 Hi, Don.
 
 [02:49:18] Caller 20 (Don):  
-And I've noticed the last few months that ever since I first heard the term the Quickening, I guess I guess my first thought was that it was something out of Highlander the movie or something, but once I mean since the months have passed on, I I do definitely see what you're talking about. First with the discovery, well I won't call it a discovery, but the whole deal with cloning and everything, and the whole ethical issue behind cloning.
+And I've noticed the last few months that ever since I first heard the term the Quickening, I guess I guess my first thought was that it was something out of Highlander the movie or something, but once I mean since the months have passed on, I do definitely see what you're talking about. First with the discovery, well I won't call it a discovery, but the whole deal with cloning and everything, and the whole ethical issue behind cloning.
 
 [02:49:49] Art Bell:  
 Oh my yes.
@@ -2728,7 +2728,7 @@ Exactly. Thank you. That that's
 Precisely. Okay, so then, so then, no, you haven't taken a stand then.
 
 [03:14:50] Charles Ostman:  
-Well, I do have certain what I would call ethical or moral criteria that I think should be rules that everyone would want to abide by. But to the extent that a lot of folks, I mean, for instance, a lot of the folks that I work with or you know run into at various symposiums, like don't know that I write for magazines like Mondo and so forth. And if they did, they'd be horrified. So I really have to kind of play this rather careful, yeah, delicate game where I I don't want to lie to anybody. I never want to misrepresent anything, but I might be careful about how I reveal what I'm doing, just because it's the only way I can get access to the world that they are embedded in.
+Well, I do have certain what I would call ethical or moral criteria that I think should be rules that everyone would want to abide by. But to the extent that a lot of folks, I mean, for instance, a lot of the folks that I work with or you know run into at various symposiums, like don't know that I write for magazines like Mondo and so forth. And if they did, they'd be horrified. So I really have to kind of play this rather careful, yeah, delicate game where I don't want to lie to anybody. I never want to misrepresent anything, but I might be careful about how I reveal what I'm doing, just because it's the only way I can get access to the world that they are embedded in.
 
 [03:15:25] Caller 27 (Jamie):  
 I understand. I am in the somewhat in the same realm where I deal in construction and law and technology, and very comfortable. I feel I understand the protocol that you're talking about. But as I get older, I'm now 41. I realize that the technology I don't have to worry about because I can. If you sneeze today, the technology passes you by. But it doesn't take more than you know a few weeks to catch up on every week lost. It's pretty simple that way if anybody's willing to study enough. Right. So I don't worry about that. But I know one thing that the moral, ethical, spiritual questions sit there silently, and they will wait there until I'm done with my folly to address the real issue.
@@ -2740,7 +2740,7 @@ And this is perhaps part of the test that we're about to be tried by, I. E. And 
 Does generally come through.
 
 [03:16:21] Charles Ostman:  
-I I have read the Upanishad just briefly. I've read the Bible. I've looked at the Talmud and the Quran just to kind of get an overview to see you know what were these things all about? I know that there are certain common features, no matter how divergent or culturally different, by what lens their particular interpretation of the general rule system works. The rule systems themselves have certain common features, certain moral codes,
+I have read the Upanishad just briefly. I've read the Bible. I've looked at the Talmud and the Quran just to kind of get an overview to see you know what were these things all about? I know that there are certain common features, no matter how divergent or culturally different, by what lens their particular interpretation of the general rule system works. The rule systems themselves have certain common features, certain moral codes,
 
 [03:16:43] Art Bell:  
 Yes,
@@ -2752,7 +2752,7 @@ And ethics that were common to all cultures. And interestingly enough, almost wi
 Well, I know that clearly you don't feel that you're the virus.
 
 [03:17:16] Charles Ostman:  
-Well, I I try to be as benevolent in this process as possible. I could pretend it does not exist and simply exclude myself in this entire loop. I think it's my obligation, however, rather to be a participant in it, but try to be a positive person.
+Well, I try to be as benevolent in this process as possible. I could pretend it does not exist and simply exclude myself in this entire loop. I think it's my obligation, however, rather to be a participant in it, but try to be a positive person.
 
 [03:17:32] Art Bell:  
 All right, Charles. Believe it or not, we've chewed up five hours.

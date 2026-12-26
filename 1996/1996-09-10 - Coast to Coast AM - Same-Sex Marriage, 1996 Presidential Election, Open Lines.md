@@ -217,7 +217,7 @@ Know, and it's a mess.
 I know they've got about fifty parties in Italy, actually.
 
 [00:33:54] Caller 3:  
-In a debate down there, they they break out into physical conflict, and that you know that's a concern. I think now these aren't original ideas, but I think
+In a debate down there, they break out into physical conflict, and that you know that's a concern. I think now these aren't original ideas, but I think
 
 [00:34:05] Art Bell:  
 Actually that has some attraction-an actual physical conflict between Bill Clinton and Bob Dole. I think Bob Dole could in that one probably hold his own.
@@ -1054,7 +1054,7 @@ No, no, that's the network.
 Oh,
 
 [01:19:46] Caller 15:  
-I'm talking about KFWB. Oh, the big one. They they did a exclusive on it before Perot's. Look, I
+I'm talking about KFWB. Oh, the big one. They did a exclusive on it before Perot's. Look, I
 
 [01:19:59] Art Bell:  
 Think yeah, I think this says it all. Hi, Art, Ross Perot, with his refusal to spend his own money, now his choice of little known economist Pat Choate as VP has managed to snatch political oblivion from the jaws of borderline viability. When I heard Pat Choate this afternoon, yesterday afternoon, excuse me, I couldn't believe it. I really could not believe it. Pat Choate, the harder sidekick of, almost a full year or more, wasn't it? And so they're going to be back with their main campaign thrust, obviously, as the giant sucking sound, which I don't believe is nearly so giant as it was in '92, and it wasn't even really giant then. So, I don't know. I I don't think this campaign has been helped by the choice of Pat Choate, as far as I am concerned. Snatching political oblivion from the jaws of borderline viability. Borderline is generous in itself. All right, we will pause here, and when we come back, we will peruse once again the main news headlines, and we will talk about anything you want to talk about, because this is Coast to Coast AM.
@@ -1258,7 +1258,7 @@ Well, and I understand that, and and my problem with the gay marriage is that I 
 Right.
 
 [01:48:36] Caller 19 (Cheryl):  
-I'm not arguing the behavior or the finding a life partner. I just argue with giving it the same status as the heterosexual marriage because I feel like the society marriage is not just like an inalienable right that we are born with or have. We we have marriage in this country because the society established it, and I think the society should have a say in how the what the boundaries of that acceptable marriage is. Now, I believe though in local society having a right like in San Francisco, you know, the local society has agreed to certain things a lot. You know, they're a lot more willing to accept different things than say other parts of the country. But you know, personally, I feel like there are some things where, you know, you had to say majority rules, but it's more like the society has the right to to define the limits of what I mean.
+I'm not arguing the behavior or the finding a life partner. I just argue with giving it the same status as the heterosexual marriage because I feel like the society marriage is not just like an inalienable right that we are born with or have. We have marriage in this country because the society established it, and I think the society should have a say in how the what the boundaries of that acceptable marriage is. Now, I believe though in local society having a right like in San Francisco, you know, the local society has agreed to certain things a lot. You know, they're a lot more willing to accept different things than say other parts of the country. But you know, personally, I feel like there are some things where, you know, you had to say majority rules, but it's more like the society has the right to to define the limits of what I mean.
 
 [01:49:43] Caller 18 (Max):  
 But what about individual rights?
@@ -1297,7 +1297,7 @@ Yeah, I, I, I mean, I can understand that that is a problem. And and, but who? I
 I appreciate that.
 
 [01:53:45] Caller 19 (Cheryl):  
-Yeah. That I really do, but I still believe that we still have a right to define what marriage is, because like the other, a caller back had mentioned. What about you know we we had a similar type thing when years ago, when the Mormons said, "This is how we define marriage. We want this to be accepted." The society said no, and it seems bizarre. Oh well, yeah, you know, extra wives, extra husbands-that's accepted in other places. The individual society still has a right to define some things that say what that society is.
+Yeah. That I really do, but I still believe that we still have a right to define what marriage is, because like the other, a caller back had mentioned. What about you know we had a similar type thing when years ago, when the Mormons said, "This is how we define marriage. We want this to be accepted." The society said no, and it seems bizarre. Oh well, yeah, you know, extra wives, extra husbands-that's accepted in other places. The individual society still has a right to define some things that say what that society is.
 
 [01:54:27] Caller 18 (Max):  
 But I think as as long as you know, and and surely you know, it's hard to guarantee that there's not going to be any adverse effects of you know, including homosexuals and giving warrant to their marriages. can't guarantee there's not going to be any adverse effects from that, but you know, as as much as I can see, I can see that you know, including you know, saying that okay, a man and a man you know can get married, or or a woman and a woman can get married. You know, I mean, how is that going to demean? You know, I mean, where where with the Mormons, it's a question of you know, there there there's there's inbreeding and there's you know, and that totally falls out. You know, just and from a health standpoint, well, you know, where where this you know is just is two people committing, and that's what it is. It's two people, whether it's a man and a man, or a woman and a woman, or a man and a woman. It's two people committing to each other, you know, saying that they wanted they want to experience life as as one, and contribute to each other's lives and to society together as a couple, as you know, a family. You know,
@@ -1870,7 +1870,7 @@ I understand.
 Then there are other issues: social security, insurance, right, taxes, and I can't, I can't really think of any reason why people involved in a same-sex relationship shouldn't be entitled to the same benefits as as everybody else is. But, but, but you're right; the country's not ready.
 
 [02:32:10] Caller 26:  
-Also, also, I want to make a statement about the country's acceptance, and that is, I think, gays should be thankful they live in a country such as ours. God bless this country for the opportunity they they give us now, and that is basically we have places where we can go, we have things where we can do as groups, we we have nonprofit organizations set up, we have churches, we have all kinds of things that would not be tolerated for a moment.
+Also, also, I want to make a statement about the country's acceptance, and that is, I think, gays should be thankful they live in a country such as ours. God bless this country for the opportunity they they give us now, and that is basically we have places where we can go, we have things where we can do as groups, we have nonprofit organizations set up, we have churches, we have all kinds of things that would not be tolerated for a moment.
 
 [02:32:41] Art Bell:  
 I mean, here I am in the position of arguing for your rights. Let's take the second part of what the Senate did; they rejected a measure that would have protected you from being fired for your job simply because you're gay. Now you got a job. Yeah, yeah. If your employer found out you were gay. and canned your butt.
@@ -2026,7 +2026,7 @@ Yes.
 Right.
 
 [02:45:59] Art Bell:  
-They they didn't do that. Why do you think they didn't do that? You hung up. I guess the question was too hard.
+They didn't do that. Why do you think they didn't do that? You hung up. I guess the question was too hard.
 
 [02:46:14] Art Bell:  
 It is. It is too hard. I mean, it is not in the constitution. So when this thing gets to the court, I'm telling you right now, it's gonna it's gonna throw this law right out on its ear. I think. Show me in the Constitution of the Bill of Rights where it says you can't marry somebody of the same sex. It's not there. So, pass laws, sign them. President Clinton do the politically expedient thing, which he will, of course, and then the whole thing's going to get tossed out. And I'll bet you that's exactly what Clinton knows too. I'll bet you. First time caller line, you're on the air. Hi.

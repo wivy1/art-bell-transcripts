@@ -222,7 +222,7 @@ Hi, my name is Pat, and I'm from San Diego.
 Hi, Pat.
 
 [00:38:11] Caller 4 (Pat):  
-Hi. I'm a huge fan of the show. I've been listening for a long time, and something you said tonight when I was driving home, my friend's house, reminded me of something. I grew up in, in Alaska, and lived through a lot of the earthquakes. The major one that hit up there, and, and ever since I went through that experience, I was real young when it happened. But I mean, it would be really strange, like I sense like an earthquake or a,
+Hi. I'm a huge fan of the show. I've been listening for a long time, and something you said tonight when I was driving home, my friend's house, reminded me of something. I grew up in Alaska, and lived through a lot of the earthquakes. The major one that hit up there, and, and ever since I went through that experience, I was real young when it happened. But I mean, it would be really strange, like I sense like an earthquake or a,
 
 [00:38:40] Art Bell:  
 Sure.
@@ -1583,7 +1583,7 @@ Yes, but
 Very artful.
 
 [02:14:44] Caller 23 (Mickey):  
-Well, in, in the field of politics, both of them certainly. Reagan was and Bill is, whether you like it or not. I even object to the use of their two names in the same sentence.
+Well, in the field of politics, both of them certainly. Reagan was and Bill is, whether you like it or not. I even object to the use of their two names in the same sentence.
 
 [02:15:04] Art Bell:  
 Bless your heart.

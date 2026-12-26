@@ -1311,7 +1311,7 @@ That was, well. I'll give you the date. It was November 10th, 2010.
 Oh, I now I do remember something about that. Yes. Okay. Go ahead.
 
 [01:32:23] Caller 27 (Lloyd):  
-Okay. So they they said the missile misfired. All right. So I live in Fountain Hills, which I was looking straight north from my house. Los Angeles is on my left, and New Mexico and Texas is on my right. So anyway, I did not see the missile misfire. I heard about that on the radio later on. But when I looked off to the left, this is pre-dawn in Los Angeles and just about dawn in Fountain Hills where I'm at.
+Okay. So they said the missile misfired. All right. So I live in Fountain Hills, which I was looking straight north from my house. Los Angeles is on my left, and New Mexico and Texas is on my right. So anyway, I did not see the missile misfire. I heard about that on the radio later on. But when I looked off to the left, this is pre-dawn in Los Angeles and just about dawn in Fountain Hills where I'm at.
 
 [01:32:52] Art Bell:  
 Right.

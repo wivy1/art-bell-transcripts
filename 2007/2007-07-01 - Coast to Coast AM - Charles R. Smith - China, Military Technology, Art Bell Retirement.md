@@ -593,7 +593,7 @@ Well, that's why when we're looking at the kind of weapon systems that they're b
 Well, the concern I have is indeed for them funding or providing arms to those who are suicidal. Now, that that kind of terrorism, you really do have to worry about people who are willing to give their lives to take yours are a big concern. And if they're funding these people, they're giving them weapons. We've got a problem.
 
 [01:10:30] Charles R. Smith:  
-We we have to look at exactly what kind of things have been proliferated, and a fine example of that. Remember when Gaddafi came clean?
+We have to look at exactly what kind of things have been proliferated, and a fine example of that. Remember when Gaddafi came clean?
 
 [01:10:39] Art Bell:  
 Yes,
@@ -722,13 +722,13 @@ Well, no. Well, no. The targeting we would do would be military first.
 The only deterrent right now, when you're looking at the Chinese government, is not will fry your cities with all your people in them is we will fry you, your pets, your family personally. We will take out your front yard. We'll take out your summer home. We'll take out your girlfriend as well.
 
 [01:17:32] Art Bell:  
-What? Listen, if they if they if they were to set off a nuclear weapon, if the Chinese government set off a nuclear weapon in in in Los Angeles by whatever means, I can assure you, their infrastructure would be gone, their government would be gone, many of their important cities would be gone. It would be suicide, and I do not believe the Chinese are suicidal, Charles.
+What? Listen, if they if they if they were to set off a nuclear weapon, if the Chinese government set off a nuclear weapon in Los Angeles by whatever means, I can assure you, their infrastructure would be gone, their government would be gone, many of their important cities would be gone. It would be suicide, and I do not believe the Chinese are suicidal, Charles.
 
 [01:17:59] Charles R. Smith:  
 Let's go back through this. Once again, when you're talking about a totalitarian regime, you cannot relate to it in the same form that you and I feel about how our government operates. The only way that we've been able to deter them hasn't been to threaten their population; it's been to threaten the leadership. It's the same thing that we applied when we looked at Saddam Hussein.
 
 [01:18:24] Art Bell:  
-Yeah, well, we we would take out their leadership. We'd take out their government, their infrastructure, and obviously many of their cities. So
+Yeah, well, we would take out their leadership. We'd take out their government, their infrastructure, and obviously many of their cities. So
 
 [01:18:30] Charles R. Smith:  
 We wouldn't need to do that. But the problem is,
@@ -740,7 +740,7 @@ What, politically we would?
 No, we wouldn't. We would not need to kill 500 million Chinese.
 
 [01:18:41] Art Bell:  
-I didn't say that. I didn't say kill 500 million Chinese. Hold on, Charles. We're at the top of the hour. What I am saying is that much like the Russians, much like the Soviet bloc, what kept us all from going to war and ending the world was a mutual disinterest in suicide, and I think that that's true of the Chinese as well. We'll be right back. Here I am. My guest is Charles R. Smith, and we'll try and get this straightened away here in a moment. I think we have a fundamental, perhaps have a fundamental area of agreement and a fundamental area of disagreement. So, Charles R. Smith, back in a moment. All right, Charles. Let's give. Let's see if we can straighten this out a little bit. I I agree with you that China certainly does not have our best interests at heart by a long shot. However, I think my area of concern is more, and you can straighten me out if I'm wrong. But I'm very concerned about them selling high tech weapons to people who are willing to commit suicide to deliver them to U S. targets or or friends of ours. However, I don't for one second think the Chinese would ever really consider any sort of nuclear strike against any U S. city. And the reason I believe that is that they're not suicidal. They're kind of like the Russians in that regard. They're not the Taliban. They're not Al Qaeda. They are the Chinese, and they don't want to virtually disappear from the face of the earth.
+I didn't say that. I didn't say kill 500 million Chinese. Hold on, Charles. We're at the top of the hour. What I am saying is that much like the Russians, much like the Soviet bloc, what kept us all from going to war and ending the world was a mutual disinterest in suicide, and I think that that's true of the Chinese as well. We'll be right back. Here I am. My guest is Charles R. Smith, and we'll try and get this straightened away here in a moment. I think we have a fundamental, perhaps have a fundamental area of agreement and a fundamental area of disagreement. So, Charles R. Smith, back in a moment. All right, Charles. Let's give. Let's see if we can straighten this out a little bit. I agree with you that China certainly does not have our best interests at heart by a long shot. However, I think my area of concern is more, and you can straighten me out if I'm wrong. But I'm very concerned about them selling high tech weapons to people who are willing to commit suicide to deliver them to U S. targets or or friends of ours. However, I don't for one second think the Chinese would ever really consider any sort of nuclear strike against any U S. city. And the reason I believe that is that they're not suicidal. They're kind of like the Russians in that regard. They're not the Taliban. They're not Al Qaeda. They are the Chinese, and they don't want to virtually disappear from the face of the earth.
 
 [01:20:17] Charles R. Smith:  
 The I can fundamentally agree that they and their military policy is certainly not designed to fight us in a one-on-one thermonuclear toe-to-toe type of experience. Quoting your classic Dr. Strangelove, no, they are not going to do that.
@@ -1250,7 +1250,7 @@ Thank you. It's a pleasure speaking with both of you tonight. I got two quick qu
 All right, all right. Thank you. Sorry, I didn't mean to cut you off. Go ahead, Charles.
 
 [02:09:17] Charles R. Smith:  
-Yeah, the ABL is already flying. It has not been firing yet. There have been some major cutbacks in its funding. The current Congress does not view ABL or the ballistic missile defense with much favor, so they actually sliced out a pretty good chunk of ABL's budget. See them delayed probably to 2009 for the first test. Space fighter? We've probably already had it, and it very well may have been retired. That was a nice article done by the boys at Aviation Week and Space Technology. The cost of the thing was just enormous. It was probably a follow-on project after Aurora, and they they basically did have, according to Aviation Week, at least two of these vehicles in operation. That's why we're kind of stepping back to the son of SR-71. We've seen the advances in unmanned systems push us to the point where we'll be able to do things like put a unmanned aircraft, say from an aircraft carrier leaving Hawaii, and in 30 hours it'll be over the Taiwan Straits, and it could remain on station for 48 hours and then return. So that's the kind of things that we're looking at.
+Yeah, the ABL is already flying. It has not been firing yet. There have been some major cutbacks in its funding. The current Congress does not view ABL or the ballistic missile defense with much favor, so they actually sliced out a pretty good chunk of ABL's budget. See them delayed probably to 2009 for the first test. Space fighter? We've probably already had it, and it very well may have been retired. That was a nice article done by the boys at Aviation Week and Space Technology. The cost of the thing was just enormous. It was probably a follow-on project after Aurora, and they basically did have, according to Aviation Week, at least two of these vehicles in operation. That's why we're kind of stepping back to the son of SR-71. We've seen the advances in unmanned systems push us to the point where we'll be able to do things like put a unmanned aircraft, say from an aircraft carrier leaving Hawaii, and in 30 hours it'll be over the Taiwan Straits, and it could remain on station for 48 hours and then return. So that's the kind of things that we're looking at.
 
 [02:10:48] Art Bell:  
 Okay. All right, Mark in Alaska, your turn with Charles Smith.
@@ -1280,7 +1280,7 @@ The airborne laser, which I'm pretty much the only journalist that's ever been a
 Okay, Mark, do you have a question for Charles?
 
 [02:13:11] Caller 14 (Mark):  
-Yeah, I was just to come back and just let you know that we got 20 interceptors in the ground up here now in in Alaska, each with single kill vehicles for intercepting reentry vehicles in space, and we got four in California. But the question to Charles is that you should go to China. I've written several stories that the Chinese military never did like, and then was able to work things out to go there. And I've had some quite interesting and deep access with the Chinese military. And our military is is working directly with the Chinese military in hotlines and visits. They just had the first visit of a Chinese naval vessel into Tokyo Bay. So there's some very interesting things that are going on. And as a journalist and a guy who likes to keep on on China, I would really like to question to you to go to consider to go to China.
+Yeah, I was just to come back and just let you know that we got 20 interceptors in the ground up here now in Alaska, each with single kill vehicles for intercepting reentry vehicles in space, and we got four in California. But the question to Charles is that you should go to China. I've written several stories that the Chinese military never did like, and then was able to work things out to go there. And I've had some quite interesting and deep access with the Chinese military. And our military is is working directly with the Chinese military in hotlines and visits. They just had the first visit of a Chinese naval vessel into Tokyo Bay. So there's some very interesting things that are going on. And as a journalist and a guy who likes to keep on on China, I would really like to question to you to go to consider to go to China.
 
 [02:14:11] Art Bell:  
 So you think he would be safe?

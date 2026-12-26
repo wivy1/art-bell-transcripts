@@ -385,7 +385,7 @@ Well,
 What what's changed?
 
 [00:27:50] Joe:  
-I the safety factor is the main thing I'm concerned with, and I'm sure the pilots are too. You know, something moving that fast, you can't miss it. If it doesn't want to be, you know, as fast as the air carriers are, they're not as fast as what they saw. You don't need something like that up there. They they don't know it's there.
+I the safety factor is the main thing I'm concerned with, and I'm sure the pilots are too. You know, something moving that fast, you can't miss it. If it doesn't want to be, you know, as fast as the air carriers are, they're not as fast as what they saw. You don't need something like that up there. They don't know it's there.
 
 [00:28:12] Art Bell:  
 Is there any way you can judge the relative speed of the object based on what they reported? Not- obviously not what you saw because you didn't see it.
@@ -654,7 +654,7 @@ Ooh, those are the new ones. Nice aircraft.
 So nice, as a matter of fact. Loaded with all kinds of goodies.
 
 [00:45:58] Art Bell:  
-In that, in in what we just heard, Captain, you said at altitude, but you didn't say what altitude. What altitude, roughly, were you at?
+In that, in what we just heard, Captain, you said at altitude, but you didn't say what altitude. What altitude, roughly, were you at?
 
 [00:46:10] Captain Carl:  
 We were at 37,000 feet that night, and the three lights that we saw appear to be at least at our altitude and perhaps higher. It's very difficult to tell even where the tops of storms are at altitude, and storms are any distance from you, because of the curvature of the Earth and the speeds we fly, it's sometimes difficult to estimate whether or not you'll clear the top of a storm at altitude. So it's even more difficult to estimate altitude at night, certainly.
@@ -1031,7 +1031,7 @@ Excuse me, that makes me a little bit uncomfortable. I
 Don't think that's a way to go.
 
 [01:11:53] Captain Carl:  
-Really? Well, they they seem to think that the technology exists for us to be able to use basically super super TCAS to conduct our own air traffic control separation at altitude. I'm not I'm not real keen on that idea.
+Really? Well, they seem to think that the technology exists for us to be able to use basically super super TCAS to conduct our own air traffic control separation at altitude. I'm not I'm not real keen on that idea.
 
 [01:12:09] Jose:  
 That would be a long time coming. I I would personally I don't think our union nor would our airline go for something like that because there's a lot of factors that go into flying at night. And yes, it's easy to see lights in the distance. And transponder or not, you never know how a little electric shock or a little thunderstorm in the area could affect electrics like that. But I don't know about that. I wouldn't I wouldn't bet that that's going to be in the making anytime really soon.
@@ -1429,7 +1429,7 @@ It appears to be. They appear to be the way the church fathers describe them as 
 What can you tell me about their function?
 
 [01:52:30] Edward A. Dames:  
-They are the they're engineers. They engineer circumstances. That's one thing that I know. They they set up circumstances for us to walk into and to deal with. That's one thing that they do. All
+They are the they're engineers. They engineer circumstances. That's one thing that I know. They set up circumstances for us to walk into and to deal with. That's one thing that they do. All
 
 [01:52:45] Art Bell:  
 Right. Let me try this one out. We have had really reliable reports. I've had them on the air here, Ed, of UFOs hovering over U.S. strategic silos, ICBM silos. There have been reports on national television of objects hovering over Russian silos. In our case, missiles were actually shut down. In the case of the Russians, they were actually sent into a launch sequence. Now, I have information that you believe that not only are angels real, but that they disarmed-I repeat, disarmed-nuclear missiles worldwide, and nobody could explain it. And you believe that this is what they did. Is that accurate?
@@ -1625,7 +1625,7 @@ All right, fine. It's
 Preordained at the mass level, but not at the individual level. It's as if you can choose as an individual to participate or not, but but at the mass level, it's going to happen. It's it would be, say, equivalent, figuratively speaking, to, knowing that a bomb was going to be dropped and on a certain city, or a certain place, and with that knowledge, you could choose whether or not to be there, but but many would choose to be there for their own reasons.
 
 [02:09:37] Art Bell:  
-Well, if evil, in in the way you've described as preordained, then why should we not imagine that good, or godliness, is also preordained in the same sense. Meaning, and I understand now what you said, that our lives are not as much really in our control as we think they are. In other words, most of it is preordained.
+Well, if evil, in the way you've described as preordained, then why should we not imagine that good, or godliness, is also preordained in the same sense. Meaning, and I understand now what you said, that our lives are not as much really in our control as we think they are. In other words, most of it is preordained.
 
 [02:10:04] Edward A. Dames:  
 It appears to me from my research on myself, using technical remote viewing as a tool for self exploration.
@@ -1970,7 +1970,7 @@ Think particularly, there seems to be it seems to be particularly aggravated in 
 Yes.
 
 [02:33:58] Edward A. Dames:  
-The the. That would make soldiers, sailors, and airmen that that might have breathed those volatile hydrocarbons, in in combination with the pyridostigmine bromide, seem to have seem to accelerate and amplify this effect. Perhaps even made it reach a threshold value, where this tragedy occurred.
+The the. That would make soldiers, sailors, and airmen that that might have breathed those volatile hydrocarbons, in combination with the pyridostigmine bromide, seem to have seem to accelerate and amplify this effect. Perhaps even made it reach a threshold value, where this tragedy occurred.
 
 [02:34:20] Art Bell:  
 Ed, do you know what MJ five is, or was?
@@ -2347,7 +2347,7 @@ It's Tim from Cold Lake, Alberta. Nostradamus on your website, but
 I
 
 [03:06:41] Caller 2 (Tim):  
-Ed, I remember Ed saying when we're talking about you know the Nostradamus thing that didn't appear in September or July for that matter, that basically we got into Y2K and the Y2K thing was a non-event. Ed said because these other things are going to take place and we're just kind of getting close to now. Could you comment on that? And just one other quick thing, there has been a lot of air crisis lately. You know we've all done in the papers and whatnot. Yes. I did a search on the internet when the Learjet remember the golf troll when they they were affixed or whatever happened on the internet went to a rental guy. Still don't remember. Anyway, yeah, it I was under a missing aircraft and lo and behold, there's one site of just a search engine missing aircraft and it came up missing Learjet. There was a missing Learjet in New England that went missing on Christmas Eve of 1986 in the New England area, and they've looked and looked for that thing and just can't find it. So, you know, I started having dreams just just shortly after that about this plane wasn't actually missing. It was stolen, and it's being modified by a group of terrorists. Sounds like a James Bond movie, doesn't it? But I wondered if I could challenge it, maybe see if you can find it where this Learjet is.
+Ed, I remember Ed saying when we're talking about you know the Nostradamus thing that didn't appear in September or July for that matter, that basically we got into Y2K and the Y2K thing was a non-event. Ed said because these other things are going to take place and we're just kind of getting close to now. Could you comment on that? And just one other quick thing, there has been a lot of air crisis lately. You know we've all done in the papers and whatnot. Yes. I did a search on the internet when the Learjet remember the golf troll when they were affixed or whatever happened on the internet went to a rental guy. Still don't remember. Anyway, yeah, it I was under a missing aircraft and lo and behold, there's one site of just a search engine missing aircraft and it came up missing Learjet. There was a missing Learjet in New England that went missing on Christmas Eve of 1986 in the New England area, and they've looked and looked for that thing and just can't find it. So, you know, I started having dreams just just shortly after that about this plane wasn't actually missing. It was stolen, and it's being modified by a group of terrorists. Sounds like a James Bond movie, doesn't it? But I wondered if I could challenge it, maybe see if you can find it where this Learjet is.
 
 [03:07:58] Art Bell:  
 All right, Ed. You know anything about a missing Learjet?

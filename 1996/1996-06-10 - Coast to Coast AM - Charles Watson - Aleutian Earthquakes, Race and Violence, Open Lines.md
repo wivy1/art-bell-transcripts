@@ -363,7 +363,7 @@ I got some interesting stuff about this quake.
 Oh.
 
 [00:24:15] Charles Watson:  
-Yeah. One of the things that's really interesting is that it re ruptured the same area that that ruptured in 1986. Okay. This is one of the. It's very strange that you get you know a huge subduction zone like the Aleutian Islands to rupture in the same spot in in about 10 years period, but what's really interesting is the same spot also ruptured back in 1965. So, or excuse me, 1957, and so this area, just right off the Andreanof Islands, has just been a rocking and rolling kind of place. And there are several other areas along the trench, along the Aleutian Islands, that you know that they have these seismic gaps. That everybody thought a lot of the seismologists thought that you know if you're going to get a major earthquake, it's going to be in the Shumagin Islands, for example, or along the Alaska Peninsula, which last ruptured in 1938.
+Yeah. One of the things that's really interesting is that it re ruptured the same area that that ruptured in 1986. Okay. This is one of the. It's very strange that you get you know a huge subduction zone like the Aleutian Islands to rupture in the same spot in about 10 years period, but what's really interesting is the same spot also ruptured back in 1965. So, or excuse me, 1957, and so this area, just right off the Andreanof Islands, has just been a rocking and rolling kind of place. And there are several other areas along the trench, along the Aleutian Islands, that you know that they have these seismic gaps. That everybody thought a lot of the seismologists thought that you know if you're going to get a major earthquake, it's going to be in the Shumagin Islands, for example, or along the Alaska Peninsula, which last ruptured in 1938.
 
 [00:25:15] Art Bell:  
 Is this, if Charles, if you go way back, is this because the continents were connected and they're pulling apart, or what's the big picture?
@@ -399,7 +399,7 @@ Well, I do have some other information for you. We've actually had three earthqu
 Yeah. Well, I I haven't heard from my buddies about volcanoes doing anything unusual. I imagine at the end of tomorrow we'll get some information on what's happening with the volcanoes. Because sometimes when you get big quakes, they do like shaking a can of warm soda pop. You know, they just go fizz. And right,
 
 [00:27:17] Caller 1:  
-We we had gotten some tsunami warnings here in Kodiak, but they had all been canceled. Luckily, so it didn't generate a very big wave, about a two footer over there around Adak or so.
+We had gotten some tsunami warnings here in Kodiak, but they had all been canceled. Luckily, so it didn't generate a very big wave, about a two footer over there around Adak or so.
 
 [00:27:27] Charles Watson:  
 That's right, right, and it it really dissipated quickly.
@@ -417,7 +417,7 @@ Well, you know something, Art. It's been really kind of interesting what's happe
 Right.
 
 [00:28:15] Charles Watson:  
-There was nothing going on, but at the same time, microseismicity in North America increased substantially. And this is when we got the 4.7 San Jose earthquake. This is when we got the 5.4, 5.2 Duvall earthquake in Washington. There's been some. There was a 4.0 in Challis, Idaho. A 4.3 three, and the Wyoming Idaho border. Yellowstone started picking up. Oh, and even interesting for all your listeners on the east coast, the we have a map of the Saint Lawrence Seaway, the seismicity in in the upper New England, southeastern Canada, and the activity nearly tripled in that area during this time, and it's still active there. So, I mean, they've been getting little quakes over there in Maine and New Hampshire, and the Western Quebec seismic zone has been quiet, but the upper Saint Lawrence has been.
+There was nothing going on, but at the same time, microseismicity in North America increased substantially. And this is when we got the 4.7 San Jose earthquake. This is when we got the 5.4, 5.2 Duvall earthquake in Washington. There's been some. There was a 4.0 in Challis, Idaho. A 4.3 three, and the Wyoming Idaho border. Yellowstone started picking up. Oh, and even interesting for all your listeners on the east coast, the we have a map of the Saint Lawrence Seaway, the seismicity in the upper New England, southeastern Canada, and the activity nearly tripled in that area during this time, and it's still active there. So, I mean, they've been getting little quakes over there in Maine and New Hampshire, and the Western Quebec seismic zone has been quiet, but the upper Saint Lawrence has been.
 
 [00:29:12] Unknown Speaker 3:  
 Oops!
@@ -543,7 +543,7 @@ Right.
 And boom! And that's probably one of the most famous current earthquakes that shook a volcano into action, the Hawaiian Islands.
 
 [00:33:11] Art Bell:  
-I guess I want to ask this: Do you think there is some sort of direct connection, or do you think it's a causal relationship? In other words, earthquake goes, it causes a rupture or the beginning of something in in a volcano, or do you think there's some sort of direct connection with underground magma?
+I guess I want to ask this: Do you think there is some sort of direct connection, or do you think it's a causal relationship? In other words, earthquake goes, it causes a rupture or the beginning of something in a volcano, or do you think there's some sort of direct connection with underground magma?
 
 [00:33:28] Charles Watson:  
 Well, it's kind of a symbiotic relationship. Sometimes the volcano just gets active, and it produces earthquakes. Sometimes the earthquakes get strong. Other times, strong earthquakes cause the volcano to get active. You know, you remember the Mammoth Lakes thing, is that you can get swarms happening without really a lot of magma moving.
@@ -2138,7 +2138,7 @@ Oh, sure.
 You're as crazy as he is. Well,
 
 [02:05:21] Caller 21:  
-I also I'm like you. I love violent weather. I was in a tornado in in Indiana, but 15 years ago.
+I also I'm like you. I love violent weather. I was in a tornado in Indiana, but 15 years ago.
 
 [02:05:28] Art Bell:  
 You know the thing about tornadoes is you can run away from tornadoes.
@@ -2436,7 +2436,7 @@ That's good.
 Okay. I wanted to ask you a question. I'm not exactly too politically read, and maybe you can answer it for me, okay? All right. Do you think that the that the people who found the Whitewater papers, which mysteriously popped up, and the people who mysteriously found these Travelgate papers, which mysteriously popped up, do you think those two incidences, outside of them mysteriously popping up, are related?
 
 [02:17:39] Art Bell:  
-Are you talking about the papers that were mysteriously found in in the White House?
+Are you talking about the papers that were mysteriously found in the White House?
 
 [02:17:45] Caller 26:  
 Right.
@@ -3098,7 +3098,7 @@ Yes.
 Intellectually, academically, innovatively. politically, spiritually.
 
 [02:53:48] Art Bell:  
-So, in in almost every way.
+So, in almost every way.
 
 [02:53:50] Caller 38 (Steve):  
 Almost, yes.
@@ -3185,7 +3185,7 @@ Not necessarily.
 Well, then how can you claim superiority on the same basis over over blacks or chicanos or whatever?
 
 [02:55:30] Caller 38 (Steve):  
-Because the blacks are are in our culture they have the same opportunities as the whites. However, they dramatically across the board score lower in in college level courses, pre graduate level courses. They've been through the educational system that's supposed to be fair and equitable. However, when they take the GRE or the GMAT or the LSAT or any of those other tests. On the average, they score dramatically less than the average white.
+Because the blacks are are in our culture they have the same opportunities as the whites. However, they dramatically across the board score lower in college level courses, pre graduate level courses. They've been through the educational system that's supposed to be fair and equitable. However, when they take the GRE or the GMAT or the LSAT or any of those other tests. On the average, they score dramatically less than the average white.
 
 [02:56:03] Art Bell:  
 Do you understand that people with beliefs like yours are burning black churches?
@@ -3647,7 +3647,7 @@ We're afraid of the beef.
 Thank
 
 [03:21:30] Art Bell:  
-Thank you. See you later, because we're afraid of the beef. Anybody want to take a stab at the old racism versus the new, the old hatreds versus the new ones? There has been a change. It's a very interesting thing to discuss, isn't it? I understood the structure of the segregation and, to some degree, racism in in the Deep South when I was a youngster. I saw it. You know, I saw it. I saw a lot of it going on, but it was very different than what we have today. It was a structured kind of more of a segregation than it was racism. Sure, there was plenty of racism involved, part of many, but generally it was more segregation than racism. Make no mistake, there were certainly hatreds that brewed and manifested themselves in many terrible ways. But it was arguably different than those today. This is not your grandfather's racism. This is something totally new, and in a lot of ways more insidious. East of the Rockies, you're on the air. Hi.
+Thank you. See you later, because we're afraid of the beef. Anybody want to take a stab at the old racism versus the new, the old hatreds versus the new ones? There has been a change. It's a very interesting thing to discuss, isn't it? I understood the structure of the segregation and, to some degree, racism in the Deep South when I was a youngster. I saw it. You know, I saw it. I saw a lot of it going on, but it was very different than what we have today. It was a structured kind of more of a segregation than it was racism. Sure, there was plenty of racism involved, part of many, but generally it was more segregation than racism. Make no mistake, there were certainly hatreds that brewed and manifested themselves in many terrible ways. But it was arguably different than those today. This is not your grandfather's racism. This is something totally new, and in a lot of ways more insidious. East of the Rockies, you're on the air. Hi.
 
 [03:22:54] Caller 46 (Sandy):  
 Oh, good heavens! Pardon me. Let me get the yes. Got it.

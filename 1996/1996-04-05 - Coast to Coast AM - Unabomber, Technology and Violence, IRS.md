@@ -609,7 +609,7 @@ This is Ann calling from Scottsdale.
 Hi, Ann.
 
 [00:52:56] Caller 11 (Ann):  
-Hi. I know you're talking about this comment by Marlon Brando about developing the genetic way around violence. Yes, and you know so many things are connected to the aggressive instinct. In, in particular, I remember a study they had done a number of years ago on marijuana smokers.
+Hi. I know you're talking about this comment by Marlon Brando about developing the genetic way around violence. Yes, and you know so many things are connected to the aggressive instinct. In particular, I remember a study they had done a number of years ago on marijuana smokers.
 
 [00:53:26] Art Bell:  
 It is true; they are very sedate, generally very passive, and
@@ -1336,7 +1336,7 @@ Well, that's correct. You know, I mean, you know, over the years I've had a few 
 No, I don't. You know, I'm a little heavy on the pedal there, and I've been given my share of speeding tickets. And I've always been, with one exception, I've always been in the wrong, and knew that he had me cold, and I accepted the ticket graciously, and usually at the end, even though I kick myself for doing it, he hands me the ticket. I say thank you.
 
 [01:37:44] Caller 23 (Jim):  
-Yeah, I understand that. Well, I'll fend that away myself. Even you know, out of uniform. Luckily, the police officers that I have been stopped that stopped me have been very gracious and give me the courtesy of saying, "Well, thank you, sir," and " Could you please slow it down?" And yes, sir, I will sure will. Of course, a lot of police officers I've stopped have had a different attitude. Hey, I'm a police officer. I can do what I want to you on duty or off duty. And I explain to them real quick, you can't do that. Of course, then they they really bow up and they get. Yeah,
+Yeah, I understand that. Well, I'll fend that away myself. Even you know, out of uniform. Luckily, the police officers that I have been stopped that stopped me have been very gracious and give me the courtesy of saying, "Well, thank you, sir," and " Could you please slow it down?" And yes, sir, I will sure will. Of course, a lot of police officers I've stopped have had a different attitude. Hey, I'm a police officer. I can do what I want to you on duty or off duty. And I explain to them real quick, you can't do that. Of course, then they really bow up and they get. Yeah,
 
 [01:38:12] Art Bell:  
 But I bet you don't really give them a ticket, though, huh?
@@ -3036,7 +3036,7 @@ And
 They you know varies the signal jumps around, so I pop over to one. But I'll tell you when I listen to you advertise that Sangean radio, I go. Yeah, I want one. I do. It's got a tape recorder and all. But this is weird. He sent me. I'm going to kick. It was a $300 gift. It's a Radio Shack. It's got the digital, but it doesn't have a beat frequency oscillator, so I can't tune in the sideband.
 
 [03:05:13] Art Bell:  
-Oh, that's too bad. Listen, we we got a call the other night talking about an immigrant invasion from Canada.
+Oh, that's too bad. Listen, we got a call the other night talking about an immigrant invasion from Canada.
 
 [03:05:20] Caller 53 (Brian):  
 What?

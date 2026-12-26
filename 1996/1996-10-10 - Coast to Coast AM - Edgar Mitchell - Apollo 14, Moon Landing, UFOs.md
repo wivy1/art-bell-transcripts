@@ -1886,7 +1886,7 @@ Frogs in space.
 Oh, frogs in space. Oh
 
 [02:20:12] Caller 13:  
-Yeah. And they they sent up female frogs and impregnated them with a male, or impregnated the eggs with a male sperm in zero gravity, and to see whether they would develop into normal frogs, knowing that those amphibians are particularly vulnerable to changes in conditions.
+Yeah. And they sent up female frogs and impregnated them with a male, or impregnated the eggs with a male sperm in zero gravity, and to see whether they would develop into normal frogs, knowing that those amphibians are particularly vulnerable to changes in conditions.
 
 [02:20:33] Art Bell:  
 Maybe that's where we got our deformed frogs.

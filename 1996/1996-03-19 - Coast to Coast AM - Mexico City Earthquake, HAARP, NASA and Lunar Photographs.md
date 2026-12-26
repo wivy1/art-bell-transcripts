@@ -1010,7 +1010,7 @@ All I do is I say the name HAARP.
 Well, I know about the. I went to electronic school, and I know about when they talked about the 30 cycle per second frequency.
 
 [01:13:30] Art Bell:  
-Are things that are horrendously irritating to human beings. Thank you very much for the call. They they produce an irritation. These low frequencies produce a great irritation in all humans. Perhaps a less civilized state. That much is pretty well documented scientifically, as a matter of fact. All right, we'll be back in a flash. East of the Rockies, you're on the air. Good morning.
+Are things that are horrendously irritating to human beings. Thank you very much for the call. They produce an irritation. These low frequencies produce a great irritation in all humans. Perhaps a less civilized state. That much is pretty well documented scientifically, as a matter of fact. All right, we'll be back in a flash. East of the Rockies, you're on the air. Good morning.
 
 [01:14:16] Caller 17 (Tom):  
 Ah, good morning. Our Tom here in South Bend, Indiana.
@@ -1289,7 +1289,7 @@ I know there is,
 But you have to prove you have $300. You got to stay in the hotel and play the Oregon Mega Bucks slot machine and the video poker machines, and fly back on the same plane.
 
 [01:29:08] Art Bell:  
-Easy, all right. Thank you, my friend. I'll tell you, there is a direct flight. You know, I guess there wasn't at the time that I went, but let me tell you how I had to go to Portland when I went. Going up was not bad. We landed in Salt Lake City and they opened the airplane's doors and it got very cold. So it was cold up there. Boy, I'll tell you one thing. Salt Lake is a beautiful, beautiful, beautiful area. Flew over the Great Salt Lake. Man, it's weird from the air. There are areas of the Salt Lake that are purple from the air. It's really weird. At any rate, Salt Lake and then Portland. Coming home, I had to fly from Portland to Oakland, from Oakland to Los Angeles, from Los Angeles to Las Vegas. Now, as I was leaving the airport in Las Vegas, I saw a gigantic sign that said "Brand New Direct Las Vegas to Portland Service." I saw a big billboard as I as I as I came home, and I thought, but I suppose to get me there at the appropriate time, they had to pull some strings and send me here and there. And they they certainly did send me here and there. Coming into Los Angeles is always a nail biter for me, and the reason for that is is that there is so much traffic. Plus, it takes you about as long to taxi once you land at LAX to the point where the airplane is going to board disgorge, and then board its new passengers. It takes as long on the ground as it did to get from Oakland to L.A. I mean, it's like we did half the trip in the air and the other half the trip on the ground as we taxied. Ridiculous! First time caller line, you're on the air. Hi.
+Easy, all right. Thank you, my friend. I'll tell you, there is a direct flight. You know, I guess there wasn't at the time that I went, but let me tell you how I had to go to Portland when I went. Going up was not bad. We landed in Salt Lake City and they opened the airplane's doors and it got very cold. So it was cold up there. Boy, I'll tell you one thing. Salt Lake is a beautiful, beautiful, beautiful area. Flew over the Great Salt Lake. Man, it's weird from the air. There are areas of the Salt Lake that are purple from the air. It's really weird. At any rate, Salt Lake and then Portland. Coming home, I had to fly from Portland to Oakland, from Oakland to Los Angeles, from Los Angeles to Las Vegas. Now, as I was leaving the airport in Las Vegas, I saw a gigantic sign that said "Brand New Direct Las Vegas to Portland Service." I saw a big billboard as I as I as I came home, and I thought, but I suppose to get me there at the appropriate time, they had to pull some strings and send me here and there. And they certainly did send me here and there. Coming into Los Angeles is always a nail biter for me, and the reason for that is is that there is so much traffic. Plus, it takes you about as long to taxi once you land at LAX to the point where the airplane is going to board disgorge, and then board its new passengers. It takes as long on the ground as it did to get from Oakland to L.A. I mean, it's like we did half the trip in the air and the other half the trip on the ground as we taxied. Ridiculous! First time caller line, you're on the air. Hi.
 
 [01:31:05] Caller 22 (Matt):  
 Hey Art, how you doing?
@@ -1737,7 +1737,7 @@ It gives a lot of scientific evidence of a civilization before the actual flood,
 Right?
 
 [01:51:23] Caller 29 (Jeff):  
-And about how and it proved the story of the flood by or gave gave evidence about how in over 98% of known civilizations right now that there's some some story of a great flood that wiped out everything, but before that, it's talking about how the entire world, the entire Earth, was completely different. The atmosphere and the environment, and how the atmosphere had like double or triple oxygen content, and the atmospheric pressure was like two times what it is now, and people were actually able, human beings were actually able to live a thousand years. I mean, there's all kind of scientific evidence showing how they they found some kind of metal like deep down in the earth where this time period could have been.
+And about how and it proved the story of the flood by or gave gave evidence about how in over 98% of known civilizations right now that there's some some story of a great flood that wiped out everything, but before that, it's talking about how the entire world, the entire Earth, was completely different. The atmosphere and the environment, and how the atmosphere had like double or triple oxygen content, and the atmospheric pressure was like two times what it is now, and people were actually able, human beings were actually able to live a thousand years. I mean, there's all kind of scientific evidence showing how they found some kind of metal like deep down in the earth where this time period could have been.
 
 [01:52:10] Art Bell:  
 Well, you know, that's not necessarily inconsistent with the Bible.
@@ -2293,7 +2293,7 @@ Right.
 Richard C. Hoagland says no, we're ready. I say no, we're not, and I do that from having talked to a lot of people like that man, and I just know I'm right.
 
 [02:14:34] Caller 36 (Scott):  
-Right. Well, I believe that too. I know a lot of people in my circles would be very confounded, and they they would dismiss it as a hoax because of like you said, the the world, the paradigm shift that would take place, like when going from a flat world to a round world, or from the Earth being the center of the universe to it revolving around a sun.
+Right. Well, I believe that too. I know a lot of people in my circles would be very confounded, and they would dismiss it as a hoax because of like you said, the the world, the paradigm shift that would take place, like when going from a flat world to a round world, or from the Earth being the center of the universe to it revolving around a sun.
 
 [02:14:53] Art Bell:  
 To us being more like a just one one grain of sand on the beach.
@@ -2615,7 +2615,7 @@ Hey. Last night, some guy called and said that Tesla developed a car,
 Energy free car. Yeah.
 
 [02:35:52] Caller 41 (Stephen):  
-Yeah. That in Dr. Begich's book, Angels Don't Play This HAARP. In I think it's the second when they go through Tesla's theories, they they mentioned something about that car. Then he did produce a car like that,
+Yeah. That in Dr. Begich's book, Angels Don't Play This HAARP. In I think it's the second when they go through Tesla's theories, they mentioned something about that car. Then he did produce a car like that,
 
 [02:36:06] Art Bell:  
 Right?

@@ -890,7 +890,7 @@ I would say my definition of God would be the highest of information systems, an
 Or one could take it the other way, and of course, you know, Lucifer has a sort of a general rep out there, right? And so you could take it that you're in fear of that force of evil as it's perceived by most people.
 
 [01:11:38] Aaron C. Donahue:  
-No, I I don't fear evil. Evil is something that humans create. It's not real. This dichotomy between good and evil is something that we create every day. When when a human being abuses a child or exploits it, that's evil.
+No, I don't fear evil. Evil is something that humans create. It's not real. This dichotomy between good and evil is something that we create every day. When when a human being abuses a child or exploits it, that's evil.
 
 [01:11:52] Art Bell:  
 That's evil.
@@ -902,7 +902,7 @@ We create it.
 Boy, I agree with that.
 
 [01:11:55] Aaron C. Donahue:  
-And I'm here to liberate Lucifer from these negative connotations. If you look at Lucifer historically, that's actually not the name of this entity. There's no accident for anything. There's no such thing as coincidence. It chose that name to be recognized as such. Why? Because the old Latin word for Lucifer, as Lucifer means Venus, the Morning Star. Christ Himself referred to Himself as a Morning Star, and so on. But Venus is the model for global warming. There are there's some new data out there showing that if we continue to pollute using fossil fuels, we're going to have an atmosphere similar to Venus. And this entity, which is the father of the human race, it genetically manipulated us. We we left the Garden of Eden through genetic manipulation. It's cross-culturally. It's in all of our stories. And this entity is our father. It gave us the capacity to have the soul. There's only one soul, and it's associated with the life and function of the spirit Earth.
+And I'm here to liberate Lucifer from these negative connotations. If you look at Lucifer historically, that's actually not the name of this entity. There's no accident for anything. There's no such thing as coincidence. It chose that name to be recognized as such. Why? Because the old Latin word for Lucifer, as Lucifer means Venus, the Morning Star. Christ Himself referred to Himself as a Morning Star, and so on. But Venus is the model for global warming. There are there's some new data out there showing that if we continue to pollute using fossil fuels, we're going to have an atmosphere similar to Venus. And this entity, which is the father of the human race, it genetically manipulated us. We left the Garden of Eden through genetic manipulation. It's cross-culturally. It's in all of our stories. And this entity is our father. It gave us the capacity to have the soul. There's only one soul, and it's associated with the life and function of the spirit Earth.
 
 [01:13:03] Art Bell:  
 And this entity you call
@@ -920,7 +920,7 @@ Why does it not leave monuments? What's the difference between a human being and
 On what basis do you? I just don't understand how you revere Lucifer as our creator. How you?
 
 [01:14:17] Aaron C. Donahue:  
-This was remote viewed, and this was. I grew up as as an occult. As someone who's been in the occult all his life, and so I I understand a bit more about this entity through visions as a child. For example, on my website at ummo.cc, you can click on the brown world being.
+This was remote viewed, and this was. I grew up as as an occult. As someone who's been in the occult all his life, and so I understand a bit more about this entity through visions as a child. For example, on my website at ummo.cc, you can click on the brown world being.
 
 [01:14:41] Art Bell:  
 You had a very difficult childhood, didn't you?
@@ -986,7 +986,7 @@ Gone. The human being is on a pathway of extinction now, and there's no way to t
 If nothing changed, when would this extinction be complete?
 
 [01:20:59] Aaron C. Donahue:  
-I see. Well, I've looked at this, and there are two. There, and we need to get into this because when we go down these timelines, we get into more complex probabilities. But I see humans alive on the planet, the last human alive on the planet, 300 years from now. And that's if we're very, very careful. We develop cyborg. We develop a cyborg through chip technology, liquid chip technology, trans neuro genetics, and so on, genetic engineering involving integrating your nervous system into a computer matrix like the internet. Everybody's linked up, and eventually you'll be you'll be able to transfer your consciousness through understanding and being in in the matrix itself. Most of the time, you'll be able to transfer your essence into it in terms of your conscious awareness and your consciousness, your life, and so on. You'll be able to holographically project your life, in the matrix, and that's the slippery slope. That's where we lose ourselves.
+I see. Well, I've looked at this, and there are two. There, and we need to get into this because when we go down these timelines, we get into more complex probabilities. But I see humans alive on the planet, the last human alive on the planet, 300 years from now. And that's if we're very, very careful. We develop cyborg. We develop a cyborg through chip technology, liquid chip technology, trans neuro genetics, and so on, genetic engineering involving integrating your nervous system into a computer matrix like the internet. Everybody's linked up, and eventually you'll be you'll be able to transfer your consciousness through understanding and being in the matrix itself. Most of the time, you'll be able to transfer your essence into it in terms of your conscious awareness and your consciousness, your life, and so on. You'll be able to holographically project your life, in the matrix, and that's the slippery slope. That's where we lose ourselves.
 
 [01:21:59] Art Bell:  
 And how soon might that aspect of it begin?
@@ -1106,7 +1106,7 @@ Neither angel or demon. Angels and demons are identical. You have one thing on o
 So simply, the pending pressure of this extinction is going to bring on more and more of these.
 
 [01:31:41] Aaron C. Donahue:  
-The purpose of yes, it will, and the purpose of this dichotomy between the angels and demons is for was supposed to be for our evolution. Lucifer's purpose was to impede the path of man in such a way that man could evolve. Something went wrong. We made some bad choices. It's all about the human being and what we choose, and we can't go back now. So right now, we're going to have to choose to remove the holy guardian angel and accept the demonic realms as our highest probability, something that can provide for the human race, the highest probability of existence in the future for our children. We've got to disrupt this balance between the two now. So I'm calling for people to get rid to trash their HGAs and to accept the demonic realms of knowledge and direction, because it's all we have left on a dying planet. It's the only chance our children have of surviving the future. And this hooey we hear about demons making you do something. Humans make that choice. They choose to be evil. They create the evil. You can't blame it on the spirit realms because they they don't move your arms and legs. We do that.
+The purpose of yes, it will, and the purpose of this dichotomy between the angels and demons is for was supposed to be for our evolution. Lucifer's purpose was to impede the path of man in such a way that man could evolve. Something went wrong. We made some bad choices. It's all about the human being and what we choose, and we can't go back now. So right now, we're going to have to choose to remove the holy guardian angel and accept the demonic realms as our highest probability, something that can provide for the human race, the highest probability of existence in the future for our children. We've got to disrupt this balance between the two now. So I'm calling for people to get rid to trash their HGAs and to accept the demonic realms of knowledge and direction, because it's all we have left on a dying planet. It's the only chance our children have of surviving the future. And this hooey we hear about demons making you do something. Humans make that choice. They choose to be evil. They create the evil. You can't blame it on the spirit realms because they don't move your arms and legs. We do that.
 
 [01:32:59] Art Bell:  
 You know, I mean, what you say is going to be, you know, when you say it that we something like we must accept the darker, you know, the demonic. You're just driving people crazy out there, but the rest of what you say makes so damn much sense.
@@ -1136,7 +1136,7 @@ Oh yes, it is because the other side of this research will show us prebiotic che
 Well, that doesn't sound like a waste of money.
 
 [01:34:44] Aaron C. Donahue:  
-No, it is not. But it's not something that we expect to find right now. This is what I find when I view Mars. I have searched high and low. I have searched everywhere. Anything that is suspect, I I view it, and I have not found a single structure there which is exotic in any way. There are a bunch of rocks, and I may have missed something, but so far I found nothing. Art, Mars is dead. The face on Mars is absolutely a mesa, but we will find on Mars what happened to Mars is that it it had all the stuff to make life. It just wasn't in the right position with respect to the sun and so on. Didn't have the right temperatures. Didn't have the right conditions to spark up life the way Earth did. We were in the perfect place for it. What Mars is showing us is how unique and how wonderful and beautiful the Earth was, and the Earth is dying now because of human activity, because of bad choices we have made. There's no Planet X that's going to tilt and smash into us.
+No, it is not. But it's not something that we expect to find right now. This is what I find when I view Mars. I have searched high and low. I have searched everywhere. Anything that is suspect, I view it, and I have not found a single structure there which is exotic in any way. There are a bunch of rocks, and I may have missed something, but so far I found nothing. Art, Mars is dead. The face on Mars is absolutely a mesa, but we will find on Mars what happened to Mars is that it it had all the stuff to make life. It just wasn't in the right position with respect to the sun and so on. Didn't have the right temperatures. Didn't have the right conditions to spark up life the way Earth did. We were in the perfect place for it. What Mars is showing us is how unique and how wonderful and beautiful the Earth was, and the Earth is dying now because of human activity, because of bad choices we have made. There's no Planet X that's going to tilt and smash into us.
 
 [01:35:54] Art Bell:  
 No Planet X.
@@ -1333,7 +1333,7 @@ We have to allocate resources for the greatest good for the greatest number, and
 Now, to most people, this now begins to sound not quite so benign and more like the Nazis.
 
 [01:57:30] Aaron C. Donahue:  
-Well, the idea of eugenics was actually a good idea. Now, I I thought Hitler was an insane person. By the way, he was on amphetamines. It was their super victory drug, if you will, to motivate the troops. The Japanese used amphetamines as well as a motivator for the troops, and Hitler went insane on this drug.
+Well, the idea of eugenics was actually a good idea. Now, I thought Hitler was an insane person. By the way, he was on amphetamines. It was their super victory drug, if you will, to motivate the troops. The Japanese used amphetamines as well as a motivator for the troops, and Hitler went insane on this drug.
 
 [01:57:50] Art Bell:  
 Some of our pilots use amphetamine to stay awake.
@@ -1681,7 +1681,7 @@ There, that's correct. There's no more transmission of the light.
 That's very close to well, not exactly. But it kind of tracks a little with the Hopi, doesn't it?
 
 [02:18:03] Aaron C. Donahue:  
-Oh, absolutely. By the way, I I went to the Hopi and I gave them the missing Fire Clan tablet. After Ed again gave me another blind target way back in Beverly Hills, and I located the missing Fire Clan tablet. I discovered that the Messiah. By the way, you're all going to find this interesting. The Messiah—Pahana's not the Messiah. This is a concept. I'm just this stumbling white guy learning about Hopi culture, and I happened to remote view the location and meaning of the missing Fire Clan tablet. I gave it to them, and I can never go there again because white man is not supposed to know these things. But I did my job. I gave you know it's just part of history. We're part of information system.
+Oh, absolutely. By the way, I went to the Hopi and I gave them the missing Fire Clan tablet. After Ed again gave me another blind target way back in Beverly Hills, and I located the missing Fire Clan tablet. I discovered that the Messiah. By the way, you're all going to find this interesting. The Messiah—Pahana's not the Messiah. This is a concept. I'm just this stumbling white guy learning about Hopi culture, and I happened to remote view the location and meaning of the missing Fire Clan tablet. I gave it to them, and I can never go there again because white man is not supposed to know these things. But I did my job. I gave you know it's just part of history. We're part of information system.
 
 [02:18:45] Art Bell:  
 And how did they? How did they?

@@ -509,7 +509,7 @@ All right. Ah, I talked to our company about Y2K because we're totally dependent
 Now, how the hell do they know all that? They might know about their own satellite hookup. I'll give you that, but they can't know the power companies are fine. They can't know telephones are fine.
 
 [00:36:43] Caller 7:  
-They they said they talked to Nebraska Power. Nebraska Power has assured them that there's no problem.
+They said they talked to Nebraska Power. Nebraska Power has assured them that there's no problem.
 
 [00:36:57] Art Bell:  
 No problem, right? You just had to roll over there on a cell phone.

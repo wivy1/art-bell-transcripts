@@ -332,7 +332,7 @@ Oh, please
 Joyce Riley, RN, is reading a classified document, and she has some concerns about doing that. And I may have some concerns about her doing that here on the program. But what the hell? Life is short, right, folks? Get back to where we started from. I don't think so anymore. I think we're way past the point of no return.
 
 [00:45:21] Art Bell:  
-Anyway, good morning. Back to Joyce Riley and that document in the morning, in in a moment, in the morning, in a moment.
+Anyway, good morning. Back to Joyce Riley and that document in the morning, in a moment, in the morning, in a moment.
 
 [00:45:27] Unknown Speaker 2:  
 Ha ha ha.
@@ -2108,7 +2108,7 @@ Art, I hate to make your morning here, but the topic here that you've had about 
 I know that I know that there was an experiment in San Francisco, for example. I know about that. Well, but I mean, these are things that the government has come forward and admitted to. As in, here's what we did in the past. It was horrible. Hazel O'Leary did some more of it, right? Right. But we've never exactly set it down in some sort of some sort of U.S. code that that we can do
 
 [03:04:28] Caller 38:  
-it. Right. Well, that that's what amazes me. That I read two years ago in the Kansas City Star, that the cities of Minneapolis, St. Paul, and the city of St. Louis in 1963 was actually sprayed with a nerve agent, and it was just a little article in in the one of the weekend stars. I don't know, you know, the exact publication, but it was either a UPI or Associated Press story, and I was shocked. And but now to hear that there's actually a code and a law that allows them to do it, I mean, just it just blows me away enough to get up in the morning to call you at five o'clock in the morning on your show and say, you know, enough is enough here.
+it. Right. Well, that that's what amazes me. That I read two years ago in the Kansas City Star, that the cities of Minneapolis, St. Paul, and the city of St. Louis in 1963 was actually sprayed with a nerve agent, and it was just a little article in the one of the weekend stars. I don't know, you know, the exact publication, but it was either a UPI or Associated Press story, and I was shocked. And but now to hear that there's actually a code and a law that allows them to do it, I mean, just it just blows me away enough to get up in the morning to call you at five o'clock in the morning on your show and say, you know, enough is enough here.
 
 [03:05:10] Art Bell:  
 Well, I'm not sure there's any going back. I'm I think that frankly, we're past the point of no return. Really, I do.

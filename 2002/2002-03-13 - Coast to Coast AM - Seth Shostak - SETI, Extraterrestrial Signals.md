@@ -40,10 +40,10 @@ This is Michelle. the other night you had mentioned something about the Pentagon
 Yes.
 
 [00:26:48] Caller 1 (Michelle):  
-And they showed like a security gate and the film, the video showed something crashing into the Pentagon, but all you could make out was a big fireball. I I don't know if anyone saw that.
+And they showed like a security gate and the film, the video showed something crashing into the Pentagon, but all you could make out was a big fireball. I don't know if anyone saw that.
 
 [00:26:59] Art Bell:  
-Yeah. I I know they have just released that video, but I still I ask the question again. Have you seen any photographs of plane wreckage, pieces of plane, or anything on the ground at the Pentagon?
+Yeah. I know they have just released that video, but I still I ask the question again. Have you seen any photographs of plane wreckage, pieces of plane, or anything on the ground at the Pentagon?
 
 [00:27:14] Caller 1 (Michelle):  
 I haven't been able to make out any. I looked over mine too, and I haven't been able to make out any pieces. No.
@@ -390,7 +390,7 @@ That not only could they give you wings, but they could give you a tail as well.
 Well, you know, Cheetah has a long tail because that helps them steer.
 
 [00:39:02] Art Bell:  
-But the kind of tail that you would need as a human to actually be a stabilizing influence in in flight and a brake is a pretty pretty ugly thing to think about.
+But the kind of tail that you would need as a human to actually be a stabilizing influence in flight and a brake is a pretty pretty ugly thing to think about.
 
 [00:39:11] Caller 7 (Monteen):  
 Yeah, and different raptors have like the accipiters have a real long tail because they're forest dwelling raptors and so they need to negotiate through the trees.
@@ -564,7 +564,7 @@ She was. Insofar as anyone was the character, Jill was definitely it. Now, mind 
 Sure, sure.
 
 [00:53:27] Seth Shostak:  
-And Jill fits the model of the character Ellie Arroway rather closely. That's not coincidence. She is the prototype. And in fact, I might say that Jill is actually observing now. We we split the observing. I observe till midnight. She observes after midnight. And she's at the telescope controls right now. In fact, people who tune in our SETI Cam can see Jill sitting there in a dark jacket and looking at the data.
+And Jill fits the model of the character Ellie Arroway rather closely. That's not coincidence. She is the prototype. And in fact, I might say that Jill is actually observing now. We split the observing. I observe till midnight. She observes after midnight. And she's at the telescope controls right now. In fact, people who tune in our SETI Cam can see Jill sitting there in a dark jacket and looking at the data.
 
 [00:53:53] Art Bell:  
 Yeah. In other words, let me see. Let me look at the links here. Book website. Where should I go?
@@ -756,7 +756,7 @@ Okay, I want to read you. Can I read you something briefly and get your reaction
 Of course.
 
 [01:07:57] Art Bell:  
-All right, then here it comes. It's entitled. It's from a NASA site, science at NASA, and I said I would do this the other night for the audience, and I'm going to do it right now. I would ask Seth about this. The title of the article is "Puzzling X-rays from Jupiter." astronomers using the Chandra X-ray Observatory have spotted a mysterious pulsing X-ray beacon near the north pole of the giant planet. I'm only read you part of this. Every 45 minutes, a gigawatt pulse of X-rays courses through the solar system. Astronomers are accustomed to such things. Distant pulsars and black holes often bathe the galaxy with blasts of X-ray radiation, but this time the source isn't exotic and isn't far away. It's right here in our own solar system. Said Randy Gladstone, a scientist at the Southwest Research Institute, leader of the team that made the discovery using NASA's orbiting Chandra X-ray Observatory. quote, "The pulses are coming from the north pole of Jupiter." End quote. "We weren't surprised to find X-rays coming from Jupiter," he continued. "Other observatories have done that years ago. The surprise is what Chandra has revealed for the very first time: the location of the beacon, surprisingly close to the planet's pole and the regular way that it pulses." NASA's Einstein X-ray satellite first spotted Jupiter's X-ray glow in 1979. Nobody back then looked again for many years until researchers, Gladstone among them, pointed the German X-ray observatory ROSAT toward Jupiter in 1992. The glow was still there. Scientists wondered what was it. Now, one explanation might be northern lights, just like Earth. They have more of them, in fact, than we do on Earth. Auroras, in other words. But you see, the new images are very mysterious. They are not from the aurora. They appear not to be from the aurora. They are not perfectly regular either, like signals from ET might be; the period drifts back and forth by a few percent. So that they're using words like beacon. They're calling it a beacon, and they're you know they even said ET. Now they they didn't say it was ET, obviously, but there is a theory that that the best way to achieve contact with any budding civilization would be to put a kind of 2001 type obelisk or something or another that might send out some kind of signal and wait for some kind of response. And this is a pretty weird story about Jupiter, and I wonder if you've read about this, Seth.
+All right, then here it comes. It's entitled. It's from a NASA site, science at NASA, and I said I would do this the other night for the audience, and I'm going to do it right now. I would ask Seth about this. The title of the article is "Puzzling X-rays from Jupiter." astronomers using the Chandra X-ray Observatory have spotted a mysterious pulsing X-ray beacon near the north pole of the giant planet. I'm only read you part of this. Every 45 minutes, a gigawatt pulse of X-rays courses through the solar system. Astronomers are accustomed to such things. Distant pulsars and black holes often bathe the galaxy with blasts of X-ray radiation, but this time the source isn't exotic and isn't far away. It's right here in our own solar system. Said Randy Gladstone, a scientist at the Southwest Research Institute, leader of the team that made the discovery using NASA's orbiting Chandra X-ray Observatory. quote, "The pulses are coming from the north pole of Jupiter." End quote. "We weren't surprised to find X-rays coming from Jupiter," he continued. "Other observatories have done that years ago. The surprise is what Chandra has revealed for the very first time: the location of the beacon, surprisingly close to the planet's pole and the regular way that it pulses." NASA's Einstein X-ray satellite first spotted Jupiter's X-ray glow in 1979. Nobody back then looked again for many years until researchers, Gladstone among them, pointed the German X-ray observatory ROSAT toward Jupiter in 1992. The glow was still there. Scientists wondered what was it. Now, one explanation might be northern lights, just like Earth. They have more of them, in fact, than we do on Earth. Auroras, in other words. But you see, the new images are very mysterious. They are not from the aurora. They appear not to be from the aurora. They are not perfectly regular either, like signals from ET might be; the period drifts back and forth by a few percent. So that they're using words like beacon. They're calling it a beacon, and they're you know they even said ET. Now they didn't say it was ET, obviously, but there is a theory that that the best way to achieve contact with any budding civilization would be to put a kind of 2001 type obelisk or something or another that might send out some kind of signal and wait for some kind of response. And this is a pretty weird story about Jupiter, and I wonder if you've read about this, Seth.
 
 [01:10:58] Seth Shostak:  
 Well, I haven't read about it in detail, to be completely honest, Art, but I can think of what it might be.
@@ -1056,7 +1056,7 @@ That's right. We do. We know that there are other worlds. It's just not, you kno
 Yeah, yeah.
 
 [01:35:45] Seth Shostak:  
-You know, it's more or less a dime a dozen. So that's good news. But we we don't know how many of them are the kind of planets that life might gain a foothold on, and we don't even know whether just because you have a lot of planets with, say, liquid water and maybe a little bit of atmosphere, whether life will gain a foothold because we don't know how life got started on Earth yet. But it would, you know, it doesn't take too much imagination to figure that if you have a thousand planets kind of like Earth, that you know some fair number of them will cook up life.
+You know, it's more or less a dime a dozen. So that's good news. But we don't know how many of them are the kind of planets that life might gain a foothold on, and we don't even know whether just because you have a lot of planets with, say, liquid water and maybe a little bit of atmosphere, whether life will gain a foothold because we don't know how life got started on Earth yet. But it would, you know, it doesn't take too much imagination to figure that if you have a thousand planets kind of like Earth, that you know some fair number of them will cook up life.
 
 [01:36:13] Art Bell:  
 Right.
@@ -1832,7 +1832,7 @@ Ah, yes.
 Yeah. And is it not possible that something would be able to live on something else?
 
 [02:28:45] Art Bell:  
-Ah, yes, Doctor. What about that? We we do assume that the conditions that we have here would be the ones that would likely nurture life elsewhere. What about silicon-based life, for example? Is that a possibility, isn't it?
+Ah, yes, Doctor. What about that? We do assume that the conditions that we have here would be the ones that would likely nurture life elsewhere. What about silicon-based life, for example? Is that a possibility, isn't it?
 
 [02:29:03] Seth Shostak:  
 It is a possibility. It's much harder. I mean, silicon is not nearly as good at making really big molecules as carbon, and you know, life really likes to have big molecules. Life is a fairly complicated chemical exercise, and therefore you need these big molecules. And there's lots of carbon in the universe, you know. So it isn't that there's a shortage of carbon; we have to resort to silicon. But I mean, it is possible if you look at the what makes up life here on Earth. You know, it's really only a couple of elements. I mean, there are 92 elements, but there are only a few that are really involved with life: carbon, nitrogen, oxygen, phosphorus, sulfur. That's about it. Hydrogen, I neglected hydrogen. So you know, five, seven elements make up probably 99% of you and everything else that's alive on the planet. Those are very common elements. They're light elements. They're very common throughout the universe. But the thing that you may need is liquid water to get the chemistry going. Although, although there have been some experiments recently in which they've just taken some dry dust grains, the kind of things you find floating between the stars, and exposed them to a little bit of starlight, as it were, and they produce some amino acids, which are some of the building blocks of life. So, you know, who's to say life might be very ingenious? We don't know.
@@ -2062,7 +2062,7 @@ Yes,
 And that there's only one of them that has anything very interesting happening. I mean, is that comforting or is that a little?
 
 [02:46:52] Art Bell:  
-Well, I don't know. It depends on how you look at it. In in one sense, it would make us very very special.
+Well, I don't know. It depends on how you look at it. In one sense, it would make us very very special.
 
 [02:46:58] Seth Shostak:  
 Indeed, indeed. I personally would find that a rather scary to think that all the eggs of the universe were in one very small basket.

@@ -222,7 +222,7 @@ Well, the purpose is, we now know from remote viewing data that goes back a long
 Otherwise, we would be like cosmic welfare recipients, sitting around not concerned about packing anything into this life at all.
 
 [00:35:17] Courtney Brown:  
-We we have found out that in other in the subspace side of life, since you don't die, there's no real pressure to develop, and development occurs more slowly. This is an acceleration school that we live in, and in fact, I might mention that we have remote viewed a few other species. And in fact, when you remote view Adam and Eve right now, of course they're not dead. They're not dead any more than they were when they were Project ET genetic and cultural uplift managers of their project here. But when you remote view them, it's an interesting flavor that is sometimes perceived. Some remote viewers don't perceive that much of a change in Adam and Eve when they were back here on Earth long ago and where they are now, and they have a different genetic mix, much more transparent across the subspace divide, and so they knew from the get go that they were composite beings-two things put together, physical and subspace-and even when I did remote viewing on them, I sort of said, "Boy, someone needs to put a burr under their saddle." They've not done much in all these thousands of years, so that's what the advantage is of being a human-is by cutting yourself off in the past for these short years, you put yourself through the juggernaut of trying to evolve quickly, and when you're done, you know, I must say that we have found out. This was done not only the remote viewing studies, but also at the Monroe Institute in Faber, Virginia, that the institute developed by Robert Monroe.
+We have found out that in other in the subspace side of life, since you don't die, there's no real pressure to develop, and development occurs more slowly. This is an acceleration school that we live in, and in fact, I might mention that we have remote viewed a few other species. And in fact, when you remote view Adam and Eve right now, of course they're not dead. They're not dead any more than they were when they were Project ET genetic and cultural uplift managers of their project here. But when you remote view them, it's an interesting flavor that is sometimes perceived. Some remote viewers don't perceive that much of a change in Adam and Eve when they were back here on Earth long ago and where they are now, and they have a different genetic mix, much more transparent across the subspace divide, and so they knew from the get go that they were composite beings-two things put together, physical and subspace-and even when I did remote viewing on them, I sort of said, "Boy, someone needs to put a burr under their saddle." They've not done much in all these thousands of years, so that's what the advantage is of being a human-is by cutting yourself off in the past for these short years, you put yourself through the juggernaut of trying to evolve quickly, and when you're done, you know, I must say that we have found out. This was done not only the remote viewing studies, but also at the Monroe Institute in Faber, Virginia, that the institute developed by Robert Monroe.
 
 [00:36:47] Art Bell:  
 I was honored to interview Robert Monroe before he died.
@@ -438,7 +438,7 @@ Now we don't tell the remote viewer that this is what the target is. What we do 
 Right.
 
 [01:10:39] Courtney Brown:  
-We we put down those two four digit random numbers. Now, we then go over to the remote viewer and we say, "Here is the target," and we tell the remote viewer those two four digit random numbers. Say, seven two seven five, five one three one.
+We put down those two four digit random numbers. Now, we then go over to the remote viewer and we say, "Here is the target," and we tell the remote viewer those two four digit random numbers. Say, seven two seven five, five one three one.
 
 [01:10:57] Art Bell:  
 There is your target.
@@ -906,7 +906,7 @@ Feeling it? That often does happen. Some of our remote viewers go through a coup
 With you, Doctor. Listen to me for a second. While I ask this, doesn't this go back to our discussion of the nature of time?
 
 [01:54:53] Courtney Brown:  
-Well, this is a fascinating subject. We we now know that time, in reality, does not exist. Let me explain.
+Well, this is a fascinating subject. We now know that time, in reality, does not exist. Let me explain.
 
 [01:55:02] Art Bell:  
 Why that would seem to validate it is what I was saying.

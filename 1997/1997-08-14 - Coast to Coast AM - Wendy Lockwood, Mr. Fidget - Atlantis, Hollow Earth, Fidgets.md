@@ -287,7 +287,7 @@ Yes, I do.
 How does she fit into this picture? What did, did she have to say roughly the same things you're saying?
 
 [00:21:26] Wendy Lockwood:  
-I I haven't read too much of her work. That that which I have read was pretty good. She she didn't go into it as deeply as I did. She did she did claim it was true, and as Edgar Cayce did, and a lot of other the great other great prophets in the world.
+I haven't read too much of her work. That that which I have read was pretty good. She didn't go into it as deeply as I did. She did she did claim it was true, and as Edgar Cayce did, and a lot of other the great other great prophets in the world.
 
 [00:21:44] Art Bell:  
 Quite true, he did, didn't he?
@@ -299,7 +299,7 @@ Yes, he did. He gave a lot on Atlantis, and prophesied more or less when it woul
 Okay, ah, what did he say about Atlantis?
 
 [00:22:04] Wendy Lockwood:  
-Well, he said Atlantis is going to rise, and the first thing that will appear will be the pyramid and the and the main islands, and that they should rise. He he, I believe, as far as I recall, he extended a little farther into the future, of which is possible. I I do know that the beginning is now. Now is the beginning, and it has to rise because it's part of the great confrontation that is going to be going to take place toward the end of this century. While we're getting very close to it now, in 1999, 2000, there's going to be a confrontation between a con-confrontation. Too many syllables there. Between two great forces in this world, which have been at odds against each other since time began.
+Well, he said Atlantis is going to rise, and the first thing that will appear will be the pyramid and the and the main islands, and that they should rise. He he, I believe, as far as I recall, he extended a little farther into the future, of which is possible. I do know that the beginning is now. Now is the beginning, and it has to rise because it's part of the great confrontation that is going to be going to take place toward the end of this century. While we're getting very close to it now, in 1999, 2000, there's going to be a confrontation between a con-confrontation. Too many syllables there. Between two great forces in this world, which have been at odds against each other since time began.
 
 [00:23:03] Art Bell:  
 Okay, we know there are pyramids in Egypt.

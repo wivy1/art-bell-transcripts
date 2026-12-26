@@ -2735,7 +2735,7 @@ Huh?
 What are you going to do? Sell it again? This could get to be very expensive.
 
 [02:43:06] Caller 25:  
-Yeah, yeah. I I don't know what I'm going to do. Like I said, it's really a scary thought, but all I'm going to do is just I plan to double check everything and make sure that this doesn't happen because I.
+Yeah, yeah. I don't know what I'm going to do. Like I said, it's really a scary thought, but all I'm going to do is just I plan to double check everything and make sure that this doesn't happen because I.
 
 [02:43:20] Art Bell:  
 So you're saying the guy on the cycle blows a red light, right?

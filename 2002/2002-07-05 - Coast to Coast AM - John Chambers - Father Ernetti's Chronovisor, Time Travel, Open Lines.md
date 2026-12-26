@@ -465,7 +465,7 @@ In a tube. And now, didn't madman used to say he went into a tube or something w
 No, no, not a tube. Oh, I know now what you're referring to. No, he had sort of a gate, a gate like device that was creating this field that he claimed. He first made a small model and threw a little bolt, you know, a little bolt, a metal bolt through it, and the metal bolt disappeared as it went through the device, and then reappeared on the other side. Now, Madman was going to expand and build a large model. That was just a scale model, and he was going to build a large model. And I could not discourage him. He was going to walk through this field that he created. So not so much a tube.
 
 [01:01:00] Caller 1 (Marianne):  
-Well, the man said in the article stated that a man was found crushed to death in a tube, and the clothing was not from the 30s. They did you know they they didn't understand what the clothing was from, but the gentleman said there was something that was found with the body, which the police of course did not recognize.
+Well, the man said in the article stated that a man was found crushed to death in a tube, and the clothing was not from the 30s. They did you know they didn't understand what the clothing was from, but the gentleman said there was something that was found with the body, which the police of course did not recognize.
 
 [01:01:18] Art Bell:  
 Yes.
@@ -834,7 +834,7 @@ Huh. Ah. You know, I think the answer to that is creation.
 Oh, cool.
 
 [01:17:08] Art Bell:  
-I think that's my answer, creation. I I you know, if I were to see the crucifixion, for example, I would know that a man of flesh had been crucified, but I I don't know that that would nail it all down for me, and I don't know that what would, short of actually seeing the manner of creation itself, but that might be a little much to reach for. You asked, that's my answer.
+I think that's my answer, creation. I I you know, if I were to see the crucifixion, for example, I would know that a man of flesh had been crucified, but I don't know that that would nail it all down for me, and I don't know that what would, short of actually seeing the manner of creation itself, but that might be a little much to reach for. You asked, that's my answer.
 
 [01:17:36] Caller 4 (John):  
 Now I want to tell you I've got a different take on time travel than your previous caller. For the past 25 years, I've been teaching people a method for doing basically what you can do with a chronovisor, that is, to remote view anything you want to see in time or space.

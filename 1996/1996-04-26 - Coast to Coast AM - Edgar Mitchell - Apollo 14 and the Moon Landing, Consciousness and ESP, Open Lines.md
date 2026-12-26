@@ -1209,7 +1209,7 @@ It happens to everybody, sir.
 [01:19:19] Caller 24:  
 Yeah, it's a little bit annoying.
 
-And like I said, I called and I talked, and she she was vehement about it. This
+And like I said, I called and I talked, and she was vehement about it. This
 
 [01:19:25] Art Bell:  
 Well, she is wrong.
@@ -1619,7 +1619,7 @@ Yeah.
 And there must be a file in back of somebody's file drawer about that. I mean, it is at the same time an interesting question, a fun question, and a question that is very serious, or could potentially be very serious.
 
 [01:55:40] Edgar Mitchell:  
-Well, we we certainly need to consider it because, as you point out, long-distance space flight can take years and years. Even though, by the way, as a matter of interest, there's a lot of work going on at the moment to modify, learn to modify the basic characteristics of local space in order to change the speed of light. So locally, one could exceed the speed of light.
+Well, we certainly need to consider it because, as you point out, long-distance space flight can take years and years. Even though, by the way, as a matter of interest, there's a lot of work going on at the moment to modify, learn to modify the basic characteristics of local space in order to change the speed of light. So locally, one could exceed the speed of light.
 
 [01:56:06] Art Bell:  
 Wait a minute!
@@ -1955,7 +1955,7 @@ And so you just told them about it.
 Why? I'll tell anybody who asks.
 
 [02:27:41] Art Bell:  
-Plow forward. Obviously, there was a report last night, Doctor. Last night, scientists it says are now calculating that asteroid four three three, known as Eros, will wander into Earth's orbit. Now it's not a minor little asteroid. It is the size of Manhattan. Scientists are saying eventually a collision with Earth is likely. Maybe not for a million years, but and that's a long time. But they they calculate it will probably occur. Now of course that's far larger than the one supposedly took out the dinosaurs. 50%
+Plow forward. Obviously, there was a report last night, Doctor. Last night, scientists it says are now calculating that asteroid four three three, known as Eros, will wander into Earth's orbit. Now it's not a minor little asteroid. It is the size of Manhattan. Scientists are saying eventually a collision with Earth is likely. Maybe not for a million years, but and that's a long time. But they calculate it will probably occur. Now of course that's far larger than the one supposedly took out the dinosaurs. 50%
 
 [02:28:18] Edgar Mitchell:  
 Probability.
@@ -2782,7 +2782,7 @@ Well, all right, then you're on seventy five meters.
 There you are. We've got a lot in common then.
 
 [03:37:21] Caller 35:  
-Yeah. Let let me. I've got something to talk about to the doctor there. Boy, he hits something. This is a really interesting night, Art, and you're killing me. You keep me awake. I found out early in my teens that I was a psychic healer of sorts, and as I grew older, I discovered a lot more about it, and I did a lot of it, and I never would charge anything for it. And it got to where it was aggravating. People would call me in the middle of the night and to go take care of back pains and neck chronic problems. I'm talking about, and it kind of created some problems at home. So about 10 or 12 years ago, I just started just kind of just dropping away and and not you know more or less kind of going into denial with this thing. And I'm very careful about who I do it with now and who I I take care of their problems. But I've been in 95% of the time I'm 100% effective, and about 5% of the time I'm about 95% effective. So my big question is, I don't know where this comes from, and I never would charge anything for the for the gift. I guess you'd call it. I don't know where my grandmother now was 100 Cherokee Indian, and my aunt was too, and they they had all sorts of things, clairvoyance and everything else.
+Yeah. Let let me. I've got something to talk about to the doctor there. Boy, he hits something. This is a really interesting night, Art, and you're killing me. You keep me awake. I found out early in my teens that I was a psychic healer of sorts, and as I grew older, I discovered a lot more about it, and I did a lot of it, and I never would charge anything for it. And it got to where it was aggravating. People would call me in the middle of the night and to go take care of back pains and neck chronic problems. I'm talking about, and it kind of created some problems at home. So about 10 or 12 years ago, I just started just kind of just dropping away and and not you know more or less kind of going into denial with this thing. And I'm very careful about who I do it with now and who I I take care of their problems. But I've been in 95% of the time I'm 100% effective, and about 5% of the time I'm about 95% effective. So my big question is, I don't know where this comes from, and I never would charge anything for the for the gift. I guess you'd call it. I don't know where my grandmother now was 100 Cherokee Indian, and my aunt was too, and they had all sorts of things, clairvoyance and everything else.
 
 [03:38:41] Art Bell:  
 All right, well let's ask where it does come from, Doctor. You related the experience with your mother.

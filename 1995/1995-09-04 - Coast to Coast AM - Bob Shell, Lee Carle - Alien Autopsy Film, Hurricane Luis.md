@@ -768,7 +768,7 @@ Lies, lies, lies. Bob, hold on, relax, have a cup of coffee. We'll be back to yo
 [00:42:31] Art Bell:  
 Here again, I am live in the nighttime. Good morning, everybody. I have, as a guest, he's been on one hour. Now we'll be on another. Bob Shell.
 
-He is the man referred to by Linda Moulton Howe on Sunday. He is a photo analyst. He has done consulting work for the FBI and other government agencies. Was at one time in the CIA. Has analyzed an actual piece of the, the- a visual footage of the purported crash at Roswell, or is it Roswell? We have yet to get to that. We're going to lay rather heavily on the phone lines this hour. So in, in a moment, back to Bob Shell, who's in Washington D.C.
+He is the man referred to by Linda Moulton Howe on Sunday. He is a photo analyst. He has done consulting work for the FBI and other government agencies. Was at one time in the CIA. Has analyzed an actual piece of the, the- a visual footage of the purported crash at Roswell, or is it Roswell? We have yet to get to that. We're going to lay rather heavily on the phone lines this hour. So in a moment, back to Bob Shell, who's in Washington D.C.
 
 All right, because we have so many joining us at this hour, here once again from Washington D.C. is a photo analyst whose name is Bob Shell. Bob, if you were to give us a sort of a brief rundown, a resume of what you have done, who you have worked for, why you have expertise in this area, I would appreciate it.
 
@@ -1591,7 +1591,7 @@ Quite a few private conversations, and
 Without naming names, can you give us any idea of the content of those conversations? Their reaction? What they said?
 
 [01:35:34] Bob Shell:  
-Well, there's a tremendous amount of interest in this because a lot of the people in, in various government agencies and government contracting agencies know that something is there. They've heard enough through the pipeline to know that there's something really going on, but they've been kept out of the loop, and they see this as a chance to find out what has been going on all this time.
+Well, there's a tremendous amount of interest in this because a lot of the people in various government agencies and government contracting agencies know that something is there. They've heard enough through the pipeline to know that there's something really going on, but they've been kept out of the loop, and they see this as a chance to find out what has been going on all this time.
 
 I'm hoping- if, if the person doesn't get too frightened, I'm hoping to talk to somebody this week who may have actually had hands-on experience with these boxes that were taken from the alien- by aliens.
 
@@ -2044,7 +2044,7 @@ All right. How about this one? With Mr. Shell's background in zoology, you do ha
 That's right. That's my original training.
 
 [02:01:54] Art Bell:  
-What can you say about the creatures' eyes? These are eyes located in, in front of the face, giving a stereo view to judge depth to attack the victim. I'm not sure what all that means, but from Mike in Seattle. But what about the eyes?
+What can you say about the creatures' eyes? These are eyes located in front of the face, giving a stereo view to judge depth to attack the victim. I'm not sure what all that means, but from Mike in Seattle. But what about the eyes?
 
 [02:02:11] Bob Shell:  
 Well, he's right that, that hunters evolve stereoscopic vision and prey don't. That, that's part of the evolutionary system and always has been. So you would assume that something with forward-facing stereoscopic eyes evolved from a hunter creature initially, if, if these are evolved creatures, and we speculated earlier that they may not be. But the eyes are physically far larger than human eyes. They're golf-ball-sized, and the eye sockets are far larger.
@@ -2514,7 +2514,7 @@ We have a long list too of shelters that are available. Most of them are in scho
 Lee, I know, I know that you're not an expert on this, but we've all been watching the Caribbean and the Atlantic very carefully, and I have never in my life seen- in my life, anyway, seen such a lineup of storms. Is it reasonable to suggest that the weather seems to be getting more severe?
 
 [02:33:37] Lee Carle:  
-I think you're right, and there's been a lot of speculation here by storm experts and in Miami that the change in, in the desert in Africa has contributed to that. There has been a change in the overall global warming, if you may use that, and that has changed the picture. We can remember in the early days we'd get a tropical depression storm, and all of a sudden it would be gone, and that was it. In fact, interestingly enough, here in the Virgin Islands, we have a Hurricane Thanksgiving Day at the end of the season, and a day before that, at the beginning of the season, to pray that a hurricane will not hit us, and supplication day.
+I think you're right, and there's been a lot of speculation here by storm experts and in Miami that the change in the desert in Africa has contributed to that. There has been a change in the overall global warming, if you may use that, and that has changed the picture. We can remember in the early days we'd get a tropical depression storm, and all of a sudden it would be gone, and that was it. In fact, interestingly enough, here in the Virgin Islands, we have a Hurricane Thanksgiving Day at the end of the season, and a day before that, at the beginning of the season, to pray that a hurricane will not hit us, and supplication day.
 
 [02:34:20] Art Bell:  
 We will- we'll all be praying for you, and I mean that. And I want to thank you. And I suppose there is a high probability of communications going down rather rapidly as, as it closes in on you.

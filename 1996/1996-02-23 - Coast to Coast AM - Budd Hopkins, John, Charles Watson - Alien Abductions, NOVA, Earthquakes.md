@@ -210,7 +210,7 @@ So, you know, just in regard to this NOVA business, you know, I don't expect to 
 John, John, how did Nova find out about you?
 
 [00:33:12] John Velez:  
-Well, actually, I guess they they had asked Budd to to offer you know some cases of people that were willing to publicly come forward. Denise DiIanni reviewed one of those. Budd, with my permission, Budd called me and asked me if it was okay to show these people my regression tapes and and share my case with them. And I said, sure, fine, go ahead, Budd. And Denise DiIanni reviewed my hypnotic regressions and I guess whatever other information Budd gave her verbally or showed her in writing. I think the selection was made that way.
+Well, actually, I guess they had asked Budd to to offer you know some cases of people that were willing to publicly come forward. Denise DiIanni reviewed one of those. Budd, with my permission, Budd called me and asked me if it was okay to show these people my regression tapes and and share my case with them. And I said, sure, fine, go ahead, Budd. And Denise DiIanni reviewed my hypnotic regressions and I guess whatever other information Budd gave her verbally or showed her in writing. I think the selection was made that way.
 
 [00:33:47] Art Bell:  
 What did they Ask of you? I know that you volunteered to do certain things for them, and I'd like to know what those certain things were and their reaction to those efforts.
@@ -689,7 +689,7 @@ Indeed, they did.
 [01:23:38] Charles Watson:  
 Yeah, and it lasted for about two hours or three hours on, and then just went away.
 
-Yeah, and it was a quick little blip. But it happened in Russia on this little island, and there might be some damage. And oh, it was south in Japan. And I think that's what it was all about was a lot of Americans feel that you know we're akin to the Japanese, and that there's the the if it would them, affects us. Well, that's true. But there's also the rest of the world, you know, like Indonesia or South America, or you know, yes, Seattle. So to me, I think that there's just so much news media out there that sometimes they they lose track of what's important. Whether it be the New Hampshire primary or an eight point two. To me, I feel the eight point two gets more more votes.
+Yeah, and it was a quick little blip. But it happened in Russia on this little island, and there might be some damage. And oh, it was south in Japan. And I think that's what it was all about was a lot of Americans feel that you know we're akin to the Japanese, and that there's the the if it would them, affects us. Well, that's true. But there's also the rest of the world, you know, like Indonesia or South America, or you know, yes, Seattle. So to me, I think that there's just so much news media out there that sometimes they lose track of what's important. Whether it be the New Hampshire primary or an eight point two. To me, I feel the eight point two gets more more votes.
 
 [01:24:25] Art Bell:  
 Well, I know it would from you. It ought to get at least some votes. And because there's a big controversy going on about New Hampshire, you can and not all other news of importance ought to be swamped and swept under the rug. And that's essentially what they did. The Indonesia earthquake, for example,
@@ -713,7 +713,7 @@ Well, it was a subduction zone kind of earthquake. A subduction zone is where on
 Yeah, right.
 
 [01:25:37] Charles Watson:  
-And you could see the aftershocks just flying. There were four magnitude sixes, and then 476 total quakes in in the first 48 hours.
+And you could see the aftershocks just flying. There were four magnitude sixes, and then 476 total quakes in the first 48 hours.
 
 [01:25:48] Art Bell:  
 Holy mackerel! How many?
@@ -785,7 +785,7 @@ Yeah, yeah. I feel like the well, the you know, I'm beginning to become a believ
 Well, how does a geologist come to seismic windows? That's the working lingo of Gordon Michael and Company.
 
 [01:30:05] Charles Watson:  
-Well, seismic windows has been around for a long time, and but it's a as a scientist, I look at these and and I've looked at and well, they they give about a 50% chance that an earthquake might occur. But when you put all the factors together, and there are about twenty five to thirty physical factors which can influence an earthquake, the percentage actually increases. And Gordon uses not only those but his own perceptive abilities and others to to do this and and in order to to kind of alert people. And I in Gordon's in many of the conversations I've had with Gordon, it's really a sincere. We need to to help people. We need to. I know. We need to really tell them that that things like this could happen.
+Well, seismic windows has been around for a long time, and but it's a as a scientist, I look at these and and I've looked at and well, they give about a 50% chance that an earthquake might occur. But when you put all the factors together, and there are about twenty five to thirty physical factors which can influence an earthquake, the percentage actually increases. And Gordon uses not only those but his own perceptive abilities and others to to do this and and in order to to kind of alert people. And I in Gordon's in many of the conversations I've had with Gordon, it's really a sincere. We need to to help people. We need to. I know. We need to really tell them that that things like this could happen.
 
 [01:30:54] Art Bell:  
 I try to tell my audience, Charles, that I you know I too I'm a friend of Gordon's, and I've had as many off air conversations with the man as I have on, and he's no different off the air than he is on. His sincerity, the reason he's doing this, the level of feeling that he has, his record of accuracy, all of this comes crashing through to me in a private conversation with him, and a lot of people I keep feeling the need to say that to people who hear him on the air because I have no way of knowing whether people can perceive earthquakes, but if anybody can, he can. And if anybody is sincere, it's Gordon Michael.
@@ -1033,7 +1033,7 @@ As each wave passed by and then and as they passed by me it was almost like I wa
 As a geologist you're sort of dispassionately standing there going cool
 
 [01:47:02] Charles Watson:  
-Oh yeah oh yeah you know I was I had my hand on the building and you know looking over there was this huge cement thing where they make concrete and this big tower and I was watching this thing oscillate and making sure my truck wasn't in its way. but it it was. You know, I was up in Humboldt County in 1980 when they had a 7.0 earthquake up there, and that was a they had a freeway come down and a lot of damage, and we we were going through Humboldt County, California.
+Oh yeah oh yeah you know I was I had my hand on the building and you know looking over there was this huge cement thing where they make concrete and this big tower and I was watching this thing oscillate and making sure my truck wasn't in its way. but it it was. You know, I was up in Humboldt County in 1980 when they had a 7.0 earthquake up there, and that was a they had a freeway come down and a lot of damage, and we were going through Humboldt County, California.
 
 [01:47:32] Art Bell:  
 Ah, yes, I know the area. In fact, there are so many people smoking pot there; it's a wonder that anybody even notices. It is
@@ -1306,7 +1306,7 @@ Yeah,
 Down between legs and tuck tucker up because it's goodbye time. So, but but that that is just of course that's you know that's safe. But a lot of people will be affected by lesser degrees, and then you're talking about water and food.
 
 [02:07:51] Charles Watson:  
-Oh yeah, but you know if you're in the mechanical area, like in in downtown Los Angeles or something like that, or Salt Lake City or something, those sort of you know if you're in a building, that's a whole different story, and you just have to hang on for the ride. Outside, I would say open your eyes, look around, because there's not nothing that's going to hurt you unless you're standing right close.
+Oh yeah, but you know if you're in the mechanical area, like in downtown Los Angeles or something like that, or Salt Lake City or something, those sort of you know if you're in a building, that's a whole different story, and you just have to hang on for the ride. Outside, I would say open your eyes, look around, because there's not nothing that's going to hurt you unless you're standing right close.
 
 [02:08:15] Art Bell:  
 One of my deepest, darkest fears is something we'll talk a little bit about when we come back. I always have this horrible, horrible fear of the earth opening up and swallowing me up. I mean, that's in the movies, but of course, nothing like that in real life can happen. Hey, Bob. We'll be right back. This is Coast to Coast AM. I'm Art Bell.
@@ -1356,13 +1356,13 @@ Right. And actually, we were having a lot of earthquakes when they were doing th
 Except, what about this question? Now that five six is a little firecracker, but can one event trigger another event? If
 
 [02:10:48] Charles Watson:  
-Blasts are are really high energy and they they don't carry a lot of a lot of umpt worth, there's just no there's nothing to
+Blasts are are really high energy and they don't carry a lot of a lot of umpt worth, there's just no there's nothing to
 
 [02:11:00] Art Bell:  
 To do that, unless you put it in exactly the wrong place. Yeah,
 
 [02:11:03] Charles Watson:  
-For example, back in the the 60s, the 50s and 50s when they were doing nuclear detonations down in the test site in southern Nevada. Nevada. They they were exploding underground, and there are there were some faults within the test site that did rupture and cause significant displacement.
+For example, back in the the 60s, the 50s and 50s when they were doing nuclear detonations down in the test site in southern Nevada. Nevada. They were exploding underground, and there are there were some faults within the test site that did rupture and cause significant displacement.
 
 [02:11:27] Art Bell:  
 Really?
@@ -1419,7 +1419,7 @@ All right. Got a question?
 Yeah, I was wanting to ask him about a there's a supposedly I heard that there's a fault line right along the part of Alabama to the to the west of it that I was wondering about whether there's any. I heard that there was going to be some action.
 
 [02:13:20] Art Bell:  
-No, no, it's a good it's a good question. We we concentrate so heavily on the Ring of Fire, Charles, that we may not, for example, in the middle part of the country, there is this horrible little possibility that we'll talk about, and then and then his question about Alabama-it's an unlikely place. Could it be?
+No, no, it's a good it's a good question. We concentrate so heavily on the Ring of Fire, Charles, that we may not, for example, in the middle part of the country, there is this horrible little possibility that we'll talk about, and then and then his question about Alabama-it's an unlikely place. Could it be?
 
 [02:13:42] Charles Watson:  
 Oh yeah, Alabama has a definite seismic belt that runs through it. It's kind of subdivided into a couple categories, but it's the tail end of the Appalachians that come down towards Birmingham. In fact, Birmingham was rocked back in 1916 by a 5.1 quake, and that was near Irondale. And there's like South Carolina's got a couple different seismic belt that run through the Appalachians, the coastal plains, and then right along the coast. Charleston, of course, was rocked back in the 1800s by a major quake.

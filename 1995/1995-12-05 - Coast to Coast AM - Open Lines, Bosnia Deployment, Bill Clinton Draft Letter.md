@@ -520,7 +520,7 @@ Did you hear the letter?
 Yeah, I heard the letter. Yeah, yeah. I mean, the guy just-I read the book about him. Read a couple books, and the guy-I think he's got more luck than anybody I've ever come across. His campaigners, and when they're doing when he's campaigning, all the things that would come up, and they was they said to him, like James Carville said to him, you know, I mean, what are you doing? You're killing yourself. All these things that are coming up, and he just kind of brushes them aside and just says, you know, it'll take care of itself. And
 
 [00:52:42] Art Bell:  
-Yep, James Carville. I'm glad you brought his name up. Thank you. Did anybody happen to see Meet the Press two weeks ago Sunday? It featured James Carville and Mary Matalin. She is the Republican strategist. He is the Bill Clinton strategist. They are married, and they sat there and they they both responded with due deference to the other, but you could see Carville cringing, you know, at what Matalin would say. You've got to kind of wonder what kind of home life they have, whether they discuss politics at home. I mean, these are two absolutely rabid ideological beings who somehow found love through it all. You know, but there's got to come a time. I mean, there are so many radical differences between the two that you could almost imagine dishes flying, chandeliers crashing. I mean, the home life. I wonder if they pull it off at home. They didn't really ask them about it. They should have, because it's what I was sitting there wondering as they were trying to answer these questions. Matalin cringing. Anyway, it was entertaining. Wildcard line, you're on the air. Hello.
+Yep, James Carville. I'm glad you brought his name up. Thank you. Did anybody happen to see Meet the Press two weeks ago Sunday? It featured James Carville and Mary Matalin. She is the Republican strategist. He is the Bill Clinton strategist. They are married, and they sat there and they both responded with due deference to the other, but you could see Carville cringing, you know, at what Matalin would say. You've got to kind of wonder what kind of home life they have, whether they discuss politics at home. I mean, these are two absolutely rabid ideological beings who somehow found love through it all. You know, but there's got to come a time. I mean, there are so many radical differences between the two that you could almost imagine dishes flying, chandeliers crashing. I mean, the home life. I wonder if they pull it off at home. They didn't really ask them about it. They should have, because it's what I was sitting there wondering as they were trying to answer these questions. Matalin cringing. Anyway, it was entertaining. Wildcard line, you're on the air. Hello.
 
 [00:54:05] Caller 9 (Bob):  
 Hello, Art.
@@ -1026,7 +1026,7 @@ It was on the wire service.
 Uh huh. No, I didn't, and I really cannot imagine that's what it would mean because it would be contradictory to everything we just tried to accomplish and just did accomplish with GATT with regard to intellectual rights. So it makes no sense.
 
 [01:20:09] Caller 16:  
-This Clinton, there hasn't made any sense since he's been in in office.
+This Clinton, there hasn't made any sense since he's been in office.
 
 [01:20:14] Art Bell:  
 Well, that's a different argument.
@@ -1545,7 +1545,7 @@ Let's
 Get the key in. Talk about some of the things. By the way, your dreamland on nanotechnology is rockin' my world, and everyone else is like you know.
 
 [01:49:07] Art Bell:  
-Well, in in February, we're going to come out with a big issue of the newsletter devoted to nanotechnology and a lot of photographs.
+Well, in February, we're going to come out with a big issue of the newsletter devoted to nanotechnology and a lot of photographs.
 
 [01:49:16] Caller 23:  
 Cool. I'll definitely be looking for it. I really want to you know key into this.
@@ -2076,7 +2076,7 @@ Right?
 Right. Reno Gazette Journal: It's a miracle baby for Reno area couple. After 20 minutes, a technician arrived for the stillbirth process and saw the baby was moving. Pronounced dead by two doctors. So I just thought you'd like to hear something else is going on this side of the.
 
 [02:09:21] Art Bell:  
-All right, let me give you yet another one, dear Art. If, as you said, the baby was 16 weeks premature and was stillborn, then we we may have just discovered the precise moment the soul enters the body. Great news for all of the pro-choice crowd. Roy in Loveland, Colorado.
+All right, let me give you yet another one, dear Art. If, as you said, the baby was 16 weeks premature and was stillborn, then we may have just discovered the precise moment the soul enters the body. Great news for all of the pro-choice crowd. Roy in Loveland, Colorado.
 
 [02:09:38] Caller 28:  
 This baby was 2 pounds 5 ounces, and shows it in an incubator. So I didn't get the whole article read here for you. Let's see, 10 weeks premature.
@@ -2658,7 +2658,7 @@ I'd like to comment on this miracle, if I may.
 You may.
 
 [02:32:51] Caller 35:  
-Also, I just talked to my son's friend in in Thorne Bay, Alaska, yesterday.
+Also, I just talked to my son's friend in Thorne Bay, Alaska, yesterday.
 
 [02:32:59] Art Bell:  
 Yes.
@@ -2712,7 +2712,7 @@ That's been about 40 years ago. I wish I could run into her again, but her mothe
 That would have been at that time. They have done incredible things since, you know.
 
 [02:35:22] Caller 35:  
-Well, she she carried her four and one half months. Oh my
+Well, she carried her four and one half months. Oh my
 
 [02:35:26] Art Bell:  
 Gosh!

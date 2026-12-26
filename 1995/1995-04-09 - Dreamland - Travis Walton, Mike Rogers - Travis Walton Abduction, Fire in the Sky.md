@@ -863,7 +863,7 @@ See, and you know, in the movie, they made him look like Mister Friendly, and ev
 [00:42:28] Mike Rogers:  
 He- today he sort of looks like Mister Friendly, you know, 20 years later. But back at the time, he looked pretty stern, and he acted real stern, and he was very intimidating.
 
-And there was a little conference that went on before they started early in the morning. It was a-a Monday morning, and he-he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for the lie detector test, some of the guys, including myself, were feeling just a little bit uncertain. We we were a little bit afraid that just by the way this guy acted, the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
+And there was a little conference that went on before they started early in the morning. It was a-a Monday morning, and he-he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for the lie detector test, some of the guys, including myself, were feeling just a little bit uncertain. We were a little bit afraid that just by the way this guy acted, the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
 
 [00:43:22] Art Bell:  
 Oh!
@@ -907,7 +907,7 @@ But you know, these lie detector tests, it's not just like they ask you a series
 Oh boy!
 
 [00:45:45] Mike Rogers:  
-So, you know, you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think I think he was like the second one tested. There was one before him, and he he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to to cool the situation down. I knew that we we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we we didn't want to have this thing end that way.
+So, you know, you really get grilled, and so you don't you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think I think he was like the second one tested. There was one before him, and he he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to to cool the situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was was more his personality than anything, and we didn't want to have this thing end that way.
 
 So I I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just he just said, well, you know, he thought I was the next one in. Only those guys knew who was in order because we'd drawn straws among us to go, you know, in order.
 
@@ -1525,7 +1525,7 @@ Nothing like it? Wow. So what did you do, Mike? You heard he was back. You heard
 [01:17:54] Mike Rogers:  
 Well, obviously, I I wanted to get down there and see him, you know, but I wasn't able to do that for another couple of days more. It was it was like maybe three days before I was actually able to see him for the first time.
 
-And this is one area where where the movie Fire in the Sky actually got real simple. They they showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
+And this is one area where where the movie Fire in the Sky actually got real simple. They showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
 
 [01:18:29] Art Bell:  
 That's right.
@@ -1549,7 +1549,7 @@ Oh? Oh, so-
 That kind of delayed the media.
 
 [01:19:00] Art Bell:  
-But at some point, they they saw you walking?
+But at some point, they saw you walking?
 
 [01:19:03] Travis Walton:  
 Yeah.
@@ -1801,9 +1801,9 @@ They've just fallen away. Most of them, you know, are in other states, and we, y
 Mike, for you in the movie, it showed your wife at the time, kind of in a crisis and not believing you, and ending up crying and not believing you. Is that about the way it happened?
 
 [01:32:06] Mike Rogers:  
-Well, she she did believe me. That, that was- I think they just did that for some sort of personal drama there going on, and kind of an explanation for why there was eventually a split up between us.
+Well, she did believe me. That, that was- I think they just did that for some sort of personal drama there going on, and kind of an explanation for why there was eventually a split up between us.
 
-But as far as her wondering what to believe, that wasn't just her. That was that was all of our relatives, Travis's family, my family. I think everybody struggled in that way. And my wife at first didn't know what to think. And in the movie, they they didn't actually show her saying that she didn't believe me. They just-
+But as far as her wondering what to believe, that wasn't just her. That was that was all of our relatives, Travis's family, my family. I think everybody struggled in that way. And my wife at first didn't know what to think. And in the movie, they didn't actually show her saying that she didn't believe me. They just-
 
 [01:32:44] Art Bell:  
 No, that's right.

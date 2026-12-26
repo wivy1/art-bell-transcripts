@@ -50,7 +50,7 @@ Well, of course, I went around the southern tip of Florida and up the east coast
 By the way, you mentioned QSL card. That's amateur radio talk. Are you a ham?
 
 [00:01:50] Robert Bodell:  
-No, no. I I listen to shortwave a lot when I'm on the boat.
+No, no. I listen to shortwave a lot when I'm on the boat.
 
 [00:01:56] Art Bell:  
 So you're a shortwave listener, okay?
@@ -204,7 +204,7 @@ Right.
 Now, GPS is a constellation of satellites that orbit the Earth. Right. So you you lost low frequency radio and you lost the spectrum all the way up through satellite.
 
 [00:11:56] Bill Miller:  
-Yes, and it came back shortly after it disappeared. So I I don't know. It was like a fog, like a low fog, but it wasn't a fog. Because it was a beautiful morning, and it was there, and then it was gone. So it was an interesting phenomenon to see.
+Yes, and it came back shortly after it disappeared. So I don't know. It was like a fog, like a low fog, but it wasn't a fog. Because it was a beautiful morning, and it was there, and then it was gone. So it was an interesting phenomenon to see.
 
 [00:12:13] Art Bell:  
 Well, fog I've seen. Green fog I've never seen.
@@ -246,7 +246,7 @@ Yes, exactly. They're like huge city blocks moving down a shipping channel.
 That's right.
 
 [00:14:18] Bill Miller:  
-Exactly, and and yet they they almost collided head on. In fact, the tanker's anchor dropped on the side of the buoy tender, and after all the anchor chain ran out, the anchor line came tight, and it caused the buoy tender to capsize. Twenty three Coast Guardsmen died in that disaster, the largest peacetime Coast Guard disaster in the nation's history.
+Exactly, and and yet they almost collided head on. In fact, the tanker's anchor dropped on the side of the buoy tender, and after all the anchor chain ran out, the anchor line came tight, and it caused the buoy tender to capsize. Twenty three Coast Guardsmen died in that disaster, the largest peacetime Coast Guard disaster in the nation's history.
 
 [00:14:39] Art Bell:  
 There must have been an official investigation.
@@ -327,7 +327,7 @@ Yeah, it's an important question, particularly if you're the family of one of th
 Thank you.
 
 [00:20:17] Art Bell:  
-Ah, again, you know, let's stick on the subject of ghosts for a few moments, because this has been driving me absolutely crazy. It's frankly one of the reasons that I do this program. In other words, we we look into life after death in lots of different ways, and one of them obviously has got to be ghosts. If you can prove there are ghosts, then I think that you prove that there is an existence beyond the physical. So it's very, very, very important. And there are other examples down within the Tampa Triangle of ghost activity, aren't there?
+Ah, again, you know, let's stick on the subject of ghosts for a few moments, because this has been driving me absolutely crazy. It's frankly one of the reasons that I do this program. In other words, we look into life after death in lots of different ways, and one of them obviously has got to be ghosts. If you can prove there are ghosts, then I think that you prove that there is an existence beyond the physical. So it's very, very, very important. And there are other examples down within the Tampa Triangle of ghost activity, aren't there?
 
 [00:20:57] Bill Miller:  
 Yes, sir. In fact, right on the Sunshine Skyway Bridge (the same place where the ghost of the Greyhound bus is frequently seen) is the ghost of the blonde hitchhiker. Now, in the folklore of ghost literature, there's many instances of hitchhikers that are ghosts, but we have one on the Sunshine Skyway Bridge that is seen by so many people that it's become regular for cars with out-of-state plates to pull up to the toll plazas on either side of the bridge and report this ghost. And what they describe is this: they say as they're driving along the road, and usually these are are senior citizens or older people or or professional people, people who would normally not stop for a hitchhiker, and yet they see this young woman standing by the side of the road, and she looks like she's disheveled, or maybe she's just had a fight with her boyfriend or something. Right. Perhaps they're reminded of their own daughter, so they break with their normal rule of not picking up hitchhikers, and they stop and they pick this young woman up.
@@ -396,7 +396,7 @@ Well, Mary Reeser was a widow. Her husband was a doctor, and when he died, she m
 Sure.
 
 [00:29:44] Bill Miller:  
-And she she was sitting. In fact, this happened right around the corner from my sister's house. This happened in the early fifties. She was sitting in her easy chair and just went up in smoke, and and the amazing thing was that there was there wasn't a lot of smoke that came out of the apartment or anything. None of the furnishings were damaged, and all that was left was her foot. Everything else was what? Yeah, all that was left with it when the firemen came in. Her landlord did smell smoke in the morning, finally, but it wasn't like it was. In fact, the landlord thought that the insulation on the irrigation pump had overheated, or you know, had burned through, and so it wasn't a major smoke that she was smelling. And and so when they finally opened the door to Mary Hardy Reeser's apartment and went inside, they found this burned easy chair
+And she was sitting. In fact, this happened right around the corner from my sister's house. This happened in the early fifties. She was sitting in her easy chair and just went up in smoke, and and the amazing thing was that there was there wasn't a lot of smoke that came out of the apartment or anything. None of the furnishings were damaged, and all that was left was her foot. Everything else was what? Yeah, all that was left with it when the firemen came in. Her landlord did smell smoke in the morning, finally, but it wasn't like it was. In fact, the landlord thought that the insulation on the irrigation pump had overheated, or you know, had burned through, and so it wasn't a major smoke that she was smelling. And and so when they finally opened the door to Mary Hardy Reeser's apartment and went inside, they found this burned easy chair
 
 [00:30:33] Art Bell:  
 And
@@ -444,7 +444,7 @@ Yes, sir.
 Now it's incumbent on me as we discuss these stories, to ask you, how do you document that things are occurring in a specific area at a more frequent rate, internal human combustion, ships plowing into bridges or into each other, more so than down in the Florida Keys or up there in New York, where you are right now. How do you how do you come to the conclusion that you've got a special area?
 
 [00:32:36] Bill Miller:  
-Well, that's a real good point. A lot of people say, well, geez, it's just a shipwreck or something like that. And then, of course, you look at New York Harbor where there's tons of shipping and they have relatively few shipwrecks or only fender benders. And yet, in this one small stretch of channel, we've had three major maritime disasters. And as I started looking at those three, in fact, that's how I started writing the book or writing the story was about how things happen in threes. As I started researching it in the library, I started turning over all these other unusual maritime events that took place in the dead zone. And for years, people that I've worked with on the waterfront have called that the dead zone, and that's because their radars fail, or their electric steering goes out, or their hydraulic steering. They they have all kinds of unusual malfunctions right in this relatively small stretch of channel. And this is after crossing oceans and everything. So, what I tried to do was document it, and I footnoted everything that I found with the source, of course, and everything.
+Well, that's a real good point. A lot of people say, well, geez, it's just a shipwreck or something like that. And then, of course, you look at New York Harbor where there's tons of shipping and they have relatively few shipwrecks or only fender benders. And yet, in this one small stretch of channel, we've had three major maritime disasters. And as I started looking at those three, in fact, that's how I started writing the book or writing the story was about how things happen in threes. As I started researching it in the library, I started turning over all these other unusual maritime events that took place in the dead zone. And for years, people that I've worked with on the waterfront have called that the dead zone, and that's because their radars fail, or their electric steering goes out, or their hydraulic steering. They have all kinds of unusual malfunctions right in this relatively small stretch of channel. And this is after crossing oceans and everything. So, what I tried to do was document it, and I footnoted everything that I found with the source, of course, and everything.
 
 [00:33:35] Art Bell:  
 Okay, but it's not specific to the water, is it? In other words, it seems specific to the area, both land and water, above the water, on the land, even in the water.
@@ -536,7 +536,7 @@ Just top of the line. They're great. They're great units. Real quick, real quick
 Yes.
 
 [00:40:27] Bill Miller:  
-Well, her spirit came back. Her son, who was the doctor, reported that family members would encounter her her ghost in their home, and and they smelled the distinctive odor of her odor of her perfume, and it was particularly found powerful in in the guest room, which was entirely furnished with her furniture from her home in Pennsylvania. The researcher dog, Riggs, refused to enter the guest room where the mother's furniture was kept. Doctor Reeser said that after they sold the furniture, the spirit left with the furniture, and he said it wasn't the house that was haunted; it was Mother Reeser's furniture. Maybe she just loved it too much. Doctor Reeser said, and that's from a medical doctor who has encountered his mother's ghost. That was kind of fun.
+Well, her spirit came back. Her son, who was the doctor, reported that family members would encounter her her ghost in their home, and and they smelled the distinctive odor of her odor of her perfume, and it was particularly found powerful in the guest room, which was entirely furnished with her furniture from her home in Pennsylvania. The researcher dog, Riggs, refused to enter the guest room where the mother's furniture was kept. Doctor Reeser said that after they sold the furniture, the spirit left with the furniture, and he said it wasn't the house that was haunted; it was Mother Reeser's furniture. Maybe she just loved it too much. Doctor Reeser said, and that's from a medical doctor who has encountered his mother's ghost. That was kind of fun.
 
 [00:41:20] Art Bell:  
 Yeah, you know, how do you take all this in? I mean, how do you absorb it? When I absorb it, it puts me in a very strange state, as I think I've already described to you, because I'm so concerned about what might come after. How do you assimilate all this information? I mean, you hear about all these things, you write about all these things. What does it do to you?
@@ -854,7 +854,7 @@ Oh, Key Biscayne. I'm sorry. Could this be attributed to say possibly air pollut
 [00:58:48] Bill Miller:  
 Well,
 
-I understand what you're saying. I I monitor the meteorological conditions very closely when I'm out there. It's a natural part of the job, and I'm very experienced with fog.
+I understand what you're saying. I monitor the meteorological conditions very closely when I'm out there. It's a natural part of the job, and I'm very experienced with fog.
 
 [00:58:59] Caller 4:  
 Is there any magnetic interference or something like that too?
@@ -1013,7 +1013,7 @@ To a certain extent, yes. I was to give you real quick. There's a Bayway Bridge,
 So basically, you verify the story the captain told about the collision, and the bridge, and all the rest of it.
 
 [01:07:40] Caller 7 (Dave):  
-Yeah, I I have friends. I used to work for the Department of Transportation, and the friends that I worked for actually went out there and helped pull in many people who had passed on, and some of the people that were actually survivors that fell off the bridge. There was one incident where the a man was driving a little pickup truck, and it the roadway actually fell down onto the ship that hit the ship, and he bounced and actually survived.
+Yeah, I have friends. I used to work for the Department of Transportation, and the friends that I worked for actually went out there and helped pull in many people who had passed on, and some of the people that were actually survivors that fell off the bridge. There was one incident where the a man was driving a little pickup truck, and it the roadway actually fell down onto the ship that hit the ship, and he bounced and actually survived.
 
 [01:08:11] Art Bell:  
 Good heavens! So I guess I guess Captain, a lot of people down there apparently know about this.
@@ -1049,13 +1049,13 @@ About 10 or 15 minutes ago, someone called in about these five or six saboteurs 
 Yes.
 
 [01:09:02] Caller 8:  
-And well, he he has it all wrong. They they were just young kids, most of them American citizens that had been born in the United States, or they had been born in Germany but grew up in the United States.
+And well, he he has it all wrong. They were just young kids, most of them American citizens that had been born in the United States, or they had been born in Germany but grew up in the United States.
 
 [01:09:19] Art Bell:  
 Yes.
 
 [01:09:19] Caller 8:  
-And they all they did they wanted to get back home. My husband was involved with one of them, Herbie Haupt, H A U P T. They they ended up they wanted to take a trip and see the world. They ended up in Germany, and because they were born there, they were drafted into the army. And Herbie had a chance to go to a saboteur school in Germany. I mean in Berlin,
+And they all they did they wanted to get back home. My husband was involved with one of them, Herbie Haupt, H A U P T. They ended up they wanted to take a trip and see the world. They ended up in Germany, and because they were born there, they were drafted into the army. And Herbie had a chance to go to a saboteur school in Germany. I mean in Berlin,
 
 [01:09:46] Art Bell:  
 Had a chance.
@@ -1252,10 +1252,10 @@ That would do it.
 We hear we hear all kinds of things like doors opening. I mean, you know, it's really. I'd be more than happy to give you the key to the trailer. And you'd go out there and stay a week.
 
 [01:17:39] Art Bell:  
-All right, thank you. No, thank you. Actually, Captain Miller, I was once very close. I was very interested in investigating ghosts, and I actually had an open offer to my audience. You know, if somebody could actually invite me to a place where I could see a ghost, I was ready to go. I think that I've changed my mind about that. I might still do it, but you know, I I really don't know if I would want to see something like that. Would you?
+All right, thank you. No, thank you. Actually, Captain Miller, I was once very close. I was very interested in investigating ghosts, and I actually had an open offer to my audience. You know, if somebody could actually invite me to a place where I could see a ghost, I was ready to go. I think that I've changed my mind about that. I might still do it, but you know, I really don't know if I would want to see something like that. Would you?
 
 [01:18:18] Bill Miller:  
-I don't know. It's pretty creepy stuff. There's no doubt about that. I I personally haven't seen one, but
+I don't know. It's pretty creepy stuff. There's no doubt about that. I personally haven't seen one, but
 
 [01:18:25] Art Bell:  
 No, I didn't ask that. I said if you had an opportunity to go to a place where you could see one, where things were constantly occurring, would you make the conscious choice to go and see it, or would you think about it and stay away?

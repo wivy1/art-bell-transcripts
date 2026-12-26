@@ -739,7 +739,7 @@ Yes. So all right, look. Did the DIA mention me?
 No. They mentioned they were just interested if I had any conversations with a scientific journalist.
 
 [01:07:40] Art Bell:  
-Yeah. Yeah. it figures. Well, you know she's been everywhere. She's been to all the rare metals people, the best of them in the country. She's been to Sandia, I believe, Los Alamos. She's been all the very best people, and either they won't talk, or they they say they just plain don't know. I mean, all the people who might manufacture something like this, or might have, either haven't, or say they can't. One of the two. So we're really stuck with this. Where do you think we go from here?
+Yeah. Yeah. it figures. Well, you know she's been everywhere. She's been to all the rare metals people, the best of them in the country. She's been to Sandia, I believe, Los Alamos. She's been all the very best people, and either they won't talk, or they say they just plain don't know. I mean, all the people who might manufacture something like this, or might have, either haven't, or say they can't. One of the two. So we're really stuck with this. Where do you think we go from here?
 
 [01:08:15] Dan:  
 Well, I've given Linda quite a number of contacts back into Sandia and back into Los Alamos, getting around some of the people that she's talked to, because she's talked primarily to the heads of the departments,
@@ -760,7 +760,7 @@ I re-reviewed all of your tapes that you that she had done over the last few day
 I do. Yes.
 
 [01:08:49] Dan:  
-And it became very apparent during about three of those conversations that they they don't know or they're not saying it. It turns out that, for example, if you go into Los Angeles and start doing database searches, that they have about 20 papers discussing bismuth, and you can be quite certain that there's at least that many, if not more, that are classified, top secret or above.
+And it became very apparent during about three of those conversations that they don't know or they're not saying it. It turns out that, for example, if you go into Los Angeles and start doing database searches, that they have about 20 papers discussing bismuth, and you can be quite certain that there's at least that many, if not more, that are classified, top secret or above.
 
 [01:09:15] Art Bell:  
 Well, they wanted our samples, Dan, and there's no way in hell. There's no way in hell we're going to send them back there. I just know we would never see them again.
@@ -1206,7 +1206,7 @@ Thank you.
 Thank you very much.
 
 [01:34:33] Art Bell:  
-It's very kind of you. Thank you, sir. And there hasn't been a lot of that. I didn't. Fortunately, thank you very much. I did not serve a full tour in Vietnam. I was at Kadena Air Base on Okinawa, and when the first casualties began coming out of Vietnam, they were flown directly to the continental U.S. I mean, they they were flown out of Saigon directly to the continental U.S. And the newspaper got hold of that fact, and it wasn't a bright idea, but that's what we did at the beginning of the conflict. And when the press got hold of it quickly from the top, the word came down. I can't do this. Minimal treatment on a long flight like that is not the way this is going to happen. So, at the beginning, we started flying them then to Clark Air Base in the Philippines, and I TDY'd there, and then then to Da Nang, and so that that was, and I was there for several months. That was my experience with Vietnam, quite sufficient, thank you. I was a medic, and it's a kind of a funny thing about those years. You you don't want to remember, and yet you do constantly. It's one of those things that your mind sort of holds at bay the horrors, and there were boy, there were a lot of horrors. So your mind holds all that at bay, sort of a protective mechanism. Even after all these years, first time caller, a line. You're on the air. Hi.
+It's very kind of you. Thank you, sir. And there hasn't been a lot of that. I didn't. Fortunately, thank you very much. I did not serve a full tour in Vietnam. I was at Kadena Air Base on Okinawa, and when the first casualties began coming out of Vietnam, they were flown directly to the continental U.S. I mean, they were flown out of Saigon directly to the continental U.S. And the newspaper got hold of that fact, and it wasn't a bright idea, but that's what we did at the beginning of the conflict. And when the press got hold of it quickly from the top, the word came down. I can't do this. Minimal treatment on a long flight like that is not the way this is going to happen. So, at the beginning, we started flying them then to Clark Air Base in the Philippines, and I TDY'd there, and then then to Da Nang, and so that that was, and I was there for several months. That was my experience with Vietnam, quite sufficient, thank you. I was a medic, and it's a kind of a funny thing about those years. You you don't want to remember, and yet you do constantly. It's one of those things that your mind sort of holds at bay the horrors, and there were boy, there were a lot of horrors. So your mind holds all that at bay, sort of a protective mechanism. Even after all these years, first time caller, a line. You're on the air. Hi.
 
 [01:36:06] Caller 12 (Dave):  
 Hi, Art. How you doing there?
@@ -2537,7 +2537,7 @@ Obviously, yes, of course. I mean, if you know how to get hold of them, get hold
 Yeah, I was just curious to what you actually thought of him and what you thought of what he wrote.
 
 [02:33:40] Art Bell:  
-Well, not not a lot, but I would be interested in in talking to him, in interviewing him, and I will do so if you will help.
+Well, not not a lot, but I would be interested in talking to him, in interviewing him, and I will do so if you will help.
 
 [02:33:49] Caller 33 (Hitman):  
 Oh, wonderful! And a great show, and I applaud your courage, man. You take care, okay?

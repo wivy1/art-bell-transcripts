@@ -143,7 +143,7 @@ And and he said he told me in that interview that he never personally crinkled t
 So we have something interesting on our hands.
 
 [00:15:24] Linda Moulton Howe:  
-Indeed, but we we have more questions than we have answers. But we at least have been able to say it is aluminum, and that's what this man said in his letters before we did any of these tests.
+Indeed, but we have more questions than we have answers. But we at least have been able to say it is aluminum, and that's what this man said in his letters before we did any of these tests.
 
 [00:15:38] Art Bell:  
 Yes, he did. So who knows? Well, I guess I just go on suffering the unknown. But at least we've got a preliminary report.

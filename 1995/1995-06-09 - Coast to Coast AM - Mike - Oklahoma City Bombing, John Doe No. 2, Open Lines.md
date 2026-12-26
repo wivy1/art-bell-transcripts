@@ -90,7 +90,7 @@ Yes, sir. We were taking surveillance tape of his daily activities. See what he 
 Okay.
 
 [00:13:30] Mike:  
-Once we and we kind of stumbled onto him in a kind of ironic way, but anyway, once we took the videotapes of this gentleman, we we were looking at him, and and Jayna Davis and myself were looking at the videotapes, and we kind of got a chill because of the look. John, our possible John Doe No. 2, has very striking features, very striking features, and we thought, well, we have to go on with this. We're trying to help in any way we can, help solve this crime if we can. If not, we'd like to be told we're wasting our time and get on down the road because we both have other things to do. If that not be the case-
+Once we and we kind of stumbled onto him in a kind of ironic way, but anyway, once we took the videotapes of this gentleman, we were looking at him, and and Jayna Davis and myself were looking at the videotapes, and we kind of got a chill because of the look. John, our possible John Doe No. 2, has very striking features, very striking features, and we thought, well, we have to go on with this. We're trying to help in any way we can, help solve this crime if we can. If not, we'd like to be told we're wasting our time and get on down the road because we both have other things to do. If that not be the case-
 
 [00:14:07] Art Bell:  
 Mike, did these striking features resemble the FBI's composite?
@@ -125,7 +125,7 @@ We have since hence continued to do surveillance on number two as of today, or n
 I'm sure that would be true. Yes.
 
 [00:15:24] Mike:  
-I'd like to correct a couple little things you you mentioned in in your brief little summary here at the beginning.
+I'd like to correct a couple little things you you mentioned in your brief little summary here at the beginning.
 
 [00:15:30] Art Bell:  
 Okay.
@@ -140,7 +140,7 @@ Yeah, that's what the fax said.
 That's incorrect. None of the videotape do we have was taken from any other video camera other than our own, including the FBI. None of them was taken from FBI surveillance tapes. Okay,
 
 [00:15:50] Art Bell:  
-That that includes everything in in your report with Jayna, right?
+That that includes everything in your report with Jayna, right?
 
 [00:15:54] Mike:  
 Correct.
@@ -405,7 +405,7 @@ All right, then let me ask something and you can react to it how you wish. In th
 Now, what you're reporting seems to point right back again to the possibility, at least, of foreign involvement. Could that account for the hesitation and so forth the FBI seems to be displaying now?
 
 [00:32:37] Mike:  
-In my opinion, I'd say my opinion is without a doubt. I mean, the gentleman that was arrested in, in London is an Oklahoma City native, and he was apologized. You know, the president apologized to him, so he's of Middle Eastern descent. So I would say they would. You know, my opinion, they're going forward cautiously, and I don't blame them for-
+In my opinion, I'd say my opinion is without a doubt. I mean, the gentleman that was arrested in London is an Oklahoma City native, and he was apologized. You know, the president apologized to him, so he's of Middle Eastern descent. So I would say they would. You know, my opinion, they're going forward cautiously, and I don't blame them for-
 
 [00:32:59] Art Bell:  
 That. Well, yeah, I understand the political pressure. Now, what do you think? And this is just a guess, I'm sure, on your part, Mike, or maybe you know. KFOR is a reputable mainstream Channel Four NBC News affiliate there in the city where the bombing took place.
@@ -1353,7 +1353,7 @@ Easily, easily, 12 to 18 hours a day since about the third day of the bombing.
 Has Jayna been with you through most of it, or have you been on your own a lot?
 
 [01:43:37] Mike:  
-Yes, sir. We we do everything as a team. She does her news her news end of it, putting the package together. I help her with the facts on the scripts and what have you. We're a team.
+Yes, sir. We do everything as a team. She does her news her news end of it, putting the package together. I help her with the facts on the scripts and what have you. We're a team.
 
 She knows this is one case where the right hand definitely knows what the left hand's doing. If I'm doing my investigations on my own, she knows where I'm at, what I'm doing. I know where she's at, what she's doing. We coordinate everything. We do everything together as a team. You know, when possible, we interview everybody together. There's never a question, and there's always a third party, like a cameraman or another individual there to witness, and it's always on film.
 
@@ -1501,7 +1501,7 @@ And right now, the truth, as your investigation has shown, is leading in a very,
 [01:53:24] Mike:  
 I tell you, it's beyond strong. It's as far as we're going on our investigation, Art. You just do the investigation and keep an unbiased, you know, objective view. And then, you know, after a day, you're looking and you're looking at all your sources. And as an investigator, I kind of I kind of have to step back once in a while and regroup in my thoughts and my thinking for this.
 
-I just it's hard to imagine that if if this if our John Doe No. 2 lookalike ends up being arrested and charged for this and say ultimately convicted for this, I don't want to convict the man, but I'm you know, what who's to say? Then the just the scope and and the reality is just starting to set in. Not only with myself, but with Jayna Davis, because we've been able to source so many things on this that we have to catch ourselves and really grab on and realize that we're, you know, either way this goes, if it goes by the wayside, it was a hell of an investigation, and we we were very thorough. Fine, if it goes the way, you know, it it looks to be going to me, then you know, I just can't imagine the scope,
+I just it's hard to imagine that if if this if our John Doe No. 2 lookalike ends up being arrested and charged for this and say ultimately convicted for this, I don't want to convict the man, but I'm you know, what who's to say? Then the just the scope and and the reality is just starting to set in. Not only with myself, but with Jayna Davis, because we've been able to source so many things on this that we have to catch ourselves and really grab on and realize that we're, you know, either way this goes, if it goes by the wayside, it was a hell of an investigation, and we were very thorough. Fine, if it goes the way, you know, it it looks to be going to me, then you know, I just can't imagine the scope,
 
 and you know, I was trying to compare it to something, you know, relative to this, and the only thing I can almost think of would be like the Bernstein and Woodward Watergate deal, I mean, and I would think this is a hell of a lot higher in scope, you know. Personally, in my mind,
 
@@ -1882,7 +1882,7 @@ A lot to digest, huh, folks? That was some three hours. I will take comments on 
 
 Now some other news, and then we'll get the phone lines open again. Here, I thought you should hear this. Came in in the last half hour, "Hi, Art. I know it's a bit off subject, but I thought you ought to be interested. I just talked to my wife, who is working at the moment. She is a 911 dispatcher." I know the job, sir. "They have been receiving numerous calls from people in the vicinity of Reno, Nevada, all reporting an object streaking through the sky, possibly impacting in the Hallelujah Junction area near the Nevada-California border. The calls she received were from points all around the Reno area, including Geiger Grade, Mount Rose areas in Lassen County. It was described as meteor-like, and two of the reports claimed a yellow flash as it disappeared over the mountains. I was wondering if any of your other listeners in the Reno area have seen an object like this, and if so, could they relate what they observed over the air?" That's from Jim in Reno. Thank you, Jim. And so there it is. It's out.
 
-Otherwise, the news of the day is probably, in in many respects, less than we have just given you in the last three hours.
+Otherwise, the news of the day is probably, in many respects, less than we have just given you in the last three hours.
 
 Captain O'Grady, of course, it's wonderful that he's back, and the story of how Captain O'Grady was able to hide from the enemy is nothing short of incredible. And irrespective of a lot of questions about why his plane was hit by a missile, which, by the way, cut his airplane in half. He ejected from the front half of the airplane after the missile cut the aircraft, the F-16, literally in half, and he landed- parachuted in, and he hid in some underbrush, ate bugs, drank rainwater, covered himself with dirt, watched five armed Bosnian Serbs come by him within minutes, and then successfully hid out for six days, moved only between 12 and 4 in the morning, carefully planned his radio transmissions. We'll go to the White House to meet the president Monday. The president will, I'm sure, wring every ounce of good publicity out of this. The president needs it.
 
@@ -2877,7 +2877,7 @@ Yeah. Oh. Okay.
 Well, and this gentleman stated that- he stated the bombing was enhanced reflection wave detonation with a duplex charge.
 
 [03:08:07] Art Bell:  
-All right, thank you. Yeah, enhanced reflection detonation. That's right. That means that it was in, in fact, a shaped charge. And I've seen diagrams of what it took to shape that charge. And we had a lot of discussions about how very little it takes, and if you know what you're doing, how you can essentially shape a charge of those large canisters full of that stuff, wrapped with the cord that was the, in effect, the detonator, and all the rest of it. And it was how you laid them out. We went through that, and I don't want to rehash it.
+All right, thank you. Yeah, enhanced reflection detonation. That's right. That means that it was in fact, a shaped charge. And I've seen diagrams of what it took to shape that charge. And we had a lot of discussions about how very little it takes, and if you know what you're doing, how you can essentially shape a charge of those large canisters full of that stuff, wrapped with the cord that was the, in effect, the detonator, and all the rest of it. And it was how you laid them out. We went through that, and I don't want to rehash it.
 
 East of the Rockies, you're on the air.
 
@@ -2903,7 +2903,7 @@ Well, there was video of him. You'll recall, under arrest. The transfer. Yeah, w
 And it just dawned on me at time when I seen that the other day for the team time, that, you know, kind of reminded me of Oswald a bit.
 
 [03:09:29] Art Bell:  
-Of Oswald. You are- thank you. I think the whole situation, in, in some ways, is reminiscent of that, and probably as time grows and mythology grows, if we don't ever get to the bottom of all this, it will begin resembling it in even yet more ways.
+Of Oswald. You are- thank you. I think the whole situation, in some ways, is reminiscent of that, and probably as time grows and mythology grows, if we don't ever get to the bottom of all this, it will begin resembling it in even yet more ways.
 
 Last call, everybody. We'll be right back.
 

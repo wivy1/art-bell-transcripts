@@ -1393,7 +1393,7 @@ Yes.
 Yeah, uh, I've been to Shenzhen, the economic province, and then up into China.
 
 [01:56:14] Eugene Linden:  
-Um, yeah, I've been in, in various parts of China. That's you know, China. I think is a it's another potential place for instability. The economic benefits of entering the world market have really affected only peoples on the coast, and they have 800 million people who aren't a part of this game, but who'd like to be.
+Um, yeah, I've been in various parts of China. That's you know, China. I think is a it's another potential place for instability. The economic benefits of entering the world market have really affected only peoples on the coast, and they have 800 million people who aren't a part of this game, but who'd like to be.
 
 [01:56:35] Art Bell:  
 But China's changing really fast, and when I went to China, I saw what reminded me of an early industrial America. Trucks everywhere, zillions of trucks, miles and miles of factories, and industrialization and pollution. And oh boy, it looked like early America. It was absolutely amazing. And when you consider the size of China and the number of people, and what that's going to mean if they keep going in that direction,

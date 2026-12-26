@@ -231,7 +231,7 @@ Yeah. As a matter of fact, AT&T does have underground installations all across t
 Aha.
 
 [00:33:23] Richard Sauder:  
-Most of them in isolated rural areas, and actually, in my book, I give a location of three of them: one in in New Jersey, one in Georgia, one in Kansas. There's another one here in Mexico, which is is just north of the little town of Quemado, which is out in Catron County, just a couple of miles north of Quemado.
+Most of them in isolated rural areas, and actually, in my book, I give a location of three of them: one in New Jersey, one in Georgia, one in Kansas. There's another one here in Mexico, which is is just north of the little town of Quemado, which is out in Catron County, just a couple of miles north of Quemado.
 
 [00:33:50] Art Bell:  
 And what is it you think they do in these?
@@ -313,7 +313,7 @@ I think so. I think I think this may be one of the unstated objectives. The othe
 Before we get to those, suppose this were to continue, and this layer that you're talking about, which I don't understand.
 
 [00:41:28] Richard Sauder:  
-I don't either. I don't have an advanced degree in, in, in the hard sciences. I'm a social scientist.
+I don't either. I don't have an advanced degree in the hard sciences. I'm a social scientist.
 
 [00:41:34] Art Bell:  
 So there's no way to know for you to comment on what would occur should this layer not be repaired or continued?
@@ -708,7 +708,7 @@ Ah, ah, that's not pointed at any geostationary satellite, then.
 [01:11:49] Richard Sauder:  
 Well then, thank you for correcting me. Well then, I guess the question is, what is it pointing at? Damn good question. It is pointing straight up. Damn good. The other antenna is pointing due east. It is a very large dish. Boy, I don't know. It's probably easily 60 feet across. A very, very large one. This. My guess is there's something underground there.
 
-In any event, that is all run by the Commerce Department. Right. So maybe we maybe ought to have Ron Ron Brown on the show. Or Alameda Avenue, and it is between the two. And there is an underground facility there. When you drive around, you'll even notice the air vent or exhaust stack coming out from underground. If you look closely through the fence, as well as some large, conspicuous antennas of various kind. So yes, there's more and there's more underground in in Colorado than the NORAD center at Cheyenne Mountain.
+In any event, that is all run by the Commerce Department. Right. So maybe we maybe ought to have Ron Ron Brown on the show. Or Alameda Avenue, and it is between the two. And there is an underground facility there. When you drive around, you'll even notice the air vent or exhaust stack coming out from underground. If you look closely through the fence, as well as some large, conspicuous antennas of various kind. So yes, there's more and there's more underground in Colorado than the NORAD center at Cheyenne Mountain.
 
 [01:12:52] Art Bell:  
 Okay, I want to move you on to another fascinating topic.
@@ -783,7 +783,7 @@ Yeah, I know, Richard. It's on the edge, but I mean, what about all these report
 Yeah, yeah. I am. You know, there's an anecdote in Whitley Strieber's latest book, which is entitled Breakthrough, which is fascinating. By the way, I recommend it to the audience. Should check it out.
 
 [01:15:44] Richard Sauder:  
-He and a friend was sitting in in his family's cabin in upstate New York one afternoon or morning a number of years ago, and suddenly blood started pouring out of his friend's forehead. Actually, the forehead was bleeding through the pores. Very unusual. I actually spoke with Lou about this incident on the phone. Actually, he mentioned it to me in the course of very graciously consenting to provide a blurb for the cover of the second printing of my book.
+He and a friend was sitting in his family's cabin in upstate New York one afternoon or morning a number of years ago, and suddenly blood started pouring out of his friend's forehead. Actually, the forehead was bleeding through the pores. Very unusual. I actually spoke with Lou about this incident on the phone. Actually, he mentioned it to me in the course of very graciously consenting to provide a blurb for the cover of the second printing of my book.
 
 And I'm inclined to believe that that could easily be due to his friend being in the path of an ultrasonic beam, perhaps being employed for a subterranean excavation in the near vicinity of where Whitley Strieber was living at the time. I do, in my book, indicate that the Defense Nuclear Agency targeted upstate New York as one of the areas where they wanted to build very deep underground military installation back in the 1970s, and they may have done it.
 
@@ -891,7 +891,7 @@ Now, what you have just related about this coming whatever it is that the alien 
 Have you heard any of the same rumors or vibrations?
 
 [01:23:25] Richard Sauder:  
-Oh, sure. I mean, you can even pick this up in in Raymond Fowler's books or the one I'm thinking, one in particular called the- The Watchers, where the aliens that this woman Betty Andreasson interacts with intimate that the Earth is fast approaching some some sort of great period of crisis and cataclysm, and it seems that our biological life may not be be viable, and so they are in the process collecting representative samples.
+Oh, sure. I mean, you can even pick this up in Raymond Fowler's books or the one I'm thinking, one in particular called the- The Watchers, where the aliens that this woman Betty Andreasson interacts with intimate that the Earth is fast approaching some some sort of great period of crisis and cataclysm, and it seems that our biological life may not be be viable, and so they are in the process collecting representative samples.
 
 [01:24:02] Art Bell:  
 All right, that will bring us to another subject. But again, I want to lay on the phones heavily.

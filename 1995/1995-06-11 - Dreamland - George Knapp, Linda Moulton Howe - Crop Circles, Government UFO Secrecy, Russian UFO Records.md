@@ -289,7 +289,7 @@ So it's weird that you know the people that really have no knowledge of the fiel
 Well, I think the answer is, and those who criticize and write these cartoons might bear in mind, they're easy shots to take, you know. And I and I'm I think we're beginning to get to the point where the public sees them as that many times.
 
 [00:19:40] George Knapp:  
-Well, I hope so. You know, there was - there was one that I did a series here in in Las Vegas on alleged alien abductions, and the paper just really ripped me anew. And they had - the headline was something about they were kidnapped, emphasis on the nap by aliens, and they dubbed me the Grand Mullah in the Church of Stratospheric Proctology.
+Well, I hope so. You know, there was - there was one that I did a series here in Las Vegas on alleged alien abductions, and the paper just really ripped me anew. And they had - the headline was something about they were kidnapped, emphasis on the nap by aliens, and they dubbed me the Grand Mullah in the Church of Stratospheric Proctology.
 
 [00:20:02] Art Bell:  
 Oh my God!
@@ -383,7 +383,7 @@ Are we useful idiots for the cover-up? In a way, I wonder about that myself. In 
 [00:32:22] George Knapp:  
 Exactly. You know, it's almost UFO overload these days. You've got shows like Sightings and Encounters and Unsolved Mysteries. You've got The X-Files. You've got the tabloid shows that do it. You've got a lot of radio shows, yours being the preeminent one that discusses these topics. And it and there's so much going on in the field, you can't possibly keep up with it.
 
-Even somebody like Linda or myself, who who do it almost on a full time basis, in that sense, it allows the government to stay off the hook. And I worry that the public, which the general public, gets so much of this stuff that they they look at it like the movie of the week. "Well, that was interesting. Now let's see what Letterman is doing." You know, switch the channel.
+Even somebody like Linda or myself, who who do it almost on a full time basis, in that sense, it allows the government to stay off the hook. And I worry that the public, which the general public, gets so much of this stuff that they look at it like the movie of the week. "Well, that was interesting. Now let's see what Letterman is doing." You know, switch the channel.
 
 [00:33:03] Art Bell:  
 Or if finally NBC one night comes on and there's a big story about a landing, you know, something really substantial. Maybe people won't even be all that- I mean, of course, it would be a big story, but not the story it once was. It's as though we're almost ready for it, isn't it?
@@ -452,7 +452,7 @@ They had what they thought was airborne, human-killing Ebola virus out in Reston
 Well, it's a military mentality that's, you know, been perpetuated since the beginning of the Cold War, maybe even before that. They regard us as not needing to know, and it's manifested itself in a lot of different ways over the years.
 
 [00:42:14] Art Bell:  
-Well, you know, in in some ways I understand that. I mean, in other words, even though the Cold War is supposedly over, it's not exactly, and we are developing new aircraft. And how do you react if I were to say, well, we've got to have an area like Area 51 or an area like it, someplace where we do our secret testing? How do you react to a statement like that?
+Well, you know, in some ways I understand that. I mean, in other words, even though the Cold War is supposedly over, it's not exactly, and we are developing new aircraft. And how do you react if I were to say, well, we've got to have an area like Area 51 or an area like it, someplace where we do our secret testing? How do you react to a statement like that?
 
 [00:42:38] George Knapp:  
 Well, I agree completely. I mean, I think most of the work that's done out at Area 51 is is valuable and important to national security, and they do need an area like that. But I think they could acknowledge the existence of the base. I mean, so you know, their denial in federal court that that they even have a name for the base is patently ridiculous.
@@ -511,7 +511,7 @@ And he began to get a hum at night that was vibrating his entire house. That was
 [00:49:28] George Knapp:  
 I sure have. I think the most famous one is in the Taos, New Mexico region. It's been going on for a couple of years. Some residents can't hear it, and they think the other ones who are hearing it are crazy. But it's been detected using scientific equipment, and the military, of course, denies having any knowledge of what's causing it. But it keeps going on, and it drives people crazy.
 
-The same thing was occurring at the same time in the southern Utah area when I went up there to do these recent reports about the mystery booms. Some people were not hearing the booms, but they were hearing this underground hum, and it it kept them awake at night. They they couldn't sleep. And and your area is the third one I've been hearing it about.
+The same thing was occurring at the same time in the southern Utah area when I went up there to do these recent reports about the mystery booms. Some people were not hearing the booms, but they were hearing this underground hum, and it it kept them awake at night. They couldn't sleep. And and your area is the third one I've been hearing it about.
 
 [00:50:07] Art Bell:  
 So then, what do you think? Something- the hum, something underground, obviously, or-
@@ -696,7 +696,7 @@ And I didn't- I told my son. I said, "I'm not going to call the police. What for
 All right. Well, it's a good question, George. How many people who see things like this do you think report them? Percentage-wise, I wonder how many actually get reported to any agency.
 
 [01:02:53] George Knapp:  
-I have I have statistics on that. You know, it's a it's an odd dichotomy. 90% of UFO sightings are misidentifications of explainable phenomena, but it's also true that nine out of ten sightings aren't reported at all, and it's easy to understand why. If you call the police in in almost any town, and I'm a big fan of police, but if you call the police, they'll keep you on the line long enough to find out if you're crazy. But they don't take the report seriously.
+I have I have statistics on that. You know, it's a it's an odd dichotomy. 90% of UFO sightings are misidentifications of explainable phenomena, but it's also true that nine out of ten sightings aren't reported at all, and it's easy to understand why. If you call the police in almost any town, and I'm a big fan of police, but if you call the police, they'll keep you on the line long enough to find out if you're crazy. But they don't take the report seriously.
 
 The same is true of the military. If you call a base like Nellis, they say we're not interested. They'll even give out a UFO hotline number to send send people down the road. It's interesting that Nellis here in Nevada has never had a UFO sighting, according to a spokesperson that I interviewed.
 
@@ -807,7 +807,7 @@ It seems to me, especially within the last 10 years, like we've almost been in a
 [01:06:36] George Knapp:  
 Well, I'd agree with you, and Art and I discussed it a little bit earlier. That, whether or not there really is a program like that, it sure seems like it.
 
-And and you know, the more research I've done into this, is the more sympathetic I become to the government's position. I mean, I don't appreciate some of the tactics that they've used over the years, but it could very well be they're in in possession of some really sensitive information about a phenomenon that that really would disrupt society, that would really shake us right to our bones, our roots, or whatever, and and they don't know what to do with it.
+And and you know, the more research I've done into this, is the more sympathetic I become to the government's position. I mean, I don't appreciate some of the tactics that they've used over the years, but it could very well be they're in possession of some really sensitive information about a phenomenon that that really would disrupt society, that would really shake us right to our bones, our roots, or whatever, and and they don't know what to do with it.
 
 [01:07:07] Art Bell:  
 You would think this would be a matter of gigantic international contention. In other words, if there are weapons possibilities in the technology, and you have to imagine there would be a big race between the U.S. and any other power to get hold of and develop that technology.
@@ -845,7 +845,7 @@ Well, we are.
 Apparently so. Are you there? Well, I guess not. Let's try it over here. West of the Rockies, you're on the air. Oh, oh, oh, George, this- we're not having trouble. This is my fault. It's my fault. Is there anybody on the West of the Rockies line? Hello.
 
 [01:08:48] Caller 6:  
-Hi. Yes. Hi, Art and George. I was wondering, have you ever made a connection between UFO sightings and like nature occurrences that have been happening lately, like large hail falling and floods and and psychic predictions that they say that there's going to be a lot of changes in in the United States and around the world?
+Hi. Yes. Hi, Art and George. I was wondering, have you ever made a connection between UFO sightings and like nature occurrences that have been happening lately, like large hail falling and floods and and psychic predictions that they say that there's going to be a lot of changes in the United States and around the world?
 
 [01:09:07] Art Bell:  
 Yeah, I'm really glad you asked. George, I know everybody always talks about it, does nothing about it, but the weather this year is arguably stranger than it ever has been. Giant reports of hail everywhere, high winds. We've had them here in the desert. We get high winds, but I mean, it's been a crazy year.

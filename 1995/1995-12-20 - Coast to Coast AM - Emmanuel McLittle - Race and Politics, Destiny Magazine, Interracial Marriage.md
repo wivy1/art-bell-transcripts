@@ -167,7 +167,7 @@ Yes, they are.
 Why?
 
 [00:19:14] Emmanuel McLittle:  
-I think they're getting worse because we we worked too hard to heal the wound, and the effort that we took to heal the wound actually tore it open again. And there is a little bit of a little concept that says that there is a point in which one individual or a group of people, a race of people, has to overlook those injuries and harms that took place to them collectively at some time in the past. And for blacks, that did not happen. There is a sense in America that blacks have to get back, that we have to have some kind of reparations, that we have to be arrogant and angry and hostile towards the descendants of white people who mistreated us. And so, instead of taking the route that says, in reality, that there is history in the human race where everybody has been somebody else's slave, and that at some point the getting back has to stop, and there has to be a leveling out of those feelings that demand revenge. You see, and so now we are in a place and a political position where we can demand reparations. We can demand a right to be racist ourselves. We can demand that you accept our harshness and our anger and our hostility, and and in that state of mind.
+I think they're getting worse because we worked too hard to heal the wound, and the effort that we took to heal the wound actually tore it open again. And there is a little bit of a little concept that says that there is a point in which one individual or a group of people, a race of people, has to overlook those injuries and harms that took place to them collectively at some time in the past. And for blacks, that did not happen. There is a sense in America that blacks have to get back, that we have to have some kind of reparations, that we have to be arrogant and angry and hostile towards the descendants of white people who mistreated us. And so, instead of taking the route that says, in reality, that there is history in the human race where everybody has been somebody else's slave, and that at some point the getting back has to stop, and there has to be a leveling out of those feelings that demand revenge. You see, and so now we are in a place and a political position where we can demand reparations. We can demand a right to be racist ourselves. We can demand that you accept our harshness and our anger and our hostility, and and in that state of mind.
 
 [00:20:59] Art Bell:  
 All right, this
@@ -353,7 +353,7 @@ Yes, because to black women, it represents abandonment. If that man and I disagr
 Now you think that was a big part of the huge
 
 [00:39:49] Emmanuel McLittle:  
-Factor. In other words, she should have never been with him. And nobody knows how O.J. Simpson and his wife got together. But the story is, she chased him. She she demanded to have him. She took him away from his beautiful black wife and family. You see, and this is the kind of thing that you you cannot get an individual to speak about in an honest sense.
+Factor. In other words, she should have never been with him. And nobody knows how O.J. Simpson and his wife got together. But the story is, she chased him. She demanded to have him. She took him away from his beautiful black wife and family. You see, and this is the kind of thing that you you cannot get an individual to speak about in an honest sense.
 
 [00:40:16] Art Bell:  
 Well, I would say okay, but that happens in the white community. I mean, a lot of wives out there who have had their husbands taken away by members of the same sex.
@@ -494,7 +494,7 @@ That's right.
 There are many, many intelligent people who see quite clearly that it is healthy for black children to have parents who look like them. There is something wrong when men and women of the same race take years to sort through some of the physical things that impede men from loving women's soul. It is compounded when the races are also different. Because I tell you quite honestly, from having sat in the room with hundreds of couples, mixed couples generally are extremely more sexual, and there is a lot of psychological sex embodied in the decision in the decision to interracially marry. And sex is already a problem between men and women, because as fast as he can, a man has to learn for himself, for his wife, and for his children to learn to love his wife's soul and not her body. And any honest woman, I agree, will tell you that.
 
 [00:54:41] Art Bell:  
-No, I agree with you. I'm just saying, and I'll repeat what I said last hour, and then we'll get to phones because a lot of people want to talk to you. But we both realize that most marriages begin with a mainly sexual or passionate attraction. Then, after months or years pass, one of two things happens: either they find their differences are irreconcilable, and the original sexual attraction is gone, or they they fall in a deeper, more mature love and understanding of each other. That you
+No, I agree with you. I'm just saying, and I'll repeat what I said last hour, and then we'll get to phones because a lot of people want to talk to you. But we both realize that most marriages begin with a mainly sexual or passionate attraction. Then, after months or years pass, one of two things happens: either they find their differences are irreconcilable, and the original sexual attraction is gone, or they fall in a deeper, more mature love and understanding of each other. That you
 
 [00:55:16] Emmanuel McLittle:  
 Know, one again.
@@ -2442,7 +2442,7 @@ And I admire what Emanuel is saying greatly. And my comment would be: Would you 
 Yes.
 
 [02:50:18] Caller 21:  
-And they they can't get their understanding is clouded by what they receive, so that there's so much more to understand, so much beyond what we see and hear.
+And they can't get their understanding is clouded by what they receive, so that there's so much more to understand, so much beyond what we see and hear.
 
 [02:50:29] Emmanuel McLittle:  
 Right.
@@ -2508,7 +2508,7 @@ Because you're I I I'm interpreting you. Do you hear him coming from Emanuel?
 Let let let him finish.
 
 [02:52:28] Caller 22:  
-I'm interpreting this as you coming from a spiritual and a more deep inner self. You need to involve yourself in in self-reflection. There's several levels that you seem to be talking on, and one is self-reflection and doing things on your own and and taking on responsibility for your place in the world. And it seems that every everyone needs to understand that we we are all connected in some way in in life. And
+I'm interpreting this as you coming from a spiritual and a more deep inner self. You need to involve yourself in in self-reflection. There's several levels that you seem to be talking on, and one is self-reflection and doing things on your own and and taking on responsibility for your place in the world. And it seems that every everyone needs to understand that we are all connected in some way in in life. And
 
 [02:53:03] Emmanuel McLittle:  
 One of the biggies, one of the biggies, sir, pardon me. One of the biggies is facing the pain.

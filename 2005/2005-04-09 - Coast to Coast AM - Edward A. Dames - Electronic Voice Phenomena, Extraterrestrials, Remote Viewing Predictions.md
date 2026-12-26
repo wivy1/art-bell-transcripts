@@ -1471,7 +1471,7 @@ That'd be a big job. Hold on, Ed. We're here at the top of the hour. I'm Art Bel
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:13:35] Art Bell:  
-You know, I I saw Mars Attacks. The opportunity to participate in a CE3 event might be all right, but I'm not sure it's a good idea for somebody from Pahrump. Is once again Major Ed Dames. Ed, welcome back. I want you to get a plug in for your website and anything else you want to plug. We do that for all our guests as a sort of a thank you for coming on, I know. I guess it's learn... `www.learnRV.com`, and the RV is in capitals. Is that right?
+You know, I saw Mars Attacks. The opportunity to participate in a CE3 event might be all right, but I'm not sure it's a good idea for somebody from Pahrump. Is once again Major Ed Dames. Ed, welcome back. I want you to get a plug in for your website and anything else you want to plug. We do that for all our guests as a sort of a thank you for coming on, I know. I guess it's learn... `www.learnRV.com`, and the RV is in capitals. Is that right?
 
 [02:14:24] Edward A. Dames:  
 It doesn't matter.
@@ -1860,7 +1860,7 @@ Similar to a spacecraft. This is back before they even had much as a hammer. So 
 All right. Would we recognize extraterrestrial life if it was very alien? Obviously, we would. Otherwise, it's a good question. Ed.
 
 [02:41:42] Edward A. Dames:  
-Well, if if they're non-humanoid, we're gonna and and they they have weapons, we'll certainly recognize them.
+Well, if if they're non-humanoid, we're gonna and and they have weapons, we'll certainly recognize them.
 
 [02:41:49] Art Bell:  
 Mm-hmm. Oh yes. All right. And on the second question, have you? It is a curious question since you've left the employ of government, Ed, have you ever been harassed by the government?

@@ -1003,7 +1003,7 @@ Well, we've got a whole different situation on our hands. If that's true,
 Yeah. So I don't know how this is going to turn out. It's almost like you know, what are we going to do? Just sit out here and and wait for them? But they don't want it to be another Waco.
 
 [00:58:46] Art Bell:  
-No, and I don't either. Thank you very much for the call. Look, they they have not committed a capital crime or a potential capital crime at Waco. No matter how you feel about Waco, there were federal officers killed, people at the compound too. Here, nobody's been killed. There are children and women inside. However, however, if they are being forced to remain, then instead of a standoff, you really have a hostage situation, don't you? So that's going to change it. If this report is true, it's going to change it. And if the report came from Bo Grites, then I would be more inclined to believe it. Not because I'm a Bo Grites follower or fan necessarily, but because Bo Grites would tend, it seems to me, because of his own ideology, to not want to report such a thing. So it it gives it, in a sense, more credibility. And I. hope that it's not true. If it is, it really, really does change things. First time caller line, you're on the air. Hi.
+No, and I don't either. Thank you very much for the call. Look, they have not committed a capital crime or a potential capital crime at Waco. No matter how you feel about Waco, there were federal officers killed, people at the compound too. Here, nobody's been killed. There are children and women inside. However, however, if they are being forced to remain, then instead of a standoff, you really have a hostage situation, don't you? So that's going to change it. If this report is true, it's going to change it. And if the report came from Bo Grites, then I would be more inclined to believe it. Not because I'm a Bo Grites follower or fan necessarily, but because Bo Grites would tend, it seems to me, because of his own ideology, to not want to report such a thing. So it it gives it, in a sense, more credibility. And I. hope that it's not true. If it is, it really, really does change things. First time caller line, you're on the air. Hi.
 
 [01:00:08] Caller 15 (Laurie):  
 Hi, Art.
@@ -1360,7 +1360,7 @@ No, our look, sir. Look, look. There's no question about it. Our laws with regar
 Yeah.
 
 [01:15:20] Art Bell:  
-Only it's not mild. It's not a lie. It's really bad. It really ruins lives. But they they go ahead and they try it because lied to once, probably lied to twice in their opinion.
+Only it's not mild. It's not a lie. It's really bad. It really ruins lives. But they go ahead and they try it because lied to once, probably lied to twice in their opinion.
 
 [01:15:31] Caller 20:  
 You know how the drug the outgoing drug czar made the comments about Adidas putting out a shoe called the Hemp, and he was saying, "Oh, it's sending the wrong message to the children of America." I guess he forgot about Coca Cola and opium perfume, and all of those products. You know, I really think that as a drug, it's probably one of the safest drugs known to man. And there's more medicines that can be made out of it.
@@ -1791,7 +1791,7 @@ Are you sure it's not Area 51? Yeah, the quickening. Have you you ever watched H
 You know I really have not. I'm of course aware of it.
 
 [01:39:40] Caller 26 (War Dancer 492):  
-Oh, okay. So they they have a quickening in there. Plus they said quickening also on interviews vampire.
+Oh, okay. So they have a quickening in there. Plus they said quickening also on interviews vampire.
 
 [01:39:45] Art Bell:  
 Oh yes, that's right. Well, it's been in many things, I guess, and I just finally sort of personally coined the term because I didn't have any better way to explain it. I just didn't have any better way to explain it, folks. What's going on? The really truly pathetic condition of society, children killing children, the financial situation that we're all in right now, and where we're headed with that, the political situation, the way it has deteriorated. I finally just attached that name to it, and it seemed to kind of stick. Not that I was the first to use it because I wasn't. I'm sure it's me, you know, Highlander used it. I am told and others. Wildcard line, you're on the air. Good morning.
@@ -2094,7 +2094,7 @@ Well, it's happened at several places. The lab guys that come from well, it used
 Uh huh.
 
 [01:54:25] Caller 31:  
-But they they don't talk to us. I'm just a regular technician. They they talk among themselves, and they
+But they don't talk to us. I'm just a regular technician. They talk among themselves, and they
 
 [01:54:30] Art Bell:  
 Well, you hear you you've heard the rumors, huh?
@@ -2106,7 +2106,7 @@ Yeah, they they have they've tried like crazy to get this thing figured out befo
 Oh, that's a hell of a story.
 
 [01:54:44] Caller 31:  
-That's one of the thing. One of the reasons why they're putting a big cellular network all around Atlanta because they don't have these artificial intelligence things in in the cellular system yet. But the regular phone system could just die dead in a doornail if this sucker, excuse me, if it gets conscious and starts doing things on its own again, it's you know already killed a couple systems in a couple other cities.
+That's one of the thing. One of the reasons why they're putting a big cellular network all around Atlanta because they don't have these artificial intelligence things in the cellular system yet. But the regular phone system could just die dead in a doornail if this sucker, excuse me, if it gets conscious and starts doing things on its own again, it's you know already killed a couple systems in a couple other cities.
 
 [01:55:09] Art Bell:  
 All right, sir, I appreciate the comment. Believe me, and what you have raised is absolutely been a point of fascination for me forever. As we get faster and faster processors, as we get so much memory available, it is in fact, I believe, possible one day that the processing speed, and I have no idea how far they've gone. I mean, they're beyond the craze. But one day, a machine may assume what we recognize as consciousness, which I believe is self-awareness and decision making, without without input, without additional input. So I don't rule out such a thing as possible. At what speed? With what kind of storage? would such a thing occur? I don't have the slightest idea. Could it already have occurred? Yes. Would the technicians tending such a machine have the you know what scared out of them? Yes, I would imagine so. And would they try to stop it? Yes, I would think so because you want to be in command. Man wants to be in command of machines, not the other way around. On my alien immortal line, you're on the air.

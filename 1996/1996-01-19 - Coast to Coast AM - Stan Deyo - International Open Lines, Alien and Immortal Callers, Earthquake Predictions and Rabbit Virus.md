@@ -1268,7 +1268,7 @@ Well, that's a good question. That about then it occurred to somebody to look at
 Right.
 
 [01:26:34] Caller 10 (John):  
-So they they tracked it back to the time that you know just before the because it would have passed over whatever it was first. You know, it's the first thing in our array, and it showed on the our starboard side a large metallic object. Well, at least you can't be sure it's metallic, but it was a strong echo. So you know it was either rock or metallic, and there are no rocks there. And this thing, this side scan sonar throws a signal out sideways on both sides. Right. It doesn't show anything directly underneath.
+So they tracked it back to the time that you know just before the because it would have passed over whatever it was first. You know, it's the first thing in our array, and it showed on the our starboard side a large metallic object. Well, at least you can't be sure it's metallic, but it was a strong echo. So you know it was either rock or metallic, and there are no rocks there. And this thing, this side scan sonar throws a signal out sideways on both sides. Right. It doesn't show anything directly underneath.
 
 [01:27:12] Art Bell:  
 I understand.
@@ -1286,7 +1286,7 @@ Yeah, I would. You know, it would be in the class of a VLCC, a very large crude 
 All right, I've got to move on here, but I want to know how did you lose it or how did it disappear or?
 
 [01:27:59] Caller 10 (John):  
-Well, it the the target remained on the radar for about 20 minutes as we were you know continuing to track west and then it just you know faded out or disappeared. I don't know whether the thing submerged or went off somewhere, but in any case, we didn't pick it up on the radar. And you know we turn around and go back and and we we do a sort of zigzag transect all along that area, and we didn't encounter anything like that again.
+Well, it the the target remained on the radar for about 20 minutes as we were you know continuing to track west and then it just you know faded out or disappeared. I don't know whether the thing submerged or went off somewhere, but in any case, we didn't pick it up on the radar. And you know we turn around and go back and and we do a sort of zigzag transect all along that area, and we didn't encounter anything like that again.
 
 [01:28:30] Art Bell:  
 Well, sounds
@@ -2570,7 +2570,7 @@ Well, no, I never thought about it until you start talking about immortal.
 Oh, come on, now! I mean, after all those years, and she still looks the same. How could you not think about it?
 
 [02:27:00] Caller 20:  
-Well, the only time I thought about it, we we would go to carnival, you know, where they guess your weight and your age. She will always mystify him with her age, and I'm a big man, and I will always mystify him with my weight because I they guess me 185, I'm 210.
+Well, the only time I thought about it, we would go to carnival, you know, where they guess your weight and your age. She will always mystify him with her age, and I'm a big man, and I will always mystify him with my weight because I they guess me 185, I'm 210.
 
 [02:27:16] Art Bell:  
 All right, sir. Well, I appreciate the call. That's a that's kind of an intriguing story. I don't know why, but I believe it. See, there's something to this immortality business. I don't know what, but something to it. First, Noah, on our immortal slash alien line, you're on the air.
@@ -2958,7 +2958,7 @@ Well, okay, then why can't you answer the question? In other words, your stateme
 Yeah, but see, I don't really stay within the boundaries of this time. I travel to other boundaries of other times.
 
 [02:37:14] Art Bell:  
-Oh, so you really can't? You're saying you can't judge it in in what we measure in years.
+Oh, so you really can't? You're saying you can't judge it in what we measure in years.
 
 [02:37:24] Caller 24:  
 There is no time.
@@ -3069,7 +3069,7 @@ When?
 This afternoon at let's see, it was 10.4 degrees south and 78.8 degrees west, 35.7 kilometers.
 
 [02:43:10] Art Bell:  
-5.8. Well, it's not in in the predicted range of magnitude. Nevertheless.
+5.8. Well, it's not in the predicted range of magnitude. Nevertheless.
 
 [02:43:17] Caller 27 (Tim):  
 Nevertheless, it it bears listening. Watching.

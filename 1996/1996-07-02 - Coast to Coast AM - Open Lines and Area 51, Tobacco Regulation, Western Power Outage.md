@@ -1147,7 +1147,7 @@ Well, there's been studies that you know that people that stay up during these h
 Really?
 
 [01:24:22] Caller 20 (Italian Stallion):  
-Yes. I've been doing a lot of reading. I've heard this from other people that been studying sleep and REM sleep, and they say that we need certain types of ultraviolet rays during the day. We do need certain types of light that is good for us, and if we don't get out during the day and get those certain types of rays, this is a true fact that they they say that we live a shorter life, and that's kind of sad. So that's all I wanted to say.
+Yes. I've been doing a lot of reading. I've heard this from other people that been studying sleep and REM sleep, and they say that we need certain types of ultraviolet rays during the day. We do need certain types of light that is good for us, and if we don't get out during the day and get those certain types of rays, this is a true fact that they say that we live a shorter life, and that's kind of sad. So that's all I wanted to say.
 
 [01:24:51] Art Bell:  
 All right, sir.
@@ -1481,7 +1481,7 @@ That's what everybody is saying.
 Ten and a half. I mean, I go pay it again and see it again five more times.
 
 [01:44:14] Art Bell:  
-Well, I'm sure they they would appreciate that.
+Well, I'm sure they would appreciate that.
 
 [01:44:16] Caller 27 (George):  
 Definitely. So I definitely recommend the film.
@@ -1875,7 +1875,7 @@ Yeah,
 I don't like the guy in there. So, but he's got something established, and he's got things going. And I don't believe a president can do a job in four years. I don't believe their task with the budget and everything can be done in four years. It's a big job.
 
 [01:59:09] Art Bell:  
-It is. There's no question about it. It is, and I'm very much the way you are, although I must admit, in in recent elections, I've usually figured out something to get a little excited about. In this particular election, I am totally unexcited.
+It is. There's no question about it. It is, and I'm very much the way you are, although I must admit, in recent elections, I've usually figured out something to get a little excited about. In this particular election, I am totally unexcited.
 
 [01:59:26] Caller 34 (Raynard):  
 Right, right. I have been in for quite a while.
@@ -2298,7 +2298,7 @@ That might not have otherwise, you know, been turned to that. Secondly, the Vipe
 Yes,
 
 [02:15:57] Caller 42 (Max):  
-They totally they on the news today they went through and they they profiled like each of the you know the members and they're all like the biggest white trash losers that you can ever find.
+They totally they on the news today they went through and they profiled like each of the you know the members and they're all like the biggest white trash losers that you can ever find.
 
 [02:16:13] Art Bell:  
 Not not really warm and fuzzy guys.

@@ -251,7 +251,7 @@ Yeah.
 What is your source?
 
 [00:27:00] Caller 3:  
-My source is the current knowledge about genetics. What what I'm not you you would have to go into more detail about the study that you're referring to. When you when you're looking at like individual strands of DNA, that might be true. But when you look at DNA in in in living cells, that's definitely not true. DNA is a self-correcting mechanism. In in fact, there in many different ways. It is, for instance,
+My source is the current knowledge about genetics. What what I'm not you you would have to go into more detail about the study that you're referring to. When you when you're looking at like individual strands of DNA, that might be true. But when you look at DNA in living cells, that's definitely not true. DNA is a self-correcting mechanism. In fact, there in many different ways. It is, for instance,
 
 [00:27:33] Art Bell:  
 Give me one example.
@@ -1302,7 +1302,7 @@ And I, I had been afraid to tell anybody because I didn't want to think I had go
 Oh, you can tell me.
 
 [01:24:29] Caller 18:  
-All right. I got prepared for bed and I went to bed and I woke up and I was in in something. You know, I didn't know what it was at that time.
+All right. I got prepared for bed and I went to bed and I woke up and I was in something. You know, I didn't know what it was at that time.
 
 [01:24:42] Art Bell:  
 A ship.
@@ -1658,7 +1658,7 @@ There was no big explosion on film.
 Yeah.
 
 [01:33:35] Art Bell:  
-Nah. Well, they they had burning debris in the water. That's the only film I saw.
+Nah. Well, they had burning debris in the water. That's the only film I saw.
 
 [01:33:41] Caller 22 (Jim):  
 Well, there was another film on there that that showed the explosion, and you could see you could you could see the flicker.
@@ -2024,7 +2024,7 @@ Yes.
 And I thought that was just an incredible show. I just had this what if, what if the pyramid? Well, he kind of hinted on it a little bit. Was like a giant puzzle that is slowly setting itself into place, and as it sets itself into place, it releases some sort of wisdom as it does naturally.
 
 [01:49:38] Art Bell:  
-Well, I think that's exactly what Graham was suggesting, in his own way, that it is doing that. That that we are close to the time when we are supposed to acquire that knowledge. I'm not sure we're ready for it right now, but on the other hand, maybe we we need it to continue to survive.
+Well, I think that's exactly what Graham was suggesting, in his own way, that it is doing that. That that we are close to the time when we are supposed to acquire that knowledge. I'm not sure we're ready for it right now, but on the other hand, maybe we need it to continue to survive.
 
 [01:49:58] Caller 27 (Dylan):  
 Mm-hmm. It just seems to me, also at the time, there's a large, like, conscious awakening taking place too.
@@ -2512,7 +2512,7 @@ Yeah,
 They're the victims. The people that are gone, they're gone.
 
 [02:07:33] Caller 33:  
-Yeah, well, you know, and the other thing is, is he was having a news conference and they broadcasted on CNN, and he was just being so thankful to the governor and appreciative for all he had done. And then someone was there from the Port Authority, and I was just amazed at what he said. He said, first of all, you know, the Port Authority is great. No airport in in the world has ever had to deal with something this major. That's right. I think of the folks at Dallas Fort Worth Airport that in the late '80s had two crashes on their on their airport within a year or so. But then he said he was just complimenting them on the wonderful job they have done, and I think that may be a little premature because certainly a bomb may have been on an airplane that left a Port Authority-controlled airport. I I just think that he needs to quiet down a little bit on the issue.
+Yeah, well, you know, and the other thing is, is he was having a news conference and they broadcasted on CNN, and he was just being so thankful to the governor and appreciative for all he had done. And then someone was there from the Port Authority, and I was just amazed at what he said. He said, first of all, you know, the Port Authority is great. No airport in the world has ever had to deal with something this major. That's right. I think of the folks at Dallas Fort Worth Airport that in the late '80s had two crashes on their on their airport within a year or so. But then he said he was just complimenting them on the wonderful job they have done, and I think that may be a little premature because certainly a bomb may have been on an airplane that left a Port Authority-controlled airport. I I just think that he needs to quiet down a little bit on the issue.
 
 [02:08:24] Art Bell:  
 Chill out a little bit, huh?
@@ -3036,7 +3036,7 @@ I'm in a Jeep club that that explores the desert, and ten years ago, we set out 
 Right.
 
 [02:26:27] Caller 42 (Mike):  
-And that is where the Manson family was last captured, and we used Bugliosi's book, Bugliosi's book, *Helter Skelter* to locate the ranch, which was treacherous in getting there. And I truly believe that very few people have been there. We we got to within a mile or so, and we came across a crude, hand painted sign saying, "Trespassers will be shot and are not welcome."
+And that is where the Manson family was last captured, and we used Bugliosi's book, Bugliosi's book, *Helter Skelter* to locate the ranch, which was treacherous in getting there. And I truly believe that very few people have been there. We got to within a mile or so, and we came across a crude, hand painted sign saying, "Trespassers will be shot and are not welcome."
 
 [02:26:56] Art Bell:  
 Mm-hmm.
@@ -3603,7 +3603,7 @@ Okay. Let's get right to it.
 Okay.
 
 [02:51:06] Caller 48:  
-I called you about six weeks ago, and I was trying to tell you about this thing they had on Discovery Channel, where they were showing their promos, and they showed the landing of the moon, and I could see the two domes. The very next day, they pulled that commercial off. Okay. Well, they they must have heard you. They heard us. Okay. On the twelve monkeys. Yes. Okay. At the very end.
+I called you about six weeks ago, and I was trying to tell you about this thing they had on Discovery Channel, where they were showing their promos, and they showed the landing of the moon, and I could see the two domes. The very next day, they pulled that commercial off. Okay. Well, they must have heard you. They heard us. Okay. On the twelve monkeys. Yes. Okay. At the very end.
 
 [02:51:35] Art Bell:  
 Now, don't you dare! I'm not going to give it away.

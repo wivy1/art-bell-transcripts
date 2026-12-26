@@ -365,7 +365,7 @@ Absolutely, and and we are, I believe, already beginning to witness these change
 Yeah.
 
 [00:42:51] Robert Morning Sky:  
-And I believe that many, many things are going to be happening-not just the earth changes that everyone is is talking about and making predictions about, but also changes in in mankind itself. There will be a speeding up of events and biological processes. One of the things I've suggested this last year on the tour is that women will find that their monthly cycles will shorten. They're going to find that the the what the pregnancy stages are going to quicken. I am going to also suggest that we're going find some anomalous changes in the actual birth of children. We have already, for example, on the reservation, begun to witness the birth of children with six fingers, with six toes. These are not a just a useless appendage, but a fully functioning, unrecognizable sixth finger.
+And I believe that many, many things are going to be happening-not just the earth changes that everyone is is talking about and making predictions about, but also changes in mankind itself. There will be a speeding up of events and biological processes. One of the things I've suggested this last year on the tour is that women will find that their monthly cycles will shorten. They're going to find that the the what the pregnancy stages are going to quicken. I am going to also suggest that we're going find some anomalous changes in the actual birth of children. We have already, for example, on the reservation, begun to witness the birth of children with six fingers, with six toes. These are not a just a useless appendage, but a fully functioning, unrecognizable sixth finger.
 
 [00:43:53] Art Bell:  
 And you're giving me a lot of news here. I've not heard a word about this. Where has this begun to occur?
@@ -569,7 +569,7 @@ All right, let me get your reaction to that, Robert. That is, of course, a devou
 With a great deal of respect, and again to this gentleman, I did not hear his name. I absolutely respect his position and his words, and what it is that he wishes to believe in. I have no problem with that. I can only hope that that I am accorded and that you are accorded the same privileges. The wonder of particularly this country is that it should be tolerant of all beliefs, and so I cannot begin to portray this gentleman's belief systems as inaccurate or wrong.
 
 [01:02:31] Art Bell:  
-It's interesting, Robert. Our nation constitutionally absolutely respects all of these different belief systems and allows for them and protects them, as a matter of fact. But the individual religions don't, nor do they have to, and and so they they are very narrow and very structured. And if you are not within those particular bounds, you're not going to be respected. And he did it politely.
+It's interesting, Robert. Our nation constitutionally absolutely respects all of these different belief systems and allows for them and protects them, as a matter of fact. But the individual religions don't, nor do they have to, and and so they are very narrow and very structured. And if you are not within those particular bounds, you're not going to be respected. And he did it politely.
 
 [01:03:01] Robert Morning Sky:  
 Yeah, absolutely. And I've got to say that there are elders on the reservation that have scolded me in a much more colorful and dramatic fashion. So I thank the gentleman for you know the way that he put it. But you know, again, as I said, I respect his position, and I hope that he allows us to express our position.
@@ -656,7 +656,7 @@ Oh no, that that is again part of the very basic existence daily. Mother Earth i
 That's what I was going to ask you if you were to describe Mother Earth's present attitude. Well, you just did. She, you would say, she is in pain.
 
 [01:08:18] Robert Morning Sky:  
-Oh, she's in in great pain. She is shivering. She is shaking. And I hope, as part of the answer to the lady just a moment ago, that we need to take care of Mother Earth because, in fact, we are dependent on her. The light switch is not anywhere near as crucial as the fresh air and the water. We have a legend from long ago that says that the Great Spirit converted the most beautiful woman in the universe, and he changed her into Mother Earth. She, her hair became the grass, her blood became the rivers, her bones became the very stones themselves, and we are all descended and born of Mother Earth, and we need to take care of her as we take care of our own mothers, our own grandmothers, our daughters, and our wives, and it's absolutely vital. One of the answers to the previous question was: we have to be aware that Mother Earth is in pain.
+Oh, she's in great pain. She is shivering. She is shaking. And I hope, as part of the answer to the lady just a moment ago, that we need to take care of Mother Earth because, in fact, we are dependent on her. The light switch is not anywhere near as crucial as the fresh air and the water. We have a legend from long ago that says that the Great Spirit converted the most beautiful woman in the universe, and he changed her into Mother Earth. She, her hair became the grass, her blood became the rivers, her bones became the very stones themselves, and we are all descended and born of Mother Earth, and we need to take care of her as we take care of our own mothers, our own grandmothers, our daughters, and our wives, and it's absolutely vital. One of the answers to the previous question was: we have to be aware that Mother Earth is in pain.
 
 [01:09:08] Art Bell:  
 Robert, I don't know where I got it. It just came from inside. But you said something a little while ago that stood the hair up on the back of my neck. You said we're on a downhill slide. I have said when I refer to the quickening that we have passed the point of no return, and to me that personally does not mean that the world is going to end. I keep saying it so people understand it, but it means to me that we are going to go on to whatever is next, and there is going to be a change, and that it seems to me, or at least I guess I've concluded that it is unavoidable.
@@ -719,7 +719,7 @@ Well, thank you very much, sir, for the opportunity. One, let me plug Art Bell a
 I I'm honored. I'm very, very honored.
 
 [01:19:17] Robert Morning Sky:  
-I will for again the rest of this year for me until February 1st. I have *The Terra Papers*, which is the essentially the summation of the research on the history of mankind, the hidden history of mankind. We are releasing next week in Los Angeles the report on Hale-Bopp and the Santilli Glass, the decipherment. People who would be interested in in reaching us in my retirement phase, I hope to be able, should the interest be there, to take people on vision quests and to take them on expeditions into the canyons to show them some of the data that we use to put out our books. They can reach me at. I have a phone number area code 602-996-6324, and our fax number is area code 602-953-0129. And I invite those who live in Los Angeles, my last appearance will in Los Angeles area next weekend. In Seattle, I'll be there the last weekend in January. And then my very very final appearance, I intend to powwow and dance madly. Will be in Austin, Texas, the second weekend of February. And
+I will for again the rest of this year for me until February 1st. I have *The Terra Papers*, which is the essentially the summation of the research on the history of mankind, the hidden history of mankind. We are releasing next week in Los Angeles the report on Hale-Bopp and the Santilli Glass, the decipherment. People who would be interested in reaching us in my retirement phase, I hope to be able, should the interest be there, to take people on vision quests and to take them on expeditions into the canyons to show them some of the data that we use to put out our books. They can reach me at. I have a phone number area code 602-996-6324, and our fax number is area code 602-953-0129. And I invite those who live in Los Angeles, my last appearance will in Los Angeles area next weekend. In Seattle, I'll be there the last weekend in January. And then my very very final appearance, I intend to powwow and dance madly. Will be in Austin, Texas, the second weekend of February. And
 
 [01:20:34] Art Bell:  
 Well, you are heard in all of the areas you just spoke of.
@@ -785,7 +785,7 @@ Well, absolutely. You know, Art Bell continues to amaze me because he has antici
 Ah yes.
 
 [01:24:48] Robert Morning Sky:  
-And I know this is going to sound, but at the end of January, my appearance in Seattle, I have invited Busty Taylor, who will be flying in from England. We will be presenting a two-day workshop, and we're going to compare the petroglyphs with crop circles, and we will compare them to the Santilli hieroglyphs on that alien autopsy tape. So, Art, you've done it again. You've anticipated precisely what we want to do at the end of the month in in Seattle. So, should anyone be interested in a comparison of petroglyphs, crop circles, and the Santilli hieroglyphs, if they can at all do it, we will be there in Seattle at the end of January doing just that.
+And I know this is going to sound, but at the end of January, my appearance in Seattle, I have invited Busty Taylor, who will be flying in from England. We will be presenting a two-day workshop, and we're going to compare the petroglyphs with crop circles, and we will compare them to the Santilli hieroglyphs on that alien autopsy tape. So, Art, you've done it again. You've anticipated precisely what we want to do at the end of the month in Seattle. So, should anyone be interested in a comparison of petroglyphs, crop circles, and the Santilli hieroglyphs, if they can at all do it, we will be there in Seattle at the end of January doing just that.
 
 [01:25:28] Art Bell:  
 Very good. East of the Rockies, Your turn with Robert Morning Sky. Hello.
@@ -1131,7 +1131,7 @@ Would it be possible for me to mention the L.A. conference? I just received a fa
 Yes, you may mention it. Go ahead.
 
 [01:46:01] Robert Morning Sky:  
-They're in in Los Angeles next weekend. We will be putting on a two-day intensive. I don't want to spend time other than to give the phone number, if I might.
+They're in Los Angeles next weekend. We will be putting on a two-day intensive. I don't want to spend time other than to give the phone number, if I might.
 
 [01:46:09] Art Bell:  
 Go ahead.

@@ -128,7 +128,7 @@ So you raise more money.
 So we raise more money and continue the research with which virtually went on for about two years, still getting reports of stuff that we couldn't match for any terrestrial animal. So we had to go further with this.
 
 [00:13:00] Art Bell:  
-Yeah, I think by now anybody would have declared, "Hey, we've got something biological, not from this Earth." I mean, once you had DNA, would seem to be would seem to be and stand by, folks, because there's more to this, a pretty conclusive hunk of evidence. If you if you get DNA, but it's not human or not known DNA, you've got it. I I would think, but maybe not.
+Yeah, I think by now anybody would have declared, "Hey, we've got something biological, not from this Earth." I mean, once you had DNA, would seem to be would seem to be and stand by, folks, because there's more to this, a pretty conclusive hunk of evidence. If you if you get DNA, but it's not human or not known DNA, you've got it. I would think, but maybe not.
 
 [00:13:27] Roger Leir:  
 Well, as I said, you know, the temptation was there to you know really toot the horn about this and to
@@ -191,7 +191,7 @@ So that's the way science works. And if you would stick with the science, I thin
 And so, what what happened?
 
 [00:17:38] Roger Leir:  
-So we got some confirmatory data, and then as this was going on, the original genetic researcher kept working on the object along with these outside sources and developing new techniques and looking at this and looking at this piece of DNA and on and on and on. Then we sent it out to a third laboratory, which was doing some more work and a different aspect of the DNA, and we're looking at more, you know, primate things. You know, what could this be closest to, and so on and so on. So as this is going on, I mean, we are getting real close now to getting this first article in a peer-reviewed scientific journal. As a matter of fact, we had a big meeting in in Las Vegas at NIDS, and it was an all-day meeting. And believe me, I'm not ashamed to say that three quarters of the material presented at this meeting was way over my head. I am not a geneticist, and I don't have the background and expertise in this field.
+So we got some confirmatory data, and then as this was going on, the original genetic researcher kept working on the object along with these outside sources and developing new techniques and looking at this and looking at this piece of DNA and on and on and on. Then we sent it out to a third laboratory, which was doing some more work and a different aspect of the DNA, and we're looking at more, you know, primate things. You know, what could this be closest to, and so on and so on. So as this is going on, I mean, we are getting real close now to getting this first article in a peer-reviewed scientific journal. As a matter of fact, we had a big meeting in Las Vegas at NIDS, and it was an all-day meeting. And believe me, I'm not ashamed to say that three quarters of the material presented at this meeting was way over my head. I am not a geneticist, and I don't have the background and expertise in this field.
 
 [00:18:54] Art Bell:  
 Well, even when they go into courtrooms with genetic material, you mentioned the OJ trial. You know, they have to talk in numbers and they have to make very simple charts for people to try and understand. And even then, it goes right over the heads of a lot of the jurors. So it's tough.
@@ -368,7 +368,7 @@ Function is entirely theoretical, as far as I'm concerned. I mean, there's a num
 Boy, you know, you're not the first person to say that. Can you back that up with any science at all?
 
 [00:32:07] Roger Leir:  
-I I know that it's possible. I was talking to Colm Kelleher at NIDS. He thinks that we could do a study to look at old DNA versus new DNA, yes, possibly pinpoint it. All we need is the funds to do it. But you know, there's a large amount of books that are coming out now. The Millennium Children, the children.
+I know that it's possible. I was talking to Colm Kelleher at NIDS. He thinks that we could do a study to look at old DNA versus new DNA, yes, possibly pinpoint it. All we need is the funds to do it. But you know, there's a large amount of books that are coming out now. The Millennium Children, the children.
 
 [00:32:27] Art Bell:  
 I know. Oh, I know. Star Children. All
@@ -452,7 +452,7 @@ I think one of the things that's going on is, as we discussed with the kids, is 
 If you were aware, doctor, that you had an implant yourself, would you remove it or would you leave it and see what happened?
 
 [00:37:33] Roger Leir:  
-Oh, I I would have to give you a very biased answer on that because I mean, if someone asked me if you know a craft landed and I was waved aboard, would I go? Of course I'd go. The all fear would be outweighed by the scientific curiosity. You know, someone asked me probably if
+Oh, I would have to give you a very biased answer on that because I mean, if someone asked me if you know a craft landed and I was waved aboard, would I go? Of course I'd go. The all fear would be outweighed by the scientific curiosity. You know, someone asked me probably if
 
 [00:37:54] Art Bell:  
 Yes, I know. But your scientific curiosity, in the case of an implant you knew you had in yourself, could be, I guess, there's two two directions for that. On the one hand, you could take it out and try and examine it. On the other hand, you could leave it in and try and figure out what it was doing to you.
@@ -485,7 +485,7 @@ And was it moving after you got it?
 No.
 
 [00:39:30] Art Bell:  
-No. So I guess all of this is going to remain very mysterious and unsettling until we can. I I don't know how we move forward in this area, how we learn anything, but we've got to. It's too interesting. Where do you go? That's I guess the good question. Where where does your research go now?
+No. So I guess all of this is going to remain very mysterious and unsettling until we can. I don't know how we move forward in this area, how we learn anything, but we've got to. It's too interesting. Where do you go? That's I guess the good question. Where where does your research go now?
 
 [00:39:54] Roger Leir:  
 Well, we've got to raise the necessary funds so that we can keep the fires of scientific research going in the manner that we did with the Claw. The Claw should be a really good example of how academic science can be applied to phenomenology, ufology, or any other field that you want to investigate.
@@ -593,7 +593,7 @@ Okay,
 And it takes them that long to kind of release this these things.
 
 [00:48:04] Art Bell:  
-Well, I know they they probably feel like they have to have it in their desk drawer for a period of time to age it properly.
+Well, I know they probably feel like they have to have it in their desk drawer for a period of time to age it properly.
 
 [00:48:09] Richard C. Hoagland:  
 Yeah, it was taken on the 1-year anniversary, exactly on the 1-year anniversary of the arrival of the Mars Odyssey spacecraft at Mars. And these guys remember they're into dates and anniversaries.
@@ -1556,7 +1556,7 @@ Well, you you have to realize we have we actually have quite a mix here. It's ki
 Oh,
 
 [01:30:21] Michael Heiser:  
-Yeah, yeah, 2 years ago actually. Someone at the University of Wisconsin, the Parkside campus, heard our show, the one I did with you, almost two years ago now. And she told me that, "When I heard that show, I, I said, 'If I'm ever the head of this organization that I'm in now, I'm going to invite, you know, Mike Heiser to campus.'" And lo and behold, she became head of something called the Parkside Adult Student Alliance. And six or seven months ago, she sent me an email and invited me. And I thought that was great. You know, I accepted. But in the meantime, Richard and I started. We met over email, started corresponding a lot, and wound up in in Roswell. And we were sitting there at dinner the last night of Ancient of Days, and Richard said, " Boy, wouldn't it be nice if we had a sort of a university context to to sort of take this show on the road?" And I and I thought of her right away. So when I when I came back from Roswell, I got an email from her and actually called her on the phone. And her name's Donna. And I said, "Well, Donna, you know, I'd love to come. It's a wonderful offer, but what would you say to this idea?" And I said, "What if, what if we could get Richard C. Hoagland here and a few other people? And here's the issue, you know, the whole thing about intersecting religion with the, these questions." And she just, she, she went for it immediately.
+Yeah, yeah, 2 years ago actually. Someone at the University of Wisconsin, the Parkside campus, heard our show, the one I did with you, almost two years ago now. And she told me that, "When I heard that show, I, I said, 'If I'm ever the head of this organization that I'm in now, I'm going to invite, you know, Mike Heiser to campus.'" And lo and behold, she became head of something called the Parkside Adult Student Alliance. And six or seven months ago, she sent me an email and invited me. And I thought that was great. You know, I accepted. But in the meantime, Richard and I started. We met over email, started corresponding a lot, and wound up in Roswell. And we were sitting there at dinner the last night of Ancient of Days, and Richard said, " Boy, wouldn't it be nice if we had a sort of a university context to to sort of take this show on the road?" And I and I thought of her right away. So when I when I came back from Roswell, I got an email from her and actually called her on the phone. And her name's Donna. And I said, "Well, Donna, you know, I'd love to come. It's a wonderful offer, but what would you say to this idea?" And I said, "What if, what if we could get Richard C. Hoagland here and a few other people? And here's the issue, you know, the whole thing about intersecting religion with the, these questions." And she just, she, she went for it immediately.
 
 [01:31:45] Art Bell:  
 Well, she's a very smart lady. Yeah. Because this is, I think, the central core issue. We were discussing prior to your arrival the possibility that we've already been to Mars, for example. Not suggesting we have evidence that we have, but just you know perhaps perhaps so, and done in a clandestine way. Now why? And why don't we know about it? Well, because of this very reason we're about to discuss. I think it's a central core question that's going to have to be answered and resolved. But Mike, let me ask you just straight out: Do you think that there exists evidence of extraterrestrial presence, whether it's abductions or crop formations or other hard physical evidence, or maybe crashed aliens' bodies we still have from Roswell? In other words, do you think extraterrestrial presence is a reality?
@@ -1598,7 +1598,7 @@ Right. Well, here, here, like I've always come on the on the show and called mys
 Me too.
 
 [01:34:50] Michael Heiser:  
-Okay. But I think it's because again, I said how it's packaged, and let's divide that into points A and B. Part of the problem with the the need for packaging, even even bringing that up, is that people, in my estimation, have a superficial knowledge. Religious people have a superficial knowledge of theology and the Bible. I mean, they they don't really read very far into it and actually think very broadly,
+Okay. But I think it's because again, I said how it's packaged, and let's divide that into points A and B. Part of the problem with the the need for packaging, even even bringing that up, is that people, in my estimation, have a superficial knowledge. Religious people have a superficial knowledge of theology and the Bible. I mean, they don't really read very far into it and actually think very broadly,
 
 [01:35:15] Art Bell:  
 But we're not talking about how well you wish they were educated. We have to talk about what they do know,
@@ -2066,7 +2066,7 @@ But if if if people show up and and the tapes sell out and we can get other inst
 Well, it may be the first tier, really, because until this gets settled or dealt with in some way or another, it potentially is stopping everything. Richard, missions to Mars and a lot of other things that I can think about.
 
 [02:01:16] Michael Heiser:  
-I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We we do agree. I think in principle that hey, we want to know. We want the truth to be known. The people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right. It's on the one hand, you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in in his line of
+I think you know another thing we're trying to offer, just from my perspective, is that look, we're not we don't want to create the impression that Richard and I or anybody else on the panel agree in toto. We we do agree. I think in principle that hey, we want to know. We want the truth to be known. The people do have a right to know. From my side, it's I'm thinking. Look, you know this can theism can bear the weight of this. All right. It's on the one hand, you're correct, Art, that there will be a lot of people who will not bother to think. Well, welcome to the world of theology. I mean, this is this is just the way it is. You know, Richard's accustomed to uphill battles, trying to get people to think about these things. You know, in his line of
 
 [02:02:03] Richard C. Hoagland:  
 Not just the world of theology, Mike. It's the world.
@@ -2147,7 +2147,7 @@ Yes, it did. Yes, it did.
 So it it set a kind of a policy.
 
 [02:06:02] Richard C. Hoagland:  
-And it questioned the role of several groups in in society.
+And it questioned the role of several groups in society.
 
 [02:06:04] Art Bell:  
 Okay, so it said
@@ -2189,7 +2189,7 @@ A small percentage. You want the mainstream. You want the Episcopalians. You wan
 Well, even small margins,
 
 [02:07:13] Richard C. Hoagland:  
-Like what happened in in Waco with what's his name?
+Like what happened in Waco with what's his name?
 
 [02:07:16] Art Bell:  
 Yeah, well, also small marginalized groups of fundamentalists can do a lot of things, like knock down buildings in New York City.
@@ -2341,7 +2341,7 @@ We're not marginalizing; we're talking to them.
 Well, but but but by your very statements about how small their numbers are, and I'm not even sure you're right about that.
 
 [02:18:15] Michael Heiser:  
-Well, I'm quite confident in in that. I mean, that is the environment I initially, religiously speaking, came from. When I when I use the word marginalized, I'm referring to their numbers. I'm not referring to them as as people or anything like that. I mean, my concern is with the broader evangelical world. Okay, they're going to the resistance is going to be there if, as I said, depending on how it's packaged. The Christian community, the academic Christian community, and there is a very large, active academic Christian community within the evangelical spectrum, has always adapted to things like this. Let me just give you an example: the whole quantum model, the whole quantum physics thing. Initially, when that came out, it was like, oh, this is just the boogeyman. This is just a tremendous threat. I mean, once people started thinking about it, they realized, wow, you know, this can really give us a lot of insight onto a number of theological issues. And once again, and I think the ET thing, if Richard's right, I mean, if this actually pans out into reality someday, once again, I think theism can sustain this. It has sustained many things. You know, from a theistic perspective, we believe that God is the creator. He knows how the universe ticks. We discover it, and we go on.
+Well, I'm quite confident in that. I mean, that is the environment I initially, religiously speaking, came from. When I when I use the word marginalized, I'm referring to their numbers. I'm not referring to them as as people or anything like that. I mean, my concern is with the broader evangelical world. Okay, they're going to the resistance is going to be there if, as I said, depending on how it's packaged. The Christian community, the academic Christian community, and there is a very large, active academic Christian community within the evangelical spectrum, has always adapted to things like this. Let me just give you an example: the whole quantum model, the whole quantum physics thing. Initially, when that came out, it was like, oh, this is just the boogeyman. This is just a tremendous threat. I mean, once people started thinking about it, they realized, wow, you know, this can really give us a lot of insight onto a number of theological issues. And once again, and I think the ET thing, if Richard's right, I mean, if this actually pans out into reality someday, once again, I think theism can sustain this. It has sustained many things. You know, from a theistic perspective, we believe that God is the creator. He knows how the universe ticks. We discover it, and we go on.
 
 [02:19:45] Art Bell:  
 Well, a lot of this, though, gentlemen, is going to depend on how this occurs. And many qualified guests have said to me, " Okay, Art, fine. If we get a signal from 10,000 light years away, and that's announced to the the world, the world will handle that reasonably well. Yes, there'll be a lot of speculation and nervousness and all that, but it'll be handled pretty well because it's 10,000 light years away, and we'll just have lots of questions about it, like we do about religion anyway. Now, however, if there is something really traumatic, like a real-time landing in Atlanta, for example, I mean, you know, something really serious, and we're presented with the fact, for example, that we've been authored and tampered with for some time now, and that our genetic fathers just walked down that corrugated, unknown metallic thing there from the saucer, and these are our fathers, these are our creators. That would not be handled so well.
@@ -2749,7 +2749,7 @@ Well, I certainly agree that is your goal. I'm just thinking though that you're 
 Hey, you've got a front row seat, my friend.
 
 [02:43:45] Michael Heiser:  
-You know, Art. One of the things you know, Richard has had a lot of experience, like he said, with CBN and so on and so forth. But one of the things I think that Richard took from Roswell, and he's alluded to it tonight, is again being in in this environment where you have you know Christians discussing these issues and seeing the openness.
+You know, Art. One of the things you know, Richard has had a lot of experience, like he said, with CBN and so on and so forth. But one of the things I think that Richard took from Roswell, and he's alluded to it tonight, is again being in this environment where you have you know Christians discussing these issues and seeing the openness.
 
 [02:44:07] Richard C. Hoagland:  
 Do you have that email handy from what's his name, Mike?

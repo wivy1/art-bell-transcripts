@@ -105,7 +105,7 @@ Yeah, I was calling to say something about a parallel dimension.
 Okay.
 
 [00:15:26] Caller 2:  
-I'd like to say that I think there's a little space thing here about the story of Jesus and God. We know that they they figured out how to do parallel dimension because you know they're supposed to be able to snap their fingers and they can have a brand new Earth of their own at any time. Okay, one.
+I'd like to say that I think there's a little space thing here about the story of Jesus and God. We know that they figured out how to do parallel dimension because you know they're supposed to be able to snap their fingers and they can have a brand new Earth of their own at any time. Okay, one.
 
 [00:15:43] Art Bell:  
 Well, I know, but that doesn't necessarily require a parallel dimension. No, simply all that all that all that requires is godlike power.
@@ -903,7 +903,7 @@ To escape,
 To escape,
 
 [00:43:34] Caller 10:  
-To escape the reality of living here. And just the other day, what a handful of teenagers took some muscle relaxers that was on the news, and you know they they ended up in a hospital and stuff.
+To escape the reality of living here. And just the other day, what a handful of teenagers took some muscle relaxers that was on the news, and you know they ended up in a hospital and stuff.
 
 [00:43:49] Art Bell:  
 Is it
@@ -1089,7 +1089,7 @@ Possibly they were having UFO visits, that sort of thing. I was remembering this
 No, these were not said to be crafts. These were, for example, Dannion Brinkley and Gordon Michael Scallion and others who saw geometric shapes. Right. Yes, but it had nothing to do with UFOs.
 
 [00:51:33] Caller 15 (Tom):  
-Oh, okay. Well, when I was very young, five or eight or nine years old, maybe, I remember just going to sleep and having these visions in in my eyes of these shapes.
+Oh, okay. Well, when I was very young, five or eight or nine years old, maybe, I remember just going to sleep and having these visions in my eyes of these shapes.
 
 [00:51:48] Art Bell:  
 Yes.
@@ -1309,7 +1309,7 @@ Good morning. I'll tell you what. You better grab a pen or a pencil, because our
 How do you do? And I think it's a really complex thing, and I don't think we really give it the credit or the credence that it deserves, because it's involving a whole lot of years of people getting to this point of desperation to be needing to use something.
 
 [01:07:01] Art Bell:  
-But but it is a great and a very important subject. I mean, something in in our you know modern society is driving people to escape.
+But but it is a great and a very important subject. I mean, something in our you know modern society is driving people to escape.
 
 [01:07:10] Caller 19 (Michael):  
 I think it's a number of things that have just you know been layered on top. I'm about your age, and I think that coming from that kind of leisure, semi-leisurely, whatever middle class life, baby boomerness, there was a lot of reference to the future. Then I mean, people talked about their kids going to college and whatever, and they went to church and whatever they did. But it just seems like today there's just about enough time to exist, and not a whole lot of inspiration to or any reason to get too concerned about the future when you're just preoccupied trying to get through the day.
@@ -3011,7 +3011,7 @@ Anyhow, you're talking about this cloning. I really think it's going to be bigge
 Do I.
 
 [02:18:01] Caller 45:  
-We we don't know how to handle it. Where governments are rushing to ban it. What? By the way,
+We don't know how to handle it. Where governments are rushing to ban it. What? By the way,
 
 [02:18:09] Art Bell:  
 Our president, our president, has had a lot to say on cloning in the last few days, saying no government money and enjoining the private sector across three countries. Right? He's asking the private sector not to clone. What has your government in Canada had to say on the subject? Surely something.
@@ -4835,7 +4835,7 @@ Well, what about the Larsen Ice Shelf, which is cracking and preparing to fall o
 Yeah.
 
 [03:11:45] Art Bell:  
-Maybe they were frozen in in the Antarctic, and of course it's cracking and melting.
+Maybe they were frozen in the Antarctic, and of course it's cracking and melting.
 
 [03:11:53] Caller 68 (Scott):  
 Well, they've been reported down in Puerto Rico for years now.

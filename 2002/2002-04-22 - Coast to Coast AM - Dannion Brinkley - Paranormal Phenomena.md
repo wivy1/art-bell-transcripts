@@ -597,7 +597,7 @@ Sure.
 Sure. And that Russian guy, I just saw a report on a guy who is taking aoric measurements with a Kirlian camera that is being built into Russian fighter planes.
 
 [00:37:53] Art Bell:  
-Oh, I I know that, but back then, of course, no aorton.
+Oh, I know that, but back then, of course, no aorton.
 
 [00:37:57] Dannion Brinkley:  
 Yeah, but I wouldn't have known what it was anyway. You know, there are a lot of records and you know mythology mythology about them, but I could see all these bodies. What I noticed most about me was I was blue and marked up with these lines all over me, but I didn't have one of these bodies. I did not have one of those swirling, beautiful energy that was going on. Even the plants had this, and I could see like the body would almost appear. The physical body was so much less dense, art when you looked at it from that point. And the energy bodies, that like there were two of them, there were eight different colors, but there was like two more bodies that we have in there, inside the physical body, and they were reacting. Her emotions and his emotions were reacting and creating these energy bodies. That even the plants were reacting to their emotion. Wow, that always just amazed me.
@@ -954,7 +954,7 @@ But we can't picture love.
 We but
 
 [01:12:50] Art Bell:  
-You can't. I mean, we we understand the emotion love, but we can't visualize love as a concept that forms itself out of whatever background you were in. Is there any way to describe it in physical terms?
+You can't. I mean, we understand the emotion love, but we can't visualize love as a concept that forms itself out of whatever background you were in. Is there any way to describe it in physical terms?
 
 [01:13:04] Dannion Brinkley:  
 Yeah, when you see your baby walk for the first step,
@@ -1335,7 +1335,7 @@ Okay.
 Okay,
 
 [01:34:15] Dannion Brinkley:  
-And they they were moving. What the structure existed. I mean, everything you can see through it and watch it, and it's built of light like bricks, and you're you know, it has all the things that you would normally want to relate understand it by, but it really wasn't the most important part of the place.
+And they were moving. What the structure existed. I mean, everything you can see through it and watch it, and it's built of light like bricks, and you're you know, it has all the things that you would normally want to relate understand it by, but it really wasn't the most important part of the place.
 
 [01:34:34] Art Bell:  
 Yeah,
@@ -1440,7 +1440,7 @@ Right. This is what will bring you back.
 All right, so what?
 
 [01:37:54] Dannion Brinkley:  
-So when these beings appeared, each one of them had their own radiance, and then there was a thirteenth being. And when this being was slightly up and to the right of the other twelve, and it was as if this being was in control of what was going on, and it would send a feeling or an expression to one of the others, and then that being the individual would literally fill the cathedral. It all you could see was it pulsating. Not you could the form stayed the same, but its energy came and blocked out every other one. I could not see the other beings. All I could see was this one, and it wasn't didn't go from left to right. It was random, but each that being would focus on me, and a form of energy, and I I can only call it a box. And I got that that description from trying to find a word that let people understand what it was that happened. Although it really didn't happen like that, but this inner this thing this box came at me, and it would open, and when it would open, I would see like watching a television art, not but more like what we would call what do you call it? Virtual reality. I was a part of it, and it was a part of me. But it was like being in the physical world again. I could smell smells, and I was physically aware of things.
+So when these beings appeared, each one of them had their own radiance, and then there was a thirteenth being. And when this being was slightly up and to the right of the other twelve, and it was as if this being was in control of what was going on, and it would send a feeling or an expression to one of the others, and then that being the individual would literally fill the cathedral. It all you could see was it pulsating. Not you could the form stayed the same, but its energy came and blocked out every other one. I could not see the other beings. All I could see was this one, and it wasn't didn't go from left to right. It was random, but each that being would focus on me, and a form of energy, and I can only call it a box. And I got that that description from trying to find a word that let people understand what it was that happened. Although it really didn't happen like that, but this inner this thing this box came at me, and it would open, and when it would open, I would see like watching a television art, not but more like what we would call what do you call it? Virtual reality. I was a part of it, and it was a part of me. But it was like being in the physical world again. I could smell smells, and I was physically aware of things.
 
 [01:39:21] Art Bell:  
 And what were you seeing? What were these boxes showing?
@@ -1731,7 +1731,7 @@ New York City Council delaying consideration of a bill that calls for the closin
 A State Department phone call came April 11th, and it led to the postponement of today's hearing on a bill to call for shutting down the PLO office on 65th Street. Council Speaker Gifford Miller says he did not bow to pressure from the Bush administration.
 
 [01:58:17] Gifford Miller:  
-I don't think it's a cave to to to respond to a request by the State Department that we help the Secretary Powell try to bring a resolution to the to the conflict in in Israel.
+I don't think it's a cave to to to respond to a request by the State Department that we help the Secretary Powell try to bring a resolution to the to the conflict in Israel.
 
 [01:58:31] Glenn Schuck:  
 Mayor Bloomberg has gone on record saying he would not support closing the mission. Glenn Schuck at City Hall in New York.
@@ -1869,7 +1869,7 @@ And that's what the that's going to be the title of the final book, the Final Li
 Well, I think it's called Still in the Light. Lose the fear and
 
 [02:14:07] Art Bell:  
-It's still the light. Yeah, they they change these titles as they go.
+It's still the light. Yeah, they change these titles as they go.
 
 [02:14:10] Dannion Brinkley:  
 Diane does all that. Are
@@ -2343,7 +2343,7 @@ First, I wanted to say how much I appreciate the people you've had interviewed t
 Thank you.
 
 [02:47:08] Caller 16:  
-I wonder, Dannion. I I I believe I've been called to do something here, and I heard a little bit of mention about you had a couple of years when first it was very difficult and to even be exposed to others and such. And I'm having difficulty, and I have a pretty clear vision of what to do, but I can't seem to get it done.
+I wonder, Dannion. I believe I've been called to do something here, and I heard a little bit of mention about you had a couple of years when first it was very difficult and to even be exposed to others and such. And I'm having difficulty, and I have a pretty clear vision of what to do, but I can't seem to get it done.
 
 [02:47:35] Dannion Brinkley:  
 Well, I feel the same way. I've been at this for 25 years, but you see, remember, I'm living proof in the books that I write and the stuff that I do that you can get it done. I want to have a life. I have given. I'm 50 years old. I've given 25 years of my life to fulfill a project. I am within fingertips of accomplishing it, and I have the data in front of me. And I decided that you know I talked to people, and the way I want to do it is to put it out on the web, Dannion dot com, and I'm going to build this and explain everything and put it out there. And if I now heard that you can even talk on the internet,
@@ -3340,7 +3340,7 @@ Oh, you can. I'm a great debunker, Art. I can watch them.
 Yeah, that's how you do it. How does somebody like this lady or somebody else?
 
 [03:46:46] Dannion Brinkley:  
-I I can't answer that, Art. I. It's just too complex. You have to find the whole system that you're trusted in, you feel safe in. You know, you can't just go into anybody. I don't care if they're on TV or what they're doing. It's an environment that creates that intuitive and empathic connection. You know, I do that stuff all the time. I can go in.
+I can't answer that, Art. I. It's just too complex. You have to find the whole system that you're trusted in, you feel safe in. You know, you can't just go into anybody. I don't care if they're on TV or what they're doing. It's an environment that creates that intuitive and empathic connection. You know, I do that stuff all the time. I can go in.
 
 [03:47:06] Art Bell:  
 I know. I know. Talk to the dead.

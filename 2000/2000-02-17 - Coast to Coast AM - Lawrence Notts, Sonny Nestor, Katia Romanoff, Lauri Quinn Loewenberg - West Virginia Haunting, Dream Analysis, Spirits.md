@@ -272,7 +272,7 @@ Well, yes. Now, at first, I was out there with the cracker people. Maybe we trav
 What what happened?
 
 [00:10:22] Sonny Nestor:  
-Well, we we had taken 98 summer to ride bikes on Sundays, and I had recently went up to a flea market up at Elkins and bought a nice leather hat, and I never I never took it off except to eat and everything. It was my favorite hat, but I went down there on a Sunday evening, and he had the family in, and I just was speaking with him this afternoon, and he said, "Well, that was a family reunion going on, and that was the aftermath of it." I went into the house because I didn't go to his house in all the summer. I did not go to his house because of that, and I'm a God fearing man. I went down there, and he had some people down there, and he'll tell you the story about it. But a person I hadn't seen for a long time, Kenny and his wife, since high school.
+Well, we had taken 98 summer to ride bikes on Sundays, and I had recently went up to a flea market up at Elkins and bought a nice leather hat, and I never I never took it off except to eat and everything. It was my favorite hat, but I went down there on a Sunday evening, and he had the family in, and I just was speaking with him this afternoon, and he said, "Well, that was a family reunion going on, and that was the aftermath of it." I went into the house because I didn't go to his house in all the summer. I did not go to his house because of that, and I'm a God fearing man. I went down there, and he had some people down there, and he'll tell you the story about it. But a person I hadn't seen for a long time, Kenny and his wife, since high school.
 
 [00:11:06] Art Bell:  
 Right.
@@ -524,7 +524,7 @@ Well, it was.
 Or your bed collectively?
 
 [00:25:46] Lawrence Notts:  
-Well, main main thing it was doing to her was causing her pain in different parts of her body. When even when I wasn't in the room or something, or even if I was in the room, she'd say, "Ouch! Quit pinching me!" I said, "I ain't pinching you." She said, "Surely something got a hold of me." And a few rounds of that, she she went to another territory. She said she might come back to see me someday during daylight hours, but she wasn't going to let the sun set on her here again.
+Well, main main thing it was doing to her was causing her pain in different parts of her body. When even when I wasn't in the room or something, or even if I was in the room, she'd say, "Ouch! Quit pinching me!" I said, "I ain't pinching you." She said, "Surely something got a hold of me." And a few rounds of that, she went to another territory. She said she might come back to see me someday during daylight hours, but she wasn't going to let the sun set on her here again.
 
 [00:26:22] Art Bell:  
 Not in the darkness.
@@ -1199,7 +1199,7 @@ Native Americans who have passed on have been disturbed and have unfinished busi
 All right. So they're not going to fade away. All right. This man said, compasses would follow them around the room. The dog would chase them, the room would get cold. These things would lift his bed off the off the floor, bouncing it back and forth, grab him, gouge his eyes.
 
 [01:09:56] Katia Romanoff:  
-Right. See, these are all like electromagnetic disturbances. They they can be measured, just like the radio waves are invisible, but they're in your room right now, helping you listen to the program.
+Right. See, these are all like electromagnetic disturbances. They can be measured, just like the radio waves are invisible, but they're in your room right now, helping you listen to the program.
 
 [01:10:07] Art Bell:  
 Obviously.
@@ -1298,7 +1298,7 @@ Now, there's just too much evidence of an unseen world, another realm overlappin
 Okay, you may not have heard this, but he brought somebody, I guess, at the advice of the church or from the church, who exorcised one spirit, and then he got two spirits.
 
 [01:15:09] Katia Romanoff:  
-Right. the The exorcism must must not have been as effective as it needed to be. Again, I really think he needs the assistance, perhaps a Christian exorcist working with a Native American shaman. They they need to bring together those two cultures and as a communication bridge to those very unrestful spirits. I live on timbered land. I live on twenty acres of timbered land.
+Right. the The exorcism must must not have been as effective as it needed to be. Again, I really think he needs the assistance, perhaps a Christian exorcist working with a Native American shaman. They need to bring together those two cultures and as a communication bridge to those very unrestful spirits. I live on timbered land. I live on twenty acres of timbered land.
 
 [01:15:36] Art Bell:  
 Yes.
@@ -1379,7 +1379,7 @@ Right.
 Have you dealt with ghosts? Are you telling us that?
 
 [01:19:46] Art Bell:  
-No. I well, I have. I have one situation, and it's interesting. You should mention it. I interviewed this woman. I don't know if we talked about this on the program. I interviewed a witch. No, she wasn't a witch. That's not fair. The witches will get angry at me. She she was a satanist.
+No. I well, I have. I have one situation, and it's interesting. You should mention it. I interviewed this woman. I don't know if we talked about this on the program. I interviewed a witch. No, she wasn't a witch. That's not fair. The witches will get angry at me. She was a satanist.
 
 [01:20:09] Katia Romanoff:  
 Oh my! There's a big difference. Yeah.
@@ -1481,7 +1481,7 @@ All in the past.
 Did you mention high schools and lockers? But of course, high schools and lockers existed at the turn of the century. So.
 
 [01:29:22] Art Bell:  
-Oh yes, absolutely. But look, I guess I should put it this way. Without going into the details that I obviously don't want to read on the air, there are enough details that I have considered. I don't know. I've tossed around two ideas. One, actually finding the people, because I know I know they're there. I know the town they're in. And talking to the people, or even getting on an airplane, and going to a couple of these places now. I'm really hesitant to do this, but I'm almost driven to do this. So that's why I called you. Now, in in the dreams that you've lined up here, to talk about just exactly where pray tell does what's happening to me fit in. Any thoughts?
+Oh yes, absolutely. But look, I guess I should put it this way. Without going into the details that I obviously don't want to read on the air, there are enough details that I have considered. I don't know. I've tossed around two ideas. One, actually finding the people, because I know I know they're there. I know the town they're in. And talking to the people, or even getting on an airplane, and going to a couple of these places now. I'm really hesitant to do this, but I'm almost driven to do this. So that's why I called you. Now, in the dreams that you've lined up here, to talk about just exactly where pray tell does what's happening to me fit in. Any thoughts?
 
 [01:30:25] Katia Romanoff:  
 Well, it's a classic case of tapping into the collective unconscious. If your dreams were all in contemporary settings, which they're not, they would still be valid experiences where you're touching the minds or the life, the lives, the life experiences of other beings, other human beings, but since some of them are historical in a historical context, they could be genetic memory, triggering something, something one of your grandparents, great grandparents went through. Reincarnation, of course, past lives is a whole kettle of worms. I've been grappling with reincarnation for years, and I'm not sure I believe in it, but I do believe in genetic memory. In other words, anything that your ancestors did, felt, experienced, you can access through your DNA. Every cell in your body has that same DNA code. The same DNA code is in your hair, that's in the cells that make up your heart muscle.
@@ -3311,7 +3311,7 @@ Mm-hmm.
 What do you think they'll have in their hot little palms?
 
 [03:21:21] Caller 13 (Mike):  
-No, I think maybe just. Oh, there had to been thousands and thousands and thousands of people that see these things, you know, and and if it's our military crap, and obviously we we got the power to go to the stars, because I saw that thing take off.
+No, I think maybe just. Oh, there had to been thousands and thousands and thousands of people that see these things, you know, and and if it's our military crap, and obviously we got the power to go to the stars, because I saw that thing take off.
 
 [03:21:37] Art Bell:  
 I don't disagree with one word you're saying, but what what I'm asking though again, is what you think the government will come back with?

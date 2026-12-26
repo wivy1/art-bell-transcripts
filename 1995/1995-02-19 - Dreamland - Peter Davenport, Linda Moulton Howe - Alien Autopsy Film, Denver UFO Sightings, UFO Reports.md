@@ -1140,7 +1140,7 @@ You understand what I'm saying?
 Yes.
 
 [01:16:21] Caller 15:  
-I haven't been able to find any. I personally believe that they they are hiding information or withholding information from us, but I can't find any evidence.
+I haven't been able to find any. I personally believe that they are hiding information or withholding information from us, but I can't find any evidence.
 
 [01:16:28] Peter Davenport:  
 Yes,

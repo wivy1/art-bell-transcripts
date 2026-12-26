@@ -702,7 +702,7 @@ I would say probably about two thirty.
 Two thirty in the morning. All right. so that was at the end of what occurred that night.
 
 [00:53:58] Caller 11 (Bugs):  
-Right. We didn't. We we didn't do any more looking for him that night because you know this thing is bigger than both of us put together nearly.
+Right. We didn't. We didn't do any more looking for him that night because you know this thing is bigger than both of us put together nearly.
 
 [00:54:08] Art Bell:  
 Yeah, I wouldn't go in.
@@ -732,7 +732,7 @@ Oh, we actually we didn't even go to sleep. We just kind of drove around until s
 I see.
 
 [00:54:37] Caller 11 (Bugs):  
-And I would say probably oh seven thirty eight. We arrived back over there. We picked up the blood trail. bird dog was a was a tracker in in Vietnam. It was very easy for him to follow the trail, and we went down. Oh, I imagine about a half a mile, something like that. Come up on a thicket, and that was when we went in after it.
+And I would say probably oh seven thirty eight. We arrived back over there. We picked up the blood trail. bird dog was a was a tracker in Vietnam. It was very easy for him to follow the trail, and we went down. Oh, I imagine about a half a mile, something like that. Come up on a thicket, and that was when we went in after it.
 
 [00:55:06] Art Bell:  
 All right, you're the guy. You flipped a coin to see who would go in, odd man out, right?
@@ -933,7 +933,7 @@ Well, that sounds fine, but I tell you, I still have to talk to my other two fri
 Yeah, don't don't don't tell me. But
 
 [01:04:25] Caller 11 (Bugs):  
-They they no longer live in this town.
+They no longer live in this town.
 
 [01:04:27] Art Bell:  
 Well, if you know how to contact them, why don't you go ahead and do that, and see if they feel the same way you do or not, and we'll proceed from there, Bugs.
@@ -1936,7 +1936,7 @@ I tend to believe Bugs’ story there, and what I was thinking about, you know, 
 I don't imagine
 
 [01:55:42] Caller 30 (John):  
-we've sat on this story now for 23 years, but I'm going to tell the whole thing. I think he said he wouldn't let it go unless they they give him the go ahead.
+we've sat on this story now for 23 years, but I'm going to tell the whole thing. I think he said he wouldn't let it go unless they give him the go ahead.
 
 [01:55:50] Art Bell:  
 He said that, yes.
@@ -2064,7 +2064,7 @@ That you you sir are people's fears.
 Well, I have fear of some of the people I work with.
 
 [01:59:43] Art Bell:  
-Yeah, that's what I meant. All right, thank you very much, a postal employee. Did any of you see Naked Gun thirty three and a third? What a dumb movie! But the beginning of that movie was a riot. It was an absolute riot with babies bouncing down the the stairs and in in baby carriages. This wave after wave of evil people with bombs strapped on from the Middle East. postal employees with machine guns. It was a riot. The scenes in the beginning of that movie were a riot. West of the Rockies, you're on the air. Hello.
+Yeah, that's what I meant. All right, thank you very much, a postal employee. Did any of you see Naked Gun thirty three and a third? What a dumb movie! But the beginning of that movie was a riot. It was an absolute riot with babies bouncing down the the stairs and in baby carriages. This wave after wave of evil people with bombs strapped on from the Middle East. postal employees with machine guns. It was a riot. The scenes in the beginning of that movie were a riot. West of the Rockies, you're on the air. Hello.
 
 [02:00:25] Caller 33 (Ron):  
 Hi, Art.
@@ -2133,7 +2133,7 @@ Okay. Well, this just just just quickly though, if he. basically, when you're do
 Well, he said he had a. They had a very very bright light. They were doing professional hunting.
 
 [02:02:35] Caller 33 (Ron):  
-Oh no! But they they hit that when they when they spotted with the headlights.
+Oh no! But they hit that when they when they spotted with the headlights.
 
 [02:02:39] Art Bell:  
 Well, they spotted it with that big particular bright light they had, is what he said.
@@ -3172,7 +3172,7 @@ Exactly, and sometimes they make mistakes like that. But I don't think they're m
 Do you think they asked Janet Reno this the other day on Meet the Press on Sunday? If you could go back and do it again, would you do it differently? Let me ask you that about Waco. I've heard you spout off on Waco a million times, but if you could go back and act in a different way from the government's point of view, would you?
 
 [03:11:24] Caller 50 (Charlie Liberal):  
-The only, you want to know something? The only mistake the government made, in my opinion, was using the military vehicles to take down the building, and I think they I think they should have done better investigative type work and maybe try to get him outside. But once those people took over that building, my belief is that they waited. They waited fifty something days, which is the which is showing extreme patience. So I don't know. I think that you know you wait you wait long as long as you can, but then you have to take some type of action. I think fifty something days is very very long to wait. So my analysis of it is that the the military vehicles were wrong, but I do not I I can't blame the government. I don't think they they were completely wrong in this.
+The only, you want to know something? The only mistake the government made, in my opinion, was using the military vehicles to take down the building, and I think they I think they should have done better investigative type work and maybe try to get him outside. But once those people took over that building, my belief is that they waited. They waited fifty something days, which is the which is showing extreme patience. So I don't know. I think that you know you wait you wait long as long as you can, but then you have to take some type of action. I think fifty something days is very very long to wait. So my analysis of it is that the the military vehicles were wrong, but I do not I I can't blame the government. I don't think they were completely wrong in this.
 
 [03:12:14] Art Bell:  
 Do you think that there will?

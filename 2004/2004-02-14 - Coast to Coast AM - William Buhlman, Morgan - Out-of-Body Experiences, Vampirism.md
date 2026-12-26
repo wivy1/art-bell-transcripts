@@ -1351,7 +1351,7 @@ But he is a very intelligent guy, and you know I've never seen him transform, bu
 So he claims that kind of in the middle of the night he transforms into a wolf.
 
 [00:40:29] Caller 9:  
-Absolutely, there's a whole culture. They they have rules. I mean, they have like a whole doctrine surrounding all this stuff.
+Absolutely, there's a whole culture. They have rules. I mean, they have like a whole doctrine surrounding all this stuff.
 
 [00:40:37] Morgan:  
 Yes, and if we can help those people who have that werewolf feeling by donating blood to them to stop them from hurting someone, we'll be more than happy to do that.
@@ -2342,7 +2342,7 @@ One of them that hits me particularly was a. It was a platoon that was ambushed,
 Right.
 
 [01:50:58] William Buhlman:  
-But he was actually floating above his body, and he watched as the VC come in and stripped his body of his boots and his weapon. And he actually watched it from above, looking down on this whole site. And the only reason he wasn't killed was because they they already thought he was dead. And he watched all of his friends having because I guess the boots were the big thing that they would steal immediately, and then they would take off into the jungle before their you know more air power come in.
+But he was actually floating above his body, and he watched as the VC come in and stripped his body of his boots and his weapon. And he actually watched it from above, looking down on this whole site. And the only reason he wasn't killed was because they already thought he was dead. And he watched all of his friends having because I guess the boots were the big thing that they would steal immediately, and then they would take off into the jungle before their you know more air power come in.
 
 [01:51:28] Art Bell:  
 Yes,

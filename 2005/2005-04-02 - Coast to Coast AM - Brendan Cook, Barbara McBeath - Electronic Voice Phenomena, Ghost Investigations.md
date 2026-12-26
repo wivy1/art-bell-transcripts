@@ -1360,7 +1360,7 @@ This, actually, we had an email from a lady. Oh, believe it was around the 16th 
 Right.
 
 [01:44:12] Brendan Cook:  
-And she she gave us some history as far as she knew that there were seven people that had died in the building that she knew of. There was three who were murdered in 1932. There were one was an accountant and two others his secretaries. And then there were four suicides during the time that it was a mental hospital.
+And she gave us some history as far as she knew that there were seven people that had died in the building that she knew of. There was three who were murdered in 1932. There were one was an accountant and two others his secretaries. And then there were four suicides during the time that it was a mental hospital.
 
 [01:44:36] Art Bell:  
 Wow.

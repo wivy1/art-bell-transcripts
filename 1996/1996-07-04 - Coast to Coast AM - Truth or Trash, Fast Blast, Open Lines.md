@@ -1022,7 +1022,7 @@ Why?
 Because how could they know the size of the bet based on just the money being in your wallet?
 
 [00:50:30] Caller 24 (Eugene):  
-Well, they they opened the wallet up when I first set it there, and they took the bills out, and they set the wallet back down and off to the side on the little green area.
+Well, they opened the wallet up when I first set it there, and they took the bills out, and they set the wallet back down and off to the side on the little green area.
 
 [00:50:43] Art Bell:  
 Oh, oh, I see. All right.
@@ -1070,7 +1070,7 @@ Late last year, I had a job where I was a delivery person, and I lived here in L
 Sure.
 
 [00:51:59] Caller 25 (Roger):  
-So I went to the casino, came back out, and as I was coming out, I was walking by some bushes, and I saw some money laying there. So I picked it up, and it was $40. You know, it was no big deal. So I thought, well, you know, I got a got another week before I get paid, before I get my first paycheck. So I kept $20 to get me through, and I went back into the casino, and you know, I like to play slot machines every now and then. Sure. And they had one of the one of their slot machines was a was a progressive quarter machine, and the jackpot was was up to like $72,000. Wow! So I went in there and I got $20 in in quarters, and on the third, my third pull, I hit the progressive jackpot $72,000. Wow! No kidding. Okay, now this is only the first part of the story.
+So I went to the casino, came back out, and as I was coming out, I was walking by some bushes, and I saw some money laying there. So I picked it up, and it was $40. You know, it was no big deal. So I thought, well, you know, I got a got another week before I get paid, before I get my first paycheck. So I kept $20 to get me through, and I went back into the casino, and you know, I like to play slot machines every now and then. Sure. And they had one of the one of their slot machines was a was a progressive quarter machine, and the jackpot was was up to like $72,000. Wow! So I went in there and I got $20 in quarters, and on the third, my third pull, I hit the progressive jackpot $72,000. Wow! No kidding. Okay, now this is only the first part of the story.
 
 [00:52:56] Art Bell:  
 All right. So you hit a $72,000 jackpot, right? With found with found money.
@@ -1082,13 +1082,13 @@ Exactly. All right. Like I said, I kept twenty for myself.
 All right.
 
 [00:53:05] Caller 25 (Roger):  
-Okay. Now the second part of the story is, I've always been interested interested in in the stock market and investing.
+Okay. Now the second part of the story is, I've always been interested interested in the stock market and investing.
 
 [00:53:14] Art Bell:  
 Sure.
 
 [00:53:15] Caller 25 (Roger):  
-So earlier this year, well, I ended up with like $55,000 after they they took out taxes and everything.
+So earlier this year, well, I ended up with like $55,000 after they took out taxes and everything.
 
 [00:53:21] Art Bell:  
 Sounds about right.
@@ -2830,7 +2830,7 @@ So it's sealed where it's where it's put on the aircraft and unsealed by whoever
 Nevertheless, short of any other reason for this knocking noise,
 
 [01:59:29] Caller 77 (Gary):  
-We we researched it, could never identify what it was. The aircraft came in a little bit a little bit hard. He required to sit there until the brakes cooled down. Went ahead, taxied out, took off, and flew on to Phoenix. Never did know what the noise was.
+We researched it, could never identify what it was. The aircraft came in a little bit a little bit hard. He required to sit there until the brakes cooled down. Went ahead, taxied out, took off, and flew on to Phoenix. Never did know what the noise was.
 
 [01:59:46] Art Bell:  
 Interesting story, but again, I'm not submitting it to the panel because it is so subjective. How how could we know? You don't want to think, of course, that some poor souls in a casket. I mean, they should have opened the casket if there was. What I don't understand is why didn't they open the casket? I mean, what if You imagine that on my truth or trash line, you're on the air. Hello. All right,
@@ -3043,7 +3043,7 @@ And he says, " Okay, well here's the map, and you can either camp in area A or a
 gotcha.
 
 [02:08:26] Caller 84 (Rich):  
-And you could only go into one of these two areas from one of the two highways. So, so we. But a lot of other stuff happened that were equally amazing, though. Like right at that moment, a small plane landed on the runway there at the Air Force Base, and every. And he says, " Oh, it's probably so and so coming in from Luke." And they said, " No, sir, civilian." And he popped up, looked out the window, and this small Cessna was coming down the runway, and so you know they they alert all the security, and everyone leaves the building, and my friend and I are left alone inside the flight line building.
+And you could only go into one of these two areas from one of the two highways. So, so we. But a lot of other stuff happened that were equally amazing, though. Like right at that moment, a small plane landed on the runway there at the Air Force Base, and every. And he says, " Oh, it's probably so and so coming in from Luke." And they said, " No, sir, civilian." And he popped up, looked out the window, and this small Cessna was coming down the runway, and so you know they alert all the security, and everyone leaves the building, and my friend and I are left alone inside the flight line building.
 
 [02:09:01] Art Bell:  
 Yes.

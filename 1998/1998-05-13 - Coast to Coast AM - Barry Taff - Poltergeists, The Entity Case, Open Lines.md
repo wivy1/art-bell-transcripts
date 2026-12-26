@@ -2471,7 +2471,7 @@ Okay, because I just thought that was a really, really interesting—
 Oh, I did too.
 
 [03:22:30] Caller 27 (Jessie):  
-letter, and I I wondered if anything had ever happened with it.
+letter, and I wondered if anything had ever happened with it.
 
 [03:22:33] Art Bell:  
 No, but if the coins show up, I'm gonna totally freak out.

@@ -176,7 +176,7 @@ This is before the Big Bang. We all believe in our own God. I call I call him th
 Yes.
 
 [00:13:52] Caller 2 (Russ):  
-When the Creator, when the Creator started, he had a thought to create everything from nothing. Now you have to realize in in the existence of the Creator, the Creator is surrounded by energy. So when he created, he started with a sphere, an empty sphere, which is our universe, but it was completely empty. The only thing that penetrated that sphere, that bubble, was the energy that surrounded the creator. This energy was a frequency. The frequency, because of the mass of the bubble, compressed, and it compressed and compressed into matter. The matter started to pull towards each other and compress. As the matter started getting more and more dense, it it started to create an energy within, and because there was nowhere for the energy to go, it exploded into the Big Bang, and if you think about it, that free energy that you're talking about-if you can compress that matter and get it to the point of explosion, just before the point of explosion, that's where your energy is. Anyway, the big explosion happens. The molting matter blows up and starts in this molting state of, you know, molting matter is blown out into into the bubble, and in its in its molting state, it's like a blob of jello. Finally, it it starts to starts to
+When the Creator, when the Creator started, he had a thought to create everything from nothing. Now you have to realize in the existence of the Creator, the Creator is surrounded by energy. So when he created, he started with a sphere, an empty sphere, which is our universe, but it was completely empty. The only thing that penetrated that sphere, that bubble, was the energy that surrounded the creator. This energy was a frequency. The frequency, because of the mass of the bubble, compressed, and it compressed and compressed into matter. The matter started to pull towards each other and compress. As the matter started getting more and more dense, it it started to create an energy within, and because there was nowhere for the energy to go, it exploded into the Big Bang, and if you think about it, that free energy that you're talking about-if you can compress that matter and get it to the point of explosion, just before the point of explosion, that's where your energy is. Anyway, the big explosion happens. The molting matter blows up and starts in this molting state of, you know, molting matter is blown out into into the bubble, and in its in its molting state, it's like a blob of jello. Finally, it it starts to starts to
 
 [00:15:47] Art Bell:  
 Break up.
@@ -347,7 +347,7 @@ Yes, sir.
 Currently in Georgia, wanted to relay some information I received from friends and family who are active-duty military, and I'm retired military myself. But it seems to be that forces that are East Coast forces normally, you know, they're slated for the Middle East and they're stretched thin over there. Have gotten orders to get into the Pacific just as as quick as possible.
 
 [00:25:51] Art Bell:  
-Oh, really? Massive numbers of troops moving from Europe and elsewhere in in this country to Asia.
+Oh, really? Massive numbers of troops moving from Europe and elsewhere in this country to Asia.
 
 [00:26:00] Caller 5 (Billy):  
 Yes, sir. The USS Nebraska, another nuclear sub, a guided missile cruiser, all East Coast units and an air wing that from what I've heard,
@@ -992,7 +992,7 @@ We'll call it, and it would do a lot of searching on the web and come to conclus
 No, it's more of a data gatherer at that stage. Then our then once the data comes back here in vast quantities, all of which is text, by the way, because we don't care about images, because what we're really after is an emotional quantity here to be able to quantify the emotions with which people might be dealing with a particular subject. And so once that brings back all that that information, then I have all these prolog programs that go through and compare it. That is, compare the words that have been brought back with a much augmented version of the Oxford English Dictionary. I went through a number of years ago for another software project and obtained a copy of 110,000. English word lexicon from Oxford, and I've supplemented that by putting emotional values to the words. Then we then we make these little matrices and make some decisions, and populate it in a sort of a CAD program, and then we make conclusions.
 
 [00:53:35] George Ure:  
-Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the of the slice of bread, and over time you can see shifts of language this way.
+Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you if you picture a loaf of bread, each slice of bread becomes a layer in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the of the slice of bread, and over time you can see shifts of language this way.
 
 [00:54:55] Art Bell:  
 Shifts of language.
@@ -1040,7 +1040,7 @@ Really prone to noise,
 Of course.
 
 [00:56:53] George Ure:  
-And and that's why when we we do one of these runs, they they almost the output that we get from the system almost reads like the I Ching, the Chinese book of changes. But in that I Ching like output, there are sufficient hits. The Northeast power outage that's up on the Urban Survival site.
+And and that's why when we do one of these runs, they they almost the output that we get from the system almost reads like the I Ching, the Chinese book of changes. But in that I Ching like output, there are sufficient hits. The Northeast power outage that's up on the Urban Survival site.
 
 [00:57:17] Art Bell:  
 Now, whoo, what are we suggesting is occurring here, and how with these bots did you detect the Northeast power outage coming? That we're taking a big leap here.
@@ -1217,7 +1217,7 @@ Okay, because see, it's not going to come back and say New York City, but we mig
 All right.
 
 [01:14:47] George Ure:  
-Yeah, and art, if I could, in in the original web bot work, we did get some directional indicators. There were actually three that we put up on a map. One of them was an interesting cloud of geographical indicators that was moving over Las Vegas toward California, and that was in late June, which is interesting because that's about the time that the no-goodniks were off partying
+Yeah, and art, if I could, in the original web bot work, we did get some directional indicators. There were actually three that we put up on a map. One of them was an interesting cloud of geographical indicators that was moving over Las Vegas toward California, and that was in late June, which is interesting because that's about the time that the no-goodniks were off partying
 
 [01:15:19] Art Bell:  
 In Las Vegas.
@@ -1277,7 +1277,7 @@ So you had already turned.
 Correct, and at that time, but because the central focus of it had been economic, and we kept picking it up as a military accident involving the money center of the United States slash world, right? With all of this other aspect about it, not realizing that when you think about a military accident, and in a strange kind of a way, it sort of represents a terrorism.
 
 [01:18:56] George Ure:  
-You know what? In in radio, there's a there's a very good analogy to the problem we're looking at. When when you think about something called spread spectrum,
+You know what? In radio, there's a there's a very good analogy to the problem we're looking at. When when you think about something called spread spectrum,
 
 [01:19:06] Art Bell:  
 Yes,
@@ -1346,7 +1346,7 @@ I'm sure you do.
 So, you guys did okay with gold. Now, now, do you realize? I guess by now you have both realized the implications of the program are much bigger than just making a buck, right?
 
 [01:26:00] George Ure:  
-Absolutely. In in fact, following the 911 event, when my wife and I got our sailboat down to San Diego, Clif and I responded to a Department of Defense broad area announcement or BAA, and I consider myself pretty darn good at PowerPoints, but you see how difficult it is to explain what we're doing.
+Absolutely. In fact, following the 911 event, when my wife and I got our sailboat down to San Diego, Clif and I responded to a Department of Defense broad area announcement or BAA, and I consider myself pretty darn good at PowerPoints, but you see how difficult it is to explain what we're doing.
 
 [01:26:24] Art Bell:  
 Yes.
@@ -1568,7 +1568,7 @@ Let's see. That I think that was when we were right after we did Attack on House
 That would have been November ish of two thousand and one, perhaps.
 
 [01:35:03] George Ure:  
-Yeah, yeah, right around the time of the anthrax attack, which we unfortunately, because I'm on a different computer than I was on the boat, and yada yada, we we had numerous other hits along the way when we ran the bots, we picked up some aspects of attack on house or assembly. We got some some aspects of the American 587 crash, and interestingly, in February of 2003, we were we were picking up all kinds of things having to do with maritime disaster, great maritime disaster,
+Yeah, yeah, right around the time of the anthrax attack, which we unfortunately, because I'm on a different computer than I was on the boat, and yada yada, we had numerous other hits along the way when we ran the bots, we picked up some aspects of attack on house or assembly. We got some some aspects of the American 587 crash, and interestingly, in February of 2003, we were we were picking up all kinds of things having to do with maritime disaster, great maritime disaster,
 
 [01:35:42] Art Bell:  
 Really,
@@ -1727,7 +1727,7 @@ Yeah.
 We still need the humans as the antenna.
 
 [01:48:23] Art Bell:  
-Yeah. But but I mean everything you're saying goes nowhere in in saying no to what I said. I mean, ultimately, it seems to me that some future form of what you're doing or I don't know what's being done at Princeton, all of this is going to coalesce into a a pretty fine, reliable
+Yeah. But but I mean everything you're saying goes nowhere in saying no to what I said. I mean, ultimately, it seems to me that some future form of what you're doing or I don't know what's being done at Princeton, all of this is going to coalesce into a a pretty fine, reliable
 
 [01:48:47] Clif High:  
 Receiver or
@@ -1835,7 +1835,7 @@ I don't think we're opposed to that, and we've in fact been doing that ever sinc
 Right, right. So, so yeah, we've got time stamps on, I think four or five of the of the web bots so far,
 
 [01:54:11] Art Bell:  
-And they they all came out positive with respect to your forecast.
+And they all came out positive with respect to your forecast.
 
 [01:54:16] Clif High:  
 Yeah, correct, more or less, in the sense that, for instance, when everybody was running around saying the DC sniper was a lone white individual in a white van,
@@ -1907,7 +1907,7 @@ In terms of the total number of hosts, potential internet server hosts. Now, bea
 Yeah, that's a big deal. All right, but I mean, in general, the internet seems like it's growing in popularity for the people using it.
 
 [01:59:25] Clif High:  
-It seems to be concentrating, sir. I don't want to dispute you because you're correct in in specific areas. The popularity is increasing, and for my line of work, so to speak, it's very good because the part of the popularity that's increasing are the discussion boards, the human to human interaction that I want to try and capture.
+It seems to be concentrating, sir. I don't want to dispute you because you're correct in specific areas. The popularity is increasing, and for my line of work, so to speak, it's very good because the part of the popularity that's increasing are the discussion boards, the human to human interaction that I want to try and capture.
 
 [01:59:42] Art Bell:  
 Fertile ground for you,
@@ -1985,7 +1985,7 @@ I think so. Yes. And and here's another one for you. I ask this of the people do
 One big goulash,
 
 [02:09:50] Art Bell:  
-Right? So, is there any way I wonder? Of, I mean, after all, we know what's happened in the past, save those politically resurrected and changed events in in history. But basically, we know when large, very large events occurred. Is there any way of calibration by looking back?
+Right? So, is there any way I wonder? Of, I mean, after all, we know what's happened in the past, save those politically resurrected and changed events in history. But basically, we know when large, very large events occurred. Is there any way of calibration by looking back?
 
 [02:10:10] George Ure:  
 Unfortunately, to do that, we would have to have had the bots pretty much continuously deployed and have been building model space more or less continuously. Then, yes, we might be able to go back. Incidentally, there's a run, a very short run. I think it's under two million samples. that Clif did over the past couple of days,
@@ -2126,7 +2126,7 @@ Right.
 And we do see a different perspective. We see that there is some more focus, if you will. So they may indeed be deploying something along these lines. Well, certainly, in fact, that Raytheon, one of the subcontractors, is approaching something like it.
 
 [02:19:22] Art Bell:  
-Okay, we we know one thing for sure, and that is, knock on wood, nothing gigantic at all has happened since 9/11. So, one possible, reasonable conclusion would be that our intelligence services are somehow doing a really good job because nothing has happened.
+Okay, we know one thing for sure, and that is, knock on wood, nothing gigantic at all has happened since 9/11. So, one possible, reasonable conclusion would be that our intelligence services are somehow doing a really good job because nothing has happened.
 
 [02:19:44] Clif High:  
 Well, better, yes.
@@ -2267,10 +2267,10 @@ But is it refined enough? And that's probably why the CIA only put you in the " 
 Yeah, I think I think we're at the point where we've had a lot of intellectual gain from the project. We've had. like playing with radios is fun, playing with webbots is is fun, but we don't know if we can really push the technology any further until somebody with very deep pockets steps up. The reason for it is that you know I'm just wrapped up one job assignment in South Florida, and I'm moving to my ranch in Texas on Tuesday, and and Clif is you know what do what do you do after you invent super speed reading and webbots and you're the Prince of SQL.
 
 [02:35:52] Art Bell:  
-Your look your best route to money is the route you were on originally. Your original motivation was to predict the market. If you can make this a usable tool in in the market, what problem?
+Your look your best route to money is the route you were on originally. Your original motivation was to predict the market. If you can make this a usable tool in the market, what problem?
 
 [02:36:10] Clif High:  
-The nature of the markets themselves have changed, and we discovered this back in June and July of 2001, focused on some of our financials. For instance, I will be flat out, and I will state that there is no point for anyone, in my opinion, and I'm stating this is an opinion, to involve themselves in in any way shorting any market that's under the control of the United States government or the Fed because they are indeed being controlled. And therefore, why bother betting in that casino when you know the casino is rigged,
+The nature of the markets themselves have changed, and we discovered this back in June and July of 2001, focused on some of our financials. For instance, I will be flat out, and I will state that there is no point for anyone, in my opinion, and I'm stating this is an opinion, to involve themselves in any way shorting any market that's under the control of the United States government or the Fed because they are indeed being controlled. And therefore, why bother betting in that casino when you know the casino is rigged,
 
 [02:36:46] Art Bell:  
 Well, if you know how it's rigged, then you can short the right thing.

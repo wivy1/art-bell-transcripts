@@ -1739,7 +1739,7 @@ Reno. Alright.
 Yes.
 
 [01:51:08] Caller 12:  
-Well, in, in your travels, in your information sharing, has there been anything that could give us some guidance in terms of looking after our health as humans?
+Well, in your travels, in your information sharing, has there been anything that could give us some guidance in terms of looking after our health as humans?
 
 [01:51:26] Frank E. Stranges:  
 Yes. People by and large in the, let me use this term very, very carefully, in the section of organized religion, have looked to the ministry, have looked to the clergy persons for everything. And, uh, instead of training their children up in the way they should go, they're depending on the church and the school and the police department to bring up their kids and to discipline their kids. Uh, what I see is that there's a trend that people are looking within themselves for the first time, perhaps, and they're not liking what they're seeing. And they're reaching out to try ways and means to gather information and to put that information to work, to implement that information so that they can help themselves, their families and their neighbors.

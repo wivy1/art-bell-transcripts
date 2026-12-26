@@ -721,7 +721,7 @@ And
 He, he probably caused the current baseball strike, huh?
 
 [00:59:31] Caller 2 (John):  
-Well, he, he made a prediction that the Miami Dolphins would become the most winningest team in, in the history of football.
+Well, he, he made a prediction that the Miami Dolphins would become the most winningest team in the history of football.
 
 [00:59:41] Art Bell:  
 And now he lives in Las Vegas, no doubt, and, and makes wagers. All right, on the wild card line, you're on the air with Randolph Winters. Hello.

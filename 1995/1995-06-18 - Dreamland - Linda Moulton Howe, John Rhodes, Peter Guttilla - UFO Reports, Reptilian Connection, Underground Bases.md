@@ -264,10 +264,10 @@ He's done a lot of studies on this and brought a lot of information forward to t
 This is- this is great when you look back at a lot of the old stories of people in caves and caverns. Even when you're talking about books like Etidorhpa and and other stories like Smoky God, in which people talk about the hollow Earth, these stories were coming out long before we were even aware of the technology about glass-lined tunnels. And that's exactly what the technology is available today is to leave glass-lined tunnels behind. And these people reporting them way back in the last century.
 
 [00:26:36] Art Bell:  
-But these are- these are tunnels, John, that we would have created. So we would therefore, for the most part, know they are there, certainly at high government levels. The implication of HAARP is that we're looking for stuff that we we don't know is there.
+But these are- these are tunnels, John, that we would have created. So we would therefore, for the most part, know they are there, certainly at high government levels. The implication of HAARP is that we're looking for stuff that we don't know is there.
 
 [00:26:51] John Rhodes:  
-Right. Well, if if it's very simple in in terms, I mean, an engineering term, due to this technology to be able to burrow underground, then that leaves us a whole new issue. Not only would NORAD have to worry about missiles coming from overhead, from the north, and also be able to look out for any kind of missile attack from above. Now we've got a whole new issue about how do we prevent other countries or other species from burrowing under the ground into our continent, into the North American country, and coming near sensitive facilities or near sensitive government buildings.
+Right. Well, if if it's very simple in terms, I mean, an engineering term, due to this technology to be able to burrow underground, then that leaves us a whole new issue. Not only would NORAD have to worry about missiles coming from overhead, from the north, and also be able to look out for any kind of missile attack from above. Now we've got a whole new issue about how do we prevent other countries or other species from burrowing under the ground into our continent, into the North American country, and coming near sensitive facilities or near sensitive government buildings.
 
 [00:27:26] Art Bell:  
 There's an awful thought.
@@ -414,7 +414,7 @@ That's true. That's true.
 You can also include in that category dragon, lizards, and any of the reptilian species, but primarily the serpent, the snake, and and/or the dragon.
 
 [00:37:14] Art Bell:  
-John, are there not some religions? It strikes me back in the Appalachian Mountains, particularly Christian religions, serious thumper religions, where they they use a snake as a demonstration of how they can overcome. And I hesitate to use the word evil. I don't know if evil is right, but overcome something or another, and they use them in religion.
+John, are there not some religions? It strikes me back in the Appalachian Mountains, particularly Christian religions, serious thumper religions, where they use a snake as a demonstration of how they can overcome. And I hesitate to use the word evil. I don't know if evil is right, but overcome something or another, and they use them in religion.
 
 [00:37:46] John Rhodes:  
 Yeah, they dance with the snakes and they tempt them, almost to bite them.
@@ -770,7 +770,7 @@ Post Office Box 50381, Henderson, Nevada, 89016-0381.
 
 And I have a voicemail also, which in case if you don't mind, in case anybody needs to or would like to receive a package of information regarding this research and other related research, if they do a money order or check for $10 and send it to me, I'll get them off a comprehensive package. And if you'd like, go ahead and send it that address. My voicemail, in case you want to notify me of anything or need some further information, like the address again, is area code 702-391-3335, and 702-391-3335.
 
-And one other thing I have available, in case people are interested in, is I've done some psychoacoustic and psycho work with psycho work. I've done some work with sound, and I've been able to create a subliminal self-hypnosis tape for abductees. And the reason I did this is because so many people are feeling like they've somehow been touched, and they they don't have the money to go spend $90 an hour
+And one other thing I have available, in case people are interested in, is I've done some psychoacoustic and psycho work with psycho work. I've done some work with sound, and I've been able to create a subliminal self-hypnosis tape for abductees. And the reason I did this is because so many people are feeling like they've somehow been touched, and they don't have the money to go spend $90 an hour
 
 [01:09:57] Art Bell:  
 That's right.

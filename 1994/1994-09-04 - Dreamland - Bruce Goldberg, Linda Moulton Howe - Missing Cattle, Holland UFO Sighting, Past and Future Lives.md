@@ -311,7 +311,7 @@ So what he did was totally validate the idea that she could not have possibly kn
 
 So, so now in John Mack's case, I don't know about that case, but I'll tell you one thing. I guarantee I can tell you the source. The source is most likely an organization called CSICOP, based in Buffalo, New York, by a man named Paul Kurtz, a name I'm sure you probably know. He's a parapsychological debunker who likes to use magicians to set up people. But this woman not only was she not, do I know she was not set up because of that? But here's another interesting fact.
 
-Here is a woman who she refused all interviews. I'm like her agent here. She she refused to go on all the panel shows. Wanted to do interviews with her, and in fact, people now want to do. In fact, major major magazines and newspapers want to do interviews with her. She refuses any and all publicity.
+Here is a woman who she refused all interviews. I'm like her agent here. She refused to go on all the panel shows. Wanted to do interviews with her, and in fact, people now want to do. In fact, major major magazines and newspapers want to do interviews with her. She refuses any and all publicity.
 
 [00:31:44] Art Bell:  
 Yeah, it's another good measure.
@@ -357,7 +357,7 @@ Well, now, now, now, wait a minute. You said you decided to test it on one of yo
 [00:35:30] Bruce Goldberg:  
 Actually, it really wasn't. I'll tell you why. I'll tell you why that wasn't such a big quantum leap. The quantum leap was take was was was deciding to do the hypnosis for dental purposes and to use it in my practice, which is what the American Society trained me to use it for.
 
-While I was being trained, one of the psychiatrists who was training me, he said to me, he says, you know, doctor, he says, you're a young doctor, and I was just right out of dental school, and he said, you know, most people take this course to the CE units and they go home and they they put a plaque on the wall and they talk to their grandchildren about it later on, but no one ever uses it. Very few, very few of us ever ever use it. He says, you are very talented. You've got a great voice and technique, and you're very assertive. And you've got a lot of characteristics here that are ideal. So I want you to just know that, from my perspective, I want you to use this in your practice. And I said, you know, I said I drove hundreds of miles to take this class, and I didn't do it just to impress my wall with my other degrees. I said I intend to use this very fully. So that was a very nice compliment.
+While I was being trained, one of the psychiatrists who was training me, he said to me, he says, you know, doctor, he says, you're a young doctor, and I was just right out of dental school, and he said, you know, most people take this course to the CE units and they go home and they put a plaque on the wall and they talk to their grandchildren about it later on, but no one ever uses it. Very few, very few of us ever ever use it. He says, you are very talented. You've got a great voice and technique, and you're very assertive. And you've got a lot of characteristics here that are ideal. So I want you to just know that, from my perspective, I want you to use this in your practice. And I said, you know, I said I drove hundreds of miles to take this class, and I didn't do it just to impress my wall with my other degrees. I said I intend to use this very fully. So that was a very nice compliment.
 
 [00:36:19] Unknown Speaker 4:  
 Yes.
@@ -373,7 +373,7 @@ Well, she was open-minded. What I didn't know until later on, until after workin
 
 And what was interesting was that while I was working with her, I wasn't doing anything therapeutic-at least purposely. I was just using experiments, techniques, and asking questions and finding out how to deepen the let trance levels, doing some of the things that we do in hypnosis.
 
-She she had two habits and a phobia that I wasn't even aware of. She was a smoker, but a very infrequent one. She had a bulimic habit, which is a eating disorder, which of course is easy to hide if you don't live with the person or doesn't know that well. And then she also had a fear of water, which I didn't know because we used to go to the beach, and she would never go into water. But you know, a lot of women don't like to do it because of skin issues or whatever. They just you know like like to sun tan themselves. But she was afraid of the water.
+She had two habits and a phobia that I wasn't even aware of. She was a smoker, but a very infrequent one. She had a bulimic habit, which is a eating disorder, which of course is easy to hide if you don't live with the person or doesn't know that well. And then she also had a fear of water, which I didn't know because we used to go to the beach, and she would never go into water. But you know, a lot of women don't like to do it because of skin issues or whatever. They just you know like like to sun tan themselves. But she was afraid of the water.
 
 As a result of going through these regressions, she overcame each of those three issues, and I wasn't even trying to work with her. I never gave her any direct suggestions or any techniques. She just by going through the experience and by going through what I didn't know at that time was a technique I was led to to document and develop called the superconscious mind tap, which we'll talk about, was able to actually help her to raise her own soul's energy and rise above the issue, like the immune system, if you will, and was able to permanently. I mean, I knew her for about 13 years. Or 12 or 13 years later, she eventually moved up to the East Coast, and I knew her professionally as we were colleagues. So here's a woman who overcame these issues very, very extremely.
 
@@ -882,7 +882,7 @@ Eyes opened up. They had a scalpel over me, ready to cut open my chest and do op
 What happened during that that time that you were out? Now,
 
 [01:28:54] Caller 4:  
-Very much like what you speak of, I my experience was of a feeling of a cylinder of a color of a green blue. Into I went. I don't know. I was there in in an experience of multiples of the same kind of cylinders, with an obvious significant soul partner next to me, but not every one had that.
+Very much like what you speak of, I my experience was of a feeling of a cylinder of a color of a green blue. Into I went. I don't know. I was there in an experience of multiples of the same kind of cylinders, with an obvious significant soul partner next to me, but not every one had that.
 
 [01:29:16] Bruce Goldberg:  
 You see, now what you were doing then? Let me just interrupt you. This is beautiful because you see, everybody's experience is personalized to whatever you expect. If you expect a cylinder, you get a cylinder. But what these cylinders represent are the parallel frequencies of your future options. You see?
@@ -1278,7 +1278,7 @@ And I did do that, and I picked the one that was the highest,
 Right?
 
 [01:52:51] Caller 13 (Joyce):  
-That I saw as the highest, and I can't say that I've really seen a big physical or mental change in this lifetime. Just more of a spiritual shift in in attitude.
+That I saw as the highest, and I can't say that I've really seen a big physical or mental change in this lifetime. Just more of a spiritual shift in attitude.
 
 [01:53:03] Bruce Goldberg:  
 See, that that's the point that you say future lives. You really were referring to age progression in this life, I assume.

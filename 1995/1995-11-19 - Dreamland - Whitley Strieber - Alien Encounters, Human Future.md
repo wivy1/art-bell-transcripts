@@ -94,7 +94,7 @@ There was no way to stop. Sure, that was the danger. That was what was so destab
 From that day when you wrote that to today, when we supposedly have love and love and kisses between ourselves and the Soviets or the Russians, excuse me, and we've got Yeltsin hanging on by a thread, and the possibility of a military guy if Yeltsin should assume room temperature. are we still at risk in reality?
 
 [00:09:00] Whitley Strieber:  
-Oh, a very unstable situation in in Russia, and the most of the Soviet of the old Soviet missile system is still operational in theory. Whether or not those big old liquid fuel rockets that they've got can go anywhere significant, no one knows. But it only takes one or two of them to make it to to really really create a tremendous disaster here, because some of them are mired and they carry quite a number of nuclear warheads. So, say if they fired off thirty or forty and two of them made it, our country would be devastated. I mean, we we would really be hit hard. That's a highly unstable situation politically. I think it's more dangerous now than it was in 1980.
+Oh, a very unstable situation in Russia, and the most of the Soviet of the old Soviet missile system is still operational in theory. Whether or not those big old liquid fuel rockets that they've got can go anywhere significant, no one knows. But it only takes one or two of them to make it to to really really create a tremendous disaster here, because some of them are mired and they carry quite a number of nuclear warheads. So, say if they fired off thirty or forty and two of them made it, our country would be devastated. I mean, we would really be hit hard. That's a highly unstable situation politically. I think it's more dangerous now than it was in 1980.
 
 [00:09:42] Art Bell:  
 Ah, so do I. 1980, frankly, so do
@@ -146,7 +146,7 @@ Well, but wouldn't the primary motive have been Russian? Wouldn't the Soviets ha
 Absolutely.
 
 [00:14:07] Whitley Strieber:  
-Of course. I mean, there was certainly a windfall handed to the American defense industry, but I'm not. I don't think you can look that far for a conspiracy. I mean, they-they were-and-and also there's another factor in that that and that that the military buildup we we engaged in in those days may very well have been a destabilizing influence in in the Soviet Union because it required them to spend so much of their more of their GNP on military. What what I don't think we realized was it was probably far more effective than we ever dreamed it would be because they were much weaker than we thought they were.
+Of course. I mean, there was certainly a windfall handed to the American defense industry, but I'm not. I don't think you can look that far for a conspiracy. I mean, they-they were-and-and also there's another factor in that that and that that the military buildup we we engaged in in those days may very well have been a destabilizing influence in the Soviet Union because it required them to spend so much of their more of their GNP on military. What what I don't think we realized was it was probably far more effective than we ever dreamed it would be because they were much weaker than we thought they were.
 
 [00:14:46] Unknown Speaker 1:  
 Mm-hmm.
@@ -385,7 +385,7 @@ Yeah, that's right. But I think that
 You sound just like him.
 
 [00:37:26] Whitley Strieber:  
-Well, yeah, I think I think that that you do get a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has made an evolutionary leap so great that it is extraterrestrial and hyperphysical and this earth is simply a staging point
+Well, yeah, I think I think that that you do get a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has made an evolutionary leap so great that it is extraterrestrial and hyperphysical and this earth is simply a staging point
 
 [00:38:17] Whitley Strieber:  
 For a.
@@ -530,7 +530,7 @@ Right. I will give you without question that they have the resources. Let me que
 They would do that to first convince the world that put out the film, the thing that was put out, which was a hugely rated thing that was incredibly convincing to the public, and then reveal it to be a fraud to pull the rug out from under the whole UFO thing.
 
 [00:49:50] Art Bell:  
-It would do that, at least in in part, if not full.
+It would do that, at least in part, if not full.
 
 [00:49:54] Whitley Strieber:  
 But I have only got one question. If that's true, then why did the alien look so totally different from everything everybody's been describing from the beginning?
@@ -595,7 +595,7 @@ Well, it's an interesting phenomenon, Hale-Bopp, because it's going to be a majo
 Because you see, we don't live just on the Earth. We live in a machine that's built of the Earth and the Moon together. The Moon's rotating around the Earth in the direction it does, and with just the right amount of gravitational pull on the on the Earth, is what slows the rotation-driven winds of this planet down to the point where life can exist. If there was no moon, we would have a continuous three hundred mile an hour maelstrom going on around this planet. There would be no no no higher life forms on Earth.
 
 [00:54:54] Art Bell:  
-You need not go any further in in describing the apparent perfection. It is that. Do you think somebody did it?
+You need not go any further in describing the apparent perfection. It is that. Do you think somebody did it?
 
 [00:55:00] Whitley Strieber:  
 Yep.

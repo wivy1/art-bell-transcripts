@@ -189,13 +189,13 @@ Right.
 And you know, again, if you want to hold the theory, the opinion that this is a neat piece of science fiction and De Palma pulled out of thin air the idea of a face on Mars and made his own, you know, you could make it stick in terms of the face that they have created that's in the so-called trailers. But there's another side to the story.
 
 [00:13:27] Art Bell:  
-Yeah, here it comes. Now listen very carefully, everybody. We we have talked to a person, no less than the editor of the National Post in Toronto, the entertainment editor for the National Post in Toronto, Canada, whose name is, Richard?
+Yeah, here it comes. Now listen very carefully, everybody. We have talked to a person, no less than the editor of the National Post in Toronto, the entertainment editor for the National Post in Toronto, Canada, whose name is, Richard?
 
 [00:13:41] Richard C. Hoagland:  
 Well, I thought we were going to give him away.
 
 [00:13:43] Art Bell:  
-Oh. Well, I I thought you meant that that was your other source you were talking about.
+Oh. Well, I thought you meant that that was your other source you were talking about.
 
 [00:13:48] Richard C. Hoagland:  
 No, I. Well, okay. In other words, you said we're not playing conspiracy here.
@@ -500,7 +500,7 @@ Well, I can imagine Richard, the people in the studio sitting there and saying, 
 Given that we already know some of the interesting things that are touched on in the film, the story notwithstanding the characters and their reaction and all that, we know they deal with the Martians as the progenitors of humankind.
 
 [00:30:07] Art Bell:  
-Yeah, that's no secret. I mean, they they hold up the DNA strands and everything, so it's no secret.
+Yeah, that's no secret. I mean, they hold up the DNA strands and everything, so it's no secret.
 
 [00:30:12] Richard C. Hoagland:  
 We were there, you know, 20 years ago, folks. That's what the Monuments of Mars, the City on the Edge of Forever, the book I wrote covering this entire investigation for the last almost 20 to 25 years, details with the evidence to support it. So you know, the only thing they can do to really put it over the top, the only thing De Palma could do, a la his brother, remember Bruce De Palma, his brother, the physicist who worked so closely with us,
@@ -512,7 +512,7 @@ Yes,
 Who I debuted at the United Nations in terms of his stunning physics experiments, which confirmed in the lab the hyperdimensional physics model we developed, à la Cydonia. There is another report which. Should I wait till Thursday to let David tell you directly, or should I give it away tonight? We have some very important news regarding first-person news regarding Bruce De Palma and Brian De Palma that David Giammarco will tell you from a first-person testimony on Thursday night. So there is a critical piece of evidence that there was a very close relationship in Bruce's final days on this planet before he died between these two brothers, and that can only mean, in a logical way of thinking, that Brian De Palma is looking to history and not to NASA, and maybe has risen to the occasion in a way that will make us all very proud come Friday night.
 
 [00:31:40] Art Bell:  
-This just is all impossible, and I I just really can't put my finger on.
+This just is all impossible, and I just really can't put my finger on.
 
 [00:31:46] Richard C. Hoagland:  
 Well, you know, it's really impossible. Is you know, you obviously forgotten, but when I think back where I was precisely one year ago tonight, in an emergency room, you know, with tubes stuck in me,
@@ -722,7 +722,7 @@ The adjacent room,
 In the adjacent room, that's right. She calls them once she's
 
 [00:44:25] Richard Roeper:  
-Out. And then in the next room, there's the potential recipient of the organ who just happens to be a match, whose kidney who's ready for the surgery. So as is the case in a lot of these urban legends, are when you really start dissecting them, if you will, you'll see that they they really don't pan out. But again, yeah, I mean, is it true that men have been slipped Mickeys and have been knocked out by gals? Absolutely.
+Out. And then in the next room, there's the potential recipient of the organ who just happens to be a match, whose kidney who's ready for the surgery. So as is the case in a lot of these urban legends, are when you really start dissecting them, if you will, you'll see that they really don't pan out. But again, yeah, I mean, is it true that men have been slipped Mickeys and have been knocked out by gals? Absolutely.
 
 [00:44:48] Art Bell:  
 Yeah, but Richard, I almost read this one on the air. I went. Oh my god! I mean, there are so many horror stories in real life. That's why these things work because I think the American people are numb to what can go on, you know, kids killing kids, six year old, jail on all that kind of stuff. So, it's one of those things where you go, oh, geez, you know, right over the hill from me. Usually it's Vegas, and so I came that close to reading that on the air.
@@ -923,7 +923,7 @@ Well, we’re to imagine that maybe the tabloid paid a model a couple hundred do
 It's a fun story. I see. All right. Well, let's see. You've got so many here that I want to know about the bar the prehistoric Barbie doll.
 
 [01:01:04] Richard Roeper:  
-Yeah, that's kind of a fun one. That's the story about the burnt out hippie who keeps digging up things in his backyard and thinking he's found artifacts from a previous time, and he sends them in to the Smithsonian, and they they finally write him a letter back in very technical terms, explaining to him that what he thinks is this prehistoric fossil is actually a Barbie doll, and they they use all these terms that make it seem like you know they're basically trying to tell him, hey, you know you're nuts and you're wasting our time. And supposed letter from the Smithsonian has been circulating for years because it's like it's supposed to be example of how they're wasting our time with government money and resources by responding to these nutcases. But you call the Smithsonian and they say, look, you know we've never had anybody who's received a Barbie doll, and if we did, we wouldn't waste our time sending him a letter back explaining to him that he sent us a Barbie doll.
+Yeah, that's kind of a fun one. That's the story about the burnt out hippie who keeps digging up things in his backyard and thinking he's found artifacts from a previous time, and he sends them in to the Smithsonian, and they finally write him a letter back in very technical terms, explaining to him that what he thinks is this prehistoric fossil is actually a Barbie doll, and they use all these terms that make it seem like you know they're basically trying to tell him, hey, you know you're nuts and you're wasting our time. And supposed letter from the Smithsonian has been circulating for years because it's like it's supposed to be example of how they're wasting our time with government money and resources by responding to these nutcases. But you call the Smithsonian and they say, look, you know we've never had anybody who's received a Barbie doll, and if we did, we wouldn't waste our time sending him a letter back explaining to him that he sent us a Barbie doll.
 
 [01:01:57] Art Bell:  
 All right, this is one that I get. I think I get it every day, actually. And this is kind of adult oriented, but it's the Good Luck Mr. Gorsky story about the first man upon the moon and Neil
@@ -968,7 +968,7 @@ Yeah, he really is. And and the folks at NASA strongly advised me that I probabl
 Just wanted to thank you, Neil. So that one-I mean, I literally get that one every day. That one is really back up and going.
 
 [01:05:23] Richard Roeper:  
-Yeah, and once again, because of the internet, I think if if not for the internet, some of these stories might finally die out. But they just keep getting reborn, and you'd think that, especially you know, the younger people who are so cynical about you know, don't believe everything you read or don't you know believe half of what you hear. You'd think people would be more jaded, but I swear they hear these stories and they they still think that because it's on the internet, it must be true.
+Yeah, and once again, because of the internet, I think if if not for the internet, some of these stories might finally die out. But they just keep getting reborn, and you'd think that, especially you know, the younger people who are so cynical about you know, don't believe everything you read or don't you know believe half of what you hear. You'd think people would be more jaded, but I swear they hear these stories and they still think that because it's on the internet, it must be true.
 
 [01:05:45] Art Bell:  
 Well, there's no way, is there? I mean, but but this was, of course, these went around even before the internet, not so well as today. But there must be some way to finally track down the author of this thing, somebody wrote it with feeling. I mean, they really had to think this out to get this as this good a story. And wouldn't it be wonderful to somehow find that person?
@@ -1577,7 +1577,7 @@ Flagstaff. All right.
 Yes. Well, to get back to Walt Disney, on the cover of the Little Mermaid, there's a picture of a male's genitalia on the cover.
 
 [01:46:00] Richard Roeper:  
-Yeah, there's some sort of structure in the background that looks really, really like male genitalia, and you know they they denied that that cover art looked like that, yet they changed that in in subsequent versions of the video. So whether or not it was intentional, it sure looked like that's what you were seeing there. So they did rectify the situation.
+Yeah, there's some sort of structure in the background that looks really, really like male genitalia, and you know they denied that that cover art looked like that, yet they changed that in subsequent versions of the video. So whether or not it was intentional, it sure looked like that's what you were seeing there. So they did rectify the situation.
 
 [01:46:25] Caller 4 (Brent):  
 All right. Well, I have another one. Now this is a total urban legend. My friend told me this, and he heard it from another friend, that on the internet, there's a man who actually showed live human mutilation over the internet. Yeah,
@@ -1923,7 +1923,7 @@ I was talking to the world.
 You were you were actually awake at that hour.
 
 [02:02:21] Chad Martin:  
-I I get up in the mornings before the sun comes up, get my coffee on. I put the phone in receiver, and I have stood in that phone booth to-up to three eight, from seven to three. Seven in the morning till three in the morning.
+I get up in the mornings before the sun comes up, get my coffee on. I put the phone in receiver, and I have stood in that phone booth to-up to three eight, from seven to three. Seven in the morning till three in the morning.
 
 [02:02:33] Art Bell:  
 Till three in the morning.
@@ -2319,7 +2319,7 @@ So then you're just sort of like a, if somebody were to see you at a distance, i
 Oh, I bet it would.
 
 [02:18:58] Art Bell:  
-Well, there's one other aspect I want to ask you about this, and that is, because of where you're going, we all know this part of the world. I I live adjacent to Area 51.
+Well, there's one other aspect I want to ask you about this, and that is, because of where you're going, we all know this part of the world. I live adjacent to Area 51.
 
 [02:19:09] Chad Martin:  
 Yeah, I know.
@@ -2457,7 +2457,7 @@ Yeah.
 And you're all alone, and it's nighttime, and it's dark, and here comes this thing toward you. I mean, you could imagine being I don't know disemboweled and left in the desert like a gutted cow.
 
 [02:25:23] Chad Martin:  
-Well, you know, actually, Art, you know, I'm not worried about that because of past experiences. I I kind of knew what they were there for. I hope I don't sound like a nut, but I kind of knew what was going to happen. I asked for it, and then I decided I changed my mind, and it left me alone. But it's exactly so you you wished it there. Oh, from I've seen it before, and now there
+Well, you know, actually, Art, you know, I'm not worried about that because of past experiences. I kind of knew what they were there for. I hope I don't sound like a nut, but I kind of knew what was going to happen. I asked for it, and then I decided I changed my mind, and it left me alone. But it's exactly so you you wished it there. Oh, from I've seen it before, and now there
 
 [02:25:45] Art Bell:  
 Are those. There are those. Chad, they would say two things: one, that you were a victim of exposure, that you had been out in the desert sun and cold too long, and you began to hallucinate.
@@ -2574,7 +2574,7 @@ Your sisters are though.
 Yes. I just see them on holidays.
 
 [02:30:51] Art Bell:  
-And I I take it that you've at least told your sisters what you do.
+And I take it that you've at least told your sisters what you do.
 
 [02:30:54] Chad Martin:  
 Oh yeah, they don't. Every time I leave the house, they they can't they can't believe what I'm going to do. When I came back from Japan, they cannot believe I mean what I told them I did over there. It was just for real.
@@ -2586,7 +2586,7 @@ Yeah, I have some Japan stories myself.
 Yeah,
 
 [02:31:07] Art Bell:  
-And anyway, but but they they don't think you're unbalanced.
+And anyway, but but they don't think you're unbalanced.
 
 [02:31:14] Chad Martin:  
 You know, yeah, they joke about it. They say you know you must have a chemical imbalance in your brain or something. But you know, I have a good time, and I don't worry about what other people. If you go through life worrying about what other people think about you, you're an old man, and you've never done anything you really want to do because you're worried about what another human being is going to think of you. You're right. Oh no, you're right. Yeah, you can't live like that.
@@ -2631,7 +2631,7 @@ Yes.
 And did you manage to tape the voices of the people calling, or
 
 [02:32:36] Chad Martin:  
-Actually, I I haven't been able to do that. I'm someone has. I'm involved in a a film crew found me one night when I was up there after a film crew. A film crew from L. A. came up to shoot a short documentary on the loneliest phone booth on the planet. They they pulled Art. Art, listen to this. It's like one in the morning. I'm out in the middle of nowhere. I got a sleeping bag over my head. I got three candles lit, and off in the distance because you can see, you know, miles away. Oh yeah. I see these lights coming toward me, and I'm thinking, my God, I don't have aliens and humans coming at me right now. I feel safer, you know. Who drives in the middle of the desert at this time of night? Are they dumping a body out? Are they seeing my candles? I'm blowing out candles. Yup. I still can't let go of the phone. I'm talking to this girl in Germany. They pull up. It turns out the LA film crew. they look at my journal, my phone log. They look at me, and they find out what I've been doing out there. Now I'm in this independent film, and they shot a bunch of footage of it. And it's just.
+Actually, I haven't been able to do that. I'm someone has. I'm involved in a a film crew found me one night when I was up there after a film crew. A film crew from L. A. came up to shoot a short documentary on the loneliest phone booth on the planet. They they pulled Art. Art, listen to this. It's like one in the morning. I'm out in the middle of nowhere. I got a sleeping bag over my head. I got three candles lit, and off in the distance because you can see, you know, miles away. Oh yeah. I see these lights coming toward me, and I'm thinking, my God, I don't have aliens and humans coming at me right now. I feel safer, you know. Who drives in the middle of the desert at this time of night? Are they dumping a body out? Are they seeing my candles? I'm blowing out candles. Yup. I still can't let go of the phone. I'm talking to this girl in Germany. They pull up. It turns out the LA film crew. they look at my journal, my phone log. They look at me, and they find out what I've been doing out there. Now I'm in this independent film, and they shot a bunch of footage of it. And it's just.
 
 [02:33:30] Art Bell:  
 Are you going to? Are you going to be in some sort of a, A and E special or something?
@@ -3190,7 +3190,7 @@ Huh?
 Got a nice videotape of our Canadian singer up here. What's his name? Accord. Oh, my mind's stumped right now. That's right. Anyways, I can drop that down there for you when I drop by there. What I wanted to know was, do you remember if he said it was south of Interstate 15? There's a recreation area called Providence. You know,
 
 [03:01:16] Art Bell:  
-I I had the sense that he didn't want to tell us exactly where it was, and I I don't blame him.
+I had the sense that he didn't want to tell us exactly where it was, and I don't blame him.
 
 [03:01:22] Caller 16 (Chris):  
 There's one little bit of irony there.
@@ -3391,13 +3391,13 @@ Oh man,
 Let's be fair here.
 
 [03:05:17] Caller 18 (Adam):  
-I I was thinking of becoming an animator at one point in time. We're sick.
+I was thinking of becoming an animator at one point in time. We're sick.
 
 [03:05:23] Art Bell:  
 Well, you know, even animators need a little comic relief every now and then.
 
 [03:05:28] Caller 18 (Adam):  
-Yeah, I know. I I know some twisted people.
+Yeah, I know. I know some twisted people.
 
 [03:05:30] Art Bell:  
 Well, oh, you do. So in other words, you work with twisted people.

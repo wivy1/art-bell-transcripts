@@ -38,7 +38,7 @@ I thought I thought you were, you know, I said to myself, "Man, he's really done
 Now remember that that our company's reputation is on the line on something like Yeah, I guess it was me and the company, but it really wasn't a risk at all. Once you master technical remote viewing skills, you can trust the data enough to be able to do that and know that you're not taking a risk. That, and because of the crash of Egypt Air Flight 990, was only take intermediate skills in remote viewing. Many of the tape trainees can could have done that, so it really was not a difficult problem to solve.
 
 [00:06:29] Art Bell:  
-Well, it sure did blow me away. I mean, when they came out with the news the next week after they they brought up those flight recorders, I went, "Oh my God!"
+Well, it sure did blow me away. I mean, when they came out with the news the next week after they brought up those flight recorders, I went, "Oh my God!"
 
 [00:06:37] Edward A. Dames:  
 Yeah, I told you what they were bringing. When when the voice, the cockpit voice recorder is brought up, it will validate what I just said, you know,
@@ -50,7 +50,7 @@ And it did. Is there any more on it? Have you done any further work on 990? Inte
 990 anymore. It's been politicized, but that could have been predicted. It doesn't take a remote viewer to know to to predict what would have happened for the for Egypt Air and the Egyptian government to even suggest or intimate that one of their crew members had a psychological problem would be very unacceptable to their State Department. It reminds me, the reminds me situation reminds me very much of the O.J. Simpson trial. My company, when we were based in Beverly Hills, was very very much involved in locating the Nicole Simpson murder weapon. The weapon itself, we spent a lot of time and effort to pinpoint the location of the weapon and attempt to retrieve it. But it reached a point where it would not have made any difference anyway because the trial was so political in nature.
 
 [00:08:13] Art Bell:  
-I watched every day of that trial religiously. I I don't know what it was about that trial, but
+I watched every day of that trial religiously. I don't know what it was about that trial, but
 
 [00:08:22] Edward A. Dames:  
 Well, the politics overruled justice in that case, and and this situation, flight 990, reminds me of that in certain ways.
@@ -77,7 +77,7 @@ That's correct. You can say that until the likelihood on the horizon becomes-I u
 Yes.
 
 [00:11:03] Edward A. Dames:  
-And all of the participants in this project who worked this blind, they did not know what the target is the same way that we train. They sketched people sitting in front of a television. That's it. Not a winner of an election, and that is the way that the collective unconscious or the matrix. And by the way, we we used that term long before the movie did. Told us that the that the outcome had not yet been determined as far as we're concerned.
+And all of the participants in this project who worked this blind, they did not know what the target is the same way that we train. They sketched people sitting in front of a television. That's it. Not a winner of an election, and that is the way that the collective unconscious or the matrix. And by the way, we used that term long before the movie did. Told us that the that the outcome had not yet been determined as far as we're concerned.
 
 [00:11:32] Art Bell:  
 Well, what was the what did that mean? People sitting in front of a TV, they were watching the election results.
@@ -95,7 +95,7 @@ An absolute piece of cake. In fact, what I might do tonight during your breaks i
 For sure, you're in a kind of a stress situation where you're on the air and and your mind would be on the program. So, but but you're well trained enough that you could potentially do it.
 
 [00:13:36] Edward A. Dames:  
-Yes, in fact, I might get that a crack tonight. That would be a fun thing for me to do because I I have a lot of fun in my work too. It's a very powerful tool, but it's still it is fun. That's why this this month marks the tenth anniversary since I founded the company 10 years ago. So we're looking at what we want to do for the next 10 years, and I'd like to take the Doctor Doom hat off, although it's kind of glued to my head. I think my head has grown into
+Yes, in fact, I might get that a crack tonight. That would be a fun thing for me to do because I have a lot of fun in my work too. It's a very powerful tool, but it's still it is fun. That's why this this month marks the tenth anniversary since I founded the company 10 years ago. So we're looking at what we want to do for the next 10 years, and I'd like to take the Doctor Doom hat off, although it's kind of glued to my head. I think my head has grown into
 
 [00:14:03] Art Bell:  
 It. Well, look, it's not your fault. I mean, we are in very turbulent times. The millennium is about to change. Y2K looms. The sun is going berserk. A lot of things are happening, and you can't help. It's like the news. The news really can't help reporting what happens if it's sort of negative. Most news is negative. That's what people are interested in, and so it's really the same for you. If you see a negative event in the future, then you got to tell. I mean, you got to tell it like it is, right? That's
@@ -119,7 +119,7 @@ Thank you.
 Where were we? We were meandering about, and you were talking about some bolides, possible other things.
 
 [00:15:33] Edward A. Dames:  
-You know, when we remote view, we we don't make any preconceived. We have no preconceived notions or assumptions about what a target, a person, a place, a thing, an event may be, even though the reports will state unequivocally that that this was such and such or so and so, we as remote viewers, as professionals, to never go into a target or problem set with any preconceived notions about what something may be. Okay.
+You know, when we remote view, we don't make any preconceived. We have no preconceived notions or assumptions about what a target, a person, a place, a thing, an event may be, even though the reports will state unequivocally that that this was such and such or so and so, we as remote viewers, as professionals, to never go into a target or problem set with any preconceived notions about what something may be. Okay.
 
 [00:16:05] Art Bell:  
 Are you an NFL fan?
@@ -242,7 +242,7 @@ Mars? Only one probe that I talked about before was, and I'll go over that again
 Something headed toward it.
 
 [00:30:52] Edward A. Dames:  
-That's what it appears. But appearances can be deceiving. Appearances can always be deceiving, and for us with very fallible minds, appearances mostly are deceiving. This was not an object. It was a burst of energy that impacted on the camera and spacecraft, and appeared to be an object. In fact, there was an object, and it fired a particle beam, not a weapon, but a particle beam. What could be an interrogation beam at the Phobos Two spacecraft? There was something in orbit around Mars that projected this particle beam in Oh, brother! And it and it and it burned up some of the semiconductors in in the spacecraft. But what was more interesting to us was this shape. It looked like a big sand dollar. This thing that was settled down in the Martian sand that very rapidly rose from the Martian surface and came into physical contact with the Peepis Two spacecraft. Wow! So we sketched this and returned this to the Russians. And what did the Russians say? Well, they were they were pretty fiber gasseded because it turns out that they held back some of the photos that they did not give to the public.
+That's what it appears. But appearances can be deceiving. Appearances can always be deceiving, and for us with very fallible minds, appearances mostly are deceiving. This was not an object. It was a burst of energy that impacted on the camera and spacecraft, and appeared to be an object. In fact, there was an object, and it fired a particle beam, not a weapon, but a particle beam. What could be an interrogation beam at the Phobos Two spacecraft? There was something in orbit around Mars that projected this particle beam in Oh, brother! And it and it and it burned up some of the semiconductors in the spacecraft. But what was more interesting to us was this shape. It looked like a big sand dollar. This thing that was settled down in the Martian sand that very rapidly rose from the Martian surface and came into physical contact with the Peepis Two spacecraft. Wow! So we sketched this and returned this to the Russians. And what did the Russians say? Well, they were they were pretty fiber gasseded because it turns out that they held back some of the photos that they did not give to the public.
 
 [00:32:07] Art Bell:  
 You mean they've still got photographs we haven't seen?
@@ -266,7 +266,7 @@ Correct. Machines made by another race. Oh. And they're essentially robots, sent
 All right, Ed. Hold it there. We'll be right back. We're at the top of the hour. PsiTech Major Ed Dames Dames is my guest, so there is something on Mars, and there's a forbidden no-fly zone. We're talking about so many remote viewers being out there. Somebody sent me this. Says I've got a question Ed may not wish to answer, but I think it's a good one. Ed, would it be possible for someone to technically remote view another's TRV session? For example, could one remote view your secret information regarding contrails or the spiritual evolution that you hinted at during the last program?
 
 [00:33:37] Edward A. Dames:  
-I noticed on my bulletin board on our website that somebody asked. That must be the same person that asked that question on our bulletin board. We we teach for free advanced training on the Bolton board. Right. We have a chat room. My vice president is in there right now in case anybody wishes to. Oh no kidding! She's in there live. Yes, Johnny Duref is in there live, and there's a lot of
+I noticed on my bulletin board on our website that somebody asked. That must be the same person that asked that question on our bulletin board. We teach for free advanced training on the Bolton board. Right. We have a chat room. My vice president is in there right now in case anybody wishes to. Oh no kidding! She's in there live. Yes, Johnny Duref is in there live, and there's a lot of
 
 [00:34:01] Art Bell:  
 People in our own chat room. Okay, we've got a link up. You do the. Let's see the. It's `www.psitech.net` that's p s i t e c h dot net.
@@ -284,13 +284,13 @@ Unequivocally, yes. There are no secrets. No secrets. Using this very powerful t
 Katie, bar the door. Yeah, I like that one.
 
 [00:35:07] Edward A. Dames:  
-Ed, I I use it to look at myself after all these years. I'm going to talk about some things I have to talk about tonight that are of interest. But I I turn this tool inward now. I want to know who and what I am. I mentioned before that you know I walked out to the end of my own life and looked back. That's when I discovered what I could have
+Ed, I use it to look at myself after all these years. I'm going to talk about some things I have to talk about tonight that are of interest. But I turn this tool inward now. I want to know who and what I am. I mentioned before that you know I walked out to the end of my own life and looked back. That's when I discovered what I could have
 
 [00:35:29] Art Bell:  
 Been. You look at your own death.
 
 [00:35:31] Edward A. Dames:  
-Yes, I I walked to that point and looked back at my life to get a perspective on on my life from that point of view. No pun intended. And that's what I discovered. What I could have
+Yes, I walked to that point and looked back at my life to get a perspective on on my life from that point of view. No pun intended. And that's what I discovered. What I could have
 
 [00:35:45] Art Bell:  
 Been. Were you disappointed in what you have become versus what you could have been?
@@ -344,13 +344,13 @@ I I wouldn't. I just don't want to talk about on the air. There's no need to fri
 But go ahead and tell us what it's going to be and
 
 [00:39:18] Edward A. Dames:  
-When. I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to to take a look at what is going down out there in in terms of potential enemies or threats, and PsiTech for a number of years, we we looked at counterterrorism things, and I stumble across this one about a week ago. It involves an Islamic militant terrorist group that will... is planning with a very high likelihood, I might add, to employ rocket-propelled grenades and automatic weapons against a certain area of a North American city. The kill zone is one that is very well known. It's the center mass this this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and that's being done. I'll send you a copy
+When. I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to to take a look at what is going down out there in terms of potential enemies or threats, and PsiTech for a number of years, we looked at counterterrorism things, and I stumble across this one about a week ago. It involves an Islamic militant terrorist group that will... is planning with a very high likelihood, I might add, to employ rocket-propelled grenades and automatic weapons against a certain area of a North American city. The kill zone is one that is very well known. It's the center mass this this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and that's being done. I'll send you a copy
 
 [00:40:57] Art Bell:  
 Of that. Well, I have enough right here with regard to what you sent me to put it in a sealed envelope. I'm not sure what I'll do with it. Maybe I'll mail it to Keith Rowland or something. I don't know. Somebody and just keep it and hold it because you have given me the location. Now there would be no service to the people to give them any more details. It would just panic people, and I don't want to do that. How significant? How serious? How many casualties? What kind of scale of incident are you talking
 
 [00:41:32] Edward A. Dames:  
-About? Oh, I I think we're looking at something less than Kansas City bombing or the World Trade Center bombing.
+About? Oh, I think we're looking at something less than Kansas City bombing or the World Trade Center bombing.
 
 [00:41:42] Art Bell:  
 Something. I think you probably meant Oklahoma City.
@@ -425,7 +425,7 @@ To your credit, Ed, you have been saying this now. My God, as you said for two o
 That's correct. So I want to cover just these few things for really the last time. I've been saying this for years now, and I just want to review the bidding so that people are are are fully apprised of what to expect in the next couple of decades, particularly the next decade, and that's increased volcanism, a lot of new volcanoes, a lot of new volcanic activity, but more than that, that these that the activity of the sun will result in a tremendous amount of crop loss and loss of fresh water. Fresh water will be an extremely important thing consideration in the future. I'm in the Hawaiian Islands. There's a lot of fresh water here. Think about that. You know, if you really do want to move, fresh water is important. It's also important to to live in a community where if the lights go out, you don't have to arm yourself. You know what I mean. But to get back to the geophysics here, crop loss. We're going to face a tremendous amount of crop loss. That means starvation. The first thing that will starve will be cattle. Cattle will starve, and then and I'll tell you what that will mean. It will mean that there'll be a lot less milk, and mothers will really have to start thinking ahead about alternatives to feed their babies, human babies. That's going to be very important very soon, because as crops fail, there won't you know cattle eat eat eat eat green things. Yeah,
 
 [00:55:33] Art Bell:  
-And I know it's been true in in past droughts that a cattle, of course, can no longer be supported, and when they can't be, they are slaughtered for their meat.
+And I know it's been true in past droughts that a cattle, of course, can no longer be supported, and when they can't be, they are slaughtered for their meat.
 
 [00:55:42] Edward A. Dames:  
 That's right, and there's going to be super droughts now, very very quickly, and crops will fail very quickly, and as they do, the stresses on crops in terms of phytopathology and plant pathology, a lot of opportunistic microbial plant diseases will pop up and decimate crops. The things that are not crops that are not killed by drought will be decimated by microbial diseases, crop diseases and this is a very important consideration. That will happen fast, so and and soon. Yes, very soon. Beginning, beginning now, right now, and and it will increase on exponentially in the out years. In the next century, you can look for a return of another ice age in the northern hemisphere, and that you're right on the money if you wrote about that. I did not read your new book yet. I don't even know if it's out
@@ -488,7 +488,7 @@ And and I think that this is you know all of this doom and gloom is is not neces
 I know that's what the Hopi say too. Yeah, it's not necessarily a bad thing, but that depends on your point of view. I agree. In other words, for a lot of people, there's going to be some bad hair days. Yeah. Yeah. I agree. All right. Two questions that I know you're not going to be able to answer, but I've got to read them because I'm getting droves of faxes and email. Art, please ask Ed to go into some detail about the contrails, please. They're now a daily occurrence here in Boise, Idaho. I saw them on the NFL Sunday while watching the St. Louis Rams. Carolina Panther is a ground level shot. Cut the top of the stadium and the sky, and the contrails were streaked all across the stadium sky. This is now so obvious it's being put in our face. Please, what is it?
 
 [01:04:10] Edward A. Dames:  
-Art, this is this is one of the few times in in the more than three years that I have done your show, where, again, that I cannot comment on what some of those contrails are. And I'll reiterate what I've said in two of your past programs was on the air. That is because one of the some of the contrails are part of a defense program to protect this country. If I were to tell your listeners and and yourself what what this program was, it would breach. Number one, I would go to jail very quickly. Would not pass go, not collect two hundred, and number two, your listeners would be very angry at me
+Art, this is this is one of the few times in the more than three years that I have done your show, where, again, that I cannot comment on what some of those contrails are. And I'll reiterate what I've said in two of your past programs was on the air. That is because one of the some of the contrails are part of a defense program to protect this country. If I were to tell your listeners and and yourself what what this program was, it would breach. Number one, I would go to jail very quickly. Would not pass go, not collect two hundred, and number two, your listeners would be very angry at me
 
 [01:05:03] Art Bell:  
 Because I
@@ -560,7 +560,7 @@ I know,
 And I think it's about time we turn our attention to some positive things. That's what that's what I want to do to start this new millennium off. And we have we have in-house a real showstopper coming up. Oh, it's the grand prize of remote viewing, and we're going to go for it. A big treasure hunt, very significant treasure hunt, is what what what? It's our new millennium project. Well, well, yes. It's a it's a treasure hunt. We're in SciTech. We're going to put an X on a pinpoint location of one one of the big the grandest treasures in history.
 
 [01:10:48] Art Bell:  
-Ah, and by that, I I assume you don't mean a big chest filled with gold coins and trinkets.
+Ah, and by that, I assume you don't mean a big chest filled with gold coins and trinkets.
 
 [01:10:55] Edward A. Dames:  
 No, no, actually we don't. That's not what that not the Lost Dutchman Mine, not General Yamashita’s treasure. Something else. Are you going? Something else is very apropos to the changing millennium. Are
@@ -641,7 +641,7 @@ And I have really three quick questions, and then I'll hang up so you guys can c
 Right. All right. That's one, two. And
 
 [01:17:12] Caller 1:  
-Then I am LDS and contact. contrary to some opinion, we are not cultists, and we do believe in in Jesus Christ and the things that He taught. However, are you familiar with the Book of Mormon? And he talked about looking for the Ark of the Covenant. Have you ever thought about looking for the supposed golden plates from which the Book of Mormon was translated?
+Then I am LDS and contact. contrary to some opinion, we are not cultists, and we do believe in Jesus Christ and the things that He taught. However, are you familiar with the Book of Mormon? And he talked about looking for the Ark of the Covenant. Have you ever thought about looking for the supposed golden plates from which the Book of Mormon was translated?
 
 [01:17:36] Art Bell:  
 Okay,
@@ -1014,7 +1014,7 @@ No, there are parts of these structures that are actually moving. They they fulf
 Gotcha. All right, first time caller line. You're on the air with Major Ed Dames. Good morning.
 
 [01:47:50] Caller 7:  
-Thanks. Good morning, Art. And oh, I'm so glad I got through, Major Dames. I've tried to call before. I really enjoy this this evening, and some of it's so over it's, but it's it's. I feel connected. I wanted to ask Major Dames if he is giving any lectures anytime soon in the Los Angeles area. And I also wanted to ask. I called before art. I I got to run the line. I'm sorry, I'm calling on the first time caller line, but I'd ask. I was trying to ask a question about visions and psychic stuff, and I wondered. I tried a long time ago to get through to Major Dames, but I wondered if. Natural, you know, like visions and psychic ability or whatever, you know, predispose someone to be able to. Do technical remote viewing, and in other words, is this something I'd want to pursue? Not on basis, just for my own curiosity, because I've had eerie, predictive type visions.
+Thanks. Good morning, Art. And oh, I'm so glad I got through, Major Dames. I've tried to call before. I really enjoy this this evening, and some of it's so over it's, but it's it's. I feel connected. I wanted to ask Major Dames if he is giving any lectures anytime soon in the Los Angeles area. And I also wanted to ask. I called before art. I got to run the line. I'm sorry, I'm calling on the first time caller line, but I'd ask. I was trying to ask a question about visions and psychic stuff, and I wondered. I tried a long time ago to get through to Major Dames, but I wondered if. Natural, you know, like visions and psychic ability or whatever, you know, predispose someone to be able to. Do technical remote viewing, and in other words, is this something I'd want to pursue? Not on basis, just for my own curiosity, because I've had eerie, predictive type visions.
 
 [01:48:51] Art Bell:  
 All right, all right. All right, that's a clear question, and I think we've dealt with it before. The question really is: Does a natural psychic ability predispose one to be a better remote viewer?

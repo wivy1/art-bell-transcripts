@@ -250,7 +250,7 @@ Yes, I am.
 What do you think these beings represented?
 
 [00:39:56] Betty Andreasson Luca:  
-Well, for me, I believe that they represent more in our spiritual realm, even though they they are in the physical also. Man is made of body, soul, and spirit, and we deal primarily with our physical being, and once in a while with our emotional and soul part of our being, but our spiritual part we somehow have eliminated. and this is the whole person, body, soul, and spirit. And I believe now we are coming to a point where the spirit, our spirit, is going to have to open up and recognize who we really are. And these beings are are coming to the forefront for us to realize who we really are.
+Well, for me, I believe that they represent more in our spiritual realm, even though they are in the physical also. Man is made of body, soul, and spirit, and we deal primarily with our physical being, and once in a while with our emotional and soul part of our being, but our spiritual part we somehow have eliminated. and this is the whole person, body, soul, and spirit. And I believe now we are coming to a point where the spirit, our spirit, is going to have to open up and recognize who we really are. And these beings are are coming to the forefront for us to realize who we really are.
 
 [00:40:58] Art Bell:  
 Doctor, Doctor Fowler, Raymond Fowler said that he thinks they're trying to get us a message with regard to the way we're treating Earth.
@@ -352,7 +352,7 @@ I know. Yes. There's a New Yorker magazine article, as I told Raymond, suggestin
 Mm-hmm. And we see all the problems with the different viruses that is just running rampant, and so forth. So, I mean, there is so much that is involved here. Also, the chemicals that have been used on our produce and everything, the ground is saturated by it, and that can be picked up in the DNA of the people from all over the world. It shows that this. What happens is the chemicals break down to estrogen, and it's causing a problem and possibly sterility in in certain people.
 
 [00:48:46] Art Bell:  
-Or perhaps in many people, that then may account for the. I'm always looking at motivation. Everybody tries to figure out what it is they're doing. Perhaps these experiments are designed to simply monitor the degree of deterioration in in us. Could that be?
+Or perhaps in many people, that then may account for the. I'm always looking at motivation. Everybody tries to figure out what it is they're doing. Perhaps these experiments are designed to simply monitor the degree of deterioration in us. Could that be?
 
 [00:49:06] Betty Andreasson Luca:  
 Yes, that's quite possible. The biopsies that are often like scars, often seen on abductees. It may be that they are checking what is going on in our system due to pollution and nuclear waste being emptied in the water or air.
@@ -471,7 +471,7 @@ That's right. I think that has been happening by the number of new people that y
 Do people tend to come to you with their stories?
 
 [01:03:16] Betty Andreasson Luca:  
-Yes, they do, because they can't talk to anyone else. And I have thousands of letters. So does Ray Fowler. Have boxes and boxes of letters from people all over the world describing their encounters and experiences which they cannot talk to their family or their clergy or anyone. They feel as if they'd be ridiculed. And because we have experienced these things, they they have Written to us and told us about them. At least it kept their off their chest. And
+Yes, they do, because they can't talk to anyone else. And I have thousands of letters. So does Ray Fowler. Have boxes and boxes of letters from people all over the world describing their encounters and experiences which they cannot talk to their family or their clergy or anyone. They feel as if they'd be ridiculed. And because we have experienced these things, they have Written to us and told us about them. At least it kept their off their chest. And
 
 [01:03:48] Bob Luca:  
 Many of these people are highly credible. They can be doctors, psychiatrists, military. I've spoken personally to people from every branch of the military: Air Force, Marines, Army, that have had experiences and so forth. And they can't really put their name to a statement because, for obvious reasons, there goes pension, jail, whatever.

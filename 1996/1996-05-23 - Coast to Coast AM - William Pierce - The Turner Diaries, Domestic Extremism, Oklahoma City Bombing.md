@@ -47,10 +47,10 @@ One of them was Jack London's *The Iron Heel*. Another was Harriet Beecher Stowe
 When I started, I didn't know how it was going to finish, but over a three-year period, I wrote the Turner Diaries, and I found that my friend Professor Oliver had been correct. I got a much larger response from the public to this fictional series than I had gotten to the serious nonfiction that I had written previously.
 
 [00:09:44] Art Bell:  
-You've jumped a question on me because I wanted to understand whether, in fact, from you, the Turner Diaries really was intended to be a real message carried in in a somewhat entertaining form, and you you have just confirmed that that is true. So it it really is it really is your message in that book.
+You've jumped a question on me because I wanted to understand whether, in fact, from you, the Turner Diaries really was intended to be a real message carried in a somewhat entertaining form, and you you have just confirmed that that is true. So it it really is it really is your message in that book.
 
 [00:10:07] William Pierce:  
-Well, yes, I I had a a very definite message in that book. The message, however, is not the details of the plot. That is, I am not trying to predict when I wrote that book in in 1975 to 1978 the specifics of what would happen in the United States. But I was looking ahead in a very general sort of way as to how the trends that I could see at that time might be extrapolated to twenty years later. And one of the things I saw was the advent of serious terrorism in the United States, and that is one thing that appears to be beginning to happen.
+Well, yes, I I had a a very definite message in that book. The message, however, is not the details of the plot. That is, I am not trying to predict when I wrote that book in 1975 to 1978 the specifics of what would happen in the United States. But I was looking ahead in a very general sort of way as to how the trends that I could see at that time might be extrapolated to twenty years later. And one of the things I saw was the advent of serious terrorism in the United States, and that is one thing that appears to be beginning to happen.
 
 [00:10:54] Art Bell:  
 Oh, there's no question about it. Oklahoma City was proof of that, and
@@ -244,13 +244,13 @@ Yeah, you know, as long as they do this among themselves, of course, more power 
 Yes,
 
 [00:26:27] William Pierce:  
-I did. I do sympathize with their basic position of just wanting to be left alone, of feeling that the government was pushing them too hard, even before they they did these things, which the government decided it had to step in and deal with forcefully.
+I did. I do sympathize with their basic position of just wanting to be left alone, of feeling that the government was pushing them too hard, even before they did these things, which the government decided it had to step in and deal with forcefully.
 
 [00:26:44] Art Bell:  
 Well, if we are to maintain any form or level of civilization, then there has to be some rule of law. I mean, their mortgages could not be paid, so they simply stopped paying them, and so forth and so on, and the checks and the death threats issued with regard to local officials. Now, should the FBI or should a government or law enforcement group be doing essentially what's being done right now, and that is trying to bring them to justice?
 
 [00:27:20] William Pierce:  
-Yeah, you know, if I go out and and take money away from my neighbor who is not part of my thing, so to speak, then I expect the government to to step in and say, "Hey, you can't do that. That's stealing. You have to give it back." One of the things that I've always been careful to do throughout my adult life is never borrow money, never be indebted to a bank, never be in the position of of having to make payments that I might not be able to make someday. These folks got themselves into that position where they began seeing the banks as their enemies as taking advantage of them because they they were overextended and the loans that they had taken out. And I understand that the government has to protect the interests of the folks outside the Freemen community as well as the interests of the folks inside the Freemen community.
+Yeah, you know, if I go out and and take money away from my neighbor who is not part of my thing, so to speak, then I expect the government to to step in and say, "Hey, you can't do that. That's stealing. You have to give it back." One of the things that I've always been careful to do throughout my adult life is never borrow money, never be indebted to a bank, never be in the position of of having to make payments that I might not be able to make someday. These folks got themselves into that position where they began seeing the banks as their enemies as taking advantage of them because they were overextended and the loans that they had taken out. And I understand that the government has to protect the interests of the folks outside the Freemen community as well as the interests of the folks inside the Freemen community.
 
 [00:28:16] Art Bell:  
 All right. Well, then, having said that, we are extensively we cover the whole state of Montana like a blanket. They've got radios. You are probably somebody they would listen to. The FBI surrounded them. Hundred FBI out there. They're getting ready to turn off the power. This whole thing is headed south. Bo Gritz has been there. State Senator Duke has been there. Both of them threw up their hands and said, " These people are not the Patriot Movement. These people are not the people you want to be supporting, and we can't do anything with them. They don't keep any agreements, and they walked away. So they're listening to you, no doubt, tonight. What advice would you give them with the FBI all around them, and no doubt some sort of violent resolution or dynamic entry, possible or probable?
@@ -368,7 +368,7 @@ Your book, that explosion. I mean, didn't at that moment when you began seeing t
 [00:42:03] William Pierce:  
 Well, you know, it it took a while for me to understand what had happened there. As I think, that's the case with most other people. You know, I I watched a lot of that that early newsreel coverage of the bombing, and one of the things that struck me was that this was within, say, the first hour after the bombing.
 
-They they were reporting that other unexploded bombs had been found in the building.
+They were reporting that other unexploded bombs had been found in the building.
 
 [00:42:33] Art Bell:  
 I recall that, yes.
@@ -451,7 +451,7 @@ The reason I killed was because had I not, would you have published me? Would yo
 Well, maybe so, or maybe this was just a rationalization after the fact. I don't know.
 
 [00:50:25] Art Bell:  
-That is, nevertheless, what he claimed, and is that not in in a lot of ways very similar to what your character did to the FBI building in Washington for very much the same reason?
+That is, nevertheless, what he claimed, and is that not in a lot of ways very similar to what your character did to the FBI building in Washington for very much the same reason?
 
 [00:50:37] William Pierce:  
 No, not not so. The bombing of the FBI building was for a very specific purpose. It wasn't to send a message to the government. It was to destroy a computerized identity card system that the government was developing, so it could keep track of all of its citizens.
@@ -674,7 +674,7 @@ Yes, it is too bad. It's too bad that we got ourselves in the position where we 
 During the interview with Mike Wallace on Sunday, he asked you about your admiration of Adolf Hitler. So let me ask you about it as well. What is it that you admire about Adolf Hitler?
 
 [01:10:23] William Pierce:  
-You know, after the First World War, Germany was in in pretty bad shape economically, they had a government known as the Weimar Republic, which tolerated homosexual behavior, which tolerated all sorts of things that a certain liberal set found very congenial, but which was very distressing to the more tradition-minded component in the among the German people. And Hitler developed policies and programs which restored Germany to health, not only to economic health, not only political strength, but to moral and spiritual health, he managed to get all of the German people, or virtually all of them, behind him with this policy. These policies that that he formulated, he did a job which was nothing short of miraculous. And I'm not the only one who has looked upon these policies with a degree of admiration. Winston Churchill, back prior to the Second World War, expressed his admiration for what Hitler had done in Germany for Hitler's policies and programs.
+You know, after the First World War, Germany was in pretty bad shape economically, they had a government known as the Weimar Republic, which tolerated homosexual behavior, which tolerated all sorts of things that a certain liberal set found very congenial, but which was very distressing to the more tradition-minded component in the among the German people. And Hitler developed policies and programs which restored Germany to health, not only to economic health, not only political strength, but to moral and spiritual health, he managed to get all of the German people, or virtually all of them, behind him with this policy. These policies that that he formulated, he did a job which was nothing short of miraculous. And I'm not the only one who has looked upon these policies with a degree of admiration. Winston Churchill, back prior to the Second World War, expressed his admiration for what Hitler had done in Germany for Hitler's policies and programs.
 
 [01:11:52] Art Bell:  
 When, when it finally got down to it, though, we all know what the Final Solution was. about that part of it?

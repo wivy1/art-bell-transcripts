@@ -179,7 +179,7 @@ Really?
 And it reminds me so much of like something out of a Stephen King movie. I just don't want to be the victim, you know, and then and I put in my notice today. And things.
 
 [00:27:10] Art Bell:  
-So in other words, you're out of there. You're quitting. I I don't blame you for a minute. What What have you seen, you know, on a computer screen that that shouldn't be there?
+So in other words, you're out of there. You're quitting. I don't blame you for a minute. What What have you seen, you know, on a computer screen that that shouldn't be there?
 
 [00:27:20] Caller 1:  
 It's a because it's a black screen with green writing on it. It reflects everything that's behind me.
@@ -419,7 +419,7 @@ Oh, what did he use to trap the ghost?
 Right. Just out of curiosity.
 
 [00:34:38] Art Bell:  
-He used some kind of microwave bug zappers. But you know, to and he had it somehow. He had trapped it in in a specific area. That was Rodney, actually. Ghost's name was Rodney, and it was. I I wouldn't be depending on doing that, you know, in such a big area as a machine shop. Right.
+He used some kind of microwave bug zappers. But you know, to and he had it somehow. He had trapped it in in a specific area. That was Rodney, actually. Ghost's name was Rodney, and it was. I wouldn't be depending on doing that, you know, in such a big area as a machine shop. Right.
 
 [00:35:05] Caller 1:  
 Well, thank you for your time, sir.
@@ -1420,7 +1420,7 @@ It uses-it's nothing really that odd. It has nozzles and things like that. And m
 Sure.
 
 [01:27:51] Albert Taylor:  
-That's what it sounds like. Except it's definitely controlled in each one of the the nozzles, which point out in in all different directions, so that it's capable of moving three dimensionally, fire depending on what the system is telling it to do. And all all three of the nozzles are nozzles are throttleable. It's really fascinating. I can't remember the name of the vehicle though. But you know, I I know you love this stuff, and I have tons and tons of stuff. So I'm just going to go through, and I'm going to get you a little care package, and I'm going to send it to you. Art. It's going to be some really nice stuff to look at.
+That's what it sounds like. Except it's definitely controlled in each one of the the nozzles, which point out in all different directions, so that it's capable of moving three dimensionally, fire depending on what the system is telling it to do. And all all three of the nozzles are nozzles are throttleable. It's really fascinating. I can't remember the name of the vehicle though. But you know, I know you love this stuff, and I have tons and tons of stuff. So I'm just going to go through, and I'm going to get you a little care package, and I'm going to send it to you. Art. It's going to be some really nice stuff to look at.
 
 [01:28:24] Art Bell:  
 I'm worried enough with all the stuff I have around here, you know. And and my guest last hour, she's not even there. Her answering machine isn't there.
@@ -1776,7 +1776,7 @@ Right?
 And we're there. There are few. And by the way, we're going to replay that interview this coming Saturday, I think. And it was so utterly, absolutely convincing. Her story, I must tell you, Albert, sounds sounded as good as any story you've ever told about all the good experiences you've had. I mean, she was every bit as sincere.
 
 [01:51:24] Albert Taylor:  
-Oh yeah, no, I I don't doubt that, you know. And that's the thing. See, this is what fascinating about when you leave the physical body, either temporarily or as the result of trauma, like in a near-death experience.
+Oh yeah, no, I don't doubt that, you know. And that's the thing. See, this is what fascinating about when you leave the physical body, either temporarily or as the result of trauma, like in a near-death experience.
 
 [01:51:35] Art Bell:  
 Right.
@@ -1809,7 +1809,7 @@ Really, it's like having a bad acid trip, right? Right?
 It's not. It can be very, very frightening.
 
 [01:53:01] Art Bell:  
-Well, people who have taken LSD in in negative circumstances have extremely negative experiences.
+Well, people who have taken LSD in negative circumstances have extremely negative experiences.
 
 [01:53:07] Albert Taylor:  
 Yeah, you can because you're open to extreme emotional levels, be it fear or love, and when you get into a fear mode, which most of us set off with that foot first, unfortunately, that that sets the tone for the experience, and and when that happens, all of a sudden your imagination, because that's something that you really have to control in the out of body experience, because you can really have a negative experience if your if your imagination runs amok.
@@ -1905,10 +1905,10 @@ That's true. They
 Are. So there are far more things out there than our puny little five senses can tell us, and through the out of body experience, that's tapping into that sixth or seventh area, and the experience brings on a knowing. It's not about belief because I wasn't a believer. Believe me, I wasn't a believer at all. I didn't buy into any of this stuff, but through the experiences, it has changed my awareness and it has let me know that I took the whole kit and caboodle. I bet the farm on what the five senses were telling me, and I was wrong.
 
 [02:00:51] Art Bell:  
-Bet the farm. Well, look, I I fail to understand how you can believe in a creator, how you can believe in angelic beings, and the basic goodness of all that is without belief. There's a ying, there's a yang, there's a good, there's a bad, there's a creator, there's probably an enemy of the creator. I mean, why wouldn't all of that follow that if there's one, there would be the other? Because in every other aspect of life, or even what we know about death, there is both,
+Bet the farm. Well, look, I fail to understand how you can believe in a creator, how you can believe in angelic beings, and the basic goodness of all that is without belief. There's a ying, there's a yang, there's a good, there's a bad, there's a creator, there's probably an enemy of the creator. I mean, why wouldn't all of that follow that if there's one, there would be the other? Because in every other aspect of life, or even what we know about death, there is both,
 
 [02:01:26] Albert Taylor:  
-Right? So you know the thing of the thing we we I think that we we make a mistake on if we compare the non-physical reality with the physical. We figure every these are the things we have in the physical world, so it must be cross the board. Well, the thing is, is that so far, everything that we've created here is is especially the negative things. None of that exists on the other side at all. There is so much peace. There's so much love. There's there's no manipulation. There's no control. I
+Right? So you know the thing of the thing we we I think that we make a mistake on if we compare the non-physical reality with the physical. We figure every these are the things we have in the physical world, so it must be cross the board. Well, the thing is, is that so far, everything that we've created here is is especially the negative things. None of that exists on the other side at all. There is so much peace. There's so much love. There's there's no manipulation. There's no control. I
 
 [02:01:59] Art Bell:  
 I interviewed a really interesting psychic named Beverly Jaegers, and she has done what I always ask: if you can travel with your soul, you and I have talked about it. You travel in time, forward in time, behind in time,
@@ -2076,7 +2076,7 @@ Name was Larry Robeson.
 Yes.
 
 [02:14:13] Albert Taylor:  
-He was also on Forty Eight Hours. You know, that's a tough one because spiritually, I don't believe we're supposed to do that. But I understand what the government is doing. They're trying to protect the masses from someone they feel is incurable. So I understand that. I don't know. I I couldn't criticize it unless I could come up with a better solution.
+He was also on Forty Eight Hours. You know, that's a tough one because spiritually, I don't believe we're supposed to do that. But I understand what the government is doing. They're trying to protect the masses from someone they feel is incurable. So I understand that. I don't know. I couldn't criticize it unless I could come up with a better solution.
 
 [02:14:37] Art Bell:  
 So what do you what do you end up telling somebody like that before they go get the shot that says? Oh God!
@@ -2136,7 +2136,7 @@ This is the question that they're asking me:
 Is that they feel that? Then, if that's true, why would they then be held karmically responsible for that?
 
 [02:17:08] Albert Taylor:  
-Well, I don't think that that is true necessarily. I think everything we do, we have, we are. We're not passengers. We we initiate action. Karma. The definition of karma is action. It could be positive or negative action. Karma itself is not a negative thing. So we have free will, and and because of whatever weaknesses we may have, desires, wants, or whatever, we can sacrifice those actions. Instead of doing the right thing, we can try because of our those motivations. We can act negative negatively. So that's something that we have we hold total responsibility for. And just because an individual feels differently now after they've committed a heinous crime or an act, doesn't mean that now I'm shrugging off all responsibility, and I, you know, the devil made me do it, like Flip Wilson used to say.
+Well, I don't think that that is true necessarily. I think everything we do, we have, we are. We're not passengers. We initiate action. Karma. The definition of karma is action. It could be positive or negative action. Karma itself is not a negative thing. So we have free will, and and because of whatever weaknesses we may have, desires, wants, or whatever, we can sacrifice those actions. Instead of doing the right thing, we can try because of our those motivations. We can act negative negatively. So that's something that we have we hold total responsibility for. And just because an individual feels differently now after they've committed a heinous crime or an act, doesn't mean that now I'm shrugging off all responsibility, and I, you know, the devil made me do it, like Flip Wilson used to say.
 
 [02:18:02] Art Bell:  
 Yeah.
@@ -2427,7 +2427,7 @@ And specifically, I'd like to ask Dr. Taylor. I'd like to get his take on this t
 I get that all the time.
 
 [02:35:35] Caller 7:  
-So I mean, it could very easily have been a dream, and it was very intense. It was more intense than most dreams. So, so basically, I'm in my room, lights are out, and listening to your show. I I guess I'm drifting off to sleep because my next conscious thought is very exhilarating, drifting up and off to the right of my bed. Now I look back. towards my bed, and I'm seeing basically the room as I saw it when I went to sleep, dark, and this is pretty cool. I'm hearing, I'm hearing the audio from your show, and ironically enough, it was about out of body experiences. So I don't know how much that influenced this, but yeah, I'm drifting off and up to the right of my bed, and I'm looking back, and it was very exhilarating.
+So I mean, it could very easily have been a dream, and it was very intense. It was more intense than most dreams. So, so basically, I'm in my room, lights are out, and listening to your show. I guess I'm drifting off to sleep because my next conscious thought is very exhilarating, drifting up and off to the right of my bed. Now I look back. towards my bed, and I'm seeing basically the room as I saw it when I went to sleep, dark, and this is pretty cool. I'm hearing, I'm hearing the audio from your show, and ironically enough, it was about out of body experiences. So I don't know how much that influenced this, but yeah, I'm drifting off and up to the right of my bed, and I'm looking back, and it was very exhilarating.
 
 [02:36:20] Art Bell:  
 And could you see yourself?
@@ -2451,7 +2451,7 @@ Right? Yes, yes. So absorbed into it that I really didn't pay attention to what 
 Right. It's tough to be a scientist during the experience.
 
 [02:37:02] Caller 7:  
-Yeah. And basically, this only lasted a couple seconds because I got up to about the ceiling, and I started to drift back down a little bit faster than I drifted up, and when I I kind of went through the floor, but then but then I'm back in my bed. Okay. And it wasn't
+Yeah. And basically, this only lasted a couple seconds because I got up to about the ceiling, and I started to drift back down a little bit faster than I drifted up, and when I kind of went through the floor, but then but then I'm back in my bed. Okay. And it wasn't
 
 [02:37:19] Art Bell:  
 Like a Roadrunner cartoon where he runs off the cliff and then he's running in midair and realizes he's off a cliff and then.
@@ -2779,7 +2779,7 @@ Okay.
 I hope this morning finds you as well as it does me. Okay. And actually, first off, listening to your biography, I wanted to say you remind me of like an older version of myself, who's wait a minute, not that old. Oh my god, I'm only 20 myself. Okay, so I can guarantee you're older because you got like two doctorates. But my question is, like, since this is a topic that's always intrigued me, is it possible that you could give us like a few tips of how to accomplish sure body experience?
 
 [02:58:09] Art Bell:  
-Sure, you betcha. All right, my pleasure. Just listen. We we should do that on every program, and I guess we do. So here's that moment.
+Sure, you betcha. All right, my pleasure. Just listen. We should do that on every program, and I guess we do. So here's that moment.
 
 [02:58:16] Albert Taylor:  
 Okay, the most valuable piece of information that I can possibly offer you, and it works for me eight out of ten times, which is about 80. Is what I found is that normally, see, this has been happening to me naturally since I was five. So what I did is I didn't try to have an out of body experience. I tried to find out why I was having out of body experiences. And what I found out that I had more out of body experiences on nights that I didn't sleep all the whole night through. That I didn't go into a deep, deep, deep sleep. So what I did, I found that I would have them a lot when I like I would go to bed at night and then wake up with a little bit of insomnia around one o'clock and then stay up for a little while, then go back to bed. And within a half hour to an hour after going back to bed, that's when I would have these experiences. So what I did is I set my alarm clock one night to wake up about one thirty in the morning. I woke myself up. I got out of the bed. I listened to art, which almost put me back to sleep. No, I'm just kidding. I live for art. Never attack the host, right?
@@ -2905,7 +2905,7 @@ Okay,
 Fair question.
 
 [03:05:25] Albert Taylor:  
-Well, I think it's really brought me closer to individuals in in a way that I care. I really do.
+Well, I think it's really brought me closer to individuals in a way that I care. I really do.
 
 [03:05:34] Caller 14 (Andrew):  
 By leaving your body and going away.
@@ -2962,7 +2962,7 @@ Because of
 What? You have experienced the power of the Holy Spirit, which comes from God. There's a difference between that and the creepy crawly feeling you get up the back of your neck when you see one of those in the dark. There's a big difference, and you-I've never gotten the feeling that I've had when I've experienced the Holy Spirit, when I've seen demons. And I see demons often. I-I can see that. Just like your guests can see things. If you're open to the spirit world, you can see things. Well, that's a given.
 
 [03:06:38] Albert Taylor:  
-I understand. You know, and and this is the difference between what you're sharing with me and what I'm sharing with you is that it's not something I read. It has nothing to do with what someone told me because I didn't believe in in any of the stuff. I'm not what you would say a relig a religious person in any way, shape, or form. I'm a scientist, and that's where I've been for a lot, a lot of years. The and and I looked at this as just an experiment, and that's it. I had no idea that it was going to change me spiritually, which it has. It has made me more aware of who I am and brought me closer to the God that I truly, truly believe in. So, as a result of that, if you look at the you know they say even if they say you will be judged by the fruits of your labor, if you look at the impact that it's had on me, I get letters from a lot of wonderful people who are out there discovering who they really are, and they're using this knowledge to go out and assist other people, and to really do things like like Dannion, for instance, where he's involved in hospice programs, where he believes that no one should die alone. I can't see that being a negative thing. Me myself, I'm I've been involved in the hospice, and I've been involved in feeding the homeless. I can't see that as a negative thing.
+I understand. You know, and and this is the difference between what you're sharing with me and what I'm sharing with you is that it's not something I read. It has nothing to do with what someone told me because I didn't believe in any of the stuff. I'm not what you would say a relig a religious person in any way, shape, or form. I'm a scientist, and that's where I've been for a lot, a lot of years. The and and I looked at this as just an experiment, and that's it. I had no idea that it was going to change me spiritually, which it has. It has made me more aware of who I am and brought me closer to the God that I truly, truly believe in. So, as a result of that, if you look at the you know they say even if they say you will be judged by the fruits of your labor, if you look at the impact that it's had on me, I get letters from a lot of wonderful people who are out there discovering who they really are, and they're using this knowledge to go out and assist other people, and to really do things like like Dannion, for instance, where he's involved in hospice programs, where he believes that no one should die alone. I can't see that being a negative thing. Me myself, I'm I've been involved in the hospice, and I've been involved in feeding the homeless. I can't see that as a negative thing.
 
 [03:07:54] Art Bell:  
 Of course not.

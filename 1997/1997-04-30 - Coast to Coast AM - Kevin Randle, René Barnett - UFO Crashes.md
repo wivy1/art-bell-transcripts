@@ -365,7 +365,7 @@ Problem is, people have been dying for a long time.
 Ah, but particularly from you know the Roswell incident.
 
 [00:29:52] Kevin Randle:  
-Well, but but know what I'm saying? What I'm saying is that that's been a problem we've been having for quite a long time. Jesse Marcel's senior died in 1986, for example, and and I'm appalled by going back to my address book and and the numbers of witnesses that we've gotten on either audio or videotape and discovering these people have have since died. Edwin Easley was a major loss. I think we did not properly investigate what he knew. He was somewhat reticent to talk, and had we realized that he was as ill as he was, I I think I spoke to him about six months before he was diagnosed with terminal cancer, and had we known known in that six months, we could have gone out of our way to get more information from him.
+Well, but but know what I'm saying? What I'm saying is that that's been a problem we've been having for quite a long time. Jesse Marcel's senior died in 1986, for example, and and I'm appalled by going back to my address book and and the numbers of witnesses that we've gotten on either audio or videotape and discovering these people have have since died. Edwin Easley was a major loss. I think we did not properly investigate what he knew. He was somewhat reticent to talk, and had we realized that he was as ill as he was, I think I spoke to him about six months before he was diagnosed with terminal cancer, and had we known known in that six months, we could have gone out of our way to get more information from him.
 
 [00:30:40] Art Bell:  
 Who was he?
@@ -395,7 +395,7 @@ You can give it a try.
 I will. All right. I'm willing to do that. I'll give it a try because I know you you had many questions. In the meantime, the big one coming up tomorrow night: the top ten. Would you say of contemporary UFO incidents or all time?
 
 [00:35:13] René Barnett:  
-I would say, well, contemporary UFO incidents, but I guess in in some ways that is for all time, because the real evidence and documentation that we have on UFOs has really been only in contemporary times, starting back 50 years ago.
+I would say, well, contemporary UFO incidents, but I guess in some ways that is for all time, because the real evidence and documentation that we have on UFOs has really been only in contemporary times, starting back 50 years ago.
 
 [00:35:32] Art Bell:  
 Yes, a shame. Yeah. Kevin, I know that you know what they are, and you won't say either, and I don't blame you. You're not supposed to. But do you think that Strange Universe has it pretty well covered with respect to the top ten being what you would agree the top ten probably are?
@@ -410,7 +410,7 @@ All right, René, we're about to break off with you. So remind everybody tomorro
 That's right, that's right. And next Tuesday, the alien interview follow up. Also on that same show on the UFO subject, we're going to be running a feature on the elusive Mister Robert Bigelow, the Las Vegas.
 
 [00:37:00] Art Bell:  
-Oh, I I know Bob Bigelow. All right. As a matter of fact, he's somebody I had a lot of dealings with. All right, René Barnett, thank you. Everybody should be watching the top ten tomorrow night.
+Oh, I know Bob Bigelow. All right. As a matter of fact, he's somebody I had a lot of dealings with. All right, René Barnett, thank you. Everybody should be watching the top ten tomorrow night.
 
 [00:37:10] René Barnett:  
 Thank you,
@@ -556,19 +556,19 @@ And isn't that their job? And if they're not going up to look at it, then we bet
 All right. You wrote the history of UFO crashes. What did you do in the Randle report, the new book that went beyond that, or that differed from that?
 
 [00:50:55] Kevin Randle:  
-Well, the the Randle report is looking at UFO investigations in the 1990s and how it how UFO investigations operate in the 1990s, and and that is how we bring in the Shag Harbour crash from 1967, for example. The investigation by ufologists began in the 1990s, and I think Chris Dyle says that he was inspired by the unsolved mysteries segment on the Roswell case and realized that there was a similar event that took place in Nova Scotia and that maybe he could look into that and discover some documentation or talk to some of the witnesses and maybe uncover some evidence about it. So we take a look at what has happened in the 1990s in the way of investigation and how the investigative technique of the ufologists have improved. We used to be a bunch of amateurs out there, kind of bumbling in the dark, just wanting to believe in UFOs and not taking a good, solid look at the at the evidence, going where the evidence took us. And if you take a look at the investigations done today, those same so-called amateurs are are doing extremely incredible investigations. We've learned, and you alluded to it earlier with Linda Moulton Howe. She may not be competent to analyze the metal, but she's the arts part. But she's certainly competent to find the proper authorities to analyze that metal. Sure, sure. And that and that's well. That's one of the things that we've learned in in the last few years is that we're not required to have all the answers. There are experts out there, disinterested experts, who can provide us with some of the answers.
+Well, the the Randle report is looking at UFO investigations in the 1990s and how it how UFO investigations operate in the 1990s, and and that is how we bring in the Shag Harbour crash from 1967, for example. The investigation by ufologists began in the 1990s, and I think Chris Dyle says that he was inspired by the unsolved mysteries segment on the Roswell case and realized that there was a similar event that took place in Nova Scotia and that maybe he could look into that and discover some documentation or talk to some of the witnesses and maybe uncover some evidence about it. So we take a look at what has happened in the 1990s in the way of investigation and how the investigative technique of the ufologists have improved. We used to be a bunch of amateurs out there, kind of bumbling in the dark, just wanting to believe in UFOs and not taking a good, solid look at the at the evidence, going where the evidence took us. And if you take a look at the investigations done today, those same so-called amateurs are are doing extremely incredible investigations. We've learned, and you alluded to it earlier with Linda Moulton Howe. She may not be competent to analyze the metal, but she's the arts part. But she's certainly competent to find the proper authorities to analyze that metal. Sure, sure. And that and that's well. That's one of the things that we've learned in the last few years is that we're not required to have all the answers. There are experts out there, disinterested experts, who can provide us with some of the answers.
 
 [00:52:33] Art Bell:  
 Yeah, but what's driving me nuts is they've done the analysis of Art's Parts, and we know enough. I mean, we've been underway with this for over a year now. It went to Carnegie, it it re-radiated, and I I forget. I'd have to get the report. Sixty times the amount of radiation that should have been coming from it. They at Carnegie in Washington, they've documented that for us. We paid for it, and nobody has been able to duplicate it. Nobody understands it. It's absolutely anomalous. But where have we gone with it? I mean, why hasn't somebody come and said, " My God, you've got something here, some hard physical evidence. It really is but they haven't.
 
 [00:53:17] Kevin Randle:  
-I think we we take a look at the news media as a responsible entity, or or the scientific community. We have an awful lot of people out there who have spent their careers building their credibility, and they don't want to lose their credibility by investigating flying saucers for crying out loud. You're not telling me you believe in those little green men, are you? And that and what we see is when a story is assigned to a reporter about UFOs, we always find the reporter finding the the most un uncredible person to talk to. Like the Operation Right to Know did their march in Washington, and the reporters interviewed the lady who had manifested herself on sixteen alien spacecraft.
+I think we take a look at the news media as a responsible entity, or or the scientific community. We have an awful lot of people out there who have spent their careers building their credibility, and they don't want to lose their credibility by investigating flying saucers for crying out loud. You're not telling me you believe in those little green men, are you? And that and what we see is when a story is assigned to a reporter about UFOs, we always find the reporter finding the the most un uncredible person to talk to. Like the Operation Right to Know did their march in Washington, and the reporters interviewed the lady who had manifested herself on sixteen alien spacecraft.
 
 [00:54:03] Art Bell:  
 They're going to go for somebody with a metal hat, a little twirly thing.
 
 [00:54:06] Kevin Randle:  
-And so they can go back and and say and say, well, I don't believe in this stuff. Look what I found. Instead of instead of investing investing the time and the effort in in learning exactly what goes on in the UFO phenomena, you you mentioned yourself the the Heaven's Gate event is linked directly to the flying to the UFO phenomenon as if we're somehow responsible. In fact, I saw Harlan Ellison on the Sci Fi Channel this Sunday lamenting the fact that all these crazy people believe in flying saucers and look what it got them. You know, 39 people are dead in Southern California. Right. And and that's no more fair than to blame the Catholic for the Guyana tragedy and Jim Jones, you know he was no more a Catholic or a Christian in the sense that the people at Heaven's Gate are ufologists, and so we get tarred with that brush, and nobody bothers in the journalistic community to understand that we're not responsible for that craziness.
+And so they can go back and and say and say, well, I don't believe in this stuff. Look what I found. Instead of instead of investing investing the time and the effort in learning exactly what goes on in the UFO phenomena, you you mentioned yourself the the Heaven's Gate event is linked directly to the flying to the UFO phenomenon as if we're somehow responsible. In fact, I saw Harlan Ellison on the Sci Fi Channel this Sunday lamenting the fact that all these crazy people believe in flying saucers and look what it got them. You know, 39 people are dead in Southern California. Right. And and that's no more fair than to blame the Catholic for the Guyana tragedy and Jim Jones, you know he was no more a Catholic or a Christian in the sense that the people at Heaven's Gate are ufologists, and so we get tarred with that brush, and nobody bothers in the journalistic community to understand that we're not responsible for that craziness.
 
 [00:55:07] Art Bell:  
 All right, well I want to talk to you about Heaven's Gate, and I want to talk to you about Dr. Steven Greer, who just recently made a very serious attempt, valiant attempt that really went nowhere in the press, and it should have. So stay right there, Kevin. We'll be back to you. It's the bottom of the hour. Once again, I'm Art Bell. We are talking ufology, the general state, I guess, of ufology in a way, with a man who should know about it, Kevin Randle. I'm Art Bell, and this is the American CBC Radio Network.
@@ -607,7 +607,7 @@ Yes. But that's it. The news media, unfortunately, has got to get their story ri
 That's right. Well, and that's it.
 
 [00:59:11] Kevin Randle:  
-We we take a look at the Heaven's Gate cult, and it has nothing to do with UFOs in reality. And I don't know why the comet that we had the year before wasn't the
+We take a look at the Heaven's Gate cult, and it has nothing to do with UFOs in reality. And I don't know why the comet that we had the year before wasn't the
 
 [00:59:22] Art Bell:  
 Marker for them. I don't either. Neil
@@ -619,7 +619,7 @@ Bop was a much better comet.
 Sure, we can we can only go by what they said, but the press roundly ignored that and told the story the way they wanted to tell it.
 
 [00:59:32] Kevin Randle:  
-But the press always tells the story the way they want to tell it, regardless of what the facts are. They get it in their mind that this is the way the story is, and then you have a very hard time of convincing them that that it's not that way. They they have their own agenda. The New York Times is the best example of that. When the Air Force came out with the report in 1995 that said, " Well, we can explain Roswell as a weather balloon," didn't look at the story where the Air Force says, " You know, back in 1947, we said it was a weather balloon. We checked our weather records. We we lied back in 1947, and what we discovered is it was a weather balloon.
+But the press always tells the story the way they want to tell it, regardless of what the facts are. They get it in their mind that this is the way the story is, and then you have a very hard time of convincing them that that it's not that way. They have their own agenda. The New York Times is the best example of that. When the Air Force came out with the report in 1995 that said, " Well, we can explain Roswell as a weather balloon," didn't look at the story where the Air Force says, " You know, back in 1947, we said it was a weather balloon. We checked our weather records. We we lied back in 1947, and what we discovered is it was a weather balloon.
 
 [01:00:06] Art Bell:  
 That's right, crazy.
@@ -712,7 +712,7 @@ I think we're operating under that premise. We're operating on under a lot of di
 Okay. Let me change course here just for a second with you, Kevin. I've got an important question. I've had, as you know, Richard C. Hoagland on the program many times. Richard has concentrated on things like the face on Mars, artifacts on the moon, and 17 years ago, life on Europa, and those sorts of things. he has been pressuring a long time now NASA. Two days ago, I got a letter from NASA. directly from me to from NASA to me, and they finally have begun to react to this, particularly with respect to the announcement that there will not be amazingly will not be a mission to Europa. Very suspicious, and so tomorrow night I'm going to have Don Savage, who is the public affairs officer, office of space science, from NASA, and Ray Villard, who is the public affairs officer for the Hubble Space Sciences Institute. They're both going to be on the show, and NASA has finally decided to publicly respond. Now, this goes to an argument made by Tom Van Flandern, and it's all centering around Hubble. In other words, I'm told that Hubble can look at Comet Hale-Bopp and make a decision, though it's a narrow window, about whether comets are made up of a solid piece or many smaller orbiting pieces that we see as a solid nucleus, but in fact is not. And that would prove the Van Flandern model that a planet long ago exploded, and these comets are are are pieces of that planet. A non-trivial argument. NASA, it seems, doesn't want to look at a comet Hale-Bopp as it leaves. NASA doesn't particularly want to look at the face on Mars, and they don't seem to want to go back to Europa. So I would like to get your take on this prior to talking to NASA tomorrow. Has NASA been straight with us?
 
 [01:09:56] Kevin Randle:  
-No, I don't think so. I think that the face on Mars, for example, to me, this is a question that can be answered easily. There's either it's either it's either an optical illusion, or it is some kind of construct. And if it's if it's something that has been constructed by intelligent creatures, that proves that there's extraterrestrial life out there, and it is inhabited our solar system or invaded our solar system at some point because the proof is there on Mars, and we certainly didn't do that. In in the Randle report, I talk about the STS-48 case.
+No, I don't think so. I think that the face on Mars, for example, to me, this is a question that can be answered easily. There's either it's either it's either an optical illusion, or it is some kind of construct. And if it's if it's something that has been constructed by intelligent creatures, that proves that there's extraterrestrial life out there, and it is inhabited our solar system or invaded our solar system at some point because the proof is there on Mars, and we certainly didn't do that. In the Randle report, I talk about the STS-48 case.
 
 [01:10:31] Art Bell:  
 Yes,
@@ -784,7 +784,7 @@ I know it.
 You know, I had a fellow who said he went to a book signing by Jimmy Carter, and he actually managed to make eye contact with Jimmy Carter and asked him that question, and tears formed in Carter's eyes.
 
 [01:15:32] Kevin Randle:  
-What What we understand is they they revealed the truth to Carter, and and it was of a nature that he just felt he couldn't pass it along to the rest of us.
+What What we understand is they revealed the truth to Carter, and and it was of a nature that he just felt he couldn't pass it along to the rest of us.
 
 [01:15:46] Art Bell:  
 Can you imagine in your mind what they could have told him that would have been so incredible, that Jimmy Carter, who whatever else he was, was an honest guy, put that kind of silence across him. What could they have told him that would have been so serious, Kevin?
@@ -859,19 +859,19 @@ Oh, the UFO stories here about you know people actually seeing the stuff at nigh
 UFOs. First, I thought. Well, are you talking about the Arizona sightings now? Yeah. Now that you bring up the topic of UFOs here. All right. Again, the Arizona sightings. The investigation is ongoing. and I don't know where it's going to go. I mean, they offered up the whole flare business, Kevin, as an explanation. Does that fit with what you know?
 
 [01:23:01] Kevin Randle:  
-The The explanations being offered by the government rarely fits with what what we know. They they feel I guess they feel compelled to explain them as quickly as they possibly can, regardless of how ridiculous those explanations begin to look, and we can go back to the very earliest UFO sightings and see government attempts to explain these things away. Kenneth Arnold, which we were speaking about much much earlier, I think the government and Donald Menzel, the Harvard astronomer who was the great debunker, offered six or seven different explanations. And when somebody found a particular explanation to be ridiculous, well Menzel had another one, including raindrops on the canopy of the of the aircraft drifting across the canopy, and that apparently Arnold was such an incompetent pilot he couldn't recognize moisture on the canopy of his aircraft.
+The The explanations being offered by the government rarely fits with what what we know. They feel I guess they feel compelled to explain them as quickly as they possibly can, regardless of how ridiculous those explanations begin to look, and we can go back to the very earliest UFO sightings and see government attempts to explain these things away. Kenneth Arnold, which we were speaking about much much earlier, I think the government and Donald Menzel, the Harvard astronomer who was the great debunker, offered six or seven different explanations. And when somebody found a particular explanation to be ridiculous, well Menzel had another one, including raindrops on the canopy of the of the aircraft drifting across the canopy, and that apparently Arnold was such an incompetent pilot he couldn't recognize moisture on the canopy of his aircraft.
 
 [01:23:53] Art Bell:  
 All right, well that brings us to the great debate about disinformation, and I wonder what you believe. This is out on the fringe, but maybe it's not. There are immediate, sometimes ridiculous, multiple explanations for what something could be. ISTS 48 and the latest footage is a good example. Are there active agents, in your opinion, that are part of our government that are out there giving us disinformation, or are we actively doing that ourselves?
 
 [01:24:30] Kevin Randle:  
-I think my opinion is we're actively doing it to ourselves. I think that that after the Roswell case took place, there was a oversight committee developed to exploit the find, and part of that mission may have been to lead people in different directions. but we've become so professional at it ourselves in the UFO community, and and we have the lunatic fringe that we must deal with. That I don't think they they feel it's necessary to do it anymore. I think it's more misinformation than disinformation. I don't think they really have to do anything. Just allow us to do it to ourselves.
+I think my opinion is we're actively doing it to ourselves. I think that that after the Roswell case took place, there was a oversight committee developed to exploit the find, and part of that mission may have been to lead people in different directions. but we've become so professional at it ourselves in the UFO community, and and we have the lunatic fringe that we must deal with. That I don't think they feel it's necessary to do it anymore. I think it's more misinformation than disinformation. I don't think they really have to do anything. Just allow us to do it to ourselves.
 
 [01:25:07] Art Bell:  
 What about the professional skeptics, the James Randis, the people who make it a business to go out and debunk?
 
 [01:25:16] Kevin Randle:  
-I I have yet to understand why they are so rabid in their debunking and that they're so nasty about it. That's what I I have never been able to understand is why we cannot agree to disagree on something why they go to such extremes to make those of us who are looking at it seriously seem to be so ridiculous? I haven't understand understood what their motivation is, why they feel so threatened by our attempts to learn something something more.
+I have yet to understand why they are so rabid in their debunking and that they're so nasty about it. That's what I have never been able to understand is why we cannot agree to disagree on something why they go to such extremes to make those of us who are looking at it seriously seem to be so ridiculous? I haven't understand understood what their motivation is, why they feel so threatened by our attempts to learn something something more.
 
 [01:25:51] Art Bell:  
 I agree. West of the Rockies, you're on the air with Kevin Randle. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Kevin Randle. Kevin, I may be doing something wrong here.
@@ -1243,7 +1243,7 @@ There's a large number of radar cases.
 I actually had the audio of that. It was incredibly compelling. I've still got it somewhere.
 
 [01:47:52] Kevin Randle:  
-And and see that's the thing. Arthur C. Clarke, for example, on his program " Mysterious Universe," whatever the name of it is, said at one point that he was inclined not to believe in UFOs because there were no radar cases, and and my response is always, and first of all, even if there were no radar cases, doesn't our stealth technology render that argument obsolete? But secondly, there are some very very compelling radar cases that suggest the objects, multiple sites, multiple radar sites, multiple witnesses, aircraft intercepts of these things in in a single incident. That's extremely important, and I think Bentwaters it ranks right up there as one of the important cases because of the credibility of witnesses such as Colonel Halt.
+And and see that's the thing. Arthur C. Clarke, for example, on his program " Mysterious Universe," whatever the name of it is, said at one point that he was inclined not to believe in UFOs because there were no radar cases, and and my response is always, and first of all, even if there were no radar cases, doesn't our stealth technology render that argument obsolete? But secondly, there are some very very compelling radar cases that suggest the objects, multiple sites, multiple radar sites, multiple witnesses, aircraft intercepts of these things in a single incident. That's extremely important, and I think Bentwaters it ranks right up there as one of the important cases because of the credibility of witnesses such as Colonel Halt.
 
 [01:48:35] Art Bell:  
 Top three, top five.
@@ -1303,7 +1303,7 @@ Well, maybe you know some of his associates or something that Art could intervie
 We have to have a live one, though. Well, not necessarily, Major Kio. Calm down, Kevin Randle wants to speak to you. Never rule it out.
 
 [01:50:47] Kevin Randle:  
-I, I actually, I spoke to Keyhoe twice. You did met him in person once and spoke to him on the telephone one time twenty years ago. when he had he his his career was in in the decline. number of the people from ICAP are still around. Dick Hall, for example, the fund for UFO research is still out running around loose in in Maryland or Virginia.
+I, I actually, I spoke to Keyhoe twice. You did met him in person once and spoke to him on the telephone one time twenty years ago. when he had he his his career was in the decline. number of the people from ICAP are still around. Dick Hall, for example, the fund for UFO research is still out running around loose in Maryland or Virginia.
 
 [01:51:10] Art Bell:  
 Who would you pick to interview, since Major Keyhoe seems more or less unavailable?
@@ -1369,7 +1369,7 @@ Yeah. Well, there's according to the United States Air Force, there's also no Ar
 And I've been out there and I've never seen Area 51 so.
 
 [01:54:02] Art Bell:  
-Well, yeah, but you know you know what I I live in Pahrump, Nevada, and I tell this story because it's true. Any morning about four thirty, you want to go down by our VFW here in Pahrump, there will be several buses sitting out there, and right on the very side of them it will say Area 51, and they are there waiting to take employees to the non-existent Area 51.
+Well, yeah, but you know you know what I live in Pahrump, Nevada, and I tell this story because it's true. Any morning about four thirty, you want to go down by our VFW here in Pahrump, there will be several buses sitting out there, and right on the very side of them it will say Area 51, and they are there waiting to take employees to the non-existent Area 51.
 
 [01:54:25] Kevin Randle:  
 There you go. Every every morning.
@@ -1404,10 +1404,10 @@ Well, what's interesting also, if you go back to the SETI program and Frank Drak
 Yes.
 
 [01:56:53] Kevin Randle:  
-And it had always been we had to postulate the fact there were planets around other stars. We didn't know this for a fact. We we guessed there were because we didn't think the solar system was unique, and we had to guess about the possibility of life developing wherever it was able to develop, and that again was a guess. And so what's happened in the last year? We've discovered planets around other stars in our our our neck of the galaxy, which suggests that there are literally trillions of planets out there. And the fact that if life developed on Mars as well as on Earth, then that suggests that life will develop on any planet that is capable of supporting it. So the idea that there is intelligent life on other planets is leaped forward. I I think immensely in the last year.
+And it had always been we had to postulate the fact there were planets around other stars. We didn't know this for a fact. We we guessed there were because we didn't think the solar system was unique, and we had to guess about the possibility of life developing wherever it was able to develop, and that again was a guess. And so what's happened in the last year? We've discovered planets around other stars in our our our neck of the galaxy, which suggests that there are literally trillions of planets out there. And the fact that if life developed on Mars as well as on Earth, then that suggests that life will develop on any planet that is capable of supporting it. So the idea that there is intelligent life on other planets is leaped forward. I think immensely in the last year.
 
 [01:57:33] Art Bell:  
-So do I. And I I wonder what's behind it. All right, listen, we are at the end of the hour, and I I can offer you two possibilities. One, you can go to sleep now, or two, you can stay for another hour. Your choice.
+So do I. And I I wonder what's behind it. All right, listen, we are at the end of the hour, and I can offer you two possibilities. One, you can go to sleep now, or two, you can stay for another hour. Your choice.
 
 [01:57:44] Kevin Randle:  
 I'd be delighted to delighted to stay for another hour if you'd like.
@@ -1552,7 +1552,7 @@ Well, actually, actually, if you go back, Thornton Page and Carl Sagan did a boo
 Right, as I remember, excuse me, I remember hearing the person who wrote this book say that he went to the home of Menzel after he was dead, introduced himself to the guy's wife, said he was writing a book and he wanted to include him. She was very flattered and allowed him to delve into personal papers. And there, in the papers, he found. one paper which identified him as having been hired by the government, so to speak, to debunk UFOs.
 
 [02:09:54] Kevin Randle:  
-I don't think any evidence that he was hired by the government to debunk UFOs. Although he did do that, and if you go back and you take a look at the Project Blue Book files, although he's never listed as one of the consultants, you see throughout the Project Blue Book files Menzel's Menzel's handiwork. In fact, the Project Blue Book files, as they are now, they've expunged all the names of the witnesses. And there's a letter, and the letterhead says Harvard Observatory, and of course the name of the author has been blanked out and the signature's been blanked out. But at the bottom it says D H M, which is Donald H Menzel, which you know it's clearly it's Menzel writing this letter explaining some UFO case. So he had an active role in in debunking UFOs for the government. But I think it was more, as we talked about, I think in the last hour, it was just something that he felt compelled to do. That he just didn't want anybody to believe in UFOs. I even have a letter from Menzel where he suggested people who see UFOs or claim to see UFOs are just damn liars.
+I don't think any evidence that he was hired by the government to debunk UFOs. Although he did do that, and if you go back and you take a look at the Project Blue Book files, although he's never listed as one of the consultants, you see throughout the Project Blue Book files Menzel's Menzel's handiwork. In fact, the Project Blue Book files, as they are now, they've expunged all the names of the witnesses. And there's a letter, and the letterhead says Harvard Observatory, and of course the name of the author has been blanked out and the signature's been blanked out. But at the bottom it says D H M, which is Donald H Menzel, which you know it's clearly it's Menzel writing this letter explaining some UFO case. So he had an active role in debunking UFOs for the government. But I think it was more, as we talked about, I think in the last hour, it was just something that he felt compelled to do. That he just didn't want anybody to believe in UFOs. I even have a letter from Menzel where he suggested people who see UFOs or claim to see UFOs are just damn liars.
 
 [02:10:57] Caller 16:  
 No, I do remember definitely the person who wrote the book being interviewed said this. As far as people working at observatories, I met somebody here in Chicago in 1969, young man, approximately 30 years old, who was working full time, going to college at night, and we got into a conversation about UFOs at a time when you couldn't talk openly about it without being ridiculed. So he told me privately, after becoming sure that I was a believer in UFOs, that his father, and he asked me not to repeat it at that time, that his father had worked at Palomar for many years, and had seen UFOs on many occasions.
@@ -1561,7 +1561,7 @@ No, I do remember definitely the person who wrote the book being interviewed sai
 Well, I would think astronomers are probably. I don't want to report one of those. That kind of thing.
 
 [02:11:45] Kevin Randle:  
-Yeah, I think that's exactly right, Art. I think that a lot a lot of times, if you report something like that, then your colleagues begin to laugh at you, even though privately. And that's something else. You know, I I found that if you you sit down with people one on one and you talk about them, they're much more likely to express a belief in UFOs than if you get them in a large group where other people can laugh at them.
+Yeah, I think that's exactly right, Art. I think that a lot a lot of times, if you report something like that, then your colleagues begin to laugh at you, even though privately. And that's something else. You know, I found that if you you sit down with people one on one and you talk about them, they're much more likely to express a belief in UFOs than if you get them in a large group where other people can laugh at them.
 
 [02:12:06] Art Bell:  
 Or on a radio program like this, Kevin, what the press, the media, and possibly the government does to ufology is bad enough. But when you're in any discussion about ufology in general, I think you can't avoid a question like the one I'm about to ask you. It seems to me the community does to itself at least, or more than is done to it from the outside. I mean, you've got ufologists calling each other CIA plants, disinformation agents. There's very little agreement. There's a whole lot of infighting going on. Has that lessened, or is it still going on?
@@ -1573,7 +1573,7 @@ I think it's not only still going on; it's probably increased. And I've always s
 Right. Well, in that case, then I've made it. I've been called, and you know how I began to deal with it. People would call up and they'd say, "You're CIA, aren't you?" And I just finally I began to say, "Sure, so what?" And they go they go, "Okay, thank you, goodbye." I gave up on it. And
 
 [02:13:22] Kevin Randle:  
-And and the problem the problem also in the UFO field is is we I think Whitley Strieber has said it that we tend to eat our our young. Yes. And he is absolutely correct. I I think there's no problem with disagreeing with one another. If if for example Stan Friedman and I disagree on some aspects of the of the Roswell case, for example, I don't think there's a problem with us disagreeing about that because we we agree on the basic premise that there was some kind of an extraterrestrial event.
+And and the problem the problem also in the UFO field is is we I think Whitley Strieber has said it that we tend to eat our our young. Yes. And he is absolutely correct. I think there's no problem with disagreeing with one another. If if for example Stan Friedman and I disagree on some aspects of the of the Roswell case, for example, I don't think there's a problem with us disagreeing about that because we agree on the basic premise that there was some kind of an extraterrestrial event.
 
 [02:13:55] Art Bell:  
 Yes.
@@ -1585,7 +1585,7 @@ But if we degenerate into calling each other names, well, you cannot trust Kevin
 As if to suggest that if we could just get the date right, why they admit it?
 
 [02:14:47] Kevin Randle:  
-Yeah, exactly. Or that somehow that we've created this big problem for us because there's no agreement on the date. How can they possibly research their files and find anything? Well, geez, we we agree on it happening somewhere between the second of July and the fifth of July, the crash taking place. This does not seem to me to present a big, major problem. And if we had access to the files, and and the FOIA requests that we filed, then then we could answer that question specifically. But the fact we don't agree on the precise date is really irrelevant.
+Yeah, exactly. Or that somehow that we've created this big problem for us because there's no agreement on the date. How can they possibly research their files and find anything? Well, geez, we agree on it happening somewhere between the second of July and the fifth of July, the crash taking place. This does not seem to me to present a big, major problem. And if we had access to the files, and and the FOIA requests that we filed, then then we could answer that question specifically. But the fact we don't agree on the precise date is really irrelevant.
 
 [02:15:19] Art Bell:  
 Okay. Wildcard line, you're on the air with Kevin Randle.

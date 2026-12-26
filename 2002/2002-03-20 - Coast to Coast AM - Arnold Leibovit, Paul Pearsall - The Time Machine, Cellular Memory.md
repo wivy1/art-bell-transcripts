@@ -272,7 +272,7 @@ Well, there's you have designers, model makers, things of that sort, and there w
 There was really serious machining that went into it. I mean, it's amazing.
 
 [00:24:11] Arnold Leibovit:  
-Yeah, I think Matt Sweeney did the machining of it and made it. And I mean, as I said, it's a finely tuned scientific instrument. What it looks like is almost like a telescope. If you buy a telescope or a sextant, it has all the little markings, and you look at it. It's everything is real all over it, and you have the design and so forth. In fact, they they went to a lot of trouble to research the kinds of accurate scientific equipment that was available during the turn of the century, and they found an abacus that's an actual computer that existed back at the turn of the century. It's just the most amazing thing, and it's right up there on the machine. They incorporated this old, real science into that 1890s machine.
+Yeah, I think Matt Sweeney did the machining of it and made it. And I mean, as I said, it's a finely tuned scientific instrument. What it looks like is almost like a telescope. If you buy a telescope or a sextant, it has all the little markings, and you look at it. It's everything is real all over it, and you have the design and so forth. In fact, they went to a lot of trouble to research the kinds of accurate scientific equipment that was available during the turn of the century, and they found an abacus that's an actual computer that existed back at the turn of the century. It's just the most amazing thing, and it's right up there on the machine. They incorporated this old, real science into that 1890s machine.
 
 [00:24:57] Art Bell:  
 Oh, that's neat. That's neat, folks. You got to see the photograph again of Arnold sitting in the machine. It's a really good one. The second one is the one you want to click on. Really, it's absolutely excellent. Listen, through all this, and I have no idea what your views, you know, of time travel were prior to doing the movie. But I wonder if the movie provoked deep thought on the subject for you.
@@ -737,7 +737,7 @@ Well, but you know, if you if you prove that, doctor, then you raise ethical que
 Well, you know, the good news for me as a scientist, Art, is that actually just the opposite. We'll talk a little later. I'm a transplant recipient, not of a heart, but a bone marrow transplant, because I almost died of cancer, as you described earlier. And the good news here is because transplant is such a sacred process that when we interview these donor families and recipient families, as we'll discuss this evening, this is a source of relief, not fear or ethical dilemma, because we are we to say that by taking that sacred gift, it's nothing but a piece of tissue. It is not. It is a sacred gift, and the research we'll present tonight actually documents how important that is and how gracious a gift that is, rather than alarming people away from it.
 
 [00:58:10] Art Bell:  
-Okay, I I guess I get that a piece of the donor more than just a you know a pump a physical pump then goes to the recipient.
+Okay, I guess I get that a piece of the donor more than just a you know a pump a physical pump then goes to the recipient.
 
 [00:58:21] Paul Pearsall:  
 Isn't it almost? I know this is awfully radical to say, but isn't it an also a way almost of being immortal?
@@ -818,7 +818,7 @@ I had felt in my heart, which was something my colleagues laughed at, because it
 You knew you were sick.
 
 [01:07:56] Paul Pearsall:  
-I said not only that, Art. I said I think I've got cancer. I'm feeling tired. I'm under the weather. And they said, Ah, that's you're stressed at the clinic. You're running this. You're doing this. And I begged them to do these tests, and they said it's just ridiculous. So I ordered my own CAT scan, and I I could feel it in my heart. And I'm sure your listen listeners will agree with that phrase. We use that phrase a lot. It's in my heart. My heart goes out to you.
+I said not only that, Art. I said I think I've got cancer. I'm feeling tired. I'm under the weather. And they said, Ah, that's you're stressed at the clinic. You're running this. You're doing this. And I begged them to do these tests, and they said it's just ridiculous. So I ordered my own CAT scan, and I could feel it in my heart. And I'm sure your listen listeners will agree with that phrase. We use that phrase a lot. It's in my heart. My heart goes out to you.
 
 [01:08:20] Art Bell:  
 Sure,
@@ -950,7 +950,7 @@ You may describe it as intuition. You may.
 Well, we always say that, though, as a phrase. I don't think we've contemplated it as a real, as a reality, as we are tonight with you.
 
 [01:14:51] Paul Pearsall:  
-You're right. We we haven't because it's fallen into a phrase I don't like, parapsychology, like it's beside psychology or paranormal. This is a normal event. The heart has always been there doing this for us. Nobody gives anybody a Valentine’s-shaped brain, you know. We have always. Your listeners can do it right now, unless they're driving. Here's what they could do. Please point to yourself. Most people point right to their heart.
+You're right. We haven't because it's fallen into a phrase I don't like, parapsychology, like it's beside psychology or paranormal. This is a normal event. The heart has always been there doing this for us. Nobody gives anybody a Valentine’s-shaped brain, you know. We have always. Your listeners can do it right now, unless they're driving. Here's what they could do. Please point to yourself. Most people point right to their heart.
 
 [01:15:17] Art Bell:  
 That's right.
@@ -1090,7 +1090,7 @@ That's possible, but that's not even the story. Here comes the story that I am p
 Right.
 
 [01:20:22] Paul Pearsall:  
-But she said the mother says got to tell her because you're not sleeping at night, honey. And he said she said Dr. Pearsall maybe it's the medicine, but I I keep dreaming of Krista being hit in the head with a hammer by a man behind a church. I keep dreaming that.
+But she said the mother says got to tell her because you're not sleeping at night, honey. And he said she said Dr. Pearsall maybe it's the medicine, but I keep dreaming of Krista being hit in the head with a hammer by a man behind a church. I keep dreaming that.
 
 [01:20:37] Art Bell:  
 Oh.
@@ -1168,13 +1168,13 @@ So you're still working on this one?
 Oh yeah, I can't abandon him. I mean, he's he's just can't sleep, and this poor guy. And I'm sure you've had other people on your show talking about these kind of things, and people who report things that are out of the box.
 
 [01:23:36] Art Bell:  
-No, not not this far. I mean, I I interviewed a lady who had a heart and lung transplant, and then had these cravings of the young boy. I think you probably know this story. I was on. Well, Claire
+No, not not this far. I mean, I interviewed a lady who had a heart and lung transplant, and then had these cravings of the young boy. I think you probably know this story. I was on. Well, Claire
 
 [01:23:47] Paul Pearsall:  
 Sylvia, I think.
 
 [01:23:47] Art Bell:  
-Yeah, yeah, exactly. But what you're describing now is, of course, I suppose the last and most dramatic moment of these persons', the donors' lives, the end of their lives, and I can imagine how it would haunt the recipient. I mean, that makes absolute sense. Has a lot more dramatic than what I've heard before. That's astounding. In in fact, I I wonder what can be done to help these people.
+Yeah, yeah, exactly. But what you're describing now is, of course, I suppose the last and most dramatic moment of these persons', the donors' lives, the end of their lives, and I can imagine how it would haunt the recipient. I mean, that makes absolute sense. Has a lot more dramatic than what I've heard before. That's astounding. In in fact, I wonder what can be done to help these people.
 
 [01:24:15] Paul Pearsall:  
 Finally, doing what you're doing, what I'm doing, open this up for discussion. And let me just say this: Let's suppose we're totally wrong tonight. All this is bogus, and it doesn't. It's not true at all. With all the research, and it shows up that I'm totally wrong. We still have to help these people. These stories are still coming. They're still happening.
@@ -1423,7 +1423,7 @@ Especially in those units. I lived in that transplant unit. We call ourselves a 
 Really?
 
 [01:43:12] Paul Pearsall:  
-Because some people are more cardio sensitive, more they tune into this. But I I interviewed a man the other day that said a heart is a pump. I'm a used-car salesman, and a pump is a pump, and a generator is a generator. That's all it is. And then I had one of the.
+Because some people are more cardio sensitive, more they tune into this. But I interviewed a man the other day that said a heart is a pump. I'm a used-car salesman, and a pump is a pump, and a generator is a generator. That's all it is. And then I had one of the.
 
 [01:43:27] Art Bell:  
 Well, that's a protective reaction. You see, and the people who are getting hurt, who get angry about it, are really protecting themselves because they don't want to believe this because of the implications of it. Obviously,
@@ -1609,7 +1609,7 @@ You know, you know, Doctor. There, there have been, there have been mass serial 
 Remember again, from all of this, every story I've told you so far, even though the effects are profound, listen to the emotion behind this. It's almost always a loving emotion and a subtle effect. Even that last story I read to you from the tape. This was not some. They describe it with such caring and sensitivity. If there's any common theme in every journal article we published about these cases, is there's a gentleness and caring motive for this behind both sides of this? That's a very important lesson. Maybe, just maybe, that's teaching us that this consciousness we're talking about is a pretty loving kind of consciousness. If we tune into it, maybe it's the brain that has such a bad attitude.
 
 [02:05:42] Art Bell:  
-Well, there's the there's the donor to think about for a second. I mean, if we're talking, we tend to, of course, talk about the recipient because the recipient is alive and we can get stories from the recipient. But if you're considering being a donor, for example, don't you have to consider the possibility that some of your consciousness, since we don't know so much about all of this right now, that some of your consciousness may live, and and and one thought pattern might be that you don't want that to occur. I mean, as you consider whether or not you want to be a donor, and I I know I'm talking heresy here because you all need donors, but that would be have to be something you would think about that perhaps you would live on in some way that you probably ought not to in God's world. I don't know.
+Well, there's the there's the donor to think about for a second. I mean, if we're talking, we tend to, of course, talk about the recipient because the recipient is alive and we can get stories from the recipient. But if you're considering being a donor, for example, don't you have to consider the possibility that some of your consciousness, since we don't know so much about all of this right now, that some of your consciousness may live, and and and one thought pattern might be that you don't want that to occur. I mean, as you consider whether or not you want to be a donor, and I know I'm talking heresy here because you all need donors, but that would be have to be something you would think about that perhaps you would live on in some way that you probably ought not to in God's world. I don't know.
 
 [02:06:33] Paul Pearsall:  
 Absolutely, and you know what? Even before we started this research, patients who were considering donation would raise those questions.
@@ -1732,7 +1732,7 @@ No, no, that's fine because that's what everything's coming back to. I want to r
 Yes,
 
 [02:15:02] Art Bell:  
-And there are millions of stories out there, doctor, about people's personalities becoming modified after that kind of surgery. That that they come out completely different people, according to relatives. And I wonder if you've heard any of that. And I I don't know that it has one thing to do with what we're talking about right now. But I I just it's a curious thing. I've heard.
+And there are millions of stories out there, doctor, about people's personalities becoming modified after that kind of surgery. That that they come out completely different people, according to relatives. And I wonder if you've heard any of that. And I don't know that it has one thing to do with what we're talking about right now. But I I just it's a curious thing. I've heard.
 
 [02:15:29] Paul Pearsall:  
 I don't either, Art. But the answer is an unequivocal yes.

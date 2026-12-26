@@ -2045,7 +2045,7 @@ Doctor J. Timothy Green.
 Right. I didn't hear the address because I was waiting, listening to the phone ring. Anyway, that's I called to relate to you something that happened to me in my youth. I did last time something, but last Wednesday after I called, a couple people called and talking about being able to understand your siblings when you're too small to speak.
 
 [03:01:37] Art Bell:  
-Oh yes, yes, yes, yes, baby talk. In other words, and I even said it. I remember vaguely, vaguely, but I remember being able to talk to my sisters in in a kind of a language that my parents never did understand. Now I don't really consciously fully remember that, but I know that I did it. We talked in in a language. Goo-goo, whatever.
+Oh yes, yes, yes, yes, baby talk. In other words, and I even said it. I remember vaguely, vaguely, but I remember being able to talk to my sisters in a kind of a language that my parents never did understand. Now I don't really consciously fully remember that, but I know that I did it. We talked in a language. Goo-goo, whatever.
 
 [03:02:02] Caller 12:  
 I've got a story to relate to you, which some people might find hard to believe, but I'll tell you anyway. If you remember, I told you I had a twin brother.

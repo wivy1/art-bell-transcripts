@@ -712,7 +712,7 @@ Now we know that when Senator Jeff Bingaman from New Mexico queried the Air Forc
 Oh boy!
 
 [00:57:02] Kevin Randle:  
-So, what I'm saying is, we we now have the documentation on our side. It's no longer we ufologists running around saying these crazy things about secret government projects and all this. We now have the documentation to prove it, and we have the lies told by the government documented as well.
+So, what I'm saying is, we now have the documentation on our side. It's no longer we ufologists running around saying these crazy things about secret government projects and all this. We now have the documentation to prove it, and we have the lies told by the government documented as well.
 
 [00:57:21] Art Bell:  
 What do you think movies like Roswell and books like your book will eventually produce?
@@ -816,7 +816,7 @@ Is any of that debris available today?
 [01:03:45] Kevin Randle:  
 None of it is in private hands that we've been able to locate. Now we've heard stories from people. Robert Smith, for example, said he knew a sergeant that had a small piece that he had stuck in a pocket. And we've tried to trace that guy down and had no luck finding him. 
 
-There is metallic debris available. It came from the Ubatuba sighting from September of 1957, and that is currently held in California. And a lot of work has been done on that. The Center for UFO Studies, for example, in their latest, I think it's the latest issue of the Journal of UFO Studies, details the work done on the Ubatuba sample over the last couple of decades and the conclusions are drawn in very scientific terms about all the various testing done on it, and that the conclusions drawn, for example, by the Condon Committee, that they they showed that the metal samples were not completely pure, just do not make sense in good scientific terms. So it's something that people people ought to take a look at. So there is some metallic debris held in private hands that has been tested and suggests that it was something not available on Earth. 
+There is metallic debris available. It came from the Ubatuba sighting from September of 1957, and that is currently held in California. And a lot of work has been done on that. The Center for UFO Studies, for example, in their latest, I think it's the latest issue of the Journal of UFO Studies, details the work done on the Ubatuba sample over the last couple of decades and the conclusions are drawn in very scientific terms about all the various testing done on it, and that the conclusions drawn, for example, by the Condon Committee, that they showed that the metal samples were not completely pure, just do not make sense in good scientific terms. So it's something that people people ought to take a look at. So there is some metallic debris held in private hands that has been tested and suggests that it was something not available on Earth. 
 
 And then, of course, there's all sorts of other types of physical evidence, landing trace cases where the craft interacts with the environment, photo cases, radar cases, where there's some kind of indirect evidence provided.
 

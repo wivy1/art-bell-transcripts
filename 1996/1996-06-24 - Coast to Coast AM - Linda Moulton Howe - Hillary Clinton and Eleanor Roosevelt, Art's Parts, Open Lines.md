@@ -365,7 +365,7 @@ Yep. Is that it?
 I guess I don't understand the I don't understand the line of thought. Why we subsidize one bunch of drug lords and throw the rest of them in jail? And
 
 [00:37:24] Art Bell:  
-All right, well, that's right. You don't understand. Why don't we legalize drugs because we we would have a bunch of people hooked on very nasty drugs? Want to legalize PCP, heroin, crack? Have you lost your mind? Don't you know what kind of America you would have if you did that? So your arguments fall down like so many tenpins with a well placed strike. I'm sorry, it just doesn't work. Talk about the decriminalization of marijuana, separating it from the other drugs. Yes, maybe. Legalizing all hard drugs? No, I'm sorry. East of the Rockies, you're on the air.
+All right, well, that's right. You don't understand. Why don't we legalize drugs because we would have a bunch of people hooked on very nasty drugs? Want to legalize PCP, heroin, crack? Have you lost your mind? Don't you know what kind of America you would have if you did that? So your arguments fall down like so many tenpins with a well placed strike. I'm sorry, it just doesn't work. Talk about the decriminalization of marijuana, separating it from the other drugs. Yes, maybe. Legalizing all hard drugs? No, I'm sorry. East of the Rockies, you're on the air.
 
 [00:38:09] Caller 7:  
 Yeah, Art. Hello. Yeah, could you open up the alien line?
@@ -1522,7 +1522,7 @@ And maybe you know you'd like to. Maybe we could get Walter Winchell on the show
 Or, you know, I don't know. It would be we call it Hillary's Dead People Hotline.
 
 [01:30:24] Art Bell:  
-Hillary's Dead People Hotline. Well, as I said, I think more appropriate would have been Richard Nixon because he could advise her, in in this particular moment in time, what not to do.
+Hillary's Dead People Hotline. Well, as I said, I think more appropriate would have been Richard Nixon because he could advise her, in this particular moment in time, what not to do.
 
 [01:30:36] Caller 28 (Russell):  
 Yeah.
@@ -1941,7 +1941,7 @@ They were big round discs, and I thought, of course, that they might be weather 
 So what did you do?
 
 [01:44:40] Caller 33 (Gloria):  
-Well, when we saw these hovering over our tower, our little building up there on the courthouse, why we we knew we had to report them, but I didn't want to because I thought people think I'm crazy. You know.
+Well, when we saw these hovering over our tower, our little building up there on the courthouse, why we knew we had to report them, but I didn't want to because I thought people think I'm crazy. You know.
 
 [01:44:58] Art Bell:  
 But was your it was your job?
@@ -1965,7 +1965,7 @@ Well, they didn't say anything. They just thanked us for the call. They sent pla
 Did they stay there while the Hamilton?
 
 [01:45:41] Caller 33 (Gloria):  
-No, they didn't. They took off like well, they went so fast that they didn't look like anything moving. They they looked more like a streak going across the sky. They went so fast.
+No, they didn't. They took off like well, they went so fast that they didn't look like anything moving. They looked more like a streak going across the sky. They went so fast.
 
 [01:45:56] Art Bell:  
 Well, there you are, typical UFO story. And the poor guys from Hamilton probably came screaming out at about Mach one or a little better, little under, and didn't even have a chance of catching them. East of the Rockies, you're on the air. Hi.
@@ -2062,7 +2062,7 @@ Well, from what I understand, first of all, you know, I don't, I don't believe t
 Well, if 80% of them are gone, and I believe that is an accurate figure, that would seem fairly serious to me.
 
 [01:51:20] Caller 35 (Rich):  
-That is serious, and I'm not saying it isn't. But like anything else, I believe that that in in nature there are cycles,
+That is serious, and I'm not saying it isn't. But like anything else, I believe that that in nature there are cycles,
 
 [01:51:31] Art Bell:  
 And

@@ -315,7 +315,7 @@ Would it be your theory that we all arrived on the planet - in whatever manner -
 Yes, that is what the facts actually suggest. And how we got here - that's a subject we intend to go into quite deeply in our next book, which we call Human Devolution.
 
 [00:25:01] Art Bell:  
-Devolution. In, in what manner do you suggest we got here? If we all arrived at the same time, many - how long ago?
+Devolution. In what manner do you suggest we got here? If we all arrived at the same time, many - how long ago?
 
 [00:25:13] Michael Cremo:  
 Well, here's an interesting fact: the oldest artifact that we record in our book is 2.8 billion years old. Billion with a B.
@@ -514,7 +514,7 @@ A lot of power, a lot of prestige, a lot of money is involved in all this. There
 So you're saying governments are involved in this?
 
 [00:49:05] Michael Cremo:  
-We see that basically this idea of Darwinian evolution is being enforced on the American education system by the full power of the United States government through its judicial system. In other words, the scientists have got the United States government suppressing this evidence. Now, this is- and preventing it from being taught in in the schools, so to me, it's not at all surprising how, how, how a very powerful elite group of people making use of every every resource that they have can keep this evidence suppressed. And I could give you some very good examples of that that are going on even today.
+We see that basically this idea of Darwinian evolution is being enforced on the American education system by the full power of the United States government through its judicial system. In other words, the scientists have got the United States government suppressing this evidence. Now, this is- and preventing it from being taught in the schools, so to me, it's not at all surprising how, how, how a very powerful elite group of people making use of every every resource that they have can keep this evidence suppressed. And I could give you some very good examples of that that are going on even today.
 
 [00:49:52] Art Bell:  
 Well, still, it's incredible, Michael. When-
@@ -556,7 +556,7 @@ So, so to have this evidence at 250,000 years in Mexico was shocking.
 
 Now the anthropologists, they were shocked because it would ruin their careers. They were expecting, "Oh, well, we'll get a date."
 
-So, Virginia Steen-McIntyre, she decided she was going to stick with her dates. She- now here's what happened to her. She couldn't get them published. She couldn't get the reports published. She was labeled a maverick and a publicity seeker in her profession. She she lost the teaching position that she held at an American university, and finally, she she was forced out of her job, and she couldn't work as an archaeologist, I mean, a geologist, again.
+So, Virginia Steen-McIntyre, she decided she was going to stick with her dates. She- now here's what happened to her. She couldn't get them published. She couldn't get the reports published. She was labeled a maverick and a publicity seeker in her profession. She lost the teaching position that she held at an American university, and finally, she was forced out of her job, and she couldn't work as an archaeologist, I mean, a geologist, again.
 
 [00:52:53] Art Bell:  
 So what did she do? Change it all?
@@ -1016,7 +1016,7 @@ Yeah. About four years ago, there was an article that was written about the gene
 And when they were ready to release their findings, they found out that Japan had done exactly almost identical, similar study, and the data, you know, was very, very comparable to one or the other. And it stated that they didn't know how man started, and they were kind of tongue-in-cheek by calling it Eve as a starting of origin of man, 150,000 to 200,000 years ago. And this was done in a very, very scientific genetic basis. Could you answer on that, please?
 
 [01:17:07] Michael Cremo:  
-Well, it's very interesting. What happened was, is that a couple of years later, that African Eve hypothesis was shot down because other scientists came and proved that the statistics that were used in, in those reports just did not work.
+Well, it's very interesting. What happened was, is that a couple of years later, that African Eve hypothesis was shot down because other scientists came and proved that the statistics that were used in those reports just did not work.
 
 [01:17:31] Art Bell:  
 All right. On that note, we've got a break right here. It is the top of the hour. Relax for a few moments, Michael, and we'll come back to you. Michael Cremo is my guest. His book, The Hidden History of the Human Race. And there's a lot. We'll be back. This is CBC.
@@ -1067,7 +1067,7 @@ Tri-Cities, Washington.
 Yes. Yes. There's an anagram for some of these different- for these artifacts, artifacts out of time or something like that. I've read several books about this. Oh, the gold chain found with two lumps of coal at either end, and like an art school in France where you could see where somebody had corrected, made correction lines and stuff, and there were normal people wearing trousers and shirts with buttons and stuff like that. I was wondering if he had heard about any of this.
 
 [01:22:00] Michael Cremo:  
-Yes, I have. Of course, that anagram you're talking about is OOPArts, out-of-place artifacts. And the gold chain, I've got a case of that in in the book, The Hidden History of the Human Race.
+Yes, I have. Of course, that anagram you're talking about is OOPArts, out-of-place artifacts. And the gold chain, I've got a case of that in the book, The Hidden History of the Human Race.
 
 [01:22:15] Art Bell:  
 Michael, how do they generally dismiss what you're calling OOPArt? How do they dismiss it? As I-
@@ -1149,7 +1149,7 @@ I would say this is where the cosmic hierarchy comes into being.
 Right. Well, let me, let me add to it, Michael. Any species-threatening event. Let's say that Ebola Zaire became airborne and it threatened to end the species. Same question. Would there be intervention prior to a species-threatening event?
 
 [01:28:54] Michael Cremo:  
-In the case of any particular event, I couldn't say. But in, in general, in the ultimate sense, the forces in the cosmic hierarchy are, at the top, good. They're well-wishers to us, and in the end, in the final analysis, the powers of good that are watching over this whole hierarchy will prevail, and I think even now they are limiting the influence of elements in the hierarchy that may not be so benign. And I think this is something we can all take comfort in.
+In the case of any particular event, I couldn't say. But in general, in the ultimate sense, the forces in the cosmic hierarchy are, at the top, good. They're well-wishers to us, and in the end, in the final analysis, the powers of good that are watching over this whole hierarchy will prevail, and I think even now they are limiting the influence of elements in the hierarchy that may not be so benign. And I think this is something we can all take comfort in.
 
 [01:29:34] Art Bell:  
 All right, wild card line, you're on the air with Michael Cremo. Hi.
@@ -1300,7 +1300,7 @@ And it just may be that right at the moment we're in a, in a downswing in one of
 Well, let me sort of back that up, Michael. I do a daily talk show that deals with events going on on a daily basis, politics, human behavior, and all the rest of it. And many times I have observed, and I see, I feel many times- Now, I realize my observation span is very short. We are all mortal, and we don't have a lot of time to look at the bigger picture. But a lot of times, Michael, it seems as though our social behavior is deteriorating, as though socially we are devolving, not evolving. Would you comment?
 
 [01:40:02] Michael Cremo:  
-According to the ancient Sanskrit writings, we are in what is called the Kali Yuga, which is, in, in this cycle of time, a period in which human behavior is predicted to devolve.
+According to the ancient Sanskrit writings, we are in what is called the Kali Yuga, which is, in this cycle of time, a period in which human behavior is predicted to devolve.
 
 [01:40:19] Art Bell:  
 Devolve.

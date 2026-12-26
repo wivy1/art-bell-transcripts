@@ -239,7 +239,7 @@ Yeah, so it was a very large landmass. In fact, at one time, the lowlands of Atl
 You know, you know, Gordon. There are stories that Tesla himself actually caused earthquakes. It was able to cause earthquakes. Now, you never. It's hard to separate myth from fact when you research Tesla, but it is said, and there were witnesses to the fact that he did that. And that's the same energy you're talking about, isn't it?
 
 [00:37:21] Gordon-Michael Scallion:  
-It is, and he discovered the same key that that they used to build the pyramids was used in in there's a place in in Florida called Coral Castle.
+It is, and he discovered the same key that that they used to build the pyramids was used in in there's a place in Florida called Coral Castle.
 
 [00:37:37] Art Bell:  
 That's right. The same technology.
@@ -424,13 +424,13 @@ It was it was like you know seeing this interconnectedness that that's possible 
 Yes. And here's where I want to ask you a big question. You know the weather changes on Earth right now, Gordon, are obvious obvious to almost everybody. The Arctic has lost 40% of the ice depth. The Antarctica has ice fields falling off. The glaciers are melting. The signs are everywhere, and the weather-I mean, the storms that just hit Europe, for example-unbelievable storms. What would have been Category Four hurricanes that shouldn't even be developing at this time of year in the winter in Europe, and yet they slammed into Europe with horrid destruction. And our own storms, our hurricanes, our tornadoes-they're all getting bigger and more frequent. And is that a part of this cycle?
 
 [01:02:57] Gordon-Michael Scallion:  
-It is part of it. It's according to the American Red Cross. This is the 1999 was the most destructive year in recorded history. We had more natural disasters affecting more places on the planet than ever before, and so you know the Red Cross is is one of those organizations that I I support wholeheartedly. In fact, the the royalties from my book, *Notes from the Cosmos*, are donated to organizations like the Red Cross.
+It is part of it. It's according to the American Red Cross. This is the 1999 was the most destructive year in recorded history. We had more natural disasters affecting more places on the planet than ever before, and so you know the Red Cross is is one of those organizations that I support wholeheartedly. In fact, the the royalties from my book, *Notes from the Cosmos*, are donated to organizations like the Red Cross.
 
 [01:03:34] Art Bell:  
 They've had a lot of work lately.
 
 [01:03:35] Gordon-Michael Scallion:  
-Well, I mean, look at the you know we've got we've got the the unbelievable floods that just occurred Venezuela. and and we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and and cyclones, and you know, and then the floods we had in North Carolina, and and even in your state. One of the things that I said last time I was on your show is that we would see water in in Nevada, and and so you had you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
+Well, I mean, look at the you know we've got we've got the the unbelievable floods that just occurred Venezuela. and and we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and and cyclones, and you know, and then the floods we had in North Carolina, and and even in your state. One of the things that I said last time I was on your show is that we would see water in Nevada, and and so you had you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
 
 [01:04:30] Art Bell:  
 I know,
@@ -661,7 +661,7 @@ The clues that I had was that between '98 and 2002, it's a four-year time period
 Oh yeah, we've got that now. No argument.
 
 [01:28:18] Gordon-Michael Scallion:  
-We're halfway through that cycle. Then in 2000 and 2001, those 2 years were the times where I saw the sun flaring up Unbelievably, and so that's like the first phase of it, but I see it continuing on, in in a lesser or even a more advanced level, all the way to the year 2012. But the next four, the next two years are the crucial years. This year, 2000 and 2001, and since the sunspot cycle is peaked in 2000, since we have these alignments in 2000, you know, there's enough logical things that we can look at, scientific things we know are going on that say these could be the trigger. Sometimes triggers for events delay things, like we have the in August, and I had said that wherever the eclipse passes through the Balkans, through Turkey, through Syria,
+We're halfway through that cycle. Then in 2000 and 2001, those 2 years were the times where I saw the sun flaring up Unbelievably, and so that's like the first phase of it, but I see it continuing on, in a lesser or even a more advanced level, all the way to the year 2012. But the next four, the next two years are the crucial years. This year, 2000 and 2001, and since the sunspot cycle is peaked in 2000, since we have these alignments in 2000, you know, there's enough logical things that we can look at, scientific things we know are going on that say these could be the trigger. Sometimes triggers for events delay things, like we have the in August, and I had said that wherever the eclipse passes through the Balkans, through Turkey, through Syria,
 
 [01:29:24] Art Bell:  
 Yes,
@@ -676,7 +676,7 @@ Really hard. Yes.
 Yeah.
 
 [01:29:31] Art Bell:  
-So, oh, by the way, Gordon, I I meant to mention, it it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Provo, Nevada. It was out just out a little bit in the desert, and it it scared me, but good.
+So, oh, by the way, Gordon, I meant to mention, it it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Provo, Nevada. It was out just out a little bit in the desert, and it it scared me, but good.
 
 [01:29:59] Gordon-Michael Scallion:  
 Yeah, I. What one of the things I had said for for '99 was that we would have to see a quake greater than seven in South America. Now there was a quake in Central America, Mexico, and then very shortly thereafter that quake hit you. But I haven't. I'm seeing more weather related changes than I'm seeing and and volcanic changes. Like I think I think next year is going to be the year of volcano.
@@ -756,7 +756,7 @@ It's done. I'm ready, and yeah, I've done what I can do.
 Right.
 
 [01:36:55] Gordon-Michael Scallion:  
-And then what I do is I I make sure I spend my time trying to be centered and listen to those little urges inside that say you know don't do this or do this, and sometimes it just says don't do anything now. That's the hardest part. You know, listening to the fact of do nothing, wait for the next cycle to come along. You know, for your next guidance. So you know, it's the the final clue is that you have to you have to really go deep within, and you have to learn to trust what you're getting. And if you're following that, and you're following your path, whatever you need, financially or healthwise or safety, you know, it'll be it'll be provided.
+And then what I do is I make sure I spend my time trying to be centered and listen to those little urges inside that say you know don't do this or do this, and sometimes it just says don't do anything now. That's the hardest part. You know, listening to the fact of do nothing, wait for the next cycle to come along. You know, for your next guidance. So you know, it's the the final clue is that you have to you have to really go deep within, and you have to learn to trust what you're getting. And if you're following that, and you're following your path, whatever you need, financially or healthwise or safety, you know, it'll be it'll be provided.
 
 [01:37:40] Art Bell:  
 Is your guidance about these events becoming more or less urgent than it was, say, a year or two years ago?
@@ -822,10 +822,10 @@ Reach Art Bell in the Kingdom of Nye. From west of the Rockies, dial 1-800-618-8
 That's who we are. Welcome to the new millennium on the East Coast, and they're showing on the various networks all the cities up and down the East Coast celebrating. It's absolutely spectacular. But as I said, just in a slightly cynical way, as you look at Times Square, the giant ball with all these rotating tetrahedron things comes down and nearly banged into the Discover Card sign, but maybe for us, maybe for us here in the West, that's just about the way it ought to be, huh? Anyway, it looks like everybody's having a lot of fun, and it looks safe so far. Cross your wing fingers, knock on wood. It's still early, but the new millennium is now on our shores, folks, and it's headed toward us here in the West at the speed of the sun. Anyway, we'll be right back. Okay, the C. Crane Company is open right now, right this very minute. So if you're at home and you would like something really inexpensive, you want a really good buy, it's a tonight only sale. The Zeit Atomic Clock, normally $79.95, now $59.95. I told you about it. The BayGen Classic with a light, $109.95 tonight. The Sangean ATS-909 shortwave radio and so much more, normally $259.95, now $239.95, and now the CC Expedition Light, which is seven brilliant LED C cell flashlight. It's a C cell flashlight. Well, it's a not a flashlight. It's like a flashlight. It makes as much light as a regular flashlight. The LEDs will last a hundred thousand hours. This is one powerful son of a gun. This is the king of all LED lights, and it's just $59.95. And if you order two tonight only, as the new millennium races across our land now, our nation two, you can buy two for $119.90, $119.90, and get a free CC Trek Light, a $34.95 value, free of charge along with it. So there you have it, the Trek light, which has not been in much stock. They just can't keep them in stock. You can get it now along with the other items I mentioned, because the C. Crane Company is spending their New Year's at work. That's where they are. So if you want to call them, call them right now at 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company.
 
 [01:49:02] Art Bell:  
-Hello, where's your guy? All right, as you well know, because I've explained it to you over a period of time, I've been I've started to take some pretty serious alternative energy steps. Traditional alternative energy. I have a lot of solar panels up and wind generators and that sort of thing. But we're facing an interesting situation in in the very near future, the next forty years, the next two years aside, the next 40 years will see us run out of oil. So we've got to begin to move toward alternative energy in a really big way. I'm doing what I can right now, but that's all that's out there to be done at the moment. Gordon, what's coming in in the world of alternative energy?
+Hello, where's your guy? All right, as you well know, because I've explained it to you over a period of time, I've been I've started to take some pretty serious alternative energy steps. Traditional alternative energy. I have a lot of solar panels up and wind generators and that sort of thing. But we're facing an interesting situation in the very near future, the next forty years, the next two years aside, the next 40 years will see us run out of oil. So we've got to begin to move toward alternative energy in a really big way. I'm doing what I can right now, but that's all that's out there to be done at the moment. Gordon, what's coming in in the world of alternative energy?
 
 [01:49:54] Gordon-Michael Scallion:  
-A lot of the technology that's in the in the military right now, the black ops, that technology will find its way into the world. I don't see it happening in short term. but I I see it coming. You know, definitely in this coming decade, it's possible that somewhere around next five years, it could be could be sooner. We're going to see it, and the technology that I talked about when I was first on your show years ago was that I saw the fuel cell as the as the next instrument that would come out by the turn of the century.
+A lot of the technology that's in the in the military right now, the black ops, that technology will find its way into the world. I don't see it happening in short term. but I see it coming. You know, definitely in this coming decade, it's possible that somewhere around next five years, it could be could be sooner. We're going to see it, and the technology that I talked about when I was first on your show years ago was that I saw the fuel cell as the as the next instrument that would come out by the turn of the century.
 
 [01:50:44] Art Bell:  
 The kind of fuel cells that we hear NASA talk about in the in the shuttles.
@@ -843,7 +843,7 @@ It's there's several companies. PowerPlug is one of the largest ones. They're in
 Why not? Otherwise, it goes to waste. So
 
 [01:51:49] Gordon-Michael Scallion:  
-By the time you know they roll out the first units, and and they're claiming delivery in in 2000. By the time they roll that out, you know engineering is already pretty much along the way for the second evolution, which will be half the size of the unit. So fuel cells and and that technology being transferred to cars. As long as gasoline and as long as oil is cheap, as long as it's cheap, and here in the states, you know it's really cheap. You go to Europe, it's a whole different ballgame. Who
+By the time you know they roll out the first units, and and they're claiming delivery in 2000. By the time they roll that out, you know engineering is already pretty much along the way for the second evolution, which will be half the size of the unit. So fuel cells and and that technology being transferred to cars. As long as gasoline and as long as oil is cheap, as long as it's cheap, and here in the states, you know it's really cheap. You go to Europe, it's a whole different ballgame. Who
 
 [01:52:27] Art Bell:  
 All say?
@@ -1017,7 +1017,7 @@ Want to give out that number?
 Sure. This is a Monday through Friday, nine to five Eastern. The office will be closed until Monday, and it's six zero three three six three four one six four. And the the royalties from this book goes to charities. My prime one is American Red Cross.
 
 [02:10:09] Art Bell:  
-The American Red Cross. Notes from the Cosmos. Area code six zero three three six three four one six four. Or in in bookstores, no doubt across America. All right, to the phones we go. First time caller line, you're on the air with Gordon Michael Scallion. Happy New Year.
+The American Red Cross. Notes from the Cosmos. Area code six zero three three six three four one six four. Or in bookstores, no doubt across America. All right, to the phones we go. First time caller line, you're on the air with Gordon Michael Scallion. Happy New Year.
 
 [02:10:28] Caller 1 (Donna):  
 Well, Happy New Year to you too.
@@ -1157,7 +1157,7 @@ Something has tweaked my interest in Queensland near Cooktown. I wondered if you
 One of the very in 1979, one of the first series of visions I got was from space, looking down on the Earth, was Australia. And in fact, for the first probably a month or so, all I saw was the was the South Pole, and and Australia, and so every time my vision would come up, I would write write it down, and then I had a series of dreams that told me why I was seeing New Zealand and Australia, and it was because that in the future, New Zealand in particular, was going to be a major communications hub of the world. It was going to disseminate information of a of a spiritual nature, not religious nature, and that areas such as Queensland were going to be come almost like sacred spaces, places.
 
 [02:23:01] Caller 3 (John):  
-So there's speaking of sacred spaces, that's the reason why I called you. My name is John, by the way. There is an an enigmatic pile in in Queenstown called Black Mountain. It's a pile of boulders, a thousand feet high and several miles long, which has strange significance to the aborigines there. There's no way to account for a half billion ton pile of boulders, and I just wanted to know if you had heard anything about that, or if that affected you perhaps the same way as the Great Pyramid of Giza might
+So there's speaking of sacred spaces, that's the reason why I called you. My name is John, by the way. There is an an enigmatic pile in Queenstown called Black Mountain. It's a pile of boulders, a thousand feet high and several miles long, which has strange significance to the aborigines there. There's no way to account for a half billion ton pile of boulders, and I just wanted to know if you had heard anything about that, or if that affected you perhaps the same way as the Great Pyramid of Giza might
 
 [02:23:31] Gordon-Michael Scallion:  
 Have. Ah, Ears Rock did. Ears Rock, the Red Rock, had a great effect on me. The pile that you're speaking of, I did have a whole series of visions about that part of the world, and what I saw was this great deluge that took and took and moved huge boulders and stones and just packed it into canyons and then and then and if it was like open plains, it would just dump it wherever the water would end. And I'm quite certain that what you're talking about is that area.
@@ -1172,7 +1172,7 @@ I believe so. All right. Thank you very much.
 Okay, Cola. Thank you. We don't have a whole lot of time left, Gordon. We could take calls for a million years here, or at least another a thousand. But let me do it one more time. Your book is Notes from the Cosmos, and it's available in bookstores. We we think nationwide, certainly `Amazon.com` and you may make a phone call and get a copy on the way. It's area code six zero three three six three four one six four. And with that, is there anything else you'd like to tell everybody? I mean, it is a fairly momentous. The new millennium is about to crash over the the Midwest time zone in a few moments. Anything you want to tell everybody?
 
 [02:25:11] Gordon-Michael Scallion:  
-I'm very, you know, especially tonight watching CNN go through the different time zones and seeing that you know for these moments there's kind of an international unity, you know, that that goes beyond politics and religion. It's a universal celebration, and so I'm very hopeful about things that I'm seeing. I I do know that we are going to make great spiritual strides in the next year. Amazingly so, and it it does not mean that everything will stop because it's the end of the cycles that we're going to see challenges and difficulties, but the the potential for personal growth will be greater than it's ever been in our lifetime.
+I'm very, you know, especially tonight watching CNN go through the different time zones and seeing that you know for these moments there's kind of an international unity, you know, that that goes beyond politics and religion. It's a universal celebration, and so I'm very hopeful about things that I'm seeing. I do know that we are going to make great spiritual strides in the next year. Amazingly so, and it it does not mean that everything will stop because it's the end of the cycles that we're going to see challenges and difficulties, but the the potential for personal growth will be greater than it's ever been in our lifetime.
 
 [02:25:58] Art Bell:  
 So in other words, there is more than just a date change.
@@ -1658,7 +1658,7 @@ You know, earlier tonight, Richard, I heard an explanation about why they wouldn
 Oh, come on!
 
 [03:04:08] Art Bell:  
-Oh, what a bunch of crap! Now, I I was at the pyramid. They weren't going to damage the pyramid, and if they did, they would have fixed it.
+Oh, what a bunch of crap! Now, I was at the pyramid. They weren't going to damage the pyramid, and if they did, they would have fixed it.
 
 [03:04:14] Richard C. Hoagland:  
 Well, but you can't really damage it because there is, as you know, this big iron spike sticks, you know, tripod up in the center, yeah, which goes to the presumed height. It kind of is a lightning rod that sticks up to where the the the four hundred and eighty seat pyramid would come to an apex to a point.
@@ -2565,7 +2565,7 @@ Come on, right out of nowhere.
 Out of nowhere. So that's why I'm saying strap yourself in.
 
 [03:46:03] Art Bell:  
-Well, I I have some of the same feeling, but you know, as I watched TV earlier tonight, everything was going so smoothly around the world.
+Well, I have some of the same feeling, but you know, as I watched TV earlier tonight, everything was going so smoothly around the world.
 
 [03:46:12] Evelyn Paglini:  
 Oh, yes.
@@ -2637,7 +2637,7 @@ So far, so good, pretty much.
 Yeah, I was just watching the guy on the news try the ATM machines, and I think the big news around here is going to be how few people actually went out on New Year's Eve, whether or not they're just anticipating trouble or they didn't feel like going out or whatever.
 
 [03:51:18] Art Bell:  
-Yeah, actually, in in spots all across from actually from New York to Las Vegas to the spots where large crowds were going to show, a lot of people showed up, but a lot of people stayed home. And I think you're right about that. A lot of people said, Nah, you know, I think I'd rather bring this in at home.
+Yeah, actually, in spots all across from actually from New York to Las Vegas to the spots where large crowds were going to show, a lot of people showed up, but a lot of people stayed home. And I think you're right about that. A lot of people said, Nah, you know, I think I'd rather bring this in at home.
 
 [03:51:35] Caller 17 (Robert):  
 Yeah. And you know, Art, I never regretted buying some food because one time I decided to try some, and the stuff I got was pretty good. Oh, I know. know. And I just kept on eating it till it was
@@ -3432,7 +3432,7 @@ Yeah, but at the same time it says if you see clouds coming out of the west, you
 Okay.
 
 [04:20:13] Art Bell:  
-All right. That's not a base. No Messiah in two thousand. I got you, sir. Good to talk to you. And you, and the trains are not not running. Yeah, I think they've done that actually with quite a number of systems that they were concerned about. They simply shut them down. Now, will there be problems over the next few days? Yes, I I suspect so. But you have to admit the early going with regard to the millennium has been damn good. I mean, you've got a whole world to worry about out there, and there are going to be some sporadic problems, and we're having a few of them, but nothing too serious yet. West of the Rockies, you're on the air. Hi.
+All right. That's not a base. No Messiah in two thousand. I got you, sir. Good to talk to you. And you, and the trains are not not running. Yeah, I think they've done that actually with quite a number of systems that they were concerned about. They simply shut them down. Now, will there be problems over the next few days? Yes, I suspect so. But you have to admit the early going with regard to the millennium has been damn good. I mean, you've got a whole world to worry about out there, and there are going to be some sporadic problems, and we're having a few of them, but nothing too serious yet. West of the Rockies, you're on the air. Hi.
 
 [04:20:56] Caller 28:  
 Hello.
@@ -3672,7 +3672,7 @@ Your glowing red eyes?
 Those glowing red eyes will enhance your life even better and greater. And at the same time, it will more enhance my life too. Really. A mutual exchange of energy, positive positive energy.
 
 [04:26:11] Art Bell:  
-You know, I I don't know about positive energy from somebody with a name like yours.
+You know, I don't know about positive energy from somebody with a name like yours.
 
 [04:26:16] Caller 30 (Damien):  
 Well, there's many people with my name, and there's also exceptions to the
@@ -4329,7 +4329,7 @@ Monday, Monday. You're good. You're scaring me here.
 Hey, little girl.
 
 [04:41:13] Art Bell:  
-Oh my God! You got it. That's right, it is little girl. Listen to this, folks. This is a rare one. I I felt sure he'd fall down on this one.
+Oh my God! You got it. That's right, it is little girl. Listen to this, folks. This is a rare one. I felt sure he'd fall down on this one.
 
 [04:41:27] Art Bell:  
 All right, here we go.
@@ -6105,7 +6105,7 @@ And I hope none of this bad stuff comes up for you. All good. Oh, I'll get right
 Yeah, you've got to believe we're getting closer, and it's going to happen eventually.
 
 [06:08:16] Caller 55 (Tony):  
-It's frightening, but I I think things are getting out of hand, and I think there's enough time, and it just seems to be running that way. It may not be major, but it'll be enough to really stir things up because it's only happened once before. I
+It's frightening, but I think things are getting out of hand, and I think there's enough time, and it just seems to be running that way. It may not be major, but it'll be enough to really stir things up because it's only happened once before. I
 
 [06:08:33] Art Bell:  
 Appreciate your call, sir, and that's number seventy-six. And you know, it it I I don't necessarily disagree with this caller. Probably India and Pakistan, possibly North Korea, and possibly something we don't even imagine-one of the suitcase nukes. Who knows? But with a little bit of luck, there'll be a small loss of life if it occurs, and it will remind the world again why you don't use those things. But I have a sneaky feeling the scholar is correct. East of the Rockies, you're on the air. Hi. Hi, Don. Okay, turn your radio off, please.

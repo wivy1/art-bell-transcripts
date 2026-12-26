@@ -827,7 +827,7 @@ Yes, the data I had did not specifically match a weather balloon, but it it did 
 All right, Joe. A fax for you from Orange County: "Art, in reading Joseph's book *Mind Trek*, which, by the way, I thought was a great book, He talks about a stage in which he sees creatures or ghosts or spirits..." And the person wants to know: "Does everybody who remote views eventually get there?"
 
 [01:36:04] Joseph McMoneagle:  
-In in regard to what what they're referencing, are some chapters in there where I was discussing my interaction with what you might call entities? That this took place essentially as an experience outside of remote viewing. I want to make that very clear. While these these may have been a personal experience that I think is valid, they they were not. This information was not obtained. These are the remote viewing. I believe it's my personal belief, based on 19 years of participation in the project and in the remote viewing that I've done. It's my personal belief that that we are by nature essentially existing in two worlds: one foot physical and one foot in the spiritual. And to ignore the experiences from a spiritual side would be tantamount to cutting off the left leg, so to speak.
+In in regard to what what they're referencing, are some chapters in there where I was discussing my interaction with what you might call entities? That this took place essentially as an experience outside of remote viewing. I want to make that very clear. While these these may have been a personal experience that I think is valid, they were not. This information was not obtained. These are the remote viewing. I believe it's my personal belief, based on 19 years of participation in the project and in the remote viewing that I've done. It's my personal belief that that we are by nature essentially existing in two worlds: one foot physical and one foot in the spiritual. And to ignore the experiences from a spiritual side would be tantamount to cutting off the left leg, so to speak.
 
 [01:37:03] Art Bell:  
 All right. Ah, here. Well, then here's another good question. Other than the remote viewing of Christ, can any of you or do any of you, aside from your personal religious beliefs, in in in the context of remote viewing, is it possible to confirm the fact that there is life beyond the physical?
@@ -1984,7 +1984,7 @@ Really? And like a preview.
 [03:02:06] Lyn Buchanan:  
 Yeah, a teaser.
 
-And so I went ahead and did the session, and what came next was something I didn't believe. That is that Saddam Hussein had some way gotten a hold of an American missile, was waiting for the high holy days of Ramadan, at which time he was going to fire it into the holy of holies, in order to start a jihad, and since the other rulers would be dead, he could naturally take over. Oh. I I still find it hard to believe. Of course, I turned it in. What was done with it, I don't know.
+And so I went ahead and did the session, and what came next was something I didn't believe. That is that Saddam Hussein had some way gotten a hold of an American missile, was waiting for the high holy days of Ramadan, at which time he was going to fire it into the holy of holies, in order to start a jihad, and since the other rulers would be dead, he could naturally take over. Oh. I still find it hard to believe. Of course, I turned it in. What was done with it, I don't know.
 
 [03:02:47] Art Bell:  
 I imagine that must have been a little frustrating. Did the remote viewing team ever get feedback about the information, the intel they gave? Did anybody ever come back to you guys and say, "Hey, congratulations! You know, we found those gas canisters, and you guys really hit it right on the head." Did you ever get any of that?
@@ -2053,7 +2053,7 @@ Yeah,
 And and now there's one evil dude.
 
 [03:08:53] Art Bell:  
-How do you how do you learn to let it go? I I was a nine one one dispatcher for Monterey County for a year, and it damn near killed me. I I actually had to leave because I kept taking my job home with me.
+How do you how do you learn to let it go? I was a nine one one dispatcher for Monterey County for a year, and it damn near killed me. I actually had to leave because I kept taking my job home with me.
 
 [03:09:07] Lyn Buchanan:  
 Yeah,
@@ -2092,7 +2092,7 @@ I'm in Paso Robles, California. KPRL.
 All right.
 
 [03:10:20] Caller 13:  
-Question there, Mr. Buchanan. Yeah. First of all, are we evolving and learning to use our gray matter in our in our upper part of our brains now? Are we are we actually learning how to to use the part that this that they don't understand that that's that's being utilized? From what I gather, the gray matter in front of your mind is the part that they they have no knowledge of what it does. Are we starting to evolve to use this now?
+Question there, Mr. Buchanan. Yeah. First of all, are we evolving and learning to use our gray matter in our in our upper part of our brains now? Are we are we actually learning how to to use the part that this that they don't understand that that's that's being utilized? From what I gather, the gray matter in front of your mind is the part that they have no knowledge of what it does. Are we starting to evolve to use this now?
 
 [03:10:56] Art Bell:  
 Or I will add, are we devolving? I've wondered about that.
@@ -2173,7 +2173,7 @@ Yes, uh-huh.
 I have a number of questions. Is it possible that in the future that we will all be able to talk to each other and absorb all of the information at the same time, like a Pentium II computer?
 
 [03:18:22] Lyn Buchanan:  
-Excuse me. Here's another place where I would say I hope so. I hope that we can get to the point where we understand each other better, where where good intentions are realized as good intentions, and so forth. I think it's possible, and I I know that there are many influences that hold people back, and I just hope that those influences aren't as strong as man's desire to go forward. One of the most frustrating things is that that we hear all the information coming at us, and that we can't interchange it as quickly as we wish to.
+Excuse me. Here's another place where I would say I hope so. I hope that we can get to the point where we understand each other better, where where good intentions are realized as good intentions, and so forth. I think it's possible, and I know that there are many influences that hold people back, and I just hope that those influences aren't as strong as man's desire to go forward. One of the most frustrating things is that that we hear all the information coming at us, and that we can't interchange it as quickly as we wish to.
 
 [03:19:05] Caller 14 (John):  
 Do you know anything about Jane Roberts?

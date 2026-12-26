@@ -83,7 +83,7 @@ If you mean, no, we do not. We, if you mean, could we have the ability in the se
 To speak of, we don't, do we?
 
 [00:25:19] Jerry Pournelle:  
-We have none. Zero. If we knew that a missile had been launched from Libya to land in in in New York City, or the Chinese recently said that if we interfered with their operations in Taiwan, that we really wouldn't want to do that because Los Angeles is more important to us than Taiwan.
+We have none. Zero. If we knew that a missile had been launched from Libya to land in New York City, or the Chinese recently said that if we interfered with their operations in Taiwan, that we really wouldn't want to do that because Los Angeles is more important to us than Taiwan.
 
 [00:25:41] Art Bell:  
 And

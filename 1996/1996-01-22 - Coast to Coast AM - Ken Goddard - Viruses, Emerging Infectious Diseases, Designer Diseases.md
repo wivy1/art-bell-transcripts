@@ -346,7 +346,7 @@ Talking about before. We've got to work these things out at a social level. How 
 Yeah, science is getting ahead of our social and political ability to deal with this stuff. In
 
 [00:17:01] Ken Goddard:  
-It, we scientists have always done that, and we caused a lot of grief in in our exploration. I think we accomplished a lot of good too, but it's a mixed
+It, we scientists have always done that, and we caused a lot of grief in our exploration. I think we accomplished a lot of good too, but it's a mixed
 
 [00:17:13] Art Bell:  
 Bag.
@@ -372,7 +372,7 @@ Phoenix.
 [00:17:42] Caller 6 (Jeff):  
 Ah, yeah, you bet. And but originally I'm from Eugene, Oregon. Oh yes. And you know, seeing that you, Mr. Goddard, or Dr. Goddard, Ken Goddard, Ken Clyde. All right, Ken.
 
-I'm Jeff, and I understand that being in Ashland, as you are, that possibly a lot of I want to go back to the question you had before about devil worshiping. Uh huh. Because I've heard some rumors, and I've lived in in South America and in Texas and Arizona and Oregon, and I've heard them from each state.
+I'm Jeff, and I understand that being in Ashland, as you are, that possibly a lot of I want to go back to the question you had before about devil worshiping. Uh huh. Because I've heard some rumors, and I've lived in South America and in Texas and Arizona and Oregon, and I've heard them from each state.
 
 [00:18:19] Art Bell:  
 And what what are the rumors, sir?
@@ -462,7 +462,7 @@ Going to happen more and more now? Lately, the CDC seems to be saying, time and 
 Predictable from the standpoint of the way history has worked. These things erupt; they occur, and every now and then, they're going to occur in a fairly devastating manner. You know, we've got a lot of skills, a lot of capabilities to contain these things, and CDC is clearly one of them. How we use it, how thoughtful we are, but you get into things like the HIV or the Ebola, and how you deal with a quarantine This, this, this is population dynamics.
 
 [00:21:49] Art Bell:  
-Well, those are interesting words. Again, for those who did not hear it earlier, I'll force you to answer the same question because it's a real whiz bang. If something got loose, like Ebola or worse, airborne, and you had to do an operation, clean sweep, or decide whether you were going to, and there were thousands of people who would be taken out along with the virus. I take it a virus could be killed with a thermonuclear device, with an airburst fuel-air device, burned up. In other words, sure, of course, they're a biological entity. As a matter of fact, General Schwarzkopf had to face such a decision during the Gulf War. he talked about it the other day. They they knew exactly where these biological, chemical facilities were in Iraq, and they came. They came to the general and they said, "General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?" And that then we wonder why you ever got promoted to a general. Yeah, sure. Probably asked himself that. Yeah, but in fact, he ordered them destroyed, and I guess unless you want to look at the Gulf War syndrome, it was successful. One hopes it
+Well, those are interesting words. Again, for those who did not hear it earlier, I'll force you to answer the same question because it's a real whiz bang. If something got loose, like Ebola or worse, airborne, and you had to do an operation, clean sweep, or decide whether you were going to, and there were thousands of people who would be taken out along with the virus. I take it a virus could be killed with a thermonuclear device, with an airburst fuel-air device, burned up. In other words, sure, of course, they're a biological entity. As a matter of fact, General Schwarzkopf had to face such a decision during the Gulf War. he talked about it the other day. They knew exactly where these biological, chemical facilities were in Iraq, and they came. They came to the general and they said, "General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?" And that then we wonder why you ever got promoted to a general. Yeah, sure. Probably asked himself that. Yeah, but in fact, he ordered them destroyed, and I guess unless you want to look at the Gulf War syndrome, it was successful. One hopes it
 
 [00:23:13] Ken Goddard:  
 Was. Yes, probably knowing some of the lethal types of disease vectors they had, the anthrax and things like

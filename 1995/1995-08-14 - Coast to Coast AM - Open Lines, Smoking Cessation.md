@@ -2823,7 +2823,7 @@ What was the fax you were going to read?
 Oh, that's right. Check this out, sir. Dear Art, just a quick note of interest for your information. UFOs are being sighted all up and down the Washington coast tonight. I and five others saw one tonight. Source of info about coastal sightings is the National UFO Reporting Agency, David in Tacoma. So a lot of sightings.
 
 [02:32:13] Caller 40 (Bill):  
-What are they? Is it something more like a presence that is there that you you feel it more than you see it? And I done some checking on this. I used to be in in missiles and stuff in the service.
+What are they? Is it something more like a presence that is there that you you feel it more than you see it? And I done some checking on this. I used to be in missiles and stuff in the service.
 
 [02:32:31] Art Bell:  
 Yeah, well, these are ones that people saw, sir.

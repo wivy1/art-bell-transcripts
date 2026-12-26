@@ -2492,7 +2492,7 @@ Oh yes.
 Ex-Presidential candidate.
 
 [02:49:53] Art Bell:  
-I I interviewed Steve Forbes.
+I interviewed Steve Forbes.
 
 [02:49:54] David John Oates:  
 Oh, did you really?

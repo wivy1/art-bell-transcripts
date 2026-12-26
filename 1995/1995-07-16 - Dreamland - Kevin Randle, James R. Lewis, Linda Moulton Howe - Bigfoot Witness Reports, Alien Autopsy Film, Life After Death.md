@@ -269,15 +269,15 @@ Well, we must have the photographer so that we can establish the provenance of t
 Okay, Kevin, that difficulty for a second aside, then your view of the film.
 
 [00:14:59] Kevin Randle:  
-The film I found intriguing in, in one respect. The, the shape of the head, the placement of the ears, the size of the eyes all relate to the eyewitness testimony we picked up from Roswell, but the creature is much too robust from what we've been told. The, the hands have too many digits on them. Clearly there are six digits on the hands, and, and they're very long, slender digits. And I think the the one advantage I had over a number of other people is we could stop the film go back and look at it again, we could freeze frame it, we could study it at a leisure as opposed to when the people went over to England they just showed them the autopsy, and there it was, and that's the end of it. So I got a chance to look at the film, and I was intrigued by the long fingers.
+The film I found intriguing in one respect. The, the shape of the head, the placement of the ears, the size of the eyes all relate to the eyewitness testimony we picked up from Roswell, but the creature is much too robust from what we've been told. The, the hands have too many digits on them. Clearly there are six digits on the hands, and, and they're very long, slender digits. And I think the the one advantage I had over a number of other people is we could stop the film go back and look at it again, we could freeze frame it, we could study it at a leisure as opposed to when the people went over to England they just showed them the autopsy, and there it was, and that's the end of it. So I got a chance to look at the film, and I was intrigued by the long fingers.
 
-Now, I'm not a pathologist, so the autopsy, when they they showed the creature laid open on the on the slab, the internal organs didn't look human. But I saw I saw no intestines. I saw no stomach. But that only means that those organs may have been already removed, so that I didn't see them. And the organs I saw, I don't recognize. It could be gallbladders and spleens and kidneys.
+Now, I'm not a pathologist, so the autopsy, when they showed the creature laid open on the on the slab, the internal organs didn't look human. But I saw I saw no intestines. I saw no stomach. But that only means that those organs may have been already removed, so that I didn't see them. And the organs I saw, I don't recognize. It could be gallbladders and spleens and kidneys.
 
 [00:16:04] Art Bell:  
 That may be. Dr. Milroy, the pathologist who viewed the film, suggested when he saw the skull apart that he did see a brain, though blurry. It clearly did not seem to be, he said, a human brain.
 
 [00:16:18] Kevin Randle:  
-Well, the the interesting thing is I've talked to a number of doctors who've seen the stills and they've studied the stills and they said the instrumentation by the by the body is not the instrumentation you'd expect at a at an autopsy. There was a Bunsen burner in in one of the photographs, and there's some test tubes, and you would think these are not things that would be there at an autopsy. The instrumentation should be different. There was no scale hanging down. The, the table didn't look like a normal autopsy table. It was - there were no drains or anything like that on it. So there's still some questions that have to be answered about this film. There's some intriguing aspects of it, but as I say, we've got it. We've got to look at it with a skeptical eye.
+Well, the the interesting thing is I've talked to a number of doctors who've seen the stills and they've studied the stills and they said the instrumentation by the by the body is not the instrumentation you'd expect at a at an autopsy. There was a Bunsen burner in one of the photographs, and there's some test tubes, and you would think these are not things that would be there at an autopsy. The instrumentation should be different. There was no scale hanging down. The, the table didn't look like a normal autopsy table. It was - there were no drains or anything like that on it. So there's still some questions that have to be answered about this film. There's some intriguing aspects of it, but as I say, we've got it. We've got to look at it with a skeptical eye.
 
 [00:16:56] Art Bell:  
 All right, well, let's do that. I'm going to be speaking apparently with Mr. Santilli. Other than who photographed it, what else would you most like to ask Ray if you could ask him?
@@ -357,7 +357,7 @@ Okay,
 But so you've done you you began with sort of hard, tough stuff, encyclopedia type work, and even I noticed that even well it says Encyclopedia of Afterlife Beliefs and Phenomena, and it reads about like that. It just kind of moves through about everything.
 
 [00:23:05] James R. Lewis:  
-Right, right, yeah, and and I took my background in religious studies, and a lot of the what's central to a lot of religions is afterlife beliefs, so I brought that together with a lot of the contemporary interest in in the afterlife, with the kind of near-death experiences that Raymond investigates, and just tried to bring together together everything.
+Right, right, yeah, and and I took my background in religious studies, and a lot of the what's central to a lot of religions is afterlife beliefs, so I brought that together with a lot of the contemporary interest in the afterlife, with the kind of near-death experiences that Raymond investigates, and just tried to bring together together everything.
 
 It's - I think what's happened is that a lot of the population now, the baby boom generation, has reached a point in their lives where they're like over the hill. They're looking down the slope.
 
@@ -549,7 +549,7 @@ Yeah.
 Yeah. So what did you discover?
 
 [00:35:04] James R. Lewis:  
-Well, I have I have talked to a number of Catholic priests who have actually done exorcisms, and also- least one conservative Christian minister who feels like he's done, who he's done an exorcism, and I believe that what happens in in those cases is that a disembodied spirit of some sort comes in and tries to get back into the physical by controlling another person.
+Well, I have I have talked to a number of Catholic priests who have actually done exorcisms, and also- least one conservative Christian minister who feels like he's done, who he's done an exorcism, and I believe that what happens in those cases is that a disembodied spirit of some sort comes in and tries to get back into the physical by controlling another person.
 
 [00:35:38] Art Bell:  
 Do you think this is a spirit of one who has been in the physical world, or do you believe this to be a spirit, the devil?
@@ -563,7 +563,7 @@ I mean, so many exorcisms seem to involve the removal of a spirit that is, to ou
 [00:36:03] James R. Lewis:  
 Yeah. Well, I think that even if even if we say that in all those cases it's a case of a soul who was human trying to get back, that if that soul is willing to dominate another person to override their will to take over possession of their body, yes, we're talking about a soul that that's not very ethical.
 
-So that whether whether one whether one wants to believe in in a devil doing that or not, interesting question.
+So that whether whether one whether one wants to believe in a devil doing that or not, interesting question.
 
 [00:36:43] Art Bell:  
 The ethics of somebody else, one would think that everybody would strive for life, and that holding, grabbing, and holding life, even if it happened to be in somebody else's body, might be argued as ethical. I don't know.
@@ -623,7 +623,7 @@ Doctor. How do we even get evidence of what goes on in an exorcism, for example,
 [00:42:11] James R. Lewis:  
 Oh, I mean, I there there are plenty of exorcisms that are recorded. I mean, you can there's a literature, there's an exorcism literature that you can go to a good library or a good university library and look up. And it's not just confined to the Catholic Church.
 
-I mean, there are there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about that, but I have a good friend who's a Methodist minister, and he showed me a Methodist exorcism manual. Really, really, really. And but you know, the modern Methodist Church has been so influenced by secularism that it it kind of looks at that as antiquated superstition, and so it doesn't like to admit. Well, I mean, they'll of course they'll admit it, but they they don't practice exorcism. I mean, I can't I can't imagine a Methodist minister, contemporary Methodist minister, performing an exorcism. But apparently, at one time, that was done.
+I mean, there are there are even Protestant exorcism manuals now. Most mainstream denominations look at that as superstition now and don't like to talk about that, but I have a good friend who's a Methodist minister, and he showed me a Methodist exorcism manual. Really, really, really. And but you know, the modern Methodist Church has been so influenced by secularism that it it kind of looks at that as antiquated superstition, and so it doesn't like to admit. Well, I mean, they'll of course they'll admit it, but they don't practice exorcism. I mean, I can't I can't imagine a Methodist minister, contemporary Methodist minister, performing an exorcism. But apparently, at one time, that was done.
 
 [00:43:29] Art Bell:  
 All right. Ah, My mother's husband, my stepdad,
@@ -663,7 +663,7 @@ And I would assume that communication at that moment, if it is possible, would b
 [00:45:05] James R. Lewis:  
 Yeah, yeah, I think so. We're not we're not as preoccupied with what we're doing in the outer world. We're in an inner world, so that if someone on the other side of life were wanting to approach us, it would seem like the dream state would be an ideal one to try to reach them.
 
-And of course, there's a the phenomenon of spiritualism, which began as a movement in nineteenth century middle middle of the nineteenth century in the in our in this country, that was built around communication with the so-called dead, and the spiritualist services that I have seen, you know, we we can always be skeptics, but they're very convincing to me.
+And of course, there's a the phenomenon of spiritualism, which began as a movement in nineteenth century middle middle of the nineteenth century in the in our in this country, that was built around communication with the so-called dead, and the spiritualist services that I have seen, you know, we can always be skeptics, but they're very convincing to me.
 
 [00:45:53] Art Bell:  
 Well, I am skeptical, but there was Houdini. Houdini was a great mystic. Houdini promised, said, if there was any way it could be done, he'd do it.
@@ -689,7 +689,7 @@ That's right.
 [00:47:00] James R. Lewis:  
 That he was to send to her, and so after he passed on, his wife went to all these various mediums and psychics, and again, if I remember correctly, none of them were able to satisfy her that that they were in communication with her husband, as of yet, right?
 
-So, but that that was the kind of experiment that a lot of spiritualists were interested in. There was, particularly the British, were very interested in trying to prove existence of life after death, and they made all kinds of agreements. Like after I die, whoever dies first, the other will try to do it, and will convince them by saying, "Let's this, that, and the other," and- And I don't know. I mean, I mean, they they went on and did all kinds of experiments, and it just kind of seems like that movement just kind of faded out.
+So, but that that was the kind of experiment that a lot of spiritualists were interested in. There was, particularly the British, were very interested in trying to prove existence of life after death, and they made all kinds of agreements. Like after I die, whoever dies first, the other will try to do it, and will convince them by saying, "Let's this, that, and the other," and- And I don't know. I mean, I mean, they went on and did all kinds of experiments, and it just kind of seems like that movement just kind of faded out.
 
 There were so many hoaxes involving mediums that it kind of as clouded it all up?
 
@@ -773,7 +773,7 @@ Back briefly to the subject of UFOs. Don't forget, we have the five most incredi
 Back now to Doctor Lewis. Doctor Lewis, let me ask you. We're moving through a lot of territory here before we get phone lines open. Thank you. Is there magic? Is there magic? Is there magic? As in, oh, voodoo. As in certain practices by certain people and cultures around the world that claim to what, to me anyway, would be the ability to do magic. It's a good word for it because it's way beyond my understanding.
 
 [00:55:38] James R. Lewis:  
-Well, to sound like a broken record again, the idea, basic idea of magic and a belief in magic is something that one finds across the globe in every culture in in every major religious tradition in the world. And
+Well, to sound like a broken record again, the idea, basic idea of magic and a belief in magic is something that one finds across the globe in every culture in every major religious tradition in the world. And
 
 [00:56:00] Art Bell:  
 Well, look together, your comments are very important. You're saying of all these things that they are a commonality.
@@ -809,7 +809,7 @@ Talk 102.
 The computer has spawned a new medium that blends text, sound, pictures, and video. I'm Jim.
 
 [00:58:51] James R. Lewis:  
-You're right. You're right. Right, and so that would make you much more careful, careful, much more fearful, much more anxious. Yes. And so, certainly, that is that is that is a major factor in in traditional societies.
+You're right. You're right. Right, and so that would make you much more careful, careful, much more fearful, much more anxious. Yes. And so, certainly, that is that is that is a major factor in traditional societies.
 
 I don't know. I mean, I guess where I tend to believe in magic is not in not in what we normally think of as magic, but more in terms of creative visualization. I mean, I think that the studies I've seen of people who are sick, for example, have something wrong with their foot, and if they visualize their foot being well, it gets better. Or if they, you know, are sending healing thoughts to somebody, they that's much more difficult to measure. I think that those that somehow those thoughts have an impact. It's as if thoughts or ideations- it's almost like you send out an energy. hard for me to.
 
@@ -922,7 +922,7 @@ As far as apparitions go, what again? The kind of traditional spiritualist liter
 Oh yes.
 
 [01:08:05] James R. Lewis:  
-That supposedly our bodies exude a certain energy, and that people or entities on the other side by lowering their vibration and by kind of taking building blocks of energy from the people in a room that they can actually construct something that's visible to the naked eye, to just or in in just ordinary consciousness.
+That supposedly our bodies exude a certain energy, and that people or entities on the other side by lowering their vibration and by kind of taking building blocks of energy from the people in a room that they can actually construct something that's visible to the naked eye, to just or in just ordinary consciousness.
 
 [01:08:32] Art Bell:  
 Do you believe you have documented evidence of that?
@@ -1263,7 +1263,7 @@ Oh, what, Doctor- Taylor Caldwell, the novelist.
 Yeah. Right.
 
 [01:29:21] Caller 8 (Dorothy):  
-There was a book written about her called "In Search of the Soul." I cannot for the life of me remember who wrote it, but she had agreed to be hypnotized by a hypnotist in California somewhere. And the book is utterly fascinating. Where they they wanted to know how she wrote these books that she wrote that were so you were right there with them.
+There was a book written about her called "In Search of the Soul." I cannot for the life of me remember who wrote it, but she had agreed to be hypnotized by a hypnotist in California somewhere. And the book is utterly fascinating. Where they wanted to know how she wrote these books that she wrote that were so you were right there with them.
 
 [01:29:45] Art Bell:  
 By the way, ma'am, as we get the answer to your question, I'm friends with and know personally Taylor Caldwell's husband, who survives, of course, and is in Las Vegas. Doctor, would you like to comment?
@@ -1275,7 +1275,7 @@ What What I was going to say is back in on her regression, where they recorded e
 Right? And, doctor, there are a lot of people who claim in regressions that in fact they regress to a place or to a a life that was not on this earth. Yeah, have you run into that?
 
 [01:30:36] James R. Lewis:  
-That- it's, it's, it's not what I would call universal, but it's something that you find reasonably regularly, and you know that people say that they they had an incarnation on a on another world, and
+That- it's, it's, it's not what I would call universal, but it's something that you find reasonably regularly, and you know that people say that they had an incarnation on a on another world, and
 
 [01:30:58] Art Bell:  
 That seems to be so outside what somebody would normally imagine that it's a good example, I think, of adding to the credibility of this whole field of study. It just is not something you would expect to emanate from somebody's imagination. They would relate to things of this world, not of another.

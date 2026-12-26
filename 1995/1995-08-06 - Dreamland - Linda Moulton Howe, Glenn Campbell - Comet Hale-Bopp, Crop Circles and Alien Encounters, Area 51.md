@@ -406,7 +406,7 @@ There's no question about what I saw. I saw it. My wife saw it. I put her on the
 I'm here.
 
 [00:41:06] Art Bell:  
-Okay, that's what I saw. There was no mistaking it. It was not a light in the sky. It was a lot more than that. It was close to me. Either it's technology that we we don't even have a hint about, or it's something from someplace else. I wouldn't know either way. But have you heard reports of that?
+Okay, that's what I saw. There was no mistaking it. It was not a light in the sky. It was a lot more than that. It was close to me. Either it's technology that we don't even have a hint about, or it's something from someplace else. I wouldn't know either way. But have you heard reports of that?
 
 [00:41:25] Glenn Campbell:  
 I'm in the same position that you are. I just don't know. Now the point that I would focus in on is not the object itself, but the reaction from the Air Force. Now, if the Air Force is telling you what essentially sounds like a cover story, that certainly implies an Air Force involvement.
@@ -658,7 +658,7 @@ How would you sum up the Area 51 Viewer's Guide? Kind of the way I did, as thoug
 [00:58:07] Glenn Campbell:  
 It is it is basically a base of information. This is recording basically the first year of my stay in Rachel. Basically, I collected geographical information. I collected references, all the printed references that I could find to the area, and those all went into the book.
 
-It's a bit paradoxical, in fact, because I'm not saying that you're going to find UFOs there. I say this is an interesting place to visit just for its own sake. It's an interesting desert locale and for historical reasons. But the the Viewer's Guide is a little bit more than that. It is a base of information that that may get you started in in your own research into Area 51.
+It's a bit paradoxical, in fact, because I'm not saying that you're going to find UFOs there. I say this is an interesting place to visit just for its own sake. It's an interesting desert locale and for historical reasons. But the the Viewer's Guide is a little bit more than that. It is a base of information that that may get you started in your own research into Area 51.
 
 [00:58:46] Art Bell:  
 That's good. All right, I'm going to ask you a question that you really don't have to answer, but I am curious, and then we'll get on to this other question. You've had all these people knock on your door during the time that you were up there a lot and in contact with you. What percentage of the people that you've connected with would you consider to be missing a couple of cards from the deck?
@@ -858,7 +858,7 @@ But could Saddam have it?
 Well, I don't know. Getting down to the nitty gritty, do you think Freedom Ridge should be available to the public, that the government was wrong to close it up, or do you understand the need for national security when it comes to developing aircraft?
 
 [01:10:01] Glenn Campbell:  
-This is always a very delicate issue. There is certainly a need for secrecy in in defense. It is probably the most essential element. You don't want to tell your potential adversaries just what you have, just what your troop strength is.
+This is always a very delicate issue. There is certainly a need for secrecy in defense. It is probably the most essential element. You don't want to tell your potential adversaries just what you have, just what your troop strength is.
 
 But there is also a need for accountability, and there is this constant push and pull, this this balance that has has to be struck. What I am saying is that there has to be another force. The military is always pushing for more secrecy. There has to be another force that is pushing for greater openness.
 
@@ -1014,7 +1014,7 @@ Yes, yes.
 [01:18:53] Glenn Campbell:  
 Well, just being a top secret, having top secret clearance, doesn't give you access to everything.
 
-Things are top secret, compartmentalized, which means that you have access only to the absolute minimum that you need to to see. This is true in in all top secret projects. There's no sense in you knowing about that turret. Bob Lazar knowing about that turret, he has no business being there. He has no technical need to be there.
+Things are top secret, compartmentalized, which means that you have access only to the absolute minimum that you need to to see. This is true in all top secret projects. There's no sense in you knowing about that turret. Bob Lazar knowing about that turret, he has no business being there. He has no technical need to be there.
 
 [01:19:18] Art Bell:  
 In other words, it would be risking knowledge for no gain, and they don't do that.
@@ -1135,7 +1135,7 @@ Yeah.
 How much activity is there, Glenn?
 
 [01:22:19] Glenn Campbell:  
-My personal sense. I mean, no one is really collecting all the sighting reports nationally because there's just so many of them, and there's so much work to be done in in distinguishing the good from the bad.
+My personal sense. I mean, no one is really collecting all the sighting reports nationally because there's just so many of them, and there's so much work to be done in distinguishing the good from the bad.
 
 My personal sense is that yes, there's a lot of sightings in Nevada, but there's a lot of sightings all over the country.
 
@@ -1507,7 +1507,7 @@ Okay.
 [01:40:53] Caller 15 (the Professor):  
 And it's, it's not real good. There there are no aliens. Okay. And the closer I look into it, the more proof I have found.
 
-There is an intelligence that is working in a great number of directions. And I will be ridiculed and mocked and whatever. And I really don't care. But this intelligence is working in in so many different avenues. And G. Gordon Liddy said it is not coming together at a central point. However, I happen to know it is.
+There is an intelligence that is working in a great number of directions. And I will be ridiculed and mocked and whatever. And I really don't care. But this intelligence is working in so many different avenues. And G. Gordon Liddy said it is not coming together at a central point. However, I happen to know it is.
 
 [01:41:19] Art Bell:  
 What are you talking about, sir?
@@ -1771,7 +1771,7 @@ Who?
 Chuck.
 
 [01:51:09] Glenn Campbell:  
-Well, I, you know, we don't want to talk about individual people. I think. Yeah, I. We don't want to be slinging mud at each other, but obviously in in the UFO field, as as in every field, you have a lot of rivalries going on and a lot of bad blood, and this is just the way humans are.
+Well, I, you know, we don't want to talk about individual people. I think. Yeah, I. We don't want to be slinging mud at each other, but obviously in the UFO field, as as in every field, you have a lot of rivalries going on and a lot of bad blood, and this is just the way humans are.
 
 [01:51:26] Art Bell:  
 Well, that's a good final question. We're about out of time. I sure would like to see a lot of the UFO community heal, and it sort of rips itself apart bit by bit, doesn't it?

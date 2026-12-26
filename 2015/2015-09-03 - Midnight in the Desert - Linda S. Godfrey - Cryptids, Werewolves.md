@@ -1091,7 +1091,7 @@ Yes, either that or that they've seen what is obviously a human part wolf, part 
 Really,
 
 [01:50:46] Linda S. Godfrey:  
-That is, yeah, really, really. For instance, there was one one woman who she and a boyfriend were walking through a Los Angeles park about dusk, and there weren't many people in the park at that time, and some there was a jogger coming toward them, and it ran right straight up to them. And she she felt actually kind of nervous, like she was trying to make her boyfriend move farther out of the way from this jogger. There was something about him, and he got closer, and it was a human body in a jogger suit, but with a complete wolf head, and it was breathing hard enough that she could see it wasn't like a mask or you know a rubber over the head type of werewolf costume.
+That is, yeah, really, really. For instance, there was one one woman who she and a boyfriend were walking through a Los Angeles park about dusk, and there weren't many people in the park at that time, and some there was a jogger coming toward them, and it ran right straight up to them. And she felt actually kind of nervous, like she was trying to make her boyfriend move farther out of the way from this jogger. There was something about him, and he got closer, and it was a human body in a jogger suit, but with a complete wolf head, and it was breathing hard enough that she could see it wasn't like a mask or you know a rubber over the head type of werewolf costume.
 
 [01:51:30] Art Bell:  
 Yes.

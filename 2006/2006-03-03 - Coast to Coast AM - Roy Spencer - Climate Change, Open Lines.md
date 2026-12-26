@@ -713,7 +713,7 @@ Yeah, yeah. So I dodge, I dodge the question, and then all the senators laugh at
 I see. So well, that is a pressure of a kind, though, isn't it?
 
 [01:05:07] Roy Spencer:  
-Yeah, it is. But I I could understand their position that I'm only speaking on what I'm an expert in and so I played that game. It was their rules. That's fine with me. But then I decided to leave. Now Jim Hansen is still there, but he has political power. I mean, he has he's done more than anybody probably in the world in terms of bringing global warming into the consciousness of humanity. You know, it started with him testifying for Al Gore back in eighty eight or eighty nine, whatever it was. And he's a very good scientist, so he could take the risk. I mean, I they wouldn't be able to fire him without a huge political backlash.
+Yeah, it is. But I could understand their position that I'm only speaking on what I'm an expert in and so I played that game. It was their rules. That's fine with me. But then I decided to leave. Now Jim Hansen is still there, but he has political power. I mean, he has he's done more than anybody probably in the world in terms of bringing global warming into the consciousness of humanity. You know, it started with him testifying for Al Gore back in eighty eight or eighty nine, whatever it was. And he's a very good scientist, so he could take the risk. I mean, I they wouldn't be able to fire him without a huge political backlash.
 
 [01:05:51] Art Bell:  
 Oh, that would be bad.
@@ -776,7 +776,7 @@ Well, now, not for solar panels. I mean, not it's all virtually all the energy y
 Hear, hear, the president was touting for a time, and I guess still is the hydrogen economy. He calls it. You you feel it's not in the short term anyway.
 
 [01:10:23] Roy Spencer:  
-No, I I don't think it is. I'm not sure what the president's motivation and all this. I what I fear is that he's trying to placate too many constituencies at one time, because I feel like some of the stuff he's saying said lately about future energy is exaggerated or overly optimistic.
+No, I don't think it is. I'm not sure what the president's motivation and all this. I what I fear is that he's trying to placate too many constituencies at one time, because I feel like some of the stuff he's saying said lately about future energy is exaggerated or overly optimistic.
 
 [01:10:48] Roy Spencer:  
 Well, that's from what I hear from my you know sources in the energy industry. So.
@@ -925,7 +925,7 @@ Well, I wish I could answer the question. There's so much that we don't know abo
 Well, I agree. I look. I don't disagree with you. I just I'm curious how strongly you feel that there's a profound change underway.
 
 [01:22:37] Caller 1:  
-Well, there, there. I'm not convinced that it's profound because a lot of the people that are in the in the that are climate scientists, including our own here in Oregon, are disagreeing with some of the assessments about how rapidly things are changing. There's still arguments about this. Yes. I can't I can't really say. Well, I know that things are going one way or the other in a in a absolute sort of way. I can say and will say that climate change is real. It does occur, and there were points in the Earth's past that showed that there were extremes that occurred even worse than we have now, and but but the main question is that all of us I think haven't answered is what really causes all of this, and I don't think we we have the answer to that. Back if you if you go back several thousand years in the Earth's climate to the medieval period, for example, Greenland was completely free of ice at that time, and the Vikings migrated from Europe and were able to habitat on the on that part of the Earth for many years before the climate changed and they all froze to death.
+Well, there, there. I'm not convinced that it's profound because a lot of the people that are in the in the that are climate scientists, including our own here in Oregon, are disagreeing with some of the assessments about how rapidly things are changing. There's still arguments about this. Yes. I can't I can't really say. Well, I know that things are going one way or the other in a in a absolute sort of way. I can say and will say that climate change is real. It does occur, and there were points in the Earth's past that showed that there were extremes that occurred even worse than we have now, and but but the main question is that all of us I think haven't answered is what really causes all of this, and I don't think we have the answer to that. Back if you if you go back several thousand years in the Earth's climate to the medieval period, for example, Greenland was completely free of ice at that time, and the Vikings migrated from Europe and were able to habitat on the on that part of the Earth for many years before the climate changed and they all froze to death.
 
 [01:23:46] Art Bell:  
 Right,
@@ -1006,7 +1006,7 @@ Yes.
 It's get it is so large right now. It is so huge. Ultraviolet radiation from the sun is what's melting the polar caps, and it is so large right now. It's declassified. They won't even let you see the new images of how large these holes are now.
 
 [01:28:29] Art Bell:  
-Yeah, I can tell you this, sir. I I talk to people on a regular basis in New Zealand, and particularly in Australia. And there, you know, this is just not widely known by the American people. But there, by law, by law, the children have to wear things, you know, hats, something to cover their head. In other words, the radiation is so severe right now that by law they have to wear something to cover their heads, because that kind of unchecked radiation causes cancer. East of the Rockies, you're on the air. Good morning.
+Yeah, I can tell you this, sir. I talk to people on a regular basis in New Zealand, and particularly in Australia. And there, you know, this is just not widely known by the American people. But there, by law, by law, the children have to wear things, you know, hats, something to cover their head. In other words, the radiation is so severe right now that by law they have to wear something to cover their heads, because that kind of unchecked radiation causes cancer. East of the Rockies, you're on the air. Good morning.
 
 [01:29:07] Caller 4 (Rick):  
 Good morning, Art. Rick from Kennebunk, Maine.
@@ -1090,7 +1090,7 @@ And you know,
 It's a heavy feeling, you know.
 
 [01:32:04] Art Bell:  
-Yeah. Yeah, that's right. I I would agree with you. It is a knowing. It's just kind of a knowing, and it's very strong in this area. So I don't think any of us should be surprised when something really radical occurs. Last year during the hurricane season, we had a taste of it. Here it comes again, and I'd be willing to wager that it's going to be a rough one again.
+Yeah. Yeah, that's right. I would agree with you. It is a knowing. It's just kind of a knowing, and it's very strong in this area. So I don't think any of us should be surprised when something really radical occurs. Last year during the hurricane season, we had a taste of it. Here it comes again, and I'd be willing to wager that it's going to be a rough one again.
 
 [01:32:28] Caller 5 (Laurie):  
 I agree,
@@ -1483,7 +1483,7 @@ And there's it's really time for us to start finding ways to protect ourselves. 
 And sir, for the same reason, they will not speak out. They can't speak out. There are certain guidelines, and they just can't speak out. I mean, look. You know, you've got to think of this as men with well-established careers and families and children, probably in college, and expenses. And hey, look, I I understand. Don't you?
 
 [01:54:30] Caller 12:  
-I I absolutely understand. There are noble virtues in taking care of your family, feeding your family. But again, if you have something to say, something that the American people and the people of the world need to know about, you have that responsibility, not just to yourself and to your ability to sleep at night, but to your species. When we're talking about things so fundamentally important to the existence of human species, it's.
+I absolutely understand. There are noble virtues in taking care of your family, feeding your family. But again, if you have something to say, something that the American people and the people of the world need to know about, you have that responsibility, not just to yourself and to your ability to sleep at night, but to your species. When we're talking about things so fundamentally important to the existence of human species, it's.
 
 [01:54:53] Art Bell:  
 I know.
@@ -1555,7 +1555,7 @@ No, it was me and my two of my friends that were abducted.
 All right, and they gave us warnings. So you were abducted, and you received warnings. Which were?
 
 [01:57:05] Caller 13:  
-Well, one of them was about a water source. Our water supply is going to be contaminated. It is very. It would be very wise for us to start storing water that is drinkable now. Because there's more than one war going on. We're not. We we are fighting ourselves. Humans against humans. But there's other things out here to take our resources.
+Well, one of them was about a water source. Our water supply is going to be contaminated. It is very. It would be very wise for us to start storing water that is drinkable now. Because there's more than one war going on. We're not. We are fighting ourselves. Humans against humans. But there's other things out here to take our resources.
 
 [01:57:28] Art Bell:  
 What do you think would happen if a third of the world's water became contaminated?
@@ -1660,7 +1660,7 @@ I just, first of all, I've been listening to you for quite a long time, and real
 Thank you.
 
 [02:03:01] Caller 15 (Tom):  
-But I wanted to say, you know, I was raised a Christian and everything, and and I think us as humans are arrogant to believe that we have any effect on this planet whatsoever. I'm sure this planet has turned over and over and over so many times without us even being here. And at the same time, I I also say that I believe that we're caretakers of this planet and that we should take care of it. But I don't think that us.
+But I wanted to say, you know, I was raised a Christian and everything, and and I think us as humans are arrogant to believe that we have any effect on this planet whatsoever. I'm sure this planet has turned over and over and over so many times without us even being here. And at the same time, I also say that I believe that we're caretakers of this planet and that we should take care of it. But I don't think that us.
 
 [02:03:39] Art Bell:  
 Sir, sir, many many Christians have the view that everything here is for our use, that God put everything here for our use. Don't worry about it. There'll be plenty of oil. Don't worry about it. There'll be plenty of species of this and that, and that all of all of
@@ -1806,7 +1806,7 @@ Well, you know, the anticipation, the feeling that something's going to happen.
 Yes.
 
 [02:09:35] Caller 18:  
-Well, I I think it was somebody told me that the Mayan calendar ends in 2012.
+Well, I think it was somebody told me that the Mayan calendar ends in 2012.
 
 [02:09:40] Art Bell:  
 Something like that, yeah.
@@ -2076,7 +2076,7 @@ I guess some who listen are a little strange,
 But I enjoy the show, and you guys do a great job.
 
 [02:16:51] Art Bell:  
-I I appreciate the comments. Thank you. Well, what we try and do on this program is stuff that other people won't do. Well, that's why we get in trouble, you know, like with the Canadian station or whatever it was, and then there was something else about some political comment and probably got us taken off somewhere else, you know. But that's our job. Our job is to walk on the edge, and when you walk on the edge, you're gonna tick people off every now and then. That's all there is to it. You get them angry. That's life. Doesn't mean we yank back from the edge. We will continue to cover whatever needs, or we feel needs to be covered. You know, without regard to the consequences. West of the Rockies, you're on the air. Hello.
+I appreciate the comments. Thank you. Well, what we try and do on this program is stuff that other people won't do. Well, that's why we get in trouble, you know, like with the Canadian station or whatever it was, and then there was something else about some political comment and probably got us taken off somewhere else, you know. But that's our job. Our job is to walk on the edge, and when you walk on the edge, you're gonna tick people off every now and then. That's all there is to it. You get them angry. That's life. Doesn't mean we yank back from the edge. We will continue to cover whatever needs, or we feel needs to be covered. You know, without regard to the consequences. West of the Rockies, you're on the air. Hello.
 
 [02:17:36] Caller 22:  
 Hello, Trey. Hi. It's been a long time listening to you. It's an honor to finally get to speak with you.

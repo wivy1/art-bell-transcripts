@@ -95,7 +95,7 @@ Okay, sure.
 And did you happen to see the object?
 
 [00:12:40] Caller 1:  
-Well, yes. Actually, I was driving towards Centerville, which is right in in between Houston and Dallas, and I think I saw something like this. It was really bright. It was changing kind of it. It was changing colors, and it was about there were about four or five parts to this thing, and it was it was it moved really fast. About after five minutes of the sighting, it moved really fast towards towards Dallas.
+Well, yes. Actually, I was driving towards Centerville, which is right in between Houston and Dallas, and I think I saw something like this. It was really bright. It was changing kind of it. It was changing colors, and it was about there were about four or five parts to this thing, and it was it was it moved really fast. About after five minutes of the sighting, it moved really fast towards towards Dallas.
 
 [00:13:08] Art Bell:  
 Towards Dallas.
@@ -298,7 +298,7 @@ Take care, my friend. That's Peter Davenport at the UFO Reporting Center in Seat
 Well, apparently when it rains, it pours. Dear Art, did you hear the local news tonight? Eleven o'clock news on Channel Three. That's Las Vegas. Apparently, a number of people in the Lone Mountain area saw a UFO, bright green, looked like an inverted mushroom. They said, and that was just number one. Then I've got a second fax on it, and they're starting pouring now. So not only in Texas, but in Las Vegas, about sixty-five miles away from me, as well. What are all these things doing in our skies? By the way, there's something I want to mention very quickly with regard to the website. I wonder how many of you remember? I think it was last week we began getting reports, and then Sunday on Dreamland we talked about it as well. Apparitions, and I received the following email. I was listening to your program the other night. Might have been a rerun. No, it wasn't. As a matter of fact, you had a man on Captain. The captain, I'm not sure of his name anyway. He was speaking of the vision of the Virgin Mary on the side of the office building in Clearwater, Florida. Now I live a mile away from the site in Clearwater, and I want to set the record straight. First of all, that vision appeared about two weeks before Thanksgiving last year, but it had been developing over a period of time, probably many months, until it reached a point where it became what is seen today. I am not religious in any way. My parents weren't into religion when I was growing up. I've never read the Bible, nor do I intend to. Well, I would never say never about that, but I have to say the image on the side of that building is amazing, and I have to agree. And I want to thank whoever it was. It was a lady down in Florida who sent me an extremely clear rendition Of this, it's a gigantic building in Clearwater, and it's a it's a it appears to be, you know, who am I to say, right? And I'm not going to say, but it appears to be what could be the Virgin Mary on the side of this building? I mean, we're not talking about a little thing; we're talking about something the size of an entire multi-story building. And so that photograph is now on my website. If you want to see it, go take a look yourself. I mean, you tell me what you think. They are prepared to apparently call this a some sort of historic site. Now, I swear to you, this is true. And I don't know that what they're going to do with the building, but it's going to be declared some sort of historic site in Clearwater, Florida. Go take a look for yourself. We've got the photograph up there. My web address is `www.artbell.com`. `www.artbell.com`. Nothing like seeing for yourself.
 
 [00:26:18] Art Bell:  
-All right, let me cover a few things. It looks as though tobacco has won one. A jury in Jacksonville, Florida, has handed a major courtroom victory to a leading cigarette maker. The six-person panel on Monday found R.J. Reynolds Tobacco Company not to be liable in the lung cancer death of a lifelong smoker. And her name was Jean Connor, and the family, of course, sued. And I'm a smoker. You know, I admit that I'm not happy about it, but I am a smoker, and I I can read the warning on the side of the package. I I know what I'm into, and I guess they're going to make the. I wonder how they make the warnings stronger. Anyway, maybe they'll make the cigarette companies put a big skull and crossbones on the side or something. Authorities in Texas say police shot and killed one of the two fleeing members of the armed separatist group Monday, the Republic of Texas offshoot group. Two of them took off when the rest gave up. One of them is now dead, hunted down by a pack of bloodhounds. Police helicopters all over the place. These two guys taken off. They got one of them. In Oklahoma, or I should say, in the trial going on in Denver, Timothy McVeigh's younger sister decided to testify against him and has done so. Jennifer McVeigh portrayed her brother as a man who wanted to take action against a tyrannical government depriving Americans of their rights. So there you have it. With regard to the TWA 800 report, as you know, the FBI apparently is going to leave the investigation, or is now itself beginning to conclude that Flight 800 was down because of massive mechanical failure. And indeed, I've got an Associated Press article here, which says flaws found in jetliner pumps. Ta-da! This is from Norm, and in San Francisco, and it would validate what our remote viewer Ed Dames said. And so it looks like Ed Dames hit this one right on the noggin. Although, depending on what you think about Flight 800, here's another fax. Actually, email Art. I'll believe our government's failure assessment when they ground 747s. Assuming the plane did incur some sort of catastrophic mechanical failure, what are we then to infer? Sure, they tend to explode in mid-flight, but otherwise they're a pretty safe plane. Take it easy, Marty. Ed Dames, on the other hand, with regard to the A-10, was apparently wrong since it has been located in, as you know, Colorado. Although I sure haven't heard much about that, and the pilot, of course, dead. So he had that part and the location wrong. Pilot being dead correctly, and the location he thought Arizona, wrong. Although you recall he said only eight out of ten. Hello, Art. I hope it's going to be one of those open line nights when anything goes. This is from Steve in Bakersfield. Yes, you get your wish, Steve. If so, I would like to suggest a topic of technology shock. It is my opinion that our society is headed in the direction of an overdose of technology. I work in an environment which brings me into contact with a lot of senior citizens. It's just an observation, but it seems as though many of them have reached a point now where they simply cannot absorb these new technologically based concepts. So, are we all going to be victims of this? I don't know. It's a good question, and I've got a lot more here. But what I'm going to do is what we do generally, and that is I'm going to open the lines. Now we had Richard Hoagland here last night, a repeat of the Friday night, Saturday morning broadcast, answering what NASA had to say on Thursday, Friday. So we've been pretty guest heavy for a while, and I thought I would just sort of let it drift tonight and see where it goes. Beginning next hour, we will open the lines for our newest affiliate in Philadelphia. Meantime, west of the Rockies, you're on the air. Good morning.
+All right, let me cover a few things. It looks as though tobacco has won one. A jury in Jacksonville, Florida, has handed a major courtroom victory to a leading cigarette maker. The six-person panel on Monday found R.J. Reynolds Tobacco Company not to be liable in the lung cancer death of a lifelong smoker. And her name was Jean Connor, and the family, of course, sued. And I'm a smoker. You know, I admit that I'm not happy about it, but I am a smoker, and I can read the warning on the side of the package. I know what I'm into, and I guess they're going to make the. I wonder how they make the warnings stronger. Anyway, maybe they'll make the cigarette companies put a big skull and crossbones on the side or something. Authorities in Texas say police shot and killed one of the two fleeing members of the armed separatist group Monday, the Republic of Texas offshoot group. Two of them took off when the rest gave up. One of them is now dead, hunted down by a pack of bloodhounds. Police helicopters all over the place. These two guys taken off. They got one of them. In Oklahoma, or I should say, in the trial going on in Denver, Timothy McVeigh's younger sister decided to testify against him and has done so. Jennifer McVeigh portrayed her brother as a man who wanted to take action against a tyrannical government depriving Americans of their rights. So there you have it. With regard to the TWA 800 report, as you know, the FBI apparently is going to leave the investigation, or is now itself beginning to conclude that Flight 800 was down because of massive mechanical failure. And indeed, I've got an Associated Press article here, which says flaws found in jetliner pumps. Ta-da! This is from Norm, and in San Francisco, and it would validate what our remote viewer Ed Dames said. And so it looks like Ed Dames hit this one right on the noggin. Although, depending on what you think about Flight 800, here's another fax. Actually, email Art. I'll believe our government's failure assessment when they ground 747s. Assuming the plane did incur some sort of catastrophic mechanical failure, what are we then to infer? Sure, they tend to explode in mid-flight, but otherwise they're a pretty safe plane. Take it easy, Marty. Ed Dames, on the other hand, with regard to the A-10, was apparently wrong since it has been located in, as you know, Colorado. Although I sure haven't heard much about that, and the pilot, of course, dead. So he had that part and the location wrong. Pilot being dead correctly, and the location he thought Arizona, wrong. Although you recall he said only eight out of ten. Hello, Art. I hope it's going to be one of those open line nights when anything goes. This is from Steve in Bakersfield. Yes, you get your wish, Steve. If so, I would like to suggest a topic of technology shock. It is my opinion that our society is headed in the direction of an overdose of technology. I work in an environment which brings me into contact with a lot of senior citizens. It's just an observation, but it seems as though many of them have reached a point now where they simply cannot absorb these new technologically based concepts. So, are we all going to be victims of this? I don't know. It's a good question, and I've got a lot more here. But what I'm going to do is what we do generally, and that is I'm going to open the lines. Now we had Richard Hoagland here last night, a repeat of the Friday night, Saturday morning broadcast, answering what NASA had to say on Thursday, Friday. So we've been pretty guest heavy for a while, and I thought I would just sort of let it drift tonight and see where it goes. Beginning next hour, we will open the lines for our newest affiliate in Philadelphia. Meantime, west of the Rockies, you're on the air. Good morning.
 
 [00:31:15] Caller 5:  
 Oh my goodness. Good morning, Art Bell.
@@ -586,7 +586,7 @@ It. Nanotechnology.
 That's it.
 
 [00:41:34] Caller 10:  
-Well, anyway, it was really interesting, and I I just wanted to know if there was if you were going to have him on again because I couldn't get all the information.
+Well, anyway, it was really interesting, and I just wanted to know if there was if you were going to have him on again because I couldn't get all the information.
 
 [00:41:41] Art Bell:  
 No, nobody could.
@@ -820,7 +820,7 @@ When we were asleep in the motel, when we heard this sound like a riot going on,
 Right.
 
 [00:59:06] Caller 15 (John):  
-What they were doing was that they every year they do this festival and they they chase the chupacabra off of Bimini Island onto Little Bimini, which is separated from Bimini Island just by a little channel there, and they-it's a ritual. They do it every year. They chase the chupacabra off of the main island and Bimini up to the little island.
+What they were doing was that they every year they do this festival and they chase the chupacabra off of Bimini Island onto Little Bimini, which is separated from Bimini Island just by a little channel there, and they-it's a ritual. They do it every year. They chase the chupacabra off of the main island and Bimini up to the little island.
 
 [00:59:28] Art Bell:  
 Well, I was going to say it's probably why the mainland is experiencing the chupacabra.
@@ -895,7 +895,7 @@ Twelve ten on the dial, and I imagine.
 I got the twelve ten on right now.
 
 [01:01:21] Art Bell:  
-I imagine they they get into New Jersey like a laser beam.
+I imagine they get into New Jersey like a laser beam.
 
 [01:01:24] Caller 17 (Andy):  
 Yeah, oh, they do. Say, I wanted to bring up a thing about that observatory on the mountain in Arizona?
@@ -1006,7 +1006,7 @@ Never had a problem with asthma, Che Guevara. It always, you know, had a problem
 Yeah.
 
 [01:04:06] Caller 18:  
-Okay. So anyway, they they they got him down there. They they got him buttoned up and everything. And the American he tries to save the guy's life. Anyway, we're gonna say no, no. I sure
+Okay. So anyway, they got him down there. They they got him buttoned up and everything. And the American he tries to save the guy's life. Anyway, we're gonna say no, no. I sure
 
 [01:04:18] Art Bell:  
 Wish I knew what you were talking about. Che was shot. I don't think he expired because of asthma. Not exactly sure where that man was headed. Anyway, I know where we're headed to the bottom of the hour. I've got a list here, by the way, of how the American media would report the end of the world. USA Today: We're dead. The Wall Street Journal: Dow Jones plummets as world ends. The National Enquirer: OJ and Nicole together again. We'll be right back.
@@ -1069,7 +1069,7 @@ Now all you've got to do is ask yourself: Was it the pre-shock, or was that the 
 Oh, probably the event.
 
 [01:09:24] Art Bell:  
-That's the optimist talking, and I I hope you're exactly right.
+That's the optimist talking, and I hope you're exactly right.
 
 [01:09:28] Caller 19 (Carol):  
 Oh yeah.
@@ -1357,7 +1357,7 @@ You know, I actually, I actually disagree with that.
 Well, we're only going to know what Uncle Sam wants you to know, and you're
 
 [01:20:54] Art Bell:  
-Only no. You can know what you're able to find out. Look, listen, listen on the air. You can know what you're able to find out. I don't know how you define freedom, but to me, freedom is the ability to seek information. Remember the old Soviet Union. Remember the old Iron Bloc. There, you were not free to seek information. Here, you are. As a matter of fact, if anything, your freedom is abridged by too much information, and it's really not abridged in in a sense. So your complaint, I reject your complaint, sir. We have, if anything, too much information, and it's very difficult to sift through and pick out the truth from you know the wheat from the chaff and all that kind of baloney, that's the hard part about living in America. Not that you don't hear the truth, but that you don't know it when you hear it, because there is so much information out there. So, I reject that. I am nobody's slave. I'm not under anybody's control, and I know a lot of people. And even I joke about the CIA and all the rest of that, but nobody controls what I'm doing. Nobody controls what I'm saying. I sit here and say what I want to say every night, and there is no limit on the news. You know me; we'll put just about anything on the air. So, I reject that. We are not slaves. West of the Rockies, you're on the air.
+Only no. You can know what you're able to find out. Look, listen, listen on the air. You can know what you're able to find out. I don't know how you define freedom, but to me, freedom is the ability to seek information. Remember the old Soviet Union. Remember the old Iron Bloc. There, you were not free to seek information. Here, you are. As a matter of fact, if anything, your freedom is abridged by too much information, and it's really not abridged in a sense. So your complaint, I reject your complaint, sir. We have, if anything, too much information, and it's very difficult to sift through and pick out the truth from you know the wheat from the chaff and all that kind of baloney, that's the hard part about living in America. Not that you don't hear the truth, but that you don't know it when you hear it, because there is so much information out there. So, I reject that. I am nobody's slave. I'm not under anybody's control, and I know a lot of people. And even I joke about the CIA and all the rest of that, but nobody controls what I'm doing. Nobody controls what I'm saying. I sit here and say what I want to say every night, and there is no limit on the news. You know me; we'll put just about anything on the air. So, I reject that. We are not slaves. West of the Rockies, you're on the air.
 
 [01:22:23] Caller 28:  
 Art Bell.
@@ -1378,7 +1378,7 @@ San Diego.
 Yes, sir.
 
 [01:22:30] Caller 28:  
-A couple things that you had on your program here not too long ago with that that guy that was on about the he was way over my head as far as scientists go, but he said something about do we know where in the world as such? And I I happen to think of a program I saw with Are
+A couple things that you had on your program here not too long ago with that that guy that was on about the he was way over my head as far as scientists go, but he said something about do we know where in the world as such? And I happen to think of a program I saw with Are
 
 [01:22:49] Art Bell:  
 You know wait Are you talking about the nanotechnology program?
@@ -1432,7 +1432,7 @@ Not true.
 Not true. The but but the Fed definitely is private.
 
 [01:25:37] Caller 29:  
-Yeah. And last but not least, you you left out one important part of the media here. How would Art Bell cover the end of the world? But I think you already. I would. I I can tell you. I think you already did.
+Yeah. And last but not least, you you left out one important part of the media here. How would Art Bell cover the end of the world? But I think you already. I would. I can tell you. I think you already did.
 
 [01:25:49] Art Bell:  
 I would cover it live. The way I do everything else, my wife would be out on the porch with a microphone, you know, and we'd talk that sucker in. I mean, if it was an asteroid, we'd you know do do some color and get out there and talk it in. I think it
@@ -1527,7 +1527,7 @@ Well, yeah, but that's what we have satellites for.
 Well, yeah, we do. And but one of the things that's been done is to locally heat the ionosphere and use VHF signals on the artificially enhanced ionosphere to refract these signals over the horizon. Yeah,
 
 [01:37:45] Art Bell:  
-I'm quite. You're going to be getting a ahead of a lot of people in what they understand out there. I look. I I fully understand what you're saying, and it is interesting research. However, when you talk about a billion watts or more, I'm sorry, a hundred billion watts, and you talk about a secondary goal of HAARP, which is to map underground tunnels and bunkers, then you've got to imagine enough radiation in a relatively small area returning to Earth to penetrate the ground. Now, that is a fairly serious amount of radiation, and wherever it is that it comes back to Earth, it must first pass through whatever is above Earth, and that is what people are concerned about. And I don't minimize that. I I think that might be a concern.
+I'm quite. You're going to be getting a ahead of a lot of people in what they understand out there. I look. I fully understand what you're saying, and it is interesting research. However, when you talk about a billion watts or more, I'm sorry, a hundred billion watts, and you talk about a secondary goal of HAARP, which is to map underground tunnels and bunkers, then you've got to imagine enough radiation in a relatively small area returning to Earth to penetrate the ground. Now, that is a fairly serious amount of radiation, and wherever it is that it comes back to Earth, it must first pass through whatever is above Earth, and that is what people are concerned about. And I don't minimize that. I think that might be a concern.
 
 [01:38:33] Caller 30:  
 No, I see. I just, I just feel that some of the things I can't get into specific parameters of some of the systems, but while this is the most powerful, there there's been some systems in use that are very close to approaching, not in use by the United States, but by other countries that have been in use that, yes, sir, for horizon radar purposes. Oh
@@ -1596,7 +1596,7 @@ And I'm from. I grew up in New Jersey, so I listened to twelve ten news for the 
 Well, as I well, it's an amazing signal. I grew up. Part of my early life was in a place called Media, Pennsylvania, outside Philadelphia. So sure, I used to listen to WCAU, and that's one of the reasons I've got a case of the heebie jeebies tonight because I guess you know that was one of those heroic radio stations of your childhood, and now here I am on it.
 
 [01:44:53] Caller 32:  
-Hey, you know, if I'm not mistaken, isn't that transmitter in in New Jersey, in South Jersey, in Moorestown, the twelve ten?
+Hey, you know, if I'm not mistaken, isn't that transmitter in New Jersey, in South Jersey, in Moorestown, the twelve ten?
 
 [01:44:59] Art Bell:  
 You know, they. I seem to recall something about that.
@@ -1776,13 +1776,13 @@ Beaten path
 Yeah
 
 [01:54:06] Caller 34:  
-Yeah. I just want to let you guys know that I thought it was kind of interesting to hear all the different topics, and I I was wondering if how you felt about Gerry Adams winning a seat in Parliament.
+Yeah. I just want to let you guys know that I thought it was kind of interesting to hear all the different topics, and I was wondering if how you felt about Gerry Adams winning a seat in Parliament.
 
 [01:54:20] Art Bell:  
-How do I feel about Gerry Adams winning a seat in Parliament? I think that I think the British are not going to accept this very well. I think that eventually, it's going to eventually there'll be peace. I I hope there'll be peace. I I don't know what else to say other than that. What do you think?
+How do I feel about Gerry Adams winning a seat in Parliament? I think that I think the British are not going to accept this very well. I think that eventually, it's going to eventually there'll be peace. I hope there'll be peace. I I don't know what else to say other than that. What do you think?
 
 [01:54:44] Caller 34:  
-I don't know I I think it seems like sort of a good idea but you know you never know how they're going to react or whether I just want to see everything everybody stop shooting each other and blowing up and stuff
+I don't know I think it seems like sort of a good idea but you know you never know how they're going to react or whether I just want to see everything everybody stop shooting each other and blowing up and stuff
 
 [01:54:56] Art Bell:  
 I would I would like that and you know what I'm scared to death of I'm scared to death of you know this whole militia thing in this country I'm scared that it's going to lead finally to America becoming kind of like Belfast where you're afraid to walk down the street for fear you might get shot or blown up or whatever just because there's a sort of a cycle of violence that begins and it's been going on since Waco and one of these days a spark is going to happen and there's going to begin a cycle we can't stop and that's kind of what happened in Belfast.
@@ -1851,7 +1851,7 @@ No, you don't. No, you don't. Use your imagination. Okay. Well.
 Well, I don't know.
 
 [01:57:46] Art Bell:  
-All right. Thank you very much for the call. I, you know, it it is a pretty sad statistic, isn't it? However, I really don't want to get in trouble. I've been in so much trouble lately. But the fact of the matter is that women should understand that if you have a really, really cute, beautiful woman who has a really ugly personality, it is possible for a short span of time to block out the bad personality aspect of her. ah, in in in favor of her other apparent, immediately apparent virtues, and I just don't know how to say what I want to say without getting into really big trouble. So I'll leave it there. Wildcard line, you're on the air. Good morning.
+All right. Thank you very much for the call. I, you know, it it is a pretty sad statistic, isn't it? However, I really don't want to get in trouble. I've been in so much trouble lately. But the fact of the matter is that women should understand that if you have a really, really cute, beautiful woman who has a really ugly personality, it is possible for a short span of time to block out the bad personality aspect of her. ah, in favor of her other apparent, immediately apparent virtues, and I just don't know how to say what I want to say without getting into really big trouble. So I'll leave it there. Wildcard line, you're on the air. Good morning.
 
 [01:58:44] Caller 36:  
 KQMS, Redding, California.
@@ -3404,7 +3404,7 @@ Yes, ma'am.
 And I am listening to you from Philadelphia.
 
 [02:56:18] Art Bell:  
-Well, I don't think so. They they went off the air about 15 minutes ago with us.
+Well, I don't think so. They went off the air about 15 minutes ago with us.
 
 [02:56:24] Caller 60:  
 Well, it's amazing. I'm somewhere I picked you up because where I usually get you in Omaha.
@@ -3473,7 +3473,7 @@ Austin.
 Austin. All right. Turn your radio off, please.
 
 [02:58:46] Caller 61:  
-Hello. Hello. Hi. I'm calling from Austin. KJFK in in Austin, 98.9.
+Hello. Hello. Hi. I'm calling from Austin. KJFK in Austin, 98.9.
 
 [02:58:54] Art Bell:  
 Yes, sir.
@@ -3491,7 +3491,7 @@ Yes. Well, I was stationed in Philadelphia for two years, and we were the last s
 Ah.
 
 [02:59:11] Caller 61:  
-And I was just curious if if there's anybody listening now, or if you have any idea what's happened to it since then. They they had had plans at one point to possibly sell it to Disney for some type of theme park or. Yeah,
+And I was just curious if if there's anybody listening now, or if you have any idea what's happened to it since then. They had had plans at one point to possibly sell it to Disney for some type of theme park or. Yeah,
 
 [02:59:27] Art Bell:  
 See, you should have called a little bit earlier because we went off the air at six a.m. Philadelphia time. That was about 20 minutes ago. Ah. So what you want to do is call back tomorrow at an earlier hour.
@@ -3854,7 +3854,7 @@ Yes.
 I wish a lot of times people would think about what their technology is going to do before they do it. I mean, like nuclear power, waste products-they still don't have a safe way of disposing their waste.
 
 [03:16:25] Art Bell:  
-Oh, I know. We we have waste that will be.
+Oh, I know. We have waste that will be.
 
 [03:16:28] Caller 66 (Mary):  
 I know.
@@ -3890,7 +3890,7 @@ I know how well I remember.
 And then I was involved. I was involved in a church group. I was involved in Girl Scouts.
 
 [03:17:22] Art Bell:  
-Yep, I I did all the same things. Thank you, Mary. I look, you know, instead of computers, instead of technology absorbing my young life, I had tree huts. I had the beach. I had. I was outside most of my young life, doing things. You know, I'm not going to pretend to be Mother Earth's best friend because I'm not. But I did a lot of things that kids today don't seem to do a lot of. I had a lot of outside activities, and today kids, many of them, even perhaps the majority, are absorbed in technology, from watching television, how many hours per day per week, to the internet, to computer games, Nintendo, you name it. How much time do you think kids today spend in pursuits like the one that you probably had when you were young, or or the pursuits plural, I guess I should make it that you had when you were young. Lot of difference, folks. Wildcard line, you're on the air. Hi.
+Yep, I did all the same things. Thank you, Mary. I look, you know, instead of computers, instead of technology absorbing my young life, I had tree huts. I had the beach. I had. I was outside most of my young life, doing things. You know, I'm not going to pretend to be Mother Earth's best friend because I'm not. But I did a lot of things that kids today don't seem to do a lot of. I had a lot of outside activities, and today kids, many of them, even perhaps the majority, are absorbed in technology, from watching television, how many hours per day per week, to the internet, to computer games, Nintendo, you name it. How much time do you think kids today spend in pursuits like the one that you probably had when you were young, or or the pursuits plural, I guess I should make it that you had when you were young. Lot of difference, folks. Wildcard line, you're on the air. Hi.
 
 [03:18:36] Caller 67 (Mike):  
 Hi, how are you?
@@ -3950,7 +3950,7 @@ Yes.
 It's been canceled in Cleveland. I don't know if if you were aware of that.
 
 [03:19:47] Art Bell:  
-Well, I I I have had some communication from Bryce Zabel, who is a producer, and it looks like Dark Skies is going to be canceled. There are going to be perhaps one, maybe two more episodes that will air in some markets.
+Well, I have had some communication from Bryce Zabel, who is a producer, and it looks like Dark Skies is going to be canceled. There are going to be perhaps one, maybe two more episodes that will air in some markets.
 
 [03:20:06] Caller 68:  
 Right.
@@ -4103,7 +4103,7 @@ The some UFOs, you know, they might be they might be like remote viewing from ot
 Well, any of this could be.
 
 [03:25:36] Caller 71 (Mike):  
-They they could travel at the speed of thought, and so they wouldn't be subject to time.
+They could travel at the speed of thought, and so they wouldn't be subject to time.
 
 [03:25:40] Art Bell:  
 What is the speed of thought?
@@ -4223,7 +4223,7 @@ He used to used to go up here all the time to Canterbury Downs.
 So how much did you win?
 
 [03:28:27] Caller 73 (Carl):  
-Oh, I can't I can't divulge that information, sir. Hey, I I want to give a shout out to your mother out there in Long Island and wish her a happy Mother's Day.
+Oh, I can't I can't divulge that information, sir. Hey, I want to give a shout out to your mother out there in Long Island and wish her a happy Mother's Day.
 
 [03:28:36] Art Bell:  
 Oh, thank you.
@@ -4244,7 +4244,7 @@ No.
 You don't believe that story or what?
 
 [03:28:52] Art Bell:  
-Well, I I haven't heard that story.
+Well, I haven't heard that story.
 
 [03:28:54] Caller 73 (Carl):  
 Well, you haven't heard.

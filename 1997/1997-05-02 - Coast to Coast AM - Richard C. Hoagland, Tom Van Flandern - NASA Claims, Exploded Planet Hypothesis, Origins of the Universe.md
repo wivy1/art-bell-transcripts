@@ -276,7 +276,7 @@ Including the rest of the Apollo program, including John Kennedy's dream, includ
 Only the only breathing that the Russians are doing down our back right now is because they're curled up to us, and we are that close to them, and yet we're doing nothing spectacular. The biggest decision we're making is whether to send another American to Mir.
 
 [00:28:18] Richard C. Hoagland:  
-Well, my point is this, and that's not the only example of NASA really having the cojones to do something that it really should be doing. In this case, Tom worked out, I worked it out. It turns out that we were late on the block. Hal Weaver, who was their designated Hubble comet guy, had also worked it out, and I didn't know. But when when Weaver went to them, they they told him that they'd already tested it. You know, looking from the shadow at Venus close to the sun, the amount of risk versus the benefit would have been minimal, minimal, minimal. And I worked out the numbers. I mean, slewing the telescope, closing that big door-it's a ten-foot door on the front, which can be closed in fraction of a second by computer command. So I mean, the risk was minimal. The real risk, as Tom has correctly pointed out, is if they got the data, both the pictures and the other data, that prove Tom Van Flandern right, then the risk is to the entire table slash NASA community, which has been betting for thirty plus years on the Whipple model. And if it's wrong, then all bets are off. The complacency's all over the solar system that NASA has been putting together as this huge house of cards over the last two or three decades.
+Well, my point is this, and that's not the only example of NASA really having the cojones to do something that it really should be doing. In this case, Tom worked out, I worked it out. It turns out that we were late on the block. Hal Weaver, who was their designated Hubble comet guy, had also worked it out, and I didn't know. But when when Weaver went to them, they told him that they'd already tested it. You know, looking from the shadow at Venus close to the sun, the amount of risk versus the benefit would have been minimal, minimal, minimal. And I worked out the numbers. I mean, slewing the telescope, closing that big door-it's a ten-foot door on the front, which can be closed in fraction of a second by computer command. So I mean, the risk was minimal. The real risk, as Tom has correctly pointed out, is if they got the data, both the pictures and the other data, that prove Tom Van Flandern right, then the risk is to the entire table slash NASA community, which has been betting for thirty plus years on the Whipple model. And if it's wrong, then all bets are off. The complacency's all over the solar system that NASA has been putting together as this huge house of cards over the last two or three decades.
 
 [00:29:38] Art Bell:  
 Are you suggesting then that NASA has become so bureaucratic, so tied up in its own belief system that it is no longer an organization of science and discovery that it will refuse to discover something new? That's quite a charge.
@@ -421,7 +421,7 @@ That's another explanation of the redshift. The whole point here is that astrono
 All right, I want to go now to something that, again, Tom, you would be the the one I think first answer, and then Richard also. It was probably the thing that generated more anger last night with the appearance of the data than anything else, and that is, at one time, we got data immediately when a probe went somewhere, when the men went to the moon. We got immediate information. Now, and they explained it very carefully last night. Grants and funding are given to scientists, people like yourself, Tom, and they then make a proposal to NASA, also a taxpayer organization, to send a rocket somewhere or probe somewhere or do something. NASA accepts or rejects it. If they accept it, particular science, a period of time, six months or a year, whatever it may be, to have exclusive proprietary possession of the data collected before the American public, who paid for the whole damn thing, gets to ever. You're a guy who would do that kind of thing. Do you defend that policy, or are you offended by it?
 
 [00:43:01] Tom Van Flandern:  
-More the latter. I've never really understood the policy. The reward, the incentive for these people to apply for the grants and to build the instruments and design the experiments is that they they get a very comfortable salary from the grant and years of work and in a field doing something that they. And of course, since they're the instrument designers and designers and builders, they net, they have a already a very natural leg up on everybody else. On software to analyze the data, they know the behavior of the instrument. They they basically know everything they need to know right at the outset when the data starts pouring in, and they would, in the natural course of events, be way ahead of everyone else in analyzing and understanding that data. 
+More the latter. I've never really understood the policy. The reward, the incentive for these people to apply for the grants and to build the instruments and design the experiments is that they get a very comfortable salary from the grant and years of work and in a field doing something that they. And of course, since they're the instrument designers and designers and builders, they net, they have a already a very natural leg up on everybody else. On software to analyze the data, they know the behavior of the instrument. They basically know everything they need to know right at the outset when the data starts pouring in, and they would, in the natural course of events, be way ahead of everyone else in analyzing and understanding that data. 
 
 But the six-month proprietary period gives them an advantage, which is which is just insurmountable, and it's a disincentive for other people to attempt to analyze the same data. And more than that, it's a policy that's become abused. I think.
 
@@ -447,7 +447,7 @@ No, no. Don and Ray last night misrepresented what's been going on. There has be
 Yes.
 
 [00:46:21] Richard C. Hoagland:  
-As opposed to cameras designed by Mike Malin, and that when they were designed by NASA, it was one set of rules, and now that they're designed by individual investigators and built by grad students, there's no way of saying slave labor. You know that the rules have changed. In fact, from the beginning, and I I know about this because I was asked by Goddard to do a history of the orbiting astronomical observatory program from beginning to end, back in the early to mid 60s when it was the honest agency that we keep talking about. And even then, from the contracts I saw and from the other examples that I had to go and compare the OAO experience against, what NASA would do is it would it would basically put out what's called an RFP, a request for proposal, and then scientists around the country at various universities or various laboratories, government labs or NASA center would write up their best
+As opposed to cameras designed by Mike Malin, and that when they were designed by NASA, it was one set of rules, and now that they're designed by individual investigators and built by grad students, there's no way of saying slave labor. You know that the rules have changed. In fact, from the beginning, and I know about this because I was asked by Goddard to do a history of the orbiting astronomical observatory program from beginning to end, back in the early to mid 60s when it was the honest agency that we keep talking about. And even then, from the contracts I saw and from the other examples that I had to go and compare the OAO experience against, what NASA would do is it would it would basically put out what's called an RFP, a request for proposal, and then scientists around the country at various universities or various laboratories, government labs or NASA center would write up their best
 
 [00:47:18] Richard C. Hoagland:  
 Shot. Would basically give it their best shot and say, I got this neat idea. I want to measure so and so. 
@@ -476,19 +476,19 @@ Because of its importance.
 But gee, any data could be important. What they really meant is because it was so public. Right. And the problem is that there's a lot of data that isn't so public that maybe a lot of people don't know about, and the investigators have this nominal six-month period, which turns into a year, two years, or forever because there's no policing of this as nearly as I can tell. If somebody doesn't know about data that isn't being put in the public archives, the National Space Science Data Center, then then basically there's there's no no pressure put on the investigators to ever get it there.
 
 [00:50:35] Art Bell:  
-No, man. I I asked them both. gave them an extreme example. I said suppose one of your probes went out, and just before it was destroyed, you got a clear, unambiguous picture of an alien vehicle that was about to destroy your probe. Would
+No, man. I asked them both. gave them an extreme example. I said suppose one of your probes went out, and just before it was destroyed, you got a clear, unambiguous picture of an alien vehicle that was about to destroy your probe. Would
 
 [00:50:52] Art Bell:  
 We hear about it? And they both sort of went silent for a moment, and then said, Well, probably not. There would be a procedure. It would go to the White House. It would go to a bunch of people. And you know, we never really got to the bottom of how long it would take for us to hear about it. But their answer was probably not. I said, do you do you still operate under the assumptions of the Brookings report? Well, no, they said. And yet, at the same time, they're saying, but you wouldn't hear about something like this right away.
 
 [00:51:25] Richard C. Hoagland:  
-Well, what I thought was interesting, and I want to go back to this proprietary data thing. They they made a very clear case that well, the reason we don't have live data now, the problems of the contracts and this blanket period of exclusivity or monopoly for the pet scientists, notwithstanding, is that the data is now so complex that it just takes a lot longer to analyze it and to create pictures from it, which in their minds is what anybody is really looking for, and to put it out there.
+Well, what I thought was interesting, and I want to go back to this proprietary data thing. They made a very clear case that well, the reason we don't have live data now, the problems of the contracts and this blanket period of exclusivity or monopoly for the pet scientists, notwithstanding, is that the data is now so complex that it just takes a lot longer to analyze it and to create pictures from it, which in their minds is what anybody is really looking for, and to put it out there.
 
 [00:51:56] Art Bell:  
 Yeah, but if if in one of these projects, Richard, one of these awarded projects, grants to a scientist, a piece of data came along of the magnitude I just talked about, right? They admitted it would not make it to the public right away. Now, yes, some of the deep space, really interesting, you know, look at the suns being born did make it to us.
 
 [00:52:19] Richard C. Hoagland:  
-Oh, as long as it's politically neutral, but ah, yes, are not politically neutral. Now, what I thought was really important is the example they gave. And the earlier in the show last night, they they basically gave you a what we would call Geico answer, garbage in, garbage out. They claim the reason we can't see live data, the politics and the contracts notwithstanding,
+Oh, as long as it's politically neutral, but ah, yes, are not politically neutral. Now, what I thought was really important is the example they gave. And the earlier in the show last night, they basically gave you a what we would call Geico answer, garbage in, garbage out. They claim the reason we can't see live data, the politics and the contracts notwithstanding,
 
 [00:52:40] Art Bell:  
 Yes, is
@@ -535,7 +535,7 @@ Art Bell. Or two.
 I have to say, this is one of the areas where Richard and I have come to different diagnoses. All right. Do science? Compare the opinions of any two scientists, I think they're going to disagree in several key areas, just because you judge data differently. But to me, the explanation advanced by NASA for what was going on-the light beneath the firing of thrusters and then the turning of the spacecraft, causing the reversing of direction of particles that either were in the shadow of the vehicle or outside of it-that seemed to account for what I was seeing in those pictures. Not just account for it in some stretched way, but it seemed to be a plausible explanation to me. Well,
 
 [00:58:20] Richard C. Hoagland:  
-I respect Tom's opinion, and I would say in in the defense of the data that he has not had the time to look at the. the second generation video we got out of Houston. We finally got a much better version of that sequence shot from the shuttle in September of 1991. Then has been on television, has been pervaded around the UFO community, has been actually even available on our on our UN tape. And Tom has not seen this much higher quality version, where there is a lot more interesting things going on, as apparent at casual inspection of the version which has been out there. 
+I respect Tom's opinion, and I would say in the defense of the data that he has not had the time to look at the. the second generation video we got out of Houston. We finally got a much better version of that sequence shot from the shuttle in September of 1991. Then has been on television, has been pervaded around the UFO community, has been actually even available on our on our UN tape. And Tom has not seen this much higher quality version, where there is a lot more interesting things going on, as apparent at casual inspection of the version which has been out there. 
 
 But that incident notwithstanding, what he really hasn't seen is the STS-80 footage, which was shot with an outside camera in the payload bay on the Columbia mission December.
 
@@ -612,7 +612,7 @@ No, no, the conventional explanation. I think there's a confusion in terms. For 
 Right.
 
 [01:05:27] Richard C. Hoagland:  
-The shuttle attitude in the in the in the field of view does not change. Before we we actually demonstrate on the NASA on our own analysis where we put arrows on the star and the and the angles don't change before and after the so-called thruster
+The shuttle attitude in the in the in the field of view does not change. Before we actually demonstrate on the NASA on our own analysis where we put arrows on the star and the and the angles don't change before and after the so-called thruster
 
 [01:05:41] Art Bell:  
 Firing.
@@ -828,7 +828,7 @@ Yeah, there you are.
 Came in from the cold.
 
 [01:16:28] Art Bell:  
-All right. Doctor and Richard, I I want to talk for a second about. Actually, I want to cover Europa and Cydonia. Wait a wait a second, Richard. I want to tell my audience that your website and now also Doctor Van Flandern's website is available through my website. 
+All right. Doctor and Richard, I want to talk for a second about. Actually, I want to cover Europa and Cydonia. Wait a wait a second, Richard. I want to tell my audience that your website and now also Doctor Van Flandern's website is available through my website. 
 
 So folks, when you go up there, you can link over to either one of these gentlemen's websites immediately. That's `www.artbell.com`, and we just got Doctor Van Flandern's website up. We just got the link up. Richard, that
 
@@ -1054,7 +1054,7 @@ All right. So what you're suggesting in layman's terms is anybody who works with
 It's like taking a picture of a bright street light in a London fog.
 
 [01:36:34] Art Bell:  
-Yeah. Okay. I I understand that.
+Yeah. Okay. I understand that.
 
 [01:36:36] Richard C. Hoagland:  
 Fog is the coma. The coma is this atmosphere of escaping gas and dust blowing off the object or objects at the center of this cloud, it's basically a planet outgassing an atmosphere without a gravity field to keep it attached to itself.
@@ -1582,7 +1582,7 @@ Right. Or they'll send a mission to Mars, and inevitably in the press release th
 Oh, you're exactly right, Richard. And Doctor, hold on, we'll be right back to you. Bottom of the hour once again from the High Desert. I think we now have a reason to have a reasoned, adult scientific debate between the gentlemen you're hearing now and anybody else from NASA about what the priorities ought to be. What do you think, folks? I'm Art Bell. This is CBC.
 
 [02:12:23] Art Bell:  
-Going back now to my guests, gentlemen. I I think that based on what we've just heard, that we have a reasonable opportunity to invite NASA into a debate about both Cydonia, the amount of interest and the compelling reason to go there and to take photographs, and Europa, and to invite them to debate. Would you be interested in doing that?
+Going back now to my guests, gentlemen. I think that based on what we've just heard, that we have a reasonable opportunity to invite NASA into a debate about both Cydonia, the amount of interest and the compelling reason to go there and to take photographs, and Europa, and to invite them to debate. Would you be interested in doing that?
 
 [02:13:01] Richard C. Hoagland:  
 Yes, that'd be fine with me. I would. I'd be interested. The problem is you have to pick which part of NASA and what they're responsible for. The only guy who's really responsible for everything is Dan Goldin.
@@ -1647,7 +1647,7 @@ But you see, this is a false question. It's not about either or. It's not do Cyd
 And if out of that 1% of high resolution data of the whole planet in the 2-year mission, you prioritize that some orbits are going to be devoted specifically to Cydonia, you clear the memory, you make sure you got the targeting down. You know when it's going to come up. You're going to make a really good NASA-level effort, the kind of effort that got us to the moon before you know who. Then it will happen. NASA is a can-do agency. The folks in the trenches, men and women, when they are given a clear goal, they can make it happen. Over and over again, they have pulled miracles, rabbits out of hats where nobody would have given them any odds they could have pulled it off.
 
 [02:16:57] Art Bell:  
-Well, I think the reason that NASA wrote me the letter is because we are touching nerves. That's why. I mean, they they obviously don't want a bad public image, and I I don't blame them. They're a public agency. Of course, they don't want a bad public image.
+Well, I think the reason that NASA wrote me the letter is because we are touching nerves. That's why. I mean, they obviously don't want a bad public image, and I don't blame them. They're a public agency. Of course, they don't want a bad public image.
 
 [02:17:12] Richard C. Hoagland:  
 The fact
@@ -1774,7 +1774,7 @@ It's obvious they didn't know what they were looking at.
 Right.
 
 [02:22:52] Richard C. Hoagland:  
-Now they come back to Houston. They they are debriefed and they say we saw the damnedest thing. Yeah. And the guys that are debriefing them write this all down and a few days later they say, did you ever find out what we saw? And the answer comes back, you don't want to know. End of discussion. Doesn't mean they know.
+Now they come back to Houston. They are debriefed and they say we saw the damnedest thing. Yeah. And the guys that are debriefing them write this all down and a few days later they say, did you ever find out what we saw? And the answer comes back, you don't want to know. End of discussion. Doesn't mean they know.
 
 [02:23:10] Art Bell:  
 No.
@@ -2053,7 +2053,7 @@ Yes, I am.
 What's your opinion of those?
 
 [02:38:47] Richard C. Hoagland:  
-Well, I think they're quite valid. And in fairness, Dr. Van Flandern has not seen Kasher's analysis. Kasher is a physicist at the University of Nebraska, I believe. And what he actually did was go to Houston to Johnson to the Center, and get the muzzle velocity, if you can use that term, of the gas coming out of the thrusters, and he has a very interesting analysis where he literally cross-correlates the speed of the objects, the force in in Newtons or pounds of the of the expected you know wind from the thrusters, and the bottom line is these objects even on STS 48 cannot be what NASA says they are.
+Well, I think they're quite valid. And in fairness, Dr. Van Flandern has not seen Kasher's analysis. Kasher is a physicist at the University of Nebraska, I believe. And what he actually did was go to Houston to Johnson to the Center, and get the muzzle velocity, if you can use that term, of the gas coming out of the thrusters, and he has a very interesting analysis where he literally cross-correlates the speed of the objects, the force in Newtons or pounds of the of the expected you know wind from the thrusters, and the bottom line is these objects even on STS 48 cannot be what NASA says they are.
 
 [02:39:25] Art Bell:  
 All right, Richard, it would be very helpful if by the next time we have you on with Tom. Tom is up to speed on these videos, and I'm sure you can arrange that. Oh,
@@ -2095,7 +2095,7 @@ You mean the hyperdimensional physics.
 Yes, sir.
 
 [02:40:31] Richard C. Hoagland:  
-Yeah. Well, all right. In in in standard Kirlian photography, you take a test object and you put it on a plate, which is subjected to a high electric field, several million volts.
+Yeah. Well, all right. In standard Kirlian photography, you take a test object and you put it on a plate, which is subjected to a high electric field, several million volts.
 
 [02:40:45] Art Bell:  
 Right.
@@ -2217,7 +2217,7 @@ Great to talk to both of you. I feel like I won the lottery or something. I don'
 And but you seem to project two theories. One is that it's the it's the humans doing it, and they want to keep it quiet so we don't know they have the technology. And the other one is that they're so there's really aliens, and maybe the aliens are telling us not to, you know, you know they're contacting government, but they don't want the people to know. Now, if it is just a black technology and we humans are doing it, why would they be so weirded out that we would even test for organic chemicals on Europa? And also, why would there be a conspiracy not to let us look at the core of a comet? How would that fit either of those theories?
 
 [02:46:05] Richard C. Hoagland:  
-All right. Excellent questions. I don't think we have enough time this morning to answer them. But these are really good. These are the most important questions. All right. And to and to really do service to them would require several minutes. Let me try to give you a broad picture. All right. If we're if if our investigation is accurate, if we're looking at stuff out there, artificial things, artifacts, ruins, ancient cities, and all that, they they were made by somebody. There's only two models if they're made by somebody. It's either other guys or it's our guys.
+All right. Excellent questions. I don't think we have enough time this morning to answer them. But these are really good. These are the most important questions. All right. And to and to really do service to them would require several minutes. Let me try to give you a broad picture. All right. If we're if if our investigation is accurate, if we're looking at stuff out there, artificial things, artifacts, ruins, ancient cities, and all that, they were made by somebody. There's only two models if they're made by somebody. It's either other guys or it's our guys.
 
 [02:46:37] Art Bell:  
 Or it's us.
@@ -2527,7 +2527,7 @@ Yes, sir.
 I just want to say, and also, actually, Richard, I just want to say, Richard, you know, for the average guy out there, you know, layman's terms, I've been listening to you for years, and I've read your stuff and watched your videos, and I just my hats off to you. You know, you bring this out to the normal guy, you make us, you know. I try to tell other people and just spread the word. You know, we need like a society, the Richard C. Hoagland Society. Well, I just think it's great. I'm wondering as I listen. I remember a year, a couple years ago, you were talking about possibly sending up their own satellite to take your own photos. And I just wondered if you were, you know, into that project.
 
 [03:07:50] Art Bell:  
-Richard, let me expand that question. I I have talked to a number of people who are involved in private efforts to launch rockets and then eventually low Earth orbit and then beyond. How do you view the whole question of private efforts?
+Richard, let me expand that question. I have talked to a number of people who are involved in private efforts to launch rockets and then eventually low Earth orbit and then beyond. How do you view the whole question of private efforts?
 
 [03:08:07] Richard C. Hoagland:  
 Well, I obviously applaud them. You know, the more diversification, the more democratization of space that we can, you know, get get behind, the better. what is interesting is we've been talking about a private space effort in terms of private companies, you know, private launch efforts, etc., for decades, and nothing much ever really happened. It's true. Well, that raises red flags for me, and and and I have a lot of friends like Jerry Pournelle who to this day keeps swearing about private enterprise in space, and I keep saying Jerry, it ain't happening. Why isn't it happening?

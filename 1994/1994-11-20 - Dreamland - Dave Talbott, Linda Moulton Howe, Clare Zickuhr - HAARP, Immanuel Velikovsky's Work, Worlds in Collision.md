@@ -200,7 +200,7 @@ Okay, Dave, what are we suggesting here? That that planetary close calls or plan
 That's the basic idea, and that's a fundamental Velikovsky idea, Art. I don't know if anybody in the history of science, let's say in the history of modern science, ever proposed such a thing: that the planetary system itself was unstable in historical times; that planets moved on irregular courses; that planets engaged each other in celestial combat, so to speak, and with devastating results, not just on the surfaces of the planets, but in Velikovsky's argument, mankind witnessed such cataclysms; civilizations were devastated, and a collective memory of those events was perpetuated in the form of ancient myth.
 
 [00:22:44] Art Bell:  
-I was about to ask about ancient myths. In other words, a lot of these planets were assigned myths because we we had very close encounters with them. They had very large effects on the people on Earth. Is that correct?
+I was about to ask about ancient myths. In other words, a lot of these planets were assigned myths because we had very close encounters with them. They had very large effects on the people on Earth. Is that correct?
 
 [00:22:58] Dave Talbott:  
 That's the fundamental claim of Velikovsky. I believe that completely. I pursued that area of research for many years. I feel that a definitive argument can be made that the ancient gods were planets or planetary in character. That all of mankind was obsessed with the behavior of the planets, and that the origins of ancient civilization, the origins of the great mythical and symbolic traditions, the first expressions of primitive religions, really all of the distinguishing attributes of civilizations themselves, can be related to man's response to these celestial phenomena.
@@ -682,7 +682,7 @@ And directly associated with Moses in the migration through the desert.
 [01:12:03] Dave Talbott:  
 Yes, and, and he claimed that there was an event remembered as the parting of the Red Sea that was caused by the tidal forces of Venus and, and the plagues of Egypt, the great wind and the earthquake and so on, and perhaps even the descent of vermin were related to this Venus cometary catastrophe.
 
-Now I'm in a little bit of an ambiguous position here because my own research led a little in a different direction, and I tended to reinterpret some of these things on a in a non Velikovskyan way, well Velikovskyan in the fundamental sense, but not Velikovskyan in the specific sense that he was interpreting those stories, so I think, out of respect for Velikovsky, we we need to acknowledge that it was he who claimed that manna had descended from a-
+Now I'm in a little bit of an ambiguous position here because my own research led a little in a different direction, and I tended to reinterpret some of these things on a in a non Velikovskyan way, well Velikovskyan in the fundamental sense, but not Velikovskyan in the specific sense that he was interpreting those stories, so I think, out of respect for Velikovsky, we need to acknowledge that it was he who claimed that manna had descended from a-
 
 [01:13:03] Art Bell:  
 In other words, what you're saying is-
@@ -795,7 +795,7 @@ All right, on that note, we've got a pause. Top of the hour. You're listening to
 Back now to Dave Talbott. Dave, we were talking about the vilification of Velikovsky, and when did- do you think that regular science and scientists vilified Velikovsky because his theories seemed to validate biblical explanations?
 
 [01:17:00] Dave Talbott:  
-I do think that that was one of the reasons, and they they said so explicitly. I think there were other reasons as well. I think every leading scientist of the day was entrenched in a framework that had had existed by inertia for many many decades, and life's work was invested in those theoretical frameworks. Textbooks were written, classes were taught, with these theoretical frameworks leading the way.
+I do think that that was one of the reasons, and they said so explicitly. I think there were other reasons as well. I think every leading scientist of the day was entrenched in a framework that had had existed by inertia for many many decades, and life's work was invested in those theoretical frameworks. Textbooks were written, classes were taught, with these theoretical frameworks leading the way.
 
 Velikovsky was proposing to remove the rug entirely, and they just felt that that was completely untenable, and it was just too preposterous to even take the time to read. So the denunciations of Velikovsky generally were written by scientists who had not even read his book. That's how horrendous that controversy really was.
 
@@ -949,7 +949,7 @@ Now that age of perfection ended in a sweeping catastrophe, and it's really a my
 I guess right now we're at the bottom of the Iron Age, and if- assuming that- well, there's seven ages that all get wiped out cosmically by the Earth tilting on its axis. And I was wondering if the there's three of them that have been destroyed by comets, they say, and so I was wondering what the other four could have been destroyed by, perhaps Saturn.
 
 [01:28:30] Dave Talbott:  
-Well, I think you have to be really careful when it comes to these systems and so on that evolve later. What happens with tribal merging is that you get a great number of traditions of catastrophe being assimilated in various chronicles and so on, and then various philosophies and and systems of analysis emerging in which they they pull together the different threads. Well, there's a lot of duplication going on in that, and you don't generally find a coherence from one culture to another when it comes to these elaborated systems of, you know, how many ages have there been, how many catastrophes?
+Well, I think you have to be really careful when it comes to these systems and so on that evolve later. What happens with tribal merging is that you get a great number of traditions of catastrophe being assimilated in various chronicles and so on, and then various philosophies and and systems of analysis emerging in which they pull together the different threads. Well, there's a lot of duplication going on in that, and you don't generally find a coherence from one culture to another when it comes to these elaborated systems of, you know, how many ages have there been, how many catastrophes?
 
 [01:29:10] Art Bell:  
 Yes, but should there not be, David? Aside from the cultural differences and the perspectives, the stories or the mythology should be very similar.
@@ -1155,7 +1155,7 @@ About primitive religions. Okay. Yes, go ahead now.
 I was curious that he had made a statement saying that primitive religions, and he cited Egyptian solar religions, saying that they were merely based on astronomical phenomena or myths associated with astronomical phenomena. And yet, in my studies, I've been taught that primitive religions really are based on the worship of nature or anthropomorphic. Yeah,
 
 [01:46:50] Dave Talbott:  
-We we have to distinguish here between primitive religions in the sense that I was using it and in the sense that you use it. You mean like modern primitive tribes and so on?
+We have to distinguish here between primitive religions in the sense that I was using it and in the sense that you use it. You mean like modern primitive tribes and so on?
 
 [01:47:01] Art Bell:  
 Sounded like.

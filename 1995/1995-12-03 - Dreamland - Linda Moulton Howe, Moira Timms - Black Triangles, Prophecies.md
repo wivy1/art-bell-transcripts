@@ -494,7 +494,7 @@ Well, it just means real, so real that it seems like fiction. You know, truth ca
 Fiction. You mean like today's headlines?
 
 [00:53:27] Moira Timms:  
-No, I mean like the things we're talking about, like the fulfillment of prophecy, like new inventions, like super intelligence, like suddenly being able to do it right instead of the way we do things. It means moving, moving into a level of maybe more more of the group sense of things, so that we don't just protect our own interests. We realize that we're all more similar than we are different, and we we do things for all of us. that a world that works for everyone-that's what I'm talking about. Sounds good. We have that capability. We have the resources, but the way the system is set up does not allow for that right now.
+No, I mean like the things we're talking about, like the fulfillment of prophecy, like new inventions, like super intelligence, like suddenly being able to do it right instead of the way we do things. It means moving, moving into a level of maybe more more of the group sense of things, so that we don't just protect our own interests. We realize that we're all more similar than we are different, and we do things for all of us. that a world that works for everyone-that's what I'm talking about. Sounds good. We have that capability. We have the resources, but the way the system is set up does not allow for that right now.
 
 [00:54:12] Art Bell:  
 Well, yes, but according to all prophecy, time is short. So, I believe the year that most point to is 2012, depending on the calendar you use.

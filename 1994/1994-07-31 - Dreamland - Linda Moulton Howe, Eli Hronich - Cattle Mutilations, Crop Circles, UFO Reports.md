@@ -1037,7 +1037,7 @@ KEX, Portland, Oregon.
 Portland, yes, sir.
 
 [01:40:12] Caller 13:  
-Yes. Linda, have you heard about the criminals that scam wealthy or desperate people that need transplants but can't wait to go through the system? I hear a lot of these mutilations can be attributed to this. You know, where they they show the mark a cow eyeball or liver and, you know, claim it comes from a poor Mexican or something. Have you found any evidence of this kind of activity in your research?
+Yes. Linda, have you heard about the criminals that scam wealthy or desperate people that need transplants but can't wait to go through the system? I hear a lot of these mutilations can be attributed to this. You know, where they show the mark a cow eyeball or liver and, you know, claim it comes from a poor Mexican or something. Have you found any evidence of this kind of activity in your research?
 
 [01:40:39] Linda Moulton Howe:  
 Well, if you're suggesting that anyone could go out into pastures and take tongues, eyeballs, and genital area and ears from cows and then end up using those parts in some kind of human surgery?

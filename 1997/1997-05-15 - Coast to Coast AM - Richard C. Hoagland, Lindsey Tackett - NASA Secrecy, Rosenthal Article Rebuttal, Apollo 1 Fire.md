@@ -843,7 +843,7 @@ That's called yellow press, and I used those exact words on him, and that's when
 Yes.
 
 [01:22:13] Lindsey Tackett:  
-And she taught me very well in in the ways and forays and mores of journalism. You are not supposed to slant your article. If you do slant your article, that's when you begin to get into all these tabloids and all that business and jabberwocky, and that's when you begin to get into yellow press journalism. You are supposed to report the fact as as as they all represent it. And that when what he did was the NASA facts result, and Richard was not report the fact. He reported what he wanted to write. Well, now
+And she taught me very well in the ways and forays and mores of journalism. You are not supposed to slant your article. If you do slant your article, that's when you begin to get into all these tabloids and all that business and jabberwocky, and that's when you begin to get into yellow press journalism. You are supposed to report the fact as as as they all represent it. And that when what he did was the NASA facts result, and Richard was not report the fact. He reported what he wanted to write. Well, now
 
 [01:22:50] Richard C. Hoagland:  
 This raises a very interesting question.
@@ -1011,7 +1011,7 @@ And that's what we're doing.
 That's exactly what we're doing, and the only salvation is a press which will give us unbiased facts on which we can base our opinion.
 
 [01:39:08] Art Bell:  
-Well, particularly Richard, at a national level. I mean, you assume that ethical journalism perhaps takes a bit of a slip occasionally as you get to the lower levels, but at the highest level, you would expect the highest level of journalistic integrity. And if the opposite is true, if there's no longer any difference between the news areas and the op-ed or editorial areas, then a very, very profound, dangerous thing has occurred in America, and that's the central theme I think of what we should be driving at here. Not picking apart the the article for all its slanted content, but but but instead complaining about where journalism is going. And if we can prove it in this case, Richard, it's kind of like UFOs. You know, if you've got one in in your hand, if the government has one, then that's all you need.
+Well, particularly Richard, at a national level. I mean, you assume that ethical journalism perhaps takes a bit of a slip occasionally as you get to the lower levels, but at the highest level, you would expect the highest level of journalistic integrity. And if the opposite is true, if there's no longer any difference between the news areas and the op-ed or editorial areas, then a very, very profound, dangerous thing has occurred in America, and that's the central theme I think of what we should be driving at here. Not picking apart the the article for all its slanted content, but but but instead complaining about where journalism is going. And if we can prove it in this case, Richard, it's kind of like UFOs. You know, if you've got one in your hand, if the government has one, then that's all you need.
 
 [01:40:06] Richard C. Hoagland:  
 Well, as my grandmother used to say, it only takes one white crow to prove all crows are black.
@@ -1337,7 +1337,7 @@ Hold it, folks, one at a time. Caller,
 Yeah.
 
 [02:04:34] Art Bell:  
-And Richard, I, I, to some degree, agree with the caller. I don't know what Betty was referring to, and you can say, well, what else could she be referring to? But surely she didn't really say that. She, but so in in some ways, Richard, I kind of agree. It's a jump to murder, one I can't make. However, what you've told us about these wires and about this instrument that was removed with pure oxygen, but murder is a pretty big leap, Richard.
+And Richard, I, I, to some degree, agree with the caller. I don't know what Betty was referring to, and you can say, well, what else could she be referring to? But surely she didn't really say that. She, but so in some ways, Richard, I kind of agree. It's a jump to murder, one I can't make. However, what you've told us about these wires and about this instrument that was removed with pure oxygen, but murder is a pretty big leap, Richard.
 
 [02:05:14] Richard C. Hoagland:  
 But by the process of elimination, since the reports were incredibly exhaustive as to all of the blame, and there was enough to go around to Rockwell, NASA, the design, the change to a pure gas from the you know the change of the hatch design, everybody got tarred. Nobody was left untouched.

@@ -1652,7 +1652,7 @@ Okay, and a lot of the things that you're talking about, I have read in books wr
 I know. Listen, everybody I interview about astral projection says it's safer than flying.
 
 [02:14:06] Caller 2:  
-In fact, Jane Roberts, in one of her books, wrote that one time she went out astral projection, and she was back to when she was a baby. She finally figured out that she was a baby, and she she didn't know what she was doing right away. But when she, finally knew where she was and where she projected herself, her mother was standing on the porch, and she was trying to take her first steps. She realized that she was a baby trying to take her first steps and walk. she had done phenomenal things in astral projection.
+In fact, Jane Roberts, in one of her books, wrote that one time she went out astral projection, and she was back to when she was a baby. She finally figured out that she was a baby, and she didn't know what she was doing right away. But when she, finally knew where she was and where she projected herself, her mother was standing on the porch, and she was trying to take her first steps. She realized that she was a baby trying to take her first steps and walk. she had done phenomenal things in astral projection.
 
 [02:14:45] Art Bell:  
 Well, John admits phenomenal things are possible, but he's saying that it's a dangerous thing to be doing that you're at

@@ -113,7 +113,7 @@ All right. So Travis, here's where you come in. Might I ask you, Travis, what ma
 Well, you know, Allen Dalis said later that he thought that it looked like I was just drawn to this thing, like I was just being compelled. You know that you know that I was transfixed in some way. But you know, my own feeling was that I was just going to miss a chance to see this thing up close, and that it'd be gone before I even got up there. And I was kind of scared about what I was doing. But you know, this was really alarming the guys, and they were yelling at me to get away from there. And at the time, I was kind of getting a kick out of that at first.
 
 [00:04:56] Art Bell:  
-In other words, here you were doing something that they they weren't going to do, and they were afraid. All right. So you walked toward it. Do you remember what you were thinking during that time? In other words, do you have conscious memory of going toward it?
+In other words, here you were doing something that they weren't going to do, and they were afraid. All right. So you walked toward it. Do you remember what you were thinking during that time? In other words, do you have conscious memory of going toward it?
 
 [00:05:10] Travis Walton:  
 Oh yeah, you know, and those guys were yelling at me to get away from there. And the more they talked, and the closer I got, the scarier I got. And by the time I got up there, I'd slowed down and I was thinking about, you know, maybe this wasn't such a smart thing to do.
@@ -260,7 +260,7 @@ But I was stern but but easygoing.
 Stern but fair, huh? All right, I was just trying to determine. So somebody else really was the first one to speak up and say, hey, you know, we better go back and pick up Travis's body or whatever's left of him, or something.
 
 [00:15:37] Mike Rogers:  
-Yeah, I'd like to say I was the first one to bring that up, but I think it probably was Ken Peterson to say it. But I mean, you know, the minute he said it, I knew that's what we needed to do, and then it was me and Ken with this concept. We got to go back and get Travis, and the other guys weren't buying it at first. In fact, it got to the point where I had to give the ultimatum: we're going back, you know. And anybody that wants to can stand here and wait for us, you know. But we're going to go back, and unlike the movie where they have me alone going back, they they all elected to get back in the truck and go with me. But it was a little easier to go back. We'd already made the decision to go back. We were getting in the truck to go back, and as we're rounding the truck, I looked back over there, and this thing rose up. I mean, it was just a light through the trees. But then once it got above tree level, you know, I could see it clear clear, and it's just once it just got above tree level, it just bang, it was just gone like a bullet, and it and it just streaked away towards the northeast at an incredible rate of speed. I mean, one second and it was gone.
+Yeah, I'd like to say I was the first one to bring that up, but I think it probably was Ken Peterson to say it. But I mean, you know, the minute he said it, I knew that's what we needed to do, and then it was me and Ken with this concept. We got to go back and get Travis, and the other guys weren't buying it at first. In fact, it got to the point where I had to give the ultimatum: we're going back, you know. And anybody that wants to can stand here and wait for us, you know. But we're going to go back, and unlike the movie where they have me alone going back, they all elected to get back in the truck and go with me. But it was a little easier to go back. We'd already made the decision to go back. We were getting in the truck to go back, and as we're rounding the truck, I looked back over there, and this thing rose up. I mean, it was just a light through the trees. But then once it got above tree level, you know, I could see it clear clear, and it's just once it just got above tree level, it just bang, it was just gone like a bullet, and it and it just streaked away towards the northeast at an incredible rate of speed. I mean, one second and it was gone.
 
 [00:16:34] Art Bell:  
 All right, and everybody saw that because everybody was there.
@@ -329,7 +329,7 @@ All right, you would have seen the footprints. You two hold on. We're at the top
 Once again, here I am, Mike Rogers and Travis Walton, the main pair from Fire in the Sky are my guests, and we're sort of retelling the Fire in the Sky story their way, not necessarily the way you saw it in the HBO movie. We're telling you the real story, and we'll get back to it in a moment. Travis Walton and Mike Rogers once again, and the point of the story that we have come to is the crew, the entire crew in the truck, returning to the point where they saw the disc, the saucer, whatever you want to call it. They saw the beam hit Travis. They saw Travis jump like a rag doll, and they took off running and got about a quarter mile away. Turned around, went back, searched for Travis. Travis was nowhere to be found. No footprints leading in any direction. And so I take it after about what 30 minutes, Mike, you decided he's not here. We might as well go.
 
 [00:22:03] Mike Rogers:  
-Yeah, it was about a half an hour search there, and we we got ahead and jumped back in the truck and decided we needed to go into town. And on the way back into town, it was my idea that we should go get some people to help us search for Travis. But I didn't have it in mind that we should notify the authorities because 20 years ago in that area, that that wasn't the thing to do. Ken Peterson, on the other hand, being the good little Mormon boy that he was, he argued against that. felt that we should tell everything right up front. And unlike the movie where I'm shown calling the authorities, it wasn't I. It was Ken Peterson. And when the guy came over and met with us there in a parking lot in Heber, Arizona, Ken proceeded to tell him the whole thing. And of course, we went ahead and jumped in. And
+Yeah, it was about a half an hour search there, and we got ahead and jumped back in the truck and decided we needed to go into town. And on the way back into town, it was my idea that we should go get some people to help us search for Travis. But I didn't have it in mind that we should notify the authorities because 20 years ago in that area, that that wasn't the thing to do. Ken Peterson, on the other hand, being the good little Mormon boy that he was, he argued against that. felt that we should tell everything right up front. And unlike the movie where I'm shown calling the authorities, it wasn't I. It was Ken Peterson. And when the guy came over and met with us there in a parking lot in Heber, Arizona, Ken proceeded to tell him the whole thing. And of course, we went ahead and jumped in. And
 
 [00:22:52] Art Bell:  
 Who was that? Was that the sheriff?
@@ -347,13 +347,13 @@ Right. Yeah, we pretty much walked all over, and by then, I mean, you know, we w
 Sure. Of course not.
 
 [00:24:27] Mike Rogers:  
-The point is, is that they they couldn't find his tracks anywhere in any of the roads or anywhere up and down there. They couldn't find any any part of him, no lead of any kind. But they were skeptical, you know. They hadn't seen what we'd seen, and the sheriff seemed to be somewhat fair about it. In fact, him coming out there the way he did, right from Holbrook, there on such short notice in in the early evening like that, was kind of unusual. But
+The point is, is that they couldn't find his tracks anywhere in any of the roads or anywhere up and down there. They couldn't find any any part of him, no lead of any kind. But they were skeptical, you know. They hadn't seen what we'd seen, and the sheriff seemed to be somewhat fair about it. In fact, him coming out there the way he did, right from Holbrook, there on such short notice in the early evening like that, was kind of unusual. But
 
 [00:24:54] Art Bell:  
 Well, now what was his attitude? You said it was sheriff. Now look, you know, our buddy Travis ran out. He got under this flying saucer and it zapped him. That automatically sounds a little suspicious.
 
 [00:25:07] Mike Rogers:  
-Well, the other two fellows there, the other two policemen, didn't believe it at all, and they they don't to this day, I don't think. But the sheriff, it turned out, had had some sort of an encounter himself some time before this, and and although he'd never been abducted or anything like that, never even really told us exactly what had happened to him. Something had happened to him some time previous to this that made him somewhat open-minded, but he was pretty sharp anyway. He, you know, he he at least took it serious to the extent that he conducted a search and didn't just say, "Ah, you guys leave me alone." You know.
+Well, the other two fellows there, the other two policemen, didn't believe it at all, and they don't to this day, I don't think. But the sheriff, it turned out, had had some sort of an encounter himself some time before this, and and although he'd never been abducted or anything like that, never even really told us exactly what had happened to him. Something had happened to him some time previous to this that made him somewhat open-minded, but he was pretty sharp anyway. He, you know, he he at least took it serious to the extent that he conducted a search and didn't just say, "Ah, you guys leave me alone." You know.
 
 [00:25:43] Travis Walton:  
 Well, they said they could see, you know, the shock and the emotion in these guys' faces. You know, one of the guys was still crying, so they figured something really bad had happened, but maybe not quite what was being said.
@@ -362,7 +362,7 @@ Well, they said they could see, you know, the shock and the emotion in these guy
 Yeah,
 
 [00:25:57] Mike Rogers:  
-And it didn't take long for accusations of murder to come up. In fact, the very first day of the day search, after we'd concluded that night search and we'd gone into town and notified the rest of the family, Travis's mom and them, and they they had people out there the very next day, a lot of people, and Forest Service and private search and rescue teams there in the area, a lot of the you know the police and everybody, and right there before the end of that first day of searching, accusations of murder began to emerge.
+And it didn't take long for accusations of murder to come up. In fact, the very first day of the day search, after we'd concluded that night search and we'd gone into town and notified the rest of the family, Travis's mom and them, and they had people out there the very next day, a lot of people, and Forest Service and private search and rescue teams there in the area, a lot of the you know the police and everybody, and right there before the end of that first day of searching, accusations of murder began to emerge.
 
 [00:26:28] Art Bell:  
 Well, I can imagine. Now, there there might have been some reason for it. In other words, there had been some acrimony, you know, differences earlier in the day, during the workday, previous to all this. Had there not?
@@ -374,7 +374,7 @@ Well, well, there had been a number of incidents over the previous months. You k
 Right, and Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate, but Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was against everybody, and at one time or another, in fact, I'd even had a fist fight with him earlier that year over some over a problem. But you know, the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If I would have been one of the sheriffs or anybody else looking on at this thing from the outside and not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still hard, and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we think happened, but we had no way of proving it. And so, by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up. And every time it did, we were you know more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll do it. And the following Monday, the after the fourth day of searching was concluded, that was on a Sunday. And then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert. And he was right there, and we all came, and we weren't late, like in the movie showed us, we were late. We weren't late. We were we were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled. His test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was, and he walked out.
 
 [00:28:52] Art Bell:  
-Well, also they said what they did get was so full of spikes that you couldn't tell whether he was he he would would not register the truth or a lie. It was just all over the place, so they they couldn't figure out.
+Well, also they said what they did get was so full of spikes that you couldn't tell whether he was he he would would not register the truth or a lie. It was just all over the place, so they couldn't figure out.
 
 [00:29:04] Travis Walton:  
 Well, publicly they announced it as inconclusive, but we got a hold of the original police report, and internally they described him as basically telling the truth. but you know the official thing was inconclusive. Just because he got upset and walked out in the middle of his test.
@@ -518,7 +518,7 @@ I was trying to stay facing to them, and they started towards me. And when I bum
 Sure,
 
 [00:36:00] Travis Walton:  
-There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that and I tried to break it, you know, get a sharp point, and it wouldn't break. But so I just swung it through the air as fast as I could in a threatening way, and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched, and abruptly they stopped and they they had their hands outstretched like that, and then all at once they turned and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, this. I was looking around wildly, you know, trying to find, thinking of escaping.
+There was a long, thin, clear thing, a tube or a cylinder, and I grabbed that and I tried to break it, you know, get a sharp point, and it wouldn't break. But so I just swung it through the air as fast as I could in a threatening way, and was screaming at them, and they started towards me. I mean, they were they were they were coming around the table and coming towards me, and their hands were outstretched, and abruptly they stopped and they had their hands outstretched like that, and then all at once they turned and went out the door. And you know, at that moment, I was thinking, you know, what am I going to do? You know, this. I was looking around wildly, you know, trying to find, thinking of escaping.
 
 [00:36:46] Art Bell:  
 Were these were these short Travis, or were they tall, or a combination? There.
@@ -785,7 +785,7 @@ Right. Well, even though I didn't hear for almost a day after he'd actually been
 You too have been the vocal ones about this whole incident, but there were several several other guys involved. They took a lie detector test. Except for Dalis, they passed. What have they had to say publicly, in all these years?
 
 [00:55:52] Mike Rogers:  
-Well, they exactly the same thing they've always said. Yeah, it's not like like they don't have anything to say whenever they're given the opportunity. They they speak freely, but it's just that you know whenever they do these TV things or a radio thing, they don't they only have so much room. Travis and I still live in the same area, and the other guys are all scattered out.
+Well, they exactly the same thing they've always said. Yeah, it's not like like they don't have anything to say whenever they're given the opportunity. They speak freely, but it's just that you know whenever they do these TV things or a radio thing, they don't they only have so much room. Travis and I still live in the same area, and the other guys are all scattered out.
 
 [00:56:12] Art Bell:  
 I see.
@@ -872,7 +872,7 @@ Allen and Mike each took a new test, and I took two separate question series.
 All right. So the audience knows. I believe there's a plus minus scale in the results of a lie detector test, and I think I read in your book that a plus six is considered to be truthful. Isn't that correct?
 
 [01:03:24] Travis Walton:  
-Yeah. In in the scoring system, he was using. He had both a percentile sort of a scale,
+Yeah. In the scoring system, he was using. He had both a percentile sort of a scale,
 
 [01:03:30] Art Bell:  
 Right?
@@ -962,7 +962,7 @@ Yeah,
 Sure.
 
 [01:07:30] Travis Walton:  
-And I was able to recall, you know, for them basically everything, you know, relate to them in detail everything that I had been able to recall. But they came to a point in in trying to to dig deeper, trying to trying to find out if there was more memory here. See, this this is just a short period of time. What happened in all this other time?
+And I was able to recall, you know, for them basically everything, you know, relate to them in detail everything that I had been able to recall. But they came to a point in trying to to dig deeper, trying to trying to find out if there was more memory here. See, this this is just a short period of time. What happened in all this other time?
 
 [01:07:49] Art Bell:  
 You bet.
@@ -980,7 +980,7 @@ Well, apparently there's more that that it was just too dangerous to get to.
 Too dangerous.
 
 [01:08:03] Travis Walton:  
-Well, there was a there was a post hypnotic suggestion or a block, or you know, some of the people present thought it might be my own fears, but for whatever reason, I felt that I would die if if regression continued any deeper. So you know they they backed off on that.
+Well, there was a there was a post hypnotic suggestion or a block, or you know, some of the people present thought it might be my own fears, but for whatever reason, I felt that I would die if if regression continued any deeper. So you know they backed off on that.
 
 [01:08:22] Art Bell:  
 Commonly known as a block. In other words, the fellow who was doing it, I believe according to the book, said, "This is too dangerous. Here is where we stop."
@@ -1145,7 +1145,7 @@ No, none of that stuff.
 Well, you know what's peculiar is that in the movie credits you'll see Geiger counter man, and there is no Geiger counter man in the movie. So somewhere along the line, line, that part was cut for for what reason? I can't tell you.
 
 [01:17:18] Mike Rogers:  
-You know, and and in most films, you you naturally you know you see a film based on a true story, and you know that they're going to do some changes. But one of the most the things that you expect that they're going to do is they're going to exaggerate beyond what really happened. In in this particular case, they under exaggerated. They cut out so much, you know. The bombs included, you know. They they made the polygraph test look inconclusive. All of us, when in reality they were not. They threw a National Enquirer in the back seat, you know, about some guy being kidnapped by a UFO. You know that was not the case. We didn't read them. I don't even think they sold them in our town. I'd never seen one before. You know, they played they played things down rather than exaggerate.
+You know, and and in most films, you you naturally you know you see a film based on a true story, and you know that they're going to do some changes. But one of the most the things that you expect that they're going to do is they're going to exaggerate beyond what really happened. In this particular case, they under exaggerated. They cut out so much, you know. The bombs included, you know. They made the polygraph test look inconclusive. All of us, when in reality they were not. They threw a National Enquirer in the back seat, you know, about some guy being kidnapped by a UFO. You know that was not the case. We didn't read them. I don't even think they sold them in our town. I'd never seen one before. You know, they played they played things down rather than exaggerate.
 
 [01:17:57] Art Bell:  
 Yeah, these these were outright falsehoods.
@@ -1169,7 +1169,7 @@ Well, this movie was far from a documentary, and you won't find that there.
 All right, but what we will find is the real truth in your book, by the same name, name Fire in the Sky, and once again we will tell people how to get it in a moment. All right, back, Mike Rogers, Travis Walton, Fire in the Sky, gentlemen, welcome back. I've got several questions I want to ask now, and they go like this. Over the years since this has occurred, have you two remained fast friends, or what has happened to your friendship in all this time?
 
 [01:20:12] Travis Walton:  
-Well, you know, I have to admit that there was a time where Mike and I, for several years, didn't speak to each other. We had a little rough spot there. It seemed that every time Mike got interviewed, people would ask him, you know, how could you do that? How could you drive off and leave your friend to his fate? And you know, my family was kind of down on Mike about that. They took a dim view of it. And you know, I think that Mike read into some things that I said things that I didn't mean. That he probably felt for a time that I felt that way. But I, you know, I'll say right now that I feel that he did what he had to do. All of them, in taking off and getting away like that, they they did the only intelligent thing.
+Well, you know, I have to admit that there was a time where Mike and I, for several years, didn't speak to each other. We had a little rough spot there. It seemed that every time Mike got interviewed, people would ask him, you know, how could you do that? How could you drive off and leave your friend to his fate? And you know, my family was kind of down on Mike about that. They took a dim view of it. And you know, I think that Mike read into some things that I said things that I didn't mean. That he probably felt for a time that I felt that way. But I, you know, I'll say right now that I feel that he did what he had to do. All of them, in taking off and getting away like that, they did the only intelligent thing.
 
 [01:21:00] Art Bell:  
 Okay,
@@ -1367,7 +1367,7 @@ You do have to give the movie credit for one thing. Above all, it did allow the 
 Right.
 
 [01:33:57] Mike Rogers:  
-And it created an effect that was very much for the positive. In in our own communities here, where before there were so many people, respect certain specific individuals who were very harsh on us. This just doesn't doesn't occur anymore. It it created a large believability in
+And it created an effect that was very much for the positive. In our own communities here, where before there were so many people, respect certain specific individuals who were very harsh on us. This just doesn't doesn't occur anymore. It it created a large believability in
 
 [01:34:15] Travis Walton:  
 Sure

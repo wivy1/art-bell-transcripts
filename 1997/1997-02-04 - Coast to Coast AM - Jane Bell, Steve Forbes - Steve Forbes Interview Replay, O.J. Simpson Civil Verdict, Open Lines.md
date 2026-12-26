@@ -3213,7 +3213,7 @@ Oh, okay.
 Don't listen to your radio. Turn it off.
 
 [02:16:01] Caller 50:  
-Oh, I should turn it off. Okay. I just wanted to get your opinion on bullets, on ammunition. I think that, a really solid place to start with, you know, with a, you know, I know that we have way too many weapons being produced every single day, and I know that the country is, you know, we're we all have the basic right, as granted to us in the Constitution the right to bear arms and protect our ourselves and our loved ones. And what my point is, is that I think that people should be able to keep guns in their houses or in their cars, you know, albeit, you know, if only to protect themselves. But I don't believe that people should be able to walk around in public, you know, or or have guns in in a in any hidden fashion in any way. And I think that people who even possess guns in in their own automobiles, I think they should have a special tag on their license plate or something so that people would know that this particular person.
+Oh, I should turn it off. Okay. I just wanted to get your opinion on bullets, on ammunition. I think that, a really solid place to start with, you know, with a, you know, I know that we have way too many weapons being produced every single day, and I know that the country is, you know, we're we all have the basic right, as granted to us in the Constitution the right to bear arms and protect our ourselves and our loved ones. And what my point is, is that I think that people should be able to keep guns in their houses or in their cars, you know, albeit, you know, if only to protect themselves. But I don't believe that people should be able to walk around in public, you know, or or have guns in in a in any hidden fashion in any way. And I think that people who even possess guns in their own automobiles, I think they should have a special tag on their license plate or something so that people would know that this particular person.
 
 [02:17:12] Art Bell:  
 Well, I don't know how bright an idea that is because if you had a notice on your car, wouldn't people then break into your car to get your gun when you were not not in the car?
@@ -3234,7 +3234,7 @@ Not, huh?
 Or or not, and also I think that guns should be should have have to have safety a safety lock or safety.
 
 [02:17:51] Art Bell:  
-All right, well yeah, that's right. They're called safeties. They they have them.
+All right, well yeah, that's right. They're called safeties. They have them.
 
 [02:17:55] Caller 50:  
 Yeah, I think that you should have to have some type of a key or a code or or something or voice command.
@@ -5175,7 +5175,7 @@ No kidding.
 Yeah, so those were really good fishermen, but that's all I wanted to say. And have a good vacation.
 
 [03:26:27] Art Bell:  
-Thank you. Short though it's going to be, I'm hoping it will be a good one indeed. Yeah, you could. Seems like instead of killing them, since they're rare and apparently wanted in in Colorado, why not why not catch them in Portland and send them to Colorado? No, that wouldn't work because people catch them in Portland, turn them in for the money. I guess so. East of the Rockies, you're on the air. Hi.
+Thank you. Short though it's going to be, I'm hoping it will be a good one indeed. Yeah, you could. Seems like instead of killing them, since they're rare and apparently wanted in Colorado, why not why not catch them in Portland and send them to Colorado? No, that wouldn't work because people catch them in Portland, turn them in for the money. I guess so. East of the Rockies, you're on the air. Hi.
 
 [03:26:58] Caller 82:  
 Good morning, Art.

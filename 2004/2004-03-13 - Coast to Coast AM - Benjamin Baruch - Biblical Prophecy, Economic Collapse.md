@@ -1226,7 +1226,7 @@ That will come. Yes. I also saw nuclear bombs detonated. I saw nuclear war comin
 Do you think you actually saw nuclear war, or do you think you saw terrorist acts?
 
 [01:20:15] Benjamin Baruch:  
-No, what what I saw was probably 100-megaton-size nuclear detonations, and I also saw the fallout coming down out of the sky, and I I was catching it in my hands in this vision that I had, and I described it to a friend of mine, Jeffrey Nyquist, who who knows quite a bit about a lot of this stuff, and he asked me, Bill, have you ever seen fallout before? I said, No, I haven't attended any nuclear detonations. I've never seen fallout. Well, you've described it perfectly. It's thick. It's like chipped paint. It's whitish, grayish, with swirls of yellow and brown colors mixed in.
+No, what what I saw was probably 100-megaton-size nuclear detonations, and I also saw the fallout coming down out of the sky, and I was catching it in my hands in this vision that I had, and I described it to a friend of mine, Jeffrey Nyquist, who who knows quite a bit about a lot of this stuff, and he asked me, Bill, have you ever seen fallout before? I said, No, I haven't attended any nuclear detonations. I've never seen fallout. Well, you've described it perfectly. It's thick. It's like chipped paint. It's whitish, grayish, with swirls of yellow and brown colors mixed in.
 
 [01:21:01] Benjamin Baruch:  
 This, these bombings came after I saw four.
@@ -1607,7 +1607,7 @@ It's going to be an alliance of many nations. I think we're looking at the Russi
 That is a pretty good list, actually. You know,
 
 [01:40:26] Benjamin Baruch:  
-I think it would be basically the communist and Muslim Arab lines, and unfortunately, we're being painted as the bad guys in in many corners of the world today.
+I think it would be basically the communist and Muslim Arab lines, and unfortunately, we're being painted as the bad guys in many corners of the world today.
 
 [01:40:41] Art Bell:  
 Yeah, and actually, one can understand a case for how we are painted to be the bad guys of colonialists, the you know the big bullies on the block, and all the rest of that. And so you can you can sort of try and see it from their point of view, but even if even if you struggle to try to be fair like that, we still have to go kill these radicals before they kill us, and they have every intent to try and kill us. I mean, they're proving that again and again. They're just going to kill people until they are killed. So end of that discussion. Well,

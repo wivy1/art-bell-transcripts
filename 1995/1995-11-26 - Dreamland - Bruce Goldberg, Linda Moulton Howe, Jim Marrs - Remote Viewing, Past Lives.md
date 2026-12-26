@@ -586,7 +586,7 @@ East Coast actually was East Coast. The only things that I have heard have been 
 Okay.
 
 [01:04:18] Art Bell:  
-You may also get a football team too. You're okay. Oh yeah. That's okay. Yeah, in in Nashville, I think it is. Yeah. West of the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
+You may also get a football team too. You're okay. Oh yeah. That's okay. Yeah, in Nashville, I think it is. Yeah. West of the Rockies, you're on the air with Doctor Bruce Goldberg. Hi.
 
 [01:04:28] Caller 3 (Fritz):  
 Hello. This is Fritz from Phoenix.
@@ -715,7 +715,7 @@ I can't get all that.
 Is that that prophetic, Diana?
 
 [01:08:53] Art Bell:  
-Well, no, we we protect the last names of... What can we do for you?
+Well, no, we protect the last names of... What can we do for you?
 
 [01:08:57] Caller 5:  
 I said she was a prophet. Okay. First, I want to make a comment on the quake. I looked it up in my Rand McNally, and Sakhalin Island is located the northern tip of Japan.
@@ -963,7 +963,7 @@ Well, you're always going to get I mean, a difference of opinion. For example, I
 All right, let's hold it there for a moment, and let me move on to another question. This is by fax from Red in St. Santa Rosa. I'm sorry, St. Rose in Los Angeles, I guess. The question is, how do you feel about UFOs? What are they? Are they real? If so, where do they come from?
 
 [01:24:30] Bruce Goldberg:  
-Okay, well, as a matter of fact, I have a lot of work done with UFOs, and do I feel they're real? Absolutely. In fact, in past lives, future lives, I report UFO experiences in both past and future lives. As far as the explanations of them, one of the things that I find very interesting, and then right now I can't prove it, but I'm a great follower, if you will, or believer, if you will, of the work of Fred Alan Wolf, who's a quantum physicist, and what he says, and he puts this in his book Parallel Universes, which is an excellent book, it's a Prentice Hall book, 1988, is that the reason why we have so many problems documenting the UFOs is again, of course, the presence of the observer phenomenon, but also he feels that, and I agree with him, it's a possibility that if the the UFOs are in a parallel universe, you see, and then they come into our, they they cross over the space time continuum, if you will, they enter into our parallel universe, then if we have one of our little jets up there chasing them at 900 miles an hour, and then all of a sudden they disappear on the spot of a dime, which is physically impossible by all laws, maybe they're going into a time warp into a parallel universe, which is why we can't follow them, and I I very much agree with that. But getting back onto the aspect of UFOs, are the UFOs? Well, I have tons of cases. I've done about seventy-five major abduction cases. If you just deal with abductions, if you deal with UFO sightings, or or just cases from past or future lives, I have thousands of them in my files, and these are from very credible patients. So I am, if anything, you could chalk me up on the plus column for UFOs.
+Okay, well, as a matter of fact, I have a lot of work done with UFOs, and do I feel they're real? Absolutely. In fact, in past lives, future lives, I report UFO experiences in both past and future lives. As far as the explanations of them, one of the things that I find very interesting, and then right now I can't prove it, but I'm a great follower, if you will, or believer, if you will, of the work of Fred Alan Wolf, who's a quantum physicist, and what he says, and he puts this in his book Parallel Universes, which is an excellent book, it's a Prentice Hall book, 1988, is that the reason why we have so many problems documenting the UFOs is again, of course, the presence of the observer phenomenon, but also he feels that, and I agree with him, it's a possibility that if the the UFOs are in a parallel universe, you see, and then they come into our, they cross over the space time continuum, if you will, they enter into our parallel universe, then if we have one of our little jets up there chasing them at 900 miles an hour, and then all of a sudden they disappear on the spot of a dime, which is physically impossible by all laws, maybe they're going into a time warp into a parallel universe, which is why we can't follow them, and I I very much agree with that. But getting back onto the aspect of UFOs, are the UFOs? Well, I have tons of cases. I've done about seventy-five major abduction cases. If you just deal with abductions, if you deal with UFO sightings, or or just cases from past or future lives, I have thousands of them in my files, and these are from very credible patients. So I am, if anything, you could chalk me up on the plus column for UFOs.
 
 [01:25:57] Art Bell:  
 All right, very interesting. East of the Rockies, you're on the air with Doctor Goldberg. Hi.
@@ -1085,7 +1085,7 @@ Very quickly.
 Have you heard anything about the recent chamber that they discovered underneath the Sphinx in Egypt?
 
 [01:33:37] Art Bell:  
-I've heard a great deal about it. All right, thank you very much. Yes, I have heard, and I heard that there was a portion of the chamber that was damaged in the recent earthquake in Egypt, by the way, that one. There's no argument about the reporting on that one. Actually, the earthquake was in Israel and damaged a portion of a chamber in in Egypt. That much I know. Back in a moment from an area near what's called Dreamland, Area 51. This is Dreamland.
+I've heard a great deal about it. All right, thank you very much. Yes, I have heard, and I heard that there was a portion of the chamber that was damaged in the recent earthquake in Egypt, by the way, that one. There's no argument about the reporting on that one. Actually, the earthquake was in Israel and damaged a portion of a chamber in Egypt. That much I know. Back in a moment from an area near what's called Dreamland, Area 51. This is Dreamland.
 
 [01:34:15] Unknown Speaker 3:  
 The coast a with our step

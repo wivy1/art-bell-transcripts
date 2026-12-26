@@ -65,7 +65,7 @@ Correct. And what happened is APTI was a nothing organization. The only thing th
 
 And yet they come in, they compete against Raytheon, one of the biggest companies in the world, and Penn State for this contract to construct HAARP, and they win the contract, which at the first phase was $25 million, and a second phase estimated at $150 million. So how does a $5 million company out of nowhere come in and grab this size government contract? The only way they can do it is if they have proprietary information of such a nature that that's what the government wants developed, and the only way they're going to get it developed is to bring these guys on board. Which were the patents? Which were the patents?
 
-And so Apti swings into the game. They get they get through. You know, they were looking for a way to generate huge amounts of power because Arco Power Technologies, mother company Arco, owns trillions of cubic feet of natural gas on the North Slope of Alaska, which most of these patents cite as the ideal location for the construction of these particular kinds of facilities. So they get the contract. They go into the first phase. They they get to the near the completion of the first phase, and E-Systems comes in and buys them out. This was June 10th, 1994, according to the New York Times article that we were able to find on the subject.
+And so Apti swings into the game. They get they get through. You know, they were looking for a way to generate huge amounts of power because Arco Power Technologies, mother company Arco, owns trillions of cubic feet of natural gas on the North Slope of Alaska, which most of these patents cite as the ideal location for the construction of these particular kinds of facilities. So they get the contract. They go into the first phase. They get to the near the completion of the first phase, and E-Systems comes in and buys them out. This was June 10th, 1994, according to the New York Times article that we were able to find on the subject.
 
 [00:07:41] Linda Moulton Howe:  
 And could you please explain E Systems?
@@ -306,7 +306,7 @@ So it's not it's not just America then. It's worldwide.
 [00:30:30] Ted Flynn:  
 That's it. You know, we tend when we leave our home in the morning, we go to our place of employment, we go to our ball field, we have our entertainments, we have our exercise, we have our routine. We can many times think that the world is basically, you know, from our home to our office and the gas station in between, it's a big world out there. There's 5.2 billion people.
 
-That basically, the moral state of the world is in the East. It's as bad as in the West. What we have lost through affluence, we have lost all sense of divinity and spirituality in the West through principally affluence. That we we think we no longer need that. The East has lost it in suffering.
+That basically, the moral state of the world is in the East. It's as bad as in the West. What we have lost through affluence, we have lost all sense of divinity and spirituality in the West through principally affluence. That we think we no longer need that. The East has lost it in suffering.
 
 So collectively, we are principally right now a lost world, and that is the reason why some of these things seem to be happening. These are the signs of the times around us.
 
@@ -391,7 +391,7 @@ And then they they wound it up with a story that I think is worth repeating. You
 Now, back to Ted Flynn. Ted, I intentionally left the pot up on the news so that you could hear it, and you must have heard roughly what I heard. If there is a, if these are end times, I just think that listening to each newscast underscores everything you've been saying. Do you feel that way?
 
 [00:42:44] Ted Flynn:  
-Absolutely. You know, the thing, you know, I'm actually in finance and marketing, was living in in Europe, former Soviet Union, Eastern Europe, over, you know, really about the last five five years, and you know, this isn't something that we, you know, woke up one day and said, listen, let's write a book on this, but we we had had a magazine that wrote about a lot of this phenomena on a quarterly basis.
+Absolutely. You know, the thing, you know, I'm actually in finance and marketing, was living in Europe, former Soviet Union, Eastern Europe, over, you know, really about the last five five years, and you know, this isn't something that we, you know, woke up one day and said, listen, let's write a book on this, but we had had a magazine that wrote about a lot of this phenomena on a quarterly basis.
 
 It was my wife's magazine. It's called Signs of the Times, and the thing that struck us most was to see the similarities of these messages, to see that this material, Waco, Texas, the the thing that I guess that cult leader was just stabbed to death, as we just heard,
 
@@ -636,7 +636,7 @@ All right, the rapture-another good subject. Ted, does Catholic theology embrace
 [01:03:18] Ted Flynn:  
 No, in fact, it's by and large. I was involved in the evangelical movement for about oh gosh, seven or eight years, somewhat in the bowels of it, through a movement here, you know, and a very non-denominational, ecumenistic ring about it here in the Washington, D.C. area, and familiar with almost all of the literature.
 
-And the rapture is actually a word that is really not used in Catholic circles at all. You know what's spoken about, and I'm not sure actually the word is in the Bible, at least that I know of. And I and I never say that you know something definitively in or out because there's a lot I don't know. But you know where two are in the field and one is taken up, and two are in the bed, and you know when one is taken up. Yes, but it's not it's not a word that is really used in in Catholic circles at all.
+And the rapture is actually a word that is really not used in Catholic circles at all. You know what's spoken about, and I'm not sure actually the word is in the Bible, at least that I know of. And I and I never say that you know something definitively in or out because there's a lot I don't know. But you know where two are in the field and one is taken up, and two are in the bed, and you know when one is taken up. Yes, but it's not it's not a word that is really used in Catholic circles at all.
 
 [01:04:11] Art Bell:  
 Okay, well let's forget the word then. We'll update it and use a Perotism, the great sucking sound in which
@@ -758,7 +758,7 @@ All right, there we are.
 [01:08:10] Ted Flynn:  
 Yeah, that's good. Actually, as a matter of fact, I had a little note on that because it can it can be a downer, and you know there is actually a very emotional side to this. That frankly, I liken to the stages of Kübler-Ross's death and dying: denial. And I think we're all in different parts of this with her five stages of death and dying: denial, anger, bargaining, depression, or acceptance. Once we realize it appears that these events are going to happen, we go through an emotional stage that is somewhat almost. If we're open and we see it, we're going to hopefully get to joyfully living this mystery. We're in a deep, deep mystery, and hopefully we're going to joyfully get to that part of acceptance.
 
-Now, how do we do it? What's the hope? The hope is we are told worldwide, and we we talk very early on on how there's unanimous messages from people from around the world. The hope is that if we're living the messages, if we're living the gospels, and it's been said by these people that there's nothing new being said that's not in scripture. These people are always quoting scriptures, and that if we're being obedient, there's absolutely nothing, nothing, nothing to fear. It is totally living joyfully in the present moment of the day, and that's very reassuring.
+Now, how do we do it? What's the hope? The hope is we are told worldwide, and we talk very early on on how there's unanimous messages from people from around the world. The hope is that if we're living the messages, if we're living the gospels, and it's been said by these people that there's nothing new being said that's not in scripture. These people are always quoting scriptures, and that if we're being obedient, there's absolutely nothing, nothing, nothing to fear. It is totally living joyfully in the present moment of the day, and that's very reassuring.
 
 [01:09:39] Art Bell:  
 Well, it is. Ted, I'm going to make you say it. How do they? The name of your book is The Thunder of Justice, and if people wanted it, how do they get it?

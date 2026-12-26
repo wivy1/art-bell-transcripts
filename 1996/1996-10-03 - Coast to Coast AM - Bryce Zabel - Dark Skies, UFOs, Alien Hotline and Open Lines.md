@@ -149,7 +149,7 @@ You? That well, last last week. Last week.
 And somebody on the internet's wondering whether you went and talked to Dr. Marcel or even Jesse Marcel before his death, and in getting any approval for the series or any help?
 
 [00:16:31] Bryce Zabel:  
-I wish that I well. The answer is no. Didn't talk to either of those people. I wish that I had been able to talk to Jesse Marcel before his death. And and you know we simply there's lots of material out about what Jesse Marcel's story was, and I've certainly read accounts of what his son has had to say. And of course, in Dark Skies, we we go one step beyond even what perhaps the theories or the accounts told. So we came up with our own interpretation of Roswell that was even you know more strikingly different than what indeed the account currently is.
+I wish that I well. The answer is no. Didn't talk to either of those people. I wish that I had been able to talk to Jesse Marcel before his death. And and you know we simply there's lots of material out about what Jesse Marcel's story was, and I've certainly read accounts of what his son has had to say. And of course, in Dark Skies, we go one step beyond even what perhaps the theories or the accounts told. So we came up with our own interpretation of Roswell that was even you know more strikingly different than what indeed the account currently is.
 
 [00:17:09] Art Bell:  
 Indeed, I've got to ask this. Sure. There, you remember back to, *Close Encounters of the Third Kind* and the warm, fuzzy little alien.
@@ -194,7 +194,7 @@ All right, stay right where you are. From the high desert on a night when green 
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:20:48] Art Bell:  
-All right, once again, here I am. Man, what a night! You wouldn't believe what's going on down here. My guest is Bryce Zabel, and it could not have been timed better for Bryce in a lot of ways. By the way, in the shameless plug file, thank you very much. News Talk 780 KOH Reno for a first wire report on this object seen by millions across the West. And I'm going to read you something that I have no, absolutely no confirmation of. We're trying to confirm it right now, and this may well be total bull. But we we have had a few indications that something has hit the ground, and I'll just read you this. This may be total bull, but I do have a return number, and we're trying to get through. So if Jason, Jason, if you're out there, unbusy your phone so we can get through. He sent this as something he got from Edwards Air Force Base in California. Tonight, three October '96 at about 20:15 hours, Edwards Air Force Base personnel witnessed a strange green flash in the northeastern section of the sky, about 25 miles from Edwards Air Force Base. Interceptors, it says, were dispatched from Edwards as well as Nellis in Nevada to that section of the state. On arrival, four pilots in F-16C aircraft saw several glowing objects on the ground. The pilots took up station around this area and proceeded to shadow it. Approximately 10 minutes later, said glowing objects left the ground at an alarming rate and moved vertically through the formation of planes, and disappeared both visually and on radar in a matter of moments. An investigation is pending. More news to follow, per release from the commanding officer at Edwards Air Force Base, California. Now, this could be absolute poppycock. Something somebody put together very quickly to take advantage of the reports that are real, of something that has streaked across the western sky and has been seen by millions. All right, back now to Bryce Zabel. Interesting developments, eh, Bryce?
+All right, once again, here I am. Man, what a night! You wouldn't believe what's going on down here. My guest is Bryce Zabel, and it could not have been timed better for Bryce in a lot of ways. By the way, in the shameless plug file, thank you very much. News Talk 780 KOH Reno for a first wire report on this object seen by millions across the West. And I'm going to read you something that I have no, absolutely no confirmation of. We're trying to confirm it right now, and this may well be total bull. But we have had a few indications that something has hit the ground, and I'll just read you this. This may be total bull, but I do have a return number, and we're trying to get through. So if Jason, Jason, if you're out there, unbusy your phone so we can get through. He sent this as something he got from Edwards Air Force Base in California. Tonight, three October '96 at about 20:15 hours, Edwards Air Force Base personnel witnessed a strange green flash in the northeastern section of the sky, about 25 miles from Edwards Air Force Base. Interceptors, it says, were dispatched from Edwards as well as Nellis in Nevada to that section of the state. On arrival, four pilots in F-16C aircraft saw several glowing objects on the ground. The pilots took up station around this area and proceeded to shadow it. Approximately 10 minutes later, said glowing objects left the ground at an alarming rate and moved vertically through the formation of planes, and disappeared both visually and on radar in a matter of moments. An investigation is pending. More news to follow, per release from the commanding officer at Edwards Air Force Base, California. Now, this could be absolute poppycock. Something somebody put together very quickly to take advantage of the reports that are real, of something that has streaked across the western sky and has been seen by millions. All right, back now to Bryce Zabel. Interesting developments, eh, Bryce?
 
 [00:23:17] Bryce Zabel:  
 It certainly is. I'm certainly curious. Although I have to ask you, who do you think this Jason character is?
@@ -284,7 +284,7 @@ All right, we did get a fax from the guy who sent this. Said it was a joke. Ha h
 Yeah, no, that's right. Not in the middle of all this, but indeed. But you know
 
 [00:28:58] Bryce Zabel:  
-What he's done though is he's actually provided a real world lesson in in just what we're up against here that I'm sure you face every day of your life, which is how do you separate the wheat from the chaff here? That's right. How do you decide who's leveling with you and how do you decide who's scamming you? Because the scams are better than ever, and there's a lot of information out there that people can read up on and then regurgitate in their own scam. And so I find it a very confusing field. I'm not telling anybody anything new by saying that, but I find it a very confusing field to really get your arms around the truth.
+What he's done though is he's actually provided a real world lesson in just what we're up against here that I'm sure you face every day of your life, which is how do you separate the wheat from the chaff here? That's right. How do you decide who's leveling with you and how do you decide who's scamming you? Because the scams are better than ever, and there's a lot of information out there that people can read up on and then regurgitate in their own scam. And so I find it a very confusing field. I'm not telling anybody anything new by saying that, but I find it a very confusing field to really get your arms around the truth.
 
 [00:29:33] Art Bell:  
 Well, as you know better than anybody, we live in a digital world, and photographs, even video, can be tampered with just exquisitely.
@@ -671,7 +671,7 @@ Now, of course, if I were to use that on the show, it would probably not rise to
 Is that really take the scene or some of the scenes with the ganglions very, very expensive to do?
 
 [00:51:36] Bryce Zabel:  
-Well, they're very time consuming because the ganglion scene that's in the pilot, for example, took the better part of two full days to shoot. Had it been a feature, I'm sure they would have shot on it for two weeks. But this is TV, and we shot for two days, and it involved puppets. It involved, you know, well, it involved different kinds of puppets. And in some cases, this stuff requires computer-generated effects and post and sound design, and and there's all kinds of little tricks you do to make it make it work. And you know that the rule of thumb in in doing these effects is that if you have to hold it together with chewing gum and baling wire for the five seconds that you need the shot, that's all that matters. It just needs to look good in that one moment.
+Well, they're very time consuming because the ganglion scene that's in the pilot, for example, took the better part of two full days to shoot. Had it been a feature, I'm sure they would have shot on it for two weeks. But this is TV, and we shot for two days, and it involved puppets. It involved, you know, well, it involved different kinds of puppets. And in some cases, this stuff requires computer-generated effects and post and sound design, and and there's all kinds of little tricks you do to make it make it work. And you know that the rule of thumb in doing these effects is that if you have to hold it together with chewing gum and baling wire for the five seconds that you need the shot, that's all that matters. It just needs to look good in that one moment.
 
 [00:52:21] Art Bell:  
 That's right.
@@ -689,7 +689,7 @@ Well, I give Brent the credit for that one. I was working on a series that was t
 Yeah, I see.
 
 [00:53:13] Bryce Zabel:  
-Okay, so in in the first episode, you saw John Loengard use it with Jesse Marcel, where it was the code word that got him inside. So it was the code word given by Bobby Kennedy.
+Okay, so in the first episode, you saw John Loengard use it with Jesse Marcel, where it was the code word that got him inside. So it was the code word given by Bobby Kennedy.
 
 [00:53:24] Art Bell:  
 That's right. Have you personally ever seen a UFO?
@@ -827,7 +827,7 @@ I'm here.
 All right, good. A lot of people want to talk to you. Listen, you you didn't mind connecting yourself to the many conspiracies surrounding JFK. When you get to the Watergate years, I presume you are not going to be able to resist a bit of Richard Nixon. Am I correct?
 
 [01:02:58] Bryce Zabel:  
-We're going to definitely get involved in in the whole Watergate affair.
+We're going to definitely get involved in the whole Watergate affair.
 
 [01:03:01] Art Bell:  
 I knew it. Yes, I knew it.
@@ -911,7 +911,7 @@ It's a it's a shocking amount that they develop every every year. First of all, 
 See, that's good. You just stopped a bunch of 18-year-olds from packing from your earlier statement.
 
 [01:08:06] Bryce Zabel:  
-Well, first of all, you know, you sort of have to get in the club to be one of the people that they want to sort of trust, you know, writing a pilot for a TV series because it's a very it's a it requires a whole list of skills that are are learned skills about what it takes to meet these crushing deadlines and to keep the thing on and the networks are investing so and sort of the studios investing so much money in in television especially our television can we can't afford to take too many chances.
+Well, first of all, you know, you sort of have to get in the club to be one of the people that they want to sort of trust, you know, writing a pilot for a TV series because it's a very it's a it requires a whole list of skills that are are learned skills about what it takes to meet these crushing deadlines and to keep the thing on and the networks are investing so and sort of the studios investing so much money in television especially our television can we can't afford to take too many chances.
 
 [01:08:35] Art Bell:  
 Yeah, can we ask about that?
@@ -935,13 +935,13 @@ Sure,
 Does your budget go up?
 
 [01:09:20] Bryce Zabel:  
-Hopefully, a little bit. Right now, we're having trouble meeting our exact budget, and we're going out a little high. And and let's face it, success is the best thing that that you can have going. I've talked to some people who are on successful shows, and basically they'll tell you off the record. Well, basically, there is no budget. We we write the script, and and they go try to shoot it, and that is clearly not what's happening with us right now. We have a healthy budget for a one-hour drama, but we are hardly unlimited. And and you know, once you get on the air, people are. I mean, we have an accountant who's literally got an office in our building, and his job is to worry to worry about things.
+Hopefully, a little bit. Right now, we're having trouble meeting our exact budget, and we're going out a little high. And and let's face it, success is the best thing that that you can have going. I've talked to some people who are on successful shows, and basically they'll tell you off the record. Well, basically, there is no budget. We write the script, and and they go try to shoot it, and that is clearly not what's happening with us right now. We have a healthy budget for a one-hour drama, but we are hardly unlimited. And and you know, once you get on the air, people are. I mean, we have an accountant who's literally got an office in our building, and his job is to worry to worry about things.
 
 [01:10:02] Art Bell:  
 Hey, listen. You mentioned you worked on the Superman thing. Sure. Any reaction to the recent news that Superman is marrying Lois Lane? Is that a mistake?
 
 [01:10:13] Bryce Zabel:  
-Well, you know, in in the world of television, there is a sort of a phrase that you you you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent in the comic books have had for over 60 years. Exactly. Is it a mistake? I don't think it's a mistake because you have to grow or die in this business, and and they're simply doing with their characters what I think that we've, you know, are we're planning to do, which is to let people grow up and change. And Superman, by the way, is no longer quite the character that all of us grew up with. I mean, he's got long hair now, and he gets angry, and he you know he has a whole lot of human like foibles for an alien from Krypton.
+Well, you know, in the world of television, there is a sort of a phrase that you you you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent in the comic books have had for over 60 years. Exactly. Is it a mistake? I don't think it's a mistake because you have to grow or die in this business, and and they're simply doing with their characters what I think that we've, you know, are we're planning to do, which is to let people grow up and change. And Superman, by the way, is no longer quite the character that all of us grew up with. I mean, he's got long hair now, and he gets angry, and he you know he has a whole lot of human like foibles for an alien from Krypton.
 
 [01:11:03] Art Bell:  
 I mean, domestic abuse for Lois would be a horror.
@@ -1610,7 +1610,7 @@ Well, I'll take I'll take them wherever I can get them, and I'll probably use so
 What happens when Dark Skies gets to Vietnam?
 
 [01:47:27] Bryce Zabel:  
-We are getting to Vietnam in in about eight weeks, and it's the episode is called White Rabbit, and it will deal with the real truth behind the Gulf of Tonkin incident. And we'll be doing our kind of our version of Apocalypse Now.
+We are getting to Vietnam in about eight weeks, and it's the episode is called White Rabbit, and it will deal with the real truth behind the Gulf of Tonkin incident. And we'll be doing our kind of our version of Apocalypse Now.
 
 [01:47:44] Art Bell:  
 Oh, excellent! All right, West of the Rockies, you're on the air with Bryce Zabel. Hi.
@@ -1718,7 +1718,7 @@ Going back to the original sin, I think it's entirely consistent. The cover up. 
 That's right.
 
 [01:51:12] Bryce Zabel:  
-Now you're facing a cold war that, if it gets hot, could lead to nuclear Armageddon. And in the middle of this little stew, a flying saucer crashes in the New Mexico desert, and you don't know how it got there, and you don't know what it's capable of, and you don't have a lot of answers. You're probably going to keep that to yourself. So I understand why they they went down the road of cover up. Now, your question about if I was on Majestic Twelve now, would I tell Clinton? I guess the answer is I guess I'm not the kind of guy they'd put on Majestic Twelve. But
+Now you're facing a cold war that, if it gets hot, could lead to nuclear Armageddon. And in the middle of this little stew, a flying saucer crashes in the New Mexico desert, and you don't know how it got there, and you don't know what it's capable of, and you don't have a lot of answers. You're probably going to keep that to yourself. So I understand why they went down the road of cover up. Now, your question about if I was on Majestic Twelve now, would I tell Clinton? I guess the answer is I guess I'm not the kind of guy they'd put on Majestic Twelve. But
 
 [01:51:44] Art Bell:  
 That's an evasion.
@@ -1745,7 +1745,7 @@ Yes
 Of the real situation. So I think we are dramatic proof that of the negation of that.
 
 [01:52:54] Art Bell:  
-Well, in in one sense certainly that's true, and I think most people understand it is a TV show, but there are a lot of you know true believers out there that are somewhat offended at what it's psychologically doing to the American people. In other words, if we are being prepared for contact, surely that thing yanked from that guy's brain isn't isn't help anybody to walk up to the nearest spaceship, but you're saying they shouldn't.
+Well, in one sense certainly that's true, and I think most people understand it is a TV show, but there are a lot of you know true believers out there that are somewhat offended at what it's psychologically doing to the American people. In other words, if we are being prepared for contact, surely that thing yanked from that guy's brain isn't isn't help anybody to walk up to the nearest spaceship, but you're saying they shouldn't.
 
 [01:53:19] Bryce Zabel:  
 Well, yeah, I think. Well, let me put it this way: I, I wish I, if there, maybe there are some people in this country who absolutely know the " quote unquote" truth. I don't know any of them, and I'm certainly not one of them. So I can't really speak for exactly what the truth is, but I, I think we should, and because of that, I think we should proceed with caution, no matter what we're doing. But in terms of, you know, a lot of people talk about the rollout of this information. You bet. Let's assume that there is a rollout that is being, you know, postured for. First of all, I'm not part of it. I'm just a guy doing a TV show. But to the extent that there is a rollout, this is just a you know another part of the cultural landscape that the that rollout will have to deal with.
@@ -1820,7 +1820,7 @@ You'll post it on your web page.
 Of course, I will. Thank you. And Dark Skies has a web page, doesn't it?
 
 [01:55:21] Bryce Zabel:  
-Yes, we do. We we have several unofficial ones, and we have the the official NBC one. And by the way, for those people who are computer literate in your audience, which I assume is most of them, look for something called the Dark Sight. Which, as soon as the funding comes through, I have seen the prototype for it. It will not say anything about a TV show, but it will allow you to go into Majestic Twelve and become an analyst of UFOs.
+Yes, we do. We have several unofficial ones, and we have the the official NBC one. And by the way, for those people who are computer literate in your audience, which I assume is most of them, look for something called the Dark Sight. Which, as soon as the funding comes through, I have seen the prototype for it. It will not say anything about a TV show, but it will allow you to go into Majestic Twelve and become an analyst of UFOs.
 
 [01:55:47] Art Bell:  
 Oh my!
@@ -2099,7 +2099,7 @@ Hey, how's it going?
 Fine.
 
 [02:11:17] Caller 21 (John):  
-Fine. Yeah, we we had a green light here about a week ago, like that-a big flash.
+Fine. Yeah, we had a green light here about a week ago, like that-a big flash.
 
 [02:11:21] Art Bell:  
 Oh.
@@ -2762,7 +2762,7 @@ And I was watching a set of procedures on Nova, where they had the same thing wh
 In what crash is that, sir?
 
 [02:34:43] Caller 31 (Tim):  
-That was in a South America crash, where the pilot was adjusting through a computer animation. They were adjusting to the on the flight, the plane actually was in in mid air, and of course, and and it was dark, and he couldn't he didn't know where he was, so he tried he tried to adjust.
+That was in a South America crash, where the pilot was adjusting through a computer animation. They were adjusting to the on the flight, the plane actually was in mid air, and of course, and and it was dark, and he couldn't he didn't know where he was, so he tried he tried to adjust.
 
 [02:35:03] Art Bell:  
 Well, let me repeat: they have on a 757 aircraft redundant navigational systems.

@@ -2441,7 +2441,7 @@ more or less. Yeah, I mean there are various changes in the individual territori
 Okay, it's my understanding that you have promised the camera person, the person who took this, uh, film, anonymity. Is that correct?
 
 [02:24:05] Ray Santilli:  
-Yeah, um, it was a situation where we could only acquire the film by agreeing to certain terms and conditions. And you know, as much as you know, I understand the frustration of many people that have a love for the subject. You know, obviously they they want to know who the cameraman is and they want to know you know exactly his details and and so forth. It's very difficult when you know the agreement we reached with him was to really respect and guarantee his privacy.
+Yeah, um, it was a situation where we could only acquire the film by agreeing to certain terms and conditions. And you know, as much as you know, I understand the frustration of many people that have a love for the subject. You know, obviously they want to know who the cameraman is and they want to know you know exactly his details and and so forth. It's very difficult when you know the agreement we reached with him was to really respect and guarantee his privacy.
 
 [02:24:38] Art Bell:  
 All right. Well, we, we heard that he was about or in his 80s.
@@ -2541,7 +2541,7 @@ That's right. So there there are many things about the creature that are strange
 Yes,
 
 [02:32:15] Ray Santilli:  
-And it doesn't help, you know, because what's been happening in in each instance, every time, you know, we we bring in these professionals to look at it, and they'll give their best opinion. They're generally driven mad by some of the UFO community afterwards, and they find themselves having to step backwards from you know what the position they would probably like to take. But you know, I understand that you know it's a heated subject. It is highly controversial, but you know, Kodak have come back to us and they've said that as far as they're concerned, the film is manufactured in 1927, 47, or 67. Unfortunately, they they repeated the code cycles every 20 years, but you know that's as close as they can get. And you know we're doing a chemical analysis on on one frame to you know to pinpoint the year. But
+And it doesn't help, you know, because what's been happening in each instance, every time, you know, we bring in these professionals to look at it, and they'll give their best opinion. They're generally driven mad by some of the UFO community afterwards, and they find themselves having to step backwards from you know what the position they would probably like to take. But you know, I understand that you know it's a heated subject. It is highly controversial, but you know, Kodak have come back to us and they've said that as far as they're concerned, the film is manufactured in 1927, 47, or 67. Unfortunately, they they repeated the code cycles every 20 years, but you know that's as close as they can get. And you know we're doing a chemical analysis on on one frame to you know to pinpoint the year. But
 
 [02:32:58] Art Bell:  
 Okay, okay, that's very important. Now I had not heard that before. Kodak has now come back and said the film was manufactured in 27, 47, or 60. Yeah,
@@ -3376,7 +3376,7 @@ No, they don't.
 Well, in many ways, yes. I mean,
 
 [03:14:55] Art Bell:  
-Well, look, in in many ways, yes, I agree with that.
+Well, look, in many ways, yes, I agree with that.
 
 [03:14:57] Caller 46:  
 And I also don't want to interrupt myself.

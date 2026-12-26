@@ -206,7 +206,7 @@ Something coming. But that sums it up. Ah, I mean, sums up our mentality. And yo
 What kind of quickening is going on?
 
 [00:22:29] Malachi Martin:  
-Yes, there is a thing going on, and it cannot be laughed at. I remember Freud in 1938 publishing a statement in Vienna. I followed it because my daddy was a doctor, and I was a young man of 17, but I was engrossed in studies like this. And he's saying that why is it? He said it at one of these psychoanalytic meetings that was held in in Vienna, just pre-war Vienna. And by that time, Vienna was under the grip of Hitler with the Anschluss, and the Nazis. Why is it? He said that a majority of you, addressing his his fellow psychiatrists, are reporting that a vast majority of your patients are tortured by dreams of barbed wire and bloody bodies. Why? Why now? And of course, they knew nothing about the horrible things that were going to be transpire for the next five or six years. But there is a, and it does go back to something which was true about Carl Jung. I don't like Carl Jung at all. I don't like his personal life, and I don't like his theories. But he did talk about this sort of universal consciousness.
+Yes, there is a thing going on, and it cannot be laughed at. I remember Freud in 1938 publishing a statement in Vienna. I followed it because my daddy was a doctor, and I was a young man of 17, but I was engrossed in studies like this. And he's saying that why is it? He said it at one of these psychoanalytic meetings that was held in Vienna, just pre-war Vienna. And by that time, Vienna was under the grip of Hitler with the Anschluss, and the Nazis. Why is it? He said that a majority of you, addressing his his fellow psychiatrists, are reporting that a vast majority of your patients are tortured by dreams of barbed wire and bloody bodies. Why? Why now? And of course, they knew nothing about the horrible things that were going to be transpire for the next five or six years. But there is a, and it does go back to something which was true about Carl Jung. I don't like Carl Jung at all. I don't like his personal life, and I don't like his theories. But he did talk about this sort of universal consciousness.
 
 [00:23:38] Art Bell:  
 Yes.
@@ -242,7 +242,7 @@ Actually, you know, and you've got a source of information that most people have
 Yes, sir.
 
 [00:26:05] Malachi Martin:  
-That the change is in our spirit. There's a change being operated, and sometimes we like the result, and sometimes we don't like it, but we know it's in spirit. And by spirit, we mean something other than my flesh, the skin on my hand, and the color of my face, and the length of my hair, and the timbre of my voice, and the look in my eye, and the way I walk and what I do. There's something else. We we are something else. We are a soul. We are a spirit, and that is being molded. Really, really.
+That the change is in our spirit. There's a change being operated, and sometimes we like the result, and sometimes we don't like it, but we know it's in spirit. And by spirit, we mean something other than my flesh, the skin on my hand, and the color of my face, and the length of my hair, and the timbre of my voice, and the look in my eye, and the way I walk and what I do. There's something else. We are something else. We are a soul. We are a spirit, and that is being molded. Really, really.
 
 [00:26:39] Art Bell:  
 Well, I certainly believe that. I wonder if I can ask you a sensitive question.
@@ -382,7 +382,7 @@ I'd like to share some of my own experiences about the area of remote viewing an
 Yes.
 
 [00:38:59] Edward A. Dames:  
-I me give you just a little background about myself as a military officer, and later on, if you have any questions about my religious background, we can get into that. But I was both the operations and the training officer for these techniques that are referred to as remote viewing. My company refers to them as technical remote viewing, which are a very precise way of extracting details about a target, a person, place, thing, or event. And I essentially civilianized the company. I took the best members of the military team and now employ them as consultants in my company, and I teach civilians how to do this. And so it's now my vocation. We work as a team against very significant types of targets. For instance, the FBI's Unabomber or the TWA Flight 800 disaster, to attempt to pinpoint the locations of people and things. In that regard, when these techniques were first used within the Pentagon, they were construed by many senior officers to be associated with the occult, as you might guess, and probably have heard about. My mentor lives in in New York City, Ingo Swann, and you may or may not have ever met him.
+I me give you just a little background about myself as a military officer, and later on, if you have any questions about my religious background, we can get into that. But I was both the operations and the training officer for these techniques that are referred to as remote viewing. My company refers to them as technical remote viewing, which are a very precise way of extracting details about a target, a person, place, thing, or event. And I essentially civilianized the company. I took the best members of the military team and now employ them as consultants in my company, and I teach civilians how to do this. And so it's now my vocation. We work as a team against very significant types of targets. For instance, the FBI's Unabomber or the TWA Flight 800 disaster, to attempt to pinpoint the locations of people and things. In that regard, when these techniques were first used within the Pentagon, they were construed by many senior officers to be associated with the occult, as you might guess, and probably have heard about. My mentor lives in New York City, Ingo Swann, and you may or may not have ever met him.
 
 [00:40:25] Malachi Martin:  
 No, nothing, but I've heard about.
@@ -625,7 +625,7 @@ An officer to a remote location, there were instances where in navigating that m
 I would say
 
 [01:03:45] Edward A. Dames:  
-So. The others of us in the unit. And so, we settled on to these mind techniques rather than mind-body techniques. They became, indeed, when used correctly, and they they became almost a library card to essentially just an endless amount of information. One can do with that information what one chooses to do, act in any way one chooses to do upon the information. But nevertheless, it's there to be downloaded. Sometimes, as in the case of at least one of my former students, and in the case of a another army officer who has recently author of the book. These people started to lean towards association with the very entities that they discovered in the Middle Plateau, and so it became a qu. They began to engage in what one could term a quasi channeling behavior.
+So. The others of us in the unit. And so, we settled on to these mind techniques rather than mind-body techniques. They became, indeed, when used correctly, and they became almost a library card to essentially just an endless amount of information. One can do with that information what one chooses to do, act in any way one chooses to do upon the information. But nevertheless, it's there to be downloaded. Sometimes, as in the case of at least one of my former students, and in the case of a another army officer who has recently author of the book. These people started to lean towards association with the very entities that they discovered in the Middle Plateau, and so it became a qu. They began to engage in what one could term a quasi channeling behavior.
 
 [01:04:49] Unknown Speaker 3:  
 Huh.
@@ -745,7 +745,7 @@ Yes, yes. That's essentially that. That was enlightenment. You still have that d
 Oh, absolutely.
 
 [01:12:14] Malachi Martin:  
-Well, see, that's the now. I only wanted to use a thing which I've talked about before, which I can never put exactly. It is the supernatural. The supernatural is the, by essence, in in the Christian tradition and in the Jewish tradition too. But since I'm a Christian, I better speak authoritatively only about that. This idea of the supernatural is is disturbing in one sense, but consoling in another sense, because the Christian idea is that the supernatural itself is totally alien to human nature, but has come to human nature to elevate it and therefore to protect it in this in this field, especially in this field, but in the normal field of human behavior too. But that is alien to it in the sense that I myself cannot, of myself, just with my human powers, attain the wisdom I need in order to avoid collision and damage and and harm. That's the idea of the supernatural in Christianity.
+Well, see, that's the now. I only wanted to use a thing which I've talked about before, which I can never put exactly. It is the supernatural. The supernatural is the, by essence, in the Christian tradition and in the Jewish tradition too. But since I'm a Christian, I better speak authoritatively only about that. This idea of the supernatural is is disturbing in one sense, but consoling in another sense, because the Christian idea is that the supernatural itself is totally alien to human nature, but has come to human nature to elevate it and therefore to protect it in this in this field, especially in this field, but in the normal field of human behavior too. But that is alien to it in the sense that I myself cannot, of myself, just with my human powers, attain the wisdom I need in order to avoid collision and damage and and harm. That's the idea of the supernatural in Christianity.
 
 [01:13:20] Art Bell:  
 Doctor, may I ask you this?
@@ -934,7 +934,7 @@ May. I see.
 The pressure on him is very big. Now, by the way, the pressure is big because it comes not merely from his own people, his own colleagues, as it were, bishops and cardinals. It comes from very powerful organisations who share the same opinion as those colleagues, or the colleagues share the same opinion. For instance, there's no doubt about it that the thinking of the World Wildlife Fund in this matter, beginning with Prince Philip of Edinburgh and going down along, or of the Ford Foundation, the Rockefeller Foundation, the Pew and Drapeau funds, they all think the same thing. They're all very keen on controlling the population, and they agree with those who would like to see a change of pope. And everybody acknowledges the pope's achievements and his work for peace and his compassion. we all know that. But they say we need a younger man now. The book is about that and about the pressures on John Paul.
 
 [01:30:51] Art Bell:  
-Well, I would like to get your views on it. And to start with, let me ask you: I have no idea such a document existed. Would it not, in a way, for him to hold on in in a way past the point where this document would have taken effect had it been signed? For him to hold on and then sign it at the very end, would that not be, in in essence, morally wrong if not sinful?
+Well, I would like to get your views on it. And to start with, let me ask you: I have no idea such a document existed. Would it not, in a way, for him to hold on in a way past the point where this document would have taken effect had it been signed? For him to hold on and then sign it at the very end, would that not be, in essence, morally wrong if not sinful?
 
 [01:31:17] Malachi Martin:  
 Well, it would be at least put it like this: because I must have some reverence for Imagination, you understand that it would be reprehensible.
@@ -1030,7 +1030,7 @@ Well, blockage-you see, the difficulty is this: that here's a Catholic difficult
 Yes,
 
 [01:36:52] Malachi Martin:  
-That means that I have a contraceptive mentality, because the Catholic ideal is to be within the limits of nature and the dictates of nature to be open to what God sends. Now, for instance, God does send me the power of walking on a precipice and falling down 300 feet to my death on the rocks below if I don't tempt God by doing that because I may lose my balance. But the point I'm making is that He does give us the power of not coming together with my wife, say, when she is in a fertile period if she has regular menstays, by the way, that's another problem altogether. And many people try to apply the Catholic natural family planning and find out that she she was irregular and therefore they conceived nine in one family. They conceived six children already.
+That means that I have a contraceptive mentality, because the Catholic ideal is to be within the limits of nature and the dictates of nature to be open to what God sends. Now, for instance, God does send me the power of walking on a precipice and falling down 300 feet to my death on the rocks below if I don't tempt God by doing that because I may lose my balance. But the point I'm making is that He does give us the power of not coming together with my wife, say, when she is in a fertile period if she has regular menstays, by the way, that's another problem altogether. And many people try to apply the Catholic natural family planning and find out that she was irregular and therefore they conceived nine in one family. They conceived six children already.
 
 [01:37:45] Art Bell:  
 It is nevertheless, though, still a sort of a blockage, isn't it? It is mentally
@@ -1144,7 +1144,7 @@ Please do. The battle with the flesh stopped from the last nail is put in your c
 I'm sure that's correct.
 
 [01:44:07] Malachi Martin:  
-Yeah, I know it. I know it that way. Now, difficulty or easement in this matter is on the one hand subjective and on the other hand objective. It's subjective in the sense that a lot goes into it: your early background, your nature, your character, the examples you've had around you, your early habits, the way you're trained. For instance, let me tell you this much: that in Ireland of my day, I became a Jesuit at the age of 18. I never dated anybody. I never went to a dance in my life. We had no such thing as co-education at all. We had separation of the sexes, and it was we didn't look on it as separation of the sexes. It was the natural way we all behaved. It was the ambient in which we lived. We had parties at Christmas and Easter and birthdays in which we all were present, male and female, the young boys and young girls. But there was a regimentation or a rule of life then, which governed everything: the clothes you wore, and the way you looked, and the way you touched. And of course, we were naughty at times. There's no doubt about that. And there was masturbation, of course. There was mutual petting when our parents weren't looking, and things like that. But nothing grave, and nothing sustained, and certainly nothing permanent at all. It was a different thing completely. Now, has it been easy? Oh, as I'm 76, you know, and I must tell you that the early part of my life there were struggles. There's no doubt about that. Thank God they ended as they did. About the age of sixty-five or seventy, things cleared up in the sense that it became easier to be reflective about it. Not because I lost interest in in in in the male and female aspects of life, but because other things came in that fascinated me more readily. And
+Yeah, I know it. I know it that way. Now, difficulty or easement in this matter is on the one hand subjective and on the other hand objective. It's subjective in the sense that a lot goes into it: your early background, your nature, your character, the examples you've had around you, your early habits, the way you're trained. For instance, let me tell you this much: that in Ireland of my day, I became a Jesuit at the age of 18. I never dated anybody. I never went to a dance in my life. We had no such thing as co-education at all. We had separation of the sexes, and it was we didn't look on it as separation of the sexes. It was the natural way we all behaved. It was the ambient in which we lived. We had parties at Christmas and Easter and birthdays in which we all were present, male and female, the young boys and young girls. But there was a regimentation or a rule of life then, which governed everything: the clothes you wore, and the way you looked, and the way you touched. And of course, we were naughty at times. There's no doubt about that. And there was masturbation, of course. There was mutual petting when our parents weren't looking, and things like that. But nothing grave, and nothing sustained, and certainly nothing permanent at all. It was a different thing completely. Now, has it been easy? Oh, as I'm 76, you know, and I must tell you that the early part of my life there were struggles. There's no doubt about that. Thank God they ended as they did. About the age of sixty-five or seventy, things cleared up in the sense that it became easier to be reflective about it. Not because I lost interest in the male and female aspects of life, but because other things came in that fascinated me more readily. And
 
 [01:46:09] Art Bell:  
 You, nevertheless, remember the days of struggle.
@@ -1168,7 +1168,7 @@ Well, I'll tell you, if life goes on as it's going at the present moment. I do n
 Rome doesn't take a lot of polls, does it?
 
 [01:47:18] Malachi Martin:  
-Well, actually, Rome does, but pretends it doesn't. I see. Yes, they take polls. They've got a man in in in in Washington, the Pope's man, Cacciavillan is his name. is is an archbishop, and he is continually taking polls on all these questions.
+Well, actually, Rome does, but pretends it doesn't. I see. Yes, they take polls. They've got a man in Washington, the Pope's man, Cacciavillan is his name. is is an archbishop, and he is continually taking polls on all these questions.
 
 [01:47:35] Art Bell:  
 Really, Rome's pollster.
@@ -1236,7 +1236,7 @@ We have to adapt it for the female body, and this applies to the whole gamut of 
 No, it really, it really is true. If you look at the budgets allocated for study of problems, disproportionately they're allocated to men.
 
 [01:55:14] Malachi Martin:  
-You're right there, and then there's now a big push to to get a study of breast cancer, and but it's mainly women pushing it. It wasn't done by the academic community, so there has been injustice there. And then there's no doubt about it in in in in finance and in industry, and in the armed forces, and in general in public life, women were given second place in that sense. They were considered to be the weaker vessel, and just their proper place was at home, having babies and cooking and taking care of the house and the family. Now, there's nothing wrong with all that. The only thing was that the time came when women were needed in the workforce, and when women felt they should go into the workforce. There's a different force blowing today, and it has also entered into the church. And there's the difficulty. Now, there are some women, just a few, very highly placed in the Vatican as regards decision making, and between you and me and the Holy Spirit, I ask if I want something from John Paul II, and at times I've wanted something for other people. Obviously,
+You're right there, and then there's now a big push to to get a study of breast cancer, and but it's mainly women pushing it. It wasn't done by the academic community, so there has been injustice there. And then there's no doubt about it in finance and in industry, and in the armed forces, and in general in public life, women were given second place in that sense. They were considered to be the weaker vessel, and just their proper place was at home, having babies and cooking and taking care of the house and the family. Now, there's nothing wrong with all that. The only thing was that the time came when women were needed in the workforce, and when women felt they should go into the workforce. There's a different force blowing today, and it has also entered into the church. And there's the difficulty. Now, there are some women, just a few, very highly placed in the Vatican as regards decision making, and between you and me and the Holy Spirit, I ask if I want something from John Paul II, and at times I've wanted something for other people. Obviously,
 
 [01:56:22] Art Bell:  
 Yes.
@@ -1701,7 +1701,7 @@ And then.
 Not in our
 
 [02:20:06] Art Bell:  
-Galaxy. If if yes, and we we must presume that that life may have a technology that one day may allow them to come and see us.
+Galaxy. If if yes, and we must presume that that life may have a technology that one day may allow them to come and see us.
 
 [02:20:15] Malachi Martin:  
 Absolutely. And by the way, listen. You and I know, we all know, but we don't know much more than that. We do know that we have exhausted the means of energy. We have fossil fuel, and we have got nuclear energy. It's a
@@ -1985,7 +1985,7 @@ And he obviously was smitten deeply with a deep love of her. He was a Republican
 Was
 
 [02:28:27] Malachi Martin:  
-A very active Republican in in his native country.
+A very active Republican in his native country.
 
 [02:28:32] Caller 6:  
 Yeah, it was a pretty great book. Book I just recently checked it out.
@@ -2516,7 +2516,7 @@ It doesn't mean there couldn't be two more popes, three more popes in between. B
 Ah ha.
 
 [02:44:59] Malachi Martin:  
-We don't know in between, unfortunately. That's the terrible thing about oracles and predictions, that they they tell you a lot, but they leave you puzzled.
+We don't know in between, unfortunately. That's the terrible thing about oracles and predictions, that they tell you a lot, but they leave you puzzled.
 
 [02:45:08] Caller 14 (Joan):  
 Now, can I get a copy of those anywhere, Doctor?
@@ -2627,7 +2627,7 @@ It would of course. Although that's a long way away to judge by the Orthodox. Th
 But
 
 [02:49:36] Malachi Martin:  
-The present pope is always is almost grumbling with them in the good sense of the word. But they they sort of walk by them. They sort of say, Oh no, you've got to change everything. We don't care about the papacy. It's quite a distance away. Unless unless keeping our eyes in the skies, we see the sign and and the Queen of Heaven comes. It's you know at that stage at the age of 81 and my age of 76, we shouldn't really care about it, John, because I think that it it will be after our time, darling. We'll be playing hop to looking down.
+The present pope is always is almost grumbling with them in the good sense of the word. But they sort of walk by them. They sort of say, Oh no, you've got to change everything. We don't care about the papacy. It's quite a distance away. Unless unless keeping our eyes in the skies, we see the sign and and the Queen of Heaven comes. It's you know at that stage at the age of 81 and my age of 76, we shouldn't really care about it, John, because I think that it it will be after our time, darling. We'll be playing hop to looking down.
 
 [02:50:11] Caller 14 (Joan):  
 I hope,
@@ -2851,7 +2851,7 @@ Well, nobody can, but it's this. It is. It's not a warning, really.
 No.
 
 [02:56:15] Malachi Martin:  
-It's there's no English word for it, but it's putting on notice. You know when you say I'll put you on notice that your rent will be have to be paid by Monday or something to put it to somebody on notice. That's what it means by the warning. It's avertimiento in in Spanish and Italian to avert, to alert, to put on notice.
+It's there's no English word for it, but it's putting on notice. You know when you say I'll put you on notice that your rent will be have to be paid by Monday or something to put it to somebody on notice. That's what it means by the warning. It's avertimiento in Spanish and Italian to avert, to alert, to put on notice.
 
 [02:56:35] Caller 16 (Eugenia):  
 Oh.
@@ -3010,7 +3010,7 @@ It is. That my point always, Art, is to say that don't speak about the coming ne
 It is here. If it's money, if it's if it's finances, it's here now, and the political changes will follow on.
 
 [03:01:49] Malachi Martin:  
-They will, and the pressure now is not from below. You see, up to this in our century and previous, the pressure was from below, from nations rising up in revolutions and in in popular uprisings. The pressure now is from on top, from those who guide the finances and say, look, in order to manage this financial system, which is now globalist and manages every country's finances, in order to do that, we have to have certain rules, nation state, nation states, and the idea of nationalist governments and local parliaments. That's all got to be diminished. We're going to have regional authorities,
+They will, and the pressure now is not from below. You see, up to this in our century and previous, the pressure was from below, from nations rising up in revolutions and in popular uprisings. The pressure now is from on top, from those who guide the finances and say, look, in order to manage this financial system, which is now globalist and manages every country's finances, in order to do that, we have to have certain rules, nation state, nation states, and the idea of nationalist governments and local parliaments. That's all got to be diminished. We're going to have regional authorities,
 
 [03:02:24] Art Bell:  
 And then ultimately global.

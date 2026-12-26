@@ -212,7 +212,7 @@ Stealing them all, and then went up to Broward County and stole them all. Went u
 Well, what what did you do? Walk in like the burglars at Watergate and rifle drawers and safes, or how'd you get them?
 
 [00:16:50] James Collier:  
-We did that in in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the organized crime bureau, and the and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
+We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the organized crime bureau, and the and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
 
 [00:17:43] Art Bell:  
 And
@@ -323,7 +323,7 @@ The hair stood up on the back of my neck. I showed it to Kenneth, and then I hea
 Really.
 
 [00:22:22] James Collier:  
-And and then the they shipped all the voting machines out of town in in 1973, refitted them with a device called the Printomatic. Now, what I'm about to tell you is being used in one in 30% of the country right now.
+And and then the they shipped all the voting machines out of town in 1973, refitted them with a device called the Printomatic. Now, what I'm about to tell you is being used in one in 30% of the country right now.
 
 [00:22:38] Art Bell:  
 Okay.
@@ -473,7 +473,7 @@ All right, now let's get up one more step here to 1982, when the Republican Nati
 Right.
 
 [00:30:37] James Collier:  
-So we were told that the League of Women Voters were up in this bunker-like building in Dade County, called the data processing center out on Krome Road for you guys listening down there, and it's in the in the middle of the Everglades. Nobody could get out there, and that they these they were punching thousands of holes in the vote card. So we got a video camera and we followed the vote card from seven o'clock at night down to where it got counted, and it's no longer counted in the precinct. They they take them out of there now. The vote card, this is the computer ballot across America. Now, what I'm telling you, I want to find if anyone can refute this. Call up Art and say, yeah, it's not true in my area. The computer ballot goes home to precinct captains' homes anywhere up to two weeks ahead of the election. Your vote is in some private partisan citizen's hand. Not only that, duplicate copies are given to them. So, let's say they have a thousand ballots; they're given two thousand ballots.
+So we were told that the League of Women Voters were up in this bunker-like building in Dade County, called the data processing center out on Krome Road for you guys listening down there, and it's in the in the middle of the Everglades. Nobody could get out there, and that they these they were punching thousands of holes in the vote card. So we got a video camera and we followed the vote card from seven o'clock at night down to where it got counted, and it's no longer counted in the precinct. They take them out of there now. The vote card, this is the computer ballot across America. Now, what I'm telling you, I want to find if anyone can refute this. Call up Art and say, yeah, it's not true in my area. The computer ballot goes home to precinct captains' homes anywhere up to two weeks ahead of the election. Your vote is in some private partisan citizen's hand. Not only that, duplicate copies are given to them. So, let's say they have a thousand ballots; they're given two thousand ballots.
 
 [00:31:44] Art Bell:  
 Why?
@@ -792,7 +792,7 @@ And
 [00:51:31] James Collier:  
 Then when you call up the election supervisors in any county in Iowa, and you can do this, anybody listening, and say, " How'd you get the numbers?" They said, " Well, the media gave them to us, and that they whatever the media said is what got recorded, And that was NES, the network pool. Now Buchanan goes to New Hampshire, and we have a story in the book about how Bush rigged the New Hampshire primary to beat Dole in '88, and how Sununu was the beneficiary of that.
 
-Anyway, they they run an ad in the New Hampshire newspaper, the Manchester paper, and if you go to Pat Buchanan's page on the internet, you'll see this ad that I'm talking about, and it says, " We've read Votescam." Now I didn't know they were going to do that. They said, " We've read Votescam, and we know you rig elections. Don't do it this time." Full page, and so Buchanan wins. Now the media the next day says it's the last one Pat's ever going to win. You know the moment the momentum in '88 carried the wimp Bush all the way. He loses his wimp status and goes all the way on momentum. But Buchanan's the first guy who has no momentum after winning, so they cream him on all the the Super Tuesdays after that across the country, every primary, and 51% and 62% schematically across the country. And that's another thing to watch for in these elections. You'll see at seven oh one when Brokaw, Rather and Jennings come on and give you the numbers based on a phony exit poll in the East. Those numbers will not change all night. Anyway,
+Anyway, they run an ad in the New Hampshire newspaper, the Manchester paper, and if you go to Pat Buchanan's page on the internet, you'll see this ad that I'm talking about, and it says, " We've read Votescam." Now I didn't know they were going to do that. They said, " We've read Votescam, and we know you rig elections. Don't do it this time." Full page, and so Buchanan wins. Now the media the next day says it's the last one Pat's ever going to win. You know the moment the momentum in '88 carried the wimp Bush all the way. He loses his wimp status and goes all the way on momentum. But Buchanan's the first guy who has no momentum after winning, so they cream him on all the the Super Tuesdays after that across the country, every primary, and 51% and 62% schematically across the country. And that's another thing to watch for in these elections. You'll see at seven oh one when Brokaw, Rather and Jennings come on and give you the numbers based on a phony exit poll in the East. Those numbers will not change all night. Anyway,
 
 [00:53:14] Art Bell:  
 It is true. They do seem to stay roughly the
@@ -862,7 +862,7 @@ Talks to this man.
 All right.
 
 [00:58:00] Caller 1 (Tom):  
-Our video, our video is is got a lot more interest, a lot of interesting things also. But I want to bring up something out, Mr. Bell, that in in Nevada they're doing something new. They're installing what they call a all electronic voting machine. Yes, I'm aware. Pacific.
+Our video, our video is is got a lot more interest, a lot of interesting things also. But I want to bring up something out, Mr. Bell, that in Nevada they're doing something new. They're installing what they call a all electronic voting machine. Yes, I'm aware. Pacific.
 
 [00:58:14] Art Bell:  
 Yeah, I know about it.
@@ -1246,7 +1246,7 @@ That's what I thought
 Too. It seems ridiculous that there's not a judge anywhere who would, who's not corrupt. That there's not a reporter anywhere that's not in on the scam. I
 
 [01:13:57] James Collier:  
-Guarantee. How do you vote in in that county? And what kind of equipment?
+Guarantee. How do you vote in that county? And what kind of equipment?
 
 [01:14:01] Caller 7:  
 I honestly can't tell you, because I just moved into the county.
@@ -1789,7 +1789,7 @@ As fast as the American public wakes up. I mean, I just got on Art Bell's show. 
 That brings my next question: You wonder why the militias are all pissed off?
 
 [01:30:22] James Collier:  
-They are because every one of them knows that there's the what it's the ballot box, the something box, and then the bullet box. That's what they they know they cannot get redress of grievances at the ballot box. And I've tried to talk to Bo Gritz and say, you know, ballots, not bullets, but he won't talk to me. You know, there's too much agenda out there. Well, people are getting rich, getting powerful off of agenda
+They are because every one of them knows that there's the what it's the ballot box, the something box, and then the bullet box. That's what they know they cannot get redress of grievances at the ballot box. And I've tried to talk to Bo Gritz and say, you know, ballots, not bullets, but he won't talk to me. You know, there's too much agenda out there. Well, people are getting rich, getting powerful off of agenda
 
 [01:30:49] Caller 13 (Cliff):  
 Against the little guy.
@@ -1909,7 +1909,7 @@ I want to tell you a story about New Orleans.
 All right.
 
 [01:35:49] James Collier:  
-And on December third, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, seventy years old councilman in in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. Forty one years old, and and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His nephew Anthony Giambelluca was found with a bullet in his head.
+And on December third, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, seventy years old councilman in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. Forty one years old, and and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His nephew Anthony Giambelluca was found with a bullet in his head.
 
 [01:36:52] Art Bell:  
 Well, you know,

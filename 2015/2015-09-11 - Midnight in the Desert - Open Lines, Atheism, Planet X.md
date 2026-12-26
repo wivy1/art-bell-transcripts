@@ -1272,7 +1272,7 @@ Where are the FEMA camps?
 I don't know. You'd have to you'd have to do the research on it. But you do. This is that sort of Alex Jones thing. There's a lot of Alex Jones references if you need the camps.
 
 [01:03:56] Art Bell:  
-All right, I appreciate your call, sir, and I take note and I'll try to look for a manhole cover, but we don't have many of those here in in Pahrump. Jade Helm. All right, so I'm still searching for somebody who wants to debate my atheist, but we're in open lines, and so you're on the air.
+All right, I appreciate your call, sir, and I take note and I'll try to look for a manhole cover, but we don't have many of those here in Pahrump. Jade Helm. All right, so I'm still searching for somebody who wants to debate my atheist, but we're in open lines, and so you're on the air.
 
 [01:04:21] Caller 17:  
 Hi, Art. I'm just don't have the heart to try to debate an atheist. That's just kind of pointless in my book. What I would like to talk about is some methods to get to Mars very quickly. And I did call at the end of the show last night and talk for a minute with
@@ -2374,7 +2374,7 @@ Well, I mean, I think that inherently by what we experience in life and how we b
 Do you believe in the golden rule? That's basically my last question, and then we can get on with this.
 
 [01:53:09] Caller 15 (Matt):  
-Oh, I explained to the last caller that I I reference golden rule, but I think that we really want to be treated the way that we want to go ahead and treat others, and I think vice versa. But some people-they are sociopaths. They don't have that sense of empathy or compassion, and they lack that. So you witness that in society, and in reality, you should witness things like that because sometimes you know people don't think like you.
+Oh, I explained to the last caller that I reference golden rule, but I think that we really want to be treated the way that we want to go ahead and treat others, and I think vice versa. But some people-they are sociopaths. They don't have that sense of empathy or compassion, and they lack that. So you witness that in society, and in reality, you should witness things like that because sometimes you know people don't think like you.
 
 [01:53:37] Art Bell:  
 Anyway, asked and answered. Yes, he believes in the golden rule.

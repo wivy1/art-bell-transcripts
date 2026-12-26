@@ -275,7 +275,7 @@ But I had this calmness, and I saw a woman's face begin to appear in the sphere,
 Sure.
 
 [00:22:33] Gordon-Michael Scallion:  
-To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in in my, my life and in the world, and that I should remember the things that she was she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
+To this, and this is what it is. And then I became even calmer, and I said, "Wow, this is, this is an interesting trip." And I can remember actually just getting into it. Now, whether that was, you know, my subconscious mind way of dealing with shock of just trying to convince myself it was something else, I really don't know. I just know that that this image appeared and it became the sphere became a woman, just her head, and it was a woman who was I've never seen before, haven't seen since. Probably reminded me of what we see for a school teacher, you know, your kindergarten or first grade school teacher that might have been in the in the 40s or 50s. Reminding me of that, had the silver gray hair, and I remember the hazel colored eyes and higher cheekbones, and and she had this oh the kind of a face that was like a teacher, somebody who somebody who you would pay attention to, and and her lips were moving, and I could hear her in my head, but not with my ears. And it took me a few seconds to realize what that was going on, and then I would flash back between all these IVs, the drugs in here really really cause you to hallucinate, And, and then she proceeded to tell me that that there was going to be great changes in my, my life and in the world, and that I should remember the things that she was she was telling me, and proceeded to tell me about about some things that were going to happen regarding natural disasters. And in the process of that, she would show me. She would say, "Now look," and then, as I was looking at the sphere, I would all of a sudden I would be looking at at the world from a high altitude, looking down at the world. And she said, "I want you to watch these changes in the world," and I would watch the United States just landmass changing. And then she said, "Now I want you to, to watch this." And so there was a series of these images that lasted. I know exactly how long because this started a little after eleven, and I remember the image ended just as I heard Ed McMahon say, "And here's Johnny." So I knew that you know,
 
 [00:24:53] Art Bell:  
 11:30.
@@ -599,7 +599,7 @@ And I realized more recently that it has to do with with consciousness, how thin
 It's a tough thing to do because my tendency is to want to to heal everything and make everything right. Yet, what I am seeing currently is that these changes are set in motion, and that these little auras I see can modify these changes somewhat. And I do believe that we will see modifications of the map. What I would love to see is the whole map be totally modified. It would require such an incredible act now for that to happen. Would love nothing better than to wake up in the morning and see a vision where all of a sudden I see I see two screens again. Currently, that's not the case. Another-
 
 [00:54:54] Art Bell:  
-Has that ever happened? By the way, in other words, in in your visions, have you ever had what is narrowed to one screen and something that is definitely going to occur split back into two?
+Has that ever happened? By the way, in other words, in your visions, have you ever had what is narrowed to one screen and something that is definitely going to occur split back into two?
 
 [00:55:08] Gordon-Michael Scallion:  
 No, I have never seen that. I haven't seen that in individuals, nor have I seen it in any of the maps that I've done or any of the geophysical changes that I've seen. I have not seen that. I do believe it is possible, though.
@@ -614,7 +614,7 @@ Right.
 All right. What are you seeing on the one screen, Gordon?
 
 [00:55:31] Gordon-Michael Scallion:  
-The screen shows a series of changes to the United States that begin with the West Coast. In our original map that we published, we we stated that the first phase is three quakes that would occur northeast of Los Angeles, and we forecasted that those things would occur in April of '92, and then again in June of '92.
+The screen shows a series of changes to the United States that begin with the West Coast. In our original map that we published, we stated that the first phase is three quakes that would occur northeast of Los Angeles, and we forecasted that those things would occur in April of '92, and then again in June of '92.
 
 [00:56:00] Gordon-Michael Scallion:  
 And the magnitudes would be six and seven, and and those things did come to pass. And then the the third one has not occurred yet. I felt for a while that Northridge, we knew and we had forecast that a quake was going to occur in January, but it did not occur in the epicenter area that I had forecast.
@@ -725,7 +725,7 @@ Almost constantly.
 Yeah, and so it is. It while this is not, it doesn't fulfill the prediction because it doesn't have the right magnitude, which is that all the quakes would be greater than seven. However, that scenario is running right now, even though they're lower in magnitude, some of them got up to seven. But the Japan quake did not get up to seven; it was, I think, a little over six. But I still would caution on it, in which case, within a couple of weeks, we may very well see see a quake in the West Coast. But I do want to state that the the major four-quake scenario has not begun because we have not had a quake greater than seven in Japan.
 
 [01:08:39] Art Bell:  
-Let us discuss then when the major cycle quakes of seven plus begin. What then will come when it when it comes around and gets to the the fourth event in in California?
+Let us discuss then when the major cycle quakes of seven plus begin. What then will come when it when it comes around and gets to the the fourth event in California?
 
 [01:08:53] Gordon-Michael Scallion:  
 If if it completes itself, if all four aspects of the quake, let's say that there is a quake in the next 60 days in Japan that is greater than seven, and it completes itself, and then it comes to the west coast. Then in Southern California is where I see the the event occurring, and when it when it does occur, it would be a a major quake. In fact, the quake would be it would be it would be reported as the big one that everybody's been waiting for.
@@ -766,7 +766,7 @@ But there are there are some geologists who are concerned now by the patterns be
 Again, and that's
 
 [01:11:30] Gordon-Michael Scallion:  
-Based on his own data, which which we we really don't know what his data is.
+Based on his own data, which which we really don't know what his data is.
 
 [01:11:33] Art Bell:  
 And I take it they talk with you privately, even more openly?
@@ -893,7 +893,7 @@ But I felt that here was a snapshot of at least what one person's visions were, 
 Yes. You also predict a 6.7 earthquake for Southwest Nevada. I mention that since I'm in Southwest Nevada, plus or minus 0.5, and then a big one on the New Madrid Fault somewhere between '95 and '96. In other words, a little bit later, possibly, but 9.0 earthquake.
 
 [01:26:43] Gordon-Michael Scallion:  
-We're we in the number of earthquakes that are their sevens and eights has not. I mean, we only have, and we're not really sure of that, as my geologist friends tell me that of how many nine earthquakes we've had in the you know recorded history, we we think that there are are one perhaps two, and but even even an eight earthquake is considered staggering. We had two of those last year.
+We're we in the number of earthquakes that are their sevens and eights has not. I mean, we only have, and we're not really sure of that, as my geologist friends tell me that of how many nine earthquakes we've had in the you know recorded history, we think that there are are one perhaps two, and but even even an eight earthquake is considered staggering. We had two of those last year.
 
 [01:27:14] Art Bell:  
 Correct.
@@ -989,7 +989,7 @@ Doing that.
 And there are-
 
 [01:33:59] Gordon-Michael Scallion:  
-Yeah. And I think it's because at at the at the superconscious level, everything that I am seeing, like I said, even if a fraction of it is turns out to be correct, other people are seeing the same thing. They they just are interpreting it different. It's on a subconscious level with most people. Most people are going about their lives, their careers, their relationships, and they have pressing matters in their own life. They're on their own life's path and mission and following their own star. And that there are some people like myself whose mission is, is to, is to present these things in such a way that it may be of some value.
+Yeah. And I think it's because at at the at the superconscious level, everything that I am seeing, like I said, even if a fraction of it is turns out to be correct, other people are seeing the same thing. They just are interpreting it different. It's on a subconscious level with most people. Most people are going about their lives, their careers, their relationships, and they have pressing matters in their own life. They're on their own life's path and mission and following their own star. And that there are some people like myself whose mission is, is to, is to present these things in such a way that it may be of some value.
 
 [01:34:37] Art Bell:  
 All right. Let me stop everything for a moment. You have got various materials. You have your Earth Changes map. I know that is available. And what else do you have that people can get, and how do they get it?
@@ -1003,7 +1003,7 @@ So so it's so it's even better than just a map. In other words, it is a map, but
 [01:35:24] Gordon-Michael Scallion:  
 Correct, and it gives you the stages, and it actually shows you with insets. This is what happens first. This is what happens second, and seventh, and third. So you can see see that. And we've been talking about the West Coast, but there's also going to be changes in the in the in the central portions of the states and the East Coast. That map I've made it affordable for people just to get it out. It's $12 plus a shipping charge.
 
-And the other item is to keep people informed is our is our newsletter. It's a monthly newsletter. It's called the Earth Changes Report. It's mailed out first-class mail, so I want to be sure that everybody gets it, that it's not not locked up in in some post office because of bulk mail demands.
+And the other item is to keep people informed is our is our newsletter. It's a monthly newsletter. It's called the Earth Changes Report. It's mailed out first-class mail, so I want to be sure that everybody gets it, that it's not not locked up in some post office because of bulk mail demands.
 
 [01:36:05] Art Bell:  
 Right.
@@ -1082,7 +1082,7 @@ That area, that general area, has been active. Of course, it's, you know, the Ph
 But we're in a cycle.
 
 [01:42:44] Gordon-Michael Scallion:  
-But we are definitely in a cycle. It's clearly in a cycle. So I am- I, I would say that if it completes its pattern, then within weeks we're gonna we're gonna see something that's gonna probably be in the six range at least in in the West Coast. It could be larger. So I think we're in the window window for that, and it's like a window within a window.
+But we are definitely in a cycle. It's clearly in a cycle. So I am- I, I would say that if it completes its pattern, then within weeks we're gonna we're gonna see something that's gonna probably be in the six range at least in the West Coast. It could be larger. So I think we're in the window window for that, and it's like a window within a window.
 
 [01:43:08] Art Bell:  
 Now, Gordon, I I want to do something that I didn't do last time, even though because of the obvious massive changes coming that you've seen to the West Coast. Let's talk a little bit about the Central and East Coast, and then for ever- for whatever you do, don't let me forget to ask about Alaska and Hawaii. But right now, Central and East, what's going happen when all of this change occurs on the West Coast, and then people begin fleeing, the survivors anyway? Then what?
@@ -1130,7 +1130,7 @@ We're going to see, as, as this- the St. Lawrence is going to become a major sea
 You mean a water divide?
 
 [01:48:15] Gordon-Michael Scallion:  
-The water divide. In fact, it literally becomes two smaller land masses, if you will. We're going to have the Eastern United States and the Western United States in the future. I have seen this spectacular engineering feat where they they build a bridge, the longest bridge in the world, longer than we can ever imagine, that spans these distances.
+The water divide. In fact, it literally becomes two smaller land masses, if you will. We're going to have the Eastern United States and the Western United States in the future. I have seen this spectacular engineering feat where they build a bridge, the longest bridge in the world, longer than we can ever imagine, that spans these distances.
 
 [01:48:38] Art Bell:  
 There would- that would, would attempt to reconnect us and unite us again.
@@ -1177,7 +1177,7 @@ And so the variable that I see is even though these landmasses are occurring, th
 Gordon, you said that you see the future world as some sort of peaceful place. Assuming all this occurs, and I'm not here, and a lot of other people aren't going to be here, is it going to be a good world? This next world after all of this,
 
 [01:52:30] Gordon-Michael Scallion:  
-The one saving thing of- for me personally. Living with this every day is is difficult at best for anybody. And so when I when other people share their experiences with me, I really understand what they're going through. What I what I do see is that if we we can imagine what we would want the world to be,
+The one saving thing of- for me personally. Living with this every day is is difficult at best for anybody. And so when I when other people share their experiences with me, I really understand what they're going through. What I what I do see is that if we can imagine what we would want the world to be,
 
 [01:52:51] Art Bell:  
 Yes,
@@ -1326,7 +1326,7 @@ Interesting question.
 [02:06:16] Gordon-Michael Scallion:  
 I've seen extensive visions on on the United States, as I said earlier, on the the geopolitical structure, and and I have I've never seen a vision- most of the chaos and and the disruption that I have seen comes from within our country, and not from without our country.
 
-The rest of the world is going to have problems much more severe than we are, even though the changes I'm speaking of is obviously unbelievable and and dramatic, cataclysmic. The rest of the world actually has a much harder time. So they're going to be dealing with their own their own the war that that I believe has begun in in Europe, which will then spread to the Middle East and throughout Africa. So I don't see that. I have never seen a vision where there were foreign troops in here, but I do see crisis in our own country and divisions in our country. I do see that.
+The rest of the world is going to have problems much more severe than we are, even though the changes I'm speaking of is obviously unbelievable and and dramatic, cataclysmic. The rest of the world actually has a much harder time. So they're going to be dealing with their own their own the war that that I believe has begun in Europe, which will then spread to the Middle East and throughout Africa. So I don't see that. I have never seen a vision where there were foreign troops in here, but I do see crisis in our own country and divisions in our country. I do see that.
 
 [02:07:14] Art Bell:  
 That may be starting now, Gordon. Because of your accuracy record, because of the amount of respect you have, and because you're saying the kinds of things you're saying now, you feel you must really have terrible, terrible struggles. I mean, to go public with this must have been a gut wrencher.
@@ -1423,7 +1423,7 @@ There is power in specific pyramids. I, my experience, just my auric vision of l
 This may sound silly, but they recently built a casino in Las Vegas that is the biggest pyramid I've ever seen. Now I've not been to Egypt, but it is definitely pyramidal, and a lot of things occurred during its construction that were very odd. Quite a number of people died, and a lot of people had a lot of things to say about. I mean, what is what is the power of a pyramid?
 
 [02:13:11] Gordon-Michael Scallion:  
-I'm not sure. I'm not aware of what happened in, in Nevada, but I can only speak about what happened with my experience in in Egypt at the Giza Plateau. The pyramid, the specific pyramid, the Giza pyramid, or also called Cheops, is 2,300,000 blocks, and each block weighing almost as much as an automobile, and and they're manufactured with the precision, jeweler's precision, incredible structure.
+I'm not sure. I'm not aware of what happened in Nevada, but I can only speak about what happened with my experience in Egypt at the Giza Plateau. The pyramid, the specific pyramid, the Giza pyramid, or also called Cheops, is 2,300,000 blocks, and each block weighing almost as much as an automobile, and and they're manufactured with the precision, jeweler's precision, incredible structure.
 
 And it does two things that I observe with my vision. One is it it structures magnetic fields. I actually watch the fields themselves contour in. It actually extends it. The second thing I observed is it's a collector. It collects energy from it, and and I can see the energy just emanating. So I would call it a cosmic energy. It's life force, prana force, whatever we want to call it.
 
@@ -1642,7 +1642,7 @@ Well, it's it may not be the same. Most of my forecasts and predictions are have
 Oh,
 
 [02:32:37] Gordon-Michael Scallion:  
-We've been testing it. The things that we've been testing is kind of a beta test. Working with some known futurists predominantly, and we have had some novices. What we what I have found with a small number base of people that there were only a few out of the base. We we only had a base of a hundred in the test.
+We've been testing it. The things that we've been testing is kind of a beta test. Working with some known futurists predominantly, and we have had some novices. What we what I have found with a small number base of people that there were only a few out of the base. We only had a base of a hundred in the test.
 
 [02:32:59] Art Bell:  
 Yes, and

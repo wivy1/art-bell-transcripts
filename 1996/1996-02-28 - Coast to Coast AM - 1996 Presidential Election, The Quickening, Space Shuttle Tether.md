@@ -2078,7 +2078,7 @@ And on it they were talking, showing that this these guys used one of these elec
 Yes,
 
 [02:10:34] Caller 28:  
-One I think was like silver, and the other one was copper or something, and they they were like about twenty atoms apart from each other.
+One I think was like silver, and the other one was copper or something, and they were like about twenty atoms apart from each other.
 
 [02:10:41] Art Bell:  
 Yes,
@@ -2909,7 +2909,7 @@ I think they're going back Saturday. Whatever technicalities you want to talk ab
 So the question is, what do we do? I mean, are we going to send up some planes and protect them, or are we going to allow them to be shot down, or are we going to keep them on the ground? What do we do?
 
 [02:47:58] Caller 42:  
-Yeah, they they have every right to fly as anyone else, and knowing that the Navy has quite a few vessels down there coming out of Gitmo.
+Yeah, they have every right to fly as anyone else, and knowing that the Navy has quite a few vessels down there coming out of Gitmo.
 
 [02:48:05] Art Bell:  
 Yep.
@@ -3354,7 +3354,7 @@ But he takes it, yes, sir. But he takes it too far.
 Right.
 
 [03:07:01] Art Bell:  
-He takes it too far. I've really got to run. I'm terribly sorry, but he takes it too far. We need targeted tariffs in order to cause other people to take theirs down. His five-year idea about a moratorium on immigration, legal immigration for five years is, in my opinion, somewhat mean spirited and not needed. We need to do something about illegal immigration, not legal immigration. The legal quotas that we have are quite reasonable, and we we don't need to end that. That's not hurting us. Millions of people coming in illegally. Now that is hurting us. The idea of the wall, a bit extreme, but if that's what it takes, then I'm all for it. We have every right to control our border. So, you know, there are areas of agreement I have with Pat, and areas of definite disagreement. And I would like to hear his argument justifying a five-year moratorium on legal immigration, I think that's kind of a red herring. It's going too far.
+He takes it too far. I've really got to run. I'm terribly sorry, but he takes it too far. We need targeted tariffs in order to cause other people to take theirs down. His five-year idea about a moratorium on immigration, legal immigration for five years is, in my opinion, somewhat mean spirited and not needed. We need to do something about illegal immigration, not legal immigration. The legal quotas that we have are quite reasonable, and we don't need to end that. That's not hurting us. Millions of people coming in illegally. Now that is hurting us. The idea of the wall, a bit extreme, but if that's what it takes, then I'm all for it. We have every right to control our border. So, you know, there are areas of agreement I have with Pat, and areas of definite disagreement. And I would like to hear his argument justifying a five-year moratorium on legal immigration, I think that's kind of a red herring. It's going too far.
 
 [03:08:12] Art Bell:  
 East of the Rockies, you're on the air.

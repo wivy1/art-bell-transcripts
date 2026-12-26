@@ -1174,7 +1174,7 @@ You know, guess what? And but that's the last thing that's happened here. It's r
 I this is one last question I want to ask, and again, you don't have to answer it. But have either one of you considered the possibility that whatever this is is coming from one of you?
 
 [01:03:09] Ken:  
-You know, we we were thinking about that, but neither one of us ever had any experiences like this until being in that house ever.
+You know, we were thinking about that, but neither one of us ever had any experiences like this until being in that house ever.
 
 [01:03:18] Art Bell:  
 Hi, yeah, yeah. Have you talked to any other media about this?
@@ -1373,7 +1373,7 @@ That's, that's, this is another scientist on the east coast that's doing the sam
 So what do you think they were trying to do? Reproduce this?
 
 [01:16:16] Caller 2 (Chuck):  
-Well, here's here's what here's what I found out later is is they they can take and take these spore cells, and they can they can cultivate them and actually grow them, and they were they were they're doing this documentary and my collector friend said the guy's going to get a Nobel Prize. Well, it sounds to me like, from what you said in the news tonight, there are other people working on the same thing. They're at least Sporso. Well, I said, well, I go out to the villages and buy ivory from the Eskimos, and I went. I says I sent a flyer out to this village out in the middle of Bering Sea where people have lived for over 2,000 years, and I put something on the board that said reward for you know ancient old meat caches in
+Well, here's here's what here's what I found out later is is they can take and take these spore cells, and they can they can cultivate them and actually grow them, and they were they were they're doing this documentary and my collector friend said the guy's going to get a Nobel Prize. Well, it sounds to me like, from what you said in the news tonight, there are other people working on the same thing. They're at least Sporso. Well, I said, well, I go out to the villages and buy ivory from the Eskimos, and I went. I says I sent a flyer out to this village out in the middle of Bering Sea where people have lived for over 2,000 years, and I put something on the board that said reward for you know ancient old meat caches in
 
 [01:17:00] Art Bell:  
 Frozen frozen flesh
@@ -1385,7 +1385,7 @@ Frozen meat, and it was real really a fascinating experience. I hadn't been out 
 So, in other words, they from time to time might come on a stash, a very ancient stash.
 
 [01:17:33] Caller 2 (Chuck):  
-Right. Well, on this on this same island, they also dig for these these these artifacts, and when they're digging in these old village sites, they they find these meatballs. And this guy called me, and I you know I said yeah, and he says I've got two or three of these. I know where they're at, and I can dig them up for you. So I went out and videoed it, and I got two of these ancient meatballs.
+Right. Well, on this on this same island, they also dig for these these these artifacts, and when they're digging in these old village sites, they find these meatballs. And this guy called me, and I you know I said yeah, and he says I've got two or three of these. I know where they're at, and I can dig them up for you. So I went out and videoed it, and I got two of these ancient meatballs.
 
 [01:17:55] Art Bell:  
 Meatballs, you call them?
@@ -1609,7 +1609,7 @@ In that house.
 Like what?
 
 [01:31:05] Caller 3:  
-I'm talking things that were fluorescent. They they looked moldy. In a sense, they were there were snakes in the house.
+I'm talking things that were fluorescent. They looked moldy. In a sense, they were there were snakes in the house.
 
 [01:31:17] Art Bell:  
 Snakes.
@@ -2585,7 +2585,7 @@ Yeah, as you as you move out of Tokyo by train, you you do that. You pass right 
 Yes, yes, and and nobody walks the train tracks because those were those. So so this guy, I've never seen him since. But this guy was a ghost. This guy was a ghost, and he saved my life. To this day, I'm 50 years old. I look back and I think about that experience all the time.
 
 [02:20:11] Art Bell:  
-I appreciate the call, sir. Thank you. Thank you, sir. That ghost saved his life. Maybe, maybe, you know, we we assign certain motivations to paranormal things that happen, and that might not have been the case. Maybe it did save his life, and maybe it was there to warn him, and maybe it was there to observe what was about to happen, and maybe a lot of things. But you know, we attach. I guess after periods of time, we assume we start to make assumptions about what its motivation was. It may have been there for the instant of death. It may have been there to collect you. It may have been there to warn you. I don't know. East of the Rockies, You are on the air. Hello.
+I appreciate the call, sir. Thank you. Thank you, sir. That ghost saved his life. Maybe, maybe, you know, we assign certain motivations to paranormal things that happen, and that might not have been the case. Maybe it did save his life, and maybe it was there to warn him, and maybe it was there to observe what was about to happen, and maybe a lot of things. But you know, we attach. I guess after periods of time, we assume we start to make assumptions about what its motivation was. It may have been there for the instant of death. It may have been there to collect you. It may have been there to warn you. I don't know. East of the Rockies, You are on the air. Hello.
 
 [02:21:00] Caller 13 (Shane):  
 Hi, Art. How you doing?
@@ -2630,7 +2630,7 @@ This was happened in public places.
 Young teenage girls, they're really, really, really a problem.
 
 [02:22:30] Caller 13 (Shane):  
-But she she didn't really handle it well. She freaked all the time. The area that I'm from in Virginia is a very heavy-duty Baptist, you know, hellfire and brimstone kind of
+But she didn't really handle it well. She freaked all the time. The area that I'm from in Virginia is a very heavy-duty Baptist, you know, hellfire and brimstone kind of
 
 [02:22:42] Art Bell:  
 Sure
@@ -2666,7 +2666,7 @@ And there's you know sharp sharp knives. They're not really like real sharp, but
 Right
 
 [02:23:56] Caller 13 (Shane):  
-In the containers along with forks and spoons and stuff like that. She was sitting 15 feet away in a booth. There was nobody at the counter, nobody behind the counter, and knives started flipping out of the thing and flying across the restaurant at Chris, who was her boyfriend at the time. That happened in in the presence of 40 people.
+In the containers along with forks and spoons and stuff like that. She was sitting 15 feet away in a booth. There was nobody at the counter, nobody behind the counter, and knives started flipping out of the thing and flying across the restaurant at Chris, who was her boyfriend at the time. That happened in the presence of 40 people.
 
 [02:24:16] Art Bell:  
 This would slow you down, yeah. As a boyfriend,
@@ -2988,7 +2988,7 @@ I don't know. I have, I have no. I don't think it was the heads. I think it was 
 Oh,
 
 [02:39:13] Caller 15:  
-Sheesh! She she fell down the stairs, crawled over to the chair, got in the chair, and died.
+Sheesh! She fell down the stairs, crawled over to the chair, got in the chair, and died.
 
 [02:39:18] Art Bell:  
 And died there. Uh huh. Aye aye aye aye aye. Yeah. So, so you don't live there anymore, right?
@@ -3003,7 +3003,7 @@ Out. Very recently, huh?
 Yeah, but instances all over the house. I've seen her. I had that experience. I saw her silhouette go across windows. And and this is like not coincidental stuff. Like when I was a kid, I used to tell my friends I have a ghost in the house, and they'd be like, "No, you don't." And one time, just joking around, I said, "Her name was Marguerite." I said, "Marguerite, why don't you show yourself?" And a silhouette went across the window of a figure. Yeah, my mom saw her from her bedroom. She was reading a book. She looked up. We have a hallway, and she looked up from her where she was in bed. The door was open. She said she saw her float across. Look at my mom keep floating.
 
 [02:40:12] Art Bell:  
-Yeah. All right. Well, I appreciate the story, sir. And I know exactly the kind of stairwell that he's talking about. It goes down one flight of stairs, and then it turns and goes down another flight. But before it turns, there's a little area there, and a lot of people have little storage areas in in that area, you know, it's easy to build a little storage area in there, and the chair where she died. Oh, great! Well, you see, that is why people don't move into those kind of homes where there's been a murder. Yikes! Wildcard line, you're on the air. Hello.
+Yeah. All right. Well, I appreciate the story, sir. And I know exactly the kind of stairwell that he's talking about. It goes down one flight of stairs, and then it turns and goes down another flight. But before it turns, there's a little area there, and a lot of people have little storage areas in that area, you know, it's easy to build a little storage area in there, and the chair where she died. Oh, great! Well, you see, that is why people don't move into those kind of homes where there's been a murder. Yikes! Wildcard line, you're on the air. Hello.
 
 [02:40:45] Caller 16:  
 Hello, Mister Bell, calling from a Chicago area WLS.
@@ -3161,7 +3161,7 @@ Polk fish is fish that has been buried in the permafrost
 For oh oh
 
 [02:49:39] Caller 19:  
-Six to twelve months, and then it's eaten the next season. But anyways, I had a we. I grew up in a house that had headstones out lining our garden in in our front yard, and so we had very interesting entities around the house. And I swore I had an imaginary friend named Lou. And when I turned eighteen, I met her in Alaska. She's my cousin.
+Six to twelve months, and then it's eaten the next season. But anyways, I had a we. I grew up in a house that had headstones out lining our garden in our front yard, and so we had very interesting entities around the house. And I swore I had an imaginary friend named Lou. And when I turned eighteen, I met her in Alaska. She's my cousin.
 
 [02:50:15] Art Bell:  
 Really?

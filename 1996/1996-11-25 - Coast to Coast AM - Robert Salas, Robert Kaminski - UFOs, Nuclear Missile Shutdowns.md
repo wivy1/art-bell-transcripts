@@ -101,7 +101,7 @@ Yeah, it's called the launch control. Well, the launch control center is the cap
 How many people man those things. Two, two officers. That's what we always see in the movies.
 
 [00:04:35] Robert Salas:  
-Right, right. That's what it was then, and that's in the Minuteman system. The other weapon systems that we had, the Atlas, the I guess the Atlas. I'm not sure what the other ones were, but they may have had more than two. But we we only had two down there.
+Right, right. That's what it was then, and that's in the Minuteman system. The other weapon systems that we had, the Atlas, the I guess the Atlas. I'm not sure what the other ones were, but they may have had more than two. But we only had two down there.
 
 [00:04:56] Art Bell:  
 All right. Is it the old picture? Is it like in the movies, Robert, where you wear a gun, the other guy wears a gun, you've got to put in keys simultaneously and turn them? I mean, is the movie depiction of the way it is roughly correct?
@@ -134,7 +134,7 @@ Right
 I am curious and I've got to ask before we get onto the body of the story here. I was always captivated. I guess is the right word, by the amount of responsibility that somebody like yourself would have had down in a launch command center. And what were the psychological pressures like? Is it that you are so trained that you would just automatically do what you're supposed to do, or do you constantly, in your own mind, agonize over what you might have to do if your job description ever was called on?
 
 [00:06:38] Robert Salas:  
-Well, I don't think we constantly agonized about it. But it it it was a dire and we all understood what we had to do. In the event we were given the order to launch our missiles, because we understood why we had strategic weapons, we understood the necessity for them at the time, and so we we wouldn't have hesitated to launch if ordered to. I don't believe there was a lot of stress involved with that.
+Well, I don't think we constantly agonized about it. But it it it was a dire and we all understood what we had to do. In the event we were given the order to launch our missiles, because we understood why we had strategic weapons, we understood the necessity for them at the time, and so we wouldn't have hesitated to launch if ordered to. I don't believe there was a lot of stress involved with that.
 
 [00:07:15] Art Bell:  
 Let me ask you a question, Robert. Are you on a portable phone?
@@ -257,7 +257,7 @@ Oh.
 And
 
 [00:11:27] Art Bell:  
-Injured in in what way? Just.
+Injured in what way? Just.
 
 [00:11:31] Robert Salas:  
 I you know I'm having a difficult time remembering exactly what his injury was, but it was it was relatively a minor injury. It was either a slight burn or a cut or something like that. But I guess it was serious enough where they had to get him back to the base hospital.
@@ -278,7 +278,7 @@ Somebody was injured. The object was up there hovering, and the guard that had c
 Your missiles started shutting down.
 
 [00:12:49] Robert Salas:  
-That's right. In other words, they they went no go or off alert, and they could not be launched.
+That's right. In other words, they went no go or off alert, and they could not be launched.
 
 [00:12:58] Art Bell:  
 And what does that mean? Does that mean that the system has detected that there is some sort of malfunction in the missile or in the mechanism that would launch it? Something faulty, and so it begins an auto shutdown.
@@ -350,7 +350,7 @@ At
 Least, and at least, and your commander was. I guess you guys are trained not to panic, right?
 
 [00:18:48] Robert Salas:  
-Well, well, we didn't really panic. We we went ahead and followed our procedures, which was to report the incident. We asked that maintenance crews come out and get the missiles back up. We also sent out a security team to the sites to check and see what was going on out there. As a matter of fact, while one of our security teams was out at one of the launch sites, they also reported back seeing a UFO. Now
+Well, well, we didn't really panic. We went ahead and followed our procedures, which was to report the incident. We asked that maintenance crews come out and get the missiles back up. We also sent out a security team to the sites to check and see what was going on out there. As a matter of fact, while one of our security teams was out at one of the launch sites, they also reported back seeing a UFO. Now
 
 [00:19:28] Art Bell:  
 Wait a minute. This was at another launch site?
@@ -448,7 +448,7 @@ Position of the Air Force, even in 1991.
 Now, you've had a lot of time, obviously, since this occurred, to reflect on this. A UFO, 15 missiles shutting down, ICBMs. Any any thoughts on what the message was, if there was one?
 
 [00:24:46] Robert Salas:  
-Yes. To me, the message seemed clear that basically, stay away from nuclear weapons, or or at least try to get rid of your nuclear weapons. That seemed to be the message because that that was the only direct impact from these sightings. They they shut these missiles down, and and that was about it.
+Yes. To me, the message seemed clear that basically, stay away from nuclear weapons, or or at least try to get rid of your nuclear weapons. That seemed to be the message because that that was the only direct impact from these sightings. They shut these missiles down, and and that was about it.
 
 [00:25:16] Art Bell:  
 All right. Well, I'm going to raise there on the back of your neck right now because in a in a similar time frame, about two years ago, 20/20 ran a story on a Russian ICBM missile silo, an incident in which a UFO hovered over that facility and put some of their missiles into launch mode. It actually began to go into launch mode all by itself. And after the incident, it did not. It ended up not launching. The Russians had the whole, you know, all the consoles torn apart. They tore apart the entire facility and never found anything that was wrong. But this thing went into launch sequence. Now, the time frame, if not exactly the same, was very similar. And it's blood curdling enough to think about our missiles shutting down, but it's even a little more worrisome to worry about our shutting down while theirs go into launch sequence.
@@ -478,7 +478,7 @@ Yes, I've corresponded with my commander at the time, and also the commander and
 So, what are their reflections about it? I mean, do they feel about the way you do?
 
 [00:27:51] Robert Salas:  
-Well, I think I think one of them does feel the same way I do about getting this out there in the public and and making an appeal to the Air Force to to come clean on this thing. The others, I think, were career Air Force people and and may be a little shy about talking about it, but they they weren't shy with me and we discussed all of these things. We we and all of what I'm telling you is really is a composite of what we all agreed occurred on that day.
+Well, I think I think one of them does feel the same way I do about getting this out there in the public and and making an appeal to the Air Force to to come clean on this thing. The others, I think, were career Air Force people and and may be a little shy about talking about it, but they weren't shy with me and we discussed all of these things. We we and all of what I'm telling you is really is a composite of what we all agreed occurred on that day.
 
 [00:28:32] Art Bell:  
 Well, this is something the American people certainly should know about. We still have missiles. They are aimed. I don't know where. Maybe in the water temporarily or something. But the fact of the matter is, we still have them, and so do the Russians. And I think that until they're all destroyed, and that that day may never come, we will always have this hanging over us. Maybe to a lesser degree, but it'll always be hanging over us. And that something like this could happen. And our own. Well, you know what? I understand, frankly, that they would not have told the American people about this. How do you feel about that? At least at the time.
@@ -490,7 +490,7 @@ How did I feel at the time, or how do I feel now?
 Well, now, in other words, when you look back at the moment that it occurred, would you have seen that information released to the public? And if it had been, what do you think the reaction would have been?
 
 [00:29:35] Robert Salas:  
-Well, I certainly didn't quite understand when we were told not to even discuss this with our spouses. Why? I mean, this was just what we were told. We we went ahead and followed orders, and we we didn't. We hardly even talked about it among ourselves.
+Well, I certainly didn't quite understand when we were told not to even discuss this with our spouses. Why? I mean, this was just what we were told. We went ahead and followed orders, and we we didn't. We hardly even talked about it among ourselves.
 
 [00:29:59] Art Bell:  
 Well, the public's reaction aside, Robert, imagine that our people, our national security people, our military, our Pentagon, would not exactly like the Russians to know that our missiles were getting shut down.
@@ -760,7 +760,7 @@ Well, first of all, I think people are beginning a little bolder now, and it's b
 Oh, I'm not laughing. There's nothing funny at all.
 
 [00:46:14] Robert Kaminski:  
-Well, no, not today. Now it's everything's coming out today, but years ago people just wouldn't talk about it. You know, they they just made fun about it. But no, I actually went through this, and I didn't go out to the sites myself, but I was responsible for sending the team out.
+Well, no, not today. Now it's everything's coming out today, but years ago people just wouldn't talk about it. You know, they just made fun about it. But no, I actually went through this, and I didn't go out to the sites myself, but I was responsible for sending the team out.
 
 [00:46:30] Art Bell:  
 I understand. All right, I want to put you on hold because I want to get you together with Robert Salas. All right?

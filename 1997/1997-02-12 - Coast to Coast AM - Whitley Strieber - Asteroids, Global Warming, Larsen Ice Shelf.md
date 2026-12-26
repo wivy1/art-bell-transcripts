@@ -2353,7 +2353,7 @@ Well, the Bible, the way the Bible sets it up, is that flesh will go into the ki
 Yes.
 
 [03:16:13] Caller 28 (Mitch):  
-So he's got both. Plus he said he would. He would not drink wine until he came back. So you know, there's a. It's kind of a weird combination of flesh and spirit, I guess. I don't know exactly. We we don't know.
+So he's got both. Plus he said he would. He would not drink wine until he came back. So you know, there's a. It's kind of a weird combination of flesh and spirit, I guess. I don't know exactly. We don't know.
 
 [03:16:26] Art Bell:  
 Right.

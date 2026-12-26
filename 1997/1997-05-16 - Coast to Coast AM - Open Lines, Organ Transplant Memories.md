@@ -487,7 +487,7 @@ Okay. But I won't. I won't push you on that.
 Okay.
 
 [00:37:00] Caller 6 (Wes):  
-But basically, from what a lot of these stuff that I've read, at least, and I am no expert, each of our cells basically is its own unit, has its own chemistry in a way, and what we eat, and particularly in the case of say, particularly powerful narcotics or drugs, and general alcohol included, by constantly having those in our body, they change the individual chemistry of those cells. And according to what these people claim, they they claim that say, for example, a fasting, a juice fast, for example, by so thoroughly cleansing each cell of your body, as as you would do in say a ten or a ten day or fourteen day fast, you're changing the chemistry of each cell, and that because of that, your cravings, for example, say for it could be even for a food or it could be even say for a drug, particularly, is caused by those chemical imbalances. You're creating a chemical environment in which I guess I suppose that chemical becomes part of part of the actual process or the metabolizing process of that cell. I'm no scientist.
+But basically, from what a lot of these stuff that I've read, at least, and I am no expert, each of our cells basically is its own unit, has its own chemistry in a way, and what we eat, and particularly in the case of say, particularly powerful narcotics or drugs, and general alcohol included, by constantly having those in our body, they change the individual chemistry of those cells. And according to what these people claim, they claim that say, for example, a fasting, a juice fast, for example, by so thoroughly cleansing each cell of your body, as as you would do in say a ten or a ten day or fourteen day fast, you're changing the chemistry of each cell, and that because of that, your cravings, for example, say for it could be even for a food or it could be even say for a drug, particularly, is caused by those chemical imbalances. You're creating a chemical environment in which I guess I suppose that chemical becomes part of part of the actual process or the metabolizing process of that cell. I'm no scientist.
 
 [00:38:03] Art Bell:  
 No, what what you're saying generally sounds correct. Yeah, I believe it.
@@ -1296,7 +1296,7 @@ Genetics.
 Oh yeah.
 
 [01:20:40] Art Bell:  
-Imagine the genetic experiments they're doing. That they're. I mean, they have all these public ethical committees that look into what should and shouldn't be done. It's all baloney. In in the private sector, or the private government slash sector, you know damn well they're doing these things.
+Imagine the genetic experiments they're doing. That they're. I mean, they have all these public ethical committees that look into what should and shouldn't be done. It's all baloney. In the private sector, or the private government slash sector, you know damn well they're doing these things.
 
 [01:20:58] Caller 17 (Trudy):  
 And you know, and yes, absolutely. And also, I wanted to ask a question about the Hanford story about an explosion or something that happened at the Hanford nuclear.
@@ -1533,7 +1533,7 @@ And that is, while I was walking, I saw James Cagney, the old actor.
 Really.
 
 [01:33:40] Caller 20 (Randy):  
-Yeah, and I was telling him that I'm an aspiring actor and I loved his movies and I'm really into comedies. And he said, " Well, why don't you go upstairs and talk to? Why don't you go upstairs and talk to Laurel and Hardy? Maybe they can help you out. I'm going over here to a party at the at the Barrymores,” and I started coming back and I'm like, what the, you know, what the world, you know, something like this, right? Well, anyhow, I mentioned that to some of the people that live here in the building, some of the older people, and they mentioned it, I guess, to a manager or somehow another. They went through the archives. This was like two weeks ago, and Tuesday of this week, they they found out that in this building, James Cagney had in fact lived here. And
+Yeah, and I was telling him that I'm an aspiring actor and I loved his movies and I'm really into comedies. And he said, " Well, why don't you go upstairs and talk to? Why don't you go upstairs and talk to Laurel and Hardy? Maybe they can help you out. I'm going over here to a party at the at the Barrymores,” and I started coming back and I'm like, what the, you know, what the world, you know, something like this, right? Well, anyhow, I mentioned that to some of the people that live here in the building, some of the older people, and they mentioned it, I guess, to a manager or somehow another. They went through the archives. This was like two weeks ago, and Tuesday of this week, they found out that in this building, James Cagney had in fact lived here. And
 
 [01:34:21] Art Bell:  
 You're serious, aren't you? I was sitting here, thinking there's a punchline coming to this, but there isn't. You're serious, huh?
@@ -2286,7 +2286,7 @@ What?
 Was going to have their five year and a half year old daughter.
 
 [02:19:45] Art Bell:  
-They they have a five and a half year old daughter, and what these
+They have a five and a half year old daughter, and what these
 
 [02:19:48] Caller 28:  
 People were going to at the hearings of the partial birth abortion.

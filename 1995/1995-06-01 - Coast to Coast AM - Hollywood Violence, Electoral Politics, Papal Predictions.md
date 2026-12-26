@@ -550,7 +550,7 @@ No. They got control of the publishing industry and through bribery and so forth
 Mean like disappearing ink.
 
 [00:51:15] Caller 10 (Two Birds):  
-Well, no, it was like on a state by state basis. Huh. It disappeared from the law books in in one state and then another and by the time the last incidents that we've been able to discover was 1876.
+Well, no, it was like on a state by state basis. Huh. It disappeared from the law books in one state and then another and by the time the last incidents that we've been able to discover was 1876.
 
 [00:51:39] Art Bell:  
 And what was this 13th Amendment that is has disappeared?
@@ -2348,9 +2348,9 @@ This is the final outrage. Has to be the final outrage. I can't believe it. Ther
 
 Dear Art, welcome home. Tonight is the first time that I caught your show since your return. So I unfortunately missed the comments you must have made about your trip. Of course I did for days. Would like to have heard them. I don't know what date you arrived in Bangkok, but I arrived on Sunday the 14th of May. When I opened the Bangkok Nation newspaper, the attached cartoon jumped out at me. Ladies and gentlemen, you know what it was-the the Benson cartoon. I can't believe it. It was in the Bangkok Nation newspaper.
 
-Anyway, he goes on. I was furious. I wanted to call the editor and tell him you were coming to Bangkok and wanted an interview to rebut this outrage. Then the humorous side of this unfairness hit me. I could picture you settling into your hotel to start this much-anticipated vacation, having a gorgeous Thai woman with one of those incredibly beautiful smiles pointed directly at you, as if you were the only man in the world. Serve you a Singha beer. That's what they have there. I had many Singhas while I was there, and as you open the paper and spot this cartoon, you go into a rage, slander Buddha, and spend your entire vacation in in a Thai jail. Hope it didn't happen.
+Anyway, he goes on. I was furious. I wanted to call the editor and tell him you were coming to Bangkok and wanted an interview to rebut this outrage. Then the humorous side of this unfairness hit me. I could picture you settling into your hotel to start this much-anticipated vacation, having a gorgeous Thai woman with one of those incredibly beautiful smiles pointed directly at you, as if you were the only man in the world. Serve you a Singha beer. That's what they have there. I had many Singhas while I was there, and as you open the paper and spot this cartoon, you go into a rage, slander Buddha, and spend your entire vacation in a Thai jail. Hope it didn't happen.
 
-No, it didn't. But I will tell you this: had I known it ran in the in a Thai paper, I would have been much more cautious about giving out my name. In addition, I would like to note that in in Thailand, the one thing I'm told you do not do is slander the king. Now, in Thailand, to slander the king is to go to jail. I'm not as sure about Buddha, but I doubt good things would happen. Certainly, if you slander the king, you go directly to jail without passing go in Thailand. They tell you that right away. Criticize if you wish the bureaucracy. The Thai people don't mind that, but do not criticize the king. Very bad, very bad. Go to jail without passing go directly.
+No, it didn't. But I will tell you this: had I known it ran in the in a Thai paper, I would have been much more cautious about giving out my name. In addition, I would like to note that in Thailand, the one thing I'm told you do not do is slander the king. Now, in Thailand, to slander the king is to go to jail. I'm not as sure about Buddha, but I doubt good things would happen. Certainly, if you slander the king, you go directly to jail without passing go in Thailand. They tell you that right away. Criticize if you wish the bureaucracy. The Thai people don't mind that, but do not criticize the king. Very bad, very bad. Go to jail without passing go directly.
 
 West of the Rockies, you're on the air. Hello.
 
@@ -2534,7 +2534,7 @@ I mean, that's the kind of election I want to see. I don't want a boring electio
 Oh yeah, I'm sure it would be. Dole's not really even the man you want to get in the White House. No, I just wanted to say also that I've been listening to your program for a long time, and you really give a different outlook on things, a better perspective, maybe.
 
 [02:46:25] Art Bell:  
-Well, maybe different, maybe different. I appreciate your call, sir. Thank you. I'm just whatever I am, and and I try not, I try to not stop and think about that. I also try not to think about all the people that are out there. It really makes me nervous, and people are making me do that all the time. Even at the when we had our meeting in the Far East, they they said that you know don't you get nervous at all the people out there, and I never even think about it until someone mentions it to me, or it starts making me think about the program. You know I don't think that much about it. I just do it, and when I think about it, it gives me the heebie-jeebies. West of the Rockies, you're on the air. Hi.
+Well, maybe different, maybe different. I appreciate your call, sir. Thank you. I'm just whatever I am, and and I try not, I try to not stop and think about that. I also try not to think about all the people that are out there. It really makes me nervous, and people are making me do that all the time. Even at the when we had our meeting in the Far East, they said that you know don't you get nervous at all the people out there, and I never even think about it until someone mentions it to me, or it starts making me think about the program. You know I don't think that much about it. I just do it, and when I think about it, it gives me the heebie-jeebies. West of the Rockies, you're on the air. Hi.
 
 [02:47:12] Caller 44 (Carl):  
 Hi. How you doing?
@@ -2724,7 +2724,7 @@ Well,
 Days are still long.
 
 [02:55:44] Art Bell:  
-It's a wimpy time of year to come, and I actually I wanted to come. I really wanted to come up to Fairbanks in, in January or February, but it didn't work out. I was ready to go. I was ready to go. I bought my wife. As a matter of fact, I bought my wife a special coat, and then the whole deal fell apart. And so now they're saying August. I said, "All right."
+It's a wimpy time of year to come, and I actually I wanted to come. I really wanted to come up to Fairbanks in January or February, but it didn't work out. I was ready to go. I was ready to go. I bought my wife. As a matter of fact, I bought my wife a special coat, and then the whole deal fell apart. And so now they're saying August. I said, "All right."
 
 [02:56:05] Caller 46 (Rob):  
 Yeah, definitely. Alaska should be experienced in the winter and in Fairbanks.

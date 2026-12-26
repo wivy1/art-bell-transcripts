@@ -155,7 +155,7 @@ Yeah, not not an accurate pyramid like in Egypt, but very roughly.
 What about what about it makes you think that it has unusual properties? I mean, does it look like any sort of mechanism or machine, or is it smooth metal or what? We don't.
 
 [00:12:15] James Hughes:  
-It has. Yeah, the different sides of it have different properties. On one side, one side is smooth. Another side has a bubbly structure, and the bubbly structure apparently was melted. Another part has looks like a stone, and the most the most interesting and important part is that part of it has a layered structure. And I I have a theory, my own theory of the universe, and in my theory, anti-gravity has a layered structure, and I was really startled to find that I had been looking all these years at this piece and didn't notice the layers.
+It has. Yeah, the different sides of it have different properties. On one side, one side is smooth. Another side has a bubbly structure, and the bubbly structure apparently was melted. Another part has looks like a stone, and the most the most interesting and important part is that part of it has a layered structure. And I have a theory, my own theory of the universe, and in my theory, anti-gravity has a layered structure, and I was really startled to find that I had been looking all these years at this piece and didn't notice the layers.
 
 [00:12:58] Art Bell:  
 Oh.
@@ -421,7 +421,7 @@ Yeah, Florida Today is going to have to have a feature article, a feature,
 And they're going to have a picture of it.
 
 [00:25:36] James Hughes:  
-Well, they should because when they were at the house, they they must have taken thirty or forty pictures.
+Well, they should because when they were at the house, they must have taken thirty or forty pictures.
 
 [00:25:41] Art Bell:  
 Oh, well, so okay, it's going to be public. So, do you have any like pictures that you could send me on a computer that I could put up on a website?
@@ -505,7 +505,7 @@ Okay.
 You obviously would know how to do this. if you already have any, what I'd like to do is get a couple of JPEGs sent to me of this item. Would that be something you could do?
 
 [00:27:08] Paul:  
-Sure. As a matter of fact, if if you like the video footage that we took the day that we we met with Jim, that didn't turn out as well as we would have liked to. I guess the lighting in the place that we took the pictures wasn't sufficient.
+Sure. As a matter of fact, if if you like the video footage that we took the day that we met with Jim, that didn't turn out as well as we would have liked to. I guess the lighting in the place that we took the pictures wasn't sufficient.
 
 [00:27:27] Art Bell:  
 Right.
@@ -610,7 +610,7 @@ And I thought, I mean, this is the country of freedom of speech and and all that
 Sure is.
 
 [00:30:29] James Hughes:  
-Yes, I thought. Well, if I have to pay to have my theory noticed, then I'll pay to have it noticed. And I mean, I had gotten tired of being ignored, so so I put the ad in the paper. Now I didn't expect this big response, you know, but I just I put that in there because I thought, well, for one thing, with the price tag which I placed on it, I I would be able to get involved in airport security, and different types of security, you know, the detection of explosives of various types, and
+Yes, I thought. Well, if I have to pay to have my theory noticed, then I'll pay to have it noticed. And I mean, I had gotten tired of being ignored, so so I put the ad in the paper. Now I didn't expect this big response, you know, but I just I put that in there because I thought, well, for one thing, with the price tag which I placed on it, I would be able to get involved in airport security, and different types of security, you know, the detection of explosives of various types, and
 
 [00:31:08] Art Bell:  
 So that's what you would do with the money.
@@ -628,7 +628,7 @@ No, I'm not. I I no, I have. I'm not independent. No, no, I'm not.
 No. So, but this would so this would be a sudden change in your lifestyle.
 
 [00:31:29] James Hughes:  
-Oh yes, but I I think up ideas a lot of ideas and could help the country. I believe.
+Oh yes, but I think up ideas a lot of ideas and could help the country. I believe.
 
 [00:31:40] Art Bell:  
 Well, you say in the ad bringing you know to bring America back to its greatness. So, you think that America should have anti gravity technology?
@@ -748,7 +748,7 @@ Now, if you put an electron near the sun, then the parts of the then the elect l
 Yes.
 
 [00:35:45] James Hughes:  
-But it's vibrating all in phase, and then you bring the electron up near the sun, and the sun is eating the MAS, so therefore it's depleting it, and if it depletes the MAS, its vibrations slow down. Now we have the obvious the obvious conversion of an in-phase sinusoidal vibration into a wave. A wave, and the wave is either moving toward the sun or away from the sun. Now, if you think about it, and I I don't want to go. If you think about it, you probably be able to see this yourself. The wave is moving toward the sun, and that's gravity. And this took only three minutes.
+But it's vibrating all in phase, and then you bring the electron up near the sun, and the sun is eating the MAS, so therefore it's depleting it, and if it depletes the MAS, its vibrations slow down. Now we have the obvious the obvious conversion of an in-phase sinusoidal vibration into a wave. A wave, and the wave is either moving toward the sun or away from the sun. Now, if you think about it, and I don't want to go. If you think about it, you probably be able to see this yourself. The wave is moving toward the sun, and that's gravity. And this took only three minutes.
 
 [00:36:36] Art Bell:  
 Okay, listen. You gave out your phone number in the Florida Today ad, but you've got to realize now we're on national radio, with well over 500 affiliates listening. So, do you want to give out your phone number here?
@@ -931,7 +931,7 @@ I'm able I'm able to follow the conventions of the murder mystery a little more 
 This is set then in a time where creating Kiln People is a regular thing.
 
 [00:48:59] David Brin:  
-We actually, that's a very good point, Art. One of the things that you have in in an awful lot of fiction, whether it's science fiction or murder mysteries or whatever, is a tendency to go with a cliche that's really started bugging me, and that is you take whatever's different, whatever's unusual, and you give it to some conspiratorial secret cabal. You give it to some secret government agency. You give it to some dark corporation. You give it to some rich guy or some mad scientist, and that's actually getting to be a bit tedious because what it is, it's the idiot plot. It's the the most extreme example of the idiot plot is a dozen spoiled white teenagers enter a haunted house. The lights go out. Somebody screams, and then someone says, "I know. Let's split up."
+We actually, that's a very good point, Art. One of the things that you have in an awful lot of fiction, whether it's science fiction or murder mysteries or whatever, is a tendency to go with a cliche that's really started bugging me, and that is you take whatever's different, whatever's unusual, and you give it to some conspiratorial secret cabal. You give it to some secret government agency. You give it to some dark corporation. You give it to some rich guy or some mad scientist, and that's actually getting to be a bit tedious because what it is, it's the idiot plot. It's the the most extreme example of the idiot plot is a dozen spoiled white teenagers enter a haunted house. The lights go out. Somebody screams, and then someone says, "I know. Let's split up."
 
 [00:49:47] Art Bell:  
 Yes.
@@ -1030,7 +1030,7 @@ You know, I just saw On the Beach. They're running it now. I think is it Showtim
 That that scary, horrifying view of a possible future, or Soylent Green, or the best of all the self-preventing prophecies, George Orwell's 1984, which armed us all with not only the vocabulary "Big Brother" and you know watch out for telescreens that only look one way, which I think we'll talk about later when we talk about transparency. The but also just basically girding us ourselves as citizens to never let that particular failure mode happen, and we won't.
 
 [00:53:48] Art Bell:  
-Ah, you know I I hate to just jump to it, but you mentioned to it and I mentioned it, so it occurs to me I have webcams all over the place. I have them all around me, and I use them. You know, I turn them on when I want to smile at the camera and tell the audience, "Yo!" And there's a webcam photo that'll stay up there for 24 hours, or I can change it every minute. But you know, when it's off, it's off, and I relax. I heard the other day that it's possible to get inside somebody else's computer, and if they have a webcam hooked up to their computer, once you're in, you can turn it on and watch them, and they'll never even know you turned it on. They're sitting a thousand miles away, watching everything you do.
+Ah, you know I hate to just jump to it, but you mentioned to it and I mentioned it, so it occurs to me I have webcams all over the place. I have them all around me, and I use them. You know, I turn them on when I want to smile at the camera and tell the audience, "Yo!" And there's a webcam photo that'll stay up there for 24 hours, or I can change it every minute. But you know, when it's off, it's off, and I relax. I heard the other day that it's possible to get inside somebody else's computer, and if they have a webcam hooked up to their computer, once you're in, you can turn it on and watch them, and they'll never even know you turned it on. They're sitting a thousand miles away, watching everything you do.
 
 [00:54:35] David Brin:  
 Well, that is a scenario. That's a technological scenario, and under the right circumstances, of course, it can happen. The question that we have to face when we're looking at all these things that are rushing toward us is: a) How are you going to stop the advance of technology? And b) You're
@@ -1057,7 +1057,7 @@ Sure. These things are happening to some degree, and they will always happen. Th
 So, what do you think we want in this regard? For example, with air safety, what do you think we want?
 
 [00:57:00] David Brin:  
-I think we want safety, and I think we want convenience, and I think we want freedom, and I think we we will not put up with it if we don't get all of them.
+I think we want safety, and I think we want convenience, and I think we want freedom, and I think we will not put up with it if we don't get all of them.
 
 [00:57:07] Art Bell:  
 Well, then you wish to have your cake and eat it too. Unlikely.
@@ -1231,7 +1231,7 @@ You don't see big problems.
 I would like to ask people to actually parse out what the harm is. Well,
 
 [01:09:57] Art Bell:  
-Maybe there's none. I I don't know. I was just curious how you.
+Maybe there's none. I don't know. I was just curious how you.
 
 [01:10:00] David Brin:  
 Well, I would like to make sure that that child is loved. I'd like to make sure first off that there's not a huge expectation that this is going to be a duplicate of this person because he's not. He's going to be raised differently, and that he deserves to run his own life.
@@ -1410,10 +1410,10 @@ With the dolphins, it's by making squeak tones and pressing buttons. With the ch
 So it's a concept that you find potentially agreeable. In other words, you you think there could be a positive outcome to this. And the dolphins, for example, we've given speech and whatever all else we could bestow upon them would would be great fellow citizens.
 
 [01:24:22] David Brin:  
-Well, I I like to think so, but I would hate for anybody like me to make such a decision all by his own opinion and his own impression of what's to do. That's why we have this wonderful civilization based on argument. That's why you, Art Bell, have the job you have of mediating open discussions among free citizens. The whole objective of my nonfiction book, The Transparent Society, is to describe how this openness that we have is precious. It enables us to have our cake and eat it too, to have both freedom and more safety and more wealth than any other civilization has ever had. So I wouldn't want to embark on genetically engineering dolphins or chimpanzees, and especially not changing genetically meddling in human beings without an awful lot of discussion, an awful lot of investigation of the ways things might go wrong.
+Well, I like to think so, but I would hate for anybody like me to make such a decision all by his own opinion and his own impression of what's to do. That's why we have this wonderful civilization based on argument. That's why you, Art Bell, have the job you have of mediating open discussions among free citizens. The whole objective of my nonfiction book, The Transparent Society, is to describe how this openness that we have is precious. It enables us to have our cake and eat it too, to have both freedom and more safety and more wealth than any other civilization has ever had. So I wouldn't want to embark on genetically engineering dolphins or chimpanzees, and especially not changing genetically meddling in human beings without an awful lot of discussion, an awful lot of investigation of the ways things might go wrong.
 
 [01:25:18] Art Bell:  
-Well, of course, the best laid plans, right? So they they might go wrong, and that would be part of the risk. But I don't know when that's ever stopped us if we have the technological ability.
+Well, of course, the best laid plans, right? So they might go wrong, and that would be part of the risk. But I don't know when that's ever stopped us if we have the technological ability.
 
 [01:25:30] David Brin:  
 Well, yes, but there's a book out there by a guy named Edward Tenner called Why Things Bite Back: The Tragedy of Unintended Consequences.
@@ -1482,7 +1482,7 @@ Well, the amino acids that we use in our DNA happen to be the twenty amino acids
 So then, I guess you would speculate then that any life that was found would be in some way familiar or similar to ours.
 
 [01:30:41] David Brin:  
-Well, it's likely. It might look in my science fiction. I wear two hats when I talk about the alien. In my science fiction, I I roam freely and talk about other kinds of energy using a life that might exist. But wearing my science hat, I have to say that the...
+Well, it's likely. It might look in my science fiction. I wear two hats when I talk about the alien. In my science fiction, I roam freely and talk about other kinds of energy using a life that might exist. But wearing my science hat, I have to say that the...
 
 [01:30:59] Art Bell:  
 You don't believe that?
@@ -1554,7 +1554,7 @@ And I don't believe they are. But if any of them are true,
 You don't believe any of them are true.
 
 [01:34:40] David Brin:  
-Well, I I bet they're not true. But listen, I've aliens are my stock and trade, both in science and in science fiction. I'm on the committees to meet them.
+Well, I bet they're not true. But listen, I've aliens are my stock and trade, both in science and in science fiction. I'm on the committees to meet them.
 
 [01:34:52] Art Bell:  
 Well, but why would you not then, as a science fiction writer, easily imagine that having observed us and continuing to observe us, they don't want to have contact? What, in other words, what makes you think that promises of a big party, Madonna's body, or anything else would suddenly entice them to, you know, throw some dye on a crater on the moon or something?
@@ -1605,7 +1605,7 @@ Nothing like it.
 And you generally, as you say, you're even more conservative than Seth, who also, by the way, doesn't believe we're being visited right now. So you really share that point of view, but you're even more conservative than Seth by a bit, huh?
 
 [01:37:11] David Brin:  
-Well, I I wouldn't call myself too conservative in that regard. After all, I write stories that are considered to be at the hard cutting edge scientifically.
+Well, I wouldn't call myself too conservative in that regard. After all, I write stories that are considered to be at the hard cutting edge scientifically.
 
 [01:37:20] Art Bell:  
 Yeah.
@@ -2093,7 +2093,7 @@ Morton, Illinois, listening on 1470 WMBD.
 Yes, sir.
 
 [02:07:06] Caller 2 (Brad):  
-I I was wondering, Mr. Brin, it seemed like you would like to explain that a lot of UFOs are government technology that we are just keeping on the shelf. So I would just like to know a few scenarios for when that technology would be taken off the shelf.
+I was wondering, Mr. Brin, it seemed like you would like to explain that a lot of UFOs are government technology that we are just keeping on the shelf. So I would just like to know a few scenarios for when that technology would be taken off the shelf.
 
 [02:07:24] Art Bell:  
 Mm-hmm. It's a good question. I mean, after all, David, you did take apart the whole secrecy question that we just for three generations would not be possible to keep a secret, but then did allude to the fact that we could keep secrets about, say, anti-gravity.

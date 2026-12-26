@@ -111,7 +111,7 @@ Sure.
 And that dream was a point of departure for me.
 
 [00:09:20] Art Bell:  
-Well, what unnerved me, Lori, was looking at this map. We we discussed for just a moment before airtime, the ancient prophecies business on NBC. You saw that?
+Well, what unnerved me, Lori, was looking at this map. We discussed for just a moment before airtime, the ancient prophecies business on NBC. You saw that?
 
 [00:09:30] Lori Toye:  
 Yeah, I saw part of it. I didn't see all of it.
@@ -794,7 +794,7 @@ Oh, yeah. Are there changes in the world as dramatic as the ones depicted in the
 [00:56:54] Lori Toye:  
 As equal, as equal, and and that would stand to reason if we're having these types of tectonic plate movements and major changes like that in the United States, of course we're going to have them all throughout the whole planet.
 
-We will be coming out with the world map this spring, and I did want to mention for the listeners out there that if they're interested in purchasing an I Am America map, our phone number here, and we we have our our secretary was really gracious and came in tonight in the event people wanted to call in and order a map.
+We will be coming out with the world map this spring, and I did want to mention for the listeners out there that if they're interested in purchasing an I Am America map, our phone number here, and we have our our secretary was really gracious and came in tonight in the event people wanted to call in and order a map.
 
 Our phone number 602-474-1341
 
@@ -2135,7 +2135,7 @@ All right. While we're on the subject of differences, I understand that you have
 [02:06:20] Lenard Toye:  
 Well, first of all, I know that for a fact Lori has beliefs of things. I don't have beliefs of things. Basically, I'm of the opinion there's either things I know or things I don't know, and it is only based on that that I will take any action.
 
-So from that basis, she she has a very strong faith in many many things.
+So from that basis, she has a very strong faith in many many things.
 
 [02:06:43] Art Bell:  
 So then, when she had this vision and these prophecies, and she came to you and said, "Hey, hon, let's sell the house." I'm real curious how that settled on you.

@@ -174,7 +174,7 @@ The officials of New York City and state would agree with her. They're very conc
 [00:25:28] Art Bell:  
 Five. I have never heard of a five.
 
-No, I haven't either. Four was like the worst, like Ebola. They they would have in a level four lab, right? That's
+No, I haven't either. Four was like the worst, like Ebola. They would have in a level four lab, right? That's
 
 [00:25:38] William Thomas:  
 Right. That's outbreak and and Preston's hot zone book and people wearing spacesuits. Yeah, yeah, yeah. Being careful not to prick their fingers because these pathogens in a level four have no known antidote. All
@@ -260,7 +260,7 @@ Yes, thank you.
 All right. Well, that's a very very disturbing thing to receive. And how did you follow up?
 
 [00:35:05] David Peterson:  
-Okay, I I was quite alarmed as you guys are expressing. I emailed this gentleman once and then twice. On the second email, I did receive a response, and in that email, I also asked him seven specific questions, so that I could get a feel for if this guy was legit. And he did answer each question succinctly. And if you'd like, I can.
+Okay, I was quite alarmed as you guys are expressing. I emailed this gentleman once and then twice. On the second email, I did receive a response, and in that email, I also asked him seven specific questions, so that I could get a feel for if this guy was legit. And he did answer each question succinctly. And if you'd like, I can.
 
 [00:35:35] Art Bell:  
 I would like. Yes.
@@ -386,7 +386,7 @@ Yes, I've honored his request to go away and leave him alone.
 Did you try an appeal to his? I don't know, patriotic nature, I guess.
 
 [00:43:24] David Peterson:  
-Absolutely, I I thought it was his duty to come forward with this information, and I politely requested him to do so. I am contemplating contacting him one last time, although that may happen through the local paper to see if.
+Absolutely, I thought it was his duty to come forward with this information, and I politely requested him to do so. I am contemplating contacting him one last time, although that may happen through the local paper to see if.
 
 [00:43:43] Art Bell:  
 I'll tell you that's the appeal I'd try. I mean, I know that you take a risk when you come forward with this kind of information, and that you might disappear. I mean, I'm realistic about these kinds of things, but you know the stakes here are so big that I don't. I mean, how can the guy sleep at night?
@@ -1295,7 +1295,7 @@ What what I wanted to bring out, which he hasn't brought out, is this whole busi
 Yeah, emerging from labs.
 
 [02:04:25] Caller 10 (Gord):  
-That's where they're emerging from. If you look at it very closely, they they cite Several factors as being dominant in the emerging scenario: the changing global climate, the increase in air traffic, and the disturbance of jungles by man's activity, bringing these things to the surface and and whatnot. Now, if you look at that closely, we have Vietnam was a jungle that was severely disturbed, and there's a lot of air traffic out of there. There was no emerging viruses. Very strange. You think they could emerge from Vietnam, but they didn't. I think the reason was they didn't know how to emerge it back then. We didn't hadn't invented the methodology for these viruses to emerge. Certainly, we didn't have any. If you look at the climate climatological thing, all that really is is a is a shift of a fraction of a degree upwards in average annual temperatures. That's right. Yes, doesn't amount to a environmental change that would allow, say, an AIDS-like virus or a monkey virus or or an Ebola virus to exist in say Toronto or northern Finland, and yet you're getting those diseases up there. Now we've always had terrible diseases coming out of jungles, but they don't spread. They people go there, they get them, and they get infected.
+That's where they're emerging from. If you look at it very closely, they cite Several factors as being dominant in the emerging scenario: the changing global climate, the increase in air traffic, and the disturbance of jungles by man's activity, bringing these things to the surface and and whatnot. Now, if you look at that closely, we have Vietnam was a jungle that was severely disturbed, and there's a lot of air traffic out of there. There was no emerging viruses. Very strange. You think they could emerge from Vietnam, but they didn't. I think the reason was they didn't know how to emerge it back then. We didn't hadn't invented the methodology for these viruses to emerge. Certainly, we didn't have any. If you look at the climate climatological thing, all that really is is a is a shift of a fraction of a degree upwards in average annual temperatures. That's right. Yes, doesn't amount to a environmental change that would allow, say, an AIDS-like virus or a monkey virus or or an Ebola virus to exist in say Toronto or northern Finland, and yet you're getting those diseases up there. Now we've always had terrible diseases coming out of jungles, but they don't spread. They people go there, they get them, and they get infected.
 
 [02:05:56] Art Bell:  
 But of course, one might argue we live in the jet age now.

@@ -202,7 +202,7 @@ Ah, yes, remote influencing. As you know, I've probably interviewed most of the 
 Right.
 
 [00:10:06] Art Bell:  
-And when you ask them about remote influencing, they they usually get quiet for a few seconds, and they're not comfortable talking a lot about it. And you know, some of them hint that, yeah, you know, it might might indeed be possible. Others say, no, not that I've seen. You got to read between the lines, but a lot of them seem to know that something happened.
+And when you ask them about remote influencing, they usually get quiet for a few seconds, and they're not comfortable talking a lot about it. And you know, some of them hint that, yeah, you know, it might might indeed be possible. Others say, no, not that I've seen. You got to read between the lines, but a lot of them seem to know that something happened.
 
 [00:10:36] Beverly Jaegers:  
 Well, that's what happened. It was done, and we know we knew who did it, and it eventually killed the operator.
@@ -457,7 +457,7 @@ He bought me a house, and it was on television and on the AP wire, and went out 
 I'm sure.
 
 [00:23:28] Beverly Jaegers:  
-But I had had practically hysterics waiting for him to get his multi-million in, and I just I didn't want to be responsible for somebody else's money. Mine, that's different. Huh? Then I I bought a contract for myself in rubber futures, and he said, "Oh, that's silly. They're downsizing cars. That's going to be just a disaster." It tripled in a couple of weeks, and I bought bought it out, and I built myself a new kitchen. I
+But I had had practically hysterics waiting for him to get his multi-million in, and I just I didn't want to be responsible for somebody else's money. Mine, that's different. Huh? Then I bought a contract for myself in rubber futures, and he said, "Oh, that's silly. They're downsizing cars. That's going to be just a disaster." It tripled in a couple of weeks, and I bought bought it out, and I built myself a new kitchen. I
 
 [00:23:58] Art Bell:  
 See. So, then again, circling back to where I was, this stuff about there being some moral imperative not to use psychic power for these kinds of things is baloney, basically.
@@ -742,7 +742,7 @@ The emotions begin to sort of fade from wherever they're held.
 It doesn't mean you can't do it. I hear you. It's hot at the time. It's like yesterday's pancakes. If it goes too long, that we can do it, but it just is better if we get in when right after something happens.
 
 [00:39:39] Art Bell:  
-I I want to talk to you because you you objected to the word psychic, and I kind of don't blame you. I mean, most Americans' exposure to psychics is late-night TV, where they got three or four girls sitting around, you know,
+I want to talk to you because you you objected to the word psychic, and I kind of don't blame you. I mean, most Americans' exposure to psychics is late-night TV, where they got three or four girls sitting around, you know,
 
 [00:39:53] Art Bell:  
 And the screen says " certified psychics."
@@ -856,7 +856,7 @@ And they found her body that afternoon, and I was telephoned and told they'd fou
 Did they bring you in and have a little talk with you?
 
 [00:48:22] Beverly Jaegers:  
-Ah, they briefly. They they didn't understand what we were doing back then.
+Ah, they briefly. They didn't understand what we were doing back then.
 
 [00:48:27] Unknown Speaker 2:  
 Sorry.
@@ -1015,10 +1015,10 @@ All right, I've got a whole bunch of questions I want to ask you about.
 Sure.
 
 [00:59:09] Art Bell:  
-Ah, since, since, with the ability, the abilities that every human has, if they nurture them and learn, you can look in through time. Then, the obvious question is whether you can use this ability to prevent something that would occur, that would be negative. Or are we all sort of marionettes dancing to somebody's string, and what's going to happen is going to happen? In other words, let's see how to put this. If you, well, you saw the shuttle disaster. Apply that to something else. If you if you saw somebody you knew getting into a horrible automobile accident, Could you intervene and stop that? In other words, is time and the events in in time are is it all malleable? Is it all changeable?
+Ah, since, since, with the ability, the abilities that every human has, if they nurture them and learn, you can look in through time. Then, the obvious question is whether you can use this ability to prevent something that would occur, that would be negative. Or are we all sort of marionettes dancing to somebody's string, and what's going to happen is going to happen? In other words, let's see how to put this. If you, well, you saw the shuttle disaster. Apply that to something else. If you if you saw somebody you knew getting into a horrible automobile accident, Could you intervene and stop that? In other words, is time and the events in time are is it all malleable? Is it all changeable?
 
 [01:00:12] Beverly Jaegers:  
-We are creatures of total free will. Ask Fred Cole, the NASA engineer who tried to get the O-ring fixed before that happened. No, I I believe that many times we're given a warning so that we can do something about it. There are certain things we can't do anything about.
+We are creatures of total free will. Ask Fred Cole, the NASA engineer who tried to get the O-ring fixed before that happened. No, I believe that many times we're given a warning so that we can do something about it. There are certain things we can't do anything about.
 
 [01:00:34] Art Bell:  
 What's the difference? I mean, why are there some things that I'm asking you? I understand about the nature of time. Why are there some things that are inevitable you can't do anything about, and other things that you can? Why?
@@ -1435,7 +1435,7 @@ Well, a lot of people would sure like to know what's happening to our Mars probe
 Amazingly so, isn't it?
 
 [01:24:34] Art Bell:  
-Oh yeah, they they just blow up. They twit. They they go tumbling when they ought not. They crash into the atmosphere. They do everything but go where they're supposed to go.
+Oh yeah, they just blow up. They twit. They go tumbling when they ought not. They crash into the atmosphere. They do everything but go where they're supposed to go.
 
 [01:24:46] Beverly Jaegers:  
 They land with one foot on a rock.
@@ -2202,10 +2202,10 @@ Hi, Art. This is Andy from Largo, Florida.
 Yes, hi, Andy.
 
 [02:02:58] Caller 9 (Andy):  
-Good, good to talk to you. I I ran across something that I think you might get a kick out of. I get the Mufon subscription, the local here in Tampa, and they have little cartoons with jokes in them sometimes. Well, there's this one little cartoon. I should fax it to you, but it shows us it shows this real fat lady in her bathrobe heading into her living room, and she stops and she's holding a cup of coffee, and the caption says, "Oh my God, they're back!" And then it and then it says at the bottom, "The return of the of the carpet circles." And in her living room is a crop circle in her carpet.
+Good, good to talk to you. I ran across something that I think you might get a kick out of. I get the Mufon subscription, the local here in Tampa, and they have little cartoons with jokes in them sometimes. Well, there's this one little cartoon. I should fax it to you, but it shows us it shows this real fat lady in her bathrobe heading into her living room, and she stops and she's holding a cup of coffee, and the caption says, "Oh my God, they're back!" And then it and then it says at the bottom, "The return of the of the carpet circles." And in her living room is a crop circle in her carpet.
 
 [02:03:31] Art Bell:  
-Don't laugh. I I had a lady, funny as that is, it is funny. I had a lady call me who really did have carpet circles.
+Don't laugh. I had a lady, funny as that is, it is funny. I had a lady call me who really did have carpet circles.
 
 [02:03:39] Caller 9 (Andy):  
 Serious business.
@@ -2403,10 +2403,10 @@ Hey, anybody but Gore. I'd like to have my tax lowered. I think you should have 
 Have you listened to what McCain's been saying about the IRS and taxes?
 
 [02:10:06] Caller 12:  
-Oh yeah, and I know in in a few years he probably would cut our taxes, but
+Oh yeah, and I know in a few years he probably would cut our taxes, but
 
 [02:10:11] Art Bell:  
-No, he means it. I I mean he's talking about restructuring the whole damn tax thing, and that's exactly what
+No, he means it. I mean he's talking about restructuring the whole damn tax thing, and that's exactly what
 
 [02:10:17] Unknown Speaker 3:  
 He.
@@ -2861,7 +2861,7 @@ And he turned the tape over to the newscast. They played it for two weeks on the
 Well, I sure would like to get a copy of that.
 
 [02:28:34] Caller 18 (Debbie):  
-Well, if you call the Fox 10 or ABC Channel 15 here local, I'm sure they they can give you that.
+Well, if you call the Fox 10 or ABC Channel 15 here local, I'm sure they can give you that.
 
 [02:28:44] Art Bell:  
 All right, let me see. Let me pursue that because I of course I covered that event as it occurred, as you know, and I don't ever recall anything about an intercept, a couple of intercept planes. I recall a statement from a control tower operator who saw the object but did not see it on radar. Remember that. I remember just a whole parcel of eyewitness reports, many of them very reliable. I remember two events: one about 8:30, and then one later, about 10:30. But I don't recall intercepts being sent up. So if they were, and that aired in Phoenix, I sure would like that audio, and I sure would like my audience to hear it. First time caller line, you're on the air. Hi.
@@ -3125,7 +3125,7 @@ Art, you, you-it's really good reading, and you had the interview, which I reall
 Yes, the next night I was contemplating my own mortality. Putting mildly, I heard everywhere.
 
 [02:36:38] Caller 22 (Marcus):  
-Well, fortunately, you survived that, and it sounds like a lot more. What I I wanted to say also, I listened to the other night. You did an interview with Reasons to Believe people.
+Well, fortunately, you survived that, and it sounds like a lot more. What I wanted to say also, I listened to the other night. You did an interview with Reasons to Believe people.
 
 [02:36:51] Art Bell:  
 That's right.
@@ -3143,7 +3143,7 @@ Right.
 All right. So so now you understand a little bit of the why I interview in the manner that I do.
 
 [02:37:49] Caller 22 (Marcus):  
-I I give you total commendation for that. That was so well done how you handled it. I I
+I give you total commendation for that. That was so well done how you handled it. I I
 
 [02:37:56] Art Bell:  
 Appreciate that. Listen, show's over. Tell them all good night.

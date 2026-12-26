@@ -173,7 +173,7 @@ Well, it wasn't released then; it was released much later. Mogul was-you may rec
 Right, right, but didn't at the time they mention that there was a weather balloon and?
 
 [00:31:11] Art Bell:  
-Yeah, at the time, yes, that's right. At the time, it was well. They first said we've got a disc, flying saucer. Then, within 24 hours, it was a weather balloon, and then years later, the ultimate insult came when they. Do you remember that Air Force thing where they they showed us the dummies that were dropped? God, it was a mess. It was just absolutely a laughable mess. And that came with the Mogul story, and you know the cover up that replaced the cover up story. I'm sorry. I believe what I read to you tonight. I believe this man, who kept his mouth shut all his life and left the document to be opened only at his death. I believe him. Wildcard line, you are on the air. Hello.
+Yeah, at the time, yes, that's right. At the time, it was well. They first said we've got a disc, flying saucer. Then, within 24 hours, it was a weather balloon, and then years later, the ultimate insult came when they. Do you remember that Air Force thing where they showed us the dummies that were dropped? God, it was a mess. It was just absolutely a laughable mess. And that came with the Mogul story, and you know the cover up that replaced the cover up story. I'm sorry. I believe what I read to you tonight. I believe this man, who kept his mouth shut all his life and left the document to be opened only at his death. I believe him. Wildcard line, you are on the air. Hello.
 
 [00:32:09] Caller 5:  
 Hey, Art.
@@ -371,7 +371,7 @@ Okay.
 Up until that point, he had more or less, said the same story over and over again, the same account of his involvement in the Roswell incident, namely that of the base public information officer who distributed the famous press release to the news media in Roswell. And over the years, I knew Walter for ever since my first trip in to Roswell in 1994, I think it was, and a finer gentleman you could never hope to meet.
 
 [00:43:19] Art Bell:  
-All right. Well, again, he was, of course, the public relations officer at the base in 1947. Now, yeah, in in the years prior to his passing. what just for the record, what was his official story? What did he tell everybody?
+All right. Well, again, he was, of course, the public relations officer at the base in 1947. Now, yeah, in the years prior to his passing. what just for the record, what was his official story? What did he tell everybody?
 
 [00:43:38] Tom Carey:  
 His official story was that he was in his office on Tuesday, July the 8th, 1947, when he received a phone call from the base commander, the commander of the five hundred ninth bomb group, William Blanchard. That Blanchard wanted him to take down a statement that he was going to dictate to him, announcing the capture of a flying saucer, as they were called in those days. and so he took the statement down. I think it began the many rumors concerning the flying saucer, etc. Are true, and it went on for a bit. So, around noon time, First Lieutenant Haut went around to the four news media: two radio stations, two newspapers in Roswell, with the news release, press release, and went back to his desk. And that was the end of his involvement, according to his story.
@@ -449,7 +449,7 @@ Makes sense to me.
 Sure. So you don't know where this. It was a sworn affidavit, however. Were you part of? I mean, how did you know that he was doing that? Did he tell you and tell the world, or his wife, or you know, whoever?
 
 [00:53:04] Tom Carey:  
-Well, no. The the he told his family, of course, and his daughter Julie is the director of the UFO museum in Roswell, and Don Schmitt is on the board of directors, and we are good friends. So it was, and and Don and I go down to Roswell several times a year to conduct our research. So we were pretty good friends with the family. So I think it's natural that we we would know.
+Well, no. The the he told his family, of course, and his daughter Julie is the director of the UFO museum in Roswell, and Don Schmitt is on the board of directors, and we are good friends. So it was, and and Don and I go down to Roswell several times a year to conduct our research. So we were pretty good friends with the family. So I think it's natural that we would know.
 
 [00:53:38] Art Bell:  
 But he didn't. In other words, even those close to him did not know.
@@ -806,7 +806,7 @@ Yeah, this is not like the other evidence, which I admit is compelling. This is 
 I mean, again, this man was on the inside. He saw a lot. He was the right hand man of the base commander, who was when he passed away. When the base when Blanchard passed away at age 50, he was second in command of the entire Air Force. He was vice chief of staff, four stars. He was scheduled to become the nice the next chief of staff of the Air Force. Not something you would give to someone who would make a boo boo back in 1947 and get everybody excited over a weather balloon.
 
 [01:35:08] Art Bell:  
-That's right. No, that's exactly right. This really blows it open. Ah, you, you describe these beings three and a half, four feet tall, 40 pounds, perhaps frail, very frail, large heads, slightly slanted eyes, tear shaped eyes, arms that extended down below their knees. I I think it's time that our government and our military gave it up. Obviously, they've got these bodies. It's time, Tom.
+That's right. No, that's exactly right. This really blows it open. Ah, you, you describe these beings three and a half, four feet tall, 40 pounds, perhaps frail, very frail, large heads, slightly slanted eyes, tear shaped eyes, arms that extended down below their knees. I think it's time that our government and our military gave it up. Obviously, they've got these bodies. It's time, Tom.
 
 [01:35:48] Tom Carey:  
 You would think, you would think, especially the, you know, I think people are accepting. I mean, it's not the days of remember the old. science fiction movies with the Earth versus the flying saucers, that sort of stuff.
@@ -818,7 +818,7 @@ Of course, yes.
 Not those days anymore.
 
 [01:36:09] Art Bell:  
-Although one has to wonder if there is something beyond what you know and and and I know now tonight that they may have found out that caused them to keep this secret. In other words, more than just building on a lie or holding on to a lie. Maybe there's something that they they found out some technology that you know was back engineered. I don't know.
+Although one has to wonder if there is something beyond what you know and and and I know now tonight that they may have found out that caused them to keep this secret. In other words, more than just building on a lie or holding on to a lie. Maybe there's something that they found out some technology that you know was back engineered. I don't know.
 
 [01:36:32] Tom Carey:  
 The only other thing that makes quasi sense is that in the early '60s, the Brookings Institution
@@ -935,7 +935,7 @@ Yes, total. Believe there. Well, one is one is what we call a body site. It wasn
 Actually, I was going to additionally ask: Is there any possibility, or has it been suggested, Tom, that we may have shot it down?
 
 [01:43:43] Tom Carey:  
-We've heard that question asked. We have no indication that it was shot down. Perhaps it had something to do with there were various locations in New Mexico, which was highly secret at that time, that had radar. And the thought, the only other thought that it could have happened is something malfunctioning because of the radar. We we don't know. It's just speculation, but those are the two possibilities. Of we know that there was a tremendous thunder and lightning storm going on that night. It's the monsoon season for New Mexico,
+We've heard that question asked. We have no indication that it was shot down. Perhaps it had something to do with there were various locations in New Mexico, which was highly secret at that time, that had radar. And the thought, the only other thought that it could have happened is something malfunctioning because of the radar. We don't know. It's just speculation, but those are the two possibilities. Of we know that there was a tremendous thunder and lightning storm going on that night. It's the monsoon season for New Mexico,
 
 [01:44:27] Art Bell:  
 Right?
@@ -1046,7 +1046,7 @@ Absolutely
 I wouldn't close out the possibility that at some level somebody is considering whether it's time to come clean.
 
 [01:50:27] Tom Carey:  
-We've heard from one witness. We didn't believe everything he said because we we we caught him fabricating documents. This was after he passed away, but he was. We believe he was connected, and in the in his final days, he told us that the game continues. And what is that game? He said they're they're trying to run out the clock.
+We've heard from one witness. We didn't believe everything he said because we caught him fabricating documents. This was after he passed away, but he was. We believe he was connected, and in the in his final days, he told us that the game continues. And what is that game? He said they're they're trying to run out the clock.
 
 [01:51:01] Art Bell:  
 Well, the clock is running out.
@@ -1403,7 +1403,7 @@ Yes.
 And and pounding it in a palm and saying you don't remember any of this, this didn't happen, you didn't see this and so, what what do you know of this?
 
 [02:10:52] Tom Carey:  
-Well, in our book we bring out some of the the heavy as you call them heavy handed tactics that our Air Force used to silence witnesses. One thing that wasn't previously known was that they turned the homes of the ranchers up in Corona upside down and inside out, looking for pieces debris that they thought they had taken from the site, they just they ripped up floorboards. They they cut into meal sacks that they use to feed the cattle. They just turned that place upside down. As far as threatening witnesses, they specialized in threatening the witnesses, civilian witnesses that had seen the bodies. And what they would do is they would, if it was, you know, a child and the parents, they would take the child into one room and say, “We’re going to kill your parents,” and they would take the parents...
+Well, in our book we bring out some of the the heavy as you call them heavy handed tactics that our Air Force used to silence witnesses. One thing that wasn't previously known was that they turned the homes of the ranchers up in Corona upside down and inside out, looking for pieces debris that they thought they had taken from the site, they just they ripped up floorboards. They cut into meal sacks that they use to feed the cattle. They just turned that place upside down. As far as threatening witnesses, they specialized in threatening the witnesses, civilian witnesses that had seen the bodies. And what they would do is they would, if it was, you know, a child and the parents, they would take the child into one room and say, “We’re going to kill your parents,” and they would take the parents...
 
 [02:11:54] Art Bell:  
 Oh God.
@@ -1421,7 +1421,7 @@ Oh yes, yes.
 By him?
 
 [02:12:55] Tom Carey:  
-Yes. The the Anaya brothers and Pete Anaya's wife recall vividly when Wilcox came around. The Anaya brothers had they were friends of Lieutenant Governor Joseph "Little Joe" Montoya at the time, and Montoya had seen the bodies in the hangar, and it really just shook him up. And he had the Anayas pick him up over at the base, and he told them the whole story. And a few days later, Sheriff Wilcox came calling, and shortly after that, they brought in the Senator Dennis Chavez to speak to the Anaya brothers, never to speak about this, or else, as Pete tells it, he said the FBI will get you. So they used Senator Chavez, they used Sheriff Wilcox, they had the majority owner of the radio station KGFL escort Brazel around to the media to get when he when they had him change the story. So with Walt Whitmore. They they threatened him with loss of his FCC license. So that's how they got to the civilians, because as you know, the military has no direct authority over civilians unless it's a time of martial law.
+Yes. The the Anaya brothers and Pete Anaya's wife recall vividly when Wilcox came around. The Anaya brothers had they were friends of Lieutenant Governor Joseph "Little Joe" Montoya at the time, and Montoya had seen the bodies in the hangar, and it really just shook him up. And he had the Anayas pick him up over at the base, and he told them the whole story. And a few days later, Sheriff Wilcox came calling, and shortly after that, they brought in the Senator Dennis Chavez to speak to the Anaya brothers, never to speak about this, or else, as Pete tells it, he said the FBI will get you. So they used Senator Chavez, they used Sheriff Wilcox, they had the majority owner of the radio station KGFL escort Brazel around to the media to get when he when they had him change the story. So with Walt Whitmore. They threatened him with loss of his FCC license. So that's how they got to the civilians, because as you know, the military has no direct authority over civilians unless it's a time of martial law.
 
 [02:14:31] Art Bell:  
 That's right. All right, Greg in Cape Cod, Massachusetts. Hi there. You're on with Tom Carey.

@@ -1903,7 +1903,7 @@ Okay.
 It's an old frontier prison that they have turned into a museum, and they do tours, and it's a wonderful place to experience as far as prison life goes.
 
 [02:03:56] Art Bell:  
-I I wouldn't choose words like wonderful. Well,
+I wouldn't choose words like wonderful. Well,
 
 [02:04:01] Barbara McBeath:  
 It's really eye opening, and I just to see the thing was built back in the 1800s, and it was a frontier prison, and the military helped get it started, and then they I think they used prisoners to work on a lot of the section of the prison.

@@ -181,7 +181,7 @@ Hey, how you doing? I was calling about Bill Clinton's speech tonight.
 Yes.
 
 [00:29:46] Caller 5:  
-And all I can say was, I'm. First of all, I'm really nervous. But I was, I was, I grew up in El Salvador, and a lot of the presidents Before, before all the bad stuff happened there, we're talking about government taking care of you, you know. And the weird thing about it is, is that somebody said that in in the Republican convention, They Mentioned the line, and I think it's the truth that a government that can that can give you everything cannot, I mean, has the power to take everything from you.
+And all I can say was, I'm. First of all, I'm really nervous. But I was, I was, I grew up in El Salvador, and a lot of the presidents Before, before all the bad stuff happened there, we're talking about government taking care of you, you know. And the weird thing about it is, is that somebody said that in the Republican convention, They Mentioned the line, and I think it's the truth that a government that can that can give you everything cannot, I mean, has the power to take everything from you.
 
 [00:30:32] Art Bell:  
 Of course, of course does actually before government can give you anything, if you think it over, it must first take it away, sir. Thank you very much for the call. The government does not have any income except that which we give it. So when the government talks about giving something to us, it must first take it away. I mean, think about it. The government has no money of its own; it can't give us squat. But but it can take away and then redistribute. That's about the only thing government can actually do when you think it over. Wildcard line, you're on the air. Hello.
@@ -1184,7 +1184,7 @@ Well, if it turns down, it turns out that our military did it, and it's being co
 My name is Jeremy, and I've passed you some stuff. I'm very strongly suspicious that it was an error, much like your guest had talked about.
 
 [01:27:17] Art Bell:  
-All right, sir. Thank you. If it turns out to be that, we're in big trouble. I mean, that's a gigantic cover-up. Gigantic. So many people would have had to have been aware that there was a live firing of a missile in the vicinity of this aircraft. I mean, you got to sit down and think about it. They they would have to know the pilot, the people on the ground that cleared the firing, or if it was an accident, ditto. So it would be a massive cover-up, and if that was the case, then God help us, right? If it was domestic violence, then God help us. That's what I would say. But I, I have been leaning toward a missile, whatever the source, more than other theories. Just leaning toward. I mean, I have no way of knowing until, till we really know. Wildcard line, you're on the air. Hi.
+All right, sir. Thank you. If it turns out to be that, we're in big trouble. I mean, that's a gigantic cover-up. Gigantic. So many people would have had to have been aware that there was a live firing of a missile in the vicinity of this aircraft. I mean, you got to sit down and think about it. They would have to know the pilot, the people on the ground that cleared the firing, or if it was an accident, ditto. So it would be a massive cover-up, and if that was the case, then God help us, right? If it was domestic violence, then God help us. That's what I would say. But I, I have been leaning toward a missile, whatever the source, more than other theories. Just leaning toward. I mean, I have no way of knowing until, till we really know. Wildcard line, you're on the air. Hi.
 
 [01:28:20] Caller 27 (Jason):  
 Hey, hi, Art. How you doing?
@@ -1301,13 +1301,13 @@ It was the strangest thing, you know, and I didn't catch all the details. I was 
 Did it show like a hole in the garage roof or what?
 
 [01:35:01] Caller 29 (Ron):  
-Well, it must have, but like I say, I was in another room, and I wasn't watching the set. I was just listening to it, and I heard them talking about. They they made sort of a joke about it. They said that. Well,
+Well, it must have, but like I say, I was in another room, and I wasn't watching the set. I was just listening to it, and I heard them talking about. They made sort of a joke about it. They said that. Well,
 
 [01:35:12] Art Bell:  
 Yeah, a missile ruin your day every
 
 [01:35:13] Caller 29 (Ron):  
-Time. They they called it friendly fire, you know, kind of in an amusing tone, sort of.
+Time. They called it friendly fire, you know, kind of in an amusing tone, sort of.
 
 [01:35:21] Art Bell:  
 I have not quite understood that phrase, " friendly fire." Well, you know, in other words, if you're on the business end of a missile, there's nothing friendly about it.
@@ -1653,7 +1653,7 @@ Yes.
 Okay. On that day, 9 miles off the coast of New Jersey, 6 miles outside of our the territorial waters, U S. waters, The U.S. Navy had a live fire where they launched. Well,
 
 [02:01:37] Art Bell:  
-They they denied that. That that early on was said there was indeed an exercise going out on out there, but they said it was not live fire.
+They denied that. That that early on was said there was indeed an exercise going out on out there, but they said it was not live fire.
 
 [02:01:50] Caller 38:  
 That's what they're saying. Sir, I can't I can't swear to it. I wasn't there, but I do know a few people who were there, and they did launch. Three missiles were set away. I have I can confirm which types they were.
@@ -2498,7 +2498,7 @@ Well, I'm not sure that you're helping. I mean, by sounding very articulate and 
 Well, there's millions and millions of marijuana poster people, I suppose. You know, and as I say, they do everything under the sun. I just don't think that the real issue is marijuana any more than it's alcohol or tobacco or anything. I think that the real issue that's critical to our development as humans is self-awareness and personal responsibility across the board. Whether it's about how many drinks you have, or whether you choose to go out and get in a car after you drink, you know. And I think that a lot of these okay,
 
 [02:48:21] Art Bell:  
-But even even saying all that, which does sound very reasonable, the government does have some proper role in seeing to the safety and welfare of those that it governs. I mean, that is one appropriate role for the government, as in what, for example, the FDA does, or as in limiting a very very dangerous drugs and crack cocaine, heroin, PCP, LSD, you name it. I understand with those class of drugs why the government has a proprietary interest in in in limiting access to all of that.
+But even even saying all that, which does sound very reasonable, the government does have some proper role in seeing to the safety and welfare of those that it governs. I mean, that is one appropriate role for the government, as in what, for example, the FDA does, or as in limiting a very very dangerous drugs and crack cocaine, heroin, PCP, LSD, you name it. I understand with those class of drugs why the government has a proprietary interest in limiting access to all of that.
 
 [02:49:03] Caller 50:  
 I do too, and it does get complicated when you start discussing the ramifications of making any particular drug legal. But I think that a person with a well developed sense of responsibility, you know, that comes from probably comes from a two parent home, although maybe not, you know, but comes from just

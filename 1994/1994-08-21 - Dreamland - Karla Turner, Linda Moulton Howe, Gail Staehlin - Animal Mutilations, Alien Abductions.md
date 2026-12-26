@@ -475,7 +475,7 @@ I would not rule it out, honestly. And although six years ago I would have absol
 Something that's been going on for a long, long time.
 
 [00:34:32] Karla Turner:  
-Right. We may be coming to new perceptive, and just for metaphorical terms, a tricameralism of the psyche. We are a bicameral psyche right now in, in a number of ways. We may be developing a new set of perceptive abilities that will take us to another stage of-
+Right. We may be coming to new perceptive, and just for metaphorical terms, a tricameralism of the psyche. We are a bicameral psyche right now in a number of ways. We may be developing a new set of perceptive abilities that will take us to another stage of-
 
 [00:34:49] Art Bell:  
 Is that, is that some sort of process of evolution, do you think?
@@ -666,7 +666,7 @@ Academic colleagues?
 Yeah, that's right.
 
 [00:50:08] Karla Turner:  
-Very little. In, in confidence, several have talked about personal sighting experiences, but never publicly. I left the area where I was teaching in 1991. Was the last semester I taught in the spring, and I moved to another state. So I really haven't been in contact with them since then. What they may think about it now, I can't tell you.
+Very little. In confidence, several have talked about personal sighting experiences, but never publicly. I left the area where I was teaching in 1991. Was the last semester I taught in the spring, and I moved to another state. So I really haven't been in contact with them since then. What they may think about it now, I can't tell you.
 
 However, they have. They are among the rest of the population in this abduction statistic field. That there are people at the university level who have experiences, just like there are. In one case, probably the most extreme as far as deprivation I know, a case in the Ozark Mountains of a family so remote and so without access to what we would think of as contaminating material. They had no electricity, no television, no, no any really contact, very menial labor, and the woman was totally illiterate and couldn't read. And yet her experiences parallel those of the college professors and the doctors and the artists and the housewives who also have this.
 
@@ -1133,10 +1133,10 @@ Yeah,
 [01:19:36] Karla Turner:  
 Well, that's very important. But if you're not being pushed, if you're not being stressed, I don't see what purpose will serve by doing this. You will change your life so dramatically with this knowledge if you uncovering that. I sleep a lot better. Right, and you can never forget it once you have uncovered it.
 
-So if you're not prepared for a real alteration in in your life, I don't see why you would want to pursue it.
+So if you're not prepared for a real alteration in your life, I don't see why you would want to pursue it.
 
 [01:19:57] Art Bell:  
-All right, thank you. So, in, in your view, unless there are psychological reasons, it could be more damaging to pursue it than to just leave it alone.
+All right, thank you. So, in your view, unless there are psychological reasons, it could be more damaging to pursue it than to just leave it alone.
 
 [01:20:09] Karla Turner:  
 I won't say damaging, but I think frustrating. As far as being, she said, Now, if I delve into it, give me reasons why I should know what I can do. We don't know what we can do yet. I, that's why it would be very frustrating.
@@ -1384,7 +1384,7 @@ I'm familiar with that scenario.
 And what is your belief that that this is what could be happening?
 
 [01:33:25] Karla Turner:  
-Well, it could be a partially or somewhat or a totally correct account of things that occurred. I'm not ruling that out. The level of its accuracy is something that's open to debate. I certainly think perhaps that's a metaphorical way of accounting for species coming in with the capability to genetically alter us, so that we become a different race, and we become, in, in a metaphorical sense, their offspring. I can see that as a possibility, as much as it being a literal story, or as much as it being a bewildered writer's attempt to our group's attempt to account for a phenomenon they couldn't otherwise explain. I don't know.
+Well, it could be a partially or somewhat or a totally correct account of things that occurred. I'm not ruling that out. The level of its accuracy is something that's open to debate. I certainly think perhaps that's a metaphorical way of accounting for species coming in with the capability to genetically alter us, so that we become a different race, and we become, in a metaphorical sense, their offspring. I can see that as a possibility, as much as it being a literal story, or as much as it being a bewildered writer's attempt to our group's attempt to account for a phenomenon they couldn't otherwise explain. I don't know.
 
 [01:34:09] Art Bell:  
 Dr. Turner, who would you say is doing research that you most particularly admire right now of all the people in the field?

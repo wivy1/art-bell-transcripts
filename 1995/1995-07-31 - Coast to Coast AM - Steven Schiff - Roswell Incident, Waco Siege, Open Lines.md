@@ -32,7 +32,7 @@ I'm glad to have you. And I know it's a particular stress because I know you're 
 All right, Congressman. Let's go back a little bit before we get to what's happened. And one of the reasons I want to have you on: How in the world did you get involved in the beginning in all of this? In other words, why call for an investigation into what happened in Roswell? What piqued your interest?
 
 [00:03:42] Steven Schiff:  
-Well, first I just want to, Art, get in one thing, and hope we we can get to it at some point, but this is just for listeners in New Mexico. There was a article in the in the Albuquerque Journal Saturday morning, written by a gentleman named Richard Parker, who's the Albuquerque Journal's Washington correspondent, about the General Accounting Report that I released, received Friday and released Friday, that states my conclusion that this was a balloon, and I have never stated any conclusion. So, to say the least, this article is way off. So, at the appropriate time, I'd like to go back and -
+Well, first I just want to, Art, get in one thing, and hope we can get to it at some point, but this is just for listeners in New Mexico. There was a article in the in the Albuquerque Journal Saturday morning, written by a gentleman named Richard Parker, who's the Albuquerque Journal's Washington correspondent, about the General Accounting Report that I released, received Friday and released Friday, that states my conclusion that this was a balloon, and I have never stated any conclusion. So, to say the least, this article is way off. So, at the appropriate time, I'd like to go back and -
 
 [00:04:19] Art Bell:  
 Oh, we, we absolutely will.
@@ -308,7 +308,7 @@ I read the entire report and I saw no conclusion reached.
 [00:23:12] Steven Schiff:  
 I don't think they - I think they were very careful, as I've been not to not to offer one. So, thank you for letting me get all that out there. That have to correct that.
 
-Now here is is what is in the report. The report found two documents from this era that still existed. One was an FBI teletype, and one was it seemed to be like an internal newsletter on the base, sort of a chatty newsletter. Both of those referred to a balloon with a radar tracking device. That means, I am told, weather balloon. In other words, both those references were to weather balloon. But we we know from what the Air Force told us last year, it wasn't a weather balloon.
+Now here is is what is in the report. The report found two documents from this era that still existed. One was an FBI teletype, and one was it seemed to be like an internal newsletter on the base, sort of a chatty newsletter. Both of those referred to a balloon with a radar tracking device. That means, I am told, weather balloon. In other words, both those references were to weather balloon. But we know from what the Air Force told us last year, it wasn't a weather balloon.
 
 [00:23:54] Art Bell:  
 So that would have that that would have been earlier cooked stuff for the original cover story.
@@ -362,7 +362,7 @@ Actually, if if these are permanent records, there is no such authority.
 There is no.
 
 [00:27:08] Steven Schiff:  
-Doesn't exist. There can always be special circumstances, I guess. But the military has a system for disposing of records in any event, and the system is, as a form is filled out when records are destroyed, that at least records what they were and who destroyed them. And again, authority means under what military regulation, because the military paperwork is identified under military regulations, and someone's supposed to put down ‘According to this Air Force regulation, this is why they're destroyed.’ That paperwork doesn't exist in this particular case. The military's response is it doesn't exist for the records of 1950 either. Implication: Whatever happened, happened, and it shouldn't have. But it's not a conspiracy. But but I think that those records had the most likely chance of having good information in in internal communication in the military about what happened at Roswell.
+Doesn't exist. There can always be special circumstances, I guess. But the military has a system for disposing of records in any event, and the system is, as a form is filled out when records are destroyed, that at least records what they were and who destroyed them. And again, authority means under what military regulation, because the military paperwork is identified under military regulations, and someone's supposed to put down ‘According to this Air Force regulation, this is why they're destroyed.’ That paperwork doesn't exist in this particular case. The military's response is it doesn't exist for the records of 1950 either. Implication: Whatever happened, happened, and it shouldn't have. But it's not a conspiracy. But but I think that those records had the most likely chance of having good information in internal communication in the military about what happened at Roswell.
 
 [00:28:02] Art Bell:  
 I
@@ -626,7 +626,7 @@ With respect to Bill Zeliff's conclusion, I've listened. I've listened to Bill, 
 Very.
 
 [00:46:03] Steven Schiff:  
-And I don't know if they're all talking about the same thing. I think what maybe they are, but but the most that Bill has said, Bill Zeliff from New Hampshire, co-chairman of these hearings, is that he believes that the the that the this was such an important matter at the time, such a touchy matter for legitimate reasons. Janet Reno was brand new as attorney general of the United States, that the president would would want to be involved in some way in in the final decision.
+And I don't know if they're all talking about the same thing. I think what maybe they are, but but the most that Bill has said, Bill Zeliff from New Hampshire, co-chairman of these hearings, is that he believes that the the that the this was such an important matter at the time, such a touchy matter for legitimate reasons. Janet Reno was brand new as attorney general of the United States, that the president would would want to be involved in some way in the final decision.
 
 [00:46:33] Art Bell:  
 Hard to imagine he wouldn't be.
@@ -913,7 +913,7 @@ Thanks a lot. This is Mike in Madison.
 Madison, Wisconsin. Yes, sir.
 
 [01:13:11] Caller 2 (Mike):  
-Congressman, I first want to applaud you for your tenacity in in approaching any of these issues, especially the Roswell one. The thing that I really wonder about is, does your inquiry have to stop where it is at this point? I mean, assuming that that if something did crash and they are withholding information, I can't see that they would just throw the parts away after a while. So they must be somewhere in some warehouse, being guarded by someone. And so I would assume somebody still knows about it.
+Congressman, I first want to applaud you for your tenacity in approaching any of these issues, especially the Roswell one. The thing that I really wonder about is, does your inquiry have to stop where it is at this point? I mean, assuming that that if something did crash and they are withholding information, I can't see that they would just throw the parts away after a while. So they must be somewhere in some warehouse, being guarded by someone. And so I would assume somebody still knows about it.
 
 [01:13:44] Art Bell:  
 All right.
@@ -1001,7 +1001,7 @@ And I think one of the purposes of the Waco hearings is the idea that Congress i
 That's one thing I can say about the television media is that you know we have these live hearings. As far as everything else, the news and everything else, I think it's pretty much worthless to trust the media, the television in particular. I think they do everything they can to distort things or just spin things the way they they want.
 
 [01:20:24] Steven Schiff:  
-Well, let me tell you, I think I hope that people have had the opportunity to watch these hearings as much as possible in in live form or or word for word form. I mean, and that's because I think that there was a deliberate intention to manipulate the media in this particular case. And and Art, I've got an example or two if I got time here.
+Well, let me tell you, I think I hope that people have had the opportunity to watch these hearings as much as possible in live form or or word for word form. I mean, and that's because I think that there was a deliberate intention to manipulate the media in this particular case. And and Art, I've got an example or two if I got time here.
 
 [01:20:49] Art Bell:  
 All right.
@@ -1518,7 +1518,7 @@ I enjoy Rush. I don't do my program as Rush does.
 Oh.
 
 [02:05:18] Art Bell:  
-In other words, I don't limit discussion to politics by a long shot, and there are some nights when we we never talk about it.
+In other words, I don't limit discussion to politics by a long shot, and there are some nights when we never talk about it.
 
 [02:05:26] Caller 12:  
 Oh, how long is your program?
@@ -1765,7 +1765,7 @@ I just had a couple of comments to make for what they call themselves, "Doc Demo
 Yep, yep.
 
 [02:19:03] Caller 16:  
-Well, I- America, to me, is one of the greatest countries in the world. It is the greatest country in the world. But any time you have any organization that comes in and takes on the duty of judge, jury, and executioner, I mean, look at O.J. Simpson. He's been on trial for a million years. They have a hard time putting guys in prison or executing people that actually murder people. And here we have a group go down there and take on that entire proceeding, and and the sentence was obviously death, and all of a sudden they're talking like maybe these people might get out of it. And my big question is this: with all the spin doctoring that goes on, and with all of the the you know how they they do damage control and the mock rehearsals of the examinations,
+Well, I- America, to me, is one of the greatest countries in the world. It is the greatest country in the world. But any time you have any organization that comes in and takes on the duty of judge, jury, and executioner, I mean, look at O.J. Simpson. He's been on trial for a million years. They have a hard time putting guys in prison or executing people that actually murder people. And here we have a group go down there and take on that entire proceeding, and and the sentence was obviously death, and all of a sudden they're talking like maybe these people might get out of it. And my big question is this: with all the spin doctoring that goes on, and with all of the the you know how they do damage control and the mock rehearsals of the examinations,
 
 [02:19:56] Art Bell:  
 Yes,
@@ -2606,7 +2606,7 @@ Yes, you were surprised at Janet Reno refusing to accept any blame for this, act
 Yes, sir.
 
 [03:08:22] Caller 28:  
-That that didn't surprise me one little bit. Not I'm not saying this because of Janet Reno, because anybody who has had any experience in fighting the federal government, I mean high level bureaucrats, is going to tell you that bureaucrats have gotten to the point they think they're little gods and they they never admit doing anything wrong. I mean that's just that's just their mindset. You know what they do is right because they do it because they can't do wrong. They're incapable of doing anything wrong. I'm sorry, that's that's just the way things have gotten.
+That that didn't surprise me one little bit. Not I'm not saying this because of Janet Reno, because anybody who has had any experience in fighting the federal government, I mean high level bureaucrats, is going to tell you that bureaucrats have gotten to the point they think they're little gods and they never admit doing anything wrong. I mean that's just that's just their mindset. You know what they do is right because they do it because they can't do wrong. They're incapable of doing anything wrong. I'm sorry, that's that's just the way things have gotten.
 
 [03:08:52] Art Bell:  
 Well, it's to a point now. I care much less about them than I do the relationship between the American people and what they perceive as their government. It's getting dangerous.

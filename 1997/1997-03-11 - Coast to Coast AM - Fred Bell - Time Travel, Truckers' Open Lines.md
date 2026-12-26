@@ -373,7 +373,7 @@ Ah.
 You see what I mean? But I actually was able to do that, and it was it it caused me to have a new respect for life, basically. But in
 
 [00:23:40] Art Bell:  
-Other words, there is not a future in in this timeline until we create it.
+Other words, there is not a future in this timeline until we create it.
 
 [00:23:46] Fred Bell:  
 Right. Exactly. Until the whole human the bulk of humanity creates it. And the same thing I found out. I didn't go in the past, but I also found out about the past. If you were to go back, let's say, and if you were to get in a time machine and go back in the past and try to get rid of Hitler, as an example, would would that change today? No, it wouldn't, because only a small amount of energy has gone back into a reflection of of what time, you know, like the the reflection or the echo of time, and made a change back there. It would it would cause some changes in the present, but very few, and not not enough that anybody would notice, because the mass consciousness of energy is right here here and now.
@@ -564,7 +564,7 @@ A coil, but it's not wound. Each turn does the next, the next, to the next to am
 Down. I understand. Yes. Okay.
 
 [00:33:04] Fred Bell:  
-So everything, a whole lot of stuff goes in and nothing comes out. You follow me? Okay. Then what happens is we have a very high powered laser in in the tube itself becomes a very high powered laser field.
+So everything, a whole lot of stuff goes in and nothing comes out. You follow me? Okay. Then what happens is we have a very high powered laser in the tube itself becomes a very high powered laser field.
 
 [00:33:20] Art Bell:  
 Okay. And
@@ -612,7 +612,7 @@ Because we're they on a hill.
 Sure.
 
 [00:35:01] Fred Bell:  
-The car wasn't moving. The car had stopped. It had two headlights, and one of the headlights, the photon beam coming out of the headlights were a little bitty spot. In other words, it wasn't a solid beam like you would see coming out of a car headlight because we were moving up in in higher energy. We were moving up towards the speed of light in energy now, not traveling physically, but in energy. So the photon beam we were matching its speed, so you could see speckle lines. And the left side of the headlight it was like a bunch of white spots hitting the street, and the right side of the headlight hadn't even hit the street yet. That was the interesting thing that happened.
+The car wasn't moving. The car had stopped. It had two headlights, and one of the headlights, the photon beam coming out of the headlights were a little bitty spot. In other words, it wasn't a solid beam like you would see coming out of a car headlight because we were moving up in higher energy. We were moving up towards the speed of light in energy now, not traveling physically, but in energy. So the photon beam we were matching its speed, so you could see speckle lines. And the left side of the headlight it was like a bunch of white spots hitting the street, and the right side of the headlight hadn't even hit the street yet. That was the interesting thing that happened.
 
 [00:35:41] Art Bell:  
 Wow!
@@ -675,7 +675,7 @@ Well, now as you know, in the Philadelphia experiment,
 Right,
 
 [00:38:25] Art Bell:  
-It is legend or it is said that people were affected very much in the same way, or even more so, or even at the extreme, ended up in in the middle of metal in a ship. Oh, it was horrible.
+It is legend or it is said that people were affected very much in the same way, or even more so, or even at the extreme, ended up in the middle of metal in a ship. Oh, it was horrible.
 
 [00:38:39] Fred Bell:  
 Right, right. Well, the for example, if in this type of pie machine, I plan to build another one one of these days, the next one will actually fly because you would have to lift if you were going to go back into the path. For example, you might end up inside of a mountain if you don't get get some altitude above the surface of the earth. And the Philadelphia experiment, they weren't really knowing what they were doing. It started out as radar invisibility.
@@ -1254,7 +1254,7 @@ Yeah, no, that's a good question. Yeah, it definitely does because I was educate
 That is true.
 
 [01:13:29] Fred Bell:  
-Yeah, and I've been working with a group over in in Egypt now that are exploring using sound sound energies to and also ultrasound to look for hidden chambers. We did the same thing up at Dulce, New Mexico, and they just start doing it down there now. I also ran into the politics of the of the Great Pyramid working with Zami, who is the curator of the pyramid, who I knew when he was a teenager. Are you talking
+Yeah, and I've been working with a group over in Egypt now that are exploring using sound sound energies to and also ultrasound to look for hidden chambers. We did the same thing up at Dulce, New Mexico, and they just start doing it down there now. I also ran into the politics of the of the Great Pyramid working with Zami, who is the curator of the pyramid, who I knew when he was a teenager. Are you talking
 
 [01:13:55] Art Bell:  
 About Zahi Hawass?
@@ -2743,7 +2743,7 @@ Oh yeah, we were just talking about you tonight at the terminal about all the th
 I hope so. Listen, what is your attitude about these so-called truckers' networks?
 
 [02:27:32] Caller 22:  
-Well, I think there is a lot of people who listen to you. A lot of truckers, you know, they they really look for something that piques their interest, and you do a heck of a job. I'm not a conservative, but I'll tell you something. I really respect you because you're pretty darn fair, and that's what I'm looking for. You know, I'm just looking for somebody who piques my interest and someone who is fair because just bashing somebody from the other side is no good. You know.
+Well, I think there is a lot of people who listen to you. A lot of truckers, you know, they really look for something that piques their interest, and you do a heck of a job. I'm not a conservative, but I'll tell you something. I really respect you because you're pretty darn fair, and that's what I'm looking for. You know, I'm just looking for somebody who piques my interest and someone who is fair because just bashing somebody from the other side is no good. You know.
 
 [02:27:59] Art Bell:  
 I know. I appreciate your call, sir. Thank you. And what I'm trying to prove here is that truckers are not a class unto themselves in the sense that they can be programmed to and they will automatically go to the Truckers Network, whatever it is, west of the Rockies. You're on the air. Hello.
@@ -3133,7 +3133,7 @@ But there's a bunch of us get together on a pretty good coverage repeater in mid
 Well, what I'm trying to do is to talk to the broadcasters in a sense and let them hear from you guys because I know we've got more truckers listening than these so-called truckers networks. Yeah,
 
 [02:37:27] Caller 34 (Nick):  
-They're kind of stale. You know, I'm Charlie Douglas, Road Gang and stuff like that, I've been on the road off and on for about twenty years or so. Of course, I don't fit the stereotype anyway. I don't wear Tony Lama boots and don't don't have a chain drive wallet. But I'm a rock and roller too. But the truckers and that's I guess are okay if you want to hear a weather forecast in Southwest Missouri when you're in in Eastern Tennessee. But I really enjoy your show. And like I said, there's a bunch of us out here, and you know, you're the topic of conversation during the break.
+They're kind of stale. You know, I'm Charlie Douglas, Road Gang and stuff like that, I've been on the road off and on for about twenty years or so. Of course, I don't fit the stereotype anyway. I don't wear Tony Lama boots and don't don't have a chain drive wallet. But I'm a rock and roller too. But the truckers and that's I guess are okay if you want to hear a weather forecast in Southwest Missouri when you're in Eastern Tennessee. But I really enjoy your show. And like I said, there's a bunch of us out here, and you know, you're the topic of conversation during the break.
 
 [02:37:57] Art Bell:  
 I thank you, my friend. Thank you very much for the call. Wildcard line, you're on the air. Hi.
@@ -4219,7 +4219,7 @@ Actually, I think there are several truckers networks.
 Oh yeah.
 
 [03:17:29] Art Bell:  
-And and it's kind of like they think if they they put it up and they play country music and they say we are a truckers network, automatically it's going to bring the truckers. And I don't think it works that way.
+And and it's kind of like they think if they put it up and they play country music and they say we are a truckers network, automatically it's going to bring the truckers. And I don't think it works that way.
 
 [03:17:39] Caller 57 (Dwight):  
 No, not necessarily. I want to ask you one question about somebody that you may have talked to on ham radio without giving his call sign. Okay. His name is Doug. He travels the country picking up wrecked airplanes. That you may have talked to him on one sixty.

@@ -984,7 +984,7 @@ I just thought that whatever it was at that time had left, and then these geese,
 [01:10:45] Art Bell:  
 All right, sir, I, I thank you.
 
-And again, it's the sense or the feeling, and another story with regard to a dog. Isn't that interesting? Animals do seem to feel things that, or, or, or feel them earlier than we do, or are more aware of them. And it has to do with the fact that they are closer to nature than are we, even though they may live in homes with us. They don't partake of the 20th century the way we do, and all the noise and the inherent interruption that we have, and so they they are faster to sense a presence. There are some people though that are rather sensitive to this sort of thing, and they feel it early and quickly, as an animal would. But for most of us, an animal is a pretty good monitor.
+And again, it's the sense or the feeling, and another story with regard to a dog. Isn't that interesting? Animals do seem to feel things that, or, or, or feel them earlier than we do, or are more aware of them. And it has to do with the fact that they are closer to nature than are we, even though they may live in homes with us. They don't partake of the 20th century the way we do, and all the noise and the inherent interruption that we have, and so they are faster to sense a presence. There are some people though that are rather sensitive to this sort of thing, and they feel it early and quickly, as an animal would. But for most of us, an animal is a pretty good monitor.
 
 Haven't you ever felt something that your dog first felt? It'll get up and start to bark, or your cat will totally freak out, or whatever animal you have around, and then you'll feel it. Something's close. Something's near. There's a presence. Maybe nothing more than that. They feel it first, usually.
 
@@ -1585,7 +1585,7 @@ So, his older brother decides to call and see if he can find Barry. And his frie
 Something was there.
 
 [01:48:38] Caller 22:  
-Yeah. And so it starts spelling out things. They say, "Are you Grandpa Barry?" And it says, "Yes." And the guy has his eyes shut, who's alone on the Ouija board. All right, his eyes are shut, and it starts going around and it starts spelling out, "I'm scared. I'm scared. I'm scared. It's cold. It's cold. It's dark." Okay, and it kept saying that for about five, maybe a couple minutes. "I'm scared. It's dark. I'm cold," and they were just freaking out. I mean, looking at each other, and they they were just about to grab their friend. Their friend started sweating, that was on the Ouija board. He was sweating, and his fingers were shaking on the thing.
+Yeah. And so it starts spelling out things. They say, "Are you Grandpa Barry?" And it says, "Yes." And the guy has his eyes shut, who's alone on the Ouija board. All right, his eyes are shut, and it starts going around and it starts spelling out, "I'm scared. I'm scared. I'm scared. It's cold. It's cold. It's dark." Okay, and it kept saying that for about five, maybe a couple minutes. "I'm scared. It's dark. I'm cold," and they were just freaking out. I mean, looking at each other, and they were just about to grab their friend. Their friend started sweating, that was on the Ouija board. He was sweating, and his fingers were shaking on the thing.
 
 [01:49:15] Art Bell:  
 Yes.

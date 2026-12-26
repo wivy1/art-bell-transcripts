@@ -142,7 +142,7 @@ Missouri. Yes, sir.
 I have a quick comment about the Iraq War.
 
 [00:16:18] Art Bell:  
-Oh yes. You know why we we went to war?
+Oh yes. You know why we went to war?
 
 [00:16:21] Caller 3 (Jeff):  
 Well, well, it was all the deal about weapons of mass destruction and all that stuff. Oh
@@ -322,7 +322,7 @@ Okay.
 If America, in a few, a little handful of countries, can and are allowed to have nuclear weapons, why the bleep can't anybody else? And I'm not supporting what any other country does or regime, but you know, it isn't it pretty pretty obvious that these people have a right to look at us with a very skeptical eye?
 
 [00:23:23] Art Bell:  
-Well, yeah. I mean, your argument has merit, but look, think of it this way: nuclear weapons are endgame things. They're you know for mankind. Yeah, they're endgame things. So you know, we we got them. The Russians got them now. What the Pakistani? We think they have the Israelis. They they have those ones that they don't have in the desert.
+Well, yeah. I mean, your argument has merit, but look, think of it this way: nuclear weapons are endgame things. They're you know for mankind. Yeah, they're endgame things. So you know, we we got them. The Russians got them now. What the Pakistani? We think they have the Israelis. They have those ones that they don't have in the desert.
 
 [00:23:48] Caller 4:  
 Right.
@@ -715,7 +715,7 @@ You're afraid of the truth.
 You know, you want to go out of.
 
 [00:37:17] Art Bell:  
-Sir, sir, sir, sir, you are the one bending history here, brother. We we had our war. We left.
+Sir, sir, sir, sir, you are the one bending history here, brother. We had our war. We left.
 
 [00:37:24] Caller 8 (Robert):  
 No, no.
@@ -850,7 +850,7 @@ No, the odd thing is, it didn't actually have a formal title at all.
 Oh.
 
 [00:44:52] Nick Pope:  
-Although back in in 1950, the project has its roots in something called the Flying Saucer Working Party. Now that I mean that's very interesting. If if if you're interested in a little bit of history and about how one of the greatest figures in the British establishment got involved in in this and started the whole thing off, it was the great World War II radar scientist Sir Henry Tizard, who actually said that UFO sightings shouldn't be dismissed without some form of proper scientific study. And he said this in 1950. Winston Churchill had brought him back into government after the Second World War in in the difficult post-war years.
+Although back in 1950, the project has its roots in something called the Flying Saucer Working Party. Now that I mean that's very interesting. If if if you're interested in a little bit of history and about how one of the greatest figures in the British establishment got involved in this and started the whole thing off, it was the great World War II radar scientist Sir Henry Tizard, who actually said that UFO sightings shouldn't be dismissed without some form of proper scientific study. And he said this in 1950. Winston Churchill had brought him back into government after the Second World War in the difficult post-war years.
 
 [00:45:38] Art Bell:  
 Yes.
@@ -898,7 +898,7 @@ Yeah, there's a lot of openness there, and I think to a certain extent, I think 
 All right. First of all, I guess we ought to have a base of operations here, and that would be in the years Nick that you ran this operation. I mean, the obvious, very important question is, what were the more interesting things that you investigated, and can you tell us a few stories from those years and how they really turned out?
 
 [00:49:22] Nick Pope:  
-Certainly. I received about two or three hundred UFO reports each year whilst I was doing the job in the early 90s, and of course, like like any any other UFO researcher, like a civilian UFO researcher, and like my predecessors both in in Britain and America, most of them turned out to be misidentifications. The figures that I would say are most accurate is to say about 80% I could explain very well as aircraft lights, weather balloons, satellites, meteors, all the usual things. Another 15% probably went into the insufficient data category, leaving a 5% of extremely interesting cases. Upon me, one case that we were looking at, and it happened just before my watch, but I saw the report from the pilot was on 5th of November 1990. A half squadron of Royal Air Force fast jets were crossing the North Sea, and they were overtaken by a UFO. And they were talking to Dutch military air traffic control about that. They described a sort of large metallic object of some sort, and they actually had to take evasive action. So again, it's interesting talking what you mentioned in your introduction about defence significance.
+Certainly. I received about two or three hundred UFO reports each year whilst I was doing the job in the early 90s, and of course, like like any any other UFO researcher, like a civilian UFO researcher, and like my predecessors both in Britain and America, most of them turned out to be misidentifications. The figures that I would say are most accurate is to say about 80% I could explain very well as aircraft lights, weather balloons, satellites, meteors, all the usual things. Another 15% probably went into the insufficient data category, leaving a 5% of extremely interesting cases. Upon me, one case that we were looking at, and it happened just before my watch, but I saw the report from the pilot was on 5th of November 1990. A half squadron of Royal Air Force fast jets were crossing the North Sea, and they were overtaken by a UFO. And they were talking to Dutch military air traffic control about that. They described a sort of large metallic object of some sort, and they actually had to take evasive action. So again, it's interesting talking what you mentioned in your introduction about defence significance.
 
 [00:50:50] Art Bell:  
 Yes.
@@ -958,7 +958,7 @@ Yeah.
 I guess it's sort of human nature, as you point out, to grab the stick and try to avoid what otherwise is going to happen, and eventually that's going to result in some sort of collision.
 
 [00:55:15] Nick Pope:  
-Yeah, but I'm going to. It's on my list of extremely urgent things to do to check that this material that Graham Sheppard was wanting incorporated has been incorporated somewhere, because of course pilots. I've spoken to many, many civil and military pilots, and you know, they see UFOs a lot. But there are huge under-reporting issues here. Many, many pilots, particularly air force pilots, took me aside and said to me, you know, I see, I've seen these things, and I've heard some fascinating accounts. Not of lights in the sky. I mean, I'm talking about metallic craft doing speeds and manoeuvres we can't possibly approach. And I say, where's the report? And very often they'll say, well, I didn't really make one because I wouldn't have known what to say. I I would possibly have been questioned as as to whether I'd been seeing things.
+Yeah, but I'm going to. It's on my list of extremely urgent things to do to check that this material that Graham Sheppard was wanting incorporated has been incorporated somewhere, because of course pilots. I've spoken to many, many civil and military pilots, and you know, they see UFOs a lot. But there are huge under-reporting issues here. Many, many pilots, particularly air force pilots, took me aside and said to me, you know, I see, I've seen these things, and I've heard some fascinating accounts. Not of lights in the sky. I mean, I'm talking about metallic craft doing speeds and manoeuvres we can't possibly approach. And I say, where's the report? And very often they'll say, well, I didn't really make one because I wouldn't have known what to say. I would possibly have been questioned as as to whether I'd been seeing things.
 
 [00:56:13] Art Bell:  
 Yeah, you know that that part of it's really got to stop. I mean, the intimidation that goes with-I mean, pilots, after all, these are good careers, whether they're military or civilian. They're either very prestigious or they're very high-paying. And who wants to report one of those things? I mean, that's career-ending or at least career-limiting.
@@ -976,7 +976,7 @@ So when you've got that mindset, it's difficult because, of course, those are pr
 If you're just tuning in, what the hell's wrong with you? This is important stuff. You should have been here some time ago. We've got Nick Pope here. He's the guy who ran the equivalent of Project Blue Book in Great Britain, and that's where we've got him on the phone from right now, is Great Britain. And he mentioned metal, and you know that that's an important one for me. If you get a pilot reporting a metallic UFO, in other words, you didn't just see a light, baby. You saw something big - you saw a disc or whatever - and you really saw it and you're a pilot. You reported it. That's serious stuff. What kind of reports in that category, Nick, have you had?
 
 [00:57:55] Nick Pope:  
-Well, several, and one that stands out in my mind-and this goes back to your question about interesting UFO incidents that happened on my watch-is that in March 1993 we had a massive wave of UFO sightings in the UK, particularly on the 30th and the 31st of March, and UFOs were seen all around the country, and the descriptions were fairly common. We were talking about our old friend, the triangular-shaped craft, which which of course, well, is is very much a feature in our skies. So it seems. Is it? And and this this UFO was seen, as I say, all around the country. But it was particularly noteworthy that it flew directly over two military bases in in the Midlands.
+Well, several, and one that stands out in my mind-and this goes back to your question about interesting UFO incidents that happened on my watch-is that in March 1993 we had a massive wave of UFO sightings in the UK, particularly on the 30th and the 31st of March, and UFOs were seen all around the country, and the descriptions were fairly common. We were talking about our old friend, the triangular-shaped craft, which which of course, well, is is very much a feature in our skies. So it seems. Is it? And and this this UFO was seen, as I say, all around the country. But it was particularly noteworthy that it flew directly over two military bases in the Midlands.
 
 [00:58:49] Art Bell:  
 Yes.
@@ -1039,7 +1039,7 @@ And there's an extremely interesting little postscript about that. I could talk 
 No, no, no, go on, go ahead.
 
 [01:02:47] Nick Pope:  
-Well, I launched a full investigation. Of course, I enlisted the defence intelligence staff here in the UK who who we worked with on investigations. We we couldn't come up with anything that could explain this. We pushed it up the chain of command. Of course, it ended up on the desk of the assistant chief of the air staff, a two star air force officer. He again had no explanation. Everyone was extremely interested but totally puzzled. But you know the interesting little postscript to this is that something about this kind of you know niggled at the back of my mind. There was something that I was struggling to remember about all this that I thought might be important. And then suddenly I remembered. It was the same night, 30th and 31st of March, but 1990, that the UFOs had famously flown over Belgium and the F-16s had been scrambled.
+Well, I launched a full investigation. Of course, I enlisted the defence intelligence staff here in the UK who who we worked with on investigations. We couldn't come up with anything that could explain this. We pushed it up the chain of command. Of course, it ended up on the desk of the assistant chief of the air staff, a two star air force officer. He again had no explanation. Everyone was extremely interested but totally puzzled. But you know the interesting little postscript to this is that something about this kind of you know niggled at the back of my mind. There was something that I was struggling to remember about all this that I thought might be important. And then suddenly I remembered. It was the same night, 30th and 31st of March, but 1990, that the UFOs had famously flown over Belgium and the F-16s had been scrambled.
 
 So this thing had come back, you know, 3 years later on exactly the same night.
 
@@ -1517,7 +1517,7 @@ So if they're that far ahead of us and they don't want to be seen on radar, they
 That's the only thing I can come to.
 
 [01:32:58] Nick Pope:  
-I would agree with you on that, and it's interesting. Again, talking, looking back at some of the things we've spoken about in in the earlier part of the show. Of course, the Belgium UFO from 1990 that was tracked on radar, and of course, the fact that it was tracked on radar is what caused them to launch the two F-16 fighter interceptors. The 1993 sightings that I spoke about weren't tracked on radar. Although, when I really dug down into it, I did find one or two inconclusive returns. I actually looked at the the radar data myself, together with an air force officer for that.
+I would agree with you on that, and it's interesting. Again, talking, looking back at some of the things we've spoken about in the earlier part of the show. Of course, the Belgium UFO from 1990 that was tracked on radar, and of course, the fact that it was tracked on radar is what caused them to launch the two F-16 fighter interceptors. The 1993 sightings that I spoke about weren't tracked on radar. Although, when I really dug down into it, I did find one or two inconclusive returns. I actually looked at the the radar data myself, together with an air force officer for that.
 
 [01:33:38] Art Bell:  
 Oh, kidding!
@@ -1535,7 +1535,7 @@ Launch the aircraft.
 Oh, this brings us to another important topic, and that is shooting at UFOs. Nick, hold tight. We'll be right back. Well, I'm sure this is going to be a troublesome question, but it's one we've dealt with here in the U.S. and people have very differing views of it all. There is actually a view out there, kind of like Bigfoot, that you know we should shoot one of them down, and then you know learn about it, and maybe we've already done it. At any rate, there is some evidence certainly that we have been shooting at UFOs, perhaps even using Star Wars magnitude stuff to shoot at them. I mean, there's all kinds of stuff floating around out there, STS pictures and some of the rest of the stuff. What's your view, just sort of generally, Nick, on the, you know, shooting at these things?
 
 [01:35:10] Nick Pope:  
-Okay. Well, firstly, I should say that I've got nothing to add to this particular debate by way of first-hand knowledge. I've seen nothing in the Ministry of Defence that leads me to suggest that Britain has been engaged in any any kind of hostile action against UFOs, any attempt to engage them. Although, of course, over the years, if we've detected UFOs on radar, we have scrambled aircraft, but these these have been generally armed with gun cameras, and the only shooting that we've tried to do is is with film. But my own view, I mean, just as a as a human being, is is that you know violence should be the last the last resort, and and really, we should only shoot if we're shot at. I I think trying to shoot down a UFO out of curiosity or anything like that is is criminal and suicidal and probably both.
+Okay. Well, firstly, I should say that I've got nothing to add to this particular debate by way of first-hand knowledge. I've seen nothing in the Ministry of Defence that leads me to suggest that Britain has been engaged in any any kind of hostile action against UFOs, any attempt to engage them. Although, of course, over the years, if we've detected UFOs on radar, we have scrambled aircraft, but these these have been generally armed with gun cameras, and the only shooting that we've tried to do is is with film. But my own view, I mean, just as a as a human being, is is that you know violence should be the last the last resort, and and really, we should only shoot if we're shot at. I think trying to shoot down a UFO out of curiosity or anything like that is is criminal and suicidal and probably both.
 
 [01:36:14] Art Bell:  
 Well, in America, we used to have that. We used to go by that: only shoot when you know fired upon.
@@ -1550,10 +1550,10 @@ Yeah, yeah, I'm certainly follow that line of thinking, but I do
 Think that. But also, just just on a you know on a wider basis than that, we shouldn't be shooting at these people. We should be talking to them.
 
 [01:36:56] Art Bell:  
-Well, I I wouldn't for a second disagree with you. It's just that the military, I mean, that's what they do. They shoot, and they particularly shoot things that they think might be a threat. And I'm convinced that well, when they're over military bases or, or for example, missile silos here in this country or in the old Soviet Union, I would think the shoot the you know the urge to shoot would be absolutely irresistible, and that the military probably would do that. At the same time, though, I follow your line of reasoning that it would be stupid. I just don't think that would stop them.
+Well, I wouldn't for a second disagree with you. It's just that the military, I mean, that's what they do. They shoot, and they particularly shoot things that they think might be a threat. And I'm convinced that well, when they're over military bases or, or for example, missile silos here in this country or in the old Soviet Union, I would think the shoot the you know the urge to shoot would be absolutely irresistible, and that the military probably would do that. At the same time, though, I follow your line of reasoning that it would be stupid. I just don't think that would stop them.
 
 [01:37:31] Nick Pope:  
-You may be right. I think it would come down almost to an individual decision from the the chain of command, and and rules of engagement is a whole area which I'd better not get into. Just generically, rules of engagement. I'm not talking about any special rules of engagement with UFOs. I I just mean sort of judgmental shoot don't shoot situations. Yes. Yes. It's a difficult area. It's a very difficult area. But my view is that if if any of these UFOs really are craft belonging to extraterrestrial civilizations, we should be reaching out with the hand of friendship and trying to establish a dialogue, and let's see what we can learn from each other.
+You may be right. I think it would come down almost to an individual decision from the the chain of command, and and rules of engagement is a whole area which I'd better not get into. Just generically, rules of engagement. I'm not talking about any special rules of engagement with UFOs. I just mean sort of judgmental shoot don't shoot situations. Yes. Yes. It's a difficult area. It's a very difficult area. But my view is that if if any of these UFOs really are craft belonging to extraterrestrial civilizations, we should be reaching out with the hand of friendship and trying to establish a dialogue, and let's see what we can learn from each other.
 
 [01:38:20] Art Bell:  
 Nick, out of curiosity, if you were in charge of doing exactly that, reaching out with a hand of friendship-something very unmilitary-like-but nevertheless, you were in charge of trying to do that. How would you go about it?
@@ -1894,7 +1894,7 @@ The first of all, if the government were to tell people,
 Yeah.
 
 [02:01:30] Caller 10 (Bob):  
-That there is a another existence, be it a biological robot or extraterrestrial, that were conducting surveillance, monitoring us, doing medical research on us, cataloguing us, manipulating our events of history, and doing things like securing military bases so they can't do their, they can't perform certain technologies that they're developing, interfering with cities and technologies and so on. But the main the main reason actually I I called was basically that in the early fifties our scientists were investigating UFO phenomenon and we did actually have one crash that we intentionally used. We figured out our scientists, our physicists figured out how they were operating, and we used an oscillated microwave frequency to deorbit one of these things.
+That there is a another existence, be it a biological robot or extraterrestrial, that were conducting surveillance, monitoring us, doing medical research on us, cataloguing us, manipulating our events of history, and doing things like securing military bases so they can't do their, they can't perform certain technologies that they're developing, interfering with cities and technologies and so on. But the main the main reason actually I called was basically that in the early fifties our scientists were investigating UFO phenomenon and we did actually have one crash that we intentionally used. We figured out our scientists, our physicists figured out how they were operating, and we used an oscillated microwave frequency to deorbit one of these things.
 
 [02:02:29] Art Bell:  
 All right, to deorbit one of these things. Okay, well, who knows? Who knows? I mean, you get a call like that, Nick, and I don't know what to do with it.

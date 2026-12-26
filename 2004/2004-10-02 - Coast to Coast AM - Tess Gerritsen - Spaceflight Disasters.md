@@ -1287,7 +1287,7 @@ Of course. Wouldn't a lot of these men then, given the opportunity, at virtually
 You mean? Well,
 
 [01:39:51] Art Bell:  
-I mean, do anything if if if you can be given certain proteins or I I don't know shocks. There's a big movement, a medical movement in America now, this longevity movement.
+I mean, do anything if if if you can be given certain proteins or I don't know shocks. There's a big movement, a medical movement in America now, this longevity movement.
 
 [01:40:03] Tess Gerritsen:  
 Oh, to live forever.
@@ -1362,7 +1362,7 @@ It would. It would. Why don't you write it?
 Because you're the medical novelist, and you know that that's a thread, of course, that runs through all of your books. A lot of medicine, huh?
 
 [01:43:36] Tess Gerritsen:  
-Yes, I I tend to write about things that scare me, things either about medical ethics or certain diseases that that give me a chill.
+Yes, I tend to write about things that scare me, things either about medical ethics or certain diseases that that give me a chill.
 
 [01:43:45] Art Bell:  
 I've noticed that. Why is that, doctor?
@@ -1558,7 +1558,7 @@ I don't know if there's any studies on that. I think that I think we all, our so
 Yes. I was just wondering if you think that's equally present in Western industrialized society. Should conditions present or you know get to the roughly the same point?
 
 [01:57:26] Tess Gerritsen:  
-I I don't think we're immune to it. No, I think we could be just as bad.
+I don't think we're immune to it. No, I think we could be just as bad.
 
 [01:57:30] Art Bell:  
 Could potentially break out with as much proportion as in Kosovo.
@@ -1762,7 +1762,7 @@ And here's your mad cow disease.
 God.
 
 [02:06:53] Tess Gerritsen:  
-So they they were eating it and and catching it from squirrels. So we know that squirrels can get it. We know that cats can get it from infected cat food.
+So they were eating it and and catching it from squirrels. So we know that squirrels can get it. We know that cats can get it from infected cat food.
 
 [02:07:02] Tess Gerritsen:  
 Apparently, the only species that don't get it are anybody in the bird family. So you're pretty safe eating chicken.
@@ -1969,7 +1969,7 @@ Pleasure to talk to you. You sound like a very bright and smart person. Perfect 
 I didn't have to leave my loved ones behind.
 
 [02:18:49] Caller 8 (Dave):  
-Right, right. And by the way, I I enjoyed the Surgeon and Gravity both. My wife picked them up first, and she got me hooked on them. But my question to you is, do you like to curl up with a good book? And if so, what authors and genre of books do you like?
+Right, right. And by the way, I enjoyed the Surgeon and Gravity both. My wife picked them up first, and she got me hooked on them. But my question to you is, do you like to curl up with a good book? And if so, what authors and genre of books do you like?
 
 [02:19:09] Art Bell:  
 Okay, there you go.
@@ -2014,7 +2014,7 @@ Archaeons.
 Okay.
 
 [02:21:14] Tess Gerritsen:  
-They can probably survive a you know a time in in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when when we have spacecraft in orbit and they flush their toilets, that Actually some of that fecal bacteria is still Gerritsen is still surviving in orbit years later, still alive. And you know, Arthur C. Clarke had this wonderful quote about that. He said, "What if life on Earth was actually a result of an ancient spacefaring race flushing their toilet? You know, what if we evolved from somebody, some aliens' toilet? It makes a completely different vision of Genesis, doesn't it?"
+They can probably survive a you know a time in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when when we have spacecraft in orbit and they flush their toilets, that Actually some of that fecal bacteria is still Gerritsen is still surviving in orbit years later, still alive. And you know, Arthur C. Clarke had this wonderful quote about that. He said, "What if life on Earth was actually a result of an ancient spacefaring race flushing their toilet? You know, what if we evolved from somebody, some aliens' toilet? It makes a completely different vision of Genesis, doesn't it?"
 
 [02:22:11] Art Bell:  
 Ah, oh, very controversial one indeed. And I'd not ventured quite that far until this moment. Wildcard line, you're on the air with Doctor Gerritsen. Hello.

@@ -1640,7 +1640,7 @@ Right.
 And let's face it; these organisms don't care whose DNA
 
 [02:21:20] Art Bell:  
-it is. But they they assure us this can't happen. There was I forget maybe it was wheat or some crop, and I saw a news report about it, and it said even though the scientists assured everybody that it couldn't affect anything else, it was killing butterflies or something or another,
+it is. But they assure us this can't happen. There was I forget maybe it was wheat or some crop, and I saw a news report about it, and it said even though the scientists assured everybody that it couldn't affect anything else, it was killing butterflies or something or another,
 
 [02:21:35] Peter D. Ward:  
 correct. Monarch butterflies are being killed off by this. The Union of Concerned Scientists has been waging a war against this agricultural practice for years, quite unsuccessfully. Because there's huge money for these genetic crops,
@@ -1694,7 +1694,7 @@ Caller.
 I think people need to call their congresspeople. No whales, no defense budget. Basically, you know, it's a moral issue, and I think it's like the extermination of people in the Holocaust, and you know, where people didn't consider people intelligent beings, and just like we don't consider whales intelligent, sensitive beings either.
 
 [02:24:07] Art Bell:  
-Well, I I agree with you, and you know, as he said, large animals are disappearing from the planet, and a whale is a large animal, and I don't know that we should be having a hand in its possible disappearance, and I also don't know what super quiet submarines we're looking for anyway.
+Well, I agree with you, and you know, as he said, large animals are disappearing from the planet, and a whale is a large animal, and I don't know that we should be having a hand in its possible disappearance, and I also don't know what super quiet submarines we're looking for anyway.
 
 [02:24:28] Peter D. Ward:  
 Exactly.
@@ -1727,7 +1727,7 @@ I have not.
 I have not. I've read most of Clarke's stuff, but I've not read that one.
 
 [02:26:04] Caller 8:  
-Well, this is interesting because it goes right along with what you were just talking about a moment ago. Basically, the plot centers around this media billionaire guy that develops what's called a worm cam, where he harnesses wormholes to be able to use a camera to see anything anywhere instantaneously. And eventually, his sons figure out how to tie this into time, so they can look anywhere in time with this worm cam. Then they develop a program to follow specific people. So eventually, they they get this idea that they're going to trace themselves back to their origins. So they go through the matrilineal line because I guess that's where the purest genes get passed on without pollution from the male side. So they follow their mothers back all the way through evolution, through through monkeys, through back to bacteria floating in the oceans, and eventually it gets down to single cell organisms that are hovering around these volcano tubes, living under kind of a frozen water, way deep underneath the ocean. And eventually they go up. One of these little whatever is left is just sort of floating up through the volcanic tubes back out through time into the ocean, and they come out. And what the first thing they see is just millions and millions of meteors impacting the Earth, and then the last thing they notice before they bail out is a huge developed civilization, people that are not alien cultures that taking these.
+Well, this is interesting because it goes right along with what you were just talking about a moment ago. Basically, the plot centers around this media billionaire guy that develops what's called a worm cam, where he harnesses wormholes to be able to use a camera to see anything anywhere instantaneously. And eventually, his sons figure out how to tie this into time, so they can look anywhere in time with this worm cam. Then they develop a program to follow specific people. So eventually, they get this idea that they're going to trace themselves back to their origins. So they go through the matrilineal line because I guess that's where the purest genes get passed on without pollution from the male side. So they follow their mothers back all the way through evolution, through through monkeys, through back to bacteria floating in the oceans, and eventually it gets down to single cell organisms that are hovering around these volcano tubes, living under kind of a frozen water, way deep underneath the ocean. And eventually they go up. One of these little whatever is left is just sort of floating up through the volcanic tubes back out through time into the ocean, and they come out. And what the first thing they see is just millions and millions of meteors impacting the Earth, and then the last thing they notice before they bail out is a huge developed civilization, people that are not alien cultures that taking these.
 
 [02:27:33] Art Bell:  
 Well, caller, we're beginning to experience some difficulty with the connection. You're,

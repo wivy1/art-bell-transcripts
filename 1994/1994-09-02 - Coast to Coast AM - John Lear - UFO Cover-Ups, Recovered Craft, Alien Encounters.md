@@ -1007,7 +1007,7 @@ I've heard some of the astronauts come out very vociferously and say, "Listen to
 The astronauts, particularly the ones that went to the moon, the early astronauts, have all had big trouble, John: psychological troubles, a lot of divorces, a lot of drinking, a lot of trouble. Period. And one source of that trouble, one might speculate, is that they have knowledge that they can't talk about. That's eating away at them. Could that be so?
 
 [01:28:23] John Lear:  
-Definitely. And that's one of the ways in which they they keep this secret is through a - it's called pain, drugs, hypnosis - where, when they tell you this stuff, they give you a briefing, and, and it involves pain, it involves drugs, involves hypnosis, so that it doesn't bother you that much. But it doesn't always work on everybody, and they know they have this knowledge and and it's hard to know something with this, you know, with the ramifications of this kind of thing
+Definitely. And that's one of the ways in which they keep this secret is through a - it's called pain, drugs, hypnosis - where, when they tell you this stuff, they give you a briefing, and, and it involves pain, it involves drugs, involves hypnosis, so that it doesn't bother you that much. But it doesn't always work on everybody, and they know they have this knowledge and and it's hard to know something with this, you know, with the ramifications of this kind of thing
 
 [01:28:56] Art Bell:  
 And not be able to tell
@@ -1211,7 +1211,7 @@ At one time, and I, you tell as much of the story as you can, or tell me to go f
 [01:39:31] John Lear:  
 Yes, Bob Lazar had his hands on some 115. We did some experiments, which proved it was exactly what he said it was.
 
-And I believe it was the evening of the George Knapp UFOs: The Best Evidence. We we kept very close watch on this stuff, but since we had it four or five months, we became a little careless and it was left out. And that night, they broke into Bob's house and took it.
+And I believe it was the evening of the George Knapp UFOs: The Best Evidence. We kept very close watch on this stuff, but since we had it four or five months, we became a little careless and it was left out. And that night, they broke into Bob's house and took it.
 
 [01:39:59] Art Bell:  
 So you no longer have it, but that's about as close as you've come to hardware.
@@ -2336,7 +2336,7 @@ And I wanted to ask John what he thought of the possibility that the deaths at D
 All right, thank you. John, yeah, AIDS. What do you think about AIDS?
 
 [02:31:46] John Lear:  
-Well, as I said before, there's no question in my mind that the government developed it. The specific doctor, the Navy doctor that actually did the research, I believe his name was R.M. Donner. And yeah, we we made it.
+Well, as I said before, there's no question in my mind that the government developed it. The specific doctor, the Navy doctor that actually did the research, I believe his name was R.M. Donner. And yeah, we made it.
 
 What it was for, I don't, I don't, I don't know. Some people say it was to eliminate or decrease the population, but certainly there ought to be better ways to do it because AIDS takes a long time and also it causes a lot of suffering. I think our hospitals would be overtaxed before it would start reducing the population. So when people say, "Well, it's just the government trying to reduce the population," possibly, but you think even they would be able to figure out a quicker way to do it?
 
@@ -2592,7 +2592,7 @@ But the the mind has to, the mind that was given to us and the spirituality that
 That's right. You get to do what you want. You get to make your life and have fun and do whatever you want.
 
 [02:44:15] Caller 32 (Susan):  
-Right. Can Can you tell me if there's in in the other dimensions of what you're talking about in the seventy or so groups, do they show any sign of their own spirituality? I'm not talking about religion here at all, but of a of a separate spirituality or more intense spirituality or just different or.
+Right. Can Can you tell me if there's in the other dimensions of what you're talking about in the seventy or so groups, do they show any sign of their own spirituality? I'm not talking about religion here at all, but of a of a separate spirituality or more intense spirituality or just different or.
 
 [02:44:41] John Lear:  
 No, I don't have an answer to that.
@@ -2937,7 +2937,7 @@ Uh huh.
 So you ran some of the early early weapons that Israel cut loose on our word. Is that correct?
 
 [02:59:49] John Lear:  
-Yeah, we didn't. I never made a flight. Like I say, the first airplane in got shot down. The Mossad, who was running the operation, didn't want to send the 707 in, which I was flying. so they they canceled the operation later. I think it was like six months, six or eight months later, they ran it with another airline that was out of oh somewhere like NASA or NASAR or some place like that, and ran it from the Persian Gulf, like Dubai or one of those countries, directly into Iran. So they didn't have to go around another country like like we did, Turkey. We had to go through Turkish airspace, and the deal was that we would drop every other load or give Turkey every other load that went in in permission for flying over their airspace.
+Yeah, we didn't. I never made a flight. Like I say, the first airplane in got shot down. The Mossad, who was running the operation, didn't want to send the 707 in, which I was flying. so they canceled the operation later. I think it was like six months, six or eight months later, they ran it with another airline that was out of oh somewhere like NASA or NASAR or some place like that, and ran it from the Persian Gulf, like Dubai or one of those countries, directly into Iran. So they didn't have to go around another country like like we did, Turkey. We had to go through Turkish airspace, and the deal was that we would drop every other load or give Turkey every other load that went in in permission for flying over their airspace.
 
 [03:00:33] Art Bell:  
 All right, just thought I'd get that out. On the toll-free line, you're on the air with John Lear. Where are you calling from, please?

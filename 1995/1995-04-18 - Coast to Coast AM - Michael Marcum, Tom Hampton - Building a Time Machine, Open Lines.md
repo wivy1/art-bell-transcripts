@@ -1618,7 +1618,7 @@ Well, you had a, a gentleman on one night that was explaining the theories with 
 Yes.
 
 [01:00:53] Caller 4:  
-Okay, and I've studied Tesla in, in depth. I've been studying Tesla for a good 25 years, and I'd like to ask your guest a question. Where did he come up with this, this idea that he would use high voltage?
+Okay, and I've studied Tesla in depth. I've been studying Tesla for a good 25 years, and I'd like to ask your guest a question. Where did he come up with this, this idea that he would use high voltage?
 
 [01:01:06] Art Bell:  
 All right, it's a good question. Where did you?
@@ -3441,7 +3441,7 @@ No, no, look, look, hey, what you do in the privacy, you know, it's- Well,
 [02:35:55] Caller 30:  
 The point that I'm trying to get across, though, is I may be a tree hugger. I am not a Greenpeaceer, but you know, I may appreciate the beauty of our trees.
 
-But what I'm saying is that what needs to be addressed here is that is that we we are living in an environment which is being destroyed at an incredible pace.
+But what I'm saying is that what needs to be addressed here is that is that we are living in an environment which is being destroyed at an incredible pace.
 
 [02:36:14] Art Bell:  
 All right, all right. Well, I have to hold it there. I understand your message. Believe me, I do. And as I said, ma'am, far be it from me. You know, I mean, this is America. Still is America. And anyway, I don't want to talk about it anymore. East of the Rockies, you're on the air.
@@ -3703,7 +3703,7 @@ Yeah.
 So you swear now this is true?
 
 [02:44:13] Caller 32 (John):  
-Oh, I'm telling you, and it's bothered me ever since then. I mean, I'm prepared for earthquake. I lived in in Butte County, California, for 15 years before I moved here seven years ago, and I think in those 15 years, I probably experienced maybe four or five earthquakes. In the last year here in Carson City, I know there's been at least 10 of them.
+Oh, I'm telling you, and it's bothered me ever since then. I mean, I'm prepared for earthquake. I lived in Butte County, California, for 15 years before I moved here seven years ago, and I think in those 15 years, I probably experienced maybe four or five earthquakes. In the last year here in Carson City, I know there's been at least 10 of them.
 
 [02:44:34] Art Bell:  
 I know they're on the increase. All right, sir, I've got to go. Thank you very much for the story. That is a remarkable story. That is a remarkable story.

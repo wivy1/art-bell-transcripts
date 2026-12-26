@@ -316,7 +316,7 @@ You've got to get up to my web page. We've got a major report for you there on w
 A bit of a challenge from Sean in Yucca Valley for you. Welcome back, John. Okay. Listen to this. Art, the discovery of the cosmic microwave background radiation and confirmation of the blackbody nature of its spectrum, have presented overwhelming evidence for an initial hot and dense phase of the universe. Cosmologies that do not include the Big Bang have not produced any plausible alternative interpretation of the background radiation. Does John also believe in a flat Earth or that the moon is made of green cheese? Is he currently working on a prototype for a water-powered car or a perpetual motion machine? I bet if you dig deeper, Art, you will find an anti-evolutionary, fundamentalist Christian motivation for John's pseudoscience. Pretty rough.
 
 [00:49:55] John Kierein:  
-Well, you know, he He's a big bang creationist, as far as I'm concerned. You talk about the Christian beliefs and that sort of stuff. I guess you know these creationist people who think that the universe was created in a big bang, or they they treat it as a religion, and they won't really look at the facts. If you know the 3 degree Kelvin background, when you extend it out to these long wavelengths that Reber's been measuring, is not 3 degrees at all, but it's 50,000,000 degrees. And I don't know how he explains that. He only wants to look in a very narrow part of the spectrum, in the in the mic in the microwave centimeter wavelengths.
+Well, you know, he He's a big bang creationist, as far as I'm concerned. You talk about the Christian beliefs and that sort of stuff. I guess you know these creationist people who think that the universe was created in a big bang, or they treat it as a religion, and they won't really look at the facts. If you know the 3 degree Kelvin background, when you extend it out to these long wavelengths that Reber's been measuring, is not 3 degrees at all, but it's 50,000,000 degrees. And I don't know how he explains that. He only wants to look in a very narrow part of the spectrum, in the in the mic in the microwave centimeter wavelengths.
 
 [00:50:36] Art Bell:  
 John, are are you a creationist?
@@ -2059,7 +2059,7 @@ Right, I understand that, but it sounds like quit
 Trying to scare me.
 
 [02:35:18] Caller 32:  
-Yeah, yeah, aren't I? I would suggest that you read this book and try and get Mary Summer Rain on Dreamland. She she talks about all this kind of stuff.
+Yeah, yeah, aren't I? I would suggest that you read this book and try and get Mary Summer Rain on Dreamland. She talks about all this kind of stuff.
 
 [02:35:27] Art Bell:  
 Do you know how to get hold of her?
@@ -2146,7 +2146,7 @@ In Chupa Stupid, a stupid.
 My Chupa Stupid. It's not my Chupa.
 
 [02:42:23] Caller 34:  
-I don't know, Mister Bell. There's a lot of things you could talk about. You know, they they discovered another planet the other day around a star. Right. And this one's only eight light years away.
+I don't know, Mister Bell. There's a lot of things you could talk about. You know, they discovered another planet the other day around a star. Right. And this one's only eight light years away.
 
 [02:42:35] Art Bell:  
 That's right.
@@ -2727,7 +2727,7 @@ I know, I know. And
 She went back and read the whole book of Ruth. You find out that Christ, his genealogy.
 
 [03:12:13] Art Bell:  
-Listen, you need not, dear, argue this. Thank you. Believe me, you need not argue this. It was so ridiculous on the face of it. That was some call. The lady claimed to be a pastor, and she she called up and she did okay for a minute or so. And it was your typical sort of preachy call about God and the goodness and the devil. And then she started talking about the purity of God's garden, how God intended for whites to be pure and blacks to be pure, browns and yellows to be pure, and they should not mix. And when you mix, you're violating God's law. Boy, how'd you like to hear that one coming at you on a Sunday?
+Listen, you need not, dear, argue this. Thank you. Believe me, you need not argue this. It was so ridiculous on the face of it. That was some call. The lady claimed to be a pastor, and she called up and she did okay for a minute or so. And it was your typical sort of preachy call about God and the goodness and the devil. And then she started talking about the purity of God's garden, how God intended for whites to be pure and blacks to be pure, browns and yellows to be pure, and they should not mix. And when you mix, you're violating God's law. Boy, how'd you like to hear that one coming at you on a Sunday?
 
 [03:13:25] Art Bell:  
 West of the Rockies, you're on the air. Hi.

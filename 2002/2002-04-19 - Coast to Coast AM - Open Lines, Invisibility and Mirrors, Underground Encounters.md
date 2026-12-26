@@ -43,7 +43,7 @@ Even admiring yourself. My God, I look good here. Look at me.
 Yeah. If you will, so I just, you know, just happened to look down at my face and, you know, my shoulders and everything. I was wiping my shoulders and everything off with my towel, and just happened to look back up in the mirror, and I wasn't looking at myself.
 
 [00:22:14] Art Bell:  
-What? You mean you had you saw yourself? Do you think it was like from a few seconds before, or in in some pose that you had never been in at all? I mean, you saw yourself not looking at yourself. holy moly! Was it a previous image or or what?
+What? You mean you had you saw yourself? Do you think it was like from a few seconds before, or in some pose that you had never been in at all? I mean, you saw yourself not looking at yourself. holy moly! Was it a previous image or or what?
 
 [00:22:36] Caller 1 (Sandy):  
 I would know. That's what I'm. You know, that's what I was asking my friend. I was like, "Well, wow." You know, I was telling him. I said, "Man, was that a you know been?"
@@ -310,7 +310,7 @@ Well, I wasn't going to lie and just say it wasn't.
 Well, I appreciate that.
 
 [00:35:20] Caller 5 (Eric):  
-Okay, well, I I don't think there was anything in the weed besides that.
+Okay, well, I don't think there was anything in the weed besides that.
 
 [00:35:24] Art Bell:  
 Besides weed, yeah. Okay. All right. So you saw you saw like a multitude of your faces.
@@ -1452,7 +1452,7 @@ My phone was missing, and my alarm clock was missing, and I was so scared.
 In other words, all the things, all the modern things were gone,
 
 [01:40:34] Caller 20 (Lisa):  
-And she had slipped back into time, and she didn't know how to get out of that that little loop she was in, and so she she just got back under the covers and cried herself back to sleep, and and then she woke up a couple of times, still heard it, and then the third time she woke up, the noises were the ambient noise was different, and so she right away reached up and the phone was there, and she grabbed it and she called me. Now this happened one other time with her. Oh, that's incredible! And so I said, "You've got to get out of the old house. You're slipping back into that timeline, and you mustn't do that. You've got to get into a new house where there are there's nothing there, no doors to open." And she knew about the doors and that because we had talked about there's an elderly Indian friend of ours, relative that is keeper of some doors up here in this area, and has had to shut a few because every once in a while some people fooling around with mirrors and stuff they open a door, and then these other dimensional things can come out and they they mess with the other elementals that are supposed to be where they are like the little people and that so he has to get them back and shut the door so she knew about stuff like that and she did move and didn't have the problem again and and so
+And she had slipped back into time, and she didn't know how to get out of that that little loop she was in, and so she just got back under the covers and cried herself back to sleep, and and then she woke up a couple of times, still heard it, and then the third time she woke up, the noises were the ambient noise was different, and so she right away reached up and the phone was there, and she grabbed it and she called me. Now this happened one other time with her. Oh, that's incredible! And so I said, "You've got to get out of the old house. You're slipping back into that timeline, and you mustn't do that. You've got to get into a new house where there are there's nothing there, no doors to open." And she knew about the doors and that because we had talked about there's an elderly Indian friend of ours, relative that is keeper of some doors up here in this area, and has had to shut a few because every once in a while some people fooling around with mirrors and stuff they open a door, and then these other dimensional things can come out and they mess with the other elementals that are supposed to be where they are like the little people and that so he has to get them back and shut the door so she knew about stuff like that and she did move and didn't have the problem again and and so
 
 [01:41:51] Art Bell:  
 So I suppose somebody of that level a medicine man probably has a lot of disdain for people who toy around with this kind of thing
@@ -1518,7 +1518,7 @@ Well, I tried desperately to call in that night. I listened to you every night. 
 Are you telling me you've done this, or you know somebody who does?
 
 [01:44:22] Caller 21:  
-I I do. I don't do it on purpose. It just seems to happen. It's like a real. I I get real dizzy and and everything's real hazy.
+I I do. I don't do it on purpose. It just seems to happen. It's like a real. I get real dizzy and and everything's real hazy.
 
 [01:44:35] Art Bell:  
 And you can stop.
@@ -1943,7 +1943,7 @@ Anyway, you know, I was calm. We were playing a game, wasn't freaked out or noth
 Yes.
 
 [02:12:02] Caller 24 (Laura):  
-And I I was freaked at that point, so I called my aunt and my grandmother, and they came over and didn't find anything. But I'm wondering, there was a woman that lived in the house with her husband. Her husband decided, for whatever reason, he killed her.
+And I was freaked at that point, so I called my aunt and my grandmother, and they came over and didn't find anything. But I'm wondering, there was a woman that lived in the house with her husband. Her husband decided, for whatever reason, he killed her.
 
 [02:12:24] Art Bell:  
 Oh, really?
@@ -2641,7 +2641,7 @@ Okay, thanks. Bye.
 Bye.
 
 [02:41:23] Art Bell:  
-Take care. Ooh, somebody willing to actually go frame by frame. All right, then we're going to need a little bit of help. Is there anybody out there who knows offhand in the stock footage, which she can get hold of the inaugural, where and about when in in all of that that occurred? And I suppose for her in her investigation, it would be perhaps worthwhile if you can go to or get an archive of, say, Crossfire that did a program on that and had the man, then you'd have his face, which you would need for a reference, right? Invisibility. Wildcard line, you're on the air. Hello.
+Take care. Ooh, somebody willing to actually go frame by frame. All right, then we're going to need a little bit of help. Is there anybody out there who knows offhand in the stock footage, which she can get hold of the inaugural, where and about when in all of that that occurred? And I suppose for her in her investigation, it would be perhaps worthwhile if you can go to or get an archive of, say, Crossfire that did a program on that and had the man, then you'd have his face, which you would need for a reference, right? Invisibility. Wildcard line, you're on the air. Hello.
 
 [02:42:07] Caller 30:  
 Hi. Hi, Art.
@@ -2985,7 +2985,7 @@ If it was something we were going to rig to recover, or you know, we'd have to g
 Yes.
 
 [03:02:59] Caller 31 (Mark):  
-And what we we came upon the site, and as I said, it was a triangular shape. But the best description I can give of the back end was more of an ellipse around, and it had a round corner where it attached to the straight, which would be the side, or or would appear to be the side. And there were markings on the side of it, which were in the in the skin itself.
+And what we came upon the site, and as I said, it was a triangular shape. But the best description I can give of the back end was more of an ellipse around, and it had a round corner where it attached to the straight, which would be the side, or or would appear to be the side. And there were markings on the side of it, which were in the in the skin itself.
 
 [03:03:24] Art Bell:  
 And and how would you describe those markings?
@@ -3075,7 +3075,7 @@ Not not relayed via radio to the surface for a number of reasons, but you know w
 Right.
 
 [03:07:53] Caller 31 (Mark):  
-So the main the main purpose, at least the first trip, was to get get video of what we had still because we we couldn't give them a direct match from anything we had in in the computer system. There was not a direct match, at least of that part of the vessel.
+So the main the main purpose, at least the first trip, was to get get video of what we had still because we couldn't give them a direct match from anything we had in the computer system. There was not a direct match, at least of that part of the vessel.
 
 [03:08:09] Art Bell:  
 Once again, I'm going to ask you to hold on. All right.
@@ -3117,7 +3117,7 @@ There was a recovery made, not an attempt made. There was a recovery made of the
 What do you know about
 
 [03:13:11] Caller 31 (Mark):  
-That? Well, I I know firsthand of that because what we were instructed to do again, this is about the fourth time down. We're in the third day, and we were using thrusters to remove some of the silt mud from the mid sections where we could attach equipment we had or get equipment attach to try to lift this. And the problem again is we have all types of procedures. We know if it's a particular meg model, what the weight of that vehicle is going to be. If it's under seawater, if it's full of seawater, we estimate the lift we're going to need to get that vessel moving.
+That? Well, I know firsthand of that because what we were instructed to do again, this is about the fourth time down. We're in the third day, and we were using thrusters to remove some of the silt mud from the mid sections where we could attach equipment we had or get equipment attach to try to lift this. And the problem again is we have all types of procedures. We know if it's a particular meg model, what the weight of that vehicle is going to be. If it's under seawater, if it's full of seawater, we estimate the lift we're going to need to get that vessel moving.
 
 [03:13:49] Art Bell:  
 Right.
@@ -3135,7 +3135,7 @@ We're rigging it the with our calculation for the rigging the weights, brought i
 You had miscalculated the probable weight.
 
 [03:15:04] Caller 31 (Mark):  
-I'd say we we didn't miscalculate. We calculated it based on known aluminum's magnesium.
+I'd say we didn't miscalculate. We calculated it based on known aluminum's magnesium.
 
 [03:15:12] Art Bell:  
 I understand.
@@ -3189,13 +3189,13 @@ Right. It it was a little bit actually a little bit longer. Longer than the airc
 Colonel, Colonel, a straight out question is: Do you believe that you recovered an alien craft?
 
 [03:18:46] Caller 31 (Mark):  
-I've never, you know, I've had conversation with the individual, my friend, that actually was there. We're still in contact quite often. I I can't definitively say that it was. I can only say that it it was a an object that didn't belong there, and certainly would not have belonged there 30 or 40 years prior to when we were on site. And no visible means of you know, if you anticipate it was an aircraft and I saw a cockpit, I would say it was definitely somebody's here that was in development. But but technology would not allow you to fly such a craft 30 or 40 years ago without some type of visual.
+I've never, you know, I've had conversation with the individual, my friend, that actually was there. We're still in contact quite often. I can't definitively say that it was. I can only say that it it was a an object that didn't belong there, and certainly would not have belonged there 30 or 40 years prior to when we were on site. And no visible means of you know, if you anticipate it was an aircraft and I saw a cockpit, I would say it was definitely somebody's here that was in development. But but technology would not allow you to fly such a craft 30 or 40 years ago without some type of visual.
 
 [03:19:30] Art Bell:  
 You ever, and I don't suppose you did, get feedback on any of the missions like that one?
 
 [03:19:38] Caller 31 (Mark):  
-No, basically, once the recovery is over, we we were not involved in not only this this vehicle, any vehicle, and some were quite obvious. We we recovered some Korean aircraft. We've never heard back. Well, once they're recovered, they're taken for analysis. We're no longer involved in the process.
+No, basically, once the recovery is over, we we were not involved in not only this this vehicle, any vehicle, and some were quite obvious. We recovered some Korean aircraft. We've never heard back. Well, once they're recovered, they're taken for analysis. We're no longer involved in the process.
 
 [03:19:58] Art Bell:  
 Yeah, you did your job. All right.

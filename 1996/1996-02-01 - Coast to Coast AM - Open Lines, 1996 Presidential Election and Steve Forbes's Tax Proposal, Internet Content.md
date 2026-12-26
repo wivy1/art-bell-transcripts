@@ -520,7 +520,7 @@ Can do away with that.
 The military guys, the military guys, they'll be left deep down in the bunkers, right?
 
 [00:37:51] Caller 4 (Catherine):  
-We we only want good guys, you know, so we can live in peace and harmony.
+We only want good guys, you know, so we can live in peace and harmony.
 
 [00:37:55] Art Bell:  
 But that is not the way it's going to work.
@@ -3409,7 +3409,7 @@ Well, it does not distribute nor should it pornography to children.
 Well, a parent can go into a 7-Eleven and buy a Playboy and do what they want with it. And I think that the situation with the net, you know, a lot of times you look for parallels in other non-network areas. If something's illegal in physical mail, then maybe you shouldn't do it on the net either. By the same token.
 
 [02:49:23] Art Bell:  
-Well, a lot of things that are totally illegal in in physical mail are being done on the net, and you know it.
+Well, a lot of things that are totally illegal in physical mail are being done on the net, and you know it.
 
 [02:49:31] Caller 35:  
 But well, they are, but they're also being done illegally in physical mail, and and

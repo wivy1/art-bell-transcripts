@@ -2083,10 +2083,10 @@ I would think
 That really got upset when they were interviewed on a one of the TLC specials.
 
 [02:12:30] Art Bell:  
-I would think. Yes, in other words, they they always sort of try to bring on somebody to tell the other side of it or to comment on what they just have shown.
+I would think. Yes, in other words, they always sort of try to bring on somebody to tell the other side of it or to comment on what they just have shown.
 
 [02:12:39] John Hutchison:  
-Well, these academics, they haven't. They don't know the real stuff. They're just taught what they you know in school and that, and and they they get kind of bent out of shape when you start talking anti gravity and melting metals and things disappearing and floating through walls.
+Well, these academics, they haven't. They don't know the real stuff. They're just taught what they you know in school and that, and and they get kind of bent out of shape when you start talking anti gravity and melting metals and things disappearing and floating through walls.
 
 [02:12:53] Art Bell:  
 Yes, indeed.
@@ -2784,7 +2784,7 @@ Hello. This is Michael in Norfolk, Virginia.
 Yo.
 
 [02:40:08] Caller 8 (Michael):  
-Yes, I've been listening to you, John. You're very believable. I don't get the sense that you're trying to deceive anybody here, but I do feel there are some contradictions in your approach to this thing. They they may be entirely innocent, or I assume that they're entirely innocent.
+Yes, I've been listening to you, John. You're very believable. I don't get the sense that you're trying to deceive anybody here, but I do feel there are some contradictions in your approach to this thing. They may be entirely innocent, or I assume that they're entirely innocent.
 
 [02:40:28] Art Bell:  
 Give us an idea of what you mean.

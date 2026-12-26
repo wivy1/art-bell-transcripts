@@ -1629,7 +1629,7 @@ Oh, you wouldn't believe it, Art. It was just about like that, and it was echoin
 What do you guys do? You just sit there and sort of shake at the table, or what?
 
 [01:57:10] Caller 17 (Scott):  
-We were on the floor of the camper. We we just couldn't move. We didn't know if one of these rocks are going to hit us.
+We were on the floor of the camper. We just couldn't move. We didn't know if one of these rocks are going to hit us.
 
 [01:57:16] Art Bell:  
 Oh no! You see, that sounds realistic to me. That's where I'd be, floor of the camper. You betcha.

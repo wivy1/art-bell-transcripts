@@ -2756,7 +2756,7 @@ Well, I'm familiar with paradoxes, but I thought that under the circumstances, u
 Well, sure, of course that's true, but I mean, isn't there the possibility you could have run into yourself? That would not be good.
 
 [02:09:09] Caller 20 (Christopher):  
-Well, in in 1986, that was highly unlikely. But anyway, I grabbed the paper. I grabbed a beer. I went back to my apartment. I sat down. I concentrated. I focused on trying to get back to my basics. Sure. Get back to home. Getting back to what was real.
+Well, in 1986, that was highly unlikely. But anyway, I grabbed the paper. I grabbed a beer. I went back to my apartment. I sat down. I concentrated. I focused on trying to get back to my basics. Sure. Get back to home. Getting back to what was real.
 
 [02:09:28] Art Bell:  
 You bet.
@@ -2843,7 +2843,7 @@ From death’s door back to Las Vegas,
 and I've been looking for the guy and his fidgets ever since. I would love to get my hands on him.
 
 [02:12:43] Art Bell:  
-All right, I I bet you would. I I appreciate your story. Never in a million years would I have the expectation that that serious fidget call. A fidget is a time device, very simple one, which ranges in price from free to a hundred dollars. He said that I would get calls, and as you have heard, we have had how many calls now? He also said he was going to send me a fidget. East of the Rockies, you're on the air. Hi.
+All right, I bet you would. I appreciate your story. Never in a million years would I have the expectation that that serious fidget call. A fidget is a time device, very simple one, which ranges in price from free to a hundred dollars. He said that I would get calls, and as you have heard, we have had how many calls now? He also said he was going to send me a fidget. East of the Rockies, you're on the air. Hi.
 
 [02:13:29] Caller 21:  
 Hello, Art. How are you doing tonight?

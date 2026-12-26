@@ -428,7 +428,7 @@ I know that's the thing, you know, and it just started so weird because somethin
 Oh.
 
 [00:36:02] Caller 8:  
-That night, middle of the night, I was alone with my dog, and it happened three weeks in a row. And the third time it happened, it sounded like they were coming through the kitchen ceiling. So I decided to go leave the house and just go out and take my dog. My dog didn't bark, didn't make a sound. I took the dog and went and sat out in my car, and was instantly enveloped in in in a fog that was unbelievable. I can't remember anything after that.
+That night, middle of the night, I was alone with my dog, and it happened three weeks in a row. And the third time it happened, it sounded like they were coming through the kitchen ceiling. So I decided to go leave the house and just go out and take my dog. My dog didn't bark, didn't make a sound. I took the dog and went and sat out in my car, and was instantly enveloped in a fog that was unbelievable. I can't remember anything after that.
 
 [00:36:27] Art Bell:  
 Well, then you probably were abducted.
@@ -845,7 +845,7 @@ Someone else. That's not Ed stuff anymore. Just now it's Goofy.
 Right.
 
 [01:07:27] Aaron C. Donahue:  
-So now I'm sitting there, and what what has happened is I'm given a blind target. What is it? The missing Fire Clan tablet. Now in in the old days, Ed was right on spiritually. He was working for Lucifer. We all work for the entity. Some of us know it. Some of us turn our back on it. Some of us don't know it. Those who don't are pawns. Ed's working for the entity, and he simply turned his back on it.
+So now I'm sitting there, and what what has happened is I'm given a blind target. What is it? The missing Fire Clan tablet. Now in the old days, Ed was right on spiritually. He was working for Lucifer. We all work for the entity. Some of us know it. Some of us turn our back on it. Some of us don't know it. Those who don't are pawns. Ed's working for the entity, and he simply turned his back on it.
 
 [01:07:53] Art Bell:  
 Well, I bet there's a lot of Christians out there that would agree with you. They think the whole thing is rather Luciferian-like.
@@ -1094,7 +1094,7 @@ I don't know why. The thing is, Ed took me out of that movie behind my back for 
 Well, it was a very good movie, actually. I thought it was excellent.
 
 [01:25:30] Aaron C. Donahue:  
-I didn't like it, of course. You know, as a biased opinion, I thought it was terrible because they they injected this idea of Christ and everything and redemption and all it. They they took me out of the movie. I'm still in the movie technically. My name's in the screen in the credits.
+I didn't like it, of course. You know, as a biased opinion, I thought it was terrible because they they injected this idea of Christ and everything and redemption and all it. They took me out of the movie. I'm still in the movie technically. My name's in the screen in the credits.
 
 [01:25:45] Art Bell:  
 Oh, is it really?
@@ -1196,7 +1196,7 @@ A lot of people won't want to know, but it's too late. We can't stop it, and it'
 So you think it's still salvageable?
 
 [01:31:29] Aaron C. Donahue:  
-Yes, I do. I believe that we have to define the problem in order to fix it. And right now, we can fix the problem because we're not smart enough to do it alone. We have to make contact. We've got questions. I'm telling you, Art. You know it. I know it. And many of the people in the audience, you're all smart. You know it. You can feel what I'm saying right now. You know those aliens are real. I know how to communicate with them. I'm not smart enough to do it without your help. We are collectively. We we need to work together to make contact. It takes work to do this. You don't just show up with a bunch of cameras and wait for these things to show up in the sky.
+Yes, I do. I believe that we have to define the problem in order to fix it. And right now, we can fix the problem because we're not smart enough to do it alone. We have to make contact. We've got questions. I'm telling you, Art. You know it. I know it. And many of the people in the audience, you're all smart. You know it. You can feel what I'm saying right now. You know those aliens are real. I know how to communicate with them. I'm not smart enough to do it without your help. We are collectively. We need to work together to make contact. It takes work to do this. You don't just show up with a bunch of cameras and wait for these things to show up in the sky.
 
 [01:32:05] Art Bell:  
 An awful lot of my callers think that UFOs and this sort of thing is clearly, I don't know, satanic, clearly evil. And really, Aaron, you're agreeing.
@@ -1943,7 +1943,7 @@ For her, that may be real. To me, it's symbolic. Now, I was a Satanist. I mean, 
 Well, that's that. There's something to that.
 
 [02:18:40] Aaron C. Donahue:  
-Yeah. So, I mean, she she has developed her own mythology, and Satanists do that all the time. Yeah. Wonderful people. They they really are harmless, wonderful people.
+Yeah. So, I mean, she she has developed her own mythology, and Satanists do that all the time. Yeah. Wonderful people. They really are harmless, wonderful people.
 
 [02:18:48] Art Bell:  
 Certainly got put a chill down my spine. I mean, you could hear the absolute conviction with which she said it, as much as any Christian praising God

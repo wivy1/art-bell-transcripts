@@ -1633,7 +1633,7 @@ Yes, sir. I enjoy your show and respect you. I was the last caller on the show w
 Oh. And all right. Well, then you've heard the news.
 
 [02:28:13] Caller 8:  
-Ah, no. I I caught something about his wife said no, and that's all.
+Ah, no. I caught something about his wife said no, and that's all.
 
 [02:28:16] Art Bell:  
 That's what I said. I called Bugs earlier tonight before the show. I thought I'd given him enough days, and he said, "Art, my wife won't let me do it."

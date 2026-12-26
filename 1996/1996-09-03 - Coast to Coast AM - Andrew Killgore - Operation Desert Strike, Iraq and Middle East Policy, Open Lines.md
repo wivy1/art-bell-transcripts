@@ -227,7 +227,7 @@ Sixty close to sixty-five million people now.
 Right. If we, if in other words, we completely destroyed Iraq, they'd walk right in.
 
 [00:29:01] Andrew Killgore:  
-Yes, they kind of. Iraq kind of makes helps to make a balance, a balance of power along that line. Don't forget that during the war, the eighty to eighty-eight war, the other Arabs helped Iraq with huge billions and billions and billions of dollars worth of support. Also, Egypt sent around two million workers over to Iraq. I think a million and a half to two million workers, so that they they could be relieved that much Iraqi manpower to go into the army to fight the Iranians. So it was fear that you might upset a balance there. We would have lost, of course, all Arab support if we had tried to invade. So it wasn't just, and we would not. We we would we would have lost the coalition. We would have lost the Arab support, and I don't think we would have had the Western support much with us either. So the French wouldn't have gone along.
+Yes, they kind of. Iraq kind of makes helps to make a balance, a balance of power along that line. Don't forget that during the war, the eighty to eighty-eight war, the other Arabs helped Iraq with huge billions and billions and billions of dollars worth of support. Also, Egypt sent around two million workers over to Iraq. I think a million and a half to two million workers, so that they could be relieved that much Iraqi manpower to go into the army to fight the Iranians. So it was fear that you might upset a balance there. We would have lost, of course, all Arab support if we had tried to invade. So it wasn't just, and we would not. We we would we would have lost the coalition. We would have lost the Arab support, and I don't think we would have had the Western support much with us either. So the French wouldn't have gone along.
 
 [00:29:56] Art Bell:  
 Our job then was to keep Saddam weak, but not too weak.
@@ -1247,7 +1247,7 @@ Well, first of all, we we could we saw in the last Persian Gulf War in the in th
 Let me tell you what I would do if I were Saddam. Okay. Okay. I would. I would begin to commission a lot of terrorism. I would begin to put into the hands of those who would use them in a dastardly way, missiles that could shoot down airplanes. I'd begin to send human bombs all over the place. I might attack Israel with some scuds. I'd generally stir things up and and escalate things until until you, Mr. President, would have to end up sending another half million troops back into that same theater again, or I'd bring down airplanes. I'd do all kinds of awful things.
 
 [01:50:55] Caller 12:  
-Well, terrorism is something that that we always risk any time we we go after an aggressor.
+Well, terrorism is something that that we always risk any time we go after an aggressor.
 
 [01:51:01] Art Bell:  
 That's true.
@@ -2255,7 +2255,7 @@ Just no. I just think any man who loves cats can't be all wrong, and I have two 
 No, they're not.
 
 [02:42:09] Caller 26:  
-You know, they they have to make the big splash because of one thing: art. You cannot get into people's minds and hearts and guts unless you excite them. However, if we had a system where, as in Australia, you had to vote or pay, people would pay attention because the people who wouldn't pay would have to support the elections of those who do. And then, of course, if the multimedia, you know, the ones that have licenses had to give free time to politicians. Guess what? That would take 90% of the money out of politics. Interesting.
+You know, they have to make the big splash because of one thing: art. You cannot get into people's minds and hearts and guts unless you excite them. However, if we had a system where, as in Australia, you had to vote or pay, people would pay attention because the people who wouldn't pay would have to support the elections of those who do. And then, of course, if the multimedia, you know, the ones that have licenses had to give free time to politicians. Guess what? That would take 90% of the money out of politics. Interesting.
 
 [02:42:56] Art Bell:  
 Well, yeah, and also out of the pockets of broadcasters, ma'am. I that's not fair. There is this little thing called freedom that we're supposed to have in this country, and believe it or not, that means that you don't force private enterprise to do the state's bidding, and that includes broadcasters. Okay, that includes broadcasters. I I would object violently if the FCC said broadcasters must give the following, must do this, must do that. Then you don't really have freedom of speech anymore? I know that may seem a hard sell to you, but it's not really. I mean, there's supposed to be freedom. And regarding paying, if you don't vote, I would now owe them money. Now, upset as I am about the fact that I missed it yesterday, I don't. You know, we shouldn't have to pay. I mean, that's not free. Look, freedom means freedom to be engaged or not be engaged. And I don't think that you can you can fine or should fine people for not being engaged. If they don't want to vote, and if they don't care about politics, and then so what? They should be free to do that. I do understand the spirit of what you're saying, but you need to think it through a little further. You don't charge people who don't vote. You don't punish people who don't vote. Voting is is is a right, not a rite of passage. I mean, you're allowed to pass whether or not you vote. It's just right, something you can do, something you don't have to do. East of the Rockies, you're on the air. Hi.
@@ -2318,7 +2318,7 @@ I know. They
 Faxed him.
 
 [02:47:43] Art Bell:  
-I know. I know. That's because the they tried to deliver a diplomatic message and they they refused to accept it. So that was the final thing they could do is they they faxed it. I know.
+I know. I know. That's because the they tried to deliver a diplomatic message and they refused to accept it. So that was the final thing they could do is they faxed it. I know.
 
 [02:47:57] Caller 28 (Tim):  
 Do you think one day there'll be like an email in our national archive somewhere, next to the Constitution, possibility. And getting to Clinton, I think it's an awful political gamble to get involved in this when his he's he's in double digits. I mean, you don't go head first into something that could possibly destroy you, you know, in polls if if things did not work out when you're catching the lead. That's what his back was against the wall.
@@ -2372,7 +2372,7 @@ No, the top suppliers are all in the Middle East.
 Really?
 
 [02:51:53] Art Bell:  
-Yeah. Well, as a matter of fact, a lot of our well heads are capped. Thank you very much for the call. We we do produce a significant amount of oil from the from Alaska, and we produce some domestically, very much less than we did long time ago. I've always been in favor of keeping our domestic reserves, because I'll tell you, in about 40 years or so, we're going to run out of oil, and it is better that strategically that we use other people's oil. This sounds very selfish, I know, but use OPO. That would be other people's oil until that's gone, and then we still have a little bit of time in which to develop alternate energy resources while we use our own domestic oil. Selfish, but it's really the way to go. Of course, they ought to be out working on alternative methods right now. They're not, but and as you know, we do everything by crisis in this country. So when the crisis arrives, at least we'll have a little bit of time. Bought by the conservation of our domestic oil reserves. Wildcard line, you're on the air. Hello,
+Yeah. Well, as a matter of fact, a lot of our well heads are capped. Thank you very much for the call. We do produce a significant amount of oil from the from Alaska, and we produce some domestically, very much less than we did long time ago. I've always been in favor of keeping our domestic reserves, because I'll tell you, in about 40 years or so, we're going to run out of oil, and it is better that strategically that we use other people's oil. This sounds very selfish, I know, but use OPO. That would be other people's oil until that's gone, and then we still have a little bit of time in which to develop alternate energy resources while we use our own domestic oil. Selfish, but it's really the way to go. Of course, they ought to be out working on alternative methods right now. They're not, but and as you know, we do everything by crisis in this country. So when the crisis arrives, at least we'll have a little bit of time. Bought by the conservation of our domestic oil reserves. Wildcard line, you're on the air. Hello,
 
 [02:53:02] Caller 30 (Charlie):  
 Hello, Art.

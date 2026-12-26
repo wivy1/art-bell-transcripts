@@ -533,7 +533,7 @@ Yeah,
 What an arrogant man! My word.
 
 [01:02:03] Art Bell:  
-He was though, and you remember Whitley? I had an opportunity to go back on the program, and and I I got him.
+He was though, and you remember Whitley? I had an opportunity to go back on the program, and and I got him.
 
 [01:02:13] Whitley Strieber:  
 Yeah, that's right. You sure did. Yeah, that was beautiful.

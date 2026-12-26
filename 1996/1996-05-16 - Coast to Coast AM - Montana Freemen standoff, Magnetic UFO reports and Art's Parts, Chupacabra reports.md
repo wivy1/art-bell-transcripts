@@ -433,7 +433,7 @@ Turning the system upside
 Down. Yeah, that-that's correct, and it's a horrible a precedent to establish. So I'm not-I don't think I'm for it. But then the other side of the coin is if that would end it peacefully, instead of a bunch of cops and FBI and BATF getting killed, along with a bunch of people inside getting killed, it's a weighty item to think about.
 
 [00:48:18] Caller 9:  
-Oh, that it is, and they they should just wait. They have to come out eventually.
+Oh, that it is, and they should just wait. They have to come out eventually.
 
 [00:48:23] Art Bell:  
 Mm-hmm. And
@@ -2390,7 +2390,7 @@ How do you know that?
 Just look at their actions. I mean, I you know I will I'll grant you, it's one thing to believe in in the right to bear arms, it's one thing to believe against gun control, but when you take such actions as to go to the extreme, you know, if these guys really were innocent, they wouldn't have been unwilling to talk to anybody. They wouldn't have been so unwilling to to make contact with representatives of the United States government for 54 days. Now would they?
 
 [02:49:18] Caller 39 (Kevin):  
-How do you know they they didn't want to make contact?
+How do you know they didn't want to make contact?
 
 [02:49:21] Caller 40 (Matt):  
 What do you mean, how do I know they didn't...

@@ -858,7 +858,7 @@ The recordings of the hypnosis two hypnosis sessions are available on my website
 It's amazing to me that you would put them up there.
 
 [01:22:41] Whitley Strieber:  
-I put them up. Well, I put them up there because this is the truth. This is all the truth. Whether it's about aliens or not, we'll get to that. But it's the truth. Now, back to the doctor's office. I have this bizarre couple of hypnosis sessions, and I leave this thinking he thought that I had been the victim of a crime, and that these bug insect faces would turn out to be people that we could perhaps identify. So I'm left with the bugs and no idea of what's going on, it seems completely crazy to me. And so I now zero in on the CIA guy. I figure he's got to be responsible. They shot me up with LSD or whatever. I I don't take drugs. I know nothing. Very little.
+I put them up. Well, I put them up there because this is the truth. This is all the truth. Whether it's about aliens or not, we'll get to that. But it's the truth. Now, back to the doctor's office. I have this bizarre couple of hypnosis sessions, and I leave this thinking he thought that I had been the victim of a crime, and that these bug insect faces would turn out to be people that we could perhaps identify. So I'm left with the bugs and no idea of what's going on, it seems completely crazy to me. And so I now zero in on the CIA guy. I figure he's got to be responsible. They shot me up with LSD or whatever. I don't take drugs. I know nothing. Very little.
 
 [01:23:29] Art Bell:  
 Was the only one you recognize. So where else to go? Sure.

@@ -473,7 +473,7 @@ And the data that I that my office sent to you is a bit old. It's now 11 differe
 Do you? Well, what I was really curious about: if you speak in front of groups, do you ever get people who listen to this program asking you about the possibility of alien intervention? I mean, it's obviously a question we deal with here from time to time, and I was just wondering if you ever get, you know, an Art Bell personality audience raising their hand. Isn't it possible, Doctor?
 
 [00:49:12] Carl Edward Baugh:  
-Well, normally they come up to me privately, and they they do ask the question, and my answer to that is that's beyond my area of expertise. And as you read a moment ago, the biographical sketch: I've lived a pretty busy life, and I've hardly had time to search for aliens.
+Well, normally they come up to me privately, and they do ask the question, and my answer to that is that's beyond my area of expertise. And as you read a moment ago, the biographical sketch: I've lived a pretty busy life, and I've hardly had time to search for aliens.
 
 [00:49:31] Art Bell:  
 All right. Well, listen. I want to ask you a little bit about the first hyperbaric biosphere. I'm taking it that this was an attempt to create or recreate conditions that you have probably figured out one way or the other existed on Earth at the time that life began or during that period. Is that was that the idea?
@@ -871,7 +871,7 @@ Hey, let me tell you an interesting story. It's interesting you should mention t
 Yeah.
 
 [01:18:56] Art Bell:  
-And so we had a whole bunch of tomato plants going. One of them, one of them, went completely berserk. I mean, it became a tomato tree. This thing was monstrous. It had 900 tomatoes on it. We we we thought it was some sort of aberrant. We we had no idea what it was, but we've never in our lives seen anything like it. It just, you know, next to his brothers and sisters that were all normal size, this thing grew into a monster, and it produced it produced more tomatoes than we could have had in a million years, and most of them died on the vine. We just-it was incredible.
+And so we had a whole bunch of tomato plants going. One of them, one of them, went completely berserk. I mean, it became a tomato tree. This thing was monstrous. It had 900 tomatoes on it. We thought it was some sort of aberrant. We had no idea what it was, but we've never in our lives seen anything like it. It just, you know, next to his brothers and sisters that were all normal size, this thing grew into a monster, and it produced it produced more tomatoes than we could have had in a million years, and most of them died on the vine. We just-it was incredible.
 
 [01:19:35] Carl Edward Baugh:  
 How long did it live?
@@ -1566,7 +1566,7 @@ If you've listened to all the program, you know that I direct a scientific proje
 Can I point something out to you, Doctor? You know, I interview some really-I interview some strange people, and then I interview some extremely credible scientists, physicists, theoretical physicists, men of science of all kinds of stripes. And a lot of times, in in the course of those interviews, I actually pin them down and I say, "Do you believe in God? And do you know that at least eight out of ten times the answer is no? I say, "Do you believe in the God of the Bible? and the answer is no. Eight out of ten times, with scientists.
 
 [02:21:11] Carl Edward Baugh:  
-Well, I I can appreciate that because there was a time I was in that camp. I very seriously questioned the existence of a God. I think a very interesting guest might be to consider Dr. Michael Behe of Lehigh University, microbiologist, and Cardoline was talking about the scientific discoveries. This is cutting edge discovery where they have found at the microscopic level, in fact, lower than that at the microbiological level, an incredible design. Cardoline, I think it may be of interest for you to realize that when we're talking about these factors, we're not just saying my grandmother believed it, so I have a religious mindset.
+Well, I can appreciate that because there was a time I was in that camp. I very seriously questioned the existence of a God. I think a very interesting guest might be to consider Dr. Michael Behe of Lehigh University, microbiologist, and Cardoline was talking about the scientific discoveries. This is cutting edge discovery where they have found at the microscopic level, in fact, lower than that at the microbiological level, an incredible design. Cardoline, I think it may be of interest for you to realize that when we're talking about these factors, we're not just saying my grandmother believed it, so I have a religious mindset.
 
 [02:21:55] Carl Edward Baugh:  
 In fact, I have across the room from me here in my office at home, scientific work, Statistical Science, published by the world's most prestigious mathematical scientific journal, and in that, in August 1994 issue, they explored the incredible phenomenon of equidistant letter sequencing in the biblical record in the Bible itself.
@@ -1710,7 +1710,7 @@ Oh yes. I just have a question for the good doctor, and that's a question about 
 Okay, well, we already covered this, sir, earlier in the program. That is to say, what the Hubble telescope sees out 15 billion years or more, it would seem, in the past. And if you listen to an earlier part of the program, if you have that ability, it was explained. The time dilation was explained by the doctor, or at least what he believes to be the answer for all of that.
 
 [02:35:10] Carl Edward Baugh:  
-We we might add a little factor to that, since he mentioned less than the diameter of one atom, according to his standard astrophysical evolutionary theory,
+We might add a little factor to that, since he mentioned less than the diameter of one atom, according to his standard astrophysical evolutionary theory,
 
 [02:35:20] Art Bell:  
 Smaller than a quark, even which they haven't got.
@@ -1725,7 +1725,7 @@ That's right.
 Well, that is infinite velocity of light.
 
 [02:35:44] Art Bell:  
-Well, well, it could be creation, though. Well, this is where this is where people like yourself and scientists might have a meeting. Not you particularly, because you're talking six thousand years, but people who believe that that that God, in fact, was the creative force that there was nothing essentially. That that's consistent with theoretical physicists who say there was no time, there was no space, there was nothing, and then there was something. Now they don't try to. They they don't even try to explain the instant prior to the Big Bang. And it seems to me that's where people like you and theoretical physicists might sit down and be able to have a decent conversation because why couldn't God have a hand in that instant?
+Well, well, it could be creation, though. Well, this is where this is where people like yourself and scientists might have a meeting. Not you particularly, because you're talking six thousand years, but people who believe that that that God, in fact, was the creative force that there was nothing essentially. That that's consistent with theoretical physicists who say there was no time, there was no space, there was nothing, and then there was something. Now they don't try to. They don't even try to explain the instant prior to the Big Bang. And it seems to me that's where people like you and theoretical physicists might sit down and be able to have a decent conversation because why couldn't God have a hand in that instant?
 
 [02:36:37] Carl Edward Baugh:  
 Well, I have on staff a degreed physicist, Doctor Larry Mitcham, and I think we should actually address all primary issues so we're not pursuing he arguing any of them?
@@ -1784,7 +1784,7 @@ Sure. Fire away.
 [02:39:52] Carl Edward Baugh:  
 Okay, I appreciate the question. Now Noah was much closer to creation than we are. We have damage mutation due to cosmic radiation and environmental factors, and it's getting worse.
 
-But with the closer to creation gene pool that was essentially unlimited within its kind, there's a Hebrew word called baramin there that's used. It broadly means kind. Our genetic information is limited. It's been damaged. It's decreased. So the genetic information or the gene pool is much larger. So you have no problem with twos. In fact, today in in various areas of the world, I've extensively explored in Papua New Guinea. You can begin with two individuals under those conditions where they don't have all the ultraviolet radiation that we have. Two individuals, I mean two kinds, two birds or two kinds, and you don't have the accelerated damage that we have where we're exposed to more cosmic radiation. So there really isn't a problem.
+But with the closer to creation gene pool that was essentially unlimited within its kind, there's a Hebrew word called baramin there that's used. It broadly means kind. Our genetic information is limited. It's been damaged. It's decreased. So the genetic information or the gene pool is much larger. So you have no problem with twos. In fact, today in various areas of the world, I've extensively explored in Papua New Guinea. You can begin with two individuals under those conditions where they don't have all the ultraviolet radiation that we have. Two individuals, I mean two kinds, two birds or two kinds, and you don't have the accelerated damage that we have where we're exposed to more cosmic radiation. So there really isn't a problem.
 
 [02:41:01] Art Bell:  
 Papua New Guinea is not that far from an area where they have more ozone depletion than we have here. But
@@ -1838,7 +1838,7 @@ Oh, yes. And that that egg was so unusual. I believe that's from China.
 Yes, we. I think she's referring to a double-yolked dinosaur egg that we have, as far as we know, the only one in existence. What that means is that, on occasion, dinosaurs could hatch twins. Now, as Macy would attest, we are in temporary facilities. We're building our permanent facility. So, Art, if any of your guests arrive, I hope they're not disappointed with temporary facilities.
 
 [02:42:33] Caller 14 (Macy):  
-The greatest thing I ever. I I love it.
+The greatest thing I ever. I love it.
 
 [02:42:34] Art Bell:  
 All right. Well, that was a good ad for it. Do you have a question, ma'am?

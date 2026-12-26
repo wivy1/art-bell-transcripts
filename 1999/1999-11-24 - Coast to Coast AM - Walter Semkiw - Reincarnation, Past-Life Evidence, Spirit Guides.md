@@ -502,7 +502,7 @@ No,
 I was going to say, don't get anywhere near me.
 
 [00:38:46] Caller 5 (Roger):  
-Yeah, I'm telling you. But as I'm telling my friends about this, my wife, my wife has a couple paper out she does in the morning. Okay, that she took over for the kids. That now they they got uninterested, and so she took them over. And I'm talking to my friends about this thing that's happened, and I'm like, " Yeah, what do you think the odds are of that?" Blah blah. And my wife says, " You got to be kidding me!" And I was like, " No, why?" She goes, " It happens to me in the temple and the paper out all the time in town. The regular street lights in our small town of Chillicothe, population six thousand. Perhaps
+Yeah, I'm telling you. But as I'm telling my friends about this, my wife, my wife has a couple paper out she does in the morning. Okay, that she took over for the kids. That now they got uninterested, and so she took them over. And I'm talking to my friends about this thing that's happened, and I'm like, " Yeah, what do you think the odds are of that?" Blah blah. And my wife says, " You got to be kidding me!" And I was like, " No, why?" She goes, " It happens to me in the temple and the paper out all the time in town. The regular street lights in our small town of Chillicothe, population six thousand. Perhaps
 
 [00:39:26] Art Bell:  
 It's in the blood.
@@ -594,7 +594,7 @@ Oh, you're not using it now?
 No, not for eight hundred, but but for long distance, local, and national, and international. I just joined the service.
 
 [00:41:35] Art Bell:  
-All right, Joe. Here's what I would say. I I know you're anxious to, you know, get the word out. So I I know, and no doubt you get a little little kickback, right? But I'll take a look. I don't believe it. Forty nine dollars a month. I mean, I I call over all over the world. Half of the shows I do are with people somewhere outside the country, so I will believe when I see. Coming up in a moment, a doctor who's got visual evidence of reincarnation. Should be very interesting. Coming to us from the San Francisco Bay Area, from the High Desert, where it's about 37 degrees out there right now. I'm Art Bell. Stay right there.
+All right, Joe. Here's what I would say. I I know you're anxious to, you know, get the word out. So I I know, and no doubt you get a little little kickback, right? But I'll take a look. I don't believe it. Forty nine dollars a month. I mean, I call over all over the world. Half of the shows I do are with people somewhere outside the country, so I will believe when I see. Coming up in a moment, a doctor who's got visual evidence of reincarnation. Should be very interesting. Coming to us from the San Francisco Bay Area, from the High Desert, where it's about 37 degrees out there right now. I'm Art Bell. Stay right there.
 
 [00:45:32] Art Bell:  
 This should give you some idea of what we're going to be talking about: reincarnation. That's what this song is all about, you know. And we've got a physician coming up.
@@ -728,7 +728,7 @@ It was in colonial America, just before the American Revolution.
 Okay.
 
 [00:58:44] Walter Semkiw:  
-And so basically, I arranged for a medical meeting back at Harvard, so that I could you know go to this medical meeting, get to the East Coast, and I I started to try to research this lifetime.
+And so basically, I arranged for a medical meeting back at Harvard, so that I could you know go to this medical meeting, get to the East Coast, and I started to try to research this lifetime.
 
 [00:58:55] Art Bell:  
 Right.
@@ -880,7 +880,7 @@ Well, there definitely is a progression, and people. One thing that's also very 
 In another life, is that what you mean?
 
 [01:17:08] Walter Semkiw:  
-Yeah, yeah. Oh, yeah. You you definitely a person's level of spiritual awareness. Pretty much, you you start off where you left off, and I I remember I was a very philosophical metaphysical kind of person before, and basically I'm picking up where I left off before.
+Yeah, yeah. Oh, yeah. You you definitely a person's level of spiritual awareness. Pretty much, you you start off where you left off, and I remember I was a very philosophical metaphysical kind of person before, and basically I'm picking up where I left off before.
 
 [01:17:26] Art Bell:  
 Well, why would a very philosophical metaphysical person become a very hands-on kind of profession like you have, becoming a doctor a physician? Why why wouldn't you gravitate toward I don't know being in a seminary or visiting the Dalai Lama or whatever?
@@ -900,7 +900,7 @@ It's kind of a simple example. I mean, everybody knows the Ten Commandments, and
 I'm laughing because one night I did a survey of my audience. I don't think it's ever been done on radio before, and I asked people to call in and say, "Tell me how many of the Ten Commandments they have broken." And some people went away and reviewed the Ten Commandments, not recalling them all. But the average at the end of the day, and I had a few tens, by the way, but the average was about six at the end of the day.
 
 [01:19:21] Walter Semkiw:  
-No, well, it's basically Earth life. We demonstrate who we are through our free will and actions, but we we still have a predetermined itinerary or life path that takes us into the karmic scenarios that we need to go into. But but once we're there, we still have free will on how we behave, and we can make the same mistakes or we can learn,
+No, well, it's basically Earth life. We demonstrate who we are through our free will and actions, but we still have a predetermined itinerary or life path that takes us into the karmic scenarios that we need to go into. But but once we're there, we still have free will on how we behave, and we can make the same mistakes or we can learn,
 
 [01:19:49] Art Bell:  
 Progress or regress.
@@ -1020,7 +1020,7 @@ Well, first of all, I don't really want to comment on that because I don't reall
 All right, then, then try this one. With respect to the evidence you have, is there an indication that there is a period of time passage between incarnations?
 
 [01:34:11] Walter Semkiw:  
-Well, right now, I'm, this group was 250 years ago and before, so obviously there's a time passage, but it's quite feasible that there are other lifetimes in between. So, you know, we're kind of getting into realms where I would be speculating. I mean, I I will I will I can tell you what I think happens is that once you die, you go through a life review. First of all, you do I think I I agree in the movie that you create your own reality.
+Well, right now, I'm, this group was 250 years ago and before, so obviously there's a time passage, but it's quite feasible that there are other lifetimes in between. So, you know, we're kind of getting into realms where I would be speculating. I mean, I I will I will I can tell you what I think happens is that once you die, you go through a life review. First of all, you do I think I agree in the movie that you create your own reality.
 
 [01:34:47] Art Bell:  
 Yes.
@@ -1059,7 +1059,7 @@ And has come up, doctor, with actual facts that he has gone and checked out in d
 That'd be great.
 
 [01:35:59] Art Bell:  
-And so I'm kind of a believer in all of this, but I am curious about the process, which of course, as you said, would call for speculation. I I thought perhaps, since you've tracked one life to the next, that you you might lean toward a conclusion based on your evidence that there is a span of time that passes between incarnations, or perhaps not. Perhaps after all, what would account, for example, for children that are here for a very short span of time? What would account for aborted children? What would account for the four-year-old that dies of cancer? Maybe these spans of time are in that arena, or maybe there's a kind of a staging area?
+And so I'm kind of a believer in all of this, but I am curious about the process, which of course, as you said, would call for speculation. I thought perhaps, since you've tracked one life to the next, that you you might lean toward a conclusion based on your evidence that there is a span of time that passes between incarnations, or perhaps not. Perhaps after all, what would account, for example, for children that are here for a very short span of time? What would account for aborted children? What would account for the four-year-old that dies of cancer? Maybe these spans of time are in that arena, or maybe there's a kind of a staging area?
 
 [01:36:49] Walter Semkiw:  
 Yeah, I really don't know. You know, I don't know the specifics. I have my own personal intuitions on how it works, but one thing you know, I do really want to do is kind of separate what I know based on evidence and what speculation. Fair
@@ -1759,7 +1759,7 @@ Well, or we might apply Occam's razor and suggest that the most likely thing is 
 Yeah, and and the real, I mean, the real truth is real simple.
 
 [02:27:19] Art Bell:  
-Exactly. Another way to say it. All right, well, doctor, you have given fifteen and a little more, as promised, and I I want to thank you for being on the program. If you'd like to get any contact information out one more time, you're welcome to do that.
+Exactly. Another way to say it. All right, well, doctor, you have given fifteen and a little more, as promised, and I want to thank you for being on the program. If you'd like to get any contact information out one more time, you're welcome to do that.
 
 [02:27:33] Walter Semkiw:  
 Okay. Well, our website is PlutoProject dot com. We have a toll free phone number which is 1-888-22-PLUTO, P-L-U-T-O. The book is called Astrology for Regular People. It has all this reincarnation stuff in it, plus astrology stuff. And you can get it through our website, which for our project financially it would be the most beneficial. But you can also get it at bookstores. Most bookstores at this point in time probably don't stock it, so people would have to order it through the bookstore.
@@ -1912,7 +1912,7 @@ Yes.
 Her books are still out on the market, and you would find that very interesting reading about she channels energy through her called Seth and he.
 
 [02:36:10] Art Bell:  
-I'm gonna okay. Let me give you the standard art Bell on channeling. All right, I I am suspicious of channeling and I understand my guest spoke of it and I'm not saying that. I always take a lot of heat for this. I'm not saying that channeling does not occur, but what I what I am saying is that there is so much room for fraud in channeling that I'm highly skeptical, and I think it's proper to be highly skeptical of channeling. I mean anybody can take their voice and lower it suddenly and suggest I am now Ramza, and I am here to pass information on to you about your life, your prior life, and the nature of the universe. Listen carefully to Ramza as he tells you. No, so if I can do that, anybody can do it, and there are a lot of people who can do it better than I can. A quick word about that which ticks.
+I'm gonna okay. Let me give you the standard art Bell on channeling. All right, I am suspicious of channeling and I understand my guest spoke of it and I'm not saying that. I always take a lot of heat for this. I'm not saying that channeling does not occur, but what I what I am saying is that there is so much room for fraud in channeling that I'm highly skeptical, and I think it's proper to be highly skeptical of channeling. I mean anybody can take their voice and lower it suddenly and suggest I am now Ramza, and I am here to pass information on to you about your life, your prior life, and the nature of the universe. Listen carefully to Ramza as he tells you. No, so if I can do that, anybody can do it, and there are a lot of people who can do it better than I can. A quick word about that which ticks.
 
 [02:37:44] Art Bell:  
 All right, back we go. West of the Rockies, you are on the air. Good morning.
@@ -1933,7 +1933,7 @@ Yes, sir.
 KXGO. And I was thinking that maybe we do come back and forth in between other animals. It's really scary to think of. Who wants to be an animal?
 
 [02:38:14] Art Bell:  
-I tend to think not. I I kind of tend to agree with the doctor, and I think that the progression is upward, and upward in spiritualism, upward in karma, upward in every way you can imagine. And I have you not seen animals, sir, that are very animal-like. I mean, that simplifies the you know what I'm saying. But I mean, they're very animal-like, and other animals that some come so close to human in behavior and personality-
+I tend to think not. I kind of tend to agree with the doctor, and I think that the progression is upward, and upward in spiritualism, upward in karma, upward in every way you can imagine. And I have you not seen animals, sir, that are very animal-like. I mean, that simplifies the you know what I'm saying. But I mean, they're very animal-like, and other animals that some come so close to human in behavior and personality-
 
 [02:38:46] Caller 13 (Robert):  
 Exactly.
@@ -2322,7 +2322,7 @@ Hey, I love your program. I've been listening to you for a good many years. It's
 Few years? That's too long.
 
 [02:52:10] Caller 20:  
-I know, but I I love your program. There was a period of time there where, I guess you went to FM. I'm here in Vegas and I'm listening to you on 105.1 FM.
+I know, but I love your program. There was a period of time there where, I guess you went to FM. I'm here in Vegas and I'm listening to you on 105.1 FM.
 
 [02:52:21] Art Bell:  
 Yeah, and we're about to go back to AM in Las Vegas too.

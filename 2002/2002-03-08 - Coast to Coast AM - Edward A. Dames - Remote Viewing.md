@@ -97,13 +97,13 @@ Hi, this is Maureen from San Diego.
 Yes.
 
 [00:28:22] Caller 3 (Maureen):  
-Hi again. I I watched the Maury Povich show today, and they were talking about ghosts.
+Hi again. I watched the Maury Povich show today, and they were talking about ghosts.
 
 [00:28:28] Art Bell:  
 Oh.
 
 [00:28:28] Caller 3 (Maureen):  
-And I think yes, and and they they did some EVP.
+And I think yes, and and they did some EVP.
 
 [00:28:33] Art Bell:  
 Oh, did they?
@@ -118,7 +118,7 @@ Right.
 And would you like to hear some of it?
 
 [00:28:43] Art Bell:  
-Oh no, you're not allowed to play it over the air. Those things, dear, are copyrighted, so we we couldn't play it without their permission.
+Oh no, you're not allowed to play it over the air. Those things, dear, are copyrighted, so we couldn't play it without their permission.
 
 [00:28:50] Caller 3 (Maureen):  
 Oh yeah.
@@ -666,7 +666,7 @@ I did. I have great respect for Dr. Kelleher. I think he's brilliant.
 Solid reporting. I mean, this is serious stuff, Ed. I, there's no answer to it, or at least there's no answer that that certainly we know of.
 
 [00:57:04] Edward A. Dames:  
-Oh, I'm going to give you an answer. You may not like it, but I'm going to give you an answer because this has been, this the the cattle mutilation phenomenon has stumped us, stumped us ever since I I tasked my military remote viewers, the the military's team against these kinds of things. In fact, we used to have scientists under the table bring me as operations.
+Oh, I'm going to give you an answer. You may not like it, but I'm going to give you an answer because this has been, this the the cattle mutilation phenomenon has stumped us, stumped us ever since I tasked my military remote viewers, the the military's team against these kinds of things. In fact, we used to have scientists under the table bring me as operations.
 
 [00:57:30] Art Bell:  
 Now was that was that official? Ed, was that official tasking from the military?
@@ -738,7 +738,7 @@ With remote viewing, you can know, and so we set about to attempt to discern usi
 Yes.
 
 [01:03:47] Edward A. Dames:  
-Okay. What what went down that particular morning? And I I mentioned on your show once, although I don't think I I told you that Dr. Kelleher tasked us with this particular case.
+Okay. What what went down that particular morning? And I mentioned on your show once, although I don't think I told you that Dr. Kelleher tasked us with this particular case.
 
 [01:03:58] Art Bell:  
 No, you didn't.
@@ -876,7 +876,7 @@ Okay, it's the the point that's being made here is that we have turned into butc
 Well, that's that's a that's a worry. If that's the message, if that's really the message, that's a really worrisome message, Ed, because that's the kind of message you send before you, before you, before you act.
 
 [01:09:50] Edward A. Dames:  
-Well, I I I don't know what if there's cause and effect here, if there's a concatenation of events. That particular message appears to be just a just a one specific sign, and it is butchery. It's just meant to say, this is butchery, and what you're doing is butchery, and there's no respect or regard for life. And we're going to rip this thing apart the same way you do in the slaughterhouse, and then show you to your horror, you know what it looks like to remind you of what you have become, butchers.
+Well, I don't know what if there's cause and effect here, if there's a concatenation of events. That particular message appears to be just a just a one specific sign, and it is butchery. It's just meant to say, this is butchery, and what you're doing is butchery, and there's no respect or regard for life. And we're going to rip this thing apart the same way you do in the slaughterhouse, and then show you to your horror, you know what it looks like to remind you of what you have become, butchers.
 
 [01:10:24] Art Bell:  
 Oh, great!
@@ -1010,7 +1010,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 My guest is Major Ed Dames, known as Doctor Doom for obviously good reasons. Good morning, everybody. He teaches people to be remote viewers. We'll talk more about this this hour for you. A lot of people want to know how they can do it. We will indeed tell you that. Stay right there. All right. Once again, back to Major Ed Dames. Well, gee, you sure did just make my night with the whole Planet X thing, the tenth planet. That was great, Ed. Just great. Let's let's move on. We still have to live day to day, no matter what may be down line, and in our day to day living, some pretty weird things are happening. For example, I'm getting, gosh, Ed, the CDC reported that they were looking for the source of this mystery rash that first appeared in schools, and then they said, "Well, gee, it's spread out to 14 states now." Well, I know even better than that because I'm getting thousands of emails. Ed, this damn thing, whatever it is, is in every state. It's everywhere. There's this horrible rash people are getting. Nobody knows what it is. It's a giant mystery. We did task you with this one, and I'm dying to know what you found out.
 
 [01:23:47] Edward A. Dames:  
-Actually, it wasn't this that you tasked me with. It was something else that we'll talk about. But we took this on as a as a project because as as we like to keep that razor's edge, and as remote viewers, as experts, and things like this break up the monotony of looking for terrorists and things like that. And they really are. It really is good to do this. I did it with my military team, 19 years ago, and I do it now with the Matrix Intelligence Agency team. Otherwise, we fall into a rut. And so these the novelty acts as a stimulus, and these kinds of extracurricular projects are they're not difficult for us to do, and they break up the monotony. So that's why we took it on. We started with Chapman Elementary School in Sheridan, Illinois, which was where this rash allegedly started before it started spreading. And when we when we conduct a matrix search, a search of the collective unconscious. These search terms are interpreted literally. It's just like you would go to a library and then submit a library card. The way we set up a search, the search terms are are interpreted literally, and it's very specific. So we don't want to to if we were to just attempt to target the rash in general. Well, we we might get any number of different results in remote viewing sessions and never be able to establish exactly what is causing a rash because we may be looking at a number of different things. Right, I guess. So we want a chain of custody, and we took only Chapman Elementary School where any reasonable person would say yes. This rash appears to be the same. That's in 14 states now, and you know the doctors and and the Center for Disease Control are looking for environmental reasons. CDC, by the way, is mostly made up of virologists, so so they're looking for viruses, of course. And we we don't look for anything. We take the specific example, this rash, and we look at the cause or the origin or both. And in this case, it was pretty easy. It is the the in this particular example, the school's milk supply was tainted with a microbial toxin. It doesn't come from the cows. It came from a processing plant.
+Actually, it wasn't this that you tasked me with. It was something else that we'll talk about. But we took this on as a as a project because as as we like to keep that razor's edge, and as remote viewers, as experts, and things like this break up the monotony of looking for terrorists and things like that. And they really are. It really is good to do this. I did it with my military team, 19 years ago, and I do it now with the Matrix Intelligence Agency team. Otherwise, we fall into a rut. And so these the novelty acts as a stimulus, and these kinds of extracurricular projects are they're not difficult for us to do, and they break up the monotony. So that's why we took it on. We started with Chapman Elementary School in Sheridan, Illinois, which was where this rash allegedly started before it started spreading. And when we when we conduct a matrix search, a search of the collective unconscious. These search terms are interpreted literally. It's just like you would go to a library and then submit a library card. The way we set up a search, the search terms are are interpreted literally, and it's very specific. So we don't want to to if we were to just attempt to target the rash in general. Well, we might get any number of different results in remote viewing sessions and never be able to establish exactly what is causing a rash because we may be looking at a number of different things. Right, I guess. So we want a chain of custody, and we took only Chapman Elementary School where any reasonable person would say yes. This rash appears to be the same. That's in 14 states now, and you know the doctors and and the Center for Disease Control are looking for environmental reasons. CDC, by the way, is mostly made up of virologists, so so they're looking for viruses, of course. And we we don't look for anything. We take the specific example, this rash, and we look at the cause or the origin or both. And in this case, it was pretty easy. It is the the in this particular example, the school's milk supply was tainted with a microbial toxin. It doesn't come from the cows. It came from a processing plant.
 
 [01:26:12] Art Bell:  
 Yeah.
@@ -1171,7 +1171,7 @@ In Kandahar.
 In in Kandahar, at a time when I had never heard of Kandahar, and then of course Kandahar became big news. You say you have done more work now on locating Osama bin Laden and know where he is now. Is that correct?
 
 [01:36:37] Edward A. Dames:  
-We're not doing a lot of work on that, but but we we because there's no way to follow up on it. We can simply pass the information to U.S. Special Operations Command, like we did the original work. But it appears that he's still in. He's alive and well. He's in. It looks like he's in Southwest Afghanistan. However, we are only putting an 80% likelihood on that. There is a there's a 20% likelihood in in terms of our data analytical techniques that he's in Tunisia or Algeria. But we we think it's 80% that he's in still in Southwest Afghanistan. I've seen some far out things lately. I saw a group of so called remote viewers say he was in Bangladesh, and this this is not expert remote viewing. This is just there's a lot of folks out there that think they know how to remote view, but unless you know what you're doing, there are pitfalls in abundance. So he's, but he is still alive. We we can determine dead or alive in about five minutes. We can teach people how to do this in our workshops too, our weekend workshops. But in terms of location, that does take an expert to put together.
+We're not doing a lot of work on that, but but we we because there's no way to follow up on it. We can simply pass the information to U.S. Special Operations Command, like we did the original work. But it appears that he's still in. He's alive and well. He's in. It looks like he's in Southwest Afghanistan. However, we are only putting an 80% likelihood on that. There is a there's a 20% likelihood in in terms of our data analytical techniques that he's in Tunisia or Algeria. But we think it's 80% that he's in still in Southwest Afghanistan. I've seen some far out things lately. I saw a group of so called remote viewers say he was in Bangladesh, and this this is not expert remote viewing. This is just there's a lot of folks out there that think they know how to remote view, but unless you know what you're doing, there are pitfalls in abundance. So he's, but he is still alive. We can determine dead or alive in about five minutes. We can teach people how to do this in our workshops too, our weekend workshops. But in terms of location, that does take an expert to put together.
 
 [01:37:51] Art Bell:  
 Uh huh. So, so Ed, where where do you best? Where what's your best information about his present?
@@ -1312,7 +1312,7 @@ No, don't. I came and say that cold
 Not equaling evil. Cold equaling without emotion or without without emotions.
 
 [01:48:09] Edward A. Dames:  
-Totally emotional. Completely emotional. I would not put the label evil on it. I think it's some level down, you know, where the rubber meets the road at our level, material, physical reality. There, there, we have terms evil, and it may originate from this entity. But I I actually didn't establish an association between the term.
+Totally emotional. Completely emotional. I would not put the label evil on it. I think it's some level down, you know, where the rubber meets the road at our level, material, physical reality. There, there, we have terms evil, and it may originate from this entity. But I actually didn't establish an association between the term.
 
 [01:48:39] Art Bell:  
 Well, you know, to a human being, Ed, a cold, beautiful, beautiful intellect, pure intellect, but utterly cold, would be evil. Would would it would seem evil? Because the only thing that gives us, with our intelligence, warmth is our emotion and our heart.
@@ -1438,7 +1438,7 @@ I wouldn't do it.
 That's why I'm orchestrating this. And tonight has to happen while you sleep, Art. My experience with healing and watching tumors shrink and those kinds of things-when you when you do, when you do use prayer, the recipient is is is healed when they sleep. So when you go to sleep tonight, that's when it happens. Your clock, on the other hand.
 
 [01:55:48] Art Bell:  
-Well, I I don't know what to tell you about my clock. It's still ticking. This, by the way, it's an it's a
+Well, I don't know what to tell you about my clock. It's still ticking. This, by the way, it's an it's a
 
 [01:55:57] Edward A. Dames:  
 Ticking.
@@ -1489,7 +1489,7 @@ Other things. How about the guidance system on missiles.
 The guidance system on missiles.
 
 [01:57:48] Edward A. Dames:  
-We actually worked that in the military unit. We we spent a little bit of time, only a little bit, on psychokinesis. The reason it was only a little bit of time is because intelligence matters were so so pressing. We needed to answer the mail in some very critical areas in terms of the erstwhile Soviet biochemical warfare program or the makeup of the SS-18 missile, things like that, or what were the Chinese doing today. But we did experiment a little bit with psychokinesis and with the idea that maybe we could fine tune this effect as much as as remote viewing is today, at remote viewing, at the Technical Remote Viewing Institute, my institute. Maybe we could do this with psychokinesis, but all we managed to do was to destroy some of the computers in locally in our own office. I mean, just like you might as well degauss them. We ruined the. We ruined them. You ruined. It's not focalized.
+We actually worked that in the military unit. We spent a little bit of time, only a little bit, on psychokinesis. The reason it was only a little bit of time is because intelligence matters were so so pressing. We needed to answer the mail in some very critical areas in terms of the erstwhile Soviet biochemical warfare program or the makeup of the SS-18 missile, things like that, or what were the Chinese doing today. But we did experiment a little bit with psychokinesis and with the idea that maybe we could fine tune this effect as much as as remote viewing is today, at remote viewing, at the Technical Remote Viewing Institute, my institute. Maybe we could do this with psychokinesis, but all we managed to do was to destroy some of the computers in locally in our own office. I mean, just like you might as well degauss them. We ruined the. We ruined them. You ruined. It's not focalized.
 
 [01:58:47] Art Bell:  
 Well, fine, Ed. I only have three computers in the room with me right now. All I need is minds roaming around my hard drives. No, thank you.
@@ -1519,7 +1519,7 @@ That's true because you're in a position to report, and I'm way out here in the 
 The Sandwich on the islands. Oh no, you don't need clocks in paradise.
 
 [02:00:11] Edward A. Dames:  
-No, when I teach in the city of Angels, we we use clocks.
+No, when I teach in the city of Angels, we use clocks.
 
 [02:00:14] Art Bell:  
 There in Las Vegas, Ed, no clocks in Las Vegas to speak of. They don't want want you to know what time it is, but in the network business, Ed, it's critical, really, really critical. I've got to have the exact time, and that's why I utilize these atomic clocks. So, all right, so I'll be watching this clock now. Is the would you say the effect would have to be immediate or
@@ -1705,10 +1705,10 @@ Yes,
 I want to ask you: could you could you remote view the singular claims that the Bible makes concerning Jesus of Nazareth? I was thinking specifically on scriptures such as that He is the only name under heaven by which men must be saved, and also John three sixteen: For God so loved the world that He gave His only begotten Son.
 
 [02:17:10] Edward A. Dames:  
-No, we could not. It's too abstract. There's nothing we can get our teeth into. We have to. We we need something that's physical, an actual. In almost all cases, we we we need to have something that's physically related to the target, rather than an abstract.
+No, we could not. It's too abstract. There's nothing we can get our teeth into. We have to. We need something that's physical, an actual. In almost all cases, we need to have something that's physically related to the target, rather than an abstract.
 
 [02:17:25] Art Bell:  
-Right. Well, I I know this probably would get you know it's a troublesome area to be sure, but you did once tell me you remote viewed the physical man Jesus did in fact did in fact walk this earth.
+Right. Well, I know this probably would get you know it's a troublesome area to be sure, but you did once tell me you remote viewed the physical man Jesus did in fact did in fact walk this earth.
 
 [02:17:40] Edward A. Dames:  
 Correct.
@@ -1735,7 +1735,7 @@ Yes, Major Dames. Yes.
 Fire away.
 
 [02:18:29] Caller 9:  
-Yes. The question I have, I I believe myself to be clairvoyant. I'm a 25-year police officer, and I've had a real strange thing happen to me within the last five years. You familiar with mercury lights and how they come on at dusk and and and of course go off when the sun comes up.
+Yes. The question I have, I believe myself to be clairvoyant. I'm a 25-year police officer, and I've had a real strange thing happen to me within the last five years. You familiar with mercury lights and how they come on at dusk and and and of course go off when the sun comes up.
 
 [02:18:47] Edward A. Dames:  
 Yeah. So when you get near them, they go off and they turn back on, right?
@@ -1854,7 +1854,7 @@ No.
 Okay, that was my question. Thank you both.
 
 [02:24:21] Art Bell:  
-Ah, you're very welcome. Take care. No, I think she got the description perfectly, perfectly accurately, and there was nothing reptilian said about it, nor even hinted about it. I I think what is described is kind of scarier in a way than any reptile you could describe. I mean, something beautiful, powerful, ultimate, without emotion, without caring, without even a soul.
+Ah, you're very welcome. Take care. No, I think she got the description perfectly, perfectly accurately, and there was nothing reptilian said about it, nor even hinted about it. I think what is described is kind of scarier in a way than any reptile you could describe. I mean, something beautiful, powerful, ultimate, without emotion, without caring, without even a soul.
 
 [02:24:47] Edward A. Dames:  
 I don't know about the soul part. That just... Obviously, it's...
@@ -1896,7 +1896,7 @@ Glenn Kimball.
 Glenn Kimball emailed me, very nice email, and asked me if I might want to participate in doing that. We we don't have, we can't do it. We just didn't have the time. I'd love to to do it, but we don't have the the time to really dedicate to that. And I'm not, I don't know about the Mount Hood phenomenon. What's going on?
 
 [02:25:56] Art Bell:  
-Well, I I don't either. Ed, is it easy to look back? Is it is easy or easier to look back than it is to look forward, or is it is it equally easy, or hard?
+Well, I don't either. Ed, is it easy to look back? Is it is easy or easier to look back than it is to look forward, or is it is it equally easy, or hard?
 
 [02:26:10] Edward A. Dames:  
 It's no, it's not equal. Events that haven't the sort of an event horizon that exists going forward in time for remote viewers, that doesn't exist in the past. If if we can effectively use, let's say, a team of six remote viewers to look at an and they describe an event in the future, let's say an explosion somewhere, then that event is usually a fait accompli. It's going to happen. Other otherwise, I would say that things are sometimes fuzzy in the future unless they're very big
@@ -1917,7 +1917,7 @@ Twenty twenty.
 Great. Okay. Well, then here's the reason I'm asking. The the tooth from the core sample aside, which you have explained, there are, God, there are so many geologic findings, Ed, that would seem to suggest that man has been on Earth so much longer than everybody believes. That man has come and gone. Civilizations have come and gone. It would be then relatively easy, would it not, for a remote viewer to look back and either confirm or put to rest that whole argument.
 
 [02:27:33] Edward A. Dames:  
-It is relatively easy for remote viewer to look back and to describe past civilizations. What is a better? We need to go beyond that. Obviously, if you're going to pursue that as as a course of action, and look for the remnants of the civilization. Because without the evidence, it's you know talk is cheap. You get you need ground truth. So one needs one needs to be able to to do that too. I I would love to do it. I think would be wonderful. There are many wonderful projects, but life is short. You know, death is awaiting me, and before I go, I want to find this Starman device, which is here on Earth somewhere.
+It is relatively easy for remote viewer to look back and to describe past civilizations. What is a better? We need to go beyond that. Obviously, if you're going to pursue that as as a course of action, and look for the remnants of the civilization. Because without the evidence, it's you know talk is cheap. You get you need ground truth. So one needs one needs to be able to to do that too. I would love to do it. I think would be wonderful. There are many wonderful projects, but life is short. You know, death is awaiting me, and before I go, I want to find this Starman device, which is here on Earth somewhere.
 
 One single unique thing. Yes, it's ten out again that monolith. You call everything. You call anything. It's everything and anything. It's a Starkey. It's a the Ark of the Covenant, the Grail, a transporter, time machine. It's it. If I told you exactly how it operated. It's incredible. It actually interacts with one as you come close to it. It susses you out and then relays the information both to something in space and to an underground area on the planet Mars. After that, we don't. This is all automatic. It collects intelligence as it sits there every day, all the time. It integrates the intelligence and sort of relays that out. And we again, it's something we don't understand. It's be it's beyond our frame of reference. But well, what the heck, you know, it's an adventure, and I have to admit that's why I'm pursuing it.
 
@@ -2126,13 +2126,13 @@ Okay.
 Would it be possible to to remote view the resurrection and or ascension?
 
 [02:36:20] Edward A. Dames:  
-We've tried it and we can't make sense out of it. There's no frame of reference that we have in our experience in our experience to make sense out of it. We we we we don't know what we're describing.
+We've tried it and we can't make sense out of it. There's no frame of reference that we have in our experience in our experience to make sense out of it. We don't know what we're describing.
 
 [02:36:32] Caller 15 (Terry):  
 Would that sort of be a confirmation or or no?
 
 [02:36:36] Edward A. Dames:  
-It may be that I'm not smart enough to understand, or that I just don't have any frame of reference. I I don't know what it means.
+It may be that I'm not smart enough to understand, or that I just don't have any frame of reference. I don't know what it means.
 
 [02:36:43] Caller 15 (Terry):  
 Okay. All right, my simple man. Okay, thanks a lot.

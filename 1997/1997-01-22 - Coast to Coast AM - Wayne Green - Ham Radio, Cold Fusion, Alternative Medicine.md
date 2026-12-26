@@ -45,7 +45,7 @@ Yeah, we've done that.
 Oh, you've done that.
 
 [00:04:11] Wayne Green:  
-We we we came near to getting crushed at one time when the bow plane got stuck. We we had been being chased on the surface. We sent we'd used some new electric torpedoes, and unfortunately, the torpedoes didn't work. We had a beautiful target with three freighters right in a row. We sent six torpedoes out, and they all of them went under the under the tankers.
+We came near to getting crushed at one time when the bow plane got stuck. We had been being chased on the surface. We sent we'd used some new electric torpedoes, and unfortunately, the torpedoes didn't work. We had a beautiful target with three freighters right in a row. We sent six torpedoes out, and they all of them went under the under the tankers.
 
 [00:04:40] Art Bell:  
 Nevertheless, they noticed that you had fired them.

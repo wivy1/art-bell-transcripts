@@ -434,7 +434,7 @@ Aha! It's generational.
 Passed on.
 
 [00:50:44] Malachi Martin:  
-It's passed on by training, and it's a dreadful thing when somebody comes in, with perfectly respectable, good, normal American families, and they have reared their children to be Satanists and to accept possession. and they they would unless they're stopped, unless they stop themselves, pass it on to their children, and it's been going on for well over 200 years.
+It's passed on by training, and it's a dreadful thing when somebody comes in, with perfectly respectable, good, normal American families, and they have reared their children to be Satanists and to accept possession. and they would unless they're stopped, unless they stop themselves, pass it on to their children, and it's been going on for well over 200 years.
 
 [00:51:09] Art Bell:  
 All right, doctor, hold it right there. Relax. You've got eight or nine minutes. I need eight or nine minutes after this, and we'll be right back. And when we come back, we will ask you about that, and we will ask you about an actual exorcism. Doctor Malachi Martin is my guest. I think I'm glad we're taking a break. We're going to do that right now. We'll be back with more. You're listening to the American CBC Radio Network.
@@ -784,7 +784,7 @@ That's right.
 That's right. Do they carry that belief because of fear, do you think, for the most part, or...
 
 [01:45:54] Malachi Martin:  
-No. The cases I have known are priests whose faith has been diminished. See, faith is not a quantum like a bank balance or something in your pocket or clothes you wear. It's a dimension of soul, and that dimension can be great or less, greater or lesser, and it can be diminished by infidelities, by sin, by faithlessness, by carelessness. It can be increased by virtue. It can be increased by good actions. It can be increased by the grace of God, But it's usually because of the lack of faith, faith, when they they think that there's no such thing as evil really. That it's okay, do what you like, just don't frighten the horses and stuff. You know the idea. And but there are iron laws, though. God has laws, and He doesn't allow them by violation. You can violate them, but you're going to pay the price. And one of the prices is that you slowly but surely edge towards that region of human existence where the demons are dominant, and they will satisfy you. They'll give you a good life, but you end up their prisoner. Their prisoner.
+No. The cases I have known are priests whose faith has been diminished. See, faith is not a quantum like a bank balance or something in your pocket or clothes you wear. It's a dimension of soul, and that dimension can be great or less, greater or lesser, and it can be diminished by infidelities, by sin, by faithlessness, by carelessness. It can be increased by virtue. It can be increased by good actions. It can be increased by the grace of God, But it's usually because of the lack of faith, faith, when they think that there's no such thing as evil really. That it's okay, do what you like, just don't frighten the horses and stuff. You know the idea. And but there are iron laws, though. God has laws, and He doesn't allow them by violation. You can violate them, but you're going to pay the price. And one of the prices is that you slowly but surely edge towards that region of human existence where the demons are dominant, and they will satisfy you. They'll give you a good life, but you end up their prisoner. Their prisoner.
 
 [01:47:10] Art Bell:  
 Is there ever a case where the person is possessed?
@@ -1387,7 +1387,7 @@ I've never come across one yet.
 Okay,
 
 [02:40:17] Malachi Martin:  
-But it may be. But I've never come across it yet. They they come to us, even though they remain Protestants, they remain Methodists, Lutherans, and Mormons, and whatever, or Jews, or Muslims, Buddhists, but they come to us for exorcism.
+But it may be. But I've never come across it yet. They come to us, even though they remain Protestants, they remain Methodists, Lutherans, and Mormons, and whatever, or Jews, or Muslims, Buddhists, but they come to us for exorcism.
 
 [02:40:33] Caller 4:  
 Okay. Well, I'd like to proffer that you're speaking to somebody who's done a number of exorcisms. Just...
@@ -1540,7 +1540,7 @@ Of your life essence or energy.
 Yeah, yeah. You you can't you can't give it to somebody else.
 
 [02:50:02] Malachi Martin:  
-You know, you give something which is of your very soul, and we willingly do it as parents or as parish priests or as councillors. But I know sufficient sufficient number of psychiatrists and psychologists, and I know they they expend themselves for the sake of their patients, and they can't get back what they give. They get money, sure, yes, but that's no substitute at all.
+You know, you give something which is of your very soul, and we willingly do it as parents or as parish priests or as councillors. But I know sufficient sufficient number of psychiatrists and psychologists, and I know they expend themselves for the sake of their patients, and they can't get back what they give. They get money, sure, yes, but that's no substitute at all.
 
 [02:50:28] Art Bell:  
 So then, when it happens to a priest or somebody of great faith or service to God, it is it is harder, it is deeper. It's...
@@ -1918,7 +1918,7 @@ Yes.
 Many many who take the vow of celibacy are really eunuchs. Somebody has put a chastity belt on them and thrown away the key, and they're looking for the key, and sometimes they find it to be to be rude and lewd about it, but genuine celibacy makes you so specialized that people can confide in you,
 
 [03:21:52] Malachi Martin:  
-And they know you belong to them and them alone, and they they know you're not going home at night to your wife, and there's nothing wrong with that, but you're not sharing anything with anybody. Your heart, your heart belongs to Christ as a celibate. If you're truly a celibate, but celibacy is a very it's a gift, by the way, and it's a rare thing. The practice of celibacy. There are a lot of celibates who take that vow, but the practice of celibacy does make a man very special because he is uniquely devoted. And by the way, I don't know if you've found this out, but the biggest psychiatrists I know, the biggest surgeons, they're practically celibate.
+And they know you belong to them and them alone, and they know you're not going home at night to your wife, and there's nothing wrong with that, but you're not sharing anything with anybody. Your heart, your heart belongs to Christ as a celibate. If you're truly a celibate, but celibacy is a very it's a gift, by the way, and it's a rare thing. The practice of celibacy. There are a lot of celibates who take that vow, but the practice of celibacy does make a man very special because he is uniquely devoted. And by the way, I don't know if you've found this out, but the biggest psychiatrists I know, the biggest surgeons, they're practically celibate.
 
 [03:22:31] Art Bell:  
 Yes.
@@ -2308,7 +2308,7 @@ Yeah. But not for me. Thank you very much. I I'm a coward. I run. I really do. A
 You know, cir circling back. You again. I can't get it out of my mind. There are these people who have comfortably made a deal and are living with this deal.
 
 [03:50:17] Malachi Martin:  
-Oh yes, oh yes, and they they expect to go home to Satan.
+Oh yes, oh yes, and they expect to go home to Satan.
 
 [03:50:21] Art Bell:  
 Oh yes, are there more and more of these people? You see them, you know them.

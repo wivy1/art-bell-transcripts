@@ -555,7 +555,7 @@ Yeah, well, you called him down on that. You know, that's you know, I think you'
 I agreed with him actually. I because I in my own personal life, this is the truth. A lot of very preachy people have turned out to be total bums.
 
 [00:53:04] Caller 7:  
-Right, right, and and you mentioned you you said it, humanity. I don't want to attack you on that. I so you're number one in in Kansas City, boy. That's
+Right, right, and and you mentioned you you said it, humanity. I don't want to attack you on that. I so you're number one in Kansas City, boy. That's
 
 [00:53:16] Art Bell:  
 I didn't say that. I don't know. That may or may not be true. I'll find out about that. I said I had the highest ratings at KCMO.
@@ -2169,7 +2169,7 @@ Right.
 You know, it's not as easy to be chivalrous and save damsels as it used to be.
 
 [02:25:22] Art Bell:  
-Apparently not, not even in, in vogue anymore.
+Apparently not, not even in vogue anymore.
 
 [02:25:25] Caller 31 (OJ):  
 No, first of all, you have to have a fairly large arsenal to carry around with you because the first thing you have to do is kill the perpetrators so they can't sue you. Then you have to kill the witnesses so they can't finger you. Then you have to make sure there aren't any TV people around. It's not it's not as easy as it used to be.
@@ -2820,7 +2820,7 @@ Hale-Bopp. Yeah.
 [02:57:57] Art Bell:  
 All right. Thanks for the call, sir. Maybe I'll turn that one into a new expression. It depends on how you say it. You know, if you're really fed up with the world and its condition, you say " Hale-Bopp" as opposed to saying " Hale-Bopp." It's all a matter of emphasis. From Steve. Now Steve is the guy who faxed about the living earth. Remember, Steve? He was the guy I put on the air with my guest Sunday on Dreamland, dear Art, he says, point taken. I suppose the difference between you and I is that I will not believe anything anyone tells me when speaking of the paranormal. Words don't do it for me. Now I do understand that sometimes a theory can jive with one's own personal experiences. I'm not a bomb thrower, but when I was in college, I had many debates about the living earth idea. As long as I've been arguing this subject, nobody has ever presented anything more than a feeling for evidence. I don't mean to insult your beliefs. Sorry if I have. I've been around the world more than once. I've seen things that I would not think could happen. I just think it's important to separate what is known from what could be. It could be the black helicopters are out there to do unspeakable harm. But we use our common sense to judge these claims. So let me ask you this, and I don't mean to be confrontational, in all seriousness. What experiences of yours, or things you have learned, that lean you in the direction of believing, not knowing as fact, the Earth is of a consciousness? What is it that makes you not dismiss this as just so much rubbish? I'm genuinely interested. Steve in Santa Barbara.
 
-Boy, Steve, here we go again. First of all, I'm not suggesting, Steve, the Earth has a consciousness, as you and I define it in our human condition. However, the Earth is a balanced ecology. Call it nature, call it God, call it whatever it pleases you to call it. But there is a balance that exists, and so that, in a very real sense, I'm not saying there is a consciousness. I'm saying that the Earth is an organism itself, a living, thriving, organism that reacts as an organism would, perhaps in self-defense, perhaps in, in effect, in gratitude. If challenged, if irritated, that it would act to correct its own environment. As the caller said, lots of lightning, lots of ozone, lots of hot weather that will end up in, in effect, balancing something else. It's the best I can do, Steve. I believe the Earth is in that sense a living entity, not necessarily a conscious entity as we define consciousness. though I don't rule out that possibility, but simply alive. In the sense I just gave you, best I can do, Steve. First-time caller line, you're on the air. No, he gave up. West of the Rockies, you're on the air.
+Boy, Steve, here we go again. First of all, I'm not suggesting, Steve, the Earth has a consciousness, as you and I define it in our human condition. However, the Earth is a balanced ecology. Call it nature, call it God, call it whatever it pleases you to call it. But there is a balance that exists, and so that, in a very real sense, I'm not saying there is a consciousness. I'm saying that the Earth is an organism itself, a living, thriving, organism that reacts as an organism would, perhaps in self-defense, perhaps in effect, in gratitude. If challenged, if irritated, that it would act to correct its own environment. As the caller said, lots of lightning, lots of ozone, lots of hot weather that will end up in, in effect, balancing something else. It's the best I can do, Steve. I believe the Earth is in that sense a living entity, not necessarily a conscious entity as we define consciousness. though I don't rule out that possibility, but simply alive. In the sense I just gave you, best I can do, Steve. First-time caller line, you're on the air. No, he gave up. West of the Rockies, you're on the air.
 
 [03:01:52] Caller 41 (Aaron):  
 Yes, this is Aaron, the atheist, calling from Fairhaven, Washington.

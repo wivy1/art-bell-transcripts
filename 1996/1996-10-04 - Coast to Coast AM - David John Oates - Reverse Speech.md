@@ -520,7 +520,7 @@ Ah, not specifically. No, reversals are very, very simple and basic, like they a
 And as you get older, does the ethereal sound that we heard begin to change?
 
 [00:41:49] David John Oates:  
-You lose the impact of it. Yes. So if one could consider right brain communication as being spirit communication, then it depends on what you mean by it's that word. The meaning varies from person to person. So yes, the etheric sound that you're hearing in the young children does drop off as they get older. Reverse speech is very much a spiritual language too. It speaks extensively about the state of the soul, about our connection with God, our mission in in life, and they get stronger as you get older. The children don't talk much about that, and as once they get to the twos and the threes, the word soul and God begins to creep into the reversals. So
+You lose the impact of it. Yes. So if one could consider right brain communication as being spirit communication, then it depends on what you mean by it's that word. The meaning varies from person to person. So yes, the etheric sound that you're hearing in the young children does drop off as they get older. Reverse speech is very much a spiritual language too. It speaks extensively about the state of the soul, about our connection with God, our mission in life, and they get stronger as you get older. The children don't talk much about that, and as once they get to the twos and the threes, the word soul and God begins to creep into the reversals. So
 
 [00:42:37] Art Bell:  
 Really?
@@ -1877,7 +1877,7 @@ Do you get any hints about the end times in any reverse speech?
 Yes. How far do you want me to go? Once again, I mean, you know, this is a radio program. It's not it's not in radio. Sure, I a lot of prophecies. The difficulty with interpreting prophecies has been trying to understand what these images mean.
 
 [01:38:20] Art Bell:  
-So again, we we move into metaphors, no doubt.
+So again, we move into metaphors, no doubt.
 
 [01:38:23] David John Oates:  
 Correct. Now, most the the wonderful advantage with reverse speech over any other form of discipline in trying to understand metaphors is that we have a reference point to go back to. The reference point is the forward forward dialogue.

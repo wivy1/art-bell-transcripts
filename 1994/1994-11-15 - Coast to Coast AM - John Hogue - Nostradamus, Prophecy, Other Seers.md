@@ -119,7 +119,7 @@ And in my book, I have collected roughly a hundred prophetic sources that have s
 Who was best?
 
 [00:10:34] John Hogue:  
-Well, that's a that's a difficult question because what makes a man like Nostradamus obscure in his prophecies in his culture is the intolerance of the time towards making predictions. If Nostradamus had lived as a Hopi elder, where he didn't have to worry about that and could just speak openly in simple language, he might have an easy acceptance of what Edgar Cayce or a Hopi elder has today because in those traditions of prophecy, they they didn't have to hide it. So it's a difficult question to answer.
+Well, that's a that's a difficult question because what makes a man like Nostradamus obscure in his prophecies in his culture is the intolerance of the time towards making predictions. If Nostradamus had lived as a Hopi elder, where he didn't have to worry about that and could just speak openly in simple language, he might have an easy acceptance of what Edgar Cayce or a Hopi elder has today because in those traditions of prophecy, they didn't have to hide it. So it's a difficult question to answer.
 
 I would say that, of course, Nostradamus would have to be one of them, simply because the two hundred of his over a thousand prophecies that are clear enough to indicate success are so stunning in their accuracy that they have to be included. And Edgar Cayce for this century is probably one of the most accurate. And surprisingly enough, some of the latter half of the twentieth century's more controversial mystics have actually some very accurate predictions concerning our near future. So, all-
 
@@ -680,7 +680,7 @@ So much to cover.
 You said you had a choice.
 
 [01:10:10] John Hogue:  
-Well, yes, I had a choice, and I had a glimpse of the potentials of the next, next years of my life. And, and in, in that split second, I saw about the potential that could fill seven decades worth of living, just in a split second, and I realized that once I got back, I'd never - since I - This is the state not only of myself but the state of everyone when they're awakened. That glimpse that I had, I thought, well, when I go back to normal, Long Beach, California, I'll probably kick myself.
+Well, yes, I had a choice, and I had a glimpse of the potentials of the next, next years of my life. And, and in that split second, I saw about the potential that could fill seven decades worth of living, just in a split second, and I realized that once I got back, I'd never - since I - This is the state not only of myself but the state of everyone when they're awakened. That glimpse that I had, I thought, well, when I go back to normal, Long Beach, California, I'll probably kick myself.
 
 But, but I also know that if I live, if I even manage to live those seven more decades, it'll be all like a snap of a finger compared to what I have just tasted.
 
@@ -834,7 +834,7 @@ Other indications are that this will happen around the time when the Euphrates d
 Yes.
 
 [01:25:11] John Hogue:  
-Certainly, if the Euphrates dries up, or they estimate that if things go the way they are going in 10 years, it will be dried up. There, there could very easily be a war in in that area.
+Certainly, if the Euphrates dries up, or they estimate that if things go the way they are going in 10 years, it will be dried up. There, there could very easily be a war in that area.
 
 [01:25:26] Art Bell:  
 All right, John. Let's hold it right there. I need to get to the top of the hour and do something here very quickly, and then we will open the telephone lines.

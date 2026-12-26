@@ -572,7 +572,7 @@ And his level of integrity was such that I would come far closer to believing hi
 Well, thanks, Art.
 
 [00:53:52] Art Bell:  
-You're very welcome, and take care. So you know properly. I I think properly. She she says she'd volunteer to be one of the loose women. Well, okay, if that'd get you in the bunker and get you to the other side, then I suppose why not, eh? But the other response I got, I thought perhaps was better that there are plenty of loose women with big brains as well. What an interesting group of responses so far. West of the Rockies, you're on the air. Hello.
+You're very welcome, and take care. So you know properly. I I think properly. She says she'd volunteer to be one of the loose women. Well, okay, if that'd get you in the bunker and get you to the other side, then I suppose why not, eh? But the other response I got, I thought perhaps was better that there are plenty of loose women with big brains as well. What an interesting group of responses so far. West of the Rockies, you're on the air. Hello.
 
 [00:54:26] Caller 10:  
 Hello there, Art.
@@ -767,7 +767,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Remember, folks, we're only talking about a scenario, but it is one that many people now believe-that being Planet X coming by Earth, killing virtually nine out of ten people and decimating the Earth. You know, twisting the Earth around. The sky would suddenly start turning and twisting, and oh my God, it would be incredible. Maybe all a bunch of bunk. And I'm getting a lot of responses. Oh my, am I getting a lot of responses? James in Cleveland, Ohio says, " Hey Art, as most Catholics are aware, the third message of the Lady of Fatima contained the date of the end of the world. The Pope at the time broke down in tears as he read the message. That's true. I believe that's. I believe that. I shouldn't say it's true. I should say I believe that. Certainly not what they gave out as the third secret, right? And then Julia in Jonestown says, ' If there is going to be many violent earthquakes, how many nuclear power plants planet wide do you think will melt down? What percentage?' Well, Julie, I'm going to stick with the numbers given, and I'm going to say probably about nine out of ten.
 
 [01:05:11] Art Bell:  
-Oh, this is interesting. PJ in San Antonio, Texas. Brace yourself, says Art. Don't forget, there'll be plenty of food around for those with iron stomachs. Human flesh. Yes, that's sick. I know, but if you're hungry enough, human burger. Anyone? Well, PJ, I don't know. I don't know. That I probably draw the line there. I think I would draw the line there. I would perish before I take a bite out of a forearm. You know, I really just don't think I'd do that. But you know, I wasn't on the mountain either. They were, and they did. Not all, but most. So I don't know. It's hard to know, you know, what the human would do in in conditions of that sort. Maybe anything. Maybe in today's world, you've got to almost believe that anyway, huh? First time caller line, you're on the air. Hello.
+Oh, this is interesting. PJ in San Antonio, Texas. Brace yourself, says Art. Don't forget, there'll be plenty of food around for those with iron stomachs. Human flesh. Yes, that's sick. I know, but if you're hungry enough, human burger. Anyone? Well, PJ, I don't know. I don't know. That I probably draw the line there. I think I would draw the line there. I would perish before I take a bite out of a forearm. You know, I really just don't think I'd do that. But you know, I wasn't on the mountain either. They were, and they did. Not all, but most. So I don't know. It's hard to know, you know, what the human would do in conditions of that sort. Maybe anything. Maybe in today's world, you've got to almost believe that anyway, huh? First time caller line, you're on the air. Hello.
 
 [01:06:11] Caller 12:  
 Hello.
@@ -1007,7 +1007,7 @@ Well, there's people moving out of Kokomo. You know, they're moving out of town 
 Oh yeah. Yeah.
 
 [01:12:53] Art Bell:  
-It's got to be something. Yeah, it's got to be something, and I I presume it's it as likely as not that it's big machines digging deep. Gee, I wonder what they're digging for. Same down in New Mexico. That'd be another likely place you'd dig, right? And what do they have in Taos? They've got another big hum going on. That hum means something. Big clawing machines out there digging luxurious little golden parachute places for government people and other important people, right? West of the Rockies, you're on the air. Hello.
+It's got to be something. Yeah, it's got to be something, and I presume it's it as likely as not that it's big machines digging deep. Gee, I wonder what they're digging for. Same down in New Mexico. That'd be another likely place you'd dig, right? And what do they have in Taos? They've got another big hum going on. That hum means something. Big clawing machines out there digging luxurious little golden parachute places for government people and other important people, right? West of the Rockies, you're on the air. Hello.
 
 [01:13:32] Caller 15 (Dan):  
 Hello.
@@ -1535,7 +1535,7 @@ First thing is, I don't quite think that the government's really telling us the 
 Yeah, there's only been that I know of one mainstream story on it by ABC, which I had posted on the website. Maybe Keith, you want to put it up again if you're listening right now, indicating that they do think something's out there. So there is that, but that's about all there is. You know, beyond that, legit observatories and governments aren't saying very much right now at all.
 
 [01:35:57] Caller 23 (Will):  
-Right, they they have the information as far as all that is, but when they did admit that they did see something out there, they called it a a big red hunk of something.
+Right, they have the information as far as all that is, but when they did admit that they did see something out there, they called it a a big red hunk of something.
 
 [01:36:06] Art Bell:  
 Yeah.
@@ -1816,7 +1816,7 @@ Right. And and my daughters, I've got one like nineteen and one twenty-three, an
 Excuse me. Did you say I worked for NASA?
 
 [01:52:21] Caller 25 (Mary):  
-Right. Well, I was a contractor out there, and I did see a not anything that was. Oh, I I guess hidden from Americans, but they do purposely not report some things.
+Right. Well, I was a contractor out there, and I did see a not anything that was. Oh, I guess hidden from Americans, but they do purposely not report some things.
 
 [01:52:35] Art Bell:  
 Well, did you hear talk?
@@ -1840,7 +1840,7 @@ Office talk,
 Office talk at NASA about Planet X?
 
 [01:52:47] Caller 25 (Mary):  
-Well, not so much like we're talking about the end of the world, but you do hear them talking about planets that may may be out there. Whether it's an asteroid, and they did notice one that was big. But I started out there in ninety nine, and I was just a contractor. And since December, I've been home with my grandchildren, helping my daughter with them. But as time goes by, you just start putting little pieces together. Well, if it was so, if the government was going to hide it, why would people be talking about it? That they had labeled it as a number at that time, Nebulan, or I can't remember the name. That they they talked about this one planet that was way out there, that they just you know they knew what it was, but they weren't saying it was like Planet X. They called it another name. I think it's on the internet. I want to say Nebulan, or I can't remember the name of it. But I just try to keep an open mind about it. And it's in my grandchildren. I've got one a little girl that's four and a grandson that's three. And they're and it's funny that you know how animals have a keen instinct.
+Well, not so much like we're talking about the end of the world, but you do hear them talking about planets that may may be out there. Whether it's an asteroid, and they did notice one that was big. But I started out there in ninety nine, and I was just a contractor. And since December, I've been home with my grandchildren, helping my daughter with them. But as time goes by, you just start putting little pieces together. Well, if it was so, if the government was going to hide it, why would people be talking about it? That they had labeled it as a number at that time, Nebulan, or I can't remember the name. That they talked about this one planet that was way out there, that they just you know they knew what it was, but they weren't saying it was like Planet X. They called it another name. I think it's on the internet. I want to say Nebulan, or I can't remember the name of it. But I just try to keep an open mind about it. And it's in my grandchildren. I've got one a little girl that's four and a grandson that's three. And they're and it's funny that you know how animals have a keen instinct.
 
 [01:53:58] Art Bell:  
 Yes,
@@ -1852,7 +1852,7 @@ I think children do too, because they'll be playing sometimes, and they'll come 
 A lot of that.
 
 [01:54:20] Caller 25 (Mary):  
-I rather do that at my home, pray to God, and you know, I believe in Jesus, but I just I don't go to church like I should. So I don't know where they got the. I talk to them about heaven and angels, and you know where people go when they don't see them no more. So I don't know if it's because of that, or and they they say it like at least once a week. They'll be playing, and all of a sudden they'll say, "Is it time to go to heaven? Right. Right. And and it's just instinctively I try not to think about Planet X too much, but it is there.
+I rather do that at my home, pray to God, and you know, I believe in Jesus, but I just I don't go to church like I should. So I don't know where they got the. I talk to them about heaven and angels, and you know where people go when they don't see them no more. So I don't know if it's because of that, or and they say it like at least once a week. They'll be playing, and all of a sudden they'll say, "Is it time to go to heaven? Right. Right. And and it's just instinctively I try not to think about Planet X too much, but it is there.
 
 [01:54:53] Art Bell:  
 And it well something's there now. Keith has not yet found the right article. There was an article on a mass they found outside, just outside where we are, our solar system. And and so Keith, you haven't found the right article yet. Whoever has that article, would you please email it to Keith? We had it up, oh gosh, several times in the past six months, and apparently Keith hasn't found the right one yet. So if anybody has that particular ABC article, I'd very much appreciate it if you'd send it to webmaster at `artbell.com`. That's webmaster at `artbell.com`. And it's not-it's not the article about the Earth-like possibility planet, the star system like ours. That's the one he's got up there right now. There was another ABC article about something they found just outside our system, sort of lurking. In the way these people are talking about Planet X, and I remember that article because we brought it back about two or three times. Seems so incredible. Wildcard line, you're on the air. Hello.
@@ -2082,7 +2082,7 @@ You'd shoot them.
 Well, yeah, I mean, you would do that in war.
 
 [02:01:48] Art Bell:  
-Right between the eyes. Well, you would think you'd do that in war. Sometimes I wonder about what we do. I mean, we got a bunch of people trying to kill us right now. They simply want us dead, and they'll do mass death to achieve it. And and so far, I I haven't seen us respond in a way I think we ought to. But
+Right between the eyes. Well, you would think you'd do that in war. Sometimes I wonder about what we do. I mean, we got a bunch of people trying to kill us right now. They simply want us dead, and they'll do mass death to achieve it. And and so far, I haven't seen us respond in a way I think we ought to. But
 
 [02:02:04] Caller 28 (Natalie):  
 And you know, that's one lesson we haven't learned yet: not to kill other people for just for a grain of sand, or for a mountain, or for a person. I mean. we were given life to live it, and if you take away the living part, then you know you're dead. And basically, the people that are going around killing people are dead already. They're just the Walking Dead, really. They have no soul, I think.
@@ -2256,7 +2256,7 @@ Pat Patpong in Bangkok.
 You know your kingdom well, Arthur.
 
 [02:10:28] Art Bell:  
-I I know Patpong, and I know Of course, I know Bangkok, and I know the whole country, really.
+I know Patpong, and I know Of course, I know Bangkok, and I know the whole country, really.
 
 [02:10:35] Caller 30 (Paul):  
 And the world, and that's why, in this lifetime, your roundtable is more like a spherical, a global table with hundreds of thousands of nights of the global table.
@@ -2936,7 +2936,7 @@ However, however, sir. Yeah. However, you got to think about Mars.
 Mm-hmm.
 
 [02:40:13] Art Bell:  
-Yeah, got to think about Mars. Now you could say it's hysteria, but but look at Mars. I mean, one time Mars, you know, had an atmosphere and it had flowing water and it was warm and all that stuff. And now it still has water. We we just proved that, but it's all frozen. The atmosphere is nearly non-existent, and the temperatures are not survivable without, you know, extreme shelter. So something really big happened to Mars. Does you know? Got to think about that a little.
+Yeah, got to think about Mars. Now you could say it's hysteria, but but look at Mars. I mean, one time Mars, you know, had an atmosphere and it had flowing water and it was warm and all that stuff. And now it still has water. We just proved that, but it's all frozen. The atmosphere is nearly non-existent, and the temperatures are not survivable without, you know, extreme shelter. So something really big happened to Mars. Does you know? Got to think about that a little.
 
 [02:40:46] Caller 39:  
 Well, yeah, but any planet coming through here would be captured by the sun. It would still be part of our solar system.

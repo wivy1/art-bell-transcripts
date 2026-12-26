@@ -810,7 +810,7 @@ Yeah, they have an absolute rare gift for putting the worst face on everything.
 They truly do. They truly do, my friend. Thank you. And so, in a weird kind of way, it has gone so far that it now has helped them. It's kind of like what we were talking. I think I brought it up on Dreamland last night. The Kennedy assassination. I have long said nobody is ever going to know the real story behind the Kennedy assassination. Are they? If somebody were to have the absolute unmitigated God-given truth about the Kennedy assassination-they'd go in front of a podium, call a bunch of reporters, and say, "Here it is-the latest and the real thing on the Kennedy assassination." Well, people would take it in, talk about it a little while, and pile it on top of the gigantic pile of theories about conspiracies regarding the Kennedy assassination. So it's so convoluted by now, we would not know the truth if it bit us in the butt. A wild card line. You're on the air. Hi.
 
 [01:09:32] Caller 14 (Chris):  
-Oh, hi. I just felt I had to respond to what everyone will probably be seeing by now, and possibly in the future, is very poor image for the militia, and I'm not a militia member. Of course, we we know the some of us know the law means includes certain age brackets in Title Ten of the U.S. Code. But the reason I'm calling is because the media has participated in the attempted vilification of the two Georgia militia members and making.
+Oh, hi. I just felt I had to respond to what everyone will probably be seeing by now, and possibly in the future, is very poor image for the militia, and I'm not a militia member. Of course, we know the some of us know the law means includes certain age brackets in Title Ten of the U.S. Code. But the reason I'm calling is because the media has participated in the attempted vilification of the two Georgia militia members and making.
 
 [01:10:10] Art Bell:  
 You're talking about the guys that were burying bombs.
@@ -887,7 +887,7 @@ Wow.
 And those who have called me, you know, I've got some friends in Hollywood that have been to the opening, and they're all raving about it. Ten on a scale of ten. So this is is going to be a big event.
 
 [01:14:26] Caller 15 (Lily):  
-Yeah, but I mean, I was really amazed at the preview. That's I mean, they they took it serious. They have Whitley Strieber and all those guys on there.
+Yeah, but I mean, I was really amazed at the preview. That's I mean, they took it serious. They have Whitley Strieber and all those guys on there.
 
 [01:14:33] Art Bell:  
 Oh yes.
@@ -1546,7 +1546,7 @@ Yeah, sure. I've heard that story before. So I go get myself a little doll, and 
 About a picture of a restroom there in the hotel.
 
 [01:51:08] Art Bell:  
-Well, look, I'll work on it. I got to go. We're holding this line for people in New Haven and Kearney, Nebraska. Bring home a doll. See, they they tell you don't do that. Don't do that. Don't carry things for other people. Well, I was getting it for this lady in Texas. Yeah, right, son. Tell it to the judge. East of the Rockies, you're on the air. Hello.
+Well, look, I'll work on it. I got to go. We're holding this line for people in New Haven and Kearney, Nebraska. Bring home a doll. See, they tell you don't do that. Don't do that. Don't carry things for other people. Well, I was getting it for this lady in Texas. Yeah, right, son. Tell it to the judge. East of the Rockies, you're on the air. Hello.
 
 [01:51:28] Caller 25:  
 Art, I'm calling from Kearney, Nebraska.
@@ -1908,7 +1908,7 @@ Pretty, pretty shocked when you heard the thing about the Viper.
 It's scary. I I first heard it clocking on going into work, and it's terrifying. It really, really is, especially when you live 25, 30 minutes away from these targets.
 
 [02:06:10] Art Bell:  
-Well, I'm with you. I think it's frightening, and I think that we're going to have to do something about it, or one day we are going to have an America that that people just frankly don't believe can be. They they don't think it can happen here. They're wrong. It can.
+Well, I'm with you. I think it's frightening, and I think that we're going to have to do something about it, or one day we are going to have an America that that people just frankly don't believe can be. They don't think it can happen here. They're wrong. It can.
 
 [02:06:24] Caller 33 (Nick):  
 It can't. And parents and grandparents used to say, you know, in America's future, it's going to be tougher on our kids. I tell you right now, it's actually happening. Really is.
@@ -1999,7 +1999,7 @@ Yeah, is get your voice or vote. I mean, these militia groups, what they need is
 Mm-hmm.
 
 [02:08:34] Caller 35 (Mike):  
-They they need to go out and do
+They need to go out and do
 
 [02:08:36] Art Bell:  
 That. It is true they've not been getting good press. Yeah,
@@ -2270,7 +2270,7 @@ And I have a.
 I'm. I'm. See, I'm getting conflicting information on that. Keith, Keith, who runs my web page, called me. He lives in Mesa, and he was trying to defend Mesa. And he said, "Oh no, you can smoke on the sidewalk."
 
 [02:17:21] Caller 38:  
-No, I don't think that's accurate at all. From what I've heard, the only two places that you can smoke are in your car and in your home. Any other place is prohibited. I have an 82-year-old mother who is blessed with good health. She smokes, and she she absolutely will not go into Mesa anymore. She found herself in a store, in a retail store, realized it was Mesa, and walked out. She likewise won't even drive. She tries to drive around Mesa now. But just wanted to mention the fact. All right,
+No, I don't think that's accurate at all. From what I've heard, the only two places that you can smoke are in your car and in your home. Any other place is prohibited. I have an 82-year-old mother who is blessed with good health. She smokes, and she absolutely will not go into Mesa anymore. She found herself in a store, in a retail store, realized it was Mesa, and walked out. She likewise won't even drive. She tries to drive around Mesa now. But just wanted to mention the fact. All right,
 
 [02:17:52] Art Bell:  
 I'll tell you what. I'm going to open the line for people in Mesa. We'll go right to the heart of the problem and find out how.
@@ -2803,7 +2803,7 @@ Me too. I mean, this is basic freedom. When you're talking about sidewalk outsid
 Ah, come on. Ah, come on, folks. First-time caller line, you're on the air.
 
 [02:36:07] Caller 49 (Brad):  
-Yes, this is Brad in in Mesa, Arizona.
+Yes, this is Brad in Mesa, Arizona.
 
 [02:36:10] Art Bell:  
 Hey, Brad.

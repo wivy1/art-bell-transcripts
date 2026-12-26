@@ -919,7 +919,7 @@ But I don't want all drugs right available for cheap price. We're crazy if we do
 Well, you know what, Art? I feel that they should legalize marijuana, and and and stiffen the penalty on crack cocaine. That's exactly the way I see it. And other stuff. Now make it art to where if you get caught with a dime rock, you're going to do five years.
 
 [01:05:16] Art Bell:  
-Well, the the problem with that, of course, is thank you for the call. But the problem with that is that our jails are so completely full of drug offenders that the people who are committing violent crimes are frequently getting out. I mean, we we had mandatory minimums for drugs, and the only thing that did is stock our jails full of druggies and frequently kick out violent offenders early. So that didn't work. I you know I think it's time to rethink how to approach this, but it's not time to run up the white flag. I hope most of you or some of you at least consider this to be an intelligent approach. I appreciate Harry Browne's point of view, but don't agree with him. I simply don't agree with him, and it's a it's always been a catch point for me with regard to libertarianism. I have a lot of libertarian in me, but that's not one of the bones. So we need to rethink the whole drug thing. We need to be honest about it. We need to tell the truth to our children so they don't begin climbing the ladder. And I think that marijuana and classing it with the other drugs frequently actually helps them go up the ladder because they try pot and they say, Ooh, wow, my brain didn't completely fry. still seemed to be okay. It wasn't bad. It was a buzz. It's like alcohol in a way, maybe not as dangerous in a lot of ways. And so, then it's easy for them to conclude. Well, then if they lied about that, let me try this, and then they try something that really gets them hooked, and then we've got a higher percentage of hardcore drug users on our hands. So number one is tell the truth. Number two, don't run up the white flag. Number three, reformulate the drug war and attack it in some different way. And what that way is, I'm not. I I don't know yet. I'm thinking the whole thing over, and maybe you have a an idea. First time caller line, you're on the air. Hi.
+Well, the the problem with that, of course, is thank you for the call. But the problem with that is that our jails are so completely full of drug offenders that the people who are committing violent crimes are frequently getting out. I mean, we had mandatory minimums for drugs, and the only thing that did is stock our jails full of druggies and frequently kick out violent offenders early. So that didn't work. I you know I think it's time to rethink how to approach this, but it's not time to run up the white flag. I hope most of you or some of you at least consider this to be an intelligent approach. I appreciate Harry Browne's point of view, but don't agree with him. I simply don't agree with him, and it's a it's always been a catch point for me with regard to libertarianism. I have a lot of libertarian in me, but that's not one of the bones. So we need to rethink the whole drug thing. We need to be honest about it. We need to tell the truth to our children so they don't begin climbing the ladder. And I think that marijuana and classing it with the other drugs frequently actually helps them go up the ladder because they try pot and they say, Ooh, wow, my brain didn't completely fry. still seemed to be okay. It wasn't bad. It was a buzz. It's like alcohol in a way, maybe not as dangerous in a lot of ways. And so, then it's easy for them to conclude. Well, then if they lied about that, let me try this, and then they try something that really gets them hooked, and then we've got a higher percentage of hardcore drug users on our hands. So number one is tell the truth. Number two, don't run up the white flag. Number three, reformulate the drug war and attack it in some different way. And what that way is, I'm not. I I don't know yet. I'm thinking the whole thing over, and maybe you have a an idea. First time caller line, you're on the air. Hi.
 
 [01:07:25] Caller 14:  
 Yeah, how you doing, Art?
@@ -1145,7 +1145,7 @@ Yeah, but you got to be able to walk down the aisle straight, right?
 True, but you know, if I were a football player.
 
 [01:16:03] Art Bell:  
-No, no, wait a minute. I want to understand. They they test you randomly for alcohol. Now that only means is the blood alcohol level while you're at work above some limit, right?
+No, no, wait a minute. I want to understand. They test you randomly for alcohol. Now that only means is the blood alcohol level while you're at work above some limit, right?
 
 [01:16:18] Caller 16:  
 Point oh
@@ -1540,7 +1540,7 @@ And I wish you a very safe trip, also. In regards, I didn't catch the first part
 Ah.
 
 [01:37:30] Caller 21 (Greg):  
-But we have such a problem right now with, I mean, people in incarcerated in in penal institutions. I mean, because of drugs, like your other callers have said and everything. Ah. But ah, I don't know. You might as well, you know, just tell all your police officers, you know, well, you know, just give them their pension and whatever, and say, well, hey, you guys, you know, are got a losing battle. I mean, they haven't got a snowball's chance.
+But we have such a problem right now with, I mean, people in incarcerated in penal institutions. I mean, because of drugs, like your other callers have said and everything. Ah. But ah, I don't know. You might as well, you know, just tell all your police officers, you know, well, you know, just give them their pension and whatever, and say, well, hey, you guys, you know, are got a losing battle. I mean, they haven't got a snowball's chance.
 
 [01:38:06] Art Bell:  
 All right, sir. Thank you. I don't necessarily believe that either. In other words, drugs could probably be legalized. That doesn't mean I think all the police ought to walk, or that I would give up on enforcing a crime, enforcing law enforcement, trying to stop crime. I just think there'd be a whole lot more of it. I wouldn't simply pension everybody out and say we give up. First time caller line, you're on the air. Hi.
@@ -3093,7 +3093,7 @@ Stand. Like I can't stand the clenched teeth talking anyway.
 I I mean, it's like the political act from hell. They're constantly guests on Meet the Press, and I, it's just it's ugly to watch.
 
 [02:33:10] Caller 40:  
-And it's the whole business is sickening. I mean, they they get married. Rush Limbaugh's in attendance. They're married by Clarence Thomas. Half of the right wing, half the left wing, is at the wedding. And the probably the chief topic at the wedding was probably how they're all making fools out of the country.
+And it's the whole business is sickening. I mean, they get married. Rush Limbaugh's in attendance. They're married by Clarence Thomas. Half of the right wing, half the left wing, is at the wedding. And the probably the chief topic at the wedding was probably how they're all making fools out of the country.
 
 [02:33:27] Art Bell:  
 Well, I don't know about that, but I know that in recent years, sir, I used to be incredibly political. My show used to be all political.
@@ -3818,7 +3818,7 @@ You know what? I don't know. I would certainly believe that would be the case. I
 I guess my second question would be: Do all offer a t-shirt, an Art Bell t-shirt, Dreamland t-shirt?
 
 [03:02:03] Art Bell:  
-You know, we we really haven't gone into that yet. We're going to do that one of these days, but our network is grown to the the network itself is like up around 400 stations, and you have no idea how much of a management effort that requires," says he, who doesn't really do any of it. In other words, they're really, really, really busy people up there, and we will get around to that.
+You know, we really haven't gone into that yet. We're going to do that one of these days, but our network is grown to the the network itself is like up around 400 stations, and you have no idea how much of a management effort that requires," says he, who doesn't really do any of it. In other words, they're really, really, really busy people up there, and we will get around to that.
 
 [03:02:36] Caller 49 (Sean):  
 Okay, well, hey, I enjoy your show, and thank you for being on for me. You've caused me severe insomnia by now, but

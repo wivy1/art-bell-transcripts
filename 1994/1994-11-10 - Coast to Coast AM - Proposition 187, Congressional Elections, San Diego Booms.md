@@ -6,7 +6,7 @@
 [00:00:31] Art Bell:  
 From the High Desert and the Great American Southwest. I bid you all good evening, good morning. Welcome to Coast to Coast AM, live talk radio throughout the nighttime on the CBC Radio Network. I'm Art Bell. Hi, everybody. It's, it's good to be here. I'm barely here. My dentist did me some damage today. I don't I don't get numb that easily for dental work, and so it took about four shots in the gums. And I don't think it's the dental work that's hurting me. I think it's the shots gums. Oh, man. Anyway, that's out of my life for a couple more weeks, and then I'm back for part two. It's like a rematch or something. Anyway, hello.
 
-We were going to have a guest this evening, but I think I got the date wrong. I called the hotel in in Las Vegas where my guest was supposed to be, and my guest is not even due to check in for a couple of days, so I think my guest is on next week, and it's going to be an interesting appearance. It's on a virtual reality, perhaps even the darker aspect of virtual reality. My guest is going to be next week, I guess, from Penthouse magazine, and they're doing a really strange thing with virtual reality and computers, and so that'll be next week, next Thursday, I guess, not this Thursday.
+We were going to have a guest this evening, but I think I got the date wrong. I called the hotel in Las Vegas where my guest was supposed to be, and my guest is not even due to check in for a couple of days, so I think my guest is on next week, and it's going to be an interesting appearance. It's on a virtual reality, perhaps even the darker aspect of virtual reality. My guest is going to be next week, I guess, from Penthouse magazine, and they're doing a really strange thing with virtual reality and computers, and so that'll be next week, next Thursday, I guess, not this Thursday.
 
 Now, tomorrow night we are going to have a guest. Tomorrow night is going to be a fascinating night. If you have been one of those people curious about the new diseases, you're going to not want to miss Lindsey Williams. Lindsey will be here talking about all the bad stuff - stuff you heard about on 48 Hours, 60 Minutes from the CDC, strep A - you know, the bug that eats your face. New diseases that may pop up, like the one that killed so many so quickly in Africa, AIDS, other diseases, new diseases that we don't even know about - that no doubt are coming. So that'll be tomorrow evening at this time, and I guess we'll have our guest from Penthouse next week. You guys know me-I'm liable to do anything.
 
@@ -651,7 +651,7 @@ I got you.
 I'm doing okay. You're going to be on WJTN.
 
 [00:55:14] Art Bell:  
-Ah, WJTN in, in New York.
+Ah, WJTN in New York.
 
 [00:55:17] Caller 11 (Schmooz):  
 Jamestown.
@@ -902,7 +902,7 @@ Compared to say the three previous decades, like I remember two distinct guests 
 Right.
 
 [01:03:11] Caller 14:  
-I think they they kind of disagree a bit in terms of the development of free flow of information to the public. Is the restatement of the Roswell incident by the Air Force evidence of more of a more open era?
+I think they kind of disagree a bit in terms of the development of free flow of information to the public. Is the restatement of the Roswell incident by the Air Force evidence of more of a more open era?
 
 [01:03:25] Art Bell:  
 Well, it depends on how you look at the statement. Thank you. I've got to run. Edmonton, Alberta, Canada. You could state it that way if you believe that what they said was true. But I mean, come on, look at what they said. They said, "Look, the old story about a balloon was a lie. We admit we lied. Here is the new story. It was a balloon." So I guess it depends on how you feel about the story.
@@ -1028,7 +1028,7 @@ Oh God.
 And I'll be I'll be perfectly honest with you. If they give her if if they give her the chair, it's just deserts. But if they give her life, I want to make sure that it's without parole.
 
 [01:12:25] Art Bell:  
-Thanks for the call. I again I read the Time article on Susan Smith yesterday, and whoever wrote the article, I can't recall who it was, began it by saying, "I can only hope that when those children hit the water, they had been asleep, that they did not feel that car going down the gravel road, approaching the lake, seeing their mother jump out, and feel themselves hit the water. We know they were alive when they hit the water. We don't know whether they were awake." And I, that was kind of an editorial comment, but universally felt, I'm sure. I hope that's true too. It's such an awful case. I actually can't think about it. It depresses me too much to think about this Smith thing. Nothing. But I'll tell you, in in about nine years of doing this program, nothing ever hit me that hard, and it comes right back when I begin thinking about it.
+Thanks for the call. I again I read the Time article on Susan Smith yesterday, and whoever wrote the article, I can't recall who it was, began it by saying, "I can only hope that when those children hit the water, they had been asleep, that they did not feel that car going down the gravel road, approaching the lake, seeing their mother jump out, and feel themselves hit the water. We know they were alive when they hit the water. We don't know whether they were awake." And I, that was kind of an editorial comment, but universally felt, I'm sure. I hope that's true too. It's such an awful case. I actually can't think about it. It depresses me too much to think about this Smith thing. Nothing. But I'll tell you, in about nine years of doing this program, nothing ever hit me that hard, and it comes right back when I begin thinking about it.
 
 On the wild card line, you're on the air. Hello.
 
@@ -3168,7 +3168,7 @@ You're absolutely right, Roger. And I said it to somebody earlier. Thank you. Th
 
 The line-item veto. Sure, let's send it to this Democrat president. See what he does with it. Oh, let's see. What else could we send? Well, we could send a middle-class tax break. We're for that. It is our conviction that in the end that will produce more income for the government, not greater deficits, smaller deficits, because we will become a greater producer. Tax revenues, as a result, will go up.
 
-Gee, we could just do all kinds of things that we say we believe in. Term limits, you betcha. Let's go ahead and send that one up to the president too. I'm all for it. We can prove that unlike the Democrats, we don't just mouth issues. When we get legislative control, we we go for it.
+Gee, we could just do all kinds of things that we say we believe in. Term limits, you betcha. Let's go ahead and send that one up to the president too. I'm all for it. We can prove that unlike the Democrats, we don't just mouth issues. When we get legislative control, we go for it.
 
 And I think that's the best thing the Republicans can do now. Not go to the far right. That'll be wasting capital the way Mr. Clinton wasted it on the far left. Won't work. We've got to go to the center. And when I say center, conservative center, and begin to send Mr. Clinton legislation from that exact place. We'll see what he does with it.
 

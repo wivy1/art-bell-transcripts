@@ -155,7 +155,7 @@ But he never changes in his final report. And they've done this time after time,
 Well, that's a good question. Actually, do they have one? Has USGS ever indulged in official prediction, and if so, what is there? With
 
 [00:12:35] Jim Berkland:  
-In less frequent, on a less frequent occasions lately, they they have at least twelve on record, and they've missed all of them.
+In less frequent, on a less frequent occasions lately, they have at least twelve on record, and they've missed all of them.
 
 [00:12:44] Art Bell:  
 All of them.
@@ -1163,7 +1163,7 @@ Well, it was just two months later when the Landers quake hit on June 28th, just
 All right. We don't have a lot of time for the top of the hour, but he wanted to ask you about mantle movement and tectonic theory.
 
 [01:20:30] Jim Berkland:  
-Well, I'm not a geophysicist nor a seismologist, and I'm willing to accept that the mantle that the plates are driven by plumes, heat plumes coming up from deep down in the lower mantle, and they they come up like in a heated pot of soup. They form currents that come up, and they drive the surface material apart, and that's constantly replaced up in the center, and it goes back down at the edges, and that is analogous to what happens in you know the Kilauea fire pit. They've got a lot of photographs of the kind of mechanism that's been proposed for the plates. We know when new material comes up, it must go someplace, otherwise the Earth would be expanding constantly. And then they it fit in nicely. That's where the trenches are, and that's where the oceanic plates are driven down beneath the continental plates in most cases, and create the deeper and deeper earthquakes as you go away from the oceans and deep under the continents. But at the international meeting of the Geological Society in Montreal in 1972, I raised a question that's never been answered by anybody. You have to. We're given the plate tectonic theory as a as a given mechanism. It's already in operation, but it has to start somewhere. Did it start with the trenches or did it start with the ridges? The new material coming up or the old material, sort of going down and and dragging the plates with them.
+Well, I'm not a geophysicist nor a seismologist, and I'm willing to accept that the mantle that the plates are driven by plumes, heat plumes coming up from deep down in the lower mantle, and they come up like in a heated pot of soup. They form currents that come up, and they drive the surface material apart, and that's constantly replaced up in the center, and it goes back down at the edges, and that is analogous to what happens in you know the Kilauea fire pit. They've got a lot of photographs of the kind of mechanism that's been proposed for the plates. We know when new material comes up, it must go someplace, otherwise the Earth would be expanding constantly. And then they it fit in nicely. That's where the trenches are, and that's where the oceanic plates are driven down beneath the continental plates in most cases, and create the deeper and deeper earthquakes as you go away from the oceans and deep under the continents. But at the international meeting of the Geological Society in Montreal in 1972, I raised a question that's never been answered by anybody. You have to. We're given the plate tectonic theory as a as a given mechanism. It's already in operation, but it has to start somewhere. Did it start with the trenches or did it start with the ridges? The new material coming up or the old material, sort of going down and and dragging the plates with them.
 
 [01:22:00] Art Bell:  
 Right.
@@ -1289,7 +1289,7 @@ We worked with the state of Utah, and you know there's a fault that runs through
 Wasatch fault is really probably the most hazardous fault in the United States.
 
 [01:29:18] Caller 5:  
-Really, that's what I was going to ask you because I know during our training and during certain times of the year, we we were always taught that the longer a fault stays, it builds up tension. The longer the wait, the bigger
+Really, that's what I was going to ask you because I know during our training and during certain times of the year, we were always taught that the longer a fault stays, it builds up tension. The longer the wait, the bigger
 
 [01:29:32] Jim Berkland:  
 The quake.
@@ -1441,7 +1441,7 @@ As a matter of fact, the Japanese were very pompous about their building techniq
 Kobe,
 
 [01:38:11] Art Bell:  
-In Kobe, indeed, they they claim that why we've built earthquake-proof buildings and they went down like tin bins.
+In Kobe, indeed, they claim that why we've built earthquake-proof buildings and they went down like tin bins.
 
 [01:38:18] Jim Berkland:  
 It can't happen here. We've heard that before. Yeah,
@@ -1848,7 +1848,7 @@ See, that's helpful as long as it wasn't creating any panic.
 Well, I'm afraid it was. That's all that was on the news, and everybody figured the housing that was around here couldn't handle it, and we were all going to be homeless.
 
 [02:02:30] Jim Berkland:  
-Well, I understand they they call it the National Guard, and they had the school holiday. Oh,
+Well, I understand they call it the National Guard, and they had the school holiday. Oh,
 
 [02:02:35] Caller 11 (Brad):  
 They did.

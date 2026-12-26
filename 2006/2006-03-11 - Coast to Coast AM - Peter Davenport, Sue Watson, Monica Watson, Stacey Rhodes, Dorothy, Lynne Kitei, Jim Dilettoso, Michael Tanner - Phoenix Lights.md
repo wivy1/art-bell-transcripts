@@ -518,7 +518,7 @@ Oh, it's off now.
 Okay, good. How am I? I already indicated I'm fine. Now, now, what else do you have? Since you're from another galaxy, is that correct?
 
 [00:38:29] Caller 9 (Wade):  
-No, no. They they take me up in their spacecraft all the time, and and we, you know, they do kind of experiments on me sometimes. Oh yeah. I mean, I kind of like it. No, it's just, oh, I get real scared sometimes, and I don't know if I should tell the police, but they'll just put me away in some kind of an institution, you know. And I don't want anybody to put me away and take my children from me, you know, my children. I I just I don't know what to do, sir.
+No, no. They take me up in their spacecraft all the time, and and we, you know, they do kind of experiments on me sometimes. Oh yeah. I mean, I kind of like it. No, it's just, oh, I get real scared sometimes, and I don't know if I should tell the police, but they'll just put me away in some kind of an institution, you know. And I don't want anybody to put me away and take my children from me, you know, my children. I I just I don't know what to do, sir.
 
 [00:39:02] Art Bell:  
 Uh huh. Well, I would say I don't know. Take it slow, slow. One slow clawed hand, sir. Well, we'll talk about calls like that with Peter Davenport, who's coming up in a few moments. That should be interesting groundwork for it all. From the high desert, I'm Art Bell.
@@ -1697,7 +1697,7 @@ I've on coast to coast in years past. I've played that tape of my conversation w
 Over their own flares.
 
 [02:01:08] Peter Davenport:  
-Over their, yeah, they they knew that what whatever it was that was happening was not of their making, and it was foreign to their operations.
+Over their, yeah, they knew that what whatever it was that was happening was not of their making, and it was foreign to their operations.
 
 [02:01:20] Michael Tanner:  
 As we proceed, the orbs went to. By the time they were halfway between Phoenix and Tucson, they changed to a shade of red, and just short of Tucson, they split up and went in different directions. Meanwhile, and I believe from the information so far that the F-15s that Peter refers to as the ground crewmen talked about probably intercepted or attempted to intercept the orb formation. There are several sets of witnesses that emerged. Back up a neighbor to the Luke Air Force Base that said there were six to eight sorties or flights of jets that went out on that date on that night, primarily, we have Bill Greiner, the truck driver, who emerged early on, who paced a pair of orbs that, as they drew closer to Luke Air Force Base and then hovered, one of them, virtually over the base, was like a hot air balloon in shape, though without the basket, as he described it, and as two jets, then a third one coming behind it, did a steep bank and arc directly toward this object. It shot straight up and disappeared. Another set of witnesses described a giant triangle that hovered over the Deer Valley Airport area, which is North Phoenix, and they witnessed two jets coming from the direction of Luke, attempting to intercept this craft, and instead of disappearing or moving as the others did, it held its ground, and the jets had to veer away to avoid a collision.
@@ -1712,7 +1712,7 @@ Well, I think Michael is probably the one to answer that. He was much closer to 
 All right, Michael, what's going on that night?
 
 [02:03:22] Michael Tanner:  
-Well, in in the word of one officer that spoke obviously off the record, he said that was the worst night of his military life. He said it was sheer pandemonium at Luke Air Force Base, and with the events that actually started for the military about 5:30 in the afternoon, and later that night, two other sets of witnesses saw craft being intercepted by jets. Not only do we we have these witnesses confirming the military action, we have also over Crown King in the mountains just north of Phoenix, a demonstration of what appears to be some kind of interdimensional capability.
+Well, in the word of one officer that spoke obviously off the record, he said that was the worst night of his military life. He said it was sheer pandemonium at Luke Air Force Base, and with the events that actually started for the military about 5:30 in the afternoon, and later that night, two other sets of witnesses saw craft being intercepted by jets. Not only do we we have these witnesses confirming the military action, we have also over Crown King in the mountains just north of Phoenix, a demonstration of what appears to be some kind of interdimensional capability.
 
 [02:04:07] Art Bell:  
 Is there any indication we fired on these craft?
@@ -1771,7 +1771,7 @@ With you all the way, my friend. But clearly a risk.
 Back for a second to Gilliland. I don't want to get away without having you answer that. You know, he makes incredible claims. He's got some incredible photographs and evidence, and I did interview him not long ago. And he apparently has invited you many times, and so why not?
 
 [02:11:11] Peter Davenport:  
-Well, I've been invited down there. There have been many times in in the late 90s. I was serving as executor for a late aunt's estate back in New Jersey. You may remember I actually did a program or two from New Jersey. I was very busy back then.
+Well, I've been invited down there. There have been many times in the late 90s. I was serving as executor for a late aunt's estate back in New Jersey. You may remember I actually did a program or two from New Jersey. I was very busy back then.
 
 [02:11:29] Art Bell:  
 I recall,
@@ -2049,7 +2049,7 @@ Gee, you can't launch, watch, huh?
 So I'll just have to put my own in. So the UFO Reporting Center will run out of perhaps the control room or the control room or something.
 
 [02:29:59] Art Bell:  
-That is so cool. I I imagine this big open, super strong area with like pipes in a submarine running through it and wiring and all that kind of stuff. Is that still there?
+That is so cool. I imagine this big open, super strong area with like pipes in a submarine running through it and wiring and all that kind of stuff. Is that still there?
 
 [02:30:10] Peter Davenport:  
 You got it.

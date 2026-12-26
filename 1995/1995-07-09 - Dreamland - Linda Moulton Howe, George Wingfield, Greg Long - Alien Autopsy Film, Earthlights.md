@@ -106,7 +106,7 @@ And the color of the mass taken from the skull appears very dark on the film, wh
 [00:15:28] Art Bell:  
 That's right.
 
-Gee, we we seem to go up and down and up and down on this thing. First, people seem to be leaning toward it as a fraud, but after listening to the two of you this evening, it sounds like. Well, it sounds like.
+Gee, we seem to go up and down and up and down on this thing. First, people seem to be leaning toward it as a fraud, but after listening to the two of you this evening, it sounds like. Well, it sounds like.
 
 [00:15:43] Linda Moulton Howe:  
 We should keep an open mind, darling.
@@ -317,7 +317,7 @@ What did they think they were seeing?
 [00:39:47] Greg Long:  
 Well, they really had no idea. Actually, a lot of these reports began filtering into Bill Vogel in the late 1960s. When he first heard of these reports, he was a bit skeptical. But being an official and being responsible for his fire network, he had to certainly keep an open mind about it and record what he had been hearing.
 
-It wasn't until September of 1971, when he was actually patrolling, looking for possible fires after a lightning storm, that he became, I guess, what you might call a believer. Because at that time, he saw a teardrop-shaped object, a very bright luminescent object, with what he called a rat's tail, which was hanging off the upper end of it, which had flashing, multicolored lights on it, and he succeeded in in actually photographing it, and watched it slowly traverse Highway 22 to the south over a period of about 30 minutes. And he concluded because it was soundless and because of its shape that this was not any known aircraft or phenomenon that he was familiar with.
+It wasn't until September of 1971, when he was actually patrolling, looking for possible fires after a lightning storm, that he became, I guess, what you might call a believer. Because at that time, he saw a teardrop-shaped object, a very bright luminescent object, with what he called a rat's tail, which was hanging off the upper end of it, which had flashing, multicolored lights on it, and he succeeded in actually photographing it, and watched it slowly traverse Highway 22 to the south over a period of about 30 minutes. And he concluded because it was soundless and because of its shape that this was not any known aircraft or phenomenon that he was familiar with.
 
 So at that point he became much more interested and much more open-minded about what his fire lookouts were bringing to him as far as reports went.
 
@@ -703,7 +703,7 @@ Well, I just kept watching it. Suddenly, just it moved a little to the left, did
 Took off. All right. Thank you. See, that that sounds like a craft to me. That that sounds much more like something capable of its own movement.
 
 [01:17:40] Greg Long:  
-Yeah, that's true. Again, that's why it's important to look at all these reports in in the finer details because some of these balls of light that are simply hovering in one place and going out again they suggest an energy being depleted, and now with the energy gone, the light form is going to vanish. Yeah.
+Yeah, that's true. Again, that's why it's important to look at all these reports in the finer details because some of these balls of light that are simply hovering in one place and going out again they suggest an energy being depleted, and now with the energy gone, the light form is going to vanish. Yeah.
 
 But objects that are hovering and then shooting off at high speed or in some direction and angle. Now, into the atmosphere, I don't think that can be accounted for by an electromagnetic beam or a column or something like that.
 
@@ -892,7 +892,7 @@ Yes, I am.
 Have you been tempted, Greg, in your years of investigation, or maybe it's happened? I'm sure it has. From moving to a an investigation of what seemed to be lights or lights in the sky or balls or whatever they are, to so many reports of objects, I ask that because of my own experience. I mean, Greg, what I saw wasn't a ball light. There was no mistaking what it was. Well, I mean, there was, but it was something. It was either technology that we don't even hint at that we have, or it was from somewhere else. That's what I saw.
 
 [01:39:29] Greg Long:  
-Yeah, I know what you're saying because they they were looking looking at it. One of them is is lights, you know, lights in the sky and balls of light and and that kind of thing. And of course the structured objects and that and that sort of thing. Yeah, I guess I would say I have been tempted in that. It's hard to make a connection between the two, and yet in cases where balls of light might have been seen in concentrated areas like Yakima, there have also been in some cases structured objects that have been observed.
+Yeah, I know what you're saying because they were looking looking at it. One of them is is lights, you know, lights in the sky and balls of light and and that kind of thing. And of course the structured objects and that and that sort of thing. Yeah, I guess I would say I have been tempted in that. It's hard to make a connection between the two, and yet in cases where balls of light might have been seen in concentrated areas like Yakima, there have also been in some cases structured objects that have been observed.
 
 You know, in my study, I did uncover sightings that these fire lookouts had of some silver shaped cigars and disc shaped objects, and so you have to ask yourself whether these are definitely two distinct phenomena. One of them natural, and one of them that is manufactured. You know, either on this planet or from another one. And it's very frustrating because when I hear of sightings such as yourself and others others have of boomerangs and triangles and this kind of thing, you tend to want to think. Well, they must be manned by someone. They must be from some other planet.
 

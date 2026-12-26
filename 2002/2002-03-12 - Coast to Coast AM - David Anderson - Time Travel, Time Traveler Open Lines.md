@@ -916,7 +916,7 @@ And this guy shows up and he's like dressed all in white. It's almost like a uni
 Yes.
 
 [00:33:00] Caller 6 (Bob):  
-I kind of recognized him at the after the conversation, and and I I think it was me, but he asked me a lot of questions. He he knew everything.
+I kind of recognized him at the after the conversation, and and I think it was me, but he asked me a lot of questions. He he knew everything.
 
 [00:33:14] Art Bell:  
 Oh, that's really intriguing. So in other words, your older self from the future or a future came and met you.
@@ -1093,7 +1093,7 @@ Time can be sped up or slowed down.
 Correct.
 
 [00:45:53] Art Bell:  
-Effectively resulting in in time travel.
+Effectively resulting in time travel.
 
 [00:45:58] David Anderson:  
 Eventually, yes. I mean, right now, what we what we're doing is we're just we can create a small, self contained what we call a time warp field, and within that field, we can accelerate the rate at which time passes or slow down the rate at which time passes relative to the time rate outside of the field.
@@ -1384,7 +1384,7 @@ Well, the specific thing that we've done is we've we've created what we call a a
 And you're talking just about an electromagnetic field, right?
 
 [01:12:52] David Anderson:  
-Yes, this is rotation. We're rotating electromagnetic field. We we we set that environment up. We inject the gas reagent, and then we inject. We have a laser array of twelve high power layers lasers around the core of the field.
+Yes, this is rotation. We're rotating electromagnetic field. We set that environment up. We inject the gas reagent, and then we inject. We have a laser array of twelve high power layers lasers around the core of the field.
 
 [01:13:06] Art Bell:  
 Yes,
@@ -1450,7 +1450,7 @@ Yeah, that's correct. One of the things that I would, I would, you know, first s
 Well, I kind of like. I thought your other analogy was very clear. The one that talked about, for example, a spark transmitter that's a blunderbuss making just noise all over all kinds of bandwidth, throwing it out all over the place. And yeah, you can get from here to there, but you've got to use enormous amounts of power to achieve it. And you pointed out you can take a little nine volt powered transmitter on the right frequency and hear it on the other side of the globe. So I mean you're exactly right. I understand the theory of what you have done here. I don't understand, and I guess you don't fully either, what keeps that field going when you back away on that would seem to defy laws of physics.
 
 [01:20:35] David Anderson:  
-Well, what's interesting is you know there's certain things we do understand. We know that inside the field, when we do certain things outside the field to modulate it, that we can create you know certain performance that we can accelerate time rates or we can slow time rates inside the field. I actually make time move faster or slower. We know we can do that. We can reproduce it. It's very predictable. What we don't know is necessarily all of the whys. We also know that we see energy fluctuations when we pull back on power after we open up a field. We know that according to the laws of physics that we understand that it should take X amount of power to keep the field open. Precisely. What we see is sometimes requiring more, but sometimes requiring less power. Now that's what really fascinates us because when we open up this field, well, either the laws that you know we we have a field open that's being sustained at a lower power rate than our understanding of physics and our time warp field theory says is possible. So what does that mean? It means maybe our equipment is wrong, our equipment is out of calibration or incorrect, and it's not. Maybe the laws of physics are wrong, which we don't believe so, or the laws of quantum mechanics. We don't believe it either.
+Well, what's interesting is you know there's certain things we do understand. We know that inside the field, when we do certain things outside the field to modulate it, that we can create you know certain performance that we can accelerate time rates or we can slow time rates inside the field. I actually make time move faster or slower. We know we can do that. We can reproduce it. It's very predictable. What we don't know is necessarily all of the whys. We also know that we see energy fluctuations when we pull back on power after we open up a field. We know that according to the laws of physics that we understand that it should take X amount of power to keep the field open. Precisely. What we see is sometimes requiring more, but sometimes requiring less power. Now that's what really fascinates us because when we open up this field, well, either the laws that you know we have a field open that's being sustained at a lower power rate than our understanding of physics and our time warp field theory says is possible. So what does that mean? It means maybe our equipment is wrong, our equipment is out of calibration or incorrect, and it's not. Maybe the laws of physics are wrong, which we don't believe so, or the laws of quantum mechanics. We don't believe it either.
 
 [01:21:53] Art Bell:  
 You can do it reliably, repeated repeatedly, or you said sometimes.
@@ -1534,7 +1534,7 @@ A time when you go across a boundary layer that has a time rate divergent diverg
 Oh my God! Really? So, in other words, at least visually, on occasion, the clock in the field to the eye disappears.
 
 [01:26:25] David Anderson:  
-That's correct. That's correct. Matter of fact, a lot of people. We we we started a project when we first started this. We called it Project Dark Star, and everybody thought it was a sinister weapon of mass destruction. The reason we called it Dark Star is that one of the first things that we learned when we put an object in the field and we we we changed the time rate in one direction, the actual visible light would be Dopplered down as it passed through the field, so the colors would start changing, and then eventually the the the light signals, the color, the visual optical image of that object passing through the field would be Dopplered down so far up so far that it would actually disappear, and the field would become black.
+That's correct. That's correct. Matter of fact, a lot of people. We started a project when we first started this. We called it Project Dark Star, and everybody thought it was a sinister weapon of mass destruction. The reason we called it Dark Star is that one of the first things that we learned when we put an object in the field and we changed the time rate in one direction, the actual visible light would be Dopplered down as it passed through the field, so the colors would start changing, and then eventually the the the light signals, the color, the visual optical image of that object passing through the field would be Dopplered down so far up so far that it would actually disappear, and the field would become black.
 
 [01:27:03] Art Bell:  
 And how were you able to assure yourself? Because it must have been a really big question. Somebody standing there looking at this one. Oh my God! Look at that! And then the next thing would have been you would want it immediately to know is the object still physically there. Your answer is yes. How did you find that out?
@@ -1849,13 +1849,13 @@ Ah, there you go.
 Ah, ah.
 
 [01:52:32] David Anderson:  
-You know, there's an experiment I haven't thought about trying yet. Actually, many. We we have many many ideas along those lines, but we better not go there. Actually, we we really hope.
+You know, there's an experiment I haven't thought about trying yet. Actually, many. We have many many ideas along those lines, but we better not go there. Actually, we really hope.
 
 [01:52:40] Art Bell:  
 Oh no, I don't. I don't mind going there at all. I mean, how? If stocks, for example, a little risky. CDs a pretty sure thing, right? So there'd be ways of profiting from such a technology. There there would be, right? What else have you thought of?
 
 [01:52:55] David Anderson:  
-Absolutely. Well, you know, honestly, in our hearts, you know, we we all sit around and we joke when we have the time, which we have very little of. But we really hope that that the first fielded applications in the next few years are going to be in in research, medical research, in in or medical treatment. Probably not medical treatment because we have to move to vertebrate animal testing, which is going to take about two or three years. But the application of our technology to help the medical the search for in medical research for new cures and treatments for diseases has a tremendous amount of potential.
+Absolutely. Well, you know, honestly, in our hearts, you know, we all sit around and we joke when we have the time, which we have very little of. But we really hope that that the first fielded applications in the next few years are going to be in research, medical research, in in or medical treatment. Probably not medical treatment because we have to move to vertebrate animal testing, which is going to take about two or three years. But the application of our technology to help the medical the search for in medical research for new cures and treatments for diseases has a tremendous amount of potential.
 
 [01:53:32] Art Bell:  
 Well, in that area, just as an example, wouldn't there be great benefit to reversing time so that a disease that had progressed to a certain level could be, in essence, regressed?
@@ -1984,7 +1984,7 @@ Malhevia, Ohio.
 Okay. Welcome.
 
 [02:01:11] Caller 7 (Anne):  
-Thank you, Doctor Anderson. I was curious. I I caught the earlier part of the show, and you were talking about your plasma generator, and I was wondering if it requires an MHD reactor.
+Thank you, Doctor Anderson. I was curious. I caught the earlier part of the show, and you were talking about your plasma generator, and I was wondering if it requires an MHD reactor.
 
 [02:01:24] David Anderson:  
 An MHD reactor? No, it's when I said plasma generator, it's like the plasma generator. Typically, what we do is is we use a rotational electromagnetic field in an open air environment. We inject a gas reagent into the center of the field, and then we use a laser array to excite that. Now, the combination of the laser array modulating the different twelve lasers and that electromagnetic field help us establish and open the field. It is like a plasma generator. You're just
@@ -2107,7 +2107,7 @@ Well, yeah, we're moving into the metaphysical a little bit, but it is kind of a
 Right, it's a non mechanical based time effect, and I think it would kind of play into the theory here a little bit.
 
 [02:09:00] David Anderson:  
-Well, I tell you, my first reaction is is for listeners, and it's surprising to hear me say this because I wouldn't have said this six years ago. I believe that eventually the ability to travel or transcend time, if you want to put it that way, will not only come from a technological solution, but also from probably from within the power of the human mind. And what your listener is saying here is very consistent. As I mentioned earlier, you know, Buddhist Buddhist monks will tell you that that they they don't understand why why we think that time moves when in fact it stays where it is. And in that philosophy, I don't mean to bring in karma, and I'm not an expert here, but the thought is when a person transcends karma and can achieve that pure state that that time, past, present, and future all becomes one, and they can see and transcend all time as being stationary and standing still.
+Well, I tell you, my first reaction is is for listeners, and it's surprising to hear me say this because I wouldn't have said this six years ago. I believe that eventually the ability to travel or transcend time, if you want to put it that way, will not only come from a technological solution, but also from probably from within the power of the human mind. And what your listener is saying here is very consistent. As I mentioned earlier, you know, Buddhist Buddhist monks will tell you that that they don't understand why why we think that time moves when in fact it stays where it is. And in that philosophy, I don't mean to bring in karma, and I'm not an expert here, but the thought is when a person transcends karma and can achieve that pure state that that time, past, present, and future all becomes one, and they can see and transcend all time as being stationary and standing still.
 
 [02:09:53] Art Bell:  
 Caller, I think he's agreeing with you. Yes. All right. Okay. All right. Thank you very much, and take care.
@@ -2329,7 +2329,7 @@ We have measured. We have run signals back and forth in and out of the field, bo
 I see. I wondered because the the caller earlier had asked about traveling kind of through time, through time, and this this goes towards a warp like a warp drive, if you will. If you have something that that can actually encompass that that field where you get some particle off of it, it actually could go through time kind of as a warp drive almost. That's why I was wondering that.
 
 [02:22:13] David Anderson:  
-Yeah, we call it a time warp field because we slightly twist time. I mean, maybe we we probably shouldn't have used the word warp in hindsight, but that was 13 years ago that we put the label on it, and now it stuck. So
+Yeah, we call it a time warp field because we slightly twist time. I mean, maybe we probably shouldn't have used the word warp in hindsight, but that was 13 years ago that we put the label on it, and now it stuck. So
 
 [02:22:24] Caller 11:  
 I understand.
@@ -2365,7 +2365,7 @@ No, we have not. We have not done it. We have not done it in a vacuum, and no, w
 One other thing is, do do you you create a large enough field to actually put a video camera camcorder that and and reproduce and the field and then play it back and see what it sees.
 
 [02:24:01] David Anderson:  
-Yes, we we actually actually in in the the current one that we've done, we've put target objects in with a small digital digital recorder, and we pulled them out. We we had some problems in certain areas because of the interference with the camera, but it showed that the object is there in the field, even though the boundary layer of the field is opaque. When that field goes opaque, is it really there? Is the camera and the object really there, or is the camera and the object really somewhere else? I guess I can't answer that.
+Yes, we we actually actually in the the current one that we've done, we've put target objects in with a small digital digital recorder, and we pulled them out. We had some problems in certain areas because of the interference with the camera, but it showed that the object is there in the field, even though the boundary layer of the field is opaque. When that field goes opaque, is it really there? Is the camera and the object really there, or is the camera and the object really somewhere else? I guess I can't answer that.
 
 [02:24:27] Art Bell:  
 Have you well then you've taken an operating say video camera to the point where it begins to disappear?
@@ -2416,7 +2416,7 @@ Well, actually, actually, you know, it's a good question. But remember, we're ta
 Right.
 
 [02:28:16] David Anderson:  
-That individual and his biochemical structure, and his perception of time, and his life, and his body, and his living organism, have not experienced anything different. His his his atoms have not been altered. His his electron, his subatomic structure is still the same. His his his evolution of himself as a living organism has not changed any differently than if he was on the Earth for 10 years, assuming that all the you know the gravitational issues and all that that are the same. So the answer is no. I I don't. I we don't expect, nor do we see or expect any any changes in in structure, cellular structure, atomic structure. In the boundary layers, it's a totally different story. All bets are off there.
+That individual and his biochemical structure, and his perception of time, and his life, and his body, and his living organism, have not experienced anything different. His his his atoms have not been altered. His his electron, his subatomic structure is still the same. His his his evolution of himself as a living organism has not changed any differently than if he was on the Earth for 10 years, assuming that all the you know the gravitational issues and all that that are the same. So the answer is no. I I don't. I we don't expect, nor do we see or expect any any changes in structure, cellular structure, atomic structure. In the boundary layers, it's a totally different story. All bets are off there.
 
 [02:29:00] Caller 13:  
 The art.
@@ -2487,7 +2487,7 @@ Well, actually, we've released some information to the public. Like I mentioned,
 So, so the answer to your question, caller, is some of the information is out there if you know where to look. And he just told you. I listen, caller. Thank you. You're right. We don't have a lot of time, but I want to ask this, doctor. How much? you know that you can't tell me? Proprietary information. How much information is there that you can't discuss on the radio?
 
 [02:31:42] David Anderson:  
-Well, there's certain things. Obviously, we we have clients who who who fund some of our research, and we do research for them, and we have confidentiality agreements. That's straightforward. I assume more you'd be talking about what aspects of the technology and performance we can't talk about.
+Well, there's certain things. Obviously, we have clients who who who fund some of our research, and we do research for them, and we have confidentiality agreements. That's straightforward. I assume more you'd be talking about what aspects of the technology and performance we can't talk about.
 
 [02:32:04] Art Bell:  
 No, no, because that would you couldn't answer that. Are there aspects of it that you can't talk about?

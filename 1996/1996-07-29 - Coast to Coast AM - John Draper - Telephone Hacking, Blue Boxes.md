@@ -134,7 +134,7 @@ Ah, no one first, just the area code number.
 Correct, and it would re-connect you to another number.
 
 [00:25:57] Art Bell:  
-Cool, really cool. I don't know why people think it's cool the cheap phone company, except that the phone company. Now, in my I got to be very careful here, John, because I have a wonderful relationship with AT&T. Yeah. They they they have provided me with the first ever international toll free, 800 number. So it should be. Please bear in mind, everybody, that what what John is explaining and what he did. The the the well, you did go to jail, didn't you?
+Cool, really cool. I don't know why people think it's cool the cheap phone company, except that the phone company. Now, in my I got to be very careful here, John, because I have a wonderful relationship with AT&T. Yeah. They have provided me with the first ever international toll free, 800 number. So it should be. Please bear in mind, everybody, that what what John is explaining and what he did. The the the well, you did go to jail, didn't you?
 
 [00:26:28] John Draper:  
 Yeah, I was eventually caught,
@@ -1103,7 +1103,7 @@ Yeah. So in May 1972, I was picked up just as I was leaving home from the colleg
 And what did they do? Did they arrest you on the spot, or
 
 [00:59:29] John Draper:  
-Did they? Yeah. Just as I was getting out of my car, they they swarmed all over me and they dragged me into the. They they took me down to the to the magistrate's office.
+Did they? Yeah. Just as I was getting out of my car, they swarmed all over me and they dragged me into the. They took me down to the to the magistrate's office.
 
 [00:59:41] Art Bell:  
 Well, they needed physical evidence. Did they have a search warrant? Go in and.
@@ -4342,7 +4342,7 @@ The Rainbow Gathering is a gathering of all kinds of different people, and they 
 Right.
 
 [02:51:43] John Draper:  
-They they have drums circles, dancing. They have kitchens.
+They have drums circles, dancing. They have kitchens.
 
 [02:51:48] Art Bell:  
 In other words, it's almost anti-technology.

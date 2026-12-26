@@ -4258,7 +4258,7 @@ Oh, is that right? Ooh, well, maybe you should, yeah, examine your pictures clos
 You never know. I understand Gene Scott talks about me every now and then.
 
 [03:12:54] Caller 36:  
-Oh well, I hope it's good, you know, because I I get stuff from what he says. I don't know. Is he a Catholic minister, priest, or something? Or
+Oh well, I hope it's good, you know, because I get stuff from what he says. I don't know. Is he a Catholic minister, priest, or something? Or
 
 [03:13:00] Art Bell:  
 well,

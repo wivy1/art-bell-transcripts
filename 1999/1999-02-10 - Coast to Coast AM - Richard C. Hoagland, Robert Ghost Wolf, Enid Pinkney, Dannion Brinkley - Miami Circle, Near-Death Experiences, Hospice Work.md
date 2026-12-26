@@ -1800,7 +1800,7 @@ Oh no, I have another. I know I have another round of near death. I probably, I 
 That's it.
 
 [02:12:54] Dannion Brinkley:  
-Yeah, and and I I know that the last year will be horrendous, and people say, " Daniel, don't say that. Don't don't put that mindset in place." And I said, " Well, I've already seen it. You know, what people? I nineteen."
+Yeah, and and I know that the last year will be horrendous, and people say, " Daniel, don't say that. Don't don't put that mindset in place." And I said, " Well, I've already seen it. You know, what people? I nineteen."
 
 [02:13:08] Art Bell:  
 Yeah, I saw you when you were there, so I know.
@@ -2052,7 +2052,7 @@ There are a number of astronauts like Neil Armstrong who.
 They have to toe the line.
 
 [02:29:02] Art Bell:  
-Yeah, but you know what, Dan? Sometimes they don't exactly toe the line. and Neil Armstrong at the White House, made some statements that were extremely provocative, indicating that he knew things that, if we knew, would change everything. I mean, those kinds of statements. I I cannot perfectly paraphrase what he said, but he's let go with a couple of shockers, and you're telling me they do know a lot of things.
+Yeah, but you know what, Dan? Sometimes they don't exactly toe the line. and Neil Armstrong at the White House, made some statements that were extremely provocative, indicating that he knew things that, if we knew, would change everything. I mean, those kinds of statements. I cannot perfectly paraphrase what he said, but he's let go with a couple of shockers, and you're telling me they do know a lot of things.
 
 [02:29:37] Dannion Brinkley:  
 Oh, Art, listen. If you had heard what I heard, if you would have heard what I heard, it changed me that day. All of a sudden, that became a scope in the way I look at my life and what is the possibilities out there. And then I, you know, how I am. I'm going into. I'm so nosy, and I've tested a theory that I believe that if someone came forth and they had just you know a little backing, they would know exactly where to go to prove once and for all through where the government is and the cover-up psychologies if it's true. When I heard these three guys talking and I heard the guy tell them what they could say and what they couldn't, and then help them create phraseology because they really want to unburden themselves and they think that we deserve to know.

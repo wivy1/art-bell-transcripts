@@ -143,7 +143,7 @@ Now,
 So there's no doubt, unequivocally, boys and girls, this is a movie, a hundred and twenty million dollar movie, which by the way is very tetrahedral, about Cydonia, except no one picked up the phone and said to those of us who've labored in the vineyards, "What do you think we ought to stick in this thing?" Since it's, of course, only fiction.
 
 [00:09:56] Art Bell:  
-Well, look, I can understand they might make a movie without consulting you. I I understand that, but I can't understand once the movie is made that those who are putting down links and references to people with respect to Cydonia and Mars, in particular, and Cydonia specifically, there's no way they could overlook your name unless they did so intentionally.
+Well, look, I can understand they might make a movie without consulting you. I understand that, but I can't understand once the movie is made that those who are putting down links and references to people with respect to Cydonia and Mars, in particular, and Cydonia specifically, there's no way they could overlook your name unless they did so intentionally.
 
 [00:10:25] Richard C. Hoagland:  
 Well, this is a NASA production. You know, you're seeing not Touchstone, not Disney.
@@ -182,7 +182,7 @@ It has a gray aspect. It is a gray alien, folks, that they're going to palm off 
 Yes,
 
 [00:13:38] Richard C. Hoagland:  
-Are going to have a day in the sun because there's a huge body politic of people covering film in Hollywood and people covering film in Washington and New York and other places. Yeah, in in most ways, these people are going to look at this film and they're going to be introduced to the Cydonia controversy for the very First time.
+Are going to have a day in the sun because there's a huge body politic of people covering film in Hollywood and people covering film in Washington and New York and other places. Yeah, in most ways, these people are going to look at this film and they're going to be introduced to the Cydonia controversy for the very First time.
 
 [00:13:57] Art Bell:  
 But Richard, all in all, you should be very, very happy, even overjoyed, that this movie is coming out. And I think you know, to be fair, it's probably going to be a really good movie. That's what I've been hearing.
@@ -301,7 +301,7 @@ And you put on those black robes, and you suddenly you know are invested with a 
 I feel the same way, and I hope that a lot of people show up in that courtroom and around that courtroom as this hearing occurs. So, in a way, the judge's decision is supported, and that you know the people can let let them know. Look, we support what you did. Go ahead, go.
 
 [00:27:07] Richard C. Hoagland:  
-Well, think of the backdrop to this, because at the same time that this is progressing in in downtown Phoenix, a Phoenix son is running for the presidency, two three thousand miles away in the state of South Carolina.
+Well, think of the backdrop to this, because at the same time that this is progressing in downtown Phoenix, a Phoenix son is running for the presidency, two three thousand miles away in the state of South Carolina.
 
 [00:27:20] Art Bell:  
 Rather effectively, too.
@@ -322,7 +322,7 @@ That's going to be quite a hearing. That's all I. That's going to be quite a hea
 I would simply advise people, you know, leave your antennas and your ears at home, and make it very serious. In other words, there'll be a lot of media there, local media. What you might want to do is, if people do ask you the question, you know, you might connect to the McCain candidacy and simply say that it is time for elected officials at all levels, from the Congress through the President, to address this question, which has now pained us for 50 years, over half a century. We have been embroiled in this enigma. What is really going on, and why won't our elected and appointed officials tell us the truth? And I think that if people, you know, respond with serious answers to the questions of the media at this hearing, that some very interesting things can cascade in our in our favor.
 
 [00:29:10] Art Bell:  
-Well, what can the government do when you think about it? And and it's worth a little consideration. In other words, on the one hand, I guess they could come back and say this is nothing that they can say national security, but that carries a problem with it too. So they they can say they know of no such object in our atmosphere, operated by themselves or anybody else. But that would be a problem for them too, with all the witnesses. So what do they do? What do they do, Richard?
+Well, what can the government do when you think about it? And and it's worth a little consideration. In other words, on the one hand, I guess they could come back and say this is nothing that they can say national security, but that carries a problem with it too. So they can say they know of no such object in our atmosphere, operated by themselves or anybody else. But that would be a problem for them too, with all the witnesses. So what do they do? What do they do, Richard?
 
 [00:29:49] Richard C. Hoagland:  
 Well, I don't know what they do. I mean, if you look at the Area 51 case, the environmental case that was filed by Jonathan Turley some years ago, that was slapped down vigorously by the administration. in this case, you you have a different scenario. You may have the visible effects of the subliminal war that we have been postulating has been going on between what we call the hangout crowd and the cover up crowd, and that this is an opportunity for the hangout crowd who understand that public policy has got to get in sync with the citizenry at some point in a republic such as ours. This may be the foil and the mechanism they're going to use to actually open the door to their version of events, because remember, there is no such thing as quote disclosure either on the ruins at Cydonia or on UFOs or black technology, or secret weapons, or you know the weird radar stuff, or the chemtrails. It is always going to be someone's version of the truth.
@@ -382,7 +382,7 @@ Was during the height of the Cold War.
 But I mean, would that result, for example, in a judge coming back out stern-faced and and accepting a national security kind of answer?
 
 [00:33:15] Richard C. Hoagland:  
-Well, if that were to happen, if that were to happen, and again, you know, I'm obviously not a legal expert here, and we really should be asking Peter these questions, right? I I think it's going to depend on the case he makes on Monday morning, and we know there are ten thousand plus witnesses. Heck, the head of the Republican committee there in Phoenix, when Frances Barwood was on her campaign to become Secretary of State, stood up in an open meeting when she was discussing the issue and admitted that he had seen it.
+Well, if that were to happen, if that were to happen, and again, you know, I'm obviously not a legal expert here, and we really should be asking Peter these questions, right? I think it's going to depend on the case he makes on Monday morning, and we know there are ten thousand plus witnesses. Heck, the head of the Republican committee there in Phoenix, when Frances Barwood was on her campaign to become Secretary of State, stood up in an open meeting when she was discussing the issue and admitted that he had seen it.
 
 [00:33:44] Art Bell:  
 Oh, there's no lack of witnesses. So the
@@ -902,7 +902,7 @@ In other words, who can pay for this? Who will pay for it?
 Almost anybody. Who's got the money?
 
 [01:17:08] Vernon A. Howard:  
-Who's got the money? But what about those who don't? And I I think that is a serious ethical social problem, and
+Who's got the money? But what about those who don't? And I think that is a serious ethical social problem, and
 
 [01:17:18] Art Bell:  
 A very serious one.
@@ -953,7 +953,7 @@ But I have to disagree with this. Now, you know what Doctor Howard hasn't told y
 Well, most of the media is spineless, Doctor.
 
 [01:19:32] Ronald Klatz:  
-Yes, that's why you're here. And I'm glad you have quite a strong backbone, Art. I think you're doing a service to humanity and certainly to your listeners. And I I commend you for that. But Doctor Howard is at Tufts University, and he can tell you more about his credentials there. But Tufts is taking a very is taking a very bold step and creating a dialogue to look at the social implications of anti-aging and ageless society in a number of symposia that will be held over the next several years, which Doctor Vernon Howard will be chairing.
+Yes, that's why you're here. And I'm glad you have quite a strong backbone, Art. I think you're doing a service to humanity and certainly to your listeners. And I commend you for that. But Doctor Howard is at Tufts University, and he can tell you more about his credentials there. But Tufts is taking a very is taking a very bold step and creating a dialogue to look at the social implications of anti-aging and ageless society in a number of symposia that will be held over the next several years, which Doctor Vernon Howard will be chairing.
 
 [01:20:12] Art Bell:  
 All right, listen. The two of you have a point of disagreement. We're at the top of the hour. Both of you hold on. We'll come back and find out exactly what that really is. Well, I'll tell you, academics when they disagree with each other, it's like listening to senators disagree. I'm Art Bell, and this is Coast to Coast AM.
@@ -1030,7 +1030,7 @@ Well,
 But there are some. I'm not trying to. There are there are really some very serious questions, Doctor Howard.
 
 [01:30:57] Vernon A. Howard:  
-Yeah, no, no, I I I don't think Doctor Klatz is is is is is doing that at all. Always is a you know an honourable disagreement here. The vision that he sets out is indeed, I think, a positive and idealistic one.
+Yeah, no, no, I don't think Doctor Klatz is is is is is doing that at all. Always is a you know an honourable disagreement here. The vision that he sets out is indeed, I think, a positive and idealistic one.
 
 [01:31:14] Art Bell:  
 Sure.
@@ -1072,7 +1072,7 @@ Nor should he.
 Nor should he. But boy, it sure is going to be a race.
 
 [01:33:48] Vernon A. Howard:  
-It certainly is going to cause an upheaval in in many domains.
+It certainly is going to cause an upheaval in many domains.
 
 [01:33:54] Art Bell:  
 Would you, for example, Doctor Howard?
@@ -1108,7 +1108,7 @@ Let's let's let's look at this another way. You know, you know, aging and immort
 Well, no matter how long that would be, you live in a really idyllic world. If there was such a pill, doctor, I don't for one second think that it would cost practically nothing. They would absolutely figure out a way to have that pill. I'm sure it would very very expensive.
 
 [01:36:40] Ronald Klatz:  
-I I I agree with you as a matter of politics and and reality. But I'm just trying for the sake of this argument, let's not talk about immortality for a second. Let's talk about cancer. Who would tolerate? Who would tolerate having the knowledge that there was a company that had the cure for cancer, and they were not going to release it to everyone? They were only going to give it to their friends and to the guys in Washington and their buddies at the FDA. But the rest of us poor mortals would have to suffer because, you know, if we eliminate cancer, there might be a population explosion. There certainly would be a ding in the bank account of the powers that you know live off the cancer industry.
+I agree with you as a matter of politics and and reality. But I'm just trying for the sake of this argument, let's not talk about immortality for a second. Let's talk about cancer. Who would tolerate? Who would tolerate having the knowledge that there was a company that had the cure for cancer, and they were not going to release it to everyone? They were only going to give it to their friends and to the guys in Washington and their buddies at the FDA. But the rest of us poor mortals would have to suffer because, you know, if we eliminate cancer, there might be a population explosion. There certainly would be a ding in the bank account of the powers that you know live off the cancer industry.
 
 [01:37:26] Art Bell:  
 At the very least, and that would be a what a multi. multi-billion-dollar hit.
@@ -1135,10 +1135,10 @@ You're right, of course. All right, hold on, please, doctors. We'll be right bac
 That's right. We'll be right back.
 
 [01:40:46] Art Bell:  
-Oh, that's something else you might want to think about. We don't have to have short people anymore because there'll be a pill like Alice. You take it, you get bigger. Well, Ari, we are discussing aging and really a lot more, and we're doing it with Dr. Ronald Klatz, who is probably the world's expert in this area of medicine, as well as Dr. Vernon Howard, who is obviously an expert expert in the in the social consequences, discussing the ethical and social consequences of such a gigantic revolution. It would indeed be a gigantic revolution. Dr. Klatz is president and founder of the Anti-Aging Academy, the Academy of actually Anti-Aging is the way I think it's put. And I I believe there is an offer on the table, Dr. Klatz. They can phone your Anti-Aging Medicine Center, the American Academy of Anti-Aging, and they can get something sent to them. What?
+Oh, that's something else you might want to think about. We don't have to have short people anymore because there'll be a pill like Alice. You take it, you get bigger. Well, Ari, we are discussing aging and really a lot more, and we're doing it with Dr. Ronald Klatz, who is probably the world's expert in this area of medicine, as well as Dr. Vernon Howard, who is obviously an expert expert in the in the social consequences, discussing the ethical and social consequences of such a gigantic revolution. It would indeed be a gigantic revolution. Dr. Klatz is president and founder of the Anti-Aging Academy, the Academy of actually Anti-Aging is the way I think it's put. And I believe there is an offer on the table, Dr. Klatz. They can phone your Anti-Aging Medicine Center, the American Academy of Anti-Aging, and they can get something sent to them. What?
 
 [01:41:56] Ronald Klatz:  
-Yeah, we have a we got a great deal for your listeners, Art. I I always enjoy doing your show, and at the American Academy of Anti Aging Medicine here in Chicago. I have an 800 line set up, and there's I think there's five incoming lines. So hopefully they won't be busy, or if they are, you can just call back.
+Yeah, we have a we got a great deal for your listeners, Art. I always enjoy doing your show, and at the American Academy of Anti Aging Medicine here in Chicago. I have an 800 line set up, and there's I think there's five incoming lines. So hopefully they won't be busy, or if they are, you can just call back.
 
 [01:42:13] Art Bell:  
 But they're going to be locked up.
@@ -1306,7 +1306,7 @@ That would be my choice.
 And you, Doctor Howard, if the pill were available now.
 
 [01:51:13] Vernon A. Howard:  
-Oh, oh, sure. I, I, I certainly agree with that. It's just that I think many other people wouldn't, on religious or moral or whatever grounds, they they would probably reject it.
+Oh, oh, sure. I, I, I certainly agree with that. It's just that I think many other people wouldn't, on religious or moral or whatever grounds, they would probably reject it.
 
 [01:51:25] Art Bell:  
 How about just all plain practical grounds? In other words, if if the pill was here today, and it were it would be distributed to where there's a large Catholic population, and they frankly don't practice a whole lot of birth control there, along with a lot of other predominantly Catholic countries. I mean, this is what we're talking about.
@@ -1926,7 +1926,7 @@ I'll get that fixed first thing in the morning. I suppose that there's just too 
 Well, it's a telling thing, isn't it? In other words, as much as we sit here and fret about the social consequences, individually offered the opportunity, people are going to take it every time. Every every time, right, Doctor Howard?
 
 [02:46:07] Vernon A. Howard:  
-Yes, I I do think so. Yes, it's self-interest.
+Yes, I do think so. Yes, it's self-interest.
 
 [02:46:12] Art Bell:  
 Yes, it is. It's how we elect presidents. You know, we check our wallet, right, and then we vote.
@@ -1965,7 +1965,7 @@ You will see them first. We're seeing them now. We're seeing laboratory mice tha
 Has there been any experimentation on higher mammals? You know, cats, dogs, monkeys.
 
 [02:50:27] Ronald Klatz:  
-Well, my dog was a was an experiment in progress, I suppose. I mean, I didn't I didn't experiment with my dog before I I first got it worked out with my patients and my my my family members. Of course, after I was my dog, I couldn't take any chances with him. But Lex, Lex the Wonder Dog, I called him. He was a an incredible example of the powers of anti aging medical therapies. At eleven, he was an old dog with gray hair and a gray nose and clouded eyes, and we put him on an anti aging medicine program, and he, in the space of six months, reverted back to the equivalent of an 8-year-old Airedale. He was running and frolicking with a golden retriever down the block,
+Well, my dog was a was an experiment in progress, I suppose. I mean, I didn't I didn't experiment with my dog before I first got it worked out with my patients and my my my family members. Of course, after I was my dog, I couldn't take any chances with him. But Lex, Lex the Wonder Dog, I called him. He was a an incredible example of the powers of anti aging medical therapies. At eleven, he was an old dog with gray hair and a gray nose and clouded eyes, and we put him on an anti aging medicine program, and he, in the space of six months, reverted back to the equivalent of an 8-year-old Airedale. He was running and frolicking with a golden retriever down the block,
 
 [02:51:12] Art Bell:  
 Really?
@@ -1980,7 +1980,7 @@ Until when finally got him?
 Well, he ended up with a stroke, and I rehabilitated him from the stroke. But the quality of his life had gone down. He wasn't the he wasn't the happy young puppy that he was just six months earlier. And after the stroke, he started having these these these minor infections. And as soon as the quality of his life was gone, I wasn't although I could have kept him going. I believe for another year at least, maybe two. I wasn't going to put him through that issue because that's not what anti aging medicine is about. It's not about living a long life. It's living a high quality life. That's what it's all about. Is high-quality, productive, youthful life, and so I put him down at age sixteen and a half, and that's the equivalent of about one hundred and sixteen years.
 
 [02:52:07] Art Bell:  
-Okay, but doesn't that kind of beg the question that we were discussing earlier about the quality of life in the latter years? We we don't put down people, look, not yet anyway.
+Okay, but doesn't that kind of beg the question that we were discussing earlier about the quality of life in the latter years? We don't put down people, look, not yet anyway.
 
 [02:52:17] Ronald Klatz:  
 Well, no, we don't. But I mentioned earlier about these senior athletes. What we're seeing is is that in our oldest old, the people who are senior athletes and the people who are age one hundred and beyond. By the way, there are now 70,000 Americans age one hundred and beyond. They're the fastest growing segment of our population, by the way, and in these people who are-
@@ -1995,7 +1995,7 @@ Have they really?
 Yes, they have, because there's just too many of them. Willard Scott just doesn't have that much airtime.
 
 [02:52:48] Ronald Klatz:  
-But the point is, is that these people, when they do go, they go relatively quickly, pleasantly. They they get sick, and they and they you know, and they're sick for a few weeks, maybe a few months, and that's the end, and it's over, and it's not this heroic kind of we're going to spend 90% of all of the healthcare dollars that you've ever spent in your life in the last year or two trying to keep you alive with historic with heroic means, and it's really not keeping you alive; it's just prolonging your death.
+But the point is, is that these people, when they do go, they go relatively quickly, pleasantly. They get sick, and they and they you know, and they're sick for a few weeks, maybe a few months, and that's the end, and it's over, and it's not this heroic kind of we're going to spend 90% of all of the healthcare dollars that you've ever spent in your life in the last year or two trying to keep you alive with historic with heroic means, and it's really not keeping you alive; it's just prolonging your death.
 
 [02:53:20] Art Bell:  
 Well, here's a practical question I can't resist since we've come down this road, and it is as follows: If people know that they can live for a very long time, and the only way they're going to die is going to be some sort of violence, how do we get people to take hazardous jobs in this brave new world, like policemen, going to war as a soldier for our country, being a fireman, something that might end your life dramatically and quickly?
@@ -2317,7 +2317,7 @@ Or two. It just so happens I usually publish under V A Howard, not or Vernon A, 
 I see. Oh, okay. Well, I wanted to ask him, ask you about one of his books, I guess.
 
 [03:14:36] Vernon A. Howard:  
-I don't really know much about them. I I couldn't comment.
+I don't really know much about them. I couldn't comment.
 
 [03:14:39] Caller 8:  
 Okay. Well, thank you very much.
@@ -2413,7 +2413,7 @@ Doctor Klatz.
 Well, I don't know how to respond other than the belief that as people gain more resources and more control and more power over their lives, where they don't have to work, you know, that's another spinoff of the ageless society is people won't have to work. That they will actually have real, useful leisure time, and that's something that we've never really seen in our society.
 
 [03:18:51] Art Bell:  
-Well, we're actually trained against that. I mean, we we are absolutely mind conditioned against that. We are trained to be productivity is everything, but climbing socially and financially, it's everything.
+Well, we're actually trained against that. I mean, we are absolutely mind conditioned against that. We are trained to be productivity is everything, but climbing socially and financially, it's everything.
 
 [03:19:06] Ronald Klatz:  
 Yes, but there will come a time in a not too distant future where there will be a large segment of our population, which I believe will be called the leisure class, and these people will be people who have worked their who have worked there 20 years and are looking forward not to another 10 or 15 years of disease and disability and finally death, as the golden years are today, but will be looking forward to another 50 years of youthful productive lifespan, and they won't necessarily have to spend it in the workplace. It won't be necessary. They'll have the opportunity to go back to college or to explore new avenues or self mastery, and that's the I think the bright future and the hope of anti aging medicine. I'm hoping that you're wrong, Art, and that this utopian vision is achievable.

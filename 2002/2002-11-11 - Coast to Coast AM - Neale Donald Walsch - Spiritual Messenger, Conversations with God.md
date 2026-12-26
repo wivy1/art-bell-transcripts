@@ -1216,7 +1216,7 @@ He said, 'We rejected this manuscript?' I said, 'Yes, well, your acquisitions ed
 Sure.
 
 [03:14:14] Neale Donald Walsch:  
-In, in Hampton Roads, Virginia, and they published the book and so I only sent it to five publishers, and it got published within a few months after I began sending the manuscripts out. And then it was picked up by a major publisher in New York City, which purchased the book from Hampton Roads and pays Hampton Roads a royalty on every book they sell, which has not been too bad for Hampton Roads either.
+In Hampton Roads, Virginia, and they published the book and so I only sent it to five publishers, and it got published within a few months after I began sending the manuscripts out. And then it was picked up by a major publisher in New York City, which purchased the book from Hampton Roads and pays Hampton Roads a royalty on every book they sell, which has not been too bad for Hampton Roads either.
 
 [03:14:38] George Noory:  
 Yeah, exactly.

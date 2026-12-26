@@ -1523,7 +1523,7 @@ Clearly, the universe has too much diversity not to have been developed through 
 You're a cherry picker too, Stan, right?
 
 [01:36:51] Stanton Friedman:  
-Well, I guess you'd have to say yes, Art. I was raised Jewish as well, sang in the choir, you know, the whole business. And my notion-I think it's an insult to the concept of God to think of one little planet, and this is it, and that's all there is, and that's all he's managed to do. Because then he's been a failure. If you look at us, a primitive society, major activity, tribal warfare. My goodness, this is God. But if you look at it as this is an aberrant place that has missed the way, when I said before, primitive society, then it takes on a different you. And you know these are interesting times with what's happening in the Middle East and with everybody invoking God. Most of the world's problems right now seem to be sort of religion based, whether it's India, you know, or the Middle East. And Ireland is simmered down a little bit, but there are serious problems all over the world that have to do with: Is there a God, and whose side is he on or she on? So that's an area that I I tend to stay away from only because what can I do about it?
+Well, I guess you'd have to say yes, Art. I was raised Jewish as well, sang in the choir, you know, the whole business. And my notion-I think it's an insult to the concept of God to think of one little planet, and this is it, and that's all there is, and that's all he's managed to do. Because then he's been a failure. If you look at us, a primitive society, major activity, tribal warfare. My goodness, this is God. But if you look at it as this is an aberrant place that has missed the way, when I said before, primitive society, then it takes on a different you. And you know these are interesting times with what's happening in the Middle East and with everybody invoking God. Most of the world's problems right now seem to be sort of religion based, whether it's India, you know, or the Middle East. And Ireland is simmered down a little bit, but there are serious problems all over the world that have to do with: Is there a God, and whose side is he on or she on? So that's an area that I tend to stay away from only because what can I do about it?
 
 [01:38:00] Art Bell:  
 Well, it it might come back to the ET question because considering our present behavior, would any civilization that advanced consider contacting us or quarantining?
@@ -1961,7 +1961,7 @@ Well, John, I think so. John raises a good question, and I don't think we really
 We have a situation between India and Pakistan right now that could result in nuclear war, and then you could imagine that it would even expand from that, and God help us, become worldwide in some twisted way that we don't quite understand right now. But once the bombs begin to explode, who knows? If there really are extraterrestrials watching us, do the two of you imagine that they would intervene, or simply wait for the new real estate to become available?
 
 [02:10:30] H. Paul Shuch:  
-I think it would be nice to imagine a benevolent external force that would want to protect us from ourselves. But I also believe that's probably wishful thinking. Sad to say, and and I've of course I've been in India and I have many friends from Pakistan. They're both countries with so much potential and so much tragedy. And I I really can only hope that we can transcend these petty differences. Because if we can't agree amongst ourselves on this planet, how can we hope? How can we hope ever to be admitted into the cosmic community?
+I think it would be nice to imagine a benevolent external force that would want to protect us from ourselves. But I also believe that's probably wishful thinking. Sad to say, and and I've of course I've been in India and I have many friends from Pakistan. They're both countries with so much potential and so much tragedy. And I really can only hope that we can transcend these petty differences. Because if we can't agree amongst ourselves on this planet, how can we hope? How can we hope ever to be admitted into the cosmic community?
 
 [02:10:58] Art Bell:  
 Stan.
@@ -1997,7 +1997,7 @@ Hello. Do you hear me?
 We hear you.
 
 [02:12:29] Caller 10 (Bob):  
-Great. Hey, Stan, Paul. I really appreciate you guys devoting your life to this amazing science. And I'm familiar with a little was it Stranger in the Pentagon? That's interesting. Anyway, it's Bob from L. A. here, and I was just going to ask, basically, Paul, what he thinks about that. Two superpowers. While back, the Soviet Union had an automatic arming of the nuclear weapons, and we had a they had a system where their systems all went up green, they all went down red, and they they contact the United States, our president and our Pentagon, and what happened, and there was an investigation into it, and we both made we started disarming ourselves after that event. Oh no!
+Great. Hey, Stan, Paul. I really appreciate you guys devoting your life to this amazing science. And I'm familiar with a little was it Stranger in the Pentagon? That's interesting. Anyway, it's Bob from L. A. here, and I was just going to ask, basically, Paul, what he thinks about that. Two superpowers. While back, the Soviet Union had an automatic arming of the nuclear weapons, and we had a they had a system where their systems all went up green, they all went down red, and they contact the United States, our president and our Pentagon, and what happened, and there was an investigation into it, and we both made we started disarming ourselves after that event. Oh no!
 
 [02:13:15] Art Bell:  
 Actually, actually, caller, let's add to that a little bit. There was an event here in the U.S. in which saucers were seen hovering above ICBM installations, and they shut those damn things down. Now we know that to be true. Then an event occurred in the Soviet Union, a similar event where actually they went into countdown. They ripped those panels apart trying to figure out how it happened, but there were saucers seen there as well. That's true. So yeah, guys.
@@ -2012,7 +2012,7 @@ Okay, Stan, you probably let me reset everything once again. Hold on, let's see 
 Yeah, I'm here.
 
 [02:15:02] Art Bell:  
-Okay, you obviously heard the whole question. This is an amazing story, and I I don't know if you can address this caller's concerns. I mean, he was saying, look, they they they stopped ICBMs here. They actually put Russians in in launch condition, and and then shortly thereafter, we all began to talk about disarmament, and we began to talk about, and you know, the wall came down, that wall came down, and all the rest of it. Isn't it possible that there was a really big demonstration made, and it was so convincing that both powers said, well, okay, we see what you mean.
+Okay, you obviously heard the whole question. This is an amazing story, and I don't know if you can address this caller's concerns. I mean, he was saying, look, they they they stopped ICBMs here. They actually put Russians in launch condition, and and then shortly thereafter, we all began to talk about disarmament, and we began to talk about, and you know, the wall came down, that wall came down, and all the rest of it. Isn't it possible that there was a really big demonstration made, and it was so convincing that both powers said, well, okay, we see what you mean.
 
 [02:15:45] Stanton Friedman:  
 I think it's certainly possible. There's so much going on in that realm of high-level military actions. We don't hear about well, we hardly hear about any of it in general. We're fortunate that some of the people involved on the U.S. side on the shutting down the ICBMs, a guy named Salus and others, have been willing to talk about it. But that we don't know how many more times that's happened, and so
@@ -2075,7 +2075,7 @@ Or even the son of a bush.
 Well,
 
 [02:20:53] Art Bell:  
-I I didn't say they did, but George Bush may feel that way about it. In other words, whoever's running the biggest organization in the country is the one that's probably going to end up running things if everything unites. And so I'm not really. It could be any American president. I mean, America right now is the last standing superpower. So whether it's President Bush or it it would have been any other president or will be any other president. That's what I'm asking. Do you believe that that that something could be staged for that express purpose for fattening the contractors for building space weapons for uniting the world, whatever?
+I didn't say they did, but George Bush may feel that way about it. In other words, whoever's running the biggest organization in the country is the one that's probably going to end up running things if everything unites. And so I'm not really. It could be any American president. I mean, America right now is the last standing superpower. So whether it's President Bush or it it would have been any other president or will be any other president. That's what I'm asking. Do you believe that that that something could be staged for that express purpose for fattening the contractors for building space weapons for uniting the world, whatever?
 
 [02:21:37] H. Paul Shuch:  
 Well, it wouldn't be the first time that opportunists have taken advantage of an outside event to line their own pockets. And I think Steven Greer is is right to the extent that we have the capacity for staging whatever event we wish. Now, whether he has inside information or not is another matter altogether. I think again, it falls into the area of interesting speculation.
@@ -2198,7 +2198,7 @@ Yeah, sure.
 Now I've never been abducted, and I honestly don't know anyone who's been abducted, so I have to maintain a somewhat more healthy skepticism on the subject.
 
 [02:33:10] Stanton Friedman:  
-Well, I I haven't been abducted either, but I do know people who have been abducted, and it's not the big difference between contactees, for whom it's a glorious experience where they're being singled out to pass on significant information, almost none of which checks out as being real, and abductee where you're the subject of somebody else's experiment. Apparently, you know, like a rat in a lab maze. There is a big difference there, and I'm satisfied about abductions. I've checked into a lot of contactee claims, and I can't find any of them that stand up to careful scrutiny. On
+Well, I haven't been abducted either, but I do know people who have been abducted, and it's not the big difference between contactees, for whom it's a glorious experience where they're being singled out to pass on significant information, almost none of which checks out as being real, and abductee where you're the subject of somebody else's experiment. Apparently, you know, like a rat in a lab maze. There is a big difference there, and I'm satisfied about abductions. I've checked into a lot of contactee claims, and I can't find any of them that stand up to careful scrutiny. On
 
 [02:33:46] Art Bell:  
 What about? I've had a number of conversations with a very lovely lady named Betty Hill, and she just can't stay up late. She'll talk to me on the phone during the day and just talk and talk and talk. But trying to get her to stay up late to come on the show, I just can't seem to do it, Stan. I know you know her. Maybe you can. Maybe you can help out.
@@ -2249,7 +2249,7 @@ Yes, but those colleagues are doing astrophysical research, not SETI, for the mo
 We haven't looked for planets around them either, as far as I know.
 
 [02:36:32] Art Bell:  
-Oh, we we have not. We're beginning, of course, now to find planets, and it's now thought that planets, even Earth-like size planets around Earth-like stars, are going to turn out to be rather common.
+Oh, we have not. We're beginning, of course, now to find planets, and it's now thought that planets, even Earth-like size planets around Earth-like stars, are going to turn out to be rather common.
 
 [02:36:48] H. Paul Shuch:  
 They're going to be the rule rather than the exception. Yeah. Just as I can't very easily imagine a nucleus without orbiting electrons around certain classes of stars, I just can't imagine them without their retinue of planets. We've long suspected this. In the last seven years, we've gotten abundant evidence. About 7, 6 to 7% of the stars surveyed by the Marcy and Butler team, the leading planet hunters, about 6 to 7% of those stars, they've detected planets around, and they're just beginning to learn how to detect them.

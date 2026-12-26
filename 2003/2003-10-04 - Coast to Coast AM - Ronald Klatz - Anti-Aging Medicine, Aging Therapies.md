@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, how do you all? Good even
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:23:19] Art Bell:  
-Certainly is. Good morning, everybody. You know that fellow D'Agata who had all of these whatever it is fall on him. Well, he's trying to hatch some of them, and he said, " I'm going to just sit and see what happens." But a few of them have sprouted what looks like a little tail. So whatever it is, fell out of the sky, and he's hatching them. Good luck, Mr. D'Agata. And there's one more item here about stuff falling from the sky. Stuff indeed. The headline is UFO sewage, not from plane, says official. You ready for this, Wellington? The that's New Zealand. The mystery of what unidentified flying object dumped a load of what looks like and smells like sewage all over a farmhouse near New Zealand's capital, Wellington, remains on Wednesday after the Civil Aviation Authority said it definitely did not come from an airplane. This is a load, but not from a plane. An analysis of the muck, kind of them to use that word, that splattered the house in Takapu Valley on September 14 confirmed that it had no trace of the chemicals always put in an aircraft toilet, said Bill Sommer, an authority. Farmer Shonnie Gordon, poor farmer Shonnie Gordon, who raises sheep and cattle and knows something about the subject, is not convinced, and he's taking a sample to a laboratory specializing in human feces for a second opinion. Since she spoke about the day that the UFO hit the house, there has been a spate of other reports of mystery droppings from about the country, with ducks and geese mainly blamed. However, however, the owner of this farmhouse said, " I didn't hear a plane, but if this was a bird, it was one hell of a sick bird, because it was from one end of the house to the other. Now, what do you suppose could do something of that magnitude?" One more time, because I I think it is so important. We are all residents and passengers on planet Earth, and I'm telling you, just take a trip, take a moment. It's late at night, you know, you have time for a little bit of inner reflection about stuff. So if it's a it's a Saturday night, if it's a Saturday night, take a moment out and go to your computer if you get a chance, and go to `coasttocoastam.com`. That's website. I had them put these photographs back up to look at the entire top part of our world as it was in 1990, the top picture be right on the front page there, and then to look at the bottom photograph in 1999, and for this not to cause you serious reflection and thought about the direction and what we're doing, whether it is by our hand or the hand of God, or it's just some great cyclical occurrence, really doesn't matter. It is such a profound change. The ice is going away. All of the ice is going away. There's going to be nothing left up there except an ocean that our navies will have to learn to navigate and protect and whatever. It's going to the whole world is changing. This planet we live on right now is changing before our very eyes. Okay, wildcard line, you're on the air. Hi.
+Certainly is. Good morning, everybody. You know that fellow D'Agata who had all of these whatever it is fall on him. Well, he's trying to hatch some of them, and he said, " I'm going to just sit and see what happens." But a few of them have sprouted what looks like a little tail. So whatever it is, fell out of the sky, and he's hatching them. Good luck, Mr. D'Agata. And there's one more item here about stuff falling from the sky. Stuff indeed. The headline is UFO sewage, not from plane, says official. You ready for this, Wellington? The that's New Zealand. The mystery of what unidentified flying object dumped a load of what looks like and smells like sewage all over a farmhouse near New Zealand's capital, Wellington, remains on Wednesday after the Civil Aviation Authority said it definitely did not come from an airplane. This is a load, but not from a plane. An analysis of the muck, kind of them to use that word, that splattered the house in Takapu Valley on September 14 confirmed that it had no trace of the chemicals always put in an aircraft toilet, said Bill Sommer, an authority. Farmer Shonnie Gordon, poor farmer Shonnie Gordon, who raises sheep and cattle and knows something about the subject, is not convinced, and he's taking a sample to a laboratory specializing in human feces for a second opinion. Since she spoke about the day that the UFO hit the house, there has been a spate of other reports of mystery droppings from about the country, with ducks and geese mainly blamed. However, however, the owner of this farmhouse said, " I didn't hear a plane, but if this was a bird, it was one hell of a sick bird, because it was from one end of the house to the other. Now, what do you suppose could do something of that magnitude?" One more time, because I think it is so important. We are all residents and passengers on planet Earth, and I'm telling you, just take a trip, take a moment. It's late at night, you know, you have time for a little bit of inner reflection about stuff. So if it's a it's a Saturday night, if it's a Saturday night, take a moment out and go to your computer if you get a chance, and go to `coasttocoastam.com`. That's website. I had them put these photographs back up to look at the entire top part of our world as it was in 1990, the top picture be right on the front page there, and then to look at the bottom photograph in 1999, and for this not to cause you serious reflection and thought about the direction and what we're doing, whether it is by our hand or the hand of God, or it's just some great cyclical occurrence, really doesn't matter. It is such a profound change. The ice is going away. All of the ice is going away. There's going to be nothing left up there except an ocean that our navies will have to learn to navigate and protect and whatever. It's going to the whole world is changing. This planet we live on right now is changing before our very eyes. Okay, wildcard line, you're on the air. Hi.
 
 [00:27:09] Caller 1 (Patrick):  
 Hey there. This is Patrick in Eugene.
@@ -83,7 +83,7 @@ Well, what?
 Yes. Okay, about him, the first guy, whatever became him, the last last appearance of his, I remember you had Robert Walker on talking with him. Okay, and he was going to go and check out, possibly check out where the guy.
 
 [00:29:41] Art Bell:  
-All right, the way it ended up was, and I cannot say that I blame him at all. First of all, I guess I should tell you that I believe that man. I believed him when he you know when he did the program, and I I still believe him now. Now, having said that, he there was one little giddyup in the whole thing. He was prepared to lead authorities to the bodies of the big feet. I guess plural. I don't know. But he discussed it with his wife, who I think properly told him, " Forget it, ' cause they're going to charge you with something." And she was not ready for the publicity. She was not ready for the brouhaha that would go on. And I cannot say I blame her. And so he backed away based on her demand. And if if anything, you better listen to your wife, ' cause your wife is the one you got to live with afterwards. Not not all the people who want it. That's what happened to him. And and you know, I told him, I said, " Look, if anything ever changes and you're ready. I'm here, and I am.
+All right, the way it ended up was, and I cannot say that I blame him at all. First of all, I guess I should tell you that I believe that man. I believed him when he you know when he did the program, and I still believe him now. Now, having said that, he there was one little giddyup in the whole thing. He was prepared to lead authorities to the bodies of the big feet. I guess plural. I don't know. But he discussed it with his wife, who I think properly told him, " Forget it, ' cause they're going to charge you with something." And she was not ready for the publicity. She was not ready for the brouhaha that would go on. And I cannot say I blame her. And so he backed away based on her demand. And if if anything, you better listen to your wife, ' cause your wife is the one you got to live with afterwards. Not not all the people who want it. That's what happened to him. And and you know, I told him, I said, " Look, if anything ever changes and you're ready. I'm here, and I am.
 
 [00:30:47] Caller 2:  
 You haven't heard from him since.
@@ -149,25 +149,25 @@ Well, wait, wait, back up. Let's let's get to this manipulation of matter. What 
 I think, well, I've been looking for things lately. I have a habit of losing things, and I look and look, and if I think very hard about something being in a certain place, even if I've looked there, it is. And.
 
 [00:33:35] Art Bell:  
-Well, yeah, I know, but how do you know this isn't the? I I know I looked there, and yet the second time I went back, it was there. You're thinking you manifested it back in that place, right?
+Well, yeah, I know, but how do you know this isn't the? I know I looked there, and yet the second time I went back, it was there. You're thinking you manifested it back in that place, right?
 
 [00:33:46] Caller 3:  
-Yeah. Well, see, I step on the places on the floor, or I manage to look there, and you know the people who put it there. It's not me. They swear they did it, and it's like I don't know if you've seen the movie Dark City, but well, okay, I'm not spoiling the movie for you because I tell you three sentences in. It's called tuning. You kind of manipulate matter the way you would like it to be, and I have even had items that have changed, and nobody notices it but me. And I've seen. I haven't seen the Philadelphia experiment, but I'm familiar with it, and I I believe time travel is possible, but I don't know if my mind is going beyond linear time, and I'm putting them where they are, or I'm controlling people's minds from the future or from the past. But they're rather large items, like you know chairs, you know pieces of furniture that maybe stowed away, that sort of thing.
+Yeah. Well, see, I step on the places on the floor, or I manage to look there, and you know the people who put it there. It's not me. They swear they did it, and it's like I don't know if you've seen the movie Dark City, but well, okay, I'm not spoiling the movie for you because I tell you three sentences in. It's called tuning. You kind of manipulate matter the way you would like it to be, and I have even had items that have changed, and nobody notices it but me. And I've seen. I haven't seen the Philadelphia experiment, but I'm familiar with it, and I believe time travel is possible, but I don't know if my mind is going beyond linear time, and I'm putting them where they are, or I'm controlling people's minds from the future or from the past. But they're rather large items, like you know chairs, you know pieces of furniture that maybe stowed away, that sort of thing.
 
 [00:34:56] Art Bell:  
 Well, it sounds like you're chewing over your own problem pretty well. I'm not sure exactly what to tell you. That's quite a talent, though.
 
 [00:35:04] Caller 3:  
-Yeah, I I don't know if I might involuntarily use it in a negative fashion is my big fear.
+Yeah, I don't know if I might involuntarily use it in a negative fashion is my big fear.
 
 [00:35:13] Art Bell:  
-Well, remind me not to get on an airplane with you, and I I don't know what to tell you except good luck. And you might want to go to a researcher if you really believe you can demonstrate this and give it a shot.
+Well, remind me not to get on an airplane with you, and I don't know what to tell you except good luck. And you might want to go to a researcher if you really believe you can demonstrate this and give it a shot.
 
 [00:35:25] Caller 3:  
 Okay, that's the only advice you have for me.
 
 [00:35:28] Art Bell:  
-Pretty much. I mean, yeah, that that kind of thing is incredible, and you never know. It could be there are people I believe who have certain powers, and I I would think that many of them, in fact, that'd make a whole great show, wouldn't it? People who think they have certain powers. How about the rest of you? Anybody out there think you got perhaps at least one of Superman's abilities or some variant thereof, the ability to affect matter voluntarily or involuntarily? Yeah, you could do a whole show on people who think they have powers. Now these people would of course generally not. Talk about it. I mean, you'd be either locked up or you-you know-somebody do a quick autopsy on you to try and figure it out. So, I mean, people wouldn't talk about this kind of thing, right? Wildcard line, you're on the air. Hi.
+Pretty much. I mean, yeah, that that kind of thing is incredible, and you never know. It could be there are people I believe who have certain powers, and I would think that many of them, in fact, that'd make a whole great show, wouldn't it? People who think they have certain powers. How about the rest of you? Anybody out there think you got perhaps at least one of Superman's abilities or some variant thereof, the ability to affect matter voluntarily or involuntarily? Yeah, you could do a whole show on people who think they have powers. Now these people would of course generally not. Talk about it. I mean, you'd be either locked up or you-you know-somebody do a quick autopsy on you to try and figure it out. So, I mean, people wouldn't talk about this kind of thing, right? Wildcard line, you're on the air. Hi.
 
 [00:36:14] Caller 4 (Vince):  
 Hey, good morning, Art.
@@ -254,7 +254,7 @@ Oh, I'm 50 years old.
 50 years old. Do you have you ever occasionally since then taken a leap just on the off chance that you know?
 
 [00:40:35] Caller 5:  
-I don't remember. I mean, I know I tried it again right after that, but I I am not sure if I did that again, expecting it to happen. I don't.
+I don't remember. I mean, I know I tried it again right after that, but I am not sure if I did that again, expecting it to happen. I don't.
 
 [00:40:49] Art Bell:  
 Well, you just never know what might be possible in this world. But I appreciate that because you're one of many people to say that. I gotta scoot.
@@ -407,7 +407,7 @@ Oeppen,
 You know, published this in Science about two years ago, and quite startling to the gerontologic establishment that's been poo-pooing anti-aging medicine since we got started. But the reality is, is that you know, in the year 1900 in the United States, life expectancy was only 47 years of age. Well, today it's 77 years of age in the U.S. and increasing every year. It at you know, at the time of the Roman Empire, life expectancy was only about 30 years of age at the time. You know, if you believe in the fossil record, I know everybody doesn't. But if you go back to cavemen, life expectancy was only about-or forget cavemen. You know, go back to the time of Christ. Life expectancy was only, you know, 25 years of age.
 
 [00:52:47] Art Bell:  
-All right. Well, then, why? In other words, is it science? Is it the fact that we have defeated some disease? We have mitigated some other disease. We we have science and inoculations and modern medicine. And is that what's done it, or is there something else at work?
+All right. Well, then, why? In other words, is it science? Is it the fact that we have defeated some disease? We have mitigated some other disease. We have science and inoculations and modern medicine. And is that what's done it, or is there something else at work?
 
 [00:53:04] Ronald Klatz:  
 Well, there there are a lot of things at work. We have refrigeration, and because of that, we have plentiful food available. There's not this feast famine cycle.
@@ -1237,7 +1237,7 @@ Okay. All right. That's a tough one.
 Oh yeah, it is. And and it's an interesting one to ask somebody like yourself.
 
 [01:50:14] Ronald Klatz:  
-Well, let me let me tell you what I really do believe in. I believe in a personal relationship with God, and I like to think that I'm helping to discover God's creation and helping to bring that into reality. And I I believe that God wants us to live a long and healthy life as long as we have to to accomplish what we have to here on the earth. And for some people, maybe that's you know seventy years, and for other people, maybe it's 140 years. Now, with regard to the soul, I'm I suppose if I had absolute complete a belief that there was a soul and that there was a hereafter and another life that I was going to,
+Well, let me let me tell you what I really do believe in. I believe in a personal relationship with God, and I like to think that I'm helping to discover God's creation and helping to bring that into reality. And I believe that God wants us to live a long and healthy life as long as we have to to accomplish what we have to here on the earth. And for some people, maybe that's you know seventy years, and for other people, maybe it's 140 years. Now, with regard to the soul, I'm I suppose if I had absolute complete a belief that there was a soul and that there was a hereafter and another life that I was going to,
 
 [01:50:51] Art Bell:  
 Yes,
@@ -1363,7 +1363,7 @@ I don't understand what the thing was. I believe it was a political issue for wh
 Out of business.
 
 [01:56:30] Ronald Klatz:  
-I I never saw it being a religious issue from the beginning. Neither did any of the scientists in the field who knew enough. I believe what caused them to release the monies is that even though we had created moratoriums stem cells here in the United States, England, Israel, India, China, Japan, the entire rest of the world were moving ahead, great guns on stem cells, and the guys in charge here figured they didn't want to be left in the dirt, and that's exactly where we were going to be.
+I never saw it being a religious issue from the beginning. Neither did any of the scientists in the field who knew enough. I believe what caused them to release the monies is that even though we had created moratoriums stem cells here in the United States, England, Israel, India, China, Japan, the entire rest of the world were moving ahead, great guns on stem cells, and the guys in charge here figured they didn't want to be left in the dirt, and that's exactly where we were going to be.
 
 [01:56:59] Art Bell:  
 Huh. So full speed ahead on stem cells now,
@@ -1402,7 +1402,7 @@ Nevertheless, doctor, at this point in this country, for example, where the grow
 Well, maybe yes and maybe no. I'm not quite sure, but the trend has been in the first world to smaller and smaller families, and that is continuing, not discontinuing. As a matter of fact, in the third world now, as like the Asian countries start to rise in socioeconomic levels, their family, their their their their family groups are shrinking as well.
 
 [02:00:15] Art Bell:  
-If there was a sudden magic bullet elixir, do you think that if the government had an opportunity to stop it, stop it cold? I mean, a virtual immortality drug that they they would indeed do so, or or would how would it happen politically? I mean, would would the would the politicians get a shot at it and their families and the richer people, the corporate giants in America?
+If there was a sudden magic bullet elixir, do you think that if the government had an opportunity to stop it, stop it cold? I mean, a virtual immortality drug that they would indeed do so, or or would how would it happen politically? I mean, would would the would the politicians get a shot at it and their families and the richer people, the corporate giants in America?
 
 [02:00:42] Ronald Klatz:  
 You can bet that if it comes out of a major corporation.
@@ -1657,7 +1657,7 @@ You know, it rarely comes up.
 Really?
 
 [02:15:43] Ronald Klatz:  
-It it hasn't come up because, you know, people. You know, even though we we look forward to the day when that will be an issue, you don't spend a lot of time on it.
+It it hasn't come up because, you know, people. You know, even though we look forward to the day when that will be an issue, you don't spend a lot of time on it.
 
 [02:15:53] Ronald Klatz:  
 We don't. No, we're too busy trying to fight death.
@@ -1903,7 +1903,7 @@ I don't buy that for a second.
 Why? Didn't figure you would. Okay,
 
 [02:24:13] Ronald Klatz:  
-And the reason why I don't is because if that were the case, then people who came up with vaccines for polio were screwing around with God's will, and people who come up with you know any cure for any disease. Okay, God doesn't want us to suffer. I just can't buy that, and if He did, He's you know then then then I'm a sinner, and I I think I'm quite the opposite. I'm trying to to accomplish God's will by improving the quality and the quantity of life for every man, woman, and child alive today.
+And the reason why I don't is because if that were the case, then people who came up with vaccines for polio were screwing around with God's will, and people who come up with you know any cure for any disease. Okay, God doesn't want us to suffer. I just can't buy that, and if He did, He's you know then then then I'm a sinner, and I think I'm quite the opposite. I'm trying to to accomplish God's will by improving the quality and the quantity of life for every man, woman, and child alive today.
 
 [02:24:43] Art Bell:  
 And so if immortality came to be, that would still be God's will. I mean, you'd still look at it that way.

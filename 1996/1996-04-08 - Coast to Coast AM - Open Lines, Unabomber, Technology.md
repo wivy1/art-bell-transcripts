@@ -130,7 +130,7 @@ I feel. It was like you.
 I mean, do you feel the monster lurking somewhere down there, just barely held down by your strong will?
 
 [00:33:22] Caller 2 (Matt):  
-Sometimes I feel that these people like the Unabomber. They they do have some kind of a vision of what you know the bad things that are going on, and it's you know, I'm it was like you were saying. I'm fascinated by what this guy says, his of course his his method of getting attention is quite antisocial, but my goodness, some of the things he says are just so right on.
+Sometimes I feel that these people like the Unabomber. They do have some kind of a vision of what you know the bad things that are going on, and it's you know, I'm it was like you were saying. I'm fascinated by what this guy says, his of course his his method of getting attention is quite antisocial, but my goodness, some of the things he says are just so right on.
 
 [00:34:02] Art Bell:  
 I know that's that worries me as well. The man has an IQ in excess of 150. That's a bright guy. By the way, while we're back on that subject, Eard, yes, there is similarity between aspects of catastrophe theory and chaos theory, in that both theories make predictions about unstable systems, systems which may at first glance look simple, but then may suddenly change their state without warning. That's from Ron with a master's degree in math in Birmingham, Alabama. So I guess both theories look to the probability or even inevitability that a system that is complex beyond a certain point and working will at some point become unstable and stop working. Wildcard line, you're on the air. Hello.
@@ -2656,7 +2656,7 @@ Okay.
 In reference to HAARP, and I'm glad to hear you got the name, Doug through your paperwork.
 
 [02:35:11] Art Bell:  
-Well, you know, they they really don't have it right anyway. When you think about it, it should be it should be H F A A R P.
+Well, you know, they really don't have it right anyway. When you think about it, it should be it should be H F A A R P.
 
 [02:35:19] Caller 35:  
 Granted, and anybody who has access through the computer and the internet and that, in a section of the paper in Anchorage Daily News, in a section called We Alaskans, the just about that entire section is devoted to heart, and it gives the pros and the cons. It gives you both sides.
@@ -2885,7 +2885,7 @@ And all of our master files are supposedly, and I'm waiting to get mine back, bu
 All right.
 
 [02:43:23] Caller 37 (Rita):  
-Well, they use words of art, and that's not a pun against you, but they they turn things around and they use them for their own meaning.
+Well, they use words of art, and that's not a pun against you, but they turn things around and they use them for their own meaning.
 
 [02:43:31] Art Bell:  
 Well, I'm a little disappointed in you.

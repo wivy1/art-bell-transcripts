@@ -1187,7 +1187,7 @@ Well, remember though that there is a difference between an active threat or a p
 It's true.
 
 [01:11:39] Richard C. Hoagland:  
-New knowledge is much more dangerous, Art, than cannons or lasers or beam weapons or starships or whatever, because you can fight them. You can organize people and they can rally around battle cries, and you know they can be led off to the new crusade because you basically put the wagons in a circle and it's us versus them. But new knowledge, which insinuates itself into the fabric and sinew of culture, which contaminates delicate, fragile young minds, that makes them maybe question the idea of raping forests or you know ruining oceans or any of the other things that we're doing in our mindless quest for profit and greed. Maybe that's the thing we're not supposed to know that somebody else had another way and it worked. And oh no, we we should not know that at all.
+New knowledge is much more dangerous, Art, than cannons or lasers or beam weapons or starships or whatever, because you can fight them. You can organize people and they can rally around battle cries, and you know they can be led off to the new crusade because you basically put the wagons in a circle and it's us versus them. But new knowledge, which insinuates itself into the fabric and sinew of culture, which contaminates delicate, fragile young minds, that makes them maybe question the idea of raping forests or you know ruining oceans or any of the other things that we're doing in our mindless quest for profit and greed. Maybe that's the thing we're not supposed to know that somebody else had another way and it worked. And oh no, we should not know that at all.
 
 [01:12:26] Art Bell:  
 And I suppose the destruction or possible destruction of religious institutions, that sort of thing.
@@ -2836,10 +2836,10 @@ How'd you get those?
 [02:30:24] Richard C. Hoagland:  
 They were leaked. This process has been three years in the making. Let me close the last gap.
 
-When we started looking at the moon in terms of the physics, I said to Erol and some others, you know, if if we're right, if the moon is a player here, if someone who had this extraordinary technology literally brought the moon to Earth to foster the evolution of biology and ultimately us. They they had to have left a signature. We should be able to find something on the moon that will tell us that we're right.
+When we started looking at the moon in terms of the physics, I said to Erol and some others, you know, if if we're right, if the moon is a player here, if someone who had this extraordinary technology literally brought the moon to Earth to foster the evolution of biology and ultimately us. They had to have left a signature. We should be able to find something on the moon that will tell us that we're right.
 
 [02:30:53] Art Bell:  
-Those people would be the people we we would call creators.
+Those people would be the people we would call creators.
 
 [02:30:56] Richard C. Hoagland:  
 Well, I'm thinking of them kind of like the cosmic engineers. All
@@ -3384,7 +3384,7 @@ Okay. The planet that crashed, or the heavenly body that crashed Earth and gave 
 Well, it is interesting, and I know you went and visited the the Hopi.
 
 [03:00:28] Richard C. Hoagland:  
-Yeah, that's a long and complex answer that I would have to give because when you begin to deal in mythologies, and you know, Sitchin is decoding Sumerian stuff. She's making allusions to the Hopi and and the and the Wormwood reference in, in biblical traditions is, of course, Judeo-Christian. Things get murky. I mean, we're, we're- I am dealing with things that stand still. We can kick the tires. We can see the structures. We can see the geometry. We've got umpteen photographs now to confirm what's there. In terms of meaning, I would prefer to leave that alone for the time being because we don't have time to do it justice.
+Yeah, that's a long and complex answer that I would have to give because when you begin to deal in mythologies, and you know, Sitchin is decoding Sumerian stuff. She's making allusions to the Hopi and and the and the Wormwood reference in biblical traditions is, of course, Judeo-Christian. Things get murky. I mean, we're, we're- I am dealing with things that stand still. We can kick the tires. We can see the structures. We can see the geometry. We've got umpteen photographs now to confirm what's there. In terms of meaning, I would prefer to leave that alone for the time being because we don't have time to do it justice.
 
 [03:01:01] Art Bell:  
 All right. Well, I do want to go this way. Now you've got the Clementine stuff. You've got more proof. It seems to me you've got so much proof. It's beginning to get to be ridiculous for anybody to sit down and look at it all and not believe.

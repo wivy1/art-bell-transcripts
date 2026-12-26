@@ -677,7 +677,7 @@ I believe it's fifty. Yes, I'm hoping not to be fifty-one, but it's okay because
 Uh-huh. I've sure heard a lot of disclaimers in this first hour or so. Not even been an hour yet. A lot of disclaimers. Are you concerned, Doctor, about what you say tonight and how your colleagues might react to it?
 
 [01:12:37] Ronald Klatz:  
-Oh, absolutely, absolutely, Art. It's a scary world, and it shouldn't be a scary world. the world should be getting to be a better place-a you know a more peaceful and a more open and honest place. A place, you know, we we live in a world of abundance. There are miracles happening every day, but in the last ten years or eight years or whatever, things have been taking a very strange turn.
+Oh, absolutely, absolutely, Art. It's a scary world, and it shouldn't be a scary world. the world should be getting to be a better place-a you know a more peaceful and a more open and honest place. A place, you know, we live in a world of abundance. There are miracles happening every day, but in the last ten years or eight years or whatever, things have been taking a very strange turn.
 
 [01:13:05] Art Bell:  
 Ominous.
@@ -765,7 +765,7 @@ Day.
 Well, okay. Well, let's hope they don't spray it ever.
 
 [01:17:11] Art Bell:  
-Well, I I do hope that, but I'm. I mean, there's. I think there's reason to be concerned. My question was that if you wanted to test a new, even deadlier form of Marburg, which this certainly is, with the ability to spread through the air, as we now are learning, this can. Wouldn't you go right back to Africa, where horrible as it would be, the world would say, "Oh yeah, another outbreak in Africa. What else is new?"
+Well, I do hope that, but I'm. I mean, there's. I think there's reason to be concerned. My question was that if you wanted to test a new, even deadlier form of Marburg, which this certainly is, with the ability to spread through the air, as we now are learning, this can. Wouldn't you go right back to Africa, where horrible as it would be, the world would say, "Oh yeah, another outbreak in Africa. What else is new?"
 
 [01:17:41] Ronald Klatz:  
 Well, that is a very sad fact. Is that the world doesn't really, you know, the world expects horrors to occur in Africa because they're happening all the time. Whether it be civil wars or disease outbreaks or famine or, you know, God only knows what other miseries and. Africa is probably a testbed, certainly a testbed for infectious disease. So could this be another example of it? Well, that's a good question, aren't?
@@ -810,7 +810,7 @@ Well, it's really difficult to say how much resources has been thrown in has bee
 And you also have to wonder if as many resources have been thrown at the problem as have been thrown at perhaps engineering a bigger problem.
 
 [01:21:09] Ronald Klatz:  
-Well, we we know that that's not the case. I mean, the budget for biological warfare research is you know is is is is what it's in the billions. Who knows? But you know, I think that the online reports were saying that the World Health Organization was seeking $3.5 million to help control the outbreak of this illness. So I wonder if like billions for war and pennies
+Well, we know that that's not the case. I mean, the budget for biological warfare research is you know is is is is what it's in the billions. Who knows? But you know, I think that the online reports were saying that the World Health Organization was seeking $3.5 million to help control the outbreak of this illness. So I wonder if like billions for war and pennies
 
 [01:21:44] Art Bell:  
 Yes
@@ -969,7 +969,7 @@ Are you talking about Marburg?
 I'm talking about Marburg. So it's already, it's already, you know, you know, out of a discrete small area. So very hard to contain.
 
 [01:35:34] Art Bell:  
-Yes, and that's the first thing the CDC always does, right? They they try to get it in a specific area and quickly,
+Yes, and that's the first thing the CDC always does, right? They try to get it in a specific area and quickly,
 
 [01:35:41] Ronald Klatz:  
 Yes,
@@ -1170,7 +1170,7 @@ The the the stem cells that you will recover from a placenta are at very early s
 Right?
 
 [01:47:18] Ronald Klatz:  
-And so they they have gone. There's several stages of development that stem cells go through from embryonic to final tissue.
+And so they have gone. There's several stages of development that stem cells go through from embryonic to final tissue.
 
 [01:47:26] Art Bell:  
 Embryonic is kind of like a blank slate stem cell. It has not yet become a heart or a liver or a brain stem cell, right?
@@ -1792,7 +1792,7 @@ And the question I have, based on everything that you've talked about tonight, i
 Good question.
 
 [02:31:15] Art Bell:  
-But potentially it is, I suppose, or it could be an accident. Yeah, that's we're asking that question. Has anybody? We we don't know. They're not telling us here. Has
+But potentially it is, I suppose, or it could be an accident. Yeah, that's we're asking that question. Has anybody? We don't know. They're not telling us here. Has
 
 [02:31:25] Caller 3 (Stephen):  
 There been anything in the news about?
@@ -2020,7 +2020,7 @@ Good morning.
 I'm calling from Columbus, Ohio, and my question is to the doctor: What can I do to protect my family and my children, specifically under the age of three, from a chemical or biological attack?
 
 [02:48:40] Ronald Klatz:  
-Oh boy. Well, that's a good question. Actually, it's a great question, but it would take someone who's more expert in in in NBC nuclear biological chemical than than I am. The you know the best thing you can do is keep your that I can give you my advice that I would give a patient is keep your immune system high. You know, do whatever you can to boost your immunity, and there are ways of doing that. But
+Oh boy. Well, that's a good question. Actually, it's a great question, but it would take someone who's more expert in NBC nuclear biological chemical than than I am. The you know the best thing you can do is keep your that I can give you my advice that I would give a patient is keep your immune system high. You know, do whatever you can to boost your immunity, and there are ways of doing that. But
 
 [02:49:08] Art Bell:  
 But but having said that, and I certainly agree with you, a strong immune system is probably the best defense. He's talking about an attack, something as horrible, for example, as Marburg. Might as well face it; it could happen.

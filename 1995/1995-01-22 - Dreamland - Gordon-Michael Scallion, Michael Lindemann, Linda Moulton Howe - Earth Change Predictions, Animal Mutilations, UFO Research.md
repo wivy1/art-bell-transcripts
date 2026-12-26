@@ -147,7 +147,7 @@ I think that the - I think the gift was given to all of us by our creator, and I
 When did you turn the corner from being frightened of it, which certainly would have been my reaction, to trying to mull over what was happening to you, to the point where you said, "Aha, I guess I've got a gift," and we're going to start using this positively? What? Where did you turn that corner?
 
 [00:13:34] Gordon-Michael Scallion:  
-I wish I could say that there was a point where I actually made that conscious decision, based on a whole bunch of, you know, rationale and just the good warm feelings. But what happened was that two men appeared at my door one day. I was living in a very secluded place. No one knew where I was, not even my family, and my family did not know until recently. In fact, after all these years of what I do, the only reason they knew it is because I was on national television, and then they they found out that way.
+I wish I could say that there was a point where I actually made that conscious decision, based on a whole bunch of, you know, rationale and just the good warm feelings. But what happened was that two men appeared at my door one day. I was living in a very secluded place. No one knew where I was, not even my family, and my family did not know until recently. In fact, after all these years of what I do, the only reason they knew it is because I was on national television, and then they found out that way.
 
 And so these two men came to the door, and they said they knew who I was. They knew about my experience. They knew about my losing my voice. There were things that I hadn't told anybody. And and one person said, "Look at my friend here is, is ill and he's dying," and he says, "And we don't know what to do about it. But we were told that you could," and I kept saying, "Well, who told you?" I said, "I, you know, how do you know this?" And I, and I said, "I can't do any of these things," and and after about probably a good half an hour of this kind of conversation going back and forth, the man finally said to me, he says, look at, he says, if you just hold on to his hand, he says, and just allow things to flow through you, he says, you'll be able to help him, and finally, I think he literally badgered me into it.
 
@@ -238,7 +238,7 @@ We just - yes, we have a staff that does that, and there are other other people 
 You mean '95? I would, I would - oh, '94. I see, accuracy on '94.
 
 [00:23:07] Gordon-Michael Scallion:  
-Yeah. What we do is we we publish in the month of February in our Earth Changes Report. We publish all of the hits and misses that we did. So if we say something, we publish it, and we say we were right or we were wrong on this. Right, and we're trying to establish that there's a pattern here or a track record.
+Yeah. What we do is we publish in the month of February in our Earth Changes Report. We publish all of the hits and misses that we did. So if we say something, we publish it, and we say we were right or we were wrong on this. Right, and we're trying to establish that there's a pattern here or a track record.
 
 [00:23:24] Art Bell:  
 Of course.
@@ -396,7 +396,7 @@ Yes, the you know right now there's nothing significant going on in the Indian O
 All right.
 
 [00:38:17] Gordon-Michael Scallion:  
-There's triggers that that there's like three triggers, and the triggers that I see are early February. We miss that. We we go to maybe the early summertime, like June, and if we miss that, then we look into December. Those are like three three potential windows for this sequence to happen.
+There's triggers that that there's like three triggers, and the triggers that I see are early February. We miss that. We go to maybe the early summertime, like June, and if we miss that, then we look into December. Those are like three three potential windows for this sequence to happen.
 
 [00:38:35] Art Bell:  
 Gordon, what's the range of damage? Can you tell us about that at all? The extent range.
@@ -741,7 +741,7 @@ It's a fabulous place. We're very pleased with our association with America Onli
 All of that has a place. All of it together in this environment, which has, for anyone involved with America Online, you can visit it for free, have a look around, join in the message board, look at our public library, have a look at our bookstore, all of that for the cost of the General America Online membership, which we all half a million and half people already there.
 
 [01:16:36] Art Bell:  
-Yeah, I think they they give people ten free hours, don't they?
+Yeah, I think they give people ten free hours, don't they?
 
 [01:16:38] Michael Lindemann:  
 Well, to start up, indeed you can look at you can join America Online for free for a month with ten free hours to have a look around. And then if you want to go further with ISCNI, as Linda mentioned, she is one of a number of well-known researchers offering courses, classes, special private study groups for people who become our members. And all of that information, I don't want to take you know the hour talking about this. I greatly appreciate your willingness to let me say this on the air.

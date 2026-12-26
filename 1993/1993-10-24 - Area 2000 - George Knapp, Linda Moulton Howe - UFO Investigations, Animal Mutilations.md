@@ -270,7 +270,7 @@ Is that still restricted airspace?
 It is restricted airspace. That the whole area, Area 51, Groom Lake, Papoose, very highly restricted.
 
 [00:32:57] Art Bell:  
-So they they took their chances then.
+So they took their chances then.
 
 [00:32:59] George Knapp:  
 Yeah, the Nellis pilots refer to it as the box because if you fly into that area, your butt is in trouble. Anyway, it's been difficult to prove that there was anything ever going on there. One of my sources who was out there was told there'd never been any programs at Papoose, and in fact that the dry lakebed was still so contaminated from radioactive tests years ago that nothing could go on there, which is just an absolute pack of baloney. There aren't that many hot spots still out at the Nevada test site, and I now have documentation to prove that.

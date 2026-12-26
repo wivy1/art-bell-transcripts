@@ -16,7 +16,7 @@ Well, yesterday time and today Nightline, yes.
 That's right.
 
 [00:00:39] Richard C. Hoagland:  
-So I I really want to extend a very sincere appreciation to Ted Koppel. I met with him a few years ago, and he said to me, "Dick, he says I can't believe any of this could be going on, meaning the stuff on Mars and on the Moon, without us being aware." I've been in this town 25 years, and someone would have leaked. He says, "Bring me some evidence." So tonight, his staff, his able staff, including my dear friend Keith Morgan, brought him the evidence. The NASA press conference held today at JPL at about 11 o'clock this morning, West Coast time, with a group of very excited scientists sitting there, all amazed at these stunning images which have come in now from Galileo, which passed in February 363 miles above the ice fields of Europa.
+So I really want to extend a very sincere appreciation to Ted Koppel. I met with him a few years ago, and he said to me, "Dick, he says I can't believe any of this could be going on, meaning the stuff on Mars and on the Moon, without us being aware." I've been in this town 25 years, and someone would have leaked. He says, "Bring me some evidence." So tonight, his staff, his able staff, including my dear friend Keith Morgan, brought him the evidence. The NASA press conference held today at JPL at about 11 o'clock this morning, West Coast time, with a group of very excited scientists sitting there, all amazed at these stunning images which have come in now from Galileo, which passed in February 363 miles above the ice fields of Europa.
 
 [00:01:22] Art Bell:  
 Richard, what in essence do they show?
@@ -88,7 +88,7 @@ So there's been a lot of hype around this for obvious reasons. I mean, if it rea
 Oh, thank you.
 
 [00:08:06] Richard C. Hoagland:  
-And it is it is what's fueling all of this the social, the consciousness, the change in in spiritual terms, the change in geophysical activity, what we're seeing in terms of the center of the solar system, the sun, all of this in this model is predicated on a rise and fall of this background hyperdimensional link to higher invisible state spaces, and we're on the increase and will be for centuries to come. So, as everyone has been saying, you know, fasten your seatbelt. It's going to be a very interesting, if somewhat bumpy, flight.
+And it is it is what's fueling all of this the social, the consciousness, the change in spiritual terms, the change in geophysical activity, what we're seeing in terms of the center of the solar system, the sun, all of this in this model is predicated on a rise and fall of this background hyperdimensional link to higher invisible state spaces, and we're on the increase and will be for centuries to come. So, as everyone has been saying, you know, fasten your seatbelt. It's going to be a very interesting, if somewhat bumpy, flight.
 
 [00:08:43] Art Bell:  
 All right, Richard. One last question: Is it possible that while they predicted it would hit us, and now they're saying it's going to miss us or is missing us? You know, it's a twenty-four hour event. So, could they still be wrong? Could there still be effects that we will feel in the next 24 hours?
@@ -247,7 +247,7 @@ That saw this video. I take it they took you in individually first, Whitley.
 Yes, that's correct. We each of us saw it individually, and then we saw it again together as a group.
 
 [00:16:52] Art Bell:  
-We'll get your impressions in depth here in in a few moments. René doesn't have a lot of time, so I'd kind of like to finish up with her. But I want you here, Whitley, so that you stop me if we are going down a wrong or incorrect path or say something wrong.
+We'll get your impressions in depth here in a few moments. René doesn't have a lot of time, so I'd kind of like to finish up with her. But I want you here, Whitley, so that you stop me if we are going down a wrong or incorrect path or say something wrong.
 
 [00:17:07] Whitley Strieber:  
 Okay.
@@ -403,7 +403,7 @@ Oh.
 And that is that some months ago, the Jeff Broadstreet, I think his name is, from Rocket Pictures, telephoned me and tried to get me to come out and view the video and give my comments about it. I was unable to do so for because of, I believe, time reasons. I'm.
 
 [00:26:05] Art Bell:  
-I I kind of remember you're telling me you were going to go to California to see this strange film
+I kind of remember you're telling me you were going to go to California to see this strange film
 
 [00:26:10] Whitley Strieber:  
 Video. Yes, and some others did, I believe, who are now going to be in the documentary that they that they have made. I followed their various attempts to, or heard stories of their various attempts to get a TV special organized around this film.
@@ -466,7 +466,7 @@ It's anything but a conductor.
 I know. It's a remarkable object. We've studied it twice, in fact, and looked at it quite carefully under a number of different instruments. And at the present time, there is absolutely no idea of why it might be a conductor. There's some thought that the cobbling on the surface of this of this object, which is when you look at it under the electron microscope, its surface has a very unusual structure, not very much like ordinary glass. And that something about the surface of the thing may make it a conductor, but what that would be, we just don't know. In any case, Long is a remarkable man because he's had this object taken out of him, and it has been studied and proved to be, at the moment at least, a true scientific anomaly. He's had extensive close encounter experiences.
 
 [00:29:31] Art Bell:  
-Can you relate, in in a nutshell, some of his experiences?
+Can you relate, in a nutshell, some of his experiences?
 
 [00:29:37] Whitley Strieber:  
 Well, I won't speak for Jesse. He could certainly speak, I think, very eloquently for himself.
@@ -487,7 +487,7 @@ So Jess is a remarkable case. Alice Leavy is also a remarkable case. Alice had a
 Oh.
 
 [00:30:39] Whitley Strieber:  
-And that implant was studied through the auspices of the National Institute for Discovery Sciences in in Las Vegas. The study was done at New Mexico Tech, and it was found to be a basically a little piece of iron clad in a complex group of minerals, and the iron was highly magnetized. It was considered by the material scientists who studied it to be essentially unremarkable. The problem was, what was it doing deep in this woman's calf muscle, and why was it that that it there was absolutely no scar or anything on the surface? The only evidence of the object was her awareness of her having been a close encounter witness or ductee.
+And that implant was studied through the auspices of the National Institute for Discovery Sciences in Las Vegas. The study was done at New Mexico Tech, and it was found to be a basically a little piece of iron clad in a complex group of minerals, and the iron was highly magnetized. It was considered by the material scientists who studied it to be essentially unremarkable. The problem was, what was it doing deep in this woman's calf muscle, and why was it that that it there was absolutely no scar or anything on the surface? The only evidence of the object was her awareness of her having been a close encounter witness or ductee.
 
 [00:31:30] Art Bell:  
 No scar where something entered.
@@ -532,7 +532,7 @@ And I, by the way, I briefly discussed with him the Alien autopsy film, and he s
 I think you ought to have Roger Leir on the show. I think he's fascinating.
 
 [00:33:58] Art Bell:  
-I I was afraid to get too many people on. I oh no, I mean
+I was afraid to get too many people on. I oh no, I mean
 
 [00:34:00] Whitley Strieber:  
 I think you should have him on on his own, just to talk about his experiences with implants.
@@ -694,7 +694,7 @@ So we know about actually two now, and of course, poor David Oates, who's lost h
 Correct. I spent about four hours today with David at the house, going over the remains. There's, I was hoping and looking for any type of evidence or testimony that it wasn't arson, and instead it just continued to show the factors that it was.
 
 [00:43:16] Art Bell:  
-Yes, and and there's something that I'm going to make public that I maybe I shouldn't, but I I should because it ties it all together. David's public presentations of reverse speech have mostly been celebrities and politicians and that sort of thing, dangerous as that might be, it's not generally known that David has done a great deal of work for the UFO community with reverse speech.
+Yes, and and there's something that I'm going to make public that I maybe I shouldn't, but I should because it ties it all together. David's public presentations of reverse speech have mostly been celebrities and politicians and that sort of thing, dangerous as that might be, it's not generally known that David has done a great deal of work for the UFO community with reverse speech.
 
 [00:43:43] Guy Kirkwood:  
 Yeah, he has some significant evidence to bring to bear, which he has not done because he doesn't feel it it's going to aid and abet his efforts.
@@ -727,7 +727,7 @@ A government within
 A government within that does not have access to the to to to the duly constituted authorities of the United States. And when it needs enforcement, it has to resort to the tactics of thugs.
 
 [00:46:59] Art Bell:  
-Well, I'm beginning to wonder if those involved in ufology generally should all. I I got a call from Barbie Taylor, who warned me about all of this today, and she said, "Take care, look out." Well,
+Well, I'm beginning to wonder if those involved in ufology generally should all. I got a call from Barbie Taylor, who warned me about all of this today, and she said, "Take care, look out." Well,
 
 [00:47:12] Whitley Strieber:  
 I'm you know I personally I've known for a long time, and my whole family has, that we're soldiers fighting in a war, and I can tell you right now that I expect to continue to fight until I can't. Period.
@@ -970,7 +970,7 @@ Well, it's very interesting that one of the things about the video that was comp
 Oh,
 
 [01:05:15] Whitley Strieber:  
-And begin to wipe its mouth with a with a little cloth, handling it in a in a not very sensitive manner. I I think they handle it like they might a dangerous animal. They certainly don't handle it as we would handle another human being at all. Oh, God! And one of the things that was so distressing to me was the whole situation seemed so brutal. And I thought to myself, this because of these these thugs in this cover up. If this is real, this video is real. This is the face that mankind is turning to this other world, and I was deeply shamed by what I saw, hoping that it was a hoax.
+And begin to wipe its mouth with a with a little cloth, handling it in a in a not very sensitive manner. I think they handle it like they might a dangerous animal. They certainly don't handle it as we would handle another human being at all. Oh, God! And one of the things that was so distressing to me was the whole situation seemed so brutal. And I thought to myself, this because of these these thugs in this cover up. If this is real, this video is real. This is the face that mankind is turning to this other world, and I was deeply shamed by what I saw, hoping that it was a hoax.
 
 [01:06:07] Art Bell:  
 And you, you, would you think that'll be okay? I know. Then they had you watch it as a group.
@@ -988,7 +988,7 @@ I can't speak for the others. I don't think the others had as strong an emotiona
 Oh, don't we
 
 [01:06:49] Whitley Strieber:  
-Know it? Don't we all know it? And very convincing fakes. And I, however, I do think that that this is a that there's some things about this. I I think in on the whole, I was probably more convinced than the others were by this. I wouldn't say that I was convinced it was real, but I I was convinced that it deserves a serious look.
+Know it? Don't we all know it? And very convincing fakes. And I, however, I do think that that this is a that there's some things about this. I think in on the whole, I was probably more convinced than the others were by this. I wouldn't say that I was convinced it was real, but I I was convinced that it deserves a serious look.
 
 [01:07:12] Art Bell:  
 All right, there is a designation at the bottom of the still photograph I've got. It says DNI forward slash twenty seven zero four forward slash colon zero one colon zero five colon twenty one. DNI. Any idea what that means?

@@ -1680,7 +1680,7 @@ And last Tuesday, I believe it was Tuesday night, you had the lady on from Phoen
 Oh yes.
 
 [01:47:51] Caller 25 (Kathy):  
-Well, that morning at 5:30, I was watching headline news, and I just had to laugh because, well, they they said two things, and I haven't heard you mention them yet. So the first one was that Clinton is starting two new rounds of base closures. He's cutting our that National Guard in half. I'm nervous. Sorry. And he is lowering our armed forces by at least fifty-four thousand troops.
+Well, that morning at 5:30, I was watching headline news, and I just had to laugh because, well, they said two things, and I haven't heard you mention them yet. So the first one was that Clinton is starting two new rounds of base closures. He's cutting our that National Guard in half. I'm nervous. Sorry. And he is lowering our armed forces by at least fifty-four thousand troops.
 
 [01:48:19] Art Bell:  
 Right.
@@ -2154,7 +2154,7 @@ Kidnapped.
 Yes.
 
 [02:01:25] Caller 30:  
-Who knows? You know, we didn't know, and so I was leaning over the table at the laundromat waiting for my clothes, and I said, " God, where is Laura Kate?" And I, I seen the exact place where, and I described. I had a pen, pen and paper, and I I wrote it and I drew it down and I wrote my little details. A cupboard, it wasn't a concrete cupboard. It was a steel cupboard.
+Who knows? You know, we didn't know, and so I was leaning over the table at the laundromat waiting for my clothes, and I said, " God, where is Laura Kate?" And I, I seen the exact place where, and I described. I had a pen, pen and paper, and I wrote it and I drew it down and I wrote my little details. A cupboard, it wasn't a concrete cupboard. It was a steel cupboard.
 
 [02:01:50] Art Bell:  
 You mean you had a psychic vision?
@@ -2247,7 +2247,7 @@ I'm so surprised you answered my call. I've been listening to you for quite a lo
 Rhode Island, all right.
 
 [02:07:51] Caller 31 (Goddess Irina):  
-My name is Goddess Irina. I I sent you a lot of mail in the past two or three.
+My name is Goddess Irina. I sent you a lot of mail in the past two or three.
 
 [02:07:56] Art Bell:  
 Your name is Goddess. I oh
@@ -2457,7 +2457,7 @@ And so the one sister got mad at the other sister, you know, and called up and s
 Well, that's where the FBI would get involved. Yes.
 
 [02:20:56] Caller 35:  
-That's right. But she said magic words, and they they arrested my mom and put her in jail. And the court went. The case went to the Supreme Court in the state of Rhode Island.
+That's right. But she said magic words, and they arrested my mom and put her in jail. And the court went. The case went to the Supreme Court in the state of Rhode Island.
 
 [02:21:06] Art Bell:  
 Wow.

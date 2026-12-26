@@ -771,7 +771,7 @@ It's absolutely doesn't make any any conscious sense.
 And it lends credibility to the idea that, in fact, they know damn well what's there and has been there for a long time and been here for a long time, and they don't want the information out yet.
 
 [01:19:58] Robert Ghost Wolf:  
-Well, it's sort of the same thing that's going on with the moon, isn't it? Yeah. They they know what's going on in the moon. They've got the undeniable photographs of it, and some of those photographs were even published in early issues of Life magazine, which you now cannot get any longer, and the photographs are now unattainable and unavailable. And if you write to them for copies of the negatives or the photographs, they're just simply not there. Sort of like when you pull up on your net site, 404 Not Found.
+Well, it's sort of the same thing that's going on with the moon, isn't it? Yeah. They know what's going on in the moon. They've got the undeniable photographs of it, and some of those photographs were even published in early issues of Life magazine, which you now cannot get any longer, and the photographs are now unattainable and unavailable. And if you write to them for copies of the negatives or the photographs, they're just simply not there. Sort of like when you pull up on your net site, 404 Not Found.
 
 [01:20:26] Art Bell:  
 Yeah.
@@ -905,7 +905,7 @@ The energy that comes off them is quite incredible. They seem to have very stron
 Right.
 
 [01:38:19] Robert Ghost Wolf:  
-So they they took a little piece and I believe that they brought it to down to Washington University. For some reason, a lot of things go to Washington State University.
+So they took a little piece and I believe that they brought it to down to Washington University. For some reason, a lot of things go to Washington State University.
 
 And when they tested it, they came back and they said, well, they're at least ten thousand years old. They could be older. And the Hopi basically looked at them and said, we know that. I think if people are welcome to do that kind of research with this, but what they have to be prepared for is what if they find out that it is. It's sort of like if they find out that in Cydonia this is really an ancient city that absolutely reflects the pyramids of Giza. What? I mean, if they're not letting us know the truth about that, maybe that's why a lot of this has been covered up.
 
@@ -2372,7 +2372,7 @@ Yeah, it it was phenomenal. Here in in Arizona, in the Valley of the Sun, there 
 A little.
 
 [04:40:46] Caller 23 (Carol):  
-An old myth that I have heard for years, and I I don't know how true it is or or anything about because very little is known about the people because they just disappeared, you know. Mhm. And one of the things that the old myths are is that they went to the top of the superstitions superstition mountains, which are just east of the valley,
+An old myth that I have heard for years, and I don't know how true it is or or anything about because very little is known about the people because they just disappeared, you know. Mhm. And one of the things that the old myths are is that they went to the top of the superstitions superstition mountains, which are just east of the valley,
 
 [04:41:09] Robert Ghost Wolf:  
 Right?
@@ -2509,7 +2509,7 @@ Wow!
 And that they had said that she was a witch. What kind of you know what what what explanation for that?
 
 [04:48:02] Art Bell:  
-Well, we've got a lot of coyotes out here, and they they stay as far away from people as they can. Where I am, anyway,
+Well, we've got a lot of coyotes out here, and they stay as far away from people as they can. Where I am, anyway,
 
 [04:48:08] Robert Ghost Wolf:  
 Coyotes are basically very shy, and they're very they use cleverness. They're not aggressive whatsoever. There was a report about a coyote biting a child about a week ago in in the Phoenix area, and it was it was a situation where most likely the animal was cornered and provoked.
@@ -2554,7 +2554,7 @@ Yeah.
 Ah, Bill.
 
 [04:49:36] Caller 27 (Bill):  
-I really appreciate your show. Thank you. And I I believe your name is Wolf. Ghost Wolf. Ghost Wolf.
+I really appreciate your show. Thank you. And I believe your name is Wolf. Ghost Wolf. Ghost Wolf.
 
 [04:49:43] Robert Ghost Wolf:  
 Yes.

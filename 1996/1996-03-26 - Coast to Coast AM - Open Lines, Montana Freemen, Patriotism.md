@@ -572,7 +572,7 @@ Yes.
 And about the quickening, could it have anything to do with the rotation of the Earth? Maybe they're concerned about that.
 
 [00:53:28] Art Bell:  
-There are people who have said that dams actually have affected either in speeding up or slowing down the rotation of Earth. And I don't know whether that could be way behind what they're doing. I don't think so. I rather accept the explanation we've been given. That is, that they want to renew the silt and the natural course of events in in the Grand Canyon. It it makes sense.
+There are people who have said that dams actually have affected either in speeding up or slowing down the rotation of Earth. And I don't know whether that could be way behind what they're doing. I don't think so. I rather accept the explanation we've been given. That is, that they want to renew the silt and the natural course of events in the Grand Canyon. It it makes sense.
 
 [00:53:57] Caller 8 (John):  
 Yeah, I guess you're right. I don't know with the quickening and everything else. I just started putting two and two together on the way to work tonight. Thought I'd call.
@@ -676,7 +676,7 @@ No, I don't think so. Oh. They call themselves Freemen.
 Oh.
 
 [01:00:19] Art Bell:  
-Which I thought actually we we all were more or less, but. Well,
+Which I thought actually we all were more or less, but. Well,
 
 [01:00:22] Caller 10 (Tim):  
 I guess what I want to make a comment about is, well, I used to be in the navy.
@@ -1037,7 +1037,7 @@ That were planning to do something about the Freemen movement here.
 Right.
 
 [01:22:45] Caller 15:  
-Or excuse me, not about the movement, but about about the situation up in Jordan. We do. We were given information from the FBI, and at the last moment, they they stepped in and took over the operation. From our intelligence, there is definitely women and children up on that ranch up there.
+Or excuse me, not about the movement, but about about the situation up in Jordan. We do. We were given information from the FBI, and at the last moment, they stepped in and took over the operation. From our intelligence, there is definitely women and children up on that ranch up there.
 
 [01:23:07] Art Bell:  
 So I have heard, yes.
@@ -1079,7 +1079,7 @@ That's not in the papers up here.
 Matter of fact, quite the opposite. I understand that this group actually issued an arrest warrant or something for the head of the Montana militia.
 
 [01:26:11] Caller 15:  
-I have I have heard that too. I couldn't I couldn't give you any type of an official on that, but we we have freemen that are in this county, and we have members of the militia, and we've never had a problem with the militia members. It seems more with the freemen that that think the local law enforcement has no type of authority over them, and that seems to be the main problem that that we have in this county around Bozeman, Montana.
+I have I have heard that too. I couldn't I couldn't give you any type of an official on that, but we have freemen that are in this county, and we have members of the militia, and we've never had a problem with the militia members. It seems more with the freemen that that think the local law enforcement has no type of authority over them, and that seems to be the main problem that that we have in this county around Bozeman, Montana.
 
 [01:26:37] Art Bell:  
 If you were in charge of having to deal with this, would you take the attitude of just sort of, in effect, surrounding them, or or having a standoff and just waiting till hell freezes over, if necessary, so that it can end peacefully, or how would you handle it?
@@ -1127,7 +1127,7 @@ And that's the way they do it. They'd also done money orders, fake money orders.
 Yes. Yes.
 
 [01:32:04] Caller 16 (Anson):  
-So it's not. This is by they are the guy was halfway right. They they did have some liens against people, but that has nothing to do with their checks or money orders.
+So it's not. This is by they are the guy was halfway right. They did have some liens against people, but that has nothing to do with their checks or money orders.
 
 [01:32:12] Art Bell:  
 All right. Thank you very much for that clarification. and that too is what I had understood from the wire services. Now, granted, the wire services can frequently get it wrong, and they might have it wrong. But a lot of what I see here is, or or should be, the subject of genuine interest by law enforcement. I guess what I'm trying to say here is, please pick your causes carefully, and before you jump, understand what you're jumping on, because I get a lot of fax traffic, and a lot. I know what's going on out there. Believe me, I know. I'm in touch. I get faxed by a lot of these groups, and I I know what's going on. There's a lot of talk of the army moving in, and as far as I can see, that's baloney. There's a lot of talk about moving in and crushing the group. So far, there's been none of that. In fact, frankly, if you want to know the truth, I think that law enforcement is bending over backwards, maybe even too far, because of what occurred at Waco. Maybe even too far. In other words, I really am on the side of law enforcement, and I think they're a little gun shy. You'll excuse the phrase, I hope, at the moment, and there needs to be law enforcement in this country. You cannot just declare yourself to be a sovereign area within a sovereign state within a sovereign country. You just can't do that. And if you have disagreements with the American government, which they obviously do, there are prescribed methods of redress. Really, there are. I know that a lot of frustrated anti-government types say, "Well, it doesn't do any good." Yes, it does. You can fight if that's what you want to do. We have one of the very few systems on the whole face of the globe. You doubt that? Travel a little bit. That allows you all these avenues of redress, And it is not time to give up on that wonderfully now two centuries old system that does work. Cumbersome, yes, but it does work. East of the Rockies, you're on. Whoops, would have been on the air. West of the Rockies, you're on the air. Hello.
@@ -1205,7 +1205,7 @@ Yeah. well, we are the guys who pick the people in power.
 No, not really. If we were people to pick, no,
 
 [01:36:06] Art Bell:  
-Really, sir, really, we we are, we are, we we vote the people in and out.
+Really, sir, really, we we are, we are, we vote the people in and out.
 
 [01:36:11] Caller 18 (Wayne):  
 The good old boy system votes the people in and out.
@@ -1857,7 +1857,7 @@ Yeah.
 And Bob, I don't want your last name. You're calling from Chico.
 
 [02:10:57] Caller 24 (Bob):  
-Yeah, I'm with the Sovereign Patriot Group. They they know us here quite well.
+Yeah, I'm with the Sovereign Patriot Group. They know us here quite well.
 
 [02:11:00] Art Bell:  
 I know you quite well too, and I will affirm for the audience that I have received, though not read, because they're too long. Bob, I've received many faxes from you, and you are the genuine article. And you you regard yourself as part of a sovereign patriot group.
@@ -2028,10 +2028,10 @@ Are not.
 We will make our own money. We will, you know, we will do what we want. you know, there's there's nobody that that they answer to. Okay. Other than themselves.
 
 [02:15:13] Caller 24 (Bob):  
-Let's take your case there. They they make their own money. Correct.
+Let's take your case there. They make their own money. Correct.
 
 [02:15:18] Caller 25 (Jim):  
-From what I hear, well, I don't. You know, they they pass something out, some negotiable instrument that somehow people accept as being worth something, and it turns out to be worthless.
+From what I hear, well, I don't. You know, they pass something out, some negotiable instrument that somehow people accept as being worth something, and it turns out to be worthless.
 
 [02:15:30] Caller 24 (Bob):  
 And

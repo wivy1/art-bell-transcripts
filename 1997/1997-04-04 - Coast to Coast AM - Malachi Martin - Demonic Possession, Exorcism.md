@@ -137,7 +137,7 @@ Never. Never. Not a doubt. A great joy, great enthusiasm, great happiness, and g
 So by that time, you knew that you could. You absolutely knew that you could devote your entire life, as you were about to vow to do.
 
 [00:13:34] Malachi Martin:  
-That's right. That's right. And they they bred into you something else, which only started then, and it took years to achieve. And we used to call it indifference. It meant this that all right, we all have inclinations, sensual and sexual, and intellectual and social. We're attracted by this and repelled by that. But you must cultivate. You must come to the point that you are not attracted in such a way that it commands your attention and your devotion. You must be indifferent. And sure, if you lose your parents in in in death, everybody is sorrow sorry, and so are you. But it does not destroy your devotion. It doesn't stop you working. You get up in the morning. You have a bad headache. You still go to work. You see a very beautiful woman. You acknowledge her beauty, but you're not attracted to it lasciviously, or merely with desire to be with her. And similarly with food and drink and everything pleasant and nice was to be used with that indifference that you're not finally under the control of anything that attracts the senses or the mind.
+That's right. That's right. And they bred into you something else, which only started then, and it took years to achieve. And we used to call it indifference. It meant this that all right, we all have inclinations, sensual and sexual, and intellectual and social. We're attracted by this and repelled by that. But you must cultivate. You must come to the point that you are not attracted in such a way that it commands your attention and your devotion. You must be indifferent. And sure, if you lose your parents in death, everybody is sorrow sorry, and so are you. But it does not destroy your devotion. It doesn't stop you working. You get up in the morning. You have a bad headache. You still go to work. You see a very beautiful woman. You acknowledge her beauty, but you're not attracted to it lasciviously, or merely with desire to be with her. And similarly with food and drink and everything pleasant and nice was to be used with that indifference that you're not finally under the control of anything that attracts the senses or the mind.
 
 [00:14:45] Art Bell:  
 Well, that's I. I'm sorry. I'm not big enough. I guess I can't even conceive of that. How one can get to the point where one can look at a beautiful woman and not, as a man, as as a as a man, a human be affected?
@@ -281,13 +281,13 @@ Yes, you're asking me that.
 Yes, sir.
 
 [00:27:47] Malachi Martin:  
-Yes, I have. Did occur there. In fact, that exorcism was the landmark exorcism in America, and it's been published in in a repertorial form by a man called Thomas Allen, published by Doubleday a couple of years ago, and it's a harrowing story. It's a harrowing story because for I think was two years,
+Yes, I have. Did occur there. In fact, that exorcism was the landmark exorcism in America, and it's been published in a repertorial form by a man called Thomas Allen, published by Doubleday a couple of years ago, and it's a harrowing story. It's a harrowing story because for I think was two years,
 
 [00:28:10] Art Bell:  
 Yes,
 
 [00:28:11] Malachi Martin:  
-Are over. These two Jesuit priests, unknown to their confreres, their brethren in the same house, had to pursue this gruesome and awesome task of liberating a young man who was liberated completely, and they brethren, their colleagues, never knew anything about it. They just knew these two men were on special assignment. And the only sign the community had was at the very end, when it was all over. Jesuits at that time used to recite prayers at night, mainly the litany of the saints. And that night, when they finally staggered home for the night prayers and it was all over, inside in the chapel, the community chapel, where they were praying, there was a sudden, light, sudden vision of Michael the Archangel in triumph. Momentary, everybody saw it, and the actual authors, the people who participated in that exodus said that their colleagues were all philosophers, men plunged in in philosophic thought and scientific research. Looked up and saw this magnificent spectacle and couldn't make out what it all meant because they had you know nothing about they had known nothing about what was going on.
+Are over. These two Jesuit priests, unknown to their confreres, their brethren in the same house, had to pursue this gruesome and awesome task of liberating a young man who was liberated completely, and they brethren, their colleagues, never knew anything about it. They just knew these two men were on special assignment. And the only sign the community had was at the very end, when it was all over. Jesuits at that time used to recite prayers at night, mainly the litany of the saints. And that night, when they finally staggered home for the night prayers and it was all over, inside in the chapel, the community chapel, where they were praying, there was a sudden, light, sudden vision of Michael the Archangel in triumph. Momentary, everybody saw it, and the actual authors, the people who participated in that exodus said that their colleagues were all philosophers, men plunged in philosophic thought and scientific research. Looked up and saw this magnificent spectacle and couldn't make out what it all meant because they had you know nothing about they had known nothing about what was going on.
 
 [00:29:34] Art Bell:  
 In you know the movie I saw the movie, of course, like everybody else did. Yes,
@@ -566,7 +566,7 @@ Yes,
 Parents, of lovers, love of your country, but the desecration of human love, and it, it, they, they, if only some people could realize how contemptuous the demon is of our human love making, whether it's parents and our lovers or whatever married people.
 
 [00:51:53] Art Bell:  
-Well, in in most depictions on the silver screen of contempt for love, they they as there was in The Exorcist, there there's just horribly degrading demonstrations of physical disregard for the human sexual act or sexuality. Period.
+Well, in most depictions on the silver screen of contempt for love, they they as there was in The Exorcist, there there's just horribly degrading demonstrations of physical disregard for the human sexual act or sexuality. Period.
 
 [00:52:14] Malachi Martin:  
 That's right. That's right.
@@ -692,13 +692,13 @@ And very evil. I mean, even the sense that he wants you dead. You have this. You
 Unfortunately, nearly on a daily basis. All right.
 
 [00:59:23] Malachi Martin:  
-Well, and so have I in the last 76 years. That and you finally got to get away and talk to your friends and clean your mind out and get back peace and quiet because they've invaded you. You see, anybody you talk to, anybody you talk to or touch in this life, they modify you morally. Yes. What does that mean? It means they have some influence on your will and your mind. And people often say, "Give me a drink. I want to get rid of all this garbage collected from talking to that man or that woman." You know, it's a common human experience that we we modify each other by our language. That's why you say about certain people. No, I don't want to meet him. I don't want to meet her. You know, I don't know why. I just don't like him.
+Well, and so have I in the last 76 years. That and you finally got to get away and talk to your friends and clean your mind out and get back peace and quiet because they've invaded you. You see, anybody you talk to, anybody you talk to or touch in this life, they modify you morally. Yes. What does that mean? It means they have some influence on your will and your mind. And people often say, "Give me a drink. I want to get rid of all this garbage collected from talking to that man or that woman." You know, it's a common human experience that we modify each other by our language. That's why you say about certain people. No, I don't want to meet him. I don't want to meet her. You know, I don't know why. I just don't like him.
 
 [01:00:05] Art Bell:  
 During the course of an exorcism of the kind you talked about, is it is it directly encountering this evil demon, or is it half that and half psychology and half sort of a brainwashing of the victim of this evil entity? Or how do you approach it?
 
 [01:00:26] Malachi Martin:  
-The essence is this: you are the possessing demon. I make you give me your name. I am now going to command you to get out. And the battle, the squabble, the fight, the struggle, is precisely in getting it to relinquish its hold. and to go. That's it's confrontation. And I often hear about people doing exorcism in the sense that they they say healing prayers over somebody, and they pray a whole group of people with hands joined around somebody who's behaving in a way that suggests demonic obsession or possession. That's fine. I have nothing against prayer, healing prayer, healing prayers, a great idea. But an exorcism is a confrontation. It's a confrontation between the exorcist and the possessing demon.
+The essence is this: you are the possessing demon. I make you give me your name. I am now going to command you to get out. And the battle, the squabble, the fight, the struggle, is precisely in getting it to relinquish its hold. and to go. That's it's confrontation. And I often hear about people doing exorcism in the sense that they say healing prayers over somebody, and they pray a whole group of people with hands joined around somebody who's behaving in a way that suggests demonic obsession or possession. That's fine. I have nothing against prayer, healing prayer, healing prayers, a great idea. But an exorcism is a confrontation. It's a confrontation between the exorcist and the possessing demon.
 
 [01:01:17] Art Bell:  
 And this confrontation went on for a year and a half.
@@ -1040,7 +1040,7 @@ Ah, I know.
 But they have not done that. What I want to assure them is that the very tendency they have, the horror they have, the repulsion they experience comes from the Lord Jesus, because it doesn't come from Satan.
 
 [01:30:05] Art Bell:  
-All right, Father. Many, many people want me to ask you about this. In in your previous appearance on this program,
+All right, Father. Many, many people want me to ask you about this. In your previous appearance on this program,
 
 [01:30:10] Malachi Martin:  
 Yes,
@@ -1199,7 +1199,7 @@ Of course, totally separate, and they should be. They should have their own bail
 Then why, Father, is the church trying so desperately to do so?
 
 [01:42:32] Malachi Martin:  
-Because they have failed to act spiritually. That's why, because they failed in education, and they failed in in the quality of their clergy.
+Because they have failed to act spiritually. That's why, because they failed in education, and they failed in the quality of their clergy.
 
 [01:42:41] Art Bell:  
 So the church then itself has become political.
@@ -1427,7 +1427,7 @@ There is this connection between her and me.
 She just knows.
 
 [02:17:30] Malachi Martin:  
-She just knows, and mothers have it sometimes for their children, and fathers for their wives, and people related by blood. But there are there are further gifts, though. There are other gifts, as telekinesis, and there's also some people have a participation in a gift which they they can develop, unfortunately, of affecting physically at a distance. And we sometimes we put that as a curse.
+She just knows, and mothers have it sometimes for their children, and fathers for their wives, and people related by blood. But there are there are further gifts, though. There are other gifts, as telekinesis, and there's also some people have a participation in a gift which they can develop, unfortunately, of affecting physically at a distance. And we sometimes we put that as a curse.
 
 [02:17:58] Art Bell:  
 So this middle area is is is neither good nor evil, but perhaps has most things both.
@@ -1775,7 +1775,7 @@ Oh,
 Oh,
 
 [02:35:01] Malachi Martin:  
-Oh, the Fatima secret. Yes, yes, the Fatima secret is something that was written down by the person who received the secret information back in the 1930s, And the twenties, and the person who wrote it down is still alive. Her name is Lucia, and she's a nun in in in Spain, in Coimbra. She's a Carmelite nun, and it's called the Third Secret. And it was sent over to the Pope, and according to the instructions that Lucia got, Sister Lucia got from the Blessed Virgin Mary, she says and claims, and we all accept it. It was the Pope of 1960 who was supposed to reveal the secret and do and follow out the instructions, do what it said. The Pope of 1960 was the Good Pope John, the 23rd. He refused to do that. He refused to obey Our Lady. He refused the mandate of heaven. He refused to publish the secrets, and he refused to do what it said. And consequently, consequently, we're in trouble. That's roughly the third secret. Now, what's the third secret? It's rather a dire document, ma'am. It's not pleasant reading at all. I'm under oath not to reveal the actual details of it because I read it.
+Oh, the Fatima secret. Yes, yes, the Fatima secret is something that was written down by the person who received the secret information back in the 1930s, And the twenties, and the person who wrote it down is still alive. Her name is Lucia, and she's a nun in Spain, in Coimbra. She's a Carmelite nun, and it's called the Third Secret. And it was sent over to the Pope, and according to the instructions that Lucia got, Sister Lucia got from the Blessed Virgin Mary, she says and claims, and we all accept it. It was the Pope of 1960 who was supposed to reveal the secret and do and follow out the instructions, do what it said. The Pope of 1960 was the Good Pope John, the 23rd. He refused to do that. He refused to obey Our Lady. He refused the mandate of heaven. He refused to publish the secrets, and he refused to do what it said. And consequently, consequently, we're in trouble. That's roughly the third secret. Now, what's the third secret? It's rather a dire document, ma'am. It's not pleasant reading at all. I'm under oath not to reveal the actual details of it because I read it.
 
 [02:36:30] Art Bell:  
 You read it.

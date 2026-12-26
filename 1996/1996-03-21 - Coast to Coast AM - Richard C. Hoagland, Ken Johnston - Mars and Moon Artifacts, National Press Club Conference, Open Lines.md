@@ -190,7 +190,7 @@ And and you know that the major crime is not the crime; it's always the cover up
 Sure.
 
 [00:17:06] Richard C. Hoagland:  
-So this looks like plausible deniability because at any point that we get in the process and find real data, someone can always say, oh, they ran out of ink, or oh, they they had somebody in from a temp office who filed it wrong that day. You can never pin them for the mistake.
+So this looks like plausible deniability because at any point that we get in the process and find real data, someone can always say, oh, they ran out of ink, or oh, they had somebody in from a temp office who filed it wrong that day. You can never pin them for the mistake.
 
 [00:17:21] Art Bell:  
 All right, Richard. Very quickly, I've got to ask you about this. A number of people said that the reason C-SPAN did not cover was because you had refused to give them a list of who was going to be there.
@@ -202,7 +202,7 @@ Well, we have held two press conferences before at the National Press Club on th
 Yes.
 
 [00:18:01] Richard C. Hoagland:  
-So and we had a hundred show up. All right. We had a hundred show up this time. We had eighteen cameras. You know, and we specifically did not reveal Ken's name or Marvin Czarnik's name or the other participants, to simply protect them from undue pressure prior to laying out the data. The fact that everybody else showed up and didn't, you know, claim that we hadn't revealed their names and that we had a track record of providing a good news story. We had promised them, you know, responsible people formerly with NASA. You know, we we did go to the extent of saying that we did go to the extent of saying it was specifically in terms of photographs that were going to be discussed from inside NASA and what was on them. The idea that you don't provide a name. I mean, in Washington, sources are commonly withheld until the last minute at a press conference. This is not unusual at all. Sure. That, frankly, is an excuse that will not stand the light of day.
+So and we had a hundred show up. All right. We had a hundred show up this time. We had eighteen cameras. You know, and we specifically did not reveal Ken's name or Marvin Czarnik's name or the other participants, to simply protect them from undue pressure prior to laying out the data. The fact that everybody else showed up and didn't, you know, claim that we hadn't revealed their names and that we had a track record of providing a good news story. We had promised them, you know, responsible people formerly with NASA. You know, we did go to the extent of saying that we did go to the extent of saying it was specifically in terms of photographs that were going to be discussed from inside NASA and what was on them. The idea that you don't provide a name. I mean, in Washington, sources are commonly withheld until the last minute at a press conference. This is not unusual at all. Sure. That, frankly, is an excuse that will not stand the light of day.
 
 [00:18:56] Art Bell:  
 All right. Well, I had to run it by you, Ken. You've looked at these photographs. Do you see the same anomalies? Do you see the same things that Richard C. Hoagland sees?
@@ -238,7 +238,7 @@ Well, the answer I just gave is no. I really didn't have a chance to pay that mu
 Hiding in plain sight.
 
 [00:24:46] Richard C. Hoagland:  
-Absolutely. All right. This is very important because a lot of people don't understand. They almost say, " Look, Hoagland, if you're right, you know this stuff should be like New York City. Everybody should have seen it. You can't be right because all of NASA can't be in on the conspiracy. You know, you have to be out, out to lunch.” And what Ken has just described is a crucial piece of information and perspective. We we tend to see in life what we expect to see.
+Absolutely. All right. This is very important because a lot of people don't understand. They almost say, " Look, Hoagland, if you're right, you know this stuff should be like New York City. Everybody should have seen it. You can't be right because all of NASA can't be in on the conspiracy. You know, you have to be out, out to lunch.” And what Ken has just described is a crucial piece of information and perspective. We tend to see in life what we expect to see.
 
 [00:25:16] Art Bell:  
 That's right.
@@ -883,7 +883,7 @@ Former ambassador to the UN, running for president,
 Yes,
 
 [01:16:18] Richard C. Hoagland:  
-He was in the debate in in Dallas with Pat Buchanan and Steve Forbes, I believe,
+He was in the debate in Dallas with Pat Buchanan and Steve Forbes, I believe,
 
 [01:16:23] Art Bell:  
 Correct.
@@ -2270,7 +2270,7 @@ And
 Sir, you got to think about it this way: we haven't learned anything. Right. I mean, if if Shannen Doherty handed me an apple, I'd eat. Right. Be all over, all over again.
 
 [02:54:55] Caller 22 (Brian):  
-Well, it's like: have you seen Star Trek? It was a episode a while back, and they got into a time continuing. You know, they they went through there and they had a they wrecked into another spaceship, and they had to do it over and over and over and over again, and they died each time.
+Well, it's like: have you seen Star Trek? It was a episode a while back, and they got into a time continuing. You know, they went through there and they had a they wrecked into another spaceship, and they had to do it over and over and over and over again, and they died each time.
 
 [02:55:12] Art Bell:  
 Uh huh.
@@ -2564,7 +2564,7 @@ Do you know the difference between the DNA and mortals and the DNA and immortals
 About the difference between smooth glass and the surface of the moon.
 
 [03:09:36] Caller 27 (Elizabeth):  
-That's pretty good. So, immortals, actually, it's kind of true. Immortals, the DNA chains shorten with aging. The DNA chains in tumors, which are immortal, of course, always remember to correctly finish off their amino acid helices. You know, in other words, they they complete their chains with each cell division. While as people, human beings, mortal animals age, they they kind of forget to finish off those chains. And I was thinking about that woman in France to tie it back to bad news. You know, the one who's going on 121.
+That's pretty good. So, immortals, actually, it's kind of true. Immortals, the DNA chains shorten with aging. The DNA chains in tumors, which are immortal, of course, always remember to correctly finish off their amino acid helices. You know, in other words, they complete their chains with each cell division. While as people, human beings, mortal animals age, they kind of forget to finish off those chains. And I was thinking about that woman in France to tie it back to bad news. You know, the one who's going on 121.
 
 [03:10:09] Art Bell:  
 Ah, yes.

@@ -101,7 +101,7 @@ That's correct. In fact, the September 12th, 1994 edition of Time magazine actua
 So, medical science is somewhat still in the dark as to why it can flip-flop. For instance, a virus can become- a bacteria can become contaminated with a virus, and they can flip-flop back and forth between the two. So, medical science says one time they'll call it a virus, the next time they'll call it a bacteria, and then it might be a bacteria infected with a virus. And that's the reason for these mutations, as you stated a moment ago. They aren't really quite sure if this is one of the viruses, the Ebola viruses that they've ever seen before.
 
 [00:15:08] Art Bell:  
-Well, you would think, Lindsey. My observation was that they they haven't said it's Ebola this or that, and they have named all of these viruses. So without they're using the name, even the CDC, to me that says it's a new strain. I don't know. I'm just a commoner here. Well,
+Well, you would think, Lindsey. My observation was that they haven't said it's Ebola this or that, and they have named all of these viruses. So without they're using the name, even the CDC, to me that says it's a new strain. I don't know. I'm just a commoner here. Well,
 
 [00:15:24] Lindsey Williams:  
 Now, this morning, Thursday, May the 11th, 1995, USA Today, in that nice little box they're putting down in the right-hand corner, they say, quote, "The mysterious and deadly Ebola virus has been found in blood samples taken from desperately ill people in Kikwit, Zaire," and it goes on to say that the Center for Disease Control has officially, as of this morning, Mr. Ralph Henderson, World Health Organization, and the Center for Disease Control, actually confirmed this morning that it is Ebola.
@@ -115,7 +115,7 @@ With Barry Young?
 Yes. In fact, Barry Young asked me to be on his show this morning, and it was amazing. People are scared.
 
 [00:16:37] Art Bell:  
-Yes, I know, and I want to keep it in perspective. So, toward that end, let me try a little bit of that, Lindsey. This is just me speculating. It is now spread, according to NBC, to three other towns in in the area. That's what NBC said. So, in other words, it really is at the moment spreading. But if it were airborne, and that's that's the real, that's when it becomes the real apocalypse bug. I think
+Yes, I know, and I want to keep it in perspective. So, toward that end, let me try a little bit of that, Lindsey. This is just me speculating. It is now spread, according to NBC, to three other towns in the area. That's what NBC said. So, in other words, it really is at the moment spreading. But if it were airborne, and that's that's the real, that's when it becomes the real apocalypse bug. I think
 
 [00:17:07] Lindsey Williams:  
 It is.
@@ -412,7 +412,7 @@ Well, let us begin with what you think the percentage of fatality would be if it
 Oh, it was in the book, The Hot Zone. In fact, there again, I go back to the fact that this book was written as fact. He did the best he could in medical research.
 
 [00:38:46] Art Bell:  
-In other words, listen to me for a sec, Lindsey. In other words, there, they're seeing a 90% fatality rate. Clearly, the immune systems of the people in Zaire with poor nutrition, poor everything, would be in, in much more serious condition than would our immune systems in America, where our nutrition is at least fair, above average, much better than Zaire. So then, why wouldn't there be a difference in the percentage of those who, who would live because of stronger immune systems?
+In other words, listen to me for a sec, Lindsey. In other words, there, they're seeing a 90% fatality rate. Clearly, the immune systems of the people in Zaire with poor nutrition, poor everything, would be in much more serious condition than would our immune systems in America, where our nutrition is at least fair, above average, much better than Zaire. So then, why wouldn't there be a difference in the percentage of those who, who would live because of stronger immune systems?
 
 [00:39:22] Lindsey Williams:  
 I think the reason that it would not be a difference is because of the fact that the American people, for 40 to 50 years, their bodies have been flooded with antibiotics, which depress the immune system. We've been given vaccinations, which is a subject within itself, which depresses the immune system. We live in a polluted atmosphere, with ground that is bringing forth vegetables that have practically no nutrition in them, and more than likely, the average immune system of the American is in worse condition than the person in Zaire.
@@ -514,7 +514,7 @@ Yes, very definitely so. Now let me go back and explain why I speak with some au
 Sure.
 
 [00:53:11] Lindsey Williams:  
-The file started growing about this new strain of TB, about strep and on and on, a flesh-eating disease. And I decided at that point that I would make this my expertise, and two years ago, begun lecturing on the subject of deadly new diseases. Because of this, I've followed them very carefully, and in, in my travels extensively across the country, I pick up things in different cities that you might not see on the national network or would hit the major press. But locally, the newspapers would tell what's happening in that particular area.
+The file started growing about this new strain of TB, about strep and on and on, a flesh-eating disease. And I decided at that point that I would make this my expertise, and two years ago, begun lecturing on the subject of deadly new diseases. Because of this, I've followed them very carefully, and in my travels extensively across the country, I pick up things in different cities that you might not see on the national network or would hit the major press. But locally, the newspapers would tell what's happening in that particular area.
 
 And when a person travels this much, they pick up the fact that these things are mutating, that they are dangerous. And I expected something like this to break out, and had been predicting for about the past six months that people must be on the outlook. They must be ready because some particular virus, bacteria, fungus will break out that will sweep the population because of modern-day travel and weakened immune systems.
 
@@ -1188,7 +1188,7 @@ And at that time, you used many similar sources. But I guess that's what a resea
 They would tell you what they want you to know, and of course, you and I both have agreed tonight that it's best that they not necessarily tell all of the facts to the American public because it possibly could cause panic.
 
 [02:07:18] Art Bell:  
-The trouble, the trouble with such a policy is the following, Lindsey: if the CDC, if if the American people come to simply not believe what they say, then at some point there could be an outbreak of something like this, Ebola, and they would be automatically disbelieved. Even if in in that particular case it happened to be true, there might be a panic anyway.
+The trouble, the trouble with such a policy is the following, Lindsey: if the CDC, if if the American people come to simply not believe what they say, then at some point there could be an outbreak of something like this, Ebola, and they would be automatically disbelieved. Even if in that particular case it happened to be true, there might be a panic anyway.
 
 [02:07:47] Lindsey Williams:  
 Well, this is my contention by the rather comical phrase that I used a while back: "You shall know the truth; the truth will scare you to death." It's much better to know the truth and be able to take proper action and do something about it. So, in the long run, it might seem that it's best not to tell the facts.

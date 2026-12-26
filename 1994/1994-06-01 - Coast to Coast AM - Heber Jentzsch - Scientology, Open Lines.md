@@ -3236,7 +3236,7 @@ Yes.
 Into Seattle, and I'm afraid I have not heard a thing about it. Can you please brief?
 
 [03:09:36] Art Bell:  
-Well, I cannot give you a lot of news about it. I can tell you, you're familiar with what they've said about the disease in in Europe.
+Well, I cannot give you a lot of news about it. I can tell you, you're familiar with what they've said about the disease in Europe.
 
 [03:09:45] Caller 41:  
 No, I'm sorry.

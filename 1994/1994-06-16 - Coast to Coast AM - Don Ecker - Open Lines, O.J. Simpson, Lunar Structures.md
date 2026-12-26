@@ -1533,7 +1533,7 @@ Another show on, so he can't hear the repeat.
 [01:18:00] Art Bell:  
 I see. All right. Well, thank you very much. I'm sorry, but he says he's got a picture of the building, with detail down to the windows, and he's able to actually look through the structure. He says he's got a picture of that. I haven't seen it.
 
-And again, I say to you, sir, you are the one, in my estimation, with the closed mind, in, in the sense that you have made up your mind without a presentation of evidence. You have- you're very closed-minded about any other point of view, and you don't listen to new evidence because your mind is already made up. I, I really, truly don't suffer that, that disability. As I look at these issues, I hold an open mind on both sides.
+And again, I say to you, sir, you are the one, in my estimation, with the closed mind, in the sense that you have made up your mind without a presentation of evidence. You have- you're very closed-minded about any other point of view, and you don't listen to new evidence because your mind is already made up. I, I really, truly don't suffer that, that disability. As I look at these issues, I hold an open mind on both sides.
 
 First-time caller line, you're on the air. Hi.
 

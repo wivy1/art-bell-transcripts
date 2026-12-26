@@ -383,7 +383,7 @@ Do.
 So for all I know, they're out there tampering, flipping HAARP on and off now.
 
 [00:30:05] David Kagan:  
-Could very well be. The we do not know until we can eventually. I imagine we may have access to the HAARP files, these solar power satellite files. Eventually, maybe in 50 years from now. But in the meantime, we will have to put up with these projects. As far as I can see, for the time being, they they are set there in progress. They are funded. They are going through, and all we can do is try to learn as much as we can about them in order to protect ourselves and our families in the event of a malfunction.
+Could very well be. The we do not know until we can eventually. I imagine we may have access to the HAARP files, these solar power satellite files. Eventually, maybe in 50 years from now. But in the meantime, we will have to put up with these projects. As far as I can see, for the time being, they are set there in progress. They are funded. They are going through, and all we can do is try to learn as much as we can about them in order to protect ourselves and our families in the event of a malfunction.
 
 [00:30:45] Art Bell:  
 All right, Back now to the subject of your novel, Sunstroke. Now, if this satellite was put up in place, or when it is, as we all know, nothing ever goes wrong with satellites.
@@ -479,7 +479,7 @@ Yes,
 They're occurring all over the world. And the analysis done on the wheat in these crop circles shows that there is a molecular change that can only be duplicated in the laboratory by microwaving, you can actually take wheat, break it off, microwave it, put it in microwave oven, cook it, and you get similar molecular changes as what they find in these crop circles. Now, now that that leads to an obvious question about somebody with some sort of satellite up there.
 
 [00:37:07] David Kagan:  
-Yes, I am so glad you brought this subject up, Mr. Bell. The, if you remember, of course, Sunstroke, the novel, the first chapter begins with a crop field that is devastated by the microwave beam. And yes, I do firmly believe that tests of a solar power satellite concept that have been going on these last few years by the United States, by Japan, by Russia, and by France in space orbital tests may very well be responsible for these crop circles, since they have these crop circles have mysteriously appeared and are in in great profusion just during this this last decade,
+Yes, I am so glad you brought this subject up, Mr. Bell. The, if you remember, of course, Sunstroke, the novel, the first chapter begins with a crop field that is devastated by the microwave beam. And yes, I do firmly believe that tests of a solar power satellite concept that have been going on these last few years by the United States, by Japan, by Russia, and by France in space orbital tests may very well be responsible for these crop circles, since they have these crop circles have mysteriously appeared and are in great profusion just during this this last decade,
 
 [00:37:50] Art Bell:  
 Without ever anybody being caught out there making them. And besides, a board and a chain do not create the molecular changes that microwave do. So
@@ -968,7 +968,7 @@ Yes, and produce far more heat.
 But what what blows me away, David, is that we are proceeding with these projects, whether it's this or whether it's somebody's immune system, and we do it without asking. I mean, the people don't debate these things; they just, you know, on high decide to do them.
 
 [01:17:09] David Kagan:  
-That's that's exactly the state of affairs. It's unfortunate, as we said earlier, but what are we going to do about it, and as I did mention, the best thing is for us to arm ourselves with information, with raw data on these projects. Find out what they are, what's going on at this time with these state-of-the-art and cutting-edge projects that are sometimes beyond our capability to control. In in these projects, in these biological experiments, in the HAARP project, in the solar power satellite project, they are basically beyond our control at this time. They are going on regardless of whether we want them or not. Our only recourse is during elections, you know, put it to our elected representatives if they don't play ball with us, if they don't want to tell us about it, well, then out they go. That's what we're basically limited to.
+That's that's exactly the state of affairs. It's unfortunate, as we said earlier, but what are we going to do about it, and as I did mention, the best thing is for us to arm ourselves with information, with raw data on these projects. Find out what they are, what's going on at this time with these state-of-the-art and cutting-edge projects that are sometimes beyond our capability to control. In these projects, in these biological experiments, in the HAARP project, in the solar power satellite project, they are basically beyond our control at this time. They are going on regardless of whether we want them or not. Our only recourse is during elections, you know, put it to our elected representatives if they don't play ball with us, if they don't want to tell us about it, well, then out they go. That's what we're basically limited to.
 
 [01:18:11] Art Bell:  
 All right, let's talk for a second about your second book, your next book, actually, Doom Watch. It's called, right?

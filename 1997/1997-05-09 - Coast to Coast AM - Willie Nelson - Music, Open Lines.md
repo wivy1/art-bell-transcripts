@@ -53,7 +53,7 @@ And it was good, by the way. Did you Did you enjoy doing that?
 Oh yeah, I really did. Ed Bradley is a really nice guy, and all the guys who worked on we did about three different sessions. They came to Farm Aid, and they came to a place down in Texas at Helotes, Texas, a place called John T. Floore’s Country Store, and they came down and shot the concert. And yeah, I enjoyed it.
 
 [00:03:50] Art Bell:  
-I, I've got, I'm going to tell you the truth, Willie. I was never my early years in radio, and I've been in it like 30 years, you know, spinning records early on that kind of thing. And I was into rock, and I was never a fan of country. Yeah. And one time, in in a little California town, in in Santa Barbara, there was no other job available, so I went and took a job as a country jock, and I was like a fish out of water. You know, I didn't know the music, I didn't know anything, and when I first got there, I hated it. I hated it because I, I just didn't know the music. But then a funny thing began to happen. You know, as the months went by, I Slowly, and slowly, and slowly began to say, "You know, this is pretty good." And then, pretty soon, I was really liking some of it, and then I was really enjoying it. And I thought, "Oh God, what's happened to me? I've completely changed." And and so it's just it's like a matter of exposure. After a while, I think it happens with nearly any good music. It's like a fine wine, you know. Once you acquire the taste,
+I, I've got, I'm going to tell you the truth, Willie. I was never my early years in radio, and I've been in it like 30 years, you know, spinning records early on that kind of thing. And I was into rock, and I was never a fan of country. Yeah. And one time, in a little California town, in Santa Barbara, there was no other job available, so I went and took a job as a country jock, and I was like a fish out of water. You know, I didn't know the music, I didn't know anything, and when I first got there, I hated it. I hated it because I, I just didn't know the music. But then a funny thing began to happen. You know, as the months went by, I Slowly, and slowly, and slowly began to say, "You know, this is pretty good." And then, pretty soon, I was really liking some of it, and then I was really enjoying it. And I thought, "Oh God, what's happened to me? I've completely changed." And and so it's just it's like a matter of exposure. After a while, I think it happens with nearly any good music. It's like a fine wine, you know. Once you acquire the taste,
 
 [00:04:58] Willie Nelson:  
 Yeah, if you're exposed to it over a period of time,
@@ -107,7 +107,7 @@ The first country person that I really met, who I had a great deal of admiration
 She's a great. She's beautiful. Yeah.
 
 [00:07:57] Art Bell:  
-Oh, she certainly is. And so I I guess that's right. Word. I've got a lot of admiration for women too. All right. You're doing a lot of work for the American farmers. what really is the situation now with a small family farmer, I mean things are really changing, aren't they?
+Oh, she certainly is. And so I guess that's right. Word. I've got a lot of admiration for women too. All right. You're doing a lot of work for the American farmers. what really is the situation now with a small family farmer, I mean things are really changing, aren't they?
 
 [00:08:18] Willie Nelson:  
 Well, yeah. Let me give you an example of what they once were. We used to have over eight million small family farmers, and this was like forty years ago. Now we're down to less than two million small family farmers, and we're losing five hundred a week. We had a couple of thousand black minority landowners and farmers left, and a couple of years they won't be any of those left. Native Americans are losing land. We're everybody's losing land.
@@ -155,10 +155,10 @@ Yeah, there's some scary things beginning to happen, Willie. There's this new or
 Yeah, we may have already.
 
 [00:13:06] Art Bell:  
-Well, that's my view. We may have already. I I don't like to seem real negative about things, and you always want to try and do what's right, but we may have gone too far already, and I I don't know how you turn it around. I mean, industrial farming is increasing, the small farmer is going away. It's happening more and more and more. How do you turn that around?
+Well, that's my view. We may have already. I don't like to seem real negative about things, and you always want to try and do what's right, but we may have gone too far already, and I don't know how you turn it around. I mean, industrial farming is increasing, the small farmer is going away. It's happening more and more and more. How do you turn that around?
 
 [00:13:26] Willie Nelson:  
-Now we have what they call factory farms, where you'll have a hundred thousand hogs in in a small farm community, then you'll have a hundred thousand chickens laying a million eggs, and then you've got ten thousand cows. It's not the way nature intended it. Where you a farm, you have a two three hundred acre farm, and you have a little this, you have chickens, cows, hogs. That's the way it's supposed to be because that way the environment can handle it. But when you put that much hog manure running off of small areas into land and water and supplies around small communities, it's a horrible situation. We've I've gone to two three maybe now, different places in the country where farmers and people who live next to these factories have called me and told me how horrible it was. We go in there and we try to call attention to it. In a lot of instances, in a couple instances, we have got those factory farms closed, and in some instances, we have them being sued or moved. So it can be done, but it's a horrible way to treat the people first of all, and then the land itself, and then the animals themselves. That's an inhuman way to raise chickens, hogs, or cattle.
+Now we have what they call factory farms, where you'll have a hundred thousand hogs in a small farm community, then you'll have a hundred thousand chickens laying a million eggs, and then you've got ten thousand cows. It's not the way nature intended it. Where you a farm, you have a two three hundred acre farm, and you have a little this, you have chickens, cows, hogs. That's the way it's supposed to be because that way the environment can handle it. But when you put that much hog manure running off of small areas into land and water and supplies around small communities, it's a horrible situation. We've I've gone to two three maybe now, different places in the country where farmers and people who live next to these factories have called me and told me how horrible it was. We go in there and we try to call attention to it. In a lot of instances, in a couple instances, we have got those factory farms closed, and in some instances, we have them being sued or moved. So it can be done, but it's a horrible way to treat the people first of all, and then the land itself, and then the animals themselves. That's an inhuman way to raise chickens, hogs, or cattle.
 
 [00:14:48] Art Bell:  
 Well, that's problem they're having down in North Carolina right now. Very severe problem in North Carolina.
@@ -203,7 +203,7 @@ Yeah.
 What do you think about that? I mean, how do you feel about that?
 
 [00:16:39] Willie Nelson:  
-Do you? Well, I I believe in that a hundred percent. I think that's the only thing that makes sense. The, you know, we all are going to school out here. This is a university, and we're in we're in a rather low grade at the moment. Hopefully, we'll graduate to higher grades. But right now, everyone is going through, and everyone is in a different grade. So as you progress and as you learn your lessons, I think you progress and you go on to other and do other things and become a better person or a better spirit wherever. But I do believe in reincarnation.
+Do you? Well, I believe in that a hundred percent. I think that's the only thing that makes sense. The, you know, we all are going to school out here. This is a university, and we're in we're in a rather low grade at the moment. Hopefully, we'll graduate to higher grades. But right now, everyone is going through, and everyone is in a different grade. So as you progress and as you learn your lessons, I think you progress and you go on to other and do other things and become a better person or a better spirit wherever. But I do believe in reincarnation.
 
 [00:17:13] Art Bell:  
 I thought you might. I do too. I'm real concerned about the level of the grade level, as you pointed out, that we're at right now. You know, there's a lot of. Seems like there's not much reverence for life out there anymore, and it's getting to be less, not more. A lot of blank-eyed kids out there committing crimes, and you know, one of my favorite examples is when somebody used to go in to rob a Seven Eleven or something. They'd go in with a gun, say, "Give me your money," and the guy'd give him the money and put in a bag. He'd go run, get a car, and take off. Now they go in with a gun to rob Seven Eleven, say, "Give me your money," and they get the money and shoot the guy in the head as an afterthought and get in car and drive away.
@@ -397,7 +397,7 @@ And so it begins to take over your life, and whatever private moments you have, 
 Yeah, and I think that's a decision that we make when we get into business that we're in, we give up our private life. That's whether we wanted to or not, or whether we say we're going to or not. It's immaterial because you do.
 
 [00:32:27] Art Bell:  
-No, I made that deal with myself. I mean, I I knew what I was getting into.
+No, I made that deal with myself. I mean, I knew what I was getting into.
 
 [00:32:32] Willie Nelson:  
 Yeah,
@@ -442,7 +442,7 @@ Texas.
 Texas. Figure she's listening to you?
 
 [00:33:43] Willie Nelson:  
-Probably not. She she runs a Montessori school there in Texas, and and you know she's probably in bed sleeping.
+Probably not. She runs a Montessori school there in Texas, and and you know she's probably in bed sleeping.
 
 [00:33:50] Art Bell:  
 In bed sleeping, yeah. my wife is, you know, I believe in the soulmate thing. Me
@@ -475,7 +475,7 @@ So that means there's a lot of new blood coming in. In other words, there's anot
 I hope not. Well, there's the you know somewhere out there. There's you know a whole lot of guys headed toward Nashville. You know, with a pickup truck full of songs. Some of them will be great.
 
 [00:35:33] Art Bell:  
-What do you say to those people? You know, I I encounter people wanting to be in my business all the time, and I'm always kind of at a loss to tell them or to advise them. And I'm sure you get a million people ask you that question, so maybe you can answer a million questions at once. Now, somebody who wants to be a Willie Nelson someday, at least from a career point of view, what do you tell them?
+What do you say to those people? You know, I encounter people wanting to be in my business all the time, and I'm always kind of at a loss to tell them or to advise them. And I'm sure you get a million people ask you that question, so maybe you can answer a million questions at once. Now, somebody who wants to be a Willie Nelson someday, at least from a career point of view, what do you tell them?
 
 [00:35:57] Willie Nelson:  
 Well, I tell them if they really want to be something, they can be be that, and if they really have the talent, then there's nothing that can keep them from being that. And regardless of advice I give them, if they really want to do something, they're going to do it on their own. I believe, you know, the old " if you build a house of quality in the woods, the world will be the path to your door." I really believe in that
@@ -766,7 +766,7 @@ I wanted to wanted to know when you have your next farm aid.
 Farm aid, farm aid will be October the fourth in Irving Stadium, right outside of Dallas, between Dallas and Fort Worth, where the Dallas Cowboys play. We had one farm aid there before, and it went well, and they invited us back, so we'll be back in there on October fourth.
 
 [00:51:24] Art Bell:  
-And by the way, I I really appreciate Willie the invitation to be part of that. But as I told you, I'm going to you know October first. I'm taking off for Egypt and and Greece and all those kinds of places. I understand. And and you said something to me on the phone. You said, "Well, I'm going to Egypt too." Metaphorically, you meant it. You you got a break coming up at some point where you just sort of like disappear for a while.
+And by the way, I really appreciate Willie the invitation to be part of that. But as I told you, I'm going to you know October first. I'm taking off for Egypt and and Greece and all those kinds of places. I understand. And and you said something to me on the phone. You said, "Well, I'm going to Egypt too." Metaphorically, you meant it. You you got a break coming up at some point where you just sort of like disappear for a while.
 
 [00:51:46] Willie Nelson:  
 Well, I got a few days off, and I'm planning on, you know, heading to my hideout.
@@ -1206,7 +1206,7 @@ But everything is relative. You know, there's. I used to have this saying: of al
 How do you handle it mentally? Once, once you got to the point where I mean, there was a breakout in your career. All of a sudden, you know, you were known nationally. I mean, everybody began to know you, and it's a pressure, isn't it?
 
 [01:07:17] Willie Nelson:  
-Well, I guess it is. You know, I I don't think about it. I really don't think about it. There's a. I know there's a responsibility to keep the music going. I know. have a responsibility to Faron Young and to Little Jimmy Dickens and to Hank Williams and and I take that very seriously.
+Well, I guess it is. You know, I don't think about it. I really don't think about it. There's a. I know there's a responsibility to keep the music going. I know. have a responsibility to Faron Young and to Little Jimmy Dickens and to Hank Williams and and I take that very seriously.
 
 [01:07:41] Art Bell:  
 You gonna you gonna ever stop? You gonna ever go fishing, or are you gonna keep singing till you drop?
@@ -1431,13 +1431,13 @@ Yeah, seven eight seven eight six six nine.
 It's
 
 [01:14:44] Art Bell:  
-Zip six six nine. Willie, I I take it anything shows up in Spicewood with your name on it gets to you.
+Zip six six nine. Willie, I take it anything shows up in Spicewood with your name on it gets to you.
 
 [01:14:50] Willie Nelson:  
 It'll get there.
 
 [01:14:51] Art Bell:  
-I I don't know how the postal department does it, but they've come to know me too, Willie.
+I don't know how the postal department does it, but they've come to know me too, Willie.
 
 [01:14:57] Willie Nelson:  
 I bet they have.
@@ -1868,7 +1868,7 @@ Actually, I was thinking about all the prophecies that, like, in the Bible and s
 Prophecy. Yeah, I interview a lot of people who are into prophecy, and there's biblical prophecy. And you do anything about that, Willie? Prophecy where things are going in the longer run?
 
 [01:32:51] Willie Nelson:  
-Well, I do believe in in prophecies. I you know there's a. I think a lot of prophecies are interpreted in different ways. The Book of Revelations, for one thing, is all book of prophecies, but it's interpreted a thousand different ways. Some of those are right. I just don't know which ones it is.
+Well, I do believe in prophecies. I you know there's a. I think a lot of prophecies are interpreted in different ways. The Book of Revelations, for one thing, is all book of prophecies, but it's interpreted a thousand different ways. Some of those are right. I just don't know which ones it is.
 
 [01:33:12] Art Bell:  
 You know. You ever wonder, with regard to Revelation, since you mentioned it? You know, it's hard to tell where you are in a process, and you think we're in that now.
@@ -1961,7 +1961,7 @@ Is that right? Hey, I want to. I'm going to switch topics on you real quick and 
 Yeah,
 
 [01:37:56] Art Bell:  
-In Idaho, and lately we've been getting these people arrested. We got the trial going on in Denver now. We've got militias. We've got people who are like taking matters into their own hands, and it scares the hell out of me. I've got this feeling that that if if we get the wrong spark at the wrong place at the wrong time, there's going to begin a cycle of violence in this country. It's going to turn us into another Belfast. And I I thought I would ask you about this militia stuff and what's going on currently and what you feel about that.
+In Idaho, and lately we've been getting these people arrested. We got the trial going on in Denver now. We've got militias. We've got people who are like taking matters into their own hands, and it scares the hell out of me. I've got this feeling that that if if we get the wrong spark at the wrong place at the wrong time, there's going to begin a cycle of violence in this country. It's going to turn us into another Belfast. And I thought I would ask you about this militia stuff and what's going on currently and what you feel about that.
 
 [01:38:32] Willie Nelson:  
 Well, personally, I feel like that if everybody gets out and votes against the people they don't like, then there won't be any need to get any guns and go shoot nobody.
@@ -2011,7 +2011,7 @@ Yeah. What was your first album?
 It was called And Then I Wrote. It was on Liberty Records.
 
 [01:40:27] Caller 18 (Jeff):  
-Yeah. Okay. Yeah. It was just I have a little book here. I was just looking at. Hey, I I didn't get a chance to check out any of the Farm Aid. Yeah. But my hometown and you guys played their Farm Aid IV, Indianapolis. Yes, sir. And I got lucky. I happened to get the whole thing on videotape.
+Yeah. Okay. Yeah. It was just I have a little book here. I was just looking at. Hey, I didn't get a chance to check out any of the Farm Aid. Yeah. But my hometown and you guys played their Farm Aid IV, Indianapolis. Yes, sir. And I got lucky. I happened to get the whole thing on videotape.
 
 [01:40:47] Willie Nelson:  
 Great.
@@ -2296,7 +2296,7 @@ To
 Dodge blaming that on me. You are trying
 
 [01:52:45] Caller 23 (J.C.):  
-To dodge that. You know, I I didn't know whether you did it or not, Art. I
+To dodge that. You know, I didn't know whether you did it or not, Art. I
 
 [01:52:50] Art Bell:  
 Just
@@ -2754,7 +2754,7 @@ Oh, really?
 Last year. I don't know what he's into these days.
 
 [02:07:00] Caller 29 (Mike):  
-Really, I I have a lot of his old, your old albums, his old albums, and I think the songs you've done with him are great.
+Really, I have a lot of his old, your old albums, his old albums, and I think the songs you've done with him are great.
 
 [02:07:07] Willie Nelson:  
 Thanks. Yeah,

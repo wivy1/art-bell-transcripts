@@ -976,7 +976,7 @@ I think quite radically. I think it changes how we manipulate the basic elements
 Yeah, it's going over a lot of heads out there. What is this going to mean?
 
 [01:42:22] Bart Kosko:  
-It means that you can implement or test at least the elements of a lot of quantum computers. Remember, computers still are a bunch of ones and zeros, and the neat thing about quantum computers is they work in parallel. And instead of one or two registers computing yes or no answers, you have a whole bunch of them, and they and they can suddenly crack problems that you just couldn't do combinatorially otherwise. The trouble is making those things. It's going to take a long time to have viable quantum computers. We have little experiments going on. Some of my colleagues have done that. But we don't. We we need to be able to test that and to have in effect switches, on off switches. So the electron gun is a big step in that direction.
+It means that you can implement or test at least the elements of a lot of quantum computers. Remember, computers still are a bunch of ones and zeros, and the neat thing about quantum computers is they work in parallel. And instead of one or two registers computing yes or no answers, you have a whole bunch of them, and they and they can suddenly crack problems that you just couldn't do combinatorially otherwise. The trouble is making those things. It's going to take a long time to have viable quantum computers. We have little experiments going on. Some of my colleagues have done that. But we don't. We need to be able to test that and to have in effect switches, on off switches. So the electron gun is a big step in that direction.
 
 [01:43:01] Art Bell:  
 Okay. Well, let's look ahead and say.
@@ -1246,7 +1246,7 @@ It sure suggests it'll be tough to keep things secure. At least if you're repres
 And I wonder to whom. In other words, believe it or not, Bart, our governments function on secrecy. Now I know there's terrorists out there, and we worry about them and all the rest of that. But really, our own governments are the ones who keep secrets. Now they would have to be much more concerned with a world where there's no secrecy than the terrorists.
 
 [02:13:27] Bart Kosko:  
-I think that's an issue. I mean, for example, what goes on in in the White House? Each president has vigorously defended the right, at least since Nixon, to keep matters private. Recently, Dick Cheney and others were involved in litigation on this, and I think they have a legitimate argument. We do want our leaders to be able to discuss things without key secrets and military plans being released. On the other hand, we want transparency. It's a tough balance, but technology tends to undermine privacy. That unfortunately is the corollary.
+I think that's an issue. I mean, for example, what goes on in the White House? Each president has vigorously defended the right, at least since Nixon, to keep matters private. Recently, Dick Cheney and others were involved in litigation on this, and I think they have a legitimate argument. We do want our leaders to be able to discuss things without key secrets and military plans being released. On the other hand, we want transparency. It's a tough balance, but technology tends to undermine privacy. That unfortunately is the corollary.
 
 [02:13:56] Art Bell:  
 Mm-hmm. Wow. John in Wyoming, you're on the air with Bart Kosko. Hi.

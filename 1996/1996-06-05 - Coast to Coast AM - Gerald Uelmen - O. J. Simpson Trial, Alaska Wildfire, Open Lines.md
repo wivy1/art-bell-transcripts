@@ -35,7 +35,7 @@ Well, I think there are some lessons for all of us. I'm realizing as I travel ar
 Well, a better question is, were we all? In other words, I presume that you've reviewed the television coverage, and I'll tell you up front: I was a junkie. I was there every single day. I rearranged my sleep patterns to see that trial, and I wonder if we saw what we saw on television was even a close, accurate representation of what went on.
 
 [00:05:21] Gerald Uelmen:  
-Well, it was close enough to create the impression that we were seeing everything the jury saw, and I think that's one reason so many people are ready to say, "Well, I saw the same thing the jury saw, and I came to a different conclusion and reject the verdict of the jury." But but it was an illusion. You you really did not see the trial that that the jury saw. Believe me, I can offer just one example of that. We we were all really struck by how the jury was impressed by the view they they made of the premises, which was not, of course, televised. How when the jurors walked into OJ's house and saw that the the stairway leading up to the second floor and back to his bedroom was covered with white carpet, and and you could just see them almost thinking, well, how could somebody drenched in blood make their way from this door up to that bedroom without leaving a drop of blood on the carpet?
+Well, it was close enough to create the impression that we were seeing everything the jury saw, and I think that's one reason so many people are ready to say, "Well, I saw the same thing the jury saw, and I came to a different conclusion and reject the verdict of the jury." But but it was an illusion. You you really did not see the trial that that the jury saw. Believe me, I can offer just one example of that. We were all really struck by how the jury was impressed by the view they they made of the premises, which was not, of course, televised. How when the jurors walked into OJ's house and saw that the the stairway leading up to the second floor and back to his bedroom was covered with white carpet, and and you could just see them almost thinking, well, how could somebody drenched in blood make their way from this door up to that bedroom without leaving a drop of blood on the carpet?
 
 [00:06:31] Art Bell:  
 Right.
@@ -65,7 +65,7 @@ Was actually dismissed for lying to the judge in in an investigation he conducte
 I think we tend to grasp at straws that support what we want to believe.
 
 [00:08:51] Gerald Uelmen:  
-You know, there's a lot of truth to that. That people have come to a conclusion and they they tend to emphasize the portions of the case that support their conclusion, I saw that a lot with the with the commentators. It got so you could almost predict what spin they would put on the on the day's events once you knew how they wanted the case to come out.
+You know, there's a lot of truth to that. That people have come to a conclusion and they tend to emphasize the portions of the case that support their conclusion, I saw that a lot with the with the commentators. It got so you could almost predict what spin they would put on the on the day's events once you knew how they wanted the case to come out.
 
 [00:09:15] Art Bell:  
 I'll tell you frankly, in the beginning, I very much thought O.J. Simpson was guilty. But when I watched the trial, and you got to the point where you had the motion to dismiss because of an alleged Fourth Amendment violation when investigators jumped the fence and all the rest of it, I thought that was a very very strong case. And I said, you know, guilty or not, as as I look at this, I think they've made their case. There was a Fourth Amendment violation, and to this day, I believe that.
@@ -181,7 +181,7 @@ Well, there was never really any explosive blow up within within the team. I thi
 The burden of proof in a civil trial is is quite a bit less. Do you have any predictions regarding the outcome of that ongoing,
 
 [00:24:49] Gerald Uelmen:  
-Well, you know, despite the fact that they they will not have to prove their case beyond a reasonable doubt, and they will not have to convince all of the jurors, even because in California a civil verdict can be returned by nine of the twelve jurors. I think that the probability is that the case will come out the same because there's one big difference on the defense side, and that is that O.J. will testify, and I think his testimony will be quite credible and quite persuasive.
+Well, you know, despite the fact that they will not have to prove their case beyond a reasonable doubt, and they will not have to convince all of the jurors, even because in California a civil verdict can be returned by nine of the twelve jurors. I think that the probability is that the case will come out the same because there's one big difference on the defense side, and that is that O.J. will testify, and I think his testimony will be quite credible and quite persuasive.
 
 [00:25:22] Art Bell:  
 What what mistakes did the main mistakes do you think prosecution made?
@@ -193,7 +193,7 @@ Well, I think that the primary weakness on the prosecution side was an arrogance
 Okay, the glove, the glove, the glove, the glove, and how important a factor was that the demonstration in court of the glove not fitting and all the rest of it. People called up and complained bitterly on the radio, here and everywhere else, that it was an inaccurate demonstration, that the the whole glove thing was a farce. And how do you respond to that?
 
 [00:26:43] Gerald Uelmen:  
-Well, I think the the whole thing has been overemphasized from the perspective of the the jurors who have commented since the verdict. They they really didn't see the glove experiment as as pivotal. You know the the line that I contributed to Johnnie Cochran's closing argument. If if it doesn't fit, you must acquit.
+Well, I think the the whole thing has been overemphasized from the perspective of the the jurors who have commented since the verdict. They really didn't see the glove experiment as as pivotal. You know the the line that I contributed to Johnnie Cochran's closing argument. If if it doesn't fit, you must acquit.
 
 [00:27:07] Art Bell:  
 Oh, that was your line.
@@ -325,13 +325,13 @@ Good morning, Art. It's an honor, Professor Uelmen. Thank you. One quick comment
 This is an interesting question. In fact, there's an extension of that question, and of course it is. Is justice equal in America in the sense that O.J. Simpson was able to get you and many others, Professor, because he had the money?
 
 [00:36:59] Gerald Uelmen:  
-Yeah, there's there's no question but that the the resources that he had gave him a significant advantage. If someone is indigent and accused of a crime of this nature, of course they can come to the court and say, "Please appoint an expert to assist in my defense," and they'll get a DNA expert, but it'll be halfway to trial before they they see that expert. And and I think the the real advantage we had with so many lawyers was being able to get this case prepared for trial very quickly, and get our experts on board very early in the proceedings, and and that really made a difference.
+Yeah, there's there's no question but that the the resources that he had gave him a significant advantage. If someone is indigent and accused of a crime of this nature, of course they can come to the court and say, "Please appoint an expert to assist in my defense," and they'll get a DNA expert, but it'll be halfway to trial before they see that expert. And and I think the the real advantage we had with so many lawyers was being able to get this case prepared for trial very quickly, and get our experts on board very early in the proceedings, and and that really made a difference.
 
 [00:37:45] Art Bell:  
 Was he, in effect, able to purchase reasonable doubt? Is that unfair?
 
 [00:37:49] Gerald Uelmen:  
-Yeah, I think it's unfair. I think we we would have had the same outcome, but it just would have taken a lot longer to get there. What what worries me is that if we if we have to admit that that money makes a difference, and I think we do, then we have to admit that lack of money makes a difference, and I'm more concerned about the injustice that occurs when we don't provide a defendant with the necessary resources. Within weeks after this verdict came down, Congress voted to defund 20 death penalty resource centers throughout the country. And these centers were just doing marvelous work of raising the level of competence of representation for indigents who were on trial for their life. And in effect, Congress is saying we don't want to spend the money that it takes to ensure that that those on trial for their life are well represented. And to me, that's just incongruous when when everybody says, "Oh, look at the the difference that money made in this case."
+Yeah, I think it's unfair. I think we would have had the same outcome, but it just would have taken a lot longer to get there. What what worries me is that if we if we have to admit that that money makes a difference, and I think we do, then we have to admit that lack of money makes a difference, and I'm more concerned about the injustice that occurs when we don't provide a defendant with the necessary resources. Within weeks after this verdict came down, Congress voted to defund 20 death penalty resource centers throughout the country. And these centers were just doing marvelous work of raising the level of competence of representation for indigents who were on trial for their life. And in effect, Congress is saying we don't want to spend the money that it takes to ensure that that those on trial for their life are well represented. And to me, that's just incongruous when when everybody says, "Oh, look at the the difference that money made in this case."
 
 [00:39:07] Art Bell:  
 Professor, while we're going down this road, there is presently a death row inmate, and I'm sure you're up on this, who has been, I think, appealing since about 1986 or seven. And of course, the president, as part of the anti-terrorism bill, signed a new law limiting appeals to one, and then a quick review by a three-judge panel to stop frivolous appeals. After that, he is challenging that whole thing, claiming it's unconstitutional to limit appeals, and it's going to go to the U.S. Supreme Court, where there is going to be possibly a constitutional crisis? In I guess the issue is, can the U.S. Supreme Court be told by Congress what cases it can and cannot hear? Is this going to be a crisis?
@@ -1704,7 +1704,7 @@ Okay. According to what I was taught when I was a child, I am not able to go now
 Well, that was apparently true. That was about 20 years ago, and that's what led to the, I guess, the whole, the whole controversy that that you heard about last night. Yeah.
 
 [02:15:18] Caller 25:  
-Mhm. Well, now we we claim Joseph Smith as our leader, not Brigham Young.
+Mhm. Well, now we claim Joseph Smith as our leader, not Brigham Young.
 
 [02:15:25] Art Bell:  
 Okay.
@@ -2277,7 +2277,7 @@ Okay, I have a couple of things. Actually, you know how you guys were talking ab
 Yes.
 
 [02:41:35] Caller 35 (Jennifer):  
-Well, I think that the government-I hate you know how they try and ban the the whole country from knowing the inside information. Like a lot of diseases that are going around. Half the time, we don't even know about it because they they feel that they don't want everyone to worry about it.
+Well, I think that the government-I hate you know how they try and ban the the whole country from knowing the inside information. Like a lot of diseases that are going around. Half the time, we don't even know about it because they feel that they don't want everyone to worry about it.
 
 [02:41:50] Art Bell:  
 Right.

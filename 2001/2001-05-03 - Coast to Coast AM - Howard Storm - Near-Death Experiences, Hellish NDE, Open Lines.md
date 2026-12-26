@@ -1955,7 +1955,7 @@ Oh, it was unrelenting. I've never had anything like that in my whole life.
 What were the themes of those, by the way? You never described it.
 
 [02:44:23] Art Bell:  
-No, they were horrible. I I would rather not actually. I maybe I will. I said I was so disturbed by them at the time that I said I was going to do a whole show on nightmares, and I probably will. But they were they were horrible.
+No, they were horrible. I would rather not actually. I maybe I will. I said I was so disturbed by them at the time that I said I was going to do a whole show on nightmares, and I probably will. But they were they were horrible.
 
 [02:44:37] Caller 19 (Dave):  
 So no theme or subject you can give us. Like planetary stuff, let's say, or future stuff?

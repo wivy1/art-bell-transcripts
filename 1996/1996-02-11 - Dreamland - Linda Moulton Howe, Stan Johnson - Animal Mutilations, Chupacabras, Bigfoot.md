@@ -685,7 +685,7 @@ All right. I'll go back to the story.
 [00:33:17] Art Bell:  
 No, we're going to have to hold up, Stan, for just a moment. We're at the top of the hour, so relax for a few minutes. I know you've got a cold, and we'll be right back to you. This is Dreamland.
 
-Has families as normal people. They do not live in houses. They're vegetarians, and we're going to find out. And yet they they do have big, muscular, hairy bodies, and we'll find out more in a moment. You right now, back now to Oregon and Stan Johnson. Stan,
+Has families as normal people. They do not live in houses. They're vegetarians, and we're going to find out. And yet they do have big, muscular, hairy bodies, and we'll find out more in a moment. You right now, back now to Oregon and Stan Johnson. Stan,
 
 [00:33:50] Stan Johnson:  
 Yep.
@@ -748,7 +748,7 @@ I want to get get some reporter, a couple reporters, go up there Sometime this y
 All right, but you are connecting them, and that's what causes this man to say what he said. He said again, Bigfoot is no more related to aliens than a gorilla is.
 
 [00:36:59] Stan Johnson:  
-Yeah, Bigfoot is an alien. He had his own planet up there at one time, his own planet, and they was like we were with Russia, trying to see who could build the biggest bomb, and they blew up their planet. So the other planets, seventeen other planets, that's in our federation, we make eighteen. They they went and picked them up, bought them off on their planet.
+Yeah, Bigfoot is an alien. He had his own planet up there at one time, his own planet, and they was like we were with Russia, trying to see who could build the biggest bomb, and they blew up their planet. So the other planets, seventeen other planets, that's in our federation, we make eighteen. They went and picked them up, bought them off on their planet.
 
 [00:37:18] Art Bell:  
 Wait a minute, wait a minute, wait a minute. You said they blew up their planet.
@@ -838,7 +838,7 @@ All over the world.
 And you're saying you were hypnotized twice.
 
 [00:39:37] Stan Johnson:  
-I was hypnotized twice. I studied in Minnesota once in a voice dress test. I was in in Minnesota because CIA gave it to me because I
+I was hypnotized twice. I studied in Minnesota once in a voice dress test. I was in Minnesota because CIA gave it to me because I
 
 [00:39:46] Art Bell:  
 Call toll free 1-800-618-8255.
@@ -1085,7 +1085,7 @@ In other words, they gave you the medical records of the test results and everyt
 Yeah, all the results, and I have witnesses to prove that I was done it. And like I say, all I can do is just hope people will understand that there are other people out there besides us. There's people who's trying to help us, and you're talking about the crop circles. I have five. There's five. less than three city blocks where I lived in the mountains up here and down in a flat valley. Been some of them's been there for over 1886. I traced back, burnt in the ground.
 
 [00:48:59] Art Bell:  
-So you think you live in in this other dimension, Stan? Is there a parallel physically? In other words, when you move into the fifth dimension from there and where where you are in Oregon, is the other side very much the same from a climatic point of view, a physical point of view, the foliage? Is it similar?
+So you think you live in this other dimension, Stan? Is there a parallel physically? In other words, when you move into the fifth dimension from there and where where you are in Oregon, is the other side very much the same from a climatic point of view, a physical point of view, the foliage? Is it similar?
 
 [00:49:25] Stan Johnson:  
 Timber is it is in a way, but you when you go in, I weighed about approximately 190 pounds, and I in there it seemed like I weighed about 100 pounds because it's lighter. The air is lighter. I had a little trouble breathing for a few minutes.
@@ -1589,7 +1589,7 @@ That may well be so. The man is 80 years old. He has a pretty bad cold right now
 Well, I'm a researcher. I've been researching like a lot of the different subjects, and everything he said tied into a lot of the things that I've researched. And I would just back whatever I could, up if you know someone picked a specific subject like you said.
 
 [01:16:35] Art Bell:  
-Well, you know we we went from Sasquatch to Sasquatch living in the fifth dimension to aliens protecting the Earth, being in touch with Sasquatch to out of body experiences.
+Well, you know we went from Sasquatch to Sasquatch living in the fifth dimension to aliens protecting the Earth, being in touch with Sasquatch to out of body experiences.
 
 [01:16:50] Caller 14:  
 Well, touching on the out of body experiences thing, that's a very easy thing to do for I think everyone can do that.

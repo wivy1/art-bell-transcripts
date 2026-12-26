@@ -1078,7 +1078,7 @@ And I am sympathetic to your guest in many respects, but as two callers ago, I a
 Yes.
 
 [01:10:59] Caller 8 (Jerry):  
-Now you look at countries like Italy and Belgium, and they're in far worse condition than we are, and yet they they are maintaining themselves as countries. And I think that needs to be commented on. That we could probably have a few more tricks pulled out of the bag for a few more years here. Clearly, you're talking about that point when we can no longer meet the obligations on our interest payments. But I think that's a that's a ways off, is it not?
+Now you look at countries like Italy and Belgium, and they're in far worse condition than we are, and yet they are maintaining themselves as countries. And I think that needs to be commented on. That we could probably have a few more tricks pulled out of the bag for a few more years here. Clearly, you're talking about that point when we can no longer meet the obligations on our interest payments. But I think that's a that's a ways off, is it not?
 
 [01:11:22] Andrew Gause:  
 Yes. Well, unless they if they don't raise the debt ceiling, it's a couple weeks off. If they raise the debt ceiling, yes, we can do that. But one thing that everyone seems to miss is that the one of the reasons that gives the dollar so much help is that it's a currency of choice for foreign nations? You have foreign nationals would rather hold their wealth in $100 bills than in their local currency because of this difference in the inflationary rates. Some rates in in foreign countries twenty, thirty, even a hundred percent annual inflation makes more sense to hold dollars, and so that gives strength to the dollar. That gives demand to it. Additionally, you have entire economies pricing their goods in dollars. For example, oil. Anyone in the world who wants to buy oil has to convert their own currency into dollars. Again, creating demand. What my fear is is if the dollar gets weaker as from its position where it is now, and nations of the world decide not to hold their reserves in dollars and send those dollars back to the United States, that that one action alone could counteract all of these measures that have been put into place by Secretary of the Treasury and the Chairman of the Fed. So
@@ -1962,7 +1962,7 @@ The other is to buy just down, you know, down and dirty near the actual ounce pr
 Okay.
 
 [02:05:15] Art Bell:  
-So they they make their money on the spread.
+So they make their money on the spread.
 
 [02:05:19] Caller 22 (Tim):  
 Another. The
@@ -2419,7 +2419,7 @@ Well, I travel a lot, so I take my newsletters with me, and I pick up. You know,
 Not a lot of Buchanan supporters think so, but I'm a pragmatic kind of guy, and I think that Buchanan actually would be a great vice president for Dole.
 
 [02:27:29] Caller 28:  
-Yeah, me too. I mean, I really missed Colin Powell when we lost him. I felt such the leadership that we really needed in this country, or someone that could direct that. Anyway, we we lost it totally.
+Yeah, me too. I mean, I really missed Colin Powell when we lost him. I felt such the leadership that we really needed in this country, or someone that could direct that. Anyway, we lost it totally.
 
 [02:27:44] Art Bell:  
 You know who I wish had run, Schwartz-Schwarzkopf.
@@ -3199,7 +3199,7 @@ Talk it in.
 By me.
 
 [03:01:01] Art Bell:  
-Talk it in. I'm serious. In other words, if I, if of course we'd know, we we would have, I would hope, more warning than an hour.
+Talk it in. I'm serious. In other words, if I, if of course we'd know, we would have, I would hope, more warning than an hour.
 
 [03:01:07] Caller 40 (Debbie):  
 I would hope so too.

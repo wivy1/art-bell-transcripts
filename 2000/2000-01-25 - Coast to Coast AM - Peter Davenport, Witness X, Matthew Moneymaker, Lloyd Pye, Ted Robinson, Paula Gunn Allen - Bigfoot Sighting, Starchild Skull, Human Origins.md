@@ -260,7 +260,7 @@ And they were laying there on the floor asleep.
 Now previous to this, oh that's great for guard dog, huh?
 
 [00:13:36] Witness X:  
-They they lay by the wood stove, you know, and and previous to this three nights, three times the dogs, the one that don't bark and its hair stood up and it was pacing around, and the other one it barks and it got really ferocious and he'll do that when a skunk comes around, but he was worse, you know. I thought he was going to jump through the window, and I made him lay down and I'd go outside and look and I couldn't smell a skunk and I didn't see anything.
+They lay by the wood stove, you know, and and previous to this three nights, three times the dogs, the one that don't bark and its hair stood up and it was pacing around, and the other one it barks and it got really ferocious and he'll do that when a skunk comes around, but he was worse, you know. I thought he was going to jump through the window, and I made him lay down and I'd go outside and look and I couldn't smell a skunk and I didn't see anything.
 
 [00:14:09] Art Bell:  
 That was going to be my next question. Did you smell anything unusual?
@@ -449,7 +449,7 @@ It did, and that's what leads me to think that it probably wasn't a misidentific
 And with the organization you have, what conclusions, if any, have you actually come to conclusions about Bigfoot, about what this animal is that we have so many sightings of? Do you have anything to offer? What do you think it is?
 
 [00:29:54] Matthew Moneymaker:  
-Well, we we believe the evidence points in a particular direction, and that direction is that it's a either the same species or descendant of a species that was known to exist and thought to be completely extinct. And the thought is that this particular species or this line of primates never became completely extinct, but settled back into a very scattered nomadic lifestyle.
+Well, we believe the evidence points in a particular direction, and that direction is that it's a either the same species or descendant of a species that was known to exist and thought to be completely extinct. And the thought is that this particular species or this line of primates never became completely extinct, but settled back into a very scattered nomadic lifestyle.
 
 [00:30:25] Art Bell:  
 Do you do you believe this is a creature that is somewhere in the lineage of a caveman to modern man, or that it is completely a separate species? Or is that too much to ask?
@@ -545,7 +545,7 @@ About ninety-nine point nine nine percent of them fall into the category of not 
 All right, all right. That answers the question, Peter.
 
 [00:38:54] Matthew Moneymaker:  
-And see that would that's relevant in that when we when we we contrast that with all the rest, that 99.99%, where we're very often able to get to the actual eyewitnesses, and you know we have to take that into consideration. The very few to begin with that might mention interdimensional paranormal behavior, we can't get to the witness. I mean, in the normal course of doing ones that even describe biological behavior, we would write those off.
+And see that would that's relevant in that when we when we contrast that with all the rest, that 99.99%, where we're very often able to get to the actual eyewitnesses, and you know we have to take that into consideration. The very few to begin with that might mention interdimensional paranormal behavior, we can't get to the witness. I mean, in the normal course of doing ones that even describe biological behavior, we would write those off.
 
 [00:39:19] Art Bell:  
 So the evidence doesn't stack in that direction.
@@ -656,7 +656,7 @@ Sure,
 It was a group of people who came to you. Several? How many?
 
 [00:53:08] Lloyd Pye:  
-It was it was a meeting. The owners and some friends of theirs, and we we had a meeting. Believe it or not, in the lobby of a of a motel that I was staying in on one of my speaking venues.
+It was it was a meeting. The owners and some friends of theirs, and we had a meeting. Believe it or not, in the lobby of a of a motel that I was staying in on one of my speaking venues.
 
 [00:53:20] Art Bell:  
 Oh, that's fine.
@@ -746,7 +746,7 @@ You mean all the bones were washed away?
 All the bones were gone. But she went looking and she found the two skulls minus the lower jaws. Your lower jaw is not attached to your skull. Your mandible is not attached by anything. So the mandibles were gone, but she did find the two skulls. She took those back, snuck them into her baggage, told no one, and snuck them back into the into the states. And then didn't tell anybody, but just kept them her whole life.
 
 [00:57:22] Art Bell:  
-She she immigrated to the U.S.
+She immigrated to the U.S.
 
 [00:57:24] Lloyd Pye:  
 No, she was a U.S. citizen. Her parents had come in, as I understand it, you know, illegally, and then they had become legal in her mid teens.
@@ -803,7 +803,7 @@ She sneaks them back in. She keeps them her whole life. And as she's nearing dea
 I'm with you.
 
 [00:58:53] Lloyd Pye:  
-So she she asked him to get rid of them. So he found a younger couple that were UFO knowledgeable. Showed the skulls to them, and they felt like that skull looked like it would fit in the head of a gray. And so they said this is this is terrific. This is amazing. And he said, would you like them? And they said yes, absolutely. We will take care of them. And so they took them from him, free and clear. So
+So she asked him to get rid of them. So he found a younger couple that were UFO knowledgeable. Showed the skulls to them, and they felt like that skull looked like it would fit in the head of a gray. And so they said this is this is terrific. This is amazing. And he said, would you like them? And they said yes, absolutely. We will take care of them. And so they took them from him, free and clear. So
 
 [00:59:18] Lloyd Pye:  
 They are the couple that contacted me and asked my evaluation of it, what I would do with it, and that's how I ended up with it.
@@ -842,7 +842,7 @@ Minus the mandibles.
 All right. What can we discern? What do we know now about the skull of the, for lack of a better name, we'll call it the gray right now.
 
 [01:00:13] Lloyd Pye:  
-Well, we we call it the Starchild because we think that it was a child number one. The piece there's a detached piece of mandible, a maxilla rather, that goes with it. Maxilla being the upper jaw, the upper right jaw. Right. Had two baby teeth, what appear to be baby teeth attached in it, and furthermore, in the upper bone that's there, we x-rayed it and found that it had secondary teeth up in there, ready, you know, ready to come down.
+Well, we call it the Starchild because we think that it was a child number one. The piece there's a detached piece of mandible, a maxilla rather, that goes with it. Maxilla being the upper jaw, the upper right jaw. Right. Had two baby teeth, what appear to be baby teeth attached in it, and furthermore, in the upper bone that's there, we x-rayed it and found that it had secondary teeth up in there, ready, you know, ready to come down.
 
 [01:00:39] Art Bell:  
 Ready to come down.
@@ -974,7 +974,7 @@ Carbon fourteen.
 That's what I wanted to know. Carbon fourteen. Carbon fourteen. Nine hundred years.
 
 [01:11:11] Lloyd Pye:  
-Nine hundred years. Yeah. So we nine nine hundred plus or minus forty. So what we're looking at is something a mine tunnel that would have been dug in the period of the Aztecs when they were mining gold and silver for their gods. So we we were off by quite a bit in our estimate there, but nonetheless, nine hundred years is the result.
+Nine hundred years. Yeah. So we nine nine hundred plus or minus forty. So what we're looking at is something a mine tunnel that would have been dug in the period of the Aztecs when they were mining gold and silver for their gods. So we were off by quite a bit in our estimate there, but nonetheless, nine hundred years is the result.
 
 [01:11:36] Art Bell:  
 Everybody's gods wants got gold and silver,
@@ -1058,7 +1058,7 @@ The teeth, the baby teeth, and because the suturing of the head was very good an
 Okay. Next thing is you would obviously attempt to do some sort of genetic testing,
 
 [01:16:02] Lloyd Pye:  
-Right? Well, this is where the rubber meets the road in something like this. We we have to have genetic testing now. You can you could make a tremendous case for this thing being not entirely human just off the physical deformities or the physical formations that it has.
+Right? Well, this is where the rubber meets the road in something like this. We have to have genetic testing now. You can you could make a tremendous case for this thing being not entirely human just off the physical deformities or the physical formations that it has.
 
 [01:16:20] Art Bell:  
 Was there recoverable genetic material?
@@ -1637,7 +1637,7 @@ Largely, they don't unless we ask them to. And largely, we're very careful about
 I did ask that.
 
 [02:07:44] Paula Gunn Allen:  
-I do wish I knew the answer. I don't know the answer. I do know that I don't particularly trust them, and I do know that I'm not real. I'm not one of those people that, and no, most Indian people that I know are not. We don't go around courting them and trying to get them to come talk to us because they they are very different. It's like courting a bear.
+I do wish I knew the answer. I don't know the answer. I do know that I don't particularly trust them, and I do know that I'm not real. I'm not one of those people that, and no, most Indian people that I know are not. We don't go around courting them and trying to get them to come talk to us because they are very different. It's like courting a bear.
 
 [02:08:04] Art Bell:  
 But so many of the abductions that we've heard about have not been exactly voluntary. And
@@ -1730,7 +1730,7 @@ No doubt.
 Well, okay, Doctor. Anything else about your studies as it relates to star children or the whole concept of star children you want to pass on.
 
 [02:20:16] Paula Gunn Allen:  
-The one thing I would I wanted to say to Lloyd earlier was that with the larger brain capacity of these people and and to you for that matter, I think that explains one of the odd things about them that they they can get pretty invisible. And I'm not sure if it's that they can disappear or if it's because they can mind control us into not seeing them. As a hypnotist can keep you from seeing the candy bar or keep you from seeing a chair. He just tells you that you can't see it, and you can't.
+The one thing I would I wanted to say to Lloyd earlier was that with the larger brain capacity of these people and and to you for that matter, I think that explains one of the odd things about them that they can get pretty invisible. And I'm not sure if it's that they can disappear or if it's because they can mind control us into not seeing them. As a hypnotist can keep you from seeing the candy bar or keep you from seeing a chair. He just tells you that you can't see it, and you can't.
 
 [02:20:45] Art Bell:  
 Maybe it's even more fully blown, like The Matrix.

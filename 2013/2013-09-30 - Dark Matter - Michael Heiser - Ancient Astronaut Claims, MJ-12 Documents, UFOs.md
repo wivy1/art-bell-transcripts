@@ -905,7 +905,7 @@ Well, you know, the not shocking answer is I don't know what the guy saw. I mean
 Mike, does your philosophy allow for demons, demonic entities?
 
 [02:29:21] Michael Heiser:  
-Yeah, I I believe in a in a you know non-material. Since I'm a theist, I'm not a materialist. I believe in the so-called, you know, for lack of a better term, spiritual world. You know, non-human intelligences that are disembodied and all that kind of stuff. I'm going to say something. This might be a little controversial here.
+Yeah, I believe in a in a you know non-material. Since I'm a theist, I'm not a materialist. I believe in the so-called, you know, for lack of a better term, spiritual world. You know, non-human intelligences that are disembodied and all that kind of stuff. I'm going to say something. This might be a little controversial here.
 
 [02:29:40] Art Bell:  
 Well, you're a little controversial. I mean, in what you believe and demand evidence for versus what you have faith in and don't.

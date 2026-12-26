@@ -458,7 +458,7 @@ And he used to work with Dr. Teller openly at the Lawrence Livermore Radiation L
 Right.
 
 [00:44:12] Stan Deyo:  
-Now, there are two kinds of flying saucers, if you wish. As far as I know, man-made ones, anyway, and that is a plasma craft, which is a saucer-shaped craft which has a hole in the middle of it, going through it, and it allows the air to be accelerated and charged and heated, so that it squirts out in front of the aircraft on the top of it and bends around to form like a donut or smoke ring type encasing flow of air around and through the craft to give it kind of a breaststroke through the environment. That was the kind that I had started designing when they they got me and brought me in. They had already had some fifty-two, I think it was, projects by that time that had done it a number of other ways, and eventually I was shown photographs, color Polaroid photographs, of an assembly area where the new electromagnetic or electrogravitic craft were being assembled, and I could see how they wound the huge flat bar, flat wire coil that was the main drive coil, like a like a Pharaohs had around the primary cockpit for where the crew was.
+Now, there are two kinds of flying saucers, if you wish. As far as I know, man-made ones, anyway, and that is a plasma craft, which is a saucer-shaped craft which has a hole in the middle of it, going through it, and it allows the air to be accelerated and charged and heated, so that it squirts out in front of the aircraft on the top of it and bends around to form like a donut or smoke ring type encasing flow of air around and through the craft to give it kind of a breaststroke through the environment. That was the kind that I had started designing when they got me and brought me in. They had already had some fifty-two, I think it was, projects by that time that had done it a number of other ways, and eventually I was shown photographs, color Polaroid photographs, of an assembly area where the new electromagnetic or electrogravitic craft were being assembled, and I could see how they wound the huge flat bar, flat wire coil that was the main drive coil, like a like a Pharaohs had around the primary cockpit for where the crew was.
 
 [00:45:22] Art Bell:  
 Right.
@@ -1449,7 +1449,7 @@ I guess you've linked us up all the way around the world.
 Yes, I guess we have. Do you? Do you have any? You're in a very interesting area there in the Caribbean from a seismic point of view. So, do you have any questions?
 
 [01:41:13] Caller 21:  
-Well, I don't have any questions, but I have some information from some native people that live in New Zealand, and from native people that live in the Iroquois nations. They had warned me several years ago that there was going to be problems in these areas. Apparently, I don't know how they would know something like that, but they they did warn me about it.
+Well, I don't have any questions, but I have some information from some native people that live in New Zealand, and from native people that live in the Iroquois nations. They had warned me several years ago that there was going to be problems in these areas. Apparently, I don't know how they would know something like that, but they did warn me about it.
 
 [01:41:42] Art Bell:  
 Well, Stan,
@@ -1794,7 +1794,7 @@ Says 20 miles.
 Where?
 
 [01:55:30] Art Bell:  
-So, in other words, he's. How far are you in in miles, land miles, from this underwater volcano?
+So, in other words, he's. How far are you in miles, land miles, from this underwater volcano?
 
 [01:55:41] Caller 26:  
 I'd say. Well, just guessing, maybe 10 miles.
@@ -2232,7 +2232,7 @@ That is true.
 If the Earth has a magnetic force, and either American government spaceships or aliens, if they can change the polarity of their ship to match the number of positive charges or vice versa, negative
 
 [02:18:01] Art Bell:  
-My friend, you're really in in a kind of a strange way. You're onto it. I want to thank you for the call. We've got to go.
+My friend, you're really in a kind of a strange way. You're onto it. I want to thank you for the call. We've got to go.
 
 [02:18:07] Caller 34 (Wayne):  
 Okay.
@@ -3039,7 +3039,7 @@ Course, now they've got the black boxes, so I, I would hope for everybody's sake
 Okay. Well, it's just the caveat that they threw on the news that they're hoping they can get some stuff out is what it amounts to. So they even leaving themselves an out in the event that they're damaged or to such a point where they can't even.
 
 [02:48:01] Art Bell:  
-It's always, yeah, it's always possible. But I, you know, I think. Thank you. They. I'm again. I don't know a lot about black box technology. Actually, I think they're orange. But I believe they are built to withstand the very worst kind of impact on land or into a mountain or something like that. And certainly to withstand water. The ravages of water, seawater, because planes are likely to come down in in the water. Two thirds of the earth is water, isn't it? So, I would hope that information can be gleaned. For the sake of everybody concerned, the families, the American people. We've got to learn what's happened here pretty soon. We really do. So, if they get if they glean information quickly, I hope they release it. I'm sure there will be a lot of pressure to do so. First time caller line, you're on the air. Hi.
+It's always, yeah, it's always possible. But I, you know, I think. Thank you. They. I'm again. I don't know a lot about black box technology. Actually, I think they're orange. But I believe they are built to withstand the very worst kind of impact on land or into a mountain or something like that. And certainly to withstand water. The ravages of water, seawater, because planes are likely to come down in the water. Two thirds of the earth is water, isn't it? So, I would hope that information can be gleaned. For the sake of everybody concerned, the families, the American people. We've got to learn what's happened here pretty soon. We really do. So, if they get if they glean information quickly, I hope they release it. I'm sure there will be a lot of pressure to do so. First time caller line, you're on the air. Hi.
 
 [02:49:03] Caller 46:  
 Hi. How you doing?
@@ -3120,7 +3120,7 @@ On the flight 800.
 All right.
 
 [02:50:48] Caller 47:  
-With the radar anomalies that they they said they had beforehand.
+With the radar anomalies that they said they had beforehand.
 
 [02:50:52] Art Bell:  
 Right.
@@ -3894,7 +3894,7 @@ Missouri.
 All right. So you both feel about the same way about this?
 
 [03:13:57] Caller 56 (Annie):  
-Yeah, actually, that's why I called because I was under the impression that she she was trying to say that the theory of not evolution, but the how does that go again? The might not the might the survival of the fittest was more
+Yeah, actually, that's why I called because I was under the impression that she was trying to say that the theory of not evolution, but the how does that go again? The might not the might the survival of the fittest was more
 
 [03:14:13] Art Bell:  
 Yep
@@ -3909,7 +3909,7 @@ No, that's pretty good. It's you know, it's a false idea that that might makes r
 Yeah, because in my interpretation, that sanitation is what is one of the things that keeps a society or a or a more than just a society, but sanitation is crucial. And that's even, I guess, in the Bible in a way because you could have as big a military as you want, and then when there's a viral outbreak, Goodbye.
 
 [03:15:03] Caller 55:  
-Okay. Yeah. I think that the Republicans are going headlong into worsening the situation and worsening it and worsening it. And they and I'm so worried that what it's not now, but in in a short time, when for instance these cutbacks on the poor, in two years these people are going to be in the streets.
+Okay. Yeah. I think that the Republicans are going headlong into worsening the situation and worsening it and worsening it. And they and I'm so worried that what it's not now, but in a short time, when for instance these cutbacks on the poor, in two years these people are going to be in the streets.
 
 [03:15:27] Art Bell:  
 Now wait a minute. And wait a minute. The president of the United States is a Democrat. I

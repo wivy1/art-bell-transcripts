@@ -282,7 +282,7 @@ Absolutely. I live out in San Francisco. You can't miss it.
 Yeah. Okay. Great. Well, all right. First of all, did NBC get it all right, or did they get any of it wrong?
 
 [00:47:47] Patrick Combs:  
-NBC got it all right. I think they did a really fantastic job with the story. They they have a limited amount of time, so they can really hardly tell you the truth in this unbelievable odyssey that's happened. And the thing that's really visibly absent from their story is the fact that that I have a legal claim to that money three different ways. I mean, I heard you saying in the introduction, you're not sure that that they that they have a claim back to the money, despite the fact that they want it.
+NBC got it all right. I think they did a really fantastic job with the story. They have a limited amount of time, so they can really hardly tell you the truth in this unbelievable odyssey that's happened. And the thing that's really visibly absent from their story is the fact that that I have a legal claim to that money three different ways. I mean, I heard you saying in the introduction, you're not sure that that they that they have a claim back to the money, despite the fact that they want it.
 
 [00:48:16] Art Bell:  
 Yeah, I'm really not. Legally, you know, I'm not an attorney, and and
@@ -414,7 +414,7 @@ A lawyer.
 The check said non-negotiable, right?
 
 [00:52:26] Patrick Combs:  
-Art, you're in for the surprise of your life. That that I that I got the shock of my life in the Hastings Law Library in in San Francisco when I was reading about check law. You can write a check to someone and you can you can stamp non negotiable right across the front and non negotiable doesn't mean anything on a check.
+Art, you're in for the surprise of your life. That that I that I got the shock of my life in the Hastings Law Library in San Francisco when I was reading about check law. You can write a check to someone and you can you can stamp non negotiable right across the front and non negotiable doesn't mean anything on a check.
 
 [00:52:45] Art Bell:  
 Really?
@@ -843,7 +843,7 @@ No, sir. At that point, I would give it all to charity.
 Charity. No, hundred megahertz Pentium laptop. No, I'll tell you why. Sports car, nothing.
 
 [01:16:04] Patrick Combs:  
-I'll tell you why. I would be so proud of the fact that I stood up for myself against against a massive institution, and and I believe as the Indians used to believe that gifts have to stay in motion. If the minute they stop, that they they become property, and they you know and you've changed the fundamental nature. So no, I would give it all away, and I'd be really proud of the fact that I've gotten to play a little bit of Robin Hood.
+I'll tell you why. I would be so proud of the fact that I stood up for myself against against a massive institution, and and I believe as the Indians used to believe that gifts have to stay in motion. If the minute they stop, that they become property, and they you know and you've changed the fundamental nature. So no, I would give it all away, and I'd be really proud of the fact that I've gotten to play a little bit of Robin Hood.
 
 [01:16:28] Art Bell:  
 You would think of it as a legal gift.
@@ -1141,7 +1141,7 @@ A lot of new stations joining at this hour, so a brief recap. We all get junk ma
 
 And so what he did is he took the check without signing it, and put it in a deposit envelope, put it into the ATM, entered the amount, walked away. Few days later, lo and behold, it showed up in his account. The money was there. Anyway, finally, after enough time passed, he drew the money out of the account, wisely or not, and got a cashier's check for the $95,000 in change, and put it into a safety deposit box. Same first Interstate Bank. You know how they work. The bank keeps a key, and you've got a key, right? Well, after that, the bank all of a sudden went, "Oops, what have we done?" Actually, it took, as I understand it, the Federal Reserve Bank to determine that this was not a proper check, and the bank came back to him.
 
-Now NBC said, "What does he want?" Patrick says he just wants lunch with a bank VP, and that would do it. He'd give the money back. But see, we've got Patrick on the telephone right now. We found him in Kansas City. He's exiled in Kansas City, and so we're talking to him about whether he ought to give the money back or what he. And actually, he makes a case. The money is his, and if you would again, legally, in other words, the money is yours. If not morally, Patrick, legally, in in the best legalese you can muster, give us the best case once again for the new audience that this money legally may be yours.
+Now NBC said, "What does he want?" Patrick says he just wants lunch with a bank VP, and that would do it. He'd give the money back. But see, we've got Patrick on the telephone right now. We found him in Kansas City. He's exiled in Kansas City, and so we're talking to him about whether he ought to give the money back or what he. And actually, he makes a case. The money is his, and if you would again, legally, in other words, the money is yours. If not morally, Patrick, legally, in the best legalese you can muster, give us the best case once again for the new audience that this money legally may be yours.
 
 [01:30:56] Patrick Combs:  
 In short, I've got it three different ways. Number one, non-negot the words non-negotiable don't mean anything on a check. Number two, if a bank does not tell you that the check was dishonored within 24 hours after they found out it was bad, then the money legally becomes yours.
@@ -1189,7 +1189,7 @@ Police pulls you over, throws you on the hood of the car, and tells you that you
 Oh no, you fight. Okay, I would fight. There, of course, is no such law.
 
 [01:33:34] Patrick Combs:  
-No, there isn't. But what I'm saying is, some people-that is a-that's exactly how I feel about my situation. Because you're driving. Remember, in in what I just said, you're driving the car faster than you think the law should allow?
+No, there isn't. But what I'm saying is, some people-that is a-that's exactly how I feel about my situation. Because you're driving. Remember, in what I just said, you're driving the car faster than you think the law should allow?
 
 [01:33:47] Art Bell:  
 Right.
@@ -1399,7 +1399,7 @@ The first thing I'd like to say is that I agree with this man wholeheartedly, be
 But
 
 [01:46:24] Patrick Combs:  
-I am not trying to keep this money. I'm trying to point out to people though that legally I have a claim and my bank didn't approach me like that, saying, you know, hey, you're honest, and you say that you don't have an ethical claim to it. We're honest, and we say, you know, that we made a lot of mistakes, and we lost the legal right. But instead, they bent me over the hood, you know. I mean, they they basically scared me to death, so that in hopes that I wouldn't understand that I had rights in the situation, or that I hadn't done something wrong.
+I am not trying to keep this money. I'm trying to point out to people though that legally I have a claim and my bank didn't approach me like that, saying, you know, hey, you're honest, and you say that you don't have an ethical claim to it. We're honest, and we say, you know, that we made a lot of mistakes, and we lost the legal right. But instead, they bent me over the hood, you know. I mean, they basically scared me to death, so that in hopes that I wouldn't understand that I had rights in the situation, or that I hadn't done something wrong.
 
 [01:46:53] Art Bell:  
 Patrick, let's say I'm a bank vice president, and I'm going to get in touch with you. What's it going to take, bottom line, for you to give me my money back?
@@ -1915,7 +1915,7 @@ Well, sure, you know, but you run out and you buy some IRAs, and you do what you
 Well, I'm not sure, though, because I think once it goes in his account, that the IRS takes note of it.
 
 [02:19:07] Art Bell:  
-Well, they they take note of it, but if he ultimately does not retain the money, then I doubt they could tax him on it.
+Well, they take note of it, but if he ultimately does not retain the money, then I doubt they could tax him on it.
 
 [02:19:12] Caller 22 (Carl):  
 Yeah, that's true. Another thing is that the federal government is going to be involved in this because anything that deals with banking

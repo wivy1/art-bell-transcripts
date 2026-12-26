@@ -392,7 +392,7 @@ Believe.
 Oh, lots of times.
 
 [00:36:06] Marshall Masters:  
-Yes, it's a matter of faith, all right. And perhaps that's a message that says, you know, human beings don't have a corner on spirituality, right? And so they're getting that across, but also it's... maybe it's encouragement. It's saying, look, you're going through a tough time. If you look at Aboriginals and the Hopis, you know, they talk about the Ant people coming back to help us again. And so there is this deep time history background. If you look at, especially in the Aboriginal history, where after a terrible tribulation for the planet, creatures did come from space and helped us to get back on our feet. They helped us to help ourselves. and actually, in modern day prophecy, from what I'm reading from like sites from Baboka, they're saying the same thing's going to happen again. That we're going to hit the wall, our civilization's going to collapse, and they're going to come back and help us to help ourselves and get back on our feet. So we can sit here and project our fears, or we can just simply trust our own instincts to meet them head on, one on one. Not be you know not that we would provoke, but it's in in essence, you listen with your eyes. You see what they do, not so much as what they say, but you see what they do.
+Yes, it's a matter of faith, all right. And perhaps that's a message that says, you know, human beings don't have a corner on spirituality, right? And so they're getting that across, but also it's... maybe it's encouragement. It's saying, look, you're going through a tough time. If you look at Aboriginals and the Hopis, you know, they talk about the Ant people coming back to help us again. And so there is this deep time history background. If you look at, especially in the Aboriginal history, where after a terrible tribulation for the planet, creatures did come from space and helped us to get back on our feet. They helped us to help ourselves. and actually, in modern day prophecy, from what I'm reading from like sites from Baboka, they're saying the same thing's going to happen again. That we're going to hit the wall, our civilization's going to collapse, and they're going to come back and help us to help ourselves and get back on our feet. So we can sit here and project our fears, or we can just simply trust our own instincts to meet them head on, one on one. Not be you know not that we would provoke, but it's in essence, you listen with your eyes. You see what they do, not so much as what they say, but you see what they do.
 
 [00:37:28] Art Bell:  
 Uh huh. The crop circles that halted in Great Britain-do you believe they just halted or were stopped?
@@ -539,7 +539,7 @@ Art, hi. My name is Lido. I'm calling from Sacramento.
 Yes, sir.
 
 [00:48:30] Caller 2 (Lido):  
-I must say, Art, you are still the true Mac Daddy of talk radio. We we appreciate you so much, Art. About 10 years ago,
+I must say, Art, you are still the true Mac Daddy of talk radio. We appreciate you so much, Art. About 10 years ago,
 
 [00:48:39] Art Bell:  
 Yes,
@@ -770,7 +770,7 @@ Okay, all right. I'll cut right to the chase.
 Good.
 
 [00:59:14] Caller 4:  
-When I woke up, came back. They were there. Fires signaling. Okay, they they were speaking in a language that that I didn't didn't know, but I understood.
+When I woke up, came back. They were there. Fires signaling. Okay, they were speaking in a language that that I didn't didn't know, but I understood.
 
 [00:59:23] Art Bell:  
 All right.
@@ -1357,7 +1357,7 @@ And that one was one. You know, I was like 12 years old or so, and so I had no i
 How could you not? You know, how can you not? I mean, once you have seen, or even twice, you have seen something of that sort. If you're not interested, then your heart's not beaten.
 
 [01:30:51] Caller 13 (Matt):  
-Oh yeah, well it's been beating. I'm always looking, and you know, I I would like to make contact. And since that's your topic tonight, you know, I think a lot of us would like to make contact.
+Oh yeah, well it's been beating. I'm always looking, and you know, I would like to make contact. And since that's your topic tonight, you know, I think a lot of us would like to make contact.
 
 [01:31:02] Art Bell:  
 Well, you're right about that. Thank you very much for the call and the shout out to the fantastic forum folks. I guess it is about contact, you know. When you just throw throw the lines open, you never know what you're going to get. You do tend to get a pattern, and so far tonight, obviously, that's the pattern. Sightings, contacts, first time caller line. You're on the air. Hi.
@@ -2040,7 +2040,7 @@ Okay, my husband and I camp a lot, and we were in Michigan City, Indiana, and we
 Sure.
 
 [02:03:58] Caller 23 (Teresa):  
-They looked at us like we were crazy and said there had only been one to begin with. There was never two of them, but yet we have them on pictures. We we both saw them. You know, this was every day, two or three times a day, going to town to get food.
+They looked at us like we were crazy and said there had only been one to begin with. There was never two of them, but yet we have them on pictures. We both saw them. You know, this was every day, two or three times a day, going to town to get food.
 
 [02:04:13] Art Bell:  
 Well, I don't know what
@@ -2058,7 +2058,7 @@ Yeah.
 I don't know. I've heard so many stories over years of what appear to be steps into other dimensions, or time slips, or little things that seem out of place that happen in just regular course of life. A lot of people probably don't even notice or don't pay attention, and then every now and then somebody does, and boom, you catch it.
 
 [02:04:47] Caller 23 (Teresa):  
-Yeah, this nothing ever you know happened to us like that before. This was just a one-time occurrence, and we we both saw. If it had just been one of us, it would be different. But you know, having both seen it, and you know, everybody just saying, "No, there's only been one." We're just wondering, you know, maybe maybe a coast to coast listener has had the same experience.
+Yeah, this nothing ever you know happened to us like that before. This was just a one-time occurrence, and we both saw. If it had just been one of us, it would be different. But you know, having both seen it, and you know, everybody just saying, "No, there's only been one." We're just wondering, you know, maybe maybe a coast to coast listener has had the same experience.
 
 [02:05:06] Art Bell:  
 Oh, that you can depend on. Thank you very much.
@@ -2401,7 +2401,7 @@ Yes, and I'm listening on CC Radio, of course.
 My stations I listen to would be the eleven ten and twelve ten. But I believe the crop circles are the poachers in the divine garden of souls. And Ed Dames has talked about this that we really are a crop of souls.
 
 [02:23:14] Art Bell:  
-Yeah. Oh yes, and many and others have as well. It's a fascinating theory. Poachers in in the divine crop of souls, garden of souls, garden of souls. Well, and
+Yeah. Oh yes, and many and others have as well. It's a fascinating theory. Poachers in the divine crop of souls, garden of souls, garden of souls. Well, and
 
 [02:23:24] Caller 28 (Paul):  
 Of course there is the prime directive, like in *Star Trek*, and only deception can be used. In other words, there can be no interference, but they can use deception. And I believe that the UFOs and the crop circles are based basically the deceptive interference.
@@ -2497,7 +2497,7 @@ But I also always thought that the second coming would be, like they said, there
 Well, maybe. I don't know though how it can be preceded by signs in the heavens when the instructions are to ignore them as wicked evil things. So I don't know how you're going to know when the real McCoy is here.
 
 [02:26:38] Caller 29 (Tony):  
-Well, I think that they they really didn't want us to know that maybe to prepare ourselves, because like they say, it's either going to be a mass evacuation or like a tribulation. If people will be caught up, one will be left behind, and the other will will be taken.
+Well, I think that they really didn't want us to know that maybe to prepare ourselves, because like they say, it's either going to be a mass evacuation or like a tribulation. If people will be caught up, one will be left behind, and the other will will be taken.
 
 [02:26:58] Art Bell:  
 Ah, the great sucking sound, the lifting of what about half or better?
@@ -2673,7 +2673,7 @@ And and these guys came out and they were gray. They, I tell you, these were the
 You pepper sprayed grays?
 
 [02:35:54] Caller 32 (Frank):  
-Yeah, yeah. They they didn't like that one.
+Yeah, yeah. They didn't like that one.
 
 [02:35:56] Art Bell:  
 Oh, I'm sure with those big eyes, my God, man. And so what happened when you hit them with the pepper spray? What happened?
@@ -2685,7 +2685,7 @@ Well, I tell you, they start hopping around. They don't have no eyelids.
 They were hopping around. Oh, that's right, no eyelids. Oh my God!
 
 [02:36:08] Caller 32 (Frank):  
-They they were mad at me. I tell you, and one of them that I didn't get real good.
+They were mad at me. I tell you, and one of them that I didn't get real good.
 
 [02:36:13] Art Bell:  
 Yeah.
@@ -2908,7 +2908,7 @@ But with a with a pattern of a torn pajama arm on it.
 Oh man! Now,
 
 [02:44:28] Caller 35:  
-When I went down into the basement, my mother was doing the laundry, and she she asked me to get the mail, which was in the garage, past the basement. So I walked, and I'm going as fast as I can. So I walked to get the mail, and when I I noticed something on the right, lots of cobwebs, and my father had a an old saw, like a Shopsmith or a skillsmith or whatever they're called.
+When I went down into the basement, my mother was doing the laundry, and she asked me to get the mail, which was in the garage, past the basement. So I walked, and I'm going as fast as I can. So I walked to get the mail, and when I noticed something on the right, lots of cobwebs, and my father had a an old saw, like a Shopsmith or a skillsmith or whatever they're called.
 
 [02:44:49] Art Bell:  
 Yes.

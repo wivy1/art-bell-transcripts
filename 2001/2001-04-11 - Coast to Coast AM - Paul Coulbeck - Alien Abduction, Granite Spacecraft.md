@@ -3215,7 +3215,7 @@ Yes.
 And where was I going? To be prepared for all this and to you know make sure you're ready and all that fun stuff. Well, some of the weird things that happen, of course, with the stock market and the weather changes and the earth changes, and how in the last hundred years we've advanced more technologically than in the last 10,000 years. And this is all prophesied in the Bible, and you know I'm sure every other religion has had the same prophecies. And the question I had, which continues on with what I'm saying, is how the end of the earth is supposed to be destroyed by fire. And he was mentioning the dim sun or the dark star. Yes. Is that related to like a heat exchange, a heat burst, some kind of? Oh,
 
 [03:04:24] Art Bell:  
-actually, if I recall correctly, I I think that Paul said that the earth would pass through virtually a tongue of flame from the sun, or a portion of the sun that was ripped away when this thirty-three thousand year boomerang comes back. Right. Right. Is that right? Correct. Yes.
+actually, if I recall correctly, I think that Paul said that the earth would pass through virtually a tongue of flame from the sun, or a portion of the sun that was ripped away when this thirty-three thousand year boomerang comes back. Right. Right. Is that right? Correct. Yes.
 
 [03:04:44] Caller 16 (David):  
 And the other thing is how.
@@ -3254,7 +3254,7 @@ I believe in God, and yes, I would say I'm a religious person.
 Do you make biblical connections with what Daniel H is doing? And—
 
 [03:06:18] Paul Coulbeck:  
-Well, I found it interesting. He brought up a couple of ideas, like wheels within wheels. I hadn't even thought of anything like that. was interesting, but there are other effects that they they have told us that are going to be coming because of these shifts in magnetic fields and and and electrical fields and things that they said there there would begin to be insanities on the earth, and that about that you know around this time that there would begin to be insanities
+Well, I found it interesting. He brought up a couple of ideas, like wheels within wheels. I hadn't even thought of anything like that. was interesting, but there are other effects that they have told us that are going to be coming because of these shifts in magnetic fields and and and electrical fields and things that they said there there would begin to be insanities on the earth, and that about that you know around this time that there would begin to be insanities
 
 [03:06:51] Art Bell:  
 insanities on earth
@@ -3473,10 +3473,10 @@ Martin, and I think he would have gone to the Book of Ezekiel, and perhaps this 
 Yep.
 
 [03:19:37] Caller 19:  
-And the same message was given to Ezekiel to tell the people to righteous themselves to have the positive thoughts, and I mean all of it's it's all been in front of our face for so long, and you know you can't see for the forest for the trees for the situation. But you know I I wish I had the funds to help you, and and I'll pray for you, and I continue good work because yes, this world does need a great deal of positive thought before we do get blasted right out of the sky.
+And the same message was given to Ezekiel to tell the people to righteous themselves to have the positive thoughts, and I mean all of it's it's all been in front of our face for so long, and you know you can't see for the forest for the trees for the situation. But you know I wish I had the funds to help you, and and I'll pray for you, and I continue good work because yes, this world does need a great deal of positive thought before we do get blasted right out of the sky.
 
 [03:20:06] Art Bell:  
-Yeah, hear, hear. All right. Well, she just echoed what everybody else has been saying that this has always been in front of us in one way or the other. It's always been there. It's a completely different scheme of technology. In other words, as was pointed out earlier in the show, if you heard it, and I'm trying to remember the exact words. Oh yes, I believe you said Paul that they they had amplification technology versus our expansion technology. And expansion technology you defined as blowing things up using the what's here on earth and all the rest of it, right? That's right. The kind of industrial revolution we've had and the direction with technology we've taken is not necessarily at all anything like what they took.
+Yeah, hear, hear. All right. Well, she just echoed what everybody else has been saying that this has always been in front of us in one way or the other. It's always been there. It's a completely different scheme of technology. In other words, as was pointed out earlier in the show, if you heard it, and I'm trying to remember the exact words. Oh yes, I believe you said Paul that they had amplification technology versus our expansion technology. And expansion technology you defined as blowing things up using the what's here on earth and all the rest of it, right? That's right. The kind of industrial revolution we've had and the direction with technology we've taken is not necessarily at all anything like what they took.
 
 [03:21:03] Paul Coulbeck:  
 They went. I it almost sounds to me like they went a more natural route.

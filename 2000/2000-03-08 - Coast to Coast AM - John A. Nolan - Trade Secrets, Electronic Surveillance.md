@@ -11,16 +11,16 @@ From the high desert in the Great American Southwest, the soggy Southwest. It's 
 Here comes that program heard from Hawaii to the Caribbean to South America to North, all the way to Poland, worldwide on the internet. Coast to Coast AM. Hi there, I'm Art Bell. Great to be with you this morning. Well, let's see the news. What a surprise! Bill Bradley readied an endorsement of Al Gore. So, in other words, if Bill Bradley is endorsing Al Gore, that means Bill Bradley's out of there. So that race over. John McCain canceled further campaign events and signs his presidential some signs rather that his presidential nod was about at an end. So it's all it's all over. But the voting, the shouting, the screaming. sadly predicted, Bush Gore, Bush Gore Gore Bush, Gore Bush Bush Gore. God, who even cares? This has just caused me to lose all interest in the race between these guys. I don't care. They're going to talk some real different talk. That's what you know. That's what I have to say about Bush Gore. They're going to talk some real different talk. Their rhetoric is going to be very specific toward the party faithful. And the difference in the way the two of them would govern isn't this much. And I'm holding my fingers as close together as I can get them. That's my opinion. That's there's no difference in the way they're going to govern. So, you know, that's what this kind of thing that, in my opinion, gives gives a lot of ammunition to all the conspiracy people who are always saying the fix is in, and you know, at the top, the thing that's going to happen is going to be the party thing, the money thing. Can't argue with that, huh? Certainly the way it turned out. So again, my comment in the election, and I will not do this much more. I promise. Absolutely disinterested. interested. Now, something kind of intriguing. Oh my! This this mission to Mars movie. I may have some answers for you tonight. I don't know. I've got some feedback now. I don't have the trailer yet-the one Richard was talking about. But a zillion people have written to me saying they have seen the trailer. So it exists out there. The websites don't point to it. The ones that you gave me-the URLs you gave me-they don't have the original face on Mars in the trailer, movie trailer or preview, as some people know them. I haven't seen it yet, but a zillion people have said, " Yeah, it's there." I got this email from somebody supposedly on the inside, and it says, " Unfortunately, the conspiracy ( in quotes) trailer was originally conceived by the advertising department. And yes, somebody there did indeed say, ' I bet this'll drive Hoagland effing nuts.' My my emailer says, ' Ah, the price of celebrity, Richard.' There were two. He goes on. This is Mr. Well, we'll just use C R. There were two. C R says there were two separate endings filmed. Indeed, I have no idea which one was prepped for distribution. This is not an uncommon practice. M2M or Mission to Mars was well tested at consumer opinion services. Well, maybe, but this is one explanation, and I got a lot of these, so it may be. Just let me read it. This is Rick. Rick writes, dear Art. I I just got back last night from a theater employee screening of Mission to Mars. My girlfriend called and said that they were going to show it. She works at the theater, so I jumped in my little Geo Metro mobile and was there. I think the real reason De Palma left town was because of negative press. This was a long, bad movie. I really wanted to like it, and it does have its moments. They actually had character development, which most MTV watching people have no time for. Somewhat like The Right Stuff did, which was great. The audience was composed of theater workers and their girlfriends and boyfriends, and no doubt few other people who must have been friends of friends. Sounds right, doesn't it? He goes on now. Here's where he fries it. About 20 minutes into the movie, the hissing began, and by the time people started dying in the movie. People in the theater were shouting, " I'm glad you're dead!" I hadn't seen anything like this since Jar Jar Binks first appeared on the screen. But back to De Palma. I came home and heard your show with Richard. And I think the real reason he left was so many bad reviews. I don't. I don't think any filmmaker of his status wants to face bad press. Well, I don't know. He'll eventually have to say something, right? I have no way of knowing whether this is the way you or I would feel. Here's another one. I have so many. Dear Art, I've been listening to last night's archive show from the internet. Obviously written today. My wife was able to procure two passes to the sneak preview of M to M, and we saw it last night in Cincinnati. Here in Cincinnati. Now I'm not going to go into any details because I don't want to spoil your viewing, but I will say that we were terribly disappointed with the picture's production. The basic story is good. Obviously, the writers listened intently to Coast to Coast AM and Richard. Contrary to possible implications, Richard raised pertaining to the flight of De Palma. I feel he fled due to embarrassment. So there is a couple of really heavy wraps on this movie. Now I wonder if how the rest of us will view this. 2001 when that movie came out? People in droves were saying, " Hey, I don't get it." Actually, a lot of people still don't get it today. I'm not sure I do. I have my own concept of the ending of that movie, but it was it became a wonderful cult movie, right? 2001 was was great. So maybe this is in that category. You know the one the the line here that worries me is the one that says about 20 minutes into the movie, the hissing began, and by the time people started dying in the movie, people were shouting, " I'm glad you're dead." got to be that's pretty pretty rough stuff, I would say. But you've got to consider that this is a distinct possibility of all the other ones that we have been considering. This area got a picture I want you to see. Tomorrow night we're going to have a really unusual lady here, a Georgia Durante. Now, Georgia wrote a book called The Company She Keeps. Georgia was a getaway driver, a getaway driver for the mafia. And I got to tell you, if ever there was a classic photograph, the one I'm going to send you up to my website to see, is really a classic photograph. First of all, Georgia is, by anybody's definition, a stone fox. Oh, I mean, she is really good looking. But a getaway driver for the mafia. Now that's that's going to be an interesting story. I just, you've got to see the photograph of this lady. It's going to be on tomorrow night. Absolute stone fox, drove for the mafia. I wonder how much she'll say. Don't you? Wonder how much she'll tell us.
 
 [00:09:44] Art Bell:  
-All right, I have some serious news here. This is from all of you. For example, Hi, Art, the winds in western Nebraska, eastern Wyoming, and the Denver-Boulder area were up to a hundred miles per hour last night and into today. A whole subdivision has been evacuated outside Boulder. Now, you listen to this: a hundred mile per hour winds. A lot of roofs gone, of course, power lines down. What you would expect from hundred mile an hour winds, but that's serious, serious stuff. Western Nebraska, Eastern Wyoming, and the Denver-Boulder area. Then I got this: heartbreaking news. The city of Milwaukee was hit by a tornado. Now I don't know that Milwaukee was hit. Somebody in Milwaukee can tell me. I don't know what " hit" means. It says here, here in winter, numerous reports of injuries, damages, especially by the Milwaukee Airport. Breaking news, he says. Wow. Well, I don't have any other news article on it, but I don't doubt it. There probably was a tornado somewhere near Milwaukee. Somebody I'm sure will tell us. Or how about this? Seventy broke records yesterday as the March heat wave continued to build across the Northeast and the Great Lakes states. Temperatures have touched 80 degrees. 80 degrees, West Virginia, Virginia, Maryland, Pennsylvania, New York City, and New Jersey will have a cooler day as a kind of backdoor cold front comes down. But I guess you know what I'm trying to say to you is, and late in the show yesterday, I read to you an article entitled "Science Turns to Indians," and what it is is basically that NASA has decided that they are going to put money into having consultations with American natives about climate change. Now you can read this article if you want to. It was a Gazette News Service article by Missy Globerman entitled "Science Turns to Indians." And I wish some climatologist would call me. Maybe one with guts. You know why? Because our our weather is not just wrong now. It's way wrong. Everything is wrong everywhere. Everything has been upside down. The weather has obviously massively changed on us. Certainly, in my opinion, from reading the stories, I think most of you share that. So, in my opinion, it is time for some climatologist who cares about all of us out here to come forward with something other than El Niño, La Niña, or whatever else you've got to explain away the outrageously changed weather. And in my view, it's just beginning. I mean, it's just beginning. So, I want somebody to come forward. I I don't know how else to appeal other than to say, some climatologist who's willing to discuss, perhaps come and calm our fears, and maybe he will tell us that why all of this is normal, a normal cyclical thing within the weather cycles, and you know that might be something I guess a climatologist might say, but, and that's fine, I understand why they would say it, but I've got to I've got to tell you this, I wouldn't believe it.
+All right, I have some serious news here. This is from all of you. For example, Hi, Art, the winds in western Nebraska, eastern Wyoming, and the Denver-Boulder area were up to a hundred miles per hour last night and into today. A whole subdivision has been evacuated outside Boulder. Now, you listen to this: a hundred mile per hour winds. A lot of roofs gone, of course, power lines down. What you would expect from hundred mile an hour winds, but that's serious, serious stuff. Western Nebraska, Eastern Wyoming, and the Denver-Boulder area. Then I got this: heartbreaking news. The city of Milwaukee was hit by a tornado. Now I don't know that Milwaukee was hit. Somebody in Milwaukee can tell me. I don't know what " hit" means. It says here, here in winter, numerous reports of injuries, damages, especially by the Milwaukee Airport. Breaking news, he says. Wow. Well, I don't have any other news article on it, but I don't doubt it. There probably was a tornado somewhere near Milwaukee. Somebody I'm sure will tell us. Or how about this? Seventy broke records yesterday as the March heat wave continued to build across the Northeast and the Great Lakes states. Temperatures have touched 80 degrees. 80 degrees, West Virginia, Virginia, Maryland, Pennsylvania, New York City, and New Jersey will have a cooler day as a kind of backdoor cold front comes down. But I guess you know what I'm trying to say to you is, and late in the show yesterday, I read to you an article entitled "Science Turns to Indians," and what it is is basically that NASA has decided that they are going to put money into having consultations with American natives about climate change. Now you can read this article if you want to. It was a Gazette News Service article by Missy Globerman entitled "Science Turns to Indians." And I wish some climatologist would call me. Maybe one with guts. You know why? Because our our weather is not just wrong now. It's way wrong. Everything is wrong everywhere. Everything has been upside down. The weather has obviously massively changed on us. Certainly, in my opinion, from reading the stories, I think most of you share that. So, in my opinion, it is time for some climatologist who cares about all of us out here to come forward with something other than El Niño, La Niña, or whatever else you've got to explain away the outrageously changed weather. And in my view, it's just beginning. I mean, it's just beginning. So, I want somebody to come forward. I don't know how else to appeal other than to say, some climatologist who's willing to discuss, perhaps come and calm our fears, and maybe he will tell us that why all of this is normal, a normal cyclical thing within the weather cycles, and you know that might be something I guess a climatologist might say, but, and that's fine, I understand why they would say it, but I've got to I've got to tell you this, I wouldn't believe it.
 
 [00:14:11] Art Bell:  
 There's something else happening, and I don't think they know what it is, and I think they want to know, and I think they're trying to find out, and I think, as we discussed last night on the show, that NASA's going to the American natives is not just some political tactic. I think they know something's wrong, and they're doing that is roughly the, in my mind, the equivalent of, well, how best to put it? It's the equivalent of a police force that has been trying to solve some sort of a murder, some sort of hard to solve, no clues, don't know what the hell we're doing, murder. You know, finally somebody picks up a phone and calls a psychic. And so, to me, NASA is doing this is almost in that category. I really think that's a pretty good parallel. So, I'm after a climatologist. You know how to reach me. Art Bell at `mindspring.com` is my email. If any climatologists out there would like to come and attempt to tell us what's going on, I would very much appreciate that. I'm sure the audience would too. We'll be right back.
 
 [00:15:53] Art Bell:  
-Right, as you know, I sleep a weird double shift to be able to do this program, and so I have a lot of sleep interruptions. So I have a lot of dreams, and here's a dream I had last night. And you can laugh at it if you want, but it's dead truth. I have never in my life. First of all, you should know I have never been a salesman. By that I mean somebody who calls up people and sells, even commercial advertising on the radio and television or any media. Or never sold vacuum cleaners, encyclopedias, or I've never been a salesman and sold anything in my life. But last, the dream I had last night was like a scene out of Glen, Glengarry Glen Ross, the movie. You may not have seen that, or you may have, about some real estate salesman, and it was a pretty sad movie. But it was like a scene out of that, except get this. I've been I was hired by this company to do advertising in a world under the earth where gnomes lived, whole world down there. And moreover, there were levels of this world, and you had to walk down steps to get to either. And I was complaining bitterly about there not being any elevator. Nevertheless, you had to. had to. I needed this job, I guess, in my dream, and I forget it paid sixty or seventy thousand dollars to start. I'm trying to give you an idea of the detail of this dream, and I I went down. For example, one of my clients was going to be this gnome, this little gnome, that had advertising tattooed all over him, and this was going to be one of my clients. And I'm thinking, what the hell am I getting into? And the world above, even the office, the scene out of Glen, Glengarry Glen Ross. That's hard to say, especially fast. Glengarry Glen Ross. Was that the flora was collapsing, and the and the world on top was slowly falling in on the gnomes. Anyway, the dream went on in great detail. It's like I was just dropped into somebody else's body. Had no relationship to my life whatsoever that I know of. I know dream interpreters will say yes, of course it has some relationship to your life right now. But it was a cool, it was a weird dream, and I felt like I worked when I was done.
+Right, as you know, I sleep a weird double shift to be able to do this program, and so I have a lot of sleep interruptions. So I have a lot of dreams, and here's a dream I had last night. And you can laugh at it if you want, but it's dead truth. I have never in my life. First of all, you should know I have never been a salesman. By that I mean somebody who calls up people and sells, even commercial advertising on the radio and television or any media. Or never sold vacuum cleaners, encyclopedias, or I've never been a salesman and sold anything in my life. But last, the dream I had last night was like a scene out of Glen, Glengarry Glen Ross, the movie. You may not have seen that, or you may have, about some real estate salesman, and it was a pretty sad movie. But it was like a scene out of that, except get this. I've been I was hired by this company to do advertising in a world under the earth where gnomes lived, whole world down there. And moreover, there were levels of this world, and you had to walk down steps to get to either. And I was complaining bitterly about there not being any elevator. Nevertheless, you had to. had to. I needed this job, I guess, in my dream, and I forget it paid sixty or seventy thousand dollars to start. I'm trying to give you an idea of the detail of this dream, and I went down. For example, one of my clients was going to be this gnome, this little gnome, that had advertising tattooed all over him, and this was going to be one of my clients. And I'm thinking, what the hell am I getting into? And the world above, even the office, the scene out of Glen, Glengarry Glen Ross. That's hard to say, especially fast. Glengarry Glen Ross. Was that the flora was collapsing, and the and the world on top was slowly falling in on the gnomes. Anyway, the dream went on in great detail. It's like I was just dropped into somebody else's body. Had no relationship to my life whatsoever that I know of. I know dream interpreters will say yes, of course it has some relationship to your life right now. But it was a cool, it was a weird dream, and I felt like I worked when I was done.
 
 [00:20:19] Art Bell:  
-There never is going to be another ABBA. They they were just absolutely one of the best of the entire genre, as far as I'm concerned. They recently turned down a billion dollars to get back together again. I think it was a wise decision.
+There never is going to be another ABBA. They were just absolutely one of the best of the entire genre, as far as I'm concerned. They recently turned down a billion dollars to get back together again. I think it was a wise decision.
 
 [00:20:39] Art Bell:  
 Even ABBA could never be that again. Absolute perfection in music. By the way, the photograph I want you to see of Georgia Durante, who's going to be on tomorrow night, is on my website now. The way to get to it is good. Go down to her name, and just to the right of her name, this woman who was a getaway driver for the mafia has her photograph. And boy, I'm telling you, an absolute stone fox, Mrs. Soprano, off on the way, and more. It's going to be an interest should be a very interesting interview tomorrow night. John Nolan here at the top of the hour, and we'll be talking more about Echelon and other stuff like Echelon. So that should be interesting. In the meantime,
@@ -107,7 +107,7 @@ With your gentleman, the the
 Desert Chad was that his name? Desert Chad at the phone booth out in the middle of nowhere. Yes,
 
 [00:25:04] Caller 2:  
-Right. I I kind of found it hard to believe some of the things he was saying. I saw a thing on his on either like on a 2020 or a Dateline something like that, one of those type shows.
+Right. I kind of found it hard to believe some of the things he was saying. I saw a thing on his on either like on a 2020 or a Dateline something like that, one of those type shows.
 
 [00:25:14] Art Bell:  
 Yes,
@@ -125,7 +125,7 @@ Okay, what was his website again? Because I'd like to.
 It's on mine. I don't know it offhand, but if you go to my website, the link is up there right now.
 
 [00:25:45] Caller 2:  
-Okay, and also with your urban legends last night, I really get into that sort of thing, and so I enjoyed your show last night tremendously. I I drive every night from Knoxville to Nashville, Tennessee, and back, and I you and Rollye keep me company all night long.
+Okay, and also with your urban legends last night, I really get into that sort of thing, and so I enjoyed your show last night tremendously. I drive every night from Knoxville to Nashville, Tennessee, and back, and I you and Rollye keep me company all night long.
 
 [00:26:02] Art Bell:  
 There was one. There was one, sir, that we didn't cover, and I'm so sorry we didn't. It's the one about the fireman who's out skin diving, who gets scooped up by the helicopter that's picking up water to put out fires.
@@ -188,7 +188,7 @@ Well, see, and how
 Can how can how can you compete
 
 [00:27:16] Art Bell:  
-With political parties that damn near do that? I mean, George Bush had an interior decorator for his campaign office in in Austin, an interior decorator.
+With political parties that damn near do that? I mean, George Bush had an interior decorator for his campaign office in Austin, an interior decorator.
 
 [00:27:25] Caller 3 (Towasi):  
 That's pretty sick. But but here's my encouragement. My encouragement is that one of the candidates.
@@ -212,7 +212,7 @@ The one area, by the way, in which Whitley and I somewhat differ.
 I really think that you're on the money with the bit about riding bicycles and getting away from the fossil fuels.
 
 [00:28:05] Art Bell:  
-I I absolutely agree with that position. However, I don't think there's one chance in hell that that's going to happen. Not a chance. If you think people are going to cast away their automobiles, which rank probably somewhere next to the wife in terms of endearing feelings, or maybe sometimes even ahead of in some cases. You're crazy. People are not going to give up their cars. Forget it.
+I absolutely agree with that position. However, I don't think there's one chance in hell that that's going to happen. Not a chance. If you think people are going to cast away their automobiles, which rank probably somewhere next to the wife in terms of endearing feelings, or maybe sometimes even ahead of in some cases. You're crazy. People are not going to give up their cars. Forget it.
 
 [00:28:34] Caller 3 (Towasi):  
 In Eugene here, we have actually quite a few people who have done it. And sitting in my picture window every morning, you see easily a dozen people ride by on their bikes, and that's too.
@@ -323,7 +323,7 @@ Yes.
 You really don't sound like. Do we see? You never sound like Art, but you really don't sound like Art.
 
 [00:32:57] Art Bell:  
-You know, I I can't even get a thrill out of that line anymore.
+You know, I can't even get a thrill out of that line anymore.
 
 [00:33:00] Caller 6 (Bill):  
 Oh, really?
@@ -379,7 +379,7 @@ Damn! Do you know that you're only like the fifth caller to discover that, sir?
 No, I'm serious.
 
 [00:33:50] Art Bell:  
-I'm serious too. You're only the fifth one in, in the history of the show. You're only you're only the fifth caller.
+I'm serious too. You're only the fifth one in the history of the show. You're only you're only the fifth caller.
 
 [00:33:56] Caller 6 (Bill):  
 It's all pre-recorded then.
@@ -714,7 +714,7 @@ I guess that one of the questions is: To what extent are you willing to give up 
 For for safety.
 
 [00:50:49] John A. Nolan:  
-Yeah, in in exchange for your safety. And I would venture that if somebody were to have a complete and full understanding of the degree to intelligence operations have been successful impediments to international terrorist activities directed against and within the United States.
+Yeah, in exchange for your safety. And I would venture that if somebody were to have a complete and full understanding of the degree to intelligence operations have been successful impediments to international terrorist activities directed against and within the United States.
 
 [00:51:13] Art Bell:  
 I don't doubt it for a second.
@@ -750,7 +750,7 @@ I understand. I understand that wholeheartedly. What I am suggesting is that if 
 You're probably right.
 
 [00:52:05] John A. Nolan:  
-Actually, well, you know, if you look at the East Bloc, people who live in in Eastern Europe and people who are still very much communist-oriented people in the former Soviet states.
+Actually, well, you know, if you look at the East Bloc, people who live in Eastern Europe and people who are still very much communist-oriented people in the former Soviet states.
 
 [00:52:17] Art Bell:  
 Oh yes.
@@ -1130,7 +1130,7 @@ And so you're saying you have hired former KGB agents.
 Oh, sure.
 
 [01:14:09] Art Bell:  
-Yeah, because they they need the bucks. That's for sure.
+Yeah, because they need the bucks. That's for sure.
 
 [01:14:11] John A. Nolan:  
 Sure, they're in business just like we're in business, and they have access to information of competitive value relating to businesses in the former Europe in the former Soviet states. And when we have clients who are interested in doing business in those areas, they come to us and say, "Do you have people whom you can access there?" And the answer is yes. We've built up a network around the world of former intelligence officers from a variety of friendly and not so former friendly countries. And when we're getting information on behalf of our clients, we're using a wide range of people like that. Okay, so this group of former KGB, GRU guys made me an interesting offer not too long ago, probably 10 months ago. We haven't taken them up on it. We haven't had an occasion to do it yet.
@@ -1403,7 +1403,7 @@ No, I would not.
 You wouldn't.
 
 [01:28:38] John A. Nolan:  
-No, I I would not simply because I I try and look at the history of our civilization and I look at people doing things now that ten years ago, fifteen years, thirty years ago, fifty years, a hundred years ago they would never have thought about doing to their fellow man, and there has to be some influence. I mean, I really believe in the in the balance between good and evil, and I mean, you know, I spent twenty plus years in the intelligence community was looking after things that I thought had relationship to the forces of good versus the forces of evil, and I firmly and fully believe that that somebody is an influencing agent, either for good or for bad. And in our situation these days, we got an awful lot of evil about in the world.
+No, I would not simply because I try and look at the history of our civilization and I look at people doing things now that ten years ago, fifteen years, thirty years ago, fifty years, a hundred years ago they would never have thought about doing to their fellow man, and there has to be some influence. I mean, I really believe in the in the balance between good and evil, and I mean, you know, I spent twenty plus years in the intelligence community was looking after things that I thought had relationship to the forces of good versus the forces of evil, and I firmly and fully believe that that somebody is an influencing agent, either for good or for bad. And in our situation these days, we got an awful lot of evil about in the world.
 
 [01:29:30] Art Bell:  
 Yes, but is there any place in the world to equal the intelligence agency with regard to its view of good and bad, and any place where it is more mixed, where it is harder to delineate between good and bad than in the kind of work you do?
@@ -1724,7 +1724,7 @@ Yeah, and then they.
 What the hell?
 
 [01:47:19] John A. Nolan:  
-I have no idea. They they raised it apparently.
+I have no idea. They raised it apparently.
 
 [01:47:22] Art Bell:  
 Ho
@@ -1814,7 +1814,7 @@ Good. I was wondering. Speaking of the governments and what they can do and what
 What what about Egypt
 
 [01:49:14] Caller 9 (JD):  
-Tonight? They they found those hundred mummies intact, but they've had. I guess they found them three years ago, and Egypt's been keeping them a secret for the past three years.
+Tonight? They found those hundred mummies intact, but they've had. I guess they found them three years ago, and Egypt's been keeping them a secret for the past three years.
 
 [01:49:26] Art Bell:  
 I knew about them, sir.
@@ -2154,7 +2154,7 @@ Yes.
 I don't know if you saw that.
 
 [02:01:08] Art Bell:  
-I I don't need to have seen it. Call it. Oh yeah. No, I don't. I know. It is simply what the
+I don't need to have seen it. Call it. Oh yeah. No, I don't. I know. It is simply what the
 
 [02:01:14] Caller 12:  
 Guys are talking about.
@@ -2301,7 +2301,7 @@ Let's say you want to email a friend and you want it to be secure. The urban leg
 Good privacy, right?
 
 [02:09:46] Art Bell:  
-That nobody is going to be able to read what you have sent. But the probable truth of the matter is that that's bull poop, and that if our agencies had the ability to decrypt PGP, we wouldn't know about it. They they obviously wouldn't tell us. True. Because now we can sit here thinking that in safety we are encrypting what we're sending, nobody can read it. I don't believe that for a second, John.
+That nobody is going to be able to read what you have sent. But the probable truth of the matter is that that's bull poop, and that if our agencies had the ability to decrypt PGP, we wouldn't know about it. They obviously wouldn't tell us. True. Because now we can sit here thinking that in safety we are encrypting what we're sending, nobody can read it. I don't believe that for a second, John.
 
 [02:10:21] John A. Nolan:  
 Well, you know, I agree with you. You do? Yes, because there isn't there isn't an encryption protocol that is not susceptible to being decrypted, except for what, of course, are known throughout the trade as one-time pads.
@@ -2640,7 +2640,7 @@ Children and. Well, and what exactly are you talking about?
 Well, it's the same type of psychology that Adolf Hitler used in his rise to power. The more and more you check it out, the more you'll find out about it, and it's a psychological warfare type of thing. And I do think that the CIA is partly behind and it's being used on children in schools, and that's another method that Hitler used to brainwash the children. And you have to remember that it was the Nazis that was brought over here by the CIA and helped them set up their organization. And it's in other words, you've got
 
 [02:24:17] Art Bell:  
-Yeah, but we didn't we we didn't bring the Third Reich over here. We we brought scientists over here to help with our space program. Scientists,
+Yeah, but we didn't we we didn't bring the Third Reich over here. We brought scientists over here to help with our space program. Scientists,
 
 [02:24:27] Caller 16:  
 Scientists,

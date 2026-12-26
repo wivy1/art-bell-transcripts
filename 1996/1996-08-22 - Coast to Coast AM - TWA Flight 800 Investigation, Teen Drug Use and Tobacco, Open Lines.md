@@ -1549,7 +1549,7 @@ Good morning, Art Bell. This is Dave in Honolulu, Hawaii.
 Yes, sir.
 
 [02:04:57] Caller 23 (Dave):  
-Well, here lately we've had even the police have reported we've had a lot of Mexicans come moving in. Drug use has gone up rampantly, and we now have gangs all over, really, really bad. And the freeway signs look like they did in look like they do in Los Angeles. We we never had that before. In the last eighteen months or the twenty four months, it's unbelievable the graffiti that's showing up all over the beautiful island.
+Well, here lately we've had even the police have reported we've had a lot of Mexicans come moving in. Drug use has gone up rampantly, and we now have gangs all over, really, really bad. And the freeway signs look like they did in look like they do in Los Angeles. We never had that before. In the last eighteen months or the twenty four months, it's unbelievable the graffiti that's showing up all over the beautiful island.
 
 [02:05:22] Art Bell:  
 Well, I guess Hawaii is not by itself. It's perhaps lagging a little bit, but here in the continental U.S., it's even worse.
@@ -1678,7 +1678,7 @@ To. We have a precedent.
 All right, I didn't say, yeah, I didn't say that I didn't want to change the way we're doing it because I do.
 
 [02:14:16] Caller 24 (BJ):  
-I agree with you a hundred percent. The use of drugs for recreational purposes in in any form, including alcohol, will do some harm to you to you physically. Alcohol is not good for you. Either is tobacco, marijuana, cocaine, magic mushrooms, any of the things you want to name. I agree, they're not good for you. I disagree vehemently with our approach to this issue as a criminal problem.
+I agree with you a hundred percent. The use of drugs for recreational purposes in any form, including alcohol, will do some harm to you to you physically. Alcohol is not good for you. Either is tobacco, marijuana, cocaine, magic mushrooms, any of the things you want to name. I agree, they're not good for you. I disagree vehemently with our approach to this issue as a criminal problem.
 
 [02:14:48] Art Bell:  
 Well,

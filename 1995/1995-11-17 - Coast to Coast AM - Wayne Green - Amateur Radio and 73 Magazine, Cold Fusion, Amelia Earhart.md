@@ -185,7 +185,7 @@ Yes, sir. I get a lot of faxes just like that. But you see, going to Macedonia a
 Well, orders are orders.
 
 [00:08:22] Art Bell:  
-Well, lawful orders are lawful orders, and I consider Michael New to have been lawful. And certainly putting people in gas chambers, civilians, is not lawful order. Setting fire to villages in in Vietnam is not a lawful order.
+Well, lawful orders are lawful orders, and I consider Michael New to have been lawful. And certainly putting people in gas chambers, civilians, is not lawful order. Setting fire to villages in Vietnam is not a lawful order.
 
 [00:08:36] Wayne Green:  
 Well, then that's a matter of subjective choice. He didn't think that that was a lawful order.
@@ -1729,7 +1729,7 @@ Oh no, it's improving. The first sunspots of the new cycle have started, and the
 I can't wait.
 
 [01:42:11] Wayne Green:  
-By the way, one thing I wanted to mention: you had a caller from Fresno, and I forgot to break in and say that they have a fabulous ragtime festival every November in in Fresno, and it'll it's something that anybody near there ought to go hear. My star performer, Scott Kirby, who is the top ragtime pianist in the world, is performing there.
+By the way, one thing I wanted to mention: you had a caller from Fresno, and I forgot to break in and say that they have a fabulous ragtime festival every November in Fresno, and it'll it's something that anybody near there ought to go hear. My star performer, Scott Kirby, who is the top ragtime pianist in the world, is performing there.
 
 [01:42:38] Art Bell:  
 All right, good plug. East of the Rockies, you're on the air with Wayne Green. Hello.

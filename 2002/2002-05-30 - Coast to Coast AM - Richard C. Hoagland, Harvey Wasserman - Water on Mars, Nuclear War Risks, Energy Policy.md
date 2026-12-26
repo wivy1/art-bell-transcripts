@@ -32,7 +32,7 @@ And I was preparing to have some reporters. You know, I still know a few in the 
 Gone.
 
 [00:07:04] Richard C. Hoagland:  
-And I said, you know, am I going crazy? Am I that I dream this? You know what? What the? So I I went and looked at all the other links that were attached to the press release that NASA put out, the JPL put out, the University of Arizona.
+And I said, you know, am I going crazy? Am I that I dream this? You know what? What the? So I went and looked at all the other links that were attached to the press release that NASA put out, the JPL put out, the University of Arizona.
 
 [00:07:17] Art Bell:  
 Yes.
@@ -574,7 +574,7 @@ Yeah.
 There's a game in Washington called plausible deniability. This is what NASA has done. They put all this data out there. They've stuck Boynton over at the American Geophysical Union conference this afternoon to give his paper. All right. The BBC and the Washington Times and the Post and NBC and Peter Jennings and all that have got the you know 3D animations. By the way, let me let me interrupt myself here.
 
 [00:30:52] Art Bell:  
-And by the way, Richard, I I get most of my good news from London. From London. And you know something that's interesting because the British press is highly restricted compared to the American press, and yet when it comes to American stories, I've got inevitably I get it from one of the big pieces of British press. That's where I get the news.
+And by the way, Richard, I get most of my good news from London. From London. And you know something that's interesting because the British press is highly restricted compared to the American press, and yet when it comes to American stories, I've got inevitably I get it from one of the big pieces of British press. That's where I get the news.
 
 [00:31:13] Richard C. Hoagland:  
 You you want to hear something really cool? We've just moved Enterprise to another server, and a neat guy named Olaf Phillips is our new Scotty. All right.
@@ -616,7 +616,7 @@ That is annoying. I mean, it's annoying, not not just on this story, Richard, bu
 Stories, and look, I remember I learned my journalism. You know that hat I wear at the knee of Walter Cronkite, the most trusted man in America for a reason. And the press now is not the press of then. If you could imagine that an agency could simply cancel a press conference on an earth-shaking story like this, and nobody would ask what the hell is going on, and all the folks that we kind of polled today through various sources, all the space reporters, all the guys that work the space beat, to a man, bought the NASA story that because of all the leaks, they didn't have to do anything. That's unconscionable for a real reporter to buy that malarkey.
 
 [00:32:53] Art Bell:  
-Well, it sure is. I, you know, I I don't know what else to say. It's the whole thing. Because
+Well, it sure is. I, you know, I don't know what else to say. It's the whole thing. Because
 
 [00:32:59] Richard C. Hoagland:  
 It's real. it's not the way a reporter's supposed to operate. You're supposed to say.
@@ -831,7 +831,7 @@ You sure you got it right, Art?
 [00:44:12] Art Bell:  
 Yeah. Okay. All right. Good. We've got an awful lot to talk about, Harvey. But before we get into the things that I know you and I probably are going to chat about for the lion's share of the evening, we have a situation where India and Pakistan are on the verge of nuclear war, in all probability, war, and it would certainly go nuclear very quickly. I think everybody knows that. Americans are being we're planning to evacuate Americans if necessary from Pakistan, Afghanistan, the or to Afghanistan perhaps from Pakistan. Who knows? Or even further away, maybe even home, because there might be a nuclear exchange. We've got Rumsfeld on the way over to try and broker. I'm sure some kind of let's not do this kind of deal. And and you know when he made a comment to reporters that not to attach too much importance to this trip, which I thought was really well, don't go.
 
-So I I wondered if you had any comments. They're saying let's see, twelve between nine and twelve million people would die, another two to seven million would be injured, and and then we would have to go in the U.S. We would have to go in and clean up the nuclear mess after after they were done.
+So I wondered if you had any comments. They're saying let's see, twelve between nine and twelve million people would die, another two to seven million would be injured, and and then we would have to go in the U.S. We would have to go in and clean up the nuclear mess after after they were done.
 
 [00:45:34] Harvey Wasserman:  
 Yeah, well, you know that we is a little suggestive. I mean, the tragedy is that you know Americans can be evacuated from the the that area, but we can't evacuate Americans from America. I mean, the radiation from Chernobyl, which was of one nuclear plant operated only four years, didn't have that much radiation in it. Really, got to the west coast of California in 10 days, and was tracked all the way across the United States. And there are those who believe that we had serious casualties.
@@ -1023,7 +1023,7 @@ You would kill them first.
 I would I would kill them first. It is it is an absolute crime against humanity. And once that cat is out the bag, people will die all over the planet, including my children. And you know, it's one thing, Slobodan Milosevic. You you know you can put him on trial. Idi Amin, all these other guys who committed crimes against humanity, they need to go on trial. But they did not use nuclear weapons. Nuclear weapons are a crime against all of humanity, not just the hundreds of thousands they may have killed in their own backyard. And it's an it's on another level, and it's got to be stopped. And that's why you know, as we'll get to it, I'm so opposed to nuclear power plants because their operation is equally irresponsible in many ways. There you go, Art. And what do you want? What do I really think, right?
 
 [00:59:50] Art Bell:  
-Yeah. What do you really think? Okay, well that's just fine. I cannot say as I disagree with you. I I have looked at the present war on terror, and by the way, most of these rats are hiding in Kashmir. It's now thought the exact area they'd be fighting over. Huh. And of course we we've had this has virtually stopped. By the way, the war on terrorism over there. In other words, we're not even we we don't even have people in the field at the moment hunting for Al Qaeda because of the threat of what's going on. I mean, that's how serious it is.
+Yeah. What do you really think? Okay, well that's just fine. I cannot say as I disagree with you. I have looked at the present war on terror, and by the way, most of these rats are hiding in Kashmir. It's now thought the exact area they'd be fighting over. Huh. And of course we we've had this has virtually stopped. By the way, the war on terrorism over there. In other words, we're not even we we don't even have people in the field at the moment hunting for Al Qaeda because of the threat of what's going on. I mean, that's how serious it is.
 
 [01:00:23] Harvey Wasserman:  
 Yeah.
@@ -1140,7 +1140,7 @@ Even that will do, Harvey, in terms of an argument about what kind of response w
 Well, but then the question is, do we respond to a terrorist group like Al Qaeda, which is very difficult to get at with a nuclear weapon? It makes what sense? It doesn't make any sense to go after them with nuclear weapons because they won't have any impact. I mean, the way you go after a group like that is with surgical strikes and find out where they are. And it's a small number of people to try and attack a group like that with a nuclear weapon is again, you know, to throw a match into a room full of gasoline because you kill the wrong people.
 
 [01:08:12] Art Bell:  
-Well, Harvey, we we do. I I know that you know about our nuclear arsenal, and unlike India and Pakistan, we have weapons that can be very, very specific, and would not distribute the kind of radiation that we're talking about in the other case-not even close.
+Well, Harvey, we we do. I know that you know about our nuclear arsenal, and unlike India and Pakistan, we have weapons that can be very, very specific, and would not distribute the kind of radiation that we're talking about in the other case-not even close.
 
 [01:08:27] Harvey Wasserman:  
 I'm not so sure of that. I don't believe in that. You know, we allegedly have some neutron bombs, I suppose, but any standard fission or fusion bomb is going to create a tremendous amount of fallout, and there's just no limiting where it goes. I mean, there-it really is no use from our point of view of nuclear for nuclear weapons.
@@ -1173,7 +1173,7 @@ We crushed the entire nation of Afghanistan, and you know, would nuclear weapons
 And these these Al Qaeda are now probably in, of all places, Kashmir for the most part. Right in Kashmir, the very place that's about to be fought over.
 
 [01:09:37] Harvey Wasserman:  
-Right, but using our nuclear weapons have no place on this planet. They don't do us any good. They were they're a creature, a dinosaur from the era when the Soviet Union and the United States were involved in mutually assured destruction, and unfortunately, between nuclear power plants and nuclear weaponry, the materials for using these or for building these weapons has dispersed to countries like India and Pakistan and possibly even the terrorist groups. But for us to use our nuclear weapons, it makes it's not a question of our manhood or our willingness to retaliate. It's a question of what good do they do, and they don't do any good at all. There is no, they they only kill innocent people and including our own. And you know, I wrote a book. I co-authored a book called "Killing Our Own," came out in 1982, and and it talked about basically the death problem that nuclear weapons ultimately have more unintended victims than actual enemy, and and they just they're just not useful. They're of no use, and and that's why the use of weapons, nuclear weapons by India and or Pakistan, is so perverse. Oh,
+Right, but using our nuclear weapons have no place on this planet. They don't do us any good. They were they're a creature, a dinosaur from the era when the Soviet Union and the United States were involved in mutually assured destruction, and unfortunately, between nuclear power plants and nuclear weaponry, the materials for using these or for building these weapons has dispersed to countries like India and Pakistan and possibly even the terrorist groups. But for us to use our nuclear weapons, it makes it's not a question of our manhood or our willingness to retaliate. It's a question of what good do they do, and they don't do any good at all. There is no, they only kill innocent people and including our own. And you know, I wrote a book. I co-authored a book called "Killing Our Own," came out in 1982, and and it talked about basically the death problem that nuclear weapons ultimately have more unintended victims than actual enemy, and and they just they're just not useful. They're of no use, and and that's why the use of weapons, nuclear weapons by India and or Pakistan, is so perverse. Oh,
 
 [01:10:44] Art Bell:  
 It is perverse. I mean, what would happen? And I understand what would happen in in an exchange of the kind that we're fearful of right now. I understand what would happen now. How awful it would be, but I just don't think it's the same thing as the United States having to respond if it's massively attacked. If there's another Pearl Harbor and it's biological and millions of Americans fall or cities fall, I guarantee you, Harvey, this president will have no choice. And there are already signs the administration is moving its nuclear policy to allow for such a response. Are you aware of that?
@@ -1188,7 +1188,7 @@ There's nothing to be happy about. But
 But it doesn't do us any good, Art. There's nothing. Who do we retaliate against? Where do we blow up the bombs that they won't come have fallout that will come back on us? That is the problem.
 
 [01:11:34] Art Bell:  
-Well, there are people who would make that decision, who would have information I don't have, Harvey, and probably you don't have either. I I don't know about targets. I I just know that there would be that much political pressure for attack that way. I'm telling you.
+Well, there are people who would make that decision, who would have information I don't have, Harvey, and probably you don't have either. I don't know about targets. I I just know that there would be that much political pressure for attack that way. I'm telling you.
 
 [01:11:48] Harvey Wasserman:  
 Well, I would not be part of that, and I think it would be foolhardy and and and self-inflicting, really, because there's no way to use a nuclear weapon on this planet that makes any sense even militarily anymore because because of the fallout, you know, we learned it. You know, the American we killed more Americans with nuclear weapons than than the Soviets ever did. We blew up several hundred bombs in Nevada, a number more in the South Pacific, and the fallout was all on us. And the Soviets, of course, did the same thing to their own people.
@@ -1392,7 +1392,7 @@ Poisonous. Okay,
 But how can you how can you put it on trucks and trains and send it thousands and thousands of shipments from all over the United States, passing by 30 million American homes within one mile on the freeways and the railways, and not expect these things to be sitting ducks for
 
 [01:27:59] Art Bell:  
-Terrorists? Well, I tell you, Harvey, they ran a bunch of commercials here in Nevada, and and in these commercials, I don't know who ran them, probably the Energy Department or somebody in the administration, I'm sure, but they they they would show us these canisters being blown up and you know kicked and run over and dumped out of the back of trucks and you know all these different things and assuring us Nevadans that why don't worry these containers are absolutely trouble proof.
+Terrorists? Well, I tell you, Harvey, they ran a bunch of commercials here in Nevada, and and in these commercials, I don't know who ran them, probably the Energy Department or somebody in the administration, I'm sure, but they would show us these canisters being blown up and you know kicked and run over and dumped out of the back of trucks and you know all these different things and assuring us Nevadans that why don't worry these containers are absolutely trouble proof.
 
 [01:28:30] Harvey Wasserman:  
 Yeah right. Well, we've already had. First of all, there was a spill already in Ontario a few months ago. There have been plenty of that. There was one in Springfield, Mass. You know, you got thousands of shipments. Sooner or later, something's going to go wrong.
@@ -1542,7 +1542,7 @@ Okay, but that's in Harvey Wasserman's dream world.
 No, no, no, Art. It's put your money on it. You and I can talk in 10 years, and I will tell you right now that there will be a trillion dollars invested in renewables within the next 20 years.
 
 [01:38:00] Art Bell:  
-Harvey, I hope you're right. I know I'm right. I I think it's a dream world. I I think that we're going to use every last drop of oil.
+Harvey, I hope you're right. I know I'm right. I think it's a dream world. I think that we're going to use every last drop of oil.
 
 [01:38:09] Harvey Wasserman:  
 I tell you one thing, Art. If we use every last drop of oil, we won't be alive. The planet can't sustain that kind of pollution burden, and
@@ -1779,7 +1779,7 @@ You do?
 Sure, but but some of it. See, the good news is that the oil companies don't own Denmark. You know, they failed to purchase the Danish peninsula there, and so when they crushed oil, when they crushed wind power in the early 1980s in this country, you know, we had 95% of the world's wind generated electricity in California, and in came George Duke Majin and Ronald Reagan, and suddenly we didn't have a wind industry anymore. But the Danes stuck with it. They made a political decision and ecological decision. Of course, they don't have any oil, and so they have built a huge business for them. It's a small country in wind power. Now, what's happened is the Germans essentially have adopted it, and Germany is just you know going wild with wind power. I know they're going to make a fortune on it. So now it comes back to us. We finally there. I believe there are a couple of big wind producing factories under construction in the United States, and that's good. There are also quite a few solar facilities. In fact, there's one near Toledo that's owned by one of the heirs to the Walmart fortune.
 
 [01:56:49] Art Bell:  
-It's going to come down to this, Harvey, the price of gasoline. Now, if you want change, it's only going to come with the price of gasoline. We're in this economy where everything is money, and if the price of gasoline gets to five dollars a gallon or so or better, then you'll see change. But prior to that, I I don't think so. Do you realistically?
+It's going to come down to this, Harvey, the price of gasoline. Now, if you want change, it's only going to come with the price of gasoline. We're in this economy where everything is money, and if the price of gasoline gets to five dollars a gallon or so or better, then you'll see change. But prior to that, I don't think so. Do you realistically?
 
 [01:57:14] Harvey Wasserman:  
 Yeah, I do. Well, of course, you know, realistically, we are paying five dollars a gallon if you figure in the military budget and all the other stuff we really and the healthcare and all the other stuff. All right. Then
@@ -2169,7 +2169,7 @@ I'm 34.
 Okay.
 
 [02:20:03] Art Bell:  
-Pennsylvania, Maryland border when Three Mile Island happened, and what I do remember is that the local news media, and I guess national, but I can tell you for sure local because I was there at the beginning of Three Mile Island. They they lied their asses off.
+Pennsylvania, Maryland border when Three Mile Island happened, and what I do remember is that the local news media, and I guess national, but I can tell you for sure local because I was there at the beginning of Three Mile Island. They lied their asses off.
 
 [02:20:15] Harvey Wasserman:  
 Oh God! Yes. Most definitely.
@@ -2443,7 +2443,7 @@ Well, it's getting up there. You know, we had a big fight in Minnesota in '94, a
 Don't really need, do we? Thank you, caller from Minnesota. We don't really need to put any measuring devices on cell towers. We know where the wind is.
 
 [02:38:08] Harvey Wasserman:  
-No, actually, Richard, we we do in general. But when a farmer wants to build a wind project, and many, many of them do now, we're getting a lot of phone calls.
+No, actually, Richard, we do in general. But when a farmer wants to build a wind project, and many, many of them do now, we're getting a lot of phone calls.
 
 [02:38:16] Art Bell:  
 Well, that's because farmers are having a hard time making it growing food, so wind looks pretty attractive.

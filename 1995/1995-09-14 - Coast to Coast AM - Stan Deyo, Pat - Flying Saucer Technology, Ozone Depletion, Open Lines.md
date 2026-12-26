@@ -46,7 +46,7 @@ Look, they had had over fifty projects like this since the mid fifties in the Un
 You say here I was not at Roswell. I've never seen an alien, to my knowledge. Now, yep. The craft that you're describing, that you say that we have, are exactly the craft that are being seen all over the world and are being called, frankly, flying saucers. Is would it be your contention or belief that most, if not all, of these belong to us?
 
 [00:14:58] Stan Deyo:  
-Let me divide it this way. Before 1952, I don't believe that any of the sightings or contacts were ours or were man-made. After that, yes, a great deal of them. But in 1958, worldwide research in in over 100 companies and universities across the planet, working in those propulsion systems and publishing, I might add, in the trade journals, the electronics journals, and aerodynamics journals, stopped. Stop publishing in in the same month all across the world as though some invisible hand had put a muzzle on them. Not just the U.S. government; it went across national boundaries. And after that, public information was about zilch on electrogravitic propulsion or anti-gravity.
+Let me divide it this way. Before 1952, I don't believe that any of the sightings or contacts were ours or were man-made. After that, yes, a great deal of them. But in 1958, worldwide research in over 100 companies and universities across the planet, working in those propulsion systems and publishing, I might add, in the trade journals, the electronics journals, and aerodynamics journals, stopped. Stop publishing in the same month all across the world as though some invisible hand had put a muzzle on them. Not just the U.S. government; it went across national boundaries. And after that, public information was about zilch on electrogravitic propulsion or anti-gravity.
 
 [00:15:41] Art Bell:  
 All right, is that what it is, Stan? is it is it actually anti gravity? And I guess I've got to have you explain it again. If it's anti gravity, can you explain how it how it works? Can you again? Remember, we're just poor lay people.
@@ -58,7 +58,7 @@ All right. Two things. When I first started this, I was designing an aircraft wh
 Yes.
 
 [00:16:52] Stan Deyo:  
-Anyway, these craft did use a very complex interactive pulse electric current and magnetic fields, and they generated an effect that would, in effect, bend gravity. Now, I didn't develop those. I came along afterwards. I did see photographs and had it explained to me in the assembly area. But basically, what happens is they they can use a very small power source and pulse it at the frequency that is just right for the circuit they've designed in the craft, and it will store up energy in the form of moving magnetic fields and current, which switches from one circuit to another at right angles.
+Anyway, these craft did use a very complex interactive pulse electric current and magnetic fields, and they generated an effect that would, in effect, bend gravity. Now, I didn't develop those. I came along afterwards. I did see photographs and had it explained to me in the assembly area. But basically, what happens is they can use a very small power source and pulse it at the frequency that is just right for the circuit they've designed in the craft, and it will store up energy in the form of moving magnetic fields and current, which switches from one circuit to another at right angles.
 
 [00:17:31] Art Bell:  
 You know, Stan, I've got to stop you here for a second. You know what you're describing sounds remarkably like what was described to me in simpler technical terms with regard to that old famous Philadelphia experiment. I've of course interviewed Al Bielek many times, and what he talked about is fairly close to what I seem to be getting from you.
@@ -268,7 +268,7 @@ I haven't seen any any open traffic on it. Understand that USGS is under a lot o
 Is it your view that they know very well what is coming and will not tell us?
 
 [00:39:47] Stan Deyo:  
-Art, in a word, yes. And and listen to me. Now, this is one of the things that I'm very reluctant to discuss openly. But there's a lot of guys, a lot of scientists telling me we should, and I'm not sure I agree with them. But if you knew, Art, a particular piece of real estate, large real estate piece, was going to suffer a lot of damage like this, it was going to impact property values, if not destroy them, commerce, industry, whatever, and you were the government. In wisdom, would you make a public announcement too early in the game and say to people, "Oh, look, you might die in the next year or two because this is going to happen." But stay there until we get things organized. We'll let you know. You couldn't do it. It would be a mass exodus. As it is, since Gordon has come out saying what he's saying, and he's so darned accurate, the the property values in California have dropped. They've dropped all along the west of the Rocky Mountains, except in Oregon and part of Washington State. And for the life of me, I don't know why they they don't drop there because the volcanoes are are two of them are on standby, one alert at the moment. Property values east of the Rockies have gone up.
+Art, in a word, yes. And and listen to me. Now, this is one of the things that I'm very reluctant to discuss openly. But there's a lot of guys, a lot of scientists telling me we should, and I'm not sure I agree with them. But if you knew, Art, a particular piece of real estate, large real estate piece, was going to suffer a lot of damage like this, it was going to impact property values, if not destroy them, commerce, industry, whatever, and you were the government. In wisdom, would you make a public announcement too early in the game and say to people, "Oh, look, you might die in the next year or two because this is going to happen." But stay there until we get things organized. We'll let you know. You couldn't do it. It would be a mass exodus. As it is, since Gordon has come out saying what he's saying, and he's so darned accurate, the the property values in California have dropped. They've dropped all along the west of the Rocky Mountains, except in Oregon and part of Washington State. And for the life of me, I don't know why they don't drop there because the volcanoes are are two of them are on standby, one alert at the moment. Property values east of the Rockies have gone up.
 
 [00:40:55] Art Bell:  
 Stan, I am going to have to I'm going to have to go to news here at the top of the hour. Can you hold?
@@ -289,7 +289,7 @@ Yes, I am, Art.
 Excellent.
 
 [00:44:17] Stan Deyo:  
-I've been listening to you, and I'm on the the Art Bell channel on the IRC radio chat. And one of your listeners in in California has just signed on here by satellite link somehow or another.
+I've been listening to you, and I'm on the the Art Bell channel on the IRC radio chat. And one of your listeners in California has just signed on here by satellite link somehow or another.
 
 [00:44:30] Art Bell:  
 I see.
@@ -610,7 +610,7 @@ Well, something I read that had your name on it as being the author of it. It wa
 All right. Well, listen. Let's hold it there. I think we've got enough to know what she was the road she was going down is is.
 
 [01:10:17] Stan Deyo:  
-Karen, to start with, I don't recognize the the article that you're saying. I mean, certainly, if it has my name on it, it doesn't necessarily mean I wrote it. We have been finding a lot of stuff that people have been trying to write on my behalf, floating around. I am aware of the Masonic organizations around the planet, particularly the Grand Orient Lodge in Europe, and their relationship to the so-called Illuminati or the New World Order. Certainly, I still hold to that position. But the conflict I'm talking about is what in in the Bible Belt we call the angelic conflict, or the conflict up in the heavens, out there amongst the beings that that created us back in the Garden of Eden type experiment or courtroom or whatever. That's that is where I would be coming from, Karen.
+Karen, to start with, I don't recognize the the article that you're saying. I mean, certainly, if it has my name on it, it doesn't necessarily mean I wrote it. We have been finding a lot of stuff that people have been trying to write on my behalf, floating around. I am aware of the Masonic organizations around the planet, particularly the Grand Orient Lodge in Europe, and their relationship to the so-called Illuminati or the New World Order. Certainly, I still hold to that position. But the conflict I'm talking about is what in the Bible Belt we call the angelic conflict, or the conflict up in the heavens, out there amongst the beings that that created us back in the Garden of Eden type experiment or courtroom or whatever. That's that is where I would be coming from, Karen.
 
 [01:11:06] Art Bell:  
 All right. On the first time caller line, you're on the air with Stan Deyo. Hello.
@@ -781,7 +781,7 @@ I don't have an answer to that. I think it's time people kind of start looking a
 So you, very much like John Lear, would advise people to enjoy your life, enjoy your families, and don't look too hard at what's ahead because you might not want to know.
 
 [01:20:18] Stan Deyo:  
-Certainly, I would advise you to enjoy your life and your families. But on the other hand, I would encourage you to give some thought that if such a thing, if if it does happen in your lifetime, is there an afterlife? Do we go on beyond this and explore this? Certainly, you know these are areas I've talked about in the magazine and in the books because I think it's important. At this point, we we cannot avoid what is coming. We've got to look at whether we're going to live after we die.
+Certainly, I would advise you to enjoy your life and your families. But on the other hand, I would encourage you to give some thought that if such a thing, if if it does happen in your lifetime, is there an afterlife? Do we go on beyond this and explore this? Certainly, you know these are areas I've talked about in the magazine and in the books because I think it's important. At this point, we cannot avoid what is coming. We've got to look at whether we're going to live after we die.
 
 [01:20:53] Art Bell:  
 In other words, that that's that's the best thing to look forward to because the the cataclysm that's coming is coming.
@@ -931,7 +931,7 @@ Yeah, you know, cover your tracks, even you know. Yes. Why would it? Let me unde
 Well, we're supposed to suck it out of the equipment with a separate compressor and you know a portable machine into a drum, and then we turn it in and it's recouped. Well, it's reclaimed and then recycled and put back up for sale. We don't really get anything for turning it in, except the extra time that we get to do it. It takes a lot more time.
 
 [01:32:35] Art Bell:  
-Well, why why then not? Remember early in our childhoods, Pat, when the the landscape was littered with Coke bottles and Pepsi bottles, and they they started giving a return, a few cents return. All of a sudden, there were out people out there picking picking this stuff up.
+Well, why why then not? Remember early in our childhoods, Pat, when the the landscape was littered with Coke bottles and Pepsi bottles, and they started giving a return, a few cents return. All of a sudden, there were out people out there picking picking this stuff up.
 
 [01:32:52] Pat:  
 Right.
@@ -1018,7 +1018,7 @@ Well, my reply to that is, over five years or less, the volcanic fallout is gone
 Indefinitely.
 
 [01:35:56] Pat:  
-Well, they they haven't figured out how long it's lasted, and it's a growing problem, so it must be an extended amount of time.
+Well, they haven't figured out how long it's lasted, and it's a growing problem, so it must be an extended amount of time.
 
 [01:36:05] Art Bell:  
 I mean, I struggle with this, Pat. Also, when you went to school for all this and they taught you about all this, how definitive were they in their belief that it was CFCs that were doing the damage?
@@ -1343,7 +1343,7 @@ Now, massive earth movement is absolutely possible. Yes, it is. Constant. It's b
 Oh, it's amazing!
 
 [02:11:22] Caller 17 (Charlie):  
-It is absolutely incredible. It is, and I think that in the next century, you are going to see things that will that will be beyond belief. And I think we we have challenges, but I think we're capable of overcoming those challenges. And it just all of these guys who have all who are down on down on man. Yes, we've done. We are capable of doing terrible things, but the the reverse is true also. We are capable of doing great things, and I think that we we tend to forget that.
+It is absolutely incredible. It is, and I think that in the next century, you are going to see things that will that will be beyond belief. And I think we have challenges, but I think we're capable of overcoming those challenges. And it just all of these guys who have all who are down on down on man. Yes, we've done. We are capable of doing terrible things, but the the reverse is true also. We are capable of doing great things, and I think that we tend to forget that.
 
 [02:11:51] Art Bell:  
 I have a question for you. It is a political question, so you should enjoy it. Is what NATO is doing right now in Bosnia, in your mind, a great thing.
@@ -1445,7 +1445,7 @@ And I'm thinking about it. You know, even before I found out that they had the, 
 Yes.
 
 [02:15:58] Caller 18 (Bob):  
-And I was thinking, you think maybe that could be something like maybe since they didn't have no like genitalia, you know, noticeable anyway. I mean, think maybe they they had a like a some kind that was some kind of life pod for like a a fetus for like how were they doing like some kind of test tube thing?
+And I was thinking, you think maybe that could be something like maybe since they didn't have no like genitalia, you know, noticeable anyway. I mean, think maybe they had a like a some kind that was some kind of life pod for like a a fetus for like how were they doing like some kind of test tube thing?
 
 [02:16:18] Art Bell:  
 Yeah, I understand where you're going, but I think you're going around the bend there. It could look, it could be anything. What do I know? All I know is this alien autopsy film. For all the screeching and screaming that I've heard about how silly it is, not there has not been one serious hole shot in the whole thing yet, not one. And I think Bob Shell came on here and added a lot of credibility to it. And the photographs that we're about to publish definitely do. You can talk about mutations and genetic mutation and why that poor being who's really just a human being. You can talk about that all you want, but when you see the next photographs that we're going to publish, the ones with the panels from the boxes designed for six fingers. If you don't sit there and give some serious thought to the possibility that what you're seeing is as real as can be, then you're just simply not an open-minded person at all, or you have another agenda. This clearly, clearly, with the evidence we have so far, is either proof of an alien visit, which is not exactly a minor story, or the most involved, complex, long-term hoax that's ever been pulled off. Period. Either way, I calculate it to be a very large story, and I lean toward authenticity. West of the Rockies, you're on the air.

@@ -578,7 +578,7 @@ It is edgy. There you go. That's the right word. Edgy. A little scary.
 Yeah, yeah. The doorman at our hotel had a sawed-off shotgun.
 
 [01:26:23] Art Bell:  
-Oh well, that's not unusual. Everybody has a sawed-off shotgun here. No, it was more than that. I mean, I saw automatic weapons. I saw people were. Well, I had. I was shooting photographs in in Caracas, and I shot something that I guess I shouldn't have shot. And one guy looked at me and drew his finger across his throat, like, "Do that again, and you're dead, man." Wow. That's a deep memory of Caracas.
+Oh well, that's not unusual. Everybody has a sawed-off shotgun here. No, it was more than that. I mean, I saw automatic weapons. I saw people were. Well, I had. I was shooting photographs in Caracas, and I shot something that I guess I shouldn't have shot. And one guy looked at me and drew his finger across his throat, like, "Do that again, and you're dead, man." Wow. That's a deep memory of Caracas.
 
 [01:26:51] Peter von Puttkamer:  
 Yes, of course. Once you get outside of that big city, which I think has a higher crime rate than even Bogotá, Colombia. Now, Caracas is actually. We have people tell us, "Oh, Colombia is no problem. You should go. Colombia is great, you know." And then, anyway, but if you go outside, you know, it's like people anywhere. I mean, you don't want to go too. You don't want to go too close to the Colombian border because people are being kidnapped. I mean, that's always your biggest fear. Your biggest fear when I'm in these situations generally is not the animals; it's the humans you got to watch for.

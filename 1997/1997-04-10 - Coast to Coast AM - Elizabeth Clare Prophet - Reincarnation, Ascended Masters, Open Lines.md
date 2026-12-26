@@ -143,7 +143,7 @@ That that still is in the minds of adversaries in the United States and througho
 Certainly is. I have written a book myself. You've got a brand new book. I wrote a book, and I'll just briefly tell you about it and see if I can get a comment from you. It's called The Quickening, Elizabeth. And I've spent about thirteen years in this incarnation of this radio show, and during that time, every day, religiously, I study the news. and I have noticed over the last decade or so that events in every single area of human endeavor-social, political, geophysical, economic-every in every endeavor of human activity, events appear to be accelerating at an exponential rate. And I just call it the quickening. It's just a name I gave to it. But it seems to me that we are headed for an event. I am not a prophet, and I don't know what that event would be. But I see us racing toward something At an ever increasing speed. What might that be?
 
 [00:16:36] Elizabeth Clare Prophet:  
-We move in cycles, so we are at the conclusion of the Piscean age. The cycles are approximately 2,150 years. And for instance, during the age of Pisces, we have reincarnated again and again, and some of us have sown well and reaped well, and others of us have gotten into all kinds of different practices in the Middle Ages, of witchcraft, black magic, and so forth. What's happening is when you come to the end of an age, there is a recompense, and all of us who have been in the age of Pisces need to balance the karma we made in that age, the good karma and the bad karma. And if we come out on top with more good karma than bad karma, that's good. But many times, because people do not have real spiritual teachers, they don't have guides, they don't have prophets, and the dark ages descend, the people do not know the way to go. And so we find ourselves making karma when we should be balancing karma. So the karma of the Piscean age has fallen due, and it is accelerated, and it is is coiling down into the physical plane. It started out in in the etheric level, then it goes to the mental belts, then it goes to the desire body of the earth, and then it finally hits the earth body itself, and that's when diseases come about, all kinds of wars, all kinds of tornadoes, hurricanes, upheavals, deaths, all kinds of strange things start happening because individual karma is being visited upon each one of us.
+We move in cycles, so we are at the conclusion of the Piscean age. The cycles are approximately 2,150 years. And for instance, during the age of Pisces, we have reincarnated again and again, and some of us have sown well and reaped well, and others of us have gotten into all kinds of different practices in the Middle Ages, of witchcraft, black magic, and so forth. What's happening is when you come to the end of an age, there is a recompense, and all of us who have been in the age of Pisces need to balance the karma we made in that age, the good karma and the bad karma. And if we come out on top with more good karma than bad karma, that's good. But many times, because people do not have real spiritual teachers, they don't have guides, they don't have prophets, and the dark ages descend, the people do not know the way to go. And so we find ourselves making karma when we should be balancing karma. So the karma of the Piscean age has fallen due, and it is accelerated, and it is is coiling down into the physical plane. It started out in the etheric level, then it goes to the mental belts, then it goes to the desire body of the earth, and then it finally hits the earth body itself, and that's when diseases come about, all kinds of wars, all kinds of tornadoes, hurricanes, upheavals, deaths, all kinds of strange things start happening because individual karma is being visited upon each one of us.
 
 [00:18:27] Art Bell:  
 Well, that's exactly what I see coming. I've got a kind of a favorite analogy, maybe not a very good one, but I think an accurate one. There was a time in this country when if somebody wanted to rob a little Seven Eleven or a convenience store, you know, they'd go in with a gun and say, "Give me your money," and they'd put it in the bag and back out the door, get in the car and speed away. Today's robbery seems to include going in with a gun, saying "Give me your money," and then, as an afterthought, on the way out, with no regard for life whatsoever, killing the guy behind the counter, then speeding off. In other words, there has been a cheapening of life. It doesn't mean what it once did.
@@ -200,7 +200,7 @@ I'm talking about these individuals in the mansion.
 Yeah, the the in Los Angeles, right? That's what I'm saying. They're literally their spirit or their soul. And by the way, may I ask, is the spirit and the soul the same thing?
 
 [00:25:40] Elizabeth Clare Prophet:  
-No, not really. If you take soul with a lower case s, you find out that the soul that is within us and it is attached to the solar plexus chakra. Actually, it's attached to the seat of the soul chakra just below the solar plexus. That is the place where the soul resides in our bodies, and that soul does not have immortality until that soul becomes the bride of her Holy Christ self, who is at a much higher plane. So as long as the soul does not have immortality because she has not balanced her karma, she is vulnerable to going through death. So what we want to do, what is our responsibility as people, is to protect our soul and to elevate that soul until that soul becomes the bride of Christ within us. Then we we make the step from our mortality to our immortality. I don't know if you've heard of the Blessed Mother of Our Lord, but she has counselled us to pray unceasingly for souls who will die unless they come into union with God before the end of this life, and that's part of the being at the end of the age of Pisces.
+No, not really. If you take soul with a lower case s, you find out that the soul that is within us and it is attached to the solar plexus chakra. Actually, it's attached to the seat of the soul chakra just below the solar plexus. That is the place where the soul resides in our bodies, and that soul does not have immortality until that soul becomes the bride of her Holy Christ self, who is at a much higher plane. So as long as the soul does not have immortality because she has not balanced her karma, she is vulnerable to going through death. So what we want to do, what is our responsibility as people, is to protect our soul and to elevate that soul until that soul becomes the bride of Christ within us. Then we make the step from our mortality to our immortality. I don't know if you've heard of the Blessed Mother of Our Lord, but she has counselled us to pray unceasingly for souls who will die unless they come into union with God before the end of this life, and that's part of the being at the end of the age of Pisces.
 
 [00:27:03] Art Bell:  
 Can that? Can a Buddhist achieve that?
@@ -251,10 +251,10 @@ Yes.
 Loved ones should pray for them that their souls be taken out of that mansion and to a plane of existence where they can understood they can understand where they went wrong and why suicide is never acceptable in the sight of God. They need a lot of prayers; otherwise, they're going to be stuck right where they are.
 
 [00:29:22] Art Bell:  
-Elizabeth, when say these thirty-nine, actually in America, in in the last year we had stats for it. Nineteen ninety-five, thirty thousand eight hundred people committed suicide. Now, there are a lot of records of hauntings and spirits seen or heard or felt or poltergeist, or there's a million names for them. Are these beings that, for the reasons we're talking about now, are stuck here in effect?
+Elizabeth, when say these thirty-nine, actually in America, in the last year we had stats for it. Nineteen ninety-five, thirty thousand eight hundred people committed suicide. Now, there are a lot of records of hauntings and spirits seen or heard or felt or poltergeist, or there's a million names for them. Are these beings that, for the reasons we're talking about now, are stuck here in effect?
 
 [00:29:53] Elizabeth Clare Prophet:  
-The soul of the deceased is is stuck where what is the saying that goes? Wherever we are, that's where we lie. You know, in in a conclusion, after a fashion.
+The soul of the deceased is is stuck where what is the saying that goes? Wherever we are, that's where we lie. You know, in a conclusion, after a fashion.
 
 [00:30:11] Elizabeth Clare Prophet:  
 So
@@ -329,7 +329,7 @@ Well, my take on this is, you can create a body as a clone, but you cannot creat
 Well, I don't know.
 
 [00:35:06] Elizabeth Clare Prophet:  
-Well, that's the big question. Is this some kind of a blank piece of paper that we like a cutout? You know, we we cut around the edges and then we come up with the picture of a man.
+Well, that's the big question. Is this some kind of a blank piece of paper that we like a cutout? You know, we cut around the edges and then we come up with the picture of a man.
 
 [00:35:18] Art Bell:  
 So you're concerned that might be a soulless being.
@@ -377,7 +377,7 @@ No, but we have a record of what happened, and Saint Germain has come to our res
 You bet.
 
 [00:40:25] Elizabeth Clare Prophet:  
-We were angry. We got upset. We did. We we look back on ourselves and we say to ourselves, "How could I have done this to this person?"
+We were angry. We got upset. We did. We look back on ourselves and we say to ourselves, "How could I have done this to this person?"
 
 [00:40:32] Art Bell:  
 Exactly.
@@ -524,13 +524,13 @@ I think that this came about when my husband, the night before he passed on, Mar
 Did he tell you why?
 
 [00:54:06] Elizabeth Clare Prophet:  
-He felt that we would be facing many challenges, especially in the 1990s, crossing over into the year 2000. That we could be seeing war again, perhaps a third world war. We could see nuclear weapons. We could see a breakdown in society. We could see the problems of our military. That they do not realize that we must have defense, even though we don't. We we may never use that defense. We need to have that defense in place. We know that Russia is still building armaments and weapons.
+He felt that we would be facing many challenges, especially in the 1990s, crossing over into the year 2000. That we could be seeing war again, perhaps a third world war. We could see nuclear weapons. We could see a breakdown in society. We could see the problems of our military. That they do not realize that we must have defense, even though we don't. We may never use that defense. We need to have that defense in place. We know that Russia is still building armaments and weapons.
 
 [00:54:41] Art Bell:  
 As a matter of fact, there's a story that ran yesterday in a lot of papers that the Russians, for whatever indiscernible reason, are building very deep bomb shelters. Now that doesn't sound to me like a nation that's thinking war is all gone and over and not nothing to worry about. They're building very deep shelters in Russia.
 
 [00:55:02] Elizabeth Clare Prophet:  
-Well, they they have been building them for many many years. I would say at least since the end of World War Two. So the Russians mean business, and they are building those shelters because they are determined that they are not going to be the ones that are going to lose this fight. And the Russians believe that he who hits first is the victor.
+Well, they have been building them for many many years. I would say at least since the end of World War Two. So the Russians mean business, and they are building those shelters because they are determined that they are not going to be the ones that are going to lose this fight. And the Russians believe that he who hits first is the victor.
 
 [00:55:23] Art Bell:  
 Well, they may be right.
@@ -554,7 +554,7 @@ We don't want to be around.
 Wouldn't want to be in a world with a bunch of dying people and radiation all over the place-that sort of thing.
 
 [00:56:26] Elizabeth Clare Prophet:  
-And so we we then decided to say, okay, we're going to choose life, not death. And life may entail that we be underground for a number of weeks if there are nuclear weapons that that come across the United States. And after that, and after the fallout settles, and we come out, we we have prepared our seed. We've prepared those things that we can grow. We're prepared to till the earth. We're prepared to survive because we believe it's our responsibility to live and to send forth our posterity to once again recreate this world the way God intended it to be, and the United States government is not providing what the Russian government is providing for its people.
+And so we then decided to say, okay, we're going to choose life, not death. And life may entail that we be underground for a number of weeks if there are nuclear weapons that that come across the United States. And after that, and after the fallout settles, and we come out, we have prepared our seed. We've prepared those things that we can grow. We're prepared to till the earth. We're prepared to survive because we believe it's our responsibility to live and to send forth our posterity to once again recreate this world the way God intended it to be, and the United States government is not providing what the Russian government is providing for its people.
 
 [00:57:11] Art Bell:  
 No, it's true they're not, and it's reasonable to ask why the Russians are doing this if they show, you know, if it's going to be war no more. So I tend to agree with you. Do you have any sense of when this might come, where it might start? I mean, do we look at Israel in the Middle East as so many people believe? Is there a way that people can know the time is drawing near?
@@ -644,7 +644,7 @@ Each one of the ages, the the two thousand year periods that we're talking about
 And has Saint Germain told you of, and I mean you, not your late husband only, but yourself as well. What what is just ahead for our world? This transition.
 
 [01:06:55] Elizabeth Clare Prophet:  
-I think that if we all recognize that we are facing major challenges in our home, in industry, all over the world, in our government, and we can meet those challenges by praying daily, we can set aside fifteen minutes or thirty minutes, give a few mantras to the Violet Flame to bring that into our households. That can make the difference. We we need to realize that we need Saint Germain. He's here for us, and we have to call to him. We have to say, beloved Saint Germain, help us to right this planet. help our families, help our children, help the world, and we have to implore on our knees before God that that God might give us intercession through Saint Germain, through other saints in heaven. we have to be a part of the process, and we can't give up. We have to work as hard as we can to make this happen, to turn around the darkness of the world. And if it comes upon us, then we can say to our posterity, we tried, we gave it our best. This is what we were able to accomplish.
+I think that if we all recognize that we are facing major challenges in our home, in industry, all over the world, in our government, and we can meet those challenges by praying daily, we can set aside fifteen minutes or thirty minutes, give a few mantras to the Violet Flame to bring that into our households. That can make the difference. We need to realize that we need Saint Germain. He's here for us, and we have to call to him. We have to say, beloved Saint Germain, help us to right this planet. help our families, help our children, help the world, and we have to implore on our knees before God that that God might give us intercession through Saint Germain, through other saints in heaven. we have to be a part of the process, and we can't give up. We have to work as hard as we can to make this happen, to turn around the darkness of the world. And if it comes upon us, then we can say to our posterity, we tried, we gave it our best. This is what we were able to accomplish.
 
 [01:08:03] Art Bell:  
 Ah, in Montana, do your neighbors understand you for the most part, or misunderstand your message and what you're saying for the most part?
@@ -746,7 +746,7 @@ All right, we talked, Elizabeth, about cloning, and you said that a clone may we
 True.
 
 [01:13:38] Art Bell:  
-Therefore, is is science a blessing as well as a great danger for us? Is there a danger in in the path we're on right now, scientifically?
+Therefore, is is science a blessing as well as a great danger for us? Is there a danger in the path we're on right now, scientifically?
 
 [01:13:51] Elizabeth Clare Prophet:  
 Well, for one thing, we don't know. But what scientists of Atlantis were already cloning before Atlantis sank.
@@ -860,7 +860,7 @@ Exactly. How did that message get removed?
 Well, as we were saying earlier, the Council of Nicaea, the situation of removing reincarnation because it was a threat to the church hierarchy, because the people would not have to toe the line. They knew that they were going to re-embody. So reincarnation is pivotal, and if we don't understand it, we don't know it. What we do is we sin, and we think that somebody else is going to take care of it. So we're non-accountable. we're not accountable, and that's a real problem.
 
 [01:21:48] Art Bell:  
-It is a very serious problem, and I've always felt it myself. That gosh, you can't just simply be absolved of wrongdoing. That whatever good or bad you do in life hangs with you throughout your life, and if one believes in reincarnation, in in future lives,
+It is a very serious problem, and I've always felt it myself. That gosh, you can't just simply be absolved of wrongdoing. That whatever good or bad you do in life hangs with you throughout your life, and if one believes in reincarnation, in future lives,
 
 [01:22:06] Elizabeth Clare Prophet:  
 Exactly.
@@ -1001,7 +1001,7 @@ They want to be able to protect their families and their homes, and they live al
 You bet.
 
 [01:32:20] Elizabeth Clare Prophet:  
-And they they have their their their private weapons, which I don't think is any of my business or anybody else's business.
+And they have their their their private weapons, which I don't think is any of my business or anybody else's business.
 
 [01:32:27] Art Bell:  
 I couldn't agree with you more. And so then the guns that are possessed, not by your church, but by the individuals who are part of it, might conceivably be used if the worst occurred. If this change, and and and by the way, you may have heard at the beginning of the hour. And I want to ask you: Have you noted that whether it's a Native American, or a Catholic priest, or a prophet, or Elizabeth Clare Prophet, or so many many others, through different venues and visions and avenues, they all you all seem to be saying about the same thing, and that is that we are rushing toward a change. So, are there other paths, Elizabeth, that are valid and see and are able to see the same things that you have been shown?
@@ -1292,7 +1292,7 @@ I would, I would suggest that you take up the teachings of the Ascended Masters,
 Elizabeth, are there writings that live today that document what originally was in the Bible with regard to reincarnation? Are there actual writings?
 
 [01:51:11] Elizabeth Clare Prophet:  
-Well, you know the main one that we we look to is the Elijah Come Again story. That's what we look to because that's what Jesus told his disciples. A lot has been cut out of the Bible. Scholars themselves are not certain. So I think that when you get to the Nag Hammadi texts and other documents that have been found, such as the Dead Sea Scrolls, you begin to get an entirely different take on Christianity. One that is strong. One that is hopeful, one that is full of love, compassion, and peace toward others.
+Well, you know the main one that we look to is the Elijah Come Again story. That's what we look to because that's what Jesus told his disciples. A lot has been cut out of the Bible. Scholars themselves are not certain. So I think that when you get to the Nag Hammadi texts and other documents that have been found, such as the Dead Sea Scrolls, you begin to get an entirely different take on Christianity. One that is strong. One that is hopeful, one that is full of love, compassion, and peace toward others.
 
 [01:51:51] Art Bell:  
 All right, west of the Rockies, you're on the air with Elizabeth Clare Prophet. Hi.
@@ -1616,7 +1616,7 @@ Well, yes. They. It's again an inner strength.
 So it's not that. But but what I'm trying to say is, when you're saying it's a cult, my traditional understanding of a cult is that it doesn't doesn't quite work that way. People just don't walk out when they want to.
 
 [02:11:03] Caller 17:  
-Well, I don't know how many have walked out because we we we could have stayed for dinner, but these people donate all their services and are some very intelligent
+Well, I don't know how many have walked out because we could have stayed for dinner, but these people donate all their services and are some very intelligent
 
 [02:11:11] Art Bell:  
 People. So you were one one day there.
@@ -1649,7 +1649,7 @@ You actually went over and visited, huh?
 Yeah, yeah. You know, we had made some acquaintances up in the park of some pretty sensitive and talented people, and and their ranch is oh, of course their property goes up from Gardiner to South Entrance. And I might to this lady was concerned about the buffalo being killed. I might say the state of Montana is doing the killing of the buffalo. And
 
 [02:13:47] Art Bell:  
-Yeah, I know there's big fight going on about that. They they just sort of wanted to lump her in with that.
+Yeah, I know there's big fight going on about that. They just sort of wanted to lump her in with that.
 
 [02:13:52] Caller 18 (Bob):  
 Well, I just wanted to set that straight. But in any case, you know, their freedom to worship the way they want to worship is assuring that is assuring my freedom to worship the way I want to worship. And I think what happened at Waco, I mean, people are free to believe what they want to believe, and and and I was very concerned for the Church Universal Triumphant when when the thing happened down at Waco because I think they have a parallel thing to probably you you have and I have that is that I have collected firearms since I was a teenager and I believe that the Second Amendment means what it says and
@@ -1664,7 +1664,7 @@ And she has this common belief but anyway on the visit to the ranch we my wife a
 So you really got a pretty good look.
 
 [02:15:19] Caller 18 (Bob):  
-Oh yeah, we we spent a whole day at it. And children use the McGuffey readers. In the and we got to visit there. They are they don't eat much meat. All right. They but they make bread good heavy bread out of all.
+Oh yeah, we spent a whole day at it. And children use the McGuffey readers. In the and we got to visit there. They are they don't eat much meat. All right. They but they make bread good heavy bread out of all.
 
 [02:15:39] Art Bell:  
 Well, I'd be in trouble then. I like I like burgers. I like steak.

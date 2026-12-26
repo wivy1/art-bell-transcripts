@@ -296,7 +296,7 @@ Yeah, cats don't like closed doors.
 I'm going to send you a video of all the things he can do, he does so many things. I've rolled a ball to him, and he rolls it back to me sometimes. And he's fickle, you know. It depends on if he's in the mood. If he's in the mood, if he's in the mood, he'll come up to me and he wants me to open all the drawers and all the doors so he can show me he can close them. If he's
 
 [00:23:29] Art Bell:  
-In the mood, I fully listen. I completely understand. Mine do the same thing. One of them will play ball with me and bat the ball back to me, and I'll just and and you know, in the bathtub, they love the bathtub. So to them, that's you know, that's fun time. When I go in near the bathtub, they all line up. Five of them, well, four of them anyway. All four line up and they they play ball. That's all there is to it. And they will run into the bathroom if they have determined that I'm in a mood to play ball with them. Cats are very, what's the right word? They're very discriminating, and I think that's why a lot of people don't have much to do with them because they don't realize the subtle discriminating qualities of a cat. And I don't want to get into a dog versus cat thing because it's endless. But but cats are rather more discriminating. East of the Rockies, you're on the air. Hello.
+In the mood, I fully listen. I completely understand. Mine do the same thing. One of them will play ball with me and bat the ball back to me, and I'll just and and you know, in the bathtub, they love the bathtub. So to them, that's you know, that's fun time. When I go in near the bathtub, they all line up. Five of them, well, four of them anyway. All four line up and they play ball. That's all there is to it. And they will run into the bathroom if they have determined that I'm in a mood to play ball with them. Cats are very, what's the right word? They're very discriminating, and I think that's why a lot of people don't have much to do with them because they don't realize the subtle discriminating qualities of a cat. And I don't want to get into a dog versus cat thing because it's endless. But but cats are rather more discriminating. East of the Rockies, you're on the air. Hello.
 
 [00:24:30] Caller 6:  
 Hello, Art. What a delight to speak with you again. I spoke with you a whole bunch of years ago, and it was a delight then too. And so many things, but I do believe that there is a way that we can manifest a peace-oriented world. I really do. I think that we are we are we're going to be going through whatever challenges. I mean, we're in the midst of all of these challenges. We're going to go through them no matter what. But there is there are ways, and one is it's a it's a multifaceted thing. The first part is to first recognize and acknowledge that 500 years ago there was an invasion on this part of the earth, and I think it was not necessarily only from only across the seas.
@@ -425,7 +425,7 @@ I haven't spoken with you for about a year now, but oh, by the way, I live with 
 I wouldn't have done this, sir, except I don't know. I'm just a soft touch.
 
 [00:31:10] Caller 8 (Jeff):  
-Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with you a rather extraordinary, mysterious murder that took place either two weeks ago tonight or tomorrow morning in in Mexico, in the Yucatan Peninsula. There was a couple who had gone down to a resort from a small town north of Toronto for to celebrate their daughter's upcoming wedding, which was going to be taking place on the twenty second of February, and on the Monday morning they were everybody had congregated for breakfast. The parents weren't there. The staff went up and found the two people had had their throats slit. Wow. Yes. Why are you? Well, it has now turned into a rather international incident.
+Oh, I know, Art. The reason why I wanted to call tonight, I wanted to share with you a rather extraordinary, mysterious murder that took place either two weeks ago tonight or tomorrow morning in Mexico, in the Yucatan Peninsula. There was a couple who had gone down to a resort from a small town north of Toronto for to celebrate their daughter's upcoming wedding, which was going to be taking place on the twenty second of February, and on the Monday morning they were everybody had congregated for breakfast. The parents weren't there. The staff went up and found the two people had had their throats slit. Wow. Yes. Why are you? Well, it has now turned into a rather international incident.
 
 [00:32:06] Art Bell:  
 I would imagine.
@@ -1079,7 +1079,7 @@ Aha.
 I don't know how you go about measuring love.
 
 [01:09:49] Art Bell:  
-Oh, I don't either. I don't either. There was a movie which gave me a great line, and I will usually line somebody up for the duck shoot by asking them. You know, when we're talking about matters of faith and things like that, I will ask them, "Do you love your mother?" Well, of course, the answer is yes, and then I I respond by prove it. Prove it. Well, you can't prove you love because you you just can't.
+Oh, I don't either. I don't either. There was a movie which gave me a great line, and I will usually line somebody up for the duck shoot by asking them. You know, when we're talking about matters of faith and things like that, I will ask them, "Do you love your mother?" Well, of course, the answer is yes, and then I respond by prove it. Prove it. Well, you can't prove you love because you you just can't.
 
 [01:10:17] Rama P. Coomaraswamy:  
 Well, I agree with you. So the problem that's the problem of dealing with someone who says that they love love something. I think Augustine speaks about the fact that some people love cockfights, and you know that that you can love something that's not good. Now, of course, someone will immediately say, "Oh, cockfights are wonderful."
@@ -1103,7 +1103,7 @@ There is no question that he had some sort of gift. I wonder, and it's a strange
 Well, I think he certainly had the ability to perceive things that we would normally call paranormal.
 
 [01:13:14] Art Bell:  
-There you are. I mean, I I could see that if you were in a conversation with somebody, you might discern that perhaps they were involved in something you know awful. But to just simply pass strangers on the street and discern that they were involved in a murder, Father, that's you know. that's
+There you are. I mean, I could see that if you were in a conversation with somebody, you might discern that perhaps they were involved in something you know awful. But to just simply pass strangers on the street and discern that they were involved in a murder, Father, that's you know. that's
 
 [01:13:31] Rama P. Coomaraswamy:  
 That's a little unusual. That's why I looked at him kind of strange. But I want to get back to the question you asked about perfect possession.
@@ -1211,7 +1211,7 @@ Wow.
 I would like to tell you a very interesting story. I had a young girl who was possessed, and actually Malachi was the one who saw her and made this diagnosis. I had been treating her as having schizophrenia, and other psychiatrists had treated her for various diagnoses. But I became suspicious. In any event, she said to me one day, " You don't understand pedophilia, and I was somewhat taken aback because, after all, I'm the expert. And so I said to her, " Well, tell me, what don't I understand?" And she said, " The joy of pedophilia is the destruction of innocence." And I found that a very striking statement.
 
 [01:23:37] Art Bell:  
-I I do too. I, pedophilia is the destruction of innocence. I I think that's certainly accurate.
+I do too. I, pedophilia is the destruction of innocence. I think that's certainly accurate.
 
 [01:23:47] Rama P. Coomaraswamy:  
 Yes.
@@ -1340,7 +1340,7 @@ Let me quote Malachi. He said, "The new church is, in a sense, a dying instituti
 Wow, he was really something, and so are you. And I, I, I wonder. You mentioned earlier sanctions that very nearly got you, and you, and the way you fought it. I would think with a lot of what you've said tonight, that how can you be Catholic? How can they continue to allow you to be officially Catholic, saying these things?
 
 [01:32:09] Rama P. Coomaraswamy:  
-Well, in a certain sense, I think they would consider me not Catholic, and certainly, I would not consider myself Catholic in the sense that I am in obedience to the situation going on in Rome. In essence, for instance, the old Mass, though they they they cover it up with all kinds of linguistic games, but the old Mass is in essence forbidden.
+Well, in a certain sense, I think they would consider me not Catholic, and certainly, I would not consider myself Catholic in the sense that I am in obedience to the situation going on in Rome. In essence, for instance, the old Mass, though they cover it up with all kinds of linguistic games, but the old Mass is in essence forbidden.
 
 [01:32:38] Art Bell:  
 Forbidden. Now that's another leap. Forbidden.
@@ -1520,7 +1520,7 @@ I wondered what comments he had on that.
 Well, I think that that's a good point.
 
 [01:41:18] Art Bell:  
-Is it a good point? In other words, if if there was love in in the traditional way that we understand love, you know, which itself is an intangible, but there wasn't sexual consummation, you're saying then you would think of it, it it would not be evil. Well,
+Is it a good point? In other words, if if there was love in the traditional way that we understand love, you know, which itself is an intangible, but there wasn't sexual consummation, you're saying then you would think of it, it it would not be evil. Well,
 
 [01:41:38] Rama P. Coomaraswamy:  
 Certainly a man can love a man, just as a father can love a child, or two two friends can love each other without bringing the sexual side into it, and I think that that would be perfectly legitimate. I had a tremendous love for Malachi. There was nothing sexual about it.
@@ -2087,7 +2087,7 @@ Well, after I read the book review that was in the Minneapolis paper about Fathe
 Yes.
 
 [02:08:05] Caller 22:  
-Yes. He. It was listed in there. You know, someone that you know could be possessed by evil spirits, and you might not be aware of it. And then it went on to tell. you know, and I'm going. Oh my God, you know, because all these years it was 24 years I'd been married to him, and I mean, I thought I was pretty intelligent. I knew there's something wrong with my marriage, but I didn't know what. And anyways, so so what happened is that I I asked him when he came home, you know, and he just looked at me. I said, "Are you?" I said, "I think I found out what's the matter with our marriage." I said, "I think," and I said it very calmly. I think you're possessed by evil spirits.
+Yes. He. It was listed in there. You know, someone that you know could be possessed by evil spirits, and you might not be aware of it. And then it went on to tell. you know, and I'm going. Oh my God, you know, because all these years it was 24 years I'd been married to him, and I mean, I thought I was pretty intelligent. I knew there's something wrong with my marriage, but I didn't know what. And anyways, so so what happened is that I asked him when he came home, you know, and he just looked at me. I said, "Are you?" I said, "I think I found out what's the matter with our marriage." I said, "I think," and I said it very calmly. I think you're possessed by evil spirits.
 
 [02:08:46] Caller 22:  
 And he just looked at me and he went back to reading his paper. Well, that I thought I was going to get some. You know, when you do that to a man that's not even religious, you know, I figured I was going to really get it, and I didn't. And

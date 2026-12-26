@@ -341,7 +341,7 @@ They made donations.
 Of stuff.
 
 [00:17:05] John Hutchison:  
-Basically, yeah, they they gave stuff and sometimes we had to purchase stuff, but it was very cheap. We had so much army surplus, so much other types of surplus, and the old wire, even back 100 years ago, let's say, was available in the scrapyards. Nobody wanted it except me. Except
+Basically, yeah, they gave stuff and sometimes we had to purchase stuff, but it was very cheap. We had so much army surplus, so much other types of surplus, and the old wire, even back 100 years ago, let's say, was available in the scrapyards. Nobody wanted it except me. Except
 
 [00:17:40] Art Bell:  
 You. All right, hold on, John, hold it right there. You've got to see this, folks, to my website artbell.com to program tonight's guest info and the videos. Seeing is believing. I'm Art Bell.
@@ -496,7 +496,7 @@ Okay, that was kind of an interesting adventure.
 It just it it's not logical for things to. Would you say they are? Defying gravity, in other words, how would you, how would you phrase what's happening to these metal objects and solid objects?
 
 [00:24:41] John Hutchison:  
-Well, defying a lot of laws and old laws, I would say, in in science. But I always find the academics get very upset over this, while the military scientists don't. All the military scientists I encountered seem to be highly excited about this. Well, I can see why. Wrote the reports in Canada. There was a lobby group in the Senate that was lobbying for Pharos Tech. Like I never traveled to any of these places. The business people that were doing this one was George Hathaway, he's a scientist. The other was Alexis Pezarro, a well-known oil fellow who basically found me in Lynn Valley and started promoting this effect. And I at that time really didn't think anything of it. but Alex said, "John, what are you doing? You're throwing out metal samples." Said, "Well, so what?" But he had, as Alex said, it took a year to convince me what I was doing was very important.
+Well, defying a lot of laws and old laws, I would say, in science. But I always find the academics get very upset over this, while the military scientists don't. All the military scientists I encountered seem to be highly excited about this. Well, I can see why. Wrote the reports in Canada. There was a lobby group in the Senate that was lobbying for Pharos Tech. Like I never traveled to any of these places. The business people that were doing this one was George Hathaway, he's a scientist. The other was Alexis Pezarro, a well-known oil fellow who basically found me in Lynn Valley and started promoting this effect. And I at that time really didn't think anything of it. but Alex said, "John, what are you doing? You're throwing out metal samples." Said, "Well, so what?" But he had, as Alex said, it took a year to convince me what I was doing was very important.
 
 [00:25:44] Art Bell:  
 Well, when things fly up in the air, John, it shouldn't be too hard to become convinced that you've stumbled into something really big.
@@ -2014,7 +2014,7 @@ Right.
 Well, I guess so.
 
 [01:38:13] Art Bell:  
-Yeah, it's impossible not to go there. I I went there right away. The moment I heard, what you were using, it was obviously the Philadelphia experiment. A little different, but not that different. And yes, with the embeddings that we can see, caller, you're dead right. I agree with you.
+Yeah, it's impossible not to go there. I went there right away. The moment I heard, what you were using, it was obviously the Philadelphia experiment. A little different, but not that different. And yes, with the embeddings that we can see, caller, you're dead right. I agree with you.
 
 [01:38:31] Caller 9:  
 Can four coils give you a time shift?

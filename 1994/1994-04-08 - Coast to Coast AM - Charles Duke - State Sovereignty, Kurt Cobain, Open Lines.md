@@ -81,7 +81,7 @@ Yes, sir.
 And a good alternative down the dial. We won't get into that. Art, I want to talk to you about something about Mrs. President and Mr. Pinocchio. What she's doing with her health care plan, I think, is unconstitutional. If I'm not mistaken, I read in Parade magazine that there will be no no more nepotism in the federal government, which was signed as a bill in 1967.
 
 [00:24:17] Art Bell:  
-Well, I guess they they have a hard time preaching about nepotism, eh?
+Well, I guess they have a hard time preaching about nepotism, eh?
 
 [00:24:23] Caller 1:  
 Well, apparently they do. But you know, President Johnson signed a bill. You know, after JFK made Robert F. Kennedy Attorney General, he signed a bill that there will be no more nepotism in the federal government. And I, you know, I'd like your opinion on.
@@ -448,7 +448,7 @@ Chuck, I'm calling from Collinsville, Illinois.
 Hi, Chuck.
 
 [00:40:16] Caller 6 (Chuck):  
-Over KSD. What I wanted to kind of bring up was the idea the nation's always done this here is pass the buck. You've seen it in school busing for integration, for the health plan that's going on now, instead of taking and correcting the system as it gets foul and punishing like in discrimination cases, punishing the school district that's doing the discriminating, well then they they just crack everybody and it comes out all messed up. And that's the same thing with this health care. I think the health plans that insurance companies provide, some of them are extortion plans, and they ought to be amended, forced to follow some sort of a general guideline, and then the prices at some you know.
+Over KSD. What I wanted to kind of bring up was the idea the nation's always done this here is pass the buck. You've seen it in school busing for integration, for the health plan that's going on now, instead of taking and correcting the system as it gets foul and punishing like in discrimination cases, punishing the school district that's doing the discriminating, well then they just crack everybody and it comes out all messed up. And that's the same thing with this health care. I think the health plans that insurance companies provide, some of them are extortion plans, and they ought to be amended, forced to follow some sort of a general guideline, and then the prices at some you know.
 
 [00:41:11] Art Bell:  
 Well, you're kind of wait a minute. You're kind of speaking generalities, and I'm not quite certain what you mean. You say their plans are extortion plans. What do you mean by that?
@@ -478,7 +478,7 @@ But forcing an employer to insure their people-that that's just not the American
 Well, you're also forced to be part of the social security system, aren't you?
 
 [00:42:34] Caller 6 (Chuck):  
-Yes, yes. The other thing, you take like some hospital charges. If you turn in a claim to your insurance company for a hospital charge, they they cheat on them things left and right. Now myself, years ago, I was working in a machine shop, and I had I pulled a muscle, and I went to the hospital on my own time, and I you know went there. I thought maybe I was having a heart attack or something because it was a chest muscle, and it showed up later on. You know, after I was working, but after I was off work, I mean. But anyway, they they assured me that everything was okay. But when I got the bill to turn into the insurance company, they had on their sutures, they had the $6 for an aspirin that I was supposed to have had, and several other charges.
+Yes, yes. The other thing, you take like some hospital charges. If you turn in a claim to your insurance company for a hospital charge, they they cheat on them things left and right. Now myself, years ago, I was working in a machine shop, and I had I pulled a muscle, and I went to the hospital on my own time, and I you know went there. I thought maybe I was having a heart attack or something because it was a chest muscle, and it showed up later on. You know, after I was working, but after I was off work, I mean. But anyway, they assured me that everything was okay. But when I got the bill to turn into the insurance company, they had on their sutures, they had the $6 for an aspirin that I was supposed to have had, and several other charges.
 
 [00:43:23] Art Bell:  
 All right, my friend, I'm going to have to hold it there. Listen on the air from Illinois, and that's one of the reasons we're getting this stupid socialized health care foisted off on us, it's because of a lot of people who are greedy out there, and to a large degree they have brought it on themselves. I've said that for a long time, and I still believe that now. We'll be back.
@@ -1070,7 +1070,7 @@ Good. I appreciate your being with us. I know it's a little after two o'clock in
 Oh, it's all right. I can't sleep anyway when I'm talking about this subject, it is just for me. It's exciting, and you know, it's stimulating. So I'll have to. It'll take me a while to slow down after I hang up. Anyway,
 
 [01:28:39] Art Bell:  
-It is. I the very same way when I do a program. It's exciting and stimulating, and I imagine a lot of your life now is wrapped up in in this particular measure, isn't it?
+It is. I the very same way when I do a program. It's exciting and stimulating, and I imagine a lot of your life now is wrapped up in this particular measure, isn't it?
 
 [01:28:49] Charles Duke:  
 Indeed, it is. We've had these inquiries from the other states, and and talking with people, and and hearing the hope in their voice, and and hearing the just the good words that people have to say about this. I can tell you, it's without any question the most rewarding time of my life. Carrying this, I had no dream that it would do this.
@@ -1201,7 +1201,7 @@ Oh, I know you do. I and and I don't mean to cast aspersions on the on the India
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
 
 [01:39:49] Charles Duke:  
-Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they they come back and it and it has a downside in that they place demands on the infrastructure from highways and and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
+Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they come back and it and it has a downside in that they place demands on the infrastructure from highways and and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
 
 [01:41:04] Art Bell:  
 That's true.
@@ -2959,7 +2959,7 @@ Now we've gone through this before. I hope you hear me this time because I'm rea
 
 I don't screen calls here. I just let people get it on, get on the radio, and say what they want to say. That's what this forum is all about.
 
-But you're not going to tell me what to dwell on. You're not going to order me to talk about anything, I'm not. In in fact, if anything, you're going to cause exactly the opposite by telling me what I ought to be doing. So as far as I'm concerned, you can go jump in a big, big damn lake and have a good day, sir.
+But you're not going to tell me what to dwell on. You're not going to order me to talk about anything, I'm not. In fact, if anything, you're going to cause exactly the opposite by telling me what I ought to be doing. So as far as I'm concerned, you can go jump in a big, big damn lake and have a good day, sir.
 
 We're going to pause here at the bottom of the hour, for local stations, and we'll be back with more. Don't forget, we're reserving the toll-free line for Ohio.
 

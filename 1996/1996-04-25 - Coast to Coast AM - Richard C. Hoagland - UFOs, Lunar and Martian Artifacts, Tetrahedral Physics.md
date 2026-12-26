@@ -286,7 +286,7 @@ No, well, it's up for explanation though, because a lot of people are frankly no
 [00:32:06] Richard C. Hoagland:  
 Now that's a different a different tale because you're right. A lot of people don't know what they're seeing. The reason a lot of people don't know what they're seeing is because a lot of people don't know what they're seeing about everything. We have bequeathed our birthright, our destiny, to experts in most areas of human activities. We do not make our own decisions. We wait for someone to tell us what reality is. One of the interesting process problems of this investigation has been we're laying information out before people who do not have even a modicum of expertise to know how to look at pictures and make decisions. They have to go through a learning experience.
 
-And what I've seen, which is on the beneficial side, is a lot of people because they care, they want to know the answer. They're doing their homework to learn what pixels are, to learn what gamma curves are, to learn what contrast enhancements are what high pass filters are. You know the reason that we we have the gallery opening here in New York and the photographs are still up is that I wanted to show to photographers, professional photographers. Remember our conversation tonight about how half of New York is made up of photographers.
+And what I've seen, which is on the beneficial side, is a lot of people because they care, they want to know the answer. They're doing their homework to learn what pixels are, to learn what gamma curves are, to learn what contrast enhancements are what high pass filters are. You know the reason that we have the gallery opening here in New York and the photographs are still up is that I wanted to show to photographers, professional photographers. Remember our conversation tonight about how half of New York is made up of photographers.
 
 [00:33:15] Art Bell:  
 Sure.
@@ -1109,7 +1109,7 @@ In other words, just schematically, what Tesla was working on you know since six
 Of course, maybe they didn't know,
 
 [01:21:47] Richard C. Hoagland:  
-Or maybe they just suspected, and it was playing it safe. Why? The why questions come out. My point is that when you talk to Mitchell, what you will find in in his discussion of the zero point energy of the vacuum are concepts relating to ether, to the idea of space as a medium, as a mitigating medium, as a transfer medium from energy from somewhere to here, that are very similar to the ideas of people in the last century, a la Maxwell, before the Einstein relativity revolution destroyed the idea of an ether in space between the planets, between the stars, between the galaxies, between everything, and in fact, what it's now appearing is if we're going to be returning to an ether-based physics, no matter what you want to call it, that produces better results and is geometrically based, and ultimately is based on a concept that there's more to reality than the familiar three physical dimensions of length, width, and height.
+Or maybe they just suspected, and it was playing it safe. Why? The why questions come out. My point is that when you talk to Mitchell, what you will find in his discussion of the zero point energy of the vacuum are concepts relating to ether, to the idea of space as a medium, as a mitigating medium, as a transfer medium from energy from somewhere to here, that are very similar to the ideas of people in the last century, a la Maxwell, before the Einstein relativity revolution destroyed the idea of an ether in space between the planets, between the stars, between the galaxies, between everything, and in fact, what it's now appearing is if we're going to be returning to an ether-based physics, no matter what you want to call it, that produces better results and is geometrically based, and ultimately is based on a concept that there's more to reality than the familiar three physical dimensions of length, width, and height.
 
 [01:22:57] Art Bell:  
 All right, let me take you off track for a moment. This is from Aviation Week and Space Technology, April 8th, page 57. Quote: Japan's Mitsubishi Corporation has become the first corporate sponsor of Luna Corporation's planned commercial mission to the moon. Luna apparently hopes to land a pair of teleoperated robotic vehicles on the Moon's surface in 1999. Do you know about that?
@@ -1833,7 +1833,7 @@ Unless he's too far into the Einsteinian relativity trap, and again, there's alw
 Yes.
 
 [02:01:18] Richard C. Hoagland:  
-In terms of who's going to maybe make Stephen aware of things that he already knows about, but maybe has forgotten or has not given a high priority to, in about a month, I and some colleagues are leaving for England for a set of presentations in London and in Leeds at Imperial College University in in London and at the University
+In terms of who's going to maybe make Stephen aware of things that he already knows about, but maybe has forgotten or has not given a high priority to, in about a month, I and some colleagues are leaving for England for a set of presentations in London and in Leeds at Imperial College University in London and at the University
 
 [02:01:42] Art Bell:  
 Of Leicester
@@ -1872,7 +1872,7 @@ Yes. Well, that that gets in God's country. Well, but
 That's what we're grappling with here.
 
 [02:03:19] Art Bell:  
-It is big stuff. The reason I was going to ask about that is because any artifacts that might be from elsewhere, given the Big Bang theory, would be made of elements just like the ones we have here. Which, according to the scientists that tested what was brought back from the moon, I think they they found nothing particularly more elegant than we have on Earth.
+It is big stuff. The reason I was going to ask about that is because any artifacts that might be from elsewhere, given the Big Bang theory, would be made of elements just like the ones we have here. Which, according to the scientists that tested what was brought back from the moon, I think they found nothing particularly more elegant than we have on Earth.
 
 [02:03:39] Richard C. Hoagland:  
 Oh, not true at all. Not true. No, no, no, no. We should do a whole show. We'll put it up on the website. All right, we will actually lay out the elemental analyses of what were brought back in the Apollo samples from the moon.
@@ -1902,7 +1902,7 @@ Look, I believe we went to the moon, Richard. I have no problem with that.
 My point politically is don't hold out the common belief because most people believe what they're told.
 
 [02:04:15] Art Bell:  
-All right, shatter it for us. What did they find on the moon that differs in in any measurable way from what we have on Earth?
+All right, shatter it for us. What did they find on the moon that differs in any measurable way from what we have on Earth?
 
 [02:04:23] Richard C. Hoagland:  
 It's not that it differs; it's a different variety. All right, remember, there is elements and there is Chemistry, and then there's alloys. There are very strange alloys that were found. Samples, for instance, we have we have something on Earth called rare earths, which are things like europium, dysprosium, samarium, things like that. In the lunar samples, in the papers that we have, the abundances of these so-called rare earths go up and down by a factor of a million from grain to grain within the same so-called rock sample, and that can't happen. I mean, just naturally, what would cause one little grain to have a million times more europium than the grain next to it in a piece of rock, unless the rock was really a shattered computer, bashed and battered by untold years of micrometeorite and larger meteorite bombardment, and the element segregation of these rare earth elements, which are very useful for making electronics, was because what we're really looking at is the chemistry of shattered technology, welded and re-welded and welded again by random impacts and the heat and fusion caused by these impacts. And that's why you have weird, bizarre radioactive abundances that go up and down by factors of about a million, as well, only in certain parts of the moon. Not all over the moon, but only on the western side where Apollo 12 landed in the Oceanus Procellarum site. And there are other strange things, like half the weight of the lunar samples turns out now to be in the form of glass. Remember the films of the of the moon where you see the astronauts bounding around on the surface. Oh
@@ -2520,7 +2520,7 @@ About 9 miles above the surface that we can see.
 All right, now, do you mean it's suspended above?
 
 [02:42:07] Richard C. Hoagland:  
-No, it is. It is. It is held in a grid. It is held in in a matrix of this glass-like material, highly shattered from the surface.
+No, it is. It is. It is held in a grid. It is held in a matrix of this glass-like material, highly shattered from the surface.
 
 From the surface, yeah. I mean, it's like a fly in amber. It's not hanging.
 
@@ -2861,7 +2861,7 @@ You know, I don't know. No, no. What what? See, what you have is in an IMU, an i
 Are those were those dual rate or like? Were or what I'm thinking of were those like each gyro has two axis, or are they only like single axis?
 
 [02:57:48] Richard C. Hoagland:  
-They were each single axis, all right, but there were three of them, and there was there were two sets. I, I spend a lot of times I look at the specs of the IMUs, the inertial measuring units, in the Apollo command module. The point is, when you turned off the power, the gyros because of friction spun down; they stopped rotating. They were not spinning, and that's what was different. And no one, of course, without looking at the De Palma experiments and the Maxwell stuff earlier, would have a clue as to where to look for that explanation. Fortunately, because we've been looking, we we do have a clue, and that's the direction that we think. You know, what I'm hoping we can do in a few more weeks is to get some actual numbers where we can predict based on the mass and the rate of spin of these gyros, what the trajectory effect should have been compared to what they were.
+They were each single axis, all right, but there were three of them, and there was there were two sets. I, I spend a lot of times I look at the specs of the IMUs, the inertial measuring units, in the Apollo command module. The point is, when you turned off the power, the gyros because of friction spun down; they stopped rotating. They were not spinning, and that's what was different. And no one, of course, without looking at the De Palma experiments and the Maxwell stuff earlier, would have a clue as to where to look for that explanation. Fortunately, because we've been looking, we do have a clue, and that's the direction that we think. You know, what I'm hoping we can do in a few more weeks is to get some actual numbers where we can predict based on the mass and the rate of spin of these gyros, what the trajectory effect should have been compared to what they were.
 
 [02:58:35] Art Bell:  
 That'd be good.

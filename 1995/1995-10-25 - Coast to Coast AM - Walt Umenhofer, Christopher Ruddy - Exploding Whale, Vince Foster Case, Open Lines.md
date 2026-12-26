@@ -1021,7 +1021,7 @@ Right. Whatever it is, it doesn't. It isn't. Even if justice was subverted, if t
 So it's a forgery. So we've got a gigantic story. So the Associated Press. Now, you give me what you can. I know this is touchy territory, Christopher.
 
 [01:09:36] Christopher Ruddy:  
-Right. Well, the AP today promised a number of people that called in the media world here in in Washington and elsewhere that they were going to do a dispatch may have been, you know, a short story, but it would be a story. And when people were calling up, they said, " Yeah, we did it. We're doing it. Well, we did it. Well, we find out what did it meant was two paragraphs, three paragraphs at the end of a very long article on Whitewater and Senate hearings, which is a typical way of burying a story. Here they're talking about all these things going on with subpoenas, and they're saying, by the way, three experts are saying that the note is a forgery, which is like, you know, sort of saying, you know, writing on the news after the day the bomb was dropped on Hiroshima, you know, talking about what happened between the Yankees and the White Sox, and saying, and by the way, at the end of that story, you know, there was a bomb dropped on Hiroshima, you know it's just patently ridiculous how it was framed.
+Right. Well, the AP today promised a number of people that called in the media world here in Washington and elsewhere that they were going to do a dispatch may have been, you know, a short story, but it would be a story. And when people were calling up, they said, " Yeah, we did it. We're doing it. Well, we did it. Well, we find out what did it meant was two paragraphs, three paragraphs at the end of a very long article on Whitewater and Senate hearings, which is a typical way of burying a story. Here they're talking about all these things going on with subpoenas, and they're saying, by the way, three experts are saying that the note is a forgery, which is like, you know, sort of saying, you know, writing on the news after the day the bomb was dropped on Hiroshima, you know, talking about what happened between the Yankees and the White Sox, and saying, and by the way, at the end of that story, you know, there was a bomb dropped on Hiroshima, you know it's just patently ridiculous how it was framed.
 
 [01:10:34] Art Bell:  
 Okay, so what happened at the AP?
@@ -1198,7 +1198,7 @@ Good morning. This is Rittmeister Gerhard in the Bay Area.
 Yes, huh? KSFO.
 
 [01:40:13] Caller 12 (Rittmeister Gerhard):  
-Yes, sir. KSFO, KSRO, and boy, a whole bunch of others out here. You know, this is getting really, really interesting, and it's really funny to hear how people like Charlie squirm and twist and try to stay out of the way of the wind, even though they're up on the roof, you know it's. We we talked last night about how we we could grow brain for him, like like that mouse was growing an ear for somebody.
+Yes, sir. KSFO, KSRO, and boy, a whole bunch of others out here. You know, this is getting really, really interesting, and it's really funny to hear how people like Charlie squirm and twist and try to stay out of the way of the wind, even though they're up on the roof, you know it's. We talked last night about how we could grow brain for him, like like that mouse was growing an ear for somebody.
 
 [01:40:40] Art Bell:  
 Yeah,
@@ -2009,7 +2009,7 @@ Okay. Yeah, I just wanted to give a quick call here. We sent for your book.
 Yes, sir.
 
 [02:30:20] Caller 23 (Elwood):  
-And it, we we got in time for your for your personal signature.
+And it, we got in time for your for your personal signature.
 
 [02:30:25] Art Bell:  
 Then you will get one.

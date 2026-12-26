@@ -158,7 +158,7 @@ I don't recall that, but I would think it would be pretty serious. You know, he 
 And by then, it was hitting the headlines all over the place. I mean, it was the Roswell radio station, the one I'm on right now, as a matter of fact, and the newspaper and then papers all over the country. At that point, we're making a great big deal out of it. Did that impact you?
 
 [00:10:24] Jesse Marcel Jr.:  
-Well, we just heard about that later that there was big publicity splash about that. As a matter of fact, some time after this happened, I guess my dad had a friend in in China. I'm not sure where Singapore, not Singapore, but Beijing, who sent him a clipping out of the newspaper there.
+Well, we just heard about that later that there was big publicity splash about that. As a matter of fact, some time after this happened, I guess my dad had a friend in China. I'm not sure where Singapore, not Singapore, but Beijing, who sent him a clipping out of the newspaper there.
 
 [00:10:43] Art Bell:  
 So it made it all the way over there. Yeah.
@@ -593,7 +593,7 @@ What the I'm not sure what
 The the military that that writing that you have talked about.
 
 [00:33:22] Jesse Marcel Jr.:  
-Oh, they they said it was a tape. As a matter of fact, I got a call from one of the Air Force declassification teams who I and discussed with what I saw. He wanted to know what I saw, and I told him, and he said, " Well, this is what we think you saw." And I said, " No, that's not what I saw." And and he says, " Well, we think you saw a piece of Scotch tape with some flowers On it, from some toy manufacturer back east, what they're that they're using to put these kites back together with, and I said, no, that was not flowers, and it wasn't tape, and so we didn't have a not much of an agreement there.
+Oh, they said it was a tape. As a matter of fact, I got a call from one of the Air Force declassification teams who I and discussed with what I saw. He wanted to know what I saw, and I told him, and he said, " Well, this is what we think you saw." And I said, " No, that's not what I saw." And and he says, " Well, we think you saw a piece of Scotch tape with some flowers On it, from some toy manufacturer back east, what they're that they're using to put these kites back together with, and I said, no, that was not flowers, and it wasn't tape, and so we didn't have a not much of an agreement there.
 
 [00:33:58] Art Bell:  
 Okay, can you remember the beam when you held the beam in your hand and you looked at the writing? Was it indented into the material the beam was made of? Was there an indentation that created this, or was it paint as it were painted on?
@@ -1114,7 +1114,7 @@ Not allowed to say anything about
 It. You're not allowed.
 
 [01:12:11] Art Bell:  
-No, as a 99th degree Mason, they they won't let me talk about the Illuminati.
+No, as a 99th degree Mason, they won't let me talk about the Illuminati.
 
 [01:12:17] Caller 6 (Rick):  
 So you're a 99th degree Mason.
@@ -1735,7 +1735,7 @@ I have I have one more question for you.
 Sure.
 
 [01:37:57] Caller 13 (Tim):  
-It you know, Mr. I think in in Russia it's Mr. Levitt, I think it is.
+It you know, Mr. I think in Russia it's Mr. Levitt, I think it is.
 
 [01:38:02] Art Bell:  
 Levitt.
@@ -2769,7 +2769,7 @@ Hi. Yeah. About the chupacabra.
 Yes.
 
 [02:24:24] Caller 28:  
-Did you hear anything about a study that was done by some scientists in Central America where they looked at some of the victims of the so-called chupacabra and they they found that like the bite marks and the nature of the attacks matched like the attacks typical of wild dogs and things like that and kind
+Did you hear anything about a study that was done by some scientists in Central America where they looked at some of the victims of the so-called chupacabra and they found that like the bite marks and the nature of the attacks matched like the attacks typical of wild dogs and things like that and kind
 
 [02:24:43] Art Bell:  
 Of. Well, of course I've heard that. How does that account, though, for the hundreds or even thousands of animals that have been found with the bite marks on their neck and all the blood drained? Dogs don't drain blood.
@@ -3093,13 +3093,13 @@ The father was awakened by a sound which it sounded like animals scurrying aroun
 Did he describe the entity?
 
 [02:41:24] Caller 31 (Corky):  
-If he did, the newspaper did not pick up on it. They they left a description of the entity out of the paper.
+If he did, the newspaper did not pick up on it. They left a description of the entity out of the paper.
 
 [02:41:31] Art Bell:  
 Dumb reporters.
 
 [02:41:31] Caller 31 (Corky):  
-But this thing left scratch marks on his deck, and they published a picture which is not very clear. This light chased the entity under his cars in the driveway, and he noticed that the antennas on the cars were vibrating back and forth. A neighbor saw this light, so he had a witness. So he woke up his wife and children, and and they they got up and they viewed all of this, and it went on until daylight begun to dawn, and they went back to bed. Later, they got up, and the husband, about nine a.m., thought, you know, everything was cool, everything was over. So he took off to the hardware store, and after he left the house, it started all over again. And the wife, she went and pulled back the curtains in the den, and this thing, this entity, was standing on the deck, Looking Back at her. Subsequently, they called the state highway patrol and the local police. They all investigated, and a local Nashville TV station, CBS affiliate, went up and did a story. Incidentally, they treated it seriously. They did not use it as I understand. And the fellow has said since that if he had known what he knows now, he would never have allowed the media on his property. He's, of course, being called a kook at work and going through the usual aftermath that people seem to go through. But he had two large dogs, which slept right in the yard through the whole thing.
+But this thing left scratch marks on his deck, and they published a picture which is not very clear. This light chased the entity under his cars in the driveway, and he noticed that the antennas on the cars were vibrating back and forth. A neighbor saw this light, so he had a witness. So he woke up his wife and children, and and they got up and they viewed all of this, and it went on until daylight begun to dawn, and they went back to bed. Later, they got up, and the husband, about nine a.m., thought, you know, everything was cool, everything was over. So he took off to the hardware store, and after he left the house, it started all over again. And the wife, she went and pulled back the curtains in the den, and this thing, this entity, was standing on the deck, Looking Back at her. Subsequently, they called the state highway patrol and the local police. They all investigated, and a local Nashville TV station, CBS affiliate, went up and did a story. Incidentally, they treated it seriously. They did not use it as I understand. And the fellow has said since that if he had known what he knows now, he would never have allowed the media on his property. He's, of course, being called a kook at work and going through the usual aftermath that people seem to go through. But he had two large dogs, which slept right in the yard through the whole thing.
 
 [02:43:04] Art Bell:  
 Really?
