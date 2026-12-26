@@ -101,10 +101,10 @@ Ah.
 And the director of intelligence of CIA said this is very easy to test.
 
 [00:10:31] Art Bell:  
-But that's nuts and bolts. Lasers, nuts and bolts. That's right.
+But that's nuts and bolts. Lasers, nuts and bolts.
 
-[00:10:34] Russell Targ:  
-The CIA sent us a physicist with geographical coordinates and latitude and longitude, and we were told if you can describe what's at this site that's of interest to the CIA, and tell us something corroborating what we already know, together with something that we don't know that we can verify, will support your program. And our distinguished psychic Pat Price completely nailed their target site, which was a weapons factory in Soviet Siberia. He drew what was on the outside, could be confirmed by satellite photography. He made a spectacularly accurate drawing of the inside of the building, which was later photographed by satellite photography, and they said, "Whatever you're doing, however it works, we want it."
+[00:10:33] Russell Targ:  
+That's right. The CIA sent us a physicist with geographical coordinates and latitude and longitude, and we were told if you can describe what's at this site that's of interest to the CIA, and tell us something corroborating what we already know, together with something that we don't know that we can verify, we'll support your program. And our distinguished psychic Pat Price completely nailed their target site, which was a weapons factory in Soviet Siberia. He drew what was on the outside, could be confirmed by satellite photography. He made a spectacularly accurate drawing of the inside of the building, which was later photographed by satellite photography, and they said, "Whatever you're doing, however it works, we want it."
 
 [00:11:24] Art Bell:  
 Yeah, I bet they did. And so that's how the program was born. It was born virtually on a single test, a very, very stringent test.
@@ -113,7 +113,13 @@ Yeah, I bet they did. And so that's how the program was born. It was born virtua
 Yeah, the head of the CIA at that point was a lawyer. He said, "I have a demonstration of ability task. Nobody else can do that. If you can't do it, get your ass out of here. If you can do it, we'll support you."
 
 [00:11:48] Paul H. Smith:  
-You have to remember that when you're dealing with the military and with the intelligence community at large, there are actually two different levels. There's one, the people that are assigned to get the job done, and they're very practical. If something works, they're generally pretty happy to use it. Sure, they don't ask too many questions.
+You have to remember that when you're dealing with the military and with the intelligence community at large, there are actually two different levels. There's one, the people that are assigned to get the job done, and they're very practical. If something works, they're generally pretty happy to use it.
+
+[00:12:02] Art Bell:  
+Sure.
+
+[00:12:02] Paul H. Smith:  
+They don't ask too many questions.
 
 [00:12:03] Art Bell:  
 Sure.
@@ -164,7 +170,13 @@ Harder to do, or impossible?
 It's not impossible. Every once in a while, something will happen in a predictive sense where someone makes a description of a future event that turns out to be so close to perfect that it's just astonishing. Other, you know, other times you get bits and pieces of the future.
 
 [00:15:53] Russell Targ:  
-We have dreams oftentimes that come true the next day. The book you mentioned, Experiment with Time, yes, is one of those that I just republished by J. W. Dunne, the English aeronautical engineer. And in his An Experiment with Time, he showed that night after night he would write down his dreams, and they would occur the next day. So in his psychic world, his principal focus for experiencing his expanded awareness was to have a direct experience with what was going to happen the next day, and in this book he wrote down a number of his dreams that were quite remarkable. Tells people how to get in touch with their dream life, and then gives a theory for our consciousness having equal access to the future as it does to the present. And we've actually spoken for 20 minutes now without a disagreement, and I would have to say that the work at SRI, Stanford Research Institute, indicated pretty convincingly that it was no harder to look into the near future than it is to look into the present.
+We have dreams oftentimes that come true the next day. The book you mentioned, Experiment with Time,
+
+[00:16:01] Art Bell:  
+Yes.
+
+[00:16:01] Russell Targ:  
+Is one of those that I just republished by J. W. Dunne, the English aeronautical engineer. And in his An Experiment with Time, he showed that night after night he would write down his dreams, and they would occur the next day. So in his psychic world, his principal focus for experiencing his expanded awareness was to have a direct experience with what was going to happen the next day, and in this book he wrote down a number of his dreams that were quite remarkable. Tells people how to get in touch with their dream life, and then gives a theory for our consciousness having equal access to the future as it does to the present. And we've actually spoken for 20 minutes now without a disagreement, and I would have to say that the work at SRI, Stanford Research Institute, indicated pretty convincingly that it was no harder to look into the near future than it is to look into the present.
 
 [00:17:08] Art Bell:  
 Oh my, gentlemen, hold on, we're at a break point here. No harder to look into the future than it is the present or the past. Think about that. Good morning. We're talking about remote viewing. If you've never heard about it before, it's an eye opener. I'm Art Bell. This is Coast to Coast AM. Stay right where you are.
@@ -179,7 +191,13 @@ I completely agree with you, and it's that question that makes this the most exc
 Does anybody know offhand whether, once you understand an event is going to occur, it could be changed? In other words, could you modify your or somebody else's behavior and change what otherwise will occur, or is it an inevitability?
 
 [00:19:59] Paul H. Smith:  
-Well, actually, probably it can be changed. Ah. In fact, there's an opportunity to explain a little bit more about the time, the future issue that Russell raised. We actually pretty much agree on this. It is possible to remote view the future, but there are certain restraints, just like there is in any kind of science. And Russell mentioned the immediate future, and of course that's a key. There's lots of evidence that indicates that the closer into the present you are, the more accurate you're going to be in remote viewing the future, and that makes sense if you think of the future not as being fixed yet, but as being like a braided rope of possible alternatives that spread out and increase in number the farther out you go. And so that indicates if there are alternate futures that there isn't one set future. That means that if you perceive something that is going to happen in the future that you want to avert, that you can change that in some way.
+Well, actually, probably it can be changed.
+
+[00:20:04] Art Bell:  
+Ah.
+
+[00:20:05] Paul H. Smith:  
+In fact, there's an opportunity to explain a little bit more about the time, the future issue that Russell raised. We actually pretty much agree on this. It is possible to remote view the future, but there are certain restraints, just like there is in any kind of science. And Russell mentioned the immediate future, and of course that's a key. There's lots of evidence that indicates that the closer into the present you are, the more accurate you're going to be in remote viewing the future, and that makes sense if you think of the future not as being fixed yet, but as being like a braided rope of possible alternatives that spread out and increase in number the farther out you go. And so that indicates if there are alternate futures that there isn't one set future. That means that if you perceive something that is going to happen in the future that you want to avert, that you can change that in some way.
 
 [00:21:00] Art Bell:  
 So it's malleable. The whole timeline is malleable.
@@ -251,7 +269,19 @@ I have an opinion about this, but I kind of like to hear what Russell's explanat
 I'd like to hear what you both have to say.
 
 [00:31:29] Russell Targ:  
-It's always possible there's a black program, but people in the military very worried about their careers. Generally, more worried about the careers than solving the problem. So that remote viewing and psychic phenomena, because it's not understood, is a source of embarrassment. Now, during the Cold War, where we could actually deliver tough answers to tough questions, people were willing to put their careers off to the side because we could actually solve their problems. Today, the problems don't seem as menacing, so people are more resistant or more reluctant to being teased, and they're willing to let the ESP go by the board. That's my opinion. Okay. Of course, there could be a black program that I don't know about.
+It's always possible there's a black program, but people in the military very worried about their careers. Generally, more worried about the careers than solving the problem. So that remote viewing and psychic phenomena, because it's not understood, is a source of embarrassment. Now, during the Cold War, where we could actually deliver tough answers to tough questions, people were willing to put their careers off to the side because we could actually solve their problems. Today, the problems don't seem as menacing, so people are more resistant or more reluctant to being teased, and they're willing to let the ESP go by the board.
+
+[00:32:12] Art Bell:  
+Hmm.
+
+[00:32:13] Russell Targ:  
+That's my opinion.
+
+[00:32:14] Art Bell:  
+Okay.
+
+[00:32:14] Russell Targ:  
+Of course, there could be a black program that I don't know about.
 
 [00:32:18] Paul H. Smith:  
 Yeah, my version isn't too much different than Russell's. But you know, it's interesting if you trace the history of the remote viewing program over the years. There were at least five times, maybe a few more, where it essentially was killed by the people who had control. You know, they said we don't like this. This is too weird. We don't want anything to do with it, and they canceled the program. And then someone else who was more forward thinking kind of a person was in a position of responsibility. Was able to revive the program, maybe under different guise or whatever. What happened was though the program had friends and detractors. The problem is that all its friends either died or retired, and there was mostly only detractors left, and they're you know they're the ones that have the power, and so they cancel it. Now you have to think what kind of people are in these decision making positions in a government bureaucracy. They're the sorts of people who play the party line, who pay attention to politics. They tend to be quite left brained, linear thinkers. They like closure. They like things pigeonholed in the places where they belong. I mean they're just the opposite of the kind of people that are interested in the thing like remote viewing, which is open ended and ill defined in many cases, and you know nobody knows how it works, and that really bothers people.
@@ -302,7 +332,13 @@ We certainly do.
 And there's a lot of controversy about that. That's a big question, gentlemen. Is remote influencing, in your opinion, possible?
 
 [00:35:47] Russell Targ:  
-Oh, there's no doubt that that is a tremendous amount of published data on distant mental influence. Oh, and there's a continuum from distant mental influence. Well, it's a guy kind of thing, as you know. If you stare at the back of a girl's head in the movies, you can make her turn around. That has been instrumented so that if you put skin measuring, skin resistance measuring on a person, and you can just stare at their video image.
+Oh, there's no doubt that that is a tremendous amount of published data on distant mental influence.
+
+[00:35:52] Art Bell:  
+Oh?
+
+[00:35:53] Russell Targ:  
+And there's a continuum from distant mental influence. Well, it's a guy kind of thing, as you know. If you stare at the back of a girl's head in the movies, you can make her turn around. That has been instrumented so that if you put skin measuring, skin resistance measuring on a person, and you can just stare at their video image.
 
 [00:36:19] Art Bell:  
 Yes.
@@ -366,7 +402,7 @@ Bobby demonstrated that even an American can become a world chess champion.
 Yes, indeed. Yeah. All right. So again, though, a direct answer to the question: If you can remotely heal, that is, to cause somebody's brain to begin healing their body, then the opposite should also be possible. Their brain can as equally make them sick, can it not?
 
 [00:40:18] Russell Targ:  
-Well, the evidence doesn't support that. I'm happy to tell you. All right, what happens is that a healer generally is able to affect the physiology of a distant person by becoming psychically in contact with that person and sending them love,
+Well, the evidence doesn't support that. I'm happy to tell you, Art. What happens is that a healer generally is able to affect the physiology of a distant person by becoming psychically in contact with that person and sending them love,
 
 [00:40:35] Art Bell:  
 Right?
@@ -539,13 +575,10 @@ You don't lose money.
 [00:54:53] Art Bell:  
 You really can make money either way, whether the market's going down or up doesn't matter as long as you know what to pick.
 
-[00:55:00] Russell Targ:  
-That's true.
+[00:55:00] Paul H. Smith:  
+That's true. You can sell short if you've got the guts.
 
-[00:55:01] Paul H. Smith:  
-You can sell short if you've got the guts.
-
-[00:55:02] Russell Targ:  
+[00:55:02] Art Bell:  
 Sure.
 
 [00:55:03] Russell Targ:  
@@ -627,19 +660,25 @@ Well, most of the material was not declassified. So that's a way to answer your 
 Really?
 
 [01:02:57] Russell Targ:  
-There's a certain amount of operational things that there's- well, now.
+There's a certain amount of operational things that there's-
 
-[01:03:01] Art Bell:  
-Gee, wait a minute.
+[01:03:03] Art Bell:  
+Well, now, gee, wait a minute.
 
-[01:03:05] Russell Targ:  
-Wait a minute.
+[01:03:04] Russell Targ:  
+In fact, I-
 
 [01:03:05] Art Bell:  
-They closed down the program, said it didn't work. So why would they keep the stamp of classification on it?
+Wait a minute. They closed down the program, said it didn't work. So why would they keep the stamp of classification on it?
 
 [01:03:11] Russell Targ:  
-You certainly might ask. That would be a very fair question. Okay. Before I would in Miracles of Mind, we describe the whole ins and outs of the CIA program, and I got the material released to me under Freedom of Information, still with secret stamps on it. But before I would publish that, I wanted a letter from CIA saying you can publish this stuff. And in fact, I published a letter from the CIA to me along with the documents, so that people don't even think about sending me to prison.
+You certainly might ask. That would be a very fair question.
+
+[01:03:14] Art Bell:  
+Okay.
+
+[01:03:14] Russell Targ:  
+But before I would- In Miracles of Mind, we describe the whole ins and outs of the CIA program, and I got the material released to me under Freedom of Information, still with secret stamps on it. But before I would publish that, I wanted a letter from CIA saying you can publish this stuff. And in fact, I published a letter from the CIA to me along with the documents, so that people don't even think about sending me to prison.
 
 [01:03:46] Art Bell:  
 So the CIA said, "Go ahead."
@@ -768,10 +807,25 @@ If a person with average only abilities, we'll just use that for the sake of con
 Paul and I can show people in a day how to do remote viewing that will blow their socks off.
 
 [01:13:08] Art Bell:  
-Really? Yep. In a day?
+Really?
+
+[01:13:09] Paul H. Smith:  
+Yep.
+
+[01:13:10] Art Bell:  
+In a day?
+
+[01:13:13] Paul H. Smith:  
+Yep.
 
 [01:13:13] Russell Targ:  
-Yep. Because it's an ability you already have. We don't make you more psychic. What we do is show you how to stop the ongoing mental chatter. An engineer would say we improve the signal to noise ratio. Yes. By stopping the noise.
+Because it's an ability you already have. We don't make you more psychic. What we do is show you how to stop the ongoing mental chatter. An engineer would say we improve the signal to noise ratio.
+
+[01:13:27] Art Bell:  
+Yes.
+
+[01:13:28] Russell Targ:  
+By stopping the noise.
 
 [01:13:29] Art Bell:  
 Yes. But then you have to learn how to interpret the signal you're getting, as well.
@@ -807,10 +861,10 @@ Yes, certainly are. Carl Sagan spent a lifetime looking for God, and he just dec
 And he tends to look in the wrong place too.
 
 [01:16:30] Art Bell:  
-Well, at least he's now-
+Well, at least he's-
 
 [01:16:35] Russell Targ:  
-He knows.
+Now he knows.
 
 [01:16:36] Art Bell:  
 Yeah, that's how to put it. Now he knows. Hold on, gentlemen. We're at the top of the hour. Paul H. Smith and Russell Targ are my guests. We'll be back.

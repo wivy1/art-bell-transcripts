@@ -17,7 +17,13 @@ Hi, Art.
 Hi there.
 
 [00:02:09] Linda Moulton Howe:  
-When I heard your interview last night with that man calling himself Deek Richards, right? His voice reminded me of the infamous Kent three or four years ago, who said that he worked for JPL and had information about Mars photographs.
+When I heard your interview last night with that man calling himself Deek Richards,
+
+[00:02:14] Art Bell:  
+Right.
+
+[00:02:14] Linda Moulton Howe:  
+His voice reminded me of the infamous Kent three or four years ago, who said that he worked for JPL and had information about Mars photographs.
 
 [00:02:23] Art Bell:  
 Right.
@@ -164,7 +170,7 @@ And something that was that big that would take 10 to 15 minutes that you would 
 No, because space debris. I mean, you know, we as military personnel, we have seen a lot of, you know, shooting stars and meteorites that travel, because most of our training is at night.
 
 [00:13:52] Linda Moulton Howe (recording):  
-And how fast?
+And that's all fast?
 
 [00:13:53] Sergio Arellano (recording):  
 Sure, we- so you see a lot of it, and sometimes you see some in the early dawn. But no, those things are fast, and they got a lot of light. This was dark in color, and as it was going over us, there was three little- I say white lights, but sometimes, but they weren't like bright lights. They were just all white objects, and one or all three came from different directions, and they sort of merged into this thing, and like went right into it without no doors opening or anything. Just like they came in and popped right into it, and that was something that we all discussed and we all saw it because when we saw those things coming at it, we said, "What the heck was that?" And he just went right in there.
@@ -203,13 +209,13 @@ Well, we knew exactly that was it, and we talked about it all that night because
 Sergio Arellano hopes that someone else stationed at Mannheim, Germany, in the spring of 1986, will hear this broadcast, look at his drawing at `earthfiles.com` in the Real X-Files section and come forward to add their recollections of this very strange helmet-shaped craft and those white, whatever they were, lights that went in and out. And if so, please contact me, Linda Moulton Howe, H-O-W-E, at my email EarthFiles at `earthfiles.com` or fax 215-491-9842. Again, EarthFiles at `earthfiles.com` or fax 215-491-9842. And Art, there may have been a couple of thousand people in Mannheim who saw it that day. But as he just explained, if the military stands in front of you and says, "You didn't see it," then that's what they lived with for a long time. And Sergio said, "I've been out for a long time," and he said, "You live with these things." And I wanted you to know.
 
 [00:19:09] Art Bell:  
-All right, Linda. Thanks for the investigative effort. Thank you for the story, and thanks for being here tonight.
+All right, Linda. Thanks for the investigative effort. Thank you for the story, and thanks for being here tonight and staying up late.
 
 [00:19:15] Linda Moulton Howe:  
-And stay up late. More later.
+Yes. More later.
 
 [00:19:17] Art Bell:  
-Later, indeed. That's Linda Moulton Howe, and oh my, my, my! When you think about all of this, and we'll sort of chronicle it here in a moment for you. Kent tells second lie and caves in immediately. Second time. First time, JPL. Second time- and there's more to tell. There's a lot more to tell about this, and there's a lot to wonder about it. Is he really DIA? Is he really an official disinformation agent? Maybe. We're going to update Antarctica in a moment.
+All right. Later, indeed. That's Linda Moulton Howe, and oh my, my, my! When you think about all of this, and we'll sort of chronicle it here in a moment for you. Kent tells second lie and caves in immediately. Second time. First time, JPL. Second time- and there's more to tell. There's a lot more to tell about this, and there's a lot to wonder about it. Is he really DIA? Is he really an official disinformation agent? Maybe. We're going to update Antarctica in a moment.
 
 [00:20:48] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -296,10 +302,16 @@ I know, Richard. I've heard everything under the sun about this except the truth
 Yes, yes. There are very few people on the inside who are telling us the truth yet.
 
 [00:27:36] Art Bell:  
-Fight, however, sickness, radiation, take your choice. But broken legs-
+Fight,
 
-[00:27:40] Richard C. Hoagland:  
-Homesickness. Don't forget that.
+[00:27:36] Richard C. Hoagland:  
+However-
+
+[00:27:36] Art Bell:  
+Sickness, radiation, take your choice. But-
+
+[00:27:39] Richard C. Hoagland:  
+Broken legs? Homesickness. Don't forget that.
 
 [00:27:41] Art Bell:  
 Oh, homesickness. That's right.
@@ -314,10 +326,16 @@ Yes, everything under the sun. Oh, oh, Richard. By the way, I have- you're going
 I watched this live on CNN this afternoon through videophone. They had it from Punta Arenas, which is the little point in Chile where the airplane touched down when they left the British base of Rothera on the continent.
 
 [00:28:26] Art Bell:  
-Yes, this is the guy they've got to evacuate. The plane landed.
+Yes, this is the guy they've got to evacuate-
 
 [00:28:29] Richard C. Hoagland:  
-Get this: the plane lands. I mean, this has been an arduous, back-breaking, humongous, historic, never-done-before, life-threatening- Yeah, I mean, everything you can imagine. The world is focused on this guy. He gets out of the plane. He's got a shoulder bag on. He's got a cap on. He's walking, sauntering along. He meets with some Raytheon guys. Then my old friend Gary Tuchman, who works for CNN, comes up to him, sticks a mic in his face, and says, "Doctor, how do you feel?" "Fine." "Well, what are your plans?" Well, because they've done this whole big build-up, you know, between Atlanta and Chile, that the doctor's going to get on- you know, he's going to rest, and he's going to get on a commercial flight and go to the hospital and have this terrible thing taken care of. And Tuchman says, "What are you going to do?" He says, "I don't know. Got no plans." And then the guy says, "But how do you feel? You've just come from Antarctica." He says, "I don't even want to talk about it now." And he walked away. He blows Gary Tuchman off. He doesn't use the opportunity on global television to thank the people, all the hundreds, if not thousands, of people who contributed their part to making his rescue in the middle of the Arctic night successful. Well, there's a risk, life and limb.
+The plane landed. Get this: the plane lands. I mean, this has been an arduous, back-breaking, humongous, historic, never-done-before, life-threatening-
+
+[00:28:38] Art Bell:  
+Life-threatening.
+
+[00:28:39] Richard C. Hoagland:  
+Yeah, I mean, everything you can imagine. The world is focused on this guy. He gets out of the plane. He's got a shoulder bag on. He's got a cap on. He's walking, sauntering along. He meets with some Raytheon guys. Then my old friend Gary Tuchman, who works for CNN, comes up to him, sticks a mic in his face, and says, "Doctor, how do you feel?" "Fine." "Well, what are your plans?" Well, because they've done this whole big build-up, you know, between Atlanta and Chile, that the doctor's going to get on- you know, he's going to rest, and he's going to get on a commercial flight and go to the hospital and have this terrible thing taken care of. And Tuchman says, "What are you going to do?" He says, "I don't know. Got no plans." And then the guy says, "But how do you feel? You've just come from Antarctica." He says, "I don't even want to talk about it now." And he walked away. He blows Gary Tuchman off. He doesn't use the opportunity on global television to thank the people, all the hundreds, if not thousands, of people who contributed their part to making his rescue in the middle of the Arctic night successful. Well, there's a risk, life and limb.
 
 [00:29:41] Art Bell:  
 Yeah, I've got a source down at the Antarctic, or a source of a source who says he didn't want to go. They had to drag his butt out of there.
@@ -326,7 +344,13 @@ Yeah, I've got a source down at the Antarctic, or a source of a source who says 
 Yep.
 
 [00:29:51] Art Bell:  
-And he was saying he was fine and he was going to stay, and yet they dragged his butt out of there. And, Richard, mainstream TV is covering all this story, maybe until they got embarrassed down there, as you just pointed out, and has ignored the bigger story of, what, 11 people coming down? A couple in critical condition.
+And he was saying he was fine and he was going to stay, and yet they dragged his butt out of there. And, Richard, mainstream TV is covering all this story, maybe until they got embarrassed down there, as you just pointed out, and has ignored the bigger story of, what, 11 people coming down?
+
+[00:30:08] Richard C. Hoagland:  
+11 people.
+
+[00:30:09] Art Bell:  
+A couple in critical condition.
 
 [00:30:11] Richard C. Hoagland:  
 Missing patients in the hospital.
@@ -389,10 +413,10 @@ They don't get it. It's like these people are brain dead. They can never believe
 This is too much.
 
 [00:32:05] Richard C. Hoagland:  
-Now let me go back to the container ship because this, I think, is a major piece of news, and I would like to challenge any mainstream reporters to do what they're paid to do and dig into this story. Last night at midnight Pacific time, a container ship left with truckloads upon truckloads of gear headed for McMurdo, and it will arrive when it can't get into McMurdo. For those of you who don't know the geography of the South Pole, McMurdo sits at the edge of the Ross-
+Now let me go back to the container ship because this, I think, is a major piece of news, and I would like to challenge any mainstream reporters to do what they're paid to do and dig into this story. Last night at midnight Pacific time, a container ship left with truckloads upon truckloads of gear headed for McMurdo, and it will arrive when it can't get into McMurdo. For those of you who don't know the geography of the South Pole, McMurdo sits at the edge of the Ross Ice Shelf.
 
 [00:32:34] Art Bell:  
-Ice Shelf.
+Mm-hmm.
 
 [00:32:34] Richard C. Hoagland:  
 It's called an ice shelf for a reason, everybody, because in the winter it freezes solid through that entire bay. So if you have a container ship blithely steaming south from California, by the time in the next two weeks it gets there, it ain't going to get in. So what are they going to have to do? They're going to have to have an icebreaker from New Zealand break a path into McMurdo with 138 truckloads of huge crates filled with what? To do what? Well, one big problem today was confirming that any of this happened. Tonight, I am pleased to report that a gentleman named Duncan Roads, who is an editor of a magazine well known to many of your listeners, Art. It's called Nexus. It's published in Australia.
@@ -425,13 +449,19 @@ That was the wind chill. Yes.
 That's right. So this really was life-threatening to get all of this done. And for him, on both occasions, not to say one gracious word about all these people who really risked their lives.
 
 [00:34:09] Richard C. Hoagland:  
-You know, there was a nurse on the plane. Apparently, there was a doctor brought in, Betty Carlisle, who substituted for him. She was from McMurdo, and he just walks away and says to Tuchman, "I'll talk about this later." Bizarre. Now this leads, however, into another major breakthrough we had today, which is we now have a confirmed on-the-record source that something has been going on in Antarctica that you and I did not know about that we apparently have been paying for for years, which is part of our scenario. What? In the last couple, three days, we've been exchanging emails quietly with a gentleman named Frank D. Carsey, a name you will not know, but you will know momentarily. Frank Carsey is the director of the JPL Vostok/Europa drilling project, and he opened hailing frequencies with a very nice email a few days ago, pointing out that I had made a mistake in one of our graphics on the "What's Up at the South Pole" post that we put on the Enterprise site a couple days ago.
+You know, there was a nurse on the plane. Apparently, there was a doctor brought in, Betty Carlisle, who substituted for him. She was from McMurdo, and he just walks away and says to Tuchman, "I'll talk about this later." Bizarre. Now this leads, however, into another major breakthrough we had today, which is we now have a confirmed on-the-record source that something has been going on in Antarctica that you and I did not know about that we apparently have been paying for for years, which is part of our scenario.
+
+[00:34:42] Art Bell:  
+What?
+
+[00:34:43] Richard C. Hoagland:  
+In the last couple, three days, we've been exchanging emails quietly with a gentleman named Frank D. Carsey, a name you will not know, but you will know momentarily. Frank Carsey is the director of the JPL Vostok/Europa drilling project, and he opened hailing frequencies with a very nice email a few days ago, pointing out that I had made a mistake in one of our graphics on the "What's Up at the South Pole" post that we put on the Enterprise site a couple days ago.
 
 [00:35:11] Art Bell:  
-Right.
+Right. Right.
 
 [00:35:12] Richard C. Hoagland:  
-Right. As we progress through our conversations, we have been asking him some very pointed questions, and tonight we got permission to quote both in our official postings as well as on the air the following information. You know that we had in our article a so-called press release by one Debra Shingteller, who was supposed to be a JPL employee who announced that their project was canceled because the NSA had taken over the project.
+As we progress through our conversations, we have been asking him some very pointed questions, and tonight we got permission to quote both in our official postings as well as on the air the following information. You know that we had in our article a so-called press release by one Debra Shingteller, who was supposed to be a JPL employee who announced that their project was canceled because the NSA had taken over the project.
 
 [00:35:39] Art Bell:  
 I recall.
@@ -455,7 +485,13 @@ Exactly. This is an official confirmation that the National Security Agency, in 
 I don't know.
 
 [00:36:57] Richard C. Hoagland:  
-Now this is important because I have been saying for a long time, folks, that most of NASA is honest. Most of JPL is honest. I want to give a gold star to a patriot tonight. I want to single out Dr. Carsey as a good guy for telling us as forthrightly as one could possibly tell us that in fact the NSA has been there. Now let me tell you how I interpret this: that they have been there in the past. He does not know for a fact that they're there now, but I would suspect that he is wondering, as we've all wondered, why their project, their incredibly important, interesting project to safely drill through the ice on Vostok as a preparation for the Europa phase, yes, has been cut off at the knees. In fact, he says, "What has me a bit concerned is the indifference of Washington, D.C., not just NASA by any means, to our project."
+Now this is important because I have been saying for a long time, folks, that most of NASA is honest. Most of JPL is honest. I want to give a gold star to a patriot tonight. I want to single out Dr. Carsey as a good guy for telling us as forthrightly as one could possibly tell us that in fact the NSA has been there. Now let me tell you how I interpret this: that they have been there in the past. He does not know for a fact that they're there now, but I would suspect that he is wondering, as we've all wondered, why their project, their incredibly important, interesting project to safely drill through the ice on Vostok as a preparation for the Europa phase,
+
+[00:37:39] Art Bell:  
+Yes.
+
+[00:37:40] Richard C. Hoagland:  
+Has been cut off at the knees. In fact, he says, "What has me a bit concerned is the indifference of Washington, D.C., not just NASA by any means, to our project."
 
 [00:37:55] Art Bell:  
 The drilling project?
@@ -506,4 +542,10 @@ Richard, we've got to end it here. As Matt Drudge would say, "Developing."
 And then some.
 
 [00:40:04] Art Bell:  
-And then some. Thanks, Richard. Stay tuned. Yep. Good night. Oh, brother. It's deeper than the ice up there. Well, I think people have to get ready. No, wait a minute. That's down there, right? James Van Praagh is-
+And then some. Thanks, Richard.
+
+[00:40:06] Richard C. Hoagland:  
+Stay tuned.
+
+[00:40:07] Art Bell:  
+Yep. Good night. Oh, brother. It's deeper than the ice up there. No, wait a minute. That's down there, right? James Van Praagh is next.
