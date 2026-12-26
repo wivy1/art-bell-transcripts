@@ -788,7 +788,7 @@ Because I saw, I fully saw their craft. It was huge, triangular, red, glowing li
 But you went down there for this reason. You wanted contact, and now you've got it. Now you're scared.
 
 [00:59:47] Caller 4:  
-But it was not the being I saw. This was not the ship that I saw the night before. This was triangular. The night before it was circular. Understand? Okay. Now a triangle that that that means yield. The circle is life. I firmly know and believe this. We are visited, being visited by multitudes of race races. They are very interested in the goings on of Earth.
+But it was not the being I saw. This was not the ship that I saw the night before. This was triangular. The night before it was circular. You understand? Okay. Now a triangle that that that means yield. The circle is life. I firmly know and believe this. We are visited, being visited by multitudes of race races. They are very interested in the goings on of Earth.
 
 [01:00:12] Art Bell:  
 So why did why why didn't you go?

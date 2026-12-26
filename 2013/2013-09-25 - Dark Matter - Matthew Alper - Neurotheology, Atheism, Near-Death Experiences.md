@@ -888,7 +888,7 @@ Because you'd write it off. You'd write it off, right? You'd find a way to dismi
 Honestly, I am. I am just like I am so convinced by evolutionary theory over creationism, so convinced that nothing could happen that would make me believe in creationism.
 
 [01:32:13] Art Bell:  
-Obviously.
+Obviously. Obviously.
 
 [01:32:14] Matthew Alper:  
 Right? Okay. For the same reason, and again, based on all of this very thorough research that I've done, I have such faith in this notion that it's all based in our brain. It's all perceptual. That even if it was something as specific, that I came out of a coma, and was like, I don't know, numbers 8, 7, 5, and let's say listed a length of 20 numbers, and my mother turned to me and said, "Oh my God, that was your grandmother's social security number and her something else number. How did you know that?" And I said, "I don't know. I had some in my when I was out cold. My grandma came to me and she told me those numbers."
@@ -1701,25 +1701,61 @@ No, there is only one Bible, the Holy Bible.
 What as you see it? But you know, listen. Excuse me, miss. In all due respect, if you were born, let's say in, I don't know, Iraq-
 
 [02:38:36] Caller 6:  
-I know Iraq or something, I would be Muslim or something. I would be brainwashed, brainwashed by the current.
+I know, Iraq or something,
 
-[02:38:43] Matthew Alper:  
-But-
+[02:38:37] Matthew Alper:  
+You'd be swearing by the Koran.
+
+[02:38:38] Caller 6:  
+And I would be Muslim or something. I would be brainwashed, brainwashed by the Koran.
+
+[02:38:41] Matthew Alper:  
+You'd be swearing by the Koran with the same-
 
 [02:38:44] Caller 6:  
-Let me try one-
+But let me tell you something.
 
 [02:38:45] Art Bell:  
-One at a time here. Go ahead, ma'am.
+All right, one, one, one at a time here. Go ahead, ma'am.
 
 [02:38:47] Caller 6:  
-Okay, let me just read something to him. This is not from the Bible, okay? Okay. This is just off the back of a CD that I happened to I know it's a DVD I ordered from a man that was an atheist, his name was Dr. Hugh Ross, and he received his PhD in astronomy from the University of Toronto, and did his post doctoral research at Caltech on quasars. He and he this on this particular DVD that I've got, he presents his scientific evidence for skeptics. He says, Putting Creation to the Test, in other words, he says that I mean he has unshakable confidence that God's revelation of himself in Scripture and in nature do not, will not, and cannot contradict. Has become his hallmark, his unique message. He it says he scouts the frontiers of origins research to share with scientists and non scientists alike the thrilling news of what's being discovered and how it connects with biblical.
+Okay.
+
+[02:38:47] Art Bell:  
+Go ahead.
+
+[02:38:48] Caller 6:  
+Let me just read something to him. This is not from the Bible, okay?
+
+[02:38:52] Art Bell:  
+Okay. All right.
+
+[02:38:52] Caller 6:  
+This is just off the back of a CD that I happened to- No, excuse me, a DVD
+
+[02:38:55] Art Bell:  
+Okay. Go ahead.
+
+[02:38:56] Caller 6:  
+I ordered
+
+[02:38:57] Art Bell:  
+Go ahead.
+
+[02:38:58] Caller 6:  
+from a man that was an atheist, his name was Dr. Hugh Ross, and he received his PhD in astronomy from the University of Toronto, and did his post doctoral research at Caltech on quasars. He and he this on this particular DVD that I've got, he presents his scientific evidence for skeptics. He says, Putting Creation to the Test, in other words, he says that I mean he has unshakable confidence that God's revelation of himself in Scripture and in nature do not, will not, and cannot contradict. Has become his hallmark, his unique message. He it says he scouts the frontiers of origins research to share with scientists and non scientists alike the thrilling news of what's being discovered and how it connects with biblical.
 
 [02:40:01] Matthew Alper:  
 Okay, what do you want me to do with this?
 
 [02:40:02] Caller 6:  
-Now, what are you asking? What are you asking? Now, is this man is just as educated as I'm sure as Matthew and probably maybe even a little bit more so, since he is actually an astronomer and an astrophysicist. Okay, he says that the reason that-
+Now,
+
+[02:40:03] Matthew Alper:  
+What are you ask- what are you asking?
+
+[02:40:04] Caller 6:  
+What I'm saying now is, this man is just as educated as I'm sure as Matthew and probably maybe even a little bit more so, since he is actually an astronomer and an astrophysicist. Okay, he says that the reason that-
 
 [02:40:20] Matthew Alper:  
 Listen, there are plenty of really there are Nobel Prize winners who believe in God. That's not proof of that. Is that your proof of God that you point to a guy?
@@ -2267,7 +2303,19 @@ It's awesome.
 Yeah, I think so too. Really working well. Okay, we don't have a lot of time, so you're on the air with Matthew Alper. Hello.
 
 [03:19:59] Caller 13:  
-Hello. How are you doing? Yes. Glad to see you, Art.
+Hello.
+
+[03:20:01] Art Bell:  
+Hello?
+
+[03:20:01] Caller 13:  
+How are you doing?
+
+[03:20:02] Art Bell:  
+Yes. Yes, you're on.
+
+[03:20:03] Caller 13:  
+Glad to see you, Art.
 
 [03:20:04] Art Bell:  
 Thank you.

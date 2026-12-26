@@ -992,7 +992,13 @@ Oh my!
 But I'm not. You know, I can't give out numbers because we really don't know. There was just estimate numbers of deaths and injuries.
 
 [01:04:36] Art Bell:  
-Did you get here using a physical time machine, or did you come through some sort of wormhole? No. In other words, by what means did you come to this time, and why?
+Did you get here using a physical time machine, or did you come through some sort of wormhole?
+
+[01:04:44] Caller 2:  
+Well-
+
+[01:04:44] Art Bell:  
+In other words, by what means did you come to this time, and why?
 
 [01:04:48] Caller 2:  
 Okay, there are things around the planet that people now are calling vortices or vortices, such as in Sedona and a few places in California. By the year 2055, there's been a major breakthrough explaining these forces, and mankind has learned how to use those for time travel, both going forward and going past.
@@ -4034,10 +4040,19 @@ It was a kind of a scream and a screech and a cut off. Just a click.
 And did the other man, the mystery or the Penthouse guest in your studio, did he get to hear what you heard, or was it just like through your?
 
 [03:04:45] Art Bell:  
-No, no, he got to hear what I. Thank God. Yeah, you're right. You know what? Hold on a minute. Okay. Take those headphones off. Take those headphones off. Talk to this. Talk to this caller.
+No, no, he got to hear what I. Thank God. Yeah, you're right. You know what? Hold on a minute.
+
+[03:04:50] Caller 36 (Mike):  
+Okay.
+
+[03:04:50] Art Bell:  
+Take those headphones off. Take those headphones off. Talk to this. Talk to this caller.
+
+[03:04:57] Mark Ehrman:  
+Hello.
 
 [03:04:58] Caller 36 (Mike):  
-Hello. Yeah. Hi. I was wondering, did you got to hear that 1-minute interval of between when the network cut off and when the man screamed and hung up the phone or was?
+Yeah. Hi. I was wondering, did you- you got to hear that 1-minute interval of between when the network cut off and when the man screamed and hung up the phone or was?
 
 [03:05:08] Mark Ehrman:  
 Well, actually, the call. What Art said is is what happened. The call was completed. He screamed, and then the line went dead. And there was even another phone caller after that. I think an open line caller, and he was talking for a while. And it was during that call that I think Art realized that we weren't broadcasting.
@@ -4136,10 +4151,16 @@ Yeah, they estimate ten to twelve million.
 Well, you know what, Art? I think you're more prophetic than what you realize.
 
 [03:09:34] Art Bell:  
-Prophetic? Yeah. Did you say pathetic, or prophetic?
+Prophetic?
+
+[03:09:34] Caller 37 (Lady of Knik):  
+Yeah, because he says that-
+
+[03:09:35] Art Bell:  
+Did you say pathetic, pathetic, or prophetic?
 
 [03:09:37] Caller 37 (Lady of Knik):  
-Prophetic. That's right. Yeah, because you know why?
+Prophetic. Bad grammar. Yeah, because you know why?
 
 [03:09:42] Art Bell:  
 Why?

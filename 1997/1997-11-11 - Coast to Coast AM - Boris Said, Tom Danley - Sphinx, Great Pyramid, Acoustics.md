@@ -272,7 +272,13 @@ Ah, you're welcome. And by the way, you know, I just thought of something. I gav
 Yes, this was. Yeah, sure. I think it was about. We usually started around eight o'clock or nine o'clock in the evening.
 
 [00:30:38] Boris Said:  
-Yeah, I think it was about then. I don't recall. I mean, what's the difference? It's dark in there anyway, right? Right. We had our own lights. We had our own illumination.
+Yeah, I think it was about then. I don't recall. I mean, what's the difference? It's dark in there anyway, right?
+
+[00:30:43] Tom Danley:  
+Right.
+
+[00:30:43] Boris Said:  
+We had our own lights. We had our own illumination.
 
 [00:30:46] Art Bell:  
 Oh, it's dead dark in there.

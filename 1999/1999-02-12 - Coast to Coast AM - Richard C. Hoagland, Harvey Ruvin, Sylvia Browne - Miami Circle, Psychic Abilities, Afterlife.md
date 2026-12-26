@@ -3601,7 +3601,13 @@ And my question is, what happens to a person when they suicide themselves? What 
 They, if it isn't a mental illness, then they have to journey right around it's a horseshoe effect and come right back in utero and start the process all over again because that's one contract you can't break with God. If you do commit suicide out of malice or vengeance or any of those other, aside from mental illness, and you've got to come back and complete the whole thing over again.
 
 [04:39:08] Caller 32 (Cindy):  
-And how? And that goes along with reincarnate too, then, right? Okay. Well,
+And how? And that goes along with reincarnate too, then, right?
+
+[04:39:12] Sylvia Browne:  
+Mm-hmm.
+
+[04:39:14] Caller 32 (Cindy):  
+Okay. Well,
 
 [04:39:14] Sylvia Browne:  
 Which means you just don't get out of here. Not only do you not get out of here alive, but you don't get out of here without completing your contract.

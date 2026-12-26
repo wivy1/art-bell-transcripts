@@ -1177,13 +1177,25 @@ Mm-hmm. Something signals it to convert back. I want to tell you about an Art Be
 I've- go ahead.
 
 [01:56:24] Caller 12 (Danielle):  
-I know, but we were- you were talking about dreams the other night, and I just couldn't stand it. All right. Well, you know, you're- you know how you have the redial buttons on your phone? Mm-hmm. On people have I have a whole bunch.
+I know, but we were- you were talking about dreams the other night, and I just couldn't stand it.
+
+[01:56:27] Art Bell:  
+All right.
+
+[01:56:28] Caller 12 (Danielle):  
+Well, you know, you're- you know how you have the redial buttons on your phone?
+
+[01:56:31] Art Bell:  
+Mm-hmm.
+
+[01:56:32] Caller 12 (Danielle):  
+On people have I have a whole bunch.
+
+[01:56:34] Art Bell:  
+Yes.
 
 [01:56:34] Caller 12 (Danielle):  
 Well, you're number one on my phone, honey.
-
-[01:56:36] Art Bell:  
-Yes.
 
 [01:56:36] Caller 12 (Danielle):  
 But my mom is number two.
@@ -1192,7 +1204,13 @@ But my mom is number two.
 Yes.
 
 [01:56:39] Caller 12 (Danielle):  
-And so I was going to call my mom. Yes. And I pressed your button on accident.
+And so I was going to call my mom.
+
+[01:56:41] Art Bell:  
+Yes.
+
+[01:56:41] Caller 12 (Danielle):  
+And I pressed your button on accident.
 
 [01:56:43] Art Bell:  
 Yes.
@@ -1216,7 +1234,13 @@ What?
 Get off my phone. I remember that. I remember when that happened. What are you talking about, dream?
 
 [01:57:21] Caller 12 (Danielle):  
-Really? Yeah. When did it happen?
+Really?
+
+[01:57:22] Art Bell:  
+Yeah.
+
+[01:57:23] Caller 12 (Danielle):  
+When did it happen?
 
 [01:57:24] Art Bell:  
 Ah, let's see. It was-
@@ -1234,7 +1258,13 @@ Okay.
 I mean, Ramona's in the other room. She remembers it.
 
 [01:57:33] Caller 12 (Danielle):  
-Really? Yeah. When did it happen?
+Really?
+
+[01:57:34] Art Bell:  
+Yeah.
+
+[01:57:35] Caller 12 (Danielle):  
+When did it happen?
 
 [01:57:36] Art Bell:  
 About a week ago.
@@ -1981,7 +2011,13 @@ And you were all over, and I thought it was wonderful when I tuned into the Hale
 Well, there you go. Thank you. Thank you very much for the call. That must have been some night to tune in, huh? Yep. I've got a feeling that we haven't heard the end of that story yet. I'm referring, of course, to the Thanksgiving program. I don't know what more there is going to be, but I can tell you that I'm trying to do some follow-up. East of the Rockies, you're on the air. Hi.
 
 [02:39:22] Caller 25:  
-Oh, aren't? Yes. Yeah, I think I'm nuclear infected.
+Hello, Art?
+
+[02:39:23] Art Bell:  
+Yes.
+
+[02:39:23] Caller 25:  
+Yeah, I think I'm nuclear infected.
 
 [02:39:25] Art Bell:  
 Well, you are if you don't turn your radio off. Are you there? I guess you're not. I think you probably are too, sir. And if you'll turn off the light, you'll find you're glowing. Wildcard line, you're on the air.
@@ -2023,7 +2059,7 @@ I was getting a call. It was actually was about the solar system. Had an idea. H
 Well, that might be. I appreciate the thought. I don't know how it was all formed. I don't know. Wildcard line? No. First-time caller line. You're on the air. Hi.
 
 [02:41:28] Caller 27 (Jack):  
-Hi, Arthur. This is Jack from Kansas City, Missouri.
+Hi, Art. This is Jack from Kansas City, Missouri.
 
 [02:41:30] Art Bell:  
 Hi, Jack.

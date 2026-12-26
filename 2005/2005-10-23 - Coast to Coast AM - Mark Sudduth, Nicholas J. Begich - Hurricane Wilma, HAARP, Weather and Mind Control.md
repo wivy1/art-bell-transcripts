@@ -500,7 +500,13 @@ All right. So what's it for? What's it supposed to be?
 Well, the old term for these was ionospheric heaters, and you kind of alluded to that opening this up as it would heat an area of the ionosphere, which begins about 30 miles above the Earth's surface, and push that area, say, a thirty mile diameter area, shove it out maybe a couple extra hundred kilometers or more. What then happens is lower atmosphere moves in and fills that space and can be used for intersecting the orbit of a low orbiting satellite, for instance, where then it encovers, you know, encounters atmosphere.
 
 [00:55:12] Art Bell:  
-So wait a minute, the ionosphere at 30 miles, you're saying, right? Yeah. And it hits it so hard, it bulges out, and then like a balloon sort of pops, and then you can hit things in space or affect them.
+So wait a minute, the ionosphere at 30 miles, you're saying, right?
+
+[00:55:15] Nicholas J. Begich:  
+Yeah.
+
+[00:55:15] Art Bell:  
+And it hits it so hard, it bulges out, and then like a balloon sort of pops, and then you can hit things in space or affect them.
 
 [00:55:23] Nicholas J. Begich:  
 Well, in low orbit, so what happens is objects that might be incoming, even space debris. That's one of the things the Soviets pointed out in some of their research was that the idea of incoming objects that, when they hit the atmosphere, you know, they mostly burn up, and you've got about 30 miles to do this. In the case of these systems, you could actually project trajectories and push it out maybe 210 miles, say, or seven times the distance, and be able to take care of much larger objects, or for weapons applications, low orbiting satellites that don't need to encounter friction. One of the side effects of that is pressure systems below or jet streams in the vicinity below that then become altered by virtue of the fact that you know you've changed the conditions to a pretty dramatic degree.

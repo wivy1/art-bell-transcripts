@@ -1705,7 +1705,13 @@ She moved with us, and she would kind of stand guard over the baby like a-
 Now, see, that's really, really interesting.
 
 [01:50:00] Caller 24 (Marie):  
-Isn't that weird? Yeah. And she, it was like, you know, she was like some stern librarian. You know, she didn't have this smile. She just would just stand there like she was standing guard.
+Isn't that weird?
+
+[01:50:01] Art Bell:  
+Yeah.
+
+[01:50:01] Caller 24 (Marie):  
+And she, it was like, you know, she was like some stern librarian. You know, she didn't have this smile. She just would just stand there like she was standing guard.
 
 [01:50:11] Art Bell:  
 I got you.

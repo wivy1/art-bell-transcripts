@@ -35,7 +35,13 @@ I know. So once again, I'm not sure what we've done. You've got to allow for the
 No, it wasn't actually.
 
 [00:03:35] Art Bell:  
-Let's try it. We're going to try it again tonight in the next couple of breaks. You know, bottom of the hour, top of the hour, and this time let's give out your email, all right? Okay. What is your email, James?
+Let's try it. We're going to try it again tonight in the next couple of breaks. You know, bottom of the hour, top of the hour, and this time let's give out your email, all right?
+
+[00:03:46] James Gilliland:  
+Okay.
+
+[00:03:47] Art Bell:  
+Okay. What is your email, James?
 
 [00:03:49] James Gilliland:  
 Well, it's actually `ufojames@gorge.net`. It's `G-O-R-G-E.net`, or they can go to the website, which is `eceti.org`. It's `www.eceti.org`.
@@ -258,13 +264,16 @@ Hey, this is Mike on my way to Memphis. Hey, I was just wondering if you could r
 Oh my gosh, you really are going back.
 
 [00:28:40] Caller 5 (Mike):  
-Yes. Yes.
+Yes.
 
 [00:28:41] Art Bell:  
-Well, that was a great controversy that remains one.
+Yes. Well, that was a great controversy that remains one.
 
-[00:28:48] Caller 5 (Mike):  
-Hello? Yeah. You go ahead.
+[00:28:48] Art Bell:  
+Hello?
+
+[00:28:49] Caller 5 (Mike):  
+Yeah. You go ahead, Art.
 
 [00:28:51] Art Bell:  
 Yeah. That remains a controversy. I have nothing new to tell you about it.

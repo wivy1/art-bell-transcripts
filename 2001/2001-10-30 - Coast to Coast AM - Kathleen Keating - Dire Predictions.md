@@ -470,7 +470,13 @@ But it's not a dummy weapon at all. It's a real one. Except the only people that
 They're yeah, exactly. They're going to give it to the people that can use it to
 
 [00:32:06] Art Bell:  
-Bin Laden, right? Yeah. And then, so you wait the appropriate amount of time and push the damn button.
+To Bin Laden, right?
+
+[00:32:06] Caller 9:  
+Yeah.
+
+[00:32:07] Art Bell:  
+And then, so you wait the appropriate amount of time and push the damn button.
 
 [00:32:12] Caller 9:  
 That works too, man. But I figured if it was something of really high importance that they would think you know could be very very useful to them, that they would obviously take it and it would be taken to the leaders to Bin Laden or whatever.
@@ -2579,7 +2585,19 @@ Looks like the top of the six comes down on top of the middle of the six makes i
 Right. Thank you.
 
 [02:13:41] Art Bell:  
-I wonder who's doing this. Really strange, huh? Yeah. Yeah. All right, here we go. Thank you for the correction. First time caller line, you're on the air with Kathleen Keating. Hello.
+I wonder who's doing this. Really.
+
+[02:13:43] Kathleen Keating:  
+Strange, huh?
+
+[02:13:44] Art Bell:  
+Yeah. Yeah. All right, here we go. Thank you for the correction.
+
+[02:13:47] Kathleen Keating:  
+Oh, sure.
+
+[02:13:47] Art Bell:  
+First time caller line, you're on the air with Kathleen Keating. Hello.
 
 [02:13:51] Caller 30 (Casey):  
 Yes, this is Casey calling from New Jersey.

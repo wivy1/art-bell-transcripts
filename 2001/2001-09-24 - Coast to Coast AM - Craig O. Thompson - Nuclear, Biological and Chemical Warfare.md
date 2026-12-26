@@ -1523,7 +1523,7 @@ As was I, and right, right around the same period as you were, I'm sure. I talke
 Uh-huh. Great. Okay, first time caller line, you're on the air with Craig O. Thompson. Hi.
 
 [02:34:30] Caller 22 (Richie):  
-This is Richie in San Diego.
+Hi. This is Richie in San Diego.
 
 [02:34:32] Art Bell:  
 Yes.
@@ -1532,7 +1532,13 @@ Yes.
 Hi there.
 
 [02:34:33] Caller 22 (Richie):  
-Hey, how's it going, Art? Okay. Hey, Craig. I got one question. What's the likeliness or the possibility of somebody taking a nuke and taking picking either coast and dropping it either right off the coast or in a tender spot somewhere where it could really set something off for the entire coast and not just thinking of one specific city?
+Hey, how's it going, Art?
+
+[02:34:35] Art Bell:  
+Okay.
+
+[02:34:36] Caller 22 (Richie):  
+Hey, Craig. I got one question. What's the likeliness or the possibility of somebody taking a nuke and taking picking either coast and dropping it either right off the coast or in a tender spot somewhere where it could really set something off for the entire coast and not just thinking of one specific city?
 
 [02:34:58] Art Bell:  
 You mean like some sort of geologic event?
@@ -1619,13 +1625,25 @@ Sorry. Jupiter, 1290 WJNO.
 Ah, yes, ma'am.
 
 [02:38:00] Caller 24:  
-A couple questions, a journal for you and your guest, and a statement. Statement, I guess, is your guest doesn't sound like you know some of the journal fanatics you get in. Not you. I mean, I've been listening for a long time. I'm just saying, you know, the people. You can tell by the people, you know, what they're talking about and how they're saying is more important of what they're saying. And, in this country, we have a problem because we go about our daily lives and you know do what we do and expect everything else to go like it's supposed to go, you know, without interrupting us or keeping us from getting milk every day or, you know, getting to our pumps or whatever. You know, or everybody's healthy and as long as that's going on, we're okay. And we start running into problems with other people coming in and they have a problem with us, so they want to do something and then we start, you know, thinking of nukes and biologicals and we're not geared for that because we don't think that way. You know, everybody's you know wondering about. Well, he, you know, I get a gas mask and you know.
+A couple questions, a journal for you and your guest, and a statement. Statement, I guess, is your guest doesn't sound like you know some of the journal fanatics you get in. Not you. I mean, I've been listening for a long time. I'm just saying, you know, the people. You can tell by the people, you know, what they're talking about and how they're saying is more important of what they're saying. And, in this country, we have a problem because we go about our daily lives and you know do what we do and expect everything else to go like it's supposed to go, you know, without interrupting us or keeping us from getting milk every day or, you know, getting to our pumps or whatever. You know, or everybody's healthy and as long as that's going on, we're okay. And we start running into problems with other people coming in and they have a problem with us, so they want to do something and then we start, you know, thinking of nukes and biologicals and we're not geared for that because we don't think that way. You know, everybody's you know wondering about. Well, gee, you know, I get a gas mask and you know.
 
 [02:39:04] Art Bell:  
-Okay, does all this come? Yeah. Getting to a question here.
+Okay, does all this come-
+
+[02:39:06] Caller 24:  
+Yeah.
+
+[02:39:07] Art Bell:  
+Getting to a question here?
 
 [02:39:08] Caller 24:  
-Yeah, yeah, I am. Well, in general, because everybody's saying, well, why didn't we know about these planes going to hit, you know, the twin towers beforehand? Well, it takes a lot of money. We've cut back. You have to get people in the right places. Maybe we heard about it a few months ago, but this agency didn't tell somebody.
+Yeah, yeah, I am.
+
+[02:39:09] Art Bell:  
+Okay.
+
+[02:39:09] Caller 24:  
+Well, in general, because everybody's saying, well, why didn't we know about these planes going to hit, you know, the twin towers beforehand? Well, it takes a lot of money. We've cut back. You have to get people in the right places. Maybe we heard about it a few months ago, but this agency didn't tell somebody.
 
 [02:39:25] Art Bell:  
 Okay. Do you have a question?
