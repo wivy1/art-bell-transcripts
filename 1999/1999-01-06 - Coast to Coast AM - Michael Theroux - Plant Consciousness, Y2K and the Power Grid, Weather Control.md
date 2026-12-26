@@ -866,7 +866,7 @@ Yeah.
 All I could say about Y2K is that it's coming.
 
 [01:04:35] Art Bell:  
-Oh, it's definitely coming. All right, but I mean, I think you probably heard Gary North.
+Oh, it's definitely coming. All right, but I mean, I take it that you probably heard Gary North.
 
 [01:04:43] Michael Theroux:  
 Yeah,

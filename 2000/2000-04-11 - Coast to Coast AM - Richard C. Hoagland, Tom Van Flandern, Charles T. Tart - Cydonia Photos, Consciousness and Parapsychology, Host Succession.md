@@ -1850,7 +1850,7 @@ Okay. And what do you do with clairvoyance? You know, there's not two brains inv
 No, and truthfully, for what you are discussing, the limitations of the speed of light do not appear to apply, do they?
 
 [02:54:36] Charles T. Tart:  
-Well, I don't know. We have been able to do an ESP experiment over that long a distance yet.
+Well, I don't know. We haven't been able to do an ESP experiment over that long a distance yet.
 
 [02:54:41] Art Bell:  
 Well, there were a few astronauts who tried it. No, I take that back. There was one I know of.
@@ -1859,10 +1859,10 @@ Well, there were a few astronauts who tried it. No, I take that back. There was 
 Yeah, Edgar Mitchell.
 
 [02:54:47] Art Bell:  
-Yeah,
+That's-
 
 [02:54:47] Charles T. Tart:  
-But they couldn't measure time lags on something like that, so we can't really tell at this point.
+Yeah, but they couldn't measure time lags on something like that, so we can't really tell at this point.
 
 [02:54:53] Art Bell:  
 Ah, that's true.

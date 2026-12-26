@@ -783,7 +783,13 @@ But in the case of people who have NDEs, there is a recombination of the unconsc
 At a later point, I believe that that recombination seems to occur at the time of the memory review.
 
 [01:13:22] Art Bell:  
-You mean as like the past people call it, experiencers call it the life review. Dannion, I know. I'm sure you know of Dannion Brinkley.
+You mean as like the past people call it, experiencers call it the life review.
+
+[01:13:31] Peter Novak:  
+Right. Right.
+
+[01:13:31] Art Bell:  
+Dannion, I know- I'm sure you know of Dannion Brinkley.
 
 [01:13:33] Peter Novak:  
 Sure,

@@ -1467,10 +1467,10 @@ What's a spirit doing hungry?
 I think that that's something that is in memory that it enjoyed.
 
 [02:02:31] Art Bell:  
-Yeah,
+Yeah, maybe that's it.
 
 [02:02:32] Barbara McBeath:  
-Maybe that's it. You don't stop your cravings and things just because you're dead. You still have the mental wants of things that you did in life.
+I- You don't stop your cravings and things just because you're dead. You still have the mental wants of things that you did in life.
 
 [02:02:40] Art Bell:  
 Well, they damn well better sell cigarettes up there then. Very funny. Number eighteen.

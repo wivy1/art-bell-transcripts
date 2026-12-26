@@ -578,13 +578,19 @@ Thank you, Art.
 Wow, I have never spoken to a soul that worked for Interpol. In fact, Interpol is kind of like another one of those sort of shadowy things that most Americans, you know, they hear about it in movies, and that's about it, really.
 
 [01:09:06] David Race Bannon:  
-Sure, and as a matter of fact, all across the country, when I talk with people, they always say Interpol.
+Sure, and as a matter of fact, all across the country, when I talk with people, they always say, "Inter-what?"
 
 [01:09:12] Art Bell:  
 Yeah,
 
 [01:09:13] David Race Bannon:  
-It's the world's second largest international organization, right after the UN, with 180 plus member countries and a huge annual budget, and yet it's a testament to the effectiveness of their intelligence work that nobody's heard of them.
+It's the world's second largest international organization, right after the UN, with 180 plus member countries and a huge annual budget, and yet it's a testament to the effectiveness of their intelligence work
+
+[01:09:28] Art Bell:  
+That-
+
+[01:09:28] David Race Bannon:  
+That nobody's heard of them.
 
 [01:09:29] Art Bell:  
 Everybody goes Interpol. What, huh? So they're that effective? They hide in plain sight.

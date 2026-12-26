@@ -1525,7 +1525,13 @@ Well, I just feel very fortunate that it was just about 45 minutes,
 Right?
 
 [02:14:01] Caller 18:  
-And I was able, you know, to. But it's really scary. The lights go out. You open up the hallway to your apartment building, and everything's completely black. There's no elevators.
+And I was able, you know, to. But it's really scary. The lights go out. You open up the hallway to your apartment building, and everything's completely black. There's no
+
+[02:14:10] Art Bell:  
+Yeah.
+
+[02:14:10] Caller 18:  
+Elevators.
 
 [02:14:11] Art Bell:  
 Yeah,

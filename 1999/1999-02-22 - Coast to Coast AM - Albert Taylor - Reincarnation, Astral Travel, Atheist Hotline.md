@@ -217,13 +217,19 @@ God, I hate tour groups.
 Oh, it's just incredible.
 
 [00:14:19] Art Bell:  
-I absolutely hate them, and you get these little Nazi tour group leaders with their little flags and stuff, and they march you along at a certain pace.
+I absolutely hate them, and you get these little Nazi tour group leaders
+
+[00:14:24] Albert Taylor:  
+Ah.
+
+[00:14:25] Art Bell:  
+With their little flags and stuff, and they march you along at a certain pace.
 
 [00:14:29] Albert Taylor:  
 Yes,
 
 [00:14:29] Art Bell:  
-I hate them. I hate them.
+I hate them. I hate them. I would-
 
 [00:14:31] Albert Taylor:  
 It can be very bad because you don't get to see what you want. You don't get to absorb it. You're constantly moving on, and they're reciting the same rhetoric that they've recited thousands and thousands of times.

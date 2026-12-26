@@ -804,13 +804,13 @@ Oh yeah.
 When you're lifted off the ground, not that I ever have been, I would be in a state of shock. What do you recall of the conscious experience, or was it kind of a period of shock?
 
 [01:45:35] Brad Steiger:  
-Yeah, it happened so fast. First of all, you know, just the sound of this door being kicked open-bad enough.
+Yeah, it happened so fast. First of all, you know, just the sound of this door being kicked open.
 
 [01:45:43] Art Bell:  
-Yeah,
+Bad enough.
 
-[01:45:44] Brad Steiger:  
-And then, I mean, you suddenly you're lucky that you have some good tough buddies with you, because something very big is coming up those stairs, and it sounds kind of reminds you when you're a little boy and you didn't go to sleep right away. Maybe Dad came up those stairs to see if you were settled down. You know, clump, clump, clump, clump.
+[01:45:43] Brad Steiger:  
+Yeah. And then, I mean, you suddenly you're lucky that you have some good tough buddies with you, because something very big is coming up those stairs, and it sounds kind of reminds you when you're a little boy and you didn't go to sleep right away. Maybe Dad came up those stairs to see if you were settled down. You know, clump, clump, clump, clump.
 
 [01:46:04] Art Bell:  
 Right.

@@ -950,7 +950,7 @@ So that's good. But James, I told James that story, and James was the one that s
 It is fascinating how you got started, and I can understand how that would occur. And then once it happens, it's kind of like a door opening.
 
 [01:25:55] Ronnie Rennae Foster:  
-Yeah,
+Yeah. Yeah.
 
 [01:25:56] Art Bell:  
 And then you progress a little further and further. You start through the door, and or the other way around, they start coming this way. Whatever, you begin to be sensitive.

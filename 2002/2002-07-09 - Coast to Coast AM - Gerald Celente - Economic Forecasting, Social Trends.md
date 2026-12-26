@@ -382,19 +382,25 @@ Can I tell you why?
 Absolutely.
 
 [00:31:37] Caller 7 (Daniel):  
-Okay, well, if you look at Matt Drudge on his site, you'll see he's referencing people like Hal Lindsey and prophecy, things like that, and that didn't used to happen very often. And now, you know, you've had him on your show. I don't know if you've had Jack Van Impe or anybody like that, but there's a lot of prophecy going on right now, and in the signs and the heavens and all that kind of stuff, that's actually happening. Even the birds.
+Okay, well, if you look at Matt Drudge on his site, you'll see he's referencing people like Hal Lindsey and prophecy, things like that, and that didn't used to happen very often. And now, you know, you've had him on your show. I don't know if you've had Jack Van Impe or anybody like that, but there's a lot of prophecy going on right now, and in the signs and the heavens and all that kind of stuff, that's actually happening. Even the birds. All that stuff.
 
 [00:32:03] Art Bell:  
-You know, you know, something I ought to have Matt Drudge on the air.
+You know, you know, you know something? I ought to have Matt Drudge on the air.
 
 [00:32:06] Caller 7 (Daniel):  
-Yeah, I have Matt back.
+Yeah, have Matt back.
 
 [00:32:07] Art Bell:  
-I should. I really should.
+I should. Yeah, I really should.
 
 [00:32:10] Caller 7 (Daniel):  
-Yeah, but I think that the trend right now is people don't want to look at the end you know the actual end, but they're so intrigued. It's almost like going by and seeing an accident that you don't really want to look at it, but you know it interests you still.
+Yeah, but I think that the trend right now is people don't want to look at the end you know the actual end, but they're so intrigued. It's almost like going by and seeing an accident that you don't really want to look at it,
+
+[00:32:22] Art Bell:  
+Uh-huh.
+
+[00:32:22] Caller 7 (Daniel):  
+But you know it interests you still.
 
 [00:32:24] Art Bell:  
 Yes,

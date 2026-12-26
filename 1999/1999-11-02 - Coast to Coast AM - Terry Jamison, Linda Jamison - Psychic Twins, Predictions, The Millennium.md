@@ -296,10 +296,16 @@ Right,
 About 11:30, I guess you were talking with the other gentleman that wrote The Quickening,
 
 [00:34:50] Art Bell:  
-Right, Stuart Wild.
+Right, Stuart Wilde.
 
 [00:34:51] Caller 4 (Ron):  
-Yes, and my room lit up like somebody just took a flash, and I couldn't figure out what it was. I walked outside, I see nothing. My neighbor was outside, dogs were raising cane.
+Yes, and my room lit up like somebody just took a flash, and I couldn't figure out what it was. I walked outside, I seen nothing. My neighbor was outside, dogs were raising Cain.
+
+[00:35:07] Art Bell:  
+Mm-hmm.
+
+[00:35:07] Caller 4 (Ron):  
+And-
 
 [00:35:07] Art Bell:  
 What did your neighbor say?
@@ -308,25 +314,55 @@ What did your neighbor say?
 Well, they seen it also, and they don't know what it was, but it lit up. It lit up this whole north end of this valley, and it was so quick.
 
 [00:35:17] Art Bell:  
-You're talking about my valley, Peru.
+You're talking about my valley, Pahrump?
 
 [00:35:18] Caller 4 (Ron):  
-Yeah,
+Yeah. And it was-
 
-[00:35:20] Art Bell:  
-And it was. You know, it's funny that you should mention that. Please tell me. Because I, I re, yes, I remember that. By God, I remember that, and I it registered in my mind. But I didn't think anything more about it, and I too was inside. It's funny you should mention that. Now all of a sudden it comes rushing back. I too saw that whatever it was.
+[00:35:21] Art Bell:  
+You know, it's funny that you should mention that.
+
+[00:35:26] Caller 4 (Ron):  
+Please tell me you seen it too.
+
+[00:35:26] Art Bell:  
+Because I, I re- Yes, I remember that. By God, I remember that, and I it registered in my mind. But I didn't think anything more about it, and I too was inside. It's funny you should mention that. Now all of a sudden it comes rushing back. I too saw that whatever it was.
 
 [00:35:45] Caller 4 (Ron):  
-You know, I mean this is this is unreal.
+You know, I mean this is this is unreal. Because I-
 
 [00:35:46] Art Bell:  
-But I actually didn't see it. I was inside as well. So exactly, you've got a good point. What could have been? What could that have been?
+But I actually didn't see it. I was
+
+[00:35:49] Caller 4 (Ron):  
+Exactly.
+
+[00:35:49] Art Bell:  
+Inside as well. So-
+
+[00:35:50] Caller 4 (Ron):  
+Exactly.
+
+[00:35:50] Art Bell:  
+You've got a good point. What could have been? What could that have been?
 
 [00:35:53] Caller 4 (Ron):  
-I was hoping with some of your knowledge that maybe you and you know, I mean, whatever it may be.
+Well, I was hoping with some of your knowledge that maybe you and you know, I mean, whatever it may be.
 
 [00:35:56] Art Bell:  
-Absolutely not. No, but I remember it. So let's ask anybody else. That's all I can do. What we need is somebody who was outside. Yeah. All right. Thank you. That's somebody here in my valley. And by God, I remember that now. And it's just one of those things that you sort of you said to yourself, "What the hell was that? It's way too cold to be lightning. We don't have any storms in the area. So what was that? I remember. I'm glad he mentioned that. Anybody else see it? And did anybody was anybody outside to see it? It may have been something that reentered above us. Or, who knows? But yes, my gosh, I remember now. Now that he mentions it, East of the Rockies, you're on the air.
+Absolutely not. No, but I remember it. So let's ask anybody else.
+
+[00:36:02] Caller 4 (Ron):  
+It was-
+
+[00:36:02] Art Bell:  
+That's all I can do. What we need is somebody who was outside.
+
+[00:36:06] Caller 4 (Ron):  
+Yeah.
+
+[00:36:07] Art Bell:  
+All right. Thank you. That's somebody here in my valley. And by God, I remember that now. And it's just one of those things that you sort of you said to yourself, "What the hell was that? It's way too cold to be lightning. We don't have any storms in the area. So what was that? I remember. I'm glad he mentioned that. Anybody else see it? And did anybody was anybody outside to see it? It may have been something that reentered above us. Or, who knows? But yes, my gosh, I remember now. Now that he mentions it, East of the Rockies, you're on the air.
 
 [00:36:50] Caller 5:  
 Hi. Good morning, Art.

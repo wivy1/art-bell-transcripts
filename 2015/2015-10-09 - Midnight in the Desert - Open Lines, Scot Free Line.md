@@ -77,7 +77,13 @@ Anyways, I was irrigating late one night. It was probably around three in the mo
 Yeah,
 
 [00:22:31] Caller 1 (Mike):  
-I was waiting. I had to wait another hour. My brother came out on his bicycle. He lived next to me, and we were just looking up at the stars. And all of a sudden, we seen this thing like a red fireball. And it was moving in an erratic pattern, going here, there, moving. We started getting scared. It was coming towards us. And all of a sudden, it stopped over. It looked like our neighbor's property, pretty close to us. And really, it looked like fire, a fireball, but moving around intelligently.
+I was waiting. I had to wait another hour.
+
+[00:22:34] Art Bell:  
+Yeah.
+
+[00:22:34] Caller 1 (Mike):  
+My brother came out on his bicycle. He lived next to me, and we were just looking up at the stars. And all of a sudden, we seen this thing like a red fireball. And it was moving in an erratic pattern, going here, there, moving. We started getting scared. It was coming towards us. And all of a sudden, it stopped over. It looked like our neighbor's property, pretty close to us. And really, it looked like fire, a fireball, but moving around intelligently.
 
 [00:23:03] Art Bell:  
 Okay.

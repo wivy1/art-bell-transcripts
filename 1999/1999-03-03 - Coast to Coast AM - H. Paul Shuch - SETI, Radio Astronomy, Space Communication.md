@@ -1231,7 +1231,13 @@ Later, of course, this is tomorrow's technology. We'll be scanning the entire wa
 Okay.
 
 [01:54:41] H. Paul Shuch:  
-Let me backtrack for just a second, though, and we'll come back to the software and what the computer does, because we've been talking technical quite a bit tonight.
+Let me backtrack for just a second, though, and we'll come back to the software and
+
+[01:54:45] Art Bell:  
+All right.
+
+[01:54:45] H. Paul Shuch:  
+See what the computer does, because we've been talking technical quite a bit tonight.
 
 [01:54:47] Art Bell:  
 Yes,

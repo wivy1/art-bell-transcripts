@@ -768,13 +768,13 @@ So in other words, the Russians, even though our own CIA, for example, cannot sp
 Well, and to bring it at home, the agreement is between Canada, Great Britain, Australia, New Zealand, and the United States.
 
 [01:25:39] Art Bell:  
-So there you are, our friends, right?
+Now, so there you are, our friends, right?
 
 [01:25:41] Nicholas J. Begich:  
-Right,
+Right, and-
 
-[01:25:41] Art Bell:  
-And so they can do what our CIA can't, and they can share that information with us.
+[01:25:42] Art Bell:  
+So they can do what our CIA can't, and they can share that information with us.
 
 [01:25:49] Nicholas J. Begich:  
 Absolutely, and what is what it has allowed, and what is currently happening, is virtually you can you can guarantee 100% communications are being monitored with the state of the technologies and the computing power that's available to these various organizations,

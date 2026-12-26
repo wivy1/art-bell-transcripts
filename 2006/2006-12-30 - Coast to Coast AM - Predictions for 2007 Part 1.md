@@ -1165,13 +1165,19 @@ Okay, that is now officially recorded as number twenty-eight. That would sort of
 Oh, it sure would be terrible. I mean, as much as everybody complains about him, it'd be a shame to see him go.
 
 [01:35:18] Art Bell:  
-Yeah,
+Yeah, it's- It's-
 
 [01:35:19] Caller 28 (Pete):  
-He's good for baseball.
+He's- He's good for baseball.
 
 [01:35:20] Art Bell:  
-It's funny people complain about people while they're doing what they're doing, and then when they're gone, they they yeah every all the opinions change.
+It's funny people complain about people while they're doing what they're doing, and then when they're gone, they-
+
+[01:35:28] Caller 28 (Pete):  
+Exactly.
+
+[01:35:28] Art Bell:  
+They- Yeah, every- All the opinions change.
 
 [01:35:31] Caller 28 (Pete):  
 They certainly do, and it happens all the time. If you just watch anything going around around you, it happens.

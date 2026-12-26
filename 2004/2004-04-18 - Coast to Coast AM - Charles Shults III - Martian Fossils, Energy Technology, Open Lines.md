@@ -1610,7 +1610,7 @@ Smallpox and anthrax to see if their testers are working.
 Really?
 
 [02:06:55] Caller 6 (John):  
-I can't believe you haven't heard about this.
+Yeah. I can't believe you haven't heard about this.
 
 [02:06:57] Art Bell:  
 Me either. That was in the. I do get the newspaper too.
@@ -1619,10 +1619,10 @@ Me either. That was in the. I do get the newspaper too.
 Yeah,
 
 [02:07:02] Art Bell:  
-I subscribe.
+I subscribe, so this-
 
 [02:07:03] Caller 6 (John):  
-So this was just somebody emailed me a link, and I went over and read it on their website, and bingo!
+Yeah, this was just somebody emailed me a link, and I went over and read it on their website, and bingo! Here it is.
 
 [02:07:08] Art Bell:  
 Which was in the newspaper of what date?
@@ -1634,10 +1634,22 @@ Off the top of my head, I don't know. I can email you the link if you'd like.
 Well, until I hang up, I haven't. Okay, to answer your question, I haven't heard about it.
 
 [02:07:23] Caller 6 (John):  
-Yeah, probably means nothing. Yeah, I don't know. That was my reaction too. Anthrax would be okay. Anthrax is already in the wild, but smallpox isn't. That's my concern.
+Yeah.
+
+[02:07:24] Art Bell:  
+Probably means nothing.
+
+[02:07:25] Caller 6 (John):  
+Yeah, I don't know. That was my reaction too. Anthrax would be okay. Anthrax is already in the wild, but smallpox isn't. That's my concern.
 
 [02:07:34] Art Bell:  
-God. Well, cheers to you too, sir. We'll do the research. Okay. All right. Take care. We'll check it out. International line, you're on the air. Hello.
+God. Well, cheers to you too, sir. We'll do the research.
+
+[02:07:40] Caller 6 (John):  
+Okay.
+
+[02:07:40] Art Bell:  
+Right, take care. We'll check it out. International line, you're on the air. Hello.
 
 [02:07:47] Caller 7:  
 Art,

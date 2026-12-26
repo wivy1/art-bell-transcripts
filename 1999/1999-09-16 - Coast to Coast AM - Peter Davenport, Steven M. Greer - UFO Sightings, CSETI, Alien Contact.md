@@ -1250,13 +1250,13 @@ No, what it is is getting the awareness out to parents that it starts with them 
 Well, then how then do you account for the children that have not come from broken homes, ghetto existences, street life, all the rest of it? They've come up middle class, or even sometimes better. Brothers who would kill their parents for the money, the inheritance, shotguns, blast them in half. You know, people from good homes, even loving homes that just snap.
 
 [03:08:54] Caller 3 (Nicole):  
-I can't, I cannot explain those. But I'm sure there are some criminologists out there that could possibly shed some light on this. Now, most of my information that I've gotten in criminology, I've been studying criminology for 13 years, have been coming from people such as John Douglas, if you know who he is, and Gavin de Becker from his book *Gift of Fear*. If you ever read that one, which is an outstanding book, it shows these people's minds the way that they work. Now, and we all know that sometimes these people with high IQs also border on insanity. They walk that fine line, and then there's the medication thing. If they were on Prozac or Ritalin growing up, I know you had a show on there with Hilly Rose. Did a show on Prozac or something?
+I can't, I cannot explain those. But I'm sure there are some criminologists out there that could possibly shed some light on this. Now, most of my information that I've gotten in criminology, I've been studying criminology for 13 years, have been coming from people such as John Douglas, if you know who he is, and Gavin de Becker from his book *Gift of Fear*. If you ever read that one, which is an outstanding book, it shows these people's minds the way that they work. Now, and we all know that sometimes these people with high IQs also border on insanity. They walk that fine line, and then there's the medication thing. If they were on Prozac or Ritalin growing up, I know you had a show on there with Hilly Rose, that had-
 
-[03:09:47] Art Bell:  
-Yeah,
+[03:09:46] Art Bell:  
+Did a show on Prozac or something, yeah.
 
-[03:09:47] Caller 3 (Nicole):  
-Dr. Tracy on there.
+[03:09:48] Caller 3 (Nicole):  
+Yeah, Dr. Tracy on there.
 
 [03:09:48] Art Bell:  
 But you know what? I don't buy that. I just I'm sorry I don't buy it. There are a disproportionate number of people on these drugs that commit these crimes, but remember, these are the people who have been diagnosed with some sort of illness requiring that kind of drug. So I think suggesting that gee whiz that drug is actually causing the people to do this is way out of line.
