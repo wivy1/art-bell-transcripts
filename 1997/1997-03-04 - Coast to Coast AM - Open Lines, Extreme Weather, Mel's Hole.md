@@ -867,7 +867,19 @@ No, sir. But if you want to consider the case for cloning, then we might be talk
 Oh, there you go.
 
 [00:38:53] Art Bell:  
-You clone yourself. You send them out. In fact, three or four of yourselves. Three or four trucks. We're talking we're talking big money here.
+You clone yourself. You send them out. In fact, three or four of yourselves.
+
+[00:38:58] Caller 9 (James):  
+Mm-hmm.
+
+[00:38:58] Art Bell:  
+Three or four trucks.
+
+[00:39:00] Caller 9 (James):  
+There you go. Small business opportunity.
+
+[00:39:00] Art Bell:  
+And we're talking big- we're talking big money here.
 
 [00:39:03] Caller 9 (James):  
 Oh yes.

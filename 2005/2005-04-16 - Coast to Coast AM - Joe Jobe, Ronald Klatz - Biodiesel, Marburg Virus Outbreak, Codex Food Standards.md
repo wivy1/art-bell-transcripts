@@ -1999,7 +1999,7 @@ And I was wondering if you guys had seen that.
 This Guy hasn't. How about you, Doctor?
 
 [02:45:58] Ronald Klatz:  
-I have. Nanobacteria is recent. Is is still controversial. They're very small, vanishingly small bacteria that really shouldn't, you know, that that that that don't really fit into the category of bacteria because they're so small. But they sequester calcium, and it's believed that they're the cause of kidney stones and maybe the cause of calcium depositing in coronary arteries. That. you know, they in they're ubiquitous and they are calcium fixing, and may be the underlying cause of some of these degenerative diseases of aging. And they're concerned about nanobacteria. Interestingly enough, NASA did a study on the growth of nanobacteria because in a weightless environment they explode in their growth cycle.
+I have. Nanobacteria is recent. Is is still controversial. They're very small, vanishingly small bacteria that really shouldn't, you know, that that that that don't really fit into the category of bacteria because they're so small. But they sequester calcium, and it's believed that they're the cause of kidney stones and maybe the cause of calcium depositing in coronary arteries. That these bacteria, you know, they in they're ubiquitous and they are calcium fixing, and may be the underlying cause of some of these degenerative diseases of aging. And they're concerned about nanobacteria. Interestingly enough, NASA did a study on the growth of nanobacteria because in a weightless environment they explode in their growth cycle.
 
 [02:46:58] Art Bell:  
 But doctor, she just said nanobacteriological presence has been detected in humans on four continents. Good God!

@@ -1967,10 +1967,10 @@ We're just having a little fun with him. We need an excuse to, you know, we just
 Sometimes, sometimes, sir, when a cat bites mouse, it gets terrible disease and dies too.
 
 [02:26:28] Caller 21:  
-Yeah, but I just thought that you know, I mean, here, here, the Democrats are running on a platform of family values, and the main man in his campaign turns out to be a war monger. I mean, I mean, come on, I mean, it's a, I mean, it just really just will kind of wipe them out. I mean, this this really George step
+Yeah, but I just thought that you know, I mean, here, here, the Democrats are running on a platform of family values, and the main man in his campaign turns out to be a war monger. I mean, I mean, come on, I mean, it's a, I mean, it just really just will kind of wipe them out. I mean, this this really George Stephanopoulos
 
 [02:26:46] Art Bell:  
-On war monger. All right, sir, war monger. I mean, you know, I don't, I, I can't go along with that. I'm sorry, I can't go along with that war monger, Clinton. No, Clinton had to do what he did. At minimum, he had to do what he did. He really didn't do enough. Unless there's more to the, you know, to follow on. He had to do that, and if he hadn't done that, Dole would have politically buried him. I guarantee it. Mister weak president, Mister abhors the military president, Mister doesn't know how to be commander in chief president. Dole would have buried him. As it is, he has buried Dole. Dole has been forced to retreat with regard to the remarks he made questioning policy that made this necessary, which even you know that's the worst that Doles said, and that was still admitting this was necessary. Oh no, he had to do something. But where is this intended to go? Is the answer nowhere? That he has just done this for what political effect it has, and because he had to do it and he won't do any more. That's pretty risky because Saddam is pushed hard enough now, I believe, that he is going to strike back, one way or the other, and when he does, we are then engaged. East of the Rockies, you're on the air. Hi.
+War monger? All right, sir, war monger. I mean, you know, I don't, I, I can't go along with that. I'm sorry, I can't go along with that war monger, Clinton. No, Clinton had to do what he did. At minimum, he had to do what he did. He really didn't do enough. Unless there's more to the, you know, to follow on. He had to do that, and if he hadn't done that, Dole would have politically buried him. I guarantee it. Mister weak president, Mister abhors the military president, Mister doesn't know how to be commander in chief president. Dole would have buried him. As it is, he has buried Dole. Dole has been forced to retreat with regard to the remarks he made questioning policy that made this necessary, which even you know that's the worst that Doles said, and that was still admitting this was necessary. Oh no, he had to do something. But where is this intended to go? Is the answer nowhere? That he has just done this for what political effect it has, and because he had to do it and he won't do any more. That's pretty risky because Saddam is pushed hard enough now, I believe, that he is going to strike back, one way or the other, and when he does, we are then engaged. East of the Rockies, you're on the air. Hi.
 
 [02:28:40] Caller 22:  
 Hey, I just kind of want to go in a couple different directions.
@@ -2051,13 +2051,19 @@ Formerly of Sandy Valley, your neighbor there to the southeast.
 Oh, indeed.
 
 [02:31:27] Caller 23 (Ryan):  
-Yes, sir. Well, all this talk about Iraq and our role there has brought up an interesting thought in my mind, and that's why I called you. Maybe asking questions to see if you can answer this for me. In Nostradamus' day, was a was a turban? Was that a classic name for a hat in those days? You know.
+Yes, sir. Well, all this talk about Iraq and our role there has brought up an interesting thought in my mind, and that's why I called you. Maybe ask you a question, see if you can answer this for me. In Nostradamus' day, was a was a turban? Was that a classic name for a hat in those days, do you know?
 
 [02:31:46] Art Bell:  
-Yes, and and the blue blue. Are you going toward the color blue? Yes, I thought you might be. Well,
+Yes, and and the blue blue. Are you going toward the color blue, perhaps?
+
+[02:31:50] Caller 23 (Ryan):  
+Yes.
+
+[02:31:51] Art Bell:  
+Yeah, I thought you might be. Mm-hmm.
 
 [02:31:52] Caller 23 (Ryan):  
-Isn't that interesting? That Clinton always wears a blue baseball cap.
+Well, isn't that interesting? That Clinton always wears a blue baseball cap.
 
 [02:31:58] Art Bell:  
 I I that may be a little bit of a stretch, but I appreciate your effort.

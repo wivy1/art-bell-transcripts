@@ -1587,7 +1587,13 @@ I'm calling from Seattle, KVI.
 Seattle, yes, sir.
 
 [02:02:01] Caller 27:  
-This happened about 11 years ago. I had a girlfriend who had been killed in a car accident by a drunk driver. She had died on. She had gotten in the accident on August 18th, and on August 20th, she had been pronounced dead. Two months before her. twentieth birthday, on Halloween night exactly, there was a party at the house where she had used to live. Everyone had her roommates had decided to have a party to try and get over the grieving process and whatnot.
+This happened about 11 years ago. I had a girlfriend who had been killed in a car accident by a drunk driver. She had died on. She had gotten in the accident on August 18th, and on August 20th, she had been pronounced dead. Two months before her twentieth birthday.
+
+[02:02:17] Art Bell:  
+Hmm.
+
+[02:02:19] Caller 27:  
+On Halloween night exactly, there was a party at the house where she had used to live. Everyone had her roommates had decided to have a party to try and get over the grieving process and whatnot.
 
 [02:02:32] Art Bell:  
 Yes.

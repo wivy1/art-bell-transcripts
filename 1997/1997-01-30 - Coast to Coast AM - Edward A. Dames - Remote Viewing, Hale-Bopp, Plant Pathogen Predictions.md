@@ -50,16 +50,37 @@ But for some targets, if they're too far out, we and the likelihood, hypothetica
 At the beginning of the season, the NFL season, I predicted Green Bay to go to the all the way. How did I do that?
 
 [00:13:12] Ed Dames:  
-I think it was just good guess.
+I think it was just-
+
+[00:13:14] Art Bell:  
+Good guess?
 
 [00:13:14] Ed Dames:  
 Yeah, it was a good guess. I mean, a pretty good guess or intuition.
 
 [00:13:18] Art Bell:  
-Uh huh. And that really is the same sort of thing in intuition.
+Uh huh. And that really is the same sort of thing in intuition. It's simply remote viewing is disciplined-
 
-[00:13:26] Ed Dames:  
-It's simply remote viewing is disciplined. attention management. We gather our information from the collective unconscious, from the global mind, if you will, and it's very, very rigorously disciplined attention management. And it is a skill. It's not an experience. It's a rigorous skill. Very easy to do against easy targets and very easily teachable, but difficult against complex targets. If any, if for those of your listeners who have access to the internet, they would like more information. Psi Tech has a brand new website up now, and they can download some more information.
+[00:13:31] Ed Dames:  
+It's attention management.
+
+[00:13:31] Art Bell:  
+Intuition.
+
+[00:13:33] Ed Dames:  
+We gather our information
+
+[00:13:33] Art Bell:  
+Attention management. Okay.
+
+[00:13:34] Ed Dames:  
+From the collective unconscious,
+
+[00:13:36] Art Bell:  
+All right.
+
+[00:13:36] Ed Dames:  
+From the global mind, if you will, and it's very, very rigorously disciplined attention management. And it is a skill. It's not an experience. It's a rigorous skill. Very easy to do against easy targets and very easily teachable, but difficult against complex targets. If any, if for those of your listeners who have access to the internet, they would like more information. Psi Tech has a brand new website up now, and they can download some more information.
 
 [00:14:07] Art Bell:  
 We've got a link up there for you tonight on my website. A lot of people are used to going there. If you go there, you'll see Major Dames link to his. It's brand new, huh?
@@ -455,10 +476,28 @@ Yes.
 To the website. Give it again.
 
 [00:48:15] Ed Dames:  
-It's `www.trv-psitech.com`. All right. And Psi Tech is P S I T E C H.
+It's `www.trv-psitech.com`.
+
+[00:48:24] Art Bell:  
+All right.
+
+[00:48:25] Ed Dames:  
+And Psi Tech is P S I T E C H.
 
 [00:48:27] Art Bell:  
-All right, and the 800 number is 1-800-556-0391. By the way, are there any time things on that? Can they call anytime or during? Anytime. Anytime. All right. Now, the entire Courtney Brown affair. has, in the minds of many, rightfully or wrongfully, hurt the reputation of remote viewing. I believe. So, what's your take on it?
+All right, and the 800 number is 1-800-556-0391. By the way, are there any time things on that? Can they call anytime or during?
+
+[00:48:37] Ed Dames:  
+They can call anytime, Art.
+
+[00:48:38] Art Bell:  
+Anytime.
+
+[00:48:38] Ed Dames:  
+Mm-hmm.
+
+[00:48:39] Art Bell:  
+All right. Now, the entire Courtney Brown affair, it has, in the minds of many, rightfully or wrongfully, hurt the reputation of remote viewing. I believe. So, what's your take on it?
 
 [00:49:02] Ed Dames:  
 Well, I think by default, I'm back in the position of having to defend it. But what I'm defending is the idea of remote viewing. I'm not defending technical remote viewing, which is what we developed as a military tool and what I employ in my company operations. Courtney Brown, as many of your listeners know, was one of my students, and what he chose to do with the with his new his nascent skills was to put together an institute, which I thought was very very odd, being a new graduate, I think that would be tantamount to someone with a baccalaureate putting together a university. And nevertheless, he did that. But that's not the problem. The problem was that he abandoned all of the rigor, the essential rigor that we teach in our introductory training tape, and he threw it out the door. Not only did he do that, but two of my other students, one a physician, medical doctor, who was a teacher at that institute and should have known better, also threw threw out the protocols. And I, you know, there's an analogy here. I asked myself the other day, why am I upset at Courtney? And I thought about it. There was I knew I was upset, but I couldn't put my finger on exactly why until I remembered something. About eight years ago, I was on an airliner, and I was talking to a young flight attendant, a young man about in his early 20s. And in response to his question about what I did for a living, I told him what I did, and

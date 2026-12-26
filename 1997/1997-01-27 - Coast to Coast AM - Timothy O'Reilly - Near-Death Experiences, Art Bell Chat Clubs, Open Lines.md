@@ -502,6 +502,9 @@ Yeah.
 [01:09:35] Art Bell:  
 But it doesn't make sense. It's perfectly round. If you look at it, you will see that it was definitely burned in apparent reentry, not blown from some other location, and then, if it was part of some sort of tank with a valve or something, why would the Air Force come and scoop it up?
 
+[01:09:56] Caller 2 (Darren):  
+And pick it up, yeah.
+
 [01:09:57] Art Bell:  
 You betcha.
 

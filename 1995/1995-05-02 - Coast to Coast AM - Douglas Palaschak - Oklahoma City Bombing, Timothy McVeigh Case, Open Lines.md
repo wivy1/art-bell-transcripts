@@ -2259,7 +2259,13 @@ Singing?
 She did a vocal song with some other lady, and she's dedicating it to the people in Oklahoma.
 
 [02:12:28] Art Bell:  
-Is, wow. Well, I guess Tonya will eventually find her calling. Yeah. Thank you very much for the call. I've been wanting to interview. I still want to interview Tonya. I don't know why she won't come on this program, but. that's life.
+Is, wow. Well, I guess Tonya will eventually find her calling.
+
+[02:12:36] Caller 39 (James):  
+Yeah.
+
+[02:12:37] Art Bell:  
+Thank you very much for the call. I've been wanting to interview. I still want to interview Tonya. I don't know why she won't come on this program, but. That's life.
 
 I will give out the number to our bulletin board. We have all kinds of photographs up there. We have the most remarkable photograph, by the way. I'm going to open the lines here in a little while. There is, ladies and gentlemen, a photograph of well, what is alleged to be God on the bulletin board, and we've got a total of let me see here 26 files that you can download GIF photographs, and man, are they good! They really are good. You might take a one a look, a good look at the one that purports to be God, and I would love to talk to the person who sent that. It is a remarkable photograph, and when you download it, you'll see what I wrote in there. I wrote exactly what was written with the photograph as it was sent to me.
 

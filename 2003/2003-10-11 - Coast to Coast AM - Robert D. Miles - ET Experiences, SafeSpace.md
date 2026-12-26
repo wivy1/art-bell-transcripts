@@ -1323,16 +1323,40 @@ All right.
 And you know it was conducted fairly quickly.
 
 [01:34:21] Art Bell:  
-These were I don't I just don't know how to ask it. I mean like middle-aged human people, men, women, administrators. women.
+These were I don't I just don't know how to ask it. I mean like middle-aged human people, men, women-
+
+[01:34:28] Robert D. Miles:  
+Right. Men and women.
+
+[01:34:28] Art Bell:  
+Administrators, um, well... Yeah.
 
 [01:34:31] Robert D. Miles:  
-Yeah, yeah.
+Yeah.
 
 [01:34:33] Art Bell:  
 Men and women.
 
+[01:34:33] Robert D. Miles:  
+Men and women.
+
+[01:34:34] Art Bell:  
+Okay.
+
 [01:34:34] Robert D. Miles:  
-Okay. And conducted into what I would consider to be like, kind of like an auditorium area, and told to have a seat, and was then introduced to the individuals that would brief me. And what there were also other people there, Art, in in at the briefing, and I would estimate that there were probably another 50 individuals, and I would think that many of those individuals were from planet Earth. and appeared to be other other other individuals like myself. Therefore, the briefing.
+And conducted into what I would consider to be like, kind of like an auditorium area, and told to have a seat, and was then introduced to the individuals that would brief me.
+
+[01:34:57] Art Bell:  
+All right.
+
+[01:34:57] Robert D. Miles:  
+And what- there were also other people there, Art, in in at the briefing, and I would estimate that there were probably another 50 individuals, and I would think that many of those individuals were from planet Earth, and-
+
+[01:35:18] Art Bell:  
+Appeared to be other-
+
+[01:35:20] Robert D. Miles:  
+Other, other individuals like myself, there for the briefing.
 
 [01:35:23] Art Bell:  
 Okay.

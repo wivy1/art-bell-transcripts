@@ -4424,13 +4424,13 @@ Okay.
 What the scientists did was not create life. They took a zygote that was already created by a male and female sheep, and they just swapped out the DNA. So they didn't create the life itself. That was already created by whatever you believe creates life. They merely took the life that was already created.
 
 [03:33:37] Art Bell:  
-No, that can easily be argued. When you're doing in vitro in vitro fertilization. you could argue, as you are now arguing, when you're able to actually take the DNA strands and put them in a blank slate, essentially, and clone, then you are creating life because.
+No, that can easily be argued. When you're doing in vitro in vitro fertilization, then you could argue, as you are now arguing, when you're able to actually take the DNA strands and put them in a blank slate, essentially, and clone, then you are creating life because-
 
 [03:34:05] Caller 87 (Tim):  
-Wait, wait, wait, wait!
+It wasn't a blank slate.
 
 [03:34:07] Art Bell:  
-Yes, it was.
+Yeah, wait, wait, wait, wait! Yes, it was.
 
 [03:34:08] Caller 87 (Tim):  
 No, it wasn't.

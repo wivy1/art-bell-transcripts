@@ -1180,10 +1180,10 @@ Yes.
 So there is beginning to be some reason to believe that there are some number of prior personalities in your home.
 
 [01:34:12] Brendan Cook:  
-You know, we talked about this, and I almost wonder if these voices kind of project how they're feeling. So if for some reason the person feels very young and vibrant, they come off sounding younger and almost like a child. like a child, but at other times they can sound, you know, like an old lady or a young man.
+You know, we talked about this, and I almost wonder if these voices kind of project how they're feeling. So if for some reason the person feels very young and vibrant, they come off sounding younger and almost like a child, but at other times they can sound, you know, like an old lady or a young man.
 
 [01:34:36] Art Bell:  
-Do the sounds of the voices come through unimpeded, or is there some common sort of sound with the voices that you hear?
+Hmm. Do the sounds of the voices come through unimpeded, or is there some common sort of sound with the voices that you hear?
 
 [01:34:52] Brendan Cook:  
 You know, sometimes we actually we have noticed that maybe a second, two seconds before you hear a voice, there is a almost a popping noise.

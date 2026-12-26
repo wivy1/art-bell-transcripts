@@ -2326,7 +2326,7 @@ Calgary, Alberta. Yes, sir.
 QR77. Art, have you ever heard of Jose Silva method? It was mainly under mind control, but we did lots of remote viewing.
 
 [03:22:26] Lyn Buchanan:  
-Right. Uh huh. Yes, and the term remote viewing was basically taken by the Silva people, and is not the classical definition of remote viewing. Now, the people who do the Silva mind mind work that I've met have very good results, and I say if it works, use it. stuff taught by the Silva Group is not the controlled situational laboratory provable classic remote viewing.
+Right. Uh huh. Yes, and the term remote viewing was basically taken by the Silva people, and is not the classical definition of remote viewing. Now, the people who do the Silva mind mind work that I've met have very good results, and I say if it works, use it. It's- the stuff taught by the Silva Group is not the controlled situational laboratory provable classic remote viewing.
 
 [03:23:12] Caller 15 (Harold):  
 My second question: Would you favor us with one of your shareable remote forecasts or current affairs that you could tell us and sort of be a control of your talents?

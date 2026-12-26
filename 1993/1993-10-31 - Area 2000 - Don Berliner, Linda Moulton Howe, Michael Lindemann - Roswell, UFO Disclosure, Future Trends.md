@@ -771,10 +771,10 @@ Calling from Lake Tahoe. Lake Tahoe.
 Lake Tahoe. All right.
 
 [01:06:46] Caller 5 (Nancy):  
-Yes, and I have an interesting story about sighted aircraft. My great great grandfather lived in Healdsburg, California, and he sighted an airship in 1897, and they didn't know what to really call it or how to explain it. And he was afraid to report it to the authorities or newspaper because he was afraid he'd be accused of inventing the machine. And it emitted a very bright light, such as an arc lamp, and it was sighted in San Francisco around the Cow Palace and up and down the West Coast. you know, the Pacific Coast,
+Yes, and I have an interesting story about sighted aircraft. My great great grandfather lived in Healdsburg, California, and he sighted an airship in 1897, and they didn't know what to really call it or how to explain it. And he was afraid to report it to the authorities or newspaper because he was afraid he'd be accused of inventing the machine. And it emitted a very bright light, such as an arc lamp, and it was sighted in San Francisco around the Cow Palace and up and down the West Coast, you know, the Pacific Coast, and, uh-
 
 [01:07:34] Art Bell:  
-And when was this actually?
+When was this actually? Can you tell-
 
 [01:07:35] Caller 5 (Nancy):  
 1897, and it was reported. I don't have it with me right now. It's in my home in Yuba City. I'm Nancy from Yuba City. Remember, Art?

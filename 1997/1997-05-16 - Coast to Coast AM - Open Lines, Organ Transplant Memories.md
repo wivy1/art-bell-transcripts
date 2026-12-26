@@ -2999,7 +2999,13 @@ Entirely possible.
 The things coming.
 
 [02:44:02] Art Bell:  
-In truth, you know, there are a lot of people who think I'm the devil himself. Well, I'm not, and I think it is equally possible that what I call the quickening will lead to the return of. return of our Lord, and I don't rule that out. Despite what a lot of people think, I think it's as possible as any of the other things we talk about.
+In truth, you know, there are a lot of people who think I'm the devil himself.
+
+[02:44:06] Caller 32 (Phil):  
+Well, I don't.
+
+[02:44:06] Art Bell:  
+I'm not, and I think it is equally possible that what I call the quickening will lead to the return of- the return of our Lord, and I don't rule that out. Despite what a lot of people think, I think it's as possible as any of the other things we talk about.
 
 [02:44:24] Caller 32 (Phil):  
 Well, I believe that your program is one of the most necessary things in today's age. That the information that we're given, the subjects that are talked about.
