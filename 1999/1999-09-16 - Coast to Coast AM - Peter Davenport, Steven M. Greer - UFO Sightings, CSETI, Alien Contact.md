@@ -1397,16 +1397,22 @@ Well, all right. How about this? When when people would call, if you perceived i
 Ah, like bad news. I think the ultimate would would be death. Okay.
 
 [03:19:09] Art Bell:  
-Oh, that'd be it. All
+Oh, that'd be it all right, yes.
 
 [03:19:10] Caller 4 (Marcy):  
-right. That would that would be the bad news.
+That would that would be the bad news.
 
 [03:19:12] Art Bell:  
 Well, I see here you're going to die.
 
 [03:19:14] Caller 4 (Marcy):  
-Right? No, I never, because I don't believe. I wouldn't trust that what I saw or sensed was real. I did tell, unfortunately, I told a very good friend of mine that there was a health problem she wasn't aware of, and it never occurred to me that that that was. I mean, that was awful, and I hope that I was wrong. I hope that had nothing to do with what eventually happened. She had an aneurysm and died, and it blew me away. And I gave up after that. I was so depressed after that. I just quit. I couldn't take it because I thought, why didn't I get her to a doctor? Why didn't I drag her into a doctor? When when it was regarding things in my life, I couldn't predict. I couldn't. I can't predict the future, and I don't think anyone can. I think you can see more what's going around someone's life, and you know what he was saying. You guys were touching on it about schizophrenics,
+Right. No, I never,
+
+[03:19:16] Art Bell:  
+Never.
+
+[03:19:16] Caller 4 (Marcy):  
+because I don't believe- I wouldn't trust that what I saw or sensed was real. I did tell, unfortunately, I told a very good friend of mine that there was a health problem she wasn't aware of, and it never occurred to me that that that was. I mean, that was awful, and I hope that I was wrong. I hope that had nothing to do with what eventually happened. She had an aneurysm and died, and it blew me away. And I gave up after that. I was so depressed after that. I just quit. I couldn't take it because I thought, why didn't I get her to a doctor? Why didn't I drag her into a doctor? When when it was regarding things in my life, I couldn't predict. I couldn't. I can't predict the future, and I don't think anyone can. I think you can see more what's going around someone's life, and you know what he was saying. You guys were touching on it about schizophrenics,
 
 [03:20:06] Art Bell:  
 Yes,
@@ -1688,13 +1694,13 @@ It would be ideal for you. I mean, I personally have witnessed you doing things 
 That's right. That was so cool. You know, I was just laying there, and you go, if anybody finds this watch, you're going on and on. And I'm like, all of a sudden in my that other realm of my mind, I saw you. Well, you know what I saw you first was sweating your brains out on top of the roof. I was going, whoo, it's hot. And then I saw you throw it in the toolbox.
 
 [03:34:15] Art Bell:  
-You were so right. I mean, that's impossible to me. I was on the roof working on an antenna, and I was sweating my brains out. It's hot here, you know, especially. I know.
+You were so right. I mean, that's impossible to me. I was on the roof working on an antenna, and I was sweating my brains out. It's hot here, you know, especially-
 
 [03:34:25] Caller 7:  
-I saw the sun blaring down you, and I
+I know. I saw the sun blaring down you, and I was, ooh.
 
 [03:34:27] Art Bell:  
-was. And by God, it was in my tool. I you called a lot of my listeners don't know this was how long ago.
+And by God, it was in my tool- I- you called- a lot of my listeners don't know, this was how long ago?
 
 [03:34:35] Caller 7:  
 I don't know pre 100 affiliates.

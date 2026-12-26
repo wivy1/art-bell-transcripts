@@ -311,10 +311,10 @@ If I had found such a situation, I'd have shot those people and never even repor
 Okay, sir. Well, I appreciate it, but I how you how corporal you would determine that they were traitors before you get began pulling the trigger. I think would be an important question. So, does it upset me? Yes. Who do I believe? I don't know. I don't know. Do you? Do you have an absolute opinion one way or the other? And furthermore, how does Ted Turner commit mass murder, unless he is a multiple personality of some sort or something? Wildcard line, you're on the air. Good morning.
 
 [00:31:04] Caller 3 (Jeff):  
-I'm actually on the air,
+I'm actually on the air, huh?
 
 [00:31:05] Art Bell:  
-huh? Well, I hope so. It would appear you are. Yes, let me check. Yes, you're on the air.
+Well, I hope so. It would appear you are. Yes, let me check. Yes, you're on the air.
 
 [00:31:10] Caller 3 (Jeff):  
 Okay, number one.

@@ -2179,16 +2179,28 @@ Please do that. Thank you. And of course, best thing for us to do without violat
 I'm in the same boat. I mean, it's like I vacillate back and forth to it. I mean, certainly I'm going to prepare food and water and things like that. But it's there's so this is like welcome to the Aquarian Age. What better way to start it off than to jump right into this like uranium number where big surprises you don't quite know. You prepare the best for it, but you know the whole idea of what's going to go on with the middle sized industries. I mean, you might go into your supermarket and find that the guy who you know some of the drawers be full of food and some won't. You know, because that little milk company that that went down because of the Y2K, and then you never know really if you're getting the right information because of all the fear everybody has about lawsuits.
 
 [03:16:56] Art Bell:  
-Yeah,
+Yeah. I know.
 
 [03:16:58] John Hogue:  
-I know. You know, it's like everybody stay calm. Which, in a way, I can see the dilemma of the government. They don't want to have a whole bunch of people get panicky because that's also another unknown. It's
+And it's- you know, it's like everybody stay calm. Which, in a way, I can see the dilemma of the government. They don't want to have a whole bunch of people get panicky because that's also another unknown.
 
 [03:17:09] Art Bell:  
-like they've got to scare people a little bit, and that's really hard to do. You gotta,
+It's like they've got to scare people a little bit,
+
+[03:17:11] John Hogue:  
+Yeah.
+
+[03:17:11] Art Bell:  
+and that's really hard to do.
 
 [03:17:14] John Hogue:  
-Yeah. It's hard to find a balance between that. It's, I mean, it's the same problem I have with prophecy. I mean, at a certain point, it, you know, people get too scared and don't want to look at the positive ways to sort it all out. And yeah, it's a boy. It's going to be the most interesting New Year's.
+You gotta- yeah, it's hard to find a balance between that. It's, I mean, it's the same problem I have with prophecy. I mean, at a certain point, it, you know,
+
+[03:17:22] Art Bell:  
+That's true.
+
+[03:17:22] John Hogue:  
+people get too scared and don't want to look at the positive ways to sort it all out. And yeah, it's a boy. It's going to be the most interesting New Year's.
 
 [03:17:31] Art Bell:  
 Ah, yes, it is. Wildcard line. You're on the air with John Hogue. Hello.
@@ -2230,16 +2242,31 @@ And here we sit, two days left in September, and John, I read Stephane Paul's bo
 Yeah, I never subscribed to the September thing personally. I just figured it was a deadline because you know last time was predicted the Gregorian calendar taking over the Julian calendar, so it possibly dated it according to Gregorian and lobbed off those 10 days.
 
 [03:19:57] Caller 18:  
-You know, but isn't it amazing how he got the last line of quatrain seventy-two? Mars reigned happily before and after this event type thing. Yeah, because the cause of a war, and then and you see what's happening with Russia now in Chechnya. Oh, I mean that looks like that's going to break wide open.
+You know, but isn't it amazing how he got the last line of quatrain seventy-two? Mars reigned happily before and after this event type thing. Yeah, because the cause of a war, and then and you see what's happening with Russia now in Chechnya.
+
+[03:20:10] John Hogue:  
+Oh, that is-
+
+[03:20:10] Caller 18:  
+I mean that looks like that's going to break wide open.
 
 [03:20:12] Art Bell:  
 I know
 
 [03:20:13] John Hogue:  
-that is a very serious thing. I've been warning about that for about eight years. That the Trans-Caucasian region, as well as Turkey and Greece and that area, is are the trigger points. Fortunately, we got away with this week by the Balkans, which I estimated back eight years ago, 98, 99 would see a war there, the next Balkan war. And seems like we've missed the bullet on that and keep that because really the future of world wars is is about Balkanization. Yeah. Seems to me
+that is a very serious thing. I've been warning about that for about eight years. That the Trans-Caucasian region, as well as Turkey and Greece and that area, is are the trigger points. Fortunately, we got away with this week by the Balkans, which I estimated back eight years ago, 98, 99 would see a war there, the next Balkan war. And seems like we've missed the bullet on that and keep that because really the future of world wars is is about Balkanization.
+
+[03:20:45] Caller 18:  
+Yeah.
 
 [03:20:46] Art Bell:  
-like Russia should not have messed with the Chechens. A bad mistake. And now they're going to do it again.
+Seems to me like Russia should not have messed with the Chechens. A bad mistake.
+
+[03:20:50] Caller 18:  
+Bad mistake.
+
+[03:20:51] Art Bell:  
+And now they're going to do it again.
 
 [03:20:53] John Hogue:  
 It's the first nuclear. It's the first terrorist Bush war.
@@ -2269,19 +2296,19 @@ And it's like I keep seeing these things coming, and I kind of hold my breath wh
 Yes,
 
 [03:22:57] John Hogue:  
-And we were thinking the war was going to happen, and there was a very important astronomist prophecy about how decisions would be made on that day, the exact day, twenty-third of February, I believe, according to the astrological prophecy, that would kind of dictate a war prepared in 1999, and that war is still raging. The news has kind of lost interest in it. There's almost daily things going on over the skies of Iraq, and the war has been on since the end of last year. It's
+And we were thinking the war was going to happen, and there was a very important Nostradamus prophecy about how decisions would be made on that day, the exact day, twenty-third of February, I believe, according to the astrological prophecy, that would kind of dictate a war prepared in 1999, and that war is still raging. The news has kind of lost interest in it. There's almost daily things going on over the skies of Iraq, and the war has been on since the end of last year.
 
 [03:23:27] Art Bell:  
-a continuing, festering kind of thing.
+It's a continuing, festering kind of thing.
 
 [03:23:29] John Hogue:  
-Yes, and a lot of indications that Saddam
+Yes, and a lot of indications that Saddam Hussein is one of the chief candidates for that third Antichrist.
 
-[03:23:32] Art Bell:  
-Hussein is one of the chief candidates for that third Antichrist. All right, east of the Rockies, you're on the air with John Hogue. Hi.
+[03:23:36] Art Bell:  
+All right, east of the Rockies, you're on the air with John Hogue. Hi.
 
 [03:23:39] Caller 19:  
-Hi. All right. How are you?
+Hi, Art. How are you?
 
 [03:23:40] Art Bell:  
 Fine.
@@ -2311,10 +2338,10 @@ Oh, I know.
 Oh, but I'm just laying in my bed looking up, and I've seen some pretty strange stuff flying around.
 
 [03:25:58] Art Bell:  
-It's true. People just don't spend a lot of time looking at the sky. So if an event comes along that gets them looking at the sky, the reports absolutely skyrocket. There's a lot of stuff flying in our sky that shouldn't be flying like that, no doubt
+It's true. People just don't spend a lot of time looking at the sky. So if an event comes along that gets them looking at the sky, the reports absolutely skyrocket. There's a lot of stuff flying in our sky that shouldn't be flying like that, no doubt about it.
 
 [03:26:15] John Hogue:  
-about it. I once thought I saw a flock flock of Canadian geese coming right over my place at about three a.m. and I'm laying there in bed, but I thought, well, you know, Canadian geese you should have wings, and they don't usually reflect the street lights, the orange street lights, in a metallic way.
+Yeah. I once thought I saw a flock flock of Canadian geese coming right over my place at about three a.m. and I'm laying there in bed, but I thought, well, you know, Canadian geese you should have wings, and they don't usually reflect the street lights, the orange street lights, in a metallic way.
 
 [03:26:36] Art Bell:  
 No, not at all. Not at all. So you saw one of those, huh?

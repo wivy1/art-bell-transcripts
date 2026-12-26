@@ -3217,10 +3217,10 @@ No. He said if it were up to him or something.
 Well, all right, but all right. Forget about McDonald's. Let's just take McDonald's out of it and say that he did not say that because he really didn't exactly, but he felt it. You know, he did. And when I went back and I asked him about certain animal liberation front actions, he said, "Yeah." Now that's arson, baby. When you burn down, when you burn down a lab, whether the animals are out of it or not, when you burn down a lab, that is arson.
 
 [03:06:47] Caller 16:  
-I agree with you there, but flat
+I agree with you there, but let me-
 
 [03:06:48] Art Bell:  
-out breaking the law.
+That is flat out breaking the law.
 
 [03:06:50] Caller 16:  
 Okay, I agree with you there, but there are a couple of other points too. I went vegetarian a few years back, not because of a moral issue, but because of a vitamin B12 deficiency,
@@ -3721,7 +3721,13 @@ Well, I'm not familiar with that, but the person said that type O people general
 Well, and I'm an AB negative, and I like meat.
 
 [03:30:08] Art Bell:  
-Do you? Yeah. I wonder if there's a physiological difference in the way that you digest meat in the way that the cholesterol is.
+Do you?
+
+[03:30:09] Caller 23:  
+Yeah.
+
+[03:30:09] Art Bell:  
+I wonder if there's a physiological difference in the way that you digest meat in the way that the cholesterol is.
 
 [03:30:24] Caller 23:  
 I think we're reaching a little bit too far here.
@@ -3730,10 +3736,10 @@ I think we're reaching a little bit too far here.
 Well, probably so.
 
 [03:30:29] Caller 23:  
-I mean, this is the first time that I've ever heard any relation or correlation with blood type and desire
+I mean, this is the first time that I've ever heard any relation or correlation with blood type and desire for-
 
 [03:30:34] Art Bell:  
-for. There is one thing I know for sure.
+There is one thing I know for sure.
 
 [03:30:36] Caller 23:  
 Yes.

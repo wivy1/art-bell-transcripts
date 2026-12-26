@@ -1680,10 +1680,10 @@ All right. One and one question I had about it: Are you do you plan to put it ou
 The answer is yes. And everybody's asking me about that, and I've made another very hard decision, and that is that I'm going to do it myself.
 
 [02:45:44] Caller 22 (Steve):  
-Oh, that's another question I was going to ask. That's
+Oh, that's another question I was going to ask. That's good.
 
 [02:45:46] Art Bell:  
-good. You know what? The funny thing is, though, it's going to end up being almost a second edition because I'm not going to sit there. I'll I'll read it, not word for word. In other words, I will add to it and expand on it, and that's inevitable. I mean, I just wouldn't be able to do it any other way. So it'll be almost like another edition.
+You know what? The funny thing is, though, it's going to end up being almost a second edition because I'm not going to sit there. I'll I'll read it, not word for word. In other words, I will add to it and expand on it, and that's inevitable. I mean, I just wouldn't be able to do it any other way. So it'll be almost like another edition.
 
 [02:46:07] Caller 22 (Steve):  
 Oh, all right. right. Well, thanks, Art. It's been a pleasure talking to you.
@@ -1815,10 +1815,10 @@ Well, we tried to get into more of the technical aspects of it, and you know, th
 Did you notice the interview could have gone like 10 hours?
 
 [02:51:19] Art Bell:  
-Oh, I mean, it got
+Oh, of course.
 
 [02:51:19] Caller 24:  
-wider and wider and more encompassing.
+I mean, it just got wider and wider and more encompassing.
 
 [02:51:22] Art Bell:  
 Yes.

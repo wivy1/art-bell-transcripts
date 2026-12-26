@@ -1990,10 +1990,16 @@ Yeah.
 How'd you do that?
 
 [02:12:46] Art Bell:  
-For example, your social security number is right up here on my screen. Yeah, I'm not kidding.
+For example, your social security number is right up here on my screen.
+
+[02:12:49] Caller 29 (Andreas):  
+Yeah.
+
+[02:12:50] Art Bell:  
+I'm not kidding.
 
 [02:12:52] Caller 29 (Andreas):  
-Yeah, what number?
+Yeah, what number does-
 
 [02:12:52] Art Bell:  
 Not all I know either.
@@ -2005,10 +2011,10 @@ What's that?
 That's not all I know either.
 
 [02:12:56] Caller 29 (Andreas):  
-Well, if it what
+Well, if it- what did-
 
 [02:12:57] Art Bell:  
-about you? I've got a whole profile on you.
+About you. I've got a whole profile on you.
 
 [02:12:59] Caller 29 (Andreas):  
 One thing I want to say here: Did you hear about that woman from Togo, West Africa, that entered the United States with an illegal passport, and she came via Germany?
@@ -2512,13 +2518,13 @@ May I go back to the first thing I was talking about? And this is actually one o
 Okay, we've got to hurry here.
 
 [02:34:48] Caller 36 (Andy):  
-Okay, a very renowned scientist that was looking through a microscope and saw reproduced atomic bomb explosions. Everybody else in the lab was saying that he must be crazy, and in fact was pushing this until they tried this professor's glasses on, and they saw the same thing. Kind of, kind of interesting. I think our perception-you know-sometimes we need to look through the same person's glasses.
+Okay, a very renowned scientist that was looking through a microscope and saw reproduced atomic bomb explosions. Everybody else in the lab was saying that he must be crazy, and in fact was pushing this until they tried this professor's glasses on, and they saw the same thing. Kind of, kind of interesting. I think our perception-you know-sometimes we need to look through the same person's glasses, and we might
 
 [02:35:17] Art Bell:  
-I see
+I see.
 
 [02:35:18] Caller 36 (Andy):  
-the same thing.
+see the same thing.
 
 [02:35:18] Art Bell:  
 All right. Thank you very much for the call. And that is weird. It leads one to speculation about the size of a universe. In other words, you look through a microscope and you're seeing a many times magnified image of something. Well, who's to say there are not universes within universes? Can you imagine looking down and seeing a virtual globe magnified, say, ten thousand times, and then suddenly seeing upon this globe the horrible disfigurement of large thermonuclear explosions? And another one bites the dust. First time caller line, you're on the air. Going once, going. Yes, hello.

@@ -2999,10 +2999,10 @@ All right.
 All right, then take a deep breath and relax. That hand coming out of the TV. Oh my God. This is Coast to Coast AM.
 
 [02:54:28] Art Bell:  
-Well, what an incredible program we've got going on! Paul Coulbeck is here, and he has written a book called "Granite Starship: Conversations with an Alien Concerning the Nature of the Secrets of the Universe," including. All the good love. Oh my! We've got photographs on the website. If you want to see this ship under construction, real pictures of it under construction, taken from a VHS video that that Paul took, it's on my website now. All you do is go to `www.artbell.com`, go to program. And then tonight's guest info, and you can see all the photographs right there. And I suggest you do it before before you say much. All
+Well, what an incredible program we've got going on! Paul Coulbeck is here, and he has written a book called "Granite Starship: Conversations with an Alien Concerning the Nature of the Secrets of the Universe," including- Oh my! We've got photographs on the website. If you want to see this ship under construction, real pictures of it under construction, taken from a VHS video that that Paul took, it's on my website now. All you do is go to `www.artbell.com`, go to program. And then tonight's guest info, and you can see all the photographs right there. And I suggest you do it before before you say much.
 
 [02:55:24] Art Bell:  
-right. Back now to my guest, and by the way, we're going to give out the eight hundred number for Paul Coulbeck's book in a moment. Paul, who publishes this book?
+All right. Back now to my guest, and by the way, we're going to give out the eight hundred number for Paul Coulbeck's book in a moment. Paul, who publishes this book?
 
 [02:55:36] Paul Coulbeck:  
 The Free World Press publishes the book, and it's handled by the University of Toronto Press. So that's actually who they'd be contacting.
@@ -3341,13 +3341,25 @@ Yeah, that sounds right. Actually, what you're describing sounds correct.
 It is dark matter, and once you can break it up into waves, you can. If you use a white light emitter into it, you see now time is is is based on dark matter, which is so fast it's already gone by you, and then came back a hundred million times before you even. I mean, there's no. It's an infinity
 
 [03:10:57] Art Bell:  
-speed. Yeah,
+Process.
+
+[03:10:58] Caller 17:  
+speed.
+
+[03:10:58] Art Bell:  
+Yeah.
 
 [03:10:59] Caller 17:  
-it doesn't. It literally has no speed. It's already there.
+Yeah. It doesn't- it literally has no speed. It's already there.
 
 [03:11:03] Art Bell:  
-All right. I think we've. Yeah, and as described earlier, the faster it goes, the faster it goes. If you can contemplate that, Jack in Prince George, BC, wants to know: Has anyone ever made this ship or this engine and flown it without blowing up yet? That that you're aware of, Paul. because blowing up is a bad consequence.
+All right.
+
+[03:11:03] Caller 17:  
+Basically.
+
+[03:11:04] Art Bell:  
+I think we've- Yeah, and as described earlier, the faster it goes, the faster it goes. If you can contemplate that, Jack in Prince George, BC, wants to know: Has anyone ever made this ship or this engine and flown it without blowing up yet? That that you're aware of, Paul. because blowing up is a bad consequence.
 
 [03:11:30] Paul Coulbeck:  
 Yeah, it's a bad consequence. I'm not sure.
@@ -3782,22 +3794,25 @@ No, I hear this quite a bit, but I'm madly taking notes. I'm going to be checkin
 Well. Listen, I yeah, please go ahead, but don't worry, I believe you, ma'am. To you, to you, does all of this have the ring of truth and logic to it?
 
 [03:32:56] Caller 22 (Julie):  
-Oh, you know, my brother, I guess when he was young. He had a huge fever, and my mom saw a light outside the window. He was gone. She's panicking because he's not even there. And a couple hours later, he showed up on the front step, and his fever was gone, and he was fine. Things like that happen in my life. I believe I think there's other people that know somebody, or you know, and it's just such a big truth. We have such a feeling of joy when you think about things. I think I'm not a coo, whatever. I'm pretty normal, and it's just a feeling that you get, the inner knowing that it something is true. There's
+Oh, you know, my brother, I guess when he was young. He had a huge fever, and my mom saw a light outside the window. He was gone. She's panicking because he's not even there. And a couple hours later, he showed up on the front step, and his fever was gone, and he was fine. Things like that happen in my life. I believe I think there's other people that know somebody, or you know, and it's just such a big truth. We have such a feeling of joy when you think about things. I think I'm not a kook, whatever. I'm pretty normal, and it's just a feeling that you get, the inner knowing that it- something is true. There's a truth to it.
 
 [03:33:33] Art Bell:  
 And that's how you feel about this?
 
 [03:33:34] Caller 22 (Julie):  
-Oh yeah! When I saw this, my heart pat. It was like a you know, yay, cool. All right,
+Oh yeah! When I saw this, my heart pat. It was like a you know, yay, cool.
 
 [03:33:39] Art Bell:  
-hon. Thanks for the call.
+All right, hon. Thanks for the call.
 
 [03:33:41] Caller 22 (Julie):  
-No.
+No problem. Bye-bye.
+
+[03:33:42] Art Bell:  
+Good night.
 
 [03:33:43] Art Bell:  
-What a pleasure it has been, Paul. What an incredible story. I'm glad you- I'm glad we could tell it the way we did.
+And what a pleasure it has been, Paul. What an incredible story. I'm glad you- I'm glad we could tell it the way we did.
 
 [03:33:49] Paul Coulbeck:  
 I am too. It's fantastic. We hit on a lot of points, but there's still a lot to be told.

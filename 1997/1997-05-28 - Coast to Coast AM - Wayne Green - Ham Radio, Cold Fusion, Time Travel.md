@@ -1818,13 +1818,13 @@ Peter, like in Saint Peter. And I know I'll get them to Saint Peter now.
 Yeah, that's right.
 
 [01:50:30] Wayne Green:  
-Borough, any way you want to spell it. I got about one hundred different spellings for borough. That's
+Borough, any way you want to spell it. I got about one hundred different spellings for borough
 
 [01:50:36] Art Bell:  
-good.
+That's good.
 
 [01:50:36] Wayne Green:  
-That have come in, and New Hampshire, if you will. Although I've got them to Petersburg, Indiana.
+that have come in, and New Hampshire, if you will. Although I've got them to Petersburg, Indiana.
 
 [01:50:43] Art Bell:  
 Oh my.
@@ -2432,16 +2432,22 @@ should be able to have our own atom bombs.
 If we did, things might be a lot more peaceful. I've thought about that a few times, and if if everybody had a neighborhood atom bomb, it would be a very polite society.
 
 [02:16:40] Wayne Green:  
-And at what age should children be allowed to carry loaded guns? Four or five.
+And at what age should children be allowed to carry loaded guns?
+
+[02:16:45] Art Bell:  
+Four.
+
+[02:16:45] Wayne Green:  
+Four, five?
 
 [02:16:45] Art Bell:  
 Four or five. Yeah.
 
 [02:16:46] Wayne Green:  
-Okay. Four
+Okay.
 
 [02:16:47] Art Bell:  
-or five.
+Four or five.
 
 [02:16:48] Wayne Green:  
 Well, that would certainly change the school atmosphere.
@@ -2450,10 +2456,16 @@ Well, that would certainly change the school atmosphere.
 Well, the school atmosphere is already changed
 
 [02:16:53] Wayne Green:  
-In some small areas.
+In some small areas. Yeah.
 
-[02:16:54] Art Bell:  
-No, I'm a believer in the Second Amendment. You know, it seems clear to me what it says. No, children shouldn't have guns, of course. But the way I figure, there's so many out there right now, Wayne, that we have a God-given right to protect ourselves with the same sort of lethal force that is likely to be used against us.
+[02:16:57] Art Bell:  
+No, I'm a believer in the Second Amendment.
+
+[02:17:00] Wayne Green:  
+Right.
+
+[02:17:00] Art Bell:  
+You know, it seems clear to me what it says. No, children shouldn't have guns, of course. But the way I figure, there's so many out there right now, Wayne, that we have a God-given right to protect ourselves with the same sort of lethal force that is likely to be used against us.
 
 [02:17:16] Wayne Green:  
 Well, but can we? Now we have that lethal force being used against us by the FDA, by the IRS, and so forth. And I don't see anybody shooting FDA people.
@@ -2582,19 +2594,37 @@ Means that they have to be bribed.
 Yeah, that's right.
 
 [02:21:37] Wayne Green:  
-By vested interests, and that's why we have thousands of lobbyists in Washington and every state capital bribing legislators. Yep. And this has taken over because we do not have a citizen legislature.
+By vested interests, and that's why we have thousands of lobbyists
+
+[02:21:42] Art Bell:  
+Yep.
+
+[02:21:42] Wayne Green:  
+in Washington and every state capital bribing legislators.
+
+[02:21:48] Art Bell:  
+Yep.
+
+[02:21:49] Wayne Green:  
+And this has taken over because we do not have a citizen legislature.
 
 [02:21:53] Art Bell:  
 No.
 
 [02:21:54] Wayne Green:  
-Now, to correct that, I propose that we have a new type of National Recovery Act (NRA), which is never reelect anyone and flush the Washington toilet and get the professional politicians out of there. It's
+Now, to correct that, I propose that we have a new type of National Recovery Act (NRA), which is never reelect anyone and flush the Washington toilet and get the professional politicians out of there.
 
 [02:22:14] Art Bell:  
-not realistic.
+It's not realistic.
 
 [02:22:14] Wayne Green:  
-Every time the primaries come up, do not reelect anybody. Do not reelect an incumbent.
+Every time the primaries come up, do not reelect anybody.
+
+[02:22:19] Art Bell:  
+It's not-
+
+[02:22:19] Wayne Green:  
+Do not reelect an incumbent.
 
 [02:22:20] Art Bell:  
 It's not realistic.

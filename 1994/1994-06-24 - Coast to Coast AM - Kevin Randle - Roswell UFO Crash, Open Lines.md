@@ -2289,16 +2289,22 @@ B-52 went down, and our CBS affiliate got a home video of it, and it went out on
 They're big, big birds.
 
 [02:32:24] Caller 32 (Bill):  
-It. God,
+It-
 
 [02:32:25] Art Bell:  
-I'm sorry to hear it.
+God, I'm sorry to hear it.
 
 [02:32:26] Caller 32 (Bill):  
-Yeah, sideways, straight into the ground, wingtip bird
+Yeah, sideways, straight into the ground, wingtip. Bird
 
 [02:32:30] Art Bell:  
-integrated. Oh boy. I over in the far east, I was near a B-52 that went down, and it's like the world's ending. I'm really sorry to hear that. I take it all the crew and so forth was killed.
+Oh boy.
+
+[02:32:30] Caller 32 (Bill):  
+disintegrated.
+
+[02:32:31] Art Bell:  
+Oh boy. I over in the far east, I was near a B-52 that went down, and it's like the world's ending. I'm really sorry to hear that. I take it all the crew and so forth was killed.
 
 [02:32:44] Caller 32 (Bill):  
 Yeah, nobody on the ground, fortunately, even though it happened right on the base.
@@ -2355,7 +2361,7 @@ Well, actually, yeah. It was I was kind of curious. I used to get you on K Talk.
 Well, see, I wondered
 
 [02:34:32] Caller 33 (Monarchist):  
-what had happened. So I was most I can tell you, I was overjoyed to flip over to KCNR, and there you were in thirteen twenty.
+what had happened. So I was most I can tell you, I was overjoyed to flip over to KCNR, and there you were on thirteen twenty.
 
 [02:34:38] Art Bell:  
 Things happen.
@@ -2478,13 +2484,13 @@ It's possible.
 I think very possible, and I think it will happen.
 
 [02:40:14] Art Bell:  
-Well, I hope the revolution doesn't come somehow around talk radio. In other words, around the First Amendment and
+Well, I hope the revolution doesn't come somehow around talk radio. In other words, around the First Amendment and talk radio.
 
 [02:40:21] Caller 34:  
-talk radio. There won't be talk radio if he comes up with the fairness doctrine. It will eliminate it, and I think that will be enough to drive the people to bear arms and go marching.
+There won't be talk radio if he comes up with the fairness doctrine. It will eliminate it, and I think that will be enough to drive the people to bear arms and go marching.
 
 [02:40:31] Art Bell:  
-Well, look, it would certainly threatened talk talk radio, depending on how it was applied. But I think clearly, if you listen to the president yesterday, we can understand how it would be applied.
+Well, look, it would certainly threaten talk radio, depending on how it was applied. But I think clearly, if you listen to the president yesterday, we can understand how it would be applied.
 
 [02:40:43] Caller 34:  
 But I don't want you to take me the wrong way. I mean, I'm not some right wing gun nut. I voted for Clinton.

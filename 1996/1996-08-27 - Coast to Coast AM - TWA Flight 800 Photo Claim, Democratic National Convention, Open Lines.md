@@ -1751,10 +1751,10 @@ I'm. I have a complaint.
 Well, go ahead.
 
 [02:27:20] Caller 36:  
-I can get your online number, when you're online, only when I call. But I can get Mike Reagan when I call the station. They can tell me when I when you're online when you're
+I can get your online number, when you're online, only when I call. But I can get Mike Reagan when I call the station. They can tell me when I when you're online, when you're live.
 
 [02:27:45] Art Bell:  
-live. I'm sorry, but you're confusing me. What are you talking about?
+I'm sorry, but you're confusing me. What are you talking about?
 
 [02:27:49] Caller 36:  
 Okay, when I call the radio station, they can tell me when you're when Mike Reagan is live. But they can't. They won't tell me when you're live.
@@ -2099,10 +2099,10 @@ Baloney, baloney. They did they did not have the Medicaid continued Medicaid on 
 Tell me, Charlie, is it possible that because of the bill the president signed, children will starve?
 
 [02:38:46] Caller 39 (Charlie):  
-I think. I think it's unfortunately. I think what will happen in the first year is that a lot of children will be put in a very difficult situation. I think Democrats are concerned about that. Republicans are not
+I think. I think it's unfortunately. I think what will happen in the first year is that a lot of children will be put in a very difficult situation. I think Democrats are concerned about that. Republicans are not concerned about that.
 
 [02:38:57] Art Bell:  
-concerned. Well, if he's so concerned about it, how come he signed the bill?
+Well, if he's so concerned about it, how come he signed the bill?
 
 [02:39:00] Caller 39 (Charlie):  
 He's he signed the bill because he feels that he can make it better, and he needs it, and he needs to start it right now. But I'll tell you something: the Republicans don't want to make it better. Let's not get blinded by this. The Republicans actually think that it should be worse than what it is now. They don't want they don't want any type of child care, medical coverage. They could care less about that crap. As far as they're concerned, the only thing that they are interested in is that a woman gets off welfare in two years and she doesn't get a job. If the kids starve, they could give a damn. That's the difference between Democrats and Republicans. We care, Republicans don't. And the American people are seeing that. And you guys are just coming out into the light. And American people understand that we are the truly family value party, and you guys aren't. And I'm just glad to see that the American people are starting to understand the truth. We're also the law and order party, and the truth is coming out.

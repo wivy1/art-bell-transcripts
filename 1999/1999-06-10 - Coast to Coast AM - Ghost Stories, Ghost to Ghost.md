@@ -103,13 +103,19 @@ Well, yeah, but it was in ranging age, from probably six or seven to high school
 Right.
 
 [00:13:25] Caller 1:  
-And I guess it was. I guess they were going out there to play around and just be silly, get into things. Kind
+And I guess it was. I guess they were going out there to play around and just be silly, get into things. They-
 
 [00:13:33] Art Bell:  
-of thing we all did when we were kids.
+Kind of thing we all did when we were kids.
 
 [00:13:35] Caller 1:  
-They broke the lock on the old hydraulic plant. Mm-hmm. And they went in. And I guess it was just a matter of exploration and.
+They broke the lock on the old hydraulic plant.
+
+[00:13:37] Art Bell:  
+Mm-hmm.
+
+[00:13:38] Caller 1:  
+And they went in. And I guess it was just a matter of exploration and.
 
 [00:13:44] Art Bell:  
 Of course, a hydraulic plant would be a really interesting place to explore as a kid.
@@ -259,10 +265,10 @@ I see.
 Therefore, killing him. the details I collected from my grandfather were sporadically. I mean, at different times, I was I had to piece it all together. you know, in increments. But anyway, the townspeople after this came out wouldn't let the boy be buried in my little town.
 
 [00:20:58] Art Bell:  
-I understand
+I understand that.
 
 [00:21:00] Caller 1:  
-that. They refused, and you must understand that this town has very Christian roots. We have six churches.
+They refused, and you must understand that this town has very Christian roots. We have six churches.
 
 [00:21:07] Art Bell:  
 I understand that too. I live in a similar small town.
@@ -409,10 +415,10 @@ It did?
 And I says, okay, and that was a, it shocked me.
 
 [00:27:54] Art Bell:  
-It would shock me too. I mean, if it happened right away, as you were discussing, it
+It would shock me too. I mean, if it happened right away, as you were discussing-
 
 [00:27:58] Caller 2 (Ed):  
-wasn't two seconds. Art, it was like a cheap movie script.
+Instantly. It wasn't two seconds, Art, it was like a cheap movie script.
 
 [00:28:01] Art Bell:  
 Well, I would be immediately looking at my wife's hands, trying to figure out if she had just manipulated the remote control.

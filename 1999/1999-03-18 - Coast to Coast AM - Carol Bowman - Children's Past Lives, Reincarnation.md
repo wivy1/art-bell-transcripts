@@ -1607,10 +1607,10 @@ I sometimes infuriate myself. So,
 one thing. You generally say, " I know, I know," when a person says that. Remember, they're speaking to a vast audience, and it's not really whether you know or not is not the point.
 
 [02:31:58] Art Bell:  
-All right. No, you
+All right, sir.
 
 [02:31:58] Caller 10 (Jake):  
-know. But I love the. I love everything that you do, Art.
+No, you know. But I love the- I love everything that you do, Art.
 
 [02:32:02] Art Bell:  
 Okay, sir. I know.
@@ -2495,10 +2495,10 @@ I had an interesting thought about this with all the talk that's been going on r
 Well, in this gel that has fallen, they certainly have identified human DNA. There's no question about that. Yes,
 
 [03:24:20] Caller 25 (Mark):  
-Right. What I was thinking was possibly maybe the government is suspecting a possible biological weapons attack from somebody, and these chemicals that are causing people to get sick, as far as all mixed in with the human DNA and some kind
+Right. What I was thinking was possibly maybe the government is suspecting a possible biological weapons attack from somebody, and these chemicals that are causing people to get sick, as far as all mixed in with the human DNA and whatnot.
 
 [03:24:40] Art Bell:  
-of mass inoculation.
+Some kind of mass inoculation.
 
 [03:24:41] Caller 25 (Mark):  
 Exactly.
