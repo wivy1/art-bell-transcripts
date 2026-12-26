@@ -1181,7 +1181,13 @@ Well, we know that that was what was used to cure an awful lot of illnesses up u
 Oh, really?
 
 [01:19:17] Wayne Green:  
-Yep. the The unit, if you want to build it yourself out of the article in my magazine, probably costs you thirty forty dollars to build from parts.
+Yep. the The unit, if you want to build it yourself out of the article in my magazine, probably costs you thirty forty dollars to build
+
+[01:19:26] Art Bell:  
+Mm-hmm.
+
+[01:19:26] Wayne Green:  
+From parts.
 
 [01:19:27] Art Bell:  
 Right.
@@ -1190,19 +1196,19 @@ Right.
 He's selling the unit for $200
 
 [01:19:30] Art Bell:  
-For
+Mm-hmm.
 
 [01:19:30] Wayne Green:  
-People that don't know which end of the soldering iron is hot, actually, any kid of eight that knows how to solder should be able to put this together. But there's a lot of people that are terrified by electronics, and he's got them going for $200. But these are not to be used on humans; they are plant growth stimulators.
+For people that don't know which end of the soldering iron is hot, actually, any kid of eight that knows how to solder should be able to put this together. But there's a lot of people that are terrified by electronics, and he's got them going for $200. But these are not to be used on humans; they are plant growth stimulators.
 
 [01:19:53] Art Bell:  
-And there's
+And that-
 
 [01:19:54] Wayne Green:  
-Another jack in there,
+And there's another jack in there,
 
 [01:19:55] Art Bell:  
-And that's why he's got to sell them, right?
+And that's the way he's got to sell them, right?
 
 [01:19:57] Wayne Green:  
 Right, and there's another jack in there that comes out with a couple of silver wires that you put into distilled water with a little bit of salt in it to make your own silver colloids. And you want to learn about that because that is almost a magical solution that you can make yourself in a few minutes, just with a couple batteries and two silver wires.
@@ -1472,28 +1478,40 @@ Well, yeah.
 Right. It takes moisture to hold grains of sand or grains of dust together. Otherwise, they don't hold together without moisture. So if you walk in moist sand, sure, you leave a footprint or moist dirt. But if you walk in very dry dust or very dry sand, you don't leave any footprints. And these footprints are very clear there.
 
 [01:32:42] Art Bell:  
-Now wait a minute. Now I'm not sure that's true. If you walk on the beach in dry sand or out my desert area, right, very
+Now wait a minute. Now I'm not sure that's true. If you walk on the beach
+
+[01:32:45] Wayne Green:  
+Right.
+
+[01:32:45] Art Bell:  
+In dry sand or out my desert here in dry sand,
 
 [01:32:48] Wayne Green:  
-Dry
+Right, in very dry sand.
 
 [01:32:49] Art Bell:  
-Sand, you still leave a depression.
+You still leave a depression.
 
 [01:32:50] Wayne Green:  
 You leave a depression, but you don't leave footprints.
 
 [01:32:53] Art Bell:  
-Not a and these
+Not a-
 
 [01:32:53] Wayne Green:  
-Pictures show clear footprints. Now they showed pictures of the limb when it landed. They were using the retro rockets, and yet when you look at the pictures, there's no hole under them. There's dirt and and so forth all under them, showing that there's never been any disturbance, any rockets.
+And these pictures show clear footprints. Now they showed pictures of the limb when it landed. They were using the retro rockets, and yet when you look at the pictures, there's no hole under them. There's dirt and and so forth all under them, showing that there's never been any
+
+[01:33:12] Art Bell:  
+Disturbance.
+
+[01:33:12] Wayne Green:  
+Any rockets.
 
 [01:33:14] Art Bell:  
-There's
+Huh.
 
 [01:33:15] Wayne Green:  
-A photograph showing Armstrong and Aldrin saluting the flag.
+There's a photograph showing Armstrong and Aldrin saluting the flag.
 
 [01:33:25] Art Bell:  
 Yes.
@@ -1526,10 +1544,10 @@ So they should be dead.
 They should be dead, long dead.
 
 [01:34:36] Art Bell:  
-So then, where does he
+So then, where does-
 
 [01:34:37] Wayne Green:  
-Goes through this one after the other?
+He goes through this one after the other.
 
 [01:34:40] Art Bell:  
 I've got you. Where does he theorize then that all the pictures came from some studio, like in Capricorn One?
@@ -1556,7 +1574,13 @@ Maybe they didn't.
 Maybe they. No, as a matter of fact, the Russians said we can't do it because of the radiation.
 
 [01:35:19] Art Bell:  
-I guess that's right. Why did I think the Russians? Well, they sent probes around. They sent probes. Sure, that's right.
+I guess that's right. Why did I think the Russians? Well, they sent probes around, and-
+
+[01:35:22] Wayne Green:  
+They sent probes, sure.
+
+[01:35:23] Art Bell:  
+That's right. That's right.
 
 [01:35:24] Wayne Green:  
 Right. Well, anyway, as I say, it's a fascinating book, and it convinced me. And I'm not an easy, easy sale on that.
@@ -1568,10 +1592,16 @@ That's amazing. I would love to read it myself.
 Well, I have made an arrangement with a fellow, and for 28 bucks, postage paid, I can send them.
 
 [01:35:44] Art Bell:  
-I
+I can-
 
 [01:35:44] Wayne Green:  
-Can. This fellow naturally wants to remain kind of obscure.
+And this fellow naturally wants to remain
+
+[01:35:47] Art Bell:  
+Anonymous?
+
+[01:35:47] Wayne Green:  
+Kind of obscure.
 
 [01:35:48] Art Bell:  
 Yes.
@@ -1889,10 +1919,7 @@ A good point. You're not. You're not working in zero humidity at 274 degrees Fah
 What's that?
 
 [01:47:56] Wayne Green:  
-You're not working in zero humidity with zero with 274 degrees
-
-[01:48:01] Caller 2:  
-Fahrenheit.
+You're not working in zero humidity with zero with 274 degrees Fahrenheit.
 
 [01:48:02] Art Bell:  
 That's a good point.
@@ -1903,32 +1930,32 @@ Okay, so so basically, you're saying that there's water on the moon?
 [01:48:07] Wayne Green:  
 No, I'm saying that there
 
-[01:48:09] Caller 2:  
-Is no water.
+[01:48:09] Art Bell:  
+There's not.
 
 [01:48:09] Wayne Green:  
-There cannot be any water, and there cannot be any footprints like that.
+Is no water. There cannot be any water, and there cannot be any footprints like that.
 
 [01:48:13] Caller 2:  
-See, I've heard that there is water in the moon. Like
+See, I've heard that there is water in the moon. Like if you go deep-
 
 [01:48:15] Wayne Green:  
 You, you have?
 
-[01:48:16] Caller 2:  
+[01:48:16] Art Bell:  
 I haven't.
 
 [01:48:17] Wayne Green:  
 If there's no atmosphere, how are you going to have water floating around?
 
 [01:48:22] Caller 2:  
-Well, are
+Well-
 
 [01:48:23] Wayne Green:  
-You telling me that there is an atmosphere on moon
+Are you telling me that there is an atmosphere on moon now?
 
 [01:48:26] Caller 2:  
-Now? No, I'm not.
+No, I'm not.
 
 [01:48:26] Wayne Green:  
 Okay.
@@ -1940,10 +1967,10 @@ All right. All right. All right. Thank you very much, sir. And take care. No, th
 Well, no, there's one temperature. There's the sun when it's out.
 
 [01:48:47] Art Bell:  
-That's right. It's
+That's right.
 
 [01:48:48] Wayne Green:  
-Very hot.
+It's very hot.
 
 [01:48:49] Art Bell:  
 Yes.
@@ -2444,10 +2471,22 @@ Nobody said they were getting nuclear energy.
 Then it's not fusion. Then it's not cold fusion.
 
 [02:00:18] Wayne Green:  
-So why do you want to argue about this coast to coast with me on the telephone? Because you're saying why don't you at least read the magazine and get the information? I'm not going to buy your magazine because okay, well then you don't want to know. Oh, I
+So why do you want to argue about this coast to coast with me on the telephone?
+
+[02:00:22] Caller 9:  
+Because you're saying-
+
+[02:00:23] Wayne Green:  
+Why don't you write- Why don't you at least read the magazine and get the information?
+
+[02:00:27] Caller 9:  
+I'm not going to buy your magazine because-
+
+[02:00:28] Wayne Green:  
+Okay, well then you don't want to know.
 
 [02:00:31] Caller 9:  
-Do know.
+Oh, I do know.
 
 [02:00:31] Wayne Green:  
 If you don't,
@@ -2525,16 +2564,16 @@ I have. I've begun to drink a lot more water, Wayne. I think it's good for peopl
 Mm-hmm.
 
 [02:03:48] Art Bell:  
-I
+Even-
 
 [02:03:48] Wayne Green:  
-Have a well also, but I still distill everything.
+Well, I have a well also, but I still distill everything.
 
 [02:03:52] Art Bell:  
-All right. I know. But
+Hmm. All right. I know-
 
 [02:03:54] Wayne Green:  
-Do read that book.
+But do read that book.
 
 [02:03:55] Art Bell:  
 All right. I know it's painful, Wayne, but I've got a whole stack of faxes here saying, "Come on, get them to repeat the cold fusion experiment. We missed the first part of the show." So I'm sorry, but we're going to have to roll over it once more. Cold fusion at home, folks. Here's how you do it, Wayne Green.
@@ -2657,10 +2696,10 @@ Of course, my major hobby
 And
 
 [02:10:21] Wayne Green:  
-And an adventure. My gosh, ham radio got me two trips around the world, and you know, and a hunting safari in Africa. That
+And an adventure. My gosh, ham radio got me two trips around the world, and you know, and a hunting safari in Africa.
 
 [02:10:32] Art Bell:  
-Must.
+That must have been fun.
 
 [02:10:32] Wayne Green:  
 I could go on and on about the, you know, and the expeditions to weird places. You know, I've been up to Nepal, Lesotho, Swaziland, operated from the King's Palace in Jordan, and so forth.
@@ -2912,19 +2951,16 @@ Is there such a thing?
 How would I know? When I went to college, it ended at ninety-two, and that was the end of the line.
 
 [02:16:42] Art Bell:  
-Yeah, as far as we know, there's been speculation about one fifteen with Bob Lazar and people like that. That's all we know about. It's connected. But you're
+Yeah, as far as we know, there's been speculation about one fifteen with Bob Lazar and people like that. That's all we know about. It's connected-
 
-[02:16:49] Wayne Green:  
-Up in the radioactive
-
-[02:16:50] Caller 12:  
-Elements
+[02:16:49] Caller 12:  
+But you're up in the radioactive elements there,
 
 [02:16:51] Art Bell:  
-There, and I'm
+Yeah, that's right.
 
 [02:16:52] Caller 12:  
-Working down in the twenties.
+And I'm working down in the twenties.
 
 [02:16:53] Art Bell:  
 Yeah.
@@ -2936,10 +2972,19 @@ Okay, the sun and the shadows.
 Mm-hmm.
 
 [02:16:59] Caller 12:  
-If
+If- Well, we know what it would be on Earth. What would it be there?
 
-[02:17:00] Caller 12:  
-Well, we know what it would be on Earth. What would it be there? Well, if we've never been there, how do you know? How do you know that would cross?
+[02:17:04] Wayne Green:  
+Well-
+
+[02:17:04] Caller 12:  
+If we've never been there, how do you know
+
+[02:17:06] Wayne Green:  
+How, how do you know that-
+
+[02:17:06] Caller 12:  
+If the shadows would cross?
 
 [02:17:08] Wayne Green:  
 Pardon me.
@@ -2948,19 +2993,22 @@ Pardon me.
 How would you know if the shadows would cross, and what angle everything would be at, if we never were there, or we're just going off what you know, from here.
 
 [02:17:16] Wayne Green:  
-Yeah. Well, it's a simple matter of mathematics, and the sun shines straight, and you can measure the angle. It has nothing to do with where it is. Atmosphere doesn't change the angles that the sun shines. Mm-hmm. So if you have two people standing almost side by side, and one has a short shadow, and the other has a long shadow, how do you do that from one radiation from
+Yeah. Well, it's a simple matter of mathematics, and the sun shines straight, and you can measure the angle. It has nothing to do with where it is. Atmosphere doesn't change the angles that the sun shines.
 
-[02:17:45] Caller 12:  
-One light source?
+[02:17:35] Caller 12:  
+Mm-hmm.
+
+[02:17:36] Wayne Green:  
+So if you have two people standing almost side by side, and one has a short shadow, and the other has a long shadow, how do you do that from one radiation- from one light source?
 
 [02:17:47] Art Bell:  
 It's a good point.
 
 [02:17:49] Caller 12:  
-Okay. And as far as the rocket blast on the sand and the footprints, with is it regular sand and no air for both of those questions? There's
+Okay. And as far as the rocket blast on the sand and the footprints, with is it regular sand and no air for both of those questions?
 
 [02:17:57] Wayne Green:  
-No air, no moisture, whatever.
+There's no air, no moisture, whatever.
 
 [02:18:00] Art Bell:  
 Okay, east of the Rockies, you're on the air with Wayne Green. Hi.
@@ -3817,7 +3865,13 @@ Okay, I'll give it a try. Hey, another thing. In all fairness, Wayne Green calli
 I'd love to.
 
 [02:51:35] Caller 28 (Ian):  
-Get him on there. Have him give me a call. I don't know him personally, but I.
+Get him on there.
+
+[02:51:37] Art Bell:  
+Have him give me a call.
+
+[02:51:38] Caller 28 (Ian):  
+I don't know him personally, but I just-
 
 [02:51:39] Art Bell:  
 Well, that makes two of us. So I can't just call Neil Armstrong up because I don't have his number.
@@ -4102,13 +4156,19 @@ Of of what? A subcarrier on what?
 You know the wonderful people who brought us the 18-inch satellite dishes.
 
 [03:04:25] Art Bell:  
-United
+Oh!
 
 [03:04:26] Caller 33 (Mike):  
-States satellite
+United States satellite broadcast?
 
 [03:04:27] Art Bell:  
-Broadcast. Well, we're working on that right now. Funny. You are. sure.
+Well, we're working on that right now. Funny-
+
+[03:04:29] Caller 33 (Mike):  
+You are?
+
+[03:04:30] Art Bell:  
+Oh, sure.
 
 [03:04:30] Caller 33 (Mike):  
 Okay, is there any channel? You have any idea where where you'll be?

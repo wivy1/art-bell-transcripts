@@ -87,16 +87,22 @@ And yet, the Bible. And yet, a man and a woman may go before nothing more than a
 They. What do you mean, like justice?
 
 [00:28:23] Art Bell:  
-What do I mean? Yeah, you can go to justice of the peace and get married, and the
+What do I mean? Yeah, you can go to a justice of the peace and get married, and-
 
 [00:28:27] Caller 2:  
-Laws of the land have allowed that. I'm sure that they still. I've never had a justice of the peace marriage. Well, I
+The laws of the land have allowed that. I'm sure that they still. I've never had a justice of the peace marriage.
 
 [00:28:37] Art Bell:  
-Didn't ask what you've had. The question is, what under the law is done, and that is the way you would have to address the Hawaiian Supreme Court under the law. Okay. With
+Well, I didn't ask what you've had. The question is, what under the law is done, and that is the way you would have to address the Hawaiian Supreme Court under the law. With-
 
 [00:28:48] Caller 2:  
-Regard, the Hawaiian Supreme Court get their law law from man, or do they get their laws from God? Where did they get most of their laws?
+Okay,
+
+[00:28:49] Art Bell:  
+With regard-
+
+[00:28:49] Caller 2:  
+Does the Hawaiian Supreme Court get their law law from man, or do they get their laws from God? Where did they get most of their laws?
 
 [00:29:01] Art Bell:  
 Well, they interpret laws, ma'am, based on the Hawaiian Constitution or the U.S. Constitution. Okay. So they interpret laws anyway. They're not supposed to make laws. Now, sometimes courts do that, but your point was that it is a religious ceremony, marriage,
@@ -440,13 +446,19 @@ Yes.
 He was mentioning being trashed, and you mentioned the Washington Post. KOMO is where I listen to you. Ken Schram was trashing him right and left, and I called up and talked to him for a minute. He trashes pretty much everything that's paranormal. Or
 
 [00:52:44] Art Bell:  
-No, that's okay. I
+Well, that's okay.
 
 [00:52:45] Caller 7:  
-Don't know.
+I don't know.
 
 [00:52:46] Art Bell:  
-I mean, everybody to their own. No. Personally, I like to just hold an open mind.
+I mean, everybody to their own.
+
+[00:52:47] Caller 7:  
+No.
+
+[00:52:49] Art Bell:  
+Personally, I like to just hold an open mind.
 
 [00:52:52] Caller 7:  
 Yeah, I well, I think we don't know half what's going on. So anyway, keep up the good work.
@@ -940,10 +952,10 @@ So a brother and sister should be allowed to get married.
 A brother and sister, if that is their choice, they should be able to do what they want.
 
 [01:24:37] Caller 16 (John):  
-But you wouldn't allow me to have more than one woman, even though the Mormons, which is another, if you want to go really, you were
+But you wouldn't allow me to have more than one woman, even though the Mormons, which is another, if you want to go religious-
 
 [01:24:44] Caller 15 (Ryan):  
-Talking about a brother and sister engaging in sexual activities, or were you referring to a brother and sister
+You were talking about a brother and sister engaging in sexual activities, or were you referring to a brother and sister
 
 [01:24:53] Art Bell:  
 Marriage?
@@ -2098,13 +2110,7 @@ Like what?
 Like go out and commit some crimes or something.
 
 [02:10:02] Art Bell:  
-Really?
-
-[02:10:03] Caller 25:  
-You know what I
-
-[02:10:04] Art Bell:  
-Think?
+Really? You know what I think?
 
 [02:10:05] Caller 25:  
 What?
@@ -2146,10 +2152,10 @@ Hi. This homosexuality between and marriage, I don't see that as exclusively jus
 Well, in what way greater than a heterosexual union or marriage now benefits society?
 
 [02:11:20] Caller 26 (Tim):  
-Well, for example, I think it's been proven over time that. I
+Well, for example, I think it's been proven over time that-
 
 [02:11:26] Art Bell:  
-Mean, would you have them pay some sort of homosexual tax, special tax?
+I mean, would you have them pay some sort of homosexual tax, special tax?
 
 [02:11:30] Caller 26 (Tim):  
 I think it should benefit society if it's going to be acknowledged by the state.

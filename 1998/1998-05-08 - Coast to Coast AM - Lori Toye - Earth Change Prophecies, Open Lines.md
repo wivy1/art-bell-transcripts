@@ -80,13 +80,13 @@ Oh, that's quite a bit of detail.
 It was extremely detailed, and that that was what was so provocative about it at the time, Art. I mean, that's why we were so amazed was the stunning detail of the map.
 
 [00:09:24] Art Bell:  
-Now, when they first presented this map to you, did they give you, did they tell you anything telepathically or otherwise about what it meant? What, in other words, in a
+Now, when they first presented this map to you, did they give you, did they tell you anything telepathically or otherwise about what it meant? What, in other words-
 
 [00:09:36] Lori Toye:  
-Dream?
+In the dream?
 
 [00:09:37] Art Bell:  
-Yes.
+Yes. Mm-hmm.
 
 [00:09:37] Lori Toye:  
 No, no, it was just a dream where I saw it, and but like as I said before, it was very much like an infusion. It was-it was like spiritual information was being given to me that would later be retrieved.
