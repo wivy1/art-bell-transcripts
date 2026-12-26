@@ -131,7 +131,19 @@ That's right. And playing with these fields, I always was playing with something
 Now, I'm just curious. Before we move on, are you aware that the alleged Philadelphia experiment, which used large electromagnetic fields and rotating RF fields, actually actually has a lot of parallels to what you're talking to me about right now?
 
 [00:06:39] John Hutchison:  
-That's what I discovered in 1982 when Dr. Guy Obolensky suggested I fine tune the frequencies, and I'd start to get the same kind of effects as the Philadelphia experiment. Oddly enough, some of these things actually did happen. We had a whole building disappear in 1987 when I was with. What? I'm not kidding. A whole building. I did not see it myself. With my workers there who worked with Boeing, George Lissakis and Alexander Shereshevsky, from Russia, there, an insurance agent was to come down to insure the laboratory.
+That's what I discovered in 1982 when Dr. Guy Obolensky suggested I fine tune the frequencies, and I'd start to get the same kind of effects as the Philadelphia experiment. Oddly enough, some of these things actually did happen. We had a whole building disappear in 1987 when I was with-
+
+[00:06:59] Art Bell:  
+What?
+
+[00:07:00] John Hutchison:  
+I'm not kidding.
+
+[00:07:01] Art Bell:  
+A whole building?
+
+[00:07:03] John Hutchison:  
+I did not see it myself. With my workers there who worked with Boeing, George Lissakis and Alexander Shereshevsky, from Russia, there, an insurance agent was to come down to insure the laboratory.
 
 [00:07:17] Art Bell:  
 Right.
@@ -140,19 +152,55 @@ Right.
 And basically, he came down and found no building, just an empty lot. So we questioned him about, you know, the surrounding area. What did you see when you came here? The address and everything went over and over and over again, and basically he got very upset and angry, saying you guys are trying to play a practical joke on me. I don't get it, and he just backed off and never came around again. Now, I didn't see this happen, but my friends, of course, told me the story, and other times, of course, on analysis of the eight-millimeter film, the old style film by the Canadian government, they found that some of these metal samples would turn semi-transparent, and you could actually see through them and see the objects underneath them.
 
 [00:08:03] Art Bell:  
-All right, exactly. If you don't mind telling me, if you're willing to tell me exactly what were you applying when those effects began to occur? You were applying electrostatic voltage. You had a Tesla coil operating. Yes,
+All right, exactly. If you don't mind telling me, if you're willing to tell me exactly what were you applying when those effects began to occur? You were applying electrostatic voltage.
+
+[00:08:17] John Hutchison:  
+Mm-hmm.
+
+[00:08:18] Art Bell:  
+You had a Tesla coil operating. Yes?
 
 [00:08:21] John Hutchison:  
-I had about three Tesla coils operating. Three Tesla coils. Three Tesla coils. One at 7.5 in the kilohertz range, and one at 14 megahertz. 14 megahertz. Uh huh. And of course the RF generators at 4.55, and the electrostatic unit generator. This is in the very early days of these kind of experiments, and I also had weak magnetic fields. Okay, wait a minute. Electrostatic at about two million volts, right? Well, that's no, no. The electrostatic unit I had, I had several of them actually. The very first one I started out with was about a half a million volts.
+I had about three Tesla coils operating.
+
+[00:08:24] Art Bell:  
+Three Tesla coils?
+
+[00:08:25] John Hutchison:  
+Three Tesla coils. One at 7.5 in the kilohertz range,
+
+[00:08:30] Art Bell:  
+Uh-huh.
+
+[00:08:30] John Hutchison:  
+And one at 14 megahertz.
+
+[00:08:33] Art Bell:  
+14 megahertz. Uh-huh.
+
+[00:08:36] John Hutchison:  
+And of course the RF generators at 455, and the electrostatic unit generator. This is in the very early days of these kind of experiments, and I also had weak magnetic fields.
+
+[00:08:48] Art Bell:  
+Okay, wait a minute. Electrostatic at about 2 million volts, right?
+
+[00:08:54] John Hutchison:  
+Well, that's- no, no. The electrostatic unit I had, I had several of them actually. The very first one I started out with was about a half a million volts.
 
 [00:09:03] Art Bell:  
-Half million.
+Half million. Okay.
 
 [00:09:04] John Hutchison:  
-Okay. And then as time went on, I always would upgrade the laboratory.
+Mm-hmm. And then as time went on, I always would upgrade the laboratory.
 
 [00:09:10] Art Bell:  
-Of course, but if I've got it right, three Tesla coils, 7.5 kilohertz, 14 megahertz. Now, those would be that's a harmonic, right?
+Of course, but if I've got it right, three Tesla coils,
+
+[00:09:15] John Hutchison:  
+Mm-hmm.
+
+[00:09:15] Art Bell:  
+7.5 kilohertz, 14 megahertz. Now, those would be that's a harmonic, right?
 
 [00:09:21] John Hutchison:  
 Getting in close to harmonic.
@@ -161,7 +209,13 @@ Getting in close to harmonic.
 7.5. Well, close. Yeah, close. I'm sorry, not an exact harmonic. I'm wrong. And what other frequency?
 
 [00:09:30] John Hutchison:  
-Five meg. Five. Five megahertz. Yeah, five megahertz. Now these are very fine, so fine that there's literally no sparks from them.
+Five megs.
+
+[00:09:32] Art Bell:  
+Five- five megahertz?
+
+[00:09:33] John Hutchison:  
+Yeah, five megahertz. Now these are very fine, so fine that there's literally no sparks from them.
 
 [00:09:39] Art Bell:  
 Okay.

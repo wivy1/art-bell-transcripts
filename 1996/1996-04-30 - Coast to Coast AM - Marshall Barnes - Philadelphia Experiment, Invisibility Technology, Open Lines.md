@@ -1576,28 +1576,76 @@ Well, I had a question for you, quickly, and then a little comment about the Fre
 Sure.
 
 [01:44:50] Caller 18 (Anson):  
-First, the question was, my wife says she's heard last night since the Ghost Wolf guy was on. Yes. He mentioned that he had a manuscript and he'd been shopping it, but no one had taken it. Is that what he said?
+First, the question was, my wife says she's heard last night since the Ghost Wolf guy was on?
+
+[01:44:58] Art Bell:  
+Yes.
+
+[01:44:58] Caller 18 (Anson):  
+He mentioned that he had a manuscript and he'd been shopping it, but no one had taken it. Is that what he said?
 
 [01:45:02] Art Bell:  
 Well, he's got a manuscript. I've got it.
 
 [01:45:06] Caller 18 (Anson):  
-Oh, okay.
+Oh, okay. I was gonna-
 
 [01:45:06] Art Bell:  
-And I believe it's in the process of being published. As a matter
+And I believe it's in the process of being published, as a matter of fact.
 
 [01:45:09] Caller 18 (Anson):  
-Of okay. I thought maybe he didn't have a publisher. I own a publishing company. Oh, I see. Well, I wouldn't mind
+Oh, oh, okay. I thought maybe he didn't have a publisher. I own a publishing company.
 
 [01:45:14] Art Bell:  
-Taking opportunity. Opportunity. Yeah, I
+Oh, I see.
+
+[01:45:14] Caller 18 (Anson):  
+So I was thinking, well, I wouldn't mind taking-
+
+[01:45:15] Art Bell:  
+Opportunity! Opportunity!
+
+[01:45:16] Caller 18 (Anson):  
+Yeah!
+
+[01:45:17] Art Bell:  
+I see.
 
 [01:45:17] Caller 18 (Anson):  
-Sleep on anything that's been on the six million listeners. Sure. Anyway, the other thing was that I just heard on our local news that Bo Gritz thinks there's been some misunderstanding, and that he thinks the people in the Free Man compound think that they're going to have some of the charges dropped, and our state prosecutor is saying no way. He said it's a complete misunderstanding. Really?
+Leap on anything that's been on the 6 million listeners.
+
+[01:45:21] Art Bell:  
+Sure.
+
+[01:45:22] Caller 18 (Anson):  
+Anyway, the other thing was that I just heard on our local news that Bo Gritz thinks there's been some misunderstanding, and that he thinks the people in the Free Man compound think that they're going to have some of the charges dropped, and our state prosecutor is saying no way. He said-
+
+[01:45:39] Art Bell:  
+Oh, really?
+
+[01:45:40] Caller 18 (Anson):  
+That's a complete misunderstanding and the state-
 
 [01:45:41] Art Bell:  
-Now, that's the way. Look, I watched CNN at nine o'clock, and the understanding was clearly, publicly, that the all state charges from Montana would be dropped. Now that doesn't mean they wouldn't face federal charges on the check-kiting business.
+Really?
+
+[01:45:42] Caller 18 (Anson):  
+Yeah, our state legislature-
+
+[01:45:43] Art Bell:  
+Now, that's the way. Look, I watched CNN at nine o'clock.
+
+[01:45:48] Caller 18 (Anson):  
+Mm-hmm.
+
+[01:45:48] Art Bell:  
+And the understanding was clearly, publicly, that the all state charges from Montana would be dropped. Now that doesn't mean they wouldn't face federal charges on the-
+
+[01:46:00] Caller 18 (Anson):  
+Right.
+
+[01:46:00] Art Bell:  
+Check-kiting business.
 
 [01:46:01] Caller 18 (Anson):  
 Oh, maybe that's where I'm misunderstanding because they had the, I know they asked if they could see the state legislature.
@@ -3358,19 +3406,19 @@ Just wondering what you think about our President, Mr. Clinton, trying to microm
 Well, he's right. It's the only way it can really be. You can affect the price. It's all supply and demand.
 
 [02:58:39] Caller 48:  
-Well, yeah, I know, but he's talking about selling off what
+Well, yeah, I know, but he's talking about selling off what, 12 million barrels?
 
 [02:58:42] Art Bell:  
-Twelve million barrels. I know he'll do a hell of a lot more to lower the price than any Justice Department investigation is ever going to do. Well,
+I know he'll do a hell of a lot more to lower the price than any Justice Department investigation is ever going to do.
 
 [02:58:50] Caller 48:  
-That's true. That's true. But
+Well, that's true. That's true. But-
 
 [02:58:52] Art Bell:  
-So, my
+It's a joke.
 
 [02:58:53] Caller 48:  
-Point is that I heard yesterday that our country consumes like seventeen million barrels a day.
+My point is that I heard yesterday that our country consumes like 17 million barrels a day.
 
 [02:59:00] Art Bell:  
 Eighteen.

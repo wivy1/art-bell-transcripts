@@ -65,22 +65,46 @@ Right?
 And that the gravity holds it together.
 
 [00:02:18] Art Bell:  
-It is a fusion reaction. Well,
+It is a fusion reaction, right?
 
 [00:02:20] Richard C. Hoagland:  
-That's the standard model, is the fusion reactor. In fact, our data suggests that it could be a lot different than the standard model. But let's go with the standard model for a minute, all right? All right. In this standard model, the sun has been consuming hydrogen for billions of years-five billion plus years-which is a long time. That's five billion orbits of this planet we live
+Well, that's the standard model, is the fusion reactor. In fact, our data suggests that it could be a lot different than the standard model. But let's go with the standard model for a minute, all right?
+
+[00:02:30] Art Bell:  
+All right.
+
+[00:02:31] Richard C. Hoagland:  
+In this standard model, the sun has been consuming hydrogen for billions of years-five billion plus years-which is a long time. That's 5 billion orbits of this planet we live on.
 
 [00:02:45] Art Bell:  
-On.
+Right.
 
 [00:02:45] Richard C. Hoagland:  
-Right. One year being one orbit. All right. Okay. It will last for at least another 5 billion years. Okay. So this is a very natural, normal thing in the immense, enormous history of this star that we are tethered to, called the sun, on which all our life is totally, and I mean totally dependent. In the last 50 years, astronomers, of which I count myself one, because that's my background. This is really kind of, you know, old home for me because I, you know, eat this stuff up, and that's how I got into this field.
+One year being one orbit. All right?
+
+[00:02:47] Art Bell:  
+Okay.
+
+[00:02:48] Richard C. Hoagland:  
+It will last for at least another 5 billion years. Okay. So this is a very natural, normal thing in the immense, enormous history of this star that we are tethered to, called the sun, on which all our life is totally, and I mean totally dependent. In the last 50 years, astronomers, of which I count myself one, because that's my background. This is really kind of, you know, old home for me because I, you know, eat this stuff up, and that's how I got into this field.
 
 [00:03:20] Art Bell:  
 Sure.
 
 [00:03:20] Richard C. Hoagland:  
-I was at the Hayden Planetarium. I was at the Gengras Science Center. I was at the Springfield Museum of Science. This is what I used to do before I got into aliens and ruins and ET artifacts and all that stuff. Right. The sun is not a constant star. It is what would be technically termed a variable star, meaning that its output goes up and down by a little bit. Okay. Now it was several hundred years ago when this was first noticed. Shortly after Galileo discovered there were sunspots, other astronomers coming after him noticed that there was sunspot activity which was quasi regular. That the sun was not blemish free as the church had been teaching, but in fact there were spots in heaven. There were spots on the sun, and you could actually use them to measure how fast the sun rotated. The spots at the equator go around in about 27 days. The spots at about you know 30 or 40 degrees latitude north and south go around in a much slower period, relatively speaking,
+I was at the Hayden Planetarium. I was at the Gengras Science Center. I was at the Springfield Museum of Science. This is what I used to do before I got into aliens and ruins and ET artifacts and all that stuff.
+
+[00:03:33] Art Bell:  
+Right.
+
+[00:03:36] Richard C. Hoagland:  
+The sun is not a constant star. It is what would be technically termed a variable star, meaning that its output goes up and down by a little bit.
+
+[00:03:48] Art Bell:  
+Okay.
+
+[00:03:48] Richard C. Hoagland:  
+Now it was several hundred years ago when this was first noticed. Shortly after Galileo discovered there were sunspots, other astronomers coming after him noticed that there was sunspot activity which was quasi regular. That the sun was not blemish free as the church had been teaching, but in fact there were spots in heaven. There were spots on the sun, and you could actually use them to measure how fast the sun rotated. The spots at the equator go around in about 27 days. The spots at about you know 30 or 40 degrees latitude north and south go around in a much slower period, relatively speaking,
 
 [00:04:30] Art Bell:  
 Makes sense. Around

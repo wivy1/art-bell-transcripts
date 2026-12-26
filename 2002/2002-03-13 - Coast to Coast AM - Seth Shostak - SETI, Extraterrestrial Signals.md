@@ -1439,7 +1439,7 @@ Since you're an astronomer, I've got this story from `abcnews.com` that I would 
 [01:57:08] Seth Shostak:  
 Well, I think that that's a very legitimate result. Mind you, you know it's a little hard because it's very indirect to know exactly what it is that's causing these comets to come to the inner solar system. But this is certainly a reasonable explanation. On the other hand, you know that thing's out 3 trillion miles away. That's the number you gave there. That's that's you know that's far out, man. I mean that's a half a light year away.
 
-[01:57:36] Unknown Speaker 5:  
+[01:57:36] Art Bell:  
 Right.
 
 [01:57:38] Seth Shostak:  
