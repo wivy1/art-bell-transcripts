@@ -434,7 +434,7 @@ Weird.
 Well, and of course that you know was part of, you know, because when you blow ball lightning up to a large scale, then you end up having the same thing as the Earth's magnetic field. It's the same structure, and of course the Earth you know goes through dipole reversals.
 
 [00:35:03] Art Bell:  
-Yes, yes, we're certainly going to get to that. I had a guest on recently who suggested to me that he has measured the Earth's magnetic field, and that in the last 100 or 200 years, if 200 years ago we were at a strength of ten, we're now at about a one point five. And it is his position that our magnetic field is has weakened that far. Is there any indication that is true?
+Yes, yes, we're certainly going to get to that. I had a guest on recently who suggested to me that he has measured the Earth's magnetic field, and that in the last 100 or 200 years, if 200 years ago we were at a strength of ten, we're now at about a 1.5. And it is his position that our magnetic field is has weakened that far. Is there any indication that is true?
 
 [00:35:36] Charles Cagle:  
 I don't. See, I, you know, that puts me in an awkward position. I'd say there's not a word of truth. Okay. I think that they have measured what they believe is a slight decline, but it's at the most a tenth of a percent or so. It's a very small amount, and it they're not even sure that it's an ordinary decline or just a statistical up and down.

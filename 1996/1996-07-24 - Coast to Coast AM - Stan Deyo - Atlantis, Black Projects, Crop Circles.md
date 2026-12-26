@@ -1659,13 +1659,13 @@ Well, I can tell you that I was told that the HAARP project is active.
 All right.
 
 [01:48:47] Stan Deyo:  
-Southern Alaska at sixteen forty seven GMT today, an earthquake four point four.
+Southern Alaska at sixteen forty seven GMT today, an earthquake 4.4.
 
 [01:48:56] Art Bell:  
 Okay.
 
 [01:48:57] Stan Deyo:  
-Andreanof Islands further south of that. Central Alaska one at three point seven. Nothing really major over four point four that I can see at the moment.
+Andreanof Islands further south of that. Central Alaska one at 3.7. Nothing really major over 4.4 that I can see at the moment.
 
 [01:49:05] Art Bell:  
 All right,

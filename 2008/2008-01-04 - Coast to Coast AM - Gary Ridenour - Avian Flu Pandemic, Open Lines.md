@@ -1010,7 +1010,7 @@ And can actually blow a virus 10 or 15 feet.
 Yes, but again, there is a difference between. If you look at AIDS, for example, I believe it is well generally known. It is only spread by bodily fluids, intravenous drug users, that sort of thing. But bodily fluids, right?
 
 [01:27:15] Gary C. Ridenour:  
-It is because the virus has a very, very tight temperature range. Okay, it can only stay very close to ninety eight point six degrees. So if I had AIDS and I licked a glass and handed it to someone else before it got to them, the temperature would already been dropping. The virus would be dead. But when it was transmitted from inside of a human to the inside of another human being, the temperature drop never occurred.
+It is because the virus has a very, very tight temperature range. Okay, it can only stay very close to 98.6 degrees. So if I had AIDS and I licked a glass and handed it to someone else before it got to them, the temperature would already been dropping. The virus would be dead. But when it was transmitted from inside of a human to the inside of another human being, the temperature drop never occurred.
 
 [01:27:46] Art Bell:  
 Okay. Okay. So what about a sneeze, for example? And this particular bird flu, or maybe we ought to talk about the 1918 variety. I'm sure they've done lots of testing on that. How long does it live?

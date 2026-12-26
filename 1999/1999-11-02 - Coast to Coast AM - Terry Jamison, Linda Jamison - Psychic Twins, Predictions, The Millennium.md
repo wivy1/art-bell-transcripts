@@ -2514,7 +2514,7 @@ Yeah.
 All right. Thank you very much. That's all my only advice. If you're dedicated, if you really want to do it, then plow ahead. But know that an awful lot of artists end up starving. Wildcard line, you're on the air. Hi.
 
 [02:18:24] Caller 30:  
-Yeah, that's New Madrid. New Madrid earthquake was, I think, four point three.
+Yeah, that's New Madrid. New Madrid earthquake was, I think, 4.3.
 
 [02:18:30] Art Bell:  
 Oh no, sir. No, sir. It was closer to eight.

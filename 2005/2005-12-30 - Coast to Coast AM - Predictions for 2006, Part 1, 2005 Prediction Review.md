@@ -2023,7 +2023,7 @@ Uh-huh. All right, but a lot of Californians are not.
 I think there's going to be some major damage.
 
 [01:29:35] Art Bell:  
-Got it. All right, number 37 is yours. Thank you very much. Seven point zero or greater in the San Francisco area. It'll be very deep. These will be fault lines not previously discovered. That's also very specific. So we're getting a lot of, gee, very interesting, interesting predictions this year. East of the Rockies, you're on the air. Hi.
+Got it. All right, number 37 is yours. Thank you very much. 7.0 or greater in the San Francisco area. It'll be very deep. These will be fault lines not previously discovered. That's also very specific. So we're getting a lot of, gee, very interesting, interesting predictions this year. East of the Rockies, you're on the air. Hi.
 
 [01:29:58] Caller 38 (Rick):  
 Hey, Art. This is Rick. I'm calling from Nashville, listening on 1510 WLAC.

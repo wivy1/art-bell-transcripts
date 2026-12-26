@@ -1517,7 +1517,7 @@ There's a photograph showing Armstrong and Aldrin saluting the flag.
 Yes.
 
 [01:33:25] Wayne Green:  
-And according to the information with the picture, it was taken the day after they arrived, and or you know so many hours after they arrived. Well, if you calculate where the sun should have been at that time, it should have been at about 12.2 degrees above the horizon. If you measure the shadow for Aldrin, you find that the sun at that time had to be twenty six point twenty six point four degrees above the horizon. If you measure the shadow for Armstrong, the sun had to be at thirty six point nine degrees above the horizon, and the two shadows cross. Why isn't that weird?
+And according to the information with the picture, it was taken the day after they arrived, and or you know so many hours after they arrived. Well, if you calculate where the sun should have been at that time, it should have been at about 12.2 degrees above the horizon. If you measure the shadow for Aldrin, you find that the sun at that time had to be twenty six point twenty six point four degrees above the horizon. If you measure the shadow for Armstrong, the sun had to be at 36.9 degrees above the horizon, and the two shadows cross. Why isn't that weird?
 
 [01:34:06] Art Bell:  
 Yes.

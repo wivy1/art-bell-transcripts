@@ -605,7 +605,7 @@ So you say?
 Well, in their own published data, they took this on October 24, 2002, which was one year after they arrived, exactly one year.
 
 [00:48:32] Art Bell:  
-They probably take it at nineteen point five minutes after the hour in your honor or something, right? So anyway, one year after the satellite went up, they take the photo.
+They probably take it at 19.5 minutes after the hour in your honor or something, right? So anyway, one year after the satellite went up, they take the photo.
 
 [00:48:42] Richard C. Hoagland:  
 Well, the thing that struck me was I was in Roswell the weekend that they actually released this image. They released it around July fourth,

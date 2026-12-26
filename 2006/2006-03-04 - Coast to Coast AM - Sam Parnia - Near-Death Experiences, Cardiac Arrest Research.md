@@ -344,7 +344,7 @@ Oh, and honor. Well, then tell me what what it is you're doing here. What is you
 Thank you for asking.
 
 [00:29:55] Caller 6 (Commander Ashtar):  
-My name is actually Commander Ashtar. A-S-H-T-A-R. I am the commander of the civilization that has been misidentified as the Nephilim for the past six point four million years by the members of the human race. My civilization is actually called the Neverines. We are the Neverines.
+My name is actually Commander Ashtar. A-S-H-T-A-R. I am the commander of the civilization that has been misidentified as the Nephilim for the past 6.4 million years by the members of the human race. My civilization is actually called the Neverines. We are the Neverines.
 
 [00:30:22] Art Bell:  
 Huh?

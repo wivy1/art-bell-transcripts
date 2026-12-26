@@ -4574,7 +4574,7 @@ Well, my dog, I thought he brought home a chupacabra. I was all excited. This th
 Chewed up cobra. All right, thank you. It's Fast Blast, is like everything else, I guess. Once you get it started, you can't get it stopped. East of the Rockies, you're on the air. Hello.
 
 [02:58:30] Caller 187 (Gene):  
-Yes. Hi, Art. I was wondering if you and Major Dames could come up with some kind of a test where we can see-not see, but hear on the radio-that what he says is actually true. Because what he says, I give it a confidence factor of about nine point five out of ten. I mean, when I hear it over the radio, However, I'd like to before I take his his put down $4,500 to take his course. I'd like to make sure that what he is saying is he can actually do.
+Yes. Hi, Art. I was wondering if you and Major Dames could come up with some kind of a test where we can see-not see, but hear on the radio-that what he says is actually true. Because what he says, I give it a confidence factor of about 9.5 out of 10. I mean, when I hear it over the radio, However, I'd like to before I take his his put down $4,500 to take his course. I'd like to make sure that what he is saying is he can actually do.
 
 [02:58:58] Art Bell:  
 Well, I would think that he would be the one that you would want to talk to and require the proof of not not through me. I wouldn't know how to do that. But I'll tell you this: before I plunk down $4,500 for anything, I would do my own investigation. You're darn right.

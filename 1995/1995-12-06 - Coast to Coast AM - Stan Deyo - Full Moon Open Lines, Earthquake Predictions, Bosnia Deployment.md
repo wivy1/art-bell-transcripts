@@ -1249,10 +1249,10 @@ Hello.
 Hello.
 
 [01:43:47] Caller 23:  
-Yes, I have a question. Is like I saw something on one of my email things on that there was an earthquake in Timor. somewhere around December five, and they have one saying like a six point four earthquake or whatever, and that Timor is in the in Indonesia Malaysia area.
+Yes, I have a question. Is like I saw something on one of my email things on that there was an earthquake in Timor. somewhere around December five, and they have one saying like a 6.4 earthquake or whatever, and that Timor is in the in Indonesia Malaysia area.
 
 [01:44:10] Art Bell:  
-You are correct. There was a six point four in Indonesia. That would not-
+You are correct. There was a 6.4 in Indonesia. That would not-
 
 [01:44:15] Caller 23:  
 Yeah, but is that the only one that there was, or was there another one with it?

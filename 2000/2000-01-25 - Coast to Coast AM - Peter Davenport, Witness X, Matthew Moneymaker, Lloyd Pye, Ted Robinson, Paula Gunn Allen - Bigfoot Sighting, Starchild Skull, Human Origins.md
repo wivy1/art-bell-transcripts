@@ -551,7 +551,7 @@ That's also another frequent question, and it's one that we address this way. Th
 How many of them, percentage-wise, don't fall in those categories? How many of them fall into the "oh, god, this looks like the real thing" category?
 
 [00:38:38] Matthew Moneymaker:  
-About ninety-nine point nine nine percent of them fall into the category of not of having no interdimensional characteristics and have much more of just a biological entity.
+About 99.99% of them fall into the category of not of having no interdimensional characteristics and have much more of just a biological entity.
 
 [00:38:51] Art Bell:  
 All right, all right. That answers the question, Peter.

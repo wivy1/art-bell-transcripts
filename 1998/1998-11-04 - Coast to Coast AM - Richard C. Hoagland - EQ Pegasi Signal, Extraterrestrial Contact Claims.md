@@ -1200,7 +1200,7 @@ What it says is orbit around the star of type solar, 51 Peg.
 Oh no, that's 51 Pegasus. That has nothing to do with EQ. That's the star system that the guys in San Francisco found by Doppler data several years ago. Had a Jovian-type, a Jupiter-sized planet orbiting in a very weird elliptical orbit. That's nearby in the sky, but it's not nearby physically.
 
 [01:11:05] Caller 1:  
-Well, they go on to say they talk about the spectrograph analysis and the graphic that they have is very similar to the one on your page, and it talks about the large object having an orbit of four point two two nine three days.
+Well, they go on to say they talk about the spectrograph analysis and the graphic that they have is very similar to the one on your page, and it talks about the large object having an orbit of 4.2293 days.
 
 [01:11:28] Richard C. Hoagland:  
 Yeah, this is the 51 Pegasus story, which is old news. Has nothing to do with EQ Pegasi, which is a separate star system.

@@ -434,7 +434,7 @@ Yeah, it's quite surprising to look in there and see oh, seismic windows, and th
 Right.
 
 [00:27:31] Jim Berkland:  
-But then in June, on June 2nd, we had an 8.3 foot range, and it gradually declined from that. And on that day, we had a 7.0 magnitude quake in the Mid-Atlantic Ridge. We hadn't had a major quake-a seven or better-since April. All of May, we didn't get a seven, and then we got that one on the second, and on the ninth, a seven point seven in Adak, and the tenth, seven point two in Adak, eleventh, seven point two in the Philippine Samar Island, and on the seventeenth, a seven point five or eight by one reading in the Flores Sea. Well, that was five major quakes in one month.
+But then in June, on June 2nd, we had an 8.3 foot range, and it gradually declined from that. And on that day, we had a 7.0 magnitude quake in the Mid-Atlantic Ridge. We hadn't had a major quake-a seven or better-since April. All of May, we didn't get a seven, and then we got that one on the second, and on the ninth, a 7.7 in Adak, and the tenth, 7.2 in Adak, eleventh, 7.2 in the Philippine Samar Island, and on the seventeenth, a seven point five or eight by one reading in the Flores Sea. Well, that was five major quakes in one month.
 
 [00:28:04] Art Bell:  
 Yeah, I've been watching these. And it averages
@@ -3149,7 +3149,7 @@ I was awakened with a one point nine. I put an ad in the paper, and everyone tha
 Ah, so we but at beginning what at about three or so.
 
 [03:08:07] Jim Berkland:  
-Well, when it gets about three point five, you're pretty sure it's a quake. When it's five, you have no doubt. I had immediate call after the five point one hit Seattle from Laura Lee. You know about Laura Lee?
+Well, when it gets about 3.5, you're pretty sure it's a quake. When it's five, you have no doubt. I had immediate call after the 5.1 hit Seattle from Laura Lee. You know about Laura Lee?
 
 [03:08:21] Art Bell:  
 Oh, sure.

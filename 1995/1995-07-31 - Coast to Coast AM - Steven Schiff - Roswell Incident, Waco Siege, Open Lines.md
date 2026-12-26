@@ -1850,7 +1850,7 @@ That's right.
 When did that occur?
 
 [02:23:21] Art Bell:  
-Well, I don't have the exact time here. It was, let me see, it was the latest. It was either Peru or Ecuador, and it was seven point eight, I believe, Chile or Ecuador, seven point eight. It was within the last 24 hours.
+Well, I don't have the exact time here. It was, let me see, it was the latest. It was either Peru or Ecuador, and it was 7.8, I believe, Chile or Ecuador, 7.8. It was within the last 24 hours.
 
 [02:23:39] Caller 17:  
 And you're not sure exactly where.

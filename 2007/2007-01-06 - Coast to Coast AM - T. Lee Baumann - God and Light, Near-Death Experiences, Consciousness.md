@@ -785,7 +785,7 @@ And what Schroeder came to synthesize was the fact that with that being the case
 May I ask this? Were his universal days linear? Were they linear, or were they not linear? In other words, was each day of a was it of a specific time, or were there differing spans of what we would call time for each one of these days?
 
 [01:22:49] T. Lee Baumann:  
-Yes, excellent question. They were not linear. In fact, they're. It's like the reverse of exponential. The first day is eight, consists of eight billion years, and then the next day is four billion. The next day is two, and it keeps being cut in half. And by day six, when you add them all up, it comes to fifteen point Seven five billion years, which you know just fits precisely.
+Yes, excellent question. They were not linear. In fact, they're. It's like the reverse of exponential. The first day is eight, consists of eight billion years, and then the next day is four billion. The next day is two, and it keeps being cut in half. And by day six, when you add them all up, it comes to 15.75 billion years, which you know just fits precisely.
 
 [01:23:21] Art Bell:  
 Well, it does for now. If they find another pulsar, it could get all thrown.

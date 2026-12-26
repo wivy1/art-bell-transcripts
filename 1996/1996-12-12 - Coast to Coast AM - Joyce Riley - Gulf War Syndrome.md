@@ -2519,7 +2519,7 @@ It just makes you wonder where we're heading.
 No, no. I think I know. Thank you very much for the call. I think I know. Wildcard line, you're on the air. Hello.
 
 [03:22:23] Caller 45:  
-Hi, Art. Is it just blind coincidence, or is it Mount Sorat, and then a earthquake in Mendon, Nevada, four point six, and then the earthquake between Australia and South America?
+Hi, Art. Is it just blind coincidence, or is it Mount Sorat, and then a earthquake in Mendon, Nevada, 4.6, and then the earthquake between Australia and South America?
 
 [03:22:35] Art Bell:  
 Well, if you were Mother Earth right now, wouldn't you be throwing up?
