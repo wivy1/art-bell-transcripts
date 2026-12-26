@@ -195,7 +195,7 @@ Well, it is the most popular operating environment, and so many companies and in
 [00:20:53] Art Bell:  
 That's a careful statement. I've heard one. All right, Brian. We're at the bottom of the hour. I've got one other item I want to ask you about before opening the lines, and that's about artificial intelligence and when we might see some real artificial intelligence. Anyway, stay right where you are, Brian. Brian Hammerstein, formerly of Microsoft, and here to talk to us about computers. So if you have a question, if you're interested in this subject, pick up a telephone and join us. I'm Art Bell. The program is called Coast to Coast AM. Computers on your mind. Now's the time.
 
-[00:21:54] Ross Mitchell:  
+[00:21:54] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Net.
 
 [00:22:22] Art Bell:  
@@ -367,7 +367,13 @@ Yes,
 That is an address that goes out of America Online somewhere else, and in that traveling, that is where the security could be breached by someone who is very skillful in the ins and outs of the national internet work.
 
 [00:33:19] Art Bell:  
-All right, back to the line. First time callers, area 702-727-1222. Two on the toll-free line. You're on the air with Brian Hammerstein. Hi.
+All right, back to the line-
+
+[00:33:21] Unknown Speaker 1 (recording):  
+First-time callers, area 702-727-1222.
+
+[00:33:26] Art Bell:  
+Two. On the toll-free line. You're on the air with Brian Hammerstein. Hi.
 
 [00:33:33] Caller 3:  
 Hello. Yes, I was calling to find out the eight hundred number you'd given earlier on the independent contractors for the modems. I didn't catch that.
@@ -418,7 +424,13 @@ Ah.
 There are a number of organizations that broker used computers, and it might be that this gentleman could get a really good price-not on a power PC because they're new, but one of the older Macintosh models that would still, I think, serve his needs quite well. And if you look in the back of Macintosh or PC magazines, they often list these used computer brokers.
 
 [00:35:52] Art Bell:  
-Good idea. Call the wildcard lines area 702-727-1295. Okay. Onward on the first-time caller line. You're on the air with Brian Hammerstein. Hi.
+Good idea.
+
+[00:35:54] Unknown Speaker 1 (recording):  
+Call the wildcard lines area 702-727-1295.
+
+[00:35:59] Art Bell:  
+Okay. Onward on the first-time caller line. You're on the air with Brian Hammerstein. Hi.
 
 [00:36:04] Caller 5:  
 Hi, this Art.
@@ -681,7 +693,7 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radi
 [00:46:50] Art Bell:  
 Good morning.
 
-[00:46:50] Ross Mitchell:  
+[00:46:50] Ross Mitchell (recording):  
 Now, once again, here's Art.
 
 [00:46:52] Art Bell:  
@@ -1861,7 +1873,7 @@ Well, then we might as well burn the Constitution. I mean, that's the end of the
 [01:44:51] Art Bell:  
 Well, I'll tell you, sir. I interviewed. Thank you very much for the call. I interviewed Judge Bork, somebody I respect, very conservative jurist. It was his view the Second Amendment is a states' rights issue. Now you think about that a little bit. A states' rights issue. In other words, states could say, Uh huh, no guns, not here.
 
-[01:45:15] Ross Mitchell (recording):  
+[01:45:40] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:45:47] Art Bell:  
@@ -2739,13 +2751,31 @@ Well, you know what's going to happen. They're all going to be gone. Later today
 
 I hope not, but the now see the administration yesterday was kind of generating a bit of spin control, I think, and they're saying why, you know, momentum is on our side, the big M, right? Maybe it's not. That's something they say they still may not have the votes. I think there were they had to get about 15 votes, didn't they? Wonder how many bridges and dams are going to be given away to get this one through at the last minute.
 
-Hi there, on our toll-free line, you're on the air. Hello. Hello. Hey.
+Hi there, on our toll-free line, you're on the air.
+
+[02:23:02] Caller 35 (Derek):  
+Hello.
+
+[02:23:03] Art Bell:  
+Hello.
 
 [02:23:05] Caller 35 (Derek):  
-Hey. Who's this?
+Hey.
+
+[02:23:05] Art Bell:  
+Hey.
+
+[02:23:06] Caller 35 (Derek):  
+Who's this?
 
 [02:23:07] Art Bell:  
-Well, first-time callers call area 702-727-1222. Rick, Let's let's start all over again. We don't what we don't do here is give last names on the air, so we're just going to call you Derek if that'll be all right.
+Well-
+
+[02:23:08] Unknown Speaker 1 (recording):  
+First-time callers call area 702-727-1222.
+
+[02:23:14] Art Bell:  
+Rick, let's let's start all over again. We don't what we don't do here is give last names on the air, so we're just going to call you Derek if that'll be all right.
 
 [02:23:23] Caller 35 (Derek):  
 Okay, that's cool.
@@ -2818,7 +2848,7 @@ A short jail term would probably do it. They'd never do it again.
 Interesting. I've never heard that proposed before. All right. Thank you very much. No returning to the scene of the original crime. Presumption being you're going to commit another. Actually, that has some merit. I don't know about 1,000 miles, but it may have some merit. People tend to repeat crimes in roughly the same places. We'll be back.
 
 [02:26:27] Ross Mitchell (recording):  
-Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:26:54] Art Bell:  
 It certainly is, and I'll tell you what I'm going to do. I'm going to give a good half hour of nothing but calls on our toll-free line to people listening to KPNW in Eugene, Oregon, celebrating their reacquisition of the show. And indeed, the show went early. They began it at 11 o'clock. Then it was ending at two, and they were doing rush replays. And now they've extended it to five.
