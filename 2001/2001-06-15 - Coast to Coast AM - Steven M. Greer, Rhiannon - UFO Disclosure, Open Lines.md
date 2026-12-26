@@ -2678,7 +2678,7 @@ What's the difference between electronic mail and paper mail?
 She explained that there is a difference.
 
 [03:09:25] Caller 29 (Rick):  
-I mean, you know, I'm saying if you if you've got your name and address and phone number and everything on there, and if the government
+I mean, you know, I'm saying if you've got your name and address and phone number and everything on there, and if the government
 
 [03:09:31] Art Bell:  
 The difference is they know you're a constituent. Email is kind of you know who knows where it came from. Right. Anybody can mask any anything and make it seem like it came from somebody else, and you know, so yeah. But a letter, signed, constituents' address-that is a little bit of a different story. It really is.

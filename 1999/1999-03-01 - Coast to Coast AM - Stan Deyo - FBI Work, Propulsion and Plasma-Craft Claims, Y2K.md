@@ -729,7 +729,7 @@ And one of the things they try to do is turn you against each other and your gov
 That's correct. Yes.
 
 [01:32:50] Stan Deyo:  
-Yeah, we could lose all of America except for the industrial and economic and all the wonderful things America does. Nobody'd miss them. You know, the resources it's spread out. So we're not that important as far as numbers. Certainly as far as technology and things we do in policing the world, we are. But you know, I try to get people to look globally at these things when they start saying, "Oh, they're doing this or that to Americans because of this." And let's think alternately. Let's see if there's another answer because I don't think we've got the right one yet when we when we're picking on the government. As much as I hate to say it, but I don't think so.
+Yeah, we could lose all of America except for the industrial and economic and all the wonderful things America does. Nobody'd miss them. You know, the resources it's spread out. So we're not that important as far as numbers. Certainly as far as technology and things we do in policing the world, we are. But you know, I try to get people to look globally at these things when they start saying, "Oh, they're doing this or that to Americans because of this." And let's think alternately. Let's see if there's another answer because I don't think we've got the right one yet when we're picking on the government. As much as I hate to say it, but I don't think so.
 
 [01:33:23] Art Bell:  
 All right, we have covered an awful lot of ground here, Stan, and I've covered it with you. What I would like to do is to turn you over to my audience and let them ask you some questions, if that would be all right.

@@ -1967,7 +1967,7 @@ I've heard it said that remote viewing...
 You're not talking about bar hopping, right?
 
 [02:57:18] Lyn Buchanan:  
-Oh no. As far as you know, the disciplines for parapsychology. If you, if you're trying to learn remote viewing in order to get in touch with the universe or your higher self, it's sort of like joining the Marines to learn how to fold your clothes. It's extremely disciplined, and there are easier and sometimes even quicker ways to ways to do it.
+Oh no. As far as you know, the disciplines for parapsychology. If you're trying to learn remote viewing in order to get in touch with the universe or your higher self, it's sort of like joining the Marines to learn how to fold your clothes. It's extremely disciplined, and there are easier and sometimes even quicker ways to ways to do it.
 
 [02:57:49] Art Bell:  
 Uh huh. All right, and I want to tell everybody once again that on my website www.artbell.com there are now a multitude in the guest area a multitude of links to the various remote viewing sites that have been mentioned tonight. So back now to the phones we go, and the first-time caller li-

@@ -1877,7 +1877,7 @@ That's interesting because they've surveyed doctors on everything else under the
 Mm-hmm.
 
 [02:22:43] Art Bell:  
-I'm surprised they would not have asked physicians. And I, and I'm curious, Doctor Long, what you think the results of such a comprehensive survey of American physicians would be? What do you think the results would be?
+I'm surprised they would not have asked physicians. And I'm curious, Doctor Long, what you think the results of such a comprehensive survey of American physicians would be? What do you think the results would be?
 
 [02:22:59] Jeffrey Long:  
 Well, I would extrapolate from Tricia's comments working with hospice workers, and hospice is a healthcare mechanism whereby we care for the terminally ill patients. Right. So the greater the exposure to people that are actually dying and are near that time when they're going to die, the greater is their belief of a survival of the spirit beyond death. I think we doctors, in some way, are blessed with whatever our specialty is that we generally have exposure to people because they're unhealthy because they need a physician's services. That some significant percentage of them are going to be facing death, and I think I would suspect that a survey would show, you know, somewhat like the hospice workers, that there would be a higher than normal belief in the survival of the spirit beyond the death.

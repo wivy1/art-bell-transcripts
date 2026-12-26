@@ -1864,7 +1864,7 @@ You don't know? Well, I can't take much more. I got a fax from somebody earlier 
 Amazing thing about that Cunanan case. Good morning, Art. This fact: 30 hours after he actually was found, or whatever, they're still continuing to run as the lead story at the top of every hour. I know it.
 
 [02:30:54] Art Bell:  
-I know something. There's something going on here that I that I'm not sure of yet.
+I know something. There's something going on here that I'm not sure of yet.
 
 [02:31:01] Caller 23:  
 Media really did not want the story to end this way. I don't believe.

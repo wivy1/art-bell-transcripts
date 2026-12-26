@@ -1969,7 +1969,7 @@ Well, even before we got into that, if you took everything that you read from th
 Yes.
 
 [01:31:32] Robert A.M. Stephens:  
-And if he is who he says he is, and he has presented that to you and Richard and so forth, I concur. I concur over period of say, 10 years Navy and 20 years NASA or so. And I and I'm saying this from the standpoint I've never been involved with this. I've never. So I'm saying this from the standpoint of involvement, not through intent. Whereas, like for instance, Richard through intent, he's interested in this particular field. So he that's by intent. For me, I my intent had nothing to do with this. So it was by involvement by association. I would have to say that what you have read there, regardless of who the individual is, but let's say that that's a legitimate individual.
+And if he is who he says he is, and he has presented that to you and Richard and so forth, I concur. I concur over period of say, 10 years Navy and 20 years NASA or so. And I'm saying this from the standpoint I've never been involved with this. I've never. So I'm saying this from the standpoint of involvement, not through intent. Whereas, like for instance, Richard through intent, he's interested in this particular field. So he that's by intent. For me, I my intent had nothing to do with this. So it was by involvement by association. I would have to say that what you have read there, regardless of who the individual is, but let's say that that's a legitimate individual.
 
 [01:32:11] Art Bell:  
 It is

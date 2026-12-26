@@ -1118,7 +1118,7 @@ Second question.
 Yes. Do you think remote viewing may aid someone in the art of healing?
 
 [02:15:59] Edward A. Dames:  
-Well, I use it for myself and my students use, and we've saved many lives by diagnosing illnesses, intractable illnesses that some of the best doctors on the planet, who have been my students, could not diagnose. So I think indirectly or directly, the answer to that is yes. In terms of healing, not a knowledge. Remember, this is an information collection skill. So if you know what's wrong, then you then you're able to heal it if you've got the will to do so.
+Well, I use it for myself and my students use, and we've saved many lives by diagnosing illnesses, intractable illnesses that some of the best doctors on the planet, who have been my students, could not diagnose. So I think indirectly or directly, the answer to that is yes. In terms of healing, not a knowledge. Remember, this is an information collection skill. So if you know what's wrong, then you're able to heal it if you've got the will to do so.
 
 [02:16:29] Art Bell:  
 All right. East of the Rockies. It's Christie from Waco, Texas.

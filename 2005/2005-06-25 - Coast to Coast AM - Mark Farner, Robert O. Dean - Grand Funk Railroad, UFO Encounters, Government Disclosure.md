@@ -1733,7 +1733,7 @@ Yeah, I purposely wanted to visit some of the places that Ingo Swann told me abo
 Have you?
 
 [01:40:35] Robert O. Dean:  
-Yes. And as I told you earlier, when you, when you're present, that I call it a soul travel. When you get into their presence, they sense that you're there. I'm not sure how, but they do. They sense that you're there, and they want to know who you are and what you're doing, nosing around in their -
+Yes. And as I told you earlier, when you're present, that I call it a soul travel. When you get into their presence, they sense that you're there. I'm not sure how, but they do. They sense that you're there, and they want to know who you are and what you're doing, nosing around in their -
 
 [01:40:59] Art Bell:  
 In their world.

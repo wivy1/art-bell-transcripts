@@ -993,7 +993,7 @@ Yeah, Carl Sagan and others talked about the possibility that an adolescent huma
 I'd be willing to bet you money, Doctor, that we already have weapons in space.
 
 [01:44:04] R. Leo Sprinkle:  
-Yeah, yeah. And I, and I'm hoping that those who are dealing this will get the same kind of feeling that the astronauts do when they go into space. that they see, look back and see the wonder of the planet, and saying, you know, are we just about to destroy other beautiful planets? Ingo Swann in his book Penetration describes the seeing structures on the moon, and others have talked about structures on Mars. I suspect that there's a huge community, and I'm hoping that we'll become eligible for joining that community formally. And that's why I'm a health nut. I keep in shape. I want to be around to see if formal recognition, public announcement, actually occurs.
+Yeah, yeah. And I'm hoping that those who are dealing this will get the same kind of feeling that the astronauts do when they go into space. that they see, look back and see the wonder of the planet, and saying, you know, are we just about to destroy other beautiful planets? Ingo Swann in his book Penetration describes the seeing structures on the moon, and others have talked about structures on Mars. I suspect that there's a huge community, and I'm hoping that we'll become eligible for joining that community formally. And that's why I'm a health nut. I keep in shape. I want to be around to see if formal recognition, public announcement, actually occurs.
 
 [01:44:52] Art Bell:  
 That's as good a reason to try and stick around as any. All right, wild card line. You're on the air with Professor Sprinkle, good morning to you. Hello.

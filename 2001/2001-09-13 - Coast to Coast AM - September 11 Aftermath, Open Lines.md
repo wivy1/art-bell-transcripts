@@ -815,7 +815,7 @@ Well, I know one reason why we can't or won't do that today.
 Yeah, that's not quite the same situation we're facing today.
 
 [00:56:38] Caller 17:  
-If you if you've heard or listened, the first reason they'll tell you is because if you take like Afghanistan, well, you'd be blowing up a bunch of holy sites, and they go, "Well, you can't replace that." You know what I mean? So even if you considered dropping another nuclear weapon over there and try to wipe out that terrorism, they wouldn't let you do it.
+If you've heard or listened, the first reason they'll tell you is because if you take like Afghanistan, well, you'd be blowing up a bunch of holy sites, and they go, "Well, you can't replace that." You know what I mean? So even if you considered dropping another nuclear weapon over there and try to wipe out that terrorism, they wouldn't let you do it.
 
 [00:57:01] Art Bell:  
 Let me just say this to you: If we were faced with the same decision today, and we were going to have to invade a country where, in all likelihood, we would lose a million men, I would not hesitate for one second to make the same decision and drop that bomb to end whatever conflict had brought that kind of choice on. But we're not faced with that.

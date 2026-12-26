@@ -2212,7 +2212,7 @@ And don't let other people tell you to fear it. Because see some people say well
 I've got a fax here from a reverend who says he's not at all disturbed by what you're discussing, and that those of a religious nature ought not to be. Right. But a lot of the flock are, aren't they? They're terrified of this. They feel it is of the devil. It is of the darkness. It's not. Why I can't believe that it would be. I can't believe that if we do have a soul and I do believe we have one, that there's anything wrong with examining it, with trying to get in touch with it, or traveling with it. I mean, what's what can be so dark and bad about that?
 
 [03:18:49] Albert Taylor:  
-Well, you know, the thing that we're talking about here, Art, is fear, and that and that's really all it is. I had a reverend back in the Bible Belt say about. He said, "Albert Taylor must have been possessed by demons to have written this book." I was shocked. I didn't realize that people still did that in the nineties. But my only response to that was, "I could respect that a lot more if at least he'd read my book." You know, this doesn't threaten anybody's religion because in all religions it talks about that we are spirit, that we are sparks of God.
+Well, you know, the thing that we're talking about here, Art, is fear, and that's really all it is. I had a reverend back in the Bible Belt say about. He said, "Albert Taylor must have been possessed by demons to have written this book." I was shocked. I didn't realize that people still did that in the nineties. But my only response to that was, "I could respect that a lot more if at least he'd read my book." You know, this doesn't threaten anybody's religion because in all religions it talks about that we are spirit, that we are sparks of God.
 
 [03:19:21] Art Bell:  
 Yes.
@@ -2677,7 +2677,7 @@ The only thing I can say is that try some of the techniques I put in my book. Yo
 The world is full of that.
 
 [03:48:48] Albert Taylor:  
-Yeah, it's going to go on. But you, but you're having something that your little girl is having. I think it's wonderful. Support it. Be open to her and let her explore her own being because that's what she's doing.
+Yeah, it's going to go on. But you're having something that your little girl is having. I think it's wonderful. Support it. Be open to her and let her explore her own being because that's what she's doing.
 
 [03:49:00] Art Bell:  
 All right, we're almost out of time, Al. But maybe one more wild card line. You're on the air with Al Taylor. Hi.

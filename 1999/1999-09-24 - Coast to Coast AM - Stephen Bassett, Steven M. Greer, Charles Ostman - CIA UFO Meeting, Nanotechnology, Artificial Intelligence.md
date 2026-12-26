@@ -1122,7 +1122,7 @@ Very much so. This is God on demand.
 God on demand.
 
 [01:57:22] Charles Ostman:  
-And I'm not saying it's good or bad. I'm just saying this is what is. And I and I'm only here to inform. I'm not here to defend or support or negate. There's lots of companies out there that have billions and billions, as the saying would go, of dollars riding on the ability to transform, if you will, a specific geographical region to maximize the biomass yield of a particular, not one plant or animal, but a whole collection of crops.
+And I'm not saying it's good or bad. I'm just saying this is what is. And I'm only here to inform. I'm not here to defend or support or negate. There's lots of companies out there that have billions and billions, as the saying would go, of dollars riding on the ability to transform, if you will, a specific geographical region to maximize the biomass yield of a particular, not one plant or animal, but a whole collection of crops.
 
 [01:57:49] Art Bell:  
 I'm sorry. The what fields?

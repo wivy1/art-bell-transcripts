@@ -1246,7 +1246,7 @@ Well, I think one of the things before I answer the question, we need to point o
 Well, they are a publicly funded agency. NASA is, and and so they do. When they begin to get enough faxes and enough feedback, they begin to care.
 
 [01:46:50] Kevin Randle:  
-And that and that's the point. We can force them to respond to us by keeping the pressure up. There seems as much documentation on the Bentwaters as there is Roswell.
+And that's the point. We can force them to respond to us by keeping the pressure up. There seems as much documentation on the Bentwaters as there is Roswell.
 
 [01:47:01] Art Bell:  
 All right, let's ask them.

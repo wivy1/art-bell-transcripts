@@ -937,7 +937,7 @@ It would be easier for us to be tolerant if you didn't have to say things like C
 Well, that would be at a very extreme moment of stress.
 
 [01:22:06] Caller 11 (Joe):  
-Well, that's why I preceded that with a statement that I made. The other thing that I that I'd like to say, maybe it's just my misunderstanding, but I'm unclear as to exactly what this ancient family that you continue to refer to as the family actually is, according to your belief and your research.
+Well, that's why I preceded that with a statement that I made. The other thing that I'd like to say, maybe it's just my misunderstanding, but I'm unclear as to exactly what this ancient family that you continue to refer to as the family actually is, according to your belief and your research.
 
 [01:22:29] Art Bell:  
 Right. In a nutshell, that family which believes it is descendant from Christ. But

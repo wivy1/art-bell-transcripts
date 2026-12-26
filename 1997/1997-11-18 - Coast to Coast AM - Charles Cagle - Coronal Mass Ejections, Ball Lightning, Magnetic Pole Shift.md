@@ -164,7 +164,7 @@ Yes.
 How in the hell can it be sustained? What I may be asking questions you don't yet have answers to. So when I do, just pipe up. But what could sustain it for that period of time?
 
 [00:16:24] Charles Cagle:  
-Well, ball lightning is a, you know, what I think the unique characteristics of what ball lightning is is it has two current modes. In other words, there's a current mode where the current flows around the ring, and that's called a toroidal current mode. And then there is another current mode, which when the current is very strong around the ring, then at every point across of the ring is an anti-parallel current. You know, in other words, if you if you're standing at point A on the ring, and then you look across, and there's point B on the other side of the ring.
+Well, ball lightning is a, you know, what I think the unique characteristics of what ball lightning is is it has two current modes. In other words, there's a current mode where the current flows around the ring, and that's called a toroidal current mode. And then there is another current mode, which when the current is very strong around the ring, then at every point across of the ring is an anti-parallel current. You know, in other words, if you're standing at point A on the ring, and then you look across, and there's point B on the other side of the ring.
 
 [00:16:58] Art Bell:  
 Yes.

@@ -740,7 +740,7 @@ I see. So proceed with caution. Is that a fair statement?
 Yes. And and suppose I
 
 [01:01:11] Art Bell:  
-Suppose I were to tell you, I think that I believe you, that this can be done, but that I don't particularly want to talk to the dead. I have enough trouble with the living, frankly, and I and I'm not so sure that I actually want to talk to the dead, although I have a, I'm driven to try and understand if it's real or not, like everybody is, and so that might drive me to it, but I'm not compelled to talk to the dead.
+Suppose I were to tell you, I think that I believe you, that this can be done, but that I don't particularly want to talk to the dead. I have enough trouble with the living, frankly, and I'm not so sure that I actually want to talk to the dead, although I have a, I'm driven to try and understand if it's real or not, like everybody is, and so that might drive me to it, but I'm not compelled to talk to the dead.
 
 [01:01:45] Bruce Moen:  
 Yes, and if those were your feelings, I certainly wouldn't push the issue, because it may be that see our thoughts are things within these non-physical realities like our afterlife, and someone who holds beliefs that there are demons out there waiting for me may encounter them, and that can cause some serious difficulty, even if they're only imagined demons, and so I certainly wouldn't push it.

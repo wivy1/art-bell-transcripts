@@ -895,7 +895,7 @@ Everybody will hold up the Constitution and say, "By God, we're going to go out 
 [00:52:40] Douglas Palaschak:  
 My answer to that is, you have to keep in mind. Timothy McVeigh didn't come to me and say, "Should I blow up this building?" Had he, I would have said, "Oh, definitely not." Jeez, that's ridiculous.
 
-But what's done is done, and I'm saying maybe we ought to stop it now that each side has got a shot in, so to speak, and put this thing to rest. But as far as revolution, good God, no, nobody wants a revolution, and I, and I'm 100 convinced it's not going to get anything close to that. This is going to die down with time.
+But what's done is done, and I'm saying maybe we ought to stop it now that each side has got a shot in, so to speak, and put this thing to rest. But as far as revolution, good God, no, nobody wants a revolution, and I'm 100 convinced it's not going to get anything close to that. This is going to die down with time.
 
 [00:53:10] Art Bell:  
 Well, you're calling him a prisoner of war.

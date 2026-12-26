@@ -1117,7 +1117,7 @@ In other words, almost like it was made in a mold or something.
 Yeah, it was perfect. There was the relationship of the size of the lights to, you know, how it was. Everything just fit. That was impressive.
 
 [02:01:19] Mark:  
-It was awesome. I don't know how to explain it. What I know for sure is this thing was a craft. I mean, it was really there. This wasn't something. I'm not exaggerating when I when I'm saying I could shot it with a pistol, this was point blank.
+It was awesome. I don't know how to explain it. What I know for sure is this thing was a craft. I mean, it was really there. This wasn't something. I'm not exaggerating when I'm saying I could shot it with a pistol, this was point blank.
 
 [02:01:31] Art Bell:  
 Probably would have been a poor idea.

@@ -3723,7 +3723,7 @@ Well, you know, well, well, you're actually less than a conservative because you
 I'm a conservative Democrat.
 
 [03:03:52] Caller 51 (Charlie):  
-Yeah, you're a, yeah. Well, we can call you what it. What I call you a turncoat. But anyway, all I, all I'm saying is that analyze the Second Amendment. You will see that it is purely, purely about states, states' rights. James Madison was very afraid of the federal government coming in and telling certain states that they couldn't have their own militia. That was one of the causative factors, by the way, of the Civil War. But listen, again, you don't know anything about history or the Second Amendment, so you don't know anything about that.
+Yeah, you're a, yeah. Well, we can call you what it. What I call you a turncoat. But anyway, all I'm saying is that analyze the Second Amendment. You will see that it is purely, purely about states, states' rights. James Madison was very afraid of the federal government coming in and telling certain states that they couldn't have their own militia. That was one of the causative factors, by the way, of the Civil War. But listen, again, you don't know anything about history or the Second Amendment, so you don't know anything about that.
 
 [03:04:21] Caller 50 (Doctor Democrat):  
 Hey, if we're going to do something about crime, and I think most people in this country would like to see crime go down. Now, why don't we come up with some, tough penalties for people who.

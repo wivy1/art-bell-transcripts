@@ -933,7 +933,7 @@ Okay.
 And so if there's a link to your page, then I think you'll get a lot more people on it because that's an awfully long internet address.
 
 [01:06:21] Krsanna Duran:  
-Yeah, we can get it. We can get a link put in, but I want to say that my whole goal in this, in what I in what I've done in my research, is to take it out of the area of specialists and put it into the hands of ordinary people who can use it every day.
+Yeah, we can get it. We can get a link put in, but I want to say that my whole goal in this, in what I've done in my research, is to take it out of the area of specialists and put it into the hands of ordinary people who can use it every day.
 
 [01:06:38] Art Bell:  
 Sure.

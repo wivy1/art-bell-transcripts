@@ -815,7 +815,7 @@ Let's say somebody's in jail in Peru.
 Okay.
 
 [01:00:12] Art Bell:  
-And I don't care whether it's a righteous bust or a non-righteous bust. Now, by the way, do you care? In other words, if they if they're kidnapped by some corrupt person or they went down there and they hit,
+And I don't care whether it's a righteous bust or a non-righteous bust. Now, by the way, do you care? In other words, if they're kidnapped by some corrupt person or they went down there and they hit,
 
 [01:00:24] Gabriel:  
 I'll tell you what.
@@ -1262,7 +1262,7 @@ In this particular country?
 Yeah.
 
 [01:18:20] Gabriel:  
-Okay. There are two sorts of organizations. You're dealing with a corporate sort of entity, and then you're dealing with a clandestine entity. I'm more on the clandestine side. I don't like to publicize myself, but there are groups out there, and I'm not going to say those names because obviously that obviously that's my competition.
+Okay. There are two sorts of organizations. You're dealing with a corporate sort of entity, and then you're dealing with a clandestine entity. I'm more on the clandestine side. I don't like to publicize myself, but there are groups out there, and I'm not going to say those names because obviously that's my competition.
 
 [01:18:37] Art Bell:  
 Yeah, don't do that.
@@ -2540,7 +2540,7 @@ Right, maybe you know something that you don't even know you know, but somebody 
 Ah, there's you know, there's a damn good possibility of that. You could have hit the nail right on the head, and I just don't know. I mean, the events that transpired for me in the last 48 hours are took me completely by surprise, completely by surprise.
 
 [02:21:35] Caller 2 (Paunch):  
-Because I and because of my involvement, like that I had with my sisters, with someone like you, people know of that involvement, and it and it's a small circle, and I can honestly say, after that happened, a couple of years later, I had an episode happen, and I get a phone call from someone, and they need some help.
+Because I and because of my involvement, like that I had with my sisters, with someone like you, people know of that involvement, and it's a small circle, and I can honestly say, after that happened, a couple of years later, I had an episode happen, and I get a phone call from someone, and they need some help.
 
 [02:21:52] Gabriel:  
 Exactly, and

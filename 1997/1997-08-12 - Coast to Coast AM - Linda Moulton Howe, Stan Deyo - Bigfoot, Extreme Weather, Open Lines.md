@@ -1085,7 +1085,7 @@ As you know, it's more than any one person could do because you've gotten the fa
 CPT dot com, no doubt.
 
 [01:24:21] Caller 12 (Mr. Fidget):  
-Yes, cyclical process technology, and then each time you go in and you read a use or method or skill or technique, you'll be able to evaluate it on a true, false, or neutral basis. And over a period of years, the truth about fidgets will emerge through a group consensus. You see, because I can't define it, I just discovered it. When I when I'm done on this planet, they're going to be around for another 1,000 years. Do you think what I say really is that going to be taken that seriously? When it knows what you know, the little recycling emblem: reduce, reuse, recycle.
+Yes, cyclical process technology, and then each time you go in and you read a use or method or skill or technique, you'll be able to evaluate it on a true, false, or neutral basis. And over a period of years, the truth about fidgets will emerge through a group consensus. You see, because I can't define it, I just discovered it. When I'm done on this planet, they're going to be around for another 1,000 years. Do you think what I say really is that going to be taken that seriously? When it knows what you know, the little recycling emblem: reduce, reuse, recycle.
 
 [01:24:51] Art Bell:  
 Yes.

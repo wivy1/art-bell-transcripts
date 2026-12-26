@@ -469,7 +469,7 @@ Well, that's a really difficult question because there seems to be an awful lot.
 Mean like abductee support groups.
 
 [00:33:07] Michelle LaVigne:  
-Kind of like that. Only also sort of like a UFO high is the way I kind of put it, where people are taught things. They interact with other humans and other ETS, and so a lot of my abductions have a lot to do with this experience beyond the medical experiences. A lot of times when I'm picked up, I'm asked to teach classes where I you know have a group of people and I and I'm teaching them one concept or another. Other times when after a medical exam, I may be asked to attend a lecture or something. So, there seems to be an awful lot of learning going on and an awful lot of teaching going on. The ETs seem to.
+Kind of like that. Only also sort of like a UFO high is the way I kind of put it, where people are taught things. They interact with other humans and other ETS, and so a lot of my abductions have a lot to do with this experience beyond the medical experiences. A lot of times when I'm picked up, I'm asked to teach classes where I you know have a group of people and I'm teaching them one concept or another. Other times when after a medical exam, I may be asked to attend a lecture or something. So, there seems to be an awful lot of learning going on and an awful lot of teaching going on. The ETs seem to.
 
 [00:33:52] Art Bell:  
 Well, okay, hold it. If there's a lot of learning and a lot of teaching, then you ought to be able to more or less answer my question, and that is, what do they want with us?

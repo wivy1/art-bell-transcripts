@@ -2558,7 +2558,7 @@ Never imagine the company that you're conducting the transaction is it a reputab
 So you never explain man-in-the-middle really.
 
 [02:44:48] Kevin Mitnick:  
-Man-in-the-middle of attack is where it's a type of attack of where the consumer is communicating through the hacker's computer the legitimate site. So imagine that you are connecting to, you know, say you're with Washington Mutual and you're online banking. But unbeknownst to you, when you when you're connecting to your bank, you're really going through my computer, and I'm acting as the man in the middle, taking your information and relaying it to the bank, and the bank is sending me the information. I'm relaying it to you.
+Man-in-the-middle of attack is where it's a type of attack of where the consumer is communicating through the hacker's computer the legitimate site. So imagine that you are connecting to, you know, say you're with Washington Mutual and you're online banking. But unbeknownst to you, when you're connecting to your bank, you're really going through my computer, and I'm acting as the man in the middle, taking your information and relaying it to the bank, and the bank is sending me the information. I'm relaying it to you.
 
 [02:45:23] Art Bell:  
 Got it.

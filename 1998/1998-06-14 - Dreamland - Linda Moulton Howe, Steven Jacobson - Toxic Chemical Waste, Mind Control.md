@@ -1169,7 +1169,7 @@ Oh no, you're right. It is going. It is driving us in the opposite direction. So
 I know. I understand exactly what you're saying. This radio show is not long enough for us to properly explore, that people will understand what you're saying, it's it takes a pretty broad view to jump into what you're saying without requiring specifics because there aren't specifics. It's a much broader picture that you're drawing. I follow that much, Steven.
 
 [01:55:50] Steven Jacobson:  
-Yeah, just to give the general idea of where the source of the problem lies, that because we are spiritual beings essentially, that's who we are, and we the situation we find ourselves in is not a natural situation because a spiritual being living and trying to be happy in a material world is like a fish trying to live on dry land. It's not a compatible situation, and it requires taking a moment out from our lives to examine what we what we're doing here and what we think is really important.
+Yeah, just to give the general idea of where the source of the problem lies, that because we are spiritual beings essentially, that's who we are, and we the situation we find ourselves in is not a natural situation because a spiritual being living and trying to be happy in a material world is like a fish trying to live on dry land. It's not a compatible situation, and it requires taking a moment out from our lives to examine what we're doing here and what we think is really important.
 
 [01:56:24] Art Bell:  
 No, I don't reject that at all. First-time caller line, we're almost out of time. You're on the air with Steven Jacobson. Hi.

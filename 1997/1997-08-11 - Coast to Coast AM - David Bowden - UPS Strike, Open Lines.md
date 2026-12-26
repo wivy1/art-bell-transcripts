@@ -2213,7 +2213,7 @@ It may be.
 I mean, UPS is not just a company. I mean, as we've discussed on this show tonight, it's a monolith. It represents a huge portion of business and people, and the unions did that in the past. And their percentage of
 
 [02:38:03] Art Bell:  
-Yeah, but at some point, I mean, if you if you're saying that the fight is for the future of unions, period, then you've got to look at the possibility that in a week or two, if this fight is lost by the union, that's effectively the end of unions.
+Yeah, but at some point, I mean, if you're saying that the fight is for the future of unions, period, then you've got to look at the possibility that in a week or two, if this fight is lost by the union, that's effectively the end of unions.
 
 [02:38:21] Caller 25 (Maria):  
 That's scary.

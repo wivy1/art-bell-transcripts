@@ -3122,7 +3122,7 @@ All right. Well, thank you. Yeah, that's. I did hear that, and I thought at the 
 
 Now, maybe there's the charge that she did it or had to do it to keep her job. But you know, there's free will too, isn't there?
 
-In other words, if you don't want to go to bed with somebody, whether it whether it's sexual harassment or not, you can tell them goodbye, kiss off, goodbye, arrivederci. Take your job and your harassment and shove it. You can say that, right?
+In other words, if you don't want to go to bed with somebody, whether it's sexual harassment or not, you can tell them goodbye, kiss off, goodbye, arrivederci. Take your job and your harassment and shove it. You can say that, right?
 
 So there is free will.
 

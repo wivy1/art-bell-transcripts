@@ -2684,7 +2684,7 @@ I can imagine.
 All right, thank you very much, caller. Take care. West of the Rockies, you're on the air with Kathleen Keating. Hello.
 
 [02:23:36] Caller 11:  
-Yeah, I heard you say before that after this big thing goes down, and Jesus Christ will come down and give his little word or whatever. What I'm trying to get out is, why would they let all this stuff happen? Why wouldn't God, if he if he's so powerful, come down right now and make everything right instead of waiting for this whole disaster to happen?
+Yeah, I heard you say before that after this big thing goes down, and Jesus Christ will come down and give his little word or whatever. What I'm trying to get out is, why would they let all this stuff happen? Why wouldn't God, if he's so powerful, come down right now and make everything right instead of waiting for this whole disaster to happen?
 
 [02:23:55] Kathleen A. Keating:  
 I think-

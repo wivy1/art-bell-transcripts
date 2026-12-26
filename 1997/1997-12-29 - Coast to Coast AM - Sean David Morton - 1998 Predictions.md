@@ -2360,7 +2360,7 @@ No, it's interesting that out of the 502 people tested, nine did have antibodies
 There you go, and they didn't get sick.
 
 [03:08:46] Sean David Morton:  
-Well, it's also just a treatment. It's not supposed to be a cure, and they're trying to find a way to make it into a shot or a vaccine, which I think they'll find a way to do. I'm just saying that there's limited supplies of it, so if you find the company that makes it, you know, I guarantee if they if they're public, their stock's going to skyrocket.
+Well, it's also just a treatment. It's not supposed to be a cure, and they're trying to find a way to make it into a shot or a vaccine, which I think they'll find a way to do. I'm just saying that there's limited supplies of it, so if you find the company that makes it, you know, I guarantee if they're public, their stock's going to skyrocket.
 
 [03:09:01] Caller 22:  
 Yeah. You know, what I wanted to ask you is, is that Nostradamus didn't he have something to say about Atlantis being found in '98?

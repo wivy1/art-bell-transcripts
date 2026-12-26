@@ -1448,7 +1448,7 @@ Precisely, I think all I'm all I have done is open the doorway to show the benef
 Then you've got to create enough excitement to bring in other areas of expertise and to continue the process,
 
 [02:09:45] Gregg Braden:  
-We have a what I would call a small virtual team of people. I work full time on this when I am not touring and meeting my other obligations and commitments. I have a small team of experts in the fields of microbiology, genetics, and linguistics that are willing to take what I've done and apply their specific areas of expertise to tell me if it if it's valid or not.
+We have a what I would call a small virtual team of people. I work full time on this when I am not touring and meeting my other obligations and commitments. I have a small team of experts in the fields of microbiology, genetics, and linguistics that are willing to take what I've done and apply their specific areas of expertise to tell me if it's valid or not.
 
 [02:10:12] Art Bell:  
 Do you need mathematicians or no?

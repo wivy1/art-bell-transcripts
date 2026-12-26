@@ -1880,7 +1880,7 @@ They'll spot it every time. It will. It will. You will never film an abduction t
 My understanding is that generally either the videotape is blank, the machine is turned off, or in some way it never works.
 
 [02:37:30] Derrel Sims:  
-They spot the machine on, and I think a lot of it has to do with the fact is they can read. They examine your thinking before they get there, and they know what's in that room because they know what you're thinking and what you what you've set up.
+They spot the machine on, and I think a lot of it has to do with the fact is they can read. They examine your thinking before they get there, and they know what's in that room because they know what you're thinking and what you've set up.
 
 [02:37:42] Art Bell:  
 Then I don't see what chance we have if they have the ability to manipulate our thinking the way you're suggesting they do.

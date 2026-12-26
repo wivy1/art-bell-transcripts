@@ -182,7 +182,7 @@ That's right.
 And the sheriff here was a rough son of a gun, and we didn't have gangs, we didn't have taggers, we didn't have problems, and when we did, they usually ended up out in the desert somewhere. That's how things were handled in Vegas, and I'm sure if you know the old Vegas, you remember that real well.
 
 [00:20:31] Merle Haggard:  
-Well, I tell you, I used to play twenty-one at Benny's place down there, and I and I'd win some money and maybe be up a couple days, you know, sitting there playing twenty-one.
+Well, I tell you, I used to play twenty-one at Benny's place down there, and I'd win some money and maybe be up a couple days, you know, sitting there playing twenty-one.
 
 [00:20:45] Art Bell:  
 Oh yeah.

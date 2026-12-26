@@ -1398,7 +1398,7 @@ Right, that's very much the way I felt, and with my back problem and stuff, I wa
 Interesting.
 
 [02:23:47] Chris Conrad:  
-Very true. The synergistic effect has been noted repeatedly. Just one other thing here: Did you find that when you smoke marijuana for your back pain, I don't know whether you're saying you smoke it so you can sleep better, or whether you're smoking it it for the pain, but if you if you're using it for the pain, did you find that the pain actually went away, or that it just seemed less of a bother to you?
+Very true. The synergistic effect has been noted repeatedly. Just one other thing here: Did you find that when you smoke marijuana for your back pain, I don't know whether you're saying you smoke it so you can sleep better, or whether you're smoking it it for the pain, but if you're using it for the pain, did you find that the pain actually went away, or that it just seemed less of a bother to you?
 
 [02:24:07] Art Bell:  
 I he's he's not here. He's already gone. But I can pick up on that, and I want to ask you this, Chris. You know, people keep saying they use it for pain. Marijuana intensifies most things. I am told. Right. In other words, whatever sex, music, whatever emotion or feeling or input you're getting, it intensifies your concentration on it. So very often, yes. With respect then to pain, why would it not cause you to focus more on the pain that you're having? It's not really a narcotic in the sense that it stops pain. So, how? In what way would it prevent pain? I would think quite the opposite. It would cause you to concentrate on it or feel it more sharply. That's

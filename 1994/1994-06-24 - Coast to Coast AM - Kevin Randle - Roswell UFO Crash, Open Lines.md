@@ -614,7 +614,7 @@ So there's evidence that needs to be looked at and examined, and I think that we
 Okay, Kevin, have you looked at all at the work of Richard C. Hoagland with respect to Mars and the structures on Mars and the mathematical similarities to the pyramids here on Earth, and now his latest work with regard to the Moon? Have you looked at all that?
 
 [00:50:41] Kevin Randle:  
-I've, I've, I've heard, I've heard him on the radio, and I, and I've read his book because I found it fascinating, and I think that the face on Mars, for example, I mean, there, there is an area where it demands that we take another look at it.
+I've, I've, I've heard, I've heard him on the radio, and I've read his book because I found it fascinating, and I think that the face on Mars, for example, I mean, there, there is an area where it demands that we take another look at it.
 
 Unfortunately, I like to joke about the reason we don't know more about it is because the aliens blew up the, blew up the Mars, Mars Observer, so we wouldn't have the answers and could question it longer. But I think that the, his work is very interesting.
 

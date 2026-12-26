@@ -1297,7 +1297,7 @@ You have to produce. You have to dump tons and tons of energy into your cyclotro
 Of 112,
 
 [01:29:39] Glenn Campbell:  
-Right? And it's very unstable when it when it's produced.
+Right? And it's very unstable when it's produced.
 
 [01:29:42] Art Bell:  
 That I've also heard. All right, hold on for a second, Glenn. Fascinating area. Nevertheless, we have reached 112. So perhaps in three more, just three more quantum leaps to new elements, and we'll all be in saucers. We'll be right back.

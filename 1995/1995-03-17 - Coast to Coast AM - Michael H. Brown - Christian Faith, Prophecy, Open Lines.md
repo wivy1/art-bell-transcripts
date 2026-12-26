@@ -543,7 +543,7 @@ But it often isn't. Often, again, often you got to be careful because it can com
 Is there - isn't there a danger, Michael, that coming from the Christian perspective, you would tend to perhaps miss something that is real and has a scientific explanation, and that you would miss it and tend to label it from the dark side?
 
 [00:54:12] Michael H. Brown:  
-Yeah, I mean, I think that can happen. I think that anyone from any perspective is - none of us have the whole picture, and we are narrow in our own ways. And I probably have done that in cases. But I'll tell you, Art. I mean, when you when you're talking about something like the Ouija board, I've been there. I've seen it. I know what happens with that. It's not good.
+Yeah, I mean, I think that can happen. I think that anyone from any perspective is - none of us have the whole picture, and we are narrow in our own ways. And I probably have done that in cases. But I'll tell you, Art. I mean, when you're talking about something like the Ouija board, I've been there. I've seen it. I know what happens with that. It's not good.
 
 [00:54:38] Art Bell:  
 For example, if extraterrestrials, or what some would think as extraterrestrials were actually to ever land, and the door opens up, and the little green or gray guys, whatever they are, walk out, I am convinced that enough Christians in this country would be absolutely convinced they were devils, that they'd be filled full of lead and they'd never make it to the bottom of the ramp.

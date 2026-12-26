@@ -287,7 +287,7 @@ You're going to be kidding me. No, sure. Well, that was a big thing a few months
 Right.
 
 [00:49:02] Richard Dolan:  
-So Don and Tom had this for a while, and they and they'll be the first to tell you now they got very excited about this and they were very gung ho. They believed they had something, and rather than just putting it out there, they went and looked for their own experts and wanted to investigate it before they went any further with it.
+So Don and Tom had this for a while, and they'll be the first to tell you now they got very excited about this and they were very gung ho. They believed they had something, and rather than just putting it out there, they went and looked for their own experts and wanted to investigate it before they went any further with it.
 
 [00:49:23] Art Bell:  
 Right.

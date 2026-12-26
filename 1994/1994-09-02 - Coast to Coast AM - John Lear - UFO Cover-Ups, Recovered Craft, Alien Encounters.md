@@ -1662,7 +1662,7 @@ Mr. Lear, I want to thank you on behalf of everyone listening for coming on the 
 Well, thank you.
 
 [01:59:14] Caller 14 (Jim):  
-You seem to be hitting everything right on. For people that call up, they read a book, or they're real religious. They obviously haven't been following some of the stuff covered on the show, the cover-up, the military involvement, politics, everything. You seem to be right on. I respect the fact that you don't want to go into the religion aspect because I've read a little bit. I think of what you what you've outlined there in a couple of different books. But again, the astronauts, the whole thing of keeping quiet, people can't understand why the why aren't they talking about this and that this stuff really is happening.
+You seem to be hitting everything right on. For people that call up, they read a book, or they're real religious. They obviously haven't been following some of the stuff covered on the show, the cover-up, the military involvement, politics, everything. You seem to be right on. I respect the fact that you don't want to go into the religion aspect because I've read a little bit. I think of what you've outlined there in a couple of different books. But again, the astronauts, the whole thing of keeping quiet, people can't understand why the why aren't they talking about this and that this stuff really is happening.
 
 I'm getting announcements on our station here in KSD that say this is a warning. This is not the views of this this station. That's it is shocking. It's very shocking.
 
