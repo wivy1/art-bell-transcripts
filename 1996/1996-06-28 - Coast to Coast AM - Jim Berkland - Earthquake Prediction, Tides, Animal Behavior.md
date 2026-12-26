@@ -2560,7 +2560,7 @@ Okay.
 [02:41:36] Jim Berkland:  
 And see, we most Most people are going to survive anyway. You just don't want to take unusual chances. San Jose did quite well, really, in the Loma Prieta quake. We had no debt, and there were some locally poorly situated houses that had a lot of shaking. Our house here, we lost about 2 feet out of the swimming pool.
 
-We're not going to worry about that now because we filled it in after the kids grew up, and we have a lawn on top where the pool was, so we're not going to have any more water sloshing out. There was a water polo team at West Valley College that ball got swept up on the bank as the big seiche wave shook out about 10 feet of water. They were much closer to the fault. Half of them hung onto the hurricane fence there, and the other half said, " Surfs up and jump back in the pool to share in the sloshing."
+We're not going to worry about that now because we filled it in after the kids grew up, and we have a lawn on top where the pool was, so we're not going to have any more water sloshing out. There was a water polo team at West Valley College that ball got swept up on the bank as the big seiche wave shook out about 10 feet of water. They were much closer to the fault. Half of them hung onto the hurricane fence there, and the other half said, "Surfs up and jump back in the pool to share in the sloshing."
 
 [02:42:30] Caller 16:  
 I'm not sure you're being much comforted.

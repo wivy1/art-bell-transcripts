@@ -1315,9 +1315,9 @@ Well, these have got UN right on them.
 UN on them, huh? Where do you think these tanks are going?
 
 [01:02:41] Caller 18 (Kamala):  
-Well, we're not sure. They say that they're going up the road. In Cheyenne, there were six Egyptians, you know, dressed in military uniform in a gun store, and one of them spoke pretty good English. And again, this is you know just a report. And they were asked where they were going, and the one that spoke fairly good English said, " Well, they were going up the road."
+Well, we're not sure. They say that they're going up the road. In Cheyenne, there were six Egyptians, you know, dressed in military uniform in a gun store, and one of them spoke pretty good English. And again, this is you know just a report. And they were asked where they were going, and the one that spoke fairly good English said, "Well, they were going up the road."
 
-Just here, we had a report this evening that in Guernsey, Wyoming, the National Guard unit there was notified to clear out within 45 days to make way for UN troops that were coming in to take over the National Guard unit there. They've had Apache full-loaded military helicopters flying around Butte, Montana, and where they appeared to be black. They were asked if they were black, and they said, " Well, they weren't sure if they were black."
+Just here, we had a report this evening that in Guernsey, Wyoming, the National Guard unit there was notified to clear out within 45 days to make way for UN troops that were coming in to take over the National Guard unit there. They've had Apache full-loaded military helicopters flying around Butte, Montana, and where they appeared to be black. They were asked if they were black, and they said, "Well, they weren't sure if they were black."
 
 [01:03:34] Art Bell:  
 More, more black helicopters, huh?
@@ -1563,9 +1563,9 @@ Yes, sir. That's the question.
 They steal taxes from me.
 
 [01:14:27] Art Bell:  
-All right. Well, goodbye. They steal taxes from me. Look, I'm not any happy. I pay taxes, and I bitch like hell every year. I don't like it either, but I pay my taxes. And there are people running around who say, " Oh, the Sixteenth Amendment was never ratified." I'm not paying taxes. I don't have to pay taxes. Well, you drive on the roads, you utilize the highways and byways, and all the services that are provided to you that those tax dollars, albeit with all the waste, provide. And so you share in all of that, and yet you don't want to pay your part. Well, I think I might have a complaint about that.
+All right. Well, goodbye. They steal taxes from me. Look, I'm not any happy. I pay taxes, and I bitch like hell every year. I don't like it either, but I pay my taxes. And there are people running around who say, "Oh, the Sixteenth Amendment was never ratified." I'm not paying taxes. I don't have to pay taxes. Well, you drive on the roads, you utilize the highways and byways, and all the services that are provided to you that those tax dollars, albeit with all the waste, provide. And so you share in all of that, and yet you don't want to pay your part. Well, I think I might have a complaint about that.
 
-I'm certainly not in favor of the methods the IRS uses. A lot of them are high-handed in my view at times, bordering on the unconstitutional. But those are used for the most part, not always, but for the most part, against people who snub their nose and say, " I'm not paying." Well, eventually they don't move quickly, but they move, and eventually they catch up with you. On the wild card line, you're on the air. No, on this wild card line, you're on the air. Good morning.
+I'm certainly not in favor of the methods the IRS uses. A lot of them are high-handed in my view at times, bordering on the unconstitutional. But those are used for the most part, not always, but for the most part, against people who snub their nose and say, "I'm not paying." Well, eventually they don't move quickly, but they move, and eventually they catch up with you. On the wild card line, you're on the air. No, on this wild card line, you're on the air. Good morning.
 
 [01:15:47] Caller 21:  
 Hi.

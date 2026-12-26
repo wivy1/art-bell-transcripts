@@ -1719,7 +1719,7 @@ No, no, no, no, no, no, dear. The balloon was much later. It was a few days ago,
 Well, why on earth did she say that then?
 
 [01:48:45] Art Bell:  
-Well, because it was true. In other words, thank you. Those, those, that balloon was in fact released, and somehow people have managed to confuse the dates and the incidences in their mind, and so a lot of people are now saying, " Well, the Phoenix thing was just a balloon." No, it wasn't. The balloon was released just a few days ago from Albuquerque, and then seen over a wide area, including a wide area of Arizona. So you should not get the two mixed up. And a lot of the public, of course, is doing that. West of the Rockies, you're on the air. Hi.
+Well, because it was true. In other words, thank you. Those, those, that balloon was in fact released, and somehow people have managed to confuse the dates and the incidences in their mind, and so a lot of people are now saying, "Well, the Phoenix thing was just a balloon." No, it wasn't. The balloon was released just a few days ago from Albuquerque, and then seen over a wide area, including a wide area of Arizona. So you should not get the two mixed up. And a lot of the public, of course, is doing that. West of the Rockies, you're on the air. Hi.
 
 [01:49:21] Caller 26 (Dave):  
 Hi. This is Dave from California.
@@ -1869,7 +1869,7 @@ But you're doing that by increasing the speed, correct?
 No, no, no, no. He, in other words, he actually had an actual modulator. In other words, the a device invented or made for that reason. In other words, he must have had what you just demonstrated there, and he just took the voice coming over the tape, and instead of you know, in other words, he modulated it up. In effect, he undid.
 
 [01:53:26] Art Bell:  
-Well, look, Sunday on Dreamland. huh. I kidded around with him a little bit, but after the show with Victor Whitley was besieged with emails saying, " Come on, fess up! It was you." Right. So Whitley called me, and in fact, at the time that I was doing the interview with Victor, Whitley was at a party, a late party in South Carolina with John Mack and Edgar Mitchell and about twelve or thirteen other people. So he's got an ironclad alibi.
+Well, look, Sunday on Dreamland. huh. I kidded around with him a little bit, but after the show with Victor Whitley was besieged with emails saying, "Come on, fess up! It was you." Right. So Whitley called me, and in fact, at the time that I was doing the interview with Victor, Whitley was at a party, a late party in South Carolina with John Mack and Edgar Mitchell and about twelve or thirteen other people. So he's got an ironclad alibi.
 
 [01:53:58] Caller 27 (Floyd):  
 Yeah, it was just the point. I guess I was trying to make was apparently for when a person uses one of these masters to mask their voice, it can be pretty easily unmasked, and we could tell pretty much. You know, we got it to where when the man spoke on the, in other words, we had a video cassette, our audio cassette of your show. huh. We they ran it through their device, and instead of going for low pitch, they went for high to bring that low up to a normal.
@@ -2100,7 +2100,7 @@ Yeah, but we're not.
 Now, do you think that the Creator, whoever He is, and by whatever name He is known, intends for people to kill and take lives in argument over
 
 [01:59:28] Caller 29 (John):  
-no art, his name is Jesus, but he says, " Come, let us reason together."
+no art, his name is Jesus, but he says, "Come, let us reason together."
 
 [01:59:33] Art Bell:  
 Well, then, then, when will that part start to come true? You see, we're killing each other over that kind of thing, and that's one of the problems that I've got with quote organized religion unquote is that is they call him whatever he is, she is whatever by a different name, and by God, if your if your God's name isn't the same as my God's name, then you better get ready for a bullet or a bomb. And I find that very confusing, as I consider what a creator would intend. Used to the Rockies, you're on the air. Hello,
@@ -2184,7 +2184,7 @@ Kidnapped.
 Yes.
 
 [02:01:25] Caller 30:  
-Who knows? You know, we didn't know, and so I was leaning over the table at the laundromat waiting for my clothes, and I said, " God, where is Laura Kate?" And I, I seen the exact place where, and I described. I had a pen, pen and paper, and I wrote it and I drew it down and I wrote my little details. A cupboard, it wasn't a concrete cupboard. It was a steel cupboard.
+Who knows? You know, we didn't know, and so I was leaning over the table at the laundromat waiting for my clothes, and I said, "God, where is Laura Kate?" And I, I seen the exact place where, and I described. I had a pen, pen and paper, and I wrote it and I drew it down and I wrote my little details. A cupboard, it wasn't a concrete cupboard. It was a steel cupboard.
 
 [02:01:50] Art Bell:  
 You mean you had a psychic vision?
@@ -2226,7 +2226,7 @@ Yes.
 All right.
 
 [02:02:14] Caller 30:  
-I was just waiting on my clothes. I turned the other way, and the TV was up there, and I was a the caption on the television says, " Where is Laura Kate Smith?" And I looked up and I seen the pain in her parents' face because they were crying and stuff, and so I turned, like, looked away because there was, you know, some guys over there. I didn't want to think I was looking at them, so I just, you know, turned back toward the wall, you know, the table, and then all this come to me.
+I was just waiting on my clothes. I turned the other way, and the TV was up there, and I was a the caption on the television says, "Where is Laura Kate Smith?" And I looked up and I seen the pain in her parents' face because they were crying and stuff, and so I turned, like, looked away because there was, you know, some guys over there. I didn't want to think I was looking at them, so I just, you know, turned back toward the wall, you know, the table, and then all this come to me.
 
 [02:02:40] Art Bell:  
 All of it came to you. So what do you do with it?
@@ -2313,7 +2313,7 @@ Hi, Art. This is Tish in Spanaway, Washington.
 How you doing?
 
 [02:11:06] Caller 32 (Tish):  
-I'm doing just fine, and I was just going to call you to tell you one time the most strangest thing happened. My husband and I had ordered a pizza, and it came to us wrong. And I drove back to take the pizza back, and I saw these objects up in the sky, and they kind of like just shimmered there. And I said, " Oh my God, look at that!" To a friend of mine, we kept looking, kept looking, and suddenly they ducked down, like they had fallen to the ground. I ran to the phone booth and I called my husband. I'm all excited. He goes, " Oh, come on, come on! You're just making this up." I said, " No, no, I'm not." Got the pizzas, went home, called all the airports around because we live close to the McChord Air Force Base. And they said, " No, we haven't heard of anything going down." And I'm going, " Oh my goodness! You know what did I see?" And it's like everybody says, " No, you know, there's just nothing like that." And I'm going, " You had to listen to Art Bell."
+I'm doing just fine, and I was just going to call you to tell you one time the most strangest thing happened. My husband and I had ordered a pizza, and it came to us wrong. And I drove back to take the pizza back, and I saw these objects up in the sky, and they kind of like just shimmered there. And I said, "Oh my God, look at that!" To a friend of mine, we kept looking, kept looking, and suddenly they ducked down, like they had fallen to the ground. I ran to the phone booth and I called my husband. I'm all excited. He goes, "Oh, come on, come on! You're just making this up." I said, "No, no, I'm not." Got the pizzas, went home, called all the airports around because we live close to the McChord Air Force Base. And they said, "No, we haven't heard of anything going down." And I'm going, " Oh my goodness! You know what did I see?" And it's like everybody says, "No, you know, there's just nothing like that." And I'm going, " You had to listen to Art Bell."
 
 [02:12:01] Art Bell:  
 Well, thank you, dear. Yeah, and I want to be very careful here. I it was a misnomer. I misspoke when I said cylindrical. I shouldn't have said that. It was round. It was a it was saucer shaped. It did not take on a defined shape of a saucer. This object was brilliantly emitting light, a glow, an extremely bright glow. But it was discernible as a circle. There is no question about it. Was discernible as a circle. Certainly was not a flare. I'm familiar with what a flare would be. It was my error to use the word cylindrical. It certainly was not. And I understand the difference between that and a circle. And so to be clear, it was a circle. East of the Rockies, you're on the air. Good morning.

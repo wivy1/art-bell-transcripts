@@ -2377,7 +2377,7 @@ Yeah. If you sit there and stare at it, it'll look like it's going up and down a
 So is that Venus or?
 
 [03:28:12] John Hogue:  
-Well, you know, I was a security guard and I had the same thing happen once with Venus, where all the guards were thinking this is-they were describing windows on it and everything-and I was down in a hole in a valley where I couldn't see it, and I just said, " Guys, I hate to tell you, but I think it's Venus," and because it was, and
+Well, you know, I was a security guard and I had the same thing happen once with Venus, where all the guards were thinking this is-they were describing windows on it and everything-and I was down in a hole in a valley where I couldn't see it, and I just said, "Guys, I hate to tell you, but I think it's Venus," and because it was, and
 
 [03:28:31] Art Bell:  
 and circling back, your first question.

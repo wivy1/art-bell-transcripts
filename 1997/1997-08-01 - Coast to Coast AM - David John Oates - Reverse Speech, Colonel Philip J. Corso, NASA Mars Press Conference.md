@@ -1291,7 +1291,7 @@ I think it's Gratzin. I listened to it several times. Let me do it again. Do it 
 That's very.
 
 [01:42:57] Philip J. Corso (recording):  
-Lucky Gratzin said, " Not for fun."
+Lucky Gratzin said, "Not for fun."
 
 [01:42:59] Art Bell:  
 Yeah, that's really really clear. But I wonder what it means.

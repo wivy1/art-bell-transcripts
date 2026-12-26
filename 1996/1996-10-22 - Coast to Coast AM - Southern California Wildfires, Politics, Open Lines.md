@@ -2316,7 +2316,7 @@ It's getting to the point where with allegations like that and drug dealing and 
 I know… little weasel from Arkansas going around saying he's going to Clinton's going to be out of office in a month or two, and nothing ever happened.
 
 [01:44:20] Art Bell:  
-I appreciate your call. He's referring to Larry Nichols and the videotapes that have been circulating about President Clinton and all the rest of it. And I really do agree. This kind of constant barrage of outrageous allegation simply has resulted in people, I guess, saying, " I just I don't believe any of this anymore." You know, it's just it's nothing but, and we've been getting it for four years now, and it was a terrible mistake. Wildcard line, you're on the air.
+I appreciate your call. He's referring to Larry Nichols and the videotapes that have been circulating about President Clinton and all the rest of it. And I really do agree. This kind of constant barrage of outrageous allegation simply has resulted in people, I guess, saying, "I just I don't believe any of this anymore." You know, it's just it's nothing but, and we've been getting it for four years now, and it was a terrible mistake. Wildcard line, you're on the air.
 
 [01:44:54] Caller 35:  
 Hi, Art. Thanks for taking my call. I'm calling you from Everett.
@@ -2343,13 +2343,13 @@ And in a truck. Anyhow, I think they should test the welfare recipients before t
 Has absolutely no bearing on my vote. I don't know.
 
 [01:45:43] Caller 35:  
-Oh, I realize that, and on on people that pay attention, but the people that just vote, you know, they say, " Well, I don't want to vote for a loser." You know, I think there's a high percentage of that, or higher, not not high over 50% or something like that, but you know, 30 or 40%, which throw the election.
+Oh, I realize that, and on on people that pay attention, but the people that just vote, you know, they say, "Well, I don't want to vote for a loser." You know, I think there's a high percentage of that, or higher, not not high over 50% or something like that, but you know, 30 or 40%, which throw the election.
 
 [01:46:01] Art Bell:  
 Well, it seems to me the people know what they're voting for. You heard that survey I read a little bit earlier.
 
 [01:46:08] Caller 35:  
-Yeah, that's kind of what I mean. Is people know what they're voting for, and they're saying, " Well, I don't want to let Clinton's going to win, so I got to vote for him."
+Yeah, that's kind of what I mean. Is people know what they're voting for, and they're saying, "Well, I don't want to let Clinton's going to win, so I got to vote for him."
 
 [01:46:17] Art Bell:  
 I would hope that wouldn't be true. I hope it's not true.

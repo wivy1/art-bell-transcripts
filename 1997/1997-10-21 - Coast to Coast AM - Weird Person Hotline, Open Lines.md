@@ -3997,7 +3997,7 @@ So I'm not weird.
 Well. Now we're going to get right back into it again.
 
 [03:07:36] Caller 34 (Ten):  
-Yeah. Well, that's why I didn't call on that line, and I knew you're going to say, " How come you didn't call on the weird line?" Well, because I'm not. Nature made me the way I am.
+Yeah. Well, that's why I didn't call on that line, and I knew you're going to say, "How come you didn't call on the weird line?" Well, because I'm not. Nature made me the way I am.
 
 [03:07:46] Art Bell:  
 Ah, so you're naturally weird.

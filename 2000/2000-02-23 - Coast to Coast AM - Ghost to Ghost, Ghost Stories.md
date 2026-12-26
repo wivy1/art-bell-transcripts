@@ -220,7 +220,7 @@ And I was waiting for the phone call, the doctor that scheduled the test. Right.
 Yes.
 
 [00:32:13] Caller 2 (Mary Ann):  
-He said, " No, no," he says, " I talked to the gentleman, and he said he was-he knew that you're going in for a test. He was very worried about you, and he said that he said you would be home soon. You went to the store." And I said, "No, you must have been mixed up with somebody else. I live alone." He said, "No, the man's name was Frederick, and I assumed he was your father," which was my father's name.
+He said, "No, no," he says, "I talked to the gentleman, and he said he was-he knew that you're going in for a test. He was very worried about you, and he said that he said you would be home soon. You went to the store." And I said, "No, you must have been mixed up with somebody else. I live alone." He said, "No, the man's name was Frederick, and I assumed he was your father," which was my father's name.
 
 [00:32:33] Art Bell:  
 Oh.
@@ -1173,7 +1173,7 @@ Everything's fine. She goes, "Well, let's get out." And I'm thinking, "Well, may
 You're in a graveyard.
 
 [01:12:54] Caller 1 (Dean):  
-I'm in a graveyard in Denton, Texas. In Denton, Texas. And the first thing I notice is with clarity. With clarity. Yes, and the very very still night, Texas still night, the kind of night where there's no wind, no nothing, just still. Blood still. Exactly. The silence has a sound. And anyway, as we walk into the graveyard, and I notice on the entrance there's two big, kind of like stone little entrances to the gate. One of them is completely knocked over. And we're talking a pretty good stone gate here, so you're thinking some force took this over. And just out of curiosity, I said, " I wonder what happened there." She goes, " Well, actually, my truck hit that." And I went, " My truck hit it." That's what she said.
+I'm in a graveyard in Denton, Texas. In Denton, Texas. And the first thing I notice is with clarity. With clarity. Yes, and the very very still night, Texas still night, the kind of night where there's no wind, no nothing, just still. Blood still. Exactly. The silence has a sound. And anyway, as we walk into the graveyard, and I notice on the entrance there's two big, kind of like stone little entrances to the gate. One of them is completely knocked over. And we're talking a pretty good stone gate here, so you're thinking some force took this over. And just out of curiosity, I said, "I wonder what happened there." She goes, "Well, actually, my truck hit that." And I went, "My truck hit it." That's what she said.
 
 Course, I would. Excuse me. She went, yes. In fact, it was probably two years ago that we were on a wild joyride one night, and literally we came across the hill and bam, rammed into him. So I'm kind of looking at this thing, going, well, I can maybe see, you know, like a wild Texas night with a couple, you know, tall boys, maybe them hitting a graveyard. You know, they've always heard the adage about people going into graveyards and doing the
 

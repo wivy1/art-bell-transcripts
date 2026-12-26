@@ -957,7 +957,7 @@ Went right through the wall.
 Okay.
 
 [01:13:20] Caller 3:  
-Now, the thing is, is that my friend's aunt's house was, you know, right across the street from this place. When I told her what I saw, she was ironing clothes at the time, and she looked at me and she gasped and she said, " You're just trying to scare me." And I said, " What do you mean?" And she said, " Oh, that's right." She said, " Maddie died two weeks before you guys moved into the neighborhood." I described in complete detail the woman who had just died. Now they hadn't settled the estate, and I kind of wondered for a long time why that might have happened.
+Now, the thing is, is that my friend's aunt's house was, you know, right across the street from this place. When I told her what I saw, she was ironing clothes at the time, and she looked at me and she gasped and she said, "You're just trying to scare me." And I said, "What do you mean?" And she said, "Oh, that's right." She said, "Maddie died two weeks before you guys moved into the neighborhood." I described in complete detail the woman who had just died. Now they hadn't settled the estate, and I kind of wondered for a long time why that might have happened.
 
 And I think I figured it out. Now, some time after that, my younger brother fell in with some kids, and they got into trouble and they broke into that house and they stole some jewelry and stuff and they were all caught. It was all returned. The only thing I can think of is that maybe in wanting to protect her house, maybe she knew somehow or other that that was going to happen, or she feared it, and maybe she felt that I would tell other people what I had seen and it would scare children away, but of course, I never said anything to anybody.
 

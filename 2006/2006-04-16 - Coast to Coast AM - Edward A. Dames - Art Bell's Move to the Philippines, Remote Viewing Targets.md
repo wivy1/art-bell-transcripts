@@ -2148,7 +2148,7 @@ All right. Now we can't, of course, confirm that. What about your personal? I do
 [02:17:51] Edward A. Dames:  
 I think I think one of my favorite is, and this was only two remote viewing sessions by myself, not my team, and that was EgyptAir Flight 990. When I said that there was an altercation in the cabin, there was actually fistfights going on in the cabin, and that's what brought brought that plane down.
 
-I remember everybody laughed at me, and even you said, " Ed, you're sticking your neck out."
+I remember everybody laughed at me, and even you said, "Ed, you're sticking your neck out."
 
 [02:18:09] Art Bell:  
 Yeah, I remember.

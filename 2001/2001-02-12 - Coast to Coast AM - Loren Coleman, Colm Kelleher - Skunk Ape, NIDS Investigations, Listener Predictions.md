@@ -2441,7 +2441,7 @@ Right. Well, I guess that's what you get caught up in-is fast, huh?
 Well, now, yeah. Just trying to get as many crunched as possible.
 
 [03:34:39] Art Bell:  
-The a couple of times running the graphic version of that program, there were things, and I went, " Oh my God, look at that!" Now it could have been anything, of course, but it was a repetitive pattern. Now it saw a satellite, or who knows what it saw, but
+The a couple of times running the graphic version of that program, there were things, and I went, "Oh my God, look at that!" Now it could have been anything, of course, but it was a repetitive pattern. Now it saw a satellite, or who knows what it saw, but
 
 [03:34:52] Caller 15 (John):  
 Right,

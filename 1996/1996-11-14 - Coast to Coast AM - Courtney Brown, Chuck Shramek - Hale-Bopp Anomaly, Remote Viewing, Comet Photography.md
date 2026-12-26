@@ -140,7 +140,7 @@ I understand. All right, doctor. I don't for a second doubt that we are more tha
 Yeah, yeah.
 
 [00:30:29] Art Bell:  
-Was on my show one time prior. His comment about, and he was very much aware of remote viewing. huh. He said, " Quote, remote viewing is nitroglycerin for the soul." End quote. And so he does not deny that it is what you say it is. However, a statement like that would seem to indicate that he feels it is very dangerous. And how would you respond to that?
+Was on my show one time prior. His comment about, and he was very much aware of remote viewing. huh. He said, "Quote, remote viewing is nitroglycerin for the soul." End quote. And so he does not deny that it is what you say it is. However, a statement like that would seem to indicate that he feels it is very dangerous. And how would you respond to that?
 
 [00:31:01] Courtney Brown:  
 Well, you know, one of the reasons we started the Farsight Institute was because we did not like the way the military was training. We didn't. We didn't like that approach. What? Now, this is just my opinion. I am not criticizing the military remote viewers. So, if you're a military remote viewer and you're listening to this show, you know,

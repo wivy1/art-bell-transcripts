@@ -1796,7 +1796,7 @@ If you just as a matter of interest, since you were in the Defense Intelligence 
 No.
 
 [02:31:10] Art Bell:  
-No? I mean you would say, " Oh yeah, I knew about that." Violating some sort of security oath. You see what I'm driving at? In other words-
+No? I mean you would say, "Oh yeah, I knew about that." Violating some sort of security oath. You see what I'm driving at? In other words-
 
 [02:31:19] Dale Graff:  
 No, I think at this stage in my career, I would not. Furthermore, I'm knowing what's happened since the ' 60s, when the DOD went into the human use review panel and all that activities involving drugs or hypnosis. I can guarantee you are on the out. That would that would have to require such high level scrutiny that there would be no way to keep that at a super secret level.

@@ -3228,7 +3228,7 @@ Well, I don't just play it for anybody.
 I understand that because I haven't heard it yet.
 
 [03:09:32] Art Bell:  
-I well, actually, I have two Yeti sounds. They're both pretty, pretty awful. One of them sounds like this. Listen, listen carefully now. Here he goes. Now that sounds like it was recorded down the hall from a proctologist's office. Frankly, but I have then a second Yeti sound, and the second Yeti sound is really the one that I put a lot of stock in. As a matter of fact, I've had a number of guests about Bigfoot on the show, and every single one of them has said, " Yes, that is the actual sound of a Bigfoot." So the second one I've got is the really scary one. It's like if you were out in the middle of the night and heard this. Trust me, you wouldn't stick around. You ready for it?
+I well, actually, I have two Yeti sounds. They're both pretty, pretty awful. One of them sounds like this. Listen, listen carefully now. Here he goes. Now that sounds like it was recorded down the hall from a proctologist's office. Frankly, but I have then a second Yeti sound, and the second Yeti sound is really the one that I put a lot of stock in. As a matter of fact, I've had a number of guests about Bigfoot on the show, and every single one of them has said, "Yes, that is the actual sound of a Bigfoot." So the second one I've got is the really scary one. It's like if you were out in the middle of the night and heard this. Trust me, you wouldn't stick around. You ready for it?
 
 [03:10:28] Caller 33:  
 Yes, I am.
@@ -3333,7 +3333,7 @@ Well, he's willing to do that. He'll point them out there. That's all you need d
 Well, yeah, we should be readily to find out if they're there or not. And then a couple other quick things. If he's telling the truth, his only protection really is to really get this out. He doesn't have to show up physically himself. Okay,
 
 [03:14:04] Art Bell:  
-that's what I told him. He called me over. Well, I called him actually over the weekend after he sent me his second fax, and he was really shaken. And I said, " Look, bud, I got you into this, maybe, but at this point, your best bet is to be public. Your safest place is to be public."
+that's what I told him. He called me over. Well, I called him actually over the weekend after he sent me his second fax, and he was really shaken. And I said, "Look, bud, I got you into this, maybe, but at this point, your best bet is to be public. Your safest place is to be public."
 
 [03:14:23] Caller 34 (John):  
 Yeah, that's his only hope there. And then the third thing is that I've heard of these holes that the information that I've received. I've heard this since I was a child. Is that these are actually tunnels that are dug by you by the UFOs and they go clear through to the center of the Earth, and the UFOs use these holes because there's a rotation. The center of the Earth has its own rotation.
@@ -3405,7 +3405,7 @@ Yes.
 It's a shame, sort of democracy in action, huh? I would suggest that if he is working with anybody on his research, anybody of good report, your hospitals, doctors, people in the area get together with them, then with an attorney, get together with the sheriff, and set himself up ahead of time, and maybe head him off at the pass.
 
 [03:17:57] Art Bell:  
-Yeah, I'm not really familiar with how you would proceed in a circumstance like this, but I, I know this. The answer is carefully. Yes. Carefully, because, you know, all these little armchair generals out here who say, " Oh man, go in and attack you. It's your property. Go in there and demand your rights." He's liable to end up in jail or worse.
+Yeah, I'm not really familiar with how you would proceed in a circumstance like this, but I, I know this. The answer is carefully. Yes. Carefully, because, you know, all these little armchair generals out here who say, "Oh man, go in and attack you. It's your property. Go in there and demand your rights." He's liable to end up in jail or worse.
 
 [03:18:18] Caller 36:  
 The real shame of the whole thing is that he was probably coming around to having the government work with him in the first place, and this, obviously, what you were to say, a hostile takeover would not have even been necessary.

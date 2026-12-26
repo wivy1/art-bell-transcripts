@@ -128,7 +128,7 @@ I'm getting, I'm getting the same words, sir, by email.
 That's right. I want, I want you seriously to contact Dame Spots Ed Dames. He's going to be able to tell you what's going on. Contact him. I can't really go any further into it.
 
 [00:32:01] Art Bell:  
-No, because Ed Dames, I've asked him ten thousand times about chemtrails, and that's the one subject that he will not talk about. He just won't talk about it. He said, " I," he said, "For security reasons, I will not talk about chemtrails." So Ed Dames isn't going to do me any good.
+No, because Ed Dames, I've asked him ten thousand times about chemtrails, and that's the one subject that he will not talk about. He just won't talk about it. He said, "I," he said, "For security reasons, I will not talk about chemtrails." So Ed Dames isn't going to do me any good.
 
 [00:32:18] Caller 3:  
 I think he may say a little bit after what I say. Right now in California, the smog has come back because this stuff was cleaning the air. What it's supposed to do is aluminum bromide that cleans up bacteria and stuff out of the air, and same thing it cleans the smog out of there as well, so you know you have clean air.

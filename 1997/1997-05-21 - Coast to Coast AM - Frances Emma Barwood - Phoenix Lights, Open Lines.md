@@ -2318,7 +2318,7 @@ That's not totally accurate. She could not arm and release nuclear weapons on he
 Right.
 
 [02:30:08] Art Bell:  
-For those weapons to be activated requires a code, requires concurrence of another officer. It requires a lot of things beyond her saying, " Let's just go bomb a city somewhere." She can't do that on her own.
+For those weapons to be activated requires a code, requires concurrence of another officer. It requires a lot of things beyond her saying, "Let's just go bomb a city somewhere." She can't do that on her own.
 
 [02:30:21] Caller 22:  
 Well, in the event, another issue.

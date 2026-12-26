@@ -1910,7 +1910,7 @@ Oh, okay. Well, then then then how do you know what it looked like 20 years ago?
 Well, because I passed through.
 
 [02:20:50] Art Bell:  
-Okay. Oh, well, then I hope you're right. I mean, I really would like to drive from the airport out and say, " Oh man, look at this! It hasn't changed."
+Okay. Oh, well, then I hope you're right. I mean, I really would like to drive from the airport out and say, "Oh man, look at this! It hasn't changed."
 
 [02:20:58] Caller 19 (Ice Man):  
 No, I don't think it. You'll see all that much change. The roads are probably a little better, you know.
@@ -2603,7 +2603,7 @@ Honest to God, I'm an identical twin. And really, one time I was we'd lived toge
 Yeah.
 
 [02:38:56] Caller 24 (Russ):  
-And he stopped in the middle of the conversation. He said, " I just got the strongest smell of Polo cologne."
+And he stopped in the middle of the conversation. He said, "I just got the strongest smell of Polo cologne."
 
 [02:39:00] Art Bell:  
 Really?
@@ -2627,7 +2627,7 @@ I heard that interview. Very good.
 Then the memories. Okay, very good. So there may be the same exact kind of thing that occurs between twins. That would make sense to me. Now, what we ought to do is get you on one coast and your twin on the other, and toss one of you a skunk. That would be a conclusive test, right?
 
 [02:39:31] Caller 24 (Russ):  
-Well, it's just I take everything with a grain of salt, and I hear a lot of the stories, but then when I compare it to my own experience, you know, I end up saying, " Well, you know, it could be."
+Well, it's just I take everything with a grain of salt, and I hear a lot of the stories, but then when I compare it to my own experience, you know, I end up saying, "Well, you know, it could be."
 
 [02:39:42] Art Bell:  
 Well, if it sure with twins, I absolutely believe it could be. So, why don't you and your twin try to do some experiments and some fairly serious ones at a distance? I mean, you don't have to have a skunk, really, but a you know, a cologne or a perfume or a distinctive smell of some kind.
@@ -2927,7 +2927,7 @@ He's dead, exactly.
 And his music lives on, and I like a lot of Elvis music. Exactly.
 
 [02:47:46] Caller 26:  
-As an Elvis fan, I think that even if he's not dead, I think as Elvis fans, we should respect his wishes. If he chooses to fake his death, then we, as Elvis fans, need to say, " Okay, he had his reasons. Accept it. Don't try to search for him. He's, you know, if he's dead, so be it. If he chooses to be alive and fake his death, so be it."
+As an Elvis fan, I think that even if he's not dead, I think as Elvis fans, we should respect his wishes. If he chooses to fake his death, then we, as Elvis fans, need to say, "Okay, he had his reasons. Accept it. Don't try to search for him. He's, you know, if he's dead, so be it. If he chooses to be alive and fake his death, so be it."
 
 [02:48:08] Art Bell:  
 See, you do, you do, you do think he's alive, don't you?

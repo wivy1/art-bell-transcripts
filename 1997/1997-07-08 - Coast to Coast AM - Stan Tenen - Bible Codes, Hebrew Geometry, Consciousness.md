@@ -1796,7 +1796,7 @@ Yeah, the thing that I want to find out also is why has NASA or the federal gove
 I wasn't aware of that.
 
 [03:10:14] Caller 15 (Marcos):  
-Oh yeah, that's one of the things that appeared in one of the analog science articles that I read some time back. It was speculative fiction, but there was also something to do with what is it? The Pioneer or Conestoga, the private spacecraft research team that wanted to put space exploration on a private footing. They've hit the ceiling that they can only go up to, I believe, at 65,000 feet before they hit a federally imposed mandate that says, " No, you may not travel in a private aircraft above 65,000," because NASA wants to have that as their own preserve.
+Oh yeah, that's one of the things that appeared in one of the analog science articles that I read some time back. It was speculative fiction, but there was also something to do with what is it? The Pioneer or Conestoga, the private spacecraft research team that wanted to put space exploration on a private footing. They've hit the ceiling that they can only go up to, I believe, at 65,000 feet before they hit a federally imposed mandate that says, "No, you may not travel in a private aircraft above 65,000," because NASA wants to have that as their own preserve.
 
 [03:10:44] Art Bell:  
 Well, interesting. I went on the I got an opportunity to travel on the Concorde to Paris, and we flew at 65,000 feet.
@@ -1859,7 +1859,7 @@ Okay, but that doesn't mean that we haven't landed, and we've been getting photo
 True, but you know, maybe the pattern's being broken simply because Richard has stumbled onto this thing.
 
 [03:15:39] Art Bell:  
-Okay, that would. Okay, sir, sir, sir. Even that would be reasonable for Richard to have said. Okay, he would have, in other words, acknowledged that we are there and said, " I believe that the reason it didn't occur on the twentieth was because we exposed the pattern." I could have swallowed that if he had come on and said, " I was wrong. We're on Mars, and here's why I think we landed on Mars on the fourth."
+Okay, that would. Okay, sir, sir, sir. Even that would be reasonable for Richard to have said. Okay, he would have, in other words, acknowledged that we are there and said, "I believe that the reason it didn't occur on the twentieth was because we exposed the pattern." I could have swallowed that if he had come on and said, "I was wrong. We're on Mars, and here's why I think we landed on Mars on the fourth."
 
 [03:16:05] Caller 17 (Chris):  
 Yeah.

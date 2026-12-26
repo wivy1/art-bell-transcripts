@@ -10,7 +10,7 @@ Talk Radio 710 KCMO. This is Coast to Coast AM with George Noory on Premiere Rad
 [00:01:13] George Noory:  
 Well, good morning, good evening, wherever you may be across the nation, across the world. I'm George Noory, and if I'm here, well, that means Art Bell is not. I will be with you through Wednesday. Art is still nursing that very, very sore back, and it's quite an ordeal. And you know, maybe it'll be worthwhile this week to do one of those positive mind experiments. Maybe that'll help out. So, our best to Art Bell, and I'll be sitting in until they tell me not to. Now, I hope everyone who has served or is serving in the United States military had an enjoyable Veterans' weekend and day. And we here at Coast to Coast all salute all of you.
 
-Well, this morning I woke up to a frantic call from a friend of mine who said, " George, you're not going to believe this, another plane crash." Now, you know what it's like when you first get woken up by a phone. You feel kind of groggy. You're not sure. You don't have your bearings. I do remember saying, " Oh no, here we go again." But I don't think that's the case this time. I think this was truly an accident, and we'll talk more about that in our open line segment of the program. Lots to talk about tonight. This hour, we will have open lines for you. Next hour, a discussion about a situation that occurred in 1989.
+Well, this morning I woke up to a frantic call from a friend of mine who said, "George, you're not going to believe this, another plane crash." Now, you know what it's like when you first get woken up by a phone. You feel kind of groggy. You're not sure. You don't have your bearings. I do remember saying, "Oh no, here we go again." But I don't think that's the case this time. I think this was truly an accident, and we'll talk more about that in our open line segment of the program. Lots to talk about tonight. This hour, we will have open lines for you. Next hour, a discussion about a situation that occurred in 1989.
 
 It was a major announcement regarding almost unlimited free energy. But something happened. It went away, and we're going to find out why. And by the way, if you need any information about guests, Art Bell's email. If you want to email me, just go to Art Bell's website at www.artbell.com. It's simple as that. And just ahead, breaking stories of the day. Your phone call, so don't touch that dial. I'm George Noory, and this is Coast to Coast AM.
 
@@ -497,7 +497,7 @@ Talk Radio 710 KCMO.
 Premiere Radio Networks, this is Coast to Coast AM with George Noory.
 
 [00:48:25] George Noory:  
-Oh, welcome to Coast to Coast AM. I'm George Noory. You know, I was filling up my car a couple days ago, and after I got it filled up, I forgot my wallet. Now, I was at a gas station where they didn't know who I was. I had no identification on me. I didn't have any money on me. You talk about embarrassing. I kept saying to myself, " Gosh, if this stuff was only free." Well, when the executives from Coast to Coast called me and said, " Hey, Art's back is still sore. Can you do some shows?" I said, " Sure." What's what's our first topic? What are we going to get into? And they said, " Infinite energy, free energy." And I said, " Yes." So that's what we're talking about this hour, right here on Coast to Coast AM.
+Oh, welcome to Coast to Coast AM. I'm George Noory. You know, I was filling up my car a couple days ago, and after I got it filled up, I forgot my wallet. Now, I was at a gas station where they didn't know who I was. I had no identification on me. I didn't have any money on me. You talk about embarrassing. I kept saying to myself, " Gosh, if this stuff was only free." Well, when the executives from Coast to Coast called me and said, "Hey, Art's back is still sore. Can you do some shows?" I said, "Sure." What's what's our first topic? What are we going to get into? And they said, "Infinite energy, free energy." And I said, "Yes." So that's what we're talking about this hour, right here on Coast to Coast AM.
 
 [00:49:19] Unknown Speaker 1 (recording):  
 KCMO. KCMO.
@@ -538,7 +538,7 @@ No, in fact, it wasn't dramatically more in the sense that it wasn't like thousa
 Yeah,
 
 [00:56:40] Eugene Mallove:  
-That was wasn't anything but radioactive. But going back to the original story, they did very careful bookkeeping on this heat process, and they found out that the amount of energy coming out was so large relative to the what could possibly be Explained by any kind of ordinary chemical reaction, they said, " You know, this has to be nuclear." In fact, we think it's related to fusion. We don't know exactly what kind of fusion it is.
+That was wasn't anything but radioactive. But going back to the original story, they did very careful bookkeeping on this heat process, and they found out that the amount of energy coming out was so large relative to the what could possibly be Explained by any kind of ordinary chemical reaction, they said, "You know, this has to be nuclear." In fact, we think it's related to fusion. We don't know exactly what kind of fusion it is.
 
 [00:57:09] George Noory:  
 Well, I was going to say they were not sure what they had there.
@@ -568,7 +568,7 @@ They've done absolutely nothing.
 What if you went past 8,500 words? They wouldn't have looked at it, or what?
 
 [01:00:10] Eugene Mallove:  
-Well, I don't know. 8,500 words is maybe a lot, but the executive summary of 500 words basically says, " Mr. President, you don't have to accept this or give funding for this or do anything, but to just just one thing: say you're interested in it and have it investigated." What happened in 1989 was a tragedy and a travesty. It was a kangaroo court. 22 so-called experts from academia were picked by the Department of Energy. This was during the first Bush administration, and the Clinton administration was no better, by the way.
+Well, I don't know. 8,500 words is maybe a lot, but the executive summary of 500 words basically says, "Mr. President, you don't have to accept this or give funding for this or do anything, but to just just one thing: say you're interested in it and have it investigated." What happened in 1989 was a tragedy and a travesty. It was a kangaroo court. 22 so-called experts from academia were picked by the Department of Energy. This was during the first Bush administration, and the Clinton administration was no better, by the way.
 
 [01:00:51] George Noory:  
 All right. Well, let's not get into the politics. I want to get into the guts of this energy story.
@@ -683,7 +683,7 @@ Yes, it does. But in a way, it's gotten. This is 13 years now. Remember, almost 
 Hey, welcome to the real world.
 
 [01:08:33] Eugene Mallove:  
-I know. I was in the imaginary world. I had no idea how bigoted and outrageous so-called scientists could be. I had no idea. Now, many people will say... I have a colleague, Jed Rothwell, is a friend of mine who's more in business than than in science. He said, " Well, of course, that's what did you expect would happen?" Well, maybe he was right. In other words, this outrageous treatment of a subject which should, at the very least, have gotten an impartial hearing. And if it had gotten an impartial hearing, they certainly would have concluded, you know, the evidence is building up. Maybe we cannot determine yes or no in four to five months that it's real or not real.
+I know. I was in the imaginary world. I had no idea how bigoted and outrageous so-called scientists could be. I had no idea. Now, many people will say... I have a colleague, Jed Rothwell, is a friend of mine who's more in business than than in science. He said, "Well, of course, that's what did you expect would happen?" Well, maybe he was right. In other words, this outrageous treatment of a subject which should, at the very least, have gotten an impartial hearing. And if it had gotten an impartial hearing, they certainly would have concluded, you know, the evidence is building up. Maybe we cannot determine yes or no in four to five months that it's real or not real.
 
 But perhaps we should spend a little more money and time before we throw the baby out with the bathwater.
 
@@ -828,7 +828,7 @@ Which means you have to have only a tiny amount of mercury or cesium fuel that i
 What I find fascinating is that this universe seems to have everything we need to do whatever we need to do,
 
 [01:24:35] Eugene Mallove:  
-Except human beings with their armoring, as it were, and their bad behavior and their just unbelievable obstinacy in denying realities, okay, that are brought to them on silver platters on occasion. Human beings are their own worst enemy. There's very little doubt about that. Look at the strife in the world today. Do we really need the strife? Of course not, but we're doing it anyway. Do we really need to tell scientists who come to the world and say, " Here, I have a discovery. We're not sure exactly what it is, but why don't you look at it, okay, and investigate it? And then maybe, since we see it and we're convinced it's real, maybe you will too."
+Except human beings with their armoring, as it were, and their bad behavior and their just unbelievable obstinacy in denying realities, okay, that are brought to them on silver platters on occasion. Human beings are their own worst enemy. There's very little doubt about that. Look at the strife in the world today. Do we really need the strife? Of course not, but we're doing it anyway. Do we really need to tell scientists who come to the world and say, "Here, I have a discovery. We're not sure exactly what it is, but why don't you look at it, okay, and investigate it? And then maybe, since we see it and we're convinced it's real, maybe you will too."
 
 But instead of that, they get run out of the country. You know, Stanley Pons, an American citizen,
 
@@ -909,7 +909,7 @@ How much do you think the generator would cost?
 I think in the beginning they would cost less than ten thousand, and I think eventually they would cost probably less than or approximately what a current heating system.
 
 [01:33:36] George Noory:  
-Well, here's the thing, though. Americans might say, " Well, it's him spending one hundred and fifty dollars a month for electricity. I'm spending about one hundred and twenty dollars a month for natural gas. That's two hundred and seventy. So I'm spending about three grand for, and you're not talking about your car yet. So, spending about three grand a year for utilities in my house. Do I want to spend ten grand, which is three and a half years? Da da da." I guess in the long run, you'd save money, right?
+Well, here's the thing, though. Americans might say, "Well, it's him spending one hundred and fifty dollars a month for electricity. I'm spending about one hundred and twenty dollars a month for natural gas. That's two hundred and seventy. So I'm spending about three grand for, and you're not talking about your car yet. So, spending about three grand a year for utilities in my house. Do I want to spend ten grand, which is three and a half years? Da da da." I guess in the long run, you'd save money, right?
 
 [01:34:06] Eugene Mallove:  
 Oh, without question. No question at all. And not only that, you'd feel so good about it because you wouldn't have. We would. We would be energy independent of foreign sources.
@@ -1614,7 +1614,7 @@ No, no, no, no, no, no, no. You're making a mistake because the computer, if I m
 I never make a mistake.
 
 [02:55:18] Eugene Mallove:  
-No, no, no. Listen, make the analogy again. The computer that sits on your desk today, the personal computer, it's doing millions and millions of calculations per second. Okay. You're not paying for those calculations. No one comes in with a meter and says, " Oh, you made so many multiplications, you know, to do the various things the computers do."
+No, no, no. Listen, make the analogy again. The computer that sits on your desk today, the personal computer, it's doing millions and millions of calculations per second. Okay. You're not paying for those calculations. No one comes in with a meter and says, "Oh, you made so many multiplications, you know, to do the various things the computers do."
 
 [02:55:40] George Noory:  
 Yeah, but somebody made the money selling me the computer.
@@ -1909,7 +1909,7 @@ Another venture failed. Huh.
 No, no, it was completely on a fiction, namely that Dennis Lee and his group actually have the wherewithal to make anything like that, they don't apparently, and he certainly doesn't have one. If he had one, he should show a report, a technical report. He doesn't have to sell them yet. I'm not objecting on that basis, but if he has a device that he claims is going to generate free energy, and it is possible to do this, I know because I've seen it in real devices that I've personally tested. Okay, but if he has one, at least he should report some kind of numbers from it, or have someone report numbers from it, and then and that's it.
 
 [03:08:13] George Noory:  
-Is this going to be? But is this going to be one of those things, Gene, where people will just pop out of nowhere and say, " We've got this now. We've been waiting on it, and now we're ready to go."
+Is this going to be? But is this going to be one of those things, Gene, where people will just pop out of nowhere and say, "We've got this now. We've been waiting on it, and now we're ready to go."
 
 [03:08:23] Eugene Mallove:  
 Yeah. Well, that's
@@ -2300,7 +2300,7 @@ He disappeared. I have a copy of it someplace on video, but there he is. Took pl
 Yeah, go ahead.
 
 [03:41:53] Caller 28 (Jim):  
-It took place in the 1920s, judging by the cars which were driven at that time and I guess was a vice president or some federal official who drove up, and this man comes up to him, very well dressed, and he says, " Excuse me for interrupting you." You know, he pulled up in front of the White House or wherever it was. He says, " Excuse me for interrupting you, but I just had to get your attention." Uh huh. And he proceeds to empty all the gasoline out of the gas tank, takes a garden hose, and fills it up with water, and drops two pills in it. Uh huh. And the security guards, of course, are kind of shook up about the sort of man he was with.
+It took place in the 1920s, judging by the cars which were driven at that time and I guess was a vice president or some federal official who drove up, and this man comes up to him, very well dressed, and he says, "Excuse me for interrupting you." You know, he pulled up in front of the White House or wherever it was. He says, "Excuse me for interrupting you, but I just had to get your attention." Uh huh. And he proceeds to empty all the gasoline out of the gas tank, takes a garden hose, and fills it up with water, and drops two pills in it. Uh huh. And the security guards, of course, are kind of shook up about the sort of man he was with.
 
 But anyway, to make a long story short, they put they develop put together an engine in a laboratory, and under totally controlled conditions. They drop these two pills into the water. First, they test the water to make sure there's nothing in it.
 

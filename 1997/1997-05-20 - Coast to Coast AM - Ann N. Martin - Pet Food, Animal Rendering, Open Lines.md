@@ -2698,7 +2698,7 @@ I was listening to you earlier and I fell asleep. And when I was listening to yo
 It's better that you don't catch a show like this in pieces for exactly that reason.
 
 [02:46:49] Caller 30:  
-Well, it just kept on going like that. I said, " Am I cracking up?" do You know that they do eat fetuses in China, and that is the next.
+Well, it just kept on going like that. I said, "Am I cracking up?" do You know that they do eat fetuses in China, and that is the next.
 
 [02:46:57] Art Bell:  
 I am aware of that. Yes.

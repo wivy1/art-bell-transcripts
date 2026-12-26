@@ -44,7 +44,7 @@ Okay. Using this as as a comparison point, you know the concentration of many mi
 Yes.
 
 [00:17:36] Caller 1:  
-Could it be possible that it's simply all over the years wishful thinking of all the students in school saying, " Hurry up, three fifteen! Hurry up, three fifteen! I want to get out of here." And could all of these thoughts then, do you think, have finally caught up to us and sped time up?
+Could it be possible that it's simply all over the years wishful thinking of all the students in school saying, "Hurry up, three fifteen! Hurry up, three fifteen! I want to get out of here." And could all of these thoughts then, do you think, have finally caught up to us and sped time up?
 
 [00:17:58] Art Bell:  
 I remember in school sitting there watching a clock, just like the one I've got right now, by the way.
@@ -83,7 +83,7 @@ Well, my, and it's very difficult for me to put this into the words, but
 We'll try.
 
 [00:23:44] Caller 2:  
-Okay. The best thing that I could come up with as a starting point is there's a I don't know if it's a phrase from the Bible or if it's just something I heard in church. It said, " As it was in the beginning, it is now, and ever shall be."
+Okay. The best thing that I could come up with as a starting point is there's a I don't know if it's a phrase from the Bible or if it's just something I heard in church. It said, "As it was in the beginning, it is now, and ever shall be."
 
 [00:23:59] Art Bell:  
 Well,
@@ -92,7 +92,7 @@ Well,
 and
 
 [00:24:00] Art Bell:  
-quarter after three. No, I don't. I'm just joking with you. Of course, I understand what you're saying, but I think in the beginning, to use that phrase, there was not time, there was not space, because there was nothing. The only way we can measure time is the movement of two objects. So the first time, instead of a vacuum of nothing, there were two objects. They had a relationship to each other, and they were moving. So people could say, " Ooh, look, movement!" And then they could measure that movement, and it would come back again and again and again, like the moon going around or whatever. And therefore, you could measure time.
+quarter after three. No, I don't. I'm just joking with you. Of course, I understand what you're saying, but I think in the beginning, to use that phrase, there was not time, there was not space, because there was nothing. The only way we can measure time is the movement of two objects. So the first time, instead of a vacuum of nothing, there were two objects. They had a relationship to each other, and they were moving. So people could say, "Ooh, look, movement!" And then they could measure that movement, and it would come back again and again and again, like the moon going around or whatever. And therefore, you could measure time.
 
 [00:24:44] Caller 2:  
 Well, I suppose in that context, you could say you're right, except the way I see it is the movement. You know, the universe has been the same all the time. You know, the and but mankind has figured out a way to measure.

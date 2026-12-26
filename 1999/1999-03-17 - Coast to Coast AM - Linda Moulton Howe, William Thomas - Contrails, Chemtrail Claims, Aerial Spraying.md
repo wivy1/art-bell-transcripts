@@ -1813,7 +1813,7 @@ Well, contrails or chemtrails? Well,
 these were in a grid pattern. They looked like tic tac toe in the sky. This was have been southwestern New Jersey. It's hard to tell. They were at a high altitude, so it could have been like the Delaware area, or possibly extending over southeastern Pennsylvania. And it was very strange. I, you know, grew up in this area. It's very heavily traveled area for aircraft, military and civilian. And I've never seen it like this before. It was a bright, clear morning, and very still, very calm, which I would think would be ideal for spraying. Very high altitude. I'm ex-military. I was Air Force. I have seen lots of different things, and as I said, it's a very heavily traveled area. But I'm wondering: where are the air traffic controllers? There must be people who, with the FAA and various airports, must have some knowledge of being at a certain time, certain place, having having things on radar that could verify.
 
 [03:22:24] William Thomas:  
-By law, you must be under radar contact above certain altitudes. Certainly, up in the 30,000 foot range, you must be under radar surveillance. Your transponder must be operating. That transponder will give you heading, airspeed, and altitude. It will give the type aircraft and the airline you belong to, if you belong to an airline. That is, the air traffic controllers are still mum on this issue. They've been called in cities. I've gotten reports, and they say to a man and a woman, " Nothing on our scopes." I have some close friends who called; they were watching the aircraft spread these trails, and as they were watching, the radar controller said, " Nothing on our scopes." Maybe they better get some new radars, or maybe somebody with a conscience can come forward and tell us either nothing is going on and prove it, or give us some inside information.
+By law, you must be under radar contact above certain altitudes. Certainly, up in the 30,000 foot range, you must be under radar surveillance. Your transponder must be operating. That transponder will give you heading, airspeed, and altitude. It will give the type aircraft and the airline you belong to, if you belong to an airline. That is, the air traffic controllers are still mum on this issue. They've been called in cities. I've gotten reports, and they say to a man and a woman, " Nothing on our scopes." I have some close friends who called; they were watching the aircraft spread these trails, and as they were watching, the radar controller said, "Nothing on our scopes." Maybe they better get some new radars, or maybe somebody with a conscience can come forward and tell us either nothing is going on and prove it, or give us some inside information.
 
 [03:23:23] Caller 13 (Dan):  
 Okay, thank you very much.
@@ -1888,7 +1888,7 @@ Hi, gentlemen. This is Larry from Fort Lauderdale.
 Yes, sir.
 
 [03:27:49] Caller 16 (Larry):  
-Good evening. I had two two comments and slash questions. The fact that they are doing the grid patterns tells me that it gives us the right to to say, " Hey, you're not hiding something." The the military rules and regulations that say we can't know certain things is is out the window. The minute that they do that in plain daylight in front of the entire country, has anybody gone to the Pentagon press office, knocked on the door, and says, " What's going on?"
+Good evening. I had two two comments and slash questions. The fact that they are doing the grid patterns tells me that it gives us the right to to say, "Hey, you're not hiding something." The the military rules and regulations that say we can't know certain things is is out the window. The minute that they do that in plain daylight in front of the entire country, has anybody gone to the Pentagon press office, knocked on the door, and says, "What's going on?"
 
 [03:28:21] William Thomas:  
 Well, I've approached the Air Force through a DOD source and have gotten no response whatsoever. The only official response from the military has been from an Air Force spokesperson in Las Vegas saying that, " Oh, this is routine fuel dumping." There's nothing routine about dumping fuel and pathogens for hours and hours over populated areas. But the long answer to your question: No, we can't get a straight official answer.
@@ -1915,7 +1915,7 @@ Project Mogul, Project Mogul was then top secret. Right, they'd lied on the spot
 This is well,
 
 [03:29:33] Art Bell:  
-it would have done you a damn bit of good to know the name Project Mogul. They'd have said, " Huh." Delayed Christmas traffic.
+it would have done you a damn bit of good to know the name Project Mogul. They'd have said, "Huh." Delayed Christmas traffic.
 
 [03:29:41] Caller 16 (Larry):  
 But don't you time compression? Don't you think, Art, that if you knew the name of this and you talked to some pilots that did have a conscience, as as William spoke earlier, that they would then start to loosen up? I mean, these people are not from another planet. They live off base. Yeah,
@@ -1939,7 +1939,7 @@ Look. Look, let's say that you're a pilot. All right, okay, sir.
 Yeah.
 
 [03:30:19] Art Bell:  
-Just for the sake of this little exercise, let's say that I'm from some black government agency, and I come to you and I say, " Look, Mr. So-and-so, I know you do a lot of flying, and I know you love your country. We have information that there's going to be a biological attack on the United States. We can't announce it to the American people because they're going to panic. We can, however, attempt to mass inoculate the people. Would you be willing to help us out?"
+Just for the sake of this little exercise, let's say that I'm from some black government agency, and I come to you and I say, "Look, Mr. So-and-so, I know you do a lot of flying, and I know you love your country. We have information that there's going to be a biological attack on the United States. We can't announce it to the American people because they're going to panic. We can, however, attempt to mass inoculate the people. Would you be willing to help us out?"
 
 [03:30:50] Caller 16 (Larry):  
 Well, they would all say yes.

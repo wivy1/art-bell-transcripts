@@ -538,9 +538,9 @@ And I screamed at him, "Get out of here now, or I'll kill you!"
 That should have impressed him.
 
 [00:33:58] Caller 12 (Beth):  
-His eyes got big, really big, and he couldn't move. I could just hear him saying, " Old feet, don't fail me now."
+His eyes got big, really big, and he couldn't move. I could just hear him saying, "Old feet, don't fail me now."
 
-And he finally ran. I went and called the police. My folks actually arrived home before the police got there, which they got there quickly. And that was it. The reason this happened, I had lost a kitten a few days before, and I'd gone around the neighborhood asking about the kitten. I came to this old house, had the father and about three grown men, and they said, " I don't know. Come on in. I'll ask my brothers." And I said, " No thanks," and ran home.
+And he finally ran. I went and called the police. My folks actually arrived home before the police got there, which they got there quickly. And that was it. The reason this happened, I had lost a kitten a few days before, and I'd gone around the neighborhood asking about the kitten. I came to this old house, had the father and about three grown men, and they said, "I don't know. Come on in. I'll ask my brothers." And I said, "No thanks," and ran home.
 
 [00:34:41] Art Bell:  
 So, what was it? One of the brothers?
@@ -1893,7 +1893,7 @@ I know how that goes.
 And he never got there. I fell asleep, and a couple hours later, I woke up again. The yellow glow was gone, and by this time, I had to tinkle real bad. So I got out, didn't have any hesitation, got out, went to the bathroom, and walked to this little dirt knoll that was real close by the road. There, looking for my boyfriend, but he was nowhere in sight. But I could see his tire tracks had been on the road.
 
 [01:27:20] Caller 50 (Cindy):  
-So I thought, well, the only other place he could be is at his sister's house. So I drove over to his sister's house, and sure enough, there he was. And I said, " How come you didn't come out? You know, how come you didn't come out to the desert there to meet me?" He said, " I was out there." He said, " I could see where your truck pulled in, but your truck wasn't there." He said, " I couldn't see where your truck left, but I could see where it pulled in." And I said, " Boy, that's really strange because I could see your track, but I never saw your truck." So then I started thinking about the yellow glow on in you know in the sky, and and I started.
+So I thought, well, the only other place he could be is at his sister's house. So I drove over to his sister's house, and sure enough, there he was. And I said, "How come you didn't come out? You know, how come you didn't come out to the desert there to meet me?" He said, "I was out there." He said, "I could see where your truck pulled in, but your truck wasn't there." He said, "I couldn't see where your truck left, but I could see where it pulled in." And I said, "Boy, that's really strange because I could see your track, but I never saw your truck." So then I started thinking about the yellow glow on in you know in the sky, and and I started.
 
 [01:27:48] Art Bell:  
 We got to keep your story straight here. It was orange when you began.
@@ -3025,7 +3025,7 @@ And a friend told me that we could get a camping permit inside the live bombing 
 Really,
 
 [02:06:35] Caller 84 (Rich):  
-And yeah, well, I said that's like no way. Well, he called me back and he said, " We're on, let's go." So I got some vacation time and went down there.
+And yeah, well, I said that's like no way. Well, he called me back and he said, "We're on, let's go." So I got some vacation time and went down there.
 
 [02:06:43] Art Bell:  
 Let me understand why you would want to get a camping permit in a bombing range.
@@ -3055,7 +3055,7 @@ Drive up to the flight line. They told us that they we just we figured we go to 
 Right.
 
 [02:07:46] Caller 84 (Rich):  
-And the staff sergeant there asked us what we wanted. We said we wanted to get a permit for the bombing range. So he said, " Okay, so you really want to go out there? No one's died this week." And he kind of laughed, and we kind nervously laughed, and he said, " Oh, it's a bad joke."
+And the staff sergeant there asked us what we wanted. We said we wanted to get a permit for the bombing range. So he said, "Okay, so you really want to go out there? No one's died this week." And he kind of laughed, and we kind nervously laughed, and he said, "Oh, it's a bad joke."
 
 [02:08:00] Art Bell:  
 Yeah.
@@ -3067,13 +3067,13 @@ And he says, " Okay, well here's the map, and you can either camp in area A or a
 Gotcha.
 
 [02:08:26] Caller 84 (Rich):  
-And you could only go into one of these two areas from one of the two highways. So, so we. But a lot of other stuff happened that were equally amazing, though. Like right at that moment, a small plane landed on the runway there at the Air Force Base, and every. And he says, " Oh, it's probably so and so coming in from Luke." And they said, " No, sir, civilian." And he popped up, looked out the window, and this small Cessna was coming down the runway, and so you know they alert all the security, and everyone leaves the building, and my friend and I are left alone inside the flight line building.
+And you could only go into one of these two areas from one of the two highways. So, so we. But a lot of other stuff happened that were equally amazing, though. Like right at that moment, a small plane landed on the runway there at the Air Force Base, and every. And he says, "Oh, it's probably so and so coming in from Luke." And they said, "No, sir, civilian." And he popped up, looked out the window, and this small Cessna was coming down the runway, and so you know they alert all the security, and everyone leaves the building, and my friend and I are left alone inside the flight line building.
 
 [02:09:01] Art Bell:  
 Yes.
 
 [02:09:01] Caller 84 (Rich):  
-And we have almost control, complete control of the base. And my friend joked and said to me, says, " If you wanted to steal something, this would be a good time to do it." So anyway, beside that, beside that one little tangent there, we went off and camped inside the Barry Goldwater Impact Range. We watched A-10 tank killers fly about several hundred feet above our campsite off to their bombing sites. We could hear the guns going off in the distance, and they would fly back right over our campsite.
+And we have almost control, complete control of the base. And my friend joked and said to me, says, "If you wanted to steal something, this would be a good time to do it." So anyway, beside that, beside that one little tangent there, we went off and camped inside the Barry Goldwater Impact Range. We watched A-10 tank killers fly about several hundred feet above our campsite off to their bombing sites. We could hear the guns going off in the distance, and they would fly back right over our campsite.
 
 [02:09:29] Art Bell:  
 That's it.
@@ -3139,13 +3139,13 @@ All right. So I pulled into a supermarket to pick up some items for a barbecue I
 Sure.
 
 [02:12:31] Caller 86 (Gary):  
-And I came back out, and the woman was still in the car, but she was screaming. She was holding the back of the head, back of her head, and she said, " Somebody shot me in the back of the head, in my head. Please help." So I had a cell phone with me, so I called 911.
+And I came back out, and the woman was still in the car, but she was screaming. She was holding the back of the head, back of her head, and she said, "Somebody shot me in the back of the head, in my head. Please help." So I had a cell phone with me, so I called 911.
 
 [02:12:48] Art Bell:  
 Yeah.
 
 [02:12:48] Caller 86 (Gary):  
-And the cops came. And the paramedics came right soon after that. And they couldn't get in the door. She wouldn't open the door. She was holding the back of the head with both hands. She screamed, " Somebody shot me! Somebody shot me!" So the cops tried to get in the car, and then the paramedics tried to get in the car, and finally they- somebody punched the window to force their way in, and they got to the woman, and they examined her, and all of a sudden the cops and the firemen started laughing.
+And the cops came. And the paramedics came right soon after that. And they couldn't get in the door. She wouldn't open the door. She was holding the back of the head with both hands. She screamed, "Somebody shot me! Somebody shot me!" So the cops tried to get in the car, and then the paramedics tried to get in the car, and finally they- somebody punched the window to force their way in, and they got to the woman, and they examined her, and all of a sudden the cops and the firemen started laughing.
 
 [02:13:18] Art Bell:  
 Laughing?
@@ -3301,7 +3301,7 @@ Yes.
 Fire away.
 
 [02:16:22] Caller 90 (JJ):  
-Okay, I've got a friend of mine that had some neighbors, and she was taking care of their animals for them. And so I was down there one day, and she said, " Come on down and help me." And these people were not very clean people. So she was taking care of some birds in the house, and I went around the back to take care of some animals in the back. And as I was feeding the animals in the back, I turned the corner where the washer was, and there, laying on the ground on the concrete, was the outline of a dead cat that had decomposed, and the only thing I could see was the outline of the body and the whiskers still on the concrete.
+Okay, I've got a friend of mine that had some neighbors, and she was taking care of their animals for them. And so I was down there one day, and she said, "Come on down and help me." And these people were not very clean people. So she was taking care of some birds in the house, and I went around the back to take care of some animals in the back. And as I was feeding the animals in the back, I turned the corner where the washer was, and there, laying on the ground on the concrete, was the outline of a dead cat that had decomposed, and the only thing I could see was the outline of the body and the whiskers still on the concrete.
 
 [02:17:15] Art Bell:  
 That's horrible.
@@ -3727,7 +3727,7 @@ Yes, Art. This is Ben Coyle from Santa Monica, California.
 Hi, Ben.
 
 [02:34:20] Caller 101 (Ben):  
-Hi. I was calling because this could be an Art Bell exclusive, thanks to the news sources not being in on the holiday and that kind of happenstance. I took my 13-year-old nephew with me to the Santa Monica Bay this afternoon, and we wanted to do a little fishing because recently California had this story where the catfish were dumped in the wrong pond, and on the local news, it's been showing loads of people catching catfish out of a pond that should have supplied a lake with these catfish. So I said, " Well, let's go do some of our fishing here and in our town."
+Hi. I was calling because this could be an Art Bell exclusive, thanks to the news sources not being in on the holiday and that kind of happenstance. I took my 13-year-old nephew with me to the Santa Monica Bay this afternoon, and we wanted to do a little fishing because recently California had this story where the catfish were dumped in the wrong pond, and on the local news, it's been showing loads of people catching catfish out of a pond that should have supplied a lake with these catfish. So I said, "Well, let's go do some of our fishing here and in our town."
 
 [02:35:02] Art Bell:  
 Right.
@@ -4003,7 +4003,7 @@ Oh well, the next okay, then this will probably add to it though. But the next m
 Oh, really?
 
 [02:44:07] Caller 112 (Oliver):  
-Yeah, and he-I told him that's what I told the girl, and he turned totally white and just about fainted when, when you know, he talked to her, and she said, " Yeah, that's what I said."
+Yeah, and he-I told him that's what I told the girl, and he turned totally white and just about fainted when, when you know, he talked to her, and she said, "Yeah, that's what I said."
 
 [02:44:16] Art Bell:  
 Well, it is an interesting story, but it's not the kind of story that I would put to the panel. Nor do I now have time to put it to the panel. But if you have any other serious visions,

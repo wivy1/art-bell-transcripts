@@ -1317,7 +1317,7 @@ I am too. I have a question for you regarding a phenomena that I have discovered
 All right. Is this something that only you hear, or is this a real physical manifestation? Something that others in the house could also hear?
 
 [02:18:42] Caller 9 (Brooke):  
-Well, there was a gentleman here one day, and he was in the driveway, and I said that I had heard the hum, and I told him about it, and I asked him to listen for it, and he claimed he heard it. And I said, " Now, don't tell me you heard it if you didn't hear it. Just tell me the truth." He said he heard it, but the strangest thing that happened was about two weeks later, at about three o'clock in the morning, at his house, which is 20 miles north of here and closer to Canada. His little 10-year-old daughter woke up at three o'clock in the morning and was crying, and he went into her room, and he said, " What's the matter? And why are you crying?" And she said, " Daddy, daddy, I hear this hum. I hear this hum," and he heard it also. And a few weeks after that, I was in a neighbor's house up the street, and unfortunately, the guy was hard of hearing, but I heard this hum.
+Well, there was a gentleman here one day, and he was in the driveway, and I said that I had heard the hum, and I told him about it, and I asked him to listen for it, and he claimed he heard it. And I said, "Now, don't tell me you heard it if you didn't hear it. Just tell me the truth." He said he heard it, but the strangest thing that happened was about two weeks later, at about three o'clock in the morning, at his house, which is 20 miles north of here and closer to Canada. His little 10-year-old daughter woke up at three o'clock in the morning and was crying, and he went into her room, and he said, "What's the matter? And why are you crying?" And she said, "Daddy, daddy, I hear this hum. I hear this hum," and he heard it also. And a few weeks after that, I was in a neighbor's house up the street, and unfortunately, the guy was hard of hearing, but I heard this hum.
 
 [02:19:45] Art Bell:  
 Well, that's right. I'll tell you what. I've heard enough. I want you to listen to something. There is a breaking story from Germany.
@@ -2076,7 +2076,7 @@ Well, I mean, if they've been here since then, then they know we got tossed out 
 Oh yeah.
 
 [02:50:53] Art Bell:  
-And so they may have they may be so far beyond us that they'll look at our behavior and they'll say, " It was the apple then, now it's plutonium, and look what they're doing."
+And so they may have they may be so far beyond us that they'll look at our behavior and they'll say, "It was the apple then, now it's plutonium, and look what they're doing."
 
 [02:52:25] Art Bell:  
 Some nights stuff just happens. Stuff happens, right? Listen to me very carefully. This is one broadcast you're going to want to call your friends up about later in the day and have them listen to on the web. You're certainly going to want to have them see the photographs we've got, the 409 circle crop circle in Wiltshire, and now the face in Wiltshire, and of course the ghost video that's on MPEG that you can actually download and play yourself and/or send to your friends. All of that's on the website tonight. But the face. Oh, Mary, the face. Oh God, what are we gonna do about this one? This one is gonna blow absolutely everybody away out there. There's no doubt about it. It's a face, and it's not all that human.

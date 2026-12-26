@@ -1397,13 +1397,13 @@ All right. Well, there was also a NASA response to the program, which was kind o
 And they quoted this fellow.
 
 [02:20:05] Art Bell:  
-NASA put a put a site up. I guess the title of the program was " Did we go to the moon?" or something like that. And NASA put a site up that said, " Yes, we did." So it was it was interesting. And even I, it kind of wiped the smirk off my face a little bit. It's too bad you didn't see it. There was, I thought, very credible evidence that photographs had been altered. I mean, there was simply no question about it. Now, it may have been done for aesthetics, but somebody who will alter something for aesthetics, you know, to show a little of the American, a bit of the American flag without a line running through it, or a piece of equipment without a line going through it, you know they're airbrushing. I mean, they're airbrushing.
+NASA put a put a site up. I guess the title of the program was " Did we go to the moon?" or something like that. And NASA put a site up that said, "Yes, we did." So it was it was interesting. And even I, it kind of wiped the smirk off my face a little bit. It's too bad you didn't see it. There was, I thought, very credible evidence that photographs had been altered. I mean, there was simply no question about it. Now, it may have been done for aesthetics, but somebody who will alter something for aesthetics, you know, to show a little of the American, a bit of the American flag without a line running through it, or a piece of equipment without a line going through it, you know they're airbrushing. I mean, they're airbrushing.
 
 [02:20:53] Don Ecker:  
 Well, I had a former NASA employee by the name of Donna Tietze a few years ago go on the record emphatically that she witnessed airbrushing of anomalies out of photographs by NASA technicians. So I personally don't think there's any question that yes, they do. But when you come down to the moon program itself, you know, just for the fact of what they were going to show the public, they were going to show the public only their five star stuff.
 
 [02:21:22] Art Bell:  
-Or maybe they looked at the photographs, even the ones they released, the lower res, and they look at a photograph and they say, " Now look at this." Now you know if we if we release this, Ecker and Hoagland are going to get it. You know what's coming, right? Let's let's rid this out of here, even if it just looks questionable. I'm actually joking, Don. Hi, East of the Rockies. You're on the air with Don Ecker and Art Bell.
+Or maybe they looked at the photographs, even the ones they released, the lower res, and they look at a photograph and they say, "Now look at this." Now you know if we if we release this, Ecker and Hoagland are going to get it. You know what's coming, right? Let's let's rid this out of here, even if it just looks questionable. I'm actually joking, Don. Hi, East of the Rockies. You're on the air with Don Ecker and Art Bell.
 
 [02:21:47] Caller 3 (Julia):  
 Ah, good morning, gentlemen. This is Julia. I'm calling from Jamestown, PA.
@@ -1547,7 +1547,7 @@ You bet.
 Okay. Thank you very much. Oh, oh, no kidding.
 
 [02:29:20] Don Ecker:  
-Yeah, that's an antenna. First time. The first time I saw that, I went, " My God, what is that?" But a little research, and I discovered that was an antenna. I thought thought we really had something there.
+Yeah, that's an antenna. First time. The first time I saw that, I went, "My God, what is that?" But a little research, and I discovered that was an antenna. I thought thought we really had something there.
 
 [02:29:32] Art Bell:  
 First time caller line. You're on the air with Don Ecker. Hi.
@@ -1592,7 +1592,7 @@ Okay. How the original photographs were sent back to Earth during the unmanned l
 Slow scan.
 
 [02:31:25] Don Ecker:  
-That's correct. They were in orbit. They would take a scan of a section of the Moon, go around again, take another scan, and they would send all this telemetry back to Earth, where it was picked up, then printed out with identifying numbers. Then these photographs were patched together. However, some of the scans, as they were developing on board the spacecraft, they had fluid, they had developing fluid on there, and unfortunately, some of these photographs, the fluid spotted them. Now, when when Fred Steckling got those pictures and he looked at it, he said, " My God, that looks like a lake," and he identified them as such. And we know that there is no free-standing water on the Moon. There's no vegetation on the Moon, and he was just very mistaken. Which actually, in the kind of lunar research that I'm involved in, stuff like that over the years has given this type of esoteric research kind of a bad name. And you know, I admire Fred for going out on a limb, but his research should have been a little better.
+That's correct. They were in orbit. They would take a scan of a section of the Moon, go around again, take another scan, and they would send all this telemetry back to Earth, where it was picked up, then printed out with identifying numbers. Then these photographs were patched together. However, some of the scans, as they were developing on board the spacecraft, they had fluid, they had developing fluid on there, and unfortunately, some of these photographs, the fluid spotted them. Now, when when Fred Steckling got those pictures and he looked at it, he said, "My God, that looks like a lake," and he identified them as such. And we know that there is no free-standing water on the Moon. There's no vegetation on the Moon, and he was just very mistaken. Which actually, in the kind of lunar research that I'm involved in, stuff like that over the years has given this type of esoteric research kind of a bad name. And you know, I admire Fred for going out on a limb, but his research should have been a little better.
 
 [02:32:36] Art Bell:  
 All right, well, Don, I have yet to see. I mean, your photographs are very, very interesting. I admit, others that I've seen are very interesting, but I have never seen what I would regard as a smoking gun-a photograph so clear with something so obviously anomalous and something so obviously not natural.
@@ -1802,7 +1802,7 @@ And in addition to all kinds of very vivid and intense visual hallucinations, su
 Exactly.
 
 [02:43:41] Caller 6 (Scott):  
-Okay. And one of the things that he did was to suggest to them that they were on a dark road at night, and that they would see a unusually light, bright and bright light in the sky. Whereupon, and then he would say, " Now, tell me what happens next." Whereupon they would all describe an alien abduction experience.
+Okay. And one of the things that he did was to suggest to them that they were on a dark road at night, and that they would see a unusually light, bright and bright light in the sky. Whereupon, and then he would say, "Now, tell me what happens next." Whereupon they would all describe an alien abduction experience.
 
 [02:44:04] Art Bell:  
 Huh. Okay,

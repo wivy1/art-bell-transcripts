@@ -185,9 +185,9 @@ Well, for example, a young man asked me if I could help him figure out why he wa
 Sure.
 
 [00:18:21] Leo Sprinkle:  
-And when I gave a suggestion to go back to various events earlier, and nothing was was found, and so I became somewhat impatient, and I gave him the suggestion go back to the earliest time having to do with your fear of dogs, and he went back to what seemed to be a experience as a medieval woodman in Europe who was being chased by wolves, pulled down and eaten alive, and he was groaning and moaning. He was obviously in great discomfort, and I suggested he come back to the normal state. He said, " No, no, leave me alone."
+And when I gave a suggestion to go back to various events earlier, and nothing was was found, and so I became somewhat impatient, and I gave him the suggestion go back to the earliest time having to do with your fear of dogs, and he went back to what seemed to be a experience as a medieval woodman in Europe who was being chased by wolves, pulled down and eaten alive, and he was groaning and moaning. He was obviously in great discomfort, and I suggested he come back to the normal state. He said, "No, no, leave me alone."
 
-And he worked it through, and afterwards said, " Thank you very much." Shook my hands, walked out of the office, saying he now understood why he was afraid of dogs.
+And he worked it through, and afterwards said, "Thank you very much." Shook my hands, walked out of the office, saying he now understood why he was afraid of dogs.
 
 [00:19:02] Art Bell:  
 How were you able to place him in another life? And I can imagine at that moment, when you realized what it was, however it was, you realized it. It must have been sort of chilling.
@@ -319,7 +319,7 @@ But, doctor, would this suggest to you that in human evolution, we're beginning 
 [00:32:51] Leo Sprinkle:  
 There are some people who argue both ways. My own feeling is that it depends on what's encouraged.
 
-You know, many primitive societies keep track of one another through mental communication, and Ingo Swann's new book on the Nostradamus Factor describes his growing up in a little town in Colorado, Telluride, where people would gather and say, " Oh, there's going to be an avalanche this afternoon." Yeah, I think it'll happen around three o'clock, and the society of the community, because it was of concern to them and to the safety of the townspeople, would support their views and their actions, their the subculture.
+You know, many primitive societies keep track of one another through mental communication, and Ingo Swann's new book on the Nostradamus Factor describes his growing up in a little town in Colorado, Telluride, where people would gather and say, "Oh, there's going to be an avalanche this afternoon." Yeah, I think it'll happen around three o'clock, and the society of the community, because it was of concern to them and to the safety of the townspeople, would support their views and their actions, their the subculture.
 
 So it seems to me that we have gotten away from that earlier notion with our interest in technical communication. Now,
 
@@ -441,7 +441,7 @@ Can you give us some description of what you actually saw the first time? How mu
 [00:45:16] Leo Sprinkle:  
 No, my buddy and I, Joe Wagner, were coming out of. I was a sophomore in the University of Colorado. I think it was autumn of the '49, and we had gone to a meeting on general semantics, how people see the universe and reality.
 
-And we were coming out, and we were playing a little game, saying, " What do you see over there?" Well, I call it a tree. How do you describe it? Well, I say it has a trunk and limbs and leaves. And then we said, " What do you see over there?" What? What do we see?
+And we were coming out, and we were playing a little game, saying, "What do you see over there?" Well, I call it a tree. How do you describe it? Well, I say it has a trunk and limbs and leaves. And then we said, "What do you see over there?" What? What do we see?
 
 We looked toward the western sky and, moving from south to north over the Arts and Science Building, Hellems Hall, was a what seemed to be elliptical-shaped object. It appeared to be metallic. I wasn't certain if it was reflecting the light of the setting sun or whether there was some kind of internal locus of light. But there seemed to be a little blip of light on the edge of the object. About every second, blip, blip, blip.
 
@@ -572,7 +572,7 @@ So, so then the veracity of the person otherwise is very important.
 [00:55:36] Leo Sprinkle:  
 Yes, people don't change all that much from altered state to the way they are in everyday life. Although some people are so surprised that they can resist pain or that they can relax better, so they regard it as a very unusual state.
 
-But once a person practices, you know, it's like watching an athlete walk along and say, " Well, that guy's just a normal guy, or she's just a normal woman."
+But once a person practices, you know, it's like watching an athlete walk along and say, "Well, that guy's just a normal guy, or she's just a normal woman."
 
 And yet, then we see him or her play tennis or swim or whatever. They display skills that are not commonly displayed by most people. Well, then we're very impressed with that.
 
@@ -620,7 +620,7 @@ And so, with my clients, some of them say that they can go into the trance state
 
 One woman wrote to me recently and wants to know if I can find a watch that she put away.
 
-Some people give themselves terrible suggestions. Say, " I'm going to put this where nobody will find it."
+Some people give themselves terrible suggestions. Say, "I'm going to put this where nobody will find it."
 
 [00:59:36] Art Bell:  
 I do that all the time,
@@ -656,9 +656,9 @@ I talked with a family of five or six people, and everybody except the father sa
 Wow, that's really something.
 
 [01:01:19] Leo Sprinkle:  
-I know one time when I was at a New York TV program during the break, one science writer noticed that I was rather sympathetic toward the Betty and Barney Hill, and he accosted me in the hall. A very tall, imposing man, and he said, " You're a psychologist." And whenever I hear that, I know I'm going to get another lesson. You're a psychologist, as you know that people see what they want to see. And I said, " Yes, I think you're right. People do see what they wish to see."
+I know one time when I was at a New York TV program during the break, one science writer noticed that I was rather sympathetic toward the Betty and Barney Hill, and he accosted me in the hall. A very tall, imposing man, and he said, "You're a psychologist." And whenever I hear that, I know I'm going to get another lesson. You're a psychologist, as you know that people see what they want to see. And I said, "Yes, I think you're right. People do see what they wish to see."
 
-And he smiled, and I said, " But I also think that people don't see what they don't wish to see." And then he glared at me because he realized that I was saying the other side of the coin, and both sides seemed to exist.
+And he smiled, and I said, "But I also think that people don't see what they don't wish to see." And then he glared at me because he realized that I was saying the other side of the coin, and both sides seemed to exist.
 
 [01:01:56] Art Bell:  
 A lot of people, a lot of researchers now in these fields, tell me that they have turned to abduction research as the most meaningful way to proceed with whatever turns out to be the next step, or they think it's going to be the most productive of the areas, and I wonder what you have looked into with regard to abductions.
@@ -724,7 +724,7 @@ On the other hand, if you began to hear a voice or something began to talk to yo
 [01:08:39] Leo Sprinkle:  
 There are studies by psychologists which show that in an average college population, there there's a goodly percentage of people who report hearing voices.
 
-So that's not it's not that uncommon. It's just that that is the perception in TV shows that hearing voices is what drove somebody to kill somebody, rather than hearing a voice say, " Why don't you become an NFL star?"
+So that's not it's not that uncommon. It's just that that is the perception in TV shows that hearing voices is what drove somebody to kill somebody, rather than hearing a voice say, "Why don't you become an NFL star?"
 
 You know, I don't know if you've seen the book Jonathan Livingston Seagull.
 
@@ -868,7 +868,7 @@ Well, while it would be true that I think in America, because of programs like t
 [01:21:31] Leo Sprinkle:  
 Well, I used to think that way until I was over in Germany, in World at the Korean War, and talking to people in Sweden. I've gone to Brazil, Canada, and so on. I'm inclined to think that here in the U.S. we're more afraid of ETs than down in Brazil, for example, or or Africa.
 
-Others, there's a story that goes around in different forms, whether it's in Mexico or in Korea, about the farmer who says, " Oh yeah, one day we rule by the Koreans, another time we rule by the Japanese." You know, or in Mexico, it's the U.S. and the Mexicans back and forth across the border.
+Others, there's a story that goes around in different forms, whether it's in Mexico or in Korea, about the farmer who says, "Oh yeah, one day we rule by the Koreans, another time we rule by the Japanese." You know, or in Mexico, it's the U.S. and the Mexicans back and forth across the border.
 
 [01:22:16] Art Bell:  
 Right.
@@ -966,7 +966,7 @@ Yes. One client of mine said it very nicely. He was a master's student in biolog
 
 And I said, oh, that's very good. Instincts for animals can help them or they can hurt them in the same way as vows.
 
-You know, if someone says, " I'm never going to take another bite of lasagna ever, ever, ever," well, if you wind up in a desert island, the only food left is lasagna, it might change your mind.
+You know, if someone says, "I'm never going to take another bite of lasagna ever, ever, ever," well, if you wind up in a desert island, the only food left is lasagna, it might change your mind.
 
 [01:31:23] Art Bell:  
 Instincts. I'd like to pounce on that one. It's a good one. Would you say that instincts are in fact not something carried deep in a genetic makeup someplace, but instincts are in fact in animals evidence of some sort of reincarnation

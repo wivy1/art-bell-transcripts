@@ -1567,7 +1567,7 @@ And the link there's a there's two links to Chuck's website and my website up on
 All right. We are going to return to the subject in one moment, but I am told that I should not let Chuck Missler get away without commenting on the Y2K problem. I've got so many guests who are so interested in this problem, Chuck. How serious, honestly, is this Y2K thing?
 
 [02:11:26] Chuck Missler:  
-Well, as you may know from my background, I've spent 30 years in the computer field, I'm one of the pioneers. When I first heard about Y2K, I dismissed it because I mean, come on, it's just two digits. Get serious, guys. But as we got into it, it became increasingly obvious that it's not just a computer problem. In fact, the big computers, and by the way, they're not going to get those fixed in time. But that's the that's almost a sideshow. The real issue are the microchips. There's 25 billion of them in our society. They are inaccessible and can't. Many of them can't be changed. They're in satellites. They're buried in pipelines. When you start peeling this onion and start looking at it carefully, you begin to realize that 600 days from now, we're facing a major perturbation in our entire infrastructure, not just power, water, and light, but also manufacturing, employment, et cetera. And so, I don't want to sound like an alarmist. On the one hand, on the other hand, the more we've studied this, the more it's emerging that it is we're facing a major, major perturbation of some kind. The problem is nobody knows how deep it's going to be or how long it'll last. But the experts, like Dr. Ed Yardeni, who is a chief economist, managing director of Deutsche Morgan Grenfell's in Wall Street, he mentioned the Bank of International Settlements just about a week ago that he believes that there's a hundred percent chance of a global recession over the Y2K problem. So the first point is that we do need. I really encourage everyone to do a little bit of homework. Every most people that have not studied the problem are in denial. They're saying, " Well, this is going to be fixed. There'll be a silver bullet. They'll come up with a quick answer." When you study what the problem really involves, there isn't any way to have a quick fix.
+Well, as you may know from my background, I've spent 30 years in the computer field, I'm one of the pioneers. When I first heard about Y2K, I dismissed it because I mean, come on, it's just two digits. Get serious, guys. But as we got into it, it became increasingly obvious that it's not just a computer problem. In fact, the big computers, and by the way, they're not going to get those fixed in time. But that's the that's almost a sideshow. The real issue are the microchips. There's 25 billion of them in our society. They are inaccessible and can't. Many of them can't be changed. They're in satellites. They're buried in pipelines. When you start peeling this onion and start looking at it carefully, you begin to realize that 600 days from now, we're facing a major perturbation in our entire infrastructure, not just power, water, and light, but also manufacturing, employment, et cetera. And so, I don't want to sound like an alarmist. On the one hand, on the other hand, the more we've studied this, the more it's emerging that it is we're facing a major, major perturbation of some kind. The problem is nobody knows how deep it's going to be or how long it'll last. But the experts, like Dr. Ed Yardeni, who is a chief economist, managing director of Deutsche Morgan Grenfell's in Wall Street, he mentioned the Bank of International Settlements just about a week ago that he believes that there's a hundred percent chance of a global recession over the Y2K problem. So the first point is that we do need. I really encourage everyone to do a little bit of homework. Every most people that have not studied the problem are in denial. They're saying, "Well, this is going to be fixed. There'll be a silver bullet. They'll come up with a quick answer." When you study what the problem really involves, there isn't any way to have a quick fix.
 
 [02:13:18] Art Bell:  
 It's what everybody seems to tell me is it's already, no matter how hard we go at it, too late.
@@ -1675,7 +1675,7 @@ On June sixteenth, for no good reason, it's on the front page of USA Today. It's
 I know.
 
 [02:19:42] Chuck Missler:  
-And you stand back and say, " Wait a minute! Wait a minute, guys!"
+And you stand back and say, "Wait a minute! Wait a minute, guys!"
 
 [02:19:44] Art Bell:  
 Somebody clicked their fingers.
@@ -1684,7 +1684,7 @@ Somebody clicked their fingers.
 Yes.
 
 [02:19:46] Art Bell:  
-Yes. And said, " It's time."
+Yes. And said, "It's time."
 
 [02:19:48] Chuck Missler:  
 So another part of the mystery, which I think goes, is probably quite separate from the UFO thing itself. Is somehow our major media or the intelligence agencies, however that whatever the dynamics are, this thing is a subject of some deliberate manipulation. Now, why is a huge question. I don't think anyone that I've heard has a decent conjecture, a reliable conjecture, even on what's really going on. But we do see ourselves being managed as a society. I think we're moving, we're being nudged, if you will, into a common acceptance of these things, and at the same time, being nudged towards globalism.
@@ -1840,7 +1840,7 @@ They’re saying that they survived the flood?
 No, I think these incidents occurred also after the flood to some degree.
 
 [02:31:40] Mark Eastman:  
-And what we believe and what we point out in our book, Alien Encounters, is is that when you look at what's going on now with the UFO phenomenon, if the abduction phenomenon is real, interdimensional beings coming into time and space, intermingling their DNA with man's DNA, and producing these hybrid offspring, that what we see today is the modern day equivalent of the activities that occurred in the days of Noah in Genesis six. And Jesus didn't say, did indeed say, " As it was in the days of Noah, so shall it be when the Son of Man comes."
+And what we believe and what we point out in our book, Alien Encounters, is is that when you look at what's going on now with the UFO phenomenon, if the abduction phenomenon is real, interdimensional beings coming into time and space, intermingling their DNA with man's DNA, and producing these hybrid offspring, that what we see today is the modern day equivalent of the activities that occurred in the days of Noah in Genesis six. And Jesus didn't say, did indeed say, "As it was in the days of Noah, so shall it be when the Son of Man comes."
 
 [02:32:11] Art Bell:  
 All right, you had a second question, caller.

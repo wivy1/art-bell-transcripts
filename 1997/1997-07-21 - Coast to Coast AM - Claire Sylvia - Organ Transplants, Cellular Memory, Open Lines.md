@@ -694,7 +694,7 @@ I was wondering if you've ever had any dreams yourself that have come to pass.
 Interesting. You should ask that. If I had any dreams that have come to pass, no, actually not.
 
 [00:49:38] Caller 14 (Topsy):  
-Well, I have. I've had quite a few prophetic dreams, and I've had two dreams that I had about 33 years ago. One of them was I saw a UFO in this dream, and I said, " What is that?" I was walking down this road, and a voice from up over my head said, " African mold," and I've never had anybody's ever been able to help me interpret that.
+Well, I have. I've had quite a few prophetic dreams, and I've had two dreams that I had about 33 years ago. One of them was I saw a UFO in this dream, and I said, "What is that?" I was walking down this road, and a voice from up over my head said, "African mold," and I've never had anybody's ever been able to help me interpret that.
 
 [00:50:04] Art Bell:  
 African mold.
@@ -718,7 +718,7 @@ Oh, okay. And then I had another one about that time, and I saw this like a info
 Yes.
 
 [00:50:20] Caller 14 (Topsy):  
-And there was a whole lot of panels behind this lady, and this I'm real nervous. I can't talk. And this little boy went up to this information desk, and he was standing up on his toes. He could just barely look over, and he asked the lady to dial seven seven times. And I knew in that dream that if she did that, she was fixing to call the Lord back to this earth. And I began to run back, saying, " No, no, I haven't done everything I'm supposed to do." So I can see now where the panels. I can see where that's coming in. That we will be able to, you know, be talking out into space.
+And there was a whole lot of panels behind this lady, and this I'm real nervous. I can't talk. And this little boy went up to this information desk, and he was standing up on his toes. He could just barely look over, and he asked the lady to dial seven seven times. And I knew in that dream that if she did that, she was fixing to call the Lord back to this earth. And I began to run back, saying, "No, no, I haven't done everything I'm supposed to do." So I can see now where the panels. I can see where that's coming in. That we will be able to, you know, be talking out into space.
 
 [00:51:01] Art Bell:  
 Yes.
@@ -1177,7 +1177,7 @@ All right, but well, see what they don't say in the film is he, I mean, you know
 I really don't. But you don't remember that. What is your point?
 
 [01:07:35] Caller 20:  
-Well, anyways, how on the air Howard Stern called whatever airline had you know whatever airline's plane crashed, called them up on the air and said, " How much is a plane ticket from Florida to the Potomac River?"
+Well, anyways, how on the air Howard Stern called whatever airline had you know whatever airline's plane crashed, called them up on the air and said, "How much is a plane ticket from Florida to the Potomac River?"
 
 [01:07:48] Art Bell:  
 God, did he really?

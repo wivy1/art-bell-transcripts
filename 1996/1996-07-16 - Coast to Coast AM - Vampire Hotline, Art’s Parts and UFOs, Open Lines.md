@@ -3349,7 +3349,7 @@ Yeah. When you're searching for something, when you're on a quest, you're search
 Yeah, let's hear it.
 
 [02:58:28] Caller 43 (Bill):  
-Okay, the three vampires go to the vampire bar, and first vampire says, "Give me a glass of blood," and the bartender says, "The other one. What do you have?" "I want a glass of blood too." So the third vampire says, " Man, give me a glass of plasma." So the bartender says, " Just a minute now. You want two bloods and one blood light?"
+Okay, the three vampires go to the vampire bar, and first vampire says, "Give me a glass of blood," and the bartender says, "The other one. What do you have?" "I want a glass of blood too." So the third vampire says, "Man, give me a glass of plasma." So the bartender says, "Just a minute now. You want two bloods and one blood light?"
 
 [02:58:50] Art Bell:  
 Oh, that's that's really not half bad. I was sure that was going to end up with a Bloody Mary, but it didn't. West of the Rockies, you're on the air. Hello.

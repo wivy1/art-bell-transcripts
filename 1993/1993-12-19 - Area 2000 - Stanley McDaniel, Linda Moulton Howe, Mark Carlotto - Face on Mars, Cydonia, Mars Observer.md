@@ -399,7 +399,7 @@ I'm afraid that they really cannot produce such a photograph, and I was shocked 
 I've heard this from so many people about NASA, highly irresponsible, they say. What in the world is going on in NASA, in your opinion? In other words, what are they doing here? They even with the Mars Observer mission, they fought tooth and nail to avoid photographing this region once again.
 
 [00:44:43] Stanley McDaniel:  
-We have to be very, very careful with what they say. They have made a number of efforts to make it sound as though they're just going to do everything just fine. And the way they do this is to say, " Well, we are going to photograph the region." The region is some millions of square kilometers, and these Martian objects occupy only 900 square kilometers. The ones that interest here, and so saying they're going to photograph the region is means nothing.
+We have to be very, very careful with what they say. They have made a number of efforts to make it sound as though they're just going to do everything just fine. And the way they do this is to say, "Well, we are going to photograph the region." The region is some millions of square kilometers, and these Martian objects occupy only 900 square kilometers. The ones that interest here, and so saying they're going to photograph the region is means nothing.
 
 Another thing is they will never say that they are going to give high priority to these objects. So so what happens is they'll give the illusion that they are really going to do something for the public, but when you really look closely at what they're saying, it turns out to be a false promise.
 
@@ -989,7 +989,7 @@ In the meantime, it has come into the hands of a number of reputable scientists.
 And how would you characterize his reaction?
 
 [01:40:33] Stanley McDaniel:  
-He believes that it is. I can quote from him. He says, " I am convinced that it is not only worthwhile, but extremely important that the investigation into the Cydonian objects be continued, utilizing the best techniques and resources available among the scientific community."
+He believes that it is. I can quote from him. He says, "I am convinced that it is not only worthwhile, but extremely important that the investigation into the Cydonian objects be continued, utilizing the best techniques and resources available among the scientific community."
 
 And I have a similar support coming out from a number of other reputable geologists and physicists and astronomers. So those scientists who have seen it have been favorably impressed.
 

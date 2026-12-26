@@ -2810,7 +2810,7 @@ This is Leslie from Washington, Washington, and I haven't listened to your show 
 Yes.
 
 [02:42:35] Caller 27 (Leslie):  
-And you said, " Oh, yeah, Tacoma Abduction Central."
+And you said, "Oh, yeah, Tacoma Abduction Central."
 
 [02:42:39] Art Bell:  
 Ah, yes. And
@@ -3050,7 +3050,7 @@ Okay. Anyway, what happened was a couple years ago. There's some suspicions abou
 All right, we're almost out of time now.
 
 [02:49:12] Caller 30 (Tom):  
-Okay. Basically, kept taking readings and asked him a couple questions with regards to his experiences and Specifically, what would happen if he couldn't tell or distinguish between reality and fantasy? At which point he said, " I'd probably go crazy." I have a reason to believe that he was tested with BZ or with some other powerful hallucinogen, and I'm wondering if there's a possibility of being able to. I'll try to call in on Thursday night.
+Okay. Basically, kept taking readings and asked him a couple questions with regards to his experiences and Specifically, what would happen if he couldn't tell or distinguish between reality and fantasy? At which point he said, "I'd probably go crazy." I have a reason to believe that he was tested with BZ or with some other powerful hallucinogen, and I'm wondering if there's a possibility of being able to. I'll try to call in on Thursday night.
 
 [02:49:43] Art Bell:  
 All right. Well, we'll talk about that Thursday night. So we'll look forward to hearing from you.
@@ -3935,7 +3935,7 @@ I don't think the roof gets in the way of that kind of-
 It doesn't at all. You're right, but it just looking at the sky just makes that much more because that's where He is, way up there. You look up there, and it's like amazing to see the stars.
 
 [03:20:11] Art Bell:  
-Well, I've often wondered about even that. Thank you. In other words, is He up there? Traditionally, we have always thought He is up there, right? And somebody sent me a fax the other day and said, " Well, I met God, and guess what? Big surprise! It's not a He at all. She is black." Really offends a lot of people's sensibilities, but it could as easily be— Wild card line, you're on the air. Hi.
+Well, I've often wondered about even that. Thank you. In other words, is He up there? Traditionally, we have always thought He is up there, right? And somebody sent me a fax the other day and said, "Well, I met God, and guess what? Big surprise! It's not a He at all. She is black." Really offends a lot of people's sensibilities, but it could as easily be— Wild card line, you're on the air. Hi.
 
 [03:20:40] Caller 43 (Kurt):  
 Hey, Art.

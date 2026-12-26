@@ -286,7 +286,7 @@ Tiffany of Littleton, Colorado, is recovering in a Denver hospital after being s
 He left his gun lying on the ground. Samson, the dog, stepped on the gun, released the safety, and pressed the trigger. The gun discharged and hit Tiffany in the foot. Tiffany is now awaiting surgery on his foot and could lose at least two toes and a small part of the foot itself. Sad. Very sad. And then this: a 12-year-old German boy
 
 [00:29:17] Art Bell:  
-Baked his dead pet mouse in a microwave oven and described the animal's meltdown live on a popular Berlin radio call-in show. According to a German newspaper on Thursday, he said, " Quote: It's starting to swell and oh no, it's sort of bursting apart." The boy named Stefan said in a live broadcast, "Yikes! The eyes just popped off and there's blood coming out of it. Poor mouse. I'm going to turn it off now." People
+Baked his dead pet mouse in a microwave oven and described the animal's meltdown live on a popular Berlin radio call-in show. According to a German newspaper on Thursday, he said, "Quote: It's starting to swell and oh no, it's sort of bursting apart." The boy named Stefan said in a live broadcast, "Yikes! The eyes just popped off and there's blood coming out of it. Poor mouse. I'm going to turn it off now." People
 
 [00:29:54] Art Bell:  
 Wrote in saying, "Stop this disgusting show." Others pointed out that dead, and it's no different than cooking a raw piece of meat.

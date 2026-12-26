@@ -1896,7 +1896,7 @@ Not me.
 Well, well, not the special prosecutor Kenneth Starr either. We'll be right back.
 
 [03:04:03] Art Bell:  
-It is, and I'm glad to be back. You thought, well, maybe this will be the first night we'll get away with no blonde jokes, right? Wrong. I have an entire stash, thanks to my audience. Here comes one. Are you ready? Two blondes were working on a house. The one who was nailing down siding would reach into her pouch, pull out a nail, and either toss it over her shoulder or nail it in. The other blonde, figuring this was worth looking into, asked, " Why are you throwing those nails away?" The first blonde explained, " If I pull a nail out of my pouch and it's pointed toward me, I throw it away because it's defective. On the other hand, if it's pointed toward the house, I nail it in." The second blonde really came unglued and yelled, " You moron! The nails pointed toward you aren't defective. They're for the other side of the house." All right, here we go once again into the unknown area of unscreened calls. West of the Rockies, you're on the air. Hello.
+It is, and I'm glad to be back. You thought, well, maybe this will be the first night we'll get away with no blonde jokes, right? Wrong. I have an entire stash, thanks to my audience. Here comes one. Are you ready? Two blondes were working on a house. The one who was nailing down siding would reach into her pouch, pull out a nail, and either toss it over her shoulder or nail it in. The other blonde, figuring this was worth looking into, asked, "Why are you throwing those nails away?" The first blonde explained, " If I pull a nail out of my pouch and it's pointed toward me, I throw it away because it's defective. On the other hand, if it's pointed toward the house, I nail it in." The second blonde really came unglued and yelled, "You moron! The nails pointed toward you aren't defective. They're for the other side of the house." All right, here we go once again into the unknown area of unscreened calls. West of the Rockies, you're on the air. Hello.
 
 [03:05:17] Caller 12:  
 Hello, Art.
@@ -1950,7 +1950,7 @@ Well, I, I don't really either. I've got to be honest with you. Something smalle
 Okay.
 
 [03:06:29] Art Bell:  
-I mean, it's. Yeah, I, I would just assume. I would, and I don't mean this in any derogatory way, but I would just assume believe that God said, " Let there be light." It's every bit as good as the Big Bang, in my opinion. Something smaller and quirkier than everything.
+I mean, it's. Yeah, I, I would just assume. I would, and I don't mean this in any derogatory way, but I would just assume believe that God said, "Let there be light." It's every bit as good as the Big Bang, in my opinion. Something smaller and quirkier than everything.
 
 [03:06:46] Caller 12:  
 Yeah, that one.

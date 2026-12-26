@@ -1058,9 +1058,9 @@ Quite large. They're better now, but quite large.
 Right.
 
 [01:19:18] Paul Pearsall:  
-This poor little child says, " Dr. Pearsall, can you see my scar? I have a little angel in my chest. I have someone's other heart here."
+This poor little child says, "Dr. Pearsall, can you see my scar? I have a little angel in my chest. I have someone's other heart here."
 
-And her mom says, " You can tell the doctor everything." And she said, " Well, I know that my donor's name is Krista." Now she doesn't know her donor. We're able to check later to find out that the kid's name that she got the heart from was Christine, only called Krista by her parents.
+And her mom says, "You can tell the doctor everything." And she said, "Well, I know that my donor's name is Krista." Now she doesn't know her donor. We're able to check later to find out that the kid's name that she got the heart from was Christine, only called Krista by her parents.
 
 [01:19:43] Art Bell:  
 I, I, I.

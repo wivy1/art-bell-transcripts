@@ -2843,7 +2843,7 @@ That's right.
 Okay, and if you see something sticking above, granted, it'd be hard to imagine a mirage on the moon, because mirages, of course, are usually reflections from moisture that are on the surface, right?
 
 [03:01:42] Art Bell:  
-Look, sir, I'm not an expert on these photographs. What I'm saying is, if you look at the floor, no, no, Now you pause for a moment. I'm not an expert on these. Richard Hoagland is, and I have him on frequently. And the next time I have him on, you can call up and say, " Are you kidding? How do you come by what you're telling me?" And he will give you the measurements and tell you what objects were used to reference and how he came to the conclusions about the size of the objects. He did. I can't do that.
+Look, sir, I'm not an expert on these photographs. What I'm saying is, if you look at the floor, no, no, Now you pause for a moment. I'm not an expert on these. Richard Hoagland is, and I have him on frequently. And the next time I have him on, you can call up and say, "Are you kidding? How do you come by what you're telling me?" And he will give you the measurements and tell you what objects were used to reference and how he came to the conclusions about the size of the objects. He did. I can't do that.
 
 [03:02:10] Caller 27:  
 I guess the only thing, yeah, is that if you blow up an image, my background's in digital imagery as well, and if you blow up an image and your pixels become distorted, uh-huh, or if you blow it up such that you know you're enhancing a digital image basically when you put it in a computer, and the pixels become larger and larger until that you know you can no longer tell what the image actually is.
@@ -2921,7 +2921,7 @@ Radio Free America.
 Well, good morning.
 
 [03:10:21] Caller 30:  
-Good morning. You know, Art, listen, you know, I got to say that, you know, this sounds like a lot of these people. I now I don't know a whole lot of what's going on over there in Montana, but I will say this much: I don't think a lot of other people know exactly what's going on up there, and for them to sit there and rush to judgment, I think they should learn something regards to Waco, which I was right about-they were murdered-and that we were getting a completely different story on exactly what was happening. And everyone was rushing in and saying, " Oh, those people deserve what they got," and they didn't. So I think that we should be a little a little hesitant on our judgment to what's actually occurring.
+Good morning. You know, Art, listen, you know, I got to say that, you know, this sounds like a lot of these people. I now I don't know a whole lot of what's going on over there in Montana, but I will say this much: I don't think a lot of other people know exactly what's going on up there, and for them to sit there and rush to judgment, I think they should learn something regards to Waco, which I was right about-they were murdered-and that we were getting a completely different story on exactly what was happening. And everyone was rushing in and saying, "Oh, those people deserve what they got," and they didn't. So I think that we should be a little a little hesitant on our judgment to what's actually occurring.
 
 [03:11:03] Art Bell:  
 You've been listening through the night?

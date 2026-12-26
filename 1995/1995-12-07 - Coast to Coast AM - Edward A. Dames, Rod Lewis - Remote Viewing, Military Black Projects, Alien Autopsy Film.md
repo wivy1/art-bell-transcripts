@@ -455,7 +455,7 @@ And that that would be interesting. How does one, if there's a way to explain it
 [00:52:25] Edward A. Dames:  
 That was part and parcel of the breakthrough discovery by made by Ingo Swann, the person who was a contractor, the natural psychic who was contracted by the U.S. government, the army in this case, that was part of his discovery at Stanford Research Institute in 1983. He had been there for a number of years and had been the guinea pig of the American Society for Parapsychological Research for many years.
 
-An extremely gifted natural psychic who turned his attention on himself and said, " How am I doing this?" and was able to put together a model for how he himself, as a naturally gifted psychic, was communicating his unconscious to his conscious awareness. When he put together this model, which is a set of protocols, behavioral protocols that I teach and that he taught me, we're able to discriminate to teach ourselves how to distinguish imagination all the time from what we call the signal-that is, the data that's associated with our target.
+An extremely gifted natural psychic who turned his attention on himself and said, "How am I doing this?" and was able to put together a model for how he himself, as a naturally gifted psychic, was communicating his unconscious to his conscious awareness. When he put together this model, which is a set of protocols, behavioral protocols that I teach and that he taught me, we're able to discriminate to teach ourselves how to distinguish imagination all the time from what we call the signal-that is, the data that's associated with our target.
 
 [00:53:28] Art Bell:  
 So the signal is just sort of a part of the overall noise level.

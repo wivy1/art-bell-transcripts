@@ -18,7 +18,7 @@ That's probably one of the first examined animal mutilation cases in the country
 [00:02:05] John Altshuler:  
 The period of time from that early situation to my getting back into investigational work was a period of 22 years, and during that period of time, I would vehemently deny or refuse to accept the notion that there was anything peculiar or possibly involved in extraterrestrial behavior that could account for anything that had happened on the earth.
 
-I thought I was involved. I just would say, " Hey, this is crazy."
+I thought I was involved. I just would say, "Hey, this is crazy."
 
 [00:02:47] Art Bell:  
 22 years brings us to about 1989, and I think the beginning of your relationship with Linda Howe. Doctor, I must ID the radio station. So stand by, just one moment. We'll be right back to you. You're listening to Dr. Altshuler, who, by the way, is with us from his home in Englewood, Colorado, and we'll be right back to him.
@@ -56,7 +56,7 @@ But anyway, she was persistent, and one day she turned up in my driveway.
 Oh,
 
 [00:05:58] John Altshuler:  
-And she said, " Look, I'd like to talk to you for a few minutes, just for a few minutes." And I felt obliged to be at least civil to her and invite her in my home, which I did. And we went down in the solarium in the house and sat down, began to talk, and we talked. I would guess for about three or four hours.
+And she said, "Look, I'd like to talk to you for a few minutes, just for a few minutes." And I felt obliged to be at least civil to her and invite her in my home, which I did. And we went down in the solarium in the house and sat down, began to talk, and we talked. I would guess for about three or four hours.
 
 After a period of time, I felt a little bit more comfortable with her and was, in fact, convinced that Linda would not do anything to publicize anything that would be detrimental to me, to my work, my reputation, and so on. So I felt that I could trust her enough to be relatively candid, not completely so, but relatively so, and relatively open, which I was.
 
@@ -214,7 +214,7 @@ And I'm sure they have no interest in publicity over the matter at all.
 [00:25:35] John Altshuler:  
 No interest in publicity, none. As a rule, they don't like to notify anybody, and when they do, they generally notify either one of two groups: either law enforcement groups or veterinarians.
 
-Now, let us take the example of the law enforcement. The law enforcement people come out, and they say, " Well, you know, this animal was clearly killed by a predator." They are hesitant to look at any other circumstantial evidence that would suggest probably not predator.
+Now, let us take the example of the law enforcement. The law enforcement people come out, and they say, "Well, you know, this animal was clearly killed by a predator." They are hesitant to look at any other circumstantial evidence that would suggest probably not predator.
 
 [00:26:09] Art Bell:  
 Well, of course, any anything other than predator would probably necessitate some sort of further investigation.

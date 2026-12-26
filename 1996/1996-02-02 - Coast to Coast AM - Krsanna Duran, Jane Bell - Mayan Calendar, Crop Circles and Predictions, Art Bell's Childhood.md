@@ -1516,7 +1516,7 @@ Oh yes. Uh huh. Well, I appreciate the information.
 Yeah.
 
 [01:54:47] Art Bell:  
-What do you think about the fax I got a little while ago? Somebody who said, " Hey, look, you know, in the middle of the day, suddenly, my mind went blank."
+What do you think about the fax I got a little while ago? Somebody who said, "Hey, look, you know, in the middle of the day, suddenly, my mind went blank."
 
 [01:54:58] Caller 8 (Spectrum):  
 I don't know. I probably wasn't listening then.
@@ -1540,7 +1540,7 @@ Hello, Dave.
 I guess someone just answered my question. I was a little curious if maybe Harp was owned by the petroleum company, and they're creating the cold weather to drive up the heating oil prices to make a bundle, but I guess so.
 
 [01:55:24] Art Bell:  
-Well, apparently so. I guess everybody's going to think that, and if I were to say no, it's not true, they would say, " Oh, yes, it is."
+Well, apparently so. I guess everybody's going to think that, and if I were to say no, it's not true, they would say, "Oh, yes, it is."
 
 [01:55:33] Caller 9 (Dave):  
 Another, another remark. Back when they discovered the planets to be that could possibly sustain life.

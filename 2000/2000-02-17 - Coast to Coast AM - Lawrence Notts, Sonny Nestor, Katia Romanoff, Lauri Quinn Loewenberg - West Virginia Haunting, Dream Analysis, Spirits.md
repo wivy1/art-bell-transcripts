@@ -833,7 +833,7 @@ I'm forty-nine.
 Forty-nine. during any of this, Lawrence, did you worry that you might get killed?
 
 [00:47:29] Lawrence Notts:  
-Well, yes, it was it was frightful. After I talked to Todd Barker, I sort of tried to laugh it off, and he said, " Don't take this as a joke." He said, " These things, when they show up, he said, ' They more showed up in the United States this year than ever before.' But he said, " When they get tired playing mind games with, he said, ' They'll kill you.'" He says, " It's not unusual to have several people killed where these things is at." And that's that. gave me a new outlook on things, and I said, " Well, what can I do to save myself?" He said, " I can't guarantee you nothing, but wear a cross." He said, " Everybody messes with demon ghosts wears crosses." He said, " I can't guarantee it won't keep you alive, but he said, '
+Well, yes, it was it was frightful. After I talked to Todd Barker, I sort of tried to laugh it off, and he said, "Don't take this as a joke." He said, " These things, when they show up, he said, ' They more showed up in the United States this year than ever before.' But he said, " When they get tired playing mind games with, he said, ' They'll kill you.'" He says, " It's not unusual to have several people killed where these things is at." And that's that. gave me a new outlook on things, and I said, " Well, what can I do to save myself?" He said, " I can't guarantee you nothing, but wear a cross." He said, " Everybody messes with demon ghosts wears crosses." He said, " I can't guarantee it won't keep you alive, but he said, '
 
 [00:48:17] Art Bell:  
 No,
@@ -953,7 +953,7 @@ And I said, "Hey, has this got anything to do with my ghost problem?" Slapped me
 Uh-huh.
 
 [00:51:39] Lawrence Notts:  
-And really trashed it up, and I said, "Do you want them- that graveyard cleaned up?" And that thing slapped me twice, right, real quick. And I said, " I can understand that." So I took seventeen truckloads of firewood out of that graveyard, made it look, took all the brush out of it, and planted pine trees around it. Made it look real nice, and put up a permanent stainless steel sign.
+And really trashed it up, and I said, "Do you want them- that graveyard cleaned up?" And that thing slapped me twice, right, real quick. And I said, "I can understand that." So I took seventeen truckloads of firewood out of that graveyard, made it look, took all the brush out of it, and planted pine trees around it. Made it look real nice, and put up a permanent stainless steel sign.
 
 [00:52:07] Art Bell:  
 You did?
@@ -2018,7 +2018,7 @@ Writes the following about the first hour and a half: The man from West Virginia
 Yeah, yeah.
 
 [02:05:09] Art Bell:  
-Tornadoes don't generally occur in January and February; they don't happen. They happen in the spring, and they happen to a slightly lesser degree in the fall. But they're happening now because there's too damn much hot air coming up from the south, too much hot air, and so we're having this horrid, horrendous, violent weather. I guess more on the way now. We're having thunderstorms here in Nevada in February, something we never have. We had a light show that would rival the best, and winds and thunder and lightning and oh man, it just came roaring across here. And Doug in Phoenix sent me the following facts. I'll read all of it to you. It says, " Hi, Art, thanks for having the guy on from West Virginia. Now, I'm going to have to try to sleep with all the lights on. Thanks a bunch." He goes on though, could you do me a favor and ask your guests about a dream of mine that's becoming more and more frequent? I'm dreaming of tornadoes. I see these things coming, and I'm yelling at people to take cover. It always hits, and I can feel the winds and see the debris flying around me. What does it mean? And why are the dreams becoming more frequent? Thanks so much, and I've still got the lights on. Doug in Phoenix.
+Tornadoes don't generally occur in January and February; they don't happen. They happen in the spring, and they happen to a slightly lesser degree in the fall. But they're happening now because there's too damn much hot air coming up from the south, too much hot air, and so we're having this horrid, horrendous, violent weather. I guess more on the way now. We're having thunderstorms here in Nevada in February, something we never have. We had a light show that would rival the best, and winds and thunder and lightning and oh man, it just came roaring across here. And Doug in Phoenix sent me the following facts. I'll read all of it to you. It says, "Hi, Art, thanks for having the guy on from West Virginia. Now, I'm going to have to try to sleep with all the lights on. Thanks a bunch." He goes on though, could you do me a favor and ask your guests about a dream of mine that's becoming more and more frequent? I'm dreaming of tornadoes. I see these things coming, and I'm yelling at people to take cover. It always hits, and I can feel the winds and see the debris flying around me. What does it mean? And why are the dreams becoming more frequent? Thanks so much, and I've still got the lights on. Doug in Phoenix.
 
 [02:06:31] Katia Romanoff:  
 Very well written. Tornadoes in dreams are symbols of mental torment. Something is tormenting him. Some situation, a relationship, something is causing him considerable discomfort in life. And notice in the dream that he feels that no one is listening to him. He's trying to warn others of danger.
@@ -2885,7 +2885,7 @@ doing what you're told.
 Yeah.
 
 [02:58:07] Caller 8 (Missing Learjet Tim):  
-So, anyways, he said it was two o'clock in the afternoon. He said, " Beautiful day. It was just above zero. Okay, we're moving the camp." Yeah. And I guess the rest of the people didn't want to do it, and they got together and they came back to the guy in charge, who was a sergeant major retired from the Canadian Forces, the old British sergeant major.
+So, anyways, he said it was two o'clock in the afternoon. He said, "Beautiful day. It was just above zero. Okay, we're moving the camp." Yeah. And I guess the rest of the people didn't want to do it, and they got together and they came back to the guy in charge, who was a sergeant major retired from the Canadian Forces, the old British sergeant major.
 
 [02:58:25] Art Bell:  
 Yeah.

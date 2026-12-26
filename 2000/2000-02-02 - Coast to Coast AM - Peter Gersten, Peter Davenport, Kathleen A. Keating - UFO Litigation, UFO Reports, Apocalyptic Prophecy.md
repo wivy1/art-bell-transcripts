@@ -2577,7 +2577,7 @@ Okay. I would like to offer you a different perspective.
 Okay.
 
 [02:35:06] Caller 9 (Julia):  
-Starting in 1956, I had UFO experiences when I was eight years old, and a UFO came over Long Lake, Long Lake outside of Mount Gilead, Ohio, and it came down. It frightened everyone that was with me, and I said, " Oh no, don't be frightened. It's just a UFO." 
+Starting in 1956, I had UFO experiences when I was eight years old, and a UFO came over Long Lake, Long Lake outside of Mount Gilead, Ohio, and it came down. It frightened everyone that was with me, and I said, "Oh no, don't be frightened. It's just a UFO." 
 
 And in 1983, we talked about the triangular shapes, art, and flying at tree level. And I had an amazing experience. I counted 42 triangular objects. I was working in my studio. I'm a handbag designer, and I looked out my window and I saw this enormous, as big as a football field, but it was circular craft go down on top of a mountain. And I mean, this is the honest to God truth. The mountain on top of the mountain was a home, but when the craft approached it, the whole earth opened up and the craft went down into the mountain itself.
 

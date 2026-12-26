@@ -3123,7 +3123,7 @@ No, that's correct. All right. Do you see it? Do you see it? Do you see it any d
 No, I do not.
 
 [03:15:15] Art Bell:  
-Well, it's a hard thing I'm saying, and I know it drives a lot of people crazy, and they say, " Man, you got to get in there and say Dole’s going to win." No, I'm not. I'm going to tell. I'm going to tell the truth, and either people will see the truth and change, or not. But I'm not going to sit here and say things that aren't true.
+Well, it's a hard thing I'm saying, and I know it drives a lot of people crazy, and they say, "Man, you got to get in there and say Dole’s going to win." No, I'm not. I'm going to tell. I'm going to tell the truth, and either people will see the truth and change, or not. But I'm not going to sit here and say things that aren't true.
 
 [03:15:30] Caller 47:  
 But as far as your your miscellaneous about the Statler song, yeah. The reason you like it so much is the simple, just exactly what you do on your show with the odd things that you do.

@@ -314,7 +314,7 @@ Right, and he began questioning me. He said, " Well, that I sneaked in the girls
 Yeah,
 
 [00:36:42] Barry Taff:  
-You know, the obvious." And I said, " Well, no, I just looked at her as she walked towards me, and I saw it. And he said, " What do you mean, you saw it?" And I said, " Well, just like you have that inflamed appendix scar that never healed quite well." And that, like, he turned several shades of purple, and that ended the conversation. And you know, I mean, I thought, I mean, other people don't have these experiences. Why don't they? And so, what was normal for me at that time wasn't normal for my friends and my family. And I was curious, why was I having these experiences? What was different or unique about me? I mean, there was nothing physically different that I was aware of.
+You know, the obvious." And I said, " Well, no, I just looked at her as she walked towards me, and I saw it. And he said, "What do you mean, you saw it?" And I said, "Well, just like you have that inflamed appendix scar that never healed quite well." And that, like, he turned several shades of purple, and that ended the conversation. And you know, I mean, I thought, I mean, other people don't have these experiences. Why don't they? And so, what was normal for me at that time wasn't normal for my friends and my family. And I was curious, why was I having these experiences? What was different or unique about me? I mean, there was nothing physically different that I was aware of.
 
 [00:37:17] Art Bell:  
 Is that your first recollection, or now that you think back, past even that?

@@ -2130,7 +2130,7 @@ Oh, oh. How is she able to connect it to Y2K?
 Well, she notices, like, people’s blood pressure in the community goes up, like, around holidays and—
 
 [02:41:27] Art Bell:  
-Now, I’ll tell you what might be interesting. What you would do is you would you'd have a patient in the little room, like where you wait for the doctor. When you go to the doctor, you know you got to sit there on that stupid thing and wait, right? So we could do a test, and we could have the person waiting, which normally elevates your blood pressure a little bit anyway, because you know you're going to the doctor and you're a little scared. He's going to say, " I'm sorry, you only have three months or something," and so you're scared. So you're sitting there, and your blood pressure is high anyway. But now, what we could do to test this theory would be to take the last program I did with Gary North, and while the patient is sitting there for an hour waiting for the doctor, play one hour of Gary North, and then check their blood pressure.
+Now, I’ll tell you what might be interesting. What you would do is you would you'd have a patient in the little room, like where you wait for the doctor. When you go to the doctor, you know you got to sit there on that stupid thing and wait, right? So we could do a test, and we could have the person waiting, which normally elevates your blood pressure a little bit anyway, because you know you're going to the doctor and you're a little scared. He's going to say, "I'm sorry, you only have three months or something," and so you're scared. So you're sitting there, and your blood pressure is high anyway. But now, what we could do to test this theory would be to take the last program I did with Gary North, and while the patient is sitting there for an hour waiting for the doctor, play one hour of Gary North, and then check their blood pressure.
 
 [02:42:12] Caller 24 (Jennifer):  
 Oh, yeah, right.
@@ -2166,7 +2166,7 @@ South Africa.
 Oh, isn't that interesting?
 
 [02:42:48] Art Bell:  
-I yeah, it is. Thank you very much. I had to go all the way to South Africa to find a pirate flag. First time caller line, you are on the air. Hello. Hello. Yes, turn your radio off, please. Very important. She's struggling to get to it. Here, someone says, " No earth, no barley, no beer." The choice is yours. That's probably true, huh? No barley, no beer. Beer drinkers take note. All right, are you there?
+I yeah, it is. Thank you very much. I had to go all the way to South Africa to find a pirate flag. First time caller line, you are on the air. Hello. Hello. Yes, turn your radio off, please. Very important. She's struggling to get to it. Here, someone says, "No earth, no barley, no beer." The choice is yours. That's probably true, huh? No barley, no beer. Beer drinkers take note. All right, are you there?
 
 [02:43:17] Caller 25:  
 I'm here.

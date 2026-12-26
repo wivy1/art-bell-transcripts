@@ -2144,7 +2144,7 @@ Great, I'll do that.
 Now, how did you come upon these, please?
 
 [02:55:14] Caller 19:  
-I have an employee who works for me who divulged this to me, and I said, " You're kidding." And she, she has no interest whatsoever in these photographs, and showed some to me.
+I have an employee who works for me who divulged this to me, and I said, "You're kidding." And she, she has no interest whatsoever in these photographs, and showed some to me.
 
 [02:55:25] Art Bell:  
 And she received them ostensibly from where?
@@ -2360,7 +2360,7 @@ Well, she was—well, no—
 I asked her about that, and
 
 [03:04:28] Caller 22:  
-Yeah, I listened to the program, but then a caller asked about you know a tribe in Africa or something that. Yes. And she said, " Well, you know, God touches them in in his own his own way." Well, all right, so then okay, but how do you draw from that that they're all going to hell? No, I'm not saying that they're all going to hell at all. They could very well be going to heaven. I she, to me, it sounded like she was implying that they had to believe in a God in God, and they would go to heaven. But you know, which God? It just sounded to me like her opinion was that God is only one God. God is God.
+Yeah, I listened to the program, but then a caller asked about you know a tribe in Africa or something that. Yes. And she said, "Well, you know, God touches them in in his own his own way." Well, all right, so then okay, but how do you draw from that that they're all going to hell? No, I'm not saying that they're all going to hell at all. They could very well be going to heaven. I she, to me, it sounded like she was implying that they had to believe in a God in God, and they would go to heaven. But you know, which God? It just sounded to me like her opinion was that God is only one God. God is God.
 
 [03:05:12] Art Bell:  
 Well, to me, a rose by any other name. In other words, a creator.
@@ -2633,7 +2633,7 @@ Yeah, I know it's very controversial. You know, I've often frequently asked call
 Well, I mean, you know, that would be really different. But then I've often thought of this angle too. In other words, all these years, all these denominations, everything, and if there's this great war going on between good and evil, okay, doesn't it makes a little bit of sense that the enemy, if the enemy is you know the evil forces, and if they had somehow infiltrated all the churches or most all of them, and brought about this particular way of thinking, and from his point of angle or this the rapture is well that it's a way that everybody has been fooled or a lot of people have been fooled, and that yes there's going to be this great fly away into the air, but they're flying away into the wrong hands.
 
 [03:13:10] Art Bell:  
-Well, that might be. I mean, also consider what it would be like if suddenly all the Buddhists were gone. Wake up one day and all the Buddhists are gone. Sudden, everybody'd say, " Huh? Maybe they were right, or maybe they were wrong." I don't know what people would conclude. West of the Rockies, you're on the air. Hello. Hello.
+Well, that might be. I mean, also consider what it would be like if suddenly all the Buddhists were gone. Wake up one day and all the Buddhists are gone. Sudden, everybody'd say, "Huh? Maybe they were right, or maybe they were wrong." I don't know what people would conclude. West of the Rockies, you're on the air. Hello. Hello.
 
 [03:13:31] Caller 26:  
 Good morning, Art.

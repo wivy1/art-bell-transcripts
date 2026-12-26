@@ -1961,7 +1961,7 @@ Incredible. Well, by all means, please do send it along. Thank you very much. Li
 Saturday, NBC, eight o'clock. We'll be right back.
 
 [02:58:11] Art Bell:  
-Somebody in my in the chat room I'm in on AOL said the best line I've heard yet. They said, " Let me get this straight. First they gas you, then they call you crazy." I actually I think you've got it about right. First they gas you, then they call you crazy. Hey there, in Oklahoma City, you might check that. Quiet night. See if you hear a soft hissing sound in the background. Maybe we ought to start selling gas masks, huh? What do you think? East of the Rockies, you're on the air. Hello.
+Somebody in my in the chat room I'm in on AOL said the best line I've heard yet. They said, "Let me get this straight. First they gas you, then they call you crazy." I actually I think you've got it about right. First they gas you, then they call you crazy. Hey there, in Oklahoma City, you might check that. Quiet night. See if you hear a soft hissing sound in the background. Maybe we ought to start selling gas masks, huh? What do you think? East of the Rockies, you're on the air. Hello.
 
 [02:58:46] Caller 36 (Terry):  
 Hello. This is Terry from Missouri.
@@ -2063,7 +2063,7 @@ Yes, Mike.
 Yeah, I was going to call you up here a while back and tell you about this Title 50, but I wasn't too sure you would have believed me.
 
 [03:01:12] Art Bell:  
-I wouldn't have believed you. I said it on the air. Look, if one of you guys had called up and said, " Hey, do you know there's a a Title code here that allows U.S. government to gas its own people or whatever, experiment biologically and chemically on them," I'd have said, " You're out of here. You're out of your mind. Don't spread this kind of trash on the air." But I mean, here it is. You've read it. I take it.
+I wouldn't have believed you. I said it on the air. Look, if one of you guys had called up and said, "Hey, do you know there's a a Title code here that allows U.S. government to gas its own people or whatever, experiment biologically and chemically on them," I'd have said, "You're out of here. You're out of your mind. Don't spread this kind of trash on the air." But I mean, here it is. You've read it. I take it.
 
 [03:01:35] Caller 37 (Mike):  
 Oh yes. But three, three real quick things I think people should realize is

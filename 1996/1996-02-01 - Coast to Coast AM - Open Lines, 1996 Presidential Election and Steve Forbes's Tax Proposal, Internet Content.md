@@ -700,7 +700,7 @@ All right. Well, I appreciate your call. Thank you. Yeah, of course, there's vot
 
 I think you'll find the surge right now by Forbes is going to be validated by the New Hampshire primary results, and I think Bob Dole is going to be in the dumps.
 
-The only thing is, we don't know enough about Steve Forbes yet. Yesterday, he came out and said he does not believe in same-sex marriages. They asked him. Somebody the other day said he favored gays in the military. Well, I hadn't heard that, but he came out last night on NBC and said he definitely does. You know, he said, " Look, if two people want to live together, that's their business." But as far as society sanctioning same-sex marriages, no. I think not. So, bit by bit, we're learning about Forbes, and I too do not favor same-sex marriages. I don't think that. Well, if you, if you, what about that? It's really a good question. How many of you think people of the same sex ought to be able to get married, just the way a man and a woman can? I've never been in favor of that, but on the other hand, my attitude is, you know, to leave people alone if they leave me alone. I mean, it's their business what they do in the bedroom is their business. But, but to sanction it with marriage, I'm certainly not ready for that. Are you?
+The only thing is, we don't know enough about Steve Forbes yet. Yesterday, he came out and said he does not believe in same-sex marriages. They asked him. Somebody the other day said he favored gays in the military. Well, I hadn't heard that, but he came out last night on NBC and said he definitely does. You know, he said, "Look, if two people want to live together, that's their business." But as far as society sanctioning same-sex marriages, no. I think not. So, bit by bit, we're learning about Forbes, and I too do not favor same-sex marriages. I don't think that. Well, if you, if you, what about that? It's really a good question. How many of you think people of the same sex ought to be able to get married, just the way a man and a woman can? I've never been in favor of that, but on the other hand, my attitude is, you know, to leave people alone if they leave me alone. I mean, it's their business what they do in the bedroom is their business. But, but to sanction it with marriage, I'm certainly not ready for that. Are you?
 
 Actually, I would think that with the deregulation coming, microtech and that kind of investment is going to be better than ever. It's going to open that up wide as can be, and we are going to see things develop communication-wise, computer-wise, internet-wise over the next 10 years. Satellite television, wideband delivery systems that will just make what we have today look like junk. Of course, that's happening about six - every six months, anyhow. West of the Rockies, you're on the air. Hello.
 
@@ -2423,7 +2423,7 @@ And about the border, I says we have our army watching borders all over the worl
 Yes,
 
 [01:58:11] Caller 25 (Rittmeister Gerhard):  
-That is our number one problem. That is our main big deal right now. And Mister Forbes said, " Oh, I think we should have those troops in Korea. After all, they delayed another Korean war." And I just you know.
+That is our number one problem. That is our main big deal right now. And Mister Forbes said, "Oh, I think we should have those troops in Korea. After all, they delayed another Korean war." And I just you know.
 
 [01:58:25] Art Bell:  
 I don't disagree. No, no, wait, wait. I don't disagree with that. We must maintain our presence in Korea. It's one of the...

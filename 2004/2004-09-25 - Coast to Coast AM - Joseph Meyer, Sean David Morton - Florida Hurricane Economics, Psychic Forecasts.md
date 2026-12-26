@@ -914,7 +914,7 @@ Is there any particular reason why Florida is the target of all this activity? A
 [01:03:30] Sean David Morton:  
 Well, you know, outside of the natural geology, I mean, you know, we've gone through about 100 years or so where we've had a pretty. I mean, there's been some really big storms that have cut across Florida, but when you really think about it, we've had a fairly quiescent hundred years or so, and what's now happening is it seems that suddenly everything's beginning to wake up, and we're now moving into, in other words, very slow hurricane seasons. Moving into very, very rapid hurricane seasons, but once again, and let me point out the movie, The Day After Tomorrow.
 
-There was a lot of stuff in the press actually. Day after tomorrow, saying, " Oh, this movie's nonsense, and the science is all wrong." Well, they apparently never read the Popular Science article that they did all about that particular movie, in which a skeptic writer went to all the various experts in these various fields of climatology and said, " Well, what do you think about this movie, The Day After Tomorrow?" And every single one of them said that the movie they felt was scientifically accurate, even though in the movie obviously the time frame was condensed, but that you would see all of these things begin to happen.
+There was a lot of stuff in the press actually. Day after tomorrow, saying, "Oh, this movie's nonsense, and the science is all wrong." Well, they apparently never read the Popular Science article that they did all about that particular movie, in which a skeptic writer went to all the various experts in these various fields of climatology and said, "Well, what do you think about this movie, The Day After Tomorrow?" And every single one of them said that the movie they felt was scientifically accurate, even though in the movie obviously the time frame was condensed, but that you would see all of these things begin to happen.
 
 [01:04:33] Art Bell:  
 All right, Sean.
@@ -1521,7 +1521,7 @@ Why wouldn't we be broadcasting that?
 [02:07:24] Sean David Morton:  
 Once again, I asked him. I asked him that same question. He said because the United States would not be able to produce a body. The Bin Laden family was very powerful. As far as anything he knew, that the body was taken somewhere to Saudi Arabia and buried. He said also that it was more about that we didn't want a martyr. It was more about chasing live bad guys than dead martyrs.
 
-You know, and I asked him every question that you're asking me. I said, " Why aren’t they spouting this from the rooftops?" And he said, " Because the bottom line is that everything I'm telling you is the best our intel can offer, but we can't prove it." And but
+You know, and I asked him every question that you're asking me. I said, "Why aren’t they spouting this from the rooftops?" And he said, "Because the bottom line is that everything I'm telling you is the best our intel can offer, but we can't prove it." And but
 
 [02:07:58] Art Bell:  
 Isn't isn't there increasing political pressure on the administration to get Bin Laden? And all the time they know he's dead anyway.

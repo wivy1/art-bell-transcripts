@@ -74,7 +74,7 @@ Well, I mean, the accuracy is unquestioned that this document was written.
 Oh yes, it was. In other words, I I believe in the. Let us educate the audience. I get a lot of. I've got so many new listeners. Brookings basically said that if we were to suddenly encounter a superior intelligence from elsewhere, there would be a societal breakdown. Now that simplifies it, but that's kind of what the Brookings report said, and I happen to believe it's true. Richard, you know what I've been getting called lately by several callers, the devil's mouthpiece. That's what they're calling me, the devil's mouthpiece for even dealing with this kind of material, and that anything that would purport to be from elsewhere would be of the devil and the devil's work. Now,
 
 [00:06:35] Richard C. Hoagland:  
-Yeah, even though it was Jesus himself who said, " In my father's house are many mansions." I mean, many can play this game of calling people names. That's that's neither here nor there. Here is my point. Free from the beginning, even before we found Brookings, thought that if we really were looking at ruins out there, it would be very non-threatening to everybody for the following reasons. One is they're dead and gone. The stuff we're looking at is millions, if not hundreds of millions of years old. It is ancient and it is abandoned. There's nobody home. So that's the first point. The next point is we found it. We meaning the human species. It was a proactive act on our part as part of you know the kind of extrapolating of the Western frontier to space as part of the great you know Kennedy New Frontier. We sent these spacecraft, unmanned, and if Apollo is correct, now manned, out there. And boys and girls, we found this ourselves.
+Yeah, even though it was Jesus himself who said, "In my father's house are many mansions." I mean, many can play this game of calling people names. That's that's neither here nor there. Here is my point. Free from the beginning, even before we found Brookings, thought that if we really were looking at ruins out there, it would be very non-threatening to everybody for the following reasons. One is they're dead and gone. The stuff we're looking at is millions, if not hundreds of millions of years old. It is ancient and it is abandoned. There's nobody home. So that's the first point. The next point is we found it. We meaning the human species. It was a proactive act on our part as part of you know the kind of extrapolating of the Western frontier to space as part of the great you know Kennedy New Frontier. We sent these spacecraft, unmanned, and if Apollo is correct, now manned, out there. And boys and girls, we found this ourselves.
 
 So it's very proactive. We're in the driver's seat. We can control. Remember the old outer limits.
 
@@ -1561,7 +1561,7 @@ The spacecraft was consistently not where they thought it was. Remember the stra
 [01:45:29] Art Bell:  
 Well, I recall they went through all this rigmarole as they were coming back to get them on a course.
 
-They said, " Oh my God, we're in the wrong place. We're going to burn up."
+They said, "Oh my God, we're in the wrong place. We're going to burn up."
 
 [01:45:37] Richard C. Hoagland:  
 Well, what was happening was that the the trajectory, the fall home,
@@ -2738,7 +2738,7 @@ Works.
 Yeah, more energy out than is coming in. And Harold Aspden, who's a physicist in England, actually is proposing in the literature an explanation for cold fusion, which is really not fusion; it's hyperdimensional physics.
 
 [02:50:40] Art Bell:  
-I recall the two scientists up in Utah said, " We've got it, we've got it, we've got it." We've got it. They said, and then everybody took a look at it and they said, "No, you don't."
+I recall the two scientists up in Utah said, "We've got it, we've got it, we've got it." We've got it. They said, and then everybody took a look at it and they said, "No, you don't."
 
 [02:50:49] Richard C. Hoagland:  
 No, everybody didn't take a look at it.

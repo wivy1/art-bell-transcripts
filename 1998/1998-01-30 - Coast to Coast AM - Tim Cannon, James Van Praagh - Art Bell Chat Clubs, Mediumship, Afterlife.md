@@ -1928,7 +1928,7 @@ All right, well listen, we've got to hold it right there, James. Hold tight. We'
 Oh, I'm here.
 
 [01:48:27] Art Bell:  
-All right. Here is a fax for you. Maybe you'll recognize this person, James. It says, " Congratulations. It's been nine years since we last saw each other. I had no idea what you've been up to, and so I. But I tuned in tonight to say that I'm blown away would be an understatement. So glad to hear your work has come to fruition. I completely agree. Animals have souls, and that we can learn so much from them just by opening ourselves to their form of language. I live with a wolf. He's sleeping at my feet now. Who's taught me so many wonderful things? Truly, an angel on four legs. Two questions. One, I remember."
+All right. Here is a fax for you. Maybe you'll recognize this person, James. It says, "Congratulations. It's been nine years since we last saw each other. I had no idea what you've been up to, and so I. But I tuned in tonight to say that I'm blown away would be an understatement. So glad to hear your work has come to fruition. I completely agree. Animals have souls, and that we can learn so much from them just by opening ourselves to their form of language. I live with a wolf. He's sleeping at my feet now. Who's taught me so many wonderful things? Truly, an angel on four legs. Two questions. One, I remember."
 
 [01:49:06] James Van Praagh:  
 This person.

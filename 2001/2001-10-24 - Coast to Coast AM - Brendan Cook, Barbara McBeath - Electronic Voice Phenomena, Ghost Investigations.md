@@ -2864,7 +2864,7 @@ Yes, I did, and I would say it is running.
 Pretty cruel.
 
 [02:40:23] Caller 17:  
-Yeah. Well, it was because I was probably referred to in cute, maybe cute talk parents do, or or so forth, and they say it's it's such a cute boy, or it's such a this, it's such a that. So I picked up on it, and I think that I carried that with me. But when I heard that, it just sounded maybe that it wasn't asking to that that person wasn't asking to talk to you through your recorder, but it was saying, " Can you talk to me?"
+Yeah. Well, it was because I was probably referred to in cute, maybe cute talk parents do, or or so forth, and they say it's it's such a cute boy, or it's such a this, it's such a that. So I picked up on it, and I think that I carried that with me. But when I heard that, it just sounded maybe that it wasn't asking to that that person wasn't asking to talk to you through your recorder, but it was saying, "Can you talk to me?"
 
 [02:40:49] Art Bell:  
 All right, uh…

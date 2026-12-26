@@ -2027,7 +2027,7 @@ That's the way to do it.
 Okay, thank you for your time, Mr. Bell.
 
 [03:04:57] Art Bell:  
-Yes, sir. Take care. My guess is there are going to be a lot more people with a lot more dreams, prophetic dreams of events that are close at hand. He says, " Wildcard line, you're on the air." Hi.
+Yes, sir. Take care. My guess is there are going to be a lot more people with a lot more dreams, prophetic dreams of events that are close at hand. He says, "Wildcard line, you're on the air." Hi.
 
 [03:05:13] Caller 16:  
 Hi. I was wanted to make a comment about something that Stan had made.
@@ -2246,7 +2246,7 @@ He was walking down to the ocean one day, and he was looking at the water, and i
 Yes,
 
 [03:15:34] Caller 18 (John):  
-And there was a dock, and there was this girl at the end of the dock swinging around a pole. And he walked down the dock, and he went up, and he asked the girl, he goes, "What are you doing?" And the girl goes, " I'm just swinging around the pole." And he goes, " How come the water's such a weird color?" And the girl goes, " Well, everything in the water is dead, and anything that touches the water is dead."
+And there was a dock, and there was this girl at the end of the dock swinging around a pole. And he walked down the dock, and he went up, and he asked the girl, he goes, "What are you doing?" And the girl goes, "I'm just swinging around the pole." And he goes, "How come the water's such a weird color?" And the girl goes, "Well, everything in the water is dead, and anything that touches the water is dead."
 
 [03:15:53] Art Bell:  
 Yeah, there is more and more people having those kinds of dreams. Gee, thanks for that. As sleep time for me approaches, thanks. If you want the pants scared off of you, go take a look at the latest submission we have for the third secret of Fatima. This one comes from a 16-year-old Las Vegas boy, and it has the ring of truth to it. It's on my website now. Sometime this weekend, you're going to want to be sure to get up there and take a look, see, and read it, and see what you think. There are certain elements of it that just ring true. First-time caller line, you're on the air. Hi.
@@ -2273,7 +2273,7 @@ He knew
 only after you mentioned it, and then it was a.
 
 [03:17:01] Art Bell:  
-Look, you've got to remember, we're dealing with English here. When I got down and I said " working for the USSR or the Soviet Union and America," he said, " Oh no!" Immediate reaction. So.
+Look, you've got to remember, we're dealing with English here. When I got down and I said " working for the USSR or the Soviet Union and America," he said, "Oh no!" Immediate reaction. So.
 
 [03:17:11] Caller 19 (Bob):  
 Yeah, after you explained it, and also the little giggle factor when the UFO question was mentioned. Yeah. I wouldn't put too much stock. Well,
@@ -2393,7 +2393,7 @@ Well, do me a favor and spread the word down there about Mercury 18. I think tha
 I think it's already been done.
 
 [03:22:13] Art Bell:  
-All right, thank you very much. Yeah, spread the word on that one. That's the headline out of this program. He just stopped when I asked him about that, and he said, " All right, for the first time, here it is." Yes. Yes, seismic weapons already working, already used, being tested, used as late as this year. The project name is Mercury 18. Are you all surprised? East of the Rockies, you're on the air. Hello.
+All right, thank you very much. Yeah, spread the word on that one. That's the headline out of this program. He just stopped when I asked him about that, and he said, "All right, for the first time, here it is." Yes. Yes, seismic weapons already working, already used, being tested, used as late as this year. The project name is Mercury 18. Are you all surprised? East of the Rockies, you're on the air. Hello.
 
 [03:22:42] Caller 23 (Howard):  
 Hello, Art.

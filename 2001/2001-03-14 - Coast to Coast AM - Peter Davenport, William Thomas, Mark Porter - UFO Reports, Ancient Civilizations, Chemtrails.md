@@ -1149,7 +1149,7 @@ For a lighter moment, you mentioned fungus, and there's this fungus growing on t
 Lots of it, some two hundred and fifty different varieties of it.
 
 [02:23:15] Art Bell:  
-Yeah, I had somebody who emailed me earlier in the day and said, " Art, that fungus is actually athlete's foot, and the United States should immediately destroy the Mir with a Tanachin rocket."
+Yeah, I had somebody who emailed me earlier in the day and said, "Art, that fungus is actually athlete's foot, and the United States should immediately destroy the Mir with a Tanachin rocket."
 
 [02:23:27] William Thomas:  
 Well, it's more than athlete's foot. We have Aspergillus, Penicillium and Fusarium for starters.

@@ -58,15 +58,15 @@ Sure,
 [00:05:54] Heber Jentzsch:  
 It's a way of recording it. But then there's the other side of the mind, which is called the reactive mind, and that mind deals with moments of pain or unconsciousness or threat or loss and that sort of thing. And that mind is just below one's consciousness, but it can affect an individual because things are said.
 
-And it's interesting, Mr. Hubbard brought this out in 1950, but at that time he was way ahead of his time. And he said, " Look, when people talk around an unconscious person, it can affect them." I've seen a lot of press in the last five six years saying that doctors are saying they should be quiet in the operating room because things that are said affect the person adversely.
+And it's interesting, Mr. Hubbard brought this out in 1950, but at that time he was way ahead of his time. And he said, "Look, when people talk around an unconscious person, it can affect them." I've seen a lot of press in the last five six years saying that doctors are saying they should be quiet in the operating room because things that are said affect the person adversely.
 
 [00:06:35] Art Bell:  
 It's true.
 
 [00:06:35] Heber Jentzsch:  
-Well, that was something which he brought out back in 1950. So you know, I was thinking of sort of a classic case: an individual who fell from a cliff about 20 or so feet in Hawaii while he was doing climbing, and people stood around. He was unconscious and saying, " Boy, it looks like he'll never walk again. He'd broken his legs."
+Well, that was something which he brought out back in 1950. So you know, I was thinking of sort of a classic case: an individual who fell from a cliff about 20 or so feet in Hawaii while he was doing climbing, and people stood around. He was unconscious and saying, "Boy, it looks like he'll never walk again. He'd broken his legs."
 
-Anyway, he went to a hospital and his legs were healed, but he had an extreme difficult walking difficulty walking. There was nothing physically wrong with him, but again, by using Dianetics, he was able to go back in time to sort of rerun that subconscious tape, that video recording, if you will, or that tape recording of what had occurred, and then heard the people saying, " Oh, he probably never walk again," and so forth, and that restored his capability to walk because it was psychosomatic.
+Anyway, he went to a hospital and his legs were healed, but he had an extreme difficult walking difficulty walking. There was nothing physically wrong with him, but again, by using Dianetics, he was able to go back in time to sort of rerun that subconscious tape, that video recording, if you will, or that tape recording of what had occurred, and then heard the people saying, "Oh, he probably never walk again," and so forth, and that restored his capability to walk because it was psychosomatic.
 
 [00:07:31] Art Bell:  
 All right. Well, then, why is Scientology more than a placebo?
@@ -90,7 +90,7 @@ That's fine. I think I appreciate that. What happens to us when we die, Reverend
 [00:09:54] Heber Jentzsch:  
 Well, we come back, Art, and you know that's an interesting concept. I don't not not reincarnation, where the concept people come back as animals or whatever other things. Man, you know, a spiritual being comes back in a body and lives again.
 
-Now, you know, I realize that that sort of goes against a lot of the Western tradition, but it's certainly something which has been billions of people have followed for years and years in the Eastern tradition. So it's more, it's more in the Eastern tradition. You live again, and one has more than one life, and of course, that's kind of interesting too. Because I, again, Mr. Hubbard found this with Dianetics back in 1950, and he he said, " Well, this is a phenomena that people talk about having lived before."
+Now, you know, I realize that that sort of goes against a lot of the Western tradition, but it's certainly something which has been billions of people have followed for years and years in the Eastern tradition. So it's more, it's more in the Eastern tradition. You live again, and one has more than one life, and of course, that's kind of interesting too. Because I, again, Mr. Hubbard found this with Dianetics back in 1950, and he he said, "Well, this is a phenomena that people talk about having lived before."
 
 [00:10:42] Art Bell:  
 Yes.
@@ -720,7 +720,7 @@ It it yeah, I believe that you guys can believe what you want, but why take ever
 [01:11:47] Heber Jentzsch:  
 Well, let me just say this. I mean, first of all, there are 8 million members, and we've done some studies, which is information shows on What Is Scientology that people tend to make more money in Scientology. You giving me an unnamed person an unnamed case, I'm not sure what that situation is about or whether it exists or not. But people do become more capable in Scientology, and they tend to earn more money.
 
-The other thing is, I think it's kind of like Tom Snyder once said to me. He said, " You know, it's interesting." He said, " The people who complain about contributions to Scientology are generally not in Scientology."
+The other thing is, I think it's kind of like Tom Snyder once said to me. He said, "You know, it's interesting." He said, "The people who complain about contributions to Scientology are generally not in Scientology."
 
 [01:12:22] Art Bell:  
 It is true. It is true. It really is true. Yeah. But there is a lot of controversy, Reverend, about the financial dealings of Scientology and what it requires of its members and what does it require.
@@ -730,7 +730,7 @@ Well, it requires that an individual, you know, he can study Scientology. He can
 
 And as I say, the IRS looked at that very, very strongly, very clearly, with the most extensive examination of it. And by the way, found out that other churches do the same thing. They have fixed donations. The Mormon Church does. The Catholic Church does. The Jewish synagogues do, and so forth. And so it's not unusual. We do comport with the same type of situation others do.
 
-But I think the thing about Scientology is: read it, study it, make up your own mind. It isn't even what I say what it is. I found it extremely helpful. But again, make up your own mind is the main maxim. I mean, Mr. Hubbard said, " What's true for you is true for you, and be willing to observe what you observe." So, it's on your own self-determinism, your own choice. You take a look at it, make up your own mind.
+But I think the thing about Scientology is: read it, study it, make up your own mind. It isn't even what I say what it is. I found it extremely helpful. But again, make up your own mind is the main maxim. I mean, Mr. Hubbard said, "What's true for you is true for you, and be willing to observe what you observe." So, it's on your own self-determinism, your own choice. You take a look at it, make up your own mind.
 
 And yes, Scientology does cost. We have to pay for lights and for gasoline and for rent, like anybody else. And people contribute to the church along that line, and other churches survive the same way.
 
@@ -827,7 +827,7 @@ Well, I just wondered what you do with the statement that Jesus made that he is 
 All right, thank you.
 
 [01:18:17] Heber Jentzsch:  
-Well, I, there's five questions there, but let me just say that again. We leave it up to the individual what he believes in in terms of the supreme being, and he makes his own choice. And again, morality is something which is up to the individual. It's not something which you can legislate. It's something which an individual has to place upon himself. And certainly, society can say, " Well, here there are certain morals."
+Well, I, there's five questions there, but let me just say that again. We leave it up to the individual what he believes in in terms of the supreme being, and he makes his own choice. And again, morality is something which is up to the individual. It's not something which you can legislate. It's something which an individual has to place upon himself. And certainly, society can say, "Well, here there are certain morals."
 
 Here's the, here's the strange thing. In California, here in Los Angeles, the school board has ruled that a kid can bring a gun to school only three times, but bring a Bible and you're out.
 
@@ -946,7 +946,7 @@ It certainly is. Good morning, everybody. If you missed the last two hours, you 
 
 Now, on to the news of the day: North Korea, and I'm going to try and lay all this out fairly quickly. North Korea has now, according to CNN, issued a threat to withdraw from the Global Nuclear Non-Proliferation Treaty if the UN continues to demand full access to its nuclear program. I'm sorry, I didn't mean to laugh, but in other words, they're saying we're not going to be part of the treaty if you require us to adhere to it. The U.S. plans to ask for sanctions. What they're, what we apparently are going to call incremental sanctions, what the North Koreans call an act of war, and so I will simply ask you this morning: Where do you think the North Korean situation is headed, and when do you think it will get there?
 
-President Clinton is now in Rome, first stop in a European tour commemorating D-Day 50 years ago. Omaha Beach. He will meet later today with Pope John Paul II. Vatican officials say he will likely confront the president on the subject of abortion. And my only question here is: How would you imagine that conversation might go, the Pope confronting Bill Clinton on abortion. What do you think Bill Clinton would say to the Pope? Pope might say, " Mr. President, do you realize what a sinful thing you're doing? Do you realize that you're responsible for the murder of millions of souls?" And I just wonder how you think Bill Clinton might respond to that.
+President Clinton is now in Rome, first stop in a European tour commemorating D-Day 50 years ago. Omaha Beach. He will meet later today with Pope John Paul II. Vatican officials say he will likely confront the president on the subject of abortion. And my only question here is: How would you imagine that conversation might go, the Pope confronting Bill Clinton on abortion. What do you think Bill Clinton would say to the Pope? Pope might say, "Mr. President, do you realize what a sinful thing you're doing? Do you realize that you're responsible for the murder of millions of souls?" And I just wonder how you think Bill Clinton might respond to that.
 
 Body bag journalism is what they're calling it in Miami. In Miami, where there's lots of violence and not so many tourists these days, Miami hotels and, as a matter of fact, a chain of seven and many more have now decided to block, get this, block local newscasts that show violence in that city, because it's scaring away the tourists. Now there is one station in Miami now showing what's called family-sensitive news. And my question for you is: Would you like your local station to adopt family-sensitive news, and/or would you like your cable company, or your hotel, if you're in a hotel, to block a newscast that that would show all of this violence? Recalling Senator Bradley's remark, if you think violence among the young is bad now, just wait till you see what's coming.
 
@@ -2650,7 +2650,7 @@ From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. much mo
 [02:48:16] Art Bell:  
 Brace yourself; you're really going to love this one. Here's a fax from Spokane, Washington. Hi, Art. Just listen to Michael Reagan or the Michael Reagan tape from this afternoon. This is part of what he said about the U.N. tax: one tenth of 1% global tax to improve global living standards.
 
-Proceeds to go to the poorest countries. Income tax on the richest countries, the countries with an average of $10,000 per year or more per person would pay tax. Our American UN rep said, " We need a global safety net for the poor, a global safety net for the poor." He read much more, but would take too long to copy. Well, there it is anyway. So I guess it's true. Michael Reagan read the report on his show today. That's Diane in Spokane. KSBN.
+Proceeds to go to the poorest countries. Income tax on the richest countries, the countries with an average of $10,000 per year or more per person would pay tax. Our American UN rep said, "We need a global safety net for the poor, a global safety net for the poor." He read much more, but would take too long to copy. Well, there it is anyway. So I guess it's true. Michael Reagan read the report on his show today. That's Diane in Spokane. KSBN.
 
 [02:49:20] Art Bell:  
 Are they out of their minds? Are they absolutely out of their minds? They lost their minds. What's the matter with them? We're going to kick in part of all the money we make so that poor nations around the world can have a safety net. Huh, huh. You know, my reaction to this really wouldn't be suitable for the radio. On the wild card line, you're on the air. Hello.
@@ -3157,7 +3157,7 @@ From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the C
 [03:05:46] Art Bell:  
 Well, good morning, everybody. Welcome back to the most widely distributed all-night radio program in America. You see, I believe that is the case, and so of course, if Wayne LaPierre knew, he would come on.
 
-And so I agree with this caller that he's insulated, and I'm sure that I ticked somebody off at NRA because they called me repeatedly for a while and said, " How about this director or this regional director or that person?"
+And so I agree with this caller that he's insulated, and I'm sure that I ticked somebody off at NRA because they called me repeatedly for a while and said, "How about this director or this regional director or that person?"
 
 And at first, I politely told them, " Well, thank you, but it is Wayne LaPierre that I would like to have." I've had many of these other people in the past from the NRA, and
 
@@ -3627,7 +3627,7 @@ Nobody wants a war. You're darn right, they don't. Thank you very much, Jose, in
 
 In fact, you could almost depend on him, to blink.
 
-Our foreign policy is a joke. He literally came out last Saturday and said, " What am I doing wrong? What's wrong with my foreign policy? I need to look at my foreign policy and decide what it is the American people don't like about it." I don't like anything about his foreign policy.
+Our foreign policy is a joke. He literally came out last Saturday and said, "What am I doing wrong? What's wrong with my foreign policy? I need to look at my foreign policy and decide what it is the American people don't like about it." I don't like anything about his foreign policy.
 
 The one good decision he's made was going back on his campaign promise and giving MFN to China. On the toll-free line, you're on the air.
 

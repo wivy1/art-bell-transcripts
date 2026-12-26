@@ -153,7 +153,7 @@ That's true. Well, happy birthday.
 [00:27:24] Art Bell:  
 All right, thank you very much. Happy birthday. Why do we celebrate birthdays? Should birthdays be celebrated, or should one be depressed about them? Well, I suppose as you're struggling to be 16, and then of course 21, you celebrate. But it seems to me after 21, there is no real reason to celebrate a birthday, exactly, unless you want to celebrate the fact that you've made it another year. Other than that, you're just marking another year of age. So what's to celebrate?
 
-I noticed down here at the bottom, Bob wrote, " Hi guys, meaning Ramona and myself. So we're going to Moscow, no matter who is elected." Question mark. Yes, Bob, we're going, no matter who is elected. Bob, we went to Communist China, and that's a lot scarier than than Moscow any day of the week. I think. Well, I don't know that for sure, but the answer is yes. I wouldn't miss get all the way over there to St. Petersburg and not go to Moscow. Are you kidding? Of course, I'm going to Moscow. Why not? It's one. I'll never get back there. I'm sure of it. Well, I'm not sure of it, but I imagine that I'll never get back there. So I want to see Moscow. Yes, I'm going. Yes, we are going. Call the Wild Card Lines, area 702-727-1295.
+I noticed down here at the bottom, Bob wrote, "Hi guys, meaning Ramona and myself. So we're going to Moscow, no matter who is elected." Question mark. Yes, Bob, we're going, no matter who is elected. Bob, we went to Communist China, and that's a lot scarier than than Moscow any day of the week. I think. Well, I don't know that for sure, but the answer is yes. I wouldn't miss get all the way over there to St. Petersburg and not go to Moscow. Are you kidding? Of course, I'm going to Moscow. Why not? It's one. I'll never get back there. I'm sure of it. Well, I'm not sure of it, but I imagine that I'll never get back there. So I want to see Moscow. Yes, I'm going. Yes, we are going. Call the Wild Card Lines, area 702-727-1295.
 
 [00:29:11] Unknown Speaker 7:  
 No, no, no, no,
@@ -4729,7 +4729,7 @@ Yeah, and he'll come right back and win. But let me tell you something. D’Amat
 No, he's not.
 
 [03:05:35] Dr. Democrat:  
-Yeah. On January 26, Hillary testified at the grand jury. When she came out of that meeting, the media asked her, " Would she be willing to testify in front of a D’Amato's committee?" She said, " Yes." She's waiting for an invitation.
+Yeah. On January 26, Hillary testified at the grand jury. When she came out of that meeting, the media asked her, " Would she be willing to testify in front of a D’Amato's committee?" She said, "Yes." She's waiting for an invitation.
 
 [03:05:49] Art Bell:  
 Yeah.
@@ -5104,7 +5104,7 @@ Hey, Art. Happy birthday!
 Thank you.
 
 [03:16:22] Caller 200:  
-Don't mean to sound redundant, but anyway, it's your birthday, Mr. Harbor. And to answer the gentleman's question about who God was speaking to when He said, " Let us create man in our own image,"
+Don't mean to sound redundant, but anyway, it's your birthday, Mr. Harbor. And to answer the gentleman's question about who God was speaking to when He said, "Let us create man in our own image,"
 
 [03:16:33] Art Bell:  
 I think we already got the answer.
@@ -5239,7 +5239,7 @@ This is Chris in Nashville.
 Yes, Chris.
 
 [03:19:19] Caller 202 (Chris):  
-You asked what Slick Willie's going to do. Well, he'll call a news conference and he'll have his saxophone with him. He'll play a few bars and then he'll pull a Henny Youngman and say, " Take my wife, please."
+You asked what Slick Willie's going to do. Well, he'll call a news conference and he'll have his saxophone with him. He'll play a few bars and then he'll pull a Henny Youngman and say, "Take my wife, please."
 
 [03:19:31] Art Bell:  
 Yeah. Well, you may that may not be such a joke. Time it's all over.

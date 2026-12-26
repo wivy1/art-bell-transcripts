@@ -2242,10 +2242,10 @@ You know, Stan.
 Yes.
 
 [02:25:16] Art Bell:  
-It says, " Art." He actually calls me artichoke. Why he does that?
+It says, "Art." He actually calls me artichoke. Why he does that?
 
 [02:25:22] Art Bell:  
-He says, " Ask our friend Stewart to explain the role of Satan and the fallen angels in the UFO deception."
+He says, "Ask our friend Stewart to explain the role of Satan and the fallen angels in the UFO deception."
 
 [02:25:30] Stewart Best:  
 Okay, we kind of got off that a little bit, but basically, the fallen angels present themselves to mankind in many different forms, and what that does is prove that evolution was true, because they evolved differently from all these different planets, and that the creation story in Genesis is false. It's it's it's it's an untrue statement, and therefore, because mankind evolved, there was no fall of mankind. We're merely evolving upwards, and we will eventually engage into godhood status and move out into the cosmos. That is like Satan saying, " Yea, hath God said?" And we come back to that sort of. I can see where the human being, the human race, might think that God's statements are quite arrogant, but He does make those statements. I am the only God. There is no other God. I created the heavens. I created the earth. I made the heavens as a tent. I made energy, spirit, life, and then He says, " I sent my Son to rescue mankind out of the dilemma of the fall, now mankind can either accept it or they can reject it. I mean, Jesus didn't come down here with two Uzis strapped to his side and grenade launchers.
@@ -2362,7 +2362,7 @@ Sounds like another episode of South Park.
 It's a deadly battle. And many many human lives are going to be destroyed over this.
 
 [02:31:22] Art Bell:  
-Well, that's the part that I have a hard time just sort of glossing over, saying, " Oh yeah, you know, a little rough period, and then things will be better." And but the little rough period means billions of people who are here won't be.
+Well, that's the part that I have a hard time just sort of glossing over, saying, "Oh yeah, you know, a little rough period, and then things will be better." And but the little rough period means billions of people who are here won't be.
 
 [02:31:35] Stewart Best:  
 Oh yes, the scripture is very clear that there are few men left after the polar shift. Men are as rare as fine gold, is the way it's worded. Well, fine gold is pretty rare. So are you going to go from six billion down to I don't know, but it'd be well under one million probably.

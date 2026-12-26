@@ -1590,7 +1590,7 @@ A weird thing happened, and I had some relatives of mine from Cincinnati. We wen
 Right,
 
 [01:26:04] Caller 18 (Mark):  
-Mississippi, right. And he said on the way back, you know, he dropped us off. He said, " Just take this little Highway 61 straight into Memphis."
+Mississippi, right. And he said on the way back, you know, he dropped us off. He said, "Just take this little Highway 61 straight into Memphis."
 
 [01:26:12] Art Bell:  
 Right.
@@ -2016,7 +2016,7 @@ Are you a morning kind of guy?
 Well, I don't know. I'm brand new to this thing. I really enjoy it a lot. It's a lot of fun to try to create, you know, your night and and that type of thing. I like to have fun. You know, it's just it's. I'm at the point where I don't know. You know, I just need some more experience, and but I'd also like to to get some literature that I could read that maybe would help me. And you know, I just don't know what avenue to take at this point. And I don't know. I just thought maybe you could help me out.
 
 [01:50:15] Art Bell:  
-Well, let's see. I would say you're doing the right thing right now. I mean, okay. The way to get into radio is to find a radio station. If you're not in yet, then you hang around driving nuts until they say, " Kid, come here."
+Well, let's see. I would say you're doing the right thing right now. I mean, okay. The way to get into radio is to find a radio station. If you're not in yet, then you hang around driving nuts until they say, "Kid, come here."
 
 [01:50:28] Caller 23:  
 Right.
@@ -2148,7 +2148,7 @@ I hope so. I hope so. Well, listen. Thank you for the call. And
 the best of success. I hope you have a great career.
 
 [01:54:23] Art Bell:  
-Thank you very much. Take care. Actually, though we're new there in Rochester, I've been doing this particular show for about 11 years. So I'm sort of an old timer. New to a lot of you, but kind of an old timer in the radio biz. That's the way you do it. That's the way I did it anyway, and I'm sure you can still do it that way. Hang around a radio station, bug the hell out of them until one day somebody will get sick and they'll say, " Hey, kid, you know, come here. Want to try this?" And of course, you will say, " Nah." East of the Rockies, you're on the air. Hello.
+Thank you very much. Take care. Actually, though we're new there in Rochester, I've been doing this particular show for about 11 years. So I'm sort of an old timer. New to a lot of you, but kind of an old timer in the radio biz. That's the way you do it. That's the way I did it anyway, and I'm sure you can still do it that way. Hang around a radio station, bug the hell out of them until one day somebody will get sick and they'll say, "Hey, kid, you know, come here. Want to try this?" And of course, you will say, "Nah." East of the Rockies, you're on the air. Hello.
 
 [01:55:04] Caller 25:  
 Yes, Art.

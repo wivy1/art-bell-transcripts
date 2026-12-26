@@ -2741,7 +2741,7 @@ That is, you really are my kind of woman. You know, I think the ultimate answer,
 Well, I don't know if up is the right position either, but I don't know. I was talking about it with my husband a couple weeks ago. I don't know how we got on the subject, but I was saying how I think it's weird that all these women think that it has to be down. You know, who made that up? Just like you were saying,
 
 [03:03:47] Art Bell:  
-mothers. I was wondering the same thing. Somebody called up and said, " You know, the hand that rocks the cradle, same one that taught trains you. That's the one that made that rule."
+mothers. I was wondering the same thing. Somebody called up and said, "You know, the hand that rocks the cradle, same one that taught trains you. That's the one that made that rule."
 
 [03:03:58] Caller 22 (Tamara):  
 I don't know. I mean, there has been a time when I've gone in the middle of the night and the lights been off, and the seat's up, and I fall in, but I don't blame it on

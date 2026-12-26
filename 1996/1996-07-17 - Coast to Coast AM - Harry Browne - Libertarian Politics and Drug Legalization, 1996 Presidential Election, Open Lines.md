@@ -1920,7 +1920,7 @@ No, I know.
 You know, I would have been interested to hear what he has to say about the federal government's role in regulating foreign trade. You know, as far as protecting our industry.
 
 [03:29:45] Art Bell:  
-Well, we talked about that, and he said, " No, there is no reason to regulate it at all. There should be simply open trade." I said, " Well, all right, fine." What about Japan, that has their barriers? Yeah. In other words, we would have a trade deficit. He said, " No, that would just mean the Japanese are stupid." And I'm not sure that.
+Well, we talked about that, and he said, "No, there is no reason to regulate it at all. There should be simply open trade." I said, "Well, all right, fine." What about Japan, that has their barriers? Yeah. In other words, we would have a trade deficit. He said, "No, that would just mean the Japanese are stupid." And I'm not sure that.
 
 [03:30:06] Caller 25 (Tim):  
 Well, it seems to me that you need some kind of control to keep free enterprise against trading partners like Japan from ruining our industry.

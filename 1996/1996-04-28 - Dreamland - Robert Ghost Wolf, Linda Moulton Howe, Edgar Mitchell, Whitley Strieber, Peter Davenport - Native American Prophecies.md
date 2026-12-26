@@ -940,7 +940,7 @@ Stay within the trees. The danger is not just from that. The danger is also from
 [01:30:59] Robert Ghost Wolf:  
 Okay. And when you go inside these places, the thing is not to watch. The thing is to go into your inner being, to go into your spirit self, to go into your heart. It's not to watch.
 
-Do not watch. Closest thing that you can relate it to is in Indiana Jones when they opened up the crypt, and he said, " Don't look."
+Do not watch. Closest thing that you can relate it to is in Indiana Jones when they opened up the crypt, and he said, "Don't look."
 
 [01:31:16] Caller 6:  
 Yeah.

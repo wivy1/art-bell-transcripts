@@ -224,7 +224,7 @@ Now, so now here's the important part. Here, Blanchard didn't do that press rele
 Well, they were supposedly dropping some off at Ramey's office, correct, General?
 
 [00:37:32] Jaime Shandera:  
-Correct. So that's the part that was missing in DuBose's statement. So I said to General DuBose, then at that point, I said, "Well, General, I'm a little hazy on something here. If you were ordered to look at it, why didn't you look at it?" And he was silent for a moment. He said, "Well, you know, I don't know." I said, "Well, General, I'm looking at this picture in General Ramey's office." He said, "I don't know." He said, " I don't know."
+Correct. So that's the part that was missing in DuBose's statement. So I said to General DuBose, then at that point, I said, "Well, General, I'm a little hazy on something here. If you were ordered to look at it, why didn't you look at it?" And he was silent for a moment. He said, "Well, you know, I don't know." I said, "Well, General, I'm looking at this picture in General Ramey's office." He said, "I don't know." He said, "I don't know."
 
 [00:37:56] Art Bell:  
 If you were ordered to look at it, why didn't you do it? Response: I don't know. Well, because he had forgotten it.

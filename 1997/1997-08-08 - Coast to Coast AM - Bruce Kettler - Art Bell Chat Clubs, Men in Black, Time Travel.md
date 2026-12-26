@@ -3107,7 +3107,7 @@ Yes, and
 you know
 
 [02:25:51] Caller 22 (Dave):  
-the way things are handled-it's a very, it's a very touchy field. I mean, when you're preparing somebody for their final resting place, it's-you really. Some people kind of joked with me and said, " You know, how his work was kind of boring. You know, was everybody in the office a real stiff?" And
+the way things are handled-it's a very, it's a very touchy field. I mean, when you're preparing somebody for their final resting place, it's-you really. Some people kind of joked with me and said, "You know, how his work was kind of boring. You know, was everybody in the office a real stiff?" And
 
 [02:26:12] Art Bell:  
 I'm sure he took a lot of that sort of thing. Yeah.

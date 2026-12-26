@@ -1305,7 +1305,7 @@ What was that like? Seeing that, I
 [01:29:16] Al Bielek:  
 Can't.
 
-Well, that was rather interesting because we watched this, and there were over several hours discussions about man and the moon, the Cold War, views of modern cities with their freeways and their incredible traffic jams. But the thing that really got to us was one of the commercials, in which they were saying, " On your next vacation trip to Hawaii, why not fly with us in our 747 jet?" And then they show a picture of a 747 jet. Well, to somebody in this era, that doesn't mean anything. But to somebody from 1943, well, this is what the hell is that?
+Well, that was rather interesting because we watched this, and there were over several hours discussions about man and the moon, the Cold War, views of modern cities with their freeways and their incredible traffic jams. But the thing that really got to us was one of the commercials, in which they were saying, "On your next vacation trip to Hawaii, why not fly with us in our 747 jet?" And then they show a picture of a 747 jet. Well, to somebody in this era, that doesn't mean anything. But to somebody from 1943, well, this is what the hell is that?
 
 [01:29:52] Art Bell:  
 Of course, of course, my God, you must have been. Let me ask you: during this time, were you okay biologically? Do you think you were not affected? Do you think you were taking all this in accurately?

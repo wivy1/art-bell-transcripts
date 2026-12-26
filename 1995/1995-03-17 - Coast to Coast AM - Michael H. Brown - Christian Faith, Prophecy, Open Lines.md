@@ -1402,7 +1402,7 @@ No, I tuned in a little late.
 I see.
 
 [02:15:36] Caller 12 (Sean):  
-But no, I find it very interesting that more and more people are beginning to look around and say, " Hey, you know, what's going on?"
+But no, I find it very interesting that more and more people are beginning to look around and say, "Hey, you know, what's going on?"
 
 [02:15:42] Art Bell:  
 Yeah, yeah, I, I think whether you come at it from the Christian perspective or the secular perspective, it doesn't matter. Both groups are hearing the big knocks at the door right now. They may be looking at it at different. That's why I said these two programs, the one with Scallion and the one we just had on. If you were to take them and break them down and look at both of them, it would scare the hell out of you.
@@ -1602,7 +1602,7 @@ Yeah, I do agree with that.
 Okay, that's why I want to say.
 
 [02:27:41] Art Bell:  
-Thank you very much. I do agree with that. It will occur first in the cities. It will occur first probably in California. It may be New Orleans is just a really good example of what's going on right now. I don't know. I must admit, I too have mixed emotions about this whole National Guard issue. I know how out of control it is, but I have mixed emotions about it. Nevertheless, I honestly believe that if I was in New Orleans with a family, I'd probably be saying the same thing I hear the people of New Orleans saying: " Let's get it on. Let's do it. Let's get it over with, and let's clean it up." And I guess I would try to have faith that it would not be some sort of permanent police state descending on me; that things would get better and the future would be brighter. East of the Rockies, you're on the air.
+Thank you very much. I do agree with that. It will occur first in the cities. It will occur first probably in California. It may be New Orleans is just a really good example of what's going on right now. I don't know. I must admit, I too have mixed emotions about this whole National Guard issue. I know how out of control it is, but I have mixed emotions about it. Nevertheless, I honestly believe that if I was in New Orleans with a family, I'd probably be saying the same thing I hear the people of New Orleans saying: "Let's get it on. Let's do it. Let's get it over with, and let's clean it up." And I guess I would try to have faith that it would not be some sort of permanent police state descending on me; that things would get better and the future would be brighter. East of the Rockies, you're on the air.
 
 [02:28:42] Caller 16:  
 Hi, Art, Libertarian of Aurora, Colorado.
@@ -1614,7 +1614,7 @@ Yes, sir. Good morning.
 Good morning. Concerning New Orleans, I was down there last time about six years ago, and it was apparent then that they were really at a crossroads. And Art, I think the biggest single factor, and that you had a caller from New Orleans last night that said it's a harbinger of things to come, and I think he's absolutely right. I think the biggest single factor that's causing this is the welfare state, because over decades, when you tell people that their lives can be devoid of personal responsibility, and no matter what choices they make in life, they're going to get a check from the government every month.
 
 [02:29:20] Art Bell:  
-And we well see, yeah, but we've created the monsters now. So, so now the Republicans are coming along, and they're saying, " Everybody out of the pool, ball game over. You're all going to have to go to work, or something pretty close to it." And the message coming back from the street clearly is, " If you don't give us what you usually give us, we're going to take it from you."
+And we well see, yeah, but we've created the monsters now. So, so now the Republicans are coming along, and they're saying, "Everybody out of the pool, ball game over. You're all going to have to go to work, or something pretty close to it." And the message coming back from the street clearly is, " If you don't give us what you usually give us, we're going to take it from you."
 
 [02:29:42] Caller 16:  
 Well, and the message from the people who are paying the people on the street has got to be, " You better not get too stupid, because you might awaken a sleeping giant, and you really don't want to do that." But if we are going to, I you know, I really do believe that we should phase out welfare over, say, a five-year period, because the federal government has made people welfare junkies. I'm not for just yanking the carpet out from under them, but in conjunction with that, we've got to stop letting, stop allowing the government to chase manufacturing jobs out of this country with, you know, unreal corporate taxation and and overregulation and suicidal agreements like NAFTA and GATT. There's got to be, you know, some entry level jobs for these people to go into.

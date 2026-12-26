@@ -608,7 +608,7 @@ Right now, and moving into different, you know, more and more countries, and it'
 I know.
 
 [00:55:37] James Redfield:  
-Just one person saying, " Hey, this is a book that speaks about something, and passing it along, and it wasn't done with publicity or anything." And so that the reason I think is because it describes the spiritual consciousness that we're moving into, and I think the more we can understand and sort of grasp it in our hands and have real experiential models for it, you know, the easier it is for us to wake up in the morning and say, " Ooh, I'm going to take a different frame of mind. I'm going to take a different approach to my life." And I think that's what, you know, what I try to do in that book is to really describe what I think is already happening out there.
+Just one person saying, "Hey, this is a book that speaks about something, and passing it along, and it wasn't done with publicity or anything." And so that the reason I think is because it describes the spiritual consciousness that we're moving into, and I think the more we can understand and sort of grasp it in our hands and have real experiential models for it, you know, the easier it is for us to wake up in the morning and say, "Ooh, I'm going to take a different frame of mind. I'm going to take a different approach to my life." And I think that's what, you know, what I try to do in that book is to really describe what I think is already happening out there.
 
 [00:56:26] Art Bell:  
 So, through the power of a novel, you were trying to send a message to the real world?

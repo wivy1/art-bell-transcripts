@@ -231,7 +231,7 @@ Oh,
 [00:13:34] Preston Nichols:  
 I've looked at the Russian woodpecker. In fact, we have what we call over-the-horizon radar here, which looks almost identical but much more sophisticated.
 
-And when that first appeared on the air, I called the FCC and asked them what it was, and they said it was the American version. It was the American over-the-horizon radar. I said, " You mean like the Russian woodpecker?" And he said, " Yeah, it's our version of the woodpecker."
+And when that first appeared on the air, I called the FCC and asked them what it was, and they said it was the American version. It was the American over-the-horizon radar. I said, "You mean like the Russian woodpecker?" And he said, "Yeah, it's our version of the woodpecker."
 
 [00:13:57] Art Bell:  
 I see, and so then you're saying that with the right kind of pulse in the right frequency range,
@@ -791,7 +791,7 @@ Yeah. Oh, you did. That's what I was going to ask you.
 [00:41:22] Preston Nichols:  
 That's why the monster was created to crash the project. Because Duncan especially was saying things that the rest of us didn't, you know, didn't dare say.
 
-Duncan found God got exorcised. We don't know what happened, but all of a sudden he calls a meeting and says, " Hey, this thing is going totally into the lower world and the lower domains. It's getting very evil." Of course, we all knew this, but we didn't have the guts to say it.
+Duncan found God got exorcised. We don't know what happened, but all of a sudden he calls a meeting and says, "Hey, this thing is going totally into the lower world and the lower domains. It's getting very evil." Of course, we all knew this, but we didn't have the guts to say it.
 
 And we all agreed, yes, yes, yes. What do we do? Well, we got to bring this thing down. How do we do it? Well, let's create this big, hungry, nasty monster that will scare them into crashing it.
 
@@ -1064,7 +1064,7 @@ Well, that was my question, Preston. If one of these were to go south, it seems 
 [00:53:13] Preston Nichols:  
 It might. We've often been, you know, friends of mine and myself, the nuclear physicists. Have often been joking.
 
-Well, someday we'll say, " Gee, there used to be nice land out at Montauk. The particle accelerator went south, and now there's a black hole there."
+Well, someday we'll say, "Gee, there used to be nice land out at Montauk. The particle accelerator went south, and now there's a black hole there."
 
 [00:53:28] Art Bell:  
 Yeah, exactly.
@@ -1319,7 +1319,7 @@ Because it's being suggested by a lot of learned geneticists that Dr. Glen Rein 
 All right, Preston, hold it right there. We'll be back after the bottom of the hour break. Preston Nichols is my guest.
 
 [01:06:24] Art Bell:  
-Tell me, have you ever done anything, and a moment later said, " Why'd I do that?" Mind control, or just a bit of aberrant human behavior because of random firing of synapses? Well, who knows? Might have been, might be, might be possible.
+Tell me, have you ever done anything, and a moment later said, "Why'd I do that?" Mind control, or just a bit of aberrant human behavior because of random firing of synapses? Well, who knows? Might have been, might be, might be possible.
 
 Anyway, we're talking to Preston Nichols. He's written about the Montauk Project, talking about the Montauk Project this morning, and much more. If you have a question, pick up the telephone.
 
@@ -2002,7 +2002,7 @@ Korea. This is a really serious problem. I can't tell you how serious. The Clint
 
 The latest news: NBC reporting that international inspectors were in fact not allowed to look at the critical fuel rods that have just been removed from a reactor to determine whether the Koreans have or have not been diverting fuel for the making of bombs. Obviously, they are. Everything's now back up in the air. The administration's conciliatory words about Korea meaningless, and what they're going to do now? Well, the administration is describing it as a very grave situation, and something's going to have to happen. So the whole Korean thing is right back up in the air again. Anybody's guess is as good as anybody else's.
 
-The administration's point man on Haiti said of the rulers in Haiti yesterday, " quote They've broken their word and cannot be trusted." End quote. The U.S. now seems ready to send at least advisers into the Dominican Republic. Vice President Gore was talking about it yesterday to try to help seal the border. It was a very interesting discussion the vice president had. He said, " Well, you know, the military of a sovereign nation have got to be the ones sealing the border." But he said, " Substantial help can be provided." Now, he means American troops. He means UN trucks, helicopters, and communications equipment to be sent down to the Dominican Republic. Seal teams are already on the way. Critics in Congress say the sanctions are a joke, and they want military action soon.
+The administration's point man on Haiti said of the rulers in Haiti yesterday, " quote They've broken their word and cannot be trusted." End quote. The U.S. now seems ready to send at least advisers into the Dominican Republic. Vice President Gore was talking about it yesterday to try to help seal the border. It was a very interesting discussion the vice president had. He said, "Well, you know, the military of a sovereign nation have got to be the ones sealing the border." But he said, "Substantial help can be provided." Now, he means American troops. He means UN trucks, helicopters, and communications equipment to be sent down to the Dominican Republic. Seal teams are already on the way. Critics in Congress say the sanctions are a joke, and they want military action soon.
 
 Chopper. First time callers call area 702-727-1222. Well, let me rephrase that. I don't often, I don't frequently bleep myself, but let me rephrase what I just wanted to tell you.
 
@@ -2018,7 +2018,7 @@ The president signed a ban on all Chinese weapons and ammunition. That is a big 
 
 I think that this is beginning to go a little far for my taste. There is absolutely nothing about a Chinese SKS that is any in any way, particularly with the soft ammunition, the soft point ammunition that's now being used, that in any way you can name is more dangerous than an American-made weapon, and indeed not as powerful as many that you can go buy. So why is he doing this? Just to take the more inexpensive weapons off the market? The latest move in gun control. It's a big move, and it hasn't had a lot of discussion. I'm telling you, taking all the Chinese weapons, Chinese ammo off the market-that's a gigantic move.
 
-And this goes into the category of rumors. This was sent to me by Larry McCurry of Alaska, I believe. He says, " I'm writing to report some information that I just heard. This can be verified by talking to State Representative Charles Duke of Colorado." Apparently, he has heard that Clinton will sign an executive order on Sunday banning ammunition sale, manufacture, and possession. Then on June 6th, he will sign another one ordering the confiscation of guns. I find this hard to believe, but wanted to let you know just in case it might be true. I heard this third or fourth hand, so it may not be true. I hope you can check it out before the radio program tonight. Well, I couldn't check it out, but I wanted to relay it. It is, again, as far as I know, only a rumor.
+And this goes into the category of rumors. This was sent to me by Larry McCurry of Alaska, I believe. He says, "I'm writing to report some information that I just heard. This can be verified by talking to State Representative Charles Duke of Colorado." Apparently, he has heard that Clinton will sign an executive order on Sunday banning ammunition sale, manufacture, and possession. Then on June 6th, he will sign another one ordering the confiscation of guns. I find this hard to believe, but wanted to let you know just in case it might be true. I heard this third or fourth hand, so it may not be true. I hope you can check it out before the radio program tonight. Well, I couldn't check it out, but I wanted to relay it. It is, again, as far as I know, only a rumor.
 
 There is a new Catholic catechism said to be the most complete document of its kind since the Bible. That's what NBC said. And Catholicism has defined the following to be a sin: mercy killing, as no doubt in the case of Dr. Kevorkian, a sin; artificial insemination, a sin; prenatal diagnosis with a view toward a sex abortion, a sin.
 
@@ -3269,7 +3269,7 @@ Yes.
 [02:40:11] Caller 39 (Stan):  
 She went through hell, and she was courageous, and she wanted to be private, and so forth. And so, and this Camelot thing, and the whole thing. And here we saw somebody we say some nice things about.
 
-But boy, you should hear people saying, " Well, she never did anything for the country, and she wasn't even." But she owed us some reasons, and she owed us this, and she owed us that. I mean, anything to tear somebody down. It was-it was sort of an elegant lady. I mean, that we can say that much.
+But boy, you should hear people saying, "Well, she never did anything for the country, and she wasn't even." But she owed us some reasons, and she owed us this, and she owed us that. I mean, anything to tear somebody down. It was-it was sort of an elegant lady. I mean, that we can say that much.
 
 After all, another thing can be said. It raises the old-the old story that she actually made Aristotle Onassis a millionaire. You know.
 

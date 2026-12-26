@@ -2019,7 +2019,7 @@ Great. What else is new?
 Ah, what else is new? Isn't that isn't there enough going on right now with OJ for you? OJ Simpson, that whole mess, and the president on Rush Limbaugh, and all kinds of things from the Supreme Court about what we can and can't do with our land, and it just goes on and on and on and on.
 
 [02:20:25] Caller 28:  
-Oh, you ain't gonna own nothing. We got a congressman here by the name of Collin Peterson. He's a very strong Democrat, and he came right out and he says, " I don't want no part of Clinton coming in here trying to get me reelected."
+Oh, you ain't gonna own nothing. We got a congressman here by the name of Collin Peterson. He's a very strong Democrat, and he came right out and he says, "I don't want no part of Clinton coming in here trying to get me reelected."
 
 [02:20:38] Art Bell:  
 Well, there you are. Listen, I'm curious. What station do you manage to hear us on these days?
@@ -2520,7 +2520,7 @@ It could. I know it. I know it.
 He better be very careful.
 
 [02:41:32] Art Bell:  
-I agree with you, sir. Thank you. I agree. Be very careful. It's a short, you know, it's a very short little path from the statement he made yesterday in St. Louis to regulatory action, for example. Guy's got a temper. Oh, Clinton's got a temper, and you felt it, didn't you feel it yesterday? Did you hear the president? That was raw temper. You don't think a man like that could go back to the White House, sit behind his Oval Office desk and wig out one day on something. Rush says, " Give me that executive order form. Give me that thing. Let me sign that right now." There, William Jefferson Clinton, go get him. Could be first-time caller line. You're on the air. Hello. Hello there. Goodbye. Wildcard line. You're on the air. Good morning.
+I agree with you, sir. Thank you. I agree. Be very careful. It's a short, you know, it's a very short little path from the statement he made yesterday in St. Louis to regulatory action, for example. Guy's got a temper. Oh, Clinton's got a temper, and you felt it, didn't you feel it yesterday? Did you hear the president? That was raw temper. You don't think a man like that could go back to the White House, sit behind his Oval Office desk and wig out one day on something. Rush says, "Give me that executive order form. Give me that thing. Let me sign that right now." There, William Jefferson Clinton, go get him. Could be first-time caller line. You're on the air. Hello. Hello there. Goodbye. Wildcard line. You're on the air. Good morning.
 
 [02:42:30] Caller 35 (Don):  
 Good morning, Art. Let me turn on the Crane box here.
@@ -2550,7 +2550,7 @@ Yeah.
 Are we going to get him on the air with you or not?
 
 [02:42:58] Art Bell:  
-I'll tell you something, Don. About everybody who's anybody in the NRA calls and tries to get Wayne LaPierre on this program. I have people calling saying, " Art, here it is. It's Wayne LaPierre's number." The NRA will call me. No, they're not going to give me Wayne LaPierre. So we're going around and around and around and round. And the answer is nothing yet.
+I'll tell you something, Don. About everybody who's anybody in the NRA calls and tries to get Wayne LaPierre on this program. I have people calling saying, "Art, here it is. It's Wayne LaPierre's number." The NRA will call me. No, they're not going to give me Wayne LaPierre. So we're going around and around and around and round. And the answer is nothing yet.
 
 [02:43:24] Caller 35 (Don):  
 I'll be darned.

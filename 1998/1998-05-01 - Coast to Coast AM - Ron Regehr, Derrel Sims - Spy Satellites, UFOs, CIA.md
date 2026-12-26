@@ -643,7 +643,7 @@ Yeah, the guard shack was dark. I saw that. I could have spit on it. I was so cl
 Why didn't you keep going? I mean, if you were actually playing with sensors and you weren't getting any kind of reaction, you know what? Find hard to believe.
 
 [00:32:24] Caller 7 (Greg):  
-As much as I wanted to, there was a feeling in the air that said, " Don't do it." Although I was a good hundred yards past the guard shack,
+As much as I wanted to, there was a feeling in the air that said, "Don't do it." Although I was a good hundred yards past the guard shack,
 
 [00:32:33] Art Bell:  
 At that point I'd have kept going.

@@ -162,7 +162,7 @@ I do.
 [00:18:02] John B. Alexander:  
 And part of it was intensive. Remember, they had fought a war for about eight years with Iran, and one of the things they had learned in that war, basically a ground war, was if you stayed in your tank, you could survive. And they were not prepared for our precision weapons and our day-night capability to find them and destroy the tanks. So very quickly, we got the you know they would found out tanks could be hit. So we dropped leaflets on them and say, you know, we don't care about you. Don't be in your tanks because we're going to destroy them.
 
-Another major operation that was quite successful is to go in and they again simple things dropping leaflets, and they went to a specific area, and they said, " Do not be here tomorrow, because the largest non nuclear explosion that has ever occurred is going to occur at this site tomorrow." And then they dropped the biggest non nuclear bomb that has ever been dropped-the huge explosion.
+Another major operation that was quite successful is to go in and they again simple things dropping leaflets, and they went to a specific area, and they said, "Do not be here tomorrow, because the largest non nuclear explosion that has ever occurred is going to occur at this site tomorrow." And then they dropped the biggest non nuclear bomb that has ever been dropped-the huge explosion.
 
 [00:19:00] Art Bell:  
 We did.

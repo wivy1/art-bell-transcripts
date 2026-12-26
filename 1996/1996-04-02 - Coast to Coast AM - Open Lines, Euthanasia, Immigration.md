@@ -2518,7 +2518,7 @@ Yeah,
 found the exact same thing.
 
 [02:47:17] Art Bell:  
-Yeah, they run out of things to say. You know, unless they can talk about esoteric things like fiat money and the rest of it. When you get right down to it, and you say, " Well, you mean that it's okay then break laws?" Well, then they well, they run out. They sputter.
+Yeah, they run out of things to say. You know, unless they can talk about esoteric things like fiat money and the rest of it. When you get right down to it, and you say, "Well, you mean that it's okay then break laws?" Well, then they well, they run out. They sputter.
 
 [02:47:33] Caller 30 (Tony):  
 Right. Well, I wanted to tell you, I've been listening to you since about September. I started a late night job in September, and I'm quitting it in the next week or so. So I probably won't get a chance to listen to you much more or much after down.
@@ -2593,7 +2593,7 @@ Sure, and you know, with our brain and everything, you know, I just the point wi
 I'm a fan of the original.
 
 [02:50:51] Caller 31 (Jim):  
-Okay, I was a big fan of the original. I wrote in when they took it off the air and everything, and for years I didn't even watch. In fact, I never any of the early episodes of the Next Generation because this friend of mine was saying, " Well, Captain Picard is such a wimp compared to Kirk and all."
+Okay, I was a big fan of the original. I wrote in when they took it off the air and everything, and for years I didn't even watch. In fact, I never any of the early episodes of the Next Generation because this friend of mine was saying, "Well, Captain Picard is such a wimp compared to Kirk and all."
 
 [02:51:11] Art Bell:  
 No, Picard's not a wimp.

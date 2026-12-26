@@ -2041,7 +2041,7 @@ Well, but I have a question here, Art. That's an Islamic ritual. We have a Jewis
 Well, look, but it's not something that you are absolutely forced to do. It's not something you're forced to do. And this is something that is done to adult women. I consider it to be a violation of human rights. Human rights. That's a mutilation. And that's done as an adult. So come on, don't serve me up that. Back to it we go. West of the Rockies, you’re on the air.
 
 [02:14:26] Caller 30:  
-I heard. I wanted to throw this thought out to you and your listeners when, when and if the government comes out talking about yes, there definitely are alien beings. They're invisible to us and all this. Just think what will happen when it. Well, you look at the insurance implications. Where you see airplanes that had what they used to call mechanical or person failure. They'd say, " Oh no, that was going through like an alien village or something," and they messed with the controls. So you can't blame the people for messing around with the.
+I heard. I wanted to throw this thought out to you and your listeners when, when and if the government comes out talking about yes, there definitely are alien beings. They're invisible to us and all this. Just think what will happen when it. Well, you look at the insurance implications. Where you see airplanes that had what they used to call mechanical or person failure. They'd say, "Oh no, that was going through like an alien village or something," and they messed with the controls. So you can't blame the people for messing around with the.
 
 [02:15:04] Art Bell:  
 Hey, no problem.
@@ -2461,7 +2461,7 @@ You're right. You're right. Look, I had to. People don't know. This fellow calle
 I'm sure.
 
 [02:32:43] Art Bell:  
-And I had to call him and talk him into going on the air. He did that very, very reluctantly. You would have had to have heard the conversation I had with him. Then, then, as you point out, after he was on the air, he sat up, of course. After you, you know, he was really scared, and he listened to what people had to say. Oh, sure. And and over the hours, I'd have felt the same way. I'll be damned if I'd have come back on the air or said another word. I'd have done exactly what he did: sent me a fax and said, " I'm sorry, I did the whole thing." See you.
+And I had to call him and talk him into going on the air. He did that very, very reluctantly. You would have had to have heard the conversation I had with him. Then, then, as you point out, after he was on the air, he sat up, of course. After you, you know, he was really scared, and he listened to what people had to say. Oh, sure. And and over the hours, I'd have felt the same way. I'll be damned if I'd have come back on the air or said another word. I'd have done exactly what he did: sent me a fax and said, "I'm sorry, I did the whole thing." See you.
 
 [02:33:15] Caller 36 (Andy):  
 And and that's why I think a lot of the people that have had some of these out of the ordinary experiences.

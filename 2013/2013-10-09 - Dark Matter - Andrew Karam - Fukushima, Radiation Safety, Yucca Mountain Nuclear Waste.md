@@ -815,7 +815,7 @@ That's a really good question, and I, in all honesty, I think that that comes ou
 
 And again, I'm using kind of a weasel word. I'm saying significant. What's significant to me might not be significant to somebody else, and vice versa. But they calculated some numerical risk estimate, and they say, okay, when it gets down to this point where it poses this level of risk, you know, whether it's one in a million or one in ten million or whatever, at that point, then it should be all right. So that's where the hundred thousand years came from.
 
-Where the million years came from, a lot of that I think was more politics than it was science. People were saying, " Okay, and so we're going to take the number that you chose. We're going to give ourselves a safety factor of ten because if it's going to be safe at a hundred thousand years, then it will be ultra safe at a million years. So that's maybe that's what we ought to do."
+Where the million years came from, a lot of that I think was more politics than it was science. People were saying, "Okay, and so we're going to take the number that you chose. We're going to give ourselves a safety factor of ten because if it's going to be safe at a hundred thousand years, then it will be ultra safe at a million years. So that's maybe that's what we ought to do."
 
 [01:22:02] Art Bell:  
 So you think it would be relatively not safe in the first hundred thousand years?

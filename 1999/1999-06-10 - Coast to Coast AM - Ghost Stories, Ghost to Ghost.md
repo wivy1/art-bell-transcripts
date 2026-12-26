@@ -424,13 +424,13 @@ Instantly. It wasn't two seconds, Art, it was like a cheap movie script.
 Well, I would be immediately looking at my wife's hands, trying to figure out if she had just manipulated the remote control.
 
 [00:28:08] Caller 2 (Ed):  
-You know, I did that, and we had a coffee table. It was sitting on the coffee table between us, and that's why I said. And she goes, " I don't think so." So now I really thought about that for a day or two. In fact, we had a little dinner party, and there were six people—four people had come over, and us two being making up the six—we got talking, just you know, tongue-in-cheek, laughing about it. And one of my friend's girlfriends had said, " You know, you shouldn't joke about that," and told an old story that happened to her when she was a kid, and we had kind of scoffed at it. Now the guys had—we'd gone out to make a little campfire. It was in a you know, in a rural area where we were living, and the girl said, " You guys get in here quick." We ran in, and the television was the channels were just scanning, flipping, flipping, you know, rolling, and the cable box stopped dead on channel sixty-six, and that spooked the hell out of us. Just you know, the synchronicity again, and then the two numbers of six.
+You know, I did that, and we had a coffee table. It was sitting on the coffee table between us, and that's why I said. And she goes, "I don't think so." So now I really thought about that for a day or two. In fact, we had a little dinner party, and there were six people—four people had come over, and us two being making up the six—we got talking, just you know, tongue-in-cheek, laughing about it. And one of my friend's girlfriends had said, "You know, you shouldn't joke about that," and told an old story that happened to her when she was a kid, and we had kind of scoffed at it. Now the guys had—we'd gone out to make a little campfire. It was in a you know, in a rural area where we were living, and the girl said, "You guys get in here quick." We ran in, and the television was the channels were just scanning, flipping, flipping, you know, rolling, and the cable box stopped dead on channel sixty-six, and that spooked the hell out of us. Just you know, the synchronicity again, and then the two numbers of six.
 
 [00:28:57] Art Bell:  
 Yes.
 
 [00:28:58] Caller 2 (Ed):  
-And I didn't like that, but I still didn't. You know, I was still holding on. Ed said, " Just got to be a rational explanation." Yes. And now the funny thing is, as a part of the story, is when I first moved in here, my wife started having dreams about an old woman. She goes, " I see this old lady coming down the hallway."
+And I didn't like that, but I still didn't. You know, I was still holding on. Ed said, "Just got to be a rational explanation." Yes. And now the funny thing is, as a part of the story, is when I first moved in here, my wife started having dreams about an old woman. She goes, "I see this old lady coming down the hallway."
 
 [00:29:13] Art Bell:  
 Right.
@@ -502,7 +502,7 @@ He told me that first of all, that he thought that the knocking and he was conce
 Yes.
 
 [00:33:54] Caller 2 (Ed):  
-And he said, " Don't aggravate it. Don't don't bring in a priest." And he had offered to come up if I was, you know, if I could just pay his expenses, there would be no charge. And I told him, "I'll get back to you." And at that time, there was-I have to confess-I was reading New Age books and some boarding a occult and messing with a Ouija board. And apparently, I think I may have lifted the veil, as they say.
+And he said, "Don't aggravate it. Don't don't bring in a priest." And he had offered to come up if I was, you know, if I could just pay his expenses, there would be no charge. And I told him, "I'll get back to you." And at that time, there was-I have to confess-I was reading New Age books and some boarding a occult and messing with a Ouija board. And apparently, I think I may have lifted the veil, as they say.
 
 [00:34:16] Art Bell:  
 You opened, yeah, you opened the door.

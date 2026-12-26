@@ -2472,7 +2472,7 @@ There's quite a suggestion that that many of the teachings in the scriptures hav
 I think a lot of Christians, born agains, or just regular Christians, would would indeed suggest that it is the only word.
 
 [03:15:17] Jeffrey Mishlove:  
-Yeah, but but assuming that Jesus did say, " I am the way, and the truth, and the light," I don't think he said that these four gospels, written 70 to 100 years after my death are the absolute truth and the absolute word of God.
+Yeah, but but assuming that Jesus did say, "I am the way, and the truth, and the light," I don't think he said that these four gospels, written 70 to 100 years after my death are the absolute truth and the absolute word of God.
 
 [03:15:33] Art Bell:  
 Well, the next opportunity we have to ask him about that, we'll have to do

@@ -2234,7 +2234,7 @@ Yeah.
 [02:23:15] Caller 29:  
 And the only reason that my assistant, fire team leader, got killed is because he was, you know, trying to save one of the other guys, which I think was a futile effort.
 
-When we got back, there was nothing. You know, nothing was said about it. My commanding officer, who was forced to retire, went to the Pentagon about it and said, " No, we're going to blow this wide open." And this was right after Mr. Bush's good speech about not having any troops in Central America and any kind of combat activity.
+When we got back, there was nothing. You know, nothing was said about it. My commanding officer, who was forced to retire, went to the Pentagon about it and said, "No, we're going to blow this wide open." And this was right after Mr. Bush's good speech about not having any troops in Central America and any kind of combat activity.
 
 [02:23:45] Art Bell:  
 Yeah, right.

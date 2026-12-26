@@ -400,7 +400,7 @@ Okay. The parts are are actually they're land based, earth based. They're not al
 Okay.
 
 [00:46:59] Edward A. Dames:  
-And but their story is very interesting, and I think I'll illustrate it with a story. Let's call the story hypothetical for the moment. Okay. A certain scientist who I might know is approached one day with some pieces similar to Art's Parts, and he is asked, " How have you gotten a hold of alien technology?" And the scientist says, " Well, I don't have alien technology. Well, we're looking at your blueprints for a specific thing that you submitted to the patent office, specific set of parts. And this happens to be the same thing that crashed in the desert about 1950, alien spacecraft. And the scientist says, " Well, no, I designed this myself. Well, Art's Parts are about 16 years young. This is from a prototype vehicle that's lived back in time. Art's Parts are from a time machine.
+And but their story is very interesting, and I think I'll illustrate it with a story. Let's call the story hypothetical for the moment. Okay. A certain scientist who I might know is approached one day with some pieces similar to Art's Parts, and he is asked, "How have you gotten a hold of alien technology?" And the scientist says, " Well, I don't have alien technology. Well, we're looking at your blueprints for a specific thing that you submitted to the patent office, specific set of parts. And this happens to be the same thing that crashed in the desert about 1950, alien spacecraft. And the scientist says, " Well, no, I designed this myself. Well, Art's Parts are about 16 years young. This is from a prototype vehicle that's lived back in time. Art's Parts are from a time machine.
 
 [00:48:00] Art Bell:  
 Really?

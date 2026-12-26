@@ -2618,7 +2618,7 @@ I watched my mom. She had an old retired leader dog, and I watched that happen o
 Yeah.
 
 [02:57:51] Caller 18 (Kay):  
-About ten minutes or so before she'd come home, that dog knew she was coming home. It was just strange, and people said, " Oh, come on, you're nuts! No way!" I mean, it was it was weird.
+About ten minutes or so before she'd come home, that dog knew she was coming home. It was just strange, and people said, "Oh, come on, you're nuts! No way!" I mean, it was it was weird.
 
 [02:58:01] Art Bell:  
 Well, maybe if they can read our minds, That's why they're beginning to attack.
@@ -2657,7 +2657,7 @@ Take care. Now I'll never forget. God, that was a scary movie. Cujo was such a s
 Hi, Art. I was wondering if you could explain a little bit more about what bothers you when Richard Hoagland goes into symbols. You brought it up a couple times, but I never heard you go into it too deeply.
 
 [02:59:01] Art Bell:  
-Well, no, I could. Richard and I had long discussions about this, and it's not necessarily that I don't follow it, but I think that it gets so far out and so difficult for the average person to comprehend that it really begins to sound crazy, and even it does to me too sometimes. And Richard and I have had long conversations about this, and the last conversation we had was that Richard said, " Look, why don't you let me come on the air one night? We'll we'll do a program on symbology," and he said, "You come at me hard as you want."
+Well, no, I could. Richard and I had long discussions about this, and it's not necessarily that I don't follow it, but I think that it gets so far out and so difficult for the average person to comprehend that it really begins to sound crazy, and even it does to me too sometimes. And Richard and I have had long conversations about this, and the last conversation we had was that Richard said, "Look, why don't you let me come on the air one night? We'll we'll do a program on symbology," and he said, "You come at me hard as you want."
 
 [02:59:38] Caller 19:  
 And how would you come at him though? See, that's what I, I mean, how would you? Because I know it gets really esoteric, and I think where he's going is into secret societies.
@@ -2723,7 +2723,7 @@ Absolutely incredible. Richard had people going into Old Navy stores on this spe
 Right.
 
 [03:01:15] Art Bell:  
-And we had people from Old Navy stores calling up, saying, " Oh my God, you should have seen who came into the store!" And they more and more of them, and we'd sit there and looking. Oh, here comes another one.
+And we had people from Old Navy stores calling up, saying, "Oh my God, you should have seen who came into the store!" And they more and more of them, and we'd sit there and looking. Oh, here comes another one.
 
 [03:01:29] Caller 19:  
 Have they ever found? No one reported any strange actions from the people at Old Navy, or the symbols he was talking about.

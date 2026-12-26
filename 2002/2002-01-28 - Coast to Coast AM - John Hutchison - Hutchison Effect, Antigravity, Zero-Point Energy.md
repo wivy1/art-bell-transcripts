@@ -828,7 +828,7 @@ Yes.
 [00:44:11] John Hutchison:  
 Just basically having fun with these machines. Right. Turn off all the lights in the lab, and I'd see all these magical sparks and little balls of light flying around, and then which intrigued me. And I like creating things all the time and building these Tesla coils to the old standards of Tesla himself, and would go and search scrapyards for the old wires, gauges, and wire coverings of the time period. And I'd even go right down on building the ornate little fences around these things.
 
-So basically, I enjoyed doing that. And then, of course, these effects started to happen. And one time, we had a sheet of aluminum foil actually floating across the basement of this house that I was in, and Mark Murphy, the landlord's son there, and I were having fun, and sometimes we'd throw a round ball of foil into the field and it tosses toss it back to us. Was another thing we were doing. But when this sheet was floating up, all six feet off the ground, my landlady, Mrs Murphy, came down and said, " What are you guys doing?"
+So basically, I enjoyed doing that. And then, of course, these effects started to happen. And one time, we had a sheet of aluminum foil actually floating across the basement of this house that I was in, and Mark Murphy, the landlord's son there, and I were having fun, and sometimes we'd throw a round ball of foil into the field and it tosses toss it back to us. Was another thing we were doing. But when this sheet was floating up, all six feet off the ground, my landlady, Mrs Murphy, came down and said, "What are you guys doing?"
 
 [00:45:27] Art Bell:  
 A sheet,
@@ -1274,7 +1274,7 @@ They did give it back to me, and I was so ticked off. And
 So it was all BS in the first place. They wanted access to the parts of the equipment they wanted,
 
 [01:06:52] John Hutchison:  
-And then they got it too. Because I tried through my dad's ideas of trying to contact the different government officials. I got one person who said, " Well, it costs ten, sorry, $20,000 to move it." I said, " Okay, but where is it?" And they just said, " Well, we don't know." We don't know. Yeah. And to this very day, that part of the equipment is gone.
+And then they got it too. Because I tried through my dad's ideas of trying to contact the different government officials. I got one person who said, " Well, it costs ten, sorry, $20,000 to move it." I said, " Okay, but where is it?" And they just said, "Well, we don't know." We don't know. Yeah. And to this very day, that part of the equipment is gone.
 
 To this very day, it's gone. Something surfaced a couple of years ago that the location of the lab was put under what they call the Alex Fraser Bridge. It's a huge suspension bridge in Vancouver.
 
