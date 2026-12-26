@@ -1373,7 +1373,7 @@ I understand that.
 Well, no, you don't. You said I want a date.
 
 [01:43:45] Caller 5:  
-No, I. I was just saying that a date would be nice.
+No, I was just saying that a date would be nice.
 
 [01:43:47] Art Bell:  
 Sorry, no date.

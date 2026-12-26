@@ -1312,7 +1312,7 @@ Oh, actually, I built my own home computer. I'm running four separate monitors, 
 What kind of bus speed?
 
 [01:02:37] Caller 10 (Sean):  
-I've got. I'm. I'm overclocked about 4.8 on my processors.
+I've got. I'm overclocked about 4.8 on my processors.
 
 [01:02:42] Art Bell:  
 Holy.

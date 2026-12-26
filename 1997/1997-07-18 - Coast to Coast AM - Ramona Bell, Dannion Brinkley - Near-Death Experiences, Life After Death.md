@@ -1303,7 +1303,7 @@ Yes.
 Which is how much money?
 
 [02:48:07] Dannion Brinkley:  
-$20 plus $3 shipping, and tell me who to sign it to. I mean, I. I'll autograph it.
+$20 plus $3 shipping, and tell me who to sign it to. I mean, I'll autograph it.
 
 [02:48:13] Art Bell:  
 You'll.

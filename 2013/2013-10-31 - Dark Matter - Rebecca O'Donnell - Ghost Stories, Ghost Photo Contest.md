@@ -193,7 +193,7 @@ Yeah, not there. Great day. Great to talk to you.
 Good to talk to you too. Yeah. So you've got a story for us, I take it.
 
 [00:22:08] Caller 2 (John):  
-Yes, I. I bought a house out in Eldridge, Iowa, and I only lived in it 14 months. I worked for Caterpillar, and they sold the, closed the plant, so I moved out of Iowa and moved out west here. And we were moving in, and I had just put a nine drawer dresser into the one bedroom that was going to be my daughter's bedroom, and me and my son, he's fifteen, carried it in there, put it in. Then I went out to the kitchen to grab a cup of coffee, and I come back to the room, and I couldn't open the door, and the dresser had slid in front of the door. At first, I thought my son.
+Yes, I bought a house out in Eldridge, Iowa, and I only lived in it 14 months. I worked for Caterpillar, and they sold the, closed the plant, so I moved out of Iowa and moved out west here. And we were moving in, and I had just put a nine drawer dresser into the one bedroom that was going to be my daughter's bedroom, and me and my son, he's fifteen, carried it in there, put it in. Then I went out to the kitchen to grab a cup of coffee, and I come back to the room, and I couldn't open the door, and the dresser had slid in front of the door. At first, I thought my son.
 
 [00:22:55] Art Bell:  
 What, what, what, what, what? The dresser slid in front of it. Now, was somebody in the room or no?

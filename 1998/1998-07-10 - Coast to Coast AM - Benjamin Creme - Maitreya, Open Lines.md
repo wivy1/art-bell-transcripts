@@ -464,7 +464,7 @@ Morrison Hotel. I saw no such sign.
 Well, maybe they painted it over.
 
 [00:32:57] Art Bell:  
-Yeah. I. I would hope that they did. That's pretty crude, Morrison Hotel.
+Yeah. I would hope that they did. That's pretty crude, Morrison Hotel.
 
 [00:33:02] Caller 3 (Jeff):  
 Well, he was a pretty crude guy.

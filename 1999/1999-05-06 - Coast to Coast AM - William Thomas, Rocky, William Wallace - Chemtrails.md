@@ -208,7 +208,7 @@ Yes, that's the time when you're definitely addicted. Let me tell you, want the 
 That's right.
 
 [00:22:35] Stan Deyo:  
-Oh, it does work. It's. But anyway, I. I'm probably paying for the sins of my youth somehow or another with all those calcium products I used to consume, like ice cream and milk and whatever.
+Oh, it does work. It's. But anyway, I'm probably paying for the sins of my youth somehow or another with all those calcium products I used to consume, like ice cream and milk and whatever.
 
 [00:22:50] Art Bell:  
 Yeah.

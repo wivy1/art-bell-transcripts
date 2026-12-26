@@ -2329,7 +2329,7 @@ Yeah, here's a number for people to call for information or leave a message. It'
 And he can also get hold of you at that number, right?
 
 [02:57:35] Sean David Morton:  
-Yes, I'm. I'm just hoping that you know I'll just keep trying because it's a voicemail and of course the mailbox gets jammed and you know I've got to clear it every day and so you know there'll be space available as soon as I clear the box, and I'm sure it's already full now.
+Yes, I'm just hoping that you know I'll just keep trying because it's a voicemail and of course the mailbox gets jammed and you know I've got to clear it every day and so you know there'll be space available as soon as I clear the box, and I'm sure it's already full now.
 
 [02:57:50] Art Bell:  
 All right, caller.

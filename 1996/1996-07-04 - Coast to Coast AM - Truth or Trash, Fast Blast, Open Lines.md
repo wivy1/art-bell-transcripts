@@ -3349,7 +3349,7 @@ Being in two places at one time.
 No, we. I don't take that kind of story, Clayton. It's. It's just there's no way to put that to a panel. That you have beamed hither and yon. On my truth or trash line, you're on the air. Hello.
 
 [02:18:05] Caller 91 (Martin):  
-Yeah. Hi, Art. I. I got a story for you.
+Yeah. Hi, Art. I got a story for you.
 
 [02:18:09] Art Bell:  
 What is your first name?

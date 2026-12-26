@@ -170,7 +170,7 @@ Oh man, it was bad.
 It was just as bad as I have ever seen, Jason. The fellow from Las Vegas said, "Well, I've seen it like that before." I sure haven't.
 
 [00:20:53] Caller 4 (Jason Crow):  
-Yeah, I. I've been living in the desert for a lot of years. I didn't see that. I lost a third of my roof shingles and
+Yeah, I've been living in the desert for a lot of years. I didn't see that. I lost a third of my roof shingles and
 
 [00:21:00] Art Bell:  
 Oh no

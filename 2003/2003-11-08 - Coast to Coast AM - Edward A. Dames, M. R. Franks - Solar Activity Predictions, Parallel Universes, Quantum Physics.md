@@ -908,7 +908,7 @@ That is correct.
 Now, so I asked, are they aware they're dead? And you seemed I was ready for you to say no. They're not aware that they couldn't be aware, but you seem to somehow believe they might be aware.
 
 [01:28:37] M. R. Franks:  
-Well, I'm. I'm not going to be dogmatic. All I see the paradox of Schrödinger's cat as requiring is that there be a universe into which their consciousness has gone.
+Well, I'm not going to be dogmatic. All I see the paradox of Schrödinger's cat as requiring is that there be a universe into which their consciousness has gone.
 
 [01:28:49] Art Bell:  
 Yes.

@@ -937,7 +937,7 @@ I had one question with the fact that you might be able to see certain people th
 In other words, are you asking me, Ron, if, for example, you meet somebody for the first time, are you wondering if there is some clue that you may have known them before in other lives, or they may be your a spiritual soulmate?
 
 [01:16:53] Caller 7 (Ron):  
-Well, no, I'm. I'm saying, how do you perceive them in this other in your spiritual realm?
+Well, no, I'm saying, how do you perceive them in this other in your spiritual realm?
 
 [01:17:00] Michael Newton:  
 Well,

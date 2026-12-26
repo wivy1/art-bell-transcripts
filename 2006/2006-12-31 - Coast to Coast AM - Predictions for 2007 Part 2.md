@@ -1417,7 +1417,7 @@ Yeah, Bud. Bud's the name.
 I believe. Yeah, that was a ding, Bud from Michigan. Extremely rough year for U.S. automakers. More layoffs. All right.
 
 [01:39:23] Caller 35 (Bud):  
-Yeah, yeah, I'm. I'm predicting they're going to take another hit, man. I mean these cars, they're pumping them out every day, and there ain't nobody out there to buy all these cars, and they're just it's getting worse. And Toyota's, you know, really hurt in America because they're building a real good car, and American, you know, they're they just don't they don't take pride in their stuff no more.
+Yeah, yeah, I'm predicting they're going to take another hit, man. I mean these cars, they're pumping them out every day, and there ain't nobody out there to buy all these cars, and they're just it's getting worse. And Toyota's, you know, really hurt in America because they're building a real good car, and American, you know, they're they just don't they don't take pride in their stuff no more.
 
 [01:39:43] Art Bell:  
 Well, you know, I saw a recent news story indicating that the American automobile industry was supposed to make a comeback this year. So, but you could be right.

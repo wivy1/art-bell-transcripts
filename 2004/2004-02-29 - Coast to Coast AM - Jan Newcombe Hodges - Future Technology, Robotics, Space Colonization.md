@@ -2830,7 +2830,7 @@ Yes.
 And match you with the luggage you just checked to see if you left the airport.
 
 [02:29:37] Art Bell:  
-Yes, I. I'm getting all this quite well, Jan. What I see is a world where everything is identified, tracked, and understood. It's a world that would make George Orwell roll over in his grave.
+Yes, I'm getting all this quite well, Jan. What I see is a world where everything is identified, tracked, and understood. It's a world that would make George Orwell roll over in his grave.
 
 [02:29:54] Jan Newcombe Hodges:  
 George's ghost shows up every now and then and slaps me.

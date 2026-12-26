@@ -1931,7 +1931,7 @@ Oh, yes.
 And I had a suggestion. Would there be any way that you could like tape a phone conversation during the daytime and then play it back at night?
 
 [02:18:28] Art Bell:  
-Yes, I've thought of it, but you know, I really prefer to interview people live. There's just something about doing a live interview that it's different. I can't explain it to you, sir. I'm considering it. I've done it a couple times before. I. I don't prefer to do it, but if I have to, I will.
+Yes, I've thought of it, but you know, I really prefer to interview people live. There's just something about doing a live interview that it's different. I can't explain it to you, sir. I'm considering it. I've done it a couple times before. I don't prefer to do it, but if I have to, I will.
 
 [02:18:48] Caller 7 (Chris):  
 Well, it was just a suggestion, and I'm glad I could get in and talk to you. I-

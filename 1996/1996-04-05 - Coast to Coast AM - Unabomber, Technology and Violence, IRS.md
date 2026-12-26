@@ -1038,7 +1038,7 @@ Ah,
 I see. Thank you very much for the call. Yes, sure. The Illuminati-they send me regular bulletins about all their secret activities. I just, you know. West of the Rockies, you're on the air. Hello.
 
 [01:13:24] Caller 17:  
-I. I was wondering if you ever read some of these additional scriptures the Mormon Church has.
+I was wondering if you ever read some of these additional scriptures the Mormon Church has.
 
 [01:13:34] Art Bell:  
 Whether I've what read scriptures of the Mormon Church?

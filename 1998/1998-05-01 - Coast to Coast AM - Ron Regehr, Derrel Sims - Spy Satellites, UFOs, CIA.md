@@ -1219,7 +1219,7 @@ You've made a success, so obviously you're doing something right. I'm just sayin
 you're saying I should change it.
 
 [00:56:28] Caller 14:  
-No, I'm. I'm saying you should have more real, fact-based balance. Recently, there was an article in a British journal. It wasn't Nature. It talked about gamma rays or fields or something, and real time travel isn't something you get from plugging a socket into a wall.
+No, I'm saying you should have more real, fact-based balance. Recently, there was an article in a British journal. It wasn't Nature. It talked about gamma rays or fields or something, and real time travel isn't something you get from plugging a socket into a wall.
 
 [00:56:49] Art Bell:  
 Well, how do you know?

@@ -1080,7 +1080,7 @@ Well, it's sometimes that way with friends, isn't it? We'll be right back. I'm A
 Good morning. Jack Anderson is here. Columnist Jack Anderson. If you don't know who he is, keep listening, you will. But I suspect you do. I'm Art Bell, and this Coast to Coast. Anderson is here, and this the hard question. And Jack is right, and I agree with him. Ronald Reagan ended the Cold War. He bankrupted the Soviets. There's no question about that. However, now we have the Russian mafia largely in control of what's going on there. Americans can be killed for their passports. They'll kill you for your passport over there. Some circumstances. I mean, it's really dangerous. They're in a rebellious, trying to put down a rebellion in Chechnya. They're facing the possibility of civil war. The communists trying to get back in power. Yeltsin's in danger. He looks like he's sick. In a lot of ways, there are people who would say that the possibility of a nuclear exchange now is greater than it was during the Cold War. What do you think, Jack?
 
 [01:42:18] Jack Anderson:  
-I'm. I'm afraid that we are living in a more dangerous world. I don't think that Yeltsin, as long as he's in charge, is going to pull anything like that.
+I'm afraid that we are living in a more dangerous world. I don't think that Yeltsin, as long as he's in charge, is going to pull anything like that.
 
 [01:42:31] Art Bell:  
 I don't, I don't either, but that might not-

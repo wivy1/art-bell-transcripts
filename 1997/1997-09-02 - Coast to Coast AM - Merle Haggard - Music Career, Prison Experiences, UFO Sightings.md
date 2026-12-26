@@ -164,7 +164,7 @@ Yeah, it's family oriented. They're trying to do everything. I'm afraid they're 
 Yes.
 
 [00:18:08] Merle Haggard:  
-And I disagree with a lot of things that he has done over the years. I. I think he could have preserved some of the old Las Vegas as well as. Developed some new, but. Yeah, I was sitting at a table with he and Benny Binion. And listened to him discuss what he was going to do with the old Golden Nugget. And to me, it was a piece of history that was going to be torn down and. And I couldn't believe. I said, "You know you're going put in another titty bar here and tear out this lounge where Bob Wills and all these people played, Chet Atkins and Earl Travis, all the great names in country and western music has been here over the years, and you're going to tear it out and make another titty bar."
+And I disagree with a lot of things that he has done over the years. I think he could have preserved some of the old Las Vegas as well as. Developed some new, but. Yeah, I was sitting at a table with he and Benny Binion. And listened to him discuss what he was going to do with the old Golden Nugget. And to me, it was a piece of history that was going to be torn down and. And I couldn't believe. I said, "You know you're going put in another titty bar here and tear out this lounge where Bob Wills and all these people played, Chet Atkins and Earl Travis, all the great names in country and western music has been here over the years, and you're going to tear it out and make another titty bar."
 
 [00:19:04] Art Bell:  
 Yeah, well, every time a building gets to be about two years old now in Las Vegas, and they implode it and they build a new one. That's how it works now.

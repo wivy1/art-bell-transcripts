@@ -1677,7 +1677,7 @@ Yeah, this is Augie. I like to give a prediction.
 That's what we're here for, buddy.
 
 [01:14:11] Caller 30 (Augie):  
-Yes, sir. I. I want to predict that the latter part of this year, the federal government of the United States may have to relocate temporarily to Denver.
+Yes, sir. I want to predict that the latter part of this year, the federal government of the United States may have to relocate temporarily to Denver.
 
 [01:14:26] Art Bell:  
 Wow.

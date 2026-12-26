@@ -2131,7 +2131,7 @@ Hey, Mr. Bell.
 Yes, sir.
 
 [01:51:08] Caller 20:  
-Yes, I'm. I'm calling regarding an attack made on my mother back in the early '80s.
+Yes, I'm calling regarding an attack made on my mother back in the early '80s.
 
 [01:51:14] Art Bell:  
 Your mother.

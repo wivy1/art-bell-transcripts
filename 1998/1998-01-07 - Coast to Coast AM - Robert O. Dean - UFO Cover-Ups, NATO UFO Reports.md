@@ -2156,7 +2156,7 @@ That's right.
 How about the Washington Post, New York Times, L.A. Times?
 
 [02:03:40] Robert O. Dean:  
-I don't know that I trust the Post that much. I. I've been interviewed by the Washington Post a couple of times, and I'm not a little pleased with their treatment of this subject.
+I don't know that I trust the Post that much. I've been interviewed by the Washington Post a couple of times, and I'm not a little pleased with their treatment of this subject.
 
 [02:03:50] Art Bell:  
 Yeah, they're coming out to interview me on February 3rd.

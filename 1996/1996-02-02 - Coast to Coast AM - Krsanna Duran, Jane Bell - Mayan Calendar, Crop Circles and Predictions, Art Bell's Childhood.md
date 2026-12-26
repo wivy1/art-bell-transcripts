@@ -1567,7 +1567,7 @@ Well, I'm, I'm, You. You sound like you're speaking for them.
 Well, no, but I'm. My better half can vouch for that end of it, right?
 
 [01:56:13] Art Bell:  
-I see. All right, sir. Thank you very much for the call. I don't know. I. I wouldn't say men have screwed the planet up. They've had a hand in it, and so have women. We have done this together. Whatever we have made, or whatever we have not done well with, we have done together, hand in hand, as it were. West of the Rockies, you're on the air. Hello.
+I see. All right, sir. Thank you very much for the call. I don't know. I wouldn't say men have screwed the planet up. They've had a hand in it, and so have women. We have done this together. Whatever we have made, or whatever we have not done well with, we have done together, hand in hand, as it were. West of the Rockies, you're on the air. Hello.
 
 [01:56:40] Caller 10:  
 Yes, Art Bell.

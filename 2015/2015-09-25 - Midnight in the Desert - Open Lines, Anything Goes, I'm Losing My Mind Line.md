@@ -513,7 +513,7 @@ It was believable,
 But believable.
 
 [00:40:32] Art Bell:  
-Yes, I'm. I'm afraid it was, and I don't rule out what he says. I mean, for somebody of his qualification to come on the air and say what he said last night alone is astounding. I, you know, I'm not sure if anybody else picked up on it who's interviewed the man lately, but you know, they came to the point where I said, "Hey, that's mind control, and that's an invasion." And he said, "Well, you said it as though nobody else has in response to what he's been saying lately." So, God, yeah, scary stuff.
+Yes, I'm afraid it was, and I don't rule out what he says. I mean, for somebody of his qualification to come on the air and say what he said last night alone is astounding. I, you know, I'm not sure if anybody else picked up on it who's interviewed the man lately, but you know, they came to the point where I said, "Hey, that's mind control, and that's an invasion." And he said, "Well, you said it as though nobody else has in response to what he's been saying lately." So, God, yeah, scary stuff.
 
 [00:41:07] Caller 7 (Mark):  
 And it could be that I've been meeting hybrids, and that's why they want sex so quickly.
