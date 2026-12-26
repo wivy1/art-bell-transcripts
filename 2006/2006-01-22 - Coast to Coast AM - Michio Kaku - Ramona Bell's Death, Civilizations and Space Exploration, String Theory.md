@@ -603,7 +603,7 @@ Yeah. However, you know the educational system in this country is one of the wor
 Well, how come you're so bullish on America?
 
 [01:22:07] Michio Kaku:  
-Well, there are two reasons why the United States does not collapse technologically. One is brain drain. 50% of Silicon Valley is foreign born. If you are a high tech person overseas, you get the H-1B visa. You go right to Silicon Valley. The United States is a gigantic vacuum cleaner. They're sucking up all the top brains of the world, which is a tremendous secret weapon. Most people don't know that we have a secret weapon called the H-1B visa. Every once in a while, some stupid politician tries to close that H-1B visa, and then even the Wall Street Journal, you know, has to tell people that we have this secret weapon, this genius visa that allows geniuses to flow right to Silicon Valley.
+Well, there are two reasons why the United States does not collapse technologically. One is brain drain. 50% of Silicon Valley is foreign born. If you are a high-tech person overseas, you get the H-1B visa. You go right to Silicon Valley. The United States is a gigantic vacuum cleaner. They're sucking up all the top brains of the world, which is a tremendous secret weapon. Most people don't know that we have a secret weapon called the H-1B visa. Every once in a while, some stupid politician tries to close that H-1B visa, and then even the Wall Street Journal, you know, has to tell people that we have this secret weapon, this genius visa that allows geniuses to flow right to Silicon Valley.
 
 [01:22:47] Art Bell:  
 Out of curiosity, Professor, who makes those decisions?
@@ -657,7 +657,7 @@ Producing in the sense of producing like steel and things? We're entering a post
 So, in other words, you're saying we'll win by being smarter?
 
 [01:26:01] Michio Kaku:  
-Smarter and more creative. You realize that Hollywood is this tremendous intellectual capital engine. The internet, web designers, all that is creative intellectual capital. Intellectual capital is not just being a software programmer at some high tech firm.
+Smarter and more creative. You realize that Hollywood is this tremendous intellectual capital engine. The internet, web designers, all that is creative intellectual capital. Intellectual capital is not just being a software programmer at some high-tech firm.
 
 [01:26:16] Art Bell:  
 Yes.

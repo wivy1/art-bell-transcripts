@@ -542,7 +542,7 @@ Well, really, the only thing is that depending on where I launch from, I will ne
 That's all. I mean, in other words, you obviously issue a warning that aircraft shouldn't be in the area when you do what you're about to do, right?
 
 [00:58:51] Brian Walker:  
-Well, right. It's not me issuing a warning. I go to them. It's like, for instance, there's Tripoli is a nationwide model rocket organization. Has chapters all over the U.S. And when they're going to do one of their high altitude launches,
+Well, right. It's not me issuing a warning. I go to them. It's like, for instance, there's Tripoli is a nationwide model rocket organization. Has chapters all over the U.S. And when they're going to do one of their high-altitude launches,
 
 [00:59:02] Art Bell:  
 They notify the FAA.

@@ -818,7 +818,7 @@ Well, that means that you have to utilize a hell of a lot of technology to get y
 That's right. Just like tonight. That's right.
 
 [01:34:48] Art Bell:  
-Yeah. In fact, tonight here you are on 500 plus a bunch radio stations. And oh, I'm telling you, John, our signal is bouncing off satellite after satellite after satellite. It's going through processing that you wouldn't believe, equipment, high tech equipment, to bring this message forth to all who listen.
+Yeah. In fact, tonight here you are on 500 plus a bunch radio stations. And oh, I'm telling you, John, our signal is bouncing off satellite after satellite after satellite. It's going through processing that you wouldn't believe, equipment, high-tech equipment, to bring this message forth to all who listen.
 
 [01:35:09] John Zerzan:  
 Yeah, and there are a lot of anarchists that think that's a very bad choice that I've made to do that.
@@ -959,7 +959,7 @@ Why? Can argue that.
 Okay. Good.
 
 [01:43:58] John Zerzan:  
-Okay. Let me. I to me that all of this computerization, the whole high tech thing, makes three points. Well, at least three points. But I think there are three main things that it says. It connects us. It empowers us. And it gives us all this diversity that you were just referring to.
+Okay. Let me. I to me that all of this computerization, the whole high-tech thing, makes three points. Well, at least three points. But I think there are three main things that it says. It connects us. It empowers us. And it gives us all this diversity that you were just referring to.
 
 [01:44:16] Art Bell:  
 Right.
@@ -1565,7 +1565,7 @@ I don't know. I might have. I might have. I don't know. I'm not the. I'm not a c
 That's interesting. But other than that, you know, I'll move on from that. Other than that, for example, today, you don't see the need for a military. Yes.
 
 [02:37:03] John Zerzan:  
-Well, it's. I mean, let's put it this way: if you could say, you could pose it this way. What if there was some kind of revolution that I'm talking about, other people are talking about? Then other countries might just take advantage of that. You could put it that way, perhaps. And then, what would happen if we undid all this stuff, including all the high tech weaponry and everything else? Right. Then we'd be prey to the other people that that haven't done it yet.
+Well, it's. I mean, let's put it this way: if you could say, you could pose it this way. What if there was some kind of revolution that I'm talking about, other people are talking about? Then other countries might just take advantage of that. You could put it that way, perhaps. And then, what would happen if we undid all this stuff, including all the high-tech weaponry and everything else? Right. Then we'd be prey to the other people that that haven't done it yet.
 
 [02:37:30] Art Bell:  
 Yes, isn't that logical?

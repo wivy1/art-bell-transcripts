@@ -1688,7 +1688,7 @@ And they flow hydrogen through it, which is the lightest gas,
 Right?
 
 [01:50:21] Richard C. Hoagland:  
-And thereby gives you the highest exhaust velocity. And these were the engines that were tested at Jackass Flats, called in the so-called NERVA, N-E-R-V-A program, in the 1960s, and they worked. And they had problems, and they would spew reactor parts into the sky in the initial ones. And they eventually, with companies like Westinghouse and DuPont and GE, you know, all the high tech firms back then, they were able to solve all the problems, and they were on the verge of an actual flight test.
+And thereby gives you the highest exhaust velocity. And these were the engines that were tested at Jackass Flats, called in the so-called NERVA, N-E-R-V-A program, in the 1960s, and they worked. And they had problems, and they would spew reactor parts into the sky in the initial ones. And they eventually, with companies like Westinghouse and DuPont and GE, you know, all the high-tech firms back then, they were able to solve all the problems, and they were on the verge of an actual flight test.
 
 [01:50:50] Art Bell:  
 And what happened?
@@ -2570,7 +2570,7 @@ They would choose to go to where the water is and set up a base camp. But and he
 Boy, that's something. So even if you don't land at Cydonia, you could get there.
 
 [02:48:24] Richard C. Hoagland:  
-You could get there by driving across the surface with GPS and other navigational tools, satellites you would put into orbit, high tech navigation that's being used on the space station right now.
+You could get there by driving across the surface with GPS and other navigational tools, satellites you would put into orbit, high-tech navigation that's being used on the space station right now.
 
 [02:48:36] Art Bell:  
 How bad are the dust storms on Mars, Richard?

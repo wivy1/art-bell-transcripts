@@ -1045,7 +1045,7 @@ All right, so you're saying copying machines and that sort of thing.
 Yeah, they do create it, but that won't go to the atmosphere and help build that up because it won't last very long. And the lightning also.
 
 [01:37:39] Art Bell:  
-All right, I've heard of projects that actually talk about launching rockets or even launching rockets from high altitude aircraft to try and replenish the ozone that is in the ozone layer. Have you heard about that, Pat?
+All right, I've heard of projects that actually talk about launching rockets or even launching rockets from high-altitude aircraft to try and replenish the ozone that is in the ozone layer. Have you heard about that, Pat?
 
 [01:37:55] Pat:  
 Yeah, I did hear something about that.

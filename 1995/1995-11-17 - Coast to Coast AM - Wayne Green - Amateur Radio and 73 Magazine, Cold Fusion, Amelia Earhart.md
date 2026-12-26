@@ -671,7 +671,7 @@ As I went from he had a driver, the fellow who had been teaching all of these pe
 Wow!
 
 [00:44:38] Wayne Green:  
-So it transformed Jordan from a an agricultural country, or helped, I should say, from an agricultural country with shepherds and so forth into a high tech country.
+So it transformed Jordan from a an agricultural country, or helped, I should say, from an agricultural country with shepherds and so forth into a high-tech country.
 
 [00:44:53] Art Bell:  
 Actually, it's done that for America and every other country around the world.

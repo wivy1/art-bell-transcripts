@@ -1853,7 +1853,7 @@ And they've been pretty successful. And you know, if you get singled out and the
 It does, however, begin to get a little scary when it's all being done with video cameras, digital video cameras, and computers, and you know, there's cameras everywhere, and it starts to get a little weird.
 
 [01:48:38] Candice DeLong:  
-Well, I recently saw on TV. There's this new high tech surveillance. You know, they cameras just scan a crowd, and they're looking for people that look like fugitives that have already fed into the computer.
+Well, I recently saw on TV. There's this new high-tech surveillance. You know, they cameras just scan a crowd, and they're looking for people that look like fugitives that have already fed into the computer.
 
 [01:48:53] Art Bell:  
 That's right.

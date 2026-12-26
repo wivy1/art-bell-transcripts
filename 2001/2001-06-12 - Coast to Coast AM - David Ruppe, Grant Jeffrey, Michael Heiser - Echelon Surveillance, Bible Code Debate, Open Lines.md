@@ -2014,7 +2014,7 @@ Oh, I thought the answer to that was elegant. I really thought it was an elegant
 Oh, I must have missed it.
 
 [03:43:40] Art Bell:  
-Oh, you must have. I'll give it to you, Grant Jeffrey, who was the Bible code champion, finally answered that with the first good answer I've ever had to the question. Everybody asks, "Well, why would God put a code in there?" Ridiculous. God would want us to just read the words. Well, answer is that by the time two thousand plus years had gone by, man would begin to doubt. Man would get cynical. God would know that man would begin to develop computers and other high tech things that would be godlike. And the only way for modern man to be certain that the Bible was real would be for modern man, with his computers, to discover something that verified the Bible absolutely.
+Oh, you must have. I'll give it to you, Grant Jeffrey, who was the Bible code champion, finally answered that with the first good answer I've ever had to the question. Everybody asks, "Well, why would God put a code in there?" Ridiculous. God would want us to just read the words. Well, answer is that by the time two thousand plus years had gone by, man would begin to doubt. Man would get cynical. God would know that man would begin to develop computers and other high-tech things that would be godlike. And the only way for modern man to be certain that the Bible was real would be for modern man, with his computers, to discover something that verified the Bible absolutely.
 
 [03:44:28] Caller 8:  
 Interesting.

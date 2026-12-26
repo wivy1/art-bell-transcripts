@@ -2364,7 +2364,7 @@ And one of them is on our Secretary of Defense William Perry.
 Yes,
 
 [02:19:35] Caller 37 (Russell):  
-And how he's been selling a lot of, he's got a lot of connections with high tech companies, and has basically been giving the Chinese anything they want. And it's very it's totally scandalous. It's just it's every time I think the Clinton administration can it can't get any worse, it gets worse.
+And how he's been selling a lot of, he's got a lot of connections with high-tech companies, and has basically been giving the Chinese anything they want. And it's very it's totally scandalous. It's just it's every time I think the Clinton administration can it can't get any worse, it gets worse.
 
 [02:19:58] Art Bell:  
 Yeah, why don't we just sell it straight to the Pakistanis? You know, and

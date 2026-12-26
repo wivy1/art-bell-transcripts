@@ -477,7 +477,7 @@ Well, what did you know? If there was a crash at Corona, what did we learn from 
 [00:46:56] Don Berliner:  
 Oh, sure. And people have been looking at; they've been looking at major advances in technology whose origins are a bit misty and could have come from that. Obviously, nobody's going to include on his patent application that he started with a chunk of alien spacecraft, and so he's got to cover it up with some kind of a cute story.
 
-But you can never cover up anything completely, and so there are a number of things being looked at as possibly having come out of the wreckage. Relatively simple things. When you get into really high tech stuff, you're over my head, and it would take somebody with real scientific knowledge to look at that. But consider something like Velcro.
+But you can never cover up anything completely, and so there are a number of things being looked at as possibly having come out of the wreckage. Relatively simple things. When you get into really high-tech stuff, you're over my head, and it would take somebody with real scientific knowledge to look at that. But consider something like Velcro.
 
 [00:47:52] Art Bell:  
 Yes.

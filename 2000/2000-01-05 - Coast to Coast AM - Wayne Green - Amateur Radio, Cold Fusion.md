@@ -455,7 +455,7 @@ Right. Forget it.
 It's a dead room.
 
 [00:53:18] Wayne Green:  
-No. Back in 1960, the ARRL did a survey, and they found that 80% of all new amateurs were teenagers. And they found that 80% of those went on to high tech careers as a result of that.
+No. Back in 1960, the ARRL did a survey, and they found that 80% of all new amateurs were teenagers. And they found that 80% of those went on to high-tech careers as a result of that.
 
 [00:53:34] Art Bell:  
 Oh, I know.

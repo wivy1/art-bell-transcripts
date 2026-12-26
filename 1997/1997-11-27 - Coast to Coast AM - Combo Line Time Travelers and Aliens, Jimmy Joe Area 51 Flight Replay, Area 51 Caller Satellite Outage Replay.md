@@ -2752,7 +2752,7 @@ Exactly. That's exactly. I only know communications. I was told.
 Okay. So all I'm trying to say here is that you might these things could be true, and you might not know about them.
 
 [02:09:19] Caller 23:  
-Well, you interrupted me before I could finish. It's quite a common occurrence that stray aircraft come into the area, screening the perimeter. And I tell you, they would not use. All they would do was well they would shoot them down or force them down with a conventional methods. They wouldn't use strange weapons. Nothing like that. Pretty low tech guns is all they need on the planes. And they have a few station there that that do patrols quite regularly. As everybody, as you should know, living in Pahrump, they probably even come into your range of view every once in a while.
+Well, you interrupted me before I could finish. It's quite a common occurrence that stray aircraft come into the area, screening the perimeter. And I tell you, they would not use. All they would do was well they would shoot them down or force them down with a conventional methods. They wouldn't use strange weapons. Nothing like that. Pretty low-tech guns is all they need on the planes. And they have a few station there that that do patrols quite regularly. As everybody, as you should know, living in Pahrump, they probably even come into your range of view every once in a while.
 
 [02:09:54] Art Bell:  
 They absolutely do.

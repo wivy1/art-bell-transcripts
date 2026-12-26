@@ -1595,7 +1595,7 @@ A little bit more time. That's all.
 All right. Well, here's a fax to follow up on that from Hawaii. I have an important question. Major says we'll soon be having terrible times, massive disruptions, forced to live ultimately underground. He also says Art's Parts are the result of future high technology sending something into the past. Question is, how do we have high tech, advanced science at the same time we're all struggling to live forced underground in the face of massive disruptions?
 
 [02:12:33] Edward A. Dames:  
-That high tech technology is right around the corner. The massive disruptions are a little bit further out.
+That high-tech technology is right around the corner. The massive disruptions are a little bit further out.
 
 [02:12:40] Art Bell:  
 Okay.

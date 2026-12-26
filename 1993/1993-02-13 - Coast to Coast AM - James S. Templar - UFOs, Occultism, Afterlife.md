@@ -85,7 +85,7 @@ We believe so in the next 10 years, something's going to happen.
 Well, something is not the same as they're going to attack us or take us over, something like that.
 
 [00:06:37] James S. Templar:  
-Well, the government has a lot of different very high tech weapons to handle these, so there could be either mass destructions or some sort of armistice. But there's going to be communication and there's going to be some bloodletting.
+Well, the government has a lot of different very high-tech weapons to handle these, so there could be either mass destructions or some sort of armistice. But there's going to be communication and there's going to be some bloodletting.
 
 [00:06:46] Art Bell:  
 If it came to war, Mister Templar, would we win?

@@ -646,7 +646,7 @@ As opposed to an Earth, sure. That the environment, particularly the gravity, wa
 Supported by this story. And we're about out of time. Number three,
 
 [01:25:22] Richard C. Hoagland:  
-It came from Earth. That we're looking at some interesting epoch in previous terrestrial civilization, a la Hancock and that we're not the first high tech civilization. We're part of a series of cycles of rise and destruction, rise and destruction, and we could be looking at our own stuff.
+It came from Earth. That we're looking at some interesting epoch in previous terrestrial civilization, a la Hancock and that we're not the first high-tech civilization. We're part of a series of cycles of rise and destruction, rise and destruction, and we could be looking at our own stuff.
 
 [01:25:40] Art Bell:  
 At our own stuff. Hang tight, Richard. We'll be right back. Richard C. Hoagland from the mountains near Albuquerque is my guest. More to come. This is Coast to Coast AM.

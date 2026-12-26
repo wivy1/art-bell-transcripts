@@ -1381,7 +1381,7 @@ Yeah, the major donors for the SETI Institute's projects are Paul Allen, who's, 
 David Packard, yes,
 
 [01:29:19] Seth Shostak:  
-Quite a bit of money. And the fifth major donor has been a fellow who's also deceased, unfortunately, Barney Oliver. He was vice president of research and development for Hewlett-Packard for many years. Very, very clever guy. But so you know, these are people in the high tech biz.
+Quite a bit of money. And the fifth major donor has been a fellow who's also deceased, unfortunately, Barney Oliver. He was vice president of research and development for Hewlett-Packard for many years. Very, very clever guy. But so you know, these are people in the high-tech biz.
 
 [01:29:34] Art Bell:  
 They sure are.

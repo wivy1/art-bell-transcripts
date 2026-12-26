@@ -1387,7 +1387,7 @@ It's incredibly high tech. It's not like Sumer. It's not like Egypt. Those are p
 Yes,
 
 [01:21:16] Richard C. Hoagland:  
-They would have left a lot of stuff, and it would have been high tech stuff that would have been pretty resistant to time and change and entropy.
+They would have left a lot of stuff, and it would have been high-tech stuff that would have been pretty resistant to time and change and entropy.
 
 [01:21:22] Art Bell:  
 One would think so, and we should have found it.

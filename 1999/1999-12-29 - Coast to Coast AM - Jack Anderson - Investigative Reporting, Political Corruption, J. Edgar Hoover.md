@@ -234,7 +234,7 @@ This early.
 Definitely, and you know, I've, I'm just, I'm always been the one that said that I was born 150 years too late. Anyway, so if we go back to the colonial days, more power to us. I think it's something. I think this, you know, the people that.
 
 [00:36:35] Art Bell:  
-I don't want to do that. I look. I have so many high tech toys that I enjoy playing. That if this happens, life is it's over for me.
+I don't want to do that. I look. I have so many high-tech toys that I enjoy playing. That if this happens, life is it's over for me.
 
 [00:36:44] Caller 3 (Kurt):  
 Well, we live in the country. We're pretty basic here at the house, and we always have been. We live off the farm animals, you know.

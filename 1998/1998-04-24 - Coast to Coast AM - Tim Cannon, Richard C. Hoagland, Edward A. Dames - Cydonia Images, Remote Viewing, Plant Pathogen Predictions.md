@@ -119,7 +119,7 @@ The critical thing, Art, is these are not. I repeat, they are not aligned with t
 Okay.
 
 [00:21:02] Richard C. Hoagland:  
-And Van Flandern and I have been discussing this all afternoon because this incredible rectilinear pattern, which is at an angle to the scan, is very important in decoding what's going on in this whole complex. This is looking like the high tech megalopolis that we projected 15 years ago. The archeology concept. I mean, I'm just sitting here imagining what this thing must have been like to live in when it was new. But it's if not several hundred thousand years old, it could in fact be several million because it is incredibly eroded.
+And Van Flandern and I have been discussing this all afternoon because this incredible rectilinear pattern, which is at an angle to the scan, is very important in decoding what's going on in this whole complex. This is looking like the high-tech megalopolis that we projected 15 years ago. The archeology concept. I mean, I'm just sitting here imagining what this thing must have been like to live in when it was new. But it's if not several hundred thousand years old, it could in fact be several million because it is incredibly eroded.
 
 [00:21:42] Art Bell:  
 All right. What does Tom Van all, has he seen this?

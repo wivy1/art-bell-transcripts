@@ -1264,7 +1264,7 @@ Well, then the next big question for you, Ed, is going to be obviously, what is 
 The question is the one that is begged, and I would like to look at that. I would like to look at that indeed, and I will.
 
 [01:58:06] Art Bell:  
-Okay. So then, do you agree that, and I think I heard you agree, that all of this high tech stuff that we've got with these high frame rates and flicker rates and all the rest of it is what is enabling us now to see these shadows? Because I don't have a lot of reports, Ed, of people seeing shadows and ghosts, just of shadows, not of the form part. Now you may say, well, okay, look between the source of light and where the shadow is for the ghost, but I don't have reports of people seeing the ghost.
+Okay. So then, do you agree that, and I think I heard you agree, that all of this high-tech stuff that we've got with these high frame rates and flicker rates and all the rest of it is what is enabling us now to see these shadows? Because I don't have a lot of reports, Ed, of people seeing shadows and ghosts, just of shadows, not of the form part. Now you may say, well, okay, look between the source of light and where the shadow is for the ghost, but I don't have reports of people seeing the ghost.
 
 [01:58:44] Ed Dames:  
 So because they're attracted to the shadow itself, part the actual interference of the thing that is interfering with the light is not really easy to see. It's spread spectrum. It's spread out.

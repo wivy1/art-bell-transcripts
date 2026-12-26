@@ -297,7 +297,7 @@ Yes, I understand, but just before we leave ham radio, and we will, we will.
 It provided the nation with a pool of technically competent people. Where is that pool going to come from now?
 
 [00:21:35] Wayne Green:  
-Well, of course, that is the big problem. We have an educational system, pardon me, a school system in this country that is one of the worst in the world. We are not interesting our youngsters in high tech careers. And when I go over to Japan and I go into the laboratories over there,
+Well, of course, that is the big problem. We have an educational system, pardon me, a school system in this country that is one of the worst in the world. We are not interesting our youngsters in high-tech careers. And when I go over to Japan and I go into the laboratories over there,
 
 [00:21:57] Art Bell:  
 Yes.
@@ -1665,7 +1665,7 @@ A new reason for existence.
 And what would that be?
 
 [01:46:10] Wayne Green:  
-And that would be getting kids interested in amateur radio as a way to get them into high tech careers. This is what worked for us up until 30 years ago.
+And that would be getting kids interested in amateur radio as a way to get them into high-tech careers. This is what worked for us up until 30 years ago.
 
 [01:46:22] Art Bell:  
 I was going to say that's the old reason.

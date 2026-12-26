@@ -3326,7 +3326,7 @@ For what?
 Well, to make us think that there's aliens and not kind of a diversion thing, you know. Make us think that there's aliens instead of actual Earth-originated spaceship.
 
 [02:44:09] Art Bell:  
-I see. Ah, so maybe then the government loaded a mid-'50s car on a high altitude transport. Dump that sucker out. Comes crashing down. To make us think there are aliens. To divert our attention from something else, right?
+I see. Ah, so maybe then the government loaded a mid-'50s car on a high-altitude transport. Dump that sucker out. Comes crashing down. To make us think there are aliens. To divert our attention from something else, right?
 
 [02:44:28] Caller 37:  
 Yeah. Pretty much.

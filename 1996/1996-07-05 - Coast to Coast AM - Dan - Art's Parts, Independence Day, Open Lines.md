@@ -379,7 +379,7 @@ So you're jumping around. You're jumping around a lot on me here. We started out
 Right.
 
 [00:35:37] Caller 5 (Dan):  
-Okay. The project that I'm working on actually uses a form of Braille in it, and I'm hoping I'm getting ready to build model number two, and I'm hoping to tie this in to some high tech accoutrements and the bridge between the pyramid energy and the other involves Braille codes, which are placed within the tubes of the pyramids.
+Okay. The project that I'm working on actually uses a form of Braille in it, and I'm hoping I'm getting ready to build model number two, and I'm hoping to tie this in to some high-tech accoutrements and the bridge between the pyramid energy and the other involves Braille codes, which are placed within the tubes of the pyramids.
 
 [00:36:08] Art Bell:  
 Whoa!

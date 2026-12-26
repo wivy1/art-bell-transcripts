@@ -442,7 +442,7 @@ Now, 20 years. We fast forward the film. What we have are crops, plants, relativ
 How then would you transfer that knowledge, or would you dare, to a theory regarding the formation of the circles?
 
 [00:29:40] Richard C. Hoagland:  
-Well, obviously the effect of rotating at 78 rpm a very thin aluminum disc on a record changer is minimal. If you want to really affect space time, bend space, affect gravity, or affect actually the constants, there are much more deliberate and selective ways of doing it with a lot of high tech gear that we don't yet possess. But in theory, the extrapolation between Bruce's simple rotating system. So of course, what we're going to do on the web art is we're going to get high school kids and grammar school kids all over the country growing lawn grass over rotating systems.
+Well, obviously the effect of rotating at 78 rpm a very thin aluminum disc on a record changer is minimal. If you want to really affect space time, bend space, affect gravity, or affect actually the constants, there are much more deliberate and selective ways of doing it with a lot of high-tech gear that we don't yet possess. But in theory, the extrapolation between Bruce's simple rotating system. So of course, what we're going to do on the web art is we're going to get high school kids and grammar school kids all over the country growing lawn grass over rotating systems.
 
 [00:30:20] Art Bell:  
 Gotcha.

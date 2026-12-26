@@ -2519,7 +2519,7 @@ Have you seen the whirlpool yet?
 No, no. Unfortunately, I don't have the internet.
 
 [02:47:01] Art Bell:  
-Well, how come you have high tech stuff like a cell phone, but you don't have a computer?
+Well, how come you have high-tech stuff like a cell phone, but you don't have a computer?
 
 [02:47:08] Caller 22:  
 Well, I'm in the process of getting one. I'll have one soon. In fact, I'm working on one right now.

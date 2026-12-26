@@ -3089,7 +3089,7 @@ Has set us up for what reason? Because you know it's going to backfire.
 Fifty-fifty.
 
 [02:15:53] Richard C. Hoagland:  
-You know we're going to figure it out. If people will help us, if they'll, you know, chip in a few bucks, so we can hire the kind of high tech people that we need. We're going to get to the truth. We'll get to it legally. We'll get to it technically.
+You know we're going to figure it out. If people will help us, if they'll, you know, chip in a few bucks, so we can hire the kind of high-tech people that we need. We're going to get to the truth. We'll get to it legally. We'll get to it technically.
 
 [02:16:06] Art Bell:  
 I would like to know if it is a setup. I really would like to know who's setting you up.

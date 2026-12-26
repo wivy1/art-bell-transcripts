@@ -287,7 +287,7 @@ Like a spinning metallic spacecraft,
 Right, with
 
 [00:14:08] Richard C. Hoagland:  
-Highly sensitive solid state chips and components and spinning gyros, in other words, quivering bundle of finely tuned high tech hardware.
+Highly sensitive solid state chips and components and spinning gyros, in other words, quivering bundle of finely tuned high-tech hardware.
 
 [00:14:20] Art Bell:  
 Something like a satellite, say.

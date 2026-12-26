@@ -200,7 +200,7 @@ Hello. Stephen, Phoenix.
 Hi, Steve.
 
 [00:31:40] Caller 2 (Stephen):  
-Just listening to your theory there from the high tech guy.
+Just listening to your theory there from the high-tech guy.
 
 [00:31:44] Art Bell:  
 Yes.

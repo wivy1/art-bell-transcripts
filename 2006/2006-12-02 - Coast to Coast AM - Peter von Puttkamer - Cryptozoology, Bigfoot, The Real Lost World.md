@@ -43,7 +43,7 @@ Sure.
 Well, about two years ago, I was heading out 580, and I decided to cut across some farm roads through the Diablo Mountain Range out by Vasco Road and whatnot. And it must have been just my luck, and you know, one of those you know divine intervention things. But as I was cruising along, you know, and this is like 10:30 at night, I'm looking up at the stars, and all of a sudden, the stars black out. And honest to God, Art, I saw one of those black triangles that people have been talking about.
 
 [00:26:23] Art Bell:  
-Yes, there's been. I guess there was some recent guest on Coast or something described the black triangle as a blimp or something akin to some high tech blimp. I don't think so. I really don't think so. Rolling over a million times as I have, what I observed with Ramona back when we saw it, that was no blimp. There's no way that was a blimp.
+Yes, there's been. I guess there was some recent guest on Coast or something described the black triangle as a blimp or something akin to some high-tech blimp. I don't think so. I really don't think so. Rolling over a million times as I have, what I observed with Ramona back when we saw it, that was no blimp. There's no way that was a blimp.
 
 [00:26:50] Caller 1 (Spencer):  
 Oh, this thing was not a blimp either, Art. This thing, where I was along the road, there were some eucalyptus trees, some fairly tall eucalyptus trees, and this thing was just above them. And I mean, it had to have been no bigger than a really, really good size RV in length. But there were no bright lights on it. The only light that I saw were maybe these small little red pinhole running lights.

@@ -3100,7 +3100,7 @@ Right. Now,
 How about that?
 
 [03:03:45] Caller 43 (Carl):  
-Yeah, I can understand that locally. Now, do you think it's going to be used strictly in a militaristic fashion like that? I don't know. I mean, you know, you know, regards to computers and information being disseminated so quickly these days, the common man has access to information that previously was unheard of. Knowledge being disseminated in that fashion, also, you know, formal education is beginning to take a back seat to the high tech education of today.
+Yeah, I can understand that locally. Now, do you think it's going to be used strictly in a militaristic fashion like that? I don't know. I mean, you know, you know, regards to computers and information being disseminated so quickly these days, the common man has access to information that previously was unheard of. Knowledge being disseminated in that fashion, also, you know, formal education is beginning to take a back seat to the high-tech education of today.
 
 [03:04:22] Art Bell:  
 Yep. Well, the answer is, sir, I don't know. Thank you for the call, but I have no way of knowing. You're asking me questions. Do I think it'll be used in a military way? Could it be? Yes, conceivably. Will it be? I have no idea. Is the date of the test significant with respect to either the shuttle launch or the situation in China? I don't know. These are just speculations on our part. West of the Rockies, you're on the air.

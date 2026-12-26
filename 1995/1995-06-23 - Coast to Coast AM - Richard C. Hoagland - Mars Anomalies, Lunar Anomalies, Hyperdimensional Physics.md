@@ -2496,7 +2496,7 @@ Remember, dust thou art, and unto dust thou shalt return.
 Yes.
 
 [02:16:37] Richard C. Hoagland:  
-All of the things that we make our high tech civilization out of, originally came from the rocks. Rocks are made of high tech stuff. It just doesn't look like high tech stuff. It's ores and mineral compounds-
+All of the things that we make our high-tech civilization out of, originally came from the rocks. Rocks are made of high-tech stuff. It just doesn't look like high-tech stuff. It's ores and mineral compounds-
 
 [02:16:49] Art Bell:  
 Sure.
@@ -2520,7 +2520,7 @@ And you don't know that there used to be a city there.
 Yes.
 
 [02:17:15] Richard C. Hoagland:  
-The stuff you will analyze that looks like rocks, in fact, is former high tech stuff of a civilization that is only mimicking the rocks from which the ores originally came from.
+The stuff you will analyze that looks like rocks, in fact, is former high-tech stuff of a civilization that is only mimicking the rocks from which the ores originally came from.
 
 [02:17:26] Art Bell:  
 But it is your position. There's a hell of a lot more there than-

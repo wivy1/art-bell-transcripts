@@ -1139,7 +1139,7 @@ Well, actually, at that time, my stepfather Dave Cooper was a science teacher, a
 All right. So now, as an adult, would you regard yourself as, I guess, a ufologist? Huh?
 
 [00:50:28] David B. Sereda:  
-Oh, definitely. I mean, I have been able to be in the company of some of the greatest physicists of our time, working on nuclear fusion and working on hydrogen breakthrough technologies, and a lot of high tech stuff, including bomb detection for major, major physicists. And I was able to be a fly on the wall theoretical physicist for years in front of people like, you know, Bogdan Maglich, Murray Gell-Mann, Norman Rostoker, Glenn Seaborg, who chaired the Atomic Energy Commission.
+Oh, definitely. I mean, I have been able to be in the company of some of the greatest physicists of our time, working on nuclear fusion and working on hydrogen breakthrough technologies, and a lot of high-tech stuff, including bomb detection for major, major physicists. And I was able to be a fly on the wall theoretical physicist for years in front of people like, you know, Bogdan Maglich, Murray Gell-Mann, Norman Rostoker, Glenn Seaborg, who chaired the Atomic Energy Commission.
 
 [00:50:55] Art Bell:  
 Well, how did your belief in ufology get you next to these guys?

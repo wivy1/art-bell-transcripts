@@ -1056,7 +1056,7 @@ I'd like to.
 Really? Go ahead.
 
 [01:53:04] Albert Taylor:  
-It could be, but most travels on the astral plane aren't high altitude travels. How's that?
+It could be, but most travels on the astral plane aren't high-altitude travels. How's that?
 
 [01:53:12] Art Bell:  
 We actually don't know where altitude-wise the astral plane is. In fact, it really can't be thought of as an altitude, can it?

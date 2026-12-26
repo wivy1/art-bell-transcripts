@@ -301,7 +301,7 @@ It's actually a pretty complicated chain of events. It's through the cosmic rays
 I bet it is.
 
 [00:30:43] Ramon E. Lopez:  
-That people think that this works in high altitude clouds, so that when you've got a lot of solar wind magnetic field, you don't have a lot of cosmic rays, so you don't have a lot of high altitude clouds, so more sunlight hits the Earth instead of being reflected. That's the chain of events that people have talked about, and it's something that's physically plausible that could be responsible for some of the global warming. There's just so much that we don't understand.
+That people think that this works in high-altitude clouds, so that when you've got a lot of solar wind magnetic field, you don't have a lot of cosmic rays, so you don't have a lot of high-altitude clouds, so more sunlight hits the Earth instead of being reflected. That's the chain of events that people have talked about, and it's something that's physically plausible that could be responsible for some of the global warming. There's just so much that we don't understand.
 
 [00:31:08] Art Bell:  
 Yes, there is, and there needs to be money made available. I mean, after all, we can ship $87 billion or whatever it is over to Iraq to rebuild that country and so forth and so on. So why aren't we spending money, you know, to look at our own very important environment? You said it yourself. I mean, we're filled with chips from end to end. They mean everything now in this country, and if we were to get hit really hard without warning, oh, that would be expensive, Professor. Very expensive.

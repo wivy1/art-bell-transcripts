@@ -1076,7 +1076,7 @@ The trivial answer is, how did he communicate with you?
 He sent me a computer message.
 
 [01:06:44] Richard C. Hoagland:  
-Ah, I wonder where his computer came from. Without the space program, he wouldn't have a computer. He would have a dial-up telephone. He would be charged probably $50 to call Europe. He'd be paying $12, $18, $20 to call California, if he ever calls California. In other words, the space program has made the society so much richer, and everybody out there who bought their you know loved ones and relatives and brothers and sisters and grandmothers and grandfathers all these high tech toys for Christmas, you wouldn't have had all that stuff if it weren't for John Kennedy saying we're going to the moon.
+Ah, I wonder where his computer came from. Without the space program, he wouldn't have a computer. He would have a dial-up telephone. He would be charged probably $50 to call Europe. He'd be paying $12, $18, $20 to call California, if he ever calls California. In other words, the space program has made the society so much richer, and everybody out there who bought their you know loved ones and relatives and brothers and sisters and grandmothers and grandfathers all these high-tech toys for Christmas, you wouldn't have had all that stuff if it weren't for John Kennedy saying we're going to the moon.
 
 [01:07:26] Art Bell:  
 What are you talking about? Everybody knows Al Gore invented the internet. Anyway, okay, fine. So that's why we need a space program.
@@ -1835,7 +1835,7 @@ And a stunning, you know, technology, a medical science that is light years beyo
 Agreed.
 
 [01:52:55] Richard C. Hoagland:  
-We literally would only have to bring the knowledge back and put it out there. We would have textbooks. We would have videos. We would have literal living records because this is a high tech civilization, and high tech civilizations will record more and more and more of what they do. If our own experience is any guide here, and given that our model says we're dealing with a human civilization, we can extrapolate from what we're doing that we simply did it better than we're doing it now, and we did more of it. So if you now look at that, take it from the medical, which goes everything from you know Mark's problem to the fundamental problem, which is, Art, do we really have to die? Remember the night that you had the anti-aging guy on,
+We literally would only have to bring the knowledge back and put it out there. We would have textbooks. We would have videos. We would have literal living records because this is a high-tech civilization, and high-tech civilizations will record more and more and more of what they do. If our own experience is any guide here, and given that our model says we're dealing with a human civilization, we can extrapolate from what we're doing that we simply did it better than we're doing it now, and we did more of it. So if you now look at that, take it from the medical, which goes everything from you know Mark's problem to the fundamental problem, which is, Art, do we really have to die? Remember the night that you had the anti-aging guy on,
 
 [01:53:47] Art Bell:  
 Sure,

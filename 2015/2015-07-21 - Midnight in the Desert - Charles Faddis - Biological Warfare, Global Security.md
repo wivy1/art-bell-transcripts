@@ -986,7 +986,7 @@ Can I throw out one more thing, Charles?
 Sure.
 
 [01:56:16] Art Bell:  
-When you talk about nuclear weapons, obviously, if there were a full exchange, we're cooked. It's pretty well we're all done. But what I do worry about is the possibility of a high altitude burst that would essentially give off a magnetic pulse strong enough to kill most electronics within a certain region. And a number of them exploded thusly could pretty well send us back to the Stone Age. Yes?
+When you talk about nuclear weapons, obviously, if there were a full exchange, we're cooked. It's pretty well we're all done. But what I do worry about is the possibility of a high-altitude burst that would essentially give off a magnetic pulse strong enough to kill most electronics within a certain region. And a number of them exploded thusly could pretty well send us back to the Stone Age. Yes?
 
 [01:56:52] Charles Faddis:  
 Right. So you were talking about EMP.

@@ -1156,7 +1156,7 @@ Well, then that's got to be in in out past the out what you're calling the out y
 That's correct.
 
 [01:58:38] Art Bell:  
-Which would indicate there is some form of survival and some form of high tech survival. If they're capable of time travel, you're saying that a lot of the UFOs we see are from our future and they are our descendants.
+Which would indicate there is some form of survival and some form of high-tech survival. If they're capable of time travel, you're saying that a lot of the UFOs we see are from our future and they are our descendants.
 
 [01:58:53] Edward A. Dames:  
 That's correct. Witness arts part.

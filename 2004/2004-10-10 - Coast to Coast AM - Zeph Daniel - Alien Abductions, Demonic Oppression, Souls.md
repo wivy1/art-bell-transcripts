@@ -793,7 +793,7 @@ How do you know you just weren't observing the effect of, you know, drugs given 
 Well, because I'd seen this over and over again, and not all of them were drugged. I mean, this is like literally taking one person a person out of his body and switching it with something. It was something else, and that something else was. Little bit more robotic, totally cooperative, and then released into the care of their parents or to society or whatnot. And some of these people have gone on to do very well.
 
 [01:11:32] Art Bell:  
-The spirit of a person can be scalped and then held in various high tech devices, boxes.
+The spirit of a person can be scalped and then held in various high-tech devices, boxes.
 
 [01:11:37] Zeph Daniel:  
 Yeah, I was shown a box at that time.

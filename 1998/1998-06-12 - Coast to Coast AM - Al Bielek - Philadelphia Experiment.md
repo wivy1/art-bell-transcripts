@@ -1895,7 +1895,7 @@ Yes, correct. Well, so so it is said. Others say we never went.
 A lack of a 79¢ electrical thing, as it's called.
 
 [02:01:32] Art Bell:  
-That's right. I mean, that's all it takes. You're dealing with a very, very high tech machine, and one little part not working can bring the whole machine down.
+That's right. I mean, that's all it takes. You're dealing with a very, very high-tech machine, and one little part not working can bring the whole machine down.
 
 [02:01:42] Caller 22 (Jim):  
 NASA called somebody I'm very close to and asked him what happened. At the time, anyway, your time traveler should be able to tell you what happens tomorrow. What's the New York Times headline if he's a good time traveler? Shouldn't he?

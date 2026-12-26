@@ -1541,7 +1541,7 @@ All right, no, that's fine. That's fine. Somebody mentioned the contrails, kind 
 Uh huh.
 
 [02:11:23] Art Bell:  
-The material contained in these contrails, we still don't know. You know, we've not got good high altitude samples, but by everything we seem to be able to know so far, it's corrosive material. Corrosive material. Corrosive material. Now, let's all think together. What kind of problems have we had with corrosive material or corrosive effects in the air lately?
+The material contained in these contrails, we still don't know. You know, we've not got good high-altitude samples, but by everything we seem to be able to know so far, it's corrosive material. Corrosive material. Corrosive material. Now, let's all think together. What kind of problems have we had with corrosive material or corrosive effects in the air lately?
 
 [02:11:55] Caller 14 (Martin):  
 I'm. I'm actually. I'm sorry, but I'm just shocked. I'm just shocked to hear that. Let alone.

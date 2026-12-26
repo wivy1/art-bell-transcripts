@@ -17,7 +17,7 @@ Good evening, Art.
 Good evening. It's great to have you back. You have, I know, worked with Kevin Randle on several books, or are mentioned in a couple of his "Conspiracy of Silence," the Randle Report, and I don't know a lot more about your background, so if you wouldn't mind, give us a sort of a brief sketch of who you are.
 
 [00:03:51] John Kirby:  
-Sure, I got a bachelor's, a master's in electrical engineering from a school in the Northeast, and I'm currently working in high technology as a manager of a local major high tech firm. And I first got interested in UFOs by doing investigations into abductions back in 1991. But in 1993, I had the good fortune of meeting Kevin Randle and Don Schmitt, who are some of the leading authors in the Roswell case. And so, with Kevin and Don and other people associated with him, for example, Kent Jeffrey, who's been on television recently, Paul Davids, the executive producer of the Roswell movie,
+Sure, I got a bachelor's, a master's in electrical engineering from a school in the Northeast, and I'm currently working in high technology as a manager of a local major high-tech firm. And I first got interested in UFOs by doing investigations into abductions back in 1991. But in 1993, I had the good fortune of meeting Kevin Randle and Don Schmitt, who are some of the leading authors in the Roswell case. And so, with Kevin and Don and other people associated with him, for example, Kent Jeffrey, who's been on television recently, Paul Davids, the executive producer of the Roswell movie,
 
 [00:04:23] Art Bell:  
 Sure,

@@ -1976,7 +1976,7 @@ Yeah, that's right. Because I was fortunate enough to be outside under dark skie
 Well, this was very close to the ground.
 
 [02:35:52] Caller 6 (Brian):  
-Well, the I could when this one went off, it was very bright and it lit up it the area that I was in, like day, even though it was a very high altitude explosion.
+Well, the I could when this one went off, it was very bright and it lit up it the area that I was in, like day, even though it was a very high-altitude explosion.
 
 [02:36:03] Art Bell:  
 Yeah, but things about bolides, though, sir, are that they don't hover.

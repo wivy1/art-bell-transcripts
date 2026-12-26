@@ -1466,7 +1466,7 @@ And I did that because we decided we wanted to earn money, so we'd have enough m
 Yes.
 
 [02:07:31] Eric Brende:  
-And I just decided to just do whatever I could do, and that was the only thing I could do in Boston to make money. But anyway, the reason I mention that is that I'd often get people whose jobs were directly related to high tech, people from MIT, people in the high tech industry, capital, venture capitalists in high tech, and almost always, the more high tech they were, the more wistfully they talked about the way of life I was describing, because I'd just come back from it, and I would always be talking about it, and I thought that was rather curious. They seemed drawn to it.
+And I just decided to just do whatever I could do, and that was the only thing I could do in Boston to make money. But anyway, the reason I mention that is that I'd often get people whose jobs were directly related to high tech, people from MIT, people in the high-tech industry, capital, venture capitalists in high tech, and almost always, the more high tech they were, the more wistfully they talked about the way of life I was describing, because I'd just come back from it, and I would always be talking about it, and I thought that was rather curious. They seemed drawn to it.
 
 [02:08:15] Art Bell:  
 Eric, did you ever read the Unabomber's manifesto?

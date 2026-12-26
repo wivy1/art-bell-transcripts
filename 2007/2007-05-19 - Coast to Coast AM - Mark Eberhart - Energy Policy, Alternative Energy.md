@@ -806,7 +806,7 @@ Sure.
 And but what humankind did is they use energy to feed the fires of their imagination, and that's where the title for the book came from. Everything that we use energy from for is or almost everything is essentially a product of our imaginations. Automobile is a product of our imaginations, and books are products of our imagination, and all of these things are basically things that we have created, and we have used the energy to give substance to all of those things that we imagine. So I look at energy as the food that fuels our minds and has changed the world in that regard, and to talk about energy separate from imagination and separate from our progress is, I think, does a disservice to how complex the energy issue is.
 
 [00:50:14] Art Bell:  
-I suppose you're right. Our imagination keeps coming up with these new high tech devices of one sort and another, and they all require energy.
+I suppose you're right. Our imagination keeps coming up with these new high-tech devices of one sort and another, and they all require energy.
 
 [00:50:26] Mark Eberhart:  
 Yeah, absolutely. I mean, you think of anything that's been created, and you'll realize that it not only relies on energy now, but it builds on things that required energy in the past. And so we've kind of built all of our knowledge we've acquired through the exploitation of energy, and so our world today is really one that we have built with our minds using energy.

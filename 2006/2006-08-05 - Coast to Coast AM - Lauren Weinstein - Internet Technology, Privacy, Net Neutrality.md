@@ -915,7 +915,7 @@ There are always ways to bypass. But you bring up a very interesting point, whic
 I was going to ask about retinal scans.
 
 [02:07:29] Lauren Weinstein:  
-Yeah, well, all these things are subject to being compromised with varying degrees of difficulty, and then the poor person who has been compromised is kind of in a box because you can't easily go out and buy a new retina, or buy a new fingerprint, or buy a new iris. Your biometrics in general are unchangeable, so once that has been compromised, you're pretty much up the creek. And this is a part of biometrics that isn't discussed because, of course, we're sold the bill of goods on all the 21st century high tech aspects of it, and not the down to earth ways that they can screw up.
+Yeah, well, all these things are subject to being compromised with varying degrees of difficulty, and then the poor person who has been compromised is kind of in a box because you can't easily go out and buy a new retina, or buy a new fingerprint, or buy a new iris. Your biometrics in general are unchangeable, so once that has been compromised, you're pretty much up the creek. And this is a part of biometrics that isn't discussed because, of course, we're sold the bill of goods on all the 21st century high-tech aspects of it, and not the down to earth ways that they can screw up.
 
 [02:08:09] Art Bell:  
 West of the Rockies, you're on the air with Lauren Weinstein. Hello.

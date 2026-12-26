@@ -533,7 +533,7 @@ There was two different engines made for that plane, and the high altitude one. 
 Well, the new record is apparently in the area of about 5,000 miles an hour.
 
 [00:39:01] Caller 11 (Douglas):  
-Well, I heard that the high altitude engines they would run that plane at 6,000 miles an hour.
+Well, I heard that the high-altitude engines they would run that plane at 6,000 miles an hour.
 
 [00:39:10] Art Bell:  
 I cannot, I can neither confirm nor deny that. I have no idea what the Blackbird was able to do. It's probably still some degree classified. What the top end is, I don't know. But I think the 5,000-mile-per-hour mark eclipsed what the Blackbird is capable of. But then again, that's just an opinion. I really don't know. West of the Rockies, you're on the air.

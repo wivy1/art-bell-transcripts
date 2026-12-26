@@ -824,7 +824,7 @@ They were trying to protect our country.
 Yeah, I understand. Even I understand that. Even I understand that. But you know, we're not at war. At least I haven't noticed. And these experiments, I believe. What was the argument? I guess I'm going to hear that in a few minutes from Greenpeace.
 
 [01:14:13] Dick Allgire:  
-Well, yeah, the what the scientists on now the civilian scientists on board the ships said, this is a great opportunity for them to see how sound affects whales. The civilian said, if the technology that civilian scientists had in order to test sound on whales, you know the speakers that they have available to them, they would have to drop them on top of the whales to get that level of sound. So they feel it's a great opportunity to use all this high tech stuff provided by the Navy to see how whales react, and they claim that they're doing this to protect whales and see how whales react to sounds.
+Well, yeah, the what the scientists on now the civilian scientists on board the ships said, this is a great opportunity for them to see how sound affects whales. The civilian said, if the technology that civilian scientists had in order to test sound on whales, you know the speakers that they have available to them, they would have to drop them on top of the whales to get that level of sound. So they feel it's a great opportunity to use all this high-tech stuff provided by the Navy to see how whales react, and they claim that they're doing this to protect whales and see how whales react to sounds.
 
 [01:14:53] Art Bell:  
 They're trying to protect whales. Is that right?

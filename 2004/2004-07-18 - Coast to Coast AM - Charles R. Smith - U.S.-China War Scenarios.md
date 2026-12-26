@@ -1460,7 +1460,7 @@ The army, yes, okay, and the reason for that is because of manpower requirements
 Do you think that this manpower shortage after the election, Charles, is going to turn into a draft?
 
 [02:23:49] Charles R. Smith:  
-No, the U.S. military is thoroughly and 100% opposed to a draft. A draft army is a lousy army. A volunteer army is a professional army, and there is a great deal of difference in their performance. And we've seen that repeatedly over the last decade or so. High tech weapons, good pay, good soldiers makes for a good army and good protection. A draft army, as we've witnessed with the Russians, with the Chinese, is a problematic thing. You have a person who's looking forward to getting out the second that they get in. So no, the military is adamantly opposed. If anything, they would like to see a pay increase to encourage more people to come in.
+No, the U.S. military is thoroughly and 100% opposed to a draft. A draft army is a lousy army. A volunteer army is a professional army, and there is a great deal of difference in their performance. And we've seen that repeatedly over the last decade or so. High-tech weapons, good pay, good soldiers makes for a good army and good protection. A draft army, as we've witnessed with the Russians, with the Chinese, is a problematic thing. You have a person who's looking forward to getting out the second that they get in. So no, the military is adamantly opposed. If anything, they would like to see a pay increase to encourage more people to come in.
 
 [02:24:36] Art Bell:  
 Well, I was going to say, what about the sheer numbers required? If we really are that thin, Charles, then we've got to have a way of increasing the numbers. If not the draft, then something else.

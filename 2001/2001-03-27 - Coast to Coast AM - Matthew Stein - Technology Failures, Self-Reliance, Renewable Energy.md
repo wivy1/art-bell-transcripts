@@ -980,7 +980,7 @@ Oh sure.
 So that's where the negawatt thing comes in, and the planning, and the planner helps you figure out what really makes sense in your place.
 
 [01:21:55] Art Bell:  
-Here's our real everyday problem, though, Matthew. This is the real thing. We live in a really high tech society, and the job I do, for example, sitting here doing this in my own little studio with the uplink equipment and computers everywhere, and you know what it takes to do what I'm doing right now.
+Here's our real everyday problem, though, Matthew. This is the real thing. We live in a really high-tech society, and the job I do, for example, sitting here doing this in my own little studio with the uplink equipment and computers everywhere, and you know what it takes to do what I'm doing right now.
 
 [01:22:14] Matthew Stein:  
 Oh yeah, I know.
@@ -1013,7 +1013,7 @@ Certainly, certainly. And in the food chapter, the main focus is on sustainable 
 How does he do that?
 
 [01:24:27] Matthew Stein:  
-And he does that through these methods called double digging and Grow Biointensive methods. It's where it's a special soil preparation and it's heavy on organic composting and it's also a special way of planting so that you have more of a microclimate in the planting. It requires far far less in the way of watering. So, for instance, there's some wonderful pictures on his website of this guy in Africa, and he's got just this brilliant smile and he's holding up these incredible looking grapefruits and you see this wonderful orchard behind him. And the thing is that it was quote impossible to grow grapefruits at his location because of lack of water. But using the bio-intensive practices, he was able to take an area that with traditional methods it was just out of the question. You couldn't grow an orchard there, and he was able to grow it. And he's just using his sweat. You know, he's not using any high tech methods. This is just a poor farmer in the middle of Africa.
+And he does that through these methods called double digging and Grow Biointensive methods. It's where it's a special soil preparation and it's heavy on organic composting and it's also a special way of planting so that you have more of a microclimate in the planting. It requires far far less in the way of watering. So, for instance, there's some wonderful pictures on his website of this guy in Africa, and he's got just this brilliant smile and he's holding up these incredible looking grapefruits and you see this wonderful orchard behind him. And the thing is that it was quote impossible to grow grapefruits at his location because of lack of water. But using the bio-intensive practices, he was able to take an area that with traditional methods it was just out of the question. You couldn't grow an orchard there, and he was able to grow it. And he's just using his sweat. You know, he's not using any high-tech methods. This is just a poor farmer in the middle of Africa.
 
 [01:25:24] Art Bell:  
 Well, what? Yeah, but what replaces water?

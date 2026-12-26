@@ -547,7 +547,7 @@ Just stay with me a minute. This takes a second to get there. What's really happ
 Sure.
 
 [00:57:05] Stephan A. Schwartz:  
-Today, if you're a high tech guy and you're writing program, for instance, or you're making decisions about which direction to take your little startup company, the guys who have high intuition are going to make it, and the ones who don't, don't. In fact, this is such a strong correlation. There was some research done at the New Jersey Institute of Technology by a guy named Doug Dean and another man named Mihalasky. This is about 25 years ago. Nobody followed up on this, and he found out that by asking the executives of corporations to do a simple precognitive test, that's a simple future guessing test, right?
+Today, if you're a high-tech guy and you're writing program, for instance, or you're making decisions about which direction to take your little startup company, the guys who have high intuition are going to make it, and the ones who don't, don't. In fact, this is such a strong correlation. There was some research done at the New Jersey Institute of Technology by a guy named Doug Dean and another man named Mihalasky. This is about 25 years ago. Nobody followed up on this, and he found out that by asking the executives of corporations to do a simple precognitive test, that's a simple future guessing test, right?
 
 [00:57:47] Art Bell:  
 Sure.

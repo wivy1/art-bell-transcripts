@@ -1844,7 +1844,7 @@ And lay the heat exchanger in there, or you can drill vertically down about 40 o
 Yes,
 
 [02:02:51] Richard Perez:  
-And install this heat exchanger vertically. And this is the more common way of doing it now, the more high tech way of doing it, also less expensive and less disruptive.
+And install this heat exchanger vertically. And this is the more common way of doing it now, the more high-tech way of doing it, also less expensive and less disruptive.
 
 [02:03:00] Art Bell:  
 Okay, so it's like a well.

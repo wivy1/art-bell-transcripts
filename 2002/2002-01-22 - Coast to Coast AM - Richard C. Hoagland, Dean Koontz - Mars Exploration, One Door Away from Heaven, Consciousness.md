@@ -110,7 +110,7 @@ New priority.
 The THEMIS instrument, which is the imaging and infrared instrument that's going to take these pictures, combination of heat images and spectral data composition, and visual information, is a whole new broom. It's a whole new team, and it's based. The THEMIS group is based at the University of Arizona, not Michael Malin and his little crowd down there in San Diego.
 
 [00:28:03] Art Bell:  
-All right, Richard, what will this high tech imagery render to us? In other words, what will we see?
+All right, Richard, what will this high-tech imagery render to us? In other words, what will we see?
 
 [00:28:11] Richard C. Hoagland:  
 Well, first of all, before I get to that, think about this. Here is a place on Mars that has been photographed more often than any other single place. If you count up all the images of Cydonia, we've now got,

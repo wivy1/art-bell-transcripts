@@ -872,7 +872,7 @@ Well, there's a long history of glitches, problems, accidents, and so on. One of
 Really?
 
 [01:36:16] Edward Yourdon:  
-So, I mean, even under normal circumstances, things are problematic, and obviously this raises the stakes quite a lot. I think the biggest concern of all that the military seems to have, though, is the opportunity this might present for either terrorist attacks or low tech countries like Iraq and China exploiting the situation, not necessarily attacking us. But you know, if I were Saddam, I might well be sitting there thinking, all I got to do is hang on for another 492 days,
+So, I mean, even under normal circumstances, things are problematic, and obviously this raises the stakes quite a lot. I think the biggest concern of all that the military seems to have, though, is the opportunity this might present for either terrorist attacks or low-tech countries like Iraq and China exploiting the situation, not necessarily attacking us. But you know, if I were Saddam, I might well be sitting there thinking, all I got to do is hang on for another 492 days,
 
 [01:36:48] Art Bell:  
 Yep.
