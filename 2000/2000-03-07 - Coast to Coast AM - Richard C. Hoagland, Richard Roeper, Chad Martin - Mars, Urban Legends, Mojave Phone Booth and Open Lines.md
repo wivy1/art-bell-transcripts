@@ -815,7 +815,7 @@ Well, my antennae are pretty, you know, they're pretty finely tuned at this poin
 What got you interested in urban legends anyway? Was it just the fact that you had to deal with so many reports, or what got you going?
 
 [00:50:09] Richard Roeper:  
-Yeah, and also I just think it's a real fascinating study in human nature. And when I first started writing about these, I mean, I was like you. I came real close to reporting one as fact. And when I first started writing about these in the '80s, and that was the story about. It's kind of similar to the kidney theft one. It's another one where somebody wakes up, and this in this case, it's a it's a guy who has a one night stand, and he wakes up the next morning, and written in lipstick on the mirror in his bathroom is the message: "Welcome to the world of AIDS."
+Yeah, and also I just think it's a real fascinating study in human nature. And when I first started writing about these, I mean, I was like you. I came real close to reporting one as fact. And when I first started writing about these in the '80s, and that was the story about. It's kind of similar to the kidney theft one. It's another one where somebody wakes up, and this in this case, it's a guy who has a one night stand, and he wakes up the next morning, and written in lipstick on the mirror in his bathroom is the message: "Welcome to the world of AIDS."
 
 [00:50:36] Art Bell:  
 Oh my God!

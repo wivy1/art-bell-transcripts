@@ -291,7 +291,7 @@ So you would increasingly then pick your point of observation more carefully.
 Yeah. Yeah. There's a key to that, Art.
 
 [00:18:45] Art Bell:  
-There are, there are scientists who have predicted some earthquakes sometimes successfully, and I wonder if they go sit on the or stand on the what they conclude is going to be the epicenter and check it out. All right, listen, Charles, hold on, I'll be back to you in just a moment. We've got a break here at the bottom of the hour, and again, we've got Charles here because there has been an incredible series of earthquakes in the Aleutian Islands, way out there.
+There are scientists who have predicted some earthquakes sometimes successfully, and I wonder if they go sit on the or stand on the what they conclude is going to be the epicenter and check it out. All right, listen, Charles, hold on, I'll be back to you in just a moment. We've got a break here at the bottom of the hour, and again, we've got Charles here because there has been an incredible series of earthquakes in the Aleutian Islands, way out there.
 
 [00:20:52] Art Bell:  
 Here we go again. I'm going to give you an opportunity to ask Charles Watson, consulting geologist, a question in a moment. So if you've got something you would like to ask about earthquakes, now would be a good time to do it. All right, now back to Charles Watson. Charles, are you there?

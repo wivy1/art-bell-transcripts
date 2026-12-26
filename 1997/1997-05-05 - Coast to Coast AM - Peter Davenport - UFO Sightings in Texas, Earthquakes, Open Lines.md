@@ -784,7 +784,7 @@ Yeah, yeah, yeah. Just a few things here. First of all, I want to thank you for 
 Well, we're glad to be on the air in Atlanta too.
 
 [00:58:10] Caller 15 (John):  
-Yeah, yeah, yeah. Well, they were they were just like left high and dry for a while there.
+Yeah, yeah, yeah. Well, they were just like left high and dry for a while there.
 
 [00:58:15] Art Bell:  
 Well, not anymore.

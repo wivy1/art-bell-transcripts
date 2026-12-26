@@ -3384,7 +3384,7 @@ All right.
 And the phone number is 1-800-905-8367. And operators are standing by. The book price is nineteen ninety five plus shipping and handling.
 
 [03:36:02] Art Bell:  
-All right, 1-800-905-8367, $19.95, and it is it is the story that you've heard here and a lot more.
+All right, 1-800-905-8367, $19.95, and it is the story that you've heard here and a lot more.
 
 [03:36:14] Jonathan Reed:  
 And we will be speaking at the international UFO conference in March in Laughlin, Nevada.

@@ -275,7 +275,7 @@ Well, see, remote viewing, I call it progression. See, it's really the same thin
 Rose by any other name. My question was, are you able to do it?
 
 [00:24:28] Bruce Goldberg:  
-Oh sure. In fact, as a matter of fact, I'll give you one of the best examples of it that I did in 1990. It was it was around Christmas time of 1990, and I did one of my age progressions going into the future of this current life on my current frequency, which we'll discuss later.
+Oh sure. In fact, as a matter of fact, I'll give you one of the best examples of it that I did in 1990. It was around Christmas time of 1990, and I did one of my age progressions going into the future of this current life on my current frequency, which we'll discuss later.
 
 [00:24:40] Art Bell:  
 Well, look, we're at the top of the hour, so let's break off here and pick this up right after the news, which is coming up next. And during the break, we'll have a little private conversation about the price of gold. Look, if you want an autographed copy of my book, the window to get it is very narrow. The number to get it is 1-800-864-7991. Get the number 1-800-864-7991 now.
@@ -514,7 +514,7 @@ Well, see, remote viewing, I call it progression. You see, it's really the same 
 Rose by any other name. My question was, are you able to do it?
 
 [00:57:52] Bruce Goldberg:  
-Oh sure. In fact, as a matter of fact, I'll give you one of the best examples of it that I did in 1990. It was it was around Christmas time of 1990, and I did one of my age progressions, going into the future of this current life on my current frequency, which we'll discuss later.
+Oh sure. In fact, as a matter of fact, I'll give you one of the best examples of it that I did in 1990. It was around Christmas time of 1990, and I did one of my age progressions, going into the future of this current life on my current frequency, which we'll discuss later.
 
 [00:58:03] Art Bell:  
 Well, look, we're at the top of the hour, so let's break off here and pick this up right after the news, which is coming up next. And during the break, we'll have a little private conversation about the price of gold. Look, if you want an autographed copy of my book, the window to get it is very narrow. The number to get it is 1-800-864-7991. Get the number 1-800-864-7991 now or something. Give me a Richter scale past which there will not be a quake.

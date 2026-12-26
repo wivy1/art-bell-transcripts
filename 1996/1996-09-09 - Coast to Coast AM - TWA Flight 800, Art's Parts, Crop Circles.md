@@ -538,7 +538,7 @@ Yeah, all the way down. And I like to ask: Is do we have any satellites circling
 Okay, I believe the answer to that is no, but I will ask Richard for you.
 
 [00:48:20] Caller 8 (Chuck):  
-Okay, I truly appreciate that because, you know, it was just a black dot, and it was, you know, I was I was more, you know, interested in the valleys and the stuff on the moon, you know, and I was thinking to myself, "My, I got a good picture here."
+Okay, I truly appreciate that because, you know, it was just a black dot, and it was, you know, I was more, you know, interested in the valleys and the stuff on the moon, you know, and I was thinking to myself, "My, I got a good picture here."
 
 [00:48:33] Art Bell:  
 Sounds like the interview I did with the astronomer the other day. People see things in telescopes, and they don't talk about them unless you have a show about it. Then they talk about them.

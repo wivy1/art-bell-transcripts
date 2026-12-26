@@ -1012,7 +1012,7 @@ I just had a quick question. Well, several of them. Okay. I didn't happen to see
 All right, I don't know about either one of those. So
 
 [01:10:57] Frances Emma Barwood:  
-Okay, well, it was it was the controversial zoning case that they're doing the recall about.
+Okay, well, it was the controversial zoning case that they're doing the recall about.
 
 [01:11:01] Art Bell:  
 Yes.
