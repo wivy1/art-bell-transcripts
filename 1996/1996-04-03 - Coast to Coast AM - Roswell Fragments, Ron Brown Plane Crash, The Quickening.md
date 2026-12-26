@@ -570,7 +570,13 @@ Hello. Where are you?
 I'm from the Philippines.
 
 [00:45:41] Art Bell:  
-From the Philippines. Where in the Philippines? Okay. Where in the Philippines are you?
+From the Philippines. Where in the Philippines?
+
+[00:45:43] Caller 10:  
+Yes.
+
+[00:45:44] Art Bell:  
+Okay. Where in the Philippines are you?
 
 [00:45:46] Caller 10:  
 In Manila.

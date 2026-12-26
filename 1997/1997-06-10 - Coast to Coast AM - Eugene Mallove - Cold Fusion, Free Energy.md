@@ -338,7 +338,19 @@ Zero. And what do I mean by zero?
 Yes, what do you mean?
 
 [00:58:21] Eugene Mallove:  
-What I mean is this: the capital cost of the equipment, of course, will be something. When cold fusion technology is finally on the market, as it will be, okay, we will have installations that cost no more than when the mass production takes over than your ordinary oil burner or gas burner or whatever else you're using today. But there will be no deliveries of oil. There will be no deliveries of natural gas. No meter for electricity. There might be some periodic incidental changes of materials, and we do not believe, by the way, that the materials required for advanced cold fusion technology will use precious metals such as palladium necessarily. It might be involved, but unlikely to be limiting the process. It will be simply the changing of certain filters, incidental matters of the sort, normal upkeep. But the fuel cost will be zero. I cannot emphasize that enough. Water is essentially free, right? Right. That's what we're talking about. Now, the implications of that were clear on day one. In fact, all the news media back in the spring of 1989 asserted that fact. It was clear that if Pons and Fleischmann were correct, which was the only issue at hand, not politics, not how well they announced their claims, or whether it was a news conference or not a news conference. Only issue at hand on the table in 1989 should have been: Do they have a valid claim? Now the shocking news is this: Innumerable people began in the spring of 1989 to be to report positive data, and this was all filtering in and inundating the Department of Energy panel that was so-called investigating this business. Instead, what the Department of Energy did with that data was to trash it utterly. What they did was a kangaroo court with biased witnesses.
+What I mean is this: the capital cost of the equipment, of course, will be something. When cold fusion technology is finally on the market, as it will be, okay, we will have installations that cost no more than when the mass production takes over than your ordinary oil burner or gas burner or whatever else you're using today. But there will be no deliveries of oil. There will be no deliveries of natural gas. No meter for electricity. There might be some periodic incidental changes of materials, and we do not believe, by the way, that the materials required for advanced cold fusion technology will use precious metals such as palladium necessarily. It might be involved, but unlikely to be limiting the process. It will be simply the changing of certain filters, incidental matters of the sort, normal upkeep. But the fuel cost will be zero. I cannot emphasize that enough. Water is essentially free.
+
+[00:59:26] Art Bell:  
+Right.
+
+[00:59:26] Eugene Mallove:  
+Right?
+
+[00:59:27] Art Bell:  
+Right.
+
+[00:59:27] Eugene Mallove:  
+That's what we're talking about. Now, the implications of that were clear on day one. In fact, all the news media back in the spring of 1989 asserted that fact. It was clear that if Pons and Fleischmann were correct, which was the only issue at hand, not politics, not how well they announced their claims, or whether it was a news conference or not a news conference. Only issue at hand on the table in 1989 should have been: Do they have a valid claim? Now the shocking news is this: Innumerable people began in the spring of 1989 to be to report positive data, and this was all filtering in and inundating the Department of Energy panel that was so-called investigating this business. Instead, what the Department of Energy did with that data was to trash it utterly. What they did was a kangaroo court with biased witnesses.
 
 [01:00:23] Art Bell:  
 What was that date, by the way? '89?
@@ -755,13 +767,31 @@ Well, let's be very clear about something. We do not know how this works. Let's,
 Sure.
 
 [01:30:39] Eugene Mallove:  
-All right. I don't believe that it cuts. I won't believe it until I physically see it and measure it. Well, for the but since I have talked now finally and only recent weeks to someone I consider an authority on this, I didn't know about him before, and since he to my face told me that Gene, yes, it works this way. You can do this. I will, for the sake of suspend disbelief for a few minutes here, say that it works. All right. Let's say it does work. How could it work? Okay. Well, let me make a speculation here, and to tie it in with cold fusion. Much of what's happening with cold fusion is quite mysterious. Why there should be nuclear reactions at room temperature is a very big mystery. Because the nuclei, the positively charged nuclei of atoms, repel each other. That's why we don't see it willy-nilly happening all the time. Changes of elements happening right in front of our eyes.
+All right. I don't believe that it cuts. I won't believe it until I physically see it and measure it. Well, for the but since I have talked now finally and only recent weeks to someone I consider an authority on this, I didn't know about him before, and since he to my face told me that Gene, yes, it works this way. You can do this. I will, for the sake of suspend disbelief for a few minutes here, say that it works.
+
+[01:31:03] Art Bell:  
+All right. Let's say it does work. How could it work?
+
+[01:31:06] Eugene Mallove:  
+Okay. Well, let me make a speculation here, and to tie it in with cold fusion. Much of what's happening with cold fusion is quite mysterious. Why there should be nuclear reactions at room temperature is a very big mystery. Because the nuclei, the positively charged nuclei of atoms, repel each other. That's why we don't see it willy-nilly happening all the time. Changes of elements happening right in front of our eyes.
 
 [01:31:30] Art Bell:  
 So the actual truth is, if I were to try and pin somebody down, they would not be able to answer where this energy comes from. They really couldn't answer that ultimate question.
 
 [01:31:43] Eugene Mallove:  
-Okay, we can't. There isn't in the cold fusion community. There is not in the cold fusion community a general agreement as to how to explain the energy source. The general consensus view, however, there is a somewhat of a consensus view on the following point: that it is nuclear reactions, okay, because the nuclear products have definitely been seen. There's absolutely no question about that. So there are nuclear reactions involved. They do not produce intense radiation. That's another thing. So there are really two miracles here. Why is the nuclear reaction occurring at all? Yes. And two, if it is occurring, which of course it is occurring by our evaluation, why is it not producing deadly, lethal radiation the way ordinary hot fusion? Indeed. And that is, we are faced with a double miracle. We're faced with new types of nuclear changes. Now, I would suggest that perhaps it's just a speculation. Perhaps in the case of Brown's gas, ordinary monatomic hydrogen produced somehow in this very unusual and yet simple process goes into the nuclei of other atoms in the metal. For some reason, it doesn't go into the nuclei in your hand easily, but let's say in tungsten or in steel, as I've heard, when it does cut steel quite nicely, it perhaps produces something akin to a nuclear reaction and obviously melts the steel. Now that's just a speculation, and I don't want to be held to that because I haven't even seen the process itself.
+Okay, we can't. There isn't in the cold fusion community. There is not in the cold fusion community a general agreement as to how to explain the energy source. The general consensus view, however, there is a somewhat of a consensus view on the following point: that it is nuclear reactions, okay, because the nuclear products have definitely been seen. There's absolutely no question about that. So there are nuclear reactions involved. They do not produce intense radiation. That's another thing. So there are really two miracles here. Why is the nuclear reaction occurring at all?
+
+[01:32:16] Art Bell:  
+Yes.
+
+[01:32:16] Eugene Mallove:  
+And two, if it is occurring, which of course it is occurring by our evaluation, why is it not producing deadly, lethal radiation the way ordinary hot fusion?
+
+[01:32:28] Art Bell:  
+Indeed.
+
+[01:32:29] Eugene Mallove:  
+And that is, we are faced with a double miracle. We're faced with new types of nuclear changes. Now, I would suggest that perhaps it's just a speculation. Perhaps in the case of Brown's gas, ordinary monatomic hydrogen produced somehow in this very unusual and yet simple process goes into the nuclei of other atoms in the metal. For some reason, it doesn't go into the nuclei in your hand easily, but let's say in tungsten or in steel, as I've heard, when it does cut steel quite nicely, it perhaps produces something akin to a nuclear reaction and obviously melts the steel. Now that's just a speculation, and I don't want to be held to that because I haven't even seen the process itself.
 
 [01:33:14] Art Bell:  
 All right, doctor, may I ask you about one other thing that I've been very curious about? There are a lot of people talking about something called zero point energy.
@@ -1769,7 +1799,13 @@ Good morning, Art. Hi. Let me get the radio.
 Oh yes, turn that sucker off. And tell us where you are calling from.
 
 [02:48:00] Caller 18 (Dan):  
-Ah, this is Dan. I'm calling from Texas. How are you today? Okay. I had several just quick points on the cold fusion guest that you had tonight.
+Ah, this is Dan. I'm calling from Texas. How are you today?
+
+[02:48:03] Art Bell:  
+Okay.
+
+[02:48:04] Caller 18 (Dan):  
+I had several just quick points on the cold fusion guest that you had tonight.
 
 [02:48:09] Art Bell:  
 Yes.
@@ -1961,16 +1997,28 @@ But the next time you do that, I want to propose.
 I don't. You know, I don't believe in them either.
 
 [02:57:14] Caller 22 (Morris the Cat):  
-Ah. Oh really? Yeah. You do believe in it. You do believe in it. Yeah.
+Ah. Oh really?
+
+[02:57:17] Art Bell:  
+Yeah, really. I mean-
+
+[02:57:18] Caller 22 (Morris the Cat):  
+You do say that. You do say that.
 
 [02:57:19] Art Bell:  
-Why? I don't. I don't believe in them. I mean, that indicates faith, and I don't make a leap of faith.
+Yeah. Why? I don't. I don't believe in them. I mean, that indicates faith, and I don't make a leap of faith.
 
 [02:57:23] Caller 22 (Morris the Cat):  
-Faith,
+Ah.
 
 [02:57:24] Art Bell:  
-You know, until I see one, touch one, shake hands with one, say, you know, how's Andromeda or wherever you're from? Right. No, I don't believe in one. I am interested, and I suggest to you that it's more probable than not that they do exist.
+You know, until I see one, touch one, shake hands with one, say, you know, how's Andromeda or wherever you're from?
+
+[02:57:31] Caller 22 (Morris the Cat):  
+Right.
+
+[02:57:32] Art Bell:  
+No, I don't believe in one. I am interested, and I suggest to you that it's more probable than not that they do exist.
 
 [02:57:40] Caller 22 (Morris the Cat):  
 Right.

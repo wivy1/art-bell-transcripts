@@ -1429,14 +1429,29 @@ And I'm just hooked on it.
 [01:46:25] Art Bell:  
 Well, thanks.
 
+[01:46:26] Albert Taylor:  
+Great.
+
 [01:46:26] Caller 18 (Sam):  
-Great, great show. Doctor Taylor. Yes. I had. I'm a person that I never dream, or at least I don't remember. And I had a. I'm 32 years old, and I had a really bad. I guess you'd call it nightmare when I was about. Oh, I'd say 10 or 12 years old, and that's. I guess the closest I've ever come to. Out of body. It seems so real. I don't know what it was, but it was. I would call it a nightmare. But how? How do you go about? I guess this is in your book. How do you? Condition yourself, or is it meditation to go about having these experiences?
+It's a great show. Doctor Taylor.
+
+[01:46:29] Albert Taylor:  
+Yes.
+
+[01:46:30] Caller 18 (Sam):  
+I had. I'm a person that I never dream, or at least I don't remember. And I had a. I'm 32 years old, and I had a really bad. I guess you'd call it nightmare when I was about. Oh, I'd say 10 or 12 years old, and that's. I guess the closest I've ever come to. Out of body. It seems so real. I don't know what it was, but it was. I would call it a nightmare. But how? How do you go about? I guess this is in your book. How do you? Condition yourself, or is it meditation to go about having these experiences?
 
 [01:47:08] Albert Taylor:  
-Well, for me, I'm not a good meditator. I tried that. This doesn't work for me, but a lot of people have done. The thing that I can say is the easiest way that I found, and most people have experiences like this, is through the sleep process. The best thing that I, the number one thing that I recommend, I list about five different techniques in my book. Like sleep patterns. I mean,
+Well, for me, I'm not a good meditator. I tried that. This doesn't work for me, but a lot of people have done. The thing that I can say is the easiest way that I found, and most people have experiences like this, is through the sleep process. The best thing that I, the number one thing that I recommend, I list about five different techniques in my book. But the number one...
+
+[01:47:28] Caller 18 (Sam):  
+Like sleep patterns?
+
+[01:47:29] Albert Taylor:  
+Pardon me?
 
 [01:47:29] Caller 18 (Sam):  
-Like sleep patterns.
+Like sleep patterns?
 
 [01:47:31] Albert Taylor:  
 Yeah, yeah. To interrupt it, right? To break it up into two parts, so that you sleep four hours, wake up, and then stay up for maybe two hours, then sleep an additional four. What that does is that brings you back to consciousness, so that when you go back to sleep, the body will quickly fall asleep. Generally, if you do relaxation or something like that, and the consciousness has a better chance of sticking around and being conscious instead of drifting off into a REM state. So that's the one I recommend most often is the interrupted sleep technique because I get a lot of feedback where people are able to achieve an out of body experience from it from because of it.
@@ -1457,7 +1472,25 @@ Oh yeah.
 Okay.
 
 [01:48:22] Albert Taylor:  
-Oh yeah, and that's see that that's something that really goes you know, and people ask what how do you know the difference between this and a dream and things like that, right? Right. And how do you know that's as dead as you get and things like that? Well, the thing is, is that through the out of body experience, you can have encounters with the light that these that people who have near death experiences talk about. You can matter of fact, not just an encounter. You can actually understand who and what that light really is.
+Oh yeah, and that's see that that's something that really goes you know, and people ask what how do you know the difference between this and a dream and things like that?
+
+[01:48:31] Caller 18 (Sam):  
+Right. Right. That was...
+
+[01:48:32] Albert Taylor:  
+And how do you know that that's
+
+[01:48:34] Art Bell:  
+Oh.
+
+[01:48:34] Albert Taylor:  
+as dead as you get and things like that?
+
+[01:48:36] Art Bell:  
+Oh.
+
+[01:48:36] Albert Taylor:  
+Well, the thing is, is that through the out of body experience, you can have encounters with the light that these that people who have near death experiences talk about. You can matter of fact, not just an encounter. You can actually understand who and what that light really is.
 
 [01:48:53] Art Bell:  
 Hey Al, you know what I'd say? I'd say if you have to ask, it was a dream.
@@ -2600,13 +2633,19 @@ I guess they do have auctions and they sell off a. But I mean, when you're buyin
 Right.
 
 [02:52:13] Art Bell:  
-Where they test atomic devices, correct? Right. Or used to.
+Where they test atomic devices, correct?
 
-[02:52:17] Caller 34:  
+[02:52:16] Caller 34:  
 Right.
 
+[02:52:16] Art Bell:  
+Or used to.
+
+[02:52:17] Caller 34:  
+Right. And...
+
 [02:52:19] Art Bell:  
-And if I were you, I'd take a Geiger counter along with me.
+If I were you, I'd take a Geiger counter along with me.
 
 [02:52:23] Caller 34:  
 I've done that after you told me the last time to check it
@@ -2789,7 +2828,13 @@ Oh boy, I can't believe I got that. That sounds like everybody else. That is Mar
 Yes, Mark.
 
 [03:00:14] Caller 38 (Mark):  
-They said something. Did I show up before yours came down? Yes. Anybody got gear going tomorrow?
+They said something on a different show, like before yours comes on.
+
+[03:00:18] Art Bell:  
+Yes.
+
+[03:00:18] Caller 38 (Mark):  
+And what, you got Gary North tomorrow?
 
 [03:00:21] Art Bell:  
 I do. Yes.

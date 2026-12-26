@@ -1250,16 +1250,28 @@ That's a simple way of looking at it, but yes, and let me take it even a step fu
 So see, because I can get an ounce of gold for under $300 right now.
 
 [02:13:34] Charles Ostman:  
-Please hold on. But if nanotechnology were applied, here's what you would get: superconductive materials. That is materials which can conduct electricity with virtually no resistance, and this is done now.
+Please hold on. But if nanotechnology were applied, here's what you would get: superconductive materials. That is materials which can conduct electricity with virtually no resistance,
+
+[02:13:46] Art Bell:  
+Right.
+
+[02:13:46] Charles Ostman:  
+And this is done now.
 
 [02:13:47] Art Bell:  
 I know what it is.
 
 [02:13:47] Charles Ostman:  
-The whole point is to create a more friendly version that can operate at room temperature, is mass producible, et cetera, et cetera,
+The whole point is to create a more friendly version that can operate at room temperature,
+
+[02:13:53] Art Bell:  
+Right.
+
+[02:13:53] Charles Ostman:  
+Is mass producible, et cetera, et cetera, et cetera.
 
 [02:13:55] Art Bell:  
-Et cetera. Right. Right.
+Right. Right. Right.
 
 [02:13:55] Charles Ostman:  
 Now, there's a lot of this already going on. Is it hidden away? Yes. Obviously, a lot of military applications, which are fairly obvious. Think about it. But the point is, at that threshold, one could then have a linear accelerator which would require almost no energy to run or very little. Then all of a sudden, you could in fact turn lead into gold and do so very easily.
@@ -1809,16 +1821,22 @@ Right. Thank you very much, and you have a good night too. We will be right back
 [03:00:56] Art Bell:  
 Thirty ham radio. I'm talking about now. Amateur radio, if you wish. Those of you with the San Gene radios or shortwave radios capable of receiving sideband might listen. That's 3830, and/or the closest clear frequency, but probably 3830, and I'll do that for about a half hour, and then by request, I am going to pop down to the 40 meter band, and I'm going to get on-I don't know-7216, maybe, or the closest clear frequency to 7216, whatever that might be. So I'm going to hit two bands. I'm going to hit 75 for-I don't know-a half hour, 30, 45 minutes, something like that, maybe a half hour, and then down to the 40 meter band, which at this time of the morning would have a, indeed, a very, very long reach. I mean, I-you can talk to people in Australia if you want to at this hour of the morning on 40 meters, but you can talk to people on the East Coast too. So, at about 3:30 my time, or about 30 minutes or 45 minutes after I'm off the air, I'll go to 7216 for a period of time, or again the closest clear. If you're a ham, see you on the air. Maybe haven't done that in a long time. Thought it'd be fun. Now let's see. I've got to do my little tone. Here it is.
 
-This is kind of interesting. Somebody writes J.C., not the J.C. that you're thinking. Writes, you know, Art, on last night's show you mentioned that you wouldn't be a bit surprised to hear our government issue a travel alert for U.S. citizens regarding Y2K. It's already happened. See the following page. And here it is: U.S. releasing unprecedented country-by-country Y2K report. In what promises to be the best roadmap yet for identifying global problems caused by the Y2000 technology glitch, the State Department is readying a country-by-country warning for Americans living or traveling in 194 nations. The unprecedented warnings will include details from countries where visiting Americans could be affected by power outages, water shortages, other potentially serious problems if computers are unable to recognize the four-digit 2000. first date. The report was being released Tuesday. Britain said it planned to publish a country-by-country advisory Tuesday to warn British systems about nations most at risk from the glitch. The U.S. reports were compiled by its embassies worldwide. Experts have long complained about the difficulties collecting adequate information from overseas governments about possible computer failures. Said Robert Bennett, most of the information we're getting is self-reported. That's interesting. Now they don't really tell us here. They don't release the information about which nations you might want to watch out for, but they are releasing a country by country report, and if you're going to be traveling around the end of the year, I really think this is something you need to pay some close attention to. First time caller line, you're on the air. Hi. Oh,
+This is kind of interesting. Somebody writes J.C., not the J.C. that you're thinking. Writes, you know, Art, on last night's show you mentioned that you wouldn't be a bit surprised to hear our government issue a travel alert for U.S. citizens regarding Y2K. It's already happened. See the following page. And here it is: U.S. releasing unprecedented country-by-country Y2K report. In what promises to be the best roadmap yet for identifying global problems caused by the Y2000 technology glitch, the State Department is readying a country-by-country warning for Americans living or traveling in 194 nations. The unprecedented warnings will include details from countries where visiting Americans could be affected by power outages, water shortages, other potentially serious problems if computers are unable to recognize the four-digit 2000. first date. The report was being released Tuesday. Britain said it planned to publish a country-by-country advisory Tuesday to warn British systems about nations most at risk from the glitch. The U.S. reports were compiled by its embassies worldwide. Experts have long complained about the difficulties collecting adequate information from overseas governments about possible computer failures. Said Robert Bennett, most of the information we're getting is self-reported. That's interesting. Now they don't really tell us here. They don't release the information about which nations you might want to watch out for, but they are releasing a country by country report, and if you're going to be traveling around the end of the year, I really think this is something you need to pay some close attention to. First time caller line, you're on the air. Hi.
 
 [03:04:23] Caller 8:  
-let me turn my radio down.
+Oh, let me turn my radio down.
 
 [03:04:24] Art Bell:  
 Thank you.
 
 [03:04:26] Caller 8:  
-Good morning. How are you, Art? Okay. I just like to say I enjoy your show thoroughly. I've been listening to it on and off for like the last seven months.
+Good morning. How are you, Art?
+
+[03:04:28] Art Bell:  
+Okay.
+
+[03:04:29] Caller 8:  
+I just like to say I enjoy your show thoroughly. I've been listening to it on and off for like the last seven months.
 
 [03:04:33] Art Bell:  
 Thank you.

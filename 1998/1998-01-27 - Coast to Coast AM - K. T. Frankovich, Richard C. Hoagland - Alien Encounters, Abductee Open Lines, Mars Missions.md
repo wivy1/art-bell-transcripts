@@ -500,7 +500,13 @@ Yes, and I was in that devastation. I lived through that hurricane, so there was
 And yeah, you hadn't seen a lot of programs, read a lot of books, that sort of thing.
 
 [00:21:30] K. T. Frankovich:  
-No, I mean, growing up, I watched the Twilight Zone and Star Trek and whatever. But normal exposure, right? Right. I had never really delved into the subject. I had heard of the famous Betty and Barney,
+No, I mean, growing up, I watched the Twilight Zone and Star Trek and whatever. But-
+
+[00:21:38] Art Bell:  
+Normal exposure.
+
+[00:21:40] K. T. Frankovich:  
+Right. Right. I had never really delved into the subject. I had heard of the famous Betty and Barney,
 
 [00:21:48] Art Bell:  
 Barney Hill.
@@ -906,7 +912,19 @@ Right, I'm cooking, boy. I'm running as fast as I can. I went, ran all the way u
 And yet, you reported this at that time to nobody.
 
 [00:53:31] K. T. Frankovich:  
-No, I walked in. I can remember. I walked in this apartment. My heart is racing. My adrenaline is pumping, and it's like, who are you going to call, the Ghostbusters? Right. You can't call the police. Ah, you can't very well pick up the phone and say, "Hi, mom. I got to tell you something." No. And yet, it is the most phenomenal thing that has just happened. I paced around the apartment for a few minutes, and I have a friend that I had met several years before. Her name is Linda, and I remembered that at one point, Linda had told me this was many years ago. She and her husband had been driving late one night in a region not too far from Gulf Breeze. They spotted a UFO, which came directly over their car. Their car stopped. They were paralyzed with fear. A beam of light came down, and then there is something like three and a half to four hours missing time. I remembered that she had told me this in confidence, and at the time, I was fascinated with it, but it never went any further than that. So she was the person I called.
+No, I walked in. I can remember. I walked in this apartment. My heart is racing. My adrenaline is pumping, and it's like, who are you going to call, the Ghostbusters?
+
+[00:53:41] Art Bell:  
+Right.
+
+[00:53:41] K. T. Frankovich:  
+You can't call the police. Ah, you can't very well pick up the phone and say, "Hi, mom. I got to tell you something."
+
+[00:53:52] Art Bell:  
+No.
+
+[00:53:52] K. T. Frankovich:  
+And yet, it is the most phenomenal thing that has just happened. I paced around the apartment for a few minutes, and I have a friend that I had met several years before. Her name is Linda, and I remembered that at one point, Linda had told me this was many years ago. She and her husband had been driving late one night in a region not too far from Gulf Breeze. They spotted a UFO, which came directly over their car. Their car stopped. They were paralyzed with fear. A beam of light came down, and then there is something like three and a half to four hours missing time. I remembered that she had told me this in confidence, and at the time, I was fascinated with it, but it never went any further than that. So she was the person I called.
 
 [00:54:53] Art Bell:  
 Somebody who would at least understand
@@ -1618,7 +1636,13 @@ Of this ancient ritual pattern, because I ran the pattern for Washington tonight
 Yes.
 
 [01:57:05] Richard C. Hoagland:  
-The speech started at nine o'clock, about 9:05, 9:08, right? Right. At 9:35, Sirius, which is a key participant in this cosmic drama, used to be the Egyptians, reached 33 degrees elevation above the horizon. That magic 33 again, okay? And then as we're moving up toward ten o'clock, and I'm watching, you know, at 10:04, when he gets to the Saddam Hussein part, basically saying, "Saddam, we're going to war. You're not going to get away with this. The world is watching. You can't ignore the world." Remember that part?
+The speech started at nine o'clock, about 9:05, 9:08, right?
+
+[01:57:09] Art Bell:  
+Right.
+
+[01:57:10] Richard C. Hoagland:  
+At 9:35, Sirius, which is a key participant in this cosmic drama vis-à-vis the Egyptians, reached 33 degrees elevation above the horizon. That magic 33 again, okay? And then as we're moving up toward ten o'clock, and I'm watching, you know, at 10:04, when he gets to the Saddam Hussein part, basically saying, "Saddam, we're going to war. You're not going to get away with this. The world is watching. You can't ignore the world." Remember that part?
 
 [01:57:43] Art Bell:  
 Of course.
@@ -2162,13 +2186,25 @@ Yes, I have.
 Yes. Well, it sounds like some of that might be influential in what you're discussing tonight. Also, another thing about the hostility factors supposedly involved with extraterrestrials. The fact of the matter is, if you read the book Flying Saucers Are Hostile by Brad Steiger and Joan Whritenour, and also Confrontations by Jacques Vallée, people have been and still are being shot by those things, and even dying from apparently like radiation poisoning effects.
 
 [02:42:04] Richard C. Hoagland:  
-Well, the thing that impresses throughout the world. The thing that impresses me about the shuttle video, which of course is actual firsthand information.
+Well, the thing that impresses-
+
+[02:42:05] Caller 15:  
+In various places throughout the world.
+
+[02:42:07] Richard C. Hoagland:  
+The thing that impresses me about the shuttle video, which of course is actual firsthand information.
 
 [02:42:13] Art Bell:  
 Yes.
 
 [02:42:13] Richard C. Hoagland:  
-That was beamed down to us live. Somebody leaked that. They wanted us to see it. Is that? Yeah. There's somebody shooting at these things, and the things are not shooting back. This, to me, is extremely important because that and the miss distances indicate to me that we're seeing almost a staged setup. We're being manipulated by imagery. You know, Gene Roddenberry once said to me, "Dick, if it's real, it'll be on television." And it's a very useful you know rule of thumb, the master manipulators now. Remember Reagan's chief guy for television? I forget his name. You remember Art? I. He always was staging the perfect photo op.
+That was beamed down to us live. Somebody leaked that. They wanted us to see it. Is that? Yeah. There's somebody shooting at these things, and the things are not shooting back. This, to me, is extremely important because that and the miss distances indicate to me that we're seeing almost a staged setup. We're being manipulated by imagery. You know, Gene Roddenberry once said to me, "Dick, if it's real, it'll be on television." And it's a very useful you know rule of thumb, the master manipulators now. Remember Reagan's chief guy for television? I forget his name. You remember, Art?
+
+[02:42:52] Art Bell:  
+I-
+
+[02:42:52] Richard C. Hoagland:  
+You know, he always was staging the perfect photo op.
 
 [02:42:55] Art Bell:  
 Oh yes.

@@ -1109,19 +1109,31 @@ Well, no,
 They said the point is. Detail. Of course, we want the message out, dear man in Kentucky. Of course, we want the people to read our message. Why the hell would you have a magazine or a radio program for that matter? But we're certainly not on easy street. And frankly, I'd rather have zero salary and have cold fusion and new energy work than to have a large salary and have it not work, so that's what I say to that gentleman. I'd rather depend on greed. I do depend on greed. Problem with cold fusion?
 
 [02:00:09] Art Bell:  
-No, he's complaining about you're not giving any. You did a big build up, and then you didn't give it.
+No, he's complaining about you're not giving any. You did a big build up, and then you didn't give us any.
 
 [02:00:13] Eugene Mallove:  
-Oh, sure, he wants the machine. This is the real thing. This is just like Park of the American Physical Society. The same echo. Show us the car that works, okay? Yes. Right. The same thing could have been said of the Wright brothers.
+Oh, sure, he wants the machine. This is the real thing. This is just like Park of the American Physical Society. The same echo. Show us the car that works, okay?
+
+[02:00:22] Art Bell:  
+Yes.
+
+[02:00:23] Eugene Mallove:  
+Right. The same thing could have been said of the Wright brothers.
 
 [02:00:26] Richard C. Hoagland:  
 And in fact, it was.
 
 [02:00:27] Eugene Mallove:  
-After the astronomer Newman. Well, they eventually did it. I mean, they flew. After Newcomb, I'm sorry, after Simon Newcomb, when he finally admitted that they were flying, even though he had said it would take a million years for them to ever learn how to fly, if ever. Once he agreed that they had flown, five years after they had done it, he finally he said, "Oh well, they'll never have a passenger." Same kind of crapola.
+After the astronomer Newman.
 
-[02:00:52] Richard C. Hoagland:  
-In other words, it's called moving the goalpost.
+[02:00:30] Art Bell:  
+Well, they eventually did it. I mean, they flew.
+
+[02:00:32] Eugene Mallove:  
+Newcomb. After Newcomb, I'm sorry, after Simon Newcomb, when he finally admitted that they were flying, even though he had said it would take a million years for them to ever learn how to fly, if ever. Once he agreed that they had flown, five years after they had done it, he finally he said, "Oh well, they'll never have a passenger." Same kind of crapola. In other words,
+
+[02:00:53] Richard C. Hoagland:  
+It's called moving the goalpost.
 
 [02:00:54] Eugene Mallove:  
 I might believe, yeah, the goalposts keep moving. I might believe that the data is real, but where is the car? And then after the car, oh, now that you have a car, you'll never, of course, power the grid or anything.
@@ -1571,10 +1583,16 @@ Yeah, why don't you, as long as you're here, comment on that? I mean, that's wha
 Well, absolutely not. If you have a sand dune, why is it along the side of a valley? It's part of it's in the bottom and parts on the side. These dune trains, the dunes themselves, although it does look like a some kind of a harmonic that's deposited these dunes along, that does exist. But the edges of those dunes, why are they shaped like a? Many of them shaped like a hook. One edge is bent around, while the other at some in some is almost straight at the ends. I've even called, even heard them called, and I think it was just a matter of an error. Actually, called like seif dunes. Well, seif dunes are huge, long, longitudinal dunes. I mean, I think that was just a mistake. So that's clearly not true. But the thing is, how many people are going to go get a geologic glossary and look up what a seif dune is? The word comes, it's Arabic for saber. Or-
 
 [02:32:40] Art Bell:  
-So you're doing interviews, Ron, for the show What Is Really on Mars, right? Yes. Uh huh. I guess nobody as yet has seen the program put together. It's probably not finished yet.
+So you're doing interviews, Ron, for the show What Is Really on Mars, right?
+
+[02:32:45] Ron Nicks:  
+Yes.
+
+[02:32:45] Art Bell:  
+Uh huh. I guess nobody as yet has seen the program put together. It's probably not finished yet, so-
 
 [02:32:51] Richard C. Hoagland:  
-So. Oh no, it's still in the interview process, and they say it's going to now take about four weeks to do the editing and put all these various pieces together in some coherent form, I mean, making a network television show is not trivial.
+Oh no, it's still in the interview process, and they say it's going to now take about four weeks to do the editing and put all these various pieces together in some coherent form, I mean, making a network television show is not trivial.
 
 [02:33:03] Art Bell:  
 Okay, Ron, you're a geologist, right?

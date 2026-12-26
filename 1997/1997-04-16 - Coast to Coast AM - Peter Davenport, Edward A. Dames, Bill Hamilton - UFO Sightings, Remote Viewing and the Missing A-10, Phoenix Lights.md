@@ -1253,7 +1253,19 @@ No, it wouldn't. Not in this case. Not in the case. If this is what I suspect th
 Well, would you?
 
 [01:36:08] Edward A. Dames:  
-There's a number of reasons for that, aren't there? Yeah. Okay. All national security, of course. But for for instance, let me give you a minimum reason. One reason would be that we there We there would have to be detailed information about what we are responding to if in fact we're responding to a real threat, and that detailed information would represent what we know about a potential threat country, an enemy, a potential enemy, and that might be very very classified information and that simply would not be given away. Nor with our nor with how we are responding to a threat like that, because the threat may be a ruse or it could be an error on our part. But those are just a few of the reasons.
+There's a number of reasons for that, Art.
+
+[01:36:11] Art Bell:  
+Yeah. Okay.
+
+[01:36:11] Edward A. Dames:  
+And all national security, of course. But for for instance, let me give you a minimum reason. One reason would be that we - there would have to be detailed information about what we are responding to if in fact we're responding to a real threat, and that detailed information would represent what we know about a potential threat country, an enemy, a potential enemy, and that might be very very classified information and that simply would not be given away.
+
+[01:36:41] Art Bell:  
+Mm-hmm.
+
+[01:36:41] Edward A. Dames:  
+Nor with our nor with how we are responding to a threat like that, because the threat may be a ruse or it could be an error on our part. But those are just a few of the reasons.
 
 [01:36:53] Art Bell:  
 It's now been many hours that this alert has been in progress. I began hearing about it early afternoon. I don't know when it actually began, but I have received no information that it has been cancelled. So this has been going on for conservatively for 12 hours now. Isn't that quite a while? In other words, if they had evaluated something as a hoax or you know a misstep that caused an alert, shouldn't they have evaluated that by now and be out of alert status?

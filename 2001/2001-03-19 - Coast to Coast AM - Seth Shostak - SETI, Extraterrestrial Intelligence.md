@@ -155,7 +155,13 @@ We did not. The bottom line is the aliens have remained coy. I have to say there
 All right, we'll get to that. But you said we found one of our own satellites. What did you begin to see? Some sort of repetitive, obviously intelligent transmission-is that what tripped the bells down there?
 
 [00:12:03] Seth Shostak:  
-Well, what we look for is what's called a narrowband transmission, and I know you know what that means. But that-that just means it's a signal that's localized at one spot on the dial, right? Right. And the system is designed to look for those kinds of signals because that's the signature of something that's coming from a transmitter, as opposed to something natural. And you may recall our system down there has 56 million channels. It's, I'd say, 28 million channels on the dial, but two polarizations-that's a technical detail. But you've got tens of millions of channels, and of course, we're not sitting there with earphones or loudspeakers, you know, just trying to decide well which signals are interesting and which are not.
+Well, what we look for is what's called a narrowband transmission, and I know you know what that means. But that-that just means it's a signal that's localized at one spot on the dial.
+
+[00:12:12] Art Bell:  
+Right.
+
+[00:12:13] Seth Shostak:  
+Right. And the system is designed to look for those kinds of signals because that's the signature of something that's coming from a transmitter, as opposed to something natural. And you may recall our system down there has 56 million channels. It's, I'd say, 28 million channels on the dial, but two polarizations-that's a technical detail. But you've got tens of millions of channels, and of course, we're not sitting there with earphones or loudspeakers, you know, just trying to decide well which signals are interesting and which are not.
 
 [00:12:44] Art Bell:  
 Yeah, but when it finally when the computers say hey hey hey, this looks interesting. At some point you must turn on a speaker then and listen, don't you?
@@ -1109,7 +1115,13 @@ That's what they tell me.
 Yep, getting close to artificial intelligence, and is it not possible that a civilization hundreds of years, which is not very much, ahead of ours, would not be a biological civilization anymore? It might be a civilization of machines.
 
 [01:10:57] Seth Shostak:  
-I think that's very possible. I mean, if you look at the sorts of things that are going to happen to us in you know the next 20, 30, 40, 50 years, there are three things that strike me. I think one of your guests, Michio Kaku, has you know written books on this by talking to a lot of people about what they think is going to happen in the next 100 years, but three things strike me. One is, of course, we're finally understanding biology, and you know the immediate consequence of that will be to cure a lot of disease, but also to encourage us to have designer babies and you know other things like that. But that's obviously going to shake society up. You know, you suddenly double the lifespan of everybody. Doubling the lifespan is not such a big deal, but of course, if you really begin to increase the lifespan, if you increase your lifespan to 8,000 years, I think, which is a long time. Of course, can you imagine going to the dentist for 8,000 years? No. But you wouldn't go. You wouldn't go to the local supermarket if you lived for 8,000 years, because at 8,000 years, it turns out that the chance that you'll get killed in an automobile accident are essentially 100%.
+I think that's very possible. I mean, if you look at the sorts of things that are going to happen to us in you know the next 20, 30, 40, 50 years, there are three things that strike me. I think one of your guests, Michio Kaku, has you know written books on this by talking to a lot of people about what they think is going to happen in the next 100 years, but three things strike me. One is, of course, we're finally understanding biology, and you know the immediate consequence of that will be to cure a lot of disease, but also to encourage us to have designer babies and you know other things like that. But that's obviously going to shake society up. You know, you suddenly double the lifespan of everybody. Doubling the lifespan is not such a big deal, but of course, if you really begin to increase the lifespan, if you increase your lifespan to 8,000 years, I think, which is a long time. Of course, can you imagine going to the dentist for 8,000 years?
+
+[01:11:52] Art Bell:  
+No.
+
+[01:11:54] Seth Shostak:  
+But you wouldn't go. You wouldn't go to the local supermarket if you lived for 8,000 years, because at 8,000 years, it turns out that the chance that you'll get killed in an automobile accident are essentially 100%.
 
 [01:12:04] Art Bell:  
 Yeah, I suppose.

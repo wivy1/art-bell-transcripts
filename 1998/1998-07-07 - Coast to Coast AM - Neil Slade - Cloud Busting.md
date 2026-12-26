@@ -1007,7 +1007,13 @@ Mm-hmm.
 Well, anyway, so I haven't looked at a lot of brains, but I sort of understand what we're doing.
 
 [00:54:32] Neil Slade:  
-We think of the wrinkly part, right? Yeah. See the big thing, and then we kind of see the stem sticking out at the bottom, right?
+We think of the wrinkly part, right?
+
+[00:54:34] Art Bell:  
+Yeah. Yeah.
+
+[00:54:34] Neil Slade:  
+And we see this big thing, and then we kind of see the stem sticking out at the bottom, right?
 
 [00:54:38] Art Bell:  
 Oh yeah.
@@ -1217,7 +1223,13 @@ He even said he talked about the God part of the brain, and he said when we are 
 You're exactly correct.
 
 [01:12:05] Neil Slade:  
-So, right, and he says this is how we survive this. What is obviously fear of death that we face all the time. We compute, we counteract this mortal terror with the thought of God. So we can actually see in this photo some sort of energy coming out of your brain when you made that connection with the God part of your brain. And you know, I mean, it's you don't have to say well God is this thing sitting up at this throne. Maybe for you it was just a the universal energy system, or just a sense that there is something out there that can counterattack. But it was a release. You see how the energy was released and clicked forward for that moment. And you know, I looked at this too, and I thought, well, you know, Art was smoking, and some smoke went up. But you know, if you think about it, if you've ever seen wind tunnel experiments, the wind is blowing, and you can't see the wind, right? Right. And then they put some smoke, and the smoke shows the current of the wind.
+So, right, and he says this is how we survive this. What is obviously fear of death that we face all the time. We compute, we counteract this mortal terror with the thought of God. So we can actually see in this photo some sort of energy coming out of your brain when you made that connection with the God part of your brain. And you know, I mean, it's you don't have to say well God is this thing sitting up at this throne. Maybe for you it was just a the universal energy system, or just a sense that there is something out there that can counterattack. But it was a release. You see how the energy was released and clicked forward for that moment. And you know, I looked at this too, and I thought, well, you know, Art was smoking, and some smoke went up. But you know, if you think about it, if you've ever seen wind tunnel experiments, the wind is blowing, and you can't see the wind, right?
+
+[01:13:12] Art Bell:  
+Right.
+
+[01:13:12] Neil Slade:  
+And then they put some smoke, and the smoke shows the current of the wind.
 
 [01:13:15] Art Bell:  
 That's correct.

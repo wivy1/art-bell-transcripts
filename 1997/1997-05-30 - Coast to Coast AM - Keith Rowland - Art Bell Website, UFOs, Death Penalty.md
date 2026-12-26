@@ -527,7 +527,13 @@ Yeah. Well, you know, we could do that. Make the It would be, when we were doing
 Mm-hmm.
 
 [00:36:28] Art Bell:  
-It was horrible. I mean horrible. All of this has to be programmed by computer. Now, could we do it? Yes. Probably. Would it cause havoc? Would it cause havoc? Yes, probably.
+It was horrible. I mean horrible. All of this has to be programmed by computer. Now, could we do it? Yes. Probably. Would it cause havoc?
+
+[00:36:41] Caller 9 (Tweety):  
+I think it would expand your...
+
+[00:36:43] Art Bell:  
+Would it cause havoc? Yes, probably.
 
 [00:36:47] Caller 9 (Tweety):  
 Yeah, I think it would expand your listening area on the east coast and make it a lot easier for the people on the east coast of the country to get into you.
@@ -902,10 +908,10 @@ Hi, Art and Keith. I just wanted to say that I visit the website almost every da
 Boy, they really did. I mean, it's just amazing how good Web TV is. All right. Well, thank you very much, and I appreciate the call. East of the Rockies, you're on the air with Keith Rowland. Hi.
 
 [01:12:04] Caller 13:  
-Hi.
+Hi. How are you doing?
 
 [01:12:04] Art Bell:  
-How are you doing? Okay. Where are you, sir?
+Okay. Where are you, sir?
 
 [01:12:06] Caller 13:  
 I'm calling from Hyattsville, Maryland.
@@ -1652,7 +1658,19 @@ I'm wondering what you saw in the sky. Wasn't that new fighter that they're test
 No, no, it is not the new fighter they're testing out. What I saw in the sky was a saucer. I might add, the first saucer I have ever seen in my life, with my own eyes. I mean, we've got photographs. Web page is a replete with lots of saucer photographs, but I had never seen one. What my wife and I saw days ago now, without question, was your basic saucer, and it was glowing like. How would I do? Like a miniature sun, almost. No, it was not a flare. It then it remained stationary and then, took off to the south and mostly up in altitude, like a bandit. I mean that sucker moved, so it was indeed not a flare. West of the Rockies, you're on the air. Hi.
 
 [01:47:43] Caller 33 (Uncle Leo):  
-Hi, Uncle Art. There we go. Get the radio real fast. Thank you. This is Uncle Leo from KABC Land. Well, hi. Am I lucky to get through?
+Hi, Uncle Art. There we go. Get the radio real fast.
+
+[01:47:47] Art Bell:  
+Thank you.
+
+[01:47:48] Caller 33 (Uncle Leo):  
+This is Uncle Leo from KABC Land.
+
+[01:47:50] Art Bell:  
+Well, hi.
+
+[01:47:51] Caller 33 (Uncle Leo):  
+Boy, am I lucky to get through?
 
 [01:47:53] Art Bell:  
 Yes, sir.
@@ -1664,7 +1682,13 @@ Yeah. How are you doing tonight?
 Fine.
 
 [01:47:55] Caller 33 (Uncle Leo):  
-I know you get tired of hearing that question, but anyway, a couple of questions and then one. Comment I would have that you might be able to help me out on, okay? Okay. First thing I spoke to you about, oh, I guess it's about three months ago regarding the one-hour delay in the Los Angeles area for KABC. You know, they don't put your show on until midnight.
+I know you get tired of hearing that question, but anyway, a couple of questions and then one comment I would have that you might be able to help me out on, okay?
+
+[01:48:06] Art Bell:  
+Okay.
+
+[01:48:06] Caller 33 (Uncle Leo):  
+First thing I spoke to you about, oh, I guess it's about three months ago regarding the one-hour delay in the Los Angeles area for KABC. You know, they don't put your show on until midnight.
 
 [01:48:18] Art Bell:  
 Oh, right.
@@ -2120,16 +2144,40 @@ Yes. Yeah. Is really Art Bell? All right. Hello. Hello.
 Are you going to actually do something, or are you just going to listen to radio and keep saying hello? Is this really Art Bell?
 
 [02:10:51] Caller 43:  
-I'm sorry. I wanted to talk to you about. Oh, you know all the new technology about like about the clean energy and water engines and all that. Water engines. Remember you were talking about? I forget. One of your guests said that they had like technology that the government doesn't want to use and stuff.
+I'm sorry. I wanted to talk to you about. Oh, you know all the new technology about like about the clean energy and water engines and all that?
+
+[02:11:04] Art Bell:  
+Water engines.
+
+[02:11:05] Caller 43:  
+Remember you were talking about? I forget. One of your guests said that they had like technology that the government doesn't want to use and stuff. Hello?
 
 [02:11:18] Art Bell:  
-Hello. Yeah, hello. Do you remember? Vaguely, we've talked about all kinds of things like that. Yeah. What's the point?
+Yeah, hello.
+
+[02:11:19] Caller 43:  
+Do you remember?
+
+[02:11:21] Art Bell:  
+Vaguely, we've talked about all kinds of things like that. Yeah. What's the point?
 
 [02:11:25] Caller 43:  
 Yeah. With all the new technology, I was thinking like maybe we could use them in the like in the Indian reservations, like have like a new like a clean world, kind of.
 
 [02:11:46] Art Bell:  
-That it? Yeah. Have a good morning. Ah. Ah. Well, it is Saturday morning. East of the Rockies, you're on the air. Hello.
+That it?
+
+[02:11:47] Caller 43:  
+Yeah.
+
+[02:11:48] Art Bell:  
+Have a good morning.
+
+[02:11:49] Caller 43:  
+Ah.
+
+[02:11:52] Art Bell:  
+Ah. Well, it is Saturday morning. East of the Rockies, you're on the air. Hello.
 
 [02:11:59] Caller 44 (Troy):  
 Hi, this is Troy from San Antonio, Texas, and I was just wondering.
@@ -2150,7 +2198,13 @@ Okay. All right, it's off.
 Okay. All right.
 
 [02:12:12] Caller 44 (Troy):  
-Here in San Antonio, Texas, we had a reporter that supposedly went to Houston and recorded a two-mile-length UFO. Really? Yeah. And I called up the station, but I didn't get through. And then I called up the airports around the area, and they said they didn't hear nothing about it, or they had no word on what was going on.
+Here in San Antonio, Texas, we had a reporter that supposedly went to Houston and recorded a two-mile-length UFO.
+
+[02:12:22] Art Bell:  
+Really?
+
+[02:12:23] Caller 44 (Troy):  
+Yeah. And I called up the station, but I didn't get through. And then I called up the airports around the area, and they said they didn't hear nothing about it, or they had no word on what was going on.
 
 [02:12:36] Art Bell:  
 Well, it's the usual cover-up.
@@ -2819,7 +2873,19 @@ It isn't. You mean it's not the same as a life for a life?
 No, because there's no death involved. When you take an eye, you just rip out an eye or take off an arm, and that is punishment because there's a loss here involved.
 
 [02:51:07] Art Bell:  
-You don't think that the Bible intended that intended it to mean justice? Is life for life? Yes. No. You see, that's where we differ.
+You don't think that the Bible intended that intended it to mean justice is...
+
+[02:51:15] Caller 60 (Abe):  
+A life for life?
+
+[02:51:16] Art Bell:  
+Yes.
+
+[02:51:16] Caller 60 (Abe):  
+No.
+
+[02:51:17] Art Bell:  
+You see, that's where we differ.
 
 [02:51:19] Caller 60 (Abe):  
 Okay.

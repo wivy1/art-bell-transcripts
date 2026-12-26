@@ -467,7 +467,13 @@ Well, I'm an optimist. There, I think that just like the frog that's in a frying
 Yeah, but I don't get it. I'm just a little frog, and I don't see how I get out of this pan. I mean, we're all like in the same pan, aren't we?
 
 [00:50:05] Michio Kaku:  
-Yeah. Well, no. There's a little glimmer of hope. I mean, take a look at the automobile industry, for example. Right? Yes. Ford going bankrupt. No one is crying a tear because everyone believes deep down in their soul that they deserve it. They ignored all these warnings, and now foreign cars are coming out with hybrids. Honda is just coming out with a fuel cell car. I mean, that was considered science fiction just a few years ago-science fiction-and already they're marketing it on TV now.
+Yeah. Well, no. There's a little glimmer of hope. I mean, take a look at the automobile industry, for example. Right?
+
+[00:50:12] Art Bell:  
+Yes.
+
+[00:50:12] Michio Kaku:  
+General Motors and Ford going bankrupt. No one is crying a tear because everyone believes deep down in their soul that they deserve it. They ignored all these warnings, and now foreign cars are coming out with hybrids. Honda is just coming out with a fuel cell car. I mean, that was considered science fiction just a few years ago-science fiction-and already they're marketing it on TV now.
 
 [00:50:36] Art Bell:  
 Yeah, I don't get it, Professor. I mean, if you go back to the '70s, we had the oil shortage. I was part of that, where we all stood in lines, you know, waiting for gas, and was horrible. Fistfights broke out. It was you know disruptive.

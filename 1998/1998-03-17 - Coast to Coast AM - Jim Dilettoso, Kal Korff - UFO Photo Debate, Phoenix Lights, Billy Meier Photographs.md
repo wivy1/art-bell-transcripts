@@ -2141,7 +2141,13 @@ Now, Jim,
 Amplify them per your own intention.
 
 [02:32:13] Kal Korff:  
-No, let me read to you a report you wrote, okay? Yes. First off, what year did you quit working for NASA?
+No, let me read to you a report you wrote, okay?
+
+[02:32:16] Jim Dilettoso:  
+Yes.
+
+[02:32:16] Kal Korff:  
+First off, what year did you quit working for NASA?
 
 [02:32:20] Jim Dilettoso:  
 In the late eighties.
