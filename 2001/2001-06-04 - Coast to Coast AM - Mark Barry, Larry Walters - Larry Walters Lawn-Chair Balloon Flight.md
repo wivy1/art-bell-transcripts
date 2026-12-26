@@ -489,25 +489,25 @@ We can only see your balloons, but maybe when you get over, you're going to go i
 Carol, I'm almost 6,000 feet. Over. I can't see much of anything except for a lot of houses. Over.
 
 [00:27:52] Carol Van Deusen (recording):  
-When you look down at houses now, you're looking at our house, you're looking at my house right now. Over. Can you hear me? Your whole house? That's it now. Over. Larry, can you hear me? Are you enjoying it? Over.
+When you look down at houses now, you're looking at our house, you're looking at my house right now. Over. Can you hear me? You're over our house. That's it now. Over. Larry, can you hear me? Are you enjoying it? Over. Larry, can you hear me? Over.
 
-[00:28:12] Larry Walters (recording):  
-Yeah, I can hear you. Over. Now Carol, let's switch to channel 14. Over.
+[00:28:16] Larry Walters (recording):  
+Now Carol, let's switch to channel 14. Over.
 
 [00:28:23] Carol Van Deusen (recording):  
 Alrighty.
 
 [00:28:25] Unknown Speaker 1 (recording):  
-KLW 91602, this is Santiago REACT, KBW 8882, unit 66, sir, have you identified your location? Unit six six sir, you identify your location at this time.
+KLW 91602, this is Santiago REACT, KBW 8882, unit 66. Sir, have you identified your location at this time?
 
 [00:28:35] Larry Walters (recording):  
-Ah, I can from my altitude, which is approximately 13,000 feet, I'm over an airport. I think it's Long Beach Airport. Over, they should have me on radar. Over.
+Ah, I can. From my altitude, which is approx- uh, 13,000 feet, I'm over an airport. I think it's Long Beach Airport. Over, they should have me on radar. Over.
 
 [00:28:47] Unknown Speaker 1 (recording):  
-Roger. What kind of assistance can I obtain for you? This location isn't equipped with VHF and also landline radio. Call.
+Roger. What kind of assistance can I obtain for you, sir? This station is equipped with VHF and also landline, ra- uh, telephone.
 
 [00:28:58] Larry Walters (recording):  
-Ah, I'm down into a gradual descent, and we're on the descent. I don't know, and I can see a few. I believe I see the interchange of the. I can see the ports of Los Angeles. I can see a freeway, which is probably a four or five. So that would make it to Long Beach Freeway. I mean, the Long Beach Airport. Hold on.
+Ah, I'm going into a gradual descent, and where I'm to descend, I don't know. And I can see a free- I believe I see the interchange of the - I can see the ports of Los Angeles. I can see a freeway, which is probably the 405. So that would make it the Long Beach Freeway. I mean, the Long Beach Airport. Over.
 
 [00:29:27] Unknown Speaker 1 (recording):  
 KLW-91602, say again your point of departure.

@@ -492,22 +492,22 @@ Carol, I'm almost 6,000 feet. Over. I can't see much of anything except for a lo
 When you look down at the houses now, you're looking at our house. You're looking at my house right now. Over. Can you hear me? You're over our house, [unclear] now. Over. Larry, can you hear me? Are you enjoying it? Over. Larry, can you hear me? Over.
 
 [00:32:14] Larry Walters (recording):  
-Now, Carol, switch to channel 14. Over.
+Now, Carol, let's switch to channel 14. Over.
 
 [00:32:22] Carol Van Deusen (recording):  
 All righty.
 
 [00:32:25] Unknown Speaker 1 (recording):  
-KLW-91602, this is Santiago REACT, KBW-8882, Unit 66. Sir, can you identify your location at this time?
+KLW-91602, this is Santiago REACT, KBW-8882, Unit 66. Sir, have you identified your location at this time?
 
 [00:32:35] Larry Walters (recording):  
-Uh, I can. From my altitude, which is approximately 13,000 feet, I'm over an airport. I think it's Long Beach Airport. Over. They should have me on radar. Over.
+Uh, I can. From my altitude, which is approx- uh, 13,000 feet, I'm over an airport. I think it's Long Beach Airport. Over. They should have me on radar. Over.
 
 [00:32:47] Unknown Speaker 1 (recording):  
 Roger. What kind of assistance can I obtain for you, sir? This station is equipped with VHF and also landline, ra- uh, telephone.
 
 [00:32:58] Larry Walters (recording):  
-Uh, I'm going into a gradual descent, and where I'll be on the descent, I don't know. And I can see a freeway. I believe I see the interchange of the - I can see the ports of Los Angeles. I can see a freeway, which is probably the 405, so that would make it the Long Beach Freeway. I mean the Long Beach Airport. Over.
+Uh, I'm going into a gradual descent, and where I'm to descend, I don't know. And I can see a free- I believe I see the interchange of the - I can see the ports of Los Angeles. I can see a freeway, which is probably the 405, so that would make it the Long Beach Freeway. I mean the Long Beach Airport. Over.
 
 [00:33:28] Unknown Speaker 1 (recording):  
 KLW-91602, say again your point of departure.
