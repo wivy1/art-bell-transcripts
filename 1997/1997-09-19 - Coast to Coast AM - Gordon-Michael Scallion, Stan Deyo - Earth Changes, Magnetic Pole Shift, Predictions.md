@@ -686,7 +686,7 @@ Began in 1979. Living in Florida, actually at that time I was living on a sailbo
 This was a very important business presentation for you. You were up talking to a bunch of.
 
 [00:46:56] Gordon-Michael Scallion:  
-There were educators who were about to purchase about a quarter of a million dollar video system for the school system of Florida.
+There were educators who were about to purchase about a $250,000 video system for the school system of Florida.
 
 [00:47:08] Art Bell:  
 And you were presenting that that whole system to them.

@@ -683,7 +683,7 @@ I find it hard to believe that anybody could push that button.
 Oh, you don't know. You don't know the safety range officer, people.
 
 [00:51:37] Art Bell:  
-Well, maybe, maybe, yeah, yeah, fine. With a rocket even carrying a billion-dollar satellite,
+Well, maybe, maybe, yeah, yeah, fine. With a rocket even carrying a $1 billion satellite,
 
 [00:51:43] David Adair:  
 Right?

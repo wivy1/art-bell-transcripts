@@ -1526,7 +1526,7 @@ Yeah, and my personal suspicion is that yeah, there's something real going on th
 Really? So you guys are starving out there?
 
 [02:22:46] Charles T. Tart:  
-Yeah, literally. I mean, you know, there's maybe a dozen, two dozen people working at something like full-time parapsychology. I mean, so as I said, we ought to cure cancer. Let's get a couple of dozen people working on it. Give them half a million dollars a year. You'd laugh. Real science costs enormously more than that, but the money isn't there, and of course there is so much resistance to doing the research in the first place. Part of the fear we have-we don't want people to find out things.
+Yeah, literally. I mean, you know, there's maybe a dozen, two dozen people working at something like full-time parapsychology. I mean, so as I said, we ought to cure cancer. Let's get a couple of dozen people working on it. Give them $500,000 a year. You'd laugh. Real science costs enormously more than that, but the money isn't there, and of course there is so much resistance to doing the research in the first place. Part of the fear we have-we don't want people to find out things.
 
 [02:23:11] Art Bell:  
 Yep.

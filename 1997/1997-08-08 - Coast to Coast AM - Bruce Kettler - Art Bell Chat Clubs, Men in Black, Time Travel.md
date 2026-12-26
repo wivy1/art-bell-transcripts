@@ -1530,7 +1530,7 @@ All right. How much difference in function is there between one that you would g
 Well, it has to do with intricacy, and it has to do with the method of operation. In the cyclical process technology realm, I have developed over 30 different devices that allow a person through mind over matter to achieve the passage of time.
 
 [01:15:45] Art Bell:  
-All right. Well, here's the thing. I have always worried about this with time travel, and that is that if you were to go way back into the past or way up into the future, there is no guarantee that you would not materialize inside something like a mountain or where a building once was or in the middle of a building. God help you or something awful like that. And it seems to me that a free device is more likely to scatter you in that fashion. And for a hundred bucks, it's worth making sure that you know land in a relatively safe place.
+All right. Well, here's the thing. I have always worried about this with time travel, and that is that if you were to go way back into the past or way up into the future, there is no guarantee that you would not materialize inside something like a mountain or where a building once was or in the middle of a building. God help you or something awful like that. And it seems to me that a free device is more likely to scatter you in that fashion. And for 100 bucks, it's worth making sure that you know land in a relatively safe place.
 
 [01:16:20] Caller 9:  
 Well, let me say it's not so much the physical displacement that that is is okay if I'm utilizing one of my devices and I choose to slip into a dimension that is not the same as the one that we physically occupy, made up by material atoms and whatnot.
@@ -2861,7 +2861,7 @@ From death’s door back to Las Vegas,
 and I've been looking for the guy and his fidgets ever since. I would love to get my hands on him.
 
 [02:12:43] Art Bell:  
-All right, I bet you would. I appreciate your story. Never in a million years would I have the expectation that that serious fidget call. A fidget is a time device, very simple one, which ranges in price from free to a hundred dollars. He said that I would get calls, and as you have heard, we have had how many calls now? He also said he was going to send me a fidget. East of the Rockies, you're on the air. Hi.
+All right, I bet you would. I appreciate your story. Never in a million years would I have the expectation that that serious fidget call. A fidget is a time device, very simple one, which ranges in price from free to $100. He said that I would get calls, and as you have heard, we have had how many calls now? He also said he was going to send me a fidget. East of the Rockies, you're on the air. Hi.
 
 [02:13:29] Caller 21:  
 Hello, Art. How are you doing tonight?

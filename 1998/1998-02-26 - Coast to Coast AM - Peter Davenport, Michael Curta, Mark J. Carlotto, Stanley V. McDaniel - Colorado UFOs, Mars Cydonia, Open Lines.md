@@ -3092,7 +3092,7 @@ Okay.
 the colony that would eventually come up.
 
 [03:15:29] Art Bell:  
-All right, all right. Well, I appreciate the call, and I'll check into it. Can you imagine, though, getting on a suppose you had a million dollar Mars trip? Would you get on a million dollar Mars rocket? Remember, 18 months, food, water, oxygen, exercise. Faster, better, cheaper. Is one thing, but that's really pushing it. Wildcard line, you're on the air.
+All right, all right. Well, I appreciate the call, and I'll check into it. Can you imagine, though, getting on a suppose you had a $1 million Mars trip? Would you get on a $1 million Mars rocket? Remember, 18 months, food, water, oxygen, exercise. Faster, better, cheaper. Is one thing, but that's really pushing it. Wildcard line, you're on the air.
 
 [03:15:56] Caller 23:  
 Yes. Hello.

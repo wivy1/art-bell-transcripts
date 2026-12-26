@@ -127,7 +127,7 @@ But on the other hand...
 Or you could have said I am.
 
 [00:12:44] Marcus Hutter:  
-So, my first PhD student worked on this theory of universal AI, which I've developed early this century, and then he co-founded with two other people the company called DeepMind, working both on neural network approach and the universal AI approach. And just last year, this company has been bought by half a billion dollars by Google. So there's also interest, and all my former PhD students and other students get absorbed by Google DeepMind, and they're working there now. So there's also interest in let's call it my approach to AI, and there are, of course, many other approaches to AI.
+So, my first PhD student worked on this theory of universal AI, which I've developed early this century, and then he co-founded with two other people the company called DeepMind, working both on neural network approach and the universal AI approach. And just last year, this company has been bought by $500 million by Google. So there's also interest, and all my former PhD students and other students get absorbed by Google DeepMind, and they're working there now. So there's also interest in let's call it my approach to AI, and there are, of course, many other approaches to AI.
 
 [00:13:23] Art Bell:  
 All right, here's a question for you: Google itself, Professor, is absolutely amazing. Now, it's obviously not AI as in self-awareness or anything, but it's the amount of information that Google has. Some people wonder if that will not eventually just the massive amount of information and processing power eventually lead to some kind of AI. Is that something to think about?

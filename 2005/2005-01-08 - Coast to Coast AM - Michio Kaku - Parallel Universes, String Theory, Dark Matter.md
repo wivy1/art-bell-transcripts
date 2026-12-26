@@ -1922,13 +1922,13 @@ No.
 No.
 
 [02:46:43] Michio Kaku:  
-I think that Hubble is a billion-dollar spacecraft that has done a lion's share of work. It has not even passed its peak yet in terms of what it could discover, and why throw away a perfectly good instrument which has given us gorgeous photographs of black holes and supernovas?
+I think that Hubble is a $1 billion spacecraft that has done a lion's share of work. It has not even passed its peak yet in terms of what it could discover, and why throw away a perfectly good instrument which has given us gorgeous photographs of black holes and supernovas?
 
 [02:47:01] Art Bell:  
 Oh, it has.
 
 [02:47:02] Michio Kaku:  
-And planets and stars. So I definitely think that we should save the Hubble Space Telescope. Otherwise, it's a billion-dollar waste.
+And planets and stars. So I definitely think that we should save the Hubble Space Telescope. Otherwise, it's a $1 billion waste.
 
 [02:47:10] Art Bell:  
 Ah, it's a lot of money. West of the Rockies, you're on the air with Dr. Kaku.

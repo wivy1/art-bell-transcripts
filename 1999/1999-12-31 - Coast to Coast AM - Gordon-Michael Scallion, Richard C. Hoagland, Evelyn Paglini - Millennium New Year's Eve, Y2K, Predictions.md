@@ -3902,13 +3902,13 @@ It's here, everybody. Year 2000 has arrived. How do you feel? Do you feel any di
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [04:29:19] Art Bell:  
-You know, it occurs to me that I've got all these oldies, and I think I've got $100 for anybody who can name every single oldie on any one of my CDs. For example, the CD I've got right here, and this gives you a lead because it's on right now. But anybody who who wants to call and thinks they want to take the hundred dollar challenge, I can afford a hundred bucks for just naming every song when I play a few bars of it. Now, you miss one, that's it. I'll let a couple of people try that. I'll put a put a hundred dollar bill at risk. If you think you're really good, and I mean you'd have to be really good, you let me know, and I'll let you take the Art Bell Year Two Thousand Hundred Dollar Challenge. To make this commercial more believable.
+You know, it occurs to me that I've got all these oldies, and I think I've got $100 for anybody who can name every single oldie on any one of my CDs. For example, the CD I've got right here, and this gives you a lead because it's on right now. But anybody who who wants to call and thinks they want to take the hundred dollar challenge, I can afford 100 bucks for just naming every song when I play a few bars of it. Now, you miss one, that's it. I'll let a couple of people try that. I'll put a put a $100 bill at risk. If you think you're really good, and I mean you'd have to be really good, you let me know, and I'll let you take the Art Bell Year Two Thousand Hundred Dollar Challenge. To make this commercial more believable.
 
 [04:30:22] Art Bell:  
 Well, I'm
 
 [04:30:27] Art Bell:  
-Very sorry to be reporting a fatality in Las Vegas. It seems a young man fell off a light pole and died instantly. I'm told in Las Vegas just over the hill. And I guess there's going to be some of that sort of thing going on. There have been some arrested and so forth and so But that's kind of a yearly event in Las Vegas. Usually people don't die who fall off light poles. But it depends, I suppose, on how you land. So that's very sad. Yeah, that's it. Anybody can do this. And name every every song on any given CD, and I have selected one here. You've already got one of the songs on it. If you can name the others, I will send you a personal check, an Art Bell, a Motabelle personal checking account check for a hundred dollars. Do I feel safe? I hear my wife laughing in the other room. It was either a laugh or a scream. I can't tell which. What? You think anybody could do that? I don't. That's what I think too. Money's safe. First-time caller line, you're on the air. Hi.
+Very sorry to be reporting a fatality in Las Vegas. It seems a young man fell off a light pole and died instantly. I'm told in Las Vegas just over the hill. And I guess there's going to be some of that sort of thing going on. There have been some arrested and so forth and so But that's kind of a yearly event in Las Vegas. Usually people don't die who fall off light poles. But it depends, I suppose, on how you land. So that's very sad. Yeah, that's it. Anybody can do this. And name every every song on any given CD, and I have selected one here. You've already got one of the songs on it. If you can name the others, I will send you a personal check, an Art Bell, a Motabelle personal checking account check for $100. Do I feel safe? I hear my wife laughing in the other room. It was either a laugh or a scream. I can't tell which. What? You think anybody could do that? I don't. That's what I think too. Money's safe. First-time caller line, you're on the air. Hi.
 
 [04:31:31] Caller 31 (Jessica):  
 Hello.
@@ -6182,7 +6182,7 @@ Hi.
 Hi, the impeccable Art Bell. How are you, sir?
 
 [06:00:02] Art Bell:  
-I'm reasonably well for a guy who just blew a hundred bucks.
+I'm reasonably well for a guy who just blew 100 bucks.
 
 [06:00:06] Caller 51 (Chris):  
 Yeah, I heard about that. It's too bad. Sorry, this is Chris from Peoria, Illinois.
