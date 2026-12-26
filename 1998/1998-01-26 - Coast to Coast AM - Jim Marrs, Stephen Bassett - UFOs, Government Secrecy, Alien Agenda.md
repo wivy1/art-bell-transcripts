@@ -1337,37 +1337,100 @@ All right, I want to bring something else up. Just briefly touch on it. An awful
 Well, you know, the problem there is you get off into paranoidsville because you know how do you know? I mean, people do get cancer, so it's you talk about your ultimate plausible deniability there, and yet it does seem you know to kind of go over the edge, and of course, again, going back to my experience with the Kennedy assassination, you can argue over how many people you know died mysteriously and in strange circumstances, but the fact that many did is incontrovertible. So you it can happen, but gosh, I don't know.
 
 [02:30:47] Art Bell:  
-Thinking of Congressman Schiff, of course. Oh yeah, Shari Adamiak, Steven Greer, yeah, and so forth.
+Thinking of Congressman Schiff, of course.
+
+[02:30:50] Jim Marrs:  
+Oh yeah.
+
+[02:30:50] Art Bell:  
+Shari Adamiak,
+
+[02:30:51] Jim Marrs:  
+Yeah.
+
+[02:30:52] Art Bell:  
+Steven Greer,
+
+[02:30:52] Jim Marrs:  
+Yeah. Yeah.
+
+[02:30:53] Art Bell:  
+and so forth. Strange stuff.
 
 [02:30:54] Jim Marrs:  
-Strange stuff. It's spooky deal. Let me add a thought to you here, Art. You know we were talking about how that you mentioned the Brookings report, which of course you know predicted that if there if it was announced that there was contact or that there was another advanced intelligent species that that our society would just fall into anarchy and chaos. That's right. That's what they fear. Here's an idle thought. What if it's the exact reverse? You know when disaster strikes communities when there's a tornado or a hurricane or a flood, the people, you know, the best side of human nature comes out, and they band together and they start working with each other and they start working towards common purposes and goals. Correct. What if that's what they really fear, and that's why they want to keep it secret? They're afraid that we might realize that there's other stuff going on. Maybe we forget our petty differences and start working together and figuring out what's really going on.
+It's spooky deal. Let me add a thought to you here, Art. You know we were talking about how that you mentioned the Brookings report, which of course you know predicted that if there if it was announced that there was contact or that there was another advanced intelligent species that that our society would just fall into anarchy and chaos.
+
+[02:31:18] Art Bell:  
+That's right.
+
+[02:31:18] Jim Marrs:  
+That's what they fear. Here's an idle thought. What if it's the exact reverse? You know when disaster strikes communities when there's a tornado or a hurricane or a flood, the people, you know, the best side of human nature comes out, and they band together and they start working with each other and they start working towards common purposes and goals.
+
+[02:31:41] Art Bell:  
+Correct.
+
+[02:31:41] Jim Marrs:  
+What if that's what they really fear, and that's why they want to keep it secret? They're afraid that we might realize that there's other stuff going on. Maybe we forget our petty differences and start working together and figuring out what's really going on.
 
 [02:31:56] Art Bell:  
-You know, Ronald Reagan said that a number of times. If there was a common enemy, yeah, he sure did. Wildcard line, you're on the air with Jim Marrs. Hi.
+You know, Ronald Reagan said that a number of times.
+
+[02:31:59] Jim Marrs:  
+He-
+
+[02:32:00] Art Bell:  
+If there was a common enemy,
+
+[02:32:00] Jim Marrs:  
+he did, didn't he?
+
+[02:32:01] Art Bell:  
+Yeah, he sure did. Wildcard line, you're on the air with Jim Marrs. Hi.
 
 [02:32:06] Caller 22:  
-Hello, Art. How are you?
+Hello, Art, and hello, Jim.
 
-[02:32:08] Art Bell:  
+[02:32:08] Jim Marrs:  
 Howdy.
 
 [02:32:10] Caller 22:  
-I want to report that, like Art, I saw a triangular craft, but it was way back in October of 1980 in Central Georgia, and I almost did not see this thing. And out of the corner of my eye, and then I thought it was like a piece of trash. It had been raining and misty, and it was like less than 100 feet from the ground, absolutely silent. And then maybe a few hundred yards later, it just made a maneuver. It just tilted up, straight up, and like spin on a dime. And I saw it lit up at that point in a triangular shape.
+I want to report that, like Art, I saw a triangular craft, but it was way back in October of 1980 in Central Georgia, and I almost did not see this thing. And out of the corner of my eye, and then I thought it was like a piece of trash. It had been raining and misty, and it was like less than 100 feet from the ground, absolutely silent. And then maybe a few hundred yards later, it just made a maneuver. It just tilted up, straight up, and like spin on a dime. And I saw it lit up at that point in a triangular shape. And-
 
-[02:32:50] Art Bell:  
-And how big was this thing?
+[02:32:50] Jim Marrs:  
+How big was this thing?
 
 [02:32:52] Caller 22:  
-This thing was I would say 150 feet across. Mm-hmm.
+This thing was I would say 150 feet across.
+
+[02:32:57] Art Bell:  
+Mm-hmm.
+
+[02:32:57] Caller 22:  
+And-
+
+[02:32:57] Jim Marrs:  
+Hmm.
 
 [02:32:59] Art Bell:  
-And very much like what I saw.
+Very much like what I saw.
 
 [02:33:00] Caller 22:  
-But I've heard Art describe his, and they seem to go and just go over and just keep going. But this thing tilted up, you know. And I've heard the description of lighter than air, but I've never seen a lighter-than-air craft. You know, just it was more like anti gravity.
+But I've heard Art describe his, and they seem to go and just go over and just keep going. But this thing tilted up, you know. And I've heard the description of lighter than air, but I've never seen a lighter-than-air craft. You know, just
+
+[02:33:16] Jim Marrs:  
+Right.
+
+[02:33:16] Caller 22:  
+it was more like anti gravity.
 
 [02:33:19] Jim Marrs:  
-And this was about 1980, right? Art, when did you see yours?
+And this was about 1980, huh?
+
+[02:33:20] Caller 22:  
+Right.
+
+[02:33:20] Jim Marrs:  
+Art, when did you see yours?
 
 [02:33:22] Art Bell:  
 Mine was about four years ago, and I wouldn't say it was a lighter-than-air craft. I think it was a very solid craft, and I think that it was defying gravity. There's no question about that. I it floated directly above me, and it was about 150 feet from one point of the triangle to another, and it just floated directly above us and kept on going out across the valley.

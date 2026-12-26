@@ -1177,6 +1177,9 @@ Well, he was very ambitious, and so he was made the head of the Bureau of Narcot
 [01:26:00] Caller 2:  
 Yeah, once it was created as a class one, there's no going back, as you know.
 
+[01:26:05] Sally Vander Veer:  
+Mm-hmm.
+
 [01:26:06] Art Bell:  
 Well, it'll take a congressional act, apparently, to send it back.
 

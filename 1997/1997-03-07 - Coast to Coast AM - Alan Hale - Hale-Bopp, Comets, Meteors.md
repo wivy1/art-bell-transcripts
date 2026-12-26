@@ -2422,7 +2422,7 @@ Hi, Art.
 Yes, sir.
 
 [02:34:07] Caller 18:  
-Oh, just a couple of weeks ago, got a gentleman on named David John Oates.
+Oh, just a couple of weeks ago, you had a gentleman on named David John Oates.
 
 [02:34:12] Art Bell:  
 Ah, yes.
@@ -2434,13 +2434,19 @@ About reverse speech.
 Yes. Uh huh.
 
 [02:34:16] Caller 18:  
-And when I thought, like my first thought last night listening to Major Dames was that, I think I'd really like to hear that what he had to say reversed.
+And when I thought, like my first thought last night listening to Major Ed Dames was that, I think I'd really like to hear that what he had to say reversed.
 
 [02:34:27] Art Bell:  
-Ah, so you want to hear reversals on Major Dames? Well, I am sure that David got that show, but to do the reversals and to go through, you know, like a four-hour show, for example, is going to take him some time. So we will, I'm sure, given time, get the reversals on Major Dames. Yeah, I think that that
+Ah, so you want to hear reversals on Major Dames? Well, I am sure that David got that show, but
 
-[02:34:48] Caller 18:  
-That very very well may prove to be interesting, to say the least.
+[02:34:35] Caller 18:  
+Mm-hmm.
+
+[02:34:35] Art Bell:  
+to do the reversals and to go through, you know, like a four-hour show, for example, is going to take him some time. So we will, I'm sure, given time, get the reversals on Major Dames.
+
+[02:34:47] Caller 18:  
+Yeah, I think that that that very very well may prove to be interesting, to say the least.
 
 [02:34:55] Art Bell:  
 Well, maybe you'd be surprised. I mean, maybe you're expecting reversals to show deception, right?
@@ -3357,13 +3363,22 @@ Yes.
 All right. What? What's a hybrid soul?
 
 [03:02:33] Caller 30:  
-Well, recently, less than a month ago, I was talking with someone, and they mentioned to me that ever since man started roaming the earth and started taking sentience, the souls would come into the beings of the people, but there were certain oversoul types that would choose specific people to come down to Earth to act as mediators and teachers for everyone else. Basically, people with a higher purpose, and they would actually join where you would have a normal human soul and one of these ascended master types.
+Well, recently, less than a month ago, I was talking with someone, and they mentioned to me that ever since man started roaming the earth and started taking sentience, the souls would come into the beings of the people, but there were certain oversoul types that would choose specific people to come down to Earth to act as mediators and teachers for everyone else. Basically, people with a higher purpose, and they would actually join where you would have a normal human soul and one of these other-
 
-[03:03:23] Art Bell:  
-Ascended master types. Yes. Uh huh.
+[03:03:20] Art Bell:  
+Ascended master types?
 
-[03:03:27] Caller 30:  
-And they would merge some of their soul or a soul with yours, hence a hybrid soul.
+[03:03:23] Caller 30:  
+Hmm?
+
+[03:03:24] Art Bell:  
+Ascended master types?
+
+[03:03:25] Caller 30:  
+Yes.
+
+[03:03:25] Art Bell:  
+Uh huh. And they would merge some of their soul or a soul with yours, hence a hybrid soul.
 
 [03:03:33] Caller 30:  
 Yes.

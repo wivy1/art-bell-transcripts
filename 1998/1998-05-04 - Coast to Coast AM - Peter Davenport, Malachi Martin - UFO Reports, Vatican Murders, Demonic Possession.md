@@ -848,10 +848,16 @@ Matthew Alper.
 Alper, A L P E R, and he wrote a book called "The God Part of the Brain," and it is his contention that mortal beings-we are here for seventy, eighty, ninety, a hundred years-not long-that in that our brain, in defense of the entire concept of death, the brain actually developed in its own defense what he calls the God part of the brain, which compels those who are very much afraid of death to believe in something, to believe in anything that that even when you go and you examine the tribes that have not been touched by humanity, if it isn't God, they do worship something, and it is his contention that that it is a natural part of evolution.
 
 [01:20:15] Malachi Martin:  
-Uh-huh. Uh-huh.
+Uh-huh. Uh-huh. Uh-huh.
 
 [01:20:15] Art Bell:  
-And I can so that's about the best I can do in explaining his position, but it was well articulated, and I would assume you would put it into the category you were just describing.
+And I can so that's about the best I can do in explaining his position, but it was
+
+[01:20:22] Malachi Martin:  
+Yes.
+
+[01:20:22] Art Bell:  
+well articulated, and I would assume you would put it into the category you were just describing.
 
 [01:20:27] Malachi Martin:  
 Yes. Anyway, I being a Roman Catholic, I firmly believe that without divine grace, which is not at all produced by anything human, by any endocrinological development, or by any neurological development in man, in a human being, but it's totally gratuitous from beyond the stars and beyond this visible cosmos, and straight from the heart of God to people He has said He loves so much that He sent His Son to be with them, to be one of them. I believe that is that's the Roman Catholic position on the whole point. And while there's no doubt about it that in if one adopts the theory of evolution to some degree, it's so rickety nowadays that one is inclined to sort of stand back from it, like a bag of bones that suddenly is collapsing. But really, between you and me and the Holy Ghost Spirit, but if in the evolutionary mentality, as a hypothesis, because it's only that, and still remains that, then I suppose we could talk about neurological and endocrinological developments from primitive man down to the present moment. But there is that chasm, Art, that chasm between me and the divinity, which is utterly unknowable and awesome, and I can never have it, and I desire it. I see its reflection in the beauty of this world, of beautiful people and beautiful things, but I can't have it of myself. I have no power. I must depend on this God bending down in the midnight of my human misery and saying, I lift you up to my level because I love you. That's the Christian message, and doubtless there have been evolutionary trends. Although sometimes I come from Ireland, you know, and sometimes I must say because I can being Irish, I can say the following: some of my some of the people I used to know in Ireland certainly seem to have missed out on evolution of the brain to a certain degree. But nobody else but an Irishman could say that about Ireland.

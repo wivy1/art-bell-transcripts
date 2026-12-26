@@ -2117,10 +2117,16 @@ They just couldn't get her heartbeat back.
 What was the cause of death?
 
 [03:25:39] Caller 17 (Misty):  
-That's just it. It never really came out. Mm-hmm.
+That's just it. It never really came out.
 
-[03:25:45] Art Bell:  
-I don't know too much about the effects of ecstasy. I don't really know much about that drug at all. I can't comment. I can't comment.
+[03:25:43] Art Bell:  
+Mm-hmm. I don't know too much about the effects of ecstasy. I don't really know much about that drug at all,
+
+[03:25:51] Caller 17 (Misty):  
+Yeah, I really don't either.
+
+[03:25:52] Art Bell:  
+so I can't comment. I can't comment.
 
 [03:25:54] Caller 17 (Misty):  
 I just wanted to ask those few questions and see what your thoughts were.

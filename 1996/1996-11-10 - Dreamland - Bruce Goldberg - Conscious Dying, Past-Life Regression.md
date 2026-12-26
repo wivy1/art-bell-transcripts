@@ -1118,10 +1118,16 @@ Yeah, I have, but I'm most of the time I'm at peace with it. Finally, with their
 I hope you don't feel guilty as a result of this.
 
 [01:05:43] Caller 4 (Maria):  
-Well, I did initially, but now I don't
+Well, I did initially,
+
+[01:05:45] Bruce Goldberg:  
+Okay, now-
+
+[01:05:46] Caller 4 (Maria):  
+but now I don't anymore.
 
 [01:05:46] Bruce Goldberg:  
-Anymore. Was there a time when the bereavement issues or the grief, if you will, was there a time when it just simply let up and stopped?
+Was there a time when the bereavement issues or the grief, if you will, was there a time when it just simply let up and stopped?
 
 [01:05:54] Caller 4 (Maria):  
 Yeah, they have. Mm-hmm.
@@ -1130,19 +1136,37 @@ Yeah, they have. Mm-hmm.
 I mean, was that like several months ago?
 
 [01:05:57] Caller 4 (Maria):  
-No, I would say about a month ago. All right,
+No, I would say about a month ago.
 
 [01:06:00] Bruce Goldberg:  
-When that happened, this is what I was discussing earlier. I don't know if you heard the beginning of the show.
+All right. When that happened, this is what I was discussing earlier.
+
+[01:06:03] Caller 4 (Maria):  
+Yeah.
+
+[01:06:03] Bruce Goldberg:  
+I don't know if you heard the beginning of the show.
 
 [01:06:03] Caller 4 (Maria):  
 No, I didn't.
 
 [01:06:04] Bruce Goldberg:  
-When your bereavement or grief really, basically for the most part, stops, your the souls of your parents enter the white light, and they will now be going on to what we call the soul plane to reincarnate. Right. So if you're concerned about them being a troubled spirit because they died, let's say, reasonably, traumatically in a car accident, their souls are now at peace now. Right.
+When your bereavement or grief really, basically for the most part, stops, your the souls of your parents enter the white light,
+
+[01:06:11] Caller 4 (Maria):  
+Okay.
+
+[01:06:11] Bruce Goldberg:  
+and they will now be going on to what we call the soul plane to reincarnate.
+
+[01:06:14] Caller 4 (Maria):  
+Right.
+
+[01:06:14] Bruce Goldberg:  
+So if you're concerned about them being a troubled spirit because they died, let's say, reasonably, traumatically in a car accident, their souls are now at peace now. And you can tell that-
 
 [01:06:22] Caller 4 (Maria):  
-No, that's why I'm comfortable with that.
+Right, but I know. That's why I'm comfortable with that.
 
 [01:06:24] Bruce Goldberg:  
 Pardon me?

@@ -707,10 +707,19 @@ Yeah, I know things that are going to happen before they happen.
 Mm-hmm.
 
 [00:50:50] Caller 3 (Barbara):  
-And I have dreams that sporadically come come true.
+And I have dreams that
+
+[00:50:52] Wendy Lockwood:  
+Okay.
+
+[00:50:53] Caller 3 (Barbara):  
+sporadically come come true.
 
 [00:50:55] Wendy Lockwood:  
-Okay, that's becoming more common in the world now. Uh huh.
+Okay, that's becoming more common in the world now.
+
+[00:50:58] Caller 3 (Barbara):  
+Uh huh.
 
 [00:50:58] Art Bell:  
 It is.

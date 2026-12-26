@@ -2208,7 +2208,7 @@ Hold it. Hold it. First of all, you told me that the majority of people in Monta
 I didn't tell you nothing about the majority of people. I told you the people on that township, on that ranch out there, are supporting what they're doing.
 
 [02:38:20] Caller 18 (Charlie Liberal):  
-I don't give a damn what they're supporting. If you've got people who are threatening the United States, either the United States government or a state or a state government, our government not only has the right to take action, they have an obligation to take action because they are protecting not only my interests, they're protecting yours.
+I don't give a damn what they're supporting. If you've got people who are threatening the United States, either the United States government or a state or a state government, our government not only has the right to take action, they have an obligation to take action because they are protecting not only my interests, they're protecting your interests.
 
 [02:38:41] Caller 19 (David):  
 If that government is operating illegally, by your own oath, you are obligated to go and arrest the people operating illegally. Uh huh.

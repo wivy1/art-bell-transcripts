@@ -1159,7 +1159,13 @@ Huh. I was calling up about what you were talking about the devil tonight.
 Yes. Well, no, actually, not talking about so much about the devil. Although I guess you know he'd come up, of course. But what you would do if you were the devil?
 
 [01:38:31] Caller 14 (Yvonne):  
-Well, if I was the devil, I would just keep on doing exactly what he's doing, which is closing people's eyes to what is really happening around and letting everybody think that he's in control when he's not. Uh-huh.
+Well, if I was the devil, I would just keep on doing exactly what he's doing, which is closing people's eyes to what is really happening around and letting everybody think that he's in control when he's not.
+
+[01:38:45] Art Bell:  
+Hmm.
+
+[01:38:46] Caller 14 (Yvonne):  
+Mm-hmm.
 
 [01:38:46] Art Bell:  
 So in other words, you think the devil is really he's on the right career track now?

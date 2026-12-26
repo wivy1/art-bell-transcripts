@@ -1513,13 +1513,25 @@ Colorado River.
 It's North America.
 
 [02:09:52] Art Bell:  
-Right. Okay. Well, I
+Right. Okay. Well, I was-
 
 [02:09:53] Alex Collier:  
-Was North America.
+North America.
 
 [02:09:54] Art Bell:  
-I said Colorado River, the Boulder Dam, and so forth and so on. Yeah.
+I said Colorado River,
+
+[02:09:56] Alex Collier:  
+Right.
+
+[02:09:56] Art Bell:  
+the Boulder Dam, and so forth and so on.
+
+[02:09:58] Alex Collier:  
+Uh-huh.
+
+[02:09:58] Art Bell:  
+Yeah.
 
 [02:09:58] Alex Collier:  
 Now you have, and I know that you've had his last name is Coffman. I can't remember his first name. Who talks about the UN biodiversity treaties?

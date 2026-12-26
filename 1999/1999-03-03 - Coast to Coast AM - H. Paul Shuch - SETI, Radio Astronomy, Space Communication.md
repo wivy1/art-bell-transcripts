@@ -77,10 +77,10 @@ Yeah, I seen them making the -
 An X?
 
 [00:28:27] Caller 1:  
-Yeah. Mm-hmm.
+Yeah.
 
 [00:28:28] Art Bell:  
-Well, okay, I have very mixed feelings about all of this. In other words, I think that William Thomas is definitely onto something. I think that there is a tendency, once you hear a program like that, to unfortunately look up at contrails and imagine the worst every time you see one. Well, I don't think every contrail that's cut is a chemtrail. Do I think there is some spraying going on? Yes, that's why I read you the story about St. Louis. And they've done it elsewhere. So, I guess I would caution everybody: don't attach something evil or ominous to every contrail you see cutting across the sky, but on the other hand, keep an open mind about the information that William Thomas has given us, because it's happened. I'm sorry to say it has occurred. So I don't know. We'll have William naturally back on the air to talk more about it. Wildcard line, you're on the air. Hi.
+Mm-hmm. Well, okay, I have very mixed feelings about all of this. In other words, I think that William Thomas is definitely onto something. I think that there is a tendency, once you hear a program like that, to unfortunately look up at contrails and imagine the worst every time you see one. Well, I don't think every contrail that's cut is a chemtrail. Do I think there is some spraying going on? Yes, that's why I read you the story about St. Louis. And they've done it elsewhere. So, I guess I would caution everybody: don't attach something evil or ominous to every contrail you see cutting across the sky, but on the other hand, keep an open mind about the information that William Thomas has given us, because it's happened. I'm sorry to say it has occurred. So I don't know. We'll have William naturally back on the air to talk more about it. Wildcard line, you're on the air. Hi.
 
 [00:29:35] Caller 2 (Raymond):  
 Hi. Good morning, Art. This is Raymond from Michigan.

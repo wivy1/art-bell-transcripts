@@ -2555,10 +2555,10 @@ Well, like an impression, maybe. First of all, there's, and this is something I 
 You seem to get more of those, and that's what worries me.
 
 [02:30:29] Brendan Cook:  
-We do, and there's been times where we get voices that just make no sense to what's going on, and it seems like it almost is just a playback of something that's happened there before. Mm-hmm.
+We do, and there's been times where we get voices that just make no sense to what's going on, and it seems like it almost is just a playback of something that's happened there before.
 
-[02:30:40] Art Bell:  
-All right.
+[02:30:39] Art Bell:  
+Mm-hmm. All right.
 
 [02:30:41] Barbara McBeath:  
 Or that it's talking to one of its own.

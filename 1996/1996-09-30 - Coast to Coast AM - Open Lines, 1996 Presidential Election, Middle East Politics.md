@@ -1315,10 +1315,10 @@ You-they stated that objects up up above and even in the room above that lost we
 Up to 2%. Yes.
 
 [01:37:07] Caller 21 (Adrian):  
-Okay, I was just going to mention something called standing columnar waves, and this-I
+Okay, I was just going to mention something called standing columnar waves, and this-
 
 [01:37:12] Art Bell:  
-Don't know what that is.
+I don't know what that is.
 
 [01:37:13] Caller 21 (Adrian):  
 Well, it's a stack of-it's like non-Hertzian waves, like a scalar wave.

@@ -1400,13 +1400,19 @@ Yes.
 Oh, yes. Except, I would like a government who is more responsible than the one we have right now.
 
 [01:37:47] Art Bell:  
-Yeah. Uh huh.
+Yeah. Uh huh. Well,
 
 [01:37:48] Caller 11 (Larry):  
-Well, rough time.
+rough time.
 
 [01:37:50] Art Bell:  
-Most of them begin that way. Mm Well, I can say, all right, sir. Thank you very much.
+Most of them begin that way.
+
+[01:37:52] Caller 11 (Larry):  
+Mm-hmm.
+
+[01:37:54] Art Bell:  
+That's all I can say. All right, sir. Thank you very much.
 
 [01:37:56] Caller 11 (Larry):  
 Thank you.
