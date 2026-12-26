@@ -154,10 +154,10 @@ Okay, Harry, let's stay with money for a second. In the last election, I don't m
 Well, I'll be glad to talk about it.
 
 [00:33:39] Art Bell:  
-Please do, because if you if you were elected and virtually eliminated income tax. As slim as the chances are now, they're going to be able to do anything about this horrible debt and where it's going. How would you do something about
+Please do, because if you if you were elected and virtually eliminated income tax. As slim as the chances are now, they're going to be able to do anything about this horrible debt and where it's going. How would you do something about it?
 
 [00:33:54] Harry Browne:  
-It? Well, the first thing we need to do is to get the federal government out of everything where it doesn't belong, so that we reduce the budget and we reduce the hemorrhaging. The second thing we do simultaneously with that is to get rid of all of the assets of the federal government for which there is no constitutional authority or no constitutional purpose being served. And there is a fantastic number of things that the federal government owns, like the 52% of the land in the 13 western states. It owns pipelines, power companies, commodity reserves, thousands, tens of thousands of buildings buildings around the country, unused military bases, unneeded military harbor. I want to see a six-year program of auctioning these assets off and getting the proceeds from them. The first proceeds that come in should be used to buy private lifetime annuities for everyone who is dependent on Social Security today. That means your parents or your grandparents will have a firm, fixed contract with a company like Oh Equitable or Prudential or State Farm, some company that has never broken its promises, unlike the Congress of the United States. And that way, your parents or grandparents will never have to worry again that Congress is going to take their benefits away and will be freed from the 15% payroll tax. But then we continue selling the assets, and all of the additional proceeds that come in would be used to pay down the federal debt. Now, no one knows how much those assets are worth and how much they would bring in that six-year program. There's no way it could be estimated in advance. But if it turns out that they bring $12 trillion over a six-year period, it will be enough to liquidate the social security system without anybody being hurt and to pay off the entire federal debt. And $12 trillion is not an unreasonable possibility. There have been estimates as large as $50 trillion as to the worth of all of those assets. But nobody, again, I have to emphasize, nobody really knows what they will bring.
+Well, the first thing we need to do is to get the federal government out of everything where it doesn't belong, so that we reduce the budget and we reduce the hemorrhaging. The second thing we do simultaneously with that is to get rid of all of the assets of the federal government for which there is no constitutional authority or no constitutional purpose being served. And there is a fantastic number of things that the federal government owns, like the 52% of the land in the 13 western states. It owns pipelines, power companies, commodity reserves, thousands, tens of thousands of buildings buildings around the country, unused military bases, unneeded military harbor. I want to see a six-year program of auctioning these assets off and getting the proceeds from them. The first proceeds that come in should be used to buy private lifetime annuities for everyone who is dependent on Social Security today. That means your parents or your grandparents will have a firm, fixed contract with a company like Oh Equitable or Prudential or State Farm, some company that has never broken its promises, unlike the Congress of the United States. And that way, your parents or grandparents will never have to worry again that Congress is going to take their benefits away and will be freed from the 15% payroll tax. But then we continue selling the assets, and all of the additional proceeds that come in would be used to pay down the federal debt. Now, no one knows how much those assets are worth and how much they would bring in that six-year program. There's no way it could be estimated in advance. But if it turns out that they bring $12 trillion over a six-year period, it will be enough to liquidate the social security system without anybody being hurt and to pay off the entire federal debt. And $12 trillion is not an unreasonable possibility. There have been estimates as large as $50 trillion as to the worth of all of those assets. But nobody, again, I have to emphasize, nobody really knows what they will bring.
 
 [00:35:52] Art Bell:  
 It is true. We have assets, no question about it, that exceed, I believe, our liabilities. Certainly, that's one bright spot.
@@ -250,13 +250,13 @@ And and there is no question about it. You might as well say it right here again
 Oh, of course. And the thing that is different between Bob Dole and me is that Bob Dole is obviously making a political calculation. So even if he says that he's changed his mind and he will support the repeal of the assault weapons ban, there is no assurance that that's what he will actually do because tomorrow the polls may change again and he may waver back over onto the other side. Plus, all of this is just election year nonsense. What the NRA needs is someone who is so wedded, so committed to the Bill of Rights that there's no question of what he's going to do once he's in office, and it isn't enough just to support the Second Amendment. It's got it's got to be a candidate who supports the first, the second, and all the way through to the tenth, so that you know that he believes in these things and that nothing is going to budge him off of it. If he just simply says, "Well, I'm a gun rights advocate. I own a gun myself. I like to hunt. I do this, that, and the other thing," you know, you don't have in your pocket then a man who is really going to stand firm when the the political heat starts coming.
 
 [00:52:13] Art Bell:  
-The
+Mm-hmm.
 
 [00:52:14] Harry Browne:  
-Democrats have the same problem on the other side. There are organizations that the Democrats take for granted, and until those organizations are willing to just sever their ties with the Democrats and say, "Look, you're not giving us what we want. We're not going to vote for you anymore," the Democrats will not need worry about that support, and they will not need to cater to them. All
+The Democrats have the same problem on the other side. There are organizations that the Democrats take for granted, and until those organizations are willing to just sever their ties with the Democrats and say, "Look, you're not giving us what we want. We're not going to vote for you anymore," the Democrats will not need to worry about that support, and they will not need to cater to them.
 
 [00:52:32] Art Bell:  
-Right, what does Harry Browne say to the black voter?
+All right, what does Harry Browne say to the black voter?
 
 [00:52:35] Harry Browne:  
 Oh, there is so much to say to the black voter. In fact, somewhere during this campaign, I am going to issue a second emancipation proclamation of all of the things that we are going to do to free blacks from the inner city terror that they live in now. There are a number of things: end the war on drugs, so that their inner cities are no longer war zones; end welfare, not as we know it, but end federal welfare completely; end the minimum wage law, which keeps young blacks from getting on the first rung of the ladder, and so that they never do get a good job; end all of the end the income tax, of course, which is going to make more jobs available, but also the income tax as it stands now is a deterrent to getting off of welfare. Bring about a return of family values by repealing the income tax, so that families have the resources to raise their children in the values that they believe, and not Bill Clinton or Bill Doles. Pardon me, Bill Doles. Of values, keep getting these folks mixed
@@ -373,10 +373,10 @@ Not all of them will. Some will look for other criminal enterprises, but a great
 I live in a place where prostitution is legal, Harry. My my little town has a couple brothels,
 
 [01:10:43] Harry Browne:  
-A
+Mm-hmm.
 
 [01:10:43] Art Bell:  
-Few more down the street. Would you legalize prostitution?
+A few more down the street. Would you legalize prostitution?
 
 [01:10:48] Harry Browne:  
 Well, that's not a federal issue, but if I were running for governor of California, I probably would. I would probably want to see it happen. Whatever you try to have the government do, you are not going to get, and you are always going to get side effects that you don't like.
@@ -403,10 +403,10 @@ Obviously, if I will give up this principle, then you have no way of knowing wha
 Okay. Well, here's something I want to ask. I would ask you how you would, if you get in the debates, you would debate the candidates. Now, with reference to Bob Dole, I don't think there'll be a problem. You're very articulate. Bob Dole couldn't even take on Katie Couric, but we have a president, Bill Clinton, who though he is not the favorite of many, is he's almost the monster from the id. Harry, he's the perfect creation of a politician. He really can campaign well. How would you take this guy on?
 
 [01:13:55] Harry Browne:  
-I wouldn't attempt to take him on. I would talk directly to the American people. But every time that Bill Clinton tried to pull his compassion act, I would say, if you want to be compassionate, compassionate, start doing it with your own money and not with the taxpayers' money, and start being compassionate about the people who work hard every day of their lives and do not have a cushy job at the taxpayer expense like you do, and you're taking their money and you're posturing with it. But the important thing is to talk directly to the American people and say, what would you do with the money that you're paying in income tax now? Once it's no longer drained away from you, would you put your children in a private school where you can have the values that you want taught without having to fight with the board of education? Would you save up for that business you've always wanted? Would you support your favorite charity or cause, or support your church in a way that you never could before? What is it you're going to do with that money? Because I swear to you, that once I am president of the United States, I will not rest until we repeal the income tax, and every dollar you make will be yours to spend, to save, to give away as you see fit, and that you will once again control your life, control your resources, control your own freedom, control your own destiny. It's
+I wouldn't attempt to take him on. I would talk directly to the American people. But every time that Bill Clinton tried to pull his compassion act, I would say, if you want to be compassionate, compassionate, start doing it with your own money and not with the taxpayers' money, and start being compassionate about the people who work hard every day of their lives and do not have a cushy job at the taxpayer expense like you do, and you're taking their money and you're posturing with it. But the important thing is to talk directly to the American people and say, what would you do with the money that you're paying in income tax now? Once it's no longer drained away from you, would you put your children in a private school where you can have the values that you want taught without having to fight with the board of education? Would you save up for that business you've always wanted? Would you support your favorite charity or cause, or support your church in a way that you never could before? What is it you're going to do with that money? Because I swear to you, that once I am president of the United States, I will not rest until we repeal the income tax, and every dollar you make will be yours to spend, to save, to give away as you see fit, and that you will once again control your life, control your resources, control your own freedom, control your own destiny.
 
 [01:15:07] Art Bell:  
-A very powerful message. The president, let's you know Harry, don't you what partial birth abortion is?
+It's a very powerful message. The president, let's you know Harry, don't you what partial birth abortion is?
 
 [01:15:20] Harry Browne:  
 Mm-hmm. An abomination.
@@ -418,19 +418,13 @@ An abomination, yes. And that must come close to challenging libertarian princip
 It unfortunately is not a federal issue. There is nothing in the Constitution that provides for the federal government to get involved in crime control in any way whatsoever, and it is allowing the federal government to get into crime control that has expanded crime in this country and created so many problems. I hope that people will realize that a war on abortion is going to be no more successful than the war on drugs or the war on poverty. In fact, if we were to declare a war on abortion, given the federal government's record, you can guarantee that within 10 years men would be having abortions in this country.
 
 [01:16:10] Art Bell:  
-All right, the FDA, Harry, a different kind of drug. Legal drugs, really, they're not much different in a lot of ways, but there are a lot of new drugs that come out now. If the FDA was gone and Uncle Harry's pharmaceutical house could churn out anything. I didn't mean to say Harry. I should have picked Peter. Uncle Peter's pharmaceutical house. How did
+All right, the FDA, Harry, a different kind of drug. Legal drugs, really, they're not much different in a lot of ways, but there are a lot of new drugs that come out now. If the FDA was gone and Uncle Harry's pharmaceutical house could churn out anything. I didn't mean to say Harry. I should have picked Peter. Uncle Peter's pharmaceutical house could turn
 
 [01:16:34] Harry Browne:  
-You know what
-
-[01:16:35] Art Bell:  
-I
-
-[01:16:35] Harry Browne:  
-Was
+How did you know what I was going to do?
 
 [01:16:37] Art Bell:  
-Going to do? Could turn out any sort of little drug at all, and that drug turned up to be hurting people. In other words, is there a legitimate reason for something like the FDA to exist?
+Could turn out any sort of little drug at all, and that drug turned up to be hurting people. In other words, is there a legitimate reason for something like the FDA to exist?
 
 [01:16:48] Harry Browne:  
 We wish there were. We wish that the FDA had the power to make these decisions correctly. But the fact is that whenever you turn anything over to the government, it becomes a political issue, and everything is decided on the basis of politics rather than science, on the basis of morality or anything else. Everything becomes a political issue. And let me give you an example. You're an FDA commissioner, and there's some drug that you're trying to decide whether you should approve. One person on your staff says, " Well, you know, they sell this thing in Europe. They've been selling it for a year. They've had no problems whatsoever." Another person on your staff says, " Well, but you never know. In a year or two, somebody might come up with a side effect and die. And if that happens, they will drag you before Congress. They will pillory you. The press will will crucify you. You'll lose your job. This, that, and the other thing. And so you keep it off the market another couple of years. And what happens during those couple of years? 20,000 people die because that life-saving medicine was not available. Because you know that if you keep it off the market and people die, no one will ever hold you accountable. But then there was on the market, and one person dies, then you will be in real trouble.
@@ -598,10 +592,10 @@ All right.
 Yes, I was wondering what his opinion is on the recently passed Telecommunications Decency Act.
 
 [01:34:20] Harry Browne:  
-I was the only presidential candidate, the only visible presidential candidate, who spoke out against the Communications Decency Act, which would have censored the internet, and it was passed by Republicans and Democrats. And I vowed that on my first day in office, I would pardon everyone who had been found guilty under that act. And then, of course, it went to court, and the court has blocked implementation of the act as a violation of free speech. Government doesn't work. The day that that act went into effect, hackers on the internet were already figuring out ways around it. Of
+I was the only presidential candidate, the only visible presidential candidate, who spoke out against the Communications Decency Act, which would have censored the internet, and it was passed by Republicans and Democrats. And I vowed that on my first day in office, I would pardon everyone who had been found guilty under that act. And then, of course, it went to court, and the court has blocked implementation of the act as a violation of free speech. Government doesn't work. The day that that act went into effect, hackers on the internet were already figuring out ways around it.
 
 [01:34:55] Art Bell:  
-Course, of course, and I think it entirely proper that the major portions of it, I believe, will be overturned because of the First Amendment. I mean, it's really a no-brainer. West of the Rockies, you're on the air with Harry Browne. Hi. Hello there. Going once, going twice.
+Of course, of course, and I think it entirely proper that the major portions of it, I believe, will be overturned because of the First Amendment. I mean, it's really a no-brainer. West of the Rockies, you're on the air with Harry Browne. Hi. Hello there. Going once, going twice.
 
 [01:35:16] Harry Browne:  
 I think some of these people may have died of old age.
@@ -1365,10 +1359,10 @@ Okay, fine. And why should we pay for their stupidity if they're so stupid that 
 Yeah.
 
 [02:51:36] Harry Browne:  
-Then why should we double the stupidity by not letting Japanese cars in here when a lot of people want to buy Japanese
+Then why should we double the stupidity by not letting Japanese cars in here when a lot of people want to buy Japanese cars?
 
 [02:51:42] Art Bell:  
-Cars? Because we'll end up with a gigantic trade deficit.
+Because we'll end up with a gigantic trade deficit.
 
 [02:51:45] Harry Browne:  
 No, a trade deficit cannot exist exist in reality. It cannot exist in isolation. I should have said, a trade deficit is also always offset by a capital surplus. And what happens is the Japanese earn these dollars and then they turn around and invest them in the United States, which creates jobs in the United States. And if you raise tariffs, what happens is you you wind up with the same trade deficit, except that you have higher tariffs and and nothing has been accomplished. Actually,
@@ -1527,10 +1521,16 @@ all right, there on that particular issue, I actually agree with you, and there 
 Well, I do too.
 
 [03:08:05] Art Bell:  
-So, and when I listen to Harry, it's like a romance. It
+So, and when I listen to Harry, it's like a romance.
 
 [03:08:11] Caller 18:  
-is. It is. No, I'd love to be able to buy it a hundred percent, but I'm like you, and but I think it was a great show. Thanks for having him on, and I'm an avid listener. Thank you.
+It is. It is.
+
+[03:08:13] Art Bell:  
+And
+
+[03:08:13] Caller 18:  
+No, I'd love to be able to buy it a hundred percent, but I'm like you, and but I think it was a great show. Thanks for having him on, and I'm an avid listener. Thank you.
 
 [03:08:24] Art Bell:  
 I thank you, and that is probably I would say the show we just did is probably one that you should have, and you can get, and your friends should hear. Really, is something you should hear, and I think that most Americans cannot help. Most freedom-loving, independent, and we are independent cusses. I'll tell you, we really are Americans. They have a lot of romance with that ideology that you just heard over the last four hours. So, if you want a copy of it to give to your friends, the number is 1-800-917-4278, 1-800-917-4278. And by the way, I once again officially extend an invitation to Bob Dole, who will receive much better treatment here than he did with Miss Couric, and to Bill Clinton. I would love to have Bill Clinton on the air. I'd love to interview Bill Clinton. So both of them, and as you know, I would treat, or I hope you know, it would be true, I would treat both of them equally, respectfully, and give them a good interview. So they are both hereby officially invited to this very large forum. West of the Rockies, you're on the air.
@@ -1551,10 +1551,10 @@ Hi, Brian.
 Hey, I just wanted to reassure you. You're probably going to fly the best airlines just to make you feel better. Because having this happen, I'm sure they're going to really lock down on everything, and they'll make sure that something like this doesn't happen again.
 
 [03:10:19] Art Bell:  
-Well, I tend to agree with you, and you know the lightning striking twice theory works well too to reassure me. It's just that when something like this happens, you're a couple weeks away from the same flight, roughly. I
+Well, I tend to agree with you, and you know the lightning striking twice theory works well too to reassure me. It's just that when something like this happens, you're a couple weeks away from the same flight, roughly.
 
 [03:10:33] Caller 19 (Brian):  
-know that does kind of strike a funny bone, doesn't it?
+I know. That does kind of strike a funny bone, doesn't it?
 
 [03:10:36] Art Bell:  
 I don't know if funny bone is the right phrase, but yeah, it causes you a little to reflect a little, sure.
@@ -1787,11 +1787,8 @@ How you doing?
 [03:23:50] Art Bell:  
 Okay.
 
-[03:23:51] Unknown Speaker 1:  
-Hey,
-
 [03:23:51] Caller 22:  
-I don't know if what Mr. Browne is he still there?
+Hey, I don't know if what Mr. Browne is he still there?
 
 [03:23:54] Art Bell:  
 No.
@@ -1980,13 +1977,10 @@ Yeah, because I would think that a Christmas tree. I guess all that's left is to
 Yeah.
 
 [03:32:45] Caller 26 (Mike):  
-Yeah, it's really
-
-[03:32:47] Unknown Speaker 1:  
-sad. It
+Yeah, it's really sad.
 
 [03:32:48] Art Bell:  
-could have been a ground air, but you would think there would have been some indication of that on somebody's radar, but maybe not.
+It could have been a ground air, but you would think there would have been some indication of that on somebody's radar, but maybe not.
 
 [03:32:56] Caller 26 (Mike):  
 Well, we'll see. We'll see what happens. But you-you were going to have an announcement for us. Was you going to make an announcement for us out here in California?

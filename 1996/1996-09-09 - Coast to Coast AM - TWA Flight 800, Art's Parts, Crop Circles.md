@@ -1410,7 +1410,13 @@ Wait a minute! Pause for just a second. I've got to. My endo endo the world horn
 That that reminds me, a great song that you might want to play, "Eve of Destruction." Do you remember that song from
 
 [01:35:07] Art Bell:  
-Barry? Yes, Barry, Barry, Barry, somebody.
+Barry?
+
+[01:35:09] Caller 18:  
+Yes.
+
+[01:35:09] Art Bell:  
+Barry, Barry, Barry, somebody.
 
 [01:35:11] Caller 18:  
 I know, I know, I couldn't think of the last name or the name, but Barry is the first name. If you could get a copy of that, I do have a copy somewhere.
@@ -2475,10 +2481,16 @@ Even more, even more important in this day and age, is utterly non-productive. I
 It's more than outrageous. All the way from. Oh well, let's not get into that. But it's disgusting. I heard one Republican say today on TV that there are 39 accounts against the President, and they're going to have one more pretty soon. Well, bully for them, but they're the ones that are killing Uncle Sam. I've been around a long, long time, and I've never seen anything so malicious and vicious. And I
 
 [02:21:13] Art Bell:  
-Well, I'm if you want to know the truth, I'm sick of both parties at the moment. Well, I have been for a while now. I
+Well, I'm if you want to know the truth, I'm sick of both parties at the moment. And I
+
+[02:21:18] Caller 31:  
+Well,
+
+[02:21:18] Art Bell:  
+I have been for a while now. I mean,
 
 [02:21:19] Caller 31:  
-Know, but this this is after all, man is president of the United States.
+I know, but this this is... After all, the man is president of the United States.
 
 [02:21:24] Art Bell:  
 Well, what about the Speaker of the House? Now, the Democrats did a big job on him. They maligned him just beyond belief. So it's both parties.

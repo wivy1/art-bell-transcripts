@@ -412,16 +412,16 @@ Yes.
 In fact, when you start looking at Ken's prints, which now remember are third generation from the original taken on the moon, there is a beautiful, very slight bluish haze in the sky.
 
 [00:38:14] Art Bell:  
-A bluish
+A bluish haze?
 
 [00:38:15] Richard C. Hoagland:  
-Haze. A very deep, deep, deep. You know, looking at it on a bright light, just holding the print at the right angle, and I started to think, wait a minute. Why is this sky not black? Why does it have any haze at all? Because the photos were not overexposed. They were very well exposed. They were perfectly exposed. They were. I mean, these things have been sitting in archives for 30 years, and they were better in terms of quality than the photos we were seeing right out of the lab at NSSDC just a few months before.
+A very deep, deep, deep. You know, looking at it on a bright light, just holding the print at the right angle, and I started to think, wait a minute. Why is this sky not black? Why does it have any haze at all? Because the photos were not overexposed. They were very well exposed. They were perfectly exposed. They were. I mean, these things have been sitting in archives for 30 years, and they were better in terms of quality than the photos we were seeing right out of the lab at NSSDC just a few months before.
 
 [00:38:43] Art Bell:  
-What What about the possibility of dust that had been kicked up by the
+What What about the possibility of dust that had been kicked up by the astronauts?
 
 [00:38:46] Richard C. Hoagland:  
-Elements? Well, but dust would not remain suspended, and and there was no sources of dust. I mean, you're in a vacuum. You're under one sixth gravity. The stuff falls down. I mean, gravity is gravity.
+Well, but dust would not remain suspended, and and there was no sources of dust. I mean, you're in a vacuum. You're under one sixth gravity. The stuff falls down. I mean, gravity is gravity.
 
 [00:38:57] Art Bell:  
 That's true.
@@ -1260,13 +1260,13 @@ Yes,
 God, and the pyramids at Giza.
 
 [02:00:39] Art Bell:  
-I
+I believe it.
 
 [02:00:40] Caller 4 (Leonard's little sister):  
-Believe it. What HAARP is going on? All this is connected, and I'm
+What HAARP is going on? All this is connected, and
 
 [02:00:44] Art Bell:  
-Not sure it's all connected. It may be.
+Well, I'm not sure it's all connected. It may be.
 
 [02:00:46] Caller 4 (Leonard's little sister):  
 It's well, it's just the handwriting on the wall, but that
@@ -2249,10 +2249,10 @@ Right, that's true.
 And he ate from the you know.
 
 [02:54:27] Art Bell:  
-I
+I know, the apple.
 
 [02:54:27] Caller 22 (Brian):  
-Know the apple. From the tree.
+From the fruit of the tree.
 
 [02:54:28] Art Bell:  
 That's right.
@@ -2312,10 +2312,16 @@ Oh, hi, Art. This is Pete in Portland.
 Hi, Pete. How you doing?
 
 [02:56:43] Caller 23 (Pete):  
-Oh, another great show that I can't get to sleep because of. Oh, I'm watching while I'm listening to you. The CBS After the Minute News, and they've been showing videotapes from England of cows trembling and falling over and people in hospital beds. It's I
+Oh, another great show that I can't get to sleep because of. Oh, I'm watching, while I'm listening to you, the CBS Up to the Minute News, and they've been showing videotapes from England of cows trembling and falling over and
+
+[02:57:01] Art Bell:  
+God, great.
+
+[02:57:01] Caller 23 (Pete):  
+people in hospital beds. It's
 
 [02:57:02] Art Bell:  
-Know, I know. It's like what's next?
+I know, I know. It's like what's next?
 
 [02:57:05] Caller 23 (Pete):  
 Yeah, really. They had clips, video clips from the Hoagland conference on too.
@@ -2765,19 +2771,19 @@ How are you doing tonight?
 I'm just fine. You know, I've actually I always thought of Missoula, Montana, as not real liberal. Actually, I thought of it as probably extremely conservative. Probably, probably a lot of farming in the area. No, no. The is, it's a college town and very liberal.
 
 [03:23:13] Caller 31 (Amson):  
-Yeah, it's the most liberal place in Montana. I've lived all over Montana, born and bred in Montana, and it is it's the most liberal place here. But it is still too conservative for me. I'm headed to Seattle, buying a sailboat. I'm going to stay there for a while. But I was calling just because. Oh, Elizabeth rocked tonight! Wow, she was on. She was on tonight. She was on.
+Yeah, it's the most liberal place in Montana. I've lived all over Montana, born and bred in Montana, and it is it's the most liberal place here. But it is still too conservative for me. I'm headed to Seattle, buying a sailboat. I'm going to stay there for a while. But I was calling just because. Oh, Elizabeth rocked tonight! Wow, she was on. She was on tonight. I was loving it.
 
 [03:23:34] Art Bell:  
-That's true. She
+She was on. That's true. She was on.
 
 [03:23:35] Caller 31 (Amson):  
-Was on. That hemp stuff could not be truer. And you know, I am all for freedom of religion. We've talked about it before, but when it comes down to it, the one thing that held our civilization back more than anything else has been Western religion. Time and time again, I think it's just gotten to where science is so far ahead of it now that it can't be stopped. You know, we're just going to keep shooting out there, but over and over again, Western religions, Christianity
+That hemp stuff could not be truer. And you know, I am all for freedom of religion. We've talked about it before, but when it comes down to it, the one thing that held our civilization back more than anything else has been Western religion. Time and time again, I think it's just gotten to where science is so far ahead of it now that it can't be stopped. You know, we're just going to keep shooting out there, but over and over again, Western religions, Christianity
 
 [03:24:04] Art Bell:  
-In
+Yes.
 
 [03:24:04] Caller 31 (Amson):  
-Particular, has managed to just really put the the whole reins on our ability to evolve and shoot forward. Of course, they're going to figure out ways to explain off anything that happens. Okay, if there are things on the moon, then maybe God and His angels build them there. It's God's amusement park, whatever. But it doesn't matter as long as they just explain it off and quit quit pointing the devil at everything. God, I'm so sick of hearing. Oh, it's evil. It's just a thing. People make things evil. You know, that drugs is the primary thing that people make evil. It's
+in particular, has managed to just really put the the whole reins on our ability to evolve and shoot forward. Of course, they're going to figure out ways to explain off anything that happens. Okay, if there are things on the moon, then maybe God and His angels build them there. It's God's amusement park, whatever. But it doesn't matter as long as they just explain it off and quit quit pointing the devil at everything. God, I'm so sick of hearing. Oh, it's evil. It's just a thing. People make things evil. You know, that drugs is the primary thing that people make evil. It's
 
 [03:24:36] Art Bell:  
 Well, a lot of drugs are very evil, sir.

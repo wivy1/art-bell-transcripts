@@ -577,13 +577,13 @@ Now you you you said before why did we start the war?
 Now I puzzled about why. Why do you think?
 
 [00:35:22] Caller 8 (Robert):  
-No, no. You you said why did we start the
+No, no. You you said why did we start the war?
 
 [00:35:24] Art Bell:  
-War? Well, yeah. Why
+Well, yeah. Why?
 
 [00:35:24] Caller 8 (Robert):  
-We didn't start the war? What was that in 1991, sir?
+We didn't start the war. What was that in 1991, sir?
 
 [00:35:29] Art Bell:  
 No, what this one though?
