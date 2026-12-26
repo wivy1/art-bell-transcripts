@@ -31,10 +31,16 @@ A little bit practice. A little bit practice,
 [00:07:12] Art Bell:  
 Yeah. Yes.
 
-All right. Well, first of all, it's an honor to have you on the program. What did you think of the story that I just read about what's going on, the intrigue going on now in Moscow? Yes. That's
+All right. Well, first of all, it's an honor to have you on the program. What did you think of the story that I just read about what's going on, the intrigue going on now in Moscow?
+
+[00:07:27] Luba Brezhneva:  
+Russia?
+
+[00:07:28] Art Bell:  
+Yes, mm-hmm.
 
 [00:07:29] Luba Brezhneva:  
-I presume. I predicted before that Russia won't let us sleep peacefully. Anyway, the election on June 16 is just the beginning of the different surprises. So, and as I predicted before, that if Yeltsin loses, it will be the end of the democracy and the beginning of the dictatorship because he won't give up. So, if Zyuganov loses, and it seems to me that it will happen, it means nothing because it will lead some conflicts and probably bloody conflicts. bloody conflict.
+That's, I predicted before that Russia won't let us sleep peacefully. Anyway, the election on June 16 is just the beginning of the different surprises. So, and as I predicted before, that if Yeltsin loses, it will be the end of the democracy and the beginning of the dictatorship because he won't give up. So, if Zyuganov loses, and it seems to me that it will happen, it means nothing because it will lead some conflicts and probably bloody conflicts. bloody conflict.
 
 [00:08:16] Art Bell:  
 Well, see, that's what Zyuganov is saying.
@@ -417,22 +423,43 @@ All right. Well, do you have a?
 Yes, I had another quick thing. Thank you. One clarification, Luba. You said that Russia has 60 million warheads.
 
 [00:49:20] Luba Brezhneva:  
-60 what? No.
+60 what? No, six million.
 
 [00:49:21] Caller 1 (Art):  
 60 million warheads.
 
 [00:49:23] Luba Brezhneva:  
-No six million. No six million. I'm sorry. Yeah, I see. But it's enough. It seems to me that it's enough. At least hundred times, to destroy all these walls. Oh, yeah,
+No, six million of warheads.
+
+[00:49:24] Caller 1 (Art):  
+Oh, six million. I'm sorry. Yeah, I see.
+
+[00:49:26] Luba Brezhneva:  
+But it's enough. It seems to me that it's enough. At least two hundred times, to destroy all this world.
+
+[00:49:33] Caller 1 (Art):  
+Oh, yeah.
 
 [00:49:33] Art Bell:  
-And she's talking about Russia proper,
+And she's talking about Russia proper.
 
 [00:49:35] Caller 1 (Art):  
-Right? Right. Yeah. Yeah. Well, I think commonly most people think there are like twenty or thirty thousand ICBMs.
+Right, right. I see.
 
-[00:49:42] Art Bell:  
-I know they have MIRVs, but yeah, she's saying six million. That's incredible. As I said earlier, a lot of news we just never, never, never get it here. East of the Rockies, you're on the air with Luba Brezhnev. Good morning.
+[00:49:36] Luba Brezhneva:  
+Yeah.
+
+[00:49:37] Caller 1 (Art):  
+Yeah. Well, I think commonly most people think there are like twenty or thirty thousand
+
+[00:49:41] Luba Brezhneva:  
+Six million of warheads.
+
+[00:49:42] Caller 1 (Art):  
+ICBMs. I know they have MIRVs, but
+
+[00:49:44] Art Bell:  
+Yeah, she's saying six million. That's incredible. As I said earlier, a lot of news we just never, never, never get it here. East of the Rockies, you're on the air with Luba Brezhnev. Good morning.
 
 [00:49:56] Caller 2 (Dmitri):  
 Good morning. Where, Luba? This is Dmitri. I wonder. You told that you are not especially fond of communist style.
@@ -1537,10 +1564,16 @@ I think there's.
 Answer honestly now.
 
 [02:17:00] Caller 24 (Barb):  
-No, I think there's more hope. I think people are getting
+No, I think there's more hope. I think people are getting mad.
 
 [02:17:03] Art Bell:  
-Mad. Oh, Barb! Oh, Barb! Sweet. You don't think so? No. No, I don't.
+Oh, Barb! Oh, Barb! Sweet Barb.
+
+[02:17:07] Caller 24 (Barb):  
+You don't think so?
+
+[02:17:08] Art Bell:  
+No. No, I don't.
 
 [02:17:09] Caller 24 (Barb):  
 I think that's portrayed in the media, but if you talk to people on the streets, they don't seem to. I don't run into that. Everybody's very concerned about the country, and they do want to make a correction.

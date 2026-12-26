@@ -2144,7 +2144,13 @@ I've interviewed him several times. I heard you say, oh yes. And he introduced, 
 I just have to ask you, Art, are you familiar with a woman? She was a channeler, and she has been channeling messages similar to what your guest the other night was talking about, the intuitive communication process. I believe that's definitely going on with mass numbers in our population around the globe, so that when we do more than likely reach that electromagnetic zero that Gregg Braden was talking the other day, so that they can facilitate this change.
 
 [02:19:19] Art Bell:  
-Let me ask David about that. David, I had Gregg Braden on, brilliant guy, and he contends, and tomorrow night's guest is going to wind right into what he was talking about, that the Earth's magnetic field, and he can document it, is less by a factor of well, if it was a ten, a few thousand years ago, it's 1.5 now, and that we're approaching a zero point, a center point, and that eventually will simply stop. There will not be any gravity whatsoever, and then there will be a pole reversal. Are you familiar with that? Right. And that the Schumann frequency, the actual vibratory frequency of the Earth, has been increasing.
+Let me ask David about that. David, I had Gregg Braden on, brilliant guy, and he contends, and tomorrow night's guest is going to wind right into what he was talking about, that the Earth's magnetic field, and he can document it, is less by a factor of well, if it was a ten, a few thousand years ago, it's 1.5 now, and that we're approaching a zero point, a center point, and that eventually will simply stop. There will not be any gravity whatsoever, and then there will be a pole reversal. Are you familiar with that?
+
+[02:19:58] David Adair:  
+Right.
+
+[02:19:59] Art Bell:  
+And that the Schumann frequency, the actual vibratory frequency of the Earth, has been increasing.
 
 [02:20:06] David Adair:  
 I don't know about the gravity part, but you're absolutely right about a polar reverse. The Earth's core has showed us through archaeological meteorology that the Earth has reversed its poles several times already. But being the fact that the last time it did it, there wasn't any modern man or anybody around. We don't know about the gravity part, so we'll have to wait and see. But it's just an absolute science fact that the poles have reversed themselves at least half dozen times.
@@ -2834,22 +2840,70 @@ He's on the other side.
 Exactly, and you've went the same distance without breaking or disturbing any universal laws, and that's theoretical astrophysics, and it does work.
 
 [02:53:38] Art Bell:  
-All right. Then, by the way, you are in agreement with Professor Kaku. East of the Rockies, you're on the air with Art Bell and David Adair. Good morning to you. Hello. Hello.
+All right. Then, by the way, you are in agreement with Professor Kaku. East of the Rockies, you're on the air with Art Bell and David Adair. Good morning to you.
+
+[02:53:48] Caller 15:  
+Hello.
+
+[02:53:48] Art Bell:  
+Hello.
 
 [02:53:49] Caller 15:  
-Yeah, I'm calling from East Meadow, New York. Yes, sir. Yeah, I got a question to David.
+Yeah, I'm calling from East Meadow, New York.
+
+[02:53:51] Art Bell:  
+Yes, sir.
+
+[02:53:52] Caller 15:  
+Yeah, I got a question to David.
 
 [02:53:54] David Adair:  
 Yes, sir.
 
 [02:53:54] Caller 15:  
-Hey, David. You last time I heard you talk, you said you blew up your rocket one. Yeah, yeah, by using the graphite grease, right? Right. Okay. Now, you also may mention that your rocket, if it's launched out in space, would go the speed of light.
+Hey, David. You last time I heard you talk, you said you blew up your rocket one?
+
+[02:53:59] David Adair:  
+Right.
+
+[02:54:00] Caller 15:  
+Yeah, by-
+
+[02:54:00] David Adair:  
+I did.
+
+[02:54:00] Caller 15:  
+Yeah, by using the graphite grease, right?
+
+[02:54:03] David Adair:  
+Right.
+
+[02:54:04] Caller 15:  
+Okay. Now, you also made mention that your rocket, if it was launched out in space, would go the speed of light.
 
 [02:54:13] David Adair:  
 No, it, yeah, in linear propulsion, it would because the minute that you have that kind of fusion matter coming out the exhaust area, just the old Newtonian laws will take over for every action. There's an opposite equal reaction. Since the matter is leaving at the speed of light out the exit port, and specific impulse of the engine, which is the orifice area, in a matter of short time, you should be able to catch up to that velocity.
 
 [02:54:39] Art Bell:  
-It would not, though, exceed the speed of light. Would it? No. It would reach, or almost reach the speed of light. Which right? Would it? It wouldn't actually reach because my understanding of physics is, if you actually reached the speed of light, you would become infinite.
+It would not, though, exceed the speed of light, would it?
+
+[02:54:43] David Adair:  
+No, no.
+
+[02:54:44] Art Bell:  
+It would reach, or almost reach the speed of light, which-
+
+[02:54:48] David Adair:  
+Right.
+
+[02:54:48] Art Bell:  
+Would it? It wouldn't actually reach because my understanding of physics is, if you-
+
+[02:54:52] David Adair:  
+Would not.
+
+[02:54:52] Art Bell:  
+If you actually reached the speed of light, you would become infinite.
 
 [02:54:55] David Adair:  
 You right, is infinite curve. The only way to get around that problem, which I have no idea of doing, you would have to create some kind of, gosh, some kind of infinite curve dampener that would stop the effect of that kind of curvature problem.

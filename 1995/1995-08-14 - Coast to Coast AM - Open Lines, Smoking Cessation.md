@@ -739,10 +739,13 @@ You know, I- my sister told me something today. She was at a party and she heard
 I don't think so. As you know, his sisters and defense minister, a guy who ran the war, knows all the secrets, has defected to Jordan.
 
 [00:57:05] Caller 12:  
-Yeah, I know all that. I've been watching CNN and all that stuff. But you know, she just- she must- she heard that. I just want to see if anybody can confirm it or something. You know. All right.
+Yeah, I know all that. I've been watching CNN and all that stuff. But you know, she just- she must- she heard that. I just want to see if anybody can confirm it or something. You know.
+
+[00:57:16] Art Bell:  
+All right. Where-
 
 [00:57:16] Caller 12:  
-Where? Yeah. Wait. One more thing. You ever interviewed Bob Lazar?
+Yeah. Wait. One more thing. You ever interviewed Bob Lazar?
 
 [00:57:22] Art Bell:  
 Yes.
@@ -1989,13 +1992,19 @@ And I tell you, you know, here's the thing with it. Today, okay, it was a heat i
 Right.
 
 [01:55:25] Caller 30 (Chuck):  
-Okay, there are 500 new cadets there. Okay, that's 1%, right? Right. Well, 100 of the women had to go to the infirmary. So I mean, see, this gal is way overweight. Okay.
+Okay, there are 500 new cadets there. Okay, that's 1%, right?
+
+[01:55:30] Art Bell:  
+Mm-hmm.
+
+[01:55:30] Caller 30 (Chuck):  
+All right. Well, 100% of the women had to go to the infirmary. So I mean, see, this gal is way overweight. Okay.
 
 [01:55:40] Art Bell:  
 Well, that's what I said. I saw her on camera. She looked kind of heavy.
 
 [01:55:43] Caller 30 (Chuck):  
-You know, and now she's been fighting this thing for two years. She's had plenty of time to get in shape, but she was really serious. What she's going to do is she's going to get in there. She's going to drop out. She's going to hit the talk show circuit. She's going to write a book.
+You know, and now she's been fighting this thing for two years. She's had plenty of time to get in shape if she was really serious. What she's going to do is she's going to get in there. She's going to drop out. She's going to hit the talk show circuit. She's going to write a book.
 
 [01:55:55] Art Bell:  
 Yeah.

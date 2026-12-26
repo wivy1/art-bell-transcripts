@@ -50,13 +50,43 @@ He says, "How did things go?" And Gormley said, "Everything except for the hole 
 Yeah.
 
 [00:11:11] Christopher Ruddy:  
-And according to Cogswell, Gormley says, "Yeah, can you find a piece of the aircraft that could explain it? A bolt, or a cylinder, or a nut, or something that pounded into the head. And Cogswell dutifully did that, but he said to Gormley, "You know, do an autopsy. The man needs an autopsy." Obviously. Well, what he didn't realize at the time was that the body had already been released from Dover and embalmed. That was the day before. They didn't do an autopsy, and in fact, what he later finds out when he returns to the United States from other members that were present, and I have interviewed other members that were present at Dover. I'm not just relying on Cogswell. That when that initial X-ray was taken, yes, they destroyed it. They regauged the X-ray machine to lower the density so the metal fragments wouldn't appear. What? I know it sounds incredible. Now I have a copy of the initial X-ray, and you might ask me how did I get a copy?
+And according to Cogswell, Gormley says, "Yeah, can you find a piece of the aircraft that could explain it? A bolt, or a cylinder, or a nut, or something that pounded into the head. And Cogswell dutifully did that, but he said to Gormley, "You know, do an autopsy. The man needs an autopsy."
+
+[00:11:30] Art Bell:  
+Obviously.
+
+[00:11:31] Christopher Ruddy:  
+Well, what he didn't realize at the time was that the body had already been released from Dover and embalmed. That was the day before. They didn't do an autopsy, and in fact, what he later finds out when he returns to the United States from other members that were present, and I have interviewed other members that were present at Dover. I'm not just relying on Cogswell. That when that initial X-ray was taken,
+
+[00:11:56] Art Bell:  
+Yes.
+
+[00:11:57] Christopher Ruddy:  
+They destroyed it. They regauged the
+
+[00:12:00] Art Bell:  
+What?
+
+[00:12:00] Christopher Ruddy:  
+X-ray machine to lower the density so the metal fragments wouldn't appear.
+
+[00:12:05] Art Bell:  
+What?
+
+[00:12:06] Christopher Ruddy:  
+I know it sounds incredible. Now I have a copy of the initial X-ray, and you might ask me how did I get a copy?
 
 [00:12:13] Art Bell:  
 How did you get a copy?
 
 [00:12:14] Christopher Ruddy:  
-Well, it sounds like something right out of the X-Files, right? Yeah. Well, when the initial X-rays were thrown up on the light box there in the mortuary in the servicing area, the photographer took pictures of all of them.
+Well, it sounds like something right out of the X-Files, right?
+
+[00:12:17] Art Bell:  
+Yeah.
+
+[00:12:17] Christopher Ruddy:  
+Well, when the initial X-rays were thrown up on the light box there in the mortuary in the servicing area, the photographer took pictures of all of them.
 
 [00:12:28] Art Bell:  
 Oh.
@@ -736,7 +766,13 @@ Well, it appears that because we're overflowing in paper in Washington, that eac
 All right.
 
 [01:41:06] Richard C. Hoagland:  
-The procedure is that they're not supposed to destroy anything that's quote valuable. But the telephone records of the TVA in 1932, we probably don't need anymore. All right. Somehow, in this normal procedure, there is supposed to be a notification 90 days before destruction is to commence to the agency which has got its consignment and route to the shredders. And the notification is supposed to basically be a kind of a heads up, like, okay, guys, we're about to do this. Are you really sure you want us to destroy these records? Right. And the agency is supposed to respond if it doesn't. One of the key problems that Steve discovered in this procedure when he sat down with the head of the archives a couple days ago at our behest was that there is no fail safe where the agency has to respond yes or no. If it doesn't respond, in other words, if the archives does not get a no, we don't want you to do it. The archives proceeds as planned, which is really dumb management because you know the old dog ate my homework problem.
+The procedure is that they're not supposed to destroy anything that's quote valuable. But the telephone records of the TVA in 1932, we probably don't need anymore. All right. Somehow, in this normal procedure, there is supposed to be a notification 90 days before destruction is to commence to the agency which has got its consignment en route to the shredders. And the notification is supposed to basically be a kind of a heads up, like, okay, guys, we're about to do this. Are you really sure you want us to destroy these records?
+
+[01:41:41] Art Bell:  
+Right.
+
+[01:41:41] Richard C. Hoagland:  
+And the agency is supposed to respond if it doesn't. One of the key problems that Steve discovered in this procedure when he sat down with the head of the archives a couple days ago at our behest was that there is no fail safe where the agency has to respond yes or no. If it doesn't respond, in other words, if the archives does not get a no, we don't want you to do it. The archives proceeds as planned, which is really dumb management because you know the old dog ate my homework problem.
 
 [01:42:16] Art Bell:  
 Yes.

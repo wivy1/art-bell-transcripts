@@ -614,7 +614,37 @@ And actually Barbet did this work originally. And what it turned out is that whe
 Really.
 
 [01:39:50] Gilbert Lavoie:  
-However, when he placed the nail in the wrist, he found that the ligaments and bony area would actually hold up the body. So anatomically, this mark was correct, found in the wrist. So the other thing there is that if you can see that blood flow as it goes along, you can see that the arm had to be 60 degrees from the vertical. In other words, in the crucified position for blood to flow down and just follow gravity. So the position of the arm when this man died was in the position of crucifixion. By just sort of studying that blood mark and that blood flow, and finally, what was very interesting here, fascinating me is that he was a surgeon who worked in the 30s and 40s. There were situations where he had to amputate an arm, and each time he did this, he would place a nail through the wrist of this hand, an arm that had still muscles and nerves still active. And each time he did that, he noted that the thumb would go inside the palm of the hand, and therefore the back of the hand. If you look at your back of the hand with the palm, with the thumb inside the palm, you see four fingers and no thumbs, and that's what you see there on the shroud in that picture: four fingers and no thumbs. Right. So the question is, how could a let's say a 14th century artist have anticipated the scrutiny of a 20th century surgeon. In sort of, it's a very interesting phenomenon. Couldn't have. Could not have. No, I couldn't. No, this is a real. This is a real event, and we can even go a little further than going to my study. If you go to picture 62, that you have on your website, I'm right there, and you see you're at the arms, okay? Yes. And you see, but you see to the left there that there's this off-image blood mark. You see, it just goes right off the elbow.
+However, when he placed the nail in the wrist, he found that the ligaments and bony area would actually hold up the body. So anatomically, this mark was correct, found in the wrist. So the other thing there is that if you can see that blood flow as it goes along, you can see that the arm had to be 60 degrees from the vertical. In other words, in the crucified position for blood to flow down and just follow gravity. So the position of the arm when this man died was in the position of crucifixion. By just sort of studying that blood mark and that blood flow, and finally, what was very interesting here, fascinating me is that he was a surgeon who worked in the 30s and 40s. There were situations where he had to amputate an arm, and each time he did this, he would place a nail through the wrist of this hand, an arm that had still muscles and nerves still active. And each time he did that, he noted that the thumb would go inside the palm of the hand, and therefore the back of the hand. If you look at your back of the hand with the palm, with the thumb inside the palm, you see four fingers and no thumbs, and that's what you see there on the shroud in that picture: four fingers and no thumbs.
+
+[01:41:09] Art Bell:  
+Right.
+
+[01:41:10] Gilbert Lavoie:  
+So the question is, how could a let's say a 14th century artist have anticipated the scrutiny of a 20th century surgeon. In sort of, it's a very interesting phenomenon.
+
+[01:41:21] Art Bell:  
+Couldn't have. Could not have.
+
+[01:41:24] Gilbert Lavoie:  
+No, he couldn't. No, this is a real. This is a real event, and we can even go a little further than going to my study. If you go to picture 62,
+
+[01:41:37] Art Bell:  
+Okay.
+
+[01:41:38] Gilbert Lavoie:  
+That you have on your website,
+
+[01:41:40] Art Bell:  
+I'm right there.
+
+[01:41:41] Gilbert Lavoie:  
+And you see you're at the arms, okay?
+
+[01:41:43] Art Bell:  
+Yes.
+
+[01:41:44] Gilbert Lavoie:  
+And you see, but you see to the left there that there's this off-image blood mark. You see, it just goes right off the elbow.
 
 [01:41:51] Art Bell:  
 Yes.
@@ -626,13 +656,37 @@ In pools, like a little circle.
 Yes, I see it.
 
 [01:41:56] Gilbert Lavoie:  
-I didn't know for about three years. I started looking at that, and for about three years, I tried to figure out what that was. In fact, I asked all the experts, and I read the books, and no one knew what that was. So, and I couldn't figure out what it was and how it got there. And one day, I said, if I can only figure that out, I took a- I had a full-sized copy of the shroud in my home. Somebody had let me borrow, and I placed that. When I placed it over myself one day, and I discovered what that was. And in my book, of course, and also you can see on the website that what I did is I did transparency. I did a transparency of those blood marks and an arm, and I place it over volunteers. People that are looking at my website can see, and then they could see that when that cloth drapes around, it drapes not only in the front of the body, but drapes around the side of the arm, right, and touches the back of the upper arm, right, and there, and that is where that blood flow was. It was in the back of the arm, and then we go to the very next photo, which will be 65. Right there.
+I didn't know for about three years. I started looking at that, and for about three years, I tried to figure out what that was. In fact, I asked all the experts, and I read the books, and no one knew what that was. So, and I couldn't figure out what it was and how it got there. And one day, I said, if I can only figure that out, I took a- I had a full-sized copy of the shroud in my home. Somebody had let me borrow, and I placed that. When I placed it over myself one day, and I discovered what that was. And in my book, of course, and also you can see on the website that what I did is I did transparency. I did a transparency of those blood marks and an arm, and I place it over volunteers. People that are looking at my website can see, and then they could see that when that cloth drapes around, it drapes not only in the front of the body, but drapes around the side of the arm,
+
+[01:43:00] Art Bell:  
+Right.
+
+[01:43:01] Gilbert Lavoie:  
+And touches the back of the upper arm,
+
+[01:43:03] Art Bell:  
+Right.
+
+[01:43:04] Gilbert Lavoie:  
+And there, and that is where that blood flow was. It was in the back of the arm, and then we go to the very next photo, which would be 65.
+
+[01:43:16] Art Bell:  
+Right.
+
+[01:43:16] Gilbert Lavoie:  
+Are you there?
 
 [01:43:17] Art Bell:  
 I'm there. I'm there. I'm there.
 
 [01:43:18] Gilbert Lavoie:  
-And you can see, I hope, that the blood. What happened was that the blood. How it would flow? Well, you're right. It dripped from the wrist wound down the arm, around the elbow, pooled, and then dripped off the body. Which you know we all experience that when we wash our hands. I'm sure you feel that way, Art, too. I ask audiences, they all raise their hands when you wash your hands and you hold them up, waiting, looking for a towel or asking somebody for a towel, and you feel that water dripping down your elbow.
+And you can see, I hope, that the blood. What happened was that the blood
+
+[01:43:23] Art Bell:  
+How it would flow.
+
+[01:43:24] Gilbert Lavoie:  
+Well, you're right. It dripped from the wrist wound down the arm, around the elbow, pooled, and then dripped off the body. Which you know we all experience that when we wash our hands. I'm sure you feel that way, Art, too. I ask audiences, they all raise their hands when you wash your hands and you hold them up, waiting, looking for a towel or asking somebody for a towel, and you feel that water dripping down your elbow.
 
 [01:43:48] Art Bell:  
 Or if you want to experiment with this, just go get your hands all wet and hold it up in the manner depicted in photo 65, and you'll see exactly what happens.
