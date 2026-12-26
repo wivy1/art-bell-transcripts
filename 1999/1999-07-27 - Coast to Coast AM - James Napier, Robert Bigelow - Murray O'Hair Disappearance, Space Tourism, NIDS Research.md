@@ -461,7 +461,7 @@ That was a lot of fun, that show.
 It really was. It was a lot of fun. But boy, what you're about to do, your construction background just before we launched in all of it, you sort of built a lot of Las Vegas, didn't you? Your company?
 
 [00:43:21] Robert Bigelow:  
-Well, we're owner-builders. We're general contractors and licensed in several states, but we don't build for the. How can I put it? We're not. We don't hire ourselves out to contract for other people, so we build for our own portfolio.
+Well, we're owner-builders. We're general contractors and licensed in several states, but we don't build for the- How can I put it? We're not. We don't hire ourselves out to contract for other people, so we build for our own portfolio.
 
 [00:43:44] Art Bell:  
 Understood. So you construct for your own projects.

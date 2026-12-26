@@ -32,7 +32,7 @@ Sorry, arresting officer. It's been a how long has it been? A year?
 About 16 months.
 
 [00:05:27] Art Bell:  
-Six? Wow. I think it was last April. All right. Anyway, he called and begged you in more ways than one to stop this madness, to return to being a normal person. Get it? Well, I guess you had a job, or maybe you didn't have a job then. I'm losing track of it all. At any rate, he didn't want you to continue. Now, tell the people what it is that you made. You got the. What were you trying to make? What had you done? You first, you built a little scale model of what's called a Jacob's ladder, right?
+Six? Wow. I think it was last April. All right. Anyway, he called and begged you in more ways than one to stop this madness, to return to being a normal person. Get it? Well, I guess you had a job, or maybe you didn't have a job then. I'm losing track of it all. At any rate, he didn't want you to continue. Now, tell the people what it is that you made. You got the- What were you trying to make? What had you done? You first, you built a little scale model of what's called a Jacob's ladder, right?
 
 [00:06:02] Mike Marcum:  
 Yeah.

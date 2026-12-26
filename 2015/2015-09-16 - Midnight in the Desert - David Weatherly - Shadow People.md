@@ -593,7 +593,7 @@ Well, I ended up discussing this with John Keel, who, you know, he was kind of a
 What chat room are you in?
 
 [01:23:14] David Weatherly:  
-No, I was. I jumped on the. What's it called?
+No, I was. I jumped on the- What's it called?
 
 [01:23:19] Art Bell:  
 Don't know.

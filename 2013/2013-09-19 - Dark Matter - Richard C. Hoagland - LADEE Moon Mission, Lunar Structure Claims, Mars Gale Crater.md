@@ -870,7 +870,7 @@ Pretty damn cool shot, actually.
 Yeah, do you notice those horizontal thingies in the sky?
 
 [00:51:25] Art Bell:  
-I do. Looks like a. You know what it looks like? Looks like a wood fence.
+I do. Looks like a- You know what it looks like? Looks like a wood fence.
 
 [00:51:30] Richard C. Hoagland:  
 Or a staircase. You know.

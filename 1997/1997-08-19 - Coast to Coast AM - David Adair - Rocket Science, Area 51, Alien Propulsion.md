@@ -2159,7 +2159,7 @@ All right. In the meantime, his question is a good one.
 Right.
 
 [02:51:58] Art Bell:  
-Cold fusion right now is is much more of a. Let's see, what's the right word?
+Cold fusion right now is is much more of a- Let's see, what's the right word?
 
 [02:52:07] David Adair:  
 Holy Grail?

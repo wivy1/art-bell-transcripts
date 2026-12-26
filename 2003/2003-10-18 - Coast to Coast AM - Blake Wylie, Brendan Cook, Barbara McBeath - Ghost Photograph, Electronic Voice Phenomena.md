@@ -362,7 +362,7 @@ Well, here's where I want to ask you about something, and it is you once told me
 Yes, but they're easy access. You know. Our probably our hardest obstacle is getting permission to get in to a location to these various places.
 
 [00:52:40] Art Bell:  
-Right. All right. Well, then let us begin the. You know, I hesitate to say the evening's entertainment, but I guess that's what it is in a way. You've just got to hear this to believe it, folks. So you're about to hear it. The first group that we're going to hear from, I guess, is in a funeral director's home. Is that correct, or is it just one?
+Right. All right. Well, then let us begin the- you know, I hesitate to say the evening's entertainment, but I guess that's what it is in a way. You've just got to hear this to believe it, folks. So you're about to hear it. The first group that we're going to hear from, I guess, is in a funeral director's home. Is that correct, or is it just one?
 
 [00:53:05] Brendan Cook:  
 That's correct. It's actually it's the same funeral director's home.

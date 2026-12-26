@@ -101,7 +101,7 @@ Right.
 To do that, they need the original firearm. I just - that science has been debunked several times, and there are some experts that do testify on behalf of defendants from time to time. I don't remember the name of the organization that has done that research, but it is very conclusive that you know just because a bullet came from batch A one, it doesn't mean it couldn't have come from batch C two.
 
 [00:17:36] Art Bell:  
-I hear you. Yeah, I'm not an. I'm far from an expert on that, and I think long after you and I are long gone, sir, they're going to still be debating that assassination.
+I hear you. Yeah, I'm not an- I'm far from an expert on that, and I think long after you and I are long gone, sir, they're going to still be debating that assassination.
 
 [00:17:46] Caller 2 (Mike):  
 Mm-hmm. I agree.

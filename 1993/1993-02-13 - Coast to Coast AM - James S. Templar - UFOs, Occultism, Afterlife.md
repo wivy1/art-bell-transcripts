@@ -2045,7 +2045,7 @@ Well, he's just claiming sort of everything. He's sort of like a charlatan. But 
 Did you get all that, Mister Templar?
 
 [01:53:46] James S. Templar:  
-Yeah, I did. I mean, you can use. You know, it's like a. You know, it's the difference between being a caveman and going after a proper divination system and somebody who's more of a scientist. There are just better ways of doing it. Some people, like anything else, have some natural abilities. They pulled in something interesting, and this is usually the exception rather than the rule.
+Yeah, I did. I mean, you can use. You know, it's like a- you know, it's the difference between being a caveman and going after a proper divination system and somebody who's more of a scientist. There are just better ways of doing it. Some people, like anything else, have some natural abilities. They pulled in something interesting, and this is usually the exception rather than the rule.
 
 [01:54:04] Art Bell:  
 There are amateurs, and there are pros, is another way to put that, ma'am.

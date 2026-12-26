@@ -80,7 +80,7 @@ Is that right?
 Any attempt to process or compress the sound actually clips the top of the reversals off because they're actually occurring in the high tones of the speech. And processing clips the top of the wave, and you lose.
 
 [00:11:07] Art Bell:  
-Well, what I found absolutely fascinating that we hit on in the last show, when you're listening to reverse speech, you'll go along and you'll hear a lot of mumbo jumbo that doesn't mean anything. When you get to a reverse speech item that really is reverse speech, there is a kind of a. How did you describe it last time? A sort of a.
+Well, what I found absolutely fascinating that we hit on in the last show, when you're listening to reverse speech, you'll go along and you'll hear a lot of mumbo jumbo that doesn't mean anything. When you get to a reverse speech item that really is reverse speech, there is a kind of a- How did you describe it last time? A sort of a.
 
 [00:11:26] David John Oates:  
 Well, it's a sing-song tone. There's a distinct tonal shift. Is the words I generally use the the gibberish has has has a monotone tone to it. Then there's a split second gap just before the reversal occurs, and the tonality shifts very dramatically, and it takes on this sing-song melodious tone for the entire duration of the reversal. And when the reversal finishes, the gibberish slots back to the normal monotone tone. And when I'm teaching my classes, that's one of the very first things I teach my students to look for is what's that tonal shift, and you can feel it too. You can actually, you can feel it on a fairly deep level, and a lot of my students will know there's reversal there simply by the shift in tonality, but still not yet had their ears trained enough yet to pull out what that reversal means.

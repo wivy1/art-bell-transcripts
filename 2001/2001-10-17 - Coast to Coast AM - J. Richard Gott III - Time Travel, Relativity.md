@@ -185,7 +185,7 @@ Oh, that's all right.
 Listen, when you say postal bins, you mean like one of those canvas big postal bins with like the four wheels on them? Those things you get?
 
 [00:23:41] Art Bell:  
-No, this is a. See how could I describe it? It's about I don't know, probably about 3 feet by 2 feet, you know, and you have to heft it on each side. It's got a holder on each side. That's a bin, and you can fit thousands of letters in a bin. And we get mail typically three or four bins at a time. Give you an idea.
+No, this is a- See how could I describe it? It's about I don't know, probably about 3 feet by 2 feet, you know, and you have to heft it on each side. It's got a holder on each side. That's a bin, and you can fit thousands of letters in a bin. And we get mail typically three or four bins at a time. Give you an idea.
 
 [00:24:03] Caller 4:  
 There are, you know, are no snail mail. That means your emails are going to jump by about fifty thousand at least.

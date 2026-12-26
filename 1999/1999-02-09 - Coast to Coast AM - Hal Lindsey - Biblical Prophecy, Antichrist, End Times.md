@@ -3314,7 +3314,7 @@ Right.
 But there is a definite person because he's judged at the end.
 
 [03:15:15] Caller 22 (Dave):  
-Right. Correct. I believe it leads up to that, but there's got to be. You know, I see. You know, Satan is the. You know, the author of lies, the author of confusion.
+Right. Correct. I believe it leads up to that, but there's got to be. You know, I see. You know, Satan is the- you know, the author of lies, the author of confusion.
 
 [03:15:25] Hal Lindsey:  
 That. And you're correct. You're correct that there is a spirit of Antichrist that's here.

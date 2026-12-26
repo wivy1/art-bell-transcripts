@@ -506,7 +506,7 @@ It's very nasty.
 Really?
 
 [00:58:00] Daniel Pinchbeck:  
-Yeah. It smells nasty. It's just a. It's just weird. It has a kind of extraterrestrial tang to it. And the first thing that happens is that the whole area around you kind of fills with geometric patterns and runes and kind of strange symbols or of some sort.
+Yeah. It smells nasty. It's just a- it's just weird. It has a kind of extraterrestrial tang to it. And the first thing that happens is that the whole area around you kind of fills with geometric patterns and runes and kind of strange symbols or of some sort.
 
 [00:58:17] Art Bell:  
 Really?

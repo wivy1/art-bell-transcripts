@@ -152,7 +152,7 @@ And I love Terence. He is so much fun to interview.
 Oh, definitely, definitely. I've read so many of his works for so many years, and there's always he just blows me away.
 
 [00:23:50] Art Bell:  
-It actually makes a. You want to know something? It makes a lot of people angry. Do you know why? Because of course Terence has done. Apparently has led a rather pharmaceutical life, and yet he still remains so on top of it, so articulate. It's not exactly a poster point for the war on drugs.
+It actually makes a- You want to know something? It makes a lot of people angry. Do you know why? Because of course Terence has done. Apparently has led a rather pharmaceutical life, and yet he still remains so on top of it, so articulate. It's not exactly a poster point for the war on drugs.
 
 [00:24:16] Caller 3:  
 Well, that's a we both know where you and I and so many others know where what the war on drugs is about and where it's going.

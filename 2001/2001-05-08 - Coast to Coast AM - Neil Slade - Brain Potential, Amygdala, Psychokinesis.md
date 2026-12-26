@@ -470,7 +470,7 @@ I'm going to turn down the volume here on my computer.
 Yeah, that's fine. You'll just
 
 [00:55:39] Neil Slade:  
-Now you're talking about something around the neck of. Oh, it's just a. It looks like a medallion. It's a. It's a long. It's a long medallion that Lorne was wearing, and it's a I believe a piece of leather, and it's it does it's insignificant in this particular thing.
+Now you're talking about something around the neck of. Oh, it's just a- it looks like a medallion. It's a. It's a long. It's a long medallion that Lorne was wearing, and it's a I believe a piece of leather, and it's it does it's insignificant in this particular thing.
 
 [00:55:59] Art Bell:  
 Okay.

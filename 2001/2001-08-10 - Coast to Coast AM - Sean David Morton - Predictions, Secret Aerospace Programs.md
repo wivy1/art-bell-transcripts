@@ -86,7 +86,7 @@ It was a.
 Was there a bass content?
 
 [00:18:11] Sean David Morton:  
-It was kind of a high pitched, trilling sound. And at first we thought it was a. You know, at first we thought it could have been some sort of strange bug or something. But then we realized that when the cameras didn't work and all of the things that we had on us, because I mean everything just stopped working. All the video cameras that they had on us just went dead. And we'd left the car actually down at the bottom of the hill. I was sort of curious as to whether or not the we could actually start the cars up too.
+It was kind of a high pitched, trilling sound. And at first we thought it was a- you know, at first we thought it could have been some sort of strange bug or something. But then we realized that when the cameras didn't work and all of the things that we had on us, because I mean everything just stopped working. All the video cameras that they had on us just went dead. And we'd left the car actually down at the bottom of the hill. I was sort of curious as to whether or not the we could actually start the cars up too.
 
 [00:18:37] Art Bell:  
 Sean, I had somebody who recorded the sound of a UFO. It doesn't come across the telephone very well because it's there's a lot of bass content to it. But listen to this. Could you hear any of that?

@@ -1490,7 +1490,7 @@ Here are a couple other stations too that I had to chase you around because one 
 Mm-hmm. Such is the nature of propagation. But soon, soon there will be a signal available to you there in the Detroit area.
 
 [02:13:15] Caller 24 (Haley):  
-Fantastic. You know, one of the things I'd like to talk to you about is the. You know, we were talking about the cloning people with no heads and that kind of thing.
+Fantastic. You know, one of the things I'd like to talk to you about is the- you know, we were talking about the cloning people with no heads and that kind of thing.
 
 [02:13:27] Art Bell:  
 Yeah, I'm afraid that they have cloned already frogs and so forth without heads. So that technology is immediately transferable to human beings. Now there may be laws that say we can't do it, but you and I both know if we can, we probably will. Turn the radio off if you would, please.

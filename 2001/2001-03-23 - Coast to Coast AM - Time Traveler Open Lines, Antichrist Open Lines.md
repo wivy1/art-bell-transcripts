@@ -2494,7 +2494,7 @@ Well, see, you're actually a voyager in this whole scheme of things around. And 
 Okay, the problem here is that I hear that you're telling me I'll have a real Antichrist tonight, but I've answered so many that how am I to know when I've got the real McCoy on the line? Can you tell me that? Can you give me a little hint of some sort?
 
 [01:57:49] Caller 18:  
-Well, as we're following through, I could recharge again the magnets and boost up an hour or two. But there's no sense, so I'm going to go ahead and finish out the. What is it? Three hours that you're on.
+Well, as we're following through, I could recharge again the magnets and boost up an hour or two. But there's no sense, so I'm going to go ahead and finish out the- What is it? Three hours that you're on.
 
 [01:58:02] Art Bell:  
 Well, two hours and eleven minutes more.

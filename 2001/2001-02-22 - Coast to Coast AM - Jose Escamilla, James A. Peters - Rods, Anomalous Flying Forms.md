@@ -1457,7 +1457,7 @@ You know, we certainly need to. Now, I'm God. I'm looking at another video. This
 Which one's that?
 
 [01:34:59] Art Bell:  
-Let me see. Which one is it? Ta ta ta ta. ML3RM. Ah, you know what? Now I'm not sure. It was a. It was another jumper. Ah, it might be. Let's see, clear image of cave rod two. I think it's close-up image of a cave rod. That's it. Oh yeah, close-up image of a cave rod.
+Let me see. Which one is it? Ta ta ta ta. ML3RM. Ah, you know what? Now I'm not sure. It was a- it was another jumper. Ah, it might be. Let's see, clear image of cave rod two. I think it's close-up image of a cave rod. That's it. Oh yeah, close-up image of a cave rod.
 
 [01:35:22] Jose Escamilla:  
 Oh, that's one of the best ones too, man. That one shows the camera angle that was shot at shows the base jumper going into the hole. Now the guy is ready to open his chute. He's out of focus because the camera, you know, he's out of range of the focal length of the camera, and the rod zips through in between him and the camera.

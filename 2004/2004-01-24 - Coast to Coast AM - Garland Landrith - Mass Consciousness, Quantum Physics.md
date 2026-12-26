@@ -1066,7 +1066,7 @@ Right, right.
 Okay, an egg is what?
 
 [01:11:08] Garland Landrith:  
-The Global Consciousness Project. The eggs are those particular machines they're called. They're actually a. Let's see, what is it called? It's a. Well, it's a quantum random generator.
+The Global Consciousness Project. The eggs are those particular machines they're called. They're actually a- Let's see, what is it called? It's a. Well, it's a quantum random generator.
 
 [01:11:21] Art Bell:  
 Yep, they're computers, right?

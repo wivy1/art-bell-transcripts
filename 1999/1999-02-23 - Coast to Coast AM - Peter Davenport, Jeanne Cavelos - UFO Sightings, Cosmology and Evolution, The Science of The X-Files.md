@@ -1199,7 +1199,7 @@ Uh huh. Negative mass.
 Yeah.
 
 [02:42:54] Art Bell:  
-How do you have negative? I mean, mass is a. There is either no mass or there is mass, but how do you explain to somebody like me what negative mass is?
+How do you have negative? I mean, mass is a- there is either no mass or there is mass, but how do you explain to somebody like me what negative mass is?
 
 [02:43:06] Jeanne Cavelos:  
 Well, it's one of those things. It's not easy for scientists either. Negative mass. But it helps to think of mass as not, you know, like a weight in your hand. A lot of scientists believe mass is not such a simple thing as that. That it's actually kind of a little piece of frozen energy. Okay, from that Einstein's equation, we see energy and mass are kind of equivalent. You know, if you create an atomic bomb by converting some mass into energy,

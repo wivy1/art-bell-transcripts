@@ -810,7 +810,7 @@ Well, I was taking notes and I was listening for that answer. Now we can't. My r
 Oh.
 
 [01:41:05] William Thomas:  
-And the poundage. But I've got the. You know, I have the story. I can't go to source. However, when I asked him about the October 2001 military test.
+And the poundage. But I've got the- you know, I have the story. I can't go to source. However, when I asked him about the October 2001 military test.
 
 [01:41:15] Art Bell:  
 Yes,

@@ -1718,7 +1718,7 @@ I have a couple questions for Dr. Green. First one is: Have you met Dannion Brin
 You know, I know of Dannion and I've spoken to him on the phone. I've read his book and of course I'm very familiar with his story. But I don't think we've ever met personally.
 
 [02:39:18] Caller 9:  
-Oh, he's an. He seems like a nice guy. Okay. I have a cousin who last fall had a tree fall on her.
+Oh, he's an- he seems like a nice guy. Okay. I have a cousin who last fall had a tree fall on her.
 
 [02:39:24] J. Timothy Green:  
 Uh-huh.

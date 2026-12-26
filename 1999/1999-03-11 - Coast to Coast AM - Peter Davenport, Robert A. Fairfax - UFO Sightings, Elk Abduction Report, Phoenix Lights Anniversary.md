@@ -49,7 +49,7 @@ That is assuming I make the trip. I mean, according to this last faxer, it looks
 Yeah, along with the rest of us.
 
 [00:24:05] Art Bell:  
-Yeah. Anyway, the rest of us sinners. Harry, you do work for a. You're what? A salesperson?
+Yeah. Anyway, the rest of us sinners. Harry, you do work for a- You're what? A salesperson?
 
 [00:24:11] Caller 1 (Harry):  
 Yeah, I work in.

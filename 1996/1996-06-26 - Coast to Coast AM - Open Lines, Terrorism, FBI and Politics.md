@@ -2568,7 +2568,7 @@ That's a very, very honorable thing for you to have done.
 Now,
 
 [02:42:48] Art Bell:  
-Me, me, I got. All right, goodbye. I kept it. I admit it once anyway. I kept some change, and once I, once I kept everything that came out of a telephone too. So almost, it was like seven and a half bucks, something like that. Just cascaded out of the phone. God, what a great time that was! And then I emptied the. You know how you pull open those little phone things, and there's a little well in there, and I emptied that out, and I put it back in, and filled it up again, and it just kept filling up. It was so cool. And I know I remember buying a hamburger and a candy bar. So I have sinned. West of the Rockies, you're on the air.
+Me, me, I got. All right, goodbye. I kept it. I admit it once anyway. I kept some change, and once I, once I kept everything that came out of a telephone too. So almost, it was like seven and a half bucks, something like that. Just cascaded out of the phone. God, what a great time that was! And then I emptied the- you know how you pull open those little phone things, and there's a little well in there, and I emptied that out, and I put it back in, and filled it up again, and it just kept filling up. It was so cool. And I know I remember buying a hamburger and a candy bar. So I have sinned. West of the Rockies, you're on the air.
 
 [02:43:34] Caller 40 (Mitch, the Magic Christian):  
 King Arthur.

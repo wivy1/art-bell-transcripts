@@ -733,7 +733,7 @@ I don't think so.
 No. All right. Number two.
 
 [01:10:14] Caller 2 (Jack):  
-And number two question is: Is I watched a? I watched a. Oh, this is a. This is a supposedly a documentary UFO film. It was. It was something about the UFOs, supposedly that there there was there was aliens that came down here and landed somewhere in upper Spain in about 1956, and they had some technology that was absolutely fantastic, according to the documentary. I'm trying to think of the name of the movie. It was about a two-hour movie.
+And number two question is: Is I watched a? I watched a. Oh, this is a- this is a supposedly a documentary UFO film. It was. It was something about the UFOs, supposedly that there there was there was aliens that came down here and landed somewhere in upper Spain in about 1956, and they had some technology that was absolutely fantastic, according to the documentary. I'm trying to think of the name of the movie. It was about a two-hour movie.
 
 [01:10:46] Martin Caidin:  
 Who's the other question about this? If this, if their technology was so superior, and it was so available to people, why didn't we ever learn anything from it, and why has no one else ever seen this type of ship again?

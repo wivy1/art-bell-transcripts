@@ -1830,7 +1830,7 @@ I know when tomorrow's not coming, and so I've learned to live the value of ever
 It's going to be a hell of a fight. Can you tell people who's going to be there? I know you're going to be there.
 
 [02:15:38] Dannion Brinkley:  
-I know I'm going to be there, and if I can keep talking to you, I'm going to get you there because you create a. You know what, Art? You stir it up.
+I know I'm going to be there, and if I can keep talking to you, I'm going to get you there because you create a- You know what, Art? You stir it up.
 
 [02:15:46] Art Bell:  
 I know. Doctor Hawass is going to be there. There's, uh, Zahi Hawass.
