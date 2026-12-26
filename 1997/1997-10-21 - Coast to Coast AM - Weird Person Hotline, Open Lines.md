@@ -3949,7 +3949,7 @@ Why should you get special treatment?
 It's too late. I already got special treatment, and then you tried to change your mind.
 
 [03:06:11] Art Bell:  
-No, I treat you like everybody else. I'm fair to you. I'm. I try to be fair to everybody.
+No, I treat you like everybody else. I'm fair to you. I'm- I try to be fair to everybody.
 
 [03:06:16] Caller 34 (Ten):  
 Of course you're fair. That's not what I'm talking about.

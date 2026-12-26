@@ -419,10 +419,10 @@ Basically, yeah. If there's somewhere else in the area, they're not around where
 Well, you may have heard early in the program there was a lady who called from Arnold, Missouri.
 
 [00:14:48] Dan Doty:  
-Oh, I heard. Wait a minute.
+Oh, I heard. Wait a minute. She said-
 
 [00:14:50] Art Bell:  
-She was worried about going to sleep. She wanted.
+She was worried about going to sleep. She wanted-
 
 [00:14:52] Dan Doty:  
 I believe she said she was 100 miles south of it.
@@ -437,16 +437,19 @@ So you may have driven the Bigfoot her way.
 Ah, be unfortunate.
 
 [00:15:03] Art Bell:  
-Yeah, unfortunate. Yeah, 10 or 12 feet tall.
+Yeah, be unfortunate.
 
-[00:15:07] Unknown Speaker 2:  
+[00:15:04] Dan Doty:  
+Yeah.
+
+[00:15:05] Art Bell:  
+10 or 12 feet tall.
+
+[00:15:07] Dan Doty:  
 Mm-hmm.
 
-[00:15:08] Dan Doty:  
-A
-
-[00:15:09] Art Bell:  
-Hairy?
+[00:15:08] Art Bell:  
+Uh, hairy?
 
 [00:15:10] Dan Doty:  
 Very.
@@ -470,16 +473,22 @@ It's a little darker, actually.
 One I can tell from the other pictures when we had them is the creature hides behind trees or stays still so you can't see it.
 
 [00:15:28] Art Bell:  
-Yeah, but this one has its face out. That's the important part of this photograph.
+Yeah, but this-
+
+[00:15:28] Dan Doty:  
+They're also-
+
+[00:15:29] Art Bell:  
+This one has its face out. That's the important part of this photograph.
 
 [00:15:34] Dan Doty:  
 They're also extremely quiet, believe it or not.
 
 [00:15:38] Art Bell:  
-Look, Dan, I know you're just you know you're a layman, but what do you think these things are?
+Look, Dan, I know you're just- you know, you're a layman, but what do you think these things are?
 
 [00:15:44] Dan Doty:  
-All the things that's happened, they do have extraterrestrial connections, no doubt about it. Because I've seen too many reports that give them that kind of thing.
+From all the things that's happened, they do have extraterrestrial connections, no doubt about it. Because I've seen too many reports that give them that kind of thing.
 
 [00:15:58] Art Bell:  
 All right, tell us the story of how you got this daytime photograph.

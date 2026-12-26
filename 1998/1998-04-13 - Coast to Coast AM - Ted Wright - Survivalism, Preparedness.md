@@ -2177,10 +2177,10 @@ All right.
 Don't use very much.
 
 [02:21:26] Art Bell:  
-I understand, and I appreciate the hint. Thank you, but I would not call it double o seven. You know, somehow or another, adding something from a little vial, labeled 007, just-I mean-that was licensed to. Well, you remember. On my international line, your whoops would have been on the air. We missed you. Sorry about that. East of the Rockies, you're on the air.
+I understand, and I appreciate the hint. Thank you, but I would not call it double o seven. You know, somehow or another, adding something from a little vial, labeled 007, just-I mean-that was licensed to- well, you remember. On my international line, you're- whoops, would have been on the air. We missed you. Sorry about that. East of the Rockies, you're on the air.
 
 [02:21:49] Caller 21:  
-I am.
+I am?
 
 [02:21:50] Art Bell:  
 You are.
@@ -2195,7 +2195,7 @@ Ah, yes, it is.
 Let me turn my radio off.
 
 [02:21:56] Art Bell:  
-That's good. It's a good move. Always do that, and tell us where are you calling from.
+That's good. It's a good move. Always do that, and tell us, where are you calling from?
 
 [02:22:02] Caller 21:  
 I'm calling from West Haven.
@@ -2243,7 +2243,7 @@ All right.
 They ark 6,000 years ago.
 
 [02:22:27] Art Bell:  
-The ark.
+The ark?
 
 [02:22:28] Caller 21:  
 I said they ark 6,000 years ago.
@@ -2261,7 +2261,7 @@ I don't know what you're talking about.
 That is, there was a thermonuclear war 6,000 years ago. The Cro-Magnons ark 6,000 years ago.
 
 [02:22:55] Art Bell:  
-Now, the Cro-Magnons had a thermonuclear war.
+Now, the Cro-Magnons had a thermonuclear war?
 
 [02:22:59] Caller 21:  
 Where did the deserts come from? Why did they build pyramids?

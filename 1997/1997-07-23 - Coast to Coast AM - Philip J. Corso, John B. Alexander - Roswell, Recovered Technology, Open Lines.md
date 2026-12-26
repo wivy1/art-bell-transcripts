@@ -2902,7 +2902,7 @@ How you doing tonight?
 I'm fine.
 
 [03:20:03] Caller 24 (Richard):  
-I love your show.
+Good. I love your show.
 
 [03:20:03] Art Bell:  
 Thank you.
@@ -2911,37 +2911,37 @@ Thank you.
 I love all your shows, actually. Hey, I was wondering, did you get my picture that I sent you?
 
 [03:20:09] Art Bell:  
-Of
+Of?
 
 [03:20:09] Caller 24 (Richard):  
 I sent you pictures of the Hubble and one of the San Jose astronaut.
 
 [03:20:15] Art Bell:  
-Ah,
+Ah, how did-
 
 [03:20:15] Caller 24 (Richard):  
-and a birthday card
+And a birthday card.
 
 [03:20:17] Art Bell:  
-by by mail. You mean
+By mail, you mean?
 
 [03:20:19] Caller 24 (Richard):  
-right? Yeah, a long time ago though. It's been about a month.
+Right. Yeah, a long time ago though. It's been about a month.
 
 [03:20:22] Art Bell:  
 I must have it.
 
 [03:20:23] Caller 24 (Richard):  
-Priority mail. Yeah. Anyway, want to say good morning to you and enjoy all your shows and
+Priority mail. Yeah. Anyway, want to say good morning to you and enjoy all your shows and-
 
 [03:20:30] Art Bell:  
-Thank you. What you're actually going to get to do is what we call the honors.
+Thank you. What you're actually going to get to do is what we call the honors here.
 
 [03:20:34] Caller 24 (Richard):  
 I get the honors tonight.
 
 [03:20:35] Art Bell:  
-You get the honors.
+You get the honors, yep.
 
 [03:20:36] Caller 24 (Richard):  
 How about that?
