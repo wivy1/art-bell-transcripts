@@ -226,7 +226,7 @@ Well, I think that's my point. The Russians are just doing this. Now, what right
 Well, no kidding.
 
 [00:23:30] Art Bell:  
-And plus, plus, I think this guy who just wrote to me-he's got a good point. You know, they just conned us out of twenty-two billion dollars to feed their starving people, and they're up there putting giant mirrors in the sky.
+And plus, plus, I think this guy who just wrote to me-he's got a good point. You know, they just conned us out of $22 billion to feed their starving people, and they're up there putting giant mirrors in the sky.
 
 [00:23:41] Caller 4 (Jessie):  
 Well, they're all pretending not to be communists anymore.
@@ -619,7 +619,7 @@ I know.
 So
 
 [00:49:45] Art Bell:  
-I know nothing's going to benefit us. Not only that, but here we are sending 22 billion dollars to the Russians to feed their people, and they're using money to end the night time with 100 satellites. Now that's got to be very expensive.
+I know nothing's going to benefit us. Not only that, but here we are sending $22 billion to the Russians to feed their people, and they're using money to end the night time with 100 satellites. Now that's got to be very expensive.
 
 [00:49:58] Alex Collier:  
 You would think so. I mean, I would think it'd be a hell of a lot more money to put those things up than to pay for lights, you know, street lights in Siberia where nobody lives.

@@ -80,7 +80,7 @@ We did what we had to do. What I just said. We had to go and since we had alread
 Ed, there are many people who think they can account for what's going on in the sun right now. They think comets are impacting the sun, and sure enough, comets passing by close or impacting do seem to have an effect on the sun. Do you have any idea what's behind the activity that you are seeing with our sun? Any idea what the causative agent is? Why is our in other words, why is our sun beginning to go nuts? What's going on?
 
 [00:19:46] Edward A. Dames:  
-Well, I honestly have not looked, nor have I even thought about looking. I think it's a good question. My surmise is that based upon my not remote viewing, but my own research, is that the sun has an 11,500-year cycle, and every 11,500 years or thereabouts, the sun goes ballistic and fries the Earth, and that's why you that's why records of man don't go back more than 9,000 years. It takes about twenty five hundred years to rebuild society and then get rolling again.
+Well, I honestly have not looked, nor have I even thought about looking. I think it's a good question. My surmise is that based upon my not remote viewing, but my own research, is that the sun has an 11,500-year cycle, and every 11,500 years or thereabouts, the sun goes ballistic and fries the Earth, and that's why you that's why records of man don't go back more than 9,000 years. It takes about 2,500 years to rebuild society and then get rolling again.
 
 [00:20:17] Art Bell:  
 Because it's like some giant reset switch.
@@ -188,7 +188,7 @@ Well, I mean, the solar system is very a tight. It's a tight system. It is a sys
 Yeah,
 
 [00:33:32] Edward A. Dames:  
-It took about twenty five hundred years to get to have a new history for society to pop back what was left of it from the last deluge, and so we're talking about the antediluvian world. The reason I say deluge and talk about water is because what's going to happen eventually is the polar ice is going to melt on both poles.
+It took about 2,500 years to get to have a new history for society to pop back what was left of it from the last deluge, and so we're talking about the antediluvian world. The reason I say deluge and talk about water is because what's going to happen eventually is the polar ice is going to melt on both poles.
 
 [00:33:52] Art Bell:  
 It's doing that now.

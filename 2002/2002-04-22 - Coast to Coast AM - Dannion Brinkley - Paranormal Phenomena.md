@@ -29,7 +29,7 @@ You know, you know, Zecharia and I both travel with a bass and a vision, so thro
 I just got a fast blast from David in Berkeley, California, who just went and checked what Zecharia said, and he says, "I just checked the New York Times story, and they did have the all-important words 'extraterrestrial intelligence exorcised.'" So already the listeners are checking, and it's true.
 
 [00:06:35] Dannion Brinkley:  
-But the whole joy of just listening to Zecharia-the analogy-the analogy that you made of the Palestinians and the Israelis was absolutely brilliant, politically, also. Oh, this is good. To compliment you on that, Art, and now, but we left out when that final thirty-six hundred year period is coming into play. This planet that they're searching for, and if it's the same as he was talking, like the Mayan calendar, then it fits into a lot of the stuff that were in the boxes of knowledge.
+But the whole joy of just listening to Zecharia-the analogy-the analogy that you made of the Palestinians and the Israelis was absolutely brilliant, politically, also. Oh, this is good. To compliment you on that, Art, and now, but we left out when that final 3,600 year period is coming into play. This planet that they're searching for, and if it's the same as he was talking, like the Mayan calendar, then it fits into a lot of the stuff that were in the boxes of knowledge.
 
 [00:07:04] Art Bell:  
 The box. Well, we'll get to the boxes of knowledge. That's kind of rushing the story a little, but yeah, you're right. Of course. Where Where are you now? Are you at home?

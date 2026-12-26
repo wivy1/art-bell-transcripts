@@ -366,7 +366,7 @@ How much do you think you'd have to come up with to buy a suitcase nuke?
 Well, I'm sure you'd have to spend about 10 million bucks.
 
 [00:26:41] Art Bell:  
-10 million dollars?
+$10 million?
 
 [00:26:43] Philip Hoag:  
 I mean, I haven't gone out shopping lately, for one.
@@ -378,7 +378,7 @@ No, but I mean, it's a reasonable question. We've got people financing people li
 I mean, bin Laden isn't the only kid on the block.
 
 [00:26:54] Art Bell:  
-No, no, no. He's just one of the nastier bullies. And 10 million dollars? Why, 10 million dollars is not a lot for a state like Iraq, for example, to come up with. That's you know, it's well within their budgetary means.
+No, no, no. He's just one of the nastier bullies. And $10 million? Why, $10 million is not a lot for a state like Iraq, for example, to come up with. That's you know, it's well within their budgetary means.
 
 [00:27:08] Philip Hoag:  
 Well, there's reasonable evidence to show that Iran bought four weapons from the Soviet Union.

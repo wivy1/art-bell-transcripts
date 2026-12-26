@@ -496,7 +496,7 @@ Yeah, that's right, and that's not my suggestion. What I'm doing there is pickin
 Dinosaurs.
 
 [01:06:14] Graham Hancock:  
-Dinosaurs. What they call the KT event, when what is calculated to be an asteroid about 10 kilometers in diameter smacked into the Earth in the Gulf of Mexico, created a global firestorm, destabilized the crust of the Earth, sent huge plumes of volcanic smoke rising into the upper atmosphere, changed the climate completely, and in the process rendered extinct the dinosaurs that had been the masters of our planet for you know hundreds of millions of years. Before that, now the view of science was that impacts on this scale, what you call extinction-level events, are very rare. That they happen approximately once every hundred million years. Although how anybody could seriously expect the universe to be as predictable as that, I cannot imagine.
+Dinosaurs. What they call the KT event, when what is calculated to be an asteroid about 10 kilometers in diameter smacked into the Earth in the Gulf of Mexico, created a global firestorm, destabilized the crust of the Earth, sent huge plumes of volcanic smoke rising into the upper atmosphere, changed the climate completely, and in the process rendered extinct the dinosaurs that had been the masters of our planet for you know hundreds of millions of years. Before that, now the view of science was that impacts on this scale, what you call extinction-level events, are very rare. That they happen approximately once every 100 million years. Although how anybody could seriously expect the universe to be as predictable as that, I cannot imagine.
 
 [01:07:10] Art Bell:  
 Like every hundred million years, the alarm clock rings.

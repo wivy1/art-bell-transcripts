@@ -818,7 +818,7 @@ And again, I'm using kind of a weasel word. I'm saying significant. What's signi
 Where the million years came from, a lot of that I think was more politics than it was science. People were saying, "Okay, and so we're going to take the number that you chose. We're going to give ourselves a safety factor of ten because if it's going to be safe at a hundred thousand years, then it will be ultra safe at a million years. So that's maybe that's what we ought to do."
 
 [01:22:02] Art Bell:  
-So you think it would be relatively not safe in the first hundred thousand years?
+So you think it would be relatively not safe in the first 100,000 years?
 
 [01:22:08] Andrew Karam:  
 Well, let me give you some gradations on that.
@@ -842,7 +842,7 @@ Very.
 Yeah. So that takes us to about 1,000 years or so. 10,000 years, we're getting to the point where a lifetime of exposure to the thing and you know like household level proximity to a single spent fuel rod is probably not going to give you that much risk, but you wouldn't want to have an entire spent fuel bundle underneath your house. When you get to a hundred thousand years, that's to the point at which basically the radioactivity decays away to the point where you probably could spend the better part of a lifetime in reasonably close proximity to a bunch of it, and the risk from that would probably be no greater than the risk of driving.
 
 [01:23:33] Art Bell:  
-Alrighty, then let's use the hundred thousand year figure. It's what 10 times less than what the EPA said. What the heck? Let's use 100,000 years. Kind of dangerous for 100,000 years. Agreed?
+Alrighty, then let's use the 100,000 year figure. It's what 10 times less than what the EPA said. What the heck? Let's use 100,000 years. Kind of dangerous for 100,000 years. Agreed?
 
 [01:23:47] Andrew Karam:  
 Yeah.
@@ -1220,7 +1220,7 @@ Right. So kind of just you know eliminates the idea of having to store this stuf
 Yes, you're right. 150 years from now, who knows? And so, 100,000 or a million.
 
 [01:49:13] Caller 6 (Jared):  
-Yeah, I can't. I mean, you can't even fathom ideas that far off into the future, but you can see the progression of technology easily getting to that point within the next hundred, hundred fifty years. So your storage problems shorten down dramatically into hundreds of years instead of hundreds of thousands. Art, great, great show, big fan, longtime listener, great guest.
+Yeah, I can't. I mean, you can't even fathom ideas that far off into the future, but you can see the progression of technology easily getting to that point within the next 100, 150 years. So your storage problems shorten down dramatically into hundreds of years instead of hundreds of thousands. Art, great, great show, big fan, longtime listener, great guest.
 
 [01:49:39] Art Bell:  
 Thank you,

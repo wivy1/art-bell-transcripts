@@ -1102,7 +1102,7 @@ This was the belief before, Art, and this is what's different. It goes beyond th
 Sure.
 
 [01:27:06] Gregg Braden:  
-We change pH in our brain. We change ion potential across the cell walls. Absolutely. That's a technology. Because as we choose very specific kinds of thoughts and emotions, we're choosing the chemistry of our bodies. That is where we tie back into the ancient traditions. Because I believe in the only words they knew, fifteen hundred, two thousand, twenty-five hundred years ago, or even older. They left us the codes, literally the equations of logic and emotion that would allow us to enable these genetic links in our bodies and successfully carry us through this time in human history. That this pivotal point in human history.
+We change pH in our brain. We change ion potential across the cell walls. Absolutely. That's a technology. Because as we choose very specific kinds of thoughts and emotions, we're choosing the chemistry of our bodies. That is where we tie back into the ancient traditions. Because I believe in the only words they knew, 1,500, 2,000, 2,500 years ago, or even older. They left us the codes, literally the equations of logic and emotion that would allow us to enable these genetic links in our bodies and successfully carry us through this time in human history. That this pivotal point in human history.
 
 [01:27:51] Art Bell:  
 Let's take another specific to talk about for a second.

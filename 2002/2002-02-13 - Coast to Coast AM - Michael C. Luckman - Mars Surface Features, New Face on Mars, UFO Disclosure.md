@@ -1665,7 +1665,7 @@ That are right next to each other, that are composite artistic creation, where w
 Yes,
 
 [01:53:03] Richard C. Hoagland:  
-We have hundred-thousand-year-old examples in Paleolithic art.
+We have 100,000-year-old examples in Paleolithic art.
 
 [01:53:06] Art Bell:  
 Boy, I do see it, Richard. God,

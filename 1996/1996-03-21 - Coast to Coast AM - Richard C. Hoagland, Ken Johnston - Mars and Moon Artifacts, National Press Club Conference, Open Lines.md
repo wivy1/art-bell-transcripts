@@ -160,7 +160,7 @@ And I had one member of our team literally drive 10,000 miles coast to coast wit
 That's amazing.
 
 [00:14:38] Richard C. Hoagland:  
-Particularly that panorama, the one where you can see the intense geometric haze above the horizon, three sixty degrees around. That was misfiled, and they looked and they looked and they looked, and it was only because the head of the lab had remembered seeing that somewhere else, his own memory, that he was able to go and put his hands on it, and it was one of those puzzles. Like, well, God, how did this get in here? This shouldn't be in here. This is misfiled. So we put it in order, very complex order, months ago, to get comparison photographs so we could look at them side by side prior to, you know, this morning's briefing.
+Particularly that panorama, the one where you can see the intense geometric haze above the horizon, 360 degrees around. That was misfiled, and they looked and they looked and they looked, and it was only because the head of the lab had remembered seeing that somewhere else, his own memory, that he was able to go and put his hands on it, and it was one of those puzzles. Like, well, God, how did this get in here? This shouldn't be in here. This is misfiled. So we put it in order, very complex order, months ago, to get comparison photographs so we could look at them side by side prior to, you know, this morning's briefing.
 
 [00:15:19] Art Bell:  
 Sure.

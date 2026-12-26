@@ -2394,7 +2394,7 @@ Oh yeah.
 And the Odyssey. Now, was it the Odyssey harking back to the Grecian mythos, or was it the Odyssey harking back to Arthur C. Clarke and aliens tinkering with human evolution and paying us a visit? How's that for you, caller?
 
 [02:29:25] Caller 16:  
-Oh yeah, but like, it's- we're entering a cycle that occurs not only two thousand one hundred sixty years, but it's a period that occurs only 13,000 years.
+Oh yeah, but like, it's- we're entering a cycle that occurs not only 2,160 years, but it's a period that occurs only 13,000 years.
 
 [02:29:36] Richard C. Hoagland:  
 That's right. Going back to the ten thousand-

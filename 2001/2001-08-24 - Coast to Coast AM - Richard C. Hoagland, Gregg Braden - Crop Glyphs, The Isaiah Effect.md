@@ -1847,7 +1847,7 @@ Art, can- well, before we do that, can I just wrap up a little bit on the- what 
 All right, all right, go.
 
 [02:32:59] Gregg Braden:  
-So essentially, what this twenty five hundred year old text is saying is what we have discussed here tonight in the language of his day. Isaiah is saying that we live in a world of many quantum possibilities. All of them are very real, and what we feel within us determines which of those possibilities we awaken and experience in our lives. And it's identified as a lost modality of prayer.
+So essentially, what this 2,500 year old text is saying is what we have discussed here tonight in the language of his day. Isaiah is saying that we live in a world of many quantum possibilities. All of them are very real, and what we feel within us determines which of those possibilities we awaken and experience in our lives. And it's identified as a lost modality of prayer.
 
 [02:33:27] Art Bell:  
 And by the way, you have a picture of that text as one of the pictures you've included for tonight.

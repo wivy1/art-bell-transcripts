@@ -2781,7 +2781,7 @@ Five million to develop a prototype, you mean?
 That's basically it. Yes, Congressman Berkeley. I'll just say Berkeley and leave leave the last name out. He's a friend of mine who came personally here in '98 and wrote me a letter.
 
 [02:38:57] Art Bell:  
-Well, it's actually a hell of a good question. Can you believe then that given five million dollars, you could develop a unit that would power a house from, for lack of a better term, the ether?
+Well, it's actually a hell of a good question. Can you believe then that given $5 million, you could develop a unit that would power a house from, for lack of a better term, the ether?
 
 [02:39:10] John Hutchison:  
 I would think so. Yes, you need a good scientific team with an understanding of many aspects of engineering, and of microchip technology, vacuum depositing technology. It can be done. If it was done on a Manhattan-style project, art, it can be done.

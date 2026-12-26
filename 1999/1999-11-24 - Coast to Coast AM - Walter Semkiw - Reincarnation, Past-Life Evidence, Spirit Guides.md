@@ -592,7 +592,7 @@ Oh, you're not using it now?
 No, not for eight hundred, but but for long distance, local, and national, and international. I just joined the service.
 
 [00:41:35] Art Bell:  
-All right, Joe. Here's what I would say. I know you're anxious to, you know, get the word out. So I I know, and no doubt you get a little little kickback, right? But I'll take a look. I don't believe it. Forty nine dollars a month. I mean, I call over all over the world. Half of the shows I do are with people somewhere outside the country, so I will believe when I see. Coming up in a moment, a doctor who's got visual evidence of reincarnation. Should be very interesting. Coming to us from the San Francisco Bay Area, from the High Desert, where it's about 37 degrees out there right now. I'm Art Bell. Stay right there.
+All right, Joe. Here's what I would say. I know you're anxious to, you know, get the word out. So I I know, and no doubt you get a little little kickback, right? But I'll take a look. I don't believe it. $49 a month. I mean, I call over all over the world. Half of the shows I do are with people somewhere outside the country, so I will believe when I see. Coming up in a moment, a doctor who's got visual evidence of reincarnation. Should be very interesting. Coming to us from the San Francisco Bay Area, from the High Desert, where it's about 37 degrees out there right now. I'm Art Bell. Stay right there.
 
 [00:45:32] Art Bell:  
 This should give you some idea of what we're going to be talking about: reincarnation. That's what this song is all about, you know. And we've got a physician coming up.

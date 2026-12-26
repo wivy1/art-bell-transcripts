@@ -746,13 +746,13 @@ And yet in 1985 there were five billion. In 1800 there was only one billion on t
 Yeah, that's true.
 
 [00:56:16] Kent Hovind:  
-At the time of Christ, there was only a fourth of a billion. Well, plot those numbers on a piece of graph paper, and you'll find out it points to the population of man starting forty-four hundred years ago. It's a natural logarithmic, you know, hockey stick progression that you get with you know
+At the time of Christ, there was only a fourth of a billion. Well, plot those numbers on a piece of graph paper, and you'll find out it points to the population of man starting 4,400 years ago. It's a natural logarithmic, you know, hockey stick progression that you get with you know
 
 [00:56:32] Art Bell:  
-Forty-four hundred years.
+4,400 years.
 
 [00:56:34] Kent Hovind:  
-That'd be about twenty-four hundred BC. Which you get is Noah and his family getting off the ark about forty-four hundred years ago. You have highly intelligent people living 400 years for the first few generations, so the accumulated knowledge would not be lost so quickly like it is today. You know.
+That'd be about twenty-four hundred BC. Which you get is Noah and his family getting off the ark about 4,400 years ago. You have highly intelligent people living 400 years for the first few generations, so the accumulated knowledge would not be lost so quickly like it is today. You know.
 
 [00:56:53] Art Bell:  
 By the way, Doctor, have they found the ark? Is it that thing on Ararat? Is the ark found?

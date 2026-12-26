@@ -927,7 +927,7 @@ I know that the Canadian news people they had to get authorization for the telev
 Really?
 
 [00:48:48] John Hutchison:  
-If it destroyed a seventy-five thousand dollar camera,
+If it destroyed a $75,000 camera,
 
 [00:48:51] Art Bell:  
 That's a very good point. A very large electromagnetic field could wreak havoc with a very expensive camera. No doubt about it.

@@ -272,7 +272,7 @@ Get in touch with us. If you get in touch with General Media, and we'll handle a
 What you really want, though, are honest tests.
 
 [00:31:22] Bob Guccione:  
-Absolutely, we want the government to invest as little as five million dollars. Never mind the billions of billions that they've invested in cancer research, in their own special kind of cancer research, mind you, they don't use any alternative remedies, they haven't looked at anything else.
+Absolutely, we want the government to invest as little as $5 million. Never mind the billions of billions that they've invested in cancer research, in their own special kind of cancer research, mind you, they don't use any alternative remedies, they haven't looked at anything else.
 
 [00:31:43] Art Bell:  
 And the incidence of cancer per capita has increased

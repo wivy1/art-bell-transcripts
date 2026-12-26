@@ -711,7 +711,7 @@ Well, let's see here.
 I got into so much trouble. Could that possibly be true?
 
 [00:42:28] Roy A. Tucker:  
-Well, basically, what's going on is that the numbers are being cooked, sort of like the way people, the insurance companies determine what their risks are for various things like earthquakes and such. That's how they develop their actuarial tables. To give you an idea, the current population of the Earth is 6 billion people, and it's likely that oh, some object like 10 kilometers, like the K-T, the Cretaceous-Tertiary boundary impact event, will occur about once every say hundred million years or so.
+Well, basically, what's going on is that the numbers are being cooked, sort of like the way people, the insurance companies determine what their risks are for various things like earthquakes and such. That's how they develop their actuarial tables. To give you an idea, the current population of the Earth is 6 billion people, and it's likely that oh, some object like 10 kilometers, like the K-T, the Cretaceous-Tertiary boundary impact event, will occur about once every say 100 million years or so.
 
 [00:43:02] Art Bell:  
 Okay.
@@ -747,7 +747,7 @@ Megatons, yeah. In fact, the way it works, an object of say that would yield abo
 So if one of these were to hit Chicago?
 
 [00:45:30] Roy A. Tucker:  
-Oh, well, you know, drop a 20-megaton weapon on Chicago, you can figure it. It's you know, it's going to be a rare event, though. Those sort of things only happen about oh, let's see, about every hundred thousand years or so.
+Oh, well, you know, drop a 20-megaton weapon on Chicago, you can figure it. It's you know, it's going to be a rare event, though. Those sort of things only happen about oh, let's see, about every 100,000 years or so.
 
 [00:45:44] Art Bell:  
 Well, I thought you just said-

@@ -1918,7 +1918,7 @@ It's Sitchin's work. He thinks that the human race originated from the visitatio
 Three thousand six hundred.
 
 [01:56:29] Art Bell:  
-Thirty-six hundred years. Yes. Anything on that at all?
+3,600 years. Yes. Anything on that at all?
 
 [01:56:33] Terry Jamison:  
 I don't. I don't see that returning at all. Do you, Linda?
@@ -2729,13 +2729,13 @@ Hi, Art. My name is Ben. I'm calling from Moses Lake, Washington.
 Hi, Ben.
 
 [02:26:20] Caller 34 (Ben):  
-Hi. You know, I don't call talk shows, but I called one. I I live in Washington, and I called one in California, because I wanted to spread the word that we just passed a, an initiative to limit, car tabs to thirty dollars a year. To limit?
+Hi. You know, I don't call talk shows, but I called one. I I live in Washington, and I called one in California, because I wanted to spread the word that we just passed a, an initiative to limit, car tabs to $30 a year. To limit?
 
 [02:26:35] Art Bell:  
 I'm sorry. To limit what?
 
 [02:26:37] Caller 34 (Ben):  
-Car registration, to thirty dollars a year for everybody, no matter what your car's worth.
+Car registration, to $30 a year for everybody, no matter what your car's worth.
 
 [02:26:43] Art Bell:  
 Really?

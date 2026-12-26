@@ -185,7 +185,7 @@ And from there it heats up, and we get to our 72 hours. Now the other thing is, 
 No.
 
 [00:18:43] Stephen Quayle:  
-And so, you know, that's what's scary. By the way, it's interesting. Sixty-five hundred years ago, in the Indians' writings in the Mahabharata, they talk about a nuclear war. And so it's kind of interesting, isn't it? If that was one of the places in prehistory, even Dr. Oppenheimer of the famous Manhattan Project, the guy that brought us the atom bomb, he believed that the Indians were the first ones to actually experience ancient atomic warfare. Now people may say, well, that's really far out. But that guy was no slouch. And here we are, right now, sixty-five hundred years later, in the same battlefield, and they're ready to turn the seat of glass.
+And so, you know, that's what's scary. By the way, it's interesting. 6,500 years ago, in the Indians' writings in the Mahabharata, they talk about a nuclear war. And so it's kind of interesting, isn't it? If that was one of the places in prehistory, even Dr. Oppenheimer of the famous Manhattan Project, the guy that brought us the atom bomb, he believed that the Indians were the first ones to actually experience ancient atomic warfare. Now people may say, well, that's really far out. But that guy was no slouch. And here we are, right now, 6,500 years later, in the same battlefield, and they're ready to turn the seat of glass.
 
 [00:19:22] Art Bell:  
 And you're thinking the odds are pretty heavily in favor of this is going to happen, huh?

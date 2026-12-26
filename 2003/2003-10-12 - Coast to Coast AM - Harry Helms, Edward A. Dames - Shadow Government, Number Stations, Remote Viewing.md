@@ -601,7 +601,7 @@ Fifteen zero four five.
 Yes, sir.
 
 [00:36:18] Art Bell:  
-My guess would be that if somebody from the Mexican government were to come upon these broadcasters, it would be worse than a three thousand dollar fine.
+My guess would be that if somebody from the Mexican government were to come upon these broadcasters, it would be worse than a $3,000 fine.
 
 [00:36:30] Harry Helms:  
 They would probably disappear.
@@ -688,7 +688,7 @@ Okay, during the daytime, and this is daytime on the East Coast, they operate on
 Right.
 
 [00:40:18] Harry Helms:  
-At night, and again, this is night on the East Coast. Five two one one kilohertz. Both times in both frequencies in upper sideband. They run drills at irregular times, but usually once a week. But if there is a significant natural disaster or a terrorist strike, those are the two frequencies come to life almost 24 hours a day.
+At night, and again, this is night on the East Coast. 5211 kilohertz. Both times in both frequencies in upper sideband. They run drills at irregular times, but usually once a week. But if there is a significant natural disaster or a terrorist strike, those are the two frequencies come to life almost 24 hours a day.
 
 [00:40:44] Art Bell:  
 Yes. Did you did you hear what you would describe as even though you might not be able to understand a transmission, you can understand perhaps if it sounds frantic or it sounds dramatic in or different in some way than a normal test.

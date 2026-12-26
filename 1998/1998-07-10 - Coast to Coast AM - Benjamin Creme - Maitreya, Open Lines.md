@@ -683,7 +683,7 @@ Will promise, you know, the moon to humanity, but in fact he is really the devil
 Yes.
 
 [01:03:08] Benjamin Creme:  
-Which will be the next 2,350 to 500 years, plus half the succeeding age, the age of Capricorn, when the beast will be released once again. There will be another great war at that time, which will be fought out on the mental planes, and will end in a complete destruction of the forces of evil on this planet. It has been released on the astral planes for thousands of years. Over the last hundred thousand years, that war has been going on the astral planes, precipitated by Hitler and company onto the physical plane, really from 1914 to 1918, and then again from 1939 to 1945. Because from the Master's point of view, that is really one war which went underground in '18 and came up above ground again in 1939.
+Which will be the next 2,350 to 500 years, plus half the succeeding age, the age of Capricorn, when the beast will be released once again. There will be another great war at that time, which will be fought out on the mental planes, and will end in a complete destruction of the forces of evil on this planet. It has been released on the astral planes for thousands of years. Over the last 100,000 years, that war has been going on the astral planes, precipitated by Hitler and company onto the physical plane, really from 1914 to 1918, and then again from 1939 to 1945. Because from the Master's point of view, that is really one war which went underground in '18 and came up above ground again in 1939.
 
 [01:04:01] Art Bell:  
 You said that you.

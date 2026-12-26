@@ -1146,7 +1146,7 @@ Sure. On my site, I have some kind of minimal things you can do in that report. 
 Food,
 
 [01:53:58] Gary North:  
-Which you can get unbelievably cheap if you really want to. You can get the 100-pound sack of beans for thirty bucks and a 100-pound sack of rice for thirty bucks. People in the United States, in terms of food supply of the basic necessities, not the packaged stuff, but I mean the basic necessities, I bet probably only about 15% of our income goes directly to those necessities. So you don't buy the expensive packaged stuff, and you start going back to the basics, which are cheap, relatively cheap, and that is one of the very first things you do.
+Which you can get unbelievably cheap if you really want to. You can get the 100-pound sack of beans for 30 bucks and a 100-pound sack of rice for 30 bucks. People in the United States, in terms of food supply of the basic necessities, not the packaged stuff, but I mean the basic necessities, I bet probably only about 15% of our income goes directly to those necessities. So you don't buy the expensive packaged stuff, and you start going back to the basics, which are cheap, relatively cheap, and that is one of the very first things you do.
 
 [01:54:38] Art Bell:  
 Got to have water.
