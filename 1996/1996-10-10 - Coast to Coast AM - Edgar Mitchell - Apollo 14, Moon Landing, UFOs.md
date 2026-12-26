@@ -1985,7 +1985,7 @@ All right. Yeah. I'm sorry. I missed out on quite a bit. I was up on arts, WW, t
 World Wide Web.
 
 [02:22:41] Caller 14:  
-Right. Yes, sir. And I'm sorry, but anyway, Doctor Mitchell, I'd like to ask you. And excuse me if you've already, you know, answered this question before. But the last time I heard from you, you were on with Richard Holguin, and that you were discussing between the two of you the like the I guess you call it like the ether above the moon.
+Right. Yes, sir. And I'm sorry, but anyway, Doctor Mitchell, I'd like to ask you. And excuse me if you've already, you know, answered this question before. But the last time I heard from you, you were on with Richard Hoagland, and that you were discussing between the two of you the like the I guess you call it like the ether above the moon.
 
 [02:23:11] Edgar Mitchell:  
 Yeah, we have touched on that, caller. The fact is, I have been continuing the look into what into Hoagland's claims, and I've looked at a large number of photos in the last several months. I don't spend a great deal of time at it, but I've come to nothing that supports his position. Although I am going to Houston in the next month or so, and I'm going to get to the lab and look at a lot more photographs, and then maybe I can have something definitive.

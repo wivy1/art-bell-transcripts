@@ -3749,10 +3749,10 @@ What happened?
 Dust. Dust to dust.
 
 [02:50:20] Caller 51:  
-What? A device or
+What? A device or Mad Man Marcum?
 
 [02:50:23] Art Bell:  
-Madman Markham? Madman Markham.
+Mad Man Marcum.
 
 [02:50:24] Caller 51:  
 What do you mean?

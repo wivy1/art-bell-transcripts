@@ -1470,13 +1470,7 @@ Yeah.
 Well, see, you'd probably sit in there in your living room and figure I'm safe, and some total out of control truck would come careening down the road through your living room, take you out and plow through the other side.
 
 [02:14:48] Caller 2:  
-It could happen.
-
-[02:14:49] Art Bell:  
-But
-
-[02:14:50] Caller 2:  
-Then, then again, like Major James said, something rose up from the surface of Mars and knocked out Phobos too. I can't buy that. That's a bit too strange.
+It could happen. But then, then again, like Major James said, something rose up from the surface of Mars and knocked out Phobos Two. I can't buy that. That's a bit too strange.
 
 [02:15:00] Art Bell:  
 Well, did you know that Gordon Michael Scallion predicted that Phobos would break from its orbit and head toward Earth?
@@ -1997,14 +1991,14 @@ Yeah, Andrew, listening in Peoria, WTAZ. I'm wondering if you could ask Colonel 
 [02:35:59] Art Bell:  
 Major Dames and he's already gone, so I can't ask him now.
 
-[02:36:03] Caller 10 (Andrew):  
-Next show,
+[02:36:02] Caller 10 (Andrew):  
+Well, I mean, well, next show,
 
 [02:36:03] Art Bell:  
 Next show.
 
 [02:36:04] Caller 10 (Andrew):  
-Ask if about Sedona, Richard Holmgren, Sedona, and also the structures on the moon.
+Ask if about Sedona, Richard Hoagland, Sedona, and also the structures on the moon from Richard Hoagland.
 
 [02:36:10] Art Bell:  
 Yeah, all of that would have been good. Yes.

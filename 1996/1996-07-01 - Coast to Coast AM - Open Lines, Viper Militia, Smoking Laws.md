@@ -1505,7 +1505,13 @@ All right, for 30 more minutes, I am holding open my West of the Rockies line fo
 Hello.
 
 [01:50:23] Art Bell:  
-Hello. Starbell. Yes, turn your radio off, please.
+Hello.
+
+[01:50:24] Caller 24:  
+Art Bell?
+
+[01:50:25] Art Bell:  
+Yes, turn your radio off, please.
 
 [01:50:27] Caller 24:  
 I do. I have it off.
