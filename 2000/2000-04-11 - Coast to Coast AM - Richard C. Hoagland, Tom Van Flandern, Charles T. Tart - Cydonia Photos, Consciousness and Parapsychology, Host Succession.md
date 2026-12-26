@@ -1325,7 +1325,13 @@ Maybe, maybe not. They're in their own consciousness.
 They think so.
 
 [02:00:53] Charles T. Tart:  
-Yeah, in their own consciousness, they think so. Somebody listening from the outside may not be able to notice any difference. But used properly, these things can help. But there was a wonderful study back at the beginning when psychedelic research was still legal, on creative problem solving, where they took oh I don't know now let's say two dozen people who had to be creative as part of their living you know graphics designers, engineers, and so and they said, "Okay, you come in with a real-life problem that you're stuck on. You've been trying and trying, you don't get anywhere." They gave them a psychedelic session with low doses of LSD, actually with proper psychological preparation. Something like 98 of those people came up with practical, creative solutions. That is, they worked in real life. The other two decided the problems were pseudo problems that didn't deserve.
+Yeah, in their own consciousness, they think so. Somebody listening from the outside may not be able to notice any difference. But used properly, these things can help. But there was a wonderful study back at the beginning when psychedelic research was still legal, on creative problem solving, where they took oh I don't know now let's say two dozen people who had to be creative as part of their living you know graphics designers, engineers, and so and they said, "Okay, you come in with a real-life problem that you're stuck on. You've been trying and trying, you don't get anywhere." They gave them a psychedelic session with low doses of LSD, actually with proper psychological preparation. Something like 98% of those people came up with practical, creative solutions. That is, they worked in real life.
+
+[02:01:37] Art Bell:  
+What? What per- what?
+
+[02:01:37] Charles T. Tart:  
+The other two decided the problems were pseudo problems that didn't deserve.
 
 [02:01:40] Art Bell:  
 I'm sorry. What percentage?

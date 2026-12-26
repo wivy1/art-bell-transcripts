@@ -1996,7 +1996,13 @@ The biggest thing is that the markets. I had always thought that the markets thi
 Yes.
 
 [02:48:11] Sean David Morton:  
-And I'd always felt that the markets were going to hit a new high in approximately the fall of 2005. That we would actually see a high conservatively as high as about 14,000 or so, and liberally anywhere about 16,000. Now, the one other thing too is that I because I've been in error on the run of the stock market before the elections, I thought it would be about 11,000 or so before this. The fact that the market has actually stayed fairly stable, and that you have of the Fortune 500 companies, 80 of them in the past year have shown profits, only 3% have actually shown losses, but it's been balanced out because of the price of gas. The fact that the market hasn't spiked up the way I thought it was going to is actually great for the cycle. It actually it's actually buying us more time through the two thousand late two thousand five early two thousand.
+And I'd always felt that the markets were going to hit a new high in approximately the fall of 2005. That we would actually see a high conservatively as high as about 14,000 or so, and liberally anywhere about 16,000. Now, the one other thing too is that I because I've been in error on the run of the stock market before the elections, I thought it would be about 11,000 or so before this. The fact that the market has actually stayed fairly stable, and that you have of the Fortune 500 companies, 80 of them in the past year have shown profits, only 3% have actually shown losses, but it's been balanced out because of the price of gas. The fact that the market hasn't spiked up the way I thought it was going to
+
+[02:48:49] Art Bell:  
+Yes.
+
+[02:48:49] Sean David Morton:  
+is actually great for the cycle. It actually it's actually buying us more time through the two thousand late two thousand five early two thousand.
 
 [02:48:56] Art Bell:  
 I know you didn't get it right, but nevertheless, take a stab at where the market goes from here.

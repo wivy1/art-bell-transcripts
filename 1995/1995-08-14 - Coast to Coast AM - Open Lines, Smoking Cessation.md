@@ -1235,7 +1235,13 @@ Yeah, no, if you're in like Medicare or something like that, they give them to y
 Yeah, well, I'm not.
 
 [01:18:01] Caller 18:  
-Yeah, know what you mean. But there's another. There's a way that I was sent, and I know somebody that quit this way, and they say if you just follow it, supposedly 100 of the people that follow the routine quit. And what you do is you wrap a piece of paper around your cigarette pack, put a rubber band around it.
+Yeah, know what you mean. But there's another. There's a way that I was sent, and I know somebody that quit this way, and they say if you just follow it, supposedly 100% of the people that follow the routine quit.
+
+[01:18:15] Art Bell:  
+Mm-hmm.
+
+[01:18:15] Caller 18:  
+And what you do is you wrap a piece of paper around your cigarette pack, put a rubber band around it.
 
 Now, every time you want a cigarette, you unwrap it, you write the date, the time of the cigarette, and then you decide that point. Well, can I wait 10 minutes? And if you can, you continue. You wrap it back up, put it away. 10 minutes later, you still want a cigarette. Well, you smoke it. But then when you smoke it, you smoke it with your other hand, and you know how you usually smoke between your index finger.
 

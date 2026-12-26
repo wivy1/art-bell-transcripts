@@ -239,10 +239,10 @@ You're giving yourself a subconscious suggestion,
 Exactly, and it works. It really does.
 
 [00:40:44] Art Bell:  
-I will try it. I really, really, really do want to be able to do this now. Well,
+I will try it. I really, really, really do want to be able to do this. Now-
 
 [00:40:51] Albert Taylor:  
-That-that's 90 of it, right there, the desire.
+Well, that-that's 90% of it, right there, the desire.
 
 [00:40:54] Art Bell:  
 So when you went to your doctor, your doctor said, "Look, there is nothing physically wrong."

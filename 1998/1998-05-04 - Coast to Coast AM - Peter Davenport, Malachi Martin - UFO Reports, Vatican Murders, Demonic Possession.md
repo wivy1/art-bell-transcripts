@@ -230,10 +230,16 @@ Well, those of us who are engaged in the field of demonology always find, finall
 Well, in an academic sense, yes.
 
 [00:22:45] Malachi Martin:  
-In an academic sense, and that's a bit frightening because they're intelligent and they dodge issue, and the whole thing is very disturbing. And of course it goes back to the breakdown of the family as such in our population. I mean, take for instance the figure, which is solid, that 33 of all births are illegitimate.
+In an academic sense, and that's a bit frightening because they're intelligent and they dodge issue, and the whole thing is very disturbing. And of course it goes back to the breakdown of the family as such in our population. I mean, take for instance the figure, which is solid, that 33% of all births are illegitimate.
 
 [00:23:10] Art Bell:  
-33 of all births are illegitimate.
+33% of all births
+
+[00:23:12] Malachi Martin:  
+Yeah.
+
+[00:23:12] Art Bell:  
+are illegitimate.
 
 [00:23:13] Malachi Martin:  
 That's right.

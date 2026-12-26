@@ -1177,7 +1177,7 @@ Did you receive any message of any kind from her?
 Nothing, no. But that was just as true as could be.
 
 [02:00:20] Allan Botkin:  
-Yeah. You know, the Guggenheims make the point that 20 of the population have had ADC experiences spontaneously. However, if you lose a child to death or a spouse after many years of marriage, the incidence of ADCs goes all the way up to 66.
+Yeah. You know, the Guggenheims make the point that 20% of the population have had ADC experiences spontaneously. However, if you lose a child to death or a spouse after many years of marriage, the incidence of ADCs goes all the way up to 66%.
 
 [02:00:38] George Noory:  
 It does? It goes up that high?

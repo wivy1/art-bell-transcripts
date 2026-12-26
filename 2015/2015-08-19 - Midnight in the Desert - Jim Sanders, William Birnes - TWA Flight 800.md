@@ -662,7 +662,7 @@ Well, this is Benghazi. Should get pardoned. Yeah, it's Benghazi times a hundred
 Yeah, exactly.
 
 [01:10:54] Jim Sanders:  
-I personally believe that the audience that develops off of this is going to have to bang away at Fox. Fox is the only network that didn't get dirty over this, and Fox because it was brand new. It didn't even hardly exist at that time, and they gave me the lead that led me to the video 19 years later. But even Fox, it's because I work the right side of the street. When I was in politics, I was a Republican, and I worked professional politics. So Fox, as far as I'm concerned, with their 40 of the audience, is the one that people should really need to be banging away at.
+I personally believe that the audience that develops off of this is going to have to bang away at Fox. Fox is the only network that didn't get dirty over this, and Fox because it was brand new. It didn't even hardly exist at that time, and they gave me the lead that led me to the video 19 years later. But even Fox, it's because I work the right side of the street. When I was in politics, I was a Republican, and I worked professional politics. So Fox, as far as I'm concerned, with their 40% of the audience, is the one that people should really need to be banging away at.
 
 [01:11:29] Art Bell:  
 All right, hold it right there, guys. When I get back, I think we're going to open the phone lines, and if there's holes to shoot, pardon me, wasn't really a pun. I know the audience will shoot them. If you agree, if you've seen the video, if you have comments, you're welcome to make them. I'm going to open the phone lines, and we'll see what we get for these gentlemen: Bill Birnes, Jim Sanders,

@@ -1094,7 +1094,7 @@ Money's to be made on the upper ends.
 Yeah, so you're saying find out where the trends are toward the luxury items, toward whatever, and jump on board and be part of it. That's what you're saying,
 
 [01:33:04] Gerald Celente:  
-Exactly. And then you have other things, current events. You pick something up, an article. Was it farm-raised salmon, for instance, has about 10 higher amounts of cancer causing agents. And then you go back to the luxury items. Well, that 20 of the people are going to put more and more of their money where their mouth is. So we say more of the so-called clean foods. You know, get into those kind of markets.
+Exactly. And then you have other things, current events. You pick something up, an article. Was it farm-raised salmon, for instance, has about 10% higher amounts of cancer causing agents. And then you go back to the luxury items. Well, that 20% of the people are going to put more and more of their money where their mouth is. So we say more of the so-called clean foods. You know, get into those kind of markets.
 
 [01:33:33] Art Bell:  
 Clean foods. Describe what you mean by clean.

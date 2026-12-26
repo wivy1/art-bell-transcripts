@@ -2215,10 +2215,16 @@ And the fact is, 900 years ago, the average height was about five feet tall, as 
 No, no, no. I understand what you're saying, and I think it is true that as recently as 900 years ago, the average height was less.
 
 [02:50:26] Caller 4:  
-Yeah, and also it was mentioned that the Neanderthal brain was the same as ours. In fact, they were larger than ours by quite a bit, by maybe 10. So just just a note
+Yeah, and also it was mentioned that the Neanderthal brain was the same as ours. In fact, they were larger than ours by quite a bit, by maybe 10%. So just just a note to set the record straight.
 
 [02:50:41] Art Bell:  
-To. Gee, we only, as far as I know, use 10 of our brains. Right.
+Gee, we only, as far as I know, use 10% of our brains.
+
+[02:50:45] Lloyd Pye:  
+Right.
+
+[02:50:45] Caller 4:  
+Yeah. Well-
 
 [02:50:46] Lloyd Pye:  
 He's right in that, and when Ted said that, I think he meant just in general terms, about the same. I don't think he said specifically the same. They averaged about 1,500 cubic centimeters. Neanderthals did, and we average 1,400 cubic centimeters today as well.
