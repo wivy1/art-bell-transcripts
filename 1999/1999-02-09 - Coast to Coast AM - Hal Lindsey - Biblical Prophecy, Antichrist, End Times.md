@@ -2705,10 +2705,10 @@ Hi, this is Larry from Reno.
 Hello, Larry.
 
 [02:46:58] Caller 16 (Larry):  
-I have a question for you. You were talking about the Jesus coming back to Earth or coming back to within the next whenever. Let's say that the Antichrist was here. How would the Antichrist know that he was the Antichrist? And wouldn't they both have to be here at the same time? And if so, when was this thousand years that the Antichrist was supposed to reign?
+I have a question for you. You were talking about the Jesus coming back to Earth or coming back to within the next whenever. Let's say that the Antichrist was here. How would the Antichrist know that he was the Antichrist? And wouldn't they both have to be here at the same time? And if so, when was this 1,000 years that the Antichrist was supposed to reign?
 
 [02:47:22] Hal Lindsey:  
-Well, the Antichrist is not supposed to reign for a thousand years. It's Jesus who's supposed to reign for a thousand years.
+Well, the Antichrist is not supposed to reign for 1,000 years. It's Jesus who's supposed to reign for 1,000 years.
 
 [02:47:29] Art Bell:  
 1,000 years of peace, right?

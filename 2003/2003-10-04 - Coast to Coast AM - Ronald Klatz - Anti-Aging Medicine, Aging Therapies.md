@@ -934,7 +934,7 @@ So
 We're coming around finally. The pharmaceutical industry, the medical industry, is coming around to an understanding that medicine isn't just about broken bones or bleeding to death. It's about quality of life issues. It's about degenerative diseases, degenerative diseases commonly known as aging.
 
 [01:29:43] Art Bell:  
-Doctor, you feel that eventually, not today, but someday, a five thousand year human lifespan could be possible?
+Doctor, you feel that eventually, not today, but someday, a 5,000 year human lifespan could be possible?
 
 [01:29:51] Ronald Klatz:  
 Boy, that's a tough one. You know, bristlecone pines live maybe 5,000 years.
@@ -979,7 +979,7 @@ Okay.
 Today, living to be a hundred is no big deal. There's 80,000 Americans age one hundred and above in the United States. There's one point nine million Americans over the age of 65, and the fastest growing segment of our population is eighty-five. So talking about 100 years of ages doesn't raise any eyebrows anymore. So now I have to talk about people living to be one hundred and twenty to one hundred and fifty.
 
 [01:31:05] Art Bell:  
-Well, if you could, if you could live, I mean, it is one of the points that you sent me. You mentioned the five thousand year mark. If you could live to be 5,000 years old, doctor, then you could potentially, it seems, be immortal. Yes, immortal. I mean, five thousand, five million. Once you've lived that far beyond what we can live now, what's the diff?
+Well, if you could, if you could live, I mean, it is one of the points that you sent me. You mentioned the 5,000 year mark. If you could live to be 5,000 years old, doctor, then you could potentially, it seems, be immortal. Yes, immortal. I mean, five thousand, five million. Once you've lived that far beyond what we can live now, what's the diff?
 
 [01:31:26] Ronald Klatz:  
 There is probably once you get past a couple hundred years, there's no reason there's no reason why you have to die. Frankly, there are very plausible methods by which you could achieve practical immortality today. I'll tell you about a couple of them if you're interested.

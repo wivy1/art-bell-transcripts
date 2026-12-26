@@ -1497,7 +1497,7 @@ I'm sorry, whose children?
 Our children, sir. Hazel O'Leary's admission that we fed radiation to children, old people, pregnant women-would that be the same government you're talking about?
 
 [01:38:54] Caller 20:  
-That would be the same government, but we would-I mean, the press on it would be as such so early that they wouldn't have a chance to do something like that. You know what I'm saying? I mean, if you come out and you say I'm immortal, and you go to the news stations and you say I'm immortal, and you say clock me for a hundred years, NBC, and NBC clocks you for 100 years, and you don't age in a hundred years, the government is not going to be able to come and just say, okay, we're going to snatch this guy up, grind him up, and and and and and see what what made it that way.
+That would be the same government, but we would-I mean, the press on it would be as such so early that they wouldn't have a chance to do something like that. You know what I'm saying? I mean, if you come out and you say I'm immortal, and you go to the news stations and you say I'm immortal, and you say clock me for a hundred years, NBC, and NBC clocks you for 100 years, and you don't age in 100 years, the government is not going to be able to come and just say, okay, we're going to snatch this guy up, grind him up, and and and and and see what what made it that way.
 
 [01:39:28] Art Bell:  
 Well, you've got a point there. I mean, there's Dick Clark; they haven't ground him up yet.
