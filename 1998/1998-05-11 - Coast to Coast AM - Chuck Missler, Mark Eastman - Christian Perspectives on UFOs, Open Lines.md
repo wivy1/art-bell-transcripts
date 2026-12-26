@@ -815,21 +815,33 @@ Yes, it is correct. The inbreeding that occurs when, in fact, there are islands.
 Well, then it brings up this obvious question. Going back then to, in more ways than one, the beginning, we have we had Adam and Eve, and they no doubt had wild, unrestrained sex and had a child, but then that child, in other words, there was a big problem with diversity then.
 
 [00:58:40] Mark Eastman:  
-Well, remember, if as I contended before, if God indeed did make Adam and Eve, and if God, being omniscient, being created them, he we presume that he would have created them without any errors in the genetic code, so that inbreeding at that time
+Well, remember, if, as I contended before, if God indeed did make Adam and Eve, and if God, being omniscient, being- created them, he- we presume that he would have created them without any errors in the genetic code, so that
+
+[00:58:55] Art Bell:  
+Right.
+
+[00:58:55] Mark Eastman:  
+Inbreeding at that time-
 
 [00:58:56] Art Bell:  
-Would not have been
+Would not have been-
 
 [00:58:57] Mark Eastman:  
-Would have not have been an issue. It would not have produced mutants like today. If you marry your sister or a cousin, you have a very great increased risk of a genetic error that they might have that's a recessive combining with a recessive gene that you might have, and then it gets expressed as some horrible disease. There were no genetic errors at that time, and it wasn't until after the fall of man and thousands of years of the second law taking effect, and so
+Would have not have been an issue. It would not have produced mutants like today. If you marry your sister or a cousin, you have a very great increased risk of a genetic error that they might have that's a recessive combining with a recessive gene that you might have, and then it gets expressed as some horrible disease. There were no genetic errors at that time, and it wasn't until after the fall of man and thousands of years of the second law taking effect, and-
 
 [00:59:23] Art Bell:  
-We are a genetic mess right now.
+So we are a genetic mess right now.
 
 [00:59:25] Mark Eastman:  
-We are a genetic mess, and I have a job because of that.
+We are a genetic mess, and I have a job
 
 [00:59:29] Art Bell:  
+All right, all right, listen-
+
+[00:59:29] Mark Eastman:  
+Because of that.
+
+[00:59:30] Art Bell:  
 Listen, I understand. Hold on, we're at the bottom of the hour. Or as some wise person once said, nothing says loving like marrying your cousin. Anyway, we're going to break here at the bottom of the hour. As soon as Chuck Missler gets to a phone that works, he will join us. It should be an interesting night, don't you think? I'm Art Bell, descendant of question mark. We'll be right back.
 
 [01:01:45] Art Bell:  
@@ -1021,13 +1033,19 @@ No, I don't think so. So, and the thing that hit me, talking to Stan Friedman an
 How do we? By the way, is there any advice you can give to the listening audience with respect to how to discern when you're hearing disinformation or a paid disinformation agent? I ask that because everybody is accused of being one, including me, all the time. I get so sick of it. I finally tell people, yes, right. Yeah, I get my check every month. But for a second, let us be serious. Is there a way to know?
 
 [01:17:05] Chuck Missler:  
-I think the only way it almost becomes an exercise in cryptography in the sense that you have to judge the source and you have to put it against a fabric of background because good disinformation by its design and by the resources behind it
+I think the only way- it almost becomes an exercise in cryptography, in the sense that you have to judge the source, and you have to put it against a fabric of background. Because good disinformation, by its design,
+
+[01:17:21] Art Bell:  
+Is good.
+
+[01:17:21] Chuck Missler:  
+And by the resources behind it-
 
 [01:17:22] Art Bell:  
-Believable
+Believable.
 
 [01:17:23] Chuck Missler:  
-Should be not discernible as disinformation. So part of what one is faced with is putting together a perspective of multiple sources against the fabric of a world view or a background and that doesn't sound very pragmatic.
+Should be not discernible as disinformation. So part of what one is faced with is putting together a perspective of multiple sources against the fabric of a world view or a background. And that doesn't- that doesn't sound very pragmatic.
 
 [01:17:39] Art Bell:  
 Well, I could give you a really good example of what I thought was disinformation. You remember the whole Hale-Bopp thing with Courtney Brown?
@@ -1579,22 +1597,28 @@ It is that. That, and incidentally, the United States, which has its problems, i
 Right.
 
 [02:13:35] Chuck Missler:  
-And it's going to be serious.
+And-
+
+[02:13:35] Mark Eastman:  
+Art-
+
+[02:13:35] Chuck Missler:  
+It's going to be serious.
 
 [02:13:37] Mark Eastman:  
-Art, Chuck has two full-time researchers on his staff: Gordon McDonald and Colin Christie. And I think it'd be a great show to have the three of them on there to discuss this in detail because
+Art, Chuck has two full-time researchers on his staff: Gordon McDonald and Colin Christie. And I think it'd be a great show to have the three of them on there to discuss this in detail, because-
 
 [02:13:47] Art Bell:  
-I agree
+I agree.
 
 [02:13:47] Mark Eastman:  
-these guys could go on for hours giving you the details why this is such a big problem and I think it'd be a an excellent time for another another full show on
+These guys could go on for hours giving you the details why this is such a big problem, and I think it'd be an excellent time for another, another full show on that.
 
 [02:13:56] Art Bell:  
 So no matter what we do, it's going to happen?
 
 [02:13:59] Chuck Missler:  
-I think it's important for us as individuals to prepare for ourselves and our families
+I think it's important for us as individuals to prepare for ourselves and our families.
 
 [02:14:04] Art Bell:  
 Does that mean food and survival stuff and that sort of thing?

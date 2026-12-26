@@ -229,16 +229,16 @@ Back now to Marshall Barnes in Ohio. Marshall, I'm going to tell you a little st
 Maybe. You know, I'd love to see somebody try it again. I mean, that's one of the things that that I did. I didn't. I haven't messed around with like actual electrical voltages or anything like that. But what I did do I tested the theory about refraction of light because the key to the whole Philadelphia experiment thing for me that I found where I made my major breakthrough was this one portion of the book where the scientist talks about that if they didn't do it correctly they'd end up with an unsteady mirage effect and an uneven refraction of light
 
 [00:23:35] Art Bell:  
-Right
+Right.
 
 [00:23:35] Marshall Barnes:  
 So that told me two important things one that they were going for a mirage effect and number two that if it worked properly they'd have even refraction of light and so it would work
 
 [00:23:45] Art Bell:  
-So
+So what-
 
 [00:23:46] Marshall Barnes:  
-That made me think well I need to start seeing if with does refraction light cause weird optical effects and so through one of these weird coincidences called synchronicity it just so happens that the lenses for a special kind of glasses that went with a videotape I produced, which was a psychoactive rock music video album. These the lenses in these glasses caused strange optical illusions, and it turned out that what the lenses were called was do it. They were made of a material called diffraction film, and we started doing experiments with this diffraction film, and we started coming up with the same optical effects associated with the Philadelphia experiment, which proved that it is possible to make a solid object look like it's transparent or invisible. When we tested it inside, outside, daytime, nighttime, little objects, large objects. We even did it on a replica of a ship called the Santa Maria that you know the Christopher Columbus used.
+So that made me think, well, I need to start seeing if- does refracted light cause weird optical effects? And so, through one of these weird coincidences called synchronicity, it just so happens that the lenses for a special kind of glasses that went with a videotape I produced, which was a psychoactive rock music video album- these, the lenses in these glasses, caused strange optical illusions. And it turned out that what the lenses were called was- they were made of a material called diffraction film, and we started doing experiments with this diffraction film, and we started coming up with the same optical effects associated with the Philadelphia experiment, which proved that it is possible to make a solid object look like it's transparent or invisible. When we tested it inside, outside, daytime, nighttime, little objects, large objects. We even did it on a replica of a ship called the Santa Maria that you know the Christopher Columbus used.
 
 [00:24:45] Art Bell:  
 Sure.
@@ -262,19 +262,37 @@ Well, because for example, it's some people claim that there are records that sh
 Do you know was it the Eldridge that was involved?
 
 [00:27:44] Marshall Barnes:  
-That's what the story is. The story goes the Eldridge was the ship that was involved. Now, there is, for example, I talked to this one guy who was in the navy, who is in the navy, and he said he checked around. In fact, he doesn't even believe the story. But I never, I never debated with him. The, I didn't try to convince him on the story. I wanted information from him. And what I found out from him was that he couldn't find any records of the Eldridge being in Philadelphia, which doesn't mean anything because there was a separate group of records or something like that that were kept for ships that were the, that were part of the what they call the perming or degaussing process, which is where they change the magnetic signature of the boats, which is what the Office of Naval Research claims is where the story got started. The story that skeptics and people who have not really looked into the story the way I have will tell you is that you know the sailors probably were in bars somewhere and said oh they're going to make us invisible today meaning invisible to magnetic torpedoes but that's just totally ridiculous
+That's what the story is. The story goes the Eldridge was the ship that was involved. Now, there is, for example, I talked to this one guy who was in the navy, who is in the navy, and he said he checked around. In fact, he doesn't even believe the story. But I never, I never debated with him. The, I didn't try to convince him on the story. I wanted information from him. And what I found out from him was that he couldn't find any records of the Eldridge being in Philadelphia, which doesn't mean anything because there was a separate group of records or something like that that were kept for ships that were the- that were part of the- what he called deperming or degaussing process,
+
+[00:28:21] Art Bell:  
+Mm.
+
+[00:28:21] Marshall Barnes:  
+Which is where they change the magnetic signature of the boats, which is what the Office of Naval Research claims is where the story got started. You know, the story that skeptics and people who have not really looked into the story the way I have will tell you is that, you know, the sailors probably were in bars somewhere and said, "Oh, they're going to make us invisible today," meaning invisible to magnetic torpedoes. But that's just totally ridiculous.
 
 [00:28:45] Art Bell:  
-Marshall, if there had been such an experiment way back when and if sailors had ended up enmeshed in with the deck and all the horrible things that we hear about there is no way the military would have just said gee this is awful close the project don't do any more research that kind of result would have absolutely demanded more research
+Marshall, if there had been such an experiment way back when,
+
+[00:28:51] Marshall Barnes:  
+Mm-hmm.
+
+[00:28:52] Art Bell:  
+And if sailors had ended up enmeshed in with the deck and all the horrible things that we hear about,
+
+[00:28:58] Marshall Barnes:  
+Mm-hmm.
+
+[00:28:59] Art Bell:  
+There is no way the military would have just said, "Gee, this is awful. Close the project. Don't do any more research." That kind of result would have absolutely demanded more research.
 
 [00:29:11] Marshall Barnes:  
-Well this is what happened
+Well, this is what happened.
 
 [00:29:13] Art Bell:  
-And so it must have continued and I wonder where we are today.
+And so it must have continued, and I wonder where we are today.
 
 [00:29:16] Marshall Barnes:  
-Well, okay, here to give you some insight on that. Basically, what we have is situation where the way the story goes, it went wrong. It said, "Forget it." We've got it. We've got. We have to concentrate on things that are going to work because we have to win this war. And so they went on that, and then like everyone's kind of pulled off the experiment, going to work on the atomic bomb, basically. So, but after the war, there was some review the way the way the stories go. There was some review of what could be done in terms of you know, is it possible to do anything with this stuff at all? In fact, there was rumors about various versions of this project being tested at different universities around the country. But this is what we can't know for sure. There is, for example, the coding for the Philadelphia experiment was Project Rainbow. Now, radar invisibility was supposed to be part of the project as well. In 1956, I believe it was, the CIA was running the U-2 spy plane program, and when they knew that the Soviets were getting close to being able to track the U-2 spy plane, they made a special effort to reduce the radar signature of the U-2 spy plane, and they called that project they called that Project Rainbow as well.
+Well, okay, here, just to give you some insight on that. Basically, what we have is a situation where, the way the story goes, it went wrong. They said, "Forget it." We've got it. We've got. We have to concentrate on things that are going to work because we have to win this war. And so they went on that, and then like everyone's kind of pulled off the experiment, going to work on the atomic bomb, basically. So, but after the war, there was some review the way the way the stories go. There was some review of what could be done in terms of you know, is it possible to do anything with this stuff at all? In fact, there was rumors about various versions of this project being tested at different universities around the country. But this is what we can't know for sure. There is, for example, the coding for the Philadelphia experiment was Project Rainbow. Now, radar invisibility was supposed to be part of the project as well. In 1956, I believe it was, the CIA was running the U-2 spy plane program, and when they knew that the Soviets were getting close to being able to track the U-2 spy plane, they made a special effort to reduce the radar signature of the U-2 spy plane, and they called that project they called that Project Rainbow as well.
 
 [00:30:27] Art Bell:  
 Rainbow. Again.
@@ -1105,22 +1123,34 @@ Which, Art, creates an implosion.
 Okay.
 
 [01:18:56] Caller 13:  
-Inside the wave, which would generate the field. However, you can't cloak the EMF. There's no way.
+Inside the wave, which would generate the field.
+
+[01:19:00] Marshall Barnes:  
+Right.
+
+[01:19:00] Caller 13:  
+However, you can't cloak the EMF. There's no way.
 
 [01:19:07] Marshall Barnes:  
-Oh no,
+Oh, no, you're not trying to cloak the EMF anyway. In fact, EMF is supposed to be- is causing this disruption of the air and the water molecules in the area,
 
-[01:19:07] Caller 13:  
-You're not
+[01:19:16] Art Bell:  
+Mm.
 
-[01:19:07] Marshall Barnes:  
-Trying to cloak the EMF anyway. In fact, EMF is supposed to be is causing this disruption of the air and the water molecules in the area, and the salt water is feeding all this material into the field, which adds to the mirage. Basically, it's a lens. You're creating a weird lens around the boat that's going to give you that kind of right, the right kind of refraction of light that caused the invisibility effect. I mean, putting it in salt water was just like, I mean, it was just perfect because the fuel to feed into the effect that you want is right all around the boat.
+[01:19:16] Marshall Barnes:  
+And the salt water is feeding all this material into the field, which adds to the mirage. Basically, it's a lens. You're creating a weird lens around the boat that's going to give you that kind of right- the right kind of refraction of light that caused the invisibility effect. I mean, putting it in salt water was just like- I mean, it was just perfect because
+
+[01:19:39] Art Bell:  
+Conductivity.
+
+[01:19:39] Marshall Barnes:  
+The fuel to feed into the effect that you want is right all around the boat.
 
 [01:19:42] Art Bell:  
-Sure, the conductivity of salt water is
+Sure. The conductivity of salt water is-
 
 [01:19:45] Marshall Barnes:  
-Exactly
+Exactly.
 
 [01:19:46] Art Bell:  
 Well understood.
@@ -1129,10 +1159,10 @@ Well understood.
 Right.
 
 [01:19:48] Art Bell:  
-So all in all, you're convinced all of this is real, and you're going to lay out all this evidence at Columbus State Community College. Yeah,
+So all in all, you're convinced all of this is real, and you're going to lay out all this evidence at Columbus State Community College. Is that correct?
 
 [01:19:58] Marshall Barnes:  
-Not only that, I even have a documentary I produced called "The Quantum Quantum Conspiracy" from the Philadelphia experiments. A videotape. It's got the video footage of our experiments with light on it. It goes into the background of the Montauk Project and all this other stuff that's associated with it, and what it all means for what's going on right now and what's going to happen in the future, and I'm also got a book that I'm finishing up now, which should be I've got a couple publishers interested in it. We haven't locked the deal down on that yet, but it will be also coming out as an audio book, and it's called The Case for the Philadelphia Experiment.
+Yeah, not only that, I even have a documentary I produced called "The Quantum Quantum Conspiracy" from the Philadelphia experiments. A videotape. It's got the video footage of our experiments with light on it. It goes into the background of the Montauk Project and all this other stuff that's associated with it, and what it all means for what's going on right now and what's going to happen in the future, and I'm also got a book that I'm finishing up now, which should be I've got a couple publishers interested in it. We haven't locked the deal down on that yet, but it will be also coming out as an audio book, and it's called The Case for the Philadelphia Experiment.
 
 [01:20:31] Art Bell:  
 Well, do you expect a big crowd for your address?
@@ -3538,25 +3568,25 @@ Yes, this did happen.
 I know.
 
 [03:09:43] Caller 51 (Tom):  
-It did happen.
+It did happen. Strange things.
 
 [03:09:44] Art Bell:  
 I know, and then a couple of people have mutilated themselves recently in Phoenix.
 
 [03:09:50] Caller 51 (Tom):  
-Yes, and also a woman
+Yes, and also a woman-
 
 [03:09:54] Art Bell:  
-Threw a baby into
+Threw a baby into-
 
 [03:09:55] Caller 51 (Tom):  
-Threw a baby and also a woman
+Threw a baby, and also a woman-
 
 [03:09:55] Art Bell:  
-What's going on in Phoenix?
+What's going on in Phoenix, anyway?
 
 [03:09:57] Caller 51 (Tom):  
-I don't know. I don't know.
+I don't know. I don't know. Strange things.
 
 [03:09:58] Art Bell:  
 Aren't the people in Phoenix asking themselves that?

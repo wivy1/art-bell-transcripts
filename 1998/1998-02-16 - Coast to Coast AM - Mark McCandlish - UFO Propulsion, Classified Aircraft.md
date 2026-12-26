@@ -1424,34 +1424,79 @@ Well, I just wanted to say that my mother and I. I'm kind of nervous because it'
 Right.
 
 [02:32:21] Caller 11 (Katie):  
-And we were up here and looking at the stars and everything because there's supposed to be a meteorite and everything. We're watching it. Last time we saw this cluster of stars and it was like I don't know a triangular shape, but it was. I mean, it was just like stars, but they blinked at the same time.
+And we were up here and looking at the stars and everything because there's supposed to be a meteorite and everything. We're watching it. Last time we saw this cluster of stars and it was like I don't know a triangular shape, but it was. I mean, it was just like stars,
 
-[02:32:39] Art Bell:  
+[02:32:36] Mark McCandlish:  
+Mm-hmm.
+
+[02:32:37] Caller 11 (Katie):  
+But they blinked at the same time.
+
+[02:32:39] Mark McCandlish:  
 Sure.
 
 [02:32:39] Caller 11 (Katie):  
-And they were going away from us, and you know, I was just kidding around, and my mom and I were watching. I said, "Hey, we're over here," you know. Last time it came towards us. I mean, got right up to us, and now I was like getting scared.
+And they were going away from us, and you know, I was just kidding around, and my mom and I were watching. I said, "Hey, we're over here," you know.
+
+[02:32:46] Mark McCandlish:  
+Mm-hmm.
+
+[02:32:47] Caller 11 (Katie):  
+Last time it came towards us. I mean, got right up to us, and now I was like getting scared.
 
 [02:32:53] Mark McCandlish:  
 How big do you think this thing was?
 
 [02:32:56] Caller 11 (Katie):  
-I don't know. I mean, honestly, I mean, it had to be because I mean it looked about probably about let's see two probably about ten stars together and you know how stars are away from you I mean they're big looking and I mean and then I was like no I'm just kidding go away you know I mean I got petrified my mom was like just calm down it's okay and I said did you see that and she goes yes I did and I said I don't want that you know and it went away
+I don't know. I mean, honestly, I mean, it had to be huge, because, I mean, it looked about- probably about, let's see, two- probably about ten stars together. And you know how stars are away from you?
+
+[02:33:13] Mark McCandlish:  
+Sure.
+
+[02:33:13] Caller 11 (Katie):  
+I mean, they're big
+
+[02:33:14] Mark McCandlish:  
+Mm-hmm.
+
+[02:33:14] Caller 11 (Katie):  
+Looking. And I mean, and then I was like, "No, I'm just kidding. Go away, go away," you know. I mean, I got petrified. My mom was like, "Just calm down. It's okay."
+
+[02:33:23] Mark McCandlish:  
+Mm-hmm.
+
+[02:33:23] Caller 11 (Katie):  
+And I said, "Did you see that?" And she goes, "Yes, I did." And I said, "I don't want that," you know, and it went away.
+
+[02:33:29] Mark McCandlish:  
+Hmm.
+
+[02:33:30] Caller 11 (Katie):  
+I mean, it-
+
+[02:33:30] Art Bell:  
+All right, there are- there-
 
 [02:33:31] Mark McCandlish:  
-I mean, were you ever able to pick out a silhouette of what the actual shape of the vehicle looked like
+Did you ever- were you ever able to pick out a silhouette of what the actual shape of the vehicle looked like?
 
 [02:33:35] Caller 11 (Katie):  
-It looked triangular
+It looked triangular.
+
+[02:33:37] Mark McCandlish:  
+Mm-hmm.
 
 [02:33:39] Mark McCandlish:  
-Was it an elongated triangle or was it like an equilateral three equal sides?
+Was it an elongated triangle, or was it like an equilateral, three equal sides?
 
 [02:33:45] Caller 11 (Katie):  
-Equal.
+Well, probably equal.
 
-[02:33:45] Art Bell:  
-Okay. All right. Well, there you go. From rural Arkansas, I mean, I could sit here and take report after report like that.
+[02:33:48] Mark McCandlish:  
+Okay.
+
+[02:33:49] Art Bell:  
+All right. Well, there you go. From rural Arkansas, I mean, I could sit here and take report after report like that.
 
 [02:33:55] Mark McCandlish:  
 True. Just for her edification, one of the eyewitnesses that I've spoken to who saw a similar vehicle near Plant 42 in Lancaster in 1987 indicated that she had seen multitudes of little lights on the belly of the vehicle as it passed overhead, that seemed to be passing across its underside at about the same pace as the star background was moving behind it, so that it gave the illusion of well, sort of a starfield camouflage, if you will. You really couldn't see it unless you could pick out the silhouette of the craft itself.

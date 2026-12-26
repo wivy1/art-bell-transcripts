@@ -1027,31 +1027,37 @@ Well, for example, I was in I was working in the Tampa Bay area when the Morgan 
 Wait, wait, wait, wait. What's a P wave?
 
 [01:46:18] Charles Watson:  
-That's the first initial wave that that hit. They're the faster waves. there's a whole bunch of different.
+That's the first initial wave that hit. They're the faster waves. There's a whole bunch of different-
 
 [01:46:25] Art Bell:  
-It doesn't mean what you do when you feel it.
+So it doesn't mean what you do when you feel it.
 
 [01:46:27] Charles Watson:  
-Right, right. And ran outside and and sitting you know standing next to this tilt up office complex building and there was some railroad tracks and sure sure enough here comes the seismic waves down the railroad track and I could see the tracks rise and fall
+Right.
+
+[01:46:28] Art Bell:  
+Oh, okay.
+
+[01:46:28] Charles Watson:  
+Right. And so I ran outside and- sitting, you know, standing next to this tilt-up office complex building, and there was some railroad tracks, and sure, sure enough, here comes the seismic waves down the railroad track, and I could see the tracks rise and fall.
 
 [01:46:44] Art Bell:  
-Oh no rise and fall
+Oh, no!
 
 [01:46:46] Charles Watson:  
-As each wave passed by and then and as they passed by me it was almost like I was surfing and we were about 50 miles maybe 60 miles from the epicenter and
+And rise and fall as each wave passed by. And then, and as they passed by me, it was almost like I was surfing. And I- we were about 50 miles, maybe 60 miles from the epicenter, and-
 
 [01:46:57] Art Bell:  
-As a geologist you're sort of dispassionately standing there going cool
+As a geologist, you're sort of dispassionately standing there going, "Cool."
 
 [01:47:02] Charles Watson:  
-Oh yeah oh yeah you know I was I had my hand on the building and you know looking over there was this huge cement thing where they make concrete and this big tower and I was watching this thing oscillate and making sure my truck wasn't in its way. But it was. You know, I was up in Humboldt County in 1980 when they had a 7.0 earthquake up there, and that was a they had a freeway come down and a lot of damage, and we were going through Humboldt County, California.
+Oh, yeah. Oh, yeah. You know, I was- I had my hand on the building and, you know, looking over, there was this huge cement thing where they make concrete, and this big tower, and I was watching this thing oscillate and making sure my truck wasn't in its way. But it- it was- you know, I was up in Humboldt County in 1980 when they had a 7.0 earthquake up there, and that was a- they had a freeway come down and a lot of damage, and we were going through- that's Humboldt County, California.
 
 [01:47:32] Art Bell:  
-Ah, yes, I know the area. In fact, there are so many people smoking pot there; it's a wonder that anybody even notices. It is
+Ah, yes, I know the area. In fact, there are so many people smoking pot there; it's a wonder that anybody even notices.
 
 [01:47:38] Charles Watson:  
-A foggy place.
+It is a foggy place.
 
 [01:47:40] Art Bell:  
 Yeah. Listen, getting serious again, what Gordon is calling for is truly frightening. The magnitudes of earthquakes that he's calling for truly are frightening, and we're here at the bottom of the hour again. But do you tend to think that Gordon is going to be correct when he talks about near-term serious earth movement on the west coast?

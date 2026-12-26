@@ -1183,25 +1183,55 @@ Yeah, we got it off.
 All right. Go ahead.
 
 [01:49:03] Caller 13:  
-Hi, Linda. I'm a big fan of yours. Hi. I was going to suggest just for some quick reference. Yeah, I'm glad I got on. Years ago, in the late '70s, Marcel Vogel, who was a metallurgist, investigated metal samples of Billy Meier.
+Hi, Linda. I'm a big fan of yours.
+
+[01:49:04] Linda Moulton Howe:  
+Hi.
+
+[01:49:05] Caller 13:  
+I was going to suggest just for some quick reference. Yeah, I'm glad I got on. Years ago, in the late '70s, Marcel Vogel, who was a metallurgist, investigated metal samples of Billy Meier.
 
 [01:49:21] Linda Moulton Howe:  
 Great.
 
 [01:49:22] Caller 13:  
-And I'm just saying, for quick reference, that was put on videotape as he's actually looking through the microscope. mic the the microscope electron microscope and it seems like he's fine he a lot of things you're saying he found and it might be interesting for you to get hold of this tape
+And I'm just saying, for quick reference, that was put on videotape as he's actually looking through the microscope, electron microscope. And it seems like he's fi- he- a lot of things you're saying he found. And it might be interesting for you to get hold of this tape.
 
 [01:49:42] Art Bell:  
-All right well we'll look for it and also Linda I faxed you something earlier about some anomalous materials that were of the wrong density as well not by the margin that we have here
+All right, well, we'll look for it. And also, Linda, I faxed you something earlier about some anomalous materials
+
+[01:49:52] Linda Moulton Howe:  
+Mm.
+
+[01:49:52] Art Bell:  
+That were of the wrong density as well, not by the margin that we have here.
 
 [01:49:56] Linda Moulton Howe:  
-Right right we talked about the Ubatuba, Brazil
+Right, right. We talked about the Ubatuba, Brazil-
 
 [01:49:59] Art Bell:  
-Exactly
+Exactly.
 
 [01:50:00] Linda Moulton Howe:  
-They found that there was a discrepancy in the density of that mag that was magnesium and if their calculations were correct or at least Paul Hill's analysis that they were dealing with, believe it was magnesium twenty six in its purest form, and that was highly unusual. And so again, the question comes up: Are are we going to find that if these are artifacts from a flying saucer disc, are all or only some of the materials that make them up of altered densities? And that again comes back to the analogy I made: We're all stumbling in the dark because we have the spots of the giraffe. We don't have the whole giraffe. We don't have the context of these pieces. We don't know where they came from, and fact that the man at least tells us that the bismuth and the magnesium layered came from the bottom of the craft is helpful. And it and one of the things I've thought about is that in a lot of photographs over the last 50 years, a lot of the bottoms of the craft almost look like black holes, dark holes. They don't reflect. Is it because there is a surface there, or is it because there is some sort of an electromagnetic anomaly or a magnetic anomaly around the craft at that particular point that's related to some sort of material or structure or function underneath the craft? We may beginning to get some insights, but we just don't have the context within which to place these artifacts, even where they were found.
+That they found that there was a discrepancy in the density of that mag- that was magnesium. And if their calculations were correct, or at least Paul Hill's analysis, that they were dealing with, believe it was magnesium twenty-six
+
+[01:50:17] Art Bell:  
+Mm-hmm.
+
+[01:50:18] Linda Moulton Howe:  
+In its purest form, and that was highly unusual. And so again, the question comes up: Are are we going to find that if these are artifacts from a flying saucer disc, are all or only some of the materials that make them up of altered densities? And that again comes back to the analogy I made: We're all stumbling in the dark because we have the spots of the giraffe. We don't have the whole giraffe. We don't have the context of these pieces. We don't know where they came from, and fact that the man at least tells us that the bismuth and the magnesium layered came from the bottom of the craft is helpful. And it and one of the things I've thought about is that in a lot of photographs over the last 50 years, a lot of the bottoms of the craft almost look like black holes,
+
+[01:51:24] Art Bell:  
+Yes.
+
+[01:51:24] Linda Moulton Howe:  
+Dark holes.
+
+[01:51:25] Art Bell:  
+Yes.
+
+[01:51:25] Linda Moulton Howe:  
+They don't reflect. Is it because there is a surface there, or is it because there is some sort of an electromagnetic anomaly or a magnetic anomaly around the craft at that particular point that's related to some sort of material or structure or function underneath the craft? We may beginning to get some insights, but we just don't have the context within which to place these artifacts, even where they were found.
 
 [01:51:51] Art Bell:  
 All right, east of the Rockies, you're on the air with Linda Moulton Howe. Good evening.
@@ -1426,16 +1456,22 @@ They may have forgotten it, but Israel has not. I assure you,
 That's true. And the other thought I had when you were talking about your aluminum last night was in one of the Star Trek movies, they're blasted into the past, back into the '60s, and Scotty the engineer, they're trying to construct something, and he's talking to an engineer from the '60s, and he says, "What do you mean you've never heard of transparent aluminum before?" And I think that Technology is all relevant, and I'm really curious to see what what this turns out to be, as I'm sure all the listeners are.
 
 [02:15:08] Art Bell:  
-I am now going to be besieged. It is sufficiently now anomalous, truly scientifically, which we've just documented very carefully, that I'm going to be besieged, and I'm just not sure how I'm going to handle it.
+I am now going to be besieged. It is sufficiently now anomalous, truly scientifically, which we've just documented very carefully,
+
+[02:15:15] Caller 18:  
+Yeah.
+
+[02:15:16] Art Bell:  
+That I'm going to be besieged, and I'm just not sure how I'm going to handle it.
 
 [02:15:19] Caller 18:  
-Yeah. The other thought I had, you were talking about the quickening, and I believe strongly in the power of prayer and our ability to contact God, and and I think that I think we should all prepare for the worst and pray for the best, and I hope that you will balance, you know, the fear with you know us praying and hoping that the best will work out because you're a very powerful man. You reach a lot of people, and I think we also need to pray that the best will work out. You know, the new world order is out there, and and the chupacabra and the quickening is there. But I think we need to pray that these things don't happen, and that we can
+Yeah. The other thought I had, you were talking about the quickening, and I believe strongly in the power of prayer and our ability to contact God, and I think that- I think we should all prepare for the worst and pray for the best. And I hope that you will balance, you know, the fear with, you know, us praying and hoping that the best will work out because you're a very powerful man. You reach a lot of people, and I think we also need to pray that the best will work out. You know, the new world order is out there, and the chupacabra and- or the quickening is there. But I think we need to pray that these things don't happen, and that we can-
 
 [02:16:06] Art Bell:  
-Good idea
+Good idea.
 
 [02:16:07] Caller 18:  
-Turn them around. We need to practice love and compassion, and and try to live as Christ lived. And
+Turn them around. We need to practice love and compassion, and try to live as Christ lived. And-
 
 [02:16:13] Art Bell:  
 All right, sir, I appreciate the call. Thank you. And yes, of course, I would say in view of recent statements by so many of my guests, whether at scientific levels, psychic levels, Native American testimony-all of them pointing to very much the same thing. Prayer-that's that's not such bad idea. First-time caller line, you're on the air. Hello. Hello. Hello. Turn your radio off, please.
