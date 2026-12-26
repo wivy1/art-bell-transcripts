@@ -932,7 +932,19 @@ They are probably the sickest unit of the Marines right now. But I don't know an
 Okay. If I could, I'd like to get a hold of your tape, videotape.
 
 [01:43:56] Joyce Riley:  
-Please call me. Please call me at two eight one five eight seven five four three seven. And by the way, there's been a coin minted, believe it or not, for the Gulf War illness. And on it, it says it's a it's a silver coin, and it says Desert Shield, Desert Storm, the Persian Gulf Experiment.
+Please call me. Please call me
+
+[01:43:57] Caller 10 (Jeff):  
+Okay.
+
+[01:43:57] Joyce Riley:  
+At 281.
+
+[01:43:59] Caller 10 (Jeff):  
+Mm-hmm.
+
+[01:43:59] Joyce Riley:  
+587-5437. And by the way, there's been a coin minted, believe it or not, for the Gulf War illness. And on it, it says it's a it's a silver coin, and it says Desert Shield, Desert Storm, the Persian Gulf Experiment.
 
 [01:44:15] Caller 10 (Jeff):  
 Okay.

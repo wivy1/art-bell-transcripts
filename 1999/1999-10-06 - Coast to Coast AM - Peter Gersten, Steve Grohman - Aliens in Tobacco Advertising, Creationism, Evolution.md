@@ -452,10 +452,28 @@ You're sure you want to do this?
 Yeah, might as well.
 
 [00:34:40] Art Bell:  
-Really? All right. All right. Go.
+Really?
+
+[00:34:41] Peter Gersten:  
+Might as well.
+
+[00:34:41] Art Bell:  
+All right. All right. Go.
 
 [00:34:43] Peter Gersten:  
-It's four eight zero six zero nine ninety one twenty.
+It's 480.
+
+[00:34:48] Art Bell:  
+Yes.
+
+[00:34:48] Peter Gersten:  
+609.
+
+[00:34:50] Art Bell:  
+Yes.
+
+[00:34:51] Peter Gersten:  
+9120.
 
 [00:34:53] Art Bell:  
 That's your home phone number?

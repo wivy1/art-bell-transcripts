@@ -2899,7 +2899,7 @@ No more than normal. I've been getting harassed like this for 13 years. I'm used
 [02:37:43] Caller 33:  
 I
 
-[02:37:43] Art Bell:  
+[02:37:43] Unknown Speaker 1 (recording):  
 First time callers area 702-727-1222.
 
 [02:37:49] Caller 33:  
@@ -4121,7 +4121,13 @@ They've been coming down for 20 years.
 Well, maybe they have, or and you know, they have. They did war games out at the base, so I thought, well, what the heck? Maybe it's something out there, but it wasn't, and so maybe this has just been happening all along, and people weren't awake to see it, or they didn't report it. I don't know, but I think it's the same thing.
 
 [03:18:08] Art Bell:  
-Well, it may be, and slowly they may be taking us over, like in Dark Skies. Each time one lands, more people fall victim. Well, I don't know if "victim" is the right word. They become first-time callers. Call area seven o two seven two seven one two two two. No, digestive problems on that line. Wildcard line, you're on the air. Hello.
+Well, it may be, and slowly they may be taking us over, like in Dark Skies. Each time one lands, more people fall victim. Well, I don't know if "victim" is the right word. They become...
+
+[03:18:23] Unknown Speaker 1 (recording):  
+First-time callers, call area 702-727-1222.
+
+[03:18:28] Art Bell:  
+No, digestive problems on that line. Wildcard line, you're on the air. Hello.
 
 [03:18:33] Caller 53 (Al):  
 Hello, Art. This is Al from California.

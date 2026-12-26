@@ -1325,10 +1325,16 @@ They're beautiful
 And thank you. And they can reach us through your site, or they can reach us at my website, which is www.wolflodge.org, O-R-G, www.wolflodge.org. And there's two phone numbers they can call in on 509-623-2496.
 
 [03:08:38] Art Bell:  
-Wait a minute. Five zero nine.
+Wait a minute. 509.
 
 [03:08:40] Robert Ghost Wolf:  
-Five zero nine six two three two four nine six.
+509-623.
+
+[03:08:41] Art Bell:  
+Right.
+
+[03:08:42] Robert Ghost Wolf:  
+2496.
 
 [03:08:43] Art Bell:  
 Right.
@@ -1926,13 +1932,28 @@ Well, they last. It's *Last Cry: Native American Prophecies, Tales of the End Ti
 Do it again.
 
 [04:06:46] Robert Ghost Wolf:  
-Five zero nine six two three two four nine six. Or or five zero nine four six five one six zero six. Five zero nine four six five one six zero six. And I'll here on the phone. Magical intricacies, which is who handles those calls for me.
+509-623-2496.
+
+[04:06:50] Art Bell:  
+Or?
+
+[04:06:50] Robert Ghost Wolf:  
+Or 509-465-1606. 509-465-1606. And they'll hear on the phone Magical intricacies, which is who handles those calls for me.
 
 [04:07:05] Art Bell:  
-Magical intricacies. Magical intricacies. Is that a person's name?
+Magical intricacies?
+
+[04:07:07] Robert Ghost Wolf:  
+Magical intricacies.
+
+[04:07:08] Art Bell:  
+Is that a person's name?
 
 [04:07:10] Robert Ghost Wolf:  
-No, it's it should be. But the wonderful goddess who works magical intricacies helps me keep my world together while I'm on the radio with you. I do understand.
+No, it's it should be. But the wonderful goddess who works magical intricacies helps me keep my world together while I'm on the radio with you.
+
+[04:07:19] Art Bell:  
+I do understand.
 
 [04:07:21] Art Bell:  
 All right, west of the Rockies, you're on the air with Robert Ghost Wolf. Hi.

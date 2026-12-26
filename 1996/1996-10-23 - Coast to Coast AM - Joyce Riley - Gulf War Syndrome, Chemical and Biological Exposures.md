@@ -761,13 +761,31 @@ Well, up until now, it has been myself doing this and providing information to G
 You send that free of charge?
 
 [01:16:15] Joyce Riley:  
-Yes, I do. Yes, I do. It is free to all Gulf War veterans, and we're now getting phone calls from Gulf War veterans overseas who want to get it. And get me a number.
+Yes, I do. Yes, I do. It is free to all Gulf War veterans, and we're now getting phone calls from Gulf War veterans overseas who want to get it. And...
+
+[01:16:24] Art Bell:  
+Get me a number.
+
+[01:16:24] Joyce Riley:  
+It is free to them.
 
 [01:16:25] Art Bell:  
 Get me a number. What's the number?
 
 [01:16:26] Joyce Riley:  
-Okay, I believe it's full right now. The voicemail is full right now, but it will be open later. It is seven one three five eight seven five four three seven. That's seven one three five eight seven five four three seven. I can give my address, and what I want Gulf War veterans to do is tell me what unit you are with, where you are stationed, your symptoms, and I will send you the hundred page document package and the video and the song by Dave Riddell that has been dedicated to Gulf War veterans called "Where Are the Voices That Care."
+Okay, I believe it's full right now. The voicemail is full right now, but it will be open later. It is 713.
+
+[01:16:32] Art Bell:  
+713.
+
+[01:16:33] Joyce Riley:  
+587.
+
+[01:16:34] Art Bell:  
+Eight seven.
+
+[01:16:35] Joyce Riley:  
+5437. That's 713-587-5437. I can give my address, and what I want Gulf War veterans to do is tell me what unit you are with, where you are stationed, your symptoms, and I will send you the hundred page document package and the video and the song by Dave Riddell that has been dedicated to Gulf War veterans called "Where Are the Voices That Care."
 
 [01:16:57] Art Bell:  
 How much of a database have you built so far?

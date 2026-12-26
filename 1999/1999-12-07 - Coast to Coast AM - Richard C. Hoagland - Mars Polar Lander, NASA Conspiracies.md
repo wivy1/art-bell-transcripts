@@ -728,16 +728,28 @@ They don't know where to start to unravel what it is. So hopefully they will tak
 All right, let let us suppose that there are some of those people out there, and they would like to be in touch with you, no doubt, anonymously. They've got jobs and families to be concerned about, but they want to be in touch with you. How do they get in touch with you?
 
 [01:06:49] Richard C. Hoagland:  
-Okay, there are two ways. Primarily two ways. One is they can fax Enterprise directly, which is area code five zero five
+Okay, there are two ways. Primarily two ways. One is they can fax Enterprise directly, which is area code 505.
 
 [01:06:58] Art Bell:  
-Five zero five
+505.
 
 [01:06:59] Richard C. Hoagland:  
-Seven seven one zero eight two zero. I just replaced the cartridge, so we got a lot of fax time tonight.
+771.
+
+[01:07:00] Art Bell:  
+Mm-hmm.
+
+[01:07:00] Richard C. Hoagland:  
+0820. And I just replaced the cartridge, so we got a lot of fax time tonight.
 
 [01:07:06] Art Bell:  
-Okay, five zero five seven seven one zero eight two zero. Got it.
+Okay, 505-771-08...
+
+[01:07:09] Richard C. Hoagland:  
+Zero eight.
+
+[01:07:09] Art Bell:  
+Two zero. Got it.
 
 [01:07:11] Richard C. Hoagland:  
 Now, if they're really lazy or they want to be super anonymous and go through fifteen different ISPs and repeaters and bounce off nine satellites so that no one ever well, we can do that now.

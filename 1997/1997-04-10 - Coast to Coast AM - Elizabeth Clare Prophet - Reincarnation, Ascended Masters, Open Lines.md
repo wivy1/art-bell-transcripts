@@ -1334,19 +1334,31 @@ It's magnificent.
 Is there a number, a phone number?
 
 [01:52:31] Elizabeth Clare Prophet:  
-Yeah, phone number is four zero six eight four eight seven four four one.
+Yeah, phone number is 406.
+
+[01:52:33] Caller 11 (Richard):  
+Four...
+
+[01:52:34] Elizabeth Clare Prophet:  
+848-7441.
 
 [01:52:36] Art Bell:  
-Wait a minute. Wait a minute. Everybody's scrambling for pens. That's four zero six.
+Wait a minute. Wait a minute. Everybody's scrambling for pens. That's four zero six, eight...
 
 [01:52:41] Elizabeth Clare Prophet:  
 I can give you my eight hundred number: 1-800-437-3366.
 
 [01:52:47] Art Bell:  
-Three seven, three three six six. Okay, that's one eight hundred four three seven three three, six
+Three seven, three three six six?
+
+[01:52:50] Elizabeth Clare Prophet:  
+Mm-hmm.
+
+[01:52:51] Art Bell:  
+Okay, that's 1-800-437-3366.
 
 [01:52:56] Caller 11 (Richard):  
-Six. And people are welcome to come and visit and take part if you like.
+Six. And people are welcome to come and visit and take part if they like?
 
 [01:53:01] Elizabeth Clare Prophet:  
 You're most welcome, and we'd like to see you there.

@@ -944,7 +944,13 @@ It's not boring.
 I could give you a call tomorrow or whatever.
 
 [02:03:09] Peter Davenport:  
-You can call me on the hotline. We've had the same hotline number for 41 years, almost 41 years. Next month, it's two zero six seven two two three thousand. That number again is two zero six seven two two three thousand. And you can always reach me by email. Email is sometimes more convenient for me, which is just director at ufocenter dot com. Director at ufocenter dot com.
+You can call me on the hotline. We've had the same hotline number for 41 years, almost. 41 years next month. It's 206-722-3000. That number again is 206.
+
+[02:03:23] Art Bell:  
+Mm.
+
+[02:03:23] Peter Davenport:  
+722-3000. And you can always reach me by email. Email is sometimes more convenient for me, which is just director at ufocenter dot com. Director at ufocenter dot com.
 
 [02:03:43] Caller 1:  
 Okay, I've got it.
