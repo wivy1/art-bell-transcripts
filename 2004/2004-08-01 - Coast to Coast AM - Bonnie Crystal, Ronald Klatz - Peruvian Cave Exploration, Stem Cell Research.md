@@ -1831,16 +1831,34 @@ Well, it is again in the realm of well, it may not be. It may not be. It may not
 So that might be something they can do now. It may be something that could be done right now.
 
 [02:19:45] Ronald Klatz:  
-See, this is all very gray and blurry areas. You know, I think that the line in the sand is again: if you're not implanting these cells into a womb, you have no chance of making a human being. You just have two cells there, or a hundred cells.
+See, this is all very gray and blurry areas. You know, I think that the line in the sand is again: if you're not implanting these cells into a womb, you have no chance of making a human being. You just have two cells there, or-
+
+[02:20:01] Art Bell:  
+All right.
+
+[02:20:01] Ronald Klatz:  
+a hundred cells.
 
 [02:20:02] Art Bell:  
-All right. Wildcard line. You're on the air with Dr. Ronald Klatz. Hello. Hello. Yes.
+All right. Wildcard line. You're on the air with Dr. Ronald Klatz. Hello. Hello?
+
+[02:20:06] Caller 2 (Thomas):  
+Hello?
+
+[02:20:07] Art Bell:  
+Yes.
 
 [02:20:08] Caller 2 (Thomas):  
 Oh, my name is Thomas.
 
 [02:20:09] Art Bell:  
-Just give me your first name.
+Just give me your-
+
+[02:20:10] Caller 2 (Thomas):  
+Thomas from-
+
+[02:20:10] Art Bell:  
+your first name.
 
 [02:20:12] Caller 2 (Thomas):  
 From San Diego.
@@ -1849,13 +1867,19 @@ From San Diego.
 Yes.
 
 [02:20:14] Caller 2 (Thomas):  
-I was wondering if because the things that stem cells can help ALS and PLS.
+I was wondering if you guys know- thinks that stem cells can help ALS and the PLS.
 
 [02:20:23] Art Bell:  
-Okay, fair question.
+Okay, fair question. Trying to find-
 
 [02:20:25] Ronald Klatz:  
-Trying very interesting with ALS. There was a recent paper published, I believe, in Science just a few weeks ago, with regard to animals that develop ALS-type symptoms, and they were able to slow down the progression, not cure it, but slow down the progression of ALS quite dramatically. Simply by giving mice that are you know that are engineered to produce ALS type disease.
+Very interesting with ALS. There was a
+
+[02:20:28] Art Bell:  
+Really?
+
+[02:20:28] Ronald Klatz:  
+recent paper published, I believe, in Science just a few weeks ago, with regard to animals that develop ALS-type symptoms, and they were able to slow down the progression, not cure it, but slow down the progression of ALS quite dramatically. Simply by giving mice that are you know that are engineered to produce ALS type disease.
 
 [02:20:54] Art Bell:  
 Yes.

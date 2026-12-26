@@ -713,7 +713,19 @@ Please.
 Number one, they said that when you stand in that formation, you have a feeling of becoming dizzy because there's so many elevations of height of the grain. It's like standing with your feet in the middle of a sea where the sea is waving back and forth in different you know heights. That that was one observation. The scientific data when I was there hadn't come in yet. Now whether Linda is privy to some of that or not, I don't know. But you'll probably find out.
 
 [01:05:33] Art Bell:  
-Get just a little away from your phone. You're hitting it a little hard. Okay. Okay. So better. Oh, much better. Thank you. So you've seen, then, the crop circles. I mean, how do they hit you personally?
+Get just a little away from your phone. You're hitting it a little hard.
+
+[01:05:37] Roger Leir:  
+Okay.
+
+[01:05:37] Art Bell:  
+Okay, so-
+
+[01:05:38] Roger Leir:  
+Better?
+
+[01:05:38] Art Bell:  
+Oh, much better. Thank you. So you've seen, then, the crop circles. I mean, how do they hit you personally?
 
 [01:05:44] Roger Leir:  
 Well, there's some that are undoubtedly bogus. But looking at the scientific data that Dr. Levengood has done, there is no explanation for human science to be able to do that sort of thing, last I heard that they had pretty concrete evidence that the temperatures had reached 3,500 degrees centigrade. That's pretty hot.

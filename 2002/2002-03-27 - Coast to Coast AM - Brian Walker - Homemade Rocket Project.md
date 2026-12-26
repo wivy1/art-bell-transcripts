@@ -107,13 +107,25 @@ This is Steve from Tucson.
 Yes, Steve.
 
 [00:32:47] Caller 4 (Steve):  
-Yeah. Well, I'm going to get to my point in a second, but regarding that tenth planet you were just talking about, I'm an astronomer. You wouldn't happen to have any declination or right ascension coordinates?
+Yeah. Well, I'm going to get to my point in a second, but regarding that tenth planet you were just talking about,
 
-[00:32:58] Art Bell:  
-Absolutely, would not.
+[00:32:52] Art Bell:  
+Yeah.
+
+[00:32:52] Caller 4 (Steve):  
+I'm an astronomer. You wouldn't happen to have any declination or right ascension coordinates, would you?
+
+[00:32:57] Art Bell:  
+No, I absolutely would not. No.
 
 [00:33:00] Caller 4 (Steve):  
-When you get them, please put them on the air. Uh huh. Okay. The main reason I called, I don't know how to start. Last night I was coming home from Phoenix with a buddy of mine.
+When you get them, please put them on the air.
+
+[00:33:03] Art Bell:  
+Uh-huh.
+
+[00:33:04] Caller 4 (Steve):  
+Okay. The main reason I called, I don't know how to start. Last night I was coming home from Phoenix with a buddy of mine.
 
 [00:33:11] Art Bell:  
 Right.

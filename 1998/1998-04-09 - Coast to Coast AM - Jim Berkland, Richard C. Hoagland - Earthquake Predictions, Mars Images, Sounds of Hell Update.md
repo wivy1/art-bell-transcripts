@@ -1508,10 +1508,28 @@ Yes,
 I'm flying into L.A. on the fifteenth of the week, and I'm wondering, you know, what are the astronomical alignments here? You know, should I be bringing some extra equipment with me?
 
 [01:46:39] Jim Berkland:  
-Well, you might just miss it. You're in between the windows there. Well, the summer solstice is on Father's Day, and last year I alerted the people up in the because it was going to be a high tide period. I said around the 22nd of June, and lo and behold, the 4.9 hit Bremerton on the 23rd, and that was the strongest quake in the 48 contiguous states all year. And I alerted them to that several months in advance. And back in February, when I also had a 3.5 up there, so that period, if I was going to Los Angeles, I think I'd pick that week.
+Well, you might just miss it. You're in between the windows there. Well, the summer solstice is on Father's Day, and last year I alerted the people up in the because it was going to be a high tide period. I said around the 22nd of June, and lo and behold, the 4.9 hit Bremerton on the 23rd, and that was the strongest quake in the 48 contiguous states all year. And I alerted them to that several months in advance. And back in February, when I also had a 3.5 up there, so that period, if I was going to Los Angeles, I think I'd pick that week. The fifteenth-
 
 [01:47:13] Caller 4 (Jeff):  
-No, comforting. Uh-huh. Mr. Bell, I did visit your website this afternoon, and I looked at those pictures, and you know, it looks to me like that latter picture of the Cydonia area is simply sanded in, like a big sandstorm blew across it and covered up a whole lot of stuff that appears so much clearer in the earlier Viking. Is that a reasonable expectation?
+Oh, that's certainly comforting.
+
+[01:47:17] Jim Berkland:  
+Uh-huh.
+
+[01:47:17] Caller 4 (Jeff):  
+Mr. Bell, I did visit your website this afternoon, and I looked at those pictures, and you know, it looks to me like that latter picture of the Cydonia area is simply sanded in, like a big sandstorm blew across it and covered up a whole lot of stuff that
+
+[01:47:40] Art Bell:  
+Covered up.
+
+[01:47:40] Caller 4 (Jeff):  
+appears so much clearer in the earlier Viking. Is that-
+
+[01:47:44] Art Bell:  
+Listen.
+
+[01:47:44] Caller 4 (Jeff):  
+Is that a reasonable expectation?
 
 [01:47:45] Art Bell:  
 Listen, I don't know what's reasonable and unreasonable right now. What I do know is this whole story is breaking wide open like an egg dropped from a large building. I appreciate your call, sir.

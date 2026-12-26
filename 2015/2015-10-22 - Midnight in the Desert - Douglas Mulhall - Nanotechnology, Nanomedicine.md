@@ -997,13 +997,37 @@ I mean-
 It's quite all right. Do you have a question?
 
 [01:42:05] Caller 2 (Mike):  
-Yes. Let's say nano is X. Okay. Is for downscale and then upscale of what the organism or whatever you call it would go, and then is there a hive mentality? And would it? Can it? Would it become sentient?
+Yes. Let's say nano is X.
+
+[01:42:10] Art Bell:  
+Okay.
+
+[01:42:10] Caller 2 (Mike):  
+Is for downscale and then upscale of what the organism or whatever you call it would go, and then is there a hive mentality? And would it? Can it? Would it become sentient?
 
 [01:42:30] Douglas Mulhall:  
-Yeah, okay.
+Yeah.
 
 [01:42:31] Art Bell:  
-Okay. All right. Yeah. Okay. That's a good question. And one he actually had listed.
+Okay.
+
+[01:42:31] Douglas Mulhall:  
+Okay.
+
+[01:42:31] Art Bell:  
+All right. Yeah.
+
+[01:42:32] Douglas Mulhall:  
+So-
+
+[01:42:32] Art Bell:  
+Okay. That's a good question. And one
+
+[01:42:33] Douglas Mulhall:  
+Yeah.
+
+[01:42:33] Art Bell:  
+he actually had listed.
 
 [01:42:35] Douglas Mulhall:  
 Yeah. Everything is macro in the end. That's what one of the leading scientists said to me about 15 years ago. So nano DNA is nano. So the answer to your question is that's exactly what DNA does. So DNA programs systems to become sentient. So actually, that happens already today in nature, and there's no reason that it couldn't happen artificially as well. And I think we're actually headed down that road.

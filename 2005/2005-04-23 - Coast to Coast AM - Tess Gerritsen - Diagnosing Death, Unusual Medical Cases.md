@@ -231,10 +231,10 @@ Yeah. Hi. This is Randy. I work actually for the National Weather Service.
 You work for the National Weather Service.
 
 [00:34:18] Caller 7 (Randy):  
-We're out of Northern California.
+We're out of far Northern California.
 
 [00:34:20] Art Bell:  
-Then you've heard about the Santorum bill that could put you guys out of biz.
+Then you've heard about this Santorum bill that could put you guys out of biz?
 
 [00:34:24] Caller 7 (Randy):  
 Oh well, you know, this is something that Kavouras and some of the other companies have been trying to do for quite some time.
