@@ -742,7 +742,7 @@ You know, that's a great question. I certainly have advocated that in a couple o
 Well, everybody right away, Professor, brings up the waste problem. You know, they're ready to ship it all to Yucca. And but I keep hearing that you know France and other areas of Europe are managing to recycle this stuff successfully. And if they can do it, I keep wondering why we can't.
 
 [01:48:23] Peter Ward:  
-Well, it's not a zero sum game. There certainly are going to be accidents down the road. And look at Chernobyl; that's a total mess. But that's again, that's a different species. That wasn't a waste problem. That was just a
+Well, it's not a zero sum game. There certainly are going to be accidents down the road. And look at Chernobyl; that's a total mess. But that's again, that's a different species. That wasn't a waste problem. That was just a-
 
 [01:48:36] Art Bell:  
 Disaster.

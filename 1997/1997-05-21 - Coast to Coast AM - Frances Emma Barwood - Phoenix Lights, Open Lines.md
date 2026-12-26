@@ -1152,10 +1152,16 @@ New Orleans, Louisiana. Hello, Miss Barwood. Hello, Mister Bell.
 Hi there.
 
 [01:15:54] Caller 8:  
-Hi, I've been listening to your program, and from what I gather from the information so far I've heard that the military says that these sightings are nothing to be worried about. That apparently there's that there's that there's no trouble with these sightings. Well, they
+Hi, I've been listening to your program, and from what I gather from the information so far I've heard that the military says that these sightings are nothing to be worried about. That apparently there's that there's that there's no trouble with these sightings, and what have you.
 
 [01:16:15] Art Bell:  
-Say no no national security threat. Basically, they say don't worry, be happy.
+Well, they say no, no national security threat.
+
+[01:16:17] Caller 8:  
+Right, exactly.
+
+[01:16:17] Art Bell:  
+Basically, they say don't worry, be happy.
 
 [01:16:19] Caller 8:  
 Well, if that's the case, could this be a display of some military vehicle of our own design and not necessarily from another planet?
@@ -1595,16 +1601,22 @@ No, she's gone.
 Right. Okay. Well, listen.
 
 [01:56:33] Art Bell:  
-Now let's you and I clash because I happen to agree with Frances. In other words, here you had a piece of art, and I'll put that in quotes, that was that came and was done at taxpayer expense,
+Now let's you and I clash because I happen to agree with Frances. In other words, here you had a piece of art, and I'll put that in quotes,
+
+[01:56:43] Caller 15:  
+Mm-hmm.
+
+[01:56:43] Art Bell:  
+That was- that came and was done at taxpayer expense,
 
 [01:56:48] Caller 15:  
-Right?
+Right.
 
 [01:56:48] Art Bell:  
-And all the
+And stood-
 
 [01:56:49] Caller 15:  
-Works were.
+As all the works were.
 
 [01:56:50] Art Bell:  
 And stood in a public building.
@@ -1775,16 +1787,28 @@ That's correct.
 If we can build something like that, why couldn't we build a thing a mile long with six lights? I don't see the big hoopla.
 
 [02:01:41] Art Bell:  
-Well, it's hard to believe that it's an alien. The hoopla comes because the Air Force says we don't investigate those sorts of things. Now, of course,
+Well, the big-
+
+[02:01:41] Caller 15:  
+I mean, it's hard to believe that it's- it's an alien.
+
+[02:01:44] Art Bell:  
+The hoopla comes because the Air Force says we don't investigate
+
+[02:01:50] Caller 15:  
+Right.
+
+[02:01:50] Art Bell:  
+Those sorts of things. Now-
 
 [02:01:51] Caller 15:  
-Wouldn't you say?
+Par for the course, wouldn't you say?
 
 [02:01:52] Art Bell:  
-With
+Uh-
 
 [02:01:53] Caller 15:  
-The exception of very few people in government.
+With the exception of very few people in government.
 
 [02:01:55] Art Bell:  
 Sir, I would say that if the Air Force is not concerned about security over our major population centers, then somebody needs to sit down and write them a new job description.
@@ -1793,13 +1817,25 @@ Sir, I would say that if the Air Force is not concerned about security over our 
 Here's a weird take on it for you.
 
 [02:02:08] Art Bell:  
-I mean, it's like it's like should should we be watching Russian submarines off our coast? If the Navy doesn't want to do that, then they too should have a new job description. Look, I got to break away.
+I mean, it's like it's like should should we be watching Russian submarines off our coast? If the Navy doesn't want to do that, then they too should have a new job description.
+
+[02:02:20] Caller 15:  
+Right.
+
+[02:02:20] Art Bell:  
+I- Look, I got to break away.
 
 [02:02:21] Caller 15:  
 I love you, baby.
 
 [02:02:22] Art Bell:  
-Thank you. Take care. All right. That'll be a $100 fine. I love you, baby. We'll be right back.
+Thank you. Take care.
+
+[02:02:22] Caller 15:  
+Take care.
+
+[02:02:23] Art Bell:  
+All right. That'll be a $100 fine. I love you, baby. We'll be right back.
 
 [02:03:23] Unknown Speaker 1 (recording):  
 Now, here again, Art Bell.

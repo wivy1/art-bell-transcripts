@@ -50,10 +50,10 @@ Yes, doctor, it must have raised even being a doubter. It must have raised the h
 It did, and that's a very excellent way to describe it, Art. That's exactly what it did. I said, "My God, have I entered this field almost without knowing it?" And I know something of history. And when he explained about his division, I asked him, you know, to tell me about his particular division, what battle he was fighting in, and so forth. And he was so deadly accurate, you know, that from that case, I had to realize that there was something to this that I had been ignoring, but I must tell you this, Art, to kind of close out your question. It was a number of years before a case that was rather similar in terms of someone who went in very deep, very quickly introduced me to the spirit world. This was a whole separate form of technique that I had to learn to get into the spirit world.
 
 [00:05:39] Art Bell:  
-There
+Okay.
 
 [00:05:39] Michael Newton:  
-Are many past life regressionists who I've talked to who have difficulty with their cases in terms of getting people into the spirit world. It does require technique. It requires the knowledge of understanding, almost as if you need a compass of how to get through the myriads of paths of the mind in order to reach that life that we live between lives, and I spent many, many years working on this.
+There are many past life regressionists who I've talked to who have difficulty with their cases in terms of getting people into the spirit world. It does require technique. It requires the knowledge of understanding, almost as if you need a compass of how to get through the myriads of paths of the mind in order to reach that life that we live between lives, and I spent many, many years working on this.
 
 [00:06:05] Art Bell:  
 The life that we live between lives. All right. We will come to that. Let me ask you a little bit about the nature of our soul before we can understand where it moves and so forth and so on. And we should understand or try to understand a little of the nature of what we call the soul or the energy that that that that lives beyond. What is it? Do you think?
@@ -62,10 +62,10 @@ The life that we live between lives. All right. We will come to that. Let me ask
 Well, you know, Art, we can't really define the soul in a physical way, and any attempts to do so kind of limits something that is almost divine. And I mean, it is divine, if you will. And not being a religious person, I think I can say that. I see, you know, I find it hard to describe the soul of the people, but I frankly see it as an intelligent life force, perhaps similar similar to electromagnetic energy. What I have spent years trying to understand is how a soul joins with a human body to interface with the brain of that body, so that in fact a soul's character can meld with the personality of the host body in terms of the life we live and understanding, you know, why that soul chose this particular body to live its life. And this has been what has been so challenging, challenging to me in terms of psychotherapy.
 
 [00:07:35] Art Bell:  
-Do we do we have a choice
+Do we, do we have a choice?
 
 [00:07:38] Michael Newton:  
-In the spirit world? We do, Art. We we have a choice. Number one, we have a choice of being reborn. I mean, people who think we come in against our will are wrong. We do have a choice. Most choose to come through for repeated incarnations because that's how they learn. But we have another choice, and that is the choice of our bodies. It's very complex in terms of who's involved upstairs with helping us make that choice. But we actually have a way in which we can preview the bodies that we are going to occupy in advance to see if we will fit well with them.
+In the spirit world, we do, Art. We we have a choice. Number one, we have a choice of being reborn. I mean, people who think we come in against our will are wrong. We do have a choice. Most choose to come through for repeated incarnations because that's how they learn. But we have another choice, and that is the choice of our bodies. It's very complex in terms of who's involved upstairs with helping us make that choice. But we actually have a way in which we can preview the bodies that we are going to occupy in advance to see if we will fit well with them.
 
 [00:08:11] Art Bell:  
 Really?
@@ -340,13 +340,16 @@ You agree or disagree?
 No. Of course, I don't.
 
 [00:33:15] Art Bell:  
-You
+You don't.
 
 [00:33:15] Michael Newton:  
-Don't. And let me just let's talk just for a little bit here, Art, about the validity of hypnosis. And I'm glad you're bringing it up because there must be many skeptical listeners tonight,
+And let me just- Let's talk just for a little bit here, Art, about the validity of hypnosis. And I'm glad you're bringing it up because there must be many skeptical listeners tonight
+
+[00:33:25] Art Bell:  
+Of course.
 
 [00:33:25] Michael Newton:  
-Of course, who are wondering about my methods for learning this information. Now, first of all, people don't dream or hallucinate. They report what they see as literal observations. I mean, it would like it would be like I would be giving someone a shot of scopolamine. They do not tell falsehoods in terms of what they believe. In other words, they may misinterpret what they believe to be the truth, but they believe it to be the truth. Now, people don't dream in chronological order, and there's many other checks and balances in terms of hypnosis. But basically, it's a study of human behavior and how strict you want to take on scientific proof or rules of evidence really depends on your willingness to accept or reject self reports as data. And that's what I'm getting is self reports.
+Who are wondering about my methods for learning this information. Now, first of all, people don't dream or hallucinate. They report what they see as literal observations. I mean, it would like it would be like I would be giving someone a shot of scopolamine. They do not tell falsehoods in terms of what they believe. In other words, they may misinterpret what they believe to be the truth, but they believe it to be the truth. Now, people don't dream in chronological order, and there's many other checks and balances in terms of hypnosis. But basically, it's a study of human behavior and how strict you want to take on scientific proof or rules of evidence really depends on your willingness to accept or reject self reports as data. And that's what I'm getting is self reports.
 
 [00:34:14] Art Bell:  
 All right, but if you ask somebody specifically, have you ever lived in another dimension or on another planet? Are you not, in effect, suggesting an avenue of flight of fancy?
@@ -469,10 +472,10 @@ Yes, sir.
 What does the soul do?
 
 [00:46:44] Art Bell:  
-Yes. You
+Yes.
 
 [00:46:44] Michael Newton:  
-Might also ask, Art, what does the soul do with someone who's had a terrible accident and is in a deep coma?
+You might also ask, Art, what does the soul do with someone who's had a terrible accident and is in a deep coma?
 
 [00:46:49] Art Bell:  
 Yes.
@@ -718,19 +721,19 @@ Yeah, that was- Rip Torn was in that one, and he and then there was Lee Grant, a
 That was it. That was it. Defending Your Life.
 
 [01:05:03] Michael Newton:  
-There
+And, and there were so many-
 
 [01:05:04] Art Bell:  
-Were no bus. The bus to the little city.
+And the bus, the bus to the little city and all the rest of it.
 
 [01:05:07] Michael Newton:  
 Oh God, that part. I mean, I had fun with that too. But the thing I think I objected most to about the movie was, first of all, the court, and secondly, that if you didn't pass, your punishment was being returned to Earth as if you only had one life to start with, and if you passed the test, you never had to reincarnate.
 
 [01:05:23] Art Bell:  
-So,
+Right.
 
 [01:05:23] Michael Newton:  
-I felt that was very silly and very much counter to all of my work.
+So I felt that was very silly and very much counter to all of my work.
 
 [01:05:30] Art Bell:  
 Let me tell you one that I did like. Since we're with Hollywood for a moment, never have forgotten it, never will. Somewhere in Time.

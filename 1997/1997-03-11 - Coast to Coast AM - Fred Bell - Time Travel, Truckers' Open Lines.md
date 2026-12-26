@@ -367,16 +367,22 @@ The future. But- and I had help-
 But I just- I thought you just said it was not possible.
 
 [00:23:27] Fred Bell:  
-Well, there is no future. You go into a black void. Is where you end up.
+Well, there is no future. You go into a black void is where you end up.
 
 [00:23:31] Art Bell:  
-Ah.
+Aha.
 
 [00:23:31] Fred Bell:  
-You see what I mean? But I actually was able to do that, and it was it it caused me to have a new respect for life, basically. But in
+You see what I mean? But I actually was able to do that, and it was it it caused me to have a new respect for life, basically. But-
 
 [00:23:40] Art Bell:  
-Other words, there is not a future in this timeline until we create it.
+In other words, there is not a future-
+
+[00:23:43] Fred Bell:  
+What?
+
+[00:23:43] Art Bell:  
+In this timeline until we create it.
 
 [00:23:46] Fred Bell:  
 Right. Exactly. Until the whole human the bulk of humanity creates it. And the same thing I found out. I didn't go in the past, but I also found out about the past. If you were to go back, let's say, and if you were to get in a time machine and go back in the past and try to get rid of Hitler, as an example, would that change today? No, it wouldn't, because only a small amount of energy has gone back into a reflection of of what time, you know, like the the reflection or the echo of time, and made a change back there. It would cause some changes in the present, but very few, and not not enough that anybody would notice, because the mass consciousness of energy is right here here and now.
@@ -1062,22 +1068,34 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. E
 It is. I'm Art Bell, and my guest is Doctor Fred Bell. No relation, as far as I know, but you never know, huh? Anyway, we'll get back to him in a moment. All right, back now to Doctor Fred Bell in Laguna Beach, California, and I. There are people out there, Doctor, as I'm sure you're aware, who will listen to what you're saying and say There is a nutcase.
 
 [01:03:03] Fred Bell:  
-Well, they're freedom to say whatever they want.
+Well, that's their freedom to say whatever they want.
 
 [01:03:07] Art Bell:  
-That's right. However, however, some of what you have said makes sense to me. Moreover, I have a soft spot in my heart, but without a doubt, for people who have been doing the kinds of things that you have done, and you're out on the cutting edge. A lot of times, people like you get cut. Yeah.
+That's right. However-
+
+[01:03:08] Fred Bell:  
+It's a free society.
+
+[01:03:09] Art Bell:  
+However-
+
+[01:03:10] Fred Bell:  
+Yeah.
+
+[01:03:10] Art Bell:  
+Some of what you have said makes sense to me. Moreover, I have a soft spot in my heart, but without a doubt, for people who have been doing the kinds of things that you have done, and you're out on the cutting edge. A lot of times, people like you get cut.
 
 [01:03:27] Fred Bell:  
-Well, at least we got the wherewithal to get there. You know, I'm pretty the person that can't go anywhere. You know.
+Yeah, well, at least we got the wherewithal to get there. You know, I pity the person that can't go anywhere. You know.
 
 [01:03:33] Art Bell:  
 Well,
 
 [01:03:34] Fred Bell:  
-You spend your whole life playing around with stuff. You learn a
+You spend your whole life playing around with stuff. You learn a few things.
 
 [01:03:37] Art Bell:  
-Few things.
+You-
 
 [01:03:37] Fred Bell:  
 I'm just a student. I really don't know very much, but I know, you know, that nothing is impossible.
@@ -1281,19 +1299,25 @@ Yeah, no, that's a good question. Yeah, it definitely does because I was educate
 That is true.
 
 [01:13:29] Fred Bell:  
-Yeah, and I've been working with a group over in Egypt now that are exploring using sound sound energies to and also ultrasound to look for hidden chambers. We did the same thing up at Dulce, New Mexico, and they just start doing it down there now. I also ran into the politics of the Great Pyramid working with Zami, who is the curator of the pyramid, who I knew when he was a teenager. Are you talking
+Yeah, and I've been working with a group over in Egypt now that are exploring using sound sound energies to and also ultrasound to look for hidden chambers. We did the same thing up at Dulce, New Mexico, and they just start doing it down there now. I also ran into the politics of the Great Pyramid working with Zami, who is the curator of the pyramid, who I knew when he was a teenager.
 
 [01:13:55] Art Bell:  
-About Zahi Hawass?
+Are you talking about Zahi Hawass?
 
 [01:13:56] Fred Bell:  
 Yeah.
 
 [01:13:56] Art Bell:  
-Yes. Yes.
+Yes, yes, I-
 
 [01:13:57] Fred Bell:  
-Yeah, and we called him Zami, and he, you know, we suspect that they found the Egyptians found some Atlantean artifacts and have changed them with Egyptian artifacts because if Atlantean artifacts are found in Egyptian pyramids, that means that Egypt's are just a bunch of baby. The Egyptians are babysitters for a previous civilization that takes away their heritage. So there's some real powerful political games going on, covering up what the world's going to find out very soon, anyway.
+Yeah, and we called him Zami, and he-
+
+[01:14:00] Art Bell:  
+Zami.
+
+[01:14:00] Fred Bell:  
+You know, we suspect that they found the Egyptians found some Atlantean artifacts and have changed them with Egyptian artifacts because if Atlantean artifacts are found in Egyptian pyramids, that means that Egypt's are just a bunch of baby. The Egyptians are babysitters for a previous civilization that takes away their heritage. So there's some real powerful political games going on, covering up what the world's going to find out very soon, anyway.
 
 [01:14:26] Art Bell:  
 All right, east of the Rockies, you're on the air with Doctor Bell. Good morning.
@@ -1401,16 +1425,16 @@ Tonopah,
 Yes. That that craft is a two-man craft that uses a small plutonium reactor located in the base of the ship, that's why it's got so much lead shielding around it. And what this plutonium does is produces a large amount of electrical current, which then goes directly into cells, capacitors like ceramic capacitors, in the bottom of the ship. And the the word in physics is called the Seebeck effect. And what they're creating is a non-polarized magnetic field that's very powerful in nature, which gives it a a anti-gravity type effect.
 
 [01:19:12] Art Bell:  
-See
+See, what you- What-
 
 [01:19:13] Fred Bell:  
-What you same kind of field as in human body, by the
+It's the same kind of field as in a human body, by the way.
 
 [01:19:16] Art Bell:  
-Way. Yes. See what what you're referring to is exactly what Bob Lazar was talking about.
+Yes. See, what, what you're referring to is exactly what Bob Lazar was talking about.
 
 [01:19:20] Fred Bell:  
-Yeah, that's one type of proposal. But there's another one where we use element 115.
+Yeah, that's one type of propulsion system, but there's another one where we use element 115.
 
 [01:19:25] Art Bell:  
 Ah, there you go.
@@ -1431,13 +1455,19 @@ Okay. So the different races of Pleiadians, for example, brought 38 pounds of it
 Yeah. And the and and so what they use is these focusing grids. They use what's called a slow neutron to bombard this element 115. It releases gravity wave, and then the gravity waves are then focused.
 
 [01:20:15] Art Bell:  
-All right, Doctor. That's another
+All right, Doctor, listen-
 
 [01:20:17] Fred Bell:  
-Type of propulsion system. That's two.
+And that's another type of propulsion system. That's two. Now-
 
 [01:20:18] Art Bell:  
-Doctor. All right, we're going to kind of halt it here, but I want to give you a chance to give out a number. I think you've got a book, don't you?
+Doctor. All right.
+
+[01:20:19] Fred Bell:  
+Yeah.
+
+[01:20:19] Art Bell:  
+We're going to- We're going to kind of halt it here, but I want to give you a chance to give out a number. I think you've got a book, don't you?
 
 [01:20:26] Fred Bell:  
 Yeah, I've got several books, and I've got a toll-free number for information.
@@ -1632,7 +1662,7 @@ You know, there was this movie called Electric Dreams where the computer came to
 Huh.
 
 [01:35:00] Caller 8:  
-I love the Moody Blues. I'm like.
+I love the Moody Blues. I'm like-
 
 [01:35:02] Art Bell:  
 Oh, I do too. I always-
@@ -1647,13 +1677,13 @@ I always liked them.
 Well, I think they're like really creative.
 
 [01:35:09] Art Bell:  
-They are absolutely creative, and they were, they actually sort of changed music in a lot of ways, didn't they? Oh,
+They are absolutely creative, and they were, they actually sort of changed music in a lot of ways, didn't they?
 
 [01:35:17] Caller 8:  
-Really? Well, I wasn't around back then.
+Oh, really? Well, I wasn't around back then.
 
 [01:35:19] Art Bell:  
-You weren't.
+You weren't?
 
 [01:35:20] Caller 8:  
 No.
@@ -1671,10 +1701,19 @@ A lot of things are scary.
 You know what I've always wanted to tell you? That's the one. I love that song. You know what? I'll. You know how you play songs over and over? One one day, I played that song, and we had the neighbors start pounding on the wall. Really? They were really bad.
 
 [01:35:39] Art Bell:  
-It's called In Your Wildest Dreams, actually. Yes.
+It's called In Your Wildest Dreams, actually.
+
+[01:35:41] Caller 8:  
+Is that what it's called?
+
+[01:35:41] Art Bell:  
+Yes.
 
 [01:35:42] Caller 8:  
 I love that song.
+
+[01:35:42] Art Bell:  
+Uh-huh.
 
 [01:35:44] Caller 8:  
 Well, dance around.
@@ -2105,12 +2144,22 @@ Hello.
 How you doing?
 
 [02:00:14] Art Bell:  
+Fine.
+
+[02:00:14] Caller 13 (David):  
 First time caller.
 
+[02:00:15] Art Bell:  
 Yes, sir.
 
 [02:00:16] Caller 13 (David):  
-The way everybody keeps saying thank you and thank you and stuff, I like to thank the listeners and the people that support you, the ones that call in. What I want to talk about is out-of-body experience.
+The way everybody keeps saying thank you and thank you and stuff-
+
+[02:00:19] Art Bell:  
+Yeah.
+
+[02:00:19] Caller 13 (David):  
+I'd like to thank the listeners and the people that support you, the ones that call in. What I want to talk about is out-of-body experience.
 
 [02:00:25] Caller 13 (David):  
 About a year ago, you know, I heard and I've had those dreams since '79 in high school and stuff, and finally figured out what they are. And you know, I've lost a brother and a sister in my last dream that I had with them. We were driving in this car, and then it ended like I was driving. They were in the back seat, and it was like heading into a tunnel and straight onto a train or something like that and then I was upside down falling and they stayed up there and then I woke up in my bed and I found out what out of body experiences were that's pretty cool.
@@ -2119,13 +2168,25 @@ About a year ago, you know, I heard and I've had those dreams since '79 in high 
 I've never done it.
 
 [02:01:00] Caller 13 (David):  
-No.
+No?
 
 [02:01:01] Art Bell:  
 No.
 
 [02:01:01] Caller 13 (David):  
-I've been not that I know of. Yeah, I've been practicing it and stuff and getting good at it. I'm afraid to do is you've got no, you've got a ham radio, right?
+I've been trying to-
+
+[02:01:02] Art Bell:  
+Not, not, not that I know of.
+
+[02:01:03] Caller 13 (David):  
+Yeah, I've been practicing it and stuff and getting good at it. And what I want to do is-
+
+[02:01:06] Art Bell:  
+I'm afraid-
+
+[02:01:07] Caller 13 (David):  
+You've got- No, you've got a ham radio, right?
 
 [02:01:09] Art Bell:  
 I do.
@@ -2152,25 +2213,43 @@ No. No. Go sliding down somebody else's antenna. Oh
 Man, I want to open your closet.
 
 [02:01:30] Art Bell:  
-No, you don't. Trust me, you don't. Your astral spirit could get crushed. That
+No, you don't.
+
+[02:01:31] Caller 13 (David):  
+Yeah.
+
+[02:01:32] Art Bell:  
+Trust me, you don't. Your astral spirit could get crushed.
 
 [02:01:37] Caller 13 (David):  
-Could get shot
+I could get shot too.
 
 [02:01:38] Art Bell:  
-Too. My my physical spirit has almost been crushed a few times opening that closet. So I
+My my physical spirit has almost been crushed a few times opening that closet, so you've got-
 
 [02:01:42] Caller 13 (David):  
-Never try to move anything. If I have, if you know, if your closet's cracked open, then maybe I'll be listening about midnight tomorrow, and you'll be talking about Dave and Negora who opened your closet.
+Yeah, I've never tried to move anything or something, so if I have, if you know, if your closet's cracked open, then maybe I'll be listening about midnight tomorrow, and you'll be talking about Dave and Negora who opened your closet.
 
 [02:01:53] Art Bell:  
 Oh yeah, well, likely tomorrow I'll come in, I'll find this giant heap of junk on the floor with some sort of squirming little astral spirit, a blob or something. A blob, an astral. That's right, an astral blob squirming at the bottom of all this stuff that has fallen on top of it.
 
 [02:02:10] Caller 13 (David):  
-Hey, well, I love your show. So I found out. Found out my aunt listens to you too. She's up all night.
+Hey, well, I love your show.
+
+[02:02:12] Art Bell:  
+So-
+
+[02:02:12] Caller 13 (David):  
+And I found out- Found out my aunt listens to you too. She's up all night.
 
 [02:02:16] Art Bell:  
-Your aunt? Yep. Where is she?
+Your aunt?
+
+[02:02:18] Caller 13 (David):  
+Yep.
+
+[02:02:19] Art Bell:  
+Where, where is she?
 
 [02:02:21] Caller 13 (David):  
 She's in Santa Ana.
@@ -2182,7 +2261,7 @@ Santa Ana.
 Yeah, Orange County, way.
 
 [02:02:23] Art Bell:  
-We'll say hi to your aunts.
+Well, say hi to your aunt.
 
 [02:02:25] Caller 13 (David):  
 I will, and thank you very much, Art.
@@ -3427,10 +3506,10 @@ The big one, yeah, the Tower of Power. Yep. But just wanted to say a few complim
 Oh my.
 
 [02:48:13] Caller 42 (Charlie):  
-And you know, I'm into flying saucers, extraterrestrials. I've seen flying saucers when I was
+And you know, I'm into flying saucers, extraterrestrials. I've seen flying saucers when I was younger.
 
 [02:48:20] Art Bell:  
-Younger. That'll change you.
+That'll change you.
 
 [02:48:21] Caller 42 (Charlie):  
 Uh huh. And I'm very open-minded. And one thing I'd like to say to all the people out there who listen to you, man, keep tuned in, Art Bell, because man, you can't go wrong. And for all the people out there who are doubting Thomases, man, you know, hey, just look around you in the world today. What's going on? If you're a doubting Thomas, look with real eyes at the real world. What's going on around you? What you see on ABC, NBC, CBS realize that most of that is just a big blanket, and realize that Art Bell is telling the truth. And if he's getting something strange on the air, hey, just in a few short months, what's coming across the Art Bell show is going to be reality. It's coming or it's here now.
@@ -3853,10 +3932,10 @@ Oh, we take we take taxis. We rent vehicles and have drivers take us because if 
 I've driven down there.
 
 [03:03:05] Art Bell:  
-Well, from
+Well, you-
 
 [03:03:07] Caller 51:  
-California all the way to Mazatlán.
+From California all the way to Mazatlán.
 
 [03:03:08] Art Bell:  
 Yeah, you can do it.
@@ -4285,7 +4364,13 @@ Oh yeah.
 And and it's kind of like they think if they put it up and they play country music and they say we are a truckers network, automatically it's going to bring the truckers. And I don't think it works that way.
 
 [03:17:39] Caller 57 (Dwight):  
-No, not necessarily. I want to ask you one question about somebody that you may have talked to on ham radio without giving his call sign. Okay. His name is Doug. He travels the country picking up wrecked airplanes. That you may have talked to him on one sixty.
+No, not necessarily. I want to ask you one question about somebody that you may have talked to on ham radio without giving his call sign.
+
+[03:17:46] Art Bell:  
+Okay.
+
+[03:17:46] Caller 57 (Dwight):  
+His name is Doug. He travels the country picking up wrecked airplanes. That you may have talked to him on one sixty.
 
 [03:17:54] Art Bell:  
 I certainly have.
@@ -4294,13 +4379,13 @@ I certainly have.
 Okay, Doug is a fine gentleman. You ought to meet him sometime.
 
 [03:17:58] Art Bell:  
-Know him
+Um-
 
 [03:17:59] Caller 57 (Dwight):  
-Personally.
+Know him personally?
 
 [03:18:00] Art Bell:  
-Sir. I've talked to him on 160 meters. I just got on 160 about four months ago.
+Yes, sir. I've talked to him on 160 meters. I just got on 160 about four months ago.
 
 [03:18:06] Caller 57 (Dwight):  
 Yeah.
@@ -4309,19 +4394,19 @@ Yeah.
 And I've talked to him several times, and his wife.
 
 [03:18:11] Caller 57 (Dwight):  
-Oh yes, her name is.
+Oh yes, her name is-
 
 [03:18:12] Art Bell:  
 No, no, no.
 
 [03:18:13] Caller 57 (Dwight):  
-Excuse me. Okay,
+It escapes me.
 
 [03:18:14] Art Bell:  
-Good. I can't think of her name right now,
+Okay, good.
 
-[03:18:16] Caller 57 (Dwight):  
-But anyway, she's in Oregon, and he lives in Oregon also.
+[03:18:15] Caller 57 (Dwight):  
+I can't think of her name right now, but anyway, she's in Oregon, and he lives in Oregon also.
 
 [03:18:21] Art Bell:  
 That's right. No, I know them.

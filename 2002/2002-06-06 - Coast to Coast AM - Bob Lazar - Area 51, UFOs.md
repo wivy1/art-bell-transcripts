@@ -158,19 +158,19 @@ Yes. Of course. You know. Of course, we're right here by the airport.
 Yeah.
 
 [00:24:40] Caller 2 (Joel):  
-And that's what that was the consensus.
+And that's what- that was the consensus, you know, as- as-
 
 [00:24:43] Art Bell:  
-That was airplanes.
+That- that it was airplanes.
 
 [00:24:45] Caller 2 (Joel):  
 Yes.
 
 [00:24:46] Art Bell:  
-Okay. I listen. I'm going to move on and try to get some more, you know, witnesses like yourself, and try to get a sense of
+Okay. I- Listen, I'm going to move on and try to get some more, you know, witnesses like yourself, and try to get a sense of-
 
 [00:24:54] Caller 2 (Joel):  
-The only people that saw it were the people that were in the show before he went out there. So it was like a hypnosis deal.
+The- the only people that saw it were the people that were in the show before he went out there. So it was like a hypnosis deal.
 
 [00:25:02] Art Bell:  
 Okay. I appreciate the call. Were you in the show?
@@ -1265,16 +1265,22 @@ Okay. And they said to you what?
 They told me to come down for an interview. I did, and apparently, this was under the recommendation of Doctor Teller, which was fantastic.
 
 [01:07:10] Art Bell:  
-Of course. And did you know that by the way at the time?
+Of course.
+
+[01:07:11] Bob Lazar:  
+And-
+
+[01:07:12] Art Bell:  
+Did you know that, by the way, at the time? Did you-
 
 [01:07:14] Bob Lazar:  
-Did I think I found that out after, if I recall?
+I think I found that out after, if I recall.
 
 [01:07:18] Art Bell:  
-Okay. So in this interview, what were they? What did they want? What were they after? What were they curious? What did they want to
+Okay. So in this interview, what were they- What did they want? What were they after? What were they curious- What did they want to know?
 
 [01:07:30] Bob Lazar:  
-The initial interview was for a lesser position, and I was interviewed by a board of people over a span of about an hour and a half, and.
+The initial interview was for a lesser position, and I was interviewed by a board of people over a span of about an hour and a half, and-
 
 [01:07:42] Art Bell:  
 That's some interview.
@@ -2234,16 +2240,22 @@ You know, that's the one thing I agree with, and John with John Lear is, you kno
 Well, you're right. That's a big controversy. Anyway, listen, there was a big controversy about something called Element 115, which was said to be some kind of fuel, an element we don't have now on Earth. There was the fuel, or the what? What can you do?
 
 [02:00:50] Bob Lazar:  
-Well, I guess you could call it a fuel. It's what made the reactor operate, and it's a super heavy element, something that we've theorized can exist. You know, people think back about you know high school or college chemistry. You recall that as the elements get heavier, you know, once you pass uranium, they decay, and some decay very fast. As the elements get very heavy, their half-lives become extremely short, sometimes microseconds. Microseconds, so they're just around. They exist just for a blink of an eye. Well, it's been theorized and has been some time ago that there are islands of stability. Somewhere higher up in the periodic chart, there are places where groups of elements would again become stable, and this occurs. What theoretically was to occur in the 114, 115 area, and again an
+Well, I guess you could call it a fuel. It's what made the reactor operate, and it's a super heavy element, something that we've theorized can exist. You know, people think back about you know high school or college chemistry. You recall that as the elements get heavier, you know, once you pass uranium, they decay, and some decay very fast. As the elements get very heavy, their half-lives become extremely short, sometimes microseconds. So they're just around- They exist just for a blink of an eye. Well, it's been theorized and has been some time ago that there are islands of stability. Somewhere higher up in the periodic chart, there are places where groups of elements would again become stable, and this occurs. What theoretically was to occur in the 114, 115 area, and again, there's-
 
 [02:01:56] Art Bell:  
-Island of stability.
+An island of stability?
 
 [02:01:58] Bob Lazar:  
-Right, where these elements are relatively stable, and again there is supposed to be another island of stability somewhere up in the two hundreds. But these are unattainable things, and no one says that nature has ever produced them. Except at
+Right, where these elements are relatively stable.
+
+[02:02:01] Art Bell:  
+Uh-huh.
+
+[02:02:01] Bob Lazar:  
+And again there is supposed to be another island of stability somewhere up in the two hundreds. But these are unattainable things, and no one says that nature has ever produced them, except maybe in the-
 
 [02:02:11] Art Bell:  
-A moment, but you know when you talked about element 115, years ago, what so many years ago? Since then, interestingly, we progressed to the impossible. In other words, since you actually talked about it, they've been discovering elements moving up, right on up the chart.
+At the moment, but you know when you talked about element 115, years ago, what so many years ago? Since then, interestingly, we progressed to the impossible. In other words, since you actually talked about it, they've been discovering elements moving up, right on up the chart.
 
 [02:02:29] Bob Lazar:  
 Oh, they're getting close.
@@ -2291,16 +2303,16 @@ Right.
 But as I was walking through the empty hangar, I looked to the right, and there are big bay doors in between the hangars, and they were all open, and I could see all the craft lined up. So they had an outright collection of these things. Anyway, the craft was outside, and there was a guy sitting near the door with an what I surmised was an ordinary VHF radio. And this is something that to this day really bothers me because it should be, if this is a gravity propelled craft, which is bending and distorting all forms of electromagnetic radiation around it and whatnot. It should be impossible to communicate with the thing.
 
 [02:05:24] Art Bell:  
-The radio should
+The radio should have been-
 
 [02:05:24] Bob Lazar:  
-Be a VHF radio,
+Through a VHF radio.
 
 [02:05:26] Art Bell:  
-Which should have been trash. Yeah.
+Should have been trash, yeah.
 
 [02:05:27] Bob Lazar:  
-It ran, but maybe it wasn't. Maybe it just looked that way to me, and it was something more advanced. But anyway, he was apparently in communication with somebody in the craft, so I know it wasn't being flown remotely. And anyway, that was the first time I got to see, and the only time, all the crafts inside the hangar.
+It ran- But maybe it wasn't. Maybe it just looked that way to me, and it was something more advanced. But anyway, he was apparently in communication with somebody in the craft, so I know it wasn't being flown remotely. And anyway, that was the first time I got to see, and the only time, all the crafts inside the hangar.
 
 [02:05:47] Art Bell:  
 Did you ever get to see the inside of any of the crafts?
@@ -2480,16 +2492,16 @@ There's obviously a reason they haven't, because it's been 12 years. And yeah,
 There is, and they haven't, and you're still alive. You wonder about that?
 
 [02:20:27] Bob Lazar:  
-Not really, because the way things progressed, it would have been really detrimental to the program and to them if all of a sudden I disappeared. And probably the only reason for that was that John Lear's suggestion and insistence to go into George Knapp at the time.
+Not really, because the way things progressed, it would have been really detrimental to the program and to them if all of a sudden I disappeared. And probably the only reason for that was that John Lear's suggestion and insistence of going to George Knapp at the time. And-
 
 [02:20:45] Art Bell:  
-Yes, George Knapp is a Las Vegas. He's an
+Yes, George Knapp is a- is a Las Vegas-
 
 [02:20:48] Bob Lazar:  
-Investigative journalist.
+He's an investigative journalist, I guess you'd call him.
 
 [02:20:50] Art Bell:  
-Investigative journalist, that's right, a big time one here in Las Vegas. He's done a number of UFO specials over the years, and you went to John, and John said, "Go public, go to George now."
+Investigative journalist, that's right, a big time one here in Las Vegas. He's done a number of UFO specials over the years, and you went to John, and John said, "Go public, go, go to George Knapp."
 
 [02:21:01] Bob Lazar:  
 Well, at the time, I think there was a few days there where I hid at John's house.

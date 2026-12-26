@@ -1247,16 +1247,16 @@ Confessed or turned him in. And of course, then they flew me to California there
 Boy, that's quite a record, Joseph. That's quite a record. That's quite a record. All right.
 
 [01:26:23] Joseph DeLouise:  
-And you know there was a lot of other things that, you know, I was involved in the Zodiac, and you must remember the
+And you know there was a lot of other things that, you know, I was involved in the Zodiac, and you might have remembered the Zodiac.
 
 [01:26:28] Art Bell:  
-Zodiac killings, you mean?
+The Zodiac killings, you mean?
 
 [01:26:29] Joseph DeLouise:  
 Right.
 
 [01:26:30] Art Bell:  
-Huh. Joseph, it's the top of the hour, and you've got 12 minutes. So, get your crystal ball and lie down. All right.
+Uh-huh. Joseph, it's the top of the hour, and you've got 12 minutes. So, get your crystal ball and lie down. All right.
 
 [01:26:39] Joseph DeLouise:  
 I'll try.
@@ -1342,13 +1342,13 @@ Yes,
 I feel that crystals are going to be used for what do we call it? For not guided missiles, but
 
 [01:36:45] Art Bell:  
-ICBMs.
+ICBMs?
 
 [01:36:47] Joseph DeLouise:  
-Actually, to some
+Actually, to, um-
 
 [01:36:49] Art Bell:  
-Other productive human endeavor.
+Some, some, some other productive human endeavor?
 
 [01:36:53] Joseph DeLouise:  
 Well, it's going to be used for healing, and it's going to be used in military. You know, you remember the crystal little radio?
@@ -1615,16 +1615,22 @@ It could hit the lawn. It could hit you know. There's a lot of space there. But 
 That's right.
 
 [01:47:31] Joseph DeLouise:  
-This guy's got so much equipment dug into mountains and tunnels that we don't know about. We're talking about tanks. We're talking everything you can think of. He's got.
+This guy's got so much equipment dug into mountains and tunnels that we don't know about. We're talking about tanks. We're talking- Everything you can think of, he's got.
 
 [01:47:44] Art Bell:  
-Oh, I.
+Oh, I-
 
 [01:47:44] Joseph DeLouise:  
 Can't use it.
 
 [01:47:45] Art Bell:  
-I believe it, and I think it's buried so deeply that we hardly touched it. We can't touch it.
+I believe it, and I think it's buried so deeply that we hardly touched it when we bombed.
+
+[01:47:50] Joseph DeLouise:  
+We can't touch it.
+
+[01:47:51] Art Bell:  
+Yeah.
 
 [01:47:51] Joseph DeLouise:  
 It's really, I mean, he's really got those bunkers really filled, and I'm talking about tunnels miles deep, like our subways, but wider, where you can run tanks in and out and bombs and everything else. This man really feels that he's God.
