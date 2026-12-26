@@ -319,22 +319,28 @@ Right. Well, my children were born in July 1987, and from the moment they came h
 So you were holding a little recorder up in front of their little baby mouths.
 
 [00:28:30] David John Oates:  
-I was totally, utterly, completely doing that. Yes, and
+I was totally, utterly, completely doing that. Yes, and...
 
 [00:28:34] Art Bell:  
-Doing it with my
+What did your wife...
 
-[00:28:35] David John Oates:  
-Friends' kids as well.
+[00:28:34] David John Oates:  
+Doing it with my friends' kids as well.
 
 [00:28:36] Art Bell:  
 What did your wife have to say about that?
 
 [00:28:39] David John Oates:  
-Well, I can be a bit obsessive at times, and it got annoying. But I'm sort of like that. Once I get an idea in my head, I can't let let it go. I know. I'm divorced now, so what can I
+Well, I can be a bit obsessive at times, and it got annoying. But I'm sort of like that. Once I get an idea in my head, I can't let it go.
+
+[00:28:51] Art Bell:  
+Let it go, I know.
+
+[00:28:52] David John Oates:  
+And I'm divorced now, so what can I say?
 
 [00:28:54] Art Bell:  
-Say? I see.
+I see.
 
 [00:28:55] David John Oates:  
 But I have custody of my kids, and they live with me now.
@@ -1807,13 +1813,28 @@ This is a way to break anyone down.
 I can see that clearly, and you were very kind to me. All right, brother, stay right where you are. We'll be back to you in a moment. This is CBC.
 
 [01:32:59] David John Oates:  
-Clear, quite clear. And let me run it backwards again. And this time, I've actually spliced the soundtrack and inserted the speech reversal. And you'll actually hear me finish my uncompleted sentence. And your R before I had a chance to complete it, she chips in and responds because she's actually responding to the speech reversal. Okay. Here we go. How
+Clear, quite clear. And let me run it backwards again. And this time, I've actually spliced the soundtrack and inserted the speech reversal. And you'll actually hear me finish my uncompleted sentence. "And you're, uh..." Before I had a chance to complete it, she chips in and responds because she's actually responding to the speech reversal.
 
-[01:33:24] Unknown Speaker 9:  
-Long have you been since I
+[01:33:20] Art Bell:  
+Okay.
 
-[01:33:27] David John Oates:  
-Was seventeen? And you're, I'm forty-seven. And that's quite. I think that's quite a stunning example.
+[01:33:20] David John Oates:  
+Here we go.
+
+[01:33:22] David John Oates (recording):  
+How long have you been smoking?
+
+[01:33:23] Unknown Speaker 9 (recording):  
+Since I was seventeen.
+
+[01:33:25] David John Oates (recording):  
+And you're, uh...
+
+[01:33:27] Unknown Speaker 9 (recording):  
+I'm forty-seven.
+
+[01:33:30] David John Oates:  
+And that's quite. I think that's quite a stunning example.
 
 [01:33:34] Art Bell:  
 It certainly is.

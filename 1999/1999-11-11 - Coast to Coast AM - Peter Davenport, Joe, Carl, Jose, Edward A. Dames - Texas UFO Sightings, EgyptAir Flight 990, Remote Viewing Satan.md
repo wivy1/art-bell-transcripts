@@ -313,10 +313,10 @@ In those areas. Yeah, other, but if they're out like this aircraft, I guess it w
 Again, don't answer this if it's classified. But we all know that we have stealth aircraft, stealth jets. Ah, it is possible, is it not, that if it were a military stealth aircraft, aside from not assigning some sort of transponder, so you know where they are, your other radar would not have picked them up, would it? Or would it have?
 
 [00:25:40] Joe:  
-I'm not real sure about that. I don't. I don't know how well our radar would track a stealth fighter type aircraft. At any
+I'm not real sure about that. I don't. I don't know how well our radar would track a stealth fighter type aircraft.
 
 [00:25:50] Art Bell:  
-Rate, this
+At any rate, this...
 
 [00:25:51] Joe:  
 They out whenever they come through. They have transponders on, as far as I know.
@@ -1396,16 +1396,16 @@ Well, all right. There's apparently a lot of that out there. This anomalous phen
 We ran into a lot of things like that, and I don't think that any of it was disruptive. It just personally it got my attention to the point where I was more interested in the Enigma than in my military targets.
 
 [01:49:36] Art Bell:  
-Well, yeah, but you were always looking for any and guarding against any corruption of the of the data that you were receiving, and and so this had to be a concern in that area, didn't
+Well, yeah, but you were always looking for any and guarding against any corruption of the of the data that you were receiving, and and so this had to be a concern in that area, didn't it?
 
 [01:49:48] Edward A. Dames:  
-It? It was. This is a skill. It was a it was a breakthrough discovery. It was a top secret. We did not want the Russians to know how accurate we were, who we were, what we were doing. We talked about that in previous programs. And it, even though my attention was drawn to these Enigma, the thing that threw me was one particular class of enigma that appeared to influence the quality and substance of the data that we were downloading from our targets.
+It was. This is a skill. It was a it was a breakthrough discovery. It was a top secret. We did not want the Russians to know how accurate we were, who we were, what we were doing. We talked about that in previous programs. And it, even though my attention was drawn to these Enigma, the thing that threw me was one particular class of enigma that appeared to influence the quality and substance of the data that we were downloading from our targets.
 
 [01:50:27] Art Bell:  
-And
+And that was...
 
 [01:50:27] Edward A. Dames:  
-That was me. That meant that something knew we were looking. Some I used to call an outside agency. Some outside agency knew that we were using our unconscious minds in this skill to download information about a target, a person, a place, a thing, or an event. How could something know that unless it had access to our own unconscious minds? And that was the most disturbing, non-pleasing aspect of all the discoveries I made as operations officer.
+To me, that meant that something knew we were looking. Some I used to call an outside agency. Some outside agency knew that we were using our unconscious minds in this skill to download information about a target, a person, a place, a thing, or an event. How could something know that unless it had access to our own unconscious minds? And that was the most disturbing, non-pleasing aspect of all the discoveries I made as operations officer.
 
 [01:51:00] Art Bell:  
 Little information about something that I know that you discovered, and I wonder if you'll talk about
@@ -2006,15 +2006,18 @@ In northern New Mexico.
 Yes.
 
 [02:35:19] Art Bell:  
-To
+Uh...
 
 [02:35:20] Edward A. Dames:  
-Validate the existence of the phenomenon itself, to actually validate to measure it, get some parameters, whether or not if we were dealing with artifacts of propulsion or the direct observations of things itself, but to actually validate the existence, bring back the smoking gun, and that's what the small team of very, very expert physicists were involved in. I was simply the team leader.
+To validate the existence of the phenomenon itself, to actually validate it, to measure it, get some parameters, whether or not if we were dealing with artifacts of propulsion or the direct observations of things itself, but to actually validate the existence, bring back the smoking gun, and that's what the small team of very, very expert physicists were involved in. I was simply the team leader.
 
 [02:35:52] Art Bell:  
 Team leader.
 
-[02:35:53] Art Bell:  
+[02:35:53] Edward A. Dames:  
+Mm-hmm.
+
+[02:35:54] Art Bell:  
 Can you discuss the conclusions?
 
 [02:35:59] Edward A. Dames:  
@@ -2260,16 +2263,16 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 My guest is Major Ed Dames, PsiTech's Major Ed Dames, and I'm pleased to have him here tonight. A lot of what Major says, people don't want to hear, and that results in anger. That's a fairly typical response, frankly. Another way to approach it might be education, and getting at least at at the very least the first technical remote viewing tape. I think would be a good way to begin to get educated. Then you'll understand. There's one thing about it: if you think he's full of it, you can always begin the process yourself and find out for yourself if you are so inclined. And I understand that some out there are not.
 
 [03:02:12] Art Bell:  
-Once again, PsiTech's Major Ed Dames, Major Dames, we may have covered this previously, but a lot of people may not have heard it, and they're really curious, and I'm getting a lot of faxes. So, the question is simple: May we ask the major to comment on the big chemtrail mystery? Is there something to it? Nothing to it. Should we be concerned? Are they testing biological weapons on us? Is it some sort of inoculation that we're getting? What are these chemtrails? It
+Once again, PsiTech's Major Ed Dames, Major Dames, we may have covered this previously, but a lot of people may not have heard it, and they're really curious, and I'm getting a lot of faxes. So, the question is simple: May we ask the major to comment on the big chemtrail mystery? Is there something to it? Nothing to it. Should we be concerned? Are they testing biological weapons on us? Is it some sort of inoculation that we're getting? What are these chemtrails?
 
 [03:02:45] Edward A. Dames:  
-Is not an inoculation. It is not a polyvalent vaccine. It is nothing biological at all. That is not going on. And I mean, the U.S. did things like this in the 1950s.
+It is not an inoculation. It is not a polyvalent vaccine. It is nothing biological at all. That is not going on. And I mean, the U.S. did things like this in the 1950s.
 
 [03:03:03] Art Bell:  
-Yes, a very
+Yes.
 
 [03:03:03] Edward A. Dames:  
-Cavalier approach during the McCarthy era, the dark, dark age of America culture. But that does not happen any longer. It happens in totalitarian dictatorships, but not here. That is not what is going on up there. I mentioned that one of one of the sets of uses of the of the chemtrails is an experiment, and I think for the first time on your show, I mentioned that I could not tell you what that is.
+A very cavalier approach during the McCarthy era, the dark, dark age of America culture. But that does not happen any longer. It happens in totalitarian dictatorships, but not here. That is not what is going on up there. I mentioned that one of one of the sets of uses of the of the chemtrails is an experiment, and I think for the first time on your show, I mentioned that I could not tell you what that is.
 
 [03:03:36] Art Bell:  
 Yes, you did

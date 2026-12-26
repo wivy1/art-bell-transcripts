@@ -499,22 +499,22 @@ Gates, Oregon.
 Right.
 
 [00:49:24] Art Bell:  
-Two. Your name is Two Birds.
+Two. Your name is Two Birds?
 
 [00:49:26] Caller 10 (Two Birds):  
-Right. Okay.
+Right.
 
 [00:49:27] Art Bell:  
-An
+Okay.
 
 [00:49:27] Caller 10 (Two Birds):  
-Indian.
+I'm an Indian.
 
 [00:49:28] Art Bell:  
-Oh. I guess that would be a Native American name. Okay. Okay. Two Birds. Welcome. Yeah.
+Oh. I guess that would be a Native American name. Okay. Okay. Two Birds. Welcome.
 
-[00:49:34] Caller 10 (Two Birds):  
-I have some information. You know, there's been a lot of talk about conspiracy theories lately.
+[00:49:33] Caller 10 (Two Birds):  
+Yeah. I have some information. You know, there's been a lot of talk about conspiracy theories lately.
 
 [00:49:44] Art Bell:  
 Americans love them.
@@ -1663,31 +1663,37 @@ Yeah.
 No, Gingrich. The difference is that Gingrich has no Gingrich sells himself. I mean, basically is a prostitute for the communications, you know. So it doesn't doesn't do anything for doesn't do anything for me at all. Anyway, as far as this jerk, this Pope guy, whoever the whoever you're reading about here, you know, I really get sick.
 
 [02:11:47] Art Bell:  
-Oh, you shouldn't call the Pope a jerk. Well,
+Oh, you shouldn't call the Pope a jerk.
 
 [02:11:50] Caller 30 (Charles):  
-first of all, this guy's not the Pope, right? He's a preacher. But these people who who are seeking, I think the guy obviously has a marijuana problem or something.
+Well, first of all, this guy's not the Pope, right? He's a preacher. But these people who who are seeking, I think the guy obviously has a marijuana problem or something.
 
 [02:11:58] Art Bell:  
-You mean the person who wrote this? Well, it's purported to be Pope John Pope John
+You mean the person who wrote this? Well, it's purported to be Pope John Pope John Twenty Third, right?
 
 [02:12:03] Caller 30 (Charles):  
-Twenty Third, right? Let me tell you something. You have people spending millions of dollars. I have an uncle who spends like $300 a month to some psychic or something trying to try to tell him the future.
+Let me tell you something. You have people spending millions of dollars. I have an uncle who spends like $300 a month to some psychic or something trying to try to tell him the future.
 
 [02:12:14] Art Bell:  
 Yeah.
 
 [02:12:14] Caller 30 (Charles):  
-People, the future is going to come, but we, but you know, nobody knows what it's going to be, and the best thing to do is just live it and don't listen to these jerks out here saying, " Oh, the future is going to be so terrible and all this crap." Or there's some guys from Mars are going to come down and rescue us all. I don't, don't get into that. That would be my advice because these people, you're wasting your time, you're wasting your money, and just live your life. But these guys, these don't, don't listen to these people. What if they
+People, the future is going to come, but we, but you know, nobody knows what it's going to be, and the best thing to do is just live it and don't listen to these jerks out here saying, " Oh, the future is going to be so terrible and all this crap." Or there's some guys from Mars are going to come down and rescue us all. I don't, don't get into that. That would be my advice because these people, you're wasting your time, you're wasting your money, and just live your life. But these guys, these don't, don't listen to these people.
 
 [02:12:45] Art Bell:  
-just curious? So what? What if they did land? What? What would you say?
+What if they...
+
+[02:12:45] Caller 30 (Charles):  
+That's my advice.
+
+[02:12:45] Art Bell:  
+Just curious. What, what if they did land? What, what would you say?
 
 [02:12:50] Caller 30 (Charles):  
-If they did land,
+If they did land?
 
 [02:12:51] Art Bell:  
-Yeah,
+Yeah. Mm-hmm.
 
 [02:12:52] Caller 30 (Charles):  
 I'd say I'd probably had too much, too much Luigi juice or something like that. They're not. They are not going to land. Don't worry about that. Worry about living your life.
@@ -3046,22 +3052,19 @@ Right now it's 2:40.
 And sun just kind of gets gets real low, you know, and goes up goes beyond the horizon, but the light effect still here.
 
 [03:08:13] Art Bell:  
-I wonder. Hey,
+I wonder...
 
 [03:08:13] Caller 51:  
-I
-
-[03:08:14] Unknown Speaker 7:  
-Wonder. I
+Land of the midnight...
 
 [03:08:14] Art Bell:  
-Wonder. Up. Do you think the sun is still up in Fairbanks?
+Hey, I wonder, I wonder, up... Do you think the sun is still up in Fairbanks?
 
 [03:08:18] Caller 51:  
-Yeah, it. It. You know, the summer solstice is I think June 27. Yeah,
+Yeah, it. It. You know, the summer solstice is I think June 27.
 
 [03:08:22] Art Bell:  
-That's right. We're getting close.
+Yeah, that's right. We're getting close.
 
 [03:08:25] Caller 51:  
 I wanted to take you to task a little bit about your treatment of Senator Dole.
@@ -3076,13 +3079,43 @@ In the first instant, you characterized him, you know, as simply a politician, l
 Yes, I did.
 
 [03:08:40] Caller 51:  
-And you took position on that, which I can't fault you for, because it's more interesting when you do have a bias there. However, it's like you should allow the person to make a statement and then judge it before you characterize it to begin with. Like well, but he has willing suspension of disbelief. Yes, sir. But he has. And the man, of course. Excuse me. Yes, sir. But
+And you took position on that, which I can't fault you for, because it's more interesting when you do have a bias there. However, it's like you should allow the person to make a statement and then judge it before you characterize it to begin with. Like...
+
+[03:08:56] Art Bell:  
+Well, but he has...
+
+[03:08:57] Caller 51:  
+Willing suspension of disbelief.
+
+[03:08:59] Art Bell:  
+Yes, sir, but he has...
+
+[03:08:59] Caller 51:  
+And the man, of course... Excuse me?
 
 [03:09:02] Art Bell:  
-He has already made a statement. He made it yesterday.
+Yes, sir, but he has already made a statement. He made it yesterday.
 
 [03:09:06] Caller 51:  
-Right. Well, he is. He is. He has declared his presidential intentions, and he's gave a speech as the presidential candidate. I'm pretty sure he was advised to, you know, let loose with both barrels and let it shake loose his image. Yeah. And I think he did that, and I don't see how you can quite fault him for doing that, as opposed to looking at what he actually said, the content of his message. And I think that what I heard you say was that you kind of keyed on a couple of things there that were a little different than what I've heard locally. There's a man up here named Fritz Pettyjohn. You may know him if you lived up here, and he reported on the speech and indicated that what was important to him was the way in which he did his number on the Time Warner people and said that they were in danger of losing their souls for the way that they were packaging up sleeves for the popular popular popular consumption.
+Right. Well, he is. He is. He has declared his presidential intentions, and he's gave a speech as the presidential candidate. I'm pretty sure he was advised to, you know, let loose with both barrels and...
+
+[03:09:20] Art Bell:  
+On Hollywood.
+
+[03:09:21] Caller 51:  
+Try to shake loose his image.
+
+[03:09:22] Art Bell:  
+Yeah, yeah.
+
+[03:09:23] Caller 51:  
+And I think he did that.
+
+[03:09:24] Art Bell:  
+Mm-hmm.
+
+[03:09:25] Caller 51:  
+And I don't see how you can quite fault him for doing that, as opposed to looking at what he actually said, the content of his message. And I think that what I heard you say was that you kind of keyed on a couple of things there that were a little different than what I've heard locally. There's a man up here named Fritz Pettyjohn. You may know him if you lived up here, and he reported on the speech and indicated that what was important to him was the way in which he did his number on the Time Warner people and said that they were in danger of losing their souls for the way that they were packaging up sleeves for the popular popular popular consumption.
 
 [03:10:08] Art Bell:  
 All right, sir.

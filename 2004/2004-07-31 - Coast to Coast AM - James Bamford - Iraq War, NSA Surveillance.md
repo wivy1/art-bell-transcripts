@@ -1199,10 +1199,16 @@ There's only one exit strategy from this. That's the United States pulling its t
 Right. Okay. Let's say we did that. Let's say we started withdrawing 20,000 troops a month, announced that, and then began in actuality doing it. What do you think would happen with Iraq?
 
 [01:59:48] James Bamford:  
-Well, I think that one of the first things that would happen would be I think there'd be more serious discussion among our allies and other countries of putting people in there, knowing that it's the U.S. presence in Iraq that's causing so much of the hatred and so much of the violence in there. Getting the occupiers out. Where the
+Well, I think that one of the first things that would happen would be I think there'd be more serious discussion among our allies and other countries of putting people in there, knowing that it's the U.S. presence in Iraq that's causing so much of the hatred and so much of the violence in there. It's getting the occupiers out. We're the occupiers.
 
 [02:00:13] Art Bell:  
-Occupiers? Yes, but might that not be true, or would that not be true for any occupiers? Hell, they're kidnapping people from all the Philippines to get companies out of there, countries out of there. They're influencing elections in Spain.
+Yes, but might that not be true, or would that not be true for any occupiers? Hell, they're kidnapping people from, oh, the Philippines to get companies out of there...
+
+[02:00:27] James Bamford:  
+And it might be...
+
+[02:00:28] Art Bell:  
+Countries out of there. They're influencing elections in Spain.
 
 [02:00:32] James Bamford:  
 I agree, and that's the problem. We broke Iraq, and we're in the same situation we were in Vietnam right now. We pulled out of Vietnam, and North Vietnam invaded the South, and it was a total chaos, total mess. A lot of people died that shouldn't have died, and

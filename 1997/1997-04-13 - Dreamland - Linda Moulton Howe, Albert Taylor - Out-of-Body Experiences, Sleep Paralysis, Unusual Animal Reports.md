@@ -721,31 +721,49 @@ Yeah. Oh, well. See, this is the thing that I tell people and I teach it in my c
 Well, like that.
 
 [01:17:55] Albert Taylor:  
-And coming back, I come back and my body is totally. It's been sleeping. It's refreshed. The times when I've had restless sleep is when I couldn't transition completely out or stay out for long periods of time. Now
+And coming back, I come back and my body is totally. It's been sleeping. It's refreshed. The times when I've had restless sleep is when I couldn't transition completely out or stay out for long periods of time.
 
 [01:18:06] Art Bell:  
-You just said the longest you were out was three hours. How do you know? Is there a is there a
+Now...
 
-[01:18:13] Albert Taylor:  
-Linear
+[01:18:06] Albert Taylor:  
+Yes.
 
-[01:18:13] Art Bell:  
-A linear sense of time when you're out of your
+[01:18:06] Art Bell:  
+You just said the longest you were out was...
+
+[01:18:08] Albert Taylor:  
+Mm-hmm.
+
+[01:18:09] Art Bell:  
+Three hours.
+
+[01:18:09] Albert Taylor:  
+Mm-hmm.
+
+[01:18:10] Art Bell:  
+How do you know? Is there a, is there a linear, a linear sense of time when you're out of your body?
 
 [01:18:16] Albert Taylor:  
-Body? No, there is no time while out. But what what I found, what I did is I looked at the clock before I lay down.
+No. No, there is no time while out. But what what I found, what I did is I looked at the clock before I lay down.
 
 [01:18:23] Art Bell:  
 Yes.
 
 [01:18:23] Albert Taylor:  
-About 20 minutes after I laid down, I felt the vibration coming on and I slipped into the paralysis. Uh huh. Left the body and then when I came back because I was practicing on reconnecting. I want to practice on how to overcome that paralysis.
+About 20 minutes after I laid down, I felt the vibration coming on and I slipped into the paralysis.
+
+[01:18:29] Art Bell:  
+Uh huh.
+
+[01:18:29] Albert Taylor:  
+I left the body and then when I came back because I was practicing on reconnecting. I want to practice on how to overcome that paralysis.
 
 [01:18:36] Art Bell:  
-I can understand wanting to practice
+I can understand wanting to practice reconnecting.
 
 [01:18:38] Albert Taylor:  
-Reconnecting because when you come back, you're gonna you may come back and be paralyzed. So what I did is I practiced connecting and when I connected, I sat up and looked at the clock, and it was three hours later. So I jotted that down.
+Oh yeah, because when you come back, you're gonna you may come back and be paralyzed. So what I did is I practiced connecting and when I connected, I sat up and looked at the clock, and it was three hours later. So I jotted that down.
 
 [01:18:51] Art Bell:  
 I see. Now there is no chance. I pass this on from my wife, who's listening in the other room.
@@ -1513,13 +1531,13 @@ I'm calling from Grand Rapids, Michigan.
 Yes, sir.
 
 [02:15:23] Caller 9:  
-Yeah, Albert, I wanted to relate an experience that I had many years ago. It had to do with an experience that I had when I was taking LSD. Some people may think that I should discount the experience because of that, but I don't exactly agree with that. But you
+Yeah, Albert, I wanted to relate an experience that I had many years ago. It had to do with an experience that I had when I was taking LSD. Some people may think that I should discount the experience because of that, but I don't exactly agree with that. But...
 
 [02:15:45] Albert Taylor:  
-And Timothy Leary.
+You and Timothy Leary.
 
-[02:15:46] Caller 9:  
-Right. Well, explain why I look at it that way.
+[02:15:47] Caller 9:  
+Right. Well, I'll explain why I look at it that way after I...
 
 [02:15:50] Art Bell:  
 No, I consider this to be a valid area of investigation. So go ahead, caller.
@@ -1539,23 +1557,38 @@ You think you were out of your body?
 [02:17:00] Caller 9:  
 Yes, I definitely feel I was out of my body.
 
-[02:17:03] Art Bell:  
-All right, well that that that that'll do. As a
+[02:17:03] Albert Taylor:  
+Mm-hmm.
 
-[02:17:06] Albert Taylor:  
-Result
+[02:17:03] Art Bell:  
+All right, well that that that that'll do.
+
+[02:17:05] Albert Taylor:  
+As a result of the LSD.
 
 [02:17:06] Art Bell:  
-Of the LSD. Yeah, Albert. So what about it? Is it after all, soul travel is a an altered
+Yeah, Albert. So what about it? Is it... After all, soul travel is a, an altered state.
 
 [02:17:12] Albert Taylor:  
-State? Right, right, and and LSD will put you on any drug will put you in an altered state. Some will hinder it, and some claim to cause it to happen.
+Right, right.
+
+[02:17:13] Art Bell:  
+Correct?
+
+[02:17:13] Albert Taylor:  
+And and LSD will put you on any drug will put you in an altered state. Some will hinder it, and some claim to cause it to happen.
 
 [02:17:21] Art Bell:  
 So you don't you don't dismiss it?
 
 [02:17:23] Albert Taylor:  
-No, not at all, not at all. Because, like I said, it all we sometimes a nudge, and it could be a chemical nudge can push you into a spontaneous out of body experience. That wishing he describes sounds exactly like a spontaneous. Right. Some people I've heard. You know, I was in Crete with Raymond Moody a couple weeks ago, and Raymond was asking me about some astronomers have been peering through a telescope, focusing in on one star, and all of a sudden they they whoosh and they were floating above the telescope, looking at themselves down below.
+No, not at all, not at all. Because, like I said, it all we sometimes a nudge, and it could be a chemical nudge can push you into a spontaneous out of body experience. That wishing he describes sounds exactly like a spontaneous...
+
+[02:17:37] Art Bell:  
+Right.
+
+[02:17:37] Albert Taylor:  
+Some people I've heard. You know, I was in Crete with Raymond Moody a couple weeks ago, and Raymond was asking me about some astronomers have been peering through a telescope, focusing in on one star, and all of a sudden they they whoosh and they were floating above the telescope, looking at themselves down below.
 
 [02:17:56] Art Bell:  
 Boy, I bet
@@ -1668,17 +1701,14 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 [02:25:45] Art Bell:  
 Well, good evening. Good evening, everybody. Great to be here. My guest is fantastic. He is Albert Taylor. He has written a book called Soul Traveler. And by the way, if you want a copy of this program, and I can imagine you would, you can begin ordering it now by calling 1-800-917-4278. And I say that because I'm beginning to get faxes already asking me that. I can tell when it's a hot one that you want a copy of. So it's 1-800-917-4278 to get a copy. Give me a minute to tell you about magnetic water conditioning. Specifically, G M X. It works, and I know that you doubt it. Anybody in their right mind would doubt that magnetics, without machines, without chemicals, could condition your water. Certainly, I doubted it. But I'll give you the most graphic example I've had. I've had it in my home three years, and it's been working there fine. When I bought this new spa for my bad back, I love this spa. It's made of composite materials. Nothing can hurt it. So anyway, I got it all installed, and I filled it up with water. know. Proud new owner, and I went out and the next day, and here's all of this white gunk all right at the waterline on the composite material, and I totally freaked out, and I called GMX and I said, "Quick, please help," and they sent magnetic arrays, and I put them on the output side of the water pump for the spa, clamped them on there, and 24 hours later I went back, and every single bit of that white gunk was gone, flat gone, and it has never been back since. Boy, was that a graphic demo. So here's the deal: you buy the magnets, you experience what I experienced, or you get your money back. If it doesn't work, you get your money back, pure and simple, guaranteed. The number is 1-800-406-0469. Once again, that's 1-800-406-0469, GMX. In today's world of shaky currencies, massive borrowing, and higher interest rates, it might be time to get a little old-fashioned with your money. Time to buy gold. Most investors know that gold is a good investment during times of inflation. Actually, gold is a hedge against all forms of economic uncertainty. Gold's value went up 800% during the inflationary seventies, 15% during the market crash of eighty seven and 70% during the Great Depression. The Swiss refer to gold as the ultimate currency since it retains its purchasing power when all else fails. Eventually, all paper currencies inflate and fail. Even the celebrated Swiss franc has lost over 50% of its buying power since 1945. No paper currency is immune. Gold, on the other hand, will buy everything today that it bought twenty, fifty, even a hundred years ago. So, if you're uncomfortable about the ever growing government debt, perpetual deficits, rising taxes, and their effect on your personal net worth, it's time to face facts. Call North American Trading at 1-800-359-4255, and ask for their free information on buying gold safely and privately. Remember 1-800-359-4255 North American Trading, America's trusted name in private hard assets. You don't have to be rich to own gold, just smart. All right, I guess I'll go ahead and read this. Albert, you're going to enjoy this. Get a chuckle out of it, dear Art. I would not suggest that you try this OBE stuff. Given how many guys make comments about Ramona, I would suspect that the minute you left your body, there would be about a dozen, maybe a hundred others, just waiting to jump in. What I wonder is, would your radio program change? Could we tell the difference on this end? Good luck, Ramona. Signed, Kirk. So I suppose my earlier comment about Shannon now has come back to haunt me karmically.
 
-[02:30:13] Unknown Speaker 14:  
-That's
-
-[02:30:14] Albert Taylor:  
-Hilarious. That's what
+[02:30:13] Albert Taylor:  
+That's hilarious.
 
 [02:30:16] Art Bell:  
-I thought too.
+That's what I thought too.
 
 [02:30:17] Albert Taylor:  
-I don't think Ramona has anything to worry about.
+Well, I don't think Ramona has anything to worry about.
 
 [02:30:19] Art Bell:  
 All right. Back to the lines. First time caller line. You're on the air with Albert Taylor. Hello.
@@ -1776,11 +1806,8 @@ Well, yes, definitely. The physical things I've been right 100% of the time. Now
 [02:33:20] Art Bell:  
 Ah.
 
-[02:33:20] Unknown Speaker 15:  
-Now
-
-[02:33:21] Albert Taylor:  
-Regarding Area 51, I got a secret clearance for the last 20 years, so there's a lot of stuff that I know that I can't share with you, even if I knew about that stuff.
+[02:33:20] Albert Taylor:  
+Now regarding Area 51, I got a secret clearance for the last 20 years, so there's a lot of stuff that I know that I can't share with you, even if I knew about that stuff.
 
 [02:33:30] Art Bell:  
 So
@@ -1876,10 +1903,19 @@ Can, Art.
 The answer is yes. You were out of your body, and okay.
 
 [02:35:16] Caller 13 (Nadja):  
-Well, I would like to also say that I am in total agreement with you, Al, in the fact that we are protected and the love forces are around us. And I don't believe that anything happens with us until we're ready. Right. Right. Exactly.
+Well, I would like to also say that I am in total agreement with you, Al, in the fact that we are protected and the love forces are around us. And I don't believe that anything happens with us until we're ready.
+
+[02:35:35] Albert Taylor:  
+Right.
+
+[02:35:35] Caller 13 (Nadja):  
+Right.
+
+[02:35:36] Albert Taylor:  
+Exactly.
 
 [02:35:36] Art Bell:  
-All right.
+All right. All right.
 
 [02:35:37] Albert Taylor:  
 That's what they're there for. They're they they call them guides for a good reason.
@@ -1887,11 +1923,17 @@ That's what they're there for. They're they they call them guides for a good rea
 [02:35:40] Art Bell:  
 Yeah. There you are. East of the Rockies, you're on the air with Albert Taylor. Hi.
 
-[02:35:44] Unknown Speaker 16:  
+[02:35:44] Caller 14 (Jack):  
+Hello.
+
+[02:35:45] Art Bell:  
 Hello.
 
 [02:35:45] Caller 14 (Jack):  
-Hello. Hello. This is Jack in Portland.
+Hello. This is Jack in Portland.
+
+[02:35:48] Albert Taylor:  
+Hi, Jack.
 
 [02:35:48] Art Bell:  
 Oh, Portland. I'm sorry. West of the Rockies. I have to learn to watch these more carefully. Yes, sir. Yes, Jack. Go ahead.
@@ -2073,11 +2115,11 @@ Well, hi, Mike.
 [02:44:05] Caller 18 (Mike):  
 I was just going to say it, or I have a comment, basically, that there was one one time that my girlfriend and I, who were both under the influence of LSD, while having sex, left our bodies.
 
-[02:44:17] Unknown Speaker 17:  
-Well,
+[02:44:17] Albert Taylor:  
+Mm-hmm.
 
-[02:44:19] Art Bell:  
-Other people would say you were lucky to get back.
+[02:44:18] Art Bell:  
+Well, other people would say you were lucky to get back.
 
 [02:44:21] Albert Taylor:  
 Well,

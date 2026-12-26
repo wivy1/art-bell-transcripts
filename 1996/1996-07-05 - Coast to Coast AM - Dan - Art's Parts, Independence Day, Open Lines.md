@@ -1059,13 +1059,13 @@ Well, I agree with you; they are very dangerous. However, outlawing them in no w
 Yes, I know.
 
 [01:26:34] Caller 9:  
-I
+And...
 
 [01:26:35] Art Bell:  
-Know, but but if
+I know, but but if you're...
 
 [01:26:36] Caller 9:  
-Creates a great deal of.
+Creates a great deal of property theft.
 
 [01:26:37] Art Bell:  
 I know, sir. But if you're going to go for what you're talking about, we covered this yesterday. Then you've got to go all the way. It's either all or nothing.
