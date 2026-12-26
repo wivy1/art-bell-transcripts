@@ -141,7 +141,7 @@ All right. The other thing that we've got to know about, and we'll get out on th
 We need to talk to you Jaime about hotspots. Tell us about hotspots and what they may mean.
 
 [00:26:43] Jaime Maussan:  
-Yes, we have many hotspots, not just in the volcano, but in different areas. For example, here close to Mexico City, close to a volcano that erupted 2,000 years ago and sent enormous, very big amounts of lava to the lake of Mexico, two thousand years ago, very close to that, we had a hot spot, two hundred centigrade, just three or four weeks ago, and stayed there for almost a month. The people that walked over that point were completely burned. Even dogs and a donkey. We were very concerned because we know in that area there have been produced 100 new volcanoes in the last one hundred thousand years. Then we have a new volcano every 1,000 years, and we haven't had one in two thousand.
+Yes, we have many hotspots, not just in the volcano, but in different areas. For example, here close to Mexico City, close to a volcano that erupted 2,000 years ago and sent enormous, very big amounts of lava to the lake of Mexico, 2,000 years ago, very close to that, we had a hot spot, two hundred centigrade, just three or four weeks ago, and stayed there for almost a month. The people that walked over that point were completely burned. Even dogs and a donkey. We were very concerned because we know in that area there have been produced 100 new volcanoes in the last 100,000 years. Then we have a new volcano every 1,000 years, and we haven't had one in two thousand.
 
 [00:27:36] Art Bell:  
 Now Jaime, if I might, I didn't quite understand that. You said two hundred degrees centigrade on the ground. You said that animals and people have been burned.

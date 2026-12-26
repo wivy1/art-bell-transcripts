@@ -1516,7 +1516,7 @@ Which means when three hours pass outside of the field, we can have, or when one
 Holy smokes!
 
 [01:24:51] David Anderson:  
-Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say about 35%, meaning that we could slow the time rate inside the field to that point, 35% of the reference time rate. So when a hundred minutes pass outside, we can have 35 minutes passing inside.
+Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say about 35%, meaning that we could slow the time rate inside the field to that point, 35% of the reference time rate. So when 100 minutes pass outside, we can have 35 minutes passing inside.
 
 [01:25:09] Art Bell:  
 Well, that's incredible. Absolutely incredible! Oh my god! And so then when you take the clock out, there is in one instance a 300% difference, and you're sitting there looking at two clocks with that much difference.
@@ -2416,7 +2416,7 @@ I agree.
 Yes.
 
 [02:27:47] David Anderson:  
-Well, actually, actually, you know, it's a good question. But remember, we're talking about, and you mentioned gravity, and when I talk about general, a general relativistic effect, this is a whole theory about how gravity can affect and dilate time. When, if, if, when you have a field like this, or let's take the simple example of the high-speed rocket ship, where you have somebody traveling out in the space, coming back 10 years, and the Earth has has passed a thousand years.
+Well, actually, actually, you know, it's a good question. But remember, we're talking about, and you mentioned gravity, and when I talk about general, a general relativistic effect, this is a whole theory about how gravity can affect and dilate time. When, if, if, when you have a field like this, or let's take the simple example of the high-speed rocket ship, where you have somebody traveling out in the space, coming back 10 years, and the Earth has has passed 1,000 years.
 
 [02:28:15] Art Bell:  
 Right.
@@ -2517,7 +2517,7 @@ The tape is $39.
 $39. That's not much money for a good grasp of an understanding of time and a glimpse into the lab where you're working. And you do get a glimpse in.
 
 [02:33:42] David Anderson:  
-Absolutely, get a glimpse in a summary of our technology. overview of our performance, our system configuration, and many other details too. It's a complete exploration into the nature of time and time travel from twenty thousand years ago to the latest groundbreaking technology.
+Absolutely, get a glimpse in a summary of our technology. overview of our performance, our system configuration, and many other details too. It's a complete exploration into the nature of time and time travel from 20,000 years ago to the latest groundbreaking technology.
 
 [02:34:02] Art Bell:  
 Doctor, I hope you can get a little sleep before your flight. Boy, has this been a good program.

@@ -1229,7 +1229,7 @@ Yes,
 But as you pointed out, India, Pakistan, Russia is in terrible turmoil. The Chinese, of course, are ever-present Chinese with their nuclear weapons and so forth and so on. Doctor, if there was, I mean, you said survival of a nuclear war, or the rebuilding after. If there was a full thermonuclear exchange, if we still made that horrible mistake, and there was a full thermonuclear exchange, what would be left?
 
 [02:11:33] Michio Kaku:  
-Well, not much. Carl Sagan did that famous study showing that perhaps only a hundred nuclear bombs, just 100 megatons, would be enough to set off an atmospheric darkening of the skies, which would plunge the temperature of the earth so that nothing would grow. Humans would gradually freeze to death. Nuclear winter was a possibility with only a hundred hydrogen bombs being detonated, and now we have the former Soviet Union with upwards of ten thousand nuclear bombs, and you know they don't even know where some of these bombs are.
+Well, not much. Carl Sagan did that famous study showing that perhaps only 100 nuclear bombs, just 100 megatons, would be enough to set off an atmospheric darkening of the skies, which would plunge the temperature of the earth so that nothing would grow. Humans would gradually freeze to death. Nuclear winter was a possibility with only 100 hydrogen bombs being detonated, and now we have the former Soviet Union with upwards of 10,000 nuclear bombs, and you know they don't even know where some of these bombs are.
 
 [02:12:09] Art Bell:  
 I know.
@@ -1707,7 +1707,7 @@ Well, most of the radiation would damp out in a few weeks, most of it. However, 
 The living envying the dead.
 
 [02:51:39] Michio Kaku:  
-That's right, and so that's why I believe that we should not allow the bomb to proliferate. You know, and the bomb has now proliferated to Asia, to between you know Pakistan and India, and that's a frightening prospect because between them they probably have on the order of a hundred atomic bombs between them between each other. India with roughly maybe sixty to eighty atomic bombs, and Pakistan with probably about twenty atomic bombs.
+That's right, and so that's why I believe that we should not allow the bomb to proliferate. You know, and the bomb has now proliferated to Asia, to between you know Pakistan and India, and that's a frightening prospect because between them they probably have on the order of a hundred atomic bombs between them between each other. India with roughly maybe sixty to eighty atomic bombs, and Pakistan with probably about 20 atomic bombs.
 
 [02:52:07] Art Bell:  
 Right,

@@ -1100,7 +1100,7 @@ Because religion teaches one, or attempts to teach one, how to live one's life. 
 No, they're not.
 
 [01:56:32] Caller 20 (Charlie Liberal):  
-It's like well, I'll give you an example. The guy who wrote Genesis, he when he said the earth was the, and the universe was created in six days, he could not have possibly have known that the earth that the sun is a second generation star, and that the universe probably existed ten billion years before the sun did.
+It's like well, I'll give you an example. The guy who wrote Genesis, he when he said the earth was the, and the universe was created in six days, he could not have possibly have known that the earth that the sun is a second generation star, and that the universe probably existed 10 billion years before the sun did.
 
 [01:56:49] Art Bell:  
 Well, how do we know what a day meant to God?
@@ -1118,7 +1118,7 @@ You could use that argument for anything. But the thing is, rather than do that,
 Because the two are not always mutually exclusive, Charles. They're simply not. A lot of science supports what religion has said, and vice versa.
 
 [01:57:51] Caller 20 (Charlie Liberal):  
-The people who wrote the Bible had very limited knowledge. Even if they were scientists back then, you're talking about 2,000 years ago. There's things that they simply did not understand. Doesn't mean the Bible is, is bad. It doesn't mean God doesn't exist. It does mean that there were things that these guys simply could not have known. And there's nothing wrong with that. And actually, if you look at if you investigate the real world, if you really want to find out who God is, then then you don't put blinders on and say, okay, the Earth is 6,000 years old. Human beings have been here. We're the first created animals. You don't do that. If you really want to know who God is, you look at the facts and you direct yourself toward the facts. And actually, if you do that, you see a you actually see a rather awesome God. If you believe in God, you see a you see a planet that's almost five billion years old. You see a God that's capable of creating an entire species, letting it rule the planet for 143 million years, and then getting rid of that species and putting mammals on the earth. I think that's rather impressive.
+The people who wrote the Bible had very limited knowledge. Even if they were scientists back then, you're talking about 2,000 years ago. There's things that they simply did not understand. Doesn't mean the Bible is, is bad. It doesn't mean God doesn't exist. It does mean that there were things that these guys simply could not have known. And there's nothing wrong with that. And actually, if you look at if you investigate the real world, if you really want to find out who God is, then then you don't put blinders on and say, okay, the Earth is 6,000 years old. Human beings have been here. We're the first created animals. You don't do that. If you really want to know who God is, you look at the facts and you direct yourself toward the facts. And actually, if you do that, you see a you actually see a rather awesome God. If you believe in God, you see a you see a planet that's almost 5 billion years old. You see a God that's capable of creating an entire species, letting it rule the planet for 143 million years, and then getting rid of that species and putting mammals on the earth. I think that's rather impressive.
 
 [01:58:57] Art Bell:  
 I do too, Charlie. And if you really feel that way about it, then I suggest you begin showing him more reverence. First time caller line, you're on the air.
@@ -1665,7 +1665,7 @@ Oh, yeah. I don't-I don't mind admitting it. I am.
 And but I, you know, I love you too. I mean, I think that I-I think you have... You're wonderful. You're really talented and stuff. But your poor wife. She must, you know, you-you know, when you talked about the other day about this millionaire, this billionaire that you know had this relationship.
 
 [02:28:47] Art Bell:  
-Twenty-six-year-old, yeah.
+26-year-old, yeah.
 
 [02:28:48] Caller 29 (Crystal):  
 Yeah, with this nineteen or.
@@ -1695,7 +1695,7 @@ But if I had a—look, look. Look. If I was single, you know, I'm I'm I'm I'm tr
 Well, why not? You know, why not someone his own age? Why not some woman eighty-nine or something?
 
 [02:29:53] Art Bell:  
-Because he wanted a twenty-six-year-old.
+Because he wanted a 26-year-old.
 
 [02:29:55] Caller 29 (Crystal):  
 And he's seeing life just like in the very physical sense.
@@ -1707,7 +1707,7 @@ And so, what's wrong with what he did?
 Well, I mean, yeah, you know, in some ways, what the point you're making is does have some validity in that. You know, he was using her probably for her body, but then again, she was-
 
 [02:30:10] Art Bell:  
-In the same, in the same light, dear, that Charlie might consider you, despite the age difference. I mean, I mean, come on. The guy had $1 billion. He wanted a twenty-six-year-old. She wanted him. It was a match.
+In the same, in the same light, dear, that Charlie might consider you, despite the age difference. I mean, I mean, come on. The guy had $1 billion. He wanted a 26-year-old. She wanted him. It was a match.
 
 [02:30:25] Caller 29 (Crystal):  
 She wanted him for money!

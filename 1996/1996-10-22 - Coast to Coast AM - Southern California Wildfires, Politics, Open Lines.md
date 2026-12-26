@@ -3186,7 +3186,7 @@ Sixteen hundred, and you got all that, and you got what now? A good thirty. You 
 Sir, I have clocks on everything.
 
 [02:17:08] Caller 45:  
-I know. 1,600 square foot home, and you got a good forty clocks.
+I know. 1,600 square foot home, and you got a good 40 clocks.
 
 [02:17:12] Art Bell:  
 Okay.
@@ -3195,7 +3195,7 @@ Okay.
 You got a tight. You got a tight squeeze, man.
 
 [02:17:14] Art Bell:  
-I got a good forty clocks. There's no question about it. Maybe fifty. As a matter of fact, I'll tell you what I'll do. This time, I will count the clocks. How's that?
+I got a good 40 clocks. There's no question about it. Maybe fifty. As a matter of fact, I'll tell you what I'll do. This time, I will count the clocks. How's that?
 
 [02:17:24] Caller 45:  
 No wonder Comet's bouncing off the walls. I'll talk to you later.
