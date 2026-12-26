@@ -1094,16 +1094,40 @@ Missed you. Have been missing the heck out of you.
 Thank you.
 
 [01:17:10] Caller 10 (Linda):  
-I my blood is doing a slow boil right at the moment. Our wonderful radio station here that carries your the program decided to preempt one hour of it. No, no, and and for what? High school football.
+I my blood is doing a slow boil right at the moment. Our wonderful radio station here that carries your the program decided to preempt one hour of it.
+
+[01:17:22] Art Bell:  
+No! No! And-
+
+[01:17:23] Caller 10 (Linda):  
+Yeah.
+
+[01:17:24] Art Bell:  
+And for what?
+
+[01:17:26] Caller 10 (Linda):  
+High school football.
 
 [01:17:27] Art Bell:  
-Oh my God! These things happen.
+Oh my God! I mean, these things happen.
 
 [01:17:32] Caller 10 (Linda):  
 Yeah, well, there's a seems to be a real overdose of testosterone in this area.
 
 [01:17:38] Art Bell:  
-Well, let me tell you something. I'm be careful here now. I'm a football fan, and life has just begun. Anyway, anyway,
+Well, let me tell you something.
+
+[01:17:38] Caller 10 (Linda):  
+As far as sports-
+
+[01:17:39] Art Bell:  
+I'm a- Be careful here now. I'm a football fan, and life has just begun. Mm-hmm.
+
+[01:17:44] Caller 10 (Linda):  
+Anyway.
+
+[01:17:44] Art Bell:  
+Anyway.
 
 [01:17:45] Caller 10 (Linda):  
 I would like very much to, with all my heart, request you to come back on this program full time.
@@ -1121,7 +1145,7 @@ However, you must remember that I left because of my back, and so to do a full f
 Well, how about three nights a week?
 
 [01:18:10] Art Bell:  
-Anyway, I appreciate anything else tonight.
+Anyway, I appreciate- Anything else tonight?
 
 [01:18:15] Caller 10 (Linda):  
 Well,
@@ -1130,10 +1154,28 @@ Well,
 Have you been contacted, visited, probed, or otherwise met with aliens?
 
 [01:18:22] Caller 10 (Linda):  
-Well, I work. I work for municipality here. That's the same as working for aliens. But anyhow, would if you would ask Mr. Noory, or when you talk to him, that if he could keep the program more on point, more on topic.
+Well-
+
+[01:18:23] Art Bell:  
+Well?
+
+[01:18:23] Caller 10 (Linda):  
+I work. I work for municipality here. That's the same as working for aliens.
+
+[01:18:29] Art Bell:  
+Yeah.
+
+[01:18:29] Caller 10 (Linda):  
+But anyhow, would if you would ask Mr. Noory, or when you talk to him, that if he could keep the program more on point, more on topic.
 
 [01:18:39] Art Bell:  
-Well, all right. You're not going to come back. Okay, that's a little bit of a misnomer. Let me explain to you on the radio about that. All right, The people who actually listen to this program already know what I'm going to say, and there are a lot of casual listeners, and perhaps I'm here just because I happen to be here tonight. All right. This program, in the larger media, you know, whether it's CNN or whether it's whoever is commenting on this program, you know, the program has been stamped as nothing about but about UFOs and extraterrestrials and spacey things and all the rest of it. But this program is not just that, nor has it ever been just that. This program has taken forays into all kinds of strange areas, anything that's interesting, not just aliens, though they're very interesting, but anything. and so when something interesting in the medical world comes along, when something interesting in the terrorism world comes along, or something that you know really affects us all, then this program does shows on it, and that's always been the case. People have always sort of stamped this as just one thing, but it's not just one thing. So the program will go all over the place. That's just the nature of it. I wouldn't have it any other way. Any other way would be boring. East of the Rockies, you're on the air.
+Well, all right.
+
+[01:18:39] Caller 10 (Linda):  
+If you're not going to come back.
+
+[01:18:40] Art Bell:  
+Okay, that's a little bit of a misnomer. Let me explain to you on the radio about that. All right, The people who actually listen to this program already know what I'm going to say, and there are a lot of casual listeners, and perhaps I'm here just because I happen to be here tonight. All right. This program, in the larger media, you know, whether it's CNN or whether it's whoever is commenting on this program, you know, the program has been stamped as nothing about but about UFOs and extraterrestrials and spacey things and all the rest of it. But this program is not just that, nor has it ever been just that. This program has taken forays into all kinds of strange areas, anything that's interesting, not just aliens, though they're very interesting, but anything. and so when something interesting in the medical world comes along, when something interesting in the terrorism world comes along, or something that you know really affects us all, then this program does shows on it, and that's always been the case. People have always sort of stamped this as just one thing, but it's not just one thing. So the program will go all over the place. That's just the nature of it. I wouldn't have it any other way. Any other way would be boring. East of the Rockies, you're on the air.
 
 [01:19:58] Caller 11 (Jeff):  
 Hi.

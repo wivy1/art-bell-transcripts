@@ -1095,25 +1095,37 @@ Oh, yeah, we could resolve that if we had the manpower to just focus just on tha
 All right. Please ask Mr. Brown if he agrees with Ed Dames. Let me tell you what Ed Dames said. Two major things, Professor. One, that he saw massive numbers of babies dying, and the second, that he saw massive problems for life forms here on Earth due to the jet stream, literally coming down on deck and producing tremendous winds on Earth. These are things that he is he's certain of. Have your viewers seen anything that would suggest the same sort of thing?
 
 [02:00:40] Courtney Brown:  
-Well, let me say one thing. You know, very important for me to differentiate myself and what we're doing here at the Farsight Institute and with what other people are doing because people can only speak for themselves. Understood. And and with regard to what other remote viewers have done, understand that our procedures that we have used that we're now using and teaching at the Farsight Institute have evolved from the original military procedures, and that while the information can be gotten, there was nothing wrong with the military procedures, just that there's been innovation from that, and I feel it's very important for your listeners to understand that if I say no, we haven't seen something, or something else. That doesn't mean
+Well, let me say one thing. You know, it's very important for me to differentiate myself and what we're doing here at the Farsight Institute and with what other people are doing because it's, it's- people can only speak for themselves.
+
+[02:00:58] Art Bell:  
+Understood.
+
+[02:00:58] Courtney Brown:  
+And, and with regard to what other remote viewers have done, understand that our procedures that we have used that we're now using and teaching at the Farsight Institute have evolved from the original military procedures, and that while the information can be gotten, there was nothing wrong with the military procedures, just that there's been innovation from that, and I feel it's very important for your listeners to understand that if I say no, we haven't seen something, or something else. That doesn't mean
 
 [02:01:34] Art Bell:  
 That it wasn't seen.
 
 [02:01:35] Courtney Brown:  
-That you know, it's like the closet you look at. You only look at what you see. Okay. You only see what you looked at.
+That you know, it's like the closet you look at. You only look at what you see.
+
+[02:01:39] Art Bell:  
+Okay.
+
+[02:01:39] Courtney Brown:  
+You only see what you've looked at.
 
 [02:01:40] Art Bell:  
-Fair enough.
+Fair enough. Fair enough.
 
 [02:01:40] Courtney Brown:  
-Fair enough. And so some of these things that you'll mention that other remote viewers have seen may differ from what we get in part because we have not looked at certain things, and also part because we're not doing things quite as they were doing them or still are doing them sometimes, and we're doing different procedures. And time will tell the with regard to our you know our our changes, our evolutionary changes in the procedures, whether the accuracy or whatever is different, better, whatever.
+And so some of these things that you'll mention that other remote viewers have seen may differ from what we get in part because we have not looked at certain things, and also part because we're not doing things quite as they were doing them or still are doing them sometimes, and we're doing different procedures. And time will tell the with regard to our you know our our changes, our evolutionary changes in the procedures, whether the accuracy or whatever is different, better, whatever.
 
 [02:02:11] Art Bell:  
-All right. So all right. So now
+All right, so- All right, so again-
 
 [02:02:11] Courtney Brown:  
-With regard to the changes that you're talking about,
+Now, with regard to the changes that you're talking about,
 
 [02:02:14] Art Bell:  
 Yes,
@@ -1137,7 +1149,13 @@ Okay. So I'm not saying I'm not comparing, but I'm saying now to that person.
 Okay.
 
 [02:02:31] Courtney Brown:  
-I'm just saying you've asked me about Earth changes, and then you can make the comparison yourself.
+I'm just saying you've asked me about Earth changes,
+
+[02:02:33] Art Bell:  
+Yes.
+
+[02:02:33] Courtney Brown:  
+And then you can make the comparison yourself.
 
 [02:02:35] Art Bell:  
 Go ahead.
@@ -1149,10 +1167,28 @@ However you want.
 Indeed.
 
 [02:02:38] Courtney Brown:  
-There definitely are climatic differences changes that are coming. We are, and I write about these in my book Cosmic Voyage in quite detail. Whether that's involved with a jet stream changing or something else, you know, those are things that I'm, you know, those are details that I we've not looked at. All right, I don't know. But the point is that the climatic changes that are coming are not just climate in the terms of global warming, ozone stuff, and things like that. But the fundamental driver of this whole thing is our population on the planet. And in the book Cosmic Voyage, I we have I report remote viewing, extensive remote viewing that goes as far as 400 years out in the future. Yes. And what we do know, this may sound strange, but it's true. The future is not deterministic. It's not set in stone. It's probabilistic. Now, what this exactly means, we're not sure. But we do know that the future can change. That's why we have the future, future beings. Say yourself, you could be looking at a flying saucer and not realize that a future version of yourself is actually the pilot. So how could you be afraid of yourself? But the point is that the future actually can interact with the past, and the timeline can change. All right. So what I'm going to say is, I we have seen some dramatic changes on the planet that are very
+There definitely are climatic differences changes that are coming. We are, and I write about these in my book Cosmic Voyage in quite detail. Whether that's involved with a jet stream changing or something else, you know, those are things that I'm, you know, those are details that I- we've not looked at.
+
+[02:03:01] Art Bell:  
+All right.
+
+[02:03:02] Courtney Brown:  
+I don't know. But the point is that the climatic changes that are coming are not just climate in the terms of global warming, ozone stuff, and things like that. But the fundamental driver of this whole thing is our population on the planet. And in the book Cosmic Voyage, I we have I report remote viewing, extensive remote viewing that goes as far as 400 years out in the future.
+
+[02:03:27] Art Bell:  
+Yes.
+
+[02:03:29] Courtney Brown:  
+And what we do know, this may sound strange, but it's true. The future is not deterministic. It's not set in stone. It's probabilistic. Now, what this exactly means, we're not sure. But we do know that the future can change. That's why we have the future, future beings. Say yourself, you could be looking at a flying saucer and not realize that a future version of yourself is actually the pilot. So how could you be afraid of yourself? But the point is that the future actually can interact with the past, and the timeline can change.
+
+[02:04:06] Art Bell:  
+All right, let, let me-
+
+[02:04:06] Courtney Brown:  
+So what I'm going to say is, I we have seen some dramatic changes on the planet that are very-
 
 [02:04:12] Art Bell:  
-Like what?
+Like- All right. Like what?
 
 [02:04:14] Courtney Brown:  
 Well, if you go out 30, 40 years, you start seeing population problems really being very severe, and as in as in

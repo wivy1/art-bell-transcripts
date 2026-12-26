@@ -835,7 +835,13 @@ They never predicted that.
 Right. So here's my question. They talked about it in a 25,000-year cycle, as if every 25,000 years, you know, some sort of big thing is going to happen.
 
 [02:15:07] John Hogue:  
-Well, actually, sorry, sorry, just interject. I'm, I just, sure, yeah, and we'll go back and forth. I definitely, but I just got to qualify that the thirteenth baktun cycle is a little over 5,000 years, and the concept of 25,000 years is often coming from what I would call the gringos from the north, who even some of them even try to say they're reincarnated Mayan mystics who have made quite a run on books on this subject for about 3,000 titles in the last 25 years.
+Well, actually, sorry, sorry, just interject. I'm, I just, sure, yeah, and we'll go back and forth. I definitely, but I just got to qualify that the thirteenth baktun cycle is a little over 5,000 years, and the concept of 25,000 years is often coming from what I would call the gringos from the north, who-
+
+[02:15:28] Caller 2 (Kelly):  
+Mm-hmm.
+
+[02:15:29] John Hogue:  
+Even some of them even try to say they're reincarnated Mayan mystics who have made quite a run on books on this subject for about 3,000 titles in the last 25 years.
 
 [02:15:41] Caller 2 (Kelly):  
 Right.
@@ -844,16 +850,31 @@ Right.
 I made a point to wait until 2012 was over, and then I wrote my book, Nostradamus 2012: The End of End Times, a month afterwards to say what happened.
 
 [02:15:52] Caller 2 (Kelly):  
-Sure, that makes sense. So, so I guess going a little bit further into my question, being a sensitive, I've been feeling some really strong energies. I guess is basically the only way to put it. About something is going to happen here pretty soon. Yes, it could be you know the global warming. It could be anything. It could be a culmination of all of the things together. So here's my question: What do you think Will happen in the next, say, 10 to 15 years when it comes to people becoming enlightened, people understanding what's really going on, the fact that we're really destroying the only planet that we live on, and what do you think we can do to fix it?
+Sure, that makes sense. So, so I guess going a little bit further into my question,
 
-[02:16:51] John Hogue:  
-Okay. First off, first off, there is no collective enlightenment. If you're asking me as a person on the path of meditation, my experience is that there is no collective enlightenment any more than there's such a thing called a forest or a humanity. These are tools of communication that we have turned into identities that makes us ignore the real source of enlightenment, which is one individual at a time. Now, so
+[02:16:01] John Hogue:  
+Mm-hmm.
+
+[02:16:02] Caller 2 (Kelly):  
+Being a sensitive, I've been feeling some really strong energies. I guess is basically the only way to put it. About something is going to happen here pretty soon. Yes, it could be you know the global warming. It could be anything. It could be a culmination of all of the things together. So here's my question: What do you think will happen in the next, say, 10 to 15 years when it comes to people becoming enlightened, people understanding what's really going on, the fact that we're really destroying the only planet that we live on, and what do you think we can do to fix it?
+
+[02:16:51] Art Bell:  
+Okay.
+
+[02:16:52] John Hogue:  
+First off, first off, there is no collective enlightenment. If you're asking me as a person on the path of meditation, my experience is that there is no collective enlightenment any more than there's such a thing called a forest or a humanity. These are tools of communication that we have turned into identities that makes us ignore the real source of enlightenment, which is one individual at a time. Now-
 
 [02:17:19] Art Bell:  
-We're not going to wake up one morning and all sing Kumbaya and be holding hands.
+So we're not going to wake up one morning and all sing Kumbaya and be holding hands.
 
 [02:17:23] John Hogue:  
-No, no, because the very nature of the mob psychology is unenlightened. It tends to look at how masses of people behave. Do you see an army of Jesuses, an army of Buddhas, an army of Mohammeds? You might see an army behind Mohammed, but Mohammed's all alone. Buddha came alone. Jesus came alone. The great teachers have always been on their own, alone. They may gather a multitude of followers and even be the cause of religions being created, but the very phenomenon of enlightenment is alone. It is here now and only with you and nobody else. Now,
+No.
+
+[02:17:24] Art Bell:  
+No.
+
+[02:17:24] John Hogue:  
+No, because the very nature of the mob psychology is unenlightened. It tends to look at how masses of people behave. Do you see an army of Jesuses, an army of Buddhas, an army of Mohammeds? You might see an army behind Mohammed, but Mohammed's all alone. Buddha came alone. Jesus came alone. The great teachers have always been on their own, alone. They may gather a multitude of followers and even be the cause of religions being created, but the very phenomenon of enlightenment is alone. It is here now and only with you and nobody else. Now,
 
 [02:17:58] Art Bell:  
 Okay. So, if

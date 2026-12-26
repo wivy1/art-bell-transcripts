@@ -2097,22 +2097,28 @@ And I thought it would be nice. Probably can't afford it, but you know, to get i
 Giant bubble.
 
 [02:36:49] Caller 22 (Lowell):  
-Yeah, right. Exactly, and have the bed fixed up so that it's on hydraulics, you could move it up into it, and just watch the sky.
+Yeah, right. Exactly, and have the bed fixed up so that it's on hydraulics, you could move it up into it, and just watch the sky at night.
 
 [02:36:57] Art Bell:  
 Up you go, right into the bubble.
 
 [02:36:58] Caller 22 (Lowell):  
-Yeah, be absolutely
+Yeah, be absolutely wonderful.
 
-[02:36:59] Art Bell:  
-Wonderful. What? What a great idea! And you know, why is it? Have you ever wondered why do humans have all their windows looking out horizontally?
+[02:37:00] Art Bell:  
+What, what a great idea! And you know, why is it? Have you ever wondered why do humans have all their windows looking out horizontally?
 
 [02:37:09] Caller 22 (Lowell):  
 Why?
 
 [02:37:10] Art Bell:  
-I mean, I don't care where you look, from house to house to house to house, where are the windows? They're looking out on the street.
+I mean, I don't care where you look, from house to house to house to house, where are the windows?
+
+[02:37:16] Caller 22 (Lowell):  
+Right.
+
+[02:37:16] Art Bell:  
+They're looking out on the street.
 
 [02:37:16] Caller 22 (Lowell):  
 I know.
@@ -2136,13 +2142,22 @@ Well, there's probably a reason why we are culturally conditioned not to look up
 Well,
 
 [02:37:37] Art Bell:  
-Because I mean you're absolutely right. I mean, what you just said-somebody could make a million dollars with that idea. Yep. We call it the bubble bedroom.
+Because I mean you're absolutely right. I mean, what you just said-somebody could make a million dollars with that idea.
+
+[02:37:42] Caller 22 (Lowell):  
+Yep.
+
+[02:37:43] Art Bell:  
+We call it the bubble bedroom.
 
 [02:37:45] Caller 22 (Lowell):  
-Right.
+Yep. Right.
 
 [02:37:46] Art Bell:  
-I like it. Okay, I'll let you go.
+I like it.
+
+[02:37:47] Caller 22 (Lowell):  
+Okay, I'll let you go.
 
 [02:37:47] Art Bell:  
 Thanks. East of the Rockies, you're on the air.

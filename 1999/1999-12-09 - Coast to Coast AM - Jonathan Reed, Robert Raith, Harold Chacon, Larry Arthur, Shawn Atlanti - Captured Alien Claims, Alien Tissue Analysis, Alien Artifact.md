@@ -3256,12 +3256,34 @@ Hi there.
 Hi, Dr. Reed. I find you very credible. However, a lot of people obviously may have different opinions. On December 21, 1998, Major Ed Dames was a guest on this program, and he expressed a lot of disbelief in your claims.
 
 [03:32:50] Art Bell:  
-Actually, he was the one who thought that there was a shadow box. I'm trying to remember how he put it. A shadow box. For the obelisk photo. photo.
+Actually, he was the one who thought that there was a shadow box.
+
+[03:32:55] Caller 10 (Buck):  
+Yes, sir.
+
+[03:32:55] Art Bell:  
+I'm trying to remember how he put it. A shadow box.
+
+[03:32:58] Caller 10 (Buck):  
+For the obelisk photo.
+
+[03:32:59] Art Bell:  
+For the obelisk, yeah. Mm-hmm.
 
 [03:33:00] Robert Raith:  
-Nobody, nobody is perfect, and and everybody has the right to their opinion.
+Nobody, nobody is perfect, and in that-
 
-Absolutely, and Ed Dames simply made a mistake there. We have proven no digital tampering. Tampering. We have proven no shadow box. We have proven those are real objects.
+[03:33:03] Jonathan Reed:  
+And everybody has the right to their opinion.
+
+[03:33:07] Robert Raith:  
+Absolutely, and Ed Dames simply made a mistake there. We have proven no digital tampering.
+
+[03:33:11] Jonathan Reed:  
+A major mistake.
+
+[03:33:13] Robert Raith:  
+Tampering. We have proven no shadow box. We have proven those are real objects.
 
 [03:33:17] Art Bell:  
 Yeah, we've got the negatives up there for you to look at, for what it's worth, sir.
@@ -3284,12 +3306,6 @@ Yes, sir, Mr. Bell.
 This is Robert from the San Joaquin Valley, California, sir.
 
 [03:33:44] Art Bell:  
-Hi.
-
-[03:33:45] Robert Raith:  
-Sir.
-
-[03:33:45] Art Bell:  
 Hi.
 
 [03:33:45] Caller 11 (Robert):  

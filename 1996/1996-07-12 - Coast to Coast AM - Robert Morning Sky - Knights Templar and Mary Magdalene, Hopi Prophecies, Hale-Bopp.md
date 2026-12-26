@@ -547,19 +547,31 @@ My name is Richard.
 Yes.
 
 [00:53:32] Caller 6 (Richard):  
-Mr. Morning Sky, is it possible?
+Mr. Morning Star, is it possible-
 
 [00:53:34] Art Bell:  
 Morning Sky.
 
 [00:53:35] Caller 6 (Richard):  
-Morning Sky. Morning Sky. Is it possible that these royal bloodlines, birth, which apparently they believe they are, since they're descendants of Jesus, have fabricated this this genealogy? I believe that's the case. Yes. huh. And and again, I want to make sure that that
+Morning Sky. Morning Sky. Is it possible that these royal bloodlines, birth, which apparently they believe they are, since they're descendants of Jesus, have fabricated this this genealogy?
 
-[00:53:57] Robert Morning Sky:  
-My expression that it is my opinion, belief is an exercise in faith. I we have, or I have documentation which has led me to this conclusion.
+[00:53:50] Robert Morning Sky:  
+I believe that's the case, yes.
+
+[00:53:52] Caller 6 (Richard):  
+Uh-huh. And-
+
+[00:53:54] Robert Morning Sky:  
+And again, I want to make sure that that my expression that it is my opinion, belief is an exercise in faith. I we have, or I have documentation which has led me to this conclusion.
 
 [00:54:08] Caller 6 (Richard):  
-I have two other things. I also believe that there are people on Earth that believe that they are the royal descendants of Christ with the union with Mary Magdalene. However, I don't believe it's accurate. I believe that it's a scam in order to enslave the world because they believe they are destined to rule through royal bloodline.
+I have two other things. I also believe that there are people on Earth that believe that they are the royal descendants of Christ
+
+[00:54:15] Robert Morning Sky:  
+Yes.
+
+[00:54:16] Caller 6 (Richard):  
+With the union with Mary Magdalene. However, I don't believe it's accurate. I believe that it's a scam in order to enslave the world because they believe they are destined to rule through royal bloodline.
 
 [00:54:25] Robert Morning Sky:  
 You know, it's funny because the paper, which was the result of this new information, was it was somewhat over 40 pages that I sent back to the gentleman in Europe in the hopes that they would print it there. I was very concerned about printing it in the United States.
@@ -1512,18 +1524,34 @@ Oh, I follow you now. Is that an acceptable?
 It's certainly plausible what he is saying. Again, it sounds like we may be agreeing in the essence and only maybe disagreeing in the details. And so, I'm pleased that he doesn't see difficulty with what we have done.
 
 [02:07:25] Art Bell:  
-But there's there's a lot of importance in details. I mean, we may gloss over them to find areas of agreement, but I'm sitting here feeling the details. Well, I agree. I mean,
+But there's there's a lot of importance in details.
 
-[02:07:37] Robert Morning Sky:  
-The difference is that I do not believe that he died on the cross. I believe that he survived it, and this gentleman is saying that he was resurrected and came back in full physical life. And so, perhaps, but actually non-trivial details.
+[02:07:28] Robert Morning Sky:  
+I agree.
 
+[02:07:28] Art Bell:  
+I mean, we may gloss over them to find areas of agreement, but I'm sitting here feeling the details.
+
+[02:07:36] Robert Morning Sky:  
+Well, I agree. I mean, the difference is that I do not believe that he died on the cross. I believe that he survived it, and this gentleman is saying that he was resurrected
+
+[02:07:47] Art Bell:  
+Right.
+
+[02:07:47] Robert Morning Sky:  
+And came back in full physical life. And so, perhaps, but I-
+
+[02:07:51] Art Bell:  
+Actually non-trivial details. Look, I-
+
+[02:07:53] Robert Morning Sky:  
 Yeah, perhaps I've demeaned it by saying it's a detail when in fact it could be very vital to you know the belief system and what we're presenting.
 
 [02:08:01] Art Bell:  
-All right, look, Robert, let's stick. There's only one hour of the show left. I don't feel like doing an hour after this, so stick around for one more, and you will have done it. All right. One more hour, Robert.
+All right, look, Robert, listen. There's only one hour of the show left. I don't feel like doing an hour after this, so stick around for one more, and you will have done it. All right. One more hour, Robert.
 
-[02:08:15] Robert Morning Sky:  
-One more?
+[02:08:15] Art Bell:  
+One more!
 
 [02:08:16] Art Bell:  
 Yes.
