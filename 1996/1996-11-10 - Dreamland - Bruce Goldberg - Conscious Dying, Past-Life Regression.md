@@ -414,7 +414,7 @@ It's not going to convince the skeptic because skeptics don't believe in near-de
 I like that. Go ahead.
 
 [00:31:25] Bruce Goldberg:  
-Here here's an example. We have something. You know what flatlining means?
+Here's an example. We have something. You know what flatlining means?
 
 [00:31:28] Art Bell:  
 Oh yeah.

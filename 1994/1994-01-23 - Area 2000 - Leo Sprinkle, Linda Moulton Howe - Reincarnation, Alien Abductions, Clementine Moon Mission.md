@@ -722,7 +722,7 @@ And if that's so, I'll be pleased because there are many people, in my opinion, 
 On the other hand, if you began to hear a voice or something began to talk to you, clearly you would question your own sanity, and I would imagine if unresolved, it could result in real, real mental harm to you.
 
 [01:08:39] Leo Sprinkle:  
-There are studies by psychologists which show that in an average college population, there there's a goodly percentage of people who report hearing voices.
+There are studies by psychologists which show that in an average college population, there's a goodly percentage of people who report hearing voices.
 
 So that's not it's not that uncommon. It's just that that is the perception in TV shows that hearing voices is what drove somebody to kill somebody, rather than hearing a voice say, "Why don't you become an NFL star?"
 

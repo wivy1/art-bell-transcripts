@@ -41,7 +41,7 @@ It was, and I'll tell you why I'm mentioning this, John. It's because I said it 
 I can't. And so that set me to thinking, if that got me that kind of mail, and I said at the time, could have been a falling star. I don't know, but sure was strange. I can understand what you've gone through.
 
 [00:12:58] John Lear:  
-Well, it's been it's been quite an adventure since I accidentally got into this in 1985. It sure has.
+Well, it's been quite an adventure since I accidentally got into this in 1985. It sure has.
 
 [00:13:07] Art Bell:  
 I bet I bet. Do you get John quite a bit of abusive? Come on, what kind of nut are you? Kind of mail.
@@ -1213,7 +1213,7 @@ All right. I want to ask my audience something, John. I'd like to give some of t
 That sounds great. You know, Bob has taken so much flack from the public that you know he's just he's real gun shy. So I'm not sure whether he'll call in, but it would sure be nice.
 
 [01:51:12] Art Bell:  
-Well, perhaps not, but it's legitimate discussion we're having, and I would hope he would decide to do so. All right, let let's see what we've got on the first-time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear.
+Well, perhaps not, but it's legitimate discussion we're having, and I would hope he would decide to do so. All right, let's see what we've got on the first-time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear.
 
 [01:51:25] Caller 12:  
 Hi. Hi.

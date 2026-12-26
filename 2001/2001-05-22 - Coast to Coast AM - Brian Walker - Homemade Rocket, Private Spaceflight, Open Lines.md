@@ -350,7 +350,7 @@ Something wrong.
 Yeah. Evidently.
 
 [00:34:56] Art Bell:  
-What What's happened between 2057 and 67?
+What's happened between 2057 and 67?
 
 [00:35:01] Caller 4:  
 Well, most. Well, give you an idea. The North Pole is now roughly where Ohio is.

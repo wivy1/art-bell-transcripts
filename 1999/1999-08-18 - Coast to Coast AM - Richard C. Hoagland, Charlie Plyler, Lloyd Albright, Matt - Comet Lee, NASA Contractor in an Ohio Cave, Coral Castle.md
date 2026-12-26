@@ -2299,7 +2299,7 @@ She went to Iran. She had very good photographic equipment. She was going to lie
 Yeah.
 
 [02:15:35] Richard C. Hoagland:  
-You got to look at this now. What what's the good news? What can we do if the government we elect doesn't know it's got the technology to handle this, that they think they're stuck with rockets and stuff like that.
+You got to look at this now. What's the good news? What can we do if the government we elect doesn't know it's got the technology to handle this, that they think they're stuck with rockets and stuff like that.
 
 [02:15:48] Art Bell:  
 Yes.

@@ -2536,7 +2536,7 @@ Oh, okay.
 And I'm unsure of the status of that story right now. I've heard a rumor that John Doe No. 2 has now disappeared, and I really don't want to say any more until I get the facts because that is nothing more than a rumor.
 
 [03:40:22] Caller 33 (Dave):  
-Yeah, that was that was strange. I heard you interview, for example, the news director for WKY there.
+Yeah, that was strange. I heard you interview, for example, the news director for WKY there.
 
 [03:40:29] Art Bell:  
 No, No, no, you didn't. Well, yes, you did.

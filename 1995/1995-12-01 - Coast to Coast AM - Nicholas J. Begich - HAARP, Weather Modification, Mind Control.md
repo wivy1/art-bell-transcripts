@@ -98,7 +98,7 @@ I have it in the specs, but it's a broad range. But they've been actually licens
 Okay.
 
 [00:18:12] Nicholas J. Begich:  
-But but essentially, what what's going to occur, and what they're doing now is they're focusing that energy up. They're creating a blast of energy in the ionosphere to create, first of all, by pulsing it or modulating it-
+But but essentially, what's going to occur, and what they're doing now is they're focusing that energy up. They're creating a blast of energy in the ionosphere to create, first of all, by pulsing it or modulating it-
 
 [00:18:26] Art Bell:  
 Mm-hmm.

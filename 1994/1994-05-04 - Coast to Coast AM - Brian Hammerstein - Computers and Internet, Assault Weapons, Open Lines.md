@@ -2690,7 +2690,7 @@ Well, I hear you talking about it, so I ordered some tapes from CBC up in Portla
 Oh yes.
 
 [02:18:50] Caller 34 (James):  
-So I've got to listen to a couple of them. You know, I boy, I I'm a computer science major. I sent you some faxes. A matter of fact, I just sent you one tonight. A copy of a bunch of signatures I got sent to Peter DeFazio. I don't know if you got it or not, but
+So I've got to listen to a couple of them. You know, I boy, I'm a computer science major. I sent you some faxes. A matter of fact, I just sent you one tonight. A copy of a bunch of signatures I got sent to Peter DeFazio. I don't know if you got it or not, but
 
 [02:19:04] Art Bell:  
 Somewhere here.

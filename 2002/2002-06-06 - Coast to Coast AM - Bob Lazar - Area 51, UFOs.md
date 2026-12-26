@@ -854,7 +854,7 @@ Yeah.
 And anyway.
 
 [00:48:20] Art Bell:  
-So now, what about this? Okay, so what about this new company, Blue Book, that's got it now? What What's the promise?
+So now, what about this? Okay, so what about this new company, Blue Book, that's got it now? What's the promise?
 
 [00:48:28] Bob Lazar:  
 Well, supposedly, and everything so far that I've heard sounds like they're going to follow an actual account of the events that happened.

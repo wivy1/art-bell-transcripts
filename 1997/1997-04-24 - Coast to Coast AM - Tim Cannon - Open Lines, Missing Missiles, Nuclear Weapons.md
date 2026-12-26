@@ -596,7 +596,7 @@ Mm-hmm. These things are drawn right to trailer courts, just like tornadoes.
 But it was like 75% of tornadoes land in trailer courts. Isn't that terrible?
 
 [00:30:28] Art Bell:  
-There, there's a reason for that.
+There's a reason for that.
 
 [00:30:30] Caller 8:  
 Mm-hmm.

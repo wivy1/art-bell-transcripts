@@ -1855,7 +1855,7 @@ Hello.
 Ah yes, I have a question. It's a little off the topic you were just recently discussing. Sorry. Yeah, at the beginning of the show, you said that your guest, Mr. Theroux, had some comments about colloidal silver, and I was interested in hearing about that.
 
 [02:29:17] Art Bell:  
-All right. Oh yeah. Well, silver. Let me give you my little story, and you can comment on it. I had somebody, without naming who sent me a bunch of colloidal silver, and I thought, because I kept, you know, every time I fly, I get sicker than a dog. And so I thought, ah, so a month before I flew, I just, I, I'll tell you, I drank colloidal silver, I snorted colloidal silver. When I flew, I took a little inhaler thing, and went, you know, snorted colloidal silver, and I got home, and I got, I was sicker than I've ever been in my entire life. So, what's the deal?
+All right. Oh yeah. Well, silver. Let me give you my little story, and you can comment on it. I had somebody, without naming who sent me a bunch of colloidal silver, and I thought, because I kept, you know, every time I fly, I get sicker than a dog. And so I thought, ah, so a month before I flew, I just, I'll tell you, I drank colloidal silver, I snorted colloidal silver. When I flew, I took a little inhaler thing, and went, you know, snorted colloidal silver, and I got home, and I got, I was sicker than I've ever been in my entire life. So, what's the deal?
 
 [02:30:01] Michael Theroux:  
 Well, I've heard this before from other people too.

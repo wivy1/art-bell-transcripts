@@ -2026,7 +2026,7 @@ Yes, sir.
 To the inner core and making this planet spin faster. Well, I just that's kind of my idea. What do you think about it?
 
 [02:18:24] Art Bell:  
-Well, I'm not committed to it. If that's what you mean, it is it is a reasonable concept to consider, but I don't think it's necessarily. God, how could I put it? I don't dismiss it. My mind is open to just about everything.
+Well, I'm not committed to it. If that's what you mean, it is a reasonable concept to consider, but I don't think it's necessarily. God, how could I put it? I don't dismiss it. My mind is open to just about everything.
 
 [02:18:42] Caller 10 (Clyde):  
 That's great. I just wonder if it's going to speed up this rotation of the planet, or if it actually spins the polar axis, so to speak. All those weird thoughts. Okay, Art.

@@ -1122,7 +1122,7 @@ Well, it's an interesting question because there is some evidence that these eff
 Correct.
 
 [02:14:08] Dean Radin:  
-So there, there's a couple of experiments looking at distance, and while it's not exactly inverse square, there does appear to be a decline.
+So there's a couple of experiments looking at distance, and while it's not exactly inverse square, there does appear to be a decline.
 
 [02:14:19] Art Bell:  
 Huh. Okay. Well, that would suggest, if true, that it is kind of like RF in a sense that it does dissipate with distance, and that would also - I don't know - it seems to me it would suggest to me that it is using a specific medium in which to communicate. This is a surprise. What you're saying right now is a gigantic surprise to me. I didn't expect that. I thought that across time and distance there was no discernible lessening of the of this. I'm going to call it a signal. I don't know if that's right or wrong, but whatever.

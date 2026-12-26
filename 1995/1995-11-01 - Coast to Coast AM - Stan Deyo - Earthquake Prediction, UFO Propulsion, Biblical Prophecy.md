@@ -2628,7 +2628,7 @@ And your point is very valid. I- my opinion is that there is no safe place on th
 
 And all you have to do is read the old newspapers in the last three or four years about any major hurricane or earthquake site, and see that there was fresh water shortages for months after that, and sanitation problems. And look at these problems and address them for your family. Those are the important issues. If you survive the initial big bang or thump or tidal wave or whatever, great. Pick up your life and go on after that. You're not going to be alone. 
 
-The other, other than that, as I said before in your last show, from my Christian perspective, it is a very good time for people to really look at their spiritual life because there's going to be a lot of people dying. And for those of us that believe you live after this, it is- it is paramount to look at that side of it.
+The other, other than that, as I said before in your last show, from my Christian perspective, it is a very good time for people to really look at their spiritual life because there's going to be a lot of people dying. And for those of us that believe you live after this, it is paramount to look at that side of it.
 
 [02:20:20] Art Bell:  
 All right. Well, on that cheery little note, we'll break here at the bottom of the hour and be right back to you, Stan. Stan Deyo, all the way from down under, Perth, Australia. More coming in a moment. And yes, we will get the phone lines open. Stay right there.
@@ -2805,7 +2805,7 @@ All right. Again, we're close to the top of the hour here. Stan from Dean in Kau
 [02:37:10] Stan Deyo:  
 All right. Well, we put it up on our web page. I try to do that every day. And as of 24 hours ago, there was a circular red hot spot or a bright yellow hot spot on our coding system, which means a significant one, about 500 miles west of Baja California. That's the closest thing to America of immediate value. 
 
-There were some minor heat areas building up off the coast of Mexico and Nicaragua. Japan had a minor shadow developing, as I recall, under the South Island. Definitely China, inland China, Southwest China, right up to the sea edge there. That had a hot spot on it. And in the Philippines, we had a very confusing pattern two days ago of heat, bright heat spots there. And I, you know, they weren't as bright as one off California, but there were a number of them. And it didn't- it didn't twig as what was going on there until I got the Navy sea wave height images, in which tell when the waves raise up anywhere on the planet, is an image.
+There were some minor heat areas building up off the coast of Mexico and Nicaragua. Japan had a minor shadow developing, as I recall, under the South Island. Definitely China, inland China, Southwest China, right up to the sea edge there. That had a hot spot on it. And in the Philippines, we had a very confusing pattern two days ago of heat, bright heat spots there. And I, you know, they weren't as bright as one off California, but there were a number of them. And it didn't twig as what was going on there until I got the Navy sea wave height images, in which tell when the waves raise up anywhere on the planet, is an image.
 
 [02:38:19] Art Bell:  
 Yes.

@@ -357,7 +357,7 @@ Oh, yeah.
 Oh really?
 
 [00:14:02] Mike Rogers:  
-Smacked the mirror, busted the mirror off. You know, there were- there were actually humps in the road which they didn't show there. Humps that were bulldozed-up mounds of dirt to prevent erosion. And every time I'd hit one of those things, the truck would go flying, and you know, crash down on its shocks real hard. And-
+Smacked the mirror, busted the mirror off. You know, there were actually humps in the road which they didn't show there. Humps that were bulldozed-up mounds of dirt to prevent erosion. And every time I'd hit one of those things, the truck would go flying, and you know, crash down on its shocks real hard. And-
 
 [00:14:24] Art Bell:  
 All right.
@@ -371,7 +371,7 @@ How far down the road going? I guess still going down the mountain, right? How f
 [00:14:41] Mike Rogers:  
 Ah, not- probably not even a quarter of a mile. You know, we- me and Ken Peterson, who was sitting right next to me, the one sitting between Travis and I in the front seat of the truck, he was the next oldest to myself. He was only two years younger than me. He was 26. I was 28. And he was, like, the next oldest. Travis was actually four years younger than that.
 
-But Ken and I both seemed to realize about the same time that, you know, here we are flying down the road like this. But it was- it was like as soon as I could see that it wasn't following us. As soon as you could tell from looking in the rearview mirror and the other guys looking back and it's not following us. Whatever it is, it's still way back there. We've got a quarter of a mile distance between us. In fact, in the trees, we've lost sight of it.
+But Ken and I both seemed to realize about the same time that, you know, here we are flying down the road like this. But it was like as soon as I could see that it wasn't following us. As soon as you could tell from looking in the rearview mirror and the other guys looking back and it's not following us. Whatever it is, it's still way back there. We've got a quarter of a mile distance between us. In fact, in the trees, we've lost sight of it.
 
 And then, then it's not quite so panicky. It's like, you know, what do we do? We- we left Travis back there.
 
@@ -1450,7 +1450,7 @@ Taking a lie detector test, passed two separate tests with two separate lines of
 I was about to ask that. Travis took one himself?
 
 [01:13:42] Mike Rogers:  
-Yeah, well, he- Travis took one years ago, back in, you know, when this- right after this happened, and passed, passed it. But, you know, this was- this was first time that Travis had taken a test with the state police polygraph examiner.
+Yeah, well, he- Travis took one years ago, back in, you know, when this- right after this happened, and passed, passed it. But, you know, this was first time that Travis had taken a test with the state police polygraph examiner.
 
 [01:13:55] Art Bell:  
 And the new whiz-bang technology.

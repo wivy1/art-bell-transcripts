@@ -254,7 +254,7 @@ Yeah, the fun the fun was going out of it because once you call anybody you know
 Correct. So after I've talked just about everything I needed to say to all my long distance friends, which really wasn't that much, I focused a lot of my efforts on understanding the internal codes used by the operators.
 
 [00:30:00] Art Bell:  
-This is called hacking. It's now progressed, of course, to the computer world, but this was this was before all of that, really, and the home computer was a big deal. So there you were hacking away at their tones. What did you manage to discover?
+This is called hacking. It's now progressed, of course, to the computer world, but this was before all of that, really, and the home computer was a big deal. So there you were hacking away at their tones. What did you manage to discover?
 
 [00:30:17] John Draper:  
 Well, we discovered a lot of things. We discovered, for instance, that it was possible to tap tandem. Let me explain what that means.

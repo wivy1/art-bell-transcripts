@@ -1511,7 +1511,7 @@ Which which photograph?
 The it's a lunar O two. I think that's what it's called.
 
 [02:28:21] Don Ecker:  
-Okay. What does it say? I have the. I'm not at my computer terminal, but what what's above that that picture? I have the photographs in front of me. What how is that picture identified?
+Okay. What does it say? I have the. I'm not at my computer terminal, but what's above that that picture? I have the photographs in front of me. What how is that picture identified?
 
 [02:28:34] Art Bell:  
 Yeah.

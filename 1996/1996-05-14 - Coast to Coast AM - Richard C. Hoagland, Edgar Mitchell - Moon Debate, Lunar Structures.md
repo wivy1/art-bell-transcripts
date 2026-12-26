@@ -365,7 +365,7 @@ Okay, but go ahead and tie that in to why that is consistent with the structure,
 Because if we're looking at a glass trestle-like material, we're looking at glass structure, which has a very low Q, it resonates and transmits sound very efficiently. Then that would be consistent with what we're seeing in the seismic data. The other thing that's interesting is the most.
 
 [00:44:28] Edgar Mitchell:  
-You're pushing that too far, Richard. Let let's let our audience know that most any solid structure is going to ring to a certain extent. That what it means is that the sound is not being attenuated or the wave is not being attenuated. That is continuing to reverberate through the structure itself.
+You're pushing that too far, Richard. Let's let our audience know that most any solid structure is going to ring to a certain extent. That what it means is that the sound is not being attenuated or the wave is not being attenuated. That is continuing to reverberate through the structure itself.
 
 [00:44:51] Richard C. Hoagland:  
 Yep.

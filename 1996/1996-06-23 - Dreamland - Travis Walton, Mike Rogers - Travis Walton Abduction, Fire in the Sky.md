@@ -779,7 +779,7 @@ I didn't hear it right away. They, Travis's brother, whisked him away and took h
 Well, you must have received word that Travis is back. We're off the hook, even though we passed the lie detector test. Thank God, no, no dead body. My buddy's alive.
 
 [00:55:24] Mike Rogers:  
-Right. Well, even though I didn't hear for almost a day after he'd actually been returned, when I did hear about it, yes, there was there was great relief for many reasons.
+Right. Well, even though I didn't hear for almost a day after he'd actually been returned, when I did hear about it, yes, there was great relief for many reasons.
 
 [00:55:35] Art Bell:  
 You too have been the vocal ones about this whole incident, but there were several several other guys involved. They took a lie detector test. Except for Dalis, they passed. What have they had to say publicly, in all these years?

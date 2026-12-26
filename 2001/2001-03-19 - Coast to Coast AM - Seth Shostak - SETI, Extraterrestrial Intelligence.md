@@ -92,7 +92,7 @@ You hear that, folks? For something that size, and they make, of course, they ma
 Well, it sounds all right to me. You know, just to follow up a little bit on that energy problem and talking about dishes, you know, maybe the real answer is to resurrect an idea that's 20 or 30 years old now, and that is to put up these what they call power sats. In other words, big solar panels in orbit, collect all that free energy there, and you know, you don't produce any waste products.
 
 [00:08:40] Art Bell:  
-Yeah, but here, here's the problem. How do you get it back to Earth? You microwave it back to Earth, right?
+Yeah, but here's the problem. How do you get it back to Earth? You microwave it back to Earth, right?
 
 [00:08:46] Seth Shostak:  
 That's right.

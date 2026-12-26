@@ -428,7 +428,7 @@ We have fuel cells. Listen, listen.
 Oh, okay, but anyway, I'll just finish the, I'll just finish the.
 
 [00:36:10] Art Bell:  
-Don't start me on that because there, there's no reasonable, current, free energy device that you can go out and get until there is.
+Don't start me on that because there's no reasonable, current, free energy device that you can go out and get until there is.
 
 [00:36:19] Caller 5:  
 Oh, we have. There's buses in Vancouver. There's buses in Mexico and Chicago. They run on, they run just on hydrogen. But one other thing about the frogs, though, the frogs that are the devastated the first ones that go extinct are the ones that have the less, the least amount of photolyase, and photolyase is an enzyme that protects the DNA from the radiation. And when you have the mutations happening with the radiation, the enzyme goes in there and corrects it. Now, the least, the little, the smaller amount of that enzyme you have, the more mutated you as a species will become.
@@ -1829,7 +1829,7 @@ No.
 No? I mean you would say, "Oh yeah, I knew about that." Violating some sort of security oath. You see what I'm driving at? In other words-
 
 [02:31:19] Dale Graff:  
-No, I think at this stage in my career, I would not. Furthermore, I'm knowing what's happened since the '60s, when the DOD went into the human use review panel and all that activities involving drugs or hypnosis. I can guarantee you are on the out. That would that would have to require such high level scrutiny that there would be no way to keep that at a super secret level.
+No, I think at this stage in my career, I would not. Furthermore, I'm knowing what's happened since the '60s, when the DOD went into the human use review panel and all that activities involving drugs or hypnosis. I can guarantee you are on the out. That would have to require such high level scrutiny that there would be no way to keep that at a super secret level.
 
 [02:31:41] Art Bell:  
 Well, as you well know, though, the U.S. military, the CIA, has admitted to using psychotropic drugs.

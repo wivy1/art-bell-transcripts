@@ -620,7 +620,7 @@ And I was just going to tell the people out there that they really are neat beca
 I know. I've got one. I've got one too. So anyway.
 
 [01:07:26] Caller 1:  
-But anyway. Anyway, I was going to ask him, do angels, people that see angels, they, they're not with these craft and you know flying saucers and everything like that, are they?
+But anyway. Anyway, I was going to ask him, do angels, people that see angels, they're not with these craft and you know flying saucers and everything like that, are they?
 
 [01:07:40] John Ronner:  
 Well, Pete, that's a good question. In other words, where are all these angel encounters coming from? What types of people are having the experiences?

@@ -4139,7 +4139,7 @@ And when I was about two or three years old, I saw a very, very old gentleman wh
 Yeah.
 
 [03:16:44] Caller 37 (Don):  
-And he told me that I was immortal, and I asked my mom what that meant, and she told me that well, it means you're not going to die. And I said, well, she said, well, why? What did? Where did you hear that? And I pointed to the guy, and I said, well, he told me that I was. So she went over and talked to him, and you know, that's that that I don't know exactly what she said to him or anything, but I'm sure he's long gone. And there was there was another time I was walking around in a mall, and there was a girl there that obviously had the same condition that could she could see auras. Yes. And out of the blue, she just blurted out, "Hey, that guy's immortal," and she was pointing right at me, and I didn't even know who this was.
+And he told me that I was immortal, and I asked my mom what that meant, and she told me that well, it means you're not going to die. And I said, well, she said, well, why? What did? Where did you hear that? And I pointed to the guy, and I said, well, he told me that I was. So she went over and talked to him, and you know, that's that that I don't know exactly what she said to him or anything, but I'm sure he's long gone. And there was another time I was walking around in a mall, and there was a girl there that obviously had the same condition that could she could see auras. Yes. And out of the blue, she just blurted out, "Hey, that guy's immortal," and she was pointing right at me, and I didn't even know who this was.
 
 [03:17:27] Art Bell:  
 A mall immortal.

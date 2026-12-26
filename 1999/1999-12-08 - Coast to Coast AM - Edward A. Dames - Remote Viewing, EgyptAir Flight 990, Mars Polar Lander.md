@@ -854,7 +854,7 @@ Yeah, it's. I mean, this is a confluence of events. There's really no utility th
 I know,
 
 [01:10:06] Edward A. Dames:  
-And I think it's about time we turn our attention to some positive things. That's what that's what I want to do to start this new millennium off. And we have in-house a real showstopper coming up.
+And I think it's about time we turn our attention to some positive things. That's what I want to do to start this new millennium off. And we have in-house a real showstopper coming up.
 
 [01:10:20] Art Bell:  
 Oh?

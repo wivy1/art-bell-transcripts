@@ -4118,7 +4118,7 @@ I listen on the internet. When I was doing some work for a company up in Hawaii,
 I know. Well, I'm sure they're listening in Dallas. They're good people. They're very good people, and they do a lot of work.
 
 [03:10:03] Caller 52 (Mark):  
-They do great work. I really appreciate what we've got because you know it's about the only way that you get any really different types of news and stuff that that's really going on around the world because there there's only a couple of folks that own the big news media's down here: newspapers, radios, televisions, and stuff like that. And News Limited is one of them with Murdoch, and it's pretty limited as far as global scope.
+They do great work. I really appreciate what we've got because you know it's about the only way that you get any really different types of news and stuff that that's really going on around the world because there's only a couple of folks that own the big news media's down here: newspapers, radios, televisions, and stuff like that. And News Limited is one of them with Murdoch, and it's pretty limited as far as global scope.
 
 [03:10:33] Art Bell:  
 Well, listen, my friend, I'm going to move on and wish you good day. It is, I believe.

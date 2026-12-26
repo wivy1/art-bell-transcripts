@@ -2577,7 +2577,7 @@ He was hooked up with a particular corporation, the name of which escapes me rig
 No doubt.
 
 [02:16:21] Bruce Rux:  
-Which is exactly what that Parallax Corporation was supposed to represent. They were- they were basically presenting that theory, and it's a very valid
+Which is exactly what that Parallax Corporation was supposed to represent. They were basically presenting that theory, and it's a very valid
 
 [02:16:30] Art Bell:  
 All right, and to the caller, I'm sorry. I don't allow people to give out World Wide Web addresses because I, too many times, have sent gazillions of people to porn sites by mistake by letting somebody give out an address that did not turn out to be what it was supposed to be. So until I confirm them, I don't do that. East of the Rockies, you're on the air with Bruce Rux. Hi.

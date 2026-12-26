@@ -410,7 +410,7 @@ Yeah, that and that's kind of Bob Bussard's argument. That's one problem. Anothe
 Right.
 
 [00:38:42] Jerry Pournelle:  
-So why haven't they? So if they got here and they haven't walked up, you know, landed on the White House lawn or in the UN Plaza, then it's because they don't want us to know it, and so there's no reason why you would ever see them. And I got thinking about that and realized that Isaac was at Boston University and not there for very long. Was mostly a writer. He never been around, let let's say, out in Pasadena on the night after final exams at Caltech, has he?
+So why haven't they? So if they got here and they haven't walked up, you know, landed on the White House lawn or in the UN Plaza, then it's because they don't want us to know it, and so there's no reason why you would ever see them. And I got thinking about that and realized that Isaac was at Boston University and not there for very long. Was mostly a writer. He never been around, let's say, out in Pasadena on the night after final exams at Caltech, has he?
 
 [00:39:13] Jerry Pournelle:  
 So I got to thinking. Suppose that the reason that they don't want us to know about him is because they're a bunch of professors of anthropology and they're, you know, they're examining us, right?

@@ -244,7 +244,7 @@ Hey, Art.
 Yes.
 
 [00:32:49] Caller 7:  
-Listen, I'm just, I'm had a strange when I I'm listening to this debate and sort of on your show and a few other people who we go through difference between Dole and Clinton, and who's better for what? Now here I am. I'm a person. I make little money at all, and it doesn't seem to matter who goes in. I'm just above welfare and just below middle class.
+Listen, I'm just, I'm had a strange when I'm listening to this debate and sort of on your show and a few other people who we go through difference between Dole and Clinton, and who's better for what? Now here I am. I'm a person. I make little money at all, and it doesn't seem to matter who goes in. I'm just above welfare and just below middle class.
 
 [00:33:16] Art Bell:  
 Mm-hmm.

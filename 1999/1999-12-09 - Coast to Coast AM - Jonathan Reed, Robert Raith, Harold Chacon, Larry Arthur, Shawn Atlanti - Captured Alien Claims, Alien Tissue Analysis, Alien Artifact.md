@@ -2702,7 +2702,7 @@ No, no kidding.
 So my life somewhat is going to become back to normal if I accept that position. But for the most part, my life has been destroyed. I will never have what I had, at least in peace of mind.
 
 [03:08:06] Robert Raith:  
-This has this has definitely been an ongoing situation. Jonathan has been abducted. He's been terrorized.
+This has definitely been an ongoing situation. Jonathan has been abducted. He's been terrorized.
 
 [03:08:15] Art Bell:  
 Shot.

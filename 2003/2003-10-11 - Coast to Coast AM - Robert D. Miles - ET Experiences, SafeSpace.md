@@ -459,7 +459,7 @@ Wow!
 And that was a ship that I designed and it was constructed of wooden fiberglass and it had some steel. But I had some partners and it was an amazing construction project that took a little bit over a year to build and then it was launched in Long Beach.
 
 [00:50:36] Art Bell:  
-Now, would you declare that to have been your business? You were in the shipbuilding business or what had you done prior to that? I mean, what what's your background like?
+Now, would you declare that to have been your business? You were in the shipbuilding business or what had you done prior to that? I mean, what's your background like?
 
 [00:50:44] Robert D. Miles:  
 Well, really, it was never my business. It was always my desire and to experience the adventure and to seek out the unknown.

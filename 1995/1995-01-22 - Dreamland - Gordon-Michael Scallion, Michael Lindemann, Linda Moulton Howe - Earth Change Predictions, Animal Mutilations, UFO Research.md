@@ -321,7 +321,7 @@ So what happens is the visions are still running, and I kind of see through them
 Because typically the visions that I'm seeing them, even though they're in my mind's eye, to me they appear to be three or four feet in front of me when I'm looking at them. I can even see periphery vision of these trees. But I've learned to be able to tune around it. But the vision will just keep running, and then if I don't pay attention to it, the vision will come back.
 
 [00:30:58] Art Bell:  
-As though it's not finished. It's gonna, it's gonna play to you either now or later.
+As though it's not finished. It's gonna play to you either now or later.
 
 [00:31:03] Gordon-Michael Scallion:  
 Right.
@@ -462,7 +462,7 @@ The warning there was that there would be a quake to the south or and southwest 
 Right.
 
 [00:45:03] Gordon-Michael Scallion:  
-My sense is is that I expected that to go off last year, the last quarter of last year. In fact, I had... I thought that the visions were getting so bright that I figured that we were very close. The visions haven't changed, so I still see that there was a small quake there in that region of around in the four range, but the seven has not occurred. So I carried that forward to '95. I still see that as something to watch out for. When that happens, it's going to blow out to the southwest part of the volcano, and it will it will put Seattle under ash.
+My sense is is that I expected that to go off last year, the last quarter of last year. In fact, I had... I thought that the visions were getting so bright that I figured that we were very close. The visions haven't changed, so I still see that there was a small quake there in that region of around in the four range, but the seven has not occurred. So I carried that forward to '95. I still see that as something to watch out for. When that happens, it's going to blow out to the southwest part of the volcano, and it will put Seattle under ash.
 
 [00:45:39] Art Bell:  
 Moving east, you have predicted... Brace yourselves, everybody. On the New Madrid fault or New Madrid vault in the '95-'96 span to be hit by a magnitude 9.0 earthquake plus or minus 0.5, yes?

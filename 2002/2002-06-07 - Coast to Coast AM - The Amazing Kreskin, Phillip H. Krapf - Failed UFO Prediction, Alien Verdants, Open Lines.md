@@ -2689,7 +2689,7 @@ I would too.
 Okay.
 
 [02:37:40] Art Bell:  
-All right. Well, here, here's my comment. Look.
+All right. Well, here's my comment. Look.
 
 [02:37:42] Caller 27:  
 Well, there's more to it.

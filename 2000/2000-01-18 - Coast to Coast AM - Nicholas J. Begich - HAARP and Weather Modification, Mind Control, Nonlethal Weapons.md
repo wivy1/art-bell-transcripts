@@ -1043,7 +1043,7 @@ Yes.
 Question about the storms in Chiapas and Central America, and whether there's a way to know whether HAARP project or the American military has amplified those storms, and the possibility of governments have benefiting from that.
 
 [02:01:46] Art Bell:  
-All right. Let Let's do that. Let's ask. The weather has been crazy, Doctor.
+All right. Let's do that. Let's ask. The weather has been crazy, Doctor.
 
 [02:01:50] Nicholas J. Begich:  
 It's plausible. You know, the other thing to consider is HAARP. You know, when people think of HAARP, they always think of just Alaska, but there's other facilities that have been retrofitted over the years. One of those is Arecibo, Puerto Rico, which is a little closer to the area that that this caller is concerned with, and you know we've not followed that as closely as perhaps we could have, but it's you know it's plausible that that other systems and other things are contributing to this and the difficulty now is sort of sorting it out because we know the natural cycle is on the upswing where these kinds of anomalies normally occur but we also know on the backdrop of that are these new technologies so in order to make those kinds of suppositions I guess is what they are now but in order to make them factual you'd really have to know what facilities were operating where and you'd need to be able to correlate that material and there's no independent monitoring like that going on but that's one of the things that we've asked Europeans to consider undertaking in terms of following what's happening with this technology.

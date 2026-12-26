@@ -1402,7 +1402,7 @@ Hi there. I have a question. This sounds kind of mundane, but this is Scott call
 Yes, Scott.
 
 [01:42:08] Caller 7 (Scott):  
-What, what's the form of that natural energy that Mister McGinnis spoke of earlier?
+What's the form of that natural energy that Mister McGinnis spoke of earlier?
 
 [01:42:12] Art Bell:  
 Natural energy. Oh, you mean the positive ions? Is that what you're talking about?

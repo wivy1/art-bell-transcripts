@@ -191,7 +191,7 @@ There was one instance in the database where he got 100% correct.
 So it can be done.
 
 [00:24:56] Joseph McMoneagle:  
-One one. This is Joe. I I'd like to say something about the accuracy. I've been working for over 13 years with the cognitive sciences lab in California. That that's the original founders of the original research in remote viewing, and we have collected statistics on dozens of remote viewers, what I would call world class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65% of the time, and out of the information they provide, the accuracy of the information will run anywhere from 35 to 88%. Now, there there are times when a good remote viewer will get 100% or near 100% quality remote viewing, but those are extremely rare. And when someone establishes their sort of history over a long period of time, say 10 to 19 years, that's the kind of percentages you can expect.
+One one. This is Joe. I'd like to say something about the accuracy. I've been working for over 13 years with the cognitive sciences lab in California. That that's the original founders of the original research in remote viewing, and we have collected statistics on dozens of remote viewers, what I would call world class remote viewers. Generally speaking, on an average, a very good remote viewer can be expected to make contact with a target site about 60 to 65% of the time, and out of the information they provide, the accuracy of the information will run anywhere from 35 to 88%. Now, there there are times when a good remote viewer will get 100% or near 100% quality remote viewing, but those are extremely rare. And when someone establishes their sort of history over a long period of time, say 10 to 19 years, that's the kind of percentages you can expect.
 
 [00:25:59] Art Bell:  
 Are those percentages increased with a team?
@@ -326,7 +326,7 @@ Other than with my vote, no.
 All right. Without naming anybody, would one of you say, "Oh yes, I definitely, in my own mind, I believe that I definitely remotely influence somebody's action"?
 
 [00:42:23] Lyn Buchanan:  
-Yes. This is what I was saying. I I've convinced myself that it does work. huh. However, let me again repeat that it was
+Yes. This is what I was saying. I've convinced myself that it does work. huh. However, let me again repeat that it was
 
 [00:42:34] Art Bell:  
 Never official.
@@ -812,7 +812,7 @@ A gathering of Eagles from Project Stargate, the military's remote viewing proje
 All right, back now to my guests, and I will ask for the sake of the radio audience once again that they all identify themselves by their first name at least as they speak; otherwise, it is confusing. Lyn Buchanan, Joe McMoneagle, and Paul Smith all once again back, gentlemen. Before we get started, I would like to ask you: my webmaster is listening. We've got a link right now to the homepage for controlled remote viewing. If you would like any other links up, say so now and we'll get them up right away.
 
 [01:32:19] Joseph McMoneagle:  
-Yes, this is this is Joe. The cognitive sciences lab link is `www.jsasoc.com/~csl/index.html`.
+Yes, this is Joe. The cognitive sciences lab link is `www.jsasoc.com/~csl/index.html`.
 
 [01:32:43] Art Bell:  
 Okay, I got it. So I assume my webmaster did. It'll be up within minutes. Any others?

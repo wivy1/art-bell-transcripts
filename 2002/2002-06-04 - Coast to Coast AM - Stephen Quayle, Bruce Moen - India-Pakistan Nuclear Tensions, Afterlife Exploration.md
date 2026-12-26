@@ -602,7 +602,7 @@ Yeah, that's pretty convincing.
 Well, that was the one that finally, as they say, the straw that broke the camel's back.
 
 [00:53:12] Art Bell:  
-All right, I want to understand, and I think the audience would love to understand too. The techniques you're using, boil it down, make it simple. See if anybody else can do it. The techniques that you learned to communicate with the dead. Let let's begin there. How do you do that?
+All right, I want to understand, and I think the audience would love to understand too. The techniques you're using, boil it down, make it simple. See if anybody else can do it. The techniques that you learned to communicate with the dead. Let's begin there. How do you do that?
 
 [00:53:32] Bruce Moen:  
 Well, the way I do that now, I've kind of developed my own system for that. But I would say that the one of the most important aspects to understand is that the way we perceive these deceased people and the way we perceive our communication with them,
@@ -611,7 +611,7 @@ Well, the way I do that now, I've kind of developed my own system for that. But 
 Yes,
 
 [00:53:50] Bruce Moen:  
-Is to use our imagination as the means of perceiving. There's a there's a story that claims that that someone once told Saint Joan of Arc, Joan, these voices you hear are just in your imagination. To which she supposedly replied, Well, of course, that's where you hear them.
+Is to use our imagination as the means of perceiving. There's a story that claims that that someone once told Saint Joan of Arc, Joan, these voices you hear are just in your imagination. To which she supposedly replied, Well, of course, that's where you hear them.
 
 [00:54:07] Art Bell:  
 Yeah, that's good point.

@@ -980,7 +980,7 @@ I would tend to believe that they also have the capability of manipulating human
 I could go for that. I hear from a lot of them on these lines.
 
 [01:10:35] Caller 7:  
-It must be difficult to be. We're kind of stuck in a certain crooks place where we either have to make a decision or we don't. And what do we face if we don't make a decision and all that? You know, with it all depends on who who's really looking at the whole.
+It must be difficult to be. We're kind of stuck in a certain crooks place where we either have to make a decision or we don't. And what do we face if we don't make a decision and all that? You know, with it all depends on who's really looking at the whole.
 
 [01:10:52] Art Bell:  
 Well, you know, there's quite a bit of information indicate that our military actually shoots at UFOs. Now, you've got to think about that. Really, I mean, how good of an how good an idea is it to be you know, lighting one off toward one of them?

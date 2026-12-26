@@ -1481,7 +1481,7 @@ Good morning, everybody. Patrick in Lafayette, Louisiana says, "Hey, Art, I thou
 Well, I'll tell you, it would indeed change the world, wouldn't it? But you see, we have these people, that these fanatics who believe what they believe, and they are so very dedicated to their belief. And the fact that we don't share it with them, that they're willing to kill themselves and take us with them, I wonder if there's any way, Gregg, that you can envision this message could be taken to those who wish us such ill.
 
 [02:15:26] Gregg Braden:  
-My sense is, Art, that based on what we know about the field that connects all things, the way it connects all things, it's not that they have to be convinced of anything. I, I've seen under laboratory conditions, we've seen the experiments in major U.S. cities when a certain number of people shift the way that they feel about themselves and their world, the whole benefits from that because we're all linked into the same field. We're all linked into the same consciousness.
+My sense is, Art, that based on what we know about the field that connects all things, the way it connects all things, it's not that they have to be convinced of anything. I've seen under laboratory conditions, we've seen the experiments in major U.S. cities when a certain number of people shift the way that they feel about themselves and their world, the whole benefits from that because we're all linked into the same field. We're all linked into the same consciousness.
 
 [02:15:56] Art Bell:  
 Oh.

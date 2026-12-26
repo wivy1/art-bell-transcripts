@@ -578,7 +578,7 @@ Well, I've tried to let go, but it's like you said. I mean, it is pretty scary, 
 Well, the truth of the matter, sir. Me too. If it starts, I snap out of it so fast. I'm a control freak, and I can't stand the feeling.
 
 [00:28:45] Caller 9 (Justin):  
-Right. Well, well, it the links mentioned. Well, kind of a scary one, the evil presence, and people sense. I mean, it really chimed with stories of shadow people. And I've seen- I, I've got two dogs, and there was one. I mean, not too long ago, I swore I was reaching for a dog, the dog at the end of my bed. Although he wasn't there, he was on my floor. So, and he's black. And you know, I swear. You know, I thought I was reaching for a dog, but
+Right. Well, well, it the links mentioned. Well, kind of a scary one, the evil presence, and people sense. I mean, it really chimed with stories of shadow people. And I've seen- I've got two dogs, and there was one. I mean, not too long ago, I swore I was reaching for a dog, the dog at the end of my bed. Although he wasn't there, he was on my floor. So, and he's black. And you know, I swear. You know, I thought I was reaching for a dog, but
 
 [00:29:20] Art Bell:  
 Shadow dog.

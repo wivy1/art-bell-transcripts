@@ -1037,7 +1037,7 @@ True. But in modern times, I mean, I think haven't we lasted longer than the ave
 Well, that yes, all right. That may be so, and that may be underway right now. That was a good call. I enjoyed that. There is a change, undeniably. There is a change presently underway. All right. Well, now here's a little something. Now some of you know that I have a thing for Maria Muldaur. She is a gal who sings a song that is close to my heart because of the desert. You know how I love the desert. And a lot of times, particularly on a Friday night, Saturday morning, I will play Maria Muldaur and Midnight at the Oasis. And this is just to remind you of what it is. This is Maria Muldaur.
 
 [01:11:35] Art Bell:  
-Now somehow, look, I have just I found out about all of this moments ago. All right, when they walked in on me after the midnight Pacific Coast midnight news break, the moment at which I became fifty. See, there is the desert. So anyway, somehow my wife got hold of Maria Muldaur apparently, and the button I'm going to press now. I have no idea what what's going to happen when I press these buttons has something to do with Maria Muldaur.
+Now somehow, look, I have just I found out about all of this moments ago. All right, when they walked in on me after the midnight Pacific Coast midnight news break, the moment at which I became fifty. See, there is the desert. So anyway, somehow my wife got hold of Maria Muldaur apparently, and the button I'm going to press now. I have no idea what's going to happen when I press these buttons has something to do with Maria Muldaur.
 
 [01:12:13] Jane Bell (recording):  
 Hi, honey. This is-

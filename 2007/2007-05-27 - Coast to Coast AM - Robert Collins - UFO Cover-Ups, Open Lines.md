@@ -522,7 +522,7 @@ Right.
 So there was another incident, and then you tried to confirm these, and I'll be very interested in what you did. So, what is the other one?
 
 [00:46:13] Robert Collins:  
-Well, according to what he said, there is a compound on Sandia Base that back in the early '60s that was used to do chemical testing on animals, and it's right across the street from where Lovelace is today. If you go down to Sandia Base, if you get on the base, on the south end of the base, there's an this called the Lovelace Institute, and they do they do testing on animals. You can hear the dogs barking in the back of the compound, so they test on dogs too. The back in '64, they were doing testing on horses and monkeys and other exotic or different types. I don't remember all the different types of animals, but Ernie and his friend Bob was in this compound, and according to what he told me, they were doing chemical testing on alien body parts, radiation testing.
+Well, according to what he said, there is a compound on Sandia Base that back in the early '60s that was used to do chemical testing on animals, and it's right across the street from where Lovelace is today. If you go down to Sandia Base, if you get on the base, on the south end of the base, there's an this called the Lovelace Institute, and they do testing on animals. You can hear the dogs barking in the back of the compound, so they test on dogs too. The back in '64, they were doing testing on horses and monkeys and other exotic or different types. I don't remember all the different types of animals, but Ernie and his friend Bob was in this compound, and according to what he told me, they were doing chemical testing on alien body parts, radiation testing.
 
 [00:47:08] Art Bell:  
 My God!

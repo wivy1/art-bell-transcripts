@@ -83,7 +83,7 @@ I've got a email here I'd like to read. It says, "Art, it's early Friday morning
 Yeah, I sure do. We went down there. It was a friend of ours that was serving some time down there. A guy named Sam Coleman. We went down there to do a show for him and you know the other inmates down there.
 
 [00:07:06] Art Bell:  
-There's a, might as well talk about it. There's been a lot of women in your life, Willie. There's been a few in mine. What what's your attitude after all this time about women in general? You know, as you get older, you start to change your attitudes a little bit. How do you feel about them?
+There's a, might as well talk about it. There's been a lot of women in your life, Willie. There's been a few in mine. What's your attitude after all this time about women in general? You know, as you get older, you start to change your attitudes a little bit. How do you feel about them?
 
 [00:07:22] Willie Nelson:  
 No, no, I don't. Haven't changed my attitude at all.

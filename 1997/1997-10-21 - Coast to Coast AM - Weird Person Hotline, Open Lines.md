@@ -3595,7 +3595,7 @@ Well, I have some ideas of how to save billions of dollars and save a lot of liv
 Yeah. Well, go ahead.
 
 [02:53:31] Caller 31 (Peter):  
-For instance, we could come up with oil platforms. Let Let's say they're about 1,000 times longer than the regular oil platforms, and we'd have pipes over under them, and we'd go over fault lines, and these lines would come down and put in what you might call lubricants into the fault lines, and that would reduce the friction considerably, and it would reduce the amount of friction.
+For instance, we could come up with oil platforms. Let's say they're about 1,000 times longer than the regular oil platforms, and we'd have pipes over under them, and we'd go over fault lines, and these lines would come down and put in what you might call lubricants into the fault lines, and that would reduce the friction considerably, and it would reduce the amount of friction.
 
 [02:54:10] Art Bell:  
 Well, maybe, but you know what might be wrong with that idea?

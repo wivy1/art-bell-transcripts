@@ -149,7 +149,7 @@ Exactly, and we knew that if O.J. took the stand at the end of the trial, the pr
 In fact, the rumors flew that he had kind of a rehearsal, and I'm sure you would do that sort of thing, and that it went poorly, and that was part of what factored into your deciding not to put him on the stand. Truth, truth, or not?
 
 [00:20:39] Gerald Uelmen:  
-Well, I think the rumor is inaccurate in reporting that he did poorly. Actually, he did quite well, but it I think it helped us persuade him as to what the prosecutors would do with the cross-examination because he realized the extent to which they would, they would bear down on the prior relationship.
+Well, I think the rumor is inaccurate in reporting that he did poorly. Actually, he did quite well, but it I think it helped us persuade him as to what the prosecutors would do with the cross-examination because he realized the extent to which they would bear down on the prior relationship.
 
 [00:21:06] Art Bell:  
 Did OJ Simpson quick answer generally take your advice or go his insist on his own road of defense?
@@ -864,7 +864,7 @@ Good morning, sir. Where are you?
 Reno.
 
 [01:36:09] Art Bell:  
-Reno. We're holding this line, sir, open for Alaska, but I appreciate the call. Until about the bottom of the hour, we're holding the west of the Rockies toll-free line open for the state of Alaska, particularly in the fire affected areas. It's a it's a horrible thing going on up there right now.
+Reno. We're holding this line, sir, open for Alaska, but I appreciate the call. Until about the bottom of the hour, we're holding the west of the Rockies toll-free line open for the state of Alaska, particularly in the fire affected areas. It's a horrible thing going on up there right now.
 
 [01:36:54] Art Bell:  
 East of the Rockies, you're on the air. Hello.

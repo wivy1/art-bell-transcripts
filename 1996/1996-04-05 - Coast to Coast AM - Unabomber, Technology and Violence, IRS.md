@@ -642,7 +642,7 @@ Yes.
 And that is, what if? Well, let me preface this. I had read a story a number of years ago about World War One, how the Germans had taken a projector, and they had gone into the small French town and projected an image of the Blessed Mother, and the French soldier soldiers dropped their guns upon seeing this image, and so it was like an instant surrender on their part. And I wondered, with our technology and holographic imagery, if they, for example, projected the image of Christ as it's predicted in the Bible coming from east to west, how some evil force could manipulate people with that.
 
 [00:55:03] Art Bell:  
-Well, I must admit, if the image of Christ were to suddenly appear in the heavens, it would it would get to me too.
+Well, I must admit, if the image of Christ were to suddenly appear in the heavens, it would get to me too.
 
 [00:55:15] Caller 11 (Ann):  
 Really? And-
@@ -1944,7 +1944,7 @@ What about him?
 I just want to hear other people's opinions.
 
 [02:06:25] Art Bell:  
-What What's yours?
+What's yours?
 
 [02:06:27] Caller 33:  
 I think they should let him. They the reasons why they say they shouldn't is because it's cruel and unusual punishment. But he's asking for it.
@@ -1989,7 +1989,7 @@ You have?
 Uh huh.
 
 [02:07:34] Caller 34:  
-What What's your opinion about that? Have you? I mean,
+What's your opinion about that? Have you? I mean,
 
 [02:07:36] Art Bell:  
 It was a massive movement some years ago to build artificial artifacts on the moon.

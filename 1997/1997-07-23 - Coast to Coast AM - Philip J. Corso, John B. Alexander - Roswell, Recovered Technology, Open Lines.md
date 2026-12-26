@@ -2689,7 +2689,7 @@ I think he was talking about cloning the spider to get
 Right, right. But why? You know, these things are only readily visible from the air.
 
 [03:13:28] Art Bell:  
-What what's readily visible from the air?
+What's readily visible from the air?
 
 [03:13:30] Caller 19:  
 Well, the petroglyphs down there.

@@ -2018,7 +2018,7 @@ There's a great deal here available in the U.S. If you go to the International T
 And of course, if you want to research the Institute of Electrical Engineers in New York, he was a regular lecturer from the period of about 1985. I'm sorry, 1885 onward. And those records all exist because the society was formed in 1884, and they kept every book and every lecture on file at their headquarters in New York City.
 
 [02:48:28] Art Bell:  
-Al, we're coming toward the end of the time. The telephones have never let up; they're still as jammed as they were. So we may, at some point, hope to have you back again. I, I'm trying to decide what would be. How old are you, Al?
+Al, we're coming toward the end of the time. The telephones have never let up; they're still as jammed as they were. So we may, at some point, hope to have you back again. I'm trying to decide what would be. How old are you, Al?
 
 [02:48:42] Al Bielek:  
 Well, according to my birth certificate, as Al Bielek. That would be 66. According to my, I still can't locate birth certificate of Edward Cameron. I would be 76, 77, and it's really questionable what my real age is. But if we use the date from 1916, that would say that I'm about 77.

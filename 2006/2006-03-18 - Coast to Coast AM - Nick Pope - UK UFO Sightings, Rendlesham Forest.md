@@ -448,7 +448,7 @@ Just want to say, Art. I want to thank you for staying on this subject here the 
 Well, somebody somebody in this country's got to be talking about it,
 
 [00:28:45] Caller 6 (Brad):  
-And that's the thing. There, there's not enough discussion about it. I mean, to me, I don't see you know what there really could be done. I don't know what you could do. You know, that's not my field by any means.
+And that's the thing. There's not enough discussion about it. I mean, to me, I don't see you know what there really could be done. I don't know what you could do. You know, that's not my field by any means.
 
 [00:28:57] Art Bell:  
 Nor is it mine, sir. And I also, I admit, I have no idea, no idea what to do, and I don't even know that if we were to stop burning all oil right now, that it would have any effect whatsoever on the changing weather.

@@ -1448,7 +1448,7 @@ Towards Spring Mountain, and I my friend had an has an RX-7, and I was looking t
 I know of that sighting caller. Thank you, and he is correct. I've heard many reports of that sighting. Of course, you've got to bear in mind that in Las Vegas or here where I am, in Pahrump, we're in areas where secret technology is being tested, and so it's a lot fuzzier the distinction between what might be alien and what might be right our stuff or alien reconstructed back engineered craft, right?
 
 [02:25:58] Jim Marrs:  
-Now, let me ask you something along those lines. Here, here's something that puzzles me because I had somebody, we were talking about the Phoenix thing just a few days ago, and somebody brought up the idea. Well, again, maybe that's just secret government testing. But my question to you is, why would they test something over a population center like that? Why wouldn't they go off somewhere out in the mountains or over some place where there's hardly anybody to do their secret testing?
+Now, let me ask you something along those lines. Here's something that puzzles me because I had somebody, we were talking about the Phoenix thing just a few days ago, and somebody brought up the idea. Well, again, maybe that's just secret government testing. But my question to you is, why would they test something over a population center like that? Why wouldn't they go off somewhere out in the mountains or over some place where there's hardly anybody to do their secret testing?
 
 [02:26:26] Art Bell:  
 I know. I've been asking that exact question. Doesn't make any sense, does it? No. If you're trying to keep something secret, you don't put it over an area of about two million plus people.

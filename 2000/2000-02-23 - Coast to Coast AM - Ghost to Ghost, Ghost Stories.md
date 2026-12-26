@@ -412,7 +412,7 @@ Right. Right. And if you've ever been to any type of museum that has Civil War u
 Yes,
 
 [00:42:42] Caller 3 (Corey):  
-They resemble the boots that you would see with those type uniforms. They were they were dusty. They weren't polished or anything like that. They appeared to be old, like they'd been used. They walked up. They were walking towards us, and we kind of froze. We didn't know what to do. This was a few years, you know, quite a few years back. We just stood there.
+They resemble the boots that you would see with those type uniforms. They were dusty. They weren't polished or anything like that. They appeared to be old, like they'd been used. They walked up. They were walking towards us, and we kind of froze. We didn't know what to do. This was a few years, you know, quite a few years back. We just stood there.
 
 [00:43:03] Art Bell:  
 Freezing, freezing is one of two possibilities. If that happened, you either freeze or you run for your life. One of the two. Now

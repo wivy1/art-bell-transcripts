@@ -2831,7 +2831,7 @@ You know, I wouldn't say that. I don't. I don't think there's any evidence that.
 Why would that be? Why would we be such a popular tornado place?
 
 [03:44:03] Warren Faidley:  
-You know, we just have the absolute perfect setup with the Gulf of Mexico bringing the moisture into the Central Plains. You know, with the systems moving across the country from the west to the east, it's just it's just the perfect setup of cold air meeting warm air, warm humid air. You really you know couldn't have a better setup to create tornadoes.
+You know, we just have the absolute perfect setup with the Gulf of Mexico bringing the moisture into the Central Plains. You know, with the systems moving across the country from the west to the east, it's just the perfect setup of cold air meeting warm air, warm humid air. You really you know couldn't have a better setup to create tornadoes.
 
 [03:44:27] Art Bell:  
 I see.

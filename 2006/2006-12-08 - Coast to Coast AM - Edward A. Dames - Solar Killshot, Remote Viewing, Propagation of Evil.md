@@ -217,7 +217,7 @@ All right. What do you mean about this in your own life? I mean, last time I hea
 Ukraine, yes.
 
 [00:34:09] Art Bell:  
-What what's your schedule on that?
+What's your schedule on that?
 
 [00:34:11] Edward A. Dames:  
 My the echo that you hear is my empty apartment. I'm packing up now.
@@ -1002,7 +1002,7 @@ Hey, I can't agree with you more with what you just said there. I was just lucky
 No there's no way around it. It's a life. You make all kinds of legal arguments and crap.
 
 [02:06:40] Caller 20 (Ted):  
-Sure, you can spin all the fancy words you want, but you're not going to convince me otherwise. Which anyway, a little bit off topic because otherwise, you know, I'm a liberal, godless atheist, and I was tongue in cheek, of course. But I was just calling to interject a little bit of a healthy skepticism in. Been listening to you for over a decade, man. I'm a huge fan, and you are just you're the best. However, I just wanted to throw out a little bit of you know from the peanut gallery about 2012 and Major Ed Dames. I just think odds are I I've got a good feeling that I'm going to be celebrating my little boy's seventh birthday in 2013, just fine. I think that you know, hopefully, computer technology and the internet will get a little bit better, and we'll have a few other improvements. I'd sure love to see some flying cars, but I'm really not anticipating a cataclysm in 2012, and I'm not too worried about the kill shot.
+Sure, you can spin all the fancy words you want, but you're not going to convince me otherwise. Which anyway, a little bit off topic because otherwise, you know, I'm a liberal, godless atheist, and I was tongue in cheek, of course. But I was just calling to interject a little bit of a healthy skepticism in. Been listening to you for over a decade, man. I'm a huge fan, and you are just you're the best. However, I just wanted to throw out a little bit of you know from the peanut gallery about 2012 and Major Ed Dames. I just think odds are I've got a good feeling that I'm going to be celebrating my little boy's seventh birthday in 2013, just fine. I think that you know, hopefully, computer technology and the internet will get a little bit better, and we'll have a few other improvements. I'd sure love to see some flying cars, but I'm really not anticipating a cataclysm in 2012, and I'm not too worried about the kill shot.
 
 [02:07:52] Art Bell:  
 No, no, I'm not anticipating anything particular.

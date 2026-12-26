@@ -1413,7 +1413,7 @@ That's a good question, James. Is the space station money well spent?
 I don't know. I'm not really up too much on it. I don't know. It is a lot of money. I'm not sure what their whole you know what the goal is there. I mean what you know space station for what? Are we then going to plan to move to the moon from there? Are we going to plan a mission to Mars? Is this something we don't know? It's kind of you know we're just going to float some people around for a while. I don't know. You know this. What kind of studies are they doing? I mean why make all these studies you know in a you know gravity free condition if you don't plan on doing something with that?
 
 [02:48:25] Art Bell:  
-Well here here's the $64,000 question. I'll move back in time. Have we received our value from the space shuttle? And in answering that question, you really answer whether or not a space station that's going to cost a whole lot more is worth doing.
+Well here's the $64,000 question. I'll move back in time. Have we received our value from the space shuttle? And in answering that question, you really answer whether or not a space station that's going to cost a whole lot more is worth doing.
 
 [02:48:47] James Erjavec:  
 Good question.

@@ -1167,7 +1167,7 @@ Oh,
 I went out real quick.
 
 [01:08:33] Art Bell:  
-Oh, in the movie, of course, it showed this really weird membrane-like stuff being put over you, but it was a mask, and you went out. It was it was anesthesia of some kind.
+Oh, in the movie, of course, it showed this really weird membrane-like stuff being put over you, but it was a mask, and you went out. It was anesthesia of some kind.
 
 [01:08:46] Travis Walton:  
 Yeah, apparently, I just went out real quick, and the next thing I knew, I was waking up on the roadway outside the town nearest where this happened.
@@ -2564,7 +2564,7 @@ I didn't hear it right away. They Travis's brother whisked him away and took him
 Well, you must have received word that Travis is back. We're off the hook, even though we passed the lie detector test. Thank God, no no dead body. My buddy's alive.
 
 [02:40:53] Mike Rogers:  
-Right. Well, even though I didn't hear for almost a day after he'd actually been returned, when I did hear about it, yes, there was there was great relief for many reasons.
+Right. Well, even though I didn't hear for almost a day after he'd actually been returned, when I did hear about it, yes, there was great relief for many reasons.
 
 [02:41:04] Art Bell:  
 You too have been the vocal ones about this whole incident, but there were several several other guys involved. They took a lie detector test. Except for Dalis, they passed. What have they had to say publicly in all these years?

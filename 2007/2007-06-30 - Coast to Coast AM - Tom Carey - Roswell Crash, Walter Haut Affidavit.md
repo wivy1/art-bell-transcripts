@@ -41,7 +41,7 @@ Well, that means if you believe it, and I, I certainly believe it. We have been 
 Yeah, I, I, yeah, I definitely think so.
 
 [00:19:40] Art Bell:  
-You can't be a little bit pregnant, you know. There, there's either life out there, or there's not. To me, this means there is, and they've been here.
+You can't be a little bit pregnant, you know. There's either life out there, or there's not. To me, this means there is, and they've been here.
 
 [00:19:50] Caller 1:  
 Right, but what do you think, Art? I've listened to you for a long time, and I've heard you talk to a lot of different people about a lot of different facets of this, like the quickening, everything that's going on with the environment, plus this, you know, the war. I mean, where do you think this is all going, Art? Really, your honest opinion?

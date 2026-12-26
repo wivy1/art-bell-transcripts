@@ -131,7 +131,7 @@ All right, let's do that, Linda. Give me a summary because it sounded fascinatin
 This is the very first time that Bob Emenegger has described the beings in any detail and using the terms Sumerian, he said this was the context within which they were described. The same kind of pleated headdress that rose over a bulging head. He said the eyes did have vertical pupils. He referred to them as cat eyes. They were holding a rod in the left hand, which is in the drawing that had a coil roping around it. That he said the our people understood to be both a communicator and something that they could use as a paralyzer if they were threatened in some way.
 
 [00:09:39] Art Bell:  
-All right, this is this is fascinating, Linda, but I'm a little bit lost. Exactly where and when did this occur?
+All right, this is fascinating, Linda, but I'm a little bit lost. Exactly where and when did this occur?
 
 [00:09:48] Linda Moulton Howe:  
 This was May 1971 in a portion of Holloman Air Force Base. Three discs. This is the part. Apparently, you could not hear easily. Came down at the at this particular airbase. They were met by a party of us. There were three beings. One of those is the Alfonso Lorenzo name that he was referencing, who was in some scientific capacity there, who was saying that his impression of these beings was that they were scientists, and he was describing that in this meeting of these beings that, for all intents and purposes, seem to be like the so-called old ancient Sumerian gods, at least in what we have in replicas of stone statues.

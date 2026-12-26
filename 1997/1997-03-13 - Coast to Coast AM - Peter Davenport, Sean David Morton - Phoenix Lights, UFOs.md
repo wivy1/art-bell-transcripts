@@ -555,7 +555,7 @@ There's a the only space that I can tell you that's in front of the Sphinx is th
 What happens, by the way, if you get caught doing that?
 
 [00:57:54] Sean David Morton:  
-Well, we did get caught, but you know, you know, you just you give them a little baksheesh and they let you go. But there's a there's an area at the back of the Sphinx that's been cleared out. There's literally a hole right at sort of the sphincter of the Sphinx, right where the tail is. That goes down about 12 feet, and this area has been cleared out because they've placed new steel reinforcing beams in the back of the new brickwork that they've just done at the back of the Sphinx. Right. In the front of the Sphinx, in between the paws, there's a there's a hole. I mean, it's not a chamber. It's a it's a hole that's about 4 feet by about 6 feet, and it's simply made up with a you know there's like a grate there and it's just all stuff that they it's basically a hole that was made when they were doing the restoration on the paws. That's it.
+Well, we did get caught, but you know, you know, you just you give them a little baksheesh and they let you go. But there's a there's an area at the back of the Sphinx that's been cleared out. There's literally a hole right at sort of the sphincter of the Sphinx, right where the tail is. That goes down about 12 feet, and this area has been cleared out because they've placed new steel reinforcing beams in the back of the new brickwork that they've just done at the back of the Sphinx. Right. In the front of the Sphinx, in between the paws, there's a hole. I mean, it's not a chamber. It's a hole that's about 4 feet by about 6 feet, and it's simply made up with a you know there's like a grate there and it's just all stuff that they it's basically a hole that was made when they were doing the restoration on the paws. That's it.
 
 [00:58:40] Art Bell:  
 Right. I've got some very or had highly detailed. I'm sure there's still there pictures of the Sphinx and in front between the paws it looks like you know there should be a sign that says under construction or something. Right.
@@ -1617,7 +1617,7 @@ That actually, if you actually read Revelations, the actual descending of the fo
 I also believe that that's a pyramidal structure because it doesn't say it's cubic.
 
 [03:01:36] Sean David Morton:  
-You're absolutely right. It's a it's a gigantic mothership of a pyramid of some kind, and that happens according to the Great Pyramid prophecies. That doesn't happen until the year. Geez. two thousand nine hundred eighty nine.
+You're absolutely right. It's a gigantic mothership of a pyramid of some kind, and that happens according to the Great Pyramid prophecies. That doesn't happen until the year. Geez. two thousand nine hundred eighty nine.
 
 [03:01:50] Art Bell:  
 All right, not a lot of time left. First-time caller line, you're on the air with Sean David Morton. Hi.

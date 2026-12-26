@@ -1837,7 +1837,7 @@ I can get in touch with Mr. Bielek, and what I'm telling you, though, is we did 
 Yeah.
 
 [01:13:33] Art Bell:  
-And you might want to get a copy of that program. It's the only - I, I'll tell you how to get that. All right, or maybe I'll even have it sent to you.
+And you might want to get a copy of that program. It's the only - I'll tell you how to get that. All right, or maybe I'll even have it sent to you.
 
 On the east of the Rockies line, you're on the air with Michael Marcum.
 
@@ -3973,7 +3973,7 @@ Now, whether they've been subsequently microfiche, destroyed or what have you, I
 So filing a Freedom of Information Act, even if you knew you were going after, would be of no use?
 
 [02:57:35] Caller 35:  
-No, they have- they have filed, apparently, Freedom of Information Act with this agency asking for those reports. However, they've gotten back negative statements. "They're not available. They're no longer available. They never were available. You don't have the right file number, the right case number, the right sequence number." And, of course, that's just a way of-
+No, they have filed, apparently, Freedom of Information Act with this agency asking for those reports. However, they've gotten back negative statements. "They're not available. They're no longer available. They never were available. You don't have the right file number, the right case number, the right sequence number." And, of course, that's just a way of-
 
 [02:57:59] Art Bell:  
 All right, let me try one more question. It's irresistible. You are familiar with the nomenclature.

@@ -293,7 +293,7 @@ Is- Michael, is a lie told in the cause of national defense a lie or just nation
 [00:28:14] Michael Lindemann:  
 Well, it is still a lie, and I'll tell you, you know, but it is a lie with a rationale or a lie with an excuse, as it were. Ollie North trotted out his famous thing: "We had to trade off. We had to trade off whether, which was more important, lives or lies." Lives with a B, or lies. He- in defense of his Iran-Contra behavior. Winston Churchill, when he was plotting with Stalin and Roosevelt to defeat Hitler, said, "In, in, in, in wartime, the truth is so important that she must be guarded with a bodyguard of lies."
 
-Now this is this is the way policy is conducted, and I am not saying that it's always wrong. I am simply saying it is something we must understand. We must factor it in. I'm not pointing a moralistic finger at these people. I'm just saying facts are facts. These people lie for a living.
+Now this is the way policy is conducted, and I am not saying that it's always wrong. I am simply saying it is something we must understand. We must factor it in. I'm not pointing a moralistic finger at these people. I'm just saying facts are facts. These people lie for a living.
 
 Now, when it comes to the UFO subject, of course, we're up against what is arguably the biggest secret in world history, and there, of course, I think, I think, for all practical purposes, it is being conducted in a war mentality, though it is not necessarily a war issue, but it is certainly being conducted with a war mentality. And so we have to assume that this- lies in defense of policy, lies as policy, is very much the order of the day.
 

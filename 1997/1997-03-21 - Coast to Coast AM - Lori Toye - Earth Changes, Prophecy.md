@@ -1055,7 +1055,7 @@ Yeah. Oh, the the five areas, but you named eight. no, I named five that are pre
 All right, and why don't you name them so there is no confusion again?
 
 [01:26:45] Lori Toye:  
-Okay. Okay. Yeah. Let Let's go through those very thoroughly again. Now, it's sort of interesting. The masters have names for each of these. They call them Golden City Vortices.
+Okay. Okay. Yeah. Let's go through those very thoroughly again. Now, it's sort of interesting. The masters have names for each of these. They call them Golden City Vortices.
 
 [01:26:54] Caller 1:  
 Right.

@@ -289,7 +289,7 @@ So it's weird that you know the people that really have no knowledge of the fiel
 Well, I think the answer is, and those who criticize and write these cartoons might bear in mind, they're easy shots to take, you know. And I and I'm I think we're beginning to get to the point where the public sees them as that many times.
 
 [00:19:40] George Knapp:  
-Well, I hope so. You know, there was - there was one that I did a series here in Las Vegas on alleged alien abductions, and the paper just really ripped me anew. And they had - the headline was something about they were kidnapped, emphasis on the nap by aliens, and they dubbed me the Grand Mullah in the Church of Stratospheric Proctology.
+Well, I hope so. You know, there was one that I did a series here in Las Vegas on alleged alien abductions, and the paper just really ripped me anew. And they had - the headline was something about they were kidnapped, emphasis on the nap by aliens, and they dubbed me the Grand Mullah in the Church of Stratospheric Proctology.
 
 [00:20:02] Art Bell:  
 Oh my God!

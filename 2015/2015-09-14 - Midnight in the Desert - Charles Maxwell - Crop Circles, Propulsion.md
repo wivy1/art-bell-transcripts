@@ -1213,7 +1213,7 @@ I see. Okay, I have one more question.
 Sure.
 
 [01:42:07] Caller 11 (Steve):  
-What What's your theory on orbs? The the like, I saw one once, and I have no idea what it was, and I wondered if you had any ideas what you might think it is,
+What's your theory on orbs? The the like, I saw one once, and I have no idea what it was, and I wondered if you had any ideas what you might think it is,
 
 [01:42:19] Art Bell:  
 And you saw an orb.

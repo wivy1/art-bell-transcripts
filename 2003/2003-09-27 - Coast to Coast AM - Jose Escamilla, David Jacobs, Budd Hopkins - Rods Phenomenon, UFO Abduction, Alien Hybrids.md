@@ -500,7 +500,7 @@ Well, or foolhardy, one of the two. But the fact is that I wish I could get evid
 Maybe maybe it would be worthwhile asking Budd to re-relate that story.
 
 [01:01:04] Budd Hopkins:  
-Well, actually, that goes back to 1983. It's even earlier, but it's the it's the book that I wrote. I wrote Intruders about that particular case. But the point is,
+Well, actually, that goes back to 1983. It's even earlier, but it's the book that I wrote. I wrote Intruders about that particular case. But the point is,
 
 [01:01:16] David Jacobs:  
 No, this was actually Chris. This was Chris.

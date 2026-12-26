@@ -124,7 +124,7 @@ Yes.
 How did this come to you?
 
 [00:15:23] Caller 3 (John):  
-Well, they they've ruled that administered that country before the years leading up to World War One. You know, under the British British Empire, you know, the colony type thing. They were the the the the the was called the Government of India.
+Well, they've ruled that administered that country before the years leading up to World War One. You know, under the British British Empire, you know, the colony type thing. They were the the the the the was called the Government of India.
 
 [00:15:40] Art Bell:  
 You know, it wouldn't be such a bad way for us to get out of the whole thing, would it?

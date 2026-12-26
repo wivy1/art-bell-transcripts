@@ -1223,7 +1223,7 @@ My wife mentioned that. You want to explain to people about Winchester? Now, Win
 Yes.
 
 [01:10:36] Art Bell:  
-What What's the deal behind that?
+What's the deal behind that?
 
 [01:10:38] Lauri Quinn Loewenberg:  
 Well, after he died, his wife was, if I'm correct, she was being tormented by spirits, and she visited a medium who told her it was the spirits of all the people who had been killed by the rifles her husband manufactured.

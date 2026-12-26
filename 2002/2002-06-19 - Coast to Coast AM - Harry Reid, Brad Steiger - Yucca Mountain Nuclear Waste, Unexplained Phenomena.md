@@ -722,7 +722,7 @@ Yes.
 And so we have a number of such accounts.
 
 [01:05:40] Art Bell:  
-You also found giant skeletons somewhere in graves in Minnesota. What what's that all about?
+You also found giant skeletons somewhere in graves in Minnesota. What's that all about?
 
 [01:05:45] Brad Steiger:  
 Oh, enormous amount, and I think we have to go back. There is the well, the Allegheny Mountains are probably named for the Allegewi. The Allegewi were a tribe of giants that continually warred in the eastern states, where the Delaware and the Iroquois are. That would be you know the upstate New York and the New England area,

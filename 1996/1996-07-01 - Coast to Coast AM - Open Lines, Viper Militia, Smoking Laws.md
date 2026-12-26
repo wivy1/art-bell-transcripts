@@ -474,7 +474,7 @@ Yeah.
 Yeah.
 
 [00:50:07] Caller 8 (Paul):  
-It's a bit, bit different up here. There's no, there's no vice president. But I noticed down there that they make a big thing about the running mate, the VP.
+It's a bit, bit different up here. There's no vice president. But I noticed down there that they make a big thing about the running mate, the VP.
 
 [00:50:18] Art Bell:  
 Let me ask you a question. I am not familiar with the Canadian Constitution. If somebody assassinates or kills your president,

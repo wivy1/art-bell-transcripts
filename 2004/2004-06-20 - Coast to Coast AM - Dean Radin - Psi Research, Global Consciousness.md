@@ -1515,7 +1515,7 @@ No, no super people.
 No super people.
 
 [01:40:40] Dean Radin:  
-We thought we had a super person, but then we figured out that they were they were using a method of cheating, which we hadn't thought about beforehand.
+We thought we had a super person, but then we figured out that they were using a method of cheating, which we hadn't thought about beforehand.
 
 [01:40:49] Art Bell:  
 I see. I see.

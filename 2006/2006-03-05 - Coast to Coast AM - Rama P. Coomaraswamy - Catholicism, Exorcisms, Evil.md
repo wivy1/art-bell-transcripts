@@ -2183,7 +2183,7 @@ Well, that's amazing. Caller,
 Thank you much.
 
 [02:13:25] Art Bell:  
-You're very welcome. That was that was a good answer. East of the Rockies, you're on the air with Father. here we go, Coomaraswamy. I've got it.
+You're very welcome. That was a good answer. East of the Rockies, you're on the air with Father. here we go, Coomaraswamy. I've got it.
 
 [02:13:34] Caller 25:  
 Yes, hello, Art. Hello, Father.

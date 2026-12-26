@@ -710,7 +710,7 @@ You'd rather have a gun.
 I would rather have a gun. I'd rather have my grandmother who can't swing a baseball bat for her to have a gun. It is a great equalizer. She can just sit there and she has the power to pull the trigger. She can order the guy out.
 
 [01:08:29] Art Bell:  
-All right, here here's a very interesting use of gun question. Please ask your guest. I see a crime in progress. Am I justified in using a 357 Smith and Wesson to stop the car by shooting the engine to limit their means of flight?
+All right, here's a very interesting use of gun question. Please ask your guest. I see a crime in progress. Am I justified in using a 357 Smith and Wesson to stop the car by shooting the engine to limit their means of flight?
 
 [01:08:46] Alexander Jason:  
 You are not. Don't ever do that. Really? Even think about it.

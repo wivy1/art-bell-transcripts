@@ -1071,7 +1071,7 @@ That's the closest, but it wasn't really like that. But that's the closest I cou
 Well, I've heard different accounts of what Bigfoot is supposed to sound like, and I know I've been out with Bigfoot hunters like Rick Noll, and they actually play back Bigfoot sounds in the hope of attracting Bigfoot, and it did sound sort of like what you're describing-a high-pitched sound like that. I've also heard about whistling, like whistling sounds, and I know for a fact with the native people, the Quagial Indians, that they when they portray this wild man in the dance, that that that's what he does-is he whistles, he makes this shrill whistle sound. And I always found that really interesting because there's accounts of high-pitched whistles.
 
 [02:15:39] Art Bell:  
-Well, I had a recording that was allegedly a Bigfoot, and it'll stand the hair right up on the back of your neck. It's a it's a high pitched screeching, inhuman scream is the only way I can put it. Wildcard line one, Chuck in Kentucky. You're on the air with Peter von Puttkamer.
+Well, I had a recording that was allegedly a Bigfoot, and it'll stand the hair right up on the back of your neck. It's a high pitched screeching, inhuman scream is the only way I can put it. Wildcard line one, Chuck in Kentucky. You're on the air with Peter von Puttkamer.
 
 [02:16:05] Caller 8 (Chuck):  
 Hello, Art. Peter?

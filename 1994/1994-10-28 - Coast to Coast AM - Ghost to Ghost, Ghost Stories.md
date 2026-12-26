@@ -893,7 +893,7 @@ Yeah, it's the only way to explain it. Is if you-
 Mean as though you could see the plants moving aside for something that was moving in them.
 
 [01:03:14] Caller 13:  
-But it was- it was as if inside the little shape that was moving, it was like a swirled, clear color. Just- you could tell something was there moving really fast, and it was just gone.
+But it was as if inside the little shape that was moving, it was like a swirled, clear color. Just- you could tell something was there moving really fast, and it was just gone.
 
 [01:03:25] Art Bell:  
 I understand.
@@ -1480,7 +1480,7 @@ Oh, I've often wondered about that. Whether- whether spirits do realize they are
 [01:34:14] Caller 20 (Henry):  
 They don't. The worst part of the whole haunting is when they- one, one particular time. It's been about 15 years ago. I heard a man screaming, a terrible scream. It was in my bedroom. I could hear the screaming, and I ran outside, and it was quiet outside. There's no sound at all. And when I went back inside, the screaming was still going on.
 
-And it was- it was later when I finally found a witness to the events that had happened. And she said, "Oh, that was the man. When they couldn't get to him when he was dying, he was screaming."
+And it was later when I finally found a witness to the events that had happened. And she said, "Oh, that was the man. When they couldn't get to him when he was dying, he was screaming."
 
 [01:34:46] Art Bell:  
 Oh my God! All right, thank you very much for the story. See, that's a chilling one. I wouldn't stay in a home like that, would you?
@@ -1835,7 +1835,7 @@ But I couldn't see anything except from the waist up, and her arms were outstret
 Was she solid in appearance?
 
 [02:06:50] Caller 26 (Therese):  
-You know, she was like a kind of an opaque. I wouldn't say translucent, but, you know, it was- it was kind of like she was airy, if that makes any sense.
+You know, she was like a kind of an opaque. I wouldn't say translucent, but, you know, it was kind of like she was airy, if that makes any sense.
 
 [02:07:01] Art Bell:  
 It does. Oh yes, it does.

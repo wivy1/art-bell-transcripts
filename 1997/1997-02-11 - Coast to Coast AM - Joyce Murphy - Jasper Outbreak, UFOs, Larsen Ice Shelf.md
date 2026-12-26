@@ -628,7 +628,7 @@ Well, in Mexico, you know, it's really been pretty much ongoing ever since the s
 Yes.
 
 [00:33:14] Joyce Murphy:  
-And there, there's just a lot of activity. The plasma craft, for example, comes back to Tepoztlán every time the Pleiades, you know, the star system of Pleiades, lines up in a certain way with the Earth. And we were there in October with a group and also with a TV show. And we were fortunate enough to actually film not the plasma craft, but we got a dog bone shaped, or cylinder shaped craft that we filmed actually by the volcano from a very far distance away.
+And there's just a lot of activity. The plasma craft, for example, comes back to Tepoztlán every time the Pleiades, you know, the star system of Pleiades, lines up in a certain way with the Earth. And we were there in October with a group and also with a TV show. And we were fortunate enough to actually film not the plasma craft, but we got a dog bone shaped, or cylinder shaped craft that we filmed actually by the volcano from a very far distance away.
 
 [00:33:46] Art Bell:  
 Where exactly?

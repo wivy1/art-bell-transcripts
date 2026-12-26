@@ -1063,7 +1063,7 @@ Yeah. Well, that's the taboo that says that we can't know who and what it is we 
 Are you going to shatter us all?
 
 [01:37:41] Caller 16:  
-No, it's a it's a mild thing, really. What it is is that you are an aperture by which the universe measures itself. Now think that one through for a minute.
+No, it's a mild thing, really. What it is is that you are an aperture by which the universe measures itself. Now think that one through for a minute.
 
 [01:37:54] Art Bell:  
 An aperture by which the universe measures itself. All right. Well, I'll have to give that one more than just a moment's thought. I think. All right. Thank you. Thank you very much. How many people out there just fell to their knees and said, "Oh no! Oh my God! That's it! I'm an aperture." I'm a measurement of the entire universe. How many of you fell to your knees with that knowledge? East of the Rockies, you're on the air. Good morning.

@@ -1517,7 +1517,7 @@ Yeah, well, when I was speaking about urban mythology, you know, it doesn't mean
 Might I ask you, in your field, Bob, I'm going to ask you for an assessment of your own reputation. How do your colleagues- are you regarded as a fairly mainstream photographic analyst?
 
 [01:31:36] Bob Shell:  
-As far as I know, they may- they may change their opinion after my involvement in this project. Prior to now, they thought of me that way.
+As far as I know, they may change their opinion after my involvement in this project. Prior to now, they thought of me that way.
 
 [01:31:45] Art Bell:  
 Were you scared of this?
@@ -1567,7 +1567,7 @@ We don't know if it's alien. We don't know a lot of things, but a lot of experim
 All right. Well, my answer to that would be no, because while you might certainly damage a body with radiation, you're not going to cause it to grow six fingers and six toes. To the best of my knowledge, would you agree with that, Bob?
 
 [01:33:38] Bob Shell:  
-Well, it's a little bit outside of the realm of something I can comment on as an expert, because it doesn't- it doesn't seem likely to me. And there have been these suggestions from the very beginning that this is a human suffering from some rare genetic disorders. But the particular combination of disorders you'd have to have to create something this bizarre is just mind-boggling. And then to create- to have three of them with exactly the same set of genetic disorders is just out of the question, I would think.
+Well, it's a little bit outside of the realm of something I can comment on as an expert, because it doesn't seem likely to me. And there have been these suggestions from the very beginning that this is a human suffering from some rare genetic disorders. But the particular combination of disorders you'd have to have to create something this bizarre is just mind-boggling. And then to create- to have three of them with exactly the same set of genetic disorders is just out of the question, I would think.
 
 [01:34:10] Art Bell:  
 The numbers would be big in your work with the FBI or any other government agency? Have you had occasion to previously analyze film of a dissection or of medical things?

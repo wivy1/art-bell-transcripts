@@ -416,7 +416,7 @@ Now it seems to deny a lot of Christian teaching and religious teaching, period.
 Oh yes, quite quite different. And he says that to him was the most important part of all of his experience with ETs over the years, was being able for seven minutes to really experience what creation is.
 
 [00:34:41] Art Bell:  
-All right, that's pretty heady stuff. Let's for a second ask- let me ask you about something a little lighter. What do we know, or maybe it isn't. What do we know about the Pleiadian civilization itself? In other words, about how they live. Do they live as we do? Do they have homes? Do they have cities? What- what's the story there?
+All right, that's pretty heady stuff. Let's for a second ask- let me ask you about something a little lighter. What do we know, or maybe it isn't. What do we know about the Pleiadian civilization itself? In other words, about how they live. Do they live as we do? Do they have homes? Do they have cities? What's the story there?
 
 [00:35:01] Randolph Winters:  
 Well, the Pleiadians are human, just like us, still living in physical existence like we do. You know, after a period of time, they say we reincarnate millions of times, and eventually there's no need for the physical body, and we move in or evolve into other states, but beyond that, but they're still evolving just like we are, and living in a physical world as we do. They look like we do. They're human. They marry, have children, just like we do. But their world is quite different. We wouldn't fly there, for instance, and see large cities and cars and you know neon signs and fast food.

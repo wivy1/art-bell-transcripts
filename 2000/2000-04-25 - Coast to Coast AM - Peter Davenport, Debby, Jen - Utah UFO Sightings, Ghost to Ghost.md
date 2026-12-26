@@ -2570,7 +2570,7 @@ Well, I looked over and I saw something, and I thought, "What is that?" And.
 And it morphed into 13 people or so, or more?
 
 [02:30:18] Caller 20 (India):  
-Yeah, and they were walking towards us, but you couldn't see all of them. Some of them were shadows, but some of them you could see. Oh, wait! This isn't the good part. I see this one guy, and he's staring just at me, and so I think, you know, oh my God! So we run home, and we don't tell anyone, and but that's not the end of the story. I mean, I've had, you know, like I said, the women in my family have experiences like this. So I, I'd see, you know, I saw ghosts, and I see all sorts of things, but I saw one night I was up listening to you when I should have been in bed, and I was making a sandwich in my kitchen. And we live in an old house; it must be 150 years old, maybe.
+Yeah, and they were walking towards us, but you couldn't see all of them. Some of them were shadows, but some of them you could see. Oh, wait! This isn't the good part. I see this one guy, and he's staring just at me, and so I think, you know, oh my God! So we run home, and we don't tell anyone, and but that's not the end of the story. I mean, I've had, you know, like I said, the women in my family have experiences like this. So I'd see, you know, I saw ghosts, and I see all sorts of things, but I saw one night I was up listening to you when I should have been in bed, and I was making a sandwich in my kitchen. And we live in an old house; it must be 150 years old, maybe.
 
 [02:30:55] Art Bell:  
 Right.

@@ -2436,7 +2436,7 @@ Yeah.
 But yes, I love pinball, sure.
 
 [03:11:47] Caller 35:  
-Well, there there's one called Bad Cats. It was made in 1989. you ought to be on the lookout for.
+Well, there's one called Bad Cats. It was made in 1989. you ought to be on the lookout for.
 
 [03:11:55] Art Bell:  
 All right.

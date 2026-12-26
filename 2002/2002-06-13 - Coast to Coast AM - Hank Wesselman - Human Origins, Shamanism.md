@@ -1576,7 +1576,7 @@ You really think so?
 I think so. I think so. This has to do with these evolutionary sleepers who seem to be awakening.
 
 [01:37:16] Art Bell:  
-Who who's done these studies? Do you know?
+Who's done these studies? Do you know?
 
 [01:37:18] Hank Wesselman:  
 Well, you know, Paul Ray has done a lot of it. He's done a lot of the demographics on the values, the trends, the beliefs of this very interesting population. He calls them the cultural creatives. For me as an evolutionary scientist, the fact that that many people have had these experiences, and the fact that in the workshops and seminars that I do, I can use the drum or the rattle, and I can double-click this program on people's hard drives so that they vision successfully, very much like traditional tribal shamans, on the very first go. You know, there were stories this last weekend. For example, I was working with Gregg Braden and Barbara Marx Hubbard. Oh, yeah. We did a day of co-creation together.

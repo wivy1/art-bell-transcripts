@@ -56,7 +56,7 @@ I was there from about August of 1966 until June of 1969.
 Okay, so you were there about three years, right? What did you do there? What's at Malmstrom?
 
 [00:02:32] Robert Salas:  
-Well, Malmstrom has strategic missiles. They they're responsible. Well, they did at that time. I'm just not sure what.
+Well, Malmstrom has strategic missiles. They're responsible. Well, they did at that time. I'm just not sure what.
 
 [00:02:43] Art Bell:  
 Okay, well, forget what's there now. Let's talk about what was there then.

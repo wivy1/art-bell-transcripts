@@ -540,7 +540,7 @@ So let's see, this is 1996.
 I was born in 1945.
 
 [00:36:51] Caller 6 (Gale):  
-God. Okay. So really, I I'm a nurse. I deal with patients. So you look younger than you are. So you haven't seen much of that desert sun.
+God. Okay. So really, I'm a nurse. I deal with patients. So you look younger than you are. So you haven't seen much of that desert sun.
 
 [00:37:04] Art Bell:  
 Well, that's what it is, and I attribute it to that. I stay out of the sun. Thank you, Gail. I don't know if that's it or it's just genetic or what it is. I do perhaps to some look younger than I really am. Maybe I'm lying. Maybe I'm really forty-two. There's no way you can know for sure, is there? East of the Rockies, you're on the air. Hi.

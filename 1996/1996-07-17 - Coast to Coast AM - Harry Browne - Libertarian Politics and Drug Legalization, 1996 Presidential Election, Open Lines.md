@@ -1296,7 +1296,7 @@ Right, I agree with you 100%. It the resources will always be limited, and to ha
 Kavorky?
 
 [02:47:44] Harry Browne:  
-I think people ought to have the right to decide when they want to take their own lives, and if they're incapable of doing that and in great pain, and somebody offers to help them, then then so be it. Obviously, there is a danger that a doctor might go over the line, but there's a danger that a doctor might perform a slip shot operation on you and kill you in the process. That's a that's a danger that will exist under any circumstances.
+I think people ought to have the right to decide when they want to take their own lives, and if they're incapable of doing that and in great pain, and somebody offers to help them, then then so be it. Obviously, there is a danger that a doctor might go over the line, but there's a danger that a doctor might perform a slip shot operation on you and kill you in the process. That's a danger that will exist under any circumstances.
 
 [02:48:13] Art Bell:  
 I agree. I do agree. I really do. And I'm probably more of a libertarian, Harry, than I am a Republican. But I'm a well, you

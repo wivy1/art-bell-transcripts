@@ -1700,7 +1700,7 @@ Nevertheless, she's getting older.
 Yes.
 
 [02:01:32] Art Bell:  
-And you, I, I'm sure you don't think that at any point she's going to want. Do you think she's going to extend her excessive compulsive disorder to want to write her own story and maybe tell everybody how she got to be the way she was? Or as you said, will she at the very to the very last moment say it was all a conspiracy and all a lie? Will she ever tell her story?
+And you, I'm sure you don't think that at any point she's going to want. Do you think she's going to extend her excessive compulsive disorder to want to write her own story and maybe tell everybody how she got to be the way she was? Or as you said, will she at the very to the very last moment say it was all a conspiracy and all a lie? Will she ever tell her story?
 
 [02:02:00] Kent Walker:  
 I wish she would. I'd be the first person to buy that book.

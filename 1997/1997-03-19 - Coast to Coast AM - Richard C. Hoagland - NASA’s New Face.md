@@ -2585,7 +2585,7 @@ The talk station AM 1500 KSTP.
 All right, back now to Richard C. Hoagland. Richard, you've given these people enough to think about for a hundred years.
 
 [03:10:13] Richard C. Hoagland:  
-No, we're not done yet. There, there's something now that you have to do.
+No, we're not done yet. There's something now that you have to do.
 
 [03:10:17] Art Bell:  
 All right.

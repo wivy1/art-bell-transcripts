@@ -155,7 +155,7 @@ I returned to the church very quickly in 1983 after after this dream I had, and 
 Why? All right, yeah. Let's talk about that a little. Oh, an evil face. So your dream? Yeah. Tell us about your dream. I guess we ought to understand what it is that made you turn this corner so dramatically.
 
 [00:14:58] Michael H. Brown:  
-Well, again, this is a part of really a series of events that occurred over several months. But one night, I was coming back from socializing down in the- actually, in the lower East Village of Manhattan, and it's Friday night, single at the time, and I came home. Again, it was it was fast lane stuff, you know. And again, it was right at the- towards the end of this mafia book I was writing.
+Well, again, this is a part of really a series of events that occurred over several months. But one night, I was coming back from socializing down in the- actually, in the lower East Village of Manhattan, and it's Friday night, single at the time, and I came home. Again, it was fast lane stuff, you know. And again, it was right at the- towards the end of this mafia book I was writing.
 
 [00:15:23] Art Bell:  
 Drugs?

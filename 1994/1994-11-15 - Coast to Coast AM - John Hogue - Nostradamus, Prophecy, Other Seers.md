@@ -301,7 +301,7 @@ Another way is through mystical practices like meditation or the practice of mag
 I wonder how many prophets through history, John, who have had these visions involuntarily instead of being accepted by society, have ended up in loony bins.
 
 [00:32:25] John Hogue:  
-Oh, many, many, many. It's a- it's a funny similarity. I once had a mystic in India tell me that the difference on the surface between a madman and an enlightened master is on the surface not- doesn't look very different because they both look like they're out of their mind.
+Oh, many, many, many. It's a funny similarity. I once had a mystic in India tell me that the difference on the surface between a madman and an enlightened master is on the surface not- doesn't look very different because they both look like they're out of their mind.
 
 [00:32:44] Art Bell:  
 Mm-hmm.
@@ -1184,7 +1184,7 @@ Yes,
 [01:55:10] John Hogue:  
 You embrace the world as one divine thing of either lower energies or higher energies in the play of the divine. So that's the Hermetic point of view. So before and after Mars rules. In fact, that was even something David McCallum said so well in his Shakespearean style in Ancient Prophecies Part One: "Mars rules."
 
-You know, well, and what they didn't do in the show is - which is one of the few criticisms I have of the show - is that they don't they don't really spend enough time giving you both sides of the prophetic angle.
+You know, well, and what they didn't do in the show is - which is one of the few criticisms I have of the show - is that they don't really spend enough time giving you both sides of the prophetic angle.
 
 I will predict for you. Excuse me. I will predict for you that the - that will probably - this doomsday theme of Friday's show will probably be much doomier and gloomier than I would like them to portray. I keep, hopefully, as we do more and more of these shows, they'll run out of dark things to say and give me a chance to talk about all the alternatives.
 

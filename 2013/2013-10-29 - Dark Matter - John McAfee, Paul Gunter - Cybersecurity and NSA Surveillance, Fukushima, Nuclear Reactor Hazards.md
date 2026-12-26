@@ -1546,7 +1546,7 @@ Well, certainly. I mean, we kind of covered this earlier. I don't know if you he
 Absolutely. And you know, you can buy a Geiger counter starting at around $250 that could register radioactivity in rainwater. I think that you know we see activists all over the country that are taking, you know, these relatively affordable Geiger counters, and we've seen spikes in rainwater, for example, radiation spikes in rainwater in Oregon and Washington that are measured that are being measured with Geiger counters.
 
 [03:19:05] Art Bell:  
-Okay, here's a question for you, Paul. I've got a Geiger counter, by the way. Here, here's a question: If the worst happens at Fukushima, and we get these burning rods in the air, and we know where that air eventually is going to come, what kind of effect could we expect here on the West Coast?
+Okay, here's a question for you, Paul. I've got a Geiger counter, by the way. Here's a question: If the worst happens at Fukushima, and we get these burning rods in the air, and we know where that air eventually is going to come, what kind of effect could we expect here on the West Coast?
 
 [03:19:29] Paul Gunter:  
 I again, you know, I'm not a seer, but you know, it's very possible that radioactive fallout. We've seen radioactive fallout already from the Fukushima event. It was.

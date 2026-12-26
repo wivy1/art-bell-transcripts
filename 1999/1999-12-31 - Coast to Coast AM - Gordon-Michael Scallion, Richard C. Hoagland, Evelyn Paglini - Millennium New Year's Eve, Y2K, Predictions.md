@@ -494,7 +494,7 @@ Exactly. Yeah, and in the Great Pyramid, they left that there as a marker to let
 But generally triggered by or precipitated by the sun.
 
 [01:08:42] Gordon-Michael Scallion:  
-That is my belief. There is there is currently no scientific evidence to support that. The only thing that we know scientifically is that when the magnetic field begin the Earth magnetic field begins to collapse.
+That is my belief. There is currently no scientific evidence to support that. The only thing that we know scientifically is that when the magnetic field begin the Earth magnetic field begins to collapse.
 
 [01:08:59] Art Bell:  
 Right.
@@ -2397,7 +2397,7 @@ We'll just put down power problems.
 Okay.
 
 [03:32:18] Art Bell:  
-All right. Thank you. Thank you very much for the call. Take care, Columbus. But it's not Y2K related. Yeah, it occurred at twelve o' two, but it's not Y2K related. Now, here is something that I do wonder: how much are we really hearing about? How much are we really hearing about? Do I imagine that our media might hold back from us? No, not our media. They wouldn't do that, would they? Sure, they would. You bet they would. I don't know that they're doing that. I mean, it's been it's been pretty good up until now. But anybody out there who thinks that the Y2K problematic time is over because we've raced around the world without serious problems so far, you're wrong. When the world goes back to work again, we're going to get another little bit of a jolt, and we're going to find out a whole lot more. We'll see. There's somebody on CNN with a Hollywood sign. At least it's still lit up for now. West of the Rockies, you're on the air. Hello.
+All right. Thank you. Thank you very much for the call. Take care, Columbus. But it's not Y2K related. Yeah, it occurred at twelve o' two, but it's not Y2K related. Now, here is something that I do wonder: how much are we really hearing about? How much are we really hearing about? Do I imagine that our media might hold back from us? No, not our media. They wouldn't do that, would they? Sure, they would. You bet they would. I don't know that they're doing that. I mean, it's been pretty good up until now. But anybody out there who thinks that the Y2K problematic time is over because we've raced around the world without serious problems so far, you're wrong. When the world goes back to work again, we're going to get another little bit of a jolt, and we're going to find out a whole lot more. We'll see. There's somebody on CNN with a Hollywood sign. At least it's still lit up for now. West of the Rockies, you're on the air. Hello.
 
 [03:33:34] Caller 15 (Brother Billy):  
 Is this Art?
@@ -3446,7 +3446,7 @@ I didn't call you. You called me.
 Gosh, that's weird. I just thought you wanted to talk to me. Well, anyhow, I bet you'd like to report on the Santa Fe Railroad, railroad, wouldn't you?
 
 [04:17:59] Art Bell:  
-What What's going on with the Santa Fe?
+What's going on with the Santa Fe?
 
 [04:18:01] Caller 27:  
 Well, I'm in Wellington, Kansas, about a half mile from the very main line of the Santa Fe Railroad.

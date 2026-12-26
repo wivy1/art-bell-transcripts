@@ -2186,7 +2186,7 @@ Yeah, and you see these things. You see them on a daily basis. That's scary, con
 Very long.
 
 [02:03:00] Gabriel:  
-Yeah, yeah, they are. That's a- that's a very scary thing to undertake.
+Yeah, yeah, they are. That's a very scary thing to undertake.
 
 [02:03:04] Art Bell:  
 Now, how would you compare us to the Israelis?

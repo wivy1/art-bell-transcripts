@@ -4507,7 +4507,7 @@ Some days.
 I'm talking about people who are really depressed and they're turning towards drugs to find the answer.
 
 [02:59:37] Caller 64 (Chris):  
-You know, because there there's so much missing from their lives.
+You know, because there's so much missing from their lives.
 
 [02:59:42] Art Bell:  
 We grow mostly artichokes here. I love artichokes.
@@ -5011,7 +5011,7 @@ Hi, Pat.
 I have two really great things to tell you about. And first, I want to tell your listeners, please stop asking Art how he's feeling, how's he doing. He's feeling fine, and just say hi, nice to talk with you, a hundred times a night, please.
 
 [03:13:09] Art Bell:  
-I know. People can't help it though. It's a, it's a reaction kind of thing.
+I know. People can't help it though. It's a reaction kind of thing.
 
 [03:13:14] Caller 70 (Pat):  
 I know. Maybe we can try and retrain a little bit. First thing I got for you, I sent you a fax about a scientist that had a lab technician make a mistake and misinterpreted a B, letter B, for the letter D, and put a an element in a particular concoction they were making, and by accident they come up with a compound that has magnetism about 125% more than what we've ever been able to make.

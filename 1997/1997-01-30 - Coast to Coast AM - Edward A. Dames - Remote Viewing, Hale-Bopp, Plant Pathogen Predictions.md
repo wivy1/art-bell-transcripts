@@ -359,7 +359,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. 
 It is and I'm Art Bell. My guest is Psi Tech's Major Ed Dames, and in a moment, Ed Dames on Courtney Brown. Right, back now to Psi Tech's Major Ed Dames. I understand that in the remote viewing community, everybody follows what's going on very carefully, and I'm sure that Ed has followed what has gone on with Courtney Brown, and I know that all of you have. So, obviously, Ed, we would like to get your take on the whole Courtney Brown affair.
 
 [00:42:24] Ed Dames:  
-I can give you my take on that. I'm not going to take the kid gloves off, but I will give you my take. I do have to let the cat out of the bag, however, on something that's important, and I'll have more to say about it. It is it is a series, a home study course that my company has put together for the public, it took us 13 years to come up with a breakthrough to be able to teach this using videotapes, and we have now we have that available now.
+I can give you my take on that. I'm not going to take the kid gloves off, but I will give you my take. I do have to let the cat out of the bag, however, on something that's important, and I'll have more to say about it. It is a series, a home study course that my company has put together for the public, it took us 13 years to come up with a breakthrough to be able to teach this using videotapes, and we have now we have that available now.
 
 [00:42:58] Art Bell:  
 That's not the cat out of the bag. That's an explosion.

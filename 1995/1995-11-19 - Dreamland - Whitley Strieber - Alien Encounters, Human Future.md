@@ -130,7 +130,7 @@ My problem is this: the people who were who were there are still mostly a lot of
 In other words, Whitley, how many of them do you think reasonably for this to have occurred would have knowingly had to have passed on the disinformation?
 
 [00:11:33] Whitley Strieber:  
-A significant number. I mean, way up the line. Because if you look at the structure of the CIA, it is designed to filter out disinformation like that. There's lots of safeguards, and they were all being bypassed. And Angleton was eventually retired in disgrace, and everyone said he was paranoid for looking for a mole. And I just I think that the CIA is a major, major problem at this time because I think that because we can't trust it. Remember, the KGB stayed intact. It was it was rocked around a bit at the changeover, but it's basically still an intact organization. Therefore, why aren't those lines of communication between KGB and CIA still functioning? There's a big article in Parade magazine about how Deutch is going to change things around at the CIA. But I think there's probably got to be a very, very major housecleaning in that agency before we can even tell what's going on in the Soviet Union for sure. I have a feeling that the administrations, U.S. administrations, have been basically flying blind on the Soviet Union and the Russian government for years.
+A significant number. I mean, way up the line. Because if you look at the structure of the CIA, it is designed to filter out disinformation like that. There's lots of safeguards, and they were all being bypassed. And Angleton was eventually retired in disgrace, and everyone said he was paranoid for looking for a mole. And I just I think that the CIA is a major, major problem at this time because I think that because we can't trust it. Remember, the KGB stayed intact. It was rocked around a bit at the changeover, but it's basically still an intact organization. Therefore, why aren't those lines of communication between KGB and CIA still functioning? There's a big article in Parade magazine about how Deutch is going to change things around at the CIA. But I think there's probably got to be a very, very major housecleaning in that agency before we can even tell what's going on in the Soviet Union for sure. I have a feeling that the administrations, U.S. administrations, have been basically flying blind on the Soviet Union and the Russian government for years.
 
 [00:12:42] Art Bell:  
 Let me probe. Let me probe a little on what you might know was passed. Do you? Do you have any idea regarding the importance of the information that was passed?
@@ -148,7 +148,7 @@ Well, there was quite a long article in the New York Times two weeks ago. I can'
 What do you know of the nature of the information? Do you actually know what kind of stuff?
 
 [00:13:23] Whitley Strieber:  
-Oh, they were vague or more vague about that, because they would have to be. But primarily, what was passed was a lot of information that created a false picture of the Soviet Union as a healthy, functioning, economic, political, and military organism, when in fact it was it was collapsing.
+Oh, they were vague or more vague about that, because they would have to be. But primarily, what was passed was a lot of information that created a false picture of the Soviet Union as a healthy, functioning, economic, political, and military organism, when in fact it was collapsing.
 
 [00:13:46] Art Bell:  
 All right.

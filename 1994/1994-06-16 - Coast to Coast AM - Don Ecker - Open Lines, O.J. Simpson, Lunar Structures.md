@@ -4166,7 +4166,7 @@ No, I'm just saying, if the evidence is correct, if he did wait outside with a k
 All I'm saying is that if it was a premeditated crime, Charlie, it was the poorest planned premeditated crime I've ever seen my whole life. There's evidence and witnesses everywhere.
 
 [03:19:54] Caller 48 (Charlie):  
-Oh, no question about that. But if you get a- if you get- if you get the knife and get the ski mask and get whatever, that's premeditated all day long, and it should- it should carry the death penalty, but it won't because it's political.
+Oh, no question about that. But if you get a- if you get- if you get the knife and get the ski mask and get whatever, that's premeditated all day long, and it should carry the death penalty, but it won't because it's political.
 
 Last, let me say, on Jimmy Carter, there's no question. Out of all the former presidents, I believe that Jimmy Carter is the most respected around the world.
 

@@ -1283,7 +1283,7 @@ No, no, absolutely not, and we will have to be careful. But if we're talking abo
 Yeah, everybody begins to blame it on everything, right?
 
 [01:43:09] Rodney Barker:  
-Yeah, that's a that's a danger. In fact, I was just in Jacksonville, and by the way, I'm being interviewed by Jacksonville radio tomorrow morning at about six thirty. But no, don't worry about the rabies. This and this organism have no connection whatsoever.
+Yeah, that's a danger. In fact, I was just in Jacksonville, and by the way, I'm being interviewed by Jacksonville radio tomorrow morning at about six thirty. But no, don't worry about the rabies. This and this organism have no connection whatsoever.
 
 [01:43:22] Art Bell:  
 All right, east of the Rockies, you're on the air with Rodney Barker. Hi.

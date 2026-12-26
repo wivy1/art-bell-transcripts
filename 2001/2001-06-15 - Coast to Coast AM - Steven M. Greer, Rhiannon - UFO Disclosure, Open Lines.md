@@ -2708,7 +2708,7 @@ You wanted to know what could be so important that the government should want to
 Profound, something profound enough so you would go, oh, of course they're not telling us.
 
 [03:14:21] Caller 30 (Margaret):  
-Okay, well, number one, I, I've never suspected the government of being intelligent, so I don't think that's what's going on.
+Okay, well, number one, I've never suspected the government of being intelligent, so I don't think that's what's going on.
 
 [03:14:31] Art Bell:  
 As I said at the beginning of the program, remember, Earth is going to be moved by the lowest bidder.

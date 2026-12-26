@@ -1335,7 +1335,7 @@ Morning.
 Good morning.
 
 [01:41:23] Caller 23 (Joyce Button):  
-This is this is Joyce Button from Toppenish, Washington.
+This is Joyce Button from Toppenish, Washington.
 
 [01:41:27] Art Bell:  
 Hi, Joyce.
@@ -1610,7 +1610,7 @@ Wow,
 I just really believe, and you know, just sitting here recalling it, I get the shakes like I did that night, and I just really believe that she had came back not wanting people sitting there getting drunk.
 
 [02:04:24] Art Bell:  
-I'm kind of curious about something. How has this affected your spiritual life since that time, what what's your belief system like? I mean, are you now absolutely convinced that there is another life?
+I'm kind of curious about something. How has this affected your spiritual life since that time, what's your belief system like? I mean, are you now absolutely convinced that there is another life?
 
 [02:04:40] Caller 27:  
 Oh yes, I've been convinced. When I was a child, my parents owned a mobile home, and they had always told us that this mobile home was haunted, and have always told this story. And we always thought they were kidding with us, trying to scare us and whatnot. And until this happened, I really didn't believe it. And you know, I still get the shakes. I'm sitting here shaking now, thinking about it.

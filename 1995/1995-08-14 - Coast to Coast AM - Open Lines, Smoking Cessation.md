@@ -411,7 +411,7 @@ Did you know what you were doing?
 Didn't you ever blow cans into the air with firecrackers? Oh yeah, yeah. Well, imagine what a, you know, like a 5-gallon paint can, say, and one stick of dynamite.
 
 [00:37:22] Art Bell:  
-Put that sucker into orbit. Yes, it would. Thank you very much for the call. Yeah, it'd be fun to fool with dynamite, but they don't- they don't let us do that. Too bad you can't go down to the local store and just get some fun dynamite. Can't do that anymore. Terrorists have ruined the whole thing. Something that had really put a cherry bomb to shame. There was a day earlier in this country when we were not so, quote, "civilized," end quote, when you could go out and have fun with explosives. Does anybody talk about that anymore? No. Is it even in to talk about it anymore? No. Do I care? No.
+Put that sucker into orbit. Yes, it would. Thank you very much for the call. Yeah, it'd be fun to fool with dynamite, but they don't let us do that. Too bad you can't go down to the local store and just get some fun dynamite. Can't do that anymore. Terrorists have ruined the whole thing. Something that had really put a cherry bomb to shame. There was a day earlier in this country when we were not so, quote, "civilized," end quote, when you could go out and have fun with explosives. Does anybody talk about that anymore? No. Is it even in to talk about it anymore? No. Do I care? No.
 
 I would think getting out there with a lot of dynamite, several sticks, and doing some different stuff and just playing around, having fun, be a blast. Sorry, unintended metaphor there. Be a lot of fun. I know a lot of people think that sounds nuts, but I mean, you know, just sort of blowing some minor stuff up- that'd be fun.
 

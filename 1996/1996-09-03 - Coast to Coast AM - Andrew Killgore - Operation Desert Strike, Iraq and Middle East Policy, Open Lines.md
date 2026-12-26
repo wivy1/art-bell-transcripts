@@ -1016,7 +1016,7 @@ Yeah.
 I sort of feel that it would, you know, carry through with the president having his political reasons because I think the possibility of maybe cleaning up the embarrassment of like two missiles missing from, you know, the flight 800. I think that would kind of, you know, erase all the bad publicity around that. At least that's sort of what I feel.
 
 [01:33:49] Art Bell:  
-Well, I have not heard one public utterance that would a affirm that it was a missile or even an act a bomb or a missile. They haven't made that determination. Number two, they're not even close to naming who might be responsible. And number three, they they've not said publicly that it has a thing to do with flight 800. Not a thing.
+Well, I have not heard one public utterance that would a affirm that it was a missile or even an act a bomb or a missile. They haven't made that determination. Number two, they're not even close to naming who might be responsible. And number three, they've not said publicly that it has a thing to do with flight 800. Not a thing.
 
 [01:34:11] Caller 8:  
 Oh yes, I know that, sir. But the point that I'm trying to make is that like prior shows that I have listened to here recently since I tuned in your station, you did point out that there was like two missing missiles. And

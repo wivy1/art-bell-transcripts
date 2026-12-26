@@ -1106,7 +1106,7 @@ And I agree with Sue. I saw the three lights on the front, and then the one on e
 Well, either one of you, Sue or Monica, did you see what you would call seams?
 
 [01:09:00] Sue Watson:  
-Well, seams being the outline of a vehicle from the back. It was totally lit up. Not in those big, huge lights you've seen on the news, but it - I'm telling you - it was totally lit up all the way around that boomerang shape, all the way to the back, everywhere. And it was - it was like this structure, and that's why the boys were waving. They almost thought there must be someone that can see us because you could see the vehicle, and it was just - I don't know what we were seeing, but we were definitely seeing lights all the way around. Not those big spotlights in the front, but I mean there were lights all the way even on the back. And because you couldn't see past the sky past it, you had to assume it was solid.
+Well, seams being the outline of a vehicle from the back. It was totally lit up. Not in those big, huge lights you've seen on the news, but it - I'm telling you - it was totally lit up all the way around that boomerang shape, all the way to the back, everywhere. And it was like this structure, and that's why the boys were waving. They almost thought there must be someone that can see us because you could see the vehicle, and it was just - I don't know what we were seeing, but we were definitely seeing lights all the way around. Not those big spotlights in the front, but I mean there were lights all the way even on the back. And because you couldn't see past the sky past it, you had to assume it was solid.
 
 [01:09:45] Art Bell:  
 Right. Well, Stacey though saw seams. I mean that's pretty indicting, Stacey. What, Stacey? What was your impression of what you were seeing? I mean, to be driving under something this size, and you know, you knew because of how quickly you were driving the scale of what you were seeing. How did that settle in on you? What did you think you were seeing?
@@ -2070,7 +2070,7 @@ You got it.
 Ah ha! How cool!
 
 [02:30:16] Peter Davenport:  
-The basements have always been my favorite room in any house I've ever lived in. They're cooler. I like the smell of concrete. This is this is one of the wildest things I've ever done in my life. But it's a project art that I've been working on actively for four years, and it finally came to fruition after a great deal of frustration.
+The basements have always been my favorite room in any house I've ever lived in. They're cooler. I like the smell of concrete. This is one of the wildest things I've ever done in my life. But it's a project art that I've been working on actively for four years, and it finally came to fruition after a great deal of frustration.
 
 [02:30:40] Art Bell:  
 So your secret dream then was to own a missile silo.

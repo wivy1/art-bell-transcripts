@@ -1927,7 +1927,7 @@ Somehow, I would have been happier had they not found a thing.
 Well, they had a lead shield. It was down about four feet. They had to get that out, and then they went on down six feet where they found this casket, and they did show the two handles, but the rest of it had fallen in on top of itself.
 
 [01:52:31] Art Bell:  
-Well, they need, they need Geraldo Rivera there to open it all up. Thank you very much for the call. You remember that? When, when Geraldo opened up that, whatever it was, secret something or another, and there was a whole bunch of absolutely nothing in there.
+Well, they need Geraldo Rivera there to open it all up. Thank you very much for the call. You remember that? When, when Geraldo opened up that, whatever it was, secret something or another, and there was a whole bunch of absolutely nothing in there.
 
 West of the Rockies, you're on the air.
 

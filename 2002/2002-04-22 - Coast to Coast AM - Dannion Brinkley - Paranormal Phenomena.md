@@ -1695,7 +1695,7 @@ Once you're back in that body, but what I could feel was everybody feeling me, t
 Yes.
 
 [01:49:15] Dannion Brinkley:  
-People feeling the loss of me, Tommy and Mom and Daddy and all the friends and the people who had heard about it and their feeling of loss. And it began to what thicken me. It it took the it like being constricted and then I'm back in that body and I'm not breathing, but I'm in it, and I can feel that it's cold or you know it's not it's not rigid, but it's something that I don't want to be bothered with trying to make moves. I just didn't want to. And then a breath came into my lungs like that, and I'm back and I'm on fire and I'm burning and I hurt so bad. And I, the next couple two or three days, all I could do was hold on. That's all I could do.
+People feeling the loss of me, Tommy and Mom and Daddy and all the friends and the people who had heard about it and their feeling of loss. And it began to what thicken me. It it took the it like being constricted and then I'm back in that body and I'm not breathing, but I'm in it, and I can feel that it's cold or you know it's not rigid, but it's something that I don't want to be bothered with trying to make moves. I just didn't want to. And then a breath came into my lungs like that, and I'm back and I'm on fire and I'm burning and I hurt so bad. And I, the next couple two or three days, all I could do was hold on. That's all I could do.
 
 [01:50:05] Art Bell:  
 And from that point until you were, I don't know, at least ambulatory, was how long?
@@ -2922,7 +2922,7 @@ It exists. Listen.
 All right.
 
 [03:11:03] Dannion Brinkley:  
-It's in as Art unfolds forbidden archaeology, the kind of stuff that Art and I always work on. You know, if it's true, what shall we do? Is like something we're working on. There are things that he's learned, but I I've learned them too. As people let me know stuff,
+It's in as Art unfolds forbidden archaeology, the kind of stuff that Art and I always work on. You know, if it's true, what shall we do? Is like something we're working on. There are things that he's learned, but I've learned them too. As people let me know stuff,
 
 [03:11:18] Caller 18 (Cayman):  
 Yeah,

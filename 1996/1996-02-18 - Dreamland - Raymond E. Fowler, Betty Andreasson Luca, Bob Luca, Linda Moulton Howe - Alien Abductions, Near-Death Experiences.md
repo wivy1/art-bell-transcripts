@@ -465,7 +465,7 @@ Right? Right, and we resonate at eight hertz, and these extremely low frequencie
 Well, I you would think that as we get closer to Project HAARP, cranking up the really big power, or other conditions worsen, the incidents of rings or messages from those people that talk to you would increase. In other words, they would become increasingly concerned as we keep going in the wrong direction.
 
 [01:02:57] Bob Luca:  
-That's right. I think that has been happening by the number of new people that you see entering the phenomena that are finally coming forth and telling their stories that are that are well documented by credible people. I think you are seeing more and more of that.
+That's right. I think that has been happening by the number of new people that you see entering the phenomena that are finally coming forth and telling their stories that are well documented by credible people. I think you are seeing more and more of that.
 
 [01:03:13] Art Bell:  
 Do people tend to come to you with their stories?

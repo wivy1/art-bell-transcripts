@@ -760,7 +760,7 @@ Yeah.
 So good for her.
 
 [01:18:41] Art Bell:  
-Now, what what's going to happen to these people long term. These people who are either found to have leaked something or written memos or whatever, long term. Short term, nothing's going to happen. Had too much press. Nothing could happen to them. Long term, what's going to happen to their careers?
+Now, what's going to happen to these people long term. These people who are either found to have leaked something or written memos or whatever, long term. Short term, nothing's going to happen. Had too much press. Nothing could happen to them. Long term, what's going to happen to their careers?
 
 [01:19:00] Candice DeLong:  
 Well, I think Coleen Rowley's okay. I mean, we have Director Mueller testifying to Congress. Nothing was going to happen to this woman. Negative. And probably the same for Kenneth Williams. There's two camps of how in the Bureau about how people view what happened. The agents, for the most part, were very proud and very, very. It's about time. Response, and a lot of the managers were became very worried. My gosh, is this the beginning of the floodgates of hell being open? I better watch myself. Because it all came down on management.
