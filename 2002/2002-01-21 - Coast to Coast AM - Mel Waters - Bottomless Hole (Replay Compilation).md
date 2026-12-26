@@ -3003,7 +3003,13 @@ Yeah, the jaw of a whale bone, and it's like embedded in the tree.
 Are you telling me the truth?
 
 [02:05:02] Mel Waters:  
-Yeah, you can go to. In fact, I you know I was familiar with because I used to walk the neighborhoods there and see it. You could see the tree, but you could actually go to the Yakima Herald newspaper. Yeah. You could see a picture of it.
+Yeah, you can go to. In fact, I you know I was familiar with because I used to walk the neighborhoods there and see it. You could see the tree, but you could actually go to the Yakima Herald newspaper.
+
+[02:05:15] Art Bell:  
+Yeah.
+
+[02:05:15] Mel Waters:  
+You could see a picture of it.
 
 [02:05:17] Art Bell:  
 How? Look, that's Central Washington.
@@ -3057,10 +3063,10 @@ Oh no, no, no, and you know we were kind of we're kind of oh, what I always say 
 So after years and years, you finally got, and I understand, incredibly curious about how deep this damn thing really was.
 
 [02:06:55] Mel Waters:  
-It was just one of those moments that you know all of a sudden you say good grief, you know I got to get to the bottom of this right, so to speak. Unintended.
+It was just one of those moments that you know all of a sudden you say good grief, you know I got to get to the bottom of this right, so to speak.
 
 [02:07:05] Art Bell:  
-Yeah.
+Pun intended. Yeah.
 
 [02:07:05] Mel Waters:  
 And so I used to when I lived in California, I used to do a lot of shark fishing, and so I had some of those big old you know reel type fishing poles, and so you know the first thing I did was empty. Oh, it must have been about oh it could have been about 1,200 yards of fishing line down there because this.
@@ -3291,7 +3297,13 @@ But 80,000 and no stop.
 Yeah, it hadn't stopped at that point.
 
 [02:18:28] Art Bell:  
-Well, you know, I had anything ever come out of that hole?
+Well-
+
+[02:18:29] Mel Waters:  
+You know, I-
+
+[02:18:30] Art Bell:  
+Had anything ever come out of that hole?
 
 [02:18:33] Mel Waters:  
 Now, about the related for the only thing that we kind of think came out of is some guy who had a hunting dog that passed away. Dog died. He put the dog in the hole. Put the dog in the hole, and it was the belief of several people that the dog came back from the dead.
@@ -3480,7 +3492,13 @@ Innocently.
 Innocently, that's right, absolutely innocently. And then it was like the next day or a couple of days or how long was it?
 
 [02:25:00] Mel Waters:  
-It was like it was you know I talked the day I sent you the fax and then I you know I sent the fax and I believe you read the fax that evening and then I went out to the property just to think oh good grief I'm gonna have a bunch of people down there you know Yep. And so I went out there and then I came back home. I was living I wasn't living at the property there because well our dwelling unit there got caved in from the snowstorm there you know some of these little tin shacks here don't hold up too when you got 2 feet of snow on top. So we moved. You know, I'd rented an apartment in Ellensburg, and so you know I went back to the apartment that night, and that's when I talked to you. I don't remember.
+It was like it was you know I talked the day I sent you the fax and then I you know I sent the fax and I believe you read the fax that evening and then I went out to the property just to think oh good grief I'm gonna have a bunch of people down there you know.
+
+[02:25:15] Art Bell:  
+Yep.
+
+[02:25:16] Mel Waters:  
+And so I went out there and then I came back home. I was living I wasn't living at the property there because well our dwelling unit there got caved in from the snowstorm there you know some of these little tin shacks here don't hold up too when you got 2 feet of snow on top. So we moved. You know, I'd rented an apartment in Ellensburg, and so you know I went back to the apartment that night, and that's when I talked to you. I don't remember.
 
 [02:25:42] Art Bell:  
 All right, and then it was a day or two or whatever. You went back. You went back to the property.
@@ -3579,13 +3597,25 @@ Mel, did they have sidearms? Did they have?
 They all had weapons. Everyone there had weapons.
 
 [02:28:59] Art Bell:  
-As well as like semi-automatic weapons or automatic. Exactly.
+As well as like semi-automatic weapons or automatic weapons?
+
+[02:29:02] Mel Waters:  
+Exactly.
+
+[02:29:03] Art Bell:  
+Really?
 
 [02:29:03] Mel Waters:  
 From what I could tell, these were. They also had fully automatic weapons.
 
 [02:29:07] Art Bell:  
-Fully automatic weapons. Yes. Well, that's really intimidating. I've been in countries where I've encountered people with fully automatic weapons who frowned at me and I didn't like it.
+Fully automatic weapons.
+
+[02:29:08] Mel Waters:  
+Yes.
+
+[02:29:09] Art Bell:  
+Well, that's really intimidating. I've been in countries where I've encountered people with fully automatic weapons who frowned at me and I didn't like it.
 
 [02:29:17] Mel Waters:  
 You went to Israel. You got used to seeing people everywhere you go.
@@ -3606,7 +3636,13 @@ Once again, Mel from Mel's Hole fame, and Mel, somebody just sent me really inte
 Okay.
 
 [02:30:00] Art Bell:  
-Somebody named Scarlet. It says, "How far is Mel's Hole from the place where Doctor Reed has had his encounter with the alien?" I want you know, and that never hit me until I just got this fax. They are similar areas, I think.
+Somebody named Scarlet. It says, "How far is Mel's Hole from the place where Doctor Reed has had his encounter with the alien?" I want-
+
+[02:30:10] Mel Waters:  
+Uh-
+
+[02:30:11] Art Bell:  
+You know, and that never hit me until I just got this fax. They are similar areas, I think.
 
 [02:30:18] Mel Waters:  
 Indeed. Also, not far from where my property was. Well, I mean, relatively speaking, is where they found Kennewick Man.
@@ -3684,10 +3720,10 @@ No, no, no. I was set up in Australia. I had, I actually for a good while lived 
 In Perth.
 
 [02:33:14] Mel Waters:  
-Oh, it's wonderful out. I loved Australia.
+Oh, it's wonderful out. I loved Australia. Oh.
 
 [02:33:17] Art Bell:  
-Oh, well, I thought here's Mel gone to Australia. I had no idea you were getting that much money. Set obviously set for life.
+Well, I thought here's Mel gone to Australia. I had no idea you were getting that much money. Set obviously set for life.
 
 [02:33:25] Mel Waters:  
 Oh, oh, I'll tell you, it was great. I built some facilities out there in the near off the outback, basically where I can grow the various plants that I was allowed to bring with me and cultivate them over there, and we also did a fair amount of wombat rescue out there, which was very gratifying and actually.
@@ -3702,7 +3738,7 @@ Yeah, yeah, they're native marsupials out there, kind of a good-sized critter ou
 Well, that's wonderful. But Mel, what the hell happened? In other words, here you were in Australia with all this money, and now you're back here and you've fallen on hard times.
 
 [02:34:24] Mel Waters:  
-Well, you know, I'll tell you, I accept that their offer is good. I was basically you know I was to leave town. I left town. I was actually told to leave my car and wait at the rest stop. One of you know get off the road outside of Ellensburg, and I was taken to the airport and then taken to San Francisco and then taken to Australia. And so I had left the country. I had my two dogs with me, and
+Well, you know, I'll tell you, I accept that their offer is good. I was basically you know I was to leave town. I left town. I was actually told to leave my car and wait at the rest stop. One of you know get off the road outside of Ellensburg, and I was taken to the airport and then taken to San Francisco and then taken to Australia. And so I had left the country. I had my two dogs with me, and we-
 
 [02:34:54] Art Bell:  
 They wanted to be damn sure you were going to Australia.
@@ -4125,7 +4161,31 @@ Well, and still, you're pursuing this, Mel. Now, because I don't want to have to
 Yeah.
 
 [02:49:32] Art Bell:  
-And I don't want to name them on the air because I just want to be careful here. Okay. You want to find, for example, the Mexican fellow who used to throw the tire guy. Why do you want him? What do you? A Catholic priest you're looking for.
+And I don't want to name them on the air-
+
+[02:49:34] Mel Waters:  
+Okay.
+
+[02:49:34] Art Bell:  
+Because I just want to be careful here, but-
+
+[02:49:36] Mel Waters:  
+Okay.
+
+[02:49:36] Art Bell:  
+You want to find, for example, the Mexican fellow who used to throw the-
+
+[02:49:40] Mel Waters:  
+Yeah, the tire guy.
+
+[02:49:41] Art Bell:  
+Why do you want him? What do you-
+
+[02:49:43] Mel Waters:  
+Well-
+
+[02:49:43] Art Bell:  
+A Catholic priest you're looking for.
 
 [02:49:45] Mel Waters:  
 That's right. There's a priest. There's a Hungarian fellow that I need to get in touch with.
@@ -4152,10 +4212,10 @@ Pardon?
 Like what?
 
 [02:50:38] Mel Waters:  
-Well, I'm not. I'm not. Not going to say the names of plants there. No, no, no.
+Well, I'm not. I'm not. Not going to say the names of plants there.
 
-[02:50:42] Art Bell:  
-Properties remarkable.
+[02:50:41] Art Bell:  
+No, no, no. Properties remarkable.
 
 [02:50:43] Mel Waters:  
 Oh, oh, they were used, for instance, during by a certain army doctor for dealing with the great influenza that we had at the turn of the century, the one that killed all those people.
@@ -4260,7 +4320,13 @@ Well, the guy with the tires, I want to get in touch with him because I had give
 Yeah.
 
 [02:56:42] Mel Waters:  
-That I was you know I you know instead of chucking them aside, I would just toss them in these buckets. And occasionally I'd sort through them and see what's going on. But I gave it to him right to put in the back of his car so he can get out of there because he wasn't getting any traction. So you know normally you know out there when you're in that part of the country, you always carry a couple of bags of sand or something in the back of your vehicle for traction. So he has a couple of buckets of rocks and possibly dirt and stuff that I want to get on my hand.
+That I was you know I you know instead of chucking them aside, I would just toss them in these buckets. And occasionally I'd sort through them and see what's going on. But I gave it to him-
+
+[02:56:52] Art Bell:  
+Right.
+
+[02:56:52] Mel Waters:  
+To put in the back of his car so he can get out of there because he wasn't getting any traction. So you know normally you know out there when you're in that part of the country, you always carry a couple of bags of sand or something in the back of your vehicle for traction. So he has a couple of buckets of rocks and possibly dirt and stuff that I want to get on my hand.
 
 [02:57:12] Art Bell:  
 So you think then that anything that came from that area has unusual properties?
@@ -4269,10 +4335,10 @@ So you think then that anything that came from that area has unusual properties?
 I'm beginning to believe that I'm beginning to believe that. And if we reel this story up to Australia, is that I was approached when I was in Australia because I was dealing with some people in the various ministries there, the government things, the ministries of health and different things there, and they were kind of interested in what I was doing. And I was approached at one point to take some of the things that I had brought from the U.S., and we gave them to some people up there. Three men who had like advanced HIV.
 
 [02:57:57] Art Bell:  
-Yeah. I mean,
+Yeah.
 
 [02:57:58] Mel Waters:  
-These guys were in hospice.
+I mean, these guys were in hospice.
 
 [02:58:00] Art Bell:  
 Yeah.
@@ -4287,10 +4353,10 @@ Wow.
 This was stuff that we brought.
 
 [02:58:13] Art Bell:  
-This is some story. And Mel, why did you? I don't understand why you left Australia.
+This is some story. And Mel, why did you? I don't understand why you left Australia. I mean, I-
 
 [02:58:19] Mel Waters:  
-I mean, I oh I just came back here to you know be with my family and you know what family I have here.
+Oh I just came back here to you know be with my family and you know what family I have here.
 
 [02:58:30] Art Bell:  
 Obviously, a big mistake.
@@ -4311,7 +4377,19 @@ I've heard that, Mel.
 I mean, it's gorgeous. More ways than one out there.
 
 [02:59:03] Art Bell:  
-So the money's gone. The postage stamp girls are gone. The teeth are gone.
+So the money's gone.
+
+[02:59:05] Mel Waters:  
+I have no money.
+
+[02:59:05] Art Bell:  
+The postage stamp girls are gone.
+
+[02:59:07] Mel Waters:  
+The postage-
+
+[02:59:07] Art Bell:  
+The teeth are gone.
 
 [02:59:07] Mel Waters:  
 Yes.
@@ -4320,7 +4398,13 @@ Yes.
 Belt buckle's gone.
 
 [02:59:09] Mel Waters:  
-Belt buckle's gone. Gun's gone. I'm trying to get hold of a few people, the Hungarian man. He lived in area, and actually, I have a lot of interest in getting to him. The priest fellow, same thing. He's kind of connected to the Hungarian fellow.
+Belt buckle's gone.
+
+[02:59:10] Art Bell:  
+Gun's gone.
+
+[02:59:11] Mel Waters:  
+I'm trying to get hold of a few people, the Hungarian man. He lived in area, and actually, I have a lot of interest in getting to him. The priest fellow, same thing. He's kind of connected to the Hungarian fellow.
 
 [02:59:32] Art Bell:  
 Mel, you know, I'm going to make a suggestion to you.
@@ -4401,10 +4485,16 @@ Yes.
 Okay. I mean, did you read it to the audience? Or
 
 [03:02:10] Art Bell:  
-Oh no, because there were names in it. I didn't. I didn't want to.
+Oh no.
 
-[03:02:13] Mel Waters:  
-You know. Is there anything in there you wouldn't want me to talk about on the air?
+[03:02:11] Mel Waters:  
+Okay.
+
+[03:02:11] Art Bell:  
+Because there were names in it. I didn't. I didn't want to, you know.
+
+[03:02:15] Mel Waters:  
+Is there anything in there you wouldn't want me to talk about on the air?
 
 [03:02:19] Art Bell:  
 Only the names.
@@ -4431,7 +4521,19 @@ Well, okay, I will say this: you wanted to make contact with anyone who saw Mars
 In February of '97.
 
 [03:03:05] Art Bell:  
-I think it was February 21st of 1997. I got a call from my board op during the break here, and he said February 1st, 1997. Absolutely. And so you think somehow there's some connection to the whole Heaven's Gate thing?
+I think it was February 21st of 1997. I got a call from my board op during the break here-
+
+[03:03:12] Mel Waters:  
+Yes.
+
+[03:03:13] Art Bell:  
+And he said February 1st, 1997.
+
+[03:03:15] Mel Waters:  
+Absolutely.
+
+[03:03:15] Art Bell:  
+And so you think somehow, somehow there's some connection to the whole Heaven's Gate thing?
 
 [03:03:21] Mel Waters:  
 I do believe, and that happened that occurred as you recall about a month after my appearance.
@@ -4479,7 +4581,19 @@ At home?
 No, I don't. I don't have a domain name for.
 
 [03:04:08] Art Bell:  
-So that's M-E-L-W-A-T-E-R-S, at home, H-O-M-E dot com.
+So that's M-E-L-W-A-T-E-R-S-
+
+[03:04:14] Mel Waters:  
+At-
+
+[03:04:14] Art Bell:  
+At home, H-O-M-E.
+
+[03:04:16] Mel Waters:  
+Uh-huh.
+
+[03:04:17] Art Bell:  
+Dot com.
 
 [03:04:17] Mel Waters:  
 Dot com.

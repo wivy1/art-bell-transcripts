@@ -645,19 +645,25 @@ And as we'd come around, like I said, when lights first hit it, we thought that 
 All right. So, at first, it was crouched down on all fours.
 
 [00:50:30] Caller 11 (Bugs):  
-I wouldn't, I wouldn't say it was on all fours. Or
+I wouldn't, I wouldn't say it was on all fours.
 
 [00:50:33] Art Bell:  
-You mean kind of crouched down like you kneeling or something? All right, I've got you. I've got you. And so then, as you got closer, it reared up. It, it got up.
+Or you mean kind of crouched down like you-
+
+[00:50:35] Caller 11 (Bugs):  
+Kneeling or something to that extent.
+
+[00:50:36] Art Bell:  
+All right, I've got you. I've got you. Mm-hmm. And so then, as you got closer, it reared up. It, it got up.
 
 [00:50:42] Caller 11 (Bugs):  
 Right. And
 
 [00:50:44] Art Bell:  
-How much detail could you make out of this thing? Oh,
+How much detail could you make out of this thing?
 
 [00:50:47] Caller 11 (Bugs):  
-At the point when we throw the scopes on it, we could tell what it was.
+Oh, at the point when we throwed the scopes on it, we could tell what it was.
 
 [00:50:52] Art Bell:  
 Ah.
@@ -822,10 +828,10 @@ Best, best you can.
 The it had a nose similar to a human's nose, but the mouth similar to an ape. The eyes, half half human, half ape looking. It had a large, protruding type forehead.
 
 [00:58:23] Art Bell:  
-Whereas
+Mm-hmm.
 
 [00:58:25] Caller 11 (Bugs):  
-Ours, you know, kind of comes almost down on your eyes. This one hung probably half an inch or so out, more so than than ours would.
+Whereas ours, you know, kind of comes almost down on your eyes. This one hung probably half an inch or so out, more so than than ours would.
 
 [00:58:34] Art Bell:  
 Did it have a neck?
@@ -879,7 +885,7 @@ Back now to somebody identified only as Bugs. All right, Bugs. So you guys, you 
 I don't know what I considered it. I just being cautious is more than anything. We didn't know what would happen or what would go on, and it was just better that we just bury it. We took photographs.
 
 [01:02:14] Art Bell:  
-Oh, that's the other question. You took it says your ten, Polaroid photographs.
+Oh, that's the other question. You took, it says here, ten Polaroid photographs.
 
 [01:02:18] Caller 11 (Bugs):  
 Right.
@@ -921,22 +927,22 @@ That makes sense.
 And I just I don't know. I listened to y'all talking the other night, and everybody was kind of laughing about, you know, Bigfoot. Hey, it's real, buddy.
 
 [01:03:39] Art Bell:  
-All right. Look, here's what I propose to do. I will, with your permission. get you a telephone number that you can call if you want to. Now, I'm the only one who knows how to get hold of you right now, and you
+All right. Look, here's what I propose to do. I will, with your permission. get you a telephone number that you can call if you want to. Now, I'm the only one who knows how to get hold of you right now, and-
 
 [01:03:54] Caller 11 (Bugs):  
-Keep it that way,
+And you keep it that way.
 
 [01:03:55] Art Bell:  
 And I'll keep it that way. I promise. What I will do is I'll contact the people at the Bigfoot Project, and if you want to proceed, I will then give you their number, and you can call them and take it a step at a time with them. How does that sound?
 
 [01:04:12] Caller 11 (Bugs):  
-Well, that sounds fine, but I tell you, I still have to talk to my other two friends. They no longer live here. One of them, well, they let's put it this way: if I told you where the other,
+Well, that sounds fine, but I tell you, I still have to talk to my other two friends. They no longer live here. One of them, well, they let's put it this way: if I told you where the other one is-
 
 [01:04:23] Art Bell:  
-Yeah, don't don't don't tell me. But
+Yeah, don't don't don't tell me.
 
 [01:04:25] Caller 11 (Bugs):  
-They no longer live in this town.
+But they no longer live in this town.
 
 [01:04:27] Art Bell:  
 Well, if you know how to contact them, why don't you go ahead and do that, and see if they feel the same way you do or not, and we'll proceed from there, Bugs.
@@ -1068,10 +1074,22 @@ Well, if you were out in the woods and you saw something down on its haunches an
 Uh huh. Well, that's the impression I got. I guess I just don't see it being very responsible sportsmen out there shooting at something that you don't have identified-it didn't sound like it was being a threat to him at the time.
 
 [01:11:21] Art Bell:  
-Well, look, a lot, a lot of sportsmen. Yeah, but sir, wait a minute, wait a minute, wait a minute. A lot of sportsmen take down game that is not a threat to them. Uh huh. That's.
+Well, look, a lot, a lot of sportsmen. Yeah, but sir, wait a minute, wait a minute, wait a minute. A lot of sportsmen take down game that is not a threat to them.
+
+[01:11:30] Caller 13 (Ron):  
+Uh-huh.
+
+[01:11:31] Art Bell:  
+That's-
 
 [01:11:32] Caller 13 (Ron):  
-But they usually have a license about what they're shooting at.
+But they usually have a license-
+
+[01:11:33] Art Bell:  
+Hunters-
+
+[01:11:33] Caller 13 (Ron):  
+About what they're shooting at.
 
 [01:11:34] Art Bell:  
 Yeah. Well, all of that aside, I mean that's fine. Not responsible, and maybe not. I don't know, but I would think that if you saw something that was fully hairy, that your presumption without clothes, your presumption certainly would be that it was not a human being. And I'm not going to sit here and defend the morality of taking a shot, or you know, of his taking the shot. Nor am I going to criticize it. What I wanted to get mostly now from y'all is a sense of the story. In other words, did you believe it? I happen to think it's true. I believe it. I think we've got somebody here who who took down a couple of Bigfoot, or something like a Bigfoot. First time caller line, you're on the air. Hello.
@@ -1104,7 +1122,7 @@ Sure, it would drive you to that, I'm sure.
 Yeah, yeah. I don't know.
 
 [01:13:33] Art Bell:  
-The story just unfolded correctly. I thought. I, you know, I'm not a hunter, so I can't judge that aspect.
+The story just unfolded correctly. I thought. I, you know, I'm not a hunter, so I can't judge that aspect of it, but-
 
 [01:13:40] Caller 14:  
 Well, I'm not a hunter either. But if you shot something like that that was close to human, half human and and reasonably half ape, you would probably react the same way they did too. I would think I'd be scared to death. I'd probably bury the thing too.
@@ -1125,7 +1143,10 @@ Up on it.
 No, that's right. Thank you very much for the call. That's exactly right. And I might have done the same thing. And I might have taken the shot too. I don't know. I'm not a hunter. I guess I wouldn't have because I wouldn't be out there hunting. But I don't know. To me, the story had you know, Lame and me. It had the ring of truth to it. Now, what I would like to hear from is some hunters. I mean, you guys speak the language. Was this guy? Did he seem to be on the level to you? Sure does make me feel in the middle of this. East of the Rockies, you're on the air. Hello.
 
 [01:14:46] Caller 15 (Joe):  
-Hello. Hello.
+Hello.
+
+[01:14:46] Art Bell:  
+Hello.
 
 [01:14:47] Caller 15 (Joe):  
 Who's this?
@@ -1301,10 +1322,10 @@ Well, at one o'clock in the morning during the week, we switch over to KOMO.
 Oh, I think you start at eleven o'clock on both channels, don't you?
 
 [01:18:33] Art Bell:  
-On well, maybe that's right. Now maybe they have changed that. I'm not exactly sure. Thank you very much. No, I think it was live. When we are live, they carry us live, and then of course, on the weekends there are some repeats. West of the Rockies, you're on the air.
+On well, maybe that's right. Now maybe they have changed that. I'm not exactly sure. Thank you very much. No, I think it was live. When we are live, they carry us live, and then of course, on the weekends there are some repeats. West of the Rockies, you're on the air. Hello.
 
-[01:18:49] Caller 18:  
-Hello, Art.
+[01:18:50] Caller 18:  
+Art?
 
 [01:18:51] Art Bell:  
 Yes.
@@ -1513,7 +1534,13 @@ Well, the -
 By the way, is your radio on, sir?
 
 [01:25:33] Caller 21 (Sky):  
-Oh, I'm sorry. I did turn it back on during the report. Turn it off. It is off.
+Oh, I'm sorry. I did turn it back on during the report.
+
+[01:25:35] Art Bell:  
+Turn it off.
+
+[01:25:35] Caller 21 (Sky):  
+It is off.
 
 [01:25:36] Art Bell:  
 All right. What is this monster?
@@ -1531,10 +1558,10 @@ And what has been strange? Some people have reported coming across footprints, o
 Yeah, there there have been so many reports that I am fairly convinced there is something out there. This man's story that I heard a little while ago. What did you think of it, sir?
 
 [01:26:43] Caller 21 (Sky):  
-Well, like I say, if I had to guess, I would say you know, 60%, you know, maybe a little better, more believable than not. Than not.
+Well, like I say, if I had to guess, I would say you know, 60%, you know, maybe a little better, more believable than not.
 
-[01:26:52] Art Bell:  
-All right, I I would agree with that. Thank you very very much for the call, and that's I guess my assessment too. About 60% are a little better. In other words, I lean toward believing it. Amazing as it is, I'm really glad he called. I'm glad that you all got to hear it. I don't know that I'm glad I'm in the middle of this right now because I think I believe it. We'll be right back.
+[01:26:51] Art Bell:  
+Than not. All right, I I would agree with that. Thank you very very much for the call, and that's I guess my assessment too. About 60% are a little better. In other words, I lean toward believing it. Amazing as it is, I'm really glad he called. I'm glad that you all got to hear it. I don't know that I'm glad I'm in the middle of this right now because I think I believe it. We'll be right back.
 
 [01:28:18] Art Bell:  
 Well, good morning. We've had something occur on the show program this evening. The man who sent me the fax on Sunday about shooting of the Bigfoot. plural two of them, contacted me tonight by fax, and I put him on the air from 12 midnight Pacific time until 12:30. He told the story on the air in significant detail. I've had a couple of people in doubt about the bullet weights, but I've also talked to a couple of hunters who say no, he was exactly right, exactly right. And I've got a number of faxes here. This was a significant occurrence, and it's kind of put me in the middle here. from Bob, I won't give the last name, a retired Border Patrol supervisor. Art, I've been listening to Bugs-that's his pseudo name-with interest for the last few minutes, and I think the guy is telling the truth. I will bet he can produce some photos and take you to the graves. Wow, what a find! Or this high art? Well, this certainly sounds like the real deal. Now, once and for all, we're going to be able to put a stop to the myth about the Bigfoot. I'm happy and sad, all in the same mood. Yes, I believe the fellow, but I have an awful feeling deep down in my guts about this. You know the feeling, the one where you know that you have done something terribly wrong. Signed Greenwood Charlie. Art, you should request your Bigfoot person to at least send you one or two of the remaining seven Polaroids. If they were taken some 20 or so years ago, I'm sure the photos could be dated as being taken from Polaroid film available during that period, just as the alien autopsy film was analyzed. Even if the individuals won't come forward, the photographs and their verification would be very impressive. Yes, I agree. Or this: I believe we've got a very credible story here. Bugs mentioned photographs. Art, you need to get him to send you a couple, so we can get our opinions more solidified through your eyes. I see no harm to this man if he submits photos to you for further proof. So there you are, dear Art. Bugs sounded sincere. What really sounds correct is that the hunter would take down a Bigfoot rather than trying to capture it. This is exactly the same thing that you have commented about aliens. If these hunters had encountered an alien, they would have taken the same action. A sorry comment about mankind. Dear Art, the calibers Bug mentioned are real. I've owned them both. The story he told believable, believable to me because there was something in his voice that is exactly how I feel myself about killing anything after years past being an avid hunter. Or this from a physician. I will not give his name. Thomas, a medical doctor, ballistically, Bugs describes accurately the reactions of a large wild animal to the energy of the various bullet hits to the creatures. So, I'm sorry if you did not get to hear it. It was an amazing half hour. I kind of feel in the middle of it now, very much in the middle of it, and it would have been a lot easier in a lot of ways had it not been so apparently realistic. West of the Rockies, you're on the air. Good morning.

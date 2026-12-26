@@ -2027,16 +2027,28 @@ All right. So at first, it was crouched down all fours.
 I wouldn't. I wouldn't say it was on all fours.
 
 [01:34:33] Art Bell:  
-Or you mean kind of crouched down like you kneeling or something? All right, I've got you. I've got you. And so then, as you got closer, it reared up. It got up.
+Or you mean kind of crouched down like you-
+
+[01:34:36] Caller 14 (Bugs):  
+Kneeling or something to that extent.
+
+[01:34:37] Art Bell:  
+All right, I've got you. I've got you. Mm-hmm. And so then, as you got closer, it reared up. It got up.
 
 [01:34:43] Caller 14 (Bugs):  
-Right.
+Right. And-
 
 [01:34:45] Art Bell:  
-And how much detail could you make out of this thing?
+How much detail could you make out of this thing?
 
 [01:34:48] Caller 14 (Bugs):  
-At the point when we throwed the scopes on it, we could tell what it was. Ah. I mean, there was no doubt in our mind. Bird Dog and myself both knew immediately what it was. That it was a Bigfoot because the hair, the outline, the human form. But it was so hard to the excitement, the adrenaline at that point was pumping like you wouldn't believe.
+Oh, at the point when we throwed the scopes on it, we could tell what it was.
+
+[01:34:53] Art Bell:  
+Ah.
+
+[01:34:53] Caller 14 (Bugs):  
+I mean, there was no doubt in our mind. Bird Dog and myself both knew immediately what it was. That it was a Bigfoot because the hair, the outline, the human form. But it was so hard to the excitement, the adrenaline at that point was pumping like you wouldn't believe.
 
 [01:35:18] Art Bell:  
 No, I believe it.
@@ -2165,10 +2177,10 @@ Okay.
 And something to that extent. Well, it dropped and didn't make no more sounds, and I got closer, and I seen it wasn't breathing, so it was. I knew it was gone. And about another probably 10 foot on the other side of it, I seen the other one laying there. And so, it took all three of us to drag them out. They were that heavy. And then when we examined them, we got scared because the organs, everything, it was just like a human body with hair on it.
 
 [01:41:24] Art Bell:  
-Oh, that was going to be my question. It was covered with hair, right?
+Oh, that was going to be my question. It was covered with hair?
 
-[01:41:29] Caller 14 (Bugs):  
-Had a kind of a brownish red hair.
+[01:41:28] Caller 14 (Bugs):  
+Right, had a kind of a brownish red hair.
 
 [01:41:31] Art Bell:  
 Brownish red. And you estimated the weight? I think the male about 350 pounds, the female about 300, huh?
@@ -2198,7 +2210,13 @@ Ah. Don't know how to really explain it.
 Best you can.
 
 [01:42:06] Caller 14 (Bugs):  
-Then it had a nose similar to a human's nose, but the mouth similar to an ape. The eyes half human, half ape looking. It had a large protruding type forehead. Whereas ours, you know, kind of comes almost down on your eyes. This one hung probably half an inch or so out, more so than ours would.
+Then it had a nose similar to a human's nose, but the mouth similar to an ape. The eyes half human, half ape looking. It had a large protruding type forehead.
+
+[01:42:25] Art Bell:  
+Mm-hmm.
+
+[01:42:26] Caller 14 (Bugs):  
+Whereas ours, you know, kind of comes almost down on your eyes. This one hung probably half an inch or so out, more so than ours would.
 
 [01:42:35] Art Bell:  
 Did it have a neck?
@@ -2225,7 +2243,13 @@ Yeah, sure.
 That's the way it looked.
 
 [01:42:58] Art Bell:  
-No, like a no-neck NFL player. Right, right. Well, look, I can imagine your fear. I mean, what did you guys do when you finally got the bodies? You dragged them out. You looked at them. What was the conversation like?
+No, like a no-neck NFL player.
+
+[01:43:01] Caller 14 (Bugs):  
+Right, right.
+
+[01:43:03] Art Bell:  
+Well, look, I can imagine your fear. I mean, what did you guys do when you finally got the bodies? You dragged them out. You looked at them. What was the conversation like?
 
 [01:43:13] Caller 14 (Bugs):  
 Well, we started kind of talking about what are we going to do? Should we notify somebody, or should we bury these suckers, or what?
@@ -2243,7 +2267,13 @@ All right. Well, I'm not an attorney, but from what you've told me, you didn't c
 I don't know what I considered it. I just being cautious is more than anything. We didn't know what would happen or what would go on, and it was just better that we just bury it. We took photographs.
 
 [01:47:26] Art Bell:  
-Oh, that's the other question. You took it says here ten Polaroid photographs, right? Do you have those?
+Oh, that's the other question. You took it says here ten Polaroid photographs.
+
+[01:47:31] Caller 14 (Bugs):  
+Right.
+
+[01:47:31] Art Bell:  
+Do you have those?
 
 [01:47:32] Caller 14 (Bugs):  
 I don't have my three. They burned in my house, burned in 1979. My friends still have theirs.
@@ -2279,7 +2309,7 @@ That makes sense.
 And I just, I don't know. I was listening to y'all talking the other night, everybody was kind of laughing about, you know, Bigfoot. Hey, it's real, buddy.
 
 [01:48:52] Art Bell:  
-All right, look. Here's what I propose to do. I will, with your permission, get you a telephone number that you can call if you want to. Now, I'm the only one who knows how to get hold of you right now.
+All right, look. Here's what I propose to do. I will, with your permission, get you a telephone number that you can call if you want to. Now, I'm the only one who knows how to get hold of you right now, and-
 
 [01:49:06] Caller 14 (Bugs):  
 And you keep it that way.
@@ -2288,7 +2318,7 @@ And you keep it that way.
 And I'll keep it that way. I promise. What I will do is I'll contact the people at the Bigfoot Project, and if you want to proceed, I will then give you their number, and you can call them and take it a step at a time with them. How does that sound?
 
 [01:49:24] Caller 14 (Bugs):  
-Well, that sounds fine. But I tell you, I still have to talk to my other two friends. They no longer live here. One of them. Well, let's put it this way: If I told you where to go,
+Well, that sounds fine. But I tell you, I still have to talk to my other two friends. They no longer live here. One of them. Well, let's put it this way: If I told you where the other one is-
 
 [01:49:36] Art Bell:  
 Yeah, don't, don't, don't tell me.
@@ -2426,19 +2456,19 @@ Well, that's the impression I got. I get. I just don't see it being very respons
 Well, look, a lot of sportsmen, yeah. But sir, wait a minute. A lot of sportsmen take down game that is not a threat to them.
 
 [01:55:49] Caller 16 (Ron):  
-Huh.
+Uh-huh.
 
 [01:55:49] Art Bell:  
-That's.
+That's-
 
 [01:55:50] Caller 16 (Ron):  
-But they usually have a license
+But they usually have a license-
 
 [01:55:51] Art Bell:  
-About what
+Hunters-
 
 [01:55:52] Caller 16 (Ron):  
-They're shooting at.
+About what they're shooting at.
 
 [01:55:53] Art Bell:  
 Yeah. Well, all of that aside, I mean that's fine. Not responsible, and maybe not. I don't know, but I would think that if you saw something that was fully hairy, that your presumption without clothes, your presumption certainly would be that it was not a human being. And I'm not going to sit here and defend the morality of taking a shot, or you know, of his taking the shot. Nor am I going to criticize it. What I wanted to get mostly now from y'all is a sense of the story. In other words, did you believe it? I happen to think it's true. I believe it. I think we've got somebody here who took down a couple of Bigfoot, or something like a Bigfoot. First time caller line, you're on the air. Hello.
@@ -2471,10 +2501,10 @@ Sure, it would drive you to that, I'm sure.
 Yeah, yeah. I don't know.
 
 [01:57:52] Art Bell:  
-The story just unfolded correctly. I thought, I, you know, I'm not a hunter, so I can't judge that aspect. Well,
+The story just unfolded correctly. I thought, I, you know, I'm not a hunter, so I can't judge that aspect of it, but-
 
 [01:57:58] Caller 17:  
-I'm not a hunter either. But if you shot something like that that was close to human, half human, and reasonably half ape, you would probably react the same way they did too. I would think I'd be scared to death. I'd probably bury the thing too.
+Well, I'm not a hunter either. But if you shot something like that that was close to human, half human, and reasonably half ape, you would probably react the same way they did too. I would think I'd be scared to death. I'd probably bury the thing too.
 
 [01:58:15] Art Bell:  
 I know that's what I said the other night.
@@ -2483,7 +2513,19 @@ I know that's what I said the other night.
 And coming forward, he has to prove himself now.
 
 [01:58:20] Art Bell:  
-Well, no, that follows up on it. No, that's right. Thank you very much for the call. That's exactly right. And I might have done the same thing. And I might have taken the shot too. I don't know. I'm not a hunter. I guess I wouldn't have because I wouldn't be out there hunting. But I don't know. To me, the story had you know, layman me, it had the ring of truth to it. Now, what I would like to hear from is some hunters. I mean, you guys speak the language. Was this guy? Did he seem to be on the level to you? Sure does make me feel in the middle of this. East of the Rockies, you're on the air. Hello. Hello. Hello. Who's this? Who you expecting?
+Well, no, that follows up on it. No, that's right. Thank you very much for the call. That's exactly right. And I might have done the same thing. And I might have taken the shot too. I don't know. I'm not a hunter. I guess I wouldn't have because I wouldn't be out there hunting. But I don't know. To me, the story had you know, layman me, it had the ring of truth to it. Now, what I would like to hear from is some hunters. I mean, you guys speak the language. Was this guy? Did he seem to be on the level to you? Sure does make me feel in the middle of this. East of the Rockies, you're on the air. Hello.
+
+[01:59:05] Caller 18 (Joe):  
+Hello.
+
+[01:59:05] Art Bell:  
+Hello.
+
+[01:59:06] Caller 18 (Joe):  
+Who's this?
+
+[01:59:07] Art Bell:  
+Who you expecting?
 
 [01:59:08] Caller 18 (Joe):  
 Art Bell.
@@ -2615,10 +2657,16 @@ A law that will. Well, I thought that was the Bill of the Bill of Rights.
 Well, it's true, but this is out of the law books, Crime and Punishment.
 
 [02:01:40] Art Bell:  
-Well, thank you very much, but we don't read on the air. If you want to have a discussion about something, you're welcome to do it. But I have found generally when people read on the air, it just doesn't work out. I think most people are aware of what rights they have. As a matter of fact, people are very aware of the rights they have. Not so aware of the responsibilities that should come with them. West of the Rockies, you're on the air.
+Well, thank you very much, but we don't read on the air. If you want to have a discussion about something, you're welcome to do it. But I have found generally when people read on the air, it just doesn't work out. I think most people are aware of what rights they have. As a matter of fact, people are very aware of the rights they have. Not so aware of the responsibilities that should come with them. West of the Rockies, you're on the air. Hello.
 
-[02:02:10] Caller 20:  
-Hello, Art. Yes, thoroughly enjoyed your book.
+[02:02:11] Caller 20:  
+Art?
+
+[02:02:12] Art Bell:  
+Yes.
+
+[02:02:13] Caller 20:  
+Thoroughly enjoyed your book.
 
 [02:02:14] Art Bell:  
 I beg your pardon. Oh, my book! You liked it, huh?
@@ -2627,10 +2675,10 @@ I beg your pardon. Oh, my book! You liked it, huh?
 Yeah, I did.
 
 [02:02:17] Art Bell:  
-Good. I'm glad. Oh.
+Good. I'm glad.
 
-[02:02:21] Caller 20:  
-It's the new. It's the new Mother Nature. She's taken over.
+[02:02:19] Caller 20:  
+Oh. It's the new. It's the new Mother Nature. She's taken over.
 
 [02:02:25] Art Bell:  
 What's the new Mother Nature?
@@ -2717,10 +2765,10 @@ Yeah. I was. Well, I'm going to reserve comment on the Bigfoot thing till I hear
 Sure.
 
 [02:04:36] Caller 22 (Mike):  
-I don't know. Maybe some of your listeners have heard this, but like their bass player, after the group broke up or you know whatever, was some sort of like a computer wizard, you know. And evidently, just a couple of years ago, I mean, I guess he made a quite a decent amount of money. A couple of years ago, according to this article, he came upon some, worked out some sort of program on this computer, some sort of big deal. They didn't really explain it too well. I'm hoping maybe somebody out there will know, but evidently, it involved community faster. This is what it said: faster than light communication, which is pretty bizarre. You know, faster than light anything is pretty bizarre. But this, and then evidently now the guy is missing. You know, that was the main crux of the story: was that he was missing, vanished,
+I don't know. Maybe some of your listeners have heard this, but like their bass player, after the group broke up or you know whatever, was some sort of like a computer wizard, you know. And evidently, just a couple of years ago, I mean, I guess he made a quite a decent amount of money. A couple of years ago, according to this article, he came upon some, worked out some sort of program on this computer, some sort of big deal. They didn't really explain it too well. I'm hoping maybe somebody out there will know, but evidently, it involved community faster. This is what it said: faster than light communication, which is pretty bizarre. You know, faster than light anything is pretty bizarre. But this, and then evidently now the guy is missing. You know, that was the main crux of the story: was that he was missing.
 
-[02:05:37] Art Bell:  
-A victim of his own new calculations, perhaps,
+[02:05:36] Art Bell:  
+Vanished? A victim of his own new calculations, perhaps,
 
 [02:05:40] Caller 22 (Mike):  
 Possibly. He evidently he left a message on his phone machine saying that he was going to kill himself.

@@ -26,10 +26,10 @@ Oh gosh, this must have been about. I'm going to say '97.
 '97. Well, it was one of the greatest stories, no doubt, ever told. In fact, it spurred all kinds of things. Television crews went up to Ellensburg, Washington.
 
 [00:01:28] Mel Waters:  
-I know it. I know it. I heard many things,
+I know it. I know it. I heard many things, and-
 
-[00:01:32] Art Bell:  
-And so I must begin by asking you before I go forward any further with you tonight at all, Mel, is this, is Mel's Hole, the story of Mel's Hole, another Blair Witch Project?
+[00:01:33] Art Bell:  
+So I must begin by asking you before I go forward any further with you tonight at all, Mel, is this, is Mel's Hole, the story of Mel's Hole, another Blair Witch Project?
 
 [00:01:45] Mel Waters:  
 I will not drop any bombshells on you in regards to this being the Blair Witch Project. This is not the Blair Witch Project.
@@ -290,10 +290,10 @@ Oh no, no, no, and you know, we were kind of we're kind of, oh, what would I wha
 So after years and years, you finally got, and I understand, incredibly curious about how deep this damn thing really was.
 
 [00:11:57] Mel Waters:  
-It was just one of those moments that you know all of a sudden you say, "Good, good grief! You know, I got to get to the bottom of this, right?"
+It was just one of those moments that you know all of a sudden you say, "Good, good grief! You know, I got to get to the bottom of this, right?" So to speak.
 
-[00:12:05] Art Bell:  
-So to speak. Unintended. Yeah.
+[00:12:06] Art Bell:  
+Pun intended. Yeah.
 
 [00:12:07] Mel Waters:  
 And so I used to, when I lived in California, I used to do a lot of shark fishing, and so I had some of those big old, you know, reel type fishing poles, and so you know, the first thing I did was empty. Oh, it must have been about oh, it could have been about 1,200 yards of fishing line down there. Because this.
@@ -700,11 +700,11 @@ Yes.
 [00:29:49] Art Bell:  
 Maybe your biggest mistake.
 
-[00:29:53] Mel Waters:  
-Yes. Yes.
+[00:29:52] Mel Waters:  
+Yes. Yes. Yes.
 
 [00:29:53] Art Bell:  
-Yes. And told this whole story and-
+And told this whole story and-
 
 [00:29:55] Mel Waters:  
 Innocently.
@@ -818,10 +818,16 @@ Mel, did they have sidearms? Did they have?
 They all had weapons. Everyone there had weapons,
 
 [00:34:01] Art Bell:  
-As well as like semi-automatic weapons or automatic?
+As well as like semi-automatic weapons or automatic weapons?
 
 [00:34:04] Mel Waters:  
-Exactly. From what I could tell, these were. They also had fully automatic weapons.
+Exactly.
+
+[00:34:05] Art Bell:  
+Really?
+
+[00:34:05] Mel Waters:  
+From what I could tell, these were. They also had fully automatic weapons.
 
 [00:34:09] Art Bell:  
 Fully automatic weapons.
@@ -851,10 +857,10 @@ Once again, Mel from Mel's Hole fame. And Mel, somebody just sent me a really in
 Okay.
 
 [00:35:02] Art Bell:  
-Somebody named Scarlett. It says, "How far is Mel's Hole from the place where Dr. Reed has had his encounter with the alien?"
+Somebody named Scarlett. It says, "How far is Mel's Hole from the place where Dr. Reed has had his encounter with the alien?" I want-
 
-[00:35:10] Mel Waters:  
-I want-
+[00:35:11] Mel Waters:  
+Uh-
 
 [00:35:12] Art Bell:  
 You know, and that never hit me until I just got this fax, they are similar areas, I think.
@@ -950,10 +956,10 @@ Yeah, yeah, they're native marsupials out there, kind of a good-sized critter ou
 Well, that's wonderful. They're making a comeback, but Mel, what the hell happened? In other words, here you were in Australia with all this money, and now you're back here and you've fallen on hard times.
 
 [00:39:26] Mel Waters:  
-Well, you know, I'll tell you I accept that their offer is good. I was basically, you know, I was to leave town. I left town. I was actually told to leave my car and wait at the rest stop. One of those, you know, we get off the road outside of Ellensburg, and I was taken to the airport, and then taken to San Francisco, and then taken to Australia. And so I left the country. I had my two dogs with me.
+Well, you know, I'll tell you I accept that their offer is good. I was basically, you know, I was to leave town. I left town. I was actually told to leave my car and wait at the rest stop. One of those, you know, we get off the road outside of Ellensburg, and I was taken to the airport, and then taken to San Francisco, and then taken to Australia. And so I left the country. I had my two dogs with me, and we-
 
 [00:39:56] Art Bell:  
-And they wanted to be damn sure you were going to Australia.
+They wanted to be damn sure you were going to Australia.
 
 [00:39:58] Mel Waters:  
 I took, yeah, I took my dogs. I was set up there. I had already had there was an account already set up for me. The all the complex paperwork that was involved in you know moving as a resident to Australia was all taken care of for me. I mean, it was piece of cake. They had made the arrangements, and so there was some cooperation on the Australian government's part.
@@ -1031,10 +1037,10 @@ Yeah, but when I say Mel, what happened? I mean, how did you go from being relat
 I'm back here, and as you recall, I was to make an appearance on the show, I believe.
 
 [00:42:50] Art Bell:  
-Yeah, that's right. You sent me. That's right.
+Yeah, that's right. You sent me-
 
 [00:42:53] Mel Waters:  
-I told you I was going to be in town. We got in touch, and I actually talked to you here from the States.
+That's right. I told you I was going to be in town. We got in touch, and I actually talked to you here from the States.
 
 [00:42:57] Art Bell:  
 I promoted it. I said, "Mel's got hold of me. He's in the States. He's going to come on the show," and then of course you were a no-show.
@@ -1052,7 +1058,13 @@ From the day that I was supposed to appear on the show,
 Right.
 
 [00:43:16] Mel Waters:  
-As much as I can remember, and bring it up to date till now. All right. Okay, on the day that I was going to be on the show, I helped my nephew move from his apartment.
+As much as I can remember, and bring it up to date till now.
+
+[00:43:19] Art Bell:  
+All right.
+
+[00:43:20] Mel Waters:  
+Okay, on the day that I was going to be on the show, I helped my nephew move from his apartment.
 
 [00:43:30] Art Bell:  
 Right.
@@ -1367,13 +1379,31 @@ I don't want to name these people. You know, you've got some names here.
 Yeah.
 
 [00:54:34] Art Bell:  
-And I don't want to name them on the air because I just want to be careful here.
+And I don't want to name them on the air-
+
+[00:54:36] Mel Waters:  
+Okay.
+
+[00:54:36] Art Bell:  
+Because I just want to be careful here, but-
 
 [00:54:37] Mel Waters:  
 Okay.
 
 [00:54:38] Art Bell:  
-You want to find, for example, the Mexican fellow who used to throw the tire guy. Why do you want him? What do you- a Catholic priest you're looking for?
+You want to find, for example, the Mexican fellow who used to throw the-
+
+[00:54:42] Mel Waters:  
+Yeah, the tire guy.
+
+[00:54:43] Art Bell:  
+Why do you want him? What do you-
+
+[00:54:44] Mel Waters:  
+Well-
+
+[00:54:45] Art Bell:  
+A Catholic priest you're looking for?
 
 [00:54:47] Mel Waters:  
 That's right. There's a priest. There's a Hungarian fellow that I need to get in touch with.
@@ -1571,7 +1601,19 @@ I've heard that, Mel.
 I mean, it's gorgeous. More ways than one out there.
 
 [01:04:05] Art Bell:  
-So the money's gone. The postage stamp girls are gone. The teeth are gone.
+So the money's gone.
+
+[01:04:07] Mel Waters:  
+I have no money.
+
+[01:04:07] Art Bell:  
+The postage stamp girls are gone.
+
+[01:04:08] Mel Waters:  
+The postage-
+
+[01:04:08] Art Bell:  
+The teeth are gone.
 
 [01:04:09] Mel Waters:  
 Yes.
@@ -1661,7 +1703,13 @@ Yes.
 Okay. I mean, did you read it to the audience, or
 
 [01:07:12] Art Bell:  
-Oh, no. Because there were names in it, I didn't. I didn't want to. You know,
+Oh, no.
+
+[01:07:13] Mel Waters:  
+Okay.
+
+[01:07:13] Art Bell:  
+Because there were names in it, I didn't. I didn't want to. You know,
 
 [01:07:16] Mel Waters:  
 Is there anything in there you wouldn't want me to talk about on the air?
@@ -1691,13 +1739,19 @@ Well, okay, I will say this. You wanted to make contact with anyone who saw Mars
 In February of '97.
 
 [01:08:07] Art Bell:  
-I think it was February 20- February 21st of 1997. I got a call from my board op during the break here, and he said February 1st, 1997.
+I think it was February 20- February 21st of 1997. I got a call from my board op during the break here-
+
+[01:08:14] Mel Waters:  
+Yes.
+
+[01:08:14] Art Bell:  
+And he said February 1st, 1997.
 
 [01:08:16] Mel Waters:  
 Absolutely.
 
 [01:08:17] Art Bell:  
-And so you think somehow, there's some connection to the whole Heaven's Gate thing?
+And so you think somehow, somehow, there's some connection to the whole Heaven's Gate thing?
 
 [01:08:23] Mel Waters:  
 I do believe, and that happened, that occurred, as you recall, about a month after my appearance.
@@ -1745,7 +1799,25 @@ At home.
 No, I don't. I don't have a domain name for.
 
 [01:09:10] Art Bell:  
-So that's M-E-L-W-A-T-E-R-S at home. H-O-M-E. Dot com. Dot com. Well, you're going to get a lot of email, Mel, because a lot.
+So that's M-E-L-W-A-T-E-R-S-
+
+[01:09:16] Mel Waters:  
+At-
+
+[01:09:16] Art Bell:  
+At home. H-O-M-E.
+
+[01:09:18] Mel Waters:  
+Uh-huh.
+
+[01:09:18] Art Bell:  
+Dot com.
+
+[01:09:19] Mel Waters:  
+Dot com.
+
+[01:09:19] Art Bell:  
+Well, you're going to get a lot of email, Mel, because a lot.
 
 [01:09:21] Mel Waters:  
 Well, I want, I really want to. I want to know if something, if that priest will contact me.
