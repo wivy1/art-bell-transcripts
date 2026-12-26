@@ -623,7 +623,7 @@ Had I jumped, it probably would have been all over. And I couldn't jump. I had t
 Well, with that in mind, and what you have in mind, how does all that square? I mean,
 
 [01:05:16] Brian Walker:  
-Basically facing fear and getting past things. Skydiving nowadays has become such a completely different activity than it was twenty years, thirty years ago. The equipment is far more sophisticated, three times more reliable than the person jumping it. And you know, it's just like it's a matter of where you are in your head.
+Basically facing fear and getting past things. Skydiving nowadays has become such a completely different activity than it was 20 years, 30 years ago. The equipment is far more sophisticated, three times more reliable than the person jumping it. And you know, it's just like it's a matter of where you are in your head.
 
 [01:05:36] Art Bell:  
 Okay, so you're now comfortable, anyway.

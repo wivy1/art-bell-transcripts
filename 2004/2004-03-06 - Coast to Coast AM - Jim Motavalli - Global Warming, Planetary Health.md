@@ -1346,7 +1346,7 @@ Right.
 And that is still a challenge. That's why the hydrogen energy economy is still 20 years off because we don't really see ways to do that.
 
 [01:53:59] Art Bell:  
-But wait a minute. Twenty years, twenty years is roughly the time frame you gave me for when real catastrophic things begin to happen.
+But wait a minute. 20 years, 20 years is roughly the time frame you gave me for when real catastrophic things begin to happen.
 
 [01:54:08] Jim Motavalli:  
 That's why I'm not sitting up here able to pontificate and say we have all the answers and we have a good way to stop global warming. I mean, scientists say that if we stopped emitting carbon dioxide tomorrow, even if we did that, we'd still have climate effects for 300 to 500 years. And I find that a very depressing statistic.
@@ -1672,7 +1672,7 @@ Ionosphere,
 D layer, and that's been forecasted as far as 100 years into the future. Just how you know your reliability of the you know ten-meter band. You know, there's a book you can buy a hundred years into the future, and so it on that anyway. That that that's just one thing.
 
 [02:19:11] Jim Motavalli:  
-Well, let me just give you another example. I saw a book recently that predicted the price structure for Barbie dolls fifty years in the future. We don't know what the price structure of that will be in 50 years. We don't. We couldn't begin to know that.
+Well, let me just give you another example. I saw a book recently that predicted the price structure for Barbie dolls 50 years in the future. We don't know what the price structure of that will be in 50 years. We don't. We couldn't begin to know that.
 
 [02:19:28] Caller 11:  
 Yeah. Well, the other thing I wanted to ask you, Jim, is have you ever heard of a top secret project called the Halo Project or Halo Project, in which satellite beams can be trained and concentrated in order to manipulate temperatures, melt ice.

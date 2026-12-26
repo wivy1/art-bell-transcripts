@@ -1123,7 +1123,7 @@ This is Linda in Bellevue.
 Hi, Linda.
 
 [00:55:52] Caller 21 (Linda):  
-I have a story that happened to me back in the '70s. I was in my well, close to twenty years old, musician traveling, and I was going from North Texas to up to Lawton, Oklahoma. And it was a really nice night. I just left one gig, and I was having to an after hours place to play. And it was the moon wasn't full, but it was pretty bad. It was about a half moon, and I noticed there was an eclipse happening as I'm driving along.
+I have a story that happened to me back in the '70s. I was in my well, close to 20 years old, musician traveling, and I was going from North Texas to up to Lawton, Oklahoma. And it was a really nice night. I just left one gig, and I was having to an after hours place to play. And it was the moon wasn't full, but it was pretty bad. It was about a half moon, and I noticed there was an eclipse happening as I'm driving along.
 
 [00:56:22] Art Bell:  
 Yes, the moon is slowly having bigger and bigger bites taken out.

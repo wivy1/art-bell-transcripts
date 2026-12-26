@@ -1145,7 +1145,7 @@ And how weird it must be to think that you are going to do it. I mean, this is s
 No, no, no. I have white hair, and the person I met. So I think it's probably 30 years.
 
 [00:36:44] Art Bell:  
-Well, thirty years, but there's thirty years, sir. Cosmically is a you know, it's a blink in time. There's nothing. It's nothing. All right. Well, listen. Thank you very, very much for calling.
+Well, 30 years, but there's 30 years, sir. Cosmically is a you know, it's a blink in time. There's nothing. It's nothing. All right. Well, listen. Thank you very, very much for calling.
 
 [00:36:55] Caller 6 (Bob):  
 Okay.

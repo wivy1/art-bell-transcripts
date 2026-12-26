@@ -3170,7 +3170,7 @@ Yeah. Oh, yeah. Well, the guys were on the mountain taking measurements when the
 Yes.
 
 [03:31:20] Caller 25 (Christopher):  
-And the other thing is Mount Mazama. Now, this is all the Cascade Range, and it goes down into Shasta. And there was a mountain pretty close to, not too far away from you, actually, a few hundred miles. But it's where you know the Mount Mazama is now a big crater, and it used to be a fairly high mountain, similar to Shasta. And about ten thousand years ago, or so, eleven thousand years ago, it let off. I mean, it just went way off, and it blew its stack just like Krakatoa in the Pacific. So these mountains can do that in that range. And if one of those Three Sisters went off like that, or all three went off, I mean, you know, you know what happened with St. Helens. We all know what happened with St. Helens. So my God.
+And the other thing is Mount Mazama. Now, this is all the Cascade Range, and it goes down into Shasta. And there was a mountain pretty close to, not too far away from you, actually, a few hundred miles. But it's where you know the Mount Mazama is now a big crater, and it used to be a fairly high mountain, similar to Shasta. And about 10,000 years ago, or so, 11,000 years ago, it let off. I mean, it just went way off, and it blew its stack just like Krakatoa in the Pacific. So these mountains can do that in that range. And if one of those Three Sisters went off like that, or all three went off, I mean, you know, you know what happened with St. Helens. We all know what happened with St. Helens. So my God.
 
 [03:32:03] Art Bell:  
 Sure.

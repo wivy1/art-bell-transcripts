@@ -1595,7 +1595,7 @@ Yes. As a matter of fact, one time, Art, and it really warmed my heart. I offere
 1,000 requests.
 
 [02:05:09] Stanton T. Friedman:  
-Yeah, and all but five had the self-addressed stamped envelope, and there were about two hundred little post-it notes inside from people saying nice things. They've been following me for twenty years, thirty years, et cetera, et cetera. So I know there's a constituency out there. Incidentally, I wish I could all watch. There's going to be a documentary movie about me. Would you believe with the title "Stanton T. Friedman Is Real"?
+Yeah, and all but five had the self-addressed stamped envelope, and there were about two hundred little post-it notes inside from people saying nice things. They've been following me for 20 years, 30 years, et cetera, et cetera. So I know there's a constituency out there. Incidentally, I wish I could all watch. There's going to be a documentary movie about me. Would you believe with the title "Stanton T. Friedman Is Real"?
 
 [02:05:38] Art Bell:  
 Oh, you're kidding?

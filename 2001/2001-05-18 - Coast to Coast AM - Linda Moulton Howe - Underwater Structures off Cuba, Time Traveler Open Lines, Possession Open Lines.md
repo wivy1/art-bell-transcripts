@@ -1532,7 +1532,7 @@ I exactly. I'm for one of the reasons why they hired me was because I don't have
 So obviously they didn't screen very carefully when you got in.
 
 [01:37:36] Caller 8:  
-They did. I worked for them for fifteen years, but fifteen years.
+They did. I worked for them for 15 years, but 15 years.
 
 [01:37:42] Art Bell:  
 15 years with the DIA.

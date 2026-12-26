@@ -1466,7 +1466,7 @@ Sort of center court.
 Oh, you betcha! Biblically and every other way, it's supposed to begin there. The whole thing is supposed to begin there. Is that where we're headed right now? There are sort of peace talks on and off and blown up frequently, and then on again, and so where do you think that's going?
 
 [01:34:34] Benjamin Baruch:  
-Well, I think they're going to continue to wrestle with the issue of negotiating a settlement or a peace peaceful resolution to the Middle East conflict. But as I was going to make the point, there are really two seeds, if you will, on this planet. There's the seed of the serpent and the seed of the woman, and six thousand years of warfare has proved that no, we can't just all get along. There's a reason we've been at war for 6,000 years. The reason is ultimately spiritual. Sons of light and sons of darkness are never going to sit down and have a successful peace negotiation?
+Well, I think they're going to continue to wrestle with the issue of negotiating a settlement or a peace peaceful resolution to the Middle East conflict. But as I was going to make the point, there are really two seeds, if you will, on this planet. There's the seed of the serpent and the seed of the woman, and 6,000 years of warfare has proved that no, we can't just all get along. There's a reason we've been at war for 6,000 years. The reason is ultimately spiritual. Sons of light and sons of darkness are never going to sit down and have a successful peace negotiation?
 
 [01:35:15] Art Bell:  
 No, never.

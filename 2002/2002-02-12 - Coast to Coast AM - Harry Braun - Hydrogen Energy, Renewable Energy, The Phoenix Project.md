@@ -1723,7 +1723,7 @@ Well, it's been done in Phoenix. The first hydrogen refueling station was just b
 Huh.
 
 [01:46:30] Harry Braun:  
-There's of course a major refueling station at the Munich Airport in Germany, where that was the first one that I was ever able to see and see work. That was a commercial hydrogen plant, but at Los Alamos National Laboratory, more than ten years ago, fifteen years ago, they had self-service liquid hydrogen pumps filling up cars up there just to prove the point that anybody can do it.
+There's of course a major refueling station at the Munich Airport in Germany, where that was the first one that I was ever able to see and see work. That was a commercial hydrogen plant, but at Los Alamos National Laboratory, more than 10 years ago, 15 years ago, they had self-service liquid hydrogen pumps filling up cars up there just to prove the point that anybody can do it.
 
 [01:46:53] Art Bell:  
 That's remarkable. There's got to be a hole in all of this somewhere.

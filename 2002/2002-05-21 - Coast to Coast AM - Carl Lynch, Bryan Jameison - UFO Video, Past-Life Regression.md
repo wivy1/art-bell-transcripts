@@ -458,7 +458,7 @@ Pretty close.
 You have been doing this for a very long time, apparently.
 
 [00:42:39] Bryan Jameison:  
-Thirty-three years.
+33 years.
 
 [00:42:39] Art Bell:  
 33 years. The first thing I want to know is how you got started. Why you got started? How did you fall into this?

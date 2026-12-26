@@ -1408,7 +1408,7 @@ I would engage in a lot of astronomy, near-Earth work, but sending men to Mars i
 Yes.
 
 [02:04:14] Peter Davenport:  
-And plus, let it be said that the way technology is unfolding, Art, we saw an unprecedented explosion of technology over the last 100 years. I mean, 100 years ago, first airplane flew, obviously. Hundred years ago, first trip across this country in a car. The next 100 years is going to be even more breathtaking, if we can keep things together. If we don't blow ourselves to smithereens, consequently we have no idea what those new technologies will allow us to do much more cheaply, much more efficiently. Just as the computer has allowed us to reduce the amount of diesel fuel and cast iron we have to throw at a problem today.
+And plus, let it be said that the way technology is unfolding, Art, we saw an unprecedented explosion of technology over the last 100 years. I mean, 100 years ago, first airplane flew, obviously. 100 years ago, first trip across this country in a car. The next 100 years is going to be even more breathtaking, if we can keep things together. If we don't blow ourselves to smithereens, consequently we have no idea what those new technologies will allow us to do much more cheaply, much more efficiently. Just as the computer has allowed us to reduce the amount of diesel fuel and cast iron we have to throw at a problem today.
 
 [02:05:01] Art Bell:  
 Actually, you know something, Peter. When you think about it, you mentioned the last 100 years, right?

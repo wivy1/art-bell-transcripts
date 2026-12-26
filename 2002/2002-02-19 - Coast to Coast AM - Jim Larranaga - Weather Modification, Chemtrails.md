@@ -84,7 +84,7 @@ Okay. Anyway, he's from the Mideast and he's a very spiritual man. And I'm just 
 Well, just tell me if you would please. What was wrong with you that?
 
 [00:27:40] Caller 1 (Mary):  
-Well, I was feeling I had no energy. I had no desire to care for my family. All I wanted to do was lay around. And the other thing was, I have unforgiveness for things that happened against me by family members. You know that it happened like twenty years before, or ten years.
+Well, I was feeling I had no energy. I had no desire to care for my family. All I wanted to do was lay around. And the other thing was, I have unforgiveness for things that happened against me by family members. You know that it happened like 20 years before, or 10 years.
 
 [00:28:05] Art Bell:  
 You carry big grudges.

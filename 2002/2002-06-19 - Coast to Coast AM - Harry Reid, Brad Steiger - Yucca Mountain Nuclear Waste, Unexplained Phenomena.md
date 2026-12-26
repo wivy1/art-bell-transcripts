@@ -734,7 +734,7 @@ Then there ought to be a lot of Sioux legends, shouldn't there?
 Yes, and there are Sioux legends. They tell of when the giant people came from the east, and the Delaware and the Iroquois talk about, you know, how the giants terrorized them for so long. So they're in the Native American myths, or legends, or folklore, or history, oral history. Oral history-that's the best.
 
 [01:07:14] Art Bell:  
-You know, I can see how you might get some biblical students to perhaps agree with you that all of this might be possible. But there are many, and I've interviewed them here, Brad, who think that man did not walk upon this earth until 6,000 years ago. Period. End of story. That's it. Six thousand years. That's when man first stepped upon the earth.
+You know, I can see how you might get some biblical students to perhaps agree with you that all of this might be possible. But there are many, and I've interviewed them here, Brad, who think that man did not walk upon this earth until 6,000 years ago. Period. End of story. That's it. 6,000 years. That's when man first stepped upon the earth.
 
 [01:07:38] Brad Steiger:  
 I have sat in their classrooms.

@@ -2006,7 +2006,7 @@ I'm sorry.
 Yeah, the last reversal I believe took place. I don't know, somewhere around 700,000 years ago. The evidence seems to be that over the last couple of hundred million years, it's been roughly half million year intervals. Although that's highly variable, the amount of time it takes.
 
 [02:42:23] Art Bell:  
-Wait a minute. Wait a minute. You said the last reversal was about seven hundred thousand years ago, right?
+Wait a minute. Wait a minute. You said the last reversal was about 700,000 years ago, right?
 
 [02:42:33] Ramon E. Lopez:  
 Right.

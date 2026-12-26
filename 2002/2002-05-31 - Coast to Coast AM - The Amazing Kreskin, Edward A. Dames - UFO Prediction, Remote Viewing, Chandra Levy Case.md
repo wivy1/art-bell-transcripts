@@ -1552,7 +1552,7 @@ So, well, in terms of geological time, that's a whole long time ago-Jurassic, 98
 It's not the only one they're finding Under the ocean.
 
 [01:51:48] Edward A. Dames:  
-And that civilization is not ninety eight million years old. That it's probably closer to five thousand years old. We know that as remote viewers because associated with it are the Nazca lines. The civilization that that that built that city was associated in many ways with the Nazca lines in Peru.
+And that civilization is not 98 million years old. That it's probably closer to 5,000 years old. We know that as remote viewers because associated with it are the Nazca lines. The civilization that that that built that city was associated in many ways with the Nazca lines in Peru.
 
 [01:52:10] Art Bell:  
 You also are suggesting, aren't you, that after this catastrophic event, when the dust settles, there will be others here on Earth to help us rebuild?

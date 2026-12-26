@@ -1264,7 +1264,7 @@ This is Karen in Houston. Hi, Art.
 Hi, Karen.
 
 [01:10:02] Caller 20 (Karen):  
-Well, I like the idea of the summit. I think since this is a religious war and everybody's debating, you know, who's going to dominate the thousand years of peace or the thousand years of war, you know.
+Well, I like the idea of the summit. I think since this is a religious war and everybody's debating, you know, who's going to dominate the 1,000 years of peace or the 1,000 years of war, you know.
 
 [01:10:13] Art Bell:  
 Almost every war is religious, really.

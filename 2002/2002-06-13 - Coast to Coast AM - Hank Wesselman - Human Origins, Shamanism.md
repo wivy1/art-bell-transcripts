@@ -822,7 +822,7 @@ Well, the reason it's interesting is that the biomolecular type people have reve
 Well, here's a question.
 
 [00:51:58] Hank Wesselman:  
-Maybe as recently as six million years ago, maybe as old as 8 million years ago. But it's in this magic time.
+Maybe as recently as 6 million years ago, maybe as old as 8 million years ago. But it's in this magic time.
 
 [00:52:02] Art Bell:  
 Okay. Well, here's a question for you then. When I hear people say the kinds of things you're saying right now, usually, you know, we end up comparing the way apes act and think and are able to, you know, they can do sign language and stuff. It's really amazing what they can do. But we compare them to humans. I wonder, with all that shared genetic material, what do humans do that's really, really ape-like?

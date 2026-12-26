@@ -845,7 +845,7 @@ Oh yeah, Paul. I had this in my hands in 1986.
 That Meier would have been warned about the ozone layer problem in 1975. Oh my God! All right,
 
 [01:21:44] Michael Horn:  
-But quite specifically about the A-bomb. Now here is a headline. Just everybody catch this one because you can find this in archives. This was from the California Evening Outlook of November 29th, 1988. Thirteen years later, here was the new finding: atom bomb testing tied to nuclear to ozone depletion. That was the headline. Thirteen years later, after Meier had had the conversation and published it. Now that's not all.
+But quite specifically about the A-bomb. Now here is a headline. Just everybody catch this one because you can find this in archives. This was from the California Evening Outlook of November 29th, 1988. 13 years later, here was the new finding: atom bomb testing tied to nuclear to ozone depletion. That was the headline. 13 years later, after Meier had had the conversation and published it. Now that's not all.
 
 [01:22:14] Art Bell:  
 All right, may I stop you for one second?

@@ -1047,7 +1047,7 @@ Yeah, I am coming to conclusions, and in fact, I've also decided that Underworld
 Really?
 
 [02:00:14] Graham Hancock:  
-On the theme of a lost civilization. I will continue to write books, but I feel that I've taken with Underworld the investigation into the lost civilization possibility and presented the evidence in the best form that I can and tried to really open the door into a common sense, practical inquiry into this mystery. I feel that I don't want to take it further than that. I hope other people will take it further than that. I don't want to become repetitive. I don't want to go round in a circle saying the same things again and again. I want to move on and keep myself fresh, and keep challenging myself. And so after Underworld, which I feel has put the seal on what has been ten years, actually rather more, twelve or fourteen years of focused work on the lost civilization mystery.
+On the theme of a lost civilization. I will continue to write books, but I feel that I've taken with Underworld the investigation into the lost civilization possibility and presented the evidence in the best form that I can and tried to really open the door into a common sense, practical inquiry into this mystery. I feel that I don't want to take it further than that. I hope other people will take it further than that. I don't want to become repetitive. I don't want to go round in a circle saying the same things again and again. I want to move on and keep myself fresh, and keep challenging myself. And so after Underworld, which I feel has put the seal on what has been 10 years, actually rather more, 12 or 14 years of focused work on the lost civilization mystery.
 
 [02:01:05] Art Bell:  
 Yes.

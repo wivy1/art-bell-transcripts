@@ -1387,7 +1387,7 @@ Yes.
 Obviously, you know, you can't have a continuing, you know, present rate of population, anything even close to it, if people are virtually immortal or even lived hundreds of years. It would change. It would have to change everything, right?
 
 [01:57:43] Ronald Klatz:  
-Well, it will change everything. And it's already starting to in the first world. You know, people are living. You know, realize that it's only been. You know, there's been no such thing as old age in Western in the world. Period. Prior to the 1950s, old age was unknown. People never lived long enough to worry about social security. Never worried about nursing homes. These are relatively new events. Only in the last fifty years, hundred years at the most. We are evolving, and in the Western world, our population rate is actually zero. Populate is actually negative population growth. Ah, the only reason why we're expanding in the United States is because of immigration. But Italy has a reproductive rate per couple of 1.4 per couple, and you know, and and break even is 2.2. In Germany, it's 1.6. In Great Britain, it's like 1.5. In the United States, it's I believe it's something like 1.7. So
+Well, it will change everything. And it's already starting to in the first world. You know, people are living. You know, realize that it's only been. You know, there's been no such thing as old age in Western in the world. Period. Prior to the 1950s, old age was unknown. People never lived long enough to worry about social security. Never worried about nursing homes. These are relatively new events. Only in the last 50 years, 100 years at the most. We are evolving, and in the Western world, our population rate is actually zero. Populate is actually negative population growth. Ah, the only reason why we're expanding in the United States is because of immigration. But Italy has a reproductive rate per couple of 1.4 per couple, and you know, and and break even is 2.2. In Germany, it's 1.6. In Great Britain, it's like 1.5. In the United States, it's I believe it's something like 1.7. So
 
 [01:58:46] Art Bell:  
 Immigration is the way things are going with immigration. We might as well set up a DMV in Tijuana. The way it's going.
@@ -1645,7 +1645,7 @@ I understand, Art, and I'm looking forward to solving those problems. I really a
 Sure.
 
 [02:15:14] Ronald Klatz:  
-And I think the people who lead the best lives are the ones who choose their problems wisely. And that's the kind of problem that I look forward to solving. I don't have an answer right now, but we can work on it. And if we have an extra hundred years to work on it, so much the better, don't you think?
+And I think the people who lead the best lives are the ones who choose their problems wisely. And that's the kind of problem that I look forward to solving. I don't have an answer right now, but we can work on it. And if we have an extra 100 years to work on it, so much the better, don't you think?
 
 [02:15:28] Art Bell:  
 But it must be that occasionally the people you work with have tangled with these seemingly somewhat intractable problems with regard to success.

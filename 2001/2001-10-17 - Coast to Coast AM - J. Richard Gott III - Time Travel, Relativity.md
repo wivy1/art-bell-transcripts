@@ -752,7 +752,7 @@ So you couldn't really take advantage of anything. If anything, they'd take adva
 That's right. So no, there's are no there are no interesting paradoxes like that.
 
 [00:52:32] Art Bell:  
-And as far as let's say that you had an opportunity to do it, this is a kind of a different sort of question, Professor. But if you could go 1,000 years into the future, would you do it, or would you? How much fear would you have that you would come back to a scalded, burned hulk of a planet that once held human life and now doesn't anymore? Thousand years from now.
+And as far as let's say that you had an opportunity to do it, this is a kind of a different sort of question, Professor. But if you could go 1,000 years into the future, would you do it, or would you? How much fear would you have that you would come back to a scalded, burned hulk of a planet that once held human life and now doesn't anymore? 1,000 years from now.
 
 [00:52:55] J. Richard Gott III:  
 I think if I came back 1,000 years in the future, I would find people here. I think that I mean if you ask me where I'd like to go in the future, I think I would be even more venturesome. I would go I would like to go about 200,000 years in the future. That's as long as human beings, our species, Homo sapiens, has been around on the Earth. And so, I'd like to go 200,000 years in the future and see what had become of the human race. See whether we were still surviving, and if so, what we were up to.

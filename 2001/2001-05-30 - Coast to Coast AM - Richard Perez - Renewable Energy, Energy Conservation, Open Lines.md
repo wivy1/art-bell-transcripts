@@ -3785,4 +3785,4 @@ It would be a great disaster for a while.
 Well, we'd have to see, wouldn't we?
 
 [03:36:55] Art Bell:  
-Yes, we'd have to see. All right, we're gonna. We're out of time. That's all there is for tonight. Tomorrow night we're going to talk again about shadow people. I've actually found somebody who has been investigating shadow people for the last 11 years. Long time, huh? Compared to how long we've been talking about it, and she's a doctor and she's got a website up. So you're going to want to check that out prior to her appearance. Eleven years in the works. I'm Art Bell. This is Coast to Coast AM. Ta-ta.
+Yes, we'd have to see. All right, we're gonna. We're out of time. That's all there is for tonight. Tomorrow night we're going to talk again about shadow people. I've actually found somebody who has been investigating shadow people for the last 11 years. Long time, huh? Compared to how long we've been talking about it, and she's a doctor and she's got a website up. So you're going to want to check that out prior to her appearance. 11 years in the works. I'm Art Bell. This is Coast to Coast AM. Ta-ta.
