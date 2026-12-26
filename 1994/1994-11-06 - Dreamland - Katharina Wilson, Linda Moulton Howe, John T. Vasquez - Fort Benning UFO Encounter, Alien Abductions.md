@@ -262,7 +262,7 @@ And I was going out in the backyard. We had woods behind our backyard, and I was
 You mean just kind of out wandering around in the woods?
 
 [00:25:19] Katharina Wilson:  
-Well, not really in the woods, but we had woods behind our house. We had a huge backyard, and I would be outside at night, you know, silly Katharina, you know, midnight to 2 a.m., going, "Gee, where are you?" You know, I'm expecting to see aliens. Although at that time, I wasn't quite sure what they would look like. And so that was '86 and '87. 
+Well, I would- well, not really in the woods, but we had woods behind our house. We had a huge backyard, and I would be outside at night, you know, silly Katharina, you know, midnight to 2 a.m., going, "Gee, where are you?" You know, I'm expecting to see aliens. Although at that time, I wasn't quite sure what they would look like. And so that was '86 and '87. 
 
 I was in a bookstore, and you know, I picked up this crazy book about UFOs called Intruders, and I started reading it, and my God, you know, it was like reading a story about myself.
 

@@ -1227,7 +1227,7 @@ Oh yes.
 And there was a three-hour tour that we had, and you know they did not indicate that it was the end of the Mayan calendar just last week. So I thought that was an interesting point. I also wanted to mention that the interesting thing about Chichen Itza was they did confirm that there are crystals within the pyramid there, and I think it's more than coincidence that there are very huge crystals in each pyramid, and I would guess that it would be crystals in the pyramid in Mars, and I wonder about your comment about this, Richard, in regard to is it possible that these crystals could all be aligned and so they're all coordinates, and that perhaps that could be responsible for the fact that we are in a certain time dimension, in that alignment could be that could be the key to the alignment that keeps us in this dimension. Is that possible?
 
 [01:55:39] Richard Kieninger:  
-Is so incredibly fascinating that so many things are possible that I haven't even begun to imagine and know absolutely nothing about that I would not poo-poo hardly anything anymore.
+This universe is so incredibly fascinating that so many things are possible that I haven't even begun to imagine and know absolutely nothing about that I would not poo-poo hardly anything anymore.
 
 [01:55:53] Art Bell:  
 Yeah, I've learned not to do that too. It always bites me in the butt later. All right, we don't have a lot of time here. East of the Rockies, you're on the air with Richard Kieninger and Art Bell.

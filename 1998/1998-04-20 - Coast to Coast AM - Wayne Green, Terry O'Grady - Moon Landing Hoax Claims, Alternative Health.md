@@ -2246,7 +2246,7 @@ A number of people have done this successfully, but what I highly recommend is t
 All right, but basically, here's the facts that I've got. It says Wayne says you can use two nickels, one glass of H2O water, baking soda, a two to nine volt battery, and this. The faxer says DJ in LA, listening to KABC. This will eventually heat up to thousands of degrees. True or false?
 
 [01:51:44] Wayne Green:  
-Will heat up more than the in other words, you'll get more heat out of it than the current that's going in. But with nickels, they are so large, and it takes oh probably two or three weeks before you will get the effect. What they find is that if they use powdered nickel or thin sheets of nickel, that they get the effect much faster.
+False. It will heat up more than the- in other words, you'll get more heat out of it than the current that's going in. But with nickels, they are so large, and it takes oh probably two or three weeks before you will get the effect. What they find is that if they use powdered nickel or thin sheets of nickel, that they get the effect much faster.
 
 [01:52:10] Art Bell:  
 All right, so you use two thin sheets of nickel,
@@ -2468,10 +2468,10 @@ It's really intriguing, and I guess I would need to talk to somebody who underst
 Good luck.
 
 [02:02:33] Art Bell:  
-These are the things I want to understand. All right,
+These are the things I want to understand. All right. First-
 
 [02:02:38] Wayne Green:  
-Could tie in with past lives. You don't know.
+Well, it could tie in with past lives. You don't know.
 
 [02:02:40] Art Bell:  
 That's absolutely right.
@@ -2480,19 +2480,37 @@ That's absolutely right.
 Or future lives.
 
 [02:02:42] Art Bell:  
-Yep. First time caller line. First time caller line, Wayne.
+Yep. First time caller line.
+
+[02:02:43] Wayne Green:  
+They seem to be-
+
+[02:02:44] Art Bell:  
+First time caller line, Wayne.
 
 [02:02:46] Caller 7:  
 Hello.
 
-[02:02:46] Art Bell:  
-Okay. Yes. Hello there. Are you there?
+[02:02:46] Wayne Green:  
+Okay.
+
+[02:02:47] Art Bell:  
+Yes. Hello there. Are you there?
 
 [02:02:48] Caller 7:  
-Hello, Mr. Green. Yes. Yeah. Yeah. You doing? It's great show tonight. Very interesting show.
+Hello, Mr. Green?
+
+[02:02:49] Art Bell:  
+Yes.
+
+[02:02:49] Wayne Green:  
+Yeah.
+
+[02:02:50] Caller 7:  
+Yeah, you doing? It's great show tonight. Very interesting show.
 
 [02:02:52] Art Bell:  
-Where are you?
+Thank you. Where are you?
 
 [02:02:53] Caller 7:  
 I'm calling from Chicago.

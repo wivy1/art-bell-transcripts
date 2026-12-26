@@ -350,10 +350,22 @@ Well, you know, my field is mass behavior.
 Yes.
 
 [00:48:20] Howard Bloom:  
-And the biggest mass behavior battle of our time is a battle between two cultures. It's been called, in fact, a clash of civilizations, not just by Samuel Huntington, the Harvard expert, but it's been called that by a guy named Osama bin Laden. And it is a clash, in his opinion, a doctrinal clash. He says it's a religious clash. It's a clash between, well, as I said, two civilizations, Michael Jackson to me represents one civilization, although that may seem like a peculiar choice. But you know, you mentioned that I've worked with rock stars, and you know that Michael Jackson is one of the people that I've worked with. So I have a very different opinion of him than the public does.
+And the biggest mass behavior battle of our time is a battle between two cultures. It's been called, in fact, a clash of civilizations, not just by Samuel Huntington, the Harvard expert, but it's been called that by a guy named Osama bin Laden. And it is a clash, in his opinion, a doctrinal clash. He says it's a religious clash. It's a clash between, well, as I said, two civilizations, Michael Jackson to me represents one civilization, although that may seem like a peculiar choice. But you know, you mentioned that I've worked with rock stars.
+
+[00:48:54] Art Bell:  
+That's right.
+
+[00:48:55] Howard Bloom:  
+And you know that Michael Jackson is one of the people that I've worked with. So I have a very different opinion of him than the public does. Osama-
 
 [00:49:01] Art Bell:  
-Okay. Well, then stop there. Okay, go ahead. Fine. Unleash that on us.
+Okay. Well, then stop there.
+
+[00:49:03] Howard Bloom:  
+Okay, go ahead.
+
+[00:49:04] Art Bell:  
+Fine. Unleash that on us.
 
 [00:49:07] Howard Bloom:  
 Okay. Michael Jackson is the most astonishing person I have ever met in my life, and I've worked with some extraordinarily important, interesting people. You know, I've worked with. I helped build the career for Prince. I worked with Billy Idol. I worked with Paul Simon. I worked with John Mellencamp. I worked with Bette Midler. A lot of very, very impressive people,

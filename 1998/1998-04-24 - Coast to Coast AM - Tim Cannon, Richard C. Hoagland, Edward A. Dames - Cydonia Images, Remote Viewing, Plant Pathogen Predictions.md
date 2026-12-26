@@ -5,7 +5,7 @@
 **Topics:** Cydonia Images, Remote Viewing, Plant Pathogen Predictions  
 
 [00:00:27] Art Bell:  
-From the high desert in the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones, stretching from the exotic Hawaiian and Asian island chains out west, all the way eastward to the Caribbean and the U.S. Virgin Islands. Good morning there in St. Thomas. South into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell. Hello there. A Friday night, Saturday morning, and a lot to do. The third set of photographs from Cydonia are in. And while I don't want to steal Richard C. Hoagland's thunder, I do have a couple of faxes here, emails rather, from two people who have seen them. Now, if you go and you look at the raw data, you're not going to see much. You're going to see a few interesting features along a ridge line, and you're going to see some pretty good definition a pretty damn good photograph. But they missed the fort. They were supposed to get the fort, and they missed that. What they did get, though, seems significant. I'll read you two quick emails. Art, I'm sure you've seen the third set of Mars photos by now. Well, the debate is finally over. Nobody can refute what's on those images. We are not alone. Confirmation date 4/23/98, Barry in Arizona. Then there is this. My Art, I just looked at the third set of Cydonia photographs and those are definitely pyramids. They're covered with sand from Martian deny it, Brian? So at ten thirty we will tap Richard C. Hoagland on the shoulder, and we'll find out what the story is. Now he's trying to get hold of Keith Rowland, who is probably just about going to make it home any minute now, and we're going to try to get these enhanced images up there for you. Don't look at the ones that are up there now, even though they're very good. The strip photographs are very good. It is the enhancements that you have got to see. Until you get to the enhancements, you have not seen the right thing. And we're going to get to Tim Cannon in a moment, who once a month does a bit of an update on the Art Bell Chat Club. That coming up. 800-562-6438. One more item: the Baygen wind-up lantern on sale tonight through Monday only. Actually, for a week it'll be for one week if supplies hold. Now, normally the Baygen lantern, made of yellow high impact ABS plastic, built-in handle, weighs four pounds, comes with a spare bulb and a charger included. But basically, you can wind it for 30 seconds, and the light goes for three minutes. And you get a charger, so if you wanted, you know, you would normally keep it charged, and that would go two hours. But you could always, in an emergency, get light by cranking. It comes with a five-year warranty. It's built like a tank. Call Bob Crane in the morning; he'll get one on the way to you. At 1-800-522-8863, 1-800-522-8863. Actually, on Saturday morning, you call him at nine o'clock, nine a.m. to one p.m. on Saturday, and then of course Monday morning at seven thirty. Big sale on the Baygen wind-up lantern. CNN did a big. I'm sure you saw it on CNN. They love the Baygen products, and so should you, because in any emergency, you're going to need light information, emergency supplies. This ought to be right in your emergency supplies. Call Bob Crane Saturday morning at nine Pacific. 1-800-522-8863. Now there are not Art Bell fan clubs. Art Bell doesn't want fan clubs, but we do seem to have a proliferating a group of Art Bell chat clubs. I understand there may be as many as fifty of them now scattered across the nation, and obviously we cannot report on all of their activities now. It would be too overwhelming. But here is the international coordinator of the chat clubs from well normally from Denver, but tonight he's coming to us for some reason from Red's Coffee House in San Diego, California. Here's Tim Cannon. Tim, hi there. What, coming up on fifty clubs, something like that?
+From the high desert in the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these many prolific time zones, stretching from the exotic Hawaiian and Asian island chains out west, all the way eastward to the Caribbean and the U.S. Virgin Islands. Good morning there in St. Thomas. South into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM. I'm Art Bell. Hello there. A Friday night, Saturday morning, and a lot to do. The third set of photographs from Cydonia are in. And while I don't want to steal Richard C. Hoagland's thunder, I do have a couple of faxes here, emails rather, from two people who have seen them. Now, if you go and you look at the raw data, you're not going to see much. You're going to see a few interesting features along a ridge line, and you're going to see some pretty good definition because it's a pretty damn good photograph. But they missed the fort. They were supposed to get the fort, and they missed that. What they did get, though, seems significant. I'll read you two quick emails. Art, I'm sure you've seen the third set of Mars photos by now. Well, the debate is finally over. Nobody can refute what's on those images. We are not alone. Confirmation date 4/23/98, Barry in Arizona. Then there is this. "Hi, Art, I just looked at the third set of Cydonia photographs and those are definitely pyramids. They're covered with sand from Martian dust storms. Who can deny it?" Brian. So at ten thirty we will tap Richard C. Hoagland on the shoulder, and we'll find out what the story is. Now he's trying to get hold of Keith Rowland, who is probably just about going to make it home any minute now, and we're going to try to get these enhanced images up there for you. Don't look at the ones that are up there now, even though they're very good. The strip photographs are very good. It is the enhancements that you have got to see. Until you get to the enhancements, you have not seen the right thing. And we're going to get to Tim Cannon in a moment, who once a month does a bit of an update on the Art Bell Chat Club. That coming up. 800-562-6438. One more item: the Baygen wind-up lantern on sale tonight through Monday only. Actually, for a week it'll be for one week if supplies hold. Now, normally the Baygen lantern, made of yellow high impact ABS plastic, built-in handle, weighs four pounds, comes with a spare bulb and a charger included. But basically, you can wind it for 30 seconds, and the light goes for three minutes. And you get a charger, so if you wanted, you know, you would normally keep it charged, and that would go two hours. But you could always, in an emergency, get light by cranking. It comes with a five-year warranty. It's built like a tank. Call Bob Crane in the morning; he'll get one on the way to you. At 1-800-522-8863, 1-800-522-8863. Actually, on Saturday morning, you call him at nine o'clock, nine a.m. to one p.m. on Saturday, and then of course Monday morning at seven thirty. Big sale on the Baygen wind-up lantern. CNN did a big. I'm sure you saw it on CNN. They love the Baygen products, and so should you, because in any emergency, you're going to need light information, emergency supplies. This ought to be right in your emergency supplies. Call Bob Crane Saturday morning at nine Pacific. 1-800-522-8863. Now there are not Art Bell fan clubs. Art Bell doesn't want fan clubs, but we do seem to have a proliferating a group of Art Bell chat clubs. I understand there may be as many as fifty of them now scattered across the nation, and obviously we cannot report on all of their activities now. It would be too overwhelming. But here is the international coordinator of the chat clubs from well normally from Denver, but tonight he's coming to us for some reason from Red's Coffee House in San Diego, California. Here's Tim Cannon. Tim, hi there. What, coming up on fifty clubs, something like that?
 
 [00:05:25] Tim Cannon:  
 Ah, forty-eight.
@@ -41,7 +41,7 @@ Yeah, I haven't heard those myself. I'd like to hear those myself. All right, Ti
 Well, thank you, sir.
 
 [00:06:08] Art Bell:  
-And keep the cells growing. Okay, you take care, Tim Cannon. As you can readily hear, these are clubs. These are not fan clubs, which would be the last thing I would ever want. These instead are places where people can gather and listen, obviously, to the same kind of guests that we have here on the program. In fact, the very same. In fact, I'm amazed at the guests they're getting. A dozen states reportedly plan to block Microsoft from making its June shipment of Windows 98. The much-awaited update to the company's Windows 95 operating system. The states plan to act within two weeks to halt shipments until they can hold hearings on Microsoft's alleged anti-competitive practices, according to ZDNet, a high-tech online news service owned by Ziff Davis Publishing Company. Why don't they leave Bill Gates alone? My God, doesn't he already have enough trouble? Windows 98 crashed in its initial demonstration with Bill Gates right up there on stage. The poor guy. What is all this anyway? Why man not allowed to be as successful as he can be? I think it's a bunch of fertilizer myself. I think that'll leave Bill Gates alone. I've said this for some time. Even having said that, however, I certainly will not try out Windows 98 anyway right away. I have learned through a long string of hard won wisdom that it is not necessarily a good thing to be the first one to try something, and that especially goes for new operating systems. First, you've got to listen. You've got to run a tape recorder and listen for the screams from hell of those who have first tried. And if you don't hear the screams, or once you hear them beginning to fade, then and only then should a cautious computer user load any new operating system into their computer. And even then, they should do it at the beginning of a weekend when they have lots of time to find out why flames shot out of the top of their computer upon loading the first new operating system. It's usually my experience anyway. All right, it is coming up on the bottom of the hour. The new Mars Cydonia photographs are in. Whether or not we get them on the site in time is question. I'd be betting on yes, but we'll see. In a moment, we'll connect with Richard C. Hoagland and see what he has to say about the new, enhanced images from Cydonia. I understand they're a real shocker. We'll be right back.
+And keep the cells growing. Okay, you take care, Tim Cannon. As you can readily hear, these are clubs. These are not fan clubs, which would be the last thing I would ever want. These instead are places where people can gather and listen, obviously, to the same kind of guests that we have here on the program. In fact, the very same. In fact, I'm amazed at the guests they're getting. A dozen states reportedly plan to block Microsoft from making its June shipment of Windows 98. Oh, no! The much-awaited update to the company's Windows 95 operating system. The states plan to act within two weeks to halt shipments until they can hold hearings on Microsoft's alleged anti-competitive practices, according to ZDNet, a high-tech online news service owned by Ziff Davis Publishing Company. Why don't they leave Bill Gates alone? My God, doesn't he already have enough trouble? Windows 98 crashed in its initial demonstration with Bill Gates right up there on stage. The poor guy. What is all this anyway? Why is a man not allowed to be as successful as he can be? I think it's a bunch of fertilizer myself. I think that'll leave Bill Gates alone. I've said this for some time. Even having said that, however, I certainly will not try out Windows 98 anyway right away. I have learned through a long string of hard won wisdom that it is not necessarily a good thing to be the first one to try something, and that especially goes for new operating systems. First, you've got to listen. You've got to run a tape recorder and listen for the screams from hell of those who have first tried. And if you don't hear the screams, or once you hear them beginning to fade, then and only then should a cautious computer user load any new operating system into their computer. And even then, they should do it at the beginning of a weekend when they have lots of time to find out why flames shot out of the top of their computer upon loading the first new operating system. It's usually my experience anyway. All right, it is coming up on the bottom of the hour. The new Mars Cydonia photographs are in. Whether or not we get them on the site in time is an open question. I'd be betting on yes, but we'll see. In a moment, we'll connect with Richard C. Hoagland and see what he has to say about the new, enhanced images from Cydonia. I understand they're a real shocker. We'll be right back.
 
 [00:09:25] Unknown Speaker 1 (recording):  
 The talk station, AM 1500 KSTP.
@@ -80,7 +80,13 @@ Boy,
 Made perfect sense. So when I looked at these pictures 15 years ago, God, has it been that long? 15 years ago, I'm looking at this complex and I'm seeing indications, just hints, on the Viking data that what we're looking at are huge versions of Paolo Soleri's vision. It's taken us now 15 years for me to sit here tonight, looking at this computer screen, looking at the absolute overwhelming confirmation of that model.
 
 [00:17:51] Art Bell:  
-All right, the third set of photographs to be taken by the satellite were to be everybody had hoped of the fort. Yep. They didn't quite get that, did they?
+All right, the third set of photographs to be taken by the satellite were to be, everybody had hoped, of what's called the fort.
+
+[00:18:01] Richard C. Hoagland:  
+Yep.
+
+[00:18:02] Art Bell:  
+They didn't quite get that, did they?
 
 [00:18:03] Richard C. Hoagland:  
 No, he missed again. Malin has missed now twice in his aiming for some reason, and what he got was a strip that runs northeast to southwest down across the main pyramid, which is the big guy, which we all at one time wanted to see, and the city square was four littler guys that are arranged in this very interesting 90 degree angle pattern, and then a couple of smaller pyramids. I mean, when we say smaller, these things are still like a mile on a side, but the main target, the main focus of interest, the thing that looked so geometric for all these years, even on the 50 meter per pixel Viking images, the fort, the eastern side of the fort, that huge, deep, rectangular light well that goes down to darkness and blackness, he missed that. Now the reason that's important is because that will be the kind of quintessence of a climax for this. If we had gotten that picture, we would have seen at morning sun deep into that rectangular space, and our prediction is there will be levels and levels and levels of very complex geometry, protected from the wind, protected from the sandstorms, protected from erosion, which unequivocally would nail it for anybody that this is an exquisite, one-time, magnificent artificial complex.
@@ -221,7 +227,7 @@ But half a million years of sandstorms will tend to do in architecture. Yeah. Lo
 Oh well, I'm so happy for you. I just again, I want to warn people because a lot of times they look at what you have, same thing you've looked at, and they don't see what you, or an archaeologist, or an astronomer, see clearly.
 
 [00:28:46] Richard C. Hoagland:  
-Well, if the folks who are faxing you and emailing you this afternoon are not using the programs that we have, and I presume they're not because these are you know pretty good programs, when they see what we've gotten out of these same pictures, their raves are going to turn into superlatives that are beyond description. Because it is neat, it is amazing, it's consistent, and we have only just begun. Now, before I leave you, just one more thing. Tomorrow night, for a select group of people, you're going to get a chance to pictures up close and personal for the first time, and I really think it's incredibly elegant that the timing worked out. Art, that the first group of people that are going to get to see this are your listeners in an Art Bell chat club.
+Well, if the folks who are faxing you and emailing you this afternoon are not using the programs that we have, and I presume they're not because these are you know pretty good programs, when they see what we've gotten out of these same pictures, their raves are going to turn into superlatives that are beyond description. Because it is neat, it is amazing, it's consistent, and we have only just begun. Now, before I leave you, just one more thing. Tomorrow night, for a select group of people, you're going to get a chance to see these pictures up close and personal for the first time, and I really think it's incredibly elegant that the timing worked out. Art, that the first group of people that are going to get to see this are your listeners in an Art Bell chat club.
 
 [00:29:27] Art Bell:  
 You know what I would actually like to do after you do the demonstration next week. I would like to talk to the people who have had the privilege of being in the room and having you show them exactly what you mean. And I want to talk to that group of people versus people who randomly view the photographs on the web. So I'll probably be doing that next week. Anyway, you're going to be there when and all the rest.
@@ -524,7 +530,7 @@ Some protons will hit right about now. So while you're on the air, while we're o
 So, in other words, you think? Are you saying this could be the precursor event itself?
 
 [01:02:11] Edward A. Dames:  
-No, no, I am not. What the precursor event will be, except that we know it will be at least an X class flare. At least meaning it could be a very large X class flare. That's all that we know. Is there will be a precursor? It will be big, and we think a lot bigger than the one on the 23rd, which is a normal X class flare. The kill shot, what we're calling a series of kill shots that we think is going to occur as early as '99. I want to talk about that. I want to make sure that your listeners understand that at PSI TECH we say our statement is that we predicate that kill shot upon the use of a nuclear weapon in on the Korean Peninsula.
+No, no, I am not. I am not sure what the precursor event will be, except that we know it will be at least an X class flare. At least meaning it could be a very large X class flare. That's all that we know, is there will be a precursor. It will be big, and we think a lot bigger than the one on the 23rd, which is a normal X class flare. The kill shot, what we're calling a series of kill shots that we think is going to occur as early as '99. I want to talk about that. I want to make sure that your listeners understand that at PSI TECH we say our statement is that we predicate that kill shot upon the use of a nuclear weapon in on the Korean Peninsula.
 
 [01:03:00] Art Bell:  
 Well, that was going to be the next place I was going to be going because I've got news about Korea. I've got a lot of news about.
@@ -713,13 +719,25 @@ I know. And they're going to be big.
 We've been getting F4s, even F5s, the strongest you can get. Horrible, horrible. One went through Nashville, and I talked to the people in Nashville about it.
 
 [01:24:24] Edward A. Dames:  
-Horrible tornadoes. I'd like to say a couple more things about predictions and predictive data, and then I think I'd like to drop that subject and talk to you about some. Actually pursue some of the requests that you had on earlier shows about things that you wanted PSI TECH one thing is in earlier shows. In order to bring closure to this, I've mentioned that the pollinators are dying. Now we know that from science. Science has been telling us that bees, in particular, absolutely talk about bees. Bees are dying off in the American Northeast
+Horrible tornadoes. I'd like to say a couple more things about predictions and predictive data, and then I think I'd like to drop that subject and talk to you about some. Actually pursue some of the requests that you had on earlier shows about things that you wanted PSI TECH to look at.
+
+[01:24:44] Art Bell:  
+Oh yes.
+
+[01:24:46] Edward A. Dames:  
+But one thing is, in earlier shows, in order to bring closure to this, I've mentioned that the pollinators are dying. Now we know that from science. Science has been telling us that bees, in particular-
+
+[01:25:00] Art Bell:  
+Absolutely.
+
+[01:25:00] Edward A. Dames:  
+I want to talk about bees. Bees are dying off in the American Northeast because of a bee mite.
 
 [01:25:06] Art Bell:  
-Because of a bee mite.
+Right.
 
 [01:25:06] Edward A. Dames:  
-Right. And probably in France, at least the speculation that they're dying en masse because of pesticides. But I will tell you why most of the bees are dying. In fact, right now I'm back in Los Angeles.
+And probably in France, at least the speculation that they're dying en masse because of pesticides. But I will tell you why most of the bees are dying. In fact, right now I'm back in Los Angeles.
 
 [01:25:20] Art Bell:  
 Yes, sir.
@@ -830,10 +848,16 @@ Ed, when I first got the tape. I frankly expected a pretty good, fairly professi
 And we poured a lot of money into it.
 
 [01:34:06] Art Bell:  
-I'm sure you did. I'm sure you did. So anyway, again, I ask you this every time you're on, and I wonder if you have any update getting these tapes out and allowing people out there to do what you do. We're down line a little bit now, and you couldn't predict what effect it would have having so many people being able view. Now there must be quite a few of them out there by now. What effect is it having?
+I'm sure you did. I'm sure you did. So anyway, again, I ask you this every time you're on, and I wonder if you have any update getting these tapes out and allowing people out there to do what you do. We're down line a little bit now, and you couldn't predict what effect it would have having so many people being able to remote view. Now there must be quite a few of them out there by now. What effect is it having?
 
 [01:34:37] Edward A. Dames:  
-Well, first let me say that there are. I think there are a lot of people who have seen what PSI TECH has done, and there are a number, a tremendous number of dilettantes who are advertising themselves as instructors, as remote viewing instructors, that are popping up all over the place. So we must have done something right. But the bottom line is, if you want to learn this effectively, the way that we used it in military operations and life or death operations, right? Then you're going to have to get these tapes because it's the only way to do it. And if you can't afford the tapes, then go to a library and see if the library your library ordered them. There are checklists inside the boxes that come with these tapes, and you'll need those too. But the effects that we've seen, I may be putting myself out of business quicker than I thought. I was going to give it maybe five years before I started to fear for my job. Well, it looks like it may be a lot sooner than that.
+Well, first let me say that there are. I think there are a lot of people who have seen what PSI TECH has done, and there are a number, a tremendous number of dilettantes who are advertising themselves as instructors, as remote viewing instructors, that are popping up all over the place. So we must have done something right. But the bottom line is, if you want to learn this effectively, the way that we used it in military operations and life or death operations,
+
+[01:35:06] Art Bell:  
+Right.
+
+[01:35:07] Edward A. Dames:  
+Then you're going to have to get these tapes because it's the only way to do it. And if you can't afford the tapes, then go to a library and see if the library- your library has ordered them. There are checklists inside the boxes that come with these tapes, and you'll need those too. But the effects that we've seen, I may be putting myself out of business quicker than I thought. I was going to give it maybe five years before I started to fear for my job. Well, it looks like it may be a lot sooner than that.
 
 [01:35:36] Art Bell:  
 Well, but it's a good thing that you.
@@ -854,7 +878,7 @@ A fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-84
 Once again, here I am, Major Ed Dames. PSI TECH's Ed Dames is my guest, and we'll get back to him in a moment.  All right. If I don't ask Major Ed Dames about this, I would be strung up. A million people have sent me faxes, Ed, wanting to know you made a sort of passing As you know, we're getting remarkable images now from the Cydonia region of Mars that would suggest that there is an ancient civilization that was on that planet one time. Remarkably old structures, difficult to see, but generally the geologists are seeing it. The astronomers are seeing it. They're saying it's unambiguous. Yes, indeed, there was life on Mars. And you, during one of our programs, said something in Mars or on Mars or in Mars is waking up, and a million people want to know what it is. What you meant by that?
 
 [01:38:15] Edward A. Dames:  
-Really have to go out on a limb on this one.
+Well, I'll really have to go out on a limb on this one.
 
 [01:38:18] Art Bell:  
 Well, you're usually pretty comfortable out there.
@@ -890,7 +914,13 @@ But I want to talk to you about this thing that's moving in there.
 Please.
 
 [01:42:31] Edward A. Dames:  
-We've begun in house only, and this is the first time I've talked about this in public. In house, that is within PSI TECH. Over the years, we have called this particular structure a tachyon involved in time travel, it is like a relay station. Things are sent through it from other places.
+We've begun in house only, and this is the first time I've talked about this in public. In house, that is within PSI TECH. Over the years, we have called this particular structure a tachyon station.
+
+[01:42:44] Art Bell:  
+A tachyon station.
+
+[01:42:45] Edward A. Dames:  
+Because it appears to be involved in time travel. It is like a relay station. Things are sent through it from other places.
 
 [01:42:56] Art Bell:  
 Oh, now you're talking my language.
@@ -956,16 +986,22 @@ I think it would be justified upon what we will probably be able what NASA will 
 Great. Do you get any sense at all? And now this is probably something you can't answer. But do you get any sense at all of an evil nature or the nature of these things, anything at all?
 
 [01:47:22] Edward A. Dames:  
-They appear to be just the embryonic form of humanoids that have been in hibernation for a long, long time. Now there's other tangential information that we have, but it can't be validated. There's no feedback. So I you know as a responsible officer in my company, you know I can only go out on them so far. Right. This is already as far as I want to go.
+They appear to be just the embryonic form of humanoids that have been in hibernation for a long, long time. Now there's other tangential information that we have, but it can't be validated. There's no feedback. So I you know as a responsible officer in my company, you know I can only go out on a limb so far.
+
+[01:47:43] Art Bell:  
+Right.
+
+[01:47:43] Edward A. Dames:  
+This is already as far as I want to go.
 
 [01:47:46] Art Bell:  
 All right. All right. All right. All right. We'll let people chew that one over.
 
 [01:47:50] Edward A. Dames:  
-I will say one more thing, however. They do they these particular embryonic forms appear to be connected in some earlier Martian race, and that's all I know. That I want to say is there.
+I will say one more thing, however. They do they these particular embryonic forms appear to be connected in some way with the earlier Martian race, and that's all I know. That I want to say.
 
 [01:48:10] Art Bell:  
-I can't resist this earlier Martian race of humanoid type creatures.
+Is there- I can't resist. This earlier Martian race of humanoid type creatures?
 
 [01:48:17] Edward A. Dames:  
 They were humanoid. They were human.
@@ -1058,7 +1094,7 @@ The talk station, AM 1500 KSTP. 1500 KSTP.
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255.
 
 [01:57:06] Art Bell:  
-Good morning. I've got the news on the sun. There is no question about it. There has been an X class event on the sun, and I'll read you what I've got. My guest is Major Ed Dames, and he'll be back in a moment. IPS propagation warning. This comes from the Australian Forecast Centre. Degraded HF propagation conditions expected from the 25th through the 27th of April '98, mid to high latitudes, especially during local night hours and after local dawn. Also, wave fadeouts may become more frequent as the solar region that produced the recent X1 flare rotates onto the visible disk. I have a potential satellite anomaly warning. Current conditions: energetic protons at greater than 10 MeV have increased to event levels of 10 PFU following a Class X 2.1 proton flare from active sunspot region 8100. Proton densities are still slowly climbing. This may or may not affect the current shuttle mission. Electrical upset activity could occur on spacecraft in high altitude and high inclination orbits that cross through the high latitude aural auroral rather make that and polar regions. So indeed, over the next hours, the effect of this X class flare is going to be felt. Now, right now, folks, for those of you here on Earth, you should not be overly concerned. I think that many would suggest it's a good time to stay out of the sun, but there has been a rather major event, and I wanted to get that on the air, and so there is the news. I have additional big news. Now I hope that everything We've been waiting hours for this. Richard C. Hoagland has remarkably, wonderfully enhanced photographs from the third set of Cydonia pictures that were taken earlier yesterday. Now, these are nothing short of staggering and remarkable. Normally, I find it very difficult to see the kind of geology that Richard sees and that, in fact, geologists see because I don't have a trained eye to look at this kind of thing. But even I can see a massive tetrahedral ruin that cannot possibly be, I repeat, cannot possibly be a natural formation. It simply cannot be. If you want to see what I'm talking about, now, finally, Keith has returned and he has posted them in. If you want to see them, here's how you see them. Go to `www.artbell.com`. Scroll down to the name Richard C. Hoagland. He was a guest earlier tonight, raving about this. Scroll to Richard C. Hoagland's name. Click on it, and then just wait. And I hope the websites can handle all of the traffic that's about to occur, because what's up there is nothing short of staggering. So I repeat, else you do, whatever else you do tonight or tomorrow, get to a computer, go to my website, scroll down to the name Richard C. Hoagland, and take a look at each one of the items marked new. It will blow your mind, and they are up there as of right now. And I'm simply glad that I got to jump on everybody, and I made sure that I got to see them before I told you they were there. So that's quite a bit of stuff that I just had to get out. We will of course get back to a Major Ed Dames in just a moment, and it is specifically by the way there was no coordination here at all. It is the tetrahedral form on Mars. Just before I go to commercials, Ed, do you have access to a computer?
+Good morning. I've got the news on the sun. There is no question about it. There has been an X class event on the sun, and I'll read you what I've got. My guest is Major Ed Dames, and he'll be back in a moment. IPS propagation warning. This comes from the Australian Forecast Centre. Degraded HF propagation conditions expected from the 25th through the 27th of April '98, mid to high latitudes, especially during local night hours and after local dawn. Also, wave fadeouts may become more frequent as the solar region that produced the recent X1 flare rotates onto the visible disk. I have a potential satellite anomaly warning. Current conditions: energetic protons at greater than 10 MeV have increased to event levels of 10 PFU following a Class X 2.1 proton flare from active sunspot region 8100. Proton densities are still slowly climbing. This may or may not affect the current shuttle mission. Electrical upset activity could occur on spacecraft in high altitude and high inclination orbits that cross through the high latitude aural auroral rather make that and polar regions. So indeed, over the next hours, the effect of this X class flare is going to be felt. Now, right now, folks, for those of you here on Earth, you should not be overly concerned. I think that many would suggest it's a good time to stay out of the sun, but there has been a rather major event, and I wanted to get that on the air, and so there is the news. I have additional big news. Now I hope that everything holds together. We've been waiting hours for this. Richard C. Hoagland has remarkably, wonderfully enhanced photographs from the third set of Cydonia pictures that were taken earlier yesterday. Now, these are nothing short of staggering and remarkable. Normally, I find it very difficult to see the kind of geology that Richard sees and that, in fact, geologists see because I don't have a trained eye to look at this kind of thing. But even I can see a massive tetrahedral ruin that cannot possibly be, I repeat, cannot possibly be a natural formation. It simply cannot be. If you want to see what I'm talking about, now, finally, Keith has returned and he has posted them in. If you want to see them, here's how you see them. Go to `www.artbell.com`. Scroll down to the name Richard C. Hoagland. He was a guest earlier tonight, raving about this. Scroll to Richard C. Hoagland's name. Click on it, and then just wait. And I hope the websites can handle all of the traffic that's about to occur, because what's up there is nothing short of staggering. So I repeat, whatever else you do, whatever else you do tonight or tomorrow, get to a computer, go to my website, scroll down to the name Richard C. Hoagland, and take a look at each one of the items marked new. It will blow your mind, and they are up there as of right now. And I'm simply glad that I got to jump on everybody, and I made sure that I got to see them before I told you they were there. So that's quite a bit of stuff that I just had to get out. We will of course get back to a Major Ed Dames in just a moment, and it is specifically by the way there was no coordination here at all. It is the tetrahedral form on Mars. Just before I go to commercials, Ed, do you have access to a computer?
 
 [02:01:44] Edward A. Dames:  
 Yes.
@@ -1076,7 +1112,7 @@ A massive tetrahedral ruin.
 Okay, I'll take a look.
 
 [02:02:09] Art Bell:  
-All right, good. Let me go to commercial.    Oh, you know this. I ran that extra commercial just so I could sit here and look. This is the first time that I have looked at pictures of this kind that have been put up there and gone, oh my God! There is no way in hell nature did that on Mars or anywhere So if you get an opportunity to get on my website, oh my! What we're looking at on Mars, thanks to the third set of photographs, they're going to have to do more photographs of the Cydonia region. But now I see what the faxers said. Can there really be any question at all about this? Are these really? It's just impossible. Anyway, back now to my guest Ed Dames. Ed, are you there?
+All right, good. Let me go to commercial.    Oh, you know this. I ran that extra commercial just so I could sit here and look. This is the first time that I have looked at pictures of this kind that have been put up there and gone, oh my God! There is no way in hell nature did that on Mars or anywhere else. Oh, my! So if you get an opportunity to get on my website, oh my! What we're looking at on Mars, thanks to the third set of photographs, they're going to have to do more photographs of the Cydonia region. But now I see what the faxers said. Can there really be any question at all about this? Are these really? It's just impossible. Anyway, back now to my guest Ed Dames. Ed, are you there?
 
 [02:03:29] Edward A. Dames:  
 I'm here.
@@ -1433,7 +1469,7 @@ Hi, this is Stephen from San Clemente, California.
 Hi, Stephen.
 
 [02:29:18] Caller 4 (Stephen):  
-I'd like to ask Major Dames if he's ever heard of dynamic adaptive strategy, the new type of psychic type clairvoyant thing that's I have innovated. Because he seems to think that he was the only kid on the block earlier when he said that his company is the only thing that can do that. My new idea with the dynamic adaptive strategy is to put a timeline something that he said he was a little bit weak on with his remote viewing, because DAS I can predict something down to the exact minute.
+I'd like to ask Major Dames if he's ever heard of dynamic adaptive strategy, the new type of psychic type clairvoyant thing that's I have innovated. Because he seems to think that he was the only kid on the block earlier when he said that his company is the only thing that can do that. My new idea with the dynamic adaptive strategy is to put a timeline on things, and it's something that he said he was a little bit weak on with his remote viewing, because DAS I can predict something down to the exact minute.
 
 [02:30:14] Art Bell:  
 Oh, all you need to do is establish a track record and prove it.
@@ -1502,10 +1538,28 @@ The talk station, AM fifteen hundred KSTP. To Dreamland, Sunday nights at nine o
 To talk with Art Bell in the Kingdom of Nye, From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the USA, then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:37:49] Art Bell:  
-Let me tell you something. This is going to be the weekend when a lot of people are going to go. Oh my God! The photographs on the website are, in my opinion, conclusive. And I've got a layman's opinion. I can only imagine what the experts are going to say about all of this. Before this weekend ends, you've got to get up there. `www.artbell.com`. Scroll down into the guest area. Click on the name Richard C. Hoagland and take a look at the first and the new photographs. I'm getting two reactions from my audience by fax, by email, by the people who are seeing it, who believe it, and know Richard would not fake something like this. Are going, of course, oh my God! Another reaction, typical, is one I've got here from Dave, who says, "Hey Art, the artificial stuff that you see on the website came from a Hollywood studio. It can't be real." And that's sort of in the denial category. So, it really is quite startling, even to the average eye, and that's been the problem all along. The average eye is not calibrated to look at old ruins, but beyond question, beyond question, what you see there was put there long ago, and I think most people, average people now, all of a sudden are going to agree. I guess it is quite a birthday present for Richard C. Hoagland. All right, my guest Ed Dames, a whole slew of people waiting to ask Ed questions, and so if you're there, Ed, we'll plunge back into it. But before we do, your remote viewing tapes are available. Module one and module two. Module two is the real meat. Module one is an introduction. If they would like to acquire these tapes, they can get your website, and we have a link to your website. If anybody can get to it right now, or there is an eight hundred number that's good 24 hours a day. And what is that?
+Let me tell you something. This is going to be the weekend when a lot of people are going to go. Oh my God! The photographs on the website are, in my opinion, conclusive. And I've got a layman's opinion. I can only imagine what the experts are going to say about all of this. Before this weekend ends, you've got to get up there. `www.artbell.com`. Scroll down into the guest area. Click on the name Richard C. Hoagland and take a look at the first and the new photographs. I'm getting two reactions from my audience by fax, by email, by the people who are seeing it, who believe it, and know Richard would not fake something like this. Are going, of course, oh my God! Another reaction, typical, is one I've got here from Dave, who says, "Hey Art, the artificial stuff that you see on the website came from a Hollywood studio. It can't be real." And that's sort of in the denial category. So, it really is quite startling, even to the average eye, and that's been the problem all along. The average eye is not calibrated to look at old ruins, but beyond question, beyond question, what you see there was put there long ago, and I think most people, average people now, all of a sudden are going to agree. I guess it is quite a birthday present for Richard C. Hoagland. All right, my guest Ed Dames, a whole slew of people waiting to ask Ed questions, and so if you're there, Ed, we'll plunge back into it. But before we do, your remote viewing tapes are available. Module one and module two. Module two is the real meat. Module one is an introduction. If they would like to acquire these tapes, they can get them, of course, on your website, and we have a link to your website. If anybody can get to it right now, or there is an eight hundred number that's good 24 hours a day. And what is that?
 
-[02:41:29] Edward A. Dames:  
-That's a 1-888-878-0333. Okay. Or they can write us if they'd like at PO Box three seven six two, Beverly Hills, California nine zero two one two.
+[02:41:27] Edward A. Dames:  
+That's a 1-888-
+
+[02:41:29] Art Bell:  
+Right.
+
+[02:41:30] Edward A. Dames:  
+878-0333.
+
+[02:41:34] Art Bell:  
+Okay.
+
+[02:41:35] Edward A. Dames:  
+Or they can write us if they'd like at PO Box three seven six two.
+
+[02:41:40] Art Bell:  
+Right.
+
+[02:41:41] Edward A. Dames:  
+Beverly Hills, California nine zero two one two.
 
 [02:41:46] Art Bell:  
 Two one two. All right, excellent. I heartily recommend them. They are superb productions. They took a long time coming out of the chute, and a lot of people first worried that Ed Dames was going to sell these tapes, take all the money, run to an undesignated spot in the Pacific, and escape forevermore, and live with native girls and palm fronds and all the rest of that. But it didn't work out that way, and the tapes indeed did reach the people. And from what I've heard, they really like them.
@@ -1838,13 +1892,13 @@ It's an ongoing project. We're taking our time and enjoying it. It's a break fro
 Sure,
 
 [03:02:57] Edward A. Dames:  
-We're working a few aircraft accidents other things, and this is a more pleasant thing. We know where the we know down to within oh twenty mile radius where the aircraft is now. It's just a matter of time, and then we'll get on the plane, go out, tag it, and
+We're working a few aircraft accidents now and other things, and this is a more pleasant thing. We know where the we know down to within oh twenty mile radius where the aircraft is now. It's just a matter of time, and then we'll get on the plane, go out, tag it, and
 
 [03:03:17] Art Bell:  
-That'd rock the world.
+That'd rock the world, okay.
 
 [03:03:19] Edward A. Dames:  
-Okay. Yeah, and it'll do a lot to boost the. It's ground truth. We provide ground truth in this case, and it boosts the credibility of the tool that we use. Those kinds of things.
+Yeah, and it'll do a lot to boost the. It's ground truth. We provide ground truth in this case, and it boosts the credibility of the tool that we use. Those kinds of things.
 
 [03:03:30] Art Bell:  
 All right, back to the lines we go. First time caller line. You're on the air with Major Ed Dames. Hi.
@@ -1859,10 +1913,10 @@ Santa Monica.
 Yes.
 
 [03:03:41] Art Bell:  
-That's home turf for Ed. All right.
+That's home turf for Ed.
 
 [03:03:43] Caller 10 (Lynn):  
-So what I was wondering is, Ed is getting a little tired of being known as the prophet of doom and gloom. Whether he's considered the possibility of using the collective power of remote viewing to focus on remote healing, particularly the kind of healing that could either help prevent or at least moderate some of the disasters that he sees coming.
+All right. So what I was wondering is, seeing as Ed is getting a little tired of being known as the prophet of doom and gloom, whether he's considered the possibility of using the collective power of remote viewing to focus on remote healing, particularly the kind of healing that could either help prevent or at least moderate some of the disasters that he sees coming.
 
 [03:04:08] Art Bell:  
 That's a very very good question, actually. And Edgar Cayce, the sleeping prophet, used his power to diagnose and help the ailing. There is that ability with remote viewing, isn't there, Ed?
@@ -2054,10 +2108,10 @@ No, not the Pleiades. I never mentioned which race nor where.
 Oh, okay. You just said it was a race, and I wasn't sure.
 
 [03:11:47] Edward A. Dames:  
-In fact, tonight I did state what I would be communicating with. I would be attracting attention of sentient machines, for all intents and purposes, robots, in and around
+In fact, tonight I did state what I would be communicating with. I would be attracting attention of sentient machines, for all intents and purposes, robots, in and around Mars.
 
 [03:12:02] Caller 15:  
-Have misunderstood last time.
+Oh, okay. Well, I must have misunderstood last time.
 
 [03:12:03] Art Bell:  
 All right, sir. Appreciate the call. Glad you got it now. First time caller line. You're on the air with Major Ed Dames.
@@ -2081,7 +2135,7 @@ The question is, they read patterns of the future.
 Right.
 
 [03:12:23] Caller 16 (Nancy):  
-And instead of reading patterns, why don't they project patterns?
+And instead of reading patterns, why don't they project patterns in the future?
 
 [03:12:29] Edward A. Dames:  
 That would be active. What we do is passive.

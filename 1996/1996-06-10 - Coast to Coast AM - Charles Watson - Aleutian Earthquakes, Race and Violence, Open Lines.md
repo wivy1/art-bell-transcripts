@@ -2298,13 +2298,13 @@ The world, whatever is moving faster,
 The universe, like you say, the quickening. But.
 
 [02:13:19] Art Bell:  
-Well, you got that from toxic poisoning.
+Well, you got that from toxic poisoning?
 
 [02:13:23] Caller 23 (Carol):  
-Were toxically
+No.
 
 [02:13:26] Art Bell:  
-Poisoned, and then you got a message from beyond, and the world, whatever, is moving faster. That's what I got from that. Interesting. Pesticide prophecy. West of the Rockies, you're on the air.
+You were toxically poisoned, and then you got a message from beyond, and the world, whatever, is moving faster. That's what I got from that. Interesting. Pesticide prophecy. West of the Rockies, you're on the air.
 
 [02:13:42] Caller 24 (Nonpartisan Tim):  
 Hi, Art. Nonpartisan Tim in San Diego.
