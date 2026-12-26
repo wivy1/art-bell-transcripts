@@ -1000,10 +1000,10 @@ What are you asking, Bob?
 Well, I wanted to be heard of Subud because we found Subud in England and brought it all over the world.
 
 [01:19:47] Art Bell:  
-Okay, apparently the
+Okay, apparently the-
 
 [01:19:47] Caller 8 (Bob):  
-Way of letting people experience the union with life force or spirit.
+It's a simple way of letting people experience the union with life force or spirit.
 
 [01:19:55] Art Bell:  
 All right. Well, I guess we both don't know what you mean. Sorry, Bob. On the toll-free line, you're on the air with David Scott. Hi.

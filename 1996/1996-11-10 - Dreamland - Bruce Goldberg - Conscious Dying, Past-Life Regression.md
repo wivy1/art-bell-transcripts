@@ -85,10 +85,10 @@ Well, actually, I've done about thirty-three thousand regressions on 11,000 diff
 So it's a lot like the work of the Monroe Institute.
 
 [00:08:16] Bruce Goldberg:  
-Well, the Monroe Institute, you understand, Monroe Institute, they're developing techniques of taking you out of body. They're not doing conscious dying. Nobody I know is doing conscious. Oh, I
+Well, the Monroe Institute, you understand, Monroe Institute, they're developing techniques of taking you out of body. They're not doing conscious dying. Nobody I know is doing conscious dying.
 
 [00:08:24] Art Bell:  
-Understand. No, I meant with respect to your definition of the various levels.
+Oh, I understand. No, I meant with respect to your definition of the various levels.
 
 [00:08:28] Bruce Goldberg:  
 Right. Well, they're doing is they're trying to use frequencies to separate the left and right brain, so the actual participant, if you will, the subject, can experience an out of body experience, and in a way that is sort of like preparing them. Indirectly, they're really doing this without really using the terms or the actual specifics, because they don't really promote themselves as assuring enlightenment or or trying to make that connection, the conscious out of body experience of the COBE, if you will, is a term I coined several years ago. But the what what they're doing is in principle they're doing a regular OBE, out of body experience. All of our dreams are examples of out of body experiences. There, you and your listeners have all had dreams of flying or falling, but not splatting. You know, of course, these these are out of body experience remnants, which of course we know from the research of Krippner and Ullman from Maimonides in Brooklyn many years ago, and currently UCLA, Stanford, and others have also confirmed it, many others. So this is a form of like using the ultimate level of the out of body experience to not only do that, but also there's many other things you can do. One is that you can also, in addition to cleansing or raising your soul's energy, naturally one of the side effects will be increasing your psychic development, and that includes but not limited to progression or seeing into the future.
@@ -126,10 +126,10 @@ Right.
 They're also referring to this paralysis. You're referring to really is you feel immobile because what's happening is that the astral body is separating from the physical body.
 
 [00:10:49] Art Bell:  
-Right. It's the beginning process. The
+Right. It's the beginning process.
 
 [00:10:51] Bruce Goldberg:  
-Beginning process of the liftout, as Monroe would call it, the late Robert Monroe, of course. And this is the beginning of now. Not everybody is going to experience. I don't want to scare listeners out there by thinking that if they get one of my out of body experience tapes or the conscious out of body experience tape, they're going to have some sort of Art Bell paralysis here.
+The beginning process of the liftout, as Monroe would call it, the late Robert Monroe, of course. And this is the beginning of now. Not everybody is going to experience. I don't want to scare listeners out there by thinking that if they get one of my out of body experience tapes or the conscious out of body experience tape, they're going to have some sort of Art Bell paralysis here.
 
 [00:11:08] Art Bell:  
 It's not an Art Bell paralysis, doctor. It's a widely experienced paralysis.
@@ -177,19 +177,19 @@ The end of that movie, you saw these colors, just beautiful dynamics of cinemato
 Right,
 
 [00:12:57] Bruce Goldberg:  
-And that's one that's been underrated. You don't hear about that as much as the white light in the tunnel and and the and the other aspects
+And that's one that's been underrated. You don't hear about that as much as the white light in the tunnel and and the and the other aspects of it.
 
 [00:13:03] Art Bell:  
-Of it. Well, that seems to come after that. In other words, there's a there's what I call paralysis. this numbness, this rushing, this loud noise. I've actually come to that point, but I'm kind of a control freak, and when I get there, I don't feel at all in control. I feel almost nauseated, and I pull back immediately from it.
+Well, that seems to come after that. In other words, there's a there's what I call paralysis. this numbness, this rushing, this loud noise. I've actually come to that point, but I'm kind of a control freak, and when I get there, I don't feel at all in control. I feel almost nauseated, and I pull back immediately from it.
 
 [00:13:24] Bruce Goldberg:  
-This is the experience that a lot of people have with out of body experiences. I've met lots of people. A lot of my patients have been to either the Monroe Institute or tried tapes. Have been to many therapists, and and and the reason why you're right, it is the control issue because it's fear of the unknown, if you will. People feel they're going over the line. They may think they're going to flatline or something like that. Well, they are
+This is the experience that a lot of people have with out of body experiences. I've met lots of people. A lot of my patients have been to either the Monroe Institute or tried tapes. Have been to many therapists, and and and the reason why you're right, it is the control issue because it's fear of the unknown, if you will. People feel they're going over the line. They may think they're going to flatline or something like that.
 
 [00:13:43] Art Bell:  
-Going over the line. Now they may not flatline, but it sure feels like something. But it's not
+Well, they are going over the line. Now they may not flatline, but it sure feels like something awful.
 
 [00:13:47] Bruce Goldberg:  
-Going to lead to a near death experience. It's going to lead to a full blown out of body experience. But if you don't know that and don't have that Vulcan mind meld confidence about it, then what happens is people think they're going to you know go over the edge. Now the other advantages, by the way, we'll go continue with that. But the other advantages are you can contact angels or spirit guides in the conscious out of body experience state. You can eliminate the need to reincarnate, as we'll discuss later on. You can also guide your departed loved ones. This is a bereavement thing too. Now, let's say you've lost someone, and by the way, it could also be pets. You have three cats. I have two dogs, and to me, they're the same as humans as far as their future is concerned.
+But it's not going to lead to a near death experience. It's going to lead to a full blown out of body experience. But if you don't know that and don't have that Vulcan mind meld confidence about it, then what happens is people think they're going to you know go over the edge. Now the other advantages, by the way, we'll go continue with that. But the other advantages are you can contact angels or spirit guides in the conscious out of body experience state. You can eliminate the need to reincarnate, as we'll discuss later on. You can also guide your departed loved ones. This is a bereavement thing too. Now, let's say you've lost someone, and by the way, it could also be pets. You have three cats. I have two dogs, and to me, they're the same as humans as far as their future is concerned.
 
 [00:14:22] Art Bell:  
 I know.
@@ -255,40 +255,49 @@ Yes,
 Good.
 
 [00:20:55] Bruce Goldberg:  
-I want you to know that I have nothing to do with Dr. Kavorkian in this technique.
-
-[00:20:59] Art Bell:  
-By
-
-[00:21:00] Bruce Goldberg:  
-The way, for the benefit of your listeners, they may have seen the first televised example of an actual age regression to a near death experience if they saw the Richard Bey Show on September 12th.
+I want you to know that I have nothing to do with Dr. Kavorkian in this technique. By the way, for the benefit of your listeners, they may have seen the first televised example of an actual age regression to a near death experience if they saw the Richard Bey Show on September 12th.
 
 [00:21:10] Art Bell:  
 All right.
 
 [00:21:10] Bruce Goldberg:  
-I had the pleasure of taking a gentleman who died in December, in the December of last year, back into his actual experience. And I also do a column now for Fate Magazine, which I sent you a copy of my initial
+I had the pleasure of taking a gentleman who died in December, end of December of last year, back into his actual experience. And I also do a column
+
+[00:21:18] Art Bell:  
+Mm-hmm.
+
+[00:21:18] Bruce Goldberg:  
+Now for Fate Magazine, which I sent you a copy of my initial one.
 
 [00:21:21] Art Bell:  
-One. Now let me stop you again. On the show, you took him back. In other words, he had a physical, originally a physical near death experience. Right.
+Now let me stop you again.
+
+[00:21:22] Bruce Goldberg:  
+Yeah.
+
+[00:21:23] Art Bell:  
+On the show, you took him back. In other words, he had a physical, originally a physical near death experience?
 
 [00:21:30] Bruce Goldberg:  
-He claimed he died for about four minutes back in December, the end of December of 1995.
+Right. He clinically died for about four minutes.
+
+[00:21:32] Art Bell:  
+Four minutes.
+
+[00:21:32] Bruce Goldberg:  
+Back in December, the end of December of 1995.
 
 [00:21:34] Art Bell:  
-All right.
-
-[00:21:35] Art Bell:  
-And you took him back, and he claims he had the same experience.
+All right, and you took him back, and he claims he had the same experience.
 
 [00:21:39] Bruce Goldberg:  
-Right. He described the exact same, which is a very very dynamic experience of being surrounded by four entities who looked like they were dressed in almost like a monk's garb, except it was like a brownish color in a cheesecloth environment, and really, and oh yeah, he was now perfectly safe. Although if you looked at him, you saw a lot of emotions there. But he actually went back to that actual near-death experience, and after the show, of course, he commented on during the show. But he said, you know, doctor says minus the fact that I didn't feel like I was about to die every second, that was very that was what I went through a year ago. So he was what
+Right. He described the exact same, which is a very very dynamic experience of being surrounded by four entities who looked like they were dressed in almost like a monk's garb, except it was like a brownish color in a cheesecloth environment, and really, and oh yeah, he was now perfectly safe. Although if you looked at him, you saw a lot of emotions there. But he actually went back to that actual near-death experience, and after the show, of course, he commented on during the show. But he said, you know, doctor says minus the fact that I didn't feel like I was about to die every second, that was very that was what I went through a year ago. So he was-
 
 [00:22:10] Art Bell:  
-Exactly now robed figures, human beings or
+What exactly now, robed figures, human beings or not?
 
 [00:22:14] Bruce Goldberg:  
-No? These were these were these would be the equivalent of like his guides, if you will, or spirit guides and angels, if you will. That wasn't the higher self. The cheesecloth, if you will, was blocking out the very persistent white light. Which when the cheesecloth finally he saw like an opening through it, almost like a break in the ozone layer. What he saw then, of course, was the blinding white light, which of course was his higher self. But these four entities were really his spirit guides, trying to guide him and trying to calm him down and trying to orient him. And they instructed him that he would be back. He would have to return to the body. And his only concern, this was on the show. He says, "I don't want to go to hell." That was his only concern. He thought that that was his fate was. And and they were trying to reassure him that that wasn't going to happen, of course. And and then he went right back into the body with a blinding flash of light. And
+No. These were these were these would be the equivalent of like his guides, if you will, or spirit guides and angels, if you will. That wasn't the higher self. The cheesecloth, if you will, was blocking out the very persistent white light. Which when the cheesecloth finally he saw like an opening through it, almost like a break in the ozone layer. What he saw then, of course, was the blinding white light, which of course was his higher self. But these four entities were really his spirit guides, trying to guide him and trying to calm him down and trying to orient him. And they instructed him that he would be back. He would have to return to the body. And his only concern, this was on the show. He says, "I don't want to go to hell." That was his only concern. He thought that that was his fate was. And and they were trying to reassure him that that wasn't going to happen, of course. And and then he went right back into the body with a blinding flash of light. And
 
 [00:23:01] Art Bell:  
 What are spirit guides? Are they beings who have lived previously or not?
@@ -345,7 +354,13 @@ Right. Now, let me give you an example. The near death experience. I'm referring
 Okay.
 
 [00:27:07] Bruce Goldberg:  
-Michael Seibom, as others, is a cardiologist. He's also reasonably scientifically documented. Right. 95% of their reports, across the board, and any read any research article will tell you that they're very positive. Now we deal with the gentleman by the name of Maurice Rawlings, the name you probably are familiar with,
+Michael Seibom, as others, is a cardiologist. He's also reasonably scientifically documented.
+
+[00:27:12] Art Bell:  
+Right.
+
+[00:27:12] Bruce Goldberg:  
+95% of their reports, across the board, and any read any research article will tell you that they're very positive. Now we deal with the gentleman by the name of Maurice Rawlings, the name you probably are familiar with,
 
 [00:27:23] Art Bell:  
 Doctor Rawlings. Yes.
@@ -456,13 +471,22 @@ Is
 Still beating. See, so so it's
 
 [00:33:08] Art Bell:  
-Not. Yeah, but forget about the heart because the head is not on it. That's why I use this as an example.
+Not. Yeah, but forget about the heart because the head
+
+[00:33:10] Bruce Goldberg:  
+Okay.
+
+[00:33:10] Art Bell:  
+Is not on it. That's why I use this
+
+[00:33:11] Bruce Goldberg:  
+Okay.
+
+[00:33:11] Art Bell:  
+As an example.
 
 [00:33:12] Bruce Goldberg:  
-Well, in that case, then by your definition, if you or by the definition of neural activity, you would definitely be flatlined when the head was lopped off the moment that it was lopped off. But of course, if you maintain the connection with your higher self at that moment, you would consciously die, and then you wouldn't have to worry about coming back and doing another radio show. You'd be attending. But yeah,
-
-[00:33:30] Bruce Goldberg:  
-I'm not trying to really make fun of this. But the point of all this is, the conscious dying is really a very dynamic technique. Daryl, your listeners out there would like to not only know what's on the other side and also
+Well, in that case, then by your definition, if you or by the definition of neural activity, you would definitely be flatlined when the head was lopped off the moment that it was lopped off. But of course, if you maintain the connection with your higher self at that moment, you would consciously die, and then you wouldn't have to worry about coming back and doing another radio show. You'd be ascending. But, you know, I'm not trying to really make fun of this. But the point of all this is, the conscious dying is really a very dynamic technique. There are- Your listeners out there would like to not only know what's on the other side and also
 
 [00:33:40] Art Bell:  
 Fear
@@ -525,13 +549,13 @@ All right. How would a skeptic approach that? Is there any way for a skeptic to 
 Right. There's no way. I mean, of course, a skeptic will always say, "Well, how do we know that this wasn't some confabulation?" I said, "Well, somebody's pretty patient, waiting nine years." And by the way, none of these people did it with the expectation of me writing about it in my columns, or this is going to be in a new book, or they had no knowledge of doing that, nor did I at the time. So, really, this is another suggestive evidence. Just like, for example, in the Search for Grace case, you know, that that CBS movie that was made out of my last book.
 
 [00:41:34] Art Bell:  
-Yes. This
+Yes.
 
 [00:41:35] Bruce Goldberg:  
-Is a case where this was documented. A networked and independent researcher there. This is a case that I received a couple of calls from some reporters who said, "Doctor, we're going to get you on this one." And I said, "Fine, do your research." I never heard from them again, which means that they confirmed the research.
+This is a case where this was documented. A network sent an independent researcher there. This is a case that I received a couple of calls from some reporters who said, "Doctor, we're going to get you on this one." And I said, "Fine, do your research." I never heard from them again, which means that they confirmed the research.
 
 [00:41:48] Art Bell:  
-Yeah, that's right. I'm sure that's right. Or you would have.
+Yeah, they couldn't- That's right. I'm sure that's right. Or you would have-
 
 [00:41:51] Bruce Goldberg:  
 I would believe you. I would be on hard copy.
@@ -600,19 +624,61 @@ Right?
 Then we're playing with semantics here.
 
 [00:44:15] Bruce Goldberg:  
-Not really, because this is why the definition. This is my definition. Maybe we have a difference. Let me show with my semantics. All right. Sure. All right. Sure. All
+Not really, because this is why the definition. This is my definition. Maybe we have a difference. Let me show what my semantics are.
+
+[00:44:20] Art Bell:  
+All right.
+
+[00:44:20] Bruce Goldberg:  
+And maybe we can
+
+[00:44:20] Art Bell:  
+All right, sure.
+
+[00:44:21] Bruce Goldberg:  
+Compare the two, okay?
+
+[00:44:21] Art Bell:  
+Sure.
+
+[00:44:21] Bruce Goldberg:  
+We'll compare notes here.
 
 [00:44:22] Art Bell:  
-Right.
+All right.
 
 [00:44:23] Bruce Goldberg:  
-The lower astral planes are where the demonic entities, shall we say, that's their Cheers Bar. Okay. That's where they hang
+The lower astral planes are where the demonic entities, shall we say, that's their Cheers Bar.
+
+[00:44:27] Art Bell:  
+Okay.
+
+[00:44:28] Bruce Goldberg:  
+That's where they hang out.
 
 [00:44:28] Art Bell:  
-Out. That's fine.
+That's fine.
 
 [00:44:29] Bruce Goldberg:  
-Now souls, human souls, can also go there if they like, like a Hitler would go there, or a Saddam Hussein would go there, or a really nasty person would go there. Yes. But then they eventually go up to the higher or the regular astral planes, if you will, the higher astral planes, as some refer to it, and then eventually they go to the soul plane and reincarnate. Only after. They're not trapped there for eternity.
+Now souls, human souls, can also go there if they like, like a Hitler would go there, or a Saddam Hussein would go there,
+
+[00:44:36] Art Bell:  
+Yeah.
+
+[00:44:36] Bruce Goldberg:  
+Or a really nasty person would go there.
+
+[00:44:37] Art Bell:  
+Yes.
+
+[00:44:38] Bruce Goldberg:  
+But then they eventually go up to the higher or the regular astral planes, if you will, the higher astral planes, as some refer to it, and then eventually they go to the soul plane and reincarnate.
+
+[00:44:47] Art Bell:  
+Only after-
+
+[00:44:47] Bruce Goldberg:  
+So they're not trapped there for eternity.
 
 [00:44:48] Art Bell:  
 Yeah. Only after shoveling a lot of coal, though.
@@ -864,22 +930,28 @@ Did
 You? And it confirmed that the next day. Okay. And that same night, I went to the Great White Light, and they told me I couldn't come in.
 
 [00:55:31] Bruce Goldberg:  
-Okay, couldn't come in. Meeting where now? Couldn't come into the white light itself.
+Okay, couldn't come in, meaning where now? Couldn't come into the white light itself?
 
 [00:55:35] Caller 2:  
 Evidently.
 
 [00:55:36] Bruce Goldberg:  
-Okay, which means I think what you were trying to say is that maybe you thought that you were going to cross over or die, and they were telling you that you you still have a. No, when I
+Okay, which means I think what you were trying to say is that maybe you thought that you were going to cross over or die, and they were telling you that you, you know, you still have a life to live.
 
 [00:55:44] Caller 2:  
-Had the out of body experiences, it didn't bother me at all. I see my body laying on the bed.
+No, when I had the out of body experiences, it didn't bother me at all. I'd see my body laying on the bed.
 
 [00:55:49] Bruce Goldberg:  
-But I think what you're talking about here is maybe the idea that if you entered into that white light, that would escort you to the soul plane, and you weren't ready yet. You had many years to go. Yeah. Well, I'll tell you one
+Mm-hmm. But I think what you're talking about here is maybe the idea that if you entered into that white light, that would escort you to the soul plane, and you weren't ready yet. You had many years to go.
+
+[00:55:57] Caller 2:  
+Yeah.
+
+[00:55:57] Bruce Goldberg:  
+So it wasn't your time.
 
 [00:55:58] Caller 2:  
-Thing. I know what my next lifetime is going to be.
+Well, I'll tell you one thing. I know what my next lifetime is going to be.
 
 [00:56:00] Bruce Goldberg:  
 You you asked now. This this brings up. You did what we call a precognition or a progression. So you got a sneak preview into your next life. Would you mind sharing that?
@@ -1094,13 +1166,19 @@ Ah, sorry.
 And I remember nothing of the accident, not even in dreams, nothing at all. I consulted with a psychic who was pretty reputable.
 
 [01:05:11] Bruce Goldberg:  
-Right. You were in the car when they died too? Yes, I
+Right. You were in the car when they died too?
 
 [01:05:13] Caller 4 (Maria):  
-Was the driver
+Yes, I was the driver, actually.
 
 [01:05:14] Bruce Goldberg:  
-Actually. You were the driver. Were you harmed physically as a result of this?
+You were the driver?
+
+[01:05:15] Caller 4 (Maria):  
+Uh-huh.
+
+[01:05:15] Bruce Goldberg:  
+And were you harmed physically as a result of this?
 
 [01:05:17] Caller 4 (Maria):  
 I'm sorry. Yes, I was because what had happened is my husband was in the vehicle ahead of me, and he saw the whole thing happening. He said my car veered off the road,
@@ -1190,10 +1268,16 @@ Right.
 But the thing is, is that why don't I remember anything of the accident?
 
 [01:06:30] Bruce Goldberg:  
-Well, now you're describing an emotional block because there's still a part of you that will say, you know, I don't want to relive this because if you remember the accident in detail, almost like when people have a car accident, everything goes in slow motion, you know, kind of thing. Right. If you were to do that in stop frame, if you will, think of a video cassette player here, then you would be experiencing something and reliving something that you might. Part of you might think would bring back either the guilt or the bereavement issue. I
+Well, now you're describing an emotional block because there's still a part of you that will say, you know, I don't want to relive this because if you remember the accident in detail, almost like when people have a car accident, everything goes in slow motion, you know, kind of thing.
+
+[01:06:41] Caller 4 (Maria):  
+Right.
+
+[01:06:42] Bruce Goldberg:  
+If you were to do that in stop frame, if you will, think of a video cassette player here, then you would be experiencing something and reliving something that you might. Part of you might think would bring back either the guilt or the bereavement issue.
 
 [01:06:53] Caller 4 (Maria):  
-See.
+I see.
 
 [01:06:53] Bruce Goldberg:  
 Or just review something that you just don't find particularly pleasant.
@@ -1259,19 +1343,28 @@ Hi, hi, Dr. Goldberg. I'm one of those people that try and try to have an out of
 Okay, you're describing now. This is now what's going on here. But the problem, I'm sure that one of your goals, Randy, is that you'd like to do this during the day and not just before going to bed.
 
 [01:09:16] Caller 5 (Randy):  
-Right.
-
-[01:09:16] Bruce Goldberg:  
-It
-
-[01:09:16] Caller 5 (Randy):  
-Scares me.
+Right, 'cause it scares me.
 
 [01:09:17] Bruce Goldberg:  
-Right. And you might also want to lighten up the numbing of the arms and legs and what you're calling the paralysis. Right. Right. Okay. You can do that. Let me show you a much better way of doing that. If you just do like, let's say you play an out of body experience tape. It doesn't. There's a million of them on the market. That's not really going to solve your problem. What I would suggest, what I do with my patients is I teach them to do the super conscious mind tap technique first. This is accessing your higher self. And remember, I told you earlier, if you listen to the early part of the show, the conscious out of body experience is a melding of the superconscious mind tap with the out of body experience that eliminates pretty much the paralysis, unless you're a somnambul patient, which is very rare. Right. So now what you can do is access the higher self, which will get you out of the body smoother and faster, eliminate most, if not all, of what you would consider to be discomforting side effects like the numbing or you call paralysis. That's
+Right. And you might also want to lighten up the numbing of the arms and legs and what you're calling the paralysis, right?
+
+[01:09:22] Art Bell:  
+Mm.
+
+[01:09:22] Caller 5 (Randy):  
+Right.
+
+[01:09:23] Bruce Goldberg:  
+Okay. You can do that. Let me show you a much better way of doing that. If you just do like, let's say you play an out of body experience tape. It doesn't. There's a million of them on the market. That's not really going to solve your problem. What I would suggest, what I do with my patients is I teach them to do the super conscious mind tap technique first. This is accessing your higher self. And remember, I told you earlier, if you listen to the early part of the show, the conscious out of body experience is a melding of the superconscious mind tap with the out of body experience that eliminates pretty much the paralysis, unless you're a somnambul patient, which is very rare.
+
+[01:09:52] Caller 5 (Randy):  
+Right.
+
+[01:09:52] Bruce Goldberg:  
+So now what you can do is access the higher self, which will get you out of the body smoother and faster, eliminate most, if not all, of what you would consider to be discomforting side effects like the numbing or you call paralysis.
 
 [01:10:03] Caller 5 (Randy):  
-What I think that maybe there is something I don't know evil or wrong about it because one time I was paralyzed in a in darkness to start coming in.
+Right. That's what I think that maybe there is something I don't know evil or wrong about it because one time I was paralyzed in a in darkness to start coming in.
 
 [01:10:16] Bruce Goldberg:  
 Well, again, see now when you do this yourself and if you're not protecting yourself with a white light, that's a problem. I always recommend always, and all my tapes have white light protection. If you use, for example, the superconscious mind tap and then follow with the out of body experience, both of them have white light protection.
@@ -1382,22 +1475,22 @@ And and very soon. I mean, within weeks or months, shortly. And I'll let you che
 Avoiding any kind of harm. Going back to the conscious out of body experience, where of course you're totally protected by an intense bright white light. Anyway, as part of the technique.
 
 [01:16:06] Art Bell:  
-So
-
-[01:16:07] Bruce Goldberg:  
-Far,
-
-[01:16:07] Art Bell:  
-Doctor. Now wait a minute. Now we've got millions of listeners, and at any given moment, only a few of them can get through.
+So far, Doctor. Now wait a minute. Now we've got millions of listeners, and at any given moment, only a few of them can get through.
 
 [01:16:14] Bruce Goldberg:  
 All right.
 
 [01:16:14] Art Bell:  
-So to be fair here, if there's anybody out there with a negative OBE, I would like to know about it. Be sure to contact me or
+So to be fair here, if there's anybody out there with a negative OBE, I would like to know about it. Be sure to contact me or email me or something.
 
 [01:16:21] Bruce Goldberg:  
-Email me or send your mouse to the to the discussion. But what I'm saying is that when you see this, you'll see people who, of course, will respond to fear of the unknown, but no one's going to really report. And I'll be happy. Listen, I'm willing to—believe me, I'm more than willing to talk to them. But unless you're getting some demonic entity, which is possible, very, very rare and unlikely. When you talk to people who are the priests who do exorcisms, when you ask them about the percentage of people they have to do that to, it's really the proverbial drop in the bucket, the pebble on Santa Monica Beach, as we say. So basically, these out of body experiences are safe. The only reason I recommend white lights and using more conscious out of body experience techniques is because they're far more controllable. You don't have the physical discomforts of the paralysis or the numbness. You can maintain. You can be a lot more efficient in what you want to do with it, as well as obviously prepare yourself so that you don't have to reincarnate and ascend spiritually.
+Please, please call in or send your mouse to the to the discussion.
+
+[01:16:25] Art Bell:  
+That's right.
+
+[01:16:25] Bruce Goldberg:  
+But what I'm saying is that when you see this, you'll see people who, of course, will respond to fear of the unknown, but no one's going to really report. And I'll be happy. Listen, I'm willing to—believe me, I'm more than willing to talk to them. But unless you're getting some demonic entity, which is possible, very, very rare and unlikely. When you talk to people who are the priests who do exorcisms, when you ask them about the percentage of people they have to do that to, it's really the proverbial drop in the bucket, the pebble on Santa Monica Beach, as we say. So basically, these out of body experiences are safe. The only reason I recommend white lights and using more conscious out of body experience techniques is because they're far more controllable. You don't have the physical discomforts of the paralysis or the numbness. You can maintain. You can be a lot more efficient in what you want to do with it, as well as obviously prepare yourself so that you don't have to reincarnate and ascend spiritually.
 
 [01:17:13] Art Bell:  
 Do you think that you should devise a name that is more attractive than conscious dying?

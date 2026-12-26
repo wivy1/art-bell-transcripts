@@ -298,10 +298,16 @@ Well, then how can you explain it to them?
 Yes, I do. I do. I explain. I explain to the point that, like, look, there's major change happening right now. Basically, what I come down and I tell people, and I.
 
 [00:36:24] Art Bell:  
-But that's like Bill Clinton trying to explain to GIs why they
+But that's like Bill Clinton trying to explain to GIs why they should be ordered-
 
 [00:36:27] Caller 4 (Michael):  
-Should be ordered. No, no, no, no. To go. No, I have no. I have no concept. I mean, as far as what he goes through, I wouldn't even know. But men have. He must have a conscience that is like unbelievably wide.
+No, no, no, no, no, no.
+
+[00:36:29] Art Bell:  
+To go-
+
+[00:36:29] Caller 4 (Michael):  
+No, I have no. I have no concept. I mean, as far as what he goes through, I wouldn't even know. But men have. He must have a conscience that is like unbelievably wide.
 
 [00:36:42] Art Bell:  
 Resilient. Resilient, sir. Very resilient conscience.
@@ -331,16 +337,22 @@ Okay, that could be so. That could be. The other one is about that baby. I'm won
 I'm afraid I don't understand the term walk-in.
 
 [00:38:00] Caller 5:  
-It's the I believe it was in Revelations by Brad Steiger. The walk-in was a star star child who would come. I
+It's the I believe it was in Revelations by Brad Steiger. The walk-in was a star star child who would come in.
 
 [00:38:11] Art Bell:  
-See. I see.
+Oh, I see. I see. I see.
 
 [00:38:12] Caller 5:  
-Yeah, when a person died or came close to death.
+Yeah, when a person
+
+[00:38:12] Art Bell:  
+Yes.
+
+[00:38:13] Caller 5:  
+Died or came close to death.
 
 [00:38:14] Art Bell:  
-Yes.
+Yes. Yes.
 
 [00:38:15] Caller 5:  
 Yeah, like they say, Christ may have been a walkin'. I'm not sure. I don't know.
@@ -891,13 +903,13 @@ And all the doctors and technicians said they were that said the baby was dead.
 Okay.
 
 [01:09:23] Caller 12 (Leslie):  
-And so I just wanted to add this to the other thing. It's not quite as dramatic. Twenty
+And so I just wanted to add this to the other thing. It's not quite as dramatic-
 
 [01:09:27] Art Bell:  
-Minutes.
+Twenty minutes.
 
 [01:09:27] Caller 12 (Leslie):  
-Three and a half hours.
+As three and a half hours.
 
 [01:09:28] Art Bell:  
 Yeah, 20 minutes. That's one thing, but three and a quarter hours.
@@ -966,16 +978,16 @@ Hello, Art.
 Hello.
 
 [01:14:53] Caller 14:  
-I was thinking like a chess player, looking several moves in advance, and this is kind of conspiracy thinking. If you know the theory that the Russian Perestroika, you know, even Gorbachev said they've never abandoned communism, the Serbs being a pawn in the hand of the Russians. If they're good boys for a year, can make Clinton look good, and if he's part of a one-world conspiracy to more or less form this one-world government, that could be one possible explanation of why we're in Bosnia and not Rwanda or whatever, you know, any other place where there's. You
+I was thinking like a chess player, looking several moves in advance, and this is kind of conspiracy thinking. If you know the theory that the Russian Perestroika, you know, even Gorbachev said they've never abandoned communism, the Serbs being a pawn in the hand of the Russians. If they're good boys for a year, can make Clinton look good, and if he's part of a one-world conspiracy to more or less form this one-world government, that could be one possible explanation of why we're in Bosnia and not Rwanda or whatever, you know, any other place where there's-
 
 [01:15:28] Art Bell:  
-Know, I hear about this all the time. Let's say we had one world, and Clinton was the one-world leader.
+You know, I hear about this all the time. Let's say we had one world, and Clinton was the one-world leader.
 
 [01:15:35] Caller 14:  
-Okay,
+Mm-hmm.
 
 [01:15:36] Art Bell:  
-What kind of world would that be?
+Okay. What kind of world would that be?
 
 [01:15:39] Caller 14:  
 Well, you're looking at an accumulation of power. I would say for the United States, it would mean loss of a lot of our what we call our freedoms from the Bill of Rights, and we're put into a world where we're just a small percentage. And if you're going to go by majority,
@@ -1233,7 +1245,13 @@ We peace keep to the north and to the south, but we got jihad to the south.
 All right. Well, jihad, sir. Thank you for the call. Jihad. Now he's talking about the Islamic fundamentalism there, and the jihad is a religious war. And so I'm not exactly sure where you were going with that. There are people who hate our guts. There is simply no question about that. I'm not precisely sure where you were going with that. It began to seem a little drifty to me. There is, and has been, a jihad against us forever. I mean, they don't like us. The Islamic world does not like the West, and ultimately, there is going to be a clash. It's not a matter of if; it's a matter of when. East of the Rockies, you're on the air.
 
 [01:38:28] Caller 20 (Jake):  
-Hi, Art. Hello. Jake in Columbia, Missouri.
+Hi, Art.
+
+[01:38:29] Art Bell:  
+Hello.
+
+[01:38:30] Caller 20 (Jake):  
+Jake in Columbia, Missouri.
 
 [01:38:31] Art Bell:  
 Hi, Jake.
@@ -1242,13 +1260,25 @@ Hi, Jake.
 Hi. It's really a miracle what happened with the baby up there, isn't it?
 
 [01:38:36] Art Bell:  
-I can't find another word for it. It'd
+I can't find another word for it.
 
 [01:38:39] Caller 20 (Jake):  
-Be nice to know if he or she lived to make a full recovery after that.
+It'd be nice to know if he or she lived to make a full recovery after that.
 
 [01:38:48] Art Bell:  
-Now, if there is no brain damage, I mean, if there is no brain damage, then it is utterly and so completely inexplicable. Unbelievable! Yeah, yeah, it just-it can't be-and really-and I think that it's so inexplicable right now that people are having a hard time reacting to it. They're going, "Whoa!"
+Now, if there is no brain damage, I mean, if there is no brain damage, then it is utterly and so completely inexplicable.
+
+[01:39:00] Caller 20 (Jake):  
+Unbelievable!
+
+[01:39:01] Art Bell:  
+Yeah, yeah, it just-it can't be-and-
+
+[01:39:03] Caller 20 (Jake):  
+Really.
+
+[01:39:04] Art Bell:  
+And I think that it's so inexplicable right now that people are having a hard time reacting to it. They're going, "Whoa!"
 
 [01:39:13] Caller 20 (Jake):  
 I don't know. I don't know what to think.
@@ -1539,10 +1569,10 @@ Keep your eye out. Anyway,
 Yeah, but you know, we've been talking about you know the way things go. I've turned a lot of people on. Every intellectual I know, different you know levels of society and stuff, all onto you know your show.
 
 [01:48:59] Art Bell:  
-Let's
+Let's-
 
 [01:49:00] Caller 23:  
-Get the key in. Talk about some of the things. By the way, your Dreamland on nanotechnology is rockin' my world, and everyone else is like you know.
+Get 'em to key in, talk about some of the things. By the way, your Dreamland on nanotechnology is rockin' my world, and everyone else is like you know.
 
 [01:49:07] Art Bell:  
 Well, in February, we're going to come out with a big issue of the newsletter devoted to nanotechnology and a lot of photographs.
@@ -1947,16 +1977,22 @@ I did this on level ground in the Midwest.
 How far? How far did he supposedly pull you?
 
 [02:02:01] Art Bell:  
-I did it for about six or seven minutes. And what I did is, and I, you know, I really don't want to air this because some idiot out there is going to try it and get killed. No, I
+I did it for about six or seven minutes. And what I did is, and I, you know, I really don't want to air this because some idiot out there is going to try it and get killed.
 
 [02:02:14] Caller 26 (Mike):  
-Understand it. You know, there's there aren't a lot of idiots out there.
+No, I understand it. You know, there's there aren't a lot of idiots out there.
 
 [02:02:17] Art Bell:  
-And and you know, it was at a high rate of speed too, and so I I really I don't want to talk about it anymore, but I did it. I'm telling you, I did it. Disbelieve it if you want. I don't care.
+And and you know, it was at a high rate of speed too,
+
+[02:02:20] Caller 26 (Mike):  
+Mm-hmm.
+
+[02:02:20] Art Bell:  
+And so I I really I don't want to talk about it anymore, but I did it. I'm telling you, I did it. Disbelieve it if you want. I don't care. I did it.
 
 [02:02:29] Caller 26 (Mike):  
-No, I'm not disbelieving. I just want to know the distance of that that you actually did it for.
+Well, no, I'm not disbelieving. I just want to know the distance of that that you actually did it for.
 
 [02:02:34] Art Bell:  
 Five or six five or six minutes at about 75 miles an hour.
@@ -2214,37 +2250,61 @@ It makes you reflective, doesn't it?
 Yes, it does.
 
 [02:16:03] Art Bell:  
-Thanks, Dave. In other words, in other words, that's animation of the dead. That's coming to life from death. Three and a quarter hours, folks. That's coming to life from death. Now it's gonna. It takes a while to sink in. You know the importance of this story. It's so outlandish that I think a lot of people simply don't believe it. You know, they will attribute it to anything but a miracle. They will attribute it to doctors who did not read weak but still remaining life signs or something or another. But that's bolderdash. These were top notch physicians. There was no mistake made. This child was without life, and then life came. Now, you let that one roll around in the noggin for a while. East of the Rockies, you're on there.
+Thanks, Dave. In other words, in other words, that's animation of the dead. That's coming to life from death. Three and a quarter hours, folks. That's coming to life from death. Now it's gonna. It takes a while to sink in. You know the importance of this story. It's so outlandish that I think a lot of people simply don't believe it. You know, they will attribute it to anything but a miracle. They will attribute it to doctors who did not read weak but still remaining life signs or something or another. But that's bolderdash. These were top notch physicians. There was no mistake made. This child was without life, and then life came. Now, you let that one roll around in the noggin for a while. East of the Rockies, you're on the air.
 
 [02:17:11] Caller 31 (James):  
-Art, this is James in Oklahoma City. Have you heard about the discovery of the dwarf star, the
+Art, this is James in Oklahoma City. Have you heard about the discovery of the dwarf star?
 
 [02:17:17] Art Bell:  
-Red sun. Ah, yes, sir. I have. I have a photograph of it, actually.
+Um, I-
 
-[02:17:24] Caller 31 (James):  
-Do you think it has any connection with Hale Bopp or the asteroid belt between?
+[02:17:17] Caller 31 (James):  
+The red sun?
 
-[02:17:31] Art Bell:  
-No, that's no, sir, no, sir. That's about eighteen light years out.
+[02:17:18] Art Bell:  
+Ah, yes, sir. I have. I have a photograph of it, actually.
 
-[02:17:37] Caller 31 (James):  
-But don't they all intertwine? You know, like
+[02:17:21] Caller 31 (James):  
+Do you think it has any connection with Hale Bopp or the
+
+[02:17:24] Art Bell:  
+No.
+
+[02:17:25] Caller 31 (James):  
+Asteroid belt between Jupiter and Venus?
+
+[02:17:26] Art Bell:  
+No, that's- No, sir, no, sir. That's about eighteen light years out.
+
+[02:17:32] Caller 31 (James):  
+But don't they all intertwine? You know, like-
+
+[02:17:34] Art Bell:  
+No.
+
+[02:17:35] Caller 31 (James):  
+They don't weave?
+
+[02:17:36] Art Bell:  
+Well, I- except as the universe is-
+
+[02:17:39] Caller 31 (James):  
+They would be too far away, in other words,
 
 [02:17:41] Art Bell:  
-No, they don't weave. Well, I accept as the universe is. They would be too far away. In other words, way, way far away.
+Way-
 
-[02:17:52] Caller 31 (James):  
-Yes. Okay. Thank you, Art.
+[02:17:41] Caller 31 (James):  
+To have any connection?
 
-[02:17:54] Art Bell:  
-You are, sir, in Oklahoma City.
+[02:17:42] Art Bell:  
+Way far away. Yes.
 
-[02:17:57] Caller 31 (James):  
-Yeah.
+[02:17:44] Caller 31 (James):  
+Okay. Thank you, Art.
 
-[02:17:58] Art Bell:  
-I don't. I don't believe there is any connection. Except some of the discoveries we're making are incredible. Those photographs of the birth of stars, ooh, those are incredible. Incredible, those photographs are in our next newsletter. Now, in the newsletter following that, it will be the quickening. In the newsletter following that, there will be a big story and photographs of nanotechnology. Just some of the few things that we're doing right now. On the first-time caller line, you're on the air.
+[02:17:45] Art Bell:  
+You're welcome, sir, in Oklahoma City. Yeah. I don't. I don't believe there is any connection. Except some of the discoveries we're making are incredible. Those photographs of the birth of stars, ooh, those are incredible. Incredible, those photographs are in our next newsletter. Now, in the newsletter following that, it will be the quickening. In the newsletter following that, there will be a big story and photographs of nanotechnology. Just some of the few things that we're doing right now. On the first-time caller line, you're on the air.
 
 [02:18:41] Caller 32 (Judy):  
 This is a miracle. It truly is. Hi, kid. What's going on?
@@ -2631,10 +2691,10 @@ Oh yeah.
 Well, hey, a lot of people might joke about that, but you know,
 
 [02:30:42] Art Bell:  
-I know they would. But at the time, she was in her serious prime. The eyes were about the deepest blue you've ever seen. Her face was absolutely vibrant, and you know, if you can remember back to the days of oh God, what was the name of that movie she did? Well, there
+I know they would. But at the time, she was in her serious prime. The eyes were about the deepest blue you've ever seen. Her face was absolutely vibrant, and you know, if you can remember back to the days of oh God, what was the name of that movie she did?
 
 [02:31:03] Caller 34 (Mike):  
-Were several.
+Well, there were several.
 
 [02:31:04] Art Bell:  
 The musical.
@@ -2805,10 +2865,10 @@ It doesn't. Yeah, no, it doesn't come out the same.
 I'm kind of interested to see if they call you back and see what they have to say.
 
 [02:39:07] Art Bell:  
-Yeah, I'm sure they'll call today, and I'm sure they'll be very disappointed. They'll say, "Well, why?" And then I'll have to try to explain it, and so they
+Yeah, I'm sure they'll call today, and I'm sure they'll be very disappointed. They'll say, "Well, why?" And then I'll have to try to explain it, and so they-
 
 [02:39:17] Caller 36 (Chris):  
-May not understand that they don't have that over there, radio shows like you have. They only have what four TV stations there, you know, that one, two, three, and four.
+They may not understand that. They don't have that over there, radio shows like you have. They only have what four TV stations there, you know, that one, two, three, and four.
 
 [02:39:25] Art Bell:  
 Right.
