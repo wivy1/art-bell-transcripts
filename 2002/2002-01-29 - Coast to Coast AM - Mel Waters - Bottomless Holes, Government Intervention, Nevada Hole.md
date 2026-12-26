@@ -2705,7 +2705,7 @@ A living sheep.
 You did.
 
 [02:04:19] Mel Waters:  
-Into the hole. We had a crate, you know, the sheep could fit into that we could attach the cables to, and we're going to take the sheep, stick up, you know, stick them in the crate, and then lower them down, you know, to the 1,500-foot level because that's all we had.
+Into the hole. We had a crate, you know, the sheep could fit into that we could attach the cables to, and we're going to take the sheep, stick them, you know, stick them in the crate, and then lower them down, you know, to the 1,500-foot level because that's all we had.
 
 [02:04:35] Art Bell:  
 Like the ice.
@@ -2714,10 +2714,16 @@ Like the ice.
 Yeah, that's all we had, you know. I mean, you know, we you know we had enough line basically to go that far, and was stout enough to handle, you know, I you know I'm not no sheep guy, but I you know I could pick up a sheep, so it must weigh about 120, 150 pounds. Well, so I guess about the size of a small human, wouldn't you say?
 
 [02:04:56] Art Bell:  
-I would 150 pounds. Yeah, for sheep. Yeah, I would say that's about size.
+I would- what, 150 pounds, you said?
+
+[02:05:00] Mel Waters:  
+Yeah, for sheep.
+
+[02:05:01] Art Bell:  
+Yeah, I would say that's about size of a-
 
 [02:05:02] Mel Waters:  
-I'm no sheep expert, but you know if I had to say how much does that sheep look like, weighs about 150, 125 pounds.
+Yeah, I'm no sheep expert, but you know if I had to say how much does that sheep look like, weighs about 150, 125 pounds.
 
 [02:05:08] Art Bell:  
 Anyway, are you telling me you did this?

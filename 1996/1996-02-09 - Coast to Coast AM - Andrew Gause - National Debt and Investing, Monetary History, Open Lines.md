@@ -125,7 +125,13 @@ That's right.
 And he's he hinted that there could be an overnight disaster one of these days.
 
 [00:10:32] Andrew Gause:  
-That's right. That's what worries me right now. We're on the brink of disaster in terms of our financial system, and what troubles me is that most Americans that I talk to are have their money tied up in these IOUs. Either that, or they're giving it to a fund to invest in whatever the fund sees fit. The amount of American assets pouring into mutual funds has been breaking records, right along with the debt. Until people get a little afraid, I don't think they're going to take any steps at all to protect themselves. Just about everyone is paper-based, chasing those paper profits.
+That's right. That's what worries me right now. We're on the brink of disaster in terms of our financial system, and what troubles me is that most Americans that I talk to, Art, have their money tied up in these IOUs. Either that, or they're giving it to a fund to invest in whatever the fund sees fit. The amount of American assets pouring into mutual funds has been breaking records, right along with the Dow.
+
+[00:10:57] Art Bell:  
+Mm-hmm.
+
+[00:10:57] Andrew Gause:  
+Until people get a little afraid, I don't think they're going to take any steps at all to protect themselves. Just about everyone is paper-based, chasing those paper profits.
 
 [00:11:06] Art Bell:  
 Yeah, how far away from that, the realization of that fear collectively, do you think we might be? I always wonder about that. It's like a light bulb goes on, and all of a sudden people say, "Oh," and everybody's worried at once.

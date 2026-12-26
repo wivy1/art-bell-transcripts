@@ -155,16 +155,22 @@ And see if it's going to work?
 All right, let me go back to my patch. Just hang on one second.
 
 [00:10:08] Art Bell:  
-All right, off the phone and back to the patch, and back to a little bit of hum. I suspect quite a bit of hum.
+All right, off the phone and back to the patch, and back to a little bit of hum, I suspect. Quite a bit of hum.
 
 [00:10:15] David John Oates:  
-Isn't really. Yeah. Well, let me run a reversal of Mike Tyson.
+Is it really?
+
+[00:10:17] Art Bell:  
+Yeah.
+
+[00:10:17] David John Oates:  
+Yeah. Well, let me run a reversal of Mike Tyson, okay?
 
 [00:10:21] Art Bell:  
 Okay, sure, go right ahead.
 
 [00:10:22] David John Oates:  
-See how we can hear this.
+And see how we can hear this.
 
 [00:10:25] Mike Tyson (recording):  
 Other than to say when the butting occurred, and I thought I might lose because of the severity of a cut above my eye. I just, I just snapped.
@@ -1329,7 +1335,19 @@ I don't totally have an explanation for that. I've some people just say it's the
 Oh, I don't either. Because you hear the same thing with adults. The same kind of echoey background in many of the forward and then reversals, and you don't get that ethereal quality.
 
 [00:57:00] David John Oates:  
-No, you really don't. My own personal theory, and it's a theory only, and it's a little bit bizarre, but this is what I think. I think that at the base level of consciousness, the consciousness is comprised not just of one ego or one id, but it's comprised of a multitude of different parts that all make up consciousness. And it's very common in reverse to hear self discussing with self, different concepts. I shall do this. I shall do this. I will do that. I won't do that. And sometimes I think all of these different voices speak together in the one voice, and it almost sounds like many different voices speaking.
+No, you really don't. My own personal theory, and it's a theory only, and it's a little bit bizarre, but this is what I think. I think that at the base level of consciousness, the consciousness is comprised not just of one ego or one id, but it's comprised of a multitude of different parts that all make up consciousness. And-
+
+[00:57:22] Art Bell:  
+Hmm.
+
+[00:57:23] David John Oates:  
+It's very common in reverse to hear self discussing with self, different concepts. I shall do this. I shan't do this. I will do that. I won't do that.
+
+[00:57:32] Art Bell:  
+Mm-hmm.
+
+[00:57:33] David John Oates:  
+And sometimes I think all of these different voices speak together in the one voice, and it almost sounds like many different voices speaking.
 
 [00:57:42] Art Bell:  
 Well, maybe it's a kind of a collective consciousness before the individual emerges.

@@ -1419,7 +1419,7 @@ Yeah.
 How were you going to handle it in the media, Travis? I'm sure you thought about that. You know, what am I going to say to him?
 
 [01:23:41] Travis Walton:  
-Well, you know, I was just a country boy. I didn't wasn't really very well versed in these kinds of things. I didn't know how to handle it. You know, I guess I was a sitting duck at times.
+Well, you know, I was just a country boy. I wasn't really very well versed in these kinds of things. I didn't know how to handle it. You know, I guess I was a sitting duck at times.
 
 [01:23:56] Art Bell:  
 So did you talk to him, or did you tell him to get lost most of the time?

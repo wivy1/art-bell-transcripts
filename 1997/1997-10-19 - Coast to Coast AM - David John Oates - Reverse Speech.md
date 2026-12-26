@@ -155,13 +155,19 @@ All right, let me go back to my patch. Just hang on one second.
 All right. Off the phone and back to the patch and back to a little bit of hum, I suspect. Quite a bit of hum.
 
 [00:06:08] David John Oates:  
-Is it really? Yeah. Well, let me run a reversal of Mike Tyson.
+Is it really?
+
+[00:06:10] Art Bell:  
+Yeah.
+
+[00:06:10] David John Oates:  
+Yeah. Well, let me run a reversal of Mike Tyson, okay?
 
 [00:06:14] Art Bell:  
 Okay, sure. Go right ahead.
 
 [00:06:15] David John Oates:  
-See how we can hear this.
+And see how we can hear this.
 
 [00:06:18] Mike Tyson (recording):  
 Other than to say, when the butting occurred, and I thought I might lose because of the severity of a cut above my eye, I just snapped.
@@ -1315,7 +1321,19 @@ I don't totally have an explanation for that. I've some people just say it's the
 Oh, I don't either. Because you hear the same thing with adults, the same kind of echoey background in many of the forward and then reversals, and you don't get that ethereal quality.
 
 [00:47:02] David John Oates:  
-No, you really don't. My own personal theory, and it's a theory only, and it's a little bit bizarre, but this is what I think. I think that at the base level of consciousness, the consciousness is comprised not just of one ego or one id, but it's comprised of a multitude of different parts that all make up consciousness. And is very common in reverse to hear self discussing with self, different concepts. I shall do this. I shan't do this. I will do that. I won't do that. And sometimes I think all of these different voices speak together in the one voice, and it almost sounds like many different voices speaking.
+No, you really don't. My own personal theory, and it's a theory only, and it's a little bit bizarre, but this is what I think. I think that at the base level of consciousness, the consciousness is comprised not just of one ego or one id, but it's comprised of a multitude of different parts that all make up consciousness. And-
+
+[00:47:23] Art Bell:  
+Hmm.
+
+[00:47:24] David John Oates:  
+Is very common in reverse to hear self discussing with self, different concepts. I shall do this. I shan't do this. I will do that. I won't do that.
+
+[00:47:34] Art Bell:  
+Mm-hmm.
+
+[00:47:34] David John Oates:  
+And sometimes I think all of these different voices speak together in the one voice, and it almost sounds like many different voices speaking.
 
 [00:47:44] Art Bell:  
 Well, maybe it's a kind of a collective consciousness before the individual emerges.

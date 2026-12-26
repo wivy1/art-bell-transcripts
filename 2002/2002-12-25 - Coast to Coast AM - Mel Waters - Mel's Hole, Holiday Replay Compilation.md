@@ -2024,13 +2024,19 @@ Into the hole. We had a crate, you know, the sheep could fit into that we could 
 Like the ice.
 
 [01:20:01] Mel Waters:  
-Yeah, that's all we had. You know, I mean, you know, we you know we had enough line basically to go that far, and we're stout enough to handle. You know, I you know I'm no sheep guy, but I you know I could pick up a sheep, so it must weigh about 120, 150 pounds. Well, so I guess about the size of a small human, wouldn't you say?
+Yeah, that's all we had. You know, I mean, you know, we you know we had enough line basically to go that far, and was stout enough to handle. You know, I you know I'm not no sheep guy, but I you know I could pick up a sheep, so it must weigh about 120, 150 pounds. Well, so I guess about the size of a small human, wouldn't you say?
 
 [01:20:22] Art Bell:  
-I would. 150 pounds. Yeah, for sheep. Yeah, I would say that's about size.
+I would- what, 150 pounds, you said?
+
+[01:20:26] Mel Waters:  
+Yeah, for sheep.
+
+[01:20:27] Art Bell:  
+Yeah, I would say that's about size of a-
 
 [01:20:27] Mel Waters:  
-I'm no sheep expert, but you know, if I had to say, how much does that sheep look like? Weighs about 150, 125 pounds.
+Yeah, I'm no sheep expert, but you know, if I had to say, how much does that sheep look like? Weighs about 150, 125 pounds.
 
 [01:20:34] Art Bell:  
 Anyway, are you telling me you did this?
