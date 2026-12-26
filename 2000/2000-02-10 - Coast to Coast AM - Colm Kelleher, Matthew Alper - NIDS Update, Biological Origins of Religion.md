@@ -1335,10 +1335,10 @@ Well, anything that gets me back on works for me.
 But there are others, and surely you're going to have a dramatic effect on many of them. So, as you said, you must have had a bit of a struggle with yourself. All other issues aside, about the impact of your book.
 
 [01:54:26] Matthew Alper:  
-Well, I believe that what could be done is that we could we can maximize on this impulses more productive aspects, like a sense of brotherhood, a sense of actually even just the euphoria. The the the the why why
+Well, I believe that what could be done is that we could we can maximize on this impulses more productive aspects, like a sense of brotherhood, a sense of actually even just the euphoria, the relief it provides.
 
 [01:54:43] Art Bell:  
-Would there be any sense of why sense of brotherhood? To hell with brotherhood! We're here until we're dirt. Get all you can. Grab.
+Why? Why would there be any sense of- why any sense of brotherhood? To hell with brotherhood! We're here until we're dirt. Get all you can. Grab.
 
 [01:54:50] Matthew Alper:  
 No, no, no, no. That's absolutely not the message. That's because I mean it comes down to you could you could look at it instead of from a biblical or divine sense, you can look at it from a selfish sense. We are a social organism. If each of the parts of that organism are operating only for itself, the organism as a whole will fall, and that includes ourselves. So in a sense, by being selfish, by acting on your own most primitive impulses, you're actually doing yourself harm. Because I mean, you know, the old saying, "What goes around comes around." If we had a society of everybody, basically the you know what would be considered anarchy, nobody wins.

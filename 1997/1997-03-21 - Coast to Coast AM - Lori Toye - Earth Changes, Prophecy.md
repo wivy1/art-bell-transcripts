@@ -1043,13 +1043,22 @@ All right.
 Question: You mentioned five states, and you gave eight names out. Why?
 
 [01:26:28] Lori Toye:  
-What was that again?
+What was that again? I'm sorry, I didn't hear-
 
 [01:26:28] Art Bell:  
 Oh, she's talking. She's talking about the protected areas, right, ma'am?
 
-[01:26:32] Lori Toye:  
-Yeah. Oh, the the five areas, but you named eight. no, I named five that are present in the United States.
+[01:26:32] Caller 1:  
+Yes.
+
+[01:26:33] Lori Toye:  
+Oh, the the five areas?
+
+[01:26:35] Caller 1:  
+But you named eight.
+
+[01:26:38] Lori Toye:  
+No, I named five that are present in the United States.
 
 [01:26:42] Art Bell:  
 All right, and why don't you name them so there is no confusion again?

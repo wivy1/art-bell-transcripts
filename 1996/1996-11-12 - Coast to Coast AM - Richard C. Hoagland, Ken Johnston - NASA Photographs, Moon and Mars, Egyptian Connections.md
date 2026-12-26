@@ -1403,19 +1403,103 @@ I'm in Fairbanks, Alaska. My name is Chris.
 Wow. All right. Go ahead.
 
 [02:06:52] Caller 13 (Chris):  
-The question is this. I just recently saw your moon videos, and you said that if you take two equilateral triangles and intersect them in three-dimensional equilateral triangles, you'll get three-dimensional Star David. Yep. Now you rotate that in the sphere. It'll intersect the sphere at 19.5 degrees north and south latitude. That's right. My questions are these. What is the energy? How do you measure it? Can you change it into electricity? And can you use it to generate gravity fields? The answer is yes to all the above. How do you measure it though? That's one of them. All right. It is it is what I call matrix specific, depending upon the physical
+The question is this. I just recently saw your moon videos, and you said that if you take two equilateral triangles and intersect them in three-dimensional equilateral triangles, you'll get three-dimensional Star David.
 
-[02:07:31] Richard C. Hoagland:  
-Upon the physical system that that this this process is is is generated in, it is what I call matrix specific. Depending upon the physical system that that this this process is is is generated in, so as if it's a mechanical system, you'll get additional angular momentum. Okay. If it's an electrical system, you'll get an increased voltage.
+[02:07:05] Richard C. Hoagland:  
+Yep.
+
+[02:07:05] Caller 13 (Chris):  
+Now you rotate that in the sphere. It'll intersect the sphere at 19.5 degrees north and south latitude.
+
+[02:07:10] Richard C. Hoagland:  
+That's right.
+
+[02:07:11] Caller 13 (Chris):  
+My questions are these. What is the energy? How do you measure it? Can you change it into electricity? And can you use it to generate gravity fields?
+
+[02:07:20] Richard C. Hoagland:  
+The answer is yes to all the above.
+
+[02:07:22] Caller 13 (Chris):  
+How do you measure it though? That's one thing I want to know.
+
+[02:07:24] Richard C. Hoagland:  
+Well, all right. It is it is what I call matrix specific.
+
+[02:07:28] Caller 13 (Chris):  
+Mm-hmm.
+
+[02:07:28] Richard C. Hoagland:  
+Depending upon the physical system that that this this process is is is generated in. It is what I call matrix specific.
+
+[02:07:40] Caller 13 (Chris):  
+Mm-hmm.
+
+[02:07:40] Richard C. Hoagland:  
+Depending upon the physical system that that this this process is is is generated in, so as if it's a mechanical system, you'll get additional angular momentum.
+
+[02:07:53] Caller 13 (Chris):  
+Okay.
+
+[02:07:53] Richard C. Hoagland:  
+If it's an electrical system, you'll get an increased voltage.
 
 [02:07:55] Caller 13 (Chris):  
-Okay. If it's a fluid flow, you'll get increased fluidity. Ah, so I got to electrify the system and get an increase in electricity. Well, that's the voltage. That's where the end machine and some of the rotating systems you know that De Palma has been working with come in. And so I've been thinking about doing is building it using the sphere, yeah, and using a powerful motor to rotate it, and I think if I do that, I can generate a gravity field to surround it. Well, the the gravity
+Okay.
+
+[02:07:56] Richard C. Hoagland:  
+If it's a fluid flow, you'll get increased fluidity.
+
+[02:08:00] Caller 13 (Chris):  
+Ah, so I got to electrify the system and get an increase in electricity.
+
+[02:08:04] Richard C. Hoagland:  
+Well, that's the voltage.
+
+[02:08:05] Caller 13 (Chris):  
+Yeah.
+
+[02:08:05] Richard C. Hoagland:  
+That's where the end machine and some of the rotating systems, you know,
+
+[02:08:09] Art Bell:  
+Mm-hmm.
+
+[02:08:09] Richard C. Hoagland:  
+that De Palma has been working with come in.
+
+[02:08:11] Caller 13 (Chris):  
+That's what I've been thinking about doing is building it using the sphere,
+
+[02:08:14] Richard C. Hoagland:  
+Yeah.
+
+[02:08:14] Caller 13 (Chris):  
+and using a powerful motor to rotate it, and I think if I do that, I can generate a gravity field to surround it.
 
 [02:08:22] Richard C. Hoagland:  
-Aspects are much more complicated, and it has to do with frequency. It's not a simple rotation; it has to do with frequencies.
+Well, the the gravity aspects are much more complicated, and it has to do with frequency. It's not a simple rotation; it has to do with frequencies.
 
 [02:08:28] Caller 13 (Chris):  
-Okay, but you're basically looking in the right direction. Okay. Right. Oh, and from a right-wing Christian perspective, nothing you say has contradicted the Bible. I don't think so. And it's just going right along with what the Bible says.
+Okay.
+
+[02:08:29] Richard C. Hoagland:  
+But you're basically looking in the right direction.
+
+[02:08:32] Caller 13 (Chris):  
+Okay.
+
+[02:08:33] Art Bell:  
+All right.
+
+[02:08:33] Caller 13 (Chris):  
+Oh, and from a right-wing Christian perspective, nothing you say has contradicted the Bible.
+
+[02:08:40] Richard C. Hoagland:  
+I don't think so.
+
+[02:08:41] Caller 13 (Chris):  
+And it's just going right along with what the Bible says.
 
 [02:08:45] Richard C. Hoagland:  
 You've got to really read your Bible.

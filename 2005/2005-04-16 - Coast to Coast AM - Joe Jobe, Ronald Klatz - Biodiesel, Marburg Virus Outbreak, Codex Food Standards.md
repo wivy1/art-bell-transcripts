@@ -1560,16 +1560,16 @@ I know.
 The whole thing. The world doesn't need to be a. There's no need for hate anymore. There's plenty enough to go around for everyone. But an amazing abundance.
 
 [02:16:55] Art Bell:  
-But this is the most perplexing aspect of the whole thing. As we race toward these wonderful possibilities that you describe so enthusiastically, we're also in the race with these idiots who want everything destroyed. They really do. I believe I'm believing they want everything destroyed. Anyway, it was just an example of the kind of evil-minded, horrid, hate stuff out. Anyway, listen.
+But this is the most perplexing aspect of the whole thing. As we race toward these wonderful possibilities that you describe so enthusiastically, we're also in the race with these idiots who want everything destroyed. They really do. I believe I'm believing they want everything destroyed. Anyway, it was just an example of the kind of evil-minded, horrid, hate stuff out. Anyway, listen. One more thing I want-
 
-[02:17:25] Ronald Klatz:  
-One more thing I want before we end tonight, we really should talk about the Codex and the risk to personal health freedoms because
+[02:17:26] Ronald Klatz:  
+Art, before we end tonight, we really should talk about the Codex and the risk to personal health freedoms because-
 
 [02:17:33] Art Bell:  
-What what is the Codex
+What, what is the Codex?
 
 [02:17:34] Ronald Klatz:  
-Very important?
+That's very important.
 
 [02:17:35] Art Bell:  
 What is the Codex?

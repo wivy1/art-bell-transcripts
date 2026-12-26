@@ -651,10 +651,10 @@ Yeah, up to the house, and then therefore they go down and tell the city it's ok
 I understand.
 
 [00:37:00] Fred Bell:  
-And the electrostatic field. You should see what it does to trees and how things. The whole DNA structure of plants and trees. We had a tree in our backyard that was nearby. That when we took the time machine out, this pine tree grew. It looked like a pretzel. The way it grew, growing spirals like a landing track. You want a Billy Myers picture from a time machine? Doctor,
+And the electrostatic field. You should see what it does to trees and how things. The whole DNA structure of plants and trees. We had a tree in our backyard that was nearby. That when we took the time machine out, this pine tree grew. It looked like a pretzel. The way it grew, grew in spirals like a landing track in one of Billy Meier's pictures from a Pleiadian ship.
 
 [00:37:19] Art Bell:  
-Who who sat in the machine? Was that you?
+Doctor, who, who sat in the machine? Was that you?
 
 [00:37:22] Fred Bell:  
 Yeah, I was in it.

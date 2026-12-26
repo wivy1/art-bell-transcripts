@@ -440,10 +440,10 @@ All right. So finally, it is beginning to break.
 Yes, sir.
 
 [00:34:41] Art Bell:  
-It sure did break slowly, Mike, very interesting, and I wonder if some of the same forces are at work here in the media as are at work, or I suspected were at work in the FBI's hesitation to go ahead and arrest this man, and that is the media's reluctance to, in effect, say, "Oops." Follow me? I
+It sure did break slowly, Mike, very interesting, and I wonder if some of the same forces are at work here in the media as are at work, or I suspected were at work in the FBI's hesitation to go ahead and arrest this man, and that is the media's reluctance to, in effect, say, "Oops." Follow me?
 
 [00:35:09] Mike:  
-Follow you. I, the, the, you know, I- all I can say from my experience in this is it takes, it takes a lot of nerve. It takes both from an individual all the way up to news channel, news station. You know, KFOR-TV in Oklahoma City, the NBC affiliate, just swept number one across the board in Oklahoma, in the Oklahoma City market, so they're number one without a question, and with definite, you know, definition in their number one standing.
+I follow you. I, the, the, you know, I- all I can say from my experience in this is it takes, it takes a lot of nerve. It takes both from an individual all the way up to news channel, news station. You know, KFOR-TV in Oklahoma City, the NBC affiliate, just swept number one across the board in Oklahoma, in the Oklahoma City market, so they're number one without a question, and with definite, you know, definition in their number one standing.
 
 So it took a lot of nerve, and it- and the detail that had to go into this, the second sourcing, it is- it's remarkable. And the majority of the witnesses we have, both you know on camera and the ones that just are too scared to go even with their voices and face, you know, in disguise, have- a number of them have been, have been interviewed by the FBI.
 

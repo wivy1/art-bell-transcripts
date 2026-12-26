@@ -2114,7 +2114,7 @@ Maybe, maybe, maybe we've already been gassed.
 Oh, that's possible.
 
 [03:00:30] Art Bell:  
-Gassed into not caring. I mean, somebody sent me a, a axe. Inevitably, no matter what you discuss, you get one like this, sir. It says something like, "Well, this is nothing new. You know, we've been gassing people for a long time. Why? I haven't known of a provision, a U.S. provision that allows the, the gassing experimentation, biological and chemical weapons on the civilian population. Oh, yeah, really? What else is new? Wildcard line, you're on the air. Hello.
+Gassed into not caring. I mean, somebody sent me a, a fax. Inevitably, no matter what you discuss, you get one like this, sir. It says something like, "Well, this is nothing new. You know, we've been gassing people for a long time. Why? I haven't known of a provision, a U.S. provision that allows the, the gassing experimentation, biological and chemical weapons on the civilian population. Oh, yeah, really? What else is new? Wildcard line, you're on the air. Hello.
 
 [03:01:00] Caller 37 (Mike):  
 Hi, Art. This is Mike in Kansas.

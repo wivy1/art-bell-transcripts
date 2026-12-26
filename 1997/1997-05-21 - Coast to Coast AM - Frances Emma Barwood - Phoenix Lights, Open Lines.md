@@ -491,10 +491,10 @@ Yeah, that I still don't understand till this day, but. Maybe
 They were waiting for Benson to finish his cartoon.
 
 [00:38:54] Frances Emma Barwood:  
-I guess, but you know it's real curious to me. It's just real curious. I I figure, hey, why not? Let's look at the whole darn thing and you know do process of elimination. And if it is you know some military thing, well then the military should say, hey, listen, it was one of ours. We're doing some secret stuff. And I say,
+I guess, but you know it's real curious to me. It's just real curious. I I figure, hey, why not? Let's look at the whole darn thing and you know do process of elimination. And if it is you know some military thing, well then the military should say, hey, listen, it was one of ours. We're doing some secret stuff. And I'd say, "Okay."
 
 [00:39:17] Art Bell:  
-Okay. In my whole life, Frances, I've only seen one thing. It was guess what? A triangle. Several years ago now, about 150 feet above me, totally noiseless. My wife saw it with me. We watched it pass above our heads and float across the valley. Not fly, float. This thing was doing about 30 miles an hour.
+In my whole life, Frances, I've only seen one thing. It was guess what? A triangle. Several years ago now, about 150 feet above me, totally noiseless. My wife saw it with me. We watched it pass above our heads and float across the valley. Not fly, float. This thing was doing about 30 miles an hour.
 
 [00:39:35] Frances Emma Barwood:  
 That's what they say with this.

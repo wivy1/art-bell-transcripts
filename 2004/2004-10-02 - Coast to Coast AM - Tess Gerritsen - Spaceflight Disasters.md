@@ -2002,10 +2002,10 @@ Yes, ma'am.
 Yes, I think that if we are going to be invaded by an extraterrestrial being, I think it's going to be on the microbial level. You know, this is a funny thing. Ever since I was a child, and I continue to have this nightmare-believe it or not-I do have nightmares. My nightmare always has to do with invaders from the sky.
 
 [02:20:47] Tess Gerritsen:  
-And it's a strange thing. I've always been afraid of that. But when you look at certain organisms that we have on Earth, these archaeons that I talk about in Gravity, which are true true organisms, they're single organisms are so ancient that they probably split off at the same time that bacteria and eukaryotes split off. So they're the third branch of life. They are extremely hardy. They archaeons,
+And it's a strange thing. I've always been afraid of that. But when you look at certain organisms that we have on Earth, these archaeons that I talk about in Gravity, which are true true organisms, they're single organisms are so ancient that they probably split off at the same time that bacteria and eukaryotes split off. So they're the third branch of life. They are extremely hardy. They can probably-
 
 [02:21:11] Art Bell:  
-Right? Is that correct? Archaeons.
+Archaeons, right? Is that correct? Archaeons?
 
 [02:21:13] Tess Gerritsen:  
 Archaeons.
@@ -2014,7 +2014,13 @@ Archaeons.
 Okay.
 
 [02:21:14] Tess Gerritsen:  
-They can probably survive a you know a time in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when when we have spacecraft in orbit and they flush their toilets, that Actually some of that fecal bacteria is still Gerritsen is still surviving in orbit years later, still alive. And you know, Arthur C. Clarke had this wonderful quote about that. He said, "What if life on Earth was actually a result of an ancient spacefaring race flushing their toilet? You know, what if we evolved from somebody, some aliens' toilet? It makes a completely different vision of Genesis, doesn't it?"
+They can probably survive a you know a time in orbit. In fact, they've how they found one. It's called a halo bacterium, which is actually an archaeon, even though they call it a bacterium. It's in the Dead Sea, and it lives in extremely salty conditions, and it can survive the vacuum of space. They have found that when when we have spacecraft in orbit and they flush their toilets,
+
+[02:21:41] Art Bell:  
+Mm-hmm.
+
+[02:21:42] Tess Gerritsen:  
+that actually some of that fecal bacteria is still surviving in orbit years later, still alive. And you know, Arthur C. Clarke had this wonderful quote about that. He said, "What if life on Earth was actually a result of an ancient spacefaring race flushing their toilet? You know, what if we evolved from somebody, some aliens' toilet? It makes a completely different vision of Genesis, doesn't it?"
 
 [02:22:11] Art Bell:  
 Ah, oh, very controversial one indeed. And I'd not ventured quite that far until this moment. Wildcard line, you're on the air with Doctor Gerritsen. Hello.

@@ -2681,10 +2681,10 @@ Well, I'm surprised it didn't end quite some time ago, but I can't help but thin
 Good thinking.
 
 [02:55:01] Caller 44 (Carl):  
-So, anyway, Art, I appreciate the time and you're allowing me to express that thought, and I hope it's food for thought on those who are no doubt wishing for a domestic part of the equation here. I feel that some of this is orchestrated to bring the U.S. population under total control, and I mean specifically a United Nations effort of some sort. I may be paranoid, and I think I've talked to you before on this same subject. And this is what I fear, and I think that the elections coming up are going to be a watershed in determining specifically what kind of country this
+So, anyway, Art, I appreciate the time and you're allowing me to express that thought, and I hope it's food for thought on those who are no doubt wishing for a domestic part of the equation here. I feel that some of this is orchestrated to bring the U.S. population under total control, and I mean specifically a United Nations effort of some sort. I may be paranoid, and I think I've talked to you before on this same subject. And this is what I fear, and I think that the elections coming up are going to be a watershed in determining specifically what kind of country this is. Is it one-
 
 [02:55:39] Art Bell:  
-Is. If, if, sir, you've talked to me before on the subject, then you shouldn't be on the first-time caller line.
+If, if, sir, you've talked to me before on the subject, then you shouldn't be on the first-time caller line.
 
 [02:55:45] Caller 44 (Carl):  
 Oh, I must. God, I must have must have misdialed. As I say, I haven't.

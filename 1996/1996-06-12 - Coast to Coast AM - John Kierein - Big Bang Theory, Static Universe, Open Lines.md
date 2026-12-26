@@ -2206,10 +2206,10 @@ Well, I don't. My boss here, man, I work for. You know, he doesn't want me makin
 Oh, you mean you call me on company time?
 
 [02:43:55] Caller 34:  
-On your company time too, eight hundred number. Which which brings
+On your company time too, eight hundred number. Which, which brings up, you know-
 
 [02:43:58] Art Bell:  
-Up we're paying for the call, but you call though on your company time.
+Well, we're paying for the call, but you call though on your company time.
 
 [02:44:05] Caller 34:  
 Right.
