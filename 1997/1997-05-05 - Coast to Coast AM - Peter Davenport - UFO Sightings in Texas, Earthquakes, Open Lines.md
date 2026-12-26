@@ -3857,16 +3857,22 @@ And mentioned that you were coming very soon.
 I'm not supposed to talk about it.
 
 [03:15:32] Caller 65 (Tony):  
-I didn't
+I didn't hear anything.
 
-[03:15:33] Art Bell:  
-Hear anything. Yeah, right. Thanks. All right. Thank you. Take care. Take care. Yeah. Yeah. We're coming to Buffalo. You know, I hear these things, and probably I'm not supposed to. I'm not supposed to talk about them until they happen.
+[03:15:35] Art Bell:  
+Yeah, right. Thanks. All right. Thank you.
+
+[03:15:37] Caller 65 (Tony):  
+Take care.
+
+[03:15:37] Art Bell:  
+Take care. Yeah. Yeah. We're coming to Buffalo. You know, I hear these things, and probably I'm not supposed to. I'm not supposed to talk about them until they happen.
 
 [03:15:50] Art Bell:  
-West of the Rockies, you're on the air.
+West of the Rockies, you're on the air. Hi.
 
 [03:15:53] Caller 66 (Mary):  
-Hi. Hi.
+Hi, Art.
 
 [03:15:53] Art Bell:  
 Yes. Hello.
@@ -3881,7 +3887,13 @@ I'm tired. I really wasn't expecting you to answer.
 Well, then why did you call?
 
 [03:16:03] Caller 66 (Mary):  
-Oh well, no, I've been trying all night. the technology bit that you were talking about earlier.
+Oh well, no, I've been trying all night.
+
+[03:16:05] Art Bell:  
+Oh.
+
+[03:16:06] Caller 66 (Mary):  
+The technology bit that you were talking about earlier.
 
 [03:16:09] Art Bell:  
 Yes.
