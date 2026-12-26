@@ -2316,7 +2316,7 @@ And I went to his first seminar after surgery for cancer of the thyroid gland an
 Yes.
 
 [02:54:41] Caller 17 (Stan):  
-And I was extremely impressed with Nick, and I have already read his book and I have his cassette. I was very very pleased at the way that you received him.
+And I was extremely impressed with Nick, and I have already read his book and I have his cassette. I was very, very pleased at the way that you received him.
 
 [02:54:54] Art Bell:  
 Well, I'm glad you enjoyed it.

@@ -963,7 +963,7 @@ Yeah. Tomorrow we'll do it.
 Okay. Good. So there you go. And now, how hard are the times ahead going to be?
 
 [01:07:30] Krsanna Duran:  
-Very very hard. And I'll tell you why. Because we have. Well, we're in. Are we're in an. Even if we were not having these cyclic changes, we would be in for some very rough times. Because of the environmental damage that we've caused, and I don't want to go into a crusade about the environmental damage, but it's there.
+Very, very hard. And I'll tell you why. Because we have. Well, we're in. Are we're in an. Even if we were not having these cyclic changes, we would be in for some very rough times. Because of the environmental damage that we've caused, and I don't want to go into a crusade about the environmental damage, but it's there.
 
 [01:07:49] Art Bell:  
 Well, don't be afraid to say what you feel. When you say environmental damage, what have we done?

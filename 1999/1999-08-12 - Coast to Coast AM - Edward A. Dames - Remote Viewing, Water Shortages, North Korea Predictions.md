@@ -923,7 +923,7 @@ Yep. Okay. Shoot.
 I've noticed that also. I'd like to mention that since the last time we talked, Father Malachi Martin has passed away, and that was a big deal.
 
 [01:19:19] Art Bell:  
-Yes. That was very hard, very very hard for me, Ed. Father Malachi Martin and I had a number of private conversations, aside from what we did on the air, and so I guess I can't talk about them. But he did say something on the air about the third secret of Fatima that will always be with me, and that was he said, "Art, if you could imagine the very worst that mankind could face, it's worse than that." And he has read; he had read the third secret of Fatima, and I always kind of wondered if there was a parallel to what you saw.
+Yes. That was very hard, very, very hard for me, Ed. Father Malachi Martin and I had a number of private conversations, aside from what we did on the air, and so I guess I can't talk about them. But he did say something on the air about the third secret of Fatima that will always be with me, and that was he said, "Art, if you could imagine the very worst that mankind could face, it's worse than that." And he has read; he had read the third secret of Fatima, and I always kind of wondered if there was a parallel to what you saw.
 
 [01:20:06] Edward A. Dames:  
 The best way we could describe it in terms of remote viewing the third secret is the opening of what in Revelation is called the sixth seal. You read that, you'll see how bad bad can be.

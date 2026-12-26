@@ -2974,7 +2974,7 @@ All right, I waited for. Take me off the. I need to speak to you off the air. I'
 It is, huh?
 
 [02:43:13] Caller 34 (Stan):  
-Yes, very very important. On your behalf, I'll wait till the break.
+Yes, very, very important. On your behalf, I'll wait till the break.
 
 [02:43:16] Art Bell:  
 All right, I'll put you on hold. Stand by, and let's see. Can I create a break? Why? Yes, I can. I can actually create a break right now. So let me do that and take care of business and get that line clear. We'll be right back.

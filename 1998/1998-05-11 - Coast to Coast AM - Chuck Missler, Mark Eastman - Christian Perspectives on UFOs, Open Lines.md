@@ -1267,7 +1267,7 @@ Exactly. Everybody agrees. I'm often asked the question, Mark, how old do you be
 But well, what about mainstream science, which looks at redshift and looks at look back time to 12 billion years or so out there?
 
 [01:41:19] Mark Eastman:  
-Like I said, you could have possibly because of the effect of gravity, you could possibly have one part of the universe that is very very old because of gravity effects there, and another part of the universe that is young because of local gravity effects that affect the time. As Chuck said, time speeds up when you get into lower gravity areas, and so the point is this: is there is no absolute fixed reference point by which you date the universe, and so it becomes very.
+Like I said, you could have possibly because of the effect of gravity, you could possibly have one part of the universe that is very, very old because of gravity effects there, and another part of the universe that is young because of local gravity effects that affect the time. As Chuck said, time speeds up when you get into lower gravity areas, and so the point is this: is there is no absolute fixed reference point by which you date the universe, and so it becomes very.
 
 [01:41:50] Art Bell:  
 Except in our linear measurement time world.

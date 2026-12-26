@@ -416,7 +416,7 @@ Well, the Earth has a clock. It's commonly called the Schumann resonance, discov
 That's very low.
 
 [00:25:14] Preston Nichols:  
-Yeah, very very low. And this is sort of what clocks our biological functions. Also, this changing of this frequency from night to day is what causes us to wake up, go to sleep. It causes a lymphatic flush of the system.
+Yeah, very, very low. And this is sort of what clocks our biological functions. Also, this changing of this frequency from night to day is what causes us to wake up, go to sleep. It causes a lymphatic flush of the system.
 
 [00:25:28] Preston Nichols:  
 It has a lot to do with the alpha beta gamma rhythms in the brain. Now the other problem they had to the original technology created a solid field. They had to somehow focus this field into a shell so that the people were not getting irradiated by this large field. I'm not talking atomic radiation, but essentially electromagnetic radiation. There is a difference.

@@ -1193,7 +1193,7 @@ All right, question from Rancho Mirage by fax, Lori. Is the term "masters" as in
 They never call themselves that. That's a that's an excellent question because they never do. I think it's something that we've always called them. It's nothing I invented, believe me. It's existed far beyond my body of knowledge with this. I think it's something that we have probably given them that title, you know. But no, they never they never call themselves those names. In fact, they're quite humble. It's sweet to see that.
 
 [01:32:41] Art Bell:  
-That is interesting to note. Very very interesting.
+That is interesting to note. Very, very interesting.
 
 [01:32:44] Lori Toye:  
 Yeah, yeah, but they do refer to themselves as a brotherhood and a sisterhood. They are indeed a fraternity of men and women who are dedicated to the universal spiritual uplifting of humanity.

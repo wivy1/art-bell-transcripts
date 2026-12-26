@@ -668,7 +668,7 @@ Yes, I did. I saw it afterward, a couple of years afterward. And when I get thro
 I'm sure it was.
 
 [00:31:52] K. T. Frankovich:  
-The going back to what the body looked like, the abdomen was it was small. In other words, the shoulders were not big or broad shoulders. It was a sort of an emaciated looking body, a very small kind of potbelly. But then, once you came down into the legs, an amazing thing happened: thighs and the calves were overly developed. These were the legs of an athlete. I mean, the muscles were bulging. Came down into the foot. Now the foot looked too small to be attached to those legs, and yet the upper part of the torso didn't match those legs at all, because the upper part of the torso was, like I said, very very fragile looking, very emaciated looking.
+The going back to what the body looked like, the abdomen was it was small. In other words, the shoulders were not big or broad shoulders. It was a sort of an emaciated looking body, a very small kind of potbelly. But then, once you came down into the legs, an amazing thing happened: thighs and the calves were overly developed. These were the legs of an athlete. I mean, the muscles were bulging. Came down into the foot. Now the foot looked too small to be attached to those legs, and yet the upper part of the torso didn't match those legs at all, because the upper part of the torso was, like I said, very, very fragile looking, very emaciated looking.
 
 [00:32:48] Art Bell:  
 Right. I think I can imagine all this.

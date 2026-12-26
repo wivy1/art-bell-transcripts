@@ -2091,7 +2091,7 @@ So at that point, he was saying how spirits can contact through, you know, they 
 Yes.
 
 [04:10:39] Caller 25:  
-And so when I tried again, I flipped back the radio and the radio was flipping with we were recording. You know, call the wild card line was on there, but it didn't seem to fit in with the with what was being said. So I just thought maybe that's a signal. So I tried the wild card line and I called, and during this whole period of time, I was getting very very strange things on the other end of the phone. In other words, it rang, it wouldn't ring, but not the usual kinds of ringing and not ringing. It was very very strange, and
+And so when I tried again, I flipped back the radio and the radio was flipping with we were recording. You know, call the wild card line was on there, but it didn't seem to fit in with the with what was being said. So I just thought maybe that's a signal. So I tried the wild card line and I called, and during this whole period of time, I was getting very, very strange things on the other end of the phone. In other words, it rang, it wouldn't ring, but not the usual kinds of ringing and not ringing. It was very very strange, and
 
 [04:11:13] Art Bell:  
 Okay, we've got to get to it here.

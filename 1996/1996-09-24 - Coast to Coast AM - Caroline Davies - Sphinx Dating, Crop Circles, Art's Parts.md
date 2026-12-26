@@ -182,7 +182,7 @@ Well, you know, there's not really too much they can for you know foresee. There
 That's right. But they do listen and try to make forecasts about whether there's going to be a major eruption or not.
 
 [00:28:52] Caller 4 (Steve):  
-Yeah, yeah, they kind of do that. But you know, we have so many earthquakes and stuff like that that it's like they, you know, look at George Michael or Michael Scallion there. He could probably tell you a little bit better. But basically, I don't know. It's one of those things. Art, you know, it can just go off at any time. But I tell you what, we're experiencing here now is just very very low visibility down island, and it's kind of like messing up everybody's cisterns and our water catchment systems. And oh hey, I'd like to say hi to somebody. Can I do that?
+Yeah, yeah, they kind of do that. But you know, we have so many earthquakes and stuff like that that it's like they, you know, look at George Michael or Michael Scallion there. He could probably tell you a little bit better. But basically, I don't know. It's one of those things. Art, you know, it can just go off at any time. But I tell you what, we're experiencing here now is just very, very low visibility down island, and it's kind of like messing up everybody's cisterns and our water catchment systems. And oh hey, I'd like to say hi to somebody. Can I do that?
 
 [00:29:25] Art Bell:  
 Sure.

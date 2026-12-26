@@ -86,7 +86,7 @@ You serious?
 Yeah, I think you'd find it interesting.
 
 [00:04:49] Art Bell:  
-Tell me about it, would you please? Well, I am very very interested. Were these COBOL programmers, or what kind of programmers were they?
+Tell me about it, would you please? Well, I am very, very interested. Were these COBOL programmers, or what kind of programmers were they?
 
 [00:04:56] Alex Heard:  
 I don't know if they were old COBOL guys, but they were legitimate people working in the business. I don't remember their names at the moment.

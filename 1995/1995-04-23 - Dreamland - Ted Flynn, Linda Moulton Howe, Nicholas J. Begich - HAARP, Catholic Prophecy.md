@@ -522,7 +522,7 @@ Well, that'll be good for the Earth. Ted, stand by just a moment. When we come b
 Back to our guest, Ted Flynn. Ted is talking about Catholic prophecy. Ted, a lot of people in this audience, because of the nature of the program, have seen UFOs. Many claim to have been abducted by creatures from elsewhere, dimension or physically elsewhere. What are these UFOs from the Catholic point of view? What are these creatures from a Catholic point of view? Do they exist? What is your view?
 
 [00:55:35] Ted Flynn:  
-I don't have a great deal of familiarity with UFOs, but if I were to, and first of all, what the Catholic view is to UFOs, I don't think I've ever read it, and I'm very very well read in philosophy, theology, scripture, and some other things. So I don't think I've seen anything.
+I don't have a great deal of familiarity with UFOs, but if I were to, and first of all, what the Catholic view is to UFOs, I don't think I've ever read it, and I'm very, very well read in philosophy, theology, scripture, and some other things. So I don't think I've seen anything.
 
 But if you take a look, that you know there are angels, there there's there's a heaven, there's a hell, and there's different you know dimensions. In scripture, any single time a person came in contact with an angel, there is generally an initial some sort of startled response, or some sort of response that of apprehension, or could this be? Am I seeing something?
 
@@ -616,7 +616,7 @@ And that the very conservative movement in the churches throughout the land basi
 It's true.
 
 [01:02:10] Ted Flynn:  
-All right, and that's how I think it's going to backfire on a lot of conservative groups to where yes you can see persecution coming right now. I think, I think they're going to give this guy- it looks like he's the person responsible- he's probably going to get the death penalty very very quickly.
+All right, and that's how I think it's going to backfire on a lot of conservative groups to where yes you can see persecution coming right now. I think, I think they're going to give this guy- it looks like he's the person responsible- he's probably going to get the death penalty very, very quickly.
 
 [01:02:27] Art Bell:  
 All right. On the wild card line you're on the air with Ted Flynn. Good evening. Where are you calling from, please?

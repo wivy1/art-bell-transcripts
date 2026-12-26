@@ -772,7 +772,7 @@ Well, there aren't any limitations that I found.
 All right, somebody writes and asks a pretty good question. Is it possible for someone else to enter your dreams, or put another way, to astrally travel with you?
 
 [01:18:19] Albert Taylor:  
-Yes, it is possible to interact with dream material of somebody else because what that dream material is is it manifests in something called thought forms. You can read thought forms, you can feel thought forms, and in some cases you can influence thought forms, but in very very limited cases. But yes, you can. You can experience someone's dream, or either or get maybe not like as they would experience it, but you can have a sense of what's going on.
+Yes, it is possible to interact with dream material of somebody else because what that dream material is is it manifests in something called thought forms. You can read thought forms, you can feel thought forms, and in some cases you can influence thought forms, but in very, very limited cases. But yes, you can. You can experience someone's dream, or either or get maybe not like as they would experience it, but you can have a sense of what's going on.
 
 [01:18:50] Art Bell:  
 Are we talking about a plane where there is not time as we measure it in a linear fashion?

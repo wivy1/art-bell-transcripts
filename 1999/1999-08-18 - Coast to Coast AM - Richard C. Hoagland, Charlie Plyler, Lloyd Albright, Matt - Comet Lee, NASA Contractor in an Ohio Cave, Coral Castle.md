@@ -1870,7 +1870,7 @@ I know.
 Because we had not posted anything as of you know, until late this morning.
 
 [01:51:01] Art Bell:  
-No, no, no, I'm with you, my friend. And then when you look at the Dispatch story and the Associated Press story, they're 180 degrees from any of that because if he had said any of that to them, those stories would have been written in a very very different way.
+No, no, no, I'm with you, my friend. And then when you look at the Dispatch story and the Associated Press story, they're 180 degrees from any of that because if he had said any of that to them, those stories would have been written in a very, very different way.
 
 [01:51:16] Richard C. Hoagland:  
 Oh yeah, poor guy.

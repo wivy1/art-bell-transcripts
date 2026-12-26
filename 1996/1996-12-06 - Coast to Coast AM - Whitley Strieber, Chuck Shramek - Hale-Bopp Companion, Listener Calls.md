@@ -130,7 +130,7 @@ Yeah, yeah. It doesn't really matter. You don't need to answer it.
 All right.
 
 [00:06:32] Chuck Shramek:  
-Well, and and one thing the JPL says that CCDs are more sensitive to orange and the lower light waves, which is very true because this supposedly was an orange or a red star there, but what they never asked me, and what has never come out, is I shot that through a through two filters, a CCD filter and a green filter, so that star should have been very very dim.
+Well, and and one thing the JPL says that CCDs are more sensitive to orange and the lower light waves, which is very true because this supposedly was an orange or a red star there, but what they never asked me, and what has never come out, is I shot that through a through two filters, a CCD filter and a green filter, so that star should have been very, very dim.
 
 [00:06:58] Art Bell:  
 And indeed, on re-imaging, it was right.

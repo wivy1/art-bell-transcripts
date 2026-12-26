@@ -1195,7 +1195,7 @@ Well, here's what you're saying. I'm not going to let someone else control my be
 That's right.
 
 [01:46:30] Lorraine Day:  
-I'm going to control it myself rather than let someone else control it. But again, most of us are weak enough that we can't do that, and that's where I had to turn to God for the strength to do it. Now, you're talking to someone who also was like you. I had, as I say, I had 90 patients frequently in the hospital, all very very sick, with terrible injuries. I had 12 residents and interns that were on my under me that I was training. I had to run a very tight ship. In fact, my residents called me Lorraine of Terror.
+I'm going to control it myself rather than let someone else control it. But again, most of us are weak enough that we can't do that, and that's where I had to turn to God for the strength to do it. Now, you're talking to someone who also was like you. I had, as I say, I had 90 patients frequently in the hospital, all very, very sick, with terrible injuries. I had 12 residents and interns that were on my under me that I was training. I had to run a very tight ship. In fact, my residents called me Lorraine of Terror.
 
 [01:47:03] Art Bell:  
 Lorraine of Terror.

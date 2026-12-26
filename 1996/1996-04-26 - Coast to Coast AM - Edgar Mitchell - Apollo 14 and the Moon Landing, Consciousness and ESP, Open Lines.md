@@ -2045,7 +2045,7 @@ It's very close to the Native American model and virtually all of the early mode
 All right, fascinating. Do you think, given the direction that you see and I see, we're headed toward a good outcome or without change a catastrophic outcome?
 
 [02:34:57] Edgar Mitchell:  
-Well, without change, it can be very catastrophic. But that is precisely the point. With change, with human awareness, with human willingness to take responsibility for some of these actions, then the outcome can be very very beneficial. What the futurist is looking for is sustainable processes, and right now we're creating processes that are not sustainable.
+Well, without change, it can be very catastrophic. But that is precisely the point. With change, with human awareness, with human willingness to take responsibility for some of these actions, then the outcome can be very, very beneficial. What the futurist is looking for is sustainable processes, and right now we're creating processes that are not sustainable.
 
 A lot of my writing right now is on sustainability.
 

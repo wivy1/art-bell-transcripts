@@ -199,7 +199,7 @@ I just wanted to make an observation that he had several experiences of premonit
 All right, let's see what he has to say. Are you at all familiar with the book?
 
 [00:13:16] James S. Templar:  
-I've heard of the book. I've not read about it. I'm familiar with the writer. Now, these seeing things in dreams and so forth is very very common. I mean, you just mentioned one where you saw.
+I've heard of the book. I've not read about it. I'm familiar with the writer. Now, these seeing things in dreams and so forth is very, very common. I mean, you just mentioned one where you saw.
 
 [00:13:26] Art Bell:  
 I was fully conscious when that happened.

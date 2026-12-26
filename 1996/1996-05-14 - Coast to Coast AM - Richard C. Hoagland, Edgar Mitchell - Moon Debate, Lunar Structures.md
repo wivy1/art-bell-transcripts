@@ -710,7 +710,7 @@ Wait a minute.
 Richard, hold on. If we have a problem with that, then we should have a problem with Roswell and with other strong hints of extraterrestrial visitation.
 
 [01:17:30] Edgar Mitchell:  
-Oh, I think we do. I think we do. I don't think that all of these are foregone conclusions. I have said over and over and over again in the public domain. We don't have smoking gun evidence that Roswell or any other visitation is absolutely real. We haven't put all of that to bed yet. I think the probability, the statistics are getting very very high. In my opinion, that yes, these are real physical events, and they have been dramatically covered up.
+Oh, I think we do. I think we do. I don't think that all of these are foregone conclusions. I have said over and over and over again in the public domain. We don't have smoking gun evidence that Roswell or any other visitation is absolutely real. We haven't put all of that to bed yet. I think the probability, the statistics are getting very, very high. In my opinion, that yes, these are real physical events, and they have been dramatically covered up.
 
 [01:18:04] Edgar Mitchell:  
 But is it a hundred percent events?

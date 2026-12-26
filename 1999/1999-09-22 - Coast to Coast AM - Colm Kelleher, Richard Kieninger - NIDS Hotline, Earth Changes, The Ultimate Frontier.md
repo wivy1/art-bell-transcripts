@@ -94,7 +94,7 @@ Where did it originate? What hands did it pass through? How long did different p
 Suppose though that for example Art Bell had something that was not manufactured on Earth. Period. Now again, keyword manufactured, not manufactured on Earth. Would that qualify?
 
 [00:15:01] Colm Kelleher:  
-If you had the laboratory analysis to indicate that what you said was substantially correct, or if you had a good some good evidence, we would take a look at it very very seriously.
+If you had the laboratory analysis to indicate that what you said was substantially correct, or if you had a good some good evidence, we would take a look at it very, very seriously.
 
 [00:15:13] Art Bell:  
 All right. Or if there was a mass sighting, for example, and a couple of people had videotape evidence of it, had caught it on camera as it were.
@@ -294,7 +294,7 @@ Well, there wasn't. I mean, 20/20 did a pretty significant investigation in term
 Yes, because there is a lot that would be of interest. I feel, especially some of the incidents that have happened with the you know in various hotspots that that obviously we probably don't have time to go into tonight.
 
 [00:40:13] Art Bell:  
-Yeah, that's right. Well, listen, my I tell you, my I really applaud Bob Bigelow. This is a very very serious step, and I hope that all of ufology and everybody involved in investigation of the paranormal applauds this because it's a big, expensive, private effort, and it's free to you, and it's not coming out of your tax dollars. All right,
+Yeah, that's right. Well, listen, my I tell you, my I really applaud Bob Bigelow. This is a very, very serious step, and I hope that all of ufology and everybody involved in investigation of the paranormal applauds this because it's a big, expensive, private effort, and it's free to you, and it's not coming out of your tax dollars. All right,
 
 [00:40:38] Colm Kelleher:  
 We have the email address too,

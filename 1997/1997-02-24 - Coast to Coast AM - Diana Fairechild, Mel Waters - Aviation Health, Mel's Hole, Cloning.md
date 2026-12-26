@@ -982,7 +982,7 @@ Jet fuel smell. Yeah, kerosene. I presume they use kerosene for jet. Whatever it
 Yeah.
 
 [01:09:45] Art Bell:  
-Very very strong smell. Now it began to go away a little bit as we got to cruising altitude, but oh man, it was truly strong.
+Very, very strong smell. Now it began to go away a little bit as we got to cruising altitude, but oh man, it was truly strong.
 
 [01:09:53] Diana Fairechild:  
 Well, it comes from two reasons. You were sitting, you know, behind the engine. That's one of the reasons I don't like to sit in back of the plane. But also, the diesel trucks on the runway and the plane in front of you in the takeoff queue, and all of those things are funneled right back into the cabin air supply.

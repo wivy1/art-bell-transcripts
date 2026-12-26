@@ -1058,7 +1058,7 @@ I am firmly convinced it will. I am firmly convinced it will. I was not so sure 
 Indeed. Jim, hold on. We're at the top of the hour. This is Coast to Coast AM.
 
 [02:05:34] Caller 14:  
-He's been for a while, it's not here in the New Orleans area. It was around the '60s, from '60s forward. There's a lot of it's a very religious area. I might add, very very religious area, very sober area, dry counties, if you will. It's very interesting to me, and it whetted my appetite, so I made a little jaunt up there this past year and found a lot of articles. And I found an elderly gentleman that worked with the people that had, as I say, there. This is a very religious area. He worked with people. He took a very strong interest in him, and I spoke with him. And he says, "I've been following this since the mid forties."
+He's been for a while, it's not here in the New Orleans area. It was around the '60s, from '60s forward. There's a lot of it's a very religious area. I might add, very, very religious area, very sober area, dry counties, if you will. It's very interesting to me, and it whetted my appetite, so I made a little jaunt up there this past year and found a lot of articles. And I found an elderly gentleman that worked with the people that had, as I say, there. This is a very religious area. He worked with people. He took a very strong interest in him, and I spoke with him. And he says, "I've been following this since the mid forties."
 
 [02:06:23] Art Bell:  
 And all right, well, if you can't tell us any more, then contact Jim privately.

@@ -1857,7 +1857,7 @@ Good. I sent you a couple of faxes off and on the past month or two. I don't kno
 Well, it did not cover that. It's always something to worry about. I. I. What worries me is even if they've got it right and they've come up with a virus that will kill cats, how can they be sure they're going to keep it in Australia?
 
 [01:19:11] Caller 27:  
-Yeah, that's another concern too. It could very easily, I would think, be transmitted. Other question is too. I just wanted to tell you thank you very much for your show, and also this stuff is getting very very scary. You put together what Ed Dames says and Richard Holman says and Malachi Martin, which I caught the first hour of. It's frightening, frightening stuff.
+Yeah, that's another concern too. It could very easily, I would think, be transmitted. Other question is too. I just wanted to tell you thank you very much for your show, and also this stuff is getting very, very scary. You put together what Ed Dames says and Richard Holman says and Malachi Martin, which I caught the first hour of. It's frightening, frightening stuff.
 
 [01:19:34] Art Bell:  
 Well, it is in the sense that so many people from so many disciplines are all saying the same thing? Any one of them, you could probably ignore. Taken together, I think you ignore at your own peril.

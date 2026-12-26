@@ -3463,7 +3463,7 @@ Better believe it. Well, I was an idiot too because I had a, I had I was it was 
 Sure.
 
 [02:31:44] Caller 37 (Kathy):  
-And being 18 years old, you know, I'm game. We go to this house and it's a very very nice house, but four guys live in this house all by themselves.
+And being 18 years old, you know, I'm game. We go to this house and it's a very, very nice house, but four guys live in this house all by themselves.
 
 [02:31:56] Art Bell:  
 Four guys.

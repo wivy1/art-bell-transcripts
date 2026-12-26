@@ -2451,7 +2451,7 @@ For example, the controversy about reincarnation.
 Yeah.
 
 [03:13:42] Art Bell:  
-A very very serious controversy. I understand it was literally voted out
+A very, very serious controversy. I understand it was literally voted out
 
 [03:13:47] Jeffrey Mishlove:  
 by the Council of Nicaea at about 300 A.D.

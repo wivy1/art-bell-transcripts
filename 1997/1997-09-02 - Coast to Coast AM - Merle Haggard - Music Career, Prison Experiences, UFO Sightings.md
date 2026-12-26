@@ -290,7 +290,7 @@ I think the most valuable thing on Earth very soon is going to be water. I mean,
 That's right.
 
 [00:28:26] Merle Haggard:  
-The biggest problem is going to be getting water. You know, good water. I agree with you. It's amazing what's happened to water. They're selling water It's becoming very very valuable.
+The biggest problem is going to be getting water. You know, good water. I agree with you. It's amazing what's happened to water. They're selling water It's becoming very, very valuable.
 
 [00:28:51] Art Bell:  
 Yes, we have even though we're in the desert, we have one of the largest underground aquifers in the country. It's good water below the desert here.

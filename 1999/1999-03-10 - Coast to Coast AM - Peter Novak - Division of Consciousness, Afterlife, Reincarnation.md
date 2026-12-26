@@ -309,7 +309,7 @@ The reason why I called is a couple reasons. I first started listening to your s
 On the moon, yes.
 
 [00:34:43] Caller 5 (Rick):  
-Very very fascinating show. Just wanted to give my best to him, and a couple questions. Wondering if about two years ago on April 1st, I believe it was, there was a gentleman that was flying in a small Cessna airplane.
+Very, very fascinating show. Just wanted to give my best to him, and a couple questions. Wondering if about two years ago on April 1st, I believe it was, there was a gentleman that was flying in a small Cessna airplane.
 
 [00:34:55] Art Bell:  
 Oh yes, actually that was April 2nd.

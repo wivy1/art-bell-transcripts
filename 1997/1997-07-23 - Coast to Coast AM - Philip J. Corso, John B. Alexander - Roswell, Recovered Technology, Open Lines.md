@@ -1963,7 +1963,7 @@ Yeah, I think.
 And I would bet you, I would be willing to bet you a substantial amount of money that you would find the Colonel was congruent.
 
 [02:25:22] Caller 6 (Donna):  
-Oh, I would probably say so, but I would think it would be very very interesting to hear what has to be said in the reverse speech.
+Oh, I would probably say so, but I would think it would be very, very interesting to hear what has to be said in the reverse speech.
 
 [02:25:29] Art Bell:  
 I mean, I've thought of this a million different ways. What possible reason? Would an 82-year-old man, who hobnobbed with presidents, was in the exact position he said he was in, doing exactly what he said he was doing? Why would such a man concoct a great fish story like this? I don't buy it.

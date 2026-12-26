@@ -377,7 +377,7 @@ Set it up on it. Just started rolling in real time on it. Had a 0.5 millimeter l
 Yes.
 
 [00:55:02] Lan Lamphere:  
-A very very devastating tornado. I saw the damage, and they had taken off down there to go get some damage footage, which is you know media.
+A very, very devastating tornado. I saw the damage, and they had taken off down there to go get some damage footage, which is you know media.
 
 [00:55:12] Art Bell:  
 Sure. Of course.

@@ -1831,7 +1831,7 @@ No, I I started to and
 He actually had a lot of good points.
 
 [02:13:05] George Carlin:  
-Well, of course, you know, well, I happen to admire people like that. To tell you the truth, I know that the taking of human life to some people is not a good thing, but I don't think we've made human life very very valuable in this culture we've evolved and I think there's a place for people who decide to take lives in order to make a point.
+Well, of course, you know, well, I happen to admire people like that. To tell you the truth, I know that the taking of human life to some people is not a good thing, but I don't think we've made human life very, very valuable in this culture we've evolved and I think there's a place for people who decide to take lives in order to make a point.
 
 [02:13:30] Art Bell:  
 Well, there's a lot of that going on. I there was a guy on TV and I can't remember the special I saw, but it was a you know one of these LA gang members, and he looked right into the screen, and he said, "I don't give a damn whether I live or die."

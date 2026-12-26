@@ -1571,7 +1571,7 @@ Right.
 And I don't have a whole lot of confidence that they are going to handle it well.
 
 [01:49:49] Phillip H. Krapf:  
-Again, that's up to the people of Earth. You know, they're to you know they're going to have to iron out their differences because the undesirable, the darker elements, the these people value character. There are people on this Earth, as I say, it's a very very diverse species who don't have any character. People are going to oppose this. I was told. I thought that. Well, who's going to oppose something like this? People who have power bases to lose, who don't want this.
+Again, that's up to the people of Earth. You know, they're to you know they're going to have to iron out their differences because the undesirable, the darker elements, the these people value character. There are people on this Earth, as I say, it's a very, very diverse species who don't have any character. People are going to oppose this. I was told. I thought that. Well, who's going to oppose something like this? People who have power bases to lose, who don't want this.
 
 [01:50:24] Art Bell:  
 Well, if character counts and the people who have power are not going to want to give it up, then the first to be vaporized would be President Clinton.

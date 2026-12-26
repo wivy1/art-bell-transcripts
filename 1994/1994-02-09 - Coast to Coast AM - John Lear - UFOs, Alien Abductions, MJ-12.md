@@ -11,7 +11,7 @@ So here's what happened briefly this last Sunday, and I will neither, if I'm abl
 
 On my way home to a little town to the west of Las Vegas, about 60 miles to the west, called Pahrump, Nevada, and I was about a mile from home, and on a street that runs from east or east-west, and I was traveling east to west to intersect with a street that runs north-south, and would take me on the final leg home.
 
-It was about 11. It was between 11 and 11:30. I'm sorry, I didn't really note the time that carefully, but somewhere in that window between 11 and 11:30, I should suspect about 11:15 or 20 would be my best guess. And I was on this final street, and all of a sudden, you recall the moon was a bit fuller than it is now, so it was fairly well lit up. The weather conditions were calm. If there was a breeze, it was a very very light breeze, as to be insignificant.
+It was about 11. It was between 11 and 11:30. I'm sorry, I didn't really note the time that carefully, but somewhere in that window between 11 and 11:30, I should suspect about 11:15 or 20 would be my best guess. And I was on this final street, and all of a sudden, you recall the moon was a bit fuller than it is now, so it was fairly well lit up. The weather conditions were calm. If there was a breeze, it was a very, very light breeze, as to be insignificant.
 
 My wife caught something, I guess, out of the corner of her eye, and turned around, looked out the back window, and said, "What in the hell is that?" I said, "I don't know," and I stopped the car, and turned off the headlights, and rolled down my window.
 

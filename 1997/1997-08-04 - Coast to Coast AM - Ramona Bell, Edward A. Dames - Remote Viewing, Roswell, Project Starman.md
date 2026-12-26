@@ -797,7 +797,7 @@ Negative. Absolutely not.
 No.
 
 [01:19:27] Ed Dames:  
-That's a very very different phenomenon. So one of the things that I had to do with our and this is discussed in module two of our tapes. Things I had to do with the National Security Council and others is to place remote viewing its proper place, as opposed to all of the other different types of phenomena that belong either in the occult or in the realm of the paranormal, and say this is a different animal. Don't put us in with these other things: channeling, out of bodies, altered states, deja vu.
+That's a very, very different phenomenon. So one of the things that I had to do with our and this is discussed in module two of our tapes. Things I had to do with the National Security Council and others is to place remote viewing its proper place, as opposed to all of the other different types of phenomena that belong either in the occult or in the realm of the paranormal, and say this is a different animal. Don't put us in with these other things: channeling, out of bodies, altered states, deja vu.
 
 [01:20:04] Art Bell:  
 Completely different discipline.

@@ -1265,7 +1265,7 @@ No, it's not Associated Press. It's several people who have faxed, and I do seem
 Okay. The facts I have said it was
 
 [02:14:39] Art Bell:  
-Shime. Shaw, right? Okay. Stand by. I believe that I will let that stand as a correction. I think that was Shaw's son. There, nevertheless, everybody will have to admit there are there have been anomalous deaths lately associated with NASA that really are very very difficult to account for. There is no question about that. And even if it was Shaw's son, the string of a violent deaths associated with NASA lately have been hard to account for. I think everybody can agree on that.
+Shime. Shaw, right? Okay. Stand by. I believe that I will let that stand as a correction. I think that was Shaw's son. There, nevertheless, everybody will have to admit there are there have been anomalous deaths lately associated with NASA that really are very, very difficult to account for. There is no question about that. And even if it was Shaw's son, the string of a violent deaths associated with NASA lately have been hard to account for. I think everybody can agree on that.
 
 [02:16:42] Art Bell:  
 All right, Richard, are you there?

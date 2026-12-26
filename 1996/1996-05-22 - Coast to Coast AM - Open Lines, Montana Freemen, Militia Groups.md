@@ -1287,7 +1287,7 @@ Well, that's what they thought at Waco.
 Yeah.
 
 [01:33:01] Art Bell:  
-I it's a very very difficult situation when there's children involved.
+I it's a very, very difficult situation when there's children involved.
 
 [01:33:06] Caller 15:  
 It certainly is. Listen, I won't keep you any longer. I just been trying to get in a couple of nights, and you have a good one. Keep on doing what you're doing.

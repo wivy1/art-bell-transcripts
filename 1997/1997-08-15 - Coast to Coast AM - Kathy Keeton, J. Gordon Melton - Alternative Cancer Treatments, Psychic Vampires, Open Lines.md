@@ -3868,7 +3868,7 @@ The way she could find a nice vampire is look for a very sensual, very sensitive
 And of course, that would be you.
 
 [02:52:23] Caller 33:  
-Very very much so.
+Very, very much so.
 
 [02:52:25] Art Bell:  
 All right. Well, we'll leave it there. Wildcard line, you're on the air. Good morning.

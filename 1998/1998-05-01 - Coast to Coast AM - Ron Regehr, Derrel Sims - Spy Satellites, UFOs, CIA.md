@@ -1704,7 +1704,7 @@ Areas of the spectrum. And we send out a digital signal. We do a little bit of p
 Okay.
 
 [01:35:07] Ron Regehr:  
-A flash bulb goes out and it releases its energy very very quickly.
+A flash bulb goes out and it releases its energy very, very quickly.
 
 [01:35:11] Art Bell:  
 Boom.

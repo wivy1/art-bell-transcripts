@@ -1589,7 +1589,7 @@ Yeah, it could very well. You know, they're moving towards a single currency in 
 Oh, I know.
 
 [03:14:50] Don McAlvany:  
-And that's part of the whole new world order set up where and we're supposed to eventually go into a yeah. That's the direction we're hope we're moving is into a one world currency. I don't think they'll be able to pull that off in the next few weeks or anything, but we're moving in that direction very very rapidly. I have to share one idea that has come to me. If Bill Clinton and the head of the Fed right now, if they backed off and didn't do much and let this thing tumble now, they could say, "Oh, you know, it was because of the Japanese and the Chinese and the you know what happened in Hong Kong and Singapore and Thailand. It was this all the crisis to start over there, and we didn't have anything to do with it, and our hands are clean."
+And that's part of the whole new world order set up where and we're supposed to eventually go into a yeah. That's the direction we're hope we're moving is into a one world currency. I don't think they'll be able to pull that off in the next few weeks or anything, but we're moving in that direction very, very rapidly. I have to share one idea that has come to me. If Bill Clinton and the head of the Fed right now, if they backed off and didn't do much and let this thing tumble now, they could say, "Oh, you know, it was because of the Japanese and the Chinese and the you know what happened in Hong Kong and Singapore and Thailand. It was this all the crisis to start over there, and we didn't have anything to do with it, and our hands are clean."
 
 [03:15:29] Art Bell:  
 That's really a good point.

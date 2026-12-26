@@ -343,7 +343,7 @@ These entities.
 Well, in the beginning, it was very difficult. I'll have to talk about this one. That is the one that I've been having most of my experiences with. This entity presents himself as a male, even though I don't think that gender has anything to do with the spirit body.
 
 [00:45:14] Albert Taylor:  
-In the beginning, it was very very difficult for me to look at this entity because it was extremely brilliant and bright. After a period of time of exposing myself to this and slowly calming my fear, and it changed, actually changing my life because my whole belief system was totally radically altered. I slowly began to not only be able to look at the entity, which it doesn't have strong features like we do, like eyebrows. The thing that is most pronounced that I noticed are the eyes. It is definitely humanoid shaped.
+In the beginning, it was very, very difficult for me to look at this entity because it was extremely brilliant and bright. After a period of time of exposing myself to this and slowly calming my fear, and it changed, actually changing my life because my whole belief system was totally radically altered. I slowly began to not only be able to look at the entity, which it doesn't have strong features like we do, like eyebrows. The thing that is most pronounced that I noticed are the eyes. It is definitely humanoid shaped.
 
 [00:45:48] Art Bell:  
 Do you see it as a full physical entity?

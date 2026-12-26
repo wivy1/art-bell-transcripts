@@ -713,7 +713,7 @@ Straight up and out. If you wanted to, yes.
 Good Lord, when do you think you might get around actually beginning construction of something like this?
 
 [01:24:26] Mark McCandlish:  
-Well, it could be sooner than you think. I've got a friend who's involved in, shall we say, some very very big real estate deals, and he's in the process of putting together a multi million dollar deal for an and it looks as though I may actually be able to piggyback a research and development grant right off of that particular transaction.
+Well, it could be sooner than you think. I've got a friend who's involved in, shall we say, some very, very big real estate deals, and he's in the process of putting together a multi million dollar deal for an and it looks as though I may actually be able to piggyback a research and development grant right off of that particular transaction.
 
 [01:24:55] Art Bell:  
 How much money and time do you need to do it?

@@ -1555,7 +1555,7 @@ Yeah, it wouldn't surprise me a bit either. And not to glorify the guy who sat i
 That's quite a cabin.
 
 [02:31:04] Art Bell:  
-Yeah, quite a cabin. All right, thank you very much for the call, sir, and have a good morning. I'm still thinking very very hard about all of that. This was really an interesting program.
+Yeah, quite a cabin. All right, thank you very much for the call, sir, and have a good morning. I'm still thinking very, very hard about all of that. This was really an interesting program.
 
 [02:31:14] Art Bell:  
 First-time caller line, you're on the air. Hi.

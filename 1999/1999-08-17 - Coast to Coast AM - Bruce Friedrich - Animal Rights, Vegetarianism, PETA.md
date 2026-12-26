@@ -849,7 +849,7 @@ It's very-
 Twenty million.
 
 [00:45:07] Art Bell:  
-Very tempting. All right, sir, thank you very very much for the call. And here's another one that I really like. I should have used that as one of my tunes. Maybe some night we'll do that. That'd be a lot of fun, wouldn't it? All right, we'll be right back.
+Very tempting. All right, sir, thank you very, very much for the call. And here's another one that I really like. I should have used that as one of my tunes. Maybe some night we'll do that. That'd be a lot of fun, wouldn't it? All right, we'll be right back.
 
 [00:47:44] Art Bell:  
 Here's another one that's driving me nuts, absolutely crazy. There's something about this tune, not this part, but the clincher line, whatever people in music call it. This part.

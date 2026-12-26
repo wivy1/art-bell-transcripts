@@ -1195,7 +1195,7 @@ Well, I know, but you've got a good open mind. Well,
 It's gonna it's gonna I think it's gonna infuriate some people. Absolutely.
 
 [01:22:46] Art Bell:  
-So I appreciate what you said about the book, and that was very very kind of you. And I know that you've written a number of books, and now mine is two days old, and it really it's like having a baby.
+So I appreciate what you said about the book, and that was very, very kind of you. And I know that you've written a number of books, and now mine is two days old, and it really it's like having a baby.
 
 [01:22:57] Whitley Strieber:  
 Yes, it's a strange experience.

@@ -346,7 +346,7 @@ Okay, I wanted to mention something real quick to you here. You've been talking 
 That's right, and then they disappear. Yeah, yeah, and you know it's a funny thing. I kind of laughed that one off, and then I talked to somebody up in Oregon, a friend of mine in Oregon, and he said, "Look, don't laugh this one off. We've got reports of it up here. The police up here have reports of it."
 
 [00:28:15] Caller 3:  
-Yeah, our pastor just recently talked to us about that, and one of the ministers in our church, his wife had this happen to her, and I believe that it's quite reliable. So I do believe that this is very very true. What I wanted to say to you, Art, you have mentioned on the radio several times. I've heard you. You have said that if you had some proof, you would be more of a believer than you are.
+Yeah, our pastor just recently talked to us about that, and one of the ministers in our church, his wife had this happen to her, and I believe that it's quite reliable. So I do believe that this is very, very true. What I wanted to say to you, Art, you have mentioned on the radio several times. I've heard you. You have said that if you had some proof, you would be more of a believer than you are.
 
 [00:28:45] Art Bell:  
 That's right.

@@ -182,7 +182,7 @@ Any of them?
 Yeah, it could have been seen at any of those airports.
 
 [00:18:45] Art Bell:  
-Right. It was again at 11:40. I guess we probably watched through 11:50 in total, probably about 10 minutes. Those are Pacific time. So if anybody out there, air controller or person knows anything about what occurred today, I would very very much appreciate a telephone call. And once again, if the audience would please cooperate, I'm restricting two lines to anybody who actually either saw or knows about this object west of the Rockies. 1-800-618-8255. And if everybody else would please just sort of lay back for a minute, we're going to try to find out if we can get some more witnesses.
+Right. It was again at 11:40. I guess we probably watched through 11:50 in total, probably about 10 minutes. Those are Pacific time. So if anybody out there, air controller or person knows anything about what occurred today, I would very, very much appreciate a telephone call. And once again, if the audience would please cooperate, I'm restricting two lines to anybody who actually either saw or knows about this object west of the Rockies. 1-800-618-8255. And if everybody else would please just sort of lay back for a minute, we're going to try to find out if we can get some more witnesses.
 
 [00:21:38] Art Bell:  
 Good morning, I am Art Bell and my wife Ramona is with me. Kind of an unusual circumstance, but the whole day has been really a strange day. And by the way, oh, I guess I better not say that. I was about to say I have some evidence of the phone calls I made, but I will leave it at that.

@@ -1161,7 +1161,7 @@ We do have quite a group. This is generally in the San Francisco area. We have s
 And but is there any geographic area that is visited more frequently, apparently, or is it just simply completely random?
 
 [01:23:02] Budd Hopkins:  
-It's very very hard to tell because obviously what you hear about is only what the press or letter writers or whatever are willing to present. And of course, if it's a very conservative community where this is frowned upon, you're not going to get people talking about it as openly.
+It's very, very hard to tell because obviously what you hear about is only what the press or letter writers or whatever are willing to present. And of course, if it's a very conservative community where this is frowned upon, you're not going to get people talking about it as openly.
 
 For instance, in New York City, I have people reporting these experiences who are, let's say, white middle-class people, etc. I have quite a few African-American background people and Hispanics, but very few Orientals. And it isn't that I think this isn't happening to Oriental people, but I think that in such numbers, I think that there's a reticence, perhaps as a societal norm, in that particular group to talk about this sort of thing.
 

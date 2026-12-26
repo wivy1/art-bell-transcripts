@@ -403,7 +403,7 @@ We have to be very, very careful with what they say. They have made a number of 
 
 Another thing is they will never say that they are going to give high priority to these objects. So so what happens is they'll give the illusion that they are really going to do something for the public, but when you really look closely at what they're saying, it turns out to be a false promise.
 
-I have a section on this in my report called Misleading Assurances, and that is something one has to be very very careful about.
+I have a section on this in my report called Misleading Assurances, and that is something one has to be very, very careful about.
 
 [00:45:44] Art Bell:  
 Indeed, they had a plan, did they not, to restrict access anyway to these photographs?
@@ -415,7 +415,7 @@ Well, this is one of the things that causes one to wonder about what's going on.
 Please.
 
 [00:45:58] Stanley McDaniel:  
-In previous missions to Jupiter, for example, and so on, where they had photographs, the cameras were under the auspices of the JPL, Jet Propulsion Lab, and were what they call facility instruments. That is to say, they were facilities that all the scientists involved, and as well as the public, could utilize. And as a result, there was no delay. As soon as the photographs came in and were converted into visible form, they were broadcast on television, and everyone may remember the Neptune episode a few years back, where they did that, and it was very very exciting.
+In previous missions to Jupiter, for example, and so on, where they had photographs, the cameras were under the auspices of the JPL, Jet Propulsion Lab, and were what they call facility instruments. That is to say, they were facilities that all the scientists involved, and as well as the public, could utilize. And as a result, there was no delay. As soon as the photographs came in and were converted into visible form, they were broadcast on television, and everyone may remember the Neptune episode a few years back, where they did that, and it was very, very exciting.
 
 In the case of the Mars Observer, they changed the procedure. They farmed out the camera to a private contractor under what is called a principal investigator contract. Now these principal investigator contracts have clauses in them that allow the investigator to retain the data for personal use, if it were, for long periods of time before releasing it to the public. This is supposed to be to pay them back for the effort and time they took to develop their experiment.
 

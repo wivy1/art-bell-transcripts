@@ -2220,7 +2220,7 @@ And they really cover like all aspects of whatever habit that you're trying to c
 Mm-hmm.
 
 [01:56:42] Caller 18:  
-It's very very interesting, and I think I'm gonna send you a catalog.
+It's very, very interesting, and I think I'm gonna send you a catalog.
 
 [01:56:45] Art Bell:  
 All right, dear. I'll look forward to it. Thank you.
@@ -3261,7 +3261,7 @@ And it sounds like it's something that's going to be coming up on ABC.
 I'll look for it.
 
 [02:46:56] Caller 32:  
-Very very interesting. I caught I just caught the last you know like half hour of it. Sure. It was very interesting.
+Very, very interesting. I caught I just caught the last you know like half hour of it. Sure. It was very interesting.
 
 [02:47:03] Art Bell:  
 All right.

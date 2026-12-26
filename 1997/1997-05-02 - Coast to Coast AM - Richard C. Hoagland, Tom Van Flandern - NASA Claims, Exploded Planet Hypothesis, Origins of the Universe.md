@@ -1945,7 +1945,7 @@ And we will definitely do it again. Take care, sir.
 Okay. Good night.
 
 [02:31:55] Art Bell:  
-All right. And when Richard C. Hoagland comes back, we're going to open up the lines, and he's going to attempt to answer some questions from the public. So that little announcement saying the phone lines are open finally is about to be true. But I thought what we just did with these gentlemen was very very important. I suspect. I'm sure NASA was listening. We'll see what comes of it. From the High Desert, I'm Art Bell, and this is the CBC Radio Network.
+All right. And when Richard C. Hoagland comes back, we're going to open up the lines, and he's going to attempt to answer some questions from the public. So that little announcement saying the phone lines are open finally is about to be true. But I thought what we just did with these gentlemen was very, very important. I suspect. I'm sure NASA was listening. We'll see what comes of it. From the High Desert, I'm Art Bell, and this is the CBC Radio Network.
 
 [02:32:59] Art Bell:  
 I'm Art Bell, live on AM 1500 KSTP.

@@ -801,7 +801,7 @@ Two things.
 Okay.
 
 [00:50:12] Caller 7:  
-I think the only one I read a couple books about Bill Clinton, and I tell you the guy is very very lucky. His campaigners couldn't believe how much, how many times he almost shot himself in the foot by all these things that would come up.
+I think the only one I read a couple books about Bill Clinton, and I tell you the guy is very, very lucky. His campaigners couldn't believe how much, how many times he almost shot himself in the foot by all these things that would come up.
 
 [00:50:24] Art Bell:  
 He has a way of rebounding. I mean, he gets down in the dumps. It looks like it's the end, and that's why they call him the comeback kid.

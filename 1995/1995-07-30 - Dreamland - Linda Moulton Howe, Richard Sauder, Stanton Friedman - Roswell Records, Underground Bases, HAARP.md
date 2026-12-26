@@ -697,7 +697,7 @@ Oh, yes.
 [01:10:15] Richard Sauder:  
 Okay. This mountain, which in New Mexico and Arizona would be called more of a mesa, I believe, it's a very flat, low, long, flat hill, is run by the Commerce Department, and once you approach it and get off of Route 36, there is a sign which is very prominent. As the top says, Commerce Department, and then it says under that in small letters, National Oceanographic and Atmospheric Administration, National Telecommunications Research Institute, and it also has a reference to some kind of gravity observation or gravity research. All under the auspices of the Commerce Department, and there is an antenna field on top of this mesa or table mountain. And if you drive around on the backside, and there is a periphery dirt road that runs all around the periphery.
 
-On the backside, there are two huge microwave dishes. Very very large.
+On the backside, there are two huge microwave dishes. Very, very large.
 
 [01:11:15] Richard Sauder:  
 One pointed straight up, evidently to a geostationary satellite.

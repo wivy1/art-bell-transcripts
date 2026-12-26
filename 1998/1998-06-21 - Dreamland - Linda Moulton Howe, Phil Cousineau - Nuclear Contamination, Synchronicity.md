@@ -1100,7 +1100,7 @@ Okay.
 Yes. I'm glad to have a kindred spirit out there in the world.
 
 [01:50:18] Caller 7 (Gary):  
-Well, I've read all of Carl Jung's work, and I've actually used synchronicity in my entire life, and I found it to be very very beneficial on business decisions, and helped me with a great deal of success in my life.
+Well, I've read all of Carl Jung's work, and I've actually used synchronicity in my entire life, and I found it to be very, very beneficial on business decisions, and helped me with a great deal of success in my life.
 
 [01:50:31] Phil Cousineau:  
 Every decision you make in your life, not just business, personal, but every decision, every little fork in the road.

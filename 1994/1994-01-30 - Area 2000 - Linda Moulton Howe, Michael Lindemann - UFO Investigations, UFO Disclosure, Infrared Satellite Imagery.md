@@ -998,7 +998,7 @@ Yes.
 How do you think it's going to be greeted? Since it represents a lot of documentation, how's it going to be greeted in the scientific community? Do you think?
 
 [01:25:09] Michael Lindemann:  
-Well, it's interesting because one of the people that she showed it to was an eminent scientist who took it very very seriously. He was not at all predisposed to believe this stuff, but when he looked at it, he said, "My lord, this is you know this is very impressive and it's very depressing." he said. In effect, that wasn't the exact word, but he said, "This gives me the impression of a very unfriendly universe."
+Well, it's interesting because one of the people that she showed it to was an eminent scientist who took it very, very seriously. He was not at all predisposed to believe this stuff, but when he looked at it, he said, "My lord, this is you know this is very impressive and it's very depressing." he said. In effect, that wasn't the exact word, but he said, "This gives me the impression of a very unfriendly universe."
 
 And, but I think what that points up is that it is profoundly impressive and will indeed cause people to stop and look and assess.
 
@@ -1265,7 +1265,7 @@ I think it's just going to be called Roswell.
 Roswell,
 
 [01:41:16] Michael Lindemann:  
-And I think people should know that it is a somewhat fictionalized scenario, but based very very closely on the known evidence.
+And I think people should know that it is a somewhat fictionalized scenario, but based very, very closely on the known evidence.
 
 Now, as for the fact that witnesses are dying off, you're quite right, caller, but there are more today still, more than 30 living eyewitnesses, firsthand eyewitnesses to the wreckage and/or the bodies.
 

@@ -50,7 +50,7 @@ Well, yeah, but I've been getting an awful lot of reports saying that there's be
 Yes, 2.0 and below. Yeah, that but swarming in the hundreds and hundreds of them.
 
 [00:31:01] Art Bell:  
-That's right. Very interesting. Thank you very very much for that report. A rock fall, huh? Yeah, maybe. Here I've got in front of me the plans of the Social Security system for Y2K. I'll try and read that to you. Wildcard line, you're on the air.
+That's right. Very interesting. Thank you very, very much for that report. A rock fall, huh? Yeah, maybe. Here I've got in front of me the plans of the Social Security system for Y2K. I'll try and read that to you. Wildcard line, you're on the air.
 
 [00:31:24] Art Bell:  
 Hi.

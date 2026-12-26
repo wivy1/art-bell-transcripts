@@ -375,7 +375,7 @@ Right.
 You just said "object."
 
 [00:24:37] Owen Mitchell:  
-Yes, I saw the entire object. It was above the trees, and it was very very bright. It was like Janice said. It was like an arc from an arc welder or an arc light. It was just a white platinum light. It was so bright.
+Yes, I saw the entire object. It was above the trees, and it was very, very bright. It was like Janice said. It was like an arc from an arc welder or an arc light. It was just a white platinum light. It was so bright.
 
 [00:24:54] Art Bell:  
 Not like an aviation light? You would-

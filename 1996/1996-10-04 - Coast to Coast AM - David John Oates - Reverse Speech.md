@@ -646,7 +646,7 @@ In other words, there she is affirming in reverse speech, in essence, what she's
 Basically correct. Yeah. Yeah. So we have a total mirror image situation.
 
 [00:46:53] Art Bell:  
-Oh, that was very very clear.
+Oh, that was very, very clear.
 
 [00:46:56] David John Oates:  
 Yeah. Yeah. Very well. You know, kids' children's reversals are extremely clear. They really well. You know, and and
