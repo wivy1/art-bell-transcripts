@@ -35,7 +35,13 @@ Well, good. I was in Anchorage just a few weeks ago, and the weather was beginni
 It's probably. I've been told this is probably the best week of the year to be here. The leaves are all yellow and they're falling off, and it just looks really, really gorgeous from where I am. So I'm just covered with autumn-filled trees, and it looks fantastic. So, and it's cold, of course, you know. But that's Alaska, and we're going to go and see the glacier tomorrow and have a look around a bit, and then I'm back on Friday for a busy work schedule. So that's what I'm doing. And how's the hum problem now?
 
 [00:05:46] Art Bell:  
-Well, it's there. Yeah. We will see how it does when we try some reversals.
+Well, it's there.
+
+[00:05:48] David John Oates:  
+Yeah.
+
+[00:05:49] Art Bell:  
+We will see how it does when we try some reversals.
 
 [00:05:52] David John Oates:  
 Right.
@@ -44,13 +50,31 @@ Right.
 Now, David, as you might be able to discern by his accent, if you've never heard him, is Australian. David had many years ago a speech impediment problem, which you still can detect in his voice from time to time. Though when he gets rolling here, it kind of disappears. Hey, you know, David, a lot of people with speech problems, stuttering problems, when they sing, they never stutter. How come?
 
 [00:06:17] David John Oates:  
-Well, that's a very good question. I really don't know. It's certainly one of the things about stuttering that is well known. When you sing, you don't stutter. It's I have no idea why. Unless you know, my part of my theory about stuttering is that there's a is there's a misfire between the left and the right brain hemispheres somewhere. And when you're singing, you're completely accessing the right brain. Okay,
+Well, that's a very good question. I really don't know. It's certainly one of the things about stuttering that is well known. When you sing, you don't stutter. It's I have no idea why. Unless you know, my part of my theory about stuttering is that there's a is there's a misfire between the left and the right brain hemispheres somewhere. And when you're singing, you're completely accessing the right brain.
 
 [00:06:43] Art Bell:  
-I've got an idea. Let's try some experiments. You're on a headphone setup now, correct? Can you get out of the headphone setup and just pick up the telephone?
+Okay, I've got an idea. Let's try some experiments. You're on a headphone setup now?
+
+[00:06:48] David John Oates:  
+Correct.
+
+[00:06:49] Art Bell:  
+Can you get out of the headphone setup and just pick up the telephone?
 
 [00:06:53] David John Oates:  
-Oh, sure. I disconnect the telephone. I'll be off. You can just give me. I'll be dead air for about two seconds.
+Oh, sure.
+
+[00:06:53] Art Bell:  
+And disconnect the telephone headset.
+
+[00:06:56] David John Oates:  
+Okay, I'll be off. You can just give me.
+
+[00:06:58] Art Bell:  
+All right.
+
+[00:06:58] David John Oates:  
+I'll be dead air for about two seconds.
 
 [00:06:59] Art Bell:  
 That's right. We'll see if that makes any difference.
@@ -68,7 +92,7 @@ Right. Well, it's coming into my system somehow. It's. It could be the phone lin
 Okay. Well, it's all gone. It's all gone.
 
 [00:07:30] David John Oates:  
-Well, at least we can talk.
+Okay. Well, at least we can talk.
 
 [00:07:32] Art Bell:  
 Oh, we. Oh, but you cannot play reversals.
@@ -95,10 +119,28 @@ Isn't that odd? It may be your electrical system up there.
 Right.
 
 [00:08:10] Art Bell:  
-That may be it. Well, I guess we can only but try. Let's see how it works. Now we have lots of areas we could begin. We've got Mark Fuhrman. We've got Brother Mohammed. Huh. We've got apparently the Queen on Princess Di.
+That may be it. Well, I guess we can only but try. Let's see how it works. Now we have lots of areas we could begin. We've got Mark Fuhrman. We've got
+
+[00:08:21] David John Oates:  
+Uh-huh.
+
+[00:08:21] Art Bell:  
+Brother Mohammed.
+
+[00:08:23] David John Oates:  
+Uh-huh.
+
+[00:08:24] Art Bell:  
+We've got apparently the Queen on Princess Di.
 
 [00:08:27] David John Oates:  
-Yeah, I've got a real potpourri tonight. A whole bunch of stuff. These are all requests I had. I've had. I've probably had more requests for the Area 51 reversals than I've had ever. And then the Queen Elizabeth was next down on the list, and so I've got her. I've got some great reversals on Mike Tyson when he apologized after biting the man's ear to show where he's really coming from, and that's very exciting. I've also got a live test I want to do on the air as well. We've actually it's a multiple choice question of five or six reversals, and one of the criticisms thrown at reverse speech is that we're only hearing these reversals because you are suggesting that we hear them. So I want to do this test live on the air and give some people three choices, and they can write to me or email or phone and let us know what the results are. And next time I'm on, we'll come back with the results and see what happens. And also tonight, if we can get some audio through, is I want to just play some of my reversals slightly differently. I want to play the reversals and then actually run the whole track backwards, which I've never done before on the air. And you'll actually hear the reversals embedded amongst the backwards-run tapes, just to hear how it actually occurs. In-
+Yeah, I've got a real potpourri tonight. A whole bunch of stuff. These are all requests I had. I've had. I've probably had more requests for the Area 51 reversals than I've had ever. And then the Queen Elizabeth was next down on the list, and so I've got her. I've got some great reversals on Mike Tyson when he
+
+[00:08:51] Art Bell:  
+Really?
+
+[00:08:52] David John Oates:  
+Apologized after biting the man's ear to show where he's really coming from, and that's very exciting. I've also got a live test I want to do on the air as well. We've actually it's a multiple choice question of five or six reversals, and one of the criticisms thrown at reverse speech is that we're only hearing these reversals because you are suggesting that we hear them. So I want to do this test live on the air and give some people three choices, and they can write to me or email or phone and let us know what the results are. And next time I'm on, we'll come back with the results and see what happens. And also tonight, if we can get some audio through, is I want to just play some of my reversals slightly differently. I want to play the reversals and then actually run the whole track backwards, which I've never done before on the air. And you'll actually hear the reversals embedded amongst the backwards-run tapes, just to hear how it actually occurs. In-
 
 [00:09:57] Art Bell:  
 All right, why don't we see if we're in business here? Why don't we go to a couple of test reversals,
@@ -128,22 +170,55 @@ See how we can hear this.
 Other than to say when the butting occurred, and I thought I might lose because of the severity of a cut above my eye. I just, I just snapped.
 
 [00:10:36] David John Oates:  
-Did we hear that one? Okay, that came through fine. Okay, and we got a reversal on this, quite an amusing one. Here I am, rubber duck. Yeah, I am rubber duck. Here I am, rubber duck. Yeah, do it once more. Did you hear that?
+Did we hear that one okay?
+
+[00:10:37] Art Bell:  
+That came through fine, yeah.
+
+[00:10:39] David John Oates:  
+Okay, and we got a reversal on this, quite an amusing one. Here I am, rubber duck.
+
+[00:10:45] Mike Tyson (recording):  
+Yeah, I am rubber duck.
+
+[00:10:47] Art Bell:  
+Here I am, ru-
+
+[00:10:48] Mike Tyson (recording):  
+Here I am, rubber duck.
+
+[00:10:49] David John Oates:  
+Yeah, do it once more. Did you hear that?
 
 [00:10:52] Art Bell:  
 I did, but what is that supposed to mean? That must be metaphoric.
 
 [00:10:56] David John Oates:  
-It's well, I've never heard rubber duck in reverse before, and what he says straight after that is nearly cry, and he's got this. I'm assuming this is a real childish like nature. He's really taken this very hard, and I it just it struck me as just being so amusing. I wanted to play it. It's a metaphoric reversal of a childlike nature. Okay. Let me run it once more. Yeah, I am rubber duck. Yeah, here I am, rubber duck.
+It's well, I've never heard rubber duck in reverse before, and what he says straight after that is nearly cry, and he's got this. I'm assuming this is a real childish like nature. He's really taken this very hard, and I it just it struck me as just being so amusing. I wanted to play it. It's a metaphoric reversal of a childlike nature.
 
-[00:11:28] Art Bell:  
-I mean, it's very clear. I just don't know what it means.
+[00:11:24] Art Bell:  
+Okay.
+
+[00:11:24] David John Oates:  
+Let me run it once more.
+
+[00:11:26] Mike Tyson (recording):  
+Yeah, I am rubber duck.
+
+[00:11:27] Art Bell:  
+Yeah, here I am, rubber duck. I mean, it's very clear. I just don't know what it means.
 
 [00:11:30] David John Oates:  
-And then he says straight after, nearly cry. And it a. And it a.
+And then he says straight after, nearly cry.
+
+[00:11:34] Mike Tyson (recording):  
+And it a. And it a. And it a.
+
+[00:11:39] David John Oates:  
+And
 
 [00:11:39] Art Bell:  
-And it a. And nearly cry.
+Nearly cry.
 
 [00:11:40] David John Oates:  
 Yeah, I mean, it's just that was the very first two reversals off of him on this apology, and the next ones we're going to look at is it's really, and we're just going to pull up the next file now, and he's got several on this whole trend, and next one we're pulling up. My computer's just taking a little while here, and this is the next one in the trend. And here we go forward.
@@ -206,19 +281,40 @@ Yeah. And see, that's how reverse speech occurs. You've got these quite short, s
 To those of you who say I should never fight again, I can only say that I'm 31 years old in the prime of my career, and I have made it this far because I had no other way.
 
 [00:14:02] David John Oates:  
-And he says in reverse, money get our funds. I shall be rewarded. Money get our funds. I shall be rewarded.
+And he says in reverse, money get our funds. I shall be rewarded.
 
-[00:14:12] Art Bell:  
-All right. Sorry. I heard that, but not as clearly.
+[00:14:09] Mike Tyson (recording):  
+Money get our funds. I shall be rewarded.
+
+[00:14:13] Art Bell:  
+All right. Well,
+
+[00:14:14] David John Oates:  
+Sorry?
+
+[00:14:15] Art Bell:  
+I heard that, but not as clearly.
 
 [00:14:17] David John Oates:  
-Right, he's got a slight lift forwards, and you can actually hear this lift in reverse. Let me run the forwards again.
+Right, he's got a slight lisp forwards, and you can actually hear this lisp in reverse. Let me run the forwards again.
 
 [00:14:26] Mike Tyson (recording):  
 To those of you who say I should never fight again, I can only say that I'm 31 years old in the prime of my career, and I have made it this far because I had no other way.
 
 [00:14:38] David John Oates:  
-And we'll run the reversal again. Money get our funds. I shall be rewarded. Money get our funds. I shall be rewarded. And again. Money get our funds. I shall be rewarded. Can you hear that one?
+And we'll run the reversal again. Money get our funds. I shall be rewarded.
+
+[00:14:43] Mike Tyson (recording):  
+Money get our funds. I shall be rewarded.
+
+[00:14:46] David John Oates:  
+And again.
+
+[00:14:47] Mike Tyson (recording):  
+Money get our funds. I shall be rewarded.
+
+[00:14:50] David John Oates:  
+Can you hear that one?
 
 [00:14:51] Art Bell:  
 I hear it, but it's not clear.
@@ -226,14 +322,20 @@ I hear it, but it's not clear.
 [00:14:53] David John Oates:  
 Right. Okay. We've got one more on this trend, and let's see if you can hear this one, and we'll run the forwards.
 
-[00:15:01] Art Bell:  
+[00:15:04] Art Bell:  
 That was backwards.
 
-[00:15:05] David John Oates:  
-Right, I'm running the whole track backwards to hear the reversal amongst the gibberish. Let's do that. Yeah, we're going to have a chibolts. Get some in the hand, they're mouthing. Oh, they know we don't know this. You know they got money. Get out for a chase with the orders.
+[00:15:06] David John Oates:  
+Right, I'm running the whole track backwards to hear the reversal amongst the gibberish. Let's do that.
+
+[00:15:11] Mike Tyson (recording):  
+Yeah, we're going to have a chibolts. Get some in the hand, they're mouthing. Oh, they know we don't know this. You know they got money. Get out for a chase with the orders.
+
+[00:15:23] David John Oates:  
+Okay, did you
 
 [00:15:24] Art Bell:  
-Okay. Now the only word I heard clearly out of that was money.
+Now the only word I heard clearly out of that was money.
 
 [00:15:27] David John Oates:  
 Huh. Okay. Well, we got one more in this trend. Let's do that.
@@ -260,7 +362,10 @@ Correct, exactly right.
 We have all been trying in our different ways to cope. It is not easy to express a sense of loss, since the initial shock is often succeeded by a mixture of other feelings.
 
 [00:16:15] David John Oates:  
-A very strange reversal to start off with. It says she needs this. Needs this. Needs this.
+A very strange reversal to start off with. It says she needs this.
+
+[00:16:19] Queen Elizabeth II (recording):  
+Needs this. Needs this.
 
 [00:16:22] Art Bell:  
 That's very clear.
@@ -278,9 +383,12 @@ She needs what is the question? And the next reversal gets a bit closer to that.
 This week at Balmoral, we have all been trying to help William and Harry come to terms with the devastating loss that they and the rest of us have suffered.
 
 [00:16:57] David John Oates:  
-And she says in reverse, the fuss will service. The fuss will service.
+And she says in reverse, the fuss will service.
 
-[00:17:01] Art Bell:  
+[00:17:00] Queen Elizabeth II (recording):  
+The fuss will service.
+
+[00:17:02] Art Bell:  
 The what?
 
 [00:17:03] David John Oates:  
@@ -289,20 +397,20 @@ The fuss will service.
 [00:17:06] Art Bell:  
 I'm not getting that.
 
-[00:17:07] David John Oates:  
+[00:17:07] Queen Elizabeth II (recording):  
 The fuss will service.
 
-[00:17:08] Art Bell:  
+[00:17:09] Art Bell:  
 I'm not getting the word, David. Spell it for me.
 
 [00:17:12] David John Oates:  
 Fuss. F-U-S-S.
 
 [00:17:14] Art Bell:  
-The fuss will service. Yeah,
+The fuss will service.
 
 [00:17:16] David John Oates:  
-The fuss.
+Yeah, the fuss.
 
 [00:17:16] Art Bell:  
 I've got you
@@ -320,19 +428,40 @@ Fuss, sorry.
 Let me hear it again.
 
 [00:17:23] David John Oates:  
-Okay, the fuss was over. The fuss was over. Yep. The fuss was over, and we'll look at one more on the Queen. And this pretty much sums the trend up. A lot of people have suggested to me in emails that there was a murder plot for Princess Di, and I cannot find any evidence of that in reverse. And that the whole feel I get from the Queen's reversals is that this is actually very convenient for the Crown because they can use Di's death to excel the Crown's popularity.
+Okay.
+
+[00:17:24] Queen Elizabeth II (recording):  
+The fuss was over. The fuss was over.
+
+[00:17:27] Art Bell:  
+Yep.
+
+[00:17:28] Queen Elizabeth II (recording):  
+The fuss was over.
+
+[00:17:30] David John Oates:  
+And we'll look at one more on the Queen. And this pretty much sums the trend up. A lot of people have suggested to me in emails that there was a murder plot for Princess Di, and I cannot find any evidence of that in reverse. And that the whole feel I get from the Queen's reversals is that this is actually very convenient for the Crown because they can use Di's death to excel the Crown's popularity.
 
 [00:18:01] Queen Elizabeth II (recording):  
 I, for one, believe there are lessons to be drawn from her life and from the extraordinary and moving reaction to her death.
 
 [00:18:09] David John Oates:  
-And she says in reverse, "Sell her, feel it now." Hello, feel it now. Hello, feel it now. You hear that one, okay?
+And she says in reverse, "Sell her, feel it now."
+
+[00:18:14] Queen Elizabeth II (recording):  
+Hello, feel it now. Hello, feel it now.
+
+[00:18:18] David John Oates:  
+You hear that one, okay?
 
 [00:18:19] Art Bell:  
 Yes.
 
 [00:18:21] David John Oates:  
-Sell her, feel it now. Hello, feel it now.
+Sell her, feel it now.
+
+[00:18:22] Queen Elizabeth II (recording):  
+Hello, feel it now.
 
 [00:18:24] Art Bell:  
 Oh, that's terrible.
@@ -350,7 +479,13 @@ So sincere. Yeah, so sincere, huh?
 Extremely, just to be sarcastic. And let me run this whole track back.
 
 [00:18:58] Art Bell:  
-No, no, no. Hold, hold on. We're at the bottom of the hour, David. Oh, really? So we take. Yeah, that's right. We're going to take a break here, and we'll be right back. This is Coast to Coast AM.
+No, no, no. Hold, hold on. We're at the bottom of the hour, David.
+
+[00:19:02] David John Oates:  
+Oh, really?
+
+[00:19:02] Art Bell:  
+So we take. Yeah, that's right. We're going to take a break here, and we'll be right back. This is Coast to Coast AM.
 
 [00:20:31] Art Bell:  
 Good morning, everybody. David is working on the hum. A lot of you don't hear it at all, which is good. Kind of depends on the bass response of the radio that you have, but I'm heartened to hear that. And so I guess we're going to be okay. Anyway, the storms are coming. Months and months and months and months ago, we talked about the changing weather. Now the major media is all over it. Satellites are whizzing around, looking at it. People are taking ocean temperatures. Fish are moving north. I could go on in detail what's going on, but one thing is clear: the weather is changing. Blame it on whatever you want to blame it on. Fact of the matter is, there are going to be some big storms rolling our way. Did you see what is occurring off the Baja coast? Yikes! Now back to David Oates in Alaska, Anchorage, Alaska. David,
@@ -442,23 +577,53 @@ Okay.
 [00:26:46] David John Oates:  
 So here is this caller, and I'm going to play the first section forwards.
 
-[00:26:51] Unknown Speaker 1 (recording):  
-All right. The man I answered to was Thomas Moran. Are you familiar with Thomas Moran?
+[00:26:52] Art Bell (recording):  
+All right.
+
+[00:26:52] Unknown Speaker 1 (recording):  
+One of the men I answered to was Thomas Moran. Are you familiar with Thomas Moran?
 
 [00:26:58] David John Oates:  
-And the very first reversal here says, "Is this man an enemy?" And I don't know whether that's directed towards you or towards Thomas Moran, but either way, we've got that aggressive type reversal. This man, this man. Did you hear that?
+And the very first reversal here says, "Is this man an enemy?" And I don't know whether that's directed towards you or towards Thomas Moran, but either way, we've got that aggressive type reversal.
+
+[00:27:10] Unknown Speaker 1 (recording):  
+This man, this man.
+
+[00:27:14] David John Oates:  
+Did you hear that?
 
 [00:27:15] Art Bell:  
 Yeah. Is this man an enemy?
 
 [00:27:17] David John Oates:  
-Correct. And we'll do it one more time. This man, this man. And then the second reversal, believer, is even more aggressive than this. And as soon as you, and as soon as this second reversal is delivered, your whole tone begins to change. And we'll run this forwards now.
+Correct. And we'll do it one more time.
+
+[00:27:19] Unknown Speaker 1 (recording):  
+This man, this man.
+
+[00:27:21] David John Oates:  
+And then the second reversal, believer, is even more aggressive than this. And as soon as you, and as soon as this second reversal is delivered, your whole tone begins to change. And we'll run this forwards now.
 
 [00:27:35] Unknown Speaker 1 (recording):  
-You know all those signs, and we're aware of all these signs. And a deadly force will be used if you go beyond this perimeter.
+You know all those signs, and you're aware of all these signs. You know, deadly force will be used if you go beyond this perimeter, and
 
-[00:27:42] David John Oates:  
-And yes, a very aggressive reversal. We all use Nazi love. Yeah, he's Nazi love. Yeah, he's Nazi love. And again, yeah, he's Nazi love.
+[00:27:42] Art Bell (recording):  
+Yes.
+
+[00:27:43] David John Oates:  
+A very aggressive reversal. We all use Nazi love.
+
+[00:27:48] Unknown Speaker 1 (recording):  
+Yeah, he's Nazi love. Yeah, he's Nazi love.
+
+[00:27:52] David John Oates:  
+And again.
+
+[00:27:53] Unknown Speaker 1 (recording):  
+Yeah, he's Nazi love.
+
+[00:27:54] David John Oates:  
+You hear that?
 
 [00:27:54] Art Bell:  
 We all, yeah, we all use Nazi love.
@@ -472,20 +637,47 @@ I did. I said, "Yeah, go ahead and reverse me."
 [00:28:50] David John Oates:  
 Okay.
 
-[00:28:51] Art Bell (recording):  
+[00:28:51] Unknown Speaker 1 (recording):  
 Which operates a subsidiary in New York called the Council on Foreign Relations.
 
-[00:28:55] David John Oates:  
-Oh, here we go. There you go. Ah, here we go. You obviously meant that because backwards, you say exactly the same thing. Ah, here we go. Ah, here we go. Oh. Ah, here we go. Hear that?
+[00:28:56] Art Bell (recording):  
+Oh, here we go.
+
+[00:28:57] David John Oates:  
+There you go. Ah, here we go. You obviously meant that because backwards, you say exactly the same thing. Ah, here we go.
+
+[00:29:05] Art Bell (recording):  
+Ah, here we go.
+
+[00:29:06] Art Bell:  
+Oh.
+
+[00:29:07] Art Bell (recording):  
+Ah, here we go.
+
+[00:29:09] David John Oates:  
+Hear that?
 
 [00:29:09] Art Bell:  
 Yes, I do.
 
 [00:29:10] David John Oates:  
-And let's run that forwards and backwards. Ah, here we go. And backwards. Ah, do we go?
+And let's run that forwards and backwards.
 
-[00:29:17] Art Bell:  
-There we go. At least I'm congruent.
+[00:29:12] Art Bell (recording):  
+Ah, here we go.
+
+[00:29:14] David John Oates:  
+And backwards.
+
+[00:29:15] Art Bell (recording):  
+Ah, do we go?
+
+[00:29:17] David John Oates:  
+There we go.
+
+[00:29:20] Art Bell:  
+At least I'm congruent.
 
 [00:29:22] David John Oates:  
 You were very congruent in this particular case, and in point of fact, most of your reversals were quite congruent. A couple of I have a couple of questions over some of them, which when we play them, perhaps you can help me solve some of the some of my mysteries.
@@ -494,7 +686,13 @@ You were very congruent in this particular case, and in point of fact, most of y
 I'd just love to if it's me.
 
 [00:29:39] David John Oates:  
-Okay, well, let's getting right along with this. I before we move on to Area 51, we have a whole bunch of other stuff I want to play, and I want to have a quick look at Bill Clinton and a reversal I found on him the other day that really quite threw me, and I'm just going to simply play it and let people draw their own conclusions. Sure. It was from a press conference at the he was announcing some changes in tobacco regulations, particularly around teenagers.
+Okay, well, let's getting right along with this. I before we move on to Area 51, we have a whole bunch of other stuff I want to play, and I want to have a quick look at Bill Clinton and a reversal I found on him the other day that really quite threw me, and I'm just going to simply play it and let people draw their own conclusions.
+
+[00:30:04] Art Bell:  
+Sure.
+
+[00:30:05] David John Oates:  
+It was from a press conference at the he was announcing some changes in tobacco regulations, particularly around teenagers.
 
 [00:30:13] Art Bell:  
 Oh yes.
@@ -506,10 +704,16 @@ So let's run this forward.
 The health of our people and especially the health of our children must be paramount in our thinking and our vision and in our efforts. That's why a year ago I worked with the FDA and we launched.
 
 [00:30:29] David John Oates:  
-Now before I play the reversal, one of the things about reverse speech is that reverse speech is complementary to the forward dialogue. By complementary, I mean there is this direct contextual relationship. And when he talks about the FDA, he says in reverse they pay for dope, and there's my stutter. They pay for dope, dope, dope.
+Now before I play the reversal, one of the things about reverse speech is that reverse speech is complementary to the forward dialogue. By complementary, I mean there is this direct contextual relationship. And when he talks about the FDA, he says in reverse they pay for dope, and there's my stutter. They pay for
+
+[00:30:50] Art Bell:  
+Dope.
+
+[00:30:50] David John Oates:  
+Dope. Dope.
 
 [00:30:52] Art Bell:  
-I'm sorry.
+The F. I'm sorry.
 
 [00:30:54] David John Oates:  
 Sorry?
@@ -524,13 +728,40 @@ No, that's fine. They pay for dope, which really it's a bizarre reversal to hear
 Yeah, go ahead and do it again.
 
 [00:31:08] David John Oates:  
-Okay. Hey, hey, bro. Hey, hey, bro. You hear that?
+Okay.
+
+[00:31:09] Bill Clinton (recording):  
+Hey, hey, bro. Hey, hey, bro.
+
+[00:31:12] David John Oates:  
+You hear that?
 
 [00:31:13] Art Bell:  
 Yep.
 
 [00:31:13] David John Oates:  
-And again. Hey, hey, bro. And then he says another reversal straight after that that says how I agree and I accept this. I agree, y'all. I accept that. I agree, y'all. Really concerned me quite dramatically.
+And again.
+
+[00:31:14] Bill Clinton (recording):  
+Hey, hey, bro.
+
+[00:31:17] David John Oates:  
+And then he says another reversal straight after that that says how I agree and I accept this.
+
+[00:31:25] Bill Clinton (recording):  
+I agree, y'all.
+
+[00:31:27] David John Oates:  
+I accept that.
+
+[00:31:28] Bill Clinton (recording):  
+I agree, y'all.
+
+[00:31:30] Art Bell:  
+Yep.
+
+[00:31:31] David John Oates:  
+And that really concerned me quite dramatically.
 
 [00:31:35] Art Bell:  
 They pay for dope.
@@ -566,7 +797,13 @@ Of the reversals are metaphoric in nature, and I maintain that is because the un
 Have you done any reversals yet on President Clinton or Vice President Gore regarding the campaign finance scandal?
 
 [00:34:24] David John Oates:  
-No, I have not done any about that. I that's one to watch. To do, but I haven't done reversals on them yet. I've got a reversal on Clinton where he talked about his balance budget. Did I play that on your program when he announced balance budget? And he indicates that the balance budget is not real; it's a fake. It's a well, he to use his own words. See the fake.
+No, I have not done any about that. I
+
+[00:34:28] Art Bell:  
+That's one to watch for.
+
+[00:34:29] David John Oates:  
+To do, but I haven't done reversals on them yet. I've got a reversal on Clinton where he talked about his balance budget. Did I play that on your program when he announced balance budget? And he indicates that the balance budget is not real; it's a fake. It's a well, he to use his own words. See the fake.
 
 [00:34:53] Art Bell:  
 Well, I don't need a reversal to know that, but it would nevertheless be interesting to hear it from his very own reversed mouth.
@@ -578,7 +815,22 @@ Okay, so we're just pulling that one up right now, and we've got two reversals h
 The budget agreement that we announced today would not be possible had it not been for the tough vote taken in 1993.
 
 [00:35:14] David John Oates:  
-And the first reversal here says we had to sign it. We had to sign it. Again? We had to sign it. Once more. We had to sign it.
+And the first reversal here says we had to sign it.
+
+[00:35:19] Bill Clinton (recording):  
+We had to sign it.
+
+[00:35:20] David John Oates:  
+Again?
+
+[00:35:20] Bill Clinton (recording):  
+We had to sign it.
+
+[00:35:21] David John Oates:  
+Once more.
+
+[00:35:22] Bill Clinton (recording):  
+We had to sign it.
 
 [00:35:23] Art Bell:  
 And that's exactly right. They had to sign it.
@@ -590,7 +842,13 @@ Oh, they had no choice. There was great political pressure. And then he continue
 By investing fully $24 billion, we will be able to provide quality medical care for these children, everything from regular checkups to major surgery.
 
 [00:35:39] David John Oates:  
-And then he says, "See the fake? Look it up." See the fake. Look it up. See the fake. Look it up. See the fake. Look it up. You hearing that one? Okay.
+And then he says, "See the fake? Look it up."
+
+[00:35:42] Bill Clinton (recording):  
+See the fake. Look it up. See the fake. Look it up. See the fake. Look it up.
+
+[00:35:47] David John Oates:  
+You hearing that one okay?
 
 [00:35:48] Art Bell:  
 Oh yes.
@@ -602,10 +860,16 @@ Yeah, and you know, look it up. All one has to do is go and look at the bill its
 Is your new house fireproof?
 
 [00:36:01] David John Oates:  
-Oh boy, what a question! We've actually been being approached by a couple of builders who are offering to build a fireproof house for us, and I personally think we need to take them up on that, especially once you see the Strange Universe report tomorrow night. I live in an extremely risky occupation,
+Oh boy, what a question! We've actually been being approached by a couple of builders who are offering to build a fireproof house for us, and I personally think we need to take them up on that, especially once you see the Strange Universe report tomorrow night.
 
-[00:36:25] Art Bell:  
-And you do. It's true, you do.
+[00:36:21] Art Bell:  
+Uh-huh.
+
+[00:36:21] David John Oates:  
+I live in an extremely risky occupation, and
+
+[00:36:26] Art Bell:  
+You do. It's true, you do.
 
 [00:36:27] David John Oates:  
 Yeah, I didn't really take it seriously when I first came out with this. I kind of thought a lot of it was just conspiratorial or paranoia mentality, and I've you know, well, not only have we had the fire, but my office has been broken into several times, and we've been followed, and it's just it's extremely bizarre some of the things that have happened to us since we've gone public with this.
@@ -692,7 +956,13 @@ Correct.
 And then we'll go on to Mark Fuhrman.
 
 [00:44:02] Art Bell:  
-All right. Okay. Yes. Sure.
+All right.
+
+[00:44:02] David John Oates:  
+Okay?
+
+[00:44:02] Art Bell:  
+Yes. Sure.
 
 [00:44:03] David John Oates:  
 Okay. So here we have Brother Theron when he first came under your program.
@@ -718,20 +988,41 @@ Exactly. Now, why would he sit in shame? Well, because of let's look at his next
 [00:44:39] Art Bell:  
 All right.
 
-[00:44:39] David John Oates:  
-Oh, they are following him. Sorry. Oh, let's start this again. Okay. Okay, we got a slight problem here. We do it again.
+[00:44:40] Art Bell (recording):  
+That they are following him
 
-[00:44:48] Brother Theron (recording):  
-They are following him because they are planning to assassinate Farrakhan. It may not be the FBI that does it. The FBI may turn over the information.
+[00:44:40] Brother Theron (recording):  
+No.
+
+[00:44:41] David John Oates:  
+Sorry? Oh, let's start this again. Okay. Okay, we got a slight problem here. We do it again.
+
+[00:44:48] Art Bell (recording):  
+That they are following him
+
+[00:44:49] Brother Theron (recording):  
+No.
+
+[00:44:50] Art Bell (recording):  
+Because they are planning to assassinate Farrakhan?
+
+[00:44:53] Brother Theron (recording):  
+It may not be the FBI that does it. The FBI may turn over the information.
 
 [00:44:57] David John Oates:  
-So he's talking about the FBI, and in reverse he says, "Denied faith deserves to die." Talking about the FBI. Denied faith. Denied.
+So he's talking about the FBI, and in reverse he says, "Denied faith deserves to die." Talking about the FBI.
+
+[00:45:04] Brother Theron (recording):  
+Denied faith. Denied.
 
 [00:45:06] Art Bell:  
-Oh God, that's. Denied.
+Oh God, that's.
+
+[00:45:06] Brother Theron (recording):  
+Denied.
 
 [00:45:07] David John Oates:  
-Okay.
+Sorry?
 
 [00:45:08] Art Bell:  
 I've got to stop doing that.
@@ -740,13 +1031,19 @@ I've got to stop doing that.
 Exceptionally clear reverse.
 
 [00:45:11] Art Bell:  
-Yeah, exceptionally. Denied. Denied.
+Yeah, exceptionally.
+
+[00:45:12] Brother Theron (recording):  
+Denied. Denied.
 
 [00:45:14] David John Oates:  
 And again.
 
-[00:45:15] Art Bell:  
-Denied. Denied. Very clear.
+[00:45:15] Brother Theron (recording):  
+Denied. Denied.
+
+[00:45:17] Art Bell:  
+Very clear.
 
 [00:45:18] David John Oates:  
 Yeah, and this is generally his entire trend. The reversals. A lot of his reversals were not clear enough for public airplay. They're very low validity. But his all his reversals were generally full of death and anger, wanting to kill. I want to play that one once more. Then I'm going to play your reversal that occurred pretty well not long after this one.
@@ -754,16 +1051,28 @@ Yeah, and this is generally his entire trend. The reversals. A lot of his revers
 [00:45:41] Art Bell:  
 Alright.
 
-[00:45:42] David John Oates:  
-Denied faith. Denied. Denied. Okay. And as you mentioned earlier, reversals can be perceived unconsciously, which is one of the reasons why I think you took an aversion to that Area 51 caller earlier on. And then you come on not long after this and say this forward would be immense suffering for everyone.
+[00:45:42] Brother Theron (recording):  
+Denied faith. Denied. Denied.
+
+[00:45:45] David John Oates:  
+Okay. And as you mentioned earlier, reversals can be perceived unconsciously, which is one of the reasons why I think you took an aversion to that Area 51 caller earlier on. And then you come on not long after this and say this forward.
+
+[00:46:00] Brother Theron (recording):  
+Would be immense suffering for everyone.
 
 [00:46:03] Art Bell (recording):  
 All right, all right. Look, let's get down to another very important question at this point. You know, it sounds,
 
 [00:46:12] David John Oates:  
-And then you say, "Sit down in shock." Sit down in shock. Sit down in shock.
+And then you say, "Sit down in shock."
+
+[00:46:15] Art Bell (recording):  
+Sit down in shock. Sit down in shock.
 
 [00:46:18] Art Bell:  
+Hmm.
+
+[00:46:18] Art Bell (recording):  
 Sit down in shock.
 
 [00:46:20] David John Oates:  
@@ -788,25 +1097,58 @@ The whole thing. He just wouldn't let up.
 No, he really wouldn't. And I think a lot of it was reacting to the reversals themselves, which were full of hatred and anger and violence. And this next one, which is which the last one I want to play on him, pretty well sums up the whole lot, along with denied faith deserves to die. He's talking about some of the anger the blacks feel in American society and the slave reissues discussed forwards as well
 
 [00:47:05] Brother Theron (recording):  
-Amongst the minds of the people where they recognize that we will not get anything from being here in America. We are the descendants of brought here on slave ships,
+Amongst the minds of the people where they recognize that we will not get anything from being here in America. We are the descendants of slaves brought here on slave ships,
 
 [00:47:17] David John Oates:  
-And then he says her crime in it. I think her is referring to America and the crime of slavery. Wait a minute, yes, done. Oh, there's two reversals right next to each other. Her crime in it, followed by they feel it a gun, and the they I believe is the blacks, and the gun is a symbol of violence. Wait a minute, yes, done. Wait a minute, yes, done. Hearing that one okay too?
+And then he says her crime in it. I think her is referring to America and the crime of slavery.
+
+[00:47:26] Art Bell:  
+Mm-hmm.
+
+[00:47:27] Brother Theron (recording):  
+Wait a minute, yes, done.
+
+[00:47:30] David John Oates:  
+Oh, there's two reversals right next to each other. Her crime in it, followed by they feel it a gun, and the they I believe is the blacks, and the gun is a symbol of violence.
+
+[00:47:41] Brother Theron (recording):  
+Wait a minute, yes, done. Wait a minute, yes, done.
+
+[00:47:47] Art Bell:  
+Uh-huh.
+
+[00:47:47] David John Oates:  
+Hearing that one okay too?
 
 [00:47:49] Art Bell:  
-Yes.
+Yes. Mm-hmm.
 
 [00:47:49] David John Oates:  
-And once more. Wait a minute, yes, done. And what I want to do is I want to play this whole track backwards, and you'll hear the reversals mixed in amongst the gibberish, two reversals. Her crime in it, followed by they feel it a gun amongst the minds of the people. Especially if not so, especially if not. Can you hear that?
+And once more.
+
+[00:47:50] Brother Theron (recording):  
+Wait a minute, yes, done.
+
+[00:47:54] David John Oates:  
+And what I want to do is I want to play this whole track backwards, and you'll hear the reversals mixed in amongst the gibberish, two reversals. Her crime in it, followed by they feel it a gun.
+
+[00:48:05] Brother Theron (recording):  
+Amongst the minds of the people. Especially if not so, especially if not.
+
+[00:48:18] David John Oates:  
+Can you hear that?
 
 [00:48:19] Art Bell:  
 Yes.
 
 [00:48:19] David John Oates:  
-Yeah. So let's just do that one more time for those who missed it. A little bit of gibberish beforehand, then there's those reversals slapped right bang in the centre of the backwards gibberish. Okay,
+Yeah. So let's just do that one more time for those who missed it. A little bit of gibberish beforehand, then there's those reversals slapped right bang in the centre of the backwards gibberish.
 
-[00:48:29] Art Bell:  
-And you must go absolutely nuts trying to find this.
+[00:48:37] David John Oates:  
+Okay, and there we go.
+
+[00:48:38] Art Bell:  
+You must go absolutely nuts trying to find this.
 
 [00:48:40] David John Oates:  
 Oh, you have no idea. It sounds very easy when I play these on the air, but the work that goes into this is intense. I think I've mentioned before, it probably takes me good 100 hours of work to prepare for one broadcast, and it's probably one of the factors that deters students from very serious research into this. Is it's such a tremendously time-consuming process?
@@ -848,7 +1190,13 @@ All right. Well, it seems to me that the fact that software can be designed to l
 Oh yeah, most definitely.
 
 [00:51:01] Art Bell:  
-In other words, not just what we think we're hearing, but if a machine can be programmed to detect that tonal change, right? Then you have an extra validation here.
+In other words, not just what we think we're hearing, but if a machine can be programmed to detect that tonal change,
+
+[00:51:07] David John Oates:  
+Right.
+
+[00:51:08] Art Bell:  
+Then you have an extra validation here.
 
 [00:51:10] David John Oates:  
 Oh right, and you know you yourself have commented on this unique tonal shift that reversals have. You can hear it auditorily.
@@ -863,13 +1211,21 @@ Oh right, we actually we should do a couple of them.
 Yeah, please go right ahead. By all means, I presume from time to time people send you their own.
 
 [00:51:33] David John Oates:  
-Oh yeah, we get quite a few sent to actually. I get many reversals sent to me, and we're going to pull up a couple of these kids now. Yeah, and you've got to realize while I'm pulling this up, that reverse speech as a science is still in its very early stages. It's like the crystal radio set is the closest comparison I can get to it. And I'm sure 20 years from now, I'm going to look back at what we've done in this current time and laugh at the complexity and the labour that we went through. And okay, the first kid I'm going to play actually has a very a simple metaphor that may introduce you to this whole concept. And this is a child. This is me speaking, and I was over the parents' house talking, and you can hear the kids singing in the background. I can't. You hear the baby crying in the background?
+Oh yeah, we get quite a few sent to actually. I get many reversals sent to me, and we're going to pull up a couple of these kids now. Yeah, and you've got to realize while I'm pulling this up, that reverse speech as a science is still in its very early stages. It's like the crystal radio set is the closest comparison I can get to it. And I'm sure 20 years from now, I'm going to look back at what we've done in this current time and laugh at the complexity and the labour that we went through. And okay, the first kid I'm going to play actually has a very a simple metaphor that may introduce you to this whole concept. And this is a child. This is me speaking, and I was over the parents' house talking, and you can hear the kids singing in the background.
+
+Okay, do you hear the baby crying in the background?
 
 [00:52:38] Art Bell:  
 Yes.
 
 [00:52:38] David John Oates:  
-And backwards, he says, "I miss, I miss my little pony, my little pony, my little pony." In this case, pony was his identification with his father. It was a security blanket in the sense. And the mother and father had only broken up a couple months beforehand. This is one I haven't played you before. Did you hear that, guy?
+And backwards, he says, "I miss, I miss my little pony, my little pony, my little pony." In this case, pony was his identification with his father. It was a security blanket
+
+[00:52:51] Art Bell:  
+All right.
+
+[00:52:51] David John Oates:  
+In the sense. And the mother and father had only broken up a couple months beforehand. This is one I haven't played you before. Did you hear that okay?
 
 [00:53:10] Art Bell:  
 Just barely, but you know, I could just barely hear it forward. So I'm hearing it as well in reverse as I heard it forward.
@@ -883,8 +1239,17 @@ That's very clear. She says, David, help me, David. I'm convinced. She says, Dav
 [00:54:00] David John Oates:  
 Right, and that's an exceptionally clear reversal. And let's look at the one. This is a kid whose pants is fallen down and broken, and Dad is bringing him a new pair of pants. And we're running it forwards now.
 
-[00:54:17] Unknown Speaker 2 (recording):  
-Not crying baby. Not that crying. Yeah, you're a very you're a not crying baby. You're a happy baby. You're a baby whose pants are going to stay up.
+[00:54:18] Unknown Speaker 2 (recording):  
+Not crying baby.
+
+[00:54:19] Unknown Speaker 3 (recording):  
+You are not.
+
+[00:54:20] Unknown Speaker 2 (recording):  
+Not that crying.
+
+[00:54:22] Unknown Speaker 3 (recording):  
+Yeah, you're a very you're a not crying baby. You're a happy baby. You're a baby whose pants are going to stay up.
 
 [00:54:32] David John Oates:  
 And the baby, right? And the baby says, "It broke, mommy."
@@ -896,31 +1261,60 @@ Oh,
 Very clear.
 
 [00:54:42] Art Bell:  
-Oh, very clear. It broke, mommy. Yeah,
+Oh, very clear. It broke, mommy.
 
 [00:54:45] David John Oates:  
-And let's work through a couple of other ones. And oh, here's one I don't think I've played on your program. One of the things I'm finding is that children are speaking in reverse from as early as four months of age. And this is one such example. It's a single word, which is usually you know they're pronouncing single words first, and then gradually expand out to two or three words. And we run that in reverse, and right at the end you hear this very clear "hello, hello." Okay.
+Yeah, and let's whip through a couple of other ones. And oh, here's one I don't think I've played on your program. One of the things I'm finding is that children are speaking in reverse from as early as four months of age. And this is one such example. It's a single word, which is usually you know they're pronouncing single words first, and then gradually expand out to two or three words. And we run that in reverse, and right at the end you hear this very clear "hello, hello."
 
-[00:55:24] Art Bell:  
+Okay?
+
+[00:55:28] Art Bell:  
 Ooh, I heard that.
 
 [00:55:29] David John Oates:  
-And again. Hello.
+And again.
 
-[00:55:33] Art Bell:  
-Hello. Oh, that makes sense. That'd be a first word.
+[00:55:32] Art Bell:  
+Hello.
+
+[00:55:33] David John Oates:  
+Hello.
+
+[00:55:34] Art Bell:  
+Oh, that makes sense. That'd be a first word.
 
 [00:55:36] David John Oates:  
-Oh yeah, that is one of the very first words. Well, certainly with this one, I think this was found by one of my students at four months of age, and yeah, and kids are just great in reverse. Here's another one. I don't think I played as well. I've just got so many of them, and I tend to go to my standard sound bites, you know, and I forget some of the incredible portfolios I've got of them. And here's a three-year-old, and there's two children playing together, and one of them notices an inoculation mark on the other child's arm.
+Oh yeah, that is one of the very first words. Well, certainly with this one, I think this was found by one of my students at four months of age, and yeah, and kids are just great in reverse. Here's another one. I don't think I played as well. I've just got so many of them, and I tend to go to my standard sound bites, you know, and
 
-[00:56:11] Unknown Speaker 3 (recording):  
-You have an injection, but what
+[00:55:59] Art Bell:  
+Sure.
+
+[00:55:59] David John Oates:  
+And I forget some of the incredible portfolios I've got of them. And here's a three-year-old, and there's two children playing together, and one of them notices an inoculation mark on the other child's arm.
+
+[00:56:11] Unknown Speaker 4 (recording):  
+You have an injection.
+
+[00:56:13] Unknown Speaker 5 (recording):  
+But what
+
+[00:56:16] Unknown Speaker 4 (recording):  
+Might be better.
 
 [00:56:17] David John Oates:  
-In reverse, she says I hated them. I hated them. And again,
+And in reverse, she says I hated them.
+
+[00:56:20] Unknown Speaker 4 (recording):  
+I hated them.
+
+[00:56:23] David John Oates:  
+And again,
+
+[00:56:23] Unknown Speaker 4 (recording):  
+I hated them.
 
 [00:56:25] Art Bell:  
-I hated them. I hated them. All right, now I've heard this again and again and again and again and again on these children. This ethereal kind of wavy, odd sound. It sounds like it's coming from the Twilight Zone or something.
+I hated them. All right, now I've heard this again and again and again and again and again on these children. This ethereal kind of wavy, odd sound. It sounds like it's coming from the Twilight Zone or something.
 
 [00:56:37] David John Oates:  
 Right.
@@ -998,13 +1392,34 @@ All right, David, hold on. Malpractice, huh? I wonder if David hangs out a rever
 Once again, here I am. This is amazing, David. I know you're listening, so cue the one up again with Mike Tyson talking about the rubber duck. I want you to get that one out. I've got a reason for it. You'll find out in a moment. By the way, I got a request for a Dannion update. I haven't said much because he continues to get better. Nothing but better is now out of intensive care, which is good sign. Still is in the hospital and will be for some time now, but he is out of intensive care and out of immediate danger. Now, I will tell you this: beginning tomorrow, they are going to have to put him back on Coumadin. Coumadin is the blood thinner, and that is going to be a critical moment. Of course, Coumadin is required for the heart valve he has, which is what he received when he was struck by lightning. As I told you before, Coumadin was also what was killing him. So obviously, at the moment he goes back on Coumadin, which he has to do, there will be a moment of truth, of course, and we will all pray the bleeding continues to remain stopped. If it does, then his recovery from that point should be fairly rapid. Once again, here is David Oates. David, if you've got the Mike Tyson rubber duck thing, play it again.
 
 [01:03:05] David John Oates:  
-Okay, here it is. I'm very curious what you've got to say about this. Right, we'll run it forward first.
+Okay, here it is. I'm very curious what you've got to say about this.
+
+[01:03:09] Art Bell:  
+Right.
+
+[01:03:09] David John Oates:  
+We'll run it forward first.
 
 [01:03:10] Mike Tyson (recording):  
 Other than to say when the butting occurred, and I thought I might lose because of a severity of a cut above my eye, I just I just snapped.
 
 [01:03:21] David John Oates:  
-And the result is here I am rubber duck. Yeah, I'm rubber duck. Yeah, I'm rubber duck. And once more, here I am rubber duck.
+And the reversal is here I am rubber duck.
+
+[01:03:24] Mike Tyson (recording):  
+Yeah, I'm rubber duck.
+
+[01:03:26] Art Bell:  
+Hmm.
+
+[01:03:26] Mike Tyson (recording):  
+Yeah, I'm rubber duck.
+
+[01:03:28] David John Oates:  
+And once more,
+
+[01:03:29] Mike Tyson (recording):  
+Here I am rubber duck.
 
 [01:03:30] Art Bell:  
 All right. The following comes from Al Collier in Little Rock, Arkansas, who says, "Art, regarding Mike Tyson's rubber duck. As a former semi-pro boxer during the 1960s and '70s, the term "rubber duck" was an insider's term for punch drunk, or a fighter who was mentally beat but whose body was still standing. A person who was literally too dazed to fall down."
@@ -1022,7 +1437,13 @@ I had no idea.
 Well, neither did I.
 
 [01:04:02] David John Oates:  
-And you know, I almost didn't play that reversal. It made no sense to me. I'm going rubber duck. Yep. Wow.
+And you know, I almost didn't play that reversal. It made no sense to me. I'm going, rubber duck?
+
+[01:04:08] Art Bell:  
+Yep.
+
+[01:04:09] David John Oates:  
+Wow.
 
 [01:04:09] Art Bell:  
 There you are.
@@ -1058,19 +1479,52 @@ Yeah.
 All right. Why don't we move on to Mark Fuhrman?
 
 [01:05:35] David John Oates:  
-Let's go straight to Mark Fuhrman. He was an interesting character. Oh yes. To be quite frank, I went into this with a fair amount of bias. I really didn't like the man from all the media and press reports, and but what I found in reverse was not what I was expecting to find. All right. I'll just lead into this slowly, and most of his reversals occurred in the very first half of the program where he was talking about his work with gangs and the kids, and he obviously had a great love of that. And reversals dropped off when he started talking about OJ. But this is the first one, and he's talking about his new career direction,
+Let's go straight to Mark Fuhrman. He was an interesting character.
+
+[01:05:39] Art Bell:  
+Oh yes.
+
+[01:05:40] David John Oates:  
+To be quite frank, I went into this with a fair amount of bias. I really didn't like the man from all the media and press reports, and but what I found in reverse was not what I was expecting to find.
+
+[01:05:58] Art Bell:  
+All right.
+
+[01:05:59] David John Oates:  
+I'll just lead into this slowly, and most of his reversals occurred in the very first half of the program where he was talking about his work with gangs and the kids, and he obviously had a great love of that. And reversals dropped off when he started talking about OJ. But this is the first one, and he's talking about his new career direction,
 
 [01:06:22] Mark Fuhrman (recording):  
 Kind of a long way around the barn. Instead of now working for a corporation as a as an investigator, what I plan on doing, I am currently investigating and researching an unsolved homicide.
 
 [01:06:37] David John Oates:  
-But he has finances on his mind in this case, and he says in reverse, "I'll send sharebroker." As in share. Sorry, I sent share broker. Well, I do that again. As in share broker. Okay.
+But he has finances on his mind in this case, and he says in reverse, "I'll send sharebroker."
 
-[01:06:54] Art Bell:  
+[01:06:44] Mark Fuhrman (recording):  
+As in share.
+
+[01:06:46] Art Bell:  
+Hmm.
+
+[01:06:47] David John Oates:  
+Sorry, I sent share broker. Well, I do that again.
+
+[01:06:51] Mark Fuhrman (recording):  
 As in share broker.
 
-[01:06:56] David John Oates:  
-I sent share broker. Right. Now either that's about his financial career move, or maybe there was a share broker involved in the crime that he's currently investigating. But he mentions money three or four times in this transcript, more so than I've seen other people mention.
+[01:06:52] Art Bell:  
+Mm-hmm.
+
+[01:06:53] David John Oates:  
+Okay.
+
+[01:06:54] Mark Fuhrman (recording):  
+As in share broker.
+
+[01:06:55] Art Bell:  
+I sent share broker.
+
+[01:06:57] David John Oates:  
+Right. Now either that's about his financial career move, or maybe there was a share broker involved in the crime that he's currently investigating. But he mentions money three or four times in this transcript, more so than I've seen other people mention.
 
 [01:07:12] Art Bell:  
 Well, I would imagine he would be concerned about it. Retired now.
@@ -1094,7 +1548,13 @@ Now there's gangs.
 Yep.
 
 [01:08:01] David John Oates:  
-And we did this reversal in class, and everyone burst out laughing. It's a fairly long reversal, so you have to listen to it. It's got a slight metaphoric context. The reversal is saying, then aliens at night, you're making ill maidens share the muck, and ill maidens referring, I guess, to the prostitution business in Las Vegas. Then aliens at night, you're making ill maidens share the muck. Is that too long for you?
+And we did this reversal in class, and everyone burst out laughing. It's a fairly long reversal, so you have to listen to it. It's got a slight metaphoric context. The reversal is saying, then aliens at night, you're making ill maidens share the muck, and ill maidens referring, I guess, to the prostitution business in Las Vegas.
+
+[01:08:24] Art Bell (recording):  
+Then aliens at night, you're making ill maidens share the muck.
+
+[01:08:29] David John Oates:  
+Is that too long for you?
 
 [01:08:30] Art Bell:  
 Well, I don't know if I heard it clearly. I heard aliens clearly.
@@ -1102,17 +1562,38 @@ Well, I don't know if I heard it clearly. I heard aliens clearly.
 [01:08:34] David John Oates:  
 Then aliens at night. Let me just play that half first.
 
-[01:08:38] Art Bell:  
-Then aliens at night. Aliens at night. That I heard.
+[01:08:38] Art Bell (recording):  
+Then aliens at night.
+
+[01:08:40] Art Bell:  
+Aliens at night. That I heard.
 
 [01:08:42] David John Oates:  
-Then aliens at night. We'll do it again. Then aliens at night. And then you go on and say you're making ill maidens share the muck. You're making ill maidens share the muck.
+Then aliens at night. We'll do it again.
 
-[01:08:53] Art Bell:  
-Okay.
+[01:08:45] Art Bell (recording):  
+Then aliens at night.
 
-[01:08:56] David John Oates:  
-So let's do that again. We'll do it in two halves. Yeah, these long reversals are pretty difficult to get all at once. And now we've lit my. And then you're making ill maidens share the mug. Making ill maidens share the mug. What's it like hearing your own reversals, eh?
+[01:08:47] David John Oates:  
+And then you go on and say you're making ill maidens share the muck.
+
+[01:08:51] Art Bell (recording):  
+You're making ill maidens share the muck.
+
+[01:08:54] David John Oates:  
+Okay. So let's do that again. We'll do it in two halves. Yeah, these long reversals are pretty difficult to get all at once.
+
+[01:09:02] Art Bell (recording):  
+And now we've lit my.
+
+[01:09:04] David John Oates:  
+And then you're making ill maidens share the mug.
+
+[01:09:07] Art Bell (recording):  
+Making ill maidens share the mug.
+
+[01:09:10] David John Oates:  
+What's it like hearing your own reversals, Art?
 
 [01:09:13] Art Bell:  
 Bizarre. Bizarre. And I'm interested in your catch. Have you caught me in what would seem to be an incongruity?
@@ -1139,10 +1620,10 @@ And by the way, yes, what did the judge say? I meant to ask you.
 The judge found the whole thing very bizarre, to be quite frank, and he's saying what he played the tape backwards, and that's what she got upset about, and he found the whole thing really quite incredulous, and she really lost the case because she started accusing me of using Charles Manson cult practices and mind programming, and you know she really went quite paranoid, and that's what lost the case essentially. But the other thing too was a she all my clients before I take them sign a release, it's a standard release form and absolving me of all responsibility, and that's essentially what happened.
 
 [01:11:05] Art Bell:  
-I understand.
+I understand. All right.
 
-[01:11:06] David John Oates:  
-All right, okay, so let's move back to Mark Fuhrman, and he's talking about the gangs here.
+[01:11:07] David John Oates:  
+Okay, so let's move back to Mark Fuhrman, and he's talking about the gangs here.
 
 [01:11:13] Mark Fuhrman (recording):  
 It was a neighbourhood territorial type of structure.
@@ -1196,13 +1677,25 @@ Yeah, yeah, very clear. And you know, these things just stick out amongst the gi
 Leaving their weapons, they had more. We had a real money problem, and then there was no more neighborhood or territorial issue.
 
 [01:12:20] David John Oates:  
-And he says in reverse, "No one's running in the love home, bad." No one's running in the love, oh bad. No one's running in the love, oh bad. You hear that one, okay?
+And he says in reverse, "No one's running in the love home, bad."
+
+[01:12:26] Mark Fuhrman (recording):  
+No one's running in the love, oh bad. No one's running in the love, oh bad.
+
+[01:12:32] David John Oates:  
+You hear that one, okay?
 
 [01:12:33] Art Bell:  
 Yes, but I don't know what it means.
 
 [01:12:34] David John Oates:  
-Ah, okay. Well, he has a genuine compassion for these people here. No one's running with love, and they come from a bad home. Running in the love home. Bad.
+Ah, okay. Well, he has a genuine compassion for these people here. No one's running with love, and they come from a bad home.
+
+[01:12:44] Art Bell:  
+Oh.
+
+[01:12:44] David John Oates:  
+Running in the love home. Bad.
 
 [01:12:47] Art Bell:  
 I've got you,
@@ -1214,10 +1707,19 @@ Dear demented girl. See, and part of the issue in determining what reversals mea
 And then I guess became, as you said, a battle for territory and what they did control, they were selling in, and what they wanted to control, they fought for.
 
 [01:13:59] David John Oates:  
-You say, I make him sing on it. I make him sing on it.
+And then you say, I make him sing on it.
+
+[01:14:02] Art Bell (recording):  
+I make him sing on it.
 
 [01:14:04] Art Bell:  
-I make him sing on it. I make him sing on it.
+Hmm.
+
+[01:14:04] Art Bell (recording):  
+I make him sing on it.
+
+[01:14:07] Art Bell:  
+I make him sing on it.
 
 [01:14:08] David John Oates:  
 Yeah, and I actually heard you say that forwards in one of your interviews, talking to someone. I'm making him sing, and I can't remember which interview that came from. But sing.
@@ -1600,38 +2102,53 @@ Okay, we're going to run this whole call forward now.
 [01:35:39] Art Bell (recording):  
 On my Area 51 line, you're on the air. Hello.
 
-[01:35:42] Unknown Speaker 4 (recording):  
+[01:35:42] Unknown Speaker 6 (recording):  
 Hello, Art.
 
 [01:35:43] Art Bell (recording):  
 Yes.
 
-[01:35:44] Unknown Speaker 4 (recording):  
+[01:35:44] Unknown Speaker 6 (recording):  
 Hi. I, I, I don't have a whole lot of time.
 
 [01:35:50] Art Bell (recording):  
 Well, look. Let's begin by finding out whether you're using this line properly or not.
 
-[01:35:55] Unknown Speaker 4 (recording):  
+[01:35:55] Unknown Speaker 6 (recording):  
 Area 51.
 
 [01:35:56] Art Bell (recording):  
 Yeah, that's right. Were you an employee or are you now?
 
-[01:35:59] Unknown Speaker 4 (recording):  
-I a former employee. Former employee. I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Man, I don't know where to start. They're gonna they'll triangulate on this position really really soon.
+[01:35:59] Unknown Speaker 6 (recording):  
+I a former employee.
+
+[01:36:01] Art Bell (recording):  
+Former employee.
+
+[01:36:02] Unknown Speaker 6 (recording):  
+I was let go on a medical discharge about a week ago, and I've kind of been running across the country. Man, I don't know where to start. They're gonna they'll triangulate on this position really really soon.
 
 [01:36:22] Art Bell (recording):  
 So you can't spend a lot of time on the phone. So give us something quick.
 
-[01:36:25] Unknown Speaker 4 (recording):  
+[01:36:25] Unknown Speaker 6 (recording):  
 Okay. Okay. Well, what we're thinking of as aliens are they're extra dimensional beings that an earlier precursor of the space program made contact with. They are not what they claim to be. They have infiltrated a lot of aspects of military establishment, particularly the Area 51. The disasters that are coming, they the military. I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to now. Art, but they're not doing anything. They are not. They want the major population centers wiped out. The few that are left will be more easily controllable.
 
 [01:37:38] David John Oates:  
-You start to go down now. And one more at the end.
+You start to go down now.
 
-[01:37:47] Unknown Speaker 4 (recording):  
-I started it, and that's it.
+[01:37:39] Art Bell (recording):  
+Discharged.
+
+[01:37:45] David John Oates:  
+And one more at the end.
+
+[01:37:47] Unknown Speaker 6 (recording):  
+I started getting
+
+[01:37:51] David John Oates:  
+And that's it.
 
 [01:37:51] Art Bell:  
 And that's it. At that point, the satellite, according to GE Americom, lost Earth lock, and we went away.
@@ -1663,7 +2180,7 @@ Here we go with the first one.
 [01:43:23] Art Bell (recording):  
 Can't spend a lot of time on the phone, so give us something quick.
 
-[01:43:27] Unknown Speaker 4 (recording):  
+[01:43:27] Unknown Speaker 6 (recording):  
 Okay. Okay, what we're thinking of as aliens are they're extra dimensional beings.
 
 [01:43:40] David John Oates:  
@@ -1675,7 +2192,7 @@ I can. No, sure, they want to get through.
 [01:43:50] David John Oates:  
 And again. They want to get through. And you know, I want you to compare this to the reversals on Steve, who he played earlier, which indicated he was not being completely truthful. Now this one here is adding extra dimensions to the story. He's not saying this is not true. His reversals is giving extra information to what he's saying forwards. Right. That reversal there was also found by many many people who emailed and faxed me. So a lot of people who found that you did a very good job. And here's the next one.
 
-[01:44:24] Unknown Speaker 4 (recording):  
+[01:44:24] Unknown Speaker 6 (recording):  
 I'm sorry, the government knows about them, and there's a lot of safe areas in this world that they could begin moving the population to.
 
 [01:44:37] David John Oates:  
@@ -1699,7 +2216,7 @@ I think it certainly is.
 [01:45:34] David John Oates:  
 Let me play it one more time. Okay, you know, I mean, this is a guy who's very serious. He believes what he's saying. He's generally scared, but particularly in this next reversal, I'm going to play, which I would say, well over 50% of the people who emailed me also found this reversal as well.
 
-[01:45:58] Unknown Speaker 4 (recording):  
+[01:45:58] Unknown Speaker 6 (recording):  
 They want the major population centers wiped out, so that the few that are left will be more easily controllable.
 
 [01:46:11] David John Oates:  
@@ -1735,13 +2252,13 @@ I'm going to get taken off the air, and he's going to get shot.
 [01:48:13] David John Oates:  
 Right. And you want to hear what some of the people who call in say to you? These are ex-Area 51 employees. He's a man who claims he's an ex-security guard. This isn't a totally significant one, but I'll run it anyway.
 
-[01:48:26] Unknown Speaker 5 (recording):  
+[01:48:26] Unknown Speaker 7 (recording):  
 About your interruption, the last caller.
 
 [01:48:30] Art Bell (recording):  
 Yes.
 
-[01:48:31] Unknown Speaker 5 (recording):  
+[01:48:31] Unknown Speaker 7 (recording):  
 I don't think you're going to hear from him again.
 
 [01:48:35] David John Oates:  
@@ -1762,7 +2279,7 @@ Okay. Once again, I've got Karen here next to me who's saying that's what I said
 [01:49:24] Art Bell (recording):  
 Any idea why I was tossed off the air like that?
 
-[01:49:27] Unknown Speaker 6 (recording):  
+[01:49:27] Unknown Speaker 8 (recording):  
 I have a good idea. We worked with some things, some different satellite operations in the Gulf War, where we cut down certain transmission.
 
 [01:49:37] David John Oates:  
@@ -1786,25 +2303,25 @@ Did you get any reversals from me through all of that?
 [01:50:21] David John Oates:  
 Yes. Not this one. The one after I'm going to play. All right. All right. But I got another one. This is a man. Reversal, a man now who said he'll only stay on for 45 seconds.
 
-[01:50:30] Unknown Speaker 7 (recording):  
+[01:50:30] Unknown Speaker 9 (recording):  
 Let me just say something about that.
 
 [01:50:32] Art Bell (recording):  
 Are you an Area 51 employee?
 
-[01:50:35] Unknown Speaker 7 (recording):  
+[01:50:35] Unknown Speaker 9 (recording):  
 Not currently. No.
 
 [01:50:36] Art Bell (recording):  
 Were you?
 
-[01:50:37] Unknown Speaker 7 (recording):  
+[01:50:37] Unknown Speaker 9 (recording):  
 Yes, I was.
 
 [01:50:38] Art Bell (recording):  
 All right.
 
-[01:50:39] Unknown Speaker 7 (recording):  
+[01:50:39] Unknown Speaker 9 (recording):  
 But I only will stay on the line for 45 seconds.
 
 [01:50:43] David John Oates:  
@@ -1858,8 +2375,14 @@ Well thugged,
 [01:51:54] David John Oates:  
 And he has another reversal as well.
 
-[01:51:57] Unknown Speaker 7 (recording):  
-And tonight was one of the very rare nights that I didn't tape it. But I'm gonna hang up now.
+[01:51:57] Unknown Speaker 9 (recording):  
+And tonight was one of the very rare nights that I didn't.
+
+[01:52:01] David John Oates:  
+Didn't tape it.
+
+[01:52:02] Unknown Speaker 9 (recording):  
+But I'm gonna hang up now.
 
 [01:52:03] Art Bell (recording):  
 Right, you're exactly right. 45 seconds on the nose.
@@ -1909,7 +2432,7 @@ And well, when I think of backup, which is certainly what we were trying to get 
 [01:53:37] David John Oates:  
 Right. That's what I suspect too. Here's another. Oh, God! I got a couple more important ones to play yet. And let's continue.
 
-[01:53:45] Unknown Speaker 8 (recording):  
+[01:53:45] Unknown Speaker 10 (recording):  
 Absolutely, absolutely, and it's a necessity. And you know, at one time, it did pay my bills.
 
 [01:53:51] David John Oates:  
@@ -1924,7 +2447,7 @@ In the genuine callers, this is a man who is a current security guard. Let's run
 [01:54:14] Art Bell (recording):  
 Are you not afraid of retribution for making this call?
 
-[01:54:17] Unknown Speaker 9 (recording):  
+[01:54:17] Unknown Speaker 11 (recording):  
 No, because we're security, and that's why Area 51 exists.
 
 [01:54:24] David John Oates:  
@@ -1936,7 +2459,7 @@ Yeah.
 [01:54:34] David John Oates:  
 Theory all set. And the next reversal says they'll shut you down.
 
-[01:54:39] Unknown Speaker 9 (recording):  
+[01:54:39] Unknown Speaker 11 (recording):  
 And just situations have been cleaned tonight, especially.
 
 [01:54:43] David John Oates:  
@@ -2098,19 +2621,19 @@ All right.
 [01:59:40] David John Oates:  
 And we're going to run the forward dialogue. Baby, ow! This is hard. Before I left the other night. Oh really? Okay. And one more time. They pulled out the grass. Okay. Now here's a test number two, and this one either says you were being so catty. Who was ever the baddie? Or you were never my daddy. And which one do you think this says? And we're going to play this now.
 
-[02:00:16] Unknown Speaker 10 (recording):  
+[02:00:16] Unknown Speaker 12 (recording):  
 You ran never where I hid you. You ran never where I hid you. You ran never where I hid you.
 
 [02:00:23] David John Oates:  
 And here's the forward on this.
 
-[02:00:25] Unknown Speaker 10 (recording):  
+[02:00:25] Unknown Speaker 12 (recording):  
 It is tearing me apart because I keep this lie saying that he didn't do it, but I know he did. And Mom, I love you, and I love Robert and Rachel too, but he did it.
 
 [02:00:37] David John Oates:  
 And here's the reverse one more time.
 
-[02:00:39] Unknown Speaker 10 (recording):  
+[02:00:39] Unknown Speaker 12 (recording):  
 You ran never where I hid you.
 
 [02:00:41] David John Oates:  
@@ -2122,19 +2645,19 @@ Right.
 [02:00:58] David John Oates:  
 They sound very similar, you know. And this should really give a good test for reverse speech. So here it is.
 
-[02:01:04] Unknown Speaker 11 (recording):  
+[02:01:04] Unknown Speaker 13 (recording):  
 Hear the lie, hear the lie, hear the lie.
 
 [02:01:08] David John Oates:  
 Here's the forward.
 
-[02:01:09] Unknown Speaker 11 (recording):  
+[02:01:09] Unknown Speaker 13 (recording):  
 The you that you've been, this person who dreams and isn't in reality about who your husband really was and what your marriage really was and who you really were, has to go.
 
 [02:01:22] David John Oates:  
 And here's reversal again.
 
-[02:01:24] Unknown Speaker 11 (recording):  
+[02:01:24] Unknown Speaker 13 (recording):  
 Hear the lie.
 
 [02:01:25] David John Oates:  
@@ -2452,7 +2975,7 @@ The more beer you can drink, the more votes you can get. All right.
 [02:27:09] David John Oates:  
 But he actually ran for election this time on the basis that he that he'd given up drinking. So he just won, and someone, a reporter, sarcastically asked him, "Well, how do you plan to celebrate?" And this was his answer.
 
-[02:27:22] Unknown Speaker 12 (recording):  
+[02:27:22] Unknown Speaker 14 (recording):  
 Thank you, then. What is your celebration plan now?
 
 [02:27:24] Bob Hawke (recording):  
