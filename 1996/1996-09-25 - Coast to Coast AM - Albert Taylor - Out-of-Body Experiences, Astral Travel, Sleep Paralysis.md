@@ -598,13 +598,13 @@ What do you call them?
 I call them guides. I but you know the thing is is that a rose by any other name is still smells as sweet and they still are going to perform the same jobs they would, no matter what you call them. And their job is for your higher good, and it's not something they picked out. It's something that they're helping you to accomplish that you agreed to do.
 
 [00:49:45] Art Bell:  
-Do you
+Do you believe that-
 
 [00:49:45] Albert Taylor:  
-Believe guiding you through
+So they're guiding you through it.
 
 [00:49:46] Art Bell:  
-It? Do you believe that we lead successive physical lifetimes?
+Do you believe that we lead successive physical lifetimes?
 
 [00:49:51] Albert Taylor:  
 You mean reincarnation?
@@ -790,16 +790,28 @@ And this is the point, believe me, where most of us
 Panic,
 
 [01:15:25] Art Bell:  
-Panic,
+Panic.
 
 [01:15:26] Albert Taylor:  
-And become fearful, and then
+And become
+
+[01:15:26] Art Bell:  
+Fight.
+
+[01:15:26] Albert Taylor:  
+fearful, and then
 
 [01:15:27] Art Bell:  
-Fight. Want
+Fight it.
 
 [01:15:28] Albert Taylor:  
-To reconnect, and most of us do.
+Want to reconnect, and most
+
+[01:15:29] Art Bell:  
+That's right.
+
+[01:15:29] Albert Taylor:  
+of us do.
 
 [01:15:29] Art Bell:  
 That's right.
@@ -1285,7 +1297,25 @@ I
 Would, and that and that's okay if that's where you want to perceive it. But because we're talking about perception, you could also perceive it as a positive thing. Just because you don't know what it is doesn't necessarily mean that it's something dark or negative.
 
 [02:12:27] Art Bell:  
-Just fear of the unknown. Very positive. Fear of the unknown. Yes, exactly. Yeah, but should you? But should you feel that you're being yanked and tugged and pulled? Is that the feeling that should manifest, or is it? Well,
+Just fear of the un-
+
+[02:12:28] Albert Taylor:  
+It could be very positive.
+
+[02:12:29] Art Bell:  
+Fear of the unknown.
+
+[02:12:30] Albert Taylor:  
+Yes, exactly.
+
+[02:12:31] Art Bell:  
+Yeah, but should you?
+
+[02:12:31] Albert Taylor:  
+Exactly.
+
+[02:12:32] Art Bell:  
+But should you feel that you're being yanked and tugged and pulled? Is that the feeling that should manifest, or is it? Well,
 
 [02:12:41] Albert Taylor:  
 Yes, it happens. It happened to me all the time. Matter of fact, I dreaded it because I didn't know what was going on. My guides were pulling on me, trying to get me out. See, they do this to us every night, but only a few of us remember. He just happened to be conscious of it. Now there are probably dozens and dozens of times that he had that same experience where he was being pulled that he doesn't recall. So it's not really that abnormal. It's just he happened to be very conscious of the experience at the time.
@@ -1372,16 +1402,25 @@ Hi.
 This is Brent in Fort Myers, Florida. Hi. I work in a sleep disorder center, and we have our patients fill out a very detailed questionnaire. And I'm always impressed by the number of people that say they experience sleep paralysis. Also, I was wondering, has there been any studies done to correlate REM sleep with out of body experiences?
 
 [02:19:17] Albert Taylor:  
-The Monroe Institute is, as I say, they have done about the most extensive research that I can think of regarding altered states of consciousness, because that's basically what we're talking about. If you wanted to, they have, I believe there's website information, or you can write to the Monroe Institute if you want to do more of that. Clearly, it
+The Monroe Institute is, as I say, they have done about the most extensive research that I can think of regarding altered states of consciousness, because that's basically what we're talking about. If you wanted to, they have, I believe there's website information, or you can write to the Monroe Institute if you want to,
 
 [02:19:37] Caller 4 (Brent):  
-Was a good book.
+I just finished Ultimate Journey.
+
+[02:19:37] Albert Taylor:  
+to explore that particular area.
+
+[02:19:38] Caller 4 (Brent):  
+It was a good book.
+
+[02:19:39] Albert Taylor:  
+Pardon me?
 
 [02:19:39] Caller 4 (Brent):  
-Okay,
+Okay. Appreciate it.
 
-[02:19:40] Caller 4 (Brent):  
-Appreciate it.
+[02:19:41] Albert Taylor:  
+Mm-hmm.
 
 [02:19:42] Art Bell:  
 All right. What about? You said it is an altered state of consciousness. What about sensory deprivation? What can you tell me about that? Anything?
@@ -1486,10 +1525,10 @@ No, you'll be recalled no matter how long you want to stay out, you eventually w
 Al, people who are in comas, where are they?
 
 [02:33:58] Albert Taylor:  
-That's a good question, you know. And I would say that the majority of people probably are OBE, because once the body gets into the relaxed state, you're at a fork in the road. You can do pretty much whatever you want to do, or you may just start floating upward and not want to. That has happened to me numerous times, and that's what happened in the beginning when I didn't know what I was doing. I would just float upward without trying
+That's a good question, you know. And I would say that the majority of people probably are OBE, because once the body gets into the relaxed state, you're at a fork in the road. You can do pretty much whatever you want to do, or you may just start floating upward and not want to. That has happened to me numerous times, and that's what happened in the beginning when I didn't know what I was doing. I would just float upward without trying to.
 
 [02:34:23] Art Bell:  
-To. Here's somebody with a physical malady. Al, about three years ago, went to my room, took a two-hour nap. When I woke up, my whole right side, the whole right side of my torso, was paralyzed. Doctors have no idea why. Today, I'm about 90% back to normal. Any thoughts?
+Here's somebody with a physical malady. Al, about three years ago, went to my room, took a two-hour nap. When I woke up, my whole right side, the whole right side of my torso, was paralyzed. Doctors have no idea why. Today, I'm about 90% back to normal. Any thoughts?
 
 [02:34:44] Albert Taylor:  
 See, that to me doesn't sound like the paralysis that I'm talking about. This is a real physical malady because the paralysis that I'm talking about, all it takes is for someone to touch you, or a loud noise, or for you, like I said, to concentrate on moving a small part of your body to completely 100% reconnect. If you are awake and you've had the paralysis and you wake up and you're still partially paralyzed, I would say that's definitely or more of a medical problem. I'm not a doctor. I understand. Definitely doesn't sound like the paralysis I'm referring.
@@ -2005,10 +2044,16 @@ I have never, ever. I've never had anybody do anything or threaten me in any way
 And what are you afraid of?
 
 [03:14:01] Caller 8:  
-Not a darn thing. I'm afraid of not a darn thing. There you go. You
+Not a darn thing. I'm afraid of not a darn thing.
 
 [03:14:04] Albert Taylor:  
-Have nothing has happened.
+There you go.
+
+[03:14:04] Caller 8:  
+I've never felt-
+
+[03:14:04] Albert Taylor:  
+So you have- nothing has happened.
 
 [03:14:06] Caller 8:  
 I've never felt scared about not being able to come back.
@@ -2431,10 +2476,22 @@ That's what I was trying to say.
 What you already wanted to do, what you agreed to do.
 
 [03:44:49] Caller 13 (Hal):  
-Yeah, that's what I was trying to convey. Yeah, like they just send you on the little. That
+Yeah, that's what I was trying to convey.
+
+[03:44:51] Albert Taylor:  
+Yeah.
+
+[03:44:52] Caller 13 (Hal):  
+Like they just
+
+[03:44:52] Albert Taylor:  
+Yeah.
+
+[03:44:52] Caller 13 (Hal):  
+send you on the little path.
 
 [03:44:53] Albert Taylor:  
-Happens a lot. I've known a lot of people who have seen children in dreams, and then all of a sudden, and then they have a little boy, or they know they're going to have a little boy, and sure enough, they do. And the kid grows up to look just like the child they saw in their dream. That happens all the time, because, like I said, they come to you and they stay around you, observing you, and to pick you, to choose you.
+That happens a lot. I've known a lot of people who have seen children in dreams, and then all of a sudden, and then they have a little boy, or they know they're going to have a little boy, and sure enough, they do. And the kid grows up to look just like the child they saw in their dream. That happens all the time, because, like I said, they come to you and they stay around you, observing you, and to pick you, to choose you.
 
 [03:45:14] Caller 13 (Hal):  
 Okay.
@@ -2596,10 +2653,10 @@ He's already gone, so we're so short on time.
 Okay, yeah, a lot of people have experiences like that where they go to their old house because what's happening is, you know, there may be a part of you that is very comfortable and drawn to that, and if you're in that state, you can create it or even experience the old house, and it doesn't matter what time period because there are no time limitations.
 
 [03:50:36] Art Bell:  
-All right, it's very
+All right, Al.
 
 [03:50:37] Albert Taylor:  
-Easy to do that.
+So it's very easy to do that.
 
 [03:50:37] Art Bell:  
 We're woefully out of time. Listen, my friend, it has been a wonderful night. You are a dream come true for a lot of people that have been calling for days. I'm glad I found you, and I want you to give your 800 number again for your book. The name of the book is Soul Traveler by Al Taylor. Al, it has been a pleasure.

@@ -1818,10 +1818,10 @@ Hi. Good morning, Art. This is David from Chicago.
 Hi, David.
 
 [02:21:32] Caller 27 (David):  
-Couldn't help but remember something I'd been told by a very wise person a few years ago with regard to Bush, and that is that Bush would be found in the near future be the most evil person who ever ran the country, and I have to believe, after having heard all this material about the Gulf War illness, that his head of the CIA, and I believe he was still acting head of it even as president. He
+Couldn't help but remember something I'd been told by a very wise person a few years ago with regard to Bush, and that is that Bush would be found in the near future be the most evil person who ever ran the country, and I have to believe, after having heard all this material about the Gulf War illness, that his head of the CIA, and I believe he was still acting head of it even as president.
 
 [02:22:03] Art Bell:  
-Was involved, yeah.
+He was involved, yeah.
 
 [02:22:04] Caller 27 (David):  
 That he knew damn well that we were giving the troops a pill approved wrongly by the FDA.

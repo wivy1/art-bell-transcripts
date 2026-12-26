@@ -193,7 +193,13 @@ Some of it, according to you, isn't even protein. I mean, you're talking about t
 Everything,
 
 [00:13:50] Art Bell:  
-The body bags, and the drugs they were killed with. Yes. And this is a kind of thing that I'm worried about with regard to our entire society. I think we're losing our collective minds. And how widespread is this, Ann?
+The body bags, and the drugs they were killed with.
+
+[00:13:54] Ann N. Martin:  
+Yes.
+
+[00:13:55] Art Bell:  
+And this is a kind of thing that I'm worried about with regard to our entire society. I think we're losing our collective minds. And how widespread is this, Ann?
 
 [00:14:07] Ann N. Martin:  
 Worldwide, as far as I can see.
@@ -1191,13 +1197,16 @@ Okay, it all goes into the whole thing. That's very interesting. Can I rule out 
 I, as I say, I
 
 [01:10:36] Caller 7 (Kathy):  
-Take them all. I
+Take them all.
 
 [01:10:37] Ann N. Martin:  
-Wouldn't do it.
+I wouldn't do it.
 
 [01:10:38] Caller 7 (Kathy):  
 Not at all.
+
+[01:10:38] Ann N. Martin:  
+No.
 
 [01:10:38] Art Bell:  
 Because in a lot of cases, to be fair to them, according to Ann, the pet food producers don't know.
@@ -1963,10 +1972,10 @@ When they eat birds.
 No, when they're so profligate, they're so they proliferate so much that they eat so many birds.
 
 [02:09:08] Art Bell:  
-Okay, but a
+Okay, but-
 
 [02:09:09] Caller 19:  
-Bird actually came up to me in the country once because it hit the cat that I had saved from this parking lot. This first cat I've ever saw cry. I took it down to the vet and had its eye fixed because it got in a fight. But I had to shoot that cat, and I'll never shoot another cat. I'll have it put to sleep. But this cat ate so many birds that birds actually came up and sat in front of me, two feet from me, and glared at me. It was it blew my mind.
+A bird actually came up to me in the country once because it hit the cat that I had saved from this parking lot. This first cat I've ever saw cry. I took it down to the vet and had its eye fixed because it got in a fight. But I had to shoot that cat, and I'll never shoot another cat. I'll have it put to sleep. But this cat ate so many birds that birds actually came up and sat in front of me, two feet from me, and glared at me. It was it blew my mind.
 
 [02:09:31] Art Bell:  
 So well, all right, look, I'm not going to I'm not going to defend, sir. I'm not going to defend cats for eating birds. It's a natural thing. At least it's another species. What we're discussing here virtually is cannibalism, and you've got to know it's wrong.
@@ -2164,10 +2173,10 @@ Yeah, I would. I've got four cats myself, and I love the little monsters dearly.
 Yeah,
 
 [02:20:37] Caller 23 (Dave):  
-But the idea of feeding them other parts of cats-I
+But the idea of feeding them other parts of cats-
 
 [02:20:41] Art Bell:  
-Mean, I can even, sir, I can transcend, believe it or not, as much as I love cats. I understand that Vietnamese, for example, might get a cat, horrible as it would seem to me, and and and eat it.
+I mean, I can even, sir, I can transcend, believe it or not, as much as I love cats. I understand that Vietnamese, for example, might get a cat, horrible as it would seem to me, and and and eat it.
 
 [02:20:54] Caller 23 (Dave):  
 Well, I can understand that.
@@ -2653,10 +2662,10 @@ And I have a text file I remember reading, and I was able to pull up where the U
 Well, what is cancer? Cancer is a runaway growth of cellular material, right?
 
 [02:42:26] Caller 29 (Chris):  
-Right. That the the
+Right. That the the body-
 
 [02:42:27] Art Bell:  
-Body. So when you encourage something to grow faster, don't be surprised, but that you get an increased rate of cancer cells that take off.
+So when you encourage something to grow faster, don't be surprised, but that you get an increased rate of cancer cells that take off.
 
 [02:42:37] Caller 29 (Chris):  
 Right, and the thing about cancer is that it is shielded in a sheath of fat, so the body can't readily recognize it in order to try to destroy it.
@@ -3361,10 +3370,10 @@ I when I was an airman, sir, they told me to fraternize with an officer was a no
 Did have anybody have anything going on with a nurse when you were in the Air Force?
 
 [03:19:03] Art Bell:  
-Not only yes, but hell yes, it went on all the time. Of course it did. I that's what I said earlier. I understand that this went on and that the good old boys let it slide a lot of times. But you know, there's a lot of things now that are coming out about this woman that weren't known before.
+Not only yes, but hell yes, it went on all the time. Of course it did. I that's what I said earlier. I understand that this went on and that the good old boys let it slide a lot of times. But you know, there's a lot of things now that are coming out about this woman that weren't known before. So I'm-
 
 [03:19:22] Caller 39 (Bob):  
-No, no, but it hasn't been established by
+No, no, no, but it hasn't been established by testimony.
 
 [03:19:24] Art Bell:  
 Bob. Bob. Bob.

@@ -218,11 +218,9 @@ And the guy that you had on one night, Area 51, that called in with this, and he
 Oh, you mean the guy who was screaming?
 
 [00:30:52] Caller 3:  
-Then you had a sleepout. Wait, you had a knockout of
+Then you had a sleepout. Wait, you had a knockout of power.
 
 [00:30:54] Art Bell:  
-Power.
-
 Then our satellite was knocked out. Yes.
 
 [00:30:57] Caller 3:  
@@ -701,10 +699,10 @@ Well, what launched you on this quest for the proof you say you have? Why did yo
 Well, it sort of happened to me. I didn't consciously say I wanted to find proof of reincarnation. What happened was back in 1984, I was doing my residency in occupational medicine, and a friend of mine said that she had seen this medium who was supposed to channel your guides through and your spiritual guides talk to you. Well, this sounded a little strange to me, but you know, it sounded interesting, and it only cost $50, and I thought, "What the hell? I'll give it a try." And and so I went to the medium, and the medium started to channel my guides. And when the medium channeled the guides, the voice of the medium changed drastically. You know, it was like a totally different entity. And they basically, you know, told me about my family life and what I'd be doing in the future. And in terms of my personal life, they were very, very accurate. You know, about my family and the issues that that were present. And then they told me about this lifetime that I had in Colonial America, and I wasn't really expecting this. This was not really billed as a past life reading or anything. It kind of came out of the blue, and they told me that I was this particular person in Colonial America, and that if I went back and researched this person, I would see myself. Well, I didn't know what to make of it.
 
 [00:57:12] Art Bell:  
-So, in other words, they gave you a name and everything. A
+So, in other words, they gave you a name and everything?
 
 [00:57:14] Walter Semkiw:  
-Name and a place. And at the time, I was living in Chicago, and this was supposed to have taken place on the East Coast. And I really wasn't in a position to just get up and go and you know pursue this. And I basically tucked it away and didn't really make much out of it. And I took a job in California, the job with Unocal I was telling you about, and I got married and we bought a house and I landscaped the yard and didn't think too much about this reading, and the marriage lasted about seven years. And then after I got divorced, I was in a better financial position to travel. And one at one point in time, I just got this really strong intuition to go research this life. And I remember very distinctly that it was kind of out of the blue, where whereas I had not really thought about this reading for 12 years or so, all of a sudden I just really had this urge to go find out about this lifetime.
+A name and a place. And at the time, I was living in Chicago, and this was supposed to have taken place on the East Coast. And I really wasn't in a position to just get up and go and you know pursue this. And I basically tucked it away and didn't really make much out of it. And I took a job in California, the job with Unocal I was telling you about, and I got married and we bought a house and I landscaped the yard and didn't think too much about this reading, and the marriage lasted about seven years. And then after I got divorced, I was in a better financial position to travel. And one at one point in time, I just got this really strong intuition to go research this life. And I remember very distinctly that it was kind of out of the blue, where whereas I had not really thought about this reading for 12 years or so, all of a sudden I just really had this urge to go find out about this lifetime.
 
 [00:58:19] Art Bell:  
 Kind of like a compulsion.
@@ -1372,10 +1370,16 @@ All right, then try this one as we try and think about how people are thinking. 
 Well, I think understanding reincarnation is a very important factor, and you know, I'm very encouraged about well, because if you understand reincarnation is real, then you're going to be a lot more careful about the environment because when you know you're going to have to come back and live in this on this planet again, you're going to be a little more careful of what you do, and I'm very encouraged about movies such as What Dreams May Come and The Sixth Sense, and so forth, because those kinds of movies help humanity grow. And and this is sort of, if there's anybody in Hollywood or producers listening, you know, I think everybody who creates anything takes on karma for what they create.
 
 [02:01:51] Art Bell:  
-I would really love. I asked you to go and see The Sixth Sense, and you had the same rough reaction to that movie I did. I was just absolutely floored by it. And you may be interested to know that movie was written by a 29-year-old man from India. That was great. Well, you
+I would really love. I asked you to go and see The Sixth Sense, and you had the same rough reaction to that movie I did. I was just absolutely floored by it. And you may be interested to know that movie was written by a 29-year-old man from India.
+
+[02:02:09] Walter Semkiw:  
+That was great.
+
+[02:02:12] Art Bell:  
+Um-
 
 [02:02:13] Walter Semkiw:  
-Know, in both movies, whoever wrote the screenplays, they certainly know a lot spiritually. And what I was going to say is, you know, everybody's responsible for what they create. And again, for producers, I would go back again to that idea: Are you thinking in ego consciousness or web consciousness?
+Well, you know, in both movies, whoever wrote the screenplays, they certainly know a lot spiritually. And what I was going to say is, you know, everybody's responsible for what they create. And again, for producers, I would go back again to that idea: Are you thinking in ego consciousness or web consciousness?
 
 [02:02:35] Walter Semkiw:  
 When you make movies like What Dreams May Come, you're encouraging web consciousness.
@@ -1744,10 +1748,10 @@ Oh, that's very interesting. I read those books many years ago, and they pretty 
 Well, I don't think I want to be a worm. So I mean, it's like I don't see that I'm going to evolve being a worm.
 
 [02:26:27] Caller 10 (Byron):  
-Well, the thing is, if you are a worm, you won't you'll only know what it's like to be a worm. And for all we know, I mean, I
+Well, the thing is, if you are a worm, you won't you'll only know what it's like to be a worm. And for all we know, I mean, maybe-
 
 [02:26:33] Walter Semkiw:  
-Mean, a lot of that stuff. There's a lot of stuff that's just like intellectual. God, I don't know what the word is, but if you really understand something, you can say it simply. And there's a lot of stuff out there that is just a lot of intellectualism, and that's what it strikes me as.
+Yeah, I mean, a lot of that stuff. There's a lot of stuff that's just like intellectual. God, I don't know what the word is, but if you really understand something, you can say it simply. And there's a lot of stuff out there that is just a lot of intellectualism, and that's what it strikes me as.
 
 [02:26:53] Art Bell:  
 Well, or we might apply Occam's razor and suggest that the most likely thing is is probably the one, and and reincarnation. When you really just simply think of it and study it as you have, is to me and always has been the simplest, most straightforward answer, and so therefore the most likely one.
@@ -2323,10 +2327,10 @@ Hello, Art. How you doing?
 Okay.
 
 [02:52:02] Caller 20:  
-Hey, I love your program. I've been listening to you for a good many years. It's been a few years since I've called in. A
+Hey, I love your program. I've been listening to you for a good many years. It's been a few years since I've called in. I've tried to get in.
 
 [02:52:08] Art Bell:  
-Few years? That's too long.
+A few years? That's too long.
 
 [02:52:10] Caller 20:  
 I know, but I love your program. There was a period of time there where, I guess you went to FM. I'm here in Vegas and I'm listening to you on 105.1 FM.

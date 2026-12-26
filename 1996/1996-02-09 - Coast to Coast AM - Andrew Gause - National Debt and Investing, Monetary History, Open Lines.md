@@ -614,10 +614,10 @@ Now, back to Andrew Gause, who is Andrew? Are you an economist?
 No, I wouldn't claim that title.
 
 [00:44:05] Art Bell:  
-Okay, you are what then? What? I'm
+Okay, you are what then? What would-
 
 [00:44:07] Andrew Gause:  
-Just I'm a person who has studied the monetary history of the United States, right back to the founding of the republic and even before, when we were issuing continental currency and the Coinage Act was being decided upon and the location of the mint was being decided upon.
+I'm just- I'm a person who has studied the monetary history of the United States, right back to the founding of the republic and even before, when we were issuing continental currency and the Coinage Act was being decided upon and the location of the mint was being decided upon.
 
 [00:44:22] Art Bell:  
 Okay, how do you delineate between your expertise and that of one who would say he is an economist?
@@ -1481,7 +1481,7 @@ And I see the Bureau of Land Management running through the United States, perfe
 I would like to run this by you. I have a little pet theory that I talk about all the time in the show, as it relates to social, political, economic matters, I call it the Quickening. It seems to me as though we have entered, and that's not a religious- necessarily a religion. Maybe it is, I don't know. It's just a pet phrase of mine. I've noticed doing the show now for what eleven, twelve years that events are accelerating at an ever increasing pace. Now your area is money, monetary matters, and so forth. Would you say that economically we are at the moment quickening?
 
 [01:36:06] Andrew Gause:  
-Various do, yeah, our, yes, very the quickening. Mind if I use that?
+Very astute. Yeah, our, yes, very- the quickening. Mind if I use that?
 
 [01:36:13] Art Bell:  
 No, I don't mind a bit. No, that's
@@ -2120,22 +2120,22 @@ Okay.
 So they make their money on the spread.
 
 [02:05:19] Caller 22 (Tim):  
-Another. The
+In other-
 
 [02:05:21] Art Bell:  
-Different.
+The difference-
 
 [02:05:21] Caller 22 (Tim):  
-I'll have to talk to somebody else.
+Yeah, I'll have to talk to somebody else about it.
 
 [02:05:23] Art Bell:  
 Okay. No, the difference between the actual price of gold for an ounce of gold
 
 [02:05:27] Caller 22 (Tim):  
-And
+Mm-hmm.
 
 [02:05:28] Art Bell:  
-A collectible coin.
+and a collectible coin.
 
 [02:05:30] Caller 22 (Tim):  
 Okay, I see what you're saying.
@@ -2511,10 +2511,10 @@ Yeah.
 And he said you were a knuckle-dragger.
 
 [02:25:43] Art Bell:  
-And I
+Oh, I think-
 
 [02:25:44] Caller 27 (Bob):  
-Don't see where he got that from. I mean, a butt-dragger calling someone a knuckle-dragger.
+And I don't see where he got that from. I mean, a butt-dragger calling someone a knuckle-dragger.
 
 [02:25:49] Art Bell:  
 All right, sir. Thank you. Another way of getting another shot in. East of the Rockies, you're on the air. Hi. Hello there. Going once, twice, gone. First time caller line. You're on the air. Hi.
@@ -2805,13 +2805,13 @@ Radio Free America.
 Well, good morning.
 
 [02:45:42] Caller 32:  
-Morning, Art. White House plan to groom S&L witness. Beverly Bassett Schaffer, the
+Morning, Art. White House plan to groom S&L witness. Beverly Bassett Schaffer,
 
 [02:45:50] Art Bell:  
-Former
+Yeah.
 
 [02:45:50] Caller 32:  
-Arkansas Securities Commissioner,
+the former Arkansas Securities Commissioner,
 
 [02:45:52] Art Bell:  
 Right,
@@ -3444,10 +3444,10 @@ Really?
 Yes, sir.
 
 [03:03:48] Art Bell:  
-I took your
+I took your dream?
 
 [03:03:49] Caller 41 (Terry):  
-Dream. Well, I know, but you see, you've been doing it longer than I had figured out that this is what I wanted to do.
+Well, I know, but you see, you've been doing it longer than I had figured out that this is what I wanted to do.
 
 [03:03:54] Art Bell:  
 Oh, I see.
