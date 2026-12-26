@@ -2500,10 +2500,28 @@ It was a 3200. Is what was on the.
 Made by? Do you know?
 
 [02:25:02] Rodney:  
-I think it's called Red Pest. Red Pest. Red R-I-D.
+I think it's called Rid Pest.
+
+[02:25:05] Art Bell:  
+Red Pest?
+
+[02:25:06] Rodney:  
+Rid, R-I-D.
 
 [02:25:07] Art Bell:  
-Oh, R-I-D. Red Pest. Red Pest, and a model what? 3200. Modified though. Right. Okay. All right. First-time caller line. You're on the air with Rodney. Hello.
+Oh, R-I-D. Rid Pest. Rid Pest, and a model what?
+
+[02:25:12] Rodney:  
+3200.
+
+[02:25:13] Art Bell:  
+Modified though.
+
+[02:25:14] Rodney:  
+Right.
+
+[02:25:16] Art Bell:  
+Okay. All right. First-time caller line. You're on the air with Rodney. Hello.
 
 [02:25:22] Caller 15:  
 Hello.
@@ -3912,13 +3930,13 @@ Well, I don't either. I wouldn't call you, Art.
 I see.
 
 [03:04:57] Caller 31 (Ron):  
-This is Ron here in Peru, but if you remember right, on Halloween night I gave you a call and I told you a story up in about Spokane.
+This is Ron here in Pahrump, but if you remember right, on Halloween night I gave you a call and I told you a story up in about Spokane.
 
 [03:05:03] Art Bell:  
-I absolutely recall. All
+I absolutely recall.
 
 [03:05:05] Caller 31 (Ron):  
-Right, Rodney, did you happen to be listening to that?
+All right, Rodney, did you happen to be listening to that?
 
 [03:05:07] Rodney:  
 No, I didn't.
@@ -3926,14 +3944,14 @@ No, I didn't.
 [03:05:08] Caller 31 (Ron):  
 Well, I come across an entity that I spoke with and spoke with him telepathically. I don't believe you're in any any fear of all of any problems. I think if something's going to hurt you, it's going to hurt you right away.
 
-[03:05:25] Art Bell:  
-And
+[03:05:25] Rodney:  
+Uh-huh.
 
 [03:05:26] Caller 31 (Ron):  
-Well,
+And-
 
 [03:05:26] Art Bell:  
-Not if it's trapped in the rid past thirty two hundredths.
+Well, not if it's trapped in the Rid Pest 3200s.
 
 [03:05:30] Caller 31 (Ron):  
 Well, I agree with you, Art, on that fact. But if it is trapped, he's just in a situation that he wants out of.

@@ -874,10 +874,16 @@ No, turn it off. Ah. Otherwise, it'll confuse you.
 Okay, Mr. Bell.
 
 [01:10:26] Art Bell:  
-Yes.
+Yes. Mm-hmm.
 
 [01:10:26] Caller 7:  
-Oh, good to talk to you, sir. I saw the same thing that you saw over by Peru. Only I saw it right above Tonopah when I lived there. It was a little bit different than what you described, though. It was a big triangular- it was that night and there was no moon. It was a big triangular shape flying right over town, going north.
+Oh, good to talk to you, sir. I saw the same thing that you saw over by Pahrump. Only I saw it right above Tonopah when I lived there.
+
+[01:10:36] Art Bell:  
+Hmm.
+
+[01:10:37] Caller 7:  
+It was a little bit different than what you described, though. It was a big triangular- it was that night and there was no moon. It was a big triangular shape flying right over town, going north.
 
 I was on the north side of town, going going into town at the time, and it was- it had a bunch of red and white lights on it. I don't know how many, but it was triangular-shaped, and it seemed to be flanked by a couple of what I was thinking were escort planes. And I don't know why, but I was thinking T-38s, or trainers.
 

@@ -467,7 +467,7 @@ Yeah, I think my employers realize that answering the phone calls to people who 
 Yeah, yeah. So you're ready for that. I mean, it's been that stressful.
 
 [00:52:47] Peter Gorman:  
-Waiting for it. You know, it's funny because of all the places where I can't involve myself in the drug war, it's in Peru, and that's where 90 of the dirty deeds are. But it's the one place because you know my mother-in-law lives there, my father-in-law.
+Waiting for it. You know, it's funny because of all the places where I can't involve myself in the drug war, it's in Peru, and that's where 90% of the dirty deeds are. But it's the one place because you know my mother-in-law lives there, my father-in-law.
 
 [00:53:05] Art Bell:  
 Oh, really?

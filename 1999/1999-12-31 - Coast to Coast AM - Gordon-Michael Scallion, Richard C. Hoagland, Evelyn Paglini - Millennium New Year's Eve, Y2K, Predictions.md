@@ -1326,7 +1326,7 @@ And the Negev Desert, the southern half of the country.
 All right.
 
 [02:43:35] Caller 4:  
-My climate here is like yours in Peru.
+My climate here is like yours in Pahrump.
 
 [02:43:38] Art Bell:  
 We're both in the desert.

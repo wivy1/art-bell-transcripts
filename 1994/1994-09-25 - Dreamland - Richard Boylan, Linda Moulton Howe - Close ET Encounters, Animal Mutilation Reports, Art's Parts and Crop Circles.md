@@ -556,7 +556,7 @@ San Diego.
 San Diego. Okay.
 
 [01:04:34] Caller 1:  
-What is your PO box in Peru?
+What is your PO box in Pahrump?
 
 [01:04:39] Art Bell:  
 It's Post Office Box 4755.
@@ -568,7 +568,7 @@ Four seven five five.
 That's right.
 
 [01:04:47] Caller 1:  
-And our zip code.
+And the zip code.
 
 [01:04:49] Art Bell:  
 89041\.

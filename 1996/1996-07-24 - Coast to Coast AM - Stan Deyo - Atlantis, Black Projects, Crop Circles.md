@@ -2691,10 +2691,16 @@ I love your show. Listen to it every night. Really keeps me going through the ho
 Keeps me going too.
 
 [02:33:39] Caller 41 (Jim):  
-Yay! I hear that. A acquaintance of mine, a friend of mine I work with, also lives in Pahrump. Has a place in Peru, so he says it's really beautiful area.
+Yay! I hear that. A acquaintance of mine, a friend of mine I work with, also lives in Pahrump. Has a place in Pahrump, so he says it's really beautiful area.
 
 [02:33:47] Art Bell:  
-It is. Right now to be honest with you. You know we're near Death Valley. Right. And without water out here right now, it lives up to its name, and you wouldn't last very long. It's going to like 118 during the day.
+It is. Right now to be honest with you. You know we're near Death Valley.
+
+[02:33:53] Caller 41 (Jim):  
+Right.
+
+[02:33:54] Art Bell:  
+And without water out here right now, it lives up to its name, and you wouldn't last very long. It's going to like 118 during the day.
 
 [02:34:01] Caller 41 (Jim):  
 Hey, I'm an Arizona desert rat myself. I really am. Listen, Art, I got a couple of comments concerning the the 800 Downing flight, and there's a lot of things that been said about it, but I think that that if it was a a Stinger missile that brought it down, or a missile,

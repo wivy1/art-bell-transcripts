@@ -1503,7 +1503,13 @@ Very interesting because you remember two days ago it was 100 people dead. This 
 It doesn't really. Wildcard line two, you're on the air with Lindsey Williams. Hello.
 
 [02:32:42] Caller 9:  
-Hello, Art. Hi. I live in Peru too, and I just wanted to tell you I've been here seven years. Been listening to you. Great program.
+Hello, Art.
+
+[02:32:43] Art Bell:  
+Hi.
+
+[02:32:44] Caller 9:  
+I live in Pahrump too, and I just wanted to tell you I've been here seven years. Been listening to you. Great program.
 
 [02:32:49] Art Bell:  
 Thank you.

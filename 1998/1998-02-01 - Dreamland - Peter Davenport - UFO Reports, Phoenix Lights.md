@@ -1008,7 +1008,7 @@ Yeah, and that's part of the reason that people were alerted to this. Also, one 
 [01:07:01] Art Bell:  
 And then we cut right off here. It's the top of the hour. We'll be back with Peter Davenport. More audio for you and your calls. This is Dreamland.
 
-On Friday morning, my wife and I were on our way home to Bakersfield from Las Vegas. We went through your town of Pahrump, a bigger than I thought it would be. As we were going out of the city limits on 372 and crossed into California. Just happened to look up and see an F-117 flying about 200 feet off the ground. It was coming from the southwest, crossed the road above us, moved off to the northeast, just to the north of Peru. It was flying so slow, perhaps 200 miles an hour at best, and so quiet I couldn't hear it from our van running. Well, better get great show tonight, Bob. Listening to KERN in Bakersfield.
+On Friday morning, my wife and I were on our way home to Bakersfield from Las Vegas. We went through your town of Pahrump, a bigger than I thought it would be. As we were going out of the city limits on 372 and crossed into California. Just happened to look up and see an F-117 flying about 200 feet off the ground. It was coming from the southwest, crossed the road above us, moved off to the northeast, just to the north of Pahrump. It was flying so slow, perhaps 200 miles an hour at best, and so quiet I couldn't hear it from our van running. Well, better get great show tonight, Bob. Listening to KERN in Bakersfield.
 
 Once again from Seattle, Washington, and the UFO Reporting Center. Here is Peter Davenport. Peter?
 

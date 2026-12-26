@@ -392,10 +392,10 @@ Hello, Art.
 Hello.
 
 [00:50:33] Caller 8:  
-Hi, I'm calling you from Peru.
+Hi, I'm calling you from Pahrump.
 
 [00:50:34] Art Bell:  
-Oh, from right here in Peru.
+Oh, from right here in Pahrump.
 
 [00:50:36] Caller 8:  
 Right.

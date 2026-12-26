@@ -2307,7 +2307,7 @@ How best to get it to you?
 Well, I give out my address on the air all the time. Do you have it?
 
 [02:06:43] Caller 27 (Marty):  
-Yes, I'd have your post office address in Peru.
+Yes, I'd have your post office address in Pahrump.
 
 [02:06:45] Art Bell:  
 That'll get it to me.
