@@ -1453,13 +1453,19 @@ Fertilizer.
 Listen, put me down for that one too, okay? Something. I don't mind whatever it is, if it destroys a lot of life, I'm a happy guy.
 
 [01:50:07] Art Bell:  
-Well, look, there are a lot of environmental things going on right now that have that potential. I mean, you know, the Arctic is, the Antarctic is melting. The ice, the
+Well, look, there are a lot of environmental things going on right now that have that potential. I mean,
+
+[01:50:12] George Carlin:  
+Yeah.
+
+[01:50:12] Art Bell:  
+You know, the Arctic is, the Antarctic is melting. The ice...
 
 [01:50:16] George Carlin:  
-Seas could
+Oh, it would be so nice.
 
 [01:50:18] Art Bell:  
-Go up 20 feet.
+The seas could go up 20 feet.
 
 [01:50:19] George Carlin:  
 Yeah, I forget if it's the eastern or the western ice shelf or whatever that might break off. If it does,
@@ -3099,13 +3105,13 @@ What?
 I thought the only thing it could mean is that a child had died, and the mother was about to pass on, and he was singing about how his wife and his child were about to be together again.
 
 [03:31:28] Caller 18:  
-Well, sorry, it was just a chicken
+Well, sorry, it was just a chicken and an egg on a plate.
 
-[03:31:29] Art Bell:  
-And an
+[03:31:31] Art Bell:  
+Chicken and egg.
 
-[03:31:32] Caller 18:  
-Egg on a plate. Chicken and egg. It's the chicken and an egg on a plate.
+[03:31:35] Caller 18:  
+It's the chicken and an egg on a plate.
 
 [03:31:36] Art Bell:  
 Another one that you might try and answer, since you came up with this one, is the sounds of silence. Now, what does that one mean?

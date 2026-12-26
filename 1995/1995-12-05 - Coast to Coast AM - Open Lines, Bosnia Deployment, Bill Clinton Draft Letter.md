@@ -639,19 +639,19 @@ Putting in those, in putting up those, the rockets.
 Yeah.
 
 [00:56:12] Caller 9 (Bob):  
-It has an equal and opposite reaction, which would well
+It has an equal and opposite reaction, which would...
 
 [00:56:16] Art Bell:  
-Escape velocity is somewhere around seventeen, eighteen thousand miles an hour, sir.
+Well, escape velocity is somewhere around seventeen, eighteen thousand miles an hour, sir.
 
 [00:56:21] Caller 9 (Bob):  
 Well, yeah, but I'm talking about you get down to fine points. Even micro forces add up.
 
 [00:56:28] Art Bell:  
-I have no idea what you're talking about. Well, I
+I have no idea what you're talking about. What do you... what do you...
 
 [00:56:31] Caller 9 (Bob):  
-Wanted to tell you when after 1,000 years, all the accumulated forces of the rocket launchings would make the Earth slow. Oh, we don't know by a millisecond or what.
+Well, I wanted to tell you when after 1,000 years, all the accumulated forces of the rocket launchings would make the Earth slow. Oh, we don't know by a millisecond or what.
 
 [00:56:44] Art Bell:  
 I've got you. All right, thank you. I see what he's saying now. He's saying that rockets launching themselves from the Earth's surface on a consistent basis, attaining escape velocity, will act sort of like retro rockets for the Earth, slowing the Earth itself. Finally, I grasped what he was trying to tell me there. I, I'm, I'm unsure exactly, frankly, how to respond. That. Interesting. Very interesting. I suppose it could be. Anything could be, right? We'll be back in just one. Yeah, I don't know whether we're slowing up the Earth or not. That sort of-will you know, Art? If man had been meant to go out into space, God would have strapped rockets to his butt, or something. So I don't know. They've measured any slowing of the Earth as a result of all the rockets we fired. Be interesting to know. West of the Rockies, you're on the air. Hi.
@@ -2436,7 +2436,13 @@ It's cold.
 How much snow do you all have?
 
 [02:23:24] Caller 33:  
-We have less than an inch, and mostly there's none covering anything. That's ridiculous. I know. We had about 4 feet by this time last year.
+We have less than an inch, and mostly there's none covering anything.
+
+[02:23:29] Art Bell:  
+That's ridiculous.
+
+[02:23:30] Caller 33:  
+I know. We had about 4 feet by this time last year.
 
 [02:23:32] Art Bell:  
 What the hell's going on?
@@ -2448,16 +2454,16 @@ Don't ask me. I want to go skiing though.
 That's ridiculous. Twenty two below, no snow, less than an inch, or none at all.
 
 [02:23:42] Caller 33:  
-That's
+That's right.
 
 [02:23:42] Art Bell:  
-Outrageous. What's going on up in Fairbanks? Do you know?
+That's outrageous. What's going on up in Fairbanks? Do you know?
 
 [02:23:46] Caller 33:  
 Yeah, my little sister is going to college up there, and I guess it's just as cold, and they have about 4 inches of snow.
 
 [02:23:55] Art Bell:  
-Huh. Boy, is that a heart project?
+Huh. Boy, it's that HAARP project!
 
 [02:23:58] Caller 33:  
 It must be.
@@ -2712,16 +2718,22 @@ That's been about 40 years ago. I wish I could run into her again, but her mothe
 That would have been at that time. They have done incredible things since, you know.
 
 [02:35:22] Caller 35:  
-Well, she carried her four and one half months. Oh my
+Well, she carried her four and one half months.
 
 [02:35:26] Art Bell:  
-Gosh!
+Oh my gosh!
 
 [02:35:27] Caller 35:  
-And that little girl was just as perfect as any could be, except her mother's bed. Pardon? I
+And that little girl was just as perfect as any could be, except her mother said...
+
+[02:35:31] Art Bell:  
+That seems impossible.
+
+[02:35:33] Caller 35:  
+Pardon?
 
 [02:35:34] Art Bell:  
-Said. I said that seems impossible.
+I said... I said that seems impossible.
 
 [02:35:36] Caller 35:  
 I know, but it all adds up because she told me that when she's a couple years older, all she will need is a light surgery on her female organs because they didn't quite finish developing.
