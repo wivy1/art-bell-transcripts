@@ -215,13 +215,19 @@ You mean like what was our cover?
 Yeah,
 
 [00:40:20] Charles Faddis:  
-Yeah, I don't non-existent. We were hiding in the mountains with the Kurds. That's what we were doing. As we used to tell new guys when they would show up and be worried about their cover, we'd say, " Listen, I don't know if you've noticed, but you don't blend. You don't blend here.
+Yeah, I don't non-existent. We were hiding in the mountains with the Kurds. That's what we were doing. As we used to tell new guys when they would show up and be worried about their cover, we'd say, "Listen, I don't know if you've noticed, but you don't blend. You don't blend here."
 
 [00:40:37] Art Bell:  
-Like in
+Well, exactly.
 
 [00:40:38] Charles Faddis:  
-My cousin Vinnie. So there might be one really stupid guy in a village here who doesn't know that the Americans are up here, but he's the only guy. So
+Like in my- like in My Cousin Vinny.
+
+[00:40:40] Art Bell:  
+Yeah, yeah.
+
+[00:40:40] Charles Faddis:  
+So there might be one really stupid guy in a village here who doesn't know that the Americans are up here, but he's the only guy. So
 
 [00:40:47] Art Bell:  
 All right, let me try. Let me try this. Did you enter Iraq with a passport, or did you come in through Turkey, or can you not answer that?
@@ -257,10 +263,10 @@ I think that you know it would be fair to say up front that look, we have a lot 
 Is that what's happening?
 
 [00:49:47] Charles Faddis:  
-That's exactly what's happening. And you know, we could broaden that. Frankly, I think to the whole intelligence community and even Homeland Security. I mean, we you know have it's a dangerous world. There are people out there that really are out to get us. We need to be vigilant. That doesn't mean that that we're not wasting a lot of money. That we're not employing a lot of people sitting behind desks in Washington D.C. That quite frankly are probably not adding much of anything to the equation. In fact, in some cases, they're taking away from the equation because they're just drag on the
+That's exactly what's happening. And you know, we could broaden that. Frankly, I think to the whole intelligence community and even Homeland Security. I mean, we you know have it's a dangerous world. There are people out there that really are out to get us. We need to be vigilant. That doesn't mean that that we're not wasting a lot of money. That we're not employing a lot of people sitting behind desks in Washington D.C. That quite frankly are probably not adding much of anything to the equation. In fact, in some cases, they're taking away from the equation because they're just drag on the system.
 
 [00:50:19] Art Bell:  
-System. Okay, so getting back to my original question, flawed and getting worse at the moment, I guess, huh?
+Okay, so getting back to my original question, flawed and getting worse at the moment, I guess, huh?
 
 [00:50:29] Charles Faddis:  
 Post nine eleven, good things that happened. We did give the CIA, for instance, focus on them more money. They needed more money because they had been shortchanged. It's not the end all or be all, as I just said, but they needed more money. We gave them some more people. They needed some more people. They don't need any more. And we gave them some more leash operations that I know kinds of operations that were proposed repeatedly pre nine eleven and routinely denied, or in many cases they were never proposed because your boss wouldn't let you propose them.
@@ -269,10 +275,10 @@ Post nine eleven, good things that happened. We did give the CIA, for instance, 
 So money was really tight. So they didn't hand you a peanut butter and jelly sandwich and send you across the Turkish border, right?
 
 [00:51:12] Charles Faddis:  
-When I went into Iraq, you mean in terms of how much money we carried, or in
+When I went into Iraq, you mean in terms of how much money we carried, or in terms of-
 
 [00:51:17] Art Bell:  
-Terms? No, I was. This is just a joke. I meant, in other words, you were properly funded in that mission, right?
+No, I was- this is just a joke. I meant, in other words, you were properly funded in that mission, right?
 
 [00:51:25] Charles Faddis:  
 We were, yeah, we were not short of money in Iraq. By the time we got to Iraq, we had plenty of money, and money talks, and money is the number one weapon. Quite frankly, when you're running intelligence operations, I mean, the weapon that you use, you know, when you run sources, they have lots of motivations, but to be really cold and calculating for a moment, you know any source I ever ran that we weren't paying, I never fully trusted.
@@ -353,13 +359,19 @@ You know, you're worried. Anytime you're worried about somebody who's been invol
 Realm. When you leave the CIA, and you're going to embark on a new career, you're going to write books. Maybe you're going to go and talk shows like this, or CNN, or wherever you know end up. In other words, you're becoming media active. Does the CIA have a way of having a chat with you about where you can and where you cannot go.
 
 [00:57:54] Charles Faddis:  
-What happens when if you're when you're working the way I was working, you're obviously undercover the entire time you're working because you know you don't run around overseas with a CIA badge. Right. Right. When you decide that you want to leave and you want to acknowledge what you did, so in other words, to say tell people I was in the CIA as we're having this conversation, you have to actually apply for permission to do that.
+What happens when if you're when you're working the way I was working, you're obviously undercover the entire time you're working because you know you don't run around overseas with a CIA badge.
+
+[00:58:06] Art Bell:  
+Right. Right.
+
+[00:58:08] Charles Faddis:  
+When you decide that you want to leave and you want to acknowledge what you did, so in other words, to say tell people I was in the CIA as we're having this conversation, you have to actually apply for permission to do that.
 
 [00:58:21] Art Bell:  
-I
+I thought-
 
 [00:58:21] Charles Faddis:  
-Thought you have to request permission from them, and then when they give you that permission, yes, they will effectively bless what amounts to a resume that says you can go into this level of detail about where you were assigned and what you did, and then when I write and I write magazine, you know, some kind of opinion pieces, basically every week, plus nonfiction, plus fiction, everything that I write that has any connection to national security, national defense, terrorism, all this kind of stuff, I send to the CIA in advance of publication, and they actually clear all of that. I have never had an issue with them, quite frankly, because I know
+You have to request permission from them, and then when they give you that permission, yes, they will effectively bless what amounts to a resume that says you can go into this level of detail about where you were assigned and what you did, and then when I write and I write magazine, you know, some kind of opinion pieces, basically every week, plus nonfiction, plus fiction, everything that I write that has any connection to national security, national defense, terrorism, all this kind of stuff, I send to the CIA in advance of publication, and they actually clear all of that. I have never had an issue with them, quite frankly, because I know
 
 [00:59:07] Art Bell:  
 It's them having an issue with you that you have to worry about.
@@ -446,10 +458,10 @@ How do you feel about the use of drones?
 I think that the reliance on any particular method is exclusively or more or less exclusively is a bad idea. It's always a bad idea to stand on one leg. I think that that drones are an example of something that is very attractive and seductive to Washington because it's technology, because they can control it directly from Washington D.C.
 
 [01:09:07] Art Bell:  
-So it's
+Mm-hmm.
 
 [01:09:09] Charles Faddis:  
-Easy to get sucked into the use of this. But I think, frankly, we've overdone it. We've overused it. I think you know it may seem really seductive to us that you can sort of pull a trigger in Washington D.C. and no Americans are exposed, and the robot kills whoever it is it kills. But it's not transparent or invisible to the people in the country where you're doing it. If you're talking about the coverage of Pakistan, you know you're, and I'm one of the world's biggest critics of the Pakistanis and their lack of support for us. But the fact of the matter remains that what you're talking about is without their permission, roaming their skies and killing their citizens.
+So it's easy to get sucked into the use of this. But I think, frankly, we've overdone it. We've overused it. I think you know it may seem really seductive to us that you can sort of pull a trigger in Washington D.C. and no Americans are exposed, and the robot kills whoever it is it kills. But it's not transparent or invisible to the people in the country where you're doing it. If you're talking about the coverage of Pakistan, you know you're, and I'm one of the world's biggest critics of the Pakistanis and their lack of support for us. But the fact of the matter remains that what you're talking about is without their permission, roaming their skies and killing their citizens.
 
 [01:09:56] Art Bell:  
 Well, if we have a drone strike and there is collateral damage, we've just made people who would probably give their own lives to get back at us in any way they could. I would think, right?
@@ -677,10 +689,16 @@ Okay. You know we live in a dangerous world. We need protection. We must be vigi
 Well, here's a question for you: Is it working?
 
 [01:59:10] Charles Faddis:  
-The it being this mass sort of
+The "it" being this mass sort of-
 
 [01:59:13] Art Bell:  
-The NSM monitoring mass monitoring, yeah. Is it working? Are we catching people with little vials, biological crap, getting across the border? Yeah,
+The NSA monitoring, mass monitoring, yeah. Is it working? Are we catching people with little vials, biological crap, getting across the border?
+
+[01:59:22] Charles Faddis:  
+So-
+
+[01:59:22] Art Bell:  
+Yeah.
 
 [01:59:23] Charles Faddis:  
 Right. So here's my response, and I'm going to avoid talking about specific NSA things because we're going to get into territory that I really can't talk.
@@ -824,10 +842,10 @@ When we did go get Bin Laden, we didn't tell Pakistan. This upset them greatly. 
 I'm not sure, but I am sure that it was absolutely the right decision not to tell them that the risk that the risk was way too high that he would have been tipped off. I mean, where Bin Laden was found is in a relatively modest-sized Pakistani city
 
 [02:26:12] Art Bell:  
-Filled
+Mm-hmm.
 
 [02:26:13] Charles Faddis:  
-With a lot of military personnel, and basically their military academy is there. But there are also a lot of retired people there. Now, this is a country that's filled with terrorist activity, filled with drug cartels, the kind of place where there's a lot of nefarious stuff going on. Every house of any consequence has a walled compound. You have multiple servants, and you always have a guard on your gate at night. Probably during the day, criminal activity, all this other stuff going on. People pay attention to their surroundings. You know, this is not some neighborhood in the United States where people don't talk to their next door neighbors and don't even know their names. In a society like this, you know who your neighbors are. You know what's going on. And if there's anything weird going on with them, you worry a lot because there are real bad people floating around the country, selling drugs, killing people, blowing things up. In the midst of this place, this town, with all of these prominent people, and this, and in this kind of environment, you have these guys come in, Bin Laden and company, buy a house, retreat behind the walls, interact with nobody, speak to no one, never come outside. Nobody has any information on who they are. So, all of those things ought to be red flags, sending up red flags to everybody around there. Like, what? Who are these guys? Not necessarily that they would say, "Hey, I bet that's Bin Laden," but this doesn't smell right. These guys could be they could be involved in some kind of criminal activity. And these are all retired colonels, generals, whatever, active duty officers; these are all people that are plugged in the security service. Nobody does anything, according to the Pakistanis. Nobody inquires. Nobody asks any questions. Nobody pursues the matter. Now, at the end of all of this, you're left with two conclusions, in my opinion: a) the Pakistanis are incompetent on a scale that's mind-boggling; that this guy was hiding in plain sight in this kind of area, not up in the mountains in the middle of nowhere; or b) there's collusion on some level. That somebody, not necessarily the prime minister of Pakistan, but somebody at some level in the security in some security service was aware he was there and was assisting him. Now, I don't know what the answer to that is, but neither one of those is an encouraging picture in any way.
+Filled with a lot of military personnel, and basically their military academy is there. But there are also a lot of retired people there. Now, this is a country that's filled with terrorist activity, filled with drug cartels, the kind of place where there's a lot of nefarious stuff going on. Every house of any consequence has a walled compound. You have multiple servants, and you always have a guard on your gate at night. Probably during the day, criminal activity, all this other stuff going on. People pay attention to their surroundings. You know, this is not some neighborhood in the United States where people don't talk to their next door neighbors and don't even know their names. In a society like this, you know who your neighbors are. You know what's going on. And if there's anything weird going on with them, you worry a lot because there are real bad people floating around the country, selling drugs, killing people, blowing things up. In the midst of this place, this town, with all of these prominent people, and this, and in this kind of environment, you have these guys come in, Bin Laden and company, buy a house, retreat behind the walls, interact with nobody, speak to no one, never come outside. Nobody has any information on who they are. So, all of those things ought to be red flags, sending up red flags to everybody around there. Like, what? Who are these guys? Not necessarily that they would say, "Hey, I bet that's Bin Laden," but this doesn't smell right. These guys could be they could be involved in some kind of criminal activity. And these are all retired colonels, generals, whatever, active duty officers; these are all people that are plugged in the security service. Nobody does anything, according to the Pakistanis. Nobody inquires. Nobody asks any questions. Nobody pursues the matter. Now, at the end of all of this, you're left with two conclusions, in my opinion: a) the Pakistanis are incompetent on a scale that's mind-boggling; that this guy was hiding in plain sight in this kind of area, not up in the mountains in the middle of nowhere; or b) there's collusion on some level. That somebody, not necessarily the prime minister of Pakistan, but somebody at some level in the security in some security service was aware he was there and was assisting him. Now, I don't know what the answer to that is, but neither one of those is an encouraging picture in any way.
 
 [02:28:32] Art Bell:  
 I would say B sounds a lot more probable.
@@ -929,10 +947,16 @@ No, I mean you're right. They made it across the threshold. Of course, there is 
 Okay, it has been alleged in past that the CIA, in places like Afghanistan, when they needed to, either supported or assisted in the smuggling of drugs. Would you care to comment on that or not?
 
 [02:47:24] Charles Faddis:  
-Yeah, I think that there is no truth to any of those allegations that I have ever heard. I mean, I have heard stories about stuff being moved back in the days of Air America in Southeast Asia. I mean, I wasn't flying on Air America in Southeast Asia, so I can't swear to you that no drugs ever moved on an Air America plane. But in my career, wherever I was with anybody I was involved with, any operation into which I had visibility, no, we never never did that. Not only never did it as official policy, but never tolerated it. You know, any shade of way you want to spin it didn't happen. Didn't smuggle coke into Los Angeles. Didn't take opium out of Afghanistan or whatever other madness we have been accused
+Yeah, I think that there is no truth to any of those allegations that I have ever heard. I mean, I have heard stories about stuff being moved back in the days of Air America in Southeast Asia. I mean, I wasn't flying on Air America in Southeast Asia, so I can't swear to you that no drugs ever moved on an Air America plane. But in my career, wherever I was with anybody I was involved with, any operation into which I had visibility, no, we never never did that. Not only never did it as official policy, but never tolerated it. You know, any shade of way you want to spin it didn't happen. Didn't smuggle coke into Los Angeles. Didn't take opium out of Afghanistan or whatever other madness we have been accused of.
 
 [02:48:17] Art Bell:  
-Of. All right, good. Yeah, it's good to hear something good. We're on a roll now. Yeah, in much of the developing world, this is something you suggested we bring up, so I will. The water table is, we know, falling very rapidly. Now, if you combine this with population growth which is growing very rapidly, what happens when the water is exhausted? And what are the prospects for hungry people all over the world?
+All right, good. Yeah, it's good to hear something good.
+
+[02:48:22] Charles Faddis:  
+We're on a roll now.
+
+[02:48:23] Art Bell:  
+And- yeah, in much of the developing world, this is something you suggested we bring up, so I will. The water table is, we know, falling very rapidly. Now, if you combine this with population growth which is growing very rapidly, what happens when the water is exhausted? And what are the prospects for hungry people all over the world?
 
 [02:48:53] Charles Faddis:  
 So, you know, we were talking before about Al Qaeda and how it's morphing and how it feeds off of various factors.
@@ -1160,10 +1184,22 @@ Great show. My question is: It seems like the terrorists want to get the biggest
 At least.
 
 [03:17:35] Charles Faddis:  
-So here's the you know we're always we've been searching for the last several hours for good news. So here's some good news. There are plenty of toxins or a number of toxins which are incredibly lethal to people in really really really tiny quantities. And if administered directly to you or into your food or your water, will definitely kill you very quickly. When you start doing the actual math on volume of even a modest sized reservoir and trying to calculate how much toxin or biological agent you're going to have to put into that volume to have any impact on the population, the answer is you're going to have to start backing up dump trucks and tanker trucks and pouring this stuff in. So that particular method, if you're talking about any kind of poison or toxin, is not really a practical thing. I mean, you could
+So here's the you know we're always we've been searching for the last several hours for good news. So here's some good news. There are plenty of toxins or a number of toxins which are incredibly lethal to people in really really really tiny quantities. And if administered directly to you or into your food or your water, will definitely kill you very quickly. When you start doing the actual math on volume of even a modest sized reservoir and trying to calculate how much toxin or biological agent you're going to have to put into that volume to have any impact on the population, the answer is you're going to have to start backing up dump trucks and tanker trucks and pouring this stuff in. So that particular method, if you're talking about any kind of poison or toxin, is not really a practical thing. I mean, you could put-
 
 [03:18:29] Art Bell:  
-Put, in other words, it would be too diluted. Now you know. While we're on that subject, there is a horrible mess going over going on over in Japan right now at Fukushima, and I wonder if you could comment quickly on it or what you might know about it. I know there are some just horrible dangers that we're facing as they try and clean this up. The possibility of these fuel rods being exposed to the air, and if number four lets go, you just don't even want to know what's going to happen. Are you up on that at all?
+In other words, it would be too diluted.
+
+[03:18:33] Charles Faddis:  
+If you-
+
+[03:18:33] Art Bell:  
+Now, you know-
+
+[03:18:34] Charles Faddis:  
+Right.
+
+[03:18:34] Art Bell:  
+While we're on that subject, there is a horrible mess going over going on over in Japan right now at Fukushima, and I wonder if you could comment quickly on it or what you might know about it. I know there are some just horrible dangers that we're facing as they try and clean this up. The possibility of these fuel rods being exposed to the air, and if number four lets go, you just don't even want to know what's going to happen. Are you up on that at all?
 
 [03:19:08] Charles Faddis:  
 Yeah, and I mean, just real quick, some factors about Fukushima. First of all, I mean, what's happened there is an incredible disaster. We have a dead zone, and it's not over. And they don't have control over what's going on with the water. And yes, if we get fuel rods exposed to the air, wow, I mean, it's going to be a mess. The other thing that I know about Fukushima is that you know what happened to Fukushima was basically they lost power. I mean the tidal wave didn't hit Fukushima. That's

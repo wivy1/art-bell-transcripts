@@ -52,10 +52,16 @@ No, this is like Hoagland and Dames and Brown and everybody all put together. ev
 Yeah, but also what Hollywood did on that subject was generally big women, sometimes in leather with whips.
 
 [00:24:09] Caller 1:  
-No, this was about three years ago, and it was surprisingly reminiscent, like deja vu of what I've been hearing on your show for the last like three months. Was everybody talking about? No, never
+No, this was about three years ago, and it was surprisingly reminiscent, like deja vu of what I've been hearing on your show for the last like three months.
+
+[00:24:19] Art Bell:  
+Hmm.
+
+[00:24:20] Caller 1:  
+With everybody talking about-
 
 [00:24:21] Art Bell:  
-Seen it.
+No, never seen it.
 
 [00:24:21] Caller 1:  
 The underground civilization on Mars, and how they were refugees. The guys put the refugees on Mars, and they had to bring them here and put them under the mountain and send them into Mexico, and everything. Really? It was really, really. It was deja vu.
@@ -232,10 +238,10 @@ Yes.
 Listen, I'm just, I'm had a strange when I I'm listening to this debate and sort of on your show and a few other people who we go through difference between Dole and Clinton, and who's better for what? Now here I am. I'm a person. I make little money at all, and it doesn't seem to matter who goes in. I'm just above welfare and just below middle class.
 
 [00:33:16] Art Bell:  
-Doesn't
+Mm-hmm.
 
 [00:33:17] Caller 7:  
-Seem to matter who goes in. Where does it affect me?
+Doesn't seem to matter who goes in. Where does it affect me?
 
 [00:33:23] Art Bell:  
 It depends on a lot of things, but as a general rule, I don't disagree with you. There is not going to be a great effect, frankly, one way or the other. I'm trying to be honest here.
@@ -295,13 +301,19 @@ I'm glad you brought that up. I've heard you mention that several times, and I w
 I don't know. I don't think much loner. No, I I don't think that it makes any difference where I live. I could be in the middle of New York City or in Pahrump, Nevada, and the million had I invited them, and I did invite them. It was an experiment. I still would have felt the millions of eyes. You see what I'm saying? It doesn't matter where you are.
 
 [00:36:46] Caller 8 (Tim):  
-That's true. That's true. Well, I was always curious about that. I thought also it was fascinating. So many things that he would not comment on, but he seemed absolutely had no qualms whatsoever about commenting on the biblical prophecies, the revelations, the Calvary. He commented on those. He
+That's true. That's true. Well, I was always curious about that. I thought also it was fascinating. So many things that he would not comment on, but he seemed absolutely had no qualms whatsoever about commenting on the biblical prophecies, the revelations, the Calvary. He commented on those.
 
 [00:37:07] Art Bell:  
-Said it was all dead
+He said it was all dead on.
 
 [00:37:07] Caller 8 (Tim):  
-On. Right on. I thought that was real fascinating. Great, great interview again.
+Right on. I thought that was real fascinating.
+
+[00:37:11] Art Bell:  
+Mm-hmm. I-
+
+[00:37:12] Caller 8 (Tim):  
+Great, great interview again.
 
 [00:37:13] Art Bell:  
 I thank you, sir. It was a good interview. He is a fascinating man to interview. There's no question about it. Fascinating. Very good interview. And when I'm done with an interview, doing an interview like that really takes it out of you. Believe it or not, it draws from you because you are forced to pay extra attention, very, very specific attention to what is said, and you've got to do that for several hours in a row. Otherwise, it is not a good interview. I mean, you've when you have a guest on, you've got to actually sit and really listen to what they say, or it turns into a lousy interview because you're not tracking. So it takes a lot out of you. Doing a really good interview, believe it or not, sort of takes a lot of energy from you because, as I say, you've got to literally listen to each specific word in the content of what's being said, or you cannot ask the proper follow-up questions. Wildcard line, you're on the air. Hi.
@@ -343,10 +355,10 @@ And this is Jim from Cape Girardeau. I listened to President's speech tonight, a
 Well, that's pretty unkind. As far as I can see, Bob Dole's memory seems to be intact. You seem to imply it's not. Ronald Reagan had some memory problems, but Bob Dole seems to be able to have good recollection.
 
 [00:39:42] Caller 10 (Jim):  
-Well, just like when Bob was making his speech yesterday about cigarettes. After his speech, they wanted to know what he was talking about, and Bob says marijuana cigarettes Is what he
+Well, just like when Bob was making his speech yesterday about cigarettes. After his speech, they wanted to know what he was talking about, and Bob says marijuana cigarettes is what he meant.
 
 [00:39:52] Art Bell:  
-Meant. Oh, I see. You mean he misspoke and corrected?
+Oh, I see. You mean he misspoke and corrected it?
 
 [00:39:56] Caller 10 (Jim):  
 Well, he just doesn't. He doesn't put two and two together.
@@ -1409,13 +1421,19 @@ Well, yeah, and I think I, you know, I would have told Bill Clinton, do not hook
 Well, Morris, Morris, oh Charles, Morris, whose codename, by the way, was Charlie. Do you know that?
 
 [01:41:30] Caller 31 (Charlie):  
-Is that right? Yeah, I can say
+Is that right?
 
 [01:41:32] Art Bell:  
-That. No, let me finish. Let me finish my statement. Charlie, Morris was no more of a Republican than apparently he was a Democrat. Well, I
+Yeah, that's right.
+
+[01:41:32] Caller 31 (Charlie):  
+All I can say is that men are men, okay?
+
+[01:41:32] Art Bell:  
+No, let me finish. Let me finish my statement. Charlie, Morris was no more of a Republican than apparently he was a Democrat. So-
 
 [01:41:44] Caller 31 (Charlie):  
-Think.
+Well, I think-
 
 [01:41:45] Art Bell:  
 What he actually was, according to the president, was the president's friend.
@@ -1722,16 +1740,16 @@ I have secrets that you can't imagine in your worst nightmare.
 You have to resort to that because you are afraid. My arguments are like like razors; they cut your arguments apart.
 
 [01:57:34] Art Bell:  
-Slither me, cut me. You
+Slither me, cut me.
 
 [01:57:35] Caller 37:  
-Can't match me intellectually, so you have to play around with your little radio toys and sell our secrets to the commies.
+You can't match me intellectually, so you have to play around with your little radio toys and sell our secrets to the commies.
 
-[01:57:44] Art Bell:  
-Yes,
+[01:57:42] Art Bell:  
+I love radio toys. Yes, I sold secrets.
 
 [01:57:44] Caller 37:  
-I sold secrets over there. Why don't you just stay?
+Selling out our- If you like it so much over there, why don't you just stay?
 
 [01:57:48] Art Bell:  
 Well, I thought about it. That's it. That's it. We gotta go. Too bad. I would have enjoyed spending more time with the guy who thinks I'm the devil's toe jam.
@@ -2016,19 +2034,19 @@ Well, okay. What do you think? Do you think this should be a legitimate issue, o
 I don't think that it's going to tip the election one way or the other. If that's what you're asking.
 
 [02:19:47] Caller 43:  
-Mean,
+Mm-hmm. Okay.
 
 [02:19:48] Art Bell:  
-I had people faxing me earlier in the day saying, "This is it. Clinton's done. He's cooked. It's over. Put a fork in him. He's done."
+I mean, I had people faxing me earlier in the day saying, "This is it. Clinton's done. He's cooked. It's over. Put a fork in him. He's done."
 
 [02:19:54] Caller 43:  
-By the way,
+By the way, do you think-
 
 [02:19:55] Art Bell:  
-Not true. It's not true. On
+Not true. It's not true.
 
 [02:19:56] Caller 43:  
-The flight 800, but do you think the chance that this was released on the day Clinton was giving his speech, the percentage, a chance that this was just accidental timing, is about any better than that meteor hitting flight 800?
+On the Flight 800 bit, do you think the chance that this was released on the day Clinton was giving his speech, the percentage, a chance that this was just accidental timing, is about any better than that meteor hitting flight 800?
 
 [02:20:12] Art Bell:  
 Yeah, about the same odds.
@@ -2205,16 +2223,16 @@ Well, Smog II is either going to happen or not happen in California, Clinton or 
 But now wait a minute. Some of the state legislatures have said that they're getting pressure put on them from the Oval Office.
 
 [02:29:54] Art Bell:  
-That could be in
+That could be.
 
 [02:29:55] Caller 46:  
-California.
+Pass it in California, 'cause once they-
 
 [02:29:56] Art Bell:  
-Yeah, that could be
+Yeah, that could be.
 
 [02:29:57] Caller 46:  
-because you see, as California goes, they can make the rest of the nation go, and they do want it nationwide.
+'Cause you see, as California goes, they can make the rest of the nation go, and they do want it nationwide.
 
 [02:30:03] Art Bell:  
 I'll bet they do.
@@ -2460,22 +2478,28 @@ Caller. No, sir.
 Yeah.
 
 [02:41:02] Art Bell:  
-I would never let him do that. Yeah. It
+I would never let him do that.
+
+[02:41:04] Caller 49:  
+Yeah.
+
+[02:41:05] Art Bell:  
+He's-
 
 [02:41:05] Caller 49:  
-Just sounded like it.
+It just sounded like it.
 
 [02:41:06] Art Bell:  
-That would be an absolute rape of all that is just and right in the world. I
+That would be an absolute rape of all that is just and right in the world. I-
 
 [02:41:11] Caller 49:  
-Thought maybe it slipped up there. Listen, The other night, a few nights ago, you delivered. You probably didn't even know you did it. A soliloquy against drug abuse by our young people that was just beautiful, Art.
+I thought maybe you'd slipped up there. Listen, the other night, a few nights ago, you delivered. You probably didn't even know you did it. A soliloquy against drug abuse by our young people that was just beautiful, Art.
 
 [02:41:22] Art Bell:  
-I did.
+I did?
 
 [02:41:22] Caller 49:  
-You really did, Ed.
+You really did. And I-
 
 [02:41:24] Art Bell:  
 Oh yes. I well, no. I know what I said. I remember what I said. You're talking about the the sort of lack of any genetic memory about what drugs do, sure.
@@ -2492,19 +2516,23 @@ And when I was going to college, we used to sing it gang a bong, you know. And I
 [02:42:01] Art Bell:  
 Oh yeah.
 
-You
-
 [02:42:02] Caller 49:  
-Know, it was cool to be on drugs. You know that sort of thing. Yep. And I'm just wondering if if that's influencing our kids today too.
+You know, it was cool to be on drugs. You know that sort of thing.
 
-[02:42:11] Unknown Speaker 6:  
-So.
+[02:42:05] Art Bell:  
+Yep.
+
+[02:42:05] Caller 49:  
+And I'm just wondering if if that's influencing our kids today too. So-
+
+[02:42:11] Art Bell:  
+Um.
 
 [02:42:13] Caller 49:  
-You don't
+You don't know if that's-
 
 [02:42:13] Art Bell:  
-Know. I guess the media was part of it. Still is today. But I think the big factor again is that people have forgotten the negative effects of drugs.
+I guess the media was part of it. Still is today. But I think the big factor again is that people have forgotten the negative effects of drugs.
 
 [02:42:22] Caller 49:  
 Exactly.
@@ -2615,10 +2643,10 @@ I do too, and it does get complicated when you start discussing the ramification
 Where are we going to? Yeah, but where are we going to get all these people you're talking about?
 
 [02:49:25] Caller 50:  
-Well, that's part of the I suppose the evolution of man. God help us if we're able to evolve spiritually. You know, I suppose that's the thing that separates us from our ancestors, even a couple of hundred years ago. You know, I mean, the
+Well, that's part of the I suppose the evolution of man. God help us if we're able to evolve spiritually. You know, I suppose that's the thing that separates us from our ancestors, even a couple of hundred years ago. You know, I mean, the sword pretty much ruled the planet.
 
 [02:49:38] Art Bell:  
-Sort of. I know, but the trend. Listen, I've got a lead line, but the trend is going the wrong way. I don't think we're getting more and more individually responsible people who do everything in moderation. In fact, the argument goes the other way that we're getting more people, arguably, who are irresponsible, who are out for whatever they can get. View things as deteriorating and think they're going to grab their big piece of the pie right now and get piece of the pie before everything goes to hell in a handbasket. Sort of a " I'm going to get mine, hell with you" kind of attitude. We're getting more of those people, arguably, not less. Our consciousnesses collectively are not being raised, but are lowering. Wild card line, you're on the air.
+I know, but the trend- Listen, I've got a lead line, but the trend is going the wrong way. I don't think we're getting more and more individually responsible people who do everything in moderation. In fact, the argument goes the other way that we're getting more people, arguably, who are irresponsible, who are out for whatever they can get. View things as deteriorating and think they're going to grab their big piece of the pie right now and get piece of the pie before everything goes to hell in a handbasket. Sort of a " I'm going to get mine, hell with you" kind of attitude. We're getting more of those people, arguably, not less. Our consciousnesses collectively are not being raised, but are lowering. Wild card line, you're on the air.
 
 [02:50:26] Caller 51:  
 Hi, Art. Yeah, it was bizarre hearing for the first time what was happening in the media about the president's official who resigned over the sex scandal.
@@ -3097,13 +3125,19 @@ I see.
 But doggone, Estevie, if he's calling from work and defrauding my paycheck, oh goodness gracious!
 
 [03:06:40] Art Bell:  
-What I frankly found more than a little passing interest with more than passing interest was that Roger Morris used the code had the code word Charlie, and I don't think that's just an accident.
+What I frankly found more than a little passing interest with more than passing interest was that Roger Morris used the code had the code word Charlie,
+
+[03:06:53] Caller 56 (Keith):  
+Yeah.
+
+[03:06:55] Art Bell:  
+And I don't think that's just an accident.
 
 [03:06:57] Caller 56 (Keith):  
-It's extremely
+It's extremely interesting.
 
 [03:07:00] Art Bell:  
-Interesting. Yeah, more than just a. I mean, there are very few coincidences in the world, Charlie. It's Charlie, adviser to the president. Code word Charlie. Now, where do you think that came from? Wild card line, you're on the air.
+Yeah, more than just a. I mean, there are very few coincidences in the world, Charlie. It's Charlie, adviser to the president. Code word Charlie. Now, where do you think that came from? Wild card line, you're on the air.
 
 [03:07:18] Caller 57:  
 Hi, Art. KOH up in Reno.

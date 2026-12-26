@@ -37,10 +37,10 @@ Fine.
 Yeah, this is Stu from El Paso. Hey, you know, my-I don't know what political persuasion you are. I can't really, really figure it out.
 
 [00:25:20] Art Bell:  
-Figure it out. I and I don't
+Figure it out? I don't know either.
 
 [00:25:22] Caller 1 (Stu):  
-Want to ask. You know, that's your business. But we Republicans, I think we got a little problem here.
+And I don't want to ask. You know, that's your business. But we Republicans, I think we got a little problem here.
 
 [00:25:31] Art Bell:  
 A little problem.
@@ -441,7 +441,7 @@ Thanks. I really want to ask you to reconsider your position on same gender marr
 [00:45:21] Caller 6 (Marianne):  
 Well, I know this is a big issue, and I've written to you, emailed you about gay issues before, you know, but in my mind, there's no difference between. I remember a couple months ago, God called you, called you up, and just really was abusive about the fact that you have an interracial marriage.
 
-[00:45:43] Unknown Speaker 2:  
+[00:45:43] Art Bell:  
 Mm-hmm.
 
 [00:45:44] Caller 6 (Marianne):  
@@ -502,10 +502,10 @@ Hello there.
 I think your previous caller was absolutely right. I don't know why this government or the people even care who marries whom. It's not them. No one's forcing it on them.
 
 [00:49:00] Art Bell:  
-Well, I'll bet everybody else out there is not. You heard my response. It was honest, if not understandable. I'm giving you my honest response, and I can't tell you exactly. I can't lay out a good chain of logic about why it should not be. I mean, they're going to talk about the reason for marriage being procreation, but that's bold too. There's a lot of people get married don't procreate at all, so I don't buy that. That I suppose the religious angle in the Bible's references to homosexuality, but I'm not going to stand behind that either. I I just I can't lay out a good logical reason why I'm against it. But culturally and because of my upbringing, well, it's
+Well, I'll bet everybody else out there is not. You heard my response. It was honest, if not understandable. I'm giving you my honest response, and I can't tell you exactly. I can't lay out a good chain of logic about why it should not be. I mean, they're going to talk about the reason for marriage being procreation, but that's bold too. There's a lot of people get married don't procreate at all, so I don't buy that. That I suppose the religious angle in the Bible's references to homosexuality, but I'm not going to stand behind that either. I I just I can't lay out a good logical reason why I'm against it. But culturally and because of my upbringing, I am.
 
 [00:49:48] Caller 7 (Cindy):  
-Kind of like if you don't want your children watching Beavis and Butt Head on MTV, you know, you buy a lockbox.
+Well, it's kind of like if you don't want your children watching Beavis and Butt Head on MTV, you know, you buy a lockbox.
 
 [00:49:57] Art Bell:  
 Right.
@@ -1002,17 +1002,17 @@ Okay.
 [01:18:04] Caller 15:  
 Hysterical.
 
-[01:18:05] Unknown Speaker 3:  
+[01:18:05] Art Bell:  
 All right.
 
 [01:18:05] Caller 15:  
 One comment about the gay marriage. I don't see there anything wrong with if you live 30 years with somebody being able to leave them their social security. At any rate.
 
 [01:18:15] Art Bell:  
-Yeah. You
+Yeah.
 
 [01:18:16] Caller 15:  
-Know, that's I think that's the main thing behind the whole business. Is just being able to leave. You know. You're just you know something to somebody.
+You know, that's- I think that's the main thing behind the whole business, is just being able to leave, you know, your dis- you know, something to somebody when you pass on.
 
 [01:18:24] Art Bell:  
 There, there's more than that. Look, there actually the logical arguments are on their side. If one partner goes into a hospital.
@@ -1021,7 +1021,19 @@ There, there's more than that. Look, there actually the logical arguments are on
 Yeah.
 
 [01:18:32] Art Bell:  
-The other life partner ought to be able to make the kind of decision that I could make for my wife. Yeah, I understand that.
+The other life partner ought to be able to
+
+[01:18:34] Caller 15:  
+That's right.
+
+[01:18:35] Art Bell:  
+Make the kind of decision that I could make for my wife.
+
+[01:18:37] Caller 15:  
+Yeah.
+
+[01:18:37] Art Bell:  
+Now, I understand that.
 
 [01:18:38] Caller 15:  
 Anyway, David Letterman's top ten tonight was Ross Perot's campaign slogans, one of them was, his ears are big, his skull is thick, and he's a raving lunatic.
@@ -1209,7 +1221,7 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [01:40:57] Art Bell:  
 Now I want you to listen to the words here. This was said yesterday to be anti-family values. My wife pointed out earlier. If you listen to what she says, she says boyfriend, not husband. I repeat again. This is from my wife. She says boyfriend, not husband.
 
-[01:41:20] Unknown Speaker 4 (recording):  
+[01:41:20] Unknown Speaker 2 (recording):  
 I don't care about my boyfriend, the boy whose name is Victorino. I don't want him, can't stand him. He was no good, so I. Now come on. What was I supposed to do? He was out of town, and his two friends were so fine.
 
 [01:41:38] Art Bell:  
@@ -1612,13 +1624,25 @@ Well, and I appreciate your dilemma, and I, I, I think that it's wonderful that 
 Well, they ought to be.
 
 [02:21:37] Caller 24:  
-Well, it's a tough question. I mean, I was thinking about it on the break about how difficult it is because people want to understand something, and there are certain experiences in life. I think that unless you've walked a mile in that person's shoes, they're impossible to understand. One would be a woman's time of the month. I can never possibly understand that experience. I can take another woman. I agree
+Well, it's a tough question. I mean, I was thinking about it on the break about how difficult it is because people want to understand something, and there are certain experiences in life. I think that unless you've walked a mile in that person's shoes, they're impossible to understand. One would be a woman's time of the month. I can never possibly understand that experience. I can take another woman's-
 
 [02:22:04] Art Bell:  
-With you on that. You
+I agree with you on that one.
 
 [02:22:04] Caller 24:  
-Know, I can take a woman's totally opinion of that on faith only.
+You know, I can take a woman's
+
+[02:22:06] Art Bell:  
+Totally.
+
+[02:22:06] Caller 24:  
+Opinion of that on faith
+
+[02:22:07] Art Bell:  
+Yeah.
+
+[02:22:08] Caller 24:  
+Only.
 
 [02:22:08] Art Bell:  
 Yeah.
@@ -1798,13 +1822,13 @@ Thank you.
 Thank you.
 
 [02:28:37] Caller 25 (Lou):  
-And I continue to listen, and and I'm curious as to how you will resolve this for
+And I continue to listen, and and I'm curious as to how you will resolve this for yourself.
 
 [02:28:43] Art Bell:  
-Yourself. Yeah, so much. And other
+Yeah, so am I.
 
 [02:28:44] Caller 25 (Lou):  
-People will too.
+And other people will too.
 
 [02:28:46] Art Bell:  
 Thank you.
@@ -1813,13 +1837,13 @@ Thank you.
 Yeah.
 
 [02:28:47] Art Bell:  
-Thank you.
+Take care.
 
 [02:28:47] Caller 25 (Lou):  
-Good
+Thank you. Good night.
 
 [02:28:48] Art Bell:  
-Night. Good night. I will go to work on it mentally, as best I can, without walking in those shoes. That's all I can say. It is something that has to be thought about. Unless you just want to be reactive to it, and I don't want to do that. I mean, you can just be reactive, and you can say, "Bible says no." Period. I can't dismiss the arguments that easily. I understand that those of great faith can. Yet another failing, of mine, no doubt. West of the Rockies, you're on the air. Good morning.
+Good night. I will go to work on it mentally, as best I can, without walking in those shoes. That's all I can say. It is something that has to be thought about. Unless you just want to be reactive to it, and I don't want to do that. I mean, you can just be reactive, and you can say, "Bible says no." Period. I can't dismiss the arguments that easily. I understand that those of great faith can. Yet another failing, of mine, no doubt. West of the Rockies, you're on the air. Good morning.
 
 [02:29:34] Caller 26:  
 Good morning, Art.
@@ -1879,19 +1903,37 @@ Then there are other issues: social security, insurance, right, taxes, and I can
 Also, also, I want to make a statement about the country's acceptance, and that is, I think, gays should be thankful they live in a country such as ours. God bless this country for the opportunity they give us now, and that is basically we have places where we can go, we have things where we can do as groups, we have nonprofit organizations set up, we have churches, we have all kinds of things that would not be tolerated for a moment.
 
 [02:32:41] Art Bell:  
-I mean, here I am in the position of arguing for your rights. Let's take the second part of what the Senate did; they rejected a measure that would have protected you from being fired for your job simply because you're gay. Now you got a job. Yeah, yeah. If your employer found out you were gay. and canned your butt.
+I mean, here I am in the position of arguing for your rights. Let's take the second part of what the Senate did; they rejected a measure that would have protected you from being fired for your job simply because you're gay. Now you got a job?
+
+[02:32:56] Caller 27:  
+Yeah.
+
+[02:32:57] Art Bell:  
+Yeah? If your employer found out you were gay
+
+[02:32:59] Caller 27:  
+Mm-hmm.
+
+[02:33:00] Art Bell:  
+And canned your butt,
 
 [02:33:02] Caller 27:  
-Do you
+Mm-hmm.
 
 [02:33:04] Art Bell:  
-Think that would be fair?
+Do you think that would be fair?
 
 [02:33:05] Caller 27:  
 It wouldn't be fair. It would never happen because I'm indispensable.
 
 [02:33:09] Art Bell:  
-Well, all right. See, you're arguing back individual circumstance to me that is doesn't really bear on the overall argument.
+Well, all right. See, you're arguing back individual circumstance
+
+[02:33:12] Caller 27:  
+I understand that. I understand that.
+
+[02:33:13] Art Bell:  
+To me that is- doesn't really bear on the overall argument.
 
 [02:33:16] Caller 27:  
 But over while I'm saying overall, we have a great country. I think gay in general should stop complaining about the little stuff and be thankful for what they have. And when the time comes, when we're ready, and that time will be when a gay couple decides to get married, and everybody in the family and everybody on both sides of their family is accepting of accepting of it. All their friends are accepting of it. That's a long way off.
@@ -2212,10 +2254,10 @@ Okay, I have to turn down my radio.
 That's good. Turn it off, actually.
 
 [02:52:44] Caller 33:  
-Okay. Okay, hang
+Okay. Okay, hang on.
 
 [02:52:47] Art Bell:  
-On. Yeah. See, you've got to get the radio off, or it's extremely confusing. She probably had to go about a half mile to get to it. So we'll hold on.
+Mm-hmm. Yeah. See, you've got to get the radio off, or it's extremely confusing. She probably had to go about a half mile to get to it. So we'll hold on.
 
 [02:52:56] Caller 33:  
 Art?
@@ -2344,10 +2386,10 @@ Because they aren't going to have any at all.
 Well, either is the couple that I described.
 
 [02:58:02] Caller 34 (Sandy):  
-Well, yeah, but nobody really knows that. Most people don't know they're going to. Well, there can be
+Well, yeah, but nobody really knows that. Most people don't know they're going to-
 
 [02:58:05] Art Bell:  
-No, there can be an absolute medical certainty.
+Well, there can be a- No, there can be an absolute medical certainty that-
 
 [02:58:08] Caller 34 (Sandy):  
 Of course, I guess you could be 80 years old and want to get married, huh?
@@ -2356,19 +2398,25 @@ Of course, I guess you could be 80 years old and want to get married, huh?
 I say again, at even at 20, dear, there could be an
 
 [02:58:13] Caller 34 (Sandy):  
-Absolute
+Yeah.
 
 [02:58:14] Art Bell:  
-Medical certainty you wouldn't have children.
+Absolute medical certainty you wouldn't have children.
 
 [02:58:16] Caller 34 (Sandy):  
 Yeah, I don't know. I and I still think I think it'll it'll it'll increase homosexuality.
 
 [02:58:22] Art Bell:  
-Oh,
+Oh, I don't-
 
 [02:58:22] Caller 34 (Sandy):  
-I. I think a lot of young people are very curious and wonder if they are not, and it's going to make it appear very normal to them that it's a very normal state.
+I think a lot of young people
+
+[02:58:23] Art Bell:  
+Oh, come on.
+
+[02:58:24] Caller 34 (Sandy):  
+Are very curious and wonder if they are not, and it's going to make it appear very normal to them that it's a very normal state.
 
 [02:58:33] Art Bell:  
 Well, I can only speak for myself.
@@ -2511,7 +2559,7 @@ That could be cured.
 [03:09:06] Art Bell:  
 Well, look, you know, I can change you drastically by giving you a lobotomy too. You know,
 
-[03:09:13] Unknown Speaker 5:  
+[03:09:13] Caller 36:  
 Yeah.
 
 [03:09:14] Art Bell:  
@@ -2575,10 +2623,10 @@ Yes, sir.
 Well, I want to pose a question about this point here. I want to marry my sister, who's had a hysterectomy, but we both want to get our plumbing changed.
 
 [03:12:25] Art Bell:  
-In other words, she wants to become a man. You want to become a
+In other words, she wants to become a man. You want to become a woman?
 
 [03:12:27] Caller 38 (George):  
-Woman? Well, sure. Why not?
+Well, sure. Why not?
 
 [03:12:30] Art Bell:  
 Well, the easy solution to this one is to have you both shot.
@@ -2587,13 +2635,13 @@ Well, the easy solution to this one is to have you both shot.
 That sounds good to me.
 
 [03:12:38] Art Bell:  
-And I'd rather do that than deal with the question. You
+And I'd rather do that than deal with the question.
 
 [03:12:42] Caller 38 (George):  
-Should
+You-
 
 [03:12:42] Art Bell:  
-Be punished for even calling.
+You should be punished for even calling.
 
 [03:12:44] Caller 38 (George):  
 Art, I was going to say that if you keep this up, you're going to end up a good libertarian.
@@ -2602,10 +2650,10 @@ Art, I was going to say that if you keep this up, you're going to end up a good 
 Well, I'm a lot toward that direction anyway. Yeah, I really am. There's a lot of libertarian in me. Just I just you know I get right up to the edge of being able to embrace libertarianism, and then they go a little too far for me with drugs or whatever.
 
 [03:13:05] Caller 38 (George):  
-Well, you know that's I'm
+Well, you know that's-
 
 [03:13:06] Art Bell:  
-Close.
+But I'm close.
 
 [03:13:07] Caller 38 (George):  
 It's part of the package, though. It's the same thing as what we're arguing or talking, discussing here. Is that you know my view generally is that that the two purposes for our government are to protect the individual from society, and also society from the individual.
@@ -2677,16 +2725,10 @@ Good night, sir, and thank you for the call. And that that is not what the Supre
 Hi. This is the first time I've called in. A person that called a while ago did something when he dealt with the preamble. I thought he had done something substantive in that the Constitution arose out of a certain type of people that Congress envisioned, and I felt like the man that called about the bestiality issue and the thing that you acknowledged on people
 
 [03:18:03] Art Bell:  
-Brothers, brothers and sisters. Yes, that
+Brothers, brothers and sisters. Yes, that- that's a-
 
 [03:18:06] Caller 40:  
-That's
-
-[03:18:06] Art Bell:  
-A.
-
-[03:18:07] Caller 40:  
-I think that shows a big problem, and if we will consider that what we have is is inordinate affection in all of this, and that that law arises out of the people. The Constitution guarantees that each state will have a republican form of government, which means that they will have representatives that represent the people in Congress. That the United States government has to reflect that.
+Right. I think that shows a big problem, and if we will consider that what we have is is inordinate affection in all of this, and that that law arises out of the people. The Constitution guarantees that each state will have a republican form of government, which means that they will have representatives that represent the people in Congress. That the United States government has to reflect that.
 
 [03:18:34] Art Bell:  
 Yes, sir. But in the formation of that same Constitution, it recognized from time to time that laws may be passed which would be popular and then passed by the representatives of those people in a popular wave that are not necessarily constitutional, and that's why we have the high court.
