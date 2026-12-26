@@ -98,10 +98,10 @@ I got to tell you, we-that's kind of normally how you might sell a TV series. Bu
 Wait a minute, five five seasons in one book?
 
 [00:13:48] Bryce Zabel:  
-Well, you know, in the you know not not episode by episode and beat by beat, but you know in the general the
+Well, you know, in the you know not not episode by episode and beat by beat, but you know in the general-
 
 [00:13:56] Art Bell:  
-Chronology.
+The chronology.
 
 [00:13:56] Bryce Zabel:  
 Yeah, the chronology was pretty strong because you know beneath Dark Skies is also a very I think unusual concept which is that we plan to let our characters grow old and we plan to let the series move forward. So we're starting in the '60s, but our intention is by New Year's Eve 1999 to have caught up with New Year's Eve, 1999, in real time.
@@ -110,10 +110,10 @@ Yeah, the chronology was pretty strong because you know beneath Dark Skies is al
 Wow!
 
 [00:14:18] Bryce Zabel:  
-Yeah, that
+Yeah, which means-
 
 [00:14:18] Art Bell:  
-Means that is a neat idea.
+That, that is a neat idea.
 
 [00:14:20] Bryce Zabel:  
 Well, it's challenging, and it's certainly my intention to do it now. And let's knock on wood and hope that NBC will allow us to grow these characters.
@@ -1199,13 +1199,19 @@ Well, I'll tell you one thing. I'm enjoying is I'm loving how this the word gang
 Oh, I'm sure you do. I'm telling you, it was a it was it was one of the you've almost got to turn away from the TV screen moments.
 
 [01:24:43] Bryce Zabel:  
-You know, we were all wondering, and I'm still wondering, because they haven't tested this thing to death yet. Although I'm sure they will. You always sort of start a TV series and say, well, what do I think the audience wants? What can I give them that'll be fun and make this a worthwhile, you know, experience to watch? And the whole ganglion thing may or may not be. I mean, I know I've already, you know, on the internet seen that some people are appalled by it and some people love it. That's right. I guess that's where we are.
+You know, we were all wondering, and I'm still wondering, because they haven't tested this thing to death yet. Although I'm sure they will. You always sort of start a TV series and say, well, what do I think the audience wants? What can I give them that'll be fun and make this a worthwhile, you know, experience to watch? And the whole ganglion thing may or may not be. I mean, I know I've already, you know, on the internet seen that some people are appalled by it and some people love it.
+
+[01:25:14] Art Bell:  
+That's right.
+
+[01:25:15] Bryce Zabel:  
+I guess that's where we are.
 
 [01:25:16] Art Bell:  
-No, that's exactly right. Some people are appalled by it, and it was slightly appalling in one way. In a very
+No, that's exactly right. Some people are appalled by it, and it was slightly appalling in one way. Some-
 
 [01:25:22] Bryce Zabel:  
-Good way.
+In a very good way, though.
 
 [01:25:23] Art Bell:  
 Yeah. Some people are appalled by the fact that you used it, had to have a monster. But personally, I like monsters, Dear Art: I'd like to know: Is there any plan to work the Alien Autopsy film into Dark Skies at some point?
@@ -1283,13 +1289,13 @@ I think he was lied to by German regime, possibly government. I don't know which
 All right. Thank you. Now that brings us to the government question, at least, Bryce.
 
 [01:28:31] Bryce Zabel:  
-That's
+Hmm?
 
-[01:28:31] Art Bell:  
-Going. Hey, we can
+[01:28:32] Art Bell:  
+That's going-
 
 [01:28:33] Bryce Zabel:  
-Even do the Nazi question.
+Hey, we can even do the Nazi question if you-
 
 [01:28:34] Art Bell:  
 Oh yeah! Listen, you know, there actually, referring to what the caller said, there was a lot of strange stories that have come out of the the Third Reich era about UFOs and all kinds of strange things.
@@ -1556,13 +1562,31 @@ Right, and it talked about the possibility of they were asteroids, of first thou
 This is very true.
 
 [01:43:58] Art Bell:  
-And they say you never see the one that gets you bullets and asteroids. Now that that might be attempting a plot line. Yeah. One of these days. That's
+And they say you never see the one that gets you bullets and asteroids. Now that, that might be a tempting plot line.
 
 [01:44:09] Bryce Zabel:  
-A good plot line. Another one that we were kicking around would be the return of the twelfth planet kind of idea.
+Yeah.
+
+[01:44:09] Art Bell:  
+One of these times.
+
+[01:44:09] Bryce Zabel:  
+That's a good plot line. Another one that we were kicking around would be the return of the twelfth planet kind of idea.
 
 [01:44:15] Art Bell:  
-Zecharia Sitchin interviewed him last week. Oh, you did. I did indeed. All right, back to the people who watch your show, East of the Rockies. You're on the air with Bryce Zabel. Hi, where are you, please?
+Zecharia Sitchin.
+
+[01:44:17] Bryce Zabel:  
+Mm-hmm.
+
+[01:44:17] Art Bell:  
+Interviewed him last week.
+
+[01:44:19] Bryce Zabel:  
+Oh, you did?
+
+[01:44:19] Art Bell:  
+I did indeed. All right, back to the people who watch your show, East of the Rockies. You're on the air with Bryce Zabel. Hi, where are you, please?
 
 [01:44:26] Caller 14 (David):  
 Hello, Art. This is David near 550 St. Louis.
@@ -1571,7 +1595,13 @@ Hello, Art. This is David near 550 St. Louis.
 Yes, sir.
 
 [01:44:32] Caller 14 (David):  
-And I just want to say I really enjoyed Dark Skies, and of course your show, Art. Thank you. My question to Bryce is: I was wondering if he had heard or been familiar with remote viewing and was planning to incorporate that subject into his show.
+And I just want to say I really enjoyed Dark Skies, and of course your show, Art.
+
+[01:44:36] Art Bell:  
+Thank you.
+
+[01:44:36] Caller 14 (David):  
+And my question to Bryce is: I was wondering if he had heard or been familiar with remote viewing and was planning to incorporate that subject into his show.
 
 [01:44:46] Bryce Zabel:  
 Ah.
@@ -2462,10 +2492,10 @@ Well, maybe it blew up.
 Yeah, it must have. That must be what you had down there.
 
 [02:24:38] Art Bell:  
-You think so? It's
+You think so, huh?
 
 [02:24:39] Caller 27:  
-Gone anyway.
+It's gone anyway.
 
 [02:24:41] Art Bell:  
 If a star were to burn up in our atmosphere, we wouldn't be having this discussion.
@@ -2948,19 +2978,55 @@ Well, my question is, you know, how do they know?
 Well, really, it would be hard something that small for anyone to really tell.
 
 [02:40:57] Art Bell:  
-Exactly. You know, and moreover, how do we know how small it was? Well, we really don't. You know. How do we know it didn't land? Well, we don't know that
+Exactly.
+
+[02:40:58] Caller 35:  
+You know, NORAD track-
+
+[02:40:59] Art Bell:  
+And moreover, how do we know how small it was?
+
+[02:41:02] Caller 35:  
+Well, we really don't, you know.
+
+[02:41:03] Art Bell:  
+How do we know it didn't land?
 
 [02:41:07] Caller 35:  
-Either. There's a lot of
+Well, we don't know that either.
 
 [02:41:08] Art Bell:  
-Things we don't. That's my point. There's a lot of things we don't know about this, and so rarely do I do it, but tonight I have cause. And next hour, next hour-it's been a long time since I have opened my alien line.
+There's a lot of things we don't-
+
+[02:41:08] Caller 35:  
+Hopefully we'll find out.
+
+[02:41:09] Art Bell:  
+That's my point. There's a lot of
+
+[02:41:10] Caller 35:  
+Yep.
+
+[02:41:10] Art Bell:  
+Things we don't know about this, and so rarely do I do it, but tonight I have cause. And next hour, next hour-it's been a long time since I have opened my alien line.
 
 [02:41:23] Caller 35:  
 It has. It's been quite a while.
 
 [02:41:24] Art Bell:  
-Yes. Well, next hour we do it. Okay. It's going to be listening. Yeah. All right. Very good. Thank you. It's going to be a unique experience for many, particularly up north in Canada. Prepare yourselves. Here we go. Beginning in this next half hour, I am going to open a special line for aliens only. Do I mean illegal aliens in this country? Not legally. No. I mean people. Loose use of the term. Term people. I mean beings from elsewhere. If you are an alien from elsewhere, this is going to be your big opportunity to call. So nobody else should call. Lay off the first-time caller line. That is now officially the alien line. If you are an alien, call area code 702-727-1222 next hour.
+Yes. Well, next hour we do it.
+
+[02:41:28] Caller 35:  
+Okay.
+
+[02:41:29] Art Bell:  
+It's going to-
+
+[02:41:29] Caller 35:  
+I'll be listening.
+
+[02:41:30] Art Bell:  
+Yeah. All right. Very good. Thank you. It's going to be a unique experience for many, particularly up north in Canada. Prepare yourselves. Here we go. Beginning in this next half hour, I am going to open a special line for aliens only. Do I mean illegal aliens in this country? Not legally. No. I mean people. Loose use of the term. Term people. I mean beings from elsewhere. If you are an alien from elsewhere, this is going to be your big opportunity to call. So nobody else should call. Lay off the first-time caller line. That is now officially the alien line. If you are an alien, call area code 702-727-1222 next hour.
 
 [02:42:56] Ross Mitchell (recording):  
 From the kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -2987,13 +3053,13 @@ Sasha.
 Uh huh. And where are you actually from?
 
 [02:45:03] Caller 36 (Sasha):  
-Actually, we're about 17.5 light years away. We won't give you the names of things because they'll mean nothing. Because you're going to come up with your own technological names as you go about.
+Actually, we're about 17.5 light years away. We won't give you the names of things because they'll mean nothing. Because you're going to come up with your own technological names as you go about
 
 [02:45:15] Art Bell:  
-I'm sure that's
+I'm sure that's true.
 
 [02:45:16] Caller 36 (Sasha):  
-True. Being guided here.
+Being guided here.
 
 [02:45:17] Art Bell:  
 Mm-hmm. And what is your purpose on our planet? I mean, why are you here?
@@ -3347,16 +3413,16 @@ I quite agree.
 Yeah, it was very good. Art, your shows are just incredible. I've sent copies of some of your interviews off to different people, and in fact, I sent the one with Richard
 
 [02:55:36] Art Bell:  
-Hoagland.
+Hoagland?
 
 [02:55:37] Caller 41 (Dan):  
-No,
+No.
 
 [02:55:38] Art Bell:  
-Richard. Oh,
+Richard-
 
 [02:55:40] Caller 41 (Dan):  
-Let me find it here.
+Oh, let me find it here.
 
 [02:55:42] Art Bell:  
 Well, anyway, you sent them to somebody.
@@ -3569,10 +3635,10 @@ Oh, I see.
 Yeah, and but anyway, like I say, I just I hadn't heard anything about Giant Rock, California, and everybody's calling in talking about other places being, you know, UFO capitals of the world.
 
 [03:00:58] Art Bell:  
-Well, if you had said Integratron, Integratron, I would have known what you were talking
+Well, if you had said Integratron, Integratron, I would have known what you were talking about.
 
 [03:01:02] Caller 46 (Art):  
-About. Oh, okay, okay, yeah, I think it's Giant Rock. I'm not even sure if it's listed as a community, you know. But we used I used to go out there running around on motorcycles quite a bit and looked the area over and stuff. But anyway, that's all I wanted to say.
+Oh, okay, okay, yeah, I think it's Giant Rock. I'm not even sure if it's listed as a community, you know. But we used I used to go out there running around on motorcycles quite a bit and looked the area over and stuff. But anyway, that's all I wanted to say.
 
 [03:01:21] Art Bell:  
 All right, take care of there in your big truck in Texas. On my alien line, you're on the air.
@@ -3835,11 +3901,14 @@ I think that
 [03:10:36] Art Bell:  
 For the sake of the conversation, at least.
 
+[03:10:38] Caller 50:  
+Yes.
+
 [03:10:38] Art Bell:  
 Yes.
 
 [03:10:39] Caller 50:  
-Yes. Because it is still, it hasn't been totally proved.
+Because it is still, it hasn't been totally proved.
 
 [03:10:42] Art Bell:  
 Slightly controversial.

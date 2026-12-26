@@ -860,10 +860,10 @@ I must say I've only recently read through the chapter of her book that deals wi
 Well, you know what you are explaining here is very much like Gordon Michael Scallion has explained is going to occur, and he too has a map of the world that looks really, really different than the present map of the world.
 
 [01:44:24] John Hogue:  
-Yes, yes, I'm a lot of these maps. The whole myth of the map, if you will, myth of the
+Yes, yes, I'm- A lot of these maps. The whole myth of the map, if you will,
 
 [01:44:33] Art Bell:  
-Map.
+Myth- Myth of the map?
 
 [01:44:33] John Hogue:  
 Well, myth with the map. Yeah, is it all started back in the 1930s when Edgar Cayce began making some very interesting and very accurate Earth changes predictions for periods a few years in the future, few months, quite accurate, some of the finest ever done. And he also saw that the magnetic core of the Earth would shift in 1936, and that that would cause the reverberations of the world that would start some kind of physical shift of the crust around that magnetic core sometime oh after 1998. Now there were two waves of Earth changes that were supposed to happen and they were kind of put back into the public put into their consciousness in a book called We Are the Earthquake Generation which came out I think in the late '70s, early '80s by Jeffrey Goodman and reiterated a lot of what Cayce said would happen with the western half of the United States up to Nebraska sinking into the ocean.

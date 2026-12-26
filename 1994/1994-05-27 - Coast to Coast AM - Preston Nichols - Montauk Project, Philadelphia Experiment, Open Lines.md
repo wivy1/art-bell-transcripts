@@ -554,13 +554,13 @@ I'm not the only one that hears this. A lot of people have reported this.
 I understand. What do you think they are doing there?
 
 [00:30:17] Preston Nichols:  
-Some sort of something going into the electromagnetics of the planet itself. It's been suggested that the planet is tilting, and that's what they're trying on tilting on the axis, and that's what they're trying to prevent. Who knows? What they're doing is up to a lot of speculation and conjecture. All I can tell you is, if you go out there at the right time, you'll pick up a very slow pulse transmission between Again,
+Some sort of something going into the electromagnetics of the planet itself. It's been suggested that the planet is tilting, and that's what they're trying on tilting on the axis, and that's what they're trying to prevent. Who knows? What they're doing is up to a lot of speculation and conjecture. All I can tell you is, if you go out there at the right time, you'll pick up a very slow pulse transmission between 420 and 460 megahertz. Again,
 
 [00:30:47] Art Bell:  
-Oh, it's
+Oh.
 
 [00:30:47] Preston Nichols:  
-Still out there. I got recordings of it, and also you'll pick up a very complex data transmission at 173 megahertz, which is in the guard band of channel seven. That's why they can't watch channel seven. If you de-emphas these transmissions, it goes right to the old base.
+It's still out there. I got recordings of it, and also you'll pick up a very complex data transmission at 173 megahertz, which is in the guard band of channel seven. That's why they can't watch channel seven. If you DF these transmissions, it goes right to the old base.
 
 [00:31:10] Art Bell:  
 Well, isn't that something?
@@ -1029,16 +1029,16 @@ When you consider the basic equation of E is equal to mc squared.
 Yeah, we just heard that a minute ago.
 
 [00:52:17] Caller 1:  
-That's right. You have a tremendous amount of power that is available.
+That's right. You have a tremendous amount of power that is available. In, in-
 
 [00:52:23] Preston Nichols:  
-In in consider the power of one neutron, sir, accelerated to the speed of light.
+Consider the power of one neutron, sir, accelerated to the speed of light.
 
 [00:52:27] Caller 1:  
-That's right. And when you have that much, something like a
+That's right. And when you have that much power-
 
 [00:52:29] Preston Nichols:  
-Megawatt.
+Something like a megawatt.
 
 [00:52:31] Caller 1:  
 That's right, and when you have that much power, you can consider what one ounce of real matter versus one ounce of antimatter could do. And somewhere in our future, this is our new power source.
@@ -1295,13 +1295,13 @@ Yes, exactly. This is why I think if you're going to do age regression, you got 
 Through the DNA,
 
 [01:04:11] Preston Nichols:  
-Somehow change the differentiation to go back to the genome that you were replicating when you were like 20 years old. Let's say.
+You got to somehow change the differentiation to go back to the genome that you were replicating when you were like 20 years old. Let's say.
 
 [01:04:21] Art Bell:  
-Well, that
+Well, that would be a-
 
 [01:04:21] Preston Nichols:  
-Would be if the body would grow young.
+And of course the body would grow young.
 
 [01:04:23] Art Bell:  
 That would be a very delicate genetic manipulation, indeed, wouldn't it?

@@ -720,16 +720,22 @@ Robert D. Miles took a ride. In a moment, you're going to hear all about it. I'm
 Yes, she did. Or, or the energy field was not human, but the but her physical shape was very human and very very solid.
 
 [01:06:22] Art Bell:  
-And when you touched her, yeah. And when you touched her,
+And when you touched her?
+
+[01:06:22] Robert D. Miles:  
+And very real.
+
+[01:06:23] Art Bell:  
+Yeah. And when you touched her? She-
 
 [01:06:25] Robert D. Miles:  
-Felt like
+Felt like a-
 
 [01:06:27] Art Bell:  
-Felt like a
+Felt like-
 
 [01:06:27] Robert D. Miles:  
-Human.
+Felt like a human.
 
 [01:06:28] Art Bell:  
 It felt like skin.
@@ -1806,7 +1812,7 @@ And not only to build it, but during the process of building it, to communicate 
 The worst,
 
 [02:06:31] Robert D. Miles:  
-The worst, but they can also prepare for the better. I mean, what people out there have a feeling that there's more to being on this planet, art, And to being a part of something greater, there's like a resonant chord that reverberates when we're told truth, and when we're given hope, and we're given the opportunity to employ our skills and our worth to be to do something that's valuable. And throughout the world, people know that this is not the way it's supposed to be. There's got to be answers, not just problems. You know, we just can't continue as a civilization to rehash the same old problems over and over. There are answers, and the answers are out there.
+The worst, but they can also prepare for the better. I mean, what- People out there have a feeling that there's more to being on this planet, Art, and to being a part of something greater, there's like a resonant chord that reverberates when we're told truth, and when we're given hope, and we're given the opportunity to employ our skills and our worth to be to do something that's valuable. And throughout the world, people know that this is not the way it's supposed to be. There's got to be answers, not just problems. You know, we just can't continue as a civilization to rehash the same old problems over and over. There are answers, and the answers are out there.
 
 [02:07:26] Art Bell:  
 Well, maybe, Maybe you have not yet convinced me that you have the answers. You sort of like a politician, Robert, who I don't know has it's like you know the promises, a chicken in every basket, and it sounds so good. The world will get together and we'll all live together and make you know food that is grown in just the right way and eat right and do all the rest of this sort of stuff. But I don't know. I just don't know. We'll be back.
@@ -1857,10 +1863,22 @@ Got that. Can you explain? You say in here that your that our minds are implante
 I think that the brain itself, as a device, is complex enough and capable of having implants and blocks that don't necessarily have to be physical. That's not to say there aren't physical implants, because many of the alien species that are in contact with the planet are using technology and involving themselves in our society.
 
 [02:11:49] Art Bell:  
-Yes, but it is actually your position that no matter how the implants occur, this is done by this in quotes federation, right? So, so that not
+Yes, but it is actually your position that no matter how the implants occur, this is done by this in quotes federation, right? So-
+
+[02:11:58] Robert D. Miles:  
+Not-
+
+[02:11:59] Art Bell:  
+So that-
+
+[02:11:59] Robert D. Miles:  
+Not en-
+
+[02:11:59] Art Bell:  
+So that-
 
 [02:12:00] Robert D. Miles:  
-Entirely, Art.
+Not entirely, Art.
 
 [02:12:00] Art Bell:  
 So, well, wait. So that we will fight each other. In other words, we are programmed to have opposing goals. You say, and be as we are on Earth, so divided, so I don't know what the right word is, in opposition to each other in belief systems and all the rest of it. But that's the purpose of these implants.

@@ -1175,19 +1175,16 @@ Hi.
 How about getting back to your cat itself that you never invited it to your house? So it's either a squatter or a stowaway. So I think a good name might be Stowey.
 
 [01:18:09] Art Bell:  
-Stowey?
+Stowey? Yeah, that's not bad. I'll put that on my list.
 
-[01:18:10] Caller 19:  
-Yeah, that's
+[01:18:13] Caller 19:  
+Okay, y'all have a great day.
 
-[01:18:10] Art Bell:  
-Not bad. I'll put that on my list.
-
-[01:18:13] Art Bell:  
-Okay, I have a great day.
-
-[01:18:14] Caller 19:  
+[01:18:14] Art Bell:  
 Okay, take care.
+
+[01:18:15] Caller 19:  
+Bye.
 
 [01:18:15] Art Bell:  
 People trying to name that cat. I like Cusco or Comet. Comet is pretty good. This is the week of the comet. That's a big comet coming in. They say it could cover one quarter of the sky. Now, wouldn't that be a sight? Something to see in our lifetimes. Then, of course, you know, back further, and still coming this way, is the mighty Hale-Bopp. So it is the age or the day of the comet. First time caller line, you're on the air. Hi.
@@ -1618,19 +1615,31 @@ All right.
 Vernal.
 
 [01:46:27] Art Bell:  
-For my cat name.
+For my cat name?
 
 [01:46:28] Caller 27:  
 Vernal, and the other would be Hoagland.
 
 [01:46:32] Art Bell:  
-Hoagland. I
+Hoagland?
 
 [01:46:33] Caller 27:  
-Think they both have more character than Comet. Comet's apt and witty and fitting and all, but not as much character as.
+Mm-hmm.
+
+[01:46:36] Art Bell:  
+Hoagland.
+
+[01:46:36] Caller 27:  
+I think they both have more character than Comet. Comet's apt and witty and fitting and all, but not as much character as those.
 
 [01:46:49] Art Bell:  
-Well, okay. I'm kind of liking Comet, but but I'll take that under consideration.
+Well,
+
+[01:46:49] Caller 27:  
+Vernal and Hoagland.
+
+[01:46:50] Art Bell:  
+Okay. I'm kind of liking Comet, but but I'll take that under consideration.
 
 [01:46:56] Caller 27:  
 All right.
@@ -2735,19 +2744,25 @@ Which is not easy in the Willamette Valley with all the clouds we had. I was wai
 Well, it's going to be brighter over the next few days, and brighter and brighter, and then it's headed north. And we're going to be getting calls, I'm sure, from people saying, "This is it! It's coming!"
 
 [02:39:15] Caller 42:  
-It is, but maybe 9,000,000 miles away. It's coming our way.
+It is, but maybe 9,000,000 miles away.
+
+[02:39:17] Art Bell:  
+Yeah.
+
+[02:39:18] Caller 42:  
+It's coming our way.
 
 [02:39:19] Art Bell:  
 Did you hear the guy who called a little while ago and say, "I saw it change course"?
 
 [02:39:22] Caller 42:  
-Oh yeah, he's been
+Oh yeah, he's been watching too many cartoons, huh?
 
-[02:39:23] Art Bell:  
-Watching too many cartoons, huh?
+[02:39:26] Art Bell:  
+I hope so.
 
-[02:39:24] Caller 42:  
-I hope so. Okay, thanks.
+[02:39:26] Caller 42:  
+Okay, thanks, Art.
 
 [02:39:27] Art Bell:  
 Thank you very much for the call. And east of the Rockies, you're on the air. Good morning.
