@@ -1277,7 +1277,7 @@ And so, if ghosts have the ability to manipulate electrostatic charges, they cou
 Oh, it's a real beaut. Joshua, hold on, we're at the bottom of the hour. My guest is Joshua P. Warren, a paranormal investigator. I'm Art Bell. This is Coast to Coast AM.
 
 [01:39:18] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:39:54] Art Bell:  
 It certainly is. And when something is close to you, when an entity is in the area, it's like something is in the air, and you definitely can feel it. Have you ever felt that? Your hair standing on end, a sudden cold rush near you. A lot of people have, and a lot of people have felt and seen a lot more than that. Anyway, Joshua is an investigator into this whole sort of thing, and has been all his life. We'll get right back to him. As long as we're on the subject of electromagnetics, I can't let this one go. Joshua, are you familiar with what an MRI is?
@@ -1775,7 +1775,7 @@ How much chance do you think there really is that we will be contacted?
 There are something like four billion stars in our galaxy alone. There are billions of other galaxies. Each of those stars are potential suns just like ours. And that means that if one out of every million of those stars has planets around it-
 
 [02:18:46] Ross Mitchell (recording):  
-Dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:19:18] Art Bell:  
 It is indeed the proud Premiere Networks. Hi everybody, we're talking about things paranormal with somebody who investigates exactly that, Joshua P. Warren. I'm Art Bell, and if you'll stay right there, we'll continue with your call.

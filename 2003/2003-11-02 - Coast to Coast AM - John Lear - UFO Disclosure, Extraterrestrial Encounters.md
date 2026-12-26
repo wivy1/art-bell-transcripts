@@ -125,7 +125,7 @@ Just hit a building, John. Hold on, we're at the bottom of the hour. We'll be ri
 The After Dark newsletter is $39.95. Subscribe now and get your free CD of Art Bell and Malachi Martin. Call now 1-888-727-5505.
 
 [00:22:56] Ross Mitchell (recording):  
-Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:23:31] Art Bell:  
 Radio worth staying awake for. Here's something I've wanted to ask you, John, for a long time. Phil Klass is a, I guess a skeptic would be a kind word. He's perhaps more than a skeptic, and I talked to somebody who claimed they heard a quote from you saying that in a conversation with let me redo this line here in a conversation with someone you were quoted as saying that Phil Klass does what he does out of patriotism. Did Phil Klass ever say that to you?
@@ -299,7 +299,7 @@ They didn't want anymore, so publicity. So the next morning, Bob gets a call fro
 All right, hold it right there, John. A good evening, everybody. You're listening to a very rare interview, indeed. My guest is John Lear, son of Bill Lear, inventor of the Learjet, and a man who knows an awful lot about what's going on inside. Actually, so much inside information that I doubt we'll hear it all tonight. But we'll see how much we can get to from the high desert. This is Coast to Coast AM.
 
 [00:43:58] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:32] Art Bell:  
 My guest is the now 60-year-old. I'm 58 now, and he's 60. 60-year-old retired airline pilot, commercial airline pilot, John Lear. He'll be right back. It's been so long since I interviewed John that the last time we did it, we almost didn't have commercials. Okay, John, we kind of left off where Bob essentially said he didn't think he'd go back to work there.
@@ -503,7 +503,7 @@ Yeah, got it. All right, stay put. It's the bottom of the hour from the High Des
 Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over.
 
 [01:05:26] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:06:04] Art Bell:  
 It's a ride, all right, isn't it? I guess I'm about to go to a briefing. Wasn't expecting this, but it should be interesting. I've been set up before, but it never hurts to listen, right? We'll be right back with the briefing. You know, it's kind of interesting. Over the years of doing this program, so many years now, I've often wondered why I've been allowed to do it at all. So, okay, let's say the government chose me. They were going to use me as an outlet to release this information. Let's just say they did that, and they took me to a briefing. Then what, John?
@@ -806,7 +806,7 @@ Absolutely.
 All right, hold on, John. We're at the bottom of the hour. My guest is John Lear, and this is some pretty rough stuff tonight. But then again, that's what we do here, Coast to Coast AM. Good morning.
 
 [01:47:36] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:11] Art Bell:  
 John Lear is here, and he'll be right back. Never fear, you will get an opportunity in the final hour tonight to speak with John Lear. Apala in Kansas City, Missouri writes, "Hey Art, John's hypothetical briefing was a trial balloon of the real briefing. Your answer should be yes. It's about time we all face the truth together. People will still believe in an overall God as the creator of the universe. Religions will adapt." What do you think about that, John? Religions will adapt.
@@ -998,7 +998,7 @@ Well, I saw a picture the other day on the internet of the bomb in Indonesia and
 Fascinating. All right, John, hold on. We're headed toward the top of the hour, and I am going to open the phone lines, and we're going to get your reaction and your questions and your comments about all of this, and it should be indeed interesting after such an incredible briefing, and to see how all of you out there are assimilating this information from the high desert. I'm Art Bell.
 
 [02:09:21] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell
 
 [02:09:56] Art Bell:  
 And a very unusual opportunity for you to ask John Lear a question. A very rare opportunity. Those are the phone numbers. In a moment, we'll begin.
@@ -1010,7 +1010,7 @@ Listen, you know, I understand. It seems incredibly counterintuitive that somebo
 Yeah, it'd be interesting.
 
 [02:11:21] Art Bell:  
-First time caller line. You're on the air with John Lear.
+First-time caller line. You're on the air with John Lear.
 
 [02:11:25] Caller 1 (Dan):  
 Hello. Hello.
@@ -1208,7 +1208,7 @@ Yes,
 That's my answer as far as a book. I've tickled the dragon enough.
 
 [02:18:27] Art Bell:  
-Okay, first time caller line. You're on the air with John Lear. Good morning. Hello.
+Okay, first-time caller line. You're on the air with John Lear. Good morning. Hello.
 
 [02:18:33] Caller 5:  
 Yes. Hello, Art.
@@ -1364,7 +1364,7 @@ There really wouldn't be any upside to it. As it was, John, my ant farms frequen
 Can't believe what you're hearing. Listen to it again. When you sign up for Streamlink at `www.coasttocoastam.com`, it's only 15 cents a day.
 
 [02:30:48] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:31:25] Art Bell:  
 Well, you wanted an interview with John Lear, and I'd say tonight you definitely got your money's worth. It's not quite over yet. One more segment to go. Coming back in a moment, John Lear. Already, I'm getting hundreds of Fast Blasts requesting written copies of what John Lear said. John Lear's briefing. People are trying to figure out how to get to it on Streamlink, and they're going to dissect every single word of that briefing. And Lexi in Seattle, Washington says, "Hey, Art, come on. Ants don't ponder the big question. Humans need do need to know the truth collectively, so that they can work on improving their situation. If we've been deceived, we need to know in order to find a solution or a way out. Don't deny us that." Well, I think John's just saying that he knows what he knows, which he laid out for you, and he's at terms with it. And at 60 years old, he's just decided he's going to enjoy life, and there is that, isn't there, John?
@@ -1421,13 +1421,13 @@ Yeah, it's been a long. It's been a long road. Thank you very much. I guess some
 Well, thank you very much for those kind comments. I can't believe it. I thought all I was going to get was flak tonight.
 
 [02:34:32] Art Bell:  
-No, no, you never know on these lines. You really, honestly, never know, John. First time caller line. You're on the air with John Lear.
+No, no, you never know on these lines. You really, honestly, never know, John. First-time caller line. You're on the air with John Lear.
 
 [02:34:39] Caller 10 (Ronnie):  
 Hi.
 
 [02:34:40] Caller 10 (Ronnie):  
-Yes. Hello. Is this the first time caller line?
+Yes. Hello. Is this the first-time caller line?
 
 [02:34:41] Art Bell:  
 It is. Yes.
@@ -1592,7 +1592,7 @@ You're very welcome. I would assume the answer, John, would remain the same.
 Yeah, I don't remember. I don't think that had to do with 9/11.
 
 [02:41:03] Art Bell:  
-Okay. First time caller line, you're on the air. Hello. Hello.
+Okay. First-time caller line, you're on the air. Hello. Hello.
 
 [02:41:10] Caller 14 (Nancy):  
 Hello.

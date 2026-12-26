@@ -789,7 +789,7 @@ Dark Matter News. I'm Leo Ashcraft. Over 700 people were declared dead last week
 If you and yours have always dreamed of owning a creepy haunted chateau where Elton John, David Bowie, Fleetwood Mac, and other legends have recorded music, the Château d'Hérouville earned its nickname when Elton John first used the French country mansion to record a series of hits, starting with the 1972's Honky Château, followed by Don't Shoot Me, I'm the Only Piano Player, and Goodbye Yellow Brick Road. Other musicians who have recorded there: Marvin Gaye, Jethro Tull, Cat Stevens, The Bee Gees, and The Grateful Dead. Rumor has it that it's occupied with a ghost of the 19th century Polish composer and virtuoso pianist Frédéric Chopin. He is said to have lived there with his mistress, French author George Sand. If you're interested in making an offer for the chateau, and you drive a hard enough bargain, maybe they'll toss in the ghost of Elvis to sweeten the deal for you. As you may have heard, Art Bell is back on satellite radio. Now, this isn't a satellite that you can pick up yourself. This is a distribution system specifically for the radio stations, and for those stations, it's as simple as a flick of a switch, and Art is on the air. Give them a call and say, "Put Midnight in the Desert on my station." Are you tired of usual creepy lines of headstones in your local graveyard? How about an entire forest grown from dead people to tickle your Franken fetish? Capsula Mundi is an Italian company who has designed an egg-shaped capsule for human burials. The deceased can fit into the biodegradable egg by being placed into the fetal position. The capsule is planted like a seed in the soil, and the tree of your choice will be planted above it, which can be tended to by your surviving loved ones. Capsula Mundi is produced with 100% biodegradable materials, including starch taken from seasonal plants such as potatoes and corn, it will allow the body to naturally decompose into nutrients that will make trees and other organisms grow with ease. So instead of a standard lot containing row upon row of crosses or tombstones, this new type of burial could create sacred forests of the future, and also may bring an entirely new meaning to the term "tree hugger." What do you think about being buried in an egg-like capsule? Is it a step forward, or maybe a step backwards for humans? I'm Leo Ashcraft for Dark Matter News.
 
 [02:11:03] Art Bell:  
-Welcome back, everybody. Nick Redfern is here, and we're talking about MIBs, Men in Black. A lot of what he said resonates back to what Dr. Jacobs said the other night. It really is kind of eerie. Frankly, I want to do something just for fun. I have more phone lines than you even know I have. For example, I think I'm going to open up a first time caller line right now, just for fun. Here it is. You ready? If you're a first time caller to the show, call me at area code 775-285-5800. Pretty cool, huh? Didn't even know I had it. Once again, first time callers only at area code 775-285-5800. The reason I'm doing that is because number one, you didn't know I had another line, which I do, and number two, I found that it's really kind of nice to give people who have never called the show a way to do so. And while generally having one public line is, you know, just fine because they roll over. So I have many, many lines at that one number. It's very difficult for a first time caller to get through. So there's a number you've got it, and you might write it down. So if one day you decide to be a first time caller, you can be area code 775-285-5800.
+Welcome back, everybody. Nick Redfern is here, and we're talking about MIBs, Men in Black. A lot of what he said resonates back to what Dr. Jacobs said the other night. It really is kind of eerie. Frankly, I want to do something just for fun. I have more phone lines than you even know I have. For example, I think I'm going to open up a first-time caller line right now, just for fun. Here it is. You ready? If you're a first-time caller to the show, call me at area code 775-285-5800. Pretty cool, huh? Didn't even know I had it. Once again, first-time callers only at area code 775-285-5800. The reason I'm doing that is because number one, you didn't know I had another line, which I do, and number two, I found that it's really kind of nice to give people who have never called the show a way to do so. And while generally having one public line is, you know, just fine because they roll over. So I have many, many lines at that one number. It's very difficult for a first-time caller to get through. So there's a number you've got it, and you might write it down. So if one day you decide to be a first-time caller, you can be area code 775-285-5800.
 
 [02:12:37] Art Bell:  
 Nick, welcome back.
@@ -798,7 +798,7 @@ Nick, welcome back.
 Thanks, Art.
 
 [02:12:40] Art Bell:  
-We already have an apparent first time caller. First time caller line, you're on the air. Hello.
+We already have an apparent first-time caller. First time caller line, you're on the air. Hello.
 
 [02:12:45] Caller 12:  
 This is weird tonight, mate.
@@ -846,7 +846,7 @@ Okay, all right, I understand. I'm just telling you that people do.
 Oh no, no, no, I understand that. I mean, I understand people's concerns. That you know, I always try and get people to speak on the record, and I think that's an important thing. I think sometimes the problem we have with the men in black mystery is people are so frightened by these experiences that that can make them reluctant to speak out publicly, and I do totally understand that. But I always try, you know, where possible to encourage people to go public if they want, and if they don't, obviously, you know, I don't push them. That's you know, I'm not in the business of forcing people at all.
 
 [02:15:16] Art Bell:  
-Understood. All right, all right. Understood. Look, first time caller line again. You're on the air with Nick Redfern. Hi.
+Understood. All right, all right. Understood. Look, first-time caller line again. You're on the air with Nick Redfern. Hi.
 
 [02:15:24] Caller 13:  
 Hello, Art.
@@ -906,7 +906,7 @@ Yes, I'm good. Thank you.
 Right, you're very welcome.
 
 [02:17:57] Art Bell:  
-Again to the first time caller line. This time Anchorage, Alaska. I think. Hello.
+Again to the first-time caller line. This time Anchorage, Alaska. I think. Hello.
 
 [02:18:02] Caller 15:  
 It is. Is this Art Bell?
@@ -930,7 +930,7 @@ Really.
 The magnitude of sophisticated technology beyond most people's comprehension that I saw at that time, and what truly fascinates me is how we can see these observations that seem to be increasing every day around the world, and yet not have the discussion with our government. I am staggered by the sense of denial and disconnection, and perhaps you can. And by the way, one more thing, I might not get off here. You need to contact Andrea Rossi. We think he may have discovered some low energy nuclear reaction that's going to breach sometime around March of this coming year. But look, I'll get off here. This is my phone. Art, I've been listening to you for God, I don't know how long. Thank you so much for what you've done. So
 
 [02:19:08] Art Bell:  
-Ah, you're very welcome, and take care. Gee, looks like the first time caller line may be working out. That's amazing. All right, let's go to Skype and Flippy.
+Ah, you're very welcome, and take care. Gee, looks like the first-time caller line may be working out. That's amazing. All right, let's go to Skype and Flippy.
 
 [02:19:22] Caller 16 (Flippy):  
 Hi.

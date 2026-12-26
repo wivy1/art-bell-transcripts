@@ -21,7 +21,7 @@ So, in other words, this top Russian scientist feels that our own sun, not green
 
 Went to the grocery after the show last night, we actually went to the grocery store. Now that's something Airyn is not used to, and most people, I suppose, are not. But here in Nevada, most grocery stores and restaurants remain open 24 hours a day. So at three o'clock in the morning, we went shopping, and we looked for some things you might expect to be on the shelves, and they were not. We were told by the grocer that it was because of the massive crop failures in California. So there you have it.
 
-By the way, the webcam photo remains my three furry ones. My little Filipino adoptee has got a cold. Now I guess cats catch colds like anybody else, but she is sneezing. So I suppose cats like human beings getting on an airplane and having to fly from one side of the world to the other. And they really made a trip going through Europe, then all the way across. Actually, I suppose they came over the pole to get to L.A. Anyway, however they got here from Europe, and then the far Pacific, Southeast Asia. It's a long trip. And I generally get colds, no exception this time. I have one. I'm working on one right now, but she has been sneezing. So I suppose if it keeps up, off to the vet, with her we will go. All right, let us begin seeing what awaits in the night. One never knows. First time caller line, James in Kansas. You're on the air.
+By the way, the webcam photo remains my three furry ones. My little Filipino adoptee has got a cold. Now I guess cats catch colds like anybody else, but she is sneezing. So I suppose cats like human beings getting on an airplane and having to fly from one side of the world to the other. And they really made a trip going through Europe, then all the way across. Actually, I suppose they came over the pole to get to L.A. Anyway, however they got here from Europe, and then the far Pacific, Southeast Asia. It's a long trip. And I generally get colds, no exception this time. I have one. I'm working on one right now, but she has been sneezing. So I suppose if it keeps up, off to the vet, with her we will go. All right, let us begin seeing what awaits in the night. One never knows. First-time caller line, James in Kansas. You're on the air.
 
 [00:14:30] Caller 1 (James):  
 Hey, Art, how you doing?
@@ -1112,7 +1112,7 @@ Struck? And so we have those types of things in place, and there's other counter
 But here's the point: I had a couple people over the years. One is now a minister. He was a former professor at Northern Kentucky University, and I imagine most people have not heard his name. His name is Howard Storm. Very interesting last name, and I point that out in my book. But he was shown that one of the things that would happen to us if we get into a crisis militarily, I believe would be that the power grids would go down. He did not say the satellites would be taken out. He said the power grids would begin to fail in the United States, and due to weather and those kind of crises, we would not be able to feed ourselves. That was one person. Another person was Ned Dougherty. I don't know if anyone has heard of him, but Ned's in my book as well, and I share his insights. Which he was shown that a tsunami would eventually come to the East Coast of the United States, and because of that, the damage would be so severe to our military port communities that we would seriously be degraded in terms of military response should we need to. And his concern, I can tell you, was China.
 
 [02:24:43] Art Bell:  
-Okay. All right. First time caller line, Steve in New Jersey. You're on with John.
+Okay. All right. First-time caller line, Steve in New Jersey. You're on with John.
 
 [02:24:49] Caller 17 (Steve):  
 Hello, gentlemen.
@@ -1229,7 +1229,7 @@ Okay,
 Will know more about that than I do. Yes, I'm aware of it, but I don't know anything more than that.
 
 [02:31:49] Art Bell:  
-Well, I'm also aware of it, but I'm not necessarily aware of what the specific danger associated with it is. So I'll leave it at that. First time caller line, Bob in Seattle. You're on with John.
+Well, I'm also aware of it, but I'm not necessarily aware of what the specific danger associated with it is. So I'll leave it at that. First-time caller line, Bob in Seattle. You're on with John.
 
 [02:32:01] Caller 22 (Bob):  
 Yes, John. I just was interested in the fact that the Chinese the rocket that took out the satellites were the low orbit satellites, right at 500 would be the military and the GPS.

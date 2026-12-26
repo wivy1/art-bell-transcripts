@@ -1112,7 +1112,7 @@ We've read about those in the newspaper.
 They give us all a bad name.
 
 [00:34:14] Art Bell:  
-There's always a few bad apples. I guess even with vampirism, huh? All right. Well, it's interesting to see what the reaction of the audience is like. The first time caller line, you're on the air. Hello.
+There's always a few bad apples. I guess even with vampirism, huh? All right. Well, it's interesting to see what the reaction of the audience is like. The first-time caller line, you're on the air. Hello.
 
 [00:34:29] Caller 6 (Jason):  
 Yeah, I'm a friends with Morgan, the vampire.
@@ -1285,7 +1285,7 @@ We're very careful, and we screen our donors so to make sure that that is not a 
 They practice safe vampirism. He wants that known. All right.
 
 [00:38:16] Art Bell:  
-All right, there you are. First time caller line. You are on the air with Morgan.
+All right, there you are. First-time caller line. You are on the air with Morgan.
 
 [00:38:20] Caller 9:  
 Hey, Art. How you doing?
@@ -2674,7 +2674,7 @@ Do you think, William? Just sort of a do you think kind of question. Do you thin
 Yes, I think it's just a matter of time. It's I think it's coming. Now it's it may take another 20, 30 years, but I really believe that will happen.
 
 [02:15:28] Art Bell:  
-All right, let's get into the phone lines. I'm telling you, they're really humming. Here we go. First time caller line. You're on the air with William Buhlman. Hi.
+All right, let's get into the phone lines. I'm telling you, they're really humming. Here we go. First-time caller line. You're on the air with William Buhlman. Hi.
 
 [02:15:36] Caller 10 (Scott):  
 Hello.

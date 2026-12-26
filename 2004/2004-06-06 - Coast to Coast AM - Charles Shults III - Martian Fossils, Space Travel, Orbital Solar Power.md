@@ -176,7 +176,7 @@ Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`, just 
 Right, everybody, listen very carefully. We're about to give you the phone numbers. They're a little different on the weekend, and here they are.
 
 [00:22:38] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:21] Art Bell:  
 In fact, those are the numbers. And at the top of the hour, Sir Charles Shults III will be here. What a guest he is! Just wait. In between, though, if you've got anything you want to talk about, unscreened, probably somewhat unsafe, and certainly surprising, open lines are directly ahead. All right, back to the gentleman who was on hold. West of the Rockies, we're talking about the Iraq War, and weapons of mass destruction, right?
@@ -227,7 +227,7 @@ All right.
 Well, anyway, there are weapons of mass destruction, and pray for their troops.
 
 [00:24:55] Art Bell:  
-All right, thank you very much. Well, maybe there are, but as of yet, they we haven't located them. And well, I'll tell you, we have interrogated probably at great length and with great care an awful lot of the very highest officials in Iraq. And you would think that we would know by now where they were if it could be known. First time caller line, you are on the air. Hello.
+All right, thank you very much. Well, maybe there are, but as of yet, they we haven't located them. And well, I'll tell you, we have interrogated probably at great length and with great care an awful lot of the very highest officials in Iraq. And you would think that we would know by now where they were if it could be known. First-time caller line, you are on the air. Hello.
 
 [00:25:25] Caller 3 (Mike):  
 Good evening, Art Bell.
@@ -500,7 +500,7 @@ Okay, I want to run this by you and see if you've heard any information. This ge
 Well, no, not directly regarding a specific plan, but I certainly have heard that there are missing nuclear weapons, and I do not have a security clearance in that area, and I don't know the truth of that. But the rumor, of course, is that there are missing nuclear weapons from the one-time Soviet arsenal, and that they could be in the hands of Al Qaeda. Certainly, they could be. You absolutely cannot rule that out, that one of our cities, or even many of our cities, could come under some sort of nuclear attack, I guess, is just a fact of modern day life, and in a lot of ways, it makes the use of a nuclear weapon by somebody in anger a much more likely, much more likely than it ever was during the Great Cold War. That our beloved President Reagan definitely ended. That wall was torn down, but it had a few aftereffects. When that wall came down, a few things came leaking through that should not have, and so we're going to have to remain ever vigilant, because believe it, there are people out there who want nothing other than for us to be dead. Coming up in a moment, Sir Charles Shults III. You're listening to Coast to Coast AM.
 
 [00:43:59] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:39] Art Bell:  
 It is, and good day to you all. Coming up now, Sir Charles Shults III. He worked at Martin Marietta Aerospace for 10 years on weapons systems and computer based automated test equipment. He wrote, get this, the nuclear EMP test software for the Pershing II missile system, worked on the Patriot, the Copperhead tank killer, and advanced attack helicopter systems. Charles has performed research under grant on nuclear fusion. He was knighted, and received a long-term grant for his present research in robotics and artificial intelligence. He has written many technical publications and magazine articles on space, astronomy, the atmosphere, and space resource development. In addition, Charles has also appeared on several TV and radio programs, and his big consuming interest right now is Mars. He is a remarkable man, and of course we're going to talk about Mars. But there are many other questions that I have, as I did last time for Sir Charles. He's just a remarkable interview, and if you'll just stay right there, it's coming right up.
@@ -755,7 +755,7 @@ And if we were to convert that from sunlight into electricity, and we got let's 
 All right. Now hold it right there, and we're going to come right back to this. This is so fascinating. As he points out, if you've been to the gas station lately, well, you know the importance of what we're discussing right now. Why not collect it in space and send it back to Earth from the high desert in the middle of the night? I'm Art Bell.
 
 [01:05:28] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
 
 [01:06:09] Art Bell:  
 And Sir Charles Shults III, and we're discussing right now the concept of collecting energy in space and then beaming it back to Earth as a viable, profitable, even important thing to do in this current day and age. And when you think about it, it a lot of times it seems like the government wants to keep the realm of space all to itself, doesn't Let's think about it for a second. Why are we in Iraq? Well, yeah, all right. Weapons of mass destruction, but oil, right? It's really it's oil. In your in a lot of your hearts, you know it's oil. I know it's oil. We all know it's oil. Been to the gas station lately? Right. It's oil. We fight wars. We send out our young people to die in wars because of oil. Now we don't talk about it as the reason, but we all know it's the reason. I mean, it's like the biggest thing the world is facing right now is the energy problem. And so, Sir Charles, if it would be a profitable venture and it would be so friendly to the Earth, and it's something we actually have the technological capability to do right now. And I'm talking about the power plants in space. Then why the heck aren't we doing it?
@@ -935,7 +935,7 @@ Absolutely.
 Hold it right there. I'm Art Bell.
 
 [01:26:14] Ross Mitchell (recording):  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:35] Art Bell:  
 My guest is Sir Charles Shults III. He's got a lot of news coming up for you in a moment on Mars. He decided, after all of this interesting work he's done in his life, to look to Mars. That in itself is a pretty good question. Why he made that strange, seemingly strange turn? We'll ask that in a moment. By the way, Sir Charles does have a website, right?
@@ -1192,7 +1192,7 @@ Well, it wouldn't be just like they're going to open it up and breathe the stuff
 I've got that. All right, Sir Charles, stay right there. I'm just curious why that level of fear to only examine it on the moon or on Mars itself, but not to dare bring it back to Earth. That must mean that you know the possible risks are huge. We'll be right back.
 
 [01:48:55] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:36] Art Bell:  
 It is indeed. Hi, everybody. Sir Charles Shults III is here. We're talking about Mars right now. I'm not a real trilobite kind of guy, but the other fossils, I must tell you, take a tour up to `coasttocoastam.com`. Do yourself a favor, and then go through some of the close-up pictures of fossils that Sir Charles has found on Mars. I mean, clearly, clearly, this is life. It's definitely life, and so it is exciting. If you want to take that little journey up to the website and just take a look for yourself, I really recommend it. I know a lot of people don't do that, but if you're wondering about life on Mars, you can answer the, you know, the question yourself. It's there on his website. It's a huge question, and I really do believe that it's answered by what you'll see. If you want to take that journey, go ahead. Otherwise, I'm again curious about this huge risk, so big that Sir Charles would have us unveil whatever it is on Mars or the Moon, but not dare to let it get to Earth. Not dare.
@@ -1446,7 +1446,7 @@ Realistically, I do expect to hear something by the time the Aldridge Commission
 Uh-huh. Okay, hold it right there. We're going to come back and take calls from all of you. Questions in any of the categories, any of the things we've discussed this night with Sir Charles Shults. I'm Art Bell.
 
 [02:10:39] Ross Mitchell (recording):  
-Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:21] Art Bell:  
 It is. We're about to go to the phone with Sir Charles Shults, and he's a brilliant fellow. Those are the phone numbers. If you have questions about any of his areas of interest, you know, artificial intelligence, robotics, life on Mars, maybe even weapon systems. Hell, you can ask. You never know. He probably won't give you the answer, but you can ask. He's worked in all of these areas, space travel, any of these areas. So if you have questions in any of them, pick up the phone and join us. And with that, we'll be right back.
@@ -1464,7 +1464,7 @@ This is that portion of the show where we begin, you know, to turn to the audien
 I've probably got enough material for four or five more shows. I haven't even scratched the surface yet.
 
 [02:12:34] Art Bell:  
-Yeah, I bet. Well, believe it or not, this will help. Watch. First time caller line, you're on the air with Sir Charles. Hi.
+Yeah, I bet. Well, believe it or not, this will help. Watch. First-time caller line, you're on the air with Sir Charles. Hi.
 
 [02:12:42] Caller 9 (Kerry):  
 Hi, Art. Hi, Sir Charles.
@@ -1674,7 +1674,7 @@ Well, for a man who's just found life on another planet, you ought to be somewha
 Well, that's a very good point, and I must concede that. However, I don't have enough information at this point to say one way or the other. I do know it's possible, and I'm not going to discount it.
 
 [02:25:35] Art Bell:  
-Okay. First time caller line, you are on the air with Sir Charles.
+Okay. First-time caller line, you are on the air with Sir Charles.
 
 [02:25:39] Caller 13:  
 Hi. My question has to do with Rh negative blood.
@@ -1761,7 +1761,7 @@ With our first collectors, we'll probably go for between one to five billion wat
 Got it. All right, hold it right there, Sir Charles. Eventually, replace it all with that technology. Think about it.
 
 [02:32:06] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:47] Art Bell:  
 That would be the dimension of it all, indeed. Sir Charles Shults III is my guest. He's a very bright man. Areas of artificial intelligence, weapons systems, space, space travel, Mars. Questions in those categories, if you please, and we'll continue in a moment. If you would simply like to satisfy yourself, and it's a very non-trivial question, that there is in fact life on Mars, that there is life on Mars, then I would say a review of the material contained in the websites that we have linked right now on the site to Sir Charles' websites will do the trick for you. So it's really worth the effort to get out of bed, trudge over to the computer, go to `coasttocoastam.com`, and sort of make your way through some of the exhibited fossils. And I think you'll decide very quickly. Wow, that is life, Sir Charles. Joel in Alberta, Canada, asks the following: I've looked at your guest's pictures on his website, and something that's bothering me about his geyser images, there's no scale there. For all we know, they could be microscopic features. How do you answer that?
@@ -1782,7 +1782,7 @@ All right, I think that would be a great assistance to those making their way th
 I'll do that right away.
 
 [02:34:47] Art Bell:  
-Okay, good. First time caller line, you're on the air with Sir Charles. Hi. Hello.
+Okay, good. First-time caller line, you're on the air with Sir Charles. Hi. Hello.
 
 [02:34:53] Caller 15:  
 Hello.
@@ -1962,7 +1962,7 @@ That sounds like such a good idea.
 It's a wonderful idea, and I'm wondering why it's not being done. And personally, I would love to work on a project such as that because I've got a lot of ideas about how to do it. Way we could take it.
 
 [02:45:08] Art Bell:  
-First time caller line, you're on the air with Sir Charles. Hello.
+First-time caller line, you're on the air with Sir Charles. Hello.
 
 [02:45:11] Caller 19:  
 Yes, hello. I have a very strange kind of question, but I'm going to ask it anyway. And that question is, outside of atmospheric or environmental destruction, do we have the technology to so destabilize our planet as to lead to its destruction? And I guess I'm saying by somehow affecting its orbit, tearing it apart, making it blow up. I've had this debate ongoing.

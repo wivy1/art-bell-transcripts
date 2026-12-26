@@ -175,7 +175,7 @@ Well, let's see. There's got to be a way on the computer, that's for sure. Look 
 Okay, thank you very much.
 
 [00:16:48] Art Bell:  
-You're very welcome, and good luck. Google, boy, I depend overly. Depend on Google. I wonder how many of you are like that. Virtually anything you want answered, anywhere you want to go, anything you want to find is all available on Google. First time caller line, you're on the air.
+You're very welcome, and good luck. Google, boy, I depend overly. Depend on Google. I wonder how many of you are like that. Virtually anything you want answered, anywhere you want to go, anything you want to find is all available on Google. First-time caller line, you're on the air.
 
 [00:17:04] Caller 5 (Gringo):  
 Hi, Art. This is Gringo from New York City.
@@ -279,7 +279,7 @@ That would make sense. In other words, for deep divers, that sort of thing, righ
 Yes, sir. Yes, sir. The pressure of oxygen in solution can be higher than it can be in air. At least that's my understanding of the way perfluorocarbon ventilation works.
 
 [00:23:46] Art Bell:  
-All right. Well, that makes absolute sense to me. And the Navy, I'm sure, would look at something of that sort. I suppose you could make very, very, very deep dives. There was a movie in which that was used, and it will come to me which movie it was. It was about a very deep diving platform, and then an alien. And why can't I think of the name of that movie? Really, a good movie too. Right on the tip of my tongue. First time caller line. You're on the air.
+All right. Well, that makes absolute sense to me. And the Navy, I'm sure, would look at something of that sort. I suppose you could make very, very, very deep dives. There was a movie in which that was used, and it will come to me which movie it was. It was about a very deep diving platform, and then an alien. And why can't I think of the name of that movie? Really, a good movie too. Right on the tip of my tongue. First-time caller line. You're on the air.
 
 [00:24:18] Caller 8:  
 Hello.
@@ -540,7 +540,7 @@ Well, this is sounding like some hot new street thing, an awful lot of people se
 I think it's something that's been around for a long time, and people are just picking up on. And as far as the Middle East, fat boys for Baghdad and Tehran. See you later.
 
 [00:34:57] Art Bell:  
-All right, take care. Yeah, that's three callers now on that in just what 30 minutes or so. So something's going on there. Never had heard of this drug previously. First time caller line. You're on the air.
+All right, take care. Yeah, that's three callers now on that in just what 30 minutes or so. So something's going on there. Never had heard of this drug previously. First-time caller line. You're on the air.
 
 [00:35:09] Caller 14 (Rich):  
 Yeah, Rich from Arizona.

@@ -207,7 +207,7 @@ Yes.
 I'm listening on the phone. I didn't hear you. This is Eric from Clemmons, North Carolina.
 
 [00:19:35] Art Bell:  
-Are you a first time caller? I would take it.
+Are you a first-time caller? I would take it.
 
 [00:19:37] Caller 3 (Eric):  
 Yes, sir. I am. I've been listening to you since way back when we both didn't have any gray hair. I want to thank you for getting me through many night shifts in hospital laboratories across the country.
@@ -324,7 +324,7 @@ Dark Matter Network News. This is Amy Martin. The Obama administration has rejec
 Who sings with that much enthusiasm? Boy, is that something, that song.
 
 [00:27:21] Art Bell:  
-Welcome, everybody. It's open lines. Anything goes. Anything you want to talk about is fair game. National number 952-225-5278. The other numbers of interest: Past Lives line at area code 575-208-7787. That's 575-208-7787. I have to have Ross do this. First time callers at area code 775-285-5800. That's 775-285-5800.
+Welcome, everybody. It's open lines. Anything goes. Anything you want to talk about is fair game. National number 952-225-5278. The other numbers of interest: Past Lives line at area code 575-208-7787. That's 575-208-7787. I have to have Ross do this. First-time callers at area code 775-285-5800. That's 775-285-5800.
 
 [00:27:53] Art Bell:  
 And the young lady who was on the air with me prior to the break is now back. Where were we?
@@ -759,7 +759,7 @@ Okay, real quick, because we're at a break. What's the name?
 Death in the Pines by Thom Hartmann.
 
 [00:46:17] Art Bell:  
-On Fridays, I get to play around a little more with bumper music, and I do. I play a little everything, actually. Fridays are open lines, and that's exactly what we're in the middle of right now. So, if you are just joining us, here's the deal: anything goes. All right, we've got a national line of area code 952-225-5278. You can call that one. You can call the oh, we do have a special past lives line. That'd be area code 575-208-7787, 575-208-7787, and first time callers to the program, area code 775-285-5800, and the talk. No, I'm not going to do it again. Everybody just cringed, right? Hello there, you're on the air from well, on our special line, actually. Hello.
+On Fridays, I get to play around a little more with bumper music, and I do. I play a little everything, actually. Fridays are open lines, and that's exactly what we're in the middle of right now. So, if you are just joining us, here's the deal: anything goes. All right, we've got a national line of area code 952-225-5278. You can call that one. You can call the oh, we do have a special past lives line. That'd be area code 575-208-7787, 575-208-7787, and first-time callers to the program, area code 775-285-5800, and the talk. No, I'm not going to do it again. Everybody just cringed, right? Hello there, you're on the air from well, on our special line, actually. Hello.
 
 [00:47:24] Caller 11:  
 Yes, Me?
@@ -1813,7 +1813,7 @@ Hello.
 Hello.
 
 [01:36:12] Caller 25:  
-Hi, Art. First time caller. Been listening to you for years. I'm a retired airline pilot. I'm your age. I'm 71 years old.
+Hi, Art. First-time caller. Been listening to you for years. I'm a retired airline pilot. I'm your age. I'm 71 years old.
 
 [01:36:22] Art Bell:  
 I'm 70.
@@ -2287,7 +2287,7 @@ I haven't made up my mind yet. I guess you know when the moment comes, I will ch
 All righty, sir. Always a pleasure to talk to you.
 
 [01:59:18] Art Bell:  
-Uh huh. Have a good trip. Wherever it is you're going. Wow. I had a feeling she was quite serious. She didn't want to do it again, and in a way, I get that too. And so she intends to go to the darkness. That's just one of those things that you can't unhear. There are certain things you cannot unsee. Some things you cannot unhear. Some things you just can't forget. That's one of them. And thanks, ma'am. I really appreciate that. Sort of backed up what John said. Let's go to our first time caller line. You're on the air.
+Uh huh. Have a good trip. Wherever it is you're going. Wow. I had a feeling she was quite serious. She didn't want to do it again, and in a way, I get that too. And so she intends to go to the darkness. That's just one of those things that you can't unhear. There are certain things you cannot unsee. Some things you cannot unhear. Some things you just can't forget. That's one of them. And thanks, ma'am. I really appreciate that. Sort of backed up what John said. Let's go to our first-time caller line. You're on the air.
 
 [02:00:01] Caller 34:  
 Hello.

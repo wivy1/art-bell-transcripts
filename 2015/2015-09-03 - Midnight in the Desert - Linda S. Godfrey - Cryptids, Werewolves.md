@@ -914,7 +914,7 @@ Hello, Kuzer from Arizona.
 Yes, sir.
 
 [01:35:02] Caller 5:  
-Okay, first time caller ever.
+Okay, first-time caller ever.
 
 [01:35:04] Art Bell:  
 Thank you.

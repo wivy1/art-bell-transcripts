@@ -236,7 +236,7 @@ Oh yeah, and positive.
 Yeah, positive. Okay. Yeah, the predictions for Florida after sea level rise are pretty dire, frankly, and New York City too. It'll be under too, so don't be laughing up there. Laser Cat, hello on Skype.
 
 [00:21:38] Caller 3 (Laser Cat):  
-Hello, Laser Cat here in Portland, Oregon. A longtime listener, first time caller.
+Hello, Laser Cat here in Portland, Oregon. A longtime listener, first-time caller.
 
 [00:21:45] Art Bell:  
 KXL country, right?
@@ -1000,7 +1000,7 @@ Yeah, this is my wife's Skype.
 Okay, all right.
 
 [00:52:50] Caller 8:  
-Long time listener. Long time listener, first time caller.
+Long time listener. Long time listener, first-time caller.
 
 [00:52:53] Art Bell:  
 Okay.
@@ -1024,7 +1024,7 @@ Can you hear me now?
 I do.
 
 [00:53:06] Caller 8:  
-Okay. Like I said, I'm 33. I've been listening to you since I was 12, Art. So, long time listener, first time caller.
+Okay. Like I said, I'm 33. I've been listening to you since I was 12, Art. So, long time listener, first-time caller.
 
 [00:53:14] Art Bell:  
 Yes, sir.

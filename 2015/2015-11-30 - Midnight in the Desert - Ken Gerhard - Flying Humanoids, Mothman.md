@@ -516,7 +516,7 @@ Nothing like the travel gnome.
 No, not at all. Completely different.
 
 [01:24:47] Art Bell:  
-Okay. First time caller line. You're on the air with Ken. Hi. Hello. First time caller line. This is your big chance. Going once, going twice, gone. Hi, Winter Haven, Florida. You are on the air.
+Okay. First-time caller line. You're on the air with Ken. Hi. Hello. First-time caller line. This is your big chance. Going once, going twice, gone. Hi, Winter Haven, Florida. You are on the air.
 
 [01:25:07] Caller 2:  
 Hey, Art, how are you tonight?
@@ -1125,7 +1125,7 @@ The Aswang is thoroughly enough for me. It's awful, but you know I'll ask her if
 Yeah, I'm afraid I don't have anything on that one. But my first book is actually about the Big Bird. It's called Big Bird: Modern Sightings of Flying Monsters, and it addresses the accounts of something known as the Big Bird, which was sighted starting in 1976. You were close, but there were it literally became worldwide news because there were so many sightings of this enormous flying creature. It was either a giant bird or a giant pterodactyl type of creature, and I still continue to get reports of the Big Bird. I've gotten some very recently from people around here in the San Antonio area, and as far as La Lechuza, I have one quick, very quick, chilling story. I spoke to a family. I interviewed a family from a traditional part of Mexico who told me that there was this giant, ugly bird that was terrorizing their village, and at one point, somebody actually went out and shot this thing and killed it. And when they got to the location where this thing had gone down to the ground. It had actually taken on the form of a woman who was suspected, a local woman who was suspected of being a witch. So that that is one example of a lechuza story that you have this witch who is essentially shape shifting into the form of this hideous bird.
 
 [02:10:03] Art Bell:  
-Wow, that's kind of what the Aswang in the Philippines does. They're thought to be originally some sort of humans and some sort of witch or some sort of I don't know. Anyway, I don't know what I'm talking about except as my wife has told me. First time caller line, you're on the air with Ken. Please go ahead.
+Wow, that's kind of what the Aswang in the Philippines does. They're thought to be originally some sort of humans and some sort of witch or some sort of I don't know. Anyway, I don't know what I'm talking about except as my wife has told me. First-time caller line, you're on the air with Ken. Please go ahead.
 
 [02:10:25] Caller 12 (Kelly):  
 Yeah, Art. My name's Kelly. I'm from North Central Washington State, and I got a story for you guys.

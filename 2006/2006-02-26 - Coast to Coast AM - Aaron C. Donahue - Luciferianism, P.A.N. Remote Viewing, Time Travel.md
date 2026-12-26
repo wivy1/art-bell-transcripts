@@ -188,7 +188,7 @@ Yeah, it's very interesting. I've been a fan for a few, almost a year, and.
 Okay, Well, I I think the answer is because we're running out of time. That clearly, if something happens to you, so out of the ordinary, a craft is 150 feet above your head, or you have an experience of precognition, or you have an out of body experience, or something like that happens to
 
 [00:19:39] Art Bell:  
-You. Boy, here's another one. Linda in Yokosuka, Japan, says, "Love your art, but unlike, but very much like your other caller, I don't listen to Luciferians or any other devilish type people. Have better things to fill my mind with. See you next week. Love to the kiddies, Linda in Japan." Huh? Well, Linda, I fully understand. That's why I gave the warning. I think it's a good idea to keep an eye on the other side. Even the Catholic Church keeps a very sharp eye, you know, on what they're doing. And I'm not really afraid to explore anything. That's what the very basis of this program. And we go from one side, the the Catholics, for example, and the Father Martin types, all the way to the other side, and virtually everything in between. It is the very nature of this program. First time caller line, you are on the air. Good morning.
+You. Boy, here's another one. Linda in Yokosuka, Japan, says, "Love your art, but unlike, but very much like your other caller, I don't listen to Luciferians or any other devilish type people. Have better things to fill my mind with. See you next week. Love to the kiddies, Linda in Japan." Huh? Well, Linda, I fully understand. That's why I gave the warning. I think it's a good idea to keep an eye on the other side. Even the Catholic Church keeps a very sharp eye, you know, on what they're doing. And I'm not really afraid to explore anything. That's what the very basis of this program. And we go from one side, the the Catholics, for example, and the Father Martin types, all the way to the other side, and virtually everything in between. It is the very nature of this program. First-time caller line, you are on the air. Good morning.
 
 [00:20:48] Caller 3 (Diane):  
 Good morning.
@@ -1496,7 +1496,7 @@ All right, the audience, of course, at this point in the show, generally gets to
 I expect the people love it. This is the entertainment part of the show. Of course, if the other part of the show is just fascinating, but I mean, this part, people love the war between the Christians and the evil one. I guess I'm guessing that you're going to see a wide range of people who either support this, who are horrified by it, or deeply disturbed by it.
 
 [01:54:21] Art Bell:  
-Let's find out. First time caller line, you're on the air with Aaron Donahue. Good morning.
+Let's find out. First-time caller line, you're on the air with Aaron Donahue. Good morning.
 
 [01:54:26] Caller 9 (Corom):  
 Good morning. My name is Corom. Calling out of Ohio. I was wondering what Aaron sees for the Native American population to come about with all this, and I'll hang up so I can listen to the answer.
@@ -1739,7 +1739,7 @@ I came with the question about the-
 Yeah, great.
 
 [02:08:38] Art Bell:  
-All right, all right, all right, caller. Thank you. First time caller line. You're on the air with Aaron Donahue. Good morning.
+All right, all right, all right, caller. Thank you. First-time caller line. You're on the air with Aaron Donahue. Good morning.
 
 [02:08:45] Art Bell:  
 Good morning.
@@ -1886,7 +1886,7 @@ Oh, wouldn't you just love it? I just to me, I would love to see him on the wron
 Do you remember me?
 
 [02:14:35] Art Bell:  
-First time caller line, your turn with Aaron Donahue.
+First-time caller line, your turn with Aaron Donahue.
 
 [02:14:38] Caller 15:  
 Hey, yeah, I was wondering how Lucifer relates to like the Olympian creation tale with Uranus, like the god of the sky, who came and made it with Gaia, because it sounds very similar to me.
@@ -2057,7 +2057,7 @@ All right, got it. Thank you very much. Another supporter, international line. Y
 Oh, I'm sorry. I'm not on the international calling from somewhere. International calling from the San Fernando Valley.
 
 [02:22:22] Art Bell:  
-Oh well, then I have to zap you like a bad dream. I'm sorry. First time caller line. You're on the air with Aaron Donahue.
+Oh well, then I have to zap you like a bad dream. I'm sorry. First-time caller line. You're on the air with Aaron Donahue.
 
 [02:22:28] Caller 20:  
 Hello. Is this me?

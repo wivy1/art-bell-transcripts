@@ -888,7 +888,7 @@ Okay, buddy, take care. Yeah, if you've got something that came from a meteor an
 Yes, sir.
 
 [02:10:37] Art Bell:  
-Okay, first time caller line, Michael. You're on with Derrel Sims.
+Okay, first-time caller line, Michael. You're on with Derrel Sims.
 
 [02:10:42] Caller 11 (Michael):  
 Yes, I was just wondering, what are they after that it makes them so bad? I listened intently, and I don't know if I missed it or what, but or what is the problem with these aliens that is making the experience so bad, and that these are not friendly aliens? What are they, you know, here to do to us or, you know, against us?
@@ -1124,7 +1124,7 @@ Yes,
 And the sighting that I saw was something just riding a laser beam right down to the ground, and I was very close to it, and it spooked. It was this was at night, and it spooked animals out of the field. And until you've actually seen something like that, you know, you just, you know, you think people are kind of crazy. Talk about
 
 [02:33:10] Art Bell:  
-Absolutely true. It's absolutely true. Of course, I've had my own experiences, sightings. That is to say, I have no way of knowing whether it was actually alien craft I saw, but there's no question about what I did see. I could draw you a picture. I've had pictures drawn of it. So once you've had the experience, it's not so easy to call people crazy. That's for sure. Let's go to West Virginia on the first time caller line, Jim. You're on with Derrel Sims. Hi.
+Absolutely true. It's absolutely true. Of course, I've had my own experiences, sightings. That is to say, I have no way of knowing whether it was actually alien craft I saw, but there's no question about what I did see. I could draw you a picture. I've had pictures drawn of it. So once you've had the experience, it's not so easy to call people crazy. That's for sure. Let's go to West Virginia on the first-time caller line, Jim. You're on with Derrel Sims. Hi.
 
 [02:33:43] Caller 18 (Jim):  
 Good morning, there, Mister Bell.

@@ -2919,7 +2919,7 @@ From the area of 51, this is Dark Matter with Art Bell. To join the show, please
 And it's pretty darn close to the Area 51, by the way, just over the hill. I am Art Bell. Richard C. Hoagland is my guest, and here comes a caller on Dark Matter. You're on the air. Hi.
 
 [02:58:06] Caller 13:  
-Hey, Art, I'm a hey a long time listener, first time caller. So Roswells to you.
+Hey, Art, I'm a hey a long time listener, first-time caller. So Roswells to you.
 
 [02:58:12] Art Bell:  
 Thank you.

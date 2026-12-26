@@ -13,7 +13,7 @@ He bows down to the master, Curtis of all humanoids." I love it, Kathy Woodbridg
 The After Dark Newsletter. Subscribe now by calling toll free 1-888-727-5505.
 
 [00:22:35] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:23:10] Art Bell:  
 Indeed, so can you tell? I like this song. It's really cool. It's done by a young lady who is African, French, and English. Well, actually, she sings in African, French, and English. Remarkable piece done by somebody called Métisse, a young lady called Métisse. Really cool stuff. It was used in one of the episodes of *Dead Like Me*, which Showtime was airing. Now they've aired the last for the season, so you may not be able to see it for a while. But when it comes back on, you got to check it out. It's called *Dead Like Me*. Pretty cool show. I'm here to tell you. We'll be right back.
@@ -235,7 +235,7 @@ You can't.
 And so, like one thing that has been happening to me in the last few months is that I've been looking up at the moon and at Mars and praying the rosary and asking Mary if you can really have this power. Go ahead and move that in front of me, and I, I swear, I believe that it's been moving. And I have a friend of mine who almost passed out when, when he, he thought it was moving.
 
 [00:35:45] Art Bell:  
-And and well, that actually brings up a pretty interesting subject, sir. And I, you say your friend saw it, and so when you're talking about miracles, then you always have to wonder, I guess a little bit. At least I always have, whether miracles are actually apparent to all, or whether they're visual manifestations that only certain witnesses and people associated with the immediate event see, and that others do not. So you can't know about somebody like this. Oh, by the way, coming up in the next hour, we're going to be interviewing an abductee. I think you know Robert Miles is his name. He doesn't refer to himself as an abductee, but that certainly is what happened to him. And I scheduled this guest myself after he sent me direct information about his experience. He's written a book called *SafeSpace*, which is in part fiction. However, his experience and the experience from which he drew the information to write the book is not. And what you'll be hearing tonight is his personal story. First time caller line, you are on the air. Hello.
+And and well, that actually brings up a pretty interesting subject, sir. And I, you say your friend saw it, and so when you're talking about miracles, then you always have to wonder, I guess a little bit. At least I always have, whether miracles are actually apparent to all, or whether they're visual manifestations that only certain witnesses and people associated with the immediate event see, and that others do not. So you can't know about somebody like this. Oh, by the way, coming up in the next hour, we're going to be interviewing an abductee. I think you know Robert Miles is his name. He doesn't refer to himself as an abductee, but that certainly is what happened to him. And I scheduled this guest myself after he sent me direct information about his experience. He's written a book called *SafeSpace*, which is in part fiction. However, his experience and the experience from which he drew the information to write the book is not. And what you'll be hearing tonight is his personal story. First-time caller line, you are on the air. Hello.
 
 [00:37:01] Caller 4 (Joe):  
 Hi, I'm Joe from New York. First time I ever called with you.
@@ -711,7 +711,7 @@ Got you covered. Stay right there. We'll be right back. Robert Miles, Robert D. 
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
 [01:04:55] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:31] Art Bell:  
 Robert D. Miles took a ride. In a moment, you're going to hear all about it. I'm Art Bell in the nighttime. This is Coast to Coast AM. When you get people like Robert, you better listen to them because this is happening all over the world. The kind of thing that happened to Robert is happening all over the world. Robert, when you touched this woman, you said she said, "Go ahead and touch me," and and yourself to make sure you're awake and alert and alive, and you know you are. When you touched her, was she, well, did she appear to your eyes to be human?
@@ -1212,7 +1212,7 @@ No, I didn't. I actually was looking around the cabin area, and and the attendan
 That's a very good place to hold everybody up. So relax, Robert. You're doing fine. The ability to describe in as much detail as I've pushed him for so far, this kind of thing is absolutely incredible. I mean, this happens to people, folks. What you're hearing about actually happens to people. They are taken sometimes. They go willingly sometimes, not so willingly. At any rate, we'll explore what happened to Robert Miles in depth and in detail. You're going to the briefing, in fact, shortly.
 
 [01:26:31] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:27:07] Art Bell:  
 You are on a ride with Robert D. Miles, one he took not too long ago, and you're going to get the briefing in detail coming up. By the way, tomorrow night, indeed, one caller toward the end of the hour was correct. Major Ed Dames is going to be here, affectionately known as Doctor Doom. Pretty rough stuff. So if you have a hard time handling the kind of thing that Doctor Doom does, you're not going to want to listen to that program for the rest of you. See you tomorrow night, huh? Once again, Robert D. Miles. Robert, I want to just very quickly pick up on a detail. Adriana from Paso Robles, California. Fast blast me. We have this computer thing they can do on the website, sending me messages. I need to ask this question: If he was sleeping when she came, now you did say actually you were awake, but here's the presumption: If you were sleeping or near sleep or just up from sleep when she came, were you transported to New York and LaGuardia in your sleeping attire or what?
@@ -1530,7 +1530,7 @@ No question about that.
 All right, I do too. All right, this is a this is quite some story. I don't know. It's like a cross between Star Trek and well, no, it is Star Trek, sort of. However, the concept of a federation isn't so far-fetched actually, since that's how everything politically develops everywhere. Then why not in the larger worlds that are out there? You'll have to decide for yourself as you listen to Robert, but this is quite some story. From the high desert in the middle of the night, you're listening to Coast to Coast AM.
 
 [01:47:55] Ross Mitchell (recording):  
-Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:32] Art Bell:  
 Why it's back? Sometimes you get more of a ride than you expect. Robert D. Miles is my guest, and what began in a kind of an interesting gentle way just took off like a rocket ship, like one just went out of the park in New York, you know. So we'll get back to Robert in a moment.
@@ -1821,7 +1821,7 @@ Well, maybe, Maybe you have not yet convinced me that you have the answers. You 
 Find
 
 [02:09:07] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:09:42] Art Bell:  
 It certainly is. My guest is amazing, Robert D. Miles, and he's been there, done that. Where? Venus, actually. Jupiter. I guess it was Jupiter. And and he's he's got one hell of a story. I mean, it's the Federation, folks. It's like the Borg, almost. It's the good guys, the bad guys, and Earth, and we're a prison planet, and it's fairly wild stuff. We'll get right back to him.
@@ -2111,7 +2111,7 @@ You bring a lot of hope to humanity. You're the one program that people can tune
 Oh man, that's like too much to lay on me, Robert. I mean, if the world is dependent on me, then the world better start digging a hole. I mean, that's how I feel. As if I don't mean to minimize myself too much, but we're not going to save the world here. At least I don't think we are. But his words and answers are interesting. I'm going to turn him over to you. We're going to start taking calls here in a moment. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:29:59] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:31:00] Art Bell:  
 It certainly is. Imagine going on the kind of ride that Robert claims to have gone on, and then to be sent back with a message to proselytize the kind of message that he's trying to deliver us right now. I mean, it'd be like talking to God, and God would say, "Art, I want you to go back to Earth and tell everybody they can live together." You know, the Rodney King times ten. Do your best job. I mean, you would have to say, "Give me more, Lord." They're not going to believe me. I know these people. They're going to keep acting the way they act. I need more. I need to give me something. Give me miracles. Something. We'll be right back. Pretty wild stuff.
@@ -2390,7 +2390,7 @@ All right,
 Are basically beneficial for the planet.
 
 [02:41:58] Art Bell:  
-All right, first time caller line, your turn with Robert D. Miles. Hello.
+All right, first-time caller line, your turn with Robert D. Miles. Hello.
 
 [02:42:02] Caller 10 (Nikki):  
 Hello. Hi. My name is Nikki, and I'm from Oklahoma.
@@ -2557,7 +2557,7 @@ Yes, sir. Hi.
 Art. Three hours ago, you were wrong about Ed Dames.
 
 [02:47:08] Art Bell:  
-Yeah. Okay. Thank you very much. No, I won't be wrong three hours from now, nor then. First time caller line, you're on the air with Robert, and not a lot of time.
+Yeah. Okay. Thank you very much. No, I won't be wrong three hours from now, nor then. First-time caller line, you're on the air with Robert, and not a lot of time.
 
 [02:47:17] Caller 13 (Bruce):  
 Okay, yeah, I'd like to talk to Robert.

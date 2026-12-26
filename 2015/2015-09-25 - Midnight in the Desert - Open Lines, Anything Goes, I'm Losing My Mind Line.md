@@ -2172,7 +2172,7 @@ Yep.
 Take care. Let's punch next. Hello there. You're on the air.
 
 [01:48:52] Caller 27 (John):  
-Hi, my name is John. I'm first time caller.
+Hi, my name is John. I'm first-time caller.
 
 [01:48:55] Art Bell:  
 Yeah. Hey, John.
@@ -2704,7 +2704,7 @@ Or I would have already lost it.
 All right, thank you very much for the call. There are certain people who, you know, see things that others don't, and there are really certain people like her husband that simply never see anything unusual. Now, that's almost worth a discussion in itself, isn't it? What is it about people that see things that others scoff and laugh about? Just more sensitive than other people? More open to that sort of thing? Or maybe they think about it to the point that they actually bring it on? Dale on Skype, you're on the air. Hello, Dale, it's your turn. Going once, going twice, Dale. Gone. All that waiting, and Dale didn't make it. So let's give Brian a chance on Skype. Hi, Brian, you're on the air.
 
 [02:14:55] Caller 34 (Brian):  
-Hi, Art. How are you doing? First time caller here.
+Hi, Art. How are you doing? First-time caller here.
 
 [02:14:57] Art Bell:  
 Oh, welcome.

@@ -1181,7 +1181,7 @@ No analogy here in the U.S. In other words, it went in a completely different di
 I would say the predominance of gigantic forms, especially gigantic shapes of UFOs, such as cigar-shaped objects and huge discs, 200, 300 meters in diameter, that appear over very interesting and very remote places. And unlike the United States, Russia is- it's a much larger country. And I got to tell you, it has not been explored completely. There are faraway corners where nobody knows what's going on. And but reports come from those areas of UFOs.
 
 [02:20:04] Art Bell:  
-All right, here we go. First time caller line. You're on the air with Paul Stonehill. Good morning.
+All right, here we go. First-time caller line. You're on the air with Paul Stonehill. Good morning.
 
 [02:20:10] Caller 11 (Jim):  
 Good morning. My name is Jim, calling from KFYI, Phoenix, Arizona.
@@ -1520,7 +1520,7 @@ Well, first of all, it's very difficult to comment on any single given case and 
 Absolutely, absolutely. They had used when I mean the Soviets had used medical institutes run the secret side of the mind control program. Perhaps you could get Fate Magazine to allow you to put my 1994 article on your site. I know that it was being used by a U.S. military college, Naval College, as a reference material. I'm very proud. It's not the best, you know. It's a good research work. And now I would have read it much more. But I think even what you will see there will be enough to fascinate a lot of people and maybe answer some questions.
 
 [02:47:03] Art Bell:  
-Perhaps so. First time caller line, you're on the air with Paul Stonehill.
+Perhaps so. First-time caller line, you're on the air with Paul Stonehill.
 
 [02:47:07] Caller 19 (Brett):  
 Hello.

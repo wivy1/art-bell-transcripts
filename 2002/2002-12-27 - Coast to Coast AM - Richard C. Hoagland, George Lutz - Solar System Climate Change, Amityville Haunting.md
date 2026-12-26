@@ -314,7 +314,7 @@ Anyway, so yes, you and Whit are onto something. Not only is the global warming 
 All right, hold it right there, Richard. We're at the bottom of the hour. So the angular momentum of something sort of almost unseen out there is doing all of this, and it's getting warmer everywhere, from the high desert, I'm Art Bell.
 
 [00:22:14] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:22:49] Art Bell:  
 Top of the evening or morning or whatever, everybody. Richard C. Hoagland is here. Want to remind you, Tuesday is coming. Will be the last for me. During that program, we will extract from the Bell family vault the predictions you all made last year. We will take new ones for next year. And who knows if they invite me back, I'll review them with you and we'll take yet more. So this really isn't goodbye. Bear that in mind. It's just sort of au revoir, and I'll hand it over to George. And then from time to time, I will be back. So it's not really goodbye. It's just sort of a real serious hiatus. Stay right there, and we'll be right back.
@@ -1064,7 +1064,7 @@ Yes, he went room to room, said prayers in each room, using holy water, and ther
 Nor am I, but very interesting. All right, stand by, George. We're already at the bottom of the first hour. It goes very quickly. George Lutz is my guest. He's the man, along with his family, who lived the real Amityville horror. And as the night progresses, we're going to get that story as it really occurred, with the time necessary, which you have with the luxury of radio, to extract that kind of information. So that's what we're up to this night. George Lutz is here. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:04:37] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:05:13] Art Bell:  
 Ghosts or the presence of evil seems most frequently to show up at places where great evil has been done, like the DeFeo murders, for example. Six family members murdered, slaughtered. That's one. There are other occasions, but that's probably the most frequent. With regard to hauntings, something evil around, no question about it. So the setup was there. In a moment, we'll get back to George Lutz, who lived the Amityville horror. Now once again, from over the hill in Las Vegas, here is George Lutz. George, okay, so I guess we'll call him Father Ray.
@@ -1289,7 +1289,7 @@ Okay, and tell Lee I'm on and listening.
 All right, Mary. Mary Pascarella, George Lutz is my guest. She walks time. That was some stroll she took in that house. I'm Art Bell.
 
 [01:26:03] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:35] Art Bell:  
 Indeed so. My guest is George Lutz, who lived with his family the Amityville Horror. Incidentally, I'd like to thank Dan Farrands for helping to make all of this possible and assisting with some of the material from the History Channel's documentaries, which he did on the Amityville Horror. In a moment, we'll get right back to George Lutz. George, welcome back to the program.
@@ -1637,7 +1637,7 @@ You get five questions; they have to be yes or no, and that you know you get one
 Well, George, you know people who are lying usually don't agree to a polygraph. That's for damn sure. George, hold on, we're at the bottom of the hour. George Lutz, who with his family lived the Amityville Horror, is my guest, and tonight you're hearing the real story of what happened in that home. From the high desert, I'm Art Bell.
 
 [01:46:56] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:47:29] Art Bell:  
 Tonight you're hearing what really happened at Amityville. My guest is George Lutz. Can you imagine? I'm going to ask in a moment. I want to go back to it. Can you imagine looking at your wife and seeing her instantly becoming an old woman, a very old woman, a 90-year-old or better woman? Once again, here's George Lutz. George, when you saw Kathy become a 90-year-old woman or better suddenly, can't even imagine what would have gone through your mind. I mean, it would have been like out of this house now, gone. I'm out of here, running out of here. Actually, but to see that happen to your wife, apparently more than once.
@@ -1925,7 +1925,7 @@ Yes, he did.
 Hold on, George. George Lutz is my guest. He, along with his family, lived the Amityville horror. Tonight you're hearing what really went on in that house. From the high desert, I'm Art-
 
 [02:07:29] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:34] Art Bell:  
 The Amityville Horror, the real thing. George Lutz is here. He, with his family, lived the Amityville Horror, the real thing. That's what we're talking about tonight. We'll get right back to it. Stay right there. Don't fear the Reaper. I don't fear death, but I do fear evil. There's a big difference, I think. Now, George, I'm going to revisit this again, and I know you've never really answered this publicly. When I asked you about your state of mind through this, and whether you ever thought that you were perhaps on the edge, or even considering, even flitting through your mind that you might do something bad, there was a story that you took your gun. You had a gun.
@@ -2159,7 +2159,7 @@ Well, my attitude about it has always been one that not necessarily everyone und
 No, there's always those, George. I've had them all the time I've been doing this program. Stay right where you are. We'll be right back. When we get back, we'll try and pick up a few questions from all of you out there. You've got the numbers. We're here.
 
 [02:28:55] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:29:31] Art Bell:  
 It is. George Lutz is my guest. He with his family lived the real Amityville horror. In a moment, we'll get back to him. If you have a question, that's what our phone lines are for. So it's now or never. I'm intensely curious about something, George. You contacted me, and you obviously then wanted to do this interview. I wonder why.

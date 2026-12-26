@@ -21,7 +21,7 @@ Now that occurs in macular degeneration, the leading cause of sight loss in the 
 
 Now, here's a story that should rock back any environmentalist. It really should rock you back. It's from the BBC News, and the headline is "Only 50 Years Left for Sea Fish." Environmental correspondent, BBC News website. There will be virtually nothing left to fish from the seas by the middle of the century if the current trends continue, according to a major scientific study. Stocks have collapsed in nearly a third of sea fisheries, and the rate of decline is now accelerating. Writing in the journal Science, the very well-respected journal Science, the international team of researchers says fishery decline is closely tied to a broader loss of marine biodiversity. But a greater use of protected areas could safeguard existing stocks if we do something. The way we use the oceans is that we hope and we assume there will always be another species to exploit after we've completely gone through the last one, right? What we're highlighting is that there is a finite number of stocks. We've gone through about a third of them now, and we're going to get through the rest. So they're saying in 50 years, folks, no more fish. Think about that a little bit. In 50 years, no more fish. Now, maybe perhaps a number of you will not be around in 50 years. I'm certainly in that group, and so you might say, "Well, who cares?" But for your children and their children, and the world as it we all hope it goes on, you would want to be able to tap the ocean for food. And if you can't, I'm not exactly sure how mankind could continue. So, there's a flash for you. 50 years. Trend continues. No more fish. No more fish.
 
-Let's go to the lines. First time caller line, Richard in New York. You are on the air. Hello.
+Let's go to the lines. First-time caller line, Richard in New York. You are on the air. Hello.
 
 [00:10:33] Caller 1 (Richard):  
 Hey, Art. Couple of things. First of all, with the- that scares the hell out of me. I'm in your category. I'm not going to be around. Well, I don't know. Hopefully, I'll be around. But you know, if the fish are gone, that would mean the ocean's a kind of dead, right?
@@ -1101,7 +1101,7 @@ Perhaps so.
 That maybe violence is the cleansing part of overthrowing corrupt old regimes and bringing new life and allowing poor people or people that are repressed to come to the forefront. I mean, I'm not an expert on this, but I notice it over and over again as I travel around the world.
 
 [02:06:33] Art Bell:  
-All right, let's go to line. See what people have. First time caller line. You're on the air with Robert Young Pelton. Hi.
+All right, let's go to line. See what people have. First-time caller line. You're on the air with Robert Young Pelton. Hi.
 
 [02:06:38] Caller 9:  
 Hey, how you doing? I got a quick two-part question here. First of all, in Iraq, it's my understanding that it used to be divided up into three, you know, countries or territories. One with the Sunnis, one with the Kurds, and an area with the Shiites. And I guess the British came in and developed the country of Iraq. And I'm wondering, is that true?
@@ -1299,7 +1299,7 @@ Yeah, that's right. So, and it just it makes me angry. There ought to be, you kn
 Brain drain.
 
 [02:23:18] Art Bell:  
-Brain drain, indeed. First time caller line, Susan in San Diego. You're on with Robert Young Pelton.
+Brain drain, indeed. First-time caller line, Susan in San Diego. You're on with Robert Young Pelton.
 
 [02:23:25] Caller 14 (Susan):  
 Hi, thank you so much for taking my call. I'm here's what I'm wondering. Clearly, it is commonly accepted that our government invaded Iraq with motives far more powerful than weapons of mass destruction. So my question is, Saddam Hussein has now lost power, lost wealth, lost his sons, his freedom, slept in a hidey hole, and is now in prison, waiting to die by hanging. So I'm sure he's had plenty of time to think about that and think what he would have done differently had he to do that over again, and suppose just for a minute that he did have it to do over again, and suppose he just gave carte blanche to the inspectors to look anywhere they wanted for weapons of mass destruction. So our government now has put us in this huge debt and lost a lot of lives. So clearly they had a strong motive for going in. So if they did get carte blanche to go in and look these weapons and they were not there, I'm wondering what excuse do you think they would have come up with to invade Iraq?

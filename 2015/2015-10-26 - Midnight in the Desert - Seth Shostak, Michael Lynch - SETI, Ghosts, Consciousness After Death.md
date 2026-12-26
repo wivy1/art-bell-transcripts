@@ -1437,7 +1437,7 @@ A salon manager in Las Vegas has been reported dead this week as her body was di
 A dog aptly named Trigger has accidentally shot its owner, according to reports. Authorities say that the Northern Indiana woman is recovering after being shot point blank in the foot. Indiana conservation officer Jonathan Boyd says she laid her 12 gauge shotgun on the ground with the safety off during a waterfowl hunt Saturday at the Tri-County Fish and Wildlife Area. This has been Amy Martin for Dark Matter Network News.
 
 [02:12:13] Art Bell:  
-Well, okay, my guest is Dr. Michael Lynch, and he's been investigating parapsychology and these kind of events for 27 years. 27 years-that's a very long time-and he's pretty well convinced these orbs that people see are the real McCoy. Now, the orbs that he showed in the photographs, I think are astounding. They're not like the orbs I've seen, just the light blobs that you see in photographs, and a lot of people believe in those. Anyway, if you want to join us, national number is area code 952-225-5278. The first time caller line is area code 775-285-5800, 775-285-5800, and of course on Skype at MITD51 or MITD55.
+Well, okay, my guest is Dr. Michael Lynch, and he's been investigating parapsychology and these kind of events for 27 years. 27 years-that's a very long time-and he's pretty well convinced these orbs that people see are the real McCoy. Now, the orbs that he showed in the photographs, I think are astounding. They're not like the orbs I've seen, just the light blobs that you see in photographs, and a lot of people believe in those. Anyway, if you want to join us, national number is area code 952-225-5278. The first-time caller line is area code 775-285-5800, 775-285-5800, and of course on Skype at MITD51 or MITD55.
 
 [02:13:10] Art Bell:  
 And Doctor, you're back on the air again.
@@ -1449,7 +1449,7 @@ Yes.
 Okay, let's explore what we've got on the phone for you.
 
 [02:13:17] Art Bell:  
-And on the first time caller line, you are on the air.
+And on the first-time caller line, you are on the air.
 
 [02:13:21] Caller 6:  
 Hello, hello, Art.

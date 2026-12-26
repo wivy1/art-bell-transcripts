@@ -978,7 +978,7 @@ So he could go around the world in a short time and then be back. I mean, this t
 Hold on, Neal. We'll be right back. What in God's name? Or would that be incorrect? Could do this or would do this. We're talking about the Bell ghost, Bell witch. Actually, maybe ghost. I don't know. I'm Art Bell, and I will be back, probably.
 
 [01:24:48] Ross Mitchell (recording):  
-Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:25:24] Art Bell:  
 Boy, this is one scary cautionary tale indeed. Neal Sibley is my guest. We're talking about the Bell Witch Now, the Bell Witch is a very well-documented haunting. I think you'd call it a haunting, but maybe that's yet to be determined. Because perhaps the scariest part of the story, the one affecting our guest, Mr. Sibley, lies yet ahead. And the reason the Bell Witch did what it did-that information also lies directly ahead. Once again, ladies and gentlemen, here is Neal Sibley. Welcome back, Neal.
@@ -1295,7 +1295,7 @@ Well, I had, shall we say, some disturbing experiences.
 All right, hold it, hold it, hold it, hold it. Right, disturbing experiences. Yeah, hold it right there. I'm Art Bell from the High Desert. This is Coast.
 
 [01:44:33] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:10] Art Bell:  
 There's nothing at all imaginary about the Bell Witch, which killed eventually John Bell in December of 1821. And there's nothing imaginary about what's going on right now because I've got some cautionary news for you. The Bell Witch, the Bell Witch isn't gone. My guest is Neal Sibley, and we're discussing the Bell Witch. Now, something happened when Neal began writing about the Bell Witch, when he began to write the screenplay about the Bell Witch, I believe he opened a door and things began to happen to him. Neal, you want to pick it up there?

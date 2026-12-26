@@ -1154,7 +1154,7 @@ And he died with his eyes wide open, and I listened, and she said, "What do you 
 Something, Doctor. Hold on. When we get back, I'll tell you what. During the break, if you can read some of that study, if you have an opportunity to, and maybe we can get your comments on it when we get back. Stay right there. My guest is an M.E. She's Dr. Janis Amatuzio. She's got a book you might want to read it after hearing all of this. Miracles. That's a separate and also very interesting topic, isn't it? Her book, once again, is Forever Ours: A Forensic Pathologist's Perspective on Immortality and Living. And there's a link, of course, from my website. I presume `Amazon.com` and all the usual places. From the High Desert. I'm Art Bell. When we get back, we'll go to the phone.
 
 [01:59:15] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:59:56] Art Bell:  
 My guest is Dr. Janis Amatuzio. She's an M.E. and kind of a heavyweight in the area, and we're talking about life and death, and we're going to the phones with all of you shortly.

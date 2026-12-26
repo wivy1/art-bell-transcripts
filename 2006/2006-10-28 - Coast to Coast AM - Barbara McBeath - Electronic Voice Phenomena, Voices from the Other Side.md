@@ -76,7 +76,7 @@ First of all, this thing is going north right now, and I hope it keeps going nor
 Absolutely.
 
 [00:23:12] Art Bell:  
-Okay. Well, there you have it. At any rate, I am on Luzon. I'm a little bit further to the south than what the storm track is. But one thing I don't have up there are the various computer models that show exactly where it's going. Now, some of them, some of the computer models are showing it swinging to the south. Those worry me. I think it's going to keep going north. Cross fingers. First time caller line, you are on the air. Hello. Hello there.
+Okay. Well, there you have it. At any rate, I am on Luzon. I'm a little bit further to the south than what the storm track is. But one thing I don't have up there are the various computer models that show exactly where it's going. Now, some of them, some of the computer models are showing it swinging to the south. Those worry me. I think it's going to keep going north. Cross fingers. First-time caller line, you are on the air. Hello. Hello there.
 
 [00:23:44] Caller 2 (Martin):  
 Hello.
@@ -232,7 +232,7 @@ Yes.
 Okay. One other thing that he said too was that on the other side there is less free will than what we have here. So we are in a special position, so to speak, for whatever reason we're here-growth or whatever. So I would-that would be one of my main questions. I think one of the first things I would ask in a back-and-forth discussion is, "Tell us about the free will situation over there." You know?
 
 [00:31:10] Art Bell:  
-That's fascinating. I would like to know myself, Karen. So hopefully somebody will pick up on the whole concept and continue with it. My gosh, I'd like to know. So very, very interesting from Karen. It's kind of a strange night. We are experiencing some pretty strange weather over here at the moment. If you look at my webcam photograph, you'll see that we have kind of a haze slash cloud slash fog, kind of a very still, weird atmosphere in Manila right now, and it's all ahead of this coming typhoon. And that you know, the calm, the proverbial calm before the storm. On the first time caller line, you are on the air. Hello.
+That's fascinating. I would like to know myself, Karen. So hopefully somebody will pick up on the whole concept and continue with it. My gosh, I'd like to know. So very, very interesting from Karen. It's kind of a strange night. We are experiencing some pretty strange weather over here at the moment. If you look at my webcam photograph, you'll see that we have kind of a haze slash cloud slash fog, kind of a very still, weird atmosphere in Manila right now, and it's all ahead of this coming typhoon. And that you know, the calm, the proverbial calm before the storm. On the first-time caller line, you are on the air. Hello.
 
 [00:31:57] Caller 6 (Ty):  
 Yes, is this Art?
@@ -1731,7 +1731,7 @@ Yeah.
 Then there was about a two-second delay, and it was like there was excitement in her voice that said, "Christmas." And there were there was this was late at night, 12 o'clock. I don't have any children. There was no children in the house, and I turned around quick. I just you know, natural instinct. I thought someone else was there in the room with me. No one there. I flipped the recorder off, played it back, and it was just as clear as a bell, just like I'm hearing tonight.
 
 [02:20:29] Art Bell:  
-Oh, there you go. You just got a spontaneous EVP in a way that you could hear it. That's an amazing story, sir. Thank you. Thank you very much. And that's exactly what he got was an EVP. First time caller line. No, no, no, no. I'm sorry. Wild card line, Valerie in Pennsylvania. You're on with Barbara.
+Oh, there you go. You just got a spontaneous EVP in a way that you could hear it. That's an amazing story, sir. Thank you. Thank you very much. And that's exactly what he got was an EVP. First-time caller line. No, no, no, no. I'm sorry. Wild card line, Valerie in Pennsylvania. You're on with Barbara.
 
 [02:20:47] Caller 12 (Valerie):  
 Yes, Art. I've had a question I wanted to ask Barbara for a long time. I think that if I were going to go and record EVPs, I would go to local cemetery and probably end up with you know my relatives' graves. Have they ever recorded an EVP that they recognized the voice on?

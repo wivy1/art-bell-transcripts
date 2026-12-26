@@ -923,7 +923,7 @@ Hello, Art.
 Yes.
 
 [02:31:20] Caller 6:  
-Hey, Roswell. First time caller.
+Hey, Roswell. First-time caller.
 
 [02:31:23] Michael Heiser:  
 Me.

@@ -911,7 +911,7 @@ We've got about two minutes, and we'll be right back. This is Midnight in the De
 Actually, a very rare opportunity to speak with Dennis McKenna, Dr. Dennis McKenna. We’re talking about psychedelic drugs, DMT, ayahuasca, and more. So if you have questions, comments, they are welcome. I’ve got a question from Zach. “Art, is the first-time caller line good every night or just occasionally? Thanks. Enjoying the show.” Actually, every night, anytime you’re a first-time caller.
 
 [01:37:12] Art Bell:  
-Let me give you the number. All right. I know it's hard to get through. So area code 775-285-5800. If you're a first time caller only, area code 775-285-5800, and we'd be more than happy to accommodate you. Once again, Doctor, welcome back.
+Let me give you the number. All right. I know it's hard to get through. So area code 775-285-5800. If you're a first-time caller only, area code 775-285-5800, and we'd be more than happy to accommodate you. Once again, Doctor, welcome back.
 
 [01:37:38] Dennis McKenna:  
 Thank you, thank you. Could I just kind of say something about what we were just talking about from the previous questioner caller?
@@ -1085,7 +1085,7 @@ All kinds.
 I don't recommend that. That's not the way to go for altered states. There are much better ways to go.
 
 [01:49:35] Art Bell:  
-More ways than one. Oh my. Okay, first time caller line. You're on the air with Doctor McKenna. Hello. First time caller line going once, going twice, gone like the wind. Hello there on the phone line. You're on the air.
+More ways than one. Oh my. Okay, first-time caller line. You're on the air with Doctor McKenna. Hello. First-time caller line going once, going twice, gone like the wind. Hello there on the phone line. You're on the air.
 
 [01:49:54] Caller 6:  
 Hi. Can you hear me?
@@ -1181,7 +1181,7 @@ Yes. Hi.
 Hey, this is Matt. Thanks for having me on. This is another iconic evening.
 
 [01:53:04] Art Bell:  
-It is a. You're a first time caller, right?
+It is a. You're a first-time caller, right?
 
 [01:53:06] Caller 7 (Matt):  
 I am indeed.
@@ -1235,7 +1235,7 @@ Right. Like I was a long term smoker for a long time. I smoked a pipe, so maybe 
 To me, that just describes how different we really are.
 
 [01:58:57] Art Bell:  
-Let's go to our first time caller line. You're on the air. Hello.
+Let's go to our first-time caller line. You're on the air. Hello.
 
 [01:59:02] Caller 9:  
 Hello.
@@ -1262,7 +1262,7 @@ Right. Okay, has there been any scientific evidence that acoustics, in combinati
 It's a good question. Yes, and there is scientific evidence. If you look at the EEGs of people who are, you know, having these types of sound therapy experiences, they're quite remarkable. I mean, I'm not qualified to interpret them, but they're, you know, they're pretty amazing. These are quite anomalous, you know, electrical brain states that these things cause. So that's a whole area, you know, and it's interesting that you know it goes back to really pretty ancient technologies. I mean, you know, indigenous people, ancient civilization, and all this stuff have often known of. They've known a long time for of the power of sound. You know, in combination with some of these things, or just by themselves, they can certainly induce altered states. So that's a whole area that is fascinating and is just beginning to emerge.
 
 [02:04:07] Art Bell:  
-All right, Professor, hold on a moment, and we'll get back to you. We're coming up on a break, so let me use the opportunity to say our public number is area code 952-225-5278. That's 952-225-5278. The first time caller line is area code 775-285-5800. Did you get that? I did forget to mention it. I brought this up, I think, during an open lines show, and then forgot to mention it again. But we do have it. Area code 775-285-5800.
+All right, Professor, hold on a moment, and we'll get back to you. We're coming up on a break, so let me use the opportunity to say our public number is area code 952-225-5278. That's 952-225-5278. The first-time caller line is area code 775-285-5800. Did you get that? I did forget to mention it. I brought this up, I think, during an open lines show, and then forgot to mention it again. But we do have it. Area code 775-285-5800.
 
 [02:04:49] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. According to reports, a photo submitted to `NJ.com` depicts what some are professing to be a clear image of the Jersey Devil. The photograph featuring a blurry background and a hairy dog-like four-legged creature suspended in mid-air was snapped at a golf course on New Jersey's Highway 9. The photographer writes, "I was just driving past the golf course in Galloway on Route 9 and had to shake my head a few times when I thought I saw a llama. If that wasn't enough, it then spread out leathery wings and flew off over the golf course." What is this creature? Is it a dog on a trampoline or the elusive Jersey native monster? Check it out on `dreadcentral.com`. It's common for teams to participate in rituals, but this one is a little different. A British footballer has reportedly participated in a pre-game voodoo ritual involving bloodletting. The Newcastle United striker, Papiss Cisse believed that a rival had placed a curse upon the team. Papiss and a teammate from the Ivory Coast visited a high priest for help. The two of them performed the ritual in hopes to end a bad season of missed goals placed upon them by alleged juju witchcraft. Another teammate noted, "It's one of those things you really couldn't believe at first." Papiss is very superstitious and became convinced of the curse.
@@ -1387,7 +1387,7 @@ That would be my guess.
 It's all. It looks like it's inputting, outputting the right way.
 
 [02:13:46] Art Bell:  
-Okay. Well, as you mentioned, that's Skype for you. Let's. You know what? We might have the caller back. That first time caller. Are you there?
+Okay. Well, as you mentioned, that's Skype for you. Let's. You know what? We might have the caller back. That first-time caller. Are you there?
 
 [02:13:54] Caller 10:  
 Hi. Yes.

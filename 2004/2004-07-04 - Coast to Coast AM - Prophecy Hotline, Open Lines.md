@@ -361,7 +361,7 @@ They come easily to me. Do you think the terrorists would try something to speci
 Well, it's like saying that you know, the baby wants some ice cream. You know. Yeah. I mean, they probably try. You know, it's so unfortunate. I heard on one of the radio stations a while ago they were saying, "I'm glad our guys are in Iraq fighting the Arabians instead of it happening in America," and I'm thinking, well, they're surrounded by enemies there. You know, it's horrible. I mean, in America, at least, you know, you have everybody watching out for stuff like this. You know,
 
 [00:35:26] Art Bell:  
-Well, hopefully so. I don't know how carefully we're watching. I mean, as I'm sure things have improved since 9/11, but as I pointed out, there was a great deal of confusion in our government when 9/11 began to occur. If you read the commission report, if you look at how events unfolded and the lack of communication between the towers, for example, and the military, and you know, it gives you pause to not exactly be fully in trust of our government when they say they are ready and they will take care of things and all the rest of it. Well, they weren't ready. There was much heroism, of course, in New York and elsewhere throughout the whole 9/11 business. But in terms of our government being prepared, I don't think you could say they were particularly. A first time caller line. You are on the air. Good evening.
+Well, hopefully so. I don't know how carefully we're watching. I mean, as I'm sure things have improved since 9/11, but as I pointed out, there was a great deal of confusion in our government when 9/11 began to occur. If you read the commission report, if you look at how events unfolded and the lack of communication between the towers, for example, and the military, and you know, it gives you pause to not exactly be fully in trust of our government when they say they are ready and they will take care of things and all the rest of it. Well, they weren't ready. There was much heroism, of course, in New York and elsewhere throughout the whole 9/11 business. But in terms of our government being prepared, I don't think you could say they were particularly. A first-time caller line. You are on the air. Good evening.
 
 [00:36:18] Caller 6 (Bob):  
 Good evening, Art.
@@ -469,7 +469,7 @@ Sure, you know, I'm not. I would never, sir, say it's impossible. I'm just sayin
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:58] Art Bell:  
-We're looking for the new American Idol of psychic ability. We're looking; it's a talent search. The truly talented out there, the prophets, the psychics, those who can see the immediate future, and that's keyword immediate. We're in open lines, so if you have some prediction that really has come to you in some second sight, some special way, a prediction of an event that's going to occur very soon, not in our far distant future, thank you very much, but a large event coming very soon, because a lot of us feel there is one. Then I'd like you to make that prediction. We're recording them, and we'll see. It's open lines, so all right, fine. You can call about anything you want to call about. I know there are a lot of people calling our lines are obviously stacked and full. But what I would like to urge is, if you don't have a vision, if you don't have a legitimate vision, then don't call, because I want the hit rate to be really high. So we really need those who have had legitimate, strong visions. And we'll see if something in the short term really does come true. Wouldn't that be something? First time caller line, you are on the air. Hello.
+We're looking for the new American Idol of psychic ability. We're looking; it's a talent search. The truly talented out there, the prophets, the psychics, those who can see the immediate future, and that's keyword immediate. We're in open lines, so if you have some prediction that really has come to you in some second sight, some special way, a prediction of an event that's going to occur very soon, not in our far distant future, thank you very much, but a large event coming very soon, because a lot of us feel there is one. Then I'd like you to make that prediction. We're recording them, and we'll see. It's open lines, so all right, fine. You can call about anything you want to call about. I know there are a lot of people calling our lines are obviously stacked and full. But what I would like to urge is, if you don't have a vision, if you don't have a legitimate vision, then don't call, because I want the hit rate to be really high. So we really need those who have had legitimate, strong visions. And we'll see if something in the short term really does come true. Wouldn't that be something? First-time caller line, you are on the air. Hello.
 
 [00:46:26] Caller 8:  
 Hello.
@@ -880,7 +880,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is, and we're searching for the truly talented, prophetic people out there, those who have visions and are willing to share them. Not just any visions in this case, but visions of things to come in the very, very near future. We want them, and we're sure getting them. And so far, they're very, very apocalyptic. With us, save one young lady; the rest of them are, I'll tell you, they're pretty rough stuff. We'll continue in a moment.
 
 [01:06:49] Art Bell:  
-You know, a lot of times when you have prophets on the air or people interpreting prophets, it's really hard to get the prophecy. I mean, they talk; they sort of talk around everything else in the world, and they never get quite down to, or if they do, it takes hours to get to it. The prophecy itself; otherwise, it should be over real quick, right? You go, and that's it. There's what's going to happen. Bye. Well, that isn't the way interviews go. But on a night like this, where we have all of you, the sensitive, the receptive, the visionaries, the mystics, who have really seen something, the prophecy comes really fast. So, stay right there. First time caller line, you're on the air. Hello.
+You know, a lot of times when you have prophets on the air or people interpreting prophets, it's really hard to get the prophecy. I mean, they talk; they sort of talk around everything else in the world, and they never get quite down to, or if they do, it takes hours to get to it. The prophecy itself; otherwise, it should be over real quick, right? You go, and that's it. There's what's going to happen. Bye. Well, that isn't the way interviews go. But on a night like this, where we have all of you, the sensitive, the receptive, the visionaries, the mystics, who have really seen something, the prophecy comes really fast. So, stay right there. First-time caller line, you're on the air. Hello.
 
 [01:07:32] Caller 13:  
 Hello, Art.
@@ -1681,7 +1681,7 @@ Gotcha. All right, there you have it. Within 18 months.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:07] Art Bell:  
-I think we're going to call this the Prophet Show, and of course, all of you are the prophets. So, if you've got a vision, truly a vision, not just to call up and be hear yourself on the air, but if you've got a real vision out there, something that's going to happen in the short term, I mean, very soon, then we want to hear from you. And I'll wager you that some of what you're hearing tonight is going to happen once again, ladies and gentlemen. The prophets. First time caller line. You're on the air. Hello. Hi. Hi.
+I think we're going to call this the Prophet Show, and of course, all of you are the prophets. So, if you've got a vision, truly a vision, not just to call up and be hear yourself on the air, but if you've got a real vision out there, something that's going to happen in the short term, I mean, very soon, then we want to hear from you. And I'll wager you that some of what you're hearing tonight is going to happen once again, ladies and gentlemen. The prophets. First-time caller line. You're on the air. Hello. Hi. Hi.
 
 [01:49:53] Caller 25 (Brianna):  
 This is Brianna from Chicago.
@@ -2347,10 +2347,10 @@ I see. So the correctional officers clued you in on all this?
 They did not clue me in on it, but they gave me hints along with the medical staff. Now I'm going to mention some keywords here.
 
 [02:18:58] Art Bell:  
-No, no, no, no keywords. What happens, you see, when you mention keywords is they get us like that. You ought to know that. You of so much experience with them and them, right? You should know that keywords are bad. You say certain keywords and they're right on you. First time caller line, you're on the air.
+No, no, no, no keywords. What happens, you see, when you mention keywords is they get us like that. You ought to know that. You of so much experience with them and them, right? You should know that keywords are bad. You say certain keywords and they're right on you. First-time caller line, you're on the air.
 
 [02:19:21] Caller 34:  
-Is this first time caller?
+Is this first-time caller?
 
 [02:19:23] Art Bell:  
 Yes.
@@ -2773,7 +2773,7 @@ Hello. Hi. Hi, this is Debbie from Spokane, Washington.
 Hello, Debbie.
 
 [02:39:14] Caller 41 (Debbie):  
-I'm a first time caller, and I'm a big fan. Love your show.
+I'm a first-time caller, and I'm a big fan. Love your show.
 
 [02:39:18] Art Bell:  
 Thank you.
@@ -2938,7 +2938,7 @@ Well,
 I think he's going to unite all the Arab countries, so it's going to be a focal point.
 
 [02:44:27] Art Bell:  
-Well, maybe, but I'll tell you, I don't know how much his own people, they already didn't think very much of him. After all, he was a pretty cruel dictator, right? But where was he found? He was down in a hidey-hole. We had to yank him out of this little pit that he was hiding in. So I wonder how his fellow countrymen look at him. You know, I really do. I guess we're going to find out. He's going to go on trial in Iraq. We have virtually, I believe, delivered him back to the Iraqis, or in the process of doing so, and so we'll know a great deal about what they think of him soon. First time caller line, you're on the air. Hello. Hello.
+Well, maybe, but I'll tell you, I don't know how much his own people, they already didn't think very much of him. After all, he was a pretty cruel dictator, right? But where was he found? He was down in a hidey-hole. We had to yank him out of this little pit that he was hiding in. So I wonder how his fellow countrymen look at him. You know, I really do. I guess we're going to find out. He's going to go on trial in Iraq. We have virtually, I believe, delivered him back to the Iraqis, or in the process of doing so, and so we'll know a great deal about what they think of him soon. First-time caller line, you're on the air. Hello. Hello.
 
 [02:45:12] Caller 44:  
 Hi.

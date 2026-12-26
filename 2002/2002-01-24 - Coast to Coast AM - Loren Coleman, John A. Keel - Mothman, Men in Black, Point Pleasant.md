@@ -1811,7 +1811,7 @@ Right.
 All right. John A. Keel, staying up very late with us, and believe me, he's been doing the rounds for the people who are releasing this movie. A lot of publicity, it's like all the time. So for him to spend this much time with us is really, really something. Your opportunity to talk with John A. Keel coming up next. The World Trade Center burned for almost three months-a very, very long time-but not the longest burning fire in the U.S. Find out what blaze has burned a lot longer in the February issue of the After Dark newsletter. You can also read about evidence of UFO activity that's been covered up by NASA and how Dan Aykroyd got involved in the case. Plus, levitation, nanotechnology, and much, much more-it's all in the February issue of the After Dark newsletter. Call now 1-888-727-5505 for only $39.95. You'll get two free issues. 14 for the price of 12. That number to subscribe 1-888-727-5505 or log on to `artbell.com`. Hit the library link to the secure server.
 
 [02:23:57] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:24:54] Art Bell:  
 Now I've learned about the Mothman. John A. Keel is my guest and in a moment we're going to open the phone lines. Should be something. Stay right there.
@@ -2186,7 +2186,7 @@ It would be frightening.
 That is the thought of nuclear war itself. Hold on, John. We'll be right back. John A. Keel is my guest. He's got a very good point there. The phoenix rising from the ashes would get about a foot off the ground and crash. I'm Art Bell.
 
 [02:47:26] Ross Mitchell (recording):  
-Call at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:47:48] Art Bell:  
 My guest is the author of The Mothman Prophecies, John A. Keel. If you have a question for him, and I can see many of you do, that's what the telephone is for. The Mothman Prophecies motion picture starring Richard Gere and many others is being released today nationwide. I repeat, today nationwide, and so you'll be seeing a story about the life of my guest.

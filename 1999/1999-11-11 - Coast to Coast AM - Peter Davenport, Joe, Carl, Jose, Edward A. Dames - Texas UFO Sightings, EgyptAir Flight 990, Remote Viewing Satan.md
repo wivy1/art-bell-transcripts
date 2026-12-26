@@ -262,7 +262,7 @@ All right. What I'd like to do is ask you and Peter to hold on for a moment. We'
 All right, let's go. We'll be right back.
 
 [00:19:36] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye,
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye,
 
 [00:20:34] Art Bell:  
 And we really are going to make radio history tonight because we're reporting one of those. Actually, two very brave men, and I really don't loosely use that, are coming forward. Pilot and co-pilot, both major airlines, driving the heavies, you know the big ones. Both had a sighting. You heard the tape, and you're going to hear it again. We're going to have them on at the top of the hour. In the meantime, we're going to chat a little more with this wonderful gentleman we call Joe, who is an air traffic controller in the Dallas-Fort Worth area. All of that coming up, and there's a lot to it. So, and then following that, of course, Ed Dames. So it's going to be quite a night. All right. Once again, Peter Davenport at the UFO Reporting Center in Seattle, Washington, and our our FAA controller from the Dallas-Fort Worth area, who we are calling Joe. Joe, welcome back.
@@ -523,7 +523,7 @@ They have a right to know, and the American government has a responsibility to s
 Well, that's why I asked Joe whether there was any official channel for him to go through his employer, the federal government, and report this, and there isn't, and that concerns me too. All right, Peter, hold it right there. We'll be back, and when we are, we're going to make radio history. Stay right there.
 
 [00:39:23] Ross Mitchell (recording):  
-Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:39:56] Art Bell:  
 Good morning, everybody. Ed Dames is coming up shortly, but before that, we have a little radio history to make. I don't think this has ever happened before. In the skies of Texas, high above the skies of Texas, there was a UFO spotted by two commercial airline crews. We have members of both of those crews on the line. In addition, we have Peter Davenport, the man to whom the report was made by the FAA. We had Joe, the FAA controller, on in the last hour. hour. So coming up in a moment, something I think you've never heard on commercial radio before. Don't touch that dial. All right, welcome back everybody. As I mentioned, we've got two members of two airline crews, both of which saw and reported the same thing. From the National UFO Reporting Center in Seattle. Once again, here is Peter Davenport. It happened in the skies over Texas. When, Peter?
@@ -1752,7 +1752,7 @@ Yes.
 Well, I had to ask. All right, Ed. Hold on. When we come back, we're going to tell you before going back into what what lies ahead for us all, and we are going to do that. Believe me, we're going to tell you how you can get involved in TRV yourself if you want to.
 
 [02:18:30] Ross Mitchell (recording):  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:19:03] Art Bell:  
 Be very careful about the rides you accept. I'm sure your mama told you not to accept rides from strangers in vehicles, right? Something Mama said. We'll get back to Ed Dames and it's going to get deeper and tougher to listen to. So be advised. Warning you, be advised.
@@ -2057,7 +2057,7 @@ Correct.
 All right, hold on. We'll do one more hour. My guest is Major Ed Dames, PsiTech's Major Ed Dames. I'm Art Bell, and this, of course, is the ever strange Coast to Coast AM. Touch not that dial.
 
 [02:40:28] Ross Mitchell (recording):  
-From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:41:04] Art Bell:  
 Do you think Lennon was a prophet or just a dreamer?

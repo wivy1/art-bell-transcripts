@@ -821,7 +821,7 @@ Okay.
 And we'll be all set.
 
 [01:42:37] Caller 7 (Joe):  
-Didn't know you could hear me in the background a bit. I am a first time caller, even though I've been listening to you since. God, I'd say the beginning of the '90s, if not like early, early '90s.
+Didn't know you could hear me in the background a bit. I am a first-time caller, even though I've been listening to you since. God, I'd say the beginning of the '90s, if not like early, early '90s.
 
 [01:42:51] Art Bell:  
 Everybody seems like they want to remind me of this.
@@ -1204,7 +1204,7 @@ Hi, Art.
 Sounded like I was interrupting a
 
 [02:07:52] Caller 13 (Gary):  
-First time caller.
+First-time caller.
 
 [02:07:53] Art Bell:  
 It sounded like I was interrupting a conversation you were having.
@@ -1498,7 +1498,7 @@ Hello, is this me, Art?
 Only you know that for absolute certain, but it sounds like you.
 
 [02:20:39] Caller 17:  
-Oh, okay. Well, I didn't know. You know, I've been holding a little bit through some other people, but longtime listener and first time caller.
+Oh, okay. Well, I didn't know. You know, I've been holding a little bit through some other people, but longtime listener and first-time caller.
 
 [02:20:48] Art Bell:  
 Well, thank you. It's great to have you. We don't screen calls here, obviously. So,

@@ -17,7 +17,7 @@ There there's a story. You know I don't know about these, and I don't know about
 
 This is pretty wild stuff. I know.
 
-What is more, programs on launching people to other times have been started. The CIA and FBI are fighting in trying to gain control over the project that may change the course of history. It is not clear when the U.S. federal authorities will approve the experiment. Now, I, you know, go look for this yourself if you want to confirm it. You can get to Pravda on the web, and the name of the article is "Time Can Be Turned Back." 3/1/2004, published 3/1/2004. And I know a lot of you are going to want to go and look for this. It is so intriguing. The whole concept of time, the concept of time travel, the whole thing is a mind blower for me. I've always been totally fascinated by it, and here is an article claiming there's this gray, whirling mass straight at the South Pole that turns watches back and may even allow travel in time and straight at the South Pole. Now I don't know. I don't think it's a joke. It might be. I I you know, but I pulled it from Pravda. So go find the article yourself and see what you think of it. I was I was sort of blown away, say the least. All right, let's so that we have time to get calls, which I definitely want to get to. Let's plunge in, huh? First time caller line, you're on the air. Hello.
+What is more, programs on launching people to other times have been started. The CIA and FBI are fighting in trying to gain control over the project that may change the course of history. It is not clear when the U.S. federal authorities will approve the experiment. Now, I, you know, go look for this yourself if you want to confirm it. You can get to Pravda on the web, and the name of the article is "Time Can Be Turned Back." 3/1/2004, published 3/1/2004. And I know a lot of you are going to want to go and look for this. It is so intriguing. The whole concept of time, the concept of time travel, the whole thing is a mind blower for me. I've always been totally fascinated by it, and here is an article claiming there's this gray, whirling mass straight at the South Pole that turns watches back and may even allow travel in time and straight at the South Pole. Now I don't know. I don't think it's a joke. It might be. I I you know, but I pulled it from Pravda. So go find the article yourself and see what you think of it. I was I was sort of blown away, say the least. All right, let's so that we have time to get calls, which I definitely want to get to. Let's plunge in, huh? First-time caller line, you're on the air. Hello.
 
 [00:15:41] Caller 1:  
 Hi, is it there?
@@ -65,7 +65,7 @@ Flown a what?
 Ornithopter. That's a flying machine that flies by flapping its wings.
 
 [00:17:16] Art Bell:  
-Well, I've seen attempts of that on video, but they always crashed real fast. I've had dreams where I did real well, and I was able to flap my wings and fly. That's about it, though. With respect to your first question, sir, my I know a fair amount about dowsing. My wife is a dowser. I've watched her find water again and again. She can do it. And I here's a very brief little story for you. We were going to buy a house in an area where I'm now thankful we didn't. Here in the Pahrump Valley, was up on way up on a hill. You know, a place a ham radio operator would choose, right? Up on a hill, and it was pretty rocky, and so before when we were in, you know, sort of thinking about buying property, Ramona took a couple of coat hangers, turned them into a dowsing setup, and went down into the very far, far corner of the property, an unlikely place I thought, and said, "Here, here's water." Well, that property went undeveloped for several years, and it's funny. Once it was finally developed, this is pretty interesting. They put a house on it. They drilled one well, and it went. It was dry. They went. Then they pulled the rig up and moved the rig to a second point where Ramona had indicated they should, and there was water. So you know, does dowsing work? I think it does. How does it work? I don't have the slightest idea. First time caller line, you're on the air.
+Well, I've seen attempts of that on video, but they always crashed real fast. I've had dreams where I did real well, and I was able to flap my wings and fly. That's about it, though. With respect to your first question, sir, my I know a fair amount about dowsing. My wife is a dowser. I've watched her find water again and again. She can do it. And I here's a very brief little story for you. We were going to buy a house in an area where I'm now thankful we didn't. Here in the Pahrump Valley, was up on way up on a hill. You know, a place a ham radio operator would choose, right? Up on a hill, and it was pretty rocky, and so before when we were in, you know, sort of thinking about buying property, Ramona took a couple of coat hangers, turned them into a dowsing setup, and went down into the very far, far corner of the property, an unlikely place I thought, and said, "Here, here's water." Well, that property went undeveloped for several years, and it's funny. Once it was finally developed, this is pretty interesting. They put a house on it. They drilled one well, and it went. It was dry. They went. Then they pulled the rig up and moved the rig to a second point where Ramona had indicated they should, and there was water. So you know, does dowsing work? I think it does. How does it work? I don't have the slightest idea. First-time caller line, you're on the air.
 
 [00:18:56] Caller 3 (Mark):  
 Yeah, this is Mark from Garden City, Michigan.
@@ -110,7 +110,7 @@ Hey, hey, hey, yo! Oh.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:16] Art Bell:  
-Those are really serious drums, aren't they? How you doing, everybody? It's the weekend. It's a Saturday night. We're in open lines. We've got a fascinating guest coming up in the second hour. So, remain where you are. Let us see what awaits on this Saturday night, shall we? First time caller line. You are on the air. Good evening, morning, whatever. Hi.
+Those are really serious drums, aren't they? How you doing, everybody? It's the weekend. It's a Saturday night. We're in open lines. We've got a fascinating guest coming up in the second hour. So, remain where you are. Let us see what awaits on this Saturday night, shall we? First-time caller line. You are on the air. Good evening, morning, whatever. Hi.
 
 [00:23:50] Caller 4 (Patricia):  
 Hi.
@@ -2122,7 +2122,7 @@ There's not even a scintilla of doubt in your mind that it was God who spoke to 
 No, there's no doubt whatsoever.
 
 [02:13:20] Art Bell:  
-Okay, let's see. First time caller line, you're on the air with Benjamin Baruch. Hello.
+Okay, let's see. First-time caller line, you're on the air with Benjamin Baruch. Hello.
 
 [02:13:27] Caller 11:  
 Hello.
@@ -2724,7 +2724,7 @@ Well, that's pretty unusual, all right. And I assume that it's available then th
 Well, it is carried by or was carried, I should say, by a number of bookstores around the country. It's being republished. It may be on Amazon. At the moment, it's not, but it will be available through the website, and it's available both in electronic form as well as a hard copy.
 
 [02:43:57] Art Bell:  
-All right, excellent. First time caller line. You're on the air with Benjamin Baruch.
+All right, excellent. First-time caller line. You're on the air with Benjamin Baruch.
 
 [02:44:02] Caller 21 (Gwen):  
 Hello.

@@ -1401,7 +1401,7 @@ It is, and my guest is Howard Bloom. A number of you out there, some number of y
 I'm absolutely prepared. I've got my bulletproof vest on.
 
 [02:14:02] Art Bell:  
-You may need it. First time caller line, you're on the air with Howard Bloom. Good morning.
+You may need it. First-time caller line, you're on the air with Howard Bloom. Good morning.
 
 [02:14:07] Caller 10 (Joe):  
 Hi, Howard. This is Joe from Michigan. Ah, I was just wondering about should we be more worried about the North Koreans developing weapons of mass destruction, or could that be another orchestrated thing by the Chinese?
@@ -1557,7 +1557,7 @@ Can I ask one more quick question? What I've heard, and I don't know much about 
 Why I must confess I don't know a thing about it.
 
 [02:24:28] Art Bell:  
-Okay, it's basically, and I don't know a lot about it either. But I guess some new horizontal drilling technique that's supposed to hit more oil. I don't know, so I'm with you, Howard. I can't really comment. First time caller line, you're on the air with Howard Bloom. Good morning.
+Okay, it's basically, and I don't know a lot about it either. But I guess some new horizontal drilling technique that's supposed to hit more oil. I don't know, so I'm with you, Howard. I can't really comment. First-time caller line, you're on the air with Howard Bloom. Good morning.
 
 [02:24:43] Howard Bloom:  
 Can I just say one thing about that, Art?
@@ -1569,7 +1569,7 @@ You may.
 If it's another oil technology, then screw it.
 
 [02:24:48] Art Bell:  
-Yeah, it is. First time caller line. You're on the air. Hello.
+Yeah, it is. First-time caller line. You're on the air. Hello.
 
 [02:24:53] Caller 15:  
 Hello.
@@ -1773,7 +1773,7 @@ All right, do as he said. Do as he said, and check the DCN site and see what the
 Okay.
 
 [02:39:27] Art Bell:  
-All right, thank you very much. First time caller line, you're on the air with Howard Bloom. Hi.
+All right, thank you very much. First-time caller line, you're on the air with Howard Bloom. Hi.
 
 [02:39:33] Caller 18 (Charlie):  
 Hi, Charlie in Connecticut.
@@ -1893,7 +1893,7 @@ Yep.
 And American automakers have been far more slow than the Japanese to say the least. The Japanese have the Prius out there, and it's selling like crazy. And the hybrid cars that we're working on haven't even hit the streets yet. So you're right. We're being very sluggish. However, a caller who called in a few minutes ago and said the hybrid car was just a stopgap was also right. We've got to go beyond that.
 
 [02:47:11] Art Bell:  
-We're still turning out U.S. SUVs. First time caller line, you're on the air with Howard Bloom. Hi.
+We're still turning out U.S. SUVs. First-time caller line, you're on the air with Howard Bloom. Hi.
 
 [02:47:17] Caller 22:  
 Yeah, hello?

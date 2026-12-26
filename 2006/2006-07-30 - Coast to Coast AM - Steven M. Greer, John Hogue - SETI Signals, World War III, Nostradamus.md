@@ -782,7 +782,7 @@ All right, well, listen, hon. With some of the prophecy that's been going on for
 Well, I'm trying to pick my brain to see if there's something in there about that. I'm thinking about Polynesian prophecies. I'm thinking about what Edgar Cayce said. know, it's actually Alaska is referred to a lot in Earth changes prophecies. So is Hawaii. You know, predictions about tidal waves and and things of that ilk. But can't think of anything. You know, I you know, I bet I said something in that book that's under the tarp in Hawaii, but I just can't remember.
 
 [02:15:28] Art Bell:  
-All right, that's good enough for me. First time caller line. You're on the air with John Hogue and Art Bell. Hi.
+All right, that's good enough for me. First-time caller line. You're on the air with John Hogue and Art Bell. Hi.
 
 [02:15:33] Caller 5:  
 Hello, Art.
@@ -862,7 +862,7 @@ Yes. Good evening, John. Good evening, Art. I'm calling from Anchorage, Alaska. 
 Yeah, yeah, I do. I think that it may take 30 years. It may take exhaustive war and self destruction of a lot of things. I think that element is in all religions. It's there is a movement as strong in Christianity that that is seeing. In fact, in the last week, a lot of evangelical speakers are absolutely livid and happy about the fact that it looks like the apocalypse is around the corner. I have, in my own contacts in Islam, seen people as bright-eyed about doomsday on their side too, and in the middle of all that are a lot of good, moderate people who just who want to try to understand the mystery in the guides that it's been given to them, either through Jesus or Muhammad. And eventually, what's going to happen? They're going to be like that Richard Nixon silent majority. Eventually, with all the trouble and stuff, that voter apathy, that that religious apathy will finally get busted, and the impatience to change will happen, and the radicals on both sides will be hosed down, so to speak.
 
 [02:26:07] Art Bell:  
-Yeah, I hope it's not before we're all all the rest of us are hosed down. First time caller line, you're on the air with John Hogue. Hello.
+Yeah, I hope it's not before we're all all the rest of us are hosed down. First-time caller line, you're on the air with John Hogue. Hello.
 
 [02:26:14] Caller 8 (Ronnie):  
 Hi, this is Ronnie. I'm calling from Pennsylvania. It's a pleasure talking to you, Art.

@@ -180,7 +180,7 @@ Hello.
 Hello.
 
 [00:32:11] Caller 4:  
-Yes. Hi. Longtime listener, first time caller. Proud member of the U.S. Air Force.
+Yes. Hi. Longtime listener, first-time caller. Proud member of the U.S. Air Force.
 
 [00:32:16] Art Bell:  
 Well, all right. That happened to be my choice as well, the U.S. Air Force. Well, welcome, sir.

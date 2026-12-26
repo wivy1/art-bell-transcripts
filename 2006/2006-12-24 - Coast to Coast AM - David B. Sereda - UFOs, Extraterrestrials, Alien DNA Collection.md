@@ -862,7 +862,7 @@ Yeah, but if you even know what part of the message is, what they're saying, I w
 I think they're teaching us how to build a spaceship, how to build and a wave energy generator that is the secret to their propulsion systems. That's what I believe is going on in a nutshell. The details of that are in my book Singularity. So, but you really need to look at the diagrams when you look at the wave model diagrams side by side with the crop circle. It's pretty stunning.
 
 [01:50:27] Art Bell:  
-Okay, all right. First time caller line, Andrew in San Diego. You're on with David Sereda.
+Okay, all right. First-time caller line, Andrew in San Diego. You're on with David Sereda.
 
 [01:50:32] Caller 10 (Andrew):  
 Hello, hello,
@@ -1135,7 +1135,7 @@ Go ahead, David.
 Say to us that I mean, the rainforests produce about one third of the oxygen on the planet, and the kelp and the seaweed and the phytoplankton produce two thirds of the oxygen. But we already know this. I mean, we don't need someone to say that they were abducted by aliens and the alien said you got to fix the rainforest. I mean, I planted 1.3 million trees over 22 years with my own hands and back, and I have nothing financially to show for it. But that I mean, with all the tree planters working out there, if you have global warming, the western pine beetle, the advance of the western pine beetle is going to wipe out a lot of that forest anyway, a great portion of it, and that means more, you know, CO2s and more global warming. We don't, you know, to say that someone's coming here to tell us that yeah, you got to get it together down there. That doesn't mean as much as someone coming here and saying, here's the answer. It's you need to advance your technology, especially in the energy area. I mean, we've got great advances in stereo equipment, and cars, and computers, and telecommunications, wonderful stuff, high definition TVs. But the energy that's running everything has not. We have not undergone a major transformation in that area. That's all we need to fix. If we fix the energy in this in the pollution, the the to our oceans, and we save the oxygen-producing environments, we'll make it. Those are the two big things we need to work on, but we don't need you know for someone to make an announcement that extraterrestrials are coming here, like in the movie The Abyss. It's just like the movie The Abyss you're talking about, and to tell us what's so obvious to us, that that to me is not a very compelling story, because they're not saying anything we don't already know. It's like you fly all the way here in a spaceship, and this huge spaceship comes and abducts this guy up, and that's all they have to say. That's not enough. They should know way more than that.
 
 [02:16:57] Art Bell:  
-All right, David, let's go to the first time caller line. I don't have a name or a place, but it doesn't matter. You're on the air with David Sereda.
+All right, David, let's go to the first-time caller line. I don't have a name or a place, but it doesn't matter. You're on the air with David Sereda.
 
 [02:17:06] Caller 15 (Johnny):  
 Great. This is Johnny from Dallas.

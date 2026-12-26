@@ -17,7 +17,7 @@ Check out some of their harmony. I mean, it's unbelievable, and their octave cha
 Good morning, everybody. About to launch into unscreened open lines coming up next. You'll stay right where you are. Anything goes as usual.
 
 [00:23:53] Art Bell:  
-Into the night we now go. First time caller line, you're on the air. Hello there. Hello. Yes, hello.
+Into the night we now go. First-time caller line, you're on the air. Hello there. Hello. Yes, hello.
 
 [00:24:01] Caller 1:  
 Yes, I wanted to comment on the thing you said earlier about the chips being implanted into people.

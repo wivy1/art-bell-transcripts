@@ -2104,7 +2104,7 @@ Hey, what's up? How are you doing today?
 I'm just spiffy.
 
 [02:53:35] Caller 28 (Mike):  
-Well, yeah. First time caller. I just want to say before I tell you, before I actually ask a couple questions, I was going to say, you know, big fan. Actually stumbled across. I found out about you through YouTube. I stumbled across some of your videos just when I was surfing through YouTube a couple months back, and then found out you're off the radio through Wikipedia. Then found out you were back on the radio. It's just it's cool to actually be able to talk to you, though. So I want to say that.
+Well, yeah. First-time caller. I just want to say before I tell you, before I actually ask a couple questions, I was going to say, you know, big fan. Actually stumbled across. I found out about you through YouTube. I stumbled across some of your videos just when I was surfing through YouTube a couple months back, and then found out you're off the radio through Wikipedia. Then found out you were back on the radio. It's just it's cool to actually be able to talk to you, though. So I want to say that.
 
 [02:54:01] Art Bell:  
 Oh, thank you.

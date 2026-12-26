@@ -1936,7 +1936,7 @@ Oh, I must logged in on my brother's instead.
 I see. Okay.
 
 [03:08:50] Caller 17 (Heather):  
-Anyway, first time caller, and I've just started listening as well. Love the show.
+Anyway, first-time caller, and I've just started listening as well. Love the show.
 
 [03:08:55] Art Bell:  
 Thank you.

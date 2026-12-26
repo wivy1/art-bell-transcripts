@@ -1358,7 +1358,7 @@ Uh huh. Well, that's a good point. There are people, in fact, who are blackliste
 I am aware of that. Yes.
 
 [02:02:53] Art Bell:  
-Okay, first time caller line, Frank in St. Louis. You're on with Seth Shostak.
+Okay, first-time caller line, Frank in St. Louis. You're on with Seth Shostak.
 
 [02:02:59] Caller 11 (Frank):  
 Thank you for taking my call.

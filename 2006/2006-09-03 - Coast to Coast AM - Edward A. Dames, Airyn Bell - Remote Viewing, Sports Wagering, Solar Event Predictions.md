@@ -956,7 +956,7 @@ There is indeed a creature here that they call Aswang, and it is apparently a pe
 It sounds like the equivalent of the Navajo shapeshifter. Yes, of course I would. Those things are always enticing. There, that's part of the fun of being a remote viewer, rather than looking for bodies and you know above or below ground or underwater. What the way we pursue something like this and my students know this. This is called a topical search where we're not quite sure what the question is. So we grab a reference to the in this case perhaps an English transliteration of the word a good one, and we attack the problem with about six remote viewing probes, six separate remote viewing sessions, and we see if there's any common denominator between in and amongst the six sessions. If there is, we turn the focus on that, and see what we're dealing with or whether it's purely a concept or whether it spans the idea of a real thing and a concept, or whatever we're dealing with. So I'd be glad to tackle it. I can do that myself.
 
 [02:04:39] Art Bell:  
-Well, without the she was so utterly. I mean, we talked about this for a couple of hours, and she was so completely adamant about it that I really do want to know about it. And so I figure you're the guy to ask. All right, we've got a million phone calls waiting for you, and as usual, I cannot guarantee it will be friend or foe. It could can easily be either one. So let's see what awaits you. And don't forget that Aswang is your target, and I don't know whether you actually have to look at the Philippines. Whether this is something that we call, you know, that we know elsewhere in the world, we call it something else. Yeah. Okay. We can right. First time caller line. I'm sorry. First time caller line. You're on the air with Major Ed Dames.
+Well, without the she was so utterly. I mean, we talked about this for a couple of hours, and she was so completely adamant about it that I really do want to know about it. And so I figure you're the guy to ask. All right, we've got a million phone calls waiting for you, and as usual, I cannot guarantee it will be friend or foe. It could can easily be either one. So let's see what awaits you. And don't forget that Aswang is your target, and I don't know whether you actually have to look at the Philippines. Whether this is something that we call, you know, that we know elsewhere in the world, we call it something else. Yeah. Okay. We can right. First-time caller line. I'm sorry. First-time caller line. You're on the air with Major Ed Dames.
 
 [02:05:22] Caller 8:  
 Hello, Art. Hello, Ed.
@@ -1040,7 +1040,7 @@ Okay, there you are. Of course, a lot of people served me up warnings before I l
 I have to mention one thing though about when in terms of natural psychics, and I've said this many times before on your show what I do as a coach is can take a natural psychic and allow them to realize their potential like they've never realized it before, or would never without rigorous, standardized training, systematic training. Just like a, think of me as an NBA coach. I mean, NBA scout out there in Harlem, and you see some kid running rings around his peers or his classmates. Come here, son. You take the kid to a training camp, and if they're willing to toe the line and do what you say, they have the potential not only to be a professional, but to be an all star.
 
 [02:12:27] Art Bell:  
-Okay, first time caller, line. You're sorry. You're on the air with Major Ed Dames.
+Okay, first-time caller, line. You're sorry. You're on the air with Major Ed Dames.
 
 [02:12:33] Caller 11 (George):  
 Hello, my name is George. I'm calling from Albany, New York, and I'm signed up for the advanced course with Major Dames, and I wanted to know if he was going to teach the wagering protocols in that course.
@@ -1250,7 +1250,7 @@ Okay, all right. No, that's a good question. We are in a war, and there's no que
 I mentioned on your show two years ago that World War III already started. It's just a slow burn, and it's going to start by fits and starts. But no, I honestly, geophysics will geopolitics will be overcome by geophysics. So you won't have to worry about outcomes. The outcome will be decided by planetary things.
 
 [02:23:59] Art Bell:  
-Okay. First time caller line. Your turn with Major Ed Dames.
+Okay. First-time caller line. Your turn with Major Ed Dames.
 
 [02:24:03] Caller 17:  
 Hi, Art, hi Ed, how you guys doing?
@@ -1379,7 +1379,7 @@ I see. Okay, so you've been looking yourself. In other words, you took the train
 Well, yes. Originally, I went to meet Ed at the his Mind Dazzle workshop held in Los Angeles just south of LAX at an airport, and then I continued to stay in contact with Ed, asking him the entire time every time I met him, and also you know several contacts through email to help me. And after years of pursuing him, he finally said that he would, and so, which I do appreciate.
 
 [02:31:10] Art Bell:  
-All right, I'm sorry he's not here to answer that for you. Obviously, I can't answer it for him. That's a tough one. But if you have taken the training, I would presume that you're following it yourself. At any rate, that's something he can answer if we get him back. I have no idea what has happened. No idea at all. It's pretty unusual to lose a guest, particularly one that's stateside, and not be able to get him back on. That's very, very unusual. First time caller line, you're on the air. Hi,
+All right, I'm sorry he's not here to answer that for you. Obviously, I can't answer it for him. That's a tough one. But if you have taken the training, I would presume that you're following it yourself. At any rate, that's something he can answer if we get him back. I have no idea what has happened. No idea at all. It's pretty unusual to lose a guest, particularly one that's stateside, and not be able to get him back on. That's very, very unusual. First-time caller line, you're on the air. Hi,
 
 [02:31:39] Caller 22 (John):  
 Hi. How you doing?

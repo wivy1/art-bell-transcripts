@@ -529,7 +529,7 @@ Hello, Art.
 Hey, Justin.
 
 [00:38:20] Caller 6 (Justin):  
-I'm from Ohio. I'm a first time caller. I love your show. I just started listening since you came back.
+I'm from Ohio. I'm a first-time caller. I love your show. I just started listening since you came back.
 
 [00:38:25] Art Bell:  
 Thank you. How did you? Can I ask a question? How did you find out that we were back?
@@ -1690,7 +1690,7 @@ So scared, she squeaked.
 She did. It was-it was insane.
 
 [01:39:24] Art Bell:  
-All right, sir. Thank you very much for the call. I love the part about her climbing in the car, turning the key on, and peeling out, leaving you to deal with this horrible, grotesque thing that causes people to squeak. Just bad, bad, bad. All right, folks. We're in the last hour here, so I guess let me recite the phone numbers. If you would like to join us, if you have had an inhuman encounter, then we have an inhuman encounter line. That means those of you who have had a, at the very least, a face to face encounter, kind of like this man just described, with something clearly not human. If that's you, it's area code 575-208-7787. Area code 575-208-7787. And if you're a first time caller to the program, it's area code 775-285-5800. Then, of course, Skype MITD51 in North America. And remember, just talk directly into the phone, no speaker phones. If you doubt whether your Skype is working, there's this thing called the Skype Echo Server. You can talk into it and listen to how it comes back, and you'll know whether you're going to sound good before you call. So there you have it.
+All right, sir. Thank you very much for the call. I love the part about her climbing in the car, turning the key on, and peeling out, leaving you to deal with this horrible, grotesque thing that causes people to squeak. Just bad, bad, bad. All right, folks. We're in the last hour here, so I guess let me recite the phone numbers. If you would like to join us, if you have had an inhuman encounter, then we have an inhuman encounter line. That means those of you who have had a, at the very least, a face to face encounter, kind of like this man just described, with something clearly not human. If that's you, it's area code 575-208-7787. Area code 575-208-7787. And if you're a first-time caller to the program, it's area code 775-285-5800. Then, of course, Skype MITD51 in North America. And remember, just talk directly into the phone, no speaker phones. If you doubt whether your Skype is working, there's this thing called the Skype Echo Server. You can talk into it and listen to how it comes back, and you'll know whether you're going to sound good before you call. So there you have it.
 
 [01:41:00] Art Bell:  
 Let's go to the first-time caller line. You're on the air.
@@ -2035,7 +2035,7 @@ Thank you, my friend.
 Bye.
 
 [01:52:23] Art Bell:  
-See you later. All right, we're going to have a talk on the fast blast for the end, but not yet. I just want you all thinking about it. It's going to be only on the phone. I cannot do fast blast with Skype because people can never quickly enough get there. You know, maybe I could. I think though that they would not get their devices turned down fast enough, so we'll hold it to phone for this week. Maybe I'll add Skype to fast blast next week. York, Pennsylvania, I believe it is first time caller.
+See you later. All right, we're going to have a talk on the fast blast for the end, but not yet. I just want you all thinking about it. It's going to be only on the phone. I cannot do fast blast with Skype because people can never quickly enough get there. You know, maybe I could. I think though that they would not get their devices turned down fast enough, so we'll hold it to phone for this week. Maybe I'll add Skype to fast blast next week. York, Pennsylvania, I believe it is first-time caller.
 
 [01:53:05] Caller 22:  
 Hello,
@@ -2140,7 +2140,7 @@ It was like really strange.
 Well, guardian angels, huh? I wouldn't test that theory any more than I'd eat a light bulb for real.
 
 [01:58:06] Art Bell:  
-Let's go to. I have no idea what this is. First time caller line. You're on the air.
+Let's go to. I have no idea what this is. First-time caller line. You're on the air.
 
 [01:58:13] Caller 18 (Larry):  
 Art Bell, this is Larry again.

@@ -99,7 +99,7 @@ White creatures hanging on
 Your own. But that was only in a dream. I woke up, and the next day I did everything just fine. And then, as I was driving down the road, it's kind of like a déjà vu. All of a sudden, I hear myself over that radio.
 
 [00:16:05] Art Bell:  
-There you were. Well, it happens to me all the time. Although in my case, I'm usually listening to a show that I just did a few hours earlier. Now, taking what you said seriously, I would discard the alien aspect, probably, of what you just said, and imagine a more earthly reason for what happened to you. But hearing your own voice on the radio, AM or FM, is always a very bad sign. First time caller line. You are on the air. Cheerio.
+There you were. Well, it happens to me all the time. Although in my case, I'm usually listening to a show that I just did a few hours earlier. Now, taking what you said seriously, I would discard the alien aspect, probably, of what you just said, and imagine a more earthly reason for what happened to you. But hearing your own voice on the radio, AM or FM, is always a very bad sign. First-time caller line. You are on the air. Cheerio.
 
 [00:16:34] Caller 2 (Chris):  
 Yes, Art. How are you doing?
@@ -147,7 +147,7 @@ We have the best military in the world. Period. There's no even argument about t
 After Dark Newsletter. Subscribe now by calling toll free 1-888-727-5505.
 
 [00:22:25] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:59] Art Bell:  
 Ramona and myself were very very lucky. We had an opportunity to fly supersonic in the Concorde to Paris before they actually retired the Concorde, which was very recently. But don't worry. If you didn't get a chance to fly supersonic, then hang on because this announcement from Moscow-a new aircraft that you could fly in for a few bucks anyway-and go. Well, say, how does Moscow to New York in one hour sound? Russian aerospace experts say they could be just 10 years away from developing an aircraft capable of doing exactly that-Moscow to New York in less than an hour, dubbed the Cosmoplane. Get this: the 250-foot-long aircraft would fly at a height of 650,000 feet and carry up to 1,200 people at speeds of up to 18,000 miles an hour. Whoo-hoo! That's escape velocity. Plans for the Cosmoplane have been unveiled by experts from the Russian Aviation Institute at the International Aviation Aeronautics 2003 exhibition in the Russian capital. Now, this thing would be big. It would be round in shape, round, round, weighing up to 800 tons. The g forces during the flight would be only similar to those experienced in an Express Lift elevator. You know, the Cosmoplane flight from Moscow to New York will take about 50 minutes to Tokyo, 53 minutes, and to Sydney, Australia, in 66 minutes. Ooh, baby, that's moving. But should you desire a seat, a plane seat here will not be cheap. Initial calculations by MAI, the organization doing this, I guess, suggest that a ticket would cost at least 10,000 English pounds. We'll be right back.
@@ -260,7 +260,7 @@ It sure looks that way, sir. Yeah, it looks that way to me.
 And also, it seems to me also that Saddam is very popular, more popular than what the news media here in the United States is letting on. I mean, there's no way in the world that this guy could be hiding out for months if he wasn't, you know, very popular.
 
 [00:30:12] Art Bell:  
-Well, but but but wait a minute. Your first statement might explain that. You said he was anticipating this kind of reaction to our invasion, should it happen. And I agreed with you there. But if he anticipated that that whole thing, then he would have certainly. We know how paranoid he is, with good cause. You know, been many assassination attempts, so that will make you paranoid. And so one would assume that since he knew we were about to invade, he would prepare adequately To be able to hide from us, and would probably have killed anybody who knew about his little secret locations and his little secret underground. Who knows what, right? So I think you were right about the first part, but I question, or rather, wrong about the first part with regard to our motivation. If we had that motivation, then we would have made it a loan, and could have made it a loan, just with a vote. But we decided not to. First time caller line, you're on the air. Hello. Wait a minute here. Now you're on the air. Hi.
+Well, but but but wait a minute. Your first statement might explain that. You said he was anticipating this kind of reaction to our invasion, should it happen. And I agreed with you there. But if he anticipated that that whole thing, then he would have certainly. We know how paranoid he is, with good cause. You know, been many assassination attempts, so that will make you paranoid. And so one would assume that since he knew we were about to invade, he would prepare adequately To be able to hide from us, and would probably have killed anybody who knew about his little secret locations and his little secret underground. Who knows what, right? So I think you were right about the first part, but I question, or rather, wrong about the first part with regard to our motivation. If we had that motivation, then we would have made it a loan, and could have made it a loan, just with a vote. But we decided not to. First-time caller line, you're on the air. Hello. Wait a minute here. Now you're on the air. Hi.
 
 [00:31:19] Caller 5 (Tara):  
 Hi, my name's Tara from Baton Rouge, Louisiana.
@@ -554,7 +554,7 @@ All right. I'll look for it. Thank you. I mean, you never know, folks. But what 
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
 [00:43:28] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:17] Art Bell:  
 Welcome to the best overnight radio program in the world. And by the way, if your radio station does not carry both Sunday and Saturday nights of Coast to Coast AM, or misses any other day of the week, call them up and say, "Hey, what's up? You got that lame stuff on when you could have Coast to Coast AM on." So, but you know, you want to be very flint. Actually, say it very flintly. All right, coming up. Remember, at the beginning of the program, we talked a little bit about bugs, and maybe I'll tell a little more of my story here, but not much. Coming up, Roger Tolces. He's a Los Angeles private investigator. He specializes in electronic countermeasures. In the past 30 years, he's swept over, get this, 2,500 locations for bugs and wiretaps. Has worked for millionaires, gangsters. That'll be interesting. Movie stars, superstar athletes, pornographers, cult leaders, politicians, doctors, lawyers, real estate moguls, psychics, UFO contactees. I suspect that was thrown in for our benefit. Gamblers, casinos. Oh, I bet they do a lot of that. Sports betting operations, boiler room operators, smugglers, union leaders, aircraft builders, soldiers of fortune, madams, cult deprogrammers, diplomats, and arms dealers. Ha! There's a group. In recent years, his business has included helping victims of electronic harassment. Electronic harassment takes place if someone uses any sort of electronic device to aid them in invading your person or property, or for the purpose of gathering information illegally, or for the purpose of causing physical harm. Mr. Tolces uses over $100,000 of high tech equipment to identify the sources of electronic harassment. In a moment, Roger Tolces, stay right there.
@@ -817,7 +817,7 @@ Interesting. We'll be right back. Microphones, cameras. You can hear and see for
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
 [01:05:31] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:06:07] Art Bell:  
 My guest is Roger Tolces, and he's in the business of bugs. If not planting them, certainly why? That would be illegal. And certainly finding them for people. And what a group he's found them for, or searched anyway. We'll talk about some of that in a moment. I must admit, I'm shocked at the cell phone thing. Now, I understood that cell phones could certainly be tracked. I mean, anybody who's seen any of the recent police shows knows that. You know, a 911 call is made or whatever, and they quickly identify the exact location or very close by whatever cell is reporting back the usage. But I did not know that even when your cell phone is off, it's tracking where you go, and that information is being maintained somewhere. That was a surprise to me, Roger.
@@ -1099,7 +1099,7 @@ Physically ill, yeah. And some cases, you get cancer in the long run.
 That's pretty rough stuff. All right, hold it right there, and we'll be right back after the news. I'm going to go take a look at that website. I suggest you do the same thing. And I suppose for those of you that don't need these kind of ideas, you might not want to be listening to this part tonight.
 
 [01:26:59] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:27:38] Art Bell:  
 This comes under the category of holy crap. I'm not kidding you. You're going to have to follow the same directions I did, and it's very simple. Go to the Coast to Coast AM website, all right, and click on Roger's link right there, if you would please. We've got it laid out for you under tonight's guest. Just click on his link, and then go a little ways down his page, and you'll see a sort of a flashing electronic harassment sign, and you click on that, all right. Follow along with me on this one because this is incredible stuff. And on the one hand, what you're about to see, there's no question about it. Whoever did this did it the right way. They've modified a microwave oven, and they have a horn antenna, what amounts to a horn antenna on it, which would be an effective antenna, effective indeed, especially with I don't know seven, eight hundred watts of microwave. Now, on the one hand, I can see a lot of people out there might say, for God's sake, don't show this to people, because this is something you can, though you should not, try at home, of course. But as you go down, take a look at this microwave oven prepared virtually as a weapon. I think, what does it say here? Here is a microwave oven that has been modified into an energy weapon. So there you have it, a weapon. Take a look, see, you just won't believe this. Back to Roger Tolces in a moment. No doubt about it. This is scary stuff, really scary stuff. But I'm opting on the side of, well, let's show it to everybody. I mean, you could be a victim of this, and it's not like it's not already on the internet. Here it is, on the internet. So we're not telling anybody anything they couldn't find out anyway. But man, this is scary. This person took a microwave oven, modified it, it's got a horn antenna, and they, I guess, projected this toward their neighbors. That's the story, huh?
@@ -1441,7 +1441,7 @@ Including Howard Hughes, because he used to have his phone swept there on the to
 All right, hold it right there, Roger. Roger Tolces is my guest, and he is an expert at bugs. You know both sides of that fence, really. Be honest with you. Fascinating, fascinating man who does a fascinating thing. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:48:23] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:58] Art Bell:  
 Life really is a kick, isn't it? In a moment, I'll tell you something my wife just told me-something I didn't know about her, or maybe I did. Stay right there.
@@ -1737,7 +1737,7 @@ Yeah.
 So I guess. Yeah. Well, I can see that. I mean, bad information thought to be good is every bit as good as what the person was trying to do to you. Right. Okay. Hold on, Roger. We will open the phones in the next hour, and I know there's going to be a million questions out there, as there should be, for a guest of this caliber. We do, after all, live in a different day and age. So, 1984 was prophecy, I guess it was, wasn't it? This is Coast to Coast AM.
 
 [02:09:50] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:10:25] Art Bell:  
 Oh, it's a wild, wild world we live in, ladies and gentlemen. Tonight's show certainly proves that. Roger Tolces is my guest. He's in the bug business. It's totally fascinating stuff. So sit back; we've got another hour, and your questions coming right up. Okay, Roger, do you like your work?
@@ -2049,7 +2049,7 @@ That's really something. All right, Roger, hold tight. We'll do some more teleph
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
 [02:31:37] Ross Mitchell (recording):  
-Call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:32:11] Art Bell:  
 Roger Tolces is tearing it up tonight. We're talking about bugs. That's right. The ability to listen to you, to see you, perhaps at your most private moments. The ability to electronically harass you or even make you sick. These are incredible things for an incredible world we live in now. We'll get right back to it. Hey, Roger, you know those corporations we were talking about a little while ago?
@@ -2076,7 +2076,7 @@ Uh huh. Percentage wise, how much work is done for individuals versus corporatio
 Fifty-fifty.
 
 [02:33:26] Art Bell:  
-Really? Yeah. Really. That's very interesting. All right. Let's go back to it. First time caller line. You're on the air with Roger Tolces. Hi.
+Really? Yeah. Really. That's very interesting. All right. Let's go back to it. First-time caller line. You're on the air with Roger Tolces. Hi.
 
 [02:33:35] Caller 13:  
 Hi. Hello, Roger and Art. Pleasure to chat with you too.
@@ -2250,7 +2250,7 @@ Yeah, wasn't that odd?
 Yeah,
 
 [02:41:00] Art Bell:  
-Very, very odd. Well, you never know. First time caller line, you're on the air with Roger Tolces. Hello.
+Very, very odd. Well, you never know. First-time caller line, you're on the air with Roger Tolces. Hello.
 
 [02:41:05] Caller 17:  
 Hello.
@@ -2364,7 +2364,7 @@ I'm telling you, I agree with you certainly in one area, Roger, and that is that
 It's a heavy duty book. It was a 1947 book.
 
 [02:45:00] Art Bell:  
-Yeah, prophecy. First time caller line. You're on the air with Roger Tolces. Hi.
+Yeah, prophecy. First-time caller line. You're on the air with Roger Tolces. Hi.
 
 [02:45:05] Caller 19:  
 Hey, this is well. I've been studying for my technician license. This is pretty much a question directed to Art.

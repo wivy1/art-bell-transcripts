@@ -350,7 +350,7 @@ Yeah, I agree with you, sir. Thank you.
 Thank you.
 
 [00:30:43] Art Bell:  
-Take care. Yeah, I just did it, sir. I just called him sir. Maybe just talking about it was enough. First time caller line, you're on the air. Good morning.
+Take care. Yeah, I just did it, sir. I just called him sir. Maybe just talking about it was enough. First-time caller line, you're on the air. Good morning.
 
 [00:30:55] Caller 7:  
 Yes.
@@ -3379,7 +3379,7 @@ Oh yes,
 Perturbing comets. Those are part of the unseen solar system that we've been talking about, called for in the physics. Two other planets out there, but there's nothing coming toward the Earth, and nothing in the category of Sitchin's Nibiru. And I frankly think this has been part of a manufactured noise to prevent discussion of the real stuff, which is focused on Mars. Mars was Nibiru.
 
 [02:44:04] Art Bell:  
-Okay, first time caller line. You're on the air with Richard C. Hoagland. Hello.
+Okay, first-time caller line. You're on the air with Richard C. Hoagland. Hello.
 
 [02:44:09] Caller 16:  
 Hello, Richard.

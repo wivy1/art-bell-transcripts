@@ -55,7 +55,7 @@ Thank you.
 She's so cute. And I heard somewhere that cats are like potato chips-you just can't have one.
 
 [00:22:10] Art Bell:  
-Yes, that that would appear to be true. Yeah. Once a sucker for cats, always a sucker for cats, Yvonne. I I just. You know, in Dolly's case, there you-you have to be out of your mind to have three cats in a condo. Just out of your mind. But there was no alternative. There was no way around this. There just there wasn't. There's, there there comes a point if you're a cat lover, if you're an animal lover, where you just every night we would walk past and she would run up. Unlike every other Philippine cat, she'd run up and just rub up against me and purr and jump in my lap and is like, take me, take me, take me. You can only take so many days of that, and then finally you collapse and do the wrong thing or the right thing, depending on how you look at it. She's something else, and that that photograph of her is perched on top of Abydos, literally perched on top of. Let's go to the first time caller line. It says anonymous abductee. That sounds interesting. Hello.
+Yes, that that would appear to be true. Yeah. Once a sucker for cats, always a sucker for cats, Yvonne. I I just. You know, in Dolly's case, there you-you have to be out of your mind to have three cats in a condo. Just out of your mind. But there was no alternative. There was no way around this. There just there wasn't. There's, there there comes a point if you're a cat lover, if you're an animal lover, where you just every night we would walk past and she would run up. Unlike every other Philippine cat, she'd run up and just rub up against me and purr and jump in my lap and is like, take me, take me, take me. You can only take so many days of that, and then finally you collapse and do the wrong thing or the right thing, depending on how you look at it. She's something else, and that that photograph of her is perched on top of Abydos, literally perched on top of. Let's go to the first-time caller line. It says anonymous abductee. That sounds interesting. Hello.
 
 [00:23:20] Caller 2:  
 Hello, Art.
@@ -1250,7 +1250,7 @@ Yeah, there was never any reference from them telepathically or any other way to
 Oh well, there was tricks. The you know they're again they're masters of deception as we would define deception, but it's whatever it takes for for them for us not to know they're there, for for their for their for their own reasons. So there there were times that they tried to come across to me to get me to cooperate as if they were some they themselves were angelical or spiritual or of God, and then the reverse they were of darkness or the devil and they were demons and this stuff. Well, I wasn't buying any of it.
 
 [02:47:03] Art Bell:  
-And that makes you a very good observer. All right, look, I've got a lot of people who want to ask you questions. Let's see if we can move through them fairly quickly. First time caller line, Annie from Kansas, you're on with Jim Sparks.
+And that makes you a very good observer. All right, look, I've got a lot of people who want to ask you questions. Let's see if we can move through them fairly quickly. First-time caller line, Annie from Kansas, you're on with Jim Sparks.
 
 [02:47:17] Caller 7 (Annie):  
 Hi, Jim.

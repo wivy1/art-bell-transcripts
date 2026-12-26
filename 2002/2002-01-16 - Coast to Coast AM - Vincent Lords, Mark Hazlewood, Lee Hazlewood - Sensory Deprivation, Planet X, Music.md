@@ -1859,7 +1859,7 @@ This is Coast to Coast with Art Bell.
 Now and you'll get two free issues, fourteen for the price of twelve. Subscribe online at `artbell.com` or call right now, 1-888-727-5505. That's 1-888-727-5505.
 
 [02:17:14] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:17:52] Art Bell:  
 Driver's Seat. Boy, can you imagine being a long haul trucker this morning? You know, hauling butt between one place and another, all the way across country, so you're driving all night long, and you're listening to this. You know, got a load of beef or something in the back, and you're chewing on this information. Can you imagine that, Mark?

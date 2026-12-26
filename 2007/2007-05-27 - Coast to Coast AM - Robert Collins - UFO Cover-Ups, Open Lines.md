@@ -31,7 +31,7 @@ Okay. Well, I haven't heard about it, and I can't imagine why you need a chair t
 Yeah, I don't know if it's pronounced maltonk or malhunk, but yeah, maybe I'll dig up a little information and try and shoot an email to you.
 
 [00:16:08] Art Bell:  
-All right, yes, please do that. I'm Art Bell, A-R-T-B-E-L-L at `aol.com` or `mindspring.com`. Actually, you probably should make it MindSpring. It holds more mail. Art Bell at `mindspring.com`. All right, first time caller line. You are on the air. Good morning.
+All right, yes, please do that. I'm Art Bell, A-R-T-B-E-L-L at `aol.com` or `mindspring.com`. Actually, you probably should make it MindSpring. It holds more mail. Art Bell at `mindspring.com`. All right, first-time caller line. You are on the air. Good morning.
 
 [00:16:28] Caller 2 (Mike):  
 Morning, Art. How you doing?
@@ -279,7 +279,7 @@ I really think you're onto something there.
 I think it's a good idea. Bugs, Bigfoot dilemma. Here's the solution: it's so simple. Bugs or someone he knows, Bugs is the guy that shot a couple of creatures. For anyone who's wondering who Bugs is, Bugs or someone he knows and trusts goes to the location where the two creatures are buried and gathers some hair and skin samples. Then he or you or whoever sends those samples to two independent labs for DNA analysis. When the reports come in that state unequivocally that the creatures are not of human origin, Bugs can then be relieved of his grief that he may have inadvertently shot some primitive humans. He'll also be free of the fear of retribution by the law. He can then exhume the carcasses and present them to the scientific community for further examination. If, on the outside chance, the creatures do prove to be human, then Bugs can stop wondering about it and make his peace. No harm.
 
 [00:27:00] Art Bell:  
-Again, again, I agree with you completely. The hitch there, of course, is getting the people and the labs who would do the work, and I guess protect Bugs along the way. Now, his idea about the border was probably a good one. After all, the insurgents are pouring in across the borders. There's no question about it. I guess in some ways, and I've said this before, we're there now, and I'm not going to argue any more about the wisdom of going into Iraq in the first place or not. Fact is, we're there. So, what do we do? I guess we continue to fight those that want to kill us. But there's got to be an exit, exit, or pacification strategy, a workable one drawn up somewhere along the line. We just don't see it happening yet, and it's it certainly is a real puzzle. First time caller line, you're on the air. Hello, going once, going twice, gone. West of the Rockies. You're on the air.
+Again, again, I agree with you completely. The hitch there, of course, is getting the people and the labs who would do the work, and I guess protect Bugs along the way. Now, his idea about the border was probably a good one. After all, the insurgents are pouring in across the borders. There's no question about it. I guess in some ways, and I've said this before, we're there now, and I'm not going to argue any more about the wisdom of going into Iraq in the first place or not. Fact is, we're there. So, what do we do? I guess we continue to fight those that want to kill us. But there's got to be an exit, exit, or pacification strategy, a workable one drawn up somewhere along the line. We just don't see it happening yet, and it's it certainly is a real puzzle. First-time caller line, you're on the air. Hello, going once, going twice, gone. West of the Rockies. You're on the air.
 
 [00:28:04] Caller 7:  
 Yes, good evening, Mister Bell. Thank you so much for taking my call. I do believe that that was very excellent. His suggestions about Bigfoot and how to exit Iraq. I do believe that if we went back to the way they were covering Vietnam and show each and every one of those coffins. Yeah, I know. Come back, and we'll say, "Oh no, we got to relive that nightmare." Myself, I'm retired Air Force, so I'm totally supporting those troops 100 because when I was nine years old, we were getting letters from a classmate's brother who was in the trenches in country, writing by burning the midnight oil and writing letters, and just we totally supported them. We loved that guy.
@@ -363,7 +363,7 @@ Yes.
 Well, this I'm serious. This is what I would do. I would put Bush, Cheney, the Israeli Ariel Sharon, his agents Wolfowitz, Richard Perle, and Feith in straitjackets. I would load them onto a cargo plane, fly them to Iraq, and push them out over Baghdad.
 
 [00:33:58] Art Bell:  
-This whole concept has been considered before. For example, take the world leaders, and instead of having a war that involves all the citizens, the able bodied citizens of the individual associated countries, you take the leaders and let them fight it out. But that doesn't work. It's just sort of a, I guess, a satisfying intellectual exercise. Now, I thought the straightjackets was kind of a macabre touch. First time caller line, you're on the air. Hello.
+This whole concept has been considered before. For example, take the world leaders, and instead of having a war that involves all the citizens, the able bodied citizens of the individual associated countries, you take the leaders and let them fight it out. But that doesn't work. It's just sort of a, I guess, a satisfying intellectual exercise. Now, I thought the straightjackets was kind of a macabre touch. First-time caller line, you're on the air. Hello.
 
 [00:34:35] Caller 11 (Marcos):  
 Yes.
@@ -1692,7 +1692,7 @@ You'd have time time quakes.
 All right.
 
 [01:53:36] Art Bell:  
-All right. Thank you very much for the call. I do kind of lean toward reincarnation. How about the rest of you? When you consider the order of things and how things work, does reincarnation seem like? Well, I guess if you believe in the soul, then reincarnation is reasonable. East of the Rockies, you're on the air. Hello. Hello, going once, going twice, gone. West of the Rockies, you're on the air. You're a dial tone. Let's go to the first time caller line. Hi.
+All right. Thank you very much for the call. I do kind of lean toward reincarnation. How about the rest of you? When you consider the order of things and how things work, does reincarnation seem like? Well, I guess if you believe in the soul, then reincarnation is reasonable. East of the Rockies, you're on the air. Hello. Hello, going once, going twice, gone. West of the Rockies, you're on the air. You're a dial tone. Let's go to the first-time caller line. Hi.
 
 [01:54:08] Caller 22:  
 Hello. Hello.
@@ -2061,7 +2061,7 @@ Yeah, scary is the right word. I think I. It scared me too.
 Yeah, it really scared me. And then the Patriot Act, and yeah, now the May ninth document. It's like, what's next?
 
 [02:11:21] Art Bell:  
-Well, it's always like, what's next? But you're right. The last election, the last election did scare me. I wonder how many of the rest of you watched all of that unfolding and went, "Oh God, you know this is not looking good." First time caller line, you're on the air.
+Well, it's always like, what's next? But you're right. The last election, the last election did scare me. I wonder how many of the rest of you watched all of that unfolding and went, "Oh God, you know this is not looking good." First-time caller line, you're on the air.
 
 [02:11:41] Caller 31 (Sean):  
 Hi, Mister Bell.
@@ -2376,7 +2376,7 @@ Boy, we really have had a variety, haven't we?
 Oh, are you? You know, from the old days, and just dealing with a lot of sci-fi to things that are just actually happening, and now to find you know nanotechnologies coming through the woodwork and all these new levels of where we're going and where we're headed, and it's just you know for you guys to really put us in a reality check of where we really stand, you know, in terms of the cosmos, and not even being that little flake of sawdust. We're nothing, and so many people put so many things into such big a big way when in reality, it's such a small little answer that is going to save us all. In my utmost feelings of listening to the show, it's just we are just we've got to come together. It's just there's so many wonderful things that are going on around us, but there also is a heavy level of you know just being put in a literally, you know, censored society that we are just being held captive.
 
 [02:29:46] Art Bell:  
-Well, there is something to that. We are becoming kind of a censored society compared to what I once saw. I do see a lot of that going on. I do see a lot of censorship. The world is in the middle of change. There have been a number of people taken off the air recently. Now, I'm not going to sit here and get into a discussion of the right and the wrong of what they said. And a lot of times, it was certainly disagreeable. But there has been an awful lot of that lately. People actually getting taken off the air. First time caller line, you're on the air. Hi. Hello.
+Well, there is something to that. We are becoming kind of a censored society compared to what I once saw. I do see a lot of that going on. I do see a lot of censorship. The world is in the middle of change. There have been a number of people taken off the air recently. Now, I'm not going to sit here and get into a discussion of the right and the wrong of what they said. And a lot of times, it was certainly disagreeable. But there has been an awful lot of that lately. People actually getting taken off the air. First-time caller line, you're on the air. Hi. Hello.
 
 [02:30:23] Caller 39:  
 Hello.

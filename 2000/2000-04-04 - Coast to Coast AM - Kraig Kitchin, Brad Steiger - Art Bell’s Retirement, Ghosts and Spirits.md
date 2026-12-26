@@ -563,7 +563,7 @@ Yeah, the situation there. I should have known better. I guess I was feeling my 
 Hold that, hold that thought. Violent murders in that house. Up off the floor you went, like the mountains high. I'm Art Bell. This, of course, is Coast to Coast AM with the Weird World of Brad Steiger. We'll be right back. Ghost stories lie ahead.
 
 [00:49:49] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:50:23] Art Bell:  
 And of course the grandfather of the paranormal. Brad Steiger is here, who once in a place where there had been violent murders decided to challenge an entity, and for his trouble he was lifted from the ground. Something that gives me the chills just thinking about it. We'll be right back. Stay right where you are.
@@ -737,7 +737,7 @@ I think there may be just a lag behind there. I think it probably is available a
 Yes. Well, okay then. Hold on, Brad. What I would like to do, let me instruct the audience now. Is I would like to do the same thing that we do when we do Ghost to Ghost AM. I would like those of you with really serious stories of the shadow world, ghost stories, stories of hauntings, stories of possession. Those of you, if you have a really do have a story, a serious story. Those of you in law enforcement, those of you not in law enforcement, but with serious stories, I would like you to go ahead and come on ahead and tell them, and then sort of get the opinion of one of the greatest experts we have on this sort of thing in this country, Brad Steiger. Sounds interesting, doesn't it? So that's what we're going to do next. A kind of a modified Ghost to Ghost AM, with my guest Brad Steiger. Actually, all over the world. Good evening, everybody. From the high desert, this is Coast to Coast AM, or is that Ghost to Ghost AM? Now we'll see. Phone lines are open.
 
 [01:09:20] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:09:54] Art Bell:  
 And with Brad Steiger, and maybe sort of a portion of Ghost to Ghost AM, we're soliciting from you the stories that you have told so many times on Ghost to Ghost, maybe even some repeats of those, and then the opinion of an expert. We've got that, Brad Steiger. His brand new book deals with this kind of thing. It's called Shadow World. You'll find it on `amazon.com`. It's just now available, and then eventually, of course, in bookstores across America. But Shadow World, you should definitely check out. The man who's lived in it for so many years, Brad Steiger is here, and we're about to launch into a series of your stories. I'm Art Bell. Stay right where you are.
@@ -1400,7 +1400,7 @@ Yes. Yeah.
 All right, Brad. Hold on. We'll be right back. From the high desert, this is Coast to Coast AM.
 
 [01:47:30] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:48:15] Art Bell:  
 Good morning. We're here. Brad Steiger's here. We're talking about yes, things that go bump in the night, huh? The new book by Brad Steiger is called Shadow World. You can catch it at `amazon.com`.
@@ -1790,7 +1790,7 @@ Yeah, I think it's the energy. I know I stopped doing it because I, when I would
 Indeed. Hold on, we'll be right back. Miracles or not, I don't know. It's certainly the unknown. Maybe one day we'll put it all together, or maybe we're not supposed to. We'll be right back.
 
 [02:06:44] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:07:56] Art Bell:  
 Mother and child reunion is only a motion away. You know, it is said that that means nothing more than a person who write who wrote this song, Mr. Simon, who had chicken and some eggs on a plate. That's it. Nothing more complicated than that. The mother and child reunion, that close. Think about it.
@@ -2033,7 +2033,7 @@ Well, again, this is not an uncommon phenomenon, believe it or not. The electric
 We'll be right back.
 
 [02:26:39] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:27:13] Art Bell:  
 Ah, there's never going to be another hour. Good morning, everybody. Brad Steiger is here, kind of the grandfather of the paranormal, and we're letting you tell stories this morning, and then just sort of commenting on them, maybe material for yet another book. So many, so prolific. Brad Steiger now, 149 books. 149 books. The latest of which is Shadow World, available now on, of course, `amazon.com`, or even you may find in your local bookstore already. Anyway, it's worth checking.
@@ -2276,7 +2276,7 @@ It's kind of a spooky area there anyway.
 Yeah, oh definitely. Well, I was just choosing to sit and thinking of getting high on a beautiful spring morning, and before I had really started my festivities, and I wasn't one to do hallucinogens or anything like that, and I hadn't really seen hallucinations or like that. As I was getting ready to get high, I just I started sobbing, realizing it's a beautiful day, and yet I'm totally miserable. And in my tears and in my cry, and I just remembered saying, I can't do this alone. And all of a sudden, my ears got plugged up, like when you're getting over a cold or something. So I'm trying to pop my ears and you know hear better. When I realize I can hear nothing but wind in the trees, but I can hear that perfectly clear. And then something happened. I don't know if it came in my ears or out of my ears or what, but I heard, Michael, I am here for you. And I was so incredibly ecstatic that I got thoroughly, thoroughly trashed, and went home and slept that off. And a little bit later on in the day, I had kind of forgotten about it, and I thought I would proceed to do what addicts do and change my mood again. And before I had the chance to do that, the sounds of the day, the people in the household, whatnot, faded away, and I heard the wind in the trees again clearly, and I remembered and just kind of went.
 
 [02:45:36] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:46:11] Art Bell:  
 Good morning, everybody. Brad Steiger is here and he's got a brand new book. It's called Shadow World. You'll find it on `amazon.com` or in your favorite bookstore. It's all about all the things we've been talking about tonight. Now I blew my way right through that break, and you didn't get to hear the end of that story. It's coming up in a moment.

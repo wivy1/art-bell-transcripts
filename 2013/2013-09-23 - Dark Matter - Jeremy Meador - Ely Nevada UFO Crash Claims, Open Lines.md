@@ -1673,7 +1673,7 @@ First of all, I want to say Roswells.
 Thank you.
 
 [02:36:53] Caller 12:  
-First time caller, longtime listener, and I just want to say thank you so much for choosing to come back on the air. You made my nights complete now.
+First-time caller, longtime listener, and I just want to say thank you so much for choosing to come back on the air. You made my nights complete now.
 
 [02:37:01] Art Bell:  
 Okay, thank you. That's Roswells.
@@ -2222,7 +2222,7 @@ Okay. All right. There we go.
 Okay.
 
 [03:09:16] Caller 21:  
-Okay. First, I'd like to say, first time caller, and I really enjoy your show. I've listened to it off and on for years. Finally, I have a satellite radio, and I can hear you clearly now instead of the AM stuff.
+Okay. First, I'd like to say, first-time caller, and I really enjoy your show. I've listened to it off and on for years. Finally, I have a satellite radio, and I can hear you clearly now instead of the AM stuff.
 
 [03:09:37] Art Bell:  
 Isn't that nice?

@@ -598,7 +598,7 @@ Hi, this is Tom. I'm calling from Phoenix.
 Yes.
 
 [00:34:13] Caller 5 (Tom):  
-And the reason I called was I'd heard your program numerous times. I'm a first time caller, but I'm a retired detective out of Kansas City.
+And the reason I called was I'd heard your program numerous times. I'm a first-time caller, but I'm a retired detective out of Kansas City.
 
 [00:34:20] Art Bell:  
 Oh.

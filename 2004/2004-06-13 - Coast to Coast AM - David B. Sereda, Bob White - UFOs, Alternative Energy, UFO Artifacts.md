@@ -2558,7 +2558,7 @@ I know that's the only way I know to follow up if others have or saw that, and i
 Wow.
 
 [02:42:03] Art Bell:  
-Okay, first time caller line, you're on the air with David Sereda. Hello.
+Okay, first-time caller line, you're on the air with David Sereda. Hello.
 
 [02:42:08] Caller 4:  
 Yeah, Art and David, it's nice to talk to you.

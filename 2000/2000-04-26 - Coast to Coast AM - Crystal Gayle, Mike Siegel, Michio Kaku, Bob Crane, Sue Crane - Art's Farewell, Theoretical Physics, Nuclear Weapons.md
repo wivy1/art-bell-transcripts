@@ -465,7 +465,7 @@ Well, you know, people ask me that all the time. They say, "So what? Is it going
 I'll tell you what. This is obviously going to take a second to answer. Dr. Kaku, hold on. We're at the bottom of the hour, and we'll be right back. My guest is Dr. Michio Kaku, and he is one of our nation's greatest theoretical physicists, co-founder of the string theory. And now we're talking about dark matter and the theory of everything, the unfinished Einstein theory of everything. I guess actually, if it gets finished, it wouldn't be his. It would be whoever finishes I think, I don't know. We'll ask about that too. But yeah, how would it change everything to know about everything? We'll be right back.
 
 [00:58:49] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:59:26] Art Bell:  
 Ah, indeed it is. Well, there is one person I forgot to mention. Dr. Kaku will be, of course, back in just a moment. But there is one person I forgot to mention. And he's Bob Crane, Bob and Sue Crane. Who Bob, as a sponsor, has been also a very best friend to me, and has meant a lot to me over the years.
@@ -1793,7 +1793,7 @@ And they're dangerous. A loose nuke is the worst thing possible. And there have 
 I didn't want to hear that, Doctor. Hold on, we're at the bottom of the hour. Several hundred incidents. Now, gee, I haven't read about that. Of you, Doctor Michio Kaku is here. I'm Art Bell. This is Coast to Coast AM.
 
 [02:58:30] Ross Mitchell:  
-The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:58:48] Art Bell:  
 You know, I thought maybe as the last piece, the piece of bumper music, the greatest piece ever sung.

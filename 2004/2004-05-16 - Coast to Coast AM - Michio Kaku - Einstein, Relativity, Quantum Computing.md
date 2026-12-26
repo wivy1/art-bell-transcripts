@@ -263,7 +263,7 @@ I think that's reasonable conclusion.
 Yeah.
 
 [00:35:40] Art Bell:  
-Yeah. Either we kill them there, or they're going to come here and kill us. Look, that's what's going on. 9/11 was the wake-up call. Their intentions are absolutely clear, and we have to kill them before they kill us. It's war. And I don't see how we could not be at it. Do any of you really? I didn't think that the approach of invading Iraq was necessarily the right way to conduct the war, but at war with terrorism, absolutely, absolutely. And we have got to go take care of them before they take care of us. It's really that simple: kill or be killed. First time caller line, you're on the air. Hello, hello.
+Yeah. Either we kill them there, or they're going to come here and kill us. Look, that's what's going on. 9/11 was the wake-up call. Their intentions are absolutely clear, and we have to kill them before they kill us. It's war. And I don't see how we could not be at it. Do any of you really? I didn't think that the approach of invading Iraq was necessarily the right way to conduct the war, but at war with terrorism, absolutely, absolutely. And we have got to go take care of them before they take care of us. It's really that simple: kill or be killed. First-time caller line, you're on the air. Hello, hello.
 
 [00:36:26] Caller 6 (Paul):  
 Yes, sir.
@@ -1401,7 +1401,7 @@ Right. Exactly.
 Technology worked. I told him that I had my doubts, but you know, he was a true believer.
 
 [02:45:08] Art Bell:  
-I'm so sorry to give you that news. First time caller line, you're on the air with Dr. Michio Kaku. Hi.
+I'm so sorry to give you that news. First-time caller line, you're on the air with Dr. Michio Kaku. Hi.
 
 [02:45:14] Caller 12:  
 Yes, sir. I had a question about string theory. I've studied Einstein's work for many years now, and I've been an amateur physicist for a long time. He in his work, he came up with a theory of relativity and the special theory of relativity. You know, which you could actually apply to the very large. But when you deal with quantum mechanics, you have the three forces that you measure, which is the strong force, the weak force, and the electromagnetic force.

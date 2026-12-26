@@ -95,7 +95,7 @@ Right, leaning up against something-something you would think without a form, so
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:24] Art Bell:  
-From the high desert in the middle of the night. How you doing? Good morning. Soon the beginning of a new week. The timeline for midnight just screaming across the United States right now, and a new week is about to begin. Even here in the West, shortly. Stand by. Open lines as promised. Coming up immediately. All right. Now our own little human genome project begins. First time caller line, you are on the air.
+From the high desert in the middle of the night. How you doing? Good morning. Soon the beginning of a new week. The timeline for midnight just screaming across the United States right now, and a new week is about to begin. Even here in the West, shortly. Stand by. Open lines as promised. Coming up immediately. All right. Now our own little human genome project begins. First-time caller line, you are on the air.
 
 [00:24:02] Caller 2 (Colonel Luna):  
 Hello. Hey, Art, how you doing?
@@ -389,7 +389,7 @@ But you can email me, send me to your site, and let me take a look, see.
 Sure thing. So yeah, if anyone has any ideas about such things,
 
 [00:33:50] Art Bell:  
-Email me, sir. My addresses are as follows, and this is for everybody. If you want to get hold of me, I am Art Bell. That's A-R-T-B-E-L-L at `mindspring.com` or `artbell@aol.com`, and that's just spelled all lowercase. A-R-T-B-E-L-L at `mindspring.com` or `aol.com`, and would love to hear from you on about any subject. First time caller line, you are on the air. Welcome to the program.
+Email me, sir. My addresses are as follows, and this is for everybody. If you want to get hold of me, I am Art Bell. That's A-R-T-B-E-L-L at `mindspring.com` or `artbell@aol.com`, and that's just spelled all lowercase. A-R-T-B-E-L-L at `mindspring.com` or `aol.com`, and would love to hear from you on about any subject. First-time caller line, you are on the air. Welcome to the program.
 
 [00:34:24] Caller 7 (Abby):  
 Hi, Art. How are you?

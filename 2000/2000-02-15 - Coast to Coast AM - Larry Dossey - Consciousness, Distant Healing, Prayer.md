@@ -5,7 +5,7 @@
 **Topics:** Consciousness, Distant Healing, Prayer  
 
 [00:00:59] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:01:34] Art Bell:  
 Heartaches, teardrops. That was my day yesterday. Today will be better. Coming up shortly is Doctor Larry Dossey. I'll tell you all about him. Doctor Dossey is a physician of internal medicine, very standard, right? Formerly with the Dallas Diagnostic Association and former chief of staff of Medical City Dallas Hospital. So very mainstream. After graduating with high honors from the University of Texas in Austin, he received his M.D. degree from Southwestern Medical School in Dallas in 1967. Following internship, he served as a battalion surgeon in Vietnam, later completing his residency in internal medicine at the Veterans Administration Hospital and Parkland Hospital in Dallas, remember Parkland. Dossey is a past president of the Isthmus Institute of Dallas, an organization dedicated to exploring the possible convergences of science and religious thought. He lectures widely in the U.S. and abroad. In '88, he delivered the annual Mahatma Gandhi Memorial Lecture in New Delhi, India, the only physician ever invited to do that. He's published again and again, as you must do in that position, I guess.
@@ -359,7 +359,7 @@ Well, that's for sure.
 All right, hold on, Doctor. Top of the hour already. Doctor Larry Dossey is my guest, and we're talking about, you know, the kind of stuff we talk about here: our minds, our souls, our non-local experiences, prayer, the fact that it really does work. But I guess we're asking how come it works, Why it works? We'll be back.
 
 [00:40:42] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:41:18] Art Bell:  
 Good morning, everybody. Doctor Larry Dossey is here, a conventional researcher into the unconventional. An interesting and very, very difficult topic from a lot of points of view, and I suppose I'm not making it easy with the questions I'm asking. We'll get back to Doctor Dossey in a moment. All right. Once again, Doctor Larry Dossey, M.D., and he has he's written so many books. The latest one, Reinventing Medicine, but he's gone down a kind of a non-traditional path in looking at consciousness and really a whole lot more than just consciousness. But that's where we've been going so far.
@@ -537,7 +537,7 @@ But I found that as this information about particularly the intercessory prayer 
 Hold on one second. We'll be right back.
 
 [00:59:13] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:59:53] Art Bell:  
 Not many raindrops around here lately. All right. Once again, Dr. Larry Dossey, doctor, that radiologist. How's he doing?

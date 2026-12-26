@@ -2695,7 +2695,7 @@ Yes. Hello. I just want to say welcome back. It's been a lonely time without you
 Thank you.
 
 [02:08:31] Caller 9:  
-Yes, sir. As I say, first time caller. I live in a shelter right now, which has turned into an insane asylum before. And there's been many things that we see at night, especially my children seeing crazy things. Some of my neighbors reported seeing somebody walking up and down the hallways at night. But my father had died over 11 years ago, and every time I come home, I see his spirit, and I hear him nonstop. And I just wanted to know what could cause me to keep hearing him all the time, like at night is when I hear him the most.
+Yes, sir. As I say, first-time caller. I live in a shelter right now, which has turned into an insane asylum before. And there's been many things that we see at night, especially my children seeing crazy things. Some of my neighbors reported seeing somebody walking up and down the hallways at night. But my father had died over 11 years ago, and every time I come home, I see his spirit, and I hear him nonstop. And I just wanted to know what could cause me to keep hearing him all the time, like at night is when I hear him the most.
 
 [02:09:12] Art Bell:  
 Okay. Either of you?
@@ -2776,7 +2776,7 @@ I'm sorry. I'm sorry, we can't do that. Normally, we could have done it. So perh
 Let's go to Rockford, Illinois. Hi.
 
 [02:11:37] Caller 11:  
-Hi, Art. Thanks for taking my call. Longtime listener, first time caller. Your guests are some of my favorites. It inspired me to actually go out and do the EVP as well.
+Hi, Art. Thanks for taking my call. Longtime listener, first-time caller. Your guests are some of my favorites. It inspired me to actually go out and do the EVP as well.
 
 [02:11:48] Art Bell:  
 Really, really, really. How did you do?

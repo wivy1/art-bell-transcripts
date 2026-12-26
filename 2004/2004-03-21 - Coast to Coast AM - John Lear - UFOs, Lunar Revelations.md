@@ -1196,7 +1196,7 @@ Well, but most fathers would want their children to follow in their footsteps. W
 You would think so. I don't know, but that's the way it was.
 
 [01:53:23] Art Bell:  
-So, so all right. Here we go. First time caller line. Ah, hi.
+So, so all right. Here we go. First-time caller line. Ah, hi.
 
 [01:53:27] Caller 1:  
 Look at the
@@ -1550,7 +1550,7 @@ So there is transmission of sound on the moon.
 If there's atmosphere, somebody just brought up a good point that if there was atmosphere. Well, I have to bring it up later. I've got my Teflon mind going again.
 
 [02:13:01] Art Bell:  
-All right, you're watching, no doubt, feedback up on the forum or something, aren't you? Yes, I can tell. First time caller line. You're on the air with John Lear. Good morning.
+All right, you're watching, no doubt, feedback up on the forum or something, aren't you? Yes, I can tell. First-time caller line. You're on the air with John Lear. Good morning.
 
 [02:13:12] Caller 5:  
 Hello.
@@ -1910,7 +1910,7 @@ Loose translation. You enjoy life.
 Absolutely.
 
 [02:36:55] Art Bell:  
-Yeah. Okay. First time caller line, you're on the air with John Lear and Art Bell. Good morning.
+Yeah. Okay. First-time caller line, you're on the air with John Lear and Art Bell. Good morning.
 
 [02:37:00] Caller 11 (Matt):  
 Hi. Hi. My name is Matt. Yeah, I had a question for you. I was wondering if you knew anything about the Yellow Book project, like where they captured an alien from Roswell and they interrogated him and wrote all the files in the Yellow Book.

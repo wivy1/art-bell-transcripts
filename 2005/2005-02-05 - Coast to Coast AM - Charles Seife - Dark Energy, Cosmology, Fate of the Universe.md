@@ -1764,7 +1764,7 @@ Right.
 They pass right through the earth, and there's hundreds of thousands of them passing through every inch of your body right now. If scientists had the ability to make a huge number of neutrinos in a small area, they could shoot a beam right through the earth and zap a piece of toast on the other side. I'm sure the military would love that. That would take a lot more neutrinos than we can create now. But yeah,
 
 [02:20:15] Art Bell:  
-They absolutely would. All right, first time caller line. You're on the air with Charles Seife. Good morning.
+They absolutely would. All right, first-time caller line. You're on the air with Charles Seife. Good morning.
 
 [02:20:20] Caller 8:  
 Hi.

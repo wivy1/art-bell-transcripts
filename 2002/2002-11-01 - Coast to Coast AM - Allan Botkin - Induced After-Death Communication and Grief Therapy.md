@@ -697,7 +697,7 @@ So I still essentially do EMDR, but I do it very differently from the way it's t
 All right, stay with us. Your phone calls next, so don't touch your dial with my guest, Dr. Allan Botkin. And again, you can go to Art Bell's website and link right up to his. It's getting blasted. Make no mistake about that. But you'll get in eventually. I'm George Noory. This is Coast to Coast AM.
 
 [01:25:29] Ross Mitchell:  
-Networks presents Coast to Coast AM to talk with George Noory from East of the Rockies. Call 1-800-825-5033. West of the Rockies, call 1-800-618-8255. And the wildcard line is open at area code 541-665-0521. First time callers may reach George at area code 541-665-0520. International callers may access Coast to Coast AM at 1-800-893-0903. That's 1-800-893-0903. And now filling in for Art Bell, here's George Noory.
+Networks presents Coast to Coast AM to talk with George Noory from East of the Rockies. Call 1-800-825-5033. West of the Rockies, call 1-800-618-8255. And the wildcard line is open at area code 541-665-0521. First-time callers may reach George at area code 541-665-0520. International callers may access Coast to Coast AM at 1-800-893-0903. That's 1-800-893-0903. And now filling in for Art Bell, here's George Noory.
 
 [01:26:43] George Noory:  
 Welcome back to Coast to Coast, George Noory, with guest Dr. Allan Botkin. Allan, would this also work? This procedure work for someone who truly grieves for, let's say, the loss of a pet? There are people out there who don't have children, who might not have a loved one, but they love animals, and maybe one would die. Would this work for them?
@@ -955,7 +955,7 @@ When people experience standard EMDR, there are occasions when people do have AD
 All right, stay with us. We'll take more of your questions with my guest, Dr. Allan Botkin. I'm George Noory. You're listening to Coast to Coast AM.
 
 [01:46:06] Ross Mitchell:  
-With George Noory from east of the Rockies, call 1-800-825-5033. West of the Rockies, call 1-800-618-8255. And the wild card line is open at area code 541-665-0521. First time callers may reach George at area code 541-665-0520. And now filling in for Art Bell, here's George Noory.
+With George Noory from east of the Rockies, call 1-800-825-5033. West of the Rockies, call 1-800-618-8255. And the wild card line is open at area code 541-665-0521. First-time callers may reach George at area code 541-665-0520. And now filling in for Art Bell, here's George Noory.
 
 [01:46:32] George Noory:  
 Yes, good morning. Barbara Simpson will do the Saturday Coast to Coast, and then she'll fill in for me this Sunday because I filled in for Art this week while he was getting some of those technical phone problems resolved, and he's been working and installing it all night long. So he should be ready to go Wednesday when he returns. Here is a toll free number. Write this down. Don't even ask what it is. Just trust me. Here, 1-888-727-5505. That's for After Dark. It's a newsletter. Comes out every month. That's part of Coast to Coast. Well written. An entire staff working every month on After Dark, 1-888-727-5505, and if you're interested in tape sales of your favorite Coast to Coast shows, dial 1-800-917-4278. That's 1-800-917-4278. Doctor Botkin, after years of induced ADCs with thousands of patients, you've come up though with three what you call profound conclusions. Tell me about those.

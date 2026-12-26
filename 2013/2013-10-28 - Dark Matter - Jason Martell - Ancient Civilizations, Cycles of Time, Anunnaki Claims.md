@@ -1089,7 +1089,7 @@ Hi.
 Hello. Yes, go ahead.
 
 [02:26:41] Caller 5 (John):  
-Yeah. Hi, recent listener, first time caller. Really enjoy your show.
+Yeah. Hi, recent listener, first-time caller. Really enjoy your show.
 
 [02:26:49] Art Bell:  
 Thank you.

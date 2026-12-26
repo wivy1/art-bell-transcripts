@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you good evening, g
 All right, everybody, we're about to rock with open lines. Here are the numbers:
 
 [00:21:15] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:50] Art Bell:  
 Headed through the night like a freight train. How y'all doing? We'll be right back with open lines. All right, here we go. Open lines. Anything you want to talk about is absolutely fair game. And so away we go. A wildcard line. You're on the air. Good morning.
@@ -47,7 +47,7 @@ Hey, it's great to talk to you.
 Great to talk to you.
 
 [00:22:34] Caller 1 (Chris):  
-I had a great experience tonight. Oh. Longtime listener, first time caller.
+I had a great experience tonight. Oh. Longtime listener, first-time caller.
 
 [00:22:39] Art Bell:  
 Yeah.
@@ -440,7 +440,7 @@ What?
 Planned Parenthood. They've been killing American babies for years.
 
 [00:33:42] Art Bell:  
-All right, that's it for tonight. Now he gets through on a cell phone. Unbelievable! Absolutely unbelievable! I hadn't heard those commandments. I really hadn't heard those commandments before. Somebody should put them to tablet at the very least. We'll put it on the website. First time caller line. You're on the air. Hello.
+All right, that's it for tonight. Now he gets through on a cell phone. Unbelievable! Absolutely unbelievable! I hadn't heard those commandments. I really hadn't heard those commandments before. Somebody should put them to tablet at the very least. We'll put it on the website. First-time caller line. You're on the air. Hello.
 
 [00:34:07] Caller 4:  
 Hi, Art.
@@ -611,7 +611,7 @@ I heard parts of it.
 Parts of it. Parts. You missed that part. Yeah, I think that we're describing the shadow people here. These are creatures of ill-defined creatures. We don't know much about them. They sort of, you know, live in the corner of your eye in just a flash, something you barely catch. Very occasionally, you see them full on, and we've named them for lack of a better thing, the shadow people. But they could easily be alien in nature, and so I think that's what you're talking about. These creatures, they come and go, and I guess they're part of us. I'm Art Bell from the High Desert. This is going to be Dallas Thompson is next.
 
 [00:41:00] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:41:36] Art Bell:  
 It certainly is. Good morning, everybody. This should be extremely interesting. Coming up in a moment is Dallas Thompson, and Dallas Thompson is going to follow Admiral Byrd's lead, and he's going to find a hole up at the North Pole, and he's going to descend into it in a personal craft. Tell you more in a moment. All right, here we go. This is bound to be interesting. May 24th, 2003, Dallas Thompson and a crew from an LA film production company will, in fact, begin an expedition to the North Pole to find the hole reported by Admiral Byrd. That'll be May 24th, 2003. So that's coming up pretty quick now. Along with an LA film crew going to the North Pole. Holy mackerel! Once the hole is found, Dallas plans on flying into the hole using a SoloTrek helicopter. We're gonna have to learn more about that. He hopes to meet the intelligent beings from within the Earth, and discover the crystal cities of Shambhala reported to exist inside the planet by many tribes of old. Dallas studied under a Hawaiian kahuna. The kahuna, also known as a shaman, was a very powerful man. Taught Dallas the ancient ways of the Hawaiian shaman. Dallas was granted the divine opportunity to hold the Hawaiian elder's sacred talking rock. Several moons later, Dallas Thompson had a life-changing NDE, near-death experience, during his horrific car accident. His car flew off a 250-foot cliff backwards, going 70 miles per hour. He experienced a grand tour of our beautiful universe, and he witnessed visions from the past and visions about our future shift on planet Earth. Well, we will have a very great deal of ground to cover with Dallas Thompson. After reading just that, Dallas, welcome to the program.
@@ -1091,7 +1091,7 @@ Listen,
 Hold on, Dallas. We'll try and reconnect to see if we can get a kind of a crackle on you too, and we'll see if we can get rid of that. Dallas Thompson is my guest, and we'll get down to the nuts and bolts of what he's going to do with a film crew at the North Pole, where he's going to. And as you listen to Dallas, you can, I think, begin to imagine that he's serious about what he says. He probably, really, will try this. The more I listen to Dallas, the more I'm convinced that may indeed be true. From the High Desert, I'm Art Bell. This is Coast to Coast AM.
 
 [01:02:22] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:02:57] Art Bell:  
 It is. My guest is Dallas Thompson, and you know what? I'm looking at his website, and there's no way a human could survive that. I agree with the officer, whoever said what he said. There would have been decapitation and a whole lot more. There's no way Dallas could have lived through this. If you doubt that, take a look at the photographs and read the news story yourself. I'm Art Bell. We'll be right back.
@@ -1715,7 +1715,7 @@ Yeah, and then there's some caverns that are basically so cold below freezing th
 Oh well, that would be traditional cold. It just yeah, it's like a burn when you get something that cold. I see. So cold, not hot. I'm Art Bell. Dallas Thompson is my guest. He's going into the hole at the North Pole soon.
 
 [01:24:46] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:25:22] Art Bell:  
 That's who I am, all right. Dallas Thompson is my guest. He's headed for the North Pole in a vehicle, one-man vehicle, is going to descend down into the hole, Admiral Byrd talked about down toward the center of the Earth. He's going to have a film crew. He's got investors. He's got the money. He's got the means. And in a moment, a couple of comments for him with regard to what the audience is saying about this whole concept, as explained thus far. All right. Once again, here is Dallas Thompson, who plans to go down to the center of the Earth. And Dallas, I'm going to level with you, and I'm going to read you a couple of comments that I'm getting. Typical comments I'm getting from the audience on Fast Blast, which is you know our computer ability to send messages here, and some of it is rather harsh.
@@ -2333,7 +2333,7 @@ I actually am here for a reason, and I want to say to people that do have doubts
 All right, say that when we get back, because we're at the bottom of the hour. I'm Art Bell.
 
 [01:45:27] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach us on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:02] Art Bell:  
 It is, and my guest is Dallas Thompson. And in a moment, we're going to learn more about Dallas on various levels. And what I'm going to do is open the phone lines and let you ask Dallas questions. I think that would be enlightening. So we'll do that coming up very shortly. All right. Once again, into the dark night with Dallas Thompson and Dallas. Offhand, do you remember the names of the producers that you spoke with who did the pre-interview with you?
@@ -2402,7 +2402,7 @@ Yeah. All right. I'd like to subject you to questions from the audience.
 Okay. Hey, Lisa's not in trouble, is she?
 
 [01:47:47] Art Bell:  
-I haven't made that determination yet. Am I sharing too much? Hold on a second, Dallas. First time caller line. You're on the air with Dallas Thompson. Hello.
+I haven't made that determination yet. Am I sharing too much? Hold on a second, Dallas. First-time caller line. You're on the air with Dallas Thompson. Hello.
 
 [01:47:55] Caller 7:  
 Yeah.
@@ -3050,7 +3050,7 @@ Yeah, exactly.
 All right, Dallas. Hold on. Dallas Thompson is my guest, and he's going where no man hath gone before, no living man anyway, into a hole in the North Pole, and he's got people who put up money for this. I'm Art Bell from the High Desert. This is Coast to Coast AM, only in the middle of the night. Only in the middle of the night would we dare.
 
 [02:06:18] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:06:54] Art Bell:  
 It is indeed. My guest is one Dallas Thompson, who plans to descend into the bowels of the Earth, very center of the Earth. He will do this from the North Pole, relying on Admiral Byrd's word. Sorry, that there is a hole there that descends deep into the darkness, or if you listen to Dallas, the not so dark inner Earth. Remarkable trek he's about to embark on. More in a moment. Now, once again, here is Dallas Thompson. Dallas, something your public awaits you, but there is something I want to ask you about. For a trip like this, that is financed by, well, we haven't named them, whoever it is financing this. What about insurance, Dallas?
@@ -3209,7 +3209,7 @@ All right, all right, all right.
 I won't be trapped.
 
 [02:12:25] Art Bell:  
-I got you. First time caller line. You're on the air with Dallas Thompson. Hello.
+I got you. First-time caller line. You're on the air with Dallas Thompson. Hello.
 
 [02:12:28] Caller 11 (Madeline):  
 Hi, Art. This is Madeline from Pahrump, Nevada.
@@ -3683,7 +3683,7 @@ Well, aren't you worried they will accelerate you like pow, zoom to the moon?
 It's a possibility, but like I said, I've already had contact with these tribes. You know, it's not the first time.
 
 [02:22:40] Art Bell:  
-Okay, first time caller line. You are now on the air with Dallas Thompson. Hello. Turn your radio off, please. Turn it off. Got to turn it off. All right. Yes, you're on the air.
+Okay, first-time caller line. You are now on the air with Dallas Thompson. Hello. Turn your radio off, please. Turn it off. Got to turn it off. All right. Yes, you're on the air.
 
 [02:22:53] Caller 14 (David):  
 Okay.
@@ -3725,7 +3725,7 @@ I think that the information has been construed all through the cycles, but he b
 All right, on that note, we've got a break, which we're going to do right now. We'll be right back with Dallas Thompson, who's going down there.
 
 [02:25:41] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:26:16] Art Bell:  
 Does a little talk of the fiery sewage pits of hell scare Dallas Thompson? No, he doesn't fear the Reaper. He's going down into a hole at the North Pole, going to descend into the bowels of the earth and meet with whatever's there-dimensional beings, dinosaurs, lizard people, you name it. He's on his way in May. As a matter of fact, we'll be right back. Once again, here is our guest, Dallas Thompson. Dallas, welcome back. We're in the stretch run here, Dallas.
@@ -3764,7 +3764,7 @@ Five, six billion people. That's you know, like two billion people are going to 
 And we got to make sure that the ones that were awake are saved, so they can transfer the frequencies and DNA into the next generation.
 
 [02:28:28] Art Bell:  
-Very good point, Dallas. Hold on. Let's continue. First time caller line. You're on the air with Dallas Thompson.
+Very good point, Dallas. Hold on. Let's continue. First-time caller line. You're on the air with Dallas Thompson.
 
 [02:28:34] Caller 15 (Nikki):  
 Hi, Art.
@@ -4196,7 +4196,7 @@ Oh, you've got documentation.
 Yeah, and I have photos in the book too.
 
 [02:37:52] Art Bell:  
-Yeah. Okay. First time caller line. You're on the air with Dallas Thompson. Hello.
+Yeah. Okay. First-time caller line. You're on the air with Dallas Thompson. Hello.
 
 [02:37:56] Caller 19:  
 Hello. Yeah.

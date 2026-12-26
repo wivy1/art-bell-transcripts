@@ -1097,7 +1097,7 @@ Yes.
 Picture just as well, and if you were open to receiving that, then you would be very vulnerable. If you weren't open to receiving that, it would be less so. Dion Fortune in the '30s wrote a book called Psychic Self-Defense, where she talked about how to protect yourself and build walls of light and good mental health. But it's obvious that if you can send a healing intention, a kind of healing template to help somebody improve their health, then you could send them something to at least confuse them or interfere with their mental functioning.
 
 [02:21:43] Art Bell:  
-Okay. To the phones. First time caller line. You're on the air with Russell Targ. Hi.
+Okay. To the phones. First-time caller line. You're on the air with Russell Targ. Hi.
 
 [02:21:49] Caller 8 (Barry):  
 Hello. How are you doing?
@@ -1289,7 +1289,7 @@ Gotcha. Well. Okay. All right.
 Well, maybe I don't think you can psychically pop in on a movie star and have psychic sex with him or her.
 
 [02:37:36] Art Bell:  
-That's a good thing. First time caller line. You're on the air with Russell Targ. Hello.
+That's a good thing. First-time caller line. You're on the air with Russell Targ. Hello.
 
 [02:37:42] Caller 11:  
 Hey. How you guys doing tonight?

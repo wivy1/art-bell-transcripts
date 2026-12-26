@@ -1374,7 +1374,7 @@ And people would like to research Sean David. There, there, you have it.
 And it's also we've archived a dozen newsletters or so. The one about that was after the 9/11 attacks. It showed all my predictions about what was going to happen in New York. So there's about a dozen newsletters there: the Armageddon Shuffle, the Prophecy Perspective, the interview with Adrain, "The Man Who Fell to Earth," the mysterious Victor out of Area 51. So you can download and actually the first newsletter from 19 from March of 1993. So there you go. It's 888-452-7999. The Super Bowl special: $10 off, up until Monday only, 50 bucks, and the e-newsletter for $35 a year. So if you're a computer geekosaur and want it delivered on your computer, there you go. So thank you very much. Now my wife won't make me clean cat boxes for two weeks now.
 
 [02:21:40] Art Bell:  
-All right, good. All right, first time caller line. You are on the air with Sean David Morton. Hello. Hello. Hello. I can barely hear you, dear. You're going to have to scream at us.
+All right, good. All right, first-time caller line. You are on the air with Sean David Morton. Hello. Hello. Hello. I can barely hear you, dear. You're going to have to scream at us.
 
 [02:21:50] Caller 1:  
 Okay. I was calling. I have great interest in the earth changes that I heard him speak about. I have received prophecies for several years myself, and the recent prophecy that I had in 1999 showed a vision of the earth, and it had changed, similar to a drawing that I subsequently found thereafter in a book about the heart written by Mr. Begich, who you had on your show.
@@ -1629,7 +1629,7 @@ All right,
 That's one of the very clear time codes of the Great Pyramid.
 
 [02:42:17] Art Bell:  
-First time caller line, you're on the air with Sean David Morton.
+First-time caller line, you're on the air with Sean David Morton.
 
 [02:42:21] Caller 6:  
 Hello.
@@ -1638,7 +1638,7 @@ Hello.
 Hello.
 
 [02:42:22] Caller 6:  
-Hey, I've been waiting so long to say this. First time caller, long time listener, calling out of Rochester, Minnesota. Yes, sir. AM 1340 KROC. Uh huh. I just had a quick bit of information for you, Art, and then a quick question for your great guest, Sean.
+Hey, I've been waiting so long to say this. First-time caller, long time listener, calling out of Rochester, Minnesota. Yes, sir. AM 1340 KROC. Uh huh. I just had a quick bit of information for you, Art, and then a quick question for your great guest, Sean.
 
 [02:42:37] Sean David Morton:  
 Thank you.

@@ -617,7 +617,7 @@ All right, Ralph, hold on. What we're going to do? Sit tight, Ralph. We're going
 Dark Matter Network News. This is Amy Martin. An alligator dubbed Godzilla, who tips the scales at more than 800 pounds, is being taken to a gator reserve to live out its days after being found wandering outside a Houston area shopping center. Godzilla was discovered Saturday by people arriving for work. It's believed that he wandered over to a plaza from a nearby creek. Christy Kroboth is licensed by the state as a, quote, "nuisance alligator trapper." She was called to help subdue Godzilla and cart him away. She says that once he was muzzled and restrained, a forklift was borrowed from Home Depot to load him onto a truck. Godzilla is blind in one eye and has only partial sight in the other. The alligator is going to be living at the reserve for his own safety. A 54-year-old man from Somerset, UK, told Cryptozoology News on Friday that he had chased grey aliens out of his home with a baseball bat. The incident reportedly happened in 1995. After the man, suffering from sleep paralysis, became aware of two figures at the foot of his bed, he allegedly attempted to wake his partner before falling asleep again. During the following morning, he claims that his two sons said that clowns had broken in through their bedroom window and that their father had chased them away with a baseball bat. The man also reported that his sons should not have known about the bat that he kept under his bed. According to recent images from the New Horizons mission, NASA says that icy volcanoes may be present all along Pluto's surface. Robert Pappalardo, a planetary scientist at NASA's Jet Propulsion Laboratory in Pasadena, California, told Nature, "If Pluto does indeed have cryovolcanoes, it suggests the volatile ices that coat its surface can flow relatively easily, both at the surface and just below it." The geologic patterns are said to resemble cryovolcanoes like those on Neptune's moon Triton and other frozen worlds. Egypt's antiquities minister says that a scanning project in the Giza pyramids has identified thermal anomalies, including one in the Great Pyramid. The ministry said in a statement Monday that the first phase of the scanning has shown, quote, a particularly impressive one anomaly located on the eastern side of the Khufu pyramid. The thermal scanning was carried out during sunrise as the sun heats the structures from the outside, and then during sunset as the pyramids are cooling down. The speed of the heating and cooling phases was used to uncover hypotheses such as empty areas in the pyramids, internal air currents, or different building materials used. Still, the ministry hasn't identified any evidence of an alleged granary. Have a strange story or a news tip, email amy at artbell dot com. This has been Amy Martin for Dark Matter Network News.
 
 [01:17:23] Art Bell:  
-We do have a first time caller line. That's the one that Ross doesn't know about yet. It's area code 775-285-5800. So if you have never called the show, that's a way to get in. Area code 775-285-5800. That said, back to Ralph Sarchie, who was a cop and is now kind of fighting the devil. Not kind of, actually is. I want to talk a little bit about something you certainly would understand. That'd be rules. Everybody has rules, and I know the Catholic Church has rules, and we have rules. We want to get to heaven, whichever level, and or get somewhere else. We can either follow or break rules. And you know what? I wonder, Ralph. I wonder if demons have rules.
+We do have a first-time caller line. That's the one that Ross doesn't know about yet. It's area code 775-285-5800. So if you have never called the show, that's a way to get in. Area code 775-285-5800. That said, back to Ralph Sarchie, who was a cop and is now kind of fighting the devil. Not kind of, actually is. I want to talk a little bit about something you certainly would understand. That'd be rules. Everybody has rules, and I know the Catholic Church has rules, and we have rules. We want to get to heaven, whichever level, and or get somewhere else. We can either follow or break rules. And you know what? I wonder, Ralph. I wonder if demons have rules.
 
 [01:18:22] Ralph Sarchie:  
 They certainly do. Ah, God sets them, and they follow them.
@@ -824,7 +824,7 @@ Hi.
 Hi, this is Michael. Yep,
 
 [01:33:18] Art Bell:  
-First time caller, right?
+First-time caller, right?
 
 [01:33:20] Caller 5 (Michael):  
 Yes, sir. At least in the last 20 years. Good to hear you back on the air, Art.
@@ -938,7 +938,7 @@ Wow. I had another priest on not long ago who said the same thing, and they tore
 Well, they could tear me to pieces. I don't care. I'd rather have God love me than the people who are tearing me to pieces. Trust me.
 
 [01:42:31] Art Bell:  
-First time caller line in Tucson. Hi.
+First-time caller line in Tucson. Hi.
 
 [01:42:35] Caller 7:  
 Hello. Tell you the truth, I am a Roman Catholic priest, and I have to agree with you. I have some questions about the current pope, and Operation Gladio is part of that. Anyway, we weren't taught much about demonology when I was ordained about 30 years ago, 33, and I used to have a wonderful prayer life before the Blessed Sacrament. A fellow priest who was an alcoholic came in during a very, very deep meditative period, and in a terrible voice, gruff, gruff voice, I was so much at peace. He said, "Are you wrapped?" This vicious, nasty thing that somehow got into my heart and soul before the Blessed sacrament, and I hadn't been able to pull out of it. This was about oh, 25 years ago. I tried and tried to pray around it, pray past it, but every time I get close to our Lord and the Holy Eucharist again, to be honest, Ralph, it's the-I hear that horrible voice, and I was wondering because we were taught so little about demonology. Sadly, I remember Father Malachi Martin speaking with Art about that back in the 1990s. That we are sadly, badly trained, and it's true in the priesthood. How-would that be like an insertion, do you think, of the evil one? How do we get around that? My ministry has been superficialism. I'm sorry. Go ahead.
@@ -1328,7 +1328,7 @@ Really? All right. Well, go ahead. Try. I'll call her. Hold on a second.
 Just because we commit a sin, Jesus tells us, "Come to me and ask for my forgiveness, and truly be sorry, and I'll forgive you for your sins." That happens. We receive absolution as far as Catholics are concerned. We do penance to atone for that sin, but at the end, there is still a temporal punishment that goes along with that sin. You still have to pay for that. It's not as simple as you might think. That I could just say these words and say, "Hey, listen, yeah, I want to be forgiven." There is a lot more to it than that. You know, that's about all I could tell you.
 
 [02:12:24] Art Bell:  
-All right, caller, first time caller line, you're on the air.
+All right, caller, first-time caller line, you're on the air.
 
 [02:12:28] Caller 15 (Michael Nuccitelli):  
 Yes, good evening, Mr. Bell.

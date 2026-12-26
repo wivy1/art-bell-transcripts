@@ -47,7 +47,7 @@ Yeah, that's certainly a thought, but I think they'd have to do a better job. I 
 Yeah, yeah, but Noory, did you listen to the show? Noory had an interview about the so-called Bin Laden new tapes coming out about Bin Laden. They actually some terrorists came across the Mexican border with a nuclear weapon, and that's supposed to be the latest.
 
 [00:24:04] Art Bell:  
-Yeah, I, you know, all right, let me jump on that a little bit. Yes, I have all of that here, but I chose not to air it because, frankly, I don't think it's anything more than an internet rumor at this point, and I don't think there's any, there's not enough substance to be scaring the hell out of people about that, in my opinion. So until there's more, until there's some substance to the story, I would, I wouldn't, I sort of chose not to air it. I've got it here, of course, and there are all kinds of things going around. I'm sure you've seen them on the internet, like all the Muslims have been leaving, or will assume Christian names, and all the rest of it. I'm sure many of you have seen the internet reports because something absolutely awful is going to happen. But at this point, I'm not going to air that as you know a reported article or even rumor for that matter. First time caller line, you're on the air. Hello.
+Yeah, I, you know, all right, let me jump on that a little bit. Yes, I have all of that here, but I chose not to air it because, frankly, I don't think it's anything more than an internet rumor at this point, and I don't think there's any, there's not enough substance to be scaring the hell out of people about that, in my opinion. So until there's more, until there's some substance to the story, I would, I wouldn't, I sort of chose not to air it. I've got it here, of course, and there are all kinds of things going around. I'm sure you've seen them on the internet, like all the Muslims have been leaving, or will assume Christian names, and all the rest of it. I'm sure many of you have seen the internet reports because something absolutely awful is going to happen. But at this point, I'm not going to air that as you know a reported article or even rumor for that matter. First-time caller line, you're on the air. Hello.
 
 [00:25:03] Caller 2:  
 Yes. Good morning. Thank you.
@@ -847,7 +847,7 @@ Well, what I'm saying is, for example, if it lost, if the engine absolutely quit
 Yes, you're talking about autorotation like the helicopter. No, that's not possible. But you know, even as autorotation of a helicopter is flying below 200 feet and hovering, it's called the dead man's corridor for a good reason. Even with autorotation, you're going to die. So what we've really done is we built in, of course, redundancy in the number of engines and in the computers. Plus, we have on board parachutes so that if you can slow the thing down long enough to deploy the parachutes, then you have that option. But parachutes are not good for certainly under 100 feet. You really have to have this redundancy, this ability that you can tolerate failures.
 
 [01:47:02] Art Bell:  
-Huh. Okay. First time caller line. You're on the air with Paul Moller. Hi.
+Huh. Okay. First-time caller line. You're on the air with Paul Moller. Hi.
 
 [01:47:06] Caller 12:  
 Ah, hello. I just have two questions for Paul here. One question is, how would in the future how would you be able to compete with the airlines since the airlines are a hell of a lot cheaper, and the second question is, which is really concerning here, if it happened to get a hold, the terrorists actually got a hold of this could be a very destructive weapon. United States, it can hover, it can go over the White House or major cities.
@@ -1177,7 +1177,7 @@ Occam's razor. Occam's razor. What seems most likely probably is. I just this is
 Good morning, everybody. Afternoon or evening, whatever it is, wherever you are. I happen to be in Manila, the Philippines. I'm Art Bell. Indeed, here I am, and I see many of you are there. We're in open lines, something I very, very much enjoy. So, in a moment, we get right back to it. We'll be right back.
 
 [02:17:58] Art Bell:  
-There may now be a medical explanation for shadow people. Now, I'll talk to you more about that tomorrow evening. But there's a certain segment of the medical community, scientific community, that believes they may have discovered a medical reason for what we call the shadow people. First time caller line, you're on the air. Hello.
+There may now be a medical explanation for shadow people. Now, I'll talk to you more about that tomorrow evening. But there's a certain segment of the medical community, scientific community, that believes they may have discovered a medical reason for what we call the shadow people. First-time caller line, you're on the air. Hello.
 
 [02:18:25] Caller 25 (Greg):  
 Yeah. Hi.

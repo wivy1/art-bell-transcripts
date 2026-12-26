@@ -2100,7 +2100,7 @@ Ah, you're on the wrong line.
 Yeah, my bad.
 
 [01:44:06] Art Bell:  
-Okay, Sharkey, I'm sorry. Got to go. Try us on the North American line. That's for people outside of North America, which is MITD55. If you're outside of North America, MITD55. If you're married to an alien, we've had some pretty good ones tonight. If you're married to an alien, then you can call I'm Married to an Alien line, and that number is area code 575-208-7787. I know I don't give that out enough. I'm sorry. When we have a special line, area code 575-208-7787. Hey, you know what? I also should open the first time caller line. If you have never called the show, wherever you are, it's area code 775-285-5800. That's for first time callers. 775-285-5800. Okay, let's go to how about here? I think we're going to California somewhere. Hi.
+Okay, Sharkey, I'm sorry. Got to go. Try us on the North American line. That's for people outside of North America, which is MITD55. If you're outside of North America, MITD55. If you're married to an alien, we've had some pretty good ones tonight. If you're married to an alien, then you can call I'm Married to an Alien line, and that number is area code 575-208-7787. I know I don't give that out enough. I'm sorry. When we have a special line, area code 575-208-7787. Hey, you know what? I also should open the first-time caller line. If you have never called the show, wherever you are, it's area code 775-285-5800. That's for first-time callers. 775-285-5800. Okay, let's go to how about here? I think we're going to California somewhere. Hi.
 
 [01:45:21] Caller 27 (John):  
 Hi. Yes, this is John, Apple Valley, California.
@@ -2490,7 +2490,7 @@ Oh my God!
 And I said to him, "Well, what are you doing here, looking at me? Didn't you aren't you supposed to go somewhere?" He said, "Well, I don't know. I always thought about you because you're the only man that ever loved me. You washed my clothes for nothing. You cooked for me for nothing while I was going to school. You treated me better than anybody else I ever knew. You treated me better than my father. And that's kind of like I just feel like I'm attracted to you. And when I'm with you, your heart energy seems to dispel the negative stuff that's on this side that's trying to get after me."
 
 [02:01:39] Art Bell:  
-Yeah, I think most of the negative stuff is on this side. Thank you very much for the call. At least I certainly hope it's that way, don't you? That the negative stuff is on this side, and it's not so negative over there. Not a lot of time. First time caller line. You are on the air. Hello.
+Yeah, I think most of the negative stuff is on this side. Thank you very much for the call. At least I certainly hope it's that way, don't you? That the negative stuff is on this side, and it's not so negative over there. Not a lot of time. First-time caller line. You are on the air. Hello.
 
 [02:02:04] Caller 32 (Steve):  
 Hello, Art Bell.
@@ -3057,4 +3057,4 @@ I'm sorry to do this to you, but the show is over. You can probably hear the mus
 That's okay. I'll call you again, Art, and I'll tell you the rest of the story.
 
 [02:22:20] Art Bell:  
-Please do. You're hereby authorized to use the first time caller line again, for that exact reason, because I had to cut you off. Well, listen, everybody, it has been a good one. I hope everybody lived through it. For now, I'm not going to say good night, America. I'm going to say good night because obviously we have cultivated people around the world who listen to this program in droves. Good night from the high desert.
+Please do. You're hereby authorized to use the first-time caller line again, for that exact reason, because I had to cut you off. Well, listen, everybody, it has been a good one. I hope everybody lived through it. For now, I'm not going to say good night, America. I'm going to say good night because obviously we have cultivated people around the world who listen to this program in droves. Good night from the high desert.

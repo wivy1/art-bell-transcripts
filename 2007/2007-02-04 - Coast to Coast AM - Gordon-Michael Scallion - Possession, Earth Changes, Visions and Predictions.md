@@ -1244,7 +1244,7 @@ Very good point. All right, Gordon, hold it right there. Gordon-Michael Scallion
 I know full well these things sound kind of new agey, but I have this really strong intuitive feeling that they work. So we'll find out from those who decide to give it a try. Right now, back to the phones, and let's see. I guess we'll make it the third wild card line. It looks as though Michael in San Jose has been waiting quite a while. Michael, welcome.
 
 [02:17:51] Caller 16 (Michael):  
-Well, thank you very much, Art. Art, first time caller, long time listener. And Art, first question I have for Gordon and Hi, Gordon, how are you?
+Well, thank you very much, Art. Art, first-time caller, long time listener. And Art, first question I have for Gordon and Hi, Gordon, how are you?
 
 [02:18:02] Gordon-Michael Scallion:  
 Hi, Michael.

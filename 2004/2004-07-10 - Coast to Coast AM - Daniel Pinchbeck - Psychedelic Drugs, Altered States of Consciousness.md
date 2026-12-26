@@ -239,7 +239,7 @@ All right, buddy. Thank you.
 Yes, sir.
 
 [00:34:45] Art Bell:  
-And take care. Yeah, that may be it. What is the speed of thought? Well, according to what experiments have been done, there appears to be no limit to the speed of thought. So maybe that'll be it, and maybe it's already occurring. And maybe the people that are having those communications we presently call missing a card from the deck, but maybe some of them are not missing a card. A first time caller line. You're on the air.
+And take care. Yeah, that may be it. What is the speed of thought? Well, according to what experiments have been done, there appears to be no limit to the speed of thought. So maybe that'll be it, and maybe it's already occurring. And maybe the people that are having those communications we presently call missing a card from the deck, but maybe some of them are not missing a card. A first-time caller line. You're on the air.
 
 [00:35:15] Caller 5 (Carlisle):  
 Hi, this is Carlisle in Kenai, Alaska.

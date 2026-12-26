@@ -1770,7 +1770,7 @@ Yes, right.
 Well, okay. I understand. That's very comforting for you, and I don't know how to interpret that. And whether I do interpret that as a ghost, I might interpret that as your own mind doing something that provided the comfort that you had been wanting. And I don't mean to diminish your story in any way, but as told, that's kind of how I would interpret it. On Skype comes Lisa. Hello, Lisa.
 
 [02:18:26] Caller 23 (Lisa):  
-Hi. I'm first time caller.
+Hi. I'm first-time caller.
 
 [02:18:32] Art Bell:  
 Oh, where are you, Lisa? Where are you?

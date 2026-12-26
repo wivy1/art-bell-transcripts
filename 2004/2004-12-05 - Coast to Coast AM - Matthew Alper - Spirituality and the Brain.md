@@ -27,7 +27,7 @@ Ah, we love you, baby, but please, when you dial, dial very carefully and listen
 That's one of 'em.
 
 [00:22:55] Ross Mitchell (recording):  
-The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:30] Art Bell:  
 It is, and again, there is some poor lady here in Pahrump, Nevada who keeps getting your wrong numbers. So please dial very carefully. In a moment, we'll dive straight into open lines and anything you want to do. And let's rock! First-time caller line, you're on the air. Good morning.
@@ -465,7 +465,7 @@ All right. Well, thank you for the call.
 Thank you.
 
 [00:39:03] Art Bell:  
-Very much appreciate it. Take care. First time caller line, you're on the air. Hello.
+Very much appreciate it. Take care. First-time caller line, you're on the air. Hello.
 
 [00:39:08] Caller 5 (Jeff):  
 Hello. This is Jeff.
@@ -600,7 +600,7 @@ All right, thank you very much, Art Bell.
 Have a good night. I really do see both sides of the argument, but they'll have to rip my TiVo out of my cold, dead hand. I'll tell you that right now. From the high desert in the middle of the night, this is Coast to Coast AM.
 
 [00:44:32] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:12] Art Bell:  
 Hooked on a feeling? Nonsense. It's the love part of the brain. Coming up, ladies and gentlemen, Matthew Alper. Ah, one of my most hated guests ever. Matthew Alper was born and raised in New York City. That'll be readily apparent to you. He was educated though at Vassar and North London University, where he acquired degrees in philosophy of science. After finishing school, Matthew spent extensive time living abroad in Europe, Africa, and Asia, where he studied comparative world cultures, religion, and history. After teaching high school history, Matthew went on to become a screenwriter, and then to write his seminal work, *The God Part of the Brain*. Since then, Matthew has lectured at various universities on the topic of cognitive science and philosophy. He's also been written up in the Washington Post and appeared on NBC. He is indeed one of the most hated guests I have, and if you listen for just a little while, and loved, I might add, by some. If you listen for just a little while, you will certainly see why. Quite a few surprises coming tonight, and I must say, I'm sure to the dismay of many, there is now work and very solid scientific word coming out that Matthew has been right all along. Well, all right.
@@ -801,7 +801,7 @@ And if I still saw the couch talking to me and glowing,
 But that's a flippant answer. I mean, if you really had an experience, you wouldn't go check yourself in. Listen, hold on, we're at the bottom of the hour. We'll be right back. Matthew Alper is my guest. I'm Art Bell, and this, of course, is Coast to Coast AM, roaring through the nighttime.
 
 [01:06:14] Ross Mitchell (recording):  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:55] Art Bell:  
 Want to take a ride? Right out of Contact, right? Remember the ride on Contact and the preconditions for anyone who was going to take that ride. That would be a belief in God. And you recall the scientist sitting there said after thinking really hard and being really honest, no, and that disqualified that scientist from taking the ride. Remember? Well, what do you think? Would Matthew be riding? Probably not. Is your name in the Bible code? Is the name Matthew Alper in the Bible code? Well, yes, but there's an asterisk there.
@@ -1095,7 +1095,7 @@ But we are, but if we're God's creation, we are the wheat and the chaff. He is t
 Well, yes, but he only wants those who freely, freely choose him. Anyway, hold on, Matthew. Matthew Alper, The God Part of the Brain is his book, and now science is saying, "Why, yes, Matthew Alper was right, but we won't mention his name."
 
 [01:27:47] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:28] Art Bell:  
 It is, and it's the Matthew Alper revival hour. Everybody, welcome. Actually, it's a pretty serious situation. Matthew Alper, for years on this program, with the very first publishing, actually, of his book, as I recall, "The God Part of the Brain" was just literally just coming out, barely becoming available when I first had him on the show years ago. Now, and here, A1 Dawn says, "Art, you know, I'm sick and tired of people plagiarizing people's work. They do it in archaeology all the time. I have a very good friend who is a department editor at the New York Times. Now, I can't promise anything, but you know I can drum up some interest in Alper there, perhaps." And I hope you do. It's not fair. All of you have been listening since '98 or earlier, but certainly in '98 when Matthew came on the program, you know he's right. You know, I'll agree or disagree with him. You know he's right. He's just plain right. And besides, proper credit is the Christian thing to do. Matthew, this is a question I've asked many people appearing on my program, and it'd be fun to ask you too since you're an atheist. If you died and you had a choice upon your death, and the mist clears a little bit, and in one direction there's light, and in the other direction there's darkness beyond what could even ever be imagined. Dark. I mean, just so dark that it sucks any light away from it. Which direction would you go?
@@ -1392,7 +1392,7 @@ All right, hold tight, Matthew. We're at the bottom of the hour. Oh, that's all 
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
 [01:50:10] Ross Mitchell (recording):  
-To talk with Art Bell, call a wild card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call a wild card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:51] Art Bell:  
 Indeed, so not all of the messages I get are hate filled. Karen from Englewood, Colorado, says, "How can anyone not like this guest? His topics are filled with common sense and logic. I always enjoy listening to him, and you do a wonderful job of interviewing him, Art. Thanks for a great show." So, not all react sharply, but many do. Now, I suspect when we move into the love part of the brain, the guilt part of the brain, sex part of the brain, even, and the yet to be talked about drug part of the brain, there will not be as many objections as there are to the God part of the brain. Just a guess on my part, but I bet I'm right. My favorite television show happens to be, well, you remember The Practice and Bobby. He was kind of wimpy, but The Practice died, good as it was, and it was very good, and became morphed into something called Boston Legal. Boston Legal is now my favorite show. On it, one of the greatest characters ever portrayed in television, a man named Alan Shore. I wonder if Matthew, have you ever seen that program, Matthew?
@@ -1653,7 +1653,7 @@ Hold on, top of the hour, we're going to go to the phones with Matthew Alper nex
 Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just click through the orange type to the secure server.
 
 [02:11:51] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:32] Art Bell:  
 Hope we're not bringing you down, but I do hope we're making you think. Are you thinking out there?
@@ -1725,7 +1725,7 @@ I know that you perhaps have short patience with.
 I know.
 
 [02:17:25] Art Bell:  
-With some people. Okay, well, all right then. First time caller line, you're on the air with Matthew Alper. Hello.
+With some people. Okay, well, all right then. First-time caller line, you're on the air with Matthew Alper. Hello.
 
 [02:17:31] Caller 6:  
 Yeah, thank you, Art. Matthew, I can't see any flaw in somebody being mad at you. You seem like a pretty nice guy to me, but my question is for you. You're stuck in, to me, a cerebral science world. I know you've talked about. I was writing some notes. Do you consider other dimensions that are available in theory?
@@ -1994,7 +1994,7 @@ Well, I agree that Albert Einstein probably was one of the smartest men to ever 
 On that note, hold on, it's the bottom of the hour from the high desert in the middle of the night with Matthew Alper. I'm Art Bell.
 
 [02:34:00] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:34:41] Art Bell:  
 If only you believe, as I believe, huh? Do you believe in miracles? I wonder if Matthew Alper believes in miracles. How do you think he'd answer that? Well, maybe we'll find out in a moment. All right. Once again, Matthew Alper. Matthew, do you believe in miracles?
@@ -2003,7 +2003,7 @@ If only you believe, as I believe, huh? Do you believe in miracles? I wonder if 
 Well, I know that different people have a different definition of what a miracle would be. Some people look at a sunset and say, "Wow, that's miraculous." Maybe not necessarily meaning God waved His magic wand and out came the you know beautiful red sky, but as far as obviously, if you're adding a supernatural slash spiritual component like miracles out of the Bible or you know miracles, let's say out of the Greek myths, if one were to believe in those, obviously you know I don't believe in those things.
 
 [02:35:57] Art Bell:  
-Okay, first time caller line, you're on the air with Matthew Alper. Hi.
+Okay, first-time caller line, you're on the air with Matthew Alper. Hi.
 
 [02:36:02] Caller 11 (Jeremy):  
 Hi, Art.
@@ -2330,7 +2330,7 @@ No, but they're all equally satisfying to the God part of the brain?
 They're probably all equal to those who are worshiping the deity that their culture created.
 
 [02:48:16] Art Bell:  
-Yes. Okay. First time caller line, you're on the air with Matthew Alper. Hi.
+Yes. Okay. First-time caller line, you're on the air with Matthew Alper. Hi.
 
 [02:48:22] Caller 15 (Mike):  
 Hi, my name is Mike, listening from Springfield, Missouri, on KWTO.

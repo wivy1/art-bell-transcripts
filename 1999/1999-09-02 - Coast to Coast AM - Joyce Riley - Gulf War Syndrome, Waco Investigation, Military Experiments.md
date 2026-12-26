@@ -960,7 +960,7 @@ Oh, I think that what has happened is there is an agenda now to get to the truth
 All right, Joyce, hold it right there. We're at the top of the hour right now, and we're going to pause. And when we come back, we're going to take phone calls for Joyce Riley. What about you? Are you now willing to believe this of your government? Would you believe that your government would arm Apache helicopters, send them in, expend half of the very, very lethal ordnance into that compound? You believe they would do that? I'm Art Bell, and this is Coast to Coast AM.
 
 [01:58:45] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:59:55] Art Bell:  
 That's the kind of world that I fantasize about, but I guess it's not the kind of world we live in, is it? All right. Once again, here is Joyce Riley. Joyce, welcome back.

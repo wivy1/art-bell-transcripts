@@ -960,7 +960,7 @@ Oh, exactly. But I mean the same concept. Catch it early, and you've got a bette
 Yeah, yeah. And think maybe think nothing is completely set in stone. That things can, you know, that thoughts maybe can go back, and maybe our future is constantly, as they found, maybe our future is constantly affecting the present. Dean Radin did a very interesting mathematical analysis of those REG machines we were talking about earlier, and he wanted to know how do they work? You know, and he find he tried three different things. Do they work going forward? You know, as we would normally expect it. Do they work by getting information in the future, precognitively? You know, in other words, getting information in the future, or is it that the future affects them backward? And weirdly enough, the thing that mathematically worked the most and the best was the fact that the machines or our intentions were working back from the future to affect those machines. Now, go figure that one.
 
 [02:02:50] Art Bell:  
-I'm having enough, struggling enough with the rest of it. First time caller line, you're on the air with Lynne. Hi.
+I'm having enough, struggling enough with the rest of it. First-time caller line, you're on the air with Lynne. Hi.
 
 [02:02:59] Caller 9 (Lenny):  
 Oh, hi. Name's Lenny.
@@ -969,7 +969,7 @@ Oh, hi. Name's Lenny.
 Hi there.
 
 [02:03:03] Caller 9 (Lenny):  
-I got caught up. Hi, Lynne, and hi, Art. Hi. First time caller, so let's see. Let's see if I can make sense with this. To be clear, it's a hard subject. I believe that that through the power of intention, we created this whole mess of humanity. At one time, we were all incredible super beings and decided to experiment and see what it would be like to be the opposite of who we are-the exact opposite. In fact, there's a book called "Busting Loose from the Money Game," and he used you, Lynne, in his book. I think hopefully you got some royalties on that. You mentioned your book, "The Field," and and how we can actually, through the power of intention, change us, get ourselves back to where we originally were, by by not playing this what he calls the human game, where we have used the power of intention to basically make us into weak, powerless beings. Almost, it's like you mentioned mentioned on the air yesterday with Doctor Lee. I forgot his last name. He said something about omnipresent, all the omnis, and that's who we are, made in the image and likeness of God, or whatever you want to call it. And we wanted to experiment. Well, what would it be like to be like on a roller coaster ride? Just what would it be like to be in fear and totally experiment with that? And it seems like we pulled it off. And now I think humanity is starting to wake up and reversing it because we're tired of playing this crazy game. And I know I'm. Let me give you a chance to answer something. Well, let's say the minute this is just an offshoot. The minute that movie came out, The Inconvenient Truth, it seemed that's when the global global warming really took off. That's when it really became apparent. Did you notice that?
+I got caught up. Hi, Lynne, and hi, Art. Hi. First-time caller, so let's see. Let's see if I can make sense with this. To be clear, it's a hard subject. I believe that that through the power of intention, we created this whole mess of humanity. At one time, we were all incredible super beings and decided to experiment and see what it would be like to be the opposite of who we are-the exact opposite. In fact, there's a book called "Busting Loose from the Money Game," and he used you, Lynne, in his book. I think hopefully you got some royalties on that. You mentioned your book, "The Field," and and how we can actually, through the power of intention, change us, get ourselves back to where we originally were, by by not playing this what he calls the human game, where we have used the power of intention to basically make us into weak, powerless beings. Almost, it's like you mentioned mentioned on the air yesterday with Doctor Lee. I forgot his last name. He said something about omnipresent, all the omnis, and that's who we are, made in the image and likeness of God, or whatever you want to call it. And we wanted to experiment. Well, what would it be like to be like on a roller coaster ride? Just what would it be like to be in fear and totally experiment with that? And it seems like we pulled it off. And now I think humanity is starting to wake up and reversing it because we're tired of playing this crazy game. And I know I'm. Let me give you a chance to answer something. Well, let's say the minute this is just an offshoot. The minute that movie came out, The Inconvenient Truth, it seemed that's when the global global warming really took off. That's when it really became apparent. Did you notice that?
 
 [02:05:04] Lynne McTaggart:  
 Mm-hmm. Mm-hmm.
@@ -1107,7 +1107,7 @@ Instead of yelling.
 Instead of yelling, send an intention.
 
 [02:30:19] Art Bell:  
-Okay, first time caller line. Seth in Sacramento. You're on with Lynne McTaggart.
+Okay, first-time caller line. Seth in Sacramento. You're on with Lynne McTaggart.
 
 [02:30:24] Caller 16 (Seth):  
 Art and Lynne, it's a pleasure to speak with you both.

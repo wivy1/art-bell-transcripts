@@ -152,7 +152,7 @@ Yeah, sure.
 Yeah, all right. Well, then I'll tell you all about it from the high desert in the middle of the night.
 
 [00:22:10] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:22:51] Art Bell:  
 Indeed, in a moment, I'm going to tell you what little there is to tell about the time machine. That yes, indeed, oh yes, I do have. All right, wildcard line. You were asking about the time machine.
@@ -779,7 +779,7 @@ I don't know the real main reason, but I would have to say that the probably the
 Yeah, I've heard that. Well, there's usually a reason for.
 
 [01:05:03] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:05:41] Art Bell:  
 Very one and same. Hi, everybody. I am Art Bell, and here we are once again, meeting in the nighttime. It's been a lot of years. All right, I think it would be worth asking so that we know if it is to be known. A lot of very strong opinions here, Gerald. Can we ask about your politics? Are you liberal, a conservative, a Democrat, Republican, and what? Where do you fit into the political spectrum?
@@ -1025,7 +1025,7 @@ And how many people they have? They're looking at over 1 billion people. Yeah. Y
 Hold it right there. That's a cheery little note where we can stop and pick up. Wages and benefits declining. In the high desert, in the middle of the night, a man who looks at trends and predicts the future. Gerald Celente is my guest.
 
 [01:26:39] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:21] Art Bell:  
 Freedom, freedom, huh? Might as well sing about it. Good morning, everybody. This is the creature of the night, Art Bell. I've got Gerald Celente here, and he's talking about our future, and it's really a lot scarier than science fiction. Frankly, the real McCoy, pretty scary, isn't it? Anyway, listen, if you want to email me, and I know a number of you do. Let me give you my email addresses. Please note carefully. It's simply Art Bell at mindspring dot com. That's A R T B E L L, lowercase Art Bell at mindspring dot com, or Art Bell at aol dot com. Either way, it'll get to me. We'll be right back.
@@ -1340,7 +1340,7 @@ Well, you know, look, you know, you think that this problem in Iraq, for instanc
 Actually, we just cut the number back quite severely. I believe. Look, we're at the bottom of the hour. Hold on for a moment. I think I heard that we just cut the number by I don't know 25 or 30% or something like that in Iraq. From the high desert in the middle of the night, you never know what to expect. I'm Art Bell, serving it up.
 
 [01:48:06] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:48] Art Bell:  
 The following from `CNN.com`: Despair Incorporated, the brand for cynics. It should go along with tonight's program quite well. Dallas. For every motivational platitude that creates bad attitude, and every corporate catchphrase that instills employee rage, there may be a new customer for a company called Despair. Dallas-based Despair Inc. has built a business in a line of products it bills as demotivational. Despair sells calendars, posters, coffee mugs, and a variety of office paraphernalia emblazoned with images that are meant to inspire, but are undercut with messages that are indeed deflating. It wants to appeal to cynics who think that a snappy phrase plastered on the walls of an office will not make up for years of mismanagement and the prospects for increased job losses. A lot of people find motivational products demeaning, says the despair founder. We're the brand for the cynics, pessimists, and the chronically unsuccessful. Kersten said the campaign to boost employee morale, instill the concept of great service, or build teamwork often articulate a vision that is untrue, despite what a company's top executives and marketing geniuses may believe. For the teamwork entry on the demotivational 2004 calendar, there's a picture of a rolling snowball with the phrase, "A few harmless flakes working together can unleash an avalanche of destruction." Ambition depicts a bear waiting for a salmon that has completed an arduous upstream swim to spawn, accompanied by the phrase, "The journey of a thousand miles sometimes ends very, very badly." Unleash the power of mediocrity. The company promises to give customers a brand new sense of buyer's remorse and help them unleash the power of mediocrity. It also offers advice to managers that the best way to resolve morale problems is to fire all the unhappy people. Once again, that eternal optimist, Gerald Celente. Gerald, welcome back. What do you think? Despair Inc. Now, there's an example of the kind of entrepreneurial spirit that you were talking about, right?
@@ -1682,7 +1682,7 @@ Rather than be, you know, lose their dignity. Now you have a situation where peo
 All right, hold it right there, Gerald. Gerald Celente is my guest, a real positive kind of guy. I'll tell you what. When we come back, we'll open up the lines. It should be a pure joy to hear you with Gerald. I'm Art Bell from the High Desert in the middle of the night. This is Coast.
 
 [02:09:44] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:27] Art Bell:  
 Right here in the middle of the night, which is exactly where we belong. I'm about to put you on the telephone line with Gerald Celente, the eternal optimist. He's a trend guy. He looks at what's happening now and tells us what's about to happen. Almost your turn with Gerald Celente, but first, there is one more item on the list of things that we were going to get to. That's irresistible before we do, and that is you put down as one of the talk points the last years of the Catholic Church as a major institution. My goodness.
@@ -1727,7 +1727,7 @@ Oh. Oh.
 And we don't know what to call it, but it's going to loosely be based on that thing called spirituality, where people believe that the soul is immortal and that they have a divine purpose in life,
 
 [02:13:35] Art Bell:  
-I can see that coming. I think I can see that coming. That's very interesting. All right. What I want to do is turn you over to the audience and see where that takes us. I mean, you said a lot of things, and I'm sure there's a lot of agreement and a lot of probably dire disagreement. Let's find out. First time caller line, you're on the air with Gerald Celente. Hi.
+I can see that coming. I think I can see that coming. That's very interesting. All right. What I want to do is turn you over to the audience and see where that takes us. I mean, you said a lot of things, and I'm sure there's a lot of agreement and a lot of probably dire disagreement. Let's find out. First-time caller line, you're on the air with Gerald Celente. Hi.
 
 [02:13:55] Caller 7:  
 Hi, Art. You have a great show, Gerald. I think you're right on the money, and I'll get right to the point. First of all, do you believe, based upon what you have said, that the middle class is basically on its way out? And secondly, if we continue down the same road that we're going, it seems like at the least we're going to be bankrupt as a nation, financially, and even if we won the war, in order to do so, we're going to end up losing all our rights. So how can we win if we lose everything that this country was based upon? And I'd like your comment on that.
@@ -2042,7 +2042,7 @@ Well, generals. I was a keynote speaker at Virginia Military Institute back in 2
 All right, on that note, look, both of you, hold on. I'll bring you back right after the break. We've got a break. When we've got a break, the psychology today. Hold on to what you got.
 
 [02:30:44] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:50] Art Bell:  
 The trends, oh my, the trends. Seems appropriate, doesn't it? My guest is Gerald Celente, and what program it's been. You're welcome to join us. We are as close as your telephone. My God, we're on the last segment. It's incredible to me how quickly the weekend goes. Like that. My guest is Gerald Celente, and here he is once again, Gerald. Before I forget, I want to give you an opportunity to promote your. Is it a newsletter that you?
@@ -2129,7 +2129,7 @@ Yes.
 Now he's saying we think we might have. Is a lot different than clearest possible evidence.
 
 [02:37:18] Art Bell:  
-Yeah, it is. It is different. First time caller line. You're on the air with Gerald Celente. Hello.
+Yeah, it is. It is different. First-time caller line. You're on the air with Gerald Celente. Hello.
 
 [02:37:24] Caller 12 (Bill):  
 Good morning, Art, Gerald.

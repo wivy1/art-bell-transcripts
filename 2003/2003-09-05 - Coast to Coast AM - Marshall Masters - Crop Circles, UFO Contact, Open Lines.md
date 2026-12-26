@@ -263,7 +263,7 @@ You're going to be talking in things that people can grasp. You're going to be t
 But if somebody sends me a message and the only message is believe, oh my, what am I to believe? We'll be right back.
 
 [00:22:37] Ross Mitchell (recording):  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:22] Art Bell:  
 Here I am. I find this music very mysterious and reassuring. My guest is Marshall Masters. He worked for CNN, but not now. He's into crop circles, and he wrote. Despite the fact that he said he didn't really have any thoughts on what it was all about, he wrote the following. In the final analysis, I believe that we've been denied another important crop circle message as the early season trends in England were showing a build up to something significant. What could that message have been? Who knows. But whoever they were, I do not believe they simply wanted to ask us, "So how's the weather?" Rather, I think perhaps they may have wanted to explain the why of our intemperate weather, which, by the way, claimed over eleven thousand heat deaths in France, as well as a lot more. So, in a moment, we'll specifically ask about this.
@@ -488,7 +488,7 @@ Oh, I do want to mention there is a really good new TV show that I bet a lot you
 By the way, I just received this and I'm hesitant to even read it and I don't know why I'm going to it comes from an anonymous source who beseeches me to delete the email as soon as possible should I decide to read it on the air and this may be pure you know baloney total crap but this person writes art I have it by a very reliable source that the accident in quotes at Disneyland today is being treated by the Anaheim police as a crime scene now that just may be his interpretation of it but he claims to have this from a reliable source and I have nothing more totally nothing more on it than that and so I I have really. although you would certainly think they would check out that aspect of it anyway, wouldn't you? All right, this is going to be an open lines, unscreened, unprotected. Look out, build in, because who the heck knows what's going to happen? Kind of show, and here we go.
 
 [00:46:47] Art Bell:  
-First time caller line, you're on the air with Art Bell at Coast to Coast AM and all that stuff. Hi.
+First-time caller line, you're on the air with Art Bell at Coast to Coast AM and all that stuff. Hi.
 
 [00:46:52] Caller 1:  
 Hello, am I on the air?
@@ -872,7 +872,7 @@ What do you think?
 Was that a real contact story, folks?
 
 [01:04:00] Ross Mitchell (recording):  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:04:44] Art Bell:  
 I begin to sense the possibility of a contact night. Is that what it's going to be about? Is contact? If so, then let it be. Good morning, everybody. Open lines. Anything you want to talk about is fair game. A recently seen bumper sticker: Eagles may soar, but weasels don't get sucked into jet engines. On our international line, you're on the air. Hello.
@@ -905,7 +905,7 @@ Yes, but maybe whatever it is that's going to happen is going to happen in the U
 Could be. I mean, certainly we've got the history and we've got the geography to make it an interesting place to start.
 
 [01:06:54] Art Bell:  
-All right. Well, listen. Thank you very much for the call, all the way from across the ocean there. And it is certainly odd that they've all either stopped or been stopped. Either way, there's got to be a pretty good sized message there. A big curiosity, I would say. Maybe you just want to comment on why you think they've either stopped or been stopped. First time caller line, you're on the air. Good morning.
+All right. Well, listen. Thank you very much for the call, all the way from across the ocean there. And it is certainly odd that they've all either stopped or been stopped. Either way, there's got to be a pretty good sized message there. A big curiosity, I would say. Maybe you just want to comment on why you think they've either stopped or been stopped. First-time caller line, you're on the air. Good morning.
 
 [01:07:15] Caller 6 (Steve):  
 Good morning, Art. This is Steve from Portland, Oregon.
@@ -1267,7 +1267,7 @@ Yes. Okay. The thing is that I'll cut it short. I was at the edge of this cliff.
 Well, maybe, maybe, maybe, sir, I gotta go. But that that may have been a prophetic dream. Can you imagine looking out and seeing as far as the eye can see, nothing but millions of UFOs, the entire Earth being invaded. The entire Earth. That many of them. Wouldn't be time to do anything, would there? We'll be right back.
 
 [01:26:14] Ross Mitchell (recording):  
-From coast to coast and worldwide on the internet. This is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet. This is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:26:59] Art Bell:  
 If you've had contact, it would be very interesting to hear from you. Indeed, perhaps we should do that, and so that by the next break we're into contact ease. That's a pretty good idea. So, if any of you out there have had serious contact, then yes, call any line. Contact night. I kind of like that. We'll be right back. Back into that velvet night on the international line. You're on the air. Hello.
@@ -1360,7 +1360,7 @@ How could you not? You know, how can you not? I mean, once you have seen, or eve
 Oh yeah, well it's been beating. I'm always looking, and you know, I would like to make contact. And since that's your topic tonight, you know, I think a lot of us would like to make contact.
 
 [01:31:02] Art Bell:  
-Well, you're right about that. Thank you very much for the call and the shout out to the fantastic forum folks. I guess it is about contact, you know. When you just throw throw the lines open, you never know what you're going to get. You do tend to get a pattern, and so far tonight, obviously, that's the pattern. Sightings, contacts, first time caller line. You're on the air. Hi.
+Well, you're right about that. Thank you very much for the call and the shout out to the fantastic forum folks. I guess it is about contact, you know. When you just throw throw the lines open, you never know what you're going to get. You do tend to get a pattern, and so far tonight, obviously, that's the pattern. Sightings, contacts, first-time caller line. You're on the air. Hi.
 
 [01:31:26] Caller 14:  
 How you doing?
@@ -1606,7 +1606,7 @@ Boy, I don't know. I don't know. You know, I've seen the way they dress over the
 I don't know.
 
 [01:41:12] Art Bell:  
-I guess I have nothing more to say about that. First time caller line, you're on the air. Hello.
+I guess I have nothing more to say about that. First-time caller line, you're on the air. Hello.
 
 [01:41:16] Caller 18:  
 Oh, oh, is this Art Bell?
@@ -1735,7 +1735,7 @@ Believe in the energy that was sent by the comet. It increased the energy of the
 Well, there are many, the Hopi, and obviously you, and many others who give comets a great deal of credence. The Hopi, of course, believe that the that comets are the harbinger of very large change. That they will announce change, and then they will bring change. And in fact, science would pretty much back that up with regard to comets. Comets certainly have brought change. In fact, others would even argue that comets have brought life. That the ice particles, or rather the what's contained within the ice particles, is what distributes life, kind of like a cosmic Johnny Appleseed. That comets go blazing through empty space, space occasionally coming upon a planet suitable for life, and that as they re-enter that planet, that planet's atmosphere, they distribute the seeds of life. So there are many many people who attach a great deal of significance to comets, perhaps not without reason, either. All right, well we're talking about some pretty interesting things. Sounds like contact night. Anyway, you're welcome to join us. You know the numbers. I'm Art Bell in for George Noory on this early Saturday morning.
 
 [01:47:08] Ross Mitchell (recording):  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:47:53] Art Bell:  
 Those are the portals. I am merely the messenger. How you doing? I'm Art Bell, and from the high desert, this is Coast to Coast AM, raging throughout the night time. Open lines, anything goes. Be right back. Believe, isn't that such an interesting word all by itself? If you're not told what to believe, or you're not, it's not expressed to you what you should be believing in. Then you're going to attach that probably what you believed anyway, aren't you? East of the Rockies, you're on the air. Hello.
@@ -1987,7 +1987,7 @@ Yes.
 I'll take that answer and I'll hold it up to the Holy Ghost right now. If he's right to me, Father, I used to be smitten and thrown into torment. Come up, lust. Come up, lust. Come up, lust. I command you to go in the pit. You're not ready till I tell you. I command the spirit of lust to come up. Come up, come up, come up, lust. Jim, yes, you're free, buddy. Amen. That's the last one. God is good.
 
 [02:00:17] Art Bell:  
-There you have it. Lust was exorcised. Well, that's one I hadn't heard before. That's for sure. That stuff comes up out of the deep south, where they-well, you could hear the accents. Where they do that kind of thing. They do that kind of thing sometimes, even publicly. It's pretty wild. You're on the air, Coast to Coast AM, on the first time caller line. Hello.
+There you have it. Lust was exorcised. Well, that's one I hadn't heard before. That's for sure. That stuff comes up out of the deep south, where they-well, you could hear the accents. Where they do that kind of thing. They do that kind of thing sometimes, even publicly. It's pretty wild. You're on the air, Coast to Coast AM, on the first-time caller line. Hello.
 
 [02:00:47] Caller 22 (Joanne):  
 Hi, this is Joanne from Milwaukee.
@@ -2100,7 +2100,7 @@ Yes, I sure can.
 Oh, actually, we're paying for the call, so we can afford for you to hold on. So stay right where you are, and we'll come back to you. We've got to take a break here for news at the top of the hour. Yeah, I guess this is Contact Night.
 
 [02:08:43] Ross Mitchell (recording):  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:09:28] Art Bell:  
 We do live in a very mysterious and reassuring cosmos, don't we? Where anything is possible, where anything can happen-contact or anything else. But we seem to be talking about contact tonight. What a night! We'll be actually. We'll get right back to it. Open lines for contact. East of the Rockies, you're on the air. Hello.
@@ -2217,7 +2217,7 @@ Oh,
 And
 
 [02:17:37] Art Bell:  
-I don't know that I would like that at all. I I always I appreciate the call. I always had a dark fear of my closet anyway. I knew damn well there was a portal or something in there. Every now and then, I still close closets. Don't like closets closed. I just there's something about a closet. Anybody else feel the same way? I mean, it's dark. There's all those clothes in there. You never see what's behind it. You know something's there, right? Moving around behind the clothes. First time caller line. You're on the air. Good morning.
+I don't know that I would like that at all. I I always I appreciate the call. I always had a dark fear of my closet anyway. I knew damn well there was a portal or something in there. Every now and then, I still close closets. Don't like closets closed. I just there's something about a closet. Anybody else feel the same way? I mean, it's dark. There's all those clothes in there. You never see what's behind it. You know something's there, right? Moving around behind the clothes. First-time caller line. You're on the air. Good morning.
 
 [02:18:13] Caller 26:  
 Yes, Art. I listened to Matt Drudge on the Matt Drudge report last Sunday night, and he said that he had missed your show and was wondering what had happened to you.
@@ -2361,7 +2361,7 @@ A ringer. This is why we need SETI. We're calling out for help. We need some hel
 Well, I don't know. I as I said, a lot of people wish and hope and pray for this that somebody will come zooming in in their chrome saucers and save our butts. But I'm not so sure. And I think hoping and praying for that is fine. But you better help yourself.
 
 [02:22:19] Caller 27 (Mark):  
-Amen to that, Art. Hey, first time caller, long time listener. Love you to death, Art.
+Amen to that, Art. Hey, first-time caller, long time listener. Love you to death, Art.
 
 [02:22:25] Art Bell:  
 Thank you for the call. Take care. East of the Rockies. Guess what? You're on the air.
@@ -2523,7 +2523,7 @@ I don't know.
 All right. Thank you for the call.
 
 [02:29:05] Ross Mitchell (recording):  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:29:50] Art Bell:  
 We're rocking into the night of the unknown. Good morning, everybody from the high desert. We'll continue with all of this almost immediately. Well, I've got to admit, it certainly is a trip getting to talk to all of you again, east of the Rockies. You're on the air. Good morning. Hello.
@@ -2640,7 +2640,7 @@ Yeah, and they're screaming.
 All right. Well, there it is. All right. That's their depiction of hell. Then there's the other hell. You see, this purports to be a real recording of hell. one taken in Siberia, Russia, where they drilled the deepest hole in the world. This was carried on news services, and then lowered mics into the hole. The scientists, after hearing the following, fled the site. Here it is. Listen.
 
 [02:34:24] Art Bell:  
-Now, if you pulled that sound out of a hole, you'd probably take off too, wouldn't you? First time caller line, you're on the air. Hello.
+Now, if you pulled that sound out of a hole, you'd probably take off too, wouldn't you? First-time caller line, you're on the air. Hello.
 
 [02:34:33] Caller 32 (Frank):  
 Hello, Art.

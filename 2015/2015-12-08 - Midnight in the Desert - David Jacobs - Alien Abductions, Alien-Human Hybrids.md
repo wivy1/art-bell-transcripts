@@ -866,7 +866,7 @@ And then I would presume, in the case of the store clerk, for example, that just
 That's probably true. She would not have questioned the idea that the person walked out without paying. It would not have occurred to her to question it.
 
 [01:47:04] Art Bell:  
-Yeah. All right. Let's go to our first time caller line. You're on the air.
+Yeah. All right. Let's go to our first-time caller line. You're on the air.
 
 [01:47:09] Caller 5:  
 Hello.
@@ -1001,7 +1001,7 @@ Hey, Art. I just had a small request. If you could maybe play some pan flute mus
 I do have. Anything else?
 
 [01:53:55] Caller 7:  
-No, that's it. Just many Roswells to you. You know, I love the show. First time caller here.
+No, that's it. Just many Roswells to you. You know, I love the show. First-time caller here.
 
 [01:54:00] Art Bell:  
 Aren't you at all concerned about the possibility of? I mean, I appreciate your music request. Don't get me wrong, but we're talking about the invasion of Earth here, so

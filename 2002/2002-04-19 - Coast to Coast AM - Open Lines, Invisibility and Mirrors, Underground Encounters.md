@@ -772,7 +772,7 @@ Call right now to reserve your copy of the April issue of the one and only After
 Were the
 
 [01:01:10] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:01:44] Art Bell:  
 Absolutely fascinating stuff. We're talking about spontaneous. Actually, no, we're talking about invisibility. Sometimes spontaneous, and sometimes willful. Apparently, a continuing Donna Higbee says, "Science reports that such a cloud of free electrons" - this cloud she's talking about - "will absorb all light entering it. It will not reflect nor refract light waves, nor are light waves able to pass through a human being. Consequently, the observer's eye sees nothing there, and the person surrounded by such a cloud is in fact invisible, since light is necessary for human sight. When there are no reflected or refracted light waves bouncing off a person and hitting the observer's retina, the person is not able to be seen and is not visible under normal circumstances." We'll be right back.

@@ -1065,7 +1065,7 @@ All right. Well, I've got hundreds of them, but I'll see if I can find it.
 Okay, I would appreciate some clarification on that. I just wanted to bring that to your attention. There's what looks like machine parts. There's 90-degree angles on rocks, which really isn't, you know, natural, and the skull is very evident.
 
 [02:15:05] Art Bell:  
-It does appear to be a skull. There's no question about that. But again, the human mind really does try and make sense out of nonsense. I mean, you can just sit on Earth on a cloudy day and look at all the faces and shapes you can find in the clouds, or imagine. Our minds just try and make sense of these things. Let's go to New Orleans. First time caller line. I think it's Shane.
+It does appear to be a skull. There's no question about that. But again, the human mind really does try and make sense out of nonsense. I mean, you can just sit on Earth on a cloudy day and look at all the faces and shapes you can find in the clouds, or imagine. Our minds just try and make sense of these things. Let's go to New Orleans. First-time caller line. I think it's Shane.
 
 [02:15:31] Caller 9 (Shane):  
 Hi, Mr. Bell, Professor Bell. How are you gentlemen doing tonight?
@@ -1178,7 +1178,7 @@ Yeah, no, Steve. That's a really good good analogy, and in fact, it is the case 
 All right. On the fourth wild card line, that would be Tim in Grand Rapids. You're on the air with Professor Bell.
 
 [02:25:04] Caller 12 (Tim):  
-Hi. Hey, how you doing? First time caller. Glad to get through.
+Hi. Hey, how you doing? First-time caller. Glad to get through.
 
 [02:25:08] Art Bell:  
 Yes, sir.

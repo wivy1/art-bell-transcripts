@@ -1295,7 +1295,7 @@ But Roger, at the end of the day, what the machine finally spits out is going to
 Well, either that or the dossier. You got this dossier thing, you know. All we know, any matter of interest may be taking all your conversations into a hard drive for later interest. Who knows when?
 
 [02:16:01] Art Bell:  
-All right, first time caller line. You're on the air with Roger Tolces. Hi.
+All right, first-time caller line. You're on the air with Roger Tolces. Hi.
 
 [02:16:05] Caller 17:  
 Is this me, Art?
@@ -1487,7 +1487,7 @@ Oh, but Roger, there are corporations that look at, for example, what you buy or
 Yeah, of course, and you did so willingly. But the content of my phone conversations is not a willing release.
 
 [02:26:42] Art Bell:  
-Okay. First time caller line, you're on the air with Roger Tolces. Hi.
+Okay. First-time caller line, you're on the air with Roger Tolces. Hi.
 
 [02:26:45] Caller 20:  
 Hi, Art. How are you? I love your show. I really do respect you a great deal because you do give a very legitimate voice to and a huge stage to guys like Roger. And this is a discourse that needs to happen. And I think it should be happening more often. Roger, I do have a question for you. It's great that you bring this to national attention, that you go on Art's show, and I'll look forward to seeing you on Fox News. But you know, if you're going to come out here and you're going to say this in public and come on the air and level these kinds of I wouldn't call them accusations, but suggestions, then you where do you want to take this? I mean, it's great to talk about it, but then what can we do about it? I mean, what does it mean for us, and how can we combat this in our own lives if you know if we're worried about this?
@@ -1619,7 +1619,7 @@ No, you jumped over though and gave us the American natives as an answer to his 
 Well, I'm just saying there's a long history of abuse. I agree with him. And do we want to give this much power, this dossier, computer mining power? Do we want to allow that to run unchecked? I don't think we should.
 
 [02:34:40] Art Bell:  
-Well, no, we don't want to run, have it run unchecked. We want to have it run checked. That's my point. We want to have checks on it. Absolutely, want to have checks. First time caller line, you're on the air with Roger Tolces. Hello.
+Well, no, we don't want to run, have it run unchecked. We want to have it run checked. That's my point. We want to have checks on it. Absolutely, want to have checks. First-time caller line, you're on the air with Roger Tolces. Hello.
 
 [02:34:54] Caller 24 (Terry):  
 Hi, Art. Terry from Diamond Bar, California. I would like to say thank God that you have common sense. I know you tend to be a little liberal on certain things, but in this case, you are right on. You've tied this guy up in knots every time you try to explain something to him. He reverts to some sort of convoluted nonsense. He's referring to the American Indians when you ask him about internment camps of World War II. I find this man extremely offensive, and I like to thank God that he's not in charge of our security. I guess if he starts seeing mushroom clouds around America, he'll be screaming that President Bush, who is quite obviously despises, isn't doing his job. If this was a elected Democratic president, he would be screaming for interrogation of everyone except Middle Easterners. This is the kind of guy he is. I know it.

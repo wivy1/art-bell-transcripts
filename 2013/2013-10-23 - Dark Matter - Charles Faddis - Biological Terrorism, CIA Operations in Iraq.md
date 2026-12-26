@@ -1046,7 +1046,7 @@ I think it's certainly fair to say that if you're talking about current conditio
 Why? Okay, I've got to go to the lines. Josh in North Carolina, you're on the air.
 
 [03:02:12] Caller 2 (Josh):  
-Hey, Art, first time caller. I've been listening to the show for a couple months now, but my question is, Charles, why is the government putting a hold on ammunition? And like, I go to Walmart or Cabela's and try to buy ammunition, and why are they trying to hoard up the ammunition?
+Hey, Art, first-time caller. I've been listening to the show for a couple months now, but my question is, Charles, why is the government putting a hold on ammunition? And like, I go to Walmart or Cabela's and try to buy ammunition, and why are they trying to hoard up the ammunition?
 
 [03:02:30] Art Bell:  
 All right, have you heard anything about domestic tight supplies of ammunition?

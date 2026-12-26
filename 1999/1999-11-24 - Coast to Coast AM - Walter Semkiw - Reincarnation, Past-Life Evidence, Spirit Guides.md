@@ -1248,7 +1248,7 @@ Maybe we sing about these karmic things. You ever notice that? You listen to the
 Isn't that what we're talking about? Karma. My guest is Doctor Walter Semkiw, and he says he doesn't think; he knows we reincarnate. He doesn't venture into speculation in areas beyond that. That is to say, the proof he has. I'm Art Bell.
 
 [01:50:02] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:51:09] Art Bell:  
 So, in other words, Doctor, the Pope actually boycotted the decision-making session with regard to whether or not a reincarnation would be included within the main body of Christianity. Is that about right?

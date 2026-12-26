@@ -287,7 +287,7 @@ Yeah, I guess not. Right. Hold on, hold on, Candice. Yeah, he left a message in 
 There's very, very little points in fearing what you cannot control, and yet people still do, and that means something. We'll talk about that in a moment.
 
 [00:21:32] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:22:12] Art Bell:  
 Candice DeLong is one of the was one of the FBI's finest, no question about it. Field profiler, she worked on a serial killer case, a very famous serial killer case, the Unabomber in Montana. So she's the one to have on the air right now, and she's on the air right now, and I, Candice, Chairman Mao said, "The political power flows from the barrel of a gun." Now, having said everything we've said about the profile of this person, if it's a serial killer of the sort you're describing, there is one more thing to consider, and it's this: this is terrorism, certainly, you know, at its finest. I mean, it is terror.
@@ -775,7 +775,7 @@ I can't I don't know firsthand of any information like that. I would say certain
 Yes. All right. Hold on, Ray. While we're at the bottom of the hour, we'll be right back from the High Desert. This is Coast to Coast AM. I'm Art Bell.
 
 [01:03:44] Ross Mitchell:  
-Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:42] Art Bell:  
 That is exactly what it is. We're going to try and find out as much about this machine of Ray Alden's as we can, and there's a lot that I want to understand about exactly how he's doing this. I bet he won't be able to tell me a lot about it, but we'll probe. Stay right there. Once again, here's Ray Alden. Ray, welcome back.
@@ -1165,7 +1165,7 @@ That would not be something that I was trying to achieve.
 Ah, right. Well, okay. Hold on, Ray. A lot of times, though, inventors, you see, achieve things that were not their original intention. When they, you know, when the light bulb went off. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [01:25:13] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:25:48] Art Bell:  
 My guest is Ray Alden. He has invented a cloaking device, a device that will cause things, people, even articulating things in people, to become invisible to the human eye and more. We'll be right back. Once again, here's Ray Alden. Ray has a patent, and even a little better than on a device to cloak to make a person or a thing invisible. And I get these questions by computer, Ray, as we're doing the program. And here's one of them. This is Tim from Birmingham, Alabama, who notes you're an inventor, but you're also a businessman, and I think you would agree with that, right?
@@ -1672,7 +1672,7 @@ I'm meeting with two of the top fifteen defense contractors over the next two we
 Yeah. Well, there's some problems. Ray, hold on. We're at the top of the hour. When we get back, I'm going to begin taking some phone calls for Ray Alden, who's got a workable, real patent for a cloaking device, a device to render things or people or assets, as he calls them, invisible, invisible to the human eye and beyond. If you have any questions about this emerging technology, we'll open phone lines at the top of the hour here. After the top of the hour, and see what Ray has to say. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [02:06:44] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:07:21] Art Bell:  
 Does this all sound crazy to you? Well, if we were to take a television back to I don't know somewhere in the 1800s, they'd say that was crazy. That was black magic. That was impossible. Is this? No. Ray Alden's world is just about upon us. The world of invisibility. Consider what it means. We'll take calls from you on this subject, and for Ray, in just a moment. Stay right where you are. Well, okay. Once again, here is Ray Alden, who has invented a cloaking device, a device to make things invisible. It certainly is going to change our world. Ray, are you there?
@@ -1687,7 +1687,7 @@ All right. I would like to allow the audience to ask questions, and they're cert
 I would welcome the opportunity to talk to the audience.
 
 [02:08:22] Art Bell:  
-Well, then here it comes. First time caller line, you're on the air with Ray Alden. Good morning.
+Well, then here it comes. First-time caller line, you're on the air with Ray Alden. Good morning.
 
 [02:08:27] Caller 1:  
 Hey, how are you?
@@ -1915,7 +1915,7 @@ Make sense, caller?
 Yeah.
 
 [02:22:11] Art Bell:  
-Yeah, me too. I think this would work. It sounds like it would work, but it certainly would change the world. Thank you very much. First time caller line, you're on the air with Ray Alden. Hello.
+Yeah, me too. I think this would work. It sounds like it would work, but it certainly would change the world. Thank you very much. First-time caller line, you're on the air with Ray Alden. Hello.
 
 [02:22:23] Caller 5:  
 Hi. Hi, Art.
@@ -1960,7 +1960,7 @@ If they wanted to commit enough resources to do it, they could.
 They could. So there is enough information in that patent if you were to read it and apply it to build it. Right. All right, Ray. Hold on. We're at bottom of the hour. Ray Alden is my guest. We're talking about cloaking.
 
 [02:26:58] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:27:51] Art Bell:  
 Certainly is. My guest is Ray Alden. He has invented a cloaking device. His cloaking device would render objects, assets, people, buildings, whatever, invisible, invisible to the eye, and maybe more. One click of the switch, a crack of the thunder, and you're gone. Actually, I was being very dramatic. There would be no crack of thunder prior to invisibility. There would be, in fact, perhaps the throwing of a switch that would be so silent that you would never hear it thrown, and whatever it was would just disappear. Or conversely, perhaps one answer to the litigation problem that you spoke about would be the rendering of something that had been invisible on getting within a certain distance visible. In other words, in order to prevent accidents, in order to generally cast aside this liability worry, at some certain distance, something would be automatically become visible to an aircraft that might be in danger or to a person that might be in danger. Had you considered that, Ray?
@@ -1999,7 +1999,7 @@ Yeah.
 So there's certainly some risk for the birds. That's true.
 
 [02:30:20] Art Bell:  
-Okay. First time caller line. You're on the air with Ray Alden. Hi.
+Okay. First-time caller line. You're on the air with Ray Alden. Hi.
 
 [02:30:24] Caller 6:  
 Hi.
@@ -2242,7 +2242,7 @@ My guess is you'll hear from somebody, and
 Also business plan is out there.
 
 [02:40:41] Art Bell:  
-All right, first time caller line. You're on the air with Ray Alden. Hello.
+All right, first-time caller line. You're on the air with Ray Alden. Hello.
 
 [02:40:46] Caller 10:  
 Hello, Art.

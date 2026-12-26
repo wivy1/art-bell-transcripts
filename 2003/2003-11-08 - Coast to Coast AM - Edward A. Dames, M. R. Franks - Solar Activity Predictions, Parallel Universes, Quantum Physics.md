@@ -92,7 +92,7 @@ Yeah, brother.
 All right, Ed, hold on. My guest is Major Ed Dames. We're talking about what he seems to have predicted accurately. For our sun. I guarantee you. I just. I guarantee you. If anybody had said the sun would have this kind of activity years after the peak of the sun cycle, they'd have said he was nuts. And they did. And apparently, he's not. From the high desert, this is Coast to Coast AM.
 
 [00:22:29] Ross Mitchell (recording):  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:23:06] Art Bell:  
 Just a very few years ago, if any anybody had ever said anything like Ed Dames said with regard to what the Sun would do, they'd have said he was crazy as a loon. Thing of it, though, it happens. As you know, we just had a big Harmonic Concordance tonight, and I actually observed the moment with a little bit of meditation. Don't know why. Don't even know if I believe in all that kind of stuff. I do, however, believe in the power of consciousness, collective mass consciousness. There's no doubt about the fact that I believe in that. So I thought, ah, what the heck? And at 5:12 Pacific time, I gave it a shot for a moment, and it relates to a question that I've got for you, Ed, with regard to everything going on Earth right now. Todd in Orlando, Florida, says, "Is it possible that the Harmonic Concordance and people getting together and praying over all this might, in some way, lessen its severity? In other words, could human collective consciousness have some effect over all of this, or when eleven thousand years comes up on the ticker, is that it?"
@@ -320,7 +320,7 @@ Good night.
 That's Major Ed Dames, or Doctor Doom, if you will. Coming up next in a moment, this is going to be a fascinating program. M. R. Franks is here. Mr. Franks sent me a book, and we're going to be talking about the universe and multiple realities and multiple dimensions. This is Coast to Coast AM. I'm Art Bell.
 
 [00:42:44] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:44:01] Art Bell:  
 The moon just slowly disappeared, then came back. Our sun is throwing a tantrum. It has just thrown quite a tantrum. The Chinese curse is upon us, ladies and gentlemen. Coming up in a moment, somebody you've never heard from before. His name is Professor M. R. Franks. He wrote a book called "The Universe and Multiple Reality." "A Physical Explanation," he says, "for Manifesting, Magick and Miracles." M. R. Franks is a life member of the Royal Astronomical Society of Canada and has belonged to that organization for 46 years. He joined in 1957 when he was still in high school. His interest in quantum physics and cosmology dates back to his childhood in Chicago. Professor Franks studied astronomy at Northwestern University's Dearborn Observatory under Dr. Karl Henize, later astronaut Karl Henize. The author is currently a law professor and a licensed airline transport pilot. That's some history. Professor Franks holds his Bachelor of Science and Juris Doctor degrees from the University of Memphis. In a moment, Dr. Franks. And here is Professor Franks. Welcome to the program, Professor.
@@ -590,7 +590,7 @@ Sure.
 Sure. Okay. I'm trying to understand all of this, professor. So bear with me. It's not easy stuff. We're at the bottom of the hour. We're going to take a break here. And I'll try and think about all of this, and then you should too. This sounds like tough stuff, but we're on our way to solving a lot of problems. How about all of that which we don't understand? These miracles, this magic. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:03:37] Ross Mitchell (recording):  
-To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`. Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222 or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`. Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222 or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:05:36] Art Bell:  
 My guest is Professor M. R. Franks, who wrote a book called The Universe and Multiple Reality. Not to be sure, an easy thing to understand. I'm straining a little to understand it, so we'll backtrack a little bit and try and understand exactly what it is the professor is saying in a moment. All right. Let's see if we can wrap this up so we understand it. We've got two boxes, two cats. We've got a quantum event, which is nothing more than a random number generator. In this case, Geiger counter ticking away, and when the appropriate tick comes along, one of the cats is dead and one of the cats is alive, and that's not revealed to us until somebody opens the top of the box, and then we see what's happening in this universe only, or what, Professor?
@@ -890,7 +890,7 @@ I'm not going to go that far. They may be, but their consciousnesses definitely 
 But didn't you, in essence, tell me that they're in a universe in which this didn't even happen? Listen, we're at the top of the hour. Hold on. If that would be the case, then you would have to think they would not be aware they're dead, just carrying on as usual in their universe. They walked out of the buildings and all was well. We'll try and settle this one when we get back.
 
 [01:26:43] Ross Mitchell (recording):  
-Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:27:17] Art Bell:  
 Well, I wonder if the dead really know they're dead. When I asked the professor about this regard, I think it was 9/11. He there was a little hiccup there, and he said, "Well, I'm maybe they know they're dead." I want to explore that a little bit. We will in a moment. This is a pretty good question. With regard to those who died in the 9/11 terror attack, Professor, you hiccupped a little bit when I said then they're in a place where they don't even know they're dead. You suggested to me, well, they could be in a parallel universe where, essentially, that would have never happened, or at least they would not have died as a result of it. Correct?
@@ -1220,7 +1220,7 @@ On a personal level, I believe that there is a God, that there is a higher power
 Professor, hold it, hold it right there, professor. We're at the bottom of the hour. Even I can't stop the commercial break time. We might imagine a universe in which they don't happen, but I don't think so.
 
 [01:47:40] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:48:16] Art Bell:  
 Maybe we ought to go out and hunt for a universe where we didn't invade Iraq. What do you think? Really fascinating stuff. Professor M. R. Franks is my guest, and we're talking about parallel universes. We're talking about parallel dimensions, static ones, according to the professor. Professor, welcome back.
@@ -1487,7 +1487,7 @@ I have no doubt about our ability in that regard. I question that just asking. I
 Well, right, but and I'm not saying that's all. I mean, they also chant and concentrate and pray for the sick and things like that that would seem more traditional to us. But they don't stop there. They pray to be the boss. They pray to be the CEO. They pray to be successful in business and life and all the rest of it. Their entire religion is wrapped around that concept, Professor. We're going to open the phone lines when we get back here in a few moments. And if you have questions for Professor Franks, and I bet you do, I wonder how much of this sunk in out there. I'm suspecting the latter hour or so, quite a bit. Really, the professor is telling us that so much of what we talk about on this program, it's all real. It's all true.
 
 [02:09:33] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:10:11] Art Bell:  
 Indeed so. Good morning everybody. Professor M. R. Franks is my guest, and we're being treated to what Professor Franks believes about everything virtually. In other words, multiple universes and the ability of people who practice voodoo, people who do paranormal things, the existence of the paranormal in general, and everything that happens in the paranormal that can't seem to be explained by science is explained. The professor says by the existence of all of these universes, these dimensions, and oh, what a question I have in a moment. So I guess we're all like the cat. We're you know six billion cats, like the beginning of the show. Now, professor, is it fair to say, or let me ask you in the form of a question: Does humanity's survival ultimately depend on our mastery of all of this, the power of consciousness and manipulation of events and things, does our ultimate survival depend on that?
@@ -1586,7 +1586,7 @@ Oh, I know.
 And if we postulate that consciousness is the only reality, and two living versions of the person exist in, or an infinite number in different universes, that individual's consciousness will inhabit only one of those. The others are not necessarily physically dead, but they are devoid of the sense of awareness. They behave as if they were conscious. Back to Julian Jaynes's idea that there's nothing but matter in motion. That man has nothing beyond the brain, and it's all a phenomenon in the brain.
 
 [02:18:46] Art Bell:  
-Okay, first time caller line. You're on the air with Professor Franks.
+Okay, first-time caller line. You're on the air with Professor Franks.
 
 [02:18:51] Caller 2:  
 Hello, Professor Franks. Can you hear me?
@@ -1730,7 +1730,7 @@ Got it. Got it. And that's what he was essentially trying to say, wasn't it?
 I think so. I think so. And I think his terminology may have been a little bit difficult because it embodied some of the Einsteinian concepts. The hand halfway between you and me is operating on a different clock than either you or I, and so forth. That's straight out of Einstein, and you don't need to go there. That's a much longer route to go to get to this theory.
 
 [02:27:54] Art Bell:  
-Okay. First time caller line, you're on the air with Professor Franks. Hello.
+Okay. First-time caller line, you're on the air with Professor Franks. Hello.
 
 [02:27:58] Caller 5:  
 Yes. Hello.

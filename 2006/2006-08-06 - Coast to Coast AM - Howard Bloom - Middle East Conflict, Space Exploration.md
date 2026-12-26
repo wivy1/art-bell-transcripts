@@ -1431,7 +1431,7 @@ Yeah, first,
 First interior market's going to hold you up no matter what happens. Then the rules change.
 
 [02:14:03] Art Bell:  
-Right. First time caller line. You're on the air with Howard Bloom. Hi.
+Right. First-time caller line. You're on the air with Howard Bloom. Hi.
 
 [02:14:07] Caller 11 (Captain Jack):  
 Hey there, Art. Captain Jack from California. First time I've called, longtime listener, but I just had to call because I felt like this guy is just spewing forth kind of racist and very much wrong information about the whole situation in the Middle East.
@@ -1539,7 +1539,7 @@ All right, and on the 9/11 conspiracy, people that the U.S. destroyed its own Wo
 Well, you know, humans and all animals love control. They need a sense of control over their own lives and their own destiny. Take it away from lab rats, which you can do. We could describe how, and the lab rats will begin to shrivel up and die. It is hard to imagine that you have any control if, in fact, there is a giant 13,500-mile-wide Islamic Empire that is facing you, because you can't control that. It's bigger than you are. But if you can imagine that the people next door, that the people in your own country, pulled off something like the World Trade Towers attack, then suddenly you have your finger over a button that gives you control. Why? Because these are local people.
 
 [02:25:52] Art Bell:  
-It's very interesting point of view on that. I appreciate that. First time caller line, you're on the air. Hi.
+It's very interesting point of view on that. I appreciate that. First-time caller line, you're on the air. Hi.
 
 [02:25:58] Caller 12 (George):  
 Hi. This is George from Palo area.

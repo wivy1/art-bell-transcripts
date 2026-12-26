@@ -331,7 +331,7 @@ Well, and that's kind of what I'm wondering, and I hope maybe you or somebody co
 Oh, there's a million different explanations for it. Thank you very much. A million different explanations, but one possible explanation is that all living things, present and past, have a spirit that can leave the body. This has been a particular point of interest actually for me for some time. Ghosts of the living. What does that mean? If there are really ghosts of the living, as there are certainly of the dead, then it says something fairly profound, I think, about the nature of spirit itself, the nature of the soul itself, doesn't it? It's an area that I would like to see some ghost investigators really bore in on. They tend not to do it, I think, because to them a ghost has to be dead, you know, out of the old living body to be a ghost. Well, I have a different vision of all of this, and it includes the possibility that every living and passed-on soul has a nature of spirit that we don't fully understand yet. But the kind of call we just had, the kind of report we just got, begins to take us down a path of understanding that may buck up against some of the mainstream thinking. If you can call ghosts and stories about ghosts mainstream at all ever, probably not. I'm Art Bell, and this is Ghost to Ghost AM.
 
 [00:19:15] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:05] Art Bell:  
 A full moon, a blue moon, decorates our Halloween Ghost to Ghost program 2001. I'm Art Bell. In the nighttime. Ah, good evening, everybody. Ghost to Ghost continues right now with all of you. You'll convince yourselves before the evening's over. West of the Rockies, you're on the air. Good morning.
@@ -1258,7 +1258,7 @@ Pretty much.
 I appreciate the call, sir. That was paranormal, definitely. Things don't disappear and then become something else. Guys with shotguns in cabins don't disappear. This is Ghost to Ghost AM.
 
 [00:58:59] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:59:38] Art Bell:  
 You know, Crystal Gayle's making this song available to you on my website free of charge. Actually, her website. We've got the link on my page. Want a free copy, CD quality? It's there.
@@ -1975,7 +1975,7 @@ Yes, absolutely.
 All right, stay right there. It's a good place to leave it, where the door opens by itself. I've seen the movies. I know what that means. You go through, and you're a headless guy in a suit. From the high desert. This is Ghost to Ghost AM. I'm Art Bell. Out on
 
 [01:38:59] Ross Mitchell (recording):  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:39:43] Art Bell:  
 We are under a Halloween full moon. Won't be another one like it. Hasn't been once like it since 1955, and you're not going to see another one for 19 years. And on top of everything else, this is Ghost to Ghost AM. Back into a Halloween night, and back to you, caller. You're back on the air again.

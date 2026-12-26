@@ -197,7 +197,7 @@ Oh my goodness, that must have been something.
 It was unbelievable. Only because I asked them to communicate to get me through to you, but she came instead.
 
 [00:27:43] Art Bell:  
-Well, you sure can't beat that. And sometimes this program provides that kind of coincidence, if you will. Is that yeah? I guess you would call that's reasonably called a coincidence, isn't it? Or there are none. I don't know. First time caller line. No, let's make that the wild card line. John in Long Island. A lot of New York tonight. You're on the air. No, I have not properly pressed the right button. Let me try it again. Let's see. Why can I not get to John in Long Island? For some reason, I cannot. Let's try David in North Hollywood. Let's see if we can do that. David, in no, instead we went to Jeff in Missouri. Hi, Jeff.
+Well, you sure can't beat that. And sometimes this program provides that kind of coincidence, if you will. Is that yeah? I guess you would call that's reasonably called a coincidence, isn't it? Or there are none. I don't know. First-time caller line. No, let's make that the wild card line. John in Long Island. A lot of New York tonight. You're on the air. No, I have not properly pressed the right button. Let me try it again. Let's see. Why can I not get to John in Long Island? For some reason, I cannot. Let's try David in North Hollywood. Let's see if we can do that. David, in no, instead we went to Jeff in Missouri. Hi, Jeff.
 
 [00:28:35] Caller 5 (Jeff):  
 Hey, thank you for taking my call.
@@ -323,7 +323,7 @@ I don't. I don't think so.
 Why?
 
 [00:32:20] Art Bell:  
-Don't I? I think even if he was as unlikely as it would be found not guilty, I don't think that you automatically get to go back and be dictator again. That just isn't how it works. In his case, although I wonder what would happen. It might be kind of an interesting strategy instead of finding him guilty and having him hung by the neck until dead, which is I think what they might have in mind for him. Just bang the gavel. Doesn't sound much like a gavel, does it? It's just a pen. Best I can do, and say not guilty. You're free to go, sir. Now, I suppose we could lay bets on how many steps he would be able to take outside the courthouse. But my estimation is that he would be dead faster than if they find him guilty and decide to hang him. Much faster. It also would cut down on the appeals time. So there you go. Not guilty. Free to go, sir. Can you imagine? Can you imagine? First time caller line, Russ in Santa Barbara, California. Beautiful city. You're on the air.
+Don't I? I think even if he was as unlikely as it would be found not guilty, I don't think that you automatically get to go back and be dictator again. That just isn't how it works. In his case, although I wonder what would happen. It might be kind of an interesting strategy instead of finding him guilty and having him hung by the neck until dead, which is I think what they might have in mind for him. Just bang the gavel. Doesn't sound much like a gavel, does it? It's just a pen. Best I can do, and say not guilty. You're free to go, sir. Now, I suppose we could lay bets on how many steps he would be able to take outside the courthouse. But my estimation is that he would be dead faster than if they find him guilty and decide to hang him. Much faster. It also would cut down on the appeals time. So there you go. Not guilty. Free to go, sir. Can you imagine? Can you imagine? First-time caller line, Russ in Santa Barbara, California. Beautiful city. You're on the air.
 
 [00:33:40] Caller 7 (Russ):  
 Thanks. Hey, yeah, I can tell you one thing that's going to happen. It looks pretty clear. If the Republicans lose the House, and that is that, America is basically going to lose its borders in short order.
@@ -1482,7 +1482,7 @@ How are you doing healthwise, Doctor?
 Well, Art, I have my good days and I have my bad days, but I keep going on and keep my mind off my bloody body, and just you know, go from one thing to the next.
 
 [02:36:08] Art Bell:  
-There you go. First time caller line, Ryan. You're on the air with Dr. Leir.
+There you go. First-time caller line, Ryan. You're on the air with Dr. Leir.
 
 [02:36:12] Caller 18 (Ryan):  
 Yeah. Hi. This is Ryan, and I'm an elder with the Children of the Law of One, and I've been doing frequencies and stuff based on the harmonics with based on the teachings of Atlantis. And what I have gotten based on kinesiology and muscle testing is that this frequency of about 30 megahertz is actually a frequency that deals with a certain nerve receptor that controls the human genome production, reproduction, and would also basically putting this in a woman who is fertile would control the advancement of the human race through artificial evolution.

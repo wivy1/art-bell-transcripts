@@ -230,7 +230,7 @@ No kidding!
 Yeah, yeah, I did. But it's worth the wait. All right, Linda, hold it right there. Holy mackerel! `earthfiles.com`. You've got to see these photographs. Looks like something took him off that bed and right through the ceiling. It is odd. And rocks falling from the heavens. I'm Art Bell.
 
 [00:20:14] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:10] Art Bell:  
 Well, certainly isn't difficult to see why Linda's pursuing this. You've got to see the photographs at `earthfiles.com`. There's an imprint on the sheet, and then identical flipped imprint on the ceiling. It's totally awesome. Obviously, something happened there. Rocks from the clouds off the roof of the house. Back into the fray once again from Philadelphia, Pennsylvania. Here is Linda Moulton Howe. Linda, welcome back. Obviously, you know after seeing this, a lot of people are going to want to know what kind of information was imparted.
@@ -704,7 +704,7 @@ And the poles are melting. What do you think that's going to be? I mean, we're g
 Hold it right there. We're at the bottom of the hour. Really, this kind of sings or says exactly what she was talking about. When you see the bird they're talking about through the gray polluted skies, you'll know. Good morning. I'm Art Bell.
 
 [01:02:25] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:04:05] Art Bell:  
 Well, there's no question about it. These are pretty dark words from Sylvia Browne, who did not issue these kinds of words previously, and I don't know that I was ready for it, but here it is. And the trouble for me is that apparently, before times get better, they're going to get a lot worse. Assuming they will get better at all, and she's now joining a chorus of many others who are saying virtually the same thing. Regard then to things that would make us sick, ill, or possibly kill us, biological warfare or that directed back at us from Mother Nature, how afraid of all this should we be?
@@ -974,7 +974,7 @@ Yes, I do. I don't see. I hate that word ego because the word ego, taken from th
 All right, hold it right there, Sylvia. We'll be right back. Sylvia Browne is my guest. This, of course, is Coast to Coast AM. Definitely in the nighttime. I'm Art Bell.
 
 [01:25:41] Ross Mitchell (recording):  
-West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:26:15] Art Bell:  
 All right, we've encouraged Sylvia to another telephone, so we might have a bit of an improvement for audio, and that's a good thing because what she's saying is, Sylvia is certainly totally unprecedented. She's joining a group of other psychics, in fact, remote viewers, who are seeing walls beyond which they see nothing, virtually concluding that one possibility is that time is ending. Pretty serious conclusion indeed. I'm Art Bell. Stay right there. Once again, here is Sylvia Browne. Sylvia?
@@ -1238,7 +1238,7 @@ Yeah, but I think that we're coming to a time when people. I have never, except 
 Hold tight, Sylvia. Hold tight. We'll be right back.
 
 [01:46:13] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:47] Art Bell:  
 You ever wonder if it's all baloney? And I mean all baloney. I'll talk to you about that in a moment. I don't know if I really believe that, but I have dark, wondering thoughts about it. We'll talk with Sylvia Browne about it in a moment. What if it's all crap? I just played what I consider to be a really beautiful song about reincarnation. And you know, I tend myself to believe in that, and certainly in something more than we are now. I mean, you people will say to you, "Look around you, God is everywhere in every detail, every thing. It's so perfect." But then there's another argument, folks, and that is that it would have to be that way for us to have evolved and be here, for us to consider everything to be God all around us. Maybe just ourselves fooling ourselves. In other words, yes, the leaves are perfect and they are so beautiful, and the changing of the seasons and the snow and the rocks and the magnificence of everything that's on the earth that allows us to be here, but it has to be here for us to have evolved, and there's the Amazing Randi, and then there's Matthew Alper, who I think convinced me that even if you go into the darkest part of the jungle where man has never been before, and you find people have never been touched by man, modern man, they worship something.
@@ -1544,7 +1544,7 @@ Hay House. All right.
 Okay.
 
 [02:09:26] Art Bell:  
-We've got a link up, folks. If you would like to get to the book, we make it very easy for you on my website. Tonight's program guest Sylvia's name. It'll be right there. All right, let's go to the phones a little bit. First time caller line. You're on the air with Sylvia Browne. Hello, where are you, please?
+We've got a link up, folks. If you would like to get to the book, we make it very easy for you on my website. Tonight's program guest Sylvia's name. It'll be right there. All right, let's go to the phones a little bit. First-time caller line. You're on the air with Sylvia Browne. Hello, where are you, please?
 
 [02:09:42] Caller 1 (Sean):  
 Hi, my name is Sean.
@@ -1838,7 +1838,7 @@ It was really weird, but it for at least six months it led up to that, and I was
 Shiloh has always been interpreted. If you really want to get what the Bible is about, you should really get Lamsa's interpretation because he took it directly from the Aramaic, more than Greek or Latin. But it just means that it's a gathering of souls that are in, like we were talking about, harmonic convergence. It could be any name. It could have been Benedict, Shiloh, whoever. It means that people are coming together, and then that will be the end of this earth as we know it. I mean, the people of this earth as we know it.
 
 [02:21:03] Art Bell:  
-First time caller line toward the bottom of the hour here. Don't have a lot of time. You're on the air with Sylvia Browne. Hi.
+First-time caller line toward the bottom of the hour here. Don't have a lot of time. You're on the air with Sylvia Browne. Hi.
 
 [02:21:11] Caller 5 (Fraser):  
 Hi. My name is Fraser. I'm in Arizona.
@@ -1910,7 +1910,7 @@ Exactly. It's cleansing.
 Hold on, Sylvia. We'll be right back. It is bottom of the hour. I'm Art Bell.
 
 [02:24:42] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:25:37] Art Bell:  
 Ah, that poor fellow couldn't quite get his question out, but he did get out the issue of the Nephilim. And you know, when you think about it, in an instant, God did change it all, didn't He? He saw what He saw, and it wasn't good, and He didn't like the mix. And in essence, for all at that instant, at that moment, times came to an end. All right, for a final segment here once again is Sylvia Browne. Is there anything Sylvia that we have should have covered tonight that we've somehow missed?
@@ -1943,7 +1943,7 @@ There are a lot of things that are quite probable. Nothing is as it seems, Sylvi
 No, it never is. I do know that you're going to be putting out some marvelous, you know, books and maybe even a newsletter or something. But there's a lot of writing that's coming up.
 
 [02:27:09] Art Bell:  
-Okay, back to the lines. Then first time caller line, you're on the air with Sylvia Browne. Hello.
+Okay, back to the lines. Then first-time caller line, you're on the air with Sylvia Browne. Hello.
 
 [02:27:15] Caller 6:  
 Yes, Sylvia.
@@ -2111,7 +2111,7 @@ For a while, huh?
 Yeah, when I could find you back then, you know. And what can I say, my man?
 
 [02:32:12] Art Bell:  
-Okay, thank you so much. You said it. You take care, my friend. See you later. West of the Rockies, you're on the air with Sylvia Browne. Good morning. Hello. Going once, west of the Rockies. Are you there? Last chance. Blown. First time caller line. Hello there, first time caller line. You're on the air with Sylvia Browne.
+Okay, thank you so much. You said it. You take care, my friend. See you later. West of the Rockies, you're on the air with Sylvia Browne. Good morning. Hello. Going once, west of the Rockies. Are you there? Last chance. Blown. First-time caller line. Hello there, first-time caller line. You're on the air with Sylvia Browne.
 
 [02:32:33] Caller 9:  
 Yes. Good morning, Art, and good morning, Sylvia. First, Art, I want to say I love you, and I'm going to miss you terribly.

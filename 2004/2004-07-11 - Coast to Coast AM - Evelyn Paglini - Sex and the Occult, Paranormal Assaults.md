@@ -27,10 +27,10 @@ And by the way, speaking calls of calls in the ether, and all the rest of it. In
 All right, now y'all listen very carefully because we have slightly different numbers during the weekend.
 
 [00:22:57] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:38] Art Bell:  
-It is, and of course, you and the you part of the component are coming up directly. Those are the ways through the door. Holy mackerel! I just took a sip of some coffee at about five thousand degrees, and I think the roof of my mouth just caved in. Ah well, first time caller line, you are on the air. Hello.
+It is, and of course, you and the you part of the component are coming up directly. Those are the ways through the door. Holy mackerel! I just took a sip of some coffee at about five thousand degrees, and I think the roof of my mouth just caved in. Ah well, first-time caller line, you are on the air. Hello.
 
 [00:24:13] Caller 1 (Joy):  
 Hello.
@@ -270,7 +270,7 @@ Okay.
 Thanks a lot, Art.
 
 [00:33:13] Art Bell:  
-All right, you're very welcome. Take care. We'll see. The head of SETI@home. How many of you are still crunching numbers for SETI? It's really an interesting time. Can you imagine if somebody out there with their PC, Pentium, whatever, were to be the one to actually get the signal, and they might well be. It could easily work out that way that somebody at home crunching numbers would hit the big one. And the question I always had for them was, would they notify the person they had been the one? They say absolutely. First time caller line, you're on the air. Hi.
+All right, you're very welcome. Take care. We'll see. The head of SETI@home. How many of you are still crunching numbers for SETI? It's really an interesting time. Can you imagine if somebody out there with their PC, Pentium, whatever, were to be the one to actually get the signal, and they might well be. It could easily work out that way that somebody at home crunching numbers would hit the big one. And the question I always had for them was, would they notify the person they had been the one? They say absolutely. First-time caller line, you're on the air. Hi.
 
 [00:33:54] Caller 6:  
 Hello.
@@ -522,7 +522,7 @@ Well, I'm telling you, it's changing. I mean, it's obvious, and I think everybod
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
 [00:43:49] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:30] Art Bell:  
 I just took a one in a million photograph. You know, during the break, I went next door to see Ramona as I normally do. And we've got she's got a little hobby room in there, and you know, there's a single bed in there for visitors and that sort of thing. That's where her computer is, and she generally spends all her time when I'm on the air or and or otherwise on the radio. And ha, you'll never see this-not in a million years. To you, it might be nothing, but in our household, it's one in a million. I've got a wild cat named Comet. You can't take Comet's picture. You can't do it. I mean, this cat sees a camera come. He'll just take off a million miles an hour. But I tricked him. I did it. Here, I went into the bedroom, and here are all four of our cats lying on this bed. And so I snuck in, and I got the camera, and I whipped around the corner and took a picture. Of course, Comet's now under the bed, but it's the first time I've been able to get a photograph of all four of them together ever. And I whipped it down to the right size, sent it off to the website, and within minutes it should be up there for all of you to see. There are all four of our animals-an extremely rare picture which I snapped during the break and processed during the break and sent up to the internet during the break.
@@ -774,7 +774,7 @@ And you want to enhance the love, the passion, and the binding action of the two
 All right. I'll hold it right there. Evelyn, Doctor Evelyn Paglini is my guest. She's a witch, and she's got instructive things for you this night. If you listen carefully, maybe you want to try one of them.
 
 [01:04:39] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:07] Art Bell:  
 I want to warn you, you know, witchcraft, witchcraft, spellcraft, like anything else, has good and bad, and you're going to hear about both tonight. So, the standard sort of sexual content, paranormal content, witchcraft content, but look out, it's going to get strange. And I absolutely love sax. That's S-A-X, saxophone. But the other is all right too. We'll be right back.
@@ -1107,7 +1107,7 @@ Absolutely. Your Italian practitioners, your Irish, your English, your German, m
 Absolutely. All right, hold it right there. Evelyn Paglini is my guest. I'm Art Bell, in the middle of the night.
 
 [01:25:02] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:01] Art Bell:  
 I'll tell you something. Music is not a small part of setting the right mood, the set setting for doing something like we're doing tonight. Dr. Evelyn Paglini is my guest. She is a witch. She practices the craft, and she's here tonight talking about sexuality. And I should add how you can practice the craft. Well, right. I've already given you a warning. I'm going to give you another one right now. This has been sort of level one that we've done so far, but we're about to go well. Take this relationship between the audience and Evelyn up another level. So be warned. I mean, this is not for the little ones, and this may not even be for you if it gives you the heebie-jeebies to listen to it, or puts an Enzite smile on your face. I don't know. Either way, be warned that this is explicit material we're dealing with, and here once again is Evelyn Paglini. Evelyn, thank you so much. All right. By the way, let's get it in there. You know, a million people are going to want to contact you for whatever reason. It always occurs every program. This will be no different. If they want to get hold of you, want your help, want advice, want whatever it is people want when they get hold of you, how do they do it?
@@ -1443,7 +1443,7 @@ Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just 
 This is Coast to Coast AM in the nighttime.
 
 [01:47:55] Ross Mitchell (recording):  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:36] Art Bell:  
 Sex and the supernatural. Apparently, they go together like a horse and carriage. And it's back into the nighttime, Evelyn. Welcome back. I'm going to do this again because it's going to save me a whole lot of trouble. And there are going to be many, many, many, many, many people who want to get hold of you. So again, let's go over the best ways to do that. Or I'm going to be answering emails I don't want to answer.
@@ -1806,7 +1806,7 @@ Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's s
 Incredible to me what music can do, just incredible. I'm Art Bell and this is Coast to Coast AM. With me tonight, Dr. Evelyn Paglini. She's a witch.
 
 [02:10:52] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:34] Art Bell:  
 Okay, it's your turn coming up with Dr. Evelyn Paglini, and just because we want to do it, we're asking those of you who have experienced a psychic sexual attack of this sort to call, and everybody else kind of sit back and listen because that's exactly where we're headed next. The fast blasts are coming in, millions of them. I'm never going to be able to get to all of them, so I certainly apologize for that. Evelyn, if you're ready, we've got a lot of people on the phone.
@@ -1815,7 +1815,7 @@ Okay, it's your turn coming up with Dr. Evelyn Paglini, and just because we want
 I'm ready.
 
 [02:12:14] Art Bell:  
-All right, let's do it. First time caller line, you're on the air with Dr. Evelyn Paglini. Good morning.
+All right, let's do it. First-time caller line, you're on the air with Dr. Evelyn Paglini. Good morning.
 
 [02:12:18] Caller 11:  
 Good morning.
@@ -2172,7 +2172,7 @@ The big problem was is that I had a hard time trying to figure out what on earth
 Can you hold on, sir? Sir, sir, sir. Hello. Wait. Stop. Wait. Pause. We're at a break point. Can you hold on? All right. Stay right there. Fascinating calls, absolutely fascinating. Dr. Evelyn Paglini is my guest. We're talking about sex and witchcraft. I'm Art Bell.
 
 [02:31:05] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:46] Art Bell:  
 It is indeed, and this is one very, very hot topic in more ways than one. I'll tell you, Dr. Evelyn Paglini is my guest. We're restricting the phone calls to only those of you who have been attacked in the manner we've been discussing tonight. Now, I have been getting so many of the lines that I picked up have been from people just wanting her number. So we're going to give out the number again in a moment. Please do me a favor: get out a paper and a pencil if you want a contact number, and we'll get back to you in moments. Coming right up. Back into the night in more ways than one. My guest is Doctor Evelyn Paglini. She is a witch, and so that there is no mistaking it, everybody's got their pens and their pads ready. I want to give out these contact phone numbers again. And Evelyn, with regard to the one to contact you that we're about to give out, what would be the best hours for that?
@@ -2298,7 +2298,7 @@ I mean, my children have seen the entity during the day.
 Yeah. Cleanse the environment immediately.
 
 [02:37:30] Art Bell:  
-Okay, we're going to have to keep moving. So many calls, so little time. First time caller line, you're on the air with Doctor Paglini. Hello.
+Okay, we're going to have to keep moving. So many calls, so little time. First-time caller line, you're on the air with Doctor Paglini. Hello.
 
 [02:37:36] Caller 16 (Kathy):  
 Hi, Doctor Paglini. Hi, my name is Kathy, and I'm from Eagle River, Alaska.

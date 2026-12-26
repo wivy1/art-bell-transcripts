@@ -149,7 +149,7 @@ Thank you.
 Good night, Linda. So the horses, they don't know. They have not a clue at the moment.
 
 [00:19:29] Ross Mitchell (recording):  
-Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM Art Bell on the Premiere Radio Networks.
+Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM Art Bell on the Premiere Radio Networks.
 
 [00:20:17] Art Bell:  
 Boy, have we got a story for you! Coming up in a moment, Richard C. Hoagland. You may recall they formed an organization, Peter Gersten, Richard C. and others, and they wrote NASA a letter asking for the face to be photographed. Well, NASA wrote back and said we comply with your wishes. We have done as you have requested and put the photos on the web. Well, the photos never showed up on the web. To this date, nobody has found the photos. But there is news. There's big news. Stay right there.

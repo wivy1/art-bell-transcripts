@@ -242,7 +242,7 @@ I'm looking.
 All right, hold it, hold it right there. This in radio is what we call a cliffhanger. So there's a bike on its side. He's riding on top of it. Both of them are underneath a semi truck. Does it get any worse? Well, he's here to tell us the story, so, and he did mention the word miracle, I believe. We'll get back to him in a moment from the high desert in the middle of the night, which is exactly where we do business. This is Coast to Coast AM. I'm Art Bell.
 
 [00:22:58] Ross Mitchell (recording):  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:39] Art Bell:  
 The man did say the word miracle, didn't he? And if he got out of that, it surely was one. We'll find out in a moment. All right, here we are. Let's go back to it. Whizzing around on the cycle like a cowboy hanging on for dear life, and underneath the eighteen wheeler-is that right?
@@ -459,7 +459,7 @@ I see. Well, when you're discussing something like this, just throw in a movie q
 
 Here we go again. Yeah, I'm really annoyed. There are certain groups out there throwing stones at me because I just refuse to swallow the kind of bile that he just served up to me. That the Bush family knew the Bin Laden family. Sure, that's possible. The Bin Laden family disowned Osama a long time ago, so that doesn't make it. And then of course he makes the leap of illogic that the president then knew that 9/11 was going to occur.
 
-Please, first time caller line, you're on the air. Hello.
+Please, first-time caller line, you're on the air. Hello.
 
 [00:34:31] Caller 5:  
 Yes, hi, Art.
@@ -647,7 +647,7 @@ You're very welcome. Thank you for calling.
 Oh you're welcome.
 
 [00:40:29] Art Bell:  
-Right. Take care. First time caller line, you're on the air. Hello.
+Right. Take care. First-time caller line, you're on the air. Hello.
 
 [00:40:34] Caller 9:  
 Hello, Mr. Bell. Hi, I'm calling out of KONA six ten out of Kennewick. Enjoy your show. Been listening for about oh, about three or four months now.
@@ -689,7 +689,7 @@ All right, well you're in luck in another way as well. Coming up in a moment is 
 To access the audio archives of Coast to Coast AM, log on to coasttocoastam.com.
 
 [00:44:15] Ross Mitchell (recording):  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
+To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell
 
 [00:44:55] Art Bell:  
 Tonight. A heavyweight, Dean Radin. Dean Radin earned a BSEE magna cum laude in electrical engineering from the University of Massachusetts. He also has an MS in electrical engineering and a Ph.D. in psychology, both from the University of Illinois. For 10 years, he conducted research on advanced telecommunications systems at AT&T Bell Labs and GE, a GTE Labs. Then, for the majority of the last 20 years, he has investigated psychic phenomena full time in academic and industrial positions. Dean served as a member of a classified research project investigating psychic phenomena for the U.S. government at SRI International and headed psi research programs in Silicon Valley for two scientific and industrial think tanks. He has been senior scientist at the Institute of Noetic Sciences in 2001. Is also adjunct faculty at Sonoma State University in California. Dean's research has been featured in numerous magazines and he has appeared on several radio and TV programs.
@@ -880,7 +880,7 @@ Yes, although the source of the randomness is not a computer algorithm, it's not
 All right, well we'll talk about what it is in a moment. We're at the bottom of the hour, but nevertheless, whatever the source of the generation is, nevertheless a feather touch, something ever so slightly manipulating that which was random and all of a sudden begins spitting out the understandable.
 
 [01:05:15] Ross Mitchell (recording):  
-To talk with Art Bell, call the wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:12] Art Bell:  
 I have always believed, not always actually, no, that's a lie. This has come of recent years, but I believe the human mind, together and perhaps collectively, may turn out to be the strongest force in the entire universe. My guest is Dean Radin. His book is The Conscious Universe. Once again, Dean Radin. Dean, you were saying the generator of the randomness in this case we're talking about is- was not a computer.
@@ -1257,7 +1257,7 @@ About 9/11.
 All right. Stay right there. My guest is Dean Radin, and to some degree, we are violating the sanctity of the experiment going on at Princeton by even talking about this, but it is indeed very momentous, and I feel like you all should know about it. And it's all wrapped around oh some of those early experiments that I did that I don't mess with anymore, for I think very good cause. From the high desert in the middle of the night, I'm Art Bell. Don't go anywhere.
 
 [01:27:08] Ross Mitchell (recording):  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:50] Art Bell:  
 Back when I was probably some degree recklessly experimenting with this newfound power, if that's what you want to call it, I remember, I remember calling it the law of unintended consequences. But Dean Radin said it very elegantly. Being on an airplane, remember that? Trying to spoon bend and then thinking about the aircraft wing. You know, if the plane had gone down, there simply would have been an intensive FAA investigation, which probably would have ended with a sentence like structural failure or something, but that would have been deemed absurd. So that's a much more elegant way of explaining the whole thing. The law of unintended consequences-that certainly would have been one. I believe we were just about to get something even more fantastic, Dean.
@@ -1631,7 +1631,7 @@ That they tend to clash, and it creates anxiety, and it creates nervousness. So
 At the very least, at the very least, hold on, Dean. Dean Radin is my guest, and we're talking about The Conscious Universe. Indeed, we are. That's the name of his book.
 
 [01:47:33] Ross Mitchell (recording):  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:15] Art Bell:  
 The problem with this kind of thing, and I had one absolutely unambiguous, absolutely clear case of precognition in my life. It couldn't have been chance. It couldn't have been random. It couldn't have been anything but the real thing. It was the real thing. Having said that, it's never happened again. It only ever happened one time. Try as I might, I can't bring it back. But I tell you right now, when it happened, it was the real McCoy. No question about it.
@@ -2231,7 +2231,7 @@ Well, no, you want to do the opposite. You want to shield them.
 All right, all right, hold it right there. You want to shield them. In other words, you want to remove the noise that's represented by what's hitting you. So inside a lead room, you go.
 
 [02:31:29] Ross Mitchell (recording):  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:14] Art Bell:  
 Who and you know what? If I don't tell you that I'm not going to be here next weekend, I'll be in lots of trouble. So, I almost let the show go before saying that I will not be here next weekend. And the honest and real reason that I'm not going to be here, I'm going to tell you about right now.

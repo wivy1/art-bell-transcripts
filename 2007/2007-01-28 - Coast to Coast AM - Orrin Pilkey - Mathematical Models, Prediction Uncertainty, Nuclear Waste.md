@@ -425,7 +425,7 @@ That's what I've got. I've got a high res color three dimensional picture. If I 
 That's amazing. Technology is so incredible. But you know, one thing I was concerned about, I was worried about that with the ultrasound. What it does is it creates a vibration. That's how you get an image from an echo. I was wondering if that hurts the child since it's in liquid, and that vibration may hurt its ears. I don't know if it could.
 
 [00:35:32] Art Bell:  
-I suppose with pregnancy, you worry about everything. In fact, I've noticed that on television, whatever the medicine is, it doesn't matter. They always have a warning at the end. It says, "Not good if you're pregnant or you're going to be pregnant." How anybody can exactly forecast that, I'm not sure. But it's kind of a tag on every medicine there is. And so, if you're pregnant, you pretty much don't want to take anything that can be avoided. Phil in Arizona, welcome. First time caller.
+I suppose with pregnancy, you worry about everything. In fact, I've noticed that on television, whatever the medicine is, it doesn't matter. They always have a warning at the end. It says, "Not good if you're pregnant or you're going to be pregnant." How anybody can exactly forecast that, I'm not sure. But it's kind of a tag on every medicine there is. And so, if you're pregnant, you pretty much don't want to take anything that can be avoided. Phil in Arizona, welcome. First-time caller.
 
 [00:36:01] Caller 10 (Phil):  
 Yes, how are you doing, Art?

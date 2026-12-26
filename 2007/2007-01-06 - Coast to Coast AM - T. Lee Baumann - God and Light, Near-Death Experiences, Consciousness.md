@@ -65,7 +65,7 @@ Yeah, but according to your theory, if I heard it even halfway correctly, it doe
 Well, it still has its point in time. But the whole key is that individual still had the potential of the full lifespan. But what happens is it eliminates the lifespan of the individual when they're aborted before they're born. So it is still killing the person.
 
 [00:17:15] Art Bell:  
-I'll go along with that. I, you know, look. I guess I'll have to stop there because I'm not going to grasp everything you want to say. But I've thought a lot about it, and listen to me. I, I just, I don't, for one second, understand how anybody can. Well, very early in Airyn's pregnancy, I went to her. Went to the doctor with her, and they did an ultrasound, and it was incredible. Now, it was only at that point about eight or nine weeks, and there it was-a little heart beating, pretty fast. more like that. But a little human heart beating. Now, how in the world can that not be life? How can that not be life? That is life. That's all there is to it. That that fetus is everything it's going to be, assuming it comes to term and lives. It's everything it's going to be. It's alive. I just don't see any argument that gets you around that. You can try all kinds of things, I suppose, but it's definitely a life. First time caller line in Los Angeles, Phil. You're on the air.
+I'll go along with that. I, you know, look. I guess I'll have to stop there because I'm not going to grasp everything you want to say. But I've thought a lot about it, and listen to me. I, I just, I don't, for one second, understand how anybody can. Well, very early in Airyn's pregnancy, I went to her. Went to the doctor with her, and they did an ultrasound, and it was incredible. Now, it was only at that point about eight or nine weeks, and there it was-a little heart beating, pretty fast. more like that. But a little human heart beating. Now, how in the world can that not be life? How can that not be life? That is life. That's all there is to it. That that fetus is everything it's going to be, assuming it comes to term and lives. It's everything it's going to be. It's alive. I just don't see any argument that gets you around that. You can try all kinds of things, I suppose, but it's definitely a life. First-time caller line in Los Angeles, Phil. You're on the air.
 
 [00:18:36] Caller 2 (Phil):  
 Hi, Phil.
@@ -352,7 +352,7 @@ Here's what I'd say to you: If you think it's crazy now, you just wait.
 Oh yeah, yeah. I'm afraid we're in for a ride.
 
 [00:38:28] Art Bell:  
-Yeah, we're in for a ride. All right. Thank you very, very much for the call from Snowflake. That's pretty small place. That's how I figured he'd certainly know about the case. Movie was Fire in the Sky. Remember, first time caller line, Henderson, Nevada, just over the hill here, Chris.
+Yeah, we're in for a ride. All right. Thank you very, very much for the call from Snowflake. That's pretty small place. That's how I figured he'd certainly know about the case. Movie was Fire in the Sky. Remember, first-time caller line, Henderson, Nevada, just over the hill here, Chris.
 
 [00:38:45] Caller 9 (Chris):  
 Hey, Art.
@@ -1144,7 +1144,7 @@ And yet, if anything, it seems to be on the increase.
 Sadly, it seems to be the case, and it's a very complex situation. I'm not sure what the outcome's going to be.
 
 [02:03:24] Art Bell:  
-All right, with that in mind, to the audience we go. First time caller line, you are on the air with Dr. Lee Baumann.
+All right, with that in mind, to the audience we go. First-time caller line, you are on the air with Dr. Lee Baumann.
 
 [02:03:31] Caller 10 (Kevin):  
 Yeah. Good morning, gentlemen. This is a great conversation, Doctor, and Art. You're both doing great jobs. My name's Kevin. I'm from Western Pennsylvania. And as I was listening earlier in your conversations, you were talking about time and relativity and so forth, and being that religion kind of gets smacked around when your conversation goes between science and religion, trying to find common ground, religion takes kind of a hit. But there are indications in the Bible, and and just briefly, in the New Testament, Jesus said, "In my kingdom, a day is as a thousand years, as a thousand years is as a day." And I'd like to get your opinion on that quote as to Genesis, relativity, and time. And the other, being Catholic that I am, we recite what's called the Nicene Creed at Mass, and your questions I heard you asking earlier, in reference to is God light. Even way back when they in time when they made the Nicene Creed, after the Council of Nicaea, they came up with this creed, and I'm just going to read a very brief part of it: God from God, light from light, true God from true God, begotten, not made, one in being with the Father. So I throw that at you, something to think about. What, Doctor? What would your opinion be on that?

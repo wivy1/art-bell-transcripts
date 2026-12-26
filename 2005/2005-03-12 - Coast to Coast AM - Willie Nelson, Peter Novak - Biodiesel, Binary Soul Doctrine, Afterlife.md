@@ -1951,7 +1951,7 @@ No, huh?
 I'm no holy man. No, I'm just a researcher, and other than that, I'm as screwed up as the rest of us.
 
 [02:36:18] Art Bell:  
-Ha! All right, first time caller line. Hold on, Ed. I had to excise that out. We don't allow last names, so that made me push the button. Let's start again. Your first name is?
+Ha! All right, first-time caller line. Hold on, Ed. I had to excise that out. We don't allow last names, so that made me push the button. Let's start again. Your first name is?
 
 [02:36:29] Caller 16 (Ed):  
 My name is Ed. I'm listening to you on KPNW here in Eugene, Oregon.

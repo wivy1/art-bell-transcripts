@@ -934,7 +934,7 @@ Right,
 And that was before the industrial revolution, where we were all worried about the CO2 thing. So
 
 [01:23:53] Art Bell:  
-All right, I think I've clearly got it. Thank you very much. Now here's what I think, and this is only my opinion. It is no more than the opinion of a talk show host. That's all it is. I think that whether you want to blame it on man or you want to blame it on natural cycles, and both are possible. That we are headed for a profound change, a big change, and I think soon, and I can feel it in every bone in my body. I felt it coming for years, and I can feel it literally in every bone in my body. A profound change in a big one, I think, is on the way. But again, that is only the opinion of a talk show host. Probably worth that and ten cents or twenty or thirty, whatever, fifty cents for a cup of coffee these days. I don't know. First time caller line, you're on the air. Good morning.
+All right, I think I've clearly got it. Thank you very much. Now here's what I think, and this is only my opinion. It is no more than the opinion of a talk show host. That's all it is. I think that whether you want to blame it on man or you want to blame it on natural cycles, and both are possible. That we are headed for a profound change, a big change, and I think soon, and I can feel it in every bone in my body. I felt it coming for years, and I can feel it literally in every bone in my body. A profound change in a big one, I think, is on the way. But again, that is only the opinion of a talk show host. Probably worth that and ten cents or twenty or thirty, whatever, fifty cents for a cup of coffee these days. I don't know. First-time caller line, you're on the air. Good morning.
 
 [01:24:47] Caller 2:  
 Hey, Art.
@@ -1222,7 +1222,7 @@ And let me tell you something. If you keep this up, you're going to hurt yoursel
 Art. I want you to know
 
 [01:38:21] Art Bell:  
-You gotta, you gotta do better than that, brother. You gotta do better than that. First time caller line, you're on the air. Good morning.
+You gotta, you gotta do better than that, brother. You gotta do better than that. First-time caller line, you're on the air. Good morning.
 
 [01:38:27] Caller 8 (John):  
 Hi, Art. It's John in Arkansas. How you doing this morning?
@@ -1231,7 +1231,7 @@ Hi, Art. It's John in Arkansas. How you doing this morning?
 I'm ripping right along, buddy.
 
 [01:38:31] Caller 8 (John):  
-I am a first time caller, obviously. I'm on the first time caller line. I drive a lot at night and listen to you, and I'm always entertained. But I wanted to call tonight because I listened to your guest tonight.
+I am a first-time caller, obviously. I'm on the first-time caller line. I drive a lot at night and listen to you, and I'm always entertained. But I wanted to call tonight because I listened to your guest tonight.
 
 [01:38:41] Art Bell:  
 Oh, yes.
@@ -1462,7 +1462,7 @@ Yeah, but those people are right.
 True, true, but if we incrementally start at least to move that direction a little quicker than we're doing now, I think there has to be somewhere we can manage that without, you know, everything falling apart economically and so forth.
 
 [01:51:49] Art Bell:  
-I think our next president is going to have to have a comprehensive, real energy policy in place. I think that our next president absolutely cannot escape that fact. Never been on this program before, to the best of my knowledge, and so here you go, a physician, a leading expert on near-death experience, and at that, a physician. So he did a documentary, I think, called "The Day I Died," and it's his first book. And anytime we can get an expert in this area, boy, I'm all for it. After all, those are the big questions, right? Once more, open lines. Anything you want to do is totally fair game. First time caller, line. You're on the air. Top of the morning.
+I think our next president is going to have to have a comprehensive, real energy policy in place. I think that our next president absolutely cannot escape that fact. Never been on this program before, to the best of my knowledge, and so here you go, a physician, a leading expert on near-death experience, and at that, a physician. So he did a documentary, I think, called "The Day I Died," and it's his first book. And anytime we can get an expert in this area, boy, I'm all for it. After all, those are the big questions, right? Once more, open lines. Anything you want to do is totally fair game. First-time caller, line. You're on the air. Top of the morning.
 
 [01:53:00] Caller 12:  
 Morning, Art. Hi. It's fabulous to be on the show. I want to thank you very much for taking my call. I have a comment for a lot of the listeners who are doubtful about the reasons behind the climate change.
@@ -1779,7 +1779,7 @@ Well, okay, there you are. Then
 The second coming will happen. Up to this point, it has been revealed. Go to chapters in the New Testament, Matthew, Mark.
 
 [02:06:57] Art Bell:  
-Okay. All right. Well, you don't have to quote all that. Okay. It does say that no man shall know. So there's your point. No man shall know. So it's not 2012. Bible doesn't say that. Bible says no one's going to know. However, if you look around the world at you right now and everything that's going on, there can be a knowing. Believe me, there can be a knowing. Just do a little research into what's going on and see if it doesn't produce a knowing in you. First time caller line, you're on the air. Hi.
+Okay. All right. Well, you don't have to quote all that. Okay. It does say that no man shall know. So there's your point. No man shall know. So it's not 2012. Bible doesn't say that. Bible says no one's going to know. However, if you look around the world at you right now and everything that's going on, there can be a knowing. Believe me, there can be a knowing. Just do a little research into what's going on and see if it doesn't produce a knowing in you. First-time caller line, you're on the air. Hi.
 
 [02:07:27] Caller 17:  
 Hi, Art.
@@ -1881,7 +1881,7 @@ Well, I'm sure there was some sort of some degree of global warming in the past 
 But I mean, right now, at the rate we're burning hydrocarbons, you know.
 
 [02:10:19] Art Bell:  
-But see, here's the real question: If we're entering a cycle of warmer times, and then you throw on top of that, man's newly acquired emissions. Then you've got something more. Well, all right. Let's go and make maximum use of time. First time caller line. You're on the air. Good morning.
+But see, here's the real question: If we're entering a cycle of warmer times, and then you throw on top of that, man's newly acquired emissions. Then you've got something more. Well, all right. Let's go and make maximum use of time. First-time caller line. You're on the air. Good morning.
 
 [02:10:51] Caller 19:  
 Good morning, Art. I'm actually calling from that small piece of hell that the son of Satan called about. I'm calling from there.

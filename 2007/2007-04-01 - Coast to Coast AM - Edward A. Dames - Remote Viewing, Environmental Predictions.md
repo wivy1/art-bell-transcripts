@@ -261,7 +261,7 @@ But the Draconian did get in.
 Yeah.
 
 [00:26:46] Art Bell:  
-You know, it's for some reason or another. I have in my mind that if a reptilian creature managed to come all the way to Earth from wherever, you know, light years, hundreds perhaps of light years away. It wouldn't have to be rummaging through trash cans for whatever it could find for sustenance or, what have you. But one never knows. Perhaps it came slithering up from under the earth-a likely spot, I guess, for something with scales. First time caller line, you are on the air. Hello.
+You know, it's for some reason or another. I have in my mind that if a reptilian creature managed to come all the way to Earth from wherever, you know, light years, hundreds perhaps of light years away. It wouldn't have to be rummaging through trash cans for whatever it could find for sustenance or, what have you. But one never knows. Perhaps it came slithering up from under the earth-a likely spot, I guess, for something with scales. First-time caller line, you are on the air. Hello.
 
 [00:27:23] Caller 6:  
 Art Bell. Several weeks ago, Linda Moulton Howe with George Noory, and you and I had the same thought about the chemtrails affecting the honeybees, and I'm glad to see that you concur. I wondered in the Idaho Observer the article you were talking about if they mentioned that they found barium in the chemtrails, and believe it or not, I've been listening to you since I was about 10 years old, and I'm now 21 years old in college, and this is my first time being able to speak to you, and it is an honor and a pleasure, sir.
@@ -1129,7 +1129,7 @@ You actually remote viewed, of course, Satan, right?
 Yes, the idea of Satan. Everything exists as a pattern of information. I did not know whether that was a real entity, a real thing, or just an idea. I found out what it was when I remote viewed it.
 
 [02:02:01] Art Bell:  
-Okay, first time caller line, Greg in Los Angeles. You're on with Major Ed Dames.
+Okay, first-time caller line, Greg in Los Angeles. You're on with Major Ed Dames.
 
 [02:02:06] Caller 13 (Greg):  
 Hey guys, nice to talk with you. My question is: Does once you start to learn remote viewing, does that permanently change your brain? And are there negative effects to tapping into this Pandora's box?
@@ -1564,7 +1564,7 @@ What made you decide to remote view Satan, Ed?
 Was the Columbine incident, where it was the first time that I could research and I knew about recorded history where children were killing other children. I have no other than, and I thought maybe it's some - maybe has something to do with this idea of evil, and so I started looking for, you know, Satan's war room and those kinds of things. What's out there?
 
 [02:31:12] Art Bell:  
-Right. First time caller line brings Dave in California for Ed.
+Right. First-time caller line brings Dave in California for Ed.
 
 [02:31:17] Caller 27 (Dave):  
 Thanks for taking my call. I just kind of had a question like the last caller. Was wondering how the church viewed remote viewing.

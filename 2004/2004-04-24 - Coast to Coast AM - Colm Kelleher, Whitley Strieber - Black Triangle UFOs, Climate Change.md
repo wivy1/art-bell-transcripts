@@ -1033,7 +1033,7 @@ Yes. Yes. So and then there's time travel. I mean, there's every reason. It does
 That's- yeah. From what I know, the physics of time travel is getting more mainstream all the time. All the time. And this kind of physics is published in mainstream journals as a matter of course, whereas maybe 30, 40 years ago that was not the case, but it is not breaking any laws of physics as we know it. So there's really no reason apart from as you mentioned the energy that would prevent time travel. But whether these creatures or whatever they are, are coming back from another time, we have no way of knowing.
 
 [02:17:01] Art Bell:  
-But it's just one of those things that it is so frustrating. I mean, they fly in our skies, they crawl through holes that people see, they do all these things that people see without leaving physical trace and smoking guns. So I don't know. It kind of forces you into these areas. Let's kind of explore the phones and see what we get. First time caller line, you're on the air with Colm Kelleher. Hello.
+But it's just one of those things that it is so frustrating. I mean, they fly in our skies, they crawl through holes that people see, they do all these things that people see without leaving physical trace and smoking guns. So I don't know. It kind of forces you into these areas. Let's kind of explore the phones and see what we get. First-time caller line, you're on the air with Colm Kelleher. Hello.
 
 [02:17:26] Caller 1:  
 Good morning. How are you today?

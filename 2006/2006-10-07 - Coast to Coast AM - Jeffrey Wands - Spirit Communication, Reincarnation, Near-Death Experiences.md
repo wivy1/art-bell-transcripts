@@ -1438,7 +1438,7 @@ Thank you. And on top of that, if it was an accident, then it really wasn't suic
 Exactly.
 
 [02:17:46] Art Bell:  
-First time caller line, you're on the air with Jeffrey Wands. Good morning.
+First-time caller line, you're on the air with Jeffrey Wands. Good morning.
 
 [02:17:52] Caller 17 (RJ):  
 Good morning. Hi, Art. How you doing?
@@ -1615,7 +1615,7 @@ Oh, I'm sorry. I cut him off early, but we got the question anyway.
 Yeah, I mean, I didn't say that you were being punished, you know, for that. But I mean, in my experiences from that standpoint, it's quite possible for people that have done it before to you know kind of be suicidal in this lifetime. It doesn't necessarily mean that they're going to manifest it again, but they would definitely have those tendencies, and they would bring stuff in. It could be done through alcohol, it could be done through the fact that they develop a mental illness or go through that process of, you know, being open to that. So,
 
 [02:27:16] Art Bell:  
-All right, first time caller line, your turn with Jeffrey Wands. Hi.
+All right, first-time caller line, your turn with Jeffrey Wands. Hi.
 
 [02:27:21] Caller 20 (Bob):  
 Hello.

@@ -19,7 +19,7 @@ In recent history, the famous Tunguska event stands out as one of the rare large
 
 Scientists now say what your mama told you was true. We need to learn to trust our intuition. This is from Whitley Strieber's Unknown Country, and this works particularly well when it comes to taking tests. Remember tests in school? The `livescience.com` website reports that in a recent study, participants who made very quick decisions based on intuition did a whole lot better than those who gave a more thoughtful response. Now, how many of you have taken multiple-choice tests? Almost all of us, I would imagine, right? When you look down, there's always two dumb answers. Generally, four, right? Two of them are dumb, and then you've got two left. And almost always, your first intuitive grab at what you think might be right is inevitably the right one. File that away. Next time you've got to take a test.
 
-All right, we're going to do open lines, unscreened open lines. So here are the numbers: west of the Rockies, 1-800-618-8255. Have you got a pencil? That's 1-800-618-8255. East of the Rockies, anywhere back there, 1-800-825-5033. 1-800-825-5033. First time callers, we love you. 1-818-501-4721, 4721. Wildcard line people, and we have many of those. Area code 818-501-4109, 818-501-4109. International line, whatever country you're in, 800-893-0903. That's 800. Well, get hold of your local operator, whoever she is, and have her dial 800-893-0903 very quickly. First time caller line. You're on the air.
+All right, we're going to do open lines, unscreened open lines. So here are the numbers: west of the Rockies, 1-800-618-8255. Have you got a pencil? That's 1-800-618-8255. East of the Rockies, anywhere back there, 1-800-825-5033. 1-800-825-5033. First-time callers, we love you. 1-818-501-4721, 4721. Wildcard line people, and we have many of those. Area code 818-501-4109, 818-501-4109. International line, whatever country you're in, 800-893-0903. That's 800. Well, get hold of your local operator, whoever she is, and have her dial 800-893-0903 very quickly. First-time caller line. You're on the air.
 
 [00:18:57] Caller 1:  
 Yeah, Art. I wanted to tell you about a dream I had the other night.
@@ -1020,7 +1020,7 @@ Thank you.
 Okay, here comes Barbara from Memphis, Tennessee. You're on with Maurice.
 
 [02:17:01] Caller 14 (Barbara):  
-Hi, Art. Long time listener, like 13 years. First time caller.
+Hi, Art. Long time listener, like 13 years. First-time caller.
 
 [02:17:06] Art Bell:  
 Yes, ma'am.

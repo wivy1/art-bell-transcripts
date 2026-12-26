@@ -2251,7 +2251,7 @@ Okay, but so apparently you don't see anything immediate that you want to.
 Oh, that's true. I would tell you if I had something in particular. Now I'm troubled like you are about all of these animal reports, and we heard about the thing about solar flares have picked up during this period when they're not supposed to be happening. We've had some northern lights, and we had this fireball, and going back through a lot of records, there was surprising how many times there's a mention of a fireball prior to a big quake.
 
 [02:41:05] Art Bell:  
-All right, first time caller line. You're on the air with Jim Berkland. Good morning.
+All right, first-time caller line. You're on the air with Jim Berkland. Good morning.
 
 [02:41:09] Caller 20 (Rich):  
 Good morning, guy. Actually, good evening and aloha from Paradise here in Hilo.

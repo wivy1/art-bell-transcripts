@@ -1277,7 +1277,7 @@ Field some questions.
 Let's do it.
 
 [01:59:16] Art Bell:  
-First time caller line, you're on the air with Michael Horn. Hello.
+First-time caller line, you're on the air with Michael Horn. Hello.
 
 [01:59:21] Caller 1 (Vaughn):  
 Hello.
@@ -1640,7 +1640,7 @@ I've got you.
 You have fractures. You've got magma coming up. You've got seawater. So they're saying, you know, again, folks, you haven't paid attention. You've got to get off of that petroleum thing, but you've gone pretty far. You set yourself up in a very vulnerable position.
 
 [02:16:28] Art Bell:  
-All right, all right. Back to the phones. First time caller line, you're on the air with Michael Horn. Hello. Hello. Oh, I'm sorry, I didn't hit the button hard enough. Oh, now you're on the air. Hi.
+All right, all right. Back to the phones. First-time caller line, you're on the air with Michael Horn. Hello. Hello. Oh, I'm sorry, I didn't hit the button hard enough. Oh, now you're on the air. Hi.
 
 [02:16:38] Caller 2:  
 Hi.
@@ -2011,7 +2011,7 @@ You got a lot. That's why you're here, brother, on the air because there's a lot
 And the sounds. I mean, that's still it's that's level one evidence. It's physical evidence. So I'll carry the message, but you know I'll do my best. That's all I can tell you.
 
 [02:39:59] Art Bell:  
-All right, first time caller line. You're on the air with Michael Horn. Hi.
+All right, first-time caller line. You're on the air with Michael Horn. Hi.
 
 [02:40:04] Caller 8:  
 Hello.

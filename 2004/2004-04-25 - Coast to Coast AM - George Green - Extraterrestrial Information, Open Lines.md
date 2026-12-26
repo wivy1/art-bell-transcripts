@@ -1460,7 +1460,7 @@ And I'm sorry.
 I appreciate you having me on the air, and that's a good thing. And like I say, if your listeners want to just read the special message, make their own decision.
 
 [01:28:24] Art Bell:  
-Good enough. Thank you. You take care. You take care, George. This is one of those times when I just I'm not comfortable with what I'm hearing. I'm not comfortable with the way it's unfolding. I'm not comfortable with the multiple directions that the interview was taking. None of which made any sense to me. I've always been a doubter of things that were supposedly or allegedly relayed in the manner in which George described. Basically, that it came into your head and you sort of typed it out on a word processor, you know, a typewriter or whatever. Not comfortable with the references to the politicians and specifically with Senator Kennedy. Don't believe any of that, and I'm sorry, but I don't much believe any of the rest of it. I guess every, you know, it's in a presentation and how you put your material together. But every time I would ask a specific question, I would get a non-specific answer. And so wrapped up, I just sort of don't buy it. And as George said, if you want to read his website, perhaps there is material on there that will convince you, but not me. First time caller line, open lines, you're on the air.
+Good enough. Thank you. You take care. You take care, George. This is one of those times when I just I'm not comfortable with what I'm hearing. I'm not comfortable with the way it's unfolding. I'm not comfortable with the multiple directions that the interview was taking. None of which made any sense to me. I've always been a doubter of things that were supposedly or allegedly relayed in the manner in which George described. Basically, that it came into your head and you sort of typed it out on a word processor, you know, a typewriter or whatever. Not comfortable with the references to the politicians and specifically with Senator Kennedy. Don't believe any of that, and I'm sorry, but I don't much believe any of the rest of it. I guess every, you know, it's in a presentation and how you put your material together. But every time I would ask a specific question, I would get a non-specific answer. And so wrapped up, I just sort of don't buy it. And as George said, if you want to read his website, perhaps there is material on there that will convince you, but not me. First-time caller line, open lines, you're on the air.
 
 [01:29:44] Caller 10:  
 Hello.
@@ -2066,7 +2066,7 @@ Called the Big Bang, yes.
 The Big Bang, yes. Well, in that theory, he states that and uses a scientific formula. If something is rotating and it explodes, the fragments from that explosion will rotate in the same rotation that the original thing was rotating.
 
 [02:02:08] Art Bell:  
-Well, I mean, look at how a galaxy looks. It looks very much like something that has been in rotation and exploded, doesn't it? The typical galaxy looks exactly like that. And with regard to your brain, I-it's the final, the real final frontier-would be our own brains. And if we are only using a small portion of our brains, then it really does make sense that perhaps just thinking about using more, or using some technique, as in the clicking of the amygdala or whatever, may actually enable you to either do enhanced thought or to perhaps activate parts of your brain previously you have never used. You never know. First time caller line, you're on the air. Hi.
+Well, I mean, look at how a galaxy looks. It looks very much like something that has been in rotation and exploded, doesn't it? The typical galaxy looks exactly like that. And with regard to your brain, I-it's the final, the real final frontier-would be our own brains. And if we are only using a small portion of our brains, then it really does make sense that perhaps just thinking about using more, or using some technique, as in the clicking of the amygdala or whatever, may actually enable you to either do enhanced thought or to perhaps activate parts of your brain previously you have never used. You never know. First-time caller line, you're on the air. Hi.
 
 [02:03:01] Caller 22 (Dave):  
 How are you doing, Art?
@@ -2192,7 +2192,7 @@ Bye bye. Have a very good night, and we'll be back with yet another hour in the 
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:20] Art Bell:  
-It absolutely is, and we're in total open lines. I was saying a little earlier, we haven't been doing enough of those anyway. So whatever you want to talk about, it's absolutely fair game. Back into the night. First time caller line. You're on the air. Hi.
+It absolutely is, and we're in total open lines. I was saying a little earlier, we haven't been doing enough of those anyway. So whatever you want to talk about, it's absolutely fair game. Back into the night. First-time caller line. You're on the air. Hi.
 
 [02:10:41] Caller 24:  
 Hi, Art.
@@ -2579,7 +2579,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 And those are the portals, the way you can enter. From zooming in over the phone lines, more open lines in a moment.
 
 [02:32:10] Art Bell:  
-And it's back into the night. First time caller line, you're on the air. Hi.
+And it's back into the night. First-time caller line, you're on the air. Hi.
 
 [02:32:14] Caller 31:  
 How you doing, Art?

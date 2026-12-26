@@ -1180,7 +1180,7 @@ The Bigfoot hid, and he's still free.
 All right, Brian, your turn with Mike. Hi.
 
 [01:36:01] Caller 3 (Brian):  
-Hi, Art. Wow, this is an honor to be speaking with you. I'm a longtime listener since '97. First time caller.
+Hi, Art. Wow, this is an honor to be speaking with you. I'm a longtime listener since '97. First-time caller.
 
 [01:36:08] Art Bell:  
 Thank you.

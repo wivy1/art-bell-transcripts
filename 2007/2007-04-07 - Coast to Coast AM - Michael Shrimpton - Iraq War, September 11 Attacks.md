@@ -35,7 +35,7 @@ Well, I kind of look at it the same way, Blair. I think we're in some kind of bi
 Now, I sort of think there's some really good lessons down here because you know there was this guy by the name of Alan Watts used to live on a houseboat in Sausalito. He used to be an Anglican priest, and he became a Zen Buddhist. And he used to talk about how the preservation of the planet and life is not a frantic duty, Art, but he said it's a pleasure. And he said, "You won't convince everybody it's a pleasure if you go out and you scream and yell in the streets." So I think there is something there about you know relaxing into it and just going with the flow.
 
 [00:24:01] Art Bell:  
-Boy, I hear that. All right, buddy. Thank you very, very much for the call and take care. Let's move to west of the Rockies and say hi. You're on the air. Hello there, west of the Rockies. Going once, going twice, gone. First time caller line. You're on the air. He says, "Well, this is interesting. Let's try yet another wild card line and say you're on the air."
+Boy, I hear that. All right, buddy. Thank you very, very much for the call and take care. Let's move to west of the Rockies and say hi. You're on the air. Hello there, west of the Rockies. Going once, going twice, gone. First-time caller line. You're on the air. He says, "Well, this is interesting. Let's try yet another wild card line and say you're on the air."
 
 [00:24:31] Caller 2 (Stephen):  
 Good evening, Art. It's been a long time since I spoke with you, sir. How you doing?
@@ -572,7 +572,7 @@ Good evening, gentlemen. Good evening, hi. I got a question. What your? Isn't th
 Jamie, that is right. Some of the Bin Laden family were allowed to fly out of the United States. That decision was taken from memory by Richard Clarke, who was the Democrat appointee. He was a hangover from the Clinton administration, and my understanding is that those flights were essentially authorized by the first President Bush, not the President. I don't think the reporting lines went to the White House on that decision. I may be wrong, but that's my understanding.
 
 [02:01:11] Art Bell:  
-All right, first time caller line, you're on the air with Michael Shrimpton. Hi.
+All right, first-time caller line, you're on the air with Michael Shrimpton. Hi.
 
 [02:01:15] Caller 9:  
 Hi. I had a question for your caller. I just was wondering on his view about how 9/11 was an inside job. Calling from Edmonton, Alberta, Canada, with Edmonton for 9/11 Truth, and just like all the overwhelming evidence from Building Seven to the military to the NORAD stand down, I just wanted to get his take on that.

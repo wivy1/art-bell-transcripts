@@ -868,7 +868,7 @@ Well, why? Wait. Why would talking to somebody who had been in a coma? Why would
 When you're unconscious, you know your body function is moving, and sometimes you've got a breathing tube in your throat, and they pull the plug on you. Sometimes your body kicks in, you know, out of a miracle or whatever, whatever that might be. But it kicks in and keeps your mind occupied, and it operates your lungs.
 
 [02:11:38] Art Bell:  
-Well, your brain, of course, keeps the basic functions of your body going under normal circumstances. But I can't see why talking to somebody who'd been in a coma would shed any light on all of this. I don't get that at all. Sorry, unless they had some sort of experience that they would tell us about that was beyond the body. First time caller line, you are on the air.
+Well, your brain, of course, keeps the basic functions of your body going under normal circumstances. But I can't see why talking to somebody who'd been in a coma would shed any light on all of this. I don't get that at all. Sorry, unless they had some sort of experience that they would tell us about that was beyond the body. First-time caller line, you are on the air.
 
 [02:12:05] Caller 11:  
 Hello. And since you are in Manila, good afternoon, Art.
@@ -1000,7 +1000,7 @@ Yes, but when you get to the quantum world, you need a theory to explain the ine
 Well, you need a theory to you need to sort out your observations. So we need theories to describe our to explain, if you will, our observations, and we need to be careful about the use of the word explain as well. Philosophy, underlying principles, those are explanations. Science itself is a description. Science is the what and the how, and philosophy and principles and axioms are the underlying reasons, and those are the why. And our theory, the structure of a theory, is the global explanatory model that we're making to explain or give the reasons why nature appears to you know to be behaving as it does. So our consensus reality is what we are seeking to explain, and it's because we can never isolate ourselves from the universe. We are using consciousness to try to explain consciousness, and that's a self-reference problem. The scientific method, you see, would have us isolate ourselves from those things we seek to describe and explain, but we can never do that in the absolute case with ourselves because we are part of the universe we're trying to explain, and so that is exactly the problem. In a nutshell, is that we should think of reality not as a reality as it really absolutely is. Science does not uncover reality as it absolutely is. We cannot make absolute statements because we cannot separate ourselves from the from that which we seek to explain.
 
 [02:21:13] Art Bell:  
-Okay, well, I now feel the headache that I had earlier coming back. I certainly appreciate your call, sir, though, and your attempt to again explain the inexplicable. I don't know. I've got to think about. I've got to give a lot of thought to what my guest said. That well that all of this around us, everything we see, everything we perceive, is only there because of our consciousness, and were it not for our consciousness, it would not, presumably, would not be here, or it would be. Well, that's what causes the headache. First time caller line, you're on the air.
+Okay, well, I now feel the headache that I had earlier coming back. I certainly appreciate your call, sir, though, and your attempt to again explain the inexplicable. I don't know. I've got to think about. I've got to give a lot of thought to what my guest said. That well that all of this around us, everything we see, everything we perceive, is only there because of our consciousness, and were it not for our consciousness, it would not, presumably, would not be here, or it would be. Well, that's what causes the headache. First-time caller line, you're on the air.
 
 [02:22:01] Caller 14:  
 Hello. Am I on?
@@ -1009,7 +1009,7 @@ Hello. Am I on?
 It's you. Yes,
 
 [02:22:06] Caller 14:  
-Outstanding. First time caller, this is the first time I've actually gotten through.
+Outstanding. First-time caller, this is the first time I've actually gotten through.
 
 [02:22:11] Art Bell:  
 All right, where are you?
@@ -1084,7 +1084,7 @@ Hello. Yes. Hello.
 Hi there. I wanted to offer a theory that you mentioned about before the Big Bang. What was the consciousness that had to make that real? And something I came across was that there is just one singular consciousness, and that me and you and everybody else is just all one. And so the Big Bang is a is we're still kind of in this bubble, and it's just a different form of that. And then we have a you know the subconscious level where you know you are on mic. That's the physical plane we're in, but we're still inside, you know, that singular consciousness, and that's what created the Big Bang.
 
 [02:29:44] Art Bell:  
-Well, it may well be, sir, that God is inside all of us. I some I read somebody's prose that suggested that there was God, and he was lonely, and he was so lonely that he blew himself up, and that was the Big Bang. And that we are now that God is within all of us. I don't know if that is so, but I found it compelling and interesting to think about. Let's go back to the first time caller line, giving somebody a chance. You're on the air. Hello.
+Well, it may well be, sir, that God is inside all of us. I some I read somebody's prose that suggested that there was God, and he was lonely, and he was so lonely that he blew himself up, and that was the Big Bang. And that we are now that God is within all of us. I don't know if that is so, but I found it compelling and interesting to think about. Let's go back to the first-time caller line, giving somebody a chance. You're on the air. Hello.
 
 [02:30:23] Caller 18 (Richard):  
 Hello, Art.

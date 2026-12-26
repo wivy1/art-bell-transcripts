@@ -1367,7 +1367,7 @@ You feel happier, you feel clear, and what is undeniable is that when you walk i
 In fact, I'll tell you how bad it is. If I'm sitting here doing a show and something falls down, I can't wait till a break. I will go over. I've got a long cord on my mic, and I will, for example, a picture. Even if a picture suddenly goes cattywampus, I can't handle it. I will go over and straighten the picture, no matter what I'm doing. I will straighten that picture up. Hold on, we're at the top of the hour, Neil. We'll be right back. Any of the rest of you are is anybody else like that?
 
 [02:03:58] Ross Mitchell:  
-Of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:04:29] Art Bell:  
 Well, I guess then, if feng shui is having things in the right place so that everything feels right, then I have no argument with it because it certainly is true. I absolutely cannot stand things being out of place. They're they have to be where they're supposed to be, or something is wrong, and then I don't function correctly. So in that regard, I guess he's right. Now, how that relates to brain feng shui, we're going to find out in a moment.

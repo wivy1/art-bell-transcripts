@@ -390,7 +390,7 @@ Well, not X's. It's single lines now.
 All right. Well, those used to be known as contrails. Whether they're chemtrails or not, I don't know. Winnipeg blues, Winnipeg lazy's. I'm Art Bell.
 
 [00:48:35] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:49:11] Art Bell:  
 It certainly is. Good morning, everybody. Well, the law of unintended consequences continues to strike. Graham Hancock is not answering his telephone. In Great Britain, he's not answering his phone. So, what has happened to Graham? That's this hour's question. Now, the network talked to him earlier today, and he was all set to go. We talked to him earlier in the day, and he was all set. You know, he knew a time and all the rest of it. Unless there's been some screw up in the time. Unintended consequences. Okay, so we may be in open lines, and if we are, that's fine too, because there's plenty to talk about. But we'll continue to try to get hold of Graham Hancock. In the meantime, let us begin with what we've got to get done, and then we'll proceed in either one direction or the other. Open lines, fine by me.
@@ -906,7 +906,7 @@ They're often in much deeper water. But I'd be very surprised if some anomalies 
 Oh, really? Okay, let's hold it right there. We're at the top of the hour. Graham Hancock is my guest from Great Britain. I'm Art Bell. This is Coast to Coast AM. We'll be right back.
 
 [01:36:12] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:36:49] Art Bell:  
 Certainly is. Good morning. Graham Hancock from Great Britain is here, and we've had him switch phones trying to corral ourselves a little bit better connection. We might have done that. We'll see you here in a moment. In a moment, Graham, we'll be right back.

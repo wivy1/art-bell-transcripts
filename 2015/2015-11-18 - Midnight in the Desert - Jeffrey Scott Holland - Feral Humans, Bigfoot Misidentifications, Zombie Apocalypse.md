@@ -1006,7 +1006,7 @@ All right, you're talking to a guy with an iPhone 6, and I am going to do just a
 I have here in front of me. I have like literally dozens of cases from October alone. October alone.
 
 [01:21:18] Art Bell:  
-You know what, Jeffrey? I'm starting to think that maybe it's not crazy to talk about zombies the way things are these days. Why the hell not? Listen, let me finish giving out the phone numbers because we are definitely going to let you talk to Jeffrey before I say something I'll be sorry about. So here we go. Public number 952-225-5278. You know that one, right? The first time caller line, let me get that out. Area code 775-285-5800, 775-285-5800, and of course Skype at MITD51 or 55. Al on Skype, you're on the air with Jeff. Hello, hello.
+You know what, Jeffrey? I'm starting to think that maybe it's not crazy to talk about zombies the way things are these days. Why the hell not? Listen, let me finish giving out the phone numbers because we are definitely going to let you talk to Jeffrey before I say something I'll be sorry about. So here we go. Public number 952-225-5278. You know that one, right? The first-time caller line, let me get that out. Area code 775-285-5800, 775-285-5800, and of course Skype at MITD51 or 55. Al on Skype, you're on the air with Jeff. Hello, hello.
 
 [01:22:02] Caller 6 (Al):  
 Hey guys. Okay, so I saw a. I think was a short documentary. Well, I believe it was Through the Wormhole with Morgan Freeman.
@@ -2172,7 +2172,7 @@ How can you not have? Oh, you say you did?
 I did.
 
 [02:11:55] Art Bell:  
-Oh, you did. Okay. I was going to say, how could you possibly have missed that with the song you're singing? Hello there, on the first time caller line, you are on the air.
+Oh, you did. Okay. I was going to say, how could you possibly have missed that with the song you're singing? Hello there, on the first-time caller line, you are on the air.
 
 [02:12:07] Caller 20:  
 Hello, Art.

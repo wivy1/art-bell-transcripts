@@ -1878,7 +1878,7 @@ Well, all right. Once again, here is Bonnie Crystal, and I've been so fascinated
 Sure. Let's talk to all those great people.
 
 [02:26:41] Art Bell:  
-Sure. Let's do it. First time caller line. You're on the air with Bonnie Crystal. Good morning.
+Sure. Let's do it. First-time caller line. You're on the air with Bonnie Crystal. Good morning.
 
 [02:26:44] Caller 1:  
 Good morning.
@@ -2175,7 +2175,7 @@ Okay, cave science. One word: `cavescience@aol.com`.
 Or just plug my name into Google or any search engine, and you'll get lots of stuff up there.
 
 [02:39:59] Art Bell:  
-Okay. All right. Well, let's try a couple calls here. See what happens. First time caller line. You're on the air with Bonnie Crystal. Good morning.
+Okay. All right. Well, let's try a couple calls here. See what happens. First-time caller line. You're on the air with Bonnie Crystal. Good morning.
 
 [02:40:06] Caller 6 (Tom):  
 Good morning, Art.

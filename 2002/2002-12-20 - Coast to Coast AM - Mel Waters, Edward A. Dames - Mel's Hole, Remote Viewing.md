@@ -542,7 +542,7 @@ That is correct.
 Ah yeah yeah. All right. Hold on, hold it right where you are, Mel. We're gonna break here. We'll be right back. Current circumstances of the world considered, you should listen to the words of this song. Because it's dead right. From the high desert, I'm with Mel Waters, and I'm Art Bell.
 
 [00:22:15] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:50] Art Bell:  
 It is, and I've got Mel Waters here. We're getting the continuing saga, or at least closure to this point of the Mel's Hole stories. That's plural. We'll get back to Mel in a moment. Once again, Mel Waters. Mel, Marilyn in Tulsa, Oklahoma, asks, was there any sign of radioactivity? An obvious question.
@@ -992,7 +992,7 @@ Bye.
 Well, that was quite an update, wasn't it? Yeah, I know. But maybe it could be true. We'll be back.
 
 [00:43:58] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:44:33] Art Bell:  
 As incredible as it may sound, and it's on an incredible website. It's a it's on a website called the Fantastic Forum. There's a story about the brunette in ABBA, one of my favorite groups of all time. That brunette was the product of a Nazi breeding program in the Second World War, and there's a big story about her up there. It's very interesting. Reports to come from the Observer. I'd assume that to be the London Observer. Extremely interesting article about the brunette in ABBA. Incredible. In later life, she's been a recluse.
@@ -1162,7 +1162,7 @@ We're about to go to war because they would. The Iraqi government will continue 
 All right, hold it right there. Yeah, the intent to use them. That can be discerned from the history of their having used them. Would they hesitate to turn them loose on us, the most hated country in the world from their point of view? Probably not for a second. Could they get somebody across our porous borders to set something loose? Probably so. Maybe that's why we're about to go to war. From the High Desert, I'm Art Bell.
 
 [01:04:01] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:04:32] Art Bell:  
 So who wants to live forever anyway? Major Dames is here. They call him Doctor Doom for good reason. I'm Art Bell, and I'd suggest you keep tracking with us through the night if you've got it in you. And a bit of a warning: some of this is going to be very, very scary stuff. Some of it, perhaps, very, very real. And so, if you can't handle that kind of stuff, or if there's kids around, do the adult thing and turn the radio off. That may even apply to you. Ed Dames, back in a moment. Well, all right. For somebody who was in charge of this aspect, obviously, anything else you can tell us about bio weapons? I mean, you were right. The Iraqis have proven that they will use this. They did so on the Kurds, and if you will use it on the Kurds, then surely you will use it on the all-hated United States of America.
@@ -1492,7 +1492,7 @@ Well, our goal is to recontact that the source behind that, and when we know we'
 All right, Ed, hold on. We're at the top of the hour. Major Dames is my guest, and you just heard a little bit about Project Starman. I'm Art Bell. This, of course, in the nighttime, is Coast to Coast AM.
 
 [01:25:41] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:16] Art Bell:  
 One more time around with Major Ed Dames. Good morning, everybody. I'm Art Bell from the High Desert. This is serious stuff we're into tonight, as usual with Ed. More of it in a moment. Back now to Major Ed Dames. Major, this contact. Where do you imagine this contact may lead? Where may you go with it?
@@ -1756,7 +1756,7 @@ It goes away.
 As we will for a second here, bottom of the hour. Major Ed Dames is my guest, and he's talking about contact, and he's talking about what happened at Roswell. We'll continue with that in a moment. I'm Art Bell.
 
 [01:46:13] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:46:49] Art Bell:  
 A little bit like The Matrix when you think about it, the creation of something tangible that's as real as it can be while it's being projected, and then suddenly in a flash, it's gone. Once again, here's Major Ed Dames. So from beneath the surface of Mars, things are projected, things, all kinds of things that we put into a sort of a paranormal category, from Bigfoot to UFOs to other things that, like quicksilver, are gone, can be caught by cameras. But like quicksilver, they're gone without a trace, and so they're you're saying they're created.
@@ -2086,7 +2086,7 @@ I just we just had a world. I'm not going to mention his name, but we just had t
 And hold on, we're at the top of the hour. From my desert, I'm Art Bell, moving through the night like a freight train. This is Coast to Coast AM. Stay right where you are. We will go to the phones.
 
 [02:07:04] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:37] Art Bell:  
 Many believe this song to be an enigma, but if you listen carefully to the words and apply them to just plain, for example, like remote viewing, all of a sudden they pop right up and make a lot of sense. The subject of Mars, the subject of Mars indeed. All right, once again, Major Ed Dames, Major Dames, before we plunge into the phones coming up momentarily, I wonder if there's anything that you really did want to get in tonight that we haven't yet inserted.
@@ -2317,7 +2317,7 @@ This system out there could have done. It knows what we're doing right now. It k
 Well, I've never been totally comfortable that their terms are necessarily something we would immediately agree to. Stand by, Ed. We'll be right back.
 
 [02:28:01] Ross Mitchell (recording):  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:28:36] Art Bell:  
 It is indeed, Major Ed Dames. Some call him Doc Doom. We'll continue with questions for Major Ed Dames in a moment, if you'll simply keep seated. Once again, Major Ed Dames, I've worried for a very long time, Ed, or been concerned, is better way to put it, that I don't for one second doubt that there are extraterrestrials. Common sense says there are, that we're being watched. Probably common sense too. The Earth is teeming with life. It wouldn't be hard to spot in various ways from great distances, so that we would be watched wouldn't surprise me. But you know, I'm not so sure, Ed, that these are friendly beings. At least from our point of view, and they may well be, but I'm far from convinced of that. And you really aren't going on much more, you said, than a gut feeling, right?

@@ -366,7 +366,7 @@ I have to agree with that. Yes.
 Okay. Thank you. And in 50 years, they've had absence of evidence. I would just challenge you, Art. Before your time on Earth is done, you should make a call on whether it really should be considered to be evidence of absence.
 
 [00:34:22] Art Bell:  
-Brother. If I could have made that call, brother, I would have made it already. So thank you. It's a good question. It really is, and I would love to be able to make that call, but I can't any more than, well, I mean, you can, you have faith, but I can't make that call. I'm hopeful. The only way I can put it is I am hopeful. I hope there is God, and if there isn't, I sure hope there isn't a devil. Right, that's kind of in a song somewhere, isn't it? Hello there, on our first time caller line, you're on the air.
+Brother. If I could have made that call, brother, I would have made it already. So thank you. It's a good question. It really is, and I would love to be able to make that call, but I can't any more than, well, I mean, you can, you have faith, but I can't make that call. I'm hopeful. The only way I can put it is I am hopeful. I hope there is God, and if there isn't, I sure hope there isn't a devil. Right, that's kind of in a song somewhere, isn't it? Hello there, on our first-time caller line, you're on the air.
 
 [00:35:00] Caller 5 (Frank):  
 Hello, Art. This is Frank from Tennessee. I want to tell you this story right here. I was going to send you an email for your whatever you're going to call it, Dead Air, Spooky Matter, or whatever you want to call it this year?
@@ -1088,7 +1088,7 @@ It is.
 Religion's like underwear. You keep yours. I'll keep mine.
 
 [01:04:52] Art Bell:  
-Right. I think you're absolutely right. Thank you. Remember, "Imagine" by Lennon, right? Imagine a world with the with no religion. Might be a better place. I know that offends a lot of people to think about, but most of our wars, well, frankly, they're about religion, right? Most of those who go to war or take up terrorism as an active hobby, they all hold out their God in front of them as they do what they're going to do, or as they push the red button that they've been holding, or as they, you get the idea. Do whatever. On the first time caller line, you have achieved the air. Hello. Hello.
+Right. I think you're absolutely right. Thank you. Remember, "Imagine" by Lennon, right? Imagine a world with the with no religion. Might be a better place. I know that offends a lot of people to think about, but most of our wars, well, frankly, they're about religion, right? Most of those who go to war or take up terrorism as an active hobby, they all hold out their God in front of them as they do what they're going to do, or as they push the red button that they've been holding, or as they, you get the idea. Do whatever. On the first-time caller line, you have achieved the air. Hello. Hello.
 
 [01:05:42] Caller 13 (Eric):  
 Hello. Are you there?
@@ -1531,7 +1531,7 @@ The Dead Zone.
 But I like "Some Like It Hot."
 
 [01:28:30] Art Bell:  
-Some Like It Hot. All right. Well, I'll keep it in mind, and all of them in mind. But I still, I'm leaning toward Dead Air. Now, I do understand that perhaps a non-broadcasting person would not see or get the significance of that. But you know, for a broadcaster, even if it's not Halloween, dead air puts a chill down your spine. There's no question about it. Just even the phrase "dead air" does it for me. First time caller line. You are on the air. Hello.
+Some Like It Hot. All right. Well, I'll keep it in mind, and all of them in mind. But I still, I'm leaning toward Dead Air. Now, I do understand that perhaps a non-broadcasting person would not see or get the significance of that. But you know, for a broadcaster, even if it's not Halloween, dead air puts a chill down your spine. There's no question about it. Just even the phrase "dead air" does it for me. First-time caller line. You are on the air. Hello.
 
 [01:29:02] Caller 19 (Phil):  
 Hello.
@@ -1585,7 +1585,7 @@ No.
 I mean, the insight that he gives, it's from a technological and just you know, just the average person standpoint. It's insane, but at the same time, it's just provocative stuff. You know what I mean?
 
 [01:31:16] Art Bell:  
-It's not insane. It is provocative, and I lean toward believing it. I got quite a description, folks, of what it was like, and you know, it depends on who you believe. There are different stories. There are those who say that men were buried halfway into the metal deck of a ship. There are those who deny that. So there are some variances in the way the story, you know, is told. But it's something. Let's go to our first time caller line. Say hello. You're on the air.
+It's not insane. It is provocative, and I lean toward believing it. I got quite a description, folks, of what it was like, and you know, it depends on who you believe. There are different stories. There are those who say that men were buried halfway into the metal deck of a ship. There are those who deny that. So there are some variances in the way the story, you know, is told. But it's something. Let's go to our first-time caller line. Say hello. You're on the air.
 
 [01:32:02] Caller 20 (Bernadette):  
 I'm on the air.
@@ -1947,7 +1947,7 @@ Ian Punnett is a host.
 No, he's not on the other show anymore. So I'd like to know if you can get him on as a guest. Ian Punnett.
 
 [01:45:31] Art Bell:  
-You know, I kind of doubt it, and I'm going to tell you why, Damon. He left the show because he suffers from tinnitus, rather severe tinnitus, I believe, more commonly known as ringing of the ears, and so I doubt that he would do something like that. But you never know. I mean, something like that is-you know-people are always asking me to be a guest on their show, and I never know how to respond. And I also don't know how to be a guest. In fact, generally, when I have buckled and I've agreed to be somebody's guest, I end up interviewing them as much as they do me because I don't know how to be a guest. Other than the few things that have occurred to me that are supernatural, perhaps in my life, I don't know what to say, and so I end up turning it around and interviewing them, which is really weird. Hello there, you're on the air. It's our first time caller line. Yes. Hello.
+You know, I kind of doubt it, and I'm going to tell you why, Damon. He left the show because he suffers from tinnitus, rather severe tinnitus, I believe, more commonly known as ringing of the ears, and so I doubt that he would do something like that. But you never know. I mean, something like that is-you know-people are always asking me to be a guest on their show, and I never know how to respond. And I also don't know how to be a guest. In fact, generally, when I have buckled and I've agreed to be somebody's guest, I end up interviewing them as much as they do me because I don't know how to be a guest. Other than the few things that have occurred to me that are supernatural, perhaps in my life, I don't know what to say, and so I end up turning it around and interviewing them, which is really weird. Hello there, you're on the air. It's our first-time caller line. Yes. Hello.
 
 [01:46:40] Caller 25 (Bob):  
 Yes. Can you hear me?
@@ -2097,7 +2097,7 @@ All right. Without giving away big secrets, Seattle radio is about to change.
 I am really pleased to hear that because there's nothing on worthy listening to right now.
 
 [01:53:29] Art Bell:  
-I can't say anything else, but most people will know what I mean, including you. Thank you very much for the call and take care. Oh yeah, there's some big things in the works. No question about that. So expect the best in Seattle. That's the way I'll put it. On my first time caller line, you are on the air. Hello.
+I can't say anything else, but most people will know what I mean, including you. Thank you very much for the call and take care. Oh yeah, there's some big things in the works. No question about that. So expect the best in Seattle. That's the way I'll put it. On my first-time caller line, you are on the air. Hello.
 
 [01:53:54] Caller 28:  
 Hello.

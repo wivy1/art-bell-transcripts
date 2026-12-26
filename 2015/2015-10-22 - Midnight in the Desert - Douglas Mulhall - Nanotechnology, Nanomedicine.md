@@ -952,7 +952,7 @@ To be fair, you don't know what Morgellons is, and you definitely don't know how
 Correct.
 
 [01:41:04] Art Bell:  
-All right, that's to the point. Let's go to our first time caller line. You're on the air. Hello.
+All right, that's to the point. Let's go to our first-time caller line. You're on the air. Hello.
 
 [01:41:12] Caller 2 (Mike):  
 Hello. It's Mike, KXNT.
@@ -1447,7 +1447,7 @@ I'm worried too.
 You should be.
 
 [02:11:20] Art Bell:  
-"You should be" was the answer. All right. Thank you very much for the call. That was another example of Skype magic. On my first time caller line, you're on the air with Douglas. Hi.
+"You should be" was the answer. All right. Thank you very much for the call. That was another example of Skype magic. On my first-time caller line, you're on the air with Douglas. Hi.
 
 [02:11:29] Caller 9 (George):  
 This is George. Hello.

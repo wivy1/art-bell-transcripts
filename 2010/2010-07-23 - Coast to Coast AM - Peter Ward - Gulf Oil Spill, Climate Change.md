@@ -627,7 +627,7 @@ Well, you know, it's funny. I do remember that. I remember the Sinclair ad, and 
 Oh, I do, and it's funny too because we have this long-running three-year series. I think it's since you left called Mad Men, and in it they've got these ad guys trying to figure out how to teach people that smoking can't hurt you even while they're smoking like crazy. Yeah, it's an interesting point of view.
 
 [01:51:17] Art Bell:  
-Okay, let's go to the first time caller line and say good morning. You're on the air. Where are you?
+Okay, let's go to the first-time caller line and say good morning. You're on the air. Where are you?
 
 [01:51:25] Caller 4 (Cornelius):  
 Hey, Art, how you doing there? And Dr. Peter Ward, how you doing there?
@@ -894,7 +894,7 @@ So that means global warming is real. Right?
 No, only a communist would think that.
 
 [02:16:24] Art Bell:  
-Only a communist. All right. First time caller line. You're on the air, comrade, with Peter Ward and Art Bell. Hi.
+Only a communist. All right. First-time caller line. You're on the air, comrade, with Peter Ward and Art Bell. Hi.
 
 [02:16:35] Caller 11 (Michael):  
 Hi. How's it going, Art?

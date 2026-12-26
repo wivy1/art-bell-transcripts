@@ -1589,7 +1589,7 @@ Hello, Art Bell.
 Yes.
 
 [02:07:27] Caller 10 (Billy):  
-First time caller.
+First-time caller.
 
 [02:07:28] Art Bell:  
 Thank you.

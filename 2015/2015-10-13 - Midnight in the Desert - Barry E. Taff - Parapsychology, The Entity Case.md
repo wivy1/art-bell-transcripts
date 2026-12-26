@@ -638,7 +638,7 @@ Well, you're probably not going to like my answer. I think that I would say it i
 No, that's what I most normal, rational, intelligent people would say. In the end, what good would it serve? I mean, not that I wouldn't like this disclosure. It would. I think we need it in the near future. It might be catastrophic and the most destabilizing information ever given to us. In the end, it would probably help us because we'd all realize we're all one people. I don't care where you're from, what your color is, what you look. We're all the same. We all breathe the same air and eat food, and we all get old and eventually die. So we're all going through that. But I just think in the short term the chaos could be horrendous, and it wouldn't. And like you know, there's a good deal of suggestive evidence out there, and I just some of this is on my website. That the real reason JFK was killed wasn't for whatever people suspect it might have been. He was about to disclose the most closely guarded secret on Earth.
 
 [01:23:35] Art Bell:  
-He might have been. All right, I do have one more really big question for you, and then I guess we'll try and dive into the phone lines. And by the way, I forgot to mention I do now have a first time caller line, which is area code 775-285-5800. So if you have never called the show, that's what it means you're a first time caller. Area code 775-285-5800. Doctor, what do you know about a secret space program?
+He might have been. All right, I do have one more really big question for you, and then I guess we'll try and dive into the phone lines. And by the way, I forgot to mention I do now have a first-time caller line, which is area code 775-285-5800. So if you have never called the show, that's what it means you're a first-time caller. Area code 775-285-5800. Doctor, what do you know about a secret space program?
 
 [01:24:09] Barry E. Taff:  
 Well, I've read and listened. I've read every book Richard Dolan has written. I've talked with him on numerous occasions. He was on my show for a couple of years ago. I had a brief podcast show, and I've seen all his interviews online. I believe he's telling the truth. I believe there's evidence supporting the fact we have a secret space program. It's well beyond anything NASA is willing to discuss. We may have crewed starships, not like the Starship Enterprise. We may have reverse engineered UFOs, developed something equivalent to warp drive. And before Ben Rich died, the ex head of Lockheed Skunk Works, he was at Lockheed. He was at UCLA Alumni Engineering in the early '90s, giving a talk, and he said some great things that's been replayed over and over. He said, "We have things flying that would make George Lucas drool. We now know how to take ET home in real time." And he said. Then afterwards, when the crowd thinned out, I went up to him and I talked to him. I said, "The technology you speak of, did you develop it or did you acquire it?" He goes, "What do you think?" I think the latter. He goes, "You might be right." "Will this stuff ever be released to the public?" He goes, "How old are you?" I was in my early forties then. He goes, "No, it's not going to happen. Why? Because it's world changing."
@@ -719,7 +719,7 @@ Well, I don't think that aliens are affecting our consciousness. I mean, they ca
 All right, brother. Thank you very much. I appreciate it. You guys are awesome. Art, I love you, man. You're great.
 
 [01:30:11] Art Bell:  
-Thank you, buddy. Take care. That's Hilo, Hawaii. First time caller line again. Area code 775-285-5800. Love hearing from people for the first time. It's exciting, actually. Let's go to Skype and Kurt. Hello, Kurt.
+Thank you, buddy. Take care. That's Hilo, Hawaii. First-time caller line again. Area code 775-285-5800. Love hearing from people for the first time. It's exciting, actually. Let's go to Skype and Kurt. Hello, Kurt.
 
 [01:30:31] Caller 2 (Kurt):  
 Hi, hi, Mister Bell.
@@ -1452,7 +1452,7 @@ Thank you. I'm not sure that I agree on the hoax part of it, but you may know mo
 Well, of course. I mean, obviously, I said most phenomenon are linked to the people, and occasionally to the environment and the people. But and then occasionally the environment, depending on who's in it, it'll react or won't react. But again, based on the evidence that was collected by parapsychologists who I knew and had worked with, you know, there was no they couldn't validate or verify one of the facts described in the book, which leaves one with the suspicion that it was the whole thing was hoax, and there was always belief that when Jay Anson, before Jay Anson died, the author of the book, he admitted that he and the Lutzes made it up. They were drinking and they were smoking a lot of weed, and they just made the whole thing up. I can't prove or disprove that. That's some of the stories that have been scuttlebutt that's going around for a long time.
 
 [02:10:49] Art Bell:  
-Okay, all right. First time caller line, and Boise, you're on the air.
+Okay, all right. First-time caller line, and Boise, you're on the air.
 
 [02:10:56] Caller 11:  
 Hello.
@@ -1590,7 +1590,7 @@ All right, caller, how's that? Half a room shaking, the other half not.
 Sounds pretty scary.
 
 [02:15:13] Art Bell:  
-Yeah, I would say so too. If I was there, I'd be scared out of my wits. Going to Denver, Colorado on the first time caller line. You're on the air.
+Yeah, I would say so too. If I was there, I'd be scared out of my wits. Going to Denver, Colorado on the first-time caller line. You're on the air.
 
 [02:15:23] Caller 12:  
 Hey, you guys, how's it going?

@@ -5,7 +5,7 @@
 **Topics:** Spiritual Messenger, Conversations with God  
 
 [00:00:13] George Noory:  
-And good morning, good evening, wherever you may be across the nation, around the world. I'm George Noory in for Art Bell, and this is, of course, Coast to Coast AM. We've got open lines for you this hour. So, unless you don't have your phone numbers tattooed to your body, here are the numbers: west of the Rockies, 1-800-618-8255. East of the Rockies, 800-825-5033. First time callers, 541-665-0520. And the wild card line 541-665-0521.
+And good morning, good evening, wherever you may be across the nation, around the world. I'm George Noory in for Art Bell, and this is, of course, Coast to Coast AM. We've got open lines for you this hour. So, unless you don't have your phone numbers tattooed to your body, here are the numbers: west of the Rockies, 1-800-618-8255. East of the Rockies, 800-825-5033. First-time callers, 541-665-0520. And the wild card line 541-665-0521.
 
 I'm opening up a special line in a moment. I'll tell you why. Joining the family of long Coast to Coast stations, WXDX in Detroit, Michigan, my hometown, Talk Radio 1310. Many thanks to General Manager Dave Pew and Program Director Rona Danziger. Thanks for joining. You'll love the show, and as Art has always said, it's different. It's different. What's going on with these storms? Last night on the air, we were talking about storms that had hit just a few states.
 
@@ -179,7 +179,7 @@ Couldn't see anything. I mean, it was raining so hard. I just tried to stay in t
 I tell you, I saw a picture, and thanks for the call. I saw a picture of one of the tornadoes that buzzed through Ohio, and I'm telling you, that thing was huge, absolutely frightening. More of your phone calls. I'm George Noory, and this is Coast to Coast AM.
 
 [00:28:29] Ross Mitchell (recording):  
-George Noory is taking your calls on Coast to Coast AM from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach George at area code 541-665-0520, and the wild card line is open at area code 541-665-0521. Now, here again is George Noory.
+George Noory is taking your calls on Coast to Coast AM from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach George at area code 541-665-0520, and the wild card line is open at area code 541-665-0521. Now, here again is George Noory.
 
 [00:29:08] George Noory:  
 At the top of the hour, my guest will be Neale Donald Walsch, one of the world's most prolific spiritual messengers, writers. He'll tell his story, of course. But he claims that he had a conversation with God.
@@ -1130,7 +1130,7 @@ But the difficulty has been that most of us are keeping what I call the silent a
 Stay with us. Now it's your turn. Your questions for Neale Donald Walsch. I'm George Noory, and you're listening to Coast to Coast AM.
 
 [03:00:44] Ross Mitchell (recording):  
-George Noory is taking your calls on Coast to Coast AM from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach George at area code 541-665-0520, and the wildcard line is open at area code 541-665-0521. Now, here again is George Noory.
+George Noory is taking your calls on Coast to Coast AM from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach George at area code 541-665-0520, and the wildcard line is open at area code 541-665-0521. Now, here again is George Noory.
 
 [03:01:23] George Noory:  
 Well, you're burning up the phone lines right now, so we'll get right to it with my guest Neale Donald Walsch. I'm George Noory. Don't touch your dial. Back in a moment on Coast to Coast AM.
@@ -1225,7 +1225,7 @@ Yeah, exactly.
 And that was that major publisher was the Putnam Publishing Company in New York City, which published my next several books, including Friendship with God and Communion with God. Since then, I've moved to a new publisher, Atria Books, which is an imprint of Simon & Schuster, which has just published the New Revelations: A Conversation with God.
 
 [03:14:58] George Noory:  
-Well, good for you. Let's go. First time caller, welcome to Coast to Coast. You're on the air with us. Hi there.
+Well, good for you. Let's go. First-time caller, welcome to Coast to Coast. You're on the air with us. Hi there.
 
 [03:15:03] Caller 10 (Sam):  
 Hello.

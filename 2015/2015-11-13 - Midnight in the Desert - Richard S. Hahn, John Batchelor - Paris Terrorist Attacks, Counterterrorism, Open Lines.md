@@ -1229,7 +1229,7 @@ Not in America, sir. A lot of things might happen in America, but that'd be abou
 I totally agree. I'm in the process of getting mine myself, just waiting on the next class to start here in town, and then so that'll be good. Yeah, I just think that it's you know a decent idea because you may not be able to prevent the entire tragedy, but if you can save one life, I mean, it's well worth it.
 
 [01:45:33] Art Bell:  
-All right, sir. Thank you very much for the call. I think you'll find if you look at the statistics that there is very little to no trouble that comes from people who possess carry permits, and I think the authorities, frankly, have figured that out too. And if you look for well, you know, where most of the people are getting murdered and plowed down, it's in areas that forbid guns, right? Let's try the first time caller line. You're on the air.
+All right, sir. Thank you very much for the call. I think you'll find if you look at the statistics that there is very little to no trouble that comes from people who possess carry permits, and I think the authorities, frankly, have figured that out too. And if you look for well, you know, where most of the people are getting murdered and plowed down, it's in areas that forbid guns, right? Let's try the first-time caller line. You're on the air.
 
 [01:46:07] Caller 15 (Spike):  
 Well, good good evening, Art.
@@ -1445,7 +1445,7 @@ That's right.
 Trying to catch a bus.
 
 [01:56:29] Art Bell:  
-That's right. You are in a windstorm. Then. Okay. Well, I'll consider it as I have said many times on the air, but I don't want to tamper with things that I don't fully understand. Simple as that. Let's go to First time caller line. Let's try it out. Hello.
+That's right. You are in a windstorm. Then. Okay. Well, I'll consider it as I have said many times on the air, but I don't want to tamper with things that I don't fully understand. Simple as that. Let's go to First-time caller line. Let's try it out. Hello.
 
 [01:56:52] Caller 19:  
 Hello.

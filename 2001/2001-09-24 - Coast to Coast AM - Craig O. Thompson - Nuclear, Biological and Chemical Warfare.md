@@ -713,7 +713,7 @@ Again, Art, it would depend on the amount of dispersal, whether it's 100 grams o
 Lots of duct tape. Okay, I think I've got it. Hold it right there. We'll be right back. Craig O. Thompson is my guest. I'm Art Bell.
 
 [01:02:25] Ross Mitchell (recording):  
-Well, call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Well, call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:02:59] Art Bell:  
 We are discussing with Craig O. Thompson what a guy in a crop duster could do, and it is an item of terror to be sure. But I think that everybody should understand exactly what it is that, as a nation, we are really facing right now. Obviously, the government thinks it's a threat, since they've grounded planes. And I think that you should know. I certainly want to know what it is we're looking at. So that's what we're talking about. Stay right there. Just before we go back to Craig, here's Earl, who's in Hawaii. He was a crop duster for 50 years. Earl, what can a crop duster do?
@@ -1433,7 +1433,7 @@ With a biological event, you would probably be contained within a region, within
 All right, hold it right there. We're at the half-hour mark. Craig O. Thompson is my guest. I'm Art Bell.
 
 [02:26:14] Ross Mitchell (recording):  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:26:52] Art Bell:  
 Well, at the beginning of this program, my intent was to ask somebody who knows what can a guy in crop duster do? And we certainly had an answer, or multiple answers to that question, haven't we? Bluntly, what could be done? Maybe it was better not to ask the question. Anyway, that is certainly what we're facing now, isn't it? And we'll get back to more of it in a moment. Craig O. Thompson has written a book called Omar, available, I'm sure, at `Amazon.com` and other places where you can buy books. What was the scenario in Omar, Craig?

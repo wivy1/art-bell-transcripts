@@ -1976,7 +1976,7 @@ Have you seen a new movie, Charles, about this wonderful chip that's implanted i
 I haven't seen the film, but I can appreciate the concept. But let me give you one quick snapshot that's kind of parallel to this. I was actually part of something called the Ubiquitous Computing Forum a couple years ago near the Stanford campus. They have this event every so often, and one of my friends, Jim Hurd, who runs they call the NanoScience Exchange, he was making kind of a joke in a way, but wasn't that much of a joke. He said, "Well, Charles, at some point, we're going to be able to read people's consciousness in real time and tie that to their income stream, so that every thought that you make can be referenced to whoever is owed that effort, if you will, and that'll become the kind of socioeconomic structure of the future." Well, a bunch of people laughed, but some of them weren't laughing because the technology is sort of halfway there. That's just like a little glimpse of that kind of thinking.
 
 [02:21:22] Art Bell:  
-All right, back to the phones. First time caller line, you're on the air with Charles Ostman. Good morning.
+All right, back to the phones. First-time caller line, you're on the air with Charles Ostman. Good morning.
 
 [02:21:27] Caller 17:  
 Good morning. Is this me?
@@ -2276,7 +2276,7 @@ It's true
 From a grid standpoint. Yeah.
 
 [02:36:42] Art Bell:  
-All right, back to the phones. First time caller line. You're on the air with Charles Ostman. Morning.
+All right, back to the phones. First-time caller line. You're on the air with Charles Ostman. Morning.
 
 [02:36:48] Caller 22 (Burke Bronson):  
 I'm on the air?
@@ -2500,7 +2500,7 @@ At `aol.com`.
 And if this is the nano diode array person who has a small company, and I think I saw some information on this earlier, and wants to present at our conference, please send information. We'll be happy to talk with you.
 
 [02:46:20] Art Bell:  
-I believe it may be first time caller line. You're on the air with Charles Ostman. Hello.
+I believe it may be first-time caller line. You're on the air with Charles Ostman. Hello.
 
 [02:46:25] Caller 17:  
 Are you talking to me, sir?

@@ -910,7 +910,7 @@ Good. I did read your book, and I recall back in 2000 The Threat. But Professor 
 I don't recall it. I'll have to go back and I haven't read that book in 15 years. I'll have to go back and look at that. But however, if that happened, that person would have been a hybrid, and he might have known that the person who he was dealing with was working with me, and that would not be good. That would be bad, and I was and probably telling her to tell me to stop it or something like that, or trying to get her to stop it. And that goes on quite a bit, actually. They all know that they figure out that they're that the abductees who are working with researchers are security risks. They're the ones who are saying things that they shouldn't be saying. They are breaking the bounds of secrecy, and so they get them to stop. Now, looking like Ming, you have to be very careful with abductee testimony on how aliens look. They confabulate there very easily. I once had a case where Abraham Lincoln showed up at a person's bedside, and he was Abraham Lincoln, and he had a beard and he had his stovepipe hat on, and he was wearing a frock coat and all the rest of that stuff. And that's confabulation because as we went through the events that happened to her, he realized that she realized herself that that was not Lincoln, that was just this gray alien. So you have to be a little bit careful with that, and I'll have to go back and look and see exactly what I said in the book. But knowing about people who are spilling the beans, who are security breaches, is something that they are always aware of, and because they look into this person's mind and they can see she's been talking to me or talking to another researcher. So far, it has meant very little, but when hubrids started coming down and moving in, security went sky high. I never saw anything like it. I never, nobody had ever said anything like what security was like once the hubrids were introduced into apartments and abductees were taking them to stores and this and that. And so it was a much lighter sequence of events years ago than it is now.
 
 [01:52:04] Art Bell:  
-All right, professor. Here we go again. First time caller line. You're on the air. Hello, first time caller.
+All right, professor. Here we go again. First-time caller line. You're on the air. Hello, first-time caller.
 
 [01:52:12] Caller 5 (Gary):  
 Hello.
@@ -1057,7 +1057,7 @@ Well, jump off a cliff.
 Anything is possible. I don't know if they could go that far, but I don't want to know. I don't want to have that. You know, I don't want to see that happen. But nobody does. They can, in fact, control people very, very well. Very well, indeed.
 
 [01:59:29] Art Bell:  
-Okay. All right. First time caller line, real quick. You're on the air. Going once. Yes. Hello.
+Okay. All right. First-time caller line, real quick. You're on the air. Going once. Yes. Hello.
 
 [01:59:36] Caller 8:  
 Yes. Hey. I was wondering if, by any chance, this could lead us to the mark of the beast.
@@ -1144,7 +1144,7 @@ Well, once again, I keep out of all the religious arguments. It's and I get you 
 Well, what you think you know is already bad enough, Professor. Hold on. I mean, for us. So personally, I hope you're wrong, but I have this nagging, weird little feeling that you might not be. Midnight in the Desert. I'm Art Bell. Stay right there.
 
 [02:03:52] Art Bell:  
-Professor David Jacobs is my guest. Good evening. It's good to have you all with us. I want to remind you the first time caller line is area code 775-285-5800. The public line is area code 952-225-5278. And I want to remind the professor, not remind you, but inform you that a few days after I did the interview with you, maybe the next day, that it was close, Doctor. I interviewed Nick Redfern, and I'm telling you, he laid out point after point after point to the point I've said. Are you working with Dr. Jacobs? Are you aware of Redfern's work?
+Professor David Jacobs is my guest. Good evening. It's good to have you all with us. I want to remind you the first-time caller line is area code 775-285-5800. The public line is area code 952-225-5278. And I want to remind the professor, not remind you, but inform you that a few days after I did the interview with you, maybe the next day, that it was close, Doctor. I interviewed Nick Redfern, and I'm telling you, he laid out point after point after point to the point I've said. Are you working with Dr. Jacobs? Are you aware of Redfern's work?
 
 [02:04:41] David Jacobs:  
 I'm not that much aware of it. In fact, I just ordered his books from Amazon. I know he's he does things with men in black, and I've never encountered that. Hybrids or hubrids would not wear black all the time. They would stand out. They would not be able to blend in. It would be bizarre. So I, but I'd like to see what he comes up with. We'll be talking together at a conference. I think the International UFO Conference in Laughlin this year coming.
@@ -1282,7 +1282,7 @@ Either that or the obelisk.
 Sorry, I just can't resist every now and then.
 
 [02:14:39] Art Bell:  
-First time caller line, you're on the air with Professor Jacobs. Hello. Going once. First time caller line going twice. Gone. Too bad. Chance missed.
+First-time caller line, you're on the air with Professor Jacobs. Hello. Going once. First-time caller line going twice. Gone. Too bad. Chance missed.
 
 [02:14:52] Art Bell:  
 Roanoke. I think you're on the air.

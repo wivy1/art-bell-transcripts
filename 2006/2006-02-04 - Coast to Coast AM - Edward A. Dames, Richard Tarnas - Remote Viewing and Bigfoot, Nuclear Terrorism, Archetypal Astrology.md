@@ -1922,7 +1922,7 @@ Split or a kind of blend.
 West of the Rockies. You're on the air with Richard Tarnas. Hello.
 
 [02:24:50] Caller 11:  
-Well, good evening. It's such a pleasure to speak with both of you. I'm a long time listener, but a first time caller. I'm also a professional certified astrologer through the American Federation of Astrologers and the Association of Great Britain Astrologers, and I cannot wait to read Doctor's book. Two points and a short, brief question.
+Well, good evening. It's such a pleasure to speak with both of you. I'm a long time listener, but a first-time caller. I'm also a professional certified astrologer through the American Federation of Astrologers and the Association of Great Britain Astrologers, and I cannot wait to read Doctor's book. Two points and a short, brief question.
 
 [02:25:12] Art Bell:  
 We're coming to the end of the show, so real quickly.

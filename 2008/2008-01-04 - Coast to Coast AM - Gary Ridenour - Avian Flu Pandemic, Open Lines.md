@@ -257,7 +257,7 @@ Happy birthday! Anything else?
 Well, I love, like I said, UFOs and stuff. I'm see going into a little bit different direction tonight.
 
 [00:22:50] Art Bell:  
-A little bit different, nevertheless, very, very important. Thank you very much for the call. Have a good birthday. What's left of it? Hour and 20 minutes or something. All right, west of the Rockies, you're on the air. Hello. Hello. Going once, going twice. Gone like the wind. First time caller line. You're on the air. Hello.
+A little bit different, nevertheless, very, very important. Thank you very much for the call. Have a good birthday. What's left of it? Hour and 20 minutes or something. All right, west of the Rockies, you're on the air. Hello. Hello. Going once, going twice. Gone like the wind. First-time caller line. You're on the air. Hello.
 
 [00:23:15] Caller 7:  
 Hey, Art. How you doing?
@@ -443,7 +443,7 @@ Look, Fox News is leaning toward the conservative side. CNN's leading toward the
 I agree with you 100%. And congratulations on Asia Bell, and we miss you.
 
 [00:34:15] Art Bell:  
-Thank you, my friend, and have a good night. First time caller line, you're on the air. Hello.
+Thank you, my friend, and have a good night. First-time caller line, you're on the air. Hello.
 
 [00:34:21] Caller 13:  
 Hi. Hi. How are you?
@@ -1481,7 +1481,7 @@ By you're saying the air was better when they smoked?
 No, but they circulated it faster, and it cost more money to circulate the air. So by taking the smokers off the plane, they could cut down on circulating air.
 
 [02:04:53] Art Bell:  
-Right. All right. First time caller line. You're on the air with Doctor Ridenour. You're Gary, I guess, in Fresno.
+Right. All right. First-time caller line. You're on the air with Doctor Ridenour. You're Gary, I guess, in Fresno.
 
 [02:04:59] Caller 18 (Gary):  
 Another Gary. Yeah. Yeah. Good evening, Art Doctor. How are you, fellow Perumpian? Oh, in the past, I lived on Deerskin.
@@ -1730,7 +1730,7 @@ Yeah, as a matter of fact, I'm curious because I just saw something where the he
 Well, it's they're two different viruses. The Hep C virus is predominantly in the liver. This virus, well, let's just make a comparison. If you're HIV positive or you actually have AIDS and you get Hep C, you are going to die because your immune system is so low that the Hep C is going to take over and just wipe you out. Okay. So if you've got Hep C right now and you would pick up the bird flu, I would think that that would just really shorten your lifespan.
 
 [02:23:00] Art Bell:  
-First time caller line, Brian in Illinois.
+First-time caller line, Brian in Illinois.
 
 [02:23:03] Caller 25 (Brian):  
 Hello, how you guys doing?

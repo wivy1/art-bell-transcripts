@@ -1924,7 +1924,7 @@ Such a good point. It must be. It's like another or otherworldly would be a way 
 Sure. Yeah.
 
 [02:04:38] Art Bell:  
-All right. Let me quickly reeducate everybody here. Bad term, right? Here are the numbers, and we've got several, and I didn't give them all out either. Our public number is area code 952-225-5278, 952-225-5278. If you would like to call our first time caller line, it is area code 775-285-5800. And I do apologize for not giving that out 775-285-5800. So, Jill, what have you got coming up next?
+All right. Let me quickly reeducate everybody here. Bad term, right? Here are the numbers, and we've got several, and I didn't give them all out either. Our public number is area code 952-225-5278, 952-225-5278. If you would like to call our first-time caller line, it is area code 775-285-5800. And I do apologize for not giving that out 775-285-5800. So, Jill, what have you got coming up next?
 
 [02:05:24] Jill Heinerth:  
 Well, I've got some ongoing work in Cuba that I'm pretty excited about. I'd like to do as much as I can there before KFC arrives.

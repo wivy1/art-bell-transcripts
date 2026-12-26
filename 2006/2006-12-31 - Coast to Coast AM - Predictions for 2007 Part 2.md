@@ -415,7 +415,7 @@ Okay. What could possibly happen that would do that?
 I don't know if it would be the capture of Bin Laden or something in that area will occur that will be a positive that will either show that he was taking a good course for much of the time. I mean, mistakes were making, of course, but something will happen along that line.
 
 [00:34:16] Art Bell:  
-I would certainly agree that some better outcome, some good outcome in Iraq, could cause the president's ratings to significantly go up. After all, if Iraq did become some form of democracy, or at least was settled in some way, and the U.S. was then able to maintain bases in Iraq and stabilize the Middle East, I do think that the president would do well. But that's quite a feat the way things are looking right now. So I don't know. First time caller line, Anthony in Alpine, California. You're on the air, Anthony. Going once, going twice, gone. I hate to see somebody wait and then not get on the air. A wild card line, Mel, Flint, Michigan. You're on the air.
+I would certainly agree that some better outcome, some good outcome in Iraq, could cause the president's ratings to significantly go up. After all, if Iraq did become some form of democracy, or at least was settled in some way, and the U.S. was then able to maintain bases in Iraq and stabilize the Middle East, I do think that the president would do well. But that's quite a feat the way things are looking right now. So I don't know. First-time caller line, Anthony in Alpine, California. You're on the air, Anthony. Going once, going twice, gone. I hate to see somebody wait and then not get on the air. A wild card line, Mel, Flint, Michigan. You're on the air.
 
 [00:35:10] Caller 11 (Mel):  
 Yeah, Art. Glad to have you back.
@@ -888,7 +888,7 @@ All right, my friend. It is recorded as number seventy-one.
 Thank you.
 
 [00:56:47] Art Bell:  
-Thank you, and have a good night. This is kind of a special time. It's not that often that you know regular people get. I mean, they bring plenty of psychics on the air. You're going to hear plenty of them in the next couple of weeks or so, predicting this and that. But I have faith in all of you. I have faith in this audience. So many of you are tuned in beyond the normal person. I mean, you have psychic abilities simply because you're interested in the sort of thing. So your mind is a little more open than the average. First time caller line, Matthew from Lexington, Kentucky. You're on the air.
+Thank you, and have a good night. This is kind of a special time. It's not that often that you know regular people get. I mean, they bring plenty of psychics on the air. You're going to hear plenty of them in the next couple of weeks or so, predicting this and that. But I have faith in all of you. I have faith in this audience. So many of you are tuned in beyond the normal person. I mean, you have psychic abilities simply because you're interested in the sort of thing. So your mind is a little more open than the average. First-time caller line, Matthew from Lexington, Kentucky. You're on the air.
 
 [00:57:31] Caller 20 (Matthew):  
 Wonderful to speak with you, sir. Happy New Year.
@@ -1044,7 +1044,7 @@ But if the police in Mexico can't secure their own states, that's why I'm seeing
 Thank you.
 
 [01:11:14] Art Bell:  
-Happy New Year to you as well, sir. Thank you very, very much for the call. By the way, coming up after midnight, I am going to let my new wife, Airyn, say a few words to you. I have no idea what she'll say, but I'm going to let her say a few words of greeting in the new year. This is what her third day in the United States. She comes from a rather remote area of Mindanao, and so she went from that all her life. She's a schoolteacher, you know, and she went from that to six months in Manila, which was courtesy of me. You know, in the condominium, I took her from Manila to Manila, and I did that for a number of reasons. One of them, of course, is that I could get a broadcast line there, and that kind of helped her out a little bit in making the jump to what she has now done in coming to the United States. But my goodness, from where she was to where she is now is a remarkable change, and that's an understatement, believe me. So she's three days in the USA, and I'll be kind of interested myself to see what she has to say. Totally unplanned. We'll see what she says. She promised she would say a few words. First time caller line, Bosco in South Texas. You're on the air.
+Happy New Year to you as well, sir. Thank you very, very much for the call. By the way, coming up after midnight, I am going to let my new wife, Airyn, say a few words to you. I have no idea what she'll say, but I'm going to let her say a few words of greeting in the new year. This is what her third day in the United States. She comes from a rather remote area of Mindanao, and so she went from that all her life. She's a schoolteacher, you know, and she went from that to six months in Manila, which was courtesy of me. You know, in the condominium, I took her from Manila to Manila, and I did that for a number of reasons. One of them, of course, is that I could get a broadcast line there, and that kind of helped her out a little bit in making the jump to what she has now done in coming to the United States. But my goodness, from where she was to where she is now is a remarkable change, and that's an understatement, believe me. So she's three days in the USA, and I'll be kind of interested myself to see what she has to say. Totally unplanned. We'll see what she says. She promised she would say a few words. First-time caller line, Bosco in South Texas. You're on the air.
 
 [01:12:46] Caller 25 (Bosco):  
 Hey, Art, happy new year.
@@ -1143,7 +1143,7 @@ Well, my new wife would she enjoy that?
 Yeah. Happy New Year to you, sweetie,
 
 [01:24:46] Art Bell:  
-And the very same to you. Take care. That was prediction number eighty. All right, we're going to try and squeeze as many as we can in. Anthony in Alpine, California, first time caller line. You're on the air.
+And the very same to you. Take care. That was prediction number eighty. All right, we're going to try and squeeze as many as we can in. Anthony in Alpine, California, first-time caller line. You're on the air.
 
 [01:25:01] Caller 29 (Anthony):  
 Hi, Art.
@@ -1398,7 +1398,7 @@ Awesome, wonderful. Well, good luck with your baby, and happy New Year to you an
 Okay, bye bye. I would be one excited guy if that occurred. You remember when Ross Perot ran, and I'm talking about before he sort of quit and then came back, disappointing everybody. I was so excited, not because Ross was such great shakes. I just thought he would go to Washington and he would just shake the hell out of everybody. And I'm always hoping that a candidate like that will come along. All right, folks, we're going to take a break here. I think we're going to take a break here. Yes, there is the break music, and we'll be back with more predictions right after. Right after this.
 
 [01:37:53] Art Bell:  
-The official prediction show, actually the second of the prediction shows for 2007, and we're going to plunge right back into it in a moment and try and well, let's see, we're at number 86, so we're kind of on track to get this all done and get about the normal number of predictions for two shows that we get. I'm Art Bell. Stay right where you are. The predictions continue. Following the program tonight, as every year, these predictions will go into the Bell family vault to be pulled out yet next year and reviewed, and hopefully, we'll be clapping because you have done so well. On the first time caller line, Bud from Battle Creek, Michigan. Your turn.
+The official prediction show, actually the second of the prediction shows for 2007, and we're going to plunge right back into it in a moment and try and well, let's see, we're at number 86, so we're kind of on track to get this all done and get about the normal number of predictions for two shows that we get. I'm Art Bell. Stay right where you are. The predictions continue. Following the program tonight, as every year, these predictions will go into the Bell family vault to be pulled out yet next year and reviewed, and hopefully, we'll be clapping because you have done so well. On the first-time caller line, Bud from Battle Creek, Michigan. Your turn.
 
 [01:38:41] Caller 35 (Bud):  
 Hello. Hi. I this you know I've been lucky. This is the third year in a row I've been lucky enough to get you on these prediction shows.
@@ -1981,7 +1981,7 @@ Somebody of the opposite sex.
 Yeah, I think so. I'm not sure actually, but it will be. either someone they work with, or someone like that they would cause a conflict of interest, or something.
 
 [02:12:53] Art Bell:  
-Okay, all right. It is duly recorded as number one oh one. First time caller line, Neil in Springfield, Ohio. Welcome.
+Okay, all right. It is duly recorded as number one oh one. First-time caller line, Neil in Springfield, Ohio. Welcome.
 
 [02:13:04] Caller 50 (Neil):  
 Yes, how are you?

@@ -865,7 +865,7 @@ That's out-of-body experiences. You can do it. I wish I could do it. I've done i
 
 Now, aside from that, we accept calls by Skype. Now, here's how you do it. It's really simple. If you have an iPhone or an Android, just go and download Skype. When you get it, become a little familiar with it. Please look around, and after you have done so, here's what you do. If you're in North America, America or Canada, you go in and you hit the little plus sign on Skype, and like you're adding a contact. That would be us. We're the contact, and so you would put in simply MITD51, and then you'll notice we're on your contact list. It's that easy. If you're outside of North America, it's MITD55. That's Midnight in the Desert. MITD55, and from then on, we'll be in your contact list. And so when you want to call us, you pick up your phone and just press the contact, and away you go. And you know, Skype in most cases, for those who know how to do it, particularly when calling from a you know smartphone, is so incredibly good that you might as well sound like you're right here in the studio.
 
-And now one little extension, one minor extension to my phone lecture, and that is I'm adding a first time caller line. This is exclusively for those of you that have never called this program, and that number is area code 775-285-5800. Easy enough, right? But you must be a first time caller, so you only actually get to do this one time. Well, let's think back. There have been many variations of this show that I've done. I guess you could do it again in the sense that, well, you were there during Dark Matter, you were there during the prior show, so you could still be a first-time caller to this show, right? Area code 775-285-5800. Sorry, I was sort of debating with myself to some degree.
+And now one little extension, one minor extension to my phone lecture, and that is I'm adding a first-time caller line. This is exclusively for those of you that have never called this program, and that number is area code 775-285-5800. Easy enough, right? But you must be a first-time caller, so you only actually get to do this one time. Well, let's think back. There have been many variations of this show that I've done. I guess you could do it again in the sense that, well, you were there during Dark Matter, you were there during the prior show, so you could still be a first-time caller to this show, right? Area code 775-285-5800. Sorry, I was sort of debating with myself to some degree.
 
 [01:23:01] Art Bell:  
 So we're opening all those lines right now for Doctor Taylor. Doctor, welcome back.
@@ -946,7 +946,7 @@ And they really would stay there until Bigfoot crushed them.
 It probably would, but the video footage you'd get would be incredible.
 
 [01:30:23] Art Bell:  
-Yes, it would, and that's the whole idea, I suppose. Look, we've got a million phone calls. People want to talk to you, so let's give it a shot here. First time caller line. I think Fort Lauderdale, Florida.
+Yes, it would, and that's the whole idea, I suppose. Look, we've got a million phone calls. People want to talk to you, so let's give it a shot here. First-time caller line. I think Fort Lauderdale, Florida.
 
 [01:30:37] Caller 1 (Mike):  
 Oh, that's me, Art.
@@ -1066,7 +1066,7 @@ Right, I've heard of it.
 Who bulbs do blow out. I it happens. It happens quite a bit, and it's happened years and years ago, and it's happening now. So if we're just machines, organic machines, that doesn't make any sense that we should be able to affect these items.
 
 [01:41:40] Art Bell:  
-Well, I was going to say if you are that kind of a person, they should keep you the heck away from the shuttle with the million moving parts. All right, let's try the first time caller line up in Victoria, B.C. I think. Hello.
+Well, I was going to say if you are that kind of a person, they should keep you the heck away from the shuttle with the million moving parts. All right, let's try the first-time caller line up in Victoria, B.C. I think. Hello.
 
 [01:41:58] Caller 3:  
 Hello. Yeah, I love the show. I'm really interested in the subject.
@@ -1282,7 +1282,7 @@ Really,
 To me, it seemed like, oh yeah. And the thing is, is that there's buildings and places or locations that I think are constructed to make us feel comfortable. I don't think they're necessarily real or anything like, but it makes us because we'd be very disoriented if all of a sudden we were snatched out of this situation and placed in a situation that had no up or down and no walls or all that. So I think those are designed to give us some type of reference. I visited this place where it seemed like a halfway station to me. I remember thinking it was like a bus station. Like outside one door there was the no coming back portion where whatever was out there once you left out that you would not be coming back. And then there was another portion where there were people who she mentioned persecuted, but in my experience they were traumatized by their life experience, and this was a place where they could recover before moving on. So I had a similar experience and that I never told anybody about. So I think it's really interesting that she described something that was very similar to something that happened to me.
 
 [02:04:37] Art Bell:  
-Wow. All right. Way short on time, but let's jump to first time caller line in Las Vegas, Nevada, over the hill. Hi.
+Wow. All right. Way short on time, but let's jump to first-time caller line in Las Vegas, Nevada, over the hill. Hi.
 
 [02:04:46] Caller 8 (Mike):  
 Hi, Art. This is Mike. I hate to bring this up, but you talk about the violence. I'm familiar with the act, and that's why I picked up the projection. But I've

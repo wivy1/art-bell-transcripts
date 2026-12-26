@@ -1159,7 +1159,7 @@ Yes. Oh, I see. I understand. You know, even in old England, you know, suicide w
 Gosh. First-time caller line. You're on the air with Dr. Amatuzio. Hi.
 
 [02:11:53] Caller 14:  
-Hello. This first time caller?
+Hello. This first-time caller?
 
 [02:11:54] Art Bell:  
 Yes.

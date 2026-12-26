@@ -1376,7 +1376,7 @@ All right, that's good enough for me. So, yeah, send it, send it, send it, send 
 Midnight in the Desert via Skype worldwide, if on a computer, please be sure to use a headphone mic and call MITD51. That's MITD51.
 
 [01:36:30] Art Bell:  
-Well, that's it. And let me give you the other numbers. Somebody said I'm going to use first time caller line. Sure I am. I might as well give out all the numbers. I don't care. First time callers, area code 775-285-5800. 775-285-5800. Now we have a special line, and heck, you can call that too. I don't care. Area code 575-208-7787. That is the Roswell Portal. If you're actually calling through Roswell to get the show, when you do that, area code 575-208-7787.
+Well, that's it. And let me give you the other numbers. Somebody said I'm going to use first time caller line. Sure I am. I might as well give out all the numbers. I don't care. First-time callers, area code 775-285-5800. 775-285-5800. Now we have a special line, and heck, you can call that too. I don't care. Area code 575-208-7787. That is the Roswell Portal. If you're actually calling through Roswell to get the show, when you do that, area code 575-208-7787.
 
 And we are open for anything. Anything you want to talk about is fair game. And that, yes, tonight does include political comment. This is the most interesting, fascinating, riveting, outrageous political season I've ever seen in my life, and though politics most times bores me to tears, there's nothing boring about what's going on right now. Very controversial, to be sure, but boring? No, not boring. So I couldn't resist. Sorry about that. I know that will put me in the hated class, but I am too old to care. Stephen on Skype, you're on the air.
 
@@ -1716,7 +1716,7 @@ Well, I say that if we have this human alien hybrid thing going on, then yeah, t
 This is Midnight in the Desert. To call the show, if you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [02:00:48] Art Bell:  
-Hi everybody, I'm Art Bell, filling in for Heather Wade. It's a pleasure to be here. And I just looked up at the clock and realized we're in the final half hour. How is that possible? I mean, really, how is that possible? We just started a few minutes ago. All right, let's go to the first time caller line. You're on the air. Hello. Going once.
+Hi everybody, I'm Art Bell, filling in for Heather Wade. It's a pleasure to be here. And I just looked up at the clock and realized we're in the final half hour. How is that possible? I mean, really, how is that possible? We just started a few minutes ago. All right, let's go to the first-time caller line. You're on the air. Hello. Going once.
 
 [02:01:17] Caller 25 (Kyle):  
 Does that mean?
@@ -1725,7 +1725,7 @@ Does that mean?
 That's you.
 
 [02:01:18] Caller 25 (Kyle):  
-I'm on the first time caller line.
+I'm on the first-time caller line.
 
 [02:01:21] Art Bell:  
 Yes, you are.
@@ -2148,7 +2148,7 @@ If you weren't instantly extinguished.
 Oh, I don't think they'll do that now. You know, kinder, gentler, probably smaller.
 
 [02:21:02] Art Bell:  
-Oh, yeah, there's a lot of kinder and gentler out there, sir. But trust me, you would be extinguished. You would be dust. There are some things that you don't fool with, and Area 51 really is one of those. So, yeah, only if you were entirely fearless would you proceed along those lines. You would be atomized. You would be gone, and you wouldn't even know you were gone. You would just, you know, like that. Great way to go, though, actually. All right, let's see. Let's go to. I don't know. Let's go to this line. First time caller line. Hi.
+Oh, yeah, there's a lot of kinder and gentler out there, sir. But trust me, you would be extinguished. You would be dust. There are some things that you don't fool with, and Area 51 really is one of those. So, yeah, only if you were entirely fearless would you proceed along those lines. You would be atomized. You would be gone, and you wouldn't even know you were gone. You would just, you know, like that. Great way to go, though, actually. All right, let's see. Let's go to. I don't know. Let's go to this line. First-time caller line. Hi.
 
 [02:21:39] Caller 31:  
 Hello, Art.

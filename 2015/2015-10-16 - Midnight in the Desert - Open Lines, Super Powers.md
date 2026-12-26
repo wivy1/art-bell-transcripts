@@ -10,7 +10,7 @@ Well, it's been a hell of a week, huh? Really seriously, there I used it. You kn
 
 All right, I would like to welcome before we even begin, a new station, WECK, in Buffalo, New York. Welcome to the program, Buffalo. Yay, Buffalo. I have been to Buffalo, and it's a snowy town. I actually, if you ever have an opportunity to do this, ladies and gentlemen, do it. Trust me on this. I landed in Vancouver, and I took the Canadian National Railway all the way across to the Canadian side of Buffalo. The Canadian side of Buffalo. Anyway, it was about the coolest trip a human being could make. It went through the Canadian Rockies, and it was absolutely awesome. I mean, a long train trip is fun anyway, but that was awesome, really awesome, up through the Rockies. Oh, can't even begin to tell you, trip of a lifetime. It's worth doing not because you have to go anywhere, just because it is so cool.
 
-Okay, so again, open lines, anything goes. Okay, anything doesn't matter. I just want to have fun tonight. You know, we're serious all week long. I have guests, and then Friday night we let loose and anything goes. Anything you want to talk about is fair game. But I do reserve one special line for superpowers. If you have a superpower, really, and you can describe it to us and make us believe, it is one and then area code 575-208-7787. Let me repeat that: superpower line only. Area code 575-208-7787, and of course I do have a first time caller line, which is area code 775-285-5800. Again, first time callers to the show 775-285-5800. Might as well give the whole speech. Our public line is available for all of you, and that is area code 952-225-5278. Let me give that to you again. Anybody can call that for any reason, literally on an open lines night. Dial one and then area code 952-225-5278.
+Okay, so again, open lines, anything goes. Okay, anything doesn't matter. I just want to have fun tonight. You know, we're serious all week long. I have guests, and then Friday night we let loose and anything goes. Anything you want to talk about is fair game. But I do reserve one special line for superpowers. If you have a superpower, really, and you can describe it to us and make us believe, it is one and then area code 575-208-7787. Let me repeat that: superpower line only. Area code 575-208-7787, and of course I do have a first-time caller line, which is area code 775-285-5800. Again, first-time callers to the show 775-285-5800. Might as well give the whole speech. Our public line is available for all of you, and that is area code 952-225-5278. Let me give that to you again. Anybody can call that for any reason, literally on an open lines night. Dial one and then area code 952-225-5278.
 
 Now, if you want to sound commanding and good, you can call in on Skype. This is the full boogie description tonight. If you have, you know, a phone, an iPhone or Android or whatever it is you've got, pad whatever, you download Skype. It's free, right? You go to your store, whatever, and Skype. It's free. And once you get Skype installed, then install us, and you do that by going to add a contact. And at that point, you enter, if you're in North America, Canada, America, MITD51. That's as in Midnight in the Desert, M I T D. Just the letters M-I-T-D 51. And then we'll be in your contact list, and you can punch us up and dial us instantly, and sound really really good if you're you know on a phone. Don't use speaker phones. That is a big no-no. Also remember to turn down your device prior to speaking on the air. Once you can hear my voice, once or music or whatever, then you'll know you're going to get on. So hang on, don't hang up. And if you can't get through, keep trying. If at first you don't succeed, dial again. Now the same goes for international callers. Anybody outside the U.S. and Canada, can call us at MITD55. So in Skype, you put in MITD55.
 
@@ -370,7 +370,7 @@ I am way on the fringe. So far on the fringe that you're getting booted.
 Oh.
 
 [00:34:06] Art Bell:  
-Oh, thank you. But look here; these lines have meaning. If you don't have a superpower, do not call that number, and you can't sneak your way into it. And that's what he was trying to do. I'm not gonna. I'm not gonna allow it. There are rules. This is one of them. Do not call that number. Area code 575-208-7787. Unless you have a superpower of some kind, I'm going to give it again. If you have a superpower, and only if you have a superpower, would you call area code 575-208-7787? Anybody else, you know, you better do your talking when you get on the line. First time callers, area code 775-285-5800. That means if you have never called the show before, you're eligible to call that line once. So make it good. Area code 775-285-5800.
+Oh, thank you. But look here; these lines have meaning. If you don't have a superpower, do not call that number, and you can't sneak your way into it. And that's what he was trying to do. I'm not gonna. I'm not gonna allow it. There are rules. This is one of them. Do not call that number. Area code 575-208-7787. Unless you have a superpower of some kind, I'm going to give it again. If you have a superpower, and only if you have a superpower, would you call area code 575-208-7787? Anybody else, you know, you better do your talking when you get on the line. First-time callers, area code 775-285-5800. That means if you have never called the show before, you're eligible to call that line once. So make it good. Area code 775-285-5800.
 
 [00:35:17] Art Bell:  
 Okay, let's go to I don't know Kirkwood, something or another. Hello there.
@@ -601,7 +601,7 @@ You mean literally that we all? Well, okay. Thank you very much for the call, an
 Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:46:23] Art Bell:  
-That's it. The Superpower Line is area code 575-208-7787. First time callers only at area code 775-285-5800. And well, all right, let's go to the first time caller line. I like first time callers. You're on the air.
+That's it. The Superpower Line is area code 575-208-7787. First-time callers only at area code 775-285-5800. And well, all right, let's go to the first-time caller line. I like first-time callers. You're on the air.
 
 [00:46:46] Caller 11:  
 Hey, is this me?
@@ -721,7 +721,7 @@ Hello, Thomas in Georgia.
 Hey, Thomas.
 
 [00:51:39] Caller 13 (Thomas):  
-Hey, bud. I'm actually a first time caller, but I didn't know the number, so I called this number here.
+Hey, bud. I'm actually a first-time caller, but I didn't know the number, so I called this number here.
 
 [00:51:45] Art Bell:  
 Well, I'm going to have to cut you off then. I'm kidding. I'm kidding. I'm kidding. I'm kidding. I'm kidding, Thomas. Go ahead.
@@ -832,7 +832,7 @@ So that that my point is is as we project in our culture forward into the future
 All right. Well, here's what I'll say, and anybody can come along and add to this or subtract from it if you want. And the wrongness of what I'm about to say. Oh, gee, I have an attachment to my phone. I don't want to say I love. Well, I do kind of love my phone. It's not that kind of love, you know, but it is-it's more than just like. I wonder how many of you would admit that? I use it for everything, virtually everything. So, love is a pretty strong word, but it's pretty close. It gives me almost everything. You hear my wife over there screaming? No, not that. But I, you know, I have a very strong attachment to my phone. How many people would admit that, do you think?
 
 [00:58:22] Art Bell:  
-Let's go to our first time caller line. You are on the air. Hello.
+Let's go to our first-time caller line. You are on the air. Hello.
 
 [00:58:29] Caller 15:  
 Hi! How are you?
@@ -952,7 +952,7 @@ Pretty cool. Well, listen, cruise carefully in Bloomington.
 Have a great night.
 
 [01:01:38] Art Bell:  
-All right, you too. First time caller. Yeah, if you're listening to a radio station, I've been meaning to say this for a while now. Please give them a plug. We've got a lot of affiliates coming. A lot of affiliates coming online shortly. Big cities. Should I name drop a little? Well, like Phoenix, like L.A. I really can't. Shouldn't say more, but it's going pretty crazy. This is really fun. You know, really fun.
+All right, you too. First-time caller. Yeah, if you're listening to a radio station, I've been meaning to say this for a while now. Please give them a plug. We've got a lot of affiliates coming. A lot of affiliates coming online shortly. Big cities. Should I name drop a little? Well, like Phoenix, like L.A. I really can't. Shouldn't say more, but it's going pretty crazy. This is really fun. You know, really fun.
 
 [01:02:13] Art Bell:  
 Hello there, outside the country somewhere. Artie, you're on the air.
@@ -1246,7 +1246,7 @@ You got it, buddy. Later. Remember, email your stories to `artbell@knye.com` and
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA? Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:15:54] Art Bell:  
-I absolutely love that. Hey everybody, it's the weekend. It's Friday night, Saturday morning. Don't forget our two drink minimum. God, I didn't mention that at the beginning of the show. We have a special line for anybody who claims to have superpowers. Now, what do I mean by superpowers? Well, it should be self-explanatory. If you can do something that other human beings simply would regard as amazing, then you have a superpower, right? And you would want to call area code 575-208-7787. Once again, area code seven seven. Whoops, area code five seven five. My apologies. 208-7787. If you're a first time caller, have never called the show, it's area code 775-285-5800. And of course, we're available on Skype. North America is MITD51. The rest of the world is MITD55.
+I absolutely love that. Hey everybody, it's the weekend. It's Friday night, Saturday morning. Don't forget our two drink minimum. God, I didn't mention that at the beginning of the show. We have a special line for anybody who claims to have superpowers. Now, what do I mean by superpowers? Well, it should be self-explanatory. If you can do something that other human beings simply would regard as amazing, then you have a superpower, right? And you would want to call area code 575-208-7787. Once again, area code seven seven. Whoops, area code five seven five. My apologies. 208-7787. If you're a first-time caller, have never called the show, it's area code 775-285-5800. And of course, we're available on Skype. North America is MITD51. The rest of the world is MITD55.
 
 [01:16:56] Art Bell:  
 Going to my superpower line, you are on the air.
@@ -1663,7 +1663,7 @@ No, I don't think it takes super smell to get that one. Listen, I want to make a
 Hi, I'm Asia Bell, and it's very late, so I'm sleeping now. But you're awake, so call my daddy because he's awake too. The number is 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:35:48] Art Bell:  
-That's Asia. Good morning, everybody. It is morning for the majority of you at this time. Still, it's a little after eleven out here on the Pacific Coast. So we've got open lines. That means anything you want to talk about is absolutely fair game. We have a superpowers line which has been full the entire night. Area code 575-208-7787. And I am searching for people with real superpowers. So if that's you, call that number. If not, don't. The first time caller line is area code 775-285-5800. Skype of course at MITD51 for North America and MITD55 for the rest of the world. So let's see. Let's try another superpower call. You're on the air. Hello.
+That's Asia. Good morning, everybody. It is morning for the majority of you at this time. Still, it's a little after eleven out here on the Pacific Coast. So we've got open lines. That means anything you want to talk about is absolutely fair game. We have a superpowers line which has been full the entire night. Area code 575-208-7787. And I am searching for people with real superpowers. So if that's you, call that number. If not, don't. The first-time caller line is area code 775-285-5800. Skype of course at MITD51 for North America and MITD55 for the rest of the world. So let's see. Let's try another superpower call. You're on the air. Hello.
 
 [01:36:44] Caller 25:  
 Greetings, Art.
@@ -2380,7 +2380,7 @@ No, no, I don't remember anything.
 All right, so maybe that's how it works. Maybe that's how reincarnation works. You walk the plank. You buzz around some lights. You're in the womb again. This time as who knows what. Let's go to our superpowers line and say hello. You're on the air.
 
 [02:09:21] Caller 33:  
-Hello, Art. Oh my goodness, what a pleasure to talk to you. Anyway, I've been a long time listener and a first time caller. I've remembered that the first time I listened to the show when a guy was flying over Area 51 and got shot down.
+Hello, Art. Oh my goodness, what a pleasure to talk to you. Anyway, I've been a long time listener and a first-time caller. I've remembered that the first time I listened to the show when a guy was flying over Area 51 and got shot down.
 
 [02:09:41] Art Bell:  
 Oh, a long time ago.
@@ -2473,7 +2473,7 @@ Yeah. Good morning, guys.
 Good morning, sir.
 
 [02:13:54] Caller 34 (Michael):  
-Yeah, first time Skype user and first time caller.
+Yeah, first time Skype user and first-time caller.
 
 [02:13:58] Art Bell:  
 Really?
@@ -2530,7 +2530,7 @@ Anyway, what else is on your mind, sir?
 Oh, not a lot. Just enjoy hearing you. I'm glad you're back.
 
 [02:15:23] Art Bell:  
-All right. Well, thank you. And you have a very, very good night. Let's go to the phones and to a first time caller line. You're on the air. Hello.
+All right. Well, thank you. And you have a very, very good night. Let's go to the phones and to a first-time caller line. You're on the air. Hello.
 
 [02:15:35] Caller 35:  
 Hello, sir.

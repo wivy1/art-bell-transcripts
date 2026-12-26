@@ -188,7 +188,7 @@ All right. A few more things that I want to get covered. That was Blake. That's 
 The After Dark Newsletter. Subscribe now by calling toll-free 888-727-5505.
 
 [00:42:30] Ross Mitchell (recording):  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:08] Art Bell:  
 If you'll just keep your hat parked comfortably for a moment, we're going to talk about ghosts tonight in one of the strangest, scariest, most bizarre ways you can. EVP, Brendan Cook and Barbara McBeath are here. In a moment, ghosts.
@@ -896,7 +896,7 @@ All right. We've got Brendan Cook and Barbara McBeath from GIS, the Ghost Invest
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
 [01:26:05] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye,
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye,
 
 [01:26:45] Art Bell:  
 Which at the moment is doing nothing more or less than listening to the voices of the dead. That's right. I know the voices of the dead, but what else? We'll be right back. Like to remind everybody that you can email me. Yes, that wonderful electronic method of getting from here to there. You may email me at `artbell@mindspring.com`. That's A-R-T-B-E-L-L, all lowercase, at `mindspring.com`. Or you can also email me `artbell@aol.com`. Two methods. You may also fast blast me, and that's available on the website up near the webcam somewhere or another. You hit fast blast, and you can type a question to me during the course of the show. It's a very interesting way to get immediate input from the audience. And here is one from Chris in Monticello, Iowa, and it is: Hey, you two, have you ever encountered something that was truly dark, evil, and just plain bad all around?
@@ -1277,7 +1277,7 @@ Murdered there. That's certainly believable in a prison. All right, you two, han
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
 [01:47:07] Ross Mitchell (recording):  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:47:41] Art Bell:  
 It is, and this is a ride we're all going to take eventually. Some like to defer it for a little while. Hopefully that'll happen for you. However, it is a ride we're all going to take, and so we're examining what might be on the other side of the roller coaster. Stay right where you are. This is pretty cool. The board operator at one of my affiliates in, as a matter of fact, it's WCTC. Now, how's that for us? How to call it? It's Coast to Coast. WCTC in New Brunswick, New Jersey agrees. The acoustics. Remember, I mentioned that. He says very close. The voice is audible, but the voice could have been saying it's over as well. Thanks to this show, I'm actually starting to believe some of this stuff truly exists, and that's pretty interesting. Believes it truly exists. Well, I surely do too. How can you not? And that comes to you two. So let me ask you, you two, do you believe this stuff really exists? What conclusions have you two come to? I mean, listening and gathering and doing all this all the time. How about it? What do you believe?

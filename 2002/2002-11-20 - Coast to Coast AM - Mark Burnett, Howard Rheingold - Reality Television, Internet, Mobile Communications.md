@@ -1455,7 +1455,7 @@ Anyway, right?
 They're dependent on a technological infrastructure that ties all of these services together.
 
 [02:17:58] Art Bell:  
-Uh-huh. All right, let's go to the phones. This should be interesting. First time caller line, you're on the air with Howard Rheingold. Hello.
+Uh-huh. All right, let's go to the phones. This should be interesting. First-time caller line, you're on the air with Howard Rheingold. Hello.
 
 [02:18:07] Caller 1:  
 Hello there, Art.
@@ -1827,7 +1827,7 @@ Yeah,
 A million and a half of these Wi-Fi cards are sold every month, and it's just starting. We've got this grassroots communication network that's bringing up, sort of the way the internet did. That's challenging these spectrum auctions. The FCC they're faced with these companies that have invested billions of dollars, and the government is taking in this money versus new technologies that are thousands or maybe even millions of times more efficient. So I have a chapter in Smart Mobs called Wireless Quilts. That talks about some of the people who are challenging this. You know, we have 450 sovereign nations within North America that are not governed by the FCC. They're called Indian reservations, and on those Indian reservations, it's hard to get telephone lines. It's not cost effective for the phone companies to run them there. Some of these folks who are challenging these regulations are setting up new radio technologies on the Indian reservations, and we're going to see conflicts emerge there.
 
 [02:41:44] Art Bell:  
-And you know, I haven't heard about that one yet, but it makes sense to me. That'll be another good reason for the Indian reservations to get in trouble with the federal government and other governments, right? But the federal government, I mean, they're going to come after the Indians for their spectrum, just the way they did for the land. I shouldn't laugh. Back to the phones. First time caller line. You're on the air with Howard Rheingold.
+And you know, I haven't heard about that one yet, but it makes sense to me. That'll be another good reason for the Indian reservations to get in trouble with the federal government and other governments, right? But the federal government, I mean, they're going to come after the Indians for their spectrum, just the way they did for the land. I shouldn't laugh. Back to the phones. First-time caller line. You're on the air with Howard Rheingold.
 
 [02:42:07] Howard Rheingold:  
 Hello.

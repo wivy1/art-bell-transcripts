@@ -252,7 +252,7 @@ Something to complain about. Well, all right, but I'm not sure that's entirely f
 All you do is take a little hank of hair and a little skin. Oh, my God. Folks, we have... we
 
 [00:23:15] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye from west of the Rockies. Dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wild Card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye from west of the Rockies. Dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the Wild Card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:23:50] Art Bell:  
 A little hair and a little skin, and away we go. You've got your dream lover, maybe, or your nightmare. And I guess that's the controversy, isn't it? My wife made a very interesting observation. She said, "Honey, did you happen to notice that they did this over the Thanksgiving weekend? I mean, here we are in the middle of a war, and everybody takes a slight breather over a Thanksgiving weekend, and then all of a sudden, out of nowhere, over the Thanksgiving holiday weekend, a whoosh, we have clones."

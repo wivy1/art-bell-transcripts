@@ -143,7 +143,7 @@ I know.
 Welcome.
 
 [00:26:45] Art Bell:  
-I know, and and spit. Thank you very much. And speaking of all that, you know, I'm hearing, and it may or may not be true, that the administration is warming to global warming. That that's what somebody on the news said earlier that they're taking, they're about to take some new stance on global warming, and it's about time. And anybody who doesn't know that we're going through severe changes with weather has their head in the sand. I mean, seriously, has their head in the sand? We're really going through it, folks. First time caller line, you're on the air,
+I know, and and spit. Thank you very much. And speaking of all that, you know, I'm hearing, and it may or may not be true, that the administration is warming to global warming. That that's what somebody on the news said earlier that they're taking, they're about to take some new stance on global warming, and it's about time. And anybody who doesn't know that we're going through severe changes with weather has their head in the sand. I mean, seriously, has their head in the sand? We're really going through it, folks. First-time caller line, you're on the air,
 
 [00:27:19] Caller 4:  
 Art.
@@ -202,7 +202,7 @@ Yep. Just wanted to say welcome back.
 All right. Well, you did, and thank you very, very much for the call. You take care. It is. It. It's. It's. It's. It's. It's quite something. We're going to take a quick break and continue with calls.
 
 [00:31:00] Art Bell:  
-Well, all right. Let us continue. See, they can warn me about a break. I have a way of, you know, I'm so anxious with what I'm doing that I just plow right along, and I'm liable to forget the breaks, and that's very costly for everybody concerned. First time caller line, you're on the air.
+Well, all right. Let us continue. See, they can warn me about a break. I have a way of, you know, I'm so anxious with what I'm doing that I just plow right along, and I'm liable to forget the breaks, and that's very costly for everybody concerned. First-time caller line, you're on the air.
 
 [00:31:16] Caller 6 (Robert):  
 Hi, Art.
@@ -771,7 +771,7 @@ I I say, what about all of the physical manifestations of Christ? The things.
 Well, I would yes, I would say that Christ, you know, Christ, Christ, like all of us, was a spiritual being, but a very special spiritual being who manifested in a physical form for a certain period of time. Of course, there is the Gnostic tradition in Christianity, which argues that the physical appearance of Christ was an apparition, and that he was not a physical entity like the rest of us. That particular take on Christianity has been rather edited out of the record with the grotesque suppression of the Gnostics from the third century onwards. But they never regarded Christ as a fully physical being. They regarded him as all spirit who appeared in a physical form, but was not in fact physical. But I have no problem with these crossovers between the physical and the spirit realm. I think this is the human condition that we are beings who exist. It is our birthright to exist in multiple dimensions, and it's really a kind of mistake of the society we live in now, which is forcing us to focus our attention entirely on the material dimension and never consider the spiritual dimension at all, except in the sanitized, organized, and controlling way that mainstream modern religions have now offer us.
 
 [02:08:09] Art Bell:  
-All right, I now would like to take a few calls, see what people have to say. Those who have been listening, I hope intently to all of this. First time caller line. It's Marty in Nashville, Tennessee.
+All right, I now would like to take a few calls, see what people have to say. Those who have been listening, I hope intently to all of this. First-time caller line. It's Marty in Nashville, Tennessee.
 
 [02:08:20] Caller 10 (Marty):  
 Hey, Art. It's Marty. How you doing tonight? I know you're doing great. So I hate to ask that. It's a pleasure to speak to you. Welcome back to the States, Art.
@@ -894,7 +894,7 @@ And if I understand the purpose of the pyramids, it was to launch one on that jo
 I believe that that's what the pyramids were about. They were about preparation for the journey that we will face after death. It was a kind of three-dimensional model, in a way, of the afterlife realm that we see depicted on the tombs of later pharaohs in the Valley of the Kings. The ancient Egyptians devoted their best minds for 3,000 years to considering really only one question: What happens to us when we die? And their answer to that question is a question that we should listen to: that consciousness goes on, and that consciousness will face a reckoning for what it has or has not done with this life, and that it's vitally important to be kind, to give love, to love. That is the greatest human gift of all: boundless and endless love. If we can only reunite with it, but we must also not waste this life that we have. We must use it for the best possible purposes.
 
 [02:27:02] Art Bell:  
-All right, Ron, first time caller line, South Holland, I believe it is Illinois. You're on the air with Graham Hancock.
+All right, Ron, first-time caller line, South Holland, I believe it is Illinois. You're on the air with Graham Hancock.
 
 [02:27:09] Caller 14 (Ron):  
 Thank you. The late Father Malachi Martin, in an interview with Art Bell, mentioned a fourth place: Earth, Heaven, Hell, and a fourth place where demons dwell. Mister Hancock refers to a place of serpents. It may be a place of enlightenment, but to me, it sounds like the fourth place Father Malachi Martin warned us about.
@@ -986,7 +986,7 @@ As well as have you ever heard of the Great White Brotherhood?
 Not much. Not much about the Hollow Earth. I must confess, I have. I have heard the Hollow Earth, the Hollow Earth theory, but I just don't know enough about it to say anything worthwhile.
 
 [02:35:01] Art Bell:  
-Yeah, I, I, I really don't. I think science is pretty well. You know what? I don't. I don't. I don't want to say much about it either. I just. I don't know. A first time caller line, David in Highland, New York. You're on with Graham.
+Yeah, I, I, I really don't. I think science is pretty well. You know what? I don't. I don't. I don't want to say much about it either. I just. I don't know. A first-time caller line, David in Highland, New York. You're on with Graham.
 
 [02:35:15] Caller 19 (David):  
 Hi, Art. You rock. You started a really good thing here, and yeah, on Graham, I loved your book on the pre-diluvian or antediluvian civilizations. That was a very good book. My question is, have you heard of the religion religious practices that go on in the pyramid, where you go through a very long, prolonged process to build yourself up, and then you actually lay down in the king's chamber, and actually the forces or energies come down and the pineal gland and expand it?

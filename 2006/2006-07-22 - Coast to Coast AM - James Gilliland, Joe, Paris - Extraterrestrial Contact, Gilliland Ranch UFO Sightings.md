@@ -1201,7 +1201,7 @@ So, what we have is rare in one sense, but life itself is not so rare.
 No, there there are many many different civilizations out there. As I said before, if you look at all the life on just this third dimension, and think about all the other dimensions out there, and then just the vastness of this dimension alone, and and with the 200 billion suns and the planets around them, and the 500 billion galaxies out there, if you do the math, it's astronomical to think that.
 
 [02:26:24] Art Bell:  
-Otherwise, as was said in a great movie, it'd be a giant waste of space. Otherwise, first time caller line, you're on the air with James Gilliland. Hi.
+Otherwise, as was said in a great movie, it'd be a giant waste of space. Otherwise, first-time caller line, you're on the air with James Gilliland. Hi.
 
 [02:26:32] Caller 12 (Nick):  
 Hi, Art.

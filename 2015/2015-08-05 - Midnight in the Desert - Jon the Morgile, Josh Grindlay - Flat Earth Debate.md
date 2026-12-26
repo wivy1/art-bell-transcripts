@@ -1495,7 +1495,7 @@ Wanna take a ride? From the high desert and the great American Southwest. This i
 All right, open lines, folks. Anything you want to talk about? It's absolutely fair game. If you have a comment on what you've been hearing, you're certainly welcome to make that. We've got plenty of people wanting to say something. That's for sure. Let's go to Tulsa, Oklahoma, on the phones. Hi, you're on the air.
 
 [01:37:46] Caller 2:  
-Hi, Art. First time caller, longtime listener. I just wanted to say two things. One, I absolutely love the doctor, and I would be very sad if we were unable to see him again. He was an excellent, excellent guest, and I really enjoyed hearing him. I really hope we get to hear him talk about deep space pulsars and black holes and everything else.
+Hi, Art. First-time caller, longtime listener. I just wanted to say two things. One, I absolutely love the doctor, and I would be very sad if we were unable to see him again. He was an excellent, excellent guest, and I really enjoyed hearing him. I really hope we get to hear him talk about deep space pulsars and black holes and everything else.
 
 [01:38:07] Art Bell:  
 Sure.

@@ -2296,7 +2296,7 @@ Yes, but see, it's getting to the point where, understand it or not, we're begin
 In my business, we know that consciousness is just the tip of the iceberg, and that the unconscious has it holds and stores and acts and reacts in ways that far surpass the capacity of conscious awareness. That's what we believe.
 
 [02:13:19] Art Bell:  
-Well, you're way ahead of me there, but it does look like a lot of this that you talk about as the basis of what you talk about is getting ready to be kind of general public knowledge. First time caller line, you're on the air with Major Ed Dames.
+Well, you're way ahead of me there, but it does look like a lot of this that you talk about as the basis of what you talk about is getting ready to be kind of general public knowledge. First-time caller line, you're on the air with Major Ed Dames.
 
 [02:13:35] Caller 16:  
 Hello.

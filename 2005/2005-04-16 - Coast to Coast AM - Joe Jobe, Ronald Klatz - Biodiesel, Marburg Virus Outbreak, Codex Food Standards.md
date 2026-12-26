@@ -1629,7 +1629,7 @@ Well, I'll bet they're humming right over to that website. I hope you've got the
 Yep.
 
 [02:21:44] Art Bell:  
-We promised calls, so here they come. First time caller line, you're on the air with Dr. Klatz. Hi.
+We promised calls, so here they come. First-time caller line, you're on the air with Dr. Klatz. Hi.
 
 [02:21:49] Caller 1:  
 Hi, Dr. Klatz, and Art.
@@ -1894,7 +1894,7 @@ Well, he did ask.
 He did ask. So let me answer it this way. I can only hope and pray that those men who are in control of our very lives are men of goodwill and humane conscience and are acting in the best interest of us all. May God protect us.
 
 [02:38:54] Art Bell:  
-First time caller line, you're on the air with Dr. Ronald Klatz. Good morning.
+First-time caller line, you're on the air with Dr. Ronald Klatz. Good morning.
 
 [02:38:59] Caller 4:  
 Yes, I want to ask what kind of psychological profile is done on some of these biologists to make sure when they go in and do research that they're not harboring either some jihadist type feelings or racial type hatred.

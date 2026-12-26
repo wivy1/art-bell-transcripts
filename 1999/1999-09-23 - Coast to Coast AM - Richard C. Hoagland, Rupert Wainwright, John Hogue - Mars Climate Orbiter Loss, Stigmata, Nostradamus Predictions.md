@@ -219,7 +219,7 @@ Exactly, and then they missed taking the pictures. Well, the reason we got no pi
 It is astonishing, Richard. I have no words. Hold on, I really have no words. Huh? Or do I? In other words, what's the difference between the hand of man and software? They seem to want to delineate here. It was the hand of man that wrote the software, like an airplane flight taking off and landing, or taking off and entering a satisfactory orbit, are the two most critical parts of any mission of sort we're conducting, and how could they have let it go wrong?
 
 [00:22:30] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio-
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio-
 
 [00:23:14] Art Bell:  
 We have lost a spacecraft. Maybe a $125 million spacecraft called the Mars Climate Orbiter that had traveled 416 million miles to Mars has, according to stories out there, vanished, reentered, burned up, been destroyed, or maybe not. Richard C. Hoagland is here, and he'll be right back with more.
