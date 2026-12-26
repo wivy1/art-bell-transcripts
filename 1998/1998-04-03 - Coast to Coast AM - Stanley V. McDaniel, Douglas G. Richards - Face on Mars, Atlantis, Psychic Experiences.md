@@ -122,10 +122,10 @@ Yes.
 You can't predict exactly what it'll be like, but we know how to recognize structures when we see them.
 
 [00:12:41] Art Bell:  
-All right, but again, the question is apparently the way it's going to come across the Cydonia region, it's not going to go directly across. It's going to kind of cut across, as I understand it. So, at an
+All right, but again, the question is apparently the way it's going to come across the Cydonia region, it's not going to go directly across. It's going to kind of cut across, as I understand it. So-
 
 [00:12:55] Stanley V. McDaniel:  
-Angle.
+At an angle.
 
 [00:12:56] Art Bell:  
 At an angle. So that that makes it a really tough shot. I assume they can do it. The question is, the face itself, will it yield the kind of evidence that the other attendant objects and mounds and so forth would, in terms of trying to prove artificiality?
@@ -1796,13 +1796,25 @@ Okay, all right. The first one is kind of a BS question because I don't think th
 Well, just ask it.
 
 [03:07:44] Caller 8:  
-Okay. I went and looked at the schedule for the next for the cycle of orbits of
+Okay. I went and looked at the schedule for the next for the cycle of orbits-
 
 [03:07:55] Art Bell:  
-The orbits of what?
+Of wha-
+
+[03:07:55] Caller 8:  
+For the-
+
+[03:07:56] Art Bell:  
+Orbits of what?
 
 [03:07:57] Caller 8:  
-For the satellite that's around Mars right now and when they're going to be taking pictures.
+For the satellite that's around Mars right now-
+
+[03:08:00] Art Bell:  
+Oh!
+
+[03:08:00] Caller 8:  
+And when they're going to be taking pictures.
 
 [03:08:02] Art Bell:  
 Oh yes, yes.
@@ -2060,10 +2072,10 @@ It's called Bob Moss and the Western Man. It's called Head Jug, and it's got a s
 A song about me?
 
 [03:18:03] Caller 10 (Rick):  
-No, well, you're in the song. It's about in the song.
+No, well, you're in the song. It's about-
 
 [03:18:06] Art Bell:  
-Did you
+In the song. Did you-
 
 [03:18:06] Caller 10 (Rick):  
 Called "Paradigm Shift."

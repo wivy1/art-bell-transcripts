@@ -253,8 +253,17 @@ No.
 [00:29:23] Richard C. Hoagland:  
 No, they're not. Do craters have walls, ramparts? Do they have lineations? They have crenellations on them to go back and forth, back and forth, back and forth at right angles, like stair steps.
 
-[00:29:34] Richard C. Hoagland:  
-Well, the craters have sides, right? Well, they're round explosion holes. Yes, of course. They're caused by the impact of hypervelocity objects moving at several miles per second,
+[00:29:34] Art Bell:  
+Well, they- craters have sides, right? I mean-
+
+[00:29:36] Richard C. Hoagland:  
+Well, they're, they're, they're round explosion holes.
+
+[00:29:39] Art Bell:  
+Yes, of course.
+
+[00:29:39] Richard C. Hoagland:  
+You know, they're, they're caused by the impact of hypervelocity objects moving at several miles per second,
 
 [00:29:46] Art Bell:  
 Or I
@@ -368,13 +377,19 @@ Yeah.
 Yes, I, I don't know. I know that Carl S. Doctor Sagan is has a probable terminal illness now, and we're all mortal beings, Richard. And it may be toward the end of your life that you begin to rethink things and review everything you've done. And I don't know what I'm saying here, but things I'm sure change for you as you realize your own mortality. Could that be it?
 
 [00:42:53] Richard C. Hoagland:  
-Well, I mean that is highly speculative. He claimed on Michael Jackson that in fact he is in pretty good health. He
+Well, I mean that is highly speculative. He claimed on Michael Jackson that in fact he is in pretty good health.
 
 [00:42:58] Art Bell:  
-Doesn't look it.
+He doesn't look it.
 
 [00:42:59] Richard C. Hoagland:  
-Well, but he is. You know, he's not. He's not saying anything. He's saying, in fact, he is in good health. He is. Carl is a very bright person. I can say that because I've known him a long time. I have been pained that he does not look at this data and been honest and forthcoming. When McDaniel did his report, his voluminous report,
+Well, but he is. You know, he's not. He's not saying anything. He's saying, in fact, he is in good health.
+
+[00:43:05] Art Bell:  
+Mm-hmm.
+
+[00:43:07] Richard C. Hoagland:  
+He is. Carl is a very bright person. I can say that because I've known him a long time. I have been pained that he does not look at this data and been honest and forthcoming. When McDaniel did his report, his voluminous report,
 
 [00:43:21] Art Bell:  
 Yes,
@@ -992,7 +1007,13 @@ It was magic. Magic is any, as Arthur C. Clarke says, “Any sufficiently advanc
 Mm-hmm.
 
 [01:12:30] Richard C. Hoagland:  
-To which the Hoagland corollary would be any sufficiently advanced science. All right. Because science is scientia, knowing. All right. Science is merely knowing. It's organized knowledge, organized knowing. Technology is the engineering that comes from that organized knowing, where you put it together as a gadget and then you sell it to somebody to do something useful. So, hyperdimensional physics is to current physics the way current physics is to our physics of 200 years ago. It is a physics that mathematically can describe now certain visible characteristics of the world of the universe in ways that that reach out to causes that are not immediately apparent in three dimensions, like invisible radiation, ultraviolet or infrared.
+To which the Hoagland corollary would be any sufficiently advanced science. All right. Because science is scientia, knowing. All right. Science is merely knowing. It's organized knowledge, organized knowing. Technology is the engineering that comes from that organized knowing, where you put it together as a gadget and then you sell it to somebody to do something useful. So, hyperdimensional physics is to current physics the way current physics is to our physics of 200 years ago. It is a physics that mathematically can describe now certain visible characteristics of the world of the universe in ways that that reach out to causes that are not immediately apparent in three dimensions, like invisible radiation-
+
+[01:13:22] Art Bell:  
+All right.
+
+[01:13:22] Richard C. Hoagland:  
+Ultraviolet or infrared-
 
 [01:13:24] Art Bell:  
 All right, stop there.
@@ -1845,13 +1866,13 @@ Unless he's too far into the Einsteinian relativity trap, and again, there's alw
 Yes.
 
 [02:01:18] Richard C. Hoagland:  
-In terms of who's going to maybe make Stephen aware of things that he already knows about, but maybe has forgotten or has not given a high priority to, in about a month, I and some colleagues are leaving for England for a set of presentations in London and in Leeds at Imperial College University in London and at the University
+In terms of who's going to maybe make Stephen aware of things that he already knows about, but maybe has forgotten or has not given a high priority to, in about a month, I and some colleagues are leaving for England for a set of presentations in London and in Leeds at Imperial College University in London and at the University of Leicester at Leeds.
 
 [02:01:42] Art Bell:  
-Of Leicester
+Mm-hmm.
 
 [02:01:43] Richard C. Hoagland:  
-At Leeds with Graham Hancock and Robert Bauval. I intend to, in my three hours, because it's a whole day presentation from eleven in the morning to about seven o'clock at night, divided between me and Hancock and Bauval with a couple of surprises. I intend to not only lay out the artifacts, which are the cornerstone of our investigation, but the physics at Imperial College, where you know Newton held the chair, that are I think the cornerstone of what we've now found. The really important thing that I keep coming back to of all of this work, our work, is not the artifacts; it's the physics, because the physics give you a handle on how to move the universe. That's what life is really all about: how to control more and more your environment so things you want to have happen will happen, and things you don't want to have happen don't happen.
+With Graham Hancock and Robert Bauval. I intend to, in my three hours, because it's a whole day presentation from eleven in the morning to about seven o'clock at night, divided between me and Hancock and Bauval with a couple of surprises. I intend to not only lay out the artifacts, which are the cornerstone of our investigation, but the physics at Imperial College, where you know Newton held the chair, that are I think the cornerstone of what we've now found. The really important thing that I keep coming back to of all of this work, our work, is not the artifacts; it's the physics, because the physics give you a handle on how to move the universe. That's what life is really all about: how to control more and more your environment so things you want to have happen will happen, and things you don't want to have happen don't happen.
 
 [02:02:38] Art Bell:  
 Let me ask you: I've received these supposed artifacts from Roswell, Richard. If the original Big Bang theory is correct, by the way, do you subscribe to that?
@@ -1872,19 +1893,25 @@ The question just went down the tubes.
 No, I think that the steady state universe of people like Fred Hoyle and others is much more elegant and much more in keeping with the kind of unlimited possibilities that hyperdimensional physics is showing us than a limited universe that had a beginning and a middle and an end.
 
 [02:03:09] Art Bell:  
-Well, then you
+Well, then-
 
 [02:03:09] Richard C. Hoagland:  
-Got always asked the question, Art: if there was something before the Big Bang, what was it, and why did it change?
+You know, you got to always ask the question, Art: if there was something before the Big Bang, what was it, and why did it change?
 
 [02:03:15] Art Bell:  
-Yes. Well, that that gets in God's country. Well, but
+Yes. Well, that that gets into God's country, I suppose.
 
 [02:03:18] Richard C. Hoagland:  
-That's what we're grappling with here.
+Well, but that's what we're grappling with here.
 
 [02:03:19] Art Bell:  
-It is big stuff. The reason I was going to ask about that is because any artifacts that might be from elsewhere, given the Big Bang theory, would be made of elements just like the ones we have here. Which, according to the scientists that tested what was brought back from the moon, I think they found nothing particularly more elegant than we have on Earth.
+Yeah, it is.
+
+[02:03:20] Richard C. Hoagland:  
+The big stuff.
+
+[02:03:21] Art Bell:  
+The reason I was going to ask about that is because any artifacts that might be from elsewhere, given the Big Bang theory, would be made of elements just like the ones we have here. Which, according to the scientists that tested what was brought back from the moon, I think they found nothing particularly more elegant than we have on Earth.
 
 [02:03:39] Richard C. Hoagland:  
 Oh, not true at all. Not true. No, no, no, no. We should do a whole show. We'll put it up on the website. All right, we will actually lay out the elemental analyses of what were brought back in the Apollo samples from the moon.
@@ -1893,16 +1920,16 @@ Oh, not true at all. Not true. No, no, no, no. We should do a whole show. We'll 
 Well, that was a common belief that they were rocks.
 
 [02:03:56] Richard C. Hoagland:  
-But but look, aren't the common belief is among a lot of people is we never went to the moon at all.
+But but look, Art, the common belief is among a lot of people is we never went to the moon at all.
 
 [02:04:01] Art Bell:  
-Well, okay, no problem. The
+Well, okay, no- well-
 
 [02:04:02] Richard C. Hoagland:  
-Common belief is that we should have been in Vietnam.
+The common belief is that we should have been in Vietnam.
 
 [02:04:05] Art Bell:  
-Yeah, but I don't want to talk about it.
+Yeah, but I don't want to talk about Vietnam.
 
 [02:04:06] Richard C. Hoagland:  
 The common belief, you know, common belief...
@@ -2067,7 +2094,19 @@ Well, I would think,
 Or it can alter radioactive half-lives so that the enormous amount of nuclear wastes, which are huge in present danger tonight, at every place from Hanford down to Oak Ridge, Tennessee, down to what is it, Barnwell in South Carolina. All of that can be basically eradicated in a few short years. We don't have to wait two. I
 
 [02:14:44] Art Bell:  
-Don't. Okay, fine. I don't even understand hyperdimensional physics to the degree that you do. But suppose I were to suggest anything as powerful as unlimited energy, which hyperdimensional physics to me even suggests would be available. right? Could be used for destruction as well as protection. So, wouldn't that be true?
+Don't. Okay, fine. I don't even understand hyperdimensional physics to the degree that you do. But suppose I were to suggest-
+
+[02:14:50] Richard C. Hoagland:  
+Mm-hmm.
+
+[02:14:51] Art Bell:  
+Anything as powerful as unlimited energy, which hyperdimensional physics to me even suggests would be available-
+
+[02:15:00] Richard C. Hoagland:  
+Right.
+
+[02:15:00] Art Bell:  
+Could be used for destruction as well as protection. So, wouldn't that be true?
 
 [02:15:08] Richard C. Hoagland:  
 Going back to Tesla, remember what Tesla was talking about in the waning years of his life, when the only people who would listen to him were the columnists for the New York Sun.
@@ -2320,10 +2359,10 @@ In Tom's view, the comet is actually a group of twirling objects all orbiting ar
 Yes.
 
 [02:32:10] Richard C. Hoagland:  
-In Tom's model, as this comet comes flying into the inner solar system at over a hundred miles per second. Think of it, a hundred miles per second. That's
+In Tom's model, as this comet comes flying into the inner solar system at over a hundred miles per second. Think of it, a hundred miles per second.
 
 [02:32:21] Art Bell:  
-Really moving.
+That's really moving.
 
 [02:32:22] Richard C. Hoagland:  
 From here to Washington, from New York, where by the way dawn, you know dawn is coming again, guys. It's moving westward. Dawn has risen here on the East Coast. I can dutifully report live here at whatever time in the morning it is. In 4 seconds, this comet could have flown from here to Washington, 400 miles.
@@ -3053,13 +3092,19 @@ I was interested in knowing if I could contact. We downloaded some photographs s
 That's probably because our staff was overstressed with the press conference and all the stuff that was hitting the fan afterwards. Okay. But we've had people, then literally volunteers, mailing and faxing and writing to their heart's content. So you will probably get a response this week.
 
 [03:05:40] Caller 12 (Steve):  
-Super. Second of all, I have a book here by Sherrington. It's called Exploring the Moon Through Binoculars and Small Telescopes. Right. On page 46, there's a picture of the crater Gassendi and the half crater Letronne.
+Super. Second of all, I have a book here by Sherrington. It's called Exploring the Moon Through Binoculars and Small Telescopes.
+
+[03:05:48] Richard C. Hoagland:  
+Right.
+
+[03:05:49] Caller 12 (Steve):  
+On page 46, there's a picture of the crater Gassendi and the half crater Letronne.
 
 [03:05:55] Richard C. Hoagland:  
-Yeah. In
+Yeah.
 
 [03:05:56] Caller 12 (Steve):  
-The late afternoon light, and I put an overhead transparency over it, just sort of curiosity. It looks to me like in the middle of that there's a equilateral type, triangular type rays in the middle of the crater, and on the edges of the crater there are three. I can't really know how to explain to me. It's a little curves in the crater rim.
+In the late afternoon light, and I put an overhead transparency over it, just sort of curiosity. It looks to me like in the middle of that there's a equilateral type, triangular type rays in the middle of the crater, and on the edges of the crater there are three- I can't really know how to explain 'em except little curves in the crater rim that-
 
 [03:06:21] Richard C. Hoagland:  
 Well, those I think correspond to that wondrous dome we see in the Zond 3 photograph, where it's on the limb.

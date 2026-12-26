@@ -5629,10 +5629,10 @@ I hear that. I mean, here you are on. I mean, you did sign that, right?
 Yeah, I did.
 
 [03:34:39] Art Bell:  
-Okay. Well, you're
+Okay. Well, you're on about five hun-
 
 [03:34:39] Caller 103 (John):  
-On about five under duress.
+But I also put under it, under duress.
 
 [03:34:42] Art Bell:  
 Under duress?

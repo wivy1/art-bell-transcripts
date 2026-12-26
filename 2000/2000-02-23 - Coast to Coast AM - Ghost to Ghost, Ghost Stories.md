@@ -322,10 +322,10 @@ Mm-hmm.
 I mean, I'd have a heart attack. I would have a heart attack. I'm sure I would.
 
 [00:35:37] Caller 2 (Mary Ann):  
-I've been having things happen to me. My sister and I both have had things happen to us like that since we were children. Someone's going to die in
+I've been having things happen to me. My sister and I both have had things happen to us like that since we were children. If someone's going to die in the family-
 
 [00:35:44] Art Bell:  
-The. So you're telling me then this is something you can actually get used to?
+So you're, you're telling me then this is something you can actually get used to?
 
 [00:35:49] Caller 2 (Mary Ann):  
 Yes. Yes. You know, I'll tell you when my, which I believe is my mother in the house. When I leave the house, I tell her to watch over it while I'm gone, and I feel that she's still in the house because after she passed away, I did see her in the house.
@@ -978,13 +978,16 @@ It's still going on.
 It's still going on.
 
 [01:04:49] Caller 7 (Ken):  
-Yes, is she's fifteen now, and every now and then she'll tell me, "Oh, I talked to grandma today." It's a
+Yes, is she's fifteen now, and every now and then she'll tell me, "Oh, I talked to grandma today."
 
 [01:05:00] Art Bell:  
-Matter of factly.
+It's matter-of-factly.
 
 [01:05:01] Caller 7 (Ken):  
 Yes, I mean it's like okay, I talked to my mom, but she says I talked to my grandma.
+
+[01:05:07] Art Bell:  
+Grandma.
 
 [01:05:08] Art Bell:  
 Have you? How do you treat this? I mean, when you know, I mean, how do you respond?
@@ -1161,7 +1164,19 @@ It was only should only been about a 30-minute drive, or an hour and a half into
 She said what?
 
 [01:12:14] Caller 1 (Dean):  
-She said that she had used to live up in this little town called Denton, Denton, Texas. Yes. And she said that if we got to Denton, she could lead me back to Grapevine. So I thought, okay, Craig, I have no clue. I've been living in Texas for two years. I just moved from Alaska, so you can tell that you know from the little town of Anchorage to this was just an experience. Yep. And so anyway, we get to this Denton, Texas, and she's like, "Oh, yeah." She's told me about her family and how everything is going, and I'm starting to feel, you know, starting to feel comfortable about this now. She goes, "Okay, we need to go over this apartment complex." We pull over to this apartment complex and stop.
+She said that she had used to live up in this little town called Denton.
+
+[01:12:17] Art Bell:  
+Denton, Texas. Yes.
+
+[01:12:18] Caller 1 (Dean):  
+And she said that if we got to Denton, she could lead me back to Grapevine. So I thought, okay, great, 'cause I have no clue. I've been living in Texas for two weeks. I just moved from Alaska, so you can tell that you know from the little town of Anchorage to this was just an experience.
+
+[01:12:29] Art Bell:  
+Yep.
+
+[01:12:30] Caller 1 (Dean):  
+And so anyway, we get to this Denton, Texas, and she's like, "Oh, yeah." She's told me about her family and how everything is going, and I'm starting to feel, you know, starting to feel comfortable about this now. She goes, "Okay, we need to go over this apartment complex." We pull over to this apartment complex and stop.
 
 [01:12:43] Art Bell:  
 And everything okay?
@@ -1173,27 +1188,55 @@ Everything's fine. She goes, "Well, let's get out." And I'm thinking, "Well, may
 You're in a graveyard.
 
 [01:12:54] Caller 1 (Dean):  
-I'm in a graveyard in Denton, Texas. In Denton, Texas. And the first thing I notice is with clarity. With clarity. Yes, and the very very still night, Texas still night, the kind of night where there's no wind, no nothing, just still. Blood still. Exactly. The silence has a sound. And anyway, as we walk into the graveyard, and I notice on the entrance there's two big, kind of like stone little entrances to the gate. One of them is completely knocked over. And we're talking a pretty good stone gate here, so you're thinking some force took this over. And just out of curiosity, I said, "I wonder what happened there." She goes, "Well, actually, my truck hit that." And I went, "My truck hit it." That's what she said.
+I'm in a graveyard.
 
-Course, I would. Excuse me. She went, yes. In fact, it was probably two years ago that we were on a wild joyride one night, and literally we came across the hill and bam, rammed into him. So I'm kind of looking at this thing, going, well, I can maybe see, you know, like a wild Texas night with a couple, you know, tall boys, maybe them hitting a graveyard. You know, they've always heard the adage about people going into graveyards and doing the
+[01:12:55] Art Bell:  
+In Denton, Texas.
+
+[01:12:56] Caller 1 (Dean):  
+In Denton, Texas. And the first thing I notice is-
+
+[01:12:58] Art Bell:  
+With clarity.
+
+[01:12:59] Caller 1 (Dean):  
+With clarity. Yes, and the very very still night, Texas still night, the kind of night where there's no wind, no nothing, just still.
+
+[01:13:06] Art Bell:  
+Blood still, they call it.
+
+[01:13:07] Caller 1 (Dean):  
+Exactly. The silence has a sound. And anyway, as we walk into the graveyard, and I notice on the entrance there's two big, kind of like stone little entrances to the gate. One of them is completely knocked over. And we're talking a pretty good stone gate here, so you're thinking some force took this over. And just out of curiosity, I said, "I wonder what happened there." She goes, "Well, actually, my truck hit that." And I went-
+
+[01:13:28] Art Bell:  
+My, my truck hit it?
+
+[01:13:29] Caller 1 (Dean):  
+That's what she said. And of course I went, "Excuse me?" She went, yes. In fact, it was probably two years ago that we were on a wild joyride one night, and literally we came across the hill and bam, rammed into him. So I'm kind of looking at this thing, going, well, I can maybe see, you know, like a wild Texas night with a couple, you know, tall boys, maybe them hitting a graveyard. You know, they've always heard the adage about people going into graveyards and doing the thing.
 
 [01:13:50] Art Bell:  
-Thing. Yeah.
+Yeah.
 
 [01:13:50] Caller 1 (Dean):  
-So at this point, I'm like, okay, you know, but I'm still kind of feeling the effects from the vodka. So obviously, the clarity in me hasn't come come to. Well,
+So at this point, I'm like, okay, you know, but I'm still kind of feeling the effects from the vodka. So obviously, the clarity in me hasn't come come to.
 
 [01:13:56] Art Bell:  
-You're probably thinking you're going to be doing your thing in the graveyard here in a
+Well, you're probably thinking you're going to be doing your thing in the graveyard here in a minute.
 
 [01:13:59] Caller 1 (Dean):  
-Minute. Yeah, but also at that point too,
+Yeah, but also I'm at that point too, where I'm-
 
 [01:14:01] Art Bell:  
 Wishing and hoping maybe.
 
 [01:14:02] Caller 1 (Dean):  
-Yeah, but also that twenty, that kind of thing where you're going, I kind of want to, but kind of don't want to because the ambiance plays a big part in it, and that truly wasn't the ambiance of Lincoln Corner. And anyways, we start walking to the graveyard, and she's like, "Well, let me show you a couple mausoleums," and she goes, "In fact, says my family's names here. Oh, they're kind of interested in that. So we walk over there, and as I'm kind of like standing around, I'm starting to get that chilling feeling that wait a minute we really, you know, I've lost the mood now, and I kind of want to leave. Yeah, I hear that. I look up and I'm looking up in the sky, and I'm just thinking, God, what a beautiful full moon. I've always been attracted to full moons, and suddenly I see, and this is no lie, Mister Bell, I see seven white, literally white birds, doves, almost connected to each other by the wing, and they're just floating, literally flying. And at this point, I'm totally dead sober because I've now just realized that hey, I'm in a graveyard. I had, I don't want to be here.
+Yeah, but also that twenty, that kind of thing where you're going, I kind of want to, but kind of don't want to because the ambiance plays a big part in it, and that truly wasn't the ambiance I was looking for. And anyways, we start walking to the graveyard, and she's like, "Well, let me show you a couple mausoleums," and she goes, "In fact, my family's name's here." Oh, they're kind of interested in that. So we walk over there, and as I'm kind of like standing around, I'm starting to get that chilling feeling that wait a minute we really, you know, I've lost the mood now, and I kind of want to leave.
+
+[01:14:25] Art Bell:  
+Yeah, I hear that.
+
+[01:14:26] Caller 1 (Dean):  
+I look up and I'm looking up in the sky, and I'm just thinking, God, what a beautiful full moon. I've always been attracted to full moons, and suddenly I see, and this is no lie, Mister Bell, I see seven white, literally white birds, doves, almost connected to each other by the wing, and they're just floating, literally flying. And at this point, I'm totally dead sober because I've now just realized that hey, I'm in a graveyard. I had, I don't want to be here.
 
 [01:14:48] Art Bell:  
 All of the alcohol just fell out of your system.
@@ -1301,13 +1344,25 @@ No one is around. It's one of those real clear nights, warm summer night, happen
 Right.
 
 [01:19:43] Caller 10:  
-Anyway, we're going along, no one around us. Oh, about eleven forty-five at night, if I remember right. This
+Anyway, we're going along, no one around us. Oh, about eleven forty-five at night, if I remember right.
 
 [01:19:48] Art Bell:  
-Is walking or driving.
+This is walking or driving?
 
 [01:19:50] Caller 10:  
-We're driving. Driving. Going about 65 miles an hour. Right. We're in the right-hand lane, and the left-hand lane appears out of nowhere, out of its own mist.
+We're driving.
+
+[01:19:51] Art Bell:  
+Driving.
+
+[01:19:52] Caller 10:  
+Going about 65 miles an hour.
+
+[01:19:53] Art Bell:  
+Right.
+
+[01:19:54] Caller 10:  
+We're in the right-hand lane, and the left-hand lane appears out of nowhere, out of its own mist.
 
 A green figure about 7 feet tall, and you know what it had on? A cape.
 
@@ -1901,13 +1956,13 @@ Sure.
 Go when you get a chance and look at the photograph on my website and compare it to what you just described. Will you please?
 
 [01:44:12] Caller 15:  
-The one of
+The one of the-
 
 [01:44:13] Art Bell:  
-The Democrats debate. It
+The Democrats debate.
 
 [01:44:16] Caller 15:  
-Looked pretty similar.
+It looked pretty similar, actually.
 
 [01:44:17] Art Bell:  
 Oh, you see, you've already seen that.
@@ -2171,19 +2226,31 @@ He never woke up. Never woke up.
 Never woke up.
 
 [01:56:39] Caller 18:  
-Never woke up. Their microwave doesn't work. Their her CD player would start spinning by itself, and all the
+Never woke up. Their microwave doesn't work. Their her CD player would start spinning by itself, and-
 
 [01:56:46] Art Bell:  
-Usual. I'd be out of there so fast. I'd be out of there so fast.
+I'd be out of there-
+
+[01:56:46] Caller 18:  
+All the, all the usual-
+
+[01:56:47] Art Bell:  
+Man, I'd be out of there so fast. I'd be out of there so fast.
 
 [01:56:50] Caller 18:  
-Oh, she could. They couldn't move. That was the thing. So we brought over like cold, like water and stuff like that. Nothing worked. We finally said, "Dude, they're together. Get your own woman. Finally, she said it. Sorry, you're dead. I'm alive. It'd never work out, and
+Oh, she could. They couldn't move. That was the thing. So we brought over like cold, like water and stuff like that. Nothing worked. We finally said, "Dude, they're together. Get your own woman."
+
+[01:57:02] Art Bell:  
+Huh.
+
+[01:57:03] Caller 18:  
+Finally, she said it. "Sorry, you're dead. I'm alive. It'd never work out," and-
 
 [01:57:07] Art Bell:  
-It'd never work out. It'd
+It'd never work out.
 
 [01:57:08] Caller 18:  
-Never work out, and yep, and left.
+It'd never work out, and he up and left.
 
 [01:57:10] Art Bell:  
 I appreciate the story, sir.
@@ -2300,16 +2367,16 @@ There. And
 And there was nothing to be afraid of. It was
 
 [02:00:30] Art Bell:  
-Well. Who was it? Why were they? Well,
+Well, who was it and why were they there?
 
 [02:00:32] Caller 19:  
-I don't
+Well, I don't want to-
 
 [02:00:32] Art Bell:  
-Want to oh
+Oh.
 
 [02:00:33] Caller 19:  
-Get into all that. But what happened? What confirmed it was there was a neighbor down the street, and I said, "Do you? Did anyone ever live in this neighborhood?" I had to be careful. I couldn't say, "Look, I communicated with a ghost." They'd lock me up, and so I said, "Was there ever anyone in this neighborhood?" And I described this person, and she said, "Oh yes, that person lived in this house," and told me exactly what that person told me happened to them.
+Get into all that. But what happened- what confirmed it was there was a neighbor down the street, and I said, "Do you? Did anyone ever live in this neighborhood?" I had to be careful. I couldn't say, "Look, I communicated with a ghost." They'd lock me up, and so I said, "Was there ever anyone in this neighborhood?" And I described this person, and she said, "Oh yes, that person lived in this house," and told me exactly what that person told me happened to them.
 
 [02:01:04] Art Bell:  
 All right. Well, see, okay, for you, for that lady, sure, not scared. That wouldn't work for me. If it was confirmed for me that I was communicating in whatever manner with somebody who had passed away, I would not take it lightly. Listen, there's something that I've got to get on the air here before we're done. At the beginning of the program, I told you that we would take or accept ghost photographs from many of you in the audience. Which, by the way, we are. If you have a really good ghost photograph, send it to `webmaster@artbell.com`, and we have been receiving them during the course of the program. However, Keith has been really, really busy, so we are, and of course, the website has been swamped. So he has not had an opportunity to get them up until now. However, as I speak to you, the photographs sent in by many of you out there are going to begin appearing on the website, and I'm sure by later today, there will be a whole parcel of them up there for you to judge. However, again, I say to you, if you want to see one of the freakiest things you've ever seen, you've got to get to my website and see the photograph of the Democrats' debate. Gore and Bradley, clearly between the two of them, and you can ascribe it to stars and stripes and shadows and lights and whatever all else you want to ascribe it to. It's not the image of somebody's Photoshop. It may simply be an accident of all of the above. But I'll be damned if there is not a really, really evil-looking face between the two of them. You may consider it a Rorschach test, if you wish. You may consider it a sign, if you wish. You may consider it whatever you want. You, you, however, cannot look at that and say it is nothing, for it is something. One of the more interesting things to happen in years, a very contemporary thing, which I thought went along very well with this morning's program, which has been an absolute classic. terms of ghost programs. Definitely been one of the best. Listen, we are woefully out of time. East of the Rockies, you're on the air. We've got just about no time left. Are you there?

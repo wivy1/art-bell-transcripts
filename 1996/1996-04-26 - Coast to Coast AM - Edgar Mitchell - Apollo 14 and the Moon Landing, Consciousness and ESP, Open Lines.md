@@ -663,10 +663,16 @@ Hi. I've got some insights about this six-year-old.
 All right.
 
 [00:50:33] Caller 14 (Janine):  
-Yeah, I was flipping through the channels on my day off and looking at some of the morning time cartoons that are on, and it always seems to be the good guys and the bad guys and the one that comes and saves the day, and and I was just really appalled at you know it's okay to you know to kill you know there's all I
+Yeah, I was flipping through the channels on my day off and looking at some of the morning time cartoons that are on, and it always seems to be the good guys and the bad guys and the one that comes and saves the day, and-
+
+[00:50:48] Art Bell:  
+Yes.
+
+[00:50:48] Caller 14 (Janine):  
+And I was just really appalled at, you know, it's okay to, you know, to kill. You know, there's always-
 
 [00:50:55] Art Bell:  
-Don't Janine I don't think it was TV. How old are you?
+I don't- Janine, I don't think it was TV. How old are you, hon?
 
 [00:50:59] Caller 14 (Janine):  
 Me, I'm 33.
@@ -1225,10 +1231,10 @@ Thank you, thank you. Also, that the oh yeah, the unsolved mysteries had the Chu
 That's right. What did you think?
 
 [01:19:40] Caller 24:  
-Well, actually, I'm not. I wouldn't be surprised. You know, with the with all the footage I've seen, I'm going on 40 years old here, and with all the footage I've seen and this and that with the Yeti, the Sasquatch, the I have the Pleistocene sort theory of the Loch Ness, the giant squids, etc. I have no problem with that. We've got things far beyond to be concerned about that. But the new movie coming out. Matter of fact, you mentioned someone asked you a while back your favorite science fiction movies. I'm sure you have seen the The Day the Earth Stood Still, 1951. Long
+Well, actually, I'm not. I wouldn't be surprised. You know, with the with all the footage I've seen, I'm going on 40 years old here, and with all the footage I've seen and this and that with the Yeti, the Sasquatch, the I have the Pleistocene sort theory of the Loch Ness, the giant squids, etc. I have no problem with that. We've got things far beyond to be concerned about that. But the new movie coming out. Matter of fact, you mentioned someone asked you a while back your favorite science fiction movies. I'm sure you have seen the The Day the Earth Stood Still, 1951.
 
 [01:20:18] Art Bell:  
-Ago.
+Long ago.
 
 [01:20:19] Caller 24:  
 Yes.

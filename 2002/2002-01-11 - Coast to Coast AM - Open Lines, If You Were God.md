@@ -588,16 +588,28 @@ Well, that's a pretty small thing. Why? Why would you have?
 That's from the movie with George Burns and John Denver, Oh, God! They asked him if he would
 
 [00:37:44] Art Bell:  
-Make the seeds smaller.
+Make the seeds-
 
 [00:37:45] Caller 11:  
+Yeah.
+
+[00:37:45] Art Bell:  
+Smaller?
+
+[00:37:46] Caller 11:  
 Yeah, you said he may have made the seeds smaller.
 
 [00:37:48] Art Bell:  
-Well, then this isn't original then. You had to steal this from a movie.
+Well, then that's- this isn't original then.
+
+[00:37:49] Caller 11:  
+So it's just kind of-
+
+[00:37:49] Art Bell:  
+You had to, you had to, you had to steal this from a movie.
 
 [00:37:52] Caller 11:  
-Small joke.
+Kind of a small joke.
 
 [00:37:53] Art Bell:  
 Yeah, I see. Is there anything you really would do, sir?
@@ -846,10 +858,10 @@ That's right.
 That I would create as a plague for those that are unrepentant and the cities that don't seem to want to keep my commandments. I would create a plague of giant spiders.
 
 [00:51:20] Art Bell:  
-Oh, that's a
+Oh, God, I hate spiders.
 
 [00:51:23] Caller 16 (Abe):  
-Huge. I hate them too. So I think it would be the perfect thing to just creep somebody out so much that, you know, about the size of a pit bull.
+I hate them too. And so I think it would be the perfect thing to just creep somebody out so much that, you know, about the size of a pit bull.
 
 [00:51:29] Art Bell:  
 Spiders the size of a pit bull, and they would descend on an entire city that had misbehaved.

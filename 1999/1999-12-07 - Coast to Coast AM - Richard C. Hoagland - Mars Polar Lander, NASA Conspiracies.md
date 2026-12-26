@@ -460,16 +460,34 @@ Of biblical scholars and theologians and all that.
 Yes, oh,
 
 [00:42:44] Richard C. Hoagland:  
-Vividly, yes, it, but where the pedal meets the you know the metal, or where the rubber meets the road, we had a bizarre thing happen. Instead of using the occasion to open the door and go to the hill and get a lot of money to go and do neat stuff, Dan Goldin and others simply said, "Oh, but this doesn't mean there's life there now, or there ever was anything more interesting, or it evolved into anything. It's just a little bunch of guys in a rock, and maybe we can go and find some fossils. Well, who the hell gets interested in finding fossils, unless you're a paleontologist? And what was really interesting is that JPL, the center that would stand to make the money and would stand to get the missions and the robots to go and look for more fossils, and would obviously be in the queue to send unmanned missions to bring samples back to Earth. They started doing papers and studies and all that, saying that the guys from Johnson were out to lunch and there was no stuff in the rock. There were no little living or or one time living beings fossilized now, and then in fact the whole thing had been a big mistake. Richard, instead of the goal card played, we saw everything being done in an effort to stamp out burning ducks, to stamp out enthusiasm, to stamp out speculation, to stamp out the implications. Basically, it was so counterintuitive that I could only say, well, well, well, because the only thing that rationally explains it is you got an honest group that really believe the mantra, and then you got this dishonest group who are in a position to play their power cards, and they'll do everything to turn off interest in what's out there because they dare not let us know that it's a lot bigger and more interesting than a microbe or a
+Vividly, yes, it, but where the pedal meets the you know the metal, or where the rubber meets the road, we had a bizarre thing happen. Instead of using the occasion to open the door and go to the hill and get a lot of money to go and do neat stuff, Dan Goldin and others simply said, "Oh, but this doesn't mean there's life there now, or there ever was anything more interesting, or it evolved into anything. It's just a little bunch of guys in a rock, and maybe we can go and find some fossils. Well, who the hell gets interested in finding fossils, unless you're a paleontologist? And what was really interesting is that JPL, the center that would stand to make the money and would stand to get the missions and the robots to go and look for more fossils, and would obviously be in the queue to send unmanned missions to bring samples back to Earth. They started doing papers and studies and all that, saying that the guys from Johnson were out to lunch and there was no stuff in the rock. There were no little living or or one time living beings fossilized now, and then in fact the whole thing had been a big mistake. Richard, instead of the goal card played, we saw everything being done in an effort to stamp out burning ducks, to stamp out enthusiasm, to stamp out speculation, to stamp out the implications. Basically, it was so counterintuitive that I could only say, well, well, well, because the only thing that rationally explains it is you got an honest group that really believe the mantra, and then you got this dishonest group who are in a position to play their power cards, and they'll do everything to turn off interest in what's out there because they dare not let us know that it's a lot bigger and more interesting than a microbe in a rock.
 
 [00:44:33] Art Bell:  
-Rock. Well, Richard, if Mars had water, and they all seem to agree, it did. If Mars had an atmosphere at one time, and everybody seems to agree it did. Yep, and all the rest of that, and Mars had microbial life at least, then is there not a pretty decent chance that over billions of years, Mars had intelligent life. I mean, is that such a far reach?
+Well, Richard, if Mars had water, and they all seem to agree it did.
+
+[00:44:39] Richard C. Hoagland:  
+No, it had tons of water.
+
+[00:44:40] Art Bell:  
+If Mars had an atmosphere-
+
+[00:44:43] Richard C. Hoagland:  
+It did.
+
+[00:44:44] Art Bell:  
+At one time, and everybody seems to agree it did.
+
+[00:44:45] Richard C. Hoagland:  
+Yep.
+
+[00:44:46] Art Bell:  
+And all the rest of that, and Mars had microbial life at least, then is there not a pretty decent chance that over billions of years, Mars had intelligent life. I mean, is that such a far reach?
 
 [00:45:03] Richard C. Hoagland:  
-No, it's not, and that's why I. You remember how I said that the Irish guy never got asked to ask another question. Yeah.
+No, it's not, and that's why I. You remember how I said that the Irish guy never got asked to ask another question, in terms-
 
 [00:45:09] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [00:45:09] Richard C. Hoagland:  
 Actually, that's not true. I had someone call me in the break and tell me that he did ask a couple more, but they were nothing of the caliber of that first one. I was on Talkback Live, and I went toe to toe with Barons and some of the other NASA guys, and I held up the face on Mars, much to the absolute chagrin and horror of Susan Rook.
@@ -932,13 +950,25 @@ And this is what makes me so apprehensive.
 Well, an environmental clock
 
 [01:27:23] Richard C. Hoagland:  
-As to the nakedness now of two missions being stolen. It means either people are getting really desperate, or they're getting so they just don't give a damn that the clock is now so close on what their plans are and what they have secretly prepared and how they're about to move on them. They've only got to
+As to the nakedness now of two missions being stolen. It means either people are getting really desperate, or they're getting so they just don't give a damn that the clock is now so close on what their plans are and what they have secretly prepared and how they're about to move on them.
+
+[01:27:41] Art Bell:  
+That they've only got to keep their-
+
+[01:27:41] Richard C. Hoagland:  
+They don't really care if people find out.
 
 [01:27:42] Art Bell:  
-Keep they've only got to keep the dike plugged up for a little while longer.
+They've only got to keep the dike plugged up for a little while longer.
 
 [01:27:45] Richard C. Hoagland:  
-You got it. I mean, I will call to mind that there was a very aggressive Mars probe sent by the Japanese last year. Mars,
+You got it.
+
+[01:27:45] Art Bell:  
+Uh-huh.
+
+[01:27:46] Richard C. Hoagland:  
+I mean, I will call to mind that there was a very aggressive Mars probe sent by the Japanese last year. Mars,
 
 [01:27:54] Art Bell:  
 Yes,
@@ -1067,13 +1097,13 @@ He would resonate with an awful lot of people, and you don't have to believe aga
 I sure am.
 
 [01:38:28] Richard C. Hoagland:  
-Okay, well, more
+Okay, well-
 
 [01:38:31] Art Bell:  
-More firmly than ever. I'm
+More, more firmly than ever, I might add.
 
 [01:38:32] Richard C. Hoagland:  
-Here. It is here. It is. Okay, Harry Browne. He's still the presidential candidate, as far as I know.
+Here it is. Here it is. Okay, Harry Browne. He's still the presidential candidate, as far as I know.
 
 [01:38:39] Richard C. Hoagland:  
 Am I correct?
@@ -1082,7 +1112,13 @@ Am I correct?
 Well, in my eyes, I mean, it's yes.
 
 [01:38:44] Richard C. Hoagland:  
-Okay, and they have their convention sometime next year, next summer, next summer. But Browne is still the standard bearer for the Libertarian Party.
+Okay, and they have their convention sometime next year, next summer.
+
+[01:38:48] Art Bell:  
+Right.
+
+[01:38:48] Richard C. Hoagland:  
+Next summer. But Browne is still the standard bearer for the Libertarian Party.
 
 [01:38:52] Art Bell:  
 Well, I think he's going to be.
@@ -1352,16 +1388,10 @@ Are you going to be posting some of his?
 Oh, absolutely. No, there's a treasure trove on Parsons, on Theodore von Kármán, for whom von Kármán Auditorium is named. The strange occult beliefs, and look, I have nothing against occult beliefs because occult is a whisker away from hyperdimensional in terms of how the physics really operates.
 
 [01:53:46] Caller 2 (Dave):  
-Absolutely, and
-
-[01:53:46] Richard C. Hoagland:  
-If
-
-[01:53:46] Caller 2 (Dave):  
-People,
+Yeah, absolutely, and if people-
 
 [01:53:47] Richard C. Hoagland:  
-Well, we're talking beliefs here, and we're talking whacked out religious idiots who basically think nothing of killing people for death magic in pursuit of their own agendas.
+But we're talking beliefs here, and we're talking whacked out religious idiots who basically think nothing of killing people for death magic in pursuit of their own agendas.
 
 [01:53:57] Caller 2 (Dave):  
 Absolutely, Richard. And if people want to do a search, all they have to do is go to a basically a Yahoo search and do a search of Jack Parsons and punch in the Babylon working, and you'll have the Crowley Parsons JPL connection brought right to you. I know it sounds outlandish, but it's the reality.
@@ -1370,13 +1400,19 @@ Absolutely, Richard. And if people want to do a search, all they have to do is g
 I mean,
 
 [01:54:17] Richard C. Hoagland:  
-There's a
+There's a paper trail.
 
 [01:54:18] Art Bell:  
-Paper trail. Computers and they can go and do it. Thank you very much.
+Well, lots of people have computers and they can go and do it. Thank you very much, caller.
 
 [01:54:20] Richard C. Hoagland:  
-There's a documented paper trail. This is the nexus that we have had to be very careful about approaching until we have the absolute evidence, and we do.
+There's a documented paper trail.
+
+[01:54:21] Art Bell:  
+Richard-
+
+[01:54:21] Richard C. Hoagland:  
+This is the nexus that we have had to be very careful about approaching until we have the absolute evidence, and we do.
 
 [01:54:28] Art Bell:  
 Richard, you mentioned nine ninety, and I want to let the program get by before asking you about flight nine ninety. What do you know?
@@ -1576,6 +1612,9 @@ That's you.
 [02:04:13] Caller 4:  
 Hey, Art, how's it going?
 
+[02:04:14] Richard C. Hoagland:  
+You're it.
+
 [02:04:14] Art Bell:  
 Good.
 
@@ -1583,22 +1622,49 @@ Good.
 Yeah, I was off the air for a little while there, so I probably missed some key important details here. But I'd like to fill you guys in on some. I mean, I listen to your show, man. I know about the aliens and whatnot, and I think it's kind of a moot point. But they have the Martian lander, the Martians, you know. I mean, we grabbed all theirs. What else are they going to do? Jeez, I mean, come on. That's just you know like about the easiest thing to think of.
 
 [02:04:40] Richard C. Hoagland:  
-Well, wait a minute. Let's let's look at this carefully. If that's true, when would you want to nab spacecraft being sent out from Earth from a young civilization that you want civilization? You want to keep young? We're
+Well, now wait a minute. Let's let's look at this carefully. If that's true-
+
+[02:04:44] Caller 4:  
+Mm-hmm.
+
+[02:04:45] Richard C. Hoagland:  
+When would you want to nab spacecraft being sent out from Earth from a young civilization-
+
+[02:04:51] Caller 4:  
+From a young civilization?
+
+[02:04:51] Richard C. Hoagland:  
+That you want to keep- you want to keep in the dark.
 
 [02:04:53] Caller 4:  
-Talking here,
+Like, how young are we talking here?
 
 [02:04:54] Richard C. Hoagland:  
-Like like
+Huh?
 
 [02:04:55] Caller 4:  
-Like like like newborn.
+Like, like, like, like, like newborn?
 
 [02:04:56] Richard C. Hoagland:  
-Well, in other words, think of us. Forget anything I've ever said, and just assume that the standard model is correct. That the human race has evolved from the caves.
+Well, in other words, think of us. Forget anything I've ever said, and just assume that the standard model is correct.
+
+[02:05:03] Caller 4:  
+Mm-hmm.
+
+[02:05:03] Richard C. Hoagland:  
+That the human race has evolved from the caves.
+
+[02:05:05] Caller 4:  
+Oh, yeah.
 
 [02:05:05] Richard C. Hoagland:  
-We finally developed spaceships, and we're exploring our own backyard for the first time. Right. So we started sending out probes thirty some years ago. The first Mars mission, successful mission, was 1965. That's right.
+We finally developed spaceships, and we're exploring our own backyard for the first time. Right. So we started sending out probes thirty some years ago. The first Mars mission, successful mission, was 1965.
+
+[02:05:18] Art Bell:  
+That's right.
+
+[02:05:19] Richard C. Hoagland:  
+Okay?
 
 [02:05:19] Art Bell:  
 Right.
