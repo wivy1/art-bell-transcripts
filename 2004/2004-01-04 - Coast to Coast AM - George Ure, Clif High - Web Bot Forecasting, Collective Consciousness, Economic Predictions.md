@@ -743,19 +743,31 @@ A long time ago.
 Yeah. This is Joe from the Mean Streets of East Los Angeles.
 
 [00:37:13] Art Bell:  
-Yeah. KFI. Yes, Joe.
+Yeah.
+
+[00:37:14] Caller 10 (Joe):  
+Califor-
+
+[00:37:14] Art Bell:  
+Oh.
+
+[00:37:14] Caller 10 (Joe):  
+KFI.
+
+[00:37:15] Art Bell:  
+Yes, Joe.
 
 [00:37:16] Caller 10 (Joe):  
-Anyhow, the reason I want to talk about a certain string of events that happened on your show and the other show, it happened with Lord Maitreya. It seems like you had an exorcist who came after? Do you remember? Father Malachi would mention that the Antichrist would present himself in his exorcisms.
+Anyhow, I want to talk about a certain string of events that happened on your show and the other show, it happened with Lord Maitreya. It seems like you had an exorcist who came after- Do you remember Father Malachi would mention that the Antichrist would present himself in his exorcisms?
 
 [00:37:38] Art Bell:  
 Yes.
 
 [00:37:39] Caller 10 (Joe):  
-And then the following exorcist would state that he identified something called Lord Maitreya would actually
+And then the following exorcist would state that he identified something called Lord Maitreya would actually-
 
 [00:37:46] Art Bell:  
-That's right
+That's right.
 
 [00:37:46] Caller 10 (Joe):  
 Manifest himself in the exorcism.
@@ -1085,16 +1097,19 @@ Correct.
 How did you begin to discern that that it meant, or what it meant, or what it might mean, or even beginning to decipher?
 
 [00:59:29] Clif High:  
-That started really in '97 when I started thinking about this sort of thing in general. Eventually, got to the point where I wrote the software, and then I had one of those "my isn't that odd" moments when I started getting back data and stuff that I hadn't really anticipated. And then, just being curious, I started digging into it. It was only after reading some of the stuff that George had up about a subject called the Debtberg that I realized that what my
+That started really in '97 when I started thinking about this sort of thing in general. Eventually, got to the point where I wrote the software, and then I had one of those "my isn't that odd" moments when I started getting back data and stuff that I hadn't really anticipated. And then, just being curious, I started digging into it. It was only after reading some of the stuff that George had up about a subject called the Debtberg that I realized that what my-
 
 [00:59:56] Art Bell:  
-The Debtberg
+The debt-bird?
 
 [00:59:58] Clif High:  
-Berg as an
+Berg, as in iceberg.
+
+[00:59:59] George Ure:  
+Berg. Like iceberg.
 
 [01:00:00] Art Bell:  
-Oh, Berg, the debt Berg. Yes.
+Oh, berg, the Debtberg. Yes.
 
 [01:00:03] George Ure:  
 Yeah. In long wave economics, this is kind of a weird one. I'm sure to listen to tonight. In long wave economics, you can look at accumulated debt over a long wave period.
@@ -2348,19 +2363,19 @@ And in fact, we have run some done some special runs for people where I was wher
 Well, and you could have done even better. While you're right about buying gold, that's a sort of around the corner, very conservative way to bet into what your machine's telling you. A more direct way would be to simply get in the currency markets and put lots of money on the falling dollar, and then you get it.
 
 [02:39:16] Clif High:  
-And that's correct. And this is a discussion that George and I have had repeatedly over the last year and a half or so, because I have this rather stubborn streak in me. My dad, coming from I can
+And that's correct. And this is a discussion that George and I have had repeatedly over the last year and a half or so, because I have this rather stubborn streak in me. My dad, coming from Missouri-
 
 [02:39:25] Art Bell:  
-Hear it. Yes,
+I can hear it. Yes.
 
 [02:39:26] Clif High:  
-And I have this attitude that one must create value. It is not merely a matter of shoveling digits back and forth. If you do that, you don't necessarily create value for any for the universe as a whole. And so I don't find those things to be particularly. I find
+And I have this attitude that one must create value. It is not merely a matter of shoveling digits back and forth. If you do that, you don't necessarily create value for any- for the universe as a whole. And so I don't find those things to be particularly- I find-
 
 [02:39:42] Art Bell:  
-Boy, I bet that two of you have had some roundhouse talks. Oh,
+Boy, I bet the two of you have had some roundhouse talks, haven't you?
 
 [02:39:46] George Ure:  
-You have no idea. Clif is a vegetarian, and until recently, I ate a lot of beef.
+Oh, you have no idea. Clif is a vegetarian, and until recently, I ate a lot of beef.
 
 [02:39:53] Art Bell:  
 Oh my God!

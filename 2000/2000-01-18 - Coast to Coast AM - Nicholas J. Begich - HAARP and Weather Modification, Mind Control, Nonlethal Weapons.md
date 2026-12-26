@@ -511,25 +511,31 @@ Well, you and I both know that what they're what they've said about HAARP is tha
 Well, they did actually. When you look at the documents that we amassed for our first work, it was compelling. Everything from ground penetrating tomography, over the horizon radar, each of these various applications, including transmission of energy from one place to another, a number of applications actually showed up in an early 1990 HAARP document that we quoted extensively from in our first book. But since the publication of that work, we've really continued to pursue the story, at least in conjunction with a lot of other things. But in that context, we found one document that was quite interesting. In fact, it's called "Weather as a Force Multiplier: Owning the Weather in 2025." And with context to that, one of the things that they talk about is ionospheric modification, and they talk about it in the context of a system called AIM, which is an artificial ionospheric mirror. This is just another way of sending electromagnetic energy into the ionosphere. And one of these is situated at the University of Alaska Fairbanks. That's being used in conjunction with this program. But one of the people that did some of the work on this is a guy named Paul A. Kossey, who's attached to the HAARP project and also was a consultant to NATO France on ionosphere modification for weapons applications.
 
 [00:48:09] Art Bell:  
-May I ask one question? Why Why do you think they're putting these in Alaska? What What is the advantage to Alaska?
+May I ask one question?
+
+[00:48:12] Nicholas J. Begich:  
+Sure.
+
+[00:48:12] Art Bell:  
+Why do you think they're putting these in Alaska? What is the advantage to Alaska?
 
 [00:48:16] Nicholas J. Begich:  
-There's several actually. When you look at first of all, if you look at Alaska in terms of this particular technology, you need large amounts of raw energy, and the ideal source of energy is natural gas. Natural gas in Alaska. The company that began the HAARP project actually was an oil and gas company, ARCO, and ARCO has had at that time about 4 trillion cubic feet of natural gas that they were looking for a market for. So
+There's several actually. When you look at first of all, if you look at Alaska in terms of this particular technology, you need large amounts of raw energy, and the ideal source of energy is natural gas. Natural gas in Alaska. The company that began the HAARP project actually was an oil and gas company, ARCO, and ARCO has had at that time about 4 trillion cubic feet of natural gas that they were looking for a market for. And what-
 
 [00:48:45] Art Bell:  
-Large amounts of cheap and plentiful energy.
+So large amounts of cheap and plentiful energy.
 
 [00:48:48] Nicholas J. Begich:  
 That's number one because that can convert through what are called magnetohydrodynamic generators, which are relatively compact and generate tremendous energy potentials and are very, very portable. So that would be the ideal energy source. Coupling that with the location. What when you look at the planet, if you if you remember from most people remember from school the bar magnet experiment where you threw little filings of metal, and in the form of it was, you had this sort of arc that went from the south pole to the north pole, and this is the same model that the Earth has. In other words, you have the natural magnetic field lines that start at the south pole and run to the north pole, and where you get closest to the poles is the best place to intersect these energy lines. And for certain applications of the HAARP technology, you need to utilize those magnetic lines of force. So the closer you are, the less energy it takes to push energy in. So less distance you have to cover. So Alaska
 
 [00:49:47] Art Bell:  
-Gotcha
+Gotcha. Gotcha.
 
 [00:49:47] Nicholas J. Begich:  
-Has all of those attributes. Plus, as a strategic location, today we heard the story on the the interceptor test on the
+Has all of those attributes. Plus, as a strategic location, today we heard the story on the interceptor test on the-
 
 [00:49:57] Art Bell:  
-That failed
+That failed.
 
 [00:49:58] Nicholas J. Begich:  
 And it failed. But what we had said five years ago, when we first started, was that HAARP technology would be used in conjunction with an intercontinental ballistic missile defense system, even though there was a treaty in place that would forbid it. And our position was that HAARP was being used to begin the advances in that technology, so it eventually could be deployed. Now, what most people don't know is, is in the interim years, what has happened is the federal government has funded Star Wars again. This time, primarily as a ground-based system.

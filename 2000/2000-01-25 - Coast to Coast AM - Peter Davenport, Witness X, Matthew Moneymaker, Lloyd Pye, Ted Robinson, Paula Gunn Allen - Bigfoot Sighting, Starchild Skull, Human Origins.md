@@ -1052,28 +1052,40 @@ Yes. Who do you go to?
 I took it to a number of anthropologists in different aspects of cranial physiology, asking them what what kind of deformity would look like this, and what at first they would tell me, "Oh, well, it's hydrocephaly with cradle boarding, or it's trisomy eighteen with cradle boarding, or it's Apert's with cradle boarding."
 
 [01:12:43] Art Bell:  
-I don't know. I don't know what all that is.
+I don't know what all-
+
+[01:12:44] Lloyd Pye:  
+Crouzon.
+
+[01:12:44] Art Bell:  
+I don't know what all that is.
 
 [01:12:45] Lloyd Pye:  
-I know it's these are all genetic disorders, and I wasn't hearing the same thing from anybody, but I was hearing great assurance from everybody that their opinion was correct. And so for the first few weeks until I could get, I was out on a road trip at that time that I got it. So until I got back to New Orleans, I was my belief that it was unusual had been pretty battered. They were all telling me now there's nothing unusual about this. We see these all the time. Until I went into medical libraries myself and began to look it up for myself, and I found out it wasn't true. They were not telling me the truth. Either they were misleading me, or they were remembering wrong, or whatever was the case. There was nothing like that in the books that I could find anywhere, having to do with deformity, and there are certain rules of deformity, and this thing broke all the rules. So it didn't strike me anymore that they really knew what they were talking about. That I had something here that was indeed highly unusual and had never been seen before in terms of a standard genetic type of deformity. It really didn't have a name. So that had that there are two kinds of deformities. There's genetic and there's congenital. A congenital deformity is a one-time sperm-egg misconnect. Something goes wrong. Some kind of tragic developmental mistake. And in those cases, they almost never survive when they're extensive. You can survive one thing going wrong with your head, possibly two things, three things, you're pretty much out of the money. This thing, all every area of it, all eight major areas, all parts of it, nothing is the same as it would be on a human. So, and yet it lived. It shouldn't have lived. It shouldn't have been kept around in those kinds of societies that long ago when something came out really badly misformed or misshapen. There was no stigma. If
+I know. It's- these are all genetic disorders, and I wasn't hearing the same thing from anybody, but I was hearing great assurance from everybody that their opinion was correct. And so for the first few weeks until I could get, I was out on a road trip at that time that I got it. So until I got back to New Orleans, I was my belief that it was unusual had been pretty battered. They were all telling me now there's nothing unusual about this. We see these all the time. Until I went into medical libraries myself and began to look it up for myself, and I found out it wasn't true. They were not telling me the truth. Either they were misleading me, or they were remembering wrong, or whatever was the case. There was nothing like that in the books that I could find anywhere, having to do with deformity, and there are certain rules of deformity, and this thing broke all the rules. So it didn't strike me anymore that they really knew what they were talking about. That I had something here that was indeed highly unusual and had never been seen before in terms of a standard genetic type of deformity. It really didn't have a name. So that had that there are two kinds of deformities. There's genetic and there's congenital. A congenital deformity is a one-time sperm-egg misconnect. Something goes wrong. Some kind of tragic developmental mistake. And in those cases, they almost never survive when they're extensive. You can survive one thing going wrong with your head, possibly two things, three things, you're pretty much out of the money. This thing, all every area of it, all eight major areas, all parts of it, nothing is the same as it would be on a human. So, and yet it lived. It shouldn't have lived. It shouldn't have been kept around in those kinds of societies that long ago when something came out really badly misformed or misshapen. There was no stigma attached.
 
 [01:14:44] Art Bell:  
-You were to relate this thing to human ages, was there a way that the experts could tell you what the probable age of this? Ah,
+If you were to relate this thing to human ages, was there a way that the experts could tell you what the probable age of this, ah-
 
 [01:14:55] Lloyd Pye:  
-Yes, we we figure
+Yes, we-
 
 [01:14:56] Art Bell:  
-Would be
+Creature would be?
 
 [01:14:56] Lloyd Pye:  
-We figured it at about five years old to six years old. Five
+We figured it at about five years old to six years old.
 
 [01:14:59] Art Bell:  
-Or
+Five or six.
 
-[01:15:01] Lloyd Pye:  
-The teeth, the baby teeth, and because the suturing of the head was very good and very complete, so we know that it was well past the age of three, and it just had the look of a five-year-old. Although, admittedly, to those that would look at it, the area between the left rear parietal and the left rear occipital bone, this is the left side of the rear of the head, it has something called islands in there. These are various little pieces of bone that fill in when an area grows a little too quickly on one side or the other. Yes, and these were fairly extensive. They are very extensive, and so people would look at that and say, this looks like it's been around for a little longer than perhaps five or six years, but the teeth always held everybody's estimate in the five to six year range. So we're still holding with that Starchild.
+[01:15:00] Lloyd Pye:  
+Because of the teeth, the baby teeth, and because the suturing of the head was very good and very complete, so we know that it was well past the age of three, and it just had the look of a five-year-old. Although, admittedly, to those that would look at it, the area between the left rear parietal and the left rear occipital bone, this is the left side of the rear of the head, it has something called islands in there. These are various little pieces of bone that fill in when an area grows a little too quickly on one side or the other.
+
+[01:15:37] Art Bell:  
+Yes.
+
+[01:15:37] Lloyd Pye:  
+And these were fairly extensive. They are very extensive, and so people would look at that and say, this looks like it's been around for a little longer than perhaps five or six years, but the teeth always held everybody's estimate in the five to six year range. So we're still holding with that Starchild.
 
 [01:15:56] Art Bell:  
 Okay. Next thing is you would obviously attempt to do some sort of genetic testing,
@@ -1151,31 +1163,37 @@ No, but I mean, if you walk into the front door of the Smithsonian or I don't kn
 I wouldn't put it in the hands of the Smithsonian, Art. I don't think I'd ever see it again. I think it would be disappeared. I wouldn't. I wouldn't trust them with anything, frankly. You know, I hate to say that, but there are so many stories out there about them disappearing artifacts that didn't fit the paradigm. I wouldn't, I wouldn't dare do that. I would, I would really have to go with people that would be more open to doing this thing on a open and above board basis. And I, I don't think they would do that. I really don't.
 
 [01:22:56] Art Bell:  
-What do you imagine? I mean, I'm imagining this human skeleton lying horizontally with the arm only of the whatever it is, Starchild,
+What do you imagine? I mean, I'm imagining this human skeleton lying horizontally with the arm only of the whatever it is, Starchild-
 
 [01:23:08] Lloyd Pye:  
-Right, the hand
+Right, the hand.
 
 [01:23:09] Art Bell:  
-Grabbing the human arm, right, and then the body being beneath that. In what position? horizontal or
+Grabbing the human arm.
+
+[01:23:10] Lloyd Pye:  
+Right.
+
+[01:23:11] Art Bell:  
+And then the body being beneath that. In what position? Horizontal or-
 
 [01:23:16] Lloyd Pye:  
-One? One would be on the side of the other, as I understand it. It looks to us very much like a either a death and a murder and then suicide. It's almost impossible to think of any other way that could have happened. If that's either the mother or a caretaker or something of this child, it dies and then she buries it and kills herself, or she kills it for some reason and then buries it and then kills herself by taking a poison or something like that. Maybe slitting a wrist. There's no way to know, but it's hard to think of any scenario other than those two possibilities.
+One would be on the side of the other, as I understand it. It looks to us very much like a either a death and a murder and then suicide. It's almost impossible to think of any other way that could have happened. If that's either the mother or a caretaker or something of this child, it dies and then she buries it and kills herself, or she kills it for some reason and then buries it and then kills herself by taking a poison or something like that. Maybe slitting a wrist. There's no way to know, but it's hard to think of any scenario other than those two possibilities.
 
 [01:23:53] Art Bell:  
-A mother taking her deformed child's life and then and then her own, maybe
+A mother taking her deformed child's life and then- and then her own, maybe?
 
 [01:23:58] Lloyd Pye:  
-Right. Are a mother taking, you know, the child dying, and for whatever reason she would take her own life.
+Right. Or a mother taking- you know, the child dying, and for whatever reason she would take her own life.
 
 [01:24:06] Art Bell:  
-Follow with it
+Want to follow with it.
 
 [01:24:07] Lloyd Pye:  
-Now, if you know, if in fact, and we're going to talk later to Dr. Paula Gunn Allen about these these star child. I mean, the star being legends. There are a number of legends throughout the Americas of gray alien or alien types gods coming down into primitive areas, and this goes back for hundreds and hundreds of years. These legends coming down, picking isolated rural villages like the one apparently that this one was in, and finding women who were generally childless and impregnating them with these hybrid offspring, allowing them to raise those offspring up to the age of five or six or seven or eight, and then they come back and get them and take them away to wherever they go. If that is true, and if that happened in this case, one could imagine one of two scenarios: the child died under her tutelage, and it's the gods. It's a child of the gods. She is responsible for this enormous thing. They're out picking berries. Some day, the kid eats a mushroom, falls over dead. She says, "Oh my God," you know, and she just takes the child, hides it, buries it, and kills herself for fear that the gods were going to do that to her anyway. Or perhaps she gets the word that they're coming in some way to pick up her child, and for whatever reason, she decides she doesn't want it to go, and she kills it and buries it. Yeah,
+Now, if you know, if in fact, and we're going to talk later to Dr. Paula Gunn Allen about these these star child. I mean, the star being legends. There are a number of legends throughout the Americas of gray alien or alien types gods coming down into primitive areas, and this goes back for hundreds and hundreds of years. These legends coming down, picking isolated rural villages like the one apparently that this one was in, and finding women who were generally childless and impregnating them with these hybrid offspring, allowing them to raise those offspring up to the age of five or six or seven or eight, and then they come back and get them and take them away to wherever they go. If that is true, and if that happened in this case, one could imagine one of two scenarios: the child died under her tutelage, and it's the gods. It's a child of the gods. She is responsible for this enormous thing. They're out picking berries. Some day, the kid eats a mushroom, falls over dead. She says, "Oh my God," you know, and she just takes the child, hides it, buries it, and kills herself for fear that the gods were going to do that to her anyway. Or perhaps she gets the word that they're coming in some way to pick up her child, and for whatever reason, she decides she doesn't want it to go, and she kills it and buries it.
 
 [01:25:27] Art Bell:  
-We're way on a hypothetical ledge here.
+Yeah, we're way on a hypothetical ledge here.
 
 [01:25:28] Lloyd Pye:  
 We're way on a hypothetical ledge.
@@ -2260,25 +2278,43 @@ Aliens?
 Sure.
 
 [02:51:46] Lloyd Pye:  
-That is exactly what I believe and talk about in my book. So yes, that would have been my answer. And also his question presupposed that these hybrids are the result of sexual union, and it's I think very unlikely that that's the case. Even though there are many stories of actual sexual intercourse between aliens and human women, I think in producing the offspring.
+That is exactly what I believe and talk about in my book. So yes, that would have been my answer. And also his question presupposed that these hybrids are the result of sexual union, and it's I think very unlikely that that's the case. Even though there are many stories of actual sexual intercourse between aliens and human women, I think in producing the offspring-
 
 [02:52:10] Art Bell:  
 Now that flies in the face, of course, of what your second guest said, Lloyd.
 
 [02:52:16] Lloyd Pye:  
-That's no. What I'm saying is it could. Though there are many, many reports of that, yes, of sexual union, and some are do indeed produce hybrids, but others could be produced by in vitro by by manipulation by genetic manipulation because many stories about greys many stories about greys and there are other kinds of of aliens understand
+That's- no. What I'm saying is it could. Though there are many, many reports of that, yes, of sexual union, and some are- do indeed produce hybrids, but others could be produced by in vitro, by manipulation, by genetic manipulation, because many stories about greys, many stories about greys, and there are other kinds of aliens, understand?
 
 [02:52:41] Caller 4:  
 Sure.
 
 [02:52:41] Lloyd Pye:  
-But in talking about greys many many stories say that there are no outward genitalia to be seen, whether male or female. Now, if that's the case then they're probably going to have some other kind of reproductive means and so to produce a hybrid with us it would almost I believe almost have to be done in vitro in a lab, where the female egg is taken, it is manipulated in some way, the grey sperm would be inserted and then you would have a hybrid from that and then that would be reinserted exactly like we do in vitro fertilization
+But in talking about greys, many, many stories say that there are no outward genitalia to be seen, whether male or female.
+
+[02:52:49] Art Bell:  
+That's right.
+
+[02:52:49] Lloyd Pye:  
+Now, if that's the case, then they're probably going to have some other kind of reproductive means. And so to produce a hybrid with us, it would almost, I believe, almost have to be done in vitro in a lab, where the female egg is taken, it is manipulated in some way, the grey sperm would be inserted, and then you would have a hybrid from that. And then that would be reinserted exactly like we do-
+
+[02:53:12] Art Bell:  
+All right. All right.
+
+[02:53:12] Lloyd Pye:  
+In vitro fertilization now.
 
 [02:53:13] Art Bell:  
-Now we are woefully out of time, Lloyd. Give out your information again. I know you're seeking donations. You formed a what? Some sort of tax-free
+We are woefully out of time, Lloyd. Give out your information again. I know you're seeking donations. You formed a what? Some sort of tax-free-
 
 [02:53:22] Lloyd Pye:  
-Nonprofit. Exactly, nonprofit. It's the Starchild Project. Anybody wants to contribute to the Starchild Project, care of the Truth Seeker Foundation, Box Two Eight Five Five Zero, San Diego, California Nine Two One Nine Eight. And there's a one eight hundred number 800-551-5328. Any donation would be appreciated.
+Nonprofit.
+
+[02:53:23] Art Bell:  
+Nonprofit. Right.
+
+[02:53:23] Lloyd Pye:  
+Exactly, nonprofit. It's the Starchild Project. Anybody wants to contribute to the Starchild Project, care of the Truth Seeker Foundation, Box Two Eight Five Five Zero, San Diego, California Nine Two One Nine Eight. And there's a one eight hundred number 800-551-5328. Any donation would be appreciated.
 
 [02:53:47] Art Bell:  
 So what are you going to do? You going to write another book?
