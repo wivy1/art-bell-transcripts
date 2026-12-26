@@ -1505,7 +1505,7 @@ Okay. You're not going to like what I've got to tell you.
 Okay.
 
 [01:40:53] Caller 15 (the Professor):  
-And it's, it's not real good. There are no aliens. Okay. And the closer I look into it, the more proof I have found.
+And it's not real good. There are no aliens. Okay. And the closer I look into it, the more proof I have found.
 
 There is an intelligence that is working in a great number of directions. And I will be ridiculed and mocked and whatever. And I really don't care. But this intelligence is working in so many different avenues. And G. Gordon Liddy said it is not coming together at a central point. However, I happen to know it is.
 

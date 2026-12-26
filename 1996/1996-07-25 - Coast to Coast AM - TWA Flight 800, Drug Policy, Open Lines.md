@@ -2609,7 +2609,7 @@ I did, indeed.
 What did you think of that?
 
 [02:15:13] Art Bell:  
-I thought it was quite incredible. I don't know that it explains it. I'm, I'm not sure anything does, but it makes a good stab at it.
+I thought it was quite incredible. I don't know that it explains it. I'm not sure anything does, but it makes a good stab at it.
 
 [02:15:21] Caller 34 (Phil):  
 Now I've done a lot of work on this theory, and I think I've got it down a lot better. If you got a couple minutes, I'd like to explain it to you.
