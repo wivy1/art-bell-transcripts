@@ -263,7 +263,7 @@ Huh. And it's nineteen point five. But it's $25 at the door. So if you order thr
 You mean? Of course, $19.50.
 
 [00:30:49] Richard C. Hoagland:  
-Now, David Oates will be with me. David has, of course, been working furiously on the rest of our mysterious friend Kent, and we have a couple of surprises. And Art, you know one of those cute little things that we discovered about Kent that we haven't told anybody on the air.
+Now, David Oates will be with me. David has, of course, been working furiously on the rest of our mysterious friend Kent, and we have a couple of surprises. And, Art, you know one of those cute little things that we discovered about Kent that we haven't told anybody on the air.
 
 [00:31:02] Art Bell:  
 Yeah.

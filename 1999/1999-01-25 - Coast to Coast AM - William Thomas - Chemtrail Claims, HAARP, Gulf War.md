@@ -230,7 +230,7 @@ Correct.
 That's what I heard. Now I didn't hear about what you're now saying with regard to the original patent regarding weather modification. You know, our weather has been really, really weird lately, and I'm not suggesting it's HAARP, but if you're right about what you're saying, then maybe they are screwing around with it, and maybe, just maybe, that has something to do with what's going on.
 
 [00:28:37] William Thomas:  
-Well, it's interesting that with the recent outbreaks of tornadoes over Tennessee and Arkansas, we have these high-altitude shenanigans being videotaped just before those tornadoes. And Art, I thought tornadoes were hot weather, summertime, flat ground phenomena. They are not winter, hilly country phenomena that sees some 90 tornadoes in four states over a period of days.
+Well, it's interesting that with the recent outbreaks of tornadoes over Tennessee and Arkansas, we have these high-altitude shenanigans being videotaped just before those tornadoes. And, Art, I thought tornadoes were hot weather, summertime, flat ground phenomena. They are not winter, hilly country phenomena that sees some 90 tornadoes in four states over a period of days.
 
 [00:29:04] Art Bell:  
 I know in January.

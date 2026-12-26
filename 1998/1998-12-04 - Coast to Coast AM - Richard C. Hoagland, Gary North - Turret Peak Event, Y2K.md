@@ -1089,7 +1089,7 @@ Yeah, and I mean, and I may be too optimistic. I think it's 10%, and that's the 
 Absolutely.
 
 [01:05:49] Gary North:  
-And Art, my greatest fear, the greatest fear I have is the water systems. That's where I think is the greatest vulnerability around almost any city in the world. There's heating, and that's a problem if you live on a 17th floor condo in Detroit or in Chicago or New York. But water is the key because if those water treatment systems go down, if the water delivery system goes down in a city like L.A. for example, Southern California, Los Angeles Basin, if you don't have water available in those areas for a month,
+And, Art, my greatest fear, the greatest fear I have is the water systems. That's where I think is the greatest vulnerability around almost any city in the world. There's heating, and that's a problem if you live on a 17th floor condo in Detroit or in Chicago or New York. But water is the key because if those water treatment systems go down, if the water delivery system goes down in a city like L.A. for example, Southern California, Los Angeles Basin, if you don't have water available in those areas for a month,
 
 [01:06:30] Art Bell:  
 Can't live there.
@@ -1235,7 +1235,7 @@ Well, yes. Although, interestingly enough, in one sense, yes, on the reporting r
 Right.
 
 [01:16:44] Gary North:  
-So three of the nine have been published. And Art, you'll be glad to know that the Minnesota plant for Minneapolis will soon, this month, in fact, begin the actual coding repair. This month.
+So three of the nine have been published. And, Art, you'll be glad to know that the Minnesota plant for Minneapolis will soon, this month, in fact, begin the actual coding repair. This month.
 
 [01:17:03] Art Bell:  
 Okay, this month, huh?
@@ -2284,7 +2284,7 @@ Mm-hmm.
 That's one of the ways I'd recommend preserving it for the animals.
 
 [02:32:18] Caller 11 (John):  
-Okay, well that's basically all I want to ask. And Art, it's great to have you back.
+Okay, well that's basically all I want to ask. And, Art, it's great to have you back.
 
 [02:32:22] Art Bell:  
 Thank you.

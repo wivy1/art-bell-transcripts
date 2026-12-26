@@ -2573,7 +2573,7 @@ It is appealing, but I'll tell you what happened to me. Is I had a dream one nig
 Yeah, and say a prayer because God will give you direction. There's no doubt about that.
 
 [02:59:48] Caller 15 (Keith):  
-Yeah, I sure appreciate it. And Art, have a great show.
+Yeah, I sure appreciate it. And, Art, have a great show.
 
 [02:59:53] Art Bell:  
 Thank you, my friend. Take care. Father, I have a question for you.

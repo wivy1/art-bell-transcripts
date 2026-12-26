@@ -1255,13 +1255,13 @@ Well, I don't see when you talk about.
 I'm not saying you're lying. I'm saying I couldn't say it with the kind of conviction that you would need to say it to a person who's dying. With I couldn't do it.
 
 [01:30:51] Dannion Brinkley:  
-But Art, the loneliness that that person is usually experiencing, especially with veterans, they don't give a crap what you're saying to them as long as you're there. I mean that a person is there gives dignity to their life, and that they're willing to sit there hours on end.
+But, Art, the loneliness that that person is usually experiencing, especially with veterans, they don't give a crap what you're saying to them as long as you're there. I mean that a person is there gives dignity to their life, and that they're willing to sit there hours on end.
 
 [01:31:07] Art Bell:  
 I know, but you're removing the fear of death by telling them that their existence is not going to end.
 
 [01:31:14] Dannion Brinkley:  
-But Art, I'm also empowering. That's important. I'm also empowering the person who sits there and watches the peaceful transition from this world to the next or wherever they go, because once a person experiences this, there are so many things that are in our minds that cause us to be afraid, and a lot of it is fear-based, and it's based around death and the unknowing. But when you go through it, and you're with someone, and you watch that, sometimes the most beautiful things can happen. I mean, the most beautiful things. I'm very selfish, is why I do hospice work, because I love to be in the place where someone is about to make that journey. But if you can go and come with training, and we go with buddy systems, we don't just throw you out there, and we have a buddy system where you go with someone and you watch the art of helping people in transition. If they don't go anywhere, and when you see the beauty of it,
+But, Art, I'm also empowering. That's important. I'm also empowering the person who sits there and watches the peaceful transition from this world to the next or wherever they go, because once a person experiences this, there are so many things that are in our minds that cause us to be afraid, and a lot of it is fear-based, and it's based around death and the unknowing. But when you go through it, and you're with someone, and you watch that, sometimes the most beautiful things can happen. I mean, the most beautiful things. I'm very selfish, is why I do hospice work, because I love to be in the place where someone is about to make that journey. But if you can go and come with training, and we go with buddy systems, we don't just throw you out there, and we have a buddy system where you go with someone and you watch the art of helping people in transition. If they don't go anywhere, and when you see the beauty of it,
 
 [01:32:09] Art Bell:  
 But Dan, how do you really help them without really believing the things that you believe? Now I understand how you can go in and do it. I don't understand how I could.

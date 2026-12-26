@@ -1681,7 +1681,7 @@ First, before I ask my question, I just wanted to congratulate Alan Mesher on a 
 Thank you.
 
 [02:22:24] Caller 10 (Eugene):  
-And it's of extreme interest to me. Earlier in the program, when you were addressing placebos, at one point, Alan began to explain how he basically linked in with the person that he was healing at the time, and that he was beginning to describe an active process that he enjoined with the individual. And Art, at that point, you took the questioning back to the dog with the throat problem, and I was very curious as to hearing Alan's response to the remainder of what he was talking about that he uses to solicit an active participation with the subject patient individual involved.
+And it's of extreme interest to me. Earlier in the program, when you were addressing placebos, at one point, Alan began to explain how he basically linked in with the person that he was healing at the time, and that he was beginning to describe an active process that he enjoined with the individual. And, Art, at that point, you took the questioning back to the dog with the throat problem, and I was very curious as to hearing Alan's response to the remainder of what he was talking about that he uses to solicit an active participation with the subject patient individual involved.
 
 [02:23:25] Art Bell:  
 All right, Alan.

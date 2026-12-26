@@ -362,7 +362,7 @@ I'm so sorry. That is my sister's cat Opie. He's normally very polite, but tonig
 Yeah, well, get on the telephone and maybe your cat's upset with what you're saying.
 
 [00:32:22] William Henry:  
-And Art, thank you very much for allowing me to express that opinion. And honestly,
+And, Art, thank you very much for allowing me to express that opinion. And honestly,
 
 [00:32:28] Art Bell:  
 Oh no, look, look, we're here to lay it out the way it is. I don't, I'm not going to tread softly around anything. We'll just explore it as it is. Stand by, we're at the top of the hour, okay? A couple of more questions so that I can try and understand exactly where William Henry is coming from, and then we're going to go to the phones, William. If I understand what you have just said properly prior to the top of the hour, let me ask you this: that man who walked on earth that we have called Christ, the Son of God or Messiah. Who, in your opinion, was that man?

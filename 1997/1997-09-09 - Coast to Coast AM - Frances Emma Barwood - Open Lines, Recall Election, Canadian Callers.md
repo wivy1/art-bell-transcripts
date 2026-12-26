@@ -3278,7 +3278,7 @@ Well, he's with a Skeptical Inquirer, and his last name is Nickell. Now he will 
 He'll deny it, all right. They write articles about me all the time. They love my butt over there.
 
 [02:53:49] Caller 36:  
-But Art, you might see Dan Rather. Now a lot of people have questions about him, and a lot of times he'll wear a light gray suit or the suspenders and things.
+But, Art, you might see Dan Rather. Now a lot of people have questions about him, and a lot of times he'll wear a light gray suit or the suspenders and things.
 
 [02:53:59] Art Bell:  
 Uh-huh.

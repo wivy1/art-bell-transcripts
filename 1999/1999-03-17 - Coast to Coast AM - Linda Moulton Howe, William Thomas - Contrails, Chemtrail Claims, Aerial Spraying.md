@@ -218,7 +218,7 @@ Well, I think it would be worth trying. It's one of the things I'm going to try 
 I'd be willing to try that, I suppose. No, you know, I've seen contrails before, but these - they just don't look right. There's just a odd quality about them. The fact that they don't dissipate, and you know, being as arid as this place is, usually they dissipate very quickly.
 
 [00:39:19] Linda Moulton Howe:  
-And Art, I think that that is without question the first and only interview we've heard about so far, isn't it, of somebody actually seeing through binoculars something that was a round silver disc associated with a contrail?
+And, Art, I think that that is without question the first and only interview we've heard about so far, isn't it, of somebody actually seeing through binoculars something that was a round silver disc associated with a contrail?
 
 [00:39:34] Art Bell:  
 No, I mean I've got a picture from Missouri on my website, Linda, of a contrail with a silver disc.
@@ -428,7 +428,7 @@ Yes, I am, Art.
 You sent me a fax here a few moments ago. You want to relate the general contents of that to everybody?
 
 [01:08:36] Caller 1 (Chuck):  
-Sure. This morning, about nine o'clock, I got outside to feed my chickens, and I noticed up in the sky a contrail that caught my attention. It was about four lines going from southwest to northeast with a checkerboard pattern. I called my wife out, and she took a look at it, and she thought it was pretty strange. And we kept an eye on it all day. And Art, I'll tell you, they covered the entire area of my visibility down here today.
+Sure. This morning, about nine o'clock, I got outside to feed my chickens, and I noticed up in the sky a contrail that caught my attention. It was about four lines going from southwest to northeast with a checkerboard pattern. I called my wife out, and she took a look at it, and she thought it was pretty strange. And we kept an eye on it all day. And, Art, I'll tell you, they covered the entire area of my visibility down here today.
 
 [01:09:05] Art Bell:  
 And you're where in New Jersey, please, Chuck?

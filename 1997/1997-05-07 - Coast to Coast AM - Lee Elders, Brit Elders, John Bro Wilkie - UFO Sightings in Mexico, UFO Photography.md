@@ -845,7 +845,7 @@ If something close by went past us, we shouldn't have any hard edges or any kind
 Right.
 
 [01:19:47] John Bro Wilkie:  
-And art, these pictures are a dime a dozen. I've seen so much of this that I'm just jaded by it. The hardest part is not finding the UFOs. The hardest part is showing it to you and convincing people that they don't have to take my word for this.
+And, Art, these pictures are a dime a dozen. I've seen so much of this that I'm just jaded by it. The hardest part is not finding the UFOs. The hardest part is showing it to you and convincing people that they don't have to take my word for this.
 
 [01:20:04] Art Bell:  
 Yeah, here it is. So what do you make out of this? I mean, what am I looking at here?

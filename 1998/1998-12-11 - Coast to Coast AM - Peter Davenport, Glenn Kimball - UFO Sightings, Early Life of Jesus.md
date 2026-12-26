@@ -985,7 +985,7 @@ Well, those that do that are going to be in the same condition the Jews were at 
 Oh yes.
 
 [01:51:11] Glenn Kimball:  
-And I don't mean to mean that derogatory or to any way injure anybody's belief systems or to threaten anyone. I hope everybody goes home from this show with a renewed feeling of faith. If anything else, I have a - it always does for me, and I hope that they feel it as well. This is not threatening. This is just the rest of the story. And Art, you've provided that forum for the world, and it really has taken off with the interviews that we've done with you.
+And I don't mean to mean that derogatory or to any way injure anybody's belief systems or to threaten anyone. I hope everybody goes home from this show with a renewed feeling of faith. If anything else, I have a - it always does for me, and I hope that they feel it as well. This is not threatening. This is just the rest of the story. And, Art, you've provided that forum for the world, and it really has taken off with the interviews that we've done with you.
 
 [01:51:41] Art Bell:  
 I take it that a lot of people have embraced this because after the last show you did, your book sales went totally berserk. Is that correct?
@@ -1715,7 +1715,7 @@ Hey, I just wanted to thank Doctor Kimball and commend him for coming on the rad
 Thank you.
 
 [03:13:11] Caller 7:  
-But Art, as we all know, not everybody agrees with everybody. And I just, as a Christian, as a Baptist Christian, and I know that he's from Alaska, so I'm sure you know of Jerry Prevo.
+But, Art, as we all know, not everybody agrees with everybody. And I just, as a Christian, as a Baptist Christian, and I know that he's from Alaska, so I'm sure you know of Jerry Prevo.
 
 [03:13:24] Art Bell:  
 Yes.

@@ -2755,7 +2755,7 @@ Good. Hey, I've got a kind of a two-part question for you. Kind of a fun questio
 The most frightening one was we were having a séance, a group of about 12 people, and there was one girl that was very jealous of another girl's pregnancy, and this girl was positive that she caused her having what do you call it a miscarriage. We broke up that crew, that group right away because everybody wasn't in tune, and that was a real negative type of thing. Everybody was working against each other. When everybody works with each other at a séance, something good can happen. You can have a collective phenomena where everybody would feel or see something, but that's very, very rare. Maybe out of twenty thirty séances, everybody would see the same thing or create something. Depend who your leader is. You got to be led under these things.
 
 [02:42:07] Caller 17 (Greg):  
-And Art, just a quick question for you.
+And, Art, just a quick question for you.
 
 [02:42:09] Art Bell:  
 Sure.

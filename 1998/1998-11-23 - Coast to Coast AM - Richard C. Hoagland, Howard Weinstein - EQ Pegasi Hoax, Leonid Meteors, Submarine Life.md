@@ -3464,7 +3464,7 @@ This is Mike calling from the University of Iowa in Iowa City, KCRG.
 Yes, sir.
 
 [03:03:30] Caller 28 (Mike):  
-Channel nine. And Art, this is a real pleasure. I wanted to. I've been listening to your program now for about three weeks now. They finally got you on in our area here, and you have great stuff.
+Channel nine. And, Art, this is a real pleasure. I wanted to. I've been listening to your program now for about three weeks now. They finally got you on in our area here, and you have great stuff.
 
 [03:03:45] Art Bell:  
 Thank you.

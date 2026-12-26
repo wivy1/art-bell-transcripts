@@ -1811,7 +1811,7 @@ Well, he can be spiritual.
 Exactly.
 
 [03:46:37] Caller 5 (Frankie):  
-Yeah. And Art, I've got my first newsletter and it's fantastic.
+Yeah. And, Art, I've got my first newsletter and it's fantastic.
 
 [03:46:40] Art Bell:  
 I'm glad you're enjoying it.

@@ -1205,7 +1205,7 @@ It's called what the what was called a wide area coverage. And there was about 3
 William, is that roughly accurate?
 
 [01:49:04] William Thomas:  
-That's very accurate. And Art, I have to agree with you. I have trouble with this story, and I'm in the middle of it myself. This is a huge effort. If this in fact is going on, I hope that I've demonstrated tonight, or at least pointed out that we have precedent, as the speaker is reaffirming, and we have pattern. We do not have, repeat, We do not have proof. We need blood tests. We need sample tests. We need more media involvement. We do have precedent. We do have pattern, and we have hundreds of very detailed reports.
+That's very accurate. And, Art, I have to agree with you. I have trouble with this story, and I'm in the middle of it myself. This is a huge effort. If this in fact is going on, I hope that I've demonstrated tonight, or at least pointed out that we have precedent, as the speaker is reaffirming, and we have pattern. We do not have, repeat, We do not have proof. We need blood tests. We need sample tests. We need more media involvement. We do have precedent. We do have pattern, and we have hundreds of very detailed reports.
 
 [01:49:41] Art Bell:  
 All right, east of the Rockies, you're on the air with William Thomas. Hi.

@@ -221,7 +221,7 @@ That's right. No, everywhere we turn around. And he also said that two of the bi
 We're out of time, so give your contact information quickly.
 
 [00:35:01] Linda Moulton Howe:  
-This is Linda Moulton Howe. My fax number is area code 215-491-9842. That's 215-491-9842. My address for mail is Post Office Box 300 in Jamison, Pennsylvania, zip code 18929. That's Post Office Box 300 in Jamison, Pennsylvania, 18929. And for those of you interested in the books and documentaries that I have done on everything from crop circles to animal mutilations, there's a credit card number 800-864-7991. That's 800-864-7991. And Art, thanks. I thought this was great to be able to share. This is only a percentage of some of the stories this week.
+This is Linda Moulton Howe. My fax number is area code 215-491-9842. That's 215-491-9842. My address for mail is Post Office Box 300 in Jamison, Pennsylvania, zip code 18929. That's Post Office Box 300 in Jamison, Pennsylvania, 18929. And for those of you interested in the books and documentaries that I have done on everything from crop circles to animal mutilations, there's a credit card number 800-864-7991. That's 800-864-7991. And, Art, thanks. I thought this was great to be able to share. This is only a percentage of some of the stories this week.
 
 [00:36:03] Art Bell:  
 Very, very, very important report, and we will develop the other stories that you and I both know about by next week. Linda, thank you.

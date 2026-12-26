@@ -879,7 +879,7 @@ Well, you know, we could sit here and we could all speculate about why the publi
 But you saw something strange, Art. So did we. You know, why does it come out with those two related?
 
 [01:19:24] Gary Goodwin:  
-And Art, you see that we're not saying that this comet's going to hit the Earth. We're not saying even that we're scientists. We're just asking questions, and we're intelligent people, and we want to know some answers to some simple questions.
+And, Art, you see that we're not saying that this comet's going to hit the Earth. We're not saying even that we're scientists. We're just asking questions, and we're intelligent people, and we want to know some answers to some simple questions.
 
 [01:19:38] Art Bell:  
 Well, you are certainly not alone in academia with regard to your belief about comets versus what NASA believes about comets, and we are talking about belief here because the hard science is pretty small, and we're launching rockets to try and improve that right now. But nobody really knows about comets for sure. Your ideas are very different than theirs. You're not saying it's going to hit Earth, but you are suggesting that the causal relationship between the comet and the sun, particularly at this high activity moment, may cause a coronal mass ejection, as you suggest, occurred at the closest passage of Hale-Bopp to the sun. Yes?

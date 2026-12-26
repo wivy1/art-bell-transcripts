@@ -1296,7 +1296,7 @@ Hello, Art and Sean. This is Mel from Southern Illinois.
 Yes, sir.
 
 [02:16:36] Caller 10 (Mel):  
-And Art, if I could, I wanted to make a quick statement about one of the abductees that you had calling last night.
+And, Art, if I could, I wanted to make a quick statement about one of the abductees that you had calling last night.
 
 [02:16:42] Art Bell:  
 All right.

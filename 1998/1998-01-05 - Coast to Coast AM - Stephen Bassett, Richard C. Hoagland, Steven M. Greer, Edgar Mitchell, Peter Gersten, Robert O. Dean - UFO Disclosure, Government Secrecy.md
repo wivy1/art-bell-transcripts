@@ -661,7 +661,7 @@ Well, that that is a good question. We don't have the what they can do is find s
 Yes, and people can go go to friends or they can go to libraries now, which have computers, and go to my website, which is linked to yours again, `www.artbell.com`, and pursue that information. It will be there for you. We will leave those links up.
 
 [01:56:57] Edgar Mitchell:  
-And Art, let's make another point. This is a golden opportunity for, with a major issue, for the people to show that government works, that democracy works, and do it. Because if we don't do it here, I don't know where we're going to be able to do it.
+And, Art, let's make another point. This is a golden opportunity for, with a major issue, for the people to show that government works, that democracy works, and do it. Because if we don't do it here, I don't know where we're going to be able to do it.
 
 [01:57:12] Art Bell:  
 That's a pretty dire statement. Do you, Doctor? Do you feel that our representative democracy is in danger if we don't do something?

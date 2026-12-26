@@ -335,7 +335,7 @@ Now this was in November, right?
 Right.
 
 [00:33:43] Richard C. Hoagland:  
-And Art, I predicted that there were certain times when one would try to go into the Soquelites chamber.
+And, Art, I predicted that there were certain times when one would try to go into the Soquelites chamber.
 
 [00:33:51] Art Bell:  
 Yes.

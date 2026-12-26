@@ -812,7 +812,7 @@ No, he was a he was just a middleman, and his assignment was to take something t
 I'm not. I'm not immediately debunking him, but you know, this is my natural reaction to jump on that.
 
 [01:20:05] Gene Huff:  
-But Art, he was an officer in the military and held some very lofty positions, right?
+But, Art, he was an officer in the military and held some very lofty positions, right?
 
 [01:20:09] Art Bell:  
 Oh, absolutely.

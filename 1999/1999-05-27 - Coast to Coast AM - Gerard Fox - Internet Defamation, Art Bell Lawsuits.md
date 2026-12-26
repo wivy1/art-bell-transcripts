@@ -331,7 +331,7 @@ We are right behind them. And here's something for the- First of all, you know, 
 Right.
 
 [00:53:00] Gerard Fox:  
-And Art, you have had to spend hours beyond description.
+And, Art, you have had to spend hours beyond description.
 
 [00:53:07] Art Bell:  
 Most of my days, Gerry.
@@ -406,7 +406,7 @@ You know, Art, I was thinking the other day again, with the analogy being to the
 Of course.
 
 [01:01:27] Gerard Fox:  
-But Art, isn't the first thing we teach our children to tell the truth?
+But, Art, isn't the first thing we teach our children to tell the truth?
 
 [01:01:31] Art Bell:  
 Of course.
@@ -1150,7 +1150,7 @@ We're very- Obviously you're on the air. We're significant proponents of free sp
 That's all, and so I don't want to be confused, you confused or me confused with somebody who's trying to destroy the internet. I don't want that to happen. I want accountability without destruction of this valuable, important medium, Gerry. For all you've done for me so far, and all we have before us, I want to thank you for what you have done.
 
 [01:50:03] Gerard Fox:  
-Well, thank you, Art. It's a sad day in this world when a man who has worked as hard as you have to get where you have at the end of the day has to be burdened with this, and again, I'm going to end where I began, which is the simple beauty of a defamation case. In some ways, if there is any beauty in it, is that at the end of the day, the only defense that a defendant can put forth, really, after a series of technical defenses that would not apply here, is truth. And this case will come down to the truth. And Art, you and I know where the truth lies.
+Well, thank you, Art. It's a sad day in this world when a man who has worked as hard as you have to get where you have at the end of the day has to be burdened with this, and again, I'm going to end where I began, which is the simple beauty of a defamation case. In some ways, if there is any beauty in it, is that at the end of the day, the only defense that a defendant can put forth, really, after a series of technical defenses that would not apply here, is truth. And this case will come down to the truth. And, Art, you and I know where the truth lies.
 
 [01:50:39] Art Bell:  
 Yes, we do. Gerry, thank you again, and get some sleep.

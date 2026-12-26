@@ -209,7 +209,7 @@ I called a radio station. They didn't know where to put me, you know. Somebody n
 Well, there are national UFO reporting centers. We're very short on time now, and Linda, I do want to promote your book. You've got a brand new book just born, called Glimpses of Other Realities: High Strangeness. In it, Linda examines government cover-ups, government contact with non-human intelligence, other extraterrestrial phenomena, including Art's Parts. First chapter. It's a beautiful book, gigantic. The price is $27.95. And if you would like a signed copy, a limited number of copies, signed copies, the number to get it, I guess right now is 1-800-658-9959. Once again, that's 1-800-658-9959. Linda's brand new book. Congratulations, Linda! Now we've got very little time, so give out your fax number.
 
 [00:18:58] Linda Moulton Howe:  
-Thank you, Art, very much. And for people listening, if you have any information on any of this, please fax me at 215-491-9842. That's 215-491-9842. And Art, I'll look forward next week to talking with you more.
+Thank you, Art, very much. And for people listening, if you have any information on any of this, please fax me at 215-491-9842. That's 215-491-9842. And, Art, I'll look forward next week to talking with you more.
 
 [00:19:20] Art Bell:  
 That's it. Thank you, Linda, and good luck with the brand new book. That's Linda Moulton Howe and Company in Florida, where an awful lot of action is going on. I'm Art Bell from the High desert near Dreamland. This is Dreamland.

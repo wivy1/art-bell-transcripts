@@ -2642,7 +2642,7 @@ So that was like maybe his soul coming here, or that soul
 Showing himself to you.
 
 [03:41:23] Caller 19 (Stan):  
-I see. Well, I really appreciate your time. And Art, Dannion isn't a phony, by the way, either.
+I see. Well, I really appreciate your time. And, Art, Dannion isn't a phony, by the way, either.
 
 [03:41:30] Art Bell:  
 I know. I know. Thank you very much for calling.

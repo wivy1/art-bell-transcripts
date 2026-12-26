@@ -1559,7 +1559,7 @@ Because there is an instinctual intelligence that knows not to hurt itself. Art,
 Sure. All right. Well, listen, Guy. I thank you for being here this morning, and I hope a lot of people go out and get your book. It's called The Intimate Enemy, and it's available nationwide. And if you can't, if you don't see it, then go ask for it. I take it it's generally in the nonfiction area.
 
 [01:54:36] Guy Finley:  
-Yes, it's a self-help or psychological book. And Art, do we have one minute? Because is it possible for me to give that address for a free poster?
+Yes, it's a self-help or psychological book. And, Art, do we have one minute? Because is it possible for me to give that address for a free poster?
 
 [01:54:44] Art Bell:  
 Real quick.

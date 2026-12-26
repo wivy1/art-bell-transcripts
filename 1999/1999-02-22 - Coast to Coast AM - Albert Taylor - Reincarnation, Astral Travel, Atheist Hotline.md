@@ -2254,7 +2254,7 @@ How you doing?
 Pretty good.
 
 [02:01:39] Caller 10:  
-I just wanted to make a comment about the soul, like a Christian perspective on it. That we're like built like maybe if you take a soccer ball, and your the outside of the soccer ball is like your body, and the inside, the part that blows up, the rubber part is like your soul. That's like your body. So your body and your soul are kind of the same. And then the inside part, which would be the air, would be your spirit. And that was my way of always thinking of it. And Art, I just wanted to say I love your program and all the guests you have on. They're very interesting.
+I just wanted to make a comment about the soul, like a Christian perspective on it. That we're like built like maybe if you take a soccer ball, and your the outside of the soccer ball is like your body, and the inside, the part that blows up, the rubber part is like your soul. That's like your body. So your body and your soul are kind of the same. And then the inside part, which would be the air, would be your spirit. And that was my way of always thinking of it. And, Art, I just wanted to say I love your program and all the guests you have on. They're very interesting.
 
 [02:02:18] Art Bell:  
 They certainly are.

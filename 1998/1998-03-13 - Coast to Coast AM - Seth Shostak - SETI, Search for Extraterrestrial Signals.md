@@ -1289,7 +1289,7 @@ Not to say downstate New York, upstate. There's a difference.
 I understand.
 
 [01:34:42] Caller 2:  
-And Art, I had gotten those flowers for my wife. They were all over the house.
+And, Art, I had gotten those flowers for my wife. They were all over the house.
 
 [01:34:46] Art Bell:  
 I know.

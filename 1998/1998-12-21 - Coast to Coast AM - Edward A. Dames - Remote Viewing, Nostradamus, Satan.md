@@ -1592,7 +1592,7 @@ I just wanted to say Happy Holidays to you, gentlemen.
 Thank you.
 
 [01:44:05] Caller 7 (Greg):  
-And Art, the best Christmas gift you could have given all your listeners is something you've done, and that was coming back. And it's a greatly appreciated thing.
+And, Art, the best Christmas gift you could have given all your listeners is something you've done, and that was coming back. And it's a greatly appreciated thing.
 
 [01:44:12] Art Bell:  
 Very kind of you. Thanks.

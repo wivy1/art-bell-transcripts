@@ -188,7 +188,7 @@ But what we did is we developed these systems, and they turned out to be rather 
 Well, then maybe you could tell me this. I have heard that we've got these hot response teams looking for exactly this kind of thing. Now, is it possible that somebody could get something like a suitcase nuke into this country without it being detected, one way or the other. I assume that we have tremendous detection techniques. I hope we do.
 
 [00:08:19] Robert O. Dean:  
-Well, the teams we call these guys the NEST team. Yeah, NEST, and they're pretty damn good, and they're better than most people realize. But Art, nothing is failsafe. I don't know. I suspect that we would probably maybe get 90 to 95%, but there's always a few that might make it through, and it only takes one or two. That's right, and that worries me a lot. Well, I don't know. I think that we would we do the damnedest job we can. I've met a few of the guys. I've even trained with some of them, and they have some pretty good technology out there. They can fly over an area in a helicopter and tell whether there's radioactivity down there or not.
+Well, the teams we call these guys the NEST team. Yeah, NEST, and they're pretty damn good, and they're better than most people realize. But, Art, nothing is failsafe. I don't know. I suspect that we would probably maybe get 90 to 95%, but there's always a few that might make it through, and it only takes one or two. That's right, and that worries me a lot. Well, I don't know. I think that we would we do the damnedest job we can. I've met a few of the guys. I've even trained with some of them, and they have some pretty good technology out there. They can fly over an area in a helicopter and tell whether there's radioactivity down there or not.
 
 [00:09:00] Art Bell:  
 Uh huh.
@@ -508,7 +508,7 @@ None.
 You don't hold out any little part of you that says maybe I was fed disinformation, maybe the documents were BS, maybe the photographs were hoaxed up.
 
 [00:22:27] Robert O. Dean:  
-Well, from the very beginning, I was a little bit skeptical. I've always been that way. I was trained to be a skeptic. But Art, I've spent over 30 years at this, close to forty now, and I've looked at so damn much evidence, both in the military and out, and the evidence that I also was able to collect when I worked with FEMA. And the evidence for me is beyond a doubt. I have no more doubts about the reality of it. My big problem is that I'm worried about our constitutional system in this country.
+Well, from the very beginning, I was a little bit skeptical. I've always been that way. I was trained to be a skeptic. But, Art, I've spent over 30 years at this, close to forty now, and I've looked at so damn much evidence, both in the military and out, and the evidence that I also was able to collect when I worked with FEMA. And the evidence for me is beyond a doubt. I have no more doubts about the reality of it. My big problem is that I'm worried about our constitutional system in this country.
 
 [00:22:59] Art Bell:  
 Well, if it's true, we damn well ought to be worried about it.
@@ -916,7 +916,7 @@ Yeah,
 And if you look around the Earth right now, I read a story. I bet you heard it about 100 dolphins just tonight beaching themselves north of Caracas. You know, swimmers went out, tried to haul them back out to sea. They beat themselves and died, committed suicide. From our point of view, the environment is deteriorating all around us. There's no question about it. All kinds of things are going on that are not good. New viruses. Hey, I've got a fax here from somebody. I don't know. You know, there is a terrible virus going around in Southern California. Our Channel Four NBC News just reported that 500 people have died from the flu in L.A. They say it's spreading to San Diego, where elective surgery has now been canceled. Now, I don't know if this is true, but I can tell you this. This person goes on many many years who's very sick with what my private doctor is calling an unknown virus. They're calling it flu-like symptoms, and they're being very non-specific about it. We've got chicken flu, which takes about 25% of those that get sick and kills them. In China, all of this stuff going on. It's you know if you think about our type zero ness, it doesn't sound to me like we've got a real good shot right now at making type one. If you go along with Michio Kaku, and I kind of do.
 
 [00:45:35] Robert O. Dean:  
-Well, I see Michio's point, and he's a brilliant young man. But Art, I do believe we're going to make it. I think that we are at a crucial point in our evolution. I think we've reached that moment where we're either going to make it or we're not.
+Well, I see Michio's point, and he's a brilliant young man. But, Art, I do believe we're going to make it. I think that we are at a crucial point in our evolution. I think we've reached that moment where we're either going to make it or we're not.
 
 [00:45:49] Art Bell:  
 Well, you give me a reason to be optimistic. I've given you a reason to be pessimistic. It's in my nature. Give me a good reason to be optimistic that we'll get past all this.

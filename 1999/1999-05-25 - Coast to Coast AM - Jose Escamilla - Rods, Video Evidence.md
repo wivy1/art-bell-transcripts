@@ -925,7 +925,7 @@ Well, good to see you back on.
 Thank you, ma'am. Thanks. Take care. All right, here's one for you: "Art, please ask Jose if he's captured one of these creatures on both video and film medium at the same time?"
 
 [01:03:14] Jose Escamilla:  
-Okay. No, we haven't. We want to do that. That's why we want to perform the rods expedition. And Art, as you know, and your listeners should know, film is very expensive to process, and we need a budget. And we do have a budget. So if anyone's out there that says, "Look, let's get to the bottom of it," I am open, man. You know me, Art.
+Okay. No, we haven't. We want to do that. That's why we want to perform the rods expedition. And, Art, as you know, and your listeners should know, film is very expensive to process, and we need a budget. And we do have a budget. So if anyone's out there that says, "Look, let's get to the bottom of it," I am open, man. You know me, Art.
 
 [01:03:34] Art Bell:  
 Yes, I do.

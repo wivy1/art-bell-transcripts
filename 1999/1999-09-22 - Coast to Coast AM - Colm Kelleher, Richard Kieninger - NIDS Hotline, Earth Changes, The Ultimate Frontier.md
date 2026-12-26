@@ -2347,7 +2347,7 @@ Because you can't get sober until you learn how to drink.
 I understand.
 
 [03:03:05] Caller 19 (Pamela):  
-Okay, so it's not like drinking is a bad thing. What it is is you learn to have a relationship to something outside you, and that's just practice for your relationship to God. But Art, I want to talk about the prisons.
+Okay, so it's not like drinking is a bad thing. What it is is you learn to have a relationship to something outside you, and that's just practice for your relationship to God. But, Art, I want to talk about the prisons.
 
 [03:03:20] Art Bell:  
 I have a relationship to radios. For me, that's it. You know, radios and electronics. I have a relationship with those, and it would take more than a twelve-step program to rip me away from them. I don't think I'd make it. East of the Rockies, you're on the air. Hello.

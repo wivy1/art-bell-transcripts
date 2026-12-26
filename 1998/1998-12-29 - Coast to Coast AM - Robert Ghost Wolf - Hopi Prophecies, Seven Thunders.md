@@ -233,7 +233,7 @@ But listen, I don't. I don't.
 God, it's horrible! Horrible!
 
 [00:18:13] Caller 4 (Sulaiman):  
-But Art, I have something interesting to tell you, though.
+But, Art, I have something interesting to tell you, though.
 
 [00:18:15] Art Bell:  
 Yes?

@@ -1412,7 +1412,7 @@ Well, I have two other things you might want to check. I mean, in these hot spot
 Yeah, that's a good idea. Actually, the cord blood cells might be worth checking.
 
 [02:00:33] Caller 7 (Aaron):  
-And Art, one last thing here tomorrow when you have Terence McKenna?
+And, Art, one last thing here tomorrow when you have Terence McKenna?
 
 [02:00:37] Art Bell:  
 Yes, sir.

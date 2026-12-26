@@ -1176,7 +1176,7 @@ It was long ago.
 It's a strange world we live in, Ed.
 
 [01:36:00] Edward A. Dames:  
-But Art, you know, remote viewing, technical remote viewing, was designed to be an intelligence collection tool. That's what we used it for. That's its genesis. That's how it evolved. Right now, you can see what we're doing with Amelia Earhart. And I think that the end game has changed for me and for technical remote viewing.
+But, Art, you know, remote viewing, technical remote viewing, was designed to be an intelligence collection tool. That's what we used it for. That's its genesis. That's how it evolved. Right now, you can see what we're doing with Amelia Earhart. And I think that the end game has changed for me and for technical remote viewing.
 
 [01:36:21] Art Bell:  
 In what way?

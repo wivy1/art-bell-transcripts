@@ -2274,7 +2274,7 @@ Okay, live operator, 9 a.m. to 9 p.m. Eastern Standard Time, 1-888-234-2500.
 Or the other 800 number, 24 hours a day.
 
 [02:20:32] Ed Dames:  
-24-hour day is 1-888-878-0333. And Art, I'm really intrigued by this third secret. I think we're going to do it. I'll put that. I'll leave that on for a little while longer.
+24-hour day is 1-888-878-0333. And, Art, I'm really intrigued by this third secret. I think we're going to do it. I'll put that. I'll leave that on for a little while longer.
 
 [02:20:47] Art Bell:  
 I knew it.

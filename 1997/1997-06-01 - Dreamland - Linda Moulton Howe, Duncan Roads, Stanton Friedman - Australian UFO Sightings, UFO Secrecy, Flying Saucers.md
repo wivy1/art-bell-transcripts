@@ -41,7 +41,7 @@ Yeah, the increased fireball activity across this continent has been a puzzling 
 I have not spoken to anybody who has seen or tracked vehicles leaving Pine Gap of an unknown or UFO type design or description. I have spoken to one Aboriginal in the area who, and several people in the Alice Springs area, who have seen strange, what they would call UFO description type vehicles in the vicinity, flying around a nearby Pine Gap. But I should add here, as a footnote, I've spoken to many military personnel based in many military bases, both in Australia and Southeast Asia, and the amount of UFO activity hovering over often very ordinary bases of low security is quite phenomenal. It is certainly, in my mind, a recognised phenomenon that UFOs military installations, both in this country and certainly throughout Southeast Asia. So, whether or not that is the explanation, or whether or not they are testing and making man-made UFOs, is anyone's guess.
 
 [00:15:14] Linda Moulton Howe:  
-And Art, do you and or Stan have any questions for Duncan?
+And, Art, do you and or Stan have any questions for Duncan?
 
 [00:15:17] Art Bell:  
 All right. Well, absolutely fascinating. It sounds like the U.S. version of Area 51 or S4. Let's see if I can bring Stanton online. Stanton, are you here?

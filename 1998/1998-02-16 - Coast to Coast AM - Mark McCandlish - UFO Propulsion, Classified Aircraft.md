@@ -1025,7 +1025,7 @@ I do have, however, I am willing to put together a reading list of the many tech
 Please.
 
 [02:02:55] Mark McCandlish:  
-Okay. It's Mark McCandlish, 2205 Drive, number 158, in Redding, California, 96002. Now there are a number of people who I've lost track of that I've corresponded with in the past that I'd like to reestablish contact with, and if they're listening, I'd like to talk to them again. And Art, once again, I'd like to say it's been a real honor and a pleasure to be on your program. I only wish we'd had more time.
+Okay. It's Mark McCandlish, 2205 Drive, number 158, in Redding, California, 96002. Now there are a number of people who I've lost track of that I've corresponded with in the past that I'd like to reestablish contact with, and if they're listening, I'd like to talk to them again. And, Art, once again, I'd like to say it's been a real honor and a pleasure to be on your program. I only wish we'd had more time.
 
 [02:03:26] Art Bell:  
 Well, we do have more time. We have an hour. I just I wanted to get that information. Oh, I wanted to get that information out before we finished up this hour.

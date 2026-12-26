@@ -1496,7 +1496,7 @@ It would be extremely dangerous moment.
 Again, I'm going to ask you this question. I know it's a very hard question, but if we began to see that happening over there, and it seemed like war was inevitable, eventually, wouldn't America be smart to use nuclear weapons first?
 
 [02:21:41] Stanislav Lunev:  
-For me, once more, it's very difficult to answer this question because I need to have information for the decision-making process. But Art, please trust me that in this country you have enough smart people who plan American activity for any possible development worldwide. And in your Department of Defense, I think there are very good plans how to react for any possible changes in Russian Federation, include possibility of coup, revolt, social unrest, and all other possible developments.
+For me, once more, it's very difficult to answer this question because I need to have information for the decision-making process. But, Art, please trust me that in this country you have enough smart people who plan American activity for any possible development worldwide. And in your Department of Defense, I think there are very good plans how to react for any possible changes in Russian Federation, include possibility of coup, revolt, social unrest, and all other possible developments.
 
 [02:22:30] Art Bell:  
 So if Boris Yeltsin were to die today, there is no constitutional succession in place, and it would be power would be up for grabs. Is that right?

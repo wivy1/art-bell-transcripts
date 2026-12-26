@@ -959,7 +959,7 @@ I'm in Madera, California.
 All right.
 
 [01:49:07] Caller 1:  
-Dr. Paglini, it's great to finally hear somebody who makes a lot of sense regarding this because when I was a lot younger, it was stuff like this. I mean, I got so many mixed opinions about it, and you just make it all sound clear. And Art, it's great to finally be on the show. Before I ask my question, can I go ahead and give a little background about myself?
+Dr. Paglini, it's great to finally hear somebody who makes a lot of sense regarding this because when I was a lot younger, it was stuff like this. I mean, I got so many mixed opinions about it, and you just make it all sound clear. And, Art, it's great to finally be on the show. Before I ask my question, can I go ahead and give a little background about myself?
 
 [01:49:27] Art Bell:  
 If you think it's relevant.

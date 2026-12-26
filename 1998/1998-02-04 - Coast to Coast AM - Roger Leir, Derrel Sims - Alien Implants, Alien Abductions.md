@@ -522,7 +522,7 @@ Okay, let's look at the object itself. Let's look at the as you look at the scre
 Yes.
 
 [00:45:42] Roger Leir:  
-And Art, have you ever gone fishing?
+And, Art, have you ever gone fishing?
 
 [00:45:45] Art Bell:  
 I have.

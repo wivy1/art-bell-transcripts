@@ -757,7 +757,7 @@ Well, I'll tell you, your whatever else is going on, your story is solid. I've t
 Yes, it is.
 
 [00:45:35] Robert Raith:  
-And Art, you have the original Kodaks, right?
+And, Art, you have the original Kodaks, right?
 
 [00:45:38] Art Bell:  
 I do.

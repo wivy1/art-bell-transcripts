@@ -2000,7 +2000,7 @@ I did think about that. I was think. My thoughts are that the God that that many
 Gotcha. Wildcard line, you're on the air with PSI TECH's Major Ed Dames. Good morning.
 
 [03:59:41] Caller 6:  
-Thank you so much. And Art, thank you for picking up the phone while it was ringing because it only rings for about two minutes, and then this voice comes on, says your party is not answering, and they disconnect you.
+Thank you so much. And, Art, thank you for picking up the phone while it was ringing because it only rings for about two minutes, and then this voice comes on, says your party is not answering, and they disconnect you.
 
 [03:59:51] Art Bell:  
 I know. Well, we broke up the phone company. Now we reap the. Anyway, where are you?

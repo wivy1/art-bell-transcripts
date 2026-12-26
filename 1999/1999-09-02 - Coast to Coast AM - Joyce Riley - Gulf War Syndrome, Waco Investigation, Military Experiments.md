@@ -278,7 +278,7 @@ They already have. They already have. Come on. I mean, worldwide, the sightings 
 Maybe yeah, maybe you're right. They're getting bored. That's why I think they may choose to provide a really big demonstration if they get bored enough.
 
 [00:34:55] Caller 3 (Fritz):  
-But Art, they know what's happening? They figure 2 billion people is easier to educate than six. They're gonna come down when the dust has settled. You understand what I mean?
+But, Art, they know what's happening? They figure 2 billion people is easier to educate than six. They're gonna come down when the dust has settled. You understand what I mean?
 
 [00:35:04] Art Bell:  
 I do.
@@ -702,7 +702,7 @@ Oh, absolutely.
 May not have been told everything.
 
 [01:32:31] Joyce Riley:  
-But Art, how many people do you think know when an Apache helicopter, 20 Apache helicopters, are armed and are circling over a church? How many people do you think know about this? Do you think the attorney general does? Absolutely, she does.
+But, Art, how many people do you think know when an Apache helicopter, 20 Apache helicopters, are armed and are circling over a church? How many people do you think know about this? Do you think the attorney general does? Absolutely, she does.
 
 [01:32:45] Art Bell:  
 Ought to? Certainly ought to. Now it was kind of hard to tell because, as you recall, during the end days, they moved the media way, way back. Remember that?
@@ -1122,7 +1122,7 @@ And you know, I think it's important to refer the Declaration of Independence wh
 No, we don't.
 
 [02:09:30] Joyce Riley:  
-And Art, here's another thing that concerns me. I was in Tampa recently, and a couple came up to me. They were very distraught. Their son is in the military, I believe, at Fort Benning. He was going to go for warrant officer. She said that she had heard me on your show, and she said our son is going for warrant commission to fly a helicopter, she said. We're so disturbed because he was told that he must sign a statement in order to make warrant that says that he would be willing to open fire on American citizens. Now that concerns me deeply, and we've been attempting to get contact with the son who does not want to talk to me and who is very afraid, who has decided not to go for the warrant commission. But this is very serious. We know that there is Operation Urban Warrior. There's a website called `infowars.com` that has actual footage. `infowars.com` has actual footage of Operation Urban Warrior, what it is doing in our cities today. Now this is violating the Posse Comitatus, and the way they're doing it is sending in guard and reserve and putting the military underneath the direct active military underneath that, but we have to be the ones that are aware of what is happening. We have to become awakened to these things because it is us, it is our government, and I am only here because I see people's rights being violated. You know, it goes way back to the radiation experiments. I want it stopped, and I think there are thousands of people waking up and thousands of your listeners who feel the same way for the sake of our children and our grandchildren.
+And, Art, here's another thing that concerns me. I was in Tampa recently, and a couple came up to me. They were very distraught. Their son is in the military, I believe, at Fort Benning. He was going to go for warrant officer. She said that she had heard me on your show, and she said our son is going for warrant commission to fly a helicopter, she said. We're so disturbed because he was told that he must sign a statement in order to make warrant that says that he would be willing to open fire on American citizens. Now that concerns me deeply, and we've been attempting to get contact with the son who does not want to talk to me and who is very afraid, who has decided not to go for the warrant commission. But this is very serious. We know that there is Operation Urban Warrior. There's a website called `infowars.com` that has actual footage. `infowars.com` has actual footage of Operation Urban Warrior, what it is doing in our cities today. Now this is violating the Posse Comitatus, and the way they're doing it is sending in guard and reserve and putting the military underneath the direct active military underneath that, but we have to be the ones that are aware of what is happening. We have to become awakened to these things because it is us, it is our government, and I am only here because I see people's rights being violated. You know, it goes way back to the radiation experiments. I want it stopped, and I think there are thousands of people waking up and thousands of your listeners who feel the same way for the sake of our children and our grandchildren.
 
 [02:10:59] Art Bell:  
 All right, Joyce. Wildcard line, you're on the air with Joyce Riley and Art Bell. Good morning.

@@ -860,7 +860,7 @@ Yes, Art. Good morning. Calling you from New York City in Manhattan.
 New York City, the Big Apple.
 
 [01:04:31] Caller 8:  
-And Art, when are you going to get here? You've been keeping me up all night. Whenever I travel all over the country.
+And, Art, when are you going to get here? You've been keeping me up all night. Whenever I travel all over the country.
 
 [01:04:38] Art Bell:  
 Well, I don't know whether you had heard, but not long ago, we did a couple of Saturday night, Sunday morning programs on WABC in New York.

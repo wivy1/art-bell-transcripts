@@ -77,7 +77,7 @@ Right, because it's like dominoes. If they've got a process where sewage is goin
 Right.
 
 [00:19:45] Linda Moulton Howe:  
-And Art, I have some numbers to give to our Dreamland listeners for contact, both in Florida and in North Carolina. If at the bottom, I guess we're at the bottom of the hour. If
+And, Art, I have some numbers to give to our Dreamland listeners for contact, both in Florida and in North Carolina. If at the bottom, I guess we're at the bottom of the hour. If
 
 [00:19:57] Art Bell:  
 No, we're okay. So go ahead. Go ahead.

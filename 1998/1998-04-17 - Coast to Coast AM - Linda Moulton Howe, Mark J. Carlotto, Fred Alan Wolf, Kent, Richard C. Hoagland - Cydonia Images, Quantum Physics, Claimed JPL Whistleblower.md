@@ -26,7 +26,7 @@ Yeah, and I'm using his quote, not to see the light of day, and the implication,
 Sure.
 
 [00:04:26] Linda Moulton Howe:  
-At area code 21-491-9842. That's 215-491-9842 to fax me. And for those of you who prefer to write, my mailing address is Linda Moulton Howe, Post Office Box 300, Jamison, Pennsylvania. That's J-A-M-I-S-O-N, PA 18929. Again, that's P.O. Box 300, Jamison, PA 18929. And Art, I really want to thank you for giving a forum for these discussions on Coast to Coast and Dreamland. Sometimes I don't think we say that enough.
+At area code 21-491-9842. That's 215-491-9842 to fax me. And for those of you who prefer to write, my mailing address is Linda Moulton Howe, Post Office Box 300, Jamison, Pennsylvania. That's J-A-M-I-S-O-N, PA 18929. Again, that's P.O. Box 300, Jamison, PA 18929. And, Art, I really want to thank you for giving a forum for these discussions on Coast to Coast and Dreamland. Sometimes I don't think we say that enough.
 
 [00:05:15] Art Bell:  
 Oh, you bet. Thank you, Linda. You know how I work; it's all on the fly. Tonight is a very good example.

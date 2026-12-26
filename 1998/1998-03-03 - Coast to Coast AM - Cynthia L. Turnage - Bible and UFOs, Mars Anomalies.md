@@ -2261,7 +2261,7 @@ Phoenix, Arizona.
 Oh, Phoenix, okay, yeah. And that lasted for, what, 45 minutes. People came out with their video cameras they recorded the thing and yet we don't hear this on the national news. We don't hear much talk about it. Our government should be talking about this.
 
 [01:53:14] Caller 20:  
-Oh absolutely. And Art, was it one of your guests that had brought up the issue with regard to the moon? This was something that that was oh, I would guess about 13 or 14 months ago or so.
+Oh absolutely. And, Art, was it one of your guests that had brought up the issue with regard to the moon? This was something that that was oh, I would guess about 13 or 14 months ago or so.
 
 [01:53:29] Art Bell:  
 Oh, which issue about the moon, sir?
