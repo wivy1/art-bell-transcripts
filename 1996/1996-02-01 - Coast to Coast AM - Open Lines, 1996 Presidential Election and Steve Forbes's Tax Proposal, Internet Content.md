@@ -367,16 +367,28 @@ Metairie, Louisiana.
 I listen to WODT.
 
 [00:34:01] Art Bell:  
-WODT. Who that?
+WODT. Who dat?
 
 [00:34:02] Caller 4 (Catherine):  
-Who that station?
+Who dat station, right.
 
 [00:34:03] Art Bell:  
-Yes, yes, indeed. Art Bell. Yes.
+Yes, yes, indeed.
+
+[00:34:04] Caller 4 (Catherine):  
+Art Bell.
+
+[00:34:06] Art Bell:  
+Yes.
 
 [00:34:06] Caller 4 (Catherine):  
-Yes. You were talking about Hillary Clinton. A little bit. Yes. What do you? I don't think she's all that bad.
+Yes. You were talking about Hillary Clinton?
+
+[00:34:10] Art Bell:  
+A little bit, yes. What do you-
+
+[00:34:11] Caller 4 (Catherine):  
+I don't think she's all that bad.
 
 [00:34:12] Art Bell:  
 You don't?
@@ -385,19 +397,49 @@ You don't?
 No, I don't think she's a real,
 
 [00:34:15] Art Bell:  
-Real soft little sort of pussycat. Pussycat. Think so?
+Real soft little sort of-
+
+[00:34:17] Caller 4 (Catherine):  
+Pussycat.
+
+[00:34:18] Art Bell:  
+Pussycat?
+
+[00:34:19] Caller 4 (Catherine):  
+Mm-hmm.
+
+[00:34:20] Art Bell:  
+Think so?
 
 [00:34:20] Caller 4 (Catherine):  
-You know, I had a strange thing happen to me today. I went to the
+You know, I had a strange thing happen to me today. I went to the doctor for an ear-
 
 [00:34:23] Art Bell:  
-Just before you go on with that, sir. Sir. Not not all pussycats are soft. I've got a 17-pounder here who could shred you like yesterday's newspaper.
+Just before you go on with that, sir.
+
+[00:34:26] Caller 4 (Catherine):  
+Sir?
+
+[00:34:27] Art Bell:  
+Not not all pussycats are soft. I've got a 17-pounder here who could shred you like yesterday's newspaper.
 
 [00:34:33] Caller 4 (Catherine):  
 I believe you because I have a friend that has a cat like that, and I sat on my friend's bed, and the cat nearly tore me to bits.
 
 [00:34:40] Art Bell:  
-You see, there you are. So not not not all cats are gentle. Anyway, you were right. You were going to say something else.
+You see?
+
+[00:34:40] Caller 4 (Catherine):  
+Had to jump off that bed.
+
+[00:34:41] Art Bell:  
+There you are. So not not not all cats are gentle. Anyway, you were going-
+
+[00:34:45] Caller 4 (Catherine):  
+You're right.
+
+[00:34:46] Art Bell:  
+You were going to say something else.
 
 [00:34:47] Caller 4 (Catherine):  
 Yes, I I had something very strange happen to me today. I went to the doctor for an ear infection, and he wanted to give me a tetanus shot and a diphtheria shot. And
@@ -415,28 +457,40 @@ Yes.
 I was afraid I'd be dead in three days. I don't know why a terrible fear came over me. I said,
 
 [00:35:24] Art Bell:  
-And that was, excuse me, you went to the doctor yesterday?
+And that was-
+
+[00:35:25] Caller 4 (Catherine):  
+The nurse-
+
+[00:35:25] Art Bell:  
+Excuse me, you went to the doctor yesterday?
 
 [00:35:27] Caller 4 (Catherine):  
 Today.
 
 [00:35:28] Art Bell:  
-Today.
+Today?
 
 [00:35:29] Caller 4 (Catherine):  
-Yeah.
+Yes.
 
 [00:35:29] Art Bell:  
 Oh well, you've got two more days then.
 
 [00:35:31] Caller 4 (Catherine):  
-No, I didn't take it. The nurse came with the shot, and I said, "I absolutely refuse." She said, "You know what?" I said, " You
+No, I didn't take it. The nurse came with the shot,
+
+[00:35:33] Art Bell:  
+I see.
+
+[00:35:34] Caller 4 (Catherine):  
+And I said, "I absolutely refuse." She said, "You know what?" I says, "Positively not."
 
 [00:35:38] Art Bell:  
-Know what? You can do that. You can do that. I'll tell you. I'll tell you something. I've got a bad back.
+You know what? You can do that. You can do that. I'll tell you. I'll tell you something. I've got a bad back.
 
 [00:35:42] Caller 4 (Catherine):  
-I was,
+I was so-
 
 [00:35:42] Art Bell:  
 And I used to go to the hospital a lot for my back.
@@ -451,52 +505,76 @@ And every time you go to the hospital, just like clockwork, they send you in for
 Right.
 
 [00:35:52] Art Bell:  
-Well, I got sick of it, and finally, I said to one doctor one time, "Excuse me, doctor." You know, he was writing up the X-ray order. I said, "Listen, I've had a lot of X-rays. I'm beginning to be concerned. I really don't think I want to get X-rayed again." And he stopped cold. And he looked at me and he said, "You know, you're right." I said, "I am." He said, "Yeah, we don't really need to do this," and canceled it.
+Well, I got sick of it, and finally, I said to one doctor one time, "Excuse me, doctor." You know, he was writing up the X-ray order.
+
+[00:36:01] Caller 4 (Catherine):  
+Yeah.
+
+[00:36:02] Art Bell:  
+I said, "Listen, I've had a lot of X-rays. I'm beginning to be concerned. I really don't think I want to get X-rayed again."
+
+[00:36:09] Caller 4 (Catherine):  
+All right.
+
+[00:36:09] Art Bell:  
+And he stopped cold. And he looked at me and he said, "You know, you're right." I said, "I am?"
+
+[00:36:17] Caller 4 (Catherine):  
+Well, sure.
+
+[00:36:17] Art Bell:  
+He said, "Yeah, we don't really need to do this," and canceled it.
 
 [00:36:20] Caller 4 (Catherine):  
-We yeah, we have a right to refuse, you know, and I refused today. I definitely did not want that shot because I don't feel that my my day and age, I need a tetanus shot because I was afraid it would give me a tetanus. You know, it would give me the lockjaw, whatever diphtheria, whatever they wanted to give me. I just feel, you know, I heard one someone on your show one night say that he lived a healthier life and never got a cold or anything because he didn't get.
+We yeah, we have a right to refuse, you know, and I refused today. I definitely did not want that shot because I don't feel at my my day and age, I need a tetanus shot because I was afraid it would give me a tetanus. You know, it would give me the lockjaw, whatever diphtheria, whatever they wanted to give me. I just feel, you know, I heard one someone on your show one night say that he lived a healthier life and never got a cold or anything because he didn't get the shot.
 
 [00:36:44] Art Bell:  
-Well, he may be absolutely right. You may be right to have refused the tetanus shot. On the other hand, in two or three days, you may begin drooling and die a terrible twitching death.
+Well, he may be absolutely right, and you may be right to have refused the tetanus shot. On the other hand, in two or three days,
+
+[00:36:51] Caller 4 (Catherine):  
+Mm.
+
+[00:36:51] Art Bell:  
+You may begin drooling and die a terrible twitching death.
 
 [00:36:54] Caller 4 (Catherine):  
-But it wouldn't be from that. Well, that's
+But it wouldn't be from that, because I didn't take-
 
 [00:36:57] Art Bell:  
-Right. It wouldn't.
+Well, that's right. It wouldn't.
 
 [00:36:59] Caller 4 (Catherine):  
-But anyway, I wanted to go back to the question you asked earlier about how you think that the you know the end is going to come. Now that
+But anyway, I wanted to go back to the question you asked earlier about how you think that the you know the end is going to come, and-
 
 [00:37:06] Art Bell:  
-Was not me. That was
+Now that was not me. That was a caller.
 
 [00:37:08] Caller 4 (Catherine):  
-A caller. It was a caller.
+It was a caller.
 
 [00:37:09] Art Bell:  
 That's right.
 
 [00:37:10] Caller 4 (Catherine):  
-Okay, could I?
+Okay, could I comment on that?
 
 [00:37:11] Art Bell:  
-It's a. It is a cool question. Yes. How do you think if the end is going to come, it will come?
+It's a- It is a cool question. Yes. How do you think if the end is going to come, it will come?
 
 [00:37:17] Caller 4 (Catherine):  
 Yeah, I think it's going to be through chemical warfare because they said rain will fall from the heaven. Fire will fall like rain from the heaven.
 
 [00:37:24] Art Bell:  
-Fire.
+Fire?
 
 [00:37:25] Caller 4 (Catherine):  
-Fire will fall like rain
+Fire will fall like rain from the heaven.
 
 [00:37:27] Art Bell:  
-From the heaven. From heaven, I see. Huh.
+Oh, from heaven, I see. Uh-huh.
 
 [00:37:29] Caller 4 (Catherine):  
-But the world will not be completely destroyed, as you said. I think that this will be here for time indefinite.
+But the world will not be completely destroyed, as you said. I think that this will be here for- to time indefinite.
 
 [00:37:37] Art Bell:  
 Well, there'll be people left. Trouble is,
@@ -514,28 +592,34 @@ Yeah, you have a point there.
 The military
 
 [00:37:45] Caller 4 (Catherine):  
-Can do away with that.
+We can do away with that, you know.
 
 [00:37:46] Art Bell:  
-The military guys, the military guys, they'll be left deep down in the bunkers, right?
+The military guys, the military guys, they'll be left deep down in the bunkers,
+
+[00:37:49] Caller 4 (Catherine):  
+The bad guys.
+
+[00:37:50] Art Bell:  
+Right?
 
 [00:37:51] Caller 4 (Catherine):  
 We only want good guys, you know, so we can live in peace and harmony.
 
 [00:37:55] Art Bell:  
-But that is not the way it's going to work.
+Uh-huh. But that is not the way it's going to work.
 
 [00:37:57] Caller 4 (Catherine):  
-The Garden of Eden. I hope. All right,
+In the Garden of Eden, I hope.
 
 [00:37:59] Art Bell:  
-Sir. I appreciate your call.
+All right, sir. I appreciate your call.
 
 [00:38:01] Caller 4 (Catherine):  
 I enjoy talking to you, and I mean, I tried about six times. I kept getting, you know, I kept getting a ring, but then I would be disconnected.
 
 [00:38:08] Art Bell:  
-Yes, I know. Phone company.
+Yes, I know. Phone company does that.
 
 [00:38:09] Caller 4 (Catherine):  
 I was determined tonight because I have mental power, you know.
