@@ -173,7 +173,7 @@ Well, I don't think
 I know. I think those bodies, those numbers should be added immediately. Now we're talking tens, if not hundreds of thousands of bodies.
 
 [00:25:26] Caller 2 (Rittmeister Gerhard):  
-Now let's just chuck them, and you know he Dole can beat him, especially because.
+Now let's just chuck them, and you know he Dole can beat him, especially because-
 
 [00:25:32] Art Bell:  
 What do you think of Dole's change of position today? I'm curious about that.
@@ -2948,7 +2948,7 @@ Well, she's a moron who's not very intelligent. But let's face the fact: Hillary
 Well, I didn't bring up the whole thing about all the people faxed about you being the Antichrist, but now that you've done this, I'm forced to say those people might be right.
 
 [02:38:24] Caller 41 (Charles):  
-No, what I am is open. I'm open-minded, and some people cannot deal with. Some people want to live in the dark ages. And you want to know something? Those people are really the Antichrist because.
+No, what I am is open. I'm open-minded, and some people cannot deal with. Some people want to live in the dark ages. And you want to know something? Those people are really the Antichrist because-
 
 [02:38:34] Art Bell:  
 No, I really think what you just preached, Charles. If anything is is anti-American, it's not patriotic. I said anti-American, anti-American. If we had, if we still had a committee who's looking into anti-American activities, I would say that you'd be a prime candidate to come in front of a committee and be grilled until your eyeballs fell out. I mean, it's one thing to say that women should have an option to go into the workplace and do whatever they want. It's another thing to call women who choose to stay home and stay with their children because that's what they want to do, moronic. To say that you should be hauled in front of Jesse Helms and whooped publicly. West of the Rockies, you're on the air. Hello.

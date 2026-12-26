@@ -2132,7 +2132,7 @@ Yeah, that might not be exactly a very acceptable lifestyle for some people.
 May not be. The other thing that a lot of futurists I think have seen here, I think it's inevitable, is even if we were to continue these accelerated rates of growth, we ultimately spread out, and not just to the nearby planets, but between in higher Earth orbit and elsewhere, taking advantage of a lot of excess mass flying around up there in the skies and in the heavens, and convert that into big diamond shielded bubbles in which we have our own greenhouses and universes. If you look at it in that sense, you got to remember we're talking volumes.
 
 [02:13:03] Caller 2:  
-Right, we would almost have to have habitats or something because.
+Right, we would almost have to have habitats or something because-
 
 [02:13:06] Bart Kosko:  
 But my point I'm making is you can't. It would take trillions and trillions of people to crowd that space in any interesting way.

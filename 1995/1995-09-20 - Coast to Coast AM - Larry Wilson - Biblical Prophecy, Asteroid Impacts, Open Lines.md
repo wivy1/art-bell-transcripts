@@ -1372,7 +1372,7 @@ You know, I just the judge
 Warned her that if she did not start speaking English, he would call it child abuse and remove the child from the home.
 
 [01:52:39] Caller 11 (Midiana):  
-Right. Well, She was apparently she knew some English, but she was trying Spanish first because.
+Right. Well, She was apparently she knew some English, but she was trying Spanish first because-
 
 [01:52:44] Art Bell:  
 Oh no, no, no! Her English was quite good. I heard her.

@@ -2346,7 +2346,7 @@ It's justified, and it's not done to mislead. It's meant to introduce the conver
 Yeah, but it is misleading.
 
 [02:41:00] William Henry:  
-Yeah, and no, I mean it's.
+Yeah, and no, I mean it's-
 
 [02:41:02] Art Bell:  
 Yeah, but more yeah than no. I mean it is misleading. You know, I understand now what you're saying, and you ought not be afraid to come at it directly.

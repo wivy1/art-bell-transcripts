@@ -1907,7 +1907,7 @@ Mm-hmm.
 You think you could arrange that?
 
 [01:36:56] Caller 9:  
-I will. I will call him and ask him if.
+I will. I will call him and ask him if-
 
 [01:36:59] Art Bell:  
 All right. If you can lay your hands on it, you either fax me, or write me, or email me, or get to me somehow privately, and we'll set something up. All right?

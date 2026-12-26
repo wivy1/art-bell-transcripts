@@ -2013,7 +2013,7 @@ Yeah. I would hate to do that. Actually, I kind of think of it like the Brave Ne
 You know, but at fifty or sixty or seventy, you might find your view would be modified.
 
 [02:03:54] Caller 11:  
-I don't think so. I think it's.
+I don't think so. I think it's-
 
 [02:03:56] Art Bell:  
 Well, I know you don't think so, but I'm saying you might find that would be true.

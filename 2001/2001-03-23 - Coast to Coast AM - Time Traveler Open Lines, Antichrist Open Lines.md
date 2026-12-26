@@ -5053,7 +5053,7 @@ So it's a live broadcast on the internet while you're on the air.
 Yeah, absolutely.
 
 [03:22:58] Caller 39:  
-Oh, that's great because.
+Oh, that's great because-
 
 [03:23:00] Art Bell:  
 Well, that's great for some people, but not everybody has a computer, do they?

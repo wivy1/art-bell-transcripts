@@ -1896,7 +1896,7 @@ Yeah, it's pretty typical. I usually start off by letting people giving them a f
 Really?
 
 [03:07:39] Peter Davenport:  
-Honest to God, Art, it's.
+Honest to God, Art, it's-
 
 [03:07:41] Art Bell:  
 How often, Peter? This is an interesting question. Do you get people who are obviously seriously trying to feed you a line of crap?

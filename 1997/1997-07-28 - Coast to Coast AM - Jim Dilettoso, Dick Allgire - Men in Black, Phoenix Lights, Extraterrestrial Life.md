@@ -839,7 +839,7 @@ Yeah, I thought he really did a great presentation, Richard. And I'd like to ask
 They were searchlights from the opening of a bar, we had that on the air. Did you not get that part?
 
 [01:02:18] Caller 16 (Vince):  
-Yeah, I got that part, but I thought that was kind of left dangling, like it wasn't sure if.
+Yeah, I got that part, but I thought that was kind of left dangling, like it wasn't sure if-
 
 [01:02:23] Art Bell:  
 No, it was confirmed.

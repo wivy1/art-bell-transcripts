@@ -688,7 +688,7 @@ Yeah, across the inlet there.
 Really?
 
 [00:40:49] Caller 11 (Dave):  
-It erupted back in '93 and it dumped a whole bunch of ash on us here in Anchorage, but it's.
+It erupted back in '93 and it dumped a whole bunch of ash on us here in Anchorage, but it's-
 
 [00:40:55] Art Bell:  
 Oh yeah, I absolutely did hear about that. What's the latest? Are they really expecting it to?

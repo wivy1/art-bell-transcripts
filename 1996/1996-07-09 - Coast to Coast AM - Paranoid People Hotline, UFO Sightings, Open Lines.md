@@ -549,7 +549,7 @@ Oh, you don't approve of them?
 No.
 
 [00:41:24] Caller 8 (Jeff):  
-Okay. The reason I was calling is because.
+Okay. The reason I was calling is because-
 
 [00:41:27] Art Bell:  
 But then again, I don't engage in them, so I won't.

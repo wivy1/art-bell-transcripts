@@ -221,7 +221,7 @@ Yeah.
 Then it's still controversial. But if you add into the mix that they might not know what they're doing at all because the pattern is not what it's supposed to be, then you run all sorts of out of line risks.
 
 [00:23:32] Nicholas J. Begich:  
-Absolutely, and you know part of this is you're interacting with magnetic fields, natural magnetic fields that are at the closest intersection points on the poles, which is you know part of it. And that interaction, you know, that interaction is controlled by the energy inputs that come into it, and that's the sun. You know, that's the driver of most of that energy, and that varies, as we all know, based on cycles and you know energy concentrations and releases. And so, you know, can you absolutely model such a thing. I don't think so. At least I don't think we're capable of it right now. I think it's.
+Absolutely, and you know part of this is you're interacting with magnetic fields, natural magnetic fields that are at the closest intersection points on the poles, which is you know part of it. And that interaction, you know, that interaction is controlled by the energy inputs that come into it, and that's the sun. You know, that's the driver of most of that energy, and that varies, as we all know, based on cycles and you know energy concentrations and releases. And so, you know, can you absolutely model such a thing. I don't think so. At least I don't think we're capable of it right now. I think it's-
 
 [00:24:03] Art Bell:  
 But if we have hard information that their radiation pattern is not as expected,

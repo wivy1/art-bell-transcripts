@@ -2755,7 +2755,7 @@ Of course,
 We can't question that aspect of it.
 
 [02:33:03] Art Bell:  
-I think that arguing about this one scene is not really productive. I think that the overall tape that she had was devastating. I think that what happened at Waco was devastating, and I'm sorry. There's a great dispute about this one scene because.
+I think that arguing about this one scene is not really productive. I think that the overall tape that she had was devastating. I think that what happened at Waco was devastating, and I'm sorry. There's a great dispute about this one scene because-
 
 [02:33:19] Caller 31:  
 Right. Well, can I make a suggestion for yourself and anybody else out there who is listening that has the tape? Is that I'm sure for you yourself, being in broadcasting as many years as you have, you probably know somebody who works at a TV station or a production facility, and if there's anybody out there who would like to call their local TV stations or whatever and see if they can go down and take a look at it for themselves, that might at least for themselves.

@@ -1694,7 +1694,7 @@ Well, I, a mother, she gave me a dog-eared copy of Tertium Organum, and it's jus
 I see.
 
 [02:58:45] Caller 23 (Claudia):  
-And, well, because you're not familiar, now I can't really ask my question because.
+And, well, because you're not familiar, now I can't really ask my question because-
 
 [02:58:49] Eugene Mallove:  
 Oh yes, you can ask it anyway.

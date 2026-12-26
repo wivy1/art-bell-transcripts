@@ -2477,7 +2477,7 @@ I can tell I'm in the radio business, but and I can tell you, you're going to ge
 First-time callers, area 702-727-1222.
 
 [02:36:54] Caller 9 (Scott):  
-I hope you're not going to let him because.
+I hope you're not going to let him because-
 
 [02:36:56] Art Bell:  
 No, no, no, no. Look, do me a favor.

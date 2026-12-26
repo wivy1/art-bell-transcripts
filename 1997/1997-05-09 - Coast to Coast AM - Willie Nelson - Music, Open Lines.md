@@ -1236,7 +1236,7 @@ Well, I guess it is. You know, I don't think about it. I really don't think abou
 You gonna you gonna ever stop? You gonna ever go fishing, or are you gonna keep singing till you drop?
 
 [01:07:47] Willie Nelson:  
-All those things. I went fishing last Sunday for my birthday. Took my boys down to Galveston fishing. I'm not a big fisherman. I don't do that a lot, but it's it's.
+All those things. I went fishing last Sunday for my birthday. Took my boys down to Galveston fishing. I'm not a big fisherman. I don't do that a lot, but it's it's-
 
 [01:07:57] Art Bell:  
 Oh, I meant that. No, no, no. I meant that metaphorically. I mean, is the day going to come? You're going to hang your guitar up and you're going to just you know live a different life, or are you going to probably keep singing forever?

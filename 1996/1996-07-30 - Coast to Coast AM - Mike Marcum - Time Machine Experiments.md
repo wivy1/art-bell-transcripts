@@ -3070,7 +3070,7 @@ Yeah, I mean, there could be something that we could, you know, that just could 
 So what would do? Do you urge him to slow up and not do this?
 
 [01:51:32] Caller 20:  
-No, not at all. I mean, I just don't think it's possible because.
+No, not at all. I mean, I just don't think it's possible because-
 
 [01:51:35] Art Bell:  
 Well, all right, all right. Let me rephrase the question. When Madman, when Michael walks through this, what do you think will happen?

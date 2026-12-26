@@ -515,7 +515,7 @@ You know, I know it's a strange statement, and I know rings of conspiracy theory
 You mean like she wrote her own birth certificate?
 
 [00:53:25] Kent Walker:  
-Yeah, exactly, and it makes sense because.
+Yeah, exactly, and it makes sense because-
 
 [00:53:28] Art Bell:  
 Well, what's your mom's background? In other words, what did you know of your mom's background as you were growing up? She said she was born in Oklahoma.

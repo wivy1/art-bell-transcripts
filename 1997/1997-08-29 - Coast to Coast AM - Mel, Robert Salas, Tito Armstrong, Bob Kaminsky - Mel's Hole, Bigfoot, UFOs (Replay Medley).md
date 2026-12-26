@@ -314,7 +314,7 @@ It's just really great. It's really wonderful water.
 Mel, Mel, you wouldn't be pulling my leg.
 
 [00:14:05] Mel Waters:  
-No, I'm not, and I'm one. One of the reasons that I went out to the property tonight. Other than it just, you know, it's something that weighs heavily on my mind. I was afraid that after I sent the fax out, that there'd be people around there because it's.
+No, I'm not, and I'm one. One of the reasons that I went out to the property tonight. Other than it just, you know, it's something that weighs heavily on my mind. I was afraid that after I sent the fax out, that there'd be people around there because it's-
 
 [00:14:25] Art Bell:  
 Well, there may be, but we have not identified specifically where it is.

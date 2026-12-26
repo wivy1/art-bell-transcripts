@@ -2733,7 +2733,7 @@ Well, I know exactly. And let me elaborate. I when I saw it immediately, in this
 All right, we'll hold it right there, Ellen.
 
 [03:26:53] Ellen Crystall:  
-Well, I have no idea. I mean, and he's saying it could have just been a dream. It's obviously just a play on words, and we don't know if it was a dream or a real event. So, you know, it's.
+Well, I have no idea. I mean, and he's saying it could have just been a dream. It's obviously just a play on words, and we don't know if it was a dream or a real event. So, you know, it's-
 
 [03:27:08] Art Bell:  
 But see, isn't that what people say to you?

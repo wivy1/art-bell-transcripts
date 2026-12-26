@@ -142,7 +142,7 @@ Yes. He said something about maybe a I believe it was a harpoon missile.
 Couldn't have been as I told Richard during that show. that was a ship to possibly ship ship or land based to ship missile.
 
 [00:27:03] Caller 2:  
-Well, it's more of a ship to ship. I just wanted to call and clarify that up because.
+Well, it's more of a ship to ship. I just wanted to call and clarify that up because-
 
 [00:27:07] Art Bell:  
 Oh, that that got clarified many, many times over. I suggested to him that was the case, and didn't press it. And then a lot of people called in and said, "No, you were correct. It would not have been a Harpoon, but it certainly could have been a stinger or several other types of missile."

@@ -2828,7 +2828,7 @@ Well, actually, I felt really sad for the kid. He had just been moved. Apparentl
 Mm hmm.
 
 [02:21:22] Caller 29 (Sarah):  
-And I, it just, it was really chilling because.
+And I, it just, it was really chilling because-
 
 [02:21:24] Art Bell:  
 Well, all of this is, you know, it's too bad, but none of it, in my mind, adds up to grab guns, start killing fellow classmates.

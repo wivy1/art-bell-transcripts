@@ -4519,7 +4519,7 @@ Nope.
 I thought that you may have recognized his voice and was just waiting for the audio.
 
 [03:05:20] Art Bell:  
-No, and I'm pretty good with voices too. I now I know that the Area 51 caller was the same guy. Oh yes, absolutely. But Jimmy Joe, that wasn't even clear enough to know if he'd called in again. The whole call wasn't clear enough. I mean, there wasn't enough fidelity in the audio to tell if.
+No, and I'm pretty good with voices too. I now I know that the Area 51 caller was the same guy. Oh yes, absolutely. But Jimmy Joe, that wasn't even clear enough to know if he'd called in again. The whole call wasn't clear enough. I mean, there wasn't enough fidelity in the audio to tell if-
 
 [03:05:38] Caller 40:  
 Oh, you misunderstand. I'm not saying he called tonight, but back when his story was occurring to Vince.

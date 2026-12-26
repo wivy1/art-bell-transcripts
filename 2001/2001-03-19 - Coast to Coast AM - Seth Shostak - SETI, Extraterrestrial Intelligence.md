@@ -2121,7 +2121,7 @@ Well, that's the big question. Unfortunately, it almost doesn't-you know-it real
 So that's what Michio Kaku thinks, by the way.
 
 [02:13:00] Seth Shostak:  
-Well, I think he's wrong if he says that because.
+Well, I think he's wrong if he says that because-
 
 [02:13:03] Art Bell:  
 Really?

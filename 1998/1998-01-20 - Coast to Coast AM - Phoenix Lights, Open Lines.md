@@ -254,7 +254,7 @@ What for industrial use?
 I don't. I don't think they can even do that.
 
 [00:16:54] Caller 2 (Ari):  
-I know, but there's a lot of farmers that are really like going for it because.
+I know, but there's a lot of farmers that are really like going for it because-
 
 [00:16:59] Art Bell:  
 What I mean is, there is-I know there are-but there's a federal prohibition law against it, and so I don't think at the state level they could do it.

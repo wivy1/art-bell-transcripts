@@ -4754,7 +4754,7 @@ And I told them. And? And they said that seven of those were seen 20 minutes lat
 Now that is interesting.
 
 [04:18:29] Caller 41:  
-It was real. It was there, and you know not only that it was right across water because.
+It was real. It was there, and you know not only that it was right across water because-
 
 [04:18:34] Art Bell:  
 Well, I look. I first of all, I thank you. I don't doubt you for one moment. All right. The number of people now who have seen these things numbers in the millions, and so our job, in a way, and the job of the UFO Reporting Center, and the job of ufologists, I think we passed a threshold. Actually, we passed it some time ago, and the question is no longer, are they there? They are there. Millions have seen them. The questions are, who do they belong to? What are their intentions? Those are now the relevant questions. Whether or not they're there is no longer a threshold. We're beyond that. Wildcard line, you're on the air. Hi.

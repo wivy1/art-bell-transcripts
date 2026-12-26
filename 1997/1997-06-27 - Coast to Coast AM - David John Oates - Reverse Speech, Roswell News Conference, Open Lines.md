@@ -2214,7 +2214,7 @@ Well, battle is more congruent, I think, with what he was saying because it's ob
 I know, but if that man thought in his own mind that what he was issuing was babble, you know, if he understood in his own mind, subconsciously, that he was babbling, then that would be congruent. It could go either way, but I rather thought it was babble.
 
 [02:51:55] Caller 10 (Jim):  
-Well, I think they're trying to sell the idea that extraterrestrials are dangerous because.
+Well, I think they're trying to sell the idea that extraterrestrials are dangerous because-
 
 [02:52:01] Art Bell:  
 Well, maybe they are. I don't. I'm not necessarily. I certainly haven't made up my mind. A that they even exist here on Earth, and B, if they do, I would say it's a good fifty-fifty proposition. I mean, they may not have our best interests in mind, you know.

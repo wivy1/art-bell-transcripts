@@ -1975,7 +1975,7 @@ But as far as the rapture goes, I don't personally believe in it. I know a lot o
 How do you feel about the Antichrist depiction in Revelation?
 
 [02:33:34] Sean David Morton:  
-Well, that's a whole other ball of wax because.
+Well, that's a whole other ball of wax because-
 
 [02:33:37] Caller 17:  
 Sorry, you. I heard you mentioned also about the chip implantation, which I emailed Art about a couple weeks ago, right. I also got into my own.

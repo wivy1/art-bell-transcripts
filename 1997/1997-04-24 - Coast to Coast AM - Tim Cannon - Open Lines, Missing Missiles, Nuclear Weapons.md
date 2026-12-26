@@ -4134,7 +4134,7 @@ That all?
 Yep. Well, they're wishing they'd done more.
 
 [02:33:23] Caller 53:  
-Oh yeah. Well, I would have figured you would have gone about a quarter of a million because.
+Oh yeah. Well, I would have figured you would have gone about a quarter of a million because-
 
 [02:33:27] Art Bell:  
 No, you don't start out that way. They had no way of knowing that it would go in two weeks. I mean, that's ridiculous. It just went whoosh.

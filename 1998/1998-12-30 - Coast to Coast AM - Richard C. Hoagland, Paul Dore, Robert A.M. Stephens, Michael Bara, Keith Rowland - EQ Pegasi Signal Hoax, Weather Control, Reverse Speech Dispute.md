@@ -1463,7 +1463,7 @@ Well,
 It costs us at Enterprise a great deal of money because all the throughput on our website is free. Everybody who downloads all this data, all these images, all these graphics, everything they do it at our expense. This has cost us a great deal of money. We have not benefited in any discernible way other than finding.
 
 [01:03:31] Paul Dore:  
-I beg to differ because.
+I beg to differ because-
 
 [01:03:32] Art Bell:  
 Okay, Paul. In what way do you see he's benefited from this?

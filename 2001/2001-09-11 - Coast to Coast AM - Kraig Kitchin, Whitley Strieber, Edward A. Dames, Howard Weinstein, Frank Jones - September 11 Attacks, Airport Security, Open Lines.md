@@ -1128,7 +1128,7 @@ It's just-
 This. I don't understand this. I never have understood these random killing things. And that's you know that's the way it seems. I mean, it's obviously murder with some sort of terrorist purpose. Although I cannot imagine what kind of agenda is forwarded by this kind of act. But I mean, it's in the minds of those who did it. Obviously, they had their reasons. But in my mind, I can't comprehend it.
 
 [01:26:26] Caller 18 (Tony):  
-You know, before this happened, I wasn't scared. But honestly, I'm scared. I don't know what's going to happen next. You know. You know the advances in technology. All they have to do is push a button. You know, and I'm just I'm scared because.
+You know, before this happened, I wasn't scared. But honestly, I'm scared. I don't know what's going to happen next. You know. You know the advances in technology. All they have to do is push a button. You know, and I'm just I'm scared because-
 
 [01:26:40] Art Bell:  
 Well, of course, that's the goal of a terrorist to produce terror and to produce statements of fear. It's like the one you made. I'm Art Bell.

@@ -2966,7 +2966,7 @@ I know.
 See, if you've been listening, you know this is my timeline.
 
 [02:44:16] Caller 17 (Pat):  
-I know. It was because I called back because.
+I know. It was because I called back because-
 
 [02:44:18] Art Bell:  
 Yeah, but you're violating a basic principle of nature here by calling on my timeline. All right. Don't laugh. All right. This is a very serious violation. All right. All right.

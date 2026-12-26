@@ -1118,7 +1118,7 @@ The most incredible shot. That's the most incredible shot we have yet of a rod. 
 All right, I'm buffering. I think we're starting to get challenged for bandwidth. I could be wrong, but it's taking a while to buffer here. I really want to see this.
 
 [01:15:19] Jose Escamilla:  
-That shot. I'm telling you that if.
+That shot. I'm telling you that if-
 
 [01:15:21] Art Bell:  
 Oh, here it is. Here it is. Okay, so there's the guy falling. Yeah. I saw a rod go by him.

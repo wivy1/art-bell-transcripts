@@ -685,7 +685,7 @@ Yes.
 Based on everything that you've spoken about tonight, how do you think that this relates to what Dr. Jonathan Reed experienced when he came upon the being in the forest and the artifact that he found with the being and the claims that he has surrounding that artifact when placed on his wrist? And I'll take my answer off the air.
 
 [03:09:38] Art Bell:  
-Okay. I don't even know if you are familiar with the Reed story or not, but it's.
+Okay. I don't even know if you are familiar with the Reed story or not, but it's-
 
 [03:09:42] Linda Moulton Howe:  
 Oh yeah. I had a very, very long discussion with him at the Eureka Springs conference in Arkansas, only a year or two after you had interviewed him on Coast to Coast and all, and there were so many details that he said that seemed firsthand experience, but there were so many questions that seemed logical to me that he couldn't answer, and that I've always felt that after talking with him, that it is one of the most confusing cases that I've ever had a chance to talk with the person who experienced it in depth and have come away with a sense that I have no idea what really happened, and I don't know if you ever came to that conclusion or not.

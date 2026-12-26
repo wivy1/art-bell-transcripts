@@ -341,7 +341,7 @@ And I think it has more to do with a perception of the country you're in, with t
 I guess it does, but I'm not from France. And I, after watching the interview tonight, I could just say to myself, "What idiots we are for allowing ourselves to be diverted for a full year from things that were really important for this idiotic teenage-like sexual diversion."
 
 [00:39:26] Caller 4:  
-Well, it seems to be the way things been going ever since the Gary Hart Donna Rice thing, and I'm just wondering if.
+Well, it seems to be the way things been going ever since the Gary Hart Donna Rice thing, and I'm just wondering if-
 
 [00:39:33] Art Bell:  
 Well, Gary Hart wasn't - Gary Hart was an idiot. He, you know, he turned to the press when he knew he was going around. He said to the press, "Follow me around, be my guest." They did.

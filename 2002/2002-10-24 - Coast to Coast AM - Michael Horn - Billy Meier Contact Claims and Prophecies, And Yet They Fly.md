@@ -455,7 +455,7 @@ It goes on for a lot longer, but I think lot of people, if they want to,
 It's on the website.
 
 [00:42:49] Michael Horn:  
-Yeah, and I don't know if you could detect that even in that playing, there were birds chirping in the background a little bit. But it's quite a curious thing. Now, again, people can say, "Well, it's you know anybody can do that." If you can make those sounds and have them read out in oscilloscopes and spectrum analyzers the way that this sound recording does, I think we'll all be very interested to see how it's.
+Yeah, and I don't know if you could detect that even in that playing, there were birds chirping in the background a little bit. But it's quite a curious thing. Now, again, people can say, "Well, it's you know anybody can do that." If you can make those sounds and have them read out in oscilloscopes and spectrum analyzers the way that this sound recording does, I think we'll all be very interested to see how it's-
 
 [00:43:08] George Noory:  
 How do you think- how do you think, Michael, they were generated? Was were the crafts spinning? Was or was it just emanating from the UFO?

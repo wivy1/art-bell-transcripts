@@ -249,7 +249,7 @@ No, you're right. I mean, again, most of the reports I have of when the men in b
 That's what I was going to say.
 
 [00:44:23] Nick Redfern:  
-Yeah, you know, and they kind of look like pale-faced vampires, so I do wonder if.
+Yeah, you know, and they kind of look like pale-faced vampires, so I do wonder if-
 
 [00:44:28] Art Bell:  
 Well, you know what, Nick. Maybe when you look through that little peephole at them, instead of seeing three little five-foot guys dressed eerily, they see instead either a friendly neighbor or perhaps a relative, and of course then they open the door and just say, "Come on in."

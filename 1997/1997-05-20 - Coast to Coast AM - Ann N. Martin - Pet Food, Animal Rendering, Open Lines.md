@@ -3205,7 +3205,7 @@ With you.
 Sure.
 
 [03:13:09] Caller 37 (Paul):  
-Well, you know, when I call you up, a Well, a lot of times it disconnects me right away, and I'm just wondering if.
+Well, you know, when I call you up, a Well, a lot of times it disconnects me right away, and I'm just wondering if-
 
 [03:13:19] Art Bell:  
 Well, here's how it goes. I'll explain it to you straight out and honest. All right?

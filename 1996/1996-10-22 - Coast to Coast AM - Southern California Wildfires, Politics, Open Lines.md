@@ -2709,7 +2709,7 @@ Haven't heard it for quite a while. Well, we can only pick you up.
 Well, I'm not exactly sure what you're talking about. Once every 24 hours.
 
 [01:56:01] Caller 40 (Jeanette):  
-Yes, that's a specialty discount type thing, and I haven't heard it for quite a while. I don't know if you dropped it or if.
+Yes, that's a specialty discount type thing, and I haven't heard it for quite a while. I don't know if you dropped it or if-
 
 [01:56:08] Art Bell:  
 Well, what is it? What is it a commercial for?

@@ -404,7 +404,7 @@ And backwards. Stunning reversal! And obviously she wasn't lying.
 Obviously.
 
 [00:46:07] David John Oates:  
-Obviously, our house is on fire. She was trying to communicate that as best as she could. Now I'm just going to play one other section. A lot of the filing cabinets being shuffled is very difficult to hear, primarily because.
+Obviously, our house is on fire. She was trying to communicate that as best as she could. Now I'm just going to play one other section. A lot of the filing cabinets being shuffled is very difficult to hear, primarily because-
 
 [00:46:22] Art Bell:  
 Oh, just before you play it, I've got a piece of email here. I want to read you. It says, "Dear Art, get real. How can there really be words in reverse? Does this mean that everything that I was taught about music when I was little is true? I want to believe. I can hear it, but I can't believe it. Keep up the good work, Art. So, how do you answer him?

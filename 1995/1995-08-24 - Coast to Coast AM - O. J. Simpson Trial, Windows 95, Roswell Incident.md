@@ -953,7 +953,7 @@ Yeah. Well, you see, what I worried about there was first, if I can spend a minu
 Yes.
 
 [01:29:08] Caller 12:  
-Is basically inadmissible because.
+Is basically inadmissible because-
 
 [01:29:11] Art Bell:  
 No, it isn't.

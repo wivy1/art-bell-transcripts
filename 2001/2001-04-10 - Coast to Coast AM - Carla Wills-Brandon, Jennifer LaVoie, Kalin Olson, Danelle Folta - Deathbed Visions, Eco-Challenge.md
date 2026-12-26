@@ -1247,7 +1247,7 @@ Okay, good.
 Then you know all about it. He measured up to three quarters of an ounce of difference in weight at the instant of death, which could not be accounted for by any gases, fluids, any other sort of anything. They were on a table where everything was retained, and inevitably they lost a half to three quarters of an ounce of weight, and it just boggles the mind to begin thinking of the soul or the substance, the life substance, whatever it is, as having physical mass or weight.
 
 [01:35:29] Carla Wills-Brandon:  
-Okay, now I'm going to find this because.
+Okay, now I'm going to find this because-
 
 [01:35:31] Art Bell:  
 How did you deal with that?

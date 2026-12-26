@@ -1880,7 +1880,7 @@ Hey, how you doing? Anyway, I'd like to give you some. I've been listening to yo
 Did they now?
 
 [01:49:22] Caller 35:  
-Yeah, and I don't think it's.
+Yeah, and I don't think it's-
 
 [01:49:23] Art Bell:  
 Oh, I remember that. I remember. Yes.

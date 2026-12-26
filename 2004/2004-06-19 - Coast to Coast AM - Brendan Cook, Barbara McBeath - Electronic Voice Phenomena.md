@@ -2570,7 +2570,7 @@ Yeah.
 How many requests, on average? I suppose when you do programs, you probably get a number of requests to come and check out a certain location, don't you?
 
 [02:46:05] Barbara McBeath:  
-Yes, and it's just overwhelming. I mean, there's no way five people could respond, and you know, plus there's a lot of traveling involved. The locations are not close to where we are, and since we fund ourselves, it's.
+Yes, and it's just overwhelming. I mean, there's no way five people could respond, and you know, plus there's a lot of traveling involved. The locations are not close to where we are, and since we fund ourselves, it's-
 
 [02:46:22] Art Bell:  
 Well, do you allow people to send you funds to travel to a location? That would seem reasonable.

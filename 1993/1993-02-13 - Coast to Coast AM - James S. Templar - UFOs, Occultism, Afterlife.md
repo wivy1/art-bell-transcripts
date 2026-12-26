@@ -1755,7 +1755,7 @@ Well, this is actually a form of how magic works. A lot of people do this in the
 Wouldn't that be in a more perfect world where psychic abilities were verified? Wouldn't that be a horrendous invasion of privacy?
 
 [01:37:38] James S. Templar:  
-Well, it is, and if you're doing these for any negative things, any purposes or for egotistical purposes, this is against the general code of occultism. But we're being brainwashed all the time by the media and by television, by advertising. You know, we're all taking this in constantly, so it's.
+Well, it is, and if you're doing these for any negative things, any purposes or for egotistical purposes, this is against the general code of occultism. But we're being brainwashed all the time by the media and by television, by advertising. You know, we're all taking this in constantly, so it's-
 
 [01:37:55] Art Bell:  
 How many people are walking around making important decisions based not on their original thought, but on somebody's psychic suggestion?
@@ -1833,7 +1833,7 @@ Redlands, huh.
 I find it quite interesting. I'm And I'm 50, and I've been involved in the esoteric study since I was 20, and I was a practicing lay hypnotist doing hypnotherapy and also past life for about 18 years. I find that you're very credible, and I'm going to be in Palm Springs Wednesday. Is there a chance that I can meet with you or contact your organization?
 
 [01:40:50] James S. Templar:  
-Yeah, the 800 number and so forth. You can contact us, and we'll see if.
+Yeah, the 800 number and so forth. You can contact us, and we'll see if-
 
 [01:40:53] Art Bell:  
 All right, we'll give out the 800 number here in a moment, sir. Copy it down. You can make private contact that way. How's that?

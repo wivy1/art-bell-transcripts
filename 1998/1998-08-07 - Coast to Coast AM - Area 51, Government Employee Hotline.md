@@ -1156,7 +1156,7 @@ You're doggone right. Yeah.
 And if he still has that book, you and I need to talk privately. You think you could arrange that?
 
 [00:49:30] Caller 8:  
-I will. I will call him and ask him if.
+I will. I will call him and ask him if-
 
 [00:49:32] Art Bell:  
 All right. If you can lay your hands on it, you either fax me or write me, or email me or get to me somehow privately, and we'll set something up. All right?

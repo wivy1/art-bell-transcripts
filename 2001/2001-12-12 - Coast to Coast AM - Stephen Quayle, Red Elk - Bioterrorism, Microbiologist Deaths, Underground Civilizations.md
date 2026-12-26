@@ -1955,7 +1955,7 @@ Hello. This is Matt from Rochester. I just had a question about the levitation a
 You apparently you didn't hear the first part of the show, right?
 
 [02:15:49] Caller 3 (Matt):  
-I heard it on and off. I'm here at work, and actually a bunch of people came in and they laughed when you said when you were talking about the levitation. So that's why it interested me because.
+I heard it on and off. I'm here at work, and actually a bunch of people came in and they laughed when you said when you were talking about the levitation. So that's why it interested me because-
 
 [02:15:59] Art Bell:  
 All right, well then listen. If I got it right, this has been passed down for more generations almost than we can count. This all this knowledge about the lower world, apparently about levitation and flying, all of it, isn't that right?

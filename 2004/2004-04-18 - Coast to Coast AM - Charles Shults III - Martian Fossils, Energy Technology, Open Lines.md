@@ -1346,7 +1346,7 @@ Yeah, well, it's unlimited, and then there's the other problem: is where's all t
 Well, I don't know if it's limited or unlimited.
 
 [01:56:43] Caller 2 (Daniel):  
-Well, we find that in storing the material away, we can store terabytes, huge amounts of information in the machine because it's nonlinear. You're stacking it in there. It's interconnected and associative memory, so that it's.
+Well, we find that in storing the material away, we can store terabytes, huge amounts of information in the machine because it's nonlinear. You're stacking it in there. It's interconnected and associative memory, so that it's-
 
 [01:56:59] Art Bell:  
 But he said you're operating with less than a DVD there, buddy.
