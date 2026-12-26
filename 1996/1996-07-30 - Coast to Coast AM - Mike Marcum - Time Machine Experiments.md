@@ -2775,7 +2775,7 @@ Okay.
 Madman Marcum is my guest. We will be back.
 
 [01:41:25] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [01:42:10] Art Bell:  
 The audience may be reminded that the Sony Corporation began in a garage in Tokyo. Madman has a garage in Saint Joseph, Missouri. There, something is destined to occur that one way or the other will change his life or even end it. And we will be there, videotaping it. All right, Madman, are you there?

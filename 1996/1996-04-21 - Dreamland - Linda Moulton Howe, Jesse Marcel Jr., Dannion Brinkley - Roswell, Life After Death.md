@@ -157,7 +157,7 @@ You're welcome.
 Take care. See you next week. All right, there you are. Coming up on tonight's Dreamland is Dannion Brinkley. Yeah, he's really something. Just back from Lima, Peru, and we're going to catch him about an hour and a half or so off the airplane. I'm Art Bell. This is Dreamland.
 
 [00:20:31] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:20:53] Art Bell:  
 Certainly is. Best-selling author and world-renowned speaker Dannion Brinkley lives in South Carolina. That's where he does hospice work, carries on the work he was called to do, and researches alternative medical therapies. Brinkley works closely with the National Institutes of Health, Board of Compatible and Alternative Medicine, to create a better perspective on wellness. Doctor Raymond Moody's most noted student of the near-death experience, Dannion's had two near-death experiences after being struck by lightning and during open-heart surgery, 14 years apart. He is the co-author of the international bestseller "Saved by the Light," and on a regular basis around the national media circuit, he's lectured at numerous colleges and universities, has appeared on such national TV shows as Oprah, Larry King Live, and Unsolved Mysteries. In a moment, Dannion Brinkley. Well, all right, here we go to Dannion Brinkley. I know he's back from Lima, Peru. Hi, Dannion.
@@ -568,7 +568,7 @@ You're not going to run me off, are you?
 No, no. We'll be right back. This is Dreamland.
 
 [00:59:15] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the Wildcard Line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the Wildcard Line at 702-727-1295. This is the CBC Radio Network.
 
 [01:00:01] Art Bell:  
 Good evening from the High Desert. My guest, Dannion Brinkley. He'll be right back.

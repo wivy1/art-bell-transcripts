@@ -1124,7 +1124,7 @@ Yeah, I guess I do. I've heard the term, but I haven't really focused on it, and
 Okay. All right. Look, I want to thank you for being here tonight. We're coming toward the end of the show, and give out your website again, please.
 
 [02:17:44] Peter Davenport:  
-Yeah. The website for the National UFO Reporting Center is ufocenter dot com. U F O C E N T E R dot com. And the telephone hotline is area code two zero six for Seattle 206-722-3000 206-722-3000.
+Yeah. The website for the National UFO Reporting Center is ufocenter dot com. U F O C E N T E R dot com. And the telephone hotline is area code two zero six for Seattle 206-722-3000, 206-722-3000.
 
 [02:18:10] Art Bell:  
 All right. Well, you know, again, Peter, I'm going to leave you with this. In all the years I've interviewed you, and all the intervening years that I haven't, tonight marks some of the most profound statements of belief, I guess, that you've made, I think, in your entire career.

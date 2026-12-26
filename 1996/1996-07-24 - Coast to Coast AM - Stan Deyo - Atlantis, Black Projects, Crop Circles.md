@@ -113,7 +113,7 @@ And there was another thing.
 All right, the other thing we'll have to hold until after the break, as will you. Stay right there. This is CBC.
 
 [00:19:57] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [00:20:21] Art Bell:  
 Now that's Ross Mitchell, and you can't really ask him a question. I was joking. I said if you could ask God or Ross Mitchell a question, what would it be? He just sounds like God. And you know something? I've talked to Ross a million times on the phone, and he never-that is his voice. That's not a put-on or deepened voice. When you talk to him on the phone, and you hear that voice, you go, "Oh my God, that really is your voice." Anyway, open lines all night long tonight, and I've got a couple of items for you here in a moment. Right now, back to my caller. You're back on the air, sir.
@@ -446,7 +446,7 @@ And he says, you know what? If you don't eat this clay, dolomite, you know, calc
 All right, listen, Stan. We're up here at the top of the hour, so I'm going to put you on hold. You can go relax for about eight minutes or something, and we'll come back and do another hour. Stan Deyo, surprise from Perth, Australia. By the way, with respect to the question that that I had asked earlier, if you could ask God one question, I've got a response from Whittier, California. From Veda, Veda in Whittier says, "Dear Art, if I had a chance to ask God one question, I'd ask why He made celery low calorie and hot fudge sundaes high calorie. Seems it would have been just as easy to reverse them. She makes a good point, and it would have made life so much easier for those of us on Earth. But then again, maybe God, in His wisdom, decided that why should it be easy for them? You know they had it that way in the garden, and now they're out. So we'll reverse it. Maybe it was that way in the garden. We'll be back.
 
 [00:40:24] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:40:46] Art Bell:  
 It certainly is. Surprise guest Stan Deyo from Perth, Australia, on our international line, and I thought I would let you ask him some questions. Stan has a fascinating background. Big announcement: beginning Monday, we go on the air in Washington, D.C. I wonder what they're going to think of all this back in D.C. Anyway, back to Stan Deyo, and if you have questions for him about Australia or about his work, and he's done some pretty strange stuff, including remote viewing. All right, back now, all the way to Perth, Australia. Stan, is Perth a cool place to live?
@@ -1060,7 +1060,7 @@ Sure.
 All right, we'll do some more then. Stan Deyo from Perth, Australia. He'll be back. We'll be back. This is CBZ.
 
 [01:21:17] Ross Mitchell (recording):  
-Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:21:39] Art Bell:  
 It absolutely is, and I'll tell you, this is turning into one of those magical broadcast nights. You're not going to believe it. Ron in Birmingham, Alabama, sent me a fax and says, "Dear Art, maybe in quotes, they will tell you you should mind your own bismuth."
@@ -1953,7 +1953,7 @@ No problem. Been a great afternoon or evening.
 Take care. Take care, Stan. That's Stan Deyo in Perth, Australia. The unexpected. Always. This is CBC.
 
 [02:01:22] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:44] Art Bell:  
 It is, and if you want to reach us internationally, get hold of the AT&T operator for your country. Get the country code or the AT&T operator, and dial 800-893-0903. That's the toll free from anywhere in the world international number 800-893-0903. Good to be back, man. What a night. That's talk radio. You never know. You really never know. Anyway, welcome back. I've got a couple of confirming faxes for you here. Hello, Art. Hate to ask, but you had a caller from Alaska that was saying the HARP project was active. I know what you've said, HARP is doing or going to be doing, but what is the intended purpose of HARP? Well, it's aural heating, ionospheric heating. I can't tell you. I know the whole purpose. Mapping underground bunkers, weird stuff. Also, you had a guest on a while back that mentioned there would be an increase in severe weather in North America. Thought you'd like to know that according to the National Weather Service here in Denver, we have had five times the tornadoes in Colorado than usual. Bruce in Denver listening to Kau. Thank you, Bruce. Then this, and I'm going to foul the name. I'm sorry. I'm not good with Hawaiian names. You'd think I would be with my wife, but I'm not. She can do it. I can't. This is from something called NewsWatch, Scientist, Hawaiian Volcano Observatory, Hawaii. A week-long series of earthquakes at Loi, L O I H I, Lohee probably, maybe, the underwater volcano off the southern southeast coast of the Big Island has scientists very puzzled. They say there is a chance the activity could end up generating a tsunami. It is 20 miles offshore from the Big Island, and its peak is 3,200 feet below the ocean. Since 10 p.m. on July 16th, the observatory has recorded 1,500 earthquakes from that area. None were felt on land, but be assured it is going on. So watch yourselves there. Also, this a Alaska tsunami warning from the tsunami warning center, NOAA. They say this is an information message. No action required. An earthquake, preliminary magnitude 5.1. By God, here it is. Occurred at 1533 ADT. That's Alaska Daylight Time, on July 24th. The earthquake felt strongly on Adak Naval Air Facility. No damage or injuries have yet been reported. Evaluation: the magnitude is such that a tsunami will not be generated. This will be the only bulletin issued. So they have had that earthquake. Yikes. Stan was dead on the money on that one as as well. Interesting. East of the Rockies, you're on the air. Back to open lines. Hi.
@@ -2826,7 +2826,7 @@ Okay. illegal narcotics. That biological and chemical warfare. That's being. Tha
 Well, that's true. So I guess, I I guess you're not exactly living within the spirit of what I said, so I'm going to do like everybody else did and cut you off. Not because I want to cut you off, because I've got a newscast. Thank you. We'll be right back.
 
 [02:39:36] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
 
 [02:39:58] Art Bell:  
 It sure is. Good morning, everybody. I'm Art Bell. East of the Rockies, you are upon the air. Hello.

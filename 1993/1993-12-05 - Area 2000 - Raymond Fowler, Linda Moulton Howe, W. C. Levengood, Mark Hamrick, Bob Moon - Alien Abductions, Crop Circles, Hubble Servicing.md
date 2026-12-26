@@ -693,7 +693,7 @@ From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 [01:20:00] Art Bell:  
 Good evening from Las Vegas. You're listening to Area 2000 on the Talk of the West KDWN Radio. All right, here it is. The phones are going open in the metropolitan area of Las Vegas. You can reach us at 383-8255, 8255.
 
-If you're calling from outside the state, toll free, it's 1-800-338-8255 1-800-338-8255.
+If you're calling from outside the state, toll free, it's 1-800-338-8255, 1-800-338-8255.
 
 The wild card lines are area code direct dial, in other words, area code 702-385-7214, 7214.
 

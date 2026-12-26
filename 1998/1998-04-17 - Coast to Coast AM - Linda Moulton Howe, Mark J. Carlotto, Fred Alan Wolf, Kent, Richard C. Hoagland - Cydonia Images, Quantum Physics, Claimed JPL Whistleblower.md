@@ -1591,7 +1591,7 @@ Take care, Kent.
 Yes, sir.
 
 [02:12:04] Ross Mitchell (recording):  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222 702-727-1222. Now, here again is Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First-time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [02:13:00] Art Bell:  
 Good morning. This is a little bit of new bumper music that I thought you might want to sample. I heard it, I don't know, about two three weeks ago and fell in love with it. So tonight, here it is. Listen to a little.

@@ -1640,7 +1640,7 @@ I had - that would have been my assumption also, Art. But I, in some reading and
 All right, Howard. Hold on. We're at the bottom of the hour. When we come back, we're going to begin taking calls. If you have questions for somebody who was on one of the more interesting nuclear attack boats we've ever put in the water, now would be a good time. This is Coast to Coast AM.
 
 [01:31:30] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 From east of the Rockies, 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:32:38] Art Bell:  
 I thought that this might be good submarine bumper music, huh? The Sounds of Silence, running silent, running deep, and all that. Listen, this Friday I'm going to carry through on a promise. This Friday night, Saturday morning, we're going to do nothing but tell ghost stories. Assuming we're not at war, and it's hard to assume, we will do that this coming Friday. So you might tell your friends. And when we do ghost stories, we do serious ghost stories, believe me. Back now to Howard Weinstein. Howard, I have two questions. Then we're going to go to the phones if you're up for it.
@@ -2429,7 +2429,7 @@ All right, listen, caller, hold on. We'll come back and address that issue in ju
 This is Coast to Coast AM, and this, of course, is Crystal Gayle. Stay right where you are.
 
 [02:10:02] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295 to reach Art from outside the U.S. First, dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first, dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:10:46] Art Bell:  
 Good morning, everybody. Howard Weinstein is my guest. He was a radioman on board the Pargo. The commander of the Pargo was J. H. Patton. He was a technical advisor to The Hunt for Red October. So, if you've ever wondered what it's like to be on a sub, this is your night. All right. Once again, here is Howard. Howard, we had a caller on the line. Caller, are you still there?

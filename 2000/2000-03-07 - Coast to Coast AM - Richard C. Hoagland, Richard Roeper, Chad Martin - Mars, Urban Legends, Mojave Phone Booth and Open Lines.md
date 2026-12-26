@@ -1841,7 +1841,7 @@ Good night. So next time you hear something that sounds like it should be true, 
 Wanna take
 
 [01:56:00] Ross Mitchell (recording):  
-A ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+A ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:56:35] Art Bell:  
 And you know what? This one is not an urban legend. They played this again and again and again at Waco. And if you listen to the words, it's pretty chilling. They played it again and again and again. You got to sit and actually have to listen to the words of this.

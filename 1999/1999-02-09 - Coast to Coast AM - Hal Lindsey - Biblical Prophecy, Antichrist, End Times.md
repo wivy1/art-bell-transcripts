@@ -1367,7 +1367,7 @@ I rather doubt that it's going to be in the same form we know it now.
 Were it to continue, that that would be an absolute truth, though. All right, Hal Lindsey, hold on, we're at the bottom of the hour, and I am going to begin opening the lines now. So many questions for Hal Lindsey, I know. So pick your line, folks, and join us from the high desert where the winds are howling this night. Indeed, they're howling. I'm Art Bell. This is Coast to Coast AM.
 
 [01:39:03] Ross Mitchell (recording):  
-To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222 from east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:39:49] Art Bell:  
 This kind of sums it up pretty well, I suppose. Somebody writes the following: Oh, gee, the perfect match. Hal Lindsey, who thinks the Bible is literal, and Art Bell, who thinks Star Trek is literature. Welcome back, Hal.

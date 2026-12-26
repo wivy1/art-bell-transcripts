@@ -2130,7 +2130,7 @@ All right, holding you are then. Jupiter. We'll talk about it when we come back.
 From the Kingdom of Nye, This is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:27:51] Art Bell:  
-It is welcome back, everybody. We own the night. This is unscreened, spontaneous, as it happens, talk radio. If you'd like to join us, pick up a telephone. First-time callers at area code 702-727-1222 702-727-1222. The wildcard lines area code 702-727-1295, and then finally toll-free, of course, it's 1-800-618-8255. Back now to our caller, and hello, you're back on the air. Thank you for waiting. Is something wonderful or strange about to occur on Jupiter?
+It is welcome back, everybody. We own the night. This is unscreened, spontaneous, as it happens, talk radio. If you'd like to join us, pick up a telephone. First-time callers at area code 702-727-1222, 702-727-1222. The wildcard lines area code 702-727-1295, and then finally toll-free, of course, it's 1-800-618-8255. Back now to our caller, and hello, you're back on the air. Thank you for waiting. Is something wonderful or strange about to occur on Jupiter?
 
 [02:28:36] Caller 29:  
 Well, here's the deal, okay, Art. Everything that I've read, like I say, from my astronomy magazines plus the books that I have on Jupiter, they claim that really, there's even if something very large hit it, it wouldn't explode or or be destroyed because of the fact that the surface of it is a more of a liquid surface and a gaseous surface than anything else.

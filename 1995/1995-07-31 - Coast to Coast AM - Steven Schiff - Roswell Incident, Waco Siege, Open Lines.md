@@ -2316,7 +2316,7 @@ All right, sir. Thank you. I'm not sure it's a dastardly deed, and I'm not sure 
 So try it. Let me repeat one other number because this is critical. The cutoff is tomorrow for our newsletter. If you want the issue with the incredible Roswell photographs, and let me tell you, the four best photographs, we'll get all five in there, but the four best are going to take a full half page each. Check it out. Deadline time is now. Call 1-800-917-4278. If you want those photographs, the copy of the newsletter with those photographs, you've got to you've got to do it now. 1-800-917-4278. Just keep trying.
 
 [02:47:08] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:47:32] Art Bell:  
 Actually, it certainly is live, unscreened talk radio all night long from the high desert to the nation and well beyond. I might add.

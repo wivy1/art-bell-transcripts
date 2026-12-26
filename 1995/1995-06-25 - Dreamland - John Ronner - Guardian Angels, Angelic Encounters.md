@@ -239,7 +239,7 @@ And here's the Talk 102 forecast for Central Illinois. Look for partly cloudy sk
 This is Talk 102. Think of us as food for the mind.
 
 [00:24:42] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255 1-800-618-TALK. First-time callers, area code 702-727-1222 702-727-1222, or the wildcard line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:25:13] Art Bell:  
 Now again, here I am. Hi everybody. Back to John Ronner in just one moment.
@@ -558,7 +558,7 @@ And the Talk 102 forecast for Central Illinois calls for partly cloudy skies ton
 Don't go changing. You're right where you should be. Talk 102.
 
 [01:03:25] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First-time callers, area code 702-727-1222 702-727-1222, or the wildcard line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:03:56] Art Bell:  
 Now again, here I am. Want to add, and we're going to talk about photography in just a moment. It's very interesting question. I have a special photograph from a lady who claims that it is a photograph of God, and that this, and doggone if it doesn't look like God too, but that this image that you will see on the photograph was not there when the picture was taken. Now we've got that on our bulletin board service, and you can download it and look for yourself. Bulletin board is open 24 hours a day, and if you would like to call it, it is area code 702-727-1709, 702-727-1709.
@@ -877,7 +877,7 @@ Mm-hmm.
 But it seems to me like since my father died about four years ago, at first I started seeing him in a lot of dreams, and he would lead me to people that I would think of as teachers. And I never could remember what they said when I woke up. And now it seems like it's gotten, you know, much more and to the point of where I'm asking specific questions and testing things out during the day, and it seems to be working.
 
 [01:23:03] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:23:27] Art Bell:  
 Yes, it is, and I want to remind people I'm getting faxes asking me the Richard Hoagland program that was on the regular syndicated weeknight show. This last Friday night, Saturday morning, may be ordered. You may get a copy of the latest Richard Hoagland show. A lot of just packed full of new information, or you can get a copy of the program you're hearing right now, or any other Dreamland program, or one more, or you can get a subscription to our newsletter, which is $29.95 a year, and is now coming out with color photographs. I might add of our Orient trip in the next issue if you get it ordered now. The number to call for all of this is 1-800-917-4278. Now that line's open now or 24 hours a day. Write it down, please. 1-800-917-4278.

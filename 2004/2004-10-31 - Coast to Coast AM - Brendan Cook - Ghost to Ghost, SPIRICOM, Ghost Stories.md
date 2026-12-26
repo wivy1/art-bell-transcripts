@@ -1391,7 +1391,7 @@ Subscribe to After Dark. Call toll free 1-888-727-5505.
 Yeah, it's only gonna take about a minute or so
 
 [02:11:04] Ross Mitchell (recording):  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222 to talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:45] Art Bell:  
 Good evening. Earlier, you heard the voices of the dead. You really did, and now you're hearing stories about the dead. The whole thing is very disturbing. There's no two ways about it. But that's what it's all about on this night. Not all of them are Casper, you know, and that's really what we're talking about. Those, well, we're talking about entity attacks, and you'll notice there's no shortage of reporters on the subject. Now, what that says to me is that, indeed, not all of them, or even most of them, are Casper and friendly at all. First-time caller line, you're on the air. Hello.

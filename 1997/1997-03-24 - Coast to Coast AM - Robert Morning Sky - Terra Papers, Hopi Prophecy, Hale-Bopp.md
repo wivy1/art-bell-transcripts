@@ -482,7 +482,7 @@ One must be cautious with what you're presented. That's right. And the crop circ
 Hold tight on that point. We'll be right back. This, ladies and gentlemen, is CBC, the Independent CBC Radio Network. I'm Art Bell. Don't touch that dial. We'll be right back with your questions for Robert Morning Sky.
 
 [01:21:40] Ross Mitchell (recording):  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network. It
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network. It
 
 [01:22:03] Art Bell:  
 Is top of the morning, everybody. I'm Art Bell. All right, my guest is Native American Robert Morning Sky, Hopi and Apache, and we're talking about prophecy. And if by now, after listening for the last two hours, you two are not able to move with relative ease between what one reads in the Bible, one what he one what one hears from Mr. Morning Sky regarding Native American prophecy, and the remote viewers, and the people like Father Malachi Martin, and the scientists like Dr. Hale, then you just haven't been listening. We're about to get the lines open, so if you have a question for Robert Morning Sky, now would be a good time. Robert, I've got a couple of faxed questions that I would like to hit you with before opening the lines. Would that be all right?

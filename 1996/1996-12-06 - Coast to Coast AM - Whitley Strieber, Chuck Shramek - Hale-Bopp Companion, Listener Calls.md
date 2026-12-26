@@ -616,7 +616,7 @@ But I think that if we present the amateur data in a credible manner to the scie
 I, I would have to agree. All right, Whitley, stand by, and we'll get back to you. You've got a good break now, so get yourself a cup of tea, relax a little bit, and we will do one more hour now. To get a copy of this program or any program that we do with a guest, You can call 1-800-917-4278. That's 1-800-917-4278. For those who are trying to understand this whole Hale-Bopp business, these particular programs are certainly very useful. And so there you've got it. 1-800-917-4278. We're going to take a break here. Come right back and do one more hour with Whitley Strieber. I'm Art Bell, and this is the American CBC Radio Network.
 
 [00:39:27] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:39:49] Art Bell:  
 Are we really so sure of what's out there? I don't think so. Are we so sure that the paradigms are as we imagine them to be, as we demand they must be? I don't think so.

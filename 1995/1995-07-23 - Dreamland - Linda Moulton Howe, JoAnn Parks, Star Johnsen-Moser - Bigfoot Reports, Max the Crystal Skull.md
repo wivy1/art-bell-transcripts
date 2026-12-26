@@ -187,7 +187,7 @@ We well understand most of you don't have a computer, so in the next issue of ou
 Max, the Crystal Skull, is next.
 
 [00:19:54] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222 702-727-1222 or the wild card line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222 or the wild card line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:20:25] Art Bell:  
 Now again, here I am, and into the land of crystal skulls in just a moment. Should be an interesting one. JoAnn, you are gonna tell us. We got a couple of minutes here. The scientists, what have they found out?

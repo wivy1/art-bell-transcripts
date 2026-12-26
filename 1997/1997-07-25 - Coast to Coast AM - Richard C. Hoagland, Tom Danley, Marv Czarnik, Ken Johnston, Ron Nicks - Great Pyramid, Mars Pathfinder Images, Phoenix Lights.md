@@ -434,7 +434,7 @@ Let's hold Tom for a few minutes after the news because I want to clear up a cou
 All right, good enough. Both of you hold on, Tom Danley and Richard C. Hoagland, presently our guests, and we are discussing what's going on in Egypt, trying to figure out what's really going on on the plateau. I'm Art Bell, and from the high desert, perhaps not quite as high as Richard's. This is the CBC Radio Network, the Talk Station, AM fifteen hundred KSTP. So you can listen. A personal 24-hour toll-free helpline and much more. I invite you to listen. In fact, I challenge some of you to listen to Dreamland Sunday nights at nine on AM fifteen hundred KSTP.
 
 [00:42:17] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:43] Art Bell:  
 It is indeed, and I've got a couple of announcements coming back in a moment. With Richard C. Hoagland is Tom Danley, a former NASA consultant and acoustic expert who crawled where hardly any man has crawled before in the pyramid, telling us all kinds of interesting things that are going on up there. And so we'll get back to them in a moment. One of our next guests, Marv Czarnik and Ken Franklin specifically. Ken, if you're out there listening, you better call my private number and give us your number because Ken somehow it has disappeared from Richard's rolodex, and I never did get it from you. Presuming Richard had it. So if Ken Franklin is out there, he needs to call my private number and slip us his private number. There is once again a great controversy in Phoenix about the lights back on March 13th, saying there was a Maryland Air National Guard group of A-10s that dropped them, and that they would have lasted for five minutes by parachute. Mike in Campbell, California says, "Hi, Art. The explanation for the extra 101 minutes is simple and obvious, isn't it? Yet another example of time compression." All right, now back to Richard C. Hoagland, really up in the mountains in New Mexico near Albuquerque. Richard, you're back on, and so for that matter, is Tom Danley, gentlemen. Welcome back. Okay.
@@ -2198,7 +2198,7 @@ People should send copies of their Goldin faxes to Koppel and to Holliman. If th
 That's true.
 
 [02:49:31] Richard C. Hoagland:  
-So Holliman's number is 404-681-3578, 404 in Atlanta, 681-3578 and Ted Koppel's fax number is 202-222-7976 202-222-7976.
+So Holliman's number is 404-681-3578, 404 in Atlanta, 681-3578 and Ted Koppel's fax number is 202-222-7976, 202-222-7976.
 
 [02:49:56] Art Bell:  
 All right. I think it would be worthy to get somebody with some technical expertise with regard to the amount of power being run, the antenna heights, the line of sight capability, so that we could make a judgment about whether this thing really could get over there without losing signal. As you point out, we've had two experts say yes, they believe it could. I would like to have some more technical details and to know that for sure. All right, first-time caller line, you're on the air with Richard Hoagland. Hello. Hello there. Going once, twice, gone. Wildcard line, you're on the air with Richard C. Hoagland. Hi.

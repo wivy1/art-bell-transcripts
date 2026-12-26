@@ -1866,7 +1866,7 @@ No, I went off in a different direction. Basically, there was no need at that po
 Oh, I see. All right, Amber, thank you very much for the call, and Evelyn, hold on. We'll dive into another hour of phone calls coming up shortly. Dr. Evelyn Paglini is my guest in the nighttime. This is Coast to Coast AM.
 
 [02:08:59] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295 to reach Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:10:05] Art Bell:  
 I'll tell you, there's also a lot of power in music. Can't you feel it? Power. There's a lot of emotional power and just a lot of power in music. No question about it. Doctor Evelyn Paglini is here tonight. She's a witch, a real witch. I don't know if she'd use that term, but I'm using it. We'll ask her what she'd use here in a moment. Just stay right where you are. Let's be sure of a couple things. Let's be really sure of a couple of things. Number one, since I don't know the ritual, did we get through all the way through the attraction ritual?

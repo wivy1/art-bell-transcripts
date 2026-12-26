@@ -122,7 +122,7 @@ No, but I've read Stan's material and I'm very familiar with him.
 Well, he is showing some remarkably scary blooming from these naval photographs, weather photographs. Pretty scary stuff, and it looks like there's something pretty weird ahead. So we'll talk about that too. Stay right there, Sean David Morton is my guest. Victor coming up.
 
 [00:16:53] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255, east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:17:14] Art Bell:  
 That's who we are. Top of morning, everybody. Sean David Morton is here. I'm Art Bell. Coming up in about 25 minutes, the mysterious Victor. Victor will be using a voice changer, and we're depending on him to call us. So I'm not guaranteeing anything. This is free flowing, a spontaneous talk radio, and I don't know what's going to happen tonight. All right, Sean. We will come back to Earth changes and such. Bye.
@@ -484,7 +484,7 @@ Yes.
 Hold on. We're at the bottom of the hour. We've got a break here. We'll be right back. This is CBC.
 
 [00:55:55] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:56:17] Art Bell:  
 It is. My guests are the mysterious Victor, the man who has supplied Rocket Video with the alien interrogation video. If that's the right name for it, I'm not sure it is. And Sean David Morton, back to them in a moment. Now back to Victor, who is using a voice changer to protect his identity. And Sean David Morton, Victor.
@@ -943,7 +943,7 @@ And well. My feeling is that this is perhaps my last public statement.
 I understand. So we should make it a good one. Stay right there, my guests, Victor and Sean David Morton. I'm Art Bell.
 
 [01:38:11] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:38:33] Art Bell:  
 My guests are Victor who brought or caused to be brought a digital form of video or video in a digital form out of Area 51, later translated to analog and on VHS, that interrogation or interview of an alien. Sean David Morton is also here. Back to them both in a moment. You're listening to Victor make his last public statement, and so, Victor, I would like to ask another question without telling me, because I realize it would compromise you. How you got specifically how you got this information digitally out? Can you describe, in a generic way, the security at Area 51 and S-4?
@@ -1292,7 +1292,7 @@ He's hosting the video. The rest of the video is sort of, I guess, you would cal
 I've heard that. And then there are other motivations with regard to our environment, and I want to talk about that when we get back, and a lot more. So stay put, Sean. Now you've heard Sean David Morton's reaction to the interview, as well as mine, and I am very interested in yours, and we will get to it. There are other matters I wish to cover with Sean David Morton. This program will be available as a five-hour tape. You can call now, beginning now at 1-800-917-4278. That's 1-800-917-4278.
 
 [02:18:43] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:19:05] Art Bell:  
 It is indeed, and I know that it's been a long wait. My book, The Quickening, came out. The first printing came out and sold out in two weeks. Gone. It has been, I think, a month since that time. The second printing has arrived, and we are prepared to ship immediately. And I did not want to advertise until we were prepared to ship immediately, because I get tired of answering, "Where's my book? Where's my book?" And so here's the deal, a short and simple. You can still get an autographed copy of The Quickening until I say otherwise, and you can get it for immediate shipment right now. Finally, they are here, and I would urge you to continue trying to get through on the number I'm going to give you until you do get through. If it is busy tonight or the wait times are too long, try it tomorrow or Sunday or Monday, and eventually you will make it through. But you will be guaranteed to get a first edition autographed copy of The Quickening if you call 1-800-864-7991. That's 1-800-864-7991. To get a copy of tonight's program, you may call 1-800-917-4278. That's 1-800-917-4278. It will be a five-hour program in total.
@@ -1666,7 +1666,7 @@ Yes, and that's actually the last of the major predictions to happen. Is that th
 All right, hold it right there, the Beast. Good Lord. All right, again, for my own protection, a lot of people are trying to get hold of this tape. Try throughout the weekend. The number is 1-800-917-4278. That's 1-800-917-4278.
 
 [02:59:15] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:59:37] Art Bell:  
 It is, and I'm going to give Sean a little preview of what I'm going to ask him here in a moment. This comes from Fred and Mike in Seattle. Art, please, please ask Sean to describe the new technology he sees coming in the near future. In a moment, we will do exactly that. All right, let's do exactly what we said we would do, Sean. What do you see in the field of new technology? It's moving at an ever accelerating rate. Where are we headed technologically?

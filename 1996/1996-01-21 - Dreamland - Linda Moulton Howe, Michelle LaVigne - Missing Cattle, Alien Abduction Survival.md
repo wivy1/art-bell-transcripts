@@ -730,7 +730,7 @@ I don't know. I don't know how many times. I couldn't give you an exact number o
 Well, there's a reason for that question because other abductees have actually been introduced to what they suppose to be their ultimate goal. Just relax, Michelle.
 
 [00:48:29] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222 or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222 or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:48:54] Art Bell:  
 It is, and my guest is veteran abductee Michelle LaVigne. I say veteran; it's been going on all her life, literally hundreds of times, and so she finally settled in and wrote the Alien Abduction Survival Guide, and that's kind of what we're talking about. I've got a number of interesting questions, many of them coming in by fax. Kind of, some of them sort of silly, like she said the aliens' humor is on occasion. At least I consider them that way, but we will nevertheless ask them in a moment. How many of you remember a time, Helvine? You are a veteran, aren't you?
@@ -799,7 +799,7 @@ Well, anybody who has control over nuclear weapons should have such dreams. Mich
 Sure.
 
 [00:55:55] Art Bell:  
-All right, everybody. For Michelle, the only number not given out is our East of the Rockies number, which is 1-800-825-5033 1-800-825-5033 East of the Rockies. Let us proceed. West of the Rockies, you're on the air with Michelle LaVigne. Hi.
+All right, everybody. For Michelle, the only number not given out is our East of the Rockies number, which is 1-800-825-5033, 1-800-825-5033 East of the Rockies. Let us proceed. West of the Rockies, you're on the air with Michelle LaVigne. Hi.
 
 [00:56:16] Caller 1 (Bonnie):  
 Hi, Art. This is Bonnie from Clear Lake.

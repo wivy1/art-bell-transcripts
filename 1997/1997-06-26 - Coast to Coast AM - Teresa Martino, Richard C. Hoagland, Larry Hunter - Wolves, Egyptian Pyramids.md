@@ -551,7 +551,7 @@ There's not the atmosphere. You're just not able to do it. So you're in a very u
 All right, stay right there. This, of course, is CBC. Listen to what she's saying carefully. It is if you just slow down and check it out a little bit. We'll be right back.
 
 [00:39:16] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:39:37] Art Bell:  
 Certainly, as my guest is T. Martino, Teresa Martino. Her book is The Wolf, the Woman, the Wilderness. And it is the story of the return to wilderness of a wolf, and I guess a woman too, because Teresa is doing roughly the opposite of what I've been doing. I've been trying to tame a wild animal, and she took a wild animal that wasn't quite wild and reintroduced it to the wild. It's a small, time-consuming, incremental, incredibly delicate thing to do. It's quite a story. We'll get back to hers in a moment.  There are many, many, many wonderful pictures in Teresa's book. But there is one toward the very beginning of McKenzie that is absolutely a classic. Teresa, welcome back.
@@ -1217,7 +1217,7 @@ Night, everybody.
 That's Teresa Martino. The wolf, the woman, the wilderness. Meet wild animals. Meet. I'm Art Bell and this is CBC. Don't go anywhere.
 
 [01:19:29] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:20:03] Art Bell:  
 It is. Good morning, everybody. I'm Art Bell. Coming up, the program that you have been bugging me for. Those of you who have wanted to know, with the not so subtle hints. What's been going on in Egypt are about to find out. I would like to address the audience that's coming along with me to Egypt in October. Several of you have called the agency and said, "Well, is this going to mean that we can't go to Giza?" No. No, it isn't. All of you are going to get to go now. Whether I'm going to be able to get off the ship at Alexandria after tonight's program is another question. Hopefully, the answer is yes. Possibly, the answer is no. That gives you some idea of what you're about to hear or the gravity of it. Richard C. Hoagland and his agent provocateur. That's the word I'll use. Just back from Egypt, literally hours ago, with proof in hand, and we're going to tell you all about it, coming up in a moment. So buckle in, everybody.  Now, Angstrom Science Award winner, investigator, science advisor to Walter Cronkite and one-time science advisor to NASA. As a matter of fact, when you enter NASA grounds now in Houston, you will see a large statue erected to Richard C. Hoagland. He's my guest, Richard.
@@ -2069,7 +2069,7 @@ No way. Well, when so we've got the MacGuffin, gentlemen. We have them by the ha
 All right, look, we will be back in a moment, but I want to tell my audience, both of you stand by. There you have it. Secret digging. We'll use the word secret digging until we see whether any charges are filed over all of this. Zahi Hawass about to be confronted by a general and by the police. And they're digging, or they may already be into that chamber. That's the news that we were waiting to break. The pictures, the photograph should be up on the website shortly. I'll check into it, and we'll be back in moment. I'm Art Bell. This is CBC.
 
 [02:41:15] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:41:36] Art Bell:  
 It is, and we'll get back to my guests Larry Hunter and Richard C. Hoagland in a moment.   All right, back now to my guests, and by now you know what's going on. Larry Hunter and of course Richard C. Hoagland. Gentlemen, welcome back. Actually, we still really do maintain the great majority of our affiliates at this hour. I had forgotten we shifted the whole program an hour earlier. I'm not even used to it myself yet. So we have the majority of the audience with us.

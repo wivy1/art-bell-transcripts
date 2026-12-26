@@ -200,7 +200,7 @@ And maybe it should be our decision and not theirs.
 And maybe you're right. All right, it is our tax dollars after all. Are you surprised? A decision, a firm one, apparently, not to go to the most interesting place we've found called Europa. Unbelievable.
 
 [00:29:18] Ross Mitchell (recording):  
-Call Art Bell toll free. West of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:29:40] Art Bell:  
 It is, and I'm Art Bell. Good morning, everybody. We'll get back to subject material in a moment. That's Europa. We're not going there. NASA has decided we will not go to Europa. Incredible.
@@ -834,7 +834,7 @@ This is Art Bell. Find out what they don't want you to know: government conspira
 This week on Dreamland, Brad Steiger, author of Totems and co-author of Mother Mary Speaks to Us, it examines two areas of human experience at the edge: is there life after death, and are we alone in the universe? I'm Art Bell. The program is-
 
 [01:29:18] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:29:45] Art Bell:  
 Good morning. My guest is Robert Ghost Wolf. There are two of the strangest stones slash amulets, whatever they are, and we've got photographs on our website of them, courtesy of Robert Ghost Wolf. You've got to see these, and I'd be very interested in your interpretation. They're ten thousand years old, and we're going to relate again where they came from. A minimum of 10,000 years old. What it, what, what do you suppose these are depicting? It's a fairly important question, particularly in view of the first hour we did, and we're going to try to garner the ABC News Nightline number for you, the fax number, as well as that of CNN in Atlanta. Somebody really, really has to follow up on why NASA has decided not to go to Europa. All things in the world they might do not to go to Europa is pretty strange. To perhaps not rephotograph Cydonia is very strange. Could it actually tie in to what we're seeing when we look at these 10,000-year-old stones? Maybe so. I will get back to Robert Ghost Wolf in a moment.
@@ -1307,7 +1307,7 @@ In San Francisco, striking garbage collectors and managers reached a tentative a
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [03:01:15] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now, here again, Art Bell.
 
 [03:01:40] Art Bell:  
 Once again, here I am. I wonder in my audience how this is resonating. Do you regard this in the big cities as some sort of touchy-feely new age baloney, or do you feel in your heart that what you're hearing is right on the money? Or are there little bits and pieces that are beginning to take? In other words, how's all this resonating with you? My guest is Robert Ghost Wolf, and I have authored a book called The Quickening. You can't get it right now. There's no way. It's sold out, and I think that all of this is resonating with a hell of a lot of people out there. And I think that's the reason an entire print run went away in two weeks, because a lot of people know it's true. In their hearts, they know it. Anyway, back to Robert Ghost Wolf, and we are opening the line. So if you have questions for him, come now.
@@ -1604,7 +1604,7 @@ First off, I'd like to say that I did some personal experimentation with lucid d
 Pyramids here are all over the world. Robert, hold on, and caller, hold on. Pyramids we're finding now are all over our world. Now you tell me. You explain to me how it is that in such ancient times, different continents and areas could communicate to the degree that they would build identical structures. When you can explain that, then maybe you can explain a lot.
 
 [03:29:17] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [03:32:05] Art Bell:  
 Back now to my guest, Robert Ghost Wolf. Robert, welcome back.
@@ -2276,7 +2276,7 @@ Oh yeah. Good morning, yes, gentlemen. Yes, I've seen a V-shaped object like you
 We will discuss when we come back premonitions that's a good question visions premonitions that sort of thing when we come back from the high desert you're listening to the American CBC Radio Network. I
 
 [04:29:17] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [04:29:39] Art Bell:  
 That's us, all right.

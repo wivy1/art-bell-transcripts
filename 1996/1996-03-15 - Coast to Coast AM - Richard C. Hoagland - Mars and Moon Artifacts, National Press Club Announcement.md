@@ -241,7 +241,7 @@ We've got two of them.
 Oh man! All right, Richard, hold on, hold on. We're at the bottom of the hour. As we continue to dig with Richard C. Hoagland, don't move.
 
 [00:21:19] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:21:41] Art Bell:  
 Certainly is, and I'm Art Bell. Good morning, everybody. Evening to a few of you. Listen, the music you're hearing right now, Cusco, C U S C O, is a German group. They're on my show all the time as bumper music, all the time. Have been now for years. My, how time passes, doesn't it? Michael Holm was actually here from Bavaria, came to visit me. I've got a lot of good photographs of that. You may have seen one of them in the newsletter. This group is almost magical. Back now to Richard C. Hoagland. Richard,
@@ -684,7 +684,7 @@ Yeah. Originally, we were booked into the Edward R. Murrow Room, which, for some
 All right, Richard, hang tight. I'll let you finish with your upload. He's getting photographs up for you on the website as we speak. All of what we're talking about is up there to be viewed. My website address is `www.artbell.com`. Get up there and take a look. You're listening to Richard C. Hoagland and the CBC Radio Network.
 
 [00:59:20] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:59:42] Art Bell:  
 It is ancient buildings on the moon. Could it really be true? Keep listening. Richard C. Hoagland is about to tell the nation it is, and he's got the goods. Maybe this is a good lead-in, dear Art. A number of years ago, I was asking myself, what the hell happened? 27 years ago, we put a man on the moon. Then nothing. For 15 years, we've been messing around with a shuttle, but we haven't used it to gain a real presence in space. To me, it was kind of like putting space off limits. I guess now we know what happened. Is that fair, Richard?

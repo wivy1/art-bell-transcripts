@@ -146,7 +146,7 @@ Mount Charleston, probably west into parts of California, maybe into the Yucca V
 Yeah, to say the least.
 
 [00:17:23] Art Bell:  
-So west of the Rockies, it's 1-800-618-8255 1-800-618-8255. So there you've got it. For whatever it's worth, we saw it. It was real, and
+So west of the Rockies, it's 1-800-618-8255, 1-800-618-8255. So there you've got it. For whatever it's worth, we saw it. It was real, and
 
 [00:17:42] Ramona Bell:  
 Rather bothersome.

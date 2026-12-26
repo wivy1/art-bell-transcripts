@@ -1752,7 +1752,7 @@ Yes.
 Well, I had to ask. All right, Ed. Hold on. When we come back, we're going to tell you before going back into what what lies ahead for us all, and we are going to do that. Believe me, we're going to tell you how you can get involved in TRV yourself if you want to.
 
 [02:18:30] Ross Mitchell (recording):  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:19:03] Art Bell:  
 Be very careful about the rides you accept. I'm sure your mama told you not to accept rides from strangers in vehicles, right? Something Mama said. We'll get back to Ed Dames and it's going to get deeper and tougher to listen to. So be advised. Warning you, be advised.

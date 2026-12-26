@@ -761,7 +761,7 @@ And she, I believe, spoke to him because she's you know friends with him sociall
 So obviously, she didn't want to press any more. He didn't want to talk about it. All right, both of you, hold on a moment. We'll be right back.
 
 [00:54:44] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295 to talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:55:55] Art Bell:  
 Yes, it is, and Richard C. Hoagland is here, along with David Giammarco, and to be joined shortly by Stephen Bassett in Washington D.C. or actually just outside, but in the Beltway area. So if you'll stand by, we've got a lot planned for you tonight and a lot to fit in, so we'll be right back.

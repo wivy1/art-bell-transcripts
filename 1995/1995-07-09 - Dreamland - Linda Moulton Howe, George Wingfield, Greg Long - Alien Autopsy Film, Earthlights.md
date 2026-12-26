@@ -730,7 +730,7 @@ Talk is cheap, so get your money's worth. We're Talk 102.
 [Bumper music]
 
 [01:22:03] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First-time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:22:34] Art Bell:  
 Thank you and welcome back. Greg Long is my guest. For 19 years, he's been researching balls of light, and it's almost hard for me to imagine somebody spending that number of years on it, and yet so many have seen them. So many of you have seen them that I well maybe I can understand it. At any rate, back to him and a bunch of faxes here in a moment.

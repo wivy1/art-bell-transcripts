@@ -5,7 +5,7 @@
 **Topics:** Amateur Radio and 73 Magazine, Cold Fusion, Amelia Earhart  
 
 [00:00:19] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:00:40] Art Bell:  
 It is. Good morning, everybody. I'm Art Bell from the High Desert to the Nation. This is Coast to Coast AM. The granddaddy of ham radio coming up, the irrepressible Wayne Green. We'll tell you all about him in just a moment.
@@ -353,7 +353,7 @@ Well, I respond to that and say, well, when these people come on the air, it's h
 It is true. Wayne, hold that thought for a moment. We've got a break here at the bottom of the air, and we'll be right back. Relax, get a cup of tea or coffee or something, and we'll be right back to you, Wayne Green, publisher of 73 magazine, non-trivial guy. We'll be right back.
 
 [00:20:44] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [00:21:08] Art Bell:  
 Wayne Green, publisher of 73 magazine, not QST. Boy, that was mean. Is my guest, and he's kind of a wild man. We'll get back to him in just a moment. In just a moment, you'll understand how truly cruel I was to Wayne with that open that I gave him, that introduction I gave him, because I want to ask him, Wayne, what are the current classes of ham licenses that you can get?
@@ -1177,7 +1177,7 @@ Obviously, you see, unfortunately, this is self-sustaining because the school sy
 All right, hold it right there. Where's the top of the hour? We'll be right back. Relax.
 
 [01:18:44] Ross Mitchell (recording):  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:19:06] Art Bell:  
 It is that. I'm Art Bell. My guest is Wayne Green, editor in chief of 73 magazine and a lot more magazines and periodicals and general entrepreneur, an out front guy, years ahead of his time. The kind of guy I like to have as a guest. Yeah, he's a rebel. I want to devote this hour to moving through as many questions as we can, and I've got some faxes here for you. Are you there? Uh-oh. Ooh, Wayne's not there. Ah well, the phone company. I didn't do it. The phone company did it to me. Well, let's see. How can we cure this? There is where there's a will, there's a way. Wayne Green, are you there? Hello. No, wait a minute. Hold on. Let me put you over here. Wayne, are you there?

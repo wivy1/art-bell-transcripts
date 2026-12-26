@@ -373,7 +373,7 @@ Yes, I am. But I also wanted to mention that this information is all contained i
 All right, we'll get to your book after the break here and tell people how to get a hold of it. Stand by, Lee Shargel, Doctor is my guest, and he'll be back in a moment. I don't know. What do you make out of all this, folks? How many sources do you have to hear from, bringing roughly the same message? Before you begin to wonder, well, gee, could it possibly be true? I'm Art Bell, and this is C2C.
 
 [00:19:28] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
 
 [00:19:48] Art Bell:  
 It is indeed. And how could a person not follow this story? I guess that's what I would ask. With all of these different sources seemingly disconnected, but saying the same thing, how could a person not follow it? I wonder. All right, we're going to get back to Doctor Shargel in just a moment.

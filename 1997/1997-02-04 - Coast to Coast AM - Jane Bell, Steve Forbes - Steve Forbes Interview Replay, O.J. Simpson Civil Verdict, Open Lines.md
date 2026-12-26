@@ -2517,7 +2517,7 @@ All right. That's it. We're going to break here at the bottom of the hour, and w
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:50:46] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [01:51:10] Art Bell:  
 Once again, here I am. Good morning. Yes, I'm probably inclined, as an adult as I was as a child, toward trouble. It's my nature.

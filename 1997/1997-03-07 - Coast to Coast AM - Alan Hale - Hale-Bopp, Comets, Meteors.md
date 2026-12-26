@@ -517,7 +517,7 @@ Yeah, it would. It would be pretty bad news for the any life forms near Earth. T
 All right, and we're a whole lot smaller than dinosaurs. Doctor, stand by. We'll be back to you. This is CBC.
 
 [00:40:59] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [00:41:24] Art Bell:  
 Once again, here I am, and I've been preaching this to you every morning. This is not; it's a very non-trivial event. Comet Hale-Bopp is incredible, and you don't need to be an astronomer to find it. All you need to do is walk outside your house at the right time, look up, and you'll go. Well, you'll say something. You'll go, "Holy smokes!" Or you know what pilots are said to say just prior to augering into the ground. I mean, it really is a shocking sight, an amazing sight. It'll stop you cold. That kind of a deal. Back now to New Mexico and Dr. Alan Hale. Dr. Hale, welcome back.
@@ -811,7 +811,7 @@ Right?
 All right, Doctor, we're at the bottom of the Earth, so we'll talk for a minute. When we come back, I'm going to ask you about that movie asteroid and the research you've done on close Earth objects. This is CBC.
 
 [01:00:27] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:00:49] Art Bell:  
 That would be us. My guest is Dr. Alan Hale, co-discoverer of this incredible item in our heavens right now, known as Hale-Bopp. It's a comet, and it's a non-trivial comet. And I tell you again, get up a couple hours before the sun comes up and go look at it. You won't have a hard time finding it, and with just a little bit of aid of a little bit of magnification, you will see a sight that will be with you for the rest of your life. That's how non-trivial it is, and I just don't know what words I can convey to tell you how important it is that you don't let this slide. Back now to Alan Hale as part of his bio, I noted earlier when I read it, it indicates he is also interested in the present efforts to identify potential Earth-impacting asteroids and comets, and is currently engaged in initiating a search program for these objects to be conducted from southern New Mexico, and which will include participation by school students and the general public. In other words, lots of eyes. And Alan, did you happen to see the movie Asteroid?
@@ -1414,7 +1414,7 @@ Absolutely.
 All right, hold on, and I promise, I promise, we'll lay into the phones when we get back. So if you have a question for Dr. Alan Hale, co-discoverer of this incredible comet coursing through the cold space above us, come now.
 
 [01:40:24] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:40:46] Art Bell:  
 It absolutely is one of the great events in our sky in our time is underway right now. It is the incredible Hale-Bopp comet, and I'm telling you, and I'm going to keep telling you until I'm blue in the face. If you listen to my program about a half hour after I get off, you're going to wander outside, going to want to look to the east, bit to the north, and just up above the horizon by I don't know 20 or 30% or something, and there will be the most absolutely incredible sight that you have ever seen in your whole life. It really, really is that. So please take my word for it and go take a look at Hale-Bopp. So if you have a question for Alan Hale, now is a good time for you to come. Back to Dr. Alan Hale, who's been a real trooper. I know it's an hour later there, so it's getting to be pretty late. Are you normally a night? I would, I would guess you're a night person.
@@ -2068,7 +2068,7 @@ And found it quite educational, actually. But the other day, what struck me abou
 I'll tell you what we've got obviously more to do than we have time to do it. So hold on through the break and I'll bring you back. All right. Okay. Thanks. All right. We will be right back.
 
 [02:21:08] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
 
 [02:21:30] Art Bell:  
 It is good morning, everybody. So anybody out there with a recording of HAARP? Anybody else? Anybody out there actually apply a tape recorder to HAARP? If you did, I'm holding a line open for you, so everybody can hear it, and that special line is area code 702-727-1222. Any HAARP reports, or better yet, anybody with a tape of the HAARP transmission, and I do know what was said, but I'm not repeating it here. Actually, it was said in code. is welcome to call at area code 702-727-1222. Back we go. Now remember, I'm holding the line open just for HAARP reports, and especially for anybody with a tape. I know some of you must have taped the HAARP transmission. I want to put it on the air so everybody can hear it. the HAARP line, and I'm going to have to continue to harp upon this until I get what I want. Is area code 702-727-1222, and with the indulgence of my caller on hold, very quickly here is a HAARP report. Where are you calling from, sir?
@@ -3264,7 +3264,7 @@ No.
 No. Well, it's saying that we're at a break, and I'm afraid I've got to go. So we'll get. I have to get the rest of that story later. Telepathy. Bottom of the hour, thirty to go. We'll be right back. This is the American CBC Radio Network.
 
 [02:57:59] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:58:22] Art Bell:  
 Hale-Bopp's out there right now. Northeast sky from where I am, about 20 degrees above the horizon. There she is, tail and all, cutting across the night sky. Really, is something to see. You can see it right now. If you're here in the West, I, you know, of course, can't speak for all the time zones, and we're across many of them right now. But I would suspect in the Mountain and Western time zones. Let's see, three, four, five, six thirty. No, Eastern time zone. It's a little late now, but Central, Mountain, Western time zones. Go take a look. It is incredible.

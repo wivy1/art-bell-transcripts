@@ -248,7 +248,7 @@ Right, doctor. Relax, we're at the top of the hour. Welcome back. This is incred
 KSTP.
 
 [00:41:33] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:56] Art Bell:  
 It is. I'm Art Bell. My guest is Dr. Steven M. Greer, head of CSETI, he is widely regarded as the world's foremost authority on the subject of extraterrestrial intelligence. A doctor Greer, otherwise, is an emergency physician, former chairman of the Department of Emergency Medicine at Caldwell Memorial Hospital in North Carolina. And we're going to retrench a little bit because I know Los Angeles and San Francisco join us at this hour. And all I can tell you is, hold onto your hat because some of what you're going to hear is just going to lay you right out. I promise you, it's going to lay you right out. What you are about to hear, a whole group of senators and congressmen and other people in committees who would care, who might be able to get congressional hearings.

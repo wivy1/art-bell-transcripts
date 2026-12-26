@@ -1610,7 +1610,7 @@ Think when Mr. Tackett was reporting earlier in the evening, he said that the at
 Hold it there. This is CBC.
 
 [02:21:00] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:21:31] Art Bell:  
 That's who we are. Good morning, everybody. Richard C. Hoagland is here, and we'll get back to him and the phones in a moment. Back now to Richard C. Hoagland in Manhattan, where the sun shortly will be arising.

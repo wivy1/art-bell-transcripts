@@ -391,7 +391,7 @@ I've got to deal with it. All right, that's what I thought. Good. Stay right the
 At nine on AM 1500 KSTP.
 
 [00:43:45] Ross Mitchell (recording):  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:44:08] Art Bell:  
 That's who we are, and we have got with us James Collier from New York. He says we never went to the moon. We never went. Richard C. Hoagland from near Albuquerque, who says, "Oh yes, we did." And so we are engaging in a debate about whether or not we went to the moon. It's not something's going to turn up in a gray area. Well, maybe we went, or maybe we went part way. Either we went to the moon, or we didn't. We'll try and settle that as time goes on. Time is something we haven't talked radio, fortunately. Remember, folks, tonight on the website, a new Chupacabra picture. Ooh, it's a good one. Tell me what it is. A new Chupacabra picture, a brand new crop circle, and a very, very impressive one. Almost a duplicate, but not quite, of Silbury Hill. Compare them. It's at Alton Barnes, and it is a shocker. Bell stock on the rogue market. You can do that by going through my website tonight or tomorrow. Buy, buy, buy. We're about to go over the top. So all of that and more is on the website tonight at `www.artbell.com`. Right now, back to James Collier and Richard C. Hoagland, gentlemen. You're back on the air, James. You wanted to respond to something Richard said.

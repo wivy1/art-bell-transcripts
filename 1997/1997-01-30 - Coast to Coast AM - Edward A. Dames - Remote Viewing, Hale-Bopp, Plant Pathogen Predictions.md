@@ -353,7 +353,7 @@ Well, we can get we can show a hand receipt and sign you know the scientifically
 All right, hold hold tight, Ed. We're at the top of the hour. We'll be right back. Ed Dames, Major Ed Dames is my guest. Stay right there.
 
 [00:41:15] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:38] Art Bell:  
 It is and I'm Art Bell. My guest is Psi Tech's Major Ed Dames, and in a moment, Ed Dames on Courtney Brown. Right, back now to Psi Tech's Major Ed Dames. I understand that in the remote viewing community, everybody follows what's going on very carefully, and I'm sure that Ed has followed what has gone on with Courtney Brown, and I know that all of you have. So, obviously, Ed, we would like to get your take on the whole Courtney Brown affair.
@@ -847,7 +847,7 @@ I think, Art, my best guess at this juncture is, especially beginning about a ye
 All right, Ed, hold it right there. Major Ed Dames is my guest. This is the CBC network.
 
 [01:22:01] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:22:23] Art Bell:  
 It is. My guest is Psi Tech's Major Ed Dames, and I cannot stress strongly enough, if you are disturbed by visions or predictions or thoughts or remote viewing of the future, it's really grim. And I suggest you now turn off the radio and have sweet dreams, because otherwise you may not. If there are children in the room, get them out. We'll get back to Ed Dames in a moment, and we will review. All right, we have covered much. Telstar 401 decommissioned. Ed says decommissioned the word by a UFO. The Texas sphere found the one that came down the other night. A fuel cell from a satellite. Ed is going to be remote viewing. A Mr. Kramer, the subject of last night's show. That is going to be a soon project. The big news, well, it's filled with big news. Ed is turning remote viewing loose on the world. He's actually issuing videotapes, I guess he's marketing them. That will teach you how to remote view at home. Something that will really put Ed Dames himself out of business eventually. There is an 800 number for those. Glad to give it out. It's 1-800-556-0391. 1-800-556-0391. And I guess if the immediate future is as Ed says it's going to be, we'll get to that in a second. That he might as well let everybody know how to remote view themselves. How many people that are going to be able to handle a viewing or seeing what you're saying is coming?
@@ -1333,7 +1333,7 @@ Everything that what that is in terms of for a professional remote viewer is eve
 Yeah, right. That wheel, I think it's mentioned. All right, Ed, hold on. We'll be back. We'll lay heavily into the phones next hour. I think you've got most of it by now, and it's not all good news by any means. I'm Art Bell. This is the American CBC Radio Network. Don't move.
 
 [02:02:59] Ross Mitchell (recording):  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:03:29] Art Bell:  
 It certainly is, and the information being presented is of a very grim nature. And if you find this sort of information disturbing, please turn your radio off. Don't expose or hurt yourself. are some people, no doubt, who are better off not hearing this, not knowing. Judge the information, the material yourself. Make up your own mind. A major Ed Dames and the phones and you in a moment. All right, Major Ed Dames once again, and Major, here's a tough piece of email. With all due respect, the future Ed is always in motion. Your guest may be correct, Art, with regard to his remote viewing of the future, but it is not a certain one. I'm a psychic. I've seen several different futures, and I don't know if anyone on this earth has the ability to claim a certain future. Your response?

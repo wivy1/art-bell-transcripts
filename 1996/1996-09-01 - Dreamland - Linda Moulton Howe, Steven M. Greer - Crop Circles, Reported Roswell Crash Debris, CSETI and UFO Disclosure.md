@@ -170,7 +170,7 @@ And Art, I will see Colin in a couple of weeks when he and I are guest speakers 
 All right, Linda, hold it there. We're at the bottom of the hour, and we'll come back and let you finish off in a moment. All right. All right, stay right there. Linda Moulton Howe, right now from Philadelphia, spheres, a crop circle seen on video forming in seven seconds. We are moving forward, aren't we? this is Dreamland.
 
 [00:15:56] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:16:19] Art Bell:  
 It sure is. Good evening. You're listening to Dreamland. Let us quickly go and finish with Linda Moulton Howe, Linda, a remarkable report. Spheres in the air. A crop circle forming in seven seconds flat. All of this on videotape. The ball is beginning to move forward.
@@ -182,7 +182,7 @@ Yeah, and you know that seven seconds time for the formation is consistent with 
 All right. No matter what the source, it's a big story, Linda. We need to get your address and information on the air.
 
 [00:17:46] Linda Moulton Howe:  
-Okay, for people who are interested in my books and the documentaries, I have an eight hundred toll-free number. That's 800-707-9993. That's 800-707-9993, and you can also leave a short message there for people who can fax. It's 215-491-9842 215-491-9842, and the address is Post Office Box three hundred, Jamison, Pennsylvania, J A M I S O N P A, and the zip code is one eight nine two nine. And this will be very interesting, calling or to see how this keeps unfolding with this videotape.
+Okay, for people who are interested in my books and the documentaries, I have an eight hundred toll-free number. That's 800-707-9993. That's 800-707-9993, and you can also leave a short message there for people who can fax. It's 215-491-9842, 215-491-9842, and the address is Post Office Box three hundred, Jamison, Pennsylvania, J A M I S O N P A, and the zip code is one eight nine two nine. And this will be very interesting, calling or to see how this keeps unfolding with this videotape.
 
 [00:18:42] Art Bell:  
 All right. As soon as we get any photographs, of course. Webpage, webpage, webpage. All right, Linda. Thank you very, very much, and we'll talk to you next week.
@@ -380,7 +380,7 @@ Okay, you know, my uncle designed the damn thing that took Neil Armstrong there.
 All right, we'll hold it right there. We're at the bottom of the hour. Relax. We'll be back to you. And when we do get back, I'm going to ask you, because that's what we all want. I would much prefer they'd be nice guys than bad guys. I think we all would. But we should look rationally at what evidence there is for that, which is what we will do in a moment.
 
 [00:56:56] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. Participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. Participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:57:20] Art Bell:  
 It certainly is. I'm Art Bell, and my guest for CSETI is Dr. Steven M. Greer. Back in a moment.  In just a moment more, Doctor Greer is back.  Well, all right, a very very compelling case from Dr. Greer. See, said he's Dr. Greer, and Dr. Before I ask you another question, I would like you to, if you don't mind, I know that you've got some things that the average person materials that they can order, or purchase, or whatever. What have you got?

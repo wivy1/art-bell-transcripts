@@ -197,7 +197,7 @@ Now I'm going to open the line shortly, and I'm going to lay down a rule here, a
 
 Now, here are the operative telephone numbers to be able to get through. If you have never called the program, we have a first-time caller line. Makes sense, right? Area code 702-727-1222. That's the number. If you've never called, 702-727-1222.
 
-The wildcard direct dial lines area codes 702-727-1295, 702-727-1295, and then finally, toll free. It's 1-800-618-8255 1-800-618-8255.
+The wildcard direct dial lines area codes 702-727-1295, 702-727-1295, and then finally, toll free. It's 1-800-618-8255, 1-800-618-8255.
 
 Now back to Reverend Jentzsch. Hi there.
 

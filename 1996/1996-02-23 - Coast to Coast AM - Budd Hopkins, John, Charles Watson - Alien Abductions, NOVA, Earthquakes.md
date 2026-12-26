@@ -1279,7 +1279,7 @@ Yeah. Oh, sure.
 [02:04:38] Art Bell:  
 Okay. Cool. Hold on. Charles Watson, a consulting geologist, is my guest, and now we really are going to open the phones. Obviously, not much time at the top of the hour, but next hour, we will lay heavily on the phones.
 
-Here are the numbers. If you are a first-time caller to the program, it's area code 702-727-1222. This really is a chance to ask somebody who knows. 702-727-1222. The wildcard lines are area code 702-727-1295 702-727-1295 west of the Rockies toll free. It's 1-800-618-8255, 1-800-618-8255 east of the Rockies 1-800-825-5033 east of the Rockies 1-800-825-5033. Now let's see what we can do for the folks, Charles west of the Rockies. You're on the air with Charles Watson. Hello.
+Here are the numbers. If you are a first-time caller to the program, it's area code 702-727-1222. This really is a chance to ask somebody who knows. 702-727-1222. The wildcard lines are area code 702-727-1295, 702-727-1295. West of the Rockies toll free. It's 1-800-618-8255, 1-800-618-8255. East of the Rockies, 1-800-825-5033. East of the Rockies, 1-800-825-5033. Now let's see what we can do for the folks, Charles west of the Rockies. You're on the air with Charles Watson. Hello.
 
 [02:05:50] Caller 3:  
 Hi, Art. Hi, Charles. I've been really fascinated with your show tonight. I do have two questions. The first one is that. that's quake that was south of Indonesia. I don't understand the geographical parameters of the Ring of Fire.

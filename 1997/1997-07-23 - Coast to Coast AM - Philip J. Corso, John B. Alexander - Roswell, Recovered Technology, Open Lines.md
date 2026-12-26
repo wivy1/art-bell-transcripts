@@ -446,7 +446,7 @@ They would go in.
 Gentlemen, hold on. We're at a break point. We'll be right back. This is CBC.
 
 [00:39:21] Ross Mitchell (recording):  
-Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:39:42] Art Bell:  
 That it is. Good morning or good evening, as the case may be. My guests are Dr. John Alexander from Las Vegas, as well as Colonel Philip J. Corso, author of The Day After Roswell, which is a book shaking everybody up. More in a moment. Now back to Dr. John Alexander and Colonel Philip Corso in Las Vegas. We were talking about a secret war, and one in which the United States was, I guess, flying airplanes, incursions into Soviet border areas to try to get them to turn on their Radars and so forth, so we could decide what they have and what they don't have. Is that about correct?
@@ -1058,7 +1058,7 @@ Yes, and also the skeptics in the department, the people at ARP and other places
 Well, I'm sure that's true. All right, gentlemen, stand by as the story develops. My guests are Colonel Philip J. Corso and Dr. John Alexander, and they will be back. And we have a number of questions for the Colonel with regard to his now best-selling book, The Day After Roswell. So much of our technology, from night vision, to fiber optics, to irradiated food, came directly, not from our heads, but from theirs. This is CBC.
 
 [01:19:27] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033 This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
 
 [01:19:49] Art Bell:  
 It certainly is. My guests are Doctor John Alexander from Las Vegas, who is an expert in non-lethal weapons technology, has been working on that for years, and Philip J. Corso, Colonel Philip J. Corso retired, who has a story to tell you that if you believe it, will change everything we know, everything we think, the history of our technical development, and where we are today, and we'll get back to that in a moment. I know some of you from Los Angeles are just joining. Good morning. CNN is reporting that indeed, Cunanan is dead, apparently having committed suicide in a houseboat after being discovered. So it looks as though that story may be a wrap. Cunanan, repeating, is dead, according to CNN. A Miami Beach police source tells CNN the body discovered in a houseboat is indeed that of spree killer Andrew Cunanan, wanted for the murders of five men, including Italian fashion designer Gianni Versace. CNN reports members of Cunanan's family are now en route to Miami Beach. And I've got some more news that I'll sort of get to you as I can this evening. We're in the middle of a very, very important interview, and we're about to get back to it. All right, back now to my guests, both in Las Vegas, Dr. John Alexander and Colonel Philip J. Corso. And I've got a fax here that says, "Hi, Art. This is really not complicated. Colonel Philip Corso is simply telling the truth. The problem is there are going to be a lot of people that simply can't handle the truth, and they're going to be using a variety of psychological mechanisms, including suppression, denial, rationalization, to avoid dealing with this simple truth. And the truth is that Colonel, you had all of this material given to you by General Trudeau, which you then apparently funded. In other words, you actually began to go to American industry and give them this material along with budgets to develop this technology. And what you're telling us is that the technology we enjoy today, much of it, fiber optics, night vision goggles, and on, all came from an alien crash or alien crashes? Do you know totally how many there were, Colonel?
@@ -1682,7 +1682,7 @@ One thing I want to tell you.
 All right, folks. Stand by. All right.
 
 [02:01:23] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:45] Art Bell:  
 The American CBC Radio Network. My guests are Doctor John Alexander and Colonel Philip J Corso retired. Back to them in a moment. All right, we thought we were done, but Colonel Corso said, "Gotta tell you about Albuquerque."

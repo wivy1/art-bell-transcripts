@@ -1033,7 +1033,7 @@ Let me tell you, when that does occur, folks, as this lady just said, in my opin
 You're listening to Ghost to Ghost AM from the Great American Southwest and the High Desert. I'm Art Bell. We'll be right back.
 
 [01:20:00] Ross Mitchell (recording):  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255 east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network
 
 [01:20:22] Art Bell:  
 From the Great American Southwest. I bid you good morning. This is Ghost to Ghost AM. A lot of new radio stations joining us this morning: WJR Detroit, WHAM Rochester, New York. Both of them monsters, covering large segments of the entire country. Also, WFMD Frederick, Maryland, touching parts of Baltimore and Washington D.C. As well, WTAD Quincy, Illinois. Welcome to all of you. Welcome to... Well, I don't know. There never is a norm on this show, but if there is, this is not it. We're telling ghost stories tonight, maybe tomorrow night. I don't know. We'll see how it goes. We've had some beauts already. If you're just joining us, sorry, you've missed some beauts. We'll get back to it all in just a moment.
@@ -2099,7 +2099,7 @@ Well, bottom line, there's a lot more. The line with them is that, is... I don't
 Oh my God. All right, well, look, we're going to have to leave it there because we're out of time. But that was pretty gory. A lot of bad stories seem to involve elevators, don't they?
 
 [02:18:13] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255 east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:18:37] Art Bell:  
 This is Ghost to Ghost. Actually, good morning, everybody. Is this not a fabulous rendition? You know what this is, don't you? No? It's "Paint It Black" by the Rolling Stones. It's the London Symphony. In case you were curious.

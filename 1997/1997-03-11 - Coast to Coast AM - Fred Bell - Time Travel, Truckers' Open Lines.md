@@ -1056,7 +1056,7 @@ Handmade in beautiful cherry wood. It's got secret compartments. The family tree
 All right. Well, yeah, I know something about my family tree, Doctor. Hold on, we'll be back to you at the bottom of the hour. If you have any questions for Doctor Fred Bell, I don't think any relation. Then come now from the high desert. This is radio that is strange. I'm Art Bell.
 
 [01:02:03] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:02:25] Art Bell:  
 It is. I'm Art Bell, and my guest is Doctor Fred Bell. No relation, as far as I know, but you never know, huh? Anyway, we'll get back to him in a moment. All right, back now to Doctor Fred Bell in Laguna Beach, California, and I. There are people out there, Doctor, as I'm sure you're aware, who will listen to what you're saying and say There is a nutcase.
@@ -1902,7 +1902,7 @@ You take care.
 Yeah, I really do. I've got a story I've got to tell you all that you're just. It'll absolutely blow you away. I guarantee it. All right, I'm Art Bell, and this is the CBC Radio Network. Don't touch that
 
 [01:42:10] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:35] Art Bell:  
 Ha ha ha. Good morning. Well, what did you think of Dr. Fred Bell? I'm getting all manner of reactions. Messing around with music, it definitely, definitely puts you in an altered state. Doesn't? That's one of the places this man was coming from.
@@ -3982,7 +3982,7 @@ Tell her to drink coffee.
 Oh, oh, I know. Thank you, dear. All right. right, take care. We'll be right back. This is CBC.
 
 [03:05:08] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [03:05:39] Art Bell:  
 This one's for you, Oh, what I wouldn't do to be able to play the piano like that! Good heavens! Pointer Sisters, it never fails. They get my blood going, and actually, it makes it hard to get to sleep later. You know. You ought to see them on stage. All daughters of a preacher man. Absolutely unbeatable. I want to meet the Pointer Sisters. That's one of my goals in life. Anyway, back to the lines. We go open lines. Anything you want to talk about's fair game. Anything at all. That's the whole purpose of open line, unscreened talk radio. You never know what's coming next on the international line. You're on the air. Top of the morning to you.

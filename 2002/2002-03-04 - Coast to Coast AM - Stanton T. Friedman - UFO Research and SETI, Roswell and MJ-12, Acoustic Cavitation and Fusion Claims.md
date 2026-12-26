@@ -1547,7 +1547,7 @@ Well, you know what? A major contributor to the American Humanist Association, w
 All right, hold it right there, Stanton. That is the way to find out where it's all coming from, isn't it? Many aspects seem very well financed, and we should follow the money. I'm Art Bell.
 
 [01:59:55] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255 East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:00:32] Art Bell:  
 Nuclear physicist Stanton Friedman is my guest, and we're going to try and knock off some phone calls this half hour. Do best we can anyway. Stay right there. Well, all right. Speaking of 800 numbers, Stan has an 800 number which I'm going to give out again right now. Which you can call during the day, daylight hours. It's 877-457-0232, 877-457-0232. Direct to Stanton. Stan, are you there?

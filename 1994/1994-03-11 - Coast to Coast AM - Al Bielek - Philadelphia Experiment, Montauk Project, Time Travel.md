@@ -194,7 +194,7 @@ Right. Listen, listen. I have a break coming up. I'm going to ask you to hold on
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:22:18] Art Bell:  
-Thank you and welcome back, everybody. Just confirmed, you'll want to know Al Bielek will be here in about 25 minutes or so, right after the top of the hour news, and I think you're going to find that to be a crushingly fascinating period of time. So don't go away. Stay right where you are. Once again, here are the telephone numbers. Please write them down. There are new numbers. The old numbers aren't any good anymore. The old address isn't any good anymore. So if you want to call me, first-time callers, call now at area code 702-727-1222. And remember, if you're east of the Rockies, you can also use that number. Wildcard Direct Dial Lines, area code 702-727-1295, 702-727-1295. And finally, toll-free. It's 1-800-618-8255 1-800-618-8255. Now you're back on the air from Denver once again, sir.
+Thank you and welcome back, everybody. Just confirmed, you'll want to know Al Bielek will be here in about 25 minutes or so, right after the top of the hour news, and I think you're going to find that to be a crushingly fascinating period of time. So don't go away. Stay right where you are. Once again, here are the telephone numbers. Please write them down. There are new numbers. The old numbers aren't any good anymore. The old address isn't any good anymore. So if you want to call me, first-time callers, call now at area code 702-727-1222. And remember, if you're east of the Rockies, you can also use that number. Wildcard Direct Dial Lines, area code 702-727-1295, 702-727-1295. And finally, toll-free. It's 1-800-618-8255, 1-800-618-8255. Now you're back on the air from Denver once again, sir.
 
 [00:23:27] Caller 2 (Jeff):  
 Correct.
@@ -1533,7 +1533,7 @@ All right. What a story, huh? This is Al Bielek. You're listening to. He's with 
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:57:07] Art Bell:  
-It absolutely is. I'm Art Bell. Thank you, Ross Mitchell of KOH. We've got Al Bielek on the line with an incredible story, and I'm going to start out this hour with the fax that I just received. And if you have a fax or question for Al Bielek, you're welcome to fax it in, and shortly you'll be able to call it in. My fax number is area code 702-727-8499 702-727-8499.
+It absolutely is. I'm Art Bell. Thank you, Ross Mitchell of KOH. We've got Al Bielek on the line with an incredible story, and I'm going to start out this hour with the fax that I just received. And if you have a fax or question for Al Bielek, you're welcome to fax it in, and shortly you'll be able to call it in. My fax number is area code 702-727-8499, 702-727-8499.
 
 And one other number I want to give you is the number to order this program if you've not been able to hear the entire story, it's been underway now for two hours. Two hours. You can get a copy of this program by calling area code 503-664-7966. You can call right now or you can call later. Area code 503-664-7966.
 
@@ -1781,7 +1781,7 @@ All right. What I want to do now, Al, is open up the telephone lines and begin t
 Sure.
 
 [02:17:47] Art Bell:  
-All right. Then here are the phone numbers very quickly, everybody. If you're a first-time caller to the program or east of the Rockies, it is area code 702-727-1222. Let me repeat that. Area code 702-727-1222. The wildcard lines are area code 702-727-1295, 1295, and the toll-free line is 1-800-618-8255 1-800-618-8255. And now, Al, if you're ready, let's try a few calls.
+All right. Then here are the phone numbers very quickly, everybody. If you're a first-time caller to the program or east of the Rockies, it is area code 702-727-1222. Let me repeat that. Area code 702-727-1222. The wildcard lines are area code 702-727-1295, 1295, and the toll-free line is 1-800-618-8255, 1-800-618-8255. And now, Al, if you're ready, let's try a few calls.
 
 [02:18:28] Al Bielek:  
 Okay.
@@ -2032,7 +2032,7 @@ All right. All right. Very good. Then, then hold on. I really shouldn't have got
 Only time to tell you, if you want a copy of this program, and it's been going on now for 3 hours with Al Bielek, here's how to get it. Are you ready? Do you have a pencil? Because I want to get this number out because I'm going to be driven nuts if I don't. To order copies of this tape, 24 hours a day, you can call area code 503-664-7966. Let me repeat that, area code 503-664-7966. It's good 24 hours a day, and we'll be back with Al Bielek and more of the Philadelphia Experiment in just a moment.
 
 [02:34:41] Ross Mitchell (recording):  
-To talk with Art Bell, first-time callers dial 702-727-1222 702-727-1222. This is Coast to Coast AM on the CBC Radio Network.
+To talk with Art Bell, first-time callers dial 702-727-1222, 702-727-1222. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:34:56] Art Bell:  
 And I'm Art Bell. Good morning, everybody. My guest is Al Bielek, and we'll be back to him in just a moment. A couple of items. Boy, I'll tell you, the faxes are just pouring in. The questions we'll never get to all of them, but we'll try and get to as many as we can this hour.

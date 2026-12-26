@@ -646,7 +646,7 @@ She's sick of getting it. Right.
 I know. So believe me, James. Listen, we're at the top of the hour. Hold on. We'll come back. We'll talk about the primaries. This is CBC.
 
 [00:41:24] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:46] Art Bell:  
 It absolutely is. Good morning, everybody. My guest is James Collier, James Collier, who wrote Votescam, and he has laid out an hour of very, very serious charges about vote fraud in America, and I'll tell you what I'd like to do. We're speaking to the entire land right now, and beyond. I would like everybody to not call, don't call, hang up the phone. What I want to do is get some precinct workers on the phone. I want to get some vote counters, people in the system. Attention, attention, attention! If you have been a precinct worker, I'd like to talk to you. So let me give you the appropriate numbers, and if you have worked in a precinct and you know of what Mr. Collier speaks, or you wish to challenge it, I want to hear from you. time callers, area 702-727-1222 702-727-1222. The wild card lines, area code 702-727-1295. West of the Rockies, 1-800-618-8255, and east of the Rockies, 1-800-825-5033. Back now to James Collier, who wrote Votescam. James, are you there?
@@ -1666,7 +1666,7 @@ And I can say that is not always true.
 All right. Listen, I'm going to ask you to hold, James. You hold. We'll continue to take calls. This is productive, and this is the CBC Radio Network.
 
 [01:22:16] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:22:38] Art Bell:  
 Into the Independence Day weekend, and so I've got James Collier. He wrote Votescam, and we're going to get back into it and heavily on the phones this hour, and all back to that, back to all that in a moment. James Collier wrote a very controversial book, to say the least, called Votescam. We are now going to lay heavily into the phones. If you just have joined us, you'll get the idea very shortly. James, are you there?
@@ -2642,7 +2642,7 @@ Okay.
 Thank you. That's James Collier, author of Votescam. We'll be back with Open Lines in a moment, and that should give you all something to think about. I don't know about you. I don't want to believe it. I hope it's not true. A little part of me suspects that some of it may be. We'll be back. This is CBC.
 
 [02:00:43] Ross Mitchell (recording):  
-Call Art Bell toll free. west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free. west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:05] Art Bell:  
 It is. I'm Art Bell. Good morning, everybody. It's good to be with you. We're going to enter open lines here in a moment. Going back to the show with Jim Berkland on earthquakes. You'll recall he predicted one for L.A., one for San Francisco, and one for Seattle in certain ranges. The one for San Francisco occurred along the San Andreas, a 3.5. I just received the following art howdy from Skip and Sharon here in Seattle. Guess what? We had an earthquake of 3.9 in a town called Duvall. It's about 25 miles from Seattle. He was right, and we believe. Enough said. So that's two. If I were down in the LA area, I'd be monitoring things very carefully. Yeltsin has run off, won the runoff readily, 55 to 40%. But is Yeltsin going to live to enjoy the next four years in office? It's a very, very good question.
@@ -3252,7 +3252,7 @@ Yes, certainly is.
 I'm not all right. Well, I appreciate the call, but I'm not sure that I would that I would hunt hunt down specifically. I was never a really big Engelbert Humperdinck fan. You could say that. Actually, I would say that I was as much of a fan of Engelbert Humperdinck as I am of modern opera, which grates on my ear like somebody Running their fingernails down a blackboard, you know that sound, right? It's the way opera gets me, and Engelbert affected me the same way. This is CBC.
 
 [02:39:40] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:40:03] Art Bell:  
 Now I read you that truly disgusting toilet story earlier, and it figures. David from Visalia, California, writes: "Here is a true story, Art. It is true. In northern Wisconsin, there is a remote tavern in the woods that comes alive every deer season. The bar, which overlooks the lake, has a large window, so one might enjoy the view, keep an eye on the outhouses. The tavern has two outside outhouses for use by customers. The owner of this tavern put a speaker under the seat in the women's outhouse that is connected to a microphone behind the bar. Whenever a woman goes to use the outhouse, the owner tells all the men in the bar to watch this. After about 30 seconds, he keys up the mic and says, "Lady, can you please move over to the next hole? I'm down here painting." Well, you ought to see your red face as she quickly emerges, looking back to see if she's being followed. Ooh, that's the kind of thing that women's organizations will string you up for, nail you to the wall for, and bury you forever for, David. So it's a good thing it happens way out there, west of the Rockies. You're on the air. Hello. Going once, going twice, gone. Wild card line. You're on the air.

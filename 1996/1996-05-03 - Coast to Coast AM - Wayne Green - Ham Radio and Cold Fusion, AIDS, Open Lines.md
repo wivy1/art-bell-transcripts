@@ -137,7 +137,7 @@ Right.
 Do you think you can handle that? All right. Coming up in a moment. Why so many people think Wayne Green is out of his mind, and have thought that for years, and he may come back and prove it in a moment. This is CBC.
 
 [00:20:35] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:20:57] Art Bell:  
 And now, before we go back to Wayne one more time. Hope you didn't have it on the lap. All right, now back to Wayne Green. Wayne.
@@ -983,7 +983,7 @@ You bet.
 All right. That when we come back. This is the CBC, the American CBC Radio Network, because we're widely heard through Canada, and we are going to shortly get the phone lines open for Wayne Crazy Man Green. But there's a lot of people throughout history who have done wonderful things that they called crazy. We'll be right
 
 [01:01:31] Ross Mitchell (recording):  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:01:53] Art Bell:  
 It sure is. My guest is Wayne Green. He'll be right back, having a chat tonight on America Online, the ParaScope area of America Online. You'll find a little chat room in there entitled the Grassy Knoll, and I'm in there right now. It's back to Wild Man Wayne Green now, and Wayne, before we leave the subject and move on to medicinal things, this a couple of faxes for you, Wayne. Could you please ask Wayne how far to separate the nickel pieces in the solution? I'd like to duplicate the experiment to prove it for myself. That's Jim, a ham.
@@ -1790,7 +1790,7 @@ Wing tanks,
 So that she could. Wayne, hold it right there. We've got to cut away. We'll be right back.
 
 [01:41:43] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:05] Art Bell:  
 It certainly is. Results beginning to come in. Thank you all once again, and I really mean that. Number one in Rochester, New York, WHAM. Number one in Seattle, Tacoma, Washington, KOMO. Number one in Portland, Oregon, KEX. Number one in Detroit, Michigan, WJR. Number one in Los Angeles, California, on KABC. Thank you all. Listen, we're in a chat room right now. I'm in a chat room with a whole group of people. If you want to join us, you're welcome to discussing the show and whatever comes up. All you do is go on AOL Maracon Line, check into actually go to keyword and enter the word ParaScope, P-A-R-A-S-C-O-P-E, ParaScope. And when you get inside, you want to go to a chat room called the Grassy Knoll, and you'll find a lot of people in there listening to the program and having a big discussion about it right now. So come on in. The water's fine. Wayne Green is my guest, the very controversial Wayne Green, talking about all kinds of things. Wayne, you'll be happy to hear this. Art, I'm one of the people that has experienced positive results from the electro device. After Wayne was on the last time, I sent for his information packet. I then had one of the machines built for me. was about $50. I must admit, I feel better than ever. I have more energy. I don't feel sluggish as I used to. I notice that my hair is no longer thinning as well. A cure for AIDS? I have no way of knowing, but I can say that a couple of treatments a day with this device has me feeling like a new person. Great show, Bonnie, listening in, Peckin, Illinois. How about that, Wayne?
@@ -3086,7 +3086,7 @@ Well, every report that I've seen says that they work well. As matter of fact, I
 All right, Wayne, we're going to have to hold it there. Stay right there. We'll be right back to you. I too use one of those machines in this house, and I can tell you it works. We'll be right back.
 
 [02:20:45] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:21:07] Art Bell:  
 It certainly is interesting item from Reuters News from Sydney, Australia. Gorillas and chimpanzees should be reclassified into the same species group as humans because of the closeness of their DNA, according to a team of Australian and New Zealand scientists. That's a new one. I've got more, and we'll get to it later. We're going to do another 30 minutes of phone calls and information with Wildman Green, then we'll do an hour of open line talk radio. All right, back now to Wayne Green, all the way to New Hampshire, where it's no doubt getting late in the morning, and the sun will be up soon. Is that about right?

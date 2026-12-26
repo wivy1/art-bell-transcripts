@@ -227,7 +227,7 @@ And they use these people as judges.
 All right, Doctor. Relax for a few moments. We've got quite a bit to do, and we'll get back to this in a big way. You know, if what you're hearing is true, it's about enough to reduce a strong person to tears. Is that what our country is all about these days? I hope not, and I am afraid so. From the high desert, this is CBC.
 
 [00:41:13] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:36] Art Bell:  
 Good morning from the High Desert. I'm Art Bell, and I do have a guest. He is Dr. Eugene Mallove, and we will we'll kind of update you on where we're going. It involves cold fusion and some allegations that are extremely damning regarding the history of cold fusion and some of the biggest institutions in our country. Ones, by the way, that Dr. Mallove has been part of. So this is serious stuff. Later on this morning on ABC's Good Morning America, so we're scooping them on this little bit. There's going to be a demonstration of an overunity device, a water heater using cold fusion. So we're sort of going back over the history of cold fusion with Dr. Mallove, and we will do that, continue doing that, and update you and tell you a little bit about the Good Doctor in a moment. However, before we do that, there's something that I want to clear up, or at least I hope it clears it up. There's nothing like tape, you know, recordings which we do since we're a radio program to clear things up and put them in the proper perspective.
@@ -644,7 +644,7 @@ And grants.
 All right, doctor, hold on. You've got plenty of time. Relax. We'll come back, and when we do, we'll go to the phones. Thank you. So in other words, here is a process, ladies and gentlemen, that will allow virtual free energy. And by the way, as sort of a side benefit, will give us an opportunity to get rid of some of that awful poisonous stuff that otherwise we're going to have to store for hundreds of thousands of years. Do you understand the implications of what you're hearing? This is CBC.
 
 [01:21:05] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:21:27] Art Bell:  
 It is. I'm Art Bell, and it is great to be here. My guest is Dr. Eugene Mallove, and if you would like to ask him a question, we're about to open the phone lines. Love to have you join us. So pick up a telephone and call now. Back to Eugene Mallove, is editor in chief of Infinite Energy Magazine, and by the way, if you go to my website, you will see a link to the Good Doctor's website where you can get much more information on that which we are discussing this morning. So I suggest you do that. Of course, we have our webcam up there. I'm presently trying to reconnect to it right now, and you'll be able to see the show in progress as well as go to Dr. Mallove's website. All that in mind, we're about to go to the phones. So if you have questions, and remember, later today on ABC's Good Morning America, if everything goes well, and I presume that it will, they are going to bring out a water heater that, for the first time nationally in this sort of a forum, is going to demonstrate exactly what we have been talking about this morning. It should be quite a moment. Now we don't know for sure which hour this demonstration is going to occur, but we believe it may be in the first hour. To be on the safe side, if you can't watch, I would tape the entire thing. It usually begins about 7 a.m. in whatever local time zone you happen to be in. That may be different in mountain time zones. As the famous saying goes, check your local listings. Doctor Mallove, are you there?
@@ -1292,7 +1292,7 @@ It doesn't really. But there are, I must tell you, in addition to the main quest
 Oh, you bet. Once lied to, twice shy or something or another. Anyway, this is pretty heavy stuff. We're discussing the future of our planet and people on it, no less. And also that nasty waste that we're getting ready to store right next to me. I have great interest in that. We'll be right back. This is CBC.
 
 [02:16:47] Ross Mitchell (recording):  
-Call Art Bell toll free West of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:17:17] Art Bell:  
 Good morning from the High Desert. I'm Art Bell. Okay, I've got an interest here from Sean David Morton, who's been a guest on this program, Doctor. Let me read this to you and see if you can add anything to it, or maybe slam it down. Last year, I met a scientist that was on his way back from a meeting in Geneva. He said a group of 150 scientists met to study a very serious ongoing problem. He said that the process underway, the China Syndrome, as you will, nuclear meltdown at Chernobyl, had now eaten 800 feet down through the planet, was headed toward a huge underground aquifer, a sea, he called it. He said that when the nuclear material hit the water at about 2,400 feet, it would either explode or cause a crater five miles deep and 140 miles wide, or would poison much of the Russian and European water supply. He said this would happen by 2004. Do you have any information on this or any ideas on a solution, how to stop it?
@@ -1937,7 +1937,7 @@ With everything coming in, we have not got one single space object, outer space 
 Well, how do you know we don't? You say that on display, we don't. That's true in public. Does somebody have them? Does the government have them? That's a different question.
 
 [02:55:41] Ross Mitchell (recording):  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:56:03] Art Bell:  
 To the phones west of the Rockies, you're high.

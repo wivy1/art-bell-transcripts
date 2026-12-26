@@ -2595,7 +2595,7 @@ Yes, sir. I think there is. I'll tell you what you do. You listen tomorrow night
 As the old saying goes, don't touch that dial.
 
 [02:18:24] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255 East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Ghost to Ghost AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Ghost to Ghost AM with Art Bell from the Kingdom of Nye.
 
 [02:19:00] Art Bell:  
 You might tell your friends tonight, Ghost to Ghost AM. I call it. It's nothing but ghost stories all night long, all night long tonight. And it was by request. Somebody requested last week we do it. I thought, sure, why not? It's been a while. About time to do it again. It's a very interesting show to hear for a variety of reasons, and the chief in my mind being that if there is something that comes after this life, this is one of the definite areas of proof that is before us, if we listen, and if you listen tonight, you will come away convinced that we are more than our physical selves, because the evidence is really quite strong. All right, final segment coming up.
