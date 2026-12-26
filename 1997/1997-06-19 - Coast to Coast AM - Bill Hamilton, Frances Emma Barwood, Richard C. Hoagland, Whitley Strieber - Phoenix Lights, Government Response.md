@@ -1307,7 +1307,7 @@ Indeed, it is.
 And I have this feeling that if we are to be saved in terms of information flow that is not restricted by nor controlled by the government, It is the worldwide web.
 
 [02:23:18] Whitley Strieber:  
-Yeah, if you can learn to discriminate, it's a great place to go. That's it. It's a. It's full of information, but it's always hard to tell what's for real and what's not. That's one of the problems with it. But I think people are getting rapidly more sophisticated about that.
+Yeah, if you can learn to discriminate, it's a great place to go. That's it. It's a- it's full of information, but it's always hard to tell what's for real and what's not. That's one of the problems with it. But I think people are getting rapidly more sophisticated about that.
 
 [02:23:37] Art Bell:  
 Brian in Fort Wayne, Indiana, writes the following: Re dummies. Hi Art, the recent news release of dummies being dropped from weather balloons to test parachute drops is too absurd. It can only be disinformation, a disinformation campaign to shed light on the initial cover-up, and I can't imagine how anybody contemplating the release of such a story could regard it in any other way. Whitley, can you?

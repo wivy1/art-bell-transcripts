@@ -1770,7 +1770,7 @@ You got it. Thank you very much for the call. On my international line, you're o
 Hi. This is Mary from Kamloops, British Columbia.
 
 [02:55:17] Art Bell:  
-Welcome to the. Oh, wait a minute. Hold on here. Let me redo that. There, I think that's a better connection now. British Columbia.
+Welcome to the- Oh, wait a minute. Hold on here. Let me redo that. There, I think that's a better connection now. British Columbia.
 
 [02:55:25] Caller 14 (Mary):  
 Mm-hmm.

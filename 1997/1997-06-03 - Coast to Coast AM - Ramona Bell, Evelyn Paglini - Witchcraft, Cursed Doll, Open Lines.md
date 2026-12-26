@@ -1412,7 +1412,7 @@ I know exactly what you want.
 I want, like I said earlier, I want the kind of witch that a house falls on.
 
 [01:48:54] Caller 13:  
-And I sent you a fax that had The Signature of God. It's a book by a guy named Grant R. Jeffries, and it's a. It has the discovery of the predictive elements of the first five books of the Bible, and all of it's actually it's all through the Old Testament, but the main ones you're talking about are in the Torah.
+And I sent you a fax that had The Signature of God. It's a book by a guy named Grant R. Jeffries, and it's a- it has the discovery of the predictive elements of the first five books of the Bible, and all of it's actually it's all through the Old Testament, but the main ones you're talking about are in the Torah.
 
 [01:49:12] Art Bell:  
 All right.

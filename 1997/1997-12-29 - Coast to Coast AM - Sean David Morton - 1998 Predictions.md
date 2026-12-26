@@ -953,7 +953,7 @@ Well, but it's a piece of cake. What they do is that it's a, it's basically a, y
 Absolutely, it's the same thing.
 
 [01:17:55] Sean David Morton:  
-It's a, it's an, it's a negative ion electromagnetic pulse that's sent down from space that just pushes the jet stream down, all these incredible winds that we're about to experience, all these winds that that are coming down. People don't realize that that the jet stream, 30,000 feet up or so, you know that wind is traveling, you know, 600 to 1,000 miles an hour already up in the. I mean, that's why it's called the jet stream. You go up there and the wind travels much more quickly at you know at 600 to, you know, about 800 miles an hour or so.
+It's a, it's an, it's a negative ion electromagnetic pulse that's sent down from space that just pushes the jet stream down, all these incredible winds that we're about to experience, all these winds that that are coming down. People don't realize that that the jet stream, 30,000 feet up or so, you know that wind is traveling, you know, 600 to 1,000 miles an hour already up in the- I mean, that's why it's called the jet stream. You go up there and the wind travels much more quickly at you know at 600 to, you know, about 800 miles an hour or so.
 
 [01:18:22] Art Bell:  
 We definitely need to talk about wind, Sean. Boy, there have been a lot of streams.

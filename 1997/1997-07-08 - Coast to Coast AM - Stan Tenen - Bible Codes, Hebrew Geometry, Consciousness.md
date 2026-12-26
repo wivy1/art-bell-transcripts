@@ -512,7 +512,7 @@ Me too.
 But I'm not so much a coward. I don't want to look.
 
 [01:19:48] Art Bell:  
-I try to be a good person, but I understand my own limitations. I have, Stan, a lot of. For example, I believe strongly in revenge. I'm a very ambitious person. I'm not. I don't think that. In fact, I know that doesn't translate my case to greedy. I'm not greedy, but I am very ambitious. I want to be the very best at what I'm doing, and these are egotistical markers, I'm sure. And if I were to have that kind of experience, I'm not sure I'd come out on the other end at all whole. And so I would. I don't think I'd do it, Stan.
+I try to be a good person, but I understand my own limitations. I have, Stan, a lot of- for example, I believe strongly in revenge. I'm a very ambitious person. I'm not. I don't think that. In fact, I know that doesn't translate my case to greedy. I'm not greedy, but I am very ambitious. I want to be the very best at what I'm doing, and these are egotistical markers, I'm sure. And if I were to have that kind of experience, I'm not sure I'd come out on the other end at all whole. And so I would. I don't think I'd do it, Stan.
 
 [01:20:26] Stan Tenen:  
 Well, you may be under or overrating yourself just because you want to be the best tree you can be doesn't make you a bad tree. That's not well.

@@ -649,7 +649,7 @@ Quite the contrary.
 Well, quite the contrary. When I drive him out of business or whatever, then my internal, my intimate enemy is satisfied.
 
 [00:56:20] Guy Finley:  
-There's a. I wonder if there's this a Milton quote that it says that who overcomes by force defeats but half his foe. And I think what that's alluding to is that there is inside of us. Let's take another example.
+There's a- I wonder if there's this a Milton quote that it says that who overcomes by force defeats but half his foe. And I think what that's alluding to is that there is inside of us. Let's take another example.
 
 [00:56:38] Art Bell:  
 What's your position on national defense, Guy?

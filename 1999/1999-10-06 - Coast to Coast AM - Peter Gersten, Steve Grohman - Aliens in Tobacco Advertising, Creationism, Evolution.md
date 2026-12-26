@@ -179,7 +179,7 @@ Yeah, that's interesting, also because it's one page. Now the weeklies aren't as
 So, what does the object in the photo look like?
 
 [00:22:48] Peter Gersten:  
-I would guess a disc-shaped solid object that has a little dome on top. Doesn't seem to be any lights at all, and it's hard to tell if the crease in the paper is part of the. Well, no, I guess the object is right in the middle, and it's
+I would guess a disc-shaped solid object that has a little dome on top. Doesn't seem to be any lights at all, and it's hard to tell if the crease in the paper is part of the- well, no, I guess the object is right in the middle, and it's
 
 [00:23:03] Art Bell:  
 There must be more wording in the ad than just this about UFOs.

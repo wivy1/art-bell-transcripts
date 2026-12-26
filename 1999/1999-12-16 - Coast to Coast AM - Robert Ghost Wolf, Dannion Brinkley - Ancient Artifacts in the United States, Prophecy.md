@@ -1730,7 +1730,7 @@ Hi, John.
 I don't know if Robert's aware of this particular site, but if he is, he might be able to tell me a little bit on this. I was wondering if Robert, if you thought that maybe the Medicine Wheel, north into the Bighorn Mountains in northern Wyoming, yes, might predate. I guess, the advent of the Native American groups that live there now. Or, I guess lived there before the coming of the whites.
 
 [01:54:13] Robert Ghost Wolf:  
-It's so old that they don't know where it came from. And again, it's a. I believe it's a mathematical calculator.
+It's so old that they don't know where it came from. And again, it's a- I believe it's a mathematical calculator.
 
 [01:54:22] Caller 10 (John):  
 I don't know how old do. What's the oldest the people dated to that?

@@ -488,7 +488,7 @@ And we're not yet; it's the peak.
 In other words, as the sun turns, we keep coming into it again and again. And it's about; it will happen again shortly. They're talking about the month of January. And we should get a real whopper. There's no question about it. But even at your latitude tonight, you're getting a slight aurora.
 
 [01:06:39] Gordon-Michael Scallion:  
-Yep. Wow. A very, very slight one. It's, it isn't the well pronounced multiple color bands, but the blues are there at least, so it's a, it's a. I would say it's a very, very small one.
+Yep. Wow. A very, very slight one. It's, it isn't the well pronounced multiple color bands, but the blues are there at least, so it's a, it's a- I would say it's a very, very small one.
 
 [01:06:48] Art Bell:  
 Well, surprisingly, even shockingly, I don't know if you caught this story the other day, but the chief U.S. meteorological person and the chief in the United Kingdom both sent out an unprecedented joint joint statement saying climate change has now entered a rapid stage. It's changing rapidly, and that's amazing for them to say.

@@ -2820,7 +2820,7 @@ Yeah,
 They don't come any better than.
 
 [02:16:43] David John Oates:  
-No, they really don't. And let's look at the. Well, what we'll do is we'll look at the famous Mars NASA broadcast. That was. I. It still stands in my mind as the best broadcast that I've ever done on your program, and talking about the Mars missions.
+No, they really don't. And let's look at the- well, what we'll do is we'll look at the famous Mars NASA broadcast. That was. I. It still stands in my mind as the best broadcast that I've ever done on your program, and talking about the Mars missions.
 
 [02:17:01] Art Bell:  
 All right, was that the gentlemen that were on my program from NASA?

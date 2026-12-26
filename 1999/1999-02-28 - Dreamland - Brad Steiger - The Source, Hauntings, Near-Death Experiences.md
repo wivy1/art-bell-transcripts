@@ -1117,7 +1117,7 @@ But me myself personally, we got paperwork up here at the hospital, but just wal
 Well, I know just one moment. I want to add something here. I have wondered for years how many people are in mental hospitals, as you just point out. Obviously, some of them are mentally distressed and probably are seeing and hearing things. But you've got to imagine that some of them may be seeing and hearing things that are real, and their telling of this has them in the hospital you're talking about. Have you ever wondered about that, caller?
 
 [02:17:45] Caller 4 (Jim):  
-Oh yeah. What I'm saying is, some of the. I mean, this is a regular hospital, but it has the east wing where they put certain people.
+Oh yeah. What I'm saying is, some of the- I mean, this is a regular hospital, but it has the east wing where they put certain people.
 
 [02:17:52] Art Bell:  
 I understand.

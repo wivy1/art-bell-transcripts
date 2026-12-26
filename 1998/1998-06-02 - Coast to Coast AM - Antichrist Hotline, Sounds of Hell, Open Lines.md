@@ -1624,7 +1624,7 @@ Right. That was quite the battle too.
 And if I ever, if I could come up now, I see that has, of course, occurred to me. If I could come up with a really good-sounding Antichrist, one who really might be the real thing, or sounds to be the real thing, then I might go for the other side, and then we could have such a battle right here between good and evil.
 
 [01:27:03] Caller 23 (Steve):  
-Well, I'm sure they'll be putting Vegas odds on it anyway. Actually, the reason I was calling tonight, Art, was there was a. I was just reading in the local paper here just over the weekend. I guess it was Monday, South Dakota today, June 3rd, 1998. I think they're unveiling the first portion of the largest sculpture, sculptural undertaking in the world. That was the Crazy Horse Monument.
+Well, I'm sure they'll be putting Vegas odds on it anyway. Actually, the reason I was calling tonight, Art, was there was a- I was just reading in the local paper here just over the weekend. I guess it was Monday, South Dakota today, June 3rd, 1998. I think they're unveiling the first portion of the largest sculpture, sculptural undertaking in the world. That was the Crazy Horse Monument.
 
 [01:27:34] Art Bell:  
 Yes,

@@ -2375,7 +2375,7 @@ Oh, absolutely.
 To make a judgment, and that was what was so interesting about all those NASA reversals. Oh, right. It was such a pattern. Just went on and on. I know. All right. West of the Rockies, you're on the air with David Oates.
 
 [02:51:17] Caller 4:  
-Hi. Hi. I have a. I was wondering, you call him Victor. Now he's on one of the things that said he feels lost. Was Victor maybe reprogrammed or different things done to him to make him different? Maybe he's lost because he developed something within himself. Maybe he's an entity within himself.
+Hi. Hi. I have a- I was wondering, you call him Victor. Now he's on one of the things that said he feels lost. Was Victor maybe reprogrammed or different things done to him to make him different? Maybe he's lost because he developed something within himself. Maybe he's an entity within himself.
 
 [02:51:40] David John Oates:  
 It's hard to give an answer to that question. I think that he was just overwhelmed by the emotional experience of connecting to the E.T.s, but they do have that reversal. They grow in my head, but what does that mean? It's just one isolated reversal. I think that I feel lost was actually referring to the overwhelming emotional the emotions he felt connecting to these beings.
@@ -2483,7 +2483,7 @@ Yes, I am.
 All right. Before we go back to the lines, and they're all buzzing for you. Right. You've got a couple of kind of interesting ones from John Wayne.
 
 [02:58:59] David John Oates:  
-Yes, I do. This was emailed me today. I hope the audio quality's okay for the. But let's just play it and see if you can hear the forwards. All right.
+Yes, I do. This was emailed me today. I hope the audio quality's okay for the- but let's just play it and see if you can hear the forwards. All right.
 
 [02:59:07] John Wayne (recording):  
 Friend, there's nobody up there shooting back at you.

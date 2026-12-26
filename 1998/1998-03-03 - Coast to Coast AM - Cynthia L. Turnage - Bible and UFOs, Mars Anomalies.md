@@ -2213,7 +2213,7 @@ Well, I have read reports that that there have been some kinds of research or sc
 I've heard that it's like a big metallic ball, and it's got the dirt on top of it, and it's been like, terraformed or something to a certain degree.
 
 [01:52:01] Caller 20:  
-Yeah, exactly. That's what I'm saying. Yeah. It's a. I'm not saying there's styrofoam inside.
+Yeah, exactly. That's what I'm saying. Yeah. It's a- I'm not saying there's styrofoam inside.
 
 [01:52:06] Cynthia L. Turnage:  
 Yeah.

@@ -1160,7 +1160,7 @@ So I have a bright red shirt on tonight, and I went to the mirror and I saw gree
 Pretty Christmasy.
 
 [01:53:50] Caller 4:  
-Yeah. And then one time, I was deep in prayer, very quiet, and I felt a lot of heat around me, and after a while, I said, "Why am I feeling so much heat?" I didn't know if there was a fire around, and I didn't wasn't aware of it. And I saw a lot of. I opened my eyes and I saw a lot of white around me, deep white, you know, just very, very white. But tonight I saw green.
+Yeah. And then one time, I was deep in prayer, very quiet, and I felt a lot of heat around me, and after a while, I said, "Why am I feeling so much heat?" I didn't know if there was a fire around, and I didn't wasn't aware of it. And I saw a lot of- I opened my eyes and I saw a lot of white around me, deep white, you know, just very, very white. But tonight I saw green.
 
 [01:54:17] Mark Smith:  
 Ma'am, are you a nurse?

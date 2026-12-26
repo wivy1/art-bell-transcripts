@@ -847,7 +847,7 @@ All it means is we're not ready.
 Well, we're not yet ready.
 
 [00:41:01] Art Bell:  
-So if I was a military guy, and I had real evidence, I would think really hard before I would, you know, blow the whistle. Now it may be that what you're doing is a kind of a. I was thinking of this last. The first hour I did the show, a kind of a conditioning process that is underway, and it may be that if our current generation of adults is not prepared to accept this, that the next generation will be.
+So if I was a military guy, and I had real evidence, I would think really hard before I would, you know, blow the whistle. Now it may be that what you're doing is a kind of a- I was thinking of this last. The first hour I did the show, a kind of a conditioning process that is underway, and it may be that if our current generation of adults is not prepared to accept this, that the next generation will be.
 
 [00:41:32] Robert O. Dean:  
 I believe that you are a part of this.

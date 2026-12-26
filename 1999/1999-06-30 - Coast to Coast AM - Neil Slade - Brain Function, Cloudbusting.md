@@ -2545,7 +2545,7 @@ Hi again, Art. I have a bazillion questions. I know we're almost out of time. I 
 Yeah, we don't have a lot of time, so pick your favorite area and go.
 
 [02:16:30] Caller 12:  
-Yeah, binaural beat frequencies. I wanted to know if there's been a. Well, I wanted to know about that, and also if there's been any research on that as far as clicking amygdalas, and also if there's any known plants or chemicals that can aid in this thing. Like, what does marijuana do, for instance?
+Yeah, binaural beat frequencies. I wanted to know if there's been a- well, I wanted to know about that, and also if there's been any research on that as far as clicking amygdalas, and also if there's any known plants or chemicals that can aid in this thing. Like, what does marijuana do, for instance?
 
 [02:16:47] Art Bell:  
 All right, Neil.

@@ -1885,7 +1885,7 @@ Well, I'll tell you one thing. I'm going to start. I'm going to call the Better 
 I said, huh? Well, tell Tom. I said his comment was cheesy. And as for you, I advise you to look into that arthritis assist formula, chondroitin, as one of the ingredients. And it's a New York Times that reported the breakthrough that allows the regrowth or the assistance of regrowth of cartilage. Instead of contacting the agencies you talked about, you ought to really look into it if you really are sincere about helping your family, which I sincerely doubt. Yeah, like it's Sundays, huh? Yeah, he's a preacher. East of the Rockies, you're on the air. Hello,
 
 [01:58:01] Caller 25:  
-Hello. Hi there. Oh, I just want to make mention of the. I don't know. I don't know if you were able to see it last night. The shuttle coming in.
+Hello. Hi there. Oh, I just want to make mention of the- I don't know. I don't know if you were able to see it last night. The shuttle coming in.
 
 [01:58:10] Art Bell:  
 I did not see it last night. Of course, I saw the, you know, the photographs of the shuttle landing, but I didn't see it come in. What time did it come in?

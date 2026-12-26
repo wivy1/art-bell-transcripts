@@ -2504,7 +2504,7 @@ Two things. Number one, something just clicked with what you've been saying here
 Okay. Well, actually, you're just describing another chemical, another drug. That's what alcohol is. Is a drug. Doctor Long, could conceivably you imagine that somebody would have some kind of valid experience not associated just with being drunk, but as a result of ingesting alcohol?
 
 [02:54:35] Jeffrey Long:  
-You could have a. I mean, I don't know much about this from personal experience, but I would imagine you could have some unusual experiences. You know, what we've described as the near-death experiences, I think, is quite different from anything I've ever heard from people describing intoxication or heavy use of alcohol. I mean, it's a totally different thing.
+You could have a- I mean, I don't know much about this from personal experience, but I would imagine you could have some unusual experiences. You know, what we've described as the near-death experiences, I think, is quite different from anything I've ever heard from people describing intoxication or heavy use of alcohol. I mean, it's a totally different thing.
 
 [02:54:56] Art Bell:  
 All right, let's see if we can fit one more in here. Good morning, first-time caller line. You're on the air. Where are you, please?

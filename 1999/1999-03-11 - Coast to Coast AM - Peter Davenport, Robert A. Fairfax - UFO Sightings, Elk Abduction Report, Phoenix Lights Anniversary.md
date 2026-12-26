@@ -574,7 +574,7 @@ Because it is very difficult to believe. If you would permit me, I would like to
 Absolutely.
 
 [00:46:48] Peter Davenport:  
-Of the first report we got, this first came in on the. Actually, this is a brief conversation I had with a gentleman. This came in on the 1st of March, just about three or four days after the event, after it had been preliminarily investigated by some of the people who were involved.
+Of the first report we got, this first came in on the- actually, this is a brief conversation I had with a gentleman. This came in on the 1st of March, just about three or four days after the event, after it had been preliminarily investigated by some of the people who were involved.
 
 [00:47:05] Art Bell:  
 But this is what put you onto it.

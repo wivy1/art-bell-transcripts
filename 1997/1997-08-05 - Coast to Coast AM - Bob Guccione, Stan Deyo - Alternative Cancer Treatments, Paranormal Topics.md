@@ -218,7 +218,7 @@ Well, it was originally developed as an industrial cleaner. If you wanted to cle
 Yes.
 
 [00:17:10] Bob Guccione:  
-When the tumors start to cannibalize the body because they've already eaten all of the. They've already robbed you of all the nutrition that you take into your body. Now they start on the body itself.
+When the tumors start to cannibalize the body because they've already eaten all of the- they've already robbed you of all the nutrition that you take into your body. Now they start on the body itself.
 
 [00:17:20] Art Bell:  
 Sure.

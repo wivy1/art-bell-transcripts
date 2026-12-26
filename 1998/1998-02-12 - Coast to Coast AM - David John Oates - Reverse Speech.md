@@ -335,7 +335,7 @@ Yeah.
 Yeah. I mean, she's such an innocent. Here she is at college. Man, it must be rough every day at school.
 
 [00:25:06] David John Oates:  
-Yeah. You know, I actually found a reversal, Bill, that I don't have to play tonight about Chelsea and something about gee whiz. I think the reversal was that Chelsea's pain was, but it wasn't clear enough to play on the air, so I didn't. So I didn't. So I didn't dump it. But all right. So there you go. There you have Hillary. Let's move on to well, first of all, let's move on to the. I want to play two reversals on the White House Press Secretary, Mike McCurry, this is him commenting on the whole affair right when the whole thing broke. This is three weeks ago. Now a press conference he gave. He's trying to avoid the issue. He says, "You've all got the statement that speaks for itself."
+Yeah. You know, I actually found a reversal, Bill, that I don't have to play tonight about Chelsea and something about gee whiz. I think the reversal was that Chelsea's pain was, but it wasn't clear enough to play on the air, so I didn't. So I didn't. So I didn't dump it. But all right. So there you go. There you have Hillary. Let's move on to well, first of all, let's move on to the- I want to play two reversals on the White House Press Secretary, Mike McCurry, this is him commenting on the whole affair right when the whole thing broke. This is three weeks ago. Now a press conference he gave. He's trying to avoid the issue. He says, "You've all got the statement that speaks for itself."
 
 [00:25:42] Mike McCurry (recording):  
 I'm not going to parse the statement. You all got the statement I made earlier, and it speaks for itself.

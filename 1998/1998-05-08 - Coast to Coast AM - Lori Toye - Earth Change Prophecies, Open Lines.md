@@ -1145,7 +1145,7 @@ Well, in fact, you have done it. I'm sitting here looking at a very detailed map
 The Bay of Harmony.
 
 [01:43:33] Art Bell:  
-The Bay of Gone. The Bay of Gone is where I am. So, folks, if you want to see it, it's on my. Go to my website, `www.artbell.com`. Scroll down to Lori Toye's name. Go to her website. Go into the catalog area, and you can view not only the America map, but the newer maps that are out as well.
+The Bay of Gone. The Bay of Gone is where I am. So, folks, if you want to see it, it's on my- Go to my website, `www.artbell.com`. Scroll down to Lori Toye's name. Go to her website. Go into the catalog area, and you can view not only the America map, but the newer maps that are out as well.
 
 [01:43:55] Lori Toye:  
 Yes, the world map is on there, and the six map scenario is on there too. Now, I don't know if they can get a good closeup of that because our scan was smaller for that. But we're working on that. We hope to be able to have all of the maps on there so anyone can have access to them.
@@ -1178,7 +1178,7 @@ About two and a half by five.
 That's pretty good size.
 
 [01:45:24] Lori Toye:  
-It is big. It is big, but it does. It's really nice because I have mine on the back of my door, and it's a. It's sort of a wasted space in most households, so that's a nice place to utilize it.
+It is big. It is big, but it does. It's really nice because I have mine on the back of my door, and it's a- it's sort of a wasted space in most households, so that's a nice place to utilize it.
 
 [01:45:36] Art Bell:  
 All right, good enough.

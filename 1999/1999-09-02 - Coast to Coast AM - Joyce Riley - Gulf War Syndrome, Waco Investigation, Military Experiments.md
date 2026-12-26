@@ -272,7 +272,7 @@ So just to give us a little more puzzle. So when we sight the space junk, yes, t
 You know, Fritz. Maybe at some point they will get sick of their demonstrations being ignored, and they'll say, "Well, damn it, let's throw something really big down there at them."
 
 [00:34:25] Caller 3 (Fritz):  
-They already have. They already have. Come on. I mean, worldwide, the sightings over the last few years. I mean, but they have to go to the. I mean, there's a cosmic step-by-step progress, the condition progress, and what they're doing is a progress goes four generation. We're at the third generation now. We got one more to go. So it's kind of boring for them out there.
+They already have. They already have. Come on. I mean, worldwide, the sightings over the last few years. I mean, but they have to go to the- I mean, there's a cosmic step-by-step progress, the condition progress, and what they're doing is a progress goes four generation. We're at the third generation now. We got one more to go. So it's kind of boring for them out there.
 
 [00:34:46] Art Bell:  
 Maybe yeah, maybe you're right. They're getting bored. That's why I think they may choose to provide a really big demonstration if they get bored enough.

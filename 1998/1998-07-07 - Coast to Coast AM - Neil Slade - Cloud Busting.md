@@ -917,7 +917,7 @@ You don't even, you know, you have people that even when you don't agree with th
 No, no, no.
 
 [00:49:55] Neil Slade:  
-It is. It's a. It's an intelligent discussion in which you respect whatever anyone has to say, no matter how different it is from your opinion. And that's pure frontal lobe type of behavior. And it's such a pleasure to be a part of, to be able to talk with you, and to turn on my radio every night and listen to this.
+It is. It's a- it's an intelligent discussion in which you respect whatever anyone has to say, no matter how different it is from your opinion. And that's pure frontal lobe type of behavior. And it's such a pleasure to be a part of, to be able to talk with you, and to turn on my radio every night and listen to this.
 
 [00:50:19] Art Bell:  
 All right, that's enough talking.

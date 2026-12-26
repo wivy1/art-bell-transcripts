@@ -2668,7 +2668,7 @@ Ah, yes, I would.
 Okay. Then you're not prejudiced. That's all I wanted to know. Thank you.
 
 [03:09:22] Art Bell:  
-You're welcome. Wild card line, you're on the. Whoops, would have been on the air. No, I don't. You know, this is not a church service we have here. And when you start quoting from the Bible, pretty soon you have other people who want to add another quote that disputes the first quote, and it turns into something like a church service. And so I don't do that. From the Koran or from anything else, we're not here to preach. If you want preaching, you can go to church on Sunday, or you can go to a mosque or whatever you would like-a temple, whatever. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. On the international line, you're on the air. Hi.
+You're welcome. Wild card line, you're on the- Whoops, would have been on the air. No, I don't. You know, this is not a church service we have here. And when you start quoting from the Bible, pretty soon you have other people who want to add another quote that disputes the first quote, and it turns into something like a church service. And so I don't do that. From the Koran or from anything else, we're not here to preach. If you want preaching, you can go to church on Sunday, or you can go to a mosque or whatever you would like-a temple, whatever. East of the Rockies, you're on the air. Hello. Going once, going twice, gone. On the international line, you're on the air. Hi.
 
 [03:10:08] Caller 30 (Eric):  
 Hi, Art. It's Eric calling from Winnipeg, Manitoba.

@@ -3470,7 +3470,7 @@ Good question.
 Yeah.
 
 [03:18:52] David Adair:  
-The material that it looked like it was made of, it was strange. Some parts of it was so rigid that you know I could stand on. There was no give of any kind, like any alloyed steel. There were other parts that were interwoven with the hard parts that had a soft, pliable texture, very similar to like a. I don't know if you know how a dolphin feels, but it felt like a dolphin. It was real slick and smooth like that.
+The material that it looked like it was made of, it was strange. Some parts of it was so rigid that you know I could stand on. There was no give of any kind, like any alloyed steel. There were other parts that were interwoven with the hard parts that had a soft, pliable texture, very similar to like a- I don't know if you know how a dolphin feels, but it felt like a dolphin. It was real slick and smooth like that.
 
 [03:19:19] Art Bell:  
 I never felt a dolphin, but I can imagine that.
