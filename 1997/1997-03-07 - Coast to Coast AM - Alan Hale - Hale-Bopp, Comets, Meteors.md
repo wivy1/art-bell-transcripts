@@ -2844,28 +2844,46 @@ Just a second. I have part of it down already. Second, we're finding stupid thin
 Art Bell, you got that part right.
 
 [02:46:31] Caller 23:  
-Pretty much, yeah. Okay.
+Pretty much, yeah.
 
-[02:46:33] Art Bell:  
-Post Office Box. That's
+[02:46:32] Art Bell:  
+Okay. Post Office Box. That's easy.
 
 [02:46:35] Caller 23:  
-Easy.
+Oh.
 
 [02:46:36] Art Bell:  
-P O Box. Yep. Four seven five five.
+P O Box.
+
+[02:46:39] Caller 23:  
+Yep.
+
+[02:46:40] Art Bell:  
+Four seven five five.
 
 [02:46:41] Caller 23:  
 Four seven five five.
 
 [02:46:43] Art Bell:  
-In. Are you ready? Yeah. Pahrump. Do you know how to spell Pahrump?
+In. Are you ready?
+
+[02:46:45] Caller 23:  
+Yeah.
+
+[02:46:45] Art Bell:  
+Pahrump. Do you know how to spell Pahrump?
 
 [02:46:48] Caller 23:  
 I looked it up before in the road atlas.
 
 [02:46:52] Art Bell:  
-Really? Oh yeah. All right. It's P A H, R U M P.
+Really?
+
+[02:46:53] Caller 23:  
+Oh yeah, sure.
+
+[02:46:53] Art Bell:  
+All right. It's P A H, R U M P.
 
 [02:46:57] Caller 23:  
 Oh okay.
@@ -3048,37 +3066,52 @@ We have -
 It is a big deal.
 
 [02:53:08] Art Bell:  
-Yeah, yeah, it probably is. Very
+Yeah, yeah, it probably is. It -
 
 [02:53:10] Caller 25 (Sam):  
-Big.
+Very big.
 
 [02:53:10] Art Bell:  
 Yeah.
 
 [02:53:11] Caller 25 (Sam):  
-Let me ask you another question that has nothing to do with HARP.
+Let me ask you another question that has nothing to do with HAARP.
 
 [02:53:14] Art Bell:  
 Sure.
 
 [02:53:15] Caller 25 (Sam):  
-You know what goes on at Hangar Twenty-Fifty-One?
+Do you know what goes on at Hangar twen- uh, fifty-one?
 
 [02:53:18] Art Bell:  
-Hangar Fifty-One. No, actually, it was Hangar Eighteen, and it's Area 51. Do I know what goes on at Area Fifty-One?
+Hangar Fifty-One.
+
+[02:53:20] Caller 25 (Sam):  
+Mm-hmm.
+
+[02:53:20] Art Bell:  
+No, actually, it was Hangar Eighteen, and it's Area 51.
+
+[02:53:24] Caller 25 (Sam):  
+Okay.
+
+[02:53:25] Art Bell:  
+Do I know what goes on at Area Fifty-One?
+
+[02:53:26] Caller 25 (Sam):  
+Yeah, do you know what goes on there?
 
 [02:53:28] Art Bell:  
-Yeah, do
+Yes.
 
 [02:53:29] Caller 25 (Sam):  
-You know
+You do.
 
 [02:53:29] Art Bell:  
-What goes on there? Yes. You do.
+Mm-hmm.
 
 [02:53:30] Caller 25 (Sam):  
-Mm-hmm. I have an idea. What goes on there, too?
+I have an idea what goes on there, too.
 
 [02:53:32] Art Bell:  
 What do you think?
@@ -3273,7 +3306,13 @@ You know what? I don't remember it, JJ, and I should have remembered it. It, yea
 Really? Okay. Well, I might refax it to you.
 
 [03:01:24] Art Bell:  
-Get a get a thin, you know, like magic marker type thing. Uh huh. That'll stand out much better if you've got to do it that way.
+Get a get a thin, you know, like magic marker type thing.
+
+[03:01:29] Caller 29 (JJ):  
+Uh huh.
+
+[03:01:30] Art Bell:  
+That'll stand out much better if you've got to do it that way.
 
 [03:01:32] Caller 29 (JJ):  
 Okay. I have. I've got what I basically faxed right here, but I. I would much rather send it to you, and if you find it interesting enough, go to go ahead and read on the air. But I've got one other. One other thing.
