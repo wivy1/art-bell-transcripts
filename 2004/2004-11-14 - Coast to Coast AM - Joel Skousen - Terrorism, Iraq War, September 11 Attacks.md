@@ -2080,7 +2080,13 @@ Yeah, there's a service station right across facing, and the video camera faces 
 Yes.
 
 [02:42:27] Joel Skousen:  
-And that video camera was running. The FBI agents, he said, came in, looked at the video, said we need to confiscate this, and they took it away.
+And that video camera was running. The FBI agents, he said, came in, looked at the video, said we need to confiscate this.
+
+[02:42:33] Art Bell:  
+Right.
+
+[02:42:34] Joel Skousen:  
+And they took it away.
 
 [02:42:35] Art Bell:  
 Uh-huh.

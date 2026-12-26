@@ -17,7 +17,7 @@ Thank you, Art.
 You are presently on the road, I take it-book signing or something?
 
 [00:01:58] Leonard G. Horowitz:  
-Yes, I'm speaking tomorrow, actually a Monday night at the. Let's see, where am I? Monday night at the Deep River Bookstore in West Hollywood, Santa Monica, Hollywood, California.
+Yes, I'm speaking tomorrow, actually a Monday night at the. Let's see, where am I tomorrow? Monday night at the Deep River Bookstore in West Hollywood, Santa Monica, Hollywood, California.
 
 [00:02:10] Art Bell:  
 I see. Well, at least it has dried up for you. It's been very wet through California in my area. It's finally beginning to dry up a little. Doctor, what in the world got you interested in viruses? The tough one, tough ones, AIDS, Ebola, level four, I think they call them.
@@ -3694,29 +3694,41 @@ Well, with Everett, I mean, where did the name originate anyway? I never got tha
 [03:03:55] Art Bell:  
 Oh, okay.
 
+[03:03:55] Rodney:  
+I don't know.
+
+[03:03:57] Caller 30:  
+Well, you don't know?
+
 [03:03:57] Rodney:  
-We don't know. No, no idea.
+No, no idea.
 
 [03:03:59] Caller 30:  
 You just named it Everett.
 
 [03:04:00] Rodney:  
-No, I didn't name it at all. Now, when my wife contacted it, she asked him or it what its name was or what to call it, and it said Everett. Right.
+No, I didn't name it at all. Now, when my wife contacted it, she asked him or it what its name was or what to call it.
+
+[03:04:06] Art Bell:  
+And it said Everett.
+
+[03:04:07] Rodney:  
+Right.
 
 [03:04:08] Caller 30:  
 Don't you think Everett will take it easy on you a little bit if you do let it go, saying about a week or two, or until you get somebody to help you out?
 
 [03:04:15] Rodney:  
-If I kept him for a year, but he may be a little ticked off that I've kept him for hours now.
+If I kept him for a year, but he may be a little ticked off that I've kept him for 30 hours now.
 
 [03:04:21] Caller 30:  
 Well, I really believe if you let him go, say in about a day or two, he really, like the other caller said, I think he might be playing games with you, and he probably could leave at any time.
 
 [03:04:31] Art Bell:  
-But
+Mm.
 
 [03:04:31] Caller 30:  
-Art, I used to hear, I listen to you in Cleveland, and I enjoy out here in Vegas.
+But Art, I used to hear, I listen to you in Cleveland, and I enjoy out here in Vegas.
 
 [03:04:35] Art Bell:  
 All right, my friend, thank you very much for the call. Have a good morning, Wild Card Line. You're on the air with Rodney in Arkansas.

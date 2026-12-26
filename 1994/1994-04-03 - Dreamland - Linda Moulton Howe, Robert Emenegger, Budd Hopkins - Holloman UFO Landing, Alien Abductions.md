@@ -345,7 +345,13 @@ No, I understand. I'm going to have him on with Stanton Friedman, though, and St
 [00:28:52] Budd Hopkins:  
 Well, he can hold his own. That you know, years ago, Mordecai said that he defined a liberal as a masochist who will buy and read everything a bigot publishes. And I've always thought of Philip Klass as essentially a bigot. There's no sense of his having an open mind on any of these issues.
 
-And just to show you what's the typical situation. Why I can say these very harsh things, and I don't say harsh things about many people. But as an example, he wrote a book attacking me at great length and attacking a number of abductees: Charles Hickson, Betty Hill, Kathy Davis. You know, many, many different people attacking the entire phenomenon, and had never interviewed or spoken to a single solitary person that he wrote the book about.
+And just to show you what's the typical situation. Why I can say these very harsh things, and I don't say harsh things about many people. But as an example, he wrote a book attacking me at great length and attacking a number of abductees: Charles Hickson, Betty Hill, Kathy Davis. You know, many, many different people.
+
+[00:29:35] Art Bell:  
+Sure.
+
+[00:29:35] Budd Hopkins:  
+Attacking the entire phenomenon, and had never interviewed or spoken to a single solitary person that he wrote the book about.
 
 [00:29:43] Art Bell:  
 All right, let's look at motivation for a moment. There are those who say he works for the government; he's part of the disinformation campaign. Or do you think it's just a personal thing with him?

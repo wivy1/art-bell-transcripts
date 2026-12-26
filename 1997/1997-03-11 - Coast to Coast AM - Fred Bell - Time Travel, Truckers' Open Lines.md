@@ -633,10 +633,10 @@ All right. So what happened with the city of Laguna Beach?
 Well, we we have we have we're in a kind of a elite area here, and we have very strict zoning requirements. And the the I had I used to bring the different mayors up here and then show them what I was doing, and they knew me because I used to do numerous radio shows, and I'm a personality here in town.
 
 [00:36:38] Art Bell:  
-You brought the mayors of Laguna Beach
+You brought the mayors of Laguna Beach?
 
 [00:36:40] Fred Bell:  
-Up to the house, and and then therefore they go down and tell the city it's okay. is only temporary. This is a very interesting experiment going on. But finally, after four generations, you know, four different mayors in town, I couldn't do my political thing anymore, and they made me tear it down. They wouldn't. You know, you can't get a zoning permit for a time machine.
+Yeah, up to the house, and and then therefore they go down and tell the city it's okay. This is only temporary. This is a very interesting experiment going on. But finally, after four generations, you know, four different mayors in town, I couldn't do my political thing anymore, and they made me tear it down. They wouldn't. You know, you can't get a zoning permit for a time machine.
 
 [00:36:59] Art Bell:  
 I understand.
@@ -1770,13 +1770,13 @@ Sarasota, Florida. We'll have the well as soon as we get our web page hooked up,
 I do. I need time to think about Dr. Bell. You know, on the one hand, it would be easy to dismiss him as a nutcase, but he really-he-he wasn't quite there. In other words, there was something there, and not every guest is easily discernible, and he's definitely in that category.
 
 [01:38:49] Caller 9 (Tim):  
-Well, he came across that way over the airwaves, but I do hope that. As not
+Well, he came across that way over the airwaves, but I do hope that-
 
 [01:38:55] Art Bell:  
-As not easily discernible, or as crazy.
+As not, as not easily discernible, or as crazy?
 
 [01:39:00] Caller 9 (Tim):  
-He didn't sound crazy at all, Art. Really, a little maybe on the fringe, but we've heard that before.
+No, he didn't sound crazy at all, Art. Really, a little maybe on the fringe, but we've heard that before.
 
 [01:39:07] Art Bell:  
 Well, I live on the fringe. I don't have a problem with that.
@@ -2218,7 +2218,7 @@ I gotcha.
 But they also say there is no Area 51.
 
 [02:05:59] Caller 14:  
-That's too. Well, we love your show. Thank you, Art.
+That's true, too. Well, we love your show. Thank you, Art.
 
 [02:06:02] Art Bell:  
 Thank. Where are you, by the way?

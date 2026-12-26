@@ -270,7 +270,7 @@ In In fact, how much of a of part does Sagan play in the program?
 Sagan plays a very major role. I would say he's the central spokesperson from the point for the point of view of the debunkers, and he comes into the program from time to time. And I have to say, sadly, that as you may know, that on a personal level, he's been extremely ill,
 
 [00:40:30] Budd Hopkins:  
-Right now. Evidently it's a form of cancer and he does not look well on the program. I wish him good health and a recovery. As a matter of fact we exchanged letters about that recently since I was at one point a sufferer of cancer. But despite that, despite my sorrow for his situation, I find him to be in this program intellectually
+Right now. Evidently it's a form of cancer and he does not look well on the program. I wish him good health and a recovery. As a matter of fact we exchanged letters about that recently since I was at one point a sufferer of cancer. But despite that, despite my sorrow for his situation, I find him to be in this program intellectually dishonest.
 
 [00:40:57] Art Bell:  
 All right. On that note, Budd Hopkins and John in New York, hold on. We're going to break the news at the top of the hour. Well, isn't this something? You're listening to Coast to Coast AM on a Friday night now, Saturday morning, out across most all of America, save the Hawaiian Islands. I'm Art Bell. We'll be right back. W-T-A-Z. Sounds like a messy crime.
@@ -320,13 +320,19 @@ And who also apparently wrote what I just read to you,
 Yes, which is completely contradictory.
 
 [00:50:00] Budd Hopkins:  
-Indeed, and just go back to the issue of the physical evidence. Yes, but I explained to her that I had four samples from a landing area in connection of UFO landing, in connection with an abduction. The soil had been baked to a rock-like intensity. I have the regular control soil from outside. I volunteered the soil to be studied by their people. I had photographs of the site taken over a three-year period.
+Indeed, and just go back to the issue of the physical evidence.
+
+[00:50:06] Art Bell:  
+Yes, Budd.
+
+[00:50:07] Budd Hopkins:  
+I explained to her that I had four samples from a landing area in connection of UFO landing, in connection with an abduction. The soil had been baked to a rock-like intensity. I have the regular control soil from outside. I volunteered the soil to be studied by their people. I had photographs of the site taken over a three-year period.
 
 [00:50:31] Art Bell:  
-Wait a minute, they say it's fungus here.
+Wait, wait, wait, wait, wait a minute, Budd. They say it's fungus here.
 
 [00:50:33] Budd Hopkins:  
-They said it's fungus without ever having looked at anything. In other words, it is fungus. in the same way that an abduction recollection is a false memory. For the reason that UFOs don't exist, therefore they can't land, and therefore they can't do anything to the ground, and therefore any memory of such a landing or an experience is has to be false because they, in their infinite wisdom and in their wisdom and their intense belief system know that such things can't happen. They declined to look at any of the evidence I had to look at the photographs, to have the photographs studied, or to have anybody come and look at any of the wounds on any of the abductees or learn anything about it. They simply proclaimed them no evidence. Well, they proclaimed them to be nothing more than the everyday bumps and bruises one might expect to get.
+Yeah, they said it's fungus without ever having looked at anything. In other words, it is fungus. in the same way that an abduction recollection is a false memory. For the reason that UFOs don't exist, therefore they can't land, and therefore they can't do anything to the ground, and therefore any memory of such a landing or an experience is has to be false because they, in their infinite wisdom and in their wisdom and their intense belief system know that such things can't happen. They declined to look at any of the evidence I had to look at the photographs, to have the photographs studied, or to have anybody come and look at any of the wounds on any of the abductees or learn anything about it. They simply proclaimed them no evidence. Well, they proclaimed them to be nothing more than the everyday bumps and bruises one might expect to get.
 
 [00:51:26] Unknown Speaker 2:  
 Yeah.
@@ -794,7 +800,7 @@ I try to tell my audience, Charles, that I you know I too I'm a friend of Gordon
 You know, and he's got touches with all the other leading people that do the same thing. And so he's calling Abramson, he's calling other people, and checking with them what do you feel like. And I wouldn't say all of them, but a large majority of them have some sort of tie with Gordon. And and I think the network that he's building to alert people to this is in that field is great.
 
 [01:32:02] Art Bell:  
-Right.
+All right.
 
 Well, you're a geologist, and this is quite a leap for you in a lot of ways. I'm sure that you've watched Gordon carefully now over months or years. How accurate is he? What do you know?
 

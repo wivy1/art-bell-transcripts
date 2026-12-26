@@ -212,10 +212,10 @@ Yeah. How did you decide that the morality of that was wrong?
 Well, as an ag tech, I've been left by myself. I was up near Mount St. Helens because after the first blow of Mount St. Helens, many of the plants that grew there are tolerant to heat. And I've being by myself. I've interacted with the populace of this time, and I've got to know them. And I see them as human beings now, not just some ancient history lesson.
 
 [00:12:13] Art Bell:  
-Not as a bunch of technically dead people,
+Not as a bunch of technically dead people, so-
 
 [00:12:17] Single Seven:  
-Faceless people, faceless ancients. The other Trav-Ts, the weather techs, they usually are with a group, and they pretty much contain themselves to that group, so they can be non-emotional, very detached.
+Right, faceless people, faceless ancients. The other Trav-Ts, the weather techs, they usually are with a group, and they pretty much contain themselves to that group, so they can be non-emotional, very detached.
 
 [00:12:34] Art Bell:  
 For saying what you're saying on the air tonight, if they could get hold of you, what would they do?

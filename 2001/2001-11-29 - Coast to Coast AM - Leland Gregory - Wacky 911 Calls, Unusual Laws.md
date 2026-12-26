@@ -1535,13 +1535,19 @@ Here it comes.
 Please dispatch to available ambulance. We need you to go to number Elmwood Drive. They will report this penis is swollen. Hey, I'm blurry. Let us know if you need it. Over
 
 [01:13:27] Art Bell:  
-I don't know if he was bragging or complaining. You could hear the poor guy just putting the cutout switch on and just cracking up. You know,
+I don't know if he was bragging or complaining. You could hear the poor guy just putting the cutout switch on and just cracking up.
+
+[01:13:42] Leland Gregory:  
+Yeah, really.
 
 [01:13:47] Leland Gregory:  
-Being a man.
+You know, being a man, Art-
 
 [01:13:48] Art Bell:  
-How are you going to respond?
+How are you going to respond to that?
+
+[01:13:50] Leland Gregory:  
+Yeah, really.
 
 [01:13:53] Leland Gregory:  
 Being a man, Art, and throughout history, men have done bizarre things with their unit. The infamous, you know, penis stuck in the pump line of the pool. You know, guys have got it caught in vacuum cleaners, accidentally, of course.
@@ -1705,11 +1711,8 @@ Okay.
 [01:21:25] 911 Call (recording):  
 We have police. Yes, I contacted the animal shelter right next to the humane society because I want to have my cat put to sleep. They said to call the police if they consider it an emergency. I want to have my cat put to sleep. Okay, I don't know what you want the police to do about it. Are you the police? Yes, we are. Yeah, are they are? Do they have some kind of measure where they do something with the cat in case of a real emergency where the cat is detrimental to the other person? He's detrimental to me. He's scared of me, and I'm reacting to the fact that he's scared of me. So I'm scared being in my apartment, being with him, along with him, because he scares me because he's scared of me, and we're reacting to each other. And I certainly don't want. I'm not that kind of a. I'm not an inhumane person, and I would never let the cat out the back door and just let it roam around. I want to make sure it's put to sleep. How long have we been acting like this? Forever, and What do you mean forever? Forever! For as long as I can, it's forever! Okay, so why is it so important today, then? Well, anyway, could you have me put to sleep today? I can't, no. Well, who does it? Animal control does it. And if they're not there today, there's nothing I can do to help you. The machine said call the police at 291-1111. Will you stop yelling at me? Well, you were yelling at me, too. No, I'm not. That's just about it. I tell you what. How can it be an emergency if you've had this cat all this time and all of a sudden now today it's an emergency? How do you know how long I've had the cat? You didn't even ask. I did too. I said, "How He didn't even ask. I did too. I found out that the cat's scared of me. Right now, while I'm yelling, the cat is scared. He's petrified. And I'm not about to just let him walk out the back door. Should I do that? Should I just throw him out the back door and let somebody kill him or starve to death? I thought I'm doing the most proper humane thing to do is to put him to sleep, for Pete's sake. Good Lord, where do you think I am? A killer? I'm telling you right now that somebody's got to pick that cat up from the police department. All hell's gonna break loose. Sure. I'm telling you. All hell's gonna break loose. I'm telling you the police department does not pick up. They The police department does not take a- Why did they put the number down there? Why? Why did they put the number? Call the police! Why am I crying wolf? You think this is fun for me? I don't like to call the police. No way, no how. And I got like you don't even know how to deal with me. I'd like to put you to sleep. I can't the call but you're a dog. You're nothing but a dog. Well, just keep talking because we're going on tape, okay? I really don't care what you say. What, are you going to call me back and arrest me for my mind, speaking my thoughts that I can't stand your f\*\*king guts? You're terrible person. Worse than that, you're shit. People like you, you stink! Are you done yet? I don't know, did I say enough to pass? Did you get offended? I suppose not! You can't get offended because you don't got no heart! You only got a hundred for your mic! I don't even know you f\*\*\*ing fucking did it right now! You're a\*\*hole! Material! F\*\*\*! F\*\*\*! F\*\*\*! Ditto! Ditto! Ditto! Em, call me, I don't care! I'll tell them you're the screw-up bitch who made the rent, and ate my s\*\*t, and pissed on my dad, for him to call you up, and my poor dead kid, and you don't give a f\*\*k a damn. You bitch. You should be put to sleep. You should be put to sleep. You should die. I'd like to kill you myself. Well, man, why don't you tell me where God! you are? Oh, I thought you knew already. You got it down on tape. Now you don't want to give your address, huh? I'll give my address. Does that make it better? Yeah, it does. Because I'll send someone out to see you. What's your address? Why don't you go fly a kite with a hole in it?
 
-[01:25:48] Leland Gregory:  
-Oh, my God. You know, I understand why the cat was scared of her.
-
-[01:25:50] Art Bell:  
-Yeah, I understand why the cat was scared of her. The poor cat.
+[01:25:48] Art Bell:  
+Oh, my God. You know, I understand why the cat was scared of her. The poor cat.
 
 [01:25:56] Leland Gregory:  
 Telling you.
@@ -1718,7 +1721,13 @@ Telling you.
 Oh my God!
 
 [01:25:58] Leland Gregory:  
-You may think would be to put the cat to sleep, but she said, "I love that." But the funniest thing is that last line. Why don't you go fly a kite with a hole in it? What a cruel, cruel thing to say to another human being.
+I think the humane thing would be to put the cat to sleep. I mean, she said. I love that. But the funniest thing is that last line. Why don't you go fly a kite with a hole in it?
+
+[01:26:06] Art Bell:  
+With a hole in it!
+
+[01:26:07] Leland Gregory:  
+What a cruel, cruel thing to say to another human being.
 
 [01:26:10] Art Bell:  
 That lady just really lost it. No. I again, no wonder that cat's probably hiding in a closet somewhere, and I don't blame it.
@@ -2237,7 +2246,7 @@ As a matter of fact, I surely did. Yes, I sat there and listened to the whole me
 I bought Intel at six.
 
 [01:48:26] Art Bell:  
-Yeah, yeah, that's right. All right, cooking people, what? Cooking.
+Yeah, yeah, that's right. All right, cooking people, what? Cooking peo-
 
 [01:48:32] Leland Gregory:  
 Oh, this is another dastardly neighbor.

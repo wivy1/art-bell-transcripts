@@ -1046,7 +1046,7 @@ Yes.
 And these reflect light and interact with the clouds in a different way, and they reflect light. And so, actually, the light falling on the surface of the amount of light that reaches the Earth now is has been reduced by about 5% over the last 50, 60 years.
 
 [01:17:01] Art Bell:  
-Well then, in my average mind, that says that things should be cooler. If you have 5% less light hitting Earth, then you have a cooler.
+Okay, well then, in my average mind, that says that things should be cooler. If you have 5% less light hitting Earth, then you have a cooler.
 
 [01:17:12] Mark Eberhart:  
 That and that's what was going on in the '70s. And so you've got two effects: you've got solar dimming making it cooler, and then you've got global warming because of CO2 greenhouse gases making it warmer. And what happened was in the '70s with the Clean Air Act, immediately the United States, or very close to immediately, stopped producing particulates, greatly reduced the sulfate production, and now the solar dimming over the United States diminished. The CO2 production went up, and so all of a sudden you've got the CO2 production, the global warming outrunning the solar dimming. Now what's scary about this is that the Chinese, who are burning coal like crazy, have got this huge problem with particulates. I've seen, I've never been to China, but I've seen pictures, and it's just it looks horrible. It looks like the worst days in L.A.

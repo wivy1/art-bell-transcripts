@@ -551,10 +551,10 @@ Oh, I periodically fall asleep listening to your show. Not that it's boring, but
 Okay, well, I'm sorry. I apologize.
 
 [01:13:43] Caller 1 (Leanne):  
-And I blame you for that.
+And I blame you for that one.
 
 [01:13:45] Art Bell:  
-All right, well, thank you.
+All right, well, thank you very much.
 
 [01:13:45] John Mack:  
 Well, it can't be the first time that he's kept people awake.

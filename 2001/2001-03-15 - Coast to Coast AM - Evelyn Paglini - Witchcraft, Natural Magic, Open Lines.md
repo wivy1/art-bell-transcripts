@@ -2498,10 +2498,28 @@ Yes.
 Yeah.
 
 [02:51:29] Evelyn Paglini:  
-Multiple personality disorder usually is the fracturing of a young child, and it is done deliberately. It is done in ritual. It is done also in sexual ritual, so that they will split the person.
+Multiple personality disorder usually is the fracturing of a young child, and it is done deliberately.
+
+[02:51:36] Caller 22 (Lee):  
+Absolutely.
+
+[02:51:36] Evelyn Paglini:  
+It is done in ritual. It is done also in sexual ritual.
+
+[02:51:40] Caller 22 (Lee):  
+Absolutely.
+
+[02:51:40] Evelyn Paglini:  
+So that they will split the person.
 
 [02:51:43] Caller 22 (Lee):  
-She was able to escape, and later on was able to help her little sister to escape. But her little sister, they never had a really close relationship after that. It kind of got weird after that because of the rituals and of the situations that they had. But by the way, I am a third degree witch, initiated. My husband is an initiated shaman. Congratulations. Thank you. And yes, there is a difference between Wicca and witchcraft. So thank you very much.
+She was able to escape, and later on was able to help her little sister to escape. But her little sister, they never had a really close relationship after that. It kind of got weird after that because of the rituals and of the situations that they had. But by the way, I am a third degree witch, initiated. My husband is an initiated shaman.
+
+[02:52:07] Evelyn Paglini:  
+Congratulations.
+
+[02:52:08] Caller 22 (Lee):  
+Thank you. And yes, there is a difference between Wicca and witchcraft. So thank you very much.
 
 [02:52:16] Evelyn Paglini:  
 You're welcome.

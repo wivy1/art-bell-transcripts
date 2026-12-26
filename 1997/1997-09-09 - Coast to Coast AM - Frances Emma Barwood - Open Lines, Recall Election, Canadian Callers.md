@@ -68,16 +68,22 @@ Well, well, you know, there's a lot of ways you can look at it, but I think it q
 Yeah, and I also just wanted to say to the world that I'm experiencing a divine transformation myself, and life is beautiful.
 
 [00:27:50] Art Bell:  
-So what are you transforming?
+So what are you transferring
 
 [00:27:52] Caller 2 (Jim):  
-Oh, just old ways, old ways of living.
+Oh, just-
+
+[00:27:54] Art Bell:  
+To?
+
+[00:27:54] Caller 2 (Jim):  
+Old ways, old ways of living.
 
 [00:27:57] Art Bell:  
 Like what?
 
 [00:27:57] Caller 2 (Jim):  
-Habits, you know, like cigarettes.
+Old habits, you know, like cigarettes.
 
 [00:28:00] Art Bell:  
 You mean you're going back to smoking them?
@@ -1127,7 +1133,13 @@ Yes, on the mainland. I guess it's about a hundred kilometers, 60 miles paddling
 So what happened to him?
 
 [01:38:09] Caller 16 (Bob):  
-Anyway, he was last seen in February, and in June they found a shattered kayak and some camping equipment with his name on it, and he's presumed dead.
+Anyway, he was last seen in February, and in June they found a shattered kayak and some camping equipment with his name on it.
+
+[01:38:20] Art Bell:  
+Yeah.
+
+[01:38:21] Caller 16 (Bob):  
+And he's presumed dead.
 
 [01:38:24] Art Bell:  
 Yeah.

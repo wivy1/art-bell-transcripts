@@ -2857,10 +2857,10 @@ Nevertheless, short of any other reason for this knocking noise,
 We researched it, could never identify what it was. The aircraft came in a little bit a little bit hard. He required to sit there until the brakes cooled down. Went ahead, taxied out, took off, and flew on to Phoenix. Never did know what the noise was.
 
 [01:59:46] Art Bell:  
-Interesting story, but again, I'm not submitting it to the panel because it is so subjective. How could we know? You don't want to think, of course, that some poor souls in a casket. I mean, they should have opened the casket if there was. What I don't understand is why didn't they open the casket? I mean, what if You imagine that on my truth or trash line, you're on the air. Hello. All right,
+Interesting story, but again, I'm not submitting it to the panel because it is so subjective. How could we know? You don't want to think, of course, that some poor souls in a casket. I mean, they should have opened the casket if there was. What I don't understand is why didn't they open the casket? I mean, what if? Can you imagine that? On my truth or trash line, you're on the air. Hello.
 
 [02:00:12] Caller 78 (Raven):  
-This is the Raven Don from KPNW, Eugene, Oregon.
+Art, this is the Raven Don from KPNW, Eugene, Oregon.
 
 [02:00:15] Art Bell:  
 Yes, sir.
@@ -2929,7 +2929,7 @@ Yeah.
 They both turned white as ghosts. She got up. The woman got up, went to the bathroom. The husband sat there, and said, "You won't believe what happened. That plant was ours. We threw it away." And I said, "Well, we got it. The wife confiscated it." He said, "No, you don't understand." Four days before we were to move, we have a ferret, and they let it run around the house and all of that, and they couldn't find that at all. Boxes are stacked. They went over to where the plant was, and the ferret was dead.
 
 [02:02:34] Art Bell:  
-Oh my!
+Oh my God!
 
 [02:02:35] Caller 78 (Raven):  
 They didn't take the ferret to the vet or anything, but they said it looked like it had eaten on it and choked on it. I'm so shook up. We didn't even go see fireworks. I'm sitting here looking at this plant.

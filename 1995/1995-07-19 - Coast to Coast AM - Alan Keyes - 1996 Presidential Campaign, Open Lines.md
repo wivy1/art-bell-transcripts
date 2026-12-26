@@ -373,13 +373,13 @@ Yes, it is. I think it's a question that should be answered because we need to d
 If he was not involved, then I think that's a clear indication of incompetence, since he should have been. That was, after all, a situation in which you had the lives of 85 Americans, including children, at stake, where the government was heavily involved, and if Bill Clinton was not keeping himself abreast of it and informed, and if he had not left instructions that before any final decision was made, he was to be involved, then he's an incompetent, and certainly ought to be removed from office in the next election.
 
 [00:33:29] Art Bell:  
-Again, the Secretary of the Treasury and others have expressed pre-worry about the hearings that what will come out of it will damage gun control efforts. Now, I found those statements odd. They... as if they know something we don't. If David Koresh is simply portrayed as a crazy child molester or whatever it is they're going to portray him as, in what way would that damage gun control efforts? There must be something that they imagine that's going to come up that's going to make the government look like the jackbooted thugs that somebody called them some time ago. Well,
+Again, the Secretary of the Treasury and others have expressed pre-worry about the hearings that what will come out of it will damage gun control efforts. Now, I found those statements odd. They... as if they know something we don't. If David Koresh is simply portrayed as a crazy child molester or whatever it is they're going to portray him as, in what way would that damage gun control efforts? There must be something that they imagine that's going to come up that's going to make the government look like the jackbooted thugs that somebody called them some time ago.
 
 [00:34:06] Alan Keyes:  
-I think there is a lot of fear about that because there have been a lot of questions raised about whether or not their approach to that question was, was, one, justified and, two, carried out in a competent way that respected the rights of the people who were involved. I think those are questions about the overall attitude toward gun control and gun regulation and how it's being enforced that are on the minds of a lot of law-abiding citizens in this country.
+Well, I think there is a lot of fear about that because there have been a lot of questions raised about whether or not their approach to that question was, was, one, justified and, two, carried out in a competent way that respected the rights of the people who were involved. I think those are questions about the overall attitude toward gun control and gun regulation and how it's being enforced that are on the minds of a lot of law-abiding citizens in this country.
 
 [00:34:31] Art Bell:  
-Indeed, they are. And what is your position?
+Yes, indeed, they are. And what is your position?
 
 [00:34:34] Alan Keyes:  
 Well, I'm a strong supporter of the Second Amendment, and I believe that the whole gun control agenda is actually based on a false premise: the notion that human beings are not responsible for their acts, but instead their instruments are. And I think that that's an absurd denial of human moral capacity and accountability. So I think that both in principle and in fact, because empirical gun control also doesn't have any impact on crime, it's a phony solution for a real problem.
@@ -3178,13 +3178,13 @@ Doll.
 [03:15:44] Art Bell:  
 That's not an issue, believe me.
 
-So you're saying they'll burn our cities?
+So you're saying they'll burn our cities down?
 
 [03:15:48] Caller 39 (Doctor Democrat):  
 Republicans are trying to divide us.
 
 [03:15:50] Art Bell:  
-All right, Doc. Thanks. Yeah, little burner. Thousand points of affirmative action light. Yes, siree, sir. If that's what he was calling for, then that's utterly legitimate, and I have no problem with it at all. But see, I was listening to him, and he seemed to be saying to me that he wanted to change affirmative action, not eliminate it, but change it. Now, if it's utterly voluntary, if the whole thing is voluntary, then we're talking about a thousand points of affirmative action light, and I have no problem with that at all, none whatsoever.
+Uh-huh. All right, Doc. Thanks. Yeah, little burner. Thousand points of affirmative action light. Yes, siree, sir. If that's what he was calling for, then that's utterly legitimate, and I have no problem with it at all. But see, I was listening to him, and he seemed to be saying to me that he wanted to change affirmative action, not eliminate it, but change it. Now, if it's utterly voluntary, if the whole thing is voluntary, then we're talking about a thousand points of affirmative action light, and I have no problem with that at all, none whatsoever.
 
 But that that just isn't what I heard our president say, and it seems to me that if you retain affirmative action, then you're saying there must be, because of the definition of it, there's got to be some sort of preference given, some sort of a quota fulfilled. It inevitably inexorably leads to that. It must lead to that. So how do you have both? How do you have both? No, I'm sorry, Doc. I just didn't hear it as a thousand points of light speech. I heard it as we shouldn't end it yet. I'm pretty sure that's what he said, Doc. Actually,
 
