@@ -1016,7 +1016,7 @@ Yes. I yeah I get that. I can imagine that's absolutely true. Because
 Back in those days, it was not a problem.
 
 [00:55:01] Art Bell:  
-Okay. So so you could do that, and then you could jump in on the middle of anybody.
+Okay. So you could do that, and then you could jump in on the middle of anybody.
 
 [00:55:07] John Draper:  
 Yeah. Anybody just talking on the line.
@@ -2152,7 +2152,7 @@ Oh, there's no doubt that it's going on. I mean, look at the publicity that Kevi
 Phones. Will it be true? Do you think, Captain, with PGP and the advances, all the advances, are the hackers always going to manage to keep up, or either be a step of or one step behind those people trying to keep people like you used to be used to be out?
 
 [01:35:44] John Draper:  
-Yeah, it's always going to be that way. There's always going to be one group going to go out and figure something else out, and then then they're going to come back and counter it with something else.
+Yeah, it's always going to be that way. There's always going to be one group going to go out and figure something else out, and then they're going to come back and counter it with something else.
 
 [01:35:55] Art Bell:  
 Well, one of the reasons I asked you whether you kept up with telephone company technology was because you are now jobless. I mean, if the phone company still to this day would come to you and offer you some kind of work because it's still going on, would you be receptive?

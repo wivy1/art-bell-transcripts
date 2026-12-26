@@ -3130,7 +3130,7 @@ Yeah, it's true. Dealing with him is isn't the most pleasant situation in the wo
 I suspect the devil has a great sense of irony.
 
 [02:17:34] Caller 37:  
-He does. Yet he's very bitter. He just feels he feels that his brother has had all the limelight so so far, and he just feels very bitter about the whole situation.
+He does. Yet he's very bitter. He just feels he feels that his brother has had all the limelight so far, and he just feels very bitter about the whole situation.
 
 [02:17:48] Art Bell:  
 You know him well.

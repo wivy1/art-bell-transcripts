@@ -621,7 +621,7 @@ Now, now the older son, John Bell Jr., was highly intelligent, and he absolutely
 And even once it even said, "I don't know why I don't strike you," you know what? But he was not afraid of it. It you know it. Whereas the mother always pandered to it. She would thank it after it would do something nice.
 
 [01:08:00] Art Bell:  
-Really, so so the family members were reacting to it in a very different way, weren't they?
+Really, so the family members were reacting to it in a very different way, weren't they?
 
 [01:08:05] Neal Sibley:  
 Right, right. The mother felt that if that you weren't going to do anything about it, so you might as well just go along. You know, maybe if you be nice to it, it would, you know-

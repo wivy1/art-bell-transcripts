@@ -200,7 +200,7 @@ And you would never know any difference unless you were really intuitive.
 Oh mercy, I'm gonna keep thinking about…
 
 [00:27:25] Art Bell:  
-All right, please do. Thank you very much because it's what we've been talking about for a long time. If something in time earlier was changed, then then in all probability you just simply wouldn't know about it. You just wouldn't know about it. That's all. You would know events in a very different way. However, a few very intuitive people might remember or have vague memories of something that was slightly different-an outcome that was slightly different. East of the Rockies, you're on the air. Good morning.
+All right, please do. Thank you very much because it's what we've been talking about for a long time. If something in time earlier was changed, then in all probability you just simply wouldn't know about it. You just wouldn't know about it. That's all. You would know events in a very different way. However, a few very intuitive people might remember or have vague memories of something that was slightly different-an outcome that was slightly different. East of the Rockies, you're on the air. Good morning.
 
 [00:28:03] Caller 3:  
 Good morning.

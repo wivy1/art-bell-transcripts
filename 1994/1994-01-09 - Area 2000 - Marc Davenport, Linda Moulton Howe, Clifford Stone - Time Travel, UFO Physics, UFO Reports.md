@@ -1033,7 +1033,7 @@ Oh yes, Mr. Bell. I would like to ask Mr. Davenport that he believes that these 
 All right, thank you. Religious ties, Marc.
 
 [01:36:58] Marc Davenport:  
-Well, I think there is very definitely a spiritual component to these things. I think they've been around, as I said, probably as long as we have, and I think that they that what we're seeing now could be the basis of many of our religions, also our ancient myths and so so forth. And I think that it's very possible that the angels of the Bible could be the exact same thing that we're seeing now, and we call them ufonauts or visitors or whatever. You know, the Bible is full of classic UFO sightings and abductions.
+Well, I think there is very definitely a spiritual component to these things. I think they've been around, as I said, probably as long as we have, and I think that they that what we're seeing now could be the basis of many of our religions, also our ancient myths and so forth. And I think that it's very possible that the angels of the Bible could be the exact same thing that we're seeing now, and we call them ufonauts or visitors or whatever. You know, the Bible is full of classic UFO sightings and abductions.
 
 We have Ezekiel, for instance. We have Enoch. Well, that's Enoch. That book was that's apocryphal. But we have Elijah and Elisha that were taken up into these into something. We have the pillar of cloud by day and the pillar of fire by night that led people through the desert. We have the star of Bethlehem and all sorts of instances of things that could be interpreted as classic UFO sightings and classic abductions. We have Saul's vision on the road to Damascus.
 

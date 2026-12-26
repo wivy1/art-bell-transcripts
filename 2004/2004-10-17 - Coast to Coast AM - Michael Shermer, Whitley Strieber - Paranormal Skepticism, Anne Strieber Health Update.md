@@ -1741,7 +1741,7 @@ To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first-time ca
 It is. My guest is Dr. Michael Shermer, who's a compassionate skeptic. What is a compassionate skeptic? Well, somebody who doesn't believe at all, is skeptical of everything, but they watch their words a little bit when they talk to those who have faith. Once again, Dr. Michael Shermer. Dr. Shermer, are you at all skeptical of our government's claim to be able to take all of this horrid nuclear waste that we have and put it in a mountain, about just not that many miles away from me, called Yucca Mountain, and that the claim is that they can keep it safe for tens of thousands of years if they have to. Are you skeptical of that at all?
 
 [02:13:06] Michael Shermer:  
-Yeah, I haven't really investigated it at all. From what I've seen on some 60 Minutes pieces and so so forth, it looks like it's a bigger problem than they thought it would be.
+Yeah, I haven't really investigated it at all. From what I've seen on some 60 Minutes pieces and so forth, it looks like it's a bigger problem than they thought it would be.
 
 [02:13:19] Art Bell:  
 Yeah,

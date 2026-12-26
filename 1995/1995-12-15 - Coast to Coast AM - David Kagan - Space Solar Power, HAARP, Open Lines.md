@@ -1226,7 +1226,7 @@ In space.
 Yes.
 
 [01:38:47] Art Bell:  
-But when you're trying to blaze this thing through the atmosphere, then then all kinds of things come into play.
+But when you're trying to blaze this thing through the atmosphere, then all kinds of things come into play.
 
 [01:38:54] David Kagan:  
 Correct. Atmospheric attenuation and loss of signal through something very simply called the inverse square law in physics. These all come to play to decrease the efficiency of a space to Earth transmission beam of microwaves. However, the only way to get around this these natural barriers is what the U.S. is considering and will be building an enormous version of this these the point to point microwave generation in space. An enormous version, the one we're talking about tonight, 3 miles wide, six miles long.

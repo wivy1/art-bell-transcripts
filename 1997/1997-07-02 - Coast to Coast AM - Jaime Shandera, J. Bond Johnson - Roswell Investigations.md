@@ -50,7 +50,7 @@ What ultimately I decided I had to do, and all my years in documentaries and new
 Sure.
 
 [00:14:31] Jaime Shandera:  
-That you're to be able to tell their story from their perspective, to be able to translate it so so that others that don't understand them can understand them. So I felt I had to do the exact same thing with the intelligence community. I had to absorb and understand and be able to interface with the intelligence community to understand what was going on, and it was an incredible education, because the intelligence community is truly a subculture, and I don't mean that any negative sense per se. And I understand they are a culture separate from normal society.
+That you're to be able to tell their story from their perspective, to be able to translate it so that others that don't understand them can understand them. So I felt I had to do the exact same thing with the intelligence community. I had to absorb and understand and be able to interface with the intelligence community to understand what was going on, and it was an incredible education, because the intelligence community is truly a subculture, and I don't mean that any negative sense per se. And I understand they are a culture separate from normal society.
 
 [00:14:59] Art Bell:  
 By definition, of course.

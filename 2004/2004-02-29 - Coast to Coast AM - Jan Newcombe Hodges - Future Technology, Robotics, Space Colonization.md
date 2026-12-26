@@ -835,7 +835,7 @@ Okay,
 It can't be a compound because I'm resonating every single particle in that plate.
 
 [00:56:42] Art Bell:  
-Okay, I think I'm with you now. So so for whatever element the plate is made of, you need a particular resonance.
+Okay, I think I'm with you now. So for whatever element the plate is made of, you need a particular resonance.
 
 [00:56:48] Jan Newcombe Hodges:  
 Correct.

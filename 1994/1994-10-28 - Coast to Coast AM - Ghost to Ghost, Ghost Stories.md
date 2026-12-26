@@ -310,7 +310,7 @@ Well, I turned off all the lights because that's what you're supposed to do, and
 Yes.
 
 [00:32:09] Caller 5:  
-It was late at night, so so everything was quiet in the house because that's how it has to be.
+It was late at night, so everything was quiet in the house because that's how it has to be.
 
 [00:32:14] Art Bell:  
 Right.

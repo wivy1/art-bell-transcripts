@@ -2773,7 +2773,7 @@ Well, I've got it all sealed in the vault. Are
 You sure you wrote it down?
 
 [02:42:39] Art Bell:  
-No, I'm not sure. If you made it during the official time, I wrote it down. If you made it after that, then then it was already sealed. It's too late.
+No, I'm not sure. If you made it during the official time, I wrote it down. If you made it after that, then it was already sealed. It's too late.
 
 [02:42:47] Caller 44:  
 Hey, I'm gonna tell you one more thing.

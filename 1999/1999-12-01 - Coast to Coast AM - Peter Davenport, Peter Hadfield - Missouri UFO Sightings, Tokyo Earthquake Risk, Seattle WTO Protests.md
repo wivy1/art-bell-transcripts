@@ -512,7 +512,7 @@ Absolutely,
 Actually unimaginable.
 
 [00:44:21] Peter Hadfield:  
-Yeah, it's going to be as you say. I mean, these earthquakes are really scary when they hit, and you can think you're as safe as anything when you don't feel one. But when it hits and everything is moving around, then then you think the whole world is going to collapse. So this is going to be quite a big one. Now the question is, what will be the threat to the capital? I'm actually more interested in the damage that that will do to the industrial belt west of Tokyo, because we're talking about upwards of $1 trillion worth of damage, and this has been calculated by a bank, and it's a very rough estimate. $1 trillion.
+Yeah, it's going to be as you say. I mean, these earthquakes are really scary when they hit, and you can think you're as safe as anything when you don't feel one. But when it hits and everything is moving around, then you think the whole world is going to collapse. So this is going to be quite a big one. Now the question is, what will be the threat to the capital? I'm actually more interested in the damage that that will do to the industrial belt west of Tokyo, because we're talking about upwards of $1 trillion worth of damage, and this has been calculated by a bank, and it's a very rough estimate. $1 trillion.
 
 [00:44:56] Art Bell:  
 $1 trillion.

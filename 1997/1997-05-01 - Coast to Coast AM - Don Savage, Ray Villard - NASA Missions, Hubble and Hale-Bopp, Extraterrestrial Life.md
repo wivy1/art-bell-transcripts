@@ -254,7 +254,7 @@ I understand. But I would recommend you you know you talk to someone at the SETI
 All right.
 
 [00:28:49] Ray Villard:  
-My understanding too are that these have been interesting, but one shot events. Yes. What I also heard that was interesting was that a number of them were along the galactic plane. Which that is interesting. You have more stars, and you would tend to see more things along there. So so those are interesting questions.
+My understanding too are that these have been interesting, but one shot events. Yes. What I also heard that was interesting was that a number of them were along the galactic plane. Which that is interesting. You have more stars, and you would tend to see more things along there. So those are interesting questions.
 
 [00:29:05] Art Bell:  
 We're actually in the galactic suburbs, aren't we?

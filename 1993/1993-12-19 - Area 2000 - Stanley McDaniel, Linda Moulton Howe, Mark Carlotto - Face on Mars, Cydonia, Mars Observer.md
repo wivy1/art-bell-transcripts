@@ -401,7 +401,7 @@ I've heard this from so many people about NASA, highly irresponsible, they say. 
 [00:44:43] Stanley McDaniel:  
 We have to be very, very careful with what they say. They have made a number of efforts to make it sound as though they're just going to do everything just fine. And the way they do this is to say, "Well, we are going to photograph the region." The region is some millions of square kilometers, and these Martian objects occupy only 900 square kilometers. The ones that interest here, and so saying they're going to photograph the region is means nothing.
 
-Another thing is they will never say that they are going to give high priority to these objects. So so what happens is they'll give the illusion that they are really going to do something for the public, but when you really look closely at what they're saying, it turns out to be a false promise.
+Another thing is they will never say that they are going to give high priority to these objects. So what happens is they'll give the illusion that they are really going to do something for the public, but when you really look closely at what they're saying, it turns out to be a false promise.
 
 I have a section on this in my report called Misleading Assurances, and that is something one has to be very, very careful about.
 

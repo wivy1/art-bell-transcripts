@@ -1373,7 +1373,7 @@ On what I recall, the wonderful buffets, the incredible food, the incredible ser
 Absolutely, absolutely, and it's all included. Some people think a cruising a cruise is expensive, but when you consider all of the food, all of your transportation, your flights to Europe, all of that is included right up front. So you don't get every time you turn around, you don't have your wallet out again.
 
 [01:33:09] Art Bell:  
-That's nice. So so when you look at the price, you're pretty much looking at the price.
+That's nice. So when you look at the price, you're pretty much looking at the price.
 
 [01:33:14] Paul Niskanen:  
 That's right.

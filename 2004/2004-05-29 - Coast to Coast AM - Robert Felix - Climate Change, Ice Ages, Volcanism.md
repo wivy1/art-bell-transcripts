@@ -1712,7 +1712,7 @@ No, Yellowstone doesn't. You know, Yellowstone has not had a major eruption in 6
 So these are very different discussions. One about the cyclical ice age, and the other about Yellowstone and what might be happening.
 
 [02:22:52] Robert Felix:  
-So if Yellowstone, yeah, but without Yellowstone, we will still have an ice age because that's part of the natural cycle. As far as I know, Palm Springs should be fine. During the last ice age, the American Southwest was slightly wetter than it is now. So so maybe you'd have a little more rain, and it might be two degrees cooler. It should be wonderful.
+So if Yellowstone, yeah, but without Yellowstone, we will still have an ice age because that's part of the natural cycle. As far as I know, Palm Springs should be fine. During the last ice age, the American Southwest was slightly wetter than it is now. So maybe you'd have a little more rain, and it might be two degrees cooler. It should be wonderful.
 
 [02:23:15] Caller 11 (Dennis):  
 Yeah, but one more quickie. So if Yellowstone does go off, are you saying that there's no place on the planet that's safe to go? Would be going.

@@ -1990,7 +1990,7 @@ Yeah, I'd like to ask him a little more about that security that the government 
 Huh. What was that called again?
 
 [02:03:59] John Lear:  
-Well, I just described how security works. The lowest clearance is top secret, and then then there's 38 levels above that. But the president of the United States only has like a number 17 level, and there's not enough time to clear him, nor is there any reason to clear him.
+Well, I just described how security works. The lowest clearance is top secret, and then there's 38 levels above that. But the president of the United States only has like a number 17 level, and there's not enough time to clear him, nor is there any reason to clear him.
 
 [02:04:16] Caller 28:  
 What what sort of is this? Some sort of government agency that that this security you had mentioned some name

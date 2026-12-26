@@ -1511,7 +1511,7 @@ Okay, through the VP-8 analyzer.
 Yes, VP-8.
 
 [01:53:03] Gregg Braden:  
-Okay, so so this is the same thing. Then researchers Sue Benford and the researchers took the took De La Warr's two-dimensional image, put it through the NASA's VP-8 analyzer. This is the three-dimensional rendering, and you can tell. I mean, obviously, there's a tremendous amount of information. It's not truncated the way you would see expect to see an X-ray or something like that. And you can almost make out the outline of objects in the stomach. And once we see those objects, you can tell very clearly what they are. Should be the next image down. They operated based on this information. De La Warr sent it back to the veterinarian.
+Okay, so this is the same thing. Then researchers Sue Benford and the researchers took the took De La Warr's two-dimensional image, put it through the NASA's VP-8 analyzer. This is the three-dimensional rendering, and you can tell. I mean, obviously, there's a tremendous amount of information. It's not truncated the way you would see expect to see an X-ray or something like that. And you can almost make out the outline of objects in the stomach. And once we see those objects, you can tell very clearly what they are. Should be the next image down. They operated based on this information. De La Warr sent it back to the veterinarian.
 
 [01:53:44] Art Bell:  
 Oh my goodness!
