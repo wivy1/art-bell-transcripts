@@ -1522,11 +1522,14 @@ Right. Well, this is the kind of you're not sure because it doesn't fit into you
 [00:56:48] Art Bell:  
 No, you see, that's where I differ, and I don't understand what occurred with Courtney Brown. The remote viewing aspect of it totally aside, there's a great deal of physical evidence. There's a fraudulent picture, and there's a refusal on his part to examine or to allow any physical evidence that he now still claims to have to be examined. Well, that there's nothing hard to understand about that for me. Not any of it. I'm Art Bell, and this is CBC.
 
-[00:57:27] Ross Mitchell (recording):  
+[00:57:27] Unknown Speaker 1 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:57:37] Art Bell (recording):  
-Hi, this is Art Bell. I have absolutely no idea what my program is all about. I never do. Night to night, it's whatever's hot. That's what we do. Whatever's going on during the day, or whatever we can cook up. It's fun though, and it's right here. It's CBC, Chancellor Broadcasting Company for the strange and unusual. It's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
+[00:57:41] Art Bell (recording):  
+Hi, this is Art Bell. I have absolutely no idea what my program is all about. I never do. Night to night, it's whatever's hot. That's what we do. Whatever's going on during the day, or whatever we can cook up. It's fun though, and it's right here.
+
+[00:58:08] Art Bell (recording):  
+CBC, Chancellor Broadcasting Company. For the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
 
 [00:59:01] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2104,7 +2107,7 @@ Right. As you go so many billions of light years away, relative to you, those th
 [01:18:33] Art Bell:  
 You know, that doesn't make any sense. What you just said to me anyway makes no sense. That doesn't mean it isn't right. I just absolutely positively do not understand it. If they are moving away at the speed of light, or excuse me, sublight, then they are moving at sublight. Relative to me or to Earth, they are still moving away at sublight. So somewhere, either you didn't explain it or I didn't get it. One of the two. All right, we're going to break here at the top of the hour. Open lines. Anything you guys want to talk about? Fair game. Tomorrow night, Wayne Green is going to be here, and Wayne Green, believe me, is something to behold. I'm Art Bell, and this is CBC.
 
-[01:19:29] Ross Mitchell (recording):  
+[01:19:32] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:20:54] Ross Mitchell (recording):  
@@ -2551,7 +2554,7 @@ You too. Bye bye.
 [01:39:54] Art Bell:  
 See you later. That was the big retort. It's nice down here. Yeah, well, it may be nice down there, but you people are all going to fall into the ocean. And though we be cold up here, we'll laugh when it happens to you. That is when the sun is out. It's supposed to rain here in the desert tomorrow, so it's been pretty weird here too. The definite there's a definite change in the weather. No question about it. It is becoming more severe in every way. From the high desert, I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:40:40] Ross Mitchell (recording):  
+[01:40:40] Unknown Speaker 1 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:41:12] Ross Mitchell (recording):  
@@ -4022,14 +4025,11 @@ All right. Okay, I'll keep trying.
 [02:41:02] Art Bell:  
 All right. Thanks. See you later.
 
-[02:41:06] Unknown Speaker 1:  
+[02:41:10] Ross Mitchell (recording):  
 Art Bell.
 
-[02:41:10] Art Bell:  
-Pardon that.
-
 [02:41:11] Art Bell:  
-Once again, here I am, top of the morning, everybody. I'll tell you an interesting phenomenon about talk radio. If you get a caller who obviously is a little disconnected, you know, not quite a full back and all that, and you cut them short, people will email you and fax you and say, "How can you be so rude to that person?" If on the other hand you let them just ramble on, just to see if it really is going to go anywhere, people will send you email and faxes saying, "How can you let that psychotic ramble on like that?" So it doesn't matter which way you go. All right, back to it we go. East of the Rockies, you're on the air. Hi.
+Once again, here I am, top of the morning, everybody. I'll tell you an interesting phenomenon about talk radio. If you get a caller who obviously is a little disconnected, you know, not quite a full deck and all that, and you cut them short, people will email you and fax you and say, "How can you be so rude to that person?" If on the other hand you let them just ramble on, just to see if it really is going to go anywhere, people will send you email and faxes saying, "How can you let that psychotic ramble on like that?" So it doesn't matter which way you go. All right, back to it we go. East of the Rockies, you're on the air. Hi.
 
 [02:41:55] Caller 58:  
 Yes, sir. I'm calling from Michigan.
@@ -4420,9 +4420,9 @@ Hi, Art. Great stuff. When methane comes up under a ship, it drops straight to t
 That's from Basement John, who declares, "Give him a little time, and later tonight, he intends to remote view the whole thing and report to us." We'll be right back.
 
 [02:57:54] Art Bell:  
-You get an opportunity, you go out and pick this up. It's Best of the Pointer Sisters. Boom! That gets you going. Back to it. First-time caller line.
+You get an opportunity, you go out and pick this up. It's Best of the Pointer Sisters. Boom! That'll get you going. Back to it. First-time caller line, you're-
 
-[02:58:13] Art Bell (recording):  
+[02:58:13] Unknown Speaker 2 (recording):  
 Call us toll-free at 1-800-618-8255.
 
 [02:58:18] Caller 63 (Rick):  
@@ -4432,7 +4432,7 @@ That's why I said it.
 Ooh, I had to cut that out.
 
 [02:58:22] Caller 63 (Rick):  
-Again,
+Again, I'm from Las Vegas.
 
 [02:58:22] Art Bell:  
 I'm not allowed to give you last name. No last name.
@@ -4441,13 +4441,19 @@ I'm not allowed to give you last name. No last name.
 Yes, I know.
 
 [02:58:27] Art Bell:  
-Give us your first name. I see
+Give us your first name.
 
 [02:58:28] Caller 63 (Rick):  
-Enough.
+I listen to you enough.
 
 [02:58:29] Art Bell:  
-Right. Okay. So you know what is your first name?
+Right. Okay. So you know.
+
+[02:58:31] Caller 63 (Rick):  
+Yes.
+
+[02:58:31] Art Bell:  
+What is your first name?
 
 [02:58:31] Caller 63 (Rick):  
 Rick.
@@ -4489,7 +4495,19 @@ No, no, they don't even mention that any place. They call it the measuring the f
 Okay, well, that's zero point. Other people call it zero point.
 
 [02:59:29] Caller 63 (Rick):  
-Okay, yeah, it might be the same thing, and they're measuring it in what they call a foam, a space foam. Yep. Okay, I need your box number.
+Okay, yeah, it might be the same thing, and they're measuring it in what they call a foam.
+
+[02:59:33] Art Bell:  
+Mm-hmm.
+
+[02:59:34] Caller 63 (Rick):  
+A space foam.
+
+[02:59:35] Art Bell:  
+Yep.
+
+[02:59:36] Caller 63 (Rick):  
+Okay, I need your box number.
 
 [02:59:38] Art Bell:  
 Okay, Art Bell.
