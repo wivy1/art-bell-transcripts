@@ -155,7 +155,7 @@ I know how that goes.
 Oh yeah.
 
 [00:30:05] Art Bell:  
-All right now listen, here we have this comet, this Kachina, this blue star, this whatever you know. Let's let's not play with names. Let's just talk about it. It has a blue tail and a white tail. What what would that imply to you? Nangasu, is that correct? Nangasu
+All right now listen, here we have this comet, this Kachina, this blue star, this whatever you know. Let's not play with names. Let's just talk about it. It has a blue tail and a white tail. What what would that imply to you? Nangasu, is that correct? Nangasu
 
 [00:30:28] Robert Morning Sky:  
 Who?

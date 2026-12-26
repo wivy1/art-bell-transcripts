@@ -2124,7 +2124,7 @@ Dee, I think.
 Dee. Dee. Oh, hi, Dee. No, I'm not planning on going on the trip, but I think they're going to have a wonderful time, and I do think Trey is planning to take his son with him, which is going to be a first and a wonderful experience for a young man.
 
 [02:13:17] Art Bell:  
-Actually, she went on the cruise that that I'm about to go on. It was some time ago, didn't you? Roughly that cruise, you've been over in that area.
+Actually, she went on the cruise that I'm about to go on. It was some time ago, didn't you? Roughly that cruise, you've been over in that area.
 
 [02:13:26] Jane Bell:  
 Yes. Yes.
@@ -2401,7 +2401,7 @@ You bet. I'd be glad to.
 All right, stay right where you are in cold, frigid Lincoln. The whole country's cold. Back with Ma Bell in a moment.
 
 [02:21:46] Art Bell:  
-Here again, I am along with Ma Bell, who's here from Long Island, New York. It's great to have my mom here, and it is your opportunity to ask her a question. I was really joking. You can ask her anything you want. We are continuing to say hello to people on video, and they're continuing to say hello to us, and it is working like a bandit, it would seem. So back to it we go. Let's let's see where shall we go? Wildcard line, you're on the air with Ma Bell. Hello.
+Here again, I am along with Ma Bell, who's here from Long Island, New York. It's great to have my mom here, and it is your opportunity to ask her a question. I was really joking. You can ask her anything you want. We are continuing to say hello to people on video, and they're continuing to say hello to us, and it is working like a bandit, it would seem. So back to it we go. Let's see where shall we go? Wildcard line, you're on the air with Ma Bell. Hello.
 
 [02:22:18] Caller 26:  
 Hello, ma'am.
@@ -2803,7 +2803,7 @@ Haven't you ever heard that?
 Well, no, I've heard. I don't know whether I have or not. You know, my reception at home is not from Rochester.
 
 [02:34:29] Art Bell:  
-Really, I don't know. Let me see now. Listen. Oh no, this is not the one. This is one of them. Ah, that's one, but that's, that's not really the one I want you to hear. I'll do the other one here in a minute. West of the Rockies, you're on the air with Ma Bell.
+Really, I don't know. Let me see now. Listen. Oh no, this is not the one. This is one of them. Ah, that's one, but that's not really the one I want you to hear. I'll do the other one here in a minute. West of the Rockies, you're on the air with Ma Bell.
 
 [02:34:46] Caller 34:  
 Hi, Miss Ma. Where do you think your son's staying up all night?

@@ -2581,7 +2581,7 @@ Hello. My name is Adrian. I'm in Oklahoma.
 Okay, Adrian.
 
 [02:26:32] Caller 39 (Adrian):  
-And I was just calling because I was just surprised at some of the ignorance that that I've heard this evening.
+And I was just calling because I was just surprised at some of the ignorance that I've heard this evening.
 
 [02:26:38] Art Bell:  
 You're surprised?

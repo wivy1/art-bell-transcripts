@@ -676,7 +676,7 @@ So you're not anxious for a test?
 [01:19:28] Don McAlvany:  
 No, I don't think a test is going to go good. I think I think whereas we've had a few rulings for us for our side on a number of issues in the Supreme Court over the last 5 or 10 years, I think that is going to diminish.
 
-The political left control the levers of power in this country, but they only have about 5, 6, 7, 10% of the population at most. Now on the other side, we've got 5 or 10% of the population, and I hope it's closer to 10, but it might be 5. Who knows? Who who who are constitutionalists? Who are traditionalists? Who are patriotics? Many of them are of the so-called hated Christian right that that the Quintanistas are attacking now. I'm a Christian. I'm a Christian conservative traditionalist, and I'm not ashamed of it. But they're attacking people like us.
+The political left control the levers of power in this country, but they only have about 5, 6, 7, 10% of the population at most. Now on the other side, we've got 5 or 10% of the population, and I hope it's closer to 10, but it might be 5. Who knows? Who who who are constitutionalists? Who are traditionalists? Who are patriotics? Many of them are of the so-called hated Christian right that the Quintanistas are attacking now. I'm a Christian. I'm a Christian conservative traditionalist, and I'm not ashamed of it. But they're attacking people like us.
 
 Okay, and so so our side has 5 or 10%. Now, unfortunately, in the middle are the 80 to 90% of the sheeple, the sheep, the people who don't think. The masses. Every civilization which is in decline has the great majority who don't think, and so the balance of power either goes between our 5 or 10% or their 5 or 10%. The difference is they control all the levers of power right now, and we don't. We do we do not control power in the United States. Our side, but we have made major inroads in the communications area and the homeschooling area.
 
@@ -881,7 +881,7 @@ Look, through the land of the Lilliputians. Remember, Gulliver's Travels, and he
 86,000 pages of regulations were passed last year. Tens of thousands of regulations. They filled 86,000 pages of the Federal Register to implement 2,500 new laws that were passed by the Congress. I'm talking in '93, similar amount in '92, probably larger amount this year in '94. And these laws, rules, and regulations carry criminal as well as civil penalties. Based on those regulations, in the last 12 months, two hundred fifty thousand Americans have had their assets seized.
 
 [01:44:25] Don McAlvany:  
-And so, what we're seeing is we're like Gulliver. They're they're just totally wrapping us up and mummifying us. And when it's all over, guess what? We're slaves. We're like the folks who lived in Nazi Germany or in Russia.
+And so, what we're seeing is we're like Gulliver. They're just totally wrapping us up and mummifying us. And when it's all over, guess what? We're slaves. We're like the folks who lived in Nazi Germany or in Russia.
 
 [01:44:35] Art Bell:  
 All right, wildcard line. You're on the air with Don McAlvany. Hi.

@@ -920,7 +920,7 @@ But a serious scientific investigation is not the same thing as aliens landed he
 No, it isn't.
 
 [01:10:18] Michael Shermer:  
-In science, we have what's called the residue problem. There'll always be a residue of unexplained anomalies that that the dominant theory at the time cannot explain, and that's just simply the way it is. It's just the built-in limitations. Can't explain everything. So, before you overturn the dominant theory that explains 90% of the data, however, your new theory has to explain the 90% and something more. And that's the problem with trying to introduce a new theory. It's not that paradigms can't shift and new theories can't be introduced. That happens all the time.
+In science, we have what's called the residue problem. There'll always be a residue of unexplained anomalies that the dominant theory at the time cannot explain, and that's just simply the way it is. It's just the built-in limitations. Can't explain everything. So, before you overturn the dominant theory that explains 90% of the data, however, your new theory has to explain the 90% and something more. And that's the problem with trying to introduce a new theory. It's not that paradigms can't shift and new theories can't be introduced. That happens all the time.
 
 [01:10:50] Art Bell:  
 Yes.

@@ -624,7 +624,7 @@ Chris, is that what you would call them, the pot pills?
 Well, THC pills, marijuana.
 
 [01:12:14] Caller 1:  
-THC, so is it a pill that's that's out there, isn't it?
+THC, so is it a pill that's out there, isn't it?
 
 [01:12:18] Chris Conrad:  
 That's correct.

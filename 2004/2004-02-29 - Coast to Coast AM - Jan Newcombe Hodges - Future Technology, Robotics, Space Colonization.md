@@ -1197,7 +1197,7 @@ I'm not breaking down molecular. I'm getting the data. A particular, say, an ora
 Yes.
 
 [01:12:22] Jan Newcombe Hodges:  
-All right. I have an analogy that that I use a lot in my lectures. I have a football stadium, and I bring in 50,000 people, and they watch this football game. I put a microphone over that stadium,
+All right. I have an analogy that I use a lot in my lectures. I have a football stadium, and I bring in 50,000 people, and they watch this football game. I put a microphone over that stadium,
 
 [01:12:36] Art Bell:  
 Right?

@@ -92,7 +92,7 @@ When I got to New York, my logbook was off three days. I'd lost three days in it
 Are you sure that you did not simply start in the wrong place in your logbook?
 
 [00:02:50] Robert Bodell:  
-No. Well, the first thing I did was to call back here to Florida to my mother and check with her on the day that that I left, and that jibed.
+No. Well, the first thing I did was to call back here to Florida to my mother and check with her on the day that I left, and that jibed.
 
 [00:03:00] Art Bell:  
 Do you have any idea, by your logbook or by any other method, you know, method of measurement, where you lost the three days?

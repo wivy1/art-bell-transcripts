@@ -1750,7 +1750,7 @@ And unless we go into some kind of a deep recession between now and November, wh
 I'm not going to wish for that.
 
 [01:52:42] Caller 32 (James):  
-I think Clinton has definitely got this one locked up. Unless he totally does something just so outrageous that that people just can't overlook it.
+I think Clinton has definitely got this one locked up. Unless he totally does something just so outrageous that people just can't overlook it.
 
 [01:52:53] Art Bell:  
 I agree.

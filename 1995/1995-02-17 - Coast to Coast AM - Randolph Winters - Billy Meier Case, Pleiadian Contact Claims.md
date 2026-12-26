@@ -503,7 +503,7 @@ If they want to get a collection of them, they can call my 800 number and for $2
 All right, but you'll also allow us to publish these in our newsletter, which comes out in a few months.
 
 [00:43:17] Randolph Winters:  
-You bet. You know, we're, we're not going to hold these photos back. We want everybody to know about them, discuss them, and have a look at them. So good enough.
+You bet. You know, we're not going to hold these photos back. We want everybody to know about them, discuss them, and have a look at them. So good enough.
 
 [00:43:25] Art Bell:  
 All right.

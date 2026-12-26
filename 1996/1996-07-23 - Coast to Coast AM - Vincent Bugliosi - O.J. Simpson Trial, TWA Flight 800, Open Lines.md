@@ -2720,7 +2720,7 @@ Is probably nine. I'm 95% sure that it's a Florida black panther. They're about 
 Like house cat on steroids. Well, I've never heard that expression before, but I can picture that since I have a wild feral cat that I'm taming right now, who shredded me at one point, and I you know it's like he was on steroids. So yes, I can picture that, but what I can't picture is it tearing up a Lexus.
 
 [03:00:35] Caller 31:  
-Oh, he's probably trying to get. He was probably very hungry and trying to get one of those pets that that he was trying to eat and that was hiding underneath the car, and trying to get to it, he probably scratched it. That would be my guess.
+Oh, he's probably trying to get. He was probably very hungry and trying to get one of those pets that he was trying to eat and that was hiding underneath the car, and trying to get to it, he probably scratched it. That would be my guess.
 
 [03:00:50] Art Bell:  
 Good deep scratches. That's a lot of power.

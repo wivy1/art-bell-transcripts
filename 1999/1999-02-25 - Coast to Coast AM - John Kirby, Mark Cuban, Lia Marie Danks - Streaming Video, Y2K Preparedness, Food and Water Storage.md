@@ -2790,7 +2790,7 @@ Yes.
 Okay.
 
 [02:22:24] Caller 13:  
-And I wanted to let you know that you're correct, and that banks do are concerned about runs, and we're not so much concerned about 1/1/2000 because we know, as do people who are informed, that our industry is probably the most prepared of any industry in the country. However, October, November, and December are the times when we're concerned that that others won't believe that. And some of the things we're talking about are really what are you going to do with cash after January 1 if there is a problem? You can't eat it. It's a lousy heat source for burning. And you know, really, if you're really that concerned about a problem, then perhaps you should be using your cash to buy what you think you might need after 1/1/2000. Before that, and that way you'll keep the money circulating in the banking system, and we don't really we wouldn't have to worry so much about runs.
+And I wanted to let you know that you're correct, and that banks do are concerned about runs, and we're not so much concerned about 1/1/2000 because we know, as do people who are informed, that our industry is probably the most prepared of any industry in the country. However, October, November, and December are the times when we're concerned that others won't believe that. And some of the things we're talking about are really what are you going to do with cash after January 1 if there is a problem? You can't eat it. It's a lousy heat source for burning. And you know, really, if you're really that concerned about a problem, then perhaps you should be using your cash to buy what you think you might need after 1/1/2000. Before that, and that way you'll keep the money circulating in the banking system, and we don't really we wouldn't have to worry so much about runs.
 
 [02:23:30] Lia Marie Danks:  
 I'll have to agree with you. I think investing in a lifestyle is very wise at this point, in hard goods and things you can eat and use, and trade or barter,
@@ -2943,7 +2943,7 @@ There is a hand. I've seen it in one of the either Lehman's or Cumberland Genera
 Well, here in Pahrump, to give you an example, even though they drill down to about 160 feet, they actually hit water, or the water level is much much higher than that, and so the water level in the well actually rises. I think to, I'm no expert in this area, but 90 feet, 80 feet, something like that.
 
 [02:28:18] Caller 14 (Cindy):  
-Well, Art, there's someone that's talking about some kind of device that that you can use, and you supposedly can call somebody in town. I don't have all the information on it.
+Well, Art, there's someone that's talking about some kind of device that you can use, and you supposedly can call somebody in town. I don't have all the information on it.
 
 [02:28:30] Art Bell:  
 Here in Pahrump?

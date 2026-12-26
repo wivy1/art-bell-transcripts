@@ -225,7 +225,7 @@ Well, Douglas, first of all, first of all, Douglas, I don't know they had automa
 All right, then maybe they didn't have anything.
 
 [00:18:18] Art Bell:  
-Well, they had weapons, but I've not seen any evidence of automatic weapons. I've seen evidence of semi-automatic weapons, assault weapons, that sort of thing, legal as far as I know. But we're we're not really here, Douglas, to argue a Waco, even though it's sort of part of this, because of apparently the way the defense is going to be presented. We're here to talk about Timothy McVeigh's deed.
+Well, they had weapons, but I've not seen any evidence of automatic weapons. I've seen evidence of semi-automatic weapons, assault weapons, that sort of thing, legal as far as I know. But we're not really here, Douglas, to argue a Waco, even though it's sort of part of this, because of apparently the way the defense is going to be presented. We're here to talk about Timothy McVeigh's deed.
 
 So, hang on. We'll come back and open the phone lines in just a moment. Here he is, an attorney in California, Douglas Palaschak, who wants to defend Timothy McVeigh. If you would like a word with him, that's what you're going to have a chance to have next.
 
@@ -2043,7 +2043,7 @@ Yes, and I'd love to do this case.
 Anything else, Leilani?
 
 [01:50:37] Caller 33 (Leilani):  
-Yeah, you know, it really baffles me because I'm listening to a lawyer who's playing a lot of heavy psychology on the society that that we have today, and so I'm still curious where he stands on that that whole issue.
+Yeah, you know, it really baffles me because I'm listening to a lawyer who's playing a lot of heavy psychology on the society that we have today, and so I'm still curious where he stands on that that whole issue.
 
 Because, you know, we are in so much conflict nowadays between the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and get so frustrated and angry at the system, and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and loving? We're kind of caught in the middle here, and so I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
 

@@ -1577,7 +1577,7 @@ All right, gentlemen. Thank you.
 Thank you, Richard. Thank you, Ed. Good to hear your voice.
 
 [02:23:56] Art Bell:  
-Well, there you are, Ed. A couple of graduates. Let's turn our attention for a moment to Malachi, Father Malachi Martin. He is one of the most intriguing, real individuals that that I've ever had the pleasure to interview. And he has made certain references to the future that seem to coincide with yours, Ed, as by the way the Hopis have as well in their prophecy. So much of this seems to have a lot of synchronicity to it regarding our rather immediate future. What can you tell us about Father Martin?
+Well, there you are, Ed. A couple of graduates. Let's turn our attention for a moment to Malachi, Father Malachi Martin. He is one of the most intriguing, real individuals that I've ever had the pleasure to interview. And he has made certain references to the future that seem to coincide with yours, Ed, as by the way the Hopis have as well in their prophecy. So much of this seems to have a lot of synchronicity to it regarding our rather immediate future. What can you tell us about Father Martin?
 
 [02:24:39] Ed Dames:  
 It's nothing about Father Martin. It's something. It's a series of topical searches that are really in his bailiwick. I think he'd be very interested in, but actually requests that were submitted to Psi Tech, sort of popular demand cases.

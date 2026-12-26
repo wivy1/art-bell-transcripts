@@ -98,7 +98,7 @@ Really?
 What I'm saying.
 
 [00:23:21] Art Bell:  
-Well, I again, what I did say is I simply think it is a smart move on his part. And besides, I admit to curiosity. I mean, what did Packwood do? He stole an occasional kiss, or was this real sexual molestation of some sort? Did he rub shoulders? Did he? What did he really do? I don't really know. I've just heard allegations of kissing. You know, I'm, I'm not sure a man's career ought to be buried on a kiss.
+Well, I again, what I did say is I simply think it is a smart move on his part. And besides, I admit to curiosity. I mean, what did Packwood do? He stole an occasional kiss, or was this real sexual molestation of some sort? Did he rub shoulders? Did he? What did he really do? I don't really know. I've just heard allegations of kissing. You know, I'm not sure a man's career ought to be buried on a kiss.
 
 [00:23:50] Caller 1 (Owen):  
 Yeah, and it was a long time ago too.

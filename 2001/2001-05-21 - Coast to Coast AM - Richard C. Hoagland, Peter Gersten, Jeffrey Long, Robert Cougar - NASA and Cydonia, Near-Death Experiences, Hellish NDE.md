@@ -1714,7 +1714,7 @@ Was he really?
 There are a number of other coincidences that I won't get into because I know you don't have the time. But this is goes along. This is very common. The number thirteen and the number twenty-eight are all involved in this kind of thing.
 
 [02:25:00] Art Bell:  
-I appreciate that. Thank you. Wow. September 17th was that Dan Brinkley's. The one commonality that that I already mentioned was everybody who has any kind of NDE seems to come out of it with some sort of power, mental power that they did not have prior to it. That's the one thing I heard that I found common. First-time caller line, you're on the air. Hello. Going once. Going twice. Go on. Wild card line, you're on the air. Hi.
+I appreciate that. Thank you. Wow. September 17th was that Dan Brinkley's. The one commonality that I already mentioned was everybody who has any kind of NDE seems to come out of it with some sort of power, mental power that they did not have prior to it. That's the one thing I heard that I found common. First-time caller line, you're on the air. Hello. Going once. Going twice. Go on. Wild card line, you're on the air. Hi.
 
 [02:25:33] Caller 3:  
 Yeah, hello. I'd like to comment on the last interview by Patch Adams. He seemed like it seemed like he was a little bit and almost sounded like he was depressed and tired and he was just so anti-psychiatry. It was just incredible.

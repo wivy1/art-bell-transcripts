@@ -1838,7 +1838,7 @@ Sure. I know. Anyway, I was picked up by a van and I was transported to this pla
 Did the van have windows or not?
 
 [02:37:33] Dan Sherman:  
-Or initially the van did have windows in the beginning. They changed the van in midstream though, and the second one I had had no windows at all. But the windows that that I did have in the first one, they were all blacked out. You couldn't see anywhere. Okay, so you couldn't see out of them at all.
+Or initially the van did have windows in the beginning. They changed the van in midstream though, and the second one I had had no windows at all. But the windows that I did have in the first one, they were all blacked out. You couldn't see anywhere. Okay, so you couldn't see out of them at all.
 
 [02:37:51] Caller 12 (Dan):  
 Okay, so you don't know which way you were going.
@@ -2147,7 +2147,7 @@ Okay, then also, I'll get off the phone here. Can you go in like a little more d
 All right, that is a fair question. I think the first answer is no. He's already answered that. Though genetic testing might be in the offing, and he's certainly up for it. Sure. But the other question is interesting. Any idea with regard to did they ever tell you where they are from?
 
 [03:00:21] Dan Sherman:  
-I never got an impression of where they were. I asked on several occasions where they came from, and you know how they got here, and you know if indeed they came from a long distance. And I always got the impression when I ever talked about any type of travel or location or anything like that, that time absolutely meant nothing to them. Time was not a concept that they were bound by. It was a concept that that our reality or we as humans were bound by, but not them. So therefore, distance when you when time when you're not bound by time, distance is no longer valid either. So I don't I just never got the impression of how far they were, you know, where they were from. And but as far as mode of travel, he said that, and I touched on a little earlier. He said that they actually went around time.
+I never got an impression of where they were. I asked on several occasions where they came from, and you know how they got here, and you know if indeed they came from a long distance. And I always got the impression when I ever talked about any type of travel or location or anything like that, that time absolutely meant nothing to them. Time was not a concept that they were bound by. It was a concept that our reality or we as humans were bound by, but not them. So therefore, distance when you when time when you're not bound by time, distance is no longer valid either. So I don't I just never got the impression of how far they were, you know, where they were from. And but as far as mode of travel, he said that, and I touched on a little earlier. He said that they actually went around time.
 
 [03:01:21] Art Bell:  
 Around time.

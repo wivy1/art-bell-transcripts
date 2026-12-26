@@ -109,7 +109,7 @@ No pulse, no respiration, no EKG, for 28 minutes.
 Yeah.
 
 [00:11:21] Art Bell:  
-That's really dead. I mean, that's that's not near death. That's dead, Dannion.
+That's really dead. I mean, that's not near death. That's dead, Dannion.
 
 [00:11:26] Dannion Brinkley:  
 Well, the admission slip into the emergency room: patient unconscious, patient not breathing, patient no EKG, 17 to 56 minutes. Now I don't know what you call that, Art, but that sounds pretty dead to me.

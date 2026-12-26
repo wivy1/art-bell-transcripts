@@ -869,7 +869,7 @@ And so then, but then after we reach a certain level of maturity where we don't 
 That's right. And
 
 [01:15:58] Walter Semkiw:  
-And I think basically that's that's the whole process of incarnating into Earth in a nutshell.
+And I think basically that's the whole process of incarnating into Earth in a nutshell.
 
 [01:16:05] Art Bell:  
 I know, but where is the progression? That's what is missing for me in the concept of reincarnation. In other words, we still have to begin as babies without an ego, without spirituality specifically, and we progress. We get an ego. We begin to mellow as we age. We become more spiritual until the end, when our ego sort of leaves, and we tend to take earthly possessions and say, "The hell with this! Who needs them?"

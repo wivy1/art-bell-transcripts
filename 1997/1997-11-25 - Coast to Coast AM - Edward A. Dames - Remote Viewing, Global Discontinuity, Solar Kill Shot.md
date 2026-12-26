@@ -713,7 +713,7 @@ Sure.
 Because you see what how we work. There's chain of custody at the unconscious level. Whoever is the tasker, the universal mind, the collective conscious, unconscious, or actually what we call the matrix in our business, it knows what's going on. There's my old boss used to say it's okay to fool the enemy, but it's not okay to fool yourself. We know what the task is. As soon as we turn our attention to the task, unconscious attention follows.
 
 [01:00:50] Art Bell:  
-When you were in the military program, Ed, obviously the military was only concerned with the here and now, targets, biological canisters, whatever it is they were after. It was military oriented stuff. I'm curious. At what point did it dawn on the RVers, remote viewers, that that you could actually not just look at present time, but you could travel in time and look at the past, or even more importantly, look at the future? When did it dawn on all of you that that was possible?
+When you were in the military program, Ed, obviously the military was only concerned with the here and now, targets, biological canisters, whatever it is they were after. It was military oriented stuff. I'm curious. At what point did it dawn on the RVers, remote viewers, that you could actually not just look at present time, but you could travel in time and look at the past, or even more importantly, look at the future? When did it dawn on all of you that that was possible?
 
 [01:01:24] Edward A. Dames:  
 It started happening actually in the laboratory before the formation of the military team. Viewers were slipping around in time. They were describing targets that were supposed to in a docket. They were describing targets that were too up in a docket or a target that had been chosen a day before. Those kinds of things. So viewers were very loose in time. We had to straighten. We had to tighten that that structure up. Mind is outside of time.
@@ -1460,7 +1460,7 @@ I think that we're dipping into a unitary mind. That mind is unitary throughout 
 Sure.
 
 [02:18:51] Edward A. Dames:  
-At any rate, having said all that, is it is this a natural cycle that that humans are construing as something connected with their God, something spiritual, or is it in fact something spiritual that manifests itself as these cataclysms, or is it both? You know, where are we in the grand scheme of things? Whatever the case may be, the gardener is coming back to till the soil, and there this is this planet is going to go fallow for a while, and then it's going to be replanted and I guess we'll start all over again.
+At any rate, having said all that, is it is this a natural cycle that humans are construing as something connected with their God, something spiritual, or is it in fact something spiritual that manifests itself as these cataclysms, or is it both? You know, where are we in the grand scheme of things? Whatever the case may be, the gardener is coming back to till the soil, and there this is this planet is going to go fallow for a while, and then it's going to be replanted and I guess we'll start all over again.
 
 [02:19:33] Art Bell:  
 The proverbial reset button.
@@ -1721,7 +1721,7 @@ Prior, I guess.
 Yeah. Well, it isn't anything. We would not engage in anything that trivial, except as a demonstration, and that would be all. Just for a demo to show people how to properly set up a remote viewing cue, a search term.
 
 [02:36:42] Art Bell:  
-Now there have been a number of remote viewing projects that you have undertaken precisely for that reason to demonstrate to the public that that the procedure works, that PSI TECH works.
+Now there have been a number of remote viewing projects that you have undertaken precisely for that reason to demonstrate to the public that the procedure works, that PSI TECH works.
 
 [02:36:56] Edward A. Dames:  
 But also the pitfalls involved in. We want our students, those who are really interested in learning the techniques. We want to make sure they understand that when the engineer a search term, when they're searching the collective unconscious, something like the next terrorist attack would not work because it's a meaningless, worthless cue. One man's terrorist is another man's freedom fighter. What's an attack? All those things have to be qualified rigidly. So that's the kind of thing that we teach in PSI TECH.

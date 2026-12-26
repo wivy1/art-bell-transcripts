@@ -1816,7 +1816,7 @@ My car was a '64, but it was an older car.
 Well, I still think it's trash.
 
 [01:50:38] Art Bell:  
-Okay. All right. See, that's that's three for trash, two for truth. Jim, they have trashed you big time.
+Okay. All right. See, that's three for trash, two for truth. Jim, they have trashed you big time.
 
 [01:50:47] Caller 37 (Jim):  
 Sorry about that, guys, but it really happened. Had a bruise from the top of my thigh down to my ankle, but no damage to the bones whatsoever.

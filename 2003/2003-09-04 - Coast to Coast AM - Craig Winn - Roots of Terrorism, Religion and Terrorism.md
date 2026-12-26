@@ -1028,7 +1028,7 @@ Yes,
 And the same thing is true with all these jihadists that have gone into Iraq to take shots at our men, but the reason that we are so vulnerable there is we've got our men walking down the streets of Baghdad and other cities, and you know you might as well put a target on and say shoot me. Now to surround a facility that's out in the middle of the desert versus trying trying to walk through the streets and to enter people's homes is you know is a millionfold different in terms of vulnerability and difficulty.
 
 [01:40:57] Art Bell:  
-All right, but I guarantee you, we're we're not going to go marching into Saudi Arabia and surround the oil fields and take them without a fight, or Syria, or I don't know Iran or any anywhere you want to talk about.
+All right, but I guarantee you, we're not going to go marching into Saudi Arabia and surround the oil fields and take them without a fight, or Syria, or I don't know Iran or any anywhere you want to talk about.
 
 [01:41:09] Craig Winn:  
 Right now, unfortunately, we actually abandoned Saudi Arabia when the the Fahd family would not allow us to use our bases and the largest. Yes,
@@ -1883,7 +1883,7 @@ Yes.
 Yeah. But what I'm concerned about is I think the press is very controlled. I know we're not getting the news correctly.
 
 [02:37:12] Craig Winn:  
-Yeah, it's not actually controlled, but the press all belongs to. They share a common sense that's that's part of this religion of political incorrectness, if you will. Right. Exactly. And because if you step an inch outside of the circle that of political correctness, You are are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
+Yeah, it's not actually controlled, but the press all belongs to. They share a common sense that's part of this religion of political incorrectness, if you will. Right. Exactly. And because if you step an inch outside of the circle that of political correctness, You are are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
 
 [02:37:54] Art Bell:  
 Okay. Well, you haven't just stepped out of it. You've taken a giant leap.

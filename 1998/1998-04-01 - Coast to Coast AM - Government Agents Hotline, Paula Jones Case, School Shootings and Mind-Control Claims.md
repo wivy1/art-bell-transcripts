@@ -721,7 +721,7 @@ Exactly, and my father, just roundabout on a routine communication with his supe
 I know this. I know that they can get some of the most god awful firepower on mounted on C-130s.
 
 [00:42:26] Caller 7:  
-Oh yeah, just unbelievable firepower. Right, right. Things that that most people aren't even aware of or haven't heard of. But yeah. Anyway, let me finish up by saying I'm listening on KOGO here in San Diego. Yes, sir. One of your fine Jacor stations, 600 AM.
+Oh yeah, just unbelievable firepower. Right, right. Things that most people aren't even aware of or haven't heard of. But yeah. Anyway, let me finish up by saying I'm listening on KOGO here in San Diego. Yes, sir. One of your fine Jacor stations, 600 AM.
 
 [00:42:43] Art Bell:  
 Indeed, Jacor indeed.

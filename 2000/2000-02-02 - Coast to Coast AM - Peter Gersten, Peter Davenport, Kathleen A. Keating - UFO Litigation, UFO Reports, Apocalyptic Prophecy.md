@@ -576,7 +576,7 @@ I met him a few years ago regarding some of these projects that I've been workin
 Oh, oh yes, indeed, yes indeed. As a matter of fact, we never got to the phones frequently enough just because there was so much to talk about with Father Martin.
 
 [00:41:50] Kathleen A. Keating:  
-That's true, and he was he had such I don't know a plethora of information that that everybody needed to know. But as you know, in your private conversations, I'm sure, you can't release that stuff. It's just
+That's true, and he was he had such I don't know a plethora of information that everybody needed to know. But as you know, in your private conversations, I'm sure, you can't release that stuff. It's just
 
 [00:42:04] Art Bell:  
 Yeah, I know.
@@ -1314,7 +1314,7 @@ I think so. I think you're seeing that people have, through their lifestyles or 
 Is he? precipitating a situation at which our destruction will occur by our own hand?
 
 [01:22:35] Kathleen A. Keating:  
-He is, and I think you saw it in the Gulf War. I think it was cut short. I think that that everything was ripe in the world; it was all moving in the direction that he wanted it to move. He has a timetable. He has his own predictions about what's going to happen. And with President Bush's movement of us into the Gulf War, everything was perfect. It was perfectly set up. And some people feel that prayer took over, that there was a mitigation of what was going to happen, and I think that we were given a few extra years. But all that did was give the Antichrist more impetus and more momentum to fulfill what he wants to do.
+He is, and I think you saw it in the Gulf War. I think it was cut short. I think that everything was ripe in the world; it was all moving in the direction that he wanted it to move. He has a timetable. He has his own predictions about what's going to happen. And with President Bush's movement of us into the Gulf War, everything was perfect. It was perfectly set up. And some people feel that prayer took over, that there was a mitigation of what was going to happen, and I think that we were given a few extra years. But all that did was give the Antichrist more impetus and more momentum to fulfill what he wants to do.
 
 [01:23:20] Art Bell:  
 And you think the timeline is as short as a year or two?
@@ -1769,7 +1769,7 @@ He did. It's a scary thing because he you know he was in a tenuous situation.
 I know.
 
 [01:49:13] Kathleen A. Keating:  
-And I had experienced some things in my life. The closer I got to stories, the more anomalous behavior that started to happen near me, and I was concerned about it, frightened by it, and didn't want to get trapped into it, and he understood that. He understood the forces that that you can't see but are very prevalent, and they're taking over, you know. And it's a very dangerous situation.
+And I had experienced some things in my life. The closer I got to stories, the more anomalous behavior that started to happen near me, and I was concerned about it, frightened by it, and didn't want to get trapped into it, and he understood that. He understood the forces that you can't see but are very prevalent, and they're taking over, you know. And it's a very dangerous situation.
 
 [01:49:49] Art Bell:  
 You have written a book called The Final Warning, which is not really available, `Amazon.com`.

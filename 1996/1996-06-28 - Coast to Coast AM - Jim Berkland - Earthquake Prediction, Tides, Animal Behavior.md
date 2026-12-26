@@ -2201,7 +2201,7 @@ Yes, I was.
 Yeah, before moving to Portland 7 years ago, I lived 21 years in Hawaii. Oh. And also studied quite a bit of geology under Dr. Gary Stice at the University of Hawaii, and the Big Island of Hawaii records something in the neighborhood of 1,200 tremblers a year.
 
 [02:21:01] Art Bell:  
-Okay, but that's that's volcano related, isn't it?
+Okay, but that's volcano related, isn't it?
 
 [02:21:04] Caller 14 (John):  
 Yeah, but

@@ -1559,7 +1559,7 @@ We were created through evolution. Okay, that's what you're saying.
 We created and then we evolved.
 
 [01:36:55] Art Bell:  
-Why? Let me jump in here. Why is it not possible to believe, sir, that that the process of evolution was guided by the hand of God?
+Why? Let me jump in here. Why is it not possible to believe, sir, that the process of evolution was guided by the hand of God?
 
 [01:37:06] Caller 15 (Jeremiah):  
 Because it says clearly in the Bible that God created everything. It doesn't say over millions of years. It says in days.

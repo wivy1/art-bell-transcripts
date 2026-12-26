@@ -1026,7 +1026,7 @@ That that includes a whole lot of stuff, John. Oh,
 Sure it does.
 
 [01:06:39] Art Bell:  
-I mean, a whole lot of stuff. I mean, let's let's face real facts here. There's a lot of guys who've got mistresses,
+I mean, a whole lot of stuff. I mean, let's face real facts here. There's a lot of guys who've got mistresses,
 
 [01:06:46] John A. Nolan:  
 Sure.

@@ -1500,7 +1500,7 @@ Well, I don't know. Maybe he's still working to the proof, and he hasn't got all
 I see.
 
 [01:16:55] Caller 21 (Gary):  
-But anyway, about paranoia. I'm just wondering, you know, if if a paranoia on the level of your average citizen is so high, I wonder what the paranoia level is among people who have the burden of both being on of being on top of the information pyramid, knowing stuff that that a guy in the street has no idea about, and having to reconcile that with what they say publicly,
+But anyway, about paranoia. I'm just wondering, you know, if if a paranoia on the level of your average citizen is so high, I wonder what the paranoia level is among people who have the burden of both being on of being on top of the information pyramid, knowing stuff that a guy in the street has no idea about, and having to reconcile that with what they say publicly,
 
 [01:17:25] Art Bell:  
 They're probably masses of twitching paranoia.

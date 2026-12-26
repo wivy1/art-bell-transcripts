@@ -1064,7 +1064,7 @@ It is, and we already see the website is jamming. It's probably going to go to m
 All right, good. Let's talk about psychokinesis. Now, as if I understand it properly, that is the ability to affect material objects or material things with your mind. At I guess at one extreme, is it?
 
 [01:33:12] John E. Haaland:  
-Yes, and the specific category of exploration that that the Princeton PEAR Lab is pursuing, in which we are bringing into making available to people, has to do with events that are random physical events. It has shown that if it's a completely non-deterministic random physical event, it can be altered with intentions so that it becomes non-random.
+Yes, and the specific category of exploration that the Princeton PEAR Lab is pursuing, in which we are bringing into making available to people, has to do with events that are random physical events. It has shown that if it's a completely non-deterministic random physical event, it can be altered with intentions so that it becomes non-random.
 
 [01:33:45] Art Bell:  
 And a perfect opportunity, of course, to prove that is the computer, which can be a wonderful random generator of numbers. Correct.

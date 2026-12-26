@@ -1460,7 +1460,7 @@ Yes.
 My mind was cast back 20 or so years ago about a similar situation of NASA footage which shows objects entering and leaving the Earth and then a blast. Seemingly looked like maybe a projectile of some sort was fired, and these objects changed direction, which couldn't be explained. So it seems to me that they are under intelligent control.
 
 [01:38:31] Art Bell:  
-Okay, I've got it, and let's address that, Seth. He's right. I have seen objects like your oil that that you were talking about, like the oil, and they've changed direction. Now, how do you account for that one?
+Okay, I've got it, and let's address that, Seth. He's right. I have seen objects like your oil that you were talking about, like the oil, and they've changed direction. Now, how do you account for that one?
 
 [01:38:47] Seth Shostak:  
 They've changed direction.

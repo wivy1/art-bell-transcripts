@@ -1810,13 +1810,13 @@ I have no idea what they could be. What she could be referring to.
 Well, you could have had that one in a morgue. Yeah. A lab somewhere or something. Yikes. Again, also, we're you only get that much? I mean, you would imagine a conversation going on on the other side that would have more to say, but you seem to get small slices of what's being said. Any thoughts on why?
 
 [02:20:01] Brendan Cook:  
-We've thought about this and figured that it mainly has to do with the amount of energy that that these spirits have to exert to even speak what we do record.
+We've thought about this and figured that it mainly has to do with the amount of energy that these spirits have to exert to even speak what we do record.
 
 [02:20:14] Art Bell:  
 Are you able to record any increased electromagnetic energy or any other kind of energy, for that matter, at the time of these recordings?
 
 [02:20:22] Brendan Cook:  
-Oh yeah, we have. I mean, there is the popular theory that that ghosts manifest or manipulate the existing electromagnetic field, and we do use EMF meters, thermal scanners, things like that. But again, I mean, this is all theory, and nobody knows for sure that this is how they do it and this is why they do it.
+Oh yeah, we have. I mean, there is the popular theory that ghosts manifest or manipulate the existing electromagnetic field, and we do use EMF meters, thermal scanners, things like that. But again, I mean, this is all theory, and nobody knows for sure that this is how they do it and this is why they do it.
 
 [02:20:45] Art Bell:  
 I'm with you.

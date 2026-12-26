@@ -209,7 +209,7 @@ That's good.
 Well, the thing it is, I've been doing it for four years with some friends of mine, and I don't know a whole lot about the internet, and I kind of sense that you do.
 
 [00:27:00] Art Bell:  
-I, well, I'm, I'm not an expert, but I'm learning more and more and more. I'm getting better all the time. What, I'll try to answer something for you.
+I, well, I'm not an expert, but I'm learning more and more and more. I'm getting better all the time. What, I'll try to answer something for you.
 
 [00:27:08] Caller 2 (Frigid Jimmy):  
 Okay. Well, it relates to retrieving audio.

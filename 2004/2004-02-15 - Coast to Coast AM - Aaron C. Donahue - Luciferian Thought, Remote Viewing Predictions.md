@@ -431,7 +431,7 @@ Are you really?
 In the spirit of his patriotism, we're organizing so much because we feel the Republican administration's power is such a danger to civil liberties in America that we need to do something, and we need to do it. And I mean, New York City is not a Republican city.
 
 [00:35:32] Art Bell:  
-The only, the only, look, the only thing I would say here is, and I'm not defending the current Republican administration, but even if a Democrat had been in office when 9/11 occurred, for example, would you honestly expect to see anything less than perhaps has already been done? And again, I'm not defending the Patriot Act or any of the other intrusions that that we all now experience as a result of what happened at 9/11. But even a Democrat in office would have been forced to take an awful lot of the measures that you're getting ready to protest.
+The only, the only, look, the only thing I would say here is, and I'm not defending the current Republican administration, but even if a Democrat had been in office when 9/11 occurred, for example, would you honestly expect to see anything less than perhaps has already been done? And again, I'm not defending the Patriot Act or any of the other intrusions that we all now experience as a result of what happened at 9/11. But even a Democrat in office would have been forced to take an awful lot of the measures that you're getting ready to protest.
 
 [00:36:05] Caller 7 (Abby):  
 I'm agreeing with you on that, but I don't think they would have gone as far. I don't think they would be arresting and detaining American citizens without right to counsel, and I don't think that they would be attempting to eavesdrop on or listening on attorney-client conversations. And you know, I don't think they would have gone as far. And I definitely believe that they would have done many of the same things that the Bush administration has done, but I don't think that they would have gone as far.
@@ -926,7 +926,7 @@ This was remote viewed, and this was. I grew up as as an occult. As someone who'
 You had a very difficult childhood, didn't you?
 
 [01:14:43] Aaron C. Donahue:  
-Yes, yes, and I love my parents. They're wonderful. They did the best they could. I was basically born in a garbage can, left for dead. Not by them, but I didn't fit in with other kids. I'm a synesthete, and you know, you grow up assuming that that everyone else is like you are. They're psychic, and you know they they can they can know when someone's going to die and so on. And
+Yes, yes, and I love my parents. They're wonderful. They did the best they could. I was basically born in a garbage can, left for dead. Not by them, but I didn't fit in with other kids. I'm a synesthete, and you know, you grow up assuming that everyone else is like you are. They're psychic, and you know they they can they can know when someone's going to die and so on. And
 
 [01:15:08] Art Bell:  
 Yes, that would be natural if you had a natural psychic ability. Until you learned otherwise, you would certainly think it was normal, wouldn't you?

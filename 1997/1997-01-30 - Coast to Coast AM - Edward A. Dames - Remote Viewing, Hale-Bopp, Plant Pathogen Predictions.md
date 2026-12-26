@@ -101,7 +101,7 @@ That's correct, and we have to qualify, of course, what we mean by flight 800. Y
 But that assignment of the target-that's the one part I've never quite understood. In other words, Ed Dames assigns a random number, which means a certain target.
 
 [00:17:31] Ed Dames:  
-Let me put it this way: let's let's not talk about the target reference number. One could as easily say, "Ready, set, go." Oh. If in your conscious mind, if your intent was turned toward a specific target-a person, a place, a thing, or an event, or a problem set-your unconscious is automatically grabbing that book in the Akashic Records library or the Matrix, as we say in my business, in the collective unconscious. Think of it as a big database.
+Let me put it this way: let's not talk about the target reference number. One could as easily say, "Ready, set, go." Oh. If in your conscious mind, if your intent was turned toward a specific target-a person, a place, a thing, or an event, or a problem set-your unconscious is automatically grabbing that book in the Akashic Records library or the Matrix, as we say in my business, in the collective unconscious. Think of it as a big database.
 
 [00:18:01] Art Bell:  
 All right, hold it right there, Ed. We'll be right back to you. Bottom of the hour already. Ed Dames is my guest. It's going to be an interesting night.

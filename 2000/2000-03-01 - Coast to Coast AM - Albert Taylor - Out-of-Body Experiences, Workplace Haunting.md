@@ -1090,7 +1090,7 @@ I wouldn't say that— I wouldn't say that has any do with the— anything to do
 No.
 
 [01:08:52] Albert Taylor:  
-No. That's just a designator. But I can say this: that we definitely don't put put all of our eggs in one basket. That's that's never been a wise thing to do.
+No. That's just a designator. But I can say this: that we definitely don't put put all of our eggs in one basket. That's never been a wise thing to do.
 
 [01:09:02] Art Bell:  
 No, of course not.

@@ -131,7 +131,7 @@ Yeah, and what if this is a what if because I don't know? But what if the whole 
 Correct.
 
 [00:11:47] Linda Moulton Howe:  
-Well, it's possible that that ghosts are a reality, that poltergeist activity, and various other things that people have seen over eons and have reported, and other people have said, "Well, it must be in the realm of hallucination or it gets put into mythology."
+Well, it's possible that ghosts are a reality, that poltergeist activity, and various other things that people have seen over eons and have reported, and other people have said, "Well, it must be in the realm of hallucination or it gets put into mythology."
 
 What if, in this next century, what we're going to begin to find is that these other radio stations have their own distinct reality, just like the one we're living in, and that maybe there are other intelligences and other radio stations that know how to get into ours. But right now, we don't know how to get into.
 
@@ -463,7 +463,7 @@ Would you like to see an experiment of that sort?
 [00:37:47] Michael Lindemann:  
 Well, I think an experiment like that could be extremely valuable. My sense is that some studies, some covert studies, have been done. I have heard of studies, for example, that were done by the Battelle Memorial Institute back in the mid '50s, and they wanted to assess a number of different things. They wanted to assess, first of all, the reliability of UFO witnesses, and they were quite stunned to discover that UFO witnesses tend to be extremely reliable. If anything, they found out that was an alarm for them because they realized then that if there was a huge proliferation of UFO reports, the likelihood was there was a high degree of reliability there.
 
-But Battelle was also commissioned to do a number of more covert studies to assess how the society would react to some of these issues. And because those studies have been sequestered ever since, I don't know anyone who can authoritatively say what was in them. But the assumption has been that that they were not at all pleased by the way people would react.
+But Battelle was also commissioned to do a number of more covert studies to assess how the society would react to some of these issues. And because those studies have been sequestered ever since, I don't know anyone who can authoritatively say what was in them. But the assumption has been that they were not at all pleased by the way people would react.
 
 Now, the one model that is touted constantly is the one you've already mentioned, which we have the Orwell broadcast in Halloween of 1938, and it was, of course, it's hardly a scientific demonstration, but as a sort of a symbol of how people react, it was extremely impressive. People don't react well at all when the reality is suddenly challenged.
 

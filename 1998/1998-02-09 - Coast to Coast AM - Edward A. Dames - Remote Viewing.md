@@ -17,7 +17,7 @@ Good evening, Art.
 Welcome back. I guess I ought to say. Thank you. Major, when I give a warning at the beginning of the program when I have you on, what should I say to people? Should I say, take what you're going to hear with a grain of salt? Should I say this is disturbing? It's going to be accurate material you're going to hear. Should I say this stuff you're going to hear might happen?
 
 [00:05:03] Ed Dames:  
-I think that you should let people make up their own minds. Truth, kind of, if a person is telling the truth and you have audiences that are balanced people, balanced minds, intellects, and emotionally balanced, they can discern the truth when they hear it. They can sort out a snake oil salesman or a P. T. Barnum every time. So, I think, and you probably would agree with me, that that your audience can sort it out themselves.
+I think that you should let people make up their own minds. Truth, kind of, if a person is telling the truth and you have audiences that are balanced people, balanced minds, intellects, and emotionally balanced, they can discern the truth when they hear it. They can sort out a snake oil salesman or a P. T. Barnum every time. So, I think, and you probably would agree with me, that your audience can sort it out themselves.
 
 [00:05:33] Art Bell:  
 It's been my way of interviewing Ed to allow people to listen and get the information generally unfiltered and make up their own mind. I've received a lot of criticism for that, but I think it's a better way to go. There are adults out there.

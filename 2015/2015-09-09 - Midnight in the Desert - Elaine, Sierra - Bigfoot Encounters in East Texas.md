@@ -1352,7 +1352,7 @@ Well, their gait and the way they hold themselves is similar, but mine was white
 Got it.
 
 [01:46:15] Elaine:  
-And I just, I don't know. They're they're definitely not human, but they're smart. They do crawl around because I've seen in the grass where they their hair makes a swirl in the grass, you know.
+And I just, I don't know. They're definitely not human, but they're smart. They do crawl around because I've seen in the grass where they their hair makes a swirl in the grass, you know.
 
 [01:46:30] Art Bell:  
 Yes.

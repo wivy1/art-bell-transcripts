@@ -929,7 +929,7 @@ Uh huh.
 And so if this is the way you believe, then this is the way you would dream.
 
 [01:45:47] Caller 3:  
-Well, last night I had a dream that that I had a heart attack, and I in the dream I was at the age of 35 because they said that I was young for having a heart attack, and I've been having chest pains a lot lately. I just figure it's the stress from living with my mom, and I've been thinking about it all day. And then when I was in the car, I heard this show, and I thought, gosh, you know, I should call because I mean, does that mean that I'm going to have a heart attack when I turn 35? I'm 31 now.
+Well, last night I had a dream that I had a heart attack, and I in the dream I was at the age of 35 because they said that I was young for having a heart attack, and I've been having chest pains a lot lately. I just figure it's the stress from living with my mom, and I've been thinking about it all day. And then when I was in the car, I heard this show, and I thought, gosh, you know, I should call because I mean, does that mean that I'm going to have a heart attack when I turn 35? I'm 31 now.
 
 [01:46:17] Pat Fregia:  
 No, but it might mean that there's a change that's going to come about in your life that is going to affect your compassion or it's going to affect the way you look at things from a heart level. I'm not saying that it's not possible, you're not going to have heart problems, and it could be a warning of that because it's like our dream earlier of the ears. Look at things first from the physical level, and then take it to a deeper level.
@@ -1181,7 +1181,7 @@ And she would have us stand in a tube of light in our meditations in her classes
 Teachers
 
 [02:14:45] Caller 5:  
-And guides. Yeah, teachers and guides, and also to, in a sense, strengthen us so that that we can you know upgrade our energy level. And I found that my dreams lately have been a just a sea of unconscious imagery, especially about second chakra issues, you know, sexual issues that are coming up now, and that's why you're receiving the shame as you're dealing with this brother.
+And guides. Yeah, teachers and guides, and also to, in a sense, strengthen us so that we can you know upgrade our energy level. And I found that my dreams lately have been a just a sea of unconscious imagery, especially about second chakra issues, you know, sexual issues that are coming up now, and that's why you're receiving the shame as you're dealing with this brother.
 
 [02:15:09] Art Bell:  
 All right. Do you said that men tend to have more sexually oriented dreams than women?

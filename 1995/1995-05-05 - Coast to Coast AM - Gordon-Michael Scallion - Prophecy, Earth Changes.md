@@ -713,7 +713,7 @@ It's an exponential thing. As my prophecies were that in 1990, that it would beg
 
 So what you are referring to as the quickening, I referred to as a planetary energy release that's going on. And this release, you you can't do anything in the physical Earth without an effect in all of us. We're we're so we're so tied into it.
 
-You know, I wish that everybody could see the colors that that I see because what you would see would be whatever colors we have on our body is on the earth, and you can see the direct relationship. We know, for example, that all of the minerals that we have on our body are found in the earth.
+You know, I wish that everybody could see the colors that I see because what you would see would be whatever colors we have on our body is on the earth, and you can see the direct relationship. We know, for example, that all of the minerals that we have on our body are found in the earth.
 
 [01:05:30] Art Bell:  
 Yes.
@@ -832,7 +832,7 @@ And I saw Mill Valley and saw and that whole region out there isolated. I saw a 
 Most people said, "Well, finally, you know, the big one has occurred. We can get on with our life, and we can we can do a rebuilding program, of course."
 
 [01:15:07] Gordon-Michael Scallion:  
-And then the interesting thing is that I was out in California before the first quakes came and warned about them, and the response was not was not a positive one, and so I decided that probably wasn't what I should do. So I've decided not to return to the West Coast because I had I went there and I said what I had to say, and I figured that that things just have to kind of move their own way, and I would just continue to send information into California as much as I could.
+And then the interesting thing is that I was out in California before the first quakes came and warned about them, and the response was not was not a positive one, and so I decided that probably wasn't what I should do. So I've decided not to return to the West Coast because I had I went there and I said what I had to say, and I figured that things just have to kind of move their own way, and I would just continue to send information into California as much as I could.
 
 The interesting thing is that in that same vision, I saw myself out California, right after that quake. I think it had been more than a month after, learned that that's a prophetic part of my life. I usually see visions about what I'm going to be doing, so I know that right after that happens, that I'm going to be out there.
 
@@ -848,7 +848,7 @@ Yeah, the Mexico City quake in '85 showed me the magnitude and also that the dam
 But you haven't seen that for the Los Angeles area.
 
 [01:16:37] Gordon-Michael Scallion:  
-No, it's a rarity that I see a newspaper. When it is, it's great because it's so specific that that we can pinpoint it. The earlier quakes in '92 were a result of of newspapers where we're able to get the epicenter exact and the magnitude exact and the time exact.
+No, it's a rarity that I see a newspaper. When it is, it's great because it's so specific that we can pinpoint it. The earlier quakes in '92 were a result of of newspapers where we're able to get the epicenter exact and the magnitude exact and the time exact.
 
 [01:16:57] Art Bell:  
 All right, one of your predictions for '95 is Sonoma County in the Bay areas of Northern California to be hit by a magnitude 8.5 plus or minus 0.3, it says. Now, could that vision of the twisted Golden Gate Bridge- I've never heard you say that before. Could it be from that quake? It
@@ -934,7 +934,7 @@ Yes.
 [01:28:31] Gordon-Michael Scallion:  
 We're talking things, I realize, that are totally unprecedented. You know, there's- we know in past history that we've had things like Krakatoa that created massive stuff. We know, we know with things that happened with Thera when that blew, and so we know that complete cultures were either submerged or buried under volcanic ash.
 
-So, and we know there was cataclysms that occurred 10,000 years ago. We know in history that that things in nature can happen very abruptly, but we tend to see things over periods of long time periods, thousands of years, hundreds of thousands of years, millions of years. But yet it can happen quickly, and my visions indicate that we are in that quickening time.
+So, and we know there was cataclysms that occurred 10,000 years ago. We know in history that things in nature can happen very abruptly, but we tend to see things over periods of long time periods, thousands of years, hundreds of thousands of years, millions of years. But yet it can happen quickly, and my visions indicate that we are in that quickening time.
 
 [01:29:14] Art Bell:  
 Quickening. Thank you. Well, all right. So these catastrophic quakes will occur, and then you say the country will sort of begin to pull itself back together again and start recovering from all of this. And I can imagine human beings are very elastic. We would begin recovering, but then comes another series, doesn't it?
@@ -1522,7 +1522,7 @@ Yes.
 I mean, the difference is that there's very little life force in it. So it's amazing that we're able to even sustain ourselves. And yet we're in it. We're in a society that we, if we live in a city, we can't very well go and have big garden plots to serve our whole family. There are things that we can do, though. But in any case, I see the changing in the earth itself, the magnetic forces, all the chemicals we've pumped into the air, the pollution, the heavy positive ionization of the atmosphere.
 
 [02:22:19] Gordon-Michael Scallion:  
-I see all of that as having broken our systems down. And I'm here just speaking about the physical body. Now, if I look and start talking about the subtle bodies that I see, the things that that I see that science doesn't accept yet, I see those bodies in much worse shape. When the physical body finally breaks down, it's happens at other levels first. Happens at the mental level and the subtle bodies first. And so it's so if you're a healer and you tend to, if you want to see where the cause is coming from and you want to see the stages of it, you look at the subtle bodies. It's going to continue, and these diseases and plagues will continue. And there's going to be seven that that I forecast in '91 that we would see in the '90s. There'll be seven seven plagues that will occur.
+I see all of that as having broken our systems down. And I'm here just speaking about the physical body. Now, if I look and start talking about the subtle bodies that I see, the things that I see that science doesn't accept yet, I see those bodies in much worse shape. When the physical body finally breaks down, it's happens at other levels first. Happens at the mental level and the subtle bodies first. And so it's so if you're a healer and you tend to, if you want to see where the cause is coming from and you want to see the stages of it, you look at the subtle bodies. It's going to continue, and these diseases and plagues will continue. And there's going to be seven that that I forecast in '91 that we would see in the '90s. There'll be seven seven plagues that will occur.
 
 The the positive side of this, side of this, if there can be, is that at the turn of the century in the year 2002, when I looked there, most of the diseases that we had are gone. Like AIDS is totally gone, and it goes away in a snap. And it's a result of the changing magnetic field of the Earth. Its frequency and its density changes, and it simply eradicates most of the diseases. It creates new new difficulties for us, of course, as we would imagine. But the but but AIDS in particular just simply vanishes.
 

@@ -2021,7 +2021,7 @@ But I mean, really, we have to alter our civilization on a worldwide scale from 
 Yes.
 
 [02:48:42] Peter D. Ward:  
-Well, there's several very interesting books asking what is the carrying capacity of the planet in terms of the number of humans, and of course the answer is variable depending on what sort of standard of living that you want. One of the ways that that you can think about it is your consumption of calories and in wheat equivalents is the way the scientists do it. But to me, the most limiting factor of all is going to be fresh water.
+Well, there's several very interesting books asking what is the carrying capacity of the planet in terms of the number of humans, and of course the answer is variable depending on what sort of standard of living that you want. One of the ways that you can think about it is your consumption of calories and in wheat equivalents is the way the scientists do it. But to me, the most limiting factor of all is going to be fresh water.
 
 [02:49:04] Art Bell:  
 Well, also they make the argument, maybe properly so, with regard to geography versus number of people. They say there's plenty of room yet. Don't be silly, but they don't talk about feeding all these people and providing services and you know cars and houses and all the things that people want for all these people, exactly. One, one more quick thing. Peter in Colorado Springs, Colorado asks: In light of the vast climatic changes before the appearance of man, and the fact that some ninety percent of greenhouse gases are natural phenomena, how can the four or five percent he says that man produces make any difference at all?

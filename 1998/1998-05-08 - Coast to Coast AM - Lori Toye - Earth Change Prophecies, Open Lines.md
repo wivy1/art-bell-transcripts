@@ -1493,7 +1493,7 @@ Yeah.
 You really must have asked yourself a few times before you decided that this is information not necessarily just for you. That many others may have received it and not acted on it. Some other prophets have, in fact, acted on it, which is what convinces me. But in the beginning, you must have asked yourself a little bit, "Why me?"
 
 [02:05:19] Lori Toye:  
-Well, I discounted it immensely, and I was also afraid. I had little children, and they were all in diapers, and the last thing I wanted to see was that they'd be facing this type of a world. You bring new life in, and my gosh, you want them to have the best possible start. So probably that was a little bit of denial, maybe even on my part. But you know, things happened, and it turned out, you know, that that the map was produced as a result of the efforts made years later. So I guess maybe it's never too late.
+Well, I discounted it immensely, and I was also afraid. I had little children, and they were all in diapers, and the last thing I wanted to see was that they'd be facing this type of a world. You bring new life in, and my gosh, you want them to have the best possible start. So probably that was a little bit of denial, maybe even on my part. But you know, things happened, and it turned out, you know, that the map was produced as a result of the efforts made years later. So I guess maybe it's never too late.
 
 [02:05:53] Art Bell:  
 Well, when you suddenly, and it would seem, I think, to the casual observer, your parents and others sold your house. Three small children. You sold your house.

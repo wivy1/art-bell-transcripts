@@ -1255,7 +1255,7 @@ And a follow-up question: What does she think about what the government knows ab
 All right, thank you. What about that?
 
 [01:36:13] Katharina Wilson:  
-Well, that's an interesting question. If you want to talk about being horrified about being abducted by somebody, let's let's say how how would we all feel if we were abducted by our government, or you know, our members of the military?
+Well, that's an interesting question. If you want to talk about being horrified about being abducted by somebody, let's say how how would we all feel if we were abducted by our government, or you know, our members of the military?
 
 So this is a subject that yes, Karla Turner has written about, and Leah Haley has written about, and I have written about. We have all seen military government people in our experiences, in our abduction experiences.
 

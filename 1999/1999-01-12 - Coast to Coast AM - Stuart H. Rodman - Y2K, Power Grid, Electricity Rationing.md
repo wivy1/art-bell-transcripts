@@ -2549,7 +2549,7 @@ I wanted to add a comment about Y2K.
 Sure.
 
 [02:24:05] Caller 17 (Larry):  
-I believe that all of our preparations and all of the problems that that people are you know preparing for are real, and I think that we need to do that. But when they mention that gigantic machinery, such as a generator or a crane that would lift food from a boat, let's say, to a truck,
+I believe that all of our preparations and all of the problems that people are you know preparing for are real, and I think that we need to do that. But when they mention that gigantic machinery, such as a generator or a crane that would lift food from a boat, let's say, to a truck,
 
 [02:24:28] Art Bell:  
 Right,

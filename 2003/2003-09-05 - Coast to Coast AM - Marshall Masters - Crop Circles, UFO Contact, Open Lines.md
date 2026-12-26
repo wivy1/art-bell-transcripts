@@ -770,7 +770,7 @@ Okay, all right. I'll cut right to the chase.
 Good.
 
 [00:59:14] Caller 4:  
-When I woke up, came back. They were there. Fires signaling. Okay, they were speaking in a language that that I didn't know, but I understood.
+When I woke up, came back. They were there. Fires signaling. Okay, they were speaking in a language that I didn't know, but I understood.
 
 [00:59:23] Art Bell:  
 All right.

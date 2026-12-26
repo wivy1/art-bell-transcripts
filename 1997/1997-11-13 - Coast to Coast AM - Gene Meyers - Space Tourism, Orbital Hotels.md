@@ -776,7 +776,7 @@ The engineers that the cost the engineers that worked on the original shuttle te
 Oh my!
 
 [01:30:44] Gene Meyers:  
-Which is about three times the price of a 747, but it's considering what these shuttles have to go through on reentry and you know the extensive engines that that they require. And that's I don't think that's too far a line. I think the two billion is for the NASA shuttles, but they were bought with government procedures rather than for corporate you know corporate purchasing things. And they were intentionally overdesigned because nobody had ever built anything like that before. So there was a certain logic to it.
+Which is about three times the price of a 747, but it's considering what these shuttles have to go through on reentry and you know the extensive engines that they require. And that's I don't think that's too far a line. I think the two billion is for the NASA shuttles, but they were bought with government procedures rather than for corporate you know corporate purchasing things. And they were intentionally overdesigned because nobody had ever built anything like that before. So there was a certain logic to it.
 
 [01:31:12] Art Bell:  
 Well, they've done all the developmental work now, so obviously it would get cheaper.

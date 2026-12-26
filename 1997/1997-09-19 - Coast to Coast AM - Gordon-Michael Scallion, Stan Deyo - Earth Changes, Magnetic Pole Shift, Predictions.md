@@ -650,7 +650,7 @@ Good talking to you, Art.
 As a matter of fact, I have got the large version, Gordon, of your future world map in my proud little spa room that I built for my rotten back, and it's very sobering to look at every day. Gordon, I know you're here for a very serious reason. I know you're not doing a lot of interviews. I know that you've been sort of out of it for about a year. So, first of all, tell the audience, if you would, why you've been kind of out of it for a year.
 
 [00:42:34] Gordon-Michael Scallion:  
-There's so much energy that that a person has, and energy I'm speaking about is psychic energy, energy where you're tapped into a higher level of consciousness. I didn't understand what was happening to me. I know that in '96 I received nonstop visions for almost six weeks. I wasn't able to drive. I wasn't able to do much of anything except allow these visions to happen. And they all pointed to 1998, which is not an unfamiliar year to me, as you know.
+There's so much energy that a person has, and energy I'm speaking about is psychic energy, energy where you're tapped into a higher level of consciousness. I didn't understand what was happening to me. I know that in '96 I received nonstop visions for almost six weeks. I wasn't able to drive. I wasn't able to do much of anything except allow these visions to happen. And they all pointed to 1998, which is not an unfamiliar year to me, as you know.
 
 [00:43:19] Art Bell:  
 Yes.

@@ -1984,7 +1984,7 @@ All right.
 It seems like it's okay for a white man to go with a black woman, but a white woman can't go with a black man.
 
 [02:13:57] Art Bell:  
-No, it's not okay either way. Not not as far as a lot of people are concerned. It's in fact, somebody called me up. I'm married to a woman who is kind of a mixture of a Filipino and Puerto Rican and Chinese and Hawaiian, and they call me a race traitor. So it's it's apparently not okay.
+No, it's not okay either way. Not not as far as a lot of people are concerned. It's in fact, somebody called me up. I'm married to a woman who is kind of a mixture of a Filipino and Puerto Rican and Chinese and Hawaiian, and they call me a race traitor. So it's apparently not okay.
 
 [02:14:21] Caller 29:  
 I'm pretty much called the same thing. It seems like if I want to go with a black man, I get criticized.

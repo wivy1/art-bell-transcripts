@@ -1789,7 +1789,7 @@ So
 It so I feel like I've been chosen. I I feel like I've been chosen to bring out what's going on, just like you've been chosen, Art, and just like Budd Hopkins and Whitley Strieber, and all of us have been chosen to be the messengers of what's going on. So
 
 [02:46:07] Art Bell:  
-Well, all right, let me try you out. Let's let's try you out on this one then, if you really feel that way. David Jacobs is fairly alone in thinking that this might not be so good for us, you know, as in humanity, that the plans and the objectives they have for us and for human the human race might not be so good. What do you think?
+Well, all right, let me try you out. Let's try you out on this one then, if you really feel that way. David Jacobs is fairly alone in thinking that this might not be so good for us, you know, as in humanity, that the plans and the objectives they have for us and for human the human race might not be so good. What do you think?
 
 [02:46:31] Caller 2 (Mary):  
 Well, in the Old Testament, there's a story in Genesis about the sons and the daughters.

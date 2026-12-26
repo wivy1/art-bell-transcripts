@@ -1642,7 +1642,7 @@ Oh, Jesus!
 And all I will say is that there are no examples that I am aware of reproducible under controlled circumstances, remote sensing, or telekinesis, or any of the things that sometimes are described. But are you asking me? Do I rule it out? No, I have an open mind. I have an open mind. Well, but nor do I have the time to actually investigate it myself, which is just the mere fact that time and life are limited, and you have to look at things that you find most interesting.
 
 [02:05:27] Art Bell:  
-Well, yes, certainly. But if one of these things would happen to be true, then it might perhaps be an avenue. I mean, you've got to imagine it could be an avenue for finding a door to one of these other realms that that we speculate about, right?
+Well, yes, certainly. But if one of these things would happen to be true, then it might perhaps be an avenue. I mean, you've got to imagine it could be an avenue for finding a door to one of these other realms that we speculate about, right?
 
 [02:05:42] Brian Greene:  
 Sure, were it true, and I mean, let me just ask you, just out of curiosity, have you witnessed a convincing demonstration of any of the things that you were describing?

@@ -846,7 +846,7 @@ No, I don't think so. I think some of them may be, but we know that the CFR is c
 
 You've got to know that any time you're talking about big money, big government, and political power, you've got to know that there are going to be fraternal orders and special interest groups involved in this kind of thing.
 
-Now, because we, on our level where we live, the common people aren't bothered by such things or involved in such things, we tend to think that that everything is going along just fine. I don't think so. I think that there is a very powerful presence of something called special interest in international politics, and I think we see it operating all around us, and we just haven't opened our eyes to see and listen with our ears well enough to catch all of these connections that can be made. And believe me, there are a lot of very highly educated academic people who have written on this subject, not just me.
+Now, because we, on our level where we live, the common people aren't bothered by such things or involved in such things, we tend to think that everything is going along just fine. I don't think so. I think that there is a very powerful presence of something called special interest in international politics, and I think we see it operating all around us, and we just haven't opened our eyes to see and listen with our ears well enough to catch all of these connections that can be made. And believe me, there are a lot of very highly educated academic people who have written on this subject, not just me.
 
 [01:11:58] Art Bell:  
 All right, all right. Back to the phones. East of the Rockies, you're on the air with Jordan Maxwell.

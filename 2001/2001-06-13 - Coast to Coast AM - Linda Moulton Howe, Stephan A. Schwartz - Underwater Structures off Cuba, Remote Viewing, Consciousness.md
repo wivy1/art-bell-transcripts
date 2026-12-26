@@ -2227,7 +2227,7 @@ Oh, listen, they're incredible. Bob Crane's got some of them, and let me tell yo
 Oh yeah.
 
 [02:51:18] Art Bell:  
-And that's that's not mounted on the vehicle, sir. That's holding the antenna in my hand next to the cell phone.
+And that's not mounted on the vehicle, sir. That's holding the antenna in my hand next to the cell phone.
 
 [02:51:24] Caller 13 (Bob):  
 Oh, okay. But now they, the other caller was talking about having problems up in the mountains after I put mine on.

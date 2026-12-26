@@ -1293,7 +1293,7 @@ At the time of the flood, according to the seventeenth chapter of Psalms, there 
 Probably all the people drowning.
 
 [01:54:19] Carl Edward Baugh:  
-Well, you may have something there, but in addition to that, you have the tremendous rupture of the fountains of the great deep. The velocity would have been such with such a rupture. We've actually calculated that that the Earth would have had microscopic ripage, and the velocity that we see in the rupture of a boiler would have been realized, and thus you would reach speeds that would exceed the necessary 17,000 miles per hour to lose space, lose gravity.
+Well, you may have something there, but in addition to that, you have the tremendous rupture of the fountains of the great deep. The velocity would have been such with such a rupture. We've actually calculated that the Earth would have had microscopic ripage, and the velocity that we see in the rupture of a boiler would have been realized, and thus you would reach speeds that would exceed the necessary 17,000 miles per hour to lose space, lose gravity.
 
 [01:54:57] Art Bell:  
 So, in other words, put simply, if it's there, it came from here.

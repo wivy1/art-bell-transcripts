@@ -1907,7 +1907,7 @@ Hi, Art. How are you this morning?
 Well, I'm all right. I
 
 [02:24:40] Caller 21:  
-Think this thing's all political. Let's let's kind of examine what Bill Clinton has to lose if he loses the election. We got the Paula Jones thing that won't go away. Three judges have decided not to throw this thing out, and just by the skin of his teeth was he allowed to, was he allowed not to be prosecuted while he was in office?
+Think this thing's all political. Let's kind of examine what Bill Clinton has to lose if he loses the election. We got the Paula Jones thing that won't go away. Three judges have decided not to throw this thing out, and just by the skin of his teeth was he allowed to, was he allowed not to be prosecuted while he was in office?
 
 [02:24:59] Art Bell:  
 That's true.

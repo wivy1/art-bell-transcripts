@@ -1660,7 +1660,7 @@ Oh, that's terrible.
 I and let's see, like if you want to eat out in a restaurant, just a cheap restaurant, just a quick one person meal, and something that's going to fill you up, you're going to have to pay at least $12 or $15. I would say.
 
 [01:50:59] Art Bell:  
-Suppose I wanted to rent a house that would be equivalent to a house that that I might be able to get here in America. You know, a regular American-style house.
+Suppose I wanted to rent a house that would be equivalent to a house that I might be able to get here in America. You know, a regular American-style house.
 
 [01:51:09] Caller 25:  
 Okay, housing for a house. I'm not really sure. For an apartment, it's about the same. Actually, the about like $500 or $600 a month for a pretty decent place. For a family who wanted to live in a house, I would say you're going to have to spend at least maybe twelve or fifteen hundred a month, which isn't that bad.

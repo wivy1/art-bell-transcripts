@@ -972,7 +972,7 @@ Oh yeah, yeah. It's a very gypsy you know, lifestyle, and you have to love that.
 Listen, country music. The guy who called from Oregon. Are there places Willie that you go back to a whole lot, and then places you don't get to too frequently? Is that the way it works, or are you like all over the place?
 
 [00:58:06] Willie Nelson:  
-Well, there are certain places that I really enjoy playing. That I some of them that I've been playing since I really first started playing. Places like John T. Floore's and Helotes, and well, there's maybe a few of those around the country. There's Dewey Groom Longhorn Club in Dallas. There was the now there's new big big beer joints, you know, opening up all over the country. But I like to go back to those old places that that I used to play because the atmosphere is still there.
+Well, there are certain places that I really enjoy playing. That I some of them that I've been playing since I really first started playing. Places like John T. Floore's and Helotes, and well, there's maybe a few of those around the country. There's Dewey Groom Longhorn Club in Dallas. There was the now there's new big big beer joints, you know, opening up all over the country. But I like to go back to those old places that I used to play because the atmosphere is still there.
 
 [00:58:39] Art Bell:  
 So you're comfortable. Makes you makes you comfortable.

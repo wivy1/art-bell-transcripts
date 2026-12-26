@@ -494,7 +494,7 @@ Yeah,
 We would probably have more contact with it.
 
 [00:32:05] Art Bell:  
-It's a really good point. It's a really good point. Are you convinced that such a creature in modern day today, with helicopters and airplanes and communication and travel, and could remain essentially unseen, other than these, you know, treasured little incidences that that we have and that we can talk about, and the limited amount of evidence that exists? Could a creature this big really remain out of sight as well as it does most of the time?
+It's a really good point. It's a really good point. Are you convinced that such a creature in modern day today, with helicopters and airplanes and communication and travel, and could remain essentially unseen, other than these, you know, treasured little incidences that we have and that we can talk about, and the limited amount of evidence that exists? Could a creature this big really remain out of sight as well as it does most of the time?
 
 [00:32:41] Matthew Moneymaker:  
 Absolutely, no question whatsoever. Because you have to understand, even if we have all that technology, it has absolutely no bearing on this phenomena unless that technology is being directed toward finding these things, which it never ever is for obvious reasons. One of the things people ask us about, they say, "What about with these high-tech satellites that the military uses and can see license plates, et cetera?" We hear that constantly.

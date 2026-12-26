@@ -337,7 +337,7 @@ Not- so that's really over now.
 [00:23:40] George Knapp:  
 Well, pretty much. There is another location where you can still see the base, but it's so far away it has really no practical value. And it's interesting that we've signed the Open Skies Treaty, which allows any nation that that signs it, any signatory, to fly over and take all the pictures they want.
 
-But the military has deemed that American citizens should not be allowed to take a look at the base that that they say officially doesn't exist. It makes you wonder who they think the real enemy is.
+But the military has deemed that American citizens should not be allowed to take a look at the base that they say officially doesn't exist. It makes you wonder who they think the real enemy is.
 
 [00:24:04] Art Bell:  
 Well, surely the Russians get much better looks at it than we do. I mean, they have satellites that pass directly overhead. As a matter of fact, some of the better photographs have been Russian, haven't they?
@@ -455,7 +455,7 @@ Well, it's a military mentality that's, you know, been perpetuated since the beg
 Well, you know, in some ways I understand that. I mean, in other words, even though the Cold War is supposedly over, it's not exactly, and we are developing new aircraft. And how do you react if I were to say, well, we've got to have an area like Area 51 or an area like it, someplace where we do our secret testing? How do you react to a statement like that?
 
 [00:42:38] George Knapp:  
-Well, I agree completely. I mean, I think most of the work that's done out at Area 51 is valuable and important to national security, and they do need an area like that. But I think they could acknowledge the existence of the base. I mean, so you know, their denial in federal court that that they even have a name for the base is patently ridiculous.
+Well, I agree completely. I mean, I think most of the work that's done out at Area 51 is valuable and important to national security, and they do need an area like that. But I think they could acknowledge the existence of the base. I mean, so you know, their denial in federal court that they even have a name for the base is patently ridiculous.
 
 [00:42:56] Art Bell:  
 In other words, we ought to at least be able to know what the Russians already know and have known for a long time.

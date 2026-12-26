@@ -1070,7 +1070,7 @@ Yeah, and it will only deliver its punch on the sunward side.
 Charles, do you know that about two months ago there was news breaking all over the world about Israeli scientists who said the whole idea of the K-T event, with regard to the demise of the dinosaurs on Earth, is wrong. And they said what killed the dinosaurs was a fantastic emission from our sun. That's what killed them, killed them dead.
 
 [01:25:06] Charles Cagle:  
-I didn't read that, but there's no doubt in my mind that that a series of coronal mass ejections, when the dipole field is down, would be devastating, and really, really devastating to life on Earth. And
+I didn't read that, but there's no doubt in my mind that a series of coronal mass ejections, when the dipole field is down, would be devastating, and really, really devastating to life on Earth. And
 
 [01:25:21] Art Bell:  
 What would it do? I mean, let's assume that the magnetic field you're talking about that normally protects us is down, like our shields are down, and we get a big CME hit. What happens?

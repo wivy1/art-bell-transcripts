@@ -3393,7 +3393,7 @@ According to Duncan, oh, he's Aussie, by the way, so Dale can probably help you 
 Right.
 
 [02:52:44] Caller 31:  
-And I don't know if you know a lot about cometary constituency, like I don't know really, but I'm learning. What it's called? It's a chondritic material that that a comet will put out.
+And I don't know if you know a lot about cometary constituency, like I don't know really, but I'm learning. What it's called? It's a chondritic material that a comet will put out.
 
 [02:52:55] Art Bell:  
 Well, it's made up of many materials, is it not? Like a giant. Some describe it as a giant snowball,

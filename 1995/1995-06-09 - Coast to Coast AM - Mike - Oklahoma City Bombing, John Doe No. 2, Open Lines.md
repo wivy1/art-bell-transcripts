@@ -999,7 +999,7 @@ Well, Mike, there have been a lot of people who have been after me with the same
 Let me try this question, Mike. What is your opinion of the bomb, of the bomb or bombs theories? In other words, two blasts 10 seconds apart, Bob from Roswell, New Mexico. Have you touched on that aspect of it at all?
 
 [01:13:14] Mike:  
-To be honest with you, Art, I haven't even wanted to go that aspect, for this simple reason: we're we're not doing the investigation to find out you know the details of it. We're just wanting to you know there is a missing at least you know it was reported the FBI's reported their latest report was they're looking for three to five individuals is what they last reported here in Oklahoma City, and you know one of them being this John Doe No. 2, which you know that's the only track we're going on, Art. We're not going anywhere else.
+To be honest with you, Art, I haven't even wanted to go that aspect, for this simple reason: we're not doing the investigation to find out you know the details of it. We're just wanting to you know there is a missing at least you know it was reported the FBI's reported their latest report was they're looking for three to five individuals is what they last reported here in Oklahoma City, and you know one of them being this John Doe No. 2, which you know that's the only track we're going on, Art. We're not going anywhere else.
 
 [01:13:46] Art Bell:  
 All right, so the audience then would be well advised to confine their questions to you, to your investigation of who you'd believe to be John Doe No. 2, which is a totally non-trivial matter considering what we think we know about him. Wild Card Line two. You're on the air with Mike. Hi.
@@ -1421,7 +1421,7 @@ Well, let's clear some. Let's go ahead and clear something up. That there was a 
 Oh.
 
 [01:46:13] Mike:  
-Individual. Individual. Okay. Let's let's just leave it as individual. Seen with John Doe number two and McVeigh. Now it was reported that McVeigh and these two individuals were seen. It was also reported on one occasion, and it was sourced more than once, and it just slipped my mind to even mention it. Are- that McVeigh was seen speaking a foreign language, but the individual did not know what the language was and did not recognize the language.
+Individual. Individual. Okay. Let's just leave it as individual. Seen with John Doe number two and McVeigh. Now it was reported that McVeigh and these two individuals were seen. It was also reported on one occasion, and it was sourced more than once, and it just slipped my mind to even mention it. Are- that McVeigh was seen speaking a foreign language, but the individual did not know what the language was and did not recognize the language.
 
 [01:46:40] Art Bell:  
 Did they characterize it as Arabic-sounding or?
@@ -1879,7 +1879,7 @@ I found Pat Robbins. I never watch him. I stopped at the channel.
 All right, I've got to go. I'm sorry. She's just not making her point quickly enough, Mike. We're running out of time here, and I just- I don't know how to thank you. It's been a very difficult several days for me, and I can only imagine many weeks now for yourself and for Jayna. Is there anything you want to tell everybody out there as we wind this up?
 
 [02:10:39] Mike:  
-Yes, I do. Basically, just to remember, it's, it's not a- it's not a country issue. It's not a nationality issue. It's an issue of a crime. We're not- not for people not to look at it as, as, you know, you know, somebody from another country possibly you know could be involved in this. It's, it's not that. It's just about justice. Period. And no matter who might be, like I said earlier, Art, if it was my neighbor, it wouldn't matter to me. I mean, it's, it's, it's nothing but, but about the truth.
+Yes, I do. Basically, just to remember, it's, it's not a- it's not a country issue. It's not a nationality issue. It's an issue of a crime. We're not- not for people not to look at it as, as, you know, you know, somebody from another country possibly you know could be involved in this. It's not that. It's just about justice. Period. And no matter who might be, like I said earlier, Art, if it was my neighbor, it wouldn't matter to me. I mean, it's, it's, it's nothing but, but about the truth.
 
 And I wanted to come on the show because some comments were made and some things were being made that were untrue. And I thought, well, if you're going to go ahead and talk about it, you might as well talk about the truth because that's how things get twisted out. And you're the only talk show that we've talked in depth, you know, period, about, and, and I think your listeners would appreciate that.
 

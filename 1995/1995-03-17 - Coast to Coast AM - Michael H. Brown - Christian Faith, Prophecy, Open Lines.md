@@ -2438,7 +2438,7 @@ And before I even left Anchorage, sir, things began changing, and the people I'v
 [03:09:04] Caller 32:  
 Well, I think the trend is going the way, that way, but it's also gonna- going to start reversing, and the reason it is is because people are starting to look more towards their own individual selves instead of more towards government for help.
 
-And I really think that the people in New Orleans need to band together and look to themselves for the help. They cannot- there's no way that the police can take care of the problems down there. And the people of New Orleans, the National Guard is not going to be able to come in there and save them. That's, that's just not going to happen because they're going to be in the same boat as they were before. You're going to have a guardsman standing on the corner. That's not going to cure the problem. You already got police standing there that are not being paid as much as the drug smugglers are.
+And I really think that the people in New Orleans need to band together and look to themselves for the help. They cannot- there's no way that the police can take care of the problems down there. And the people of New Orleans, the National Guard is not going to be able to come in there and save them. That's just not going to happen because they're going to be in the same boat as they were before. You're going to have a guardsman standing on the corner. That's not going to cure the problem. You already got police standing there that are not being paid as much as the drug smugglers are.
 
 [03:09:50] Art Bell:  
 Well, I think your advice is good, and Michael Brown's was good.

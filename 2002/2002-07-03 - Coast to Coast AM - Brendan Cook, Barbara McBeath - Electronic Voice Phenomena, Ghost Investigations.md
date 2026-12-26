@@ -707,7 +707,7 @@ A Mosamara, yeah.
 It was great. But in this clip, you'll hear Barbara say, "Come and see Brendan if it makes a difference with the infrared." And a couple of seconds after she says that, you'll hear a child say, and it sounds like the child says, "A perfect circle."
 
 [00:56:51] Art Bell:  
-A perfect circle. I wonder. Okay. Well, let's let's listen. Here it is, folks.
+A perfect circle. I wonder. Okay. Well, let's listen. Here it is, folks.
 
 [00:56:57] Barbara McBeath (recording):  
 Come and see, Brendan, if it makes a difference with the answer.

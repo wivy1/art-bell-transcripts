@@ -1289,7 +1289,7 @@ Yeah, that's true, and that's the problem. There weren't these terrorists there 
 Right, but what I was trying to get at was there is this argument that well they are there and so we can take care of them there as expensive in life as that is right now rather than having to take care of them say here.
 
 [02:07:05] James Bamford:  
-Well, I think that argument is just absurd. Why is it better that that we have all these terrorists over there killing Americans every single day?
+Well, I think that argument is just absurd. Why is it better that we have all these terrorists over there killing Americans every single day?
 
 [02:07:16] Art Bell:  
 Yeah, but you just admitted they would attack us anywhere in the world. That includes here, right?

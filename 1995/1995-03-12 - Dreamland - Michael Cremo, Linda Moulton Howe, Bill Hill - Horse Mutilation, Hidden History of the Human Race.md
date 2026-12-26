@@ -1455,7 +1455,7 @@ Well, I'm looking at The Sex Contract right now by Helen E. Fisher. Have you rea
 I haven't. If you could tell me about it, I'd be like to hear it.
 
 [01:49:44] Caller 16 (Nick):  
-Well, it's very informative. I like it a lot. It's, it's kind, kind of feminist view of how evolution went, but it's really, it's about sex, as, as it went and how we evolved.
+Well, it's very informative. I like it a lot. It's kind, kind of feminist view of how evolution went, but it's really, it's about sex, as, as it went and how we evolved.
 
 But it basically what I think is that if you look at chimpanzees and gorillas and orangutans and the regions they were, they are today, you would see that the orangutans are near Asians, chimpanzees tend to be more like white people, and gorillas more like black people. And if you look at, say, Asians today, and Indians, American Indians, and then look at Eskimos.
 

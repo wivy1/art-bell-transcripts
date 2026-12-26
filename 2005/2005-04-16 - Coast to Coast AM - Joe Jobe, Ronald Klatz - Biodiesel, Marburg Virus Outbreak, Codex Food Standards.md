@@ -593,7 +593,7 @@ A major oops-and one has to wonder if it's really an oops, or if it's a, you kno
 Right. I want to be clear on this. In the story, it says they sent the killer influenza virus as part of a routine test kit. Yes. Now that that implies just what you said, but it shouldn't have been the really horrible form of. No. It shouldn't have been this virus at all, right?
 
 [01:02:01] Ronald Klatz:  
-No. They never send pathological viruses as part of their test. These are innocuous viruses that that they send as part of their test. And it's interesting that these supposedly, and again, you know, my sources are the internet, just like everyone else.
+No. They never send pathological viruses as part of their test. These are innocuous viruses that they send as part of their test. And it's interesting that these supposedly, and again, you know, my sources are the internet, just like everyone else.
 
 [01:02:16] Art Bell:  
 Yes,
@@ -1044,7 +1044,7 @@ Well, even the supposedly relatively safe part of Africa I was in required that 
 That's right. There's over ten million deaths a year, and I think that's a low number. Maybe twenty million deaths a year due to mosquito-borne illnesses, mostly malaria. I mean, that's a huge number. I mean, think of that. That makes the mosquito the most deadly animal on planet Earth.
 
 [01:40:44] Art Bell:  
-All right, let's let's turn our attention a little bit. You mentioned
+All right, let's turn our attention a little bit. You mentioned
 
 [01:40:50] Ronald Klatz:  
 Oh, Art. Before we go off this topic,

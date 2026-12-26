@@ -2679,7 +2679,7 @@ Well, I was very fortunate being a musician for most of my life. I got to meet h
 Really?
 
 [02:30:12] Caller 34 (Mike):  
-And it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe 10 minutes or so because I happened to be at a party that that some managers were throwing.
+And it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe 10 minutes or so because I happened to be at a party that some managers were throwing.
 
 [02:30:31] Art Bell:  
 There are certain things you remember all your life. I once got to kiss Olivia Newton-John.

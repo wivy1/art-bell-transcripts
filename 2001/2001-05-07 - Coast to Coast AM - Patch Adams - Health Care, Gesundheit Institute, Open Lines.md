@@ -89,7 +89,7 @@ Right. I mean, one, they don't give themselves a personal benefit. If a person t
 That's right,
 
 [00:09:25] Patch Adams:  
-And you know it's impossible to find meaning in a society that worships money and power. There is no meaning in money, and there's no meaning in power over. There's just quantity, but no meaning. And so it makes sense that people, the body of twentieth-century literature around the world, is about loneliness and loss of meaning, and in a century of this loss of meaning, it makes sense that that people would be vulnerable to almost any kind of empowerment.
+And you know it's impossible to find meaning in a society that worships money and power. There is no meaning in money, and there's no meaning in power over. There's just quantity, but no meaning. And so it makes sense that people, the body of twentieth-century literature around the world, is about loneliness and loss of meaning, and in a century of this loss of meaning, it makes sense that people would be vulnerable to almost any kind of empowerment.
 
 [00:10:01] Art Bell:  
 Well,

@@ -1217,7 +1217,7 @@ And he agrees that time travel may well be possible. But then he talks about the
 You know, actually, that that's the if when all boils down to being said and done with our research, we can talk about it. We can talk about the applications, the technology. Excuse me, but what essentially what our great accomplishment is is that we found a way to create a time dilation with at a much lower energy level. That is the bottom line foundation of our entire research.
 
 [00:45:30] Art Bell:  
-A time dilation at a much lower energy level. All right, let's let's hit it one at a time. When you define the term time dilation,
+A time dilation at a much lower energy level. All right, let's hit it one at a time. When you define the term time dilation,
 
 [00:45:40] David Anderson:  
 Essentially meaning that that the rate at which time passes can be sped up or slowed down is probably the simplest way to put it.
@@ -2462,7 +2462,7 @@ Very interesting subject, and I'm all ears.
 All right, indeed, Doctor. Hold on. We're at the bottom of the hour. We'll be right back. All right, back into the abyss we jump, Doctor David Anderson. Doctor Anderson, here's a kind of an interesting, speculative sort of question, but talk about a breakthrough, Mark from Canton, Ohio, asks, Doctor, could you eventually, as you refine your process, send future research data back in time in order to accelerate your own progress?
 
 [02:16:01] David Anderson:  
-Well, the answer to that question is today. Today, understand what we do is we can speed up or slow down the time rate in the field. We have not been able to reverse time in the field. So someday, if that was possible, maybe yes. Today, we're we're not sure, and we're a little bit skeptical whether the technology will actually this particular technology applied will allow a negative time allow negative time rate to access the information to the past.
+Well, the answer to that question is today. Today, understand what we do is we can speed up or slow down the time rate in the field. We have not been able to reverse time in the field. So someday, if that was possible, maybe yes. Today, we're not sure, and we're a little bit skeptical whether the technology will actually this particular technology applied will allow a negative time allow negative time rate to access the information to the past.
 
 [02:16:33] Art Bell:  
 Would that answer the paradox question? You know, the go back in time and kill your grandfather or your father or something or another, and poof, away you go. In other words, the paradox is in fact a hard rule, and you can't do that because you can't travel back in time.

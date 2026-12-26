@@ -830,7 +830,7 @@ Well, if you know, when I did the target, the first thing out of my mouth was, "
 So you think it's been validated?
 
 [01:11:03] Joseph McMoneagle:  
-Well, it's been validated to the extent that that I think it needs to be validated. What upsets me, Art, is back in '83 when I was saying these things. Somebody that was working on their doctorate in Egyptology could have taken what I said and said, "Well, if it's true, then the shoreline of the lake had to exist at such and such a level," and they could have taken any geologic map and gone out and found villages along that that would have established the archaic lake, and you know that that would have finished their doctorate paper right off.
+Well, it's been validated to the extent that I think it needs to be validated. What upsets me, Art, is back in '83 when I was saying these things. Somebody that was working on their doctorate in Egyptology could have taken what I said and said, "Well, if it's true, then the shoreline of the lake had to exist at such and such a level," and they could have taken any geologic map and gone out and found villages along that that would have established the archaic lake, and you know that that would have finished their doctorate paper right off.
 
 [01:11:44] Art Bell:  
 Indeed. All right.

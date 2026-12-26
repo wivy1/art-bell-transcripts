@@ -1103,7 +1103,7 @@ Good morning, everybody. My guest is Candice DeLong. 20 years with the FBI, and 
 Now, once again, Candice DeLong, this is very interesting. It's from-you know what-I'm going to withhold his first name for obvious reasons. It's from a police officer in Chicago. Art, I'm a police officer in the metro area and work in narcotics. My supervisor can't find his way to the bathroom from his office without a map. It's both funny and kind of scary to see it exists at all levels. I guess it is funny and sad. There you go.
 
 [01:51:21] Art Bell:  
-Anyway, back to the anthrax. Now, you think? Do you think? Let's let's ask this. Do you think this is just guess on your part that he will strike again or be caught first?
+Anyway, back to the anthrax. Now, you think? Do you think? Let's ask this. Do you think this is just guess on your part that he will strike again or be caught first?
 
 [01:51:37] Candice DeLong:  
 Well, that's a good.
@@ -1700,7 +1700,7 @@ Well, what I'm saying is
 That is your point, right?
 
 [02:40:50] Caller 10 (Mark):  
-Yeah, pretty much. If it's found, just without question, that that somebody knew, what steps would the agency take for members toward members of our own government for either hiding the information, spinning the information, or using it to their personal advantage?
+Yeah, pretty much. If it's found, just without question, that somebody knew, what steps would the agency take for members toward members of our own government for either hiding the information, spinning the information, or using it to their personal advantage?
 
 [02:41:08] Art Bell:  
 Candice,

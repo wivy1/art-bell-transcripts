@@ -1229,7 +1229,7 @@ I was crazy. We just got stronger and stronger, and our minds got clearer and cl
 Wow!
 
 [02:01:47] Merle Haggard:  
-Everything was clear. Yeah, really, it's amazing the high that that you acquire from it. We were told about the sixth day there's like a some sort of adrenal sac that hangs at the base of your skull No. If you're wiping the health food and all that sort of thing. Oh, yes. Well, have her get you the correct laxative to go along with this recipe. And it tastes very good, by the way. And it's, you are not going to sleep. It's like, cayenne pepper is a healer, also it's an upper, and it lowers your blood pressure. And the composure is unbelievable. something to brace in case of emergencies. Oh my gosh! Well, he's busted, you know, and he said I'd never felt anything like it in his life. He said it was the greatest high. You'd ever.
+Everything was clear. Yeah, really, it's amazing the high that you acquire from it. We were told about the sixth day there's like a some sort of adrenal sac that hangs at the base of your skull No. If you're wiping the health food and all that sort of thing. Oh, yes. Well, have her get you the correct laxative to go along with this recipe. And it tastes very good, by the way. And it's, you are not going to sleep. It's like, cayenne pepper is a healer, also it's an upper, and it lowers your blood pressure. And the composure is unbelievable. something to brace in case of emergencies. Oh my gosh! Well, he's busted, you know, and he said I'd never felt anything like it in his life. He said it was the greatest high. You'd ever.
 
 [02:02:18] Caller 1 (Melissa):  
 My God, where did that come from? What source was this?

@@ -352,7 +352,7 @@ With our aircraft, well, yes, but it may be- But it may be, as has been alleged,
 That's right.
 
 [00:31:11] Kevin Randle:  
-So it's always- there's those distinct possibilities, but we have to keep in the back of our minds that that the secrecy may just revolve around the fact that it's our own experimentation, and we don't want that sort of thing leaking out into the general public at this time. Of course, we have to keep that in the back of our mind.
+So it's always- there's those distinct possibilities, but we have to keep in the back of our minds that the secrecy may just revolve around the fact that it's our own experimentation, and we don't want that sort of thing leaking out into the general public at this time. Of course, we have to keep that in the back of our mind.
 
 But there's always this other intriguing possibility, and if we can establish that Roswell is extraterrestrial, then those sorts of speculations take on an added dimension because we've already leaped the first hurdle, which is to get the craft here from another planet. We've proven that now. It- now it's distinctly possible that we do, in fact, have a craft, and we are, in fact, experimenting with it.
 
@@ -622,7 +622,7 @@ Unfortunately, I like to joke about the reason we don't know more about it is be
 Well, it is because it would suggest that either an ancient alien civilization visited here, or in the view of some, Kevin, there was a prior civilization, or even many of them, here on Earth that may have at one time colonized Mars.
 
 [00:51:27] Kevin Randle:  
-And I think that if we found the artifact on Mars to be, in fact, a manufactured artifact, that would be pretty much evidence that, that somebody was traveling through space at some point.
+And I think that if we found the artifact on Mars to be, in fact, a manufactured artifact, that would be pretty much evidence that somebody was traveling through space at some point.
 
 [00:51:38] Art Bell:  
 Yes.

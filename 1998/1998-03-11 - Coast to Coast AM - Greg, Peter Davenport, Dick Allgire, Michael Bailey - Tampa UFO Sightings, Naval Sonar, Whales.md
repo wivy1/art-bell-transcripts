@@ -977,7 +977,7 @@ Yes, indeed, and that Pfiesteria, which is of course pig offal, is also thought 
 Is it? You talk to me about Navy divers and SEALs with permanent damage from this. Now, when you do talk to authorities, I don't even know if they private don't even talk to you. But do you present them with this kind of information? Say, look, if this can happen to humans and it can do this to human brains, then why is it not reasonable to assume that this kind of sonic blasting is going to affect and damage or hurt whales?
 
 [01:28:02] Michael Bailey:  
-That's a very good question, Art. Why is it that that people within authority don't listen to what seems to be common sense for everyone else?
+That's a very good question, Art. Why is it that people within authority don't listen to what seems to be common sense for everyone else?
 
 [01:28:09] Art Bell:  
 I mean, they won't even talk to you, or what?

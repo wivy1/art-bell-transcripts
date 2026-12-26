@@ -354,7 +354,7 @@ Okay. So let me just give you a little bit of quick background about me, so that
 Probably all over the yard, right?
 
 [00:32:56] Caller 6 (Craig):  
-I've got a big warehouse that that I put them in, so they're not sitting out getting rusty.
+I've got a big warehouse that I put them in, so they're not sitting out getting rusty.
 
 [00:33:01] Art Bell:  
 Okay.

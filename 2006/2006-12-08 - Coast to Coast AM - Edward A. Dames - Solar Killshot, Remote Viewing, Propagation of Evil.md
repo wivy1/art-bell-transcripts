@@ -86,7 +86,7 @@ What the scientists are saying is that this is not subsiding. It's actually so d
 To have heard about a tornado in Great Britain is just I just was blown away.
 
 [00:15:30] Edward A. Dames:  
-Earth core is changing very fast, and I had attributed this because of some because of the damage that the Killshot does globally. I mean, it's not just turning Earth into a rotisserie; it's shake and bake. Earthquakes and and the and evaporation of water quickly, those kind of things in the next few years. I anticipate that volcanism will follow because you've got so much seismic activity and the Earth's core is heating up that that we're we're probably going to see magma being pushed up to the surface worldwide as well too. What I didn't know was what was causing all of this, and I assumed that it was just our sun, El Sol, but it is something that is cosmic in nature and it's a cosmic cycle, not a geophysical cycle.
+Earth core is changing very fast, and I had attributed this because of some because of the damage that the Killshot does globally. I mean, it's not just turning Earth into a rotisserie; it's shake and bake. Earthquakes and and the and evaporation of water quickly, those kind of things in the next few years. I anticipate that volcanism will follow because you've got so much seismic activity and the Earth's core is heating up that that we're probably going to see magma being pushed up to the surface worldwide as well too. What I didn't know was what was causing all of this, and I assumed that it was just our sun, El Sol, but it is something that is cosmic in nature and it's a cosmic cycle, not a geophysical cycle.
 
 [00:16:20] Art Bell:  
 All right, I have a question for you, Ed, and I'm really serious about this. Now, everybody, of course, in North America, in the Americas, generally, probably is just going oh yawn because we didn't have any hurricanes this year, but Ed, I'm telling you, buddy, it's been the typhoon of the week, and that's not an exaggeration. Literally, Ed, every single week we've had a typhoon over here. That's just you know I've asked around. This is my first year here in the Philippines, so I thought maybe it's normal. God help me if it's normal. I've begun to ask people, and no, it's not at all normal. They get typhoons here, but Ed, they don't have them every week.
@@ -461,7 +461,7 @@ Some of us have been very fortunate to travel extensively in Mexico, and I can't
 On this list, Mexico is number 17 between the Dominican Republic and Austria.
 
 [01:06:39] Caller 4 (Pablo):  
-Okay. Well, I don't know who's taking the survey and what kind of how they're how they're they're tabulating their data, but I can tell you firsthand that that people in the country in Mexico are much more happy than the people in the cities in Mexico, and it's the same way here in the United States.
+Okay. Well, I don't know who's taking the survey and what kind of how they're how they're they're tabulating their data, but I can tell you firsthand that people in the country in Mexico are much more happy than the people in the cities in Mexico, and it's the same way here in the United States.
 
 [01:06:56] Art Bell:  
 But what is profoundly going wrong in our country that that that people people are willing to sacrifice their own life just to see how many other lives they can take before theirs ends?

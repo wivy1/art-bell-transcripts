@@ -161,7 +161,7 @@ Absolutely.
 All right.
 
 [00:26:34] Stan Tenen:  
-Absolutely. The key though is that if you want, let's say, this is part of the discussion that that I have when I'm trying to explain to people what it is I think I found here, because after all, what I've come upon, and which we haven't discussed this evening yet, is the a means of understanding the source of the Hebrew, Greek, and Arabic alphabets. And the question becomes, well, why do you create an alphabet? Why do you write things down, and how do you do that? Well, you do that because you want to pass something on explicit. You don't want just a personal experience. Sure. You know, you can have a near-death experience falling off a donkey, but it's not necessarily repeatable.
+Absolutely. The key though is that if you want, let's say, this is part of the discussion that I have when I'm trying to explain to people what it is I think I found here, because after all, what I've come upon, and which we haven't discussed this evening yet, is the a means of understanding the source of the Hebrew, Greek, and Arabic alphabets. And the question becomes, well, why do you create an alphabet? Why do you write things down, and how do you do that? Well, you do that because you want to pass something on explicit. You don't want just a personal experience. Sure. You know, you can have a near-death experience falling off a donkey, but it's not necessarily repeatable.
 
 [00:27:09] Art Bell:  
 I understand.
@@ -545,7 +545,7 @@ To the extent I'm aware of those possibilities, and I would also like the people
 So again, encapsulated, those who have had NDEs or have experienced soul travel or some other form of meditation that gives them great insight or abilities, even abilities they come out of it able to prophesize or whatever, are in effect stumbling into it, bumbling into it. And what you have is you have discovered a woven ability to actually enter this state at will through codes in the Bible. That sums it up.
 
 [01:22:07] Stan Tenen:  
-Yeah, basically this is the time-proven path that the great sages of the Western world have recommended. It's this path that that all of our great leaders looked into and attempted to tread on, and so the benefit of this is that it's a tested formula. It's not somebody's Rube Goldberg machine, which may or may not work.
+Yeah, basically this is the time-proven path that the great sages of the Western world have recommended. It's this path that all of our great leaders looked into and attempted to tread on, and so the benefit of this is that it's a tested formula. It's not somebody's Rube Goldberg machine, which may or may not work.
 
 [01:22:28] Art Bell:  
 All right,

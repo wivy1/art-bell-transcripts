@@ -842,7 +842,7 @@ I'm a Christian, also, so I wanted to be respectful and say that I appreciate th
 All right, it is a wonderful and politely put question, and also a good one. Robert, I'm sure you've thought about it deeply.
 
 [01:30:16] Robert Morning Sky:  
-Absolutely, and I'm sure that the gentleman realizes that if I could, if I did not acknowledge the possibility, that certainly I would be very, very foolish. Yes, it is possible, sir, that that I have been deceived, as it is possible that you have, and Art has. It is possible we all have. I believe that what we need to do is to really, down in our guts, we have the answer deep within, and I would actually probably agree with your opening statement that where we are going does probably lend itself to the concept of a one-world union. I just hesitate to use the term religion.
+Absolutely, and I'm sure that the gentleman realizes that if I could, if I did not acknowledge the possibility, that certainly I would be very, very foolish. Yes, it is possible, sir, that I have been deceived, as it is possible that you have, and Art has. It is possible we all have. I believe that what we need to do is to really, down in our guts, we have the answer deep within, and I would actually probably agree with your opening statement that where we are going does probably lend itself to the concept of a one-world union. I just hesitate to use the term religion.
 
 [01:30:57] Art Bell:  
 A one-world union.

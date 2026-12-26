@@ -644,7 +644,7 @@ We can certainly say that in the animal pathology arena, we've looked at close t
 That's half.
 
 [00:52:01] Colm Kelleher:  
-This is the investigation of the so-called animal mutilation, and we have a Dr. George Onet, who's a veterinary pathologist on our staff, who does a lot of that. And but we have found in the remainder of the animals evidence that we feel rules out infectious diseases or attacks by predators or scavengers, and we've done a lot of analysis in that area, and we're fairly confident that there are cases where animals, especially cattle, die where the explanations are not the standard explanations that that most people hear about.
+This is the investigation of the so-called animal mutilation, and we have a Dr. George Onet, who's a veterinary pathologist on our staff, who does a lot of that. And but we have found in the remainder of the animals evidence that we feel rules out infectious diseases or attacks by predators or scavengers, and we've done a lot of analysis in that area, and we're fairly confident that there are cases where animals, especially cattle, die where the explanations are not the standard explanations that most people hear about.
 
 [00:52:50] Art Bell:  
 All right, that's what you've ruled out. In other words, half of them can be thought to be disease of one sort or another, or even something weird, but explainable. The other half?

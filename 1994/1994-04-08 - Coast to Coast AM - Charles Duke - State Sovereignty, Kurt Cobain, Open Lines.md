@@ -809,7 +809,7 @@ They don't want that. We don't want. I actually agree with you on that. I think 
 [01:16:05] Charles Duke:  
 Well, there can. I just, I'm with you, Art. I have. I think the American spirit is is something you you could never kill it anyway. This was something beautiful we started here, and you're not going to kill this spirit. The only thing you can do is is suppress it, perhaps, but you can't kill it. And now that we know that the atrocities of Waco, I believe that the American people are ready to move.
 
-I can tell you, you're talking about your phone. What you hear every night. I hear many similar comments to that from people here in Colorado. We're we're a kind of a still a little bit the wild west in terms of our spirit out here, and there are spirits out here that do not wish to be dominated. And it's sort of like a bronco that won't be broken.
+I can tell you, you're talking about your phone. What you hear every night. I hear many similar comments to that from people here in Colorado. We're a kind of a still a little bit the wild west in terms of our spirit out here, and there are spirits out here that do not wish to be dominated. And it's sort of like a bronco that won't be broken.
 
 [01:16:57] Art Bell:  
 Would you say these are dangerous times in America?
@@ -1213,7 +1213,7 @@ Oh, I know you do. I and and I don't mean to cast aspersions on the Indian reser
 That's a very good point, caller. And so then, in effect, representative, they're doing in a way what you're also trying to do. But in answering his question, you suggested that they would be better integrated into the larger society, and the reservations would disappear.
 
 [01:39:49] Charles Duke:  
-Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that that we would place on gambling, they're exempt from those taxes, and so they come back and it has a downside in that they place demands on the infrastructure from highways and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
+Well, I sure think so, but that's my own personal view. I don't know that others would agree with me. It might be interesting to hear how your listeners feel about that. But right now, the Indians are completely exempt from any regulation by the state. Once a state adopts gambling, then the Indian reservations may put in gambling to any extent they choose. So we have limited stakes gambling here in Colorado, $5 limit, that kind of thing. But the Indians are not restricted in that regard. Further, they don't have to pay any of the normal taxes that we would place on gambling, they're exempt from those taxes, and so they come back and it has a downside in that they place demands on the infrastructure from highways and sewer systems and that sort of thing that the activity creates, and they want state taxpayers to pick up the charges for those, but they're not willing to come back and pay any of this. And the other part of it is, in many cases, I know in some cases here in Colorado, these are not Indians running these gambling casinos. They have contracted that out.
 
 [01:41:04] Art Bell:  
 That's true.
@@ -3001,7 +3001,7 @@ I'm not. I'll talk about anything.
 Well,
 
 [03:04:54] Art Bell:  
-You know, I'll talk about anything, but I'm not going to spend a lot of time dwelling on it. That's what I have you for-to dwell on things that that I'm not ready to yet dwell on.
+You know, I'll talk about anything, but I'm not going to spend a lot of time dwelling on it. That's what I have you for-to dwell on things that I'm not ready to yet dwell on.
 
 [03:05:03] Caller 43:  
 This is a story that might bring a president down, and you're not even going to pay any attention to it. You're going to let the callers take care of it.

@@ -2294,7 +2294,7 @@ Your five senses were still operating; they were bringing in information to you,
 Okay.
 
 [02:17:18] Katia Romanoff:  
-Good job. That's a rare occurrence. That's that's not run of the mill.
+Good job. That's a rare occurrence. That's not run of the mill.
 
 [02:17:23] Art Bell:  
 All right.

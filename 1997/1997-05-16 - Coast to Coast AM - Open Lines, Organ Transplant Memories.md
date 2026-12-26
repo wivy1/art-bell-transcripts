@@ -1878,7 +1878,7 @@ And when did the problem begin to develop?
 About two years ago. That's when everything started breaking loose here. But the red tide-that's something else I could straighten out too, because the red tide coming here about three or four years ago, and it hasn't come back. The only problem we've got now is with this little microbe you're talking about.
 
 [01:55:19] Art Bell:  
-That's right. They call it the cell from hell, and it's it's not the same, sir, as the red tide.
+That's right. They call it the cell from hell, and it's not the same, sir, as the red tide.
 
 [01:55:25] Caller 23 (Lee):  
 Not the same. That's right.

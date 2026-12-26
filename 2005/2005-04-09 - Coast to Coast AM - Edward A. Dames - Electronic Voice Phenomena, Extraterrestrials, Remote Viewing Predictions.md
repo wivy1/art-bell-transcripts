@@ -1893,7 +1893,7 @@ Well, it might be a political emergency, or it seems like it was. It's now seemi
 We would be called upon as a tactic of desperation, just like we were in the psi-spy unit when things got when no intelligence was available on a situation that was dire. Then we would be called immediately.
 
 [02:43:16] Art Bell:  
-In fact, I sort of would like to wonder in public why we're we're not searching harder. Why there's not more pressure to find Osama bin Laden? It's kind of one of those things. It's been pushed to the very back burner. We haven't found them. Maybe that's the reason we can't find them. And if we can't find them, then there's no point in having pressure about it. It'll just disturb people at the top.
+In fact, I sort of would like to wonder in public why we're not searching harder. Why there's not more pressure to find Osama bin Laden? It's kind of one of those things. It's been pushed to the very back burner. We haven't found them. Maybe that's the reason we can't find them. And if we can't find them, then there's no point in having pressure about it. It'll just disturb people at the top.
 
 [02:43:44] Edward A. Dames:  
 And it gives us a reason to keep on keeping on the status quo pro anti.

@@ -678,7 +678,7 @@ As I say, well, let's say there's 2% who are real loons,
 Oh, okay.
 
 [01:00:28] Glenn Campbell:  
-And 2% who are extremely reliable who talk with extreme precision, and everyone else fits into sort of a gray area. Good information can come from anywhere in the spectrum. You just have to be willing to filter out whatever noise that that this person is producing internally.
+And 2% who are extremely reliable who talk with extreme precision, and everyone else fits into sort of a gray area. Good information can come from anywhere in the spectrum. You just have to be willing to filter out whatever noise that this person is producing internally.
 
 [01:00:45] Art Bell:  
 All right, now Jared, whoever Jared is. Okay,

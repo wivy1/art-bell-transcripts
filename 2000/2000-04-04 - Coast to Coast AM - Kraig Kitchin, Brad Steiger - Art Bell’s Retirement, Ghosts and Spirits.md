@@ -17,7 +17,7 @@ Good morning. It's great to have you on the air finally.
 It's nice to be with you and all your listeners. I've always sat and watched the audience statistics of the size of this audience, and to think that there are millions of people that are hearing my voice at the same volume level of yours is quite an honor, actually.
 
 [00:00:40] Art Bell:  
-Thank you. People have no idea over the months and years, actually now, how you have helped me, and you have helped me tremendously through some of the ordeal that that I've been going through. And I think about that a little bit, Kraig, and then I think, you know, you're in charge of networks that not only carry my program, My Little World, but that of Rush Limbaugh, that of Dr. Laura Schlessinger, and of Mike Reagan, and on and on and on it goes. And so I was curious, how do you have a life?
+Thank you. People have no idea over the months and years, actually now, how you have helped me, and you have helped me tremendously through some of the ordeal that I've been going through. And I think about that a little bit, Kraig, and then I think, you know, you're in charge of networks that not only carry my program, My Little World, but that of Rush Limbaugh, that of Dr. Laura Schlessinger, and of Mike Reagan, and on and on and on it goes. And so I was curious, how do you have a life?
 
 [00:01:15] Kraig Kitchin:  
 Well, like you and probably a lot of your listeners, I have determined that sleep is for the weak, and if you can find a way to take in a lot of protein during the day and sleep four hours a night, it's all right. But we have experienced, I think, probably the best of times and the worst of times together in the last couple of years.

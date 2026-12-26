@@ -1225,7 +1225,7 @@ Yes.
 In the Egyptian hieroglyphs, and this has been known since Champollion, you know, deciphered them, there is a throne symbol. The throne symbol stands for the goddess Isis, and all Egyptologists to this day can't understand why this powerful goddess, one of the central figures of the whole Egyptian pantheon is replicated or depicted as a throne, as a seat, as a chair. All right. Now I think this gets very close to David and his interpretation because the throne of goddesshood is the throne of power, of might, of dispensation of all favors, that kind of thing.
 
 [01:23:38] David John Oates:  
-There is far more behind this Mars mission than merely a scientific expedition. All the reversals that that I have analyzed on this describe an undercurrent of a spiritual quest, a coming back home, so to speak. And let me play a.
+There is far more behind this Mars mission than merely a scientific expedition. All the reversals that I have analyzed on this describe an undercurrent of a spiritual quest, a coming back home, so to speak. And let me play a.
 
 [01:23:55] Art Bell:  
 Wait a minute, David. So she then or her is a goddess? Is that correct, Richard?
@@ -1327,7 +1327,7 @@ Thank you,
 The star Sirius, which was at 19.5 degrees when Armstrong and Aldrin landed on the moon on July 20th, 1969.
 
 [01:29:49] David John Oates:  
-Let me give you a simple, down-to-earth analogy of a metaphor that that everyone could understand. If I'm to say to you, I will stab you in the back. Does that mean I'm going to get a knife and stick it in?
+Let me give you a simple, down-to-earth analogy of a metaphor that everyone could understand. If I'm to say to you, I will stab you in the back. Does that mean I'm going to get a knife and stick it in?
 
 [01:30:04] Art Bell:  
 Not necessarily, but in these modern days, it could.

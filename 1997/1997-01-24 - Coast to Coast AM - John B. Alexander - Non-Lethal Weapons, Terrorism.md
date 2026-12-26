@@ -2177,7 +2177,7 @@ Have you ever read it?
 No.
 
 [03:16:44] Caller 23 (Sandy):  
-Okay, because you can't find it here in the United States. It's kind of it's it's one of those banned books.
+Okay, because you can't find it here in the United States. It's kind of it's one of those banned books.
 
 [03:16:49] Art Bell:  
 Are you aware of this man's disappearance?

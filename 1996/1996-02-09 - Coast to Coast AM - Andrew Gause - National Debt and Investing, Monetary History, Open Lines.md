@@ -650,7 +650,7 @@ So prepare yourself in every way.
 That's right. You don't want to try to run to the store or try to develop a barter network after you know it's like buying fire insurance after the flames are licking at your heels. You want to take care of it in advance.
 
 [00:46:09] Art Bell:  
-But you know we're almost in a day and age where you can do that. They're talking now about health insurance, for example, that that you can effectively buy after you have become sick.
+But you know we're almost in a day and age where you can do that. They're talking now about health insurance, for example, that you can effectively buy after you have become sick.
 
 [00:46:21] Andrew Gause:  
 That's right.

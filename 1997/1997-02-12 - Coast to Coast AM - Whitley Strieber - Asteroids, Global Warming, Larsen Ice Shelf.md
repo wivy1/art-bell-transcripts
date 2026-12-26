@@ -98,7 +98,7 @@ Well, the solar system is a real complicated place, and it has got a cloud of co
 And so, in other words, it is actually possible that one day an asteroid would hit, and that would be but only the beginning. In other words, there could be several successive hits.
 
 [00:09:40] Whitley Strieber:  
-Well, let's run down first of all a few things about how this takes place. There are two ways that that something would impact the Earth. Well, there are really three. The first one is a direct head-on impact, where the object is perpendicular to the surface and comes directly down. An object like that, there would be absolutely no warning. It could be traveling at 50,000 miles an hour, and it would just be like a gigantic atomic bomb.
+Well, let's run down first of all a few things about how this takes place. There are two ways that something would impact the Earth. Well, there are really three. The first one is a direct head-on impact, where the object is perpendicular to the surface and comes directly down. An object like that, there would be absolutely no warning. It could be traveling at 50,000 miles an hour, and it would just be like a gigantic atomic bomb.
 
 [00:10:10] Art Bell:  
 We wouldn't even see it?

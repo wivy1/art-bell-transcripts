@@ -35,7 +35,7 @@ Well, I think there are some lessons for all of us. I'm realizing as I travel ar
 Well, a better question is, were we all? In other words, I presume that you've reviewed the television coverage, and I'll tell you up front: I was a junkie. I was there every single day. I rearranged my sleep patterns to see that trial, and I wonder if we saw what we saw on television was even a close, accurate representation of what went on.
 
 [00:05:21] Gerald Uelmen:  
-Well, it was close enough to create the impression that we were seeing everything the jury saw, and I think that's one reason so many people are ready to say, "Well, I saw the same thing the jury saw, and I came to a different conclusion and reject the verdict of the jury." But but it was an illusion. You really did not see the trial that that the jury saw. Believe me, I can offer just one example of that. We were all really struck by how the jury was impressed by the view they made of the premises, which was not, of course, televised. How when the jurors walked into OJ's house and saw that the stairway leading up to the second floor and back to his bedroom was covered with white carpet, and you could just see them almost thinking, well, how could somebody drenched in blood make their way from this door up to that bedroom without leaving a drop of blood on the carpet?
+Well, it was close enough to create the impression that we were seeing everything the jury saw, and I think that's one reason so many people are ready to say, "Well, I saw the same thing the jury saw, and I came to a different conclusion and reject the verdict of the jury." But but it was an illusion. You really did not see the trial that the jury saw. Believe me, I can offer just one example of that. We were all really struck by how the jury was impressed by the view they made of the premises, which was not, of course, televised. How when the jurors walked into OJ's house and saw that the stairway leading up to the second floor and back to his bedroom was covered with white carpet, and you could just see them almost thinking, well, how could somebody drenched in blood make their way from this door up to that bedroom without leaving a drop of blood on the carpet?
 
 [00:06:31] Art Bell:  
 Right.
@@ -1701,7 +1701,7 @@ No, not specifically.
 Okay. According to what I was taught when I was a child, I am not able to go now, of course, because I'm ill and I've been away from Wichita and to Oklahoma for so many years, and I would have to drive like over 100 miles to get to church and back. But I'm disabled and can't do anything now. But anyway, I did not realize that the Mormon Church believed that they cannot ordain a black person. Is that true?
 
 [02:15:04] Art Bell:  
-Well, that was apparently true. That was about 20 years ago, and that's what led to the, I guess, the whole controversy that that you heard about last night. Yeah.
+Well, that was apparently true. That was about 20 years ago, and that's what led to the, I guess, the whole controversy that you heard about last night. Yeah.
 
 [02:15:18] Caller 25:  
 Mhm. Well, now we claim Joseph Smith as our leader, not Brigham Young.

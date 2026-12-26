@@ -2252,7 +2252,7 @@ Oh, Art, this is only 50 feet below the ground here.
 Yeah.
 
 [02:03:58] Art Bell:  
-And in order to give the relief that that we see, you say that the large white area represents some sort of gigantic reflecting surface.
+And in order to give the relief that we see, you say that the large white area represents some sort of gigantic reflecting surface.
 
 [02:04:10] Glenn Kimball:  
 Yes.

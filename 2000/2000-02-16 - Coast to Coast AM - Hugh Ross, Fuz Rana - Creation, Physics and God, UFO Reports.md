@@ -1123,7 +1123,7 @@ Yes,
 I believe he's a staunch atheist. And I know in the Bible we really can't know God. It says we can't know God without Him revealing Himself to us. But one of His key questions is, "Prove to me God exists." And I'm just wondering how y'all would approach that scientifically, you know, with intelligent design of the universe. But I would think that you would really have to cry out or ask God to reveal Himself to you to get the truth.
 
 [02:05:46] Art Bell:  
-All right, let's let's ask. I mean, Matthew Alper, the gentleman I referred to, that wrote the book, "The God Part of the Brain," would indeed is indeed a devout atheist and would say, "Prove to me that God exists." To which you would reply?
+All right, let's ask. I mean, Matthew Alper, the gentleman I referred to, that wrote the book, "The God Part of the Brain," would indeed is indeed a devout atheist and would say, "Prove to me that God exists." To which you would reply?
 
 [02:06:00] Hugh Ross:  
 There is proof. I mean, what Fuz said earlier: there's no such thing as absolute proof for anything. You know, I married my wife, for example, with less than absolute proof, but the practical evidence that she existed, I deem to be very high and substantial. Likewise, we can argue that there is substantive, scientific, and historical evidence for the existence of God that's stronger than the than my own personal existence. Well, look at that evidence and say that that is certainly adequate. Could be that Matthew simply hasn't examined the depth of the scientific and historical evidence for the God of the Bible.

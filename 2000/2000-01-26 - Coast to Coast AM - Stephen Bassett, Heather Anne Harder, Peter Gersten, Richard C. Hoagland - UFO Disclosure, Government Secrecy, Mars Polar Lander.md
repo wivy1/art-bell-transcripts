@@ -620,7 +620,7 @@ Not Larry Bryant. CAUS resulted from the need to bring a lawsuit against the Nat
 Okay,
 
 [01:10:21] Peter Gersten:  
-So it arose out of that. Brad Sparks and Todd Zekel, but listening to Steve and Richard and and odd. It's really frustrating for me because I see a practical problem. I see a movement that is basically impotent. We should have, or at least had, a strategy in place to have people at these town meetings, at these debates, with these questions. Our movement is so fragmented that that we find ourselves in a position again of not being in a situation where we could take advantage of that.
+So it arose out of that. Brad Sparks and Todd Zekel, but listening to Steve and Richard and and odd. It's really frustrating for me because I see a practical problem. I see a movement that is basically impotent. We should have, or at least had, a strategy in place to have people at these town meetings, at these debates, with these questions. Our movement is so fragmented that we find ourselves in a position again of not being in a situation where we could take advantage of that.
 
 [01:11:00] Art Bell:  
 I agree with you, Peter, completely. Listen, we're at the top of the hour. Everybody, hold on. We'll be right back with more of this. Maybe there's still time to get some of you out there with the right new

@@ -1004,7 +1004,7 @@ This has got to mean something big.
 Yeah, exactly right, and that's exactly the point. Is you know this the curve on all of these areas? You know, if you look at all the kinds of signals, whether it's shifts in the magnetic pole accelerating, or whether it's earthquake or storm intensity increasing, or whether it's any of these energy releases, they're all got the same sharp spike on the curve, and that's where you go. Wait a minute, you know, how much more you know can this planet take, and what are we adding into it? How much more disrupt it?
 
 [01:47:26] Art Bell:  
-And then you add on to that these viruses, emerging viruses that that we have, and it kind of forms a totality of a picture. If you want to put it all together, maybe it's wrong to put it all together, but it's almost irresistible, isn't it?
+And then you add on to that these viruses, emerging viruses that we have, and it kind of forms a totality of a picture. If you want to put it all together, maybe it's wrong to put it all together, but it's almost irresistible, isn't it?
 
 [01:47:41] Nicholas J. Begich:  
 Yeah. Yeah, but you know, when you start looking again, changes in energy states then affect everything at some level, and viruses inclusive. You know, when you start thinking about energy exchanges affecting the very structures of DNA. This is the work that has been done by many scientists today, and that's what may be happening by nature, or by man, or by the combination.

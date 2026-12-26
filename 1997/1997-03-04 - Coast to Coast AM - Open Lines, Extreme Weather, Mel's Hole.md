@@ -3922,7 +3922,7 @@ Sure.
 Well, he predicted that the world's going to end, starting with a plague of pathogens from Hale-Bopp in Africa.
 
 [02:43:19] Art Bell:  
-Well, that's that's not quite fair. He did not predict the world to end. He said about 80% of the population would be killed.
+Well, that's not quite fair. He did not predict the world to end. He said about 80% of the population would be killed.
 
 [02:43:26] Caller 58:  
 Well, okay.

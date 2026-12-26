@@ -2797,7 +2797,7 @@ I'm not. I'm not an expert in this field, but in the movies where they represent
 Uh-huh,
 
 [02:39:19] Art Bell:  
-it makes a very unique. kind kind of sound like that. That's that's not quite it because I can't hit notes.
+it makes a very unique. kind kind of sound like that. That's not quite it because I can't hit notes.
 
 [02:39:26] Caller 38 (Clay):  
 Oh, I understand. Well, I can't either, and I'm a singer. But I'm a movie buff like you are, and I have seen so far the movies you've mentioned, and those are not shofars. And but they do. I'm sure these guys. What they do is they know what they sound like, and you know anyway, they know what they sound like, and they imitate them because these things are so hard to get a hold of.

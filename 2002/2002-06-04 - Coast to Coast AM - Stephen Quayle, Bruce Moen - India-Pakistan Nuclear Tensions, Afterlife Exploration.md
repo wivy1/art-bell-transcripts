@@ -1031,7 +1031,7 @@ Yes.
 And now it's interesting because you see, most people who believe in hell think that when you go there, whatever it is, it's eternal,
 
 [01:21:24] Bruce Moen:  
-And most people believe that that someone else sentences you there as a punishment.
+And most people believe that someone else sentences you there as a punishment.
 
 [01:21:29] Art Bell:  
 You're right,
@@ -1700,7 +1700,7 @@ Well, Art, there is quite a bit more to it. Certainly, as Jenny just described, 
 Mm-hmm.
 
 [02:10:53] Bruce Moen:  
-There are a number of- Certainly, in a two-day seminar there's more than just a little bit of imagination. There are a number of concepts and ideas that that I've come to understand through the years of doing this, including things like beliefs, including things like the nature of the way we perceive in non-physical reality can cause us to- can cause a lot of inaccuracy to creep in in what we're doing. So, I would say yes, people could certainly use that method and, and make contact.
+There are a number of- Certainly, in a two-day seminar there's more than just a little bit of imagination. There are a number of concepts and ideas that I've come to understand through the years of doing this, including things like beliefs, including things like the nature of the way we perceive in non-physical reality can cause us to- can cause a lot of inaccuracy to creep in in what we're doing. So, I would say yes, people could certainly use that method and, and make contact.
 
 [02:11:29] Art Bell:  
 And go explore.

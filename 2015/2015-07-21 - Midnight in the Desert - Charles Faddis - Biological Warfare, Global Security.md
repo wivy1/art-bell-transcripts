@@ -221,7 +221,7 @@ Aloha, how are you?
 I'm really well, thank you. Proceed. I'm not a call screener. You're on the air, so go ahead.
 
 [00:21:52] Caller 3:  
-Sorry, I'm sorry. Thank you, Art. It's a pleasure to be talking to you. I just wanted to say I think Trump is appealing to people because he really doesn't have any filter. He's not surrounded by political insiders, and regardless of if you agree with what he's saying, it's unfiltered and he's speaking his mind. I think that's one of the things that that people are attracted to.
+Sorry, I'm sorry. Thank you, Art. It's a pleasure to be talking to you. I just wanted to say I think Trump is appealing to people because he really doesn't have any filter. He's not surrounded by political insiders, and regardless of if you agree with what he's saying, it's unfiltered and he's speaking his mind. I think that's one of the things that people are attracted to.
 
 [00:22:19] Art Bell:  
 Oh, clearly he's got no handlers. I mean, if he did, they'd be saying Donald, no, no, no. But you know, that's not happening. So. Yeah, you're right. I mean, that's part of the appeal. But some of the stuff he's saying, oh my goodness. Oh, I know, absolutely. But to me, it says that the American people are so incredibly fed up that you know they're ready for this.
@@ -782,7 +782,7 @@ Yeah, I understand exactly what you're saying, and I have to tell you that I abs
 Good.
 
 [01:34:49] Charles Faddis:  
-I don't think. I mean, I don't think that's anywhere close to right. We have issues we need to confront. Probably the biggest ones are domestic issues, starting with spending, size of government, budget, all of these kinds of things. But you know, I'm incredibly optimistic about the country and about the American people. We have the capacity to get those things under control, and this is there. There's still no country on earth that has the energy, the drive that that the United States has. I mean, you unleash that potential, and I think you're looking at a new American century, not the sunset of anything. But
+I don't think. I mean, I don't think that's anywhere close to right. We have issues we need to confront. Probably the biggest ones are domestic issues, starting with spending, size of government, budget, all of these kinds of things. But you know, I'm incredibly optimistic about the country and about the American people. We have the capacity to get those things under control, and this is there. There's still no country on earth that has the energy, the drive that the United States has. I mean, you unleash that potential, and I think you're looking at a new American century, not the sunset of anything. But
 
 [01:35:27] Art Bell:  
 We sure have the innovation. We've really got the innovation.

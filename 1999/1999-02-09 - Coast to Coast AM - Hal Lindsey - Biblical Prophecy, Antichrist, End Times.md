@@ -1613,7 +1613,7 @@ And I was wondering if what Mr. Lindsey thought on this.
 All right. Let's take cloning first. We are entering a really interesting time, where it's going to be possible. For example, they're about to do it now, where they would take a woman's unfertilized egg and fertilize it with her own genetic code, and implant it, and you would end up with a perfect replica of that woman. What are we doing here? I mean, we're really edging toward the creative force ourselves, aren't we?
 
 [01:51:25] Hal Lindsey:  
-Well, I think we're getting into an area that that we were never supposed to get into. You know, I still remember about oh, it's been almost 25 years ago. I heard a great Christian theologian named Doctor Francis Schaeffer talking about the fact that scientists used to think, they used to ask the question, "Can it be done?"
+Well, I think we're getting into an area that we were never supposed to get into. You know, I still remember about oh, it's been almost 25 years ago. I heard a great Christian theologian named Doctor Francis Schaeffer talking about the fact that scientists used to think, they used to ask the question, "Can it be done?"
 
 [01:51:53] Art Bell:  
 Right,

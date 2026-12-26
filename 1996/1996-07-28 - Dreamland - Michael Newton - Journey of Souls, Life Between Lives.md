@@ -544,7 +544,7 @@ Is there an endless supply of souls?
 Yes. Art, this is a question that I'm asked at almost every lecture that I give.
 
 [00:53:04] Michael Newton:  
-Of course. And it makes sense that you would ask such a question because, after all, let's let's just put this into specifics. If if, for example, you know, we have If we go back to like the first century A.D., we had perhaps somewhere between 100 million, 200 million souls on Earth in human bodies.
+Of course. And it makes sense that you would ask such a question because, after all, let's just put this into specifics. If if, for example, you know, we have If we go back to like the first century A.D., we had perhaps somewhere between 100 million, 200 million souls on Earth in human bodies.
 
 [00:53:24] Art Bell:  
 Exactly.
@@ -847,7 +847,7 @@ Same kind of torture goes back onto you.
 I follow you. Is it that direct?
 
 [01:11:52] Michael Newton:  
-No, it is not at all. Hollywood loves to shock and scare people, and the kind of thing it involves torture is not something that's really part of spiritual life at all. I pointed out earlier on the show that if you have committed wrongdoing against someone, very oftentimes you may come back as a victim in your next life, undergoing the same kinds of distress and trauma that you perpetrated on someone else, perhaps in a different form because you're in a different body, but you have volunteered to do so in order to learn that lesson. So we talked a little earlier on the show about that particular issue, but as far as torture and that kind of thing, no, that's that's not something that's a part of spiritual life.
+No, it is not at all. Hollywood loves to shock and scare people, and the kind of thing it involves torture is not something that's really part of spiritual life at all. I pointed out earlier on the show that if you have committed wrongdoing against someone, very oftentimes you may come back as a victim in your next life, undergoing the same kinds of distress and trauma that you perpetrated on someone else, perhaps in a different form because you're in a different body, but you have volunteered to do so in order to learn that lesson. So we talked a little earlier on the show about that particular issue, but as far as torture and that kind of thing, no, that's not something that's a part of spiritual life.
 
 [01:12:37] Art Bell:  
 Doctor, I'm far from a perfect person. There are people I've hurt in my life. When I was younger, I was foolish and stupid, and hurt people, and was not sensitive to other people's feelings, and so forth and so on. Are we not our own worst, or maybe best judge? In other words, I find in my life. Serve as an admission, that I am in constant review of that which I have done that I am sorry for my regrets. I constantly review those and am aware of them. And isn't that part of the process? Is that kind of what the soul does when it gets a chance to review everything?

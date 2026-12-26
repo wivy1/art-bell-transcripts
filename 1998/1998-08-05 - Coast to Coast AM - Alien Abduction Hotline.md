@@ -1147,7 +1147,7 @@ As a whole, some of these people, like you said, are very rational.
 Yeah, they may have had something.
 
 [01:35:39] Caller 10:  
-Excuse me, something to have happened to them. I don't necessarily believe that that aliens have abducted them, but I'm I think they did have something that happened, or they may have thought happened. They believed it with the with all their heart, you know. But the guy David just really took the cake in my book, and that's who basically I was referring to.
+Excuse me, something to have happened to them. I don't necessarily believe that aliens have abducted them, but I'm I think they did have something that happened, or they may have thought happened. They believed it with the with all their heart, you know. But the guy David just really took the cake in my book, and that's who basically I was referring to.
 
 [01:35:58] Art Bell:  
 Well, you can get the cake a lot of nights here. All right, listen. Thank you.

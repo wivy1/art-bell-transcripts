@@ -1187,7 +1187,7 @@ I mean, it's silly. The only thing that they want maybe do not want to disclose 
 You really, really raise a good point. There have been a lot of ufologists, basically amateur investigators, compared to somebody with a career as a detective. It would be an interesting assignment, wouldn't it?
 
 [02:19:31] Mark Fuhrman:  
-Oh, it'd be great. I'd love it to go after it as a detective, a detective. Oh, absolutely. Whichever the way the chips fall, too. You report not what you want, but you report what really occurred. And I think the one thing that that people don't understand in this is there's people that have nothing to gain and actually are very afraid at even talking. And tell Lieutenant Marcellus, Dot was getting ready to die. Is the only he was the intelligence officer that was first assigned to go out and look at this wreck.
+Oh, it'd be great. I'd love it to go after it as a detective, a detective. Oh, absolutely. Whichever the way the chips fall, too. You report not what you want, but you report what really occurred. And I think the one thing that people don't understand in this is there's people that have nothing to gain and actually are very afraid at even talking. And tell Lieutenant Marcellus, Dot was getting ready to die. Is the only he was the intelligence officer that was first assigned to go out and look at this wreck.
 
 [02:20:02] Art Bell:  
 Do you mean Major Marcel?

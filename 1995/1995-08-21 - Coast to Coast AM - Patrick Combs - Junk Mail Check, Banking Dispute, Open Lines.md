@@ -438,7 +438,7 @@ Well, see, when I read that law, it hit me like you know what really happened he
 Because
 
 [00:53:23] Patrick Combs:  
-What you do to figure out if a check is real is you look in the law book and you see does it match these four criteria that that every check has got to have and whether they write non negotiable or not it does not matter if it matches those five four criteria it's a check.
+What you do to figure out if a check is real is you look in the law book and you see does it match these four criteria that every check has got to have and whether they write non negotiable or not it does not matter if it matches those five four criteria it's a check.
 
 [00:53:36] Art Bell:  
 Oh, Patrick, so armed with this information, potentially then first interstate if they can't get any satisfaction from you...

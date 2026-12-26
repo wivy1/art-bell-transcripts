@@ -221,7 +221,7 @@ That seriously.
 So there's no surprise, shock, or discomfort that it creates for you.
 
 [00:23:49] Caller 2 (Jeff):  
-No, and I take a little bit of pride in that. I actually do think about that, and especially when it's brought to my attention that people do have problems with that. Being raised in the South, racism is a part of the culture, and that's that's not something that is right. And I'm not here to debate whether or not that is right. It is something that I was raised around.
+No, and I take a little bit of pride in that. I actually do think about that, and especially when it's brought to my attention that people do have problems with that. Being raised in the South, racism is a part of the culture, and that's not something that is right. And I'm not here to debate whether or not that is right. It is something that I was raised around.
 
 [00:24:14] Art Bell:  
 So, as far as you're concerned, mixing the races is not a problem for you at all.

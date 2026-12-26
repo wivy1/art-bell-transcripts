@@ -3364,7 +3364,7 @@ You don't have to nail me. I'm with you.
 I said I'm not. I'm not.
 
 [03:37:19] Dannion Brinkley:  
-Well, let's let's say we were nailing me. I mean, you know, I could nail me, watch, because I missed stuff. I was 25 years old,
+Well, let's say we were nailing me. I mean, you know, I could nail me, watch, because I missed stuff. I was 25 years old,
 
 [03:37:28] Caller 23:  
 Right?

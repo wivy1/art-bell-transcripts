@@ -3263,7 +3263,7 @@ Well, you can go down the street right now and buy a gun for 50 bucks, and turn 
 Yeah.
 
 [02:42:35] Caller 43:  
-Okay. Well, drugs have a lot to do with this, and they're making it look bad to all the people. Okay. And what they're doing is in the perfect American's eyes, they're they're making it look real bad, and then the guy that sits home and watches television every night and sees how bad the system really is is is the one who's going to vote against this, and they're they're just that's how they're doing it. I mean,
+Okay. Well, drugs have a lot to do with this, and they're making it look bad to all the people. Okay. And what they're doing is in the perfect American's eyes, they're making it look real bad, and then the guy that sits home and watches television every night and sees how bad the system really is is is the one who's going to vote against this, and they're they're just that's how they're doing it. I mean,
 
 [02:43:10] Art Bell:  
 All right, sir, I don't quite read it the same way. Hawaii, Hawaii, beautiful place. I don't read it the same way at all. I don't see the government as putting the guns out there for the people. As I was being a little facetious, of course, but if that's what they were doing, then I really missed the boat because I had to pay good hard-earned money for mine. On the toll-free line, you're on the air.

@@ -171,7 +171,7 @@ And there may be cases where, you know, I did hear of one case where a airplane,
 No, I don't.
 
 [00:24:19] John Mack:  
-Recollection of people that, that studied it, but I don't think it's, it's not well corroborated, and I don't really believe that there are, there is any evidence that, that those are abduction cases.
+Recollection of people that, that studied it, but I don't think it's, it's not well corroborated, and I don't really believe that there are, there is any evidence that those are abduction cases.
 
 [00:24:33] Art Bell:  
 One last, last question, then we'll go to phones. If you were faced with an abduction yourself, Doctor Mack, with all you know about abductions, would you submit to it given choice, or would you run like hell?
@@ -307,7 +307,7 @@ There are people that have had very disrupted, unhappy lives from- or from worki
 All right, so it's very diverse. What about a mix between male and female? Is there any anything noticeable there?
 
 [00:33:15] John Mack:  
-Well, it depends. Thomas Bullard found more men in his survey. Other people have found more women. It seems fairly equal. I think that that men may have somewhat more trouble reporting their experiences because there's a little bit more shame connected with it.
+Well, it depends. Thomas Bullard found more men in his survey. Other people have found more women. It seems fairly equal. I think that men may have somewhat more trouble reporting their experiences because there's a little bit more shame connected with it.
 
 [00:33:40] Art Bell:  
 Barrier, kind of a barrier.
@@ -421,7 +421,7 @@ I think that we simply don't have another way to think about it. In other words,
 They actually did find, you know, in a crop formation in Germany, a plate that was dug up in the crop formation, which had all the same symbols on it that the crop formation itself had.
 
 [00:43:58] John Mack:  
-And this plate has been studied, analyzed, found to have metals in it that that are peculiar and haven't been found anyplace else. And that has not gotten the publicity that that you would think that it had because it is the smoking gun. It is the physical artifact that they're all asking for. So what they do in that case is just not pay that much attention to it. I mean that's that would be the exact thing that they're asking for. The critics ask for, but you know, if we're not ready for it, it's like the, you know, meteorites, and in the scientists who discovered meteorites in Europe repressed the evidence for 39 years because he thought he would be ridiculed if he said that objects could fall from the sky.
+And this plate has been studied, analyzed, found to have metals in it that that are peculiar and haven't been found anyplace else. And that has not gotten the publicity that you would think that it had because it is the smoking gun. It is the physical artifact that they're all asking for. So what they do in that case is just not pay that much attention to it. I mean that's that would be the exact thing that they're asking for. The critics ask for, but you know, if we're not ready for it, it's like the, you know, meteorites, and in the scientists who discovered meteorites in Europe repressed the evidence for 39 years because he thought he would be ridiculed if he said that objects could fall from the sky.
 
 [00:44:42] Art Bell:  
 All right, doctor, we're going to pause there. We're at the top of the hour, so rest for about six or seven minutes. When we come back, we're going to tell people how to get your book. All right?
@@ -760,7 +760,7 @@ I take it you don't think that these aliens are dangerous to us, that they're ba
 [01:11:26] John Mack:  
 No, I don't know. I mean, I, you know, one of the difficulties for us human beings is we tend to be rather species-centered, you know, in a kind of egotistical way. We were talking about that earlier, and as I, I think it might be that they are from our point of view, neither benign nor malignant. That it may be that we are in some way so radically out of balance with nature that that this involves, as one of the authorities put it, some of cosmic correction, which we find unpleasant and which is inconsiderate from the human point of view.
 
-But when you consider the fact that human beings are the cause of the elimination of countless living species every day that we live and breathe, I mean, eliminate completely other species. The fact that we would be in some ways inconvenienced by another force that's involved in some sort of cosmic correction is hardly, you know, of a great moment compared to the destruction that that we bring on the earth in any given day. You know, as well as to other.
+But when you consider the fact that human beings are the cause of the elimination of countless living species every day that we live and breathe, I mean, eliminate completely other species. The fact that we would be in some ways inconvenienced by another force that's involved in some sort of cosmic correction is hardly, you know, of a great moment compared to the destruction that we bring on the earth in any given day. You know, as well as to other.
 
 [01:12:43] Art Bell:  
 Doctor, it brings on this question: Would it be your view that our industrial society has gone the wrong route in development? In other words, in developing ourselves the way we have industrially, have we done it the wrong way?

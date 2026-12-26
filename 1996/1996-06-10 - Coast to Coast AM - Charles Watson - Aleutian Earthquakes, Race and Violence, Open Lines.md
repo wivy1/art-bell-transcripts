@@ -2918,7 +2918,7 @@ Six hours, huh?
 Yep.
 
 [02:41:18] Art Bell:  
-Well, that's that's not like seventy something days. And what they're liable to do if you did that is they'd call in the SWAT team. And yeah, maybe you'd get six hours out of a standoff, but not much more.
+Well, that's not like seventy something days. And what they're liable to do if you did that is they'd call in the SWAT team. And yeah, maybe you'd get six hours out of a standoff, but not much more.
 
 [02:41:30] Caller 35 (Kevin):  
 Well, I'm this about the second time that they've you know had something like this, and you know the you know people in the situation basically, I guess, think well. Hey, if the Freemen can do it, so can I.
@@ -3080,7 +3080,7 @@ Hello, my name is Steve, and I'm calling from the West. And what is it you would
 Oh, I guess a number of things, Steve. Do you honestly believe the white race is superior?
 
 [02:53:21] Caller 38 (Steve):  
-I do, in many categories. However, I will say there are a couple that that I would find arguable. But for the most part, I believe that the white race is superior.
+I do, in many categories. However, I will say there are a couple that I would find arguable. But for the most part, I believe that the white race is superior.
 
 [02:53:33] Art Bell:  
 In what way?

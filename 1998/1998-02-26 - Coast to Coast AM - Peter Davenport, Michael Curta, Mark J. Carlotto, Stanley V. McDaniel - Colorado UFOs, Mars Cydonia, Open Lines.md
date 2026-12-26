@@ -623,7 +623,7 @@ Hello.
 You wanted to pick up on something prior to the break?
 
 [01:01:24] Stanley V. McDaniel:  
-Oh well, I was going to say that during the writing of the McDaniel report, I puzzled over and over again. I was trying very hard to avoid concluding that NASA was engaged in a conspiracy, but at the same time there was this behavior that I refer to as peculiar or hard to explain, and of course many people concluded from that behavior that that there was a cover up of some sort. Behavior such as saying that the face disappeared in pictures taken later, and there were no such pictures, and so on.
+Oh well, I was going to say that during the writing of the McDaniel report, I puzzled over and over again. I was trying very hard to avoid concluding that NASA was engaged in a conspiracy, but at the same time there was this behavior that I refer to as peculiar or hard to explain, and of course many people concluded from that behavior that there was a cover up of some sort. Behavior such as saying that the face disappeared in pictures taken later, and there were no such pictures, and so on.
 
 [01:02:02] Art Bell:  
 Tricks of shadow and lighting,

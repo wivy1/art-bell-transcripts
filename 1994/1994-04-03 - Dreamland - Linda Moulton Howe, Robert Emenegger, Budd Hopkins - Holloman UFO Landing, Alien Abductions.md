@@ -363,7 +363,7 @@ Well, I don't. I don't really know. I shouldn't even say. If he's working for th
 I'll ask him about that.
 
 [00:30:46] Budd Hopkins:  
-But any rate, I mean that's that's not the voice of the scientist. That's the voice of a mad fanatic. And let's always remember that Santayana defined a fanatic as someone who, when he loses sight of his goal, redoubles his efforts.
+But any rate, I mean that's not the voice of the scientist. That's the voice of a mad fanatic. And let's always remember that Santayana defined a fanatic as someone who, when he loses sight of his goal, redoubles his efforts.
 
 [00:30:59] Art Bell:  
 Yes.

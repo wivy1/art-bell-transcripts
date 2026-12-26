@@ -1633,7 +1633,7 @@ Well, I'm sure you can go forward, but I doubt, doubt very seriously, you'll be 
 Yeah. Well. Okay. Well, we disagree on that.
 
 [01:50:48] Caller 22:  
-It's just on common sense, though. I mean, I don't understand how you think you can come back to a time that you can go forward, unless you're talking about this gravitational thing where you hold off and you're just, you're thinking you go in and forward in time, and you're you're never leaving the time that you're let you know your time stands still while you're gone.
+It's just on common sense, though. I mean, I don't understand how you think you can come back to a time that you can go forward, unless you're talking about this gravitational thing where you hold off and you're just, you're thinking you go in and forward in time, and you're never leaving the time that you're let you know your time stands still while you're gone.
 
 [01:51:05] Art Bell:  
 Where are you calling from, please?

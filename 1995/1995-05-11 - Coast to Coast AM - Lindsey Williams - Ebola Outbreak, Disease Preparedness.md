@@ -728,7 +728,7 @@ Now that's my formula personally, along with taking a lot of Oriental herbs and 
 [01:17:50] Art Bell:  
 Well. You know, I also want to say here, Lindsey, that doing all the right things. You remember the nut guy. The nut, nut guy. He was Mister Natural, all Natural. I forget. He had a big heart attack, or he had a stroke, or some or another, and died. There are people who live reasonably excessive lives, you know, drinking, smoking, and womanizing, and they live to be ripe old ages. And while the guy who collects the nuts and eats the bark falls over dead of a heart attack, so there is that aspect too.
 
-Plus, Ebola, with what they're telling us about it, may mow Mister "I've got the big immune system," Lindsey Williams, down just like the other blades of grass that it will move over. And you know, I don't like to sound negative, but I'm not sure that Ebola meets a lot of immune systems that that it doesn't destroy.
+Plus, Ebola, with what they're telling us about it, may mow Mister "I've got the big immune system," Lindsey Williams, down just like the other blades of grass that it will move over. And you know, I don't like to sound negative, but I'm not sure that Ebola meets a lot of immune systems that it doesn't destroy.
 
 [01:18:57] Lindsey Williams:  
 At least, ought, I might have a better chance.

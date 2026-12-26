@@ -1295,7 +1295,7 @@ Some people might. It depends on what they're doing. You know, we think about th
 Well, I have I rely heavily on atomic clocks. For example, you know I've got to be exacting because it's a network operation. If you don't do things at the right time, they cut you right off, and so you've got to do it exactly right. And so my clocks have to be dead on. So I use these atomic clocks that get a signal from Boulder, Colorado, at 18 minutes past the hour. I believe it is. They give current solar conditions on 2.5, 5, 10, 15, 20 megahertz, and you can listen on a shortwave radio and get those current conditions, or you can get it on the net now. But I've noticed that when things are really bad, the atomic clocks, you know, sort of can lose their mind. And the signals just stop coming through the way they ought to.
 
 [01:49:35] Ramon E. Lopez:  
-There might be some radio interference. Yeah, I assume that that they're they're transmitting those signals by radio.
+There might be some radio interference. Yeah, I assume that that they're transmitting those signals by radio.
 
 [01:49:41] Art Bell:  
 That's correct.

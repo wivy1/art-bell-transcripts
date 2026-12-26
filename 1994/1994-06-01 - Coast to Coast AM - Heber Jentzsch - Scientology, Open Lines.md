@@ -1936,7 +1936,7 @@ Well, I just had some things to say. It's he who attempts to defend everywhere d
 Absolutely.
 
 [02:24:33] Caller 28 (Virginia):  
-And if you don't do it that way, you're you're messing up because you're you're not thinking straight. In other words, is it going to be to the vital needs of the United States?
+And if you don't do it that way, you're messing up because you're not thinking straight. In other words, is it going to be to the vital needs of the United States?
 
 [02:24:44] Art Bell:  
 Well, that is the first question. But then you have to ask yourself, what is the mission? In other words, what are we going to accomplish? And, and that famous, how are we going to get out?

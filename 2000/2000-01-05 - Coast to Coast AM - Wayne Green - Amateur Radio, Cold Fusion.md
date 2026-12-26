@@ -1412,7 +1412,7 @@ Yeah, they've got a really good book, don't they?
 They do. Gordon West has a very nice one, and so forth. So, and you want to read some of the ham magazines? I won't point out any one in specifically.
 
 [01:46:30] Art Bell:  
-Let's let's let's ask this for her, if she were to go to Radio Shack or whatever and get this ham book, and just start in, how long would it be before she could take a test and be a ham?
+Let's ask this for her, if she were to go to Radio Shack or whatever and get this ham book, and just start in, how long would it be before she could take a test and be a ham?
 
 [01:46:45] Caller 6 (Carla):  
 Yeah.

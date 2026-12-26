@@ -632,7 +632,7 @@ Yes, I've always struggled with that as well with regard to religion. No questio
 I respect all people in religion, and they're all on their way.
 
 [00:48:37] Art Bell:  
-I guess what I'm saying is this: I think that I believe that there is a creator, that that we were not an accident, not biological soup struck by lightning that suddenly crawled forth and became human.
+I guess what I'm saying is this: I think that I believe that there is a creator, that we were not an accident, not biological soup struck by lightning that suddenly crawled forth and became human.
 
 [00:48:51] Wendy Lockwood:  
 Right.

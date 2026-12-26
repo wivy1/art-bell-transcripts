@@ -470,7 +470,7 @@ Mm-hmm. Ah, so you think UPS will begin to hire and begin to hire and hire, and 
 I'm not sure if it'll go that far. I don't know if Ron Carey will take it that far. I feel that Ron Carey has a personal vendetta against UPS. I've heard that his father has been fired from UPS.
 
 [00:44:21] Art Bell:  
-Well, I'm sure a lot of rumors flying around. It's hard to imagine that that anybody would do this just because somebody's dad once got fired.
+Well, I'm sure a lot of rumors flying around. It's hard to imagine that anybody would do this just because somebody's dad once got fired.
 
 [00:44:29] Caller 5 (Troy):  
 Right.

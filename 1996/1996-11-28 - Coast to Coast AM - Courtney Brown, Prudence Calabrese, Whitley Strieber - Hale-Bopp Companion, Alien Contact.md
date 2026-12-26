@@ -1461,7 +1461,7 @@ Absolutely. Well, the astounding thing when I listened to that first show, I was
 All right, sir, I appreciate that. And Prudence, quickly, because we don't have a lot of time. The kind of thing the man just described as a dream, what others are relating as remote viewing or something they feel, is this in all probability, a reaction to the signal that's coming from this thing?
 
 [02:00:05] Prudence Calabrese:  
-It very well could be. Like I mentioned before, I have just been receiving countless messages from people who have had similar dreams, who have had visions, who have just intuitively felt something even before this comet was ever announced, or before they've ever heard anything about it or about the companion object. It's something that is a big movement that that people are really following. It's just amazing.
+It very well could be. Like I mentioned before, I have just been receiving countless messages from people who have had similar dreams, who have had visions, who have just intuitively felt something even before this comet was ever announced, or before they've ever heard anything about it or about the companion object. It's something that is a big movement that people are really following. It's just amazing.
 
 [02:00:32] Art Bell:  
 Prudence, is there a way people can email or write to you?

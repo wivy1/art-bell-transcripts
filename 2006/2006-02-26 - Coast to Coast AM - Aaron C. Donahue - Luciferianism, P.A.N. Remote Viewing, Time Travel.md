@@ -149,7 +149,7 @@ Hello.
 Oh, who is this again?
 
 [00:17:49] Art Bell:  
-Who are you? Who? Well, let's let's try it backwards. Who were you calling?
+Who are you? Who? Well, let's try it backwards. Who were you calling?
 
 [00:17:53] Caller 2 (Richard):  
 Oh.

@@ -808,7 +808,7 @@ It's not that people are mean or evil or cruel. It's just that we're basically n
 Huh!
 
 [01:28:36] Fred Alan Wolf:  
-But the rest of it is just total nonsense. I mean, most- have you ever worked for the government? I have, and most people in the government aren't necessarily the brightest people in the world. I mean, if they don't take government jobs, if they do, I'm not trying to put them down, but I'm saying that you know, people that that are bright usually don't work for the government. I mean, there are some very bright people working for the government. Don't get me wrong. I'm probably going to get my foot in my mouth by saying this, and there's certain and there's some very good people that work for the government. That's not the point. The point is that that a lot of people aren't because the government jobs tend to be you know cushy or people get guarantees for life and-
+But the rest of it is just total nonsense. I mean, most- have you ever worked for the government? I have, and most people in the government aren't necessarily the brightest people in the world. I mean, if they don't take government jobs, if they do, I'm not trying to put them down, but I'm saying that you know, people that that are bright usually don't work for the government. I mean, there are some very bright people working for the government. Don't get me wrong. I'm probably going to get my foot in my mouth by saying this, and there's certain and there's some very good people that work for the government. That's not the point. The point is that a lot of people aren't because the government jobs tend to be you know cushy or people get guarantees for life and-
 
 [01:29:11] Art Bell:  
 No, I was in- I was in the Air Force. I never saw so much waste in my whole life.

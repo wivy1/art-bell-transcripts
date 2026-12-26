@@ -2011,7 +2011,7 @@ Exactly. For the first time, you end up having to go to a loan shark.
 Yeah.
 
 [02:04:19] Benjamin Baruch:  
-And the consequence of that is, of course, disruptive on your life. When the United States begins to have to pay a real rate of interest to borrow all the money that that we need to borrow to roll over our debt, then we'll see the day of reckoning. You know, it's interesting, Art. I right before the September 11th events of 2001, there was a warning published in all of the Russian newspapers by a Dr. Tatyana Koryagina, who was a member of the macroeconomic research group of the Russian Ministry of Economic Development.
+And the consequence of that is, of course, disruptive on your life. When the United States begins to have to pay a real rate of interest to borrow all the money that we need to borrow to roll over our debt, then we'll see the day of reckoning. You know, it's interesting, Art. I right before the September 11th events of 2001, there was a warning published in all of the Russian newspapers by a Dr. Tatyana Koryagina, who was a member of the macroeconomic research group of the Russian Ministry of Economic Development.
 
 [02:05:00] Art Bell:  
 What was her specific warning?

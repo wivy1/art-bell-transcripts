@@ -358,7 +358,7 @@ Okay. Well, maybe that'll be it.
 I hope so.
 
 [00:32:10] Art Bell:  
-All right. Well, that's that's not a prediction. That's a piece of information. Of course, they could be wrong. I think that it relates to Egypt, but frankly, I'm guessing. He hasn't told me. Richard hasn't told me, so we'll find out. West of the Rockies, you're on. Whoops, would have been. East of the Rockies, you're on the air. Good morning. Going once.
+All right. Well, that's not a prediction. That's a piece of information. Of course, they could be wrong. I think that it relates to Egypt, but frankly, I'm guessing. He hasn't told me. Richard hasn't told me, so we'll find out. West of the Rockies, you're on. Whoops, would have been. East of the Rockies, you're on the air. Good morning. Going once.
 
 [00:32:32] Caller 6:  
 Yeah.

@@ -2204,7 +2204,7 @@ But but more than that, more than that, you can check it out for yourself, or an
 But really, really though, some scientists are in the exact same position with respect to ufology as you are with listening for the big one, you know, the signal. There's quite a bit of, or at least some conventional science that's beginning to say, look, these reports cumulatively deserve scientific study. And I'm sure you're aware of that report out of Europe. It was out of Europe some months ago or a year ago, and legitimate study. In other words, there are things that are simply inexplicable, and so science should devote a little of its attention to seeing if there might be something here.
 
 [02:28:58] Seth Shostak:  
-Well, in principle, there's nothing wrong with that. Actually, I mean, it would be you know pretty pigheaded to say you know let's let's just ignore it all. That's that's not the way science works either.
+Well, in principle, there's nothing wrong with that. Actually, I mean, it would be you know pretty pigheaded to say you know let's let's just ignore it all. That's not the way science works either.
 
 [02:29:08] Art Bell:  
 Well, it shouldn't be, but that's the argument people are always using against what you do. Shouldn't be doing it at all. What

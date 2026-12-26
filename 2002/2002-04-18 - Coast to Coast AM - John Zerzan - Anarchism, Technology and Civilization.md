@@ -1316,7 +1316,7 @@ You don't? They turn it off, right?
 Or they turn it off, exactly.
 
 [02:11:25] Art Bell:  
-So, you know, I just, I'm seeing some cracks in the armor here. You can't exactly manage to live the life that that you really ultimately want. So you're making some concessions.
+So, you know, I just, I'm seeing some cracks in the armor here. You can't exactly manage to live the life that you really ultimately want. So you're making some concessions.
 
 [02:11:40] John Zerzan:  
 Oh sure, yeah, definitely. Yeah, I have comforts. I have, yeah, I. What else? Living outside somewhere because there's no band society to apply to, you know, for membership. And if we, you go way out in the woods somewhere, the acid rain's going to fall on you there too. I mean, I think we have a responsibility to try to wrestle with these problems and contribute to changing things.

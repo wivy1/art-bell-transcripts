@@ -1561,7 +1561,7 @@ No, no, there isn't. And I'm sure that there is a lot more of these everywhere. 
 I can tell you, off Okinawa.
 
 [02:34:27] Caller 15:  
-Off Okinawa. That's right. And I think there's going to probably you know there's I know that they're around. I've spent a lot of time traveling out in the west and seen some mysteries myself. I'm sure that that this will stick. That's the key is will it stick? And I think that that with the internet and you having radio at the same time, people won't be able to push things away as they used to.
+Off Okinawa. That's right. And I think there's going to probably you know there's I know that they're around. I've spent a lot of time traveling out in the west and seen some mysteries myself. I'm sure that this will stick. That's the key is will it stick? And I think that that with the internet and you having radio at the same time, people won't be able to push things away as they used to.
 
 [02:34:54] Art Bell:  
 Well, with only yeah, with only radio, you know, if we were to come on the air and do a radio program and we were to describe this to people without having the backup of these photographs, it would be very easy to dismiss.

@@ -1238,7 +1238,7 @@ And they were shocked when North Korea comes up with uranium enrichment technolo
 There was a day when that would have shocked me. But I'm sorry, I'm way past that. You know, ever since the tests on pregnant women and the tests on the American public and radiation testing and all that was admitted to, it's hard to get shocked after all of that, right?
 
 [01:41:17] Michio Kaku:  
-And so this Atoms for Peace program, I tell you, you know, a lot of countries are not stupid. They know there is almost no difference between weapons technology and commercial technology, except the enrichment level, which of course affects the chemistry a bit. But it's basically the enrichment level that that you want. And the Iranians, believe it or not, are absolutely correct in stating that all they want is commercially available technology from Russia. And President Clinton was the first American president to admit that commercial technology, which is legally available, can be used to make atomic bombs.
+And so this Atoms for Peace program, I tell you, you know, a lot of countries are not stupid. They know there is almost no difference between weapons technology and commercial technology, except the enrichment level, which of course affects the chemistry a bit. But it's basically the enrichment level that you want. And the Iranians, believe it or not, are absolutely correct in stating that all they want is commercially available technology from Russia. And President Clinton was the first American president to admit that commercial technology, which is legally available, can be used to make atomic bombs.
 
 [01:41:55] Art Bell:  
 Sure.

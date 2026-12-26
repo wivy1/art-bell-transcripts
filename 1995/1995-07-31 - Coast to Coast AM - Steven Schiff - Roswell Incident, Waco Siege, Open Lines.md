@@ -1092,7 +1092,7 @@ Well, you know, the bottom line for the children was it couldn't have been much 
 Well, our government and our people in America are splitting. Will Wac- Will the Waco hearings? Will all the rest of this bring us any closer? Will we be any closer when it's over? Do you guess it's calling for a supposition? But
 
 [01:26:55] Steven Schiff:  
-I don't think the hearings will necessarily change anyone's view. I can tell you all of us doing these hearings are getting a great deal of mail and phone calls, and I think people's basically preconception about whatever it might be about Waco will stay the same. I think, though, that that the Congress has shown that if there is a subject of immense interest in the public and of legitimate concern, that we're going to make sure that everything possible comes out.
+I don't think the hearings will necessarily change anyone's view. I can tell you all of us doing these hearings are getting a great deal of mail and phone calls, and I think people's basically preconception about whatever it might be about Waco will stay the same. I think, though, that the Congress has shown that if there is a subject of immense interest in the public and of legitimate concern, that we're going to make sure that everything possible comes out.
 
 [01:27:23] Art Bell:  
 Congressman, we've got to hold it there. We're out of time, and you've got to go to bed. You've got a big day coming up.

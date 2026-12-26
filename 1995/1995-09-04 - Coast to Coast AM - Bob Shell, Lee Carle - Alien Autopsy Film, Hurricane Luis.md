@@ -299,7 +299,7 @@ Color existed, but color had to be sent out for processing. For reasons of secur
 That makes sense.
 
 [00:13:59] Bob Shell:  
-So that's one of the reasons that they didn't use color for this. The other reason being that that the color films of those days were quite slow, required a whole lot more light, and he was working under marginal conditions for a lot of this filming, and would not have been able to use the existing color films because they just weren't fast enough, not sensitive enough.
+So that's one of the reasons that they didn't use color for this. The other reason being that the color films of those days were quite slow, required a whole lot more light, and he was working under marginal conditions for a lot of this filming, and would not have been able to use the existing color films because they just weren't fast enough, not sensitive enough.
 
 [00:14:23] Art Bell:  
 Have you seen anything? They referred, of course, you know, to the clock on the wall and said, "Yes, it was of the right period." In the telephone with the curly cord, yes, it was of the right period. Have you yet seen anything in the film that shoots a hole in the possible validity of it? I'm waiting for that, an expert like yourself to say, "Aha, here it's fake."
