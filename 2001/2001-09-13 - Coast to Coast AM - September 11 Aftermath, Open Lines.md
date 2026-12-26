@@ -824,7 +824,13 @@ Let me just say this to you: If we were faced with the same decision today, and 
 Yeah. Well, your Quickening is coming around. I don't know. This was probably written into it somewhere.
 
 [00:57:26] Art Bell:  
-It's here now, sir. Thank you very much. It's here. Do you doubt that for a second? And as I've been sort of fretting about all night long since I began the program, an hour earlier tonight, I might add, I've got this foreboding feeling. Even I sort of believed for a while that, well, you know, maybe it is over. Maybe, as horrible as this is, we will retaliate. We'll get them, and it'll be over. It's not over. Every little fiber inside of me says it's not over, and I mean the present attack on us. I don't think it's over. They're extending the security at the White House because they're concerned. They're moving the vice president and president around because they're concerned. They have reason for concern. Northwest Airlines decided not to fly until now. They say tomorrow because they have concern. People have been arrested in New York and around the world. A man presenting a pilot's ID, that sort of thing, trying to get on an airplane just as they begin to barely fly again, and then LaGuardia and JFK close again. This is not over. First time callers, area code 775-727-1222. We don't allow last names on the air. Number two, turn your radio off all the way, if you would please.
+It's here now, sir. Thank you very much. It's here. Do you doubt that for a second? And as I've been sort of fretting about all night long since I began the program, an hour earlier tonight, I might add, I've got this foreboding feeling. Even I sort of believed for a while that, well, you know, maybe it is over. Maybe, as horrible as this is, we will retaliate. We'll get them, and it'll be over. It's not over. Every little fiber inside of me says it's not over, and I mean the present attack on us. I don't think it's over. They're extending the security at the White House because they're concerned. They're moving the vice president and president around because they're concerned. They have reason for concern. Northwest Airlines decided not to fly until now. They say tomorrow because they have concern. People have been arrested in New York and around the world. A man presenting a pilot's ID, that sort of thing, trying to get on an airplane just as they begin to barely fly again, and then LaGuardia and JFK close again. This is not over.
+
+[00:58:38] Unknown Speaker 1 (recording):  
+First time callers, area code 775-727-1222.
+
+[00:58:43] Art Bell:  
+We don't allow last names on the air. Number two, turn your radio off all the way, if you would please.
 
 [00:58:48] Caller 18 (Mr. Smith):  
 No problem there. Smith's good enough alias, so you never really know if it's legitimate or not. I suppose.
@@ -979,8 +985,17 @@ Yes, sir.
 [01:11:39] Caller 21 (Don):  
 I retired from the military in 1985, and a large focus of my last 4 years was toward this sort.
 
-[01:11:59] Art Bell:  
-Do the wild thing at 775-727-1295. I can't allow you to give your last name on the air. We don't allow them on the air. I'm sorry. So let's start again. Your first name is
+[01:11:59] Unknown Speaker 1 (recording):  
+Do the wild thing at 775-727-1295.
+
+[01:12:04] Art Bell:  
+I can't allow you to give your last name on the air. We don't allow them on the air.
+
+[01:12:07] Caller 21 (Don):  
+I'm sorry.
+
+[01:12:08] Art Bell:  
+So let's start again. Your first name is
 
 [01:12:11] Caller 21 (Don):  
 Don or Buck.
@@ -2080,10 +2095,34 @@ And I don't know. While back, you had a fellow on that has developed hydrogen po
 Well, there are a number of people that have developed hydrogen power.
 
 [02:39:48] Caller 44:  
-Right. No, I understand, but I know that he has been talking with oil companies and the government, and they better start listening to him. That's all I have.
+Right. No, I understand, but I know that he has been talking with oil companies and the government,
+
+[02:39:53] Art Bell:  
+Mm-hmm.
+
+[02:39:54] Caller 44:  
+And they better start listening to him. That's all I have.
 
 [02:39:55] Art Bell:  
-Well, it's already well underway in Canada, ma'am. Thank you. I know. All right, thanks. Thank you very much, and take care. Wildcard line, you're on the air. First time caller is area code 775-727-1222. East of the Rockies, you're on the air. Hello.
+Well, it's already well underway in Canada, ma'am. Thank- thank you.
+
+[02:39:58] Caller 44:  
+I know.
+
+[02:39:58] Art Bell:  
+Thank you.
+
+[02:39:58] Caller 44:  
+All right, thanks.
+
+[02:39:59] Art Bell:  
+Thank you very much, and take care. Wildcard line, you're on the air.
+
+[02:40:02] Unknown Speaker 1 (recording):  
+First time callers, area code 775-727-1222.
+
+[02:40:09] Art Bell:  
+East of the Rockies, you're on the air. Hello.
 
 [02:40:11] Caller 45 (Steve):  
 Oh yeah, this is Steve from Smyrna, Tennessee.

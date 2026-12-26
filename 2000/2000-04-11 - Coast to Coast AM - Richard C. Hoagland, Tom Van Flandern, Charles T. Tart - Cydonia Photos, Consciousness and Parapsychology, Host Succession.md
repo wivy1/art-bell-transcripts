@@ -1985,10 +1985,31 @@ There's not much I can add to that, Art. You've summed up the reality very well.
 No. Okay, then we'll go to the phones. First time caller line. You are on the air with Doctor Tart. Hi. Hello.
 
 [03:15:21] Caller 1 (Barbara):  
-Who are you talking to me? Well, God bless you. Do the wild thing at 775-727-1295.
+Who? Are you talking to me?
+
+[03:15:23] Art Bell:  
+Well,
+
+[03:15:23] Caller 1 (Barbara):  
+Oh, God bless you.
+
+[03:15:24] Unknown Speaker 4 (recording):  
+Do the wild thing at 775-727-1295.
 
 [03:15:29] Art Bell:  
-Hold it. Hold it. You just committed a sin on the program. You're not allowed to use your last name, so I had to take that out. So let's begin again. Your name is Barbara.
+No, hold it. Hold it. You just committed a sin on the program. You're not allowed to use your last name,
+
+[03:15:35] Caller 1 (Barbara):  
+I...
+
+[03:15:36] Art Bell:  
+So I had to take that out. So let's
+
+[03:15:37] Caller 1 (Barbara):  
+Okay.
+
+[03:15:38] Art Bell:  
+Let's begin again. Your name is Barbara.
 
 [03:15:39] Caller 1 (Barbara):  
 Yes, it is. But you can call me Nada.

@@ -2804,7 +2804,19 @@ Right?
 And I was just wondering, did he mention anything about that? And if any time travelers are out there and are going to call in, I'd like them to address that issue too.
 
 [02:45:57] Art Bell:  
-All right, he mentioned people dressed in white garb. Repeatedly mentioned people dressed in white garb, white flowing garb, is what I recall. On my do the wild thing. It's 702-727-1295. Sorry, wild card line. You're on the air. Hi. No, time traveler line.
+All right, he mentioned people dressed in white garb. Repeatedly mentioned people dressed in white garb, white flowing garb, is what I recall. On my-
+
+[02:46:12] Unknown Speaker 1 (recording):  
+Do the wild thing. It's 702-727-1295.
+
+[02:46:18] Art Bell:  
+Sorry, wild card line. You're on the air. Hi.
+
+[02:46:21] Caller 28 (Chris):  
+Hi, Art.
+
+[02:46:22] Art Bell:  
+No, time traveler line.
 
 [02:46:24] Caller 28 (Chris):  
 Yeah, Art. My name's Chris. I'm from Wichita, Kansas.

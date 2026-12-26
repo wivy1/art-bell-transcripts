@@ -1407,22 +1407,52 @@ Okay, I got that, and I did get the phone number. And I wanted to ask you one qu
 Well, there is something you can do about that. Actually, all the information we've run across with Red Cross and the other agencies like EPA, if you store tap water, which you assume it's been treated and chlorinated,
 
 [02:15:59] Caller 2 (Jessica):  
-No, this is when you store your bottled water.
+No, this is from the store.
 
-[02:16:03] Holly Deyo:  
-Uh huh. You'll have to look at the expiration date because it doesn't last.
+[02:16:02] Holly Deyo:  
+Your bottled water?
+
+[02:16:03] Caller 2 (Jessica):  
+Uh huh.
+
+[02:16:04] Holly Deyo:  
+You'll have to look at the expiration date because-
+
+[02:16:07] Caller 2 (Jessica):  
+It doesn't have one.
+
+[02:16:07] Holly Deyo:  
+It's all different.
 
 [02:16:09] Art Bell:  
-It do the wild thing at 775-727-1295.
+It-
 
-[02:16:15] Holly Deyo:  
-No problem with purchasing bottled water. If you buy, particularly distilled water, those are in biodegradable jugs, and those jugs will not last themselves beyond six months, okay. Water that, and that's already sterile. That's good water. Yeah, this is distilled. The minerals.
+[02:16:10] Unknown Speaker 1 (recording):  
+Do the wild thing at 775-727-1295.
+
+[02:16:15] Caller 2 (Jessica):  
+No.
+
+[02:16:16] Holly Deyo:  
+Problem with purchasing bottled water. If you buy, particularly distilled water, those are in biodegradable jugs, and those jugs will not last themselves beyond six months.
+
+[02:16:31] Caller 2 (Jessica):  
+Okay.
+
+[02:16:33] Holly Deyo:  
+Water that- and that's already sterile. That's good water.
+
+[02:16:35] Caller 2 (Jessica):  
+Yeah, this is distilled.
+
+[02:16:35] Holly Deyo:  
+But you don't have the minerals-
 
 [02:16:37] Caller 2 (Jessica):  
-This is distilled
+Yeah. This is distilled.
 
 [02:16:38] Holly Deyo:  
-Water that your body needs.
+In distilled water that your body needs.
 
 [02:16:40] Caller 2 (Jessica):  
 So at least it's not three months. It is six months, right?
@@ -2027,7 +2057,7 @@ No, but I'm going to keep my eye on any of the big CEOs of the major corporation
 [02:51:04] Art Bell:  
 That might be. First time caller line, you're on the air with Stan and Holly in Oz.
 
-[02:51:10] Art Bell (recording):  
+[02:51:10] Unknown Speaker 1 (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [02:51:16] Caller 11 (Ernie):  
