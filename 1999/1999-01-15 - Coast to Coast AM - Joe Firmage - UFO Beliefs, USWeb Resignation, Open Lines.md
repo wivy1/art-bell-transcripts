@@ -420,6 +420,12 @@ First-time callers, area 702-727-1222.
 Hold on-
 
 [00:52:14] Joe Firmage:  
+It-
+
+[00:52:14] Art Bell:  
+We-
+
+[00:52:14] Joe Firmage:  
 Yeah, go ahead.
 
 [00:52:15] Art Bell:  

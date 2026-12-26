@@ -1077,8 +1077,8 @@ Well, all right. Fine.
 [01:26:58] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505 or log on artbell.com. Hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[01:28:29] Ross Mitchell (recording):  
-East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[01:28:52] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:29:28] Art Bell:  
 It is indeed. Good morning, everybody. Peter von Puttkamer is here. He's a monster hunter, really. He does it with a camera. He gets together with people who hunt these things, like the Jersey Devil and so much more. If you'll just stay right where you are.

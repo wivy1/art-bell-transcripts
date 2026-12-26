@@ -134,19 +134,55 @@ I mean, you know, raises that's a very good question. You know, the former CIA d
 Well, is that the allegation that there was over on the other side of the pond? There was bribery going on. That's the allegation.
 
 [00:21:48] David Ruppe:  
-That's what justify former CIA records that that you know through our intelligence intercepts we had uncovered. Wow. Yeah. Wow. But that's old news. I mean, what's interesting about this is commercial application. The purpose of the NSA, what it does, and this is the you know this is our biggest spy agency, and this is the one that runs Echelon, basically from the U.S.
+That's what-
+
+[00:21:50] Art Bell:  
+Justify-
+
+[00:21:51] David Ruppe:  
+The former CIA director said that, you know, through our intelligence intercepts we had uncovered-
+
+[00:21:59] Art Bell:  
+Wow.
+
+[00:22:00] David Ruppe:  
+Yeah.
+
+[00:22:01] Art Bell:  
+Wow.
+
+[00:22:01] David Ruppe:  
+But that's old news. I mean, what's interesting about this is-
+
+[00:22:06] Art Bell:  
+Commercial application?
+
+[00:22:06] David Ruppe:  
+The purpose of the NSA, what it does, and this is the, you know, this is our biggest spy agency, and this is the one that runs Echelon, basically-
+
+[00:22:16] Art Bell:  
+Well then, David-
+
+[00:22:16] David Ruppe:  
+At least from the U.S.
 
 [00:22:17] Art Bell:  
 David, then is it fair to say that big business is national security?
 
 [00:22:22] David Ruppe:  
-Well, that's the question you have to ask the government. But I'm going to speak to that. I'm going to speak to that
+Well, that's the question you have to ask the government. But I'm going to speak to that. I'm going to speak to that because-
 
 [00:22:29] Art Bell:  
-Because all right, we don't have to be after the bottom of the hour. We have a break coming up. That's a good, very good question. Is big business national security? All right, hold on, David. David Ruppe from `ABCNews.com` is my guest. He's written on the subject of Echelon. I assume you can go to `abcnews.com`, search under the name David Ruppe. Are you P B? I believe it is. See if that's right. R-U-P-B-E? That's R-U-P-B-E. We're talking about Echelon. And believe me, Echelon's listening to you and me,
+All right, it'll have to be after the bottom of the hour. We have a break coming up.
 
-[00:28:45] Ross Mitchell:  
-East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call us on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[00:22:33] David Ruppe:  
+Oh.
+
+[00:22:33] Art Bell:  
+That's a good, very good question. Is big business national security? All right, hold on, David. David Ruppe from `ABCNews.com` is my guest. He's written on the subject of Echelon. I assume you can go to `abcnews.com`, search under the name David Ruppe. R-U-P-B, I believe it is. See if that's right. R-U-P-B-E? That's R-U-P-P-E. We're talking about Echelon. And believe me, Echelon's listening to you and me. All of us.
+
+[00:28:41] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:29:18] Art Bell:  
 You know, if you go outside at night, like now, but all within an hour of sunset, about an hour before sunrise, you will see all of these little tiny dots, these lesser magnitude stars, crisscrossing the sky. You can't miss them. They're everywhere. You just stare up there long enough, and you'll see them. Little teeny weeny dots of light. They're all satellites, and 120 of those satellites are listening to everything we do. 120 satellites. Do you know how much one satellite costs? One really good spy satellite. They cost a lot of money. In the B for billions, sometimes hundreds of millions, if not billions, and there's 120 of them up there, and they're listening, they're digesting, and they're spewing forth. It's called Echelon, or maybe by now, as David points out, something else. But it doesn't matter what it's called, does it?
@@ -966,8 +1002,8 @@ The operator of a local website and the student newspaper from the University of
 [01:58:11] Jim Chenevey:  
 What's the most thrilling film you've ever seen? Psycho, Alfred Hitchcock's 1960 horror classic, topped the list as compiled by the American Film Institute. Jaws was second, followed by The Exorcist, North by Northwest and Silence of the Lambs rounding out the top five. Jim Chenevey, CBS News.
 
-[02:00:31] Ross Mitchell (recording):  
-Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295, and to call us on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[02:00:28] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:01:05] Art Bell:  
 Good morning, Grant Jeffrey is here, one of the world's leading authorities on the Bible Code, along with Mike Heiser, who wrote a book called The Bible Code Myth. And we will continue with these gentlemen in a moment. Stay right where you are.
@@ -1214,8 +1250,8 @@ Well, we did look for some of them. We didn't find those. We you know we did do 
 [02:22:41] Art Bell:  
 All right, gentlemen, listen. We're at the bottom of the hour here. We'll pick up when we get back. Mike Heiser and Grant Jeffrey are my guests, and we're talking about the Bible Code.
 
-[02:28:28] Ross Mitchell:  
-East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+[02:28:23] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:28:55] Art Bell:  
 I'd say it's pretty non-trivial debate, wouldn't you? Grant Jeffrey, one of the world's leading authorities on the Bible Code, and Mike Heiser, author of The Bible Code Myth, are on tap right now. We'll go to open lines at the top of the hour. It was a two-hour set debate, so that's coming up. Stay right where you are.
@@ -2055,8 +2091,8 @@ In the several studies that have been done previously, nobody was able to show t
 [03:56:18] Frank Settipani:  
 Two other studies confirm suspicions that most people complaining of Lyme disease symptoms don't have the disease at all. The CBS Market Watch S&P futures are unchanged. This is CBS News.
 
-[03:59:58] Ross Mitchell:  
-1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[04:00:25] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [04:00:59] Art Bell:  
 Certainly is. Well, thank you. That song I'm in love with was Gerry Rafferty, and I found that out during the break. It's great to be here, and if you'll stay right where you are, we've got another hour of open lines directly ahead. Devil woman and all.
@@ -2472,8 +2508,8 @@ Can you tell a little bit about your motorhome on the air?
 [04:21:09] Art Bell:  
 Well, it's really hard to tell about. I'll do what I can. It's 37 feet long. It's a diesel motorhome, a diesel pusher, and as I said, it's 37 feet long. And I've got some pictures of it on the website, and it's about to get some use instead of sitting out there just sort of gathering a moss. It's about to get some use. The best way I think I could describe it is have Keith put a little, maybe Keith could put it up there because I actually put the photographs up a long time ago and I think a lot of you probably will never have seen them, so let me see if I can do that. Keith, could you possibly put a what's new pointer to it, so everybody could find it? Why not? Let's do it. I took those photos a long time ago. I could take a fresh set of photos, I suppose, and I'll get those up. But I think the ones that I put up earlier some months ago would do, Keith, if you would be so kind as to put a what's new pointer on the website to my motorhome pictures, and it's been kind of sitting out there, and every now and then I go out and I start it up and I roll it forward and then I roll it in reverse. That's about the most I get to do with it because of the pressure of the time, of course, to do this program. And so I am going to take a few days, and we are going to escape in the motor home, while we have somebody sit here and babysit the house, which is what we've got to do because of who we are. But I'll see if I can get Keith to get those photographs up for me. Keith, if you would please. I'm Art Bell, and this is Coast to Coast AM.
 
-[04:28:40] Ross Mitchell:  
-East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[04:28:37] Ross Mitchell (recording):  
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [04:29:12] Art Bell:  
 Ah, it is indeed. I've got to have the best webmaster in the world, Keith Rowland. During the last break, the photos went up. So if you go to my site right now, under What's New, you'll see caller asks for pictures of RV, and there are two pages of pictures of my RV. The only things that you don't see there, really, are the ham rig. Yes, I've got a ham rig in there, and I can go on all the HF bands. In addition to that, two meters and 440. I've got a CB radio in there, so I can talk to truckers. And there's a really cool instrument that, and really is cool too, that will tell me to turn right or turn left, and it scrolls. It's GPS with a scrolling map, and it shows you as a vehicle going along the road, you know, and it shows all the little intersections and everything. So you don't see some of the electronics that are in there, but I've done an awful lot to it. So there's about how many are there? Let's see, one, two, three, four. There's going to be about a total of eight photographs of it up on the website right now. So if you want to know what my getaway mobile is, that's it. And what we'll probably do is take a series of short trips. At any rate, should you see me on the highway or out and about, you'll know. Caller asks. It goes up during a break. Not bad, good Keith. Because we had such a response from listeners about the shadow people, it made sense to do a cover story on them in the After Dark newsletter. Stories, drawings, and speculation about where these creatures come from. Also, just as shadow people appear, real people disappear. Are they connected? Find out in the June issue of After Dark for only $39.95. You'll receive this colorful June issue along with a year long subscription. Subscribe today by calling 1-888-727-5505. You'll get two free issues. That's fourteen for the price of twelve. Or log on to the secure server on `artbell.com`. Just hit library and choose After Dark from the menu, or call toll free 1-888-727-5505. That's 1-888-727-5505. Don't miss another fabulous edition of the After Dark newsletter.

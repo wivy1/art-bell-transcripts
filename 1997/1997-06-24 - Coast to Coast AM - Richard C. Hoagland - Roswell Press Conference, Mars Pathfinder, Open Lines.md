@@ -3195,7 +3195,7 @@ For the show.
 I should do that, so we could broadcast the whole thing right here. Wouldn't that be cool? Still, you've got to get the video. You've got to see the expression on this colonel's face as he's forced to talk about time compression. Time compression. You know, people, they forget dates. A decade here, a decade there. They just, you know, it all gets muddled over together, spun together. I think that's a phrase he used. I'm Art Bell from the High Desert. This is CBC.
 
 [03:11:57] Ross Mitchell (recording):  
-702-727-1295, 702-727-1295. 702-727-1222, 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [03:12:25] Art Bell:  
 I always was a Doobie fan. Morning, everybody. From the high desert, this is Coast to Coast AM, pretty much discussing the news conference, if you want to call it that, yesterday by the Air Force. Was that really a news conference? Or was it a farce? The thing I've got to wonder about is whether the American people actually will buy it or not. All right, back to the phones we go. West of the Rockies, you're on the air. Hi.

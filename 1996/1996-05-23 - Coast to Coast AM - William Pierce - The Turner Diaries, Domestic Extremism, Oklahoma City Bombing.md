@@ -137,8 +137,8 @@ Well, that's true to a certain extent. You know, it's an interesting thing when 
 [00:17:19] Art Bell:  
 Doctor, he is a tough interviewer. We're at the bottom of the hour, and this is-we'll pick up at exactly this point when we come back. Stand by. My guest is the author of the Turner Diaries, Doctor William Pierce. This is the American CBC Radio Network.
 
-[00:18:10] Ross Mitchell:  
-Seven one two nine five. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+[00:18:06] Ross Mitchell (recording):  
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:18:29] Art Bell:  
 My guest is Dr. William Pierce, author of the Turner Diaries, and he'll be back in just a moment. Fascinating. All right, back now to Dr. Pierce in West Virginia. Where are you are you in West Virginia, anyway?
@@ -547,13 +547,10 @@ And you think it's not going to be very long, correct?
 I don't want to try to predict with any degree of precision how long, but I would say within a decade we will see a significant escalation.
 
 [00:57:14] Art Bell:  
-All right, we'll we'll Pause at that that note. We'll be right back to you, Doctor.
+All right, we'll pause at that note. We'll be right back to you, Doctor. This is CBC.
 
-[00:57:20] Ross Mitchell:  
-This is CBC.
-
-[00:57:56] Ross Mitchell:  
-702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+[00:57:53] Ross Mitchell (recording):  
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:58:17] Art Bell:  
 Once again, here I am. My guest is Dr. William Pierce, author of the very controversial Turner Diaries, coming back now in print once again. Back now to Dr. William Pierce. He was a physics professor, very interesting, a physics professor, and then I guess retired and became an author. And many people say his book forwards the idea of hatred, in fact, culminating in a race war. It is a fictional work about a race war with a message, and we discussed that. And I think it's an important important aspect that you really did want the message out, Doctor. Now, I think, arguably, whether it's racial hatreds or it's hatred of the government, it is certainly these days increasing, and it's headed toward something now. One side preaches we must end this stupid, wasteful hatred between people because of races and differences that we have. The other side, and I think it fairly is your side, sees that as increasing or even wants it to increase. One way or the other, we want to have some resolution. We'll have some final resolution in our society-a race war or some way to cure this hate. Which way is it going?

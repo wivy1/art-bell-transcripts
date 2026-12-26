@@ -1874,7 +1874,7 @@ Well, you know that's a distinct possibility. The way I kind of look at a lot of
 First time callers area 702-727-1222.
 
 [02:27:37] Tricia McGill:  
-Can I hope you bleeped that? Didn't you?
+Can- I hope you bleeped that, didn't you?
 
 [02:27:39] Art Bell:  
 Yeah.

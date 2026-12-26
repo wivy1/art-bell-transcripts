@@ -1042,8 +1042,8 @@ Yes.
 [01:49:29] Art Bell:  
 So hang tight. Dr. Leir and Whitley Strieber are my guests coming up, and we're going to be discussing implants. You don't believe, huh? Suggest you stick around and listen. This is Coast to Coast AM.
 
-[01:50:14] Ross Mitchell (recording):  
-1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
+[01:50:31] Ross Mitchell (recording):  
+To talk with Art Bell from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now here again is Art Bell.
 
 [01:50:45] Art Bell:  
 My guest is Whitley Strieber, and boy, have we got a deal for you tonight. Whitley has a tape. He's got a videotape. The tape is called Pure Balance, this is something that I would consider a piece of dynamite. This tape teaches the meditation technique that Whitley used to improve or even bring on a close encounter. That's why I say it's piece of dynamite. Really, he says it can help you get into contact or get out of it. It can make the experiences you have work for you in some rather incredible ways. Whitley, very quickly, what this is a kind of a piece of dynamite. I mean, in a way, I look at it that way because here's a tape that actually, if they wanted, and I think people should be damn careful what they wish for. Right, could bring on contact.

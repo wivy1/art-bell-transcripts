@@ -1033,13 +1033,16 @@ Well, I know what it means to me.
 [01:33:35] Howard Bloom:  
 What do you think it means to them? Okay, I'll give you. I'll tell you. To them, unjust and tyrannical means
 
+[01:34:50] Unknown Speaker 1 (recording):  
+Talk Radio 710 KCMO.
+
 [01:35:51] Ross Mitchell (recording):  
-First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:36:21] Art Bell:  
 Howard Bloom is my guest. Good morning, I'm Art Bell, and this is Coast to Coast AM. He'll be right back. We've got a hot one going.
 
-[01:36:31] Unknown Speaker 2 (recording):  
+[01:36:31] Unknown Speaker 1 (recording):  
 KCMO.
 
 [01:36:31] Art Bell:  
@@ -1282,19 +1285,28 @@ No, and it is. You're right. It's the sigh in your voice is a very accurate eval
 Where is the evolution in this process? If we have not evolved?
 
 [01:57:44] Howard Bloom:  
-Well, the evolution in this process comes from the fact, and this is an unfortunate fact, that our legacy, our heritage, our biological heritage, is one of wars. That 3.5 billion years ago, our initial ancestors, bacteria, lived in colonies of trillions, much more organized colonies socially than we are. Yes. Much larger colonies. But what did those colonies do? Those colonies made war with each other.
+Well, the evolution in this process comes from the fact, and this is an unfortunate fact, that our legacy, our heritage, our biological heritage, is one of wars. That 3.5 billion years ago, our initial ancestors, bacteria, lived in colonies of trillions, much more organized colonies socially than we are.
+
+[01:58:03] Art Bell:  
+Yes.
+
+[01:58:04] Howard Bloom:  
+Much larger colonies. But what did those colonies do? Those colonies made war with each other.
 
 [01:58:07] Art Bell:  
-They absolutely did. Hold on, hold on, Howard. We're at the bottom of this hour. He's absolutely right. I mean, we are doing, and I am too. We are doing right what we've always done in all the world's histories, from the tribes to the cities, to the nation states, to the approaching the one worldness or whatever it is that's coming. It's still Howard
+They absolutely did. Hold on, hold on, Howard. We're at the bottom of this hour. He's absolutely right. I mean, we are doing, and I am too. We are doing right what we've always done in all the world's histories, from the tribes to the cities, to the nation states, to the approaching the one worldness or whatever it is that's coming. It's still the same. It hasn't changed. Same reasons, too.
 
-[02:00:08] Ross Mitchell (recording):  
-First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+[02:00:03] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial one-
+
+[02:00:11] Ross Mitchell (recording):  
+-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:00:38] Art Bell:  
-Seventy virgins. I can't get over that. That really does paint a very different picture. See, not much has changed at all. We're still the same. Swords, crusades, right? Crusades.
+Seventy virgins. I can't get over that. That really does paint a very different picture. Seventy. You see, not much, not much has changed at all. We're still the same. Swords, crusades, right? Crusades.
 
 [02:01:33] Unknown Speaker 1 (recording):  
-Radio 710 KCMO.
+Talk Radio 710 KCMO.
 
 [02:01:35] Dane Spotts (recording):  
 You've heard Art Bell talk about technical remote viewing and how the military kept it a secret for 17 years. I'm Dane Spotts, CEO of PSI TECH, the company that ushered this classified technology out of military intel. PSI TECH is looking for qualified people to become skilled remote viewers. Call me at 1-800-600-4001 and I'll send you a free video that shows you how. And for the first 500 callers, I'll enclose a special report on the next terrorist attack. Listen, a skilled remote viewer really can foretell future events, discover medical cures, missing people, new inventions, business trends, lost treasures, even win at the racetrack. Call 1-800-600-4001 for your free video and special report on the next terrorist attack for just the cost of shipping. The number is 800-600-4001, or online at `remoteviewing.com`.
@@ -1829,7 +1841,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [02:48:15] Art Bell:  
 Howard Bloom, who has suggested to me a topic for Friday, or at least what he said to me suggested it. I think it's going to be perfect. Think outside the box. How are we going to win the war? There's a million ideas out there, and we'll hear most of them, or a good sample of them, on Friday night, Saturday morning. It's coming. Howard Bloom, we'll be right back. Don't move. My friends, we're well into the new year, and by now, I'm sure some of you have given up on that most famous resolution of them all, to lose that unwanted fat, you've heard me offer you the challenge of losing 10 pounds in one month. Well, you can with Ultimate Slim, a revolutionary diet formula that's having great success for people like you from as far away as Guam to New York City and beyond. Ultimate Slim is the only diet product I recommend because it not only melts fat into energy, but it also does something most formulas just overlook. It helps relieve bloating. You've heard my pearls of wisdom on this topic before. Regardless of how much you starve yourself, if you're bloated, and I know it's frustrating, you'll not lose those excess pounds. This is why Ultimate Slim is unique. It allows you to release the excess water buildup that causes bloating and simultaneously turns fat into energy, which will trim those inches off your waistline. Ultimate Slim is not a pretender. This is a product that really works. Take it from me. When you order two bottles of Ultimate Slim, you'll get two more bottles absolutely free and incredible 50 percent off. And it's guaranteed to work or your money back. Call now. 1-800-557-4627. That's 1-800-557-4627. Once more, 1-800-557-4627.
 
-[02:50:59] Unknown Speaker 2 (recording):  
+[02:50:59] Unknown Speaker 1 (recording):  
 KCMO.
 
 [02:51:05] Art Bell:  

@@ -385,13 +385,22 @@ Yeah, that's right. But I think that
 You sound just like him.
 
 [00:37:26] Whitley Strieber:  
-Well, yeah, I think that that you do get a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has made an evolutionary leap so great that it is extraterrestrial and hyperphysical and this earth is simply a staging point
+Well, yeah, I think that that you do get a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where where the mind of man has made an evolutionary leap so great that it is extratemporal and hyperphysical and this earth is simply a staging point
+
+[00:38:17] Art Bell:  
+All right.
 
 [00:38:17] Whitley Strieber:  
-For a.
+For a-
 
 [00:38:18] Art Bell:  
-We're going to hold it right there. We're at a break. We'll be right back. Whitley Strieber is my guest.
+We're going to have to hold it right there. We're at a break.
+
+[00:38:20] Whitley Strieber:  
+Okay.
+
+[00:38:20] Art Bell:  
+We'll be right back. Whitley Strieber is my guest.
 
 [00:38:29] Ross Mitchell (recording):  
 Seven one two two two, or the wild card line at 702-727-1295. This is the CBC Radio Network.

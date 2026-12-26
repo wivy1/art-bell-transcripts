@@ -918,10 +918,10 @@ All right, what, what - I'm sorry, we're very short on time, about 20 seconds. W
 The light people basically are extraterrestrials, if you will, who actually came to the Earth, who actually created the karmic cycle. What they did was they inhabited the physical body of man before there was Homo sapiens, and actually did a lot of nasty things which caused them to be trapped in the physical body, namely their energy, and that's why we have a karmic cycle. Well, that's credible. Alpha Centauri, among others is considered to be one of the sources.
 
 [01:14:58] Art Bell:  
-All right, that's it. We're out of time for this hour. We'll be back with Dr. Bruce Goldberg. Boy, I'm glad I'm I've asked. We'll come back and talk more about the light people in a moment. This is CBC. Five
+All right, that's it. We're out of time for this hour. We'll be back with Dr. Bruce Goldberg. Boy, I'm glad I'm I've asked. We'll come back and talk more about the light people in a moment. This is CBC.
 
 [01:15:19] Ross Mitchell (recording):  
-Five 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+Five five, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:15:35] Art Bell:  
 Indeed, it is Sunday night. Dreamland underway. East of the Rockies, east of Rockies only. It's 1-800-825-5033, 1-800-825-5033.
