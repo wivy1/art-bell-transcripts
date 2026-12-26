@@ -3148,10 +3148,16 @@ No, it would. I actually am a night person. You know, I mean, I just always have
 Well, you sound very much like a potential to me.
 
 [02:33:24] Caller 28:  
-Well, I don't think I'd ever really do it though. I mean, if it were promised or something that I could live forever, you know, maybe I would. But I don't think it's real. You know, I mean, you don't
+Well, I don't think I'd ever really do it though. I mean, if it were promised or something that I could live forever, you know, maybe I would. But
+
+[02:33:34] Art Bell:  
+Mm-hmm.
+
+[02:33:34] Caller 28:  
+I don't think it's real. You know, I mean, I think...
 
 [02:33:38] Art Bell:  
-You don't think so?
+You don't, you don't think so?
 
 [02:33:39] Caller 28:  
 No, I believe that you know that count back you know hundreds of years ago that he did do terrible things to people and that's how he you know

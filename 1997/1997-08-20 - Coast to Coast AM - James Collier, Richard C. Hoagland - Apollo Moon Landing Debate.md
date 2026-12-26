@@ -2442,10 +2442,16 @@ Yeah.
 Well, Apollo Nine was the test of the lunar module in Earth orbit.
 
 [02:50:39] James Collier:  
-I know, but they never flew it in a gravity sense. It didn't fly in gravity anywhere on the moon or here. And Richard, how did it move horizontal to the moon's surface? I've asked Grumman to show me any paperwork showing what type of jet propulsion moved it sideways, and they don't
+I know, but they never flew it in a gravity sense. It didn't fly in gravity anywhere on the moon or here. And Richard, how did it move horizontal to the moon's surface? I've asked Grumman to show me any paperwork showing what type of jet propulsion moved it sidewards, and they don't have it.
 
 [02:51:00] Richard C. Hoagland:  
-You don't have it. Look. It's like vector helicopter flight. If you tilt the thrust vector slightly forward or backward, the object will float forward or backward.
+All they did was-
+
+[02:51:00] James Collier:  
+And you don't have it.
+
+[02:51:01] Richard C. Hoagland:  
+Look, look. It's like vector helicopter flight. If you tilt the thrust vector slightly forward or backward, the object will float forward or backward because the-
 
 [02:51:11] James Collier:  
 No, it will not. It will not. It had a gimbaled engine on the bottom, and if it tilted at all, it would have thrown that thing off balance and tipped it over. It was not a helicopter. It was a hunk of junk.

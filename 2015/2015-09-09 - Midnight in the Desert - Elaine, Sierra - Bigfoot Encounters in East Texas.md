@@ -437,43 +437,48 @@ And I had a law enforcement officer live across the pasture. I tried to tell him
 All right, I'm going to play a little bit of audio. But when the audio that I'm going to play, I'll let you date it after we hear it. Here, here it comes, and I had to cut it short because there was an expletive that her son said at some point.
 
 [00:38:20] Elaine (recording):  
-Sierra, something's out here.
+Oh, Sierra, something's out here.
 
-[00:38:21] Unknown Speaker 1 (recording):  
-I know. Oh God, get the camera. I got it. John,
+[00:38:23] Unknown Speaker 1 (recording):  
+I know. Oh God, get the camera.
 
-[00:38:31] Unknown Speaker 2 (recording):  
-There's
+[00:38:28] Elaine (recording):  
+I got it.
 
-[00:38:32] Unknown Speaker 1 (recording):  
-Something.
+[00:38:30] Unknown Speaker 1 (recording):  
+John, there's something...
 
-[00:38:32] Unknown Speaker 2 (recording):  
-Someone's alive. There's
-
-[00:38:33] Unknown Speaker 3 (recording):  
-Something
+[00:38:32] Elaine (recording):  
+Turn out the light.
 
 [00:38:33] Unknown Speaker 1 (recording):  
-Out here. Oh God, listen.
+There's something out here. Oh God, listen.
 
-[00:38:37] Unknown Speaker 4 (recording):  
-It's a Bigfoot out in my front yard. Ah. Oh my God. Oh, oh my God,
+It's a Bigfoot out in my front yard. Ah. Oh my God. Oh, oh my God, it's scary. I gotta get the million candlepower light...
 
-[00:38:53] Unknown Speaker 1 (recording):  
-It's scary. I got the green
-
-[00:38:59] Art Bell:  
-All right, so I cut some of that out is what I did. Okay, Elaine,
+[00:39:11] Art Bell:  
+All right, so I cut some of that out is what I did. Okay, Elaine, you-
 
 [00:39:17] Elaine:  
-Bloodhound, you know, and he does that.
+I have a bloodhound, you know, and he does that.
 
 [00:39:19] Art Bell:  
 I beg pardon?
 
 [00:39:21] Elaine:  
-I have a bloodhound, and he makes that woo woo woo, you know. Right. Right. But that screaming was him when he saw me with the camera outside.
+I have a bloodhound,
+
+[00:39:23] Art Bell:  
+Uh-huh.
+
+[00:39:23] Elaine:  
+And he makes that woo woo woo, you know.
+
+[00:39:25] Art Bell:  
+Right. Right.
+
+[00:39:27] Elaine:  
+But that screaming was him when he saw me with the camera outside.
 
 [00:39:31] Art Bell:  
 Yeah, that's what they do. That they scream. They definitely scream, and I know people are going to want me to play that again. I did. I just hit the button on that that one part, but that that scary stuff. It really is scary stuff. And how often are you visited?
@@ -614,10 +619,13 @@ Would you say you've ever been in fear of your life?
 At times, I was scared so, and just like around Halloween, it picks up just like you wouldn't believe. So there's really some stuff out there.
 
 [00:48:36] Art Bell:  
-All right. Well, I'd like to get other recordings from you. We've got to take a break here, Sierra. You can go ahead and put your mom back on, and we'll continue in a moment. That's Sierra. Oh,
+All right. Well, I'd like to get other recordings from you. We've got to take a break here, Sierra.
 
-[00:48:54] Unknown Speaker 5:  
-The night
+[00:48:41] Sierra:  
+Okay.
+
+[00:48:42] Art Bell:  
+You can go ahead and put your mom back on, and we'll continue in a moment. That's Sierra.
 
 [00:50:07] Ross Mitchell (recording):  
 Midnight in the Desert is a wild trip across the day's divisor. Get your ticket to ride by calling 1-952-CALL-ART. That's 1-952-225-5278.
@@ -767,16 +775,22 @@ Once again to Elaine. But just before I do that, I want to again say, listen to 
 
 Now, with respect to calling us, here's the easy way to do it. The public number, as Asia said, area code 952-225-5278. The Skype way to do it is as follows. If you've got a smartphone, doesn't matter what kind, download Skype. It's free and easy. When you get it downloaded, don't go to where you dial. You know it's got a keypad on there. Don't go there. Go to where you add a contact. It's like a little plus sign that you hit. Add contact and add us. If you're in North America, that's America and Canada, we would be MITD fifty one MITD five one. If you're outside North America, put in MITD five five. That's MITD five five, and then we'll appear in your contact list. And to call us, all you've got to do is go to your contact list and click on it, and it will call us, and it's free, no matter where in the world you are. 
 
-Okay, once again, Elaine's back, and that's what I think, Elaine. People, of course, you know, when they hear somebody like you and your son tell a story like this, Elaine, they want to rip it apart. You know, that's just the way it's the way people are. However, I personally believe your story, and the reason I believe it is because if you're going to cook it up, you'd have cooked it up in a more believable way, meaning Bigfoot wouldn't have a shirt, a human shirt, on. You'd probably have photographs because there's a million of them on the internet. You could grab and say, "See here, you do have audio, you do have prints in the ground, and you've interacted with this creature now for years." So people can think what they want, I guess.
+Okay, once again, Elaine's back, and that's what I think, Elaine. People, of course, you know, when they hear somebody like you and your son tell a story like this, Elaine, they want to rip it apart. You know, that's just the way it's the way people are. However, I personally believe your story, and the reason I believe it is because if you're going to cook it up, you'd have cooked it up in a more believable way, meaning Bigfoot wouldn't have a shirt, a human shirt, on. You'd probably have photographs because there's a million of them on the internet. You could grab and say, "See here, you do have audio, you do have prints in the ground, and you've interacted with this creature now for years."
 
-[01:07:11] Unknown Speaker 6:  
-Now
+[01:07:08] Elaine:  
+Mm-hmm.
+
+[01:07:08] Art Bell:  
+So people can think what they want, I guess.
+
+[01:07:10] Elaine:  
+You know how we interact now?
 
 [01:07:12] Art Bell:  
-What
+What?
 
 [01:07:12] Elaine:  
-We interact by? He'll leave his scat, and I'll I have a plastic planter, and I'll go out there and I'll put the planter next to his scat, and I will put whatever I've got to feed him. Sometimes it's a peanut butter and jelly sandwich. Sometimes it's a ham sandwich, but I give him sandwiches because he won't eat loose food like macaroni and cheese or something like that. And that's how we communicate. And it's no guarantee that he'll take it every night. Like he took it the first night that there was a scat there, and it looked pretty, pretty bad. It had you know little pieces of tree bark and you know seeds and grass and stuff like that in it. And I knew he was hungry because none of my trees have flourished this year. There's no fruit out there. There's no pears. There's no peaches. There's nothing. So I fed him. You know, I fed him. I've been offering him stuff for nine years now, and so you know.
+We interact by, he'll leave his scat, and I'll I have a plastic planter, and I'll go out there and I'll put the planter next to his scat, and I will put whatever I've got to feed him. Sometimes it's a peanut butter and jelly sandwich. Sometimes it's a ham sandwich, but I give him sandwiches because he won't eat loose food like macaroni and cheese or something like that. And that's how we communicate. And it's no guarantee that he'll take it every night. Like he took it the first night that there was a scat there, and it looked pretty, pretty bad. It had you know little pieces of tree bark and you know seeds and grass and stuff like that in it. And I knew he was hungry because none of my trees have flourished this year. There's no fruit out there. There's no pears. There's no peaches. There's nothing. So I fed him. You know, I fed him. I've been offering him stuff for nine years now, and so you know.
 
 [01:08:16] Art Bell:  
 What do you say to people who say she's just making all this up?
@@ -1477,29 +1491,37 @@ Thanks.
 [01:52:28] Art Bell:  
 So more people than not appear to be believing you, Elaine, and I do too. Not for really strange reasons, I believe you. You're obviously a real person with a real life, really encountering this creature. And again, I'm going to say this again because that's what I think. If you're going to make this up, you could have done a far better job of making it up than what you've told us. You could have come across with a picture. There's a million of them out there, and you could have come across with all kinds of stuff. So I tend to buy what you're saying. I really do. I'm going to play this audio one more time. I want. I promised I would do that, and so I'm going to do it. Here it comes.
 
-[01:53:14] Elaine (recording):  
+[01:53:26] Elaine (recording):  
 Oh, Sierra, something's out here.
 
-[01:53:14] Unknown Speaker 7 (recording):  
-I know.
+[01:53:29] Unknown Speaker 1 (recording):  
+I know. Oh God, get the camera.
 
-[01:53:29] Unknown Speaker 8 (recording):  
-Oh
+[01:53:34] Elaine (recording):  
+I got it.
 
-[01:53:35] Unknown Speaker 6 (recording):  
-God. Get the camera. I got it. John, something's alive. Oh
+[01:53:35] Unknown Speaker 1 (recording):  
+John, there's something...
 
-[01:53:37] Unknown Speaker 9 (recording):  
-God. Listen. It's
+[01:53:38] Elaine (recording):  
+Turn out the light.
 
-[01:53:37] Unknown Speaker 8 (recording):  
-A bigfoot out in my front yard. Ah. Oh my God. Oh, oh my
+[01:53:39] Unknown Speaker 1 (recording):  
+There's something out here. Oh God, listen.
+
+It's a bigfoot out in my front yard. Ah. Oh my God. Oh, oh my God, it's scary. I gotta get the million candlepower light...
 
 [01:54:03] Art Bell:  
-Gonna I'm gonna stop it there because there's some bad language I don't want to get on.
+Okay, I'm gonna, I'm gonna stop it there because there's some bad language I don't want to get on.
 
 [01:54:08] Elaine:  
-My bloodhound was howling, and then you can hear the Bigfoot screaming at me because I went out there with a camera.
+My bloodhound was howling,
+
+[01:54:10] Art Bell:  
+Yeah.
+
+[01:54:10] Elaine:  
+And then you can hear the Bigfoot screaming at me because I went out there with a camera.
 
 [01:54:15] Art Bell:  
 Yeah, it screamed all right.
@@ -1581,9 +1603,6 @@ I think since he has this new child that's come on and is growing, that he's cha
 
 [01:58:48] Art Bell:  
 Gotcha. All right. Well, I wouldn't like that. My guest is Elaine. No further ID than that. And Sierra, her son. They're in East Texas.
-
-[01:59:59] Unknown Speaker 10:  
-In
 
 [02:00:40] Ross Mitchell (recording):  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.

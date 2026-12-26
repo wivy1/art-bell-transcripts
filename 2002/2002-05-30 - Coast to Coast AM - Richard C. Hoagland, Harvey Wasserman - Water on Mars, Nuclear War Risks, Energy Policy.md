@@ -1719,10 +1719,10 @@ So you were making what a lot of rope, Harvey?
 Yes, rope. Right. We use it as a companion crop for corn, but you know it is a very. It's probably well. It's a weed. I mean, it's impossible once you throw the seeds in the ground that you don't have to weed it. You don't have to fertilize it.
 
 [01:45:58] Art Bell:  
-I picture Harvey Wasserman in his rocking chair, sitting back there weaving rope. Yes,
+I picture Harvey Wasserman in his rocking chair, sitting back there weaving rope. Yes, siree, sir.
 
 [01:46:02] Harvey Wasserman:  
-Sir. But anyway, it's a tremendous energy crop. You know, this the move for ethanol, which I support, and biofuels actually is better with hemp than it would be with corn. At the same time, we could go to a tree-free economy with by using hemp for paper, which is a much better source of paper than trees are. And you know, there for clothing, it's tremendous. You know, hemp is a major source of cloth.
+Yes, indeed. But anyway, it's a tremendous energy crop. You know, this the move for ethanol, which I support, and biofuels actually is better with hemp than it would be with corn. At the same time, we could go to a tree-free economy with by using hemp for paper, which is a much better source of paper than trees are. And you know, there for clothing, it's tremendous. You know, hemp is a major source of cloth.
 
 [01:46:28] Art Bell:  
 Well, we have the war on drugs, right? The war on drugs.
