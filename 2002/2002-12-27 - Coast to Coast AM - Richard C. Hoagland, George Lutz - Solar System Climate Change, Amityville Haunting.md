@@ -305,7 +305,25 @@ Yes.
 And these tend to connect us to a higher set of dimensions.
 
 [00:19:49] Art Bell:  
-People would say you can't have invisible waves in the ether. But then of course they're sitting there listening to their radio right now, and do you see? Invisible, yeah. And do you see any beam coming into your radio? No. Very good.
+People would say you can't have invisible waves in the ether. But then-
+
+[00:19:54] Richard C. Hoagland:  
+Well-
+
+[00:19:54] Art Bell:  
+Of course they're sitting there listening to their radio right now, and do you see-
+
+[00:19:57] Richard C. Hoagland:  
+And it's very invisible, yeah.
+
+[00:19:58] Art Bell:  
+And do you see any beam coming into your radio? No.
+
+[00:20:01] Richard C. Hoagland:  
+Very good.
+
+[00:20:01] Art Bell:  
+Well.
 
 [00:20:02] Richard C. Hoagland:  
 Anyway, so yes, you and Whit are onto something. Not only is the global warming taking place on this planet, but we now know it's taking place all over the solar system, and that of course means since the sun is not changing visibly. What has to be doing it is something that is not in the mainstream textbooks.

@@ -935,7 +935,13 @@ All right, boy. Does that ever bring up a question? And we'll get to it right af
 On the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:30:47] Art Bell:  
-Here again, I am. This will be a five-hour program. Obviously, Dr. Nick Begich is my guest. Very patient, a well informed man. If you would like a copy of this program or to order our newsletter, which is going to have nearly an entire issue devoted to the HAARP project, along with photographs and the whole ball of wax. The number is 1-800-917-4278. That's 1-800-917-4278. Now back to Doctor Begich. Doctor, are you still with us? You betcha. All right. I want to briefly ask you, and then we'll go back to the phones. I had Wayne Green, who's a never say die kind of guy, a ham radio operator, runs 73 Magazine. You may or may not have ever heard of him.
+Here again, I am. This will be a five-hour program. Obviously, Dr. Nick Begich is my guest. Very patient, a well informed man. If you would like a copy of this program or to order our newsletter, which is going to have nearly an entire issue devoted to the HAARP project, along with photographs and the whole ball of wax. The number is 1-800-917-4278. That's 1-800-917-4278. Now back to Doctor Begich. Doctor, are you still with us?
+
+[02:31:23] Nicholas J. Begich:  
+You betcha.
+
+[02:31:24] Art Bell:  
+All right. I want to briefly ask you, and then we'll go back to the phones. I had Wayne Green, who's a never say die kind of guy, a ham radio operator, runs 73 Magazine. You may or may not have ever heard of him.
 
 [02:31:37] Nicholas J. Begich:  
 Actually, I think I met him at a conference recently.

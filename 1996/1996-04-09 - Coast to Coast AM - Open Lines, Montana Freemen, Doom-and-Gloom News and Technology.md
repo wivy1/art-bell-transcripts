@@ -1366,7 +1366,7 @@ You got it.
 Well, I think they've seen Paris.
 
 [01:19:46] Caller 19:  
-You bet. Yeah, I think you'll let the women take care of them.
+You bet. Yeah, I think you ought to let the women take care of them.
 
 [01:19:49] Art Bell:  
 There you go. All right. Thank you very much for the call. Yep. How are you going to do that once they've seen Paris? That's it. Well, we've had more than one generation that have seen Paris, and they're not going back on the farm. And I don't think the freemen are going to end up with an all male jury of their peers, which would probably mean, in their case, people who believe exactly what they believe, and they said under those conditions, we'd be exonerated, and I'm sure they would. We'll be back. You're listening to live all night talk radio, so the radio station you're listening to ought to be thanked. Every now and then, you might pick up the phone, give them a call, and thank them for carrying this show. We'll be right back.

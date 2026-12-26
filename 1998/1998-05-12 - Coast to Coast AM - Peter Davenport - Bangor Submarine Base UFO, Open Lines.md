@@ -17,7 +17,25 @@ Sean Mullin of Venice, California. Two digits for a date. All right. All right. 
 All right, good morning everybody. This one comes under the category of oh, what the hell? You only live once. It was two months ago that I received two very, very disturbing photographs from a source outside this country. Now I'm no expert, but notice how I always have to pause when they stop. I have to stop. Anyway, again, I'm no expert, and I'm so I'm not sure what I'm seeing. I want people who are used to seeing aerial or satellite photography to go to my website. I told this source that I would wait a reasonable amount of time, and gave him a couple of different opportunities to respond and tell me not to do it. I have destroyed the original information that came with these photographs to protect my source. And I, there's nothing else I can do. So I have now posted these photographs. If you go to my website, it's under the category. It'll say right under the latest news and updates, what is this? And you can click on that, or that, and you can click on that satellite image question mark. And I've thought very hard about this. It's just not something that I can sit on forever, and I'm not gonna. And it may well be that I'm worried over nothing, but I don't think so. I think I'm worried over something. So those of you who are used to looking at these kind of images, would you please go take a look at that and tell me what it is that I'm seeing? Fax me, call me, mail me, tell me, get to me one way or the other. Maybe as the program goes on this morning, we're going to mainly be in open lines. Maybe I'll just open a line for anybody out there who knows what this is. All right, and then there's one other thing up on the current website that you need to see. It relates to something coming up next hour with Peter Davenport from the UFO Reporting Center in Seattle, Washington. Remember, he told the story of the Bangor UFO that apparently hovered over some of our assets. Well, there are some interesting developments. Also, there is an artist rendering on my website right now of what this thing looks like to a witness, and we just got that up as usual, along with these other two images, like about thirty, I don't know, about thirty minutes before airtime. And so here it is. Oh, how interesting! I'm looking at it myself. This is what an artist rendering of the object looks like, and of course we have, in fact, maybe we'll repeat them. Quite a number of eyewitness reports seeing this same object, so this will give those of you who saw it an opportunity to go up there and say, "Hey, that's what I saw," or not. Anyway, the military would seem to be changing its story, and we'll have Peter Davenport. But you can go see the image right now, and I hope that Peter will have an opportunity to go up. Are you listening, Peter? And see the images that I have put up there. After much anguish over it, a lot of anguish over it. So that's what's going on, and it's going to be a heavy night on the website. The address, if you don't know it, is `www.artbell.com`. `www.artbell.com`. I'm probably going to get a visit over this, and if that's the case, then so be it. But I don't know. In my spot, I mean, what the hell else do you do with something like this, huh? Well, all right. Let's go to open line. Oh, there is one story I just got in. A 57-year-old woman walking her dog was knocked to the ground and attacked by two Canadian geese. Really? Karyl Lee Olels' face was swollen and bruised as a result of her encounter with the wild birds. She had, get this, sounds like something out of a Hitchcock movie, two black eyes, a three-inch scratch down her cheek, and suffered a concussion, perhaps from the fall. She was on a walkway with her dog Friday when she saw the birds with goslings on a lawn about ten feet away. Moments later, the birds suddenly turned on her and ran toward her, honking. One flew straight at her, knocked her to the ground, and the other geese began to peck at her head and body as she yelled and waved her arms. Moments later, they were gone. This comes under my "animals are turning against humans" category. Okay, here we go. East of the Rockies, you're on the air. Hello.
 
 [00:25:12] Caller 1:  
-Hey. Hey. How you doing, Art? I'm fine. Art. Yes. Ah, pleased to say hello with you. I'm from the Kingdom of Dane. Open lines this evening.
+Hey.
+
+[00:25:13] Art Bell:  
+Hey.
+
+[00:25:13] Caller 1:  
+How you doing, Art?
+
+[00:25:14] Art Bell:  
+I'm fine.
+
+[00:25:14] Caller 1:  
+Art?
+
+[00:25:14] Art Bell:  
+Yes.
+
+[00:25:15] Caller 1:  
+Ah, pleased to say hello with you. I'm from the Kingdom of Dane. Open lines this evening?
 
 [00:25:21] Art Bell:  
 The Kingdom of where?

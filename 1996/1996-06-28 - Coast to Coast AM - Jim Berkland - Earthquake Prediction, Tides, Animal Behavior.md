@@ -1702,10 +1702,49 @@ Well,
 And they went to the city council and the geologist saying, "Hey, what kind of a lesson does it take here?" And the city council person said, "Don't you have any faith in Alaska?"
 
 [01:52:09] Art Bell:  
-Totally irrelevant. Ah, that's a great comment. First-time caller line, you're on the air with Jim Berkland. Hello.
+In Alaska!
+
+[01:52:10] Jim Berkland:  
+Totally irrelevant.
+
+[01:52:11] Art Bell:  
+Ah, that's a great comment.
+
+[01:52:12] Jim Berkland:  
+Yeah.
+
+[01:52:13] Art Bell:  
+First-time caller line, you're on the air with Jim Berkland. Hello.
 
 [01:52:16] Caller 9:  
-Hi. Hi. How are you guys? Fine. I'm calling from Bakersfield. All right. And I'm wondering, you know, living in California, I've always heard about the big one, and I'm wondering how likely is it that California will break up into small pieces and the shoreline will be at Arizona?
+Hi.
+
+[01:52:17] Art Bell:  
+Hi.
+
+[01:52:17] Jim Berkland:  
+Howdy.
+
+[01:52:17] Caller 9:  
+How are you guys?
+
+[01:52:18] Art Bell:  
+Fine.
+
+[01:52:18] Jim Berkland:  
+Great.
+
+[01:52:19] Caller 9:  
+I'm calling from Bakersfield.
+
+[01:52:20] Art Bell:  
+All right.
+
+[01:52:20] Jim Berkland:  
+Oh boy.
+
+[01:52:21] Caller 9:  
+And I'm wondering, you know, living in California, I've always heard about the big one, and I'm wondering how likely is it that California will break up into small pieces and the shoreline will be at Arizona?
 
 [01:52:34] Jim Berkland:  
 Geologically? The chances are zero.
@@ -2210,18 +2249,21 @@ And they still haven't really identified the fault that it occurred on but that 
 Again and again and again the same thing.
 
 [02:20:16] Art Bell:  
-West of the Rockies, you're on the air with Jim Berkland. Hello.
+West of the Rockies, you're on the air with Jim Berkland. Hi.
 
 [02:20:18] Caller 14 (John):  
 Yes. Good morning, Art and Jim. This is John from Portland, Oregon.
 
+[02:20:21] Jim Berkland:  
+Yeah.
+
 [02:20:22] Art Bell:  
-Right, John.
+Hi, John.
 
 [02:20:22] Caller 14 (John):  
 A couple of very quick comments, and then two questions. First of all, Art, you were really surprised a while ago when Jim spoke of the seismic activity in Hawaii.
 
-[02:20:37] Jim Berkland:  
+[02:20:37] Art Bell:  
 Yes.
 
 [02:20:38] Caller 14 (John):  
@@ -2231,7 +2273,13 @@ And before moving,
 Yes, I was.
 
 [02:20:39] Caller 14 (John):  
-Yeah, before moving to Portland 7 years ago, I lived 21 years in Hawaii. Oh. And also studied quite a bit of geology under Dr. Gary Stice at the University of Hawaii, and the Big Island of Hawaii records something in the neighborhood of 1,200 tremblers a year.
+Yeah, before moving to Portland 7 years ago, I lived 21 years in Hawaii.
+
+[02:20:45] Jim Berkland:  
+Oh.
+
+[02:20:46] Caller 14 (John):  
+And also studied quite a bit of geology under Dr. Gary Stice at the University of Hawaii, and the Big Island of Hawaii records something in the neighborhood of 1,200 tremblers a year.
 
 [02:21:01] Art Bell:  
 Okay, but that's volcano related, isn't it?
@@ -2240,7 +2288,7 @@ Okay, but that's volcano related, isn't it?
 Yeah, but
 
 [02:21:05] Art Bell:  
-What surprised me was the statement he made about the eight point something or another that occurred in Hawaii. That one did take me by. Listen, I'm going to ask both of you to hold on. Can you both hold on? Sure. All right, fine. Then holding you are. This is CBC.
+What surprised me was the statement he made about the eight point something or another that occurred in Hawaii. That one did take me by. Listen, I'm going to ask both of you to hold on. Can you both hold on? Sure. All right, fine. Then holding you are. Remember, folks, to get a copy of this program, if you want it, we can make it available. Call 1-800-917-4278, 1-800-917-4278. This is CBC.
 
 [02:22:08] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2249,7 +2297,13 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. E
 It is. You know, I know as much about women as I do earthquakes. That's not much, but both can sort of stand the hair on the back of your neck up from time to time. They are a lot alike, actually, in that regard. All right, back now with Jim Berkland. Jim, here is your caller once again. Caller, go ahead.
 
 [02:22:53] Caller 14 (John):  
-Thank you. What I wanted to ask, Jim, a number of years ago, eight or more years ago, I read a book, and as I recall, the author's name was Jeffrey Goodman.
+Thank you. What I wanted to ask, Jim, a number of years ago, eight or more years ago, I read a book, and as I recall, the author's name was-
+
+[02:23:01] Jim Berkland:  
+We Are the Earthquake Generation.
+
+[02:23:01] Caller 14 (John):  
+Jeffrey Goodman.
 
 [02:23:03] Jim Berkland:  
 Jeffrey Goodman.

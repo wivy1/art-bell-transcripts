@@ -2218,7 +2218,7 @@ Wonderful, Art and Redacted. What a wonderful name.
 Well, it's great to hear from you all the way from Thailand this evening.
 
 [02:19:49] Art Bell:  
-All right, there we go. Redacted. Now, are you still there? No. So, see, I haven't figured this out yet. For some reason, I should be able to hit something, you know, and keep Redacted on the line. Yes, I know. But no such option exists. Somebody in my ear just said you need to remove from group. I'm well aware that, but I have no such option. It's being offered, so while I would love to remove from group and still keep Redacted, let me see if I can get Redacted back on the line. Let's see. So this is the whole point of this show, the absolute whole point of the show. And now I don't even see an option to call Redacted. So I'm going to pick up Drew and say hello, Drew.
+All right, there we go. Redacted. Now, are you still there? No. So, see, I haven't figured this out yet. For some reason, I should be able to hit something, you know, and keep Redacted on the line. Yes, I know. But no such option exists. Somebody in my ear just said you need to remove from group. I'm well aware of that, but I have no such option. It's being offered, so while I would love to remove from group and still keep Redacted, let me see if I can get Redacted back on the line. Let's see. So this is the whole point of this show, the absolute whole point of the show. And now I don't even see an option to call Redacted. So I'm going to pick up Drew and say hello, Drew.
 
 [02:20:44] Caller 20 (Drew):  
 Hey.
