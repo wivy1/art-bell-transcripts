@@ -302,10 +302,16 @@ Yes.
 Well, first of all.
 
 [00:19:27] Art Bell:  
-Well, we're not in a lot of time.
+Well, we don't have a lot of time. I mean-
 
 [00:19:28] Caller 2 (Michael):  
-Okay. Well, I'll make it short. First of all, if evil attacks, you know, from I've listened to your show for years.
+Okay. Well, I'll make it short. First of all, if evil attacks,
+
+[00:19:32] Art Bell:  
+Yeah.
+
+[00:19:32] Caller 2 (Michael):  
+You know, from- I've listened to your show for years.
 
 [00:19:34] Art Bell:  
 Okay, basically, I'm going to have to hold you over. Stay there for a moment. All right, stay right where you are.

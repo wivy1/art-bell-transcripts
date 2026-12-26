@@ -1718,13 +1718,19 @@ Of course, it's there's no question about it. It's a rod, and that's where they 
 And you know, earlier I was kind of chuckling when he had the caller in who said, you know, he was high when he saw these rods or what he thought were rods.
 
 [01:49:41] Art Bell:  
-Well, for all the chuckling that even I did for that call,
+Well, for all the chuckling that even I did for that call, I don't-
 
 [01:49:44] James A. Peters:  
-I don't. Basically, a cultural thing because in our culture, if you tell somebody that you were intoxicated or on drugs, your credibility as a witness goes.
+Well, you know, it's basically a cultural thing because in our culture, if you tell somebody that you were intoxicated or on drugs, your credibility as a witness goes way down.
 
 [01:49:50] Art Bell:  
-I know, I know, but I don't quite look at it that way, despite my chuckling. I think that-
+I know, I know, but-
+
+[01:49:51] James A. Peters:  
+And-
+
+[01:49:51] Art Bell:  
+I don't quite look at it that way, despite my chuckling. I think that-
 
 [01:49:53] James A. Peters:  
 No, it is funny, but in this case too, though, you know, I touched just before the break there about the visual acuity aspect of it. I mean, you can train yourself basically, or some people naturally, you know, are more adept to it than others. But I went through experience where I basically trained myself. I didn't realize it was going on when it happened, but I was training myself to pick these up because when I was first sitting down with Jose, he would play a tape back or you know at regular speed, and he'd go zip there. Did you see it? And I go what, you know? And he'd have to rewind it, go back frame by frame before.

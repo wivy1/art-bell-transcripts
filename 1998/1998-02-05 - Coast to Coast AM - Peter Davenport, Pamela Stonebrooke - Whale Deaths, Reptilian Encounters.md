@@ -1577,10 +1577,22 @@ Pardon?
 You're not answering the caller's question.
 
 [01:46:53] Pamela Stonebrooke:  
-Oh, and the question was that I had two other experiences. I think I mentioned with the reptilian, and it was extremely sensual, organic, but yes, it was aggressive. But that's the only thing I can describe it as
+Oh, and the question was that I had two other experiences. I think I mentioned with the reptilian, and it was extremely sensual, organic, but yes, it was aggressive. But that's the only thing I can describe it as, is a tantric experience.
 
 [01:47:09] Art Bell:  
-Organic, organic, sensual, and aggressive.
+Organic, organic,
+
+[01:47:11] Caller 1 (Marie):  
+Okay.
+
+[01:47:11] Art Bell:  
+Sensual,
+
+[01:47:12] Caller 1 (Marie):  
+Okay.
+
+[01:47:12] Art Bell:  
+And aggressive.
 
 [01:47:13] Caller 1 (Marie):  
 So, so I have a question beyond that. Then, you mentioned earlier in your conversation with Art Bell this evening that when you became aggressive, the entity disappeared.

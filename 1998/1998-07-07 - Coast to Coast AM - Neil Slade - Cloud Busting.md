@@ -737,10 +737,16 @@ You heard about this.
 Oh yes.
 
 [00:36:12] Caller 12 (Meredith):  
-So I was wondering, what do you think? Do you think maybe the jet stream touched down?
+So I was wondering, what do you think? Do you think maybe the jet stream touched down, or-
 
 [00:36:16] Art Bell:  
-Yes, I do. That is what is occurring. The jet stream is coming down on deck, and we're getting straight line winds of 100 to 120 miles an hour every time it does.
+Yes, I do.
+
+[00:36:18] Caller 12 (Meredith):  
+Mm-hmm.
+
+[00:36:18] Art Bell:  
+That is what is occurring. The jet stream is coming down on deck, and we're getting straight line winds of 100 to 120 miles an hour every time it does.
 
 [00:36:27] Caller 12 (Meredith):  
 It's crazy, and you know I'm relatively a new resident here, and my first year here I was in a tornado, and it was the most scary experience of my life. So I have been keeping an eye on the weather, and the weather is just nuts all over.

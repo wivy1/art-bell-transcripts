@@ -853,7 +853,7 @@ He doesn't really have the million dollars. He has pledges from a great number o
 What?
 
 [01:21:25] Ed Dames:  
-Yeah. Well, and a lot of the people who have pledged money to Amazing Randi, that his organization does not have $1 million. They have people who have pledged enough money to equal $1 million, but when they found out,
+Yeah. Well, and a lot of the people who have pledged money to Amazing Randi, that his organization does not have $1 million. They have people who have pledged enough money to equal $1 million, but when they found out that-
 
 [01:21:39] Art Bell:  
 Are you serious?

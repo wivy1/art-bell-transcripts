@@ -892,13 +892,25 @@ Yes.
 Well, when I he was with a tour from Canada, I did not know them. They did not know me, and I'm sitting there filming this group as they walk down the street to go from location to location. I see a unique orb traveling with this group, and now I'm sitting there going, "Wait a minute! One of these people has either A, guardian angel, B, a relative that has died recently and still connected to them, or C, unknown."
 
 [01:15:18] Art Bell:  
-Now, when you say you saw an orb traveling with them, do you mean you with your own human eyes you saw?
+Now, when you say you saw an orb traveling with them, do you mean you with your own human eyes you saw it?
 
 [01:15:24] Michael Lynch:  
-No, no, not with my human eyes. Ah, with my equipment.
+No, no, not with my human eyes.
+
+[01:15:25] Art Bell:  
+Ah.
+
+[01:15:26] Michael Lynch:  
+With my equipment. With my equipment.
 
 [01:15:27] Art Bell:  
-Ah, okay. What and your equipment is what?
+Ah, okay. What-
+
+[01:15:28] Michael Lynch:  
+So-
+
+[01:15:28] Art Bell:  
+And your equipment is what?
 
 [01:15:30] Michael Lynch:  
 Infrared, high definition, black and white, set at the proper frequency to see this energy signature.

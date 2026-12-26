@@ -2507,13 +2507,13 @@ Yeah. Well, but how are you suggesting that you would find them this way?
 Well, I mean, in terms of broadcasting, in you know, in the close environments.
 
 [02:31:21] Seth Shostak:  
-Oh.
+Oh. Yeah.
 
 [02:31:22] Art Bell:  
-Yeah, I've got that covered. Believe me.
+Yeah, I've got that covered. Believe me, and-
 
 [02:31:24] Seth Shostak:  
-Okay, I thought Richard was perhaps suggesting that maybe we could try and listen in on any nearby visitors.
+Oh. Okay, I thought Richard was perhaps suggesting that maybe we could try and listen in on any nearby visitors.
 
 [02:31:29] Art Bell:  
 Oh, I see.

@@ -1587,7 +1587,7 @@ Well, I wouldn't say that it's too conspiratorial because there are a lot of peo
 What part of the treaty wouldn't allow us to bring power?
 
 [02:20:07] Charles Shults III:  
-Essentially, we cannot use any resources in space, such as mineral resources on the moon. And in order to make this work, we're going to have to use on-site materials. We cannot ever afford to launch all this stuff.
+Essentially, we cannot use any resources in space, such as mineral resources on the moon. And in order to make this work, we're going to have to use on-site materials. We cannot ever afford to launch all this stuff using rock-
 
 [02:20:20] Art Bell:  
 Well, out of curiosity, why would we agree? What rationale would have us agreeing to such a stupid thing?
