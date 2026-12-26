@@ -2749,7 +2749,7 @@ Okay. I guess you can believe that, and that supports your belief in God. In wha
 It supports my belief that on both sides of the fence, the religious and the atheistic, there are many concoctions, many smoke and mirrors, if you will, and we don't have an accurate depiction of what's actually going on.
 
 [02:15:23] Art Bell:  
-I don't see how you can support both concepts. Somebody who absolutely does not believe in God that there is a God, and and somebody who is religious and has faith. How can you do anything that would seem to underline both?
+I don't see how you can support both concepts. Somebody who absolutely does not believe in God that there is a God, and somebody who is religious and has faith. How can you do anything that would seem to underline both?
 
 [02:15:40] Caller 32:  
 Well, I think it's somehow the truth is in the middle almost always. You see.

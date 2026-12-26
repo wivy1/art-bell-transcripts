@@ -264,7 +264,7 @@ If you want to get a free copy of the newsletter, it's 28 pages long. It's heavy
 All right. All right. Good. Also, I'm duty bound to mention that you're going to be at the expo up in Seattle. Are you not?
 
 [00:34:11] Don McAlvany:  
-Yeah, let me tell you about these expos. These expos are really pretty cool. A guy named Dan Chonic out of Utah runs these things. We do about four of them a year. We get some very hardcore conservative, traditionalist, constitutionalist type speakers at these conferences, and and then there's a giant exposition where you have a lot of different companies come in. There's you know, it's, we- 150, 200 companies that have different products on display that have to do with self-sufficiency, with preparedness. It could be earthquakes, it could be storms, fires, floods. You know, a Red Dawn scenario. You name it,
+Yeah, let me tell you about these expos. These expos are really pretty cool. A guy named Dan Chonic out of Utah runs these things. We do about four of them a year. We get some very hardcore conservative, traditionalist, constitutionalist type speakers at these conferences, and then there's a giant exposition where you have a lot of different companies come in. There's you know, it's, we- 150, 200 companies that have different products on display that have to do with self-sufficiency, with preparedness. It could be earthquakes, it could be storms, fires, floods. You know, a Red Dawn scenario. You name it,
 
 [00:34:48] Art Bell:  
 Survivalist sort of stuff.
@@ -286,7 +286,7 @@ Yeah, it starts, I think, noon on Friday. That's next Friday. Goes to about eigh
 Boy, it really is.
 
 [00:36:50] Don McAlvany:  
-It will give you more information than going to a movie, and so the price is right. It's in Seattle, and and they do have people come from all over the country. They'll have people come in from Florida, from New York, from everywhere in the country for this. So it's a it's a it's a pretty cheap weekend of entertainment. It'll be a massive mind expander. Like listen to one of your programs, only more so because it goes on for two and a half days.
+It will give you more information than going to a movie, and so the price is right. It's in Seattle, and they do have people come from all over the country. They'll have people come in from Florida, from New York, from everywhere in the country for this. So it's a it's a it's a pretty cheap weekend of entertainment. It'll be a massive mind expander. Like listen to one of your programs, only more so because it goes on for two and a half days.
 
 So if you can come and join us, I would really encourage you to do so. You'll get a lot of information, get a lot of product information as to things you can do. I always go back with you know with trunks full of stuff from this thing because you know there's just a lot of good preparedness type stuff there.
 
@@ -600,7 +600,7 @@ Food, food self sufficiency. You want to be able. I think you ought to have at l
 If you could get out of- now, I'm speaking to a lot of people in a lot of cities, Don. If you were in the city and you could get out, I take it you would.
 
 [01:10:06] Don McAlvany:  
-Yeah, I certainly would. Let me tell you what I did a few years ago. I had a I had my precious metals company and my in my publishing company in Denver. I really began to get nervous. I mean, the crime, the gang warfare, the you know, it was just you know, it was getting bad. And as you know, 90% of Americans live in major cities, and that's where the the New World Order is going to try to control them. It's going to be easier to bottle up and control people in the cities. Much harder in the countryside.
+Yeah, I certainly would. Let me tell you what I did a few years ago. I had a I had my precious metals company and my in my publishing company in Denver. I really began to get nervous. I mean, the crime, the gang warfare, the you know, it was just you know, it was getting bad. And as you know, 90% of Americans live in major cities, and that's where the New World Order is going to try to control them. It's going to be easier to bottle up and control people in the cities. Much harder in the countryside.
 
 So I bit the bullet and I moved about 50 miles out of Denver. I moved out in the country. I wasn't that far out. I commuted. It took me about forty-five minutes to an hour, depending on traffic, to get into town. I drive kind of fast, and and and. But we got 10 acres. I cut my I cut my real estate buster my mortgage payment by probably 60% because real estate was cheaper in the country, and I got a smaller house. I didn't need as big a house, so I still had a mortgage, but I you know I cut it way down. You know, my kids were able to get horses. When I lived in town, I couldn't let my kids play in the front yard because they kidnapped people and stuff. So that was a great step.
 
@@ -990,7 +990,7 @@ You look at the cover up. The cover up is like the Waco cover up when they when 
 How much faith do you have in Kenneth Starr?
 
 [01:56:10] Don McAlvany:  
-I don't know that much about the man. He sounds like he's a pretty dramatic improvement over I believe it was Fiske was the last guy, and it sounds like this will be a dramatic improvement. But we'll have to see. It may just be a continuation of the cover up. These things, they have the ability to cover these things up a lot better than than we would suppose.
+I don't know that much about the man. He sounds like he's a pretty dramatic improvement over I believe it was Fiske was the last guy, and it sounds like this will be a dramatic improvement. But we'll have to see. It may just be a continuation of the cover up. These things, they have the ability to cover these things up a lot better than we would suppose.
 
 The massive amount of when they when they go into his office and they start all of this, you know, cutting up, shredding of the papers and evidence and so forth. Immediately thereafter, they've scrambled so hard to cover it up that it. Remember, it was the Watergate cover up that nailed Nixon. It wasn't Watergate per se, which was a relatively minor infraction of the Watergate cover up. Well, there's been the same kind of scramble to cover up this Whitewater thing, and I think there's growing growing evidence that the man was murdered by who I'm not ready to say, and I don't think anybody can say. But I think there's some obvious hunches that you might jump to.
 

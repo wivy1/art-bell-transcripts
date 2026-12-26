@@ -762,7 +762,7 @@ No, that's exactly thanks to liberalism because when you look at the professions
 Charlie, in your in your mind, in your mind, Charlie, liberalism is compassion. Conservatism is racism, right?
 
 [01:31:50] Caller 8 (Charlie Liberal):  
-Well, I would say conservatism is intolerance, and intolerance and racism are very very closely related. Unfortunately, people people on that intolerant realm don't realize that they're dipping into into the racist mold, but unfortunately that does happen.
+Well, I would say conservatism is intolerance, and intolerance and racism are very very closely related. Unfortunately, people people on that intolerant realm don't realize that they're dipping into the racist mold, but unfortunately that does happen.
 
 [01:32:07] Art Bell:  
 All right, thanks. Well, some some do it intentionally in the extremes, Charles. A good example of that would be the what's so-called Christian identity movement. That one still blows my mind too. As a matter of fact, if anything's going to bring on 300 mile-an-hour winds, it's probably that kind of crap. Christian identity that supposedly combines white supremacist ideals with Christian ideals. That's still getting to me. That's the one that bring on the 300 mile-an-hour winds. White supremacy and Christian values. God. East of the Rockies, you're on the air. Hello.

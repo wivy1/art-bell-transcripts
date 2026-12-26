@@ -739,7 +739,7 @@ Okay, you know that is the name of the Creator, right?
 I know that's what the Jews called him. Yes.
 
 [00:53:38] Caller 3:  
-Well, it's just not the Jews. That's just yeah. That just happens to be his name. I'm a person that calls upon the name of Yahweh, and and I study the scriptures. I'm a student as yourself, and I've basically reached the same conclusions as you and Gordon Michael Scallion. And my second question is, in my studies of the Book of Revelation, Revelation 13 specifically, there are two beasts mentioned. I'd like to get your opinion. The first beast, in my opinion, is is the world government, which I think is the United Nations. And the second beast that gives power and causes all to worship the first beast, I think, is the United States government. And I was curious what your opinion on that was.
+Well, it's just not the Jews. That's just yeah. That just happens to be his name. I'm a person that calls upon the name of Yahweh, and I study the scriptures. I'm a student as yourself, and I've basically reached the same conclusions as you and Gordon Michael Scallion. And my second question is, in my studies of the Book of Revelation, Revelation 13 specifically, there are two beasts mentioned. I'd like to get your opinion. The first beast, in my opinion, is is the world government, which I think is the United Nations. And the second beast that gives power and causes all to worship the first beast, I think, is the United States government. And I was curious what your opinion on that was.
 
 [00:54:19] Art Bell:  
 Well, I would say our government is somewhat beastly. Do you follow all that? The UN, the one world order, all that, Larry.
@@ -931,7 +931,7 @@ Here's the fax. Dear Art. Personally, I believe the writing of the Bible is a wa
 Well, Art, you've only heard one fifth of the story. The whole story is a rather exciting and glorious and all-encompassing story, and it's about a rescue, a dramatic rescue, and the establishment of a world that will be perfect. It's bad news and good news in that order, if you will.
 
 [01:05:38] Art Bell:  
-Yeah, well, yeah, that's the problem in that order, and the close-in prediction that you're making about you know a big piece of rock slamming into Earth, the ocean, then the landmass, and a quarter of the the Earth's people dying.
+Yeah, well, yeah, that's the problem in that order, and the close-in prediction that you're making about you know a big piece of rock slamming into Earth, the ocean, then the landmass, and a quarter of the Earth's people dying.
 
 [01:05:54] Larry Wilson:  
 Yes,

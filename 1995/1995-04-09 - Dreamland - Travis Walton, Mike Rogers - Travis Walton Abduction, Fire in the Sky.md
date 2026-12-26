@@ -893,7 +893,7 @@ Well, he had us he had us intimidated. He definitely did.
 All right. Well, so you all took it, and you know, the impression I got from the movie was that one of them was inconclusive, but that the others had all passed.
 
 [00:44:54] Mike Rogers:  
-Yeah, and the inconclusive one, of course, was Allen Dalis, but not because he wasn't telling the truth. Him being the person he was at the time and involved in a few more things than than anybody actually knew at the time, you know.
+Yeah, and the inconclusive one, of course, was Allen Dalis, but not because he wasn't telling the truth. Him being the person he was at the time and involved in a few more things than anybody actually knew at the time, you know.
 
 [00:45:08] Art Bell:  
 He might have been afraid they were going to ask him something he didn't want to answer.
@@ -901,7 +901,7 @@ He might have been afraid they were going to ask him something he didn't want to
 [00:45:11] Mike Rogers:  
 Right. He-he was really on the spot and he was concerned about being in that position. And I guess that something happened. I never have heard the complete explanation.
 
-But you know, these lie detector tests, it's not just like they ask you a series of questions once. They actually go through it at least three and maybe four and even five times. The entire- Each test actually involves several series of questioning. Each series of questioning is pretty much identical, but but the whole thing altogether per person took two hours or more.
+But you know, these lie detector tests, it's not just like they ask you a series of questions once. They actually go through it at least three and maybe four and even five times. The entire- Each test actually involves several series of questioning. Each series of questioning is pretty much identical, but the whole thing altogether per person took two hours or more.
 
 [00:45:45] Art Bell:  
 Oh boy!

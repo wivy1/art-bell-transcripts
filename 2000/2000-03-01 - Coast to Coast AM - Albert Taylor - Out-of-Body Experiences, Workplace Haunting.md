@@ -230,7 +230,7 @@ And that, ironically, that's what I run is all mills. Just kidding. There's only
 But don't you know this is how all every horror story you've ever heard how it begins?
 
 [00:29:08] Caller 1:  
-Right. That's see. That's the freaky part. And I just attributed the the sounds and stuff to you know my mind playing tricks on me.
+Right. That's see. That's the freaky part. And I just attributed the sounds and stuff to you know my mind playing tricks on me.
 
 [00:29:17] Art Bell:  
 Uh-huh.
@@ -688,7 +688,7 @@ Yeah, not very large at all.
 That's like not being there at all.
 
 [00:53:02] Albert Taylor:  
-Now think about this. Now with that small of a signature, and then you use electronic warfare; you pretty much can't tell what's going on. That's why these stealth fighters were able to go into Iraq and target their targets, destroy them, and and leave before the Iraqis even had a chance to fire at them.
+Now think about this. Now with that small of a signature, and then you use electronic warfare; you pretty much can't tell what's going on. That's why these stealth fighters were able to go into Iraq and target their targets, destroy them, and leave before the Iraqis even had a chance to fire at them.
 
 [00:53:22] Art Bell:  
 Sure.
@@ -1830,7 +1830,7 @@ It's not. It can be very, very frightening.
 Well, people who have taken LSD in negative circumstances have extremely negative experiences.
 
 [01:53:07] Albert Taylor:  
-Yeah, you can because you're open to extreme emotional levels, be it fear or love, and when you get into a fear mode, which most of us set off with that foot first, unfortunately, that that sets the tone for the experience, and and when that happens, all of a sudden your imagination, because that's something that you really have to control in the out of body experience, because you can really have a negative experience if your imagination runs amok.
+Yeah, you can because you're open to extreme emotional levels, be it fear or love, and when you get into a fear mode, which most of us set off with that foot first, unfortunately, that that sets the tone for the experience, and when that happens, all of a sudden your imagination, because that's something that you really have to control in the out of body experience, because you can really have a negative experience if your imagination runs amok.
 
 [01:53:34] Art Bell:  
 But see, what you're really preaching, though, Al, is I
@@ -2202,7 +2202,7 @@ Okay,
 So there's a reason why we're here. Okay, everyone can change. Everyone can contribute. There's truly a reason why we are here, and I would come back if nothing else to assist as many people as I possibly can to try to discover their own self-awareness or their own consciousness.
 
 [02:20:03] Caller 5:  
-Okay, now let me make an observation, if I can. Sure. My background is from a born-again belief, and I've seen enough people who are possessed with the devil to know that what what what you see is nothing more than the spiritual actuality of demon dealing with demons, and and one day, believe me, you will find that out. Have a good day.
+Okay, now let me make an observation, if I can. Sure. My background is from a born-again belief, and I've seen enough people who are possessed with the devil to know that what what what you see is nothing more than the spiritual actuality of demon dealing with demons, and one day, believe me, you will find that out. Have a good day.
 
 [02:20:27] Art Bell:  
 Well, see, he didn't want to debate that. So one of these days, what you've been seeing as this friendly little Casper guy is going to look more like something that was in Alien with the jaws and the dripping stuff.
@@ -2651,7 +2651,7 @@ Right. No, that didn't convince me at all. Nothing more. Leaving the body and mo
 But what did apparently do it was the meeting with this entity.
 
 [02:45:35] Albert Taylor:  
-Well, that plus on, like I said, July in July of 1993, I had that, and some people call it the Kundalini experience. I didn't know what it was. All I knew is, all of a sudden, my limited awareness that I thought was really broad was expanded so much and affected me so. I'm so profoundly. I had this. I really, and this is the best way I can describe it. Art. I knew beyond a shadow of a doubt I was home. I knew it, and I still do. That's what really did it for me. I knew that's where I originally came from. And and to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has has really affected me regarding something beyond just me.
+Well, that plus on, like I said, July in July of 1993, I had that, and some people call it the Kundalini experience. I didn't know what it was. All I knew is, all of a sudden, my limited awareness that I thought was really broad was expanded so much and affected me so. I'm so profoundly. I had this. I really, and this is the best way I can describe it. Art. I knew beyond a shadow of a doubt I was home. I knew it, and I still do. That's what really did it for me. I knew that's where I originally came from. And to answer the caller as far as not fearing death, what it has done is I know beyond a shadow of a doubt that when this body dies, I'm going to be accountable for the life that I've lived. So it makes me very very much aware of everything I do. I don't take anything I do for granted because I truly know that I'm going to have to answer to somebody, if not to my higher self, on how I live this life. So it to me, and I wasn't a religious person at all, in any way, shape, or form. This has has really affected me regarding something beyond just me.
 
 [02:46:47] Art Bell:  
 All right, I've got one more hour of show ahead of me, and you're welcome to stay on if you're awakened.
@@ -3196,7 +3196,7 @@ This is Leonard from Tucson.
 All right,
 
 [03:21:14] Caller 17 (Leonard):  
-Albert, I have had two partial out-of-body experiences. First time was during the Cuban Missile Crisis, and I was dreaming, and then I saw this light flash and people running, and and I was in a cataleptic state, and when I popped back into my body, it was only a partial separation. It scared me so bad that I went into my mom's bedroom and stood there for an hour. I didn't I did not know what was going on.
+Albert, I have had two partial out-of-body experiences. First time was during the Cuban Missile Crisis, and I was dreaming, and then I saw this light flash and people running, and I was in a cataleptic state, and when I popped back into my body, it was only a partial separation. It scared me so bad that I went into my mom's bedroom and stood there for an hour. I didn't I did not know what was going on.
 
 [03:21:46] Albert Taylor:  
 Right,

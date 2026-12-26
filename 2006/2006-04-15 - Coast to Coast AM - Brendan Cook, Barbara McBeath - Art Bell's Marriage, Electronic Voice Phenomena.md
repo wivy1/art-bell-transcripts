@@ -703,7 +703,7 @@ That's what you're hoping.
 Yes.
 
 [00:50:27] Art Bell:  
-Because I mean, let's face it. Your theory has merit because of those people in this world who die every day, and there are many-forty thousand, fifty, sixty, whatever-who die every day. Most of them, the great majority of them, are not children. I mean, obviously, some children die, but but more than not, people get to live out a fairly reasonably full life, right? So you wouldn't, you just wouldn't expect the percentage of children that you get otherwise.
+Because I mean, let's face it. Your theory has merit because of those people in this world who die every day, and there are many-forty thousand, fifty, sixty, whatever-who die every day. Most of them, the great majority of them, are not children. I mean, obviously, some children die, but more than not, people get to live out a fairly reasonably full life, right? So you wouldn't, you just wouldn't expect the percentage of children that you get otherwise.
 
 [00:51:01] Brendan Cook:  
 Well, and to back up Barbara's theory, there have been numerous documented reports of you know Grandpa Joe passing away, and then a few weeks later, you know his grandson sees him as you know when he was fifteen or twenty. So I mean that happens all the time. People report that all the time.

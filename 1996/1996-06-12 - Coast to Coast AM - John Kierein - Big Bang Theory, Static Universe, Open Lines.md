@@ -707,7 +707,7 @@ No, no, you misunderstand. I don't believe that everything is going away. I beli
 Well, I
 
 [01:17:13] John Kierein:  
-Can so I I don't don't think that they are expanding. The the idea of the music of the spheres here you're talking about the old pre Copernican view of the universe, I guess, that you're bringing up.
+Can so I I don't don't think that they are expanding. The idea of the music of the spheres here you're talking about the old pre Copernican view of the universe, I guess, that you're bringing up.
 
 [01:17:30] Caller 10:  
 Well, it's based on a personal experience I had, as far as a kind of an awareness, you might say, and it's way beyond what the time constraints of this program would allow to explain how I came at that conclusion. But I just wanted to know if, as far as from your standpoint, if a person could observe what you have determined exists in a static universe, if a person could observe that phenomenon or what you have determined exists in a static universe in a universe where it is expanding. Do you know
@@ -1462,7 +1462,7 @@ Uh-huh.
 That's the difference.
 
 [02:10:40] Caller 23 (Sam):  
-Well, okay. Even given that, a lot of the people that attended that function were white supremacists. I don't make that big a distinction with it. But in any event, I'm wondering now with the Fourth of July coming up, if we couldn't have some sort of take an American to lunch or something. I mean, I really, you know, you know, we've lost this community spirit, and and how do we promote love? How do we promote community? How do we promote acceptance and respect of each other? I mean, there is, you know, you hear on your program, you know, it's a delight to know that the majority of Americans, I believe, aren't bigoted and they want to do the right thing and everything. But like I just said, I just came home, and you know, when you're traveling on the streets, you look at somebody, you don't know whether you know they're going to think you're looking at them cross-eyed.
+Well, okay. Even given that, a lot of the people that attended that function were white supremacists. I don't make that big a distinction with it. But in any event, I'm wondering now with the Fourth of July coming up, if we couldn't have some sort of take an American to lunch or something. I mean, I really, you know, you know, we've lost this community spirit, and how do we promote love? How do we promote community? How do we promote acceptance and respect of each other? I mean, there is, you know, you hear on your program, you know, it's a delight to know that the majority of Americans, I believe, aren't bigoted and they want to do the right thing and everything. But like I just said, I just came home, and you know, when you're traveling on the streets, you look at somebody, you don't know whether you know they're going to think you're looking at them cross-eyed.
 
 [02:11:25] Art Bell:  
 Well, from somebody or vice

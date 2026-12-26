@@ -227,7 +227,7 @@ Now we don't know how biological they are. We don't know very much about them no
 I believe that we still have. I'm sure we do a link to your web page from my web page, and you're suggesting this full report is available now on your web page.
 
 [00:19:59] Edward A. Dames:  
-We make these reports available to the public now for a nominal price, and that it is available through through our international office, our website.
+We make these reports available to the public now for a nominal price, and that it is available through our international office, our website.
 
 [00:20:09] Art Bell:  
 I see. All right. Just very briefly, because it is so important and You said to me during a previous interview that during your military years, you began as sort of a side look to pick up images of many babies dying and the jet stream coming down to the surface. And these were things that you just picked up during the military years and did not really concentrate on because they were not your assignment. So you sort of dismissed them, which is understandable. You had a specific job to do. It must have been a disturbing vision to get then. Is that is there anything new on that? Have you looked further into that since we last talked? We
@@ -263,7 +263,7 @@ So why don't we do this kind of a project instead of others? Well, simply becaus
 All right, we clearly seem to be headed towards some sort of revelation, further revelation about Mars. How far down line do you think that will come, Major?
 
 [00:25:51] Edward A. Dames:  
-I think it will come when we either lose the the three spacecraft that are going at one Russian mission and two American spacecraft that are heading that way, or there a photography reveals moving objects on the surface, particularly in the Cydonia region. That's going to be a real revelation.
+I think it will come when we either lose the three spacecraft that are going at one Russian mission and two American spacecraft that are heading that way, or there a photography reveals moving objects on the surface, particularly in the Cydonia region. That's going to be a real revelation.
 
 [00:26:14] Art Bell:  
 All right, we're going to get the phone shortly. But when we talked earlier on the phone, you told me about one other thing your company doesn't do. And stop me if you don't want to discuss this. But it was with regard to the drug cartels.
@@ -653,7 +653,7 @@ Paradise, California. All right. Let's say you had a top secret government proje
 Ah, interesting question.
 
 [01:00:30] Edward A. Dames:  
-There's no way to block it. There's there's no way to block it. There's plenty of ways to find out that they are doing that and what they know, but there isn't any way to block it. We actually ran into this in the 70s when the Secret Service who who had gotten the whole of a Defense Intelligence Agency report on Soviet psychotronics, walked into our unit and asked if President Reagan was under any threat by a foreign government, Czechs or the Russians at that time psychotronically. What I did was order our team to turn our attention to hunting down other agencies like ourselves, other units like ourselves, and we. That's how we found our Russian counterparts that way. What we discovered was that even though they were training and attempting to stop hearts and do other things like that using minds, unsuccessfully, they were not doing that, but they were successful in gaining information the same way and similar fashion that our team was used. So we reported back to the Secret Service that President Reagan's life or physical well being was not being threatened, but that everything he was doing could be discerned. And they were very happy with that and went back home because that was not their particular concern about whether or not the secrets were being lost. They were worried about about the president's well being.
+There's no way to block it. There's there's no way to block it. There's plenty of ways to find out that they are doing that and what they know, but there isn't any way to block it. We actually ran into this in the 70s when the Secret Service who who had gotten the whole of a Defense Intelligence Agency report on Soviet psychotronics, walked into our unit and asked if President Reagan was under any threat by a foreign government, Czechs or the Russians at that time psychotronically. What I did was order our team to turn our attention to hunting down other agencies like ourselves, other units like ourselves, and we. That's how we found our Russian counterparts that way. What we discovered was that even though they were training and attempting to stop hearts and do other things like that using minds, unsuccessfully, they were not doing that, but they were successful in gaining information the same way and similar fashion that our team was used. So we reported back to the Secret Service that President Reagan's life or physical well being was not being threatened, but that everything he was doing could be discerned. And they were very happy with that and went back home because that was not their particular concern about whether or not the secrets were being lost. They were worried about the president's well being.
 
 [01:02:00] Art Bell:  
 His physical well being, yes.

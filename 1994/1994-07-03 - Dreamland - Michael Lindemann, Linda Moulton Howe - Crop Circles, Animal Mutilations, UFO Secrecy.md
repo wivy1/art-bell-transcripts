@@ -476,7 +476,7 @@ We're sorry, but due to satellite transmission problems, Talk Radio 102 FM prese
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll-free, at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222, or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:51:26] Art Bell:  
-Now again, here I am. Michael Lindemann is my guest. He's from the 2020 Group, which is an organization that looks at current trends and predict, predicts future probabilities. I guess that'd be a good way to put it. We're talking about the, the UFO phenomenon, the visitations we're having and, according to Michael, may have had for a very, very long time. And we're going back to it right now. We will begin to take calls shortly.
+Now again, here I am. Michael Lindemann is my guest. He's from the 2020 Group, which is an organization that looks at current trends and predict, predicts future probabilities. I guess that'd be a good way to put it. We're talking about the UFO phenomenon, the visitations we're having and, according to Michael, may have had for a very, very long time. And we're going back to it right now. We will begin to take calls shortly.
 
 Michael, a couple of things that I want to cover with you. You have a current project going on. What was it? You told me about it, and I'm terribly sorry. I've forgotten.
 
@@ -1221,7 +1221,7 @@ Grants Pass, Oregon. Yes.
 [01:43:09] Caller 9:  
 I personally think that aliens are a lot of garbage, and the reason being that the human mind, I see, is the most powerful tool in the universe, and because of its power, it can create or conjure up, or any number of ways you want to express it, phenomenon.
 
-Now, the other thing is that, in addition to that, I see that man has always been in the universe on the earth, and because of that, there have been many cultures, there have been many civilizations, and, and quite possibly these artifacts and phenomenon that we've been finding are a result of these past civilizations.
+Now, the other thing is that, in addition to that, I see that man has always been in the universe on the earth, and because of that, there have been many cultures, there have been many civilizations, and quite possibly these artifacts and phenomenon that we've been finding are a result of these past civilizations.
 
 [01:44:06] Art Bell:  
 All right. What about it, Michael? Monsters from the id?

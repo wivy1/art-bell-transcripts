@@ -238,7 +238,7 @@ And if they were able to kill with the mind, then our CIA and NSA and whoever yo
 No, you don't. But then you also have to ask yourself whether that was a completely healthy frog. So there were a lot of unanswered questions left hanging about, and in the remote viewing community, military, in our group, it's a subject of discussion, but it's not anything that we're working on.
 
 [00:12:39] Art Bell:  
-See, that's where I have a really hard time with this. You gotta, you gotta love our government, mostly. I mean, anyway, our Constitution, our Bill of Rights, and all that. But you and I both know, if you can kill with the mind, they would, they, they'd be all over that, Beverly. They would no more let go of that than the man in the moon, and and they'd be doing it today, and and probably they are doing it today if it's real.
+See, that's where I have a really hard time with this. You gotta, you gotta love our government, mostly. I mean, anyway, our Constitution, our Bill of Rights, and all that. But you and I both know, if you can kill with the mind, they would, they, they'd be all over that, Beverly. They would no more let go of that than the man in the moon, and and they'd be doing it today, and probably they are doing it today if it's real.
 
 [00:13:07] Beverly Jaegers:  
 Well, it was real there. They said it was. That was the information coming in from the USSR at the time, and it was very intriguing. But I was really more interested in the remote viewing and other aspects of this.
@@ -1291,7 +1291,7 @@ These are serious people doing serious work.
 Huh.
 
 [01:16:11] Beverly Jaegers:  
-Which is what we're doing, but you see, first time they didn't know where I was coming from, and because what I learned was older, it came from the the original Soviet source.
+Which is what we're doing, but you see, first time they didn't know where I was coming from, and because what I learned was older, it came from the original Soviet source.
 
 [01:16:24] Unknown Speaker 2:  
 Mm
@@ -1804,7 +1804,7 @@ Well, who owns your mind? You do. You have to realize that it can be shut off. Y
 Same way.
 
 [01:41:22] Art Bell:  
-You know, I kind of join with the caller in this because I have had one inescapable precognitive event in my life. I've had, you know, two or three now events that fall into this category, and I was never in control of any of them, Beverly. They just happened, and and they happened against my will. I didn't think about it. I wasn't thinking about it. I wasn't considering it. Boom! It just happened. And so I don't know how how you would turn something like that off.
+You know, I kind of join with the caller in this because I have had one inescapable precognitive event in my life. I've had, you know, two or three now events that fall into this category, and I was never in control of any of them, Beverly. They just happened, and they happened against my will. I didn't think about it. I wasn't thinking about it. I wasn't considering it. Boom! It just happened. And so I don't know how how you would turn something like that off.
 
 [01:41:56] Beverly Jaegers:  
 You have to take control of it, and you have to tell yourself that you need to shut that off. Now, if you're talking about your Eiffel Tower thing,

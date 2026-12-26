@@ -500,7 +500,7 @@ Well, there are various threats, and I don't want to. I won't bore you too much 
 8.1.
 
 [00:44:11] Peter Hadfield:  
-8.1. Now, this is because of the the Richter scale, the way it works, that's going to be about 30 times as big as the one that you felt.
+8.1. Now, this is because of the Richter scale, the way it works, that's going to be about 30 times as big as the one that you felt.
 
 [00:44:18] Art Bell:  
 Right,
@@ -629,7 +629,7 @@ It's not part of the constitution. There's no Freedom of Information Act, for ex
 Well, gee, it sounds like the Japanese really are becoming Americanized in that regard. Anyway.
 
 [01:01:44] Peter Hadfield:  
-Well, I guess I mean in the States you have alternative sources, at least like oil. They don't have that here, and they see that as a huge problem. I mean, you know, the answer perhaps should be freer trade, but the the Japanese have still the kind of mentality, the island mentality, that they have to be self-sufficient. They've got to be self-sufficient in rice. They have to be self-sufficient in energy. So they have this goal, and because they've got this goal, they find it very difficult to give out information which might lead people to think that the nuclear industry here is not safe.
+Well, I guess I mean in the States you have alternative sources, at least like oil. They don't have that here, and they see that as a huge problem. I mean, you know, the answer perhaps should be freer trade, but the Japanese have still the kind of mentality, the island mentality, that they have to be self-sufficient. They've got to be self-sufficient in rice. They have to be self-sufficient in energy. So they have this goal, and because they've got this goal, they find it very difficult to give out information which might lead people to think that the nuclear industry here is not safe.
 
 [01:02:18] Art Bell:  
 Well, you certainly would think, with the history of that Japan has at the end of the Second World War, their attitude about freedom of information regarding things nuclear would be a little bit different. But in fact, during the incident you just described, the reporting was woefully, what be the right word? Inadequate. Not not. Inadequate,
@@ -800,7 +800,7 @@ I will be. I don't want to take your audience away from you, but if anyone is li
 10 o'clock in the morning. So we're going to get to see this thing swing around the world. I guess it begins somewhere in the Marshall Islands or something out in the middle of Pacific.
 
 [01:25:45] Peter Hadfield:  
-Yes, or whichever dateline you care to pick. With all these islands that are arguing about where it should be, Tokyo is going to be one of the the first big cities to be hit. Sydney, of course, will be an hour ahead of us.
+Yes, or whichever dateline you care to pick. With all these islands that are arguing about where it should be, Tokyo is going to be one of the first big cities to be hit. Sydney, of course, will be an hour ahead of us.
 
 [01:25:59] Peter Hadfield:  
 But then Tokyo will be next, and it'll be very interesting to see, you know, what happens here. I'll tell you one thing, Art. I don't know. You know, people have the impression this is a very technologically advanced country, and I hate to disillusion you, but it ain't. They are very ill prepared, or they were very ill prepared for Y2K, along the lines that I mentioned. But there is also, you know, a lack of computerisation in this country, which is quite frightening.

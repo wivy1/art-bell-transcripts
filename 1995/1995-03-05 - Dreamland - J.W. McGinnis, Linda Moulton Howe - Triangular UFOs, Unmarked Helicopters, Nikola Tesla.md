@@ -535,7 +535,7 @@ All right, I'll look forward to that, and I'll- I'll make-
 I'll give you those- I'll give you those frequencies because I guess you're right. People ought to know about them. But this is something that we have a number of satellites, for instance, that they're constantly bombarding everything beneath them with a radio signal, and some of it can be harmful and can be persuasive. It can change your behavioral pattern.
 
 [00:47:20] Art Bell:  
-All right, now there there is a great controversy, Mr. McGinnis, in America now about just the the regular carriers of electricity, and people are suggesting that it it may cause cancer.
+All right, now there there is a great controversy, Mr. McGinnis, in America now about just the regular carriers of electricity, and people are suggesting that it it may cause cancer.
 
 [00:47:34] J.W. McGinnis:  
 Well, absolutely, you're talking about electromagnetic fields.
@@ -586,7 +586,7 @@ We find people that are withholding technology under the premise that it could h
 
 And I, I myself am an advocate of a resonant frequency that would destroy the cancer cell. And there are people out there doing it, and it is something that will be released. I don't know how long, how much longer, they can hold the technology back. It's just one of a number of them that are available to us.
 
-And you know, I think the the cure or control of cancer is about as important as anything. Cancer has torn apart more homes than anything that you can think of.
+And you know, I think the cure or control of cancer is about as important as anything. Cancer has torn apart more homes than anything that you can think of.
 
 [00:50:51] Art Bell:  
 It surely is true, and

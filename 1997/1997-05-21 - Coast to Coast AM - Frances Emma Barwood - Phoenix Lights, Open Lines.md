@@ -1515,7 +1515,7 @@ Yeah.
 Just that little escapade there cost me $150, suspended bust. They took my weapon away from me for six months, and took my driver's license away from me, and I didn't get all that reinstated till a month before I got out of service. You know, it-
 
 [01:52:11] Art Bell:  
-Well, I look. Let me tell you something. I have serious questions about women in the military, period. And I have asked these questions before, and I get a lot of argument about it. And I know they now comprise a significant percentage of our military and are very necessary to what we do. But in combat situations, I don't know that I'm. Have any of you seen a movie? It's currently making the pay-per-view rounds, and I'm sitting here trying to think of the the name of it right now. It's a very good movie. It'll occur to me shortly, about the Gulf War and about a captain who flew a helicopter. And actually, it portrayed her. Well, I, you know, I don't want to tell you the plot of the movie. But it's worth seeing in view of what is going on right now. I highly recommend it, and I will go and get the name of the movie, or somebody will fax it to me. A very very good movie, by the way. West of the Rockies. You're on the air. Hello.
+Well, I look. Let me tell you something. I have serious questions about women in the military, period. And I have asked these questions before, and I get a lot of argument about it. And I know they now comprise a significant percentage of our military and are very necessary to what we do. But in combat situations, I don't know that I'm. Have any of you seen a movie? It's currently making the pay-per-view rounds, and I'm sitting here trying to think of the name of it right now. It's a very good movie. It'll occur to me shortly, about the Gulf War and about a captain who flew a helicopter. And actually, it portrayed her. Well, I, you know, I don't want to tell you the plot of the movie. But it's worth seeing in view of what is going on right now. I highly recommend it, and I will go and get the name of the movie, or somebody will fax it to me. A very very good movie, by the way. West of the Rockies. You're on the air. Hello.
 
 [01:53:24] Caller 14:  
 Yes, that would be Courage Under Fire.
@@ -2686,7 +2686,7 @@ That's very nice, and it's very it's very correct. It's the buzz inside of talk 
 Well, this is something I've heard you mention numerous times.
 
 [02:47:44] Art Bell:  
-A zillion times, right? A million times. And and the answer is, politics is part of life, but it's only part of life. It's not all of life. And when you look at talk radio, pretty much, it's treated as though it's the only thing there is in life. You know, by most of the talk show hosts. Right. And I simply figured out that was no longer true a couple of years ago and stopped doing it.
+A zillion times, right? A million times. And the answer is, politics is part of life, but it's only part of life. It's not all of life. And when you look at talk radio, pretty much, it's treated as though it's the only thing there is in life. You know, by most of the talk show hosts. Right. And I simply figured out that was no longer true a couple of years ago and stopped doing it.
 
 [02:48:09] Caller 26 (Don):  
 Do you ever do any shortwave listening, Art?

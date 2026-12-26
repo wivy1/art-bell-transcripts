@@ -674,7 +674,7 @@ I contacted our county and state health departments, and they said there were to
 Particular symptom, I'm not familiar with. Now,
 
 [01:08:07] Art Bell:  
-All right. Well, anyway, isn't that exactly what they said for years before they discovered the AIDS virus. There are just too many different things. Opportunistic diseases were killing people, and they didn't put it all together until until they discovered the AIDS virus. Whether it was in France or here, a lot of controversy about that, I guess France. But until then, they dismissed all of it, didn't they? They
+All right. Well, anyway, isn't that exactly what they said for years before they discovered the AIDS virus. There are just too many different things. Opportunistic diseases were killing people, and they didn't put it all together until they discovered the AIDS virus. Whether it was in France or here, a lot of controversy about that, I guess France. But until then, they dismissed all of it, didn't they? They
 
 [01:08:33] Joyce Riley:  
 Certainly did. And the problem with the Gulf War illness is the very same thing. Gee, your complaints are too strange. We can't identify them. That's what I was told, and I would not accept that response. I would not accept that answer. But too many Gulf War veterans did. They believed, well, maybe I am under stress. Maybe my marriage is a problem since I got back from the Gulf War. But now we have the children getting this disease, the very same symptoms the parents have, and we haven't even touched on the incredible deformities that we are seeing in the Gulf War veterans.
@@ -764,7 +764,7 @@ How much of a database have you built so far?
 Well, I hesitate to disclose a lot of this because I am concerned that certain people will want to get access to that database. But I will tell you that it's well over 500 individuals that have contacted me that are quite ill. Well over five hundred.
 
 [01:17:17] Art Bell:  
-Then you probably are able to see because because of the fact that nobody will admit this, they really haven't begun to put together a database that an average medical doctor can get his hands on, have they?
+Then you probably are able to see because of the fact that nobody will admit this, they really haven't begun to put together a database that an average medical doctor can get his hands on, have they?
 
 [01:17:29] Joyce Riley:  
 No, they haven't. The Pentagon has, but they will not release it. The Pentagon has approximately now. Every time I call them, they give me a different figure, but cumulatively, about one hundred and sixty thousand Gulf War veterans have petitioned the VA or the Persian Gulf Registry to tell them that they are ill. One hundred and sixty thousand. By the way, as I mentioned before, none of them have been treated by the VA. They are simply being examined and evaluated, which is exactly what Dr. Stephen Joseph said on TV tonight. we examine the troops.
@@ -1367,7 +1367,7 @@ And the voicemail, which is presently full, and it's going to be completely out 
 Okay, and let me give out a one eight hundred number if you want to order the video with a one eight hundred number two zero one seven eight nine two. That's 1-800-201-7892 to get the video or the document package. The document package is about 100 pages, and we ask for a $10 donation, and that's the document that I have been telling you about. The support, the information that I'm giving you. Okay,
 
 [01:54:34] Art Bell:  
-And you've got all the things you've been talking about this morning, the the bill numbers, and do you also include evidence like the lot numbers of that stuff that went to Saddam?
+And you've got all the things you've been talking about this morning, the bill numbers, and do you also include evidence like the lot numbers of that stuff that went to Saddam?
 
 [01:54:46] Joyce Riley:  
 Yes, I do.

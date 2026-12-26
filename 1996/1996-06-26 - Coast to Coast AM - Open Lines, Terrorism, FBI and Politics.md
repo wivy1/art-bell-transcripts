@@ -850,7 +850,7 @@ That's my point.
 And you know, just
 
 [01:06:34] Art Bell:  
-So as as president, then how would he position himself? I don't think that is at all clear.
+So as president, then how would he position himself? I don't think that is at all clear.
 
 [01:06:42] Caller 14 (Ron):  
 Well, he's following, and he's made this known to his people, and it's kind of leaked out that he's following the Richard Nixon strategy, and that is for the primary you go to the right, for the general election you go to the center to win the election.
@@ -1453,7 +1453,7 @@ All right, stay right there. We're talking to a guy who's seen Independence Day.
 Once again, here I am, and here's the man who's seen Independence Day back on the air again, sir. Okay. Thank you for holding. I I'm so jealous. Okay. I love to see that movie, and it was you're saying it will not disappoint us.
 
 [01:45:00] Caller 22 (Joe):  
-Absolutely not. The characterizations were were just fabulous. Will Smith, known to most of your audience as the Fresh Prince of Bel-Air, does a star turn as a Marine Corps fighter pilot who is one of the heroes in the story. Jeff Goldblum, right? Another one of the the main characters and a hero in the story.
+Absolutely not. The characterizations were were just fabulous. Will Smith, known to most of your audience as the Fresh Prince of Bel-Air, does a star turn as a Marine Corps fighter pilot who is one of the heroes in the story. Jeff Goldblum, right? Another one of the main characters and a hero in the story.
 
 [01:45:25] Art Bell:  
 I've got to ask you this: How how satisfying is it seeing the White House blown into little matchstick-sized pieces on the big screen?
@@ -1758,7 +1758,7 @@ We've got to come along and take care of very, very carefully. I mean, you Repub
 I see,
 
 [01:59:52] Caller 27 (Monterey Dave):  
-And you know, these Republicans have been so mobilized. You got all these Republican conservatives out there in their homespun dresses, and you can count the number of teeth in their head by in one hand. I mean, you guys just put in the the ignominious hundred and fourth Congress. What do you expect?
+And you know, these Republicans have been so mobilized. You got all these Republican conservatives out there in their homespun dresses, and you can count the number of teeth in their head by in one hand. I mean, you guys just put in the ignominious hundred and fourth Congress. What do you expect?
 
 [02:00:13] Art Bell:  
 Well, I guess I expected too much from the American people.
@@ -2054,7 +2054,7 @@ Too too long an acronym. There's a problem with it right there.
 Well, how about the United Earth Committee? That's better. Okay, United Earth Committee. Well, I figure there's four laws.
 
 [02:23:11] Art Bell:  
-See, the the liberals have a way of coming up with good acronyms like Earth First. You know, I mean that has a real ring to it. Even though it it politically is off the left bank, it has a good ring. They're good with acronyms. Earth First. It has kind of a ring to it. Everybody would say that. It's like saying Motherhood First, right? Earth First. It sounds so good. West of the Rockies, you're on the air.
+See, the liberals have a way of coming up with good acronyms like Earth First. You know, I mean that has a real ring to it. Even though it it politically is off the left bank, it has a good ring. They're good with acronyms. Earth First. It has kind of a ring to it. Everybody would say that. It's like saying Motherhood First, right? Earth First. It sounds so good. West of the Rockies, you're on the air.
 
 [02:23:37] Caller 32 (Clyde):  
 Hi, Art. This is Clyde over here in Las Vegas.
@@ -2296,7 +2296,7 @@ Yeah, they had this thing on TV one time, and the Starlite- it's like some sort 
 Yeah.
 
 [02:36:12] Caller 36 (Karen):  
-And it can't be destroyed. And supposedly, like NASA offered him like sixteen million for the the copyright on it.
+And it can't be destroyed. And supposedly, like NASA offered him like sixteen million for the copyright on it.
 
 [02:36:23] Caller 36 (Karen):  
 It's kind of interesting. I don't know. I've never heard of anything since then.

@@ -1072,7 +1072,7 @@ It. I'd never thought of that. Oh
 Yes.
 
 [01:23:21] Art Bell:  
-Now, in movies about vampires, they will show vampires going out and let's say I think I saw the Anne Rice movie, Interview with the Vampire, and and really the vampire didn't want to kill people, so the vampire would go out and first take the blood of rats, take the blood of animals, small animals, that kind of thing, but inevitably, inevitably was drawn to human blood.
+Now, in movies about vampires, they will show vampires going out and let's say I think I saw the Anne Rice movie, Interview with the Vampire, and really the vampire didn't want to kill people, so the vampire would go out and first take the blood of rats, take the blood of animals, small animals, that kind of thing, but inevitably, inevitably was drawn to human blood.
 
 [01:23:48] Caller 15:  
 Yeah, I don't blame him.
@@ -1561,7 +1561,7 @@ Yes, exactly.
 Yeah.
 
 [01:43:47] Caller 18 (Peter):  
-Now among among my brethren, we don't see anything evil about it.
+Now among my brethren, we don't see anything evil about it.
 
 [01:43:54] Art Bell:  
 I understand. Have you brought others into this same situation?

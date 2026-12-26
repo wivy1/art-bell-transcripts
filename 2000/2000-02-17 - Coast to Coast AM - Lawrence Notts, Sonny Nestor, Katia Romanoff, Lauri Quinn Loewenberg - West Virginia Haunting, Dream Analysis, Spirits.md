@@ -1037,7 +1037,7 @@ Because it is a frightening experience.
 Even though you know this is your house that you built it, I understand that. But at the time your mom leaves, at the time your fiance leaves, by then your life's kind of falling apart around you over this thing. And it must take an awful lot of will or stubbornness, I don't know which you are, willful or stubborn or both, to stay there. And I don't know what you're trying to do now. Make peace with it, fight it out, what?
 
 [00:54:30] Lawrence Notts:  
-Basically, I'm trying to outlast it. I'm in hopes it'll get tired and go away. I've been hoping that for quite a while, but but I found something recently, in all honesty, that that has helped me survive with it.
+Basically, I'm trying to outlast it. I'm in hopes it'll get tired and go away. I've been hoping that for quite a while, but I found something recently, in all honesty, that that has helped me survive with it.
 
 [00:54:51] Art Bell:  
 And that is what?
@@ -1859,7 +1859,7 @@ Rather, rather enjoyable, actually.
 And remember, they come to balance our sexual energies.
 
 [01:53:36] Art Bell:  
-They're generally big teases, you know. Dreams are big teases, but but not always. Sometimes you justify a cigarette when you wake up, you know.
+They're generally big teases, you know. Dreams are big teases, but not always. Sometimes you justify a cigarette when you wake up, you know.
 
 [01:53:52] Art Bell:  
 So there's a lighter side to dreaming too, and that that really is a lighter side. Sometimes, and I was talking to my wife about this earlier tonight. She said she's she's her she's been awakened at times by my laughing. I wake myself up. Dead asleep, dead asleep. But she wakes up, and I'm laughing.
@@ -2381,7 +2381,7 @@ Hello, Lisa.
 Good morning. I have a quick question about dreams. I've always been curious about people who've never seen before, blind people. I know we dream in imagery, colors. I'm wondering if there's been any studies, or if you've heard of any studies done on blind people who've never seen before, how they dream. Definitely, there have been many studies done on this.
 
 [02:26:04] Lauri Quinn Loewenberg:  
-Blind people do not see in their dreams unless they were stricken with blindness after after having been sighted. It's sad. Would be so nifty if they would.
+Blind people do not see in their dreams unless they were stricken with blindness after having been sighted. It's sad. Would be so nifty if they would.
 
 [02:26:16] Katia Romanoff:  
 We had a blind lady call in on the last show we did, who was blind since birth, and said that she did see.

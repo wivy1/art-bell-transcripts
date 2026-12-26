@@ -809,7 +809,7 @@ The richer the richer person.
 No no no no, rich or poor it doesn't matter. Doesn't matter. Between you and me and and the Holy Spirit as we say, most of the big big exorcisms we've done are very well off, well healed people, well educated people.
 
 [01:11:02] Art Bell:  
-But that begins to suggest there is a profile. Or or does it mean that the poor cannot afford?
+But that begins to suggest there is a profile. Or does it mean that the poor cannot afford?
 
 [01:11:07] Malachi Martin:  
 No no. But then no. But then we have a whole galaxy of ordinary people working clerical workers, blue collar workers, factory workers, road workers, construction workers, of all types, faiths, and description. No, there's no profile. We tried it. We tried every possible balancer, and we had a statistician working with us, and she was great. She knew exactly what to do with statistics and database facts. The the. That's the first thing. Why me? Is it's your particular fault? Because by the way, nobody is ever possessed or obsessed unless they say yes.

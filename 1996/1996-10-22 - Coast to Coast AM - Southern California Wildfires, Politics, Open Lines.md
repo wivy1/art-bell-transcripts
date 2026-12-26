@@ -1161,7 +1161,7 @@ My goodness, the stories are just unbelievable.
 I'd love to ask him about the baby milk factory.
 
 [00:52:14] Caller 15 (Matt):  
-His book-he, you know-that's the thing. You know, everybody was giving Peter Arnett a hard time over there during, you know, the Gulf War. How he was sympathizing and all this, and and he gives his side. You know, he gives his side of the story very well in that.
+His book-he, you know-that's the thing. You know, everybody was giving Peter Arnett a hard time over there during, you know, the Gulf War. How he was sympathizing and all this, and he gives his side. You know, he gives his side of the story very well in that.
 
 [00:52:28] Art Bell:  
 No, he would be a very, very good interview. And he maintains it was a baby milk factory. Ah well.

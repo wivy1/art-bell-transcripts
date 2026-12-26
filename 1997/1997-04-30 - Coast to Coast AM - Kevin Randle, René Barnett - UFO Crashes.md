@@ -284,7 +284,7 @@ Right.
 But Kevin, is there any, in your opinion, legitimate footage of aliens?
 
 [00:20:50] Kevin Randle:  
-Oh, I think the alien autopsy film that Ray Santilli and the boys has probably a fake. They're operating as if they know something about the film and they don't want us to know, and and have do it done everything in their power to make sure that we don't get sufficient information about it to make any kind of a a pronouncement. We also have to take a look at it from the point of view: is it's not incumbent upon us to prove that film a fake, but Ray Santelli should provide us with the information so that it can be authenticated. He's failed to do so. But there are some interesting things out there, some interesting photographs, some interesting things out there for us to take a look at.
+Oh, I think the alien autopsy film that Ray Santilli and the boys has probably a fake. They're operating as if they know something about the film and they don't want us to know, and and have do it done everything in their power to make sure that we don't get sufficient information about it to make any kind of a pronouncement. We also have to take a look at it from the point of view: is it's not incumbent upon us to prove that film a fake, but Ray Santelli should provide us with the information so that it can be authenticated. He's failed to do so. But there are some interesting things out there, some interesting photographs, some interesting things out there for us to take a look at.
 
 [00:21:37] Art Bell:  
 Oh, that's a non-committal answer. It's fine. What about this latest footage of an ET supposedly being interviewed at Area 51, I'm sure you've seen that, or seconds of it, or portions of a second.
@@ -562,7 +562,7 @@ Well, the the Randle report is looking at UFO investigations in the 1990s and ho
 Yeah, but what's driving me nuts is they've done the analysis of Art's Parts, and we know enough. I mean, we've been underway with this for over a year now. It went to Carnegie, it re-radiated, and I forget. I'd have to get the report. Sixty times the amount of radiation that should have been coming from it. They at Carnegie in Washington, they've documented that for us. We paid for it, and nobody has been able to duplicate it. Nobody understands it. It's absolutely anomalous. But where have we gone with it? I mean, why hasn't somebody come and said, " My God, you've got something here, some hard physical evidence. It really is but they haven't.
 
 [00:53:17] Kevin Randle:  
-I think we take a look at the news media as a responsible entity, or or the scientific community. We have an awful lot of people out there who have spent their careers building their credibility, and they don't want to lose their credibility by investigating flying saucers for crying out loud. You're not telling me you believe in those little green men, are you? And that and what we see is when a story is assigned to a reporter about UFOs, we always find the reporter finding the the most un uncredible person to talk to. Like the Operation Right to Know did their march in Washington, and the reporters interviewed the lady who had manifested herself on 16 alien spacecraft.
+I think we take a look at the news media as a responsible entity, or the scientific community. We have an awful lot of people out there who have spent their careers building their credibility, and they don't want to lose their credibility by investigating flying saucers for crying out loud. You're not telling me you believe in those little green men, are you? And that and what we see is when a story is assigned to a reporter about UFOs, we always find the reporter finding the the most un uncredible person to talk to. Like the Operation Right to Know did their march in Washington, and the reporters interviewed the lady who had manifested herself on 16 alien spacecraft.
 
 [00:54:03] Art Bell:  
 They're going to go for somebody with a metal hat, a little twirly thing.
@@ -784,7 +784,7 @@ I know it.
 You know, I had a fellow who said he went to a book signing by Jimmy Carter, and he actually managed to make eye contact with Jimmy Carter and asked him that question, and tears formed in Carter's eyes.
 
 [01:15:32] Kevin Randle:  
-What What we understand is they revealed the truth to Carter, and and it was of a nature that he just felt he couldn't pass it along to the rest of us.
+What What we understand is they revealed the truth to Carter, and it was of a nature that he just felt he couldn't pass it along to the rest of us.
 
 [01:15:46] Art Bell:  
 Can you imagine in your mind what they could have told him that would have been so incredible, that Jimmy Carter, who whatever else he was, was an honest guy, put that kind of silence across him. What could they have told him that would have been so serious, Kevin?
@@ -817,7 +817,7 @@ But again, it is speculation, completely and totally speculative. My favorite th
 All right, try this one out for size, Art. This suggestion may have already been tried, but I haven't heard of it. Why not have the top ufologists file a suit against the government in order to call witnesses to present the evidence? Short of that, why not get with some production company, broadcast a live trial with real attorneys and a real jury, and present the evidence live, not rehearsed. Get a real judge, present the evidence in a court setting. If the evidence is there, present it in a forum that will affect the most people. Broadcast the trial during the day, and I'll bet the press would love it. If you do that, you in effect take it away from the tabloids. Have it live, not scripted. Have it take time, like the OJ trial, so it can sink in. Kind of a good idea. I wonder if anybody's thought of it, and if they haven't, there is the idea. Would that be one approach?
 
 [01:20:49] Kevin Randle:  
-It certainly would be one approach, but we have to remember that we're dealing with a scientific question as opposed to a legal question, and and the other thing that we always have to look at is what I find particularly persuasive in the way of evidence may not be sufficient to persuade you, or what you find to be persuasive may not be sufficient to persuade
+It certainly would be one approach, but we have to remember that we're dealing with a scientific question as opposed to a legal question, and the other thing that we always have to look at is what I find particularly persuasive in the way of evidence may not be sufficient to persuade you, or what you find to be persuasive may not be sufficient to persuade
 
 [01:21:11] Art Bell:  
 Me. Witness the outcome of the OJ trial.
@@ -1105,7 +1105,7 @@ All right. Yell into that phone for us. You're not too loud.
 Okay. My question for Kevin is, he wrote a book called The October Scenario, and if unless I'm not understanding the book properly, it seemed at the time that he was arguing the case that the only valid saucer sightings were those, or the only occupant encounters that were valid were those that took place in October of 1973. Yet to hear him tonight, he seems to be singing a different song altogether. Does he have any comment? Could he elaborate on on what his mindset was at the time and how it has changed?
 
 [01:41:36] Kevin Randle:  
-Absolutely, you're absolutely correct. In in when when I wrote the October scenario, the idea that I had was we had been so busy arguing about the reality of the phenomenon when it really happened to us in October of 1973, we were so busy with the reality that we didn't take time to see what was actually going on. Since I wrote that book, I have continued my investigations and have been presented with evidence that persuaded me that there were other very valid UFO sightings. Roswell, of course, being the granddaddy of them all. And so I, when when people present me with that book now and say, well, can you give me an autograph? I normally write into it very good information, but the theory is badly flawed. So the theory the theory has been disproven. So you ignore the few pages that deal with the theory about only October of 1973 being a valid UFO sightings, and take a look at the information that is presented in in the other arenas. So that's a theory that I had developed, and and it just didn't pan out.
+Absolutely, you're absolutely correct. In in when when I wrote the October scenario, the idea that I had was we had been so busy arguing about the reality of the phenomenon when it really happened to us in October of 1973, we were so busy with the reality that we didn't take time to see what was actually going on. Since I wrote that book, I have continued my investigations and have been presented with evidence that persuaded me that there were other very valid UFO sightings. Roswell, of course, being the granddaddy of them all. And so I, when when people present me with that book now and say, well, can you give me an autograph? I normally write into it very good information, but the theory is badly flawed. So the theory the theory has been disproven. So you ignore the few pages that deal with the theory about only October of 1973 being a valid UFO sightings, and take a look at the information that is presented in the other arenas. So that's a theory that I had developed, and and it just didn't pan out.
 
 [01:42:38] Caller 8:  
 Okay, thank you.
@@ -1201,7 +1201,7 @@ I'm calling now, about 100 miles west of Memphis, Tennessee.
 All right.
 
 [01:46:09] Kevin Randle:  
-Well, I think one of the things before before I answer the question, we need to point out is that we are getting these government agencies that had ignored us to this point to actually respond to us. And I think again of the Air Force report in September of 1995, where they came out with their cockamamie Project Mogul explanation. But what is more important than that is why does the Air Force suddenly feel compelled to respond to a bunch of UFO nuts? If there's nothing to the Roswell case, what do they care what we think?
+Well, I think one of the things before I answer the question, we need to point out is that we are getting these government agencies that had ignored us to this point to actually respond to us. And I think again of the Air Force report in September of 1995, where they came out with their cockamamie Project Mogul explanation. But what is more important than that is why does the Air Force suddenly feel compelled to respond to a bunch of UFO nuts? If there's nothing to the Roswell case, what do they care what we think?
 
 [01:46:40] Art Bell:  
 Well, they are a publicly funded agency. NASA is, and and so they do. When they begin to get enough faxes and enough feedback, they begin to care.
@@ -1288,7 +1288,7 @@ He was he was ahead of the Project Blue Book. He was assigned there either in la
 Oh, he was not the head of Blue Book. He was the head of NICAP, the National Investigations Committee on Aerial Phenomena.
 
 [01:49:39] Caller 11:  
-Well, I was considered a Blue Book, but anyway, I read some of his the writings, and I really never got too much off of it because I could get other information that was much better than than what I got out of Project Blue Book and so forth.
+Well, I was considered a Blue Book, but anyway, I read some of his the writings, and I really never got too much off of it because I could get other information that was much better than what I got out of Project Blue Book and so forth.
 
 [01:49:50] Kevin Randle:  
 If if if Art Bell could get Major Keyhoe on his program, it would be a real coup because the man's been dead for a number of years.
@@ -1413,7 +1413,7 @@ And then Blue Book was closed down, and they said we don't investigate UFOs anym
 Project Moon Dust, interesting name. What was that?
 
 [01:55:31] Kevin Randle:  
-Moon Dust was put together to recover returning space debris of foreign manufacture or unknown origin, and of course, unknown origin could refer to UFOs. But documentation recovered that says Project Moon Dust clearly dealt with UFOs. So while they might not only be picking up Soviet satellites that fell somewhere, and not necessarily in the United States, but anywhere in the world, they also part of the mission could be recovering alien technology. And and their UFO mission is well documented now through Freedom of Information documents that have come through the State Department, things like that.
+Moon Dust was put together to recover returning space debris of foreign manufacture or unknown origin, and of course, unknown origin could refer to UFOs. But documentation recovered that says Project Moon Dust clearly dealt with UFOs. So while they might not only be picking up Soviet satellites that fell somewhere, and not necessarily in the United States, but anywhere in the world, they also part of the mission could be recovering alien technology. And their UFO mission is well documented now through Freedom of Information documents that have come through the State Department, things like that.
 
 [01:56:09] Art Bell:  
 We had a bunch of very interesting revelations that came one after the other. The microbial life on the Mars rock in the Mars rock, the water on the Moon that we discovered with SDI technology, and then of course NASA up on Nightline. This is where they're going to have a hard time jumping up and down about the pictures that they've got from Europa, where they believe there is a high probability that there could be life. I mean, they were just on Nightline jumping up and down about it.
@@ -1534,7 +1534,7 @@ Not that one specifically, but I've heard similar things. A UFO made an appearan
 Eighty thousand.
 
 [02:06:59] Kevin Randle:  
-80,000 people saw this thing, and so the air force, the air force, and the government would have us believe that UFO sightings are very rare and very few people see them. And and the less education you have, the less sophistication you have, the more likely you are to see flying saucers. And the evidence just doesn't bear that out.
+80,000 people saw this thing, and so the air force, the air force, and the government would have us believe that UFO sightings are very rare and very few people see them. And the less education you have, the less sophistication you have, the more likely you are to see flying saucers. And the evidence just doesn't bear that out.
 
 [02:07:17] Art Bell:  
 Very interesting. You would not imagine, no matter what these things are, that it would relate in any way at all to educational level, except perhaps as the likelihood of reporting it might.

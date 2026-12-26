@@ -1616,7 +1616,7 @@ Yes, sir. I would like to say that your guest, I think, is just a little bit nut
 Well, I guess the Jacob's ladder may have been a crude transmitter and receiver in a sense. Well, in other words, wait a minute, sir. He was propagating this voltage across those two rods, and it may have been a kind of a blunderbuss way of going about it. But I can understand that he might achieve the effect he thinks he did.
 
 [01:00:43] Caller 4:  
-Well, you had a, a gentleman on one night that was explaining the theories with Nikola Tesla.
+Well, you had a gentleman on one night that was explaining the theories with Nikola Tesla.
 
 [01:00:52] Art Bell:  
 Yes.
@@ -2488,7 +2488,7 @@ Yeah. Reference earlier in your broadcast, you mentioned the Republicans' Contra
 Yes.
 
 [01:48:39] Caller 18:  
-And there's currently a couple of issues that I'm concerned about. One is the, the attack on the federal retirement system.
+And there's currently a couple of issues that I'm concerned about. One is the attack on the federal retirement system.
 
 [01:48:45] Art Bell:  
 Yeah. Oh, yes.
@@ -3656,7 +3656,7 @@ And was looking at me. Well, I'm working on the assumption that these wild anima
 Yes, sir.
 
 [02:41:38] Caller 32 (John):  
-And and here I'm looking at this thing, just scared the daylights out of me. So I had my motor running, I had the radio playing, and it was unconcerned. So I just put my car in gear and I took off down the road. And here this old bird was flying out in front of me and off to the side and back and forth. And and I went up to the end of the road. There's a cul-de-sac there, and I turned around and it flew around me and went down into the canyon into the valley.
+And and here I'm looking at this thing, just scared the daylights out of me. So I had my motor running, I had the radio playing, and it was unconcerned. So I just put my car in gear and I took off down the road. And here this old bird was flying out in front of me and off to the side and back and forth. And I went up to the end of the road. There's a cul-de-sac there, and I turned around and it flew around me and went down into the canyon into the valley.
 
 So I drove back around the residential area a little bit, trying to figure it out. And I drove back to where I was sitting before, and I sit there in the dark. And darn if he didn't come back again.
 
@@ -3858,7 +3858,7 @@ And I have to tell you this: you're not nuts, and neither is the madman from Par
 He's from Missouri.
 
 [02:49:38] Caller 34 (Reluctant Prophet):  
-Missouri, yeah. He's this kid's a smart kid. I also, if he's still listening, and I'm sure he's not, because he's got a million phones. He gave his phone number out over over the air. I couldn't believe that. He's going to make a lot of new friends.
+Missouri, yeah. He's this kid's a smart kid. I also, if he's still listening, and I'm sure he's not, because he's got a million phones. He gave his phone number out over the air. I couldn't believe that. He's going to make a lot of new friends.
 
 [02:49:50] Art Bell:  
 Oh, he's going to make a lot of new friends. I'll try. I mean, I gave him his choice. He didn't have to do that.

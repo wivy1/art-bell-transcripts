@@ -254,7 +254,7 @@ In that, that radius to broadcast. The rest of the time, which will be most of t
 Can't do that.
 
 [00:18:16] David Kagan:  
-Well, sir, the this is government. This is federal government, and as you well know, the the Federal Communications Commission is part of our government, and they are the folks that are responsible for these restrictions. And of course, they're going to be playing ball with the project.
+Well, sir, the this is government. This is federal government, and as you well know, the Federal Communications Commission is part of our government, and they are the folks that are responsible for these restrictions. And of course, they're going to be playing ball with the project.
 
 [00:18:33] Art Bell:  
 I'll tell you right now, people at NAB are not going to like this one bit.
@@ -1289,7 +1289,7 @@ Oh, that's great to hear, David. Stand by. David Kagan, author of Sunstroke and 
 Kagan.
 
 [01:45:47] Art Bell:  
-Haven't you ever wondered when the Defense Department announces the launching of a satellite, a classified mission? Haven't you ever wondered what it is? Haven't you ever wondered when the space shuttle missions, those controlled by the military for deployment again, of satellites that do classified jobs? Haven't you ever wondered what those jobs are? We're talking with David Kagan. He wrote Sunstroke about about a real project, actually. Science fiction, yes, but based on a true life, $19.5 million alternative energy proposal prepared by NASA and the Department of Energy. We'll be back to him in a moment. Back now to David Kagan. David, are you there?
+Haven't you ever wondered when the Defense Department announces the launching of a satellite, a classified mission? Haven't you ever wondered what it is? Haven't you ever wondered when the space shuttle missions, those controlled by the military for deployment again, of satellites that do classified jobs? Haven't you ever wondered what those jobs are? We're talking with David Kagan. He wrote Sunstroke about a real project, actually. Science fiction, yes, but based on a true life, $19.5 million alternative energy proposal prepared by NASA and the Department of Energy. We'll be back to him in a moment. Back now to David Kagan. David, are you there?
 
 [01:46:45] David Kagan:  
 I certainly am.
@@ -1340,7 +1340,7 @@ They'll just randomly be squirting energy all over the place until they find the
 Well, one would presume the pilot would, as the scientists say, be failsafe, and would prevent it from fully turning on and focusing until everything was ready. But do we trust that that would occur? Thank you very much, caller. I don't necessarily trust that that will occur. And I guess, David, my complaint last night is like my complaint tonight. I wish that the American public could debate these things a little bit. These things that could conceivably affect all of mankind.
 
 [01:49:18] David Kagan:  
-Yes, ideally it would be best if we had a, for instance, a televised forum where representatives of the the U.S. government would debate the merits of these black projects with the American public, but no, that's not the case right now, anyway. And we'll just have to put up and bear with these projects as they come.
+Yes, ideally it would be best if we had a, for instance, a televised forum where representatives of the U.S. government would debate the merits of these black projects with the American public, but no, that's not the case right now, anyway. And we'll just have to put up and bear with these projects as they come.
 
 [01:49:43] Art Bell:  
 Wonderful.
@@ -1508,7 +1508,7 @@ I'm in Wenatchee, Washington.
 All right.
 
 [01:56:54] Caller 6:  
-I don't know if you're familiar with the the game SimCity 2000, but they have one of those power plants, or one of the. They have a power plant. It's a microwave that, and it jets down. And one of the one of the the disasters that can happen is it misfires and destroys your entire city. So I just wanted to make that quick comment.
+I don't know if you're familiar with the game SimCity 2000, but they have one of those power plants, or one of the. They have a power plant. It's a microwave that, and it jets down. And one of the one of the the disasters that can happen is it misfires and destroys your entire city. So I just wanted to make that quick comment.
 
 [01:57:14] Art Bell:  
 Great, thank you. Yep.

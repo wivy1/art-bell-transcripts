@@ -724,7 +724,7 @@ I've heard separate stories about equipment supposedly left behind, and I don't 
 Mm-hmm. Well, I was just wondering because since they can't just spring out of the ground, somebody had to put them there, and there should be some evidence of somebody having been there, other than just the structures.
 
 [00:59:16] Art Bell:  
-Well, I guess he might not have mentioned the McDonald's. And and the real mystery about it is, you know, on top it says over three trillion servings.
+Well, I guess he might not have mentioned the McDonald's. And the real mystery about it is, you know, on top it says over three trillion servings.
 
 [00:59:33] Caller 12:  
 Also, I have another question.
@@ -837,7 +837,7 @@ I am. Yes. It's on almost all the time. Actually.
 What what would be your favorite CNN show?
 
 [01:07:10] Art Bell:  
-I don't know. I watch frankly almost all of them. Favorite. You know, I like the new news team in the morning. The young Oriental gal and the blonde gal do a great job. In fact, CNN's anchors I think have matured tremendously. I appreciate your call, sir. Thank you. That's an interesting question. I thought the the blonde icy one and the young Oriental cute one were a good mix. Then I like Bobbie Battista, and I really like her style with the anchor that she works with, and I can't think of his name either. But I think they're very good together, and they have really matured well. CNN presents on Sunday is consistently a good on the edge program. The political commentary they have is good. I'm yeah, I'm a CNN junkie, and when I can stand it, C-SPAN. But I get angry watching C-SPAN when I watch our political process in action, I get angry. I don't know about you, but it raises the hackles on my back to watch, and I actually end up getting angry. East of the Rockies, you're on the air. Hello.
+I don't know. I watch frankly almost all of them. Favorite. You know, I like the new news team in the morning. The young Oriental gal and the blonde gal do a great job. In fact, CNN's anchors I think have matured tremendously. I appreciate your call, sir. Thank you. That's an interesting question. I thought the blonde icy one and the young Oriental cute one were a good mix. Then I like Bobbie Battista, and I really like her style with the anchor that she works with, and I can't think of his name either. But I think they're very good together, and they have really matured well. CNN presents on Sunday is consistently a good on the edge program. The political commentary they have is good. I'm yeah, I'm a CNN junkie, and when I can stand it, C-SPAN. But I get angry watching C-SPAN when I watch our political process in action, I get angry. I don't know about you, but it raises the hackles on my back to watch, and I actually end up getting angry. East of the Rockies, you're on the air. Hello.
 
 [01:08:29] Caller 14:  
 Hi there.
@@ -870,7 +870,7 @@ Not as much as Star Trek.
 Right.
 
 [01:08:50] Caller 14:  
-I was thinking of the the one who is neither he nor she, who's Dax.
+I was thinking of the one who is neither he nor she, who's Dax.
 
 [01:08:58] Art Bell:  
 Fitting, I suppose.

@@ -128,7 +128,7 @@ I'm not. Look, I'm not sure that all aspects of GATT are bad. They're not.
 Well, I'm not either.
 
 [00:29:48] Art Bell:  
-And I, but I do agree that a, it should not be considered in a one-day lame duck session. That is outrageous. They don't know what the hell they're voting on. We should get it delayed at least until the the brand new Congress comes. You're absolutely correct.
+And I, but I do agree that a, it should not be considered in a one-day lame duck session. That is outrageous. They don't know what the hell they're voting on. We should get it delayed at least until the brand new Congress comes. You're absolutely correct.
 
 [00:30:04] Caller 1 (Bryce):  
 I wish people would call their senators and their congressmen, and in their new ones and the old ones, and let them know that.
@@ -941,7 +941,7 @@ That's what it's all about. I'll tell you one thing. I just like to, you know, h
 You're a real purist, huh? Well, look, enough were cleared out, sir, so that there is absolutely no question about the message that went to Washington. It's not all of them, but the message was clear.
 
 [01:08:44] Caller 15 (Rob):  
-Oh yeah, I it's I just want to see them get it together. And Newt Gingrich, you know, I yeah that gee whiz, man. I I kind of hope that we'd send a man into his position, but he's calling people names. I think he's got the wrong attitude for a position of power right now. He needs to focus in, get strength, and and focus on his agenda and go for it.
+Oh yeah, I it's I just want to see them get it together. And Newt Gingrich, you know, I yeah that gee whiz, man. I I kind of hope that we'd send a man into his position, but he's calling people names. I think he's got the wrong attitude for a position of power right now. He needs to focus in, get strength, and focus on his agenda and go for it.
 
 [01:09:10] Art Bell:  
 Yeah, well, I feel differently about it. At least as far as his temperament is concerned, I actually like that. I actually like a little bomb throwing, and God knows Washington needs a few bombs thrown at it. And so does this president. So I don't have a problem with it. I understand that as Speaker of the House, he's going to have to mellow out a little bit. But I'm sorry, I kind of like it.
@@ -989,7 +989,7 @@ Well, our outgoing governor was very gracious, and she says that she's getting o
 Well, probably she looks like one of those people who thrives, you know, as a real political animal.
 
 [01:11:02] Caller 16 (Raymond):  
-Well, the reason I call is that I wanted to let all the gun owners out there, particularly out there in California, know that the the Senate race out there between Dianne Feinstein and Huffington is not over yet.
+Well, the reason I call is that I wanted to let all the gun owners out there, particularly out there in California, know that the Senate race out there between Dianne Feinstein and Huffington is not over yet.
 
 [01:11:13] Art Bell:  
 That's right. It's not over yet. There's about six hundred thousand mail-in ballots still to be counted,
@@ -1019,7 +1019,7 @@ And I heard this on another talk show on the Ken Hamblin show.
 Yes.
 
 [01:11:55] Caller 16 (Raymond):  
-And they they had said, Mr. Hamblin had said that that when the divers had pulled the car out and they had opened the door, and they saw the the two kids, and this is what really got me upset. They were holding hands.
+And they they had said, Mr. Hamblin had said that that when the divers had pulled the car out and they had opened the door, and they saw the two kids, and this is what really got me upset. They were holding hands.
 
 [01:12:14] Art Bell:  
 Oh God.
@@ -1931,7 +1931,7 @@ That's right. I mean, in some in some districts, that still it'll still sell. Yo
 Well, it could be, but you know, traditionally vetoes very hard to override, and he could make it very difficult. Now, the one thing we do have, of course, are the committee ships. We have the head. We're going to head these committees. For example, your Jesse Helms there is going to head foreign relations, and foreign relations. And I very much doubt that Jesse would be in the category of a friend, a person friendly to the UN, the one world order.
 
 [01:59:28] Caller 33 (Dennis):  
-That's right, right, right. I think what what may see happening is sort of a like a two two front war. You'll have the frontal assault with the Contract with America, but you'll also have the aerial attack of the various committees dragging, you know, Helms's Foreign Relations Committee and D’Amato’s Banking Committee, and and the President. I mean, he's going to be isolated.
+That's right, right, right. I think what what may see happening is sort of a like a two two front war. You'll have the frontal assault with the Contract with America, but you'll also have the aerial attack of the various committees dragging, you know, Helms's Foreign Relations Committee and D’Amato’s Banking Committee, and the President. I mean, he's going to be isolated.
 
 [01:59:56] Art Bell:  
 It is going to be a very difficult two years.
@@ -1946,7 +1946,7 @@ Well, maybe so, but you know, we have got to ask ourselves: What if we get him? 
 Temporarily.
 
 [02:00:18] Art Bell:  
-Well, temporarily, you never know. Look, Al Gore can come at it in a whole new way. He can try and sell the same old stuff in a whole new way, and could temporarily capture the the American people long enough to get elected.
+Well, temporarily, you never know. Look, Al Gore can come at it in a whole new way. He can try and sell the same old stuff in a whole new way, and could temporarily capture the American people long enough to get elected.
 
 [02:00:32] Caller 33 (Dennis):  
 Perhaps,

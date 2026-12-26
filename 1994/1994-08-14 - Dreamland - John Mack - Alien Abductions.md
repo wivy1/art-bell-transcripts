@@ -499,7 +499,7 @@ But but what makes this more unknown than anything else? I mean, we've never rea
 Well, what kind of answers do you come up with? Is it religious-based? Is it some some other part of our social structure? Where?
 
 [00:51:21] John Mack:  
-I think it has to do with what you were talking about earlier-the need to feel that we're somehow in control. I sometimes call it the Astrodome mentality. You know, that we can somehow wall ourselves off from nature and control nature, and that we're the top of the intelligence pecking order in the cosmos, and not only does this show that we're not at the top, that there's other intelligences probably far greater than our own in certain capacities, anyway. But they can also do with us what they will, take us against our will, and and show us that we're not in control. I mean,
+I think it has to do with what you were talking about earlier-the need to feel that we're somehow in control. I sometimes call it the Astrodome mentality. You know, that we can somehow wall ourselves off from nature and control nature, and that we're the top of the intelligence pecking order in the cosmos, and not only does this show that we're not at the top, that there's other intelligences probably far greater than our own in certain capacities, anyway. But they can also do with us what they will, take us against our will, and show us that we're not in control. I mean,
 
 [00:52:04] Art Bell:  
 Well, maybe one could suggest, Doctor, there's not enough evidence to support that egotistical sort of narrow view either.

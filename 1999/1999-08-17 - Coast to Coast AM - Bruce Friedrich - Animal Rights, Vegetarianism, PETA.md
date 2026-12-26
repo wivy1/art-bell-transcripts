@@ -3151,7 +3151,7 @@ Well, you know, and one of my big points is that you look at most naturally livi
 Or you die.
 
 [03:04:23] Caller 15 (Chris):  
-I agree. And and the people there live longer per capita into their hundreds than any other group of people on the planet. And most, you know, the funny thing I you know I said about Eugene being very liberal, and most of the vegans that I have met, and I go went through college here, and you can't turn a corner without being molested almost by these vegans, right?
+I agree. And the people there live longer per capita into their hundreds than any other group of people on the planet. And most, you know, the funny thing I you know I said about Eugene being very liberal, and most of the vegans that I have met, and I go went through college here, and you can't turn a corner without being molested almost by these vegans, right?
 
 [03:04:46] Art Bell:  
 Really?

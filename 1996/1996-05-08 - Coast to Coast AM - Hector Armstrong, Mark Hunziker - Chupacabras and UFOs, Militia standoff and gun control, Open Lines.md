@@ -3302,7 +3302,7 @@ You guys have already gone off the air here.
 Right, about 15, 20 minutes ago.
 
 [03:09:43] Caller 35 (Kevin):  
-Yeah. Well, I'm glad to finally get in. Yeah, calling about the the Oregon terrorist group.
+Yeah. Well, I'm glad to finally get in. Yeah, calling about the Oregon terrorist group.
 
 [03:09:51] Art Bell:  
 Yes, sir.

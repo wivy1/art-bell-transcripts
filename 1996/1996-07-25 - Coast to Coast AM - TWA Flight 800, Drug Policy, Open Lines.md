@@ -655,7 +655,7 @@ And what happened is he was incarcerated for a murder in 1967, and Bob Dylan don
 Uh huh.
 
 [00:51:24] Caller 9:  
-And if you're wanting to make just a few appeals in a case like that, the innocent man would have died, and that's just-it's just a hard call, you know. I can understand the plight of people whose children die and stuff, or or whatever, or people who die in murders. But you know, it would be much worse for us as a culture to kill an innocent man than for an individual to kill an innocent man, in my opinion. But that doesn't really matter. But I just appreciate you giving me a chance to say that.
+And if you're wanting to make just a few appeals in a case like that, the innocent man would have died, and that's just-it's just a hard call, you know. I can understand the plight of people whose children die and stuff, or whatever, or people who die in murders. But you know, it would be much worse for us as a culture to kill an innocent man than for an individual to kill an innocent man, in my opinion. But that doesn't really matter. But I just appreciate you giving me a chance to say that.
 
 [00:51:52] Art Bell:  
 Well, you said it, and thank you for the call.
@@ -688,7 +688,7 @@ Oh, they're remarkable, absolutely remarkable.
 I had talked to you before about crop circles last year, some time.
 
 [00:52:21] Art Bell:  
-Yes, you know now. I've got the photograph now of the the one in Nebraska up on the web page, as of tonight, and there is a new one in Chehalis, Washington.
+Yes, you know now. I've got the photograph now of the one in Nebraska up on the web page, as of tonight, and there is a new one in Chehalis, Washington.
 
 [00:52:32] Caller 10 (Joe):  
 Yeah, I can't wait to see pictures from that.
@@ -3147,7 +3147,7 @@ Ah, I think that Perot had his opportunity. I voted for Perot.
 So did I.
 
 [02:34:41] Art Bell:  
-Yeah. Not because I thought. well, actually, I did think in the beginning that he would win, that he had a chance, and that's the main reason. And I thought he would go to Washington and probably drive them out of their collective minds, and they would probably end up ejecting him like a bad dream at some point. But he would have done some real change before before they got rid of him. And so I, but he screwed it up. I mean, if he had not dropped out, and if there hadn't been the business about his daughter's wedding and all the rest of it, he'd have won that election.
+Yeah. Not because I thought. well, actually, I did think in the beginning that he would win, that he had a chance, and that's the main reason. And I thought he would go to Washington and probably drive them out of their collective minds, and they would probably end up ejecting him like a bad dream at some point. But he would have done some real change before they got rid of him. And so I, but he screwed it up. I mean, if he had not dropped out, and if there hadn't been the business about his daughter's wedding and all the rest of it, he'd have won that election.
 
 [02:35:17] Caller 40:  
 Yeah, I think so too. I think he has a chance to win the next one.
@@ -3207,7 +3207,7 @@ Uh huh.
 Yes.
 
 [02:37:49] Caller 41 (Kendra):  
-Well, I have to tell you, you're awesome. You're getting entirely too big for your britches. I've been listening to you for a year, and and my only goal in life now is to get a computer so I can do your web page thing. I was at your book signing in Portland.
+Well, I have to tell you, you're awesome. You're getting entirely too big for your britches. I've been listening to you for a year, and my only goal in life now is to get a computer so I can do your web page thing. I was at your book signing in Portland.
 
 [02:38:06] Art Bell:  
 Oh, you were!

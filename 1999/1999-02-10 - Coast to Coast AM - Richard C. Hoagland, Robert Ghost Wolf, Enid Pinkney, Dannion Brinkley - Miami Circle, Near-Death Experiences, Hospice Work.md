@@ -2010,7 +2010,7 @@ Now, now, oh, let me stop you right there. You've sat now. First of all, a lot o
 Yeah, the ready room.
 
 [02:27:37] Art Bell:  
-Yeah, where you can sweat, get ready for your appearance, and and generally talk to the other people who are going to be guests. So you're saying you've sat in green rooms with astronauts and their handlers. You said, I want to be real clear about this. And their handlers were telling them what, Dan?
+Yeah, where you can sweat, get ready for your appearance, and generally talk to the other people who are going to be guests. So you're saying you've sat in green rooms with astronauts and their handlers. You said, I want to be real clear about this. And their handlers were telling them what, Dan?
 
 [02:27:57] Dannion Brinkley:  
 That they couldn't talk about what they had seen. I mean, these are some pretty famous.

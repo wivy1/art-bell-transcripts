@@ -109,7 +109,7 @@ Yes.
 If those people or entities or whatever were to travel faster than their perception of the speed of light, instead of going back in time, they would then see our universe.
 
 [00:27:35] Art Bell:  
-Well, okay, well, all right. Well, maybe that's what's happening in a sense, and and it may be you know a lot of really good people like Dr. Kaku and many others are now talking about a multi-dimensional universe, and it may well be that from time to time, for whatever reason, there is something that leaks through or drifts through to another dimension, and these could be all the things that we talk about from ghosts to shadow people, and it may explain a very great deal of the insights that come to somebody in a flash but can't be regularly summoned. It could explain the entire paranormal field or what we think of as the paranormal field. So science and the paranormal may, at some point, come to a very happy or will it be an unhappy union? Wildcard line, you're on the air. Hello.
+Well, okay, well, all right. Well, maybe that's what's happening in a sense, and it may be you know a lot of really good people like Dr. Kaku and many others are now talking about a multi-dimensional universe, and it may well be that from time to time, for whatever reason, there is something that leaks through or drifts through to another dimension, and these could be all the things that we talk about from ghosts to shadow people, and it may explain a very great deal of the insights that come to somebody in a flash but can't be regularly summoned. It could explain the entire paranormal field or what we think of as the paranormal field. So science and the paranormal may, at some point, come to a very happy or will it be an unhappy union? Wildcard line, you're on the air. Hello.
 
 [00:28:29] Caller 2:  
 Hello, Art. How you doing?
@@ -193,7 +193,7 @@ Yeah, you would think so, wouldn't you?
 Now you're picking up about you say 300 volts coming in off the antenna.
 
 [00:31:45] Art Bell:  
-Actually, let me correct that. Now, in excess of 300. Now that it's just something that happened. I wasn't looking for that. I was just looking to make a good antenna, you know, shortwave for ham radio. This side effect is inexplicable, completely inexplicable. And and all I can tell you is we're going to look really hard into it. Now that the loop is larger, we've had a large increase in the voltage. I'll do a careful measurement and let you know.
+Actually, let me correct that. Now, in excess of 300. Now that it's just something that happened. I wasn't looking for that. I was just looking to make a good antenna, you know, shortwave for ham radio. This side effect is inexplicable, completely inexplicable. And all I can tell you is we're going to look really hard into it. Now that the loop is larger, we've had a large increase in the voltage. I'll do a careful measurement and let you know.
 
 [00:32:11] Caller 3 (Dave):  
 That'd be great. Now, basically, you can. I think I heard you say here in the past that you can disconnect it and basically run to ground and see an arc.
@@ -1669,7 +1669,7 @@ Something about amateur radio, isn't it true that that the ten meters relies on 
 Ionosphere,
 
 [02:18:48] Caller 11:  
-D layer, and that's been forecasted as as far as a hundred years into the future. Just how you know your reliability of the you know ten-meter band. You know, there's a book you can buy a hundred years into the future, and so it on that anyway. That that that's just one thing.
+D layer, and that's been forecasted as far as a hundred years into the future. Just how you know your reliability of the you know ten-meter band. You know, there's a book you can buy a hundred years into the future, and so it on that anyway. That that that's just one thing.
 
 [02:19:11] Jim Motavalli:  
 Well, let me just give you another example. I saw a book recently that predicted the price structure for Barbie dolls fifty years in the future. We don't know what the price structure of that will be in 50 years. We don't. We couldn't begin to know that.

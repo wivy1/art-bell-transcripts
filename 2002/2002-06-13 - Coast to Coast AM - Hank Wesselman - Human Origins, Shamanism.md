@@ -1035,7 +1035,7 @@ I actually believe this force that you and I are talking about right now is stro
 Yes, it is. It is, and you know, belief in the existence of this power is one of the signatures of the consciousness age, in which we're you know living right now. The difference between us and indigenous people is that we believe in the existence of this power, whereas for an indigenous tribal person, it's a it's a known it's a known experience because they know how to connect with it, how to manipulate it.
 
 [01:05:25] Art Bell:  
-All right. Well, you have gone into areas, professor, where others have not been before. I mean, you have met people who have not met other people, certainly not like yourself. You know, first contact kind of stuff. And you know, what I would really like to understand a little bit of what that's like to have first contact with people who have never had contact with the outside world. What things do you find? I mean, do you find civilized behavior? Do you find organized behavior? Do you find monogamy? Do you find religion? Do you find what? What do you find, and and how do you find it out? When you walk into a village, a remote village, how do you start out?
+All right. Well, you have gone into areas, professor, where others have not been before. I mean, you have met people who have not met other people, certainly not like yourself. You know, first contact kind of stuff. And you know, what I would really like to understand a little bit of what that's like to have first contact with people who have never had contact with the outside world. What things do you find? I mean, do you find civilized behavior? Do you find organized behavior? Do you find monogamy? Do you find religion? Do you find what? What do you find, and how do you find it out? When you walk into a village, a remote village, how do you start out?
 
 [01:06:10] Hank Wesselman:  
 Well, this is very interesting. You know, I grew up in New York City, and when I went into the Peace Corps in 1964, I went in because when I got out of college, I went to the University of Colorado at Boulder as an undergraduate. When I got out of college, I didn't know what I was going to do with my life, but going to Southeast Asia and shooting people was not high on my list of priorities. So I went into alternative service into the Peace Corps. I was in a training program at UCLA where they tried to prepare us for this experience. They gave us a lot of anthropology, a lot of cross-cultural stuff. They trained us in several different languages. Nigeria is a very diverse country, tribally. There are over 200 languages spoken in that country.
@@ -1741,7 +1741,7 @@ That's right.
 Or we kill them. Now, you know, we have these big bombs. You know, those
 
 [01:51:31] Hank Wesselman:  
-Aren't the ones that people are really worried about. They're worried about all these bombs that were made in Russia during the Cold War. These small nuclear devices. You know, with the end of the the Cold War, a lot of these bombs have simply disappeared. Nobody knows where they are.
+Aren't the ones that people are really worried about. They're worried about all these bombs that were made in Russia during the Cold War. These small nuclear devices. You know, with the end of the Cold War, a lot of these bombs have simply disappeared. Nobody knows where they are.
 
 [01:51:46] Art Bell:  
 Yeah,
@@ -1792,7 +1792,7 @@ Well, it's another way of asking. Do you think we will make an evolutionary leap
 The smithereens scenario is definitely on the horizon, and it's getting a lot closer. And I think a lot of people are freaked out about it. I certainly am.
 
 [01:55:05] Art Bell:  
-You know, right? Exactly. When somebody comes to kill you, when the barbarians are at the gate and they have no desire but to, you know, to kill as many of you as as possible, then you really have very little choice. And the more likely response, despite the hope that there would be many who would rise and have this epiphany that we're talking about, that I do believe in, it looks to me like the barbarians are here too soon.
+You know, right? Exactly. When somebody comes to kill you, when the barbarians are at the gate and they have no desire but to, you know, to kill as many of you as possible, then you really have very little choice. And the more likely response, despite the hope that there would be many who would rise and have this epiphany that we're talking about, that I do believe in, it looks to me like the barbarians are here too soon.
 
 [01:55:34] Hank Wesselman:  
 Yeah,
@@ -2151,7 +2151,7 @@ I'm a truck driver, but I'm a self-educated man.
 Huh. I was I thought you were on the West Coast, and I was going to invite you to come down sometime to Berkeley and go to the Museum of Paleontology, where you can see some really fabulous stuff.
 
 [02:15:46] Caller 9:  
-Oh, I'd love to, but but that still wouldn't change my opinion.
+Oh, I'd love to, but that still wouldn't change my opinion.
 
 [02:15:50] Art Bell:  
 You know, it absolutely wouldn't, Doctor. Thank you, caller. You know, he's absolutely right. I mean, he would take a look at everything you would show him, and I guarantee you, his opinion would not change. He would say any any measurement that you're using, any process you're using, to date is wrong. And the reason he would say that is because he has faith. And there's that word, faith. You know, he has faith, which is a belief in something you cannot prove, which you wouldn't be able to shake. I don't care what you showed him.

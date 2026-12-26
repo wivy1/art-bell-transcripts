@@ -973,7 +973,7 @@ Yeah, there was nothing left once it came back from around the sun. There was no
 All right, there have been reports of radio emissions, and I'm not now talking about the unambiguous intelligence signals that once said to be coming from it. I'm talking about in the spectrum certain radio emissions. Is is that is that accurate? Have you heard that?
 
 [01:12:25] Alan Hale:  
-Yes. And and almost all objects in space emit radio waves. The sun, Jupiter, numerous stars, and and so on, and comets as well. In fact, as the comet is getting closer to the sun and starts to feel sun's heat, we have some physical and chemical activity going on, and some of the emissions that we see are actually in the radio part of the spectrum. In fact, it was observations in that part of the spectrum which were the first indications we had that it was carbon monoxide that was giving and producing the activity. We detected carbon monoxide lines in the radio part of the spectrum.
+Yes. And and almost all objects in space emit radio waves. The sun, Jupiter, numerous stars, and so on, and comets as well. In fact, as the comet is getting closer to the sun and starts to feel sun's heat, we have some physical and chemical activity going on, and some of the emissions that we see are actually in the radio part of the spectrum. In fact, it was observations in that part of the spectrum which were the first indications we had that it was carbon monoxide that was giving and producing the activity. We detected carbon monoxide lines in the radio part of the spectrum.
 
 [01:13:01] Art Bell:  
 Can you tell us what part of the radio spectrum those emissions were most easily observed in?
@@ -1054,7 +1054,7 @@ We would regard it as a bad day.
 We'd regard a bad day, especially if you were in the area under which it passed. You'd probably be holding your breath because I'm not sure we'd be able to predict its path that accurately ahead of time. We would certainly be seeing this as a possibility of an impact, and would hold our breath seeing if it really did or not.
 
 [01:18:23] Art Bell:  
-By the way, and this has got to be a quick answer because we're at the top of the hour. But in the movie Asteroid, they predicted that it was going to whack Kansas City, and and I was sitting there thinking, you know, they can't even properly predict when satellites are where they're going to impact, and they miss that by continent size margins. Was that unrealistic that it would hit Kansas City?
+By the way, and this has got to be a quick answer because we're at the top of the hour. But in the movie Asteroid, they predicted that it was going to whack Kansas City, and I was sitting there thinking, you know, they can't even properly predict when satellites are where they're going to impact, and they miss that by continent size margins. Was that unrealistic that it would hit Kansas City?
 
 [01:18:45] Alan Hale:  
 I think we'd be able to say, be able to identify a hemisphere.
@@ -1138,13 +1138,13 @@ I have an interest in comets, and I'd like to ask you a question, basically litt
 Oh, good question.
 
 [01:24:04] Alan Hale:  
-I'm not extremely familiar with the Van Flandern idea. I think that's a fairly old one, which at least some of the more recent observations seem to have thrown out. Specifically, the the Giotto flyby of Halley back in the mid 1980s. The feeling from about Shoemaker-Levy 9 is that this was a single object. It has been in orbit around Jupiter since the early 1920s, and I'm kind of pulling these years out of the top of my head here. And on its previous close approach to Jupiter in July of 1992, it passed close enough to Jupiter that the type tidal effects resulting from Jupiter's gravity were, in fact, able to rip it into the several pieces that we saw when the comet was discovered about a year later.
+I'm not extremely familiar with the Van Flandern idea. I think that's a fairly old one, which at least some of the more recent observations seem to have thrown out. Specifically, the Giotto flyby of Halley back in the mid 1980s. The feeling from about Shoemaker-Levy 9 is that this was a single object. It has been in orbit around Jupiter since the early 1920s, and I'm kind of pulling these years out of the top of my head here. And on its previous close approach to Jupiter in July of 1992, it passed close enough to Jupiter that the type tidal effects resulting from Jupiter's gravity were, in fact, able to rip it into the several pieces that we saw when the comet was discovered about a year later.
 
 [01:24:52] Art Bell:  
 Okay, then you don't subscribe to the Van Flandern model, which suggests that a comet is made up of a lot of little pieces orbiting together.
 
 [01:25:03] Alan Hale:  
-I think at this point the evidence seems to argue against that. Again, we have not seen much in the way of cometary nuclei. I guess the closest we have, again, the Giotto flyby of Halley and the other spacecraft, 11 years ago, and also when we when comet Hyakutake came by the Earth a year ago, to my knowledge, there was only one signal that came back from the the Goldstone radar bounce experiment.
+I think at this point the evidence seems to argue against that. Again, we have not seen much in the way of cometary nuclei. I guess the closest we have, again, the Giotto flyby of Halley and the other spacecraft, 11 years ago, and also when we when comet Hyakutake came by the Earth a year ago, to my knowledge, there was only one signal that came back from the Goldstone radar bounce experiment.
 
 [01:25:28] Art Bell:  
 Good answer. Anything else, caller?
@@ -1411,7 +1411,7 @@ All right, hold on, and I promise, I promise, we'll lay into the phones when we 
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255. East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:40:46] Art Bell:  
-It absolutely is one of the great events in our sky in our time is underway right now. It is the the incredible Hale-Bopp comet, and I'm telling you, and I'm going to keep telling you until I'm blue in the face. If you listen to my program about a half hour after I get off, you're going to wander outside, going to want to look to the east, bit to the north, and just up above the horizon by I don't know twenty or thirty percent or something, and there will be the most absolutely incredible sight that you have ever seen in your whole life. It really, really is that. So please take my word for it and go take a look at Hale-Bopp. So if you have a question for Alan Hale, now is a good time for you to come. Back to Dr. Alan Hale, who's been a real trooper. I know it's an hour later there, so it's getting to be pretty late. Are you normally a night? I would, I would guess you're a night person.
+It absolutely is one of the great events in our sky in our time is underway right now. It is the incredible Hale-Bopp comet, and I'm telling you, and I'm going to keep telling you until I'm blue in the face. If you listen to my program about a half hour after I get off, you're going to wander outside, going to want to look to the east, bit to the north, and just up above the horizon by I don't know twenty or thirty percent or something, and there will be the most absolutely incredible sight that you have ever seen in your whole life. It really, really is that. So please take my word for it and go take a look at Hale-Bopp. So if you have a question for Alan Hale, now is a good time for you to come. Back to Dr. Alan Hale, who's been a real trooper. I know it's an hour later there, so it's getting to be pretty late. Are you normally a night? I would, I would guess you're a night person.
 
 [01:41:50] Alan Hale:  
 Yeah, a spacey guys have to be, I think.
@@ -3288,7 +3288,7 @@ All right, northeast sky. You can't miss it.
 All right. Well, thanks a lot.
 
 [02:59:42] Art Bell:  
-All right, and if you have anything, in other words, find it with your naked eye first. No problem. And then apply some magnification to it. The monocular that Bob Crane sells is ideal. It really is ideal for this. You don't need a big telescope. I've got the big mead in the other room. You don't need it. You need something smaller, as Dr. Hale described earlier, that will take in the entire thing. Otherwise, a telescope will let you look at the comet very close up. But at that point, it looks more like a star. You know, a pinpoint of light, and you really want to catch the entire effect of the tail and the whole business. And and for that, you need less magnification. And we've tested a lot of things. That monocular is perfect. Bob Crane has one, and I would, you know, he's going to be sold out of them real soon. So, word to the wise, call him. Okay, east of the Rockies, you're on the air. Hi.
+All right, and if you have anything, in other words, find it with your naked eye first. No problem. And then apply some magnification to it. The monocular that Bob Crane sells is ideal. It really is ideal for this. You don't need a big telescope. I've got the big mead in the other room. You don't need it. You need something smaller, as Dr. Hale described earlier, that will take in the entire thing. Otherwise, a telescope will let you look at the comet very close up. But at that point, it looks more like a star. You know, a pinpoint of light, and you really want to catch the entire effect of the tail and the whole business. And for that, you need less magnification. And we've tested a lot of things. That monocular is perfect. Bob Crane has one, and I would, you know, he's going to be sold out of them real soon. So, word to the wise, call him. Okay, east of the Rockies, you're on the air. Hi.
 
 [03:00:46] Caller 29 (JJ):  
 Hi, Art. This is JJ from Austin.

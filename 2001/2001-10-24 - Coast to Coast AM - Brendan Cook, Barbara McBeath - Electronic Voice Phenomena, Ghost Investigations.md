@@ -2720,7 +2720,7 @@ Hi. I was just wondering if GIS has ever made recordings in a convalescent home 
 Do so. You have a reason to be asking that. All right. Oh yeah. Good question.
 
 [02:36:23] Brendan Cook:  
-You know, we haven't at this time been able to do it. We have for a little while now been working on getting into one, and and the problem with this is that again runs into the morality question of do we really want to be you know especially since people are still alive in there.
+You know, we haven't at this time been able to do it. We have for a little while now been working on getting into one, and the problem with this is that again runs into the morality question of do we really want to be you know especially since people are still alive in there.
 
 [02:36:43] Caller 16:  
 Oh yes.

@@ -836,7 +836,7 @@ Well, all right, Doctor. I've heard about this now for many years from you and o
 Sure. Well, first of all, when one says that it will answer everything, one really has to put everything in quotes because it's a very very specific kind of everything. When we say everything, we mean that it would tell us what the fundamental ingredients making up everything in the universe actually are, and it would also tell us the fundamental laws by which those ingredients interact and influence each other. Now, if you believe, as I do, that you can understand in principle how something behaves if you understand how its ingredients behave, then from that point of view, we would answer every physical question that you might have about things in the universe around you. But make no mistake: if you want to understand why it is you got up, got dressed, and went to work today from the basic laws of physics, we're not able to do that, and we'll never probably be able to do that. The gap between an understanding of the little molecules, the little atoms, the little subatomic particles that make you up, and the processes that go on inside your brain, is such a huge gap that we currently and perhaps never will be able to bridge it fully. But if you understand the basic ingredients and the basic laws, we feel that we have an understanding of the essential underpinnings of the physical universe. That's our goal.
 
 [01:09:21] Art Bell:  
-Well, with the discovery of element 92 came the the risk of self-annihilation.
+Well, with the discovery of element 92 came the risk of self-annihilation.
 
 [01:09:29] Brian Greene:  
 Yes.

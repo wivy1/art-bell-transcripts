@@ -67,7 +67,7 @@ Yeah, Lindsey. Okay, here's something else I guess I've got to ask you about. Yo
 Oh, very definitely. But you know, the media has been warning us for the past year that at some point that particular virus, a bacteria or fungus, would break out in the population that, because of weakened immune systems and modern day travel, could literally kill millions in a matter of weeks.
 
 [00:11:24] Art Bell:  
-How would the media? The media is not that bright. How would the media be bright enough to know? I mean, this is a reasonable question. I'm not trying to concoct a big conspiracy here, but how would the media be bright enough to know that we were on the edge of this, or or maybe they are bright enough? Maybe they're the way we are, Lindsey, and a lot of people out there sense things, and and so maybe they just sensed it and thought, oh, here's good drama, and did a lot of shows about it. But I mean, you've got to admit, and this is where I'll leave it, that it's kind of odd that we've been almost led into this, and now here it is.
+How would the media? The media is not that bright. How would the media be bright enough to know? I mean, this is a reasonable question. I'm not trying to concoct a big conspiracy here, but how would the media be bright enough to know that we were on the edge of this, or or maybe they are bright enough? Maybe they're the way we are, Lindsey, and a lot of people out there sense things, and so maybe they just sensed it and thought, oh, here's good drama, and did a lot of shows about it. But I mean, you've got to admit, and this is where I'll leave it, that it's kind of odd that we've been almost led into this, and now here it is.
 
 [00:11:59] Lindsey Williams:  
 Well, true, but medical science has known for some period of time that they had a problem on their hands and were on the verge of a medical nightmare. I'm so glad that The Hot Zone was written. I appreciate the fact that 20/20, back in June the 24th, 1994, actually did a documentary on this, and then other programs such as 48 Hours in the Danger Zone, May the 4th, 1994, and all of them were warning us that at some point something could break out.
@@ -1166,7 +1166,7 @@ Concrete Tea. Right, right, right. Okay, let's hold it there. You don't need to 
 [02:00:40] Lindsey Williams:  
 Well, this is what I was referring to a moment ago. I'm so glad to hear you advertising Big Nodginol, a positive must in our modern day world of so much pollution, because we're coming in contact with everything from electrical magnetic pollution to pollution in the air, water, everything imaginable. These free radicals, and I would highly recommend what our callologist talked about, and what you're advertising on your show tonight is excellent. I wouldn't be without it.
 
-And as far as the, I'm not going to mention a product name, but as far as the the name of the substance that you just mentioned, I started taking something to do away with free radicals just recently myself, and there are some excellent products out there right now, and if we can help to give that body something to promote its own immune system with, there's some things in vital chemicals right now that are exciting.
+And as far as the, I'm not going to mention a product name, but as far as the name of the substance that you just mentioned, I started taking something to do away with free radicals just recently myself, and there are some excellent products out there right now, and if we can help to give that body something to promote its own immune system with, there's some things in vital chemicals right now that are exciting.
 
 [02:01:43] Art Bell:  
 You know, but still Ebola, Ebola. Now I heard a discourse, I think it was yesterday on CNN, and they were saying, well, why hasn't there been more study about Ebola? And the answer was, one, it's not that much of a problem, of course, until now. So we have, you know, spent the big bucks like cancer and AIDS and all the rest of it.
@@ -1551,7 +1551,7 @@ And, and I believe there was a man, a scientist, at the end who, who said that w
 And then, if we destroy nature, you're saying nature in turn reacts.
 
 [02:35:45] Caller 10 (Jane):  
-Partly that, but also that that these things just happen as part of a cycle of life. And, and we work so hard at controlling things and trying to use technology to survive, really, and nature is always one step ahead of us.
+Partly that, but also that that these things just happen as part of a cycle of life. And we work so hard at controlling things and trying to use technology to survive, really, and nature is always one step ahead of us.
 
 [02:36:05] Lindsey Williams:  
 Are you indicating that this possibly might be the nature or the divine method of controlling mass population?

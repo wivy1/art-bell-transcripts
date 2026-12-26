@@ -50,7 +50,7 @@ When I started, I didn't know how it was going to finish, but over a three-year 
 You've jumped a question on me because I wanted to understand whether, in fact, from you, the Turner Diaries really was intended to be a real message carried in a somewhat entertaining form, and you have just confirmed that that is true. So it it really is it really is your message in that book.
 
 [00:10:07] William Pierce:  
-Well, yes, I had a a very definite message in that book. The message, however, is not the details of the plot. That is, I am not trying to predict when I wrote that book in 1975 to 1978 the specifics of what would happen in the United States. But I was looking ahead in a very general sort of way as to how the trends that I could see at that time might be extrapolated to twenty years later. And one of the things I saw was the advent of serious terrorism in the United States, and that is one thing that appears to be beginning to happen.
+Well, yes, I had a very definite message in that book. The message, however, is not the details of the plot. That is, I am not trying to predict when I wrote that book in 1975 to 1978 the specifics of what would happen in the United States. But I was looking ahead in a very general sort of way as to how the trends that I could see at that time might be extrapolated to twenty years later. And one of the things I saw was the advent of serious terrorism in the United States, and that is one thing that appears to be beginning to happen.
 
 [00:10:54] Art Bell:  
 Oh, there's no question about it. Oklahoma City was proof of that, and
@@ -339,7 +339,7 @@ Call Art Bell. He's at one three. This is the CBC Radio Network.
 It was the subject story on sixty. Survey and indeed, his motivation for doing what he did may have been revenge for Waco. I think that's clearly probable. Again, his method was nearly identical to that method described in your book, where I believe a militia member, white militia member, drove a truck full of fertilizer bombs or a big bomb under an FBI building in Washington, D.C., and blew it to smithereens. Even according to Mike Wallace, down to the mix of the fertilizer. That close. I mean, that's pretty close.
 
 [00:39:49] William Pierce:  
-Yeah, you know, the truck bomb is the weapon of choice for the terrorist who wants to blow up a building. It was a truck bomb that was used to blow up the Marine Barracks in Lebanon. When was that? 1984. It was a truck bomb which was used to blow up the the World Trade Center.
+Yeah, you know, the truck bomb is the weapon of choice for the terrorist who wants to blow up a building. It was a truck bomb that was used to blow up the Marine Barracks in Lebanon. When was that? 1984. It was a truck bomb which was used to blow up the World Trade Center.
 
 [00:40:14] William Pierce:  
 Yes. And Timothy McVeigh, who I understand was a student of military science, must have been aware of this. That it's the weapon which has been used traditionally, and it's the weapon which makes sense, if you want to do large-scale damage to a strong structure like a concrete building, no question about it.
@@ -496,7 +496,7 @@ I am a religious person. I'm, I guess, what you would call a nature worshiper.
 Do you believe in a creator?
 
 [00:53:32] William Pierce:  
-Yes, I do. But I see the creator not as some big daddy up in the sky, sitting on the clouds, and and keeping his finger on everything going on below. I see God as immanent in nature, an indwelling God.
+Yes, I do. But I see the creator not as some big daddy up in the sky, sitting on the clouds, and keeping his finger on everything going on below. I see God as immanent in nature, an indwelling God.
 
 [00:53:48] Art Bell:  
 Do you believe man has a soul?
@@ -701,7 +701,7 @@ But not when it's done by somebody else, so that it weakens my people and affect
 And Adolf Hitler, of course, went far beyond that when he then in lands he successively conquered, collected generally the Jews and made a good shot at genocide and killed millions.
 
 [01:15:11] William Pierce:  
-Well, you know, there's been quite a bit of controversy about what actually happened. There were charges immediately after the Second World War, for example, that millions of Jews were gassed to death in Germany and certain prison camps, the the camp at Dachau, for example, outside Munich,
+Well, you know, there's been quite a bit of controversy about what actually happened. There were charges immediately after the Second World War, for example, that millions of Jews were gassed to death in Germany and certain prison camps, the camp at Dachau, for example, outside Munich,
 
 [01:15:32] Art Bell:  
 Yes,

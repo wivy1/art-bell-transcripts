@@ -44,7 +44,7 @@ Yes, I'm here. Listen, I'm on. I'm calling you from Alaska, and our cable is dow
 Well, that's all right. I can bear with it as long as we know there is that delay, then there won't be a problem.
 
 [00:24:30] Caller 1:  
-Okay. One one reason I called tonight, Art, I wanted to see if I could get a number where I could call. I wanted to get the the map that Gordon Michael Scallion was talking about.
+Okay. One one reason I called tonight, Art, I wanted to see if I could get a number where I could call. I wanted to get the map that Gordon Michael Scallion was talking about.
 
 [00:24:42] Art Bell:  
 Okay. Well, that would have to come directly from Gordon Michael Scallion, and I would have an awful lot of paperwork that I'd have to go through here to be able to find it for you. So all I can do is promise I'll try and find it and get that on the air for you.

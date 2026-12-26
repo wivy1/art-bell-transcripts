@@ -3509,7 +3509,7 @@ It's everywhere.
 Yeah.
 
 [03:21:33] Paul Coulbeck:  
-And you know, the one thing that's really kind of come to me through this program, I feel kind of blessed to have done this program because what's kind of come to me is is all these other reports that I usually don't have as wide a net as as you do, and it seems to me now that I stop to think about the crop circles and everything else-it's like they're trying to reach us any way they can.
+And you know, the one thing that's really kind of come to me through this program, I feel kind of blessed to have done this program because what's kind of come to me is is all these other reports that I usually don't have as wide a net as you do, and it seems to me now that I stop to think about the crop circles and everything else-it's like they're trying to reach us any way they can.
 
 [03:22:02] Art Bell:  
 Yes, but in different ways, as their technology is different. So, so obviously, is their method of communication. As if you want to consider the crop circles and a guy named Doug Ruby a long time ago, you won't know about that. And or you want to consider what you have told us about their technology and what we can see in the photos, and on and on and on. It all makes sense. East of the Rockies, you're on the air with Paul Coulbeck. Hi.

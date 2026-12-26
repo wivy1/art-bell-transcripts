@@ -188,7 +188,7 @@ It was like a picnic affair.
 Fourth of July times ten.
 
 [00:15:58] Walt Umenhofer:  
-Yeah, but but here it come, and I mean to tell you, and we were the furthest ones down, and it was starting to hit us already. And and I was standing there, and I'm looking up, and I see one big piece, and it was just kind of floating around up there and flipping around up there, way up there. And that sucker, it just came to an absolute stop, and it straightened itself out, if you might say, and it came straight down.
+Yeah, but but here it come, and I mean to tell you, and we were the furthest ones down, and it was starting to hit us already. And I was standing there, and I'm looking up, and I see one big piece, and it was just kind of floating around up there and flipping around up there, way up there. And that sucker, it just came to an absolute stop, and it straightened itself out, if you might say, and it came straight down.
 
 [00:16:28] Art Bell:  
 It was like a Roadrunner cartoon.
@@ -553,7 +553,7 @@ Yeah, that's what I kind of did. I stood there. In fact, I watched the big piece
 Well, that's what I'm kind of trying to figure out. Dodge or run? Which one would work?
 
 [00:36:28] Art Bell:  
-You know, when you told it, Walt. Thank you, caller. It kind of reminded me. I like Road Runner cartoons, and and I used to watch cartoons where things would go up, and you kind of pictured it as going way up and then sort of stopping and suspending for a moment.
+You know, when you told it, Walt. Thank you, caller. It kind of reminded me. I like Road Runner cartoons, and I used to watch cartoons where things would go up, and you kind of pictured it as going way up and then sort of stopping and suspending for a moment.
 
 [00:36:44] Walt Umenhofer:  
 That's exactly what it did,
@@ -907,7 +907,7 @@ Oh, okay. Well, before they even get to the issue of forgery, they're also sayin
 Well, obviously there was funny business.
 
 [00:54:38] Art Bell:  
-Yeah, the FBI crime lab, as as we all know, is now under close scrutiny. There's going to be an international panel put together to look into the FBI crime lab.
+Yeah, the FBI crime lab, as we all know, is now under close scrutiny. There's going to be an international panel put together to look into the FBI crime lab.
 
 [00:54:48] Christopher Ruddy:  
 Well, who knows? There may be a lot of crime going on there.
@@ -1411,7 +1411,7 @@ Than I was getting out of the magazines that I was subscribing to.
 There are there are, sir similarities in the way the Washington Post had to doggedly pursue under criticism the story. Now that is what is happening here. Now how long has the press been in this condition? I don't know. Is it laziness?
 
 [01:52:46] Caller 14:  
-I don't know. Back in those days, I think you know nobody wanted to report on what Kennedy was doing because it was the zeitgeist of the the spirit of the times in those days was that we leave the president alone, the dirty things about the president alone, going all the way back to to
+I don't know. Back in those days, I think you know nobody wanted to report on what Kennedy was doing because it was the zeitgeist of the spirit of the times in those days was that we leave the president alone, the dirty things about the president alone, going all the way back to to
 
 [01:53:02] Art Bell:  
 Not not quite true. We leave the womanizing or the boozing or the personal things

@@ -105,7 +105,7 @@ Mm-hmm. So this went on, and it was kind of funny because every now and then, li
 Right.
 
 [00:16:17] Ken:  
-And then there were several times I'd be sitting in the front room by myself, and maybe the kids might be upstairs, and and she was at work. I'd be playing a you know video game or something, just kind of fighting some time, and you get that feeling that somebody's walking up behind you, like you can hear the floor kind of squeak, you know, and you turn around and there's nobody there.
+And then there were several times I'd be sitting in the front room by myself, and maybe the kids might be upstairs, and she was at work. I'd be playing a you know video game or something, just kind of fighting some time, and you get that feeling that somebody's walking up behind you, like you can hear the floor kind of squeak, you know, and you turn around and there's nobody there.
 
 [00:16:42] Art Bell:  
 Oh.
@@ -659,7 +659,7 @@ So we didn't know. We didn't find that out until after we were out.
 Gotcha. Okay.
 
 [00:38:21] Ken:  
-You know, and it's like, whoa. You know, we start. You know, because I'm really trying to research this stuff and talking to people, and and come to find out that there's several houses in the area there that have hauntings all the time.
+You know, and it's like, whoa. You know, we start. You know, because I'm really trying to research this stuff and talking to people, and come to find out that there's several houses in the area there that have hauntings all the time.
 
 [00:38:34] Art Bell:  
 As a skeptic, when your wife pulled up her blouse or whatever, and you saw a bite mark on her back, how'd you react to that?
@@ -1975,7 +1975,7 @@ Hi, Art. My name's Doug. I live in Bozeman, Montana.
 Yes, sir.
 
 [01:43:53] Caller 7 (Doug):  
-Yeah, I have a. It's kind of crazy calling in, actually, just because I never-I always considered myself a fan of yours, but I never thought that anything strange would ever happen to me. My wife and I recently moved into a house. Oh, I'd say about a year ago, and and it has a lot of weird things that happen in it. Anywhere from late at night, I come home from work. I work the graveyard shift, and laying on the couch, kind of getting ready for bed.
+Yeah, I have a. It's kind of crazy calling in, actually, just because I never-I always considered myself a fan of yours, but I never thought that anything strange would ever happen to me. My wife and I recently moved into a house. Oh, I'd say about a year ago, and it has a lot of weird things that happen in it. Anywhere from late at night, I come home from work. I work the graveyard shift, and laying on the couch, kind of getting ready for bed.
 
 [01:44:26] Art Bell:  
 Sure.

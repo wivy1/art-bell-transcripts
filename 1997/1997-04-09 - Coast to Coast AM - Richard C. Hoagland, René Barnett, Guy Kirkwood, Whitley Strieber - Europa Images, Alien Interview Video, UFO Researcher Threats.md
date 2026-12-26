@@ -577,7 +577,7 @@ I have photographic evidence taken during an operation with the Air Force and al
 Oh my! And what what does that photographic evidence show, Guy?
 
 [00:38:20] Guy Kirkwood:  
-Well, the the one photo, which was only one of approximately thirty some thousand frames exposed by the group of four sabers, in 1954, shows one of the saber jets and two of five objects that were under observation at the time, daylight.
+Well, the one photo, which was only one of approximately thirty some thousand frames exposed by the group of four sabers, in 1954, shows one of the saber jets and two of five objects that were under observation at the time, daylight.
 
 [00:38:39] Art Bell:  
 A daylight. So you were flying a saber jet?

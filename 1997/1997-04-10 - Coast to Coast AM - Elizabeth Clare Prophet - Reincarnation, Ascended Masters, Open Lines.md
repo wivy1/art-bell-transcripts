@@ -68,7 +68,7 @@ Absolutely, control. Constantine thought it would be a good idea to consolidate 
 So you in no way deny Jesus. You simply deny the accuracy of his teachings. Well, I think it was no, that's wrong. I'm sorry. The way they were passed on.
 
 [00:09:02] Elizabeth Clare Prophet:  
-That's right, and Origen of Alexandria, and and many very sharp people were not able to undo this. So Nicaea led inevitably to the rejection of reincarnation, since reincarnation goes along with the idea that salvation is a matter of individual effort rather than status in the church.
+That's right, and Origen of Alexandria, and many very sharp people were not able to undo this. So Nicaea led inevitably to the rejection of reincarnation, since reincarnation goes along with the idea that salvation is a matter of individual effort rather than status in the church.
 
 [00:09:22] Art Bell:  
 Elizabeth, what do you consider to be the best evidence for reincarnation? Regressive hypnosis, that sort of thing. What is the best evidence?
@@ -188,7 +188,7 @@ Suicide is not an out, and in reality, those who commit suicide find out very qu
 They don't move.
 
 [00:23:36] Elizabeth Clare Prophet:  
-Yes, they do not have the skill of locomotion. They have a soul, but they no longer have a functioning body. They have a mind, but they cannot use the physical body any longer. So the first thing they find out when they commit suicide is that they can't get anywhere. They're stuck. So whereas this group of individuals thought that they were going somewhere or other to a better place. They did not really know the rule or the law of suicide. Where I've seen it over and over and over again, the person who commits suicide, his astral body, the part of him that is is not physical, simply gets stuck there. So, what I see happening in this house as this event unfolds and takes place is that these individuals woke up to the fact after they committed suicide that they have gotten nowhere, zilch. They're not going anywhere. So now, as as they have discovered that suicide is not the answer, they're engaged in arguing, fighting with each other. They're not touching each other, but they are reaching a level of being absolutely furious because they've been duped, and now they can't get back into their bodies. I don't, I don't, I don't believe in Kavorkian or anybody else's reasons for suicide. I think it's really playing with life and death. So what we have here is a group of souls who are stuck.
+Yes, they do not have the skill of locomotion. They have a soul, but they no longer have a functioning body. They have a mind, but they cannot use the physical body any longer. So the first thing they find out when they commit suicide is that they can't get anywhere. They're stuck. So whereas this group of individuals thought that they were going somewhere or other to a better place. They did not really know the rule or the law of suicide. Where I've seen it over and over and over again, the person who commits suicide, his astral body, the part of him that is is not physical, simply gets stuck there. So, what I see happening in this house as this event unfolds and takes place is that these individuals woke up to the fact after they committed suicide that they have gotten nowhere, zilch. They're not going anywhere. So now, as they have discovered that suicide is not the answer, they're engaged in arguing, fighting with each other. They're not touching each other, but they are reaching a level of being absolutely furious because they've been duped, and now they can't get back into their bodies. I don't, I don't, I don't believe in Kavorkian or anybody else's reasons for suicide. I think it's really playing with life and death. So what we have here is a group of souls who are stuck.
 
 [00:25:21] Art Bell:  
 They don't reincarnate.
@@ -635,7 +635,7 @@ I think it happens. You know, I believe love on in love at first sight. I think 
 Exactly, I do too. I experience that. Could you explain to the audience just who Saint Germain is? Who is he? What is his role? That sort of thing.
 
 [01:05:42] Elizabeth Clare Prophet:  
-Each one of the ages, the the two thousand year periods that we're talking about, is ages. There is a ruling hierarch of that age, who carries a specific flame, and the hierarch of the age of Aquarius is Saint Germain, and there are angels and legions of light, all of whom serve him, on that seventh ray of Aquarius. So it is his time to rule the world for that 2,000 year period. Saint Germain was embodied as Francis Bacon. He was embodied as the prophet Samuel. He had tremendous skills and ability in the French courts. He could change metals into gold. He was known as the wonder man of Europe. He made his ascension several hundred years ago, and he is the one who will guide us through this 2,000 year period. And he is greatly beloved by his students throughout the world.
+Each one of the ages, the two thousand year periods that we're talking about, is ages. There is a ruling hierarch of that age, who carries a specific flame, and the hierarch of the age of Aquarius is Saint Germain, and there are angels and legions of light, all of whom serve him, on that seventh ray of Aquarius. So it is his time to rule the world for that 2,000 year period. Saint Germain was embodied as Francis Bacon. He was embodied as the prophet Samuel. He had tremendous skills and ability in the French courts. He could change metals into gold. He was known as the wonder man of Europe. He made his ascension several hundred years ago, and he is the one who will guide us through this 2,000 year period. And he is greatly beloved by his students throughout the world.
 
 [01:06:41] Art Bell:  
 And has Saint Germain told you of, and I mean you, not your late husband only, but yourself as well. What what is just ahead for our world? This transition.
@@ -1277,7 +1277,7 @@ And my question has to do with one of. I come from a Catholic background, pretty
 Well, maybe you can answer your own question, sir. Why have you turned your back on Catholicism?
 
 [01:49:52] Caller 10:  
-Well, I just felt that the the Catholic Church, so to speak, as an organization, was something hollow. Is there something wasn't true? Something was unfulfilling. It wasn't enough. There was more to it than what they had to offer. That's just was my feelings, and you know, I just pretty much trotted along, you know, and up till the last little while, I figured there must be more. You know, how do you get to a more spiritual feeling? What would you recommend?
+Well, I just felt that the Catholic Church, so to speak, as an organization, was something hollow. Is there something wasn't true? Something was unfulfilling. It wasn't enough. There was more to it than what they had to offer. That's just was my feelings, and you know, I just pretty much trotted along, you know, and up till the last little while, I figured there must be more. You know, how do you get to a more spiritual feeling? What would you recommend?
 
 [01:50:26] Elizabeth Clare Prophet:  
 Well,
@@ -1616,7 +1616,7 @@ With varying opinions, but none of them said that there was any problem when the
 Well, yes. They. It's again an inner strength.
 
 [02:10:52] Art Bell:  
-So it's not that. But but what I'm trying to say is, when you're saying it's a cult, my traditional understanding of a cult is that it doesn't doesn't quite work that way. People just don't walk out when they want to.
+So it's not that. But what I'm trying to say is, when you're saying it's a cult, my traditional understanding of a cult is that it doesn't doesn't quite work that way. People just don't walk out when they want to.
 
 [02:11:03] Caller 17:  
 Well, I don't know how many have walked out because we could have stayed for dinner, but these people donate all their services and are some very intelligent

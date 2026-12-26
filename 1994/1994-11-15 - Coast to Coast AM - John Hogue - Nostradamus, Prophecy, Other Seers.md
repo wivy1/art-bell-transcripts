@@ -494,7 +494,7 @@ Three hundred and fifty of which are in English, and I have perused through all 
 So, if a large event occurs, you go to the wall.
 
 [00:55:04] John Hogue:  
-Yeah, I go to the wall, and what I immediately observed is that the incredible accuracy of past predictions the man made about India, about things that would happen, the fact that he had foreseen the the AIDS way ahead of a lot of people, and described a lot of things that people just laughed him off the map for about condoms and gloves and safe sex, and that it would be part of policy soon in many countries.
+Yeah, I go to the wall, and what I immediately observed is that the incredible accuracy of past predictions the man made about India, about things that would happen, the fact that he had foreseen the AIDS way ahead of a lot of people, and described a lot of things that people just laughed him off the map for about condoms and gloves and safe sex, and that it would be part of policy soon in many countries.
 
 [00:55:38] Art Bell:  
 Is there any, any- are there any contemporary predictions, or any at all, regarding what would seem to be AIDS and where where it's going to go, John?
@@ -568,7 +568,7 @@ Now, certainly, I- my own studies of the occult and astral projection. I mean, a
 Oh, I know all about- I interviewed Robert.
 
 [01:00:18] John Hogue:  
-Yes, great work what he does. So, I mean, I know that there are definitely a lot more people around than than we can see just with the physical eyes. Some of them nice, some of them not so nice. Some of them quite evolved, and it could be very easily attributed to angel- angelic projections onto those people.
+Yes, great work what he does. So, I mean, I know that there are definitely a lot more people around than we can see just with the physical eyes. Some of them nice, some of them not so nice. Some of them quite evolved, and it could be very easily attributed to angel- angelic projections onto those people.
 
 [01:00:43] Art Bell:  
 And you attribute it instead to what Mr. Monroe suggests occurs with the soul?
@@ -686,7 +686,7 @@ So much to cover.
 You said you had a choice.
 
 [01:10:10] John Hogue:  
-Well, yes, I had a choice, and I had a glimpse of the potentials of the next, next years of my life. And, and in that split second, I saw about the potential that could fill seven decades worth of living, just in a split second, and I realized that once I got back, I'd never - since I - This is the state not only of myself but the state of everyone when they're awakened. That glimpse that I had, I thought, well, when I go back to normal, Long Beach, California, I'll probably kick myself.
+Well, yes, I had a choice, and I had a glimpse of the potentials of the next, next years of my life. And in that split second, I saw about the potential that could fill seven decades worth of living, just in a split second, and I realized that once I got back, I'd never - since I - This is the state not only of myself but the state of everyone when they're awakened. That glimpse that I had, I thought, well, when I go back to normal, Long Beach, California, I'll probably kick myself.
 
 But, but I also know that if I live, if I even manage to live those seven more decades, it'll be all like a snap of a finger compared to what I have just tasted.
 
@@ -1332,7 +1332,7 @@ Memphis, Tennessee. All right.
 I had a question about a quatrain that Memphis is. Well, the term Memphis is in it. I don't know which Memphis, but it talks about the great Hercules, the great Mercury of Hercules. It - and it mentions the words of fleur-de-lis. The road will be greatly improved. I do not have the century and number. Yeah, but I wondered if you remembered it.
 
 [02:04:39] John Hogue:  
-Oh, not offhand. There's over a thousand of them, but I do remember the reference to Memphis, and and so far, I think it's probably one of Nostradamus's classical allusions to modern Egypt, rather than Memphis on the Mississippi,
+Oh, not offhand. There's over a thousand of them, but I do remember the reference to Memphis, and so far, I think it's probably one of Nostradamus's classical allusions to modern Egypt, rather than Memphis on the Mississippi,
 
 [02:04:56] Art Bell:  
 Sounds like you're safe.

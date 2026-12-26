@@ -1401,7 +1401,7 @@ Well, what's the question?
 Yeah, what is the question. How does this relate to my guest, sir?
 
 [01:08:46] Caller 8:  
-Well, what I'm saying is, well, you're talking about mind control. As as fantastic as it sounds, it's starting to make a little bit of sense to me. I don't know.
+Well, what I'm saying is, well, you're talking about mind control. As fantastic as it sounds, it's starting to make a little bit of sense to me. I don't know.
 
 [01:09:00] Preston Nichols:  
 This is what a lot of people say because they're completely blind. Completely blind. What's happening? There's a lot going on. Uh huh. In fact,
@@ -1424,7 +1424,7 @@ Well, all right. Thank you.
 Based in real science, sir.
 
 [01:09:42] Art Bell:  
-Yeah, I have learned long ago not to stick up my nose at what appears to be fantastic, because I've been surprised too many times, and I'm sure of this, Preston, that we as human beings, our government, whoever the powers that be, would have great interest in mind control. And if they're not working on it, I think that would be more fantastic than than believing that they are working on it. I mean, it's that simple.
+Yeah, I have learned long ago not to stick up my nose at what appears to be fantastic, because I've been surprised too many times, and I'm sure of this, Preston, that we as human beings, our government, whoever the powers that be, would have great interest in mind control. And if they're not working on it, I think that would be more fantastic than believing that they are working on it. I mean, it's that simple.
 
 [01:10:11] Preston Nichols:  
 Well, I'd like to say at this point that if someone comes and asks me how much of the legend is true, I would tell them the Philadelphia experiment is true, the mind control aspiration, the mind control part of the project is probably 90 odd percent correct.

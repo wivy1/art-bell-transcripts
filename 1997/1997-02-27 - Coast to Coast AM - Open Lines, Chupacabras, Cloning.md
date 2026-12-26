@@ -349,7 +349,7 @@ Okay. My name is Derek from L.A.
 Yes, sir.
 
 [00:36:34] Caller 6 (Derek):  
-I would want to talk a little bit about the the whole Gulf War syndrome thing. I'm curious, why would it be that they would cover up something so? I mean, that there's so much documentation, there's so much information, and there are so many people that are sick, and it's obviously communicable. Why would they be covering it up instead of
+I would want to talk a little bit about the whole Gulf War syndrome thing. I'm curious, why would it be that they would cover up something so? I mean, that there's so much documentation, there's so much information, and there are so many people that are sick, and it's obviously communicable. Why would they be covering it up instead of
 
 [00:36:59] Art Bell:  
 Money?

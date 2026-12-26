@@ -1111,7 +1111,7 @@ How you doing? I make it a point to listen to you every night. I love your show.
 Thank you.
 
 [01:22:54] Caller 15 (Mike):  
-August 25th, last year, we threw a big pool party slash birthday party for a friend of mine. There were like 20 30 guests there. Okay. And at about five minutes after midnight, the party started breaking up, and there was about maybe a dozen people left around around the pool, and I just happened to look up in the sky, and I started screaming. Everybody, look! And I was looking right over the light of the Luxor Hotel, and it there were I stopped counting after twelve.
+August 25th, last year, we threw a big pool party slash birthday party for a friend of mine. There were like 20 30 guests there. Okay. And at about five minutes after midnight, the party started breaking up, and there was about maybe a dozen people left around the pool, and I just happened to look up in the sky, and I started screaming. Everybody, look! And I was looking right over the light of the Luxor Hotel, and it there were I stopped counting after twelve.
 
 [01:23:34] Art Bell:  
 Twelve what?

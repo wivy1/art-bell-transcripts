@@ -1840,7 +1840,7 @@ And that's quite. I think that's quite a stunning example.
 It certainly is.
 
 [01:33:35] David John Oates:  
-It explains the whole communication aspect of reverse speech. Here's another one of a very simple nature. I just like to lead into these slowly. I mean, this is such a complex technology. You can't even begin to imagine how far this this goes. It explains so many aspects of human intuition, ESP, extrasensory perception. On its deepest levels, it actually describes how ESP occurs over over long periods, where someone in England can hear what someone is thinking in the United States. Because reverse speech contains the totality of the collective unconscious. All secrets, all human talents, all human abilities are buried down in the deep unconscious mind. And reverse speech explains all of these functions, how they all work. it it will literally it the implications on society are just vast. I know. But let's go to a simple one. We'll start slowly. This is this is another one like like how old. This is an interview on Australian television, and it's a man who is suspected of sending his wife a threatening letter. Here we go forward.
+It explains the whole communication aspect of reverse speech. Here's another one of a very simple nature. I just like to lead into these slowly. I mean, this is such a complex technology. You can't even begin to imagine how far this this goes. It explains so many aspects of human intuition, ESP, extrasensory perception. On its deepest levels, it actually describes how ESP occurs over long periods, where someone in England can hear what someone is thinking in the United States. Because reverse speech contains the totality of the collective unconscious. All secrets, all human talents, all human abilities are buried down in the deep unconscious mind. And reverse speech explains all of these functions, how they all work. it it will literally it the implications on society are just vast. I know. But let's go to a simple one. We'll start slowly. This is this is another one like like how old. This is an interview on Australian television, and it's a man who is suspected of sending his wife a threatening letter. Here we go forward.
 
 [01:34:53] Unknown Speaker 10 (recording):  
 Well, she says it was in your handwriting.
@@ -1958,7 +1958,7 @@ Time. I think it is too. Stay right there. David John Oates is my guest. Special
 Yes, they do.
 
 [01:42:29] Art Bell:  
-And you know them when you hear them, and and my ear has become at least attuned enough to begin to recognize that it is absolutely fascinating.
+And you know them when you hear them, and my ear has become at least attuned enough to begin to recognize that it is absolutely fascinating.
 
 [01:42:36] David John Oates:  
 Yeah.
@@ -1991,7 +1991,7 @@ Yes.
 And first, I was wondering how. Oh wait, how did this technology come about? And also, do you think that like someday you'll find them on radios, like you would like CD players and all?
 
 [01:43:11] David John Oates:  
-Ah, well, the technology I've slowly and gradually developed it over the last 13 years. And I need to say that that reverse speech is a natural function of the mind. So I really I have discovered something that has always been in existence, and and I and it was really an acci accidental discovery. Really, I was running a halfway house for street kids, and and we heard about satanic messages in rock and roll, and and it began from there. But it's been my my whole research has been defining this technology. How does it work? What happens? The various relationships between the forward and reverse dialogues, etc., etc., etc.
+Ah, well, the technology I've slowly and gradually developed it over the last 13 years. And I need to say that that reverse speech is a natural function of the mind. So I really I have discovered something that has always been in existence, and and I and it was really an acci accidental discovery. Really, I was running a halfway house for street kids, and we heard about satanic messages in rock and roll, and it began from there. But it's been my my whole research has been defining this technology. How does it work? What happens? The various relationships between the forward and reverse dialogues, etc., etc., etc.
 
 [01:43:58] Art Bell:  
 You know, most great discoveries have been accidental.

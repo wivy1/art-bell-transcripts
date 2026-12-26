@@ -382,7 +382,7 @@ Oh yeah, yeah. And the majority of the people that work there really don't work,
 And yeah, yeah, that's right. And so you've actually seen this now with your own eyes.
 
 [00:37:24] Caller 5:  
-I've seen people get caught and get escorted out. And let me tell you, these are good paying jobs. These jobs pay thirty, forty thousand dollars a year, and and people are so stupid that they're opening up and trying to rip off the mail. Some of them get caught.
+I've seen people get caught and get escorted out. And let me tell you, these are good paying jobs. These jobs pay thirty, forty thousand dollars a year, and people are so stupid that they're opening up and trying to rip off the mail. Some of them get caught.
 
 [00:37:40] Art Bell:  
 They're also very carefully screened before they're employed, aren't they?
@@ -548,7 +548,7 @@ Yeah, I'm worried about exactly the same thing, Representative. What's the polit
 [00:52:37] Charles Duke:  
 Well, it. Needless to say, you know there is some benefit, I guess, into not making a big issue out of it until you have some support. But I have been sort of guiding the Colorado legislature ever since I joined it six years ago. I have been making speeches and presenting programs and comments in committee and doing everything I can to try to increase the awareness here in Colorado of the effect that these federal mandates have on our Colorado citizens.
 
-we in Colorado legislature have a responsibility to protect our citizens from this kind of government oppression, as as legislatures around the country have a responsibility to protect their citizens. All right, let's get. I've been trying to do that, and finally, we just it just kind of came to a head as we're looking at Reich's smoking issue, and just you know one more mandate. It just seems to be coming in waves out of Washington.
+we in Colorado legislature have a responsibility to protect our citizens from this kind of government oppression, as legislatures around the country have a responsibility to protect their citizens. All right, let's get. I've been trying to do that, and finally, we just it just kind of came to a head as we're looking at Reich's smoking issue, and just you know one more mandate. It just seems to be coming in waves out of Washington.
 
 [00:53:40] Art Bell:  
 Yes.
@@ -744,10 +744,10 @@ Oh, I'm sorry. I'm first time caller. I don't know the. I'm calling from Wash, B
 All right. Very good.
 
 [01:11:33] Caller 7:  
-And you mentioned just a couple minutes ago some sort of a primal feeling when this issue came up, and boy, you put it better than I could have. Listening to you talk, I can't describe the excitement and just the the feeling of a weight being lifted off. I and many friends have been so depressed for the last six months. It's hard to describe.
+And you mentioned just a couple minutes ago some sort of a primal feeling when this issue came up, and boy, you put it better than I could have. Listening to you talk, I can't describe the excitement and just the feeling of a weight being lifted off. I and many friends have been so depressed for the last six months. It's hard to describe.
 
 [01:11:56] Charles Duke:  
-Well, we have cause to feel that way, and and I'm really happy that it's helping you as it has helped us.
+Well, we have cause to feel that way, and I'm really happy that it's helping you as it has helped us.
 
 [01:12:04] Caller 7:  
 A couple questions, though, and this is a fear that, and I've been doing some research over the past year, and we started a little nonprofit group called the Tenth Amendment Foundation, as a matter of fact. But in our research, it seems to me that that you may be, and I'm afraid you might be, underestimating the Supreme Court, and the roadblock it'll be to this because they, since as you know, since about '37, 1937, have been the leader in infiltration of federal powers into states and individuals.
@@ -869,7 +869,7 @@ Well, gee, maybe she'll stop and address the group.
 Well, yeah, it's going to be real interesting because she's going to be on video. But anyway, I'm just wondering. You know, my biggest fear is also the Supreme Court. You know, these people have no absolutely zero respect for the Constitution, and their whole deal, their whole deal is power. And I'm just scared that they're going to, you know. But I again, I don't. I think the American public is going to back you up 100%. At least this is one man that is.
 
 [01:20:06] Charles Duke:  
-Well, the one thing that I would offer for you as a glimmer of hope is, in the case of New York, they did reaffirm the Tenth Amendment. I don't think that the Supreme Court may be a lot of things, but they are not stupid. They must know that the American people are ready to overthrow this government. Just some little spark, some little trigger, and they're gone. And and if they don't help us to hold this country together, then it's not going to hold together. And I don't think they're stupid enough. They're surely not so stupid. They don't realize that. And I think they will help us. I think they will reaffirm the Tenth Amendment based on New York.
+Well, the one thing that I would offer for you as a glimmer of hope is, in the case of New York, they did reaffirm the Tenth Amendment. I don't think that the Supreme Court may be a lot of things, but they are not stupid. They must know that the American people are ready to overthrow this government. Just some little spark, some little trigger, and they're gone. And if they don't help us to hold this country together, then it's not going to hold together. And I don't think they're stupid enough. They're surely not so stupid. They don't realize that. And I think they will help us. I think they will reaffirm the Tenth Amendment based on New York.
 
 [01:20:49] Caller 8:  
 I hope you're right, but I think you're over giving a lot of credit to some people. I don't think have as much intelligence as you do. But anyway, thanks for letting me talk.
@@ -2222,7 +2222,7 @@ Well, then it is a reflection of our society.
 Oh, most definitely.
 
 [02:34:35] Art Bell:  
-I really appreciate the description, and and maybe there's more to it than I thought. Thank you.
+I really appreciate the description, and maybe there's more to it than I thought. Thank you.
 
 [02:34:40] Caller 30 (Henry):  
 You're welcome.
@@ -2509,7 +2509,7 @@ Yeah, it's a neat book. It's written by it says Leslie Watkins with David Ambros
 What is basically the contention of it? Quickly, because that
 
 [02:44:52] Caller 34:  
-The greenhouse effect was known some many years ago, and and the scientists of the world met in Alabama, and they were trying to tell them about the carbon dioxide and the fluorocarbons being loosed in the air plus industrial pollution.
+The greenhouse effect was known some many years ago, and the scientists of the world met in Alabama, and they were trying to tell them about the carbon dioxide and the fluorocarbons being loosed in the air plus industrial pollution.
 
 [02:45:09] Art Bell:  
 Huh.
@@ -3026,7 +3026,7 @@ Grunge, and it is in a sense, it is much like the hippie music of the '60s, in t
 Yes,
 
 [03:08:52] Caller 44 (Sir Charles):  
-And you know, while the poor kids, of course, went. Grunge is this later version of it, is what it is. For some reason, I don't understand it. They feel America's a rotten country, and it's a rotten system, and there's no hope for a better world, and and thus there's nothing but personal, you know, only I count, only my feelings matter, that that other things don't matter.
+And you know, while the poor kids, of course, went. Grunge is this later version of it, is what it is. For some reason, I don't understand it. They feel America's a rotten country, and it's a rotten system, and there's no hope for a better world, and thus there's nothing but personal, you know, only I count, only my feelings matter, that that other things don't matter.
 
 [03:09:17] Art Bell:  
 Keep it up, and I'm going to get suicidal.
@@ -3144,7 +3144,7 @@ You know, I want to thank you on behalf of musicians all over the world for spen
 Well, I hope so. His product is wonderful. He is a particular genius, and I think he's headed for Carnegie Hall. So I'm just trying to help out.
 
 [03:13:46] Caller 47 (Texas Bob):  
-Yeah. Well, he's been seen around, and you know, and and a lot of people have passed on him, who now will not because he's beginning to produce some money, which brings us to Kurt Cobain. You know, his problem is no different than every other musician who, in within a period of time, usually probably less than six or eight months, goes from making no money or owing a lot of money to making millions and millions and millions of dollars. He made $20 million last year personally himself.
+Yeah. Well, he's been seen around, and you know, and a lot of people have passed on him, who now will not because he's beginning to produce some money, which brings us to Kurt Cobain. You know, his problem is no different than every other musician who, in within a period of time, usually probably less than six or eight months, goes from making no money or owing a lot of money to making millions and millions and millions of dollars. He made $20 million last year personally himself.
 
 [03:14:17] Art Bell:  
 Wow!

@@ -536,7 +536,7 @@ Just top of the line. They're great. They're great units. Real quick, real quick
 Yes.
 
 [00:40:27] Bill Miller:  
-Well, her spirit came back. Her son, who was the doctor, reported that family members would encounter her her ghost in their home, and and they smelled the distinctive odor of her odor of her perfume, and it was particularly found powerful in the guest room, which was entirely furnished with her furniture from her home in Pennsylvania. The researcher dog, Riggs, refused to enter the guest room where the mother's furniture was kept. Doctor Reeser said that after they sold the furniture, the spirit left with the furniture, and he said it wasn't the house that was haunted; it was Mother Reeser's furniture. Maybe she just loved it too much. Doctor Reeser said, and that's from a medical doctor who has encountered his mother's ghost. That was kind of fun.
+Well, her spirit came back. Her son, who was the doctor, reported that family members would encounter her her ghost in their home, and they smelled the distinctive odor of her odor of her perfume, and it was particularly found powerful in the guest room, which was entirely furnished with her furniture from her home in Pennsylvania. The researcher dog, Riggs, refused to enter the guest room where the mother's furniture was kept. Doctor Reeser said that after they sold the furniture, the spirit left with the furniture, and he said it wasn't the house that was haunted; it was Mother Reeser's furniture. Maybe she just loved it too much. Doctor Reeser said, and that's from a medical doctor who has encountered his mother's ghost. That was kind of fun.
 
 [00:41:20] Art Bell:  
 Yeah, you know, how do you take all this in? I mean, how do you absorb it? When I absorb it, it puts me in a very strange state, as I think I've already described to you, because I'm so concerned about what might come after. How do you assimilate all this information? I mean, you hear about all these things, you write about all these things. What does it do to you?
@@ -986,7 +986,7 @@ Oh sure. And what an exciting place that is too right now!
 An exciting place to be. Do you? Where is Gulf Breeze, with reference to Tampa, or is it just all of Florida that's weird?
 
 [01:05:27] Bill Miller:  
-Well, when you look at Florida, Gulf Breeze is up in the curve as as you head towards Louisiana and Mississippi. It's up in that curved part of Florida, up in the Panhandle, on the top up there. Tampa, of course, is is further south and it's on the west coast. It's on the Gulf of Mexico side. It's about halfway down the state. It's directly across from Cape Canaveral, Cape Kennedy, and the Tampa the Bermuda Triangle.
+Well, when you look at Florida, Gulf Breeze is up in the curve as you head towards Louisiana and Mississippi. It's up in that curved part of Florida, up in the Panhandle, on the top up there. Tampa, of course, is is further south and it's on the west coast. It's on the Gulf of Mexico side. It's about halfway down the state. It's directly across from Cape Canaveral, Cape Kennedy, and the Tampa the Bermuda Triangle.
 
 [01:05:51] Art Bell:  
 Maybe there's something just generally weird about Florida and the water adjacent to it. Who knows? East of the Rockies, you're on the air with Captain Bill Miller. Hi.
@@ -1378,7 +1378,7 @@ Yes, and it looks quite much more human in person. Like I said, the there are al
 Well, you heard, I think, what I said about it earlier. Let me ask you, caller. Why do you think we're having so much of this now? What's your best guess?
 
 [01:23:28] Caller 14:  
-Well, for those who you know, many messages come, or the messages come in many different forms, I suppose, and in that touches a certain segment of the population. And you know, I'm not Catholic, but I, I, you know, consider Mary quite important. And you know, that was something that was pretty interesting to see in person because it's been there for so long, and and it really can't be explained away, as far as I can tell, because it is about three stories tall. And now they say that the finance building that it is on is going to be turned, you know, into some religious building when it's when they're through it, you know, when the current documents are done with it.
+Well, for those who you know, many messages come, or the messages come in many different forms, I suppose, and in that touches a certain segment of the population. And you know, I'm not Catholic, but I, I, you know, consider Mary quite important. And you know, that was something that was pretty interesting to see in person because it's been there for so long, and it really can't be explained away, as far as I can tell, because it is about three stories tall. And now they say that the finance building that it is on is going to be turned, you know, into some religious building when it's when they're through it, you know, when the current documents are done with it.
 
 [01:24:09] Art Bell:  
 Well, I'm, you know, I am not a Catholic. My wife is, but I can feel it. I can feel it, and I think most people can too. We're being sent a message, and obviously, in that case, it was a big one.

@@ -915,7 +915,7 @@ Right.
 And so it wouldn't even notice Bruce Willis throwing a hydrogen bomb at it, like in the movie Armageddon. Comets can be busted up, but black holes would just-they wouldn't even burp if that were to happen.
 
 [01:11:49] Art Bell:  
-They wouldn't even notice us as as it came by and destroyed us.
+They wouldn't even notice us as it came by and destroyed us.
 
 [01:11:52] Michio Kaku:  
 That's right. As it sort of came barreling by, and it would basically just swallow up the sun. It would swallow up the sun and the solar system with it, okay. So that's going to be a potential problem that we're going to have to worry about, you know, maybe millions of years into the future. But it's something to think about that there are a lot of things out there now in the universe.

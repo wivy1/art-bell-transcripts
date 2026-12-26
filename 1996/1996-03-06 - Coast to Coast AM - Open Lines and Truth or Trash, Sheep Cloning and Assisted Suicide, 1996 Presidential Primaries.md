@@ -223,7 +223,7 @@ You. It's sound different on the telephone than you do in the air.
 Really? Yes. Nobody ever says that.
 
 [00:34:13] Caller 4 (Wayne):  
-I guess everybody does. Okay. Well, I'm not going to waste your time, great guy. We're talking about a lot of air time. I do like your show. I've been listening to you for about about a year and a half, really.
+I guess everybody does. Okay. Well, I'm not going to waste your time, great guy. We're talking about a lot of air time. I do like your show. I've been listening to you for about a year and a half, really.
 
 [00:34:28] Art Bell:  
 It's quite a while.

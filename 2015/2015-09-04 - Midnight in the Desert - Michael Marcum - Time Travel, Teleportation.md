@@ -1298,7 +1298,7 @@ Yeah, that was that was well. That's basically that's another weird thing too. S
 Yes, yes. When you when you were picking yourself up off the ground, Dale, I get these computer messages and they're helpful. Wants to know did you need a shave?
 
 [01:21:23] Michael Marcum:  
-No, I mean it was from my point of view, and it only took I was only the only I was only gone a couple of seconds. I think I mean I got hit the closest approximation I can think of as as far as experiencing myself. I mean it felt like I got hit with a flashbang. That's the closest approximation of it.
+No, I mean it was from my point of view, and it only took I was only the only I was only gone a couple of seconds. I think I mean I got hit the closest approximation I can think of as far as experiencing myself. I mean it felt like I got hit with a flashbang. That's the closest approximation of it.
 
 [01:21:42] Art Bell:  
 Yeah, fair enough, but I mean, you know, a lot would have changed if your body had actually spent a linear two years. You'd be shaggy. You'd have a long beard. You have long fingernails. You know.
@@ -1409,7 +1409,7 @@ Yeah, but that's not fair. That's not fair.
 Yeah, I mean, you can't really stir a lightning strike. It's there and gone so quick.
 
 [01:28:16] Art Bell:  
-That's right. That's exactly right. But your magnetic fields could essentially stir it, and and you were almost soup or fried chicken. I
+That's right. That's exactly right. But your magnetic fields could essentially stir it, and you were almost soup or fried chicken. I
 
 [01:28:30] Michael Marcum:  
 Yeah, well, that's that's the thing about. I didn't even have one single RF burn mark or anything on me. So, I mean, it messed with the magnetic fields, messed with my brain. So, but other than that,
@@ -1779,7 +1779,7 @@ Yeah,
 I'm just.
 
 [01:54:41] Michael Marcum:  
-It's like it's like when I was talking to Heather like yesterday, I was like, and I was like telling her about this experiment where they were basically taking these eight Tesla magnets, which is a really, really strong magnet. But they actually got it; the tech is mature enough where they actually make that handheld. And they were actually doing, showing it off for the Discovery Channel, where they're actually taking that thing, pulsing it into some guy's brain, where, and he's counting from one to ten while while this thing's pulsing in his head, and it was actually messing with his speech centers to where he couldn't talk, where he couldn't count.
+It's like it's like when I was talking to Heather like yesterday, I was like, and I was like telling her about this experiment where they were basically taking these eight Tesla magnets, which is a really, really strong magnet. But they actually got it; the tech is mature enough where they actually make that handheld. And they were actually doing, showing it off for the Discovery Channel, where they're actually taking that thing, pulsing it into some guy's brain, where, and he's counting from one to ten while this thing's pulsing in his head, and it was actually messing with his speech centers to where he couldn't talk, where he couldn't count.
 
 [01:55:19] Art Bell:  
 I believe it. I absolutely believe it. So it's

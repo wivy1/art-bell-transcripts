@@ -528,7 +528,7 @@ To this film, so I think it will be out here shortly.
 Well, well, how'd you react? I mean, you've seen something we haven't seen yet. How would you describe your reaction to it?
 
 [00:39:30] Steven Schiff:  
-Well, I can't resist just one other quick aside here, and I want to tell you that this was really not bash the Albuquerque Journal week with me. I've worked with these people for many years, but I just have to tell you again, for my New Mexico constituents who listen, that the Albuquerque Journal heard I saw this film, and a couple weeks after the fact, they called and asked me about it, and then did a front page story about my looking at this film, and then proceeded to poke good-naturedly a little fun at me for looking at films about about aliens.
+Well, I can't resist just one other quick aside here, and I want to tell you that this was really not bash the Albuquerque Journal week with me. I've worked with these people for many years, but I just have to tell you again, for my New Mexico constituents who listen, that the Albuquerque Journal heard I saw this film, and a couple weeks after the fact, they called and asked me about it, and then did a front page story about my looking at this film, and then proceeded to poke good-naturedly a little fun at me for looking at films about aliens.
 
 And what rankled me just a little bit, though they were good-natured, is they made it sound like this was a 100 obsession with me, without ever telling their readers that they're the ones that went after me for the story. I didn't do a press release on it. They heard about it, and they were dying for a story. So if there was an obsession with little green men, it was all on their side. But of course, they don't tell anybody.
 
@@ -670,7 +670,7 @@ All hell broke loose.
 We got gradual insertion of tanks as well. I recall.
 
 [00:50:30] Steven Schiff:  
-Well, they weren't even gradual. They were hitting the building from all different, all different sides at once, and and an insertion of gas all over.
+Well, they weren't even gradual. They were hitting the building from all different, all different sides at once, and an insertion of gas all over.
 
 And that's another question. The FBI had this contingent plan that if one tank inserting gas in one place in this building didn't, was fired upon, was shot at, shot at, that then they would bring in everything at once. And I've never quite figured out why this second plan was written the way it was. They talked about, well, we need to protect the people in the first vehicle. Why not just withdraw the first vehicle? I don't know why you had to bring in everything literally at that time. Why couldn't you have withdrawn it if you met armed opposition, which was certainly possible?
 
@@ -774,7 +774,7 @@ But this is all one government, and at the very least, what Secretary Bentsen sh
 Janet Reno, shortly after the Waco incident tragedy, offered to resign. In retrospect, knowing what we now know, and maybe it's a little ahead of time since she'll be on the stand tomorrow, in effect, in front of you, should should the president have accept- you know, with regrets or whatever, accepted that resignation?
 
 [00:59:13] Steven Schiff:  
-Well, people are going to have to answer that for themselves. If it it it depends on what conclusions people come to. If the conclude- excuse me, if conclusions are that this was a mess and that caused by the government and Janet Reno is responsible, then I guess you could say the president should have accepted a resignation. If to turn it completely around, the government had an an impossibly difficult situation at least at the time the siege began, and all decisions were risky, and Janet Reno acted in good faith and did the best made the best possible choice, then there'd be no reason for such a resignation.
+Well, people are going to have to answer that for themselves. If it it it depends on what conclusions people come to. If the conclude- excuse me, if conclusions are that this was a mess and that caused by the government and Janet Reno is responsible, then I guess you could say the president should have accepted a resignation. If to turn it completely around, the government had an impossibly difficult situation at least at the time the siege began, and all decisions were risky, and Janet Reno acted in good faith and did the best made the best possible choice, then there'd be no reason for such a resignation.
 
 Now we'll all hear from the attorney general tomorrow. I want to say again that I think the crux of the attorney general's decision was what information were you given that it was based upon?
 
@@ -1765,7 +1765,7 @@ I just had a couple of comments to make for what they call themselves, "Doc Demo
 Yep, yep.
 
 [02:19:03] Caller 16:  
-Well, I- America, to me, is one of the greatest countries in the world. It is the greatest country in the world. But any time you have any organization that comes in and takes on the duty of judge, jury, and executioner, I mean, look at O.J. Simpson. He's been on trial for a million years. They have a hard time putting guys in prison or executing people that actually murder people. And here we have a group go down there and take on that entire proceeding, and and the sentence was obviously death, and all of a sudden they're talking like maybe these people might get out of it. And my big question is this: with all the spin doctoring that goes on, and with all of the the you know how they do damage control and the mock rehearsals of the examinations,
+Well, I- America, to me, is one of the greatest countries in the world. It is the greatest country in the world. But any time you have any organization that comes in and takes on the duty of judge, jury, and executioner, I mean, look at O.J. Simpson. He's been on trial for a million years. They have a hard time putting guys in prison or executing people that actually murder people. And here we have a group go down there and take on that entire proceeding, and the sentence was obviously death, and all of a sudden they're talking like maybe these people might get out of it. And my big question is this: with all the spin doctoring that goes on, and with all of the the you know how they do damage control and the mock rehearsals of the examinations,
 
 [02:19:56] Art Bell:  
 Yes,
@@ -1953,7 +1953,7 @@ Right.
 What do you think?
 
 [02:30:53] Caller 18 (Libertarian Nationalist):  
-As I understand it, though, in this hearing, can't the the Republicans circumvent that? Isn't there another procedure for calling for a special prosecutor?
+As I understand it, though, in this hearing, can't the Republicans circumvent that? Isn't there another procedure for calling for a special prosecutor?
 
 [02:31:07] Art Bell:  
 Well, I suppose there could be. If you'll recall back to the Nixon years, that was done. But I doubt that it's going to come to that. I think, though, you're going to see some going for the jugular today in the hearing. So don't miss it. They beginning, I think, at seven o'clock Pacific time.
@@ -2305,7 +2305,7 @@ Well, yeah, they are.
 Well, I think they tried this back in the '80s during the Carter era, and they had hearings on this congressional hearing, and it was, if I'm not mistaken, it's already prohibited by federal law, and they were slapped on the wrist, and their funding cut cut to prevent them from doing this dastardly deed.
 
 [02:44:51] Art Bell:  
-All right, sir. Thank you. I'm not sure it's a dastardly deed, and I'm not sure that it's a frightening that they would know there are millions and millions and millions of people who have purchased firearms, and having some sort of master list does not make me think that they're going to come marching about like a bunch of Nazis, collecting up the guns suddenly. We do live in an electronic age, and it does not scare me. I've filled them out, lots of them. I collect guns, and and so if they're going to go into a computer, I don't care. Let them know what I have. Doesn't bother me a bit. Maybe that's too cavalier an attitude, but it really doesn't. I mean, it is no great secret. They could find out any time, anyway, what I own. Big deal.
+All right, sir. Thank you. I'm not sure it's a dastardly deed, and I'm not sure that it's a frightening that they would know there are millions and millions and millions of people who have purchased firearms, and having some sort of master list does not make me think that they're going to come marching about like a bunch of Nazis, collecting up the guns suddenly. We do live in an electronic age, and it does not scare me. I've filled them out, lots of them. I collect guns, and so if they're going to go into a computer, I don't care. Let them know what I have. Doesn't bother me a bit. Maybe that's too cavalier an attitude, but it really doesn't. I mean, it is no great secret. They could find out any time, anyway, what I own. Big deal.
 
 So try it. Let me repeat one other number because this is critical. The cutoff is tomorrow for our newsletter. If you want the issue with the incredible Roswell photographs, and let me tell you, the four best photographs, we'll get all five in there, but the four best are going to take a full half page each. Check it out. Deadline time is now. Call 1-800-917-4278. If you want those photographs, the copy of the newsletter with those photographs, you've got to you've got to do it now. 1-800-917-4278. Just keep trying.
 
@@ -2440,7 +2440,7 @@ And they called the cops. The cops came up. Cops traced it, and they found this 
 Well, I liked your Bigfoot story most. That was pretty good. You swear on all that's holy?
 
 [02:52:49] Caller 24:  
-I swear on it, and and I have told this story, and I've been ridiculed for it. I've told it in greater detail. You know, I feel that I'm a little, it's a little more urgent because I'm on talk radio, and you know. But
+I swear on it, and I have told this story, and I've been ridiculed for it. I've told it in greater detail. You know, I feel that I'm a little, it's a little more urgent because I'm on talk radio, and you know. But
 
 [02:53:00] Art Bell:  
 Well, look,
@@ -2636,7 +2636,7 @@ Well, the point- the alternative then is to just quietly let yourself be turned 
 No.
 
 [03:09:48] Caller 28:  
-Well, I don't. That's the alternative. Sometimes there aren't any easy alternatives. You know, I mean, the point is that are people going to sit sit around let themselves be turned into into robots, little puppets, or are they going to do something about it? Now, the alternative may be unpleasant, but you know, what choice do you have?
+Well, I don't. That's the alternative. Sometimes there aren't any easy alternatives. You know, I mean, the point is that are people going to sit sit around let themselves be turned into robots, little puppets, or are they going to do something about it? Now, the alternative may be unpleasant, but you know, what choice do you have?
 
 [03:10:04] Art Bell:  
 I appreciate the call, sir. Look, I don't know. I can tell you that I would not allow that, nor would a lot of Americans of my generation. Now, of the next generation, I don't know. The one that follows that, I don't know. I really don't know. Maybe they will follow along like so many modern sheep. I don't know.

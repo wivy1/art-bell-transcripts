@@ -1348,10 +1348,10 @@ I think though, all religions kind of do that.
 Yeah, I don't know what it was. It kind of reeked of Eastern brainwashing or something. I found an awful lot of Scientology to be a lot the same way. But I'll tell you, some of the most dramatic changes in my life came out of some views that I conjured from reading Dianetics.
 
 [02:00:15] Art Bell:  
-Yeah, my view is that there probably is something to Scientology as as a science. I don't know that I think of it very much as a religion. I think of Scientology more as a science.
+Yeah, my view is that there probably is something to Scientology as a science. I don't know that I think of it very much as a religion. I think of Scientology more as a science.
 
 [02:00:28] Caller 20 (Texas Bob):  
-Yeah, I think it tends to get a little confusing if you want to look at it as as a religion, as a science, as a useful tool. I think for some, you know, psychological shortcomings or questions or need, I think that it's quite helpful. It's been for me anyway. So, I really want to thank you a lot for putting that fellow on and a couple of others that you've done recently. I we still listen to you every day. I wish we could get in a lot quicker.
+Yeah, I think it tends to get a little confusing if you want to look at it as a religion, as a science, as a useful tool. I think for some, you know, psychological shortcomings or questions or need, I think that it's quite helpful. It's been for me anyway. So, I really want to thank you a lot for putting that fellow on and a couple of others that you've done recently. I we still listen to you every day. I wish we could get in a lot quicker.
 
 [02:00:57] Art Bell:  
 Well, I'm glad you made it. Thank you.

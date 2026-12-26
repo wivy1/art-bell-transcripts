@@ -172,7 +172,7 @@ Well, I'm the father of those two children in the Freeman compound. I've been tr
 You wait a minute. Hold it. Slow up. You are the father of the two children in the Freeman compound.
 
 [00:28:31] Caller 3 (Steve):  
-I am the father of the the littlest one and the stepfather of the 10-year-old. But I am the father of the eight-year-old. But it's in there.
+I am the father of the littlest one and the stepfather of the 10-year-old. But I am the father of the eight-year-old. But it's in there.
 
 [00:28:40] Art Bell:  
 Oh my. I think that I've seen you on television a couple of times. You traveled to the Freeman compound, did you not?
@@ -238,7 +238,7 @@ And I was allowed to make a phone call to my ex-wife. I spoke to her briefly for
 All right. Well, when some negotiators went in, namely Bo Gritz, he came out very discouraged, thinking it was probably going to end violently, and base and basically saying that he also had the impression that there were some, at least ten or possibly ten, inside that compound slash farmhouse, whatever it is, who were being held against their will. Do you have anything on that?
 
 [00:32:14] Caller 3 (Steve):  
-When you say against your will, I think it's more through they're being more intimidated to stay in, more than physically held in. I think I read where O'Grady said that at one point my ex-wife said that she thought maybe she ought to come out, and then she was immediately surrounded by several, all and a few the others, and reminding her of the oath she. Of the oath and stuff like that. Yeah. And I think when they're saying they're in there against their will, I believe it's through more through intimidation than than actually being physically forced to stay in there.
+When you say against your will, I think it's more through they're being more intimidated to stay in, more than physically held in. I think I read where O'Grady said that at one point my ex-wife said that she thought maybe she ought to come out, and then she was immediately surrounded by several, all and a few the others, and reminding her of the oath she. Of the oath and stuff like that. Yeah. And I think when they're saying they're in there against their will, I believe it's through more through intimidation than actually being physically forced to stay in there.
 
 [00:32:54] Art Bell:  
 Okay. Well, the late news is the FBI has generators on the premises. They're all hooked up. They're ready to cut off power, which will cut off running water and a lot of other things, satellite and the rest of it. Do you think? I mean, what's your view? You're closer to this than I am. Is this going to end peacefully? Do you think? Are they going to finally come out if the FBI waits long enough, or is it going to end violently?
@@ -1008,7 +1008,7 @@ As good a theory, my dear.
 Yeah, just one of the pipe dreams in the wee hours
 
 [01:10:30] Art Bell:  
-Right. Now these are now. Would you consider a chupacabra during the day? No, these are things that are things of the night. I mean, the chupacabra obviously is nocturnal, and these are the hours when, if you were to be out walking, it might leap from the bushes, grab you by the neck, and well, you know the rest. But but you don't think about that during the day.
+Right. Now these are now. Would you consider a chupacabra during the day? No, these are things that are things of the night. I mean, the chupacabra obviously is nocturnal, and these are the hours when, if you were to be out walking, it might leap from the bushes, grab you by the neck, and well, you know the rest. But you don't think about that during the day.
 
 [01:10:52] Caller 17 (Betty):  
 No, but we're going to sure think about it this weekend when we go camping.
@@ -1056,7 +1056,7 @@ I did, and I'm not sorry about it, except now.
 Now I work security work, and you know that's always night work, and yeah, you just get used to it. And anytime you have to, you know, be awake during the day, it just throws you all out of it.
 
 [01:13:07] Art Bell:  
-Does, and there and there are certain things in your life that must be done during the day. For example, if you've got to deal with an agency like oh I don't know, DMV, Department of Motor Vehicles, or or the tax people, or whoever it would be, you know, something where you must mandatorily be present, say at noon or one o'clock or two o'clock, it's a killer.
+Does, and there and there are certain things in your life that must be done during the day. For example, if you've got to deal with an agency like oh I don't know, DMV, Department of Motor Vehicles, or the tax people, or whoever it would be, you know, something where you must mandatorily be present, say at noon or one o'clock or two o'clock, it's a killer.
 
 [01:13:33] Caller 18 (Chris):  
 Yeah, court will also tear you up too.
@@ -1544,7 +1544,7 @@ Morning.
 Yes, sir.
 
 [01:35:14] Caller 27:  
-Yeah, I got a question about. I was watching the the Discovery Channel this weekend.
+Yeah, I got a question about. I was watching the Discovery Channel this weekend.
 
 [01:35:18] Art Bell:  
 Oh, you right?
@@ -2451,13 +2451,13 @@ I don't have any problems with this conviction, but it strikes me as absolutely 
 Now wait a minute. Now I remember when some of Ronald Reagan's acquaintances got in trouble, and you liberals tied everything and everybody and anybody's trouble, anybody who went to jail or got in trouble, all of it was tied to Ronald Reagan.
 
 [02:09:19] Caller 39 (Charlie Liberal):  
-That's difference. There's a little difference here. The difference is that Ronald Reagan was in the White House at the time when we're talking about people like Rita Genret. He was in the White House at the time that she was ripping off the the Department of Housing. These people weren't even these people aren't even part of Bill Clinton's administration. That's the difference. And you guys are going after going going to Arkansas because you can't find anything on a solid administration. That's what the problem is, you guys. And again, you guys look pathetic doing that. Really. And the American people are not paying attention to Whitewater. Why? Because it's boring as hell.
+That's difference. There's a little difference here. The difference is that Ronald Reagan was in the White House at the time when we're talking about people like Rita Genret. He was in the White House at the time that she was ripping off the Department of Housing. These people weren't even these people aren't even part of Bill Clinton's administration. That's the difference. And you guys are going after going going to Arkansas because you can't find anything on a solid administration. That's what the problem is, you guys. And again, you guys look pathetic doing that. Really. And the American people are not paying attention to Whitewater. Why? Because it's boring as hell.
 
 [02:09:54] Art Bell:  
 You know what though? You know what, Charlie? They are beginning to pay attention now. Sure.
 
 [02:09:59] Caller 39 (Charlie Liberal):  
-Well, you can go ahead and live live in your dream world, but I guarantee you that the average Joe, if you want to win a political campaign, you go after taxes, you go after crime, you go after those issues. You don't go after after something that happened in a little state called Arkansas.
+Well, you can go ahead and live live in your dream world, but I guarantee you that the average Joe, if you want to win a political campaign, you go after taxes, you go after crime, you go after those issues. You don't go after something that happened in a little state called Arkansas.
 
 [02:10:15] Art Bell:  
 Now, see, now that's all we're doing here. We're going after crime, Charlie.
@@ -3138,7 +3138,7 @@ Well,
 Ask anybody out there that's tried it.
 
 [02:41:44] Art Bell:  
-All right. Thanks. Well, we'll put in perspective what you said. Now, some of what you said may be true. But as a general rule, churches, I am certain, do not force you to pay back $200 for every fifty they give you an assistance. I simply, you're correct. I don't believe that. And as you mentioned, it does not matter that I do not believe it to you. I sense that you have a grudge against churches. You sound like you do, like you've got a big chip on your shoulder. That's what it sounds like to me. Now I could be wrong, and and you could be partially correct. I'm sure there is some dirty money, dirty dealings that churches do, but for the most part, I maintain they will do a more efficient job with the money in the private sector than government could ever hope to do, and if we take the money from the churches in taxation, what is God's treasure becoming Caesar's due? We're going to be sorry, very, very sorry. First-time caller line, you're on the air.
+All right. Thanks. Well, we'll put in perspective what you said. Now, some of what you said may be true. But as a general rule, churches, I am certain, do not force you to pay back $200 for every fifty they give you an assistance. I simply, you're correct. I don't believe that. And as you mentioned, it does not matter that I do not believe it to you. I sense that you have a grudge against churches. You sound like you do, like you've got a big chip on your shoulder. That's what it sounds like to me. Now I could be wrong, and you could be partially correct. I'm sure there is some dirty money, dirty dealings that churches do, but for the most part, I maintain they will do a more efficient job with the money in the private sector than government could ever hope to do, and if we take the money from the churches in taxation, what is God's treasure becoming Caesar's due? We're going to be sorry, very, very sorry. First-time caller line, you're on the air.
 
 [02:43:00] Caller 49 (Richie):  
 Hey, Art, this is Richie in KABC Country.
@@ -3560,7 +3560,7 @@ Yeah, I'm going to be going down next Monday into Mexico City, and I wanted to t
 Now, I don't know if that's a good idea. I mean, what if one hitched a ride back with you now. If Hawaii doesn't even have snakes, right? And I, I know for dog on shore, they don't want chupacabras.
 
 [03:00:53] Caller 55 (Johnny):  
-Well, I was just going to ask inquire about them and see if they know any more than than the people in the, you know, the San Diego, Texas area and stuff like that. And
+Well, I was just going to ask inquire about them and see if they know any more than the people in the, you know, the San Diego, Texas area and stuff like that. And
 
 [03:01:04] Art Bell:  
 I mean, just hearing this makes me want to tell you guys to set up a chupacabra checkpoint.

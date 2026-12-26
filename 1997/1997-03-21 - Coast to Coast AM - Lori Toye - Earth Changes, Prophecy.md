@@ -323,7 +323,7 @@ All right, I had let me tell you, I had Alan Hale on about a week ago, I think, 
 Oh yes, and but I mean, get it all in perspective. I mean, our great great grandparents didn't ever understand, you know, expect anything like microwaves or televisions or the internet either, you know. So that's true. So it's all about perspective, really. But I mean, you look at this time that we're living in right now, and it is clear, you know, things have got to change, change, you know, in a constructive way. And if we have to go through a purification or a destructive part of this in order for us to be better, I mean, I'm willing to do that. I think most people are.
 
 [00:33:35] Lori Toye:  
-But the prophecies, they are they are frightening. There's there's no two ways about it. And and yet on the other hand, they hold at the end of them a promise of renewal, renewal for humanity.
+But the prophecies, they are they are frightening. There's there's no two ways about it. And yet on the other hand, they hold at the end of them a promise of renewal, renewal for humanity.
 
 [00:33:52] Art Bell:  
 But, you know, the realistic, pragmatic person says renewal, and the phoenix from the ashes, and all the rest of that. But the reality of what's going to occur is going to mean that before that change happens, millions and millions of people are going to die, and a lot of people have a really, or maybe even billions, and a lot of people have a hard time getting past that reality.
@@ -473,7 +473,7 @@ In the Nevada desert.
 That will be the beginning of the earth changes.
 
 [00:46:06] Lori Toye:  
-Yes, and which sets off a series of events: the activation of the Ring of Fire, explosion, volcanic explosions throughout the world, and and through that, subsequently, there's a lot of ash in the air, and also from the meteor strike, which then down they say a two, as long as six-year period of rain. You can imagine that.
+Yes, and which sets off a series of events: the activation of the Ring of Fire, explosion, volcanic explosions throughout the world, and through that, subsequently, there's a lot of ash in the air, and also from the meteor strike, which then down they say a two, as long as six-year period of rain. You can imagine that.
 
 [00:46:33] Art Bell:  
 An effective nuclear winter.
@@ -770,7 +770,7 @@ I don't know. The masters never indicated anything about that we were too popula
 All right. Here's the classic question. I'd be interested in how you will answer it, Lori. Most of the people who have ever existed are alive right now. So how do you reconcile this fact with the notion of reincarnation? If reincarnation is true, then only a small percentage of the population could ever have been reincarnated. That's from Tom in Missoula, Montana.
 
 [01:08:56] Lori Toye:  
-Well, as I understand it, on the the wheel of life, death, and and rebirth, is that sometimes we do take breaks, and we might stay in other dimensions or go to other solar systems and reincarnate there, or or stay in the other dimensions, not take physical forms, stay in spirit world, and sometimes we might wait as long as two to five hundred years before we, you know, reincarnate. Some some people claim that reincarnation is a very fast process. Again, I'm no authority on this topic, so. But but that's just some what I do understand about it. So that might kind of play into that fact that, you know, we're not all here at once.
+Well, as I understand it, on the the wheel of life, death, and rebirth, is that sometimes we do take breaks, and we might stay in other dimensions or go to other solar systems and reincarnate there, or or stay in the other dimensions, not take physical forms, stay in spirit world, and sometimes we might wait as long as two to five hundred years before we, you know, reincarnate. Some some people claim that reincarnation is a very fast process. Again, I'm no authority on this topic, so. But but that's just some what I do understand about it. So that might kind of play into that fact that, you know, we're not all here at once.
 
 [01:09:41] Art Bell:  
 Well, you know what, Lori? The last time I did an interview with you, it seemed a difficult notion to grasp because, as far as we were concerned, and this was only a few years ago, and it tells you how we are quickening. We knew of no other life anywhere. The notion was fantastic, and now all of a sudden, oh, gee, microbial life on Mars, so close by, and the very high probability of life on Jupiter's moons. By the way, NASA just went by and took a whole bunch of photographs of Jupiter's moons, and for some unknown reason, they are not releasing those photographs to the public. So the notion of life suddenly elsewhere is common, not uncommon, as it was the last time I talked to you. So then the notion of beings intelligent, perhaps, is not only probable but damn near, in my estimation, absolute. So you can imagine that there would be souls beyond the Earth. That conflicts, I know, with a lot of traditional religion, but it doesn't conflict for me with common sense.
@@ -1115,7 +1115,7 @@ Yeah, exactly. I'm curious too.
 About 18 miles from Ketchikan, Alaska.
 
 [01:28:28] Lori Toye:  
-Oh, okay. Okay, yeah. You know, some of that coastline is going to be depleted during the times of changes. But you know, the major prophecies for Alaska was the melting of the northern slope, and so it's reduced in size sizably there. And and I'm sure you know these prophecies were given in 1988.
+Oh, okay. Okay, yeah. You know, some of that coastline is going to be depleted during the times of changes. But you know, the major prophecies for Alaska was the melting of the northern slope, and so it's reduced in size sizably there. And I'm sure you know these prophecies were given in 1988.
 
 [01:28:49] Art Bell:  
 By what percentage is Alaska reduced?
@@ -1127,7 +1127,7 @@ You'll see the northern slope gone. Oh, gosh. At least one eighth of it is gone.
 One eighth gone.
 
 [01:29:01] Lori Toye:  
-Oh, I. You can see in the I AM America Map. You get a really clear idea, or or go to my website. I have a map downloaded there. You'll be able to see quite clearly how how that is depleted.
+Oh, I. You can see in the I AM America Map. You get a really clear idea, or go to my website. I have a map downloaded there. You'll be able to see quite clearly how how that is depleted.
 
 [01:29:13] Art Bell:  
 God, you know you're giving it all away. You've got a map up up there. It's
@@ -2066,7 +2066,7 @@ Yes, sir.
 And I wanted to find out what was going to go on with Lori's idea. And I had Scallion's map here a little while ago, and it shows the Great Lakes being practically disappearing. And I live about two and a half hours north of Toronto and 30 kilometers, 30 miles from Lake Huron, and I just wondered what kind of conditions are going to be in our area.
 
 [02:27:07] Lori Toye:  
-Well, again, those Great Lakes, they do flood. I would assume that that's from the overall global warming that is prophesied to happen during the times of changes. In fact, I think we're seeing some of that now with the flooding of the Mississippi and the Missouri rivers. But a lot of that area is is going to be swampland, and then of course, then with the breaking of Lower Lake Michigan, that that opens up the whole Mississippi area to a huge bay. Now the same thing happens with the St. Lawrence River; it gets very huge and then it sort of erodes and breaks away and almost forms almost a bay-like area in there, in that area. I know that Montreal and Quebec, that Quebec is is flooded over during the times of changes and so is Montreal, and and I can't remember for certain, but I think Montreal is the one city that is flooded over and then rehabilitated after the times of changes.
+Well, again, those Great Lakes, they do flood. I would assume that that's from the overall global warming that is prophesied to happen during the times of changes. In fact, I think we're seeing some of that now with the flooding of the Mississippi and the Missouri rivers. But a lot of that area is is going to be swampland, and then of course, then with the breaking of Lower Lake Michigan, that that opens up the whole Mississippi area to a huge bay. Now the same thing happens with the St. Lawrence River; it gets very huge and then it sort of erodes and breaks away and almost forms almost a bay-like area in there, in that area. I know that Montreal and Quebec, that Quebec is is flooded over during the times of changes and so is Montreal, and I can't remember for certain, but I think Montreal is the one city that is flooded over and then rehabilitated after the times of changes.
 
 [02:28:08] Caller 19:  
 Yeah, I realize that the climactic change and everything else, but I'm sitting here at 263 feet above Lake Huron and I can't seem to imagine that coming up that high is just incredible.

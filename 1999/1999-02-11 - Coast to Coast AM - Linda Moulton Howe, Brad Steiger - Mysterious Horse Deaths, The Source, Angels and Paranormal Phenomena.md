@@ -1359,7 +1359,7 @@ And all of these things-the volcanisms that are beginning, the earthquakes that 
 Yes,
 
 [02:04:03] Brad Steiger:  
-that we are approaching a time of transition. People's spiritual feelings that we're approaching a time of transition. Others that we're approaching a time of judgment. That we're approaching Armageddon, the last great battle between good and evil. All of these things have just focused in this particular time and again, pardon my presumptuousness, but I think in The Source we're going to give people a lot of solace. I think we're going to give people some a plan and a purpose on which they might focus. We do cover the millennium as as best two mortals can. We do cover some of these things, and I think we provide. And I'm not trying to be presumptuous. Probably not everyone's final answer, but I think we do provide a series of answers, or at least questions,
+that we are approaching a time of transition. People's spiritual feelings that we're approaching a time of transition. Others that we're approaching a time of judgment. That we're approaching Armageddon, the last great battle between good and evil. All of these things have just focused in this particular time and again, pardon my presumptuousness, but I think in The Source we're going to give people a lot of solace. I think we're going to give people some a plan and a purpose on which they might focus. We do cover the millennium as best two mortals can. We do cover some of these things, and I think we provide. And I'm not trying to be presumptuous. Probably not everyone's final answer, but I think we do provide a series of answers, or at least questions,
 
 [02:05:03] Art Bell:  
 and a path that people can
@@ -1425,7 +1425,7 @@ Oh goodness. I, you're talking to the king of idealists. When I was younger, I h
 There goes there goes another review.
 
 [02:10:45] Brad Steiger:  
-And I guess what I would like to see, if I had, if if I were king of the world, I would really like to see people recognizing their oneness, recognizing their brotherhood, their sisterhood, breaking down the walls of prejudice and bigotry, on the religious, on the ethnic, on all levels, and really coming together as as a species, respecting everyone's individuality, respecting diversity, and then progressing to what I think is the final destination of our species as we graduate from Homo sapiens, thinking man, to Homo spiritus, spiritual man.
+And I guess what I would like to see, if I had, if if I were king of the world, I would really like to see people recognizing their oneness, recognizing their brotherhood, their sisterhood, breaking down the walls of prejudice and bigotry, on the religious, on the ethnic, on all levels, and really coming together as a species, respecting everyone's individuality, respecting diversity, and then progressing to what I think is the final destination of our species as we graduate from Homo sapiens, thinking man, to Homo spiritus, spiritual man.
 
 [02:11:45] Art Bell:  
 That's a good answer. So I'll try another one.

@@ -623,7 +623,7 @@ Well, let me tell you what my philosophies are about religion. Religion is the b
 That's always bothered me as well.
 
 [00:48:05] Wendy Lockwood:  
-Yes, right. It kept them. It was a power tactic to keep people involved in religion and it drove religion into being more of a business than than what it was originally set up for, just to teach the great laws and rules of the cosmos and science. That's what religion is really about.
+Yes, right. It kept them. It was a power tactic to keep people involved in religion and it drove religion into being more of a business than what it was originally set up for, just to teach the great laws and rules of the cosmos and science. That's what religion is really about.
 
 [00:48:28] Art Bell:  
 Yes, I've always struggled with that as well with regard to religion. No question about it.

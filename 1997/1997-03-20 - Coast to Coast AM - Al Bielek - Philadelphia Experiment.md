@@ -955,7 +955,7 @@ I guess then these men were listed as casualties of war.
 Exactly, it was a war on, and they were listed as casualties of war. Now none of those in the first test died; that is, as a result of the test, they were not hit that hard. When the second test was totally different.
 
 [01:05:54] Art Bell:  
-All right. Well, after the first test, obviously at this point, von Neumann knows There's severe biological danger, so he begins to tinker a little bit, trying to figure out how, I guess, to achieve the effect without without hurting people. What does he try to do?
+All right. Well, after the first test, obviously at this point, von Neumann knows There's severe biological danger, so he begins to tinker a little bit, trying to figure out how, I guess, to achieve the effect without hurting people. What does he try to do?
 
 [01:06:12] Al Bielek:  
 Well, I don't think he had any specific approach in mind at that point. He went to the Navy and says, "I need time to study this problem and to find a solution." He says, "We have a very serious problem." The Navy did not give any answer for about a week, and then they come back to him, to us, to everyone, and say, "You have a drop dead test date of the 12th of August, 1943. Complete the test by then, or forget it." Well, we never could figure out where that came from and why this drop that date. This was an engineering test, so to speak.
@@ -1195,7 +1195,7 @@ And you were apparently falling into what blackness or mist or
 Into a strange hazy mist with all kinds of strange boiling lights and this sort of thing.
 
 [01:20:38] Art Bell:  
-So you could really see each other, and you were just sort of and you were in free fall as as though you dropped out of an airplane or something.
+So you could really see each other, and you were just sort of and you were in free fall as though you dropped out of an airplane or something.
 
 [01:20:46] Al Bielek:  
 Absolutely.

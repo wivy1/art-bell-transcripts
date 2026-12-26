@@ -93,7 +93,7 @@ Yeah, yeah. That's the 64, the Great Alaska earthquake, measured 9.2. These are 
 Uh-huh.
 
 [00:07:58] Charles Watson:  
-Yeah, these are. This is calculated on the length of the rupture of the fault that ruptures and the amount of force or the energy that's released. And so those are some of the two largest quakes that have ever struck the world the century, and that they fall second and third only from the the great Chilean quake, which was 1960, measured nine point six.
+Yeah, these are. This is calculated on the length of the rupture of the fault that ruptures and the amount of force or the energy that's released. And so those are some of the two largest quakes that have ever struck the world the century, and that they fall second and third only from the great Chilean quake, which was 1960, measured nine point six.
 
 [00:08:25] Art Bell:  
 Whew!
@@ -315,7 +315,7 @@ Yeah.
 I I get information from you, boom, just like that. Oh, by the way, this Aleutian quake, how deep was it?
 
 [00:22:23] Charles Watson:  
-Well, there have been two estimates, both of which are really shallow. USGS put it at about 6 kilometers. Thrusting kind of earthquake, that's really shallow. I can't see those boys on a deck, you know, standing on their feet. So, but the the Harvard group put it at about 24 kilometers, which probably may be more realistic. Anyway, it ruptured 100 miles. Okay.
+Well, there have been two estimates, both of which are really shallow. USGS put it at about 6 kilometers. Thrusting kind of earthquake, that's really shallow. I can't see those boys on a deck, you know, standing on their feet. So, but the Harvard group put it at about 24 kilometers, which probably may be more realistic. Anyway, it ruptured 100 miles. Okay.
 
 [00:22:50] Art Bell:  
 Wow.
@@ -561,7 +561,7 @@ Oh yeah,
 I hadn't read any. That was just a guess. In the
 
 [00:34:22] Charles Watson:  
-No, they call it cascade theory, and it's kind of like a zipper happening. Is that the fault kind of zips? You know, it it kind of chugs and goes, and one quake kind of spurs on the next quake, that spurs on the next quake that that gets the big one going, and and after a while, after it's all over and done with, you've got 300 miles of rupture.
+No, they call it cascade theory, and it's kind of like a zipper happening. Is that the fault kind of zips? You know, it it kind of chugs and goes, and one quake kind of spurs on the next quake, that spurs on the next quake that that gets the big one going, and after a while, after it's all over and done with, you've got 300 miles of rupture.
 
 [00:34:44] Art Bell:  
 Yeah.
@@ -576,7 +576,7 @@ Yeah, doesn't want to talk about is right. But had what occurred in the Aleutian
 Well, I think there'd be a lot of business opportunities going on. So there would be, it'd be a lot of havoc. I think it'd be a very disastrous sort of affair for a lot of people. I believe.
 
 [00:35:39] Art Bell:  
-All right. Well, I've watched the the Orient. We went through a whole giant spate of quakes there, Japan, north of Japan, then down near the Indian Ocean, and even in South America. Now in Alaska, it so all these areas have been so active at various times, and yet the West Coast, even though it's had a couple minor or mid level occurrences, is really more minor. Has not let loose. Are we due?
+All right. Well, I've watched the Orient. We went through a whole giant spate of quakes there, Japan, north of Japan, then down near the Indian Ocean, and even in South America. Now in Alaska, it so all these areas have been so active at various times, and yet the West Coast, even though it's had a couple minor or mid level occurrences, is really more minor. Has not let loose. Are we due?
 
 [00:36:13] Charles Watson:  
 Oh yeah, it's a good time to be into earthquake reporting, Art. I mean, from a geologist point of view, this is really exciting.
@@ -678,7 +678,7 @@ No, I'm not acknowledging, but I'm telling you a fact of political life today.
 Well, you did everything, but if you read between the lines there, with the sound of your voice, it doesn't matter that he's a liar. You are therefore admitting or acknowledging that he is a liar, but it doesn't matter.
 
 [00:54:54] Caller 3 (Doc):  
-Show me a politician that doesn't lie, and and so the American people understand that, but the thing of it is, there is absolutely no evidence that they used it. Just like Leon Panetta said, they didn't use it for anything, and that's the bottom line. And Republicans are trying to waste our tax dollars by holding these hearings, because, like you said, 82% of the American people are the same or better off than they were 4 years ago. Republicans know that, so the only way they think they can beat Clinton is throw this mud, but it's not going to work. So, you know, the Republicans should come out with some better ideas and try to outsell Clinton on those ideas. That's the only way they can beat Clinton. I have enough brains to tell them that. But anyhow, as far as these church fires go,
+Show me a politician that doesn't lie, and so the American people understand that, but the thing of it is, there is absolutely no evidence that they used it. Just like Leon Panetta said, they didn't use it for anything, and that's the bottom line. And Republicans are trying to waste our tax dollars by holding these hearings, because, like you said, 82% of the American people are the same or better off than they were 4 years ago. Republicans know that, so the only way they think they can beat Clinton is throw this mud, but it's not going to work. So, you know, the Republicans should come out with some better ideas and try to outsell Clinton on those ideas. That's the only way they can beat Clinton. I have enough brains to tell them that. But anyhow, as far as these church fires go,
 
 [00:55:36] Art Bell:  
 Yes,
@@ -1393,7 +1393,7 @@ Yeah, I'm also an identity Christian.
 Identity Christian. How how can you apply Christian principles to the concept of white supremacy?
 
 [01:25:58] Caller 12 (Jeff):  
-Well, first off, one of the main concept concepts of identity Christian is that the the Jews are not God's chosen people?
+Well, first off, one of the main concept concepts of identity Christian is that the Jews are not God's chosen people?
 
 [01:26:05] Art Bell:  
 Yeah, well, okay.
@@ -3457,13 +3457,13 @@ Boy, I tried to get through the night. You had Dr. Pierce on. You didn't take an
 Yeah,
 
 [03:11:19] Caller 43 (Edward):  
-In my life, my grandfather never did believe there was a Holocaust. He was a German immigrant. My father eventually accepted it, but but I had to learn that for myself in school.
+In my life, my grandfather never did believe there was a Holocaust. He was a German immigrant. My father eventually accepted it, but I had to learn that for myself in school.
 
 [03:11:33] Art Bell:  
 Well, when you believe it, when you when you embrace it, when you believe it, then you have to accept some genetic shame, I guess, and so the inclination is not to do that.
 
 [03:11:44] Caller 43 (Edward):  
-Yes, and you know, having having seen my father involved, both as you know, he was a a good American as far as most things went, very active politically. But then I also saw him involved. I mean, I met Joe Clark in Denver, you know, the sheriff that stopped the civil rights march, and and Barry Goldwater and all kinds of people. But those things all blended together in those days. But there were still a lot of people that didn't, you know, a lot of old people that could not accept things. Now I think it's a different problem because I think that most of the population should be a lot more educated about.
+Yes, and you know, having having seen my father involved, both as you know, he was a good American as far as most things went, very active politically. But then I also saw him involved. I mean, I met Joe Clark in Denver, you know, the sheriff that stopped the civil rights march, and and Barry Goldwater and all kinds of people. But those things all blended together in those days. But there were still a lot of people that didn't, you know, a lot of old people that could not accept things. Now I think it's a different problem because I think that most of the population should be a lot more educated about.
 
 [03:12:29] Art Bell:  
 I know this is. You're absolutely right about that. This is a different problem. Yeah. It's the same old thing, but it's something new.

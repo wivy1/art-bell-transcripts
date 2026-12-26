@@ -310,7 +310,7 @@ We just talked about it.
 Yeah. Very predictable.
 
 [00:19:35] Art Bell:  
-And eventually, some kind of crash. And what I want to talk to you about is what would occur if it all came apart. And also, of course, the the coming debt ceiling hike, which is not exactly guaranteed. It is not going to be a clean hike. And if it's unclean enough, the president might even choose to veto it, and then we could be in default. And I would like to know, when we come back from the break, what would happen if we actually went into default, the unthinkable. Andrew Gause is my guest, and we shall consider the unthinkable after the break. Stay right there.
+And eventually, some kind of crash. And what I want to talk to you about is what would occur if it all came apart. And also, of course, the coming debt ceiling hike, which is not exactly guaranteed. It is not going to be a clean hike. And if it's unclean enough, the president might even choose to veto it, and then we could be in default. And I would like to know, when we come back from the break, what would happen if we actually went into default, the unthinkable. Andrew Gause is my guest, and we shall consider the unthinkable after the break. Stay right there.
 
 [00:21:19] Art Bell:  
 This is nice, soothing music for what's about to be a not very soothing topic: the possibility of the U.S. government actually going into default. They call it the unthinkable, and I suppose it is in a way. People began to think it was going to occur, then it'd all come down around our ears right now. We're going to talk about that with Andrew Gause in just a moment. Back now, all the way to the East Coast, and Andrew Gause. Andrew, suppose this is just a what if. I know that we've got a debt ceiling hike coming up, or we face default.
@@ -397,7 +397,7 @@ How would the market react to that?
 Well, the door would slam shut. You know, all these people who have mutual funds who seem to think that it's, you know, you can get in and out very easily, have never tried to get out during a falling market. Everyone in a mutual fund would immediately see their asset value evaporate. If they could get a sell order through, they'd be lucky to come away with half of their money. So effectively, you'll be able to wipe out a big pile of existing monetary values and spread it out wide. Because although it's you know a hundred or two mutual funds, they represent the capital of, you know, a million or two investors. So you catch them all in one big net, so to speak. It would be something like you know four o'clock in the morning. The break would have already been felt in Tokyo. You know, at Citibank in New York, they would know that the break is happening. The rest of America's asleep. You'd wake up nine o'clock in the morning, and the financial markets would be in chaos. The long bond would have tanked two, three, maybe four points overnight. Gold would have shot up in multiples of its trading range and.
 
 [00:27:56] Art Bell:  
-Well, that is the next question. Gold. What would happen to gold on that same day as as the treasury bonds took a dive and gold began to climb? How high do you think it would climb?
+Well, that is the next question. Gold. What would happen to gold on that same day as the treasury bonds took a dive and gold began to climb? How high do you think it would climb?
 
 [00:28:11] Andrew Gause:  
 Well, you would see trading limits because remember we don't trade gold anymore. The physical possession gold market would shut down instantly because the futures market, the derivatives market, would have reached its limit for the day and would have stopped trading. So the official price of gold will be bogus, and no one who holds physical possession gold will sell at those levels. So what you'll have is the derivatives market relating to gold will collapse, much as the tin market did, and then the physical possession market that exists after that. And you know, goodness knows, you have three and a half times the total supply of gold on the planet today is being risked right now in the derivatives market. So if every trade were settled in the derivatives market, it would take three and a half times all the gold that is already above the ground.
@@ -572,7 +572,7 @@ What?
 [00:38:37] Andrew Gause:  
 Representative Jim McCollum revealed that to the people of the United States. I found it shocking. Not only did they sell him the press, but they sent technicians over there to align it and calibrate it.
 
-And then, of course, he fell out of power. The Ayatollah Khomeini came in, and the press fell into the wrong hands. And then, of course, the East Germans got the plates down there. And so now, in the Bekaa Valley in Lebanon, is a printing press that prints currency that the the Feds refer to as supernotes because they cannot tell them apart from the authentic thing. So when the Federal Reserve Bank can't tell them apart, how on earth are you and I supposed to?
+And then, of course, he fell out of power. The Ayatollah Khomeini came in, and the press fell into the wrong hands. And then, of course, the East Germans got the plates down there. And so now, in the Bekaa Valley in Lebanon, is a printing press that prints currency that the Feds refer to as supernotes because they cannot tell them apart from the authentic thing. So when the Federal Reserve Bank can't tell them apart, how on earth are you and I supposed to?
 
 [00:39:18] Art Bell:  
 Well, we can't. And you know, I hear rumors. I'm going to be traveling to Scandinavia and Russia in August, but I'm hearing rumors that in a lot of countries in Europe, they won't even take a $100 bill anymore. Is that true?
@@ -911,7 +911,7 @@ You're telling me that they that they that they only use the derivatives market 
 No, no, no. That's not the only tool that they use, but it certainly is a tool that is used.
 
 [00:57:30] Caller 5:  
-Of course. And you're also going to tell me that the the use of the derivative market is for gambling, and you're no, it has. Linking that to Las Vegas.
+Of course. And you're also going to tell me that the use of the derivative market is for gambling, and you're no, it has. Linking that to Las Vegas.
 
 [00:57:41] Art Bell:  
 Well, I'm the guy who said that.
@@ -920,7 +920,7 @@ Well, I'm the guy who said that.
 Yeah, it has proper uses. Like for example, if the farmer wants to plant corn, and at the end of the year he doesn't know what corn is going to be worth, so he wants the ability to sell his corn before he grows it, and that's the proper use of a derivative.
 
 [00:57:55] Caller 5:  
-Well, there's no. You can't. Yeah, I know. I understand why a physical hedger uses the forward market, right? And that's why the futures market was first implemented as as a risk management tool, especially for the physical owner or the long of of the product.
+Well, there's no. You can't. Yeah, I know. I understand why a physical hedger uses the forward market, right? And that's why the futures market was first implemented as a risk management tool, especially for the physical owner or the long of of the product.
 
 [00:58:18] Art Bell:  
 All right, caller. My understanding of the runway aspect of the derivatives is kind of like a football game where you bet, for example, that Joe Montana, where he's still there, would throw a ninety-yard pass in the second half. You make that bet, and derivatives, when they're based on solid things, as Mr. Gause said, are one thing. But have would you agree that they've moved off into the almost gambling area?
@@ -1208,7 +1208,7 @@ And you so, in other words, as goes America, goes Japan.
 That's exactly right. The Japanese central banks and the Japanese commercial banks hold a majority of their reserves in U.S. dollars and U.S. Treasury bonds. So as the dollar goes, so goes the yen.
 
 [01:17:33] Art Bell:  
-I'll tell you, Andrew. I went to the Orient last year, Tokyo, Hong Kong, Bangkok, and and what is going on in Japan with regard to the currency exchange situation with the U.S. It was seventy-eight or nine at the time, or eighty. I can't remember. It was awful. It was. And that's when I arrived. Bought I think a beer and a couple of cokes, and it was 20 bucks.
+I'll tell you, Andrew. I went to the Orient last year, Tokyo, Hong Kong, Bangkok, and what is going on in Japan with regard to the currency exchange situation with the U.S. It was seventy-eight or nine at the time, or eighty. I can't remember. It was awful. It was. And that's when I arrived. Bought I think a beer and a couple of cokes, and it was 20 bucks.
 
 [01:17:57] Andrew Gause:  
 That's right. Yeah, and we're not much better than that now. It's like 107 yen to the dollar now.
@@ -1871,7 +1871,7 @@ Yes, it does.
 Well, what do we do in this country? I mean, I agree with you on Swiss francs or German mark, something like that.
 
 [01:53:56] Andrew Gause:  
-Yeah, tangibles, just anything but debt. Don't denominate your wealth in debt, and and that's the best advice that I can give you. I guess that would be my closing advice. You look at whatever you call an asset, and if it represents debt, get rid of it and get on the equity side of the journal. Preferably a physical possession equity, you know, something that you hold in your hand.
+Yeah, tangibles, just anything but debt. Don't denominate your wealth in debt, and that's the best advice that I can give you. I guess that would be my closing advice. You look at whatever you call an asset, and if it represents debt, get rid of it and get on the equity side of the journal. Preferably a physical possession equity, you know, something that you hold in your hand.
 
 [01:54:19] Caller 19 (Barb):  
 I think food's the first order, though.

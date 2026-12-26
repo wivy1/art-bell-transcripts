@@ -86,7 +86,7 @@ Well, let me tell you what happened two weeks ago. When you were ill two weeks a
 Yes.
 
 [00:09:35] Richard C. Hoagland:  
-And we basically discussed an upcoming Odyssey briefing by the new mission manager, Dr. Roger Gibbs at JPL and Pasadena City College. And and I had put on the web a kind of a list of what people should do when they went to the briefing to ask questions. We gave them ten or twelve sample questions, and we basically promoted using you know coast to coast. A lot of enterprise folks showed up both nights, including people like Paul Davids and folks from RKO Studios, and you know folks from our our conference, some wonderful folks, and they asked some brilliant questions, which all got videotaped. Gibbs stammered and stuttered and drank a lot of water and sweated and really looked like he was the most uncomfortable man in the world because we came on this show. And
+And we basically discussed an upcoming Odyssey briefing by the new mission manager, Dr. Roger Gibbs at JPL and Pasadena City College. And I had put on the web a kind of a list of what people should do when they went to the briefing to ask questions. We gave them ten or twelve sample questions, and we basically promoted using you know coast to coast. A lot of enterprise folks showed up both nights, including people like Paul Davids and folks from RKO Studios, and you know folks from our our conference, some wonderful folks, and they asked some brilliant questions, which all got videotaped. Gibbs stammered and stuttered and drank a lot of water and sweated and really looked like he was the most uncomfortable man in the world because we came on this show. And
 
 [00:10:22] Art Bell:  
 Do you think
@@ -831,7 +831,7 @@ You sure you got it right, Art?
 [00:44:12] Art Bell:  
 Yeah. Okay. All right. Good. We've got an awful lot to talk about, Harvey. But before we get into the things that I know you and I probably are going to chat about for the lion's share of the evening, we have a situation where India and Pakistan are on the verge of nuclear war, in all probability, war, and it would certainly go nuclear very quickly. I think everybody knows that. Americans are being we're planning to evacuate Americans if necessary from Pakistan, Afghanistan, the or to Afghanistan perhaps from Pakistan. Who knows? Or even further away, maybe even home, because there might be a nuclear exchange. We've got Rumsfeld on the way over to try and broker. I'm sure some kind of let's not do this kind of deal. And and you know when he made a comment to reporters that not to attach too much importance to this trip, which I thought was really well, don't go.
 
-So I wondered if you had any comments. They're saying let's see, twelve between nine and twelve million people would die, another two to seven million would be injured, and and then we would have to go in the U.S. We would have to go in and clean up the nuclear mess after after they were done.
+So I wondered if you had any comments. They're saying let's see, twelve between nine and twelve million people would die, another two to seven million would be injured, and then we would have to go in the U.S. We would have to go in and clean up the nuclear mess after after they were done.
 
 [00:45:34] Harvey Wasserman:  
 Yeah, well, you know that we is a little suggestive. I mean, the tragedy is that you know Americans can be evacuated from the the that area, but we can't evacuate Americans from America. I mean, the radiation from Chernobyl, which was of one nuclear plant operated only four years, didn't have that much radiation in it. Really, got to the west coast of California in 10 days, and was tracked all the way across the United States. And there are those who believe that we had serious casualties.
@@ -981,7 +981,7 @@ Because as a world concern, you would think the Security Council would be meetin
 Well, they should. Somebody's got to. But you know, I can't. You know, I've studied this for 30 years, and I can't begin to. You cannot overestimate the amount of damage that would be done to the global human population and the environment, and the economies.
 
 [00:55:37] Art Bell:  
-It's hard to know, though, how to approach them because they have an entirely different attitude about this than than we do. They really do. In terms of the willingness to use these weapons.
+It's hard to know, though, how to approach them because they have an entirely different attitude about this than we do. They really do. In terms of the willingness to use these weapons.
 
 [00:55:53] Harvey Wasserman:  
 Yeah. Well, maybe they need a hypnotist because this has got to be stopped. I mean, you know, if you have the kind of mentality that flies jets into the World Trade Center, running around with nuclear capacity, then something's got to be figured out very quickly. And you know that's why I'm against operating nuclear plants, and that's why there has to be a whole other order dealing with people who have nuclear weapons and who are serious about the possibility of using them, because they're not killing just their own people and their enemy; they're killing people all over the world. We learned that at Chernobyl. We learned at the Three Mile Island. When you start throwing in Hiroshima and Nagasaki, when you start throwing radiation, and you know, you're bombing your enemy, but you're throwing radiation all over the world. It's like two guys, you know, in a crowd yelling at each other with matches in a room full of gasoline. You know, and they're mad at each other, but they're going to kill everybody else. And that that's that cannot happen. And that's why we can't have nuclear materials floating around this planet. It's much too dangerous. Any war, any nuclear war anywhere on this planet will kill Americans and every and other people all over this planet.
@@ -1203,7 +1203,7 @@ But it doesn't do us any good, Art. There's nothing. Who do we retaliate against
 Well, there are people who would make that decision, who would have information I don't have, Harvey, and probably you don't have either. I don't know about targets. I just know that there would be that much political pressure for attack that way. I'm telling you.
 
 [01:11:48] Harvey Wasserman:  
-Well, I would not be part of that, and I think it would be foolhardy and and and self-inflicting, really, because there's no way to use a nuclear weapon on this planet that makes any sense even militarily anymore because because of the fallout, you know, we learned it. You know, the American we killed more Americans with nuclear weapons than than the Soviets ever did. We blew up several hundred bombs in Nevada, a number more in the South Pacific, and the fallout was all on us. And the Soviets, of course, did the same thing to their own people.
+Well, I would not be part of that, and I think it would be foolhardy and and and self-inflicting, really, because there's no way to use a nuclear weapon on this planet that makes any sense even militarily anymore because of the fallout, you know, we learned it. You know, the American we killed more Americans with nuclear weapons than the Soviets ever did. We blew up several hundred bombs in Nevada, a number more in the South Pacific, and the fallout was all on us. And the Soviets, of course, did the same thing to their own people.
 
 [01:12:18] Art Bell:  
 Oh
@@ -1308,7 +1308,7 @@ Yeah, I've had some very worrisome reports from Linda Moulton Howe about people 
 No, it's ridiculous. I mean, you could say that the ground security has been somewhat tightened, but ground security is almost irrelevant here. I mean, these terrorists aren't stupid.
 
 [01:20:24] Art Bell:  
-All right, hold hold on, Harvey. All right, Harvey Wasserman's here. He's Greenpeace. He's the senior advisor to you know to Greenpeace. So you've got to say he is Greenpeace. His statement in this first hour was pretty interesting. Assassination of single individuals, but no use of any nuclear weapons. Boy, these are wild times we live in, aren't they? It's the the old Chinese curse at work once again. Actually, it's always at work out there. I'm Art Bell and this is Coast.
+All right, hold hold on, Harvey. All right, Harvey Wasserman's here. He's Greenpeace. He's the senior advisor to you know to Greenpeace. So you've got to say he is Greenpeace. His statement in this first hour was pretty interesting. Assassination of single individuals, but no use of any nuclear weapons. Boy, these are wild times we live in, aren't they? It's the old Chinese curse at work once again. Actually, it's always at work out there. I'm Art Bell and this is Coast.
 
 [01:21:01] Unknown Speaker 1:  
 Well, you got down about an hour ago.
@@ -1347,7 +1347,7 @@ Yes.
 Oh my God.
 
 [01:24:58] Harvey Wasserman:  
-And I'm not making. I can't make that up, or I could not make that up and get away with it. They three eighths of an inch. It was buckled. It was, you know, hey, we were awful close, and Al Qaeda could not had that gone, Al Qaeda could not have done a better job of wiping out the Great Lakes than than the Davis-Besse nuclear plant on its own steam there, and so that's why you know we're saying look, nuclear power, if it ever had come to fruition, is obsolete. It's expensive. It doesn't work. It's dangerous. It's a ticking time bomb for terrorists. The fastest growing source of new electricity in the world today is wind power. Has been for a number of years. It's safe, clean, cheap, reliable. Here, now available. It's a ten billion dollar.
+And I'm not making. I can't make that up, or I could not make that up and get away with it. They three eighths of an inch. It was buckled. It was, you know, hey, we were awful close, and Al Qaeda could not had that gone, Al Qaeda could not have done a better job of wiping out the Great Lakes than the Davis-Besse nuclear plant on its own steam there, and so that's why you know we're saying look, nuclear power, if it ever had come to fruition, is obsolete. It's expensive. It doesn't work. It's dangerous. It's a ticking time bomb for terrorists. The fastest growing source of new electricity in the world today is wind power. Has been for a number of years. It's safe, clean, cheap, reliable. Here, now available. It's a ten billion dollar.
 
 [01:25:42] Art Bell:  
 Oh, by the way, hey, I saw this giant article in the other room. I'll have to go grab it up. That was sent to me by a fellow ham operator about these incredible, gigantic wind generators that they're putting up on the coast of Great Britain.
@@ -1404,7 +1404,7 @@ Poisonous. Okay,
 But how can you how can you put it on trucks and trains and send it thousands and thousands of shipments from all over the United States, passing by 30 million American homes within one mile on the freeways and the railways, and not expect these things to be sitting ducks for
 
 [01:27:59] Art Bell:  
-Terrorists? Well, I tell you, Harvey, they ran a bunch of commercials here in Nevada, and and in these commercials, I don't know who ran them, probably the Energy Department or somebody in the administration, I'm sure, but they would show us these canisters being blown up and you know kicked and run over and dumped out of the back of trucks and you know all these different things and assuring us Nevadans that why don't worry these containers are absolutely trouble proof.
+Terrorists? Well, I tell you, Harvey, they ran a bunch of commercials here in Nevada, and in these commercials, I don't know who ran them, probably the Energy Department or somebody in the administration, I'm sure, but they would show us these canisters being blown up and you know kicked and run over and dumped out of the back of trucks and you know all these different things and assuring us Nevadans that why don't worry these containers are absolutely trouble proof.
 
 [01:28:30] Harvey Wasserman:  
 Yeah right. Well, we've already had. First of all, there was a spill already in Ontario a few months ago. There have been plenty of that. There was one in Springfield, Mass. You know, you got thousands of shipments. Sooner or later, something's going to go wrong.
@@ -1461,7 +1461,7 @@ No, I didn't see it.
 You never saw that?
 
 [01:30:46] Harvey Wasserman:  
-But you're going to get a lot of that in the next few years, and some maybe one of them will work. But the point is, you don't. You know, if it works, then you deal deal with the stuff on site. You don't start shipping it all over the place. And and by the way, Nevada may be small, but you got those casinos out there, and you got a ton of money. And I wish these casino owners would get off their duffs and start fighting this nuclear stuff. I know there's some of them are doing it, but well,
+But you're going to get a lot of that in the next few years, and some maybe one of them will work. But the point is, you don't. You know, if it works, then you deal deal with the stuff on site. You don't start shipping it all over the place. And by the way, Nevada may be small, but you got those casinos out there, and you got a ton of money. And I wish these casino owners would get off their duffs and start fighting this nuclear stuff. I know there's some of them are doing it, but well,
 
 [01:31:11] Art Bell:  
 We used to have a lot of mafia here. They could have taken care of it, but yeah,
@@ -1800,7 +1800,7 @@ Yeah, I do. Well, of course, you know, realistically, we are paying five dollars
 Whatever it is you presently presently think the price is, then double that, and then maybe we'll begin to roll.
 
 [01:57:29] Harvey Wasserman:  
-Well, the thing is, it's not just gasoline. See, that's the point. It's not just the automobile that's driving the energy economy. The the number one polluter and the world's biggest capital investment, the world's biggest single machine, if you count it that way, is the electric generating industry on this planet. In other words, it's the number one polluter. It's the number one capital resource. It's almost the number one business, and it's not just gasoline for automobiles. It is electricity.
+Well, the thing is, it's not just gasoline. See, that's the point. It's not just the automobile that's driving the energy economy. The number one polluter and the world's biggest capital investment, the world's biggest single machine, if you count it that way, is the electric generating industry on this planet. In other words, it's the number one polluter. It's the number one capital resource. It's almost the number one business, and it's not just gasoline for automobiles. It is electricity.
 
 [01:57:56] Art Bell:  
 Oh sure.

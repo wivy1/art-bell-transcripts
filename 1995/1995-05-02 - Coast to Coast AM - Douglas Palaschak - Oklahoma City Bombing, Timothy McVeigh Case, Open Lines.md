@@ -1763,7 +1763,7 @@ But
 Yeah, yeah. Okay. Well, yes.
 
 [01:37:31] Art Bell:  
-So, we just declare this a little bitty war. We declare a truce, set him free, and and go back then to the laws of the land as we normally live by them. Is that about right?
+So, we just declare this a little bitty war. We declare a truce, set him free, and go back then to the laws of the land as we normally live by them. Is that about right?
 
 [01:37:43] Douglas Palaschak:  
 I think so. If I think what we need to do is look at what happened during the tumultuous times of the '60s, when we had the same thing happens, people were robbing banks to support their political causes. There were bombings, although the FBI and the government tried to cover them up, and there was unpopular action by the government.
@@ -2006,7 +2006,7 @@ Anything else, Leilani?
 [01:50:37] Caller 33 (Leilani):  
 Yeah, you know, it really baffles me because I'm listening to a lawyer who's playing a lot of heavy psychology on the society that that we have today, and so I'm still curious where he stands on that that whole issue.
 
-Because, you know, we are in so much conflict nowadays between the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and and get so frustrated and angry at the system, and and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and loving? We're kind of caught in the middle here, and so I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
+Because, you know, we are in so much conflict nowadays between the evil who just do for evil and the folks that are trying to get by, and those who are working for a cause, and get so frustrated and angry at the system, and everything that's going on in Western society that they want to vent out, and you know, where are those of us that that are trying to be so much more humble and loving? We're kind of caught in the middle here, and so I'm still trying to understand where you're standing on this. Maybe it sounds moral. I don't know, but
 
 [01:51:36] Art Bell:  
 Yeah, he made in the beginning maybe he'll want to go back on that one too, an argument that there was a morality to what was done.
@@ -2505,7 +2505,7 @@ Ma'am, please, please, please answer my answer my question directly. Would you d
 Well, that's right. We have nothing. There's no other choice. You have to bring in the riot troops.
 
 [02:31:56] Art Bell:  
-So you see, so you see, you wouldn't do one damn thing different than than the government that you're criticizing for.
+So you see, so you see, you wouldn't do one damn thing different than the government that you're criticizing for.
 
 [02:32:03] Caller 44:  
 Well, government may be creating the chaos and bringing in the remedy in order to bring our country to its knees, so they can go to the New World Order.
@@ -2523,7 +2523,7 @@ Well, I think by your lack of an answer, we can assume your answer.
 No, you can't assume my answer. You can't assume my answer.
 
 [02:32:25] Art Bell:  
-Yes, I can do anything I want to do, and and I assume that you think that just might be the case, because you said create chaos to justify repression, right?
+Yes, I can do anything I want to do, and I assume that you think that just might be the case, because you said create chaos to justify repression, right?
 
 [02:32:35] Caller 44:  
 While you were talking,
@@ -2547,7 +2547,7 @@ Hi.
 How are you tonight?
 
 [02:33:03] Art Bell:  
-I'd be a lot better if you'd hang up the the portable phone and pick up a real one.
+I'd be a lot better if you'd hang up the portable phone and pick up a real one.
 
 [02:33:08] Caller 45:  
 Yeah, that's what I'm heading for.
@@ -2757,7 +2757,7 @@ Yeah, you question their. I mean, the president's advisers and his his intellige
 Of course, of course they are. It's unbelievable. So even not debating this man's qualifications, he may be eminently qualified as a law enforcement official. The political decision to do what they have done was obviously deliberate. They had to know the message it would send out. The militias are going to be receiving that, like warning of Armageddon day after tomorrow, and so this clash is coming. And how do we stop it?
 
 [02:54:58] Caller 48 (Dave):  
-As a citizen, what I'm going to do tomorrow morning is, and I don't know what else I can do except to call the White House and tell them how I feel as a voting, sane, middle of the road American, and and call your show, I guess, and encourage other people to do the same.
+As a citizen, what I'm going to do tomorrow morning is, and I don't know what else I can do except to call the White House and tell them how I feel as a voting, sane, middle of the road American, and call your show, I guess, and encourage other people to do the same.
 
 [02:55:16] Art Bell:  
 Yeah.
@@ -3231,7 +3231,7 @@ It certainly would be a terrifying thing. I think also. Yes. But I would prefer 
 Yes, you make a very compelling argument. In other words, it's a much better final resort, dangerous as it might be, than would be dealing with an armed rebellion that would divide this nation down the middle and doom it.
 
 [03:16:51] Caller 56 (Tony):  
-Precisely. I mean, I would not- I think the one we have now is an extremely intricate and finely tuned document. In fact, I'm just completing my constitutional law course this year, and I am so impressed by the system of checks and balances. I mean, there are no other governments basically in the world that have that system, and and basically it's what protects us from tyranny.
+Precisely. I mean, I would not- I think the one we have now is an extremely intricate and finely tuned document. In fact, I'm just completing my constitutional law course this year, and I am so impressed by the system of checks and balances. I mean, there are no other governments basically in the world that have that system, and basically it's what protects us from tyranny.
 
 [03:17:12] Art Bell:  
 Well, look. If there are two freight trains headed down the same track at each other, doing 90 miles an hour, and they're about a fourth of a mile apart, how do you stop it?

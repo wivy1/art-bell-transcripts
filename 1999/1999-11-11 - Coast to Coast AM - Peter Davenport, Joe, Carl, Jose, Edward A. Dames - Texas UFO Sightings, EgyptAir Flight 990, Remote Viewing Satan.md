@@ -14,7 +14,7 @@ Thank you, Art. Greetings from Seattle once again. Boy, am I looking forward to 
 I know I've thought that about my program Peter for a long time now. They're going to get me. It's just a matter of time. But that's all right. Until then, I'll have fun.
 
 [00:05:27] Peter Davenport:  
-I have similar concerns every once in a while, but it occurs to me that we may have a few listeners who to get through these UFO programs may need a a sedative or two, whether prescribed by their physician or their favorite bartender. I don't know, but tonight's program, if they're going to sit through this one, they might want to make sure they have a refill on that prescription and a designated driver, because I think we've got we put together a pretty good program. And
+I have similar concerns every once in a while, but it occurs to me that we may have a few listeners who to get through these UFO programs may need a sedative or two, whether prescribed by their physician or their favorite bartender. I don't know, but tonight's program, if they're going to sit through this one, they might want to make sure they have a refill on that prescription and a designated driver, because I think we've got we put together a pretty good program. And
 
 [00:05:56] Art Bell:  
 Yeah, we're going to be talking ultimately to two major airline pilots, well, pilot and I think co-pilot, who saw the same thing. I mean, this is really serious. Close encounters of the third kind. You want to report one of those things? No, not me. Or whatever it was they said. Well, tonight we're actually having the pilots, the FAA controller, who are going to report one of these things. I don't think it's ever been done before. So, at any rate, Peter, before we get to all of that, you have some even closer in breaking news, right?
@@ -711,7 +711,7 @@ Or your my impression was they appear to be what I would characterize as as tank
 Except they weren't.
 
 [00:50:19] Captain Carl:  
-Well, who knows what they were? They started they started what appeared to me to be a left turn, and and it was just like what I was used to seeing in a rejoin for a refueling operation. And they just the lights just faded from view, consistent with what I've seen for years.
+Well, who knows what they were? They started they started what appeared to me to be a left turn, and it was just like what I was used to seeing in a rejoin for a refueling operation. And they just the lights just faded from view, consistent with what I've seen for years.
 
 [00:50:38] Art Bell:  
 Wouldn't these kind of aircraft have a transponder operating in that kind of busy airspace? They
@@ -1148,7 +1148,7 @@ Was an electrohydrodynamic vehicle. The new generation post stealth. Stealth is 
 Right.
 
 [01:27:31] Edward A. Dames:  
-Stealth is about to be mothballed too. This is a this is something that is beyond stealth. It doesn't use propellants. Propellants are primitive. They're very very primitive. So the Air Force, oh 15, almost 20 years ago now, was looking at new modes, new modalities of propulsion, advanced propulsion, and and the idea of using a propellant that gets used up in the atmosphere is was really even even 20 years ago beginning to be considered primordial. So surfaces, electrohydrostatic surfaces, were one of the options that were thought about as as an advanced aircraft. I use the term aircraft loosely. The way this works, I think you're familiar somewhat with the concept. It's an advanced propulsion vehicle, and it converts electrical energy into kinetic energy, and it has to be done and finessed in a very fine way, similar to a Porsche engine. If it's not tuned exactly right, it doesn't run at all. So what this craft does, I'll call the craft. It's a manned vehicle. There's a complement of two in it, a pilot, copilot. It is a delta-shaped wing, and the lights that the pilots are reporting are actually ionized surfaces. And instead of a jet engine, you have an ionized surface that changes the hydrostatic pressure in this dielectric media called air. It pulses a positive and negative charge outward, and this thing pulls itself along by its bootstraps, electromagnetically through the atmosphere.
+Stealth is about to be mothballed too. This is a this is something that is beyond stealth. It doesn't use propellants. Propellants are primitive. They're very very primitive. So the Air Force, oh 15, almost 20 years ago now, was looking at new modes, new modalities of propulsion, advanced propulsion, and the idea of using a propellant that gets used up in the atmosphere is was really even even 20 years ago beginning to be considered primordial. So surfaces, electrohydrostatic surfaces, were one of the options that were thought about as as an advanced aircraft. I use the term aircraft loosely. The way this works, I think you're familiar somewhat with the concept. It's an advanced propulsion vehicle, and it converts electrical energy into kinetic energy, and it has to be done and finessed in a very fine way, similar to a Porsche engine. If it's not tuned exactly right, it doesn't run at all. So what this craft does, I'll call the craft. It's a manned vehicle. There's a complement of two in it, a pilot, copilot. It is a delta-shaped wing, and the lights that the pilots are reporting are actually ionized surfaces. And instead of a jet engine, you have an ionized surface that changes the hydrostatic pressure in this dielectric media called air. It pulses a positive and negative charge outward, and this thing pulls itself along by its bootstraps, electromagnetically through the atmosphere.
 
 [01:29:19] Art Bell:  
 Wow!
@@ -1363,7 +1363,7 @@ Well, and other enigma.
 Enigma. Yeah, that's right.
 
 [01:46:46] Edward A. Dames:  
-Well, anom anomalies. We have to remember that as humans, you know, thinking for ourselves as as a sensory system, we're really we're bandwidth limited in terms of our eyesight. We can only see so far, just a little bit into the ultraviolet, a little bit into the infrared. If we're lucky, sometimes.
+Well, anom anomalies. We have to remember that as humans, you know, thinking for ourselves as a sensory system, we're really we're bandwidth limited in terms of our eyesight. We can only see so far, just a little bit into the ultraviolet, a little bit into the infrared. If we're lucky, sometimes.
 
 [01:47:07] Art Bell:  
 That's true.
@@ -1396,7 +1396,7 @@ Well, all right. There's apparently a lot of that out there. This anomalous phen
 We ran into a lot of things like that, and I don't think that any of it was disruptive. It just personally it got my attention to the point where I was more interested in the Enigma than in my military targets.
 
 [01:49:36] Art Bell:  
-Well, yeah, but you were always looking for any and guarding against any corruption of the data that you were receiving, and and so this had to be a concern in that area, didn't it?
+Well, yeah, but you were always looking for any and guarding against any corruption of the data that you were receiving, and so this had to be a concern in that area, didn't it?
 
 [01:49:48] Edward A. Dames:  
 It was. This is a skill. It was a it was a breakthrough discovery. It was a top secret. We did not want the Russians to know how accurate we were, who we were, what we were doing. We talked about that in previous programs. And it, even though my attention was drawn to these Enigma, the thing that threw me was one particular class of enigma that appeared to influence the quality and substance of the data that we were downloading from our targets.
@@ -1441,7 +1441,7 @@ In a couple of cases, there's something that I call-I term-transcendental techno
 Right.
 
 [01:54:09] Edward A. Dames:  
-Right. There, the physical security of the depot was was not breached. The locks were not penetrated on the doors of the the bunker, the weapon storage bunker. But the codes on the weapons were zeroized. That means there were no targeting codes. In the old days, it took a long time to program the codes in a nuclear weapon.
+Right. There, the physical security of the depot was was not breached. The locks were not penetrated on the doors of the bunker, the weapon storage bunker. But the codes on the weapons were zeroized. That means there were no targeting codes. In the old days, it took a long time to program the codes in a nuclear weapon.
 
 [01:54:30] Art Bell:  
 So they could not have been used.
@@ -1796,7 +1796,7 @@ So then what happens? Somebody calls you back.
 Yes.
 
 [02:21:43] Art Bell:  
-All right. Correct. All right. Here are the numbers. Three numbers, 1-888-878-0333. That's 1-888-878-0333, or 1-877-878-1777. And I really do personally recommend them to you, particularly the the first one. Now, GRV is not for everybody, is it, Ed?
+All right. Correct. All right. Here are the numbers. Three numbers, 1-888-878-0333. That's 1-888-878-0333, or 1-877-878-1777. And I really do personally recommend them to you, particularly the first one. Now, GRV is not for everybody, is it, Ed?
 
 [02:22:19] Edward A. Dames:  
 No, it requires dedication and commitment to master the intermediate skills, skills that would essentially allow you to solve the problem of what brought like 990 down, or what that object was that your pilots earlier reported, that will require at least four months of instruction. It's 10 hours of instruction on both the tapes. We are offering $70 off the the price last year's price of those tapes to as an incentive to buyers. So we want we've sold about 12,000 copies of tapes. So we have a lot of people out there who are on the same sheet of music. This is a standardized procedure. It's not a close your eyes, lay lay down, relax, and tell me what you see type of thing. It's very rigorous. Your eyes are open.

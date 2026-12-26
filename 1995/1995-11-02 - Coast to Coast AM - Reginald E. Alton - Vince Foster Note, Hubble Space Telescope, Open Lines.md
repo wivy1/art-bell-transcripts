@@ -1151,7 +1151,7 @@ Oh, it's a great place, and I'm somewhat transplanted from California, and I've 
 I know. Actually, you've had quite a series of them, and you are part of the Ring of Fire, even though it's kind of icy.
 
 [01:16:49] Caller 14 (Jeff):  
-Yeah, no doubt. Anyways, the the one thing that I think probably was most intriguing and a question that was, I mean, first of all, I was just totally mesmerized with Richard C. Hoagland's account of the tetra dehydro dehydro physics.
+Yeah, no doubt. Anyways, the one thing that I think probably was most intriguing and a question that was, I mean, first of all, I was just totally mesmerized with Richard C. Hoagland's account of the tetra dehydro dehydro physics.
 
 [01:17:03] Art Bell:  
 Tetrahedral,

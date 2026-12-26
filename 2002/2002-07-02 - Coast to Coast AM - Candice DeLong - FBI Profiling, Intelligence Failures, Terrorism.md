@@ -706,7 +706,7 @@ Okay.
 And yet, you know, it. Everyone's afraid of stepping on somebody's toes, and you know, I'm. I'm sorry. There probably are lots of decent people from some of these criteria countries that would be deprived of the fine, fine education that they could have received in America, if they were not from that country. But I'm sorry. That's just the way it goes sometimes.
 
 [01:16:09] Art Bell:  
-All right. Now I want to know this. I want to know these memos were out there. They were leaked in Phoenix. They were leaked. We understand in Minneapolis. Is it? I mean, is it the case that people at the special agent level or even agents in charge, they knew Pretty much, what was about to come down, or that something really heavy was going to come down, and one can only imagine. I mean, the FBI just doesn't leak stuff very often, and and so you can only imagine how ultimately frustrated whoever it was who leaked this must have been, you know, in not getting their information heard, in not getting their warnings that they knew about heard to to go to the press. I mean, that would be a career-ending
+All right. Now I want to know this. I want to know these memos were out there. They were leaked in Phoenix. They were leaked. We understand in Minneapolis. Is it? I mean, is it the case that people at the special agent level or even agents in charge, they knew Pretty much, what was about to come down, or that something really heavy was going to come down, and one can only imagine. I mean, the FBI just doesn't leak stuff very often, and so you can only imagine how ultimately frustrated whoever it was who leaked this must have been, you know, in not getting their information heard, in not getting their warnings that they knew about heard to to go to the press. I mean, that would be a career-ending
 
 [01:16:58] Candice DeLong:  
 Absolutely
@@ -928,7 +928,7 @@ Now you mentioned that there's a foreign terrorism office within the FBI.
 Well, there's two types of terrorism. When I left, two types of terrorism. There's domestic terrorism and international terrorism.
 
 [01:36:59] Art Bell:  
-Right. Well, my question goes to this. We always thought the FBI did not operate offshore. Correct. You know, that's what the CIA's job is. They operate offshore. Correct. Supposed to anyway. So, are they holding to that really, or or do we see FBI all over the world now?
+Right. Well, my question goes to this. We always thought the FBI did not operate offshore. Correct. You know, that's what the CIA's job is. They operate offshore. Correct. Supposed to anyway. So, are they holding to that really, or do we see FBI all over the world now?
 
 [01:37:20] Candice DeLong:  
 Both. First of all, when I mean by international terrorism is, for example, this the Al Qaeda threat would be considered international terrorism on our shores.
@@ -948,7 +948,7 @@ Something like that.
 I think that's a good thing.
 
 [01:38:32] Art Bell:  
-Well, okay. I want to ask now about something else. I heard a story today that about 200 people are complaining that they're getting sick from irradiated mail in Washington. Now, I want to talk a little bit about the anthrax because you know there's a big story out there, Candice, right now about the anthrax case and a missing biochemist, and and that the truth about what's going on or who perpetrated this anthrax thing is somehow wrapped up in national security in some way that we're never going to hear who the hell did this to us.
+Well, okay. I want to ask now about something else. I heard a story today that about 200 people are complaining that they're getting sick from irradiated mail in Washington. Now, I want to talk a little bit about the anthrax because you know there's a big story out there, Candice, right now about the anthrax case and a missing biochemist, and that the truth about what's going on or who perpetrated this anthrax thing is somehow wrapped up in national security in some way that we're never going to hear who the hell did this to us.
 
 [01:39:20] Art Bell:  
 Hear anything about that?
@@ -1154,7 +1154,7 @@ My God.
 It was enough to build up to completely blow up the 41-unit building that we found it in, plus a few of the surrounding buildings. And so that paid off well that year of surveillance work. And there've been some tremendous terrorism events that were stopped.
 
 [01:56:26] Art Bell:  
-Yeah, and we don't generally hear a whole lot about them. Or or are we now in an environment where we will?
+Yeah, and we don't generally hear a whole lot about them. Or are we now in an environment where we will?
 
 [01:56:35] Candice DeLong:  
 There's always probably going to be things that you're not going to hear about. But there are some of the bigger ones. 1993, there was a case called Terror Stop T E R R Stop, and it was a five prong attack. The first one was the World Trade Center bombing in 1993. The plan was that one building would fall, hit the other building and knock it over. It didn't work, as we know. But five people did die, and several hundred were injured. The four other prongs of that attack were the Lincoln Tunnel, the Holland Tunnel were going to be blown up, the New York Division of the FBI building, and the United Nations building. And that was stopped because we had an informant in the group, who was one of them, and he became ideologically disenchanted with what they were going to do, and he came to us. And we worked him, and the New York Joint Terrorism Task Force, which is comprised of cops and FBI agents and Secret Service and ATF. And basically, when they were ready to make the arrest, they knocked the door down of this factory in Queens, I think it was, and they were literally stirring in these big sixty-gallon drums, stirring the precursor chemicals. Was called the Witch's Cauldron case.
@@ -1190,7 +1190,7 @@ No, I did not know that.
 Yes, there is. That's pretty scary. Even hemorrhagic, other hemorrhagic diseases that are really weird, and a lot of people think they're testing.
 
 [01:58:55] Candice DeLong:  
-Well, if if that's true, that is very scary because, to my knowledge, there have been no Ebola outbreaks outside of Africa.
+Well, if that's true, that is very scary because, to my knowledge, there have been no Ebola outbreaks outside of Africa.
 
 [01:59:03] Art Bell:  
 Uh huh. Well, surprise, surprise.
@@ -1400,7 +1400,7 @@ My gosh!
 Yeah, any major terrorist action at all is going to really wreck the economy. I mean, just looking at what's already occurred since nine eleven, I don't even know what kind of price tag you could put on that. But
 
 [02:18:24] Candice DeLong:  
-Yeah, it's very worrisome, and I, you know, you have brought up a couple of points. One is in regards to another terrorist attack. It could be something as severe as a jetliner going into a building, or or a dirty bomb, God forbid, or it could be a car bomb in front of a school-any number of things that we haven't thought of-that go on in Israel all the time. The effect not only is going to be devastating on the economy. One of the other things you've brought up is the foreign students in this country from what I would call criteria countries. I think are going to have to pack up and leave.
+Yeah, it's very worrisome, and I, you know, you have brought up a couple of points. One is in regards to another terrorist attack. It could be something as severe as a jetliner going into a building, or a dirty bomb, God forbid, or it could be a car bomb in front of a school-any number of things that we haven't thought of-that go on in Israel all the time. The effect not only is going to be devastating on the economy. One of the other things you've brought up is the foreign students in this country from what I would call criteria countries. I think are going to have to pack up and leave.
 
 [02:19:06] Art Bell:  
 I
@@ -1535,7 +1535,7 @@ Well,
 And that happens to be Middle Eastern men.
 
 [02:26:32] Art Bell:  
-Yeah, Israel's beginning to get rather proactive themselves. They fired a missile here a couple days ago and dispatched a a bomb maker, one of the top bomb makers for you know the suicide bomber, one one of the real experts. I mean, they just put up a helicopter and fired a missile, and it was you know they had a car and that was it. Is that what we should be doing?
+Yeah, Israel's beginning to get rather proactive themselves. They fired a missile here a couple days ago and dispatched a bomb maker, one of the top bomb makers for you know the suicide bomber, one one of the real experts. I mean, they just put up a helicopter and fired a missile, and it was you know they had a car and that was it. Is that what we should be doing?
 
 [02:27:01] Candice DeLong:  
 Well, we definitely need to locate them. I don't think we can. I'm not in favor of executing people. I think when we get away from charging, giving due process, a trial, when we get too far afield of that, we have really lost our way.

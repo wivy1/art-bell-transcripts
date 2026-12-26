@@ -1910,7 +1910,7 @@ How are you tonight?
 All right. How are you?
 
 [01:57:11] Caller 1 (Chris):  
-I'm fine, thank you. My name is Chris, and I'm in Long Beach, California. And I'm someone that has traveled the world. I have lived a very fortunate life as the son of a very wealthy man, and I attribute most of my knowledge about life because of my travels. And I've concentrated when I traveled to study people and the way we live, and and to study our relationship with the earth. And something unique about my life, which has been increasing over the past year, are clairvoyant experiences that I've never shared with anyone except Linda Moulton Howe, outside of my own family, and this includes also healing animals, pets in the neighborhood, freeing them from disease, and it's nothing that I can control. It's something that something happens to me. I know it's something I should do, and I see an injured animal and I do it, or I'll have these visions just shortly before I wake up of something that will happen that day, and I'm able to give exact details of an incident and tell someone in my family something that will happen to them that has prevented injury, and even fires in automobiles and car accidents that happen later on in the day. I've told about it first thing in the morning. 
+I'm fine, thank you. My name is Chris, and I'm in Long Beach, California. And I'm someone that has traveled the world. I have lived a very fortunate life as the son of a very wealthy man, and I attribute most of my knowledge about life because of my travels. And I've concentrated when I traveled to study people and the way we live, and to study our relationship with the earth. And something unique about my life, which has been increasing over the past year, are clairvoyant experiences that I've never shared with anyone except Linda Moulton Howe, outside of my own family, and this includes also healing animals, pets in the neighborhood, freeing them from disease, and it's nothing that I can control. It's something that something happens to me. I know it's something I should do, and I see an injured animal and I do it, or I'll have these visions just shortly before I wake up of something that will happen that day, and I'm able to give exact details of an incident and tell someone in my family something that will happen to them that has prevented injury, and even fires in automobiles and car accidents that happen later on in the day. I've told about it first thing in the morning. 
 
 But the vision that is coming up constantly, very frequently, as a matter of fact, in the past two months, is I'm standing in front of masses of people who are running in fear. I don't know what it is they're running from, but the first time I had this vision, I saw the face of Jesus in the sky, or of God. That's what I related it to, and people were just in fear, but I was standing there calm and relaxed and content. And I myself have tried the best that I can to prepare myself for whatever it is that's going to happen that I feel is coming. I don't know how I know about it, or it's just these. It's like something's being put into my body spiritually. I feel I'm transforming at a very rapid rate lately, and it scares myself. That's I just don't share it with many people, but I think the audience that you have on the on the radio tonight might be able to appreciate it, especially since-
 
@@ -2449,7 +2449,7 @@ Very, very, very rich. I mean.
 Well, I suppose for its size per capita, yes, the Vatican would be richer than we are.
 
 [02:27:19] Caller 8:  
-Since since the beginning of time, we've been hunters and gatherers, and before we used to hunt and gather birds and hunt birds and gather berries and fruit and vegetables and.
+Since the beginning of time, we've been hunters and gatherers, and before we used to hunt and gather birds and hunt birds and gather berries and fruit and vegetables and.
 
 [02:27:29] Art Bell:  
 All right,
@@ -2458,7 +2458,7 @@ All right,
 But now all we hunt and gather is nickels and dimes.
 
 [02:27:31] Art Bell:  
-All right, it's a good point. The coin changers, you know, he's really right. Per capita, the Vatican certainly is richer than we are. As as a nation in totality, certainly we are the richest nation in the world. But the Vatican Is, for its size per capita, the richest nation in the world.
+All right, it's a good point. The coin changers, you know, he's really right. Per capita, the Vatican certainly is richer than we are. As a nation in totality, certainly we are the richest nation in the world. But the Vatican Is, for its size per capita, the richest nation in the world.
 
 [02:27:49] Kathleen A. Keating:  
 Absolutely, and I think that's part of what has to be. I think it's the target, of course, for people that want to take it over, because of that money and because of their their. It's just incredible the power that they actually have.
@@ -2801,7 +2801,7 @@ I think they do, and I think Saint Francis believed that. And from what I have s
 Well, you know that sounds great. What about the people that live off in the Amazon or places that have never been touched by the Christian religion? People that have never been taught these things. What about their souls? How do you think they would react when they saw this gleaming cross in the sky?
 
 [02:44:27] Kathleen A. Keating:  
-Steve, I think they're touched by God in their own way, and I think God treats them as fairly as He treats anybody else. He loves them as as much as He does everybody else.
+Steve, I think they're touched by God in their own way, and I think God treats them as fairly as He treats anybody else. He loves them as much as He does everybody else.
 
 [02:44:38] Caller 11 (Steve):  
 All right, and well, thank you for answering my question.

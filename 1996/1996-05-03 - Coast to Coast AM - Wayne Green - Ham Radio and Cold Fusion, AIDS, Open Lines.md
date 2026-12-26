@@ -2309,7 +2309,7 @@ A doctorate from RPI and two master's degrees from RPI. Okay. And we
 All. I was the first executive in residence at RPI.
 
 [01:56:42] Caller 9:  
-Well, I have in my hot little hands the the original article from Pons and Fleischmann. Right. I understand. You said you're getting power out, but is this chemical power or nuclear power? Heat power. That's chemical. If you got nuclear,
+Well, I have in my hot little hands the original article from Pons and Fleischmann. Right. I understand. You said you're getting power out, but is this chemical power or nuclear power? Heat power. That's chemical. If you got nuclear,
 
 [01:56:58] Wayne Green:  
 It's not chemical. No,

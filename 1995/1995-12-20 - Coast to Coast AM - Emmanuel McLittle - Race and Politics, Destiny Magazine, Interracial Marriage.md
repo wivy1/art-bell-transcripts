@@ -120,7 +120,7 @@ Yes.
 So, what would you say to them? There, many of them traveling down a very different road than for some surprising reason you traveled. What happened to you? What can they take from what you did?
 
 [00:11:59] Emmanuel McLittle:  
-Well, I want to mention that I talk to them by way of a sixty-page glossy magazine every other month. But the route that I took was one that I believe is offered to all of them. And and when I say them, I mean there are brothers and sisters sitting in Detroit that I haven't seen or spoken to in 20 years. And this distance that exists between them and I is the result of my having moved in an entirely different and foreign direction as they.
+Well, I want to mention that I talk to them by way of a sixty-page glossy magazine every other month. But the route that I took was one that I believe is offered to all of them. And when I say them, I mean there are brothers and sisters sitting in Detroit that I haven't seen or spoken to in 20 years. And this distance that exists between them and I is the result of my having moved in an entirely different and foreign direction as they.
 
 And it began with reading and finding out that I wasn't so stupid and throwing off this sense of inferiority that comes with anger, hostility that young men develop. And when I sat in a classroom with rather well-to-do white students at Mercy College, and I made the first discovery that I was not stupid, that I had some kind of understanding about life and other things that some of these students did not, and that I needed to do nothing but get the mechanics, the reading, the study habits, the discipline to make it through the course material, to carry a decent-sized load. And that happened to me in the very, very first year.
 
@@ -257,7 +257,7 @@ All right, but what's wrong with the mixed marriage?
 I don't think anything is wrong with a mixed marriage for blacks in a perfect world. But for blacks, in my view, and I understand this from sort of like my psychology background, where I worked with my people for many many years, 12 years, and you'd have to be blind and a fool to not see that rather than racism, there are some deep pathological problems inside the black community that emanate not in corporate America but within the confines of the homes where young black men and women grow up, and that there is such emotional destruction that that is really the genesis for some of the crime, really the genesis for some of the violence that we see in 20% of the young men who are in prison now. And there is a need for some extensive repair, and the repair must include a father and a mother. Usually, it will be much more. It will be. Let me finish this. It will be much more healthy for young black children to see their mother and their father work through their own destinies and work through a life that is transcendent of hostility and hate and anger and failure, and I believe that in order to do so, that has to include both members of what it takes to be a family-a black man and a black woman. This is not anti-white. This is not anti-interracial marriage. It is pro the kind of building blocks that's needed to create an organism, a race of health.
 
 [00:33:33] Art Bell:  
-I think I disagree with you. I think that ultimately in our society, the only hope is that the color differences eventually disappear, and and actually that is occurring. And you probably consider that to be
+I think I disagree with you. I think that ultimately in our society, the only hope is that the color differences eventually disappear, and actually that is occurring. And you probably consider that to be
 
 [00:33:46] Emmanuel McLittle:  
 Pathological. Yes,
@@ -1246,7 +1246,7 @@ You said yes.
 To look, no, I didn't. I said to look to integration for a solution that isn't there made it worse.
 
 [01:34:59] Art Bell:  
-I see. Okay. So, so not the actual fact of the integration, but but to look to that as a solution made it worse. Is that correct?
+I see. Okay. So, so not the actual fact of the integration, but to look to that as a solution made it worse. Is that correct?
 
 [01:35:07] Emmanuel McLittle:  
 No.
@@ -2278,7 +2278,7 @@ I think there's a way to look at the conflict and understanding. I think Emanuel
 Well,
 
 [02:36:03] Caller 17 (Ed):  
-And a number of the callers have tried to point this out. I think the the emphasis on the racial aspect is really sort of taken away from from you know the message that he has. And what I'd do is I'd like to ask a question of Emanuel. Sir, if how do you feel about the no-fault divorce? My feeling on that is it didn't help us.
+And a number of the callers have tried to point this out. I think the emphasis on the racial aspect is really sort of taken away from from you know the message that he has. And what I'd do is I'd like to ask a question of Emanuel. Sir, if how do you feel about the no-fault divorce? My feeling on that is it didn't help us.
 
 [02:36:29] Art Bell:  
 Wait a minute, sir. You asked him how he felt. Let him answer.

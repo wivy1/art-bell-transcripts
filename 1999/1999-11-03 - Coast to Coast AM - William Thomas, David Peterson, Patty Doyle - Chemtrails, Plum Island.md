@@ -157,7 +157,7 @@ And they have been for years experimenting with yes Japanese encephalitis, and g
 Well, nobody, of course, could figure out what the hell it was, and and still really have they don't definitively know what it is, and they said it's never been here before, and they have no understanding at all of how it could have come here to North America, particularly in the area you're talking about, where we all know it began. So I'm afraid what you're saying makes some potential sense.
 
 [00:23:58] William Thomas:  
-It made enough sense for the New York Times to run a map showing the proximity of Plum Island to New York City. It's about, oh, I guess, 100 miles to the actual epicenter of the outbreak. A crow can travel that in a single day, two at the most. We have seven people dead now, hundreds ill, people very frightened, and and reasonably so. We have the amino acid sequence for West Nile, according to the man who invented that sequence. He says I don't understand why they can't identify this thing unless it really isn't West Nile.
+It made enough sense for the New York Times to run a map showing the proximity of Plum Island to New York City. It's about, oh, I guess, 100 miles to the actual epicenter of the outbreak. A crow can travel that in a single day, two at the most. We have seven people dead now, hundreds ill, people very frightened, and reasonably so. We have the amino acid sequence for West Nile, according to the man who invented that sequence. He says I don't understand why they can't identify this thing unless it really isn't West Nile.
 
 [00:24:37] Art Bell:  
 I had a report from Linda Moulton Howe, and she said the mosquitoes will, when it gets cold, go dormant.

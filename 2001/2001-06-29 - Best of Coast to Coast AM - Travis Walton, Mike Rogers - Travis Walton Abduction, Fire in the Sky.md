@@ -159,7 +159,7 @@ Yeah, yeah, I guess it was me. As soon as we got around this, this group of tree
 Okay, in the movie, and again, it's—you know, I'll tell you what the movie did, or I'm sure you know what the movie did. They showed it to be a craft, but then at other times they showed it to be sort of a living light, almost. Did they get that right, or how would you describe what you saw?
 
 [00:07:43] Travis Walton:  
-What what we saw was very distinct as as a mechanical object with you know hard angular edges. It didn't have the shape that they gave it in the movie. Now the guys described it as looking to be the color of molten metal coming out of a blast furnace, but you know they're talking about white hot, golden hot, you know.
+What what we saw was very distinct as a mechanical object with you know hard angular edges. It didn't have the shape that they gave it in the movie. Now the guys described it as looking to be the color of molten metal coming out of a blast furnace, but you know they're talking about white hot, golden hot, you know.
 
 [00:08:06] Art Bell:  
 Sure.
@@ -240,7 +240,7 @@ Six in the truck, and Travis
 [unclear: Made] seven.
 
 [00:11:24] Art Bell:  
-Out there under the craft. So there's Travis under the craft. How much time went by, Travis, before before your memory either ends or that bolt of light hit you?
+Out there under the craft. So there's Travis under the craft. How much time went by, Travis, before your memory either ends or that bolt of light hit you?
 
 [00:11:38] Travis Walton:  
 It was just seconds because as soon as it started to move, you know, I jumped for cover. And resolved, I made up my mind to get out of there and get back to the truck like they were saying.
@@ -505,7 +505,7 @@ Never told a lie in his life, and that's a very accurate description of Ken Pete
 Right,
 
 [00:30:14] Mike Rogers:  
-And he's the first one we talked to, and then after talking to him for a while, and and I don't think that Chuck Ellison believed it at all, just like I suspected. But after a while, hour later, after Chuck Ellison had notified the county seat, the actual sheriff, who was Sheriff Marlin Gillespie, came down with another man, an under sheriff, Ken Ken Coplan, with him.
+And he's the first one we talked to, and then after talking to him for a while, and I don't think that Chuck Ellison believed it at all, just like I suspected. But after a while, hour later, after Chuck Ellison had notified the county seat, the actual sheriff, who was Sheriff Marlin Gillespie, came down with another man, an under sheriff, Ken Ken Coplan, with him.
 
 [00:30:38] Art Bell:  
 So there was nobody named Blake Davis.
@@ -697,7 +697,7 @@ So then there was some reason that, you know, particularly since Travis, did you
 Well, we nearly come to blows. Yeah, you know, that'd be kind of a situation that that cropped up with not just me, but some other guys on the crew. Mike actually got in a fistfight with him. And
 
 [00:41:03] Art Bell:  
-So then, if you're so then if you're a cop, if you're a lieutenant or the sheriff or whoever, and and you're getting told this story, you're going to figure this Allen Dalis character might have done in Travis.
+So then, if you're so then if you're a cop, if you're a lieutenant or the sheriff or whoever, and you're getting told this story, you're going to figure this Allen Dalis character might have done in Travis.
 
 [00:41:13] Mike Rogers:  
 Right. You know, of course he had an attitude about police too, of course.
@@ -778,13 +778,13 @@ Well, he had us-he had us intimidated. He definitely did.
 All right. Well, so you all took it, and you know, the impression I got from the movie was that one of them was inconclusive, but that the others had all passed.
 
 [00:47:33] Mike Rogers:  
-Yeah, and the inconclusive one, of course, was the Allen Dalis, but not because he wasn't telling the truth. Him being the person he was at the time and involved in a few more things than than anybody actually knew at the time, you know.
+Yeah, and the inconclusive one, of course, was the Allen Dalis, but not because he wasn't telling the truth. Him being the person he was at the time and involved in a few more things than anybody actually knew at the time, you know.
 
 [00:47:48] Art Bell:  
 He might have been afraid they were going to ask him something he didn't want to answer.
 
 [00:47:50] Mike Rogers:  
-Right. He-he was really on the spot, and he was concerned about being in that position. And I guess that something happened. Never have heard the complete explanation, but know these lie detector tests. It's not just like they ask you a series of questions once. They actually go through it at least three, and maybe four, and even five times. The entire each test actually involves several series of questioning. Each series of questioning is pretty much identical, but but the whole thing altogether per person took two hours or more.
+Right. He-he was really on the spot, and he was concerned about being in that position. And I guess that something happened. Never have heard the complete explanation, but know these lie detector tests. It's not just like they ask you a series of questions once. They actually go through it at least three, and maybe four, and even five times. The entire each test actually involves several series of questioning. Each series of questioning is pretty much identical, but the whole thing altogether per person took two hours or more.
 
 [00:48:24] Art Bell:  
 Oh boy.
@@ -796,7 +796,7 @@ So you know you really get grilled, and so you don't just go through the thing o
 He was going to give you an honest test.
 
 [00:50:19] Mike Rogers:  
-Yeah, exactly, and that's the way he presented this to me. So I went ahead and was tested then, and the whole thing, you know, went normally. And and then the next couple of guys came in, and everybody got done. It didn't didn't finish until late that night because it took so long for each one.
+Yeah, exactly, and that's the way he presented this to me. So I went ahead and was tested then, and the whole thing, you know, went normally. And then the next couple of guys came in, and everybody got done. It didn't didn't finish until late that night because it took so long for each one.
 
 [00:50:36] Art Bell:  
 Ooh, that's a big process.
@@ -1358,7 +1358,7 @@ No, nothing.
 Nothing like it. Wow. So what did you do, Mike? You heard he was back. You heard he was in Phoenix, and after you sighed a big sigh of relief, I'm sure, because you were accused, and your friend's back. What did you do?
 
 [01:22:24] Mike Rogers:  
-Well, obviously, I wanted to get down there and see him, you know, I wasn't able to do that for another couple of days more. It was like maybe three days before I was actually able to see him for the first time. And this is one area where where the movie Fire in the Sky actually got real simple. They showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet, and and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
+Well, obviously, I wanted to get down there and see him, you know, I wasn't able to do that for another couple of days more. It was like maybe three days before I was actually able to see him for the first time. And this is one area where where the movie Fire in the Sky actually got real simple. They showed him in the movie being put in a local hospital and treated very normally. The hospital was quiet, and I snuck in there during the night and got past the nurse to talk to my buddy for the first time. You know.
 
 [01:22:59] Art Bell:  
 That's right.
@@ -1631,7 +1631,7 @@ Best friends. What about the others? Do you stay in touch with them? Have they f
 They've just fallen away. Most of them, you know, are in other states, and we have rarely talked to them since this happened.
 
 [01:37:08] Art Bell:  
-Mike, for you in the movie, it showed your wife at the time, kind of in a crisis and not believing you, and and ending up crying and not believing you. Is that about the way it happened?
+Mike, for you in the movie, it showed your wife at the time, kind of in a crisis and not believing you, and ending up crying and not believing you. Is that about the way it happened?
 
 [01:37:26] Mike Rogers:  
 Well, she did believe me. That that was. I think they just did that for some sort of personal drama there going on, and kind of an explanation for why there was eventually a split up between us. But as far as her wondering what to believe, that wasn't just her. That was all of our relatives, Travis's family, my family. I think everybody struggled in that way. And my wife at first didn't know what to think. And in the movie, they didn't actually show her saying that she didn't believe me. They just
@@ -1930,7 +1930,7 @@ Yeah, as I turned my glance back back towards him, he I caught him like just rig
 All right. Well, at this point, you've probably got the engine going, and you're ready to get the hell out of there, I assume.
 
 [01:55:58] Mike Rogers:  
-Right. The engine was going, and just as soon as I saw him hit the ground, I mean, there wasn't more than a couple of seconds pass after that, and and one or more of the guys from the back yelled for me to get the hell out of there, and and my foot was on the gas at the same time.
+Right. The engine was going, and just as soon as I saw him hit the ground, I mean, there wasn't more than a couple of seconds pass after that, and one or more of the guys from the back yelled for me to get the hell out of there, and my foot was on the gas at the same time.
 
 [01:56:12] Art Bell:  
 Did you think Travis was dead?
@@ -1987,7 +1987,7 @@ What kind of a boss were you? I mean, were you the absolute word of the group, t
 Well, I'm halfway in between there.
 
 [02:00:39] Travis Walton:  
-Yeah, I'd say Mike was, you know, a leader where he needed to be, and and he let things go where it needed to be. You know, it wasn't a bossy boss,
+Yeah, I'd say Mike was, you know, a leader where he needed to be, and he let things go where it needed to be. You know, it wasn't a bossy boss,
 
 [02:00:47] Mike Rogers:  
 But I was stern but but easy going.
@@ -1996,7 +1996,7 @@ But I was stern but but easy going.
 Stern but fair, huh? All right, I was just trying to determine. So somebody else really was the first one to speak up and say, hey, you know, we better go back and pick up Travis's body or whatever's left of him or something.
 
 [02:01:03] Mike Rogers:  
-Yeah, I'd like to say I was the first one to bring that up, but I think it probably was Ken Peterson that said it. But I mean, you know, the minute he said it, I knew that's what we needed to do. And then it was me and Ken with this concept: we got to go back and get Travis. And the other guys weren't buying it at first. In fact, it got to the point where I had to give the ultimatum: we're going back, you know, and anybody that wants to can stand here and wait for us, you know, but we're going to go back. And unlike the movie where they have me alone going back, they all elected to get back in the truck and go with me. But it was a little easier to go back. We'd already made the decision to go back. We were getting in the truck to go back, and as we're rounding the truck, I looked back over there, and this thing rose up. I mean, it was just a light through the trees. But then once it got above tree level, you know, I could see it clear clear, and it's just once it just got above tree level, it just bang, it was just gone like a bullet, and and it just streaked away towards the northeast at an incredible rate of speed. I mean, one second and it was gone.
+Yeah, I'd like to say I was the first one to bring that up, but I think it probably was Ken Peterson that said it. But I mean, you know, the minute he said it, I knew that's what we needed to do. And then it was me and Ken with this concept: we got to go back and get Travis. And the other guys weren't buying it at first. In fact, it got to the point where I had to give the ultimatum: we're going back, you know, and anybody that wants to can stand here and wait for us, you know, but we're going to go back. And unlike the movie where they have me alone going back, they all elected to get back in the truck and go with me. But it was a little easier to go back. We'd already made the decision to go back. We were getting in the truck to go back, and as we're rounding the truck, I looked back over there, and this thing rose up. I mean, it was just a light through the trees. But then once it got above tree level, you know, I could see it clear clear, and it's just once it just got above tree level, it just bang, it was just gone like a bullet, and it just streaked away towards the northeast at an incredible rate of speed. I mean, one second and it was gone.
 
 [02:01:59] Art Bell:  
 All right, and everybody saw that because everybody was there.
@@ -2032,7 +2032,7 @@ You know, some of the things they did in the film, I can excuse. You know.
 Yeah, weren't you guys advisors to the film in some? Travis
 
 [02:03:04] Travis Walton:  
-Was. Well, you know, in the early going that was the case, and and the script was already a script, in its earliest form. It was much more accurate, and then as time went on, as more and more people bought the script and it changed hands and but was sold to another person, another studio, and another producer. More and more people started pulling it this way and that way.
+Was. Well, you know, in the early going that was the case, and the script was already a script, in its earliest form. It was much more accurate, and then as time went on, as more and more people bought the script and it changed hands and but was sold to another person, another studio, and another producer. More and more people started pulling it this way and that way.
 
 [02:03:25] Art Bell:  
 I see.
@@ -2112,7 +2112,7 @@ Well, I can imagine. Now, there there might have been some reason for it. In oth
 Well, well, there had been a number of incidents over the previous months. You know, we weren't all close buddies. We were just coworkers.
 
 [02:12:25] Mike Rogers:  
-Right. And Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate. But Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was against everybody. And he at one time or another. In fact, I'd even had a fist fight with him earlier that year, over some over a problem. But you know, the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If I would have been one of the sheriffs or anybody else looking on at this thing from the outside, not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still it was still hard, and and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we think happened, but we had no way of proving it. And so by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up, and every time it did, we were, you know, more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll do it. And the following Monday, the after the fourth day of searching was concluded. That was on a Sunday, and then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert, and he was right there. And we all came, and we weren't late, like in the movie showed us. We were late. We weren't late. We were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled his test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was and he walked out.
+Right. And Allen Dalis was very much like they showed him in the movie. In fact, they got all the characters in the movie pretty accurate. But Allen Dalis was definitely a bad boy. He had a chip on his shoulder. He was against the authorities. He was against everybody. And he at one time or another. In fact, I'd even had a fist fight with him earlier that year, over some over a problem. But you know, the concept of us killing Travis was was understandable. I mean, I can understand. I mean, my head was in that frame of mind before this happened. If I would have been one of the sheriffs or anybody else looking on at this thing from the outside, not knowing what I knew at the time, I would have treated it pretty much the same way. And so I understood that from these people, but it was still it was still hard, and we didn't know what to make of it. I mean, Travis is gone. We don't we can't prove where he went. We only know what we think happened, but we had no way of proving it. And so by the time this search, which lasted four days, was concluded, the concept of lie detector tests had already come up, and every time it did, we were, you know, more than willing. You know, yeah, we'll take lie detector tests, sodium pentothal, whatever you want. You know, we'll do it. And the following Monday, the after the fourth day of searching was concluded. That was on a Sunday, and then the following Monday, they had already set it up, and they had a guy come up from Phoenix, Cy Gilson, who was the Department Department of Public Safety State Police polygraph expert, and he was right there. And we all came, and we weren't late, like in the movie showed us. We were late. We weren't late. We were early, and unlike the film, also where they make it look as though the lie detector tests weren't conclusive, there was a problem with them. There was no problem with them. Allen Dalis was was labeled his test was labeled inconclusive only because he didn't complete his full testing series because of the type of guy he was and he walked out.
 
 [02:14:22] Art Bell:  
 Well, also they said what they did get was so full of spikes that you couldn't tell whether he was he would would not register the truth or a lie. It was just all over the place, so they couldn't figure out.
@@ -2372,7 +2372,7 @@ Well, you know, it's kind of hard to explain the incredible fear. You know, I wa
 No, look, I do understand. I think it would be what your parents kind of fear myself. I mean, just so totally alien, no pun intended, that you would you'd you'd be out of your mind.
 
 [02:30:17] Travis Walton:  
-Yeah. Well, I came to a room eventually, a short distance, and looking in, it was empty, except for this large chair, small chair, but on the opposite side of the room there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So, when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and and the darkening effect diminished and moved forward and increased. And I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. Wow. And. figured out pretty quick, you know, that this could be, was a projection or a map or some kind of a thing. It might even be where where I was at. You know, I didn't know. But
+Yeah. Well, I came to a room eventually, a short distance, and looking in, it was empty, except for this large chair, small chair, but on the opposite side of the room there were outlines, rectangles that I took to possibly be doorways. You know, so I was thinking, well, maybe I could go over and open one of these and get out. So, when I first entered the room, I kind of sidled around to the side, you know, because I couldn't see if there was someone sitting in this chair. When I got around to where I could see that it was empty, I started towards it, and then a very strange thing started to happen. The room darkened, and at first, you know, I didn't connect this to my motion. I thought I looked around to see if there was someone doing this, but I stepped back, and the darkening effect diminished and moved forward and increased. And I quickly figured out that it had to do with my position. The closer to the center of the room that I got, the darker it came became, and I saw these points of light all around me, on the floor, walls, ceiling, resembling stars. Wow. And. figured out pretty quick, you know, that this could be, was a projection or a map or some kind of a thing. It might even be where where I was at. You know, I didn't know. But
 
 [02:31:41] Art Bell:  
 Had you concluded, by the way, at this point that you were on a ship?
@@ -2557,7 +2557,7 @@ Yeah, there's some of the guys you know would rather just forget about it. I gue
 Well, I can understand that reaction, and they're probably tired of being bugged by the media and all the rest of it. All right, look, there is new information to be told, and I guess it is. Was it Mr. Black? Who was Mr. Black?
 
 [02:42:23] Mike Rogers:  
-Jerry Black is one of Philip Klass's associates, so to speak. At least he used to be. He approached Tracy Tormé, the screenwriter for this movie, right at the time they got into making the movie, or right before they actually started shooting the film, and his whole purpose was to get Tracy to drop the project, to forget it. His initial approach to Tracy was that this thing's a hoax. Phil Klass has proved it to be a hoax, and and he wanted to know why Tracy would even bother with it. And that was, you know, he was a skeptic. He was a total skeptic. And
+Jerry Black is one of Philip Klass's associates, so to speak. At least he used to be. He approached Tracy Tormé, the screenwriter for this movie, right at the time they got into making the movie, or right before they actually started shooting the film, and his whole purpose was to get Tracy to drop the project, to forget it. His initial approach to Tracy was that this thing's a hoax. Phil Klass has proved it to be a hoax, and he wanted to know why Tracy would even bother with it. And that was, you know, he was a skeptic. He was a total skeptic. And
 
 [02:42:58] Art Bell:  
 Well, Phil Klass is probably one of the biggest debunkers around. There's no question about it. So he was in the Klass camp.
@@ -2769,7 +2769,7 @@ Yeah,
 That'd be the thing of nightmare for me.
 
 [02:56:45] Travis Walton:  
-Yeah, yeah, you know, basically, you know, I would die if if they continued any further, and and my brother told me, you know, he advised me not to not to mess with it, and and I haven't,
+Yeah, yeah, you know, basically, you know, I would die if if they continued any further, and my brother told me, you know, he advised me not to not to mess with it, and and I haven't,
 
 [02:56:55] Mike Rogers:  
 And There've been people that tried to get him to, myself included, but he just doesn't. He's very, very reluctant.
@@ -2915,7 +2915,7 @@ Yeah.
 Now, do either one of you or both of you suspect that there was an intentional agenda? Because you would think that they would want to sensationalize, document at least as heavily as possible what they were trying to show us in the movie. So why in the hell wouldn't they use the physical evidence?
 
 [03:06:08] Travis Walton:  
-Well, and there was plenty of that that didn't get in there, you know. And a lot of people have theorized that they were cooperating with some sort of a underhanded sort of thing to sort of discredit it. But but actually, you know, I think what they were trying to do there was they were structuring the story to build from the audience's point of view the speculation that maybe they did murder me. So they had to throw in these false clues, these little conspiratorial glances and things that actually detracted from the credibility of it. In order to, you know, they have one of the guys going to the church and praying for forgiveness, you know, forgiveness for having run off and left me, not for having murdered me. But see, the audience is supposed to think that that this was a murder, up until you know a certain point. So maybe that was the reason.
+Well, and there was plenty of that that didn't get in there, you know. And a lot of people have theorized that they were cooperating with some sort of a underhanded sort of thing to sort of discredit it. But actually, you know, I think what they were trying to do there was they were structuring the story to build from the audience's point of view the speculation that maybe they did murder me. So they had to throw in these false clues, these little conspiratorial glances and things that actually detracted from the credibility of it. In order to, you know, they have one of the guys going to the church and praying for forgiveness, you know, forgiveness for having run off and left me, not for having murdered me. But see, the audience is supposed to think that that this was a murder, up until you know a certain point. So maybe that was the reason.
 
 [03:06:57] Art Bell:  
 Well, maybe it was. But leaving out the hard and physical evidence at least later, or at some point, seems to me to be very suspicious. Very, very suspicious.

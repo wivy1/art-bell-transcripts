@@ -500,7 +500,7 @@ Art Bell.
 Oh, wonderful. You know, this is the first time I've ever called. I always wonder why you advertise mattresses because once they get hooked on you, no one ever gets to bed anymore.
 
 [01:13:17] Art Bell:  
-Well, look, look now. You've got to remember, a good night's sleep is just an expression, and and a good day's sleep is every bit as good as a good night's sleep.
+Well, look, look now. You've got to remember, a good night's sleep is just an expression, and a good day's sleep is every bit as good as a good night's sleep.
 
 [01:13:27] Caller 8:  
 I know. Well, you know, the first night I ever heard you was when Gordon Michael Scallion was on.
@@ -1555,7 +1555,7 @@ Yeah.
 I'm glad it's not closer to Jupiter. You know, Jupiter could give it a nudge.
 
 [01:58:21] Art Bell:  
-And well, it's got gravitational influences too, and and who knows whether they've calculated them all? I mean, how many times have you ever heard scientists say one day one thing and the next day, well, late studies And recent observations now show us that the following is true.
+And well, it's got gravitational influences too, and who knows whether they've calculated them all? I mean, how many times have you ever heard scientists say one day one thing and the next day, well, late studies And recent observations now show us that the following is true.
 
 [01:58:39] Caller 21:  
 Well, you know those comets are very bad too, because when they give off, when they outgas, that that acts like a small thruster, and it can kick it one way or another, up or down, left or right.
@@ -2553,7 +2553,7 @@ Anyway, am I understandable, or am I much on your end?
 I understand you. Yes.
 
 [02:42:20] Caller 36:  
-Good, good. I'm glad to understand the. I think it sounds terrible too, but the receiver part sounds good. Anyway, I was wondering about the the Monday night thing. What time is it going to be on?
+Good, good. I'm glad to understand the. I think it sounds terrible too, but the receiver part sounds good. Anyway, I was wondering about the Monday night thing. What time is it going to be on?
 
 [02:42:36] Art Bell:  
 Eight o'clock Pacific.
@@ -2637,7 +2637,7 @@ Oh yes.
 I think he's all wet.
 
 [02:46:16] Caller 37:  
-Well. Also, Charlie called about the Republicans having no good ideas. But but you noticed the only ideas that he talked about were ideas that that involve an activist government.
+Well. Also, Charlie called about the Republicans having no good ideas. But you noticed the only ideas that he talked about were ideas that that involve an activist government.
 
 [02:46:29] Art Bell:  
 The only people that have been having ideas, in my estimation, are the Republicans. That's right. Democrats, if they fail, are going to fail precisely because they have no new ideas.
@@ -2796,7 +2796,7 @@ You know, rejection. I don't know what it is.
 Well, that's. I'll tell you. I still say he's the man could beat Bill Clinton. You know, you're too.
 
 [02:51:13] Caller 39 (Doctor Democrat):  
-No, he's too radical, Art. He's too radical. He's intelligent, but but his ideas, his philosophy, is too far right, and he's way out of the mainstream.
+No, he's too radical, Art. He's too radical. He's intelligent, but his ideas, his philosophy, is too far right, and he's way out of the mainstream.
 
 [02:51:23] Art Bell:  
 No, he isn't.

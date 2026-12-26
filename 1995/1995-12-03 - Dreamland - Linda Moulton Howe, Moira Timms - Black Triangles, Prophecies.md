@@ -947,7 +947,7 @@ To speak to the host of my favorite radio show and the author of my favorite pro
 Thank you, Julia. I appreciate you letting me know.
 
 [01:30:29] Caller 4 (Julia):  
-Oh, good. And I was wondering, I had written down for the year 1995. You had written that we're in the beginning of a six-year process transforming our relationship to the sun and magnetism. And I was just curious, you know, Art's gotten a lot of calls lately from people about changes in the magnetic field-the the feeling that it has changed-and I know that in Columbia, Missouri, as silly as it sounds, several people have noticed lately that we're at a different place on the compass than than we used to be. And I was just wondering if you could talk a little bit about that. What what you meant about transforming our relationship to the sun and the relationship to magnetism? If you could elaborate on that.
+Oh, good. And I was wondering, I had written down for the year 1995. You had written that we're in the beginning of a six-year process transforming our relationship to the sun and magnetism. And I was just curious, you know, Art's gotten a lot of calls lately from people about changes in the magnetic field-the the feeling that it has changed-and I know that in Columbia, Missouri, as silly as it sounds, several people have noticed lately that we're at a different place on the compass than we used to be. And I was just wondering if you could talk a little bit about that. What what you meant about transforming our relationship to the sun and the relationship to magnetism? If you could elaborate on that.
 
 [01:31:16] Art Bell:  
 All right, Julia. Thank you, Moira.

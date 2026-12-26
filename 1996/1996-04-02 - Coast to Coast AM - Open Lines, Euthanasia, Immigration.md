@@ -1987,7 +1987,7 @@ You wouldn't-
 You mean that I, I would understand the Freemen?
 
 [02:14:47] Caller 24:  
-And the, the federal government attacks American citizens.
+And the federal government attacks American citizens.
 
 [02:14:50] Art Bell:  
 I see.

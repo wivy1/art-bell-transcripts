@@ -1629,7 +1629,7 @@ Well, we certainly need to consider it because, as you point out, long-distance 
 Wait a minute!
 
 [01:56:07] Edgar Mitchell:  
-Not really exceed the speed of light, but but it would appear that one is exceeding the speed of light.
+Not really exceed the speed of light, but it would appear that one is exceeding the speed of light.
 
 [01:56:12] Art Bell:  
 Is this a theory that embraces virtually folding, sort of folding space, so that you, in effect, jump from point to point?

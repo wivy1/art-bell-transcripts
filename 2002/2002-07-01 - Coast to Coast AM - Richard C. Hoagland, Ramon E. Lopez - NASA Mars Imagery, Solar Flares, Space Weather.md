@@ -929,7 +929,7 @@ Yes.
 And if we were to go into neutral and we didn't have a magnetic field, and then we had a big flare from the sun. What what would happen?
 
 [01:12:03] Ramon E. Lopez:  
-Earth would get a lot more radiation. We would still have the atmosphere that would protect us because the atmosphere is just a lot of material. I mean, it's a pretty thick blanket and it absorbs a lot of radiation. But yes, we would get more than than normal. It's not something we have to be particularly concerned about because even you know even if you estimate that the Earth's field is reducing very quickly, it would be thousands of years before that there would be a field reversal. But yes, there will be a field reversal. I mean, it's happened lots and lots of times.
+Earth would get a lot more radiation. We would still have the atmosphere that would protect us because the atmosphere is just a lot of material. I mean, it's a pretty thick blanket and it absorbs a lot of radiation. But yes, we would get more than normal. It's not something we have to be particularly concerned about because even you know even if you estimate that the Earth's field is reducing very quickly, it would be thousands of years before that there would be a field reversal. But yes, there will be a field reversal. I mean, it's happened lots and lots of times.
 
 [01:12:35] Art Bell:  
 And could have happened.

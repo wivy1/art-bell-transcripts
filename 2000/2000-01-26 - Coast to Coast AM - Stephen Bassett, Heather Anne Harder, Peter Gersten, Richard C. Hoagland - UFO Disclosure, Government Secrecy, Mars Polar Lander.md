@@ -248,10 +248,10 @@ It's just a laugh. I mean, they're wasting our time by even arguing about someth
 Well, and as one person said, that we weren't going to pass any bill on campaign finance reform until we know the loopholes, and you know everything that's been proposed thus far, I can see the loopholes, and so you know that those insiders have lots more awarenesses about the loopholes. That's why it has to be the American people being able to decide what needs to be done. It's ridiculous to let them decide on the future of Social Security while they exempt themselves from it and give themselves multi-million dollar retirement packages. And so it really is a time where the American people have to take responsibility, take the reins, and be able to have a say directly in what goes on this country. It's the only way we're going to get rid of dysfunction, rid of this function, the secrets, and all the other things.
 
 [00:29:16] Art Bell:  
-Well, that's what I wanted to ask you about next: is secrecy, of a great interest to us, the kinds of things we talk about on this program. Secrecy. Our government thrives on secrecy. Ridiculous things are kept secret, and maybe very important things are kept secret from us. And a lot of us think that when a president is elected, should he be something of an oddity, a very unlikely occurrence? He's taken into a room where the facts of life are explained to him, or someday perhaps her, and and then you know the secrets continue. What could you do about that?
+Well, that's what I wanted to ask you about next: is secrecy, of a great interest to us, the kinds of things we talk about on this program. Secrecy. Our government thrives on secrecy. Ridiculous things are kept secret, and maybe very important things are kept secret from us. And a lot of us think that when a president is elected, should he be something of an oddity, a very unlikely occurrence? He's taken into a room where the facts of life are explained to him, or someday perhaps her, and then you know the secrets continue. What could you do about that?
 
 [00:29:54] Heather Anne Harder:  
-Well, just don't buy into the game. The number of secrets that a person has in their life, that a relationship within itself, or within the between the government and its people, is directly proportioned to the dysfunction of that relationship or that government. And we have to come to a time where the the numbers of secrets and the number of agencies dealing with secrets has to be reduced, dismantled, so the American people really can become a viable force within this country. And there's information in this country that's classified beyond the level of president. And I want to know who has the power to classify something beyond the level.
+Well, just don't buy into the game. The number of secrets that a person has in their life, that a relationship within itself, or within the between the government and its people, is directly proportioned to the dysfunction of that relationship or that government. And we have to come to a time where the numbers of secrets and the number of agencies dealing with secrets has to be reduced, dismantled, so the American people really can become a viable force within this country. And there's information in this country that's classified beyond the level of president. And I want to know who has the power to classify something beyond the level.
 
 [00:30:32] Art Bell:  
 Do you know that? Do you know that for sure?
@@ -275,7 +275,7 @@ Well, their control. I don't know that they're true healthy power, but they cert
 Stephen, anything before the top of the hour?
 
 [00:31:52] Stephen Bassett:  
-Hit the nail on the head. We have, in spite of our great wealth and enormous political and military power, we've got a serious dysfunctional situation going on, almost like a cancer, an imbalance between the the three main branches of government and this vast intelligence complex. The Constitution was not written with that in mind. It was written with checks and balances to adjust between those three branches: judiciary, and executive and legislature.
+Hit the nail on the head. We have, in spite of our great wealth and enormous political and military power, we've got a serious dysfunctional situation going on, almost like a cancer, an imbalance between the three main branches of government and this vast intelligence complex. The Constitution was not written with that in mind. It was written with checks and balances to adjust between those three branches: judiciary, and executive and legislature.
 
 They didn't envision this huge military-industrial complex with huge intelligence segments. The balance of power shifted so significantly in certain areas that major issues, not the least of which is an extraterrestrial issue, are considered off limits for certain presidents. Some, if they are deemed worthy, we think are briefed. Others are not. This is about as bad a thing that could happen to a nation otherwise healthy as you can imagine. And if we don't get people up on the stage with these standard candidates bringing up those kinds of ideas, and there's many others that Dr. Harder has on her website, which you are not going to see in the campaign, we can talk about those later. Unless those kind of ideas get up on those stages, this game is going to keep going on and going on until maybe something very unpleasant happens.
 
@@ -777,7 +777,7 @@ Well, I don't know if that's on point. I don't know if the issues are the same. 
 But I mean, they are things that that they're things that bear on the government, and the courts end up overturning them one way or the other. They're saying that law is not valid or not enforceable or whatever.
 
 [01:25:57] Peter Gersten:  
-Well, they talk about political questions the same as as suing the government and trying to restrict their use of defense funds on say black projects or different military operations or suing the government so that their tax dollars are only used in a certain way, and so forth and so on. Basically, it's you know California and Arizona sued the U.S. government under Article Four, Section Four at one time to help with the illegal alien problem that they were having, and the court, the federal court, said that's a political question. It's up to Congress to enact laws, and it's not up for the courts to tell the executive branch how to run the executive branch.
+Well, they talk about political questions the same as suing the government and trying to restrict their use of defense funds on say black projects or different military operations or suing the government so that their tax dollars are only used in a certain way, and so forth and so on. Basically, it's you know California and Arizona sued the U.S. government under Article Four, Section Four at one time to help with the illegal alien problem that they were having, and the court, the federal court, said that's a political question. It's up to Congress to enact laws, and it's not up for the courts to tell the executive branch how to run the executive branch.
 
 [01:26:39] Art Bell:  
 Well then, Peter, do you think your approach is going to continue to meet with brick walls? And the better idea right now is to try to inject this whole issue into the political campaign ongoing.
@@ -827,7 +827,7 @@ First-time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. T
 It is indeed. Good morning, everybody. We are doing what we call Disclosure two thousand, and I've got a really, really good fax here that I think is something I'll pose to the group in a moment. And the group is composed presently of Stephen Bassett, Peter Gersten, and Richard C. Hoagland. I'm Art Bell. In a moment, we'll get back to it. All right, the following question comes for the whole group from Joe in Bel Air, and it is as follows, Dear Art, the questions are easily answered by McCain and the other candidates, except for Gore. The answer to "Are you aware?" is no. This is the candidate speaking. No, but if it's true, when I'm elected, I'll make sure that I find out the truth. Since I'm outside the loop, as you are, I could not now say whether there's any truth to, and you get the idea. The result of this answer would be to defuse the question, gain audience sympathy, and allow it to be buried for the indefinite future. Gore, on the other hand, has a bigger problem since he should be aware of what's going on, since he's a heartbeat from the presidency, of course, who knows whether the president knows anything? How would he find out if the truth keepers don't want him to? Any comments?
 
 [01:32:26] Stephen Bassett:  
-Oh yeah, some some of these questions are better for some candidates than for others. But whatever the candidate says, it's on record. It's on camera. It's on tape. And now you have a benchmark from which to work. And take the situation regarding Corso. Person doesn't have to wait to become president to read that book and be able to comment on it. So there are plenty of ways to to put them in positions where they have to make legitimate responses.
+Oh yeah, some some of these questions are better for some candidates than for others. But whatever the candidate says, it's on record. It's on camera. It's on tape. And now you have a benchmark from which to work. And take the situation regarding Corso. Person doesn't have to wait to become president to read that book and be able to comment on it. So there are plenty of ways to put them in positions where they have to make legitimate responses.
 
 By the way, I'd like to make. I want to get this out early, so don't forget. As part of this, get out the questions thing. Any of your listeners who are going to be watching these debates and some of these town halls, even local stuff, who have a tape VCR, try to keep a blank tape in there all time, so that if you suddenly see a UFO question being asked, tape it, tape the response of the candidate that follows, and then contact X-PPAC, and we'll try to make arrangements to get copies of those in here.
 
@@ -1131,7 +1131,7 @@ Oh really? All I've got is this story that they had a couple of signals that wer
 [01:56:38] Richard C. Hoagland:  
 Well, it's related to that, but it's much more interesting. And obviously, the kind of depth that you get, you know, on this program with people, you know, like ourselves, you're not going to get on CNN or Reuters or MSNBC. We have a link right now to the Denver Post story on MSNBC on our website and on your website. It's you know Mars Polar Lander back from the dead question mark Because a couple days ago, the Denver Post, which is close to the ground, a source is apparently Lockheed Martin. Yes. Got a leak that in fact on December 18th and on January fourth, if I can go back to my notes here, right? Ah, they in fact detected what may be a signal from Mars Polar Lander, and I understand what this means and why this could be a real bombshell in the next few hours.
 
-You have to understand that this spacecraft, like the one before it, the Mars Orbiter, and like the Mars Surveyor, which is currently orbiting the planet successfully, carries two types of radio transmitters. It carries the official pipeline, the the big pipe, the big bandwidth pipe,
+You have to understand that this spacecraft, like the one before it, the Mars Orbiter, and like the Mars Surveyor, which is currently orbiting the planet successfully, carries two types of radio transmitters. It carries the official pipeline, the big pipe, the big bandwidth pipe,
 
 [01:57:46] Art Bell:  
 Right,
@@ -1227,7 +1227,7 @@ So it leaked out, and Cook, who was the official project manager, confirmed that
 Oh, it's not a problem.
 
 [02:02:20] Richard C. Hoagland:  
-Goodies here. You got to understand a little bit about the physics of this. The the X band signals, which are the primary means, are extremely focused. I mean, they move in straight lines, and when you're when you when you set when the spacecraft sets over the horizon, is seen from Earth. You ain't going to get any signal.
+Goodies here. You got to understand a little bit about the physics of this. The X band signals, which are the primary means, are extremely focused. I mean, they move in straight lines, and when you're when you when you set when the spacecraft sets over the horizon, is seen from Earth. You ain't going to get any signal.
 
 [02:02:38] Art Bell:  
 Well, precisely. In fact, if that dish is even slightly incorrectly oriented toward Earth, you're not going to get anything.
@@ -1458,7 +1458,7 @@ So, but at the same time, if you look at the geometry of where we think they rea
 That's where you think it is.
 
 [02:13:10] Richard C. Hoagland:  
-Of course, because the Mars Polar Lander site is almost exactly opposite the Mars of the the Cydonia site. If you look at Mars, look at the globe of Mars, and plot the one nine five longitude ellipse.
+Of course, because the Mars Polar Lander site is almost exactly opposite the Mars of the Cydonia site. If you look at Mars, look at the globe of Mars, and plot the one nine five longitude ellipse.
 
 [02:13:23] Art Bell:  
 Right.
@@ -1672,7 +1672,7 @@ Well, I disagree because if it was underground, we wouldn't hear a damn thing. A
 Well, he took you literally.
 
 [02:27:18] Richard C. Hoagland:  
-Well, you can't. The the characteristics for a non-technical person,
+Well, you can't. The characteristics for a non-technical person,
 
 [02:27:22] Art Bell:  
 Yeah,
@@ -2118,7 +2118,7 @@ They've been doing this great public show of having Malin take pictures of the l
 Right?
 
 [02:49:01] Richard C. Hoagland:  
-They've had the the Stanford team listening to the UHF, and there's nothing there, et cetera, et cetera, right? Right, right.
+They've had the Stanford team listening to the UHF, and there's nothing there, et cetera, et cetera, right? Right, right.
 
 The actual means by which we think they have got the data home is to send the data from Mars Polar Lander to Mars Global Surveyor on the UHF link. Oh, when it gets to the surveyor spacecraft, it is put into Malin's camera computer. It's right in the official document.
 

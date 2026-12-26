@@ -346,7 +346,7 @@ The Dead Sea Scrolls have always fascinated me. But what's your take on it? Are 
 I guess what I'm saying is that the Catholic Church isn't the kindest for centuries, and has been known. I mean, they did an assassination of the esteemed people and stole all their literature, and that's how.
 
 [00:33:59] George Noory:  
-Well, no, I'm Catholic, and I'm sure a lot of other people are Catholic, and but with every religion, since the beginning of mankind, you have had religions taking advantage of people for their own self righteous means. There's no doubt about religions have had problems, and you know you know there's been talk about about the banking system throughout the church and everything else, and I'm not telling anybody anything they haven't already heard or read about. But you know, every religion, every religion has had some of its own evil involved in it. Thanks for the call, Elizabeth. Let's move on to the wild card caller, Flagstaff, Arizona.
+Well, no, I'm Catholic, and I'm sure a lot of other people are Catholic, and but with every religion, since the beginning of mankind, you have had religions taking advantage of people for their own self righteous means. There's no doubt about religions have had problems, and you know you know there's been talk about the banking system throughout the church and everything else, and I'm not telling anybody anything they haven't already heard or read about. But you know, every religion, every religion has had some of its own evil involved in it. Thanks for the call, Elizabeth. Let's move on to the wild card caller, Flagstaff, Arizona.
 
 Austin, you're on Coast to Coast. Hi, Austin.
 
@@ -1879,7 +1879,7 @@ Well, okay. Anyway, what I wanted to really discuss with you just briefly is tha
 That's part of this Dennis Lee.
 
 [03:06:38] Caller 25 (Jack):  
-Yeah, well, I think Dennis Lee is just a front for it all. And the thing is, I was I put up about about twelve bucks, I think it was, and they apparently what they what they're what they're saying they're going to do is to go ahead and they're going to produce a 30 kilowatt generator and they.
+Yeah, well, I think Dennis Lee is just a front for it all. And the thing is, I was I put up about twelve bucks, I think it was, and they apparently what they what they're what they're saying they're going to do is to go ahead and they're going to produce a 30 kilowatt generator and they.
 
 [03:06:57] Eugene Mallove:  
 Yeah, but this is this is nonsense.

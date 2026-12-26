@@ -954,7 +954,7 @@ Well, once we know they're real, that we want the next thing. We want contact. L
 What do you mean we, Tonto? I thought this one over, and maybe, and maybe not, because I'm not so sure they're friendly. But that's a that's another topic. We'll get to that topic. Right now, let's stick with what we've got here. Right now, information on us has been gathered for thousands of years. I presume that these sightings that we have in our skies are part of that process.
 
 [01:10:22] Edward A. Dames:  
-I'm not information material. I'm not considering the agency out there, which I think are our progenitors, actually, but I'm wondering why they monkey with us. I think we really are the planet of the apes, and and that we are dealing, as far as my team is concerned, with an intelligence that's far superior to us. You know, hundreds of thousands, if not millions, of years ahead technologically speaking.
+I'm not information material. I'm not considering the agency out there, which I think are our progenitors, actually, but I'm wondering why they monkey with us. I think we really are the planet of the apes, and that we are dealing, as far as my team is concerned, with an intelligence that's far superior to us. You know, hundreds of thousands, if not millions, of years ahead technologically speaking.
 
 [01:10:47] Art Bell:  
 It would make sense.
@@ -1272,7 +1272,7 @@ I still need to put this thing in a little bit more context.
 All right,
 
 [01:36:16] Edward A. Dames:  
-All right. We won the Cold War because the the former Soviet Union ran out of money.
+All right. We won the Cold War because the former Soviet Union ran out of money.
 
 [01:36:23] Art Bell:  
 Pretty much.
@@ -1674,7 +1674,7 @@ You bet, you bet.
 So where are safe places?
 
 [02:07:04] Edward A. Dames:  
-Well, we know a couple. Again, I'll be discussing these the general public and the decision makers in colloquia. A couple of places. One one place that we know is safe because because we did this work a long time ago for a person is just to the west of Glacier National Park. That area there is safe. The Lake Valley region of Canada is safe. North America, Switzerland is safe. Where else have we found? Those are the three that, off the top of my head, I know right now.
+Well, we know a couple. Again, I'll be discussing these the general public and the decision makers in colloquia. A couple of places. One one place that we know is safe because we did this work a long time ago for a person is just to the west of Glacier National Park. That area there is safe. The Lake Valley region of Canada is safe. North America, Switzerland is safe. Where else have we found? Those are the three that, off the top of my head, I know right now.
 
 [02:07:39] Art Bell:  
 What about where you are? What about the islands there?
@@ -1905,7 +1905,7 @@ I don't know. I don't know. Obviously, it's come up always, time and time again,
 Well, then let's.
 
 [02:21:53] Edward A. Dames:  
-In terms of an individual, I am. If I tell you that you have, let's say, pancreatic cancer, or that you're, you know, you're going to die in a plane crash, as as far as remote viewing can see, right? Very soon, then you as an individual can change that. But in terms of large events, we're not so sure.
+In terms of an individual, I am. If I tell you that you have, let's say, pancreatic cancer, or that you're, you know, you're going to die in a plane crash, as far as remote viewing can see, right? Very soon, then you as an individual can change that. But in terms of large events, we're not so sure.
 
 [02:22:14] Art Bell:  
 And there's no problem with the continuum, objecting strongly to your modifying events that are supposed to occur.
@@ -1929,7 +1929,7 @@ Hello. This is Michael in Norfolk, Virginia. Ed, I want to first say that I thin
 It's a skill. The remote viewing is a skill. The other the gift of gab and the verbosity and loquaciousness is a talent.
 
 [02:23:18] Caller 3 (Michael):  
-Well, it's more than a talent. I mean, it's an important function that that you are serving here, and I want to reference that to last night's guest. But in passing, while waiting to come on, you mentioned something that I just have to say. If Art will give me an extra minute here, just have to comment on. You talked about the Latin American cartels and the fact that you would not attempt to remote view their location points. Those of us who are friends of Rush Limbaugh need to consider something here. The the drug enforcement agency has pointed out that many of the American drug kingpins that formerly were dealing with the Colombian cartels have switched to prescription drugs because it's more profitable and it's less risky. Now we, or let's say the general public, does not know for the same reason that that Ed Dames would be fearful of taking these people on. The general public doesn't know the exact nature of the dangers that Mister Limbaugh might be in at this time. So I would say reserve judgment. Now back to the subject of tonight and and last last night's guest. I too understand that he may have been very creative in the first part of the program with his novel and so forth, but that doesn't take away from the fact that the bottom line of what he was trying to do is to propose a way of solving the biggest problems in the world today. Problems like you've been talking about here tonight. We have to think about problem solving. We have to think about creative solutions. And what you said about exploding a nuclear weapon on the Korean Peninsula, and what you just said about how you might be able to or not prevent an assassination-the same principle would apply to both of those. If we use problem-solving approaches to these problems,
+Well, it's more than a talent. I mean, it's an important function that that you are serving here, and I want to reference that to last night's guest. But in passing, while waiting to come on, you mentioned something that I just have to say. If Art will give me an extra minute here, just have to comment on. You talked about the Latin American cartels and the fact that you would not attempt to remote view their location points. Those of us who are friends of Rush Limbaugh need to consider something here. The drug enforcement agency has pointed out that many of the American drug kingpins that formerly were dealing with the Colombian cartels have switched to prescription drugs because it's more profitable and it's less risky. Now we, or let's say the general public, does not know for the same reason that that Ed Dames would be fearful of taking these people on. The general public doesn't know the exact nature of the dangers that Mister Limbaugh might be in at this time. So I would say reserve judgment. Now back to the subject of tonight and and last last night's guest. I too understand that he may have been very creative in the first part of the program with his novel and so forth, but that doesn't take away from the fact that the bottom line of what he was trying to do is to propose a way of solving the biggest problems in the world today. Problems like you've been talking about here tonight. We have to think about problem solving. We have to think about creative solutions. And what you said about exploding a nuclear weapon on the Korean Peninsula, and what you just said about how you might be able to or not prevent an assassination-the same principle would apply to both of those. If we use problem-solving approaches to these problems,
 
 [02:25:44] Art Bell:  
 All right. Well, hold it there, caller. So you too, you also, Ed, said that you had some comment on last night's guest. Go ahead.
@@ -1941,7 +1941,7 @@ Yeah, I do, but I think for a moment here we can't be so cursory to suggest that
 I'm listening.
 
 [02:26:59] Edward A. Dames:  
-That was not an abduction. He didn't go anywhere. We've seen this time and time again as as viewers. That was a spiritual experience. The key here is that energetic. I mean, when you remote view Robert Miles like I did, here's this glowing white sphere. He was actually in a catatonic state, and he was plugged in to something.
+That was not an abduction. He didn't go anywhere. We've seen this time and time again as viewers. That was a spiritual experience. The key here is that energetic. I mean, when you remote view Robert Miles like I did, here's this glowing white sphere. He was actually in a catatonic state, and he was plugged in to something.
 
 [02:27:21] Art Bell:  
 I will say this, Ed. Listening to Robert last night, even though he went straight over the cliff halfway through the night, in some ways, I fully understood, and that's why I held off so much. That he believed, as fact, everything he was saying. He believed it, Ed. There was no question.

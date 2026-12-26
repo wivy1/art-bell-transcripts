@@ -62,7 +62,7 @@ To the various sightings that Meier has had, to Meier physically disappearing on
 Really?
 
 [00:09:16] Sean David Morton:  
-Well, Wendell Stevens saw him just vanish. Crowds of people have seen him just disappear, and because so many people have actually physically seen the ships, there was one period when the ships actually put on a display for one of Meier's group, where there were about 12 people on the hill or so, and there were three or four ships maneuvering up and down a valley. There was film and video footage of one of the craft, one of the UFOs, actually involved in. I wouldn't call it a dogfight, but there was a Swiss jet fighter that was swooping the craft, and the craft was moving out of the way and disappearing and reappearing on the other side again, and and it's just considered the best UFO case in the world, and the reason I was interested in making a film about it was just because of the fact that this is sort of the grown up version of ET. I think it's becoming very very widely accepted now that that there is something to UFOs, that there are races in the universe.
+Well, Wendell Stevens saw him just vanish. Crowds of people have seen him just disappear, and because so many people have actually physically seen the ships, there was one period when the ships actually put on a display for one of Meier's group, where there were about 12 people on the hill or so, and there were three or four ships maneuvering up and down a valley. There was film and video footage of one of the craft, one of the UFOs, actually involved in. I wouldn't call it a dogfight, but there was a Swiss jet fighter that was swooping the craft, and the craft was moving out of the way and disappearing and reappearing on the other side again, and it's just considered the best UFO case in the world, and the reason I was interested in making a film about it was just because of the fact that this is sort of the grown up version of ET. I think it's becoming very very widely accepted now that that there is something to UFOs, that there are races in the universe.
 
 [00:10:12] Art Bell:  
 Interesting though, you mentioned that, and then you mentioned Travis Walton, and you did not mention Corona.
@@ -755,7 +755,7 @@ Hello, Sean. Hi. Boy, this is kind of frightening stuff here. I begin to feel my
 Well, go ahead.
 
 [01:12:07] Sean David Morton:  
-Oh, I'm sorry. The the point of prophecy, John, and the point of actually doing predictions, and maybe I should stress this more to your audience. Art is that the point of this is the fact that being forewarned is to be forearmed, and understanding that there are certain events and certain certain predictions that are about to occur gives us the ability of some foreknowledge to either prepare for them or to pray and meditate to be able to stop or diffuse situations.
+Oh, I'm sorry. The point of prophecy, John, and the point of actually doing predictions, and maybe I should stress this more to your audience. Art is that the point of this is the fact that being forewarned is to be forearmed, and understanding that there are certain events and certain certain predictions that are about to occur gives us the ability of some foreknowledge to either prepare for them or to pray and meditate to be able to stop or diffuse situations.
 
 Every religion in the world has an aspect of what I call bio relativity that whether it's Buddhism, Christianity, Judaism, Baha'i, Sufiism, all the various religions of the world all talk about the fact that unless you behave in a certain manner, unless civilization takes a certain course, that the Earth itself will begin to strike back at you, and that the land upon which you live will begin to literally fester with fires and earthquakes and hurricanes and natural catastrophes, and the large number of wars that the United States are in, along with the catastrophes of biblical proportions, have a lot to do with the ending of the United States as a political power.
 
@@ -1675,7 +1675,7 @@ I hear you just fine.
 Okay, good. Let me once again to any of the listeners that want to get my book, The Millennium Factor: Prophecy for the Next Thirty Years, or The Gulf Breeze Prophecies, which I co-wrote with Vance Davis. They're more than welcome to call, or I'm sorry, or a subscription to my newsletter, The Delphi Associates. The newsletter you have to have today because it tells you all about tomorrow. Please feel free to call 310-217-7579. That's 310-217-7579. All right, and they can get details about about the newsletter and about the how to order the book.
 
 [02:10:29] Art Bell:  
-Sean, there are a lot of people worried about about this country and about where it's going and about civil unrest and all the rest of it. Somebody faxes the following: Do you think there will be martial law in America this summer?
+Sean, there are a lot of people worried about this country and about where it's going and about civil unrest and all the rest of it. Somebody faxes the following: Do you think there will be martial law in America this summer?
 
 [02:10:47] Sean David Morton:  
 Not this summer, but I think you will see. It is my prediction that you will see martial law in seven major cities by the by late 1995. And I think that this will be because of a combination of natural catastrophes, steps taken by the government, some and basically economic upheaval. Primarily, I, as many other people think, and I don't think it takes psychic powers to predict this. I think that the federal government is actually going to go bankrupt by late '95 to mid early 1996. Well, there are a lot of economists would agree with you. And but I don't think they take it a step further. I think what you're going to see is that in Los Angeles, Chicago, Detroit, Philadelphia, Miami, Washington D.C., and New York, in those seven major cities, you're going to see the Constitution suspended for a period of time, 90 to maybe 120 days.
@@ -2010,7 +2010,7 @@ Exactly. Than the old Richter scale was. The surface wave sensor put the quake a
 
 These volcanoes are important because they're linchpin points of certain prophecies. For example, when Mount Vesuvius blows in Rome, that is a the opening chime for many of the major wars that are going to happen in Europe.
 
-When Mount Pelée blows in Martinique, which is south of Cuba, that is a direct warning to the people in Florida that when that volcano begins to go, that within a year or so it is going to create massive tidal activity that is going to be begin to inundate the soft underbelly of the United States and the Gulf of Mexico, and also begin to flood large sections of Florida. So these volcanoes are very very important because they act as as warnings in the chain of the events that I see coming.
+When Mount Pelée blows in Martinique, which is south of Cuba, that is a direct warning to the people in Florida that when that volcano begins to go, that within a year or so it is going to create massive tidal activity that is going to be begin to inundate the soft underbelly of the United States and the Gulf of Mexico, and also begin to flood large sections of Florida. So these volcanoes are very very important because they act as warnings in the chain of the events that I see coming.
 
 [02:41:23] Caller 15 (Carol):  
 Right. Also speaking of the things over in Italy, you know they've been also having earthquakes in the Straits of Gibraltar on a regular basis in the last couple of weeks. And you know that's the opening of the Mediterranean Sea over there, so that puts it right in the right in that area. The other thing I was wanted to ask you about, you were talking about Billy Meier has done another book, the third book of the messages.
@@ -2097,7 +2097,7 @@ Yeah, I know, but I when I used to listen to him in the early '80s myself, and h
 Yes.
 
 [02:44:50] Caller 17 (Carson):  
-Anyway, I was curious with this thing about the church and everything. What if there is no millennium as as spoken of in the Bible, according to what Christian teaching says, what will be the first 500 years? Will the Lion truly lay down with the Lamb?
+Anyway, I was curious with this thing about the church and everything. What if there is no millennium as spoken of in the Bible, according to what Christian teaching says, what will be the first 500 years? Will the Lion truly lay down with the Lamb?
 
 [02:45:10] Sean David Morton:  
 No, I didn't say that. I said I said that the true millennium is not going to begin for another 1,000 years. That we that we're in a pre-millennial period right now, and that the true millennium where the foursquare city of Jerusalem actually physically lands happens. I mean, and if you look at the spacing in the Bible, doesn't happen for almost another 1,000 years. So there will be a millennial period. It just doesn't. It's just not going to happen right away.
@@ -2625,7 +2625,7 @@ And it shook the Midwest. Well, it was felt as far north as Canada.
 I'm curious, Sean. How many earthquakes are that deep? How rare was that?
 
 [03:13:58] Sean David Morton:  
-They're very rare. They're very rare. That's a long way down under under the mantle. And when you have earthquakes, as I said, four hundred miles or so down, it means that a fundamental change is coming in the actual mantle of the Earth. They're not. And to give you an example, most of the California fault pins and fault lines probably only go down maybe six miles to ten miles tops. I mean that's a deep deep quake. That's a fundamental shifting in the platelets of the earth.
+They're very rare. They're very rare. That's a long way down under the mantle. And when you have earthquakes, as I said, four hundred miles or so down, it means that a fundamental change is coming in the actual mantle of the Earth. They're not. And to give you an example, most of the California fault pins and fault lines probably only go down maybe six miles to ten miles tops. I mean that's a deep deep quake. That's a fundamental shifting in the platelets of the earth.
 
 [03:14:27] Art Bell:  
 So something 400 miles deep is truly fundamental.

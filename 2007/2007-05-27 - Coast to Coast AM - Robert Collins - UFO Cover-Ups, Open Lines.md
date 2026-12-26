@@ -708,7 +708,7 @@ Oh, because they've been seen on radar. I work. I don't. I don't work by myself.
 Really?
 
 [00:56:11] Robert Collins:  
-Yes, he lost his security clearance over it. And these drawings, plus what's been seen on radar imaging, which I didn't get to see, but but my friend did, who works there.
+Yes, he lost his security clearance over it. And these drawings, plus what's been seen on radar imaging, which I didn't get to see, but my friend did, who works there.
 
 [00:56:26] Art Bell:  
 You have these drawings now, Robert?
@@ -1716,7 +1716,7 @@ I know.
 Of course, the left wing, considered liberals, are considered to go too far on things, and maybe they do. You know, so there's just no there's no common ground.
 
 [01:55:22] Art Bell:  
-Well, and look, economically, for the most part, I agree with conservative economic policy because, because I just love what this country is all about, I really do, and I love the free markets that we have, or as free as they are. I love all that. But look, science is science, and you know we're a great country. It seems to me that we ought to be able to recognize if it's real, the science is real, and then begin to put our heads together and come up with technologies that won't put us back to the stone age, but will still do something that won't ruin this planet.
+Well, and look, economically, for the most part, I agree with conservative economic policy because I just love what this country is all about, I really do, and I love the free markets that we have, or as free as they are. I love all that. But look, science is science, and you know we're a great country. It seems to me that we ought to be able to recognize if it's real, the science is real, and then begin to put our heads together and come up with technologies that won't put us back to the stone age, but will still do something that won't ruin this planet.
 
 [01:56:00] Caller 23:  
 Well, that's the way I feel about it. It seems to me there's a lot of science out there, but nobody can get together on it. You know, just something quick on Iraq, if I may.

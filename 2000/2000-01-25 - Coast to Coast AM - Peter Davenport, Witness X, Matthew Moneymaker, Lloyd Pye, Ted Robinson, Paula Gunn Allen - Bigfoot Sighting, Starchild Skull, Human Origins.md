@@ -128,10 +128,10 @@ Closer to desert than woods.
 Yes.
 
 [00:09:28] Art Bell:  
-All right. I sure know about the desert. Anyway, so you open your door, and and you go out to get some wood, and what do you see?
+All right. I sure know about the desert. Anyway, so you open your door, and you go out to get some wood, and what do you see?
 
 [00:09:38] Witness X:  
-Well, I was going to get my wood underneath of from a fir tree. I had some wood stacked there because the fir tree kept it from getting wet. It was real wet snow coming down at the time, and I have two doors, and and I walked out my doors, and I stepped off my sidewalk to turn to go towards my tree to get wood, and right there underneath the tree on the other side of my wood pile was what looked to me like a Bigfoot.
+Well, I was going to get my wood underneath of from a fir tree. I had some wood stacked there because the fir tree kept it from getting wet. It was real wet snow coming down at the time, and I have two doors, and I walked out my doors, and I stepped off my sidewalk to turn to go towards my tree to get wood, and right there underneath the tree on the other side of my wood pile was what looked to me like a Bigfoot.
 
 [00:10:12] Art Bell:  
 Doing what? Standing?
@@ -332,7 +332,7 @@ Well, I sure wouldn't want to have shot it. The only way I would have done that 
 All right, that makes sense.
 
 [00:18:36] Witness X:  
-And when I went back in, I have a little handgun, and and I'll tell you, it felt real darn small. I wanted to go get a bigger weapon, but I was afraid to walk past my dining room window.
+And when I went back in, I have a little handgun, and I'll tell you, it felt real darn small. I wanted to go get a bigger weapon, but I was afraid to walk past my dining room window.
 
 [00:18:55] Art Bell:  
 Yeah, you know, unless you get it just right, small caliber weapons would make something that big angry.
@@ -1043,7 +1043,7 @@ I took it to a number of anthropologists in different aspects of cranial physiol
 I don't know. I don't know what all that is.
 
 [01:12:45] Lloyd Pye:  
-I know it's these are all genetic disorders, and I wasn't hearing the same thing from anybody, but I was hearing great assurance from everybody that their opinion was correct. And so for the first few weeks until I could get, I was out on a road trip at that time that I got it. So until I got back to New Orleans, I was my my belief that it was unusual had been pretty battered. They were all telling me now there's nothing unusual about this. We see these all the time. Until I went into medical libraries myself and began to look it up for myself, and I found out it wasn't true. They were not telling me the truth. Either they were misleading me, or they were remembering wrong, or or whatever was the case. There was nothing like that in the books that I could find anywhere, having to do with deformity, and there are certain rules of deformity, and this thing broke all the rules. So it didn't strike me anymore that they really knew what they were talking about. That I had something here that was indeed highly unusual and had never been seen before in terms of a standard genetic type of deformity. It really didn't have a name. So that had that there are two kinds of deformities. There's genetic and there's congenital. A congenital deformity is a one-time sperm-egg misconnect. Something goes wrong. Some kind of tragic developmental mistake. And in those cases, they almost never survive when they're extensive. You can survive one thing going wrong with your head, possibly two things, three things, you're pretty much out of the money. This thing, all every area of it, all eight major areas, all parts of it, nothing is the same as it would be on a human. So, and yet it lived. It shouldn't have lived. It shouldn't have been kept around in those kinds of societies that long ago when something came out really badly misformed or misshapen. There was no stigma. If
+I know it's these are all genetic disorders, and I wasn't hearing the same thing from anybody, but I was hearing great assurance from everybody that their opinion was correct. And so for the first few weeks until I could get, I was out on a road trip at that time that I got it. So until I got back to New Orleans, I was my my belief that it was unusual had been pretty battered. They were all telling me now there's nothing unusual about this. We see these all the time. Until I went into medical libraries myself and began to look it up for myself, and I found out it wasn't true. They were not telling me the truth. Either they were misleading me, or they were remembering wrong, or whatever was the case. There was nothing like that in the books that I could find anywhere, having to do with deformity, and there are certain rules of deformity, and this thing broke all the rules. So it didn't strike me anymore that they really knew what they were talking about. That I had something here that was indeed highly unusual and had never been seen before in terms of a standard genetic type of deformity. It really didn't have a name. So that had that there are two kinds of deformities. There's genetic and there's congenital. A congenital deformity is a one-time sperm-egg misconnect. Something goes wrong. Some kind of tragic developmental mistake. And in those cases, they almost never survive when they're extensive. You can survive one thing going wrong with your head, possibly two things, three things, you're pretty much out of the money. This thing, all every area of it, all eight major areas, all parts of it, nothing is the same as it would be on a human. So, and yet it lived. It shouldn't have lived. It shouldn't have been kept around in those kinds of societies that long ago when something came out really badly misformed or misshapen. There was no stigma. If
 
 [01:14:44] Art Bell:  
 You were to relate this thing to human ages, was there a way that the experts could tell you what the probable age of this? Ah,
@@ -1358,7 +1358,7 @@ Right,
 And he was clearly struck by how unusual this skull was. I mean, this guy spends all day every day looking at X-rays of skulls, and he was startled.
 
 [01:44:40] Lloyd Pye:  
-If I could interject, Art, the man who took the the CAT scans was the head of pediatric radiology at the Children's Hospital in New Orleans, Dr. Joseph Smith.
+If I could interject, Art, the man who took the CAT scans was the head of pediatric radiology at the Children's Hospital in New Orleans, Dr. Joseph Smith.
 
 [01:44:51] Art Bell:  
 So, all right, all right. And what did Dr. Smith think?
@@ -1370,7 +1370,7 @@ Well, that he had never seen anything like it either. Same thing. Anyone that kn
 Is it possible, Doctor? Since you're a plastic surgeon, to from that skull do a reconstruction of what the face would have looked like?
 
 [01:45:28] Ted Robinson:  
-Well, that's an interesting question because the gentleman who did the DNA for us is someone that I have known for a number of years. He is quite prominent in the world of forensic pathology. When it comes to DNA for forensic purposes, he's asked to go all over the world to look at, you know, murder victims and try and identify who the the criminal was who performed the act. And he's a guy that actually, if you saw the movie Gorky Park,
+Well, that's an interesting question because the gentleman who did the DNA for us is someone that I have known for a number of years. He is quite prominent in the world of forensic pathology. When it comes to DNA for forensic purposes, he's asked to go all over the world to look at, you know, murder victims and try and identify who the criminal was who performed the act. And he's a guy that actually, if you saw the movie Gorky Park,
 
 [01:46:10] Art Bell:  
 Yep,
@@ -1865,7 +1865,7 @@ Right?
 To confirm this, you wouldn't mind.
 
 [02:26:47] Lloyd Pye:  
-No, I wouldn't mind. We would certainly have to look at the at who it is, what their motivation is, and and make sure that we wouldn't be setting ourselves up for some trouble down the road with that particular, like for example, if John Gotti were to call, you know, from jail and say that he was going to arrange it, we would have to take a second look at that. If you see what I mean, but we would, we would, we are definitely looking for the funding that we need to get it done. We know that's what we need. We know that's what everybody wants. It's what we want. It's what we all want. It's what we
+No, I wouldn't mind. We would certainly have to look at the at who it is, what their motivation is, and make sure that we wouldn't be setting ourselves up for some trouble down the road with that particular, like for example, if John Gotti were to call, you know, from jail and say that he was going to arrange it, we would have to take a second look at that. If you see what I mean, but we would, we would, we are definitely looking for the funding that we need to get it done. We know that's what we need. We know that's what everybody wants. It's what we want. It's what we all want. It's what we
 
 [02:27:19] Art Bell:  
 Yeah. But if you so, I mean, so what if it's John Gotti?
@@ -2020,7 +2020,7 @@ Well, I'm again I'm not turning my nose up at it. We when I decided when we were
 Moving. Wait a minute, hold it. You're moving off the project.
 
 [02:41:37] Lloyd Pye:  
-I'm moving off the project as caretaker. Yes, Doctor Ted Robinson, who you talked to, and a fellow named Chad Deetken, who's a friend of ours in Vancouver, are going to be taking over my role as as the caretaker and as the individual in charge.
+I'm moving off the project as caretaker. Yes, Doctor Ted Robinson, who you talked to, and a fellow named Chad Deetken, who's a friend of ours in Vancouver, are going to be taking over my role as the caretaker and as the individual in charge.
 
 [02:41:53] Art Bell:  
 That's big news. Why are you doing that?
@@ -2137,7 +2137,7 @@ I believe it was Aztec.
 Aztecs, white god, bearded, supposedly was stayed with the people for a certain length of time, taught them everything, left, said he'd come back, and so that when Cortés arrived, they assumed that was him, and so that's how that small band of men could come in and conquer that great nation because they assumed he was their god returning.
 
 [02:45:43] Caller 2 (John):  
-And there was also a very detailed carving in stone that depicted, and it didn't look, it didn't have the gray bot, you know, the head or anything. It looked like an Indian descendancy, but he was in a spaceship or in a spacesuit, excuse me. And that's the Maya, the the carving on the sarcophagus. Yes, and he's operating some type of craft or something with gauges and dials and things that there's no way they would have any of this back then or even where would it come from?
+And there was also a very detailed carving in stone that depicted, and it didn't look, it didn't have the gray bot, you know, the head or anything. It looked like an Indian descendancy, but he was in a spaceship or in a spacesuit, excuse me. And that's the Maya, the carving on the sarcophagus. Yes, and he's operating some type of craft or something with gauges and dials and things that there's no way they would have any of this back then or even where would it come from?
 
 [02:46:16] Art Bell:  
 Oh no, your point is very well taken, caller. There is a lot of that, and it's simply inexplicable. I mean, they are depicting things that could not have existed at that time. Period. That's all there is to it. East of the Rockies, you're on the air with Lloyd Pye and Art Bell. Hi.

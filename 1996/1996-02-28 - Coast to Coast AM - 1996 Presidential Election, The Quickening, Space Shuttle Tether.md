@@ -645,7 +645,7 @@ You know what? I didn't notice the postmark, but I should have. So I've been cur
 Well, no. All I'm saying is that I think that it would be awful hard for us to all say tonight that we could put our minds together and then tomorrow Castro wake up dead.
 
 [00:53:49] Art Bell:  
-We could do that. How do you know? Until until we try such a thing, how do you know?
+We could do that. How do you know? Until we try such a thing, how do you know?
 
 [00:53:53] Caller 10:  
 We we really don't know, and and we really could do except that that it would be. Would you accept the responsibility of that we just eliminated a dictator by doing that? Yeah, I mean, would it be? Would you wake up in the morning feeling good that we did it? Is all I'm saying.
@@ -1476,7 +1476,7 @@ The answer to that is the answer to that is simple and obvious, sir. The answer 
 Well, it would take quite a while before we believed that they were actually immortal.
 
 [01:38:08] Art Bell:  
-I know, but if if you did a convincing job on proving you were immortal, then that would be your fate. You just know it would be. The scientists would have you in a little room. Best case, worst case, you'd be grind ground up into little petri dish size.
+I know, but if you did a convincing job on proving you were immortal, then that would be your fate. You just know it would be. The scientists would have you in a little room. Best case, worst case, you'd be grind ground up into little petri dish size.
 
 [01:38:26] Caller 20:  
 Oh, I don't think so. I don't think that you got enough press that that based on our system of government. Oh man,

@@ -3144,7 +3144,7 @@ Yeah, a lot of Canadians are doing that
 And bypassing the CRTC with like stick it up, you know.
 
 [03:07:41] Art Bell:  
-No one, but now. All right, all right, sir. I appreciate the sentiment and understand where you are headed there. A lot of Canadians are doing exactly that, and the CRTC in Canada is it would make the the FCC look like a totally deregulated body. I mean, they have a lot of regulation up there, and a lot of the broadcasters live somewhat in fear of the CRTC. And while they certainly can put American broadcasting on up there, they sort of live in fear of that. So you want to see a government with a lot of regulation look up to Canada, talk to Canadian broadcasters, and boy, I'll tell you, they'll tell you some stories. We'll be right back. West of the Rockies, you're on the air. Hi.
+No one, but now. All right, all right, sir. I appreciate the sentiment and understand where you are headed there. A lot of Canadians are doing exactly that, and the CRTC in Canada is it would make the FCC look like a totally deregulated body. I mean, they have a lot of regulation up there, and a lot of the broadcasters live somewhat in fear of the CRTC. And while they certainly can put American broadcasting on up there, they sort of live in fear of that. So you want to see a government with a lot of regulation look up to Canada, talk to Canadian broadcasters, and boy, I'll tell you, they'll tell you some stories. We'll be right back. West of the Rockies, you're on the air. Hi.
 
 [03:08:38] Caller 54:  
 You are propagandist for the government, you you pound on the Aryan movement. You have invited to your show.
@@ -3363,7 +3363,7 @@ You know, I've got more. You know, I picked my fights. Let's put it that way.
 More carefully.
 
 [03:12:52] Caller 55 (Marilyn):  
-Yeah. I more carefully considered what was worth fighting about. Let's put it that way. And I was just much more peaceful about about my life and everything.
+Yeah. I more carefully considered what was worth fighting about. Let's put it that way. And I was just much more peaceful about my life and everything.
 
 [03:13:04] Art Bell:  
 So it was just the vegetable in you.

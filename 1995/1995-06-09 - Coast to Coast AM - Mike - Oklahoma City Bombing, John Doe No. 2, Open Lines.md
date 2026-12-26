@@ -2754,7 +2754,7 @@ You know, okay, and I see your point there.
 All right, the alternative point is don't encourage the factory to move. Now, I'm with you there, and these, these, these little quasi-government organizations that seem to be encouraging American factories to move elsewhere ought to be shot in the can.
 
 [03:03:07] Caller 32 (Mike):  
-Right. Well, you see, the business as usual climate in Washington is not going to change significantly under Newt. And, and what I mean by that is we've got to take into account the media blitz that's going to occur if Newt runs for president. They're going to link him as strongly as they possibly can with the multinational corporations, with GOPAC. They're going to smear him to death.
+Right. Well, you see, the business as usual climate in Washington is not going to change significantly under Newt. And what I mean by that is we've got to take into account the media blitz that's going to occur if Newt runs for president. They're going to link him as strongly as they possibly can with the multinational corporations, with GOPAC. They're going to smear him to death.
 
 [03:03:33] Art Bell:  
 I know.

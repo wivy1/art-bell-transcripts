@@ -143,7 +143,7 @@ And basically, he came down and found no building, just an empty lot. So we ques
 All right, exactly. If you don't mind telling me, if you're willing to tell me exactly what were you applying when those effects began to occur? You were applying electrostatic voltage. You had a Tesla coil operating. Yes,
 
 [00:08:21] John Hutchison:  
-I had about three Tesla coils operating. Three Tesla coils. Three Tesla coils. One at 7.5 in the kilohertz range, and one at 14 megahertz. 14 megahertz. Uh huh. And of course the RF generators at 4.55, and the electrostatic unit generator. This is in the very early days of these kind of experiments, and I also had weak magnetic fields. Okay, wait a minute. Electrostatic at about two million volts, right? Well, that's no, no. The electrostatic unit I had, I had several of them actually. The very first one I started out with was about about a half a million volts.
+I had about three Tesla coils operating. Three Tesla coils. Three Tesla coils. One at 7.5 in the kilohertz range, and one at 14 megahertz. 14 megahertz. Uh huh. And of course the RF generators at 4.55, and the electrostatic unit generator. This is in the very early days of these kind of experiments, and I also had weak magnetic fields. Okay, wait a minute. Electrostatic at about two million volts, right? Well, that's no, no. The electrostatic unit I had, I had several of them actually. The very first one I started out with was about a half a million volts.
 
 [00:09:03] Art Bell:  
 Half million.

@@ -2086,7 +2086,7 @@ That really got upset when they were interviewed on a one of the TLC specials.
 I would think. Yes, in other words, they always sort of try to bring on somebody to tell the other side of it or to comment on what they just have shown.
 
 [02:12:39] John Hutchison:  
-Well, these academics, they haven't. They don't know the real stuff. They're just taught what they you know in school and that, and and they get kind of bent out of shape when you start talking anti gravity and melting metals and things disappearing and floating through walls.
+Well, these academics, they haven't. They don't know the real stuff. They're just taught what they you know in school and that, and they get kind of bent out of shape when you start talking anti gravity and melting metals and things disappearing and floating through walls.
 
 [02:12:53] Art Bell:  
 Yes, indeed.
@@ -2125,7 +2125,7 @@ Yes, indeed you are. You're on.
 Crazy.
 
 [02:13:47] Caller 1:  
-Absolutely wonderful. Thanks so much for taking my call, Art, and John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably the the one thing I want to make sure I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a one on one. Well, not necessarily one on one, but be in a room with you and be able
+Absolutely wonderful. Thanks so much for taking my call, Art, and John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably the one thing I want to make sure I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a one on one. Well, not necessarily one on one, but be in a room with you and be able
 
 [02:14:21] Caller 1:  
 To.

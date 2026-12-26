@@ -510,7 +510,7 @@ That was a it was an entrance road coming into the place, and it was all wooded 
 You knew exactly the houses, the whole layout, didn't you?
 
 [00:49:30] Caller 7 (Michael):  
-I've seen it all: the colored houses, three blue houses in a stretch, whatever. But, but the funny thing is, it really over these years, it really has been in the back of my mind to last. I'm 34 years old now. The last five years of listening to you, this show has just opened up so many of my senses and awareness to some of the things that have happened in my life, and maybe even in my past life.
+I've seen it all: the colored houses, three blue houses in a stretch, whatever. But the funny thing is, it really over these years, it really has been in the back of my mind to last. I'm 34 years old now. The last five years of listening to you, this show has just opened up so many of my senses and awareness to some of the things that have happened in my life, and maybe even in my past life.
 
 [00:49:52] George Noory:  
 Well, there's no doubt, no doubt about it. Thanks for the call, and of course, the last year with me, the last five, of course, with Art Bell, and this is what Coast to Coast is all about. It's that awareness. Let's take one more real quick call. Let's go to the special line. You're on Coast to Coast. I've got about 45 seconds for you.

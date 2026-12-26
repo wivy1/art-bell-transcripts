@@ -636,7 +636,7 @@ Yeah, and is that something that doctors can prescribe?
 Yes, it is.
 
 [01:12:23] Caller 1:  
-Okay, well, you know it didn't work for her, and and I presume it didn't work for most people.
+Okay, well, you know it didn't work for her, and I presume it didn't work for most people.
 
 [01:12:29] Art Bell:  
 Well, you're not making an anti-marijuana case; you're making a pro-marijuana case. You're you're.

@@ -976,7 +976,7 @@ Well, I'm the same way. I can make annoying noises too, and that's why I'm a hea
 That's right.
 
 [01:36:52] Alan Mesher:  
-Not many, and it's the same with the healing. You can teach a lot of people to do some of it, but it takes a long time and a lot of talent to really to be as good in the healing field as as those singers are in their field. So there's a common notion out there that anyone can heal if shown how to, and I'm actually going to start.
+Not many, and it's the same with the healing. You can teach a lot of people to do some of it, but it takes a long time and a lot of talent to really to be as good in the healing field as those singers are in their field. So there's a common notion out there that anyone can heal if shown how to, and I'm actually going to start.
 
 [01:37:11] Art Bell:  
 All right, I have got a very serious question for—

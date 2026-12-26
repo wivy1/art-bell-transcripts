@@ -1004,7 +1004,7 @@ Right. I mean, that's the reality. Versus, I I understand that, Art, but I'm jus
 I said it.
 
 [01:27:29] Ronald Klatz:  
-Okay, because people were old at that age. Well, today people, heck, I know people are sixty who are younger than I am, at least you know mentally and emotionally. The point is, is that if people grow up in a world where they expect 100 years of youth, their philosophies and their way of living will change drastically, and we're seeing that already. With in the last 20 years, with the green revolution, with the you know all the political pressures against pollution and and saving the environment, et cetera, et cetera. Because people, as they get to a certain age in life, they become more philosophical and they look at the world as as an integrated whole rather than simply you know as a young child will that the world ends at the end of his fingertips.
+Okay, because people were old at that age. Well, today people, heck, I know people are sixty who are younger than I am, at least you know mentally and emotionally. The point is, is that if people grow up in a world where they expect 100 years of youth, their philosophies and their way of living will change drastically, and we're seeing that already. With in the last 20 years, with the green revolution, with the you know all the political pressures against pollution and and saving the environment, et cetera, et cetera. Because people, as they get to a certain age in life, they become more philosophical and they look at the world as an integrated whole rather than simply you know as a young child will that the world ends at the end of his fingertips.
 
 [01:28:15] Art Bell:  
 But you're describing describing a very idyllic world that that is not here right now. And I'm not saying we can't get to it, but we sure aren't there now. And for the foreseeable future, our environment right now, Doctor, versus the greens who are trying to help it, is going downhill fast.
@@ -1264,7 +1264,7 @@ Well, certainly, many of the established religions are not. And once again, I th
 You're just stating a fact.
 
 [01:49:07] Vernon A. Howard:  
-Yes, I'm stating a fact that that there will be considerable social distress over these matters, and as well as the other matters that we have discussed, and that they have to be dealt with at least investigated to diminish the the amount of social stress and chaos that may result.
+Yes, I'm stating a fact that that there will be considerable social distress over these matters, and as well as the other matters that we have discussed, and that they have to be dealt with at least investigated to diminish the amount of social stress and chaos that may result.
 
 [01:49:28] Art Bell:  
 Doctor Klatz, how frequently, as you plunge forth in your research, do you stop and think about things like this?
@@ -1360,7 +1360,7 @@ Yeah, yeah, they came in when he died, and they confiscated every scrap of every
 That's what happened with Tesla.
 
 [01:53:32] Ronald Klatz:  
-Well, you know, Art, I don't know. I don't. All I can do is just do what I'm doing, and that's to keep pushing the science, and keep pushing society, and keep working towards this goal of a bright future and an ageless society, you know, continue until such time as as I'm stopped. Hopefully, I won't be stopped very very soon. But you might be right. This, you know, there might be a knock on the door one day.
+Well, you know, Art, I don't know. I don't. All I can do is just do what I'm doing, and that's to keep pushing the science, and keep pushing society, and keep working towards this goal of a bright future and an ageless society, you know, continue until such time as I'm stopped. Hopefully, I won't be stopped very very soon. But you might be right. This, you know, there might be a knock on the door one day.
 
 [01:54:03] Art Bell:  
 Doctor Howard, you think of this sort of thing. Do you think that a government, a whatever government there would be or leadership we would have at a time that such an advance was made, would they be able to stay out of it?
@@ -1462,7 +1462,7 @@ Yeah, I think that we're getting closer all the time. I'm predicting, you know, 
 You you mean actually?
 
 [02:00:35] Ronald Klatz:  
-I don't mean to say that we are gods or will be gods. I'm saying that we will have godlike powers with the advent of the digital cerebral interface through through cyberspace and virtual reality, the creation of virtual realities.
+I don't mean to say that we are gods or will be gods. I'm saying that we will have godlike powers with the advent of the digital cerebral interface through cyberspace and virtual reality, the creation of virtual realities.
 
 [02:00:55] Art Bell:  
 Oh, brother! All right, here's what I would like to do. I would like to let the audience, if you both are up for it, ask you both questions.
@@ -1567,7 +1567,7 @@ You bet. I'm my best guinea pig. But the point is, is that we routinely see age 
 That's remarkable. Doctor Howard, have you begun to partake of this these various treatments?
 
 [02:10:13] Vernon A. Howard:  
-Well, I'm a lifelong runner. No, I'm not under under any medical supervision. I don't take much of anything except a few vitamin pills. But I've been running all my life, and I eat a low-fat diet, and in that sense, try to be reasonably observant of what my friends in the anti-aging medicine profession recommend in terms of lifestyle.
+Well, I'm a lifelong runner. No, I'm not under any medical supervision. I don't take much of anything except a few vitamin pills. But I've been running all my life, and I eat a low-fat diet, and in that sense, try to be reasonably observant of what my friends in the anti-aging medicine profession recommend in terms of lifestyle.
 
 [02:10:44] Art Bell:  
 But you're you're not taking the heroic measures that I know Dr. Klatz knows about.
@@ -2224,7 +2224,7 @@ I see. So, well, that's what we're supposed to have the FDA for-to do testing an
 Right, and it's just an issue of whether the FDA will allow prescription drugs to be sold outside of the normal channels, and certainly they don't want that to happen.
 
 [03:10:16] Art Bell:  
-If we get an anti-aging drug, a really good anti-aging drug, they're going to be testing that until until all of us are pushing up the daisies.
+If we get an anti-aging drug, a really good anti-aging drug, they're going to be testing that until all of us are pushing up the daisies.
 
 [03:10:28] Ronald Klatz:  
 So that's another story, and and and certainly the human growth hormone story fits that equation very well. But we'll have to save that for another night because it's a long story.

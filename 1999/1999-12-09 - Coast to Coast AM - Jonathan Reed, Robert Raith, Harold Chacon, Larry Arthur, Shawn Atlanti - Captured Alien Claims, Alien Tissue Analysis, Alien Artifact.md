@@ -1321,7 +1321,7 @@ Right. And he said that he did not endorse the story at this point in time. Okay
 Has he seen the evidence?
 
 [01:51:58] Shawn Atlanti:  
-No, he hasn't. And that's the problem. A lot of people haven't seen the evidence, the video, I know, and everything. And and now you're having a lot of this analyzed, the photos and everything. And and like I said, I saw the photos of the obelisk. Also, I saw side angles and close ups to that it's not a prop or anything.
+No, he hasn't. And that's the problem. A lot of people haven't seen the evidence, the video, I know, and everything. And now you're having a lot of this analyzed, the photos and everything. And and like I said, I saw the photos of the obelisk. Also, I saw side angles and close ups to that it's not a prop or anything.
 
 [01:52:17] Art Bell:  
 No.
@@ -1764,7 +1764,7 @@ Well, as I said earlier, we split everything into different lots.
 Wise move.
 
 [02:24:47] Jonathan Reed:  
-So that I could. Well, at the time we were being followed in cars. We were being. We knew that somebody's house had been gone through, and it was getting down to the the five minute to twelve moment, where you know if we didn't do something, we were going to lose everything.
+So that I could. Well, at the time we were being followed in cars. We were being. We knew that somebody's house had been gone through, and it was getting down to the five minute to twelve moment, where you know if we didn't do something, we were going to lose everything.
 
 [02:25:08] Art Bell:  
 Okay.
@@ -2120,7 +2120,7 @@ And I looked in the mirror, the rear view mirror in the car, and I could see the
 No dream.
 
 [02:42:37] Jonathan Reed:  
-And I went in the house. You know, I just went in the house. I couldn't deal with it. I just could not deal with it at that time. And and later on, you know, an hour or so later, I came back out and it was there, and I thought, well, what can I do with this? Where can I hide it? Where can I put it? And I thought, well, it's dead, it's neat. I'll put it in the freezer in the garage. At least I don't have to deal with it.
+And I went in the house. You know, I just went in the house. I couldn't deal with it. I just could not deal with it at that time. And later on, you know, an hour or so later, I came back out and it was there, and I thought, well, what can I do with this? Where can I hide it? Where can I put it? And I thought, well, it's dead, it's neat. I'll put it in the freezer in the garage. At least I don't have to deal with it.
 
 [02:43:01] Art Bell:  
 That's where you put bodies.
@@ -2735,7 +2735,7 @@ Oh, I didn't know that.
 For them and yourself, helping us to get this information out. Without you and them, I would have never done this. I would have found a rock and crawled under for good.
 
 [03:10:50] Art Bell:  
-Well, hey guys, I'm going to be as as requested, sending the information back to you.
+Well, hey guys, I'm going to be as requested, sending the information back to you.
 
 [03:10:56] Jonathan Reed:  
 Yeah.

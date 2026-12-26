@@ -2624,7 +2624,7 @@ I've heard of them. I've heard of that. What is it?
 Well, I don't know how to explain it. I mean, it's not of a form like us.
 
 [03:23:27] Art Bell:  
-I mean, other than than members of Jesse Jackson's coalition.
+I mean, other than members of Jesse Jackson's coalition.
 
 [03:23:32] Caller 17 (Lisa):  
 It's to me, it's like a like a like how you'd play hangman with the stick figure.

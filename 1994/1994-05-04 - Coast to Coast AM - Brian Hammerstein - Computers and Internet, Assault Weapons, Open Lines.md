@@ -292,7 +292,7 @@ And local shop or a company, a clone or a brand name, and how fast of a modem, a
 All right, thank you.
 
 [00:26:26] Brian Hammerstein:  
-Those are all great questions. On the first point, I think everything will be obsolete in a few years. So the best thing to do is is just get a system that's as powerful as you can afford today and enjoy it and enjoy the use that you get out of it, and and not worry that something will come out in six months that's a lot faster because something probably will.
+Those are all great questions. On the first point, I think everything will be obsolete in a few years. So the best thing to do is is just get a system that's as powerful as you can afford today and enjoy it and enjoy the use that you get out of it, and not worry that something will come out in six months that's a lot faster because something probably will.
 
 [00:26:46] Art Bell:  
 That is depressing, though.
@@ -328,7 +328,7 @@ If you get a PC, you're really lucky because you can get those fourteen point fo
 How did all this happen? I mean, I paid that much or more maybe for a three hundred baud modem way back when, and now, I guess that's just technology, huh?
 
 [00:29:34] Brian Hammerstein:  
-Well, that's an interesting question, Art. The reason why the prices keep coming down is because when you buy a piece of hardware, you're not really paying for the materials because all you hold in your hand when you take that printed circuit card in your hand, you're just holding some some metal, some plastic, and some sand for the silicon. What you're paying for is the cost of the engineers of the human capital that was used to design that piece of hardware. Yeah, the know-how that's amortized over a period of time. So once the product has been out for three years, all of its design costs have been paid for by all the sales, and and therefore it can be sold very cheaply.
+Well, that's an interesting question, Art. The reason why the prices keep coming down is because when you buy a piece of hardware, you're not really paying for the materials because all you hold in your hand when you take that printed circuit card in your hand, you're just holding some some metal, some plastic, and some sand for the silicon. What you're paying for is the cost of the engineers of the human capital that was used to design that piece of hardware. Yeah, the know-how that's amortized over a period of time. So once the product has been out for three years, all of its design costs have been paid for by all the sales, and therefore it can be sold very cheaply.
 
 [00:30:13] Art Bell:  
 Can a person learn enough about computers, Brian, in a year or two if you're diligent to perhaps even get into a business that would begin to sustain you at home? Could that be done?
@@ -514,7 +514,7 @@ Yes, I think that's just starting up. I think that there is at least one academi
 I don't know what those are. Sub note. I know what a laptop is, Brian. What's a sub notebook?
 
 [00:39:55] Brian Hammerstein:  
-Well, as as the portable computers have decreased in size, the manufacturers have had to invent new names to differentiate the new smaller ones from the the previous the older ones. First, we had the luggable. Then we had the laptop. Then we had the notebook, and now we have the sub notebook.
+Well, as the portable computers have decreased in size, the manufacturers have had to invent new names to differentiate the new smaller ones from the the previous the older ones. First, we had the luggable. Then we had the laptop. Then we had the notebook, and now we have the sub notebook.
 
 [00:40:09] Art Bell:  
 Oh, wow!
@@ -983,7 +983,7 @@ Yeah. Well, that sounds like what you want then. But I'll tell you, even in Nort
 Well, it's happening in the western part of the state, and there's a lot of backbone linking activity going on.
 
 [01:10:51] Art Bell:  
-Well, if I could afford it, that would be the way I'd go. That is what I've got. I've got dual banders, and and I love them. There's a lot of activity around here.
+Well, if I could afford it, that would be the way I'd go. That is what I've got. I've got dual banders, and I love them. There's a lot of activity around here.
 
 [01:10:58] Caller 11:  
 One more item, if I may.
@@ -1130,7 +1130,7 @@ All right. Well, let's see. Last night when I was trying to get through, see, I 
 Yeah, he's trying to repair his non-existent foreign policy image.
 
 [01:16:08] Caller 13 (Pagan Plinton):  
-Well, you know, it's funny. I've got, I took notes throughout the whole thing, and on every issue of world policy, and even when the reporter from Finland stepped up the bat and asked him how he for, you know, what what was his impression of global policy, he brought up Haiti and Bosnia. Yeah. You know, I mean, it was a it was a joke. Everywhere else, everywhere else, in every instance, it was a matter of oh, we need to keep dialogue or enforce. We're going to keep enforcing embargo issues, and it it there was just there was no direction. And and then when Christiane Amanpour was reporting from Sarajevo, and she just flat out told him, you know, it was even in the papers today that he was flip flopping around on his policy. He man, he got he started. He come unglued.
+Well, you know, it's funny. I've got, I took notes throughout the whole thing, and on every issue of world policy, and even when the reporter from Finland stepped up the bat and asked him how he for, you know, what what was his impression of global policy, he brought up Haiti and Bosnia. Yeah. You know, I mean, it was a it was a joke. Everywhere else, everywhere else, in every instance, it was a matter of oh, we need to keep dialogue or enforce. We're going to keep enforcing embargo issues, and it it there was just there was no direction. And then when Christiane Amanpour was reporting from Sarajevo, and she just flat out told him, you know, it was even in the papers today that he was flip flopping around on his policy. He man, he got he started. He come unglued.
 
 [01:17:00] Caller 13 (Pagan Plinton):  
 He come back at her. Well, excuse me, madam. Thanks to people like you and your reporting, you're giving everybody else the impression that we flip flop. But I think you're clearly mistaken.
@@ -2462,7 +2462,7 @@ It is true, so it could be true.
 Yeah, that's the thing that I think is it's like that poll that they did with Clinton's popularity here a few months back, where he was 54 or something. Right. And I would love to see the demographics on that because you know they had to bend off Capitol Hill.
 
 [02:10:22] Art Bell:  
-I agree. All right, sir. I appreciate the call. Thank you. Yeah, the polls. I don't know what to say about that. The polls. they seem cockeyed, but but there really is a scientific basis to the way they do it. You don't want to believe that, or you want to believe they're cheating, or you want to believe something or another. But I think that I believe that the poll is roughly accurate. Sorry to say. Sad, isn't it? You imagine that seven out of ten people in this country think there will be a big difference in crime if they ban assault weapons. Let that sink in. On the first time caller line, you're on the air.
+I agree. All right, sir. I appreciate the call. Thank you. Yeah, the polls. I don't know what to say about that. The polls. they seem cockeyed, but there really is a scientific basis to the way they do it. You don't want to believe that, or you want to believe they're cheating, or you want to believe something or another. But I think that I believe that the poll is roughly accurate. Sorry to say. Sad, isn't it? You imagine that seven out of ten people in this country think there will be a big difference in crime if they ban assault weapons. Let that sink in. On the first time caller line, you're on the air.
 
 [02:11:01] Caller 29:  
 Hi, I just called from Columbia. This that would have been my first time for calling, but I just had to jump into that debate. I'm listening on KFRU.

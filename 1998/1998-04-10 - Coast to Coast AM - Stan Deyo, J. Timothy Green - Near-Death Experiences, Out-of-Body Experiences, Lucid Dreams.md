@@ -2123,7 +2123,7 @@ But what what you also said is that more times than not, or as many times as it 
 Yeah.
 
 [03:06:03] Art Bell:  
-Because because events or people intervene and change what was to be.
+Because events or people intervene and change what was to be.
 
 [03:06:10] Caller 13 (Joe):  
 Yeah, I understand what you're saying, but also, I kind of experiment with my conscious and my dream, and I figure once you understand the mechanics of nature, best way I can describe it, you're able to see and do things well, pretty much in your dream, and you actually can do things you never thought you'd be able to do.

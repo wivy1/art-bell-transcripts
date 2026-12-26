@@ -14,7 +14,7 @@ Nice to be with you again, Art.
 Great to have you. We're going to have to treat this, though. I know the claw has been under investigation for a long time. Really, this is going to be more the story of how things are are investigated the real way. When when something anomalous shows up, it doesn't happen frequently enough. You know, they go in drawers and closets, and they're forgotten, and they're never investigated properly. So let's tell the story of the claw.
 
 [00:04:24] Roger Leir:  
-Well, Art, this is a a non implant case that we've been investigating for some years now, and as far as abduction cases go, it probably has more physical evidence than any case in the books that are on record, and that's why I got interested in it. And I don't mind to say the name because people will recognize it if they've been following so long. So this we're talking about the Gary Lowrey case.
+Well, Art, this is a non implant case that we've been investigating for some years now, and as far as abduction cases go, it probably has more physical evidence than any case in the books that are on record, and that's why I got interested in it. And I don't mind to say the name because people will recognize it if they've been following so long. So this we're talking about the Gary Lowrey case.
 
 [00:04:55] Art Bell:  
 The Gary, well, okay, give us a brief overview of that case. What happened?
@@ -98,7 +98,7 @@ So. specimens were very carefully taken in the manner which they should be taken
 That's right. Yeah, that's right.
 
 [00:11:41] Roger Leir:  
-And he started doing the the DNA studies, and he was funding it himself at the beginning. As we got onto it, the reports that we started getting back were absolutely earth shocking.
+And he started doing the DNA studies, and he was funding it himself at the beginning. As we got onto it, the reports that we started getting back were absolutely earth shocking.
 
 [00:11:57] Art Bell:  
 In what sense?
@@ -461,7 +461,7 @@ Yes, I know. But your scientific curiosity, in the case of an implant you knew y
 Oh, that's good. That's a good question because boy, that sticks it right home. Again, scientific curiosity could go two ways, but I think I would leave it in, and if I could get the test done that I thought should be run on it, I would leave it in there for as long as I possibly could to get the most amount of knowledge out of it before it was ever removed.
 
 [00:38:34] Art Bell:  
-Yes, well, you know, the the one that stood the hair on the back of my neck straight up was when Whitley and the surgeon who did the work on Whitley were on the program, and the surgeon said straight to me, Art, I got in there, I got near it with a scalpel, and I watched it move within his ear. The implant moved by itself to a place where I couldn't get it without doing damage.
+Yes, well, you know, the one that stood the hair on the back of my neck straight up was when Whitley and the surgeon who did the work on Whitley were on the program, and the surgeon said straight to me, Art, I got in there, I got near it with a scalpel, and I watched it move within his ear. The implant moved by itself to a place where I couldn't get it without doing damage.
 
 [00:39:01] Roger Leir:  
 Well, Art, the last case I did was a case of a lady who had an object in the arm that, when you touched it, it moved out of the way. And we went to remove it. Yeah. The surgeon that did it had to put a finger on either side to keep it in the surgical wound area.
@@ -1349,7 +1349,7 @@ No, no, no, no, no, no, no. No, a Type One trajectory would get there in six to 
 Six to seven. Yeah, that's pretty good.
 
 [01:16:14] Richard C. Hoagland:  
-And you wouldn't leave until you had your basing already there. The the beauty of Zubrin's idea, which is a refinement of von Braun's idea and a bunch of other ideas, is that you send your supplies and your habitats and your fuel mechanism to come home ahead of you.
+And you wouldn't leave until you had your basing already there. The beauty of Zubrin's idea, which is a refinement of von Braun's idea and a bunch of other ideas, is that you send your supplies and your habitats and your fuel mechanism to come home ahead of you.
 
 [01:16:30] Art Bell:  
 How many billions of dollars to do it, realistically?
@@ -1961,7 +1961,7 @@ So all this is to say, there's lots of ways to look at this.
 There are, but Mike, honest to God.
 
 [01:55:49] Michael Heiser:  
-We don't care. We don't care about about the people who will not go beyond the English Bible, who will not think outside.
+We don't care. We don't care about the people who will not go beyond the English Bible, who will not think outside.
 
 [01:55:55] Art Bell:  
 You have to take them into consideration. They might even be close to the majority in this country. You guys, if you could only be in my seat when we do some of the programs we do and get some of the emails that I get, you'd have a better understanding. Why?

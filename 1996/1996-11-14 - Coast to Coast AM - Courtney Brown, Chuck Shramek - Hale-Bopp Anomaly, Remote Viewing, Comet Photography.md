@@ -101,7 +101,7 @@ Well, there was more than one set of protocols. There was a couple. Actually, th
 I ask? Yes, indeed. May I ask this? With the change in protocols, have you been able to document increased accuracy?
 
 [00:24:19] Courtney Brown:  
-Yeah, we've been able to. Well, what we've noticed is that the teaching is easier, and it's easier to get. It's easier to get average people up to a higher level of accuracy quicker. So we've documented that, and I should say that no one really has to believe anything I say about this. We're putting everything up on the web page; you can see for yourself. The internet is becoming the mode of communication of detailed information, and in our website we have free of charge for anyone to see. We have all this information that we're doing. I should also say that we're in the final stages of working through our nonprofit status for the Farsight Institute. And as you know, a nonprofit organization is not owned by anyone. I have never taken a salary from the Farsight Institute. All the money goes back into into the institute. And when our final nonprofit status is completed, it'll be a nonprofit educational institute like any other educational institute. No
+Yeah, we've been able to. Well, what we've noticed is that the teaching is easier, and it's easier to get. It's easier to get average people up to a higher level of accuracy quicker. So we've documented that, and I should say that no one really has to believe anything I say about this. We're putting everything up on the web page; you can see for yourself. The internet is becoming the mode of communication of detailed information, and in our website we have free of charge for anyone to see. We have all this information that we're doing. I should also say that we're in the final stages of working through our nonprofit status for the Farsight Institute. And as you know, a nonprofit organization is not owned by anyone. I have never taken a salary from the Farsight Institute. All the money goes back into the institute. And when our final nonprofit status is completed, it'll be a nonprofit educational institute like any other educational institute. No
 
 [00:25:24] Art Bell:  
 Kidding.
@@ -314,7 +314,7 @@ Have been since I was eight years old. Art, I'm 46 now.
 All right. So not so amateur.
 
 [00:42:28] Chuck Shramek:  
-Well, amateur. I'm an avid put it this way, an avid astronomer, and and since Hale-Bopp was first discovered, it's just it's a mind blower to find a comet 20 months out. Art.
+Well, amateur. I'm an avid put it this way, an avid astronomer, and since Hale-Bopp was first discovered, it's just it's a mind blower to find a comet 20 months out. Art.
 
 [00:42:41] Art Bell:  
 You bet.
@@ -326,7 +326,7 @@ Remember Kohoutek?
 Ah, y'all, of course.
 
 [00:42:44] Chuck Shramek:  
-They made made a big thing of that because that was found 7 months out. Most comets are found three or four. Kohoutek was seven. Hale-Bopp was 20 months out there, and and I knew from the start something from the start just kind of drew me to this comet to find out all I could and image it. I've been out there every clear night that I can for a couple of months now, taking pictures of it.
+They made made a big thing of that because that was found 7 months out. Most comets are found three or four. Kohoutek was seven. Hale-Bopp was 20 months out there, and I knew from the start something from the start just kind of drew me to this comet to find out all I could and image it. I've been out there every clear night that I can for a couple of months now, taking pictures of it.
 
 [00:43:08] Art Bell:  
 All right. Well, my guest, Professor Courtney Brown, is going to have a lot to say about Hale-Bopp, and this is sort of a setup for that. You have just taken a photograph. When did you take it tonight?
@@ -695,7 +695,7 @@ Some organization, and he puts down the government. He's suspecting his governme
 Oh yeah. Well.
 
 [01:12:11] Courtney Brown:  
-Now listen. The object is known by the government due to satellite satellite and reconnaissance photos. They don't know what it is for. I'm assuming he's talking now about the the Hubble telescope, which we've not been getting clear pictures of since May. But believe me, they've got good photos. But then he then he's finally getting really close, and he says the target object is a big, and he underlined big and in capital letters. Object. It is subspace and physical. All beings are involved. Gosh. Then he says, humans assisted in the technology in the days of Atlantis. Oh my lord, we're probably talking. We may be talking Zecharia Sitchin's 12th planet. I mean, something's. It's a very huge object. Anyway,
+Now listen. The object is known by the government due to satellite satellite and reconnaissance photos. They don't know what it is for. I'm assuming he's talking now about the Hubble telescope, which we've not been getting clear pictures of since May. But believe me, they've got good photos. But then he then he's finally getting really close, and he says the target object is a big, and he underlined big and in capital letters. Object. It is subspace and physical. All beings are involved. Gosh. Then he says, humans assisted in the technology in the days of Atlantis. Oh my lord, we're probably talking. We may be talking Zecharia Sitchin's 12th planet. I mean, something's. It's a very huge object. Anyway,
 
 [01:13:00] Art Bell:  
 Well, whatever this is, yes, it's big.
@@ -719,7 +719,7 @@ Yeah,
 You're quite right. The object is evenly nearly as I can tell. It appears to have some sort of ring about it. It's hard to say if that might be flare or a ring, but it looks like it could be a ring, and it is big. How could something like this astronomically, Doctor, just suddenly appear? How could that be?
 
 [01:15:21] Courtney Brown:  
-Well, obviously we're dealing with levels of technology that are not simply physical. In order to move something physical like that, you're talking energies that we don't understand at the current time. Also, and in addition, the remote viewing session is clearly saying that we're dealing with strong subspace as well as physical presence. So we're talking about a level of technology. This this thing, this thing has a purpose. This thing has has no one built that thing for a small purpose. That thing was tremendous amount of investment was put into into that thing, and we should be honored in a sense that they think highly enough of us humans to actually send an extraordinarily valuable device in our direction to help us out. Believe me, nothing in the remote viewing sessions that we have, any of them, none of them suggest anything like an invasion or anything like hostility.
+Well, obviously we're dealing with levels of technology that are not simply physical. In order to move something physical like that, you're talking energies that we don't understand at the current time. Also, and in addition, the remote viewing session is clearly saying that we're dealing with strong subspace as well as physical presence. So we're talking about a level of technology. This this thing, this thing has a purpose. This thing has has no one built that thing for a small purpose. That thing was tremendous amount of investment was put into that thing, and we should be honored in a sense that they think highly enough of us humans to actually send an extraordinarily valuable device in our direction to help us out. Believe me, nothing in the remote viewing sessions that we have, any of them, none of them suggest anything like an invasion or anything like hostility.
 
 [01:16:14] Art Bell:  
 Understand.
@@ -1214,7 +1214,7 @@ Yeah. Now these remote viewers never talk to each other. They never have any ide
 I've got you.
 
 [02:12:34] Courtney Brown:  
-They communicate with their monitors. In fact, over over speaker phones, so that the monitor is listening to the session, but the remote viewer can't even look at the eyes of the monitor. So nothing is given away, and we are absolutely rigid with all of our controls. No hints at all. They're using just the mechanical procedures, the scientific remote viewing, to get this information.
+They communicate with their monitors. In fact, over speaker phones, so that the monitor is listening to the session, but the remote viewer can't even look at the eyes of the monitor. So nothing is given away, and we are absolutely rigid with all of our controls. No hints at all. They're using just the mechanical procedures, the scientific remote viewing, to get this information.
 
 [02:12:54] Art Bell:  
 All right.

@@ -140,7 +140,7 @@ Hold that story,
 Richard. Hold the story. We're at the bottom of the hour. We've got a break right here, and we'll be right back. My guests are Richard C. Hoagland and Ken Johnston, and they'll be back in a moment. And we'll learn what really happened at the Cape when Richard talked about the First Amendment. Said I'm not taking this down. That should be interesting. Coming up next, we'll be right back.
 
 [00:18:43] Richard C. Hoagland:  
-Well, what was really interesting is this person was obviously not from NASA, from the Cape Canaveral area. She was from out of town, and she was working. I learned later. I didn't know this at the time because I didn't really know her from Eve. But but she was definitely of a different mindset than the other NASA people that we had dealt with. Who I want to say and I want to stress had bent over backward to be terribly, terribly helpful to the rally of a demonstration the previous day. This person had an imperious air, which I realized later was part of where she was from, which was Southern California, from JPL, the Jet Propulsion Laboratory, which is the source of a lot of the problems on the Viking data for many, many, many years, and on the lunar data as well.
+Well, what was really interesting is this person was obviously not from NASA, from the Cape Canaveral area. She was from out of town, and she was working. I learned later. I didn't know this at the time because I didn't really know her from Eve. But she was definitely of a different mindset than the other NASA people that we had dealt with. Who I want to say and I want to stress had bent over backward to be terribly, terribly helpful to the rally of a demonstration the previous day. This person had an imperious air, which I realized later was part of where she was from, which was Southern California, from JPL, the Jet Propulsion Laboratory, which is the source of a lot of the problems on the Viking data for many, many, many years, and on the lunar data as well.
 
 [00:19:32] Art Bell:  
 And so the audience understands what you were protesting, Richard. You wanted to be damn sure that the data that comes from this new probe is honest data, not substituted data.
@@ -298,7 +298,7 @@ Well, actually, we went down there, not really having any idea what we were goin
 What was the launch like, Dana?
 
 [00:33:19] Dana:  
-It it was incredible. I at first when we got there, you know, the press was all setting up, and it seemed like everyone was pretty much just there doing their job. They weren't even really realizing, you know, the magnitude of it and that they were going back to Mars and what you know they could find will find and and even you know just the information that was there. They were just kind of standing around, and I think the more that, as they were waiting for launch to happen, looking at the poster, was giving them something to actually think about. That this is something that's up there, or at least the possibility they're now starting to entertain. And by the time the launch was over, they were just lining up to talk to Richard. And and I actually saw people seem to change. Like they saw it leave the ground, and then they connected it with the possibilities.
+It it was incredible. I at first when we got there, you know, the press was all setting up, and it seemed like everyone was pretty much just there doing their job. They weren't even really realizing, you know, the magnitude of it and that they were going back to Mars and what you know they could find will find and and even you know just the information that was there. They were just kind of standing around, and I think the more that, as they were waiting for launch to happen, looking at the poster, was giving them something to actually think about. That this is something that's up there, or at least the possibility they're now starting to entertain. And by the time the launch was over, they were just lining up to talk to Richard. And I actually saw people seem to change. Like they saw it leave the ground, and then they connected it with the possibilities.
 
 [00:34:23] Art Bell:  
 You bet.
@@ -832,7 +832,7 @@ Hi, I'm in Amboy, Illinois.
 Yes, sir.
 
 [01:37:45] Caller 1:  
-Yes, I'd like to say to Richard, first of all, I'm a part of the Christian Coalition. I get the literature. We are not against any exploration or any new discovery whatsoever. As a Christian, I myself believe that I'm not the only one in the universe. There could be civilizations all over. Show us the proof. Don't sit here and use the argument that there's a conspiracy going on to try to thwart new discovery and that it's the Christians. You got Jesse Jackson out there who who is trying to defund NASA because we've spent billions going after after something that we don't have yet. We don't have a return. I know. Hang on a second. Hang on. I never said the Christian Coalition. You mentioned the Christian Coalition. You said that there's groups out there that don't want to know what's going on. Let us be clear that a columnist in Los Angeles.
+Yes, I'd like to say to Richard, first of all, I'm a part of the Christian Coalition. I get the literature. We are not against any exploration or any new discovery whatsoever. As a Christian, I myself believe that I'm not the only one in the universe. There could be civilizations all over. Show us the proof. Don't sit here and use the argument that there's a conspiracy going on to try to thwart new discovery and that it's the Christians. You got Jesse Jackson out there who who is trying to defund NASA because we've spent billions going after something that we don't have yet. We don't have a return. I know. Hang on a second. Hang on. I never said the Christian Coalition. You mentioned the Christian Coalition. You said that there's groups out there that don't want to know what's going on. Let us be clear that a columnist in Los Angeles.
 
 [01:38:40] Unknown Speaker 4:  
 That's right. That's right.
@@ -1409,7 +1409,7 @@ We've done it again.
 Oh my God! That means I can't answer Sandy Mendoza in Washington about Arthur Clarke. Remember the question about Arthur Clarke?
 
 [02:10:15] Art Bell:  
-I absolutely do. And if if you can do it quickly, do it. Is Arthur C. Clarke a Mason?
+I absolutely do. And if you can do it quickly, do it. Is Arthur C. Clarke a Mason?
 
 [02:10:22] Richard C. Hoagland:  
 I don't know, but I'm going to find out. And the next time we do the show, I may have the answer.

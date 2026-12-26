@@ -2420,7 +2420,7 @@ Yes. The light was too bright. We had a candle, you know, prerequisite for the O
 Yes.
 
 [02:07:27] Caller 27 (Heather):  
-We had a candle, and the light seemed so bright, even to me, myself, and the spirit was complaining about it being so bright, asking her to blow it out. And then she did, and as as that happened, I look over to the side of the room and I see my father standing there, who died when I was 2 years old. So I go over to give my father a hug because you know I've never even actually known him.
+We had a candle, and the light seemed so bright, even to me, myself, and the spirit was complaining about it being so bright, asking her to blow it out. And then she did, and as that happened, I look over to the side of the room and I see my father standing there, who died when I was 2 years old. So I go over to give my father a hug because you know I've never even actually known him.
 
 [02:07:53] Art Bell:  
 Yes.

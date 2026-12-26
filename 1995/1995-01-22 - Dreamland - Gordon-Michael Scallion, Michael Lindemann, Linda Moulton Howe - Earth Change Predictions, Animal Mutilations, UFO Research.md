@@ -57,9 +57,9 @@ Oh my!
 [00:04:33] Gordon-Michael Scallion:  
 And the client thought I was having a stroke. I didn't know what I was having, and so I was then taken to a hospital. I wasn't in pain. It was more of a fear and just being very, very frightened, not knowing what was wrong. And while I was in the hospital, they were going to keep me overnight for observations and do tests in the morning.
 
-And so that night, I was watching television and just writing some notes, just trying to pass the time and not think about it. And, and the room filled up with all forms of light, colors, and rainbows, at which time, of course, I thought that indeed there was really something terribly wrong with me, and I reached for the nurse-call button and went to grab it and pulled, and the call button ended up swinging on the end of the bed, and I couldn't reach it. And I had IVs in both of my arms, and the bottle started swinging back and forth. And so I looked up and was trying to figure out how I can disconnect these bottles and, and go out into the hallway.
+And so that night, I was watching television and just writing some notes, just trying to pass the time and not think about it. And the room filled up with all forms of light, colors, and rainbows, at which time, of course, I thought that indeed there was really something terribly wrong with me, and I reached for the nurse-call button and went to grab it and pulled, and the call button ended up swinging on the end of the bed, and I couldn't reach it. And I had IVs in both of my arms, and the bottle started swinging back and forth. And so I looked up and was trying to figure out how I can disconnect these bottles and, and go out into the hallway.
 
-And then something just came over me, and I calmed down for some strange reason. And, and a person appeared, or at least the form of a person, and proceeded to tell me to write down some things. And I don't know if at that time if I was totally terrified or whether I remember at that time I was thinking that maybe it was something in the IVs that I was reacting to, some kind of a hallucinatory experience.
+And then something just came over me, and I calmed down for some strange reason. And a person appeared, or at least the form of a person, and proceeded to tell me to write down some things. And I don't know if at that time if I was totally terrified or whether I remember at that time I was thinking that maybe it was something in the IVs that I was reacting to, some kind of a hallucinatory experience.
 
 [00:06:17] Art Bell:  
 Of course.
@@ -132,7 +132,7 @@ And so every time I would do that, I would end up with these severe headaches th
 And so over the period of the next month, I was seeing all kinds of things that I now know are auras. I would see them on everything, and, and then I started noticing a pattern that certain colors seem to indicate certain things.
 
 [00:11:12] Art Bell:  
-Gordon, you may be more of a student than, than I am, but I seem to recall that Nostradamus and others also suffered severe headaches.
+Gordon, you may be more of a student than I am, but I seem to recall that Nostradamus and others also suffered severe headaches.
 
 [00:11:22] Gordon-Michael Scallion:  
 I think my experience now, after being in this field for 15 years and meeting some very gifted intuitives and healers out there, is that that's a common trait that seems to go through it. Especially if you push hard trying to develop the ability, whatever level you're doing it. You know, when the body is not quite ready for it, you push too fast. These headaches, and I have observed that literally with hundreds of clients of mine and numerous very gifted people, as I said.
@@ -292,7 +292,7 @@ They they come one of three ways. One is that it'll occur in a dream state, whic
 
 The other way is I see it as I see it consciously. It'll just snap into my mind wherever I happen to be, and it's kind of like watching three television screens. There's usually three three visions showing some aspects of the same scene.
 
-So, for example, I might be watching a scene that's on a beach, and the second scene might be more colorful, and I might see waves coming in, and and then in the third scene I might see waves and wind and everything. You know.
+So, for example, I might be watching a scene that's on a beach, and the second scene might be more colorful, and I might see waves coming in, and then in the third scene I might see waves and wind and everything. You know.
 
 So, what I've learned is that these three visions are are three aspects of the same prediction, and the one that's the most colorful out of the three is usually the one that I pay attention to. I think what it's shown me is that that not everything is a reality that will necessarily happen - is the potential of a reality happening.
 
@@ -382,7 +382,7 @@ For example?
 [00:35:41] Gordon-Michael Scallion:  
 I've been predicting for two years that we're going to have a birth of a new volcano in California, Mammoth Lakes. There's indications now that something is going on there. There's enough geologists working in that area right now trying to figure out what's causing all the trees to die and things that are going on. If that should become a reality, that's a signal, and and we would, you know, if all of a sudden we start seeing on the news that this volcano is beginning to break the ground, starting to come out with some venting and some steaming, then then within probably within weeks we would see the quake.
 
-Another warning sign I've been given kind of a sequence scenario. The scenario was that a quake would hit in Japan first. This would be within within a period of about two weeks. We would see four quakes in the world in specific places with magnitudes that would be greater than seven. The sequence was that it would happen first in Japan. The next sequence would be is that we would see something that would occur in the Indian Ocean, someplace. The third sequence would be is it would go back to Japan, and then the fourth sequence is is that it would hit the west coast of the United States, and specifically here, I've targeted Palm Springs, but I really see this almost as a fracture in the ground. So I see it much larger than that.
+Another warning sign I've been given kind of a sequence scenario. The scenario was that a quake would hit in Japan first. This would be within a period of about two weeks. We would see four quakes in the world in specific places with magnitudes that would be greater than seven. The sequence was that it would happen first in Japan. The next sequence would be is that we would see something that would occur in the Indian Ocean, someplace. The third sequence would be is it would go back to Japan, and then the fourth sequence is is that it would hit the west coast of the United States, and specifically here, I've targeted Palm Springs, but I really see this almost as a fracture in the ground. So I see it much larger than that.
 
 So if this sequence starts now, this sequence may have begun, but my sense is is that at least I'm hopeful that this quake will come later in the year rather than earlier, because I haven't had any visions since the Japan quake, other than more quakes in Japan. So those are two scenarios to watch for that would be early warning signs. Yes, if the sequence starts of the fourth, these things will all occur within a matter of two to three weeks.
 
@@ -525,7 +525,7 @@ Yes,
 That's what this is, Gordon?
 
 [00:51:34] Gordon-Michael Scallion:  
-No, it begins at Armageddon. You know, it's from the biblical text and from the from from both testaments, but most of the biblical work or the Koran for that matter or any text is is open to interpretation. We really scholars really aren't sure that it was written in such a way as to force you to really think about what's being said. And I can only share what what my understanding is is based on my visions, because many times I see visions of the past. I don't see it just of the future. I see it of the past, and sometimes these visions can last for an hour. It's like me attending a lecture, and so I've learned an awful lot about about ancient cultures.
+No, it begins at Armageddon. You know, it's from the biblical text and from the from from both testaments, but most of the biblical work or the Koran for that matter or any text is is open to interpretation. We really scholars really aren't sure that it was written in such a way as to force you to really think about what's being said. And I can only share what what my understanding is is based on my visions, because many times I see visions of the past. I don't see it just of the future. I see it of the past, and sometimes these visions can last for an hour. It's like me attending a lecture, and so I've learned an awful lot about ancient cultures.
 
 I just got back from Egypt, where I learned all about the Great Pyramid of the Sphinx, what's going on, and why that's probably the most important thing in 1995 that's about to happen.
 
@@ -559,7 +559,7 @@ The one that I've been predicting for two years to watch for to signal this begi
 What, what advice would you have for people? And there are massive numbers of people affected by your immediate predictions. Really, all of us, but in the most affected areas, Gordon. What advice would you give them? They're listening.
 
 [00:56:16] Gordon-Michael Scallion:  
-The some of the things that that I'm saying are, you know, people will hear this one of two ways. They'll either hear it and immediately go into a denial, and and other people will hear it and panic, and then another group will hear it and want to know what we can do. Should I pull up my stakes and move? Should I do this and that?
+The some of the things that that I'm saying are, you know, people will hear this one of two ways. They'll either hear it and immediately go into a denial, and other people will hear it and panic, and then another group will hear it and want to know what we can do. Should I pull up my stakes and move? Should I do this and that?
 
 [00:56:38] Art Bell:  
 I guess I'm asking, representing that group, and asking.
@@ -584,7 +584,7 @@ Cities themselves are going to be the most difficult place to be. Rural areas ar
 [00:58:54] Gordon-Michael Scallion:  
 If you look at Manhattan themselves, And Manhattan is is going to be devastated before the end of this decade. Everything comes over a bridge or an aqueduct.
 
-You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and and they had drills and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who who were saved, were saved from an intuitive flash, you know, to maybe be away that day or to pay attention to your dreams that that are constantly giving us guidance.
+You lose water, and all we have to do is just look at what's going on in Kobe. I mean, here was an earthquake preparedness country, and they had drills and they really worked at this, and yet all of that, I'm convinced that the people, many of the people who who were saved, were saved from an intuitive flash, you know, to maybe be away that day or to pay attention to your dreams that that are constantly giving us guidance.
 
 [00:59:29] Art Bell:  
 So much of it came to naught. The earthquake buildings that wouldn't fall down, the highways and railway trestles that wouldn't fall down. Gordon, they all fell down.

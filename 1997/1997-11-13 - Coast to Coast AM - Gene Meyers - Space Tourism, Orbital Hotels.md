@@ -956,7 +956,7 @@ And it's private money. It's you know I think the taxpayers should support NASA 
 Just like 2001, you'd be able to sit in a little booth and talk home, wouldn't you?
 
 [01:51:20] Gene Meyers:  
-Yeah, sure. So the first habitable tank could go up in about 18 months, and as, as the assembly sequence went ahead, what you would have to have is two or three of these individual tanks that would act as construction shacks for the guys that were building the ring. Sure. So the first tank that went up would be sort of a test article that would you'd be able to test the you know the solar controls, some of these connections that we were talking about. What would be the best interior to put on the walls? You know, they've looked at three or four different types of padding that would go on the walls. One of them is a kind of a self-sealing material that, in case there's a puncture, this stuff would sort of ooze out the hole the way it does in a self-sealing tire.
+Yeah, sure. So the first habitable tank could go up in about 18 months, and as the assembly sequence went ahead, what you would have to have is two or three of these individual tanks that would act as construction shacks for the guys that were building the ring. Sure. So the first tank that went up would be sort of a test article that would you'd be able to test the you know the solar controls, some of these connections that we were talking about. What would be the best interior to put on the walls? You know, they've looked at three or four different types of padding that would go on the walls. One of them is a kind of a self-sealing material that, in case there's a puncture, this stuff would sort of ooze out the hole the way it does in a self-sealing tire.
 
 [01:52:06] Art Bell:  
 Sure.

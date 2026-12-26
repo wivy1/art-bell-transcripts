@@ -1315,7 +1315,7 @@ You had a guest, and it was months ago. I don't know how long ago, and he remote
 Well, I had Ed Dames who remote viewed Lucifer.
 
 [02:18:56] Caller 19 (Christopher):  
-Okay, this person basically went through the day to day day the day to day operations of this person who was the Antichrist, and it was pretty mundane things, actually. And and he actually knew that I wouldn't remember his name. He was. He thought that I thought he would be Ed Dames.
+Okay, this person basically went through the day to day day the day to day operations of this person who was the Antichrist, and it was pretty mundane things, actually. And he actually knew that I wouldn't remember his name. He was. He thought that I thought he would be Ed Dames.
 
 [02:19:22] Art Bell:  
 Was it Ed Dames?

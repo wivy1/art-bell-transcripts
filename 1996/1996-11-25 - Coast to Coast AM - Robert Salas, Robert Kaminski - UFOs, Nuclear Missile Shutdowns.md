@@ -62,7 +62,7 @@ Well, Malmstrom has strategic missiles. They they're responsible. Well, they did
 Okay, well, forget what's there now. Let's talk about what was there then.
 
 [00:02:47] Robert Salas:  
-Right. Basically, the Minuteman missile system, and and that was the primary mission of Malmstrom Air Force Base to maintain and monitor those weapon systems.
+Right. Basically, the Minuteman missile system, and that was the primary mission of Malmstrom Air Force Base to maintain and monitor those weapon systems.
 
 [00:03:06] Art Bell:  
 All right. What can you tell us about the Minuteman? I know of the Minuteman, but I don't know the details. What is the Minuteman capable of doing?
@@ -508,7 +508,7 @@ Right. Right.
 Now a lot of years have gone by, but you've got to wonder if that sort of thing is still going on today.
 
 [00:30:35] Robert Salas:  
-Right. Well, the point is, if the point is, the public needs to be involved in the debate as to what we ought to do about this. In other words, if we have been visited by these objects from not from this planet, the public ought to be able to enter into the debate as to exactly what we ought to do about it. It should not be in the hands of a small group of military intelligentsia or whoever has this information, and and they can do pretty much what they want about it, whatever it is. If if this is a threat to our, you know, to all of us, so we ought to know about it and be able to debate it and talk about
+Right. Well, the point is, if the point is, the public needs to be involved in the debate as to what we ought to do about this. In other words, if we have been visited by these objects from not from this planet, the public ought to be able to enter into the debate as to exactly what we ought to do about it. It should not be in the hands of a small group of military intelligentsia or whoever has this information, and they can do pretty much what they want about it, whatever it is. If if this is a threat to our, you know, to all of us, so we ought to know about it and be able to debate it and talk about
 
 [00:31:30] Art Bell:  
 I could not agree more. I could not agree more. Certainly, we ought to have a public debate. At least we ought to know if they really are visiting us. I would like to know. I'm sure a lot of other people out there would like to know. And if they have the ability to, in effect, shut down our ICBMs to convey a message that you ought not be doing this sort of thing, if that's what the message was, then yes, the public ought to know about it, and they ought to be able to chew it over a little bit and see what they decide. What are you going to do? You've gone. You've done an interview with Linda. Now you've done one with me. How are you going to proceed in trying to get this public?
@@ -592,7 +592,7 @@ Yes.
 What did they find?
 
 [00:36:17] Robert Salas:  
-They found nothing. They could not determine a definitive cause for these shutdowns. I talked to a couple of the Boeing engineers that that did investigate this incident, and and they told me they did all kinds of electrical checks and tests and electromagnetic tests, and they checked out the guns. control computers at the launch control facilities, anything that might have had an impact in shutting these things down, or you know, in terms of connectivity, they checked out and they could not determine a definitive cause. So, as far as they're concerned, and they were the ones that were investigating this thing, they were at least part of the team that was investigating this. They could not determine a cause.
+They found nothing. They could not determine a definitive cause for these shutdowns. I talked to a couple of the Boeing engineers that that did investigate this incident, and they told me they did all kinds of electrical checks and tests and electromagnetic tests, and they checked out the guns. control computers at the launch control facilities, anything that might have had an impact in shutting these things down, or you know, in terms of connectivity, they checked out and they could not determine a definitive cause. So, as far as they're concerned, and they were the ones that were investigating this thing, they were at least part of the team that was investigating this. They could not determine a cause.
 
 [00:37:19] Art Bell:  
 Well, anyway, the bottom line is clearly there was or is a threat to national security from UFOs, and it's time that we got the truth.

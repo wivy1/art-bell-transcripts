@@ -947,7 +947,7 @@ Okay, our program is the is is rather instead of being a database where it store
 Well, all right. Specifically, when you've got your little worm in there doing its thing, I guess "worm" is an unfair term to use, but it seems like it's kind of like a worm, sort of. And for you, it's spiders, and for George, bot. but I want to know what it's really looking for when it goes out there.
 
 [00:50:50] Clif High:  
-Well, it's actually it's very complex, and and I don't really need to get into the details and throw everybody off into the programming. But basically, what happens is we have a series of set URLs to go to,
+Well, it's actually it's very complex, and I don't really need to get into the details and throw everybody off into the programming. But basically, what happens is we have a series of set URLs to go to,
 
 [00:51:05] Art Bell:  
 Yes,
@@ -1289,7 +1289,7 @@ That's where you've got pieces of information.
 That is a very good analogy. Spread spectrum is transmitting, perhaps sequentially, on many, many, many, many frequencies at once. So there's just a sort of a general rise in the noise floor if you can measure anything at all. If you happen to be listening on a scanner or something like that, I mean spread spectrum to the individual frequency is almost transparent. You just don't even know it's there.
 
 [01:19:34] George Ure:  
-Exactly, and and that's really what in a sense what Princeton's doing. They're picking up the change in the noise as as a burst of spread goes by.
+Exactly, and and that's really what in a sense what Princeton's doing. They're picking up the change in the noise as a burst of spread goes by.
 
 [01:19:49] Art Bell:  
 Right.
@@ -1886,7 +1886,7 @@ Which resulted in several thousand radio companies being condensed into relative
 Right.
 
 [01:57:54] George Ure:  
-There was a tremendous contraction. I think it's a reasonable concern to look at the internet the same way. I mean, right now anybody can put a server up, as as both Clif and I have done, and I figure it's probably only a matter of time until government figures out that hey, we really ought to regulate the number of servers because the amount of bandwidth, yada yada.
+There was a tremendous contraction. I think it's a reasonable concern to look at the internet the same way. I mean, right now anybody can put a server up, as both Clif and I have done, and I figure it's probably only a matter of time until government figures out that hey, we really ought to regulate the number of servers because the amount of bandwidth, yada yada.
 
 [01:58:18] Clif High:  
 Well, licensing. But again, we've already seen a huge deterioration in the internet itself, in the sense that when we began the project in the heyday of 1999 with the internet bubble really expanding to its maximum point. Since then, I have have found hundreds, literally hundreds of servers that have been taken offline as companies have gone out of business. And these servers hosted far more than just company information. Frequently, they acted as email servers, routers for news groups, etc.
@@ -1997,7 +1997,7 @@ Yes,
 Which is up on his website, and and one of the things that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say 45 to 60 days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and at some point as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Does it make sense?
 
 [02:11:36] Art Bell:  
-I believe so. And so potentially your method, your method of sending out these bots, would be better at longer range predictions than than what Princeton has demonstrated so far. Would that be fair?
+I believe so. And so potentially your method, your method of sending out these bots, would be better at longer range predictions than what Princeton has demonstrated so far. Would that be fair?
 
 [02:11:54] George Ure:  
 Yeah, that's. I think so, Clif.
@@ -2057,7 +2057,7 @@ Well, yeah, we we
 We saw it as terrorism,
 
 [02:16:02] George Ure:  
-Right? Because we were looking for terrorism, and and when the Northeast power outage occurred, what's the first thing that went through everyone's mind?
+Right? Because we were looking for terrorism, and when the Northeast power outage occurred, what's the first thing that went through everyone's mind?
 
 [02:16:11] Art Bell:  
 Terrorism.

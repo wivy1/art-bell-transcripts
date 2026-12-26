@@ -1871,7 +1871,7 @@ So we drove all about 15 miles away. We're getting some hay, and we're just talk
 So short on time, so you've got to get to it real quick.
 
 [01:43:24] Caller 15:  
-Okay. Anyway, some he would tell me about the demon, and so we're going up the back, back end to unload the hay, and I happen to look in the, the mirror of the truck.
+Okay. Anyway, some he would tell me about the demon, and so we're going up the back, back end to unload the hay, and I happen to look in the mirror of the truck.
 
 [01:43:37] Unknown Speaker 9:  
 Yeah.

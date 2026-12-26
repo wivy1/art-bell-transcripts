@@ -647,7 +647,7 @@ I see.
 And and it had cleared up, and but to my amazement, these three of these small UFOs were playing tag out there over the water. Was just amazing. So I'm hollering for my wife to bring me my glasses so I can see better. And all she's worried about is getting me my pants because I'm standing on the front porch hollering about these UFOs.
 
 [01:23:15] Art Bell:  
-Yes, yes. Well, I'd want my glasses first too, provided I wasn't here in Manila. Now I suppose on an island off Cebu, you can do that, but but it wouldn't be advised here in Manila.
+Yes, yes. Well, I'd want my glasses first too, provided I wasn't here in Manila. Now I suppose on an island off Cebu, you can do that, but it wouldn't be advised here in Manila.
 
 [01:23:28] Caller 8 (Joseph):  
 Right. So we got to watch them for about 20 minutes. The big orange one, though, once we were standing there watching them for about five minutes, the big orange one moved down and kind of hid itself through the trees, hid behind the trees.

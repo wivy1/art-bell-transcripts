@@ -596,7 +596,7 @@ Yeah. To be nothing but legend for the survivors, who would then form no governm
 Something like that, or at least get back to the basics of community living.
 
 [00:55:05] Art Bell:  
-Don't kid yourself. Yeah. Even if all the politicians got dead and buried, sealed in, as as many would wish, politics would rise, raise its ugly head. There would form groups, pretty soon subgroups, and they would. And believe me,
+Don't kid yourself. Yeah. Even if all the politicians got dead and buried, sealed in, as many would wish, politics would rise, raise its ugly head. There would form groups, pretty soon subgroups, and they would. And believe me,
 
 [00:55:18] Caller 10:  
 It would all happen again. Yeah, yeah. I'm afraid you're right about that. As far as the existence of Planet X, I honestly don't know if it's real or not. I'm still Debating the issue, but I have given a lot of thought, and I have been doing a lot of research on it. And one thing that sticks in my head is that I really have a problem with that 2003 date. And one of the reasons that I have that problem is because I keep thinking back to the Mayan calendar. Yes. And I would figure that if it's really going to happen, that would be when it would happen, because I think that the Mayans had a better lock on what's happening cosmically.
@@ -2082,7 +2082,7 @@ You'd shoot them.
 Well, yeah, I mean, you would do that in war.
 
 [02:01:48] Art Bell:  
-Right between the eyes. Well, you would think you'd do that in war. Sometimes I wonder about what we do. I mean, we got a bunch of people trying to kill us right now. They simply want us dead, and they'll do mass death to achieve it. And and so far, I haven't seen us respond in a way I think we ought to. But
+Right between the eyes. Well, you would think you'd do that in war. Sometimes I wonder about what we do. I mean, we got a bunch of people trying to kill us right now. They simply want us dead, and they'll do mass death to achieve it. And so far, I haven't seen us respond in a way I think we ought to. But
 
 [02:02:04] Caller 28 (Natalie):  
 And you know, that's one lesson we haven't learned yet: not to kill other people for just for a grain of sand, or for a mountain, or for a person. I mean. we were given life to live it, and if you take away the living part, then you know you're dead. And basically, the people that are going around killing people are dead already. They're just the Walking Dead, really. They have no soul, I think.
@@ -2648,7 +2648,7 @@ Hello, Art.
 Yes.
 
 [02:28:52] Caller 35:  
-Do you think that planets and heavenly bodies might move in the universe like birds in the sky? The birds are filled with peace and they don't bump into each other. But but if the planets are drawn to another planet or heavenly bodies are drawn to another planet like a magnet to planets or heavenly bodies that have a negative electrical charge, because, for example, of the human beings on this planet that are filled with negativity, draw like a magnet.
+Do you think that planets and heavenly bodies might move in the universe like birds in the sky? The birds are filled with peace and they don't bump into each other. But if the planets are drawn to another planet or heavenly bodies are drawn to another planet like a magnet to planets or heavenly bodies that have a negative electrical charge, because, for example, of the human beings on this planet that are filled with negativity, draw like a magnet.
 
 [02:29:24] Art Bell:  
 Could be, but there's another thing about birds. You know, occasionally when they go over, they poop on you.
@@ -2885,7 +2885,7 @@ Yeah, and the other thing I really liked what you said about the comparison, the
 Yep.
 
 [02:38:27] Caller 38 (Kathy):  
-Yeah, I think we'd see a lot of the same type of thing go on as as he portrayed in that. I mean, it was fiction, but you know, it would probably come down pretty much the same.
+Yeah, I think we'd see a lot of the same type of thing go on as he portrayed in that. I mean, it was fiction, but you know, it would probably come down pretty much the same.
 
 [02:38:36] Art Bell:  
 I agree with you.
@@ -2936,7 +2936,7 @@ However, however, sir. Yeah. However, you got to think about Mars.
 Mm-hmm.
 
 [02:40:13] Art Bell:  
-Yeah, got to think about Mars. Now you could say it's hysteria, but but look at Mars. I mean, one time Mars, you know, had an atmosphere and it had flowing water and it was warm and all that stuff. And now it still has water. We just proved that, but it's all frozen. The atmosphere is nearly non-existent, and the temperatures are not survivable without, you know, extreme shelter. So something really big happened to Mars. Does you know? Got to think about that a little.
+Yeah, got to think about Mars. Now you could say it's hysteria, but look at Mars. I mean, one time Mars, you know, had an atmosphere and it had flowing water and it was warm and all that stuff. And now it still has water. We just proved that, but it's all frozen. The atmosphere is nearly non-existent, and the temperatures are not survivable without, you know, extreme shelter. So something really big happened to Mars. Does you know? Got to think about that a little.
 
 [02:40:46] Caller 39:  
 Well, yeah, but any planet coming through here would be captured by the sun. It would still be part of our solar system.

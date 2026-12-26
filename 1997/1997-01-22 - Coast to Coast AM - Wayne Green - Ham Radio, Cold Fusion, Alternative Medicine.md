@@ -1214,7 +1214,7 @@ So you use your own machine?
 Oh, you bet.
 
 [01:21:11] Art Bell:  
-Do you recommend it on a not just a for a specific ailment you might have, but but as a general thing that you would do to keep your immune system up?
+Do you recommend it on a not just a for a specific ailment you might have, but as a general thing that you would do to keep your immune system up?
 
 [01:21:21] Wayne Green:  
 Absolutely.

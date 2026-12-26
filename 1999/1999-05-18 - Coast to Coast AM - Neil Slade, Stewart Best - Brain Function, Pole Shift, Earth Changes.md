@@ -2389,7 +2389,7 @@ Thank you so very much, Stewart. A couple of things. Number one, I'm deeply grat
 Yes, Project Blue Beam.
 
 [02:32:36] Caller 7 (Sandra):  
-Project Blue Beam. That's exactly right. Prior to that, as as you well know, Christians are expecting the rapture to take place before the actual second coming of the Messiah, would you agree with that?
+Project Blue Beam. That's exactly right. Prior to that, as you well know, Christians are expecting the rapture to take place before the actual second coming of the Messiah, would you agree with that?
 
 [02:32:53] Stewart Best:  
 Well, I would agree that the vast majority of Christians are expecting it, but I do not agree with that.

@@ -1496,7 +1496,7 @@ TV, okay.
 Shut that door. I'm very sorry, Art.
 
 [02:23:37] Art Bell:  
-Okay, you can actually see. It's worth watching before before you really comment. It's worth watching this because you can actually see at the edges of the whirlpool. You can see the way the ocean would normally be moving, and this is completely obscuring that and doing its own thing. Just absolutely impossible.
+Okay, you can actually see. It's worth watching before you really comment. It's worth watching this because you can actually see at the edges of the whirlpool. You can see the way the ocean would normally be moving, and this is completely obscuring that and doing its own thing. Just absolutely impossible.
 
 [02:23:58] Caller 11:  
 That's amazing.

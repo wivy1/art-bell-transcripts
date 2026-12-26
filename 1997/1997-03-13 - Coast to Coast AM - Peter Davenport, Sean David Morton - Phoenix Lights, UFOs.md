@@ -873,7 +873,7 @@ Remember that. All right, Sean, hold on. We're at the bottom of the hour. We're 
 Florida, with what the White House says, right emphasis there, is a minor injury, an ankle injury, they believe, and they're not even sure about that. They say though, the injury is minor. Now, let me give you a small caveat here, and that is that when it comes to the health of presidents, they lie. I'm not saying they're lying, and I'm not saying this is more than a minor injury because I don't know that to be the case at all. Not at all. I just know that they lie. So keep that in the back of your mind as you listen to the reports as they develop over the next several hours. And we'll just kind of keep that in mind. My guest is Sean David Morton. The program is electrifying. There are a lot of specific details and prophecies that are being made. The information has been of a great volume and great interest, and a lot of people want a copy of the program. So please write down the phone number. You can call it 24 hours a day. If it is busy now, you call it later. This applies to any guest I have, or to ordering the newsletter, whatever. It's kind of the utility number. It's 1-800-917-4278. And if you would just please write it down, you will save me great amounts of headache. That's 1-800-917-4278. Back now to Sean David Morton and Sean. We have talked a little bit about Earth changes and there's some whoppers coming. But you don't see the Gordon Michael Scallion cracking up and falling off of California and all the rest of it. What do you see?
 
 [01:47:14] Sean David Morton:  
-Well, no, I don't see that. Absolutely, no way, no how. What I do see is that I see more has to do with the flooding, the changing of seaports, the the one major area that I do see just being pounded over and over and over again, especially later this year, is going to be the Florida area area with some major evacuations in Miami, in Saint Petersburg, all across the lower part of Florida.
+Well, no, I don't see that. Absolutely, no way, no how. What I do see is that I see more has to do with the flooding, the changing of seaports, the one major area that I do see just being pounded over and over and over again, especially later this year, is going to be the Florida area area with some major evacuations in Miami, in Saint Petersburg, all across the lower part of Florida.
 
 [01:47:39] Art Bell:  
 Really.
@@ -885,7 +885,7 @@ Primarily from the winds, from these hurricanes that I see just lining up. You k
 Why is this happening?
 
 [01:47:50] Sean David Morton:  
-I'm the one thing I think has something to do with it. It the the winds are getting very erratic. I think it has a lot to do with the breaking up of the the North and South Poles. This massive influx of fresh water that is changing the salination actually of the ocean is what is actually causing a lot of this the freak wind and the freak damage that's going on.
+I'm the one thing I think has something to do with it. It the the winds are getting very erratic. I think it has a lot to do with the breaking up of the North and South Poles. This massive influx of fresh water that is changing the salination actually of the ocean is what is actually causing a lot of this the freak wind and the freak damage that's going on.
 
 [01:48:13] Art Bell:  
 You know about the Larsen Ice Shelf in Antarctica.
@@ -927,7 +927,7 @@ I certainly hope. I mean, you know,
 In any that's a hedge.
 
 [01:58:47] Sean David Morton:  
-Well, it's you know the the big problem is this is where we get into this gigantic area of choice. I do think that the breaking up the United States into these independent countries, specifically with Texas leading the way, becoming one of the first states that actually secedes from the union and becomes an independent country, being known as the Lone Star Republic, I do believe that that's what's going to occur. That people are going to start taking back their power. You know, I for example, California and Nevada and certain parts of Oregon all sort of coming together as one large state. I see the central part of the United States, the middle area which encompasses the states around Nebraska being called New Jerusalem. I see an area around Utah that's got a very odd name. It's either called Caleb or Colob, and it has something to do with the Mormon religion. The central part of Arizona and New Mexico is once again called Hopi Land. A lot of these areas actually go back and they revert to the original American Indian names that they had. Now, as far as the rest of this, the rest of this year goes, as I said, the biggest thing. Oh, here's one thing we should talk about that we didn't have a chance to. There's a project that about two years ago I was saying that that this year was going to be a year in which you'd actually see some kind of extraterrestrial being actually on the TV on television where people could see it.
+Well, it's you know the big problem is this is where we get into this gigantic area of choice. I do think that the breaking up the United States into these independent countries, specifically with Texas leading the way, becoming one of the first states that actually secedes from the union and becomes an independent country, being known as the Lone Star Republic, I do believe that that's what's going to occur. That people are going to start taking back their power. You know, I for example, California and Nevada and certain parts of Oregon all sort of coming together as one large state. I see the central part of the United States, the middle area which encompasses the states around Nebraska being called New Jerusalem. I see an area around Utah that's got a very odd name. It's either called Caleb or Colob, and it has something to do with the Mormon religion. The central part of Arizona and New Mexico is once again called Hopi Land. A lot of these areas actually go back and they revert to the original American Indian names that they had. Now, as far as the rest of this, the rest of this year goes, as I said, the biggest thing. Oh, here's one thing we should talk about that we didn't have a chance to. There's a project that about two years ago I was saying that that this year was going to be a year in which you'd actually see some kind of extraterrestrial being actually on the TV on television where people could see it.
 
 [02:00:13] Art Bell:  
 Yes.
@@ -1227,7 +1227,7 @@ Hi Jim, how's it going in Chicago?
 Oh, it's pretty good. Good, just getting a little colder again. This is a question, and please don't hang up on me because I can't hear you on the radio anymore. All right. this is about to let's deal a little bit, but there's this thing that I have a problem with when it comes to issues of paranormal prophecy, etc. Okay. And Sean, obviously you're very familiar with the Old Testament and all that. this issue of quote unquote forbidden knowledge and things that were that we could find out about, but we're supposedly meant not supposed to. And I just wondered if you had struggled with this at all, and what your take was on all that.
 
 [02:41:58] Sean David Morton:  
-One of the reasons why in the Old Testament they were called prophets is because the word prophet actually meant teacher or singer of righteousness. The reason for that was because they the prophets used to have a backup band. And in the Middle East, these literally have sort of singers and dancers and people hitting timpani instruments as the laws and the words were actually being spoken. The reason prophets predicted the future the way that they did was because they were trying to teach the laws of creation, very much like I was talking about with the that everything was in multiplicatives of seven. You were supposed to do certain things, and and a prophet actually was predicting the future by telling people that if you don't if you if you do A B and C, then then X Y Z is going to follow. Does that make sense?
+One of the reasons why in the Old Testament they were called prophets is because the word prophet actually meant teacher or singer of righteousness. The reason for that was because they the prophets used to have a backup band. And in the Middle East, these literally have sort of singers and dancers and people hitting timpani instruments as the laws and the words were actually being spoken. The reason prophets predicted the future the way that they did was because they were trying to teach the laws of creation, very much like I was talking about with the that everything was in multiplicatives of seven. You were supposed to do certain things, and a prophet actually was predicting the future by telling people that if you don't if you if you do A B and C, then then X Y Z is going to follow. Does that make sense?
 
 [02:42:45] Art Bell:  
 I, I...
@@ -1359,7 +1359,7 @@ Well, one of the things that Richard Nixon said, I think prophetically, was that
 What happened to the age of Aquarius?
 
 [02:54:06] Sean David Morton:  
-It's coming, but all I can tell you is that there's there are three paths to this, and and there is a polarization that is occurring where there is the gang of people who are headed towards darkness and despair because that's what they've created. Another gang of people that really don't care one way or another, sort of the sheep that kind of sit on the middle of the fence.
+It's coming, but all I can tell you is that there's there are three paths to this, and there is a polarization that is occurring where there is the gang of people who are headed towards darkness and despair because that's what they've created. Another gang of people that really don't care one way or another, sort of the sheep that kind of sit on the middle of the fence.
 
 [02:54:25] Art Bell:  
 It's a big bunch, yeah.
@@ -1506,7 +1506,7 @@ Calling you from beautiful Ventura by the Sea, California. Yes.
 Hey, how's it going up there?
 
 [03:00:02] Caller 10 (Magic Christian):  
-We're neighbors. Hey, Sean. Hey, listen, man. I got a little problem with Omaha being the the ruling center of the world as far as a capital.
+We're neighbors. Hey, Sean. Hey, listen, man. I got a little problem with Omaha being the ruling center of the world as far as a capital.
 
 [03:00:10] Sean David Morton:  
 Why?
@@ -1614,7 +1614,7 @@ If whether or not that that's some sort of significant sign as far as keeping yo
 Yes, of course it is. Right, Sean?
 
 [03:04:02] Sean David Morton:  
-Yes, yes, of course. I mean that that's what it all has to do with is fixing the fixing your family relationships and bringing that closer together because we're just you know we're running out of time before before bigger and grander things begin to happen and you have to have all that stuff clear in your life in order for you to make the jump forward.
+Yes, yes, of course. I mean that that's what it all has to do with is fixing the fixing your family relationships and bringing that closer together because we're just you know we're running out of time before bigger and grander things begin to happen and you have to have all that stuff clear in your life in order for you to make the jump forward.
 
 [03:04:19] Art Bell:  
 An awful lot of what's immediately ahead in late ninety seven, ninety eight, some of this truly horrific stuff you've talked about, unavoidable, can still be avoided. I

@@ -371,7 +371,7 @@ Yeah, I was just trying to find a copy of that of the Las Vegas Sun had a front 
 Okay, is that one of them that had crashed, or was one turned over to us in some way, or-
 
 [00:34:38] John Lear:  
-All I can tell you is it was acquired. Now, whether it crashed and it was good enough working order to fly, or whether it was turned over to us as as one of the ones that Linda Moulton Howe talks about at Hill Air Force Base in Utah, everybody wakes up one morning and there's one just sitting on the ramp. The doors are open. It's just sitting there, and that was one of the cases where we had to quickly cover it up and take it somewhere. But it was just sitting there on the ramp. Now, who gave it to us? I don't know, but it was just there.
+All I can tell you is it was acquired. Now, whether it crashed and it was good enough working order to fly, or whether it was turned over to us as one of the ones that Linda Moulton Howe talks about at Hill Air Force Base in Utah, everybody wakes up one morning and there's one just sitting on the ramp. The doors are open. It's just sitting there, and that was one of the cases where we had to quickly cover it up and take it somewhere. But it was just sitting there on the ramp. Now, who gave it to us? I don't know, but it was just there.
 
 [00:35:11] Art Bell:  
 Ah, boy, it's so hard to fill in the blanks sometimes. Incident in 1964, an agreement in the late '60s, the building of Dulce, recovery near Fort Riley, Kansas. That was a busy year.
@@ -650,7 +650,7 @@ Yeah.
 Then the Eisenhower briefing leaked to Hollywood producer and friend of Bill Moore.
 
 [01:00:18] John Lear:  
-Yeah, that was Jaime Shandera, and one day he received in the mail this film which was undeveloped, which he had developed, and it was it was the Eisenhower briefing as as we've come to know it, and it was supposedly the briefing that Eisenhower got when he became president on the alien situation. It told the members of- told about the Roswell crash. It told what there- It told the original members of MJ-12 and what they plan to do with it. It's a very interesting document.
+Yeah, that was Jaime Shandera, and one day he received in the mail this film which was undeveloped, which he had developed, and it was it was the Eisenhower briefing as we've come to know it, and it was supposedly the briefing that Eisenhower got when he became president on the alien situation. It told the members of- told about the Roswell crash. It told what there- It told the original members of MJ-12 and what they plan to do with it. It's a very interesting document.
 
 Now, people say it ain't true, and I say the information was definitely true. Not necessarily that the document itself was was a legitimate document.
 
@@ -831,7 +831,7 @@ Have you been involved in it at all?
 No,
 
 [01:15:34] Art Bell:  
-Not at all. Not at all. So, through all these years of doing the interviews with you, John, as as you've investigated and I've done radio, I have yet to see you be involved in any profit aspect of this, and you just haven't gone after it. And I'm sure you could have. I mean, your name is everywhere in UFO journals, and you're have been at the very center of it. So you could have capitalized on it at any point.
+Not at all. Not at all. So, through all these years of doing the interviews with you, John, as you've investigated and I've done radio, I have yet to see you be involved in any profit aspect of this, and you just haven't gone after it. And I'm sure you could have. I mean, your name is everywhere in UFO journals, and you're have been at the very center of it. So you could have capitalized on it at any point.
 
 [01:15:59] John Lear:  
 No, I just wanted to find out what the truth is, if that was possible, just for my own interest. You know, I love flying, and that's my business, and I do it. You know, 18 days a month, and I have 10, 12 days off, and I go out and on my days off and take care of my lawn and the rest of the things I have to do. I'm not, you know, totally absorbed as it's very easy to get in this field, and your whole life is consumed with chasing down every little lead. You know, I think I got to pretty much as much as we're ever going to find out, and that was enough for me.
@@ -1013,7 +1013,7 @@ I've heard some of the astronauts come out very vociferously and say, "Listen to
 The astronauts, particularly the ones that went to the moon, the early astronauts, have all had big trouble, John: psychological troubles, a lot of divorces, a lot of drinking, a lot of trouble. Period. And one source of that trouble, one might speculate, is that they have knowledge that they can't talk about. That's eating away at them. Could that be so?
 
 [01:28:23] John Lear:  
-Definitely. And that's one of the ways in which they keep this secret is through a - it's called pain, drugs, hypnosis - where, when they tell you this stuff, they give you a briefing, and, and it involves pain, it involves drugs, involves hypnosis, so that it doesn't bother you that much. But it doesn't always work on everybody, and they know they have this knowledge and it's hard to know something with this, you know, with the ramifications of this kind of thing
+Definitely. And that's one of the ways in which they keep this secret is through a - it's called pain, drugs, hypnosis - where, when they tell you this stuff, they give you a briefing, and it involves pain, it involves drugs, involves hypnosis, so that it doesn't bother you that much. But it doesn't always work on everybody, and they know they have this knowledge and it's hard to know something with this, you know, with the ramifications of this kind of thing
 
 [01:28:56] Art Bell:  
 And not be able to tell
@@ -1274,7 +1274,7 @@ Or what agenda, or whose agenda she was serving by doing that?
 It was just an unfortunate incident.
 
 [01:42:24] Art Bell:  
-You know, I mean, here we've got a Harvard professor, lots of credibility, and, and he gets set up. I mean, that's just almost too much for even me. John, hang tight. We're bottom of the hour. We'll be back to you. John Lear is my guest, pilot, pilot now, captain of an aircraft. We'll be back with more on UFOs.
+You know, I mean, here we've got a Harvard professor, lots of credibility, and he gets set up. I mean, that's just almost too much for even me. John, hang tight. We're bottom of the hour. We'll be back to you. John Lear is my guest, pilot, pilot now, captain of an aircraft. We'll be back with more on UFOs.
 
 [01:43:11] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -1524,7 +1524,7 @@ Settled or fatalistic?
 All right, fatalistic.
 
 [01:54:15] John Lear:  
-Yeah, I never in my wildest dreams when I started getting into this had any remotest hope of finding out as much as I did, and and when I found out as much as I did, it was just-it was, it was very interesting, and it was it was in one way extremely satisfying, but I didn't think that I'd find out much more than I did. So you know, I continued on my life, and like I say, there's a lot of guys that that just keep plugging along.
+Yeah, I never in my wildest dreams when I started getting into this had any remotest hope of finding out as much as I did, and when I found out as much as I did, it was just-it was, it was very interesting, and it was it was in one way extremely satisfying, but I didn't think that I'd find out much more than I did. So you know, I continued on my life, and like I say, there's a lot of guys that that just keep plugging along.
 
 [01:54:44] Art Bell:  
 I know.
@@ -3164,7 +3164,7 @@ Morning.
 [03:06:35] Caller 42:  
 About a couple, two, three months ago, my wife and I were looking at telescope. We had a really good view, and in the outer layer of the moon, there was like a blue half moon, and but but they also looked to be sort of like a craft that was. I never talk. My wife and I don't want to talk to too many people about it, you know, because we don't want to be accused of being nuts and all that kind of stuff.
 
-But is that really possible, or or do you think maybe that was more like a reflection of maybe the sun, or you know, of the picture we've got because it was, you know, more like a saucer. It was like a saucer shape, but it was really like an orange type with a little bit of light, not a whole lot.
+But is that really possible, or do you think maybe that was more like a reflection of maybe the sun, or you know, of the picture we've got because it was, you know, more like a saucer. It was like a saucer shape, but it was really like an orange type with a little bit of light, not a whole lot.
 
 [03:07:21] John Lear:  
 Certainly possible. A very good friend of mine, one morning, was-
@@ -3251,7 +3251,7 @@ I'm Bob from KEX, Portland, Oregon.
 Yes, good, Bob.
 
 [03:12:03] Caller 43 (Bob):  
-I got a couple questions for John. One is: Is he familiar with Bill Meier, Billy Meier, over in Switzerland? Right. Yeah. Sure. Well, he talks in some of his contact papers about the Pleiadians being the oldest group of visitors on the Earth, and they're actually from the same ancestors as we are. The question I have is: They also believe in reincarnation, and they don't really believe in religion as such, but more as as creation. And they believe in the good and man and whatnot. The question I have is, they don't like us dealing with the Grays because they seem to think that they are a negative life force.
+I got a couple questions for John. One is: Is he familiar with Bill Meier, Billy Meier, over in Switzerland? Right. Yeah. Sure. Well, he talks in some of his contact papers about the Pleiadians being the oldest group of visitors on the Earth, and they're actually from the same ancestors as we are. The question I have is: They also believe in reincarnation, and they don't really believe in religion as such, but more as creation. And they believe in the good and man and whatnot. The question I have is, they don't like us dealing with the Grays because they seem to think that they are a negative life force.
 
 [03:12:53] John Lear:  
 Yeah, I heard that.
@@ -3272,7 +3272,7 @@ Weapons. We wanted weapons, and the Grays offered to give us the weapons, and th
 All right, John. I want you to give some advice to the young ufologists out there. A lot of people are absolutely lit a fire by all of this, and they're going to travel down the same road that you traveled down. And you've now reached a point where you've said you're fatalistic about it, and the best thing we can all do is go out and live our lives, lives, and enjoy our lives. What would you say to the young ufologists out there, John?
 
 [03:13:49] John Lear:  
-Of course, they're not going to pay any more attention to that than than I did when people told me that. You know, when I started first started getting it.
+Of course, they're not going to pay any more attention to that than I did when people told me that. You know, when I started first started getting it.
 
 [03:13:56] Art Bell:  
 Well, I know, but we should try. We really should try. I mean, if you were to sit down with somebody who's just starting into all this, what would you say to him?

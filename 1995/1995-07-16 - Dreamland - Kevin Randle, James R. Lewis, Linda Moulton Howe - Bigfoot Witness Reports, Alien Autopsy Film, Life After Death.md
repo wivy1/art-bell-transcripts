@@ -269,7 +269,7 @@ Well, we must have the photographer so that we can establish the provenance of t
 Okay, Kevin, that difficulty for a second aside, then your view of the film.
 
 [00:14:59] Kevin Randle:  
-The film I found intriguing in one respect. The shape of the head, the placement of the ears, the size of the eyes all relate to the eyewitness testimony we picked up from Roswell, but the creature is much too robust from what we've been told. The hands have too many digits on them. Clearly there are six digits on the hands, and, and they're very long, slender digits. And I think the the one advantage I had over a number of other people is we could stop the film go back and look at it again, we could freeze frame it, we could study it at a leisure as opposed to when the people went over to England they just showed them the autopsy, and there it was, and that's the end of it. So I got a chance to look at the film, and I was intrigued by the long fingers.
+The film I found intriguing in one respect. The shape of the head, the placement of the ears, the size of the eyes all relate to the eyewitness testimony we picked up from Roswell, but the creature is much too robust from what we've been told. The hands have too many digits on them. Clearly there are six digits on the hands, and they're very long, slender digits. And I think the one advantage I had over a number of other people is we could stop the film go back and look at it again, we could freeze frame it, we could study it at a leisure as opposed to when the people went over to England they just showed them the autopsy, and there it was, and that's the end of it. So I got a chance to look at the film, and I was intrigued by the long fingers.
 
 Now, I'm not a pathologist, so the autopsy, when they showed the creature laid open on the slab, the internal organs didn't look human. But I saw I saw no intestines. I saw no stomach. But that only means that those organs may have been already removed, so that I didn't see them. And the organs I saw, I don't recognize. It could be gallbladders and spleens and kidneys.
 
@@ -337,7 +337,7 @@ Good to have you. Happy to have you. I think you're over in the Santa Barbara ar
 Yes, correct.
 
 [00:21:36] Art Bell:  
-All right, Dr. Lewis. I don't have a great bio on you, so before before we get started, I've got information about you, but not about how you got from there to here. Can you give us a thumbnail sketch?
+All right, Dr. Lewis. I don't have a great bio on you, so before we get started, I've got information about you, but not about how you got from there to here. Can you give us a thumbnail sketch?
 
 [00:21:50] James R. Lewis:  
 Okay.
@@ -493,7 +493,7 @@ Yeah.
 Now, what's happening there is that is that part of the road toward a reincarnated state? Do you believe, or
 
 [00:30:51] James R. Lewis:  
-Well, no. I mean, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a foretaste of what will happen when you finally actually do die. And and again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a heaven world.
+Well, no. I mean, I think what the near-death experience is, and here again, I'm talking about my own my own beliefs, which I try I try not to talk about. But I believe that that's a foretaste of what will happen when you finally actually do die. And again, even a reincarnationist scheme, when you die in this lifetime, you don't immediately reincarnate into a new body, but you spend a greater or lesser time in a heaven world.
 
 [00:31:26] Art Bell:  
 Okay. Well, from the stories we get, there seems to be consciousness during this whole process.
@@ -855,7 +855,7 @@ New kind of law.
 I do want you to promote your books. Now, you have just written a book on angels, and I here's a kind of a weird thing, doctor, that I'll pass on to you. A lot of people that have been researching UFOs, researching the spirit world, suddenly for some reason have turned angels, and angels are suddenly all the rage. Yeah, all the rage. What's going on with angels?
 
 [01:03:11] James R. Lewis:  
-Well, it depends on the perspective you want to take on that. I mean, I think that most religious people have always believed that there were angels, but they haven't they hadn't really stressed them. I mean, if you look through through the Bible, there are constant references to angels.
+Well, it depends on the perspective you want to take on that. I mean, I think that most religious people have always believed that there were angels, but they haven't they hadn't really stressed them. I mean, if you look through the Bible, there are constant references to angels.
 
 [01:03:31] Art Bell:  
 Oh, yes.

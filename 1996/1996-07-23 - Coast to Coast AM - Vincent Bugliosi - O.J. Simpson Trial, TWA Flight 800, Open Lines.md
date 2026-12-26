@@ -223,7 +223,7 @@ Well, I'm not going to say that because this type of thing happens in court. It 
 You do what you have to do.
 
 [00:30:24] Vincent Bugliosi:  
-Well, some lawyers do, and and these did, and I thought they were unethical. But whether it's grounds for intervention by the bar or not, I don't know.
+Well, some lawyers do, and these did, and I thought they were unethical. But whether it's grounds for intervention by the bar or not, I don't know.
 
 [00:30:34] Art Bell:  
 I thought he was guilty. I still think that he is guilty. I've always thought so. However,

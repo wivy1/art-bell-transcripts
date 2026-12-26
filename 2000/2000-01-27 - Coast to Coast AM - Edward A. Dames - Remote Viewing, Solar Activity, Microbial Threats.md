@@ -426,7 +426,7 @@ Yeah, I have had these my whole life, and I remember having these as a small chi
 What do you think they are?
 
 [00:34:15] Caller 6:  
-You know what? If I had the money, I would really do the hypnosis regression therapy. Yep. I really do. I just read a book about Taylor Caldwell, and she didn't believe in any of it, and she went through regression therapy, and they found all these wonderful, rich lives that she lived, and and they helped explain how she got some of the details for her books.
+You know what? If I had the money, I would really do the hypnosis regression therapy. Yep. I really do. I just read a book about Taylor Caldwell, and she didn't believe in any of it, and she went through regression therapy, and they found all these wonderful, rich lives that she lived, and they helped explain how she got some of the details for her books.
 
 [00:34:37] Art Bell:  
 Some of my lives weren't so rich; they were a bitch, actually. I'm serious. Some of them were very troubled and not fun at all.
@@ -650,7 +650,7 @@ Oh yes, affected. Yes, but knowledge always there's always a responsibility that
 Right?
 
 [00:52:01] Edward A. Dames:  
-Something driving from behind the scenes, and that is why I focused on Satan. And in part it was to kind of pick up the ball that Father Malachi Martin was dropping because he was dying, and so I looked at Satan. Satan was very arrogant, very beautiful angel, as as reported in the scriptures, and the arrogance really was because Satan felt that there was no God, that it was that it was that he could be a God.
+Something driving from behind the scenes, and that is why I focused on Satan. And in part it was to kind of pick up the ball that Father Malachi Martin was dropping because he was dying, and so I looked at Satan. Satan was very arrogant, very beautiful angel, as reported in the scriptures, and the arrogance really was because Satan felt that there was no God, that it was that it was that he could be a God.
 
 [00:52:41] Art Bell:  
 But but if what the Bible said though is is accurate, Satan above all should know there's a God because God tossed him out.
@@ -815,7 +815,7 @@ John, I've got to say you've been rock steady, going back at least 18 months, if
 I took my honeymoon in Indonesia.
 
 [01:10:53] Art Bell:  
-I know, I know. You told us squarely again and again Y2K was not going to be the event, and it was not. We now know, surely we're far enough down line. We know it was not. So you were right. You were right, and you were calling that when everybody else was saying something else. So people better bear that in mind. You you said it again and again and again, but you also said and you also called the worsening storms in weather and biological attendant events with it. When do we get to the stage? I mean, we're right in the middle of the weather change now. When do we get to the stage where the biological aspect of it begins to get to be very serious, as as the weather is now?
+I know, I know. You told us squarely again and again Y2K was not going to be the event, and it was not. We now know, surely we're far enough down line. We know it was not. So you were right. You were right, and you were calling that when everybody else was saying something else. So people better bear that in mind. You you said it again and again and again, but you also said and you also called the worsening storms in weather and biological attendant events with it. When do we get to the stage? I mean, we're right in the middle of the weather change now. When do we get to the stage where the biological aspect of it begins to get to be very serious, as the weather is now?
 
 [01:11:39] Edward A. Dames:  
 That it's already started. That that biological warfare attack has already started. It's there now. It's almost as if I noticed that President Clinton a couple weeks ago has asked for something like 340 million dollars to resurrect this nation's defensive biological warfare.
@@ -1459,7 +1459,7 @@ Okay, well you can go to my website, folks, and take a look for yourself. It's o
 [02:01:09] Edward A. Dames:  
 Well, unfortunately, I have not been out of the military and the military intelligence for that many years, and so I have a connection with some of those some atmospheric testing of some types that's classified. So I can't talk about it for that reason.
 
-But I invite any trained remote viewers, and and we've sold thousands and thousands of tapes, and for two years now, there's a lot of people out there who can do this well. To take a look at this, that the origin, actually the purpose of those chemtrails. Do it the right way, the way you've been taught. Take a photograph of one of the the trails. Don't don't just subject it to a topical search. The chemtrails in general. You need a photograph of one specific pattern, and then look at explore that using technical remote viewing. Look at the purpose. Look at what's there. Those kinds of things. Do it the right way, and you'll have the answer. You have an answer that I.
+But I invite any trained remote viewers, and and we've sold thousands and thousands of tapes, and for two years now, there's a lot of people out there who can do this well. To take a look at this, that the origin, actually the purpose of those chemtrails. Do it the right way, the way you've been taught. Take a photograph of one of the trails. Don't don't just subject it to a topical search. The chemtrails in general. You need a photograph of one specific pattern, and then look at explore that using technical remote viewing. Look at the purpose. Look at what's there. Those kinds of things. Do it the right way, and you'll have the answer. You have an answer that I.
 
 [02:02:14] Art Bell:  
 Bottom line is you are you're not allowed to talk about this. Simple as that.
@@ -1504,7 +1504,7 @@ That's right. The source.
 Yes, I believe in Brad Steiger's book, "Returning from the Light," which is one of his great many books. He talks about this whole section very simply in showing that Sa Dash Tan is really an ancient Chaldean word that came into the Hebrew language around 800 BC, and it actually means the opposers. And when Christ turned to Peter in the garden and said, "Get thee behind me, Satan," that is really an interpolation. He's really saying, "Get thee behind me," a person who opposes or disagrees with me, that word has been misconstrued into the idea that it means a single deity in the last two to three centuries, when it is it absolutely does not mean that.
 
 [02:04:42] Edward A. Dames:  
-Well, let let me elaborate upon this a little bit in terms of information science, and and let's use contemporary examples. And the internet, you can you you can develop a pointer that points to another internet site. Well, this is a good analogy for what happens in language, in terms of how the collective unconscious references data. If a pointer can be directed from a term, right or wrong, Satan, to a to this entity, a pointer can be developed that goes to this new pattern of information, and and that that is more recent than the these older ideas. The language evolves, and so does the pointers. The pointers switch around and start looking in other directions. If I were to remote, here's a good example. The in basic remote viewing training, the city of Athens, we would always get for a city a right angled ideogram in stage one. Stage one is where we draw these little ideographic symbols that we decode. They represent a gestalt of information. But for Athens, you do not get the remote viewer. Does not get a right angle curve at first. They get what it amounts to a hill, because Athens is still referred to in the collective unconscious, the matrix, as the city on a hill, and that hasn't changed. But this pointer to Satan appears to have changed. If what you're saying is correct,
+Well, let let me elaborate upon this a little bit in terms of information science, and let's use contemporary examples. And the internet, you can you you can develop a pointer that points to another internet site. Well, this is a good analogy for what happens in language, in terms of how the collective unconscious references data. If a pointer can be directed from a term, right or wrong, Satan, to a to this entity, a pointer can be developed that goes to this new pattern of information, and and that that is more recent than the these older ideas. The language evolves, and so does the pointers. The pointers switch around and start looking in other directions. If I were to remote, here's a good example. The in basic remote viewing training, the city of Athens, we would always get for a city a right angled ideogram in stage one. Stage one is where we draw these little ideographic symbols that we decode. They represent a gestalt of information. But for Athens, you do not get the remote viewer. Does not get a right angle curve at first. They get what it amounts to a hill, because Athens is still referred to in the collective unconscious, the matrix, as the city on a hill, and that hasn't changed. But this pointer to Satan appears to have changed. If what you're saying is correct,
 
 [02:06:22] Caller 7 (Gordon):  
 I have done a number of years in research into this, and I'll let you gentlemen go. One last thing I wanted to also say, Major Dames, was remember that angels are they have blossomed into this idea of these angelic beings, but angels stems from the Greek angelos, which simply means celestial messenger.
@@ -1895,7 +1895,7 @@ A sphere. A
 Sphere.
 
 [02:32:09] Caller 15 (Zach):  
-Yeah, I went within it. Yes. And I entered into like three different pyramids within within itself, and it kind of spoke to me. And
+Yeah, I went within it. Yes. And I entered into like three different pyramids within itself, and it kind of spoke to me. And
 
 [02:32:20] Art Bell:  
 Okay, well, people have many, many, many different types of out of body experiences, but that's a good question by itself. Ed, these out of body experiences is is this something that you've looked into? Does it have a relationship to the realm in which one remote views?

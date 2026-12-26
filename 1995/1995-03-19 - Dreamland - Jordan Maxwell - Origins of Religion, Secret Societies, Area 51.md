@@ -270,7 +270,7 @@ But it would make sense. I mean, early man, Jordan, would have - I think - worsh
 [00:25:12] Jordan Maxwell:  
 Absolutely, and the sun represented life. It represented warmth and light on the earth and life, L-I-F-E, life on the earth.
 
-But it also is a very important symbol in the occult societies of Freemasonry, for instance, the communist symbols that are used during the Communist Party in Soviet Union, the Soviet national coat of arms used the rising sun. The the Nazi symbol of the swastika was the sun in motion. If you go through a flag book, Flags of the World and heraldry, you will find the sun in its rising is a symbol that is used by almost every culture in the world, and that's why it's a very important symbol. And as you say, it's because the sun was so important to ancient man.
+But it also is a very important symbol in the occult societies of Freemasonry, for instance, the communist symbols that are used during the Communist Party in Soviet Union, the Soviet national coat of arms used the rising sun. The Nazi symbol of the swastika was the sun in motion. If you go through a flag book, Flags of the World and heraldry, you will find the sun in its rising is a symbol that is used by almost every culture in the world, and that's why it's a very important symbol. And as you say, it's because the sun was so important to ancient man.
 
 But I'm saying that there is another significant connection can be made to that rising sun symbol in that it represents spiritual and intellectual enlightenment, and consequently, it was used as a symbol in the Illuminated Societies, or even the Bavarian Illuminati used the rising sun to symbolize the coming of an age of enlightenment that would be dominated by the different various societies.
 
@@ -591,7 +591,7 @@ That's an interesting point. I had never really thought about that. Actually, I,
 
 We know that at that time the church, the Catholic Church, was the dominate, the dominating force, and that only the priests were allowed to be educated, and so out of that came what was called the dark, you know, the Dark Ages.
 
-And of course, with the Age of Enlightenment or the Renaissance, there there began a revolution or a rebellion against that kind of thing, and and so it gave birth to a new age of enlightenment.
+And of course, with the Age of Enlightenment or the Renaissance, there there began a revolution or a rebellion against that kind of thing, and so it gave birth to a new age of enlightenment.
 
 [00:53:20] Art Bell:  
 Jordan, these secrets that we talk about, that the society shares, or that the rich and powerful share, who knows? Are these documented? Are these secrets somewhere on some holy grail kept from our eyes? And if so, where do you think that somewhere is?
@@ -932,7 +932,7 @@ All right, we have-
 So I'm sure that there is a lot of Masonic stuff going on.
 
 [01:18:02] Art Bell:  
-All right, so we have covered a lot of Western religions. What about the Eastern religions? Hinduism, the the Muslims, the Buddhists. What about the other big religions around the world?
+All right, so we have covered a lot of Western religions. What about the Eastern religions? Hinduism, the Muslims, the Buddhists. What about the other big religions around the world?
 
 [01:18:14] Jordan Maxwell:  
 Well, they are - they're the ones that were the actual beginnings of all of this that we have in the West. I mean, the whole idea of all of this secret societies and orders came out of the ancient East.

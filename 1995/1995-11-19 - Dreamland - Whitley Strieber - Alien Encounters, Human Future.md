@@ -132,7 +132,7 @@ Well, there was quite a long article in the New York Times two weeks ago. I can'
 What do you know of the nature of the information? Do you actually know what kind of stuff?
 
 [00:13:23] Whitley Strieber:  
-Oh, they were vague or more vague about that, because they would have to be. But but primarily, what was passed was a lot of information that created a false picture of the Soviet Union as a healthy, functioning, economic, political, and military organism, when in fact it was it was collapsing.
+Oh, they were vague or more vague about that, because they would have to be. But primarily, what was passed was a lot of information that created a false picture of the Soviet Union as a healthy, functioning, economic, political, and military organism, when in fact it was it was collapsing.
 
 [00:13:46] Art Bell:  
 All right.
@@ -796,7 +796,7 @@ Well, then what are you doing on a radio show? All right, Well, I get where this
 Yeah, I do too.
 
 [01:09:47] Whitley Strieber:  
-I will say this about the issue of implants. There's now, I think one of the MUFON groups, maybe it was the Houston MUFON, has videotaped the removal of implants from a couple of people. And there's a an individual out on the west coast who had the removal of an implant in him videotaped. So yeah, in a very practical way, these things apparently do exist, and and occasionally can be found. Usually when they obstruct a person's functioning somehow, when they're not there, not you know they're not hidden well enough, they can be removed. The connection between this and the occult, though, and I do want to address this just for a minute. Good. I mean, there's there's obvious the guy that was calling has got fundamentalist Christian beliefs.
+I will say this about the issue of implants. There's now, I think one of the MUFON groups, maybe it was the Houston MUFON, has videotaped the removal of implants from a couple of people. And there's a an individual out on the west coast who had the removal of an implant in him videotaped. So yeah, in a very practical way, these things apparently do exist, and occasionally can be found. Usually when they obstruct a person's functioning somehow, when they're not there, not you know they're not hidden well enough, they can be removed. The connection between this and the occult, though, and I do want to address this just for a minute. Good. I mean, there's there's obvious the guy that was calling has got fundamentalist Christian beliefs.
 
 [01:10:33] Art Bell:  
 Yeah, it was obvious.

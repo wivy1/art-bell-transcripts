@@ -1146,7 +1146,7 @@ Well, it's a hard science because there's a lot of physics and a lot of informat
 Okay. Well, let's see if we can make less terrifying what Gordon says is coming.
 
 [01:56:18] Charles Watson:  
-Well, this is what what Gordon and I talked about back in the winter last year. Is that deep earthquakes have a potential to occur almost anywhere. You take away the the brittle surface tectonic model,
+Well, this is what what Gordon and I talked about back in the winter last year. Is that deep earthquakes have a potential to occur almost anywhere. You take away the brittle surface tectonic model,
 
 [01:56:32] Art Bell:  
 Right?
@@ -1470,7 +1470,7 @@ Yeah, you're just over the hill.
 Yeah, oh, great.
 
 [02:15:41] Charles Watson:  
-And you can see the scar, and a scar is the it's the displacement between between the two surfaces of the fault movement. So there's some significant displacement that has occurred on that Death Valley fault zone.
+And you can see the scar, and a scar is the it's the displacement between the two surfaces of the fault movement. So there's some significant displacement that has occurred on that Death Valley fault zone.
 
 [02:15:54] Art Bell:  
 Gee whiz, thanks. Now maybe these are prophetic nightmares, I'm having. Listen, here's another one. One of the arguments against the quickening-that's a term I'm sure you've heard me use-is the fact that we know of more earthquakes because there's equipment that can measure the quakes with great accuracy now. Does Charles know if the frequency and/or magnitude of the quakes actually is increasing, and if so, by how much?

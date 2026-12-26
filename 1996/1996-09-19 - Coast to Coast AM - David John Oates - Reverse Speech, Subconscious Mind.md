@@ -1421,7 +1421,7 @@ Thanks, Art. I really like speaking to you.
 Well, I mean, there just is no escape for them, and if the truth is to be revealed, they're out of the game.
 
 [01:22:41] David John Oates:  
-Well, the fact is, this technology is out there now. People know about it, and my greatest, my fondest dream is that people around the country will begin to play tape backwards. We have reversing machines here. If anyone's interested, but the way this technology is going to go is that there is a massive worm of support because this is so real, and and the United States and indeed the entire world needs this so badly. We have gone so far off track, you know, we are lying and stealing and cheating, and it's just become such a part of life that we have to come back to the way of truth. We have to get on it. There's no other way.
+Well, the fact is, this technology is out there now. People know about it, and my greatest, my fondest dream is that people around the country will begin to play tape backwards. We have reversing machines here. If anyone's interested, but the way this technology is going to go is that there is a massive worm of support because this is so real, and the United States and indeed the entire world needs this so badly. We have gone so far off track, you know, we are lying and stealing and cheating, and it's just become such a part of life that we have to come back to the way of truth. We have to get on it. There's no other way.
 
 [01:23:27] Art Bell:  
 Well, this would do it.

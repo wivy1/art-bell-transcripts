@@ -779,7 +779,7 @@ That would be grounded. What to the ocean or to the ocean floor, or to
 The ocean floor on that ridge that runs right down from Andros Island. So you're only, you're not the the buoys would not be anchored very deeply.
 
 [01:18:10] Art Bell:  
-So you would contend then that the storm, as it approached, would be electrically discharged and thusly weakened, and and so you have a way of not of either weakening or turning a hurricane.
+So you would contend then that the storm, as it approached, would be electrically discharged and thusly weakened, and so you have a way of not of either weakening or turning a hurricane.
 
 [01:18:24] James McCanney:  
 Great. The other possibility, which is probably more viable, is to get up above it with a satellite, and shine laser beams down through it and ionize that air with laser beams, thusly causing electrical paths that diffuse the hurricane, and so those are a couple methods that you could use. I actually presented this.

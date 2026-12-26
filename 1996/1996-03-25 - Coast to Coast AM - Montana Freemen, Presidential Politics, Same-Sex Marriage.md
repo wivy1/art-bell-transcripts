@@ -195,7 +195,7 @@ Oh, that could easily be.
 He knows he can't get it this year, and I think he'll wind up backing Dole to remain a good Republican, hoping to get the Republican nomination in 2000, assuming Dole doesn't get elected this year.
 
 [00:35:24] Art Bell:  
-Well, there's lots of ways that things can develop. One is Buchanan makes a speech at the convention, but ends up backing Bob Dole, remaining in the party. Or he can leave the party, diminishing Bob Dole's chances of ever getting into the White House, taking probably about 15%, I would guess, with him, and that that would just kill Dole. The other is that Ralph Nader will run in California, well, nationally, but in California, taking California away from Clinton, giving it to Dole, and I think that if Ross Perot runs, he will take equally, but only in the single digits from both candidates. So, the real unknowns are Buchanan, and and our friend the consumer advocate Ralph Nader.
+Well, there's lots of ways that things can develop. One is Buchanan makes a speech at the convention, but ends up backing Bob Dole, remaining in the party. Or he can leave the party, diminishing Bob Dole's chances of ever getting into the White House, taking probably about 15%, I would guess, with him, and that that would just kill Dole. The other is that Ralph Nader will run in California, well, nationally, but in California, taking California away from Clinton, giving it to Dole, and I think that if Ross Perot runs, he will take equally, but only in the single digits from both candidates. So, the real unknowns are Buchanan, and our friend the consumer advocate Ralph Nader.
 
 [00:36:21] Caller 4 (Edward):  
 I'll be surprised if Nader shows up very much at all. I mean, that's a personal opinion, but
@@ -1269,7 +1269,7 @@ Go ahead.
 Well, I kind of forgot what you left.
 
 [01:36:29] Caller 17 (Anson):  
-Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and and I've come to get a very different outlook on it now. And if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And
+Well, I was just-I was making the point that-that I guess I was getting angry, but in a roundabout way, I was getting to the idea that that God's going to judge us on our life, and that when we, you know, I'm trying to relate to what you believe, you know, to the Bible, to his teachings. I grew up in it very heavily, and I've come to get a very different outlook on it now. And if you choose to live your life trying to tell others how to live and trying to judge them, you're wasting your time. That's not your job. You're just here to live. And
 
 [01:37:03] Caller 18 (Alice):  
 Wait a minute, Anson. Just a minute, please. I am not trying to tell anybody. I'm calling just to specifically give my viewpoint on this.

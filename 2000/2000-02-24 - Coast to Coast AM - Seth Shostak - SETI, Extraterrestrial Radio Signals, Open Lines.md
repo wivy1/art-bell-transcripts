@@ -1481,7 +1481,7 @@ Well, see, that's another problem here. But of course, you know, what you're doi
 Right.
 
 [01:43:50] Seth Shostak:  
-They go, you know, QTH or something, and and turn off their transmitter for a while. Well, we're never going to find transmitters like that. It's sort of like flash bulbs popping off all around the galaxy. The chances that you're looking in the direction of a flash bulb when it fires are pretty darn small.
+They go, you know, QTH or something, and turn off their transmitter for a while. Well, we're never going to find transmitters like that. It's sort of like flash bulbs popping off all around the galaxy. The chances that you're looking in the direction of a flash bulb when it fires are pretty darn small.
 
 [01:44:11] Art Bell:  
 Well, that tells you and everybody else how much of a chance our great big three-minute transmission in the seventies has.
@@ -1577,7 +1577,7 @@ It's certainly detectable. It takes a pretty big antenna. Now I can give you a m
 Right.
 
 [01:48:30] Seth Shostak:  
-But suppose they have an antenna just like the one that's right outside the window here, the the Arecibo antenna, and suppose they're 100 light years away.
+But suppose they have an antenna just like the one that's right outside the window here, the Arecibo antenna, and suppose they're 100 light years away.
 
 [01:48:38] Art Bell:  
 Okay.
@@ -1631,7 +1631,7 @@ And yes, yes. Now, you know, who's to say? I mean, arguments that say it's possi
 Exactly. And and so then, if we are to suppose there could be a civilization millions, if not billions, of years ahead of us, they would have solved that one a long time ago.
 
 [01:52:52] Seth Shostak:  
-Well, it may be, it may be, but it depends. You know, there may be some limits on how much energy you can get together in one spot. I don't. I don't know. You know, the sun does a pretty good job, but you need more energy than than the sun produces, for example. The sun's pretty heavy duty. It's what? It's a million billion billion watts.
+Well, it may be, it may be, but it depends. You know, there may be some limits on how much energy you can get together in one spot. I don't. I don't know. You know, the sun does a pretty good job, but you need more energy than the sun produces, for example. The sun's pretty heavy duty. It's what? It's a million billion billion watts.
 
 [01:53:08] Art Bell:  
 Well, Dr. Kaku from City of New York University, who's a theoretical physicist, says that there are several types of civilizations. I'm sure you've heard him speak, and that as you move from a Type Zero, that we he says we are now, to a Type One, you begin Type One, Type Two, to control the power of a sun, and then even more.
@@ -2306,7 +2306,7 @@ Then the probe sends information back to the home planet. You could imagine a sc
 You bet.
 
 [02:36:24] Seth Shostak:  
-Okay, and and so yeah, that could happen, and and maybe that has happened, and maybe we're being reported on. But you know, what does that tell us? I mean,
+Okay, and and so yeah, that could happen, and maybe that has happened, and maybe we're being reported on. But you know, what does that tell us? I mean,
 
 [02:36:35] Art Bell:  
 All right, that's as far. That's good. That's as far as I've heard you go. Listen, SETI is not funded by our government, as you pointed out, thanks in part to the actions of my senator here in Nevada. So, it operates, I guess, on donations from what industry, individuals. How do you guys eat?

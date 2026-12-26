@@ -1219,7 +1219,7 @@ No. And in Kansas, Dole they didn't have a primary because they took a poll and 
 Yeah. Anyhow, like I said earlier, you talked about what Buchanan would do after Iowa, and then you kind of just glossed over it.
 
 [01:12:27] James Collier:  
-No, I said what he did. I said he went and he won in New Hampshire with the ad that he took out in the paper. It's on his page for people who have the internet, and and then he went off with his tail between his legs after that. And believe me, people have gone after him for this. And I put forth a proposition that when they had the meeting down in Dallas with Ross Perot and everybody was there from Pat and Republicans and Democrats that the done deals were done there and Pat was told he wasn't going to win but he could go out and make noise.
+No, I said what he did. I said he went and he won in New Hampshire with the ad that he took out in the paper. It's on his page for people who have the internet, and then he went off with his tail between his legs after that. And believe me, people have gone after him for this. And I put forth a proposition that when they had the meeting down in Dallas with Ross Perot and everybody was there from Pat and Republicans and Democrats that the done deals were done there and Pat was told he wasn't going to win but he could go out and make noise.
 
 [01:12:59] Caller 6:  
 Yeah,

@@ -528,7 +528,7 @@ All right, I know that you've done some very interesting work in one rather sens
 [00:49:12] Katharina Wilson:  
 Right, right. Yeah. The the part- the the research I did in the Researcher's Supplement was because I- well, I was one of these people that had a lot of monthly pain and it was pretty much debilitating for me, so there was no doubt doubt in my mind, you know, that I, you know, for my life, my life kind of revolved around either my migraine headaches or this other aspect of being a female.
 
-And so there was a lot of documentation done, you know, with that for medical purposes, and and so it was easy for me to correlate when my experiences would happen as to the time of the month that they would happen.
+And so there was a lot of documentation done, you know, with that for medical purposes, and so it was easy for me to correlate when my experiences would happen as to the time of the month that they would happen.
 
 [00:49:52] Art Bell:  
 Okay, what did you discover?
@@ -802,7 +802,7 @@ Well, it was very sad for me. I felt great sadness during the experience and the
 Well, I guess it occurs to me, wrong way, but if that was a human boy, Katharina, he in effect is now possessed.
 
 [01:09:45] Katharina Wilson:  
-Well, it didn't seem - well, let's - let me. The way I look at it is, if the soul is eternal, which I believe we have a soul, and I believe the soul is eternal. For instance, each time we come back to this planet, we know we live in a human body or a physical body. And if we come back more than once, then we're going to need more than one body. So, you know, we're getting a little more into reincarnation here than than perhaps what we were talking about.
+Well, it didn't seem - well, let's - let me. The way I look at it is, if the soul is eternal, which I believe we have a soul, and I believe the soul is eternal. For instance, each time we come back to this planet, we know we live in a human body or a physical body. And if we come back more than once, then we're going to need more than one body. So, you know, we're getting a little more into reincarnation here than perhaps what we were talking about.
 
 [01:10:18] Art Bell:  
 Are you a believer in reincarnation?
@@ -1471,7 +1471,7 @@ Well, yeah. I mean, the little boy was fine. He went off and started playing.
 Oh.
 
 [01:50:55] Katharina Wilson:  
-Yeah, he teleported himself, picked up a little ball, threw it through a little circular hoop-like thing, like maybe a basketball type thing, and and he just went in the playroom and started playing with his toys. He was fine. He was happy. He was strengthened.
+Yeah, he teleported himself, picked up a little ball, threw it through a little circular hoop-like thing, like maybe a basketball type thing, and he just went in the playroom and started playing with his toys. He was fine. He was happy. He was strengthened.
 
 [01:51:08] Art Bell:  
 And the gray was gone.
@@ -1573,7 +1573,7 @@ Yeah. Yeah.
 How frequent is it?
 
 [01:58:32] Katharina Wilson:  
-Oh, I would say once a month, sometimes more. Maybe two or three months without something, and then you know abductions aren't always. I mean, they're not regular. You can have an abduction every night for four days, five five nights, or something, and then you may not have one for three months or a year. I don't go as long as as a year. I think the longest I've gone is is, you know, since 1987, is about four months.
+Oh, I would say once a month, sometimes more. Maybe two or three months without something, and then you know abductions aren't always. I mean, they're not regular. You can have an abduction every night for four days, five five nights, or something, and then you may not have one for three months or a year. I don't go as long as a year. I think the longest I've gone is is, you know, since 1987, is about four months.
 
 [01:59:01] Art Bell:  
 What have you tried to do to prevent it?

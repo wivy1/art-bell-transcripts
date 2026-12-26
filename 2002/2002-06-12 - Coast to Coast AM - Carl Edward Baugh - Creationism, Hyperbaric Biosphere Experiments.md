@@ -322,7 +322,7 @@ Right.
 I think the novelty of invisibility would wear off, but the advantages of flight would stay with you.
 
 [00:36:22] Art Bell:  
-Very good, sir. You're exactly right. Now, if if you could be invisible at will and then visible again, it would take it would it would get a little closer, but it still wouldn't approach flight.
+Very good, sir. You're exactly right. Now, if you could be invisible at will and then visible again, it would take it would it would get a little closer, but it still wouldn't approach flight.
 
 [00:36:33] Caller 5 (Raymond):  
 No, I agree.
@@ -497,7 +497,7 @@ Okay. And again, this is an academic research project.
 Yes, I understand.
 
 [00:51:21] Carl Edward Baugh:  
-And NASA's interest, Art, is actually more direct than than examining the issues of whether life can evolve or develop on foreign soil. The basic idea is the survival of our astronauts in deep space. You see, there are problems with the loss of brain mass. There are problems with the loss of musculature, but There is a greater problem in renewable food supply. You just can hardly build a space rocket big enough, a capsule big enough to include all of the food that would be necessary to get them there, get them to thrive while they colonize or explore, and to get them back.
+And NASA's interest, Art, is actually more direct than examining the issues of whether life can evolve or develop on foreign soil. The basic idea is the survival of our astronauts in deep space. You see, there are problems with the loss of brain mass. There are problems with the loss of musculature, but There is a greater problem in renewable food supply. You just can hardly build a space rocket big enough, a capsule big enough to include all of the food that would be necessary to get them there, get them to thrive while they colonize or explore, and to get them back.
 
 [00:52:07] Art Bell:  
 You'd have to grow your own. But again, Doctor, what I'm asking about is this biosphere that was created, right?
@@ -845,7 +845,7 @@ Well, yes. Take the number given to these fruit flies, and that's the equivalent
 Right?
 
 [01:15:59] Carl Edward Baugh:  
-Even with their damaged DNA, their adult lifespan was tripled in the second generation. That's the equivalent of our living to be 200 years of age under these conditions, even with our damaged DNA. I'm not sure I want to live 200 years, but I'd like the potential to live a little longer and with better health than than some of us have experienced. So, in this large biosphere, we are not running experiments with human beings. We're not licensed to do so, even though we have a number of medical scholars.
+Even with their damaged DNA, their adult lifespan was tripled in the second generation. That's the equivalent of our living to be 200 years of age under these conditions, even with our damaged DNA. I'm not sure I want to live 200 years, but I'd like the potential to live a little longer and with better health than some of us have experienced. So, in this large biosphere, we are not running experiments with human beings. We're not licensed to do so, even though we have a number of medical scholars.
 
 [01:16:33] Art Bell:  
 What it is, nevertheless, your belief that if you could, that would be the result,
@@ -1182,7 +1182,7 @@ Yet.
 Yet, but again, that's speculation. So, in my opinion, it appears that the expansion of the universe, the entire universe, is slowing. It accelerated in the past, but the slowing of our space probes is a near Earth verification that probably, on a universal scale, the acceleration is slowing. Now we see the acceleration through the Hubble telescopes, for this reason, we're not seeing the objects; we're seeing the image of those objects, the light, of the light, and the signals coming back could have been generated thousands of years ago at the time of the flood, and due to the expansion of space fabric, would actually have tired or matured into billions of years of time.
 
 [01:43:56] Art Bell:  
-You know, doctor, to to and I and I understand what you're saying, but aren't you required to walk out on a shorter scientific plank than than the evolutionists to get where you need to go to try and prove that you know we've only been here 6,000 years. I mean you're on a much shorter plank than they are, really.
+You know, doctor, to to and I and I understand what you're saying, but aren't you required to walk out on a shorter scientific plank than the evolutionists to get where you need to go to try and prove that you know we've only been here 6,000 years. I mean you're on a much shorter plank than they are, really.
 
 [01:44:20] Carl Edward Baugh:  
 Well, if these were all the data we had, it would be a shorter plank, and you're off into the deep blue. But there is a tremendous body of data. For instance, I published a book, "Against All Odds: Why Do Men Believe Evolution?" You mentioned that at the top of the program.
@@ -1206,7 +1206,7 @@ All right, I'm sorry. I've got to hold it here. We're at the bottom of the hour.
 We have a very serious creationist on our hands here, Dr. Carl Edward Baugh. Everything was made, everything 6,000 years ago. Nothing older than that anywhere. Time, space, light, man, dinosaurs, desks, telephones. I'm getting carried away, but the idea is everything began 6,000 years ago, all at once. Six days, God did it exactly as it is said in the Bible in six earth days. Have a problem with that? You might want to speak with Dr. Baugh. It should be very interesting.
 
 [01:48:20] Art Bell:  
-In the movie Contact, one of my favorite of all time, of course, one of the lines toward the end of the movie was, you know, as you look up at the night sky, if all that is up there, all those suns, all those planets, and and they are there, whether you believe Dr. Baugh's explanation of you know the length of time they've been there, or evolutionists or Big Bang people or whatever, they are. The fact of the matter is they are there. So, a really good question for Doctor Baugh would be, I think the line was, if there is not life out there, then boy, what an incredible waste of space. Now, it's required of me, Doctor, to ask you, is it? I mean, we just got news about Mars. Oh my God, the water on Mars. There's tons of water on Mars. NASA just found out. And where you have water and where you have volcanic action, you probably have some form of a very small life, at least. Now, as you look out to all the stars, which are actually suns, and all the planets that must be going around them, we're finding more and more planets. Isn't it almost inevitable that there are other life forms out there on other planets elsewhere?
+In the movie Contact, one of my favorite of all time, of course, one of the lines toward the end of the movie was, you know, as you look up at the night sky, if all that is up there, all those suns, all those planets, and they are there, whether you believe Dr. Baugh's explanation of you know the length of time they've been there, or evolutionists or Big Bang people or whatever, they are. The fact of the matter is they are there. So, a really good question for Doctor Baugh would be, I think the line was, if there is not life out there, then boy, what an incredible waste of space. Now, it's required of me, Doctor, to ask you, is it? I mean, we just got news about Mars. Oh my God, the water on Mars. There's tons of water on Mars. NASA just found out. And where you have water and where you have volcanic action, you probably have some form of a very small life, at least. Now, as you look out to all the stars, which are actually suns, and all the planets that must be going around them, we're finding more and more planets. Isn't it almost inevitable that there are other life forms out there on other planets elsewhere?
 
 [01:49:39] Carl Edward Baugh:  
 Let's address that question. Yes, I like it. First of all, good. The space and the star bodies are not useless. Dr. Michael Denton, the world class scholar, published recently, stating that astrophysicists have found that all of the motion, galactic motion in deep space, on all sides of us, is absolutely necessary for the gravitational attraction and the inertial motion. All of that is necessary for us to move a little finger or bat an eyelash. If those things were not number one in motion, number two in balance, and in deep space, then it would require the horsepower of a farm tractor to move a finger. Not only that, to stop it would require the same horsepower.
@@ -1320,7 +1320,7 @@ I interview those fellows all the time. In fact, one next week we will have a de
 They're major scholars who admit that if intelligent signals had been broadcast, we would have found them by now.
 
 [01:55:52] Art Bell:  
-No. Well, no, no, they don't. I interviewed Dr. Seth Shostak. He's you know down at Arecibo, really doing the work, and and they've examined a very tiny portion of it all so far, and there is lots and lots of reasons why we would not have found anything at all yet. We've only examined a small part of it, and of course, it would take a very long time. Not from your point of view, I understand, but it would take a very long. Well, actually, yes, it would.
+No. Well, no, no, they don't. I interviewed Dr. Seth Shostak. He's you know down at Arecibo, really doing the work, and they've examined a very tiny portion of it all so far, and there is lots and lots of reasons why we would not have found anything at all yet. We've only examined a small part of it, and of course, it would take a very long time. Not from your point of view, I understand, but it would take a very long. Well, actually, yes, it would.
 
 [01:56:22] Carl Edward Baugh:  
 Yeah, because of the expansion of space fabric and the dilation of time. Right, the time really is there in deep space.

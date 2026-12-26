@@ -868,7 +868,7 @@ No, I don't think so.
 No,
 
 [01:10:43] Art Bell:  
-Huh? I suppose, I suppose, sir. Thank you. That there could be a last-minute movement toward an open convention. That would be very exciting, but it's not going to happen. Bob Dole is going to be the nominee. He is now the presumptive nominee. He's got everything locked up. The Republican convention, more than the the Democrat convention, is a kind of done deal. Now I'm not going to be here for the convention. I will be on vacation. But short of a Buchanan revolution, which I do not expect, it's going to be-I'm sorry to say-a kind of boring rubber stamp on Bob Dole's back, and he's going to be the nominee. God, I'd like to interview Bob Dole. He's got to stay away from the Katie Courics, and he's got to get to some people like me. And this is no big brag statement, but I would just give him a good interview, and it would have to be long enough. And we've got to get to know Bob Dole. I-I just don't know what it is about the kind of interview that Katie Couric would give, but I and I also don't know where his advisor's heads can be, sending him to Katie Couric, knowing exactly what would occur, and predictably it did. First time caller line, you're on the air.
+Huh? I suppose, I suppose, sir. Thank you. That there could be a last-minute movement toward an open convention. That would be very exciting, but it's not going to happen. Bob Dole is going to be the nominee. He is now the presumptive nominee. He's got everything locked up. The Republican convention, more than the Democrat convention, is a kind of done deal. Now I'm not going to be here for the convention. I will be on vacation. But short of a Buchanan revolution, which I do not expect, it's going to be-I'm sorry to say-a kind of boring rubber stamp on Bob Dole's back, and he's going to be the nominee. God, I'd like to interview Bob Dole. He's got to stay away from the Katie Courics, and he's got to get to some people like me. And this is no big brag statement, but I would just give him a good interview, and it would have to be long enough. And we've got to get to know Bob Dole. I-I just don't know what it is about the kind of interview that Katie Couric would give, but I and I also don't know where his advisor's heads can be, sending him to Katie Couric, knowing exactly what would occur, and predictably it did. First time caller line, you're on the air.
 
 [01:12:19] Caller 17:  
 Let me implement standard operating procedure and turn down my radio.
@@ -2292,7 +2292,7 @@ Good. I just want to tell you, first of all, Bravo to the caller from Salt Lake 
 Really?
 
 [02:15:24] Caller 42 (Max):  
-Yeah. It was really, like he said, lots of cliches, great special effects, but as far as as plot, it was disappointing. Although I think it was an important film in that you know a lot of people will see it and it will provoke a lot of thought towards that subject matter,
+Yeah. It was really, like he said, lots of cliches, great special effects, but as far as plot, it was disappointing. Although I think it was an important film in that you know a lot of people will see it and it will provoke a lot of thought towards that subject matter,
 
 [02:15:46] Art Bell:  
 Oh yes,
@@ -2465,7 +2465,7 @@ Can I tell you a cat story?
 Sure. Is it a good one?
 
 [02:22:58] Caller 45 (Barb):  
-Well, it's a true story. All right. You know, the the music on the CDs. Remember those guys? Let's see, with the Inca music. I forget their name now. Well, you know, I told you about my cat that always goes to sleep by you. Yes. And after I bought those albums of Apurimac.
+Well, it's a true story. All right. You know, the music on the CDs. Remember those guys? Let's see, with the Inca music. I forget their name now. Well, you know, I told you about my cat that always goes to sleep by you. Yes. And after I bought those albums of Apurimac.
 
 I put them on the air during the day.
 

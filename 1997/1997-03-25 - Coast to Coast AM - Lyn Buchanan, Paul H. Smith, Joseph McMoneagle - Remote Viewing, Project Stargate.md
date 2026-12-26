@@ -209,7 +209,7 @@ This is Joe. One of the a very very good example of that, since you brought up t
 Well, at least publicly. Now they suggested they stopped the remote viewing program altogether, and Stargate indeed has been disbanded. However, do all of you agree that the government is now doing absolutely no remote viewing work whatsoever? What do you believe?
 
 [00:30:02] Joseph McMoneagle:  
-This is Joe. I would agree with that. I have no knowledge whatsoever of anything that the government is now doing, either from a research or a collection standpoint, and and that's okay. I happen to think that this belongs in the private sector or belongs in the public sector where many labs and many individuals can be participating in the research. Only I I would have to add that I think if any of that research is being done publicly, then it needs to be open to peer review and evaluation, criticism, discussion, that sort of
+This is Joe. I would agree with that. I have no knowledge whatsoever of anything that the government is now doing, either from a research or a collection standpoint, and that's okay. I happen to think that this belongs in the private sector or belongs in the public sector where many labs and many individuals can be participating in the research. Only I I would have to add that I think if any of that research is being done publicly, then it needs to be open to peer review and evaluation, criticism, discussion, that sort of
 
 [00:30:39] Art Bell:  
 Thing. Can you, Joe, tell me whether the stock market's going to go up or down tomorrow?
@@ -656,7 +656,7 @@ This is Joe again. Yes, I was. In fact, the A.I.R. report supports the realizati
 Well, you say year to year on the effectiveness. So then, after 20 years of approvals, how did they suddenly decide it was a failure?
 
 [01:18:01] Joseph McMoneagle:  
-Well, they essentially they reviewed the last year only. They were directed to review the entire 20 years, which was an impossibility in a three month period that they were given to do the review. Secondary to that, the people actually doing the review did not have the appropriate clearances for accessing the the grand numbers of files. Probably 90, 95% of the project was never reviewed. They were never allowed access to it. Also, there was some very specific marching orders given to the scientists initially on what they would review. So it was a stacked deck. It was a bogus report, Starlin.
+Well, they essentially they reviewed the last year only. They were directed to review the entire 20 years, which was an impossibility in a three month period that they were given to do the review. Secondary to that, the people actually doing the review did not have the appropriate clearances for accessing the grand numbers of files. Probably 90, 95% of the project was never reviewed. They were never allowed access to it. Also, there was some very specific marching orders given to the scientists initially on what they would review. So it was a stacked deck. It was a bogus report, Starlin.
 
 [01:18:44] Art Bell:  
 All right, I must ask this, and so I will, From Arkansas: "Art, ask your guests outright: Are there aliens? Are there ETs here on Earth or in our vicinity or at all? If so, where and who knows about it? I believe you'll be surprised at the answer, if they are honest." What a setup! All right, what about it, guys?
@@ -686,7 +686,7 @@ This is Joe. In my response, I'm going to be probably a little bit more specific
 Yes. Very. However, all of you agree there is certainly something out there other than us.
 
 [01:21:02] Joseph McMoneagle:  
-Well, this is Joe again. This isn't a new issue. Art. This is. This has been around for 2,000 years that we know of, and it will continue to be around because those are simply experiences that that people are having. And while we may not be able to say specific, very much specifically about it, other than they are experiences, doesn't mean that it should not be properly investigated or looked at. What happens, unfortunately, is that a lot of the data is is mixed with disinformation, or it's collected improperly or poorly, and and we wind up with some very interesting concepts about it, but we don't get any closer to the truth.
+Well, this is Joe again. This isn't a new issue. Art. This is. This has been around for 2,000 years that we know of, and it will continue to be around because those are simply experiences that that people are having. And while we may not be able to say specific, very much specifically about it, other than they are experiences, doesn't mean that it should not be properly investigated or looked at. What happens, unfortunately, is that a lot of the data is is mixed with disinformation, or it's collected improperly or poorly, and we wind up with some very interesting concepts about it, but we don't get any closer to the truth.
 
 [01:21:45] Art Bell:  
 All right. Are there are there aspects of Stargate that the three of you are still unable to discuss publicly?
@@ -1619,7 +1619,7 @@ Okay, uh, question number two: In the future, or can you see in the future, mayb
 A religion or
 
 [02:37:07] Caller 5:  
-a religion of science, meaning to include the type of work that you're doing as as being portrayed maybe in a religious sense.
+a religion of science, meaning to include the type of work that you're doing as being portrayed maybe in a religious sense.
 
 [02:37:17] Art Bell:  
 Well, let's not tag the religious thing to it. Let's just ask: Can you envision remote viewing ever being taught in colleges, universities?
@@ -1784,7 +1784,7 @@ Well, I, knowing knowing the real accuracy rate and so forth of remote viewers a
 Even if we had safeguards of a higher echelon to, uh, oversee?
 
 [02:45:30] Lyn Buchanan:  
-No. No, under safeguards and such as that, then I wouldn't feel so shaky about it. But if if you were sending somebody to prison or to an electric chair based on the decision of remote viewers, I don't think I would keep my citizenship that much longer.
+No. No, under safeguards and such as that, then I wouldn't feel so shaky about it. But if you were sending somebody to prison or to an electric chair based on the decision of remote viewers, I don't think I would keep my citizenship that much longer.
 
 [02:45:51] Caller 8 (Pat):  
 Wow! How about that block that in the year 2012? Could that have something to do with the some sort of time loop or a time problem that we've caused by letting out this technology?
@@ -1919,7 +1919,7 @@ All right. Go ahead.
 Okay. I was wondering. Ah, during your research in the Stargate program, did you follow the work being done by Charles Honorton in the Ganzfeld experiment?
 
 [02:58:47] Lyn Buchanan:  
-The Ganzfeld, Ganzfeld experiments. Yeah. We had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of whatever worked to collect information. Now we tried some Ganzfeld work, and and it worked about the same as as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV. Okay,
+The Ganzfeld, Ganzfeld experiments. Yeah. We had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of whatever worked to collect information. Now we tried some Ganzfeld work, and and it worked about the same as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV. Okay,
 
 [02:59:42] Caller 10 (Aaron):  
 Hyman. He was on the panel, the evaluation panel.
@@ -1931,7 +1931,7 @@ Right.
 Uh huh. What are your thoughts on his conclusion?
 
 [02:59:51] Lyn Buchanan:  
-Well, his conclusion, the end conclusion, was that yes, this shows that there is something to remote viewing. Seemingly, however, we don't have all of the potentials for shooting it down, and so even though we can't shoot it down right now, we're just going to wait until the time comes when we can shoot it down before we make a decision. And this, to me, is not a valid conclusion. The the conclusion he came to was basically that excuse me that he admitted that the statistics show that there is value to the remote viewing, that there is an actual phenomenon going on, but
+Well, his conclusion, the end conclusion, was that yes, this shows that there is something to remote viewing. Seemingly, however, we don't have all of the potentials for shooting it down, and so even though we can't shoot it down right now, we're just going to wait until the time comes when we can shoot it down before we make a decision. And this, to me, is not a valid conclusion. The conclusion he came to was basically that excuse me that he admitted that the statistics show that there is value to the remote viewing, that there is an actual phenomenon going on, but
 
 [03:00:49] Art Bell:  
 Interesting reaction.

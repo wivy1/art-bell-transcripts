@@ -431,7 +431,7 @@ Not particularly, no.
 Well, that's all right. You know,
 
 [00:37:00] Bryce Zabel:  
-My hard feeling was, and and again, this goes to the heart of why I think there's been some misunderstanding, partly because of the promotional campaign. I think there are some people that are saying, well, you know, doggone it, that just that muddies the waters because that that's not what we believe the historical record about Roswell really suggests. And to those people, I say, I you know, I understand that. I've read I've read the same materials that you've read. Our intent is to Is to not only send up American history by giving alternative interpretations, but also to throw some changeups out there in the field of UFOs, and and the concept here is again there may be core truth to a lot of what we're talking about, but what the series is about is an alternative history, which is a dramatic genre of its own kind, and that I think that we're being fairly faithful to the rules of alternative history.
+My hard feeling was, and and again, this goes to the heart of why I think there's been some misunderstanding, partly because of the promotional campaign. I think there are some people that are saying, well, you know, doggone it, that just that muddies the waters because that that's not what we believe the historical record about Roswell really suggests. And to those people, I say, I you know, I understand that. I've read I've read the same materials that you've read. Our intent is to Is to not only send up American history by giving alternative interpretations, but also to throw some changeups out there in the field of UFOs, and the concept here is again there may be core truth to a lot of what we're talking about, but what the series is about is an alternative history, which is a dramatic genre of its own kind, and that I think that we're being fairly faithful to the rules of alternative history.
 
 [00:37:57] Art Bell:  
 The most successful series, Star Trek, a good example. Yes. Evolved, and I was a big Trekkie. I don't think I missed one of them. Evolved and changed, and do you anticipate that for Dark Skies having to evolve as a series?
@@ -680,7 +680,7 @@ Now, of course, if I were to use that on the show, it would probably not rise to
 Is that really take the scene or some of the scenes with the ganglions very, very expensive to do?
 
 [00:51:36] Bryce Zabel:  
-Well, they're very time consuming because the ganglion scene that's in the pilot, for example, took the better part of two full days to shoot. Had it been a feature, I'm sure they would have shot on it for two weeks. But this is TV, and we shot for two days, and it involved puppets. It involved, you know, well, it involved different kinds of puppets. And in some cases, this stuff requires computer-generated effects and post and sound design, and and there's all kinds of little tricks you do to make it make it work. And you know that the rule of thumb in doing these effects is that if you have to hold it together with chewing gum and baling wire for the five seconds that you need the shot, that's all that matters. It just needs to look good in that one moment.
+Well, they're very time consuming because the ganglion scene that's in the pilot, for example, took the better part of two full days to shoot. Had it been a feature, I'm sure they would have shot on it for two weeks. But this is TV, and we shot for two days, and it involved puppets. It involved, you know, well, it involved different kinds of puppets. And in some cases, this stuff requires computer-generated effects and post and sound design, and there's all kinds of little tricks you do to make it make it work. And you know that the rule of thumb in doing these effects is that if you have to hold it together with chewing gum and baling wire for the five seconds that you need the shot, that's all that matters. It just needs to look good in that one moment.
 
 [00:52:21] Art Bell:  
 That's right.
@@ -878,7 +878,7 @@ And a couple of questions, Bryce. You mentioned that you were a TV journalist. G
 Really?
 
 [01:05:21] Bryce Zabel:  
-That's quite true. I did the the weather for a couple of years, off and on, up up in Eugene. Even took a crack at it in Arizona. Is this somebody that I know from that that time? I
+That's quite true. I did the weather for a couple of years, off and on, up up in Eugene. Even took a crack at it in Arizona. Is this somebody that I know from that that time? I
 
 [01:05:33] Caller 6 (Jim):  
 I think you do. Yes.
@@ -908,7 +908,7 @@ All right, I have a question. Oh, all right. How many? Oh, Bryce has quite a bit
 It is. Why didn't you tell us that?
 
 [01:06:15] Bryce Zabel:  
-I guess we just hadn't gotten around to it. I don't claim to have invented Superman, or even I didn't write the pilot for Lois and Clark. Deborah Joy LeVine did, but I came aboard as one of the the first people when the show was in the first season. I was there before they even shot the pilot, and I it was a terrific fun because I got a chance to do such things as reinvent the Superman coming to Earth storyline. I got to come up with my own take on what kryptonite was and how it worked and and in fact it's kind of interesting the I tied the entire Superman mythology in with UFOs. I made his crash in Smallville a UFO event that was being tracked by the ultra mysterious Bureau Thirty Nine, which was kind of my knockoff for Majestic Twelve.
+I guess we just hadn't gotten around to it. I don't claim to have invented Superman, or even I didn't write the pilot for Lois and Clark. Deborah Joy LeVine did, but I came aboard as one of the first people when the show was in the first season. I was there before they even shot the pilot, and I it was a terrific fun because I got a chance to do such things as reinvent the Superman coming to Earth storyline. I got to come up with my own take on what kryptonite was and how it worked and and in fact it's kind of interesting the I tied the entire Superman mythology in with UFOs. I made his crash in Smallville a UFO event that was being tracked by the ultra mysterious Bureau Thirty Nine, which was kind of my knockoff for Majestic Twelve.
 
 [01:07:03] Caller 6 (Jim):  
 Bryce, with your experience in network television, how many shows are proposed to the major networks versus how many eventually get on the air?
@@ -950,7 +950,7 @@ Hopefully, a little bit. Right now, we're having trouble meeting our exact budge
 Hey, listen. You mentioned you worked on the Superman thing. Sure. Any reaction to the recent news that Superman is marrying Lois Lane? Is that a mistake?
 
 [01:10:13] Bryce Zabel:  
-Well, you know, in the world of television, there is a sort of a phrase that you you you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent in the comic books have had for over 60 years. Exactly. Is it a mistake? I don't think it's a mistake because you have to grow or die in this business, and and they're simply doing with their characters what I think that we've, you know, are we're planning to do, which is to let people grow up and change. And Superman, by the way, is no longer quite the character that all of us grew up with. I mean, he's got long hair now, and he gets angry, and he you know he has a whole lot of human like foibles for an alien from Krypton.
+Well, you know, in the world of television, there is a sort of a phrase that you you you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent in the comic books have had for over 60 years. Exactly. Is it a mistake? I don't think it's a mistake because you have to grow or die in this business, and they're simply doing with their characters what I think that we've, you know, are we're planning to do, which is to let people grow up and change. And Superman, by the way, is no longer quite the character that all of us grew up with. I mean, he's got long hair now, and he gets angry, and he you know he has a whole lot of human like foibles for an alien from Krypton.
 
 [01:11:03] Art Bell:  
 I mean, domestic abuse for Lois would be a horror.
@@ -1022,7 +1022,7 @@ Yes, she was a very well-known journalist at the time.
 And I would love to. I don't know what happened to the manuscript of the book that she was working on. It never got out.
 
 [01:13:21] Caller 7 (Pat):  
-Yeah, but she was. She had indeed reported in one of her columns at one point. This was in Britain. A rumor that she had heard from someone in British top brass about about the British military having inspected a crashed saucer, and that was as early as the early fifties. And very few people have have attempted to tie that together or wondered about the possible connection with Jack Ruby. But it's good to know that you're going to be going in that direction.
+Yeah, but she was. She had indeed reported in one of her columns at one point. This was in Britain. A rumor that she had heard from someone in British top brass about the British military having inspected a crashed saucer, and that was as early as the early fifties. And very few people have have attempted to tie that together or wondered about the possible connection with Jack Ruby. But it's good to know that you're going to be going in that direction.
 
 [01:13:51] Bryce Zabel:  
 You know what happens is that when you start to you know develop one episode after another and characters that work come back, or for example, you cast a particularly terrific actor and you want to use him more. So, for example, a year ago, I probably wouldn't have told you that Jack Ruby was going to become the main character that he's becoming. But not only have we found so many interesting connections for the guy, but we also love the actor that plays him, and we'll be using the entire Jack Ruby storyline. And it's fascinating. I mean, he tried to kill himself in prison. He was killed mysteriously in prison.
@@ -1829,7 +1829,7 @@ You'll post it on your web page.
 Of course, I will. Thank you. And Dark Skies has a web page, doesn't it?
 
 [01:55:21] Bryce Zabel:  
-Yes, we do. We have several unofficial ones, and we have the the official NBC one. And by the way, for those people who are computer literate in your audience, which I assume is most of them, look for something called the Dark Sight. Which, as soon as the funding comes through, I have seen the prototype for it. It will not say anything about a TV show, but it will allow you to go into Majestic Twelve and become an analyst of UFOs.
+Yes, we do. We have several unofficial ones, and we have the official NBC one. And by the way, for those people who are computer literate in your audience, which I assume is most of them, look for something called the Dark Sight. Which, as soon as the funding comes through, I have seen the prototype for it. It will not say anything about a TV show, but it will allow you to go into Majestic Twelve and become an analyst of UFOs.
 
 [01:55:47] Art Bell:  
 Oh my!
@@ -2792,7 +2792,7 @@ They have independent altimeters.
 Okay.
 
 [02:35:14] Art Bell:  
-This man went into the didn't know where he was, didn't know if he was over land or water, had no navigation equipment functional at all, and apparently no altimeter, because because he went into the water at you know at the water level.
+This man went into the didn't know where he was, didn't know if he was over land or water, had no navigation equipment functional at all, and apparently no altimeter, because he went into the water at you know at the water level.
 
 [02:35:31] Caller 31 (Tim):  
 You know if they found the black box yet or

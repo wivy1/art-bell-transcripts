@@ -437,7 +437,7 @@ Something like that. Yeah,
 Of an invasion, but a blockade, for example, which would be a general violation of international law. I'm sure that we'd see an American task force in the form of one or two, or perhaps up to five or six carrier battle groups move into the area. It would be one of those let's draw the line in the sand sort of thing.
 
 [00:55:09] Art Bell:  
-The let me play devil's advocate with you a little bit. The United States has a long reach. We control outside of Cuba, and and that's by prior agreement. We pretty much control all within our sphere of influence. I mean, wouldn't you agree? Outside of Cuba,
+The let me play devil's advocate with you a little bit. The United States has a long reach. We control outside of Cuba, and that's by prior agreement. We pretty much control all within our sphere of influence. I mean, wouldn't you agree? Outside of Cuba,
 
 [00:55:33] Charles R. Smith:  
 Well, vis-a-vis Cuba, we could easily shut it off if we wish. But
@@ -1091,7 +1091,7 @@ And what makes them even more nervous these days is our ballistic missile defens
 Yes, well, that was going to be my next question. What is the state of our ballistic missile defense? Now we've seen some sporadic successes and probably nearly an equal number of failures in trying to stop ballistic missiles.
 
 [01:51:58] Charles R. Smith:  
-Well, I can say the Navy guys are having a pretty good string. They've got nine out of eleven, and the two that missed, I think there was one early on, and then one about two years ago. The SM three, better known as the Standard Missile three, is performing very well. This last test was not just against your regular ballistic missile; it was against a separated warhead with countermeasures, and the SM three interceptor was able to take it out at 100 miles up with no problem, and that's the reason why the Japanese are joining in on the program because they've actually added some of their wonderful technology to the interceptor. I've seen the the Japanese SM three interceptor in action. It is an impressive piece of technology.
+Well, I can say the Navy guys are having a pretty good string. They've got nine out of eleven, and the two that missed, I think there was one early on, and then one about two years ago. The SM three, better known as the Standard Missile three, is performing very well. This last test was not just against your regular ballistic missile; it was against a separated warhead with countermeasures, and the SM three interceptor was able to take it out at 100 miles up with no problem, and that's the reason why the Japanese are joining in on the program because they've actually added some of their wonderful technology to the interceptor. I've seen the Japanese SM three interceptor in action. It is an impressive piece of technology.
 
 [01:52:53] Art Bell:  
 Yeah, I would think the Japanese would be particularly interested in this technology for obvious reasons.
@@ -1349,7 +1349,7 @@ That's right.
 And it wouldn't take much to slip a nuke in a 45-foot container, and bring it in, and either do it in the harbor or distribute it one at a time throughout the trains and trucking system throughout the country. And if something was to go off, there'd be no incoming missile to track the origin of, and nobody would know where it came from.
 
 [02:19:20] Caller 16 (Phil):  
-So who do you retaliate against? So the the threat of mutually assured destruction isn't there because we don't have the other end.
+So who do you retaliate against? So the threat of mutually assured destruction isn't there because we don't have the other end.
 
 [02:19:29] Art Bell:  
 Well, there would be ways of tracking if a nuclear weapon went off and it came from a nation state. We would be aware, ultimately, of where that weapon came from.

@@ -2441,7 +2441,7 @@ Thank you.
 And I'm really blown away too about Major Dames. It's really been on my mind.
 
 [02:02:56] Art Bell:  
-Well, a lot of what he said has been said by others, not as specific as to the details, but has been said by others. You know, coming in the short term, including the Catholic priest we had on, an incredible man named Malachi Martin, and and it just stopped me cold. Interviewing Malachi and hearing him say some of what he said, and he had no way of hearing my previous guests. It just sent chills down my spine, and I didn't even bother stopping and calling attention to it when it occurred. It freaked me out so badly, I just let it go, and I knew the audience was feeling what I was feeling.
+Well, a lot of what he said has been said by others, not as specific as to the details, but has been said by others. You know, coming in the short term, including the Catholic priest we had on, an incredible man named Malachi Martin, and it just stopped me cold. Interviewing Malachi and hearing him say some of what he said, and he had no way of hearing my previous guests. It just sent chills down my spine, and I didn't even bother stopping and calling attention to it when it occurred. It freaked me out so badly, I just let it go, and I knew the audience was feeling what I was feeling.
 
 [02:03:37] Caller 35 (Sandy):  
 Well, I missed that one. I only caught part of it.
@@ -3361,7 +3361,7 @@ Can you pause for a moment?
 I'd be happy to.
 
 [02:40:46] Art Bell:  
-Okay, I began getting the mutated frog stories about about two or three weeks ago.
+Okay, I began getting the mutated frog stories about two or three weeks ago.
 
 [02:40:54] Caller 49:  
 Really?
@@ -3486,7 +3486,7 @@ I don't know about your cat, but my cat, my cat, does.
 Okay. Well, do you think your cat understands now that you're on a thousand radio stations addressing a million people? Or do you think your cat has a concept?
 
 [02:44:33] Art Bell:  
-Well, if if he does, then he can't count because the present count is just coming up on three hundred.
+Well, if he does, then he can't count because the present count is just coming up on three hundred.
 
 [02:44:38] Caller 49:  
 Okay. What do you think your cat has any concept that you're broadcasting, or you're just sitting at a desk talking?

@@ -434,7 +434,7 @@ I believe that the nature of the soul is the divine spark of life, perhaps great
 Still doing it today.
 
 [00:51:02] Robert Ghost Wolf:  
-They're still doing it today, and and we now have so many of these artificial time space continuums existing that people seem to be appearing out of nowhere, disappearing, or they're having strange experiences in the desert where suddenly a ship appears in the middle of
+They're still doing it today, and we now have so many of these artificial time space continuums existing that people seem to be appearing out of nowhere, disappearing, or they're having strange experiences in the desert where suddenly a ship appears in the middle of
 
 [00:51:20] Art Bell:  
 Lake Havasu.
@@ -476,7 +476,7 @@ Sometimes I go back through time. Sometimes I go back to places where there were
 It has been suggested to me by many that what we're doing on this planet now is heading us in a certain direction that will have an effect on people in another dimension, and that one of the reasons we're seeing so many ships, so many craft, is because they want to affect the direction that we're going in for their own good. Anything to that?
 
 [00:55:07] Robert Ghost Wolf:  
-Yes, there is. I think that first of all, this society, which is going through its adolescence right now, is still trying to determine the reality and nature of UFOs and extraterrestrials. Where most of your indigenous cultures accept this as part of life, long since it's long. Yes, long since, and we this is not something new. This has been going on since our beginnings. I mean, the cities of Quetzalcoatl and Egypt, and and the mountains and the pyramids have all been, and they all have stories written in stone about our inner relationship with galactic beings. They all have stories, as Zecharia Sitchin brought out from the Sumerian records.
+Yes, there is. I think that first of all, this society, which is going through its adolescence right now, is still trying to determine the reality and nature of UFOs and extraterrestrials. Where most of your indigenous cultures accept this as part of life, long since it's long. Yes, long since, and we this is not something new. This has been going on since our beginnings. I mean, the cities of Quetzalcoatl and Egypt, and the mountains and the pyramids have all been, and they all have stories written in stone about our inner relationship with galactic beings. They all have stories, as Zecharia Sitchin brought out from the Sumerian records.
 
 [00:55:49] Art Bell:  
 All right, Robert, we've got to hold it there. Stand by. We'll be right back to you. My guest is Robert Ghost Wolf. I'm Art Bell.
@@ -596,7 +596,7 @@ No, it's not. They don't even react to it anymore.
 I know that's amazing, isn't it?
 
 [01:05:53] Robert Ghost Wolf:  
-But if if he wants something heavy, I could give you something heavy.
+But if he wants something heavy, I could give you something heavy.
 
 [01:05:57] Art Bell:  
 Go out right ahead.
@@ -970,7 +970,7 @@ Thank you. I didn't get that myself. What did you just say? Try to get close to 
 Inner self.
 
 [01:32:24] Robert Ghost Wolf:  
-If if everything's heart, art, everything's heart. You know, in the Bible, I think there was a part where Jesus turns around and says to Judas, you know, it's not in the mind, it's in the heart. And and this is what the native people were trying to crack through everywhere. It's all in the heart. It's how we hold compassion. How we hold each other. We're all one family. And with the things that are going to happen over the next three to five years, this world by 1999 is going to be a complete science fiction movie. Everything you ever saw in a Spielberg film will probably be happening.
+If if everything's heart, art, everything's heart. You know, in the Bible, I think there was a part where Jesus turns around and says to Judas, you know, it's not in the mind, it's in the heart. And this is what the native people were trying to crack through everywhere. It's all in the heart. It's how we hold compassion. How we hold each other. We're all one family. And with the things that are going to happen over the next three to five years, this world by 1999 is going to be a complete science fiction movie. Everything you ever saw in a Spielberg film will probably be happening.
 
 [01:32:59] Art Bell:  
 It's moving that way now, Robert.
@@ -1147,7 +1147,7 @@ Okay, okay. Number three, what do you have to say about the Giza Pyramid?
 All right, we'll hold it there. The Giza Pyramid.
 
 [01:40:06] Robert Ghost Wolf:  
-There's a lot more pyramids here in North America than there are in Egypt, and they're bigger. And and the pyramids that you see in Egypt, let's put it this way: from the way I look at the world, the way I've been taught, we began here and went there. It's not that we began there and came here. So what's happening now in this end time everything's coming back home? Everything's coming back to the original source, and the Great Pyramid in Egypt can also be seen in South America. And you're going to see very soon a pyramid appear because of an earthquake in Turkey, and it's going to really shock a lot of things because it's basically going to be intact. It there will be not have been desecrated. You're still going to see the lapis lazuli and everything on the sides of it.
+There's a lot more pyramids here in North America than there are in Egypt, and they're bigger. And the pyramids that you see in Egypt, let's put it this way: from the way I look at the world, the way I've been taught, we began here and went there. It's not that we began there and came here. So what's happening now in this end time everything's coming back home? Everything's coming back to the original source, and the Great Pyramid in Egypt can also be seen in South America. And you're going to see very soon a pyramid appear because of an earthquake in Turkey, and it's going to really shock a lot of things because it's basically going to be intact. It there will be not have been desecrated. You're still going to see the lapis lazuli and everything on the sides of it.
 
 [01:41:00] Art Bell:  
 So there will be more apparent.

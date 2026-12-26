@@ -287,7 +287,7 @@ Well, I don't know how you would go from a very stable planetary system to the t
 Well, to what does Velikovsky attribute the instability that he talks about not that long ago?
 
 [00:33:33] Dave Talbott:  
-Okay, well here now here's the problem when you're approaching something from a historical vantage point like this. It's one thing to say now, look everybody, we have a great deal of evidence available to us. This is evidence in the ground. It's ancient sources and texts. It's a consistent message from many diverse cultures. In no way were the the claims of one culture being prompted by another culture on the other side of the world. But they're giving us the same message about planetary catastrophe.
+Okay, well here now here's the problem when you're approaching something from a historical vantage point like this. It's one thing to say now, look everybody, we have a great deal of evidence available to us. This is evidence in the ground. It's ancient sources and texts. It's a consistent message from many diverse cultures. In no way were the claims of one culture being prompted by another culture on the other side of the world. But they're giving us the same message about planetary catastrophe.
 
 Now it's one thing to begin assimilating that evidence and to see that there's a coherent message there, and to say, well, we have to begin dealing with the fact that there is a coherent message here. They are talking about an overwhelming catastrophe, and they are assigning to Venus the cause of this catastrophe as a comet-like body of a very terrifying sort.
 
@@ -993,7 +993,7 @@ That's a good question. How about that, Dave?
 [01:32:40] Dave Talbott:  
 Well, I published a book called The Saturn Myth in 1980. It was published by Doubleday, and I have a series of volumes. This work has expanded substantially in the last five to seven years, and it will be some time before I can bring those to completion.
 
-But I'm in. I'm with the group right now that is in production on two video documentaries. One is called Velikovsky, and the other is called In Saturn's Shadow. And and that second documentary does highlight the Saturn research. So I'm hoping that through a series of video documentaries, we will be able to save some time in bridging the communications gap here to get a general story out to people, and then that the public published material would follow that.
+But I'm in. I'm with the group right now that is in production on two video documentaries. One is called Velikovsky, and the other is called In Saturn's Shadow. And that second documentary does highlight the Saturn research. So I'm hoping that through a series of video documentaries, we will be able to save some time in bridging the communications gap here to get a general story out to people, and then that the public published material would follow that.
 
 But this is an interest. This is a field in which the interest has been very high now by scholars who have been pursuing the historical material, and I think there is an incredible story that is going to come out in the next few years.
 

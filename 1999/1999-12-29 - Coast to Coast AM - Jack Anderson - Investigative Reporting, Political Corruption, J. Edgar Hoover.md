@@ -1005,7 +1005,7 @@ And he was a real guy.
 And he did exactly what you said he did.
 
 [01:35:59] Jack Anderson:  
-And he was. He was not. He's been portrayed by the political elite here in Washington as as not being too bright.
+And he was. He was not. He's been portrayed by the political elite here in Washington as not being too bright.
 
 [01:36:08] Art Bell:  
 Yeah, I know.

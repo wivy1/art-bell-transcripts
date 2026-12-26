@@ -433,7 +433,7 @@ I can sense that.
 Yeah, it did. It did change me. It did because I now know we're either generations ahead of where we say we are right now, or we're being visited. One of the two is true.
 
 [00:42:46] Glenn Campbell:  
-And the whole thing that really fascinates me, and how I differ from others, is that I'm not looking at the objects in the sky. I am more interested in you and your reaction, and and how humanity reacts to this whole phenomena. Because I think this is key to whether whether and how the truth comes out is how we are willing to respond to it. How whether humanity has the maturity to respond to it and absorb it into our worldview.
+And the whole thing that really fascinates me, and how I differ from others, is that I'm not looking at the objects in the sky. I am more interested in you and your reaction, and how humanity reacts to this whole phenomena. Because I think this is key to whether whether and how the truth comes out is how we are willing to respond to it. How whether humanity has the maturity to respond to it and absorb it into our worldview.
 
 [00:43:14] Art Bell:  
 My guess is no,

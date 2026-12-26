@@ -925,7 +925,7 @@ Richard Hoagland and Scallion. You had Richard Hoagland on, and at one point you
 I don't know. You'd have to ask Richard.
 
 [01:18:19] Caller 16:  
-Oh, okay. I don't. But anyway, it's great. You have all these people on, and and Moira too. She was great, and and you're having Brian O'Leary on. That's really cool. I have him on video.
+Oh, okay. I don't. But anyway, it's great. You have all these people on, and and Moira too. She was great, and you're having Brian O'Leary on. That's really cool. I have him on video.
 
 [01:18:30] Art Bell:  
 Coming up, coming up this Sunday. Yes. Thank you very much. He is a former astronaut, though he did not make it into space. He was scheduled to go on the Mars mission, the one we canceled. We'll be right back. West of the Rockies, you're on the air.
@@ -1846,7 +1846,7 @@ Okay.
 Or what it means.
 
 [02:09:26] Stan Deyo:  
-All right. Well, about oh, I don't know, 90 days ago, the the U.S. Navy declassified some image files that they get that they get off of satellites twice a day.
+All right. Well, about oh, I don't know, 90 days ago, the U.S. Navy declassified some image files that they get that they get off of satellites twice a day.
 
 [02:09:37] Art Bell:  
 Sure.

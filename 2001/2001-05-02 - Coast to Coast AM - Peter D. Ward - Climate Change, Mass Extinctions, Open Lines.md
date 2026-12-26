@@ -2015,7 +2015,7 @@ Well, there's several very interesting books asking what is the carrying capacit
 Well, also they make the argument, maybe properly so, with regard to geography versus number of people. They say there's plenty of room yet. Don't be silly, but they don't talk about feeding all these people and providing services and you know cars and houses and all the things that people want for all these people, exactly. One, one more quick thing. Peter in Colorado Springs, Colorado asks: In light of the vast climatic changes before the appearance of man, and the fact that some ninety percent of greenhouse gases are natural phenomena, how can the four or five percent he says that man produces make any difference at all?
 
 [02:49:50] Peter D. Ward:  
-Yeah, it's a great question. And one of the the spookiest things that I find very counterintuitive is that how could carbon dioxide, which makes up such a tiny percentage of the atmosphere, produce such gigantic climate change?
+Yeah, it's a great question. And one of the spookiest things that I find very counterintuitive is that how could carbon dioxide, which makes up such a tiny percentage of the atmosphere, produce such gigantic climate change?
 
 [02:50:05] Art Bell:  
 Right.

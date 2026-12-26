@@ -985,7 +985,7 @@ Cuba,
 Cuba, and you said you knew things that you didn't know how you knew them because you were never in Cuba, and-
 
 [01:17:30] Art Bell:  
-Well, I saw details of the prison that I was in, and and of the Cuban police and the military, and all these. I've never been to Cuba.
+Well, I saw details of the prison that I was in, and of the Cuban police and the military, and all these. I've never been to Cuba.
 
 [01:17:40] Caller 14:  
 Yeah, but do you think that was a dream of a past life, and do you think you will go to Cuba soon to investigate that?
@@ -1891,7 +1891,7 @@ right?
 Not Dole. I don't perceive a large difference between Dole and Clinton. Harry Browne, I really like, but there are some major differences that cause me pause. The others I don't consider viable, and anyway, there's nobody that absolutely says what I believe, or even comes close enough to cause me to be passionate about going out to cast a vote. So I'm, I'm, I'm really, I'm not a happy camper.
 
 [02:09:25] Caller 25:  
-Yeah, I agree with you, but but the thing is, with this electoral college, it goes the way the state wants to cast their votes, regardless of what the majority vote is, and not necessarily would if if a state had the majority vote for a certain candidate, that doesn't necessarily mean that he's going to get the electoral votes.
+Yeah, I agree with you, but the thing is, with this electoral college, it goes the way the state wants to cast their votes, regardless of what the majority vote is, and not necessarily would if if a state had the majority vote for a certain candidate, that doesn't necessarily mean that he's going to get the electoral votes.
 
 [02:09:50] Art Bell:  
 Well, it could happen that the electoral college would do something that the popular vote indicated they ought not be doing. But I, it's hardly—I don't think it's ever happened. It's a mathematical possibility, I suppose, or something that could occur. But again, that's not the reason that I'm having a problem with my vote.
@@ -3196,7 +3196,7 @@ Well, I heard Pat show up many times with Chuck Harder.
 Yeah. Well, I think that would be part of his downfall, actually.
 
 [03:08:34] Art Bell:  
-Well, I never quite bought into this fear-based business about trade. I was never a real part of that movement, and and I'm still not. But he is an interesting, informed, articulate individual. Thank you very much for the call. even if I don't happen to agree with them. East of the Rockies, you're on the air. Hello.
+Well, I never quite bought into this fear-based business about trade. I was never a real part of that movement, and I'm still not. But he is an interesting, informed, articulate individual. Thank you very much for the call. even if I don't happen to agree with them. East of the Rockies, you're on the air. Hello.
 
 [03:08:56] Caller 46 (Jeff):  
 Yes, Art. Jeff from Smyrna, Tennessee.

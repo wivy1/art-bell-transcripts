@@ -229,7 +229,7 @@ Well, Ann, that's what I was going to ask next. Is there any documentable effect
 Well, that's it. There is no evidence other than what the pets are actually ingesting when they eat these foods, other than the sodium pentobarbital. It's aesthetically disgusting, but as far as serious health effects, no one knows. The only industry that would do any studies on this? Would be the vet colleges or the pet food industry. They wouldn't undertake anything. If they did, we wouldn't know about it. They're the ones that stand to gain the most, as far as like the vets with our pets being ill.
 
 [00:16:01] Art Bell:  
-All right. Suppose I take, even though it's very difficult for me, I take the opposite position just to argue it, and I say, look, these pets are either unwanted or they're ill, and they've been put to sleep, and they do represent protein, and it somehow or another doesn't hurt other dogs and cats to eat dogs and cats, and they don't know what they're doing, and and it is a protein of a sort.
+All right. Suppose I take, even though it's very difficult for me, I take the opposite position just to argue it, and I say, look, these pets are either unwanted or they're ill, and they've been put to sleep, and they do represent protein, and it somehow or another doesn't hurt other dogs and cats to eat dogs and cats, and they don't know what they're doing, and it is a protein of a sort.
 
 [00:16:33] Ann N. Martin:  
 Yes.

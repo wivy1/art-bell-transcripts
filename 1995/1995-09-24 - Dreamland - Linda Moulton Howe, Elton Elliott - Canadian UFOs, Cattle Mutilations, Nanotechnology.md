@@ -653,7 +653,7 @@ Well, that's a very good question. A lot of it's going to depend upon what we do
 Okay,
 
 [00:48:54] Elton Elliott:  
-But I would say I would say right now that that change is a very unsettling thing. The older you get in life, the more that that the things you remember as as a child are comforting to you, and nanotechnology promises radical change and change that that could happen on the order of not years but days, minutes, hours. That's the thing I'm. That's the thing I'm really the most worried about.
+But I would say I would say right now that that change is a very unsettling thing. The older you get in life, the more that that the things you remember as a child are comforting to you, and nanotechnology promises radical change and change that that could happen on the order of not years but days, minutes, hours. That's the thing I'm. That's the thing I'm really the most worried about.
 
 [00:49:23] Art Bell:  
 All right, east of the Rockies. We don't have a lot of time. If you have a quick question, where are you calling from, please?
@@ -755,7 +755,7 @@ Yes.
 I now a computer stores data in the binary code on a disk or on hard drive or whatever. And you're talking about downloading information from a human brain. And what I'm missing here is where has it ever been proven that that information is stored in the brain in hard form like that? Well, this is exactly what cells don't have. Yes or no binary code thing.
 
 [00:58:27] Elton Elliott:  
-This is exactly my concern. This is exactly my concern. When I said that a photograph of a sunset is not a sunset. It's an image of something. And and absolutely that absolutely our minds don't necessarily operate on on off switches. And of course on the other hand with the new work in DNA computers, and if you really want to look at it, which which don't operate on on off but operate off of the the four amino acid bases that's in DNA. If you look at DNA, DNA is in a sense the computer that runs our bodies. So our bodies do operate on different processes.
+This is exactly my concern. This is exactly my concern. When I said that a photograph of a sunset is not a sunset. It's an image of something. And and absolutely that absolutely our minds don't necessarily operate on on off switches. And of course on the other hand with the new work in DNA computers, and if you really want to look at it, which which don't operate on on off but operate off of the four amino acid bases that's in DNA. If you look at DNA, DNA is in a sense the computer that runs our bodies. So our bodies do operate on different processes.
 
 [00:59:01] Caller 7:  
 It runs a frog's body.
@@ -1318,7 +1318,7 @@ Start saving up on water and food, and rely on yourselves. Thank you.
 You're welcome. I
 
 [01:35:54] Elton Elliott:  
-I would second that emotion. I would be I would be concerned. I would be concerned about about the government, I would be concerned about scientists, and I would be concerned in both cases because they're all too human. But as for water, problem with this technology is if you've got small machines that are on the molecular level, you can't hide from them. I mean, they can go through walls; they can get you anywhere, any place. The only solution to this is to develop active shields. The only solution to being overwhelmed by this technology is to be actively involved in it.
+I would second that emotion. I would be I would be concerned. I would be concerned about the government, I would be concerned about scientists, and I would be concerned in both cases because they're all too human. But as for water, problem with this technology is if you've got small machines that are on the molecular level, you can't hide from them. I mean, they can go through walls; they can get you anywhere, any place. The only solution to this is to develop active shields. The only solution to being overwhelmed by this technology is to be actively involved in it.
 
 [01:36:30] Art Bell:  
 I'm already overwhelmed, and I can't figure out whether it means that we're living in the last great days or the last of the bad days. I don't know which it is.

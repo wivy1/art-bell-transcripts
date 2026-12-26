@@ -331,7 +331,7 @@ Now listen, I don't, I'm, I don't know how they.
 Radical.
 
 [00:22:29] James Hughes:  
-You know, don't know how they arrived at the the reduction by ten percent.
+You know, don't know how they arrived at the reduction by ten percent.
 
 [00:22:34] Art Bell:  
 Now, is that every week they reduce it that much?
@@ -967,7 +967,7 @@ Absolutely. Have you ever seen anybody in a modern Hollywood movie dial nine one
 No.
 
 [00:50:28] David Brin:  
-If they show up, if the cops show up on time and they look effective, then they're in the hands of the bad guy. If they show up late and stumble around, then they're honest. So I got sick of all that, and and so my trademark in my novels is if there's something new, instead of it being monopolized by some secret government agency or some cliched corporation or mad scientist, instead do with it what we do as a civilization.
+If they show up, if the cops show up on time and they look effective, then they're in the hands of the bad guy. If they show up late and stumble around, then they're honest. So I got sick of all that, and so my trademark in my novels is if there's something new, instead of it being monopolized by some secret government agency or some cliched corporation or mad scientist, instead do with it what we do as a civilization.
 
 [00:50:59] Art Bell:  
 It's part of society. It's just part.
@@ -1162,7 +1162,7 @@ Mm-hmm. They take initiative.
 They sure do.
 
 [01:04:18] David Brin:  
-And that's what these people did. And the interesting thing is, you keep running into Luddites who say that these new technologies are threatening our freedom and threatening to bring us Big Brother, when every day the cell phones, the cameras, everything pervades more into the hands of the peoples than it is into the hands of corporations and government. Every day we become more agile with this technology, quicker than the government is getting. I mean, pretty soon all these airplanes that they're developing for the squad commanders and things like that, and platoon commanders, the little little little handhelds that'll go behind a bush and see where the sniper is. Well, that's going to be very valuable. But how many more years before that's in Radio Shack? And we're going to have to adjust as a people. But there ain't no way we're going to have a dictatorship under those circumstances, we may be slaughtering each other over over these spy planes. But there's no way that that Big Brother is going to have a monopoly a monopoly on seeing.
+And that's what these people did. And the interesting thing is, you keep running into Luddites who say that these new technologies are threatening our freedom and threatening to bring us Big Brother, when every day the cell phones, the cameras, everything pervades more into the hands of the peoples than it is into the hands of corporations and government. Every day we become more agile with this technology, quicker than the government is getting. I mean, pretty soon all these airplanes that they're developing for the squad commanders and things like that, and platoon commanders, the little little little handhelds that'll go behind a bush and see where the sniper is. Well, that's going to be very valuable. But how many more years before that's in Radio Shack? And we're going to have to adjust as a people. But there ain't no way we're going to have a dictatorship under those circumstances, we may be slaughtering each other over these spy planes. But there's no way that that Big Brother is going to have a monopoly a monopoly on seeing.
 
 [01:05:25] Art Bell:  
 But you do understand the need, at least right now, for increased security at airports, that kind of thing.
@@ -1764,7 +1764,7 @@ Well, that may very well be, Art, but here's the quandary that both Phil and guy
 Oh sure.
 
 [01:46:01] David Brin:  
-And so what I've done is I've backed off and I've talked about, for instance, the execrably stupid behavior that these UFOs suppose. If any of these sightings are true, the behavior described is stupid. And and the whole business of Roswell, three generations of our very best people. These, if you've ever known the very best engineers and scientists, they're the most libertarian people you've ever met. They might keep something secret if there's a good reason. But like those people on United Airlines 93, they were they're Americans who believe, show me a reason.
+And so what I've done is I've backed off and I've talked about, for instance, the execrably stupid behavior that these UFOs suppose. If any of these sightings are true, the behavior described is stupid. And the whole business of Roswell, three generations of our very best people. These, if you've ever known the very best engineers and scientists, they're the most libertarian people you've ever met. They might keep something secret if there's a good reason. But like those people on United Airlines 93, they were they're Americans who believe, show me a reason.
 
 [01:46:52] Art Bell:  
 Well, this thing that flew over myself and my wife sound sound soundlessly. Soundlessly, I might add. I mean, what do you believe about that? You don't believe that we have anti-gravitic technology.
@@ -2369,7 +2369,7 @@ Well, I tried to limit it down to two. I won't even mention.
 Well, limit it to
 
 [02:28:14] Caller 5 (Steve):  
-Whether, as a kid, I grew up on a ranch and caught a fledgling sparrowhawk, and and since it's a falcon, tried to train it. And I always thought how wonderful it would be if it was smart enough through some surgery to be smart. And after raising a lot of pigs and hogs, one of our hogs was so intelligent he knew how to short out the electric fence to escape. And if we get to the point where we can uplift animals, and someone goes and starts uplifting produce animals like cows or hogs, what what kind of repercussions would that have for the produce industry? And also the probability of when we actually do, or if we actually do get into space, will it be? Do you think it could be possible that it'd be more like Star Trek meets Call of Cthulhu? In other words, there'd be hideous intelligence out there that their minds are so strange and psychology so foreign that it would just short circuit our ability to comprehend them.
+Whether, as a kid, I grew up on a ranch and caught a fledgling sparrowhawk, and since it's a falcon, tried to train it. And I always thought how wonderful it would be if it was smart enough through some surgery to be smart. And after raising a lot of pigs and hogs, one of our hogs was so intelligent he knew how to short out the electric fence to escape. And if we get to the point where we can uplift animals, and someone goes and starts uplifting produce animals like cows or hogs, what what kind of repercussions would that have for the produce industry? And also the probability of when we actually do, or if we actually do get into space, will it be? Do you think it could be possible that it'd be more like Star Trek meets Call of Cthulhu? In other words, there'd be hideous intelligence out there that their minds are so strange and psychology so foreign that it would just short circuit our ability to comprehend them.
 
 [02:29:25] David Brin:  
 Two excellent questions, boy. You have great listeners, Art.

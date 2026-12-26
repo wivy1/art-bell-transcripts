@@ -50,7 +50,7 @@ And it's a traditional recognition. It's a thought process. You probably think, 
 That's true.
 
 [00:05:16] Fred Bell:  
-Yeah, but what happens is the whole illusion of this form that we're into, this matter in space, you know, is taking place in a period of what we call time, so we can reference ourselves to it. If you were to imagine time as as something in space, you can imagine it as like a comet, and we are in the nose of the comet, in the front part of the comet, and behind us is the past. So the energy of the past is trailing behind us. So the easiest thing for time travelers to do would be go into the past. There is no future on the physical plane to time. There's absolutely none at all. But if you start to realize the next level of consciousness, where humans go after they're running around on the physical plane. At the end of the day, they go to sleep and they go into a dream world, which is called the astral plane. On the astral plane, we dream about probability. We dream about things that could happen, things that have happened, and there's a whole battery or consciousness of energy there, occupying a different time. So if we were to go into the future, we would only be experiencing a series of probabilities that could happen based on what's going on in the present.
+Yeah, but what happens is the whole illusion of this form that we're into, this matter in space, you know, is taking place in a period of what we call time, so we can reference ourselves to it. If you were to imagine time as something in space, you can imagine it as like a comet, and we are in the nose of the comet, in the front part of the comet, and behind us is the past. So the energy of the past is trailing behind us. So the easiest thing for time travelers to do would be go into the past. There is no future on the physical plane to time. There's absolutely none at all. But if you start to realize the next level of consciousness, where humans go after they're running around on the physical plane. At the end of the day, they go to sleep and they go into a dream world, which is called the astral plane. On the astral plane, we dream about probability. We dream about things that could happen, things that have happened, and there's a whole battery or consciousness of energy there, occupying a different time. So if we were to go into the future, we would only be experiencing a series of probabilities that could happen based on what's going on in the present.
 
 [00:06:30] Art Bell:  
 Okay, so let me boil this down. Yeah. We live in the now, the here and now, the physical plane.
@@ -414,7 +414,7 @@ Well, yeah, you know, you got to understand now. When you say I built something 
 No, I'm with you. So yeah,
 
 [00:25:15] Fred Bell:  
-So I built it in the backyard, and it was pretty large. It was about about twenty feet tall, and because it had to have a large acceleration tube in the center of it, you had we had to get a lot of energy going in the center of it, and what I did is I used a trick that I learned in laser research because I do an awful lot of work at the present with lasers, and lasers are in effect demonstrating interdimensional time travel in their operation. The way they create a photon from the astral energies to the physical plane, bringing coherent light down here, because the astral energies would be a coherent light source. Like for example, if you were to hold a prism in the sunlight, you're going to get seven colors from it.
+So I built it in the backyard, and it was pretty large. It was about twenty feet tall, and because it had to have a large acceleration tube in the center of it, you had we had to get a lot of energy going in the center of it, and what I did is I used a trick that I learned in laser research because I do an awful lot of work at the present with lasers, and lasers are in effect demonstrating interdimensional time travel in their operation. The way they create a photon from the astral energies to the physical plane, bringing coherent light down here, because the astral energies would be a coherent light source. Like for example, if you were to hold a prism in the sunlight, you're going to get seven colors from it.
 
 [00:25:57] Art Bell:  
 Right.
@@ -873,7 +873,7 @@ Yeah. Well, I became radioactive a few times, and that's how I learned about you
 You became radioactive.
 
 [00:50:52] Fred Bell:  
-Yeah, I was overexposed to radiation several times, and I had I had the proper genetics to be able to. of this, and I was very young when all this was going on, and and you got to realize when I was 16 years old when I was doing some of this stuff, and immediately when I was age of going in the service, they immediately put me in the Air Force and continued my education. So I started when I was 14 years old doing these kinds of things, and my career in the government lasted until I was almost 30. So I mean I had this whole track, this whole time of taking these ideas and going further and further and further and further.
+Yeah, I was overexposed to radiation several times, and I had I had the proper genetics to be able to. of this, and I was very young when all this was going on, and you got to realize when I was 16 years old when I was doing some of this stuff, and immediately when I was age of going in the service, they immediately put me in the Air Force and continued my education. So I started when I was 14 years old doing these kinds of things, and my career in the government lasted until I was almost 30. So I mean I had this whole track, this whole time of taking these ideas and going further and further and further and further.
 
 [00:51:30] Art Bell:  
 What did you do for NASA?
@@ -1800,7 +1800,7 @@ Right.
 So I don't think he could have confirmed or denied what Ed Dames had to say. But listen, Tim, one more time, I want to give you a chance. You're in Denver, and you've got a club there, devoted to this program.
 
 [01:39:59] Caller 9 (Tim):  
-Right. It's not devoted to you personally. Sorry. That's good. It's devoted to the show, and and it's kind of an extension. It gives people an opportunity to get together and discuss the topics and the guests that you have on the show.
+Right. It's not devoted to you personally. Sorry. That's good. It's devoted to the show, and it's kind of an extension. It gives people an opportunity to get together and discuss the topics and the guests that you have on the show.
 
 [01:40:14] Art Bell:  
 That's good. I wouldn't want it devoted to me.

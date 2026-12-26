@@ -681,7 +681,7 @@ When you say there've been developments in physics and other sciences and areas,
 Exactly. Yeah, things that I've learned and things that that were told to me, and things that you know people are experiencing out there. Things that to a primitive level society, and I would call Earth that because we haven't even yet reached the point where we can contain and control the energies of our own natural resources, let alone the sun. And these people are are from a class three civilization, which has the power to harness billions of suns.
 
 [01:01:53] Art Bell:  
-Now, the the class zero to class three civilization thing, as you're well aware, is from Dr. Michio Kaku, who I'm going to have, by the way, back on the 19th, I think. But I'm sure that's where you're drawing this general generality.
+Now, the class zero to class three civilization thing, as you're well aware, is from Dr. Michio Kaku, who I'm going to have, by the way, back on the 19th, I think. But I'm sure that's where you're drawing this general generality.
 
 [01:02:05] Robert D. Miles:  
 Yeah, and and it's as you're absolutely right that there that he has talked about that in his book *Hyperspace*.
@@ -1536,7 +1536,7 @@ All right. In the beginning of the program, I took quite a special effort to, wh
 Yeah, I can appreciate those kind of comments, and I'm quite prepared for it, Art.
 
 [01:50:08] Art Bell:  
-Well, all right, the briefing now. So, forget. I guess you can't forget, but there's federation politics. There they are. What does Earth have to do with all of this? Everything is under control. Where, where is Earth headed with all of this? And and did they show you our future, our past, our present predicament? I mean, what's the deal?
+Well, all right, the briefing now. So, forget. I guess you can't forget, but there's federation politics. There they are. What does Earth have to do with all of this? Everything is under control. Where, where is Earth headed with all of this? And did they show you our future, our past, our present predicament? I mean, what's the deal?
 
 [01:50:36] Robert D. Miles:  
 Yeah. Not only did they show me the past, they showed us the possible future. And I think this is the important thing: is that we can change the future. We have.
@@ -1958,7 +1958,7 @@ Yeah,
 *Lost Secrets of the Sacred Ark* talks about how you know down through the antiquity, you know, you have to ask yourself why did all these pharaohs surround themselves with gold? What what about this arm, the monatomic gold?
 
 [02:16:52] Art Bell:  
-All right. Yeah, I'll give you. I'll give you this. I'll give you this, Robert. Listen, gold is, and every human I think can relate to this. I don't consider myself gold crazy, but but when you hold a gold coin in your hand, or you hold us a solid gold chunk in your hand. There's something that can't even be explained about the reaction that human beings have to that. It is like there's some ancient, buried something about gold that puts it in a separate category. You can hold gold and it feels ooh so special. So there is that.
+All right. Yeah, I'll give you. I'll give you this. I'll give you this, Robert. Listen, gold is, and every human I think can relate to this. I don't consider myself gold crazy, but when you hold a gold coin in your hand, or you hold us a solid gold chunk in your hand. There's something that can't even be explained about the reaction that human beings have to that. It is like there's some ancient, buried something about gold that puts it in a separate category. You can hold gold and it feels ooh so special. So there is that.
 
 [02:17:36] Robert D. Miles:  
 Yeah, and I invite your listeners to you know do some research that's being done you know like by Hal Puthoff and by other individuals on on the power of this monoatomic gold and and the fact that it's been used in ancient civilizations down since recorded time, and we as individuals you know have a requirement for gold within our system to be able to help make, if you would, the vibrational leap into some of these other dimensions, and a lot of this information I think will be forthcoming in the future because science is working on it now. The quantum physicists are dealing with it, you know, on a day to day basis, and they're discovering that it has amazing properties.
@@ -2467,7 +2467,7 @@ Well,
 There's a lot of good.
 
 [02:44:40] Art Bell:  
-In fact, there is an argument, Robert, that you're going to have to deal with, and the fact is that it's brutal. But if if you were to have a movie in which the central message had no threat in it, the central message only had the world can be full of peace and love and cooperation and all of this can replace wars and killing and the strife that humanity goes through. That movie wouldn't get to first base, baby. It wouldn't get to first base.
+In fact, there is an argument, Robert, that you're going to have to deal with, and the fact is that it's brutal. But if you were to have a movie in which the central message had no threat in it, the central message only had the world can be full of peace and love and cooperation and all of this can replace wars and killing and the strife that humanity goes through. That movie wouldn't get to first base, baby. It wouldn't get to first base.
 
 [02:45:11] Robert D. Miles:  
 I agree with you, and there's definitely a threat. Threat is the Federation, and the threat is the catastrophe that faces planet Earth.

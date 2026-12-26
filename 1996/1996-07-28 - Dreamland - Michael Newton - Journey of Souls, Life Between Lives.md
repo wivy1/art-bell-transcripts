@@ -41,7 +41,7 @@ He he didn't come to me particularly for past lives at all. Or I think I would h
 Right.
 
 [00:03:56] Michael Newton:  
-So I felt that I could work with that, and we could deal with some of those events that happened early on in his life that he couldn't recall, and and I could work in his subconscious mind for that. It turned out this particular subject went in very deep, very quickly. He was very somnambulistic. He's is what we call a subject that is a very excellent hypnosis subject because they almost get ahead of you. They go so deeply, so quickly. I finally, in frustration, after working with his childhood a long time, asked him to go to the source of his pain, and come to find out that he's on the battlefields of France in World War One, so you know, being the skeptic that I am, the pragmatist that I am, the poor man is dying in the mud, and I'm asking him about his name, rank, and serial number.
+So I felt that I could work with that, and we could deal with some of those events that happened early on in his life that he couldn't recall, and I could work in his subconscious mind for that. It turned out this particular subject went in very deep, very quickly. He was very somnambulistic. He's is what we call a subject that is a very excellent hypnosis subject because they almost get ahead of you. They go so deeply, so quickly. I finally, in frustration, after working with his childhood a long time, asked him to go to the source of his pain, and come to find out that he's on the battlefields of France in World War One, so you know, being the skeptic that I am, the pragmatist that I am, the poor man is dying in the mud, and I'm asking him about his name, rank, and serial number.
 
 [00:04:43] Art Bell:  
 Yes, doctor, it must have raised even being a doubter. It must have raised the hairs on the back of your neck to suddenly, yeah,
@@ -59,7 +59,7 @@ Are many past life regressionists who I've talked to who have difficulty with th
 The life that we live between lives. All right. We will come to that. Let me ask you a little bit about the nature of our soul before we can understand where it moves and so forth and so on. And we should understand or try to understand a little of the nature of what we call the soul or the energy that that that that lives beyond. What what is it? Do you think?
 
 [00:06:29] Michael Newton:  
-Well, you know, Art, we can't really define the soul in a physical way, and and any attempts to do so kind of limits something that is almost divine. And I mean, it is divine, if you will. And not being a religious person, I think I can say that. I see, you know, I find it hard to describe the soul of the people, but I frankly see it as an intelligent life force, perhaps similar similar to electromagnetic energy. What I have spent years trying to understand is how a soul joins with a human body to interface with the brain of that body, so that in fact a soul's character can meld with the personality of the host body in terms of the life we live and understanding, you know, why that soul chose this particular body to live its life. And this has been what has been so challenging, challenging to me in terms of psychotherapy.
+Well, you know, Art, we can't really define the soul in a physical way, and any attempts to do so kind of limits something that is almost divine. And I mean, it is divine, if you will. And not being a religious person, I think I can say that. I see, you know, I find it hard to describe the soul of the people, but I frankly see it as an intelligent life force, perhaps similar similar to electromagnetic energy. What I have spent years trying to understand is how a soul joins with a human body to interface with the brain of that body, so that in fact a soul's character can meld with the personality of the host body in terms of the life we live and understanding, you know, why that soul chose this particular body to live its life. And this has been what has been so challenging, challenging to me in terms of psychotherapy.
 
 [00:07:35] Art Bell:  
 Do we do we have a choice
@@ -191,7 +191,7 @@ Yeah.
 Would it would would you then conclude that they knew they were going to die?
 
 [00:18:46] Michael Newton:  
-That would be very presumptuous of me to say. I may have suspicions that some of them did. Others felt, though, from the history that I've read of this era, that in fact, if they were complaisant, the Germans would treat them with mercy. But if they resisted, they would be immediately killed. So it's another variable, Art, that would be difficult for us to analyze unless unless we knew the circumstances of the commandants of the camps or the individuals went to time and place and those kinds of things.
+That would be very presumptuous of me to say. I may have suspicions that some of them did. Others felt, though, from the history that I've read of this era, that in fact, if they were complaisant, the Germans would treat them with mercy. But if they resisted, they would be immediately killed. So it's another variable, Art, that would be difficult for us to analyze unless we knew the circumstances of the commandants of the camps or the individuals went to time and place and those kinds of things.
 
 [00:19:17] Art Bell:  
 All right, doctor, hold it right there. We are indeed in a very difficult area. But then again, that's why we're here. Break at the top of the hour. This is Dreamland. We'll be right back. All right, he's not the one with the apple, but here he is again, Doctor Michael Newton. Doctor Newton, welcome back.
@@ -286,7 +286,7 @@ And so, you know, we are our biological clocks are set up for you know time. Thi
 [00:28:17] Michael Newton:  
 So
 
-You know we're geared to this, Art, but the truth is that when we are spirits and in the spirit world, time is used as a tool for lesson learning. Some of the more profound thinkers tell us that our reality is not reality at all. It is that spirit when we are in a spiritual state that is true reality, and and I'm sure there have been people on your show who've talked about the Australian Aborigine who believe that a dream time is what is real,
+You know we're geared to this, Art, but the truth is that when we are spirits and in the spirit world, time is used as a tool for lesson learning. Some of the more profound thinkers tell us that our reality is not reality at all. It is that spirit when we are in a spiritual state that is true reality, and I'm sure there have been people on your show who've talked about the Australian Aborigine who believe that a dream time is what is real,
 
 [00:28:48] Art Bell:  
 And
@@ -346,7 +346,7 @@ You
 Don't. And let me just let's talk just for a little bit here, Art, about the validity of hypnosis. And I'm glad you're bringing it up because there must be many skeptical listeners tonight,
 
 [00:33:25] Michael Newton:  
-Of course, who are wondering about my methods for learning this information. Now, first of all, people don't dream or hallucinate. They report what they see as literal observations. I mean, it would like it would be like I would be giving someone a shot of scopolamine. They do not tell falsehoods in terms of what they believe. In other words, they may misinterpret what they believe to be the truth, but they believe it to be the truth. Now, people don't dream in chronological order, and there's many other checks and balances in terms of hypnosis. But but basically, it's a study of human behavior and how strict you want to take on scientific proof or rules of evidence really depends on your willingness to accept or reject self reports as data. And that's what I'm getting is self reports.
+Of course, who are wondering about my methods for learning this information. Now, first of all, people don't dream or hallucinate. They report what they see as literal observations. I mean, it would like it would be like I would be giving someone a shot of scopolamine. They do not tell falsehoods in terms of what they believe. In other words, they may misinterpret what they believe to be the truth, but they believe it to be the truth. Now, people don't dream in chronological order, and there's many other checks and balances in terms of hypnosis. But basically, it's a study of human behavior and how strict you want to take on scientific proof or rules of evidence really depends on your willingness to accept or reject self reports as data. And that's what I'm getting is self reports.
 
 [00:34:14] Art Bell:  
 All right, but if you ask somebody specifically, have you ever lived in another dimension or on another planet? Are you not, in effect, suggesting an avenue of flight of fancy?
@@ -496,7 +496,7 @@ But they are here for the duration. I don't want to take away from the fact that
 All right, this sort of comes out of nowhere, and I, if I could remember the source, I would quote it. Maybe you have heard something about it, or maybe the rumor exists in your field of research. There have been a number of scientists who have actually measured at the moment of death about a three-ounce reduction in weight. Are you familiar with that story, urban legend, or I don't know what it is?
 
 [00:48:44] Michael Newton:  
-I've seen it in print, and I find it, you know, very interesting. It's a physiological kind of thing that you know is way out of my field, but I don't see why it may not have some validity. If, for example, we do our forms of light energy, it is possible that upon leaving the human body, we make it infinitesimally, fractionally lighter. I mean, it's possible. I can't speak to the issue because it's not my field, and and I'm really not qualified to respond on it. But this is just a gut feeling I have about it, Art.
+I've seen it in print, and I find it, you know, very interesting. It's a physiological kind of thing that you know is way out of my field, but I don't see why it may not have some validity. If, for example, we do our forms of light energy, it is possible that upon leaving the human body, we make it infinitesimally, fractionally lighter. I mean, it's possible. I can't speak to the issue because it's not my field, and I'm really not qualified to respond on it. But this is just a gut feeling I have about it, Art.
 
 [00:49:22] Art Bell:  
 All right, you've seen it in print as well.
@@ -616,7 +616,7 @@ You are not condemned, I find, when returning to the spirit world for ending a l
 All right.
 
 [00:58:46] Michael Newton:  
-So there is justice upstairs, and and this is one area in which I see it very definitely.
+So there is justice upstairs, and this is one area in which I see it very definitely.
 
 [00:58:54] Art Bell:  
 But life dishes out many forms of suffering.

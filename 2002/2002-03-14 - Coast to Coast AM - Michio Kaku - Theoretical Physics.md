@@ -1338,7 +1338,7 @@ Well, we have to take some of his crazy ideas more seriously. You know, people l
 Yes.
 
 [01:29:17] Michio Kaku:  
-And now we find out that it is the dominant form of energy in the universe. You can go to any physics journal, any physics journal on the earth now, and read about dark energy, and there it is. It's perhaps the dominant form of energy in the universe. It's perhaps a hundred times more energetic than the amount of matter that you see around you. So when you look at the the hundred chemicals that make up the universe, the elements, realize that that is only a fraction, about 1%, of the actual energy of the universe, which is dwarfed by something called dark matter, and which in turn is dwarfed by dark energy, which is the energy of nothing.
+And now we find out that it is the dominant form of energy in the universe. You can go to any physics journal, any physics journal on the earth now, and read about dark energy, and there it is. It's perhaps the dominant form of energy in the universe. It's perhaps a hundred times more energetic than the amount of matter that you see around you. So when you look at the hundred chemicals that make up the universe, the elements, realize that that is only a fraction, about 1%, of the actual energy of the universe, which is dwarfed by something called dark matter, and which in turn is dwarfed by dark energy, which is the energy of nothing.
 
 [01:29:53] Art Bell:  
 Well, of course, we all know that Tesla's documents were seized. I mean, the government came rushing in and took all he had and took it away someplace or another.

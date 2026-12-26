@@ -149,7 +149,7 @@ Yeah, one thing that you and I have never really covered on the air extensively 
 I call it hyperdimensional weather.
 
 [00:16:50] Art Bell:  
-Hyperdimensional weather. Yeah. Another is the New York Times article I sent you, which seems to absolutely say that the the fish damage we're now seeing is has been positively and absolutely linked to ultraviolet radiation, a result of the ozone hole.
+Hyperdimensional weather. Yeah. Another is the New York Times article I sent you, which seems to absolutely say that the fish damage we're now seeing is has been positively and absolutely linked to ultraviolet radiation, a result of the ozone hole.
 
 [00:17:10] Richard C. Hoagland:  
 Well, some of it.

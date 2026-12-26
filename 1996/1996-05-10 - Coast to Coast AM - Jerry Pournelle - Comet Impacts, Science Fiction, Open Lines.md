@@ -119,7 +119,7 @@ About? Days or weeks doesn't do it. It would take a couple of years to develop t
 You know,
 
 [00:26:23] Jerry Pournelle:  
-If you had a crash program and you threw everything at it and you try to do it, who knows? I, I, I, I am sort of an unofficial advisor to NASA on a lot of things, and I know something about our capabilities. And if if you just went all out for everything, you might get something up there. You, you, what you're trying to do, of course, is to get enough explosive force at the center of gravity of whatever's coming at you to aim it in a slightly different direction.
+If you had a crash program and you threw everything at it and you try to do it, who knows? I, I, I, I am sort of an unofficial advisor to NASA on a lot of things, and I know something about our capabilities. And if you just went all out for everything, you might get something up there. You, you, what you're trying to do, of course, is to get enough explosive force at the center of gravity of whatever's coming at you to aim it in a slightly different direction.
 
 [00:26:56] Art Bell:  
 Well, if it was an iron, a piece of iron.

@@ -363,7 +363,7 @@ All right. So how do we blow the lid off it? I mean, if you're convinced, you so
 Thank you.
 
 [00:31:53] Art Bell:  
-As, as a result of all your investigation, are you absolutely convinced, or just about convinced, or what is your confidence level that that Roswell was extraterrestrial in origin?
+As a result of all your investigation, are you absolutely convinced, or just about convinced, or what is your confidence level that that Roswell was extraterrestrial in origin?
 
 [00:32:04] Kevin Randle:  
 There is no doubt in my mind that Roswell was extraterrestrial, and it's based on talking to the eyewitnesses. It's based on trying to find an alternative explanation that just does not fit all the facts. When we bring all the facts into play, there is no other explanation other than extraterrestrial.
@@ -634,7 +634,7 @@ But it's clearly not us because we can't do it.
 Well, there are a lot of people who speculate that there have been prior civilizations, that there have been cycles here on Earth when man has come and man has gone, generally because of polar shifts and other great Earth changes that have occurred. What do you think of that theory?
 
 [00:52:01] Kevin Randle:  
-I - it's, it's again, it's an interesting theory, and I know that I used to study what was called OOPs, out-of-place things, out-of-place artifacts, and, and these were nails found in solid rock or the spark plug found in the geode, that sort of thing, things that, that clearly shouldn't be there but are in fact there.
+I - it's, it's again, it's an interesting theory, and I know that I used to study what was called OOPs, out-of-place things, out-of-place artifacts, and these were nails found in solid rock or the spark plug found in the geode, that sort of thing, things that, that clearly shouldn't be there but are in fact there.
 
 [00:52:21] Art Bell:  
 Right.

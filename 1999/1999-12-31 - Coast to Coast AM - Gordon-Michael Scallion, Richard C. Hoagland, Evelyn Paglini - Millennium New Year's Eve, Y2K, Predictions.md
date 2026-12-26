@@ -224,7 +224,7 @@ This is from page 260 in Notes from the Cosmos. The question that I had asked my
 Bending time,
 
 [00:33:48] Gordon-Michael Scallion:  
-So as to provide a process for initiation. However, the manner in which this was accomplished provided other benefits for its people. These varied from increased crop yield, weather control, form of electrical power, and a learning institute for the study of the heavens, astronomy, astrology, and cosmic forces, mathematics, chemistry, inner world dimensions, and the seven levels of initiation. All of these were part of its design. So, it would be kind of like Polymar, in one sense. And in doing that, these people were, if we were to look at them with our today, they would almost seem to be blinking off and on. In my visions, when I've looked back at that time period, they're not as dense physically in matter. They're somewhat lighter. They're, you know, the Atlanteans that I see on that site look very similar to Native American Indians. The only way I can describe them: a little taller, perhaps, and lighter colored hair, kind of a blue gray eyes, and a little taller, but but very similar feature wise to Native Americans.
+So as to provide a process for initiation. However, the manner in which this was accomplished provided other benefits for its people. These varied from increased crop yield, weather control, form of electrical power, and a learning institute for the study of the heavens, astronomy, astrology, and cosmic forces, mathematics, chemistry, inner world dimensions, and the seven levels of initiation. All of these were part of its design. So, it would be kind of like Polymar, in one sense. And in doing that, these people were, if we were to look at them with our today, they would almost seem to be blinking off and on. In my visions, when I've looked back at that time period, they're not as dense physically in matter. They're somewhat lighter. They're, you know, the Atlanteans that I see on that site look very similar to Native American Indians. The only way I can describe them: a little taller, perhaps, and lighter colored hair, kind of a blue gray eyes, and a little taller, but very similar feature wise to Native Americans.
 
 [00:35:09] Art Bell:  
 What destroyed Atlantis? All right, you said Earth changes. I mean, did it virtually sink beneath the sea? What happened?
@@ -437,7 +437,7 @@ It is part of it. It's according to the American Red Cross. This is the 1999 was
 They've had a lot of work lately.
 
 [01:03:35] Gordon-Michael Scallion:  
-Well, I mean, look at the you know we've got we've got the unbelievable floods that just occurred Venezuela. And and we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and and cyclones, and you know, and then the floods we had in North Carolina, and and even in your state. One of the things that I said last time I was on your show is that we would see water in Nevada, and and so you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
+Well, I mean, look at the you know we've got we've got the unbelievable floods that just occurred Venezuela. And we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and and cyclones, and you know, and then the floods we had in North Carolina, and and even in your state. One of the things that I said last time I was on your show is that we would see water in Nevada, and and so you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
 
 [01:04:30] Art Bell:  
 I know,
@@ -485,7 +485,7 @@ Yep. Wow. A very, very slight one. It's, it isn't the well pronounced multiple c
 Well, surprisingly, even shockingly, I don't know if you caught this story the other day, but the chief U.S. meteorological person and the chief in the United Kingdom both sent out an unprecedented joint joint statement saying climate change has now entered a rapid stage. It's changing rapidly, and that's amazing for them to say.
 
 [01:07:13] Gordon-Michael Scallion:  
-It is, and utility companies now, when you get your bills, have little notes with them saying that due to this current sunspot cycle twenty-three, that there may be outages, and and they go on to even tell you why. The last time we had the cycle, the numbers were not, you know, they weren't very high. But the grid network wasn't as interconnected as it is now, and so, you know, we're very vulnerable now. We have we have a lot of, a lot of wire out there strung up like a huge antenna, and so, it's the sun going through a much larger cycle than the than its 22-year cycle, or what is known as the 11-year sunspot cycle.
+It is, and utility companies now, when you get your bills, have little notes with them saying that due to this current sunspot cycle twenty-three, that there may be outages, and they go on to even tell you why. The last time we had the cycle, the numbers were not, you know, they weren't very high. But the grid network wasn't as interconnected as it is now, and so, you know, we're very vulnerable now. We have we have a lot of, a lot of wire out there strung up like a huge antenna, and so, it's the sun going through a much larger cycle than the than its 22-year cycle, or what is known as the 11-year sunspot cycle.
 
 [01:08:00] Art Bell:  
 More cycles within cycles.
@@ -644,7 +644,7 @@ We could see a shifting of seasons, for example. It could be that severe.
 Well, how else do they account for the woolly mammoths with the green things in their mouths and bellies that they have found in the ice? I mean, there is how else could you account for that?
 
 [01:24:42] Gordon-Michael Scallion:  
-Well, it depends on what what scientific group is studying it. There is no consensus whatsoever. It's one of those enigmas like the Great Pyramid. But you know, you do know one thing. One of the things they do know is they know when it happened. I mean, first it was well, last Ice Age was at this date, you know, plus or minus two, three thousand years. Now, then they got it down to well, it happened within a couple of years. Now they're at the point where they know exactly, almost to the week, when those mammoths died. And they knew that because the buttercups, the things they were feeding on at that time, they knew when they would be in bloom. So by studying the seeds, they were able to tell, you know, know the month it would be in. They were able to tell several things by studying many of them, and from that study, they know that snow piled up. You know, so so extensive that that they just kept walking on top of each other and stacking them up like cordwood. And so something happened, twelve thousand years ago, eleven thousand five hundred years ago, that changed weather patterns to shift instantly. I believe that what happened is that when the plate that was supporting Atlantis let go, it entirely disrupted the magnetic field and also the jet stream, the Gulf Stream. The Gulf Stream at that time would have went to the east and around the Antarctic and up the African coast. So immediately you changed the ocean currents, you changed the magnetic field, and so you are now changing the weather. And it just sucked in all the cold air from the the Arctic, just drove it in, and created a whole new ecosystem. And it stabilized itself, and it's been that way ever since.
+Well, it depends on what what scientific group is studying it. There is no consensus whatsoever. It's one of those enigmas like the Great Pyramid. But you know, you do know one thing. One of the things they do know is they know when it happened. I mean, first it was well, last Ice Age was at this date, you know, plus or minus two, three thousand years. Now, then they got it down to well, it happened within a couple of years. Now they're at the point where they know exactly, almost to the week, when those mammoths died. And they knew that because the buttercups, the things they were feeding on at that time, they knew when they would be in bloom. So by studying the seeds, they were able to tell, you know, know the month it would be in. They were able to tell several things by studying many of them, and from that study, they know that snow piled up. You know, so so extensive that that they just kept walking on top of each other and stacking them up like cordwood. And so something happened, twelve thousand years ago, eleven thousand five hundred years ago, that changed weather patterns to shift instantly. I believe that what happened is that when the plate that was supporting Atlantis let go, it entirely disrupted the magnetic field and also the jet stream, the Gulf Stream. The Gulf Stream at that time would have went to the east and around the Antarctic and up the African coast. So immediately you changed the ocean currents, you changed the magnetic field, and so you are now changing the weather. And it just sucked in all the cold air from the Arctic, just drove it in, and created a whole new ecosystem. And it stabilized itself, and it's been that way ever since.
 
 [01:26:52] Art Bell:  
 Well, except that it's not all that stable right now. And as you look at the current signs that we know about and can document, what's your feeling with regard to where we are? I mean, here we are moving along with all these signs we all can see. Where are we with respect to the shift?
@@ -716,13 +716,13 @@ Perception. I'll say you watch it go, Bing, Bing, Bing, and then and then the la
 Right.
 
 [01:32:22] Gordon-Michael Scallion:  
-You know, which is a good thing. I think it's still active, but you know, the things that I'm seeing now seem to be much more powerful visions than than the earthquakes, and it deals with massive amounts of water moving around and fire, volcanoes. The fire and water is is what
+You know, which is a good thing. I think it's still active, but you know, the things that I'm seeing now seem to be much more powerful visions than the earthquakes, and it deals with massive amounts of water moving around and fire, volcanoes. The fire and water is is what
 
 [01:32:48] Art Bell:  
 I see for 2000. Boy, I hate to say this, but what you're saying now coincides with what a lot of other intuitives have said, particularly particularly about the sun, and about the current weather changes.
 
 [01:33:00] Gordon-Michael Scallion:  
-Yeah, as we get as you get closer to an event, you can get a roomful of intuitives, and and you can talk about it, and they may, you know, unanimously agree on a particular event. And then when you start to look for the date of that event, it can vary from you know months, weeks, years, decades. But as you get closer to an event, it seems like the psychic strength of the event gets stronger, and more people begin to see it. So you know somebody might see something 20 years out, you know a visionary like H. G. Wells or somebody see something, and everybody else says you know you're crazy, and then all of a sudden, as you get closer to that event, other people start getting the same idea. So it's depends on the training of the intuitive, of how far off they can see that event.
+Yeah, as we get as you get closer to an event, you can get a roomful of intuitives, and you can talk about it, and they may, you know, unanimously agree on a particular event. And then when you start to look for the date of that event, it can vary from you know months, weeks, years, decades. But as you get closer to an event, it seems like the psychic strength of the event gets stronger, and more people begin to see it. So you know somebody might see something 20 years out, you know a visionary like H. G. Wells or somebody see something, and everybody else says you know you're crazy, and then all of a sudden, as you get closer to that event, other people start getting the same idea. So it's depends on the training of the intuitive, of how far off they can see that event.
 
 [01:33:55] Art Bell:  
 Well, that's an interesting possible close in future for us. The next question everybody asks is: So what do I do if I think this scenario is one that will play out? Do I protect myself? Do I go out and say, "Whatever happens, happens"? Take me, Lord, or do I do you leave it to everybody's gut feeling? What do you
@@ -1686,7 +1686,7 @@ Yes.
 And they had planned this thing. It was, I think, was aluminum superstructure, and it was covered with gold foil, and it was going to be lowered by a helicopter with some lasers for positioning, and guys up there would carefully, you know, set it down. So, I mean, it's not. No, no, that was not the reason. The real reason is somehow lost in the labyrinth of this secret stuff that's going on beneath the surface. We're not supposed to know about.
 
 [03:04:57] Art Bell:  
-Well, Gordon Michael Scallion. Gordon Michael Scallion spent a good part of three hours telling us about what's below, and and there is a lot below, and it's about to be discovered, and or already has been.
+Well, Gordon Michael Scallion. Gordon Michael Scallion spent a good part of three hours telling us about what's below, and there is a lot below, and it's about to be discovered, and or already has been.
 
 [03:05:08] Richard C. Hoagland:  
 Well, you know, it's so extraordinary, and of course, I did listen, and amongst, you know, doing a bunch of other stuff here tonight to Gordon. The station we normally get that comes from Tennessee, TRN through satellite
@@ -2462,7 +2462,7 @@ Yeah.
 How much of a correction?
 
 [03:35:26] Caller 15 (Brother Billy):  
-I don't think it'll be as as bad as it was in the depression, but I think you'll see a considerable drop.
+I don't think it'll be as bad as it was in the depression, but I think you'll see a considerable drop.
 
 [03:35:32] Art Bell:  
 Okay, gotcha.
@@ -6121,7 +6121,7 @@ Know, that's true.
 Well, yeah, ripping its organs out on need or request, you know, it's not going to go over real well with that person.
 
 [06:02:50] Caller 51 (Chris):  
-I think the the problem that a lot of people have is they assume that the clone will automatically be enabled with a soul. And by looking at it that way, I can see where, from a vantage point of like religion, it's a touchy subject for people. But-
+I think the problem that a lot of people have is they assume that the clone will automatically be enabled with a soul. And by looking at it that way, I can see where, from a vantage point of like religion, it's a touchy subject for people. But-
 
 [06:03:05] Art Bell:  
 Well, I know if it was me, I'd say I have a soul. Keep your hands off my liver.

@@ -2043,7 +2043,7 @@ Yeah. Hi, Art. Hello. This is Rick, the AMer in Pueblo, Colorado. Yes, Rick. Yea
 Well, I just sort of do five hours of whatever happens.
 
 [03:09:16] Caller 14 (Rick):  
-Hey, I want to tell you that Slick Willie is not one of my favorite people as as a president, but I have an idea that all of these women are jumping on the money bandwagon and they're fabricating stories.
+Hey, I want to tell you that Slick Willie is not one of my favorite people as a president, but I have an idea that all of these women are jumping on the money bandwagon and they're fabricating stories.
 
 [03:09:35] Art Bell:  
 Well, that's not outrageous to believe. I mean, there are motivations. Now, I'll give you this: she looked very credible on 60 Minutes. There is no question about it. She told the story with great detail, great emotion. She was seemingly very reluctant. Blah blah blah. All of it was there, and she was quite believable. But I'm just saying what I've been saying all night long, and that is, until you have a crime, you don't have a president who is going to resign or be impeached either one.

@@ -103,7 +103,7 @@ Yeah. There is, there is, there is a star there, but a couple, a couple of thing
 Would a star have grown in size?
 
 [00:05:12] Chuck Shramek:  
-The exposure would have made the image grow larger and larger as as the pixels sort of spread out there. Oh, I see.
+The exposure would have made the image grow larger and larger as the pixels sort of spread out there. Oh, I see.
 
 [00:05:20] Whitley Strieber:  
 Yes,
@@ -154,7 +154,7 @@ The comet?
 Yeah. Oddly,
 
 [00:07:35] Chuck Shramek:  
-That's another odd aspect of my story, Whitley. And and I was so driven to get out there night after night after night. I mean, for months I was out there. And it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter. That's right. I know the 20 minutes or so in that picture was taken.
+That's another odd aspect of my story, Whitley. And I was so driven to get out there night after night after night. I mean, for months I was out there. And it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter. That's right. I know the 20 minutes or so in that picture was taken.
 
 [00:08:03] Whitley Strieber:  
 Yeah.
@@ -433,7 +433,7 @@ Great fear. Now, Professor Brown, same deal. He's tenured. They might try to get
 No, but she's more fragile, and I think that that's a that's a whole different
 
 [00:26:31] Art Bell:  
-Situation. Yeah, I do too. But but the three of us we can speak out without without great fear. Now, if you're inside, if you're an astronomer, and you speak out, you're risking everything.
+Situation. Yeah, I do too. But but the three of us we can speak out without great fear. Now, if you're inside, if you're an astronomer, and you speak out, you're risking everything.
 
 [00:26:42] Whitley Strieber:  
 You're risking your career, and a man who has been trained in astronomy, what is he going to do with his life if he can't do astronomy? The answer is he's going to flip hamburgers. I mean, it's really it's a tough call because those guys have a long way to fall if they're pushed out of the nest. Really do they? Really do

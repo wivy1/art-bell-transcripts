@@ -1853,7 +1853,7 @@ Coming out of Disney, which has a tremendous amount of NASA backing. Well, I had
 I do, of course.
 
 [02:18:33] Richard C. Hoagland:  
-Paul, of course, is my co-author and writer, and and is going to be one of the key producers on our film. He was able to finally tell me with unequivocal assurance that it's real because he has good sources. The last scene in Mission to Mars takes place at Cydonia.
+Paul, of course, is my co-author and writer, and is going to be one of the key producers on our film. He was able to finally tell me with unequivocal assurance that it's real because he has good sources. The last scene in Mission to Mars takes place at Cydonia.
 
 [02:18:52] Art Bell:  
 Is that right? All right, listen. We are out of time, Richard. Let's take your most important numbers. We only have a little time here. Important phone numbers, and give them out one more time.

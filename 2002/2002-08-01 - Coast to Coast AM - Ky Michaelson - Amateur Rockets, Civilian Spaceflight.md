@@ -327,7 +327,7 @@ Yeah, yeah, I've read that. It's sort of interesting that they're scared of us a
 Well, we definitely chase them. Witness the story over over our capital just a week ago, right? F-16s chase a plane. Yeah, right. Or chase a UFO. The UFO takes off. It's described as having no conventional propulsion system. It's described as leaving F-16s in the dust, and then we end up by the U.S. Air Force telling us that you know everything was okay, and so they went home.
 
 [00:34:31] Caller 2:  
-Yeah, I'm surprised that they even got that far on the air. But like I've heard that SDI, we do push, we do shoot one across the bow to let them know that they're not welcome here. But in Mexico, a lot of people there are pretty curious, and and the UFOs do hang around there quite often. And the UFO investigations really move forward, really to a point in Mexico where they're getting a lot of good information. I found exactly a location, an Area 51 base in the Soviet Union, and and there's an Area 51 in the Soviet Union where they have five damned UFOs that they've been reverse engineering. And
+Yeah, I'm surprised that they even got that far on the air. But like I've heard that SDI, we do push, we do shoot one across the bow to let them know that they're not welcome here. But in Mexico, a lot of people there are pretty curious, and the UFOs do hang around there quite often. And the UFO investigations really move forward, really to a point in Mexico where they're getting a lot of good information. I found exactly a location, an Area 51 base in the Soviet Union, and and there's an Area 51 in the Soviet Union where they have five damned UFOs that they've been reverse engineering. And
 
 [00:35:06] Art Bell:  
 Well, wouldn't it be the damnedest thing if because we shoot and chase UFOs, shoot at them, that when contact eventually comes, it comes to some formally third world nation somewhere that all of a sudden has this technology dropped on them that makes them king of the hill, and it all because we shot at these things, like Stephen Greer says.
@@ -452,7 +452,7 @@ Wasn't there some mention about lots of strange things in the sky prior to that 
 Well, we shouldn't be afraid of it. I mean, we gotta we gotta meet it if it exists. And there was a star that that showed the wise men to Jesus when he was born. That's documented in history. So I think UFOs would be everywhere.
 
 [00:41:17] Art Bell:  
-Well, I'm sure they would be, but it would be, you know, the horsemen of the apocalypse. It would be the crumbling walls. It would be the end of everything. And and why wouldn't you want to just wait a little bit longer for all of that to come down? It's drastic.
+Well, I'm sure they would be, but it would be, you know, the horsemen of the apocalypse. It would be the crumbling walls. It would be the end of everything. And why wouldn't you want to just wait a little bit longer for all of that to come down? It's drastic.
 
 [00:41:34] Caller 4 (Walter):  
 You talk to any religious people.

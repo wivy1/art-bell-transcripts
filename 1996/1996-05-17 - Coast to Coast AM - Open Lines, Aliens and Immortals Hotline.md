@@ -1306,7 +1306,7 @@ Why, I get up every morning about two o'clock and listen to you. I've been liste
 Well, I thank you, my friend. I too used to work on VCRs. I went to Sony's school, as a matter of fact, for VCRs, three-quarter inch humatics, and so forth.
 
 [01:12:32] Caller 19 (Roger):  
-Yeah, I never went to school. I just sort of learned it on my own. And the the old RCA video disc players-they're obsolete now. And Beta.
+Yeah, I never went to school. I just sort of learned it on my own. And the old RCA video disc players-they're obsolete now. And Beta.
 
 [01:12:40] Art Bell:  
 Yes.
@@ -1899,7 +1899,7 @@ The way, this is Mark from Missouri.
 Yes, Mark.
 
 [01:44:08] Caller 28 (Mark):  
-Oh man, now I forgot. First, I was well. Here's one of the things. You know like the the Freemen are talking about you know how they you know they think the Fed is doing you know something wrong. What is that exactly that the Fed is supposed to be doing?
+Oh man, now I forgot. First, I was well. Here's one of the things. You know like the Freemen are talking about you know how they you know they think the Fed is doing you know something wrong. What is that exactly that the Fed is supposed to be doing?
 
 [01:44:29] Art Bell:  
 Well, they yes they yes sir they would take the position that constitutionally the Fed has no place printing money creating money without backing blah blah blah that the Constitution says that Congress shall be the only institution to coin money and that it shall be backed by gold and so forth and so on.

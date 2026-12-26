@@ -695,7 +695,7 @@ Two of them now.
 Oh really?
 
 [00:56:26] Brendan Cook:  
-And this one, the the one we were testing that night was actually a nice little. It was a Russian military scope.
+And this one, the one we were testing that night was actually a nice little. It was a Russian military scope.
 
 [00:56:32] Art Bell:  
 A Mosamara, yeah.

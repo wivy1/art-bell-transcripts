@@ -2870,7 +2870,7 @@ Oh, yes, they are.
 No, they're not.
 
 [02:42:31] Art Bell:  
-They certainly are. Some some of the well, look, maybe you are an expert, but there are people I won't mention their names who are on the radio, do radio shows, and and instruct people and have little programs about how not to pay taxes. They've been in jail. The experts.
+They certainly are. Some some of the well, look, maybe you are an expert, but there are people I won't mention their names who are on the radio, do radio shows, and instruct people and have little programs about how not to pay taxes. They've been in jail. The experts.
 
 [02:42:52] Caller 37 (Rita):  
 Well, I know that I've seen enough evidence that of people that have done this.

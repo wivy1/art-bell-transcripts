@@ -2734,7 +2734,7 @@ This dog is starting to run faster towards me, and my heart is beating, and I'm 
 Yeah.
 
 [01:55:02] Caller 75 (Rich):  
-And this dog arrived at me. I didn't quite know what I was going to do with the stick because I'd never been attacked by a dog and never beat one up before either. And and so the dog ends up coming straight to me, screeching halt right in front of me, rolls over, and wants to be petted. I ended up petting the dog on the belly, throwing the stick, playing fetch with him. Me and this dog best friends now. I walked the rest of the half of the distance into this compound, and there's it's abandoned. This place has been closed down.
+And this dog arrived at me. I didn't quite know what I was going to do with the stick because I'd never been attacked by a dog and never beat one up before either. And so the dog ends up coming straight to me, screeching halt right in front of me, rolls over, and wants to be petted. I ended up petting the dog on the belly, throwing the stick, playing fetch with him. Me and this dog best friends now. I walked the rest of the half of the distance into this compound, and there's it's abandoned. This place has been closed down.
 
 [01:55:38] Art Bell:  
 Yeah.

@@ -587,7 +587,7 @@ Oh, main island.
 On the main island.
 
 [00:47:37] Art Bell:  
-Yep. All right. Ah, you are going to talk about something that is just absolutely it just rivets me. Ah, because there's just appears to be so much that we don't understand about ourselves, and it you know to the average person, Doctor, it seems utterly impossible that any sort of memory or any sort of anything could transfer in one of our lower organs, our heart, our liver, our lungs - something like that - is just you know it's nice to have, but it's not the brain, or at least we didn't think that it was the brain, or that it was any could possibly be. I mean, it's science fiction almost to imagine there could be transference of any kind of memory with the transference of just an organ. But but do you believe that to be true?
+Yep. All right. Ah, you are going to talk about something that is just absolutely it just rivets me. Ah, because there's just appears to be so much that we don't understand about ourselves, and it you know to the average person, Doctor, it seems utterly impossible that any sort of memory or any sort of anything could transfer in one of our lower organs, our heart, our liver, our lungs - something like that - is just you know it's nice to have, but it's not the brain, or at least we didn't think that it was the brain, or that it was any could possibly be. I mean, it's science fiction almost to imagine there could be transference of any kind of memory with the transference of just an organ. But do you believe that to be true?
 
 [00:48:33] Paul Pearsall:  
 Well, I know you have so many really excellent scientists on your show, and I don't think it really matters what I believe. I think what really matters is what does the data show us.
@@ -2273,7 +2273,7 @@ I saw. She's on Maui, and she just felt that she should feed back into the syste
 Isn't that something? And what a fortunate person! Because with a loving lady like that, just think of the energy she's going to - he's going to be getting.
 
 [02:43:34] Caller 5:  
-That fellow is going to have a charmed life. And also, I want to make a big plug. I'm an organ donor, and I wish everybody listening would consider it as as the nicest thing you could do for everybody.
+That fellow is going to have a charmed life. And also, I want to make a big plug. I'm an organ donor, and I wish everybody listening would consider it as the nicest thing you could do for everybody.
 
 [02:43:45] Paul Pearsall:  
 So, as I said earlier, it's a sacred. It is true, aloha. You know, Hawaiians speak of the naʻau from the center of, and that's the. If there's anything that comes out of the show, if anybody's thinking about donation, do it.
@@ -2327,7 +2327,7 @@ We we tested even Art on that earlier in the show, and he did that.
 And it worked.
 
 [02:46:13] Paul Pearsall:  
-And it absolutely works. And and it's funny. Not only that, when we tell somebody a very funny joke and it's really they'll touch there, point there. If it's a shock or a sad thing, you've seen that. Oh my goodness. Oh my gosh.
+And it absolutely works. And it's funny. Not only that, when we tell somebody a very funny joke and it's really they'll touch there, point there. If it's a shock or a sad thing, you've seen that. Oh my goodness. Oh my gosh.
 
 [02:46:26] Art Bell:  
 Yes.

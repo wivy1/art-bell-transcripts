@@ -523,7 +523,7 @@ Looks like a spring.
 Sure.
 
 [00:48:50] Marc Davenport:  
-Think of it as as looking like that and behaving like that, so that it's in looping rings all the time, and there are different dimensions, and each is each one is a different slinky, and they're kind of lined up together there, and it there are places where they overlap, and you can go to those places and go to into a different time, and you can travel backwards and forwards at different rates, different curvatures, and so forth, and then come back to your own dimension, and so that you're able to effectively travel, as I said, to fold spacetime around you and then return to it at other coordinates.
+Think of it as looking like that and behaving like that, so that it's in looping rings all the time, and there are different dimensions, and each is each one is a different slinky, and they're kind of lined up together there, and it there are places where they overlap, and you can go to those places and go to into a different time, and you can travel backwards and forwards at different rates, different curvatures, and so forth, and then come back to your own dimension, and so that you're able to effectively travel, as I said, to fold spacetime around you and then return to it at other coordinates.
 
 [00:49:31] Art Bell:  
 All right. You mentioned the fact there was research in this area going on. Do you know if anybody has actually had any sort of mentionable success at all? Even private words given to you, that you could share with us.
@@ -794,7 +794,7 @@ Almost like the EMF effect.
 Yes, and we have not found that to be the case. We've measured the cars that have been subjected to this, and found that the magnetic signature is no different from another make and model that's the same. We have also found that the cars can start by themselves after they've been stopped. And this is more common than most people realize. In some cases, the drivers, you know, they're driving along this back road. It's three o'clock in the morning, and they see this light, and it starts to worry them. And pretty soon, the light comes in and lands in front of them. Their headlights dim, and they go out, and their engine dies, and then the whole car is dead. And there they sit with their mouth open, looking at a UFO in the middle of the road.
 
 [01:15:48] Art Bell:  
-Perhaps a stupid question, but is there any difference between between those people with modern cars and computer ignition systems versus the older?
+Perhaps a stupid question, but is there any difference between those people with modern cars and computer ignition systems versus the older?
 
 [01:16:00] Marc Davenport:  
 You know, I don't think any studies have done been done about that, but I know that this is still happening. It was happening in the '50s, and it's happening now. So I would assume that probably that doesn't really have that much of an effect.
@@ -877,7 +877,7 @@ Well, it could be that the that the that they're selected because of their ideas
 
 You know, David Jacobs talks about the anatomy of an abduction scenario where people are taken aboard and they're subjected to examinations. And one of the things that's done is there's the staring procedure where the so-called alien gets two inches away from their face and stares deeply into their eyes. And while this is going on, a lot of them report that they feel like information is being sort of sucked out of their brain and other information is being put in there, injected into their brains.
 
-And consequently, after after the abduction is over, a lot of these people are changed. They're changed spiritual. They become more spiritual. They appear to begin to have some sorts of psychic powers and so forth. And you know more ESP and things like that, and also, it appears that they're actually changing the way our attitudes about each other and about our planet.
+And consequently, after the abduction is over, a lot of these people are changed. They're changed spiritual. They become more spiritual. They appear to begin to have some sorts of psychic powers and so forth. And you know more ESP and things like that, and also, it appears that they're actually changing the way our attitudes about each other and about our planet.
 
 [01:25:39] Art Bell:  
 All right, let me lead you down a road. You would you suggest? Would you agree that it is true that abductees frequently are abducted many times, or that even over a series of a period of a lifetime, or even beyond to the relatives of the abductees, is that true?

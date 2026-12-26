@@ -935,7 +935,7 @@ You know, look, I do have a website. People that aren't in Pahrump, we have a ha
 I'll probably find it easy enough to. Anyways, okay, Art, well, we all miss you, and we hope that you come back and visit us very, you know, as often as you can. Thank you.
 
 [01:08:23] Art Bell:  
-You're very welcome. Take care. You know, there are some some websites that I have an interest in, or or whatever, but you have to understand that we have killed on this program. I mean, the number of notches in coast to coast, we've killed website, posted are pretty pretty long, and so I have to be very careful about URLs I get out. You're on the air, coast to coast AM on the wildcard line. Hello.
+You're very welcome. Take care. You know, there are some some websites that I have an interest in, or whatever, but you have to understand that we have killed on this program. I mean, the number of notches in coast to coast, we've killed website, posted are pretty pretty long, and so I have to be very careful about URLs I get out. You're on the air, coast to coast AM on the wildcard line. Hello.
 
 [01:08:47] Caller 7:  
 Hello. Hi. I'm from Texas, and it's nice to hear your voice again.
@@ -1028,7 +1028,7 @@ Yes. After it swooped down over College Square, just right in the heart of town,
 Well, whatever it was you saw, is there any doubt in your mind at all that this was a craft from elsewhere?
 
 [01:13:38] Caller 8:  
-It appeared to be so with me. Yeah, it it was it was a very had a very high shine. Even 50 feet up in the air, I could see myself in the reflection. And yeah, that's a very high shine. And I did see myself in the reflection, even though it did zoom off very quickly. I'm just wondering why I didn't have any lights. Probably did, and and they weren't on. So I thought I'd let you know.
+It appeared to be so with me. Yeah, it it was it was a very had a very high shine. Even 50 feet up in the air, I could see myself in the reflection. And yeah, that's a very high shine. And I did see myself in the reflection, even though it did zoom off very quickly. I'm just wondering why I didn't have any lights. Probably did, and they weren't on. So I thought I'd let you know.
 
 [01:14:11] Art Bell:  
 Well, that's a very close contact indeed. I appreciate the call and the report. You know, it would be so easy to scoff at this kind of thing until you've had the experience yourself, and I have. And and once you have, you're just you're changed forever, and you it's just you can't scoff at people. You've got to imagine some of these reports may be made up, but not most of them. West of the Rockies, you're on the air. Hello.

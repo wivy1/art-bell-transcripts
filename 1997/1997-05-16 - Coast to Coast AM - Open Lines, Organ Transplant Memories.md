@@ -603,7 +603,7 @@ Associated Press. Okay. You can go look it up on the web or whatever. Probably r
 Oh, I'm sorry.
 
 [00:53:04] Art Bell:  
-I'm sorry. Just say you're a ham operator. Don't give your call. And and the reason you don't want to do that is because obviously it would identify your location.
+I'm sorry. Just say you're a ham operator. Don't give your call. And the reason you don't want to do that is because obviously it would identify your location.
 
 [00:53:13] Caller 8:  
 I'm sorry about that.

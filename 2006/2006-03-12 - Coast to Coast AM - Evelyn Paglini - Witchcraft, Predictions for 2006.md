@@ -2348,7 +2348,7 @@ And so, what should she do?
 Psychic self-defense. She doesn't have to know who did it. All she has to know is it can be taken off of her, sent back to the sender, and a shield of protection, impenetrable, can be placed around her.
 
 [02:09:27] Art Bell:  
-Evelyn, do witches on the dark side end up in mortal battle with each other on occasion? And and I would presume that witches on the light side, if they did, wouldn't admit it. But on the dark side, do they end up in mortal combat?
+Evelyn, do witches on the dark side end up in mortal battle with each other on occasion? And I would presume that witches on the light side, if they did, wouldn't admit it. But on the dark side, do they end up in mortal combat?
 
 [02:09:45] Evelyn Paglini:  
 Yes, I have.

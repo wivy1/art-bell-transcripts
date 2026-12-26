@@ -1642,7 +1642,7 @@ Ah, yeah, the light dome. Yep. Well, I'm over here under the light dome, Art, an
 Well, you get sixty-five miles away from that city, and you will see stars. You'll see the Milky Way from one side, all the way to the other side of the horizon.
 
 [01:56:44] George Carlin:  
-Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and take a good look. I do know about the names of about 65 stars. I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as as something unchanging that I can find it from Cleveland. I can find it from Manila, and and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
+Well, I drive home from here every time I leave here, and I leave here four or five times a year, and I drive back to Los Angeles, and I always stop a couple of times out in the middle of everywhere, and take a good look. I do know about the names of about 65 stars. I have to be up to snuff on them. Sometimes I get a little rusty, and I probably drop down to forty or so. But I love the sky. I love. I call it my backyard. I think of it as something unchanging that I can find it from Cleveland. I can find it from Manila, and it's regular and predictable. And I know my stars and I know my constellations. So I love it, and I know what you mean when you refer to that Milky Way.
 
 [01:57:28] Art Bell:  
 Have you ever seen anything in that great sky that you cannot explain?
@@ -1933,7 +1933,7 @@ Have
 Shot you a long time ago.
 
 [02:23:58] George Carlin:  
-Listen, this is the best thing we've come up with. I admit that. It's a grudging admittance because I like having my little attitudes, you know. But I'm not dishonest, and this is the best we've done. The best we've come up with. I just wish that that the ability to refine it and to make it better were more viable. Were more available to us. It seems as though there are a lot of, and a lot of it is that money, that that political money, the interests that control things, and that's the way it is. You know, when they talk about conspiracies, and and one of the things I enjoy on your show is when people talk about the government, and I'm talking about your guests who talk about whether or not the government and certain agencies and certain aspects of government have have covered things up. And I always, I have thought for a long time, not always obviously, but that you know they've tried to make it so that the belief in the conspiracy makes you somehow outside the norm, that that you're a kook, that you're a conspiracy buff. They say he's a conspiracy buff.
+Listen, this is the best thing we've come up with. I admit that. It's a grudging admittance because I like having my little attitudes, you know. But I'm not dishonest, and this is the best we've done. The best we've come up with. I just wish that that the ability to refine it and to make it better were more viable. Were more available to us. It seems as though there are a lot of, and a lot of it is that money, that that political money, the interests that control things, and that's the way it is. You know, when they talk about conspiracies, and one of the things I enjoy on your show is when people talk about the government, and I'm talking about your guests who talk about whether or not the government and certain agencies and certain aspects of government have have covered things up. And I always, I have thought for a long time, not always obviously, but that you know they've tried to make it so that the belief in the conspiracy makes you somehow outside the norm, that that you're a kook, that you're a conspiracy buff. They say he's a conspiracy buff.
 
 [02:25:04] Art Bell:  
 George, they lie their asses off.
@@ -2365,7 +2365,7 @@ Well, the thing about words is that they're arbitrary designations, and they fre
 Yes, you are.
 
 [02:43:32] George Carlin:  
-I'm trying to rush, but it has to do with superstition. It is not a reality. The two most uncompromising forces in human experience are going to the bathroom and having sex, and these are the two things that are obscene. Not the taking of human life, but but these two things are considered obscene, and these are the most irrepressible forces in nature.
+I'm trying to rush, but it has to do with superstition. It is not a reality. The two most uncompromising forces in human experience are going to the bathroom and having sex, and these are the two things that are obscene. Not the taking of human life, but these two things are considered obscene, and these are the most irrepressible forces in nature.
 
 [02:43:56] Art Bell:  
 That's what Howard Stern gets in trouble for.
@@ -2518,7 +2518,7 @@ So, I had a brief history with the NSA, and I was assigned to a detachment calle
 Griffith Force One?
 
 [02:54:59] Caller 14:  
-Yes. There's a there's two of these units, and there's northern, south, and I served in the northern northern group, which is comprised of about 17 people, and a third of them are involved in logistics and communications, and and the others are just basically not even necessarily all comprised of Americans. Some of it is international. There's a lot of Europeans, especially a lot of Germans. Out of as you know, probably the Germans have an air force base.
+Yes. There's a there's two of these units, and there's northern, south, and I served in the northern northern group, which is comprised of about 17 people, and a third of them are involved in logistics and communications, and the others are just basically not even necessarily all comprised of Americans. Some of it is international. There's a lot of Europeans, especially a lot of Germans. Out of as you know, probably the Germans have an air force base.
 
 [02:55:35] Art Bell:  
 Well, I know
@@ -2572,7 +2572,7 @@ No, it's pretty regional to the west side of Lake Tahoe, up to Modoc County area
 Are you for? Yeah, we're full of bases. Are you for any reason disenchanted? I mean, why did you leave the force?
 
 [02:57:03] Caller 14:  
-Well, some threats were made against against people of my family, which I don't really have much of. I was taken because of basically my detachment to my family. I never really brought it up, but some things came about during a certain time. We had a a we did mostly of the perimeter security. We had a problem where some people were attempting to come on. The ammonia sensors were alerted about 50 miles from the south southern part of the base, and what we had to do was go out and provide assistance to a team that was basically having problems keeping security. There, when we arrived for the incident, all we saw was just basically the whole group, probably about 12 men, every one of them a specialist. They were all extremely dehydrated and bleeding from the eyes on both sides of their eyes, and some of them had hemorrhaged and they were bleeding out of their ears and their mouth and out of their other orifices.
+Well, some threats were made against people of my family, which I don't really have much of. I was taken because of basically my detachment to my family. I never really brought it up, but some things came about during a certain time. We had a a we did mostly of the perimeter security. We had a problem where some people were attempting to come on. The ammonia sensors were alerted about 50 miles from the south southern part of the base, and what we had to do was go out and provide assistance to a team that was basically having problems keeping security. There, when we arrived for the incident, all we saw was just basically the whole group, probably about 12 men, every one of them a specialist. They were all extremely dehydrated and bleeding from the eyes on both sides of their eyes, and some of them had hemorrhaged and they were bleeding out of their ears and their mouth and out of their other orifices.
 
 [02:58:15] Art Bell:  
 Due to what?
@@ -2668,7 +2668,7 @@ I don't know. I they they left again.
 What'd you do with it?
 
 [03:02:38] Caller 14:  
-Well, we went to a fourth level security code. The base was shut down. The the black Blackhawks came in and I was surrounded by probably about ten Humvees, and that's when I had to go into debriefing. And they pulled me they pulled me in and they sat me down with a team of people. They probed me and they really wanted to know what was going on. They had some artist render sketches, and they became very concerned. And evidently, there is a race of alien species that that maybe is from another planet, but they definitely are are involved in the politics of mankind on an international scale. Apparently, that's one of the the dual purposes of NATO is is also for some of these you know some of these things that happen, and it's pretty scary to see how advanced we are as a culture technically already, and some things that we don't do for the inhabitants of the planet. I just began to become upset thinking that you know I didn't have the IQ some of these people had, and they knew all these things. And see, I have a degree. I'm educated.
+Well, we went to a fourth level security code. The base was shut down. The black Blackhawks came in and I was surrounded by probably about ten Humvees, and that's when I had to go into debriefing. And they pulled me they pulled me in and they sat me down with a team of people. They probed me and they really wanted to know what was going on. They had some artist render sketches, and they became very concerned. And evidently, there is a race of alien species that that maybe is from another planet, but they definitely are are involved in the politics of mankind on an international scale. Apparently, that's one of the the dual purposes of NATO is is also for some of these you know some of these things that happen, and it's pretty scary to see how advanced we are as a culture technically already, and some things that we don't do for the inhabitants of the planet. I just began to become upset thinking that you know I didn't have the IQ some of these people had, and they knew all these things. And see, I have a degree. I'm educated.
 
 [03:04:03] Art Bell:  
 Okay, so we've got to get down to it. So you left the organization with the purple crystal in tow, I take it, and so that's what got you threatened.

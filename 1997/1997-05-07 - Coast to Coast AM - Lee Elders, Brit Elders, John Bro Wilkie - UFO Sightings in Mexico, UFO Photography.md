@@ -584,7 +584,7 @@ Well, especially you know there was a rash of UFO activity right after the first
 By the way, since you mentioned that, you spent some time in Mexico City. Would you care to describe conditions in Mexico City environmentally?
 
 [00:56:47] Brit Elders:  
-Oh, whoa! It's 24 million people packed into a valley surrounded by huge volcanoes. The air is horrible. You can't breathe. You're constantly taking shallow breaths just to get something into your lungs. The water is awful. When you shower in the city, you close your eyes and your mouth, and and just keep them squished as tight as you can so that you don't happen to swallow a drop because it can make you deadly ill.
+Oh, whoa! It's 24 million people packed into a valley surrounded by huge volcanoes. The air is horrible. You can't breathe. You're constantly taking shallow breaths just to get something into your lungs. The water is awful. When you shower in the city, you close your eyes and your mouth, and just keep them squished as tight as you can so that you don't happen to swallow a drop because it can make you deadly ill.
 
 [00:57:20] Lee Elders:  
 And also, you can't eat any vegetables within a 50-mile radius of Mexico City. There's tremendous eye irritation. I experienced that every time I went into the city. I might add, Jaime's house is in the forest overlooking the city.
@@ -671,7 +671,7 @@ Well, we would be willing to supply some for that. Definitely, I think we have s
 Lee, what about the possibility of, or maybe I should ask Brit, the possibility of getting some of these pilots or air traffic controllers in Mexico to testify?
 
 [01:07:51] Brit Elders:  
-I think they would. I think they would at the drop of a hat, especially the pilots. The air traffic controllers would probably do it if their names could be protected, because again, their job is at stake, and and they were wonderful with us going on camera the way they did. There's so many people down there, police captains, Catholic priests, you name it, and everybody is ready to discuss what they've seen.
+I think they would. I think they would at the drop of a hat, especially the pilots. The air traffic controllers would probably do it if their names could be protected, because again, their job is at stake, and they were wonderful with us going on camera the way they did. There's so many people down there, police captains, Catholic priests, you name it, and everybody is ready to discuss what they've seen.
 
 [01:08:14] Art Bell:  
 All right, now comes the question of security oaths, and this is one that Dr. Greer has been struggling with. A lot of people who know about these things have definitely signed these. Is

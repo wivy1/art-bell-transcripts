@@ -1107,7 +1107,7 @@ Sooner we figure it out and we say, okay.
 We're eventually going to go to a war with Iran.
 
 [01:22:00] Caller 17:  
-That's correct, and we're looking at it very soon, considering that they're looking for missing nuclear weapons that may have shown up in Iran. But to get to the the Saudis and their execution recently of the guys that took out the complex and tried to take out the complex in Riyadh, the FBI actually helped find those individuals and did get to talk to them before they were executed.
+That's correct, and we're looking at it very soon, considering that they're looking for missing nuclear weapons that may have shown up in Iran. But to get to the Saudis and their execution recently of the guys that took out the complex and tried to take out the complex in Riyadh, the FBI actually helped find those individuals and did get to talk to them before they were executed.
 
 [01:22:25] Art Bell:  
 It's not my understanding.

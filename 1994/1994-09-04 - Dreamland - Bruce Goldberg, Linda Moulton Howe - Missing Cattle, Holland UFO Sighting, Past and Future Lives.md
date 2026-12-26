@@ -239,7 +239,7 @@ So if you've ever wondered whether you lived before and may live again, this is 
 From the Kingdom of Nye, this is Dreamland with Art Bell on the CBC Radio Network.
 
 [00:23:58] Art Bell:  
-Well, good evening, everybody. Still, that report from Linda Moulton Howe is still resonating within my brain. That was really something. Doctor Bruce Goldberg is going to talk to us about about lives, past lives, future lives. The foreword to his book, by the way, is by Raymond Moody, Doctor Moody, who has been a guest here any number of times. And this is an area of particular fascination for me, as many of you know. So now to Doctor Goldberg. Doctor Goldberg, are you there?
+Well, good evening, everybody. Still, that report from Linda Moulton Howe is still resonating within my brain. That was really something. Doctor Bruce Goldberg is going to talk to us about lives, past lives, future lives. The foreword to his book, by the way, is by Raymond Moody, Doctor Moody, who has been a guest here any number of times. And this is an area of particular fascination for me, as many of you know. So now to Doctor Goldberg. Doctor Goldberg, are you there?
 
 [00:24:39] Bruce Goldberg:  
 I certainly am here. It's a pleasure to reincarnate with you.
@@ -545,7 +545,7 @@ Yes.
 [00:50:47] Bruce Goldberg:  
 In 1975, in his book Life After Life, well, as it turns out, his experience of the core experience of the near-death experience is very similar to what happens when a person actually does die in a past life. What they do is they do go through the tunnel, if you will. Most of them do. There's a variation, but there's a core experience there. They do have the presence of lights and colors and sometimes sounds.
 
-They do have the presence of a guardian angel, if you will, a loved entity. It might be a it might be an image of a Christ or other religious leader. It might be an image of a grandparents or some other person that they've known was on the other side. They do have this feeling of empowerment, of of peace, of freedom from physical whatever they were suffering from, whether it be a heart attack or a spear in the chest, whatever it may be. And of course they're always perfectly safe when they do this. Now, what happens in between the mechanism? Now-
+They do have the presence of a guardian angel, if you will, a loved entity. It might be a it might be an image of a Christ or other religious leader. It might be an image of a grandparents or some other person that they've known was on the other side. They do have this feeling of empowerment, of peace, of freedom from physical whatever they were suffering from, whether it be a heart attack or a spear in the chest, whatever it may be. And of course they're always perfectly safe when they do this. Now, what happens in between the mechanism? Now-
 
 [00:51:37] Art Bell:  
 Well, again, I want to stop you for a second. I saw a couple of physicians. I think it was oh I don't know it was CBS or some network recently did something on the near-death experience. They had physicians who came on, presenting the other side, saying, "Look, the brain has synapses. As the brain dies, it dies from the outside, rushing toward the center. So we are not surprised that people who are dying see a bright white light that gets smaller and smaller and more intense as the outer portions of the brain die." How would you counter that?
@@ -902,7 +902,7 @@ It's a very good analogy. Instead of using letters in a book, if you put that as
 Yeah, that was just my simplest way to explain it to people because I haven't told too many people because they think I'm a little screwy.
 
 [01:30:39] Bruce Goldberg:  
-Well, you know, I say I very much appreciate your call for two reasons. One, it was a beautiful experience, and secondly, since since you're from Missouri and you like to be shown, I appreciate your mentality behind this. I really is
+Well, you know, I say I very much appreciate your call for two reasons. One, it was a beautiful experience, and secondly, since you're from Missouri and you like to be shown, I appreciate your mentality behind this. I really is
 
 [01:30:49] Art Bell:  
 Very thanks. Thank you very much, ma'am.
@@ -979,7 +979,7 @@ Hi, Jennifer.
 I did miss the first part of the show, so I hope the questions I have haven't already been discussed. But I wanted to ask Dr. Goldberg when you're on the astral plane, is there any danger?
 
 [01:34:50] Bruce Goldberg:  
-Oh yeah, that's no, that is a good question, Jennifer. Basically, you are when you're on the astral plane, you have what's called a silver cord, and there is no danger of you really dying. People in near-death experiences, the only time they actually die is, of course, when they medically for medical reasons will trans- will, will expire. But when you're having a near-death experience naturally, without being as as a result of a heart attack or something medical, you are perfectly safe.
+Oh yeah, that's no, that is a good question, Jennifer. Basically, you are when you're on the astral plane, you have what's called a silver cord, and there is no danger of you really dying. People in near-death experiences, the only time they actually die is, of course, when they medically for medical reasons will trans- will, will expire. But when you're having a near-death experience naturally, without being as a result of a heart attack or something medical, you are perfectly safe.
 
 In fact, if you do it via tapes like the tapes I was talking about, there's always a white light protection on those tapes to help you to just just in case to give you additional protection, if you will, just so that you can the experiences as pleasant as possible. There's never any danger. And if anything, the only danger in life is not going through these experiences because then you deny yourself the access of your higher self.
 

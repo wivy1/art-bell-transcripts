@@ -1642,7 +1642,7 @@ I think it was nickel, maybe, or something. I don't know.
 Yeah, it could be.
 
 [01:19:42] Caller 20 (Dave):  
-But where was he from? Do you remember? Because I'm in Denver, and I saw that thing. If if it was the same one, it was in November of 1995.
+But where was he from? Do you remember? Because I'm in Denver, and I saw that thing. If it was the same one, it was in November of 1995.
 
 [01:19:51] Art Bell:  
 Well, I've seen some beautiful green fireballs.

@@ -959,7 +959,7 @@ It would indicate that maybe 85% of what Jesus purports to say in the Gospels we
 Yes, I think that perhaps bothers me more than anything you've said, Professor, because I-I tend to believe it. In other words, what doesn't fit into mankind's image, or what mankind is not comfortable with, mankind tends to change to fit nicely into the little box that makes him comfortable, and so I'm terribly afraid that some early scholars may have done exactly that.
 
 [01:12:09] James W. Deardorff:  
-That's why we have this contradiction, even in the New Testament, some places mentioning God being a spirit, like in the Gospel of John, other places, like in Matthew, God is pictured as as a male, you know, on a throne and being a sort of a human and not a spirit.
+That's why we have this contradiction, even in the New Testament, some places mentioning God being a spirit, like in the Gospel of John, other places, like in Matthew, God is pictured as a male, you know, on a throne and being a sort of a human and not a spirit.
 
 [01:12:27] Art Bell:  
 Again, more of an image that we would tend to be comfortable with,
@@ -1645,7 +1645,7 @@ Thank you. What is the meaning of the animosity, animosity between Judaism, Chri
 All right. What is the-
 
 [01:57:24] James W. Deardorff:  
-Well, the animosity between Jews and Christians sort of developed naturally when Christianity evolved from Paul's teachings, and the the Jews that did convert to Christianity were pretty darn disappointed that a lot more other Jews didn't convert, but just stayed with their strict Judaism, so this was one of the problems. Some of the Gentiles were easier to convert than the pagans. Now, as to the last part of your question, maybe Art can rephrase it.
+Well, the animosity between Jews and Christians sort of developed naturally when Christianity evolved from Paul's teachings, and the Jews that did convert to Christianity were pretty darn disappointed that a lot more other Jews didn't convert, but just stayed with their strict Judaism, so this was one of the problems. Some of the Gentiles were easier to convert than the pagans. Now, as to the last part of your question, maybe Art can rephrase it.
 
 [01:57:59] Art Bell:  
 Well, no, I didn't. I don't know that I fully understood it myself, so I really can't.

@@ -52,7 +52,7 @@ Correct. So I was quite surprised, and it was very clear. And in fact, in a coup
 Oh, now that'll be fun, and there'll be a lot of people looking forward to that. All right, Gordon, I'm not sure where we begin, but I guess at the beginning there are a lot of new radio stations out there. They don't know who you are and why you can do what you can do. So I guess in the way you want to lay it out, how in the world did all of this happen to you? I mean, how did it come to the point where you could begin to see things, visions? Begin at the beginning.
 
 [00:02:02] Gordon-Michael Scallion:  
-The beginning was 1979. I was living in Florida, and at the time I was living on a 30-foot sailing sloop, and my vocation vocation at that time was communications and electronics, and I was heavily into video and satellite communications, and acted much as a consultant, and was able to do a lot of sailing and then come ashore and work for a few months. And I thought my life was probably as as perfect as you can get it.
+The beginning was 1979. I was living in Florida, and at the time I was living on a 30-foot sailing sloop, and my vocation vocation at that time was communications and electronics, and I was heavily into video and satellite communications, and acted much as a consultant, and was able to do a lot of sailing and then come ashore and work for a few months. And I thought my life was probably as perfect as you can get it.
 
 [00:02:36] Art Bell:  
 It does sound nice.
@@ -130,7 +130,7 @@ Well, he was. I'm sure I was. I was stressful when I first came in. When I first
 Well, I would think if you couldn't speak, you know, if no sounds would come out, the last thing you would suspect would be mental, because it would seem absolutely physical, whether or not it was mental. It would certainly seem physical. So, you know, they did the test. They didn't find anything. I guess then what? They slammed you in the hospital for observation.
 
 [00:10:28] Gordon-Michael Scallion:  
-They they hooked me up, put a couple of IVs in each arm, put some kind of a monitor on me, and and set me up in a bed and turn the TV on. And so it was there, and so I was being monitored. I had these two IVs attached to either arm on either side of the bed, and some other cables on me. And you know, by this time it's probably 11 o'clock or so p.m. in the evening, and I'm just sitting sitting up in bed. And and I don't think I thought that I was having. I mean, it wasn't an original thought that I was going off the deep end until he until the doctor actually started asking questions about my background, my family, and whether or not I've ever had depression, and you know, and all these questions, you know,
+They they hooked me up, put a couple of IVs in each arm, put some kind of a monitor on me, and set me up in a bed and turn the TV on. And so it was there, and so I was being monitored. I had these two IVs attached to either arm on either side of the bed, and some other cables on me. And you know, by this time it's probably 11 o'clock or so p.m. in the evening, and I'm just sitting sitting up in bed. And and I don't think I thought that I was having. I mean, it wasn't an original thought that I was going off the deep end until he until the doctor actually started asking questions about my background, my family, and whether or not I've ever had depression, and you know, and all these questions, you know,
 
 [00:11:22] Art Bell:  
 Had, had you, by the way?
@@ -201,7 +201,7 @@ Maybe from a- you know, something the hospital was doing. I could imagine that y
 [00:15:07] Gordon-Michael Scallion:  
 Yeah. The a few minutes passed by and I just kind of was observing it. At this stage, I was nervous. But I wasn't panicky. But I was nervous. It was just the amount of mist.
 
-The next thing that happened is that where the mist had been created in the room, all of a sudden symbols seemed to float. It was like would be like balloons floating in the air, and on these balloons would be symbols, and some of these symbols were were symbols of like pyramids, and some of these were were really strange a strange language, similar to hieroglyphic, but but much different. And they were just floating.
+The next thing that happened is that where the mist had been created in the room, all of a sudden symbols seemed to float. It was like would be like balloons floating in the air, and on these balloons would be symbols, and some of these symbols were were symbols of like pyramids, and some of these were were really strange a strange language, similar to hieroglyphic, but much different. And they were just floating.
 
 And then a series of shafts of light seemed to disappear beneath the floor and go up through the ceiling. And at this time, I began to lose it. I really began to-
 
@@ -209,7 +209,7 @@ And then a series of shafts of light seemed to disappear beneath the floor and g
 I was about to say, I'd freak out at that point.
 
 [00:16:07] Gordon-Michael Scallion:  
-At this stage, I'm remembering why he's asking me these questions, and I'm thinking these doctors he wants me to see tomorrow. You know, are, are psychiatrists, and, and they're going to commit me, and and I really start to lose it. And I back up into into the bed, I dig my heels in, and I can remember, I move so abruptly that the the two IV bottles that were in my arms began to sway back and forth, and so I reached to grab one so it didn't fall on the floor.
+At this stage, I'm remembering why he's asking me these questions, and I'm thinking these doctors he wants me to see tomorrow. You know, are, are psychiatrists, and, and they're going to commit me, and and I really start to lose it. And I back up into the bed, I dig my heels in, and I can remember, I move so abruptly that the two IV bottles that were in my arms began to sway back and forth, and so I reached to grab one so it didn't fall on the floor.
 
 It was just like a reaction, and I'm still, you know, my head is swinging around looking because it's a kaleidoscope of colors and images and symbols and rainbows of colors. And as I move to grab one IV bottle, the other one starts to swing, and they're pulling at my arm. And then I reach down for the nurse call button that was clipped on the edge of the bed.
 
@@ -261,7 +261,7 @@ It was like a switch. It, it- the mist and all the symbols that were floating im
 
 And that sphere moved from where it was several feet from the end of my bed and moved onto the bed, about two or three feet above my feet, and slowly started moving towards me.
 
-And, and then once again, I really you know I really dug in. I dug my heels in, and and just drew back, and the IV bottles once more began to swing, and I can remember trying to scream, having totally forgotten why I was even in the hospital. I could just remember just trying to scream, and nothing came out.
+And, and then once again, I really you know I really dug in. I dug my heels in, and just drew back, and the IV bottles once more began to swing, and I can remember trying to scream, having totally forgotten why I was even in the hospital. I could just remember just trying to scream, and nothing came out.
 
 [00:21:28] Art Bell:  
 I think a kid would have gone under the covers. Something happened like that to me. I'd pull the covers over me. The-
@@ -491,7 +491,7 @@ Without reference to what has given you this power? Do you think that the time t
 [00:43:54] Gordon-Michael Scallion:  
 I believe that that's exactly what I have been preparing for. Never knew it. Never. The whole journey was like an E ride at the at Disney World, and and so each each day was a new experience, and it continues to be. And so I never was really able to project where it was going.
 
-I was spending so much time figuring out where I've just come from, but it clearly was doing that, and and then I began to understand a lot more of why it was happening to me and and what and what the purpose of it was. That was the most important thing. I was searching for purpose.
+I was spending so much time figuring out where I've just come from, but it clearly was doing that, and then I began to understand a lot more of why it was happening to me and and what and what the purpose of it was. That was the most important thing. I was searching for purpose.
 
 [00:44:33] Art Bell:  
 Sure, of course. When did the specific visions begin? I mean, you go from being able to observe the Earth as a almost living entity, aura wise, to then real and very sharp visions.
@@ -722,7 +722,7 @@ And so that completed the cycle. Now the next major cycle begins in May, June. T
 Almost constantly.
 
 [01:08:00] Gordon-Michael Scallion:  
-Yeah, and so it is. It while this is not, it doesn't fulfill the prediction because it doesn't have the right magnitude, which is that all the quakes would be greater than seven. However, that scenario is running right now, even though they're lower in magnitude, some of them got up to seven. But the Japan quake did not get up to seven; it was, I think, a little over six. But I still would caution on it, in which case, within a couple of weeks, we may very well see see a quake in the West Coast. But I do want to state that the the major four-quake scenario has not begun because we have not had a quake greater than seven in Japan.
+Yeah, and so it is. It while this is not, it doesn't fulfill the prediction because it doesn't have the right magnitude, which is that all the quakes would be greater than seven. However, that scenario is running right now, even though they're lower in magnitude, some of them got up to seven. But the Japan quake did not get up to seven; it was, I think, a little over six. But I still would caution on it, in which case, within a couple of weeks, we may very well see see a quake in the West Coast. But I do want to state that the major four-quake scenario has not begun because we have not had a quake greater than seven in Japan.
 
 [01:08:39] Art Bell:  
 Let us discuss then when the major cycle quakes of seven plus begin. What then will come when it comes around and gets to the fourth event in California?
@@ -758,9 +758,9 @@ A quake of between eight and nine. In in it, you know, the visions have shown me
 And that we ought to spend a second with that. It's true. You sent me a story, and so have several other people, conventional geologists have begun to make predictions, also about I believe this year.
 
 [01:10:30] Gordon-Michael Scallion:  
-Yeah, it's a rarity because the conventional methodology for geology to forecast quakes is is it's not that's not their forte. Their forte is to study it, to understand it, and to give very wide berth. You know, twenty, thirty years, something may happen because we tend to think of things over over a long time period.
+Yeah, it's a rarity because the conventional methodology for geology to forecast quakes is is it's not that's not their forte. Their forte is to study it, to understand it, and to give very wide berth. You know, twenty, thirty years, something may happen because we tend to think of things over a long time period.
 
-But there are there are some geologists who are concerned now by the patterns because we're seeing they're seeing their data indicating that something is happening, and and more recently, geologist Charles Sammis is the one who is forecasting that a quake in the magnitude of 6, 6.5 would occur in central California, and it's interesting that his window, based on his data, corresponds to the windows of my earthquake scenario. And that was between February and I believe it was July ninth, is when he forecasted this quake would occur.
+But there are there are some geologists who are concerned now by the patterns because we're seeing they're seeing their data indicating that something is happening, and more recently, geologist Charles Sammis is the one who is forecasting that a quake in the magnitude of 6, 6.5 would occur in central California, and it's interesting that his window, based on his data, corresponds to the windows of my earthquake scenario. And that was between February and I believe it was July ninth, is when he forecasted this quake would occur.
 
 [01:11:29] Art Bell:  
 Again, and that's
@@ -951,7 +951,7 @@ Then by '98 to 2001, it happens again for the third time, and this time you'd ha
 So literally, about the western third, or not quite, but near third, breaks off.
 
 [01:31:42] Gordon-Michael Scallion:  
-In three stages, as as I have been shown in these visions, yeah. And and this whole process completes itself by the year, no later than the year 2001. So we're talking about a six-year time period.
+In three stages, as I have been shown in these visions, yeah. And and this whole process completes itself by the year, no later than the year 2001. So we're talking about a six-year time period.
 
 [01:31:57] Art Bell:  
 Not much time. Well, there would be millions and millions and millions of people dead.
@@ -1053,7 +1053,7 @@ I've seen it about 1,800 years out, and then it and then at that time it stopped
 We're not.
 
 [01:39:56] Gordon-Michael Scallion:  
-I don't know that. The visions I basically see at that time is, it's like a calmness. It's almost like I just haven't gotten that information, and and I don't know what it means. I don't believe, you know, that civilization has stopped. I think it's just been the upper limit. For example, 10 years ago, I only saw to the turn of the century.
+I don't know that. The visions I basically see at that time is, it's like a calmness. It's almost like I just haven't gotten that information, and I don't know what it means. I don't believe, you know, that civilization has stopped. I think it's just been the upper limit. For example, 10 years ago, I only saw to the turn of the century.
 
 [01:40:21] Art Bell:  
 Right.
@@ -1102,7 +1102,7 @@ The Earth actually buckles in the central portion of the United States, but it f
 I have a mother who lives out on the very tip of Long Island. Toward those final changes, where would Long Island be?
 
 [01:45:17] Gordon-Michael Scallion:  
-We have a daughter who went to school in Long Island and was thinking of staying, and and I got her to leave Long Island, so that probably will tell you. I do not see Long Island or good portions of any of the islands, Martha's Vineyard or any of the islands surviving at all. I don't see any part of it, in fact.
+We have a daughter who went to school in Long Island and was thinking of staying, and I got her to leave Long Island, so that probably will tell you. I do not see Long Island or good portions of any of the islands, Martha's Vineyard or any of the islands surviving at all. I don't see any part of it, in fact.
 
 [01:45:39] Art Bell:  
 All right, the final series of changes will then occur to the East Coast.
@@ -1189,7 +1189,7 @@ It truly is what I see. And I remember from my religious training, you know abou
 I could imagine a new respect for Mother Earth, a new understand Mother Earth after events of those magnitudes.
 
 [01:53:24] Gordon-Michael Scallion:  
-It's different. The whole weather patterns have changed, so everything is is a very temperate climate, and and so the weather is totally different, and the sky is different. The colors are totally different. It would be like you. It would be like you went to another world.
+It's different. The whole weather patterns have changed, so everything is is a very temperate climate, and so the weather is totally different, and the sky is different. The colors are totally different. It would be like you. It would be like you went to another world.
 
 There's obviously the the population is clearly less, but I don't know how much less. But I do know that people are living 200 to 300 years, and I know that people at birth have high psychic spiritual abilities that are just natural. I know there's If you look in the sky, there's two suns and not one. The second one is not as large.
 
@@ -1423,7 +1423,7 @@ There is power in specific pyramids. I, my experience, just my auric vision of l
 This may sound silly, but they recently built a casino in Las Vegas that is the biggest pyramid I've ever seen. Now I've not been to Egypt, but it is definitely pyramidal, and a lot of things occurred during its construction that were very odd. Quite a number of people died, and a lot of people had a lot of things to say about. I mean, what is the power of a pyramid?
 
 [02:13:11] Gordon-Michael Scallion:  
-I'm not sure. I'm not aware of what happened in Nevada, but I can only speak about what happened with my experience in Egypt at the Giza Plateau. The pyramid, the specific pyramid, the Giza pyramid, or also called Cheops, is 2,300,000 blocks, and each block weighing almost as much as an automobile, and and they're manufactured with the precision, jeweler's precision, incredible structure.
+I'm not sure. I'm not aware of what happened in Nevada, but I can only speak about what happened with my experience in Egypt at the Giza Plateau. The pyramid, the specific pyramid, the Giza pyramid, or also called Cheops, is 2,300,000 blocks, and each block weighing almost as much as an automobile, and they're manufactured with the precision, jeweler's precision, incredible structure.
 
 And it does two things that I observe with my vision. One is it it structures magnetic fields. I actually watch the fields themselves contour in. It actually extends it. The second thing I observed is it's a collector. It collects energy from it, and I can see the energy just emanating. So I would call it a cosmic energy. It's life force, prana force, whatever we want to call it.
 

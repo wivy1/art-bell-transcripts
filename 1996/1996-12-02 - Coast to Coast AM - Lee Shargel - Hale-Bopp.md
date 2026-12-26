@@ -358,7 +358,7 @@ Yes, it is.
 Yeah, well, that's where it's being broadcast from a very very high band.
 
 [00:17:56] Art Bell:  
-Interestingly, the the Ku band is exactly where the satellite dish outside my home is transmitting right now to get the signal around the country to the various affiliates. K-U band.
+Interestingly, the Ku band is exactly where the satellite dish outside my home is transmitting right now to get the signal around the country to the various affiliates. K-U band.
 
 [00:18:08] Lee Shargel:  
 Well, you might just get another signal. Only problem is, all you're going to hear is just a bunch of beeps and squeal.

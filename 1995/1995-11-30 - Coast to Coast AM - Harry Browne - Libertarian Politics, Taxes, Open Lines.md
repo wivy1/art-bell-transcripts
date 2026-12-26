@@ -542,7 +542,7 @@ Oh yes, the antitrust laws were were created in the first place by large compani
 Are you Harry? Are you? I think that information ultimately is going to be the big power in this country. Now, are you satisfied there will be sufficient diversity that somebody, Mr. Gates or whoever else, wouldn't get enough control of the flow of information to literally, without a government that you would eliminate, be the kingmaker.
 
 [01:14:17] Harry Browne:  
-Well, you know it's funny. Everybody was afraid that Microsoft was going to control the access to networks because they added the, the one feature to Windows 95.
+Well, you know it's funny. Everybody was afraid that Microsoft was going to control the access to networks because they added the one feature to Windows 95.
 
 [01:14:27] Art Bell:  
 That's right. Microsoft Network. Yep.
@@ -1996,7 +1996,7 @@ It's lowest in the horizon. It appears to be low. It's definitely by far the lar
 Yes.
 
 [03:00:08] Caller 23:  
-It's to the west. I'm sorry, to the east, kind of to the north, and and it definitely moves. I mean, it definitely moves in short, like jerky motions.
+It's to the west. I'm sorry, to the east, kind of to the north, and it definitely moves. I mean, it definitely moves in short, like jerky motions.
 
 [03:00:19] Art Bell:  
 Venus,

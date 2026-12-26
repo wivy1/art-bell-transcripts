@@ -233,7 +233,7 @@ Oh, hey, I was talking to Cousteau’s people on board the Alcyone with the Capt
 Well, that's right. Yes, I recall. So, but now things well, I won't say they're calm, but they're calmer. So, is there a real chance you might get over there?
 
 [00:27:50] Stan Deyo:  
-Well, we're certainly trying to push it that way. Raising, if we do it with Cousteau’s people, they reckon it'll take $3 million a week to support the diving crew and take them back to Europe. You know, on a five-day rotation. Wow. We'd have to dredge some areas to do that. The underwater one's very expensive, but failing that, if we can just get you know the the official ruling bodies of at least Saudi Arabia to say, yeah, look, we'll give you you know a king's ex to come in here and talk about these things, even though they're kind of threatening our religion or whatever, and come on in and we'll carry you around. We did get close a couple years back to getting the ruling family there to sponsor us in, but it kind of fell in the heat for some reason, and we haven't renewed it until this year. So we're trying.
+Well, we're certainly trying to push it that way. Raising, if we do it with Cousteau’s people, they reckon it'll take $3 million a week to support the diving crew and take them back to Europe. You know, on a five-day rotation. Wow. We'd have to dredge some areas to do that. The underwater one's very expensive, but failing that, if we can just get you know the official ruling bodies of at least Saudi Arabia to say, yeah, look, we'll give you you know a king's ex to come in here and talk about these things, even though they're kind of threatening our religion or whatever, and come on in and we'll carry you around. We did get close a couple years back to getting the ruling family there to sponsor us in, but it kind of fell in the heat for some reason, and we haven't renewed it until this year. So we're trying.
 
 [00:28:35] Art Bell:  
 All right. Well, keep us updated on that. And Stan, what do you note thermally? Where are the hot spots? Stan looks at naval satellite imagery, thermal imagery of the ocean and the Earth, and with it predicts earthquakes. So what's going on?
@@ -1872,7 +1872,7 @@ In Houston, Texas.
 Yes, ma'am.
 
 [01:56:59] Caller 27:  
-Sometimes I'm a first-time caller, and I don't get to listen every night, but I've been listening quite some time. And I think when Stan first started coming on your program, is he the the guest that predicted like a ring of fire for these eruptions, volcanic eruptions, and earthquakes?
+Sometimes I'm a first-time caller, and I don't get to listen every night, but I've been listening quite some time. And I think when Stan first started coming on your program, is he the guest that predicted like a ring of fire for these eruptions, volcanic eruptions, and earthquakes?
 
 [01:57:19] Art Bell:  
 Well, there's nothing predictive about the ring of fire. It's an absolute. But he has talked many times about the ring of fire. Yes,
@@ -2298,7 +2298,7 @@ Hi, Art. This is Ed in Southern California, and kilo kilos of cooper chopper coo
 You just can't do it, can you?
 
 [02:22:28] Caller 35 (Ed):  
-No, no. What a night! My gosh, Stan Deyo really has information. He seems like a burst in all these topics and so forth. A couple things. One on the the airline bombing. Maybe one of these witnesses, you know, could call up and give their eyewitness account on your program because I really haven't heard them say too much. I just heard reports. And did you know the names of the those two pilots, those military pilots?
+No, no. What a night! My gosh, Stan Deyo really has information. He seems like a burst in all these topics and so forth. A couple things. One on the airline bombing. Maybe one of these witnesses, you know, could call up and give their eyewitness account on your program because I really haven't heard them say too much. I just heard reports. And did you know the names of the those two pilots, those military pilots?
 
 [02:23:00] Art Bell:  
 Ah, no, I don't have the names. But when, as long as we're on the subject of names, let me hear you say it correctly. It is chupacabra.

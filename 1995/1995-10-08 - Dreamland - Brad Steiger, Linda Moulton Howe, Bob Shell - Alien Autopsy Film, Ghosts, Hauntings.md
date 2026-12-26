@@ -802,7 +802,7 @@ Mm
 I mean, it's just, is there a creature? Like, is there Bigfoot?
 
 [01:03:04] Brad Steiger:  
-Well, there certainly is something because, again, when in my - in my younger days, and I had some buddies who were, you know, rangers and experienced woodsmen and ex-Marines, and we would take up on a moment's notice, and we have gone all over, and I've heard him, and I've smelled him, and I've found the droppings, and I've picked up the hair, and and we've been in situations where people, I mean, there are 30 men with thirty-thirties and .30-06s ready to go out. We found the dead cattle. We found the dogs that were broken in half. There's something there for a while, but I'm becoming more and more convinced that again it's multidimensional or paraphysical.
+Well, there certainly is something because, again, when in my - in my younger days, and I had some buddies who were, you know, rangers and experienced woodsmen and ex-Marines, and we would take up on a moment's notice, and we have gone all over, and I've heard him, and I've smelled him, and I've found the droppings, and I've picked up the hair, and we've been in situations where people, I mean, there are 30 men with thirty-thirties and .30-06s ready to go out. We found the dead cattle. We found the dogs that were broken in half. There's something there for a while, but I'm becoming more and more convinced that again it's multidimensional or paraphysical.
 
 [01:03:50] Art Bell:  
 Something in, something out.

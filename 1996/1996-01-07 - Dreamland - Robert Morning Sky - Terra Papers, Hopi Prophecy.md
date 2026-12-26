@@ -323,7 +323,7 @@ Well, the the Blue Star Kachina is is one of the most fascinating of all the kac
 A couple of amateur astronomers, one named Hale and one named Bopp, and one, as a matter of fact, from Arizona, have discovered this thing out beyond the orbit of Jupiter called now Hale-Bopp. It's coming this way. Will miss Earth, they say, by one to one point five AU or astronomical units. Is it possible? Everybody wants to know, Mr. Morning Star, whether that might be blue Kachina.
 
 [00:34:52] Robert Morning Sky:  
-Well, I'm going to stick my neck out and suggest that should the the data that I have seen be accurate, that in fact it very likely is, and that again let us upset the apple cart on the reservation a little more and suggest that I believe that there are several Hopi prophecies that are being fulfilled by the appearance of this comet, and that in the papers that I have recently released and will elaborate on in the last three appearances, the Blue Star Kachina Nangasuhu is very likely the comet Hale-Bopp. What is most curious, and, sir, if you would allow me, you are so kind, Art to allow me to hand you this last interview, a gift from me to you, because I was going to save this for California. But there is a Hopi prophecy tucked away. It can be found. It is in several books that are out there, and the prophecy says that the Blue Star Kachina Nangasuhu does not appear individually. It always appears in pairs. There is another prophecy that says that in the time of the end of the world cycle, this last cycle, there is a grand white brother that will appear. His name is Bahana or Pahana, depending on the accent of the individual. Pahana, the great white brother, will appear at the end of the cycle.
+Well, I'm going to stick my neck out and suggest that should the data that I have seen be accurate, that in fact it very likely is, and that again let us upset the apple cart on the reservation a little more and suggest that I believe that there are several Hopi prophecies that are being fulfilled by the appearance of this comet, and that in the papers that I have recently released and will elaborate on in the last three appearances, the Blue Star Kachina Nangasuhu is very likely the comet Hale-Bopp. What is most curious, and, sir, if you would allow me, you are so kind, Art to allow me to hand you this last interview, a gift from me to you, because I was going to save this for California. But there is a Hopi prophecy tucked away. It can be found. It is in several books that are out there, and the prophecy says that the Blue Star Kachina Nangasuhu does not appear individually. It always appears in pairs. There is another prophecy that says that in the time of the end of the world cycle, this last cycle, there is a grand white brother that will appear. His name is Bahana or Pahana, depending on the accent of the individual. Pahana, the great white brother, will appear at the end of the cycle.
 
 [00:36:30] Art Bell:  
 I wonder how Zecharia Sitchin would pronounce it.
@@ -569,7 +569,7 @@ All right, let me get your reaction to that, Robert. That is, of course, a devou
 With a great deal of respect, and again to this gentleman, I did not hear his name. I absolutely respect his position and his words, and what it is that he wishes to believe in. I have no problem with that. I can only hope that that I am accorded and that you are accorded the same privileges. The wonder of particularly this country is that it should be tolerant of all beliefs, and so I cannot begin to portray this gentleman's belief systems as inaccurate or wrong.
 
 [01:02:31] Art Bell:  
-It's interesting, Robert. Our nation constitutionally absolutely respects all of these different belief systems and allows for them and protects them, as a matter of fact. But the individual religions don't, nor do they have to, and and so they are very narrow and very structured. And if you are not within those particular bounds, you're not going to be respected. And he did it politely.
+It's interesting, Robert. Our nation constitutionally absolutely respects all of these different belief systems and allows for them and protects them, as a matter of fact. But the individual religions don't, nor do they have to, and so they are very narrow and very structured. And if you are not within those particular bounds, you're not going to be respected. And he did it politely.
 
 [01:03:01] Robert Morning Sky:  
 Yeah, absolutely. And I've got to say that there are elders on the reservation that have scolded me in a much more colorful and dramatic fashion. So I thank the gentleman for you know the way that he put it. But you know, again, as I said, I respect his position, and I hope that he allows us to express our position.
@@ -689,7 +689,7 @@ It's good to talk to you again because I first met you several years ago when yo
 Oh yeah, sure. Duncan is a good man.
 
 [01:11:32] Caller 5 (Mark):  
-Yeah, he is. And I was just wondering though that if any of in your historical background, you know, with the the Hopi or the Apache Indians, is there any indication like with this change, like what will come on? It's like a moving into another dimensional area where let's just say that the world and the people as it is now are just in a lighter space, while the third dimensional realm that we understand now stays here, so people can keep working out their heaviness.
+Yeah, he is. And I was just wondering though that if any of in your historical background, you know, with the Hopi or the Apache Indians, is there any indication like with this change, like what will come on? It's like a moving into another dimensional area where let's just say that the world and the people as it is now are just in a lighter space, while the third dimensional realm that we understand now stays here, so people can keep working out their heaviness.
 
 [01:12:06] Art Bell:  
 All right. Well, that's a long question and not much time to answer.
@@ -1194,7 +1194,7 @@ Ah, yes.
 Yes, sir. As a matter of fact, there is a story. One of the legends speaks of Spider Woman who has placed two twin grandsons, one at the North Pole, one at the South Pole, in the Northlands and in the Southlands. And the legends, and there are numerous legends, do speak of the changing of positions of the two twins several times. And I am going to suggest that these legends that say the twins change places in fact verifies and confirms the concept of a pole shift.
 
 [01:48:23] Caller 17 (Dennis):  
-I was just speaking myself. I know from the Comanche legends that the the sun at one time did come up in the west and sat in the east.
+I was just speaking myself. I know from the Comanche legends that the sun at one time did come up in the west and sat in the east.
 
 [01:48:33] Robert Morning Sky:  
 So that's correct. And there are several nations that do address, I think, that very very same concept that there has been a changing of the North and South Poles, that the directions were reversed at some point.

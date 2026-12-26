@@ -737,7 +737,7 @@ No, I want to make the information accessible to the public as soon as we get it
 Are you sure you would be doing a good thing?
 
 [01:13:57] Edward A. Dames:  
-I can't to be sure. Would be to go into my mind. Mine is a very fallible thing. The wonderful thing about about technical remote viewing is that it you have to leave your ego and your intellectualization and your ratiocination outside of a remote tuning session-you have to drop all that behind. It's direct knowledge. So, for in a case like this, to make that kind of decision, you have to kind of go by your feelings, by your heart, so to speak. And it feels right to me. Okay. Feels like it's right for this thing to see the light of day. All right, Ed. If it's not, it's not meant to be.
+I can't to be sure. Would be to go into my mind. Mine is a very fallible thing. The wonderful thing about technical remote viewing is that it you have to leave your ego and your intellectualization and your ratiocination outside of a remote tuning session-you have to drop all that behind. It's direct knowledge. So, for in a case like this, to make that kind of decision, you have to kind of go by your feelings, by your heart, so to speak. And it feels right to me. Okay. Feels like it's right for this thing to see the light of day. All right, Ed. If it's not, it's not meant to be.
 
 [01:14:38] Art Bell:  
 Well, that's a good point. Hold it right there. We'll be right back. I'm Art Bell. This is Coast to Coast AM. Ed Dames will be right back with your phone calls.
@@ -950,7 +950,7 @@ In other words, for example, will the companies that sell storable food, if if i
 Give where you give something back, yeah, exactly.
 
 [01:33:24] Art Bell:  
-All right, all right, Ed. That is an interesting question. Will the the nature of humanity change as times get difficult, or will it be a change for the worse?
+All right, all right, Ed. That is an interesting question. Will the nature of humanity change as times get difficult, or will it be a change for the worse?
 
 [01:33:35] Edward A. Dames:  
 At first, it'll be barbarism, and then after the real changes, it'll be a better age.
@@ -1155,7 +1155,7 @@ Thanks. Good morning, Art. And oh, I'm so glad I got through, Major Dames. I've 
 All right, all right. All right, that's a clear question, and I think we've dealt with it before. The question really is: Does a natural psychic ability predispose one to be a better remote viewer?
 
 [01:49:05] Edward A. Dames:  
-If they follow the protocols that I have established for these tapes, the same ones that I use to teach the military team, if the natural does that, they can become instead of just a professional an all star. But I have found my experience as a teacher. I've been teaching this since 1983. Is that naturals? They they have to unlearn what they think they know to be good, and that's difficult for many of them to do. They, you know, they've had these experiences. They've grown to trust them, and but many times they've been wrong, as as often as not. So naturals can have a hard time with the very rigorous structure that remote readers use. I was a psychic as a rock. I had no psychic ability whatsoever. Now I'm damn good because I've been doing this a long time. But naturals who maintain the same type of rigor can far exceed what what I could do. But they've got to be able to toe the line.
+If they follow the protocols that I have established for these tapes, the same ones that I use to teach the military team, if the natural does that, they can become instead of just a professional an all star. But I have found my experience as a teacher. I've been teaching this since 1983. Is that naturals? They they have to unlearn what they think they know to be good, and that's difficult for many of them to do. They, you know, they've had these experiences. They've grown to trust them, and but many times they've been wrong, as often as not. So naturals can have a hard time with the very rigorous structure that remote readers use. I was a psychic as a rock. I had no psychic ability whatsoever. Now I'm damn good because I've been doing this a long time. But naturals who maintain the same type of rigor can far exceed what what I could do. But they've got to be able to toe the line.
 
 [01:50:13] Art Bell:  
 I talked not long ago, and he is going to come on the program pretty soon.
@@ -1200,7 +1200,7 @@ Now, why did you ask that? I'm curious as to why you even asked
 That. I look at that. Well, what prompted that? It was just in the back of my mind. I came across a website quite a while before that, and it kind of lodged in my mind, and it just you know was pushed out or came out. I don't know. It's nothing I really planned, but hey, maybe if we mention something. So maybe that was precognitive in nature. You
 
 [01:52:29] Edward A. Dames:  
-Ask the question. They are unconscious. It's like an iceberg, where our conscious awareness, the the one that you're using right now, that part of your brain to listen to me and focus on what I'm saying, is only the tip of the iceberg. Our unconscious mind is all that surface area that that both the surface and the bulk below the liminal gate, and that is extremely knowledgeable about many many things. Very very powerful. So we think we know a lot, but the unconscious portion of our mind is really the powerful one, and to be able to utilize that is what we teach people how to do.
+Ask the question. They are unconscious. It's like an iceberg, where our conscious awareness, the one that you're using right now, that part of your brain to listen to me and focus on what I'm saying, is only the tip of the iceberg. Our unconscious mind is all that surface area that that both the surface and the bulk below the liminal gate, and that is extremely knowledgeable about many many things. Very very powerful. So we think we know a lot, but the unconscious portion of our mind is really the powerful one, and to be able to utilize that is what we teach people how to do.
 
 [01:53:10] Caller 8 (Tim):  
 Or yeah, sure. Or perhaps what's that old saying? Ask and Yeah, exactly.

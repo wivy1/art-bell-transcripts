@@ -3157,7 +3157,7 @@ It could be, Elizabeth. I don't know. I'd rather talk about Bob Dole because I t
 Well, I would like this to be my last call on the Chupacabra because I'm getting kind of tired of the subject. But I'll switch if you really want to talk about Dole.
 
 [03:01:24] Art Bell:  
-Well, I think he's made a brilliant move, Elizabeth, and and you're kind of taking a Charlie approach to it here.
+Well, I think he's made a brilliant move, Elizabeth, and you're kind of taking a Charlie approach to it here.
 
 [03:01:30] Caller 50 (Elizabeth):  
 I just don't see how he can make the transition because he's just too much a part of the Washington inside. But about Clinton, you know, I've never been a very strong Clinton supporter, but I disagree that he is dangerous to us because even though he is sexually impulsive, he has a classical mind, and we have never been safer as far as foreign policy is concerned than with Clinton and Gore. They have classical trained minds, and I can't imagine what you're using as evidence for you know this argument that we're in some sort of danger because we have Clinton and Dole in office. I don't see that at all. In fact, I don't see. Excuse me, Clinton and Gore. I don't see Dole as superior in that sense.
@@ -3256,7 +3256,7 @@ Yeah, Art, coming from Anchorage.
 Yes, sir.
 
 [03:05:54] Caller 52:  
-Yeah, you know these people who want to go out and hunt this chupacabra, or or wanting to protect themselves from it, and they think they can go out there and blast them away with their high-powered rifle, or shoot them with pepper spray. It's just going to piss them off. What they need is chupacabra repellent.
+Yeah, you know these people who want to go out and hunt this chupacabra, or wanting to protect themselves from it, and they think they can go out there and blast them away with their high-powered rifle, or shoot them with pepper spray. It's just going to piss them off. What they need is chupacabra repellent.
 
 [03:06:19] Art Bell:  
 Which is what?

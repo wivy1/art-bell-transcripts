@@ -1739,7 +1739,7 @@ Well, I doubt if the descendants would sue. It's a-it's difficult to answer this
 True.
 
 [02:29:05] Brian Shock:  
-And if that were the case, if we could satisfy ourselves that that was the case, then by the rules of the trust, I think we would redirect the money towards other cryobiological research. Although there is no there is no provision at all for taking the patients out of suspension. They are in for as long as as it takes, for as long as we can possibly keep them. As for relatives suing, well, who knows? We might have to deal with that now.
+And if that were the case, if we could satisfy ourselves that that was the case, then by the rules of the trust, I think we would redirect the money towards other cryobiological research. Although there is no there is no provision at all for taking the patients out of suspension. They are in for as long as it takes, for as long as we can possibly keep them. As for relatives suing, well, who knows? We might have to deal with that now.
 
 [02:29:46] Art Bell:  
 Ah, has it happened yet?

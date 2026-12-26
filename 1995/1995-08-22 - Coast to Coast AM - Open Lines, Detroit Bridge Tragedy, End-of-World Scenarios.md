@@ -2421,7 +2421,7 @@ Thank you.
 You bet. See you later.
 
 [02:36:21] Art Bell:  
-You guys have got to see the, the Space Needle. I would not have believed it, actually. Even seeing the photograph, I did not believe it, and it shows you how you can be in doubt about things. They sent me the photograph. I saw it. It's a Wheel of Fortune for real, painted on the entire top of the Space Needle, and it's one of those things you would expect to see, you know, doctored photograph. Ha ha ha! Isn't this funny art? It's real. I bet there's going to be a controversy in Seattle. Maybe we ought to have one here. I could do that. I could. I wonder if I could find somebody in favor of doing this and get somebody over on the other side. That'd make great debate, wouldn't it? West of the Rockies, you're on the air.
+You guys have got to see the Space Needle. I would not have believed it, actually. Even seeing the photograph, I did not believe it, and it shows you how you can be in doubt about things. They sent me the photograph. I saw it. It's a Wheel of Fortune for real, painted on the entire top of the Space Needle, and it's one of those things you would expect to see, you know, doctored photograph. Ha ha ha! Isn't this funny art? It's real. I bet there's going to be a controversy in Seattle. Maybe we ought to have one here. I could do that. I could. I wonder if I could find somebody in favor of doing this and get somebody over on the other side. That'd make great debate, wouldn't it? West of the Rockies, you're on the air.
 
 [02:37:15] Caller 34 (Steve):  
 Yes, Art. This is Steve calling from Tempe, Arizona.
@@ -2801,7 +2801,7 @@ No.
 Thank you. Maybe they figured they were doing you a favor.
 
 [02:55:40] Caller 40 (Bill):  
-They did. They did all around. Believe me. On this subject about that, that poor gal that in that that bridge incident, I've been in towing for years, and I tell you, if if you can put a ring and a curtain around an accident scene of whatever magnitude, you could get more money out of it than the Tyson fight. I tell you, the people out there are sick with this. And I've been to dozens and dozens of fatalities, and I've seen more accidents from the rubbernecks going the other way.
+They did. They did all around. Believe me. On this subject about that, that poor gal that in that that bridge incident, I've been in towing for years, and I tell you, if you can put a ring and a curtain around an accident scene of whatever magnitude, you could get more money out of it than the Tyson fight. I tell you, the people out there are sick with this. And I've been to dozens and dozens of fatalities, and I've seen more accidents from the rubbernecks going the other way.
 
 [02:56:15] Art Bell:  
 Yeah.
@@ -2831,7 +2831,7 @@ Yeah. I tell you, the frustrations get so high anymore. It's just unbelievable h
 Yes.
 
 [02:57:03] Caller 40 (Bill):  
-And the rubbernecks and the comments, you know, in one turn the the police get battered down with you know this Rodney King and this Tyson or I mean the. Simpson trial and all that, but they don't give them enough credit. Really, out there from what they do on the sidelines,
+And the rubbernecks and the comments, you know, in one turn the police get battered down with you know this Rodney King and this Tyson or I mean the. Simpson trial and all that, but they don't give them enough credit. Really, out there from what they do on the sidelines,
 
 [02:57:19] Art Bell:  
 I know
@@ -2869,7 +2869,7 @@ No God. Is that right?
 Never seen any evidence for any sort of supernatural being.
 
 [03:02:12] Art Bell:  
-Well, I guess I would have to say then, if that's the definition of an atheist, then I'm one too, but I'm not. In other words, even though I can't see it and put my hand on it, I don't declare it not to be any more than I declare it to be. I declare it possible, even probable, and I don't see. I have as much trouble with your position as, as I have trying to come to terms with my own. How can you know there is not something?
+Well, I guess I would have to say then, if that's the definition of an atheist, then I'm one too, but I'm not. In other words, even though I can't see it and put my hand on it, I don't declare it not to be any more than I declare it to be. I declare it possible, even probable, and I don't see. I have as much trouble with your position as I have trying to come to terms with my own. How can you know there is not something?
 
 [03:02:46] Caller 41 (Aaron):  
 I think you're laboring under an ill definition of what atheism is.

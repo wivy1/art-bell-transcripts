@@ -79,7 +79,7 @@ All right.
 Hey, all right.
 
 [00:29:37] Art Bell:  
-Thank you very much. And check with you know some stations tape delay it, and which is fine. That's fine as long as you get it. You'll just have to check time-wise and find out when they run it. Yeah, I remember that. Doesn't taste bad. Go ahead, try it. And you can just tell by when you're a child, and and really, I haven't changed greatly from that point. I my food has got to look right to me. You know what I mean? How many of you are like that? There are a lot of gourmet eaters out there. My wife is one of them. It doesn't matter. Fish, eggs, ducks with faces. You know, anything. To me, food has got to look right. I mean, I want a hamburger to look like a hamburger. I don't want something looking back at me from my soup. I don't like a lot of unrecognizable mixed things. I think that probably had to do with my years in military. They served a lot of unrecognizable mixed things to me, and I didn't like that. So I'm not a great exotic food eater. I like the, you know, the staples, things that I recognize, and tend to shy away from experimentation with food. So yeah, I remember that one. First time caller line, you're on the air. Hello.
+Thank you very much. And check with you know some stations tape delay it, and which is fine. That's fine as long as you get it. You'll just have to check time-wise and find out when they run it. Yeah, I remember that. Doesn't taste bad. Go ahead, try it. And you can just tell by when you're a child, and really, I haven't changed greatly from that point. I my food has got to look right to me. You know what I mean? How many of you are like that? There are a lot of gourmet eaters out there. My wife is one of them. It doesn't matter. Fish, eggs, ducks with faces. You know, anything. To me, food has got to look right. I mean, I want a hamburger to look like a hamburger. I don't want something looking back at me from my soup. I don't like a lot of unrecognizable mixed things. I think that probably had to do with my years in military. They served a lot of unrecognizable mixed things to me, and I didn't like that. So I'm not a great exotic food eater. I like the, you know, the staples, things that I recognize, and tend to shy away from experimentation with food. So yeah, I remember that one. First time caller line, you're on the air. Hello.
 
 [00:31:05] Caller 2:  
 Hi, Art.
@@ -2300,7 +2300,7 @@ So I don't.
 I don't necessarily. I don't see how you can relate them.
 
 [02:46:24] Caller 41 (Jeff):  
-Okay. Well, I think Farrakhan has three reasons for this, and the first one is because because of the Israeli jet that was supposed to take off at a similar time as the TWA 800.
+Okay. Well, I think Farrakhan has three reasons for this, and the first one is because of the Israeli jet that was supposed to take off at a similar time as the TWA 800.
 
 [02:46:37] Art Bell:  
 That's a true statement.
@@ -2786,7 +2786,7 @@ Mm Mm-hmm.
 Mm-hmm. So,
 
 [03:09:34] Caller 47 (Mike):  
-Speaking of credibility, I just saw on one of the tabloids this morning. I was in a store, and and they had a picture on the front page of the Martian life forms, and it looked like a blown up picture of a some sort of insect, a fly or something. Really? And at the bottom of the front page, they had the face, the Mar, the Martian, the face on Mars.
+Speaking of credibility, I just saw on one of the tabloids this morning. I was in a store, and they had a picture on the front page of the Martian life forms, and it looked like a blown up picture of a some sort of insect, a fly or something. Really? And at the bottom of the front page, they had the face, the Mar, the Martian, the face on Mars.
 
 [03:10:03] Art Bell:  
 Yes.

@@ -99,7 +99,7 @@ And so what we need is a comprehensive model that doesn't force us to deny our o
 I hope we can. Well, we definitely can. All right. Our own, our consciousness, as we generally describe it, depends on space and time having certain laws that are repeatable and scientific, and and time being a linear thing that we can measure. We have clocks. We look at it. Time passes. We get old. We die, and so forth and so on. A linear time scale. But in the non-localized area of the mind, this same linear time isn't-it isn't the same, is it?
 
 [00:15:50] Larry Dossey:  
-No, it isn't. The experience of it is totally different. I suppose the commonest experience that people have of this non-linear, non-local aspect of space and time is during dreams. For example, during dreams, there's the sense that things take place. I mean, we have dream events, but there's no sense that time is going anywhere. This is completely unlike the sense of flowing time that dominates waking experience. And this is viewed, of course, as a kind of a bogus experience of time as as not real and so on. But there are other areas of the world where where people dwell very comfortably with this non-local, non-linear, non-flowing sense of time. If you get past the Suez Canal, it's not difficult to, you know, traveling eastward to find culture after culture where they believe that that view of time is the real one, and that the one we experience in our waking life is the illusion.
+No, it isn't. The experience of it is totally different. I suppose the commonest experience that people have of this non-linear, non-local aspect of space and time is during dreams. For example, during dreams, there's the sense that things take place. I mean, we have dream events, but there's no sense that time is going anywhere. This is completely unlike the sense of flowing time that dominates waking experience. And this is viewed, of course, as a kind of a bogus experience of time as not real and so on. But there are other areas of the world where where people dwell very comfortably with this non-local, non-linear, non-flowing sense of time. If you get past the Suez Canal, it's not difficult to, you know, traveling eastward to find culture after culture where they believe that that view of time is the real one, and that the one we experience in our waking life is the illusion.
 
 [00:16:52] Art Bell:  
 Which sort of is like the movie Matrix, right?
@@ -159,7 +159,7 @@ Let me give you an example of what this looks like, if I may.
 You may.
 
 [00:25:06] Larry Dossey:  
-There's a one of the most high-profile studies going on in the country now, looking at these non-local activities of consciousness to make a difference in terms of health outcomes for sick folks, is taking place at Duke Medical Center in Durham, North Carolina. Duke is one of the the great medical centers, not just in our country but the world. So, if you went through Duke heart catheterization or an angioplasty procedure, some invasive heart procedure or operation, let's say.
+There's a one of the most high-profile studies going on in the country now, looking at these non-local activities of consciousness to make a difference in terms of health outcomes for sick folks, is taking place at Duke Medical Center in Durham, North Carolina. Duke is one of the great medical centers, not just in our country but the world. So, if you went through Duke heart catheterization or an angioplasty procedure, some invasive heart procedure or operation, let's say.
 
 [00:25:39] Art Bell:  
 Right.
@@ -192,7 +192,7 @@ And so, they were having fires and it was terrible down in Florida, northern Flo
 Yeah.
 
 [00:29:32] Art Bell:  
-I-I thought, you know, who that-who the hell am I to be directing this kind of power? But I've seen it work. It's worked, Doctor. And and so I guess the answer must be millions of minds or many minds concentrating on an outcome can have an effect.
+I-I thought, you know, who that-who the hell am I to be directing this kind of power? But I've seen it work. It's worked, Doctor. And so I guess the answer must be millions of minds or many minds concentrating on an outcome can have an effect.
 
 [00:29:52] Larry Dossey:  
 I think what you were doing, Art, is an uncontrolled experiment, which has been taken into these clinical situations and managed with excellent methodology.
@@ -1529,7 +1529,7 @@ Yeah.
 And I had seen a picture of the ozone hole in the Antarctic, and I was shocked to see one that was huge over the Northwest here. And I live just down down the island from him. He lives up a ways from me, and I don't know exactly what's going on, but I'm absolutely shocked and amazed to see these huge contrails. And I'm wondering if if they're spraying to make a patch, then that means that there are some undesirable effects. And one thing I wondered is if the ozone layer is not covered, maybe there is a immune suppressant effect because of the radiation that would be coming in. Yeah,
 
 [02:12:57] Art Bell:  
-We well, we can imagine all kinds of terrible things, sir. All kinds of things, and and that's all we're doing really is speculating until we get an air sample and find out what this really is. We're all just sort of speculating, and what I said a little while ago is nothing more than that-just just speculation. First time caller line, you are on the air. Good morning.
+We well, we can imagine all kinds of terrible things, sir. All kinds of things, and that's all we're doing really is speculating until we get an air sample and find out what this really is. We're all just sort of speculating, and what I said a little while ago is nothing more than that-just just speculation. First time caller line, you are on the air. Good morning.
 
 [02:13:21] Caller 15:  
 Wow, I made it.

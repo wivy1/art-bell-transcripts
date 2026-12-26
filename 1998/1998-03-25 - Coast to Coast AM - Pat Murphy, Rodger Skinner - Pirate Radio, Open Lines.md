@@ -1853,7 +1853,7 @@ Well, but I think that that the proper means of dealing with that would be what 
 Ah, Howard's funny,
 
 [01:30:51] Pat Murphy:  
-But I don't think they should be fining him for the language he uses because you've got a dial on there that turns the radio off. That's not the function of the government to tell us what we can listen to, other than than maybe just to control the property rights.
+But I don't think they should be fining him for the language he uses because you've got a dial on there that turns the radio off. That's not the function of the government to tell us what we can listen to, other than maybe just to control the property rights.
 
 [01:31:06] Art Bell:  
 I don't think he paid the fines.

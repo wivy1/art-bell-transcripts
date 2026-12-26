@@ -245,7 +245,7 @@ Well, generally, sometimes, sometimes he is taking part in this, and but most of
 Well, I'll tell you, if I woke up and somebody was pulling my hair to wake me up, and it wasn't the one next to me. I just don't know what I'd do. I guess because it began early for you, you could tolerate it. But I don't see how the average person could maintain sanity.
 
 [00:20:26] Michelle LaVigne:  
-Well, you know, the thing is, is at one point it it sounds where I am now in my understanding and in my experiences, it makes it sound like it was always easy, but it really wasn't. I went through periods of being terrified of what's going on, of not understanding why this is happening to me or how this is happening to me. I had periods in my life where I was so terrified to even open my eyes at night because if I woke up in the middle of the night, I thought to myself, My God, they're here, they're here, and I would close my eyes really tight and hope that that nothing happens. And you know, so it does. You know, I have run the gambit of emotions. Right now in my life, I'm not afraid of my encounters, and I'm not afraid of my visitors, if you will. So when I'm woken up by them, it's almost like I expect it. You know, after it happens too so long, and there are methods to learn to get over that startle reflex. And if you once you practice those methods and you conquer the startle reflex, then when they come to you, the it's not as as frightening. You're prepared for it.
+Well, you know, the thing is, is at one point it it sounds where I am now in my understanding and in my experiences, it makes it sound like it was always easy, but it really wasn't. I went through periods of being terrified of what's going on, of not understanding why this is happening to me or how this is happening to me. I had periods in my life where I was so terrified to even open my eyes at night because if I woke up in the middle of the night, I thought to myself, My God, they're here, they're here, and I would close my eyes really tight and hope that that nothing happens. And you know, so it does. You know, I have run the gambit of emotions. Right now in my life, I'm not afraid of my encounters, and I'm not afraid of my visitors, if you will. So when I'm woken up by them, it's almost like I expect it. You know, after it happens too so long, and there are methods to learn to get over that startle reflex. And if you once you practice those methods and you conquer the startle reflex, then when they come to you, the it's not as frightening. You're prepared for it.
 
 [00:21:29] Art Bell:  
 All right. I remember how Peter Pan got out his window. How'd you get out? How do you? I mean, how do they get you from point A, your bedroom, to point B? I presume their craft.
@@ -481,7 +481,7 @@ Well, it seems that somehow, if if you believe everything that's going on, if yo
 You know, but that's about the last thing I wanted to hear you say.
 
 [00:34:43] Michelle LaVigne:  
-Well, you know, that is one of the things that that is one of the things that's coming up in a lot of these classes. A lot of these classes are being taught about, you know, the the nature of eternity and things like that. There also seems to be some sort of, like you like you mentioned before, some sort of genetic purpose in all of this. I know people who really believe that somehow the E.T.s are going to conquer our world and replace our human race with the E.T. race. I don't think that they that they're going to do that. If they are in the way these people believe they are because they could have done it very efficiently a lot earlier than they are. But it could be, and I do have a feeling that maybe there is some sort of sort of intermixing going on that is eventually going to create a race that isn't exactly us, but isn't exactly them.
+Well, you know, that is one of the things that that is one of the things that's coming up in a lot of these classes. A lot of these classes are being taught about, you know, the nature of eternity and things like that. There also seems to be some sort of, like you like you mentioned before, some sort of genetic purpose in all of this. I know people who really believe that somehow the E.T.s are going to conquer our world and replace our human race with the E.T. race. I don't think that they that they're going to do that. If they are in the way these people believe they are because they could have done it very efficiently a lot earlier than they are. But it could be, and I do have a feeling that maybe there is some sort of sort of intermixing going on that is eventually going to create a race that isn't exactly us, but isn't exactly them.
 
 [00:35:34] Art Bell:  
 Well, the traditional theory I believe is that they have weakened themselves genetically, their entire genetic pool, and they need us to strengthen that.
@@ -877,7 +877,7 @@ Hi. This is Mark in Honolulu, and I'm on line with the IRC people. And one of th
 All right, it's a good question, and and let's even expand it. Are you of any specific religion, Michelle?
 
 [01:00:16] Michelle LaVigne:  
-Not any longer. I was raised Catholic, and my family had several religious changes into different Christian religions as I was growing up. None of which I followed very very closely. And as I got more and more into into the understanding of my own experiences, I started asking harder questions. You know, it's not easy to accept the box answers when you've seen outside the box, when you realize that that wait a minute, this is probably not the complete truth that they're selling me here, and you start to ask the bigger questions.
+Not any longer. I was raised Catholic, and my family had several religious changes into different Christian religions as I was growing up. None of which I followed very very closely. And as I got more and more into the understanding of my own experiences, I started asking harder questions. You know, it's not easy to accept the box answers when you've seen outside the box, when you realize that that wait a minute, this is probably not the complete truth that they're selling me here, and you start to ask the bigger questions.
 
 [01:00:50] Art Bell:  
 I know.
@@ -973,7 +973,7 @@ Usually, yes.
 Yes. And I take it that you are teaching them the basics of what's in your book.
 
 [01:04:50] Michelle LaVigne:  
-In some cases, yes. The idea is behind coping with their abduction experiences, between getting control of their fear, getting control of their anger, how to maintain the the sense of control, how to relieve the stress and things like that. Yeah, I do teach that. Another thing that I seem to teach a lot about.
+In some cases, yes. The idea is behind coping with their abduction experiences, between getting control of their fear, getting control of their anger, how to maintain the sense of control, how to relieve the stress and things like that. Yeah, I do teach that. Another thing that I seem to teach a lot about.
 
 [01:05:19] Art Bell:  
 You know, Michelle, don't you? I'm sorry to interrupt, but don't you don't you worry that you're a tool of them, and that having seen them lie once, I always worry when somebody lies to me once. I never trust them again, and don't you worry that you are a tool for them in calming people, in getting people to accept this abduction. Have you ever given that any thought?
@@ -1048,7 +1048,7 @@ Stone... tone deaf, I think it is.
 Tone deaf. There we go. Yeah.
 
 [01:10:05] Art Bell:  
-It's a good point, and it's a good point, and and I guess you wouldn't really have any way of knowing for sure whether you had it right.
+It's a good point, and it's a good point, and I guess you wouldn't really have any way of knowing for sure whether you had it right.
 
 [01:10:14] Michelle LaVigne:  
 Right. You know, going a half tone up, a half tone down from it. But really, I did practice with the piano. You know, hitting the piano and listening to the sound of the piano and matching it and everything, and it was a lot of trouble to go through to test. test this particular
@@ -1207,7 +1207,7 @@ Mm-hmm. In some cases, yes.
 Have you ever met and talked to these people?
 
 [01:18:59] Michelle LaVigne:  
-Yeah, actually, this is the really neat part that that you don't see in the media either. It's amazing how many people you you this happens to, and it's not just me. There's a lot of people that this is happening to, particularly at things like UFO conventions or whatever, where where people tend to congregate who are into this subject. They bump into people and they recognize them. Once often they might not recognize how come they recognize them until later, but a regular on a regular basis, people do bump into people who they recognize, and they know where they recognize them from. They remember events, they can talk about this. And this is something that you're not going to see very much on TV. As a matter of fact, I had something recently happen to me just last week, where a person who lives in Michigan and I'm in New Hampshire, who I know through mail, I had an event. I came home from an event, and I had a very conscious memory of talking to this person there, and we talked about about a relatively silly subject. It was something that would stick out in your mind, but it's not something that you would normally talk to someone about.
+Yeah, actually, this is the really neat part that that you don't see in the media either. It's amazing how many people you you this happens to, and it's not just me. There's a lot of people that this is happening to, particularly at things like UFO conventions or whatever, where where people tend to congregate who are into this subject. They bump into people and they recognize them. Once often they might not recognize how come they recognize them until later, but a regular on a regular basis, people do bump into people who they recognize, and they know where they recognize them from. They remember events, they can talk about this. And this is something that you're not going to see very much on TV. As a matter of fact, I had something recently happen to me just last week, where a person who lives in Michigan and I'm in New Hampshire, who I know through mail, I had an event. I came home from an event, and I had a very conscious memory of talking to this person there, and we talked about a relatively silly subject. It was something that would stick out in your mind, but it's not something that you would normally talk to someone about.
 
 [01:20:08] Art Bell:  
 Michelle, and call her. Hold on. You know, that is so interesting because it seems to me that's the road to proof. In other words, if people in disparate places who have not known each other in any other way are able to separately corroborate a conversation. You're approaching some pretty significant proof. It seems to me.
@@ -1597,7 +1597,7 @@ Excuse me. I didn't hear the question.
 Okay. He said you asked some big questions about our past, our future, or religion. Some big questions. He asked, would you elaborate?
 
 [01:35:54] Michelle LaVigne:  
-Well, I'm not exactly sure that I said I asked, but I get I do get volunteered an awful lot of information about things like the nature of the universe, the nature of God, and and it's really hard to elaborate even in a half-hour segment, never mind a 10-minute segment or something about what this all means. And to be honest with you, a lot of it, a lot of people would say, well, I'm not sure if I'm going to believe that. It's one of those things that's very hard to explain in short term. And
+Well, I'm not exactly sure that I said I asked, but I get I do get volunteered an awful lot of information about things like the nature of the universe, the nature of God, and it's really hard to elaborate even in a half-hour segment, never mind a 10-minute segment or something about what this all means. And to be honest with you, a lot of it, a lot of people would say, well, I'm not sure if I'm going to believe that. It's one of those things that's very hard to explain in short term. And
 
 [01:36:26] Art Bell:  
 I would say I'm not even sure you should believe it based on some of the rest of what you've told us. Not not because you're fibbing to us, but because they seem to fib. Caller, you had a second question.

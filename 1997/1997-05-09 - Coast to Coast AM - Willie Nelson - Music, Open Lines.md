@@ -481,7 +481,7 @@ What do you say to those people? You know, I encounter people wanting to be in m
 Well, I tell them if they really want to be something, they can be be that, and if they really have the talent, then there's nothing that can keep them from being that. And regardless of advice I give them, if they really want to do something, they're going to do it on their own. I believe, you know, the old "if you build a house of quality in the woods, the world will be the path to your door." I really believe in that
 
 [00:36:20] Art Bell:  
-One. Well, to me, I had a passion for what I wanted to do, and and I loved doing it. And I never really expected anything to come of it, and I didn't care. If you want to know the truth, you know, money wise, I never figured to make much money. Most people in radio don't. Probably most people singing music, you know, and little places every night. They don't make a lot of money either, and the key is not to care. And then somehow or another, when you don't care, it all works.
+One. Well, to me, I had a passion for what I wanted to do, and I loved doing it. And I never really expected anything to come of it, and I didn't care. If you want to know the truth, you know, money wise, I never figured to make much money. Most people in radio don't. Probably most people singing music, you know, and little places every night. They don't make a lot of money either, and the key is not to care. And then somehow or another, when you don't care, it all works.
 
 [00:36:53] Willie Nelson:  
 Yeah,
@@ -511,7 +511,7 @@ They do.
 They happen.
 
 [00:37:44] Art Bell:  
-Yeah, and if you just relax, take a little advice, and and go at it, why the ball goes pretty much where you want it to go, I guess.
+Yeah, and if you just relax, take a little advice, and go at it, why the ball goes pretty much where you want it to go, I guess.
 
 [00:37:51] Willie Nelson:  
 Yeah, if you just shut everything out and swing, well, then let your natural instincts take over, and you'll be fine.
@@ -2188,7 +2188,7 @@ Well, he's already gone. Oh,
 Okay. Well, in case it's the law that, as I understand it, it's the law that prohibits certain lyrics and ideas. It's a it's a horrible form of censorship. So naturally, I think anybody, any writer, anybody, any citizen, are to be against it.
 
 [01:47:56] Art Bell:  
-How in the world can they? On on what basis can they limit?
+How in the world can they? On what basis can they limit?
 
 [01:48:03] Art Bell:  
 I don't understand that at all. I mean, there's a lot of
@@ -2682,10 +2682,10 @@ A big hug to both of you, and a warm smile.
 Thank you.
 
 [02:02:17] Caller 27:  
-Willie, I couldn't name a song that you've done. I'm not a fan of your music, but I am a fan of your soul. I started liking you when Johnny Carson, who I used to idolize, started having you on a show a lot, and and I was really glad to know you from that.
+Willie, I couldn't name a song that you've done. I'm not a fan of your music, but I am a fan of your soul. I started liking you when Johnny Carson, who I used to idolize, started having you on a show a lot, and I was really glad to know you from that.
 
 [02:02:38] Art Bell:  
-Yeah, you know, this caller is saying something really important, and they don't necessarily have to be a fan of your music to be a fan of your soul. And there is something about you, Willie, and and I don't know what it is, but it's like people can feel your soul. People can feel your realness. That's a big part of it. And it's not just music.
+Yeah, you know, this caller is saying something really important, and they don't necessarily have to be a fan of your music to be a fan of your soul. And there is something about you, Willie, and I don't know what it is, but it's like people can feel your soul. People can feel your realness. That's a big part of it. And it's not just music.
 
 [02:03:05] Willie Nelson:  
 Well, I think, yeah, I think people can they feel what you feel if you feel it deeply enough.

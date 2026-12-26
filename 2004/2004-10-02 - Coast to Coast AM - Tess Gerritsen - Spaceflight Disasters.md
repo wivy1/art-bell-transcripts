@@ -1657,7 +1657,7 @@ A predisposition.
 Right. They find that actually husbands and wives don't really pass it to each other very often. That it's more likely to go from mother to child. So there is a genetic predisposition to It's a. It's caused by a bacterium. It's actually a relative of tuberculosis bacterium. So it, you know, it doesn't grow very well. The one way to culture it, interestingly enough, is in the foot pads of the armadillo. That is one way to culture it.
 
 [02:02:31] Art Bell:  
-Huh. That's all amazing. I didn't know any of that. And and so, how effective is modern medicine in fighting leprosy? Can it be cured? Is it curable?
+Huh. That's all amazing. I didn't know any of that. And so, how effective is modern medicine in fighting leprosy? Can it be cured? Is it curable?
 
 [02:02:41] Tess Gerritsen:  
 Yes. It well, it's certainly controllable with multiple drugs, and a lot of the drugs are the same drugs you take for tuberculosis, but you have to take a number of them. And one other little interesting detail is one of the drugs that's useful in treating leprosy is salitamide, that old nasty drug that caused all those deformed babies. It turns out that thalidomide does have a use.

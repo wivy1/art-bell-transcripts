@@ -50,7 +50,7 @@ Not a good. But I think they were the ones that showed up with purple hair and g
 Well, that's why when on the evening news you see a description of a court case, you see only artist renderings of what was going on. They sit out there and sketch what was going on because that's all they're allowed to do.
 
 [00:08:00] Peter Gersten:  
-That is correct. So, and they had some cases called before they called the CAUS case, and and they actually even admitted some attorneys into federal court right before they called the case. So I was watching the judge, and the judge was schmoozing with some of the new attorneys that were being admitted. He was asking them about what alma mater they went to, and they were talking about basketball in the NCAA. So it was a pretty light light atmosphere as well as high energy. So I felt pretty comfortable. And then they call the CAUS case, and there's a podium, and each of the attorneys have to get up and speak in front of the podium. You know, looking at the judge, so I couldn't see how many people were coming in, and the court I guess held about seventy eighty people, and unbeknownst to me, while I was speaking, more people were coming in, and basically it was standing room only.
+That is correct. So, and they had some cases called before they called the CAUS case, and they actually even admitted some attorneys into federal court right before they called the case. So I was watching the judge, and the judge was schmoozing with some of the new attorneys that were being admitted. He was asking them about what alma mater they went to, and they were talking about basketball in the NCAA. So it was a pretty light light atmosphere as well as high energy. So I felt pretty comfortable. And then they call the CAUS case, and there's a podium, and each of the attorneys have to get up and speak in front of the podium. You know, looking at the judge, so I couldn't see how many people were coming in, and the court I guess held about seventy eighty people, and unbeknownst to me, while I was speaking, more people were coming in, and basically it was standing room only.
 
 [00:08:56] Art Bell:  
 Right.
@@ -369,7 +369,7 @@ Well, well, it depends. The judge might set certain limitations on my subpoena p
 Right.
 
 [00:31:39] Peter Gersten:  
-All right. Start out with Betty Good. You can start out with interrogatories. You can submit 100 questions to the DOD. Okay, we can do that. You can subpoena your civilian researchers, or or submit a list of people you want to subpoena, and the U.S. Attorney or the DOD can select like ten. But me, I would start at the top, Secretary of Defense, if I had a choice.
+All right. Start out with Betty Good. You can start out with interrogatories. You can submit 100 questions to the DOD. Okay, we can do that. You can subpoena your civilian researchers, or submit a list of people you want to subpoena, and the U.S. Attorney or the DOD can select like ten. But me, I would start at the top, Secretary of Defense, if I had a choice.
 
 [00:32:02] Art Bell:  
 They probably won't let you.
@@ -1086,7 +1086,7 @@ I shouldn't be here. All right, I've gone through four bouts of pneumocystis pne
 How close did you get to taking your own life? How close did you actually get?
 
 [01:36:01] Joel Rothschild:  
-Ready, completely ready. I have the drugs in the house. I was ready to mix them up, and ready to go. And and that little bit, that little seed of hope that I got from Albert that night is what kept kept me going. And I was tremendously ill at that time. And you know, I was it was frail and thin and taking care of three other friends that were dying. It was a tremendous challenge. But that little that little that that experience was the seed of hope that's kept me alive. And now I'm in great shape. Great health.
+Ready, completely ready. I have the drugs in the house. I was ready to mix them up, and ready to go. And that little bit, that little seed of hope that I got from Albert that night is what kept kept me going. And I was tremendously ill at that time. And you know, I was it was frail and thin and taking care of three other friends that were dying. It was a tremendous challenge. But that little that little that that experience was the seed of hope that's kept me alive. And now I'm in great shape. Great health.
 
 [01:36:38] Art Bell:  
 You're taking the new protease inhibitors and all the new drugs they have. I take it.

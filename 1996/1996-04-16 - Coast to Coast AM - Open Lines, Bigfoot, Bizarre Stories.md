@@ -699,7 +699,7 @@ But the 300? I mean, you could probably bring down an elephant with it.
 Okay.
 
 [00:52:47] Caller 11 (Bugs):  
-It's probably the most powerful rifle there is in this part of the world outside of an elephant gun. And the animal got up, stood on its hind feet, started to run away from us, and we fired again and again. It was just like something pushed him down. We knocked him down, and again we thought he wasn't going to get up, and we opened our doors. I did and stepped outside, and and bird dog come around the front, and he jumped up and he took off again. And this is when we fired the third time, and we hit him again because he kind of learns forward, but he was far enough out that he went across. He hit the fence, and when it and it just rolled across the fence, and he got down into the river there, and he was gone.
+It's probably the most powerful rifle there is in this part of the world outside of an elephant gun. And the animal got up, stood on its hind feet, started to run away from us, and we fired again and again. It was just like something pushed him down. We knocked him down, and again we thought he wasn't going to get up, and we opened our doors. I did and stepped outside, and bird dog come around the front, and he jumped up and he took off again. And this is when we fired the third time, and we hit him again because he kind of learns forward, but he was far enough out that he went across. He hit the fence, and when it and it just rolled across the fence, and he got down into the river there, and he was gone.
 
 [00:53:46] Art Bell:  
 Now this was all at about what time of night?
@@ -3256,7 +3256,7 @@ I think they were very patient.
 Do you think just your best guess? Do you think there'll be repercussions this April 19th, this Friday?
 
 [03:12:23] Caller 50 (Charlie Liberal):  
-Yes, and I think some people are going to blame. I don't think you'll have anything as big as as what happened in Oklahoma, but I think you'll have some small incidents, and I think it's terrible how how people blame that on the government. I'll tell you this though: if you have another Oklahoma, you are going to have a semi civil war in this country, and who you know who you have to blame it on? Blame it on the extremists because it's not the government's fault.
+Yes, and I think some people are going to blame. I don't think you'll have anything as big as what happened in Oklahoma, but I think you'll have some small incidents, and I think it's terrible how how people blame that on the government. I'll tell you this though: if you have another Oklahoma, you are going to have a semi civil war in this country, and who you know who you have to blame it on? Blame it on the extremists because it's not the government's fault.
 
 [03:12:48] Art Bell:  
 All right, I agree with that last part. Another Oklahoma-sized incident, God help us, would bring about. He said a semi civil war. I don't know what it would bring. It would bring something awful. It would bring something awful. Is it possible? Yes. Oh, yeah. Is it probable? I don't know that I'd go that far. Possible, definitely. It's got to stop. The collision that I've been warning and talking about for so long is inevitable if we don't if we don't change our direction. I just see it coming, and I've described it as two freight trains coming at each other with unstoppable motion and inertia. And I've not yet seen anything that's going to get in the way or prevent the collision if we continue on this course.

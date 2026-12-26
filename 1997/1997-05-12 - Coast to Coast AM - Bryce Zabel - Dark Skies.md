@@ -425,7 +425,7 @@ Well, I mean, you know, people can certainly, if if you can't get it any other w
 Bztv at aol dot com, right? Got it. Okay. Secondly, well, well, in no way am I trying to be accusatory. but I did notice some similarities between the way the hive aliens control humans and that used by Robert Heinlein in the Puppet Masters. I was wondering if you had heard from his estate in that regard.
 
 [00:30:47] Bryce Zabel:  
-You know, I haven't heard from Heinlein's estate, and and certainly, I guess the only thing I could say is that when you get into the world of alien invasion and parasitic invaders, there are bound to be certain similarities, and it isn't so much the process of the alien taking over the human body that I think is defensible; it's what you do with it.
+You know, I haven't heard from Heinlein's estate, and certainly, I guess the only thing I could say is that when you get into the world of alien invasion and parasitic invaders, there are bound to be certain similarities, and it isn't so much the process of the alien taking over the human body that I think is defensible; it's what you do with it.
 
 [00:31:12] Art Bell:  
 Well, I mean, look at Invasion. Look at Body Snatchers.

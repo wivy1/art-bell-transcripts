@@ -955,7 +955,7 @@ It is,
 But I've never tried to capture images and then look for things within. What if you want to hazard a guess about what you're seeing? I mean, if you see a craft or a face or a person or an image, what do you think you're seeing? Do you think you're seeing through time, space, dimensions? What
 
 [01:11:46] Caller 9 (Mike):  
-You know, probably all of the above. It's probably different for each person. Each person experiences their own reality, and and they bring to it, you know, to bring to the table what whatever they have, you know, whatever's in them, whatever is around them, could be multidimensional. You know, it's up in the air, but it's definitely something. Definitely
+You know, probably all of the above. It's probably different for each person. Each person experiences their own reality, and they bring to it, you know, to bring to the table what whatever they have, you know, whatever's in them, whatever is around them, could be multidimensional. You know, it's up in the air, but it's definitely something. Definitely
 
 [01:12:07] Art Bell:  
 Something. Send me your best examples. I'll get them on my website quickly.
@@ -1036,7 +1036,7 @@ What it says. They're not going to attack the trees and the plants like they wou
 Let me ask you a question.
 
 [01:15:01] Art Bell:  
-Sure. Let's say it's literal. Yeah. All right. How do you think the modern world today, now, would react to that occurrence? I mean, if a if biblical prophecy began to unfold, and and here's this hole, and these locust things come out and begin attacking people, how do you think modern society would react to that? Number one, we'd call in the military.
+Sure. Let's say it's literal. Yeah. All right. How do you think the modern world today, now, would react to that occurrence? I mean, if a if biblical prophecy began to unfold, and here's this hole, and these locust things come out and begin attacking people, how do you think modern society would react to that? Number one, we'd call in the military.
 
 [01:15:26] Caller 10:  
 Yeah.

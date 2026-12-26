@@ -870,7 +870,7 @@ Well, yes, indeed. Which is actually a very sloppy and sort of inefficient way t
 And what would be better?
 
 [01:11:08] Charles Ostman:  
-Well, again, if you have nano components or nanostructured materials, which are perfect in their size and shape and sort of distribution over over a given surface, and there's a lot being done.
+Well, again, if you have nano components or nanostructured materials, which are perfect in their size and shape and sort of distribution over a given surface, and there's a lot being done.
 
 [01:11:19] Art Bell:  
 Oh.
@@ -1377,7 +1377,7 @@ And it doesn't radiate that I know of.
 Correct. You're correct. That's right.
 
 [01:40:56] Art Bell:  
-So there's no real way to trace it as as we might nuclear devices.
+So there's no real way to trace it as we might nuclear devices.
 
 [01:41:00] Charles Ostman:  
 Exactly right. That was the point I was trying to make, and you said that very well.
@@ -2632,7 +2632,7 @@ Well, hi, Charles. I had a quick question. Are CO2 scrubbers being created with 
 Whether we like it or not. I guess, huh?
 
 [02:51:48] Charles Ostman:  
-Well, actually, there's something to be said for this. A couple of quick thoughts: coal scrub. I'm sorry, CO2 scrubbing is one of many different pathways to figure out a better way to clean out the harmful residue of coal burning. Another are interesting ways to use coal, and where nanotechnology comes in really well, as a matter of fact, is in making nanoparticles of coal to make new kinds of cleaner burning fuels. There is actually a program going on to create sort of coal generated diesel fuel, which is very interesting indeed. And there's a much larger arena of projects, actually one in China, which I'm quite familiar with, which is actually trying to perfect a way to grind coal into very perfectly sized nano granules so that the coal burns extremely cleanly and becomes a much more usable fuel as as opposed to how it is now.
+Well, actually, there's something to be said for this. A couple of quick thoughts: coal scrub. I'm sorry, CO2 scrubbing is one of many different pathways to figure out a better way to clean out the harmful residue of coal burning. Another are interesting ways to use coal, and where nanotechnology comes in really well, as a matter of fact, is in making nanoparticles of coal to make new kinds of cleaner burning fuels. There is actually a program going on to create sort of coal generated diesel fuel, which is very interesting indeed. And there's a much larger arena of projects, actually one in China, which I'm quite familiar with, which is actually trying to perfect a way to grind coal into very perfectly sized nano granules so that the coal burns extremely cleanly and becomes a much more usable fuel as opposed to how it is now.
 
 [02:52:34] Art Bell:  
 Charles, we're running out of time, but I've got one final question: Is there any possible dreamed of application for nanotechnology in climate modification?

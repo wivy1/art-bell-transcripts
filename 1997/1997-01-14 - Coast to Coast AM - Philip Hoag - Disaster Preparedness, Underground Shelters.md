@@ -119,7 +119,7 @@ To a certain extent, it is treatable. Yes.
 But if there were mass exposure, not everybody would get treatment, would they?
 
 [00:13:39] Philip Hoag:  
-Yeah, that would be my assessment. And then there are other more deadly biological agents like the Ebola virus, and and we're already seeing mainline media preparation for that sort of event, and just some of the movies that have been out. But there's a lot of information out there that goes into the fact that there's a very good possibility that Ebola was man-made virus.
+Yeah, that would be my assessment. And then there are other more deadly biological agents like the Ebola virus, and we're already seeing mainline media preparation for that sort of event, and just some of the movies that have been out. But there's a lot of information out there that goes into the fact that there's a very good possibility that Ebola was man-made virus.
 
 [00:14:18] Art Bell:  
 When when I was young, a lot of the thinking was if there was a nuclear war, and I suppose this might translate to a biological assault as well. You might not want to be a survivor.
@@ -2248,7 +2248,7 @@ Okay, because what would you think would happen if you shot an weight up in one 
 I think that it will come down and hit you on the head. Right.
 
 [02:31:12] Caller 25 (T):  
-Well, if it came down softly at a soft angle, and and it hit and canceled out its weight at the top of its oval, what's going to happen? It's going to cancel out most of its weight at the top part of its track system.
+Well, if it came down softly at a soft angle, and it hit and canceled out its weight at the top of its oval, what's going to happen? It's going to cancel out most of its weight at the top part of its track system.
 
 [02:31:29] Art Bell:  
 Trajectory.

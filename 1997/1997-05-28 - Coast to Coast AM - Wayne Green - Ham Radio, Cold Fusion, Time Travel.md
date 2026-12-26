@@ -2735,7 +2735,7 @@ Uh-huh. They've been signing petitions in Alaska for years now. Mm-hmm. I used t
 Yeah.
 
 [02:25:26] Art Bell:  
-And so, I think that as as much as I agree with you in principle, the reality is the one I described, Wayne.
+And so, I think that as much as I agree with you in principle, the reality is the one I described, Wayne.
 
 [02:25:38] Wayne Green:  
 So you think we're goners?
@@ -2888,7 +2888,7 @@ That's right. Anyway, those viruses don't live once temperatures get above, say,
 Well, you're all set out there in the desert.
 
 [02:31:33] Art Bell:  
-Well, it's too arid. I've heard various schemes as as you pointed out earlier, Wayne, they have taken the blood from people, subjected it to ultraviolet. They've heated the blood and then cooled it and removed it, and there has been some. There has been some degree of success. I've read in a number of books, varying degrees. Doctor
+Well, it's too arid. I've heard various schemes as you pointed out earlier, Wayne, they have taken the blood from people, subjected it to ultraviolet. They've heated the blood and then cooled it and removed it, and there has been some. There has been some degree of success. I've read in a number of books, varying degrees. Doctor
 
 [02:31:57] Wayne Green:  
 Douglas has a wonderful book on that.

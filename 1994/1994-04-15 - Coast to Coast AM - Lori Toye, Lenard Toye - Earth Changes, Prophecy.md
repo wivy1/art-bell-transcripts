@@ -50,7 +50,7 @@ Yeah. Boy, it was a pretty surprising experience. Real surprising for me. At tha
 Yeah.
 
 [00:05:56] Lori Toye:  
-But this, it's really interesting. The evolution of the story, how it kind of came into fruition, and and how we work at it and with it now. I don't know, Art. You know how you feel about this, but a lot of times we talk about having many lifetimes in lifetimes.
+But this, it's really interesting. The evolution of the story, how it kind of came into fruition, and how we work at it and with it now. I don't know, Art. You know how you feel about this, but a lot of times we talk about having many lifetimes in lifetimes.
 
 [00:06:16] Art Bell:  
 Sure.
@@ -271,7 +271,7 @@ So we would be.
 So you say it's good and with love, but that's a lot of dead people, Lori.
 
 [00:19:58] Lori Toye:  
-Certainly is. I've I came to this place, like I said, two years in my journey and working with the map. I struggled with the ethics of even working with it because I felt like this this is something I'm not sure if I want to do. I have to talk about death and destruction, and and I'm a happy person. I love life. I enjoy life, and I feel it's a blessing. And I struggled with that, and that was the time when I started to understand the work I had been given, and that was to understand and comprehend what prophecy is.
+Certainly is. I've I came to this place, like I said, two years in my journey and working with the map. I struggled with the ethics of even working with it because I felt like this this is something I'm not sure if I want to do. I have to talk about death and destruction, and I'm a happy person. I love life. I enjoy life, and I feel it's a blessing. And I struggled with that, and that was the time when I started to understand the work I had been given, and that was to understand and comprehend what prophecy is.
 
 And I came across a fantastic book, and it was the Aramaic prose of Jesus, and it was all the translated work from the original Aramaic verses, the Beatitudes and the Lord's Prayer, and that from Jesus.
 
@@ -576,7 +576,7 @@ Right? Where it was no longer a question of us choosing; it just is.
 It wasn't a focused. It would not be a focused thing. It would just be all omnipresent. Right.
 
 [00:42:14] Lori Toye:  
-Right. Now that is one of the potentials in the prophecies that that is what we could become, and and that is something I hold great hope for.
+Right. Now that is one of the potentials in the prophecies that that is what we could become, and that is something I hold great hope for.
 
 [00:42:27] Art Bell:  
 Well, if you look at current events, Lori, and you look at the present state of this country, where do you find hope that things are turning in the direction you would hope for that would avert this prophecy? Where do you find hope for that, Lori?
@@ -719,7 +719,7 @@ And what will that do?
 [00:54:04] Lori Toye:  
 Well, it can do one or two things.
 
-It will either cause outrageous devastation on the planet, or or we will have a total raise in consciousness, vibrations, vibes. What you just put out there to the listeners.
+It will either cause outrageous devastation on the planet, or we will have a total raise in consciousness, vibrations, vibes. What you just put out there to the listeners.
 
 [00:54:20] Art Bell:  
 Yeah, either the best or the worst of it, huh?
@@ -728,7 +728,7 @@ Yeah, either the best or the worst of it, huh?
 Yeah, yeah. And the thing is, it's interesting about this phase, the prophecy. As we live out this phase of prophecy, this isn't the worst that we've experienced before.
 
 [00:54:35] Art Bell:  
-Well, I'm just a selfish mortal person, but I'm pretty much concerned with what I'm going to be experiencing here, and and less concerned with what's going to come later. Not entirely, because I have offspring. I have a son. I'd like him to live. His children to live. And so I'm slightly concerned for the future, but selfishly very concerned with the present and the rest of my life.
+Well, I'm just a selfish mortal person, but I'm pretty much concerned with what I'm going to be experiencing here, and less concerned with what's going to come later. Not entirely, because I have offspring. I have a son. I'd like him to live. His children to live. And so I'm slightly concerned for the future, but selfishly very concerned with the present and the rest of my life.
 
 Lori, let's take a couple of calls and see what people have to say.
 
@@ -805,11 +805,11 @@ Right. So if they want, if they'd like to get an I Am America map or get a free 
 Describe the map if you would please to everybody just briefly. What is the map of, and what what does it show?
 
 [00:57:46] Lori Toye:  
-It's a prophecy of Earth changes, and and basically, as I stated before early in the program, most of the west coast of the United States is drastically altered.
+It's a prophecy of Earth changes, and basically, as I stated before early in the program, most of the west coast of the United States is drastically altered.
 
 In fact, we have new seaport cities of Phoenix, Arizona, Denver, Colorado, and Salt Lake City itself exists in a series of little islands.
 
-The Mount Shasta becomes a peninsula of land, and if if you were to see this map, you'd be very surprised because most of California is now a series of islands. Also, the Pacific Northwest is completely gone, and also just a series of islands there of the mountain range.
+The Mount Shasta becomes a peninsula of land, and if you were to see this map, you'd be very surprised because most of California is now a series of islands. Also, the Pacific Northwest is completely gone, and also just a series of islands there of the mountain range.
 
 [00:58:30] Art Bell:  
 What about Seattle? Gone.

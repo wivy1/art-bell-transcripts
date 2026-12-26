@@ -174,7 +174,7 @@ Excellent. We've only got a couple of minutes before the bottom of the hour brea
 I think the important things to know is I used to be an Army helicopter pilot. I spent 12 years as an Air Force intelligence officer, and I've been investigating UFOs for about 20 years. So I've got a background that in aviation and investigative work of one nature, and I could bring all that to bear on the investigation that Don Schmitt and I conducted to learn what exactly happened at Roswell in July of 1947.
 
 [00:17:16] Art Bell:  
-Well, we'll certainly get to that. But if you were in intelligence work, and, and you piloted helicopters, I've really got to ask you about something up front here that has been a big matter of contention with our audience. What are these black helicopters that are flying around? Any idea, Kevin?
+Well, we'll certainly get to that. But if you were in intelligence work, and you piloted helicopters, I've really got to ask you about something up front here that has been a big matter of contention with our audience. What are these black helicopters that are flying around? Any idea, Kevin?
 
 [00:17:35] Kevin Randle:  
 I actually have no, no ideas at all. The stories seem to make no logical sense whatsoever. According to FAA regulations and all other regulations, if you have an aircraft, it has got to have a number on it and has got to be flown in accordance with FAA regulations. And these things seem to violate all those regulations. I just- I don't know what's going on.
@@ -898,7 +898,7 @@ Good evening. This is Mark from KOGO in San Diego.
 Hi, Mark.
 
 [01:10:24] Caller 9 (Mark):  
-I wanted to ask Kevin if he found any evidence of what I guess what Richard C. Hoagland would say is hyperdimensionality and any sort of double-inscribed tetrahedrons, and and if there could be any connection with the structures on the moon.
+I wanted to ask Kevin if he found any evidence of what I guess what Richard C. Hoagland would say is hyperdimensionality and any sort of double-inscribed tetrahedrons, and if there could be any connection with the structures on the moon.
 
 [01:10:42] Art Bell:  
 All right, thank you. Are you familiar with the research of Richard C. Hoagland?
@@ -1087,7 +1087,7 @@ And then Don would be out there by himself with me, just saying, "Well, if I was
 And that's exactly what they're doing. So time, time taking care of a lot for them.
 
 [01:21:25] Kevin Randle:  
-Yeah, I think so. And again, this brilliantly orchestrated cover story that they started, and, and the curtain of ridicule that they've pushed down on UFO sighters works wonders for us. We did the Chicago Tribune, for example.
+Yeah, I think so. And again, this brilliantly orchestrated cover story that they started, and the curtain of ridicule that they've pushed down on UFO sighters works wonders for us. We did the Chicago Tribune, for example.
 
 [01:21:41] Art Bell:  
 No, we're going to have to hold it there, Kevin. We'll come back to that point. It does work wonders. There is no question. This is Dreamland on a Sunday evening. I'm Art Bell. More in a moment.
@@ -1270,13 +1270,13 @@ I can go the same direction. I was an Army helicopter pilot. I don't know anybod
 
 But one of the theories that have been postulated was what crashed at Roswell was really a flying wing because the flying wing form has a very small radar cross section, and that was the big secret at Roswell. Not that it was a flying wing, but because it was it it it detracted from radar. But I think our stealth technology kind of eliminates part of that problem.
 
-And the materials at Roswell, we describe them as metal, but they may not have had the same reflective capability of real metals. But but again, Mackenzie and others said that they had watched this object for a number of days on radar. So we've got some problems that we simply just don't have information on. So we have to speculate in various arenas.
+And the materials at Roswell, we describe them as metal, but they may not have had the same reflective capability of real metals. But again, Mackenzie and others said that they had watched this object for a number of days on radar. So we've got some problems that we simply just don't have information on. So we have to speculate in various arenas.
 
 [01:34:49] Art Bell:  
 All right, and this comes from Dan. I like this kind of question from Phoenix. Art, it is inconceivable to me that as large as the crash site was, that every piece of wreckage was recovered, no matter how many people police the area. I'm sure something was missed. Most likely, some things were buried and likely still are. How about going out there with bulldozers, digging up the place? I realize nearly 50 years have passed, but I'm sure it would be well worth the effort if the evidence is found.
 
 [01:35:22] Kevin Randle:  
-Well, first of all, we've already sort of done that. Clearly, stuff was missed because Bill Brazel found little bits and pieces of debris for the next couple of years, and had a cigar box full of them that the military finally came and took away from him after after he mentioned that he had them.
+Well, first of all, we've already sort of done that. Clearly, stuff was missed because Bill Brazel found little bits and pieces of debris for the next couple of years, and had a cigar box full of them that the military finally came and took away from him after he mentioned that he had them.
 
 We performed what would be the first scientific expedition to the debris field in 1989. We sunk more than 200 holes based on an archaeological grid system, searching for any kind of material. We dug up the yucca plants that looked like they were 40 years old to see if there was anything trapped in the root system. We looked at the sinkholes. We looked in the caves. We looked all over. We found nothing. Does it mean there's nothing there? No, you have to go look. We have attempted to do that, and we'd like to get back and do it again.
 
@@ -1614,7 +1614,7 @@ Hi, Dennis.
 Good evening, Kevin. Good evening. I'd like to use this opportunity. I know you're always you continually investigate this case. I was wondering if you could update us on any new information or findings since your two books and your lecture here in Portland.
 
 [01:55:45] Kevin Randle:  
-Well, I think one of the things we need to point out is Don Ecker from UFO Magazine found another first-hand witness, and and that tends to corroborate a lot of the material in the book, and that's an a an amazing a major find.
+Well, I think one of the things we need to point out is Don Ecker from UFO Magazine found another first-hand witness, and that tends to corroborate a lot of the material in the book, and that's an a an amazing a major find.
 
 [01:55:58] Caller 24 (Dennis):  
 I agree.

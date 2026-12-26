@@ -255,7 +255,7 @@ Didn't want to talk to.
 He said categorically, "I don't want to talk to Tom. I I just want to talk to you. I don't care about what Van Flandern thinks." And his typewriter was going in the background, and he was taking down, you know, quotes as I was speaking about the larger context of the problem. Namely, there's an interesting scientific This set of observations could define where the Tom's model is correct. Why don't we have Hubble data? And he took all that down, and it was reduced, as you saw in the recycled version of the story, to one paragraph, where I basically was talking about the infrared camera and how it could have given us good good information. But he did not want to talk to a key principal on the issue of the science. Yet he's talking with NASA about what should be a scientific problem.
 
 [00:35:00] Art Bell:  
-Nor nor did he attempt to talk to any of the principals before the initial article, correct?
+Nor did he attempt to talk to any of the principals before the initial article, correct?
 
 [00:35:05] Richard C. Hoagland:  
 No, he did not call me. He didn't call you. He certainly didn't call Tom. The actual mechanism whereby he got these faxes and decided to do a story is very murky. I'm hoping that Mr. Tackett can clear that up from his conversation.

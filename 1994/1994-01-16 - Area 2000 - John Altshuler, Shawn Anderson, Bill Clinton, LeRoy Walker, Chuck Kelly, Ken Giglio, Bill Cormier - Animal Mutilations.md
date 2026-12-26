@@ -420,7 +420,7 @@ Are you getting any help now from other colleagues, or are you still pretty much
 Are you asking about getting someone? I'm alone at the moment, although there are a number of veterinarians that seem to be beginning to have a little bit more of an open mind and an interest in investigative work regarding mutilation.
 
 [00:47:32] Art Bell:  
-Well, I know this. The Bigelow Foundation, in an effort to get cooperation from veterinarians, has taken certain steps and is implementing a program to try to get better reporting on this, and that, no doubt, is going to help. And of course, the other thing is the time factor from the time something like this is found until until somebody like yourself gets to make an examination.
+Well, I know this. The Bigelow Foundation, in an effort to get cooperation from veterinarians, has taken certain steps and is implementing a program to try to get better reporting on this, and that, no doubt, is going to help. And of course, the other thing is the time factor from the time something like this is found until somebody like yourself gets to make an examination.
 
 [00:48:00] John Altshuler:  
 Bigelow Foundation is clearly highly supportive of the investigation, and I think it's the only research-oriented organization that is willing to support and help establish beyond a shadow of a doubt the unusual nature of these killings. I mean, the Bigelow Foundation has been very supportive and really, I think, instrumental to try and come to some rational and good conclusions. Nobody else seems to be willing to do it, and that's very encouraging to those of us that are somewhat involved with the Bigelow Foundation and Mr. Bigelow himself.
@@ -880,7 +880,7 @@ How about that, Doctor?
 No, not really. As a matter of fact, there's there's the peculiarity is really the lack of odor.
 
 [01:23:05] Art Bell:  
-A lack of odor. And usually you're finding these animals after after some time after the incident. How would you medically account for that?
+A lack of odor. And usually you're finding these animals after some time after the incident. How would you medically account for that?
 
 [01:23:17] John Altshuler:  
 I really cannot because the animals that the case that I did examine that was pretty obviously predator had a significant odor to it. I can assure you.

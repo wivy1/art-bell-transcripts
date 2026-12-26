@@ -773,7 +773,7 @@ And if the movie continued, I would project that their kids from before would al
 They left that one hanging. That was very interesting, wasn't it?
 
 [01:01:06] Walter Semkiw:  
-Right. But that really is the way it works. And I have multiple family units that I have where the mother and the father look the same, the kids look the same from the last lifetime to this lifetime, and and not just one, but maybe five or six of these family groups. And when you see you know the interconnections and that the personality traits of all these people are the same. There, many times their vocations are the same.
+Right. But that really is the way it works. And I have multiple family units that I have where the mother and the father look the same, the kids look the same from the last lifetime to this lifetime, and not just one, but maybe five or six of these family groups. And when you see you know the interconnections and that the personality traits of all these people are the same. There, many times their vocations are the same.
 
 [01:01:33] Art Bell:  
 Yes, but imagine reincarnating with one's screeching hellish ex-wife.
@@ -900,7 +900,7 @@ It's kind of a simple example. I mean, everybody knows the Ten Commandments, and
 I'm laughing because one night I did a survey of my audience. I don't think it's ever been done on radio before, and I asked people to call in and say, "Tell me how many of the Ten Commandments they have broken." And some people went away and reviewed the Ten Commandments, not recalling them all. But the average at the end of the day, and I had a few tens, by the way, but the average was about six at the end of the day.
 
 [01:19:21] Walter Semkiw:  
-No, well, it's basically Earth life. We demonstrate who we are through our free will and actions, but we still have a predetermined itinerary or life path that takes us into the karmic scenarios that we need to go into. But but once we're there, we still have free will on how we behave, and we can make the same mistakes or we can learn,
+No, well, it's basically Earth life. We demonstrate who we are through our free will and actions, but we still have a predetermined itinerary or life path that takes us into the karmic scenarios that we need to go into. But once we're there, we still have free will on how we behave, and we can make the same mistakes or we can learn,
 
 [01:19:49] Art Bell:  
 Progress or regress.
@@ -918,7 +918,7 @@ Yeah, it seems like there's like a spiritual genetic code, and there's like a im
 Yeah, but the physical similarities that have caused you to become a believer beyond any question that to me is amazing. I mean, how did you, other than obviously the research on yourself, you began researching others?
 
 [01:21:32] Walter Semkiw:  
-Yeah, oh well, no, it's a group of fifty that that I have, and I have portraits of these people from before and photographs of them now side by side, and the physical resemblances are amazing, and and the family groups. I have whole families that are back together again, and I have four or five families that are back together again. I'll give you one of the more spectacular examples. In the prior lifetime, I knew a fellow who was career military, and he married a widow, and they had a couple kids. Well, in this lifetime, he's career military again. He married his wife when she was young, you know, and so he married the same woman.
+Yeah, oh well, no, it's a group of fifty that that I have, and I have portraits of these people from before and photographs of them now side by side, and the physical resemblances are amazing, and the family groups. I have whole families that are back together again, and I have four or five families that are back together again. I'll give you one of the more spectacular examples. In the prior lifetime, I knew a fellow who was career military, and he married a widow, and they had a couple kids. Well, in this lifetime, he's career military again. He married his wife when she was young, you know, and so he married the same woman.
 
 [01:22:19] Art Bell:  
 Right.
@@ -951,7 +951,7 @@ And so it's like all these interconnections that you know it's too much to be co
 But going back to what I said earlier, you're suggesting that your karmic sentence-probably a poor word to use-the karmic life you may have to live may include living with the screaming, screeching bitch of an ex-wife that you divorced.
 
 [01:23:51] Walter Semkiw:  
-Well, let me give you the specific example of what's happened in my life, and it kind of illustrates also the reason about why we can't remember who we were, and and basically when I met the person that I had married, it was really an unusual situation where I was just visiting Chicago for a weekend. I was already living in California, and we met kind of on a blind date, and we fell in love like instantly, and that's how karmic relationships happen. You know, it's like they defy all logic.
+Well, let me give you the specific example of what's happened in my life, and it kind of illustrates also the reason about why we can't remember who we were, and basically when I met the person that I had married, it was really an unusual situation where I was just visiting Chicago for a weekend. I was already living in California, and we met kind of on a blind date, and we fell in love like instantly, and that's how karmic relationships happen. You know, it's like they defy all logic.
 
 [01:24:28] Art Bell:  
 I know.
@@ -1086,7 +1086,7 @@ And and it kind of has to do with relationships. We were talking about that befo
 Yes.
 
 [01:37:21] Walter Semkiw:  
-And basically, when I was married, I told you before that you know we instantaneously fell in love. I mean, it was just it was meant to be, and she was living in Chicago at the time. I was living in California, and so she moved out to California. And the first couple years were wonderful. I mean, they were blissful. And then, as time went on, she started to pine away, sort of, for her friends and everybody in Chicago. And and I was thoroughly, you know, into my job and everything in California. And and basically, she kept threatening to leave because she wanted to go back to Chicago, and which was extremely painful for me. And because I did love her and I liked being married, but this happened over and over and over, and and over two dozen times, you know, she seriously had threatened to me, you know, basically reject me,
+And basically, when I was married, I told you before that you know we instantaneously fell in love. I mean, it was just it was meant to be, and she was living in Chicago at the time. I was living in California, and so she moved out to California. And the first couple years were wonderful. I mean, they were blissful. And then, as time went on, she started to pine away, sort of, for her friends and everybody in Chicago. And I was thoroughly, you know, into my job and everything in California. And basically, she kept threatening to leave because she wanted to go back to Chicago, and which was extremely painful for me. And because I did love her and I liked being married, but this happened over and over and over, and and over two dozen times, you know, she seriously had threatened to me, you know, basically reject me,
 
 [01:38:16] Art Bell:  
 Right?
@@ -1157,7 +1157,7 @@ But you're right. Time will tell.
 Time will tell, indeed. But yeah, I believe that you can feel these things. I believe in that. So, so, what is your does your wife to be? I presume share your views of the way all this works.
 
 [01:42:03] Walter Semkiw:  
-Yeah, she eats it up. I mean, she, and that's interesting too. So I mean, it's like some people. When you talk about this, this kind of information, it really kind of freaks them out. And there are some people where I can just talk about this a little bit, and and they just can't listen. You know, it's like too threatening, or too weird, or whatever. But it's with this woman Nadia. I mean, it's like we talk, and it's like we're on the same wavelength.
+Yeah, she eats it up. I mean, she, and that's interesting too. So I mean, it's like some people. When you talk about this, this kind of information, it really kind of freaks them out. And there are some people where I can just talk about this a little bit, and they just can't listen. You know, it's like too threatening, or too weird, or whatever. But it's with this woman Nadia. I mean, it's like we talk, and it's like we're on the same wavelength.
 
 [01:42:34] Art Bell:  
 Sure.
@@ -1360,7 +1360,7 @@ And when I remember when I was even a little kid, I told you before in the past 
 All right, good answer. He goes on. Is there a way to improve your desires so that you begin to truly desire enlightenment, or must this simply occur naturally?
 
 [01:59:11] Walter Semkiw:  
-Well, I- there's in the book I have kind of an analogy which I think is really helpful in helping people grow, and I started to talk about it a little bit before, but it's the concept of the web, and you can think of all of all the people in the world as making up a big net or a web, and and in this net, like a fishing net, each core, each knot in the fishing net is like an individual person and an ego, but we're all interconnected by cords of the web.
+Well, I- there's in the book I have kind of an analogy which I think is really helpful in helping people grow, and I started to talk about it a little bit before, but it's the concept of the web, and you can think of all of all the people in the world as making up a big net or a web, and in this net, like a fishing net, each core, each knot in the fishing net is like an individual person and an ego, but we're all interconnected by cords of the web.
 
 [01:59:50] Art Bell:  
 What some call the collective consciousness.
@@ -1378,7 +1378,7 @@ Well, I think understanding reincarnation is a very important factor, and you kn
 I would really love. I asked you to go and see The Sixth Sense, and you had the same rough reaction to that movie I did. I was just absolutely floored by it. And you may be interested to know that movie was written by a 29-year-old man from India. That was great. Well, you
 
 [02:02:13] Walter Semkiw:  
-Know, in both movies, whoever wrote the screenplays, they certainly know a lot spiritually. And what I was going to say is, you know, everybody's responsible for what they create. And and again, for producers, I would go back again to that idea: Are you thinking in ego consciousness or web consciousness?
+Know, in both movies, whoever wrote the screenplays, they certainly know a lot spiritually. And what I was going to say is, you know, everybody's responsible for what they create. And again, for producers, I would go back again to that idea: Are you thinking in ego consciousness or web consciousness?
 
 [02:02:35] Walter Semkiw:  
 When when you make movies like What Dreams May Come, you're encouraging web consciousness.
@@ -1549,7 +1549,7 @@ Well, I can say this, and I don't know if it means anything, but I have, I'm a c
 And so there may be a kind of a progression, and that would suggest the possibility that though we don't go back as animals, they may come forward as humans.
 
 [02:16:37] Walter Semkiw:  
-I think that's how it works, and and again, I have no way to prove it, but intuitively, I feel that's true. And like I've always had a real connection with birds, and even as I'm talking to you now, I've got two cockatiels on my shoulders. And
+I think that's how it works, and again, I have no way to prove it, but intuitively, I feel that's true. And like I've always had a real connection with birds, and even as I'm talking to you now, I've got two cockatiels on my shoulders. And
 
 [02:16:52] Art Bell:  
 My cats would like them.

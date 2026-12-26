@@ -203,7 +203,7 @@ Oh sure, they'll do things. They'll not eat their favorite food. They will follo
 Yodel.
 
 [00:14:56] Jim Berkland:  
-Four hours later, we had a a four point four quake, the strongest in about a year in the area. And
+Four hours later, we had a four point four quake, the strongest in about a year in the area. And
 
 [00:15:03] Art Bell:  
 What do you? How do you think? This is a silly question, of course, but how do you think these animals are feeling this?
@@ -2297,7 +2297,7 @@ Go right ahead.
 Oh, great. A couple of weeks ago, there was an article in the newspaper here about a fairly sizable fault that I wasn't aware existed, but it said that it was packed with sand. I think that's about what they said. At great depth, so that it would never be a problem. Does that make sense to you?
 
 [02:28:34] Jim Berkland:  
-No, no. No, it doesn't. Faults generally generally get gouged along them, which is the clay, because of the movement. It just grinds up whatever rocks in the way, and it's usually impervious to fluids, and so it forms a groundwater barrier. And and if it's on the side of a hill, there'll be a spring on the upper portion, or at least a shallower water table. But packed with sand, that's something. I'm not quite sure what they're talking about.
+No, no. No, it doesn't. Faults generally generally get gouged along them, which is the clay, because of the movement. It just grinds up whatever rocks in the way, and it's usually impervious to fluids, and so it forms a groundwater barrier. And if it's on the side of a hill, there'll be a spring on the upper portion, or at least a shallower water table. But packed with sand, that's something. I'm not quite sure what they're talking about.
 
 [02:29:03] Caller 15:  
 Right. But
@@ -2420,7 +2420,7 @@ Like the Doppler, you know, Doppler effect is not the Doppler, but the sine wave
 To have organic material with it.
 
 [02:34:15] Jim Berkland:  
-The organic on the outside, but in order to get these huge crystals, it takes great depth and millions of years to cool and settle and allow all of the like elements to get together, just like if you have if you take some granite and you cook it up to about oh six hundred degrees centigrade, it will turn into a magma. And then if you just pour it out into water or right onto the ground, it'll give you obsidian. The same chemistry, but it's glass because it doesn't have time for the minerals to form. But if you give it oh a few tens of years maybe to cool, then you'll have little crystals inside of a fine grain ground mass, a porphyry as geologists call it, and and that's what you normally get with lava flows or shallow dikes that squeeze up through country rock. So can be exactly the same chemistry, but its history will tell you what kind of texture you're going to get, how coarse it's going to be.
+The organic on the outside, but in order to get these huge crystals, it takes great depth and millions of years to cool and settle and allow all of the like elements to get together, just like if you have if you take some granite and you cook it up to about oh six hundred degrees centigrade, it will turn into a magma. And then if you just pour it out into water or right onto the ground, it'll give you obsidian. The same chemistry, but it's glass because it doesn't have time for the minerals to form. But if you give it oh a few tens of years maybe to cool, then you'll have little crystals inside of a fine grain ground mass, a porphyry as geologists call it, and that's what you normally get with lava flows or shallow dikes that squeeze up through country rock. So can be exactly the same chemistry, but its history will tell you what kind of texture you're going to get, how coarse it's going to be.
 
 [02:35:14] Art Bell:  
 There are many scientists who believe that the Earth was seeded with life by meteorites.
@@ -2962,7 +2962,7 @@ Oh sure, that's we're the fifth wettest 2-year period in the history of San Jose
 So not only do we have the moon, do we have these tidal forces all coming together at once in the window that we're in right now, but we have the northwest, which took probably the biggest soaking that's had in a long time. That's an awful lot coming together.
 
 [02:57:51] Jim Berkland:  
-Oh yes, yeah, and the 5.5 was the strongest quake in 31 years up there. The the Mount St. Helens quake. You had a quake there on let's see, March the 20th of 1980, in the middle of a window that was just about equal to the one we're in right now, it opened on the 16th with an eclipse.
+Oh yes, yeah, and the 5.5 was the strongest quake in 31 years up there. The Mount St. Helens quake. You had a quake there on let's see, March the 20th of 1980, in the middle of a window that was just about equal to the one we're in right now, it opened on the 16th with an eclipse.
 
 [02:58:13] Art Bell:  
 Yes.

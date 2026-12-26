@@ -771,7 +771,7 @@ Hey, this is Mike in Central Texas.
 Yes, Mike.
 
 [01:05:06] Caller 15 (Mike):  
-Listen, I really enjoyed. I loved the the Pournelle interview that you did on Friday or a couple Fridays ago.
+Listen, I really enjoyed. I loved the Pournelle interview that you did on Friday or a couple Fridays ago.
 
 [01:05:13] Art Bell:  
 Doctor Pournelle,
@@ -1377,7 +1377,7 @@ Diwan doesn't dictate my, you know, you know my ideas and values. He's not my fa
 Why don't you look at the admissions test for the University of California? Why don't you take a look at
 
 [01:30:08] Caller 24 (Curtis):  
-The Asians, pal? You want to get down to racism? Asians are supposedly superior and smarter than than the white race. So why don't you why don't you explain that away?
+The Asians, pal? You want to get down to racism? Asians are supposedly superior and smarter than the white race. So why don't you why don't you explain that away?
 
 [01:30:17] Caller 23 (Douglas):  
 That's... That wasn't the issue.
@@ -2459,7 +2459,7 @@ Well, Art, you know, there are people out there that make big bucks when they fi
 Maybe it's money. I don't know. It's hatred, and it's building. And I just maybe it is money. Maybe it seems like money is at the bottom of most stuff, but
 
 [02:21:46] Caller 35 (Leonard):  
-It tells art. And if you look at the bottom line, it's all about money. And if folks would take time to really try and add direction to what they do with their time, their effort, and and their enthusiasm, they would realize, you know, that you know this kind of a thing. I mean, that's no way to spend time. I mean, because it's something that's it's not infinite. I mean, we don't have all the time in the world. But when you're young, like the young fellow that called in earlier from Oregon, I mean, he thinks and believes that you know he's right. But when he sees the blood and guts that will have to be spilled as a result of that philosophy that he's expounding, he'll change his mind. He'll have a different idea.
+It tells art. And if you look at the bottom line, it's all about money. And if folks would take time to really try and add direction to what they do with their time, their effort, and their enthusiasm, they would realize, you know, that you know this kind of a thing. I mean, that's no way to spend time. I mean, because it's something that's it's not infinite. I mean, we don't have all the time in the world. But when you're young, like the young fellow that called in earlier from Oregon, I mean, he thinks and believes that you know he's right. But when he sees the blood and guts that will have to be spilled as a result of that philosophy that he's expounding, he'll change his mind. He'll have a different idea.
 
 [02:22:44] Art Bell:  
 Yeah,

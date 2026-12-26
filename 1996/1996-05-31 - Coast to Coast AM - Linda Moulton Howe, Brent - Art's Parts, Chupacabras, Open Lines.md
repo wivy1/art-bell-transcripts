@@ -430,7 +430,7 @@ Well, all of this has been out so out front on the website, and we've been talki
 Right.
 
 [00:52:31] Linda Moulton Howe:  
-I've always come from a journalistic tradition where you interview people, you interview more than one. If you get a pattern of eyewitness testimony, you have to at least take it seriously, and you have to follow facts where they lead. You don't have preconceived conclusions. And right now, I think that the fact that there have been reports from many people to the point that it provoked teams of people and the NBC crew to go down to Juarez says that enough was happening and enough was being reported that it caught people's attention. You did. Children were making these drawings, and what were they drawing? They were drawing this one case, a nine-year-old drew something that she said she saw attack her own dog, and there was trauma involved. So she has a drawing that shows these. We'll call it the serrated edge, or feathers, or spikes, or whatever, on a creature that has three pointed toes. It does not have any of the feeling as as if a child were looking at a tabloid newspaper and copying it.
+I've always come from a journalistic tradition where you interview people, you interview more than one. If you get a pattern of eyewitness testimony, you have to at least take it seriously, and you have to follow facts where they lead. You don't have preconceived conclusions. And right now, I think that the fact that there have been reports from many people to the point that it provoked teams of people and the NBC crew to go down to Juarez says that enough was happening and enough was being reported that it caught people's attention. You did. Children were making these drawings, and what were they drawing? They were drawing this one case, a nine-year-old drew something that she said she saw attack her own dog, and there was trauma involved. So she has a drawing that shows these. We'll call it the serrated edge, or feathers, or spikes, or whatever, on a creature that has three pointed toes. It does not have any of the feeling as if a child were looking at a tabloid newspaper and copying it.
 
 [00:53:46] Art Bell:  
 Right.
@@ -1099,7 +1099,7 @@ I hear a lot of these guys that call in and sound like they're a lot of experts.
 Yeah, well, that's one of the things we're going to look at. But it wouldn't explain why all of these pieces have a weight that is and a density that is one point six times what it should be. That's the part we're trying to understand. If it does return to normal, then we have also another part of the story. But we haven't done that yet.
 
 [01:44:50] Caller 10:  
-And and I'm oh, I'm not saying whether it was made here or on you know on another planet or you know by extraterrestrials or whatever. I you know I firmly believe that a lot of things that we find today, in you know deep in the ground or whatever that were made, they found metals that we can't even make today, you know around around Noah's Ark. But one of the things that that I'm that I'm suggesting is that this was this metal was made under a very high pressure, you know what you know much higher than than the atmospheric pressure you know of the Earth.
+And and I'm oh, I'm not saying whether it was made here or on you know on another planet or you know by extraterrestrials or whatever. I you know I firmly believe that a lot of things that we find today, in you know deep in the ground or whatever that were made, they found metals that we can't even make today, you know around around Noah's Ark. But one of the things that that I'm that I'm suggesting is that this was this metal was made under a very high pressure, you know what you know much higher than the atmospheric pressure you know of the Earth.
 
 [01:45:24] Art Bell:  
 Well, that that is one distinct possibility, isn't it, Linda?
@@ -1552,7 +1552,7 @@ And my next question is, were there any writings on the? Well, let's just say th
 No.
 
 [02:20:57] Caller 21:  
-And if if somebody sent you some information here, and I'm sure your scientists have seen the form of language that someone could send you, would it get your attention?
+And if somebody sent you some information here, and I'm sure your scientists have seen the form of language that someone could send you, would it get your attention?
 
 [02:21:13] Art Bell:  
 Yes. And it would be worth maybe a private conversation some other time down the road, if it can be confirmed.
@@ -1621,7 +1621,7 @@ Yeah, Charlie, liberal in California.
 Hello there.
 
 [02:28:40] Caller 23 (Charlie Liberal):  
-Don, I wanted to ask that lady a question. That really upset me. I wanted to know about the potential. See, she was talking about what a a spacecraft would be made out of,
+Don, I wanted to ask that lady a question. That really upset me. I wanted to know about the potential. See, she was talking about what a spacecraft would be made out of,
 
 [02:28:52] Art Bell:  
 Or what it might be made out of. Yeah.
@@ -1663,7 +1663,7 @@ Let me say, lastly, on these these these attacks on Bill Clinton, I don't know w
 Well, it's the government. It's the government lie. It's the liberal lie, Charles. Look, your tenet is no more true than the one you're complaining about. Government is neither good nor bad. It is a reflection of all of us, Charles. And a government-we must keep our eye on government. We must watch it carefully. It is neither good nor evil. It is many things at many times.
 
 [02:31:04] Caller 23 (Charlie Liberal):  
-I agree with that part of that, but it is a vital tool. Without without government, we do not bring elderly people out of poverty. We cannot clean the environment, and we cannot invest in people who need to be invested. Such as.
+I agree with that part of that, but it is a vital tool. Without government, we do not bring elderly people out of poverty. We cannot clean the environment, and we cannot invest in people who need to be invested. Such as.
 
 [02:31:16] Art Bell:  
 And and what you are suggesting is certainly partially true. Thank you, but look-it's only partially true. You simply provide the other extreme. The truth, as it is so many times, is roughly in the middle. Government is not automatically good, nor is it automatically bad. It is simply a necessity. Now, at various times, it can swing too far one direction or the other, like anything else. It is necessary. I'll avoid the word evil. It is. It is necessary to a civilized society, which we are. But it must be watched. So it is not intrinsically good, as you have suggested, nor is it absolutely evil, as many others suggest. It is simply a reflection of the American people. That may mean at this point that the government is what's the right. I want to be very careful to pick the right word here.
@@ -1800,7 +1800,7 @@ I interviewed him, ma'am.
 Yeah, I know you do. Did, but he has a research center, and he mentioned aluminum pieces coming out of special military stuff, new stuff.
 
 [02:41:08] Art Bell:  
-No, I have not yet spoken with him, but that's a good idea. Thank you. We'll, I'm sure we'll consult him, as as you just heard, if you listen to the interview, Stanton Friedman, the nuclear physicist in Canada, is now engaged with these materials and with these reports. So we will probably interview Stanton as well. Incidentally, I had a communication from Stanton earlier today, not regarding these particular parts. In fact, I just learned of the conversation between Linda and Stanton earlier, but rather with respect to we were setting up or trying to set up a debate between Stanton Friedman and another very notable scientist, who is now ill. Many of you will know of the person that I'm speaking about. And because of his illness, that will be delayed, and we will hope that he gets better. And we will hope that that debate can take place. But Stanton was ready for his part of that debate. Can anybody guess who the other half of it would be? East of the Rockies, you're on the air.
+No, I have not yet spoken with him, but that's a good idea. Thank you. We'll, I'm sure we'll consult him, as you just heard, if you listen to the interview, Stanton Friedman, the nuclear physicist in Canada, is now engaged with these materials and with these reports. So we will probably interview Stanton as well. Incidentally, I had a communication from Stanton earlier today, not regarding these particular parts. In fact, I just learned of the conversation between Linda and Stanton earlier, but rather with respect to we were setting up or trying to set up a debate between Stanton Friedman and another very notable scientist, who is now ill. Many of you will know of the person that I'm speaking about. And because of his illness, that will be delayed, and we will hope that he gets better. And we will hope that that debate can take place. But Stanton was ready for his part of that debate. Can anybody guess who the other half of it would be? East of the Rockies, you're on the air.
 
 [02:42:36] Caller 27:  
 All right, all right,

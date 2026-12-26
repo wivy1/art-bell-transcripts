@@ -44,7 +44,7 @@ I experienced them in a swirl, like a vortex of blue white light, and their form
 I certainly have.
 
 [00:01:52] Joy Gilbert:  
-And how can you know somebody have the experiences that you know I share with people that I've had, and and then the terror that some people experience, and then the joy that I experience. Those kinds of things, you know, are are you know a paradox, if you will.
+And how can you know somebody have the experiences that you know I share with people that I've had, and then the terror that some people experience, and then the joy that I experience. Those kinds of things, you know, are are you know a paradox, if you will.
 
 [00:02:12] Art Bell:  
 Well, they are. What? Where to start here? What have they done to you? Let's Let's see how much joy we feel at hearing. What happened to you? I said the long needle in the ear, medical experiments. What have they done to you?
@@ -567,7 +567,7 @@ Yeah.
 Because I've been listening to you, and I'm not sure that faxer has. But they are part of the great joy that would be like the joy of the earth moving, right?
 
 [00:35:58] Joy Gilbert:  
-Well, the reality is, is that we live in polarity. I mean, as soon as as creation emerges out of the source of creation, out of its essence, it exists in polarity. Without polarity, we cannot exist in form.
+Well, the reality is, is that we live in polarity. I mean, as soon as creation emerges out of the source of creation, out of its essence, it exists in polarity. Without polarity, we cannot exist in form.
 
 [00:36:13] Art Bell:  
 All right. Then here, here is another part of that polarity, Art and Joy. If we are all playing out our parts in creation, are mass murderers and serial killers playing too?
@@ -1125,7 +1125,7 @@ No, I well I I don't know about that. Yes and no. Yes, he does say something lik
 They were supposed to call me, Art.
 
 [01:03:05] Art Bell:  
-That's why I find your reaction so intriguing because it is utterly opposite than than most people's. I would have to. It's one of those things where you had to be there, I guess. You
+That's why I find your reaction so intriguing because it is utterly opposite than most people's. I would have to. It's one of those things where you had to be there, I guess. You
 
 [01:03:17] Joy Gilbert:  
 Had to be there. You have to be it.

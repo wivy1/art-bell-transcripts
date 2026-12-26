@@ -1426,7 +1426,7 @@ Over there? Oh yeah.
 Then I presume that you could hear the show live on the real real audio.
 
 [01:14:33] Caller 18 (Salim):  
-I've been trying to get that, but see that the connections are not that well here. But the web page is current, and I can get all the information out of it. I'll try again to hook up through through my personal account in the university and see if I can get the real audio through that.
+I've been trying to get that, but see that the connections are not that well here. But the web page is current, and I can get all the information out of it. I'll try again to hook up through my personal account in the university and see if I can get the real audio through that.
 
 [01:14:51] Art Bell:  
 Okay, I would very much like to know. You are my first call from the United Arab Emirates.

@@ -3479,7 +3479,7 @@ Yeah, a very short period of time. They started shutting down sequentially, not 
 Wow. And how reliable generally are those missiles? I mean, in the rest of the time that you were there, how frequently would a missile shut down?
 
 [02:53:47] Robert Salas:  
-That was a very very unusual occurrence that any missile would shut down and go into a no go condition for other than than a power loss, and even in the power loss, we had automatic generators at the launch facilities that would pick up the power right away, and usually they'd come right back up. So, but more than one going down was unheard of. We it just didn't happen. We I never had that happen before since in the three years I was there.
+That was a very very unusual occurrence that any missile would shut down and go into a no go condition for other than a power loss, and even in the power loss, we had automatic generators at the launch facilities that would pick up the power right away, and usually they'd come right back up. So, but more than one going down was unheard of. We it just didn't happen. We I never had that happen before since in the three years I was there.
 
 [02:54:22] Art Bell:  
 So five five going down, there's no way that was a coincidence.

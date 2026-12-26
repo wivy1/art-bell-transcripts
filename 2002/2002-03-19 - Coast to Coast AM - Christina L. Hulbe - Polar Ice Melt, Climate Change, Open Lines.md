@@ -1852,7 +1852,7 @@ Also, one of your remote viewing guests, I believe it was Major Dames, had tried
 Right, that's correct. What he said.
 
 [02:45:55] Caller 29 (Chris):  
-It's interesting food for thought. The other thing would be basically, you know, I studied microbiology myself, and I would tend to think students of science would probably be the last ones to want to actually use anything that they might have made or come across or studied. And it's usually the scientists I would think that would be the loose cannon in getting any sort of word out about improper usage. So if there was any sort of program that ran amok, it would probably be likely that the men of conscience, would be the ones that would be disappearing, and and not the perpetrators, especially anything with the government. Last, I'd like to say is also the cobweb material that was described in the Gulf of Mexico.
+It's interesting food for thought. The other thing would be basically, you know, I studied microbiology myself, and I would tend to think students of science would probably be the last ones to want to actually use anything that they might have made or come across or studied. And it's usually the scientists I would think that would be the loose cannon in getting any sort of word out about improper usage. So if there was any sort of program that ran amok, it would probably be likely that the men of conscience, would be the ones that would be disappearing, and not the perpetrators, especially anything with the government. Last, I'd like to say is also the cobweb material that was described in the Gulf of Mexico.
 
 [02:46:48] Art Bell:  
 In the dead zone, yes.

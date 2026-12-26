@@ -484,7 +484,7 @@ Okay. I have a cat named Sean, and he has a stash of rubber bands that he keeps 
 Rubber rubber bands.
 
 [00:35:56] Caller 6 (Bill):  
-Yeah, and he pulls out a big rubber band that he hooks up between his forepaws and his backpaws, and he plays it like a banjo. He plucks the the rubber band like with his teeth, and he plays it like a banjo and plays music.
+Yeah, and he pulls out a big rubber band that he hooks up between his forepaws and his backpaws, and he plays it like a banjo. He plucks the rubber band like with his teeth, and he plays it like a banjo and plays music.
 
 [00:36:17] Art Bell:  
 Your cat plays music.
@@ -1577,7 +1577,7 @@ And they took my word processor and my disks and kept them and denied me entry t
 That's really, really, really interesting because we were talking about the difference between Britain and the U.S. And John, let's address Canada for a second. Is how does Canada stack up in the scale between, say, Britain and the U.S.? Is Canada closer to Britain in terms of what it can do and will do for national security?
 
 [01:38:10] John A. Nolan:  
-Well, certainly, and you got to understand that virtually all of the Canadian laws derive from their relationship as a as a British as part of the Great Britain as part of Great Britain. The the whole nature of their economic structure and the whole nature of their political structure and their legal structure are mirrors of the ways that the Brits operate things, even to the to the level of taxation to the much to the great dismay of many of my Canadian friends
+Well, certainly, and you got to understand that virtually all of the Canadian laws derive from their relationship as a as a British as part of the Great Britain as part of Great Britain. The whole nature of their economic structure and the whole nature of their political structure and their legal structure are mirrors of the ways that the Brits operate things, even to the to the level of taxation to the much to the great dismay of many of my Canadian friends
 
 [01:38:46] Art Bell:  
 Yeah.
@@ -2571,7 +2571,7 @@ Yeah,
 John, are you convinced the oversight committees know everything that's going on?
 
 [02:18:27] John A. Nolan:  
-No, I'm not convinced of that because of what we talked about earlier. Are there particularly are there opportunities for people to be rogues about things? Are there opportunities for people in this current administration to be rogues about certain things? Yeah. Is there a way that somebody? I mean, think about this. We're talking about a community of people who live behind a veil in the first place, and the whole mental gymnastic activity is one of secrecy and being able to protect your secrets. So, if you ever wanted to have a group of people who are capable of doing it, it would certainly be the intelligence community. They've got some equally smart folks on the oversight committees. Some of the greatest challenges, I think, are are between those two groups of folks. But it really, if you really don't want to screw the pooch by getting caught doing something like that, and I think that it's every bureaucrat's nightmare to be one of the the intelligence bureaucrats who steps over the line, does the wrong thing, and has an oversight committee catch you in the act because then you're like John Poindexter standing up there raising your hand in front of a congressional committee, which is not good for your morale. And so, but
+No, I'm not convinced of that because of what we talked about earlier. Are there particularly are there opportunities for people to be rogues about things? Are there opportunities for people in this current administration to be rogues about certain things? Yeah. Is there a way that somebody? I mean, think about this. We're talking about a community of people who live behind a veil in the first place, and the whole mental gymnastic activity is one of secrecy and being able to protect your secrets. So, if you ever wanted to have a group of people who are capable of doing it, it would certainly be the intelligence community. They've got some equally smart folks on the oversight committees. Some of the greatest challenges, I think, are are between those two groups of folks. But it really, if you really don't want to screw the pooch by getting caught doing something like that, and I think that it's every bureaucrat's nightmare to be one of the intelligence bureaucrats who steps over the line, does the wrong thing, and has an oversight committee catch you in the act because then you're like John Poindexter standing up there raising your hand in front of a congressional committee, which is not good for your morale. And so, but
 
 [02:19:44] Art Bell:  
 The Poindexter example,

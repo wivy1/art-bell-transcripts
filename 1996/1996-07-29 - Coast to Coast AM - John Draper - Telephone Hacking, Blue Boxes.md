@@ -626,7 +626,7 @@ Did you build the first blue box?
 Ah, probably not the first one, but one of the first ones.
 
 [00:44:05] Art Bell:  
-One of the first ones. The blue box was a a technical improvement on the whistle, right?
+One of the first ones. The blue box was a technical improvement on the whistle, right?
 
 [00:44:11] John Draper:  
 Correct. Well, because it basically all the blue boxes is a multi-frequency tone generator.
@@ -1184,7 +1184,7 @@ Well, I wasn't really a flight risk.
 Ah, so in other words, you didn't run away. That's what happened. No, you remained around. So you got released. All right, look, we're at the bottom of the hour. That's where we'll break and come back and resume Captain Crunch's story. John Draper, aka Captain Crunch, the man who had the phone company for some time by the throat. He is a legend, and he'll be back. This is CBC.
 
 [01:01:14] Art Bell:  
-Well, all right, back now to Captain Crunch, and here he was in the the not so gentle hands, no doubt, of the FBI, and they had you in custody. They had you in pokey, in fact, right? Right. So, what happened?
+Well, all right, back now to Captain Crunch, and here he was in the not so gentle hands, no doubt, of the FBI, and they had you in custody. They had you in pokey, in fact, right? Right. So, what happened?
 
 [01:01:37] John Draper:  
 So, well, I stayed in the holding tank about four

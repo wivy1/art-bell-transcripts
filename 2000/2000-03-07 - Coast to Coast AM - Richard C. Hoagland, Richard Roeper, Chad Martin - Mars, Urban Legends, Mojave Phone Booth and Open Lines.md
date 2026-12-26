@@ -338,7 +338,7 @@ Well, we don't know what his contract reads, and that's one of the things that D
 Huh?
 
 [00:23:12] Richard C. Hoagland:  
-Think bigger, though. I don't know whether you're an aficionado of John Huston or John Ford films with John Wayne, but back during World War II and during the Korean War and even up through the the Vietnam War, film companies, major studios would go to the Defense Department, would go to the government, and basically get millions, if not tens of millions of dollars of stuff contributed for free.
+Think bigger, though. I don't know whether you're an aficionado of John Huston or John Ford films with John Wayne, but back during World War II and during the Korean War and even up through the Vietnam War, film companies, major studios would go to the Defense Department, would go to the government, and basically get millions, if not tens of millions of dollars of stuff contributed for free.
 
 [00:23:36] Art Bell:  
 Big time. Vietnam. Remember the the final Wayne picture.
@@ -962,7 +962,7 @@ And he said, well, gosh, been so long. I'll finally tell the truth about this st
 He's actually kind of a mysterious fellow, and a lot he really is.
 
 [01:04:53] Richard Roeper:  
-Yeah, he really is. And and the folks at NASA strongly advised me that I probably wouldn't want to waste my time bothering this guy with the story. And I thought, you know, out of all due respect to the guy, I'm going to let it go because we know it's not true. But I was very tempted to call him up and say, Hey, it's Gorsky calling. Not the present story about me. I
+Yeah, he really is. And the folks at NASA strongly advised me that I probably wouldn't want to waste my time bothering this guy with the story. And I thought, you know, out of all due respect to the guy, I'm going to let it go because we know it's not true. But I was very tempted to call him up and say, Hey, it's Gorsky calling. Not the present story about me. I
 
 [01:05:14] Art Bell:  
 Just wanted to thank you, Neil. So that one-I mean, I literally get that one every day. That one is really back up and going.
@@ -1022,7 +1022,7 @@ Really?
 Yeah. And all this is buoyed, of course, by Scream One, Scream, Scream One, Scream Two, Scream Three, Scream Ten, whatever it is, slasher movies. And so everybody's going to be ready to believe it. They
 
 [01:10:11] Richard Roeper:  
-Really do, and you know the story. That's a pretty good little cautionary tale, the one about the the supposed killer, because according to the urban legend, the killer will be dressed as Little Bo Peep, very innocent outfit, and will be in this costume. And because it's Halloween, all kinds of people will be wearing costumes, so no one's going to even look twice at somebody dressed as Little Bo Peep. So sort of like again, like scream movies, where there's even a disguise involved. Now the reality is, of course, even if Oprah does not, Oprah does some wacky shows, but she does not usually have psychics come on there and do predictions. And even if a psychic did go on and predict something as wild as that, you'd think that they have the sense to say, let's not run this because we're going to create a panic. So, you know, for all the wrong reasons, Oprah Winfrey has been tagged, you know, unfairly as the person who has kind of created this urban legend. Just got nothing to do with it.
+Really do, and you know the story. That's a pretty good little cautionary tale, the one about the supposed killer, because according to the urban legend, the killer will be dressed as Little Bo Peep, very innocent outfit, and will be in this costume. And because it's Halloween, all kinds of people will be wearing costumes, so no one's going to even look twice at somebody dressed as Little Bo Peep. So sort of like again, like scream movies, where there's even a disguise involved. Now the reality is, of course, even if Oprah does not, Oprah does some wacky shows, but she does not usually have psychics come on there and do predictions. And even if a psychic did go on and predict something as wild as that, you'd think that they have the sense to say, let's not run this because we're going to create a panic. So, you know, for all the wrong reasons, Oprah Winfrey has been tagged, you know, unfairly as the person who has kind of created this urban legend. Just got nothing to do with it.
 
 [01:11:01] Art Bell:  
 I wonder why Oprah, why they picked Oprah, just because she has some manner of credibility. If it's on Oprah, it's got to be true.
@@ -1712,7 +1712,7 @@ The it it is actually a true story, and all the streets around the train tracks 
 Yeah, I believe that's right. I really think that's a true story.
 
 [01:52:56] Caller 8:  
-That that really is. Also, in San Antonio, there's also a story about the donkey lady, and there's a certain phone number that you can call, and if you call the number, a a female voice will answer. It will sound like a female voice, but it will sound like a female voice hee-hawing like a donkey does.
+That that really is. Also, in San Antonio, there's also a story about the donkey lady, and there's a certain phone number that you can call, and if you call the number, a female voice will answer. It will sound like a female voice, but it will sound like a female voice hee-hawing like a donkey does.
 
 [01:53:14] Art Bell:  
 Really. It's
@@ -3277,7 +3277,7 @@ Well, he seems to keep keep regenerating or coming back to life. There, I was on
 Yeah,
 
 [03:02:50] Caller 17 (Dago Dave):  
-They were. I mean, he's been shot with a cannon, and and they found him burned, and and he just keeps coming back. But they seem to speculate that he, the sightings are most often right before a large war. So I'm thinking recent would be like before the Gulf War.
+They were. I mean, he's been shot with a cannon, and and they found him burned, and he just keeps coming back. But they seem to speculate that he, the sightings are most often right before a large war. So I'm thinking recent would be like before the Gulf War.
 
 [03:03:09] Art Bell:  
 Yeah.

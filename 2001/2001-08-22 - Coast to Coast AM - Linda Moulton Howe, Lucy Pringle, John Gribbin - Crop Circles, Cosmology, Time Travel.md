@@ -1785,7 +1785,7 @@ Buzzing sound.
 Yes.
 
 [02:40:41] Caller 15 (Lou):  
-For about about a year, I've been hearing this noise that that no one else has been able to seem to hear. You know, it's off to the left. It's always off above above me and about to my left. And I thought when I first heard it, I thought the water was on somewhere, right, in my house.
+For about a year, I've been hearing this noise that that no one else has been able to seem to hear. You know, it's off to the left. It's always off above above me and about to my left. And I thought when I first heard it, I thought the water was on somewhere, right, in my house.
 
 [02:41:00] Art Bell:  
 Yes.

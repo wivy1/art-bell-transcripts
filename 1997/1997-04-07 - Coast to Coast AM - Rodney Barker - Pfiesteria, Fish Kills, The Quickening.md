@@ -281,7 +281,7 @@ We're idiots. We're such idiots. We are literally destroying our world, and we a
 I think there's two things here. I think that our agencies, our health agencies, are crisis-driven. They wait until there is a clear health problem. People are actually just rolling over and dying before they'll respond. Sometimes I think
 
 [00:27:22] Art Bell:  
-It reminds me of the ozone thing. I mean, you've got measurements by NASA and by everybody else who's in space of the depletion of the ozone. We know at what rate it's going, although, by the way, it is now speeding up. And and by the way, ozone certainly can't be ruled out as you know the depleted ozone with the increased radiation, UV radiation, as something that might have keyed this as well.
+It reminds me of the ozone thing. I mean, you've got measurements by NASA and by everybody else who's in space of the depletion of the ozone. We know at what rate it's going, although, by the way, it is now speeding up. And by the way, ozone certainly can't be ruled out as you know the depleted ozone with the increased radiation, UV radiation, as something that might have keyed this as well.
 
 [00:27:46] Rodney Barker:  
 Well, you're right because we're talking about climate change as having an impact on this. I mean, a lot of sort of new and mysterious, you know, phenomena is going to be occurring as a result of the changes we're bringing to our environment, plus climatical changes that we have absolutely no control over.
@@ -1325,7 +1325,7 @@ The effect on human beings is not completely understood, but it's all bad news.
 But the symptoms
 
 [01:45:56] Rodney Barker:  
-The symptoms would be similar to premature Alzheimer's, cognitive difficulty, symptoms like multiple sclerosis, and and cognitive impairment, and more to be told.
+The symptoms would be similar to premature Alzheimer's, cognitive difficulty, symptoms like multiple sclerosis, and cognitive impairment, and more to be told.
 
 [01:46:08] Art Bell:  
 And immune deficiencies.

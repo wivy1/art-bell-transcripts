@@ -2177,7 +2177,7 @@ About a couple, two, three months ago, my wife and I were looking at telescope. 
 
 I never talk. My wife and I don't want to talk to too many people about it, you know, because we don't want to be accused of being nuts and all that kind of stuff.
 
-But is that really possible, or or do you think maybe that was more like a reflection of maybe the sun or, you know, of the picture we've got because it was, you know, more like a soft. It was like a saucer shape, but it was really like an orange type with a little bit of light, not a lot.
+But is that really possible, or do you think maybe that was more like a reflection of maybe the sun or, you know, of the picture we've got because it was, you know, more like a soft. It was like a saucer shape, but it was really like an orange type with a little bit of light, not a lot.
 
 [02:10:20] John Lear:  
 Certainly possible. A very good friend of mine. One morning was.

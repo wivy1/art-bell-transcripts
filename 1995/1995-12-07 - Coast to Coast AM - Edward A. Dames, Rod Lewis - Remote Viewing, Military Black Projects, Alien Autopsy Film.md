@@ -1105,7 +1105,7 @@ Received from two workers at Los Alamos National Laboratories, that's working on
 Figures. Figures. Every every science fiction movie that one can ever see of this sort always is in that realm. In other words, they've always got the dark colonel who is trying to take some sort of new science and apply it to a weapons system. And I guess it's the nature of the military to do that kind of thing. So whether it's a movie or real life, it does happen.
 
 [01:50:09] Dr. Rod Lewis:  
-Well, that's what our organization is all about. We we work very closely with the Stephen Aftergood's Federation of American Scientists, and we're very concerned about about these new discoveries. We believe we're on the brink of some major discoveries in the area, what they generally refer to as the new physics, which will give us a very good understanding of how parapsychological phenomena work.
+Well, that's what our organization is all about. We we work very closely with the Stephen Aftergood's Federation of American Scientists, and we're very concerned about these new discoveries. We believe we're on the brink of some major discoveries in the area, what they generally refer to as the new physics, which will give us a very good understanding of how parapsychological phenomena work.
 
 [01:50:33] Art Bell:  
 Does the-
@@ -1213,7 +1213,7 @@ Well, no, not really, because I'm not really affiliated any longer with any acad
 No, well, colleagues colleagues can level some pretty vicious criticism.
 
 [01:55:33] Dr. Rod Lewis:  
-Sure, and I'm always happy to discuss the matter with them, and and I don't have all the answers, right? That's for sure. I'm I consider myself a relative newcomer to the field and sort of a novice at all this, but I certainly think there's a lot of things that we don't understand, and certainly science does have a habit of changing rather drastically. Opinions about how things work. One being, for a number of years I can remember as a as an elementary school student and a junior high school student being told that the dinosaurs died because of climate changes, and this happened very slowly and over millions and millions of years. And now we hear about the KT event, which they think that perhaps what happened was a large impactor hit somewhere around the Yucatan Peninsula,
+Sure, and I'm always happy to discuss the matter with them, and I don't have all the answers, right? That's for sure. I'm I consider myself a relative newcomer to the field and sort of a novice at all this, but I certainly think there's a lot of things that we don't understand, and certainly science does have a habit of changing rather drastically. Opinions about how things work. One being, for a number of years I can remember as a as an elementary school student and a junior high school student being told that the dinosaurs died because of climate changes, and this happened very slowly and over millions and millions of years. And now we hear about the KT event, which they think that perhaps what happened was a large impactor hit somewhere around the Yucatan Peninsula,
 
 [01:56:21] Art Bell:  
 Mm-hmm.
@@ -1540,7 +1540,7 @@ Hi, and and I have a degree at UCSD in cognitive science. We study the nature of
 Right. So- excuse me, where are you going with this?
 
 [02:18:36] Caller 12 (Steve):  
-Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about about this stuff. How could you convince somebody with hard science in terms of double blind studies, research results available, say on the internet or wherever else that we could look at data that could support in terms of the nature of the studies and the science behind behind it all to convince somebody at UCSD that this is not like my fiance and I reading each other's minds when we just know each other really well.
+Well, my point is, I'm really interested in how could you. I'm very open. I'm really curious about this stuff. How could you convince somebody with hard science in terms of double blind studies, research results available, say on the internet or wherever else that we could look at data that could support in terms of the nature of the studies and the science behind behind it all to convince somebody at UCSD that this is not like my fiance and I reading each other's minds when we just know each other really well.
 
 [02:19:13] Art Bell:  
 All right. Well, I'll let you answer it, Doctor.

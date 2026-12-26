@@ -338,7 +338,7 @@ Can you, for example, Ed? Can you, for example, with respect again to the alien 
 We'd have to turn it into a project to do that. Rather, in a case like that, if we were interested, and there are far more interesting things, what we would do is actually look for the evidence. That's what we do in the case of the Unabomber, for instance. We're looking for the evidence to walk the bureau into into that site, hoping they don't drop the ball.
 
 [00:39:31] Art Bell:  
-Did you do any work before we leave bombs altogether? Did you do any work on the the Olympic Park bombing?
+Did you do any work before we leave bombs altogether? Did you do any work on the Olympic Park bombing?
 
 [00:39:37] Ed Dames:  
 No, we never have. We have not done that. It's something that would be worth doing probably. But again, we're dealing with the bureau, and the bureau can't talk about their association with Psi Tech for two obvious reasons. One, they're loath to do it, even though we arm twist a hand receipt out of them. And two, they really can't talk about their ongoing cases. So a Psi Tech technical remote viewing doesn't get the kind of credibility and the boost that it needs to be in the public eye if it's not if its results are not divulged to the public.
@@ -431,7 +431,7 @@ It's a world without secrets eventually, and not everyone's going to want to com
 I'm sure all the other remote viewers out there are going. Oh my God, what's he doing?
 
 [00:47:13] Ed Dames:  
-I think it's a very exciting thing. It's a little bit scary, but it's exciting. And and when you see the tapes, when you're seeing neurosurgeons and young adults, teenagers, and and children doing this, it sort of puts things in perspective. At any rate, if people are interested in these tapes, I can give you an eight hundred number or the website address again, and we can talk more later in the program about these.
+I think it's a very exciting thing. It's a little bit scary, but it's exciting. And when you see the tapes, when you're seeing neurosurgeons and young adults, teenagers, and children doing this, it sort of puts things in perspective. At any rate, if people are interested in these tapes, I can give you an eight hundred number or the website address again, and we can talk more later in the program about these.
 
 [00:47:42] Art Bell:  
 All right. What is the eight hundred number?
@@ -455,7 +455,7 @@ It's `www.trv-psitech.com`. All right. And Psi Tech is P S I T E C H.
 All right, and the 800 number is 1-800-556-0391. By the way, are there any time things on that? Can they call anytime or during? Anytime. Anytime. All right. Now, the entire Courtney Brown affair. has, in the minds of many, rightfully or wrongfully, hurt the reputation of remote viewing. I believe. So, what's your take on it?
 
 [00:49:02] Ed Dames:  
-Well, I think by default, I'm back in the position of having to defend it. But what I'm defending is the idea of remote viewing. I'm not defending technical remote viewing, which is what we developed as a military tool and what I employ in my company operations. Courtney Brown, as as many of your listeners know, was one of my students, and what he chose to do with the with his new his nascent skills was to put together an institute, which I thought was very very odd, being a new graduate, I think that would be tantamount to someone with a baccalaureate putting together a university. And nevertheless, he did that. But that's not the problem. The problem was that he abandoned all of the rigor, the essential rigor that we teach in our introductory training tape, and he threw it out the door. Not only did he do that, but two of my other students, one a physician, medical doctor, who was a teacher at that institute and should have known better, also threw threw out the protocols. And I, you know, there's an analogy here. I asked myself the other day, why am I upset at Courtney? And I thought about it. There was I knew I was upset, but I couldn't put my finger on exactly why until I remembered something. About eight years ago, I was on an airliner, and I was talking to a young flight attendant, a young man about in his early 20s. And in response to his question about what I did for a living, I told him what I did, and
+Well, I think by default, I'm back in the position of having to defend it. But what I'm defending is the idea of remote viewing. I'm not defending technical remote viewing, which is what we developed as a military tool and what I employ in my company operations. Courtney Brown, as many of your listeners know, was one of my students, and what he chose to do with the with his new his nascent skills was to put together an institute, which I thought was very very odd, being a new graduate, I think that would be tantamount to someone with a baccalaureate putting together a university. And nevertheless, he did that. But that's not the problem. The problem was that he abandoned all of the rigor, the essential rigor that we teach in our introductory training tape, and he threw it out the door. Not only did he do that, but two of my other students, one a physician, medical doctor, who was a teacher at that institute and should have known better, also threw threw out the protocols. And I, you know, there's an analogy here. I asked myself the other day, why am I upset at Courtney? And I thought about it. There was I knew I was upset, but I couldn't put my finger on exactly why until I remembered something. About eight years ago, I was on an airliner, and I was talking to a young flight attendant, a young man about in his early 20s. And in response to his question about what I did for a living, I told him what I did, and
 
 [00:50:36] Ed Dames:  
 I enjoyed I enjoy as always talking about my work. It's very interesting. And instead of the barrage of questions that I normally get when I talk about Psi Tech and technical remote viewing, this young man looked at me and he said, "I knew people could do this," and he didn't ask me any questions. And I watched him for the remainder of the flight, walk up and down, and just in another world. And what I realized was that what what Courtney has done is he's taken away people's hope because this gave people a great deal of hope. Just like that young man, someone told him that this could be done. They knew people could do it, and now somebody was telling him, "Yes, it's true." And what I think Courtney did was he threw away that hope in the minds of a lot of people. I think that these training tapes are very timely to say the least, very serendipitous.
@@ -562,7 +562,7 @@ Wow.
 Would it be possible at a distance? Forget the efficacy of doing such a thing for a second. Would it be possible to kill at a distance?
 
 [00:59:30] Ed Dames:  
-Negative. You cannot do that using mind alone. The the Czechs foisted that kind of idea upon the Russians early in the Cold War, and it's a complete farce. It was called psychotronics in those days. Psychotronics has evolved into other things these days. But no, you can't do it. You must use machinery to kill at a distance. And there, we're talking about attacking the clocking system of a human, that's our brain waves and our neurosystems, and effecting damage, but you can't do it mind to mind.
+Negative. You cannot do that using mind alone. The Czechs foisted that kind of idea upon the Russians early in the Cold War, and it's a complete farce. It was called psychotronics in those days. Psychotronics has evolved into other things these days. But no, you can't do it. You must use machinery to kill at a distance. And there, we're talking about attacking the clocking system of a human, that's our brain waves and our neurosystems, and effecting damage, but you can't do it mind to mind.
 
 [01:00:02] Art Bell:  
 All right, not all with Hale-Bopp is quite as every normal comet is, is it, Ed?
@@ -772,7 +772,7 @@ That that's correct. What
 Do you know about this intelligence?
 
 [01:16:27] Ed Dames:  
-They're not they're not human. That's all. That's about as as much as I can say right now.
+They're not they're not human. That's all. That's about as much as I can say right now.
 
 [01:16:36] Art Bell:  
 They're not human. I remember you predicting Ed a spiritual event, some massive event that would affect everybody. I guess Wormwood, if that's what it is, would qualify.
@@ -1108,7 +1108,7 @@ Ah, you might want to see it. It depicts a future for L.A. that sounds not far f
 Now, now Hale-Bopp itself will look very beautiful in the night sky. Don't get me wrong. The comet itself will be extraordinarily beautiful, but it is a harbinger of things. It's leaving something behind.
 
 [01:51:22] Art Bell:  
-Well, I suppose an executor's blade, if viewed swinging in the sun and glinting, could be described possibly as as a beautiful sight, but it's not going to have a beautiful result. All right, let's try some calls and see what people have to say. Open lines, so anything's possible. Ed, east of the Rockies, you're on the air with Major Ed Dames. Hi.
+Well, I suppose an executor's blade, if viewed swinging in the sun and glinting, could be described possibly as a beautiful sight, but it's not going to have a beautiful result. All right, let's try some calls and see what people have to say. Open lines, so anything's possible. Ed, east of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [01:51:46] Caller 1 (John):  
 Hi. How y'all doing?
@@ -2251,7 +2251,7 @@ Hi. Fantastic. It is such a privilege to be able to speak with you and with Majo
 All right, all right. Listen, you've got your radio on in the background.
 
 [02:52:38] Caller 21:  
-Oh, sorry, I am so sorry. I should know better. I listen to you religiously, and I again thank you for you because you're a medium that is is we're dependent on this, I believe, for our survival. And again, I thank you. I also wanted to ask Major Dames if he was familiar with what is happening with our meat suppliers and with the as one caller had mentioned, or either it was you, about the condition of our food source and how that was part of Clinton's campaign this this past one, where he said because we are the most advanced country in the world, that it's only a right that we should have a a means of inspecting our meat sources more conducive to the level that we we live at. You know, instead of technically, and this is technically speaking, the method that the government has prescribed and only method prescribed for examination of our meat is called touch and smell.
+Oh, sorry, I am so sorry. I should know better. I listen to you religiously, and I again thank you for you because you're a medium that is is we're dependent on this, I believe, for our survival. And again, I thank you. I also wanted to ask Major Dames if he was familiar with what is happening with our meat suppliers and with the as one caller had mentioned, or either it was you, about the condition of our food source and how that was part of Clinton's campaign this this past one, where he said because we are the most advanced country in the world, that it's only a right that we should have a means of inspecting our meat sources more conducive to the level that we we live at. You know, instead of technically, and this is technically speaking, the method that the government has prescribed and only method prescribed for examination of our meat is called touch and smell.
 
 [02:53:41] Art Bell:  
 Yeah.
@@ -2332,7 +2332,7 @@ Actually, one of the military team members, one of the first of this country's r
 And
 
 [02:58:57] Ed Dames:  
-It appears that, unfortunately, I did not want to believe this, nor did I for many years. It appears that one. This is cursory information. We did not double check the work, but but we do have two remote viewing sessions to indicate that the flechette that punctured JFK's Adam's apple was fired from within the vehicle.
+It appears that, unfortunately, I did not want to believe this, nor did I for many years. It appears that one. This is cursory information. We did not double check the work, but we do have two remote viewing sessions to indicate that the flechette that punctured JFK's Adam's apple was fired from within the vehicle.
 
 [02:59:22] Caller 23 (Joe):  
 Wow!

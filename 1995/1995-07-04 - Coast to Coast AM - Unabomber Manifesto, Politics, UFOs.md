@@ -1388,7 +1388,7 @@ Hey, Art. This is Madison, Wisconsin, calling.
 Well, how you doing?
 
 [02:11:24] Caller 20:  
-Well, pretty good. Listen, I want to talk about this Unabomber thing in a kind of a larger context because I've been trying to call you for days about the the Supreme Court decision about the Endangered Species Act.
+Well, pretty good. Listen, I want to talk about this Unabomber thing in a kind of a larger context because I've been trying to call you for days about the Supreme Court decision about the Endangered Species Act.
 
 [02:11:37] Art Bell:  
 Yes. All right.
@@ -1626,7 +1626,7 @@ And I hook up. I can hear the modems, you know, talking.
 Yep.
 
 [02:34:48] Caller 23 (Larry):  
-And I get on, and and I'm getting static. You know, I'm getting the sporadic characters all over the place.
+And I get on, and I'm getting static. You know, I'm getting the sporadic characters all over the place.
 
 [02:34:55] Art Bell:  
 It's called line noise.
@@ -1689,7 +1689,7 @@ Although-
 After the ordeal you put that poor cat through, yeah, the starvation diet and such as that.
 
 [02:35:53] Art Bell:  
-Actually, he's not as emaciated as as you might expect, and I think it's from you know last two or three weeks of good feeding that we've been giving him, so he's a little healthier. Thank you.
+Actually, he's not as emaciated as you might expect, and I think it's from you know last two or three weeks of good feeding that we've been giving him, so he's a little healthier. Thank you.
 
 [02:36:04] Caller 23 (Larry):  
 All right.

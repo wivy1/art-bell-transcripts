@@ -2737,7 +2737,7 @@ Now the explanation is that when you have silicon and oxygen and oxygen, and met
 I was about to get to that, and that is exactly what you think they-well,
 
 [02:25:13] Richard C. Hoagland:  
-Not only me, but there's also a major NASA study team based at Los Alamos. John Blacic is his name, who proposed in NASA basing studies, paid for by NASA a few years ago, that when NASA eventually decides to go to the moon and build bases there, which they should be doing instead of the space station, by the way, that they be built out of lunar glass because it's cheap, it's abundant, it's available, and with solar energy you could make glass bricks pretty simple. All right, just heat them up, and the lunar soil would melt into into glass bricks, and they would be resistant to all kinds of corrosion, and they would be strong in the lunar vacuum because they would not be exposed to water.
+Not only me, but there's also a major NASA study team based at Los Alamos. John Blacic is his name, who proposed in NASA basing studies, paid for by NASA a few years ago, that when NASA eventually decides to go to the moon and build bases there, which they should be doing instead of the space station, by the way, that they be built out of lunar glass because it's cheap, it's abundant, it's available, and with solar energy you could make glass bricks pretty simple. All right, just heat them up, and the lunar soil would melt into glass bricks, and they would be resistant to all kinds of corrosion, and they would be strong in the lunar vacuum because they would not be exposed to water.
 
 I happen to think that someone anticipated Dr. Blacic's ideas by a few billion years, but that's part of our continuing hypothesis and investigation.
 

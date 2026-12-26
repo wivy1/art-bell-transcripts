@@ -58,7 +58,7 @@ Yeah, three or four things I'd like to talk about. First off, I don't think the 
 Well, there is though it was a federal crime, and I suppose technically they might have received it. I know there's no death penalty in New York.
 
 [00:21:07] Caller 1:  
-I know, but if if the crime bill establishes a death penalty for any foreign terrorists that come to America, the United States America, and kill Americans, then that would take precedence over what New York has.
+I know, but if the crime bill establishes a death penalty for any foreign terrorists that come to America, the United States America, and kill Americans, then that would take precedence over what New York has.
 
 [00:21:19] Art Bell:  
 Well, that's true, and I too think it ought to be that way. Six people lost their lives, a thousand injured, property damage-you can't believe. Yes, I think it would be justified.
@@ -1107,7 +1107,7 @@ You know, and it gets so big that it starts thinking for itself.
 Yes, one of the great ones was the Forbin Project.
 
 [01:14:34] Caller 13:  
-Yeah. Well, I kind of look at our government like that, in the fact that what we got on right now is a race between between the government, the big computer, and the creator, the states of America. And the big big races can the states of America unplug it before it demolishes its creator?
+Yeah. Well, I kind of look at our government like that, in the fact that what we got on right now is a race between the government, the big computer, and the creator, the states of America. And the big big races can the states of America unplug it before it demolishes its creator?
 
 [01:14:54] Art Bell:  
 I'm not sure that it's a process that can be reversed. You know, it sounds good, unplug it. But the way civilization is going right now, and the social structure appears to be breaking down, I'm not sure the answer is that there's a way to stop it. Now I'm the one who's dishing out the depression. Thank you very much for the call.
@@ -1687,7 +1687,7 @@ It is. It really is, and I've been a fan of it for a long, long time.
 Yeah. So that that's what I would define a new temper.
 
 [01:45:28] Art Bell:  
-I I'm also no single thing. There are some I suppose not quite liberal but leaning toward liberal aspects to me at times. And economically, I'm quite conservative. I guess even politically, I'm fairly conservative, but but not far right wing by a long shot.
+I I'm also no single thing. There are some I suppose not quite liberal but leaning toward liberal aspects to me at times. And economically, I'm quite conservative. I guess even politically, I'm fairly conservative, but not far right wing by a long shot.
 
 [01:45:43] Caller 21 (Tony):  
 Well, you know, I agreed with what you were saying with regard to Haiti, I mean it's something that this other person would call globalonia. But the fact that we're going to embargo the Dominican Republic, I think, is only going to hasten the ultimate you know climax of things. I mean, the way that things are probably going to turn out anyway.

@@ -2583,7 +2583,7 @@ Can you do that?
 I sure can. Do we have people that can detect it from a photograph?
 
 [02:30:02] Art Bell:  
-You never know about this audience, Rodney, but but at the very least, we would get a an opportunity to see your lashup,
+You never know about this audience, Rodney, but at the very least, we would get a an opportunity to see your lashup,
 
 [02:30:09] Rodney:  
 Right,
@@ -3024,10 +3024,10 @@ And also on the thermometers, I don't know how accurate they are. But has he tri
 No, it's a very good point. In other words, for example, Rodney, have you tried putting another thermometer in there just to test the accuracy of that one, or have you tried taking that one out?
 
 [02:41:28] Rodney:  
-No, I haven't. That's a good point. And something else could do is switch them around. The the one reading warmer, put on the inside, and see if it goes cooler.
+No, I haven't. That's a good point. And something else could do is switch them around. The one reading warmer, put on the inside, and see if it goes cooler.
 
 [02:41:35] Art Bell:  
-Exactly. Right. So do that. And and again, it's very important that you get a photograph of all this.
+Exactly. Right. So do that. And again, it's very important that you get a photograph of all this.
 
 [02:41:42] Rodney:  
 I sure will.

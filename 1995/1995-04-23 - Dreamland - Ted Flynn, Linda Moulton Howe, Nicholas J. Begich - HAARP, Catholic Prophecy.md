@@ -248,7 +248,7 @@ Well, the geological problems right now and the atmospheric problems are on a wo
 It is true.
 
 [00:24:25] Ted Flynn:  
-You've had problems in the Rhine in Germany, the Dnieper in Ukraine, the Seine in France. Let's not get into anything in the United States, which is you know we know those the Hurricane Andrews, the Arctic cold, you know the the California quakes.
+You've had problems in the Rhine in Germany, the Dnieper in Ukraine, the Seine in France. Let's not get into anything in the United States, which is you know we know those the Hurricane Andrews, the Arctic cold, you know the California quakes.
 
 But if you take a look at this from a spiritual dimension, if you looked at the ten plagues of Egypt, you know, of Moses. It started out, you know, the first plagues that went from gadflies to frogs to locust to blood and blood in the river to hail, and then you know the ninth plague of Moses was three days of darkness over the land of Egypt, and the tenth was even death to Pharaoh's son.
 
@@ -337,7 +337,7 @@ It's absolutely incredible, Ted. I'll note something else for you, and maybe thi
 
 The television brings us an endless series of disasters and human misery on a scale that's hard to comprehend, and frankly, people begin to get numb. They get numb.
 
-So we have different reactions. One in Oklahoma City, where it's really occurring, and the scale of misery is hard to even understand. And another in the rest of the nation, where they watch the children burn in Waco, they watch similar disasters, perhaps not quite the same, every single day, and they begin to get numb. So the reaction of the rest of the country seems to be somewhat different and more numbed than than that in Oklahoma City. A Ted, hold on just one moment. Contemplate what I just said, and you may want to react to it, and we'll be right back.
+So we have different reactions. One in Oklahoma City, where it's really occurring, and the scale of misery is hard to even understand. And another in the rest of the nation, where they watch the children burn in Waco, they watch similar disasters, perhaps not quite the same, every single day, and they begin to get numb. So the reaction of the rest of the country seems to be somewhat different and more numbed than that in Oklahoma City. A Ted, hold on just one moment. Contemplate what I just said, and you may want to react to it, and we'll be right back.
 
 Are you interested in past lives? Eight one eight CS. There is a nationwide shortage, and we're afraid soon.
 
@@ -413,7 +413,7 @@ Stage is totally set.
 Yeah,
 
 [00:45:24] Ted Flynn:  
-The you know we could get into any country. I was just in Canada a month ago. As a nation, the Canadians have twice the debt per capita as as we do in the United States. Now they're very, very small. Yes, but I guess about 90% of them are within about 100 miles of the U.S. border.
+The you know we could get into any country. I was just in Canada a month ago. As a nation, the Canadians have twice the debt per capita as we do in the United States. Now they're very, very small. Yes, but I guess about 90% of them are within about 100 miles of the U.S. border.
 
 Now, if you want to take a look at Mexico, where we just gave through the IMF and government guarantees and loans about $20 billion. If we gave Mexico $20 billion tomorrow morning, they'll need another $50 billion by dinner.
 

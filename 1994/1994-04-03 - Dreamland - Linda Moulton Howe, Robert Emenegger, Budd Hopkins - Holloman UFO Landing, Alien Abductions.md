@@ -237,7 +237,7 @@ Well, maybe it's easier for the storyteller, no matter how it is, how real it is
 Yeah. Well, I don't think it's so much the fear, although that does enter into it, the fear of ridicule. It's the fact that if you accept the reality yourself, what this does to your whole belief system about virtually everything in the world.
 
 [00:18:55] Art Bell:  
-Yeah, but there's a lot of fear about about the listener and how they're going to react. I remember after my experience, I thought, do I say anything or don't I say anything? I finally decided to, but I was in great fear, Budd, about what people would think of me.
+Yeah, but there's a lot of fear about the listener and how they're going to react. I remember after my experience, I thought, do I say anything or don't I say anything? I finally decided to, but I was in great fear, Budd, about what people would think of me.
 
 [00:19:07] Budd Hopkins:  
 Yeah, that's true. Well, well, this is excuse me. I've just finished writing an article which I'll be publishing fairly soon out to the MUFON Journal, and the title is "Losing a Battle but Winning the War," something to that effect.

@@ -2240,7 +2240,7 @@ Well, either way, all I'm saying is it would be bloody. It certainly would be bl
 I think the choice we need to make is we need to support a fellow democracy, and I think we should recognize their independence because if we were to, then the European countries would, your Asian countries would follow along, and I think that would put China in a box where they couldn't really do a lot without China. China
 
 [02:54:10] Art Bell:  
-Doesn't. No, you know China doesn't give a rat's back end about what the world thinks. They proved that at Tiananmen Square, and they prove it again. China is still a absolutely rock hard communist nation. Don't ever make any mistake about that. Politically, they're as rock hard communist as as they've ever been, sir. I appreciate the call, and we're going to have to spend more time on that. And unfortunately, I'm afraid we're going to get the opportunity. West of the Rockies, you're on the air without much time here.
+Doesn't. No, you know China doesn't give a rat's back end about what the world thinks. They proved that at Tiananmen Square, and they prove it again. China is still a absolutely rock hard communist nation. Don't ever make any mistake about that. Politically, they're as rock hard communist as they've ever been, sir. I appreciate the call, and we're going to have to spend more time on that. And unfortunately, I'm afraid we're going to get the opportunity. West of the Rockies, you're on the air without much time here.
 
 [02:54:43] Caller 28:  
 Hello,

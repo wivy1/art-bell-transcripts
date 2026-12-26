@@ -41,7 +41,7 @@ Without the near death part? This is the part where, for example, you know how p
 Yeah, but you're saying it is the identical experience minus the actual physical near death.
 
 [00:03:45] Bruce Goldberg:  
-That's correct. What it is is this is what you can do. Most people do not, but you can do this. And and this is what the lamas in India and Tibet would do. When the the Tibetan Book of the Dead talked about this, is what the Egyptian Book of the Dead talked about. This is what Reiki masses offer the Christian masses.
+That's correct. What it is is this is what you can do. Most people do not, but you can do this. And this is what the lamas in India and Tibet would do. When the the Tibetan Book of the Dead talked about this, is what the Egyptian Book of the Dead talked about. This is what Reiki masses offer the Christian masses.
 
 What this is really is a way of think of it as the ultimate of spiritual growth, like Buddha's enlightenment under the Bodhi tree. What this is is maintain the connection with the perfect part of your being, which we call the higher self, or clinically we call this the super conscious mind, and maintain that connection until that almost like a reflex response. Think of it as chemic Pavlovian responses here. At the moment of death, you will then maintain that connection, not just enter the white light as you hear about in near death and actual death experiences, but merge with the white light. Something you never hear about.
 
@@ -369,7 +369,7 @@ Yeah, but that doesn't mean a hell because according to the theory of hell, you 
 Okay, but wait a minute. If you're going to suggest that the bad experiences are a result of drugs or some other external influence, then you've got to imagine the same thing for the positive influences.
 
 [00:29:17] Bruce Goldberg:  
-But that's not what I'm saying. What I'm saying is that the, for example, if a person has, I'm talking about people who die of overdoses, clinically die of an overdose of heroin or a bad trip with LSD or PCP or some of the others. Those are a very small percentage of near death experiences. Most of the NDEs, just like this case of Richard, who was on the Richard Base show, his name was Rich Daniel, was are heart attacks or people who die of or clinically die of respiratory or other things. Sure. Sure. They, the only drugs they're given, if they're given them at all, are general anesthetics, and and we all know from the literature, and and I describe this very intimately in Soul Healing, that the drugs themselves could not recreate the actual panorama of experiences, especially the futuristic, the precognition, nor the new lease on life that near-death experiences report-you cannot get that from giving somebody sodium pentothal. It doesn't happen. Nor does the carbon dioxide buildup occur during the general anesthesia. What you get is oxygen, not carbon dioxide.
+But that's not what I'm saying. What I'm saying is that the, for example, if a person has, I'm talking about people who die of overdoses, clinically die of an overdose of heroin or a bad trip with LSD or PCP or some of the others. Those are a very small percentage of near death experiences. Most of the NDEs, just like this case of Richard, who was on the Richard Base show, his name was Rich Daniel, was are heart attacks or people who die of or clinically die of respiratory or other things. Sure. Sure. They, the only drugs they're given, if they're given them at all, are general anesthetics, and and we all know from the literature, and I describe this very intimately in Soul Healing, that the drugs themselves could not recreate the actual panorama of experiences, especially the futuristic, the precognition, nor the new lease on life that near-death experiences report-you cannot get that from giving somebody sodium pentothal. It doesn't happen. Nor does the carbon dioxide buildup occur during the general anesthesia. What you get is oxygen, not carbon dioxide.
 
 [00:30:14] Art Bell:  
 Has anybody done a study of people who have led, by our standards, bad lives?
@@ -387,7 +387,7 @@ Well, they don't. I've never read that. I mean, they don't classify. I don't. I'
 Well, if we want to discover whether or not there's a hell, that's a good way to find out. It is, but
 
 [00:31:15] Bruce Goldberg:  
-It's not going to convince the skeptic because skeptics don't believe in near-death experiences being proof of death anyway. But but let me give you a good example of how you can actually prove it. And I brought this up on the Rich Page show.
+It's not going to convince the skeptic because skeptics don't believe in near-death experiences being proof of death anyway. But let me give you a good example of how you can actually prove it. And I brought this up on the Rich Page show.
 
 [00:31:24] Art Bell:  
 I like that. Go ahead.
@@ -1262,7 +1262,7 @@ Scares me.
 Right. And you might also want to lighten up the numbing of the arms and legs and what you're calling the paralysis. Right. Right. Okay. You can do that. Let me show you a much better way of doing that. If you just do like, let's say you play an out of body experience tape. It doesn't. There's a million of them on the market. That's not really going to solve your problem. What I would suggest, what I do with my patients is I teach them to do the super conscious mind tap technique first. This is accessing your higher self. And remember, I told you earlier, if you listen to the early part of the show, the conscious out of body experience is a melding of the superconscious mind tap with the out of body experience that eliminates pretty much the paralysis, unless you're a somnambul patient, which is very rare. Right. So now what you can do is access the higher self, which will get you out of the body smoother and faster, eliminate most, if not all, of what you would consider to be discomforting side effects like the numbing or you call paralysis. That's
 
 [01:10:03] Caller 5 (Randy):  
-What I think that maybe there is something I don't know evil or wrong about it because because one time I was paralyzed in a in darkness to start coming in.
+What I think that maybe there is something I don't know evil or wrong about it because one time I was paralyzed in a in darkness to start coming in.
 
 [01:10:16] Bruce Goldberg:  
 Well, again, see now when you do this yourself and if you're not protecting yourself with a white light, that's a problem. I always recommend always, and all my tapes have white light protection. If you use, for example, the superconscious mind tap and then follow with the out of body experience, both of them have white light protection.

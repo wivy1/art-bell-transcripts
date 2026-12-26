@@ -263,7 +263,7 @@ Okay, it's close to AM.
 Okay. The idea
 
 [00:28:09] Art Bell:  
-Is. Now, I'm not as sure that it is ready for music yet. Now that I think about it, I see the the nature of your question. It's getting better all the time. I think for voice quality, it's quite sufficient.
+Is. Now, I'm not as sure that it is ready for music yet. Now that I think about it, I see the nature of your question. It's getting better all the time. I think for voice quality, it's quite sufficient.
 
 [00:28:24] Caller 2 (Frigid Jimmy):  
 But
@@ -723,7 +723,7 @@ I think the only one I read a couple books about Bill Clinton, and I tell you th
 He has a way of rebounding. I mean, he gets down in the dumps. It looks like it's the end, and that's why they call him the comeback kid.
 
 [00:50:32] Caller 7:  
-Yep, I think people vote for him. They think he's strong, a leader. He's young, and they think that he's like another Kennedy. And Kennedy got a lot of votes because he was good looking, and you know the wife and all that. And and another thing, Art, in the after markets, gold is up $6.
+Yep, I think people vote for him. They think he's strong, a leader. He's young, and they think that he's like another Kennedy. And Kennedy got a lot of votes because he was good looking, and you know the wife and all that. And another thing, Art, in the after markets, gold is up $6.
 
 [00:50:50] Art Bell:  
 What is the current price? Do you know?
@@ -3262,7 +3262,7 @@ Oh, real nice, you know. He's he has people who disagree with him quite often on
 I know. Oh, I like Mohan. Yeah, he's a nice guy.
 
 [02:42:18] Caller 34 (Ernie):  
-It's a good show, and and he had this guy on there, and he was doing the same thing, and they're taught to raise their voices, you know, and keep talking faster, and
+It's a good show, and he had this guy on there, and he was doing the same thing, and they're taught to raise their voices, you know, and keep talking faster, and
 
 [02:42:29] Art Bell:  
 Right,
@@ -3661,7 +3661,7 @@ And and so
 What they do that on telephone now.
 
 [03:00:16] Caller 37 (Mark):  
-Well, I know I heard you talking about that the other day. It's true. The thing about it is is that most of the people on the net what they really look at this as is is a further erosion of privacy, and and for not really a good reason because like there's only been in the last 10 years something like about eighty five successfully prosecuted cases against people who've actually been surveil had surveillance on them through
+Well, I know I heard you talking about that the other day. It's true. The thing about it is is that most of the people on the net what they really look at this as is is a further erosion of privacy, and for not really a good reason because like there's only been in the last 10 years something like about eighty five successfully prosecuted cases against people who've actually been surveil had surveillance on them through
 
 [03:00:49] Art Bell:  
 Wiretaps

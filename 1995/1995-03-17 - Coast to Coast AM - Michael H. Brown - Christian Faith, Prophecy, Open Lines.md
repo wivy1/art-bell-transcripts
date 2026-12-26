@@ -86,9 +86,9 @@ It's a coolant. That's right, and also used in the manufacture of - was used in 
 
 And, and then in 1978, they - there was a memo that I got my hands on, it showed that benzene, which is a human cancer-causing agent, was in the air of some of the homes near Love Canal.
 
-And then I went in there and I did kind of an informal health survey in May of 1978. And I was really nonplussed by how many people were claiming that their dogs were going bald, losing their fur, developing tumors allegedly, and, and all these ailments they were claiming from dizziness to epilepsy and breast cancer that seemed to afflict them once they moved near this place known as Love Canal, an old hydroelectric channel that has been filled up with, like I said, chlorinated material from years gone by.
+And then I went in there and I did kind of an informal health survey in May of 1978. And I was really nonplussed by how many people were claiming that their dogs were going bald, losing their fur, developing tumors allegedly, and all these ailments they were claiming from dizziness to epilepsy and breast cancer that seemed to afflict them once they moved near this place known as Love Canal, an old hydroelectric channel that has been filled up with, like I said, chlorinated material from years gone by.
 
-And, and, and I told the health department about this. The health department was planning, or from or Hennepin did plan to have a health survey of its own, which a couple months after that turned up rather hard scientific indications of miscarriages, high rates of miscarriage, and, and perhaps even birth deformities, and, and some liver enzyme indicators among those living closest to the chemicals, and issued an order of evacuation.
+And, and, and I told the health department about this. The health department was planning, or from or Hennepin did plan to have a health survey of its own, which a couple months after that turned up rather hard scientific indications of miscarriages, high rates of miscarriage, and, and perhaps even birth deformities, and some liver enzyme indicators among those living closest to the chemicals, and issued an order of evacuation.
 
 [00:10:21] Art Bell:  
 So, as you investigated, it was one of those things that sort of, sort of slowly became apparent and dawned, and the magnitude of it became apparent-
@@ -201,7 +201,7 @@ And I think it was the very next day I went to see a sister of mine, and- in Sta
 I see. I can understand that. My gosh, what an experience. It, it- I'm recalling, Michael, and again, I'm not Catholic, but the beginning of the genre of the movies was The Exorcist. No movie ever scared me as much as The Exorcist, and I guess it was because it involved the church and it all seemed so very real. So I've got a question for you: Do those things go on?
 
 [00:18:19] Michael H. Brown:  
-Yes, yes, but with greater frequency than the movie indicates, and with better success. There are definitely cases of- there are many, many thousands of cases of demonic possession, but most of the cases, of course, are not quite as as dramatic as that. But there are. I have talked to priests, including one from Los Angeles area, who who have been involved in exorcisms that are literally, literally as dramatic as some of the parts of the movie.
+Yes, yes, but with greater frequency than the movie indicates, and with better success. There are definitely cases of- there are many, many thousands of cases of demonic possession, but most of the cases, of course, are not quite as dramatic as that. But there are. I have talked to priests, including one from Los Angeles area, who who have been involved in exorcisms that are literally, literally as dramatic as some of the parts of the movie.
 
 Not that the head twists around in the back, and not that there's pea soup flying across your movie screen, but certainly physical manifestations of levitation and just tremendously, in some cases, gruesome phenomena that occurs. But like I said, they get rid of these spirits, whereas the movie kind of displayed the devil is more powerful than the force of good.
 
@@ -276,7 +276,7 @@ Do you think it would be easier, or is it as easy to accept that there is a God 
 [00:27:16] Michael H. Brown:  
 God is more subtle than the devil is. The devil kind of comes crashing around.
 
-I think all we have to do is look around us right now in American society to see to see the footprints of old Slewfoot. I mean, not not to be facetious about this, but there are a lot of manifestations right now. You turn on MTV, and it's like peering into a witch's coven. I mean, there's satanic symbology throughout our musical culture right now, and and witchcraft rites, and there's a lot of stuff going on everywhere. Whether it's the crime rate, the criminal justice system, which is turning out to be very interesting right now, isn't it? And-
+I think all we have to do is look around us right now in American society to see to see the footprints of old Slewfoot. I mean, not not to be facetious about this, but there are a lot of manifestations right now. You turn on MTV, and it's like peering into a witch's coven. I mean, there's satanic symbology throughout our musical culture right now, and witchcraft rites, and there's a lot of stuff going on everywhere. Whether it's the crime rate, the criminal justice system, which is turning out to be very interesting right now, isn't it? And-
 
 [00:27:56] Art Bell:  
 Oh, yes.
@@ -342,9 +342,9 @@ That's right.
 [00:32:31] Michael H. Brown:  
 And I, if you look, matter of fact, if you look at the ten, the ten most costly disasters in American history, in all of American history, going back to the Great Chicago Fire or the 1906 San Francisco earthquake or whatever you want to consider, and adjusting for inflation and change in value of the dollar, of the top ten worst disasters in American history monetarily, six or seven, might be seven now in light of the recent flooding, of these disasters, of these ten disasters, have occurred since 1989, and four or five since 1992.
 
-Something seems to be afoot, and a lot of the activity is in California. And and what I see is that this is building momentum and building momentum until we're going to have perhaps one of these major earthquakes or a major storm of unprecedented proportion, whether in California or on the East Coast here or wherever.
+Something seems to be afoot, and a lot of the activity is in California. And what I see is that this is building momentum and building momentum until we're going to have perhaps one of these major earthquakes or a major storm of unprecedented proportion, whether in California or on the East Coast here or wherever.
 
-You know, you even I even look at this earthquake in Kobe, Japan. That the, the name Kobe means the doorway of God. In Japan, there were 5,000 were killed, and you start to wonder. You know, is God trying to tap us on his shoulder before stronger medicine?
+You know, you even I even look at this earthquake in Kobe, Japan. That the name Kobe means the doorway of God. In Japan, there were 5,000 were killed, and you start to wonder. You know, is God trying to tap us on his shoulder before stronger medicine?
 
 [00:33:55] Art Bell:  
 It's a it's very good question, and I must say that a lot of us who are not gifted prophets still feel something, and there are a lot of people out in the audience who have this general sense of unease that something big is is coming soon.
@@ -399,7 +399,7 @@ Ah. So, how much of what's going on right now do you think is that? How much is 
 [00:37:36] Michael H. Brown:  
 Well, you know, a lot of it is millennial madness. A lot of it is psychological. I don't associate it with the year 2000 so much as a change of era that could occur after the year 2000 or before. It could occur tomorrow for all we know. We have to be careful because these are human time frames and things don't work like that in the supernatural.
 
-There are - if you hear a prophecy that gives specific dates, usually it turns out to be a joke, something wrong, kind of a deception. And and so I don't put too much stock in the year 2000, but I do believe that in the next few years or few decades, we are really going to see some enormous events, unless unless things change very rapidly.
+There are - if you hear a prophecy that gives specific dates, usually it turns out to be a joke, something wrong, kind of a deception. And and so I don't put too much stock in the year 2000, but I do believe that in the next few years or few decades, we are really going to see some enormous events, unless things change very rapidly.
 
 [00:38:22] Art Bell:  
 All right, you actually went to the physical locations and investigated some of these events regarding the Virgin Mary that the rest of us, Michael, have only heard rumors and talk and stories about. Was it real?
@@ -421,7 +421,7 @@ I saw the sun do stuff that I didn't think the sun could do. I realized this is 
 A disc?
 
 [00:39:41] Michael H. Brown:  
-Like a disc that, not a UFO or anything, but just something that seemed to be shielding shielding the sunlight, so you could stare at the sun for 10 minutes without blinking, and without seeing sunspots. And and instead of sunspots, at one point in association with Medjugorje, I saw these reddish, purplish hearts floating across my field of vision. And and just the we I saw other aerial phenomena while I was there, not UFOs, but rather more like the signs and wonders described in the New Testament.
+Like a disc that, not a UFO or anything, but just something that seemed to be shielding shielding the sunlight, so you could stare at the sun for 10 minutes without blinking, and without seeing sunspots. And instead of sunspots, at one point in association with Medjugorje, I saw these reddish, purplish hearts floating across my field of vision. And and just the we I saw other aerial phenomena while I was there, not UFOs, but rather more like the signs and wonders described in the New Testament.
 
 And I think really the most impressive thing was just this feeling in your heart of peace. Here you are in the stony hinterlands of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during the cold months, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and buggy or horses to cart around their firewood.
 
@@ -471,7 +471,7 @@ I I would I would really draw a differentiation between Hulk or a comic strip ch
 
 With witches, most most people practicing Wicca or witchcraft are not evil people, but they I believe that that and excuse me for sounding pretentious when I refer to things like this as I did in the previous half hour. But it's a deception, and that's where the confusion is.
 
-You see, witchcraft does relate to demonic activity. It goes back to ancient Babylon. It goes back to Neanderthal times in Europe when they had pantheism and worship of horned-headed creatures and so forth, representations on old cave walls, or at least relics soon after the Cro-Magnon man, I should say, not Neanderthal, and and then it came through history, through ancient Babylon, through these strange gods and goddesses, and and it came through Egypt in the time of the pyramids, and it came through the secret societies of Europe, and then the witchcraft in Germany, the secret societies that took took a foothold even here in America, and now we call it witchcraft and the New Age movement or the occult and so forth.
+You see, witchcraft does relate to demonic activity. It goes back to ancient Babylon. It goes back to Neanderthal times in Europe when they had pantheism and worship of horned-headed creatures and so forth, representations on old cave walls, or at least relics soon after the Cro-Magnon man, I should say, not Neanderthal, and and then it came through history, through ancient Babylon, through these strange gods and goddesses, and it came through Egypt in the time of the pyramids, and it came through the secret societies of Europe, and then the witchcraft in Germany, the secret societies that took took a foothold even here in America, and now we call it witchcraft and the New Age movement or the occult and so forth.
 
 And I believe that it a lot of it taps into a real supernatural force, but it's a force from the dark side that causes tremendous spiritual blindness, so that they don't see the devil, so that they don't see the working of actual demonic entities, and I strongly suggest that they get away from that quick.
 
@@ -615,7 +615,7 @@ And we have to remember that this type of hitchhiker phenomenon has been reporte
 When you interview people, how do you judge or try to judge their credibility? I mean, as they tell you a story, did these people seem credible to you? Did they seem kind of off the edge a little bit, religious fanatics, or maybe, you know?
 
 [00:57:42] Michael H. Brown:  
-I'm sure you have listeners who consider me a religious fanatic, and and in fact, ten years ago or twelve years ago, I would have considered myself, looking at myself now, a religious fanatic. So, I can understand certainly where they're coming from. And there are, there certainly are people in any walk of life who go off the edge or who believe everything and anything, and it gets to be sometimes. Well -
+I'm sure you have listeners who consider me a religious fanatic, and in fact, ten years ago or twelve years ago, I would have considered myself, looking at myself now, a religious fanatic. So, I can understand certainly where they're coming from. And there are, there certainly are people in any walk of life who go off the edge or who believe everything and anything, and it gets to be sometimes. Well -
 
 [00:58:05] Art Bell:  
 That's right. I'm asking you whether those people were in that category, in your opinion.
@@ -693,7 +693,7 @@ Well, I don't know. I mean, I'll say this: that a lot of times when the devil's 
 But in fact, that there's not just one spirit. There are millions of forces out there, and and when you tap into those through sin when you draw them to you because of how you're conducting your life, whether it's drugs, whether it's certain types of sexual activity, whether it's occultism, whatever it is. When you draw these forces into your to your life, you're going to draw with them some of this negative supernatural phenomena, and then you have to shake it.
 
 [01:07:04] Art Bell:  
-Michael, as as a matter of interest, how many times or how many cases of possession have there ever been of people who are not believers?
+Michael, as a matter of interest, how many times or how many cases of possession have there ever been of people who are not believers?
 
 [01:07:14] Michael H. Brown:  
 Well, I think that there's I think there's a lot of cases of that. Whether they're strict atheists or not, I don't know. Agnostics. I think you could argue that a guy like Hitler was was possessed. But I think just calling him a politically evil person or a negative person who created his own reality- well, I mean it's true to a certain extent. But if you look at the Nazis, you will find tremendous occultism in the background of those Nazis. They were practitioners of witchcraft, of astrology, and things of this nature. So there's a running theme here that goes, I think, way beyond something that's just an artifact of our primitive imagination.
@@ -937,7 +937,7 @@ Well, I'll start out by being candid and saying I don't know, but I'll also add 
 
 But I have a chapter in the book about one woman in South America. I went to see her in Ecuador, who claims to be having apparitions of the Virgin Mary and claims - and I say claims - and I emphasize that because I don't know if it's true or not. But she claims that she was told, as part of her message, that the Antichrist is is alive in the flesh, and he's a young man.
 
-Now, this sounds preposterous to a lot of people, and in fact, if you look historically, we've seen claims like this throughout history, especially in the 13th and the 14th centuries. But there certainly is a spirit of Antichrist rising right now, and one one wonders if perhaps there is going to be a big shakeup. There is going to be this new world order, and there's going to be an attempt at one world religion, and then a lot of things are going to come down, both natural events, societal events like perhaps riots and chaos, and and these spiritual events like perhaps some type of political leader who will, if not the Antichrist himself, will be some type of precursor. So there's just a lot of battling going on, and it's going to materialize more and more into the physical realm.
+Now, this sounds preposterous to a lot of people, and in fact, if you look historically, we've seen claims like this throughout history, especially in the 13th and the 14th centuries. But there certainly is a spirit of Antichrist rising right now, and one one wonders if perhaps there is going to be a big shakeup. There is going to be this new world order, and there's going to be an attempt at one world religion, and then a lot of things are going to come down, both natural events, societal events like perhaps riots and chaos, and these spiritual events like perhaps some type of political leader who will, if not the Antichrist himself, will be some type of precursor. So there's just a lot of battling going on, and it's going to materialize more and more into the physical realm.
 
 [01:27:56] Art Bell:  
 All right, economically, politically, I would say the new world order is on the way, Michael. Anybody with any common sense looks at how things develop, and they develop first economically, and we are now hooked up economically, without any doubt, if not interdependent, and the political changes inevitably follow that. So we're headed, you know, toward a one world something. Does it have to be, in your opinion, evil?
@@ -947,7 +947,7 @@ Well, certainly it doesn't have to be. Or will it be? It's very, very dangerous.
 
 Throughout history, the world has never been united as as one world, and and you're right. There are movements in that direction. There are some frightening things that when you look at what's happening in Brussels with unifying Europe, when you look at the trade agreements and so forth.
 
-I don't want to be paranoid because I think we can you know we can start to be a Chicken Little here sometimes, but on the other hand, look around you. What's going on here with this globalism? And and what bothers me is that when you do have globalism, like United Nations religious program, they have a spiritual program that tries to unify religion. They always try to unify it under pagan belief system, and there's a real anti-Christian bent.
+I don't want to be paranoid because I think we can you know we can start to be a Chicken Little here sometimes, but on the other hand, look around you. What's going on here with this globalism? And what bothers me is that when you do have globalism, like United Nations religious program, they have a spiritual program that tries to unify religion. They always try to unify it under pagan belief system, and there's a real anti-Christian bent.
 
 [01:29:38] Art Bell:  
 It's true. You've traveled to Medjugorje three times, you said, and around the world four times, and checked out people who have seen these apparitions. And I'm curious, since you've been close by, have you ever seen one yourself?
@@ -1461,7 +1461,7 @@ Well, I mean, it's amazing how how you can look at other religions and see and c
 What what about the what about the Koran thumpers?
 
 [02:21:46] Caller 13 (Charlie):  
-Actually, if you look at the Koran, I think it's a far more peaceful religion than than fundamentalist Christians. Heck, I would hate I would hate to live in a country, say, ruled by some of these fundamentalists. But anyway, let me say lastly that the Republicans I'm sure you the Republicans really have gone overboard in their cutting. And but it shows you what Republican Republicanism is all about. You know, they cut programs for poor kids.
+Actually, if you look at the Koran, I think it's a far more peaceful religion than fundamentalist Christians. Heck, I would hate I would hate to live in a country, say, ruled by some of these fundamentalists. But anyway, let me say lastly that the Republicans I'm sure you the Republicans really have gone overboard in their cutting. And but it shows you what Republican Republicanism is all about. You know, they cut programs for poor kids.
 
 [02:22:15] Art Bell:  
 Mean spirited, right?
@@ -2274,7 +2274,7 @@ Yes, and it, it, it's, it's [unclear: discerning and brightening]. But you know,
 [03:02:23] Art Bell:  
 All right, ma'am, I have got to run, but thank you.
 
-Well, look, I'm going to say this again. The three hours that we spent with Michael Brown, I thought were particularly interesting, particularly disturbing, if you were listening carefully to the parallels with that which Scallion had to say. I mean, there were right down the line. So, coming from a, a secular perspective, one who really did not associate himself with God as, as Michael Brown would explain God or Michael Brown's God, but yet both of these men, very insightful in their own way, even brilliant, really had the same thing to say if you were listening carefully.
+Well, look, I'm going to say this again. The three hours that we spent with Michael Brown, I thought were particularly interesting, particularly disturbing, if you were listening carefully to the parallels with that which Scallion had to say. I mean, there were right down the line. So, coming from a secular perspective, one who really did not associate himself with God as, as Michael Brown would explain God or Michael Brown's God, but yet both of these men, very insightful in their own way, even brilliant, really had the same thing to say if you were listening carefully.
 
 So you all, as usual, with what I give you on the air, take it for what you will, make of it what you will, dismiss it if you wish. I think that taken together, they are not so easily dismissed. The knocking is getting louder.
 

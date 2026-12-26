@@ -823,7 +823,7 @@ Yes.
 Yes.
 
 [01:20:56] Caller 5 (Bryce):  
-After Whitewater hearings are over and the, the Waco hearings are over and such, and they don't find anything, or they find a little bit, but you know it's no big deal, really. What is a conspiracy theorist going to do? Is it going to be a backlash then against the Republicans?
+After Whitewater hearings are over and the Waco hearings are over and such, and they don't find anything, or they find a little bit, but you know it's no big deal, really. What is a conspiracy theorist going to do? Is it going to be a backlash then against the Republicans?
 
 I've already heard Mr. Nichols on Harder's show saying that Dole was in on the conspiracy now to keep, you know, Whitewater safe and shut, and which is ludicrous, you know.
 

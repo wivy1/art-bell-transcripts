@@ -257,7 +257,7 @@ Well, I was with KLAS-TV here in Las Vegas for 10 years, general reporter, gener
 I'm curious, George. Since you've been such a mainline journalist for so many years, when you began to look into the UFO business, I know you you produced UFOs: The Best Evidence, which is one of the best things ever done on the subject. And how did Channel Eight react then when all of this was thought of in not quite the friendly light that it is today?
 
 [00:17:03] George Knapp:  
-Well, there was some trepidation going in, but I think they had enough confidence in me to know that I would treat it seriously and fairly, and and so they were very supportive. It's my other colleagues in journalism that didn't seem to care for us covering this. It's interesting. I've been - I've been chastised on an ongoing basis. It's really never stopped by - mainly by the newspapers, but other TV and radio stations here in Las Vegas as well. They just can't seem to stand the fact that someone would take this stuff seriously. So they have a lot of fun at my expense.
+Well, there was some trepidation going in, but I think they had enough confidence in me to know that I would treat it seriously and fairly, and so they were very supportive. It's my other colleagues in journalism that didn't seem to care for us covering this. It's interesting. I've been - I've been chastised on an ongoing basis. It's really never stopped by - mainly by the newspapers, but other TV and radio stations here in Las Vegas as well. They just can't seem to stand the fact that someone would take this stuff seriously. So they have a lot of fun at my expense.
 
 [00:17:35] Art Bell:  
 I know. I experienced the very same thing since I do a regular weekday show, and I've always let it just sort of run off my back like water off a duck's back. And I hope you've managed to do the same thing.
@@ -630,7 +630,7 @@ George. What do you think about Richard Hoagland's work, and where do you think 
 It sure was, and it was one hell of an address in Ohio too. Familiar with Richard Hoagland's work at all, George?
 
 [00:59:07] George Knapp:  
-I sure am. In fact, I was at a conference in Los Angeles yesterday at which Mr. Hoagland was speaking, and and some of the stuff that he's doing right now about the Clementine mission to take photos of the moon is absolutely amazing. Someone has leaked some of those photos to Hoagland, which indicate clear artificial structures on the moon. Where it's going to go, I don't know. I think the work that he's done about Mars is very important. It's very dramatic, and although it has has caused a tidal wave in UFO circles, it doesn't seem to have gone too much further out of that.
+I sure am. In fact, I was at a conference in Los Angeles yesterday at which Mr. Hoagland was speaking, and some of the stuff that he's doing right now about the Clementine mission to take photos of the moon is absolutely amazing. Someone has leaked some of those photos to Hoagland, which indicate clear artificial structures on the moon. Where it's going to go, I don't know. I think the work that he's done about Mars is very important. It's very dramatic, and although it has has caused a tidal wave in UFO circles, it doesn't seem to have gone too much further out of that.
 
 It's a similar story with our Russian material. You know, documented proof from a world power, a world government, saying that UFOs are real and they're here and they're not ours and they're not the the Russians and and it doesn't seem to make much of an impact outside this little universe of ufology.
 
@@ -797,7 +797,7 @@ Yes, Wendy.
 And I had a question for your guest. I was wondering if he could tell me when he thinks the government is going to acknowledge the existence of UFOs.
 
 [01:05:33] George Knapp:  
-I don't think that they'll ever do it. I think the only way that they would do it is if they were forced by some event, an event from whatever the intelligence is that's behind the UFO phenomenon, or or indisputable proof that's garnered by people in the private sector. Because as we mentioned, I think they've done a lot of sneaky stuff that would get them in a lot of trouble.
+I don't think that they'll ever do it. I think the only way that they would do it is if they were forced by some event, an event from whatever the intelligence is that's behind the UFO phenomenon, or indisputable proof that's garnered by people in the private sector. Because as we mentioned, I think they've done a lot of sneaky stuff that would get them in a lot of trouble.
 
 I think it's also possible that maybe they have a reason for not coming clean with us, maybe maybe there really is some dark side to this. Maybe we really would panic in the streets if the whole truth came out. And it may also be that the government, although they have more information than us, they don't have the complete picture themselves.
 

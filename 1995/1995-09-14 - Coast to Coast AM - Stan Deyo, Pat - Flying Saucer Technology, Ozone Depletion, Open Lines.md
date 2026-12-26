@@ -256,7 +256,7 @@ And that I can believe.
 Yes, and so that would relate to the heat spot that you say anybody with internet access could see for themselves.
 
 [00:38:04] Stan Deyo:  
-Yeah, they'd have to subtract the two images month by month. I just took just August, from the 1st of August to the last of August, and subtracted the two images and got a heat pattern build up in those areas. I've done it for longer than, but there's just in one month. There's enough to tell you that we've got troubles there, and it's up toward where Florida actually hooks onto the the American continent. You know where that little bottleneck is. The heat pattern is right under that. It is obvious. There's no question about. In fact, I looked at it and I thought I've got to be wrong because we don't have volcanoes in Florida.
+Yeah, they'd have to subtract the two images month by month. I just took just August, from the 1st of August to the last of August, and subtracted the two images and got a heat pattern build up in those areas. I've done it for longer than, but there's just in one month. There's enough to tell you that we've got troubles there, and it's up toward where Florida actually hooks onto the American continent. You know where that little bottleneck is. The heat pattern is right under that. It is obvious. There's no question about. In fact, I looked at it and I thought I've got to be wrong because we don't have volcanoes in Florida.
 
 [00:38:37] Art Bell:  
 Well, what are mainstream scientists, researchers, USGS types saying about it? Or are they discussing it? Or is it open?
@@ -289,7 +289,7 @@ Yes, I am, Art.
 Excellent.
 
 [00:44:17] Stan Deyo:  
-I've been listening to you, and I'm on the the Art Bell channel on the IRC radio chat. And one of your listeners in California has just signed on here by satellite link somehow or another.
+I've been listening to you, and I'm on the Art Bell channel on the IRC radio chat. And one of your listeners in California has just signed on here by satellite link somehow or another.
 
 [00:44:30] Art Bell:  
 I see.
@@ -379,7 +379,7 @@ Yes.
 Is there going to come a point, Stan, when all of this is going to be made public? Is the government, in your view, going to come out and say, " All right, people like Stan Deyo and so many others have blown it wide open. We might as well admit it.” Will there be the equivalent of the Hazel O'Leary coming out and saying, " Yes, we poisoned children" or whatever?
 
 [00:51:14] Stan Deyo:  
-I yes, it will come out, and I'm not sure whether it's purely because of my pushing or Stanton Friedman or John Lear or the rest. Most of us know each other in this game as far as what information we've been releasing, and we're concerned that it will come out in a manner that is not exactly true, but people will believe the lie. I got to tell you, look, I'm a student of the the Bible and Hebrew and things like that. No particular religion. I'm just a student of those and certainly in the Genesis six account, there's a lot of discussion about off-worlders, sons of God, Nephilim, this kind of stuff, coming down to Earth a long time ago and interacting, interbreeding with our people. There are Sumerian records, there are Vedic records, there are Egyptian records. You just can't really ignore them. So from this particular aspect, I tend to study the Hebrew and Christian prophecies and Nostradamus and a few others that talk about things that could be happening now that we have scientific proof of, if you wish. And so I tend to start, you know, thinking like maybe these prophecies are correct.
+I yes, it will come out, and I'm not sure whether it's purely because of my pushing or Stanton Friedman or John Lear or the rest. Most of us know each other in this game as far as what information we've been releasing, and we're concerned that it will come out in a manner that is not exactly true, but people will believe the lie. I got to tell you, look, I'm a student of the Bible and Hebrew and things like that. No particular religion. I'm just a student of those and certainly in the Genesis six account, there's a lot of discussion about off-worlders, sons of God, Nephilim, this kind of stuff, coming down to Earth a long time ago and interacting, interbreeding with our people. There are Sumerian records, there are Vedic records, there are Egyptian records. You just can't really ignore them. So from this particular aspect, I tend to study the Hebrew and Christian prophecies and Nostradamus and a few others that talk about things that could be happening now that we have scientific proof of, if you wish. And so I tend to start, you know, thinking like maybe these prophecies are correct.
 
 [00:52:29] Art Bell:  
 All right, are way off in Australia, but apparently you are through the internet very well connected. I presume you are familiar with the story of Bob Lazar.
@@ -574,7 +574,7 @@ Yep.
 How will Australia fare in these large earth changes,
 
 [01:07:33] Stan Deyo:  
-Our west coast is probably going to suffer a bit of water damage. Possibly a fracture line almost down the middle of the country. Certainly, I can see evidence of it on the the stress chart. The northeastern Australian area, up near the Indonesian islands and New Zealand and Solomon, will suffer tidal wave or tsunami damage and possibly some quakes as this progresses, because that whole area is just terribly active.
+Our west coast is probably going to suffer a bit of water damage. Possibly a fracture line almost down the middle of the country. Certainly, I can see evidence of it on the stress chart. The northeastern Australian area, up near the Indonesian islands and New Zealand and Solomon, will suffer tidal wave or tsunami damage and possibly some quakes as this progresses, because that whole area is just terribly active.
 
 [01:07:59] Art Bell:  
 All right, and so that we all understand how you're predicting this again, you're looking at charts that show you heating in places that you interpret to mean a magma shift is going on, a major magma shift-is that correct?
@@ -991,7 +991,7 @@ How did that happen? Because it sounded like he was coming back on again, or in 
 No, no, he was not holding. Okay.
 
 [01:34:47] Caller 9 (Pete Martin):  
-All right. Could I get the the phone number for him where I could get his two books, please?
+All right. Could I get the phone number for him where I could get his two books, please?
 
 [01:34:53] Art Bell:  
 Ah, no, he never gave that. He gave an internet address, sir, and that's what you're going to have to use. East of the Rockies, you're on the air with Pat in New Orleans. Hi.
@@ -1760,7 +1760,7 @@ You know, I I know, and I just I I see I can't find the upside to it.
 No, there there is none. It's a feel good measure, I think, and I'm not trying to belittle people who really feel a compassionate need to intervene in this. I understand the way they feel. I really do, but you laid it out beautifully as to what's going to happen. Logically, we're going to have to stay there forever if we want the fighting to stop. And even then, it won't stop.
 
 [02:37:41] Art Bell:  
-Yeah. Well, I think eventually we'll be regarded about as the the English are in Ireland.
+Yeah. Well, I think eventually we'll be regarded about as the English are in Ireland.
 
 [02:37:47] Caller 23:  
 Well, obviously we will be hated. We're already hated around the world to a large extent. Some of it good cause, but it's an absolute no win situation, and no American should die over there.

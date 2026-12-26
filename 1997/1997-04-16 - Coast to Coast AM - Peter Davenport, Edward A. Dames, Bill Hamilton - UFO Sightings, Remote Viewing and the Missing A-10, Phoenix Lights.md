@@ -1160,7 +1160,7 @@ I took a look at it earlier this evening.
 Ah. We have these military photographs, these Goznein photographs, of something apparently very large. I mean, there it is in infrared and analog. Any thoughts?
 
 [01:28:41] Edward A. Dames:  
-Well, this is one time, as you know, as a former scientific and technical intelligence officer at the Office of Secretary of Defense levels, very high levels. My job during wartime was to leave the continental United States and be by the theater commanders, a force, a four-star commander, during during combat operations. In case there was something surprising on either the tactical or the strategic battlefield, and in that case, it would be my responsibility to discern to use operations research and systems analysis techniques combined with prior intelligence to identify what was killing our systems or our soldiers and airmen on the battlefield. So I've seen many things that are very, very classified, and I actually, this is the one time I think on your show where I cannot discuss what that may be, if it is what it may be, if it is generating all of this activity at NORAD, then we're we have a very, very serious situation. Now I'll I will I will at least append that statement with the following. What might you guess would be the biggest threat to this country militarily?
+Well, this is one time, as you know, as a former scientific and technical intelligence officer at the Office of Secretary of Defense levels, very high levels. My job during wartime was to leave the continental United States and be by the theater commanders, a force, a four-star commander, during combat operations. In case there was something surprising on either the tactical or the strategic battlefield, and in that case, it would be my responsibility to discern to use operations research and systems analysis techniques combined with prior intelligence to identify what was killing our systems or our soldiers and airmen on the battlefield. So I've seen many things that are very, very classified, and I actually, this is the one time I think on your show where I cannot discuss what that may be, if it is what it may be, if it is generating all of this activity at NORAD, then we're we have a very, very serious situation. Now I'll I will I will at least append that statement with the following. What might you guess would be the biggest threat to this country militarily?
 
 [01:30:11] Art Bell:  
 That's a question, not an appendment to a statement. Yeah, that's the
@@ -2305,7 +2305,7 @@ Oh yeah, it's really nice. A friend of mine got some pictures of a of Hale-Bopp 
 Ah, as a matter of fact, I believe a few photographs like that appeared in the Anchorage Daily News, didn't they?
 
 [02:41:21] Caller 30 (Les):  
-Yeah, yeah. Well, I saw them. You know, our porch is just, you know, Hale-Bopp central, and and we see it all night. And the northern lights were up just a little while ago, but they weren't that bright.
+Yeah, yeah. Well, I saw them. You know, our porch is just, you know, Hale-Bopp central, and we see it all night. And the northern lights were up just a little while ago, but they weren't that bright.
 
 [02:41:34] Art Bell:  
 Ah, they had some couple of weeks ago that were just green as could be.

@@ -234,7 +234,7 @@ Well, that's one of the amazing paradoxes and quandaries of this phenomenon, and
 Right.
 
 [00:30:03] Larry Arnold:  
-So when you have a substance that is composed of mostly water, then how in the world could it burn? With that amount of water present, surely that water would preclude ignition and combustion rather than than engender it. However, in Ablaze, we do explore some biochemical and biophysical means. And indeed, look at the quantum physics of water and processes in the body that could explain how, even with that amount of water present, that the human body could still self combust and burn itself from within.
+So when you have a substance that is composed of mostly water, then how in the world could it burn? With that amount of water present, surely that water would preclude ignition and combustion rather than engender it. However, in Ablaze, we do explore some biochemical and biophysical means. And indeed, look at the quantum physics of water and processes in the body that could explain how, even with that amount of water present, that the human body could still self combust and burn itself from within.
 
 [00:30:33] Art Bell:  
 All right. I know that, Larry, when some people get older and they lose a mate, or they lose their reason or will to live, they die. Now, what about the psychosomatic aspects of this? In other words, could it be that the individuals are either tired of living, simply want to die, and you know the brain is an amazing thing. We use about 10% of it. So as I say in a promo, I don't know what makes us think we know it all. Could there be something in the brain that actually triggers a chemical process because somebody wants to go?
@@ -434,7 +434,7 @@ What what can you tell us about that one?
 Oh,
 
 [00:48:20] Larry Arnold:  
-I tell you a lot about Mrs. Rooney. On Christmas Eve, she and her husband were in a farmhouse outside of Seneca, which is about 55 miles southwest of Chicago, Illinois. Everyone was expecting to see the Rooneys the following morning, Christmas Day. Unfortunately, they left to the world a legacy, so to speak. That sounded more like a Halloween horror than than the good time jollies of Christmas morning.
+I tell you a lot about Mrs. Rooney. On Christmas Eve, she and her husband were in a farmhouse outside of Seneca, which is about 55 miles southwest of Chicago, Illinois. Everyone was expecting to see the Rooneys the following morning, Christmas Day. Unfortunately, they left to the world a legacy, so to speak. That sounded more like a Halloween horror than the good time jollies of Christmas morning.
 
 Both Mr. and Mrs. Rooney died in a blaze in their farmhouse during Christmas Eve night, early Christmas morning. Mr. Rooney, we believe, according to the original newspaper documents that we've been able to acquire, died by asphyxiation. What Mrs. Rooney died of is something quite beyond asphyxiation and a fire. If we may quote from you or to you and your listeners the actual words by a doctor Floyd Clendenen, a physician, I think they'd be instructive because just prior to the last break, you asked us how the medical community responds to these fire scenes.
 

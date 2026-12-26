@@ -488,7 +488,7 @@ And the light got very bright. Now, I have a background in my college education 
 Okay, we've got to wrap this up. Yeah.
 
 [00:29:34] Caller 4 (Jeff):  
-Anyway, so I and and this blinding light came out of my hand, and he was gone. The devil was gone, and I woke up, and the half of my there was a full moon outside, so about half my room was lit up, and the other half was in complete darkness. The complete darkness, it was so deep you couldn't see an inch through it, and I got very very afraid. I could feel a presence in the room, and so I started praying fervently, and over about a period of about five minutes, the the darkness faded away, and it was light, and I could feel that the presence was gone.
+Anyway, so I and and this blinding light came out of my hand, and he was gone. The devil was gone, and I woke up, and the half of my there was a full moon outside, so about half my room was lit up, and the other half was in complete darkness. The complete darkness, it was so deep you couldn't see an inch through it, and I got very very afraid. I could feel a presence in the room, and so I started praying fervently, and over about a period of about five minutes, the darkness faded away, and it was light, and I could feel that the presence was gone.
 
 [00:30:07] Art Bell:  
 Excellent, excellent story, Doctor. Thank you very much. The only thing I wonder, and I'm sure at times you wonder too, is you did, after all, make it through medical school. You are, after all, now making a very lucrative living in a private practice. Do you sometimes wonder? I wonder whether, in a weaker moment, you did make some kind of deal. Maybe not. Wildcard line, you're on the air. Hello.
@@ -915,7 +915,7 @@ If the if if the mountain were to begin to drain, and it has done this repetitiv
 Yeah, well, I don't know a lot about volcanoes, but they form they form domes, right, at times, and then that creates the pressure begins to build and build and build, just like in a bomb, really. Yeah,
 
 [01:03:17] Dorian Weisel:  
-You're thinking of what we refer to as stratovolcanoes, or or what you would understand as the volcanoes that occupy the entire Ring of Fire.
+You're thinking of what we refer to as stratovolcanoes, or what you would understand as the volcanoes that occupy the entire Ring of Fire.
 
 [01:03:25] Art Bell:  
 That's right.
@@ -1432,7 +1432,7 @@ Well, it's going to take it anyways. Might as well have fun.
 I had a feeling that might be about right. I've got a fax here, several of them. Let's go through these quickly. Art French testing boom, and it shows a nuclear cloud here. Says for every action, there will always be an opposite and equal reaction. Something beautiful is about to happen. What do you think? Put the core of the Earth off center. Something beautiful is about to happen. From Douglas, a ham radio operator, as a matter of fact. What about the French testing, you folks in Hawaii? I know are concerned.
 
 [01:52:11] Dorian Weisel:  
-Oh, absolutely! It's they're they're defacing part of our ocean. I mean, part of the the Earth. But I don't really have any idea about the impacts. I mean, we've been blowing off bombs here for quite a long time. To be frank.
+Oh, absolutely! It's they're they're defacing part of our ocean. I mean, part of the Earth. But I don't really have any idea about the impacts. I mean, we've been blowing off bombs here for quite a long time. To be frank.
 
 [01:52:24] Art Bell:  
 So what's another bomb compared to what Mother Earth can do, huh?
@@ -1668,7 +1668,7 @@ All right. You're welcome. Well, those angelic people at USGS. I love it.
 I don't know. How do you feel about that? In other words, they're doing a job. They are being paid by the taxpayers. If they know something, in fact, they're being paid to keep it secret.
 
 [02:05:28] Dorian Weisel:  
-No, I honestly think, and I'll refer back to the experience that I went through with the destruction of the town of Kalapana. There is a understood by people who deal at a very high level of human control and behavior. You know, consider a civil defense administrator who has to cope with the infrastructure and all the police departments and this and arrange all that. There is a a set of steps to take that are dictated mostly by our court system, more than anything else, by the lawyers, and that that perverts it. I'm sorry to say, I would not hold the people who behave according to our social structure in that sense, in that capacity, as professionals, in a sense, responsible.
+No, I honestly think, and I'll refer back to the experience that I went through with the destruction of the town of Kalapana. There is a understood by people who deal at a very high level of human control and behavior. You know, consider a civil defense administrator who has to cope with the infrastructure and all the police departments and this and arrange all that. There is a set of steps to take that are dictated mostly by our court system, more than anything else, by the lawyers, and that that perverts it. I'm sorry to say, I would not hold the people who behave according to our social structure in that sense, in that capacity, as professionals, in a sense, responsible.
 
 [02:06:16] Art Bell:  
 Or put another way, the next large earthquake or a volcanic explosion could be Johnnie Cochran's fault.

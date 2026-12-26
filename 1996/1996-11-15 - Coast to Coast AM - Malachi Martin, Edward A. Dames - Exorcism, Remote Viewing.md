@@ -442,7 +442,7 @@ However, for individuals that are balanced,
 Yes,
 
 [00:42:16] Edward A. Dames:  
-They can perceive many many things, including turning this light on to the very deepest, darkest, scariest aspect of all their own mind. And if they have the courage to look, they can achieve a great leap in spirituality if they choose. But to get back to the subject at hand, I have noticed on the part of my seniors, including a major general, a two star general, and and a very high intelligence executive. That remote viewing; these techniques became replacements for religion.
+They can perceive many many things, including turning this light on to the very deepest, darkest, scariest aspect of all their own mind. And if they have the courage to look, they can achieve a great leap in spirituality if they choose. But to get back to the subject at hand, I have noticed on the part of my seniors, including a major general, a two star general, and a very high intelligence executive. That remote viewing; these techniques became replacements for religion.
 
 [00:42:54] Edward A. Dames:  
 These were in the; these were people who were in their fifties and sixties, who essentially were men without gods.
@@ -545,7 +545,7 @@ Well, and and some other experiences. Individuals who feel presences around them
 And can't it also solve a lot of problems that people go with which people go to psychiatrists and psychologists?
 
 [00:47:06] Edward A. Dames:  
-It can indeed. In fact, I listened to part of one of your programs on Art Show, and I thought if I would be with Father Martin during one of his exorcisms. I could assist greatly by using these methods and techniques, especially employed as a team because we do medical diagnostics to determine whether or not you would of course endorse these is another question, endorse these techniques, but to determine what we are dealing with, whether it's a psychological trauma, the source of that trauma was it a multiple trauma, was it trauma over over a long period of time, or are we dealing with an attachment or attachmentment, and what are the what is the nature of that? How affixed are they, and at what point do they depart? These are things that you already are know. You can recognize those, I'm sure.
+It can indeed. In fact, I listened to part of one of your programs on Art Show, and I thought if I would be with Father Martin during one of his exorcisms. I could assist greatly by using these methods and techniques, especially employed as a team because we do medical diagnostics to determine whether or not you would of course endorse these is another question, endorse these techniques, but to determine what we are dealing with, whether it's a psychological trauma, the source of that trauma was it a multiple trauma, was it trauma over a long period of time, or are we dealing with an attachment or attachmentment, and what are the what is the nature of that? How affixed are they, and at what point do they depart? These are things that you already are know. You can recognize those, I'm sure.
 
 [00:47:58] Malachi Martin:  
 Of course, that that would be a very interesting collaboration, Ed. It really would, a marvelous collaboration. It really would. Well, itself, objectively, just without considering anything else, because there are other implications also. But anyway, the Penetration Club should go on, please.
@@ -854,7 +854,7 @@ Yeah, but
 I'm also a simple Christian.
 
 [01:19:45] Malachi Martin:  
-Yeah, I and basically it's a great simplicity, and and there's a whole elaboration of that about the humanity of our Lord Jesus and what He has done and what He does, and the power that He gives and the authority He gives. But that's simply those are the details of it all. So, Art, to conclude that, my answer to your question? No, I would have really really illimitable trust in the methods that Major Ed Dames uses and the techniques. I have no qualms, whatever. I really have not.
+Yeah, I and basically it's a great simplicity, and there's a whole elaboration of that about the humanity of our Lord Jesus and what He has done and what He does, and the power that He gives and the authority He gives. But that's simply those are the details of it all. So, Art, to conclude that, my answer to your question? No, I would have really really illimitable trust in the methods that Major Ed Dames uses and the techniques. I have no qualms, whatever. I really have not.
 
 [01:20:30] Art Bell:  
 I find that remarkable. You both apparently agree on the general nature of the middle ground. With-
@@ -1262,7 +1262,7 @@ And but I remember talking to them and the chief chaplain with us in Incirlik. W
 So then there would be a degree of loss in that area.
 
 [01:51:50] Malachi Martin:  
-There would be a degree of loss in that area. Now, by the way, look, we there are certain sections of the Catholic Church, like the Maronite rite, which is the the Catholics of Lebanon, who have always been married. And then there are Greek, Greek, the Greek Orthodox churches and the Russian Orthodox churches. Their priests can be married. Their bishops no, but they allow their priests married, and they have a very magnificent priestly tradition. You know, so this is a human law. Justice has developed in the West to be the universal norm.
+There would be a degree of loss in that area. Now, by the way, look, we there are certain sections of the Catholic Church, like the Maronite rite, which is the Catholics of Lebanon, who have always been married. And then there are Greek, Greek, the Greek Orthodox churches and the Russian Orthodox churches. Their priests can be married. Their bishops no, but they allow their priests married, and they have a very magnificent priestly tradition. You know, so this is a human law. Justice has developed in the West to be the universal norm.
 
 [01:52:22] Art Bell:  
 Doctor, hold it right there. We'll be right back to you. Top of the hour. You're listening to CBC.
@@ -1995,7 +1995,7 @@ Now I understand that too. I believe his name is Father Fox. He's very close to 
 Convent,
 
 [02:24:34] Caller 5:  
-And that the the consecration of Russia to the heart of Mary had been accepted in 1984, and that he expected that the year 2000 would bring about at least the beginning of an incredible new period.
+And that the consecration of Russia to the heart of Mary had been accepted in 1984, and that he expected that the year 2000 would bring about at least the beginning of an incredible new period.
 
 [02:24:52] Malachi Martin:  
 Well, I'll tell you. Here's the point that what Lucy did say and has said more than once is this: that although the consecration hasn't been done as she asked it to be done, what the Pope did in 1984 in St. Peter's Square will suffice. That's what she said. That was Lucy said, and that. But it is quite clear to you and to me and to anybody looking at it that Russia has not been converted.
@@ -2943,7 +2943,7 @@ Yes, sir. Can I ask you one more question?
 Yes.
 
 [02:53:04] Caller 15:  
-Is this a false report that the the Vatican is surrounded by Masonic lodges and the Vatican officials are actually controlled by the Mason, Freemasonry doctrine?
+Is this a false report that the Vatican is surrounded by Masonic lodges and the Vatican officials are actually controlled by the Mason, Freemasonry doctrine?
 
 [02:53:14] Malachi Martin:  
 No, no, that is false. That is really false. It's no such thing. There are masons. Members of the lodge are members of the Vatican. There's no doubt about that. Just as several bishops in the United States are Freemasons.
@@ -3144,7 +3144,7 @@ Yes, yes. I don't. I don't believe that God is going to destroy it with a comet 
 Okay. My question is in Revelations it states that the earth would be impacted by a star and that a mountain would fall into the sea. I was wondering what your belief on those might be and what they might be associated with.
 
 [02:58:41] Malachi Martin:  
-That could happen. It wouldn't necessarily destroy the earth as as we know it. I think that several predictions which I trust, who am I? Several predictions I trust speak about a part of the continent being washed away by the sea, by a tsunami.
+That could happen. It wouldn't necessarily destroy the earth as we know it. I think that several predictions which I trust, who am I? Several predictions I trust speak about a part of the continent being washed away by the sea, by a tsunami.
 
 [02:59:01] Art Bell:  
 Uh-huh.

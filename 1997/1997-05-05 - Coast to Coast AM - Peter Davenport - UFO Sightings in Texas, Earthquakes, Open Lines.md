@@ -2219,7 +2219,7 @@ And they lighted up.
 They turned it on, and it was good. And they turned it off, and it wouldn't go off.
 
 [02:17:21] Art Bell:  
-Yep. No, that's absolutely true. The what happens is the house wiring is in the immediate RF field, and and it absorbs and it turns on fluorescent lights. It would be a weird feeling to turn the switch off and the light stays on.
+Yep. No, that's absolutely true. The what happens is the house wiring is in the immediate RF field, and it absorbs and it turns on fluorescent lights. It would be a weird feeling to turn the switch off and the light stays on.
 
 [02:17:39] Caller 41:  
 Yes, you have to wonder what it's doing to us too. It makes TV watching interesting as well. We get plaid people.
@@ -2666,7 +2666,7 @@ That'd be mice, and you what you do is you'd have a can, and there'd be a little
 Uh huh. And but the problem is,
 
 [02:32:08] Art Bell:  
-I don't picture this as as dried food. You see, this would be you know like a
+I don't picture this as dried food. You see, this would be you know like a
 
 [02:32:14] Caller 47 (Third Trick Rick):  
 mouse in a can.
@@ -3167,7 +3167,7 @@ I'm writing a book called “The Art of Calling Art,” and it's
 It's, it's called, uh, buy a redialer.
 
 [02:48:49] Caller 56:  
-Yeah, it's the, the three steps. When it starts ringing, the heart jumps, and then there's the when you answer, the heart jumps further, and then if the person starts talking gibberish, sometimes you'll have to hang up on them. Yes. And then they're really jittered, but no, that's only a joke. Anyway, are you going to have—have you ever heard of Major General Robert Dean?
+Yeah, it's the three steps. When it starts ringing, the heart jumps, and then there's the when you answer, the heart jumps further, and then if the person starts talking gibberish, sometimes you'll have to hang up on them. Yes. And then they're really jittered, but no, that's only a joke. Anyway, are you going to have—have you ever heard of Major General Robert Dean?
 
 [02:49:15] Art Bell:  
 No.
@@ -3683,7 +3683,7 @@ All right, I give up. All my lines are open to wherever they're normally open to
 Well, figures I'd get a fax from Bob Crane, who says I was a woodworker, not a carpenter. One day I hope to make a wooden radio. He's not kidding about that either. Well, shows you what I know. I don't even know what the difference is. A woodworker, a carpenter. A carpenter works with wood, so technically, a carpenter could be a woodworker. But I suppose you would say a woodworker could not be a carpenter. Would that be right? I don't know. Anyway, he was a woodworker, but carpenters work with wood. Oh well, this comes under the category of mouse-flavored cat food. Wildcard line, you're back on the air again, and you were talking about suicide. Right. Having thoughts of suicide, and the lines don't talk to people who just have thoughts. They want to know about people who are about to do it.
 
 [03:10:55] Caller 64 (Tony):  
-Right. That seems to be the abundance of the helpline that I had found through my experience. Especially one of the the most recent circumstances being that episode up in Rancho Santa Fe. Well,
+Right. That seems to be the abundance of the helpline that I had found through my experience. Especially one of the most recent circumstances being that episode up in Rancho Santa Fe. Well,
 
 [03:11:10] Art Bell:  
 They wanted they they didn't want to call a helpline. They didn't want to outreach to anybody. They wanted to do exactly what they did.
@@ -4055,7 +4055,7 @@ I also want to tell you, Art, that I think the best way that we cannot or would 
 Yes, sir.
 
 [03:23:38] Caller 70 (Chris):  
-Is if we just respond to each instant from the highest part of our being, and and maybe then we can just take all the changes and know that we will be unconditionally just fine.
+Is if we just respond to each instant from the highest part of our being, and maybe then we can just take all the changes and know that we will be unconditionally just fine.
 
 [03:23:51] Art Bell:  
 Well, if we can get enough people to do that, maybe the changes will slow.

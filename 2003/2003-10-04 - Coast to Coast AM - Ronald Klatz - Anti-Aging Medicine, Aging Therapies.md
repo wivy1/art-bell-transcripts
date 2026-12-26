@@ -1837,7 +1837,7 @@ Well, MSM has been promoted widely for arthritis and for joint disease.
 Right.
 
 [02:21:56] Ronald Klatz:  
-MSM may have and other may have other properties with inflammation. It turns out that as we grow older, we have more inflammation within our body. Inflammation has been associated with diseases as as wide ranging as heart attack, stroke, cancers, arthritis, and so anything that helps to mitigate inflammation will probably work as an anti-aging substance.
+MSM may have and other may have other properties with inflammation. It turns out that as we grow older, we have more inflammation within our body. Inflammation has been associated with diseases as wide ranging as heart attack, stroke, cancers, arthritis, and so anything that helps to mitigate inflammation will probably work as an anti-aging substance.
 
 [02:22:22] Art Bell:  
 Oh, no kidding!

@@ -573,7 +573,7 @@ The question in my mind is, "Why is our government lying to us on this issue?" T
 Wow.
 
 [00:40:15] Peter Davenport:  
-Shenandoah County. Just days prior, we were getting calls almost nightly from Shenandoah, Libby, Montana Police Department, Leavenworth, the, the Washington State Patrol. Just last week, I got a call from the research branch of the California Highway Patrol in Sacramento. Very nice young woman down there called to request information from us. They apparently are trying to put together a plan in California for how they should report UFO sightings. But the law enforcement has been very cooperative. They've been very good.
+Shenandoah County. Just days prior, we were getting calls almost nightly from Shenandoah, Libby, Montana Police Department, Leavenworth, the Washington State Patrol. Just last week, I got a call from the research branch of the California Highway Patrol in Sacramento. Very nice young woman down there called to request information from us. They apparently are trying to put together a plan in California for how they should report UFO sightings. But the law enforcement has been very cooperative. They've been very good.
 
 I took a call on the 7th of October from Landisville, New Jersey, straight south of Philadelphia. It's west of Ocean City. On the third, 1 a.m. I happen to remember these times and dates. At 1 a.m. on Monday morning, the 3rd of October, two police officers from the Landisville Police Department were out on patrol in a cruiser, a car. They saw two very bright lights, stunningly bright lights, apparently pointed at them to some degree. They were intrigued by that. They thought it was an aircraft that was very low, perhaps in distress.
 
@@ -589,7 +589,7 @@ That's what's going on. And I think it is altogether inappropriate for our elect
 Have you had any contact from the federal government at all?
 
 [00:42:47] Peter Davenport:  
-A little bit. I've talked to Peterson Air Force Base out in Colorado. They, their information officer, requested some information. They were interested to know what was going on. I've been contacted by NASA down in Texas, Johnson Space Center, but regrettably, the, the one person, PhD scientist I talked to, was a total skeptic on it. Wouldn't even address some of these issues. But other than that, very limited contact. Other than again, the FAA directing calls to us.
+A little bit. I've talked to Peterson Air Force Base out in Colorado. They, their information officer, requested some information. They were interested to know what was going on. I've been contacted by NASA down in Texas, Johnson Space Center, but regrettably, the one person, PhD scientist I talked to, was a total skeptic on it. Wouldn't even address some of these issues. But other than that, very limited contact. Other than again, the FAA directing calls to us.
 
 [00:43:20] Art Bell:  
 All right, let's go to the phone and take a few calls ourselves, Peter. Are you up for that?

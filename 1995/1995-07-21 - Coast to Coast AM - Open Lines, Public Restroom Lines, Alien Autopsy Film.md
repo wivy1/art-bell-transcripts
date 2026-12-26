@@ -791,7 +791,7 @@ No, I just gave you the definition, sir.
 Well, that's- then how do they raise the DMV fees just by saying that it's an affirmative action? Them.
 
 [01:17:25] Art Bell:  
-Well, I suppose. I suppose the very broadest sense of the the phrase might include anybody who takes an action which is in their estimation affirmative. But in, in the, in the more narrow sense that we talk about affirmative action, sir, it is a preference or a quota or an action because of somebody's sex or color. Okay.
+Well, I suppose. I suppose the very broadest sense of the phrase might include anybody who takes an action which is in their estimation affirmative. But in, in the, in the more narrow sense that we talk about affirmative action, sir, it is a preference or a quota or an action because of somebody's sex or color. Okay.
 
 [01:17:48] Caller 13 (Bill):  
 Mm-hmm. Well, that's what I thought, but I thought I'd ask somebody else to see what they said on it.
@@ -3162,7 +3162,7 @@ I find now, and I've run into so many people that have these three interests: ca
 And I'm not talking about the people that like to go out and shoot copious rounds of ammo downrange. I'm talking about people that enjoy shooting for marksmanship, and there always seems to be photography as part of their hobbies and a love for cats as well. Just a passing observation.
 
 [03:19:52] Art Bell:  
-How many of these people also belong to the, the Council on Foreign Relations or one of those organizations?
+How many of these people also belong to the Council on Foreign Relations or one of those organizations?
 
 [03:20:03] Caller 43 (Pat):  
 More often than not, I find that most of us really don't like belonging to any organizations. I belong to the NRA simply because I compete, not in necessity. I have to. Generally, non-joiners. As a rule, this is my observation.

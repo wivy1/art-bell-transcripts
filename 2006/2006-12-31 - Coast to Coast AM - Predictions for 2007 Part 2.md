@@ -805,7 +805,7 @@ Hey, Art. How you doing tonight?
 I'm just fine.
 
 [00:51:35] Caller 17 (Ben):  
-I had a vision come to me the other day, and that vision is that the the U.S. government is going to become aware, and they're going to regulate and heavily tax all the millions of dollars that are traded hands every day in internet gambling.
+I had a vision come to me the other day, and that vision is that the U.S. government is going to become aware, and they're going to regulate and heavily tax all the millions of dollars that are traded hands every day in internet gambling.
 
 [00:51:53] Art Bell:  
 Really?

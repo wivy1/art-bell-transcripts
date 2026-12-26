@@ -38,7 +38,7 @@ If you remember that,
 I do. Yes.
 
 [00:17:28] Caller 1:  
-Okay. Using this as as a comparison point, you know the concentration of many minds.
+Okay. Using this as a comparison point, you know the concentration of many minds.
 
 [00:17:35] Art Bell:  
 Yes.

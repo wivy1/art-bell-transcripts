@@ -903,10 +903,10 @@ Oh, that's a tough one because the list of questions runs into about five pages.
 I bet it does.
 
 [00:52:41] Bob Shell:  
-Crucial questions about, about the camera equipment and the film itself would be first on my list. I'm sure people who are concerned more about the creature than about the film would want to know things like what color was the skin, what color was the blood, things you can't tell from black and white film.
+Crucial questions about the camera equipment and the film itself would be first on my list. I'm sure people who are concerned more about the creature than about the film would want to know things like what color was the skin, what color was the blood, things you can't tell from black and white film.
 
 [00:52:58] Art Bell:  
-Of course. Oh, the- very good, very good point. It was obviously a darker colored blood, but, but that's all you could discern on a black and white film.
+Of course. Oh, the- very good, very good point. It was obviously a darker colored blood, but that's all you could discern on a black and white film.
 
 [00:53:09] Bob Shell:  
 Well, the so-called eyewitnesses to the Roswell autopsies. I'm talking here about the traditional Roswell story,
@@ -1653,7 +1653,7 @@ Yeah, and it's, it's, it's, it's not that- not as rare as some people think, but
 And from what I could see of the footage, and I know you- you've examined it far more closely than I have, would you describe the sixth digit as in proportion, as opposed to a little stub or something?
 
 [01:38:19] Bob Shell:  
-Oh, yeah, it, it appears to be a fully functional digit, and the articulation of the hand itself is slightly different from a human hand. The, the digits appear to be roughly the same length, unlike ours where we have varying lengths in our fingers. And if you hold your hand in front of your face with your palm toward you, you will notice that your hand curves down toward- towards your little finger.
+Oh, yeah, it, it appears to be a fully functional digit, and the articulation of the hand itself is slightly different from a human hand. The digits appear to be roughly the same length, unlike ours where we have varying lengths in our fingers. And if you hold your hand in front of your face with your palm toward you, you will notice that your hand curves down toward- towards your little finger.
 
 [01:38:45] Art Bell:  
 That's right.
@@ -1813,7 +1813,7 @@ Oh, yes, and those are in the process of working their way through channels, at 
 The question is whether they'll come back with big black blobs or-
 
 [01:50:23] Bob Shell:  
-They may. But if they do, the blobs are sometimes as, as important as the stuff that's not blobs.
+They may. But if they do, the blobs are sometimes as important as the stuff that's not blobs.
 
 [01:50:29] Art Bell:  
 It's true. Would you like to make any of that public now?
@@ -2517,7 +2517,7 @@ Lee, I know, I know that you're not an expert on this, but we've all been watchi
 I think you're right, and there's been a lot of speculation here by storm experts and in Miami that the change in the desert in Africa has contributed to that. There has been a change in the overall global warming, if you may use that, and that has changed the picture. We can remember in the early days we'd get a tropical depression storm, and all of a sudden it would be gone, and that was it. In fact, interestingly enough, here in the Virgin Islands, we have a Hurricane Thanksgiving Day at the end of the season, and a day before that, at the beginning of the season, to pray that a hurricane will not hit us, and supplication day.
 
 [02:34:20] Art Bell:  
-We will- we'll all be praying for you, and I mean that. And I want to thank you. And I suppose there is a high probability of communications going down rather rapidly as, as it closes in on you.
+We will- we'll all be praying for you, and I mean that. And I want to thank you. And I suppose there is a high probability of communications going down rather rapidly as it closes in on you.
 
 [02:34:34] Lee Carle:  
 I would think though, Art. I want to just say this that where we may- that may have happened before. I think the lessons we learned in Hugo have, have shored up a lot of those areas.

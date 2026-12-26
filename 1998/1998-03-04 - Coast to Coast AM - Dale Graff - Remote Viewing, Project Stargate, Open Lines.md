@@ -1736,7 +1736,7 @@ Yeah, again, with a positive twist, I can see why you can get some influence. Bu
 What about remotely influencing the president to walk out unexpectedly, stand in front of the mics, and tell the whole story of Monica Lewinsky? How about that?
 
 [02:27:39] Dale Graff:  
-I think there's going to be a lot of analytical overlay. To quote a term from the from the people I worked with over the years. All right, I really don't think, quite frankly, from what I've seen in looking at this issue over the years, that it's really a benign situation is possible unless unless the individual has bought into that concept and that system totally. But if you shrug it off, or if you lead a normal life, or you're well balanced, you're in harmony with nature, or whatever. You, we have our own self-defense system. We call it the immune system, and also we have, I think, an inner immune system that guards against this kind of stuff.
+I think there's going to be a lot of analytical overlay. To quote a term from the from the people I worked with over the years. All right, I really don't think, quite frankly, from what I've seen in looking at this issue over the years, that it's really a benign situation is possible unless the individual has bought into that concept and that system totally. But if you shrug it off, or if you lead a normal life, or you're well balanced, you're in harmony with nature, or whatever. You, we have our own self-defense system. We call it the immune system, and also we have, I think, an inner immune system that guards against this kind of stuff.
 
 [02:28:22] Art Bell:  
 Okay, but here's my take on it: remote viewing, remote sensing, whatever it is we want to call it, psi ability,

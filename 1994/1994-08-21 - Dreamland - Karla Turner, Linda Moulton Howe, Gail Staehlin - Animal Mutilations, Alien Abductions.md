@@ -610,7 +610,7 @@ Yes, but if it were all just happening in the bedroom, I think we'd have a very 
 And again, your view is what? That, that, that is, There's a genetic reason, perhaps, for all of this experimentation.
 
 [00:45:39] Karla Turner:  
-I think part of it may be, given the kinds of reports we have that they are certainly doing that's quite physical in both its aim and its procedures-that this is not a spiritual phenomenon primarily, as, as some people would very much like it to be. The purpose of a spiritual phenomenon is not being served by a number of procedures that are reported over and over again in the abduction scenario. These are very physical concerns: brain operations, blood alterations, implants, for instance, which would really have nothing to do with a spiritual phenomenon.
+I think part of it may be, given the kinds of reports we have that they are certainly doing that's quite physical in both its aim and its procedures-that this is not a spiritual phenomenon primarily, as some people would very much like it to be. The purpose of a spiritual phenomenon is not being served by a number of procedures that are reported over and over again in the abduction scenario. These are very physical concerns: brain operations, blood alterations, implants, for instance, which would really have nothing to do with a spiritual phenomenon.
 
 [00:46:17] Art Bell:  
 That's true. What is the state of the research into these implants? Do I know that we have actually some physical samples of implants? What is the best available evidence? Do you know?

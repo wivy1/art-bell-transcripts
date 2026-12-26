@@ -2064,7 +2064,7 @@ Yes, and I also am impressed by the fact that he still plans to continue with ad
 Well, I doubt that you're going to get Congress. I let me tell you what I think is going to happen. You are going to get President Clinton back, but the American people are going to do what they generally almost always do, and that is put a president of one party in and a Congress of the other party. And I'll bet you that's what happens.
 
 [02:14:59] Caller 32 (Edward):  
-Well, you know, I'd like to see him with a Congress that at least agrees with his ideas. The thing about President Clinton is, I think he's taken both the best of the ideals of the Republican Party and the best, most pragmatic ideas of the Democratic Party. He has, and he's synthesized them into a, you know, into a new type of pragmatic politics that I think is helpful to the people. And and if if you look at a lot of those positions, you'll see that they don't appeal to the old style liberals. They're not satisfied with it, and and the extreme right conservatives aren't. I think he's he's
+Well, you know, I'd like to see him with a Congress that at least agrees with his ideas. The thing about President Clinton is, I think he's taken both the best of the ideals of the Republican Party and the best, most pragmatic ideas of the Democratic Party. He has, and he's synthesized them into a, you know, into a new type of pragmatic politics that I think is helpful to the people. And and if if you look at a lot of those positions, you'll see that they don't appeal to the old style liberals. They're not satisfied with it, and the extreme right conservatives aren't. I think he's he's
 
 [02:15:30] Art Bell:  
 Heading. No, you're absolutely correct. That's exactly what he's done. You call it pragmatic. I might come up with a different word, but it is that. And he has stolen ideas, the best of all the ideas, and you know, really, in a lot of ways, That's okay. I mean, that's what a politician does. And
@@ -3003,7 +3003,7 @@ Radio.
 Yeah.
 
 [02:42:22] Caller 43 (Ed):  
-Yeah, yeah. I take it out in the yard and wind it up, and and it just does a good job of playing.
+Yeah, yeah. I take it out in the yard and wind it up, and it just does a good job of playing.
 
 [02:42:28] Art Bell:  
 One minute of wind gets you thirty, forty minutes of play. It's ridiculous. I it's technology that should have been around for a long time.

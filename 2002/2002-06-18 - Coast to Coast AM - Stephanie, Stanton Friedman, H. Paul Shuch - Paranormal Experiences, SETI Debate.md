@@ -2024,7 +2024,7 @@ Okay, Stan, you probably let me reset everything once again. Hold on, let's see 
 Yeah, I'm here.
 
 [02:15:02] Art Bell:  
-Okay, you obviously heard the whole question. This is an amazing story, and I don't know if you can address this caller's concerns. I mean, he was saying, look, they they they stopped ICBMs here. They actually put Russians in launch condition, and and then shortly thereafter, we all began to talk about disarmament, and we began to talk about, and you know, the wall came down, that wall came down, and all the rest of it. Isn't it possible that there was a really big demonstration made, and it was so convincing that both powers said, well, okay, we see what you mean.
+Okay, you obviously heard the whole question. This is an amazing story, and I don't know if you can address this caller's concerns. I mean, he was saying, look, they they they stopped ICBMs here. They actually put Russians in launch condition, and then shortly thereafter, we all began to talk about disarmament, and we began to talk about, and you know, the wall came down, that wall came down, and all the rest of it. Isn't it possible that there was a really big demonstration made, and it was so convincing that both powers said, well, okay, we see what you mean.
 
 [02:15:45] Stanton Friedman:  
 I think it's certainly possible. There's so much going on in that realm of high-level military actions. We don't hear about well, we hardly hear about any of it in general. We're fortunate that some of the people involved on the U.S. side on the shutting down the ICBMs, a guy named Salus and others, have been willing to talk about it. But that we don't know how many more times that's happened, and so
@@ -2192,7 +2192,7 @@ Yes.
 Same thing up in the northern reaches of Canada. You know, several pilots scrambled. Some of them don't come back. And that may be one of the reasons they're not telling us what's going on because we've lost pilots to aliens who say, "Hey, get off my back, fellow."
 
 [02:32:10] Art Bell:  
-All right. Another subject. I've got a quick blast here from Lex in Virginia Beach, Virginia, and he's a contactee, and and then there are abductees. Now, this gets a little further out on the fringe. Abduction cases. Stan.
+All right. Another subject. I've got a quick blast here from Lex in Virginia Beach, Virginia, and he's a contactee, and then there are abductees. Now, this gets a little further out on the fringe. Abduction cases. Stan.
 
 [02:32:29] Stanton Friedman:  
 Yeah, I'm satisfied that many Earthlings have indeed been abducted by aliens.
@@ -2312,7 +2312,7 @@ Well, the fact is-
 He doesn't need much sleep.
 
 [02:39:21] H. Paul Shuch:  
-He didn't stop at one, and and I can't imagine a divine creator stopping at one.
+He didn't stop at one, and I can't imagine a divine creator stopping at one.
 
 [02:39:29] Stanton Friedman:  
 Good analogy. I think there's life all over the place, and I think some of it's coming here, and it's time we recognize that as part of our view of the universe. It's not they're out there and here we are, and never the twain shall meet, sort of Kipling revised, but

@@ -1607,7 +1607,7 @@ KQRP over here in Malakoff, Texas.
 Ah, well, I'll be doggone. Malakoff. Yeah, fellow Texan there.
 
 [02:03:47] Caller 16 (Aaron):  
-But something that I wanted to bring up, you know, there was some mention about these Bigfoot or whatever they are, possibly knowing when there is an electronic device around. Well, if if you remember right, back when we had CRT televisions, you could hear the 15 kilohertz horizontal output tube in it. You know, there's oscillators and there's different kinds of integrated circuits inside devices that put off a you know they oscillate, they put off a signal.
+But something that I wanted to bring up, you know, there was some mention about these Bigfoot or whatever they are, possibly knowing when there is an electronic device around. Well, if you remember right, back when we had CRT televisions, you could hear the 15 kilohertz horizontal output tube in it. You know, there's oscillators and there's different kinds of integrated circuits inside devices that put off a you know they oscillate, they put off a signal.
 
 [02:04:24] Art Bell:  
 That's right.

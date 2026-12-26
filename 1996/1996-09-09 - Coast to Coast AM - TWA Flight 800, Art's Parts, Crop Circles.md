@@ -259,7 +259,7 @@ Yes,
 Is running a whole series of articles on Flight 800, and he says there's there was a National Guard air group practicing about 30 miles from where that flight went down.
 
 [00:31:40] Art Bell:  
-That's right, and I also had another article indicating the the Air Force, the Army, the military is not cooperating with the FBI in the investigation. That's very suspicious.
+That's right, and I also had another article indicating the Air Force, the Army, the military is not cooperating with the FBI in the investigation. That's very suspicious.
 
 [00:31:51] Caller 4:  
 Not surprising.
@@ -2172,7 +2172,7 @@ Yeah.
 That people could send money in and get their name inscribed in them. Cool. And they inlaid them into the walkway around the fountain.
 
 [02:08:58] Art Bell:  
-Kind of like the the Hollywood Sidewalk deal, right?
+Kind of like the Hollywood Sidewalk deal, right?
 
 [02:09:00] Caller 27 (Cindy):  
 Oh yeah, similar to that.
@@ -2740,7 +2740,7 @@ Well, the first problem is you're running on an assumption that all the right wi
 I didn't say that. I said that anybody votes anybody votes for the right is either rich or dumb.
 
 [02:30:24] Caller 33 (Ben):  
-The problem the problem with you is is that you believe that the government, big daddy, will take care of everybody, which it can't possibly do. The the millions of people that you have in these United States, big government cannot individually take a single person and work out all their problems. It's just impossible.
+The problem the problem with you is is that you believe that the government, big daddy, will take care of everybody, which it can't possibly do. The millions of people that you have in these United States, big government cannot individually take a single person and work out all their problems. It's just impossible.
 
 [02:30:40] Caller 32 (Socialist from Kansas City):  
 I'll tell you, I don't know about this big daddy stuff, but I know that right after the depression, there was extreme, terrible poverty, and the only way to help these people, the old, the sick, and the weak, and the ordinary, was for government to step in. Well, capitalism sure wasn't going to do it. The thing that pulled us out of the depression was war.

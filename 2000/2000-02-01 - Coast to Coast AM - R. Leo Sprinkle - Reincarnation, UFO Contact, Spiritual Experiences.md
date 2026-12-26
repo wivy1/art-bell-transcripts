@@ -410,7 +410,7 @@ Credibility or integrity? Yeah, I guess it really does. It really does come down
 Allen Hynek had a nice statement in the 1979 conference in Brazil. He said that physicists are faced with the paradox that light is both particle and wave. And he said UFO researchers are faced with the paradox that flying saucers are both physical and psychical, so that the psychic phenomena is just as important as the physical phenomenon. And that, to me, was so instructive. And yet, some of his own followers have continued to emphasize the physical aspects of flying saucers and don't want to deal with the psychical aspects. But I think they're just as powerful and just as important.
 
 [00:48:39] Art Bell:  
-Well, we're probably never going to get Across the barrier until we begin looking in a different way toward toward the psychic aspect of this whole thing. I had always hoped in the early years that the physical would be the way. You know, hard science. We'd get a signal from another planet.
+Well, we're probably never going to get Across the barrier until we begin looking in a different way toward the psychic aspect of this whole thing. I had always hoped in the early years that the physical would be the way. You know, hard science. We'd get a signal from another planet.
 
 [00:49:02] R. Leo Sprinkle:  
 Right.
@@ -622,13 +622,13 @@ Paid attention.
 That's right. Of course, it works. To come from the background that you come from-you know, hard science and military background and all the rest of it-to where you are now-that's an awfully big journey.
 
 [01:13:27] R. Leo Sprinkle:  
-Yes. Well, I was one of the lucky ones. I was married, and so I was sent to Germany, and unmarried men were sent to Korea. And many people have said over the years. I think in terms of the terrible things that are going on with UFO ET encounters. Well, I also see the terrible things that are going on between people, and I talk with a lot of persons who come from backgrounds where they've been raped or incested, or they have been abused emotionally, spiritually, and and sometimes it's very depressing to see what humans do to other humans.
+Yes. Well, I was one of the lucky ones. I was married, and so I was sent to Germany, and unmarried men were sent to Korea. And many people have said over the years. I think in terms of the terrible things that are going on with UFO ET encounters. Well, I also see the terrible things that are going on between people, and I talk with a lot of persons who come from backgrounds where they've been raped or incested, or they have been abused emotionally, spiritually, and sometimes it's very depressing to see what humans do to other humans.
 
 [01:14:09] Art Bell:  
 Sure is.
 
 [01:14:10] R. Leo Sprinkle:  
-But on the other hand, I also see the strength and vitality of people, and I've seen some people who rise above those experiences and come to recognize that when they learn to forgive others, when they learn to forgive themselves for being in those kind of situations, that they recognize them as important lessons, but not as as threatening as they once saw. And
+But on the other hand, I also see the strength and vitality of people, and I've seen some people who rise above those experiences and come to recognize that when they learn to forgive others, when they learn to forgive themselves for being in those kind of situations, that they recognize them as important lessons, but not as threatening as they once saw. And
 
 [01:14:38] Art Bell:  
 So, speaking of threatening, the work of Dr. Jacobs, I would bet you you read a book called *The Threat*, which really lays out a case that yes, oh yes, all of this is absolutely real. But come on, wise up, folks! These are not our friends; they're not doing friendly things. And he views it as as a threat. How how do you weigh in on that?
@@ -1581,7 +1581,7 @@ And it just seems that that more often than not, the more simple answer is true,
 That's Occam's Razor, you know.
 
 [02:15:30] Caller 13:  
-I don't know. It just seems that way to me, and and it seems that you know the more interesting kind of topics you have, the more sponsors you can kind of you know create and have commercials for and propagate.
+I don't know. It just seems that way to me, and it seems that you know the more interesting kind of topics you have, the more sponsors you can kind of you know create and have commercials for and propagate.
 
 [02:15:42] Art Bell:  
 Yes. Yes. Yes. Oh, all of that's true, but. the other way to think about it is the only reason there's so much talk about this, so much interest in this, it attracts people, i.e., ratings, i.e., sponsors, blah blah blah. In other words, the reason it succeeds is because so many people are interested in it, and the more people that get interested in it, the more people begin to have experiences. So
