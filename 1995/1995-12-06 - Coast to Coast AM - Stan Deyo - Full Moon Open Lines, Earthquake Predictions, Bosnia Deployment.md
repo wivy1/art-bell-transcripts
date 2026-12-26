@@ -515,16 +515,16 @@ He was talking about how, you know, he was... You know, he didn't agree with tha
 That's correct.
 
 [00:53:54] Caller 9 (Rob):  
-And down, I mean, I can see that. You know, my father was in the military. I never was, but you know, I grew up around that mentality. I can see where you're coming from there, but there's one thing I have to say about that. One
+And, I mean, I can see that. You know, my father was in the military. I never was, but you know, I grew up around that mentality. I can see where you're coming from there, but there's one thing I have to say about that.
 
 [00:54:06] Art Bell:  
-Other thing,
+One other thing, sir.
 
 [00:54:06] Caller 9 (Rob):  
-Sir. One other
+Is, is that when-
 
 [00:54:07] Art Bell:  
-Thing. One other thing, sir. Michael New did not get drafted. He joined.
+One other th- One other thing, sir. Michael New did not get drafted. He joined.
 
 [00:54:13] Caller 9 (Rob):  
 Yeah, but see, also, but I feel like that's irrelevant because it comes to a point that when I feel like our government goes too far, somebody has got to stand up and say no. Just like I don't remember the lady's name, but the one black lady.
@@ -587,13 +587,13 @@ Right on. Are you familiar with the forecasted map where most of the Western Uni
 Yeah, I've seen it.
 
 [00:57:36] Caller 10:  
-Do you think that this Mr. Scallion's predictions and this geographical activity are a prelude to this to To this
+Do you think that this Mr. Scallion's predictions and this geographical activity are a prelude to this, to this-
 
 [00:57:46] Art Bell:  
-Event,
+Event?
 
 [00:57:46] Caller 10:  
-Yeah,
+Yeah.
 
 [00:57:47] Art Bell:  
 Yes.
@@ -784,10 +784,10 @@ Well, I love my wife.
 I know.
 
 [01:12:08] Art Bell:  
-That's not mushy. It's just. It's
+That's not mushy. It's just-
 
 [01:12:09] Caller 13:  
-Very beautiful. Actually, you know what's really cool is I've never felt love before, and so now I have something to aim for.
+It's very beautiful. Actually, you know what's really cool is I've never felt love before, and so now I have something to aim for.
 
 [01:12:19] Art Bell:  
 Ah, that is something to aim for. In fact, it's the best reason to hang around, be alive.
@@ -910,13 +910,13 @@ Well, I certainly would not consider that to be a legitimate or lawful reason to
 Yeah, from the news report, it sounded like he was. He. They just said
 
 [01:17:50] Art Bell:  
-No. Well, maybe they had him go see a doctor who said that he was in some way disturbed, and he got a discharge other than that through a court martial. You follow me.
+No. Well, maybe they had him go see a doctor who said that he was in some way disturbed, and he got a discharge other than that through a court martial. You follow me?
 
 [01:18:00] Caller 16:  
-Okay. One other thing. Who
+Okay. One other thing, though.
 
 [01:18:02] Art Bell:  
-Knows?
+Who knows?
 
 [01:18:02] Caller 16:  
 Richard Hoagland and Scallion. You had Richard Hoagland on, and at one point you were talking about Scallion with him, and Richard Hoagland was saying that he gets Scallion gets his information from somewhere else. Now, what did he mean by that?
@@ -985,10 +985,10 @@ Yes.
 You didn't play it tonight.
 
 [01:19:57] Art Bell:  
-Well, I can play it anytime I
+Well, I can play it anytime I want.
 
 [01:19:59] Caller 18:  
-Want. Well, Cusco is Cusco. I. You know that's one of the main reasons I listen to Art Bell.
+Well, Cusco is Cusco. I. You know that's one of the main reasons I listen to Art Bell.
 
 [01:20:08] Art Bell:  
 For the music.
@@ -1144,13 +1144,25 @@ What?
 The Republicans will be framed as being extremists. That's what the Democrats are doing right now.
 
 [01:37:06] Art Bell:  
-Keyword is framed. You're you may be exactly right. I mean, the president is in the process of doing that, Charlie, and with some degree of success. As far as I
+Keyword is framed. You're you may be exactly right. I mean, the president is in the process of doing that, Charlie, and with some degree of success, as I watch it.
 
 [01:37:17] Caller 21 (Charlie Liberal):  
-Want. And why do you think he's having this success? I think because every single political attack sometimes has a tinge of truth to it.
+And why do you think- And why do you think he's having this success? I think because every single political attack sometimes has a tinge of truth to it.
 
 [01:37:27] Art Bell:  
-Well, certainly. Look, Charles. Look, Charles. He just vetoed the budget. I think the president is having success because the American people say they want a balanced budget. They say they want to pay down the debt, but when it really comes down to it, they really don't. And Clinton serves up that kind of. No. Oh yes.
+Well-
+
+[01:37:27] Caller 21 (Charlie Liberal):  
+And I certainly think-
+
+[01:37:28] Art Bell:  
+Look, Charles. Look, Charles. He just vetoed the budget. I think the president is having success because the American people say they want a balanced budget. They say they want to pay down the debt, but when it really comes down to it, they really don't. And Clinton serves up that kind of-
+
+[01:37:45] Caller 21 (Charlie Liberal):  
+No.
+
+[01:37:45] Art Bell:  
+Oh yes.
 
 [01:37:45] Caller 21 (Charlie Liberal):  
 Well, I think it's because the American people understand that they want a balanced budget, but they care about their environment. They care about the elderly people. Whereas the Republicans obviously don't. That's the difference.
@@ -1240,31 +1252,37 @@ Hello.
 Yes, I have a question. Is like I saw something on one of my email things on that there was an earthquake in Timor. somewhere around December five, and they have one saying like a six point four earthquake or whatever, and that Timor is in the in Indonesia Malaysia area.
 
 [01:44:10] Art Bell:  
-You are correct. There was a six point four in Indonesia. That would not. Yeah,
+You are correct. There was a six point four in Indonesia. That would not-
 
 [01:44:15] Caller 23:  
-But is that the only one that there was, or was there another
+Yeah, but is that the only one that there was, or was there another one with it?
 
 [01:44:18] Art Bell:  
-One? Well, there was no, there was not another one with it so far in terms of the eight quake, you know, the large quake scenario. Only the one north of Tokyo has thus far occurred.
+Well, there was- No, there was not another one with it so far in terms of the eight quake, you know, the large quake
+
+[01:44:25] Caller 23:  
+Yeah.
+
+[01:44:25] Art Bell:  
+Scenario. Only the one north of Tokyo has thus far occurred.
 
 [01:44:30] Caller 23:  
-When did that one occur? All because all
+When did that one occur? All- because all I heard-
 
 [01:44:32] Art Bell:  
-I heard. Right at the very beginning of December. I'm sorry, I don't. Somewhere here, I'm sure I've got the data, but. That's
+Right at the very beginning of December. I'm sorry, I don't. Somewhere here, I'm sure I've got the data, but-
 
 [01:44:38] Caller 23:  
-Okay.
+That's okay.
 
 [01:44:39] Art Bell:  
-Like the second or something.
+It was like the second or something.
 
 [01:44:41] Caller 23:  
-I was surprised at getting it. I just dialed. I
+I was surprised at getting it. I just dialed.
 
 [01:44:44] Art Bell:  
-See.
+I see.
 
 [01:44:44] Caller 23:  
 Pamela, I'm listening to you on KOGO, even though I get you on KABC also.
@@ -1288,16 +1306,16 @@ Well, well, well. The night is now complete.
 Hey, if the Republicans were smart, they would ask Newt Gingrich to resign.
 
 [01:46:05] Art Bell:  
-Nah. I'm
+Nah.
 
 [01:46:06] Caller 24 (Doctor Democrat):  
-Serious because you know it and I know it. He's going to bring the Republican Party down next year.
+I'm serious because you know it and I know it. He's going to bring the Republican Party down next year.
 
 [01:46:12] Art Bell:  
-No,
+No, I-
 
 [01:46:12] Caller 24 (Doctor Democrat):  
-I. District by district.
+District by district.
 
 [01:46:13] Art Bell:  
 I don't know that at all. You may know it. You may think you know it.
@@ -1306,10 +1324,10 @@ I don't know that at all. You may know it. You may think you know it.
 They found him guilty on three charges already.
 
 [01:46:19] Art Bell:  
-That's enough.
+Oh-
 
 [01:46:20] Caller 24 (Doctor Democrat):  
-As you know, Art.
+That's enough, as you know, Art.
 
 [01:46:21] Art Bell:  
 Oh, wait a minute. No, no, nobody found him guilty on anything.
@@ -1371,27 +1389,34 @@ Doc, I thought you said that leadership, as applied to President Clinton, meant 
 Sometimes you do.
 
 [01:47:45] Art Bell:  
-Well, then why wouldn't that be true for New Gingrich?
+Well, then why wouldn't that be true for Newt Gingrich?
 
 [01:47:48] Caller 24 (Doctor Democrat):  
 Because it's not. It's a different game.
 
 [01:47:51] Art Bell:  
-You of course, Doc. Every game is
+You- Of course it is.
 
-[01:47:52] Art Bell:  
-Different, just like our
+[01:47:52] Caller 24 (Doctor Democrat):  
+Every case is different, just like our courts.
 
-[01:47:53] Caller 24 (Doctor Democrat):  
-Courts.
+[01:47:53] Art Bell:  
+Oh, Doc.
 
-Let me
+[01:47:54] Caller 24 (Doctor Democrat):  
+Let me tell you something.
 
 [01:47:54] Art Bell:  
-Tell you something. And what what day of the month do you get your check from the White House?
+And when- What, what day of the month do you get your check from the White House?
 
 [01:47:58] Caller 24 (Doctor Democrat):  
-Well, that's a secret because I don't pay any taxes. I have a feeling. What I want to say is, Clinton has already won the priority on the budget. He has won priority spending. The priorities on tax cuts. He's already won that. There's no question about it.
+Well, that's a secret because I don't pay any taxes.
+
+[01:48:03] Art Bell:  
+I had a feeling.
+
+[01:48:03] Caller 24 (Doctor Democrat):  
+Anyhow, what I want to say is, Clinton has already won the priority on the budget. He has won priority spending. The priorities on tax cuts. He's already won that. There's no question about it.
 
 [01:48:18] Art Bell:  
 Well, he didn't win anything yet. He vetoed something, Doc. The final shape of things to come, whether or not there's going to be a seven-year budget, that's all to be bargained.
@@ -1430,13 +1455,19 @@ He's listened to focus groups, Art.
 All right, Doc. Thanks. Look, I know how Clinton does business. You're right. He listens to focus groups, he reads polls, and and he acts based on that. It's called the old wet finger to the wind way of doing politics, and that's our president. All right. First time caller line, you're on the air. Hello.
 
 [01:49:52] Caller 25:  
-Hello. Yes, sir. This Art Bell.
+Hello.
+
+[01:49:52] Art Bell:  
+Yes, sir.
+
+[01:49:53] Caller 25:  
+This Art Bell?
 
 [01:49:53] Art Bell:  
-It is. Turn
+It is. Turn your-
 
 [01:49:55] Caller 25:  
-Your
+Yeah, uh-
 
 [01:49:56] Art Bell:  
 Turn your radio off, please.
@@ -1624,34 +1655,34 @@ I think we have a. I have a nice way of sabotaging them over there, and solving 
 What would you do?
 
 [01:57:08] Caller 28 (Beastly Bob):  
-Send them marijuana. They
+Send them marijuana. They won't-
 
 [01:57:11] Art Bell:  
-Won't
-
-[01:57:11] Caller 28 (Beastly Bob):  
-Send
-
-[01:57:11] Art Bell:  
-Them marijuana.
+Send them marijuana.
 
 [01:57:12] Caller 28 (Beastly Bob):  
-Yes, they'll be stoned, and they'll.
+Yes, they'll be stoned, and they'll-
 
 [01:57:14] Art Bell:  
-Are you aware that the name of the operation is Operation Joint Venture
+Well, are you aware that the name of the operation is Operation Joint Venture?
 
 [01:57:20] Caller 28 (Beastly Bob):  
-For a cause? Do
+For a cause.
 
 [01:57:21] Art Bell:  
-You know
+Do you know that?
 
 [01:57:22] Caller 28 (Beastly Bob):  
-That?
+Yep.
 
 [01:57:23] Art Bell:  
-Yep. Yep. So. And maybe maybe great minds or stoned minds think think alike.
+Yep. So-
+
+[01:57:24] Caller 28 (Beastly Bob):  
+And-
+
+[01:57:25] Art Bell:  
+Maybe, maybe great minds or stoned minds think think alike.
 
 [01:57:31] Caller 28 (Beastly Bob):  
 Yeah. And I also believe that. I firmly believe that won't be world peace until until marijuana is legalized.
@@ -2395,10 +2426,10 @@ Yes, I have your answer for the quickening there.
 Oh, you do?
 
 [02:37:00] Caller 38:  
-Yes, I do. You're
+Yes, I do.
 
 [02:37:01] Art Bell:  
-The quickening answer man, huh?
+You're the quickening answer man, huh?
 
 [02:37:03] Caller 38:  
 That's me.
@@ -2746,16 +2777,16 @@ I want them to.
 You do?
 
 [02:45:42] Caller 42 (Steve):  
-Yeah, sure. That
+Yeah, sure. That way you can-
 
 [02:45:42] Art Bell:  
-Way, special little truck, so I can.
+Special little truck, so I can-
 
 [02:45:44] Caller 42 (Steve):  
-A little truck with a big dish on top.
+A little truck with a big dish on top, you know?
 
 [02:45:46] Art Bell:  
-Art Bell on the road.
+Art Bell on the road, huh?
 
 [02:45:48] Caller 42 (Steve):  
 Art Bell on the road, coast to coast.

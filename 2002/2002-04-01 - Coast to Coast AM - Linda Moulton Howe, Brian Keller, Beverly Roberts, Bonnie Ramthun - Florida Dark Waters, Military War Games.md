@@ -929,22 +929,22 @@ That is, unfortunately, probably more likely today, kind of 2002 scenario than n
 Yes, and that's a good thing, isn't it? You know, my job is a war gamer.
 
 [01:19:12] Art Bell:  
-I don't know if it's a good thing. I'm not sure. But yeah,
+I don't know if it's a good thing. I'm not sure.
 
 [01:19:15] Bonnie Ramthun:  
-Everybody's had a cold.
+But yeah, everybody's had a cold.
 
 [01:19:17] Art Bell:  
-There's lots of been
+There's lots of-
 
 [01:19:18] Bonnie Ramthun:  
-Involved in a nuclear war, but we've all had colds.
+Nobody's been involved in a nuclear war, but we've all had colds.
 
 [01:19:20] Art Bell:  
 That's right.
 
 [01:19:20] Bonnie Ramthun:  
-Think of that happening; it's so horrifying.
+And to think of that happening is so horrifying.
 
 [01:19:24] Art Bell:  
 I listen. I even get jittery when we start getting reports all across the nation of these strange rashes, these kind of stories. Now it's probably nothing, but you know, from coast to coast, in Nova Scotia, everywhere, I've got stories of these strange rashes suddenly developing. Well, people don't say it, and I'm not certainly saying it now, but I mean, who's to say that something like that is not? They have no idea what it is. It doesn't mean that somebody caught something and is precursor to something else. And we just live in very, very strange times. After 9/11, everybody, of course, is on edge and almost expecting something biological. In fact, our government was saying, you know, they were talking about smallpox so much. I was like waiting for the other shoe to fall. They were talking so much about smallpox that I thought it's coming. They know it's coming, and that's why they're talking about it.
@@ -1895,16 +1895,28 @@ So you would characterize them as arrogant boobs.
 Arrogant boobs.
 
 [02:15:15] Art Bell:  
-Now, now, did you only have a very small sampling of CIA interaction, or were you able to observe a disproportionate number of boobs?
+Now, now, did you only have a very small sampling of-
+
+[02:15:21] Bonnie Ramthun:  
+I have-
+
+[02:15:21] Art Bell:  
+CIA interaction, or were you able to observe a disproportionate number of boobs?
 
 [02:15:26] Bonnie Ramthun:  
-My statistical sampling of boobs was very
+My statistical sampling of boobs was very small.
 
 [02:15:30] Art Bell:  
-Small.
+Very small.
 
 [02:15:31] Bonnie Ramthun:  
-Very small. Hopefully, there was a large cadre of very brilliant, intelligent, good-looking guys and ladies out there, but I never met them.
+Hopefully, there was a large cadre of very
+
+[02:15:34] Art Bell:  
+Brilliant.
+
+[02:15:34] Bonnie Ramthun:  
+Smart, intelligent, good-looking guys and ladies out there, but I never met them.
 
 [02:15:38] Art Bell:  
 At least intelligent.
@@ -1937,7 +1949,7 @@ Yes, thank you.
 Uh-huh. Not so relieving for the financial centers like New York, the political capital, Washington, of course, these are still viable targets even in today's environment.
 
 [02:16:43] Bonnie Ramthun:  
-Yes, most definitely, and places like Los Angeles and San Francisco, who are essentially representative of the goodness of our country and the tolerance and what the these Islamofascists consider to be the decadence of our country,
+Yes, most definitely, and places like Los Angeles and San Francisco, who are essentially representative of the goodness of our country and the tolerance and what the these Islamofascists consider to be the decadence of our country, they're targets.
 
 [02:16:59] Art Bell:  
 Particularly egregious areas,
@@ -2063,13 +2075,13 @@ We've sworn off first strike as an offensive weapon. What we have not sworn off 
 It would be a first nuclear strike.
 
 [02:21:06] Bonnie Ramthun:  
-Then, right, it would be our response. Perhaps might be nuclear, but that would not be considered a first strike, or that gets into all the little politics of
+Then, right, it would be our response. Perhaps might be nuclear, but that would not be considered a first strike. Ooh, that gets into all the little politics of
 
 [02:21:15] Art Bell:  
-Words,
+In the-
 
 [02:21:15] Bonnie Ramthun:  
-Meanings of words
+Words, meanings of words.
 
 [02:21:17] Art Bell:  
 In the scenarios that you run in those cases.
@@ -2087,7 +2099,7 @@ With first strike?
 Yes, ma'am.
 
 [02:21:32] Bonnie Ramthun:  
-We never played first strike with the military. Only the practice sessions, and that it's very important because it's very well known that you know we do not have in our options first strike.
+We never played first strike with the military. Only the practice sessions, and that it's very important because it's very well known that you know we do not have in our options first strike nuclear.
 
 [02:21:43] Art Bell:  
 Yeah, but in other words, I would like to know if we're attacked biologically, and we do first strike with nuclear weapons, say at Iraq,

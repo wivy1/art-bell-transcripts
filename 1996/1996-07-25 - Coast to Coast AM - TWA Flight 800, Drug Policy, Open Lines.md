@@ -261,28 +261,46 @@ I know.
 Well, how about will Howard Stern go to heaven?
 
 [00:32:13] Caller 4:  
-No, I was actually. I have to tell you the truth, Art. I was listening to him today, and he was doing this little ramble on about Mother Teresa and Jesus and to tell you the truth, for the first time, I was actually offended listening to him. Really? Usually, I just sort of take it with a grain of salt, but I actually switched the station.
+No, I was actually. I have to tell you the truth, Art. I was listening to him today,
+
+[00:32:18] Art Bell:  
+Yeah.
+
+[00:32:18] Caller 4:  
+And he was doing this little ramble on about Mother Teresa and Jesus and to tell you the truth, for the first time, I was actually offended listening to him.
+
+[00:32:28] Art Bell:  
+Really?
+
+[00:32:28] Caller 4:  
+Usually, I just sort of take it with a grain of salt, but I actually switched the station.
 
 [00:32:31] Art Bell:  
 Well, actually, you know, if you listen to Howard long enough, he will eventually offend just about everybody.
 
 [00:32:36] Caller 4:  
-It's been three years, and he got me.
+It's been three years, and he got me. But Art,
 
-[00:32:38] Art Bell:  
-But
+[00:32:39] Art Bell:  
+Yes.
 
-[00:32:38] Caller 4:  
-Art, seriously, I haven't heard you in about a week or so. Did you finally catch Independence Day?
+[00:32:39] Caller 4:  
+Seriously, I haven't heard you in about a week or so. Did you finally catch Independence Day?
 
 [00:32:45] Art Bell:  
-No, no. I'm about to make a transatlantic hop, as you know. All right. And they show movies in order to occupy our nicotine-starved minds.
+No, no. I'm about to make a transatlantic hop, as you know.
+
+[00:32:50] Caller 4:  
+All right.
+
+[00:32:51] Art Bell:  
+And they show movies in order to occupy our nicotine-starved minds.
 
 [00:32:56] Caller 4:  
-Could they really get a movie like that on on a plane?
+Could they really get a movie like that on on a plane or a cruise?
 
 [00:32:59] Art Bell:  
-Or oh, absolutely, they run first-run movies on airplane. Oh, yeah.
+Oh, absolutely, they run first-run movies on airplane. Oh, yeah.
 
 [00:33:02] Caller 4:  
 Is that new?
@@ -294,18 +312,34 @@ Oh, absolutely.
 I mean, I thought they were like a couple months old.
 
 [00:33:05] Art Bell:  
-No, I would think Independence Day. Well, then, on the other hand, Independence Day would not be a movie that I would show to an airplane full of people in 747. Right now. Yeah, yeah. So maybe not. Here's my
+No, I would think Independence Day. Well, then, on the other hand, Independence Day would not be a movie that I would show to an airplane full of people in 747.
+
+[00:33:18] Caller 4:  
+Right now.
+
+[00:33:18] Art Bell:  
+Yeah, yep. So maybe not.
 
 [00:33:22] Caller 4:  
-Last thing, sir.
+Here's my last thing, sir. And-
 
 [00:33:23] Art Bell:  
 Yes.
 
+[00:33:23] Caller 4:  
+Maybe you can-
+
+[00:33:23] Art Bell:  
 Here it comes. Here it comes. Yes.
 
 [00:33:25] Caller 4:  
-This has nothing to do with Howard Stern. Really? Another movie thing.
+Well, this has nothing to do with Howard Stern.
+
+[00:33:27] Art Bell:  
+Really?
+
+[00:33:27] Caller 4:  
+Another movie thing.
 
 [00:33:28] Art Bell:  
 Okay.
@@ -412,19 +446,37 @@ Unfortunately, in politics, that's what happened: is the Republicans have taken 
 That is the cruelest, coldest thing I have ever heard my whole life. I mean, if this is really a bad bill, as you say, and this president, just to save his lousy political hide, is going to sign a bill to take take food and take food right out of the children's mouths. That's horrible.
 
 [00:37:57] Caller 5 (Charlie Liberal):  
-The whole thing is, is that Bill Clinton is doing the best that he can do with this extremist, right-wing, radical, cold-hearted Congress. Now wait a minute! Trying to save. Wait a
+The whole thing is, is that Bill Clinton is doing the best that he can do with this extremist, right-wing, radical, cold-hearted Congress.
+
+[00:38:06] Art Bell:  
+Now wait a minute!
+
+[00:38:06] Caller 5 (Charlie Liberal):  
+And he's trying to save kids-
 
 [00:38:07] Art Bell:  
-Minute! Wait a minute! Mr. Clinton could save his soul by vetoing this cold, awful, child-destroying bill.
+Wait a minute! Wait a minute! Mr. Clinton could save his soul by vetoing this cold, awful, child-destroying bill.
 
 [00:38:15] Caller 5 (Charlie Liberal):  
-Yeah, but then you would get that monster Bob Dole in there who would sign something even worse than that, and then and then you're talking about mass poverty, and we don't need that. We don't need that in this country. So it's about. It's about progression. That's what it's about. But it's a sad situation that this country has come down to that that the conservatives have taken over, who obviously don't care about the elderly. They don't care about kids. Fortunately, have Bill Clinton in there who does care about the elderly.
+Yeah, but then you would get that monster Bob Dole in there who would sign something even worse than that, and then and then you're talking about massive poverty, and we don't need that. We don't need that in this country.
+
+[00:38:27] Art Bell:  
+Oh, Charlie.
+
+[00:38:27] Caller 5 (Charlie Liberal):  
+So it's about- It's about progression. That's what it's about.
+
+[00:38:30] Art Bell:  
+Yeah, Charlie.
+
+[00:38:30] Caller 5 (Charlie Liberal):  
+And it's a sad- But it's a sad situation that this country has come down to that that the conservatives have taken over, who obviously don't care about the elderly. They don't care about kids. Fortunately, we have Bill Clinton in there who does care about the elderly, does care about the kids.
 
 [00:38:42] Art Bell:  
-Well, then why is he going to sign this bill? I mean, there are going to be children dropping dead on our sidewalks, Charlie. It's
+Well, then why is he going to sign this bill? I mean, there are going to be children dropping dead on our sidewalks, Charlie.
 
 [00:38:48] Caller 5 (Charlie Liberal):  
-Not that. It's just,
+It's not that. It's just that-
 
 [00:38:48] Art Bell:  
 And it will be the president's fault because he put his name to that bill.
@@ -823,19 +875,25 @@ Who'd buy it? Well, that's not my argument. I think that it would lessen crime t
 Not up the competition?
 
 [00:58:35] Art Bell:  
-You're
+You didn't let-
 
 [00:58:35] Caller 12:  
-The real criminal, sir.
+You're a real criminal.
 
 [00:58:36] Art Bell:  
-You didn't let me finish.
+Sir, you didn't let me finish.
 
 [00:58:37] Caller 12:  
 Get on out there and compete with the real criminal.
 
 [00:58:39] Art Bell:  
-Yeah, you didn't let me finish. Okay, I'm sorry. That what I really am worried about more than anything else. The crime argument aside, is that we would end up with a whole lot more addicts. Now, argue against that.
+Yeah, you didn't let me finish.
+
+[00:58:40] Caller 12:  
+Okay, I'm sorry.
+
+[00:58:41] Art Bell:  
+That what I really am worried about more than anything else. The crime argument aside, is that we would end up with a whole lot more addicts. Now, argue against that.
 
 [00:58:54] Caller 12:  
 Argue against that. Yeah, sure. The the yes argument against that is that legalization, regulation, and taxation end up with the weakening of substances, not the strengthening of substances. Smart people want a buzz; they don't want to get inebriated. Art and the proof, the historical proof is here.
@@ -1011,7 +1069,7 @@ And you can go and get the files you like. You can drag them over to the desktop
 Oh, it's quite a drag. All right, sir. I appreciate your call. Yeah, look, I know. I just haven't paid in. You know, I haven't spent enough time with 95 yet. So it is more my problem than that of Windows 95. But like the guy says in the funny thing I play occasionally about Windows 95, why did they have to make it so complicated? I mean, it is-it really is for me complicated. 311 was so simple, and that just may be because I was very familiar with 311. But I still, at this very moment, say I like it better. And I really don't want to get into a big argument about Windows 95 and 311. I just don't want to do it. I have not yet crossed the threshold of even liking not Windows 95, much less loving it. Yes, it's possible to love computer programs. It's not like man, woman kind of love, but it's a love. And and and and I I don't even like it yet. East of the Rockies, you're on the air. Hello.
 
 [01:10:27] Caller 15 (Doug):  
-Hi, this is Doug in Jackson, Tennessee.
+Art, this is Doug in Jackson, Tennessee.
 
 [01:10:29] Art Bell:  
 How you doing?
@@ -1023,19 +1081,25 @@ Pretty good, and you?
 All right.
 
 [01:10:32] Caller 15 (Doug):  
-I'm just calling about Harry Browne and his position on legalizing drugs.
+I was just calling about Harry Browne and his position on legalizing drugs.
 
 [01:10:36] Art Bell:  
-Yes, sir. You
+Yes, sir.
 
 [01:10:37] Caller 15 (Doug):  
-Know, I really believe his position is just to turn the power over to the states, and each individual state should be able to decide for themselves whether they want the drugs legalized or not. And of course, this would create a lot of examples around the country, and we could look to all the individual states and their positions and see which ones work and which ones don't.
+You know, I really believe his position is just to turn the power over to the states, and each individual state should be able to decide for themselves whether they want the drugs legalized or not. And of course, this would create a lot of examples around the country, and we could look to all the individual states and their positions
+
+[01:10:53] Art Bell:  
+Well-
+
+[01:10:53] Caller 15 (Doug):  
+And see which ones work and which ones don't.
 
 [01:10:55] Art Bell:  
 All right. What would you want done in Tennessee?
 
 [01:10:59] Caller 15 (Doug):  
-Whatever the people in Tennessee want it done.
+Whatever the people in Tennessee wanted done.
 
 [01:11:01] Art Bell:  
 No, I didn't ask that. I said, what would you want done in Tennessee?
@@ -1543,16 +1607,22 @@ Yes, probably with a different type of a position than I've got now.
 I see.
 
 [01:36:42] Caller 21 (Greg):  
-But no, I evidently taken it wrong because I thought it was, you know, you know, what things have changed that were different twenty years
+But no, I evidently taken it wrong because I thought it was, you know, well, you know, what things have changed that were different twenty years ago.
 
 [01:36:54] Art Bell:  
-Ago. Nobody gets my question right. Why is that? That's very discouraging. That nobody gets my question right. Nobody.
+Nobody, nobody gets my question right. Why is that? That's very discouraging. That nobody gets my question right. Nobody.
 
 [01:37:03] Caller 21 (Greg):  
 Well, you're the immortal, anyhow, Art.
 
 [01:37:05] Art Bell:  
-No, I'm not. I'm so mortal. I'll be lucky to get back alive from Europe.
+No, I'm not. I'm so-
+
+[01:37:06] Caller 21 (Greg):  
+But-
+
+[01:37:07] Art Bell:  
+I'm so mortal. I'll be lucky to get back alive from Europe.
 
 [01:37:11] Caller 21 (Greg):  
 And I wish you a very safe trip, also. In regards, I didn't catch the first part of it because I just got on to pick up your show about the time that this gentleman was on about legalizing drugs, I just got the very tail end of it.
@@ -2064,19 +2134,37 @@ Oh, that's wonderful.
 That's all we got that night. You see, you've got to understand, we've got approaching 280 radio stations.
 
 [01:56:28] Caller 29 (Josie):  
-I think it's great. I'm telling everybody about this because it's not advertised. Also, we go off the air at 4:30. Right. Although I managed to get it from a Cleveland station until five, but I would like to know the numbers on the dial that the Richmond, I mean the Washington station would be, so that I could maybe try that and see if I could pick it up.
+I think it's great.
+
+[01:56:30] Art Bell:  
+Thanks.
+
+[01:56:30] Caller 29 (Josie):  
+I'm telling everybody about this because it's not advertised. Also, we go off the air at 4:30.
+
+[01:56:36] Art Bell:  
+Right.
+
+[01:56:36] Caller 29 (Josie):  
+Although I managed to get it from a Cleveland station until five, but I would like to know the numbers on the dial that the Richmond, I mean the Washington station would be, so that I could maybe try that and see if I could pick it up.
 
 [01:56:49] Art Bell:  
-Well, I'm not allowed to give that away yet. Oh. Not the
+Well, I'm not allowed to give that away yet.
+
+[01:56:51] Caller 29 (Josie):  
+Oh.
+
+[01:56:52] Art Bell:  
+I can do-
 
 [01:56:53] Caller 29 (Josie):  
-Numbers on the dial.
+Not the numbers on the dial?
 
 [01:56:54] Art Bell:  
 No, I'm not allowed to give that away until Monday.
 
 [01:56:56] Caller 29 (Josie):  
-Oh, okay.
+Oh, okay. Well-
 
 [01:56:56] Art Bell:  
 But Monday, I can give that away.
@@ -2106,10 +2194,10 @@ I agree with that,
 But the two major candidates won't even talk about it.
 
 [01:58:45] Caller 29 (Josie):  
-Yes, but we haven't had a legislature and a president of the same party to get rid of this 40 years of liberalism, and until we do or have a veto-proof Congress, we're not going to make as much headway as we like on that balancing. Yeah, I don't
+Yes, but we haven't had a legislature and a president of the same party to get rid of this 40 years of liberalism, and until we do or have a veto-proof Congress, we're not going to make as much headway as we like on that balancing.
 
 [01:59:01] Art Bell:  
-Disagree with you.
+Yeah, I don't disagree with you.
 
 [01:59:02] Caller 29 (Josie):  
 So I would say generally that people really ought to be out there voting for wisdom, Dole, and maybe even Elizabeth Dole might be the vice president. Who knows? But certainly she's capable of it and qualified. And Bill Buckley, I was just reading.
@@ -2148,19 +2236,37 @@ We vote for Harry Browne, we're going to just essentially be voting for Bill Cli
 I and I think pretty much agree with you.
 
 [02:00:21] Caller 29 (Josie):  
-Vote we can get because the you know liberal media does what they do. But my idea on drugs is this: that we have centers in our cities and towns where the addicts can go and get their drugs of choice. But it must be consumed on the premises. The centers should be staffed by psychologically trained people who let me let me
+Vote we can get because the you know liberal media does what they do. But my idea on drugs is this: that we have centers in our cities and towns where the addicts can go and get their drugs of choice. But it must be consumed on the premises. The centers should be staffed by psychologically trained people who-
 
 [02:00:41] Art Bell:  
-Tell you. I'm going to tell you why that wouldn't work. Okay, most of the drug users in this country, the majority of them, are the casual folks. You know, the guy in the suit who's got a job during the week and does a bunch of weekend binging, and maybe some binging even during the week when he's at work. Right? Cocaine sniffing.
+Let me, let me tell you. I'm going to tell you why that wouldn't work.
+
+[02:00:42] Caller 29 (Josie):  
+Mm.
+
+[02:00:42] Art Bell:  
+Okay, most of the drug users in this country, the majority of them,
+
+[02:00:48] Caller 29 (Josie):  
+Mm-hmm.
+
+[02:00:48] Art Bell:  
+Are the casual folks. You know, the guy in the suit who's got a job during the week and does a bunch of weekend binging, and maybe some binging even during the week when he's at work. Right? Cocaine sniffing. Right?
 
 [02:01:01] Caller 29 (Josie):  
-I don't know if it isn't inner city that's most of it. no.
+I don't know if it isn't inner city that's most of it.
 
 [02:01:05] Art Bell:  
-A lot of it's casual cocaine party. There is some some of that. All right. Well, the people with good jobs aren't going to go for it, and but they're also not going to give up their habit. So you
+No, a lot of it's casual cocaine party type-
+
+[02:01:07] Caller 29 (Josie):  
+There is some, some of that. Mm-hmm.
+
+[02:01:08] Art Bell:  
+All right. Well, the people with good jobs aren't going to go for it, and but they're also not going to give up their habit. So-
 
 [02:01:17] Caller 29 (Josie):  
-Think they won't give it up? It will. Do you think?
+You think they won't give it up? It will- Do you think it'll still be cool to go-
 
 [02:01:19] Art Bell:  
 No, they wouldn't give it up, and they're not. They're not going to go down to the middle of the town and identify themselves as a drug user because there goes their career and more. So that is going to sustain a black market, and if the goal of legalization of drugs is to eliminate the black market, unless you go all the way with it, you're not going to do it.
@@ -3246,14 +3352,12 @@ Okay, well, you... Clear as a bell, cute. You need one of these good radios.
 You're absolutely right. You're abs. I'm a single parent. I work and live paycheck to paycheck, and you know that's just like not in my budget.
 
 [02:38:54] Art Bell:  
-Even let me tell you something. Even though I'm not right now, I lived all my life paycheck to paycheck, so I know all about that. Sometimes I never, I really didn't make it paycheck to paycheck. I mean, the next paycheck did not cover the debts from the last one. That
+Even let me tell you something. Even though I'm not right now, I lived all my life paycheck to paycheck, so I know all about that. Sometimes I never, I really didn't make it paycheck to paycheck. I mean, the next paycheck did not cover the debts from the last one.
 
 [02:39:09] Caller 41 (Kendra):  
-Happens,
+That happens, yeah.
 
 [02:39:10] Art Bell:  
-Yeah.
-
 Yeah.
 
 [02:39:11] Caller 41 (Kendra):  
@@ -4019,7 +4123,7 @@ No, he's coming on at 11 o'clock.
 Pacific time. Yeah, first hour of the program.
 
 [03:10:02] Caller 52:  
-I'll be visiting some family, and I'm going to listen to it then if they don't mind me staying up.
+Okay, I'm going to be visiting some family, and I'm going to listen to it then if they don't mind me staying up.
 
 [03:10:09] Art Bell:  
 Well, you mean they might tell you to go to bed?
