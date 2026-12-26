@@ -701,10 +701,16 @@ You bet.
 And in government about hangout, limited hangout, clam up, cover up. You know who's going to win? Yeah. You know we have called them over here the owls and the roosters, taken directly from you know The X-Files analogy.
 
 [00:50:49] Art Bell:  
-All right, straight out, Richard. If this is from some clandestine operation,
+All right, straight out, Richard. If this is from some clandestine operation of the U.S. government-
 
 [00:50:53] Richard C. Hoagland:  
-I think it's a leaking clandestine dissident group that basically says it's time. I would agree with that. And disclosure is not going to be a press conference; it's a process. And if you look around the world, I mean, Greer last week announced he's got an astronaut, who, by the way, I think I know who it is, who basically went to Colin and tried to get some ET artifacts that he had seen and handled and touched out of the clutches of the intelligence community to present them at a press conference. And the Secretary of Defense was stonewalled, according to Greer.
+I think it's a leaking clandestine dissident group that basically says it's time.
+
+[00:51:00] Colin Andrews:  
+I would agree with that.
+
+[00:51:01] Richard C. Hoagland:  
+And disclosure is not going to be a press conference; it's a process. And if you look around the world, I mean, Greer last week announced he's got an astronaut, who, by the way, I think I know who it is, who basically went to Colin and tried to get some ET artifacts that he had seen and handled and touched out of the clutches of the intelligence community to present them at a press conference. And the Secretary of Defense was stonewalled, according to Greer.
 
 [00:51:27] Art Bell:  
 Yes.
@@ -1929,7 +1935,13 @@ Okay,
 It's intelligent. It's human like. No question about that. One is it was done from the air, and the other is it was little green guys. Now I'll go from the air, but who would have the technology to do that? Not computer hackers. They're great at hacking computers. They could have certainly put the design together, but they couldn't have put it on the ground.
 
 [02:26:09] Caller 1:  
-Right. Okay. Now do you think that maybe that this incident that happened over there that you and Richard C. Hoagland are all, you know, very intrigued by. Yes, I'm not talking about the face.
+Right. Okay. Now do you think that maybe that this incident that happened over there that you and Richard C. Hoagland are all, you know, very intrigued by.
+
+[02:26:19] Art Bell:  
+Yes.
+
+[02:26:19] Caller 1:  
+I'm not talking about the face.
 
 [02:26:21] Art Bell:  
 Yes,
@@ -1938,13 +1950,19 @@ Yes,
 I'm talking about the other one.
 
 [02:26:23] Art Bell:  
-The Arecibo answer.
+The Arecibo answer, yeah.
 
 [02:26:24] Caller 1:  
-Yeah. Okay. Transmission answered.
+Right. Yeah, okay. Transmission answered.
 
 [02:26:26] Art Bell:  
+Right.
+
+[02:26:27] Caller 1:  
 Yeah.
+
+[02:26:27] Art Bell:  
+Right.
 
 [02:26:27] Caller 1:  
 Okay. How they gonna? You know, let's talk to the primitive natives of Earth, right? Okay. Why don't we just put that on hold, on the back burner, so to speak, and see what else happens now? I mean, you're looking in the wrong places. You shouldn't be looking where it's happened. You should maybe be looking where it hasn't happened.

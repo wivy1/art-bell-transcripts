@@ -1475,7 +1475,13 @@ No, no, wait, but this was okay. So this was the man who eventually did marry Be
 Right? Right. This. I should have told you this. The spirit wanted Betsy to marry this person and not the other person.
 
 [01:55:29] Art Bell:  
-Got it. Oh, oh! Now it comes together. In other words, the spirit had in mind who Betsy was going to marry.
+Oh, oh, oh! Now it comes together.
+
+[01:55:32] Neal Sibley:  
+Now it's starting to fit together.
+
+[01:55:33] Art Bell:  
+In other words, the spirit had in mind who Betsy was going to marry.
 
 [01:55:37] Neal Sibley:  
 Right, because it wanted this information to be revealed.

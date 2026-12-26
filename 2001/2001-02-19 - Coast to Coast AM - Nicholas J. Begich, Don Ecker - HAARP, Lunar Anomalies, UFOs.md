@@ -2241,28 +2241,58 @@ Even as large as the stones are that are being moved out in the Mojave Desert.
 Right.
 
 [03:22:35] Caller 11:  
-Okay. All right. All right. All right. Thank you very much.
+Okay.
+
+[03:22:36] Art Bell:  
+All right.
+
+[03:22:37] Caller 11:  
+All right. And also for Art-
 
 [03:22:37] Art Bell:  
-Oh, that's right. You had a question for me?
+All right. Thank you very much for the call. Oh, that's right. You had a question for me?
 
 [03:22:40] Caller 11:  
-Yes, I do. I've also heard of UFO abduction insurance, and I've heard it mentioned by Stanton Friedman. Yes. I was wondering if you'd ever heard of that, Art.
+Yes, I do.
+
+[03:22:41] Art Bell:  
+Yes.
+
+[03:22:42] Caller 11:  
+I've also heard of UFO abduction insurance, and I've heard it mentioned by Stanton Friedman, and
+
+[03:22:51] Art Bell:  
+Yes.
+
+[03:22:51] Caller 11:  
+I was wondering if you'd ever heard of that, Art.
 
 [03:22:52] Art Bell:  
 Oh yes, of course.
 
 [03:22:54] Caller 11:  
-Oh, you have? Yes. Is it?
+Oh, you have?
+
+[03:22:55] Art Bell:  
+Yes.
+
+[03:22:56] Caller 11:  
+Is it?
 
 [03:22:56] Art Bell:  
 Yes, I've collected twice.
 
 [03:22:57] Caller 11:  
-Oh, you have? Sure. Do you know where I would be able to find that?
+Oh, you have?
+
+[03:22:59] Art Bell:  
+Sure.
+
+[03:23:00] Caller 11:  
+Do you know where I would be able to find that?
 
 [03:23:01] Art Bell:  
-Millions of million dollars now, America. No, I'm kidding you. No, I've heard of it, but I don't think anybody has actually collected yet.
+Almost three quarters of a million dollars now, as a matter of fact. No, I'm kidding you. No, I've heard of it, but I don't think anybody has actually collected yet.
 
 [03:23:10] Caller 11:  
 Okay, I mean, is there something I could? Is there a document or something I could purchase that would I could give to my father? He's a big UFO.

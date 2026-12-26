@@ -687,7 +687,13 @@ Oh, how you doing, Art?
 Okay, you're gonna have to speak up good and loud for us.
 
 [01:30:19] Caller 2:  
-Suzuki in Indian Springs. How you doing? Okay. Ah, how you doing, Nick?
+Suzuki in Indian Springs. How you doing?
+
+[01:30:22] Art Bell:  
+Okay.
+
+[01:30:22] Caller 2:  
+Ah, how you doing, Nick?
 
 [01:30:23] Nicholas J. Begich:  
 Great.
@@ -1005,7 +1011,37 @@ Yeah. Hi. How you doing tonight?
 All right.
 
 [01:59:40] Caller 9:  
-I'd gotten a copy of the EPA's. I think it's the Environmental Impact Statement. Yes. Right. It's about 400 pages long. It looks like. Really? Yeah. I haven't had a chance to really pick through it yet. But I'd heard that in that Environmental Impact Statement that the power from it or whatever can heat the internal body temperature of a person or set off flares in the trunk of a car. Is that? Have you heard anything about that?
+I'd gotten a copy of the EPA's. I think it's the Environmental Impact Statement.
+
+[01:59:48] Art Bell:  
+Yes.
+
+[01:59:48] Nicholas J. Begich:  
+Right.
+
+[01:59:48] Caller 9:  
+I think it's about 400 pages long, it looks like.
+
+[01:59:51] Art Bell:  
+Really?
+
+[01:59:51] Nicholas J. Begich:  
+Right.
+
+[01:59:52] Caller 9:  
+Yeah, I haven't had a chance to really-
+
+[01:59:52] Nicholas J. Begich:  
+Most of it's testimony.
+
+[01:59:54] Caller 9:  
+Haven't had a chance to really pick through it yet. But I'd heard that in that Environmental Impact Statement that the power from it or whatever can heat the internal body temperature of a person or set off flares in the trunk of a car. Is that? Have you heard anything about that?
+
+[02:00:08] Nicholas J. Begich:  
+Right. That's-
+
+[02:00:08] Art Bell:  
+What?
 
 [02:00:08] Nicholas J. Begich:  
 That comes up in the course of it. The environmental impact statement, the actual summation of it is just a very short document. There's a very long document showing the testimony that was given in hearings in the very very early stages. Yeah, those are concerns that were raised. They're certainly within that document. I think we cite part of that at least within the book. I don't believe we cite the portion with the flares. I think we cited the heating of the body temperature because we draw a lot of material from military records dealing with using radio frequency energy for doing that, deliberately doing that.

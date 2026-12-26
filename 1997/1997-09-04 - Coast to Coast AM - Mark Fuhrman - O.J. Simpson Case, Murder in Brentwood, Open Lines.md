@@ -1619,7 +1619,25 @@ Are you referring to the use of the N word?
 Yes. And he said the reason he lied is is because the jury was black, and once he lied, he destroyed his credibility.
 
 [03:02:52] Art Bell:  
-Well, the only time that I know of that they were able to prove that he used the N word was in that okay, a piece of script or not, a piece of fiction. Now, I guess your statement can stand technically that he lied. Have you ever used the word? No. Well, yes, he did in a fictional script. So I asked him that. I said, "Look, if you could go back now and you could answer differently, would you?" And he said, "Yes."
+Well, the only time that I know of that they were able to prove that he used the N word was in that script. Okay,
+
+[03:03:02] Caller 10:  
+Well-
+
+[03:03:02] Art Bell:  
+A piece of-
+
+[03:03:03] Caller 10:  
+Script or not-
+
+[03:03:04] Art Bell:  
+A piece of fiction. Now, I guess your statement can stand technically that he lied. Have you ever used the word? No. Well, yes, he did in a fictional script. So-
+
+[03:03:19] Caller 10:  
+Well-
+
+[03:03:19] Art Bell:  
+I asked him that. I said, "Look, if you could go back now and you could answer differently, would you?" And he said, "Yes."
 
 [03:03:27] Caller 10:  
 Right. Yeah. Well, he would answer differently.
@@ -2228,13 +2246,31 @@ Okay. All right. I'm gay. So when someone says faggot, it depends on who you say
 Yeah.
 
 [03:48:51] Caller 16:  
-In other words, within the black community, if you say to a friend, you know, if they refer to their friend as a nigger, it's being on a familiar term, right? But if it's used in a negative,
+In other words, within the black community, if you say to a friend, you know, if they refer to their friend as a nigger, it's being on a familiar term, right? But if it's used in a negative connotation-
 
 [03:49:07] Art Bell:  
-Okay, you're Asian. Okay, you're gay, right? Yes. You said so. I hate the word. All right, you hate the word faggot.
+Okay, you're- Okay, you're gay, right?
+
+[03:49:09] Caller 16:  
+Yes.
+
+[03:49:10] Art Bell:  
+You said so.
+
+[03:49:10] Caller 16:  
+And I hate the word.
+
+[03:49:11] Art Bell:  
+All right.
+
+[03:49:11] Caller 16:  
+I hate the word fag-
+
+[03:49:12] Art Bell:  
+All right, you hate the word faggot.
 
 [03:49:14] Caller 16:  
-Yes.
+Yes, but-
 
 [03:49:14] Art Bell:  
 When you are with your friends, do you call each other faggots?

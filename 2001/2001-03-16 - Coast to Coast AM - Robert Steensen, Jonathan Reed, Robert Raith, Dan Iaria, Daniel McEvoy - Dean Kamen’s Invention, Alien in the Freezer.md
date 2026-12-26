@@ -620,7 +620,13 @@ Robert, Robert, how do you get invited to these things?
 I don't.
 
 [01:04:05] Art Bell:  
-You? Oh, I guess you. You're not going to say, are you? Yeah. I mean, somehow or another, you bluster your way past somehow, huh?
+You? Oh, I guess you. You're not going to say, are you?
+
+[01:04:09] Robert Steensen:  
+Yeah.
+
+[01:04:10] Art Bell:  
+I mean, somehow or another, you bluster your way past somehow, huh?
 
 [01:04:15] Robert Steensen:  
 Yes. If there's a will, there's a way. People wonder how the heck I get in places. Yes, I could get virtually in any situation.
@@ -1631,7 +1637,19 @@ Called these agencies and said, "What if I found something? What would I do abou
 Right. What? What are they?
 
 [02:20:27] Jonathan Reed:  
-For the most part, everybody just basically laughed him off and said, "Don't bother us," you know. And finally, when we had called the MUFON group in Seattle, we got some people. He said that were extremely supportive. Who basically said, "Well, there's certain things you need to do and certain things you need not to do. One, we'd like to see your evidence, and can we meet with you in a public place? Right. And we'd like to store it so that you know it's not going to get lost or stolen or whatever." And they made tremendous sense.
+For the most part, everybody just basically laughed him off and said, "Don't bother us," you know. And finally, when we had called the MUFON group in Seattle, we got some people. He said that were extremely supportive. Who basically said, "Well, there's certain things you need to do and certain things you need not to do. One, we'd like to see your evidence, and can we meet with you in a public place?"
+
+[02:20:55] Art Bell:  
+Right.
+
+[02:20:55] Jonathan Reed:  
+"And we'd like to store it so that you know it's not going to get lost or stolen or whatever." And they made tremendous
+
+[02:21:01] Art Bell:  
+Yep.
+
+[02:21:02] Jonathan Reed:  
+sense.
 
 [02:21:02] Art Bell:  
 They were right.

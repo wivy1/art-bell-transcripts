@@ -1484,7 +1484,13 @@ Which is it's often misunderstood. But thank you anyway.
 I think we get the spirit of it. Wildcard line, you're on the air. Hi.
 
 [02:01:32] Caller 15 (Tony):  
-How are you doing there, Art? Okay. Tony in Las Vegas.
+How are you doing there, Art?
+
+[02:01:33] Art Bell:  
+Okay.
+
+[02:01:34] Caller 15 (Tony):  
+Tony in Las Vegas.
 
 [02:01:35] Art Bell:  
 Yes, sir.
@@ -1502,10 +1508,10 @@ What that?
 You must not have been listening, Tony.
 
 [02:01:44] Caller 15 (Tony):  
-What that? She's
+What that?
 
 [02:01:45] Art Bell:  
-Not here now.
+She's not here now.
 
 [02:01:45] Caller 15 (Tony):  
 Oh,

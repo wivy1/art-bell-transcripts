@@ -976,7 +976,13 @@ Healthy young man deceased. And the interview that I did with the wife was the m
 Like what?
 
 [01:21:17] Roger Leir:  
-What were the symptoms that your husband had before he was taken to the hospital? She said, "I don't know." I said, "Did you visit your husband in the hospital?" "Yes, but they wouldn't let me see him." What kind of symptoms do you think he had when he was in the hospital? I don't know. And on and on and on and on. Were you given the medical record? No. Were you given the cause of death? No. Were you given a death certificate? No. You receive any subsistence from the Brazilian military? No. Do you receive any subsistence at all from the Brazilian government? No. Do you have children? Yes. Then how do you exist? I don't know. Now, just from that alone, and standing there, talking to this lady with an interpreter, I mean, it didn't take too much. You didn't have to be a Rhodes scholar to realize that this woman had been severely intimidated. She was going to tell nothing. In contrast, Marco's sister gave a pretty good report to a British television station, and she described the symptoms of Marco Eli Chereze in great detail.
+What were the symptoms that your husband had before he was taken to the hospital? She said, "I don't know." I said, "Did you visit your husband in the hospital?" "Yes, but they wouldn't let me see him." What kind of symptoms do you think he had when he was in the hospital? I don't know. And on and on and on and on. Were you given the medical records? No. Were you given the cause of death? No. Were you given a death certificate? No. Do you receive any subsistence from the Brazilian military? No. Do you receive any subsistence at all from the Brazilian government? No. Do you have children? Yes. Then how do you exist? I don't know. Now, just from that alone, and standing there, talking to this lady
+
+[01:22:07] Art Bell:  
+Yes.
+
+[01:22:08] Roger Leir:  
+with an interpreter, I mean, it didn't take too much. You didn't have to be a Rhodes scholar to realize that this woman had been severely intimidated. She was going to tell nothing. In contrast, Marco's sister gave a pretty good report to a British television station, and she described the symptoms of Marco Eli Chereze in great detail.
 
 [01:22:37] Art Bell:  
 And said what?

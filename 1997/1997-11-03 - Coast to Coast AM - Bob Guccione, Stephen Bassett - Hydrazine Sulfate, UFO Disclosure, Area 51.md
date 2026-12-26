@@ -1589,7 +1589,13 @@ Well, that's where you're going to run into that block wall that says you're jus
 No, no. You see, caller, you're missing the boat entirely. The block wall is a wall that sits there for researchers who come up with documentation of this or that, and then don't even have a clue as to how to get it into the political system to actually get movement toward opening all of this up. So, you're the caller's absolutely wrong. I'll just go on to another caller.
 
 [02:49:54] Stephen Bassett:  
-He's raised a point that I'll mention. That is that one of the problems is this, and this is true of all issues. If you have a very controversial issue in play, let's pick one. Pick abortion, right? Okay. And you perhaps would like you're a member of the staff of a Congress person and you maybe want to get some information on it, discuss it a little bit. You're going to have the head of the number one abortion rights group or abortion group come in to your office and sit there, and have that get around. This is a very intense and difficult way to enter dialogue. It's much easier to deal with a lobbyist who's representing that group and maybe some others.
+He's raised a point that I'll mention. That is that one of the problems is this, and this is true of all issues. If you have a very controversial issue in play, let's pick one. Pick abortion, right?
+
+[02:50:05] Art Bell:  
+Okay.
+
+[02:50:06] Stephen Bassett:  
+And you perhaps would like you're a member of the staff of a Congress person and you maybe want to get some information on it, discuss it a little bit. You're going to have the head of the number one abortion rights group or abortion group come in to your office and sit there, and have that get around. This is a very intense and difficult way to enter dialogue. It's much easier to deal with a lobbyist who's representing that group and maybe some others.
 
 [02:50:32] Art Bell:  
 Yeah.

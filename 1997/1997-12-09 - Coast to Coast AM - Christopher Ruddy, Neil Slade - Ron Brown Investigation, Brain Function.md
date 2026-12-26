@@ -608,25 +608,37 @@ Cooperative behaviors. Many times people say, well, you know, if you've got prec
 It's a really good question. Now, in my case, I couldn't repeat it. I, it's never happened again. Maybe it never will in my life. I don't know. But if I could apply that power, then yeah, why not? You know, call it up at will and pick the lotto winner. Sure.
 
 [00:55:08] Neil Slade:  
-If it turns out, I know someone who lives near Las Vegas, and oh, they work at a community service organization, a nonprofit organization that helps people in the community. Right. They're not a profitable organization, but they do need funds. And it turns out that this woman is psychic, and whenever the organization needs funds, she drives into Las Vegas and goes around to various casinos, and she wins the money that the organization needs to survive and help the community.
+If it turns out, I know someone who lives near Las Vegas, and oh, they work at a community service organization,
+
+[00:55:21] Art Bell:  
+Yes.
+
+[00:55:21] Neil Slade:  
+a nonprofit organization that helps people in the community. Right?
+
+[00:55:25] Art Bell:  
+Yes.
+
+[00:55:26] Neil Slade:  
+They're not a profitable organization, but they do need funds. And it turns out that this woman is psychic, and whenever the organization needs funds, she drives into Las Vegas and goes around to various casinos, and she wins the money that the organization needs to survive and help the community.
 
 [00:55:49] Art Bell:  
 You really know that to be true?
 
 [00:55:50] Neil Slade:  
-Yes, yes. And the casinos are very familiar with this woman.
+Yes, yes. And the
+
+[00:55:53] Art Bell:  
+Do you know what-
+
+[00:55:54] Neil Slade:  
+casinos are very familiar with this woman, and-
 
 [00:55:56] Art Bell:  
 Do you know what? Yeah. Do you know what games she plays?
 
 [00:55:58] Neil Slade:  
-No, I don't. This was.
-
-[00:56:00] Art Bell:  
-Yeah.
-
-[00:56:00] Neil Slade:  
-This was. This was reported to me many years ago.
+No, I don't. This was. Yeah. This was. This was reported to me many years ago.
 
 [00:56:06] Art Bell:  
 I am in Nevada, and it is true, Neil. I can tell you there is a list. There, there's a very specific list of people that, for various reasons are not allowed in casinos. Period. It's a blacklist.
@@ -1382,7 +1394,13 @@ But we didn't want the long extension cord.
 Right.
 
 [01:41:43] Neil Slade:  
-So over many years of trial and error, many different exercises were designed to allow the ordinary person to click their amygdala forward while they're waiting in line at the supermarket. Okay. How do you do? Okay. There's many ways to do it. Okay, and I'm going to start you out with a very simple way.
+So over many years of trial and error, many different exercises were designed to allow the ordinary person to click their amygdala forward while they're waiting in line at the supermarket.
+
+[01:41:58] Art Bell:  
+Okay. How do you do?
+
+[01:41:59] Neil Slade:  
+Okay. There's many ways to do it. Okay, and I'm going to start you out with a very simple way.
 
 [01:42:06] Art Bell:  
 Good.
@@ -1394,7 +1412,31 @@ Okay, and you know, if people are skeptical that they can that that this would h
 Hey, try it at home.
 
 [01:42:16] Neil Slade:  
-Try it at home. Okay. You know, and it might be something that your audience right now could try. All right. They can call you up and say, I did this. All right. Let's have it. Okay. You know where your amygdala is now, right? Right. We've located that.
+Try it at home.
+
+[01:42:17] Art Bell:  
+Okay.
+
+[01:42:17] Neil Slade:  
+You know, and it might be something that your audience right now could try.
+
+[01:42:20] Art Bell:  
+All right, I'm-
+
+[01:42:21] Neil Slade:  
+They can call you up and say, I did this-
+
+[01:42:23] Art Bell:  
+All right, fine. Let's have it.
+
+[01:42:25] Neil Slade:  
+Okay. You know where your amygdala is now, right?
+
+[01:42:28] Art Bell:  
+Right.
+
+[01:42:28] Neil Slade:  
+We've located that.
 
 [01:42:29] Art Bell:  
 Right.
@@ -2405,13 +2447,19 @@ Fine.
 Listen, I've been listening to you for the past oh couple months or so. I was privileged to find you. I put together what I think is going on, including discontinuity, UFOs, government cover-up, the big secret, genetic altering.
 
 [02:57:07] Art Bell:  
-You can fit all. You can fit all that into one. Really?
+You can fit all. You can fit all that into one-
 
 [02:57:08] Caller 16:  
-I figured out.
+I figured it out.
+
+[02:57:09] Art Bell:  
+Really?
+
+[02:57:09] Caller 16:  
+I figured it out. Seriously.
 
 [02:57:10] Art Bell:  
-Seriously? Okay. What is it?
+Okay. What is it?
 
 [02:57:12] Caller 16:  
 A DNA helix has been removed. We are being controlled by a very, very technologically advanced. I'm getting nervous.

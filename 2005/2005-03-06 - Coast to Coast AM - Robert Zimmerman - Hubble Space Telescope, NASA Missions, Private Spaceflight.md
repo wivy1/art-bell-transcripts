@@ -2162,7 +2162,13 @@ Yes.
 We have to remember,
 
 [02:44:18] Art Bell:  
-But not impossible for a robot.
+But not impossible
+
+[02:44:19] Robert Zimmerman:  
+Oh, no, no, no.
+
+[02:44:19] Art Bell:  
+for a robot.
 
 [02:44:20] Robert Zimmerman:  
 Nothing is impossible. Anyone who tells you it's impossible, they're wrong. It actually is doable. But is it doable at this moment in time? No. It's this. I would put priorities first. Other things first. I think though that Titan is one of the more mysterious places in the universe in our solar system, and it is a place that carries with it almost undoubtedly information we need to understand the process of develop how a life giving planet like the Earth develops. But we, you know, the photos that came back from Huygens and Cassini of Titan are incredibly tantalizing. They say they show things that are amazing, but to understand what they're showing at this point is really difficult. They don't know if the dark areas are water or frozen. I'm not water. I'm sorry, frozen lakes of carbons, or whether they're actually liquid. They don't know if it's mud. They're really unsure of a lot of things, but they know they've seen something that's incredibly mysterious. We need we will go back and rovers. I think it's that's hard because you don't know what the surface is going to be like at this stage. You need to send orbiters there, do a lot more reconnaissance first to have a better idea of what kind of and landers that just land to have some idea of what you're dealing with, and then you can deal with the.

@@ -1444,26 +1444,59 @@ Yeah, let me kick in one thing here. Bush just asked for $24 billion for us to c
 [02:05:35] Art Bell:  
 David, can you prove it on scale?
 
+[02:05:38] David Wilcock:  
+Sure.
+
 [02:05:38] Richard C. Hoagland:  
-Sure. Russians already demonstrated. Russians have done it. I mean, you got to go to David's website. I'm sure there's a link there. You can read the papers yourself in the mainstream Soviet literature. They did it. They've been doing a lot of things that the West doesn't know about.
+The Russians already demonstrated it.
+
+[02:05:39] David Wilcock:  
+The Russians have done it. I mean, you got to understand-
+
+[02:05:41] Richard C. Hoagland:  
+Go to David's website. I'm sure there's a link there. You can read the papers yourself in the mainstream Soviet literature. They did it. They've been doing a lot of things that the West doesn't know about.
 
 [02:05:52] Art Bell:  
-I know. Yes, I know that's true. And you're saying the Russians built pyramids over oil wells, old-
+I know.
 
-[02:06:00] Richard C. Hoagland:  
-Old, defunct oil wells, right?
+[02:05:53] David Wilcock:  
+Yeah, for those who are interested-
+
+[02:05:53] Art Bell:  
+I know that's true. And you're saying the Russians built pyramids over oil wells-
+
+[02:05:59] Richard C. Hoagland:  
+Over old, defunct oil wells.
+
+[02:06:00] Art Bell:  
+Uh-huh.
+
+[02:06:01] David Wilcock:  
+Right.
+
+[02:06:01] Richard C. Hoagland:  
+And increased their
 
 [02:06:01] Art Bell:  
-Increase their-
+And-
 
 [02:06:02] Richard C. Hoagland:  
-Production by 20 to 30%.
+production by 20 to 30%.
 
-[02:06:03] Art Bell:  
-30% through thinning the viscosity, right? Yeah. So that the production increased and they got that much more out. Yeah.
+[02:06:03] David Wilcock:  
+30%!
+
+[02:06:04] Art Bell:  
+Through thinning the viscosity, right?
+
+[02:06:08] David Wilcock:  
+Yeah.
+
+[02:06:08] Art Bell:  
+So that the production increased and they got that much more out.
 
 [02:06:11] Richard C. Hoagland:  
-One of the side effects is it changes molecular viscosities. There's umpteen experiments in labs all over the world. I mean, if we were to go and do the same thing for physics and chemistry that we're trying to do for planetary science in this three-part paper, we'd have the work for the next decade cut out for us. It's just, Art, that no one has assembled this data into a coherent, different paradigm picture of really what's going on. You guys stuck with some very old ideas, and my question, and this is going to sound almost treasonous, is: are we stuck with this through ignorance, or because somebody wants a lot of people to die?
+Yeah. One of the side effects is it changes molecular viscosities. There's umpteen experiments in labs all over the world. I mean, if we were to go and do the same thing for physics and chemistry that we're trying to do for planetary science in this three-part paper, we'd have the work for the next decade cut out for us. It's just, Art, that no one has assembled this data into a coherent, different paradigm picture of really what's going on. You guys stuck with some very old ideas, and my question, and this is going to sound almost treasonous, is: are we stuck with this through ignorance, or because somebody wants a lot of people to die?
 
 [02:06:53] David Wilcock:  
 Well, it's worth thinking about.
