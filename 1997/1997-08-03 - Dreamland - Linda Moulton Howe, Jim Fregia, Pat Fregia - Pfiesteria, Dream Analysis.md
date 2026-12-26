@@ -998,7 +998,7 @@ You did it for PBS.
 Well, originally it was done for PBS, but it never as many things that never that are done for PBS never made the air. It's a two-hour how to video.
 
 [01:51:26] Art Bell:  
-Oh, that's awesome. And the video is $17.95. The book is $12.95. Both of them can be retrieved with the appropriate amount of money and a call to a free eight hundred number, which is 1-800-247-6553. Now, is that a twenty-four-hour number?
+Oh, that's awesome. And the video is $17.95. The book is $12.95. Both of them can be retrieved with the appropriate amount of money and a call to a free eight hundred number, which is 1-800-247-6553. Now, is that a 24-hour number?
 
 [01:51:50] Pat Fregia:  
 Yes.

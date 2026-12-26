@@ -314,7 +314,7 @@ But you have to be careful that you have some kind of shut off mechanism so the 
 All right. Well, that brings me back then to what we discussed at first. Let us assume we get 240-year-olds. Let us also assume that present social trends don't change drastically. That each pope who comes along continues to suggest birth control is all wrong, and our numbers continue to multiply. What are we? Five or six billion? Somewhere around five and a half billion. Five and a half billion. All right, there you are. And then quickly, if we're not already out of control as a result of population, we would surely be then way out of control. And would it not be true that some computer, forced to deal with this problem, would certainly conclude there need to be fewer humans?
 
 [00:33:06] Michio Kaku:  
-Well, that's a definite possibility. I interviewed some of the UN officials in charge of population, because of course this book takes us into the next hundred years, and the thinking there is that the world population is going to level off at about double what it is now, about 11 billion.
+Well, that's a definite possibility. I interviewed some of the UN officials in charge of population, because of course this book takes us into the next 100 years, and the thinking there is that the world population is going to level off at about double what it is now, about 11 billion.
 
 [00:33:24] Art Bell:  
 That's not too comforting for some people.

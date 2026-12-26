@@ -2639,7 +2639,7 @@ Yeah.
 I've been having a recurring dream. I was trying to find somebody to give me the answer to. I was hoping to try to get on with Major Dames tomorrow, but here's what happens. It's been happening for about 10 years now.
 
 [03:04:17] Art Bell:  
-Ten years.
+10 years.
 
 [03:04:18] Caller 26 (Scott):  
 I'm waking up in a cold sweat. It's so bad. Now it starts off with me, and I'm old, and I'm sitting in front of a TV. I look out the window, and I see my son, and he's got a some kind of environment suit on. I'm looking at the TV again, and I'm talking. I'm looking at TV again. I'm hearing a man on the TV. He's talking about the year is 2036, and somehow,

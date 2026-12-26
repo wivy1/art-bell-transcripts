@@ -1061,7 +1061,7 @@ She also confirmed that the body was out of her sight. She said, within two hour
 Right.
 
 [01:40:41] Paul Davids:  
-I don't know if she was looking at her watch. I don't know if it would have been one hour forty-five minutes. In other words, you don't know. But the body did leave her sight. She wasn't there when it was cremated. There were hours and hours when the body was in the control of other people. Now, I'm I don't want to contradict Carol, and I want to tell you that she's you know she's given her point of view very well. I just want people to see the movie and see what's presented there and make up their own mind about this because it is a very complicated thing. Timothy's intentions were very, very complicated.
+I don't know if she was looking at her watch. I don't know if it would have been one hour 45 minutes. In other words, you don't know. But the body did leave her sight. She wasn't there when it was cremated. There were hours and hours when the body was in the control of other people. Now, I'm I don't want to contradict Carol, and I want to tell you that she's you know she's given her point of view very well. I just want people to see the movie and see what's presented there and make up their own mind about this because it is a very complicated thing. Timothy's intentions were very, very complicated.
 
 [01:41:18] Art Bell:  
 Well, look, we can say this: number one, that assisted suicide is not legal. Number two, had that been the case, there would have been big implications, insurance-wise and otherwise, that I'm sure Timothy became aware of.

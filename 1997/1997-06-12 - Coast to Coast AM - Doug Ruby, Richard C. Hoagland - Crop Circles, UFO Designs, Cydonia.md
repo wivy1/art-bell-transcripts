@@ -963,7 +963,7 @@ All right, let me repeat the number first. It's 1-800-624-0401.
 Okay, and another just a telephone number is 407-799-2583.
 
 [01:55:10] Art Bell:  
-583\. Now, are these twenty-four-hour numbers?
+583\. Now, are these 24-hour numbers?
 
 [01:55:13] Doug Ruby:  
 No, they're there during the day. If you want to fax it in, it's 799-1942. Fax is on 24 hours.

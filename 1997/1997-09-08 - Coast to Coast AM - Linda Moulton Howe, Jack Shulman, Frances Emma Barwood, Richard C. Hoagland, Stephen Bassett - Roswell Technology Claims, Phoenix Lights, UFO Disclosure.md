@@ -509,7 +509,7 @@ Of the actual reconstruction that he had done for the film.
 Looks just like this picture.
 
 [01:13:44] Richard C. Hoagland:  
-And he sent one to me. And about the same time, Frances sent me, or Pat sent me, I guess, at Frances' behest, a fax copy of the front page of the Arizona Republic for July '47. And I'm looking at the box, and I'm looking at the picture, and yes, Frances, I went ballistic because I realized that Frances Emma Barwood had done something that nobody else had done in fifty years-that is, find new data that not only confirms that Roswell probably happened, but also fits the pieces together in a whole larger set of puzzles. And as I said again, this is why they want you out. You are a major threat because you can think.
+And he sent one to me. And about the same time, Frances sent me, or Pat sent me, I guess, at Frances' behest, a fax copy of the front page of the Arizona Republic for July '47. And I'm looking at the box, and I'm looking at the picture, and yes, Frances, I went ballistic because I realized that Frances Emma Barwood had done something that nobody else had done in 50 years-that is, find new data that not only confirms that Roswell probably happened, but also fits the pieces together in a whole larger set of puzzles. And as I said again, this is why they want you out. You are a major threat because you can think.
 
 [01:14:29] Art Bell:  
 And once again, involves the city of Phoenix on top of everything else.

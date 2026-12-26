@@ -1501,7 +1501,7 @@ Well, I suppose we could contact you, and then it would get to him.
 That's true. Yes.
 
 [01:40:42] Caller 17 (Ed):  
-Yeah, and one thing that has nothing to do with the topic of the Philadelphia Experiment, but you were mentioning about the goat sucker. Yes. Yeah, a while back I this is thirty years ago, so I read a book something called the Mothmen.
+Yeah, and one thing that has nothing to do with the topic of the Philadelphia Experiment, but you were mentioning about the goat sucker. Yes. Yeah, a while back I this is 30 years ago, so I read a book something called the Mothmen.
 
 [01:40:58] Art Bell:  
 The Mothmen.

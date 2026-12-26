@@ -927,7 +927,7 @@ Exactly, and also about that six-year-old boy.
 Yes.
 
 [01:06:37] Caller 19:  
-What the heck do you do? I mean, it is a very sad thing that the thirty-day-old baby is probably going to die, and I'm really sorry for that.
+What the heck do you do? I mean, it is a very sad thing that the 30-day-old baby is probably going to die, and I'm really sorry for that.
 
 [01:06:48] Art Bell:  
 I know. I appreciate the call. The father and mother of the baby, who had three other children, get this, folks. According to the Associated Press, were out shopping, grocery shopping, at the time of the beating. They had not taken the young Ignacio along because he had a cough. They worried the chilly evening air would make it worse. So, the parents of this little baby weren't home. They left at home alone. Who the hell would leave a 30-day-old child at home alone? There's one good point now. So the parents of the infant were not even home at the time, and they don't say anybody was left there with the infant. So That's crazy. That's crazy. Never left my son alone for a second. Well, alone maybe in a room. That's what I speculated about earlier, but not alone in the house. Of course not. There could be a fire. Anything could happen. So that's an amazing bit of news, isn't it? West of the Rockies, you're on the air. Hello.

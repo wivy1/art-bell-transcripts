@@ -752,7 +752,7 @@ Four and one half billion years ago, the Earth was just coalescing out of the pr
 Right.
 
 [01:13:07] Lloyd Pye:  
-A very advanced creature, relatively speaking, a single cell bacteria, nonetheless, with but without a nucleus, so it's called a prokaryote, prokaryotic bacteria. Now they exist today, four billion years later, in fundamentally the same forms that they existed in when they first came.
+A very advanced creature, relatively speaking, a single cell bacteria, nonetheless, with but without a nucleus, so it's called a prokaryote, prokaryotic bacteria. Now they exist today, 4 billion years later, in fundamentally the same forms that they existed in when they first came.
 
 [01:13:28] Art Bell:  
 Basically unchanged.

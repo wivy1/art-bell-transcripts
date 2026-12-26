@@ -204,7 +204,7 @@ Yeah, thank you. At any rate, you were, you were in an ambulance.
 You were dead.
 
 [00:23:29] Dannion Brinkley:  
-Well, that's exactly. You know, when you realize that the impact-twenty-eight minutes, no pulse, no respiration, no heartbeat-that's dead. And what's this? Not only that, completely paralyzed for six days, partially paralyzed for seven months. It took me two years to learn to walk and feed myself, and I lost more than 60 pounds in the course of it. It wasn't just like some guy getting struck by lightning, and all of a sudden, you know, he's dead for a few minutes, and they bring him back.
+Well, that's exactly. You know, when you realize that the impact-28 minutes, no pulse, no respiration, no heartbeat-that's dead. And what's this? Not only that, completely paralyzed for six days, partially paralyzed for seven months. It took me two years to learn to walk and feed myself, and I lost more than 60 pounds in the course of it. It wasn't just like some guy getting struck by lightning, and all of a sudden, you know, he's dead for a few minutes, and they bring him back.
 
 [00:24:00] Art Bell:  
 Well, you didn't even get to that. How did they bring you back?

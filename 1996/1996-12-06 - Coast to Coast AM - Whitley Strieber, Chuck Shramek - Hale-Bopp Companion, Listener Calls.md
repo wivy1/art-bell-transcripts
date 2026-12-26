@@ -526,7 +526,7 @@ It's a tangible thing.
 Exactly, can't hide it. Anybody can see it. Can't be hidden. And if they end up hiding their head in the sand, then that's what they do. But they but they they're gonna have to. They're gonna be on the line, and they're not gonna be able to get off the line. The interesting thing about this whole contact experience is, it revolves around questions. It creates these impossible questions that you can't get away from, and it's interesting because questions are a form of stress. Evolution is a stress response, and even if we don't answer a lot of these incredible questions that the experience brings up, we do grow because we have to live with them. And the scientific community is about to have that experience, I think.
 
 [00:32:00] Caller 4 (Mark):  
-Okay, Whitley, you were discussing biblical references to comets. That's certainly touching thing. Yeah, just didn't claim that Hale-Bopp is on a three thousand to four thousand year elliptical retrograde orbit.
+Okay, Whitley, you were discussing biblical references to comets. That's certainly touching thing. Yeah, just didn't claim that Hale-Bopp is on a 3,000 to 4,000 year elliptical retrograde orbit.
 
 [00:32:11] Whitley Strieber:  
 Right, the same orbit that that the same timeline. that Zecharia Sitchin's 12th Planet is on. It's Nibiru.
@@ -559,7 +559,7 @@ It's also the time when the Minoan civilization was destroyed by a catastrophe.
 But anyway, and Mr. Sitchin discusses the Book of Job, which states the arrival of Nibiru from Sagittarius, which Hale-Bopp came from Sagittarius.
 
 [00:33:39] Art Bell:  
-All right. Well, we'll leave it there. But the caller is right. If you average it out, look at about thirty-five hundred years, the timeline is just right.
+All right. Well, we'll leave it there. But the caller is right. If you average it out, look at about 3,500 years, the timeline is just right.
 
 [00:33:47] Whitley Strieber:  
 It is just right. Yes, that's correct.

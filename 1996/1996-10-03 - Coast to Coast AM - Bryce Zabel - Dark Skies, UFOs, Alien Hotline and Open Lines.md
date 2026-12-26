@@ -1343,7 +1343,7 @@ And frankly, we all looked at that film about three weeks ago and said, "You kno
 All right.
 
 [01:31:19] Bryce Zabel:  
-And that is highly unusual. We- the crew had to kill themselves. We did a- we normally would have like a forty-day post. We did the post on that in 11 days.
+And that is highly unusual. We- the crew had to kill themselves. We did a- we normally would have like a 40-day post. We did the post on that in 11 days.
 
 [01:31:27] Art Bell:  
 Yikes!
@@ -4112,10 +4112,10 @@ Hello, this is Nisa, awake in Las Vegas.
 Well, how are you doing?
 
 [03:16:47] Caller 52 (Nisa):  
-I'm doing fine. I got a green light story for you, but it's a twenty-year-old one.
+I'm doing fine. I got a green light story for you, but it's a 20-year-old one.
 
 [03:16:52] Art Bell:  
-Twenty-year-old one?
+20-year-old one?
 
 [03:16:53] Caller 52 (Nisa):  
 Mm-hmm. When I've given you those stories about the Integratron, and I just faxed you, that area is called Landers.

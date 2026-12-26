@@ -2922,7 +2922,7 @@ Listen on the air, and that's because if you listen, for example, to WWV on shor
 
 We are at the low point of an 11-year cycle right now. The low point. The numbers are very low. The disturbance generally very high. Solar disturbance right now very high.
 
-So there you've got it. That's kind of a thumbnail sketch of the present condition. We're at the low point of an eleven-year cycle, right now.
+So there you've got it. That's kind of a thumbnail sketch of the present condition. We're at the low point of an 11-year cycle, right now.
 
 And you get some pretty weird conditions, even in the broadcast band, from day to day to day. It affects broadcast. Make no mistake about it. At a lesser degree than higher frequencies, but when really severe, can indeed affect broadcast.
 

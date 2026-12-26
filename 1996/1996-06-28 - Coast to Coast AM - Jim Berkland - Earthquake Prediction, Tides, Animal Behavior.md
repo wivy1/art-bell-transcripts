@@ -1292,7 +1292,7 @@ Well, people have been bugging me for a couple of years. I don't know why it too
 Well, perfect timing with this window, the transparent window that just opened at midnight.
 
 [01:28:37] Art Bell:  
-All right, we will. Yeah, that's about an hour and fifteen minutes ago, West Coast time. We'll tell everybody about that again because we had a lot of stations just join us top of this hour. We're in a big window. It's big strange time we're in right now. I will tell you about it in a moment. Phone calls waiting. Let's get to these first. First-time caller line. You're on the air with Jim Berkland. Hi.
+All right, we will. Yeah, that's about an hour and 15 minutes ago, West Coast time. We'll tell everybody about that again because we had a lot of stations just join us top of this hour. We're in a big window. It's big strange time we're in right now. I will tell you about it in a moment. Phone calls waiting. Let's get to these first. First-time caller line. You're on the air with Jim Berkland. Hi.
 
 [01:28:56] Caller 5:  
 Hi there, Art.

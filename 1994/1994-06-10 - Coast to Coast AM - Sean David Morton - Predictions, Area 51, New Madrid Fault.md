@@ -1983,9 +1983,9 @@ I have a question to ask you. Do you believe that according to the biblical scri
 In other words, will it happen as the Bible says?
 
 [02:38:35] Sean David Morton:  
-Well, you have to. I have to ask you to go back and take a look at the Book of Revelation because I want you to realize that the four squared city of Jerusalem, which descends from the sky, which then sets up the kingdom of Christ as it's stated in the Book of Revelation, quite specifically, doesn't happen until almost one thousand years after these events.
+Well, you have to. I have to ask you to go back and take a look at the Book of Revelation because I want you to realize that the four squared city of Jerusalem, which descends from the sky, which then sets up the kingdom of Christ as it's stated in the Book of Revelation, quite specifically, doesn't happen until almost 1,000 years after these events.
 
-There's a one thousand year period before the true millennium. You have you got to read the scriptures because it talks about we're entering a pre-millennial period now, in which there will be a 500-year period of what is called the Messianic Initiative. Then there'll be 500 years we'll be able to sort of live things on our own, where we won't have spiritual leaders. We'll know how to do it ourselves, and it's not until the pre-millennium at the end of the pre-millennial period, which is still another thousand years, that the four squared city of Jerusalem actually lands and we become part of the Galactic Federation.
+There's a 1,000 year period before the true millennium. You have you got to read the scriptures because it talks about we're entering a pre-millennial period now, in which there will be a 500-year period of what is called the Messianic Initiative. Then there'll be 500 years we'll be able to sort of live things on our own, where we won't have spiritual leaders. We'll know how to do it ourselves, and it's not until the pre-millennium at the end of the pre-millennial period, which is still another 1,000 years, that the four squared city of Jerusalem actually lands and we become part of the Galactic Federation.
 
 [02:39:30] Art Bell:  
 Galactic Federation.

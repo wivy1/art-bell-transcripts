@@ -775,7 +775,7 @@ That's correct. Now, the the discovery. In fact, do you know that the?
 So what I'm asking is, where is the science that would suggest that such an event is ahead in the short term?
 
 [00:56:14] Larry Wilson:  
-Well, the basis for the scientific conclusion is that ever in the order of the universe there are events of certain magnitude on a time scale that is repetitive. For example, every hundred million years, some cataclysmic event occurs that is civilization destroying.
+Well, the basis for the scientific conclusion is that ever in the order of the universe there are events of certain magnitude on a time scale that is repetitive. For example, every 100 million years, some cataclysmic event occurs that is civilization destroying.
 
 [00:56:44] Art Bell:  
 That's interesting because Giganotosaurus, the one they were talking about yesterday, was exactly they suggest 100 million years ago walking around on the planet.

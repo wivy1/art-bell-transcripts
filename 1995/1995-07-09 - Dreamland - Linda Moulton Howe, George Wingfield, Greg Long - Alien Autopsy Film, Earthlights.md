@@ -722,7 +722,7 @@ All right, good. Thank you. Greg Long is my guest. He'll be back in just a momen
 
 Next week on Dreamland, Doctor James Lewis, author of the new *Encyclopedia of Afterlife Beliefs and Phenomena*, that should be very interesting. Next week on Dreamland.
 
-Don't forget our bulletin board number, area code 702-727-1709. Twenty four hours a day.
+Don't forget our bulletin board number, area code 702-727-1709. 24 hours a day.
 
 [01:19:57] Unknown Speaker 3 (recording):  
 Talk is cheap, so get your money's worth. We're Talk 102.

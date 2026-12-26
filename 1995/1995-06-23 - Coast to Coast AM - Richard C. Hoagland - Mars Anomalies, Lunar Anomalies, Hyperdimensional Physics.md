@@ -3634,7 +3634,7 @@ Gee, just like the old movies, huh?
 [03:06:52] Richard C. Hoagland:  
 Exactly. And yet, just as they got the program going and it demonstrated a stunning technological achievement, they cut off the money. Nobody wants us to go to space, Art, because it would tip off the big secret. We're not supposed to know we had company.
 
-In fact, if the truth were known, I'm beginning to think that a lot of what we're looking at out there is our own stuff. If Hancock is right, if there were previous high-tech civilizations that ended, you know, in the last hundred thousand years on this planet through mysterious means, which you won't understand till you read the whole book, then it's obvious that we might be looking at fragments of our own stuff, a hidden history of the human race, as Thompson and Cremo have termed it.
+In fact, if the truth were known, I'm beginning to think that a lot of what we're looking at out there is our own stuff. If Hancock is right, if there were previous high-tech civilizations that ended, you know, in the last 100,000 years on this planet through mysterious means, which you won't understand till you read the whole book, then it's obvious that we might be looking at fragments of our own stuff, a hidden history of the human race, as Thompson and Cremo have termed it.
 
 [03:07:31] Art Bell:  
 So many believe that.

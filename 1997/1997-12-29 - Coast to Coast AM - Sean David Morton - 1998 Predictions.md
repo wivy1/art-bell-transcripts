@@ -71,10 +71,10 @@ Yes, fine, Pat. Welcome.
 Art, about two months ago, I was fishing off the back end of Catalina Island, and I happened to come across come up about a craft that was hovering just above the water. And a time lapse of about 10 hours took effect. Matter of fact, the sun came up without me even knowing it.
 
 [00:16:57] Art Bell:  
-You mean you lost ten hours of time?
+You mean you lost 10 hours of time?
 
 [00:17:00] Caller 2 (Pat):  
-Ten hours of time, minimum. And the reason why I know is because the area that I was in, I happened to have a Loran which checks the bottom of the ocean for its contour, and I had set the Loran at a certain time, that I had found the spot, I had clicked it in.
+10 hours of time, minimum. And the reason why I know is because the area that I was in, I happened to have a Loran which checks the bottom of the ocean for its contour, and I had set the Loran at a certain time, that I had found the spot, I had clicked it in.
 
 [00:17:19] Art Bell:  
 Right.

@@ -346,7 +346,7 @@ Right. Right. Yeah. Exactly.
 Yeah. What about it?
 
 [00:31:19] Caller 6 (Matt):  
-You brought up the fact that, well, I guess I've been saying for ten years or more that we ought to have this. You know, that the individuals have individual people have the right to broadcast. You know, because certainly we have freedom of the press and freedom of expression, and freedom of the press certainly is radio, isn't it?
+You brought up the fact that, well, I guess I've been saying for 10 years or more that we ought to have this. You know, that the individuals have individual people have the right to broadcast. You know, because certainly we have freedom of the press and freedom of expression, and freedom of the press certainly is radio, isn't it?
 
 [00:31:39] Art Bell:  
 Well, I take a middle position. All right. In other words, for the sake of proper information dissemination, I don't want to see I don't want to see complete anarchy either in the AM or FM bands. However-

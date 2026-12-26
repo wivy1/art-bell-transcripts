@@ -1658,7 +1658,7 @@ And it had some writing underneath of it. Some writing underneath of it, and the
 Did either one of them say to you as they showed you identification, "We are from"?
 
 [02:05:00] David Shealy (recording):  
-No, they said that they had questions they wanted to ask me. Well, that's not the end of it because about three days after that happened, they got all these helicopters flying around here at three o'clock in the morning over where the sightings were, and they hovered in one spot behind my campground for forty five minutes with their lights on the ground.
+No, they said that they had questions they wanted to ask me. Well, that's not the end of it because about three days after that happened, they got all these helicopters flying around here at three o'clock in the morning over where the sightings were, and they hovered in one spot behind my campground for 45 minutes with their lights on the ground.
 
 [02:05:21] Linda Moulton Howe (recording):  
 Would you please go back to the night of Friday, August first? Start with exactly what started, how it happened. Tell me everything that you saw and heard.

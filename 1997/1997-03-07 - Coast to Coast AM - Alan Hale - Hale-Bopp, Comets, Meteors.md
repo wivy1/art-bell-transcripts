@@ -1102,10 +1102,10 @@ And then some of the work I do-that's with the Southwest Institute and everythin
 I assume, on balance, though, it is an advantage.
 
 [01:22:29] Alan Hale:  
-Oh, certainly. I guess one of the neatest impressions for me is that we know from studying the comet's orbit that it will be back in about twenty-four hundred years.
+Oh, certainly. I guess one of the neatest impressions for me is that we know from studying the comet's orbit that it will be back in about 2,400 years.
 
 [01:22:39] Art Bell:  
-Twenty-four hundred years.
+2,400 years.
 
 [01:22:40] Alan Hale:  
 Which means if you want to see it, you better see it now. It's a long wait before you get a chance to see it again.
@@ -1120,13 +1120,13 @@ At least once.
 At least once.
 
 [01:22:49] Alan Hale:  
-Yeah, and that was about forty-two hundred years ago. The reason that's different from the twenty-four hundred figure I just gave you is I mentioned a little while earlier that it passed close to Jupiter last year on its way in, and that shortened its orbit over a period somewhat.
+Yeah, and that was about 4,200 years ago. The reason that's different from the twenty-four hundred figure I just gave you is I mentioned a little while earlier that it passed close to Jupiter last year on its way in, and that shortened its orbit over a period somewhat.
 
 [01:23:02] Art Bell:  
 Are we able to predict where it will cross next time?
 
 [01:23:08] Alan Hale:  
-It will come in on pretty much the same orbit that it came in this time. So they, somebody looking in twenty-four hundred years now, should be able to find it somewhere coming up from Sagittarius.
+It will come in on pretty much the same orbit that it came in this time. So they, somebody looking in 2,400 years now, should be able to find it somewhere coming up from Sagittarius.
 
 [01:23:18] Art Bell:  
 Oh, all right. Well, I could go on asking questions forever, but I'm not going to. I'm going to turn it to the audience. First-time caller line, you're on the air with Dr. Alan Hale. Where are you, please?

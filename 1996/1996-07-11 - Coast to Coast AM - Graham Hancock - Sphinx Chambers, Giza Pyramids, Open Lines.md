@@ -887,7 +887,7 @@ I had the great honor, Graham, before his death, of extensively interviewing Rob
 Yes.
 
 [01:44:08] Art Bell:  
-And there are many who would say that what his work is a is the modern equivalent of what was once lost and what you have talked of tonight. So I we're at the top bottom of the hour rather, and we've got thirty minutes to go with you. But I want you to answer that when you come back, if you would. Truly, a great man, Robert Monroe and the Monroe Institute. We've talked of lives that go on, people who come back again and again and again.
+And there are many who would say that what his work is a is the modern equivalent of what was once lost and what you have talked of tonight. So I we're at the top bottom of the hour rather, and we've got 30 minutes to go with you. But I want you to answer that when you come back, if you would. Truly, a great man, Robert Monroe and the Monroe Institute. We've talked of lives that go on, people who come back again and again and again.
 
 [01:46:12] Art Bell:  
 And my guest is Graham Hancock, about to leave the U.S. Probably the last time you're going to hear from Graham in this country for a while. We'll find out about that in a moment. Also, I've got the address and fax number for CBS's *60 Minutes*. Stand by.

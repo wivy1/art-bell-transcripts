@@ -870,7 +870,7 @@ I'm calling you from Honolulu, Hawaii. Listening to you on WOAI out of Texas.
 Wow. Wow. That's quite a shot.
 
 [01:00:02] Caller 16:  
-Well, I can't get you till 10 o'clock here, and that'll be in about another thirty-six minutes.
+Well, I can't get you till 10 o'clock here, and that'll be in about another 36 minutes.
 
 [01:00:06] Art Bell:  
 Right, and then on KHVH in Honolulu, that'll be easier on the ear.

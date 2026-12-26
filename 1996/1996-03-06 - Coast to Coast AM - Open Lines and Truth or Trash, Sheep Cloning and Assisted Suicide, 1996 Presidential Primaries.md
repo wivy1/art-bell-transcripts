@@ -845,7 +845,7 @@ No, I don't believe so. I didn't say soul.
 Oh, you don't believe so? So it would be the same in every way except the soul.
 
 [01:03:06] Caller 13:  
-Yeah, I mean, what makes you you is the experiences that have happened to you. I mean, they've cloned trees like the big thousand-year-old Sherwood tree.
+Yeah, I mean, what makes you you is the experiences that have happened to you. I mean, they've cloned trees like the big 1,000-year-old Sherwood tree.
 
 [01:03:14] Art Bell:  
 Yes.

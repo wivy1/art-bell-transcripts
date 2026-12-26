@@ -459,7 +459,7 @@ That the low magnitude earthquakes between 1982 and 1993. Some of them, like I t
 Yes, that's what I've been doing, and and I've been doing, John, talk radio a long time now, and it is to the point now where I'm reporting one or two earthquakes a day most times. So you say there's an 8,000%?
 
 [00:42:57] John Rhodes:  
-In some cases it is. The larger magnitude earthquakes have not increased in frequency. There's beginning to, but overall the lower magnitude earthquakes have over a ten-year period or twelve-year period. This shows that it's building up for massive energy release because it's got to snap somewhere along the line.
+In some cases it is. The larger magnitude earthquakes have not increased in frequency. There's beginning to, but overall the lower magnitude earthquakes have over a 10-year period or 12-year period. This shows that it's building up for massive energy release because it's got to snap somewhere along the line.
 
 When we look at the fact that FEMA, as an organization, $10 out of $11, according to some of the reports and newspapers that were reported, said that FEMA spent $11, excuse me, $11 out of $12 preparing the United States for Armageddon, I think that yes, there's a definite worry about nuclear weapons getting into third world countries' hands and terrorist hands. But there's also a very logical precaution that our government would have to take in order to ensure ensure its own survival, and that's one of the reasons that, like since the 1950s, they've been heavily heavily involved with building very very deep underground bunkers.
 

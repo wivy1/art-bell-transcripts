@@ -1201,7 +1201,7 @@ No, I think that you summed it up perfectly. I mean, that's exactly pretty much 
 Well, you're right. The world is a mess. Lots of weapons, despite the disarmament talk and all the rest of it. Mr. Templar could. That's what I was. Could magic, could sorcery, could witchcraft, could all of these things, if properly taken up by enough, save the world?
 
 [01:09:15] James S. Templar:  
-Yes, and that's pretty much our message. Our message is to do something. The regular sciences and everything we've used as at this point two thousand years of Christianity have brought us to the mess we're in right now. We need to look at alternatives and combine the best of everything into something to save this planet. We're more diseased than we have ever been. The food chain is dying. The planet is dying. So we better do something and do it now.
+Yes, and that's pretty much our message. Our message is to do something. The regular sciences and everything we've used as at this point 2,000 years of Christianity have brought us to the mess we're in right now. We need to look at alternatives and combine the best of everything into something to save this planet. We're more diseased than we have ever been. The food chain is dying. The planet is dying. So we better do something and do it now.
 
 [01:09:38] Art Bell:  
 Are you an ecologist?

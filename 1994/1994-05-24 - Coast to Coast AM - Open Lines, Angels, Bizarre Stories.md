@@ -1218,7 +1218,7 @@ And also firearms renewal program. That means registration of all firearms per y
 That figures. Yep.
 
 [01:20:28] Caller 15:  
-Also, I was going to tell you, Art, I really do disagree with you about what happened to Beckman. I mean, that's outrageous that he didn't get his day in court after eighteen years.
+Also, I was going to tell you, Art, I really do disagree with you about what happened to Beckman. I mean, that's outrageous that he didn't get his day in court after 18 years.
 
 [01:20:38] Art Bell:  
 Well, he may yet get his day in court.

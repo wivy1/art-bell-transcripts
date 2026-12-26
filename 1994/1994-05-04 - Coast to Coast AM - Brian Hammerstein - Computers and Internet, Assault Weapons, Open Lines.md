@@ -3540,7 +3540,7 @@ Now, let's go find somebody who can take Charlie on. Let's see. On our a wild ca
 Hello. I just wanted to say that you have to think of the consequences of any action that's taken, yes. And whenever a bill is introduced, it then it becomes the law of the land. It's awful hard to get it back off the books.
 
 [02:57:10] Art Bell:  
-Well, this one, according to Ms. Feinstein, has a sunset clause in it. After ten years, and she said, "We'll see how we're doing." Well, you know, sunset clauses and Santa Claus.
+Well, this one, according to Ms. Feinstein, has a sunset clause in it. After 10 years, and she said, "We'll see how we're doing." Well, you know, sunset clauses and Santa Claus.
 
 [02:57:24] Caller 49:  
 Well, it's like you said. As far as that particular gun goes, we're not that concerned about it. But what about the next step?

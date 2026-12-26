@@ -1056,7 +1056,7 @@ No. My family tree. Check this out. My family tree. It's a box they gave me. My 
 Yes,
 
 [01:00:49] Fred Bell:  
-Handmade in beautiful cherry wood. It's got secret compartments. The family tree-they started a hundred and some years ago-and I got hundred-year-old pieces of paper with a family tree started by my great-great-something or other, and then my grandparents took over and hand-you know-did another 50 years of it. So I could find out, you know, if you.
+Handmade in beautiful cherry wood. It's got secret compartments. The family tree-they started a hundred and some years ago-and I got 100-year-old pieces of paper with a family tree started by my great-great-something or other, and then my grandparents took over and hand-you know-did another 50 years of it. So I could find out, you know, if you.
 
 [01:01:07] Art Bell:  
 All right. Well, yeah, I know something about my family tree, Doctor. Hold on, we'll be back to you at the bottom of the hour. If you have any questions for Doctor Fred Bell, I don't think any relation. Then come now from the high desert. This is radio that is strange. I'm Art Bell.

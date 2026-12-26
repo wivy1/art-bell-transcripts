@@ -658,7 +658,7 @@ All right, is there a cost associated with it?
 We're asking the essentially our cost to get this out is $10 for the Terra Papers, and that's put into additional research. And we actually take people out into the field for them to see the glyphs, for them to see the circles, and we ask them simply to witness and then allow them to make a judgment call.
 
 [01:31:50] Art Bell:  
-All right, and that that number is area code 602-996-6324. Now, should they call during the day business hours or twenty four hours?
+All right, and that that number is area code 602-996-6324. Now, should they call during the day business hours or 24 hours?
 
 [01:32:04] Robert Morning Sky:  
 The phone does function during normal business hours. Should they call after hours, and if there's one of the researchers in the office, they will answer. If not, there is a message machine. They can leave their name and number. We will get in touch with them, or if they leave their address, we will send them the information.

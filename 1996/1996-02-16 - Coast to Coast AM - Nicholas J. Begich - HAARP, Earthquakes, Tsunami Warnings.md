@@ -483,7 +483,7 @@ Okay, there's two ways. You can get it by mail. The book is with with freight wi
 Give the number if you would one more time slowly. People, you know, race for pencils and stuff, and
 
 [01:47:10] Nicholas J. Begich:  
-Sure, the the ordering number and that number also has the mailing address on it when you call in, and that's a twenty-four-hour number. It's area code 907-249-9111.
+Sure, the the ordering number and that number also has the mailing address on it when you call in, and that's a 24-hour number. It's area code 907-249-9111.
 
 [01:47:26] Art Bell:  
 Okay, I remember the last time we were on. Somehow, there were so many thousands of people calling that number, as there are going to be right now, that we people got even though we gave the number correctly, they got the number transposed in some horrid little way, that put phone calls massively into the 911 emergency system up there in Anchorage.

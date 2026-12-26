@@ -1809,7 +1809,7 @@ Well, I have. I do in my show every night forty to fifty songs, and those are my
 Spirit. What what what inspired that? Why why call it Spirit? I mean,
 
 [01:28:01] Willie Nelson:  
-It's the evolution of the spirit. This album it was written over a seventeen-year period, and it starts out with the way I felt seventeen years ago and the way I feel now. It's a concept album that I've really waited a long time to write because I really didn't have it all together, you know. And I wrote maybe six or seven songs in the Spirit album last year.
+It's the evolution of the spirit. This album it was written over a 17-year period, and it starts out with the way I felt 17 years ago and the way I feel now. It's a concept album that I've really waited a long time to write because I really didn't have it all together, you know. And I wrote maybe six or seven songs in the Spirit album last year.
 
 [01:28:28] Art Bell:  
 All right. West of the Rockies, you're on the air with Willie Nelson. Good morning.
