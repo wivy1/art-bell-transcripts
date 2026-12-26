@@ -1842,7 +1842,7 @@ Yes, sir.
 As a good part of the country is right now, and I was wondering if it could be from the warming of the Earth from the inside. I know so much oil has been taken out, and oil is a heat barrier. Is that possible that we're being warmed from the inside out?
 
 [01:53:48] Richard C. Hoagland:  
-Not really. The main thing that's going on is on the surface in terms of weather, and what drives the weather cycle on the Earth is the evaporation and then condensation of the predominant component of the Earth's surface, which is water. I mean, they don't call this the water planet for nothing. And three quarters of the surface is covered by oceans. And that water, when it gets into the atmosphere, you know, when it's evaporated, has to condense somewhere eventually. And what the what? See, I'm calling this whole thing now hyperdimensional weather because it's so capricious and funny. Weird things are happening, like Danes predicted years ago, the jet stream would come down to the deck.
+Not really. The main thing that's going on is on the surface in terms of weather, and what drives the weather cycle on the Earth is the evaporation and then condensation of the predominant component of the Earth's surface, which is water. I mean, they don't call this the water planet for nothing. And three-quarters of the surface is covered by oceans. And that water, when it gets into the atmosphere, you know, when it's evaporated, has to condense somewhere eventually. And what the what? See, I'm calling this whole thing now hyperdimensional weather because it's so capricious and funny. Weird things are happening, like Danes predicted years ago, the jet stream would come down to the deck.
 
 [01:54:31] Art Bell:  
 Yep.

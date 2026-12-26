@@ -1306,7 +1306,7 @@ Oh, oh, it's worthy to argue the point.
 No, no, no, no. Forget arguing. Although it's fun, I was thinking, isn't it worthy to pursue the knowledge of when it actually does begin?
 
 [01:14:22] David Brin:  
-But we honestly don't know. There is a huge ambiguity during gestation, during the development of the fetus. For instance, two thirds of embryos that are created by fertilization inside a human woman self abort. I mean, you know, if this was such a terrible thing, why would that be allowed to happen? It's because there's an editing process that goes on during the first three months. In any event, there's a choice that the mother makes. Well, this one's this one's not working out. I don't want this.
+But we honestly don't know. There is a huge ambiguity during gestation, during the development of the fetus. For instance, two-thirds of embryos that are created by fertilization inside a human woman self abort. I mean, you know, if this was such a terrible thing, why would that be allowed to happen? It's because there's an editing process that goes on during the first three months. In any event, there's a choice that the mother makes. Well, this one's this one's not working out. I don't want this.
 
 [01:14:57] Art Bell:  
 Kind of a quality, natural quality control process.

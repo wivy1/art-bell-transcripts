@@ -719,7 +719,7 @@ Well, they are in fact used up by the developed one third of the world.
 That's correct.
 
 [01:06:06] Benjamin Creme:  
-The third of the world of which we are a part uses up and wastes three quarters of the world's food and 83% of all other resources.
+The third of the world of which we are a part uses up and wastes three-quarters of the world's food and 83% of all other resources.
 
 [01:06:15] Art Bell:  
 Oh well,
@@ -728,7 +728,7 @@ Oh well,
 For example, because we have a wasteful society.
 
 [01:06:18] Art Bell:  
-Let's take oil for example, Benjamin. If we continue to use oil that we pull from the ground at current rates, in 40 to 45 years or less, all of the oil is going to be gone. Now, if one third of the world or less is using all of this oil, and the other two thirds of the world is quickly trying to become what we are, again, I ask, how do we share these resources?
+Let's take oil for example, Benjamin. If we continue to use oil that we pull from the ground at current rates, in 40 to 45 years or less, all of the oil is going to be gone. Now, if one third of the world or less is using all of this oil, and the other two-thirds of the world is quickly trying to become what we are, again, I ask, how do we share these resources?
 
 [01:06:50] Benjamin Creme:  
 Well, we don't bother about the oil because we shall have a new technology.

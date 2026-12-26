@@ -851,7 +851,7 @@ And I then, you know, just out of curiosity, I called him up and I says, "Hi, ho
 Well, I described how the video hit me when you first saw his videos. How did they hit you?
 
 [00:46:36] Neil Slade:  
-Well, first of all, what you're seeing on the website is the RealVideo version, which is I don't know one tenth of the frame rate.
+Well, first of all, what you're seeing on the website is the RealVideo version, which is I don't know one-tenth of the frame rate.
 
 [00:46:46] Art Bell:  
 Oh, I know.

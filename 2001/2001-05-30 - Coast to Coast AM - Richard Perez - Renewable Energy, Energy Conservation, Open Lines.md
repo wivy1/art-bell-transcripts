@@ -2573,7 +2573,7 @@ Yes.
 Well, this is what I found, anyhow.
 
 [02:44:43] Art Bell:  
-I mean, obviously, listen, obviously, keeping your coils clean or doing anything that allows whatever it is you have to run a little more efficiently is going to save you some money. But what I just told you is so significant. I mean, it's two thirds of the total cost of running that fridge, which really means if it's five years old, you really got to go buy a new one. How about that?
+I mean, obviously, listen, obviously, keeping your coils clean or doing anything that allows whatever it is you have to run a little more efficiently is going to save you some money. But what I just told you is so significant. I mean, it's two-thirds of the total cost of running that fridge, which really means if it's five years old, you really got to go buy a new one. How about that?
 
 [02:45:09] Caller 20:  
 Yeah, yeah.
@@ -2852,7 +2852,7 @@ That's a lot of money.
 Yeah, it is.
 
 [02:59:51] Art Bell:  
-Anyway, thanks for punctuating the point. You can save if your fridge is five years old. You can save, oh, two thirds of your electric bill every month, every day, every minute, on your fridge, just by buying a new one. That's how much difference there is. Amazing, huh? West of the Rockies, you're on the air.
+Anyway, thanks for punctuating the point. You can save if your fridge is five years old. You can save, oh, two-thirds of your electric bill every month, every day, every minute, on your fridge, just by buying a new one. That's how much difference there is. Amazing, huh? West of the Rockies, you're on the air.
 
 [03:00:21] Caller 28:  
 Hello, is this Art Bell?

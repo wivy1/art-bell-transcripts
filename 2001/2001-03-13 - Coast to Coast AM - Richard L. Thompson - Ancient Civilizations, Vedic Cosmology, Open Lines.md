@@ -2302,7 +2302,7 @@ And I did some pretty stupid stuff. I was young. One of the stupid things I did 
 Wow.
 
 [02:43:22] Art Bell:  
-But about three quarters of the way through that experience, I moved into a completely different world. I began to hallucinate, and I was just using like frozen cans of orange juice up against my carotid artery to stay awake. And they, I had a doctor in attendance. He stopped me from drinking coffee because of my heartbeat.
+But about three-quarters of the way through that experience, I moved into a completely different world. I began to hallucinate, and I was just using like frozen cans of orange juice up against my carotid artery to stay awake. And they, I had a doctor in attendance. He stopped me from drinking coffee because of my heartbeat.
 
 [02:43:46] Caller 17 (James):  
 Wow.

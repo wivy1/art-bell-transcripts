@@ -1373,7 +1373,7 @@ Yes. I have gone through this process before and I will provide the evidence und
 All right!
 
 [01:56:48] Jonathan Reed:  
-I have had three quarters of the evidence taken from me, lost! And what I have left, is very little in comparison to what I had. That is one of the reasons I'm talking with you.
+I have had three-quarters of the evidence taken from me, lost! And what I have left, is very little in comparison to what I had. That is one of the reasons I'm talking with you.
 
 [01:57:17] Art Bell:  
 I understand, to get this on the record. Well, what we have won't go away, that's for darn sure! Whitley?

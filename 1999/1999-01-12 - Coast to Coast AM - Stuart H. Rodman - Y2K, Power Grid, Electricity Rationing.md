@@ -2144,7 +2144,7 @@ Right.
 Do you disagree that these particular systems are problematic?
 
 [02:00:12] Caller 10:  
-They are. You know, we have somewhere between thirty and fifty billion PLCs in the world. One tenth of those are date related. Of that number, somewhere between 3% and 5% of those we know will fail. But you also have to understand that power companies communicate via the transmission lines from site to site, station to station.
+They are. You know, we have somewhere between thirty and fifty billion PLCs in the world. One-tenth of those are date related. Of that number, somewhere between 3% and 5% of those we know will fail. But you also have to understand that power companies communicate via the transmission lines from site to site, station to station.
 
 [02:00:34] Art Bell:  
 So you're telling me that when the power, if the power were to go down, as in a massive area failure, the companies could no longer communicate.

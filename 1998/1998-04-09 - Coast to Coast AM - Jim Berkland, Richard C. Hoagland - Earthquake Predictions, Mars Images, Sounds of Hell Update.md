@@ -107,10 +107,10 @@ Have you seen any of the strips from the earlier photographs on this mission?
 Well, that's my other proof. In other words, they're real strips. So what happened here?
 
 [00:12:33] Jim Berkland:  
-Exactly. And as you and Hoagland and your webmaster pointed out, there were what seventy one or two shades of gray instead of 258, we're only seeing one third of the resolution.
+Exactly. And as you and Hoagland and your webmaster pointed out, there were what seventy one or two shades of gray instead of 258, we're only seeing one-third of the resolution.
 
 [00:12:47] Art Bell:  
-That also is correct. Two thirds of the information is flat out missing.
+That also is correct. Two-thirds of the information is flat out missing.
 
 [00:12:52] Jim Berkland:  
 And the first strips, when they finally had something you could see, they had stretched the features so that circular craters were quite elongated into long ellipses.

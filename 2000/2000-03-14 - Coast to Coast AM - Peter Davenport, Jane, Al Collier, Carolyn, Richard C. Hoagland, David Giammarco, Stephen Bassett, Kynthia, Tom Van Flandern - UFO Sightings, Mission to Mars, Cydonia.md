@@ -1421,7 +1421,7 @@ Yes, I saw it on opening night for last Friday. Haha! See that? Reaction? I like
 Sure. Your criticisms of the movie, if any?
 
 [01:54:12] Tom Van Flandern:  
-Well, the first three quarters of it were a bit melodramatic and not really that memorable. I thought it was the ending of the last quarter that made it very worthwhile.
+Well, the first three-quarters of it were a bit melodramatic and not really that memorable. I thought it was the ending of the last quarter that made it very worthwhile.
 
 [01:54:31] Art Bell:  
 I agree.

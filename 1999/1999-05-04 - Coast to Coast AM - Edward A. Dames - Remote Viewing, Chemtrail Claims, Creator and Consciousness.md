@@ -1658,7 +1658,7 @@ That's not correct.
 That's not correct?
 
 [02:32:24] Edward A. Dames:  
-It's not. There's a population trajectory that's beginning- becoming negative in at least two thirds of the continent of Africa now because of HIV alone.
+It's not. There's a population trajectory that's beginning- becoming negative in at least two-thirds of the continent of Africa now because of HIV alone.
 
 [02:32:38] Art Bell:  
 That's true.

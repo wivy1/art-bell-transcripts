@@ -1913,7 +1913,7 @@ I have spent 15 years studying the data in hand. I know Cydonia as well as I kno
 That's fair. That's fair. And that eight hundred number is 1-888-338-8581, and that's where all the materials are. And I think it is fair that you comment that without the basics, you have no ground in which grounding to make any sort of decision at all about what you're seeing. It's true. Wildcard line, you're on the air with Richard C. Hoagland. Hello.
 
 [02:57:31] Caller 14 (Francisco):  
-Hi, Art. Richard, this is Francisco in Reno in one inch of snow here. Yeah, it's rain. Richard, I truly have listened to you for a number of years, and I truly believe in what you're doing, what you're trying address to us all, I just wanted to pose a question, or if you will, food for thought. My belief is God created all that we have here. Now, if God created the beings, I.e., angels, and one third of them rebelled, and they, the angels that rebelled, created the artifacts so that Satan today could deceive us. Would you look into that, or could you buy into that?
+Hi, Art. Richard, this is Francisco in Reno in one inch of snow here. Yeah, it's rain. Richard, I truly have listened to you for a number of years, and I truly believe in what you're doing, what you're trying address to us all, I just wanted to pose a question, or if you will, food for thought. My belief is God created all that we have here. Now, if God created the beings, I.e., angels, and one-third of them rebelled, and they, the angels that rebelled, created the artifacts so that Satan today could deceive us. Would you look into that, or could you buy into that?
 
 [02:58:14] Art Bell:  
 Oh, I'm so glad you called. Richard, there you have one of the people that I was talking about earlier.

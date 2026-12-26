@@ -425,7 +425,7 @@ Wind and rain. They've had 300 million trees down in France alone.
 Yeah, this is what I was just going to say. There have been three massive storms with high winds that have swept across England and Europe in December, and two of those storms, exactly as you said, knocked down 300 million trees in France alone, and 10,000 were uprooted at the Palace of Versailles, including 200-year-old cedars.
 
 [00:45:32] Art Bell:  
-So people have an idea of scale. That's one third of all the trees in France.
+So people have an idea of scale. That's one-third of all the trees in France.
 
 [00:45:38] Linda Moulton Howe:  
 Yes. In this one blow by blow, two storms back to back. No one disputes the polar wind shift data, but as always, there is argument about whether it's a result of a natural perturbation in the Earth's climate cycles, or directly linked to human-produced greenhouse gases that have been pouring into the atmosphere from industry since the 1970s. But scientists reported that if winters continue to be more warm than normal, quote, it would be enough to convince most scientists that the changes are human-induced, that they are not going to go away, and that they may be an indicator of even bigger changes to come. Unquote. And here are some recent global warming facts. 1998 was the warmest year on record globally, 1999 was the second warmest year on record for both the United States and England. The Earth warmed one degree Fahrenheit between 1900 and 2000. The Earth is projected to get two to six degrees Fahrenheit warmer by 2100. Ocean levels rose four to ten inches between 1900 and 2000. Ocean levels will rise at least eighteen to possibly thirty-six inches higher by 2100.

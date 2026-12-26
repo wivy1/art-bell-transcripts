@@ -678,7 +678,7 @@ Or I guess commit suicide would be closer.
 Yep. The possibility. Also, one of the versions of the Terminator that we've just been looking at comes from the University of Texas.
 
 [01:03:51] Art Bell:  
-Hold that thought. Hold that thought. We're at the bottom of the hour. Pat Mooney is my guest. Terminator seed technology is our subject. One quarter of the world's population depends on saved seeds. Plus, if it goes wrong, it might spread and virtually kill everything. Gee, what are we going to do next?
+Hold that thought. Hold that thought. We're at the bottom of the hour. Pat Mooney is my guest. Terminator seed technology is our subject. One-quarter of the world's population depends on saved seeds. Plus, if it goes wrong, it might spread and virtually kill everything. Gee, what are we going to do next?
 
 [01:06:42] Art Bell:  
 Thanks to a lot of you out there, Keith Rowland, my webmaster, now possesses the world's largest collection of evil eyes. Some with Masonic connotations, some with Egyptian connotations, and all of them unmistakably evil. We're trying now to decide how best to display all of these evil eyes. Either they'll be on one page, or there'll be one page on which they rotate, giving you a new evil eye each time you reload. I'm gonna have so much fun this year.

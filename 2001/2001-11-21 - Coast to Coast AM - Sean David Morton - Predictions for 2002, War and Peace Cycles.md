@@ -737,7 +737,7 @@ All right. Now, how about you? Since I'm doing a sort of informal survey, talkin
 Yeah, I've seen quite a few too. Yeah. Like a lot of people are saying, you know, don't see any noise to it, and sometimes take off a string at strange angles.
 
 [00:40:37] Art Bell:  
-Strange angles, and mostly no noise. I had a triangular one come over me, very close to where I live, just 150 feet above me. It was gigantic, sir. Moon went away, stars went away, and it didn't even make a whisper. You could hear crickets three quarters of a mile away as it floated over me.
+Strange angles, and mostly no noise. I had a triangular one come over me, very close to where I live, just 150 feet above me. It was gigantic, sir. Moon went away, stars went away, and it didn't even make a whisper. You could hear crickets three-quarters of a mile away as it floated over me.
 
 [00:40:59] Caller 10:  
 Mm-hmm. Yeah, that's strange. Yes, I say it's a strange place out here, but I like the desert much better than living in the damp seacoast where I used to live.

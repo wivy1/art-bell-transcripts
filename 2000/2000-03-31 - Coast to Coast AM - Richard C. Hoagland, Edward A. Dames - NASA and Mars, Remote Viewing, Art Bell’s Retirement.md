@@ -1321,7 +1321,7 @@ Two others.
 And then after afterwards, later they came out and said that he was involved in some mind control stuff at Berkeley, I believe. That's wondered if maybe that was why.
 
 [02:28:36] Ed Dames:  
-No, no. You can't influence a remote viewer using mind control, and you can't. There's nothing that you can do to interfere with some exceptions to a remote viewer when a remote viewing. So, the Unabomber was responsible for about two thirds of those bomb attacks. There were two other individuals responsible for the others that were grouped in with the Unabomber's Kaczynski's so-called attacks, and I think I've talked about those other two individuals before.
+No, no. You can't influence a remote viewer using mind control, and you can't. There's nothing that you can do to interfere with some exceptions to a remote viewer when a remote viewing. So, the Unabomber was responsible for about two-thirds of those bomb attacks. There were two other individuals responsible for the others that were grouped in with the Unabomber's Kaczynski's so-called attacks, and I think I've talked about those other two individuals before.
 
 [02:29:15] Art Bell:  
 Okay, all right. Thank you. First-time caller line. You're on the air with Major Ed Dames. Good morning.

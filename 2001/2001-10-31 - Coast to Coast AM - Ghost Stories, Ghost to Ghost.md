@@ -2563,7 +2563,7 @@ Yeah, well, it was a lot of fun. One night, buddy of mine and I were cruising ar
 Oh sure.
 
 [02:09:07] Caller 28 (Austin):  
-The sunken eyes, the hollow cheeks, the white pale complexion, and these hollowed, these huge black pits for eyes, are staring right into my headlights with what I can only describe as unflinching menace. Well, it took me about three quarters of a second to turn that Renault Dauphine around in its tracks,
+The sunken eyes, the hollow cheeks, the white pale complexion, and these hollowed, these huge black pits for eyes, are staring right into my headlights with what I can only describe as unflinching menace. Well, it took me about three-quarters of a second to turn that Renault Dauphine around in its tracks,
 
 [02:09:30] Art Bell:  
 Yes.

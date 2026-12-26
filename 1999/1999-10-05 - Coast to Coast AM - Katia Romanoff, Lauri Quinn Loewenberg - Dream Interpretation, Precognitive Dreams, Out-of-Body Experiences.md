@@ -2312,7 +2312,7 @@ That's incredible.
 Well, about by the end of the week, your show was really interesting.
 
 [02:47:23] Art Bell:  
-It was. It was about two thirds of the way through this, I began to hallucinate.
+It was. It was about two-thirds of the way through this, I began to hallucinate.
 
 [02:47:30] Katia Romanoff:  
 Yeah.

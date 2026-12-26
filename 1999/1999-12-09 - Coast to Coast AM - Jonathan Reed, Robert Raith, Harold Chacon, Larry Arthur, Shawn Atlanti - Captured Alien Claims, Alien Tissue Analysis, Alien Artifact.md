@@ -571,7 +571,7 @@ Okay, from the samples, first when we try to do the first one after unfreezing t
 Yes.
 
 [01:02:42] Harold Chacon:  
-The first when I saw the samples, they were really, really small. They were actually like to give you on a close relationship would be one fifth of a small pencil eraser. They were really, really small.
+The first when I saw the samples, they were really, really small. They were actually like to give you on a close relationship would be one-fifth of a small pencil eraser. They were really, really small.
 
 [01:02:58] Art Bell:  
 Small, yes.

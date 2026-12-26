@@ -1297,7 +1297,7 @@ Right.
 And I'm calling in regard to the UFO and the water scenario, where you think that they go down into water.
 
 [01:13:47] Art Bell:  
-Well, doesn't it make sense? I mean, if two thirds of the mass of the Earth is water, and they're coming and going, then occasionally they'd be coming and going from the water, I would think.
+Well, doesn't it make sense? I mean, if two-thirds of the mass of the Earth is water, and they're coming and going, then occasionally they'd be coming and going from the water, I would think.
 
 [01:13:55] Caller 18 (Vicky):  
 Absolutely. Would that is that just the ocean because of the depth, or would it be a lake too?

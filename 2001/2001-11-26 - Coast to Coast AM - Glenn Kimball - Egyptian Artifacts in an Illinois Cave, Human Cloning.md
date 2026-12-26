@@ -1220,7 +1220,7 @@ Yeah, how far geographically around the town were these artifacts sold?
 Yes.
 
 [01:22:45] Art Bell:  
-That's two thirds of America.
+That's two-thirds of America.
 
 [01:22:47] Glenn Kimball:  
 That's correct. There's some in California. There's some in New York. One of the most precious artifacts that we will be looking for to have returned is in Chicago. We have a trace out on that. We have trace out on banking and all kinds of things out where we're finding hits. So we're not going to try and try a case here on the air tonight.

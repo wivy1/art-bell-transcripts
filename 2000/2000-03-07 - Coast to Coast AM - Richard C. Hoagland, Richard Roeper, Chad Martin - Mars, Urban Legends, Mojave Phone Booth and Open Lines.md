@@ -1148,7 +1148,7 @@ And there it is. Unfortunately, or perhaps fortunately, given the circumstances,
 Well, let's hear it.
 
 [01:21:14] Richard Roeper:  
-People will remember in the original movie Three Men and a Baby that Ted Danson's character was an actor. Now, in the original shooting script for the movie, there was a running joke about him doing dog food commercials, and that that those scenes were mostly cut from the film. But he was you know kind of a wacky actor who was doing these dog food commercials, and this cardboard cutout about two thirds of the size of a real human being of Ted Danson was on the set.
+People will remember in the original movie Three Men and a Baby that Ted Danson's character was an actor. Now, in the original shooting script for the movie, there was a running joke about him doing dog food commercials, and that that those scenes were mostly cut from the film. But he was you know kind of a wacky actor who was doing these dog food commercials, and this cardboard cutout about two-thirds of the size of a real human being of Ted Danson was on the set.
 
 [01:21:43] Art Bell:  
 Yes.

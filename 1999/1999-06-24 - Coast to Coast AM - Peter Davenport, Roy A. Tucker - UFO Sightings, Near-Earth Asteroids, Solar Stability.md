@@ -2259,7 +2259,7 @@ Well, let's see. You may recall back in '79, I think it was August, Skylab. Our 
 Yeah.
 
 [02:29:21] Roy A. Tucker:  
-And this was, I think, it was actually lead, a big heavy hunk of lead, and there was a lot of concern that that was going to come down, you know, maybe hit something. Fortunately, the chances of something like that hitting in a populated area is fairly small. You can sort of figure, you know, what fraction of the Earth's surface is occupied by populated areas, and it's just, you know, just a few percent or so. More than likely, an uncontrolled reentry is going to occur in the ocean. That the ocean covers three quarters of the Earth, just about.
+And this was, I think, it was actually lead, a big heavy hunk of lead, and there was a lot of concern that that was going to come down, you know, maybe hit something. Fortunately, the chances of something like that hitting in a populated area is fairly small. You can sort of figure, you know, what fraction of the Earth's surface is occupied by populated areas, and it's just, you know, just a few percent or so. More than likely, an uncontrolled reentry is going to occur in the ocean. That the ocean covers three-quarters of the Earth, just about.
 
 [02:29:54] Art Bell:  
 So the yonder with that. All right, here's a tough one for you, or maybe it's easy, Roy. It's my understanding right now that we spend about $3 million a year studying near-Earth asteroids. In other words, aside from the amateurs out there who might spot something, we don't spend- hell, three million is not much money.

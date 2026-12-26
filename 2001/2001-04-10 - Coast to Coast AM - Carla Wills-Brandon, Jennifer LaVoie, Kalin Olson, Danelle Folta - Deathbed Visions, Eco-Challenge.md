@@ -1940,7 +1940,7 @@ I'll tell you what, young lady. Hold on, we're at a break. All right.
 Sure.
 
 [02:26:00] Art Bell:  
-We'll be right back, and I'm going to hold you over. I've never seen anything like that. And I'm sitting here debating about whether I would want to. Yes, I think I would actually. You know what? Maybe you don't have to see for miles and miles and miles and miles. Really? You're gonna. All you have to be able to do is see across about two tenths of one centimeter to another dimension. How about that?
+We'll be right back, and I'm going to hold you over. I've never seen anything like that. And I'm sitting here debating about whether I would want to. Yes, I think I would actually. You know what? Maybe you don't have to see for miles and miles and miles and miles. Really? You're gonna. All you have to be able to do is see across about two-tenths of one centimeter to another dimension. How about that?
 
 [02:27:41] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

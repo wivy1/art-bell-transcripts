@@ -92,7 +92,7 @@ Pictures in the middle are straight through the windshield, but the other, the f
 Oh, excellent! I had not noticed that, Keith. You're absolutely right.
 
 [00:05:29] Keith:  
-The distance I traveled between the first and the seventh picture was approximately three quarters of a mile, so that kind of gives you an idea. Now this camera isn't that great; it's just a little cheap one that I carry in the cab with me, and I don't have to worry about damaging it.
+The distance I traveled between the first and the seventh picture was approximately three-quarters of a mile, so that kind of gives you an idea. Now this camera isn't that great; it's just a little cheap one that I carry in the cab with me, and I don't have to worry about damaging it.
 
 [00:05:45] Art Bell:  
 What is it?
