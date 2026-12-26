@@ -32,13 +32,10 @@ I had heard that. Thank you, Andy. Yes, KEX, and of course, sporting events occa
 It's really something. No matter how badly I feel, music always helps. Good morning, everybody. I'm Art Bell, and we're going to be talking to the Jamison twins. They are twins, and they are psychic, and they are going to be doing some prophecy for you, things they have seen. And we're going to talk to them a little bit, of course, about being what it's like to be twins, and that connected. I think they may be the world's only psychic twins. Anyway, actually, that's inaccurate. In other words, all twins, to some degree, I think, will ask them are psychic, but they're sort of commercially so. I guess that'd be the right way to put it.
 
 [00:26:14] Art Bell:  
-Now we may have William Thomas on tomorrow night. He's got some hot news, and I talked to him earlier today. And I said, William, be sure to include your phone number when you email me the latest info you've got. And he forgot to include his phone number, so I don't know that we're going to have him on. We'll see. William, send your phone number. He sent me about nine pages of other startling information. William Thomas, of course, is the investigator who has been looking into the chemtrails, so-called, and he's got an awful lot of information. Very shocking information. And so, if we get his phone number tomorrow night, you may be shocked by William Thomas. We'll see. West of the Rockies, you're on the air.
-
-[00:26:59] Unknown Speaker 1:  
-Hi.
+Now we may have William Thomas on tomorrow night. He's got some hot news, and I talked to him earlier today. And I said, William, be sure to include your phone number when you email me the latest info you've got. And he forgot to include his phone number, so I don't know that we're going to have him on. We'll see. William, send your phone number. He sent me about nine pages of other startling information. William Thomas, of course, is the investigator who has been looking into the chemtrails, so-called, and he's got an awful lot of information. Very shocking information. And so, if we get his phone number tomorrow night, you may be shocked by William Thomas. We'll see. West of the Rockies, you're on the air. Hi.
 
 [00:26:59] Caller 2 (Cat):  
-Hi. Hi. I have a question or a comment about something that Art Bell made about a news report.
+Hi. I have a question or a comment about something that Art Bell made about a news report.
 
 [00:27:05] Art Bell:  
 All right.
@@ -74,19 +71,22 @@ Okay. Well, it's off now.
 Good.
 
 [00:27:28] Caller 2 (Cat):  
-Anyways, this is Cat from Hawaii. I called you a couple weeks ago. I don't know if you remember. But I wanted to call about the Honolulu incident.
+Anyways, this is Cat from Hawaii. I called you a couple weeks ago. I don't know if you remember.
 
-[00:27:35] Unknown Speaker 2:  
+[00:27:31] Art Bell:  
+Right.
+
+[00:27:33] Caller 2 (Cat):  
+But I wanted to call about the Honolulu incident.
+
+[00:27:35] Art Bell:  
 Yes.
 
 [00:27:35] Caller 2 (Cat):  
 I was in the building right across the street from there when it happened.
 
-[00:27:39] Unknown Speaker 2:  
-Oh
-
 [00:27:39] Art Bell:  
-Boy.
+Oh boy.
 
 [00:27:39] Caller 2 (Cat):  
 And my fiance, actually his boss's son, is an executive at Xerox, Xerox, and was supposed to be in that building today, and wasn't. But apparently, what the story was that I heard from everybody, because we used those people for our Xerox machines. I work in a law office.
@@ -106,14 +106,23 @@ Just crazy.
 [00:28:05] Art Bell:  
 Look, I've been fired from jobs.
 
+[00:28:07] Caller 2 (Cat):  
+Uh-huh.
+
 [00:28:07] Art Bell:  
-Huh. I don't know anybody who hasn't. Yeah. So, what would make somebody who's about to lose their job, or even finds out they're going to get fired, walk in with a gun and start killing innocent people?
+I don't know anybody who hasn't.
+
+[00:28:09] Caller 2 (Cat):  
+Yeah.
+
+[00:28:10] Art Bell:  
+So, what would make somebody who's about to lose their job, or even finds out they're going to get fired, walk in with a gun and start killing innocent people?
 
 [00:28:20] Caller 2 (Cat):  
-I have
+I have no-
 
 [00:28:21] Art Bell:  
-No. No, I'm sorry, that doesn't make sense.
+No, I'm sorry, that doesn't make sense.
 
 [00:28:22] Caller 2 (Cat):  
 No, it doesn't make any sense at all.
@@ -139,20 +148,23 @@ I know. Well, on the paper because I'm originally from Southern California, so i
 [00:29:32] Art Bell:  
 No, no, these things, with regard to their frequency, are common to modern life.
 
-[00:29:41] Unknown Speaker 3:  
-Huh.
+[00:29:41] Caller 2 (Cat):  
+Uh-huh.
 
 [00:29:41] Art Bell:  
-When I was young, they-if they occurred, they occurred hardly ever. I mean, it simply was something you never heard about, and there was plenty of media back then to report it hadn't occurred.
+When I was young, they-if they occurred, they occurred hardly ever. I mean, it simply was something you never heard about, and there was plenty of media back then to report it had it occurred.
 
 [00:29:52] Caller 2 (Cat):  
-Right.
-
-[00:29:53] Unknown Speaker 4:  
-Right.
+Right. Right.
 
 [00:29:53] Art Bell:  
-So I don't buy into the argument that it's just more reporting. It's not. Yeah. I appreciate your call, hon. It's a-it's a-it's a social, a basic profound social change that has occurred to us, and yes, it is part of the quickening. What I call the quickening. More and more mindless violence. We've actually begun to control some other aspects of crime are actually down, but this kind of crime, this mindless violence by adults and now of course children, is something new and distinctive to modern life. So you can ask yourself, what is there in modern life that would cause this? Why would somebody who was going to get canned kill a bunch of fellow employees? Saying they were going to get canned is is no reason, no reason at all. Does not explain it. Period. First time caller line, you're on the air. Hi.
+So I don't buy into the argument that it's just more reporting. It's not.
+
+[00:29:56] Caller 2 (Cat):  
+Yeah.
+
+[00:29:57] Art Bell:  
+I appreciate your call, hon. It's a-it's a-it's a social, a basic profound social change that has occurred to us, and yes, it is part of the quickening. What I call the quickening. More and more mindless violence. We've actually begun to control some other aspects of crime are actually down, but this kind of crime, this mindless violence by adults and now of course children, is something new and distinctive to modern life. So you can ask yourself, what is there in modern life that would cause this? Why would somebody who was going to get canned kill a bunch of fellow employees? Saying they were going to get canned is is no reason, no reason at all. Does not explain it. Period. First time caller line, you're on the air. Hi.
 
 [00:30:59] Caller 3 (Bobby):  
 Hi, this is Bobby from Colorado.
@@ -161,10 +173,16 @@ Hi, this is Bobby from Colorado.
 Hi, Bobby. Turn your radio off, please.
 
 [00:31:05] Caller 3 (Bobby):  
-Sure. Hold
+Sure. Hold on.
 
 [00:31:06] Art Bell:  
-On. Yep. Everybody, have your radio close by. Okay. Yes.
+Yep. Everybody, have your radio close by.
+
+[00:31:08] Caller 3 (Bobby):  
+Okay.
+
+[00:31:08] Art Bell:  
+Yes.
 
 [00:31:10] Caller 3 (Bobby):  
 On let's see, October nineteenth, Tuesday night, three weeks ago.
@@ -344,10 +362,7 @@ Be just about right.
 I was doing security, so I was right on stage. I hear you. All right. Anyhow, when you get a chance, pop that photo up there. I, you know, the contrail. I'd be interested since you're kind of talking to William Thomas.
 
 [00:37:45] Art Bell:  
-All right, you got it. Thank you. I hope I'm talking to William Thomas. He was supposed to include his phone number, so I re emailed him and said, "Hey, I remember you were supposed to send me your phone number." And he didn't do that. So if he does, we may have William Thomas on tomorrow night. I know he's got a lot of very shocking new information, which is embargoed until we do that show. West of the Rockies, you're on the air.
-
-[00:38:12] Caller 6:  
-Hi.
+All right, you got it. Thank you. I hope I'm talking to William Thomas. He was supposed to include his phone number, so I re emailed him and said, "Hey, I remember you were supposed to send me your phone number." And he didn't do that. So if he does, we may have William Thomas on tomorrow night. I know he's got a lot of very shocking new information, which is embargoed until we do that show. West of the Rockies, you're on the air. Hi.
 
 [00:38:14] Caller 6:  
 Hi. I was wondering if you could tell me what this noise on the radio is.
@@ -397,7 +412,7 @@ Shortwave.
 [00:39:07] Art Bell:  
 Oh, that's on shortwave. Okay, 6.3, huh? Well, let me hear it again.
 
-[00:39:14] Unknown Speaker 5:  
+[00:39:14] Caller 6:  
 Okay.
 
 [00:39:27] Art Bell:  
@@ -505,13 +520,13 @@ They're lookers, authors, teachers, lecturers. Jamison Twins are truly Renaissan
 [00:48:36] Art Bell:  
 All right. By the way, for that young man who called me with the short wave sound prior to the top of this hour, I knew it was some sort of a digital mode, but I couldn't quite identify it. I said it sounded like a slow packet. What it actually was is CITOR, which is an error correcting data mode, used commercially, similar to ham radio's AMTOR. And as I suggested, when I heard it, it was slow. An AMTOR is slow. It's a very slow, but very sure error correcting, digital transmission. So that's what he was hearing. All right. Now, the Jamison twins. The Jamison twins, psychic twins. Ladies, welcome to the program.
 
-[00:49:23] Unknown Speaker 6:  
+[00:49:23] Unknown Speaker 1:  
 Thank you, Art.
 
 [00:49:26] Art Bell:  
 I guess that's what you've got to expect. Terry and Linda, is that correct?
 
-[00:49:29] Unknown Speaker 7:  
+[00:49:29] Unknown Speaker 2:  
 That's correct.
 
 [00:49:30] Art Bell:  
@@ -529,76 +544,85 @@ And mine is a tiny bit higher, more of a soprano.
 [00:49:42] Art Bell:  
 Huh. That's right. All right, that'll work. Now, how old are you two?
 
-[00:49:48] Unknown Speaker 7:  
+[00:49:48] Unknown Speaker 2:  
 We're actually forty-four.
 
 [00:49:49] Art Bell:  
 Forty-four. Okay. Are you identical?
 
-[00:49:54] Unknown Speaker 7:  
+[00:49:54] Unknown Speaker 2:  
 Yes, we are. We've been doing psychic work for the past 16 years, actually.
 
 [00:50:00] Art Bell:  
-Blind man, identical twins. Yes, we are. Yes, you are. Huh? Do you live close by, or are you separated by a great distance?
+Well, I meant identical twins.
 
-[00:50:08] Unknown Speaker 7:  
+[00:50:02] Unknown Speaker 2:  
+Yes, we are.
+
+[00:50:02] Art Bell:  
+Yes, you are. Huh? Do you live close by, or are you separated by a great distance?
+
+[00:50:08] Unknown Speaker 2:  
 We live in the same house.
 
 [00:50:10] Art Bell:  
 Same house. All right. First of all, Most people in my audience, myself included, don't have a twin. So, the obvious question first: What's it like being a twin? Is it are there ups and downs to it? Good good things and bad things?
 
-[00:50:29] Unknown Speaker 7:  
+[00:50:29] Unknown Speaker 2:  
 Yeah, it's a lot more difficult actually than people think, because you really have to define your own identity over time, and and many twins don't manage to do that. And it's a real I would say a real power struggle for a while.
 
-[00:50:44] Unknown Speaker 7:  
+[00:50:43] Art Bell:  
+Mm-hmm.
+
+[00:50:44] Unknown Speaker 2:  
 I think there are more ups than downs though. Art, it's a very magical and special and wonderful relationship that I think few people ever can have. It's almost like a marriage.
 
 [00:50:56] Art Bell:  
 I once dated twins.
 
-[00:50:59] Unknown Speaker 8:  
+[00:50:59] Unknown Speaker 3:  
 Did Did you?
 
 [00:51:01] Art Bell:  
 Yes, I did. For quite some time, as a matter of fact.
 
-[00:51:05] Unknown Speaker 9:  
+[00:51:05] Unknown Speaker 4:  
 How about that?
 
 [00:51:06] Art Bell:  
 It was. It was. What's the right word for it?
 
-[00:51:13] Unknown Speaker 7:  
+[00:51:13] Unknown Speaker 2:  
 Confusing.
 
 [00:51:14] Art Bell:  
 A little bit, because they were identical twins, and they didn't really define the difference between the two of them all that well. And they were so close that I was always a little unsure about how our relationship was being handled between the two of them. In other words, I had a feeling that everything that that, as a matter of fact, the twin I was dating was named Linda. that Glenda, the other twin, always knew exactly what was going on.
 
-[00:51:51] Unknown Speaker 10:  
+[00:51:51] Unknown Speaker 5:  
 Right?
 
 [00:51:51] Art Bell:  
 Is that likely?
 
-[00:51:52] Unknown Speaker 10:  
-Oh
+[00:51:52] Unknown Speaker 5:  
+Oh yes.
 
-[00:51:53] Unknown Speaker 7:  
-Yes,
+[00:51:53] Unknown Speaker 2:  
+Absolutely.
 
 [00:51:53] Art Bell:  
-Absolutely. I knew. See, I knew it. I knew it. All right. Well. So anyway.
+I knew. See, I knew it. I knew it. All right. Well. So anyway.
 
-[00:52:00] Unknown Speaker 2:  
+[00:52:00] Unknown Speaker 6:  
 That's funny.
 
 [00:52:01] Art Bell:  
 Well, it had its its ups and downs. Anyway, listen, girls. When you well, ladies, I guess. When did you discover there was a psychic? Let's go even further back than that. As twins, without special psychic abilities, most twins say there is a relationship, a psychic relationship, or or communication between the two that other people don't have. True?
 
-[00:52:36] Unknown Speaker 7:  
+[00:52:36] Unknown Speaker 2:  
 Yeah. Well, an extrasensory kind of connection. Although we tell people that we have that, but we're psychic for other people.
 
-[00:52:43] Unknown Speaker 10:  
+[00:52:43] Art Bell:  
 Right.
 
 [00:52:44] Linda Jamison:  
@@ -607,7 +631,7 @@ And most twins, they have a connection or a bond with each other. If one of them
 [00:53:00] Art Bell:  
 Right.
 
-[00:53:01] Unknown Speaker 7:  
+[00:53:01] Unknown Speaker 2:  
 And so that does happen with us, but we take it much farther, and we're able to be psychic for anyone.
 
 [00:53:09] Art Bell:  
@@ -619,14 +643,11 @@ I would say it's probably around 15 years ago. Terry and I began to experiment w
 [00:53:59] Art Bell:  
 You were both able to do this.
 
-[00:54:01] Unknown Speaker 7:  
+[00:54:01] Unknown Speaker 2:  
 Yes, yes, we were able to do everything at the same time. Exactly.
 
-[00:54:07] Unknown Speaker 10:  
-It was quite exciting, and as we real as we
-
-[00:54:09] Unknown Speaker 7:  
-Worked with this art, we realized that we could predict accurately for friends and loved ones. And it took a while before we really trusted this. We weren't quite sure what was going on, but we knew that we had a mission somehow. And through this process, we developed a divination system using the automatic writing, whereby we can access information from the Akashic records and higher higher realms.
+[00:54:07] Unknown Speaker 5:  
+It was quite exciting, and as we real as we worked with this, Art, we realized that we could predict accurately for friends and loved ones. And it took a while before we really trusted this. We weren't quite sure what was going on, but we knew that we had a mission somehow. And through this process, we developed a divination system using the automatic writing, whereby we can access information from the Akashic records and higher higher realms.
 
 [00:54:37] Art Bell:  
 Well, that was going to be my next question. You used the word channeling, which I've always been a little suspicious of, channeling.
@@ -634,169 +655,172 @@ Well, that was going to be my next question. You used the word channeling, which
 [00:54:43] Art Bell:  
 But it's just-it's another way of saying. In other words, I was about to ask you, where does the information coming is? Where is it coming from? You said the akashic records. What do you mean? Explain that to everybody.
 
-[00:54:59] Unknown Speaker 7:  
+[00:54:59] Unknown Speaker 2:  
 Well, our actions and thoughts don't simply dissipate or disappear in any given lifetime. Right. They're recorded in the ethers of the universe, in what are called the akashic or etheric records. It's a band, an etheric band that surrounds the planet, and even one surrounds the galaxy, and it's a part of the spiritual being of creation. We can access it as psychics who do automatic writing. It's easiest to access through automatic writing.
 
 [00:55:32] Art Bell:  
 Why?
 
-[00:55:33] Unknown Speaker 7:  
+[00:55:33] Unknown Speaker 2:  
 I don't know why. It's just been it's been channeled that that is the best way, and we didn't know that at the time when we began to do automatic writing.
 
 [00:55:43] Art Bell:  
 Okay, again, I'm troubled by the word channelling because it implies that you're bringing forth some specific character from the past, but you're not really. No, this is sort of a collective. Is is the akashic? Are the akashic records the same thing as a sort of a collective consciousness?
 
-[00:56:01] Unknown Speaker 7:  
+[00:56:01] Unknown Speaker 2:  
 I suppose. See, I don't believe that's what it is. The akashic records is actually a band of energy around the earth where all thoughts exist.
 
 [00:56:11] Art Bell:  
 Why is that? Yeah, but why could that not equally be called a collective?
 
-[00:56:15] Unknown Speaker 7:  
+[00:56:15] Unknown Speaker 2:  
 Because it's more. It's not a collection of beings. And your question was, is it a collective of beings or consciousness? It is thought forms, actually. It's actions and deeds that have been already committed, that have been that have happened already. So it's not consciousness, as it you might channel a being. That's not the Akashic Records.
 
 [00:56:38] Art Bell:  
 Gotcha.
 
-[00:56:39] Unknown Speaker 7:  
+[00:56:39] Unknown Speaker 2:  
 You're channeling a spirit entity in that case.
 
 [00:56:41] Art Bell:  
 All right. All right, and that's not what you're doing. This is from the Akashic Records.
 
-[00:56:46] Unknown Speaker 7:  
+[00:56:46] Unknown Speaker 2:  
 Yes, and when we're doing a reading with someone, or we're sitting down with someone, we're actually working with their guides as well as ours. We have different guides that we work with. As we elevate in consciousness, we do attract higher and higher level beings. At least that's what we believe.
 
 [00:57:05] Art Bell:  
-When did you turn from doing individual readings for people, which I don't do on the air, to doing, for example, predictions for the coming millennium? Well,
+When did you turn from doing individual readings for people, which I don't do on the air, to doing, for example, predictions for the coming millennium?
 
-[00:57:21] Unknown Speaker 7:  
-We have been predicting things like earthquakes and different natural events and disasters for a while. We were involved in the Northridge earthquake, which was huge. So ever since then, we've kept an earthquake file. And since we're coming up on the millennium, we thought, well, let's try this. Let's see about doing prophecies for the millennium. And it's amazing the information that we've gotten through. It's pretty pretty interesting. Actually, we were just doing some preparation work for your show a couple days ago, and we got the information in about the Egypt air crash and the exact number of people that would die the very day that it happened. A day, you know, actually the day before the crash. So it was quite amazing. We weren't expecting to pull something in that would happen that.
+[00:57:21] Unknown Speaker 2:  
+Well, we have been predicting things like earthquakes and different natural events and disasters for a while. We were involved in the Northridge earthquake, which was huge. So ever since then, we've kept an earthquake file. And since we're coming up on the millennium, we thought, well, let's try this. Let's see about doing prophecies for the millennium. And it's amazing the information that we've gotten through. It's pretty pretty interesting. Actually, we were just doing some preparation work for your show a couple days ago, and we got the information in about the Egypt air crash and the exact number of people that would die the very day that it happened. A day, you know, actually the day before the crash. So it was quite amazing. We weren't expecting to pull something in that would happen that.
 
 [00:58:13] Art Bell:  
 Now, how do you document that when you get a big piece of information like that? Obviously, people are going to sit out there and say, "Oh, come on!" They're telling us about that now.
 
-[00:58:23] Unknown Speaker 7:  
+[00:58:23] Unknown Speaker 2:  
 Right.
 
 [00:58:24] Art Bell:  
 But what did you do at the time when you got this?
 
-[00:58:27] Unknown Speaker 7:  
-Well, at the time we just received the information, and and we didn't really know when it was going to happen. We thought, well, it's going to happen soon, but you know, if you call the FBI, they're going to think you're not anyway.
+[00:58:27] Unknown Speaker 2:  
+Well, at the time we just received the information, and and we didn't really know when it was going to happen. We thought, well, it's going to happen soon, but you know, if you call the FBI, they're going to think you're a nut anyway.
 
 [00:58:39] Art Bell:  
 I know.
 
-[00:58:41] Unknown Speaker 7:  
+[00:58:41] Unknown Speaker 2:  
 So, so you know, we've tried calling the police about murder cases. We've worked on murder cases, and actually solved one recently. But we, you know, it's really a tough thing because you have all this great information, and people don't want to print it.
 
 [00:58:56] Art Bell:  
-I have sympathy with that. I'm sure the police and the FBI really just hates getting these kinds of calls. I'm sure they do.
+I have sympathy with that. I'm sure the police and the FBI really just hates getting these kinds of calls.
+
+[00:59:04] Unknown Speaker 2:  
+I'm sure they do.
+
+[00:59:05] Unknown Speaker 5:  
+They do.
 
 [00:59:05] Art Bell:  
-Yeah, and so you've tried a few times in the past, right?
+Yeah, and so you've tried a few times in the past.
 
-[00:59:09] Unknown Speaker 7:  
+[00:59:09] Unknown Speaker 5:  
+Right.
+
+[00:59:09] Unknown Speaker 2:  
 Yes, we have.
 
 [00:59:10] Art Bell:  
 Have the police ever come to you?
 
-[00:59:12] Unknown Speaker 7:  
+[00:59:12] Unknown Speaker 2:  
 Yes, they did earlier this year. We worked on three different murder cases in Northern California. We aren't at liberty to give details.
 
 [00:59:21] Art Bell:  
 I understand.
 
-[00:59:22] Unknown Speaker 7:  
+[00:59:22] Unknown Speaker 2:  
 But we did correctly get the murderer's name, and they located him within a few weeks, and it was all over the news. But we did.
 
 [00:59:32] Art Bell:  
 What do you have to do? What do you have to do in order to do that? In other words, do you have to, in effect, relive this murder to get to the information?
 
-[00:59:42] Unknown Speaker 7:  
+[00:59:42] Unknown Speaker 2:  
 No, we are not like that. I'm sure there are psychics that work that way, almost like a movie, and they're in that crime.
 
 [00:59:50] Art Bell:  
 That's right. Yes, right.
 
-[00:59:50] Unknown Speaker 7:  
+[00:59:50] Unknown Speaker 2:  
 But fortunately, we don't work like that because we're automatic writers. We write the information out, and it just flows like you know, you're writing a novel almost.
 
 [01:00:02] Art Bell:  
 So, when you sit down in front of a pad of paper and you start writing, do you do it together or separately? By the way,
 
-[01:00:11] Unknown Speaker 7:  
-We almost always do it together because we're joined by seven chords of energy. But if we're in two different rooms, we'll get the exact same information. Doesn't matter where we are; it's just further amplified by working side
+[01:00:11] Unknown Speaker 2:  
+We almost always do it together because we're joined by seven chords of energy. But if we're in two different rooms, we'll get the exact same information. Doesn't matter where we are; it's just further amplified by working side by side.
 
-[01:00:27] Art Bell:  
-By side. Yeah, very, very interesting. Have you gone through any studies? Has any university come to you and sort of put you through a bunch of testing?
+[01:00:25] Art Bell:  
+Well, that's really interesting. Yeah, very, very interesting. Have you gone through any studies? Has any university come to you and sort of put you through a bunch of testing?
 
-[01:00:36] Unknown Speaker 7:  
+[01:00:36] Unknown Speaker 2:  
 We, I think, we were tested when we were students of painting in Italy. We went to the Gemelli Institute, and they took pictures, and we saw twins in jars and things like that, but you know, we were never really given the psychological tests by anyone. No, and never since we became professional psychics have we been approached, which I think is is very interesting.
 
 [01:00:56] Art Bell:  
 Do you ever see things that scare you?
 
-[01:01:00] Unknown Speaker 7:  
+[01:01:00] Unknown Speaker 2:  
 Yeah, I'm not so afraid now. I think what scares me the most is the murder cases because then you're always thinking you're a target for someone.
 
-[01:01:07] Unknown Speaker 10:  
-Yeah,
-
-[01:01:08] Unknown Speaker 7:  
-Not too many things scare us. We have to be honest. A lot of people have trouble even doing medium work or being involved in it, and we think it's quite fascinating. It's just another level of of being, of spiritual being.
+[01:01:07] Unknown Speaker 5:  
+Yeah, not too many things scare us. We have to be honest. A lot of people have trouble even doing medium work or being involved in it, and we think it's quite fascinating. It's just another level of of being, of spiritual being.
 
 [01:01:22] Art Bell:  
 Medium, medium work.
 
-[01:01:23] Unknown Speaker 7:  
+[01:01:23] Unknown Speaker 2:  
 Medium work, communicating with the other side, to see spirits, and we find that all very interesting and comforting to know that the spirit survives death, and to be able to actually help a loved one see that they have survived death. So we're not really scared by the woo-woo stuff. We never really were. I don't know why.
 
 [01:01:45] Art Bell:  
 The woo-woo stuff you call it.
 
-[01:01:47] Unknown Speaker 11:  
-Some
-
-[01:01:49] Unknown Speaker 7:  
-People would call it. It's just all fascinating to us. It's just all information. Everything is information.
+[01:01:49] Unknown Speaker 2:  
+Some people would call it. It's just all fascinating to us. It's just all information. Everything is information.
 
 [01:01:59] Art Bell:  
 Maybe you. Maybe there's another way you could explain this to me. Woo-woo stuff. Do you mean by, for example, talking to people who have have passed on, or what do you mean?
 
-[01:02:12] Unknown Speaker 7:  
+[01:02:12] Unknown Speaker 2:  
 Yes, talking to discarnate spirits. spirits who have passed on into the third astral entry level plane. That's usually where we communicate to that immediate astral plane, which is right here. It's right here, right in a band around Earth. It's really not way far up in the skies, people think heaven to be. It's really right here on a different vibration. It's vibrating at a much higher rate, and therefore we cannot see the beings on that level. But it's right here, and we and we can't access certain spirits. We don't always want to access certain spirits because you know perhaps they've just died in a traumatic accident. Their spirit has not really recovered and been healed, so we feel sometimes it's an invasion of their privacy, but in certain instances, I think the spirits are happy to come through to loved ones and communicate through us as a conduit.
 
 [01:03:10] Art Bell:  
 Are most spirits happy, or do you encounter a lot of very very sad spirits?
 
-[01:03:17] Unknown Speaker 7:  
+[01:03:17] Unknown Speaker 2:  
 I would not say most are happy. Now, I would say probably half and half.
 
 [01:03:25] Art Bell:  
-Half and
+Half and half.
 
-[01:03:25] Unknown Speaker 7:  
-Half. Because you don't really become happy by virtue of death. You you pretty much take take it with you. Whatever whatever you your state of mind and emotions were when you at the time of death is what you pretty much bring to the spirit world. Sometimes we'll actually start crying when a spirit being is crying, and connecting with a loved one, will actually take on the emotion and will have tears coming down. And that's not like me; I don't cry normally.
+[01:03:25] Unknown Speaker 2:  
+Because you don't really become happy by virtue of death. You you pretty much take take it with you. Whatever whatever you your state of mind and emotions were when you at the time of death is what you pretty much bring to the spirit world. Sometimes we'll actually start crying when a spirit being is crying, and connecting with a loved one, will actually take on the emotion and will have tears coming down. And that's not like me; I don't cry normally.
 
 [01:03:55] Art Bell:  
 So, you feel that pain?
 
-[01:03:58] Unknown Speaker 7:  
+[01:03:58] Unknown Speaker 2:  
 Yes, we do. We do feel it somatically, very much so. Yeah. Which is part of the reason this work is so difficult.
 
 [01:04:05] Art Bell:  
 Yeah, I was going to say that's kind of good and bad. I mean, don't you come out of that sort of drained?
 
-[01:04:10] Unknown Speaker 7:  
+[01:04:10] Unknown Speaker 2:  
 Oh, absolutely. That's the word I was going to use, Art. It's very draining, and people don't realize that because we're using all our energy, our psychic energy, to pull in this this higher vibration frequency, which is really about connecting. We're raising our vibration to the point where where we can bring in such a spirit, and it is very, very draining for us.
 
 [01:04:34] Art Bell:  
 What do you say to fundamentalist Christians who would say to you, "You are false prophets. Any prophet that is not accurate 100% of the time-you've heard it a million times, I'm sure-is a false prophet."
 
-[01:04:47] Unknown Speaker 7:  
+[01:04:47] Unknown Speaker 2:  
 Well, we're not here to convince anyone. I don't think any prophet is 100% accurate. We've been told by three very well-known psychics that we were Nostradamus, and so if you know, I have a tendency to believe that. I do believe that many of his prophecies are still correct. I think his prediction for the end of the world in 3037 is probably the closest prediction of all that have been made.
 
 [01:05:18] Art Bell:  
@@ -811,331 +835,337 @@ Good morning, everybody. Terry and Linda Jamison are here. They are psychic twin
 [01:09:08] Art Bell:  
 Right, back now to our psychic twins, Terry and Linda Jamison. Welcome back, you two.
 
-[01:09:14] Unknown Speaker 12:  
+[01:09:14] Unknown Speaker 7:  
 Thank you.
+
+[01:09:14] Unknown Speaker 2:  
+Thanks.
 
 [01:09:14] Art Bell:  
 We all would like to know what is coming. We're coming to a the thousand-year change. I guess we're going to. It's optimistic, but we're going to get to experience that, and not a lot of generations do. So it's something very special, and a lot of people are pretty concerned about what lies ahead. A lot of people feel something is coming. They don't quite know what it is.
 
-[01:09:41] Unknown Speaker 10:  
+[01:09:41] Unknown Speaker 5:  
 Yes.
 
 [01:09:42] Art Bell:  
 Maybe maybe it's the thousand-year change that makes them feel that way only, or maybe something really is coming. Which is it?
 
-[01:09:49] Unknown Speaker 7:  
+[01:09:49] Unknown Speaker 2:  
 Well, we don't predict the Armageddon that so many have. Although we feel that the next several years are going to be full of disasters and all of that. Definitely, many natural disasters coming next year. But we also see very positive things like an AIDS cure in 2002, and a cancer cure, especially for breast cancer by 2007, for example, a breast cancer drug breakthrough in 2003. So many positive things as well.
 
 [01:10:25] Art Bell:  
 Wait a minute now, cancer when?
 
-[01:10:28] Unknown Speaker 7:  
+[01:10:28] Unknown Speaker 2:  
 Cancer cure, hopefully, 60% by 2008, and breast cancer controlled or prevented by 2007.
 
 [01:10:39] Art Bell:  
 Wow, so a lot of medical breakthroughs.
 
-[01:10:42] Unknown Speaker 7:  
-Yes, quite a few. I mean, we'll see a cloning of body parts in the not too distant future. Boy, that
+[01:10:42] Unknown Speaker 2:  
+Yes, quite a few. I mean, we'll see a cloning of body parts in the not too distant future.
 
 [01:10:53] Art Bell:  
-One's already almost underway.
+Boy, that one's already almost underway.
 
-[01:10:56] Unknown Speaker 7:  
+[01:10:56] Unknown Speaker 2:  
 Yes, it is.
 
 [01:10:57] Art Bell:  
 Yes. And I'm not so sure that it's a good thing. I'm not so sure it's a bad thing. I don't know.
 
-[01:11:02] Unknown Speaker 7:  
+[01:11:02] Unknown Speaker 2:  
 Right.
 
 [01:11:03] Art Bell:  
-I'm
+I'm-
 
-[01:11:03] Unknown Speaker 7:  
-Not sure. I try to, you know, abstain from judgment in the whole thing, but I don't, I don't really see a common cloning of individuals per se of people. More so, the body parts and diagnostic chambers, where health problems can be assessed and and headed off. At the past predicted, one interesting thing we did get was that there would be a two-way voice communication with other dimensions as early as 2030. A high-tech direct transmission of information from the astral realm that would enable us to communicate with UFOs and alien life.
+[01:11:03] Unknown Speaker 2:  
+I'm not sure. I try to, you know, abstain from judgment in the whole thing, but I don't, I don't really see a common cloning of individuals per se of people. More so, the body parts and diagnostic chambers, where health problems can be assessed and and headed off. At the past predicted, one interesting thing we did get was that there would be a two-way voice communication with other dimensions as early as 2030. A high-tech direct transmission of information from the astral realm that would enable us to communicate with UFOs and alien life.
 
 [01:11:46] Art Bell:  
 Wow, now that's really interesting. A lot of my guests feel that UFOs and other phenomena that we discuss on this program are commonly sourced in the astral realm, and we've always wondered when there will be, and if there ever could be a breakdown between the two, or even a communication established between the two. And you're telling me by 2030, we will have accomplished that.
 
-[01:12:16] Unknown Speaker 7:  
+[01:12:16] Unknown Speaker 2:  
 Yes, we will. It's going to be quite exciting, and I believe that most of the energy that we do receive from UFOs, high and you know higher intelligence, is is benevolent. Been you know we don't see it as particularly harmful or evil. Some we do, yes, certainly, but I think by and large we will see a fairly Friendly communication overall.
 
 [01:12:47] Art Bell:  
 Well, while it's true that most of what we don't understand scares the you know what out of us, the fact of the matter is there have been accounts of abductions that don't sound really friendly.
 
-[01:12:59] Unknown Speaker 7:  
+[01:12:59] Unknown Speaker 2:  
 No, those are not, and we've experienced abduction as well, but we do feel that communication with UFOs is going to step up greatly within the next seven years. So it'll be almost commonplace.
 
 [01:13:14] Art Bell:  
 Another aspect of ufology that's puzzled ufologists for a long time is the fact that so many times these craft are so solidly there to be seen, do things aircraft absolutely could not do that we have, and then disappear.
 
-[01:13:32] Unknown Speaker 7:  
+[01:13:32] Unknown Speaker 2:  
 Disappear.
 
 [01:13:33] Art Bell:  
 That's right.
 
-[01:13:34] Unknown Speaker 7:  
+[01:13:34] Unknown Speaker 2:  
 Yes, they dematerialize.
 
 [01:13:35] Art Bell:  
 That's right. And what would explain that would be dimensional travel.
 
-[01:13:40] Unknown Speaker 7:  
+[01:13:40] Unknown Speaker 2:  
 Yes, and time travel, right?
 
 [01:13:42] Art Bell:  
 Sure. So, oh, there'd be something to ask you about. So, is that the same thing as time travel?
 
-[01:13:51] Unknown Speaker 7:  
-I, I think it is, but I'm not an expert on that subject at all. I think it can be explained by the same sort of physics. I do see dematerialization and time travel being possible in this society, on our civilization, over the next 300 years. I don't see it before that. do
+[01:13:51] Unknown Speaker 2:  
+I, I think it is, but I'm not an expert on that subject at all. I think it can be explained by the same sort of physics. I do see dematerialization and time travel being possible in this society, on our civilization, over the next 300 years. I don't see it before that.
 
 [01:14:16] Art Bell:  
-You have any idea what would occur? I mean, it's really curious to imagine a sudden communication with the astral realm.
+Do you have any idea what would occur? I mean, it's really curious to imagine a sudden communication with the astral realm.
 
-[01:14:23] Unknown Speaker 7:  
-Yeah.
+[01:14:23] Unknown Speaker 2:  
+Yes.
 
 [01:14:23] Art Bell:  
 Now, when we talk about communication to the astral realm, are we talking about the ability, for example, to communicate with those who have passed on?
 
-[01:14:30] Unknown Speaker 7:  
+[01:14:30] Unknown Speaker 2:  
 Yes, exactly. They're spirit beings on the astral plane.
 
 [01:14:36] Art Bell:  
 Boy, that would be that would complicate things severely.
 
-[01:14:39] Unknown Speaker 7:  
+[01:14:39] Unknown Speaker 2:  
 Well, think of it this way, Art. You could have a communication with a murder victim, say, alive in the third astral plane, who will be able to give testimony against their killers through this technology, tape recorders and instruments. Yes, that receive a direct transmission from spirit beings. So the whole judicial process would have to change. Consequently,
 
 [01:15:04] Art Bell:  
 Boy, it sure would. You know, it would be a long time before such a thing would be admitted to the courts. But
 
-[01:15:09] Unknown Speaker 13:  
+[01:15:09] Unknown Speaker 8:  
 Right,
 
-[01:15:09] Unknown Speaker 14:  
-Right,
+[01:15:09] Unknown Speaker 9:  
+Yes.
 
 [01:15:10] Art Bell:  
 It would change. It would also, though, have some other effects. For example, when a man dies and leaves his widow, she grieves for a period of time and then she gets remarried. Well, if she could still, you know, if she knew she could communicate to her ex, might that not sort of get in the way of?
 
-[01:15:31] Unknown Speaker 7:  
-Yes, it can, and it does. And we're mediums as well, and and mediums have experienced that problem because it people are not always encouraged by the ability to communicate with
-
-[01:15:43] Art Bell:  
-The dead.
-
-[01:15:43] Unknown Speaker 7:  
-Well,
+[01:15:31] Unknown Speaker 2:  
+Yes, it can, and it does. And we're mediums as well, and and mediums have experienced that problem because it people are not always encouraged by the ability to communicate with the dead.
 
 [01:15:44] Art Bell:  
-That's right. And your dead partner might not be real wild about you flying around in your new little sports car from the insurance money and meeting some new guy.
+Well, that's right. And your dead partner might not be real wild about you flying around in your new little sports car from the insurance money and meeting some new guy.
 
-[01:15:54] Unknown Speaker 7:  
+[01:15:54] Unknown Speaker 2:  
 Right. Exactly.
 
 [01:15:59] Art Bell:  
 Yeah. I mean, it really would have a lot of societal effects that you can barely even imagine.
 
-[01:16:03] Unknown Speaker 7:  
+[01:16:03] Unknown Speaker 2:  
 It complicates things. I would think so.
 
 [01:16:05] Art Bell:  
 Huh.
 
-[01:16:07] Unknown Speaker 7:  
+[01:16:07] Unknown Speaker 2:  
 Actually, the spirits actually once they pass into the astral realm don't really want that much to do with earthly beings.
 
 [01:16:15] Art Bell:  
 Now isn't that something? The most
 
-[01:16:16] Unknown Speaker 7:  
+[01:16:16] Unknown Speaker 2:  
 Surprising.
 
 [01:16:17] Art Bell:  
 Yeah. Most of the recent movies I've seen have actually indicated that is the case that they really want release from the ties to this world.
 
-[01:16:28] Unknown Speaker 7:  
+[01:16:28] Unknown Speaker 2:  
 Yes, they do. They're as involved in their world as we are with ours, and it's you know only I think few spirits that are kind of hanging around on the lower astral, almost ghost spirits that are more involved with us, not the ones who've really passed over to the other side.
 
 [01:16:45] Art Bell:  
 Can you give me any insight as to why? I mean, we just passed Halloween. I did a lot of ghost shows. I firmly believe that there are ghosts, and we wonder about the nature of them, whether these are repetitive echoes of what was, or whether they're actual spirits here, still trapped in some way.
 
-[01:17:04] Unknown Speaker 7:  
+[01:17:04] Unknown Speaker 2:  
 Yes. Well, we think they're both. We've done ghost busting, and we've talked about it in films and so on. But we do feel that it's a combination of things. There are many different types of apparitions or hauntings. There are the memory recorded in space and time, and there are also clearly spirits that are trying to communicate from the other side. And there are the lower life forms that are interfering. They just are too afraid to pass on to the astral.
 
 [01:17:39] Art Bell:  
 What do you think would happen if one of you died?
 
-[01:17:43] Unknown Speaker 7:  
+[01:17:43] Unknown Speaker 2:  
 I definitely think we would establish a psychic communication. We did a reading for the Del Rubio triplets, and a month later, one of them died unexpectedly, and they're able to communicate.
 
 [01:18:00] Art Bell:  
 You twins did readings for triplets.
 
-[01:18:03] Unknown Speaker 7:  
+[01:18:03] Unknown Speaker 2:  
 That's right. That was pretty trippy.
 
 [01:18:08] Art Bell:  
 Did you foresee what was going to occur?
 
-[01:18:11] Unknown Speaker 7:  
-Yes, we did. Yeah, but we don't give that kind of information on national television.
+[01:18:11] Unknown Speaker 2:  
+Yes, we did.
+
+[01:18:12] Unknown Speaker 10:  
+Yeah, yeah, but we don't give that kind of information on national television.
 
 [01:18:17] Art Bell:  
 Oh, this was a national TV thing.
 
-[01:18:19] Unknown Speaker 15:  
+[01:18:19] Unknown Speaker 10:  
+Yes.
+
+[01:18:19] Unknown Speaker 2:  
 Yes.
 
 [01:18:20] Art Bell:  
 Oh my. That I guess was going to be almost my next question. If you see something bad, something really, really negative,
 
-[01:18:32] Unknown Speaker 7:  
+[01:18:32] Unknown Speaker 2:  
 Yes.
 
 [01:18:33] Art Bell:  
 You see somebody is going to die.
 
-[01:18:35] Unknown Speaker 7:  
+[01:18:35] Unknown Speaker 10:  
 Yeah.
+
+[01:18:35] Unknown Speaker 2:  
+Mm-hmm.
 
 [01:18:36] Art Bell:  
 You don't tell them?
 
-[01:18:37] Unknown Speaker 7:  
+[01:18:37] Unknown Speaker 2:  
 It depends. Sometimes we feel that it's best not to, because a lot of people just can't handle that kind of thing, and many people say, "Don't tell me, I don't want to know when I'm going to die." Some people actually do say, "I want to know when I'm going to die," and we will do our best to tell them what we're getting.
 
 [01:18:55] Art Bell:  
 How close can you get?
 
-[01:18:57] Unknown Speaker 7:  
+[01:18:57] Unknown Speaker 2:  
 Pretty close. We've gotten really close many times. We've lost a lot of friends over the years to AIDS and so forth, and we've almost always been able to predict when they would die.
 
 [01:19:08] Art Bell:  
-So
+Huh.
 
-[01:19:09] Unknown Speaker 7:  
-It's fairly accurate.
+[01:19:09] Unknown Speaker 2:  
+So it's fairly accurate.
 
 [01:19:12] Art Bell:  
 With the advances they've made in AIDS, a treatment, they at least seem to be keeping people alive for a longer, much longer period of time. Right, they're almost saying that an AIDS diagnosis now is no longer a death sentence.
 
-[01:19:30] Unknown Speaker 7:  
+[01:19:30] Unknown Speaker 2:  
 No, it's not.
 
 [01:19:32] Art Bell:  
 And so that must get reflected in the readings you do for people in that situation.
 
-[01:19:38] Unknown Speaker 7:  
+[01:19:38] Unknown Speaker 2:  
 Oh, absolutely. Yeah. Yes, it does. Also, there's so many breakthroughs in medical technology. It's harder and harder to see people dying of certain things because by certain periods, because people are living longer. They are. We actually project a time when people will be living to 150 years old within the next 75 years.
 
 [01:20:04] Art Bell:  
 With a quality of life that is good.
 
-[01:20:06] Unknown Speaker 7:  
+[01:20:06] Unknown Speaker 2:  
 That remains to be seen. I think there will be increasing, obviously, quality of life as the millennia goes on, but I think it's interesting. We are seeing all kinds of things in terms of cures for MS and cerebral palsy and muscular dystrophy and things that used to have no cure. Spinal cord injuries,
 
 [01:20:29] Art Bell:  
 Right?
 
-[01:20:30] Unknown Speaker 7:  
+[01:20:30] Unknown Speaker 2:  
 We see a great progress being made within the next decade.
 
 [01:20:34] Art Bell:  
 Well, I know they're very close, and I was just up at the Somewhere in Time reunion. Christopher Reeve was one of the stars of that Somewhere in Time movie, which I love so much, and he is hopeful that in his lifetime and not very far into the future, there is going to be a cure, and he's going to get up and walk.
 
-[01:20:55] Unknown Speaker 7:  
+[01:20:55] Unknown Speaker 2:  
 Yeah, I I don't know about him walking, although he is pioneering for the others, and I do think that other people will within the decade. Absolutely, I think he will walk, but I think he'll still need to be aided, you know, with various equipment. And I don't really see the miracle that everyone's hoping for. Unfortunately.
 
 [01:21:19] Art Bell:  
 Okay, so not all not all the news is good by a long shot.
 
-[01:21:25] Unknown Speaker 7:  
+[01:21:25] Unknown Speaker 2:  
 No, by no means. We're seeing a stock market crash.
 
 [01:21:30] Art Bell:  
 Oh, when?
 
-[01:21:31] Unknown Speaker 7:  
+[01:21:31] Unknown Speaker 2:  
 Well, it's pretty clear around 2004, 2005 at the latest.
 
-[01:21:37] Unknown Speaker 2:  
+[01:21:37] Unknown Speaker 6:  
 Yeah.
 
-[01:21:38] Unknown Speaker 7:  
-And actually, astrology does support this in some of my research. So it's very likely. Now, prophecy is a prediction of events based on the present, and it's not really a fixed thing. In other words, we do have free will; we can change our destiny. We totally believe this. I have
+[01:21:38] Unknown Speaker 2:  
+And actually, astrology does support this in some of my research. So it's very likely. Now, prophecy is a prediction of events based on the present, and it's not really a fixed thing. In other words, we do have free will; we can change our destiny. We totally believe this.
 
 [01:22:02] Art Bell:  
-I have interviewed many many prophets, ladies, and some of the best: Gordon Michael Scallion and Lori Toye, and a lot of the very best out there. And they all say the same thing: that prophecy is not fixed in stone; that it can change. But as you get closer to an event, it begins to get locked into stone. As you get very close to the event, you believe that's true.
+I have, I have interviewed many many prophets, ladies, and some of the best: Gordon Michael Scallion and Lori Toye, and a lot of the very best out there. And they all say the same thing: that prophecy is not fixed in stone; that it can change. But as you get closer to an event, it begins to get locked into stone. As you get very close to the event, you believe that's true.
 
-[01:22:29] Unknown Speaker 7:  
+[01:22:29] Unknown Speaker 2:  
 Yes, I do. Absolutely. We believe strongly as we're Buddhists, actually, and we've been practicing Buddhism for 15 years, and we believe that we can collectively change a destiny, as it were. We can change our collective karma or destiny.
 
 [01:22:49] Art Bell:  
 Nichiren Shoshu Soka Gakkai.
 
-[01:22:52] Unknown Speaker 7:  
+[01:22:52] Unknown Speaker 2:  
 That's correct.
 
 [01:22:52] Art Bell:  
 Namjoong and Geckyo. Yes. Yes. Well, I lived in Japan for a decade.
 
-[01:22:56] Unknown Speaker 16:  
+[01:22:56] Unknown Speaker 11:  
 Oh,
 
-[01:22:56] Unknown Speaker 7:  
+[01:22:56] Unknown Speaker 2:  
 About that.
 
 [01:22:58] Art Bell:  
 Huh.
 
-[01:23:00] Unknown Speaker 7:  
+[01:23:00] Unknown Speaker 2:  
 Then you're very familiar with this, yeah.
 
 [01:23:01] Art Bell:  
 I am very familiar.
 
-[01:23:03] Unknown Speaker 7:  
+[01:23:03] Unknown Speaker 2:  
 Oh.
 
 [01:23:03] Art Bell:  
 And really, it is a religion that suggests that you can have in this lifetime what you want materially and from a career point of view, or your love life, or whatever else, and that if you concentrate and chant, you can produce these things in your life now. Correct?
 
-[01:23:28] Unknown Speaker 7:  
+[01:23:28] Unknown Speaker 2:  
 That is, yeah, that's part of it. Absolutely, it's really about attaining personal happiness in this life, so that we don't need to keep repeating the same negative patterns, lifetime after lifetime. It's an acceleration of changing one's karma on the ninth level of consciousness. It's very powerful. We can, yes, attract what we need. Sometimes we don't attract what we want, but that is, I think that's a misunderstanding of this particular practice. We can't always attract exactly what we want, but it usually is what we need to change our karma.
 
 [01:24:08] Art Bell:  
 Why do you think this particular religion that you practice, which I'm familiar with, is any more powerful than other altered states of consciousness, or prayer, or intense concentration on attaining a goal?
 
-[01:24:30] Unknown Speaker 7:  
+[01:24:30] Unknown Speaker 2:  
 I'm not sure. I believe it is more powerful.
 
 [01:24:33] Art Bell:  
 Ah.
 
-[01:24:34] Unknown Speaker 7:  
+[01:24:34] Unknown Speaker 2:  
 There was a time when I used to say it was, but I've really broadened my scope. I think both of us have, and and I think there are many ways to achieve a goal, in this sense, and I, you know, for us, it certainly the practice of chanting has certainly opened us up to a greater awareness, and and probably is the reason we're psychics today.
 
 [01:24:57] Art Bell:  
 But it's a it's simply another, altered state of altered consciousness that allows doors to be opened.
 
-[01:25:05] Unknown Speaker 7:  
+[01:25:05] Unknown Speaker 2:  
 That's right. Yes. Well said. It's a way of being in the world differently, seeing beyond appearances, so that you can really see what's true, and I think that's enlightenment.
 
 [01:25:18] Art Bell:  
 Now, do you think that people could do as you do, without being twins? In other words, that, the twin aspect of it, in what way does that differ from what an individual might be able to do themselves with the same sort of concentration efforts.
 
-[01:25:35] Unknown Speaker 7:  
-Good question. Yes, it is a
+[01:25:35] Unknown Speaker 2:  
+Good question.
 
-[01:25:38] Unknown Speaker 10:  
-Good question, and I'm not sure that I know how to answer that.
+[01:25:36] Unknown Speaker 5:  
+Yes, it is a good question, and I'm not sure that I know how to answer that.
 
-[01:25:42] Unknown Speaker 7:  
+[01:25:42] Unknown Speaker 2:  
 I think it certainly is a very important thing that we're twins because we can each predict and coming up with the exact same times, years, dates, locales, countries, past life, future. We we have identical matching information. I mean, it's harder to dispute that. It's a verification, yeah, an instantaneous verification of the information coming through when the other gets the exact same thing.
 
 [01:26:13] Art Bell:  
@@ -1150,7 +1180,7 @@ Well, okay, then then what did you conclude from that?
 [01:26:49] Terry Jamison:  
 That well, it was interesting because I couldn't you know I do the same thing when I was following her, so I was the receiver clearly, but but I know I really do feel that we we both have we're getting in contact with the same guys with the same information, whatever it is. I really think we have.
 
-[01:27:11] Unknown Speaker 17:  
+[01:27:11] Unknown Speaker 12:  
 The proof is in the result, in the outcome, and that's what we've found to be so. People calling and saying you were right. You know, I did lose my job exactly when you said, or I did get cancer as you predicted, and so that's where we know something else is going on besides just picking up on the others.
 
 [01:27:30] Art Bell:  
@@ -1162,7 +1192,7 @@ Morning, everybody. We've got the Jamison twins here, and they can look into the
 [01:32:59] Art Bell:  
 Well, all right. Back now to the Jamison twins. Here they are once again, ladies.
 
-[01:33:04] Unknown Speaker 18:  
+[01:33:04] Unknown Speaker 13:  
 Yes. Hi, Art.
 
 [01:33:05] Art Bell:  
@@ -1180,44 +1210,62 @@ Hey, my name is Daniel. I'm calling from Nashville, Tennessee.
 [01:33:18] Art Bell:  
 Hi, Daniel.
 
+[01:33:18] Unknown Speaker 14:  
+Hi, Daniel.
+
 [01:33:19] Caller 9 (Daniel):  
-Hello. Good morning, ladies and Art. Morning. My question was about the year 2000. I was wondering what they thought was going to happen, whether there were going to be any riots or anything during then, or major computer crashes, whether it be in the United States or around the world.
+Hello. Good morning, ladies and Art.
+
+[01:33:21] Unknown Speaker 15:  
+Morning.
+
+[01:33:21] Caller 9 (Daniel):  
+My question was about the year 2000. I was wondering what they thought was going to happen, whether there were going to be any riots or anything during then, or major computer crashes, whether it be in the United States or around the world.
 
 [01:33:35] Art Bell:  
 Really, really good question. Everybody is up in the air about the whole Y2K question, what it's going to bring, how much disruption there's going to be. It's a pretty near-term event, ladies. What do you see?
 
-[01:33:48] Unknown Speaker 19:  
-I don't see a lot of that. I don't see a lot of disruption. I don't see a lot of computer crashes. I think it's minimal. It's going to be minimal compared to the fear that surrounds it. Yeah. We're not seeing tremendous problems with that. Just sort of a few fires people need to put out, but I don't see anything really.
+[01:33:48] Unknown Speaker 14:  
+I don't see a lot of that. I don't see a lot of disruption. I don't see a lot of computer crashes. I think it's minimal. It's going to be minimal compared to the fear that surrounds it.
+
+[01:33:58] Unknown Speaker 15:  
+Yeah. We're not seeing tremendous problems with that. Just sort of a few fires people need to put out, but I don't see anything really major.
 
 [01:34:08] Art Bell:  
 Nothing really major, huh?
 
-[01:34:10] Unknown Speaker 19:  
-I know. Funny you're calling from Tennessee because we did see a race riot in Tennessee in the year 2001. A
+[01:34:10] Unknown Speaker 14:  
+I know.
+
+[01:34:10] Unknown Speaker 15:  
+Funny you're calling from Tennessee because we did see a race riot in Tennessee in the year 2001.
 
 [01:34:15] Art Bell:  
-Race, a race riot in Tennessee.
+A race, a race riot in Tennessee.
 
-[01:34:19] Unknown Speaker 19:  
-Yes.
+[01:34:18] Unknown Speaker 15:  
+Yes. Yes.
 
 [01:34:20] Art Bell:  
 In 2001.
 
-[01:34:21] Unknown Speaker 19:  
-Yeah, that's that's the only place we actually got a specific answer to when we asked about race
+[01:34:21] Unknown Speaker 15:  
+Yeah, that's that's the only place we actually got a specific answer to when we asked about race riot.
 
 [01:34:28] Art Bell:  
-Riot. Huh.
+Huh.
 
-[01:34:28] Unknown Speaker 19:  
-Tennessee. Yeah.
+[01:34:28] Unknown Speaker 15:  
+Tennessee.
+
+[01:34:29] Unknown Speaker 14:  
+Yeah.
 
 [01:34:30] Art Bell:  
-Tennessee, boy, that's a that's seems unlikely, but an interesting prediction. Yeah, I was
+Tennessee, boy, that's a that's seems unlikely, but an interesting prediction.
 
-[01:34:36] Unknown Speaker 19:  
-Surprised too.
+[01:34:35] Unknown Speaker 14:  
+Yeah, I was surprised too.
 
 [01:34:37] Art Bell:  
 Wildcard line, you're on the air with the Jamison twins. Good morning.
@@ -1228,28 +1276,37 @@ Hey, Art, this is John in Atlanta.
 [01:34:42] Art Bell:  
 Hi, John.
 
-[01:34:43] Unknown Speaker 20:  
+[01:34:43] Unknown Speaker 14:  
 Hi.
 
-[01:34:44] Caller 10 (John):  
-Good evening, ladies. Good evening. Y'all said y'all were Buddhist, right?
+[01:34:43] Unknown Speaker 15:  
+Hi, John.
 
-[01:34:48] Unknown Speaker 19:  
+[01:34:44] Caller 10 (John):  
+Good evening, ladies.
+
+[01:34:45] Unknown Speaker 15:  
+Good evening.
+
+[01:34:46] Caller 10 (John):  
+Y'all said y'all were Buddhist, right?
+
+[01:34:48] Unknown Speaker 14:  
 Right.
 
-[01:34:48] Unknown Speaker 20:  
+[01:34:48] Unknown Speaker 15:  
 Yes.
 
 [01:34:49] Caller 10 (John):  
 Do y'all practice any particular form of meditation?
 
-[01:34:54] Unknown Speaker 19:  
+[01:34:54] Unknown Speaker 14:  
 Other than Buddhism, you mean?
 
 [01:34:56] Caller 10 (John):  
 Well, I was just wondering what y'all's particular form of meditation because I'm trying to figure out how to do it myself, and maybe I can get some advice from you.
 
-[01:35:06] Unknown Speaker 21:  
+[01:35:06] Unknown Speaker 16:  
 If you're interested in the Buddhism, you can contact the local Soka Gakkai SGI. It's called SGI USA in Nashville. They have a center there, and you can just attend meetings and it's free. If you're interested in meditating, it's very very simple. All you need to do is sit quietly, and the object is to still your mind and just breathe in slowly to the count of four and exhale slowly to the count of four and try to focus on your breathing. And it's that simple. There are many many books on meditation. I recommend you pick up you know a basic introductory book on meditation. There are so many different types, but that's you know if you can do 15 minutes of just focusing on your breathing every day, it'll make an enormous difference.
 
 [01:35:57] Caller 10 (John):  
@@ -1258,22 +1315,22 @@ Okay, thank you. Do y'all know who the next president might be?
 [01:36:02] Art Bell:  
 Oh, now there's a good question.
 
-[01:36:04] Unknown Speaker 22:  
+[01:36:04] Unknown Speaker 17:  
 No one asked that.
 
 [01:36:07] Art Bell:  
 Yeah, the presidential elections are looming ahead. They may be a crashing bore, or actually, that's what I think they're going to be as a crashing bore. But what do you ladies think? Do you any idea of the outcome?
 
-[01:36:21] Unknown Speaker 20:  
+[01:36:21] Unknown Speaker 14:  
 Yeah, I do think Bush is going to win.
 
-[01:36:23] Unknown Speaker 23:  
+[01:36:23] Unknown Speaker 18:  
 Yeah, we both do.
 
 [01:36:25] Art Bell:  
 Bush, huh? Another Bush.
 
-[01:36:30] Unknown Speaker 24:  
+[01:36:30] Unknown Speaker 19:  
 What do you think?
 
 [01:36:32] Art Bell:  
@@ -1297,13 +1354,25 @@ So, it occur occur.
 [01:36:57] Art Bell:  
 In other words, he wants to know if Quebec will in fact separate from the rest of Canada.
 
-[01:37:04] Unknown Speaker 25:  
-Oh, that's that's a good question. Yeah, I do think so. Anybody? I'm getting a yes right now, and I think it could happen within a year.
+[01:37:04] Unknown Speaker 20:  
+Oh, that's that's a good question.
+
+[01:37:06] Caller 11 (Larry):  
+Mm-hmm.
+
+[01:37:08] Unknown Speaker 20:  
+Yeah, I do think so.
+
+[01:37:10] Art Bell:  
+Anybody?
+
+[01:37:10] Unknown Speaker 20:  
+I'm getting a yes right now, and I think it could happen within a year.
 
 [01:37:17] Art Bell:  
 Within a year.
 
-[01:37:18] Unknown Speaker 25:  
+[01:37:18] Unknown Speaker 20:  
 Yeah.
 
 [01:37:18] Art Bell:  
@@ -1360,73 +1429,109 @@ Okay.
 [01:38:07] Caller 12 (Don):  
 I just like to ask the twins if they see any problems or conflicts regarding the two careers in the near future. Regarding Korea, regarding the two Koreas, any problems?
 
-[01:38:22] Unknown Speaker 23:  
+[01:38:22] Unknown Speaker 18:  
 Let me ask.
 
 [01:38:25] Caller 12 (Don):  
 Any problems or just conflicts that might be coming up in the future that maybe someone really shouldn't be going there?
 
-[01:38:34] Unknown Speaker 23:  
+[01:38:34] Unknown Speaker 18:  
 Okay. Next year I would avoid going there around February, February March. Yeah. I'm. I'm not really feeling strong feelings about Korea right now. Sorry, I can't be more specific than that. I don't see a big breakdown in the communist leadership structure for a while.
 
 [01:39:03] Art Bell:  
 Okay.
 
-[01:39:04] Unknown Speaker 23:  
+[01:39:04] Unknown Speaker 18:  
 Mhm.
 
 [01:39:05] Art Bell:  
-All right, there you are. First time caller line. You're on the air with the Jamison twins. Hello. Hi. How's it going?
+All right, there you are. First time caller line. You're on the air with the Jamison twins. Hello.
 
-[01:39:11] Caller 13 (Freddie):  
-Good. How you doing? My name's Freddie. I'm calling in from Beaumont, Texas. Okay. I had two questions. The first one is really quick. I'm just wondering, as far as honing up psychic abilities, what would you guys recommend?
+[01:39:10] Caller 13 (Freddie):  
+Hi. How's it going?
 
-[01:39:25] Unknown Speaker 26:  
+[01:39:11] Art Bell:  
+Just fine.
+
+[01:39:11] Unknown Speaker 21:  
+Good. How you doing?
+
+[01:39:12] Caller 13 (Freddie):  
+My name's Freddie. I'm calling in from Beaumont, Texas.
+
+[01:39:15] Unknown Speaker 22:  
 Okay.
 
-[01:39:26] Unknown Speaker 27:  
-A good book to start with is The Psychic Pathway by Sonia Choquette. Okay. Very good book for the beginner, I think. And if you have a very good, reputable local psychic that you can study with, that's that's the best.
+[01:39:15] Caller 13 (Freddie):  
+I had two questions. The first one is really quick. I'm just wondering, as far as honing up psychic abilities, what would you guys recommend?
+
+[01:39:25] Unknown Speaker 21:  
+Okay. A good book to start with is The Psychic Pathway by Sonia Choquette.
+
+[01:39:33] Caller 13 (Freddie):  
+Okay.
+
+[01:39:34] Unknown Speaker 21:  
+Very good book for the beginner, I think. And if you have a very good, reputable local psychic that you can study with, that's that's the best.
 
 [01:39:46] Caller 13 (Freddie):  
 Yeah, my second question relates to the third secret of Fatima. I've been hearing about that. I don't know if you guys are familiar with that or not.
 
-[01:39:54] Caller 13 (Freddie):  
+[01:39:54] Unknown Speaker 22:  
 I've heard something to that effect.
 
 [01:39:57] Caller 13 (Freddie):  
-Basically, it's supposed to be some sort of secret that was presented to a nun in the early part of the century, and she was supposed to take down this secret, give it to the Pope, and he was supposed to open it in 1960 and explain to the world what it was. It was some sort of dire warning or admonishment. That's
+Basically, it's supposed to be some sort of secret that was presented to a nun in the early part of the century, and she was supposed to take down this secret, give it to the Pope, and he was supposed to open it in 1960 and explain to the world what it was. It was some sort of dire warning or admonishment.
 
 [01:40:17] Art Bell:  
-Right. So very serious that the Pope would not relate it.
+That's right. So very serious that the Pope would not relate it.
 
 [01:40:20] Caller 13 (Freddie):  
 Yeah,
 
 [01:40:20] Art Bell:  
-Actually, that's really true. The third secret of Fatima-it's called, ladies. Right. What do you get from that?
+Actually, that's really true. The third secret of Fatima-it's called, ladies.
 
-[01:40:27] Caller 13 (Freddie):  
-What's your question? Is are you asking if it will be true or if it'll be related.
+[01:40:25] Unknown Speaker 21:  
+Right.
+
+[01:40:25] Unknown Speaker 22:  
+Mm-hmm.
+
+[01:40:26] Art Bell:  
+What do you get from that?
+
+[01:40:27] Unknown Speaker 21:  
+What's your question? Is- are you asking if it will be true or-
+
+[01:40:31] Art Bell:  
+Well-
+
+[01:40:32] Unknown Speaker 21:  
+If it'll be related?
 
 [01:40:34] Art Bell:  
 Well, I don't know. I guess either one is good. In other words, is there? Do you come up with such a secret being held? It's widely believed it's true. Popes have actually talked about it.
 
-[01:40:46] Unknown Speaker 28:  
+[01:40:46] Unknown Speaker 22:  
 I believe it's true.
 
 [01:40:47] Art Bell:  
 And is it, as they have said, so awful, whatever it is, that they can't or won't relate it?
 
-[01:40:57] Caller 13 (Freddie):  
+[01:40:57] Unknown Speaker 21:  
 I see. I do believe it's true. I believe it exists, and I believe it's in their possession. I don't see it happening.
 
 [01:41:09] Art Bell:  
-Okay. Nor do I.
+Okay.
+
+[01:41:09] Unknown Speaker 22:  
+Nor do I.
 
 [01:41:11] Art Bell:  
 All right. All right. Interesting.
 
-[01:41:12] Caller 13 (Freddie):  
+[01:41:12] Unknown Speaker 22:  
 A lot of hype.
 
 [01:41:13] Art Bell:  
@@ -1510,10 +1615,10 @@ Thank you though.
 [01:42:39] Art Bell:  
 There are are there lucky numbers though? Generally,
 
-[01:42:41] Unknown Speaker 29:  
+[01:42:41] Unknown Speaker 23:  
 Well,
 
-[01:42:41] Unknown Speaker 30:  
+[01:42:41] Unknown Speaker 24:  
 We don't deal with numbers. We kind of feel like it's. our psychic gift is a gift that's used more for spiritual reasons and prophecy. And if you use it for gambling purposes, then we feel you could lose the gift. It's kind of a misuse of the of the power.
 
 [01:43:00] Art Bell:  
@@ -1525,13 +1630,13 @@ Good morning. This is Daniel Pesel. Daniel, quick questions. First is, what are 
 [01:43:24] Art Bell:  
 All right, the practicing of the craft.
 
-[01:43:27] Unknown Speaker 31:  
+[01:43:27] Unknown Speaker 25:  
 You're talking about Wicca or witchcraft?
 
 [01:43:28] Art Bell:  
 Yes, that's what he's talking about.
 
-[01:43:30] Unknown Speaker 31:  
+[01:43:30] Unknown Speaker 25:  
 Well, I I don't know much about witchcraft. I personally have nothing against white magic. It doesn't interfere necessarily with the Buddhist practice. We we feel that there's no way that you can create harm through practicing Buddhism at all. So I don't see that practicing witchcraft is harmful unless it's black magic or something.
 
 [01:43:57] Art Bell:  
@@ -1546,31 +1651,43 @@ Hi, Keith.
 [01:44:05] Caller 16 (Keith):  
 Hi. I was wondering if they knew who brought down TWA Flight 800, and if we'll have alien contact in the future.
 
-[01:44:11] Unknown Speaker 32:  
-Oh, that's a great question.
+[01:44:11] Unknown Speaker 26:  
+Oh, that's a great question, actually.
 
 [01:44:13] Art Bell:  
-Actually, yeah. Okay. First of all, TWA eight hundred. Any thoughts on that
+Both, both. Yeah. Okay. First of all, TWA eight hundred. Any thoughts on that one?
 
-[01:44:20] Unknown Speaker 33:  
-One? Well, we had a client on that flight, and and actually, we felt that there was a bomb very distinctly involved in that flight. And we, you know, for some reason, they're keeping it a secret. But but it's they have to know.
+[01:44:20] Unknown Speaker 27:  
+Well, we had a client on that flight, and and actually, we felt that there was a bomb very distinctly involved in that flight. And we, you know, for some reason, they're keeping it a secret. But but it's they have to know.
 
 They have to know. And and it's interesting because I say we had a client on the flight, and she communicated to us after it crashed because we're mediums. So she told us what happened.
 
 [01:44:50] Art Bell:  
 And you know, it's funny because TWA eight hundred aside, I've done a lot of programs on that. This latest crash seems to be thrust reverser problems. It really does look that way. TWA now. TWA, I'm wrong. CNN actually is now reporting that one of the flight crew reported one of the trouble with one of the thrust reversers in Los Angeles,
 
-[01:45:21] Unknown Speaker 34:  
+[01:45:21] Unknown Speaker 28:  
 Right?
 
 [01:45:21] Art Bell:  
 Which is pretty suspect, frankly. But I have another source that's telling me that it was a bomb.
 
-[01:45:29] Unknown Speaker 35:  
+[01:45:29] Unknown Speaker 29:  
 Huh.
 
 [01:45:31] Art Bell:  
-Just as you ladies suggested, is that right? Saying the exact same thing about Flight 800. So it is interesting. Yes. Wildcard line, you're on the air with the Jamison twins. Hi.
+Just as you ladies suggested.
+
+[01:45:32] Unknown Speaker 29:  
+Is that right?
+
+[01:45:33] Art Bell:  
+Saying the exact same thing about Flight 800. So-
+
+[01:45:36] Unknown Speaker 29:  
+Interesting.
+
+[01:45:37] Art Bell:  
+It is interesting. Yes. Wildcard line, you're on the air with the Jamison twins. Hi.
 
 [01:45:41] Caller 17 (Jeff):  
 Hi, Jeff from Colorado Springs, Colorado.
@@ -1587,16 +1704,16 @@ All right. Actually, that question winds into the other question the person aske
 [01:46:12] Art Bell:  
 So really, they are sort of one and the same. What do you all have to say about ET contact? Will it be made?
 
-[01:46:19] Unknown Speaker 36:  
+[01:46:19] Unknown Speaker 30:  
 Oh yes. Oh definitely. There will be a great deal of ET contact in the year 2012. We're feeling a great deal of communication at that point. We. I also feel that the Roswell issue will be made more plain around that time, around the same time, 2012, 2013. Right. Not sooner. I'm not seeing the government coming forth and being honest before that time.
 
 [01:46:48] Art Bell:  
 Huh. All right. Ladies, hold on for just one second. I think that I've got a, I've got something or another that I've got to accomplish here, or do I? Let me see. Did I do this? I don't know. It's a good question. I think not. So I think I better do it right now. We'll be right back.
 
-[01:47:19] Unknown Speaker 37:  
+[01:47:19] Unknown Speaker 31:  
 John, I've been thinking.
 
-[01:47:21] Unknown Speaker 38:  
+[01:47:21] Unknown Speaker 32:  
 Really? Well, don't hurt yourself, Tulip.
 
 [01:47:49] Art Bell:  
@@ -1620,37 +1737,46 @@ Missouri?
 [01:48:16] Caller 18 (Tyrone):  
 Yeah, they. Well, it's predicted a while back, and then now there's started talk again.
 
-[01:48:22] Unknown Speaker 39:  
+[01:48:22] Unknown Speaker 33:  
 I don't see it. I don't see it.
 
 [01:48:24] Caller 18 (Tyrone):  
 All right. I was just wondering. They started talking about it again, so.
 
-[01:48:28] Unknown Speaker 40:  
+[01:48:28] Unknown Speaker 34:  
 Who are you listening to?
 
-[01:48:30] Unknown Speaker 41:  
+[01:48:30] Unknown Speaker 35:  
 Huh?
 
-[01:48:30] Unknown Speaker 40:  
+[01:48:30] Unknown Speaker 34:  
 Who's talking about it?
 
 [01:48:31] Caller 18 (Tyrone):  
-Actually, the news around here started it again. Really?
+Actually, the news around here started it again.
 
-[01:48:34] Unknown Speaker 39:  
+[01:48:34] Art Bell:  
+Really?
+
+[01:48:34] Unknown Speaker 33:  
 Yeah. Yeah, I don't believe it.
 
 [01:48:36] Caller 18 (Tyrone):  
-Yeah, they started saying, "Well, there's minor tremors and all of this," and talking like there's going to be a major earthquake again. Are they really? Yeah, one, not again, but you know, one coming.
+Yeah, they started saying, "Well, there's minor tremors and all of this," and talking like there's going to be a major earthquake again.
 
-[01:48:49] Unknown Speaker 39:  
+[01:48:44] Art Bell:  
+Are they really?
+
+[01:48:45] Caller 18 (Tyrone):  
+Yeah, one, not again, but you know, one coming.
+
+[01:48:49] Unknown Speaker 33:  
 I don't. I don't even think there's a major fault there, is there?
 
 [01:48:52] Caller 18 (Tyrone):  
 Actually, we have one just south of us. I can't remember the name of it.
 
-[01:48:57] Unknown Speaker 39:  
+[01:48:57] Unknown Speaker 33:  
 Uh huh.
 
 [01:48:58] Caller 18 (Tyrone):  
@@ -1680,13 +1806,13 @@ Hey, you have a good day.
 [01:49:24] Art Bell:  
 Take care, and I guess you can rest easily. The Jamison twins are here. psychic twins. Does that surprise you? It does not me. We're talking about what's coming soon and in the near term. I'm Art Bell, and we're doing what this song talks about. We're running in the night.
 
-[01:50:01] Unknown Speaker 42:  
+[01:50:01] Unknown Speaker 36:  
 From the neons turned the dark today, we're too hot to sleep. get out before the magic got away. We were lost in the night, hiding in the shadows. Touch you and I. I realize the best part of love is the thinnest lies. Then it don't count for much, but I'm not letting go. I believe there's too much to believe in. So lift your eyes if you feel you can. Reach for a star and I'll show you a plan. I figured it out. What I needed was someone to show me.
 
-[01:51:21] Unknown Speaker 43:  
+[01:51:21] Unknown Speaker 37:  
 You know you can't fool me. I've been loving you too long. It started
 
-[01:51:25] Unknown Speaker 42:  
+[01:51:25] Unknown Speaker 36:  
 So easy. You want to carry on. Lost
 
 [01:52:25] Art Bell:  
@@ -1695,7 +1821,7 @@ You're getting a nice little peek into the future. The Jamison twins are here. T
 [01:54:03] Art Bell:  
 All right, going into a final segment now with the psychic twins, the Jamison sisters, Terry and Linda, and here they are once again. Ladies, are you ready?
 
-[01:54:14] Unknown Speaker 39:  
+[01:54:14] Unknown Speaker 33:  
 Yes, yes, we are.
 
 [01:54:15] Art Bell:  
@@ -1716,19 +1842,19 @@ Hi Jane.
 [01:54:25] Caller 19 (Jane):  
 Hi Art. Hi twins.
 
-[01:54:26] Unknown Speaker 44:  
+[01:54:26] Unknown Speaker 38:  
 Hi Jane.
 
 [01:54:26] Caller 19 (Jane):  
 I have a question concerning the West Nile-like virus. If you know what it is and what will happen with it,
 
-[01:54:37] Unknown Speaker 45:  
+[01:54:37] Unknown Speaker 39:  
 The one in New York.
 
 [01:54:38] Caller 19 (Jane):  
 Yes.
 
-[01:54:39] Unknown Speaker 45:  
+[01:54:39] Unknown Speaker 39:  
 Okay. What's your question? What's going to happen with it?
 
 [01:54:42] Caller 19 (Jane):  
@@ -1737,25 +1863,22 @@ Well, what? No one quite knows where it came from and what it is. They're callin
 [01:54:52] Art Bell:  
 Apparently it's modified in some way from the original West Nile virus, and they're all wondering what, where it's from, and where it's going. I guess.
 
-[01:55:00] Unknown Speaker 46:  
+[01:55:00] Unknown Speaker 40:  
 Mhm.
 
 [01:55:01] Art Bell:  
 Okay, ladies.
 
-[01:55:02] Unknown Speaker 45:  
+[01:55:02] Unknown Speaker 39:  
 Wow. Let me ask.
 
 [01:55:04] Art Bell:  
 We're getting a lot of those kinds of things-new diseases popping up, things in the environment that we've never seen before, and we don't much like seeing. What do you see on this?
 
-[01:55:15] Unknown Speaker 45:  
-Yeah, we're seeing a lot more mutations in terms of viruses going on in the next couple decades, especially. I feel like this one will be under
+[01:55:15] Unknown Speaker 39:  
+Yeah, we're seeing a lot more mutations in terms of viruses going on in the next couple decades, especially. I feel like this one will be under control in about six, seven months.
 
-[01:55:24] Unknown Speaker 47:  
-Control in about six, seven months.
-
-[01:55:26] Unknown Speaker 45:  
+[01:55:26] Unknown Speaker 41:  
 Yeah. Even sooner, I see, and I really don't think there are any new illnesses. I think that everything has been around forever, and it just kind of keeps popping up in different forms. But I don't think it's going to get out of hand, and I don't see germ warfare involved with this particular one.
 
 [01:55:46] Art Bell:  
@@ -1764,7 +1887,7 @@ All right, good. That's good to hear. Wildcard line, you're on the air with the 
 [01:55:52] Caller 20 (Mike):  
 Good morning, Art, Linda, and Terry.
 
-[01:55:54] Unknown Speaker 48:  
+[01:55:54] Unknown Speaker 42:  
 Morning, morning.
 
 [01:55:55] Caller 20 (Mike):  
@@ -1779,13 +1902,19 @@ And I just want to know if you foresee the return of the tenth planet in the nea
 [01:56:09] Art Bell:  
 Do you know what the tenth planet is, ladies?
 
-[01:56:11] Caller 20 (Mike):  
+[01:56:11] Unknown Speaker 43:  
 I don't actually.
 
 [01:56:12] Art Bell:  
-It's Sitchin's work. He thinks that the human race originated from the visitation of an alien race that lived on a planet that returns every how how many years, sir? Three thousand six hundred. Thirty-six hundred years. Yes. Anything on that at all?
+It's Sitchin's work. He thinks that the human race originated from the visitation of an alien race that lived on a planet that returns every how how many years, sir?
 
-[01:56:33] Caller 20 (Mike):  
+[01:56:28] Caller 20 (Mike):  
+Three thousand six hundred.
+
+[01:56:29] Art Bell:  
+Thirty-six hundred years. Yes. Anything on that at all?
+
+[01:56:33] Terry Jamison:  
 I don't. I don't see that returning at all. Do you, Linda?
 
 [01:56:39] Linda Jamison:  
@@ -1806,10 +1935,10 @@ I would definitely put meditation, some kind of meditation, first on your list. 
 [01:57:49] Jamison twin 2:  
 Yes. Daily meditation and prayer for groundedness and protection, psychic protection.
 
-[01:57:55] Unknown Speaker 49:  
+[01:57:55] Unknown Speaker 44:  
 And really ask your guides to help you stay centered. This is a young soul country, by the way. It's a young soul planet, actually.
 
-[01:58:04] Unknown Speaker 50:  
+[01:58:04] Unknown Speaker 45:  
 Very few old souls actually reside on our planet.
 
 [01:58:09] Art Bell:  
@@ -1844,43 +1973,43 @@ Okay, now much better.
 [01:58:30] Caller 22 (Nadine):  
 Okay, well I practice Buddhism too. I'm an SGI member as well. Yay! Up here, yeah.
 
-[01:58:35] Unknown Speaker 51:  
+[01:58:35] Unknown Speaker 46:  
 Great.
 
 [01:58:35] Caller 22 (Nadine):  
 And I wanted to ask you. About 10 years ago, I used to go to a psychic in Colorado Springs, and she kept talking about world teachers, and one in particular that she would mention was Maitreya, saying that he would return. And she didn't really delve into it that much, but I just heard something on the radio today. I've been hearing things a little bit now, coming out talking about this Maitreya returning, being one, just one of the world teachers, one of many teachers. Oh,
 
-[01:59:01] Unknown Speaker 52:  
+[01:59:01] Unknown Speaker 47:  
 Huh.
 
 [01:59:02] Caller 22 (Nadine):  
 Do you know anything on that?
 
-[01:59:03] Unknown Speaker 52:  
+[01:59:03] Unknown Speaker 47:  
 I have not heard a thing about that. I psychically am feeling that that he won't, but that's just what I'm getting right now. Okay. There's a lot of talk about the second coming of Christ and the Antichrist and all this, and we feel that the Antichrist and the Antichrist will actually take form of six in six different bodies.
 
 [01:59:25] Caller 22 (Nadine):  
 Oh, really?
 
-[01:59:26] Unknown Speaker 52:  
+[01:59:26] Unknown Speaker 47:  
 Six different human beings. Huh? Yeah, within the next say eighty, eighty-five years.
 
 [01:59:31] Caller 22 (Nadine):  
 Wow.
 
-[01:59:32] Unknown Speaker 52:  
-We'll see evidence of that, but it will not be a single individual as such. Somebody we would recognize as a Jesus
+[01:59:32] Unknown Speaker 47:  
+We'll see evidence of that, but it will not be a single individual as such. Somebody we would recognize as a Jesus entity.
 
 [01:59:39] Caller 22 (Nadine):  
-Entity. Yeah.
+Yeah.
 
-[01:59:39] Unknown Speaker 52:  
-But the Maitreya thing-curious about that. I've never heard that of you, Art. Art.
+[01:59:39] Unknown Speaker 47:  
+But the Maitreya thing-curious about that. I've never heard that. Have you, Art? Art?
 
 [01:59:47] Art Bell:  
 Yeah.
 
-[01:59:47] Unknown Speaker 52:  
+[01:59:47] Unknown Speaker 47:  
 Oh, have you heard of the Maitreya thing?
 
 [01:59:49] Art Bell:  
@@ -1889,7 +2018,7 @@ Yes, I've heard of it, of course, but I don't know.
 [01:59:55] Caller 22 (Nadine):  
 Yeah, I was just curious if you had heard anything about that at all.
 
-[01:59:59] Unknown Speaker 52:  
+[01:59:59] Unknown Speaker 47:  
 Yeah, no, I I don't really see that as being a prominent occurrence in this coming millennium.
 
 [02:00:05] Art Bell:  
@@ -1901,7 +2030,7 @@ Yes, there is. He just woke up.
 [02:00:10] Art Bell:  
 All right, thank you very much.
 
-[02:00:11] Unknown Speaker 53:  
+[02:00:11] Unknown Speaker 48:  
 Very noisy.
 
 [02:00:14] Art Bell:  
@@ -1919,25 +2048,25 @@ Yeah, I was wondering if there'd be a disarmament of America.
 [02:00:23] Caller 23 (Doug):  
 Anytime.
 
-[02:00:23] Unknown Speaker 54:  
+[02:00:23] Unknown Speaker 49:  
 What's the question?
 
 [02:00:24] Art Bell:  
 He's wondering whether America is going to disarm.
 
-[02:00:32] Unknown Speaker 55:  
+[02:00:32] Unknown Speaker 50:  
 Yes, but not for many many decades. Maybe five decades.
 
 [02:00:39] Art Bell:  
 Five decades.
 
-[02:00:40] Unknown Speaker 55:  
+[02:00:40] Unknown Speaker 50:  
 Six decades exactly.
 
 [02:00:41] Art Bell:  
 So most of us will not see it in our lifetime.
 
-[02:00:44] Unknown Speaker 55:  
+[02:00:44] Unknown Speaker 50:  
 That's right.
 
 [02:00:46] Art Bell:  
@@ -1955,19 +2084,16 @@ First of all, the fault down by St. Louis is called the New Madrid Fault. You mi
 [02:00:59] Art Bell:  
 Some people say New Madrid.
 
-[02:01:00] Unknown Speaker 56:  
-Yeah.
+[02:01:00] Caller 24 (Mike):  
+Yeah. And next, secondly, what I was concerned with is any tips on how to get into an astral travel state and to talk to my guides and higher ups.
 
-[02:01:01] Caller 24 (Mike):  
-And next, secondly, what I was concerned with is any tips on how to get into an astral travel state and to talk to my guides and higher ups.
-
-[02:01:13] Unknown Speaker 57:  
+[02:01:13] Unknown Speaker 51:  
 I'm not an astral travel person, but I know that there are books written on that. And yeah, I don't specifically teach you.
 
 [02:01:21] Caller 24 (Mike):  
 Or any other tips for accessing your guides?
 
-[02:01:26] Unknown Speaker 57:  
+[02:01:26] Unknown Speaker 51:  
 Hello, connecting with guides. Did you say?
 
 [02:01:29] Art Bell:  
@@ -1985,14 +2111,11 @@ Your guides.
 [02:01:36] Art Bell:  
 Yes.
 
-[02:01:36] Unknown Speaker 57:  
+[02:01:36] Unknown Speaker 51:  
 The best way that I know is to just practice going into a very quiet meditative state and and just dialoguing and make get in the habit of asking questions and eventually you'll start sensing answers or hearing them as thoughts. And that's the best way-just practicing.
 
-[02:01:57] Unknown Speaker 58:  
-Ask for clarity on your mission, Mike, and ask for specifics as
-
-[02:02:02] Unknown Speaker 57:  
-To the direction you should be on or be taking in the near future, and specifics as to where you should be placed. And you will receive help. It's inevitable.
+[02:01:57] Unknown Speaker 52:  
+Ask for clarity on your mission, Mike, and ask for specifics as to the direction you should be on or be taking in the near future, and specifics as to where you should be placed. And you will receive help. It's inevitable.
 
 [02:02:12] Art Bell:  
 All right. Ask and you shall receive, East of the Rockies, you're on the air with the Jamison twins. Hi. Hello.
@@ -2012,11 +2135,8 @@ Okay.
 [02:02:26] Caller 25 (Jim):  
 I have a question, but I have something about the Miami Circle. Would they have any information about that? But let me say first, Art. I don't know if you know that just about 12, 14 hours ago, the state scientists have authenticated it to be 2,000 years old.
 
-[02:02:42] Unknown Speaker 59:  
-Well,
-
 [02:02:42] Art Bell:  
-That's actually, sir, that's a reaffirmation. They already had done carbon dating that took it back 2,000 years.
+Well, that's actually, sir, that's a reaffirmation. They already had done carbon dating that took it back 2,000 years.
 
 [02:02:49] Caller 25 (Jim):  
 Right. Well, and then they say that by today it will go beyond that even.
@@ -2024,13 +2144,16 @@ Right. Well, and then they say that by today it will go beyond that even.
 [02:02:53] Art Bell:  
 Yep, that's right. No, I'm well aware of that. Thank you. And that's a new report out today, but it's sort of a reaffirmation of an old report. Do you gals know what the Miami Circle is?
 
-[02:03:02] Unknown Speaker 60:  
-No, no, I'm sorry.
+[02:03:02] Unknown Speaker 53:  
+No.
+
+[02:03:02] Unknown Speaker 54:  
+No, I'm sorry.
 
 [02:03:03] Art Bell:  
 It's an ancient artifact that was found on land that was destined to be developed into some modern something or another, and they've stopped construction on it. So it's something that you might take a look at when you get a chance.
 
-[02:03:20] Unknown Speaker 60:  
+[02:03:20] Unknown Speaker 53:  
 Okay.
 
 [02:03:21] Art Bell:  
@@ -2043,46 +2166,52 @@ Hi there. Any chance of getting on the air?
 You are on the air, sir. When I said you're on the air with the Jamison twins, that's what it means.
 
 [02:03:32] Caller 26:  
-Okay. I just wanted to say I'd like them to generalize a little more on the upcoming events of national disasters or anything like that. I'm sort of making a list, and I'd like to elaborate on
+Okay. I just wanted to say I'd like them to generalize a little more on the upcoming events of national disasters or anything like that. I'm sort of making a list, and I'd like to elaborate on that.
 
 [02:03:45] Art Bell:  
-That, and you'd like to check it twice. All right, the upcoming disasters that you've chronicled.
+And you'd like to check it twice. All right, the upcoming disasters that you've chronicled.
 
-[02:03:52] Unknown Speaker 61:  
+[02:03:52] Unknown Speaker 55:  
 Okay, just briefly. Talking, are you talking about natural disasters?
 
 [02:03:58] Art Bell:  
 Well, natural and unnatural.
 
-[02:04:00] Unknown Speaker 61:  
+[02:04:00] Unknown Speaker 55:  
 And unnatural. Okay, yeah, we're seeing a lot of natural disasters in terms of earthquakes and hurricanes, blizzards and earthquakes coming up, especially within the next 10 to 12 years. A lot of activity like that because of the global warming. We are seeing various terrorist attacks on federal government, excuse me, federal buildings. Yeah, particularly South Carolina or Georgia,
 
 [02:04:30] Art Bell:  
 Really,
 
-[02:04:30] Unknown Speaker 61:  
+[02:04:30] Unknown Speaker 55:  
 By July 2002, and also the New York Trade Center, the World Trade Center, in 2002,
 
 [02:04:38] Art Bell:  
 Really,
 
-[02:04:39] Unknown Speaker 61:  
+[02:04:39] Unknown Speaker 55:  
 With something with a terrorist attack, and yeah, so that we've seen school shootings, December 99 in Washington, Detroit in May 2001, Texas in about six months, where six will die. Yeah. Also Houston, school shootings in Houston, Tennessee, Alabama, in 2002, Alabama, Boston, and Omaha. We're also seeing Nebraska, Nebraska in seven years. Sorry.
 
 [02:05:11] Art Bell:  
 So you're seeing a lot of that, I'm afraid.
 
-[02:05:12] Unknown Speaker 62:  
-Yes,
+[02:05:12] Unknown Speaker 56:  
+Yes.
 
-[02:05:13] Unknown Speaker 61:  
-Yeah, yeah. Tremendous amount of activity with the school shootings, school violence. There's an assassination attempt in 2004 or six, and again 2017 or 18. A very high likelihood of endangerment to the president, but I don't feel it'll be successful.
+[02:05:13] Unknown Speaker 55:  
+Yeah, yeah.
+
+[02:05:13] Unknown Speaker 56:  
+A tremendous amount of activity with the school shootings, school violence. There's an assassination attempt in 2004 or six, and again 2017 or 18. A very high likelihood of endangerment to the president, but I don't feel it'll be successful.
 
 [02:05:36] Art Bell:  
 Okay. You know, many times after something like this is said, I get a visit from the Secret Service, and I have to always go back and say, "Look, we were dealing with prophecy, somebody who had visions or whatever," and they go and they check it out and they say, "Thank you very much," but inevitably they get a visit.
 
-[02:05:56] Unknown Speaker 61:  
-So they can get you in trouble.
+[02:05:56] Unknown Speaker 56:  
+So they're listening.
+
+[02:05:56] Unknown Speaker 55:  
+Hope we didn't get you in trouble, Art.
 
 [02:05:58] Art Bell:  
 Wild card line. That's right. You're on the air with the Jamison sisters. Hello.
@@ -2138,25 +2267,22 @@ Okay.
 [02:06:48] Caller 27 (Marty):  
 And also for the twins, what do you foresee happening May third of two thousand when seven planets line up in the sign of Taurus?
 
-[02:06:58] Unknown Speaker 63:  
-Okay, good question. Around
+[02:06:58] Unknown Speaker 57:  
+Okay, good question. Around May of two thousand, we saw a possible stock market dive, a possible crash.
 
-[02:07:00] Caller 27 (Marty):  
-May of two thousand, we saw a possible stock market dive, a possible crash. It's a very chaotic time, Marty.
+[02:07:07] Unknown Speaker 58:  
+It's a very chaotic time, Marty.
 
 [02:07:09] Art Bell:  
 Huh.
 
-[02:07:09] Caller 27 (Marty):  
-May third is a powerful day,
-
-[02:07:12] Caller 27 (Marty):  
-Astrologically. I understand, and that is going to create tumult on this planet.
+[02:07:09] Unknown Speaker 58:  
+May third is a powerful day, astrologically, I understand, and that is going to create tumult on this planet.
 
 [02:07:17] Art Bell:  
 Well, I thought it was May fifth actually. I think it's May fifth of two thousand when all the planets align.
 
-[02:07:24] Unknown Speaker 63:  
+[02:07:24] Unknown Speaker 57:  
 Marty. Oh well.
 
 [02:07:26] Art Bell:  
@@ -2180,7 +2306,7 @@ KOGO, yes.
 [02:07:45] Caller 28 (James):  
 KOGO Radio. I'm really enjoying the program. I just wanted to see how the ladies felt about a couple of issues. I'll just give them all three out.
 
-[02:07:55] Unknown Speaker 64:  
+[02:07:55] Unknown Speaker 59:  
 Just a tiny bit louder, please.
 
 [02:07:57] Art Bell:  
@@ -2189,7 +2315,7 @@ Yeah.
 [02:07:58] Caller 28 (James):  
 Sure. I can just go ahead. I just wanted to get your opinion on a few things, and one was if you, what your feelings were about the John Bonnet murder.
 
-[02:08:08] Unknown Speaker 65:  
+[02:08:08] Unknown Speaker 60:  
 I was waiting for that question.
 
 [02:08:10] Caller 28 (James):  
@@ -2204,82 +2330,82 @@ Okay.
 [02:08:14] Art Bell:  
 One at a time.
 
-[02:08:15] Unknown Speaker 65:  
+[02:08:15] Unknown Speaker 60:  
 Yeah, one at a time. Well, we definitely saw the parents being involved. Yes. From the very beginning.
 
 [02:08:23] Caller 28 (James):  
 Wow. Okay. And the next.
 
-[02:08:24] Unknown Speaker 65:  
+[02:08:24] Unknown Speaker 60:  
 We don't feel they'll be convicted, however.
 
 [02:08:27] Caller 28 (James):  
 Yeah, that's kind of what I think too. The next one was, what? What do you think about the Egyptian pyramids and what they actually meant?
 
-[02:08:36] Unknown Speaker 65:  
+[02:08:36] Unknown Speaker 60:  
 Oh wow, that's pretty deep.
 
 [02:08:38] Art Bell:  
 Yes, it is.
 
-[02:08:41] Unknown Speaker 65:  
+[02:08:41] Unknown Speaker 60:  
 They were supposedly built by aliens, I believe, extraterrestrial energy in part. I mean, guided it.
 
 [02:08:50] Art Bell:  
 Oh. Well, that that may be. We know the Egyptians certainly had a hand in building it because.
 
-[02:08:56] Unknown Speaker 65:  
+[02:08:56] Unknown Speaker 60:  
 Oh yes.
 
 [02:08:56] Art Bell:  
 I've been to the graves of those who built it.
 
-[02:08:59] Unknown Speaker 65:  
+[02:08:59] Unknown Speaker 60:  
 Oh yes, Egyptians actually did, but there was ET guidance.
 
 [02:09:02] Art Bell:  
 Well, there was some kind of guidance because they could not have raised those stones. There's no way. Even the Egyptologists, the most conservative of them, say they don't have the slightest idea of how that was done. So you're saying there was intervention?
 
-[02:09:18] Unknown Speaker 65:  
+[02:09:18] Unknown Speaker 60:  
 Oh yes, yes, absolutely, absolutely.
 
 [02:09:20] Art Bell:  
 All right. Listen, ladies, it has been wonderful.
 
-[02:09:23] Unknown Speaker 65:  
+[02:09:23] Unknown Speaker 60:  
 Been a joy.
 
 [02:09:23] Art Bell:  
 I want to give your number out, and it's good until what? Ten o'clock Pacific time.
 
-[02:09:28] Unknown Speaker 65:  
+[02:09:28] Unknown Speaker 60:  
 10 p.m. Oh yeah.
 
 [02:09:29] Art Bell:  
 All right. Is area code three two three five one two five four two four? That's three two three five one two five four two four. Do you ladies have any plans to get on the internet?
 
-[02:09:44] Unknown Speaker 65:  
+[02:09:44] Unknown Speaker 60:  
 We've been on and off a couple times. We just we're still getting the website to get back on. When we have the web number, we will give it to you. The web
 
 [02:09:54] Art Bell:  
 Address.
 
-[02:09:55] Unknown Speaker 65:  
+[02:09:55] Unknown Speaker 60:  
 Address. Yes. We will give it to you, Art.
 
 [02:09:57] Art Bell:  
 So it is coming back then.
 
-[02:09:58] Unknown Speaker 65:  
+[02:09:58] Unknown Speaker 60:  
 Yes. In about a week.
 
 [02:10:00] Art Bell:  
 All right. Listen, if you suddenly pick up anything that is really going to happen in the very near term, right? I, you've got my number, and I sure would appreciate a call.
 
-[02:10:10] Unknown Speaker 65:  
+[02:10:10] Unknown Speaker 60:  
 Okay, we'll call you.
 
-[02:10:11] Unknown Speaker 66:  
+[02:10:11] Unknown Speaker 61:  
 You'll be the first one.
 
 [02:10:12] Art Bell:  
