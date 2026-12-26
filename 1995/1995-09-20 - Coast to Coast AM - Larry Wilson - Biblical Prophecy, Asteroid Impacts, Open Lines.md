@@ -2125,7 +2125,7 @@ This is Craig from Anchorage, Alaska.
 Hi, Craig.
 
 [02:58:41] Caller 24 (Craig):  
-Kill this thing. a great show tonight. I just had to call you, first time caller, and I just had to call you considering the subject and all. And I am a Bible scholar, and you had some questions about the end warnings and people predicting the time, and I'd like to reply to that.
+Kill this thing. A great show tonight. I just had to call you, first time caller, and I just had to call you considering the subject and all. And I am a Bible scholar, and you had some questions about the end warnings and people predicting the time, and I'd like to reply to that.
 
 [02:59:11] Art Bell:  
 Don't quote scripture.

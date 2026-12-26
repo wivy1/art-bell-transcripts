@@ -923,7 +923,7 @@ And what is the name of that company?
 I really couldn't tell you. It's been so long ago since I've done any business with them. It was on West Gwin Bay Road. That's about all I can tell you.
 
 [01:33:58] Art Bell:  
-All right, well maybe somebody. If you manage to find the name of the company, sir, by all means, let us know, and we'll definitely investigate. But again, it would seem almost impossible with the process that he described and the layering that you described in the microns. it just wouldn't seem to lend itself to that process, would it?
+All right, well maybe somebody. If you manage to find the name of the company, sir, by all means, let us know, and we'll definitely investigate. But again, it would seem almost impossible with the process that he described and the layering that you described in the microns. It just wouldn't seem to lend itself to that process, would it?
 
 [01:34:22] Linda Moulton Howe:  
 Well, we need to learn more. It doesn't make sense to me. But then this is one of the areas that Brent and I talked about doing more research on this impact bonding, this explosive bonding, and so I'll see what more I can learn.
