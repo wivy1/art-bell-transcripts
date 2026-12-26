@@ -2338,7 +2338,7 @@ But you could see the definition of his clothes. I used to look at Sears catalog
 Yes, yes.
 
 [03:35:06] Caller 23:  
-I love looking at that. I know the clothes style, and he was wearing clothes from like the late forties, and he was standing there. He was about five foot four, and I and it didn't really. I didn't really freak out at a haziness and how the fuzziness was. But the thing when I saw the tree branches wrong, I went. I freaked out. You can see the detail-the short collar and him standing there.
+I love looking at that. I know the clothes style, and he was wearing clothes from like the late forties, and he was standing there. He was about five foot four, and I and it didn't really. I didn't really freak out at a haziness and how the fuzziness was. But the thing, when I saw the tree branches through him, I went- I freaked out. You could see the detail-the short collar and him standing there.
 
 [03:35:24] Art Bell:  
 I agree, sir. I would too. I mean, that would totally tear it for me.

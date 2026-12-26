@@ -1474,11 +1474,17 @@ Hi, Dave.
 [02:32:48] Caller 5 (Dave):  
 Hey, one thing about having sex in space. I think I'd want a padded room or a helmet, because I don't know about you guys, but I'd be slamming all around that room.
 
-[02:32:57] Gene Meyers:  
-Well, that's what bungee cords are for.
+[02:32:56] Gene Meyers:  
+Yeah.
 
-[02:32:59] Caller 5 (Dave):  
-Listen, Gene, I had a question about the logistics of the turnaround time. I know with a shuttle, I remember right, it takes about seven months or almost up to a year to turn one shuttle around. Is that right?
+[02:32:57] Art Bell:  
+Well-
+
+[02:32:57] Gene Meyers:  
+That's what bungee cords are for.
+
+[02:33:01] Caller 5 (Dave):  
+Bungee cords, huh? Listen, Gene, I had a question about the logistics of the turnaround time. I know with a shuttle, I remember right, it takes about seven months or almost up to a year to turn one shuttle around. Is that right?
 
 [02:33:21] Gene Meyers:  
 It's pretty long, and they've gotten it down now to about four. I think four or five months is the shortest for each one of the four shuttles that they have. But that's one of the reasons I keep talking about the second generation shuttles. They know exactly why it takes so long to you know recondition these things and get them ready for flight, and they would design a lot of those time consuming operations out of the second generation shuttles. Well, the goal would be to have a turnaround time of one to two weeks.

@@ -1060,19 +1060,52 @@ In other words, you were getting down to where you were saying-
 It's dishonest.
 
 [01:23:30] Art Bell:  
-Well, you were saying on an individual basis, you know, that's their choice. But I wanted to make it clear again that you did say that that you were against the entire concept. I said again. Okay. Okay. Fair enough, man. Right. Go ahead.
+Well, you were saying on an individual basis, you know, that's their choice. But I wanted to make it clear again that you did say that that you were against the entire concept.
 
-[01:23:44] Emmanuel McLittle:  
-May I just say that you, lady, if I live next door to you, yes, sir. We're friends.
+[01:23:41] Emmanuel McLittle:  
+I'll say it again.
+
+[01:23:42] Art Bell:  
+Okay.
+
+[01:23:42] Caller 4:  
+Right.
+
+[01:23:42] Art Bell:  
+Okay. Fair enough, ma'am.
+
+[01:23:43] Caller 4:  
+Right, right.
+
+[01:23:43] Art Bell:  
+Go ahead.
+
+[01:23:44] Caller 4:  
+May I just say that-
+
+[01:23:45] Emmanuel McLittle:  
+But now you, lady, if I live next door to you,
+
+[01:23:49] Caller 4:  
+Yes, sir.
+
+[01:23:49] Emmanuel McLittle:  
+And we were friends,
 
 [01:23:50] Caller 4:  
-Oh,
+Oh, I'm sure we should be, sir.
 
 [01:23:50] Emmanuel McLittle:  
-I'm sure we should be, sir. That changed because you married. Outside your rights. Right.
+Our friendship would not change because you married outside your race.
 
 [01:23:55] Caller 4:  
-No. But I understand. But don't you feel? Let me tell you that that I have an 18-year-old son who is black, a 17-year-old daughter who is white, and we have a 12-year-old who is a little bit of everything.
+Right. No-
+
+[01:23:55] Emmanuel McLittle:  
+It's something that I wouldn't do, that's all.
+
+[01:23:56] Caller 4:  
+But I understand. But don't you feel? Let me tell you that that I have an 18-year-old son who is black, a 17-year-old daughter who is white, and we have a 12-year-old who is a little bit of everything.
 
 [01:24:07] Emmanuel McLittle:  
 Yes,

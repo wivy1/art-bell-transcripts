@@ -811,10 +811,16 @@ They wouldn't put it on.
 Well, yeah, but but you see, a vampire really could be anywhere. A vampire could be on the internet. A vampire could be in a club. A vampire could be somebody you'd meet in the grocery store. For all I know.
 
 [01:16:03] Caller 13 (Robert):  
-No, this is voodoo country. Vampire. I know it is, like in our
+No, this is voodoo country. Vampire.
+
+[01:16:05] Art Bell:  
+I know it is.
+
+[01:16:06] Caller 13 (Robert):  
+Like in our voodoo country.
 
 [01:16:06] Art Bell:  
-Voodoo. I know, I know it is. Yeah,
+Yeah, I know, I know it is. Yeah, I know.
 
 [01:16:08] Caller 13 (Robert):  
 Because we're protected by that by all the gree gree around the place, supposedly.

@@ -1970,13 +1970,31 @@ Thank you. All right, now listen. Be calm. Take a deep breath. What is it in the
 My structure for a debate would be Major Ed Dames and Peter Gersten.
 
 [04:06:03] Art Bell:  
-Yeah, I already heard that. I heard that. Versus. You already said this. I asked you what in that book calls for a debate. What do they say in that book that calls for a debate?
+Yeah,
+
+[04:06:03] Caller 8:  
+Versus-
+
+[04:06:03] Art Bell:  
+I already heard that.
+
+[04:06:04] Caller 8:  
+Versus-
+
+[04:06:04] Art Bell:  
+I heard that.
+
+[04:06:05] Caller 8:  
+Versus-
+
+[04:06:05] Art Bell:  
+You already said this. I asked you what in that book calls for a debate. What do they say in that book that calls for a debate?
 
 [04:06:12] Caller 8:  
-Well, we're running out of time. We're coming down. We sure are.
+Well, we're running out of time. We're coming down to the end of time.
 
 [04:06:15] Art Bell:  
-We sure are. If you don't get to it, so I'm asking you again, what is it they say that calls for?
+We sure are. We sure are if you don't get to it, so I'm asking you again, what is it they say that calls for a debate?
 
 [04:06:20] Caller 8:  
 Can I ask you one question, Art? Remember when Richard Hoagland went against-

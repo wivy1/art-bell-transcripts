@@ -1802,7 +1802,13 @@ Genesian. I am strega. I'm a Tuscany witch.
 All right.
 
 [01:48:41] Evelyn Paglini:  
-It's one of the most ancient religions on the planet, long before the Druids and the Celts of Northern Europe, Southern Europe had its own traditions, and one of them was the strega. Really. And I am very proud of the heritage that I have.
+It's one of the most ancient religions on the planet, long before the Druids and the Celts of Northern Europe, Southern Europe had its own traditions, and one of them was the strega.
+
+[01:48:54] Caller 16:  
+Strega.
+
+[01:48:55] Evelyn Paglini:  
+And I am very proud of the heritage that I have.
 
 [01:49:01] Caller 16:  
 Do you? Is there any anything in that background relevant to Sirius?

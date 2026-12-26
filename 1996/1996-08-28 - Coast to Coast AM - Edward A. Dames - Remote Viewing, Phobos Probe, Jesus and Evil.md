@@ -749,10 +749,10 @@ Hmm.
 And my second question was if they have ever looked into is there going to be a cure for AIDS?
 
 [01:06:44] Art Bell:  
-All right. Thank you. Good question. Alcatraz first. Did they make it, Major? You know, never,
+All right. Thank you. Good question. Alcatraz first. Did they make it, Major? You know anything about-
 
 [01:06:52] Edward A. Dames:  
-Never spend any time with escapees and Alcatraz. Lots of time with AIDS.
+Never, never spend any time with escapees and Alcatraz. Lots of time with AIDS.
 
 [01:06:56] Art Bell:  
 Lots of time with AIDS. All right, that yes, it's a good question. What can you tell us about AIDS? A million rumors, a million conspiracy theories. What- what do you- what do you know?
@@ -1235,10 +1235,10 @@ There is no way you can cause any physical manifestation. You can't cause me to 
 No, this is an entirely passive act. What you're talking about is psychokinesis, telekinesis, and other things that we cover in our in our our first couple of days of lectures in class, and have nothing to do with technical remote viewing.
 
 [01:49:14] Art Bell:  
-All right, here's an old item that I've been interested in for years, with more than just passing interest. Ouija boards. Ouija boards are are they simply a sort of a door that opens, or or is it that people? Is there anything to a Ouija board, or is it the mindset that people get into when they use them? Or what can you tell
+All right, here's an old item that I've been interested in for years, with more than just passing interest. Ouija boards. Ouija boards are are they simply a sort of a door that opens, or or is it that people? Is there anything to a Ouija board, or is it the mindset that people get into when they use them? Or what can you tell us? Anything?
 
 [01:49:43] Edward A. Dames:  
-Us? Anything? Let me regress to a point just for a moment, and then is we haven't seen any bad Grays so far. Anything that we would say bad.
+Let me regress to a point just for a moment, and that is that we haven't seen any bad Grays so far. Anything that we would say bad.
 
 [01:49:51] Art Bell:  
 Bad, all right.

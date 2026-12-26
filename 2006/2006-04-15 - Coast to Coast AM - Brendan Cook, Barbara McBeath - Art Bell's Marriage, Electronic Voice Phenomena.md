@@ -2494,7 +2494,7 @@ I mean that was
 In the same building.
 
 [02:12:44] Caller 13:  
-All concepted to the prostitution, and that was one. That was my question. And for a comment, the one about love, I kind of heard about the sound that sounded like that. My husband's the best lover, something that effect. No,
+All concepted to the prostitution, and that was one. That was my question. And for a comment, the one about love, I kind of heard about the sound that sounded like that. My husband's the best lover, something to that effect. No,
 
 [02:13:03] Brendan Cook:  
 Now that's interesting that you say that because the first time I heard it, that's what I thought. I thought I heard something husband lover.
