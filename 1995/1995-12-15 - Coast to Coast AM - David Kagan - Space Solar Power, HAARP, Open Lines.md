@@ -872,16 +872,34 @@ All right. But what about clouds? Now clouds are moisture laden.
 Yes, they are.
 
 [01:10:06] Art Bell:  
-Right. So on a cloudy day, this beam coming down through the clouds would do what?
+Right.
+
+[01:10:07] David Kagan:  
+They will-
+
+[01:10:07] Art Bell:  
+So on a cloudy day, this beam coming down through the clouds would do what?
 
 [01:10:12] David Kagan:  
-The beam will dissipate the molecules of the clouds, and that gets along gets back to what we're talking about earlier about cloud dynamics, modifying cloud dynamics. It will dissipate the cloud. It the intensity we're talking about will dissipate the water molecules within the cloud, and however you will see in the daylight hours. If it is an overcast day, you will see a breakup of the clouds by the microwave beam. Now, this is established fact. This did occur just the during that Aristable radio telescope facility test, ionosphere test that was conducted in '83, and it probably occurred in Alaska with the HAARP. With the
+The beam will dissipate the molecules of the clouds, and that gets along- gets back to what we're talking about earlier about cloud dynamics, modifying cloud dynamics. It will dissipate the cloud. It- the intensity we're talking about will dissipate the water molecules within the cloud.
+
+[01:10:32] Art Bell:  
+Huh.
+
+[01:10:32] David Kagan:  
+And however, you will see in the daylight hours, if it is an overcast day, you will see a breakup of the clouds by the microwave beam. Now, this is established fact. This did occur just during that Arecibo radio telescope facility test, ionospheric test that was conducted in '83, and it probably occurred in Alaska with the HAARP. With the
 
 [01:10:57] Art Bell:  
 HAARP project, if
 
 [01:10:57] David Kagan:  
-There were any ground-based observers that had were able to report the fact to the press, it would have been observed. Now, as far as we know, microwaves are invisible. You look at your oven, you turn it on, you don't see anything in there. But what will be visible in regards to the solar power satellite will be the structure itself in space. These specular reflections; these are the incident sunlight reflections that will occur just from sunlight and reflecting off the enormous solar cell arrays. It will be to such an extent that each one of these ultimate-sized satellites will produce the equivalent in light output to a quarter moon.
+There were any ground-based observers that had were able to report the fact to the press, it would have been observed. Now, as far as we know, microwaves are invisible. You look at your oven, you turn it on, you don't see anything in there. But what will be visible in regards-
+
+[01:11:13] Art Bell:  
+True.
+
+[01:11:14] David Kagan:  
+To the solar power satellite will be the structure itself in space. These specular reflections; these are the incident sunlight reflections that will occur just from sunlight and reflecting off the enormous solar cell arrays. It will be to such an extent that each one of these ultimate-sized satellites will produce the equivalent in light output to a quarter moon.
 
 [01:11:42] Art Bell:  
 Oh, you're kidding! It'll be as bright as-
@@ -968,13 +986,13 @@ Yes.
 What would be the likely result?
 
 [01:15:39] David Kagan:  
-From my readings, from my studying of the the EPH solar power satellite terrestrial impact. The there is a possibility that a the microwave beam intensity at full power could possibly break up a hurricane to a certain extent. However, the
+From my readings, from my studying of the EPH solar power satellite terrestrial impact, there is a possibility that the microwave beam intensity at full power could possibly break up a hurricane to a certain extent. However, the dynamic-
 
 [01:16:01] Art Bell:  
-Opposite the opposite is also possible, isn't it? In other words, a hurricane feeds from heat energy and pulls water from the ocean.
+Opposite- the opposite is also possible, isn't it? In other words, a hurricane feeds from heat energy and pulls water from the ocean.
 
 [01:16:10] David Kagan:  
-Yes, the there is a certain the there there is a disagreement in on meteorologists as to the exact precise effect of a microwave power beam on hurricanes. There on the one hand, it could break up the water molecules making up the cloud systems. On the other hand, as you say, these hurricanes do feed on terrestrial heat. Now, the
+Yes, there is a certain- there is a disagreement in- on meteorologists as to the exact precise effect of a microwave power beam on hurricanes. There- on the one hand, it could break up the water molecules making up the cloud systems. On the other hand, as you say, these hurricanes do feed on terrestrial heat. Now, the-
 
 [01:16:40] Art Bell:  
 If it actually were to reach the water below it, it would in fact boil the water.
@@ -2093,22 +2111,16 @@ Mm-hmm.
 It's like that.
 
 [02:33:50] Caller 13 (Tom):  
-Well, wouldn't you think if you were dealing with a live body, you would have
+Well, wouldn't you think if you were dealing with a live body, you would have-
 
 [02:33:54] Art Bell:  
-Little chunks, and you know.
+Little chunks and, you know.
 
 [02:33:56] Caller 13 (Tom):  
-Yeah, I mean tissue that you would have to meaty
+Yeah, I mean, tissue that you would have to-
 
 [02:33:58] Art Bell:  
-Pieces
-
-[02:33:59] Caller 13 (Tom):  
-And
-
-[02:34:00] Art Bell:  
-Noodles.
+Little meat- meaty pieces and noodles.
 
 [02:34:02] Caller 13 (Tom):  
 Yeah, but that's my point. Wouldn't you? Wouldn't you think if you were?
@@ -2507,7 +2519,7 @@ Take care. Bristol, Tennessee. Yeah, there's CC&R as well. I live in a little ar
 Hi, Art. Sue here.
 
 [02:53:03] Art Bell:  
-Hello, Sue. There.
+Hello, Sue there.
 
 [02:53:06] Caller 19 (Sue):  
 I got alarmed at a fax you got a little while back about humans are the only ones that allow their weak to live
@@ -2522,16 +2534,28 @@ Yes,
 That's right.
 
 [02:53:16] Caller 19 (Sue):  
-To me, that strikes of Nazi Germany, fascism, and I was wondering, you know, who that individual thought the defined as the weak, the ones that didn't have the money, or I mean, in this case, not it wouldn't be the Jews, but the ones that didn't have the money and the power, or
+To me, that strikes of Nazi Germany, fascism, and I was-
+
+[02:53:23] Art Bell:  
+Mm.
+
+[02:53:23] Caller 19 (Sue):  
+Wondering, you know, who that individual thought the- defined as the weak. The ones that didn't have the money? Or, I mean, in this case, not- it wouldn't be the Jews, but the ones that didn't have the money and the power?
 
 [02:53:34] Art Bell:  
-the liberals. No, I wouldn't think that's what the person meant. I would think they meant perhaps the deformed, the crippled,
+Mm-
+
+[02:53:35] Caller 19 (Sue):  
+Or the liberals?
+
+[02:53:36] Art Bell:  
+No, I wouldn't think that that's what the person meant. I would think they meant perhaps the deformed, the crippled-
 
 [02:53:46] Caller 19 (Sue):  
-people with bad backs,
+People with bad backs.
 
 [02:53:47] Art Bell:  
-people with bad backs, yeah, diseases, that sort of thing, who are born weak, who might not, without heroic means, you know, and machines and so forth, survive.
+People with bad backs, yeah. Diseases, that sort of thing, who are born weak, who might not, without heroic means, you know, and machines and so forth, survive.
 
 [02:53:59] Caller 19 (Sue):  
 Well, I mean, you know that how shallow that is, shallow thinking to me.
@@ -2567,22 +2591,22 @@ Okay, well, no, you're absolutely right. I have no argument with you. On the oth
 You don't want a what?
 
 [02:55:03] Art Bell:  
-I don't want to be called a Nazi. I want to be able to start my weekend
+I don't want to be called a Nazi. I want to be able to start my weekend-
 
 [02:55:06] Caller 19 (Sue):  
-You mean
+You mean-
 
 [02:55:07] Art Bell:  
-this weekend without being called
+This weekend without being called-
 
 [02:55:07] Caller 19 (Sue):  
-If you would give your
+If you would give your-
 
 [02:55:08] Art Bell:  
 People always call me a Nazi.
 
 [02:55:09] Caller 19 (Sue):  
-ideas on natural selection, you might. Someone might think you are a Nazi.
+Ideas on natural selection, you might- someone might think you are a Nazi? Is that what-
 
 [02:55:12] Art Bell:  
 Absolutely, even you would. You know, you would.

@@ -272,22 +272,22 @@ It's a fort port.
 Yep. And the container ship is headed for the Antarctic. Now I have tried all day through various sources in the States to confirm this, and it's very, very difficult. Nobody seems to want to talk. My first order of business is, if anybody's listening from Port Hueneme, would you give Art a call or send an email or send a fax to Enterprise and let us know that this ship did depart at midnight last night Pacific time, which is literally when we were on the air?
 
 [00:27:14] Art Bell:  
-Yeah, let's have your fax number.
+Yeah, let's have your fax number, Rich-
 
 [00:27:16] Richard C. Hoagland:  
-Fax is 505
+Fax is 505.
 
 [00:27:17] Art Bell:  
-505
+505\.
 
 [00:27:18] Richard C. Hoagland:  
-286
+286\.
 
 [00:27:19] Art Bell:  
-286
+286\.
 
 [00:27:19] Richard C. Hoagland:  
-6130
+6130\.
 
 [00:27:21] Art Bell:  
 6130\. Okay.
