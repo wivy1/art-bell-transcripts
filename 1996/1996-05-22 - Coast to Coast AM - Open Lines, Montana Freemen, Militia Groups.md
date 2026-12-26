@@ -1332,7 +1332,7 @@ And these people, they just decide that they don't want to pay bills anymore. An
 I am. I am. I have been. It's like you know. You heard the guy in the debate arguing about. He went from mortgages to the Federal Reserve determining the interest rate and telling the bank, which is a slave in the middle, collecting and usury and your money and all the rest. What a bunch of total, undiluted crap. The fact of the matter is, nobody's arm is twisted to go sign a mortgage agreement.
 
 [01:35:54] Caller 16:  
-Yeah, that's what I was. I was hoping the other guy would say. Well, that that he was saying, you know, well, you know, when you pay the mortgage by line, the other guy should have told him right away. Then don't go sign the mortgage.
+Yeah, that's what I was- I was hoping the other guy would say. Well, that that he was saying, you know, well, you know, when you pay the mortgage by line, the other guy should have told him right away. Then don't go sign the mortgage.
 
 [01:36:07] Art Bell:  
 There you are,

@@ -1250,7 +1250,7 @@ In a way, and I, yeah, I think that's a fair statement. But they never kind of t
 So when you say that we're going to meet, I want to be clear. You're essentially saying we're going to meet those who created us. Are you saying we're going to do that through our own action rather than some sudden appearance?
 
 [01:40:36] James Gardner:  
-Yeah, we're going to create. We're going to create. And I use this metaphorically. We're going to create the mind of God. We're going to. We're going to create the capacity to replicate the universe. That's my. That's my theory. That's. I call it the selfish biocosm hypothesis.
+Yeah, we're going to create. We're going to create. And I use this metaphorically. We're going to create the mind of God. We're going to. We're going to create the capacity to replicate the universe. That's my- that's my theory. That's. I call it the selfish biocosm hypothesis.
 
 [01:40:54] Art Bell:  
 Sounds selfish.

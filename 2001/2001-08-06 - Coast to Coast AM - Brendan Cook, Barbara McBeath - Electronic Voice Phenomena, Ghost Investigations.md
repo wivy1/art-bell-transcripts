@@ -287,7 +287,7 @@ Okay. All right. Well, that that explains that. It doesn't explain why this cat 
 Right. Well, maybe the cat didn't like water, right?
 
 [00:32:25] Art Bell:  
-Maybe the cat. Maybe there was something. Well, there's cats and there's birds, and birds and. Birds and cats have traditionally not had a good relationship, so maybe the cat thought the bird sprayed him.
+Maybe the cat. Maybe there was something. Well, there's cats and there's birds, and birds and- birds and cats have traditionally not had a good relationship, so maybe the cat thought the bird sprayed him.
 
 [00:32:41] Caller 5:  
 Yeah, or maybe he thought the bird was doing something to his owner. Maybe something like that.

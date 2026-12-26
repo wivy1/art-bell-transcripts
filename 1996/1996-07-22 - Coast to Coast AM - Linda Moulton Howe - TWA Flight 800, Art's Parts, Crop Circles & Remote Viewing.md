@@ -2222,7 +2222,7 @@ No, I can understand that, but I would have expected to hear somebody mention so
 No, it's a good point, sir. And the reporting on this has been all mixed up. Thank you very much for the call. All mixed up. Yes, no. Yes, no. Yes, no. I wish they could get that together. On my international line, you're on the air. Where are you calling from, please?
 
 [01:54:30] Caller 30 (Tom):  
-Art, I'm in. I'm in Stockholm right now, but I'm in California.
+Art, I'm in- I'm in Stockholm right now, but I'm in California.
 
 [01:54:34] Art Bell:  
 I I beg your pardon?

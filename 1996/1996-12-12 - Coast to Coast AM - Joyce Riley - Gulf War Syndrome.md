@@ -2646,7 +2646,7 @@ Very bad.
 Well, I don't know. Yeah, I didn't have any fear about it. It was just really fascinating. And when I put it up on the email list with other people, I received about five or six people that had the same kind of thing happen. One, especially from a guy named Dean in Arizona, mentioned that he was a college professor and he went down to a deal where where there was a like an Indian shaman or whatever, and what he did is he had like about twenty or so people in the room, and he rubbed like an eagle feather in his hand just back and forth, you know, like you would roll a cigarette or whatever in his hand, just really fast, and everybody in the room heard it, and they were all in kind of a meditative state. I'm just wondering, you know, maybe to toss it out on the old airwaves here, if if you know, because it seems that it's not that uncommon. So I thought maybe we could toss it out there and see if other people-
 
 [03:26:57] Art Bell:  
-Anybody else has experienced it. All right, sure, the beating of wings, the beating of wings. Any of the rest of you heard that? Not nearly so disturbing as the clump of the. of the four horsemen, but disturbing nevertheless. East of the Rockies, you're on the air. Hello.
+Anybody else has experienced it. All right, sure, the beating of wings, the beating of wings. Any of the rest of you heard that? Not nearly so disturbing as the clump of the- of the four horsemen, but disturbing nevertheless. East of the Rockies, you're on the air. Hello.
 
 [03:27:19] Caller 48 (Charles):  
 Good morning, Art.

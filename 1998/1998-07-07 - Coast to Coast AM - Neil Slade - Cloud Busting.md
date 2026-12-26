@@ -1469,7 +1469,7 @@ You're definitely into me, me, me. Now, extrasensory and paranormal abilities ar
 Well said. So in a moment of greed induced craps throwing, you're not very likely to be accessing those higher areas.
 
 [01:36:43] Neil Slade:  
-You can't. There's. It's like. It's like driving backwards and forwards at the same time.
+You can't. There's. It's like- it's like driving backwards and forwards at the same time.
 
 [01:36:48] Art Bell:  
 I understand.

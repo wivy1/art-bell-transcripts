@@ -1749,7 +1749,7 @@ All right. Has there ever been any two-way contact with extraterrestrials? Any d
 All right.
 
 [01:27:30] Wayne Green:  
-Not by. Not by me. I don't know of any by radio. I don't think they use radio, but we have some fairly good documentation on contacts with ETs by mind and by about the Rodi's tapes system, and there are a number of places around the world where they are doing this and having some amazing results.
+Not by- not by me. I don't know of any by radio. I don't think they use radio, but we have some fairly good documentation on contacts with ETs by mind and by about the Rodi's tapes system, and there are a number of places around the world where they are doing this and having some amazing results.
 
 [01:27:56] Art Bell:  
 Again, I was talking to a theoretical physicist the other night, and I talked to people from SETI, and you know even they agree, Wayne, that in the larger picture of any developing civilization, the amount of time that that civilization would use radio and television as a means of communication would be, in a larger scheme of things, the blink of an eye.

@@ -2784,7 +2784,7 @@ And no one made any mention. Well, I guess it must have been a fault with my rea
 Could be. No, I have had no other reports, and believe me, if there had been a problem right there, I would have never heard the end of it.
 
 [02:52:08] Caller 35:  
-Well, that was. I woke up. I heard the last hour of that show on PHT Live, and I was. I was very curious. I didn't. I was unable to hear anything more about that shooting incident.
+Well, that was. I woke up. I heard the last hour of that show on PHT Live, and I was- I was very curious. I didn't. I was unable to hear anything more about that shooting incident.
 
 [02:52:19] Art Bell:  
 Well, it was described in great detail. Your best bet now, if you have a computer, would be you know go listen to it on your computer.

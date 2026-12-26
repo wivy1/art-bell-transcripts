@@ -1729,7 +1729,7 @@ Well, I missed her two hours. No, I woke up at midnight. She wasn't on at midnig
 Oh yes, she was. You must be down in Phoenix.
 
 [02:21:26] Caller 25:  
-No, no, I'm in. I'm in Las Vegas.
+No, no, I'm in- I'm in Las Vegas.
 
 [02:21:28] Art Bell:  
 Las Vegas.

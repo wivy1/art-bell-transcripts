@@ -146,7 +146,7 @@ To. Well, you see, the reason that I believe, and I have to say at this point, I
 Right.
 
 [00:15:34] Joyce Riley:  
-There were biologicals and chemicals that rained down on our troops. Now all I have to tell you, I even have the transfer information of the. of the batch numbers that were shipped to Saddam Hussein, as well as the companies that provided the biologicals to Saddam Hussein. This information can be obtained. One can study it and determine it. But the problem is, the Pentagon has known this since 1991. This information has been available. It has been withheld from the American public.
+There were biologicals and chemicals that rained down on our troops. Now all I have to tell you, I even have the transfer information of the- of the batch numbers that were shipped to Saddam Hussein, as well as the companies that provided the biologicals to Saddam Hussein. This information can be obtained. One can study it and determine it. But the problem is, the Pentagon has known this since 1991. This information has been available. It has been withheld from the American public.
 
 [00:16:06] Art Bell:  
 George Bush said, "If during the course of the Gulf War, and this was just prior to the beginning of it, they were to use biologicals or chemicals, we would respond with nuclear weapons." Do you recall that?

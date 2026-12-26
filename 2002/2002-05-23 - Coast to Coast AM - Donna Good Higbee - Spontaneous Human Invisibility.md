@@ -1829,7 +1829,7 @@ Gee, is there? I wonder if there's any way, you know, to go to a photo lab. And 
 Oh, I wonder.
 
 [02:40:13] Art Bell:  
-And look for. Look for I don't know what, but authenticate I guess the fact that. He actually disappeared, as opposed to a an anomaly of film that I couldn't could even begin to think about explaining.
+And look for- look for I don't know what, but authenticate I guess the fact that. He actually disappeared, as opposed to a an anomaly of film that I couldn't could even begin to think about explaining.
 
 [02:40:31] Donna Good Higbee:  
 Right. Well, maybe there's some way of using, and I don't know. I'm just throwing this out, but using Kirlian photography that can pick up auras. Maybe there's some way of using some method to do with that.

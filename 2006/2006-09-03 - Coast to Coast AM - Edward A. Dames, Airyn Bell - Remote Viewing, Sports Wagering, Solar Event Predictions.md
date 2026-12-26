@@ -1337,7 +1337,7 @@ Ah, that one I cannot answer. But the obvious answer to that would be on the sun
 Okay.
 
 [02:29:24] Art Bell:  
-Okay. So that's about. That's about the best I can do.
+Okay. So that's about- that's about the best I can do.
 
 [02:29:28] Caller 20:  
 Okay. Thank you.
