@@ -2292,61 +2292,49 @@ George in Tennessee says, "Art, I understand your concern that you are not getti
 
 Now maybe George has it right. Maybe we have been subjected to one scandal after another, after another, after another, to the point that we're all getting a little numb. Is that possible? First time caller line, you're on the air. Hi.
 
-[02:02:10] Caller 41:  
+[02:02:10] Caller 41 (Angel Eyes):  
 I'll be darned! I won the lottery.
 
 [02:02:11] Art Bell:  
-Yes, you did.
+Yes, you did. Wel-
 
-[02:02:13] Caller 41:  
-Hey, Art, how you doing?
-
-[02:02:14] Art Bell:  
-This
-
-[02:02:14] Caller 41:  
-Is
+[02:02:13] Caller 41 (Angel Eyes):  
+Hey, Art, how you doing? This is Angel Eyes.
 
 [02:02:15] Art Bell:  
-Eyes. Yes, sir. Listen,
+Yes, sir.
 
-[02:02:17] Caller 41:  
-I love your show. I just want to ask you two questions. Well, have you seen the new flyer out there? It's a joke about Bill Clinton and the chupacabra.
+[02:02:17] Caller 41 (Angel Eyes):  
+Listen, I love your show. I just want to ask you two questions. Well, have you seen the new flyer out there? It's a joke about Bill Clinton and the chupacabra.
 
 [02:02:29] Art Bell:  
 I believe I have. Yes.
 
-[02:02:30] Caller 41:  
-Okay. It's got an FBI thing on there for people who haven't seen it. It's got Bill Clinton to the right and the chupa on the left, and it says, "Will the real Bill Clinton please stand up?"
-
-[02:02:42] Art Bell:  
-And
-
-[02:02:43] Caller 41:  
-It says, "Wanted by the FBI for sucking the lifeblood out of society."
+[02:02:30] Caller 41 (Angel Eyes):  
+Okay. It's got an FBI thing on there for people who haven't seen it. It's got Bill Clinton to the right and the chupa on the left, and it says, "Will the real Bill Clinton please stand up?" And it says, "Wanted by the FBI for sucking the lifeblood out of society."
 
 [02:02:47] Art Bell:  
 Yes.
 
-[02:02:48] Caller 41:  
+[02:02:48] Caller 41 (Angel Eyes):  
 Okay. And number two, Art, did you know that guy that the other night that called you about? Oh, I don't know. He was talking about something about something about some weird language or something that was sent to you.
 
 [02:03:04] Art Bell:  
 Yes.
 
-[02:03:04] Caller 41:  
+[02:03:04] Caller 41 (Angel Eyes):  
 Was that was was there anything to that or?
 
 [02:03:07] Art Bell:  
 Well, I haven't found it yet, so I don't know.
 
-[02:03:09] Caller 41:  
+[02:03:09] Caller 41 (Angel Eyes):  
 Okay, so it's may it may or may not be legit.
 
 [02:03:14] Art Bell:  
 Right.
 
-[02:03:15] Caller 41:  
+[02:03:15] Caller 41 (Angel Eyes):  
 Okay. Well, Art, I love your show, man.
 
 [02:03:17] Art Bell:  

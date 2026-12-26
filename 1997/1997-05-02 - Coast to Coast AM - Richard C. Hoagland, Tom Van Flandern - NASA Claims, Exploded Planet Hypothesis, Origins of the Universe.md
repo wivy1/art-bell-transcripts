@@ -193,10 +193,13 @@ Well that was where I was going. Is a planet blowing up some sort of? Do you ima
 [00:16:35] Richard C. Hoagland:  
 60s, and I'm going to do tonight what I do a lot of times. I will not answer your question directly because I have to give background. Like a lawyer, I have to lay foundation. In the 1960s, the U.S. Timing Service, the Naval Observatory where Tom worked, was looking for a better clock. Right, and they wound up inventing the maser and the laser. All right, and then about what? 10 years later, Tom, we found in interstellar space with radio astronomy that nature had already invented the maser and the laser. Under very unique natural conditions, these incredibly precise mechanisms to generate radio waves and light ordered, all in step, coherent is the term, can be created by nature. 
 
-So whatever humans or intelligence can create in the way of a technology, we usually find that at some point the universe has figured out how to do it first before we thought of it. So if in fact an intelligence and it's almost like an oxymoron to think of intelligence blowing up its own planet, figured out a technology to blow up planets, then the odds are that the universe itself already has figured out how to blow up. All right. Either way, we
+So whatever humans or intelligence can create in the way of a technology, we usually find that at some point the universe has figured out how to do it first before we thought of it. So if in fact an intelligence and it's almost like an oxymoron to think of intelligence blowing up its own planet, figured out a technology to blow up planets, then the odds are that the universe itself already has figured out how to blow up.
 
-[00:17:49] Richard C. Hoagland:  
-Need to know.
+[00:17:47] Art Bell:  
+All right.
+
+[00:17:48] Richard C. Hoagland:  
+Either way, we need to know.
 
 [00:17:50] Art Bell:  
 Oh yes. Oh I agree. All right. Stand by, Richard. Richard C. Hoagland and Dr. Tom Van Flandern are my guests. So I think the answer was that both in nature and unnaturally planets can blow up. I think I just got that. We'll be right back.
@@ -600,10 +603,10 @@ Yeah, but but Richard, objects once in motion in a certain direction in space sh
 Yes, that's that is what one of the explanations put forward.
 
 [01:04:49] Art Bell:  
-Okay, then in STS eighty, Richard, you're
+Okay, then in STS eighty, Richard, you're suggesting-
 
-[01:04:51] Art Bell:  
-Suggesting
+[01:04:51] Richard C. Hoagland:  
+Well, let me-
 
 [01:04:52] Richard C. Hoagland:  
 No, no, the conventional explanation. I think there's a confusion in terms. For NASA's claim is, see in the STS forty eight footage, the tiny particles, relatively close to the shuttle and the camera, that are in sunlight as the shuttle is coming and are very bright. They're tiny; you can't resolve them as objects, but they're brilliantly lit, so they appear as bright little points of light, diamond points of light against the background darkness. The thruster fires, the expanding wave of gases in the vacuum from the thruster firing accelerates them.
@@ -729,19 +732,25 @@ Why would he be interested in just more crud? The answer is because this crud is
 Well, I know that when they're in there and we get a sort of a lineup of all the astronauts, men and women, saying hi, and it's wonderful up here, and we're having a great time. Wish you were here, whatever they say. That's live.
 
 [01:12:12] Richard C. Hoagland:  
-That's
+That's live.
 
 [01:12:13] Art Bell:  
-Live.
+All right.
 
 [01:12:13] Richard C. Hoagland:  
-All right. Or with a normal time delay of a you know a couple three seconds because of the satellite link and all
+Or with a normal time delay of a you know a couple three seconds because of the satellite link and all that.
 
 [01:12:19] Art Bell:  
-That. Right. That's
+Right. That's what they say.
 
 [01:12:19] Richard C. Hoagland:  
-What they say. Last night. All right. Now. Now the reason it's live is because it's highly unlikely that something anomalous is going to go flying through the cabin.
+As they described last night.
+
+[01:12:20] Art Bell:  
+All right. Now.
+
+[01:12:20] Richard C. Hoagland:  
+Now the reason it's live is because it's highly unlikely that something anomalous is going to go flying through the cabin.
 
 [01:12:26] Art Bell:  
 Plus, it's got to be interactive.
@@ -1254,10 +1263,25 @@ In other words, what I think is going on, and what we could have confirmed if we
 By the way, the starlight just dimmed; it didn't go completely out.
 
 [01:47:31] Richard C. Hoagland:  
-Wow! Which, of course, is what a disk would do. It would filter the starlight, but wouldn't block it completely because it's little tiny particles and big chunks randomly interacting. Yeah, it's like a cloud. In
+Wow! Which, of course, is what a disk would do. It would filter the starlight, but wouldn't block it completely
+
+[01:47:36] Art Bell:  
+Mm-hmm.
+
+[01:47:36] Richard C. Hoagland:  
+Because it's little tiny particles and big chunks randomly interacting.
+
+[01:47:40] Art Bell:  
+Yeah.
+
+[01:47:41] Richard C. Hoagland:  
+It's like a cloud.
+
+[01:47:42] Art Bell:  
+All right.
 
 [01:47:42] Richard C. Hoagland:  
-Other words, every piece of data we've got is telling us that Tom could be right, and the tragedy is that the guys in charge of the big instrument that could have told us have decided it's not important.
+In other words, every piece of data we've got is telling us that Tom could be right, and the tragedy is that the guys in charge of the big instrument that could have told us have decided it's not important.
 
 [01:47:54] Art Bell:  
 Well, they would say it wasn't worth the risk. They did say that. That's what they said. Again, I just before leaving Shoemaker Levy Nine. If something the size of Shoemaker Levy Nine plowed into Earth, or whatever pieces we couldn't blow out of their trajectory toward Earth, plowed into Earth, what would have happened, Tom?

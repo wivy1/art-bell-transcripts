@@ -1073,22 +1073,28 @@ Yeah, yeah. That's me too. Increasing now in this country, as a matter of fact, 
 Yes, I'd like to ask Mr. Wilson about the Tesla conspiracy.
 
 [01:15:10] Art Bell:  
-Do what?
+The what?
 
 [01:15:10] Caller 13:  
 Tesla conspiracy?
 
 [01:15:11] Art Bell:  
-You mean when the government?
+You mean when the government-
 
 [01:15:14] Caller 13:  
-The
+Nikolai Tesla?
 
 [01:15:14] Art Bell:  
-Ride Tesla? Yeah, when the government moved in after his death in Guam,
+Yeah, when the government moved in after his death and glommed-
 
 [01:15:17] Caller 13:  
-Oh oh yes, they had buzz about him going to the forest or the rainforest, supposedly with a bunch of group of scientists.
+Oh, oh yes. Oh yes.
+
+[01:15:18] Art Bell:  
+Took everything away.
+
+[01:15:19] Caller 13:  
+They had buzz about him going to the forest or the rainforest, supposedly with a bunch of group of scientists.
 
 [01:15:27] Art Bell:  
 Now that one I don't know about.

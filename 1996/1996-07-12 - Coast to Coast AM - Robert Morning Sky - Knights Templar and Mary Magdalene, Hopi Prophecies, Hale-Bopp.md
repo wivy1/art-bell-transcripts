@@ -406,25 +406,46 @@ How did I do that, sir?
 Well, I mean, your very words have told me that that you embrace what it is that you are telling us. You have researched that you believe it. In other words, and that is that's I guess a faith, isn't it? Or am I wrong?
 
 [00:49:25] Robert Morning Sky:  
-I'm not sure that I understand what I'm expressing as my faith. Well,
+I'm not sure that I understand what I'm expressing as my faith.
 
 [00:49:30] Art Bell:  
-I think you are. In other words, let me try again.
+Well, I think you are. In other words, let me try again.
 
-[00:49:32] Caller 3:  
-In
+[00:49:32] Robert Morning Sky:  
+Uh-huh.
 
 [00:49:33] Art Bell:  
-Other words, you have described to us basically the contents of the papers and the further research you have done regarding the lineage of of Christ,
+In other words, you have described to us basically the contents of the papers and the further research you have done regarding the lineage
 
-[00:49:43] Caller 3:  
-Of Mary. Yeah.
+[00:49:41] Robert Morning Sky:  
+Yeah.
+
+[00:49:41] Art Bell:  
+Of of Christ,
+
+[00:49:42] Robert Morning Sky:  
+Yeah.
+
+[00:49:43] Art Bell:  
+Of Mary.
+
+[00:49:43] Robert Morning Sky:  
+Yeah.
 
 [00:49:44] Art Bell:  
 Ah, and it sounds to me, and you stop me if I'm wrong, but it sounds to me as though
 
 [00:49:50] Art Bell:  
-this is now not just what you are researching, as a scientist would research something, but something that you now believe is true. In the existence of Jesus and Mary, etc. Their lineage, as you have described it, that the that Jesus did not die on the cross. That correct?
+this is now not just what you are researching, as a scientist would research something, but something that you now believe is true.
+
+[00:50:01] Robert Morning Sky:  
+You mean the existence of Jesus and Mary, etc.?
+
+[00:50:03] Art Bell:  
+Their lineage, as you have described it, that the that Jesus did not die on the cross.
+
+[00:50:09] Robert Morning Sky:  
+That's correct.
 
 [00:50:09] Art Bell:  
 You now believe this as an article of faith? Is that an unfair statement?

@@ -341,13 +341,13 @@ All right, back now to Washington and Robert Salas. Robert, are you there?
 Yes.
 
 [00:18:34] Art Bell:  
-All right. So here are your missiles. Five of your missiles were shut down
+All right. So here are your missiles. Five of your missiles were shutting down
 
 [00:18:39] Robert Salas:  
-At
+At least.
 
 [00:18:40] Art Bell:  
-Least, and at least, and your commander was. I guess you guys are trained not to panic, right?
+And, at least, and your commander was. I guess you guys are trained not to panic, right?
 
 [00:18:48] Robert Salas:  
 Well, well, we didn't really panic. We went ahead and followed our procedures, which was to report the incident. We asked that maintenance crews come out and get the missiles back up. We also sent out a security team to the sites to check and see what was going on out there. As a matter of fact, while one of our security teams was out at one of the launch sites, they also reported back seeing a UFO. Now

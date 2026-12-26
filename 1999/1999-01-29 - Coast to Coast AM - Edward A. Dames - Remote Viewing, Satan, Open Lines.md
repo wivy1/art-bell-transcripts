@@ -1898,19 +1898,34 @@ Well, suppose we created everything.
 Then we jointly made decisions together. We shared. Remember, it's in the work that I've seen here. We're our own worst enemy. Our minds are our worst enemy. Satan. His resources are minimal. Just has to apply them in the right place to make to get the biggest bang for the buck.
 
 [04:03:09] Caller 7 (John):  
-What do you think the result would be if everybody on Earth remote viewed the devil at the same time? I
+What do you think the result would be if everybody on Earth remote viewed the devil at the same time?
+
+[04:03:16] Art Bell:  
+Hmm.
 
 [04:03:19] Edward A. Dames:  
-Don't know.
+I don't know.
 
 [04:03:19] Caller 7 (John):  
-Would he be problematic? I'll say. Would he be outnumbered? We might be a better
+Would he be defeated?
 
-[04:03:26] Edward A. Dames:  
-Idea to see if everybody prayed for the devil at the same time. That would be more interesting, I think.
+[04:03:19] Edward A. Dames:  
+It's problematic.
+
+[04:03:20] Art Bell:  
+I'll say.
+
+[04:03:21] Caller 7 (John):  
+Would he be outnumbered?
+
+[04:03:23] Art Bell:  
+We, we might be outnumbered.
+
+[04:03:24] Edward A. Dames:  
+Might be a better idea to see if everybody prayed for the devil at the same time. That would be more interesting, I think.
 
 [04:03:32] Caller 7 (John):  
-Do you think there's any tie in with the UFOs, real quick? And I'll hang up with the answer with the devil.
+Do you think there's any tie in with the UFOs, real quick? And I'll hang up, let you answer, with the devil.
 
 [04:03:37] Edward A. Dames:  
 Yes, I do. I think that some of the UFOs that we see are actually what I call and have for many years transcendental technologies, and there is a little bit of a tie in, yes.

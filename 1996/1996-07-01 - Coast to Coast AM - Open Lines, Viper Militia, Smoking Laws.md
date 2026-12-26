@@ -2933,10 +2933,16 @@ Okay. where it also says that establishments with a class seven liquor license a
 Well, I don't know what all that means. So.
 
 [02:40:41] Caller 50:  
-Okay. Well, it's now.
+Okay. Well, it's-
 
 [02:40:45] Art Bell:  
-How would you like to be if you were a cop there, Mason, instead of a security guard, and you had to arrest people for smoking?
+Now how would you like to be if you were a cop
+
+[02:40:47] Caller 50:  
+Yeah.
+
+[02:40:47] Art Bell:  
+There in Mesa instead of a security guard, and you had to arrest people for smoking?
 
 [02:40:51] Caller 50:  
 Yeah, I would feel kind of foolish.
@@ -2951,19 +2957,25 @@ I smoke myself.
 Oh.
 
 [02:40:56] Caller 50:  
-And I smoke proudly. We'll say that. And. Not
+And I smoke proudly. We'll say that. And-
 
 [02:41:02] Art Bell:  
-Mason. I bet you don't.
+Not in Mesa, I bet you don't.
 
 [02:41:03] Caller 50:  
-Oh well, it's not going to stop me. In fact, according to the article in the paper here, that. I
+Oh well, it's not going to stop me. In fact, according to the article in the paper here, that-
 
 [02:41:11] Art Bell:  
-Bet people are going to be high bushes and.
+I bet people are going to be high bushes and-
 
 [02:41:13] Caller 50:  
-Well, yeah, definitely. According to the paper here, it says that you're not allowed to smoke in front of a business. Okay,
+Well, yeah, definitely.
+
+[02:41:15] Art Bell:  
+Little puffs of smoke coming out of bushes.
+
+[02:41:16] Caller 50:  
+According to the paper here, it says that you're not allowed to smoke in front of a business. Okay,
 
 [02:41:23] Art Bell:  
 Public. Well, okay. If you're downtown, you're always in front of some kind of business.

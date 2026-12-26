@@ -140,19 +140,13 @@ Or you know, that's a very good question. And the honest answer is, I have no id
 What are your major major things that that you're following? I mean, we've been talking about, or you've been talking about earthquakes and geological movements lately, but more in terms of geopolitical developments.
 
 [00:26:56] Art Bell:  
-All right, fine. Let's look at that for a second. We have a government right now about to go out of business again, shut down because they cannot agree on how to balance the budget in seven years. Now, if you look at the size of the debt and what the debt is going to do in terms of the debt service and the financial disaster that we're all headed for, that nobody even wants to talk about except Ross Perot briefly during presidential campaign. He knows what's happening. So do a lot of other people. It is inevitable, and we're sitting here and arguing about a few dollars in the year two thousand and two, one way or the other. It's absolutely ridiculous. So economically, we're headed off a cliff, and they're sitting here and arguing about virtual pennies in
+All right, fine. Let's look at that for a second. We have a government right now about to go out of business again, shut down because they cannot agree on how to balance the budget in seven years. Now, if you look at the size of the debt and what the debt is going to do in terms of the debt service and the financial disaster that we're all headed for, that nobody even wants to talk about except Ross Perot briefly during presidential campaign. He knows what's happening. So do a lot of other people. It is inevitable, and we're sitting here and arguing about a few dollars in the year two thousand and two, one way or the other. It's absolutely ridiculous. So economically, we're headed off a cliff, and they're sitting here and arguing about virtual pennies in years.
 
 [00:27:50] Caller 2 (Gib):  
-Years, and the public is completely consumed with things like an OJ trial.
+And the public is completely consumed with things like an OJ trial.
 
 [00:27:57] Art Bell:  
-Well,
-
-[00:27:58] Caller 2 (Gib):  
-I
-
-[00:27:58] Art Bell:  
-Was, but it's gone now.
+Well, I was, but it's gone now.
 
 [00:28:04] Caller 2 (Gib):  
 Okay, all right. Well, thanks a lot.

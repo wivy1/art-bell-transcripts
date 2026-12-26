@@ -1289,22 +1289,22 @@ That's a good analogy. Yes, yes. Or you'd be ex you'd be ostracized, excommunica
 You definitely won't be able to date.
 
 [02:44:03] Edward A. Dames:  
-Unless you date someone who is not who
+Unless you date someone who, who is not-
 
 [02:44:07] Art Bell:  
-Doesn't have that
+That's, that's right.
 
-[02:44:09] Edward A. Dames:  
-Mark.
+[02:44:08] Edward A. Dames:  
+Who doesn't have that mark.
 
 [02:44:09] Art Bell:  
 One of the unmarked, right?
 
 [02:44:11] Edward A. Dames:  
-Yes.
+Yes. Mm-hmm.
 
 [02:44:12] Art Bell:  
-So
+So you-
 
 [02:44:12] Edward A. Dames:  
 When the vaccine it goes wrong, and that's what the prophets of old were saying is that many people are forced to accept the mark of the beast, but woe be them and those people that do that because they break out in woe some sores. The vaccine goes wrong. It's not proven.

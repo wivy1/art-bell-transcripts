@@ -1171,22 +1171,40 @@ No, it was Diablo Canyon
 Nuclear Power Plant. That's right, Diablo
 
 [01:31:13] Edward A. Dames:  
-Canyon Nuclear Power Plant. They missed their target and they didn't get it. For the last three and a half months, they have designated a new target, and it's still designated. That target is up on the MIA website, and you'll see Warning Notice. By the way, you can get to that website by your your Rowan has link up, yeah, link up there, and you can get it get to the website via via your site.
+Canyon Nuclear Power Plant. They missed their target and they didn't get it. For the last three and a half months, they have designated a new target, and it's still designated. That target is up on the MIA website, and you'll see Warning Notice. By the way, you can get to that website via your, your, Keith Rowland has a link up.
+
+[01:31:32] Art Bell:  
+A link up?
+
+[01:31:33] Edward A. Dames:  
+Yeah, link up there, and you can get it get to the website via via your site. But anyway-
 
 [01:31:40] Art Bell:  
 So so you've got you have the target information on the website.
 
 [01:31:44] Edward A. Dames:  
-Yes,
+Yes.
 
 [01:31:45] Art Bell:  
-Got it right up there. All right, so
+Here we go again.
+
+[01:31:45] Edward A. Dames:  
+Got it right up there.
+
+[01:31:46] Art Bell:  
+All right, so
 
 [01:31:48] Edward A. Dames:  
-Shall we
+Shall I mention it?
 
 [01:31:51] Art Bell:  
-Mention it? Let me go look. Let me see if your site is the. I'll tell you what. I won't say the name.
+Let me go look. Let me see if your site is even still up.
+
+[01:31:53] Edward A. Dames:  
+I'll tell you what. I won't say the name.
+
+[01:31:54] Art Bell:  
+Last, last-
 
 [01:31:55] Edward A. Dames:  
 Don't. I won't say the name.

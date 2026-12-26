@@ -612,22 +612,22 @@ Don the Immortal.
 You know, the moral immortal.
 
 [00:51:22] Art Bell:  
-The
+The moral- the- Oh.
 
 [00:51:22] Caller 10 (Don):  
-Moral. Some time ago.
+We talked some time ago.
 
 [00:51:23] Art Bell:  
-The morally immortal.
+The morally immortal. Yes.
 
 [00:51:25] Caller 10 (Don):  
-Yes. The moral immortal. I'm the one who's who people saw the aura.
+The moral immortal. I'm the one who's who people saw the aura.
 
 [00:51:30] Art Bell:  
-Oh yes. Right.
+Oh yes.
 
 [00:51:31] Caller 10 (Don):  
-Okay. I just wanted to call and let you know, I know that you're not the Antichrist because I know who the Antichrist is, and I can describe for you exactly how he will die.
+Right? Okay. I just wanted to call and let you know, I know that you're not the Antichrist because I know who the Antichrist is, and I can describe for you exactly how he will die.
 
 [00:51:42] Art Bell:  
 Okay.
@@ -2431,16 +2431,16 @@ There might.
 Where in the Bible did God ever talk about creating another world? He said created one world.
 
 [02:26:31] Art Bell:  
-Only us, huh? We're the only ones in this vast universe. Wait a minute! In this vast universe, there,
+Only us, huh? We're the only ones in this vast universe. Wait a minute! In this vast universe-
 
 [02:26:38] Caller 40:  
-Yes, I truly believe that
+Yeah, there- Yes, I truly believe that.
 
 [02:26:40] Art Bell:  
-If there
+You do?
 
-[02:26:41] Caller 40:  
-Is anything else out there, it's demons.
+[02:26:40] Caller 40:  
+If there is anything else out there, it's demons.
 
 [02:26:43] Art Bell:  
 All right. Well, I look, sir. I wouldn't tamper with your faith. If you want to believe that any other life anywhere is demonic, be my guest. Be my guest. And if you want to believe I'm the devil incarnate, be my guest. Frankly, I don't give a damn. All right, I would not challenge nor belittle your faith, and I don't do that with anybody. And I don't like it when it's done with regard to mine. And you don't know what I believe. You only think you do. My mind is open. If that makes me the devil's talking boy, then so be it. You know, if you don't like it, turn it off. Your radio has an off button. Go turn it off. Why are you listening? Why are you torturing yourself this way? That's what I would say. So if that's the way you feel, well, you know, that's the way you feel. That's life. Turn it off. Or are you compelled to listen?

@@ -346,16 +346,13 @@ Well, I don't know how much there is out there. I would say that the security of
 Because the kind of people that would get hold of your number are the kind of people that would be on computers in there looking around for it.
 
 [00:32:15] Brian Hammerstein:  
-You've got to assume that that anything that you send over a network is tantamount to posting it on a sheet of paper on a wall in the city square. People will will walk by it electronically. Oh,
-
-[00:32:29] Unknown Speaker 1:  
-You
+You've got to assume that that anything that you send over a network is tantamount to posting it on a sheet of paper on a wall in the city square. People will will walk by it electronically.
 
 [00:32:29] Art Bell:  
-Just like
+Oh, you just scared-
 
 [00:32:29] Brian Hammerstein:  
-To do that.
+People who like to do that.
 
 [00:32:30] Art Bell:  
 Yeah, you scared me a little bit because when I joined when I joined this this America Online, they did request my credit card number. I presume it was all right to give it to the service itself online, or would you even recommend against that?
@@ -390,13 +387,13 @@ All right, thank you very much for the call. And on the wild card line, you're o
 [00:33:55] Caller 4 (Ivan):  
 Hello, Mr. Bell and Mr. Hammerstein. My name is Ivan, and I'm calling from California.
 
-[00:33:59] Unknown Speaker 2:  
+[00:33:59] Brian Hammerstein:  
 Hello, Ivan. How are you?
 
 [00:34:00] Caller 4 (Ivan):  
 Really good.
 
-[00:34:01] Unknown Speaker 2:  
+[00:34:01] Brian Hammerstein:  
 That's great.
 
 [00:34:02] Caller 4 (Ivan):  
@@ -585,8 +582,8 @@ Well, I'm an amateur radio operator, and there is a program called HamBase in wh
 [00:42:18] Brian Hammerstein:  
 Yes, and it might be something that you could start doing locally.
 
-[00:42:23] Unknown Speaker 3:  
-Huh.
+[00:42:23] Caller 7:  
+Uh-huh.
 
 [00:42:24] Brian Hammerstein:  
 Concentrate in your local area, and then when you gather strength there, you could branch out into other regions. Sounds like a great idea.
@@ -926,16 +923,19 @@ Jacksonville, North Carolina. Indeed, sir. It sure is my birthplace, and I've go
 You wouldn't recognize it, I assure you.
 
 [01:09:29] Art Bell:  
-No. Well, I wouldn't because I moved away when I was two months old.
+No. Well, I wouldn't because I moved away when I was two months old. So you-
 
 [01:09:33] Caller 11:  
-So you. You definitely would. Definitely wouldn't recognize Jacksonville, North Carolina,
+You definitely wouldn't recognize-
 
-[01:09:39] Unknown Speaker 4:  
-And that's W W L A S. L A S.
+[01:09:36] Art Bell:  
+Definitely wouldn't recognize. Jacksonville, North Carolina, and that's W, W- Can you get-
+
+[01:09:43] Caller 11:  
+L A S.
 
 [01:09:44] Art Bell:  
-Thank you.
+L A S. Thank you.
 
 [01:09:44] Caller 11:  
 And I recognize the Telos that you folks use the Telos switch. Anyway, enough of that. I have a technical question for you about some ham gear, since I'm given to understand that you're a ham operator.
@@ -1893,13 +1893,10 @@ And everybody's saying that these weapons are made to kill people and not for hu
 Right.
 
 [01:47:57] Caller 21 (Denise):  
-And unfortunately, I think that's exactly the point. According to the framers of the Constitution, that we have weapons that are able to protect us from tyranny, and I think too that we need to look at this not as a gun rights issue, but as a constitutional.
-
-[01:48:13] Unknown Speaker 5:  
-No,
+And unfortunately, I think that's exactly the point. According to the framers of the Constitution, that we have weapons that are able to protect us from tyranny, and I think too that we need to look at this not as a gun rights issue, but as a constitutional issue.
 
 [01:48:13] Art Bell:  
-It's true, and the and the tyranny is not from dogs, cats, wolves, or even deer. It's from people.
+No, it's true, and the and the tyranny is not from dogs, cats, wolves, or even deer. It's from people.
 
 [01:48:20] Caller 21 (Denise):  
 Right, but I dare say I could probably take out a deer if my kids were hungry. But still, it's a constitutional right, and I just don't know where we're going to draw the line. We've had some people here in Wichita that have intercepted shortwave transmissions of some type of military exercise that was going on, and the point of the exercise they were sealing off the parameters of the city of Wichita, and
@@ -2145,9 +2142,9 @@ All right, Leonard. I'm gonna have faith. Something you're always telling me I s
 All right, sir.
 
 [01:58:38] Art Bell:  
-All right. Here you go. Here's your partner.
+All right. Here you go. Here's your partner. Oops!
 
-[01:58:40] Unknown Speaker 6:  
+[01:58:40] Caller 26:  
 Yeah, I'm here.
 
 [01:58:41] Art Bell:  
@@ -3349,8 +3346,8 @@ Yeah, or something.
 [02:46:34] Caller 46 (Vita):  
 I'd try at eleven. I tried at twelve, and you were on all kinds of different times.
 
-[02:46:38] Unknown Speaker 7:  
-Huh.
+[02:46:38] Art Bell:  
+Uh-huh.
 
 [02:46:39] Caller 46 (Vita):  
 So I'm very happy, and I don't believe that Linda Thompson is going to do a very good thing if that's what she's planning.
@@ -3651,19 +3648,10 @@ I'm. Do I believe? I believe that the individual. And so I believe that individu
 Wait a minute, the bill of rights affects everybody. Come on now, this is a federal government. The bill of rights, our constitution, affects all states.
 
 [03:02:54] Caller 51 (Charlie):  
-No, that's not. Well, if you would have actually analyzed the constitution, which you haven't done, you would see that the person who wrote the Second Amendment, James Madison, wasn't even concerned about individual rights to own weapons. What he was concerned about is individual states' rights to raise militias. That's what he was concerned about. And if you analyze,
+No, that's not. Well, if you would have actually analyzed the constitution, which you haven't done, you would see that the person who wrote the Second Amendment, James Madison, wasn't even concerned about individual rights to own weapons. What he was concerned about is individual states' rights to raise militias. That's what he was concerned about. And if you analyze it, you should know that.
 
 [03:03:15] Caller 50 (Doctor Democrat):  
-Hey, that's debate. Hey,
-
-[03:03:16] Unknown Speaker 8:  
-Nonsense.
-
-[03:03:17] Caller 50 (Doctor Democrat):  
-That's debatable,
-
-[03:03:18] Unknown Speaker 9:  
-And I don't care.
+Hey, that's deba- Hey! Nonsense. That's debatable, and I don't care-
 
 [03:03:19] Caller 51 (Charlie):  
 That's not debatable.
@@ -3708,15 +3696,15 @@ But but this is not about that. What it is about is the American people finally 
 Wait a minute, Charlie. Your liberal friends, Charlie. Charlie, you're wrong. Your liberal friends like Dianne Feinstein say that this is going to have an effect on slowing down crime.
 
 [03:05:02] Caller 51 (Charlie):  
-Is Ronald Reagan? Is Ronald Reagan one of my liberal friends? I hate Ronald Reagan. The man endorsed the Brady Bill, which again the extremist gun nuts were against. The man endorsed this bill. When are you gonna? When are you guys gonna get it through your thick skulls that this is not a big liberal thing that the majority of Americans have looked at this and
+Is Ronald Reagan? Is Ronald Reagan one of my liberal friends? I hate Ronald Reagan. The man endorsed the Brady Bill, which again the extremist gun nuts were against. The man endorsed this bill. When are you gonna? When are you guys gonna get it through your thick skulls that this is not a big liberal thing that the majority of Americans have looked at this and decided that you guys
 
-[03:05:20] Unknown Speaker 10:  
-I don't understand this, Charlie.
+[03:05:20] Caller 50 (Doctor Democrat):  
+Hey, I don't understand this, Charlie.
 
-[03:05:22] Unknown Speaker 11:  
-Are coifs?
+[03:05:22] Caller 51 (Charlie):  
+are kooks!
 
-[03:05:23] Unknown Speaker 10:  
+[03:05:23] Caller 50 (Doctor Democrat):  
 I don't understand this. You liberals are split. The liberal argument on the House and in the Senate is that this will slow down crime. Now you're saying it won't. You admit it won't.
 
 [03:05:32] Caller 51 (Charlie):  

@@ -1479,10 +1479,13 @@ Hello, Jim. Hi. I watch your show all the time. I'm glad to hear that you've got
 Huh.
 
 [01:44:42] Caller 13:  
-Say, Art, you remember you were talking to the lady in San Diego that son was missing from Indiegate? Good, was it to get
+Say, Art, you remember you were talking to the lady in San Diego that son was missing from In-da-gadda-ga- What is it? Da-ga-
 
 [01:44:50] Art Bell:  
-That? That's the Kramer case. Yes.
+That- That's the Kra- the Kramer case, yes.
+
+[01:44:52] Jim Forbes:  
+Philip Taylor Kramer.
 
 [01:44:52] Caller 13:  
 Yeah, and he was missing. Well, Jim, you had a program about four or five days ago where you had a remote viewer named Smith,

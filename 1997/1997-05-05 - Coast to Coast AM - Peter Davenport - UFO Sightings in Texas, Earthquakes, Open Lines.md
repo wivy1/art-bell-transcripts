@@ -802,16 +802,16 @@ Right. Yeah. Well, when I lived in Atlanta, I kept my boat in Savannah and used 
 Yes.
 
 [00:58:48] Caller 15 (John):  
-And we were in Bimini, which is the first east. Oh
+And we were in Bimini, which is the first east.
 
 [00:58:53] Art Bell:  
-Yes.
+Oh, yes.
 
 [00:58:54] Caller 15 (John):  
-You know where Bimini
+You know where Bimini is?
 
 [00:58:55] Art Bell:  
-Is? Yes, I do.
+Yes, I do.
 
 [00:58:55] Caller 15 (John):  
 When we were asleep in the motel, when we heard this sound like a riot going on, there were people yelling and screaming and beating on drums. Oh my God, we're going to get killed!
@@ -943,10 +943,10 @@ Where are you, sir?
 Rochester, New York.
 
 [01:03:01] Art Bell:  
-Rochester, okay. The
+Rochester, okay.
 
 [01:03:02] Caller 18:  
-Other thing I wanted to mention was you have to help me out with pronunciation here. Is a communist guerrilla back in the sixties, Che Guevara.
+The other thing I wanted to mention was you have to help me out with pronunciation here. Is a communist guerrilla back in the sixties, Che Guevara.
 
 [01:03:12] Art Bell:  
 Che Guevara.
@@ -955,10 +955,10 @@ Che Guevara.
 Yes, sir.
 
 [01:03:14] Art Bell:  
-What about
+What about him?
 
 [01:03:15] Caller 18:  
-Anyway? I read a book, Shadow Shadow Soldier.
+Anyway, I read a book, Shadow Shadow Soldier.
 
 [01:03:19] Art Bell:  
 Yes.

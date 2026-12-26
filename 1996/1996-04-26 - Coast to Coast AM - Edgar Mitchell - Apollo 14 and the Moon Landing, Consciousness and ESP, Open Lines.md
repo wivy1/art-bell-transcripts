@@ -993,11 +993,9 @@ Oh.
 What I said was, I watched cartoons all my young life. How old are you, Dave?
 
 [01:09:45] Caller 21 (Dave):  
-I'm
+I'm 38.
 
 [01:09:45] Art Bell:  
-38\.
-
 38\. Did you watch cartoons when you were a kid?
 
 [01:09:48] Caller 21 (Dave):  

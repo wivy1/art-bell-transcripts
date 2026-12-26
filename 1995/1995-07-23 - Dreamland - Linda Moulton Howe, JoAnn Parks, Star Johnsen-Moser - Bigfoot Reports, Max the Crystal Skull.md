@@ -781,16 +781,16 @@ That's what he said.
 Huh? Oh, I'm not going into the darkness.
 
 [00:54:36] Art Bell:  
-You're not going to the dark.
+You're not going to the darkness.
 
 [00:54:37] Star Johnsen-Moser:  
 I'm going towards the light.
 
 [00:54:38] Art Bell:  
-I'm
+Yeah.
 
 [00:54:38] Star Johnsen-Moser:  
-going what?
+I'm going- What?
 
 [00:54:39] Art Bell:  
 I'm still sort of feeling the same way myself. Very quickly, west of the Rockies, you're on the air with JoAnn Star.

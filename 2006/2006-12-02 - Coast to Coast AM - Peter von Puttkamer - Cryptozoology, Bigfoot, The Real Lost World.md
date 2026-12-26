@@ -100,10 +100,10 @@ And I think that the want to take a ride actually came from that.
 Jonathan Reed.
 
 [00:31:23] Caller 2 (Paul):  
-Yeah. Whatever happened? I mean, I never heard, and I apologize if if this you know had been debunked or whatever. But whatever happened to those guys? I mean, I
+Yeah. Whatever happened? I mean, I never heard, and I apologize if if this you know had been debunked or whatever. But whatever happened to those guys? I mean, I know-
 
 [00:31:31] Art Bell:  
-Know. Well, there's a lot. Look, there a lot of debunking went on. People claim to have seen people working in jobs and all all kinds of things. But as far as I'm concerned, it's still, as they say, in my gray box. There is not one thing that has not been debunked. I mean, look at Roswell. Look at anything really that you want to talk about. You know, if the debunkers want to go to work on something like that, they can absolutely ruin it.
+Well, there's a lot. Look, there a lot of debunking went on. People claim to have seen people working in jobs and all all kinds of things. But as far as I'm concerned, it's still, as they say, in my gray box. There is not one thing that has not been debunked. I mean, look at Roswell. Look at anything really that you want to talk about. You know, if the debunkers want to go to work on something like that, they can absolutely ruin it.
 
 [00:32:00] Caller 2 (Paul):  
 Yeah, that was an outstanding story, though. I mean, they you know the dog that I think imploded into another dimension and.

@@ -530,16 +530,16 @@ Anyway. What I wanted to talk about was mainly the other night when I was listen
 Oh yes, Charlie.
 
 [01:11:36] Caller 9 (Terry):  
-Yes, and he mentioned the fact that you know apparently he's really against religion or something. I don't know, but
+Yes, and he mentioned the fact that you know apparently he's really against religion or something. I don't know, but he was mentioning-
 
 [01:11:46] Art Bell:  
-He's
+Avidly, yeah.
 
-[01:11:46] Caller 9 (Terry):  
-Avidly.
+[01:11:47] Caller 9 (Terry):  
+Pardon me?
 
-[01:11:47] Art Bell:  
-Pardon me. Avidly, I said.
+[01:11:48] Art Bell:  
+Avidly, I said.
 
 [01:11:50] Caller 9 (Terry):  
 And apparently he doesn't really take any stock in the quickening, which I do. I may not be calling it the quickening, but calling it something similar to it, and you know, and what they refer to as the last days. One interesting thing that pastor of mine has brought to my attention. One thing. real quick, is I'm an entertainer in Las Vegas, and recently a born-again Christian.

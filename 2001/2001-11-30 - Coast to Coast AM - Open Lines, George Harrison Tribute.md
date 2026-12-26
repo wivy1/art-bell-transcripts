@@ -367,10 +367,22 @@ Oh, hi, Art. Hello.
 Oh, hello. Hello. Yes, sir.
 
 [00:35:37] Caller 9:  
-Oh, hi. As regards to the previous call talking about immigration, I mean, look what they did to Pat Buchanan when he brought that up. I mean, they virtually tarred and feathered the guy. It's like a big taboo in this country, and it's a total outrage. Art, as far as that CIA operative in Afghanistan, I mean, I was totally outraged what happened to that young man. Why weren't those prisoners strip searched and put in shackles with more American firepower in the room before they conducted those interviews with those prisoners? I
+Oh, hi. As regards to the previous call talking about immigration, I mean, look what they did to Pat Buchanan when he brought that up. I mean, they virtually tarred and feathered the guy. It's like a big taboo in this country, and it's a total outrage. Art, as far as that CIA operative in Afghanistan, I mean, I was totally outraged what happened to that young man. Why weren't those prisoners strip searched and put in shackles with more American firepower in the room before they conducted those interviews with those prisoners?
 
 [00:36:09] Art Bell:  
-Don't know. Yeah, I don't know. I mean, it was a riot, as you know, and so I have no idea why they didn't have more security. You would think they'd have a lot of it.
+Yeah, I don't know.
+
+[00:36:09] Caller 9:  
+I mean-
+
+[00:36:10] Art Bell:  
+Yeah, I don't know.
+
+[00:36:11] Caller 9:  
+I mean, I mean-
+
+[00:36:11] Art Bell:  
+It was a riot, as you know, and so I have no idea why they didn't have more security. You would think they'd have a lot of it.
 
 [00:36:18] Caller 9:  
 This is supposed to be the greatest nation in the world with the most powerful military. We virtually hung that young man out to dry in that room. I mean, he was a fearless man, but I mean, the people have to get after the Pentagon and their congressional people because of that. That's a total outrage. Art, do you are familiar with Congressman Tom Tancredo of Colorado? He is the only congressman who is sponsoring legislation to reform immigration in this country, and he is the one who's really fighting for this, but it's actually the Republicans who are in charge of the House of Representatives who's actually stopping his bill from coming out of committee. And he's a Republican. The people-it's the last line of defense in this country. Art, is the American people, and they're the ones who are going to have to demand a reform of immigration. I know you're a big fan of shortwave radio, and I have a couple of regular guys who do a show on a Friday night. Starts at ten o'clock. It's 7.415 on the dial. These guys are great. It's Frank of Queens and John of Staten Island. They're from New York City. They were longtime callers of talk radio. Big fans of yours.

@@ -358,14 +358,14 @@ By what means?
 [00:38:02] Caller 5 (Ross):  
 Somehow connecting with them and telling them it's okay to move on. Because I mean, you know what the Buddhists do. Also, I think I'm not a Buddhist, but I've read a little bit. What they do is they set up altars for all their departed family members, and what they do is they treat that altar like you know that family member is still there. Like if your kid goes to college and the grandfather is acknowledged, so that way they're kind of feeding the hungry ghosts. And I don't think you want. I think there's a lot of ghosts cruising around, and you don't want to
 
-[00:38:37] Caller 5 (Ross):  
-invite other ghosts,
+[00:38:37] Art Bell:  
+Well, then maybe-
 
-[00:38:38] Caller 5 (Ross):  
-But you want to light your family's.
+[00:38:37] Caller 5 (Ross):  
+Invite other ghosts in, but you want to invite your family's ghosts.
 
 [00:38:40] Art Bell:  
-But sir, then maybe they just have well-fed ghosts, and ours are hungry.
+Then maybe, but sir, then- But sir, then maybe they just have well-fed ghosts, and ours are hungry.
 
 [00:38:45] Caller 5 (Ross):  
 Well, there's a bunch of hungry ghosts cruising around, but -

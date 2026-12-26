@@ -1674,10 +1674,10 @@ I had a.
 Do you want to admit now in front of the entire nation the secret Steve plot that we all are just now beginning to find out about?
 
 [01:37:19] Caller 19 (Steve):  
-Yep. Yep. It
+Yep. Yep. It's true.
 
 [01:37:20] Art Bell:  
-is true, isn't it?
+It is true, isn't it?
 
 [01:37:21] Caller 19 (Steve):  
 We're going to take over the world,
@@ -2139,7 +2139,7 @@ You have it in your head.
 Yeah, that's right. So you know it-it does in the long run help, but it's a lot of work.
 
 [01:54:14] Caller 24:  
-You a more interesting person all around.
+It makes you a more interesting person all around.
 
 [01:54:17] Art Bell:  
 I hope so. I hope so. Well, listen. Thank you for the call. And
@@ -2193,10 +2193,10 @@ And WTMJ, they must go to very low power at night. Barely even recognize it. But
 now I'm quite amazed. So that means that the signal from Rochester goes somewhat west.
 
 [01:56:10] Caller 26:  
-Yes, it comes in very good. Plus, there's no stations on either side of that, on 1180. It's
+Yes, it comes in very good. Plus, there's no stations on either side of that, on 1180.
 
 [01:56:15] Art Bell:  
-because it's a big old clear channel.
+It's because it's a big old clear channel.
 
 [01:56:17] Caller 26:  
 So nobody is squeezing you out on that side.

@@ -232,22 +232,22 @@ Well, see now, some of the older ads that happened right after nine eleven were,
 I never heard any of that.
 
 [00:20:27] Caller 4:  
-Oh man, that was
+Oh man, that was-
 
 [00:20:28] Art Bell:  
-Not on
+Not on, not on our-
 
 [00:20:29] Caller 4:  
-New York.
+in New York.
 
 [00:20:30] Art Bell:  
 Not on our program.
 
 [00:20:31] Caller 4:  
-No, but like I said, yours, yours do have
+No, but like I said, yours, yours do have a pretty-
 
 [00:20:35] Art Bell:  
-Pretty well. I just, I think I just pretty well, exactly described what it is that we've got, and I'm in favor of that. I appreciate your call, but I don't, you know, I guess in a way it's propaganda, huh? But it's probably good propaganda. I mean, think about it. A lot of people, a lot of you have lived through the '60s, '70s, '80s. Probably smoked pot, but well, it's probably a good idea to remain a hypocrite if that's what it requires, and advise your children not to do that. This song so well describes what we've got coming up the pike toward us, and we are all riders on this storm.
+Well, I just, I think I just pretty well, exactly described what it is that we've got, and I'm in favor of that. I appreciate your call, but I don't, you know, I guess in a way it's propaganda, huh? But it's probably good propaganda. I mean, think about it. A lot of people, a lot of you have lived through the '60s, '70s, '80s. Probably smoked pot, but well, it's probably a good idea to remain a hypocrite if that's what it requires, and advise your children not to do that. This song so well describes what we've got coming up the pike toward us, and we are all riders on this storm.
 
 [00:22:30] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

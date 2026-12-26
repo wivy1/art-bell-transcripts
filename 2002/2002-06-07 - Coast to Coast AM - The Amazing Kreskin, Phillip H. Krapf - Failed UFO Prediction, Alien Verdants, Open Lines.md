@@ -871,22 +871,28 @@ The other thing is I don't know if you're a Star Trek devotee or not. Do you eve
 Oh, I've watched it since its first come on since ' sixty-six.
 
 [01:09:49] Art Bell:  
-Well, there are many who believe that space can, in effect, be folded. You know, like just imagine you take a sheet of paper. A lot of modern physicists believe this. Take a sheet of paper, right? And if if an ant gets on one side of the paper and you just hold the paper out straight, and the ant has to crawl all the way along across the paper to get one one side to the other, it takes him a long time. But if you fold that paper together, then all he does is jump from one side to the next. Yeah, and you've really gone essentially all that distance.
+Well, there are many who believe that space can, in effect, be folded. You know, like just imagine you take a sheet of paper. A lot of modern physicists believe this. Take a sheet of paper, right? And if if an ant gets on one side of the paper and you just hold the paper out straight, and the ant has to crawl all the way along across the paper to get one one side to the other, it takes him a long time. But if you fold that paper together, then all he does is jump from one
+
+[01:10:19] Caller 1:  
+Side to the next.
+
+[01:10:20] Art Bell:  
+Yeah, and you've really gone essentially all that distance.
 
 [01:10:23] Caller 1:  
 Well, if that can be done,
 
 [01:10:25] Art Bell:  
-Well,
+Well, that's
 
 [01:10:25] Caller 1:  
-That's
+That could-
 
 [01:10:26] Art Bell:  
 Theory.
 
 [01:10:27] Caller 1:  
-That would be. Oh, can I make one other comment?
+You know, that, that would be. Oh, can I make one other comment?
 
 [01:10:29] Art Bell:  
 Yes,
@@ -2273,10 +2279,10 @@ And it just appeared, and then disappeared, and about a minute later, appeared o
 I know.
 
 [02:22:55] Caller 22:  
-And I
+And-
 
 [02:22:56] Art Bell:  
-Know you're one of thousands, sir. I mean, look, since the the mid '80s, you know, when all of this came down, thousands of people have gone up there, and particularly in the earlier years, the sightings are legion. There's no question about the fact that kind of stuff is and has been flying up there. Period. It's the truth. It is flying up there.
+I know. You're one of thousands, sir. I mean, look, since the the mid '80s, you know, when all of this came down, thousands of people have gone up there, and particularly in the earlier years, the sightings are legion. There's no question about the fact that kind of stuff is and has been flying up there. Period. It's the truth. It is flying up there.
 
 [02:23:18] Caller 22:  
 Oh yeah, yeah. I've gotten to see several things flying around up there that I have no explanation for. And living up there was absolutely terrific because you got to go up, go out there at night, and it was kind of like fishing-just wait to see what pops up. I often came in contact with the security personnel out there from time to time, and it's no longer Wagon Hut who has the contract. Not sure who has it.

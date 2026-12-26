@@ -364,25 +364,25 @@ But if if this process were inverted in a negative way, well, all bets are off. 
 All right. Well, it's going to depend very much on who is controlling it.
 
 [00:37:18] Charles Ostman:  
-And thank you very much. The issue of control was right that was around the corner, and we're looking at a decentralized communication grid. It's not like you have big giant nodes where everything branches out from the common node. Almost the exact opposite. It's like the cilia of a mold growing over the face of an arch. That in itself is its own protectionary mechanism. That as a that is an evolving structure which is self-preserving in its own contextual interplay with the human symbiotic relationship with this thing we call the internet. And talking about belief barriers one more time. Imagine now we get to a realm where we accept the idea that we're going to surrender our beliefs to this external engine of intelligence that feeds us the conditionally acknowledged truths of part of our daily life. We now take that with us to every aspect of even our culture. Let's say now is it at that threshold that Michael Crichton's vision of the flattening out, if you will, of the Earth, that could be where that
+And thank you very much. The issue of control was right that was around the corner, and we're looking at a decentralized communication grid. It's not like you have big giant nodes where everything branches out from the common node. Almost the exact opposite. It's like the cilia of a mold growing over the face of an arch. That in itself is its own protectionary mechanism. That as a that is an evolving structure which is self-preserving in its own contextual interplay with the human symbiotic relationship with this thing we call the internet. And talking about belief barriers one more time. Imagine now we get to a realm where we accept the idea that we're going to surrender our beliefs to this external engine of intelligence that feeds us the conditionally acknowledged truths of part of our daily life. We now take that with us to every aspect of even our culture. Let's say now is it at that threshold that Michael Crichton's vision of the flattening out, if you will, of
+
+[00:38:17] Art Bell:  
+Yes.
+
+[00:38:17] Charles Ostman:  
+cultural diversity, that could be where that note occurs.
 
 [00:38:20] Art Bell:  
-You
-
-[00:38:20] Charles Ostman:  
-Know it occurs.
-
-[00:38:20] Art Bell:  
-Oh, I would think that Michael Crichton's model could occur significantly before the dangers that you're talking about. When you really get this this this surrendering of one's belief system, then at that point you have more than Michael Crichton was talking about. You have the beginning of the board,
+Oh, I would think that Michael Crichton's model could occur significantly before the dangers that you're talking about. When you really get this this this surrendering of one's belief system, then at that point you have more than Michael Crichton was talking about. You have, you have the beginning of the Borg.
 
 [00:38:45] Charles Ostman:  
 Possibly. But this is an evolutionary test. The fact that these things will collate together into a common fabric of functionality is unavoidable. How the fabric is woven, I think, this has been played out, like I said, in many different worlds out there in the universe.
 
 [00:39:02] Art Bell:  
-All
+All right.
 
 [00:39:02] Charles Ostman:  
-Right. A bunch of them failed before they even got exposed, by the way. Some have gone beyond this point.
+A bunch of them failed before they even got this close, by the way. Some have gone beyond this point.
 
 [00:39:06] Art Bell:  
 All right.
@@ -1012,16 +1012,22 @@ What would? What is that?
 Well, you simply-I mean-all cells are nothing more than a bunch of proteins and peptides and some other what I call organic glue logic that really represents the software of what that cell consists of. Fine. We are all nothing more than software?
 
 [01:33:00] Art Bell:  
-All right. Well, then, so that my mind can grasp this, does that mean you could take a pile of dirt and throw it in a machine, and it would convert the molecules in the dirt to become steak or whatever else you want? Yeah.
+All right. Well, then, so that my mind can grasp this, does that mean you could take a pile of dirt and throw it in a machine, and it would convert the molecules in the dirt
+
+[01:33:11] Charles Ostman:  
+Yeah.
+
+[01:33:11] Art Bell:  
+to become steak or whatever else you want?
 
 [01:33:14] Charles Ostman:  
-No, I know what you're trying to get at.
+Yeah, no, I know what you're trying to get at.
 
 [01:33:15] Art Bell:  
-Is that what we're
+Is that what we're saying?
 
 [01:33:16] Charles Ostman:  
-Saying? Sort of. Not exactly, but sort of. In other words, if there was enough of the stuff you wanted present in that kind of soil, it depends on the kind of soil you're dealing with, per se.
+Sort of. Not exactly, but sort of. In other words, if there was enough of the stuff you wanted present in that kind of soil, it depends on the kind of soil you're dealing with, per se.
 
 [01:33:24] Art Bell:  
 Right.
@@ -1285,25 +1291,25 @@ Hi, this is Catherine from Portland.
 Catherine, speak right into your phone.
 
 [01:45:35] Charles Ostman:  
-It's
+Yeah, it's a little hard to hear.
 
-[01:45:35] Art Bell:  
-A little hard to
+[01:45:35] Caller 8 (Catherine):  
+Okay.
 
-[01:45:35] Charles Ostman:  
-Hear. There
-
-[01:45:36] Art Bell:  
-We go.
+[01:45:36] Charles Ostman:  
+There we go.
 
 [01:45:36] Caller 8 (Catherine):  
 All right. How's that?
+
+[01:45:37] Charles Ostman:  
+That's a little better.
 
 [01:45:37] Art Bell:  
 Much better.
 
 [01:45:38] Caller 8 (Catherine):  
-That's great. Well, I wonder if we could use the nanotechnology to help clean up the mess we've already made, like little critters that could munch up oil spills?
+Much better. Well, I was wondering if we could use the nanotechnology to help clean up the mess we've already made, like little critters that could munch up oil spills?
 
 [01:45:46] Charles Ostman:  
 Absolutely, thank you. That's a very good question. And in fact, I have a. I should. I've got to confess to Art because he warned me about this. I've got a whole bunch of friends out there who are listening right now. Many of them are serious web developers. For instance, I let me just throw a plug in. Long time friend of mine, a guy by the name of Bruce Damer, started a thing called the Biota Project, of which I'm a member. We're actually growing plants online. We have this entire environment. In fact, it's going to be this huge trade show called SIGGRAPH, and you'll be able to
@@ -1411,28 +1417,28 @@ Yeah.
 Well, and how quickly that happens. I mean, the beginning of the hour, I think the first question was, you know, how do we control this? Who, if and how do we regulate it? And very quickly we were into, you know, the replicators on Star Trek. And I can, you know, it's easy to understand why that happens. But it seems to me that like there's got to be some way for us as the users of this to find a way to control it.
 
 [01:50:59] Art Bell:  
-All right, that that is the genesis then of the question. And is there really a way, or once you begin to go down this path, Ah, Charles? Yeah,
+All right, that that is the genesis then of the question. And is there really a way, or once you begin to go down this path, Ah, Charles?
 
 [01:51:08] Charles Ostman:  
-Now
-
-[01:51:08] Art Bell:  
-I
-
-[01:51:08] Charles Ostman:  
-Hear.
+Yeah, no, I hear.
 
 [01:51:09] Art Bell:  
 Are you going down that path, wherever it may lead?
 
 [01:51:13] Charles Ostman:  
-Well, this is why I brought up the December multitude that we saw with Ted Kaler, because this was the reason. This was on the Stanford campus. This is why we did this. We get together every few weeks, and it was mostly biochemistry guys and people from different disciplines, hierons from all the different colleges. We'd sort of sit around and have coffee and do these kinds of talks.
+Well, this is why I brought up the December multitude that we saw with Ted Kaler, because this was the reason. This was on the Stanford campus. This is why we did this. We'd get together every few weeks, and it was mostly biophysics guys and people from Genentech and Chiron and from all the different labs. We'd sort of sit around and have coffee and do these kinds of talks.
 
 [01:51:30] Art Bell:  
-It
+Yeah.
 
 [01:51:31] Charles Ostman:  
-Wasn't G with we discovered some new protein or something. No, it was what are the implications? We are about to rewrite every conceivable aspect of history that's ever been understood to be, and all rules are going to be inverted. What do we do with this? And these are the guys who were in the lab and many of the stuff. So the fact that they would be at least trying to negotiate these kinds of complicated.
+It wasn't, "Gee whiz, we discovered some new protein or something." No, it was what are the implications? We are about to rewrite every conceivable aspect of history that's ever been understood to be, and all rules are going to be inverted. What do we do with this?
+
+[01:51:43] Art Bell:  
+Right.
+
+[01:51:43] Charles Ostman:  
+And these are the guys who were in the lab inventing this stuff. So the fact that they would be at least trying to negotiate these kinds of complicated scenarios-
 
 [01:51:50] Art Bell:  
 I'm not. I'm not sure that you guys are the right ones to answer that question. I mean, in a sense, I might look at you as the military of science, and I might suggest that there needs to be a civilian, ethical, moral control over you. How do you respond to that? That that you are not the right ones to be the judge of the ethical.
@@ -1729,16 +1735,22 @@ I have a very profound abstracting question. I understand fully what you're talk
 I agree with you.
 
 [02:08:28] Caller 11 (Pat):  
-I think that we have to start asking ourselves, in a universal sense, what does the universe want from all its beings
+I think that we have to start asking ourselves, in a universal sense, what does the universe want from all its beings scattered around its space?
 
 [02:08:36] Charles Ostman:  
-Scattered around its space? I have an answer for you.
+I have an answer for you.
 
 [02:08:39] Caller 11 (Pat):  
 And okay, and with this abstract, let me finish. the The idea of starting, okay, what is the main thing that we, as the cosmos, becoming conscious of itself, looking back at itself, what do we need to do with this technology based on where we need to go to, and then back engineer what our capabilities are on a molecular and atomic level, to give us some sort of meaning in that sense. In other words, give us guidance to go towards something.
 
 [02:09:08] Charles Ostman:  
-I have spent many hours pondering this very question. And Martel. So here here here is an answer that I'm going to offer, just me, Charles, the guy saying this is what I thought of, and I have a friend of mine who's kind of my counterpart, and we're developing these self-evolving machines, so we're going through a lot of this kind of organization.
+I have spent many hours pondering this very question. And so-
+
+[02:09:11] Caller 11 (Pat):  
+And Art Bell.
+
+[02:09:11] Charles Ostman:  
+And so here here here is an answer that I'm going to offer, just me, Charles, the guy saying this is what I thought of, and I have a friend of mine who's kind of my counterpart, and we're developing these self-evolving machines, so we're going through a lot of this kind of organization.
 
 [02:09:23] Art Bell:  
 Okay.

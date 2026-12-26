@@ -2524,16 +2524,22 @@ Yes.
 Unfortunately, the premises that led those men to revolt against government have re-arisen today. The country has become skewed. There is no redress when government makes an error. The argument that government is now a corporation with enforcement agencies unaccountable for their actions. There are no ombudsmen in this country to represent the interests of the citizens. So it is natural that there is a growing dissatisfaction with the role that government has in our lives. And so the and given the assumptions that led to the American Revolution, namely, we have a list of grievances. The grievances aren't met, and therefore people can revolt when the government doesn't serve their interest. We are moving more and more in a direction where government does not serve our interest.
 
 [03:02:38] Art Bell:  
-But I think your assessment of the inequity is way overblown. I don't think it's as great as you suggest that it is, and I don't end. I don't think that it's anywhere near the kind of repression that caused America to originally rebel.
+But I think your assessment of the inequity is way overblown. I don't think it's as great as you suggest that it is,
+
+[03:02:47] Caller 42:  
+Which inequity-
+
+[03:02:47] Art Bell:  
+and I don't- and I don't think that it's anywhere near the kind of repression that caused America to originally rebel.
 
 [03:02:56] Caller 42:  
-Well, which inequity are you talking
+Well, which inequity are you talking about? You talk-
 
 [03:02:58] Art Bell:  
-About? Well, you talk in general terms, and I'm responding in general
+Well, you, you talked in general terms, and I'm responding in general terms.
 
-[03:03:02] Caller 42:  
-Terms. Let me give you one final example. We had a local election in here. I'm calling from Santa Cruz, by the way, California.
+[03:03:01] Caller 42:  
+Well, let me give you an example. Let me give you one final example. We had a local election in here. I'm calling from Santa Cruz, by the way, California.
 
 [03:03:08] Art Bell:  
 Okay.

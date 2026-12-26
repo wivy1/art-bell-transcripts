@@ -260,13 +260,13 @@ Actually, they did. They could have made it much more detailed, of course, if th
 Okay, now on that, we're at figure number- what is this, 3? On the left-hand side is the Chilbolton glyph. Now a few days ago in a field in England, this Chilbolton glyph appeared. It's not really a classic crop circle. It is extremely complicated to do if you're going to try to tromp it out. I don't know how they would do that. It became what appears to be an answer to the Arecibo signal of 1974 in a crop glyph in England, and it is so close. I think you would at least agree, even though you think it might be a hoax, you would agree certainly that this would represent, obviously, an answer to that transmission. I mean, that would certainly be the intent here. It's not unclear, is it?
 
 [00:14:39] Seth Shostak:  
-Not at all unclear. No, no doubt about that. This is indeed intended to mimic the Arecibo broadcast and to
+Not at all unclear. No, no doubt about that. This is indeed intended to mimic the Arecibo broadcast and to-
 
 [00:14:46] Art Bell:  
-Be an answer to
+To be an answer.
 
 [00:14:47] Seth Shostak:  
-Change it, indeed, to add new information.
+To change it, indeed, to add new information.
 
 [00:14:50] Art Bell:  
 What do you see that's different?

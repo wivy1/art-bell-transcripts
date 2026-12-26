@@ -1161,13 +1161,13 @@ Yes, sir.
 You know, a couple of things here. Did you hear about the child molester in Texas?
 
 [01:17:58] Art Bell:  
-Yes, the one who had requested to
+Yes, the one who had requested-
 
 [01:18:02] Caller 15 (Andreas):  
-Be castrated
+To be castrated.
 
 [01:18:03] Art Bell:  
-And is now due to be released. Yes.
+To be castrated and is now due to be released. Yes.
 
 [01:18:06] Caller 15 (Andreas):  
 Yes. And now Bush boldly vows to place a 24-hour watch on the molester and tail him and do whatever it takes. Spend more money.
@@ -1971,14 +1971,23 @@ However. It is. We're not a representative democracy. If you were to take our fo
 [02:14:42] Art Bell:  
 Ah.
 
-[02:14:44] Caller 24:  
-You mean you wouldn't? You mean that I would understand
+[02:14:44] Art Bell:  
+You mean-
 
-[02:14:46] Art Bell:  
-The the
+[02:14:44] Caller 24:  
+You wouldn't-
+
+[02:14:45] Art Bell:  
+You mean that I, I would understand the Freemen?
 
 [02:14:47] Caller 24:  
-Freedom and federal government attacks American citizens. I see. You might wonder where they get the jurisdiction to do that.
+And the, the federal government attacks American citizens.
+
+[02:14:50] Art Bell:  
+I see.
+
+[02:14:51] Caller 24:  
+You might wonder where they get the jurisdiction to do that, the authority.
 
 [02:14:54] Art Bell:  
 Where do they? You don't think the FBI has jurisdiction to be in Montana right now?
@@ -1987,10 +1996,16 @@ Where do they? You don't think the FBI has jurisdiction to be in Montana right n
 Where would they get that from, sir?
 
 [02:15:06] Art Bell:  
-I asked you. You think the FBI has no jurisdiction to be in Montana, attacking American citizens?
+I asked you. You think the FBI has no jurisdiction to be in Montana?
+
+[02:15:12] Caller 24:  
+Attacking American citizens?
+
+[02:15:14] Art Bell:  
+When, when-
 
 [02:15:15] Caller 24:  
-Because they claim they wrote a bad check.
+Because they claim they wrote a bad check?
 
 [02:15:16] Art Bell:  
 When did they attack the people in Montana?

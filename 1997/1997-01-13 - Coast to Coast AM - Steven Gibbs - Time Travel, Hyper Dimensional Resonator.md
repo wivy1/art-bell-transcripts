@@ -3793,19 +3793,28 @@ Yes, sir.
 And I wanted to mention that his radionic device sounds very much like an evolution of the De La Warr camera, which was invented back in the '50s, and they used it in England to make time photographs. This is a documented fact. It was written in a book called The Black Box by Steven Turner. And as far as the frequency goes, 7.8 cycles per second. That's just right in the mid-range of the alpha area. And a lot of the yogis I understand go beyond that into theta to 4 cycles, and that's how they get some of their effects. I just wanted to know that from what I heard him say, it sounds very much like he might have a device that actually works. He might, because I have seen models of the Hieronymus machine, the original, and models of the De La Warr camera, and I've seen the De La Warr camera in action.
 
 [03:01:40] Art Bell:  
-No, and it's a fascinating machine.
+No, I'm-
+
+[03:01:40] Caller 34 (B.J.):  
+And it's a fascinating machine.
 
 [03:01:41] Art Bell:  
 I keep trying to tell people, just because a guest is a certain way, which makes them easy, you know, somebody talks on a topic like this, no matter how they present it, it's easy to take off at them.
 
 [03:01:53] Caller 34 (B.J.):  
-Yes, it is. But you've got to
+Yes, it is.
 
-[03:01:55] Art Bell:  
-Be really careful.
+[03:01:54] Art Bell:  
+But you've got to be really careful.
 
 [03:01:57] Caller 34 (B.J.):  
-It would seem that the devices that would actually work, and the guys that make them, these garage gadgeteers as sometimes they're called, are the ones that are getting hit the most. Correct. They sound so far off, but yet they're the ones that always come up with inventions.
+It would seem that the devices that would actually work, and the guys that make them, these garage gadgeteers as sometimes they're called, are the ones that are getting hit the most
+
+[03:02:05] Art Bell:  
+You're darn right.
+
+[03:02:05] Caller 34 (B.J.):  
+because they sound so far off, but yet they're the ones that always come up with inventions.
 
 [03:02:09] Art Bell:  
 I know. Thank you very much for the call. That's, of course, exactly right. Sony, you know, began in a garage. Did you know that the Sony Corporation began in a garage? Wildcard line, you're on the air. Hello.

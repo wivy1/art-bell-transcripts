@@ -1178,13 +1178,7 @@ Crap, if you. It's Trash art, no doubt.
 All right. Well, all right. Well, don't say nobody does it. Listen, I live near Las Vegas. Things like this do happen. West of the Rockies, you're on the air. What do you think of Rogers' incredible rags to riches story?
 
 [00:55:26] Caller 27:  
-Well, I'd have to agree with the last caller. I think that's a bunch of trash.
-
-[00:55:29] Art Bell:  
-The
-
-[00:55:30] Caller 27:  
-Thing that got me was I thought he said at first that the progressive jackpot was seven thousand, and then when he later continued with a
+Well, I'd have to agree with the last caller. I think that's a bunch of trash. The, the thing that got me was I thought he said at first that the progressive jackpot was seven thousand, and then when he later continued with a
 
 [00:55:38] Art Bell:  
 No, no, no, he said I believe he said $72,000. Isn't that right, Roger?

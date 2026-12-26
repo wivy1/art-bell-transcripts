@@ -902,13 +902,13 @@ One of the best of the best, and they confirm this object is there.
 This professor of astronomy confirms that the object is there. Many astronomers have been watching this thing, and that a number of them are willing to talk. We're going to be calling them tomorrow. I want to say something, Art.
 
 [01:29:14] Art Bell:  
-Doctor, how does he explain
+Doctor, how does he explain it?
 
 [01:29:16] Courtney Brown:  
-It? Well, they, this astronomer said that it's that it's quite clear that the thing seems to be moving under artificial control, and that it is emitting light, and it's completely uniform in its in its in its in in terms of the light. There's no dark spots or light spots. Exactly what Mr. Shramek said, and all
+Well, they, this astronomer said that it's that it's quite clear that the thing seems to be moving under artificial control, and that it is emitting light, and it's completely uniform in its in its in its in in terms of the light. There's no dark spots or light spots. Exactly what Mr. Shramek said, and-
 
 [01:29:40] Art Bell:  
-Right.
+All right.
 
 [01:29:40] Courtney Brown:  
 That it also, you know, I must say that the comet is too far away from the sun to have that much of a halo around it, that much of a corona around it, and it's probably being boosted up a bit by this object. But anyway, the object itself is emitting light, and and again, where I've still got a number of pages of this first remote viewing session that really puts the cap on what this object actually is.

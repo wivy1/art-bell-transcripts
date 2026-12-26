@@ -1953,22 +1953,22 @@ Yeah.
 Well, if it were not guided, then that probably would be something that I would have found out a long time ago. Especially with all the trials and horrors and and the head little the hell that my life has I've gone through the last three years. Believe me, I was looking for my guide, for this being that's around me, to tell me what was around the corner before I got there, because I really wanted to know. But he didn't do that because I needed to go through these experiences to flex my own particular faith muscles. I can tell you this: as a result of all these negative things that have happened to me, I am truly a better and stronger person, physically and mentally and spiritually. So those things had to happen so that I could get to this state, and I wouldn't trade this state for anything in the world.
 
 [02:03:26] Art Bell:  
-Okay, well, so you're absolutely sure then that you're now better physical and
+Okay, well, so you're absolutely sure then that you're now better physical
+
+[02:03:32] Albert Taylor:  
+Definitely.
+
+[02:03:32] Art Bell:  
+And
 
 [02:03:33] Albert Taylor:  
-Definitely,
-
-[02:03:33] Art Bell:  
-Definitely,
-
-[02:03:33] Albert Taylor:  
-Our
+Definitely, Art.
 
 [02:03:33] Art Bell:  
 Spiritual being
 
 [02:03:35] Albert Taylor:  
-And more at peace.
+And more at peace than I've ever been in my life.
 
 [02:03:36] Art Bell:  
 I am at peace and starting to make money and everything. Right?
@@ -3050,13 +3050,25 @@ Hi. Yeah. Yeah. He was name dropping Dannion Brinkley about the great work with 
 The hooded hooded
 
 [03:15:06] Caller 15:  
-Hooded black hooded beings. I have talked to Brad Steiger on your show and speaking wind and all these people that these these beings are all seem to be always present there, and I want to ask him why are these beings present there? Why is this such a great experience? I don't think it is, and why are
+Hooded black hooded beings. I have talked to Brad Steiger on your show and speaking wind and all these people that these these beings are all seem to be always present there, and I want to ask him why
+
+[03:15:21] Art Bell:  
+Yeah.
+
+[03:15:21] Caller 15:  
+Are these beings present there?
+
+[03:15:23] Art Bell:  
+Yeah.
+
+[03:15:24] Caller 15:  
+Why is this such a great experience? I don't think it is, and why are you-
 
 [03:15:27] Art Bell:  
-You? Well, I I don't think Albert has an answer for that because he already said that he doesn't understand what these creatures are. Is that roughly right? Yes,
+I, well, I I don't think Albert has an answer for that because he already said that he doesn't understand what these creatures are. Is that roughly right?
 
 [03:15:35] Albert Taylor:  
-And and he your caller just made a statement. They're always there. I've only seen them once out of hundreds of times, so they're not always there in my experiences. I've only been there once.
+Yes, and and he your caller just made a statement. They're always there. I've only seen them once out of hundreds of times, so they're not always there in my experiences. I've only been there once.
 
 [03:15:43] Art Bell:  
 But that might be like being a little bit pregnant.

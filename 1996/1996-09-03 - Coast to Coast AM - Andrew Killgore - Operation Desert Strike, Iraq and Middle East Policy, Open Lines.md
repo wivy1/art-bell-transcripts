@@ -35,10 +35,10 @@ All right. Now, what what portion of it put you right out on a branch here alrea
 Oh, I'd say at least probably. 60% political, I would guess. I I don't
 
 [00:09:06] Art Bell:  
-I
+Oh.
 
 [00:09:06] Andrew Killgore:  
-Don't think this constitutes any military threat to anybody at this point, except that Saddam Hussein has a uniquely terrible reputation as a ruthless killer. But the you know what this is not the the Iraqi invasion of Kuwait. After all, this is Iraqi territory he has moved into, and the no fly zone or this area where Kurds are supposed to be protected. I don't think it applied to military to ground forces. So far as I can remember, I don't have the resolution, a UN resolution, in front of me.
+I don't think this constitutes any military threat to anybody at this point, except that Saddam Hussein has a uniquely terrible reputation as a ruthless killer. But the you know what this is not the the Iraqi invasion of Kuwait. After all, this is Iraqi territory he has moved into, and the no fly zone or this area where Kurds are supposed to be protected. I don't think it applied to military to ground forces. So far as I can remember, I don't have the resolution, a UN resolution, in front of me.
 
 [00:09:54] Art Bell:  
 No, it did not. It applied only to aircraft,
@@ -1397,13 +1397,16 @@ Right, and the thing with that, you know, it'll be literally months before they'
 If, if ever.
 
 [01:58:20] Caller 14:  
-If ever, exactly. Oh, that was my two. My only two points, except other than, go Cubs.
+If ever, exactly.
 
-[01:58:28] Art Bell:  
-The
+[01:58:22] Art Bell:  
+Mm-hmm.
+
+[01:58:22] Caller 14:  
+Oh, that was my two. My only two points, except other than, go Cubs.
 
 [01:58:28] Caller 14:  
-Year the Cubs are going to win, and I have the feeling.
+The year the Cubs are going to win, and I have the feeling.
 
 [01:58:31] Art Bell:  
 All right, thanks very much for the call. I had a very good weekend of football betting, by the way. Three out of four, not bad, huh? The only one I missed was the the Raiders. I was disheartened by the Raiders' performance, and I expected more out of them in their first game of the season. The other three I called, but I just I missed that Raiders game. I just know what happened to the Raiders. Back in Oakland, they should get mean again. Not just get penalties, but get mean. This is CBC.
@@ -2162,10 +2165,10 @@ Yep.
 Except for the welfare thing because
 
 [02:34:47] Art Bell:  
-That
+Right.
 
 [02:34:47] Caller 25 (Ed):  
-Was taking money away from kids.
+That was taking money away from kids.
 
 [02:34:49] Art Bell:  
 Right.

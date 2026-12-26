@@ -1094,10 +1094,16 @@ Yes, but for him, he had gone through it the normal way and was 40 years older.
 All right, that makes sense. Wildcard line, you're on the air with Al Bielek. Hi.
 
 [01:23:18] Caller 3:  
-Hi. Thanks for taking my call. Yes, sir. Love your show. Al, I was wondering, the phenomenon surrounding the Bermuda Triangle. Could this technology have anything to do with
+Hi, Art. Thanks for taking my call.
+
+[01:23:21] Art Bell:  
+Yes, sir.
+
+[01:23:22] Caller 3:  
+Love your show. Al, I was wondering, the phenomenon surrounding the Bermuda Triangle. Could this technology have anything to do with that?
 
 [01:23:31] Al Bielek:  
-That? No, the Bermuda Triangle did not have anything to do with the Philadelphia Experiment. But part of the phenomenon of the Bermuda Triangle may have had something to do with another project which I uncovered while I was at Los Alamos. That was Project Southern Cross. I mentioned that in my interview with Art Bell about a year and a half ago. And Southern Cross involved the discovery of some Atlantean crystal formations on the ocean floor, which became activatable with the proper electromagnetic field effects into a form of time travel. This was finally calibrated, nailed down, and functional by 1938. I found that in the vault, and I raised the question: If we had this since '38, why did we ever bother with the Philadelphia Experiment? Well, that got me the axe.
+No, the Bermuda Triangle did not have anything to do with the Philadelphia Experiment. But part of the phenomenon of the Bermuda Triangle may have had something to do with another project which I uncovered while I was at Los Alamos. That was Project Southern Cross. I mentioned that in my interview with Art Bell about a year and a half ago. And Southern Cross involved the discovery of some Atlantean crystal formations on the ocean floor, which became activatable with the proper electromagnetic field effects into a form of time travel. This was finally calibrated, nailed down, and functional by 1938. I found that in the vault, and I raised the question: If we had this since '38, why did we ever bother with the Philadelphia Experiment? Well, that got me the axe.
 
 [01:24:16] Art Bell:  
 Yeah, I'm sure it did. I'm sure it did. East of the Rockies, you're on the air with Al Bielek and Art Bell. Hi.

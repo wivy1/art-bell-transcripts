@@ -446,10 +446,10 @@ Okay.
 And this storm is going to cross space right when we cross space, so there will be effects. Now what happens is when it strikes the Earth's magnetic field, it causes the particles in the field that are trapped upstairs to be dislodged. They have to go somewhere. Some of them come down the field lines and dump into the planet at the north and south magnetic poles. When they are zipping down the field lines, they interact with the Earth's atmosphere. There's an atmosphere in the way. If we didn't have an atmosphere, you wouldn't see anything. Of course, you wouldn't be here to see it anyway. But because there is an atmosphere, in a beautiful oval around both magnetic poles. Because there's nobody around the south magnetic pole, most of civilization lives in the northern hemisphere. We think of the aurora borealis. There's also a simultaneous aurora australis, the southern lights. All right. All this is, and it was a guy named Sturmer who was one of my dim, dim ancestors in Sweden many decades ago who first put the physics of this together in scientific papers. The electrified interaction between the Earth's atmosphere and these highly charged particles zipping down the field lines basically bumped out of their stable configuration by the impact with this blob of electrified stuff coming from the sun causes the belts to dump out to a percentage and the dumping out occurs at the northern and southern magnetic poles so if you live near the poles if you're an Eskimo it looks incredible it doesn't reach the ground it it completely dissipates in the upper atmosphere but it creates huge vertical curtains
 
 [00:23:06] Art Bell:  
-Of
+Right.
 
 [00:23:06] Richard C. Hoagland:  
-Incredible colors and shifting
+Of incredible colors and shifting
 
 [00:23:08] Art Bell:  
 Shimmering I know I've seen it I lived in Alaska and we've got listeners all over Alaska so they're probably in for a pretty good treat, huh?
@@ -545,10 +545,22 @@ But in the hyperdimensional model, you
 Can predict it.
 
 [00:26:11] Richard C. Hoagland:  
-Well, there have been people already predicting it in the open literature, which I can refer you to, or better yet, I'll put it on our website, `www.enterprisemission.com`, or you can go to Art Bell, and there's a link from his site to our site. Right. There was an engineer hired 50 years ago by the RCA Communications Corporation. RCA, remember them? NBC. Of
+Well, there have been people already predicting it in the open literature, which I can refer you to, or better yet, I'll put it on our website, `www.enterprisemission.com`, or you can go to Art Bell, and there's a link
+
+[00:26:24] Art Bell:  
+Right.
+
+[00:26:24] Richard C. Hoagland:  
+From his site to our site.
+
+[00:26:26] Art Bell:  
+Right.
+
+[00:26:27] Richard C. Hoagland:  
+There was an engineer hired 50 years ago by the RCA Communications Corporation. RCA, remember them? NBC?
 
 [00:26:34] Art Bell:  
-Course, the dog and the horse.
+Of course, the dog and the horn.
 
 [00:26:36] Richard C. Hoagland:  
 Yep. And basically, he was hired to allow them, RCA, to successfully transmit low frequency radio waves called shortwave radio, paradoxically.

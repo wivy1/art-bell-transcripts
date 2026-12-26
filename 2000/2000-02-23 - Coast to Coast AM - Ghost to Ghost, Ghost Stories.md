@@ -1982,34 +1982,34 @@ Living room. You're not pulling our legs here.
 Absolutely not. I I could probably I emailed you before about this.
 
 [01:48:31] Art Bell:  
-Well, I'm sorry, I must have missed it because I- this is all...
+Well, I'm sorry, I must have missed it because I- this is all new to me.
 
 [01:48:34] Caller 16:  
-I'm sure you get tons of emails, but I mean, I picked tonight because yeah
+I'm sure you get tons of emails, but I mean, I picked tonight because-
 
 [01:48:39] Art Bell:  
-Obviously to
+Yeah, obviously.
 
 [01:48:39] Caller 16:  
-Go
+you're having Ghost to Ghost.
 
 [01:48:40] Art Bell:  
-Yeah obviously
+Yeah, obviously.
 
 [01:48:41] Caller 16:  
-This is a good night
+And this is a good night to listen to it.
 
 [01:48:42] Art Bell:  
-To
-
-[01:48:42] Caller 16:  
-Listen to.
-
-[01:48:42] Art Bell:  
-You're so things hovering in midair,
+You're- So things hovering in midair?
 
 [01:48:44] Caller 16:  
-Not hovering. No, no. I would be walking towards the door, and all of a sudden, from upstairs, my loft, something would fly down. Fly down. Yeah, and nearly miss my nose. It was a Visine bottle, and it. I thought the people who had rented the upstairs loft to were still were home when I went up there. There was nobody there. There's only one way up.
+Not hovering. No, no. I would be walking towards the door, and all of a sudden, from upstairs, my loft, something would fly down.
+
+[01:48:54] Art Bell:  
+Fly down.
+
+[01:48:55] Caller 16:  
+Yeah, and nearly miss my nose. It was a Visine bottle, and it. I thought the people who had rented the upstairs loft to were still were home when I went up there. There was nobody there. There's only one way up.
 
 [01:49:12] Art Bell:  
 So, what have you done?

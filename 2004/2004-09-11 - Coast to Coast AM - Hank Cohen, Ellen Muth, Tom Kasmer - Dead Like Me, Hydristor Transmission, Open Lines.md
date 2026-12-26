@@ -161,21 +161,33 @@ Yeah.
 Yeah.
 
 [00:09:58] Art Bell:  
-Who thinks up? I mean, the deaths are incredible. I remember, like the surfboard, the guy dancing on the bar, you know, the banana peel, and then the guy's head crushed in the door. Who, who in the world thinks all this stuff up?
+Who thinks up? I mean, the deaths are incredible. I remember, like the surfboard, the guy dancing on the bar, you know, the banana peel, and then the guy's head crushed in the door. Who,
 
-[00:10:11] Unknown Speaker 1:  
-That's
+[00:10:08] Ellen Muth:  
+Right.
+
+[00:10:08] Art Bell:  
+Who in the world thinks all this stuff up?
+
+[00:10:11] Ellen Muth:  
+That would be Masius.
 
 [00:10:12] Hank Cohen:  
-Amazing. I asked the writers that, and they actually have sessions that aren't even story or character sessions, just death stunt sessions.
+You know, I asked, I asked the writers that, and they actually have sessions that aren't even story or character sessions, just death stunt sessions.
 
 [00:10:21] Art Bell:  
 How can we kill somebody?
 
 [00:10:22] Hank Cohen:  
-Yeah, they really do focus, and then they try and write to the stunt. I'm great at it.
+Yeah, they really do focus, and then they try and write to the stunt.
 
-[00:10:32] Art Bell:  
+[00:10:29] Art Bell:  
+You know,
+
+[00:10:29] Ellen Muth:  
+And they're great at it.
+
+[00:10:30] Art Bell:  
 You know, you said this yourself. I mean, Dead Like Me walks a really, really fine line. I mean, just sort of walking up to the edge of sacrilege, I suppose, for some who view it. You know, I mean, stealing from the dead, that kind of thing, and I wonder how that line is walked. How fine that must be a real fine line.
 
 [00:10:54] Hank Cohen:  
@@ -247,7 +259,7 @@ That's another thing, isn't it? I mean, almost every show has a really strong mo
 [00:15:04] Hank Cohen:  
 Yeah, yeah, and you know they do it without you even knowing that you're getting the message until you think back on it. You know, I think it. I think we entertain first, which I think the more successful shows and movies do.
 
-[00:15:16] Unknown Speaker 2:  
+[00:15:16] Art Bell:  
 Right.
 
 [00:15:16] Hank Cohen:  
@@ -303,9 +315,6 @@ Hank, Ellen, hold tight for a moment. We're at the bottom of the hour. Ellen Mut
 
 [00:21:05] Ross Mitchell (recording):  
 Find out more about tonight's guest. Log on to `coasttocoastam.com`.
-
-[00:21:44] Unknown Speaker 3:  
-Together
 
 [00:22:42] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
@@ -541,7 +550,7 @@ That's the power of the program.
 [00:32:40] Hank Cohen:  
 Yeah.
 
-[00:32:41] Unknown Speaker 4:  
+[00:32:41] Art Bell:  
 Wow.
 
 [00:32:42] Ellen Muth:  
@@ -557,7 +566,13 @@ Yeah. I didn't know if I could say that or not.
 Oh, sure you can say it. Sure you can.
 
 [00:33:06] Hank Cohen:  
-Yeah, sorry if we weren't supposed to, but we did it. We're doing a big tie-in. It starts. I think it starts next month or next week on with MTV and Gavin because music has become such an important part of this show and and all that credit goes to well John Masius, our executive producer, of course, but Stewart Copeland who writes this wonderfully imaginative music in a program that music really does sometimes help shape the mood for what
+Yeah, sorry if we weren't supposed to, but we did it. We're doing a big tie-in. It starts. I think it starts next month or next week on with MTV and Gavin because music has become such an important part of this show and and
+
+[00:33:19] Art Bell:  
+It is.
+
+[00:33:20] Hank Cohen:  
+All that credit goes to well John Masius, our executive producer, of course, but Stewart Copeland who writes this wonderfully imaginative music in a program that music really does sometimes help shape the mood for what
 
 [00:33:34] Art Bell:  
 Boy does it ever
@@ -604,11 +619,11 @@ It's just that it's such a strong imprint in my mind now who she is. That happen
 [00:36:00] Hank Cohen:  
 Well, you know, it's kind of funny. We've sort of become the sci-fi studio. You know, we did the Outer Limits. We do Stargate SG-1 and Stargate Atlantis. We just did a My Valeria. Got to produce a direct-to-video Species III. You know, which is going to be coming out in I think it's coming out in November.
 
-[00:36:18] Unknown Speaker 5:  
-Oh
+[00:36:18] Art Bell:  
+Oh, yes.
 
 [00:36:18] Hank Cohen:  
-Yeah. Follow up to the first two species.
+Follow up to the first two Species movies.
 
 [00:36:19] Art Bell:  
 Oh yes, indeed.
@@ -635,19 +650,25 @@ I say you are too. Listen, how would you feel about reaping a talk show host one
 Well, it won't be you. So
 
 [00:36:51] Art Bell:  
-I would no. Listen,
+I would no. Listen, if I-
 
 [00:36:54] Hank Cohen:  
 Ellen. He didn't mean for real. He meant on the show.
 
 [00:36:57] Art Bell:  
-Yeah,
+Yeah, yeah!
 
-[00:36:59] Unknown Speaker 6:  
-Yeah.
+[00:36:57] Ellen Muth:  
+Oh, oh, oh.
 
 [00:36:59] Art Bell:  
-Oh, oh, oh. See, see how seriously you're taking that role. Exactly.
+See, see how seriously you're taking that role.
+
+[00:37:02] Ellen Muth:  
+I know, exactly.
+
+[00:37:02] Hank Cohen:  
+Exactly.
 
 [00:37:03] Hank Cohen:  
 You got to watch what you say to her. She's always a reaper.
@@ -910,12 +931,12 @@ Which is, I guess, exactly what they need for space-the vacuum and the cold of s
 Yes.
 
 [00:56:56] Art Bell:  
-And how do you get to the position where you're doing that kind of work? I mean, that's wild stuff. Were you actually designing for that, or did you happen to be designing something that fitted that applicat that you know fit that application? And then, right.
+And how do you get to the position where you're doing that kind of work? I mean, that's wild stuff. Were you actually designing for that, or did you happen to be designing something that fitted that applicat that you know fit that application? And then-
 
 [00:57:13] Tom Kasmer:  
-The reason I got the summer job at Bendix is that at the time I was the proud owner of a brand new Corvette split-window coupe.
+Right. The reason I got the summer job at Bendix is that at the time I was the proud owner of a brand new Corvette split-window coupe.
 
-[00:57:20] Unknown Speaker 7:  
+[00:57:20] Art Bell:  
 Mm-hmm.
 
 [00:57:24] Tom Kasmer:  
@@ -943,19 +964,19 @@ And I just stayed at it and stayed at it until I finally accomplished something.
 I take it for you. This probably began as a child. Most people who are inventors are doers of different things, and so it must have started as a child. I mean, I'm sure you were ripping stuff apart as a kid, weren't you?
 
 [00:59:11] Tom Kasmer:  
-I had an uncle who had all sorts of goodies in his basement, clocks and radios and all that sort of thing. I would talk him out of something and carry it to my mother's house, about 3 miles away. And I would go out, go out and back in the chicken coop, which was no longer occupied by the chickens. And I had my lab set up
+I had an uncle who had all sorts of goodies in his basement, clocks and radios and all that sort of thing. I would talk him out of something and carry it to my mother's house, about 3 miles away. And I would go out, go out and back in the chicken coop, which was no longer occupied by the chickens. And I had my lab set up, and I would work on things
 
 [00:59:32] Art Bell:  
-On. I would work on. Your lab, huh? Really? No, no large explosions and craters. No,
+Your lab, huh?
 
-[00:59:38] Unknown Speaker 8:  
-No,
+[00:59:33] Tom Kasmer:  
+As a kid.
+
+[00:59:34] Art Bell:  
+Really? No, no large explosions and craters?
 
 [00:59:38] Tom Kasmer:  
-No.
-
-[00:59:39] Unknown Speaker 9:  
-Huh.
+No, no, no. I- Uh-uh.
 
 [00:59:41] Art Bell:  
 All right. You have a number of ideas about, and since you've done so much that's been successful, you're really particularly worthy of asking this. The sun is probably the source of most, one way or the other, of most of the energy on Earth, and we're running real short of energy on Earth right now. Tom, do you have some thoughts on capturing the sun's energy to a greater degree than we do now? And we really we're either we get energy pretty soon, or the world's in desperate straits.

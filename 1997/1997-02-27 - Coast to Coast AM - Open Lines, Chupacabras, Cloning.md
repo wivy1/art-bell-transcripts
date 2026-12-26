@@ -1609,16 +1609,16 @@ Liquidate them immediately.
 Yes, and I would also curb population.
 
 [01:47:47] Art Bell:  
-By.
+By?
 
 [01:47:48] Caller 32:  
 And
 
 [01:47:49] Art Bell:  
-By by
+By, by?
 
 [01:47:50] Caller 32:  
-The entire world.
+That would include the entire world.
 
 [01:47:51] Art Bell:  
 Wait a minute. How would you curb population?

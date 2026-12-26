@@ -302,10 +302,10 @@ Yes.
 And he said, "I don't think my wife would want to live this way."
 
 [00:33:53] Art Bell:  
-I
+I don't think?
 
 [00:33:53] Caller 6 (Paul):  
-Don't. He didn't say she told me she didn't want to live this way. He said, "I don't think," and because of the because of that, he's just disqualified himself from making that judgment for her.
+He didn't say she told me she didn't want to live this way. He said, "I don't think," and because of the because of that, he's just disqualified himself from making that judgment for her.
 
 [00:34:04] Art Bell:  
 In my opinion, I'm not sure he ought to be qualified in either case. I mean, that means we have to take his word for it, right?

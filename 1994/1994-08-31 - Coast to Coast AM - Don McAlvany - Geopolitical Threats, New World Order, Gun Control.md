@@ -767,22 +767,16 @@ Part of the agenda of the establishment has been to normalize relations with Cub
 I think that out of this whole thing could come negotiations between the Clinton State Department and the Castro government, and that before it's all over, I think that this thing could go the opposite direction, and you could see a relaxing of tensions between Cuba and America, and indeed an opening up of relations between the two. That is one of their goals. I know that that is one of the goals of the Clinton administration.
 
 [01:31:28] Art Bell:  
-Well, isn't it a little strange that we're to New York and negotiate with Castro one subject only, supposedly, and that is getting Castro to, in effect, clamp down and and stop what's going on.
+Well, isn't it a little strange that we're going to go to New York and negotiate with Castro one subject only, supposedly, and that is getting Castro to, in effect, clamp down and and stop what's going on.
 
 [01:31:40] Don McAlvany:  
-And stop
-
-[01:31:40] Art Bell:  
-The
-
-[01:31:40] Don McAlvany:  
-People from
+And stop the people from getting out.
 
 [01:31:41] Art Bell:  
-Getting out.
+That's, that's right.
 
 [01:31:42] Don McAlvany:  
-That's right. Understand, we have been helping and working with and collaborating with communist dictators. I mean, you go back to 1917 when our powerful folks helped put the Russian government in power. I mean, look at what we're doing with Red China right now. We just helped put the communists in power in South Africa. So watch out.
+Well, understand, we have been helping and working with and collaborating with communist dictators. I mean, you go back to 1917 when our powerful folks helped put the Russian government in power. I mean, look at what we're doing with Red China right now. We just helped put the communists in power in South Africa. So watch out.
 
 Out of this whole thing is going to be a breaking. I think I predict it will be a breaking of the logjam between America and Cuba, and out of it will come some kind of normalization of relations with Cuba. It doesn't look like that right now, but you watch and see how it evolves over the next few months.
 
