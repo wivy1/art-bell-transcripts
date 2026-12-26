@@ -805,13 +805,7 @@ All right.
 Well, you're a geologist, and this is quite a leap for you in a lot of ways. I'm sure that you've watched Gordon carefully now over months or years. How accurate is he? What do you know?
 
 [01:32:20] Charles Watson:  
-I haven't followed his specific predictions all that well.
-
-[01:32:27] Art Bell:  
-Okay,
-
-[01:32:27] Charles Watson:  
-I've been so busy. I mean, 1995 was the most productive year for large magnitude earthquakes of magnitude six or greater. There were a hundred and ninety two.
+I haven't followed his specific predictions all that well. Okay, I've been so busy. I mean, there's- 1995, Art, 1995 was the most productive year for large magnitude earthquakes of magnitude six or greater. There were a hundred and ninety two.
 
 [01:32:40] Art Bell:  
 Good lord!

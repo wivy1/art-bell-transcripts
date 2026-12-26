@@ -245,13 +245,19 @@ The more emotions they are pumping out, then the more likely that you're going t
 That is very true. Yes, that's essentially correct.
 
 [00:15:04] Art Bell:  
-All right, David. Well, listen, we're at the bottom of the hour. Hold tight. When we come back, we will reverse the president of the United States. Once again, David John Oates, Mister Reverse Speech, David.
+All right, David. Well, listen, we're at the bottom of the hour. Hold tight. When we come back, we will reverse the president of the United States. Once again, David John Oates, Mister Reverse Speech. David?
 
 [00:15:23] David John Oates:  
-Yes,
+Yes, okay.
 
 [00:15:23] Art Bell:  
-I have. Just before we launch into the president, I have one question for you, and I think this is a fairly important question because it's what your critics would charge.
+Be- uh, just before we launch into the president, I have one question for you, and I think this is a fairly important question-
+
+[00:15:29] David John Oates:  
+Yeah.
+
+[00:15:29] Art Bell:  
+Because it's, uh, what your critics would charge.
 
 [00:15:31] David John Oates:  
 Right.

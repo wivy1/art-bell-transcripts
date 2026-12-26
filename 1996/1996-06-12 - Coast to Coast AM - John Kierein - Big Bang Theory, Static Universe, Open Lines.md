@@ -68,10 +68,16 @@ That's right. I think Big Bang theory has it that all galaxies are moving away f
 Would that in fact be true, or do they find some blue shift before we get away from this whole theory that would indicate something is moving toward us?
 
 [00:13:13] John Kierein:  
-Well, there are some blue shifts that are observed, but very few of them, and and but most, almost in every case, there's a red shift, especially from the distant galaxies. So the the and and Hubble discovered this relationship that said the more distant the galaxy, the bigger the red shift, and that became known as Hubble's law.
+Well, there are some blue shifts that are observed, but very few of them, and and but most, almost in every case, there's a red shift, especially from the distant galaxies. So the the and and Hubble discovered this relationship that said the more distant the galaxy, the bigger the red shift.
+
+[00:13:31] Art Bell:  
+Okay.
+
+[00:13:31] John Kierein:  
+And that became known as Hubble's law.
 
 [00:13:33] Art Bell:  
-All right,
+All right.
 
 [00:13:33] John Kierein:  
 And when they interpreted this redshift as being due to the Doppler effect, that's when they thought the more distant object was moving away from you faster than a nearby object, and that's when they decided, hey, if you look back far enough and ran time backwards, everything would have all been close together, and now it's all spreading apart.

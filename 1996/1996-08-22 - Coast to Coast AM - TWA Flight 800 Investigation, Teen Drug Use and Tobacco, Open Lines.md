@@ -247,10 +247,10 @@ Right,
 the airplane doesn't have a chance, and it would strike it in the belly, below the cabin, in front of the fuel tank, where the radar and the IFF transponders are. And six pounds, 6.5 pounds of PETN and cyclonite will bring down anything.
 
 [00:32:04] Art Bell:  
-Yeah,
+Yeah. So-
 
 [00:32:05] Caller 3 (Doug):  
-That would be the way I see it. It was.
+That would be the way I see it. It was going-
 
 [00:32:06] Art Bell:  
 You're obviously believing then it was a missile.

@@ -3895,13 +3895,13 @@ Yeah. Hi, this is Aaron from Olympia, and I had a question about the other day. 
 Well, angry is the correct word.
 
 [02:57:07] Caller 47 (Aaron):  
-Okay,
+Okay, angry.
 
 [02:57:07] Art Bell:  
-Angry. He, he did not foam at the mouth. He hissed a little, but he didn't foam.
+Uh-huh. He, he did not foam at the mouth. He hissed a little, but he didn't foam.
 
 [02:57:12] Caller 47 (Aaron):  
-Okay. Well, I just had a comment about. I was sitting at work the other night listening to that, and me and my brothers were sitting around one night, and dogs. We have three dogs. Just all of a sudden, went nuts. No reason at all. Quiet as can be. And what other question? Do you think dogs can sense? You know, not like in a religious sense, but can sense evil presence?
+Okay. Well, I just had a comment about. I was sitting at work the other night listening to that, and me and my brothers were sitting around one night, and dogs. We have three dogs. Just all of a sudden, went nuts. No reason at all. Quiet as can be. And what- I have a question. Do you think dogs can sense, you know, not like in a religious sense, but can sense evil presence?
 
 [02:57:39] Art Bell:  
 Yes, I do.

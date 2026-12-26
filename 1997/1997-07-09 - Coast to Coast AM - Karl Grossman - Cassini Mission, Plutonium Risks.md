@@ -2075,28 +2075,28 @@ Well, I had a feeling that might have been true, actually.
 Miss Rice was repaid for a favor, and I don't care if telling you this now. This, these are things I am. Oh, can you believe a vampire with goosebumps? I have them now. But Miss Rice was repaid by a vampire in New Orleans.
 
 [02:17:45] Art Bell:  
-I'm not sure I want to know more about that. I think we'll just leave it there.
+I'm not sure I want to know more about that. Uh, I think we'll just leave it there. Because-
 
 [02:17:51] Caller 20:  
-Well, her success came back. Her success was given to by a vampire, and she is highly successful, and she always will be, and she's highly protected.
+And well, her success came back. Her success was given to by a vampire, and she is highly successful, and she always will be, and she's highly protected.
 
 [02:18:04] Art Bell:  
-How long is there any difference in the lifespan of a vampire and a normal mortal?
+Um, how- how long- uh, is there any difference in the lifespan of a vampire and a normal mortal?
 
 [02:18:13] Caller 20:  
 Mister Bell, I would be happy to send you a photo of myself. I am 38 years old.
 
 [02:18:17] Art Bell:  
-Yes,
+Yes.
 
 [02:18:17] Caller 20:  
 I look like I'm 22.
 
 [02:18:19] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:18:20] Caller 20:  
-I entered vampirism at the age of 14, and I will say that I've aged 8 years in 24 years.
+I've- I entered in vampirism at the age of 14, and I will say that I've aged 8 years in 24 years.
 
 [02:18:30] Art Bell:  
 Not bad.
@@ -2429,13 +2429,13 @@ And Skip, who called in earlier, I'm surprised he didn't say more because he gai
 Yeah. And I've never seen one in person.
 
 [02:33:44] Caller 21 (Marianne Koch):  
-Yeah. Well, the sheer sign of it is, I've been trained in remote viewing, and so I didn't want to go in the crop circle because I just didn't feel right since I didn't have permission. And but I figured I could remote view it. Well, I happened to sit down do my remote viewing about the time they were taking samples. I didn't really know that, but when I got there, I found them taking samples. And what I found out too was that after they left there, they didn't feel very well, which is I think normal after you get in a crop circle. There's a lot of electromagnetic energy.
+Yeah. Well, the sheer sign of it is, I've been trained in remote viewing, and so I didn't want to go in the crop circle because I just didn't feel right since I didn't have permission. And but I figured I could remote view it. Well, I happened to sit down do my remote viewing about the time they were taking samples. I didn't really know that, but when I got there, I found them taking samples. And what I found out too was that after they left there, they didn't feel very well, which is I think normal after you get in a crop circle. There's a lot of electromagnetic-
 
 [02:34:18] Art Bell:  
-Yeah,
+Energy of some kind, yeah.
 
 [02:34:18] Caller 21 (Marianne Koch):  
-It can affect you. You can have headache and stomach ache and that kind of thing. So I'm surprised he didn't say any that to you. Maybe we can get him to call back and fill in some blanks here.
+That can- yeah, that can affect you, and you can have headache and stomach ache and that kind of thing. So I'm surprised he didn't say any that to you. Maybe we can get him to call back and fill in some blanks here.
 
 [02:34:29] Art Bell:  
 Well, maybe. I certainly appreciate the information you've given me. It's not every day you get to talk to somebody who actually found a crop circle.

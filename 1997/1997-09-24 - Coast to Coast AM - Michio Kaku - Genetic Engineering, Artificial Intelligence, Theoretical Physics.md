@@ -284,16 +284,22 @@ But now, within 50 to 100 years, once we have machines that can begin to reason 
 Or which may be modified?
 
 [00:29:59] Michio Kaku:  
-Or may modify it exactly, and at that point we are going to have to put in okay something similar to Isaac Asimov's three laws of robotics that you cannot hurt people, you cannot hurt other robots, and you can't do harm. Okay, that has to be programmed in because look at the movie 2001. Right, 2001 gave us the future space travel that we will have a spaceship that is intelligent. The spaceship itself has intelligence called HAL 9000.
+Or may modify it exactly, and at that point we are going to have to put in okay something similar to Isaac Asimov's three laws of robotics that you cannot hurt people, you cannot hurt other robots, and you can't do harm. Okay, that has to be programmed in because look at the movie 2001, right? 2001 gave us the future of space travel that we will have a spaceship that is intelligent. The spaceship itself has intelligence-
+
+[00:30:30] Art Bell:  
+Sure.
+
+[00:30:30] Michio Kaku:  
+Called HAL 9000.
 
 [00:30:31] Art Bell:  
-Yes,
+Yes.
 
 [00:30:31] Michio Kaku:  
 But then HAL 9000 was given a command that it could not carry out, and the only way it could carry out its command by a human, which was contradictory, was to eliminate the humans because it went berserk. It went outside its domain of expertise. This is called the mesa effect. You know what a mesa is? Like a table. You fall off the table. When you give a computer like this a command that is outside its logical capabilities, it simply keeps on going.
 
 [00:30:59] Art Bell:  
-Well, could that be? Could that, Professor, be the trip for consciousness? In other words, that the computer would be, at some point, presented with something it could not resolve, which would force it to resolve it, and that process, that very process itself, would birth the beginning of artificial intelligence, true artificial or consciousness.
+Well, could- couldn't that be? Couldn't that, Professor, be the trip for consciousness? In other words, that the computer would be, at some point, presented with something it could not resolve, which would force it to resolve it, and that process, that very process itself, would birth the beginning of artificial intelligence, true artificial or consciousness.
 
 [00:31:24] Michio Kaku:  
 It could be. Yeah. This is called the mesa effect, and it's also called negative feedback. So that the things get worse and worse, the computer goes off the deep end and goes mad, literally goes mad, looking for an answer for which there is no answer,
@@ -479,10 +485,16 @@ That's 40 times the speed of a bullet. That's three times the speed of an ICBM, 
 Well, so far the record is also that the Cadillacs have not run so well, while a lot of the cheaper, faster stuff has done rather well.
 
 [00:51:20] Michio Kaku:  
-That's right. The Mars rover is the future. That's the future of space travel. When you look at that little Mars rover going on Mars, that was done with pocket change compared to the $3.4 billion going into Cassini. The whole Mars rover program was just nothing but a decimal point compared to the price tag of Cassini. Small, fast, cheap, better is the new mantra for the space program. But Cassini, you see, is a holdover from the Cold War. The Russians were putting reactors into space, and they came tumbling down.
+That's right. The Mars rover is the future. That's the future of space travel. When you look at that little Mars rover going on Mars, that was done with pocket change compared to the $3.4 billion going into Cassini. The whole Mars rover program was just nothing but a decimal point compared to the price tag of Cassini. Small, fast, cheap, better is the new mantra for the space program. But Cassini, you see, is a holdover from the Cold War. The Russians were putting reactors into space-
+
+[00:51:49] Art Bell:  
+Right.
+
+[00:51:49] Michio Kaku:  
+And they came tumbling down.
 
 [00:51:50] Art Bell:  
-Yes,
+Yes.
 
 [00:51:50] Michio Kaku:  
 Cosmos 954 plowed into Canada back in January of 1978 and contaminated several hundred thousand square miles of Canadian tundra with five atomic bombs' worth of weapons-grade uranium.
@@ -830,10 +842,10 @@ Sure.
 You fire a bullet, and eventually comes back and hits you in the back of your head. Einstein comes along and says the universe is a bubble. You fire a flashlight in one direction, the flashlight hits you in the back of your head. So, the farthest star in the universe is our sun, and the farthest object in the universe is the back of your head.
 
 [01:26:21] Art Bell:  
-Okay,
+Huh.
 
 [01:26:21] Michio Kaku:  
-The light goes completely around the universe like a bubble, just like what Columbus said. Einstein says that light can now go around the bubble and hit you in the back of your head. Now the question is, are there other bubbles out there? Okay, now of course historically we said no, but now a majority of cosmologists say yes.
+Okay? So light goes completely around the universe like a bubble, just like what Columbus said. Einstein says that light can now go around the bubble and hit you in the back of your head. Now the question is, are there other bubbles out there? Okay, now of course historically we said no, but now a majority of cosmologists say yes.
 
 [01:26:40] Art Bell:  
 Right, another bubble equating to another or a parallel universe.
@@ -1214,10 +1226,70 @@ Again, your brain slows down, your clock slows down, and for you it may be one s
 All right, I have I can't resist asking you this. I have seen one extremely close-up UFO.
 
 [02:02:09] Michio Kaku:  
-Right,
+Mm-hmm.
 
-[02:02:11] Art Bell:  
-This was an object that came up from behind our automobile, close to where I live here in Barstow, Nevada, it was a precise triangle. It was just like in the movies, or very close. The moon went away, which was nearly full. The stars went away. I got out of my car along with my wife. We both looked up at it. It passed directly over our head. This object was not flying, as in aerodynamic flight. It made zero noise. I could hear a cricket at a quarter mile away, and I watched it float out across the valley. Now this object was defying gravity, Doctor. It was not flying. Is it possible that we have craft, or will have craft? And I say have craft because of what I saw. That can, in effect, defy gravity.
+[02:02:10] Art Bell:  
+All right. This was an object that came up from behind our automobile, close to wh-
+
+[02:02:15] Michio Kaku:  
+At night?
+
+[02:02:15] Art Bell:  
+Close to where I live here in Pahrump, Nevada.
+
+[02:02:17] Michio Kaku:  
+Mm-hmm.
+
+[02:02:17] Art Bell:  
+It was a precise triangle.
+
+[02:02:20] Michio Kaku:  
+Mm-hmm.
+
+[02:02:20] Art Bell:  
+It was just like in the movies, or very close. The moon went away, which was nearly full. The stars went away. I got out of my car along with my wife. We both looked up at it.
+
+[02:02:29] Michio Kaku:  
+Mm-hmm.
+
+[02:02:29] Art Bell:  
+It passed directly over our head.
+
+[02:02:31] Michio Kaku:  
+Mm-hmm.
+
+[02:02:32] Art Bell:  
+This object was not flying-
+
+[02:02:34] Michio Kaku:  
+Mm-hmm.
+
+[02:02:34] Art Bell:  
+Uh, as in aerodynamic flight. It made zero noise. I could hear a cricket at a quarter mile away-
+
+[02:02:40] Michio Kaku:  
+Right.
+
+[02:02:40] Art Bell:  
+And I watched it float out across the valley.
+
+[02:02:43] Michio Kaku:  
+Mm-hmm.
+
+[02:02:43] Art Bell:  
+Now this object was defying gravity, Doctor. It was not flying.
+
+[02:02:48] Michio Kaku:  
+Mm-hmm.
+
+[02:02:49] Art Bell:  
+Is it possible that we have craft, or will have craft? And I say have craft because of what I saw.
+
+[02:02:55] Michio Kaku:  
+Mm-hmm.
+
+[02:02:56] Art Bell:  
+That can, in effect, defy gravity.
 
 [02:02:59] Michio Kaku:  
 Okay, magnetism has been thought of as a propulsion method which would be silent. Okay, many people have seen flying saucers that zigzag that are silent that knock out cars, for instance.
@@ -1835,28 +1907,40 @@ They're and pretty much uniform and random.
 That's right. It's called the Casimir effect.
 
 [02:41:09] Caller 7 (Jim):  
-Uh huh. Well, what I'm talking about is somehow, and I have no idea what kind of mechanism this would take. It would probably be prohibitive in energy or technology. But just theoretically, if you could, since the space consists of these things, if you could take some of them from one region of space before they went back and did their thing and put them, concentrate them in another region of space, it would seem that since space is these things, you would be making space smaller. In other words, kind of creating a gravity well.
+Uh huh. Well, what I'm talking about is somehow, and I have no idea what kind of mechanism this would take. It would probably be prohibitive in energy or technology. But just theoretically, if you could, since the space consists of these things, if you could take some of them from one region of space before they went back and did their thing and put them, concentrate them in another region of space, it would seem that since space is these things, you would be making space smaller. In other words, kind of creating a gravity well-
 
-[02:41:56] Michio Kaku:  
-Yeah,
+[02:41:56] Art Bell:  
+Yeah.
 
 [02:41:56] Caller 7 (Jim):  
-It would just be like one little section right local there. Kind of pointing in one from one direction to another direction, and use this as a form of propulsion.
+That would just be in like a- one little section right local there. Kind of pointing in one from one direction to another direction, and use this as a form of propulsion.
 
 [02:42:06] Michio Kaku:  
 Yeah, in principle, it sounds like a good idea. In practice, you have to worry that the effect is going to cancel out. Let's say you're inside a car and you push the car to the left just by putting your shoulders to the left. Your car temporarily moves to the left, but then it rocks back to the right again, right? The center of gravity of the car is still the same. So you can rock back and forth in a stationary car, temporarily go to the left, but then you jostle back to the right again. So the trick is to go only to the left and stay there without bouncing back. And so far, all the calculations that Hawking and I have done, and so on and so forth, show that this effect is real. You can measure it. It's been measured in the laboratory now, but that it's uniform, it cancels out, and so you cannot make a propulsion system out of it. Though it would make a neat idea, you know, propulsion from nothing would make a great idea.
 
 [02:42:56] Art Bell:  
-I saw what he was driving at. I'm not sure I should have, but I sort of vaguely understood what he meant in creating a well, in which you would move forward, and it made some sense.
+I saw what he was driving at. I'm not sure I should have, but I sort of vaguely understood-
+
+[02:43:01] Michio Kaku:  
+Mm-hmm.
+
+[02:43:01] Art Bell:  
+What he meant, uh, in creating a well-
+
+[02:43:04] Michio Kaku:  
+Mm-hmm.
+
+[02:43:05] Art Bell:  
+Uh, in which you would move forward, and it made some sense.
 
 [02:43:08] Michio Kaku:  
 Right.
 
 [02:43:09] Art Bell:  
-First time.
+First time- I'm sorry.
 
-[02:43:10] Michio Kaku:  
-I'm sorry. But the thing is, the well is created evenly in both directions, so that it all cancels out.
+[02:43:11] Michio Kaku:  
+But you- the thing is, the well is created evenly in both directions, so that it all cancels out.
 
 [02:43:16] Art Bell:  
 So you'd sit there and vibrate.

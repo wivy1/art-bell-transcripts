@@ -1542,38 +1542,50 @@ Yeah, but Americans do not seem prepared to dig below the surface. Again, I hold
 [01:48:42] Caller 23 (Michael):  
 And it's those exact same people, sir, that when able to attempt to cheat on their tax, when they get a $10 bill back instead of a five at the market, they don't return it.
 
-[01:48:55] Art Bell:  
-Sure,
+[01:48:53] Art Bell:  
+Mm-hmm.
 
 [01:48:55] Caller 23 (Michael):  
-You're right. It's the same attitude all the way across the board.
+It's-
+
+[01:48:55] Art Bell:  
+Sure, you're right.
+
+[01:48:55] Caller 23 (Michael):  
+It's- it's the same attitude all the way across the board.
 
 [01:48:58] Art Bell:  
-Yes, but it's the same. So it
+Yes, but it's the same atti-
 
 [01:49:00] Caller 23 (Michael):  
-Reflects the president.
+So it reflects the president.
 
 [01:49:00] Art Bell:  
 But it's the same attitude all across America.
 
 [01:49:04] Caller 23 (Michael):  
-Yeah,
+Yeah.
 
 [01:49:05] Art Bell:  
-Except for possibly some. And so these are proper representatives.
+You see?
+
+[01:49:05] Caller 23 (Michael):  
+Except for, obviously, um-
+
+[01:49:05] Art Bell:  
+And- and so, and so these are proper representatives.
 
 [01:49:09] Caller 23 (Michael):  
 Exactly. Listen to what we're saying here.
 
 [01:49:13] Art Bell:  
-I know.
+I know. I know.
 
 [01:49:14] Caller 23 (Michael):  
-I know.
+Proper representatives.
 
 [01:49:14] Art Bell:  
-Proper. Leave me. I know proper representatives. Thank you very much. Yes, sure. That's exactly it, and we're always blaming them for what we see them do. That really we are doing. What did he say? You go to the supermarket, and somebody gives you a ten instead of a five. I'll bet you in modern America, eight out of ten people would take the ten and walk away. Anybody want to lay any money on that one? I say eight out of ten, and they wouldn't even flinch. And if they did, somebody's security camera would eliminate the flinch. Just kidding. East of the Rockies, you're on the air.
+I- believe me, I know. Proper representatives. Thank you very much. Yes, sure. That's exactly it, and we're always blaming them for what we see them do. That really we are doing. What did he say? You go to the supermarket, and somebody gives you a ten instead of a five. I'll bet you in modern America, eight out of ten people would take the ten and walk away. Anybody want to lay any money on that one? I say eight out of ten, and they wouldn't even flinch. And if they did, somebody's security camera would eliminate the flinch. Just kidding. East of the Rockies, you're on the air.
 
 [01:49:59] Caller 24 (Mike):  
 Yes, sir. Good morning. This is Mike down in Jacksonville.

@@ -365,10 +365,10 @@ Hi, David.
 I got a question. You know, I was listening a little earlier about you know who's going to be president and how nobody's interested in it and you know I kind of have a lack of interest myself.
 
 [00:37:37] Art Bell:  
-Yeah,
+Yeah.
 
 [00:37:37] Caller 9 (David):  
-The reason for it is is I'm not sure it really makes any difference who's in the White House. You know, I was hearing a little while ago about the Congress passing legislation to repeal the so-called assault weapons ban.
+Um, yeah, the reason for it is is I'm not sure it really makes any difference who's in the White House. You know, I was hearing a little while ago about the Congress passing legislation to repeal the so-called assault weapons ban.
 
 [00:37:53] Art Bell:  
 Yes.

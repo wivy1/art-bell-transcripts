@@ -1219,13 +1219,19 @@ A cat.
 Yeah, it was chasing a cat or whatever, trying to get to a cat, and the cat went underneath the car and up into underneath the engine area.
 
 [01:55:04] Art Bell:  
-Right,
+Right, and so whatever it was-
 
-[01:55:04] Caller 14:  
-And so whatever it was was trying to get at the cat.
+[01:55:05] Caller 14:  
+Was trying to get at the cat.
 
 [01:55:07] Art Bell:  
-Yeah, but but but but I of course I haven't seen the photographs, the pictures of what was done to the Lexus. You have. What does it look like?
+Yeah, but-
+
+[01:55:08] Caller 14:  
+But it- it-
+
+[01:55:08] Art Bell:  
+But but but I of course I haven't seen the photographs, the pictures of what was done to the Lexus. You have. What does it look like?
 
 [01:55:17] Caller 14:  
 Just like some scratch marks. It doesn't look all that deep, and then there was a piece that came off.

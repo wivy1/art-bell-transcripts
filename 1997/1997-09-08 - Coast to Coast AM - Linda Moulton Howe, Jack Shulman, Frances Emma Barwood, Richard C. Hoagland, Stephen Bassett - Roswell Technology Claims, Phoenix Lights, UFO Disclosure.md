@@ -992,19 +992,25 @@ And, but- and a smirk is not necessarily a bad thing. It's human nature, and you
 All right, well here's somebody who wants to give you a hard time, and Frances too. It's by fax, and this man says courage has nothing to do with Miss Barwood's efforts to bring in the silicon wafer factory, which is the original reason that she was being subject to a recall election. Now, how do you react to that?
 
 [02:11:47] Stephen Bassett:  
-That's pretty easy. I, you know, I don't know if the listeners fully understood about this election, and maybe they did. Let me clarify. There is an election being held for the council on Tuesday. It's the standard election for the council. Right. In that election, there are people running for her seat for next year. Simultaneously to that, there are people running for her seat for the last three months. I do not know personally. Maybe this has ever happened before. I do not know of this ever occurring in a local election ever. This is extremely unusual. There, she has done some things which people don't agree with, and that's fine. And recall elections at the local level are hardly uncommon. They happen all the time. But so the but because she only has a couple of months to go, I hardly think that in a couple of months she's going to pop another silicon wafer factory into Phoenix.
+That's pretty easy. I, you know, I don't know if the listeners fully understood about this election, and maybe they did. Let me clarify. There is an election being held for the council on Tuesday. It's the standard election for the council.
+
+[02:11:59] Art Bell:  
+Right.
+
+[02:11:59] Stephen Bassett:  
+In that election, there are people running for her seat for next year. Simultaneously to that, there are people running for her seat for the last three months. I do not know personally. Maybe this has ever happened before. I do not know of this ever occurring in a local election ever. This is extremely unusual. There, she has done some things which people don't agree with, and that's fine. And recall elections at the local level are hardly uncommon. They happen all the time. But so the but because she only has a couple of months to go, I hardly think that in a couple of months she's going to pop another silicon wafer factory into Phoenix.
 
 [02:12:39] Art Bell:  
 Well, it was my understanding that they dropped the original recall.
 
 [02:12:44] Stephen Bassett:  
-Yeah,
+Yeah.
 
 [02:12:44] Art Bell:  
-I mean they dropped it. They found a lot of the signatures weren't valid or something, and they dropped it.
+They- I mean, they dropped it. They found a lot of the signatures weren't valid or something, and they dropped it.
 
 [02:12:49] Stephen Bassett:  
-Yeah, very common event. They had a recall thing. They went out, got the petition signatures and the signatures, rather recall signatures, and they didn't quite add up. They were thrown out, and as a result, it went into suspension. I think they pressed it further, and there was a kind of an understanding that was reached. She had decided not to run. They would just let it go because, frankly, it's a waste of money.
+They ran- yeah, they- very common event. They had a recall thing. They went out, got the petition signatures and the signatures, rather recall signatures, and they didn't quite add up. They were thrown out, and as a result, it went into suspension. I think they pressed it further, and there was a kind of an understanding that was reached. She had decided not to run. They would just let it go because, frankly, it's a waste of money.
 
 [02:13:11] Art Bell:  
 So they didn't bring this up then and reinitiate the recall until she began asking questions about the lights.

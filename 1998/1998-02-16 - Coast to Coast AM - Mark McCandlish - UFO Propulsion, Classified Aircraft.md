@@ -257,31 +257,67 @@ Well, it's all fly by wire. In fact, I've even been told that this particular ai
 Is possible that in future wars we will fight that way, with some guys sitting in a console with a virtual reality headset and nobody at all inside the airplane? Are we approaching the end of the era of piloted craft?
 
 [00:37:01] Mark McCandlish:  
-Yes, we are. In fact, there's some indication that we may have already done that previously in the Persian Gulf War that occurred back in what 91, 92. Yeah. There were an awful lot of highly unusual sightings by military personnel during the war, including some of these anomalous white balls of light that would zip across the sky and stop on a dime, and then take off in another direction with speeds in excess of 5,000 miles an hour.
+Yes, we are. In fact, there's some indication that we may have already done that previously in the Persian Gulf War that occurred back in, what, '91, '92?
+
+[00:37:09] Art Bell:  
+Yeah.
+
+[00:37:10] Mark McCandlish:  
+Um, there were an awful lot of highly unusual sightings by military personnel during the war, including some of these anomalous white balls of light that would zip across the sky and stop on a dime, and then take off in another direction with speeds in excess of 5,000 miles an hour.
 
 [00:37:28] Art Bell:  
-Whoa, whoa, whoa, whoa! White of light.
+Whoa, whoa, whoa, whoa! White balls of light?
 
 [00:37:31] Mark McCandlish:  
-Yes,
+Yes.
 
 [00:37:31] Art Bell:  
-This was during the Iraq conflict.
+This was during the Iraq conflict?
 
 [00:37:35] Mark McCandlish:  
 That's right.
 
 [00:37:35] Art Bell:  
-I had not heard a word about that. White balls of light that would do 5,000 miles an hour, stop on a dime, and do what?
+I had not heard a word about that.
+
+[00:37:37] Mark McCandlish:  
+Mm.
+
+[00:37:37] Art Bell:  
+White balls of light-
+
+[00:37:38] Mark McCandlish:  
+Yeah.
+
+[00:37:38] Art Bell:  
+That would do 5,000 miles an hour, stop on a dime-
+
+[00:37:41] Mark McCandlish:  
+Mm-hmm.
+
+[00:37:41] Art Bell:  
+And do what?
 
 [00:37:43] Mark McCandlish:  
-Well, stop and make a right angle turn, or go off in a completely different direction. These particular vehicles, whatever they were, appeared to be functioning more in a mode of observation than actual weapons deployment. From the people that I've spoken to, principally the people that I spoke to as witnesses were people who were functioning as Marines on board the ships that were actually in the Gulf. Generally, they were people who were on the deck of the ship late at night, watching the surrounding waters for terrorists or, sure, you know something similar to an Iraqi SEAL team trying to sneak on the ship to sabotage.
+Well, stop and make a right angle turn, or go off in a completely different direction. These particular vehicles, whatever they were, appeared to be functioning more in a mode of observation than actual weapons deployment. From the people that I've spoken to, principally the people that I spoke to as witnesses were people who were functioning as Marines on board the ships that were actually in the Gulf. Generally, they were people who were on the deck of the ship late at night, watching the surrounding waters for, uh, for terrorists or, uh-
+
+[00:38:24] Art Bell:  
+I'm sure.
+
+[00:38:25] Mark McCandlish:  
+You know, something similar to an Iraqi SEAL team trying to sneak on the ship to sabotage.
 
 [00:38:28] Art Bell:  
-So mainly reconnaissance, then.
+So mainly reconnaissance, then?
 
 [00:38:30] Mark McCandlish:  
-Probably, in fact, you know many of the films that we saw. Of, for example, the one I think most people remember is the luckiest guy in the world whose truck crosses the bridge right before a smart bomb goes in and takes it out. I recall. Well, if you go back and you review any of those films, one of the things that you'll notice right away is the relative movement between the target and the vehicle that is shooting the video is almost nil. I mean, it's almost as though this vehicle, wherever it is, is almost hovering. And I think, personally, I think that's one of the big giveaways of the kind of platform that that video was shot from.
+Probably. In fact, you know, many of the films that we saw of, uh- for example, the one I think most people remember is the luckiest guy in the world whose truck crosses the bridge right before a smart bomb goes in and takes it out.
+
+[00:38:46] Art Bell:  
+I recall.
+
+[00:38:47] Mark McCandlish:  
+Well, if you- if you go back and you review any of those films, one of the things that you'll notice right away is the relative movement between the target and the vehicle that is shooting the video is almost nil. I mean, it's almost as though this vehicle, wherever it is, is almost hovering. And I think, personally, I think that's one of the big giveaways of the kind of platform that that video was shot from.
 
 [00:39:11] Art Bell:  
 Uh-huh.
@@ -479,25 +515,43 @@ To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial yo
 And the reason I just put all those numbers out is that we are going to shortly begin to take calls for Mark McCandlish. Wherever you are, we're talking, and we'll continue to talk for a few moments about scalar weapons, and then we're going to touch on anti gravity, and then it's going to be your turn.    All right. Let us pick up roughly where we left off from Dave in Milwaukee. The following: Art scalar weapons are based on the work of Nikola Tesla. Could you please ask Mark to comment on Tesla's contributions to the area? So that kind of picks us up where we were, Mark. What about it, Tesla? What did he really do?
 
 [01:07:20] Mark McCandlish:  
-Well, it's hard to separate the myth from the reality with Tesla. Well, one of the interesting types of electrical devices that Nikola Tesla had come up with was one that just about everybody's familiar with, but very few people realized that he was the creator of it. Was a kind of an open air transformer that was referred to as a Tesla coil. It's the kind of thing that they used for special effects back in the '40s and the '50s for all the old Frankenstein movies and the laboratory, the mad scientist, the lightning bolts zipping across the room, and that kind of thing.
+Well, it's hard to separate the myth from the reality with Tesla. Well, one of the interesting types of electrical devices that Nikola Tesla had come up with was one that just about everybody's familiar with, but very few people realized that he was the creator of it. Was a kind of an open air transformer that was referred to as a Tesla coil. It's the kind of thing that they used for special effects back in the '40s and the '50s for all the old Frankenstein movies and the laboratory, the mad scientist, the lightning bolts zipping across the room, and that kind of thing. And-
 
 [01:07:51] Art Bell:  
-Of course,
+Of course.
 
 [01:07:51] Mark McCandlish:  
-Basically, it's just a way of taking a certain amount of electricity, say, you know, the kind of electricity you get out of the wall, 120 volts AC, and through a transformer, stepping the voltage up to maybe a couple hundred thousand volts, but the amperage drops way down so that it really doesn't become any more dangerous than you know, sticking your finger in an outlet, lots and lots of voltage.
+Basically, it's just a way of taking a certain amount of electricity, say, you know, the kind of electricity you get out of the wall, 120 volts AC, and through a transformer, stepping the voltage up to maybe a couple hundred thousand volts, but the amperage drops way down so that it really doesn't become any more dangerous than you know, sticking your finger in an outlet.
+
+[01:08:16] Art Bell:  
+Lots and lots of voltage.
+
+[01:08:16] Mark McCandlish:  
+But, uh, it'll still fry you.
 
 [01:08:17] Art Bell:  
-Lots and lots of voltage, no current. It'll stand your hair on end. That kind of deal.
+Lots and lots of voltage, no current. It'll stand your hair on end. That kind of deal?
 
 [01:08:22] Mark McCandlish:  
-Now, one of the things, one of the eventual developments from that kind of research was a discovery by Tesla that the Earth itself is actually in what they call electrical resonance. That just like sound and the ability to say make a tuning fork at one end of the table begin to vibrate if you strike another tuning fork and put it firmly on the opposite end of the table. Right, forced vibration, I think, is the term they use for that. Electricity is kind of the same way. It's the whole idea behind.
+Mm-hmm.
+
+[01:08:22] Art Bell:  
+Yeah.
+
+[01:08:22] Mark McCandlish:  
+Now, one of the things, one of the eventual developments from that kind of research was a discovery by Tesla that the Earth itself is actually in what they call electrical resonance. That just like sound and the ability to say make a tuning fork at one end of the table begin to vibrate if you strike another tuning fork and put it firmly on the opposite end of the table.
+
+[01:08:49] Art Bell:  
+Right.
+
+[01:08:49] Mark McCandlish:  
+Forced vibration, I think, is the term they use for that. Electricity is kind of the same way. It's the whole idea behind, um-
 
 [01:08:56] Art Bell:  
 Are you referring to the Schumann resonance frequency, or what is said to be the frequency of the Earth itself?
 
 [01:09:01] Mark McCandlish:  
-Well, that's-I think that's-that would be one of the things that Tesla did some work with, and I believe that you are speaking about the same thing, if I'm not mistaken. But the Earth itself is in electrical resonance, just like being able to achieve the same kind of forced vibration in a tuning fork. You can do the same thing with electrical systems. It's kind of the same principle that wireless radio broadcasts are based on. You send out a broadcast of a particular frequency, like a particular frequency of sound in a tuning fork, and you have a receiver at the other end that is tuned to that same particular frequency and will resonate with it, and then that signal can be amplified, and you get sound, just like the people listening on the radio now.
+Well, that's- I think that's, uh- that would be one of the things that Tesla did some work with, and I believe that you are speaking about the same thing, if I'm not mistaken. But the Earth itself is in electrical resonance, just like being able to achieve the same kind of forced vibration in a tuning fork. You can do the same thing with electrical systems. It's kind of the same principle that wireless radio broadcasts are based on. You send out a broadcast of a particular frequency, like a particular frequency of sound in a tuning fork, and you have a receiver at the other end that is tuned to that same particular frequency and will resonate with it, and then that signal can be amplified, and you get sound, just like the people listening on the radio now.
 
 [01:09:46] Art Bell:  
 Okay.

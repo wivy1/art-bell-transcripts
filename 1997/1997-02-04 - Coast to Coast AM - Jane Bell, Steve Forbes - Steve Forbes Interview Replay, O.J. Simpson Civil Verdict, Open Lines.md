@@ -4530,7 +4530,7 @@ Okay.
 Great show. This is Chris out in Denver.
 
 [02:59:37] Art Bell:  
-Yes,
+Yes, Chris.
 
 [02:59:37] Caller 70 (Chris):  
 I don't know anything about the hum, so I'm not calling about that. But I kind of make some of my coworkers here at work listen to the show a couple times a week, and they think you're kind of strange.

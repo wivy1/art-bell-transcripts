@@ -1283,13 +1283,19 @@ Yes, it does. Does.
 In what way?
 
 [01:45:01] Caller 14 (Cougar):  
-Well, there was in the tiger's wood, the tiger's woods, and a railroad tracks. Me and about three or four other people were living on the streets four summers ago, and we had tents. We had two tents, and we lived in the woods there. And we had some weird events happen for the past two, three nights. The first of all, it's passed by as a humongous red, almost orange ball of light hit died, made of light. How once it hit the ground, and I'm talking light. How once it hit the ground, and everywhere, and it made no sound. And then about, and then we decided to go back to sleep. About, and then we decided to go back to work because I'm starting seeing something that bright. To go back to work because it's kind of making make us wake up.
+Well, there was in the tiger's wood, the tiger's woods, and a railroad tracks. Me and about three or four other people were living on the streets four summers ago, and we had tents. We had two tents, and we lived in the woods there.
+
+[01:45:15] Art Bell:  
+Yeah.
+
+[01:45:15] Caller 14 (Cougar):  
+And we had some weird events happen for the past two, three nights. The first of all, it's passed by as a humongous red, almost orange ball of light hit died, made of light. How once it hit the ground, and I'm talking light. How once it hit the ground, and everywhere, and it made no sound. And then about, and then we decided to go back to sleep. About, and then we decided to go back to work because I'm starting seeing something that bright. To go back to work because it's kind of making make us wake up.
 
 [01:45:45] Art Bell:  
-Sure,
+Sure.
 
 [01:45:45] Caller 14 (Cougar):  
-And kind of make us woke up because I heard some footsteps, to make us and leaves crunching and twigs snapping.
+And kind of make- make us woke up because I heard some footsteps, to make us- and leaves crunching and twigs snapping.
 
 [01:45:53] Art Bell:  
 Yes.

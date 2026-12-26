@@ -682,18 +682,16 @@ Wait, wait. Let me stop you there and ask Tom. If we were to see that minus the 
 Well, I really need to see the video to make it. Just just letting my imagination run rampant. I haven't yet heard a way to allow the possibility that since there have to be thrusters on and pointing in at least three different directions, the firing may not be visible as a flash from that particular viewport. So you wouldn't see the flash, and there could be thrusters. And if you you that might cause the particles to change, either move or start moving.
 
 [01:08:21] Art Bell:  
-Shouldn't there anyway, Richard, to either rule that in or
+Shouldn't there any way, Richard, to either rule that in or out?
 
 [01:08:26] Richard C. Hoagland:  
-Out?
-
 Well, see, this is what science is. It's a matter under models, trying to think of all possible explanations, and ultimately zeroing in on the only explanation that fits all the observations. Thomas at an enormous disadvantage here because I've seen this video and he hasn't. Right, I agree with that. Very valid first attempt. It would be valid except for other observations of the stuff that's going on in the video.
 
 [01:08:48] Art Bell:  
-Right,
+All right.
 
 [01:08:49] Richard C. Hoagland:  
-And you can go through this anyway. He is going to have an extraordinarily interesting time looking at this, and I would hope because of his background in celestial mechanics, he would also conduct the analysis and will put it out there, and then we're going to see what NASA says. And they're going to have to come back with some legitimate analysis to match this engineering group, which is currently working on it.
+And you can go through this. Anyway, he is going to have an extraordinarily interesting time looking at this, and I would hope because of his background in celestial mechanics, he would also conduct the analysis and will put it out there, and then we're going to see what NASA says. And they're going to have to come back with some legitimate analysis to match this engineering group, which is currently working on it.
 
 [01:09:10] Art Bell:  
 All right. Whether or not these objects are what you think they may be, or what the fact of the matter is, there is a big dispute, and we addressed it last night with several questions to Don Savage and Ray Villard, a video from the shuttle. Well, let me. I asked them about two aspects. One was the cameras inside, the S forty eight video, and then I specifically came back and asked them about the cameras outside. Gentlemen, I said, are either one of those cameras or the video from those cameras delayed in any way by seconds or minutes or whatever? And there at first was an absolute no. There's no delay. Then when I asked them about the other cameras, there was a hesitation, and they said no. As far as we know, no delay. Is that accurate?
@@ -2185,13 +2183,25 @@ All right. I hope that lady will send it. I just thought I would pass it on to y
 Please fax it or email it. Our email is enterprise at carol dot com. Our fax number is 201-271-1703, and I would love to know the details and to publish this.
 
 [02:42:51] Art Bell:  
-All right,
+All right. East-
 
 [02:42:51] Richard C. Hoagland:  
-East photographs. You gotta have photographs.
+Photographs.
+
+[02:42:52] Art Bell:  
+E-
+
+[02:42:52] Richard C. Hoagland:  
+You gotta have photographs.
 
 [02:42:53] Art Bell:  
-East of the Rockies, you're on the air with Richard C. Hoagland. Hi. Hello. Hello. Yes, sir. You're on the air. Where are you?
+East of the Rockies, you're on the air with Richard C. Hoagland. Hi. Hello?
+
+[02:42:57] Caller 4 (Leonard):  
+Hello?
+
+[02:42:58] Art Bell:  
+Yes, sir. You're on the air. Where are you?
 
 [02:42:59] Caller 4 (Leonard):  
 This is Leonard from Mitchell, South Dakota.
