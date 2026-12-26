@@ -303,7 +303,7 @@ Yeah, Art. This is Dan in Virginia. How are you?
 [00:33:59] Art Bell:  
 Hello, Dan. I'm
 
-[00:34:00] Ross Mitchell (recording):  
+[00:34:00] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
 
 [00:34:06] Caller 4 (Dan):  
@@ -597,19 +597,19 @@ Here we go.
 [00:47:23] Art Bell:  
 Go ahead.
 
-[00:47:23] Unknown Speaker 1 (recording):  
-I was told the crew was out planting trees. About noon, they looked up and saw what they thought it was a parachute coming down. Except as they got closer to the ground, it stopped and started doing some maneuvering, which got the attention of more of the crew members. And they were standing there within 500 yards of eyes. They noticed it was a machine rather than a parachute. After a little bit, it went over. There was a herd of elk in the circuit next to them, and it went over, hovered above the elk, and actually picked one of them up and took it. I'm assuming into the machine. They said it then acted like the weight of that thing was almost too much for them, and it started wobbling. Trying to gain altitude, it was moving over towards the edge of the clear cut, and they thought it was going to crash into the trees, but it stopped, moved back over into the middle of the clear cut, hovered for a minute, and went out of sight vertical.
+[00:47:23] Unknown Speaker 2 (recording):  
+I was told the crew was out planting trees. About noon, they looked up and saw what they thought it was a parachute coming down. Except as they got closer to the ground, it stopped and started doing some maneuvering, which got the attention of more of the crew members. And they were standing there within 500 yards of- They noticed it was a machine rather than a parachute. After a little bit, it went over. There was a herd of elk in the circuit next to them, and it went over, hovered above the elk, and actually picked one of them up and took it. I'm assuming into the machine. They said it then acted like the weight of that thing was almost too much for them, and it started wobbling. Trying to gain altitude, it was moving over towards the edge of the clear cut, and they thought it was going to crash into the trees, but it stopped, moved back over into the middle of the clear cut, hovered for a minute, and went out of sight vertical.
 
 [00:48:30] Peter Davenport (recording):  
 And it took the elk with it, did it?
 
-[00:48:32] Unknown Speaker 1 (recording):  
+[00:48:32] Unknown Speaker 2 (recording):  
 Yeah.
 
 [00:48:32] Peter Davenport (recording):  
 Mm-hmm. And when did this occur, please? Do you happen to know?
 
-[00:48:36] Unknown Speaker 1 (recording):  
+[00:48:36] Unknown Speaker 2 (recording):  
 The exact date, I don't. It was, I believe, Thursday.
 
 [00:48:39] Art Bell:  
@@ -942,49 +942,49 @@ I presume it's out to the west because if you go east from Chicago, of course, i
 [01:11:16] Art Bell:  
 All right.
 
-[01:11:17] Unknown Speaker 2 (recording):  
+[01:11:17] Unknown Speaker 3 (recording):  
 And it wasn't moving. It was just sitting there in the sky. And I was driving towards it. And I went to make a turn, and it was coming closer. And then it was right above me, and it was triangular shaped, and it had lights on, like on the end of the like the wings of it.
 
 [01:11:33] Peter Davenport (recording):  
 Mm-hmm.
 
-[01:11:34] Unknown Speaker 2 (recording):  
+[01:11:34] Unknown Speaker 3 (recording):  
 And it was going really slow.
 
 [01:11:36] Peter Davenport (recording):  
 Okay.
 
-[01:11:37] Unknown Speaker 2 (recording):  
+[01:11:37] Unknown Speaker 3 (recording):  
 It was really low too.
 
 [01:11:38] Peter Davenport (recording):  
 How long did you witness it? Do you estimate? And what time did you see it, please?
 
-[01:11:41] Unknown Speaker 2 (recording):  
+[01:11:41] Unknown Speaker 3 (recording):  
 It was around 10:30 p.m.
 
 [01:11:45] Peter Davenport (recording):  
 Okay. And what direction was it going? Could you estimate that?
 
-[01:11:49] Unknown Speaker 2 (recording):  
+[01:11:49] Unknown Speaker 3 (recording):  
 It was going east.
 
 [01:11:50] Peter Davenport (recording):  
 It was going east, huh?
 
-[01:11:52] Unknown Speaker 2 (recording):  
+[01:11:52] Unknown Speaker 3 (recording):  
 Yeah.
 
 [01:11:52] Peter Davenport (recording):  
 Okay.
 
-[01:11:53] Unknown Speaker 2 (recording):  
+[01:11:53] Unknown Speaker 3 (recording):  
 And then later when we saw it, it was going south. It like turned, I guess.
 
 [01:11:58] Peter Davenport (recording):  
 Okay.
 
-[01:11:59] Unknown Speaker 2 (recording):  
+[01:11:59] Unknown Speaker 3 (recording):  
 So I came in the house, and I said, "Mom, you gotta come out here. There's something in the sky."
 
 [01:12:04] Peter Davenport (recording):  
@@ -1011,23 +1011,32 @@ Okay, I'm glad to know. Interestingly, this young gal described that when they l
 [01:13:14] Art Bell:  
 Sure.
 
-[01:13:16] Unknown Speaker 3 (recording):  
+[01:13:16] Unknown Speaker 4 (recording):  
 I saw it was triangular shaped, but it was not flying very high. But I think higher by the time I saw it than one said. And seemed to be flying as though it was going.
 
 [01:13:31] Peter Davenport (recording):  
 Okay.
 
-[01:13:31] Unknown Speaker 3 (recording):  
+[01:13:31] Unknown Speaker 4 (recording):  
 Where the point was, okay, probably around 10:35. There were lights all around it. There was one light in the center, underneath. And I can't remember if it was red or blue. It was red. I can't remember if it was blue. There were blue lights on the sides. There was some white lights. It just had a ton of lights around it.
 
-[01:13:59] Peter Davenport (recording):  
-Have you
+[01:13:58] Peter Davenport (recording):  
+Mm-hmm. Have you ever-
 
-[01:13:59] Unknown Speaker 3 (recording):  
-Ever flying airplane sound at all? And even when there's planes going really high overhead, because we are a rural suburb and it's dark, you will hear it at night. There was no sound. We were out there looking at critters.
+[01:13:59] Unknown Speaker 4 (recording):  
+Flying airplane sound at all. And even when there's planes going really high overhead, because we are a rural suburb and it's dark, you will hear it at night.
 
-[01:14:14] Peter Davenport:  
-Yeah. It was so silent as this object passed over them. They could hear the critters. She says
+[01:14:11] Peter Davenport (recording):  
+Mm-hmm.
+
+[01:14:12] Unknown Speaker 4 (recording):  
+There was no sound. We were out there listening to critters.
+
+[01:14:14] Peter Davenport (recording):  
+Yeah.
+
+[01:14:16] Peter Davenport:  
+It was so silent as this object passed over them. They could hear the critters. She says
 
 [01:14:20] Art Bell:  
 That sounds just like my sighting, just like my sighting, and exactly like it. God, what is going on, Peter?
@@ -1059,13 +1068,13 @@ Sure.
 [01:16:16] Peter Davenport:  
 This is from a young gal who was out driving with a young friend of hers, a male friend. They saw the object coming from the west or the northwest, which is exactly where it would have been coming from after Chicago, and this is just a few minutes after the Chicago sighting. Here we go. This is Sandusky, Ohio.
 
-[01:16:37] Unknown Speaker 4 (recording):  
+[01:16:37] Unknown Speaker 5 (recording):  
 First, we seen a really bright light, and we followed it. We went up. We got up to 85 miles per hour. Got up right underneath it, and it was up in the sky. And we thought it was a big bright star. And we're like, no, that is not a star. That's huge. So we got up right underneath it, and it was like a pyramid with three circular lights. And we got underneath it, and it was there for about a good few minutes. And it shot up into the sky, like you see a shooting star fall down. It was like a shooting star going up into the sky. I mean, it was crazy.
 
 [01:17:07] Peter Davenport (recording):  
 And what time did you see it? And where were you located in Ohio at the time, please?
 
-[01:17:11] Unknown Speaker 4 (recording):  
+[01:17:11] Unknown Speaker 5 (recording):  
 I was at 101 and 268, like coming into Clyde, it was probably what five minutes. We even shut off the car and like, you know, he got out and I like just watched it. It was like freaky. It was like just it, you know. We knew it wasn't a plane and it was like flying in the sky. And we got underneath it. It wasn't a plane.
 
 [01:17:31] Peter Davenport:  
@@ -1200,29 +1209,32 @@ No, that's right.
 [01:26:02] Peter Davenport:  
 It gets interesting towards the end. Here we go. It's actually in La Mirada, which I think is about 15 miles east of Los Angeles. All right. This is Sunday, the 7th of March, just four days ago. Here we go.
 
-[01:26:15] Unknown Speaker 5 (recording):  
+[01:26:15] Unknown Speaker 6 (recording):  
 On the seventh of March at 5:20 in the morning, in suburban Los Angeles, my husband was leaving. He's a police motor officer to go to work. Under heavy cloud cover, he was standing in the driveway. He called me up to see if we were wondering if it was going to rain. Under the clouds was a large, yellow, round-shaped something. At first we thought it might be a planet. Realized it was under the cloud cover. We then got the binoculars, came out. As I came out, he said, "Look, a smaller portion pulled away or broke off, and at a measured pace took off in a southeasterly direction and disappeared into the clouds." After that disappeared, the larger and by this time I was looking through the binoculars. It was not a solid yellow or light as it would be with a star or a planet. Light and dark, light and dark, light and dark, and it then took off at also a measured pace and went in a northeasterly direction. We thought it might be something going to Edwards Air Force Base. There has been nothing in any of the papers or on TV. Frequently things like that are called into TV stations and they mention it on air.
 
 [01:27:33] Peter Davenport (recording):  
 Yeah. Yeah.
 
-[01:27:33] Unknown Speaker 5 (recording):  
+[01:27:33] Unknown Speaker 6 (recording):  
 But with me, this has really sort of bugged me. What is this? And we have always thought, well, we don't disbelieve. We don't believe. We just have opened and when we saw this, when we talked about it, why we thought this is something unusual, and it has to be a. It's not a natural. If it were, it would not show through the cloud cover. It was under the cloud cover.
 
 [01:27:53] Peter Davenport (recording):  
 Yep, I presume.
 
-[01:27:54] Unknown Speaker 5 (recording):  
+[01:27:54] Unknown Speaker 6 (recording):  
 It couldn't be showing through the cloud. There were no stars, no anything else showing, and it disappeared into the clouds. That was the other thing. When it did go into this northeasterly direction, it went away and then just slid into the clouds.
 
 [01:28:08] Peter Davenport (recording):  
 How long do you estimate you watched it, please?
 
-[01:28:09] Unknown Speaker 5 (recording):  
+[01:28:09] Unknown Speaker 6 (recording):  
 No, it was three or four minutes because I had time to run in the house, get binoculars, come out, and it was still stationary. And as I was adjusting them, my husband said, "Look," and that's when the smaller object just sort of and it and I don't know how to explain it other than it seemed to come back, to curve, turn. Whereas if something were naturally falling as a falling star, it would have just gone very quickly. This was at a measured pace.
 
-[01:28:34] Peter Davenport:  
-So, a measured pace. Two objects, a large one, and according to this source, again, I wish to emphasize, Art, that it's a single source.
+[01:28:34] Peter Davenport (recording):  
+Uh-huh. So-
+
+[01:28:36] Peter Davenport:  
+A measured pace. Two objects, a large one, and according to this source, again, I wish to emphasize, Art, that it's a single source.
 
 [01:28:46] Art Bell:  
 But a credible source, former police officer.
@@ -1482,47 +1494,53 @@ Right, not Podunk, Nevada or Wyoming or whatever, but a major U.S. population ce
 [01:47:08] Peter Davenport:  
 Yep. Let me play a little cut here, Art. It's just a short piece, about 30, 40 seconds maybe, but it comes from Prescott Valley, I believe is the one I'm going to play here. It has a family looking at this object that is going to the west of them and heading south. I think the gentleman actually cites the fact that they think it turned, but this is what was seen over Prescott Valley as it was coursing south to Phoenix. Within probably a minute of this broadcast or of this telephone conversation, the object was approaching Phoenix, 30 or 40 miles to the south. But let me just play this, and this will give our listeners who are not familiar with the Phoenix lights an idea of what happened two years ago tonight. Here we go.
 
-[01:47:55] Unknown Speaker 6 (recording):  
+[01:47:55] Unknown Speaker 7 (recording):  
 Well, I was outside with my wife and my two boys, and we were looking to the almost west at about eight twenty, and there was a it's like a diamond formation, and five red lights, pretty good spread. The very front craft had a white light, like a landing light. So I went and got my binoculars to look at them, and they had solid lights, and they were moving very slow. And so I thought maybe at first it was helicopters, but then because I've seen them do the dusting at night in L.A. and things like that, yeah, they're moving as slow as that. Then they came overhead. They still had their solid red lights on. Each one, each there were five of them. Each one had a solid red light, except for the nose one, and didn't make a sound. And they came by very slow, and they stayed in perfect formation.
 
 [01:48:44] Peter Davenport (recording):  
 Yeah,
 
-[01:48:45] Unknown Speaker 6 (recording):  
+[01:48:45] Unknown Speaker 7 (recording):  
 And they passed us and they banked to the southeast, almost sideways, and stayed in perfect formation.
 
 [01:48:52] Peter Davenport (recording):  
 Uh huh.
 
-[01:48:53] Unknown Speaker 6 (recording):  
+[01:48:53] Unknown Speaker 7 (recording):  
 It was amazing.
 
 [01:48:54] Peter Davenport (recording):  
 I think it may have been one object you were looking at.
 
-[01:48:56] Unknown Speaker 6 (recording):  
+[01:48:56] Unknown Speaker 7 (recording):  
 Well, I could see stars.
 
 [01:48:58] Peter Davenport (recording):  
 Uh huh.
 
-[01:48:59] Unknown Speaker 6 (recording):  
+[01:48:59] Unknown Speaker 7 (recording):  
 You know, I had my binoculars out-not very powerful binoculars.
 
 [01:49:01] Peter Davenport (recording):  
 Yeah.
 
-[01:49:02] Unknown Speaker 6 (recording):  
+[01:49:02] Unknown Speaker 7 (recording):  
 I couldn't make out any shapes.
 
 [01:49:04] Peter Davenport (recording):  
 Uh huh.
 
-[01:49:05] Unknown Speaker 6 (recording):  
+[01:49:05] Unknown Speaker 7 (recording):  
 But I saw a star pass through at the formation.
 
-[01:49:08] Peter Davenport:  
-Yeah. You know that is approximately I think Prescott Valley is at least 40 miles north of Phoenix, and there are still people to this day, even UFO investigators, who claim that this incident, 40 miles north of Phoenix, was caused by flares that were released at least 62 miles to the southwest of Phoenix.
+[01:49:08] Peter Davenport (recording):  
+Yeah.
+
+[01:49:09] Art Bell:  
+Mm-hmm. Mm-hmm.
+
+[01:49:10] Peter Davenport:  
+You know that is approximately I think Prescott Valley is at least 40 miles north of Phoenix, and there are still people to this day, even UFO investigators, who claim that this incident, 40 miles north of Phoenix, was caused by flares that were released at least 62 miles to the southwest of Phoenix.
 
 [01:49:32] Art Bell:  
 I know.
@@ -1603,28 +1621,40 @@ The radiation is affecting the neocortex a bit, and in the case of news anchors,
 This is really going to help you get future things on the air, Peter. Just keep going.
 
 [01:52:57] Peter Davenport:  
-I'm sure of that. It's finally beginning to break. There's been some very good coverage recently, but it's very sparse given the importance of this phenomenon. Let me play a little cut from Phoenix. This is a woman in Phoenix who's describing? Bear in mind the gentleman who just, whose voice we just heard, described the thing going to the southeast. This woman describes it, I think, coming from the northwest. If I recall, I'm going on memory now, but the two reports link the Prescott and Phoenix, and it gives us an almost an unbroken track of this object. Let's see what we have here. I'm not exactly sure myself, Art, but I think it's about a 30-second cut. Let's see what we have here.
+I'm sure of that. It's finally beginning to break. There's been some very good coverage recently, but it's very sparse given the importance of this phenomenon. Let me play a little cut from Phoenix. This is a woman in Phoenix who's describing? Bear in mind the gentleman who just, whose voice we just heard, described the thing going to the southeast. This woman describes it, I think, coming from the northwest. If I recall, I'm going on memory now, but the two reports link the Prescott and Phoenix, and it gives us an almost an unbroken track of this object. Let's see what we have here. I'm not exactly sure myself, Art, but I think it's about a 30-second cut.
 
-[01:53:46] Unknown Speaker 7 (recording):  
+[01:53:44] Art Bell:  
+Let her rip.
+
+[01:53:44] Peter Davenport:  
+Let's see what we have here.
+
+[01:53:45] Art Bell:  
+Sure.
+
+[01:53:46] Unknown Speaker 8 (recording):  
 About 10 minutes ago, I saw in the northeastern sky over Phoenix a formation of lights that gave the brilliance and size of stars.
 
 [01:53:56] Peter Davenport (recording):  
 Uh huh.
 
-[01:53:57] Unknown Speaker 7 (recording):  
+[01:53:57] Unknown Speaker 8 (recording):  
 However, it was in a formation of a triangle. There were five lights.
 
 [01:54:01] Peter Davenport (recording):  
 Uh huh.
 
-[01:54:02] Unknown Speaker 7 (recording):  
+[01:54:02] Unknown Speaker 8 (recording):  
 At the top point of the triangle, there were three lights. One at the tip, and then one on either side.
 
 [01:54:08] Peter Davenport (recording):  
 Huh.
 
-[01:54:08] Unknown Speaker 7 (recording):  
-There were two other lights on the bottom points of what would be a triangle shape. I can't.
+[01:54:08] Unknown Speaker 8 (recording):  
+There were two other lights on the bottom points of what would be a triangle shape.
+
+[01:54:14] Peter Davenport (recording):  
+I can't-
 
 [01:54:17] Peter Davenport:  
 And it was to the northeast of her. She was on the northeast corner of Phoenix, looking northeast, and the flares were probably 70 or 80 miles behind her to the southwest. And newspapers, people in the press, people in the Air Force are still arguing, still arguing passionately, Art, that the whole thing was caused by a bunch of flares dumped out by some Air Force A-10s
@@ -1958,8 +1988,11 @@ Well, of course, you know.
 [02:18:16] Art Bell:  
 Well, so there's got to be a way that this can be worked out. Listen, I've got to run. We're at the bottom of the hour. I appreciate your call. I mean, everybody's always saying that you can't take it with you, can't take it with you, can't take it with you. Well, I'm fed up with that, and I want to take some of it at least with me. Got to be a way to do that. Maybe one CD and my car. I really want my car. Oh yeah, my wife too. Did he have a car? You know, if I'd have had this car when I was 17, I could have set records. Bring back memories. Does for me.
 
-[02:19:44] Ross Mitchell (recording):  
-Good morning from the Kingdom of Nye. This is Coast to Coast AM with Art Bell from east of the Rockies. Call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[02:19:47] Art Bell:  
+Good morning.
+
+[02:19:48] Ross Mitchell (recording):  
+From the Kingdom of Nye. This is Coast to Coast AM with Art Bell from east of the Rockies. Call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:20:27] Art Bell:  
 Once again, here I am. Top of the morning, everybody. That was then, where all we had to worry about was our car and maybe the gal. And today we have a lot more. Mike writes, rather, he's in Amargosa Valley here in Nevada, and that's just very close by. And he writes something that's pretty sobering, dear Art. Two weeks ago, PBS Las Vegas Channel Ten aired an episode of The American Experience about the influenza epidemic of 1918. Four hundred to six hundred thousand dead. In October of 1918, 195,000 people died in America from influenza. On the show, they said the reason we don't see this in the history books is because it was so horrible that we virtually have more or less erased it from our national memory. This flu struck men in their prime, 25 to 35 years of age, more than any other group. A few facts you might not know about it. Of course, this flu struck everybody at every age. In the beginning, the government denied the problem. There was such a shortage of caskets that caskets became very valuable. Caskets had to be guarded, in order to prevent theft. More people died of this epidemic than all of the wars in America combined. I never heard of any of this until the program aired. We really have erased this from our history. Can you imagine, 195,000 people dying in one month? People wore masks that were clothed for a virus. They said that was like trying to stop dust with chicken wire. The masks did nothing. They showed, in fact, photographs of baseball teams playing baseball with the masks on. All of that happened. West of the Rockies, you're on the air. Hello.
@@ -2620,7 +2653,7 @@ I'm on the air.
 [02:51:23] Art Bell:  
 Well, it would.
 
-[02:51:24] Ross Mitchell (recording):  
+[02:51:24] Unknown Speaker 1 (recording):  
 First time callers, area 702-727-1222.
 
 [02:51:30] Caller 21 (Mark):  
