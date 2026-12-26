@@ -2156,7 +2156,7 @@ Have you looked at prophets and their accuracy, and who's really accurate, who's
 No, I don't really tend to study that. The prophecy I've tended to really study a lot is because of my millennial interest is just trying to understand the complicated details of Christian prophecy and New Age prophecy.
 
 [01:47:54] Art Bell:  
-I'm probably going to be interviewing Gordon Michael Scallion again soon. I sent him a message and said, "About time for another show, Gordon." Have you interviewed Gordon?
+I'm probably going to be interviewing Gordon-Michael Scallion again soon. I sent him a message and said, "About time for another show, Gordon." Have you interviewed Gordon?
 
 [01:48:04] Alex Heard:  
 Yes, I have.

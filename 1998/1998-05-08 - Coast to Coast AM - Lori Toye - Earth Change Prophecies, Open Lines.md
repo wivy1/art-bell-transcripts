@@ -941,7 +941,7 @@ Anger. Oh, yes.
 They're angry because they're afraid. They don't want to believe this. This is not something that they want to believe.
 
 [01:26:09] Art Bell:  
-Okay, let me lay this out for you and for everybody else at the same time. Let me see if you agree with this. If there was one person, if there was Lori Toye with her map saying, "Here, here's the vision I had. Here's what I see coming. I'm a prophet." Well, any pragmatic person could say, "You know, fine. I just mentally blow this off." But I think that even the harshest skeptics, when they look at Lori Toye, when they look at Gordon Michael Scallion, when they look at, I'm going to say a handful of others, but enough who are saying just about exactly the same thing, that that even the harshest skeptic cannot easily dismiss it.
+Okay, let me lay this out for you and for everybody else at the same time. Let me see if you agree with this. If there was one person, if there was Lori Toye with her map saying, "Here, here's the vision I had. Here's what I see coming. I'm a prophet." Well, any pragmatic person could say, "You know, fine. I just mentally blow this off." But I think that even the harshest skeptics, when they look at Lori Toye, when they look at Gordon-Michael Scallion, when they look at, I'm going to say a handful of others, but enough who are saying just about exactly the same thing, that that even the harshest skeptic cannot easily dismiss it.
 
 [01:26:56] Caller 4:  
 But they do.
