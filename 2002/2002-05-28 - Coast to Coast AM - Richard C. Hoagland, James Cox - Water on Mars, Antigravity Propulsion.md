@@ -1565,13 +1565,19 @@ I think it was 1,200.
 Yeah. Looks like a three eighths drill because usually they're either 1,200 or 2,400 for the quarter inch.
 
 [01:20:00] Art Bell:  
-Okay. So you think it's probably 12.
+Okay. So you think it's probably 12-
 
 [01:20:03] James Cox:  
 Yeah, 1,200 RPM.
 
-[01:20:05] Art Bell:  
-And so you need some torque. And with that, the story was this machine that we've got in the photograph lifted up off the table.
+[01:20:04] Art Bell:  
+hundred? And-
+
+[01:20:06] James Cox:  
+He needs some torque.
+
+[01:20:08] Art Bell:  
+And with that, the story was this machine that we've got in the photograph lifted up off the table.
 
 [01:20:14] James Cox:  
 Yes.
