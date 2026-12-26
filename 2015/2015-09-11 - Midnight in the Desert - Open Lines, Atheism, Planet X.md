@@ -279,16 +279,22 @@ I have.
 All right.
 
 [00:17:01] Caller 7 (Michelle):  
-And first of all, I would like to say that I'm not buying it just because that day is my birthday. So there's my there's my little
+And first of all, I would like to say that I'm not buying it just because that day is my birthday. So there's my- there's my little woohoo-
 
 [00:17:10] Art Bell:  
 That's a little weak, Michelle.
 
 [00:17:13] Caller 7 (Michelle):  
-Yeah, that's my woohoo logic. Recently, though, you had someone on. I think it was you or Richard had someone on that was talking about asteroids and how we measure them and you know the chances of them hitting. And they said that the possibility of us knowing where one's going to hit, even if we knew it was coming, would be virtually impossible until it got you know within say within the moon. Which at that point, it's you know it's either going to
+Yeah, that's my woohoo logic. Recently, though, you had someone on. I think it was you or Richard had someone on that was talking about asteroids and how we measure them and you know the chances of them hitting. And they said that the possibility of us knowing where one's going to hit, even if we knew it was coming, would be virtually impossible until it got, you know, within, say, within the moon. Which, at that point, it's, you know, it's either going to-
 
 [00:17:43] Art Bell:  
-It's already too late. 250,000 miles out.
+About two hundred-
+
+[00:17:43] Caller 7 (Michelle):  
+It's already too late. So-
+
+[00:17:44] Art Bell:  
+250,000 miles out.
 
 [00:17:46] Caller 7 (Michelle):  
 Yeah. So like, how could they even pinpoint Puerto Rico unless they're using some sort of, you know, prophecy or some logic like that?
@@ -351,22 +357,31 @@ How are they going to get off the planet?
 Well, I mean, if if if we're going on these conspiracies and all this kind of stuff that they know that this asteroid is coming and they're doing all this preparing and all this stuff, don't you think that they would? If all this is true, don't you think that they have some sort of method to get off the planet?
 
 [00:22:01] Caller 5 (Ronald):  
-Oh, I certainly agree that they're 50 years beyond any of the technology that we know of. I worked in the Department of Defense in the intelligence community for 13 years and held top secret clearance, and I understand what's really going on behind the scenes. That's why.
+Oh, I certainly agree that they're 50 years beyond any of the technology that we know of. I worked in the Department of Defense in the intelligence community for 13 years and held top secret clearance, and I understand what's really going on behind the scenes. That's why-
 
 [00:22:12] Caller 7 (Michelle):  
-So wouldn't it make sense that they would?
+So wouldn't it make sense-
+
+[00:22:12] Caller 5 (Ronald):  
+I don't trust our government that they would tell us what's gonna happen.
 
 [00:22:14] Caller 7 (Michelle):  
 Wouldn't it make sense instead of spending these vast amount of resources years in advance to do this big military exercise when you know that this earth this asteroid or whatever is coming wouldn't make sense to channel all your funds to just getting off or getting you know even if it's just like a small group you know one of those what was that you're looking at documentary in the '70s when the BBC the the fake one
 
 [00:22:40] Art Bell:  
-Okay one at a time Ronald what was that
+Okay, one at a time. Ronald,
+
+[00:22:42] Caller 7 (Michelle):  
+Sorry.
+
+[00:22:42] Art Bell:  
+what was that?
 
 [00:22:44] Caller 5 (Ronald):  
-She's I told her that she's looking at funding and financing from a civilian perspective the military government they write the checks money isn't really an issue to them don't you know that the IRS just lost $11 trillion that they refuse to take any responsibility for
+She's- I told her that she's looking at funding and financing from a civilian perspective. The military government, they write the checks. Money isn't really an issue to them. Don't you know that the IRS just lost $11 trillion that they refuse to take any responsibility for? It's not about money.
 
 [00:22:59] Caller 7 (Michelle):  
-Well sure but money but I guess what I'm saying is that I don't see how Jade Helm could be connected to this, because it seems to me like if this is as big as everyone's saying, you know, you can kiss your butt goodbye. Who cares? There's no need for Jade Helm if if this is what you're if what you're saying is going to happen.
+Well, sure, but- but I guess what I'm saying is, is that I don't see how Jade Helm could be connected to this, because it seems to me like if this is as big as everyone's saying, you know, you can kiss your butt goodbye. Who cares? There's no need for Jade Helm if if this is what you're if what you're saying is going to happen.
 
 [00:23:19] Caller 5 (Ronald):  
 Well, let's say Jade Helm is supposed to end on September 15th, and President. And by the way, the Pope is coming to the United States to meet with the United Nations on the 23rd of September. But let's just say the government does tell us, hey, we've spotted an incoming body that's an extinction level event type of an asteroid, and all hell breaks loose. Now they have to, and a lot of people know that there are these deep underground military bunkers and safe places to go underground.
@@ -375,19 +390,19 @@ Well, let's say Jade Helm is supposed to end on September 15th, and President. A
 Do you, but do you really think they would tell us if they knew it was going to happen? If they knew it was going to hit, and it was game over, and there was nothing they could do about it, do you really think they would even bother telling us?
 
 [00:23:59] Caller 5 (Ronald):  
-I think they would be forced to when basically novice astronomers and civilians start coming out saying, "Hey, we're spotting this in the atmosphere." And
+I think they would be forced to when basically novice astronomers and civilians start coming out saying, "Hey, we're spotting this in the atmosphere, and it's heading right towards Earth."
 
 [00:24:09] Caller 7 (Michelle):  
 Well, then where are they? We're 15 days away or less. Where are they then? Where are the amateur astronomers and all that stuff saying it?
 
 [00:24:17] Caller 5 (Ronald):  
-There are
+There are people-
 
 [00:24:18] Caller 7 (Michelle):  
-Others than on YouTube. Exactly.
+Other than on YouTube.
 
 [00:24:19] Caller 5 (Ronald):  
-Where else are we supposed to find them? The news media isn't going to report them because they don't want to assure anything, and the news is controlled by the government corporations. There's 600 billionaires that control all the news. They're not going to let these amateur astronomers come on and start running those kinds of stories, even if we know, and I know, and whoever else knows is is out there in the streets, even picketing and holding up.
+You can get- exactly. Where else are we supposed to find them? The news media isn't going to report them because they don't want to assure anything, and the news is controlled by the government corporations. There's 600 billionaires that control all the news. They're not going to let these amateur astronomers come on and start running those kinds of stories, even if we know, and I know, and whoever else knows is is out there in the streets, even picketing and holding up.
 
 [00:24:42] Art Bell:  
 Okay, look, you two are great. Can you both hold on through the break here?

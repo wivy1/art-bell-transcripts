@@ -221,13 +221,19 @@ Well, you know, I hope you're right. I guess my point is that that even if they 
 Well, not at the level you're talking about, certainly. And I understand why that hasn't been engaged, and we're about a million miles from that. But everybody wants to understand. I think what is happening, why are they doing this, and what is the goal? Do you have any thoughts, guesses?
 
 [00:29:53] David M. Jacobs:  
-Well, I do. And now, once again, this is sort of jumping to a tremendous conclusion without proper preparation because
+Well, I do. I do. And now, once again, this is sort of jumping to a tremendous conclusion without proper preparation because-
 
 [00:30:03] Art Bell:  
 That's all right. We do that here all the time.
 
 [00:30:07] David M. Jacobs:  
-Well, everything sort of leads to this in my own research, and that is that the key is is these little hybrid babies because people describe them as fetuses being taken from them, and every once in a while we show them these little fetuses, and we see them as babies and other fetuses actually in tanks, and this is very common where they're sort of suspended in a nutrient liquid, from what I can gather, and we see them by the hundreds and hundreds and hundreds in this way, and even more at times
+Well, everything sort of leads to this in my own research, and that is that the key is is these little hybrid babies because people describe them as fetuses being taken from them, and every once in a while we show them these little fetuses,
+
+[00:30:24] Art Bell:  
+Right.
+
+[00:30:24] David M. Jacobs:  
+and we see them as babies and other fetuses actually in tanks, and this is very common where they're sort of suspended in a nutrient liquid, from what I can gather, and we see them by the hundreds and hundreds and hundreds in this way, and even more at times.
 
 [00:30:43] Art Bell:  
 Breeding farms.
@@ -245,13 +251,13 @@ No, this is all on board the object. Everything here is on board the object so f
 Well, is okay. Why not believe then that they are here as well? Why, perhaps, we would not see a drastic difference in a hybrid.
 
 [00:32:07] David M. Jacobs:  
-Anything is possible, and my guess is that you probably would not be able to tell because what I found is that hybridization is not simply taking egg and sperm and putting them together and altering the zygote in some way that that there is stages of hybridization and they become increasingly more human while retaining key sort of alien qualities and I know that this sounds totally insane as I said it would but
+Anything is possible, and my guess is that you probably would not be able to tell, because what I found is that hybridization is not simply taking egg and sperm and putting them together and altering the zygote in some way. That- that there is stages of hybridization, and they become increasingly more human while retaining key sort of alien qualities. And I know that this sounds totally insane, as I said it would, but-
 
 [00:32:38] Art Bell:  
-No no it doesn't no it doesn't doctor I mean if it's going on then everything else you've said would follow
+No, no, it doesn't. No, it doesn't, doctor. I mean, if it's going on, then everything else you've said would follow.
 
 [00:32:45] David M. Jacobs:  
-Right there's a certain logic that's built in here that in all sort of inexorably points to it doesn't point to many other directions from what I can see but the point is is that the hybrids when they're young they're extremely interested in Earth. They're extremely interested in the flora and the fauna. They're interested in four-legged animals, and they're interested in family structure, and they're interested in all sorts of things like that. As if their interest is leading to. I mean, they're interested in so much in Earth that you begin to suspect that there's a reason why they're interested in Earth. And then I got lots of reports of aliens, of the hybrids and aliens, just saying that in the future we'll all be together, and you'll be very happy, and we're going to be happy, and it's going to be very very. We're just going to love each other to death, and in the future, you know, when we're here with you. In other words, there's never any discussion of finishing the program and going away and saying thanks for your cooperation and we'll see you later and goodbye and good luck. It's always when discussions of the future take place. It's always here on Earth with you. And to me, that's slightly unsettling, to tell you the truth. I don't know what to make of all that. I and but I've come to think that this is why they're doing these hybrids, who in the later stage hybrids look really very human, quite human. So the question then is, well, are they walking around and working at the 7-Eleven and all that?
+Right. There's a certain logic that's built in here that in all sort of inexorably points to it. Doesn't point to many other directions, from what I can see. But the point is, is that the hybrids, when they're young, they're extremely interested in Earth. They're extremely interested in the flora and the fauna. They're interested in four-legged animals, and they're interested in family structure, and they're interested in all sorts of things like that. As if their interest is leading to. I mean, they're interested in so much in Earth that you begin to suspect that there's a reason why they're interested in Earth. And then I got lots of reports of aliens, of the hybrids and aliens, just saying that in the future we'll all be together, and you'll be very happy, and we're going to be happy, and it's going to be very very. We're just going to love each other to death, and in the future, you know, when we're here with you. In other words, there's never any discussion of finishing the program and going away and saying thanks for your cooperation and we'll see you later and goodbye and good luck. It's always when discussions of the future take place. It's always here on Earth with you. And to me, that's slightly unsettling, to tell you the truth. I don't know what to make of all that. I and but I've come to think that this is why they're doing these hybrids, who in the later stage hybrids look really very human, quite human. So the question then is, well, are they walking around and working at the 7-Eleven and all that?
 
 [00:34:23] Art Bell:  
 Yeah.
@@ -287,13 +293,19 @@ Well, they say, as one one other, she told me, she said that they told her that 
 Would know their place. That's like the Third Reich.
 
 [00:36:38] David M. Jacobs:  
-That's exactly right. When I look at alien society, I see a far more regimented society than ours is a society that has a lot less individuality that is much more involved with a group ethic and a society that does not value privacy or anything like that and I don't like that kind of society to me that is an alien society and the problem here is that these beings have certain powers certain sort of physical and mental abilities that we do not have and they all seem to have it and so do the hybrids and
+That's exactly right. When I look at alien society, I see a far more regimented society than ours is, a society that has a lot less individuality, that is much more involved with a group ethic, and a society that does not value privacy or anything like that. And I don't like that kind of society. To me, that is an alien society.
+
+[00:37:03] Art Bell:  
+Mm-hmm.
+
+[00:37:03] David M. Jacobs:  
+And the problem here is that these beings have certain powers, certain sort of physical and mental abilities that we do not have. And they all seem to have it, and so do the hybrids. And-
 
 [00:37:18] Art Bell:  
-Ask a dumb question
+May I ask a dumb question?
 
 [00:37:20] David M. Jacobs:  
-There are no such thing as dumb questions there are only dumb answers
+There are no such thing as dumb questions. There are only dumb answers.
 
 [00:37:24] Art Bell:  
 You characterized how they would like it to be and as you characterize how they would like it to be, you were characterizing Japanese or Chinese culture.
@@ -380,22 +392,34 @@ Ah, okay. Well, preparation. Are we talking about something that you believe is 
 Well, you know, I think there is, and there's two sides to that question. I guess the first side to the question is when did this all start? And the key to this is the intergenerational aspect of it. We know that it did not start back in the year zero. We know that because if it is intergenerational, it won't take very many generations through normal spreading out through the society for everybody to be an abductee. In other words, it will spread.
 
 [00:49:15] Art Bell:  
-Sure.
+Sure. Sure.
 
 [00:49:15] David M. Jacobs:  
-Well, anyway, so if it started in the year zero, well, by the year one hundred or two hundred, it would have everybody would have been an abductee, and when and we're not. And if it started in the 13th century, everybody'd be an abductee. If it started in the 14th or 15th or 16th or 17th century, probably everybody would be an abductee, but only a small percentage of the society is. So my guess is that it did start probably around the 1880s, 1890s, and it will you know
+Well, anyway, so if it started in the year zero, well, by the year one hundred or two hundred, it would have everybody would have been an abductee, and when and we're not. And if it started in the 13th century,
+
+[00:49:28] Art Bell:  
+Good point. Mm-hmm.
+
+[00:49:29] David M. Jacobs:  
+everybody'd be an abductee. If it started in the 14th or 15th or 16th or 17th century, probably everybody would be an abductee,
+
+[00:49:36] Art Bell:  
+Mm-hmm.
+
+[00:49:36] David M. Jacobs:  
+but only a small percentage of the society is. So my guess is that it did start probably around the 1880s, 1890s, and it will, you know-
 
 [00:49:48] Art Bell:  
-Is that a total guess or is that when we begin to have hints of reports that were made or
+Is that a total guess, or is that when we begin to have hints of reports that were made, or-
 
 [00:49:58] David M. Jacobs:  
-Right, well-
+Right, well, that's when the-
 
 [00:49:58] Art Bell:  
-Records kept of some sort
+Records kept of some sort?
 
 [00:50:01] David M. Jacobs:  
-The mystery airship wave took place starting in 1896, 1897 and I know a lot of people feel that this was just a sort of folklore spread so to speak but in my opinion I think that there might that this might in fact, have been the first UFO wave, and people were seeing these things, and I think that this might have been the onset of it, at least thereabouts within that decade, anyway.
+The mystery airship wave took place starting in 1896, 1897, and I know a lot of people feel that this was just a sort of folklore spread, so to speak. But in my opinion, I think that there might- that this might, in fact, have been the first UFO wave, and people were seeing these things, and I think that this might have been the onset of it, at least thereabouts within that decade, anyway.
 
 [00:50:24] Art Bell:  
 What do we think we know about them? In other words, are they from another space in current linear time? Do you think they're dimensional beings of some sort? What's your thinking these days about that?
@@ -866,16 +890,31 @@ Well, it's happened a couple of times. I once had a session arranged for one per
 Really,
 
 [01:37:46] David M. Jacobs:  
-And he got up, he mailed me all his tapes that I'd given him back to me, wow, he came to several abductee get-togethers that I have, and then he sort of moved out of the area, and I've never he never left the forwarding address, and that was that, and we had 10 sessions together beforehand, and then I've had another woman who was told in no uncertain terms that that what she was doing was wrong by telling me this that that this that she shouldn't be doing this, and I wrote this part up in the book that they told her that what she was doing was she was endangering future generations by going to a gynecologist by seeing me and that sort of stuff. In other words, she was hurting their program in some way. But they tried to instill a certain amount of guilt in her as opposed to just warning her or anything like that. I've had other people who say that who tell them I'm seeing Dave Jacobs and I'm telling him everything and he knows all about you and their answer is you know what do they care there is no answer couldn't care less
+And he got up, he mailed me all his tapes that I'd given him back to me, and-
+
+[01:37:53] Art Bell:  
+Wow.
+
+[01:37:54] David M. Jacobs:  
+He came to several abductee get-togethers that I have, and then he sort of moved out of the area, and I've never he never left the forwarding address, and that was that, and we had 10 sessions together beforehand, and then I've had another woman who was told in no uncertain terms that that what she was doing was wrong by telling me this that that this that she shouldn't be doing this, and I wrote this part up in the book that they told her that what she was doing was she was endangering future generations by going to a gynecologist by seeing me and that sort of stuff. In other words, she was hurting their program in some way. But they tried to instill a certain amount of guilt in her as opposed to just warning her or anything like that.
+
+[01:38:39] Art Bell:  
+Huh.
+
+[01:38:39] David M. Jacobs:  
+I've had other people who say that- who tell them, "I'm seeing Dave Jacobs and I'm telling him everything and he knows all about you." And their answer is- you know, what do they care? There is no answer. Couldn't care less.
+
+[01:38:50] Art Bell:  
+Huh.
 
 [01:38:51] Caller 1 (Chris):  
-Dr. Jacobs
+Dr. Jacobs?
 
 [01:38:52] David M. Jacobs:  
-Yes
+Yes.
 
 [01:38:53] Caller 1 (Chris):  
-In 1965 around the end of the World's Fair I had a man who came to me who said he was me from the future, or more like not from the future, more like the past future of a past Earth of a what do they call it alternate universe?
+In 1965, around the end of the World's Fair, I had a man who came to me who said he was me from the future, or more like not from the future, more like the past future of a past Earth of a- what do they call it? Alternate universe?
 
 [01:39:15] David M. Jacobs:  
 Uh-huh.
@@ -1148,19 +1187,19 @@ It is my experience that it has never worked enough without trying. You know, I'
 Oh my! So it's already over.
 
 [01:59:41] David M. Jacobs:  
-It's already over, right? And they're thinking, "Well, I've stopped it," you know, and you get quite a lot of that. And but most of the time, people don't even know when it's happening, and then they say it hasn't been happening. And in fact, if you examine it very closely, it has been happening. And so I wish I mean obviously that'd be one of the very first things that people tried many years ago was just reasoning or bargaining or praying or whatever. And
+It's already over, right? And they're thinking, "Well, I've stopped it," you know, and you get quite a lot of that. And but most of the time, people don't even know when it's happening, and then they say it hasn't been happening. And in fact, if you examine it very closely, it has been happening. And so I wish- I mean, obviously that'd be one of the very first things that people tried many years ago, was just reasoning or bargaining or praying or whatever. And-
 
 [02:00:06] Art Bell:  
 You know, doctor, if I did what that lady did, and I suspected, for example, something was happening to my wife or child, and put a clock in there, what a brilliant idea! And then ran a VCR with it, and I saw on a fresh tape the kind of jump she said she saw, or a longer one. I would have to sit down. I don't know what I'd do. I really don't know what I'd do, and I don't know what avenues there would be.
 
 [02:00:32] David M. Jacobs:  
-Right, and the only thing you can do is is try to figure out what exactly is happening and gain some sort of intellectual and emotional control over the situation and go on with your life. And what I try to do with people is get them to the point where they don't obsess on the subject. Where I know it sounds crazy. It's
+Right, and the only thing you can do is is try to figure out what exactly is happening and gain some sort of intellectual and emotional control over the situation and go on with your life. And what I try to do with people is get them to the point where they don't obsess on the subject, where- I know it sounds crazy. It's-
 
 [02:00:49] Art Bell:  
 How could you not obsess on that?
 
 [02:00:51] David M. Jacobs:  
-You have to remember that it's been happening to people since they were born. It's a lifelong thing. It's been with them all through their lives. It's part of their lives in an odd way. So and they have been able to lead a fairly normal life most of the time with it happening. And what ultimately drives them to find out is is some triggering event, you know, that that that really they begin to think about it all the time, and they and they're driven to find out what's been going on. And once they learn about it, and they learn up more and more, and they sort of figure out, they realize, listen, I only have one life to live. This is it, you know, and they can abduct me for two hours every week or whenever they want. But all the rest of that time is mine, and I'm going to live it to the fullest. And I'm just not going to grant them the power over me that they don't care about in the first place. So I'm going to go ahead and live my life. And once I get people to that point, I figure that I've won as good a victory as we're going to get.
+Well, you have to remember that it's been happening to people since they were born. It's a lifelong thing. It's been with them all through their lives. It's part of their lives in an odd way. So and they have been able to lead a fairly normal life most of the time with it happening. And what ultimately drives them to find out is is some triggering event, you know, that that that really they begin to think about it all the time, and they and they're driven to find out what's been going on. And once they learn about it, and they learn up more and more, and they sort of figure out, they realize, listen, I only have one life to live. This is it, you know, and they can abduct me for two hours every week or whenever they want. But all the rest of that time is mine, and I'm going to live it to the fullest. And I'm just not going to grant them the power over me that they don't care about in the first place. So I'm going to go ahead and live my life. And once I get people to that point, I figure that I've won as good a victory as we're going to get.
 
 [02:01:53] Art Bell:  
 As good as we're going to get. I don't know if that's good enough for a lot of people listening to the you know this whole thing. I mean, what really is going on? Yeah, yeah.
@@ -1982,25 +2021,25 @@ I mean, at the time we didn't know how to click our medulla, right?
 Right.
 
 [02:41:28] Caller 13 (Lynn):  
-So anyway, the other thing too was about four months after that, I had a dance class and I was you know quite a bit active and it felt like there was something in my abdomen moving that was strangely
+So anyway, the other thing too was about four months after that, I had a dance class and I was, you know, quite a bit active, and it felt like there was something in my abdomen moving that was strangely-
 
 [02:41:42] Art Bell:  
-Oh,
+Oh.
 
 [02:41:43] Caller 13 (Lynn):  
-And so I had it checked on
+And so I had it checked on.
 
 [02:41:44] Art Bell:  
-Yes,
+Yes.
 
 [02:41:45] Caller 13 (Lynn):  
-And I had I thought I was perhaps pregnant
+And I had- I thought I was perhaps pregnant.
 
 [02:41:48] Art Bell:  
-Right,
+Right.
 
 [02:41:49] Caller 13 (Lynn):  
-And I my periods are all screwed up and lo and behold I had a ovarian it was a cyst attached to my fallopian tube it weighed 2 pounds and it was like a water balloon.
+And I- my periods are all screwed up, and lo and behold, I had a ovarian- it was a cyst attached to my fallopian tube. It weighed 2 pounds, and it was like a water balloon.
 
 [02:42:01] Art Bell:  
 My God!

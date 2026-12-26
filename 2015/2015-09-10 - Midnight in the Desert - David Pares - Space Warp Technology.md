@@ -192,10 +192,16 @@ So it works out really nice.
 All right, that's wonderful.
 
 [00:22:29] David Pares:  
-But as far as fellow colleagues laughing or chuckling, actually we don't run into any of that. Our geography department and geology department actually sponsors the room that we occupy on Saturdays, and which is actually one of my classrooms that I teach out of. And so we have everything all set up there. We have archives. We have just received some archives of documents from a former newspaper reporter of the Herb Schirmer case that was down in Ashland, Nebraska, and we have whole new files that we've gone through, pictures that have never been released to the public. We have everything now, so we do our own studies, case studies, and it ranges everything from abduction to propulsion to craft to speculation. What's out there, you know, and so we cover a lot of ground. And then
+But as far as fellow colleagues laughing or chuckling,
+
+[00:22:33] Art Bell:  
+Mm-hmm.
+
+[00:22:33] David Pares:  
+actually we don't run into any of that. Our geography department and geology department actually sponsors the room that we occupy on Saturdays, and which is actually one of my classrooms that I teach out of. And so we have everything all set up there. We have archives. We have just received some archives of documents from a former newspaper reporter of the Herb Schirmer case that was down in Ashland, Nebraska, and we have whole new files that we've gone through, pictures that have never been released to the public. We have everything now, so we do our own studies, case studies, and it ranges everything from abduction to propulsion to craft to speculation. What's out there, you know, and so we cover a lot of ground. And-
 
 [00:23:28] Art Bell:  
-I'm sure we will tonight. All right, so
+Then I'm sure we will tonight. All right, so-
 
 [00:23:31] David Pares:  
 I imagine so.
@@ -567,19 +573,25 @@ We have ferrous material and non-ferrous material. It pulls the materials, wheth
 Right.
 
 [00:58:18] David Pares:  
-And plus, we're over a hundred and forty centimeters away from the target, and you know, and it's yes, it's in a Faraday cage and all this type of stuff because you know we're still analyzing everything and all that and we want to protect ourselves of course but it's moving these objects and this all occurred at less than 100 watts and so we have built new linear's that allow us to bring the wattage up to right now we have capability of up to 2,000 watts and before the end of this month maybe the first week of October we're going to go to four thousand watts
+And plus, we're over a hundred and forty centimeters away from the target, and, you know, and it's- yes, it's in a Faraday cage and all this type of stuff because, you know, we're still analyzing everything and all that, and we want to protect ourselves.
+
+[00:58:35] Art Bell:  
+Of course.
+
+[00:58:36] David Pares:  
+But it's moving these objects, and this all occurred at less than 100 watts. And so we have built new linears that allow us to bring the wattage up to- right now we have capability of up to 2,000 watts, and before the end of this month, maybe the first week of October, we're going to go to 4,000 watts.
 
 [00:58:59] Art Bell:  
-Is there as you go up in wattage is there a linear
+Is there, as you go up in wattage, is there a linear-
 
 [00:59:04] David Pares:  
-It's actually exponential
+It's actually exponential.
 
 [00:59:05] Art Bell:  
-It is
+It is?
 
 [00:59:06] David Pares:  
-And this is the most exciting part about it and that's why I'm very happy to talk with you about this because this is probably our one. It's not just the discovery that warp, warping of space, happens naturally, but it's also that we can artificially induce it. Now, some will say, "Well, if you're doing this, how come other people aren't doing it?"
+Yeah. And this is the most exciting part about it, and that's why I'm very happy to talk with you about this, because this is probably our one. It's not just the discovery that warp, warping of space, happens naturally, but it's also that we can artificially induce it. Now, some will say, "Well, if you're doing this, how come other people aren't doing it?"
 
 [00:59:33] Art Bell:  
 Yes, of course.
@@ -975,22 +987,28 @@ Well, it's not just we refer to them as triples, and we have two panels, two arr
 So because I was thinking, yeah, I was thinking that I mean, anytime you create a source of flux, you have an electromagnetic field, and if that field intersects with, let's say, let's say you have a source of flux, for instance, and you in it in the near field. You have a conductor carrying electrical current. The field from the source is going to impose a force on that conductor, right? And but at the same time, once you generate, in that conductor itself is generating a field which is moving back towards the source and could create an opposing force on the source. So you'll get canceling opposing forces, just like two magnets can't you know will push apart or pull together. However, there is a process, and when you're talking about the frequency, for instance, where you can create a situation where you either can create just a single force on one element, let's say, without a react there being a reactive force on the you know source element, or you can create a let's say a attractive force on one element and a repelling force on the other element, unidirectionally in the same direction. So you're not going to get opposing or canceling forces. But so it wasn't quite clear, you know, it's hard to figure out if that's what you were actually doing or if it was something a little bit different. Because I don't imagine you're importing any kind of electrical current on the craft shell or anything like that. This is just internal. I was thinking you were generating internal forces between your elements or your sources of energy. And to that degree, I was thinking when you're talking about the amount of energy needed, if that is what happens and you're dealing with a specific frequency. And I was thinking that at 140 centimeters, you're talking something about 50, 53, 54 megahertz. I don't know, but if if you're to bring your elements closer together, because you know things operate on a square law, you're going to get you bring them twice as close, you're going to get four times more force for the same amount of energy.
 
 [01:43:53] David Pares:  
-Well, we've actually conducted experiments that go from 30 centimeters out to 140, and we look at the swing rates on the torsion bar. But the
+Well, we've actually conducted experiments that go from 30 centimeters out to 140, and we look at the swing rates on the torsion bar. But the-
 
 [01:44:04] Caller 1:  
-You're using the same frequency all the time when you're changing the distance between your
+You're using the same frequency all the time when you're changing the distance between your elements?
 
 [01:44:09] David Pares:  
-That is that's that's correct.
+That is- that's- that's correct.
 
 [01:44:10] Caller 1:  
-The effects
+Maintaining the frequency?
 
 [01:44:11] David Pares:  
-The effects are actually extend beyond the 140 centimeters that we have measured, but we had to call it quits at some point because we only have limited space. And
+The effects- the effects are- actually extend beyond the 140 centimeters that we have measured, but we had
+
+[01:44:20] Caller 1:  
+Yeah, but are you-
+
+[01:44:20] David Pares:  
+to call it quits at some point because we only have limited space. And-
 
 [01:44:24] Caller 1:  
-Of course, I was going to say, of course, you're going to get a variation. You're going to go from maximum force to zero force if you're changing the distance while maintaining the frequency. But if you close the distance, you up the frequency to keep the same proportions, and you're going to get the effect is going to continue, except it's going to get more powerful. So the smaller you make your machine, the more powerful it becomes until you reduce it to the size of an atom, and then you can imagine the forces you're going to get, and you're going to start to discover the basis for gravity, probably.
+Well, of course you- I was going to say, of course, you're going to get a variation. You're going to go from maximum force to zero force if you're changing the distance while maintaining the frequency. But if you close the distance, you up the frequency to keep the same proportions, and you're going to get the effect is going to continue, except it's going to get more powerful. So the smaller you make your machine, the more powerful it becomes until you reduce it to the size of an atom, and then you can imagine the forces you're going to get, and you're going to start to discover the basis for gravity, probably.
 
 [01:44:54] David Pares:  
 Well, you know, the engine itself is constant energy in, and the variation of distance was a an attempt to show the collapsing of the fabric of space around an object. And in this particular case, we were looking at nonferrous material and how it interacts and how it actually is attracted to the engine. Okay, it goes towards the motor in this respect, and it's in an isolated case of glass and wood, and the fabric of space literally penetrates through all of this and literally pulls it. Now, the other piece of this is we're developing a measuring device that has a set of passive Hall effect sensors, and these are our magnetic sensors, and as the fabric of space collapses into the motor, it's going to pass through it all the magnetic fields that made the resonant of the normal space. And as that passes by, we're going to be able to read and measure how this grid or how the effective field looks like. So we're in the process of doing that. We should be finished with that particular experiment. I have another physicist on the team that's working on this. He's a particle physicist, and he knows how to. Well, we designed the circuits, and what he's doing is he's building this stuff. He's printing them out and putting them onto this grid board, and we'll put it in front on an optics table, and we'll have it at various distances to actually try to three-dimensional simulation or three-dimensionality of looking at the actual field that's created and how it distinguishes from 100 centimeters to 50 to 25, all the way up to the front end of the motor. And so we need to see how that field looks because we know that we can combine engines together and create a warp bubble. I know that I can put another array panel up on top and extend out from the dual arrays that we have, and I can literally control the fields, altering them. And this is a another added advantage into manipulating the fields of the warp fields, so we've investigated quite a few different characteristics of this, and right now we're at that point where we need to put it all together and lift this craft off the ground and eliminate people's rolling their eyes and you know.

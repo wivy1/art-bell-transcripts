@@ -1466,22 +1466,37 @@ That's great.
 That it's too ironic. I couldn't believe I was hearing this from you.
 
 [01:48:39] Lori Toye:  
-Well, you know, you're what you're speaking about is very like thousands of other people that they just it's sort of a migration. I would about the best way to put it that that they find themselves all of a sudden deciding to uproot everything like in your case you move from the east coast to the west coast
+Well, you know, you're- what you're speaking about is very like thousands of other people, that they just- it's sort of a migration. I would- about the best way to put it, that- that they find themselves all of a sudden deciding to uproot everything. Like in your case, you move from the east coast to the west coast.
 
 [01:48:58] Caller 7 (Mike):  
-Exactly and I had a lot going for me I had no reason to really do it very
+Exactly. And I had a lot going for me. I had no reason to really do it.
+
+[01:49:02] Art Bell:  
+Mm-hmm.
 
 [01:49:03] Lori Toye:  
-That and that too is typical of what's happening during this time all of a sudden someone they wake up one day and they say gosh it's time for us to move we need to go to this place and it seems that things always sort of work out for people too when they are led in that way
+Very- that- and that too is typical of what's happening during this time. All of a sudden someone, they wake up one day and they say, "Gosh, it's time for us to move. We need to go to this place." And it seems that things always sort of work out for people too,
+
+[01:49:16] Caller 7 (Mike):  
+Yeah.
+
+[01:49:16] Lori Toye:  
+when- when they are led in that way.
 
 [01:49:20] Caller 7 (Mike):  
-I'm married and I have a 4-year-old daughter and I worry about them I've always had a feeling that something is going to happen soon before I'm into my 30s even I've always had this urge to learn how to ride a horse be able to take care of myself if there was no modern technology for me to use, growing plants, things like that, stockpiling canned goods, and I always thought I was weird in some way.
+I'm married and I have a 4-year-old daughter, and I worry about them. I've always had a feeling that something is going to happen soon, before I'm into my 30s even. I've always had this urge to learn how to ride a horse, be able to take care of myself if there was
+
+[01:49:37] Lori Toye:  
+Self-sufficiency.
+
+[01:49:37] Caller 7 (Mike):  
+no modern technology for me to use, growing plants, things like that, stockpiling canned goods, and I always thought I was weird in some way because of this.
 
 [01:49:48] Art Bell:  
-No, you're not weird. You're not weird, and you're
+No, you're not weird. You're not weird, and-
 
 [01:49:51] Lori Toye:  
-Awake.
+You're awake.
 
 [01:49:52] Art Bell:  
 Yeah, you're awake. I agree. And years ago, people just a few years ago, people would have said he was very weird, Lori. They would have said you're very weird.

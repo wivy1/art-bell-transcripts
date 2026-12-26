@@ -572,34 +572,40 @@ But really, there's been, and I have had two just recently. They came back with 
 Okay, explain those, please.
 
 [00:50:35] Tricia McGill:  
-Okay, that's very important. Okay, gee, there's so many I don't know where to start. But let me just say that
+Okay.
+
+[00:50:36] Art Bell:  
+That's very important.
+
+[00:50:37] Tricia McGill:  
+Okay, gee, there's so many I don't know where to start. But let me just say that-
 
 [00:50:42] Art Bell:  
 Take your best examples.
 
 [00:50:44] Tricia McGill:  
-Okay, there was a lady who was pronounced dead in a hospital who floated out of her room, floated out of the hospital, spotted a tennis shoe on a ledge, and then floated back in her room, saw what was going on with her body and the doctors went out into the hall and listened to conversation that her brother-in-law was having about you know well I guess I'm going to have to bury my sister-in-law because she kicked the bucket she's getting ready to kick the bucket in those terms
+Okay, there was a lady who was pronounced dead in a hospital who floated out of her room, floated out of the hospital, spotted a tennis shoe on a ledge, and then floated back in her room, saw what was going on with her body and the doctors, went out into the hall and listened to conversation that her brother-in-law was having about, you know, "Well, I guess I'm going to have to bury my sister-in-law because she kicked the bucket, or she's getting ready to kick the bucket," in those terms.
 
 [00:51:18] Art Bell:  
-And this was occurring while she was
+And this was occurring while she was-
 
 [00:51:21] Tricia McGill:  
-So supposedly near or almost dead in other words she was well let's put it this way I'm not sure she was declared dead at that point but she was totally unconscious
+While she was so supposedly near or almost dead. In other words, she was- well, let's put it this way. I'm not sure she was declared dead at that point, but she was totally unconscious.
 
 [00:51:31] Art Bell:  
-Totally unconscious
+Totally unconscious.
 
 [00:51:31] Tricia McGill:  
-She drifted out like on a fifth floor saw the tennis shoes drifted back in the hallway picked up a conversation then she decided she wanted to visit her sisters
+She drifted out, like, on a fifth floor, saw the tennis shoes, drifted back in the hallway, picked up a conversation. Then she decided she wanted to visit her sisters.
 
 [00:51:40] Art Bell:  
-Yes
+Yes.
 
 [00:51:41] Tricia McGill:  
-So in totally different states mind you
+So, in totally different states, mind you.
 
 [00:51:44] Art Bell:  
-Yes
+Yes.
 
 [00:51:44] Tricia McGill:  
 She went to see both of her sisters and could tell what they were wearing, what they were doing, what they were saying, who they were with, and details that there was no way she could have found out.
@@ -1913,10 +1919,22 @@ They don't contemplate it, that we know of.
 That's right. Well, we do, but we do. But the idea of a part of the brain being kind of a oh, what would you call a primeval kind of a
 
 [02:26:35] Art Bell:  
-Well, something doctor that something that adapted as the ages went on in order to deal with the concept of death.
+Well, something, something, doctor, that- something that adapted
+
+[02:26:38] Tricia McGill:  
+Mm-hmm.
+
+[02:26:39] Art Bell:  
+as the ages went on in order to deal with the concept of death.
 
 [02:26:46] Tricia McGill:  
-Well, you know that's a distinct possibility. The way I kind of look at a lot of this sort of the possibility of brain chemicals and a part of the body actually being or the brain rather being identified as where an NDE takes place, I kind of feel that if I can just you know lay it out loud, God works in mysterious ways. I do believe in that, and I believe that if God created our brain, we have sort of a partnership in that, and He may have very well come up with a very true way for us to go to a different and very real plane of existence. In other words, just
+Well, you know that's a distinct possibility. The way I kind of look at a lot of this sort of the possibility of brain chemicals and a part of the body actually being or the brain rather being identified as where an NDE takes place,
+
+[02:27:01] Art Bell:  
+Mm-hmm.
+
+[02:27:01] Tricia McGill:  
+I kind of feel that if I can just, you know, say it out loud, God works in mysterious ways. I do believe in that, and I believe that if God created our brain, we have sort of a partnership in that, and He may have very well come up with a very true way for us to go to a different and very real plane of existence. In other words, just-
 
 [02:27:31] Unknown Speaker 1 (recording):  
 First-time callers area 702-727-1222.
