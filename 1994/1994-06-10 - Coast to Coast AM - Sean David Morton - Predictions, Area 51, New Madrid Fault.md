@@ -2145,7 +2145,7 @@ I've not.
 I've skimmed through it. I'm familiar with.
 
 [02:47:49] Caller 18 (Brian):  
-Oh yeah, well yeah, you're familiar with it. It's not really a one of the. It's not really a skimming book, but it contains information from the supposedly, basically a distilled, sixth density kind of a, how shall I say, union.
+Oh yeah, well yeah, you're familiar with it. It's not really a one of the- it's not really a skimming book, but it contains information from the supposedly, basically a distilled, sixth density kind of a, how shall I say, union.
 
 [02:48:03] Sean David Morton:  
 Yeah, from supposedly Ra, who was a spirit who came through this lady under certain types of trance and what have you.
@@ -2388,7 +2388,7 @@ KSTE.
 Yes.
 
 [03:00:31] Caller 23 (Bob):  
-I respect this guy tremendously, but you know, I have to say that you know I study the pyramids, and you can read anything in that thing you want to. The definitive definitive work on the pyramid was done by Adam Rutherford out of England, and it was a four-volume work. And it was based on the. It's based on Jesus. It's the Bible cut in stone.
+I respect this guy tremendously, but you know, I have to say that you know I study the pyramids, and you can read anything in that thing you want to. The definitive definitive work on the pyramid was done by Adam Rutherford out of England, and it was a four-volume work. And it was based on the- it's based on Jesus. It's the Bible cut in stone.
 
 And now, the United States is yeah our country is being invaded by Eastern religions, and I'm afraid your friend there is influenced by Eastern religions because the Christian Bible doesn't talk about.
 

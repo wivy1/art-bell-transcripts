@@ -3185,7 +3185,7 @@ Okay, Dad. The first thing Dad told me was, "How can you say you've been there i
 Let me stop you right there. How can you say you've been there if you've never been there before? Where is the riddle in that? That's just common sense.
 
 [02:51:39] Caller 34 (Joe):  
-It's just no. It's a. It's a thing. It was a. It was something to think about.
+It's just no. It's a. It's a thing. It was a- it was something to think about.
 
 [02:51:44] Art Bell:  
 Why?

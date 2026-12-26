@@ -794,7 +794,7 @@ Oh.
 Do they get out and go grocery shopping?
 
 [01:09:39] Art Bell:  
-Well, that's an. It is an interesting question. Are there now grocery stores, supermarkets? How do people do their shopping there now?
+Well, that's an- it is an interesting question. Are there now grocery stores, supermarkets? How do people do their shopping there now?
 
 [01:09:50] Luba Brezhneva:  
 Like in America.

@@ -992,7 +992,7 @@ Eh? Well, sure. There's been a lot of advance since the day of the Zenith, sir.
 Yeah.
 
 [01:15:02] Art Bell:  
-It was a. It was of its time, the classic radio. But you know, there's new transistor devices that are far by magnitudes more sensitive and selective. Actually,
+It was a- it was of its time, the classic radio. But you know, there's new transistor devices that are far by magnitudes more sensitive and selective. Actually,
 
 [01:15:15] Caller 8:  
 Yeah, this radio has eight tubes in it.
@@ -1229,7 +1229,7 @@ In Trinidad. Well, off the east coast of Trinidad.
 East coast of Trinidad, and you were dragging these devices behind you, measuring things. And when we left off, something you said popped up, and I didn't get what that was.
 
 [01:23:58] Caller 10 (John):  
-Yeah, it's called a thermistor V-fin. It looks like a. It's a big fiberglass thing, about eight feet wide. Looks kind of like a big yellow fiberglass kite, and it flies under the water, taking a continuous measuring of salinity, temperature, and depth, and that information is sent up to calibrate the computer so that the sound signal that we send down sends up accurate information. Anyway, this thing came flipping up to the surface with all kinds of alarms going off, and everybody ran up on the bridge. I happened to be on watch at this time. I just relieved the mate, and it was just getting dark. The sun had set and was starting to get dark, so we were moving at about three and a half knots towing all this stuff.
+Yeah, it's called a thermistor V-fin. It looks like a- it's a big fiberglass thing, about eight feet wide. Looks kind of like a big yellow fiberglass kite, and it flies under the water, taking a continuous measuring of salinity, temperature, and depth, and that information is sent up to calibrate the computer so that the sound signal that we send down sends up accurate information. Anyway, this thing came flipping up to the surface with all kinds of alarms going off, and everybody ran up on the bridge. I happened to be on watch at this time. I just relieved the mate, and it was just getting dark. The sun had set and was starting to get dark, so we were moving at about three and a half knots towing all this stuff.
 
 [01:24:44] Art Bell:  
 Right.

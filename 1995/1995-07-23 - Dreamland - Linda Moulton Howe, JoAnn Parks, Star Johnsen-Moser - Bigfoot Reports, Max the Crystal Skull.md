@@ -496,7 +496,7 @@ Yes, absolutely.
 All right. Question by fax from Honolulu, Hawaii. Are all skulls made of clear quartz, or are skulls made of? I think it says fluorite or amethyst or other crystals.
 
 [00:39:07] JoAnn Parks:  
-I know of the ones that are made from the clear quartz, like Max, and then they have the. There's an amethyst skull in a private collection in San Jose, California. One in San Jose, California. I mean, one in San Jose, Mexico. These are in private collections. They're small, and they're made of rose quartz. I think that Max also goes to the Native American Indian ceremonies, and one of the indigenous elders there said they had one. It's black quartz, a black skull, and these people, the Native Americans, also talk about the skulls in time. He goes to the sweat lodge, the medicine wheel, the sacred pipes, and indigenous elders from all over the world have talked about the skulls.
+I know of the ones that are made from the clear quartz, like Max, and then they have the- there's an amethyst skull in a private collection in San Jose, California. One in San Jose, California. I mean, one in San Jose, Mexico. These are in private collections. They're small, and they're made of rose quartz. I think that Max also goes to the Native American Indian ceremonies, and one of the indigenous elders there said they had one. It's black quartz, a black skull, and these people, the Native Americans, also talk about the skulls in time. He goes to the sweat lodge, the medicine wheel, the sacred pipes, and indigenous elders from all over the world have talked about the skulls.
 
 They say they come from the Star People.
 

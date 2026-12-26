@@ -2287,7 +2287,7 @@ Yes.
 And you want to get a good priest who can get rid of them for you. It's very hard to get rid of them yourself, but a good priest can do that.
 
 [03:39:15] Caller 8:  
-I am not a. I'm not a Catholic, or
+I am not a- I'm not a Catholic, or
 
 [03:39:20] Malachi Martin:  
 That doesn't matter.

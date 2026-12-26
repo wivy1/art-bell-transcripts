@@ -649,7 +649,7 @@ Big stuff.
 Big stuff.
 
 [00:58:14] Robert Monroe:  
-Yes, sir. And they do in turn, and there is a. We have a postgraduate study on that going, where we are verifying the data of the person who had just died, and try to get the try to get information that can be verified. It's quite difficult because it's out of time. If you understand what it means,
+Yes, sir. And they do in turn, and there is a- we have a postgraduate study on that going, where we are verifying the data of the person who had just died, and try to get the try to get information that can be verified. It's quite difficult because it's out of time. If you understand what it means,
 
 [00:58:34] Art Bell:  
 I do.

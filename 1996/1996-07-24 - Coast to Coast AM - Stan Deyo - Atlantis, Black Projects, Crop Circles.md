@@ -1326,7 +1326,7 @@ Well, maybe the they, the government, are trying to rewrite history. I was wonde
 I have heard it mentioned. The whether I, well, I don't know. It's something out of my kind of physics realm. But well,
 
 [01:32:48] Caller 19 (Jim):  
-In theory, it's sort of like a. They think it might be like a cosmic reset switch.
+In theory, it's sort of like a- they think it might be like a cosmic reset switch.
 
 [01:32:54] Stan Deyo:  
 Yeah, that. How can I argue the point? I don't know. I don't have information to counter that. All I can say is I've listened to it, and I've wondered myself. Certainly, there are ancient writing that do speak of changes that will occur in time. Even as we get closer to the end of this age, things will appear to be quick quicker. I mean, just like art says, the quickening. Even the biblical account says it's like a woman in childbirth getting toward the end. Things go faster and faster. And some of the Aboriginal dances and the American Indian dances of prophecy get faster and faster tempos toward the end of the dance for this time, indicating the speeding up of things, the quickening. Right,

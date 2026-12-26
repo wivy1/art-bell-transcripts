@@ -2121,7 +2121,7 @@ Oh, okay. How's this?
 Oh, much better.
 
 [02:48:27] Caller 21 (Bill):  
-Okay, great. In regards to the death penalty and such, and what you just said about whether or not it's a deterrent, I don't care either. It's not a. It's not meant to be a deterrent. It's meant to say this is the price that you will pay for committing this crime, and for the people that sit there and say, "Well,"
+Okay, great. In regards to the death penalty and such, and what you just said about whether or not it's a deterrent, I don't care either. It's not a- it's not meant to be a deterrent. It's meant to say this is the price that you will pay for committing this crime, and for the people that sit there and say, "Well,"
 
 [02:48:46] Art Bell:  
 Well, the truth is, we can't know whether it's a deterrent. In other words, if somebody is sitting out there carefully plotting or planning a murder, it may be that knowing, for example, in Texas, they're dispatching murderers at an unheard of rate. Maybe it's a deterrent. But the fact of the matter is, I don't care. I want the death penalty, whether or not it is a deterrent.

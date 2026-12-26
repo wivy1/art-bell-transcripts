@@ -2338,7 +2338,7 @@ I know, and it's only $34. I could sit here and like bother my neighbors for $34
 Well, you mean determine what station they're listening to and zoom in on it,
 
 [02:31:32] Caller 25:  
-Or something? I don't know. I'm just thinking all the. I'm thinking of all the practical joke applications.
+Or something? I don't know. I'm just thinking all the- I'm thinking of all the practical joke applications.
 
 [02:31:36] Art Bell:  
 Oh, they're endless.

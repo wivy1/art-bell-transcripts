@@ -724,7 +724,7 @@ Thank You.
 And we'll talk about the latest chipset.
 
 [00:59:44] Art Bell:  
-Good morning, everybody. Well, somebody named Joy here in Vermont sent me a number purporting to be that of the Freeman. It is not. It is of an information center, and woke some poor fellow up who is not feeling well anyway and didn't want to go on the air. So we'll check back with them in a few days. But it is not the. It is absolutely not the Freeman. They are in contact with those who have gone to jail and so forth, but not actually with the Freeman. West of the Rockies, you're back on the air. Hello.
+Good morning, everybody. Well, somebody named Joy here in Vermont sent me a number purporting to be that of the Freeman. It is not. It is of an information center, and woke some poor fellow up who is not feeling well anyway and didn't want to go on the air. So we'll check back with them in a few days. But it is not the- it is absolutely not the Freeman. They are in contact with those who have gone to jail and so forth, but not actually with the Freeman. West of the Rockies, you're back on the air. Hello.
 
 [01:00:18] Caller 13:  
 Yes.

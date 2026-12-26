@@ -1933,7 +1933,7 @@ Right.
 Yeah, we've known Mike for years.
 
 [01:49:22] Caller 17:  
-I know he mentioned. In fact, he wanted me to call. He's kind of got a. He's sick tonight, so he couldn't get on here.
+I know he mentioned. In fact, he wanted me to call. He's kind of got a- he's sick tonight, so he couldn't get on here.
 
 [01:49:28] Wayne Green:  
 Well, feed him right. He won't get sick if you read Maximize Immunity by Doctor Bruno Comby. He will never be sick again.

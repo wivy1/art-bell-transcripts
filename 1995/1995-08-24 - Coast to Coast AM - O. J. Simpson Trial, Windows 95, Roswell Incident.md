@@ -2874,7 +2874,7 @@ Not to me.
 But women don't have rights in China. That doesn't bother you, I guess, huh?
 
 [02:53:11] Caller 39 (Doctor Democrat):  
-Well, they didn't pick China as a location. That was done before. But anyhow, Clinton has been so good to radio talk, Art. He's really helped the. He's made radio talk.
+Well, they didn't pick China as a location. That was done before. But anyhow, Clinton has been so good to radio talk, Art. He's really helped the- he's made radio talk.
 
 [02:53:22] Art Bell:  
 There you have said a true thing, and finally you hit upon something. Four more years of Bill Clinton for America might be tragic, but for talk radio it would be wonderful. There's absolutely no question about it. Bill Clinton is consistently doing things that are just perfect fodder for talk radio. So if you want to see more talk radio and you want to see it blossom and bloom, then I guess you would vote for four more years of Bill Clinton. Frankly, I think talk radio will survive him, and America will survive Bill Clinton. Have a good morning. See you tomorrow.

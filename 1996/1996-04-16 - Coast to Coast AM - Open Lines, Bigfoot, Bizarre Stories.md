@@ -2181,7 +2181,7 @@ Well, look, he went in. We're going to have to play the thing again tomorrow nig
 Okay. Well, this just just just quickly though, if he. basically, when you're doing this, and I understand why he was, and I have nothing against it. I mean, well, I do morally about hunting at night and so forth. But logically, it seems like they would have walked together around the perimeter of this to check it out. I mean, it only would make sense. That would be my first instinct. Is let's all walk together in a group, obviously very close together, so in case anything happened, all the fire would go the same direction. Okay, that's one thing. The second thing is is when backing up in the beginning of the story, is when he's when they sight this thing. It seems logical that this animal being of that nature to hear a motor and the headlights coming when it's dark, Art. You can see headlights miles away out there.
 
 [02:02:31] Art Bell:  
-Well, he said he had a. They had a very very bright light. They were doing professional hunting.
+Well, he said he had a- they had a very very bright light. They were doing professional hunting.
 
 [02:02:35] Caller 33 (Ron):  
 Oh no! But they hit that when they spotted with the headlights.

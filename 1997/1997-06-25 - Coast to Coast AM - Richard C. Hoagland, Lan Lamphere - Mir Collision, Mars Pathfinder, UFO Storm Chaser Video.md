@@ -317,7 +317,7 @@ Yes, that's correct. I am a storm chaser. It's a crazy breed. Yeah, we are. The 
 It's a compulsion. It's a passion, and there's no way that you can see cells building to fifty-five or sixty thousand feet without getting in a vehicle and moving.
 
 [00:50:22] Lan Lamphere:  
-I have to agree with that. That's correct. Yeah, it really is. It is a passion. It is a. It's something that I really enjoy doing. As a matter of fact, Build Magazine about a month and a half ago quoted me as saying that I would rather have a good storm than a woman. I don't know how true that is, but they did say that.
+I have to agree with that. That's correct. Yeah, it really is. It is a passion. It is a- it's something that I really enjoy doing. As a matter of fact, Build Magazine about a month and a half ago quoted me as saying that I would rather have a good storm than a woman. I don't know how true that is, but they did say that.
 
 [00:50:44] Art Bell:  
 Do you stand by that too?

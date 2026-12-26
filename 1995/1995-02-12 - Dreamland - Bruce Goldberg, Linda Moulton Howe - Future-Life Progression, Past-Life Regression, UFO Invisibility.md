@@ -209,7 +209,7 @@ I'm in Los Angeles, right?
 Los Angeles. My advice would be stay on a different frequency.
 
 [00:23:59] Bruce Goldberg:  
-Well, my of course, but my point is that my point is to choose the ideal frequency and stay on that one rather than just say staying off. Just say then staying off all the others. You have to know where you're coming from. You have to know the. You have to have a scorecard with the players on there.
+Well, my of course, but my point is that my point is to choose the ideal frequency and stay on that one rather than just say staying off. Just say then staying off all the others. You have to know where you're coming from. You have to know the- you have to have a scorecard with the players on there.
 
 [00:24:15] Art Bell:  
 Sure.

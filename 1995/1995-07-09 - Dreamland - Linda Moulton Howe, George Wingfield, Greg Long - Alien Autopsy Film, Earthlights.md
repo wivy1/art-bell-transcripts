@@ -691,7 +691,7 @@ So what did you see, sir? Was it a distinct? Describe it.
 [01:16:50] Caller 5:  
 Oh well, it was just well. If I looked out my window, it was just right above the tree tops. And well, I live very close to the water, so we couldn't have been swamp gas because I live not far from the ocean.
 
-And it was well, it looked very far away. It was a really tiny, small ball of light, and it was just a. It wasn't pulsing a flash; it was just solid light.
+And it was well, it looked very far away. It was a really tiny, small ball of light, and it was just a- it wasn't pulsing a flash; it was just solid light.
 
 [01:17:11] Art Bell:  
 And then did it disappear, fly away, or how did it? Or did you just get tired of watching?

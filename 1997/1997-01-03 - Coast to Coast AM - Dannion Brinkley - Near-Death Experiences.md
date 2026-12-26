@@ -1371,7 +1371,7 @@ Well, thousands and thousands and thousands of people wrote me and sent me check
 I know you got buried.
 
 [02:06:44] Dannion Brinkley:  
-Yeah. Think of this, Art, and I'll do it again. You know, I'm better organized now. If they want to buy my book, they can do the. They can write me and send me whatever it was, the $15. But Art, today, I got a letter. I don't know when that show was. I got a letter from a person who had received a tape of that show.
+Yeah. Think of this, Art, and I'll do it again. You know, I'm better organized now. If they want to buy my book, they can do the- they can write me and send me whatever it was, the $15. But Art, today, I got a letter. I don't know when that show was. I got a letter from a person who had received a tape of that show.
 
 [02:07:07] Art Bell:  
 Oh yes.

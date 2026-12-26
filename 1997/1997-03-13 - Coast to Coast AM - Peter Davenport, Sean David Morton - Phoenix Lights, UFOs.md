@@ -1509,7 +1509,7 @@ Eric. I'm going to be in Seattle.
 Oh, great.
 
 [02:56:55] Sean David Morton:  
-I'm going to be up there at the. I'm going to be up there next weekend at the Whole Life Expo, 21st, 22nd, 23rd.
+I'm going to be up there at the- I'm going to be up there next weekend at the Whole Life Expo, 21st, 22nd, 23rd.
 
 [02:57:01] Caller 8 (Eric):  
 Where at?

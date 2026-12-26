@@ -142,7 +142,7 @@ Yeah.
 How important it was?
 
 [00:12:52] Whitley Strieber:  
-Well, there was quite a long article in the New York Times two weeks ago. I can't give the exact date. I don't have it in my head, and I'm not in my office. And apparently, it was everything. It was just a. It read like it was an intelligence debacle of cataclysmic proportions. In fact, the word cataclysmic was even used in the article. In other words, it's an absolute disaster.
+Well, there was quite a long article in the New York Times two weeks ago. I can't give the exact date. I don't have it in my head, and I'm not in my office. And apparently, it was everything. It was just a- it read like it was an intelligence debacle of cataclysmic proportions. In fact, the word cataclysmic was even used in the article. In other words, it's an absolute disaster.
 
 [00:13:18] Art Bell:  
 What do you know of the nature of the information? Do you actually know what kind of stuff?

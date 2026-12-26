@@ -701,7 +701,7 @@ The door, yes.
 Up behind the at the 180 feet up the sloping shaft from
 
 [00:56:30] Art Bell:  
-This was a. This is a metallic door.
+This was a- this is a metallic door.
 
 [00:56:33] Richard C. Hoagland:  
 No, no, no. It's a stone door with two metallic copper handles. One of which has fallen off, intensely corroded.

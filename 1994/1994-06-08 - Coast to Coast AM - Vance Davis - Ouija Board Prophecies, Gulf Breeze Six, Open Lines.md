@@ -2980,7 +2980,7 @@ So that's fine. Let them pass it. They ought to pass it.
 And it's something that the Independent American Party is going to look through here, but I think we're in some cases ought to take it a step further of any type of public meetings of religious basis. Here, the Nevada Citizens Alliance, back in the second week of May, the homosexuals came in and disrupt repeatedly the Nevada Citizens Alliance.
 
 [02:01:50] Art Bell:  
-All right, all right. Thank you. I've got the. I've got the idea. I've got the idea. Well, the law ought to be as strict with regard to that as it is for those that would block abortion clinics, wouldn't you think? Well, sure. I mean, it's argued people block abortion clinics. Why they violate the rights of people who can who would be going to get a legal abortion violate their rights.
+All right, all right. Thank you. I've got the- I've got the idea. I've got the idea. Well, the law ought to be as strict with regard to that as it is for those that would block abortion clinics, wouldn't you think? Well, sure. I mean, it's argued people block abortion clinics. Why they violate the rights of people who can who would be going to get a legal abortion violate their rights.
 
 Well, if you're worshiping and somebody disrupts you, you're violating their rights too, and you're they're violating your rights, your rights to worship peacefully.
 

@@ -2519,7 +2519,7 @@ Oh, it's kind of hard to follow up a couple of calls ago.
 Yeah, that was someone.
 
 [02:31:24] Caller 42:  
-It was. It was horrible. He's a. He's a perfect example of the people who want to censor everything that want to take people like you off the air.
+It was. It was horrible. He's a- he's a perfect example of the people who want to censor everything that want to take people like you off the air.
 
 [02:31:37] Art Bell:  
 Well, look, I don't mind.

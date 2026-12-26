@@ -713,7 +713,7 @@ I started. I only did two shows with him. I only I did only two shows with this 
 So in other words, you removed yourself as interviewer, right? And went back to being station manager because you were beginning to be recognized for doing that kind of work instead of doing what you were doing, which was managing a big TV station.
 
 [00:51:34] John McKinnon:  
-Right. Well, I. No, this is actually. It became a big TV station. It shouldn't have been a. It had no business being a big TV station.
+Right. Well, I. No, this is actually. It became a big TV station. It shouldn't have been a- it had no business being a big TV station.
 
 [00:51:43] Art Bell:  
 Well, it was VHF though. It was Channel Thirteen.

@@ -581,7 +581,7 @@ And they took us to a field that I had never been at that time, and yet later in
 Yes.
 
 [00:58:01] Caller 2 (Chuck):  
-Which in that area there actually was a. It was like a garage where this guy had all these old T-birds.
+Which in that area there actually was a- it was like a garage where this guy had all these old T-birds.
 
 [00:58:06] Art Bell:  
 Yes.

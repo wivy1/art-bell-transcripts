@@ -1970,7 +1970,7 @@ Yeah, I wanted to make a comment on that. That's why.
 Yes.
 
 [01:31:52] Caller 20 (Mike):  
-I'm a. I'm in a law enforcement position, and I talked to a officer up in the Hood River area. This is about a year, maybe a year ago, and he went out on a call and investigated a handprint on the glass of a cabin, was 17 inches long. Right. Now this is secondhand, you know. I just heard it talking in a phone conversation on some other business,
+I'm a- I'm in a law enforcement position, and I talked to a officer up in the Hood River area. This is about a year, maybe a year ago, and he went out on a call and investigated a handprint on the glass of a cabin, was 17 inches long. Right. Now this is secondhand, you know. I just heard it talking in a phone conversation on some other business,
 
 [01:32:16] Art Bell:  
 Right?

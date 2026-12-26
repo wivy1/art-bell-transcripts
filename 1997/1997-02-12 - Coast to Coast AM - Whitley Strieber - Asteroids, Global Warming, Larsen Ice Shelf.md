@@ -1530,7 +1530,7 @@ Yeah, and I just don't understand what the full story is there.
 Essentially, I assume that while you were out on your book tour, because the radio program was running at about the same time, a lot of people, I'm sure, asked you about this.
 
 [02:29:05] Whitley Strieber:  
-Oh yes, every single time I lectured, it, I was asked about it, and I still feel that that the. That the comet may have anomalies connected with it.
+Oh yes, every single time I lectured, it, I was asked about it, and I still feel that that the- that the comet may have anomalies connected with it.
 
 [02:29:16] Art Bell:  
 You bet.

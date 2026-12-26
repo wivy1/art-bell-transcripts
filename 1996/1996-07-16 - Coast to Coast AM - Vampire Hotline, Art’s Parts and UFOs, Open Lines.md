@@ -2062,7 +2062,7 @@ Yeah, I'd like to see what I can do to help put the vampirism thing into a wider
 Sure.
 
 [02:06:02] Caller 25 (Stewart):  
-I'm. I am biased. I'm a. I'm an Anne Rice fan. And if you had a gift so so precious, half the world would want to kill you, destroy you. The other half would would would give anything to have it. And yeah, give anything to have it. I got to calm my heart here for a second.
+I'm. I am biased. I'm a- I'm an Anne Rice fan. And if you had a gift so so precious, half the world would want to kill you, destroy you. The other half would would would give anything to have it. And yeah, give anything to have it. I got to calm my heart here for a second.
 
 [02:06:30] Art Bell:  
 Yes.
@@ -3037,7 +3037,7 @@ Yes.
 I came home and I felt like I was on top of the world, and I couldn't understand why. And I can't. I can't explain the feeling.
 
 [02:41:59] Art Bell:  
-It was the. It was the infusion.
+It was the- it was the infusion.
 
 [02:42:02] Caller 38:  
 It was the transfusion, yeah. And

@@ -3004,7 +3004,7 @@ not even surrounded by the media.
 All right. Well, see. All right then. At least you're being honest. Thank you. I don't think it's fair to call. For one thing, he hasn't even made a decision yet. Has he? So I mean, throw the word.
 
 [02:54:43] Art Bell:  
-They have the ability now. To take one cell. A scraping from under your fingernail. One cell. Maybe even a cell from a dead person. Maybe even a cell from a long dead person. Extract the DNA using the same process they used to get the cloned lamb, and creating an exact duplicate, not close, not a twin, an exact duplicate. You, somebody else, long gone. That's what the. That's what can be done. And I think, frankly, you'd have to be very, very naive to believe they're not already doing it. So, so we've really got a serious situation with this cloning biz. East of the Rockies, you're on the air. Hello.
+They have the ability now. To take one cell. A scraping from under your fingernail. One cell. Maybe even a cell from a dead person. Maybe even a cell from a long dead person. Extract the DNA using the same process they used to get the cloned lamb, and creating an exact duplicate, not close, not a twin, an exact duplicate. You, somebody else, long gone. That's what the- that's what can be done. And I think, frankly, you'd have to be very, very naive to believe they're not already doing it. So, so we've really got a serious situation with this cloning biz. East of the Rockies, you're on the air. Hello.
 
 [02:55:53] Caller 27 (Josie):  
 Hi, Art. This is Josie from Richmond, Virginia.

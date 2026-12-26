@@ -1336,7 +1336,7 @@ Calls them their brother his brothers.
 That's what he calls. That's right. He kisses them too.
 
 [01:52:08] Caller 24 (Mike):  
-Oh yeah, he's a. He must be a different different type of guy.
+Oh yeah, he's a- he must be a different different type of guy.
 
 [01:52:12] Art Bell:  
 I wouldn't.

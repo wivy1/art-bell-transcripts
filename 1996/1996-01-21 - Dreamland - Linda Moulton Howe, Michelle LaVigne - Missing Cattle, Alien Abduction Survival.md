@@ -293,7 +293,7 @@ Yeah, they're all rounded. The doors seem to be like pocket doors. They sort of 
 In other words, it's a seamless kind of architecture.
 
 [00:23:29] Michelle LaVigne:  
-Right. It's almost like a. It just always reminded me of a hot tub, kind of like all molded, like in one big piece.
+Right. It's almost like a- it just always reminded me of a hot tub, kind of like all molded, like in one big piece.
 
 [00:23:34] Art Bell:  
 Yeah. That's good.

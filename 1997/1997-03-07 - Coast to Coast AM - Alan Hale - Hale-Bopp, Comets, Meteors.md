@@ -3381,7 +3381,7 @@ Yeah. No.
 I don't think so.
 
 [03:02:06] Caller 29 (JJ):  
-Well, I've got a. I've just created a new Art Bell fan that was wanting me to ask you something about it, and apparently he knows something about this, but it sounds sounds kind of interesting.
+Well, I've got a- I've just created a new Art Bell fan that was wanting me to ask you something about it, and apparently he knows something about this, but it sounds sounds kind of interesting.
 
 [03:02:19] Art Bell:  
 Well, have him call me.
