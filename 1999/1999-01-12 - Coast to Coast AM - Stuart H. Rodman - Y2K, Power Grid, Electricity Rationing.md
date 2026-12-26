@@ -2798,7 +2798,7 @@ And one of the things that might get disrupted would be the banking system.
 Right.
 
 [02:38:50] Art Bell:  
-And so I guess it's pretty much of a no brainer.
+And so I guess it's pretty much of a no-brainer.
 
 [02:38:54] Caller 20 (Troy):  
 Right. To steer clear of that.

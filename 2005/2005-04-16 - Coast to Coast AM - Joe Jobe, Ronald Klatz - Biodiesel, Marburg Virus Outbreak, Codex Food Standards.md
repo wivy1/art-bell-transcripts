@@ -519,7 +519,7 @@ To give you more accurate numbers, as of from the World Health Organization on A
 That's horrible. And that doesn't mean that those are left will not die. It doesn't obviously break down the conditions. Maybe they
 
 [00:54:44] Ronald Klatz:  
-Just and there's a long recovery to this as well. I mean, it affects. It really does wreaks havoc with the internal organs of the body, the pancreas, the liver. So you know, this is not something that's going to be so wonderful to recover from either. So just because it didn't kill you, doesn't mean that you're scot free. So
+Just and there's a long recovery to this as well. I mean, it affects. It really does wreaks havoc with the internal organs of the body, the pancreas, the liver. So you know, this is not something that's going to be so wonderful to recover from either. So just because it didn't kill you, doesn't mean that you're scot-free. So
 
 [00:55:00] Art Bell:  
 If you if you're lucky enough to be among the 1 or 2 or 5% that doesn't die, and that that's your odds are horrible. I mean, it's so if it does kill you, laying it right out on the table, what happens to your body? What does it do?

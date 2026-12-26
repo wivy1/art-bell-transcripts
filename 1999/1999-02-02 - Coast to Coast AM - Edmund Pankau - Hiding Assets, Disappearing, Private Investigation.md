@@ -1216,7 +1216,7 @@ I used to. I used to have a staff of more than 60 people, and a couple years ago
 Which is mostly the opposite of what you did do.
 
 [01:10:05] Edmund Pankau:  
-To a good degree, I still teach a lot, and I've got a lot of people that I've helped put their lives back together. Give you a for instance, I had a woman who had to find her ex husband because their daughter needed a bone marrow transplant.
+To a good degree, I still teach a lot, and I've got a lot of people that I've helped put their lives back together. Give you a for instance, I had a woman who had to find her ex-husband because their daughter needed a bone marrow transplant.
 
 [01:10:21] Art Bell:  
 Oh boy!

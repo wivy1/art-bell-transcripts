@@ -2770,7 +2770,7 @@ Are the number of mainstream theologians who, as Mike has been saying all night,
 If all of this is true, then Brookings was wrong then and is wrong now. Because I don't think that much has changed.
 
 [02:40:12] Michael Heiser:  
-It's a matter of degree. I mean, Brooky, it's not an either or. This is the either or fallacy. Either Brookings is right or it's wrong. Why can't the answer be yes? Okay, yeah, there are people who would react the way Brookings does. I mean, that is a no brainer. I mean, it's just they're going to be that way.
+It's a matter of degree. I mean, Brooky, it's not an either or. This is the either or fallacy. Either Brookings is right or it's wrong. Why can't the answer be yes? Okay, yeah, there are people who would react the way Brookings does. I mean, that is a no-brainer. I mean, it's just they're going to be that way.
 
 [02:40:29] Richard C. Hoagland:  
 All right. Question is how much. If the world hasn't changed since 1950, what the heck are we doing here?

@@ -335,7 +335,7 @@ You mean adoption?
 Adoption. Excuse me.
 
 [00:33:16] Art Bell:  
-All right. Thank you very much. Well, the answer is it could be. The answer is it could be. But the latter is done in the name of the former, rather done in the name of choice. And in my opinion, it's carrying choice too far. I believe in the life of the mother because then you have a choice. I mean, it's a life versus a life. Hardly any contest there. Kind of an, excuse the expression, no brainer. That's gross. It is though. Not something you have to think very hard about. Done for lesser reasons. The answers don't come so easily, do they? Wildcard line, you're on the air.
+All right. Thank you very much. Well, the answer is it could be. The answer is it could be. But the latter is done in the name of the former, rather done in the name of choice. And in my opinion, it's carrying choice too far. I believe in the life of the mother because then you have a choice. I mean, it's a life versus a life. Hardly any contest there. Kind of an, excuse the expression, no-brainer. That's gross. It is though. Not something you have to think very hard about. Done for lesser reasons. The answers don't come so easily, do they? Wildcard line, you're on the air.
 
 [00:34:03] Caller 8 (Mike):  
 Hello, Art.

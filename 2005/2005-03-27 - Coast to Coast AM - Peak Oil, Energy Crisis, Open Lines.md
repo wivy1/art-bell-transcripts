@@ -114,7 +114,7 @@ Hi. Hi. Excellent topic you have tonight. Art, it's Robert from Los Angeles.
 Yes, sir.
 
 [00:28:25] Caller 2 (Robert):  
-Yeah, I mean this is sort of a no brainer. Our government's being run by the oil corporations. I mean, Ronald Reagan was funded by our oil, and the Bush administration, the Mobil, ExxonMobil, that's tied in deep with, and all this is just just taking advantage of us.
+Yeah, I mean this is sort of a no-brainer. Our government's being run by the oil corporations. I mean, Ronald Reagan was funded by our oil, and the Bush administration, the Mobil, ExxonMobil, that's tied in deep with, and all this is just just taking advantage of us.
 
 [00:28:44] Art Bell:  
 Well, sir, oil is propelling our nation. These presidents have to be oil presidents right now, anyway. Yeah. Until it's gone, and then we're going to need somebody else.

@@ -503,7 +503,7 @@ Very difficult. One of I've been on a number of hotlines over the years. Startin
 I remember.
 
 [00:36:01] Candice DeLong:  
-And my last one was the Unabom investigation. And people do turn in their weird brothers and their ex husband that was missing alimony payment.
+And my last one was the Unabom investigation. And people do turn in their weird brothers and their ex-husband that was missing alimony payment.
 
 [00:36:09] Art Bell:  
 Yeah.

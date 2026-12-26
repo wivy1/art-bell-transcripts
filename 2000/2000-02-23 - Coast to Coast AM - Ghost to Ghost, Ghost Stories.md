@@ -1017,7 +1017,7 @@ You know, because
 I mean. No, I wouldn't tell her that either. Had she been very close to her grandma?
 
 [01:05:40] Caller 7 (Ken):  
-Yes, she was very close to her grandmother. Last two years, her grandma was alive. She was living with my ex wife. She was very sick, and my daughter helped take care of her.
+Yes, she was very close to her grandmother. Last two years, her grandma was alive. She was living with my ex-wife. She was very sick, and my daughter helped take care of her.
 
 [01:05:53] Art Bell:  
 Huh.

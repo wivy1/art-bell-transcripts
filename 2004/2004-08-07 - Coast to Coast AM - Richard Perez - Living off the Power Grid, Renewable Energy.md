@@ -1092,7 +1092,7 @@ Oh, that would give you roughly double the insulation that you had before. Depen
 That's very impressive.
 
 [01:10:41] Richard Perez:  
-And so, insulation is a two edged sword. Not only does it save you heat in the winter, but it reduces your summer cooling load, which is critical in areas like where you live, Art, and in the South. And so, insulation is not just for people who live in the freezing north. It's for people who also live where it gets hotter than hell in the summer. And you don't have to stop with R19. You can go beyond that.
+And so, insulation is a two-edged sword. Not only does it save you heat in the winter, but it reduces your summer cooling load, which is critical in areas like where you live, Art, and in the South. And so, insulation is not just for people who live in the freezing north. It's for people who also live where it gets hotter than hell in the summer. And you don't have to stop with R19. You can go beyond that.
 
 [01:11:09] Art Bell:  
 Now, any, I mean, obviously, you know, each situation is going to vary. But is there a way to understand the expense involved in doing this? If you were, say, replacing your siding, how much more am I going to spend?

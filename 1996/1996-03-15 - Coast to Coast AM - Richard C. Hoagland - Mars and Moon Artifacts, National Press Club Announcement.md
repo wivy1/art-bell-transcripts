@@ -145,7 +145,7 @@ And what we've uncovered is that there's a lot more photographs they took that w
 All right.
 
 [00:15:59] Richard C. Hoagland:  
-With appropriate captions, I uploaded it to Keith Rowland this afternoon. It is sitting there, attached with a little graphic to our press release vis a vis the press club briefing next Tuesday, next Thursday, and people can, you know, I'll get these dates straight eventually. People can, you know,
+With appropriate captions, I uploaded it to Keith Rowland this afternoon. It is sitting there, attached with a little graphic to our press release vis-a-vis the press club briefing next Tuesday, next Thursday, and people can, you know, I'll get these dates straight eventually. People can, you know,
 
 [00:16:18] Art Bell:  
 Download it. People can download it, I guess.

@@ -1466,7 +1466,7 @@ KDWN, sorry, K-Dawn.
 That's right.
 
 [02:23:24] Caller 4:  
-Hey, I just wanted to let you know. First of all, real quick thoughts on mad cow disease from living experience. We just lost my mother in law last year of it. 20/20. 20/20. I also said tonight that it wasn't here yet. They were interviewing people in Europe. You know, my mother in law had a brain biopsy done. She was diagnosed with CJD, Creutzfeldt-Jakob disease. Actually, CDC actually came out to the hospital and took a look at her and quarantined off her room, and we weren't even allowed to visit her for at least 24 hours.
+Hey, I just wanted to let you know. First of all, real quick thoughts on mad cow disease from living experience. We just lost my mother-in-law last year of it. 20/20. 20/20. I also said tonight that it wasn't here yet. They were interviewing people in Europe. You know, my mother-in-law had a brain biopsy done. She was diagnosed with CJD, Creutzfeldt-Jakob disease. Actually, CDC actually came out to the hospital and took a look at her and quarantined off her room, and we weren't even allowed to visit her for at least 24 hours.
 
 [02:23:57] Art Bell:  
 Really?

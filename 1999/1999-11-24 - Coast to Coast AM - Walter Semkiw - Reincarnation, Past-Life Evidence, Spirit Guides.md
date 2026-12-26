@@ -1097,13 +1097,13 @@ And basically, when I was married, I told you before that you know we instantane
 Right?
 
 [01:38:17] Walter Semkiw:  
-And it was extremely painful. And then finally, I just realized this isn't working, and I finally was the one who decided to get out of the marriage. And as I had mentioned, I didn't get into this past life research until after my divorce. Well, when I started to do the past life research, I realized that my ex wife was my son in the past in the past lifetime.
+And it was extremely painful. And then finally, I just realized this isn't working, and I finally was the one who decided to get out of the marriage. And as I had mentioned, I didn't get into this past life research until after my divorce. Well, when I started to do the past life research, I realized that my ex-wife was my son in the past in the past lifetime.
 
 [01:38:44] Art Bell:  
 What?
 
 [01:38:45] Walter Semkiw:  
-Yeah, my ex wife was my son, and in that lifetime, he had done some bad things, squandered money, and you know, there were some reasons, good reasons for me to be very upset, but what happened is I sort of basically disowned her or disowned him, rejected
+Yeah, my ex-wife was my son, and in that lifetime, he had done some bad things, squandered money, and you know, there were some reasons, good reasons for me to be very upset, but what happened is I sort of basically disowned her or disowned him, rejected
 
 [01:39:05] Art Bell:  
 In a past life

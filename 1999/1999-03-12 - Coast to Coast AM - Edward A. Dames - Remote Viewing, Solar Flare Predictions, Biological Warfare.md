@@ -839,7 +839,7 @@ That happened, and the Israelis are still they right now as we speak. They're in
 Right.
 
 [01:08:38] Edward A. Dames:  
-And they're still in there attacking Israel oppositions. So that's their counter attack. I need to just tangentially mention to you. I wanted to do a couple of cross checks vis a vis biological warfare, and so I ran as a technical remote viewing cue the idea of the next bio weapon.
+And they're still in there attacking Israel oppositions. So that's their counter attack. I need to just tangentially mention to you. I wanted to do a couple of cross checks vis-a-vis biological warfare, and so I ran as a technical remote viewing cue the idea of the next bio weapon.
 
 [01:08:59] Art Bell:  
 Okay.

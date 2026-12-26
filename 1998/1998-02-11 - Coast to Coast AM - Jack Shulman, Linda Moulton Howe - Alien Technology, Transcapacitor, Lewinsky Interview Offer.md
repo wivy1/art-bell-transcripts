@@ -899,7 +899,7 @@ Sure.
 And this event happening out of the blue, and we've been in that facility five, seven, eight years, never once something like this.
 
 [01:31:05] Art Bell:  
-At this point, you're probably concerned for your physical well being.
+At this point, you're probably concerned for your physical well-being.
 
 [01:31:08] Jack Shulman:  
 Well, I can tell you that at that particular moment, I wasn't certain what was going on, so I can tell you I called each of my family members and loved ones to see if anything had happened in their homesteads and to make certain that they were okay. Of course. With local police in each town and said you knew me and said look, you know my mother and father are alone. Could you perhaps just check to see if everything's all right. So I worried at first about them, and then I started worrying a little bit about my staff and myself.

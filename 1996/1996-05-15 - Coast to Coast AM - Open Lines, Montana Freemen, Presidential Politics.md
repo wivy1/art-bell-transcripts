@@ -286,7 +286,7 @@ Switzer.
 Yes.
 
 [00:36:38] Caller 6 (Lonnie):  
-Walked out of a grand jury, scot free today.
+Walked out of a grand jury, scot-free today.
 
 [00:36:43] Art Bell:  
 Really?
@@ -2533,7 +2533,7 @@ Yeah,
 I think it's kind of obvious at what he's scared of, but why is he scared like that? And he's got to be the first president that ever had to worry about something like this.
 
 [02:27:23] Art Bell:  
-Well, I'm not sure that's true. Actually, I'm not sure that's true at all, and I don't think it is unusual that you would want your audience in a political speech to not have their guns loaded. So I don't think that's a problem, and I think it's a reasonable request that the guns be unloaded. But I'll say this, and I do really sincerely mean this. Bob Dole has been in a war. Bob Dole knows what a war is better than most of us do, and I would feel a damn sight more secure with Bob Dole at the reins, commander in chief wise than I ever would with Bill Clinton. Bill Clinton, as commander in chief, has scared the hell out of me. Bill Clinton is, for various reasons, more likely to do something extreme and make a terrible mistake than Bob Dole ever would. I trust that Bob Dole would judiciously use U.S. power and use it properly, far far more than I trust that Bill Clinton would do so. And that's an easy one. That's a no brainer. Wildcard line, you're on the air. Hello.
+Well, I'm not sure that's true. Actually, I'm not sure that's true at all, and I don't think it is unusual that you would want your audience in a political speech to not have their guns loaded. So I don't think that's a problem, and I think it's a reasonable request that the guns be unloaded. But I'll say this, and I do really sincerely mean this. Bob Dole has been in a war. Bob Dole knows what a war is better than most of us do, and I would feel a damn sight more secure with Bob Dole at the reins, commander in chief wise than I ever would with Bill Clinton. Bill Clinton, as commander in chief, has scared the hell out of me. Bill Clinton is, for various reasons, more likely to do something extreme and make a terrible mistake than Bob Dole ever would. I trust that Bob Dole would judiciously use U.S. power and use it properly, far far more than I trust that Bill Clinton would do so. And that's an easy one. That's a no-brainer. Wildcard line, you're on the air. Hello.
 
 [02:29:04] Caller 40:  
 Yes. Now you say you're pretty good at voices, Art Bell.

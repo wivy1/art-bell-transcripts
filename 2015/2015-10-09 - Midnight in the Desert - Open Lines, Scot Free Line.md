@@ -701,7 +701,7 @@ Art. Well, I'm not sure what I can say, so I'll be cautious here. But okay, I ac
 Yes, if you're not calling about something you got away with scot-free, then you're on a wrong line.
 
 [00:48:55] Caller 9:  
-Well, no, no. Here's what I want to tell you about. I go to Vegas, I gamble, and I encountered the third largest killer beehive in the history of Las Vegas, and I got away with just a few stings. I think it was in excess of 35,000 bees in the hive. I just thought I don't know if that gets away with scot free or not, but it was a very, very unusual engagement, and I didn't know whether you wanted to hear that or not. So
+Well, no, no. Here's what I want to tell you about. I go to Vegas, I gamble, and I encountered the third largest killer beehive in the history of Las Vegas, and I got away with just a few stings. I think it was in excess of 35,000 bees in the hive. I just thought I don't know if that gets away with scot-free or not, but it was a very, very unusual engagement, and I didn't know whether you wanted to hear that or not. So
 
 [00:49:20] Art Bell:  
 You did. You hit or kick this beehive or what?

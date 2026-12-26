@@ -970,7 +970,7 @@ Less complicated for one thing. It's hard for people to understand a scoring sys
 Right, one more question. You were talking about the marijuana and the cig, and I was thinking, I was, I mean, do you think really believe that cigarettes, if they, I mean that that seems everybody's. I mean, there's a lot of people using cigarettes, and I can't imagine.
 
 [02:09:07] Art Bell:  
-All right, well that'll be that's a no brainer. I'm sure for Harry, Bob Dole got in a great deal of trouble with Katie Couric over this, and now human cigarettes are going to be following the Dole campaign everywhere.
+All right, well that'll be that's a no-brainer. I'm sure for Harry, Bob Dole got in a great deal of trouble with Katie Couric over this, and now human cigarettes are going to be following the Dole campaign everywhere.
 
 [02:09:19] Harry Browne:  
 And this is the most amazing issue I've seen in years. When I was 18 years old and started smoking, there were people all over me saying, "Don't you know those are coffin nails?" I mean, this was back in the early 1950s, before there even was a Surgeon General. And now they're saying, "My gosh, you know, if it weren't for the federal government, nobody would know that tobacco and and cigarettes are could be harmful to your health."

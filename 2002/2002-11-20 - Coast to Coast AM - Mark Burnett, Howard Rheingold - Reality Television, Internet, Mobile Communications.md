@@ -1095,7 +1095,7 @@ After 9/11, one of the largest mobile carriers in England is Virgin. Virgin reve
 Wow.
 
 [01:39:27] Howard Rheingold:  
-So we now have devices that not only know who you are, but where you are. Now, of course, I think this is all. Technologies are double edged swords.
+So we now have devices that not only know who you are, but where you are. Now, of course, I think this is all. Technologies are double-edged swords.
 
 [01:39:37] Art Bell:  
 Well, so do you either participate in this technology, sort of saying, "All right, let me just sign off my Fourth Amendment rights here. Give me my cell phone. Give me my PDA. Give me my two gig laptop, and let me sign away Fourth Amendment rights." Or else, do you rebel and not participate, and become one of the poor, the information poor, and then and in reality the real poor too, because you won't have any money.

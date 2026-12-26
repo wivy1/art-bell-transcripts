@@ -199,7 +199,7 @@ You couldn't find one out. We counted, I think, fifty fifty-two Mexicans in Cali
 Oh my goodness! All right, my friend, thank you very much. Officially recorded as prediction number five.
 
 [00:28:22] Caller 6 (David):  
-My prediction here. I think right now what's going to happen, since it's a pretty much no brainer. I think that what's going to happen is through 2007, maybe sooner than later, that somebody in Democratic Party in the Senate will lose their seat, and it'll be taken over by Republican power. So the Senate will probably be taken back by the Republicans, and mysteriously, when that happens, the price of oil will shoot up real quick.
+My prediction here. I think right now what's going to happen, since it's a pretty much no-brainer. I think that what's going to happen is through 2007, maybe sooner than later, that somebody in Democratic Party in the Senate will lose their seat, and it'll be taken over by Republican power. So the Senate will probably be taken back by the Republicans, and mysteriously, when that happens, the price of oil will shoot up real quick.
 
 [00:28:46] Art Bell:  
 Now wait a minute. Didn't you predict sightings tripling?

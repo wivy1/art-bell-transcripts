@@ -1507,7 +1507,7 @@ He's going to do that this spring. Weren't you listening?
 Oh yeah, I was listening, and that's what bothers me. There's so many outlets. I guess it's the onslaught that I find troublesome. So many people at one time.
 
 [02:09:03] Art Bell:  
-Well, I think though he's right. Thank you for the call. Safety in numbers. I think Doctor Greer is exactly right. Safety in numbers. I would not expect him to name people willy nilly tonight in the interview. I think that would be very irresponsible. If you listen carefully to what his objective was, it is to get a lot of people of great character who are vetted, who can go before congressional sources under sworn conditions, and give testimony and break this whole thing open. No, I think he's on exactly the right track. Exactly the right track. Wildcard line, you're on the air. Hi.
+Well, I think though he's right. Thank you for the call. Safety in numbers. I think Doctor Greer is exactly right. Safety in numbers. I would not expect him to name people willy-nilly tonight in the interview. I think that would be very irresponsible. If you listen carefully to what his objective was, it is to get a lot of people of great character who are vetted, who can go before congressional sources under sworn conditions, and give testimony and break this whole thing open. No, I think he's on exactly the right track. Exactly the right track. Wildcard line, you're on the air. Hi.
 
 [02:09:45] Caller 14:  
 Good morning, Art.

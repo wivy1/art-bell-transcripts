@@ -118,7 +118,7 @@ Yes, with an eyedropper.
 Ah.
 
 [00:11:33] Neil Slade:  
-And I- and what had happened was, you know, he beheaded the chicken and he tried to get- tried to leave, like you said, most of the neck on because his mother in law liked the neck. Now I'm certainly not suggesting people try this with their chicken. Well, I mean, like you said, they tried to do it again
+And I- and what had happened was, you know, he beheaded the chicken and he tried to get- tried to leave, like you said, most of the neck on because his mother-in-law liked the neck. Now I'm certainly not suggesting people try this with their chicken. Well, I mean, like you said, they tried to do it again
 
 [00:11:57] Art Bell:  
 And didn't do it.

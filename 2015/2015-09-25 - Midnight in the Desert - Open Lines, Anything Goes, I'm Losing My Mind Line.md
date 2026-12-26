@@ -2154,7 +2154,7 @@ Well, the thing that concerns me is the bankruptcies. He's declared bankruptcies
 Well, he says though that they were positive bankruptcies that he did it at just the right time. He got out of Atlantic City at just the right time, and so he's proud of that.
 
 [01:47:49] Caller 26 (Chelsea):  
-Taking business classes right now, and we just had the CEO of a furniture company come and talk to us about bankruptcies and why you don't want to declare bankruptcy. And it's just you know it's bad for everybody. The people that are lending you supplies, and it doesn't just affect. It's not like the person that say it's a company and they declare bankruptcy. Well, it's not just them getting away scot free and everybody's happy. It's
+Taking business classes right now, and we just had the CEO of a furniture company come and talk to us about bankruptcies and why you don't want to declare bankruptcy. And it's just you know it's bad for everybody. The people that are lending you supplies, and it doesn't just affect. It's not like the person that say it's a company and they declare bankruptcy. Well, it's not just them getting away scot-free and everybody's happy. It's
 
 [01:48:21] Art Bell:  
 Well, a lot of bad things happen when you declare bankruptcy. I mean, people are suddenly out of work, out of jobs. Yeah, maybe you walk away at the right time, but see, Donald's going to be real upset with me for this. But the fact is that it impacts

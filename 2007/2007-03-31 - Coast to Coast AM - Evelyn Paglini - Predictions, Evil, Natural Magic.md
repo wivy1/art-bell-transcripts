@@ -786,7 +786,7 @@ Now, as a medium, that means, though, Evelyn, that an object in some ways stores
 Yes, and it can talk to you. That's why they have picked up the rocks of Pompeii and actually heard the screams and seen the images. And that is why there are so many times mediums will use that, as I have in missing person and murder cases. Because they will pick up the objects of the victim, and they will be able to perceive images and scenes of what was happening to that victim at that time.
 
 [01:11:28] Art Bell:  
-I don't know if I would want that ability. I, you know, I'm sure, Evelyn, that's a two edged sword, isn't it? I mean,
+I don't know if I would want that ability. I, you know, I'm sure, Evelyn, that's a two-edged sword, isn't it? I mean,
 
 [01:11:35] Evelyn Paglini:  
 Yeah, it is. That's why I got away from getting involved with missing person and murder cases. Too many with the children. In fact,
@@ -1428,7 +1428,7 @@ That's fine. I respect you. It's okay. Thank you. Thank you.
 All right. Thank you. Thank you very much, Evelyn. If you don't know who's send who's doing this to you, is there a way to discern the name or find the person who's doing it?
 
 [02:05:33] Evelyn Paglini:  
-Usually, I have found from my clients that when they are doing the black reverse image candle, especially on their second night of meditation, an image of the individual who's actually the perpetrator does show up. But the way I've designed it, in case they really truly believe it could be their sister in law or mother in law, I want no innocent person ever to receive anything negative, so the way I've designed it, it is only that person which has wished ill will or harm is the recipient. If you're going to send it back at all,
+Usually, I have found from my clients that when they are doing the black reverse image candle, especially on their second night of meditation, an image of the individual who's actually the perpetrator does show up. But the way I've designed it, in case they really truly believe it could be their sister-in-law or mother-in-law, I want no innocent person ever to receive anything negative, so the way I've designed it, it is only that person which has wished ill will or harm is the recipient. If you're going to send it back at all,
 
 [02:06:10] Art Bell:  
 Okay. Daryl in Missouri, you're on with Evelyn.

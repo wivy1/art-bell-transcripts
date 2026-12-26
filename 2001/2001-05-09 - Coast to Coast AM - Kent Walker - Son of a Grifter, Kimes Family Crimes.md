@@ -2765,7 +2765,7 @@ No, I never get that last, last one of it. The reason, one main reason I call ca
 Yes, sir.
 
 [03:08:09] Caller 20 (Bernard):  
-I had my mother in law. First mother in law was like that way. She ran scam all over the countryside around the Jersey and Virginia area, and One thing that I found is the I was going to ask him if his father was very passive because her husband was sweetest guy you ever wanted to. He was not involved with that thing at all, but and he was very passive.
+I had my mother-in-law. First mother-in-law was like that way. She ran scam all over the countryside around the Jersey and Virginia area, and One thing that I found is the I was going to ask him if his father was very passive because her husband was sweetest guy you ever wanted to. He was not involved with that thing at all, but and he was very passive.
 
 [03:08:38] Art Bell:  
 Very passive, huh?

@@ -299,7 +299,7 @@ Yeah. Well, yeah. I mean, I was basically more or less, basically told them, hey
 Anyway, you got away with them, right?
 
 [00:22:37] Michael Marcum:  
-Obviously, I ended up doing the most time, but they didn't get off scot free.
+Obviously, I ended up doing the most time, but they didn't get off scot-free.
 
 [00:22:41] Art Bell:  
 I see. Yeah, you did do some time. There's no question about that. So you got these transformers, and you got them back to your what apartment?

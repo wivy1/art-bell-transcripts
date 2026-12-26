@@ -2561,7 +2561,7 @@ It's an interesting time with radio and the various you know companies gobbling 
 Oh yeah.
 
 [02:12:56] Caller 16:  
-I'm not sure it's all bad or all good. There, it's a two edged sword.
+I'm not sure it's all bad or all good. There, it's a two-edged sword.
 
 [02:13:01] Art Bell:  
 I will tell you this though, by survey, we've got gazillions more truckers that listen to this show than any of the truckers networks. Period.

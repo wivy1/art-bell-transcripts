@@ -1597,7 +1597,7 @@ The disease, yeah, was going. Well, I had a three-year respite because my brothe
 Slowed it up.
 
 [01:24:59] Claire Sylvia:  
-Yeah, yeah. I was at the use of that drug, which then gave those three years gave me time to get things in order with my teenage daughter, figuring out what you know what would what we would do in case I didn't make it through her high school years, where she would want to live. I was very honest with her. Brought in her father, my ex husband, and a psycho spiritual healer. We talked about things. I taught her about bank accounts and all kinds of things that she needed to know.
+Yeah, yeah. I was at the use of that drug, which then gave those three years gave me time to get things in order with my teenage daughter, figuring out what you know what would what we would do in case I didn't make it through her high school years, where she would want to live. I was very honest with her. Brought in her father, my ex-husband, and a psycho spiritual healer. We talked about things. I taught her about bank accounts and all kinds of things that she needed to know.
 
 [01:25:34] Art Bell:  
 Life about life, and

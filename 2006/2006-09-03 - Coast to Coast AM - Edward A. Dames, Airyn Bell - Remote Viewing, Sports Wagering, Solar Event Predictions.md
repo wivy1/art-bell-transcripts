@@ -1370,7 +1370,7 @@ I've gone to different one of his workshops in Los Angeles.
 And your brother what was killed, or you believe he was killed, or what?
 
 [02:30:26] Caller 21:  
-My former sister in law murdered my brother. I went out there and spent several months looking into things. Found out that she murdered my brother.
+My former sister-in-law murdered my brother. I went out there and spent several months looking into things. Found out that she murdered my brother.
 
 [02:30:35] Art Bell:  
 I see. Okay, so you've been looking yourself. In other words, you took the training.

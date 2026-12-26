@@ -2177,7 +2177,7 @@ Agree with that either. Ah, I don't think that's right. Ah, just don't feel that
 Okay, you have every right to feel that way, and I'm sure that you are joined by many, many other people. And I don't know how you answer somebody like that, Brian. How do you?
 
 [02:51:23] Brian Shock:  
-Well, I mean, I have to agree to some extent. Technology is always a double edged sword. It can cause benefits. It can cause hazards, and we have to deal with that as we go along. But we don't deal with it by ignoring it. We don't deal with it by putting our heads in the sand and hoping it'll go away. Because if we're not doing something, if we're not looking into it, then someone else certainly will. Cryonics is really just an extension of medicine. At least I hope that's what it is.
+Well, I mean, I have to agree to some extent. Technology is always a double-edged sword. It can cause benefits. It can cause hazards, and we have to deal with that as we go along. But we don't deal with it by ignoring it. We don't deal with it by putting our heads in the sand and hoping it'll go away. Because if we're not doing something, if we're not looking into it, then someone else certainly will. Cryonics is really just an extension of medicine. At least I hope that's what it is.
 
 [02:52:01] Art Bell:  
 And maybe we can deal with it by putting our heads in

@@ -1733,7 +1733,7 @@ We'd never see it coming.
 Never see it coming. All of a sudden, you wake up and you have this destroyed city. What do you do?
 
 [02:01:53] Art Bell:  
-I don't. Well, because you don't know who sent this, I'm trying to imagine that actually occurring. Because you don't know who fired the missile that you suspect, you couldn't just willy nilly dispatch a couple of ICBMs and destroy some of your most unfavorite people. Or could you?
+I don't. Well, because you don't know who sent this, I'm trying to imagine that actually occurring. Because you don't know who fired the missile that you suspect, you couldn't just willy-nilly dispatch a couple of ICBMs and destroy some of your most unfavorite people. Or could you?
 
 [02:02:12] Peter Ward:  
 Or could you? The pressure was certainly on to do something. If you're a leader who has to show decisiveness, we've been attacked. We've been attacked. I mean, that's what it would be. Do something quickly. Certainly, the military would go to full-scale alert, and then you always have a greater problem than a further accident. You know, it's going to be provocation. Somebody does something. Somebody does something, and so it is a dangerous scenario, and it is a totally natural scenario.
