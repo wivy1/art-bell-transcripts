@@ -509,7 +509,7 @@ as being one of the most secret companies in the U.S.
 I recall, yes.
 
 [01:08:33] Nicholas J. Begich:  
-It has $2.1 billion in annual sales, most of which one point eight billion is for security agencies, CIA, NSA, military intelligence, and eight hundred million of that are black projects, so secret even the Congress doesn't know what they're for.
+It has $2.1 billion in annual sales, most of which 1.8 billion is for security agencies, CIA, NSA, military intelligence, and eight hundred million of that are black projects, so secret even the Congress doesn't know what they're for.
 
 [01:08:50] Art Bell:  
 Wow!

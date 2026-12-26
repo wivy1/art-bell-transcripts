@@ -274,7 +274,7 @@ I'm in Upland, California. That's about an hour out of Los Angeles.
 Okay.
 
 [00:34:19] Caller 6:  
-We didn't feel an earthquake here tonight. Three point one is kind of small, though.
+We didn't feel an earthquake here tonight. 3.1 is kind of small, though.
 
 [00:34:22] Art Bell:  
 It is, yes.

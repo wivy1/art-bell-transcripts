@@ -973,7 +973,7 @@ I know
 very circumspect that there's something else going on. But I think we're going to know very soon, in short order, that there may be something more to this asteroid or comet or whatever it is. Well,
 
 [01:40:26] Art Bell:  
-the scientists are saying it will miss Earth by one point five AU or some such.
+the scientists are saying it will miss Earth by 1.5 AU or some such.
 
 [01:40:31] Dr. Rod Lewis:  
 Yeah, they're talking about one astronomical unit missing us, but that's on pass, if it's a periodic comet, and also there's some questions about what's going to happen as far.

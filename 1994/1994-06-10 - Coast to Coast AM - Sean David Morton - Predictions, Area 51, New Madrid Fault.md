@@ -1459,7 +1459,7 @@ Okay, reading I asked sir, if Spokane has got a lot of volcanic old rock around 
 Well, it's not earthquake. What I was saying early in the program is the fact that that the quakes that Klamath Falls and those areas are having, those aren't real earthquakes. Those are expansions and contractions of the magma flues that run from Rainier down to Mount St. Helens, down to Hood, Lassen, Mount Shasta, and then go all the way down the center part of California, ending up. Well, then they go down into Mammoth, and then those go all the way down into into Mexico, specifically Mount Mount Popocatépetl in Mexico, all the way in southern Mexico.
 
 [02:02:11] Caller 8 (Al):  
-Well, you know, Idaho had an earthquake last week. You know, five point five.
+Well, you know, Idaho had an earthquake last week. You know, 5.5.
 
 [02:02:15] Sean David Morton:  
 Where was this?

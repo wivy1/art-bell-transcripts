@@ -1378,7 +1378,7 @@ By law. Well, somewhere along the line, I was sitting next to the press relation
 Right,
 
 [02:02:32] Art Bell:  
-On the Concorde, you can sit there and watch it from your seat. And we're out over the Midwest, someplace or another, and apparently, some commercial airliner was above or below or roughly on the same course and toyed a bit with the Concorde, and the pilot couldn't resist. And all of a sudden, we all saw the Mach meter go to one point oh one, one point oh two, and we definitely broke the sound barrier over the Midwest, and we weren't supposed to. And I asked the press relations guy about it, and he told me the story about the commercial airliner because I hadn't seen it. And he said, "We're probably going to get fined for that. Don't tell anybody." So here I am, not telling anybody.
+On the Concorde, you can sit there and watch it from your seat. And we're out over the Midwest, someplace or another, and apparently, some commercial airliner was above or below or roughly on the same course and toyed a bit with the Concorde, and the pilot couldn't resist. And all of a sudden, we all saw the Mach meter go to 1.01, 1.02, and we definitely broke the sound barrier over the Midwest, and we weren't supposed to. And I asked the press relations guy about it, and he told me the story about the commercial airliner because I hadn't seen it. And he said, "We're probably going to get fined for that. Don't tell anybody." So here I am, not telling anybody.
 
 [02:03:16] Martin Caidin:  
 If nobody filed a complaint, there wouldn't be anything happening to it. Was the Concorde in a climb at that time?
