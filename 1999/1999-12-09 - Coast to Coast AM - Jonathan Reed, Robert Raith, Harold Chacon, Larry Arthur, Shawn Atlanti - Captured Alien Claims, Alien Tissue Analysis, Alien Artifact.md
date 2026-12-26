@@ -1940,7 +1940,7 @@ But I was not thinking clearly, and I picked it up and I looked at it and I thou
 What happened? Is that one of the things that was stolen from your house?
 
 [02:35:18] Jonathan Reed:  
-No, it's not. It's one of the things that I took after all this happened, when this event was taking place, and after I left my house in Chamblees, I had sent this away. This was something that I had literally mailed away to myself somewhere else, and I needed to get it looked at and get it verified.
+No, it's not. It's one of the things that I took after all this happened, when this event was taking place, and after I left my house in shambles, I had sent this away. This was something that I had literally mailed away to myself somewhere else, and I needed to get it looked at and get it verified.
 
 [02:35:44] Art Bell:  
 Of course.
@@ -1976,16 +1976,28 @@ Yes. With me.
 Oh, now that's new. I had not heard that. All right. So you went to Japan with the object.
 
 [02:36:23] Jonathan Reed:  
-And I showed it to some very secure people in Japan. The Japanese culture embraces the phenomena, the ufology phenomena, in a totally different way than the people in the United States.
+And I showed it to some very secure people in Japan. The Japanese culture embraces the phenomena, the ufology phenomena,
+
+[02:36:38] Art Bell:  
+I understand, yes.
+
+[02:36:39] Jonathan Reed:  
+In a totally different way than the people in the United States.
 
 [02:36:42] Art Bell:  
 I understand. So what did they conclude?
 
 [02:36:45] Jonathan Reed:  
-They looked at it, they dissected it in analysis, and they found that it was made out of very unusual materials. It weighs one zero seven point three grams. That's three point seven five ounces.
+They looked at it, they dissected it in analysis, and they found that it was made out of very unusual materials. It weighs 107.3 grams. That's 3.75 ounces.
 
 [02:37:02] Art Bell:  
-The photographs, the photographs never before seen on my website tonight, are extremely clear.
+The photographs-
+
+[02:37:03] Jonathan Reed:  
+Very light.
+
+[02:37:04] Art Bell:  
+The photographs never before seen on my website tonight, are extremely clear.
 
 [02:37:08] Jonathan Reed:  
 Those were taken in Japan.
@@ -2009,7 +2021,7 @@ You did.
 Yes, and it's amazing.
 
 [02:37:19] Art Bell:  
-All right, it's a it's impossible to describe. You've got to see it. It's got hieroglyphics, what appear to be hieroglyphics on it. Has anybody analyzed what that could possibly mean. It looks very much like some objects purported to be from the Roswell crash.
+All right, it's impossible to describe. You've got to see it. It's got hieroglyphics, what appear to be hieroglyphics on it. Has anybody analyzed what that could possibly mean? It looks very much like some objects purported to be from the Roswell crash.
 
 [02:37:37] Jonathan Reed:  
 Well, it's never been cataloged any of those symbols, and it has been looked at through many eyes, trying to understand if they have any earthly meaning. Nobody, as of yet, has come up with anything other than, and this is kind of fascinating. There happens to be one of the symbols, which is the very small one, and I'm not sure if the picture you have shows that. There are actually four symbols.
@@ -2018,7 +2030,19 @@ Well, it's never been cataloged any of those symbols, and it has been looked at 
 Yes, I have them.
 
 [02:38:07] Jonathan Reed:  
-I have one small one that sits alone by itself. is a very similar shape to the obelisk craft. That symbol has been found in Mexico, in Egypt, and in China. That symbol is very similar to the Ra symbol in the Egyptian hieroglyphs, which translates into many meanings. It means the letter R. It also means the the meaning of an exit or an entrance, or a communication from one point to another,
+So one-
+
+[02:38:08] Art Bell:  
+I have-
+
+[02:38:08] Jonathan Reed:  
+One small one that sits alone by itself is a very similar shape to the obelisk craft. That symbol
+
+[02:38:17] Art Bell:  
+Uh-huh.
+
+[02:38:18] Jonathan Reed:  
+Has been found in Mexico, in Egypt, and in China. That symbol is very similar to the Ra symbol in the Egyptian hieroglyphs, which translates into many meanings. It means the letter R. It also means the the meaning of an exit or an entrance, or a communication from one point to another,
 
 [02:38:44] Art Bell:  
 Or a door,

@@ -377,25 +377,43 @@ Right. The same same kind of analogy can be drawn. I know that in very specifica
 When will they get to the power levels when we've got to begin to get concerned about these kind of biological effects?
 
 [01:00:39] Nicholas J. Begich:  
-Well, from what what was done at Yale University, they found that energy levels at one fiftieth of what the Earth naturally produces were sufficient if in the right frequency range for triggering these events. And what the military has said about HAARP is is that it will be operating at energy levels approximating what the Earth naturally creates. So it is sufficient probably even now if operated within the same even now right window frequency. Even now, oh interesting. Yeah, over a very large area. That was interesting, right?
+Well, from what what was done at Yale University, they found that energy levels at one fiftieth of what the Earth naturally produces were sufficient if in the right frequency range for triggering these events. And what the military has said about HAARP is is that it will be operating at energy levels approximating what the Earth naturally creates. So it is sufficient probably even now if operated within the same-
+
+[01:01:04] Art Bell:  
+Even now?
+
+[01:01:04] Nicholas J. Begich:  
+Right window frequency.
+
+[01:01:05] Art Bell:  
+Even now?
+
+[01:01:05] Nicholas J. Begich:  
+Yes.
+
+[01:01:06] Art Bell:  
+Oh, interesting.
+
+[01:01:06] Nicholas J. Begich:  
+Yeah, over a very large area. That would be correct.
 
 [01:01:08] Art Bell:  
-Doctor, stand by. We'll be right back to you, Doctor Nick Begich, author of Angels Don't Play This HAARP. Right back.
+Interesting. Doctor, stand by. We'll be right back to you, Doctor Nick Begich, author of Angels Don't Play This HAARP. Right back.
 
 [01:02:44] Art Bell:  
 My guest is Dr. Nick Begich, author of Angels Don't Play This HAARP, and we'll get back to him in a moment. For those of you who would like more information about HAARP, detailed information, Dr. Begich has a wonderful web page up. I just went on it myself. It's called `earthpulsepressglobal.com`, and it is it looks just absolutely excellent. Boy, good graphics and everything, and it's got HAARP updates, health and environment, EarthPulse products, Flanagan Technologies, new science, all kinds of categories. Now, if you go to my web page, political empowerment. If you go to my web page, you will find at the very top a link that will take you over there right now, and you can learn a lot more about HAARP. It's also got a rotating globe, with something that says 7.83 hertz, 7.83 hertz. What a wonderful web page! Anyway, you'll find a link on mine right now to get there. It's `www.artbell.com`, `www.artbell.com`. So you can see exactly what we're talking about, Doctor. What a great web page! When did you get all that up?
 
 [01:04:13] Nicholas J. Begich:  
-We put that up in September. Actually, we spent some time kind of conceptualizing what we wanted to say, and really we wanted to show a little bit more about what what work we're doing and provide a lot more information to folks. So it was available on the World Wide Web, and the Web really was a lot of how we put together our basic, you know, research. We used the Web extensively when we were networking with other people involved in this side of the project, and so it just seemed like that was a place where it all started. We really needed to have a presence there. So
+We put that up in September. Actually, we spent some time kind of conceptualizing what we wanted to say, and really we wanted to show a little bit more about what what work we're doing and provide a lot more information to folks. So it was available on the World Wide Web, and the Web really was a lot of how we put together our basic, you know, research. We used the Web extensively when we were networking with other people involved in this side of the project, and so it just seemed like that was a place where it all started. We really needed to have a presence there, and so we-
 
 [01:04:47] Art Bell:  
-We seven point eight three hertz. What does that mean?
+7.83 hertz. What does that mean?
 
 [01:04:50] Nicholas J. Begich:  
 That's Schumann's resonance, and that's actually the pulse rate, or was the pulse rate of the planet at the point in which it was measured. And again, Earth pulse press. It seems a good logo for who we are.
 
 [01:05:03] Art Bell:  
-I've got a fax here, a three-page fax from somebody. I'm sorry, I don't see a name here. Yes, I do. Ken. Ken says, "Art attached is an email reply that I received from the HAARP facility itself. Naturally, they deny everything. I thought you might like to take a look. And they cover, well, let me read it. There are no ELF VLF safety risks, none. It says, and then they go into the details about how there are absolutely no no risks. Major point two, HAARP has no ability to affect the weather in any way. It says, as you may know, weather exists and is formed in the ionosphere, a troposphere weather at altitudes below about 30 to 40,000 feet. HAARP doesn't interact with anything below altitudes of 250,000 feet. It will not affect the weather. Major point three: HAARP cannot be used as a weapon. Again, the rumor mills have distorted fact from fiction. The site is not surrounded by fencing, as the rumor mongers would have you believe. You can walk onto the site any time of the day or night. Snowmobilers have a trail that passes within a quarter mile of the antenna system, and so you can walk right up to it if you want. Major point five: There is no safe containing secret HAARP papers. The project is as open as you can get. If you'd like to research HAARP, when it is eventually ready for that, you'll be free to submit proposals along with other interested scientists throughout the the world, so they go through it here point by point and deny everything,
+I've got a fax here, a three-page fax from somebody. I'm sorry, I don't see a name here. Yes, I do. Ken. Ken says, "Art, attached is an email reply that I received from the HAARP facility itself. Naturally, they deny everything. I thought you might like to take a look." And they cover, well, let me read it. There are no ELF VLF safety risks, none. It says, and then they go into the details about how there are absolutely no no risks. Major point two, HAARP has no ability to affect the weather in any way. It says, as you may know, weather exists and is formed in the ionosphere, troposphere, rather, at altitudes below about 30 to 40,000 feet. HAARP doesn't interact with anything below altitudes of 250,000 feet. It will not affect the weather. Major point three: HAARP cannot be used as a weapon. Again, the rumor mills have distorted fact from fiction. The site is not surrounded by fencing, as the rumor mongers would have you believe. You can walk onto the site any time of the day or night. Snowmobilers have a trail that passes within a quarter mile of the antenna system, and so you can walk right up to it if you want. Major point five: There is no safe containing secret HAARP papers. The project is as open as you can get. If you'd like to research HAARP, when it is eventually ready for that, you'll be free to submit proposals along with other interested scientists throughout the the world, so they go through it here point by point and deny everything,
 
 [01:06:52] Nicholas J. Begich:  
 And that's you know that's been the standard line from the beginning. But again, we were very careful in how we put our materials together. Most of it is their own their own material. It's well footnoted. There's over 350 footnoted sources, most of which are government documents, military documents, and major media reports. And the facts are the facts. I mean, I think that you can make the statements, but they failed to challenge us on the points that have been raised in any meaningful way aside for that blanket denial, and that's been the standard fare for every military program, every military initiative, and quite frankly, you know, show me the research projects the military is involved in that don't eventually become weapon systems. They're just not out there. These kinds of programs at this level of sophistication, and with what they've laid out, quite clearly show it as a weapons technology. Now, where they can deny it at this stage is is small in terms of a developmental prototype compared to where it's going. So, I mean, at this stage, you can make a lot of claims about what it can't do with some reasonable surety, but at the same time, you can't deny where this project is going because it's their own records that say where it's headed and what it can do, and everything that we have said has come from them ultimately.

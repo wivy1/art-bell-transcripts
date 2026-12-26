@@ -958,25 +958,37 @@ Right. Well, they can't unload it on us all at one time and and just say, "Well,
 Yes,
 
 [01:39:21] Dr. Rod Lewis:  
-One was on The Simpsons, one was on Dr. Quinn Medicine Woman, one was on Ancient Prophecies, one was on Sliders, and I think there was something on Nova. So there's been quite a bit of information given. Of course, they don't come out and say this is the way it's going to happen, but they certainly are desensitizing us to the idea of some sort of a catastrophe that may be looming in the near future. So, and that's only one possibility. You know, we've seen movies. We've seen a movie outbreak. They talk about a massive plague being released of some type.
+One was on The Simpsons, one was on Dr. Quinn Medicine Woman, one was on Ancient Prophecies, one was on Sliders, and I think there was something on Nova. So there's been quite a bit of information given. Of course, they don't come out and say,
 
-[01:39:52] Art Bell:  
-Can you tell us about Hale-Bopp?
+[01:39:36] Art Bell:  
+It is true.
+
+[01:39:37] Dr. Rod Lewis:  
+"This is the way it's going to happen," but they certainly are desensitizing us to the idea of some sort of a catastrophe that may be looming in the near future.
+
+[01:39:47] Art Bell:  
+There-
+
+[01:39:47] Dr. Rod Lewis:  
+And then we have to look at Hale-Bopp. What is this all about?
+
+[01:39:51] Art Bell:  
+Well, what can you tell us about Hale-Bopp?
 
 [01:39:53] Dr. Rod Lewis:  
 Well, I don't know too much more than Richard Hoagland. Of course, everything kind of went dead or silent on the internet as Hale-Bopp moved behind the sun. But obviously, this is something that is perplexing a lot of scientists, and nobody's really willing to talk about it. It has not made the mainstream media, which makes me
 
 [01:40:11] Art Bell:  
-I know
+I know.
 
 [01:40:12] Dr. Rod Lewis:  
-very circumspect that there's something else going on. But I think we're going to know very soon, in short order, that there may be something more to this asteroid or comet or whatever it is. Well,
+Very circumspect that there's something else going on. But I think we're going to know very soon, in short order, that there may be something more to this asteroid or comet or whatever it is.
 
 [01:40:26] Art Bell:  
-the scientists are saying it will miss Earth by 1.5 AU or some such.
+Well, the scientists are saying it will miss Earth by 1.5 AU or some such.
 
 [01:40:31] Dr. Rod Lewis:  
-Yeah, they're talking about one astronomical unit missing us, but that's on pass, if it's a periodic comet, and also there's some questions about what's going to happen as far.
+Yeah, they're talking about one astronomical unit missing us, but that's on this pass, if it's a periodic comet, and also there's some questions about what's going to happen as far as the cometary debris that we may be encountering. So, and that's only one possibility. You know, we've seen movies. We've seen the movie Outbreak. They talk about a massive plague being released of some type.
 
 [01:40:58] Art Bell:  
 As a matter of fact, it is interesting you would bring that up. I'm hearing stories about a new disease in Nicaragua.

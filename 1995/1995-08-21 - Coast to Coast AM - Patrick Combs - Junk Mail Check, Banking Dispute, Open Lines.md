@@ -837,16 +837,28 @@ This is Owen from Princeton, Minnesota.
 Okay.
 
 [01:15:04] Caller 8 (Owen):  
-And I want to tell Patrick that he should fight for this money till the end, because it sounds like he's got three different legal claims to it. You know, I'd have a lot more fun with 95,000 smacks than a lot of other people. You know, if he wants a good time, fight this thing, get a good lawyer, because you know. All
+And I want to tell Patrick that he should fight for this money till the end, because it sounds like he's got three different legal claims to it. You know, I'd have a lot more fun with 95,000 smacks than a lot of other people. You know, if he wants a good time, fight this thing, get a good lawyer, because, you know, if-
 
 [01:15:27] Art Bell:  
-Right, let's let's try this approach, Patrick. Suppose you did as he said, even because you're angry at the treatment they're giving you, and you fought this right down to the bitter end, and you won. In other words, there it is, the final decision. The money actually is yours. Besides changing all of America's junk mail forevermore, would you at that point, when they said the money is yours, then would you give it back?
+All right, let's try this approach, Patrick. Suppose you did as he said, even because you're angry at the treatment they're giving you, and you fought this right down to the bitter end, and you won. In other words, there it is, the final decision. The money actually is yours. Besides changing all of America's junk mail forevermore, would you at that point, when they said the money is yours, then would you give it back?
 
 [01:15:54] Patrick Combs:  
 No, sir. At that point, I would give it all to charity.
 
 [01:15:56] Art Bell:  
-Charity. No, hundred megahertz Pentium laptop. No, I'll tell you why. Sports car, nothing.
+Charity?
+
+[01:15:58] Patrick Combs:  
+Mm-hmm.
+
+[01:15:59] Art Bell:  
+No hundred megahertz Pentium laptop,
+
+[01:16:02] Patrick Combs:  
+No, I'll tell you why.
+
+[01:16:03] Art Bell:  
+Sports car, nothing?
 
 [01:16:04] Patrick Combs:  
 I'll tell you why. I would be so proud of the fact that I stood up for myself against a massive institution, and and I believe as the Indians used to believe that gifts have to stay in motion. If the minute they stop, that they become property, and they you know and you've changed the fundamental nature. So no, I would give it all away, and I'd be really proud of the fact that I've gotten to play a little bit of Robin Hood.
@@ -855,10 +867,7 @@ I'll tell you why. I would be so proud of the fact that I stood up for myself ag
 You would think of it as a legal gift.
 
 [01:16:30] Patrick Combs:  
-No, I
-
-[01:16:32] Patrick Combs:  
-Would. Yeah, I would think that. I would think that the universe gave me a gift because I wasn't trying to get that money. It just, you know, it would have just ended up. I was $95,000 richer.
+No, I would. Yeah, I would think that. I would think that the universe gave me a gift because I wasn't trying to get that money. It just, you know, it would have just ended up. I was $95,000 richer.
 
 [01:16:42] Art Bell:  
 You'd give it all to charity.
