@@ -1580,7 +1580,7 @@ However, if there is a higher dimensional frame of reference beyond space-time, 
 Got it.
 
 [01:38:06] William A. Tiller:  
-And therefore, it can interact with the electric slower than light stuff and the magnetic faster than light stuff. And so now, what you begin to see, you can see an electric particle with a halo of this stuff. I have to call it deltrons around it, going slower than light, and you can see a faster than light moiety. I don't know whether it's a. I think it's more a wave-like, but it's more complex.
+And therefore, it can interact with the electric slower than light stuff and the magnetic faster than light stuff. And so now, what you begin to see, you can see an electric particle with a halo of this stuff. I have to call it deltrons around it, going slower than light, and you can see a faster than light moiety. I don't know whether it's a- I think it's more a wave-like, but it's more complex.
 
 [01:38:32] Art Bell:  
 All right, hold it right there. We're at the bottom of the hour, and we'll try and keep this so you can understand it. But the implications of what the professor has discovered with his experiments are enormous, absolutely enormous. I'm Art Bell.

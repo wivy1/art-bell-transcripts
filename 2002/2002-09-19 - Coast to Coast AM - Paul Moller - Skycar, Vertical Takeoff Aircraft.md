@@ -1565,7 +1565,7 @@ Hi, I've been trying to call you since 1994. This is my first time. Give me a ho
 You say that it discourages people. Go ahead.
 
 [02:28:51] Caller 12 (Steve):  
-Okay. Well, my question is, anyways, last summer I heard a report that the Army was making a vertical takeoff system for the. I guess it was for Army Rangers or Special Forces, but it looked like it had two fans to the left and to the right side of the shoulder. It would.
+Okay. Well, my question is, anyways, last summer I heard a report that the Army was making a vertical takeoff system for the- I guess it was for Army Rangers or Special Forces, but it looked like it had two fans to the left and to the right side of the shoulder. It would.
 
 [02:29:11] Paul Moller:  
 Oh, this is the Mr. Moshier, Mike Moshier's, what they call, he called it at one point exoskeleton. He also calls it a SoloTrek. I'm sure that's the vehicle you're talking about.

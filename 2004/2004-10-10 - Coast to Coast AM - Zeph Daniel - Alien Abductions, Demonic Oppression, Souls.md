@@ -358,7 +358,7 @@ Oh, really? Not me.
 No, huh?
 
 [00:38:46] Caller 9:  
-I have a. Well, I have a story, and I have a question about gold.
+I have a- well, I have a story, and I have a question about gold.
 
 [00:38:54] Art Bell:  
 Do you?

@@ -971,7 +971,7 @@ I believe so. Yes.
 No kidding. A license?
 
 [01:14:57] Cody Lundin:  
-It is illegal. Yeah, I have a. I think they call it literally a license. It was a scientific collection permit because I'm talking from you. I'm talking to you now from my office at Yavapai College, where I've taught survival skills for 21 years, you know, and they treat me really well, and so I continue to teach for them. And yeah, so on these courses with the schools, I have a permit to catch fish with my hands.
+It is illegal. Yeah, I have a- I think they call it literally a license. It was a scientific collection permit because I'm talking from you. I'm talking to you now from my office at Yavapai College, where I've taught survival skills for 21 years, you know, and they treat me really well, and so I continue to teach for them. And yeah, so on these courses with the schools, I have a permit to catch fish with my hands.
 
 [01:15:21] Art Bell:  
 All right, excellent. I love a frank interview, and we sure are getting that. My guest is Cody Lundin. He was for I think four seasons on Dual Survival on the Discovery Channel, and he sounds a little upset, passionately upset, passionately bitter.

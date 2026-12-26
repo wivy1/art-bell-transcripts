@@ -1151,7 +1151,7 @@ Yeah, well, the inside. Well, that's yeah, that's a concern because the inside d
 Absolutely. So there's so many points of failure. You could jump through and keep going, and as you point out, hit the floor and break probably your neck and be dead. Or you could jump through. Part of you would touch the wrong thing, and what would have happened to you if you'd done that?
 
 [01:07:36] Michael Marcum:  
-Well, that's the most of the. See, as far as the electricity goes, most of it, I wasn't about to test the theory and find out. But the inner, the inner, well, the inner electrode, I guess you could say, was grounded. So, but well, usually if you touch a grounded object without kind of voltage, you're going to get a piece. You won't necessarily get the whole three million one, basically three megawatts, but you'll still get a piece of them, probably enough to kill you.
+Well, that's the most of the- see, as far as the electricity goes, most of it, I wasn't about to test the theory and find out. But the inner, the inner, well, the inner electrode, I guess you could say, was grounded. So, but well, usually if you touch a grounded object without kind of voltage, you're going to get a piece. You won't necessarily get the whole three million one, basically three megawatts, but you'll still get a piece of them, probably enough to kill you.
 
 [01:08:03] Art Bell:  
 Sure. So you climbed up, and I can't even imagine. I mean, yeah, everything turned on, humming like crazy. I'm sure.
@@ -2532,7 +2532,7 @@ Well, I mean, I was actually for. I mean, kinda, but not really. I mean, I talk 
 They okay. Let's try this. They knew what you were doing, didn't they?
 
 [02:43:54] Michael Marcum:  
-Yeah, and I figured, well, okay, maybe. Yeah, they assumed. Okay, I figured they'd have a. I mean, none of them have a life insurance policy that they tried to collect or anything like that. So.
+Yeah, and I figured, well, okay, maybe. Yeah, they assumed. Okay, I figured they'd have a- I mean, none of them have a life insurance policy that they tried to collect or anything like that. So.
 
 [02:44:06] Art Bell:  
 Well, I'll tell you this: if I were writing a policy,

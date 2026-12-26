@@ -706,7 +706,7 @@ Oh.
 So in one sense, she was primed for a change. She had so much stress from her job and from the monotony of it and from grinding those numbers day in day out that she actually was grinding her teeth away, and she had to have an orthodontic kind of a harness put on her mouth at night so she wouldn't grind her teeth.
 
 [01:09:46] Art Bell:  
-Well, we do lead really stressful lives, don't we? That is part of the. I guess what you buy when you buy into all this technology-that's what you buy.
+Well, we do lead really stressful lives, don't we? That is part of the- I guess what you buy when you buy into all this technology-that's what you buy.
 
 [01:09:57] Eric Brende:  
 Well, and I think that in my wife's case, or she was my fiance at the time, it shows that the lack of physical exercise is actually stressful in a way because the because she couldn't move, her body had to make up for that by grinding something. And I think that you know, today they talk about carpal tunnel syndrome. One of the factors behind that is the lack of physical resistance that a keyboard offers your fingers. I think our bodies and our fingers crave to be used, and the fingers crave to squeeze something. And if they can't, they go bonkers.

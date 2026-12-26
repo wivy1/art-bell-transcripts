@@ -319,7 +319,7 @@ Years.
 Did he have arms, legs, discernible everything?
 
 [00:39:05] Caller 3 (Debbie):  
-The only thing I could tell was, you know, this person was in the shadows and just, you know, like a. I could see a hat and a face and kind of like just shoulders, square shoulders, in long and black. I couldn't discern any arms or legs. But what I later determined and what I later found out, which is the really interesting part of the story,
+The only thing I could tell was, you know, this person was in the shadows and just, you know, like a- I could see a hat and a face and kind of like just shoulders, square shoulders, in long and black. I couldn't discern any arms or legs. But what I later determined and what I later found out, which is the really interesting part of the story,
 
 [00:39:30] Art Bell:  
 Yes,

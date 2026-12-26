@@ -725,7 +725,7 @@ Yes.
 And number two, of you standing at this. Well, you called it a indentation in the ground, a crash site, actually, right?
 
 [01:13:20] Jeremy Meador:  
-Yes, they're actually of the. I call it a crater. It looks like a crater, like a hole in the side of the mountain.
+Yes, they're actually of the- I call it a crater. It looks like a crater, like a hole in the side of the mountain.
 
 [01:13:29] Art Bell:  
 All right.

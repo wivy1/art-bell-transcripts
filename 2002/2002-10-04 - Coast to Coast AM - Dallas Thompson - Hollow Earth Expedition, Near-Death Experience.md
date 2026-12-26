@@ -3941,7 +3941,7 @@ I got them from some inside sources. That's basically what I'll say.
 Not just something off the internet.
 
 [02:31:36] Dallas Thompson:  
-Exactly. I got a lot of. I have satellite photos that'll blow your mind. Okay. They literally-they show the hole, by the way.
+Exactly. I got a lot of- I have satellite photos that'll blow your mind. Okay. They literally-they show the hole, by the way.
 
 [02:31:41] Art Bell:  
 They show the hole?

@@ -1122,7 +1122,7 @@ My name is Seth Inway, and what interests me is the notion that this a kind of t
 All right. Well, that's a hot potato. All right, Lynne.
 
 [02:31:34] Lynne McTaggart:  
-I think that there is. I think I have a. I have a way to walk between this, Art, which is every single intention master I talk to put out an intention, and these are some of them very deeply spiritual and religious people. They put out their intention. They believed that was an important thing to do, but they also then surrendered to the higher force. You move out of the way. You get your ego out of the way, and that was you kind of in a sense move aside, as I call it, and that means that maybe the propeller of this is the greater force, but that I suppose we were given this intention in order to use it.
+I think that there is. I think I have a- I have a way to walk between this, Art, which is every single intention master I talk to put out an intention, and these are some of them very deeply spiritual and religious people. They put out their intention. They believed that was an important thing to do, but they also then surrendered to the higher force. You move out of the way. You get your ego out of the way, and that was you kind of in a sense move aside, as I call it, and that means that maybe the propeller of this is the greater force, but that I suppose we were given this intention in order to use it.
 
 [02:32:18] Art Bell:  
 There you go. I suppose if it were not for us to use, we would not be able to. Wildcard line, Eddie in Dallas, Texas. You're on the air with Lynne.

@@ -1623,7 +1623,7 @@ Oh yeah. They. About two months ago, I ended up upside down in my bed. But one n
 Yes,
 
 [02:01:36] Elaine:  
-They came all night. They came and left, and they came and left, and they made this funny sound. It went veroom, veroom, veroom, veroom, and yeah, it was like veroom. It was like a. I remember that sound. It was a roaring sound, and they looked like from a different time. They looked old and ragged UFOs. They didn't look like
+They came all night. They came and left, and they came and left, and they made this funny sound. It went veroom, veroom, veroom, veroom, and yeah, it was like veroom. It was like a- I remember that sound. It was a roaring sound, and they looked like from a different time. They looked old and ragged UFOs. They didn't look like
 
 [02:02:02] Art Bell:  
 Old and ragged UFOs. That's a new one.

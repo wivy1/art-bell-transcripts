@@ -222,7 +222,7 @@ Well, there is.
 Not on my end.
 
 [00:18:03] Art Bell:  
-Yeah, it's kind of a. Well, it's down a little bit. It's a little bit better. It's kind of a weird noise.
+Yeah, it's kind of a- well, it's down a little bit. It's a little bit better. It's kind of a weird noise.
 
 [00:18:10] Richard C. Hoagland:  
 That's weird because we had the phone company out here a couple days ago, checking everything just to make sure.

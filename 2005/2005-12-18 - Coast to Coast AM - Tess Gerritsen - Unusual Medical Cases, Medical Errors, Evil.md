@@ -673,7 +673,7 @@ I'll give an example of myself. I mean, I'm a pretty healthy person, and I went 
 Okay, you're thinking of it then as anesthesia's primary cause. I thought also perhaps the brain being deprived of oxygen for some period of time. You know, some parts. We don't know how the brain operates, right?
 
 [01:02:00] Tess Gerritsen:  
-No, I mean there's a lot of mystery involved. Now with bypass surgery, there should not be that much of a. I mean, they should be maintaining your blood pressure and keeping your oxygenation up. I think that a large part of it is anesthesia.
+No, I mean there's a lot of mystery involved. Now with bypass surgery, there should not be that much of a- I mean, they should be maintaining your blood pressure and keeping your oxygenation up. I think that a large part of it is anesthesia.
 
 [01:02:15] Art Bell:  
 Huh? Wow, that's new one.

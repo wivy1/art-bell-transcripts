@@ -3024,7 +3024,7 @@ It was a true story, sir.
 Yeah. Well, this was. Oh, really? The woman you could actually found it. Well, okay, maybe I missed that part, but I do remember West Virginia and stuff like that. I missed parts of your show, but
 
 [02:49:07] Art Bell:  
-There was a. Okay, you know we have so little time left here. There was a woman who was found who was feral. As she was taken to a hospital, it took many years. In fact, there was a movie made about her. I don't immediately recall the name of the movie, but it was based on a true story. And she was absolutely as feral as any animal that would find its freedom and its world in the forest. Every bit that feral. Can that happen? Could that happen in modern America? Perhaps in the Appalachians, wherever? Could it? Sure. And it did happen. Indeed, a remarkable story.
+There was a- okay, you know we have so little time left here. There was a woman who was found who was feral. As she was taken to a hospital, it took many years. In fact, there was a movie made about her. I don't immediately recall the name of the movie, but it was based on a true story. And she was absolutely as feral as any animal that would find its freedom and its world in the forest. Every bit that feral. Can that happen? Could that happen in modern America? Perhaps in the Appalachians, wherever? Could it? Sure. And it did happen. Indeed, a remarkable story.
 
 [02:49:49] Caller 33 (Greg):  
 All right.

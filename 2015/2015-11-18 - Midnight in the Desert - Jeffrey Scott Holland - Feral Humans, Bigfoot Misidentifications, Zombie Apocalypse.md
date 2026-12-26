@@ -1633,7 +1633,7 @@ There is a thing called Operation Crimson Trade, Crimson Mist, Operation Crimson
 I've done enough looking up. What is it?
 
 [01:45:36] Caller 12:  
-It's a. It's what they did in Uganda when they went over there and they sent all these guys and set up these antennas and they flipped a switch and everybody just went crazy killing each other.
+It's a- it's what they did in Uganda when they went over there and they sent all these guys and set up these antennas and they flipped a switch and everybody just went crazy killing each other.
 
 [01:45:44] Art Bell:  
 Crimson Mist. I've got to write that down.

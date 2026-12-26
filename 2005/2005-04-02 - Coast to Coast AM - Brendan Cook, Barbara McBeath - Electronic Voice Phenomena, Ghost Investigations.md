@@ -1632,7 +1632,7 @@ All right, fine, fine. Now this kind of thing is obviously disturbing, but remem
 Okay, I'm going to see how much time is on the laptop.
 
 [02:07:00] Art Bell:  
-That's got to worry you. When you listen, even though you're hearing this later, not right on the. I mean, if I heard that right on the spot, I might really want to make tracks. But of course, you don't. You don't. Reminding everybody, folks, they have hours of tape or recordings to go through, and so they don't hear these until they get home. Right?
+That's got to worry you. When you listen, even though you're hearing this later, not right on the- I mean, if I heard that right on the spot, I might really want to make tracks. But of course, you don't. You don't. Reminding everybody, folks, they have hours of tape or recordings to go through, and so they don't hear these until they get home. Right?
 
 [02:07:29] Barbara McBeath:  
 That's correct.

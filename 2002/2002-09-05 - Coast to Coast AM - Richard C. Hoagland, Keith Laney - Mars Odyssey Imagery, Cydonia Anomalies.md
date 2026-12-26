@@ -2513,7 +2513,7 @@ I want to bring the conversation back to something that approaches some science 
 Okay?
 
 [01:47:04] Richard C. Hoagland:  
-Because I think we're focusing too narrowly on the. I mean, we all know that the internet is a wild west town.
+Because I think we're focusing too narrowly on the- I mean, we all know that the internet is a wild west town.
 
 [01:47:11] Art Bell:  
 Yep, yep.

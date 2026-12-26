@@ -2236,7 +2236,7 @@ Yes, my name is Paul. I live in down near Tupelo, Mississippi.
 Hi, Paul.
 
 [02:09:24] Caller 41 (Paul):  
-I've been doing psychic readings for a number of years, semi professionally. I don't actually generally don't make any money or any kind of profit off of doing them. And I've been doing some readings for some people out in Australia and one of the things that's kind of been coming through for the last probably about three or four months is I keep telling people that are looking at going to the. I apologize, I'm nervous.
+I've been doing psychic readings for a number of years, semi professionally. I don't actually generally don't make any money or any kind of profit off of doing them. And I've been doing some readings for some people out in Australia and one of the things that's kind of been coming through for the last probably about three or four months is I keep telling people that are looking at going to the- I apologize, I'm nervous.
 
 [02:10:00] Art Bell:  
 No, that's right. Just relax. I'm very interested in what you've got to say.

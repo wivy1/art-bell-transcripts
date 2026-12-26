@@ -1799,7 +1799,7 @@ Okay, listen, I don't want to crash your site, but I'm on your site right now, `
 I think I remember which one it is, even though it's this late.
 
 [02:19:27] Art Bell:  
-It almost looks like there's three other tornadoes visible, or three other little arms that could be tornadoes, or part of the. I can't quite make out the configuration of what I'm seeing. It's very interesting.
+It almost looks like there's three other tornadoes visible, or three other little arms that could be tornadoes, or part of the- I can't quite make out the configuration of what I'm seeing. It's very interesting.
 
 [02:19:42] Warren Faidley:  
 Okay, yeah, this is someone earlier had emailed you about the 1999 outbreak in Oklahoma, and this is one of the tornadoes from that day of a western storm.

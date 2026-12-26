@@ -1620,7 +1620,7 @@ That's the one that it just jumps out at me. Okay, I've listened to the gallery 
 Yeah, I know. I recall that one myself. Okay, Barbara, it's a good question. What has humored you the most, or scared you the most?
 
 [02:12:16] Barbara McBeath:  
-Boy, that's there. There really hasn't been any that have scared me. There's been some that have bothered me. That would really be a difficult one to the one that amazed me the most was the ones with the. I don't know if you recall Art, but the ones with the pipes rattling, we could
+Boy, that's there. There really hasn't been any that have scared me. There's been some that have bothered me. That would really be a difficult one to the one that amazed me the most was the ones with the- I don't know if you recall Art, but the ones with the pipes rattling, we could
 
 [02:12:37] Art Bell:  
 Oh, I do, I do. Oh, yes, yes, yes.

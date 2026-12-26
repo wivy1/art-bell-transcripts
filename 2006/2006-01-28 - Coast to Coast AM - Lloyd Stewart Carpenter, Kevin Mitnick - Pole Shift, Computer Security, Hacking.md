@@ -998,7 +998,7 @@ That's coming from the heart.
 Okay. All right. So how dangerous now is all of this getting? In other words, I guess in a way, I'm asking who's winning: are the software people and the people who put out all the protection programs winning, or are the hackers and the terrorists winning?
 
 [01:17:32] Kevin Mitnick:  
-Well, it's a. I think it's a constant cat and mouse game that companies that are innovative security companies are trying to build better and more resilient locks, and you have a group of people out there that are trying to pick the locks, and it's going to be this, you know, consistent process, you know, through the life cycle of security. It just never ends. So that's why we as consumers can't just feel confident that if we install Spy Sweeper that we're safe from spyware. It doesn't work like that.
+Well, it's a- I think it's a constant cat and mouse game that companies that are innovative security companies are trying to build better and more resilient locks, and you have a group of people out there that are trying to pick the locks, and it's going to be this, you know, consistent process, you know, through the life cycle of security. It just never ends. So that's why we as consumers can't just feel confident that if we install Spy Sweeper that we're safe from spyware. It doesn't work like that.
 
 [01:18:07] Art Bell:  
 Yeah,

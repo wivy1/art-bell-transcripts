@@ -622,7 +622,7 @@ Absolutely. Well, again, the psychological manifestations of why somebody would 
 At the moment, Volkswagen.
 
 [01:06:47] Neil Sanders:  
-Okay, fine. Why is this is the point? You know, there are certain cultural things that are attached to the. There's a prestige in driving around in a Beamer or a Mercedes or whatever that is not necessarily aligned to the say the particular quality or the customer service or anything like that. But there's an idea behind it. It's like that those terrible like people are paying thousands of dollars for those Kanye West trainers. Why? Well, because they've got the endorsement, the celebrity endorsement, and also again, basically, if you wear that, you're sending out a message to somebody else. Yeah, look at me. I've got this. I'm better than you in this sense.
+Okay, fine. Why is this is the point? You know, there are certain cultural things that are attached to the- there's a prestige in driving around in a Beamer or a Mercedes or whatever that is not necessarily aligned to the say the particular quality or the customer service or anything like that. But there's an idea behind it. It's like that those terrible like people are paying thousands of dollars for those Kanye West trainers. Why? Well, because they've got the endorsement, the celebrity endorsement, and also again, basically, if you wear that, you're sending out a message to somebody else. Yeah, look at me. I've got this. I'm better than you in this sense.
 
 [01:07:25] Art Bell:  
 I guess. I guess that's true. So, Advertising. Tell me, just moving backward a little bit. What is your assessment of the Assad regime? I thought I heard something there.

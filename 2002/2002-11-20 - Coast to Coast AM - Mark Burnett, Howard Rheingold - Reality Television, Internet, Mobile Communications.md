@@ -879,7 +879,7 @@ We may also stop that kind of research. Now, I believe that we have a technology
 Is the internet, Howard, an enemy of our government, or is our government? No, let me rephrase that. Is our government an enemy of the internet?
 
 [01:21:41] Howard Rheingold:  
-Well, I think it's a. I think another way of putting it is if the internet is controlled in a way that it has not before, will we see innovation springing up the way we have the last 20 years? You know, the PC as we know it was based on something that the Defense Department created and that IBM built.
+Well, I think it's a- I think another way of putting it is if the internet is controlled in a way that it has not before, will we see innovation springing up the way we have the last 20 years? You know, the PC as we know it was based on something that the Defense Department created and that IBM built.
 
 [01:22:04] Art Bell:  
 It's their monster.

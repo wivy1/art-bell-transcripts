@@ -50,7 +50,7 @@ Well, we have two people that are work in the aerospace industry, and we won't s
 It would be fair to say in one of the nation's largest aerospace companies.
 
 [00:04:06] James Gilliland:  
-Yes, huh? And we've got another guy that was very involved in the aviation industry and knows about every plane you can imagine. Watches them, did maintenance on them, and you know, very involved in that industry. And he, you know, will come forward. We've got quite a few witnesses. I don't know if we'll get to all of them. And then we have Steve Moreno with PSI Applications. That's one of the lead investigators here. That has he actually filmed one of these giant motherships hovering right just west of the ranch, and that should be on the. I don't know if they put it up on Coast to Coast yet or not.
+Yes, huh? And we've got another guy that was very involved in the aviation industry and knows about every plane you can imagine. Watches them, did maintenance on them, and you know, very involved in that industry. And he, you know, will come forward. We've got quite a few witnesses. I don't know if we'll get to all of them. And then we have Steve Moreno with PSI Applications. That's one of the lead investigators here. That has he actually filmed one of these giant motherships hovering right just west of the ranch, and that should be on the- I don't know if they put it up on Coast to Coast yet or not.
 
 [00:04:48] Art Bell:  
 All right. Well, you had a very disproportionately large number of UFO sightings. Now, do you attribute that to this NDE you had?

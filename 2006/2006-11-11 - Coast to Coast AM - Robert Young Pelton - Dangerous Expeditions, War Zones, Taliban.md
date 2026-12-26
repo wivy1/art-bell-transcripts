@@ -1215,7 +1215,7 @@ The Seychelles, one of my favorite places.
 I want to go there.
 
 [02:13:57] Robert Young Pelton:  
-We'll go. Live. It's a. It's an unusual place, and it's quite expensive. It has beautiful sort of granite topography, and if you see a lot of fashion shoots take there. But if you go to Praslin, it's a place with no cars. A lot of very affluent French people lying half naked, and it's quite nice for a vacation, but there's absolutely nothing dangerous there.
+We'll go. Live. It's a- it's an unusual place, and it's quite expensive. It has beautiful sort of granite topography, and if you see a lot of fashion shoots take there. But if you go to Praslin, it's a place with no cars. A lot of very affluent French people lying half naked, and it's quite nice for a vacation, but there's absolutely nothing dangerous there.
 
 [02:14:18] Caller 11 (Christina):  
 See, perfect, huh?

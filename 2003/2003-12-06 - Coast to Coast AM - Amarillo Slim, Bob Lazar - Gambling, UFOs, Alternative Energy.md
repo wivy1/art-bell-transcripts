@@ -128,7 +128,7 @@ That's right. So I drag him over the bottle. It doesn't take long, and his claws
 Now you knew this because you'd done this whole bunch times. Obviously, you weren't just.
 
 [00:12:25] Amarillo Slim:  
-Oh, I wasn't flying by the seat of my britches. I knew that cat is going to pick up that bottle. So when I pick him up by his tail, as long as I hold on to his tail, he'll hold onto that bottle. We went out and we opened the elevator, and everybody got in that could, and the rest of them climbed the stairs, took it to the top of the parking lot up there, and when I turned loose of the Coke bottle, he turned loose of the. I mean, when I turned loose of his tail, he turned loose. He turned loose of the bottle, and that was so. I felt it was good for him because they should have known he was a smart cat, but they looked at the width between his eyes.
+Oh, I wasn't flying by the seat of my britches. I knew that cat is going to pick up that bottle. So when I pick him up by his tail, as long as I hold on to his tail, he'll hold onto that bottle. We went out and we opened the elevator, and everybody got in that could, and the rest of them climbed the stairs, took it to the top of the parking lot up there, and when I turned loose of the Coke bottle, he turned loose of the- I mean, when I turned loose of his tail, he turned loose. He turned loose of the bottle, and that was so. I felt it was good for him because they should have known he was a smart cat, but they looked at the width between his eyes.
 
 [00:13:02] Art Bell:  
 Well, they should have been looking at your eyes, probably.

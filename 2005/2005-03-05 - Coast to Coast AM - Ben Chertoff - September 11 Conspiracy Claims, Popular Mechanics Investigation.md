@@ -276,7 +276,7 @@ Exactly, exactly. Which is why we tried to focus on the photograph itself. And w
 So then, in every way, a standard 767.
 
 [01:02:21] Ben Chertoff:  
-Absolutely, absolutely. And in the magazine, if you pick up a copy, you can see that we juxtapose it next to a. I believe it's a picture of a Qantas Airlines 767, and you can see that it's just a wing fairing that juts out. The plane is on an angle on all the shots, so it's a little difficult to see. But I mean, it's a plain United Airlines 767.
+Absolutely, absolutely. And in the magazine, if you pick up a copy, you can see that we juxtapose it next to a- I believe it's a picture of a Qantas Airlines 767, and you can see that it's just a wing fairing that juts out. The plane is on an angle on all the shots, so it's a little difficult to see. But I mean, it's a plain United Airlines 767.
 
 [01:02:44] Art Bell:  
 So hogwash. No, no, no missile under there. No pod with high explosives, or I don't know what they thought it was. Something like that, though, right?
@@ -612,7 +612,7 @@ Yes.
 Yes. Very, very reputable group of scientists. In other words, they proved that's what brought the buildings down.
 
 [01:35:38] Ben Chertoff:  
-Yeah, that is. And you know, they weren't even looking into it for the. I mean, the purpose of their investigation wasn't to say whether it was you know bombs or an airplane, but because from the outset, the evidence, even before you investigated it, is overwhelmingly on the side of what we saw happening that day, and they had the time and they proved pretty conclusively what had happened.
+Yeah, that is. And you know, they weren't even looking into it for the- I mean, the purpose of their investigation wasn't to say whether it was you know bombs or an airplane, but because from the outset, the evidence, even before you investigated it, is overwhelmingly on the side of what we saw happening that day, and they had the time and they proved pretty conclusively what had happened.
 
 [01:36:02] Art Bell:  
 What are the puffs of dust supposed to mean to these conspiracy theorists?

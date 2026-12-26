@@ -1290,7 +1290,7 @@ Okay. I wanted to talk to you about what Ed Dames was talking about, and as he w
 The most. I suppose if you were looking at it from the edge, you would see that.
 
 [02:34:40] Caller 30 (Jason):  
-Exactly, the most junk right in the middle-stars, debris, everything. Yeah. So the theory goes that the sun, as it's spinning around the spiral, is not spinning around on a perfect horizontal plane. It's moving around, but it's moving around. You could kind of think of a. Oh, I was just thinking of a carousel where the horses are going up and down as they're also going around the big circle.
+Exactly, the most junk right in the middle-stars, debris, everything. Yeah. So the theory goes that the sun, as it's spinning around the spiral, is not spinning around on a perfect horizontal plane. It's moving around, but it's moving around. You could kind of think of a- oh, I was just thinking of a carousel where the horses are going up and down as they're also going around the big circle.
 
 [02:35:08] Art Bell:  
 I've got it.

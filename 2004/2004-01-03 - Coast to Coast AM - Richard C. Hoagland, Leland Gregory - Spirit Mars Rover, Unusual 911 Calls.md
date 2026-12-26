@@ -3143,7 +3143,7 @@ It's 16. I think we can probably play this, can't we?
 Yeah. I don't see why not.
 
 [02:05:38] Art Bell:  
-It's a. You think this is a prank?
+It's a- You think this is a prank?
 
 [02:05:41] Leland Gregory:  
 Yes, I do think it's a prank.

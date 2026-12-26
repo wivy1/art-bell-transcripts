@@ -236,7 +236,7 @@ And we'll get there. You know, let me tell you something. I was in the Philippin
 Yes.
 
 [00:19:04] Art Bell:  
-I lived in the. I still have a condo in Manila. The Philippines is a poor country. A lot of the majority of the citizens in the Philippines subsist on $1 a day or $2 a day or less. I mean, that's what you would call a poor country. It's slowly getting better and better, but even in the Philippines, they have what's called PhilCare. It's national health care, and people aren't going broke because it exists.
+I lived in the- I still have a condo in Manila. The Philippines is a poor country. A lot of the majority of the citizens in the Philippines subsist on $1 a day or $2 a day or less. I mean, that's what you would call a poor country. It's slowly getting better and better, but even in the Philippines, they have what's called PhilCare. It's national health care, and people aren't going broke because it exists.
 
 [00:19:31] Ronald Klatz:  
 Mm-hmm.

@@ -261,7 +261,7 @@ It was the same story. Oh my!
 And after that, I had what post-traumatic stress disorder for a couple years. I couldn't in the dark. I would keep looking down. If I went to the bathroom, I wouldn't want to look into other rooms. I was just scared to death.
 
 [00:20:04] Art Bell:  
-Well, you see, it's a. I mean, a lot of people consider it a violation, like when there's a rape, you know, of a woman. I mean, it's a violation of everything that is you,
+Well, you see, it's a- I mean, a lot of people consider it a violation, like when there's a rape, you know, of a woman. I mean, it's a violation of everything that is you,
 
 [00:20:16] Caller 2 (Don):  
 It is. And all those years, I didn't know what was going on, and people didn't talk about abductions. I didn't know if it was me or if there were days to just what was going on. And like I said, when I read Communion, there's a picture of what I seen when I was five years old.

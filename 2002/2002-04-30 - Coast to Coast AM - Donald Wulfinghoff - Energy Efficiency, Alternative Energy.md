@@ -1283,7 +1283,7 @@ Well, then you burn up people like ants with a magnifying glass.
 That's correct. And so,
 
 [01:50:53] Art Bell:  
-You know, you are. I've got to tell you, you're getting some comments on my. I get these comments on a computer as we go through the program, and some people are regarding you as kind of anti-technology. And almost everything we're running by you here, sort of doesn't work.
+You know, you are. I've got to tell you, you're getting some comments on my- I get these comments on a computer as we go through the program, and some people are regarding you as kind of anti-technology. And almost everything we're running by you here, sort of doesn't work.
 
 [01:51:11] Art Bell:  
 Well, is that an unfair assessment? Are you? Would you say of yourself, you're kind of anti-technology?

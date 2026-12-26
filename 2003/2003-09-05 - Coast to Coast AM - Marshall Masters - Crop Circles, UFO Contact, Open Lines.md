@@ -2641,7 +2641,7 @@ It's a sound clip of hell. You can hear fire burning, and you can hear people li
 Soul burning. Where, where, where did this come from?
 
 [02:32:44] Caller 31:  
-Well, I have a. I listened to a satanist heavy metal band. They're named Deicide, and it's on their CD. It's really cool.
+Well, I have a- I listened to a satanist heavy metal band. They're named Deicide, and it's on their CD. It's really cool.
 
 [02:32:51] Art Bell:  
 So in other words, they created the sound, right?

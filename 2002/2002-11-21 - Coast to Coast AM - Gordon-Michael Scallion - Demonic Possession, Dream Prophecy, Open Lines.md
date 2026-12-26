@@ -566,7 +566,7 @@ And took a hit, a big hit.
 Yes.
 
 [01:02:01] Gordon-Michael Scallion:  
-We withstood the dot-com meltdown, which was an enormous hit. Another one. I mean, there's a. If we look back, let's say three years, we can see that we've taken major, major hits. You know, I'm more concerned right now about other things that are going on. Our trade deficit is, and it's just out of sight. Unemployment is just really climbing. We don't have true numbers in that because people have been out of work for so long that they're not included in the numbers.
+We withstood the dot-com meltdown, which was an enormous hit. Another one. I mean, there's a- if we look back, let's say three years, we can see that we've taken major, major hits. You know, I'm more concerned right now about other things that are going on. Our trade deficit is, and it's just out of sight. Unemployment is just really climbing. We don't have true numbers in that because people have been out of work for so long that they're not included in the numbers.
 
 [01:02:34] Art Bell:  
 That's right.
@@ -770,7 +770,7 @@ It can, and it will.
 And it will. Yeah.
 
 [01:32:38] Gordon-Michael Scallion:  
-It will. In the next 24 months, we're going to see a what I believe will be a crescendo or a peaking of that, and then after that, I think we're going to see a different kind of a tapering off. We're so much of what goes on in the world is governed by celestial beings, if you will, by planetary influences. You know, we know that the. You know, if you're going for surgery, we know you don't you want don't want to go on a full moon. And there's enough data that supports that. And we also know that certain planets create certain conditions. So next year is going to be a very prime year for possession. It will really take hold, and a lot of it has to do with Mars will be closer to Earth than it's been in over a century.
+It will. In the next 24 months, we're going to see a what I believe will be a crescendo or a peaking of that, and then after that, I think we're going to see a different kind of a tapering off. We're so much of what goes on in the world is governed by celestial beings, if you will, by planetary influences. You know, we know that the- you know, if you're going for surgery, we know you don't you want don't want to go on a full moon. And there's enough data that supports that. And we also know that certain planets create certain conditions. So next year is going to be a very prime year for possession. It will really take hold, and a lot of it has to do with Mars will be closer to Earth than it's been in over a century.
 
 [01:33:32] Art Bell:  
 Actually, I have- closer than it's been in 50,000 years, is what I heard.

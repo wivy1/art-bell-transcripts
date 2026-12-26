@@ -282,7 +282,7 @@ I know that calling from Kansas City, Missouri, 710 Talk Radio. We love you in K
 Thank you.
 
 [00:32:44] Caller 6 (Jim):  
-I've listened to you for a long time, but I have a. I know you like ghost stories.
+I've listened to you for a long time, but I have a- I know you like ghost stories.
 
 [00:32:47] Art Bell:  
 I do.

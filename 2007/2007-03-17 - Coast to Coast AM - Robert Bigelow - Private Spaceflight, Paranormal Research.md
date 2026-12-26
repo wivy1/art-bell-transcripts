@@ -64,7 +64,7 @@ All right, let's update where things are. You launched your first spacecraft whe
 July the 12th of last year.
 
 [00:13:39] Art Bell:  
-July 12th last year, and you had some biologics on the spacecraft, and you had a lot of. I guess you had cameras. You had communications gear. You're a private citizen putting a spacecraft in orbit, and in orbit, it still is, right?
+July 12th last year, and you had some biologics on the spacecraft, and you had a lot of- I guess you had cameras. You had communications gear. You're a private citizen putting a spacecraft in orbit, and in orbit, it still is, right?
 
 [00:14:01] Robert Bigelow:  
 Oh, definitely. It'll be there for- Some forecasts are as long as 13 years, and probably no less than 10 years, depending upon solar flare activity.

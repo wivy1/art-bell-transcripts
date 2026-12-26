@@ -982,7 +982,7 @@ Okay. The most likely explanation - I'm quoting now - is a huge solar oscillatio
 Do you know that a group of Israeli scientists believe that the dinosaurs were killed by irradiation from the sun, not the traditional means we think, but rather the sun did it? A big group of scientists in Israel.
 
 [01:01:22] Edward A. Dames:  
-Yeah, that's a little bit further back than I would want to try to establish a pattern with it. So 11,500 years in the past is about as far back as my team goes in trying to establish geophysical patterns. Speaking of patterns, there is a. I posted the map. I asked Shawn, your webmaster, to post a map on your homepage. A map with the location of the next 9-plus magnitude earthquake on it.
+Yeah, that's a little bit further back than I would want to try to establish a pattern with it. So 11,500 years in the past is about as far back as my team goes in trying to establish geophysical patterns. Speaking of patterns, there is a- I posted the map. I asked Shawn, your webmaster, to post a map on your homepage. A map with the location of the next 9-plus magnitude earthquake on it.
 
 [01:01:53] Art Bell:  
 Oh my! All right, I'm on my way.
@@ -2143,7 +2143,7 @@ Yes, yes. Bin Laden appears to be still alive, but very badly injured. He was in
 Mm-hmm. And do you see him leading us into Armageddon?
 
 [02:26:00] Edward A. Dames:  
-Negative. He doesn't have much more of a. I mean, his communication, his command and control is tenuous at best. I mean, my team could put an X on his present location in a matter of 72 hours, but I think our resources would be better served by doing other things.
+Negative. He doesn't have much more of a- I mean, his communication, his command and control is tenuous at best. I mean, my team could put an X on his present location in a matter of 72 hours, but I think our resources would be better served by doing other things.
 
 [02:26:22] Caller 18:  
 I read that he said that he thought he was the Messiah.

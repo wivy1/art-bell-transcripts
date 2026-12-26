@@ -290,7 +290,7 @@ Sentiment in Congress is swinging in our direction. So over the last five years,
 Okay, do you? Would you care to name what you think the next states will be? Probably you're not wild about the idea at all because it's competition, actually. But there will be other states that will do as Colorado has done and Washington, I guess. Who comes next, do you think?
 
 [00:21:03] Sally Vander Veer:  
-Well, there's a lot of work going on in Maryland now. I think you know, you probably know that. Washington D.C. did pass. Hawaii's coming up. You know, a lot of. Well, we just saw what happened in Ohio. They failed because they had a ridiculous proposition for their people. But I think I'm trying to think of other states. I mean, really, every state, almost every state, is looking into this issue. We're seeing. I'm trying to think of other states that we have another company that goes into other states and teaches them how to grow in the same manner that we do. So we're pretty active. Illinois just launched this last week.
+Well, there's a lot of work going on in Maryland now. I think you know, you probably know that. Washington D.C. did pass. Hawaii's coming up. You know, a lot of- well, we just saw what happened in Ohio. They failed because they had a ridiculous proposition for their people. But I think I'm trying to think of other states. I mean, really, every state, almost every state, is looking into this issue. We're seeing. I'm trying to think of other states that we have another company that goes into other states and teaches them how to grow in the same manner that we do. So we're pretty active. Illinois just launched this last week.
 
 [00:21:48] Art Bell:  
 Wow.

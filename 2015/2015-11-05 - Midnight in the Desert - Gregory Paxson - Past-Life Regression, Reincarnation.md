@@ -73,7 +73,7 @@ I do. I do. And the story of the doctor taking somebody back through hypnosis of
 Right?
 
 [00:13:00] Gregory Paxson:  
-And somebody starts describing a scene that's taking place clearly in some other time and some other place, and they have this experience of they have a patient talking about a past incarnation, talking about a past life, and whether the doctor likes it or not, after that session is over, the patient's big problem seems to go away. And that story is kind of a. I think the term is a chestnut, famously described by Brian Weiss in Many Lives, Many Masters, also by an old teacher of mine, Dr. Helen Wambach, who wrote Past Lives: The Evidence Under Hypnosis.
+And somebody starts describing a scene that's taking place clearly in some other time and some other place, and they have this experience of they have a patient talking about a past incarnation, talking about a past life, and whether the doctor likes it or not, after that session is over, the patient's big problem seems to go away. And that story is kind of a- I think the term is a chestnut, famously described by Brian Weiss in Many Lives, Many Masters, also by an old teacher of mine, Dr. Helen Wambach, who wrote Past Lives: The Evidence Under Hypnosis.
 
 [00:13:51] Art Bell:  
 Okay.

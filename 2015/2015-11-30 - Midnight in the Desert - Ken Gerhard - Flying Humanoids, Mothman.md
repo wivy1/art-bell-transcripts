@@ -687,7 +687,7 @@ So you yeah you've seen it, huh?
 Yeah, and it definitely wasn't a plane or anything like that. I mean, you could see a human type shape.
 
 [01:38:07] Ken Gerhard:  
-You should definitely go online and look up some of the videos of the. Again, it's UFH unidentified flying humanoids, and there are some Mexican UFO researchers that have basically posted a lot of these videos of these strange. Sounds very similar to what you're describing-a man-like form, kind of just hovering around up in the air.
+You should definitely go online and look up some of the videos of the- again, it's UFH unidentified flying humanoids, and there are some Mexican UFO researchers that have basically posted a lot of these videos of these strange. Sounds very similar to what you're describing-a man-like form, kind of just hovering around up in the air.
 
 [01:38:29] Caller 4:  
 Wow! I'll look into it.

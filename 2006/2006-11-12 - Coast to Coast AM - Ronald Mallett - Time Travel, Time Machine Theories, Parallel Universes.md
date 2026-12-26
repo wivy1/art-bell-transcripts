@@ -930,7 +930,7 @@ Yeah, you're right that if you put too much energy in too small a region, then i
 It's kind of like a- it's kind of like a collider, in a sense, isn't it?
 
 [02:16:16] Ronald Mallett:  
-Ah, well, in the sense of what I'm doing, you have you know these four intersecting beams, but they're intersecting in a way that they create an effective circulating beam of light. So they're not. If you want, you could I think of the. I guess the intersecting beams are sort of colliding with each other, but they don't collide. They sort of just intersect with each other, and you're interested in the region in which they're not intersecting, in that little area between the intersecting light beams, and that's the area where space should be being twisted and time being twisted.
+Ah, well, in the sense of what I'm doing, you have you know these four intersecting beams, but they're intersecting in a way that they create an effective circulating beam of light. So they're not. If you want, you could I think of the- I guess the intersecting beams are sort of colliding with each other, but they don't collide. They sort of just intersect with each other, and you're interested in the region in which they're not intersecting, in that little area between the intersecting light beams, and that's the area where space should be being twisted and time being twisted.
 
 [02:16:53] Art Bell:  
 Wildcard line in Florida, Philip, you're on the air with Professor Mallett.

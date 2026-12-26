@@ -377,7 +377,7 @@ And I'm really sorry to see you go, but George does a great job as well.
 Yes, he does. He will do just fine, sir. Anyway, what's up?
 
 [00:31:23] Caller 7:  
-Yes, sir. Back in 1960, '63. I'm 62, I'm 58 years old. I have a. I had a girlfriend back then, and she and I were. I live. I live in Amarillo, Texas, and she and I were heading out by the VA hospital. And -
+Yes, sir. Back in 1960, '63. I'm 62, I'm 58 years old. I have a- I had a girlfriend back then, and she and I were. I live. I live in Amarillo, Texas, and she and I were heading out by the VA hospital. And -
 
 [00:31:48] Art Bell:  
 I know where that is. I lived in Amarillo.

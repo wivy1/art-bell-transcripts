@@ -814,7 +814,7 @@ And so that would be an interesting way to see if you get anything that actually
 Conventional wisdom has always said self-awareness would be the biggie, the big one. You think so, or you think it'd take more than that?
 
 [01:29:01] Cynthia Sue Larson:  
-It takes more than that because remember, we just said that we don't even know what consciousness is, so that means we don't know what I am, and we don't know what self-awareness is. We're actually just on the. I know it sounds crazy, but we're just at the point right now of differentiating between what we pay attention to and what general background awareness is, it gets into the field of quantum cognition and the way our memory system actually has a very quantum nature to it also.
+It takes more than that because remember, we just said that we don't even know what consciousness is, so that means we don't know what I am, and we don't know what self-awareness is. We're actually just on the- I know it sounds crazy, but we're just at the point right now of differentiating between what we pay attention to and what general background awareness is, it gets into the field of quantum cognition and the way our memory system actually has a very quantum nature to it also.
 
 [01:29:32] Art Bell:  
 I've got cats. I've got cats. I think they're self-aware.

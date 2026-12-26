@@ -2095,7 +2095,7 @@ I just wanted to comment on his *October Sky*. Fantastic movie. I've watched at 
 Yes.
 
 [02:21:50] Caller 8:  
-Now I want to draw a timeline for you. Tuesday morning this week, 1:17 a.m. Mile marker 37, I-75 in Dayton, Ohio. There was a fantastic blue light that was there for about a second and a half. It lit up the inside of my truck, just like the beginning of sorry, the beginning of the. Oh, what's that movie?
+Now I want to draw a timeline for you. Tuesday morning this week, 1:17 a.m. Mile marker 37, I-75 in Dayton, Ohio. There was a fantastic blue light that was there for about a second and a half. It lit up the inside of my truck, just like the beginning of sorry, the beginning of the- Oh, what's that movie?
 
 [02:22:15] Art Bell:  
 Close Encounters of the Third.

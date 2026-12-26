@@ -2412,7 +2412,7 @@ From that sector, from the psychic sector,
 Yeah,
 
 [02:34:51] Hank Wesselman:  
-Yeah. Well, I suspect that there is a. I suspect that there's a spiritual protocol, for lack of a better term. I don't think that you're really allowed to get into somebody's head and mess with them, unless, of course, you're one of the dark forces. You know, we have these spirits of the dead and so forth that seem to assault people with the disorder called schizophrenia, for example, these people seem to lack protection. But the rest of us have a kind of shield, and I suspect that the physical body is a kind of shield which protects us from people getting into our field, people of equal or lower vibration, and messing with us.
+Yeah. Well, I suspect that there is a- I suspect that there's a spiritual protocol, for lack of a better term. I don't think that you're really allowed to get into somebody's head and mess with them, unless, of course, you're one of the dark forces. You know, we have these spirits of the dead and so forth that seem to assault people with the disorder called schizophrenia, for example, these people seem to lack protection. But the rest of us have a kind of shield, and I suspect that the physical body is a kind of shield which protects us from people getting into our field, people of equal or lower vibration, and messing with us.
 
 [02:35:33] Art Bell:  
 Now, I will tell you this: prior to nine eleven, and people are welcome to go back and check the programs, oh, say a month or two prior to nine eleven, I had call after call after call from people saying something really big is about to happen. So they had a general idea that an event, a major event, was very close, but nobody had specifics.

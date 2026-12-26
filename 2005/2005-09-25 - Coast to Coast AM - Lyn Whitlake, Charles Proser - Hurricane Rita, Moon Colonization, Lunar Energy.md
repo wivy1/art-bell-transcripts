@@ -1454,7 +1454,7 @@ That I didn't include his. He has his area of expertise is using a nuclear space
 Oh, I see. Oh, yes, there are advocates of that, of course.
 
 [01:54:17] Charles Proser:  
-It was a little out of you know. You shoot a lot and then you cut it down, so it didn't quite fit in with the rest of things. But other than that, I've been to the. I premiered it at the National Space Society in Washington.
+It was a little out of you know. You shoot a lot and then you cut it down, so it didn't quite fit in with the rest of things. But other than that, I've been to the- I premiered it at the National Space Society in Washington.
 
 [01:54:35] Art Bell:  
 Yes.

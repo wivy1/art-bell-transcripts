@@ -86,7 +86,7 @@ I'm with you 100%.
 Kind of a cleansing. All right, so now you have this podcast, and I've heard that you do some paranormal occasionally? You do sort of everything, right?
 
 [00:06:03] Joe Rogan:  
-Yeah, well, I've done quite a bit of paranormal, and I did quite a bit on the. I did a Syfy show called Joe Rogan Questions Everything,
+Yeah, well, I've done quite a bit of paranormal, and I did quite a bit on the- I did a Syfy show called Joe Rogan Questions Everything,
 
 [00:06:10] Art Bell:  
 Right.

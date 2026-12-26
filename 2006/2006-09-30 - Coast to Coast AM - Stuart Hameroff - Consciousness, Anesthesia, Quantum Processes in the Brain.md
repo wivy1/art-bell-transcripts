@@ -160,7 +160,7 @@ Yes. You know, it was really lucky. My God. You know, I have been phoning my kid
 Well, we're okay. You probably cannot get through because obviously most of the phone lines here are down on the ground.
 
 [00:31:30] Caller 5 (Nena):  
-Yeah, it's scary when you're on the 19th floor of the. I can't imagine your building, my God.
+Yeah, it's scary when you're on the 19th floor of the- I can't imagine your building, my God.
 
 [00:31:36] Art Bell:  
 Well, you can because you were here.
