@@ -842,7 +842,13 @@ All right. Where were you?
 We were sitting in our car in the cemetery recording, and you'll hear me say, and just sitting there having to key, and then this voice breaks in, but I can't tell you what it says.
 
 [01:14:39] Art Bell:  
-What was? No. What was? What? What? What do your words mean? And just sitting there having to key. What does that mean?
+What was? No.
+
+[01:14:39] Barbara McBeath:  
+And hopefully maybe somebody can.
+
+[01:14:41] Art Bell:  
+What was? What? What? What do your words mean? And just sitting there having to key. What does that mean?
 
 [01:14:46] Barbara McBeath:  
 Just what I do on my job.
@@ -931,11 +937,17 @@ Yes, I love the EVPs. Are very whispery. Some of them are so much of a whisper t
 [01:18:17] Art Bell:  
 Why a whisper? I mean, that clearly is a whisper. It's not a loud voice coming in weakly, as in a whisper. It's a whisper, whisper, as in "Am I dead?"
 
-[01:18:28] Barbara McBeath:  
+[01:18:27] Barbara McBeath:  
 Mm-hmm.
 
+[01:18:27] Art Bell:  
+Right?
+
+[01:18:28] Barbara McBeath:  
+Yes.
+
 [01:18:32] Art Bell:  
-Right? Yes. Okay. I don't know what to say about that except as you know, and I know, Barbara, it bothers you too to hear so many children's voices.
+Okay. I don't know what to say about that except as you know, and I know, Barbara, it bothers you too to hear so many children's voices.
 
 [01:18:41] Barbara McBeath:  
 Yes, that's been one thing that's really surprised me on how many children we get on recording.
@@ -1436,7 +1448,25 @@ That it's some kind of serious sin that we don't know about, more serious than w
 Oh yeah.
 
 [01:54:38] Art Bell:  
-In other words, hell might be repeating something that you did that was wrong? Yes. Who I don't think yeah that would be horrible. It'd be absolutely horrible. Okay. Let's continue. I you know I every show that we do, I want to get. In fact, here's something I have to get in now before it gets too late. A lot of people are going to want to contact you. For obvious reasons, there will be requests. I'm sure for you to come and visit a specific location for obvious reasons. You know, people want to hear from loved ones that are gone. I don't know if it's a good idea or not, but I know you're going to get some of that, and people just will want to converse with you. Many people out there are doing their own EVP work, and I know that you try and encourage people to do it themselves, right?
+In other words, what hell would... Hell might be repeating something
+
+[01:54:42] Barbara McBeath:  
+Yes.
+
+[01:54:42] Art Bell:  
+That you did that was wrong?
+
+[01:54:44] Barbara McBeath:  
+Yes.
+
+[01:54:45] Art Bell:  
+Who knows? I don't think... I don't...
+
+[01:54:48] Barbara McBeath:  
+It would be horrid, wouldn't it?
+
+[01:54:49] Art Bell:  
+Yeah, that would be horrible. It'd be absolutely horrible. Okay. Let's continue. I you know I every show that we do, I want to get. In fact, here's something I have to get in now before it gets too late. A lot of people are going to want to contact you. For obvious reasons, there will be requests. I'm sure for you to come and visit a specific location for obvious reasons. You know, people want to hear from loved ones that are gone. I don't know if it's a good idea or not, but I know you're going to get some of that, and people just will want to converse with you. Many people out there are doing their own EVP work, and I know that you try and encourage people to do it themselves, right?
 
 [01:55:30] Brendan Cook:  
 Yes, we do.
@@ -2105,10 +2135,10 @@ Thank you.
 Yes, I have a. Going to sleep with a few extra lights on tonight.
 
 [02:38:03] Art Bell:  
-I hear that. Yeah,
+I hear that.
 
 [02:38:05] Caller 7 (Jeff):  
-I have a little different interpretation of one of the messages that was played.
+Yeah, I have a little different interpretation of one of the messages that was played.
 
 [02:38:11] Art Bell:  
 Which one?
@@ -2123,9 +2153,15 @@ Extremely little,
 Or extremely little, exactly right. And what I heard could be the way I heard it. It could be. It could be, "Do I seem small?"
 
 [02:38:30] Art Bell:  
-Really? Yeah. What number was that, folks?
+Really?
 
-[02:38:33] Brendan Cook:  
+[02:38:31] Caller 7 (Jeff):  
+Yeah.
+
+[02:38:32] Art Bell:  
+What number was that, folks?
+
+[02:38:33] Barbara McBeath:  
 Seventeen.
 
 [02:38:34] Art Bell:  

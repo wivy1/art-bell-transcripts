@@ -70,16 +70,28 @@ Well, hello, Art. Hello there. This is Ray In Kansas City.
 Hello, Ray.
 
 [00:24:48] Caller 2 (Ray):  
-Hi. I was just reading today something about the Gulf War illness. Yes. I understand there may be some kind of big cover-up concerning that. Do you know anything about
+Hi. I was just reading today something about the Gulf War illness.
+
+[00:24:53] Art Bell:  
+Yes.
+
+[00:24:54] Caller 2 (Ray):  
+I understand there may be some kind of big cover-up concerning that. Do you know anything about it?
 
 [00:25:00] Art Bell:  
-It? Yes. If you watch, did you see 60 Minutes last Sunday? No, sir, I didn't. Well, that's what they covered. The explosion of a plant, for example, in Iraq during the war, which exposed many of our soldiers to chemical weapons. All the alarms went off. Pentagon said, Ah, they're all false alarms. But they weren't, and the Pentagon now admits it. And they they say, of course, why? It really has not come to our attention to investigate this until now. That's a bunch of bull.
+Yes. If you watch, did you see 60 Minutes last Sunday?
+
+[00:25:04] Caller 2 (Ray):  
+No, sir, I didn't.
+
+[00:25:05] Art Bell:  
+Well, that's what they covered. The explosion of a plant, for example, in Iraq during the war, which exposed many of our soldiers to chemical weapons. All the alarms went off. Pentagon said, Ah, they're all false alarms. But they weren't, and the Pentagon now admits it. And they they say, of course, why? It really has not come to our attention to investigate this until now. That's a bunch of bull.
 
 [00:25:35] Caller 2 (Ray):  
-Exactly, I
+Exactly, I agree.
 
 [00:25:38] Art Bell:  
-Agree. Yeah, they lie.
+Yeah, they lie.
 
 [00:25:40] Caller 2 (Ray):  
 I think they have lied about it. It's the same type of thing that the Agent Orange
@@ -556,7 +568,13 @@ Lexington, Illinois.
 Lexington, Illinois. All right. Go ahead. Oh, you've got your radio on. You've got to turn that off, sir.
 
 [00:52:42] Caller 14:  
-To turn it off? Yes. I'm not talking to him now, though, right?
+To turn that off?
+
+[00:52:43] Art Bell:  
+Yes.
+
+[00:52:44] Caller 14:  
+I'm not talking to him now, though, right?
 
 [00:52:45] Art Bell:  
 Ah, who's him?
@@ -619,10 +637,10 @@ Yeah, of course. I mean, if you know, I work for a network, and if along the lin
 No, Well, I'm talking pretty much the same kind of situation. You're not responsible for your for your employees' personal
 
 [00:54:57] Art Bell:  
-No, but
+No, but it...
 
 [00:54:58] Caller 14:  
-Relationship.
+Relationships.
 
 [00:54:58] Art Bell:  
 Right, but it it would be it could be perceived that way. Of course, look, yes, the answer to that is yes. I am sure. In a lot of ways, I am tied to what other people in the network do. Potentially. Now, am I responsible specifically if somebody else in the network does something terrible? No. Could it reflect if it was a big press story? Yeah, sure, it could. Did this come at a bad moment for the president? Couldn't be worse. Was it planned that way? Oh, I'm sure a lot of Democrats think so. Timed just right to crash in on the president and ruin his moment of glory, otherwise glory. I don't know. I my guess is, you know, early in the day when it was breaking, people were hearing it on other radio shows and they were calling in and saying, "It's the end of Clinton. This is it." Roger Morris, look what happened with Roger Morris. It's the end of Clinton? No, it's not. No, it's not. To some degree, it is embarrassing. from the president's perspective, poorly timed. Doesn't fit in with the village people image very well, unless you just want to include the village vixen as part of the image. Makes a rough cut on family values, but probably not the end of the president's candidacy, to be sure. East of the Rockies, you're on the air. Hi.
@@ -700,7 +718,13 @@ Heya, heyo, heya, heyo. Now
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. All right, listen. Here's what's coming tonight. We're going to have open lines, as we're having tomorrow night. Dr. Hurtak will be here. A lot of people have been waiting for that interview. And Sunday coming up on Dreamland is Dr. Steven Greer, founder and director of the Center for the Study of Extraterrestrial Intelligence, or CSETI. That's going to be Sunday. CSETI coming up this Sunday on Dreamland. Dr. Hurtak tomorrow night. Tonight, it's all yours. West of the Rockies, you're on the air. Hi.
 
 [01:01:33] Caller 16:  
-Hi, this is the Economist, Monterrey. What I expect for the future if we cross the bridge? Yes. Yes. Well, currently I'm looking at projections of the deficit after 1997, which Quince Daly happens to be this year, and we're looking at a big spike going up about $700 billion by the year 2002. $700 billion annual deficit. Can you believe that? Unless we absolutely instill the health care plan of President Clinton, the projected deficits at that time would be around $50 billion by the year 2002.
+Hi, this is the Economist, Monterrey. What I expect for the future if we cross the bridge?
+
+[01:01:39] Art Bell:  
+Yes.
+
+[01:01:40] Caller 16:  
+Yes. Well, currently I'm looking at projections of the deficit after 1997, which coincidentally happens to be this year, and we're looking at a big spike going up about $700 billion by the year 2002. $700 billion annual deficit. Can you believe that? Unless we absolutely instill the health care plan of President Clinton, the projected deficits at that time would be around $50 billion by the year 2002.
 
 [01:02:11] Art Bell:  
 The nation overwhelmingly rejected the health care plan.
@@ -1346,7 +1370,25 @@ I do recall the incident. Yes, Pete.
 That's what I'm thinking about. Although a massive cover-up, it would be so huge, people in the Navy would be talking about it already, wouldn't It?
 
 [01:39:08] Art Bell:  
-Well, Pete, that's the way I've been looking at it. In other words, it certainly is a friendly fire, stupid phrase, incident, is possible, but the cover-up required would be so massive, so criminal, so horrible that it's hard to imagine it could be done. And for that reason, I've been hesitant. However, we have seen other cover-ups, haven't we? Yeah. Mm-hmm. Yeah. Good night, Art. Good night, Pete. Yeah, look, it's possible. It's just not the first likely thing that I would have jumped for. I think that 800 was brought down by a bomb or a missile. That's likelihood. I think it's more likely a missile. But that's all speculation until they finally tell us what it really was. And I'm the more time that goes by, the more likely I think it is that we will never have a definitive answer. And I hope I'm wrong. Wildcard line, you're on the air. Hi.
+Well, Pete, that's the way I've been looking at it. In other words, it certainly is a friendly fire, stupid phrase, incident, is possible, but the cover-up required would be so massive, so criminal, so horrible that it's hard to imagine it could be done. And for that reason, I've been hesitant to...
+
+[01:39:27] Caller 30 (Pete):  
+However, we have seen other cover-ups, haven't we?
+
+[01:39:31] Art Bell:  
+Yeah.
+
+[01:39:32] Caller 30 (Pete):  
+Mm-hmm.
+
+[01:39:33] Art Bell:  
+Yeah.
+
+[01:39:33] Caller 30 (Pete):  
+Good night, Art.
+
+[01:39:34] Art Bell:  
+Good night, Pete. Yeah, look, it's possible. It's just not the first likely thing that I would have jumped for. I think that 800 was brought down by a bomb or a missile. That's likelihood. I think it's more likely a missile. But that's all speculation until they finally tell us what it really was. And I'm the more time that goes by, the more likely I think it is that we will never have a definitive answer. And I hope I'm wrong. Wildcard line, you're on the air. Hi.
 
 [01:40:09] Caller 31 (Charlie):  
 That's Charlie, liberal and Californian.
@@ -1391,19 +1433,31 @@ I absolutely agree with that. Why do you think Bob Dole was Richard one of the c
 Oh yes, they do. And the flock that was running at the White House was Morris and Clinton.
 
 [01:42:24] Caller 31 (Charlie):  
-Well, I think I think you know something. Let's let's let's face facts, okay? Politicians, politicians. What you're talking about, Bob Dole, or what you're talking about, Bill Clinton, have dirt in their closet, okay? Neither guy is perfect, and for the Republicans to sit there and say, you know what, Bob Dole is so perfect and he's so clean and he's next to God, well, that's a bunch of crap, okay? Every any any intelligent person knows that, and the average American citizen knows that that's a bunch
+Well, I think I think you know something. Let's let's let's face facts, okay? Politicians, politicians. What you're talking about, Bob Dole, or what you're talking about, Bill Clinton, have dirt in their closet, okay? Neither guy is perfect, and for the Republicans to sit there and say, you know what, Bob Dole is so perfect and he's so clean and he's next to God, well, that's a bunch of crap, okay? Every any any intelligent person knows that, and the average American citizen
 
 [01:42:52] Art Bell:  
-Of. I know that is Bob Dole is not perfect and period. Now, from if you want to have a discussion about morality, I think that Bob Dole is arguably more personally moral than is Bill Clinton.
+Bob, Bob Dole...
+
+[01:42:52] Caller 31 (Charlie):  
+Knows that that's a bunch of gar...
+
+[01:42:53] Art Bell:  
+I know that is. Bob Dole is not perfect and period. Now, from if you want to have a discussion about morality, I think that Bob Dole is arguably more personally moral than is Bill Clinton.
 
 [01:43:08] Caller 31 (Charlie):  
-I would disagree with that. Bill Clinton is a. Bill Clinton has had one wife. He has kept his family together. Is that true with Bob Dole? No. Has Bob Dole ever ever fooled around on his wife? All I can say is that it's funny how he kicked his wife and kid out of the house. Well, you have absolutely
+No, I would disagree with that. Bill Clinton is a...
+
+[01:43:10] Art Bell:  
+Oh.
+
+[01:43:10] Caller 31 (Charlie):  
+Bill Clinton has had one wife. He has kept his family together. Is that true with Bob Dole? No. Has Bob Dole ever ever fooled around on his wife? All I can say is that it's funny how he kicked his wife and kid out of the house. Well, you have absolutely
 
 [01:43:23] Art Bell:  
 No evidence. No evidence that Bob Dole has had a series of.
 
 [01:43:28] Caller 31 (Charlie):  
-There certainly is evidence that he's the fact that he kicked his wife and kid out of the house, and not only that, his ex-wife was fighting him for money while he was paying Elizabeth Doll all this extra money for being his secretary. That's kind of funny how that was going on. But I think for you to say that you know we don't know how how moral Bob Doll is because we don't sleep with him. That's period. And so for us to get into that is absolutely ridiculous. But the thing is,
+There certainly is evidence that he's the fact that he kicked his wife and kid out of the house, and not only that, his ex-wife was fighting him for money while he was paying Elizabeth Dole all this extra money for being his secretary. That's kind of funny how that was going on. But I think for you to say that you know we don't know how how moral Bob Dole is because we don't sleep with him. That's period. And so for us to get into that is absolutely ridiculous. But the thing is,
 
 [01:43:52] Art Bell:  
 Well, what do you mean we, Tonto? I speak for your speak for yourself, Charles. Now I don't know what you do in your spare time.
@@ -1451,13 +1505,25 @@ This Mark from San Antonio. Hi, Mark. I just wanted to paint a little picture fo
 Yeah, we will.
 
 [01:47:27] Caller 33 (Mark):  
-Okay, picture. Let's say. Can you remember? And I guess it was late forties or fifties. They showed that that bridge wagging in that hurricane's wind. The what? I don't know. I guess it was a Golden Gate Bridge or something like that. There's an old black and white film of the bridge kind of waving in the wind of a hurricane.
+Okay, picture. Let's say. Can you remember? And I guess it was late forties or fifties. They showed that that bridge wagging in that hurricane's wind.
+
+[01:47:38] Art Bell:  
+The what?
+
+[01:47:39] Caller 33 (Mark):  
+I don't know. I guess it was a Golden Gate Bridge or something like that. There's an old black and white film of the bridge kind of waving in the wind of a hurricane.
 
 [01:47:47] Art Bell:  
 Oh, I think I've seen it. Yes.
 
 [01:47:50] Caller 33 (Mark):  
-Well, it didn't break, but it sure did get stressed out, didn't it? Yeah. One more thing. Evidently, Morris is not that finicky of an eater.
+Yeah. Well, it didn't break, but it sure did get stressed out, didn't it?
+
+[01:47:53] Art Bell:  
+Yeah.
+
+[01:47:54] Caller 33 (Mark):  
+One more thing. Evidently, Morris is not that finicky of an eater.
 
 [01:48:02] Art Bell:  
 Okay. Well, I don't. I don't know about his culinary habits, sir. I'll try and rise above the innuendo. I do say though that if she managed to actually account for any of the content of the first lady's speech or the president's, and you know that's possible. I mean, from what I hear, the allegations are Morris actually let her get on the phone, listen to his conversations with the president, made her let her be privy to lots of inside information. I wonder if she planned all along. I mean, she kept a diary of all this, right? Planned all along, you know, knew that she was hanging onto a goldmine there, and figured she'd sell her story at the right time. She did document it, right? So I wonder if she was like encouraging him in bed. Tell me more, Mister Morris. Tell me more. It makes me hot. Tell me more. He just spilled his guts. Want to really have a good time? Then I call the president. Let me listen in. Pretty seedy stuff, huh? But I'll tell you, boy, the press glommed on all this yesterday. It was the only thing they talked about yesterday. It was amazing. East of the Rockies, you're on the air. Hi, whoops, would have been wild card line. You're on the air. Top of the morning,
@@ -1487,10 +1553,22 @@ I heard on a radio show here. Tell me what you think of this. There was a guy wh
 Ray Briem.
 
 [01:50:14] Caller 34 (Mike):  
-No, no, it was actually an entertainment show. It nothing. It wasn't really that type of program at all. But the next day, the guy was called The CEO was called to Washington after the the crash of 800. And
+No, no, it was actually an entertainment show. It nothing. It wasn't really that type of program at all.
+
+[01:50:19] Art Bell:  
+Mm-hmm.
+
+[01:50:20] Caller 34 (Mike):  
+But the next day, the guy was called The CEO was called to Washington after the the crash of 800. And basically...
 
 [01:50:29] Art Bell:  
-You mean the CEO of TWA? Yeah. I broke that four days ago, sir.
+Oh, you mean the CEO of TWA?
+
+[01:50:31] Caller 34 (Mike):  
+Yeah.
+
+[01:50:31] Art Bell:  
+I broke that four days ago, sir.
 
 [01:50:33] Caller 34 (Mike):  
 Okay.
@@ -2313,10 +2391,22 @@ Which is the station I'm on. So some interesting things have occurred. For examp
 Is that right?
 
 [02:38:45] Art Bell:  
-Is that is right? Yes. Wow. It is the most listened to radio program in the Bay Area. Period.
+Yeah, that is right. Yes.
+
+[02:38:46] Caller 48:  
+Wow.
+
+[02:38:47] Art Bell:  
+Mm-hmm. It is the most listened to radio program in the Bay Area. Period.
 
 [02:38:51] Caller 48:  
-All right. Sounds great. Art, by the way, I did get your book, and it is fantastic. I just wanted to stress everybody out there, if you're a really fan of the show, to get it. It's fantastic.
+All right.
+
+[02:38:52] Art Bell:  
+Yeah.
+
+[02:38:52] Caller 48:  
+Sounds great. Hey, Art, by the way, I did get your book, and it is fantastic. I just wanted to stress everybody out there, if you're a really fan of the show, to get it. It's fantastic.
 
 [02:39:01] Art Bell:  
 It is a cool book, and I'm an advertiser a long time. I've got a neat fact here, dear Art. On a visit to the library in May, I gave the reference desk your 800 number and suggested they order the Art of Talk. Well, I never thought they would. About every 10 days, I'd check the card catalog to see if there was a listing, and nothing. Well, now guess what? They got it. It's listed, and 16 other people have beaten me to reserving it. That's Mike in Minnesota.

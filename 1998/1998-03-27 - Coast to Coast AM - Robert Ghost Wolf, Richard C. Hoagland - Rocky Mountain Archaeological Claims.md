@@ -1009,13 +1009,55 @@ And I'm calling it Gabriel.
 Why?
 
 [01:43:19] Robert Ghost Wolf:  
-Well, Gabriel was the gatekeeper, wasn't he? According to our stories. Yes. In Judeo-Christian belief, and when Adam and Eve were cast out of heaven, he stood there with his sword of fire and blocked the gateway so they couldn't return. All right. Likewise, Gabriel would be the gatekeeper to this place, meaning that you would have to get to a certain frequency. And using today's languages, you'd have to get to a certain resonance in order to be able to enter the spirit world. Right. In order to be able to see the portals, which might appear to us as stone, but if you get to a certain frequency, you see the opening. So here is looking up at this cliff, right alongside as you go down along the castle. At the far end of the canyon is this figure that I'm looking at. I'm going, my God, look at that one! And as we look at the photographs, it looks like what I'm going to call an angel that was carved by Raphael. I mean, the features are there, the pageboy haircut, the wings are there. Seems to be holding some sort of a book or some sort of an object, which is that indicating that he's reading the Akashic records? Yes. Okay. He's looking back at the other sculptures or figures or formations, and he's looking back that way. And the strange contrast is that what he's looking back is the ancient past. It's almost like when you walk through this canyon, you are looking at a library of times, events, and things that happened on Earth in different time realities, and which gives one the impression of, am I looking at a library or am I looking at a game board? Yes, there's some sort of game board for the gods. Because everything back toward the griffins is very old, very ancient, and then all of a sudden we have this angel. Now, is it an angel? Is it a wing being? Is it what we want to call it? To me, a wing being is an angel. Very clear. Whatever it is, it does look like an angel, and it looks like something you'd see in front of the Christmas tree.
+Well, Gabriel was the gatekeeper, wasn't he? According to our stories.
+
+[01:43:23] Art Bell:  
+Yes.
+
+[01:43:24] Robert Ghost Wolf:  
+In Judeo-Christian belief, and when Adam and Eve were cast out of heaven, he stood there with his sword of fire and blocked the gateway so they couldn't return.
+
+[01:43:31] Art Bell:  
+All right.
+
+[01:43:33] Robert Ghost Wolf:  
+Likewise, Gabriel would be the gatekeeper to this place, meaning that you would have to get to a certain frequency. And using today's languages, you'd have to get to a certain resonance in order to be able to enter the spirit world.
+
+[01:43:46] Art Bell:  
+Right.
+
+[01:43:47] Robert Ghost Wolf:  
+In order to be able to see the portals, which might appear to us as stone, but if you get to a certain frequency, you see the opening. So here is looking up at this cliff, right alongside as you go down along the castle.
+
+[01:44:01] Art Bell:  
+Mm-hmm.
+
+[01:44:01] Robert Ghost Wolf:  
+At the far end of the canyon is this figure that I'm looking at. I'm going, my God, look at that one! And as we look at the photographs, it looks like what I'm going to call an angel that was carved by Raphael. I mean, the features are there, the pageboy haircut, the wings are there. Seems to be holding some sort of a book or some sort of an object, which is that indicating that he's reading the Akashic records?
+
+[01:44:29] Art Bell:  
+Yes.
+
+[01:44:29] Robert Ghost Wolf:  
+Okay. He's looking back at the other sculptures or figures or formations, and he's looking back that way. And the strange contrast is that what he's looking back is the ancient past. It's almost like when you walk through this canyon, you are looking at a library of times, events, and things that happened on Earth in different time realities, and which gives one the impression of, am I looking at a library or am I looking at a game board?
+
+[01:45:05] Art Bell:  
+Yes.
+
+[01:45:05] Robert Ghost Wolf:  
+There's some sort of game board for the gods. Because everything back toward the griffins is very old, very ancient, and then all of a sudden we have this angel. Now, is it an angel? Is it a wing being? Is it what we want to call it? To me, a wing being is an angel.
+
+[01:45:26] Art Bell:  
+Very clear. Whatever it is, it does look like an angel.
+
+[01:45:29] Robert Ghost Wolf:  
+And it looks like something you'd see in front of the Christmas tree, doesn't it?
 
 [01:45:31] Art Bell:  
-Yeah, it does exactly so.
+Yeah, it does. Exactly so, yes, sir. It does.
 
 [01:45:34] Robert Ghost Wolf:  
-Yes, sir. It does. This is way up at the top. Could not get to it. Could not get to it. The snow was too bad. The ice was too bad. But it is as tall as the Sphinx, from what I could tell. And if we look at the smaller photograph, you'll notice that there were some carvings down at the lower right-hand corner.
+This is way up at the top. Could not get to it. Could not get to it. The snow was too bad. The ice was too bad. But it is as tall as the Sphinx, from what I could tell. And if we look at the smaller photograph, you'll notice that there were some carvings down at the lower right-hand corner.
 
 [01:46:02] Art Bell:  
 I see that, yes.
@@ -1096,7 +1138,13 @@ Well, if it stood secret this long, it can stand secret a little longer. I've se
 Yeah.
 
 [01:56:52] Robert Ghost Wolf:  
-And to have these records gone, again, we're going to have people who are going to go pro and con on that. Well, maybe it's good that these things are going because now we have to figure something new out. But you know it's kind of hard to figure something new out when you don't know where you came from. And if the more and more that we can do to establish that we might have come from someplace else, that we are not necessarily all that we've been told that we are, that we might be more. How can we move forward? I mean, wasn't there a time when we thought the world was flat? Yes. And then there was someone who said no. And what did they do to Copernicus about that? What did they do to Columbus? What did they do to the Inca and the Mayan when they told them about traveling to the stars and about using flying machines? And when they talked to them about the technologies that they had, and they became so frightened that they literally leveled ground. They leveled the temples to the ground. It's we're in this cycle of self destruction and self doubt that's got to stop. And the only way that I can figure out how to do it, the only way that the elders who talked to me and taught me can figure out how to do it, is why don't we do something different this time? And instead of attacking people's falsities, their untruths, why don't we just bring out the truth? And if you bring out the truth to people, sort of like in the letter that you just read, if you bring out the truth, how can you deny your own truth? You'd be denying yourself.
+And to have these records gone, again, we're going to have people who are going to go pro and con on that. Well, maybe it's good that these things are going because now we have to figure something new out. But you know it's kind of hard to figure something new out when you don't know where you came from. And if the more and more that we can do to establish that we might have come from someplace else, that we are not necessarily all that we've been told that we are, that we might be more. How can we move forward? I mean, wasn't there a time when we thought the world was flat?
+
+[01:57:21] Art Bell:  
+Yes.
+
+[01:57:22] Robert Ghost Wolf:  
+And then there was someone who said no. And what did they do to Copernicus about that? What did they do to Columbus? What did they do to the Inca and the Mayan when they told them about traveling to the stars and about using flying machines? And when they talked to them about the technologies that they had, and they became so frightened that they literally leveled ground. They leveled the temples to the ground. It's we're in this cycle of self destruction and self doubt that's got to stop. And the only way that I can figure out how to do it, the only way that the elders who talked to me and taught me can figure out how to do it, is why don't we do something different this time? And instead of attacking people's falsities, their untruths, why don't we just bring out the truth? And if you bring out the truth to people, sort of like in the letter that you just read, if you bring out the truth, how can you deny your own truth? You'd be denying yourself.
 
 [01:58:20] Art Bell:  
 All right, here. Let me read. I agree with you completely. It just this just can't be denied, Art. Please ask Robert if he thinks it possible that those civilizations, the ones that built what we're seeing, may have destroyed themselves from too much technology, speculation, I suppose.
@@ -1114,10 +1162,10 @@ I can't speculate on that yet.
 I understand.
 
 [02:00:15] Robert Ghost Wolf:  
-I can tell you what I saw with remote vision. But is it remote vision, or was it just an Indian having a vision? Yeah. Winds of change.
+I can tell you what I saw with remote vision. But is it remote vision, or was it just an Indian having a vision?
 
-[02:00:27] Art Bell:  
-We sure are having winds of change right now. NASA just released the fact the Earth has actually slowed in its rotation due to the ferocity of El Niño. We have social change continuing. Everybody's heard by now about the in Arkansas, it seems like things are speeding right along, to me, Robert, and maybe this discovery is coming at an appropriate time to cause people to somehow reset the direction they're headed in. I don't know. I don't know. I'm just a talk show host.
+[02:00:21] Art Bell:  
+Yeah. Winds of change. We sure are having winds of change right now. NASA just released the fact the Earth has actually slowed in its rotation due to the ferocity of El Niño. We have social change continuing. Everybody's heard by now about the in Arkansas, it seems like things are speeding right along, to me, Robert, and maybe this discovery is coming at an appropriate time to cause people to somehow reset the direction they're headed in. I don't know. I don't know. I'm just a talk show host.
 
 [02:01:07] Robert Ghost Wolf:  
 Well, you know, if we go down to the petroglyphs, now here's an interesting phenomenon because somehow Colorado led me to Arizona. Arizona led me to a meeting with the Hopi. The Hopi sat down. We did ceremony for many many days, as you're aware of.
@@ -1663,19 +1711,31 @@ Yeah, this is Francisco in Reno, Art. Robert, this is an amazing photograph I'm 
 You're asking whether anybody else has taken a photograph of the same.
 
 [02:44:03] Robert Ghost Wolf:  
-It's entirely possible.
+It's entirely possible. There's a lot of people in the world.
 
-[02:44:05] Art Bell:  
-There's a lot of people in the world, but do we know of any? No. Do you, Robert?
+[02:44:07] Caller 17 (Francisco):  
+You know, I mean...
+
+[02:44:07] Art Bell:  
+But do we know of any? No.
+
+[02:44:09] Caller 17 (Francisco):  
+Right.
+
+[02:44:09] Robert Ghost Wolf:  
+No.
+
+[02:44:09] Art Bell:  
+Do you, Robert?
 
 [02:44:10] Robert Ghost Wolf:  
 No.
 
 [02:44:11] Art Bell:  
-No. All right. Okay.
+No. All right.
 
 [02:44:13] Caller 17 (Francisco):  
-Because I'm looking at the art, you know, the angel Gabriel, and you can see the wings, and you can see, I guess, those are hands in front. And looks like it.
+Okay. Because I'm looking at the art, you know, the angel Gabriel, and you can see the wings, and you can see, I guess, those are hands in front. And looks like it.
 
 [02:44:21] Robert Ghost Wolf:  
 It's holding something. It could be a book. It could be a harp. It's because of the horizontal lines. I'm assuming it's some sort of a book or some sort of a tablet.

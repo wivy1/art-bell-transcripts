@@ -1163,7 +1163,25 @@ Yeah.
 All right. So obviously, this, you know, I would presume you probably had a lot of threats over the years. Why did you choose to send the audio of this one along?
 
 [00:55:29] Steven M. Greer:  
-The reason I chose to send the audio of this one along, and also a key point of this, is that when you call the number that caller ID showed it was coming from, it's a non-existent number. Right. This is an electronically altered voice. Right. So, you know, is this a threat you take seriously? Yes. Is it something that alters anything we'll do? No. If anything, we will redouble our efforts. Now, the reason I think people need to know about this sort of thing is that it proves the point I made back in the '90s when we had briefed the CIA director for President Clinton, for CIA director, we had briefed the head of intelligence, Joint Staff.
+The reason I chose to send the audio of this one along, and also a key point of this, is that when you call the number that caller ID showed it was coming from,
+
+[00:55:37] Art Bell:  
+Mm-hmm.
+
+[00:55:38] Steven M. Greer:  
+It's a non-existent number.
+
+[00:55:40] Art Bell:  
+Right.
+
+[00:55:40] Steven M. Greer:  
+This is an electronically altered voice.
+
+[00:55:42] Art Bell:  
+Right.
+
+[00:55:43] Steven M. Greer:  
+So, you know, is this a threat you take seriously? Yes. Is it something that alters anything we'll do? No. If anything, we will redouble our efforts. Now, the reason I think people need to know about this sort of thing is that it proves the point I made back in the '90s when we had briefed the CIA director for President Clinton, first CIA director, we had briefed the head of intelligence, Joint Staff, the head of Defense Intelligence...
 
 [00:56:06] Art Bell:  
 A lot of people, Doctor, a lot of people have no idea that was actually done, that the CIA director was briefed.
@@ -1474,7 +1492,19 @@ I think very few people. And remember, the Vatican is very much like the U.S. go
 I didn't say that.
 
 [01:38:29] Steven M. Greer:  
-Okay, I did, and it's true, and particularly when it comes to this stuff. But the Vatican is a highly compartmented operation as well. Yes. Now, are there compartmented operations within, for example, Opus Dei that is sitting on this? Yes. Does that mean the Pope has full knowledge or access? No. I mean, this is the myth that the media has propelled out to the public, even about the U.S. president. If you're the U.S. president, it doesn't mean that you know all things as some omniscient ruler. You only know what people are willing to tell you, and if you're dealing with an unacknowledged special access project, which is the proper term for these super secret black projects, they're not going to tell the president if they don't want to. They're not going to tell the Secretary of Defense.
+Okay, I did, and it's true, and particularly when it comes to this stuff. But the Vatican is a highly compartmented operation as well.
+
+[01:38:36] Art Bell:  
+Yes.
+
+[01:38:37] Steven M. Greer:  
+Now, are there compartmented operations within, for example, Opus Dei that is sitting on this? Yes. Does that mean the Pope has full knowledge or access? No. I mean, this is the...
+
+[01:38:46] Art Bell:  
+Huh.
+
+[01:38:47] Steven M. Greer:  
+This is the myth that the media has propelled out to the public, even about the U.S. president. If you're the U.S. president, it doesn't mean that you know all things as some omniscient ruler. You only know what people are willing to tell you, and if you're dealing with an unacknowledged special access project, which is the proper term for these super secret black projects, they're not going to tell the president if they don't want to. They're not going to tell the Secretary of Defense.
 
 [01:39:11] Art Bell:  
 Well, that really... Okay, so that sounds just like the Vatican is structured exactly the way our government is.
@@ -1625,13 +1655,43 @@ Do you think that a lot of what we believe as religion could also be explained s
 A lot of it, absolutely. But and a lot of it is something that can be experienced. And remember, experience is the mother of all science. Empirical observation, experience is the wellspring of all science. And so, there's no reason to diminish experience. The point is is that if we don't have the instrumentation to detect certain things, it doesn't mean it's not there. It just means we haven't developed instrumentation yet. For example, did X-rays exist before we had the ability to detect X-rays? Yes, of course they existed. So we're dealing now with civilizations that are able to morph, if you will, or to transition into faster than speed of light forms. And you then step into an area that some people would call metaphysical, but it's actually very scientific, so it's not as if there's a clear barrier between science and this kind of information. The problem is, is that we're viewing this through the prism of 20th, 21st century, early 21st century science, which is really in its infancy. And so, what I point out to people is that there are sciences that will evolve over time where we can specifically measure and note things that are now considered to be impossible, metaphysical things. So, I think we have to take scientifically. And I'm a scientist. I'm a medical doctor, and it's not like I'm a psychiatrist. I mean, you know, I was take care of people being shot and stabbed and heart attacks. The point is, is that we have to view this with some humility and understand that at this point in the evolution of the human race, we're maybe half a step out of the jungle in terms of scientific knowledge. We're not that far advanced, even though we think we are, and there's a tremendous amount in the universe yet to be discovered where we can then scientifically reproduce it. But we can't ignore the early things that we discover just because we can't quantify everything doesn't mean it's there. And this is a huge mistake in my opinion, that the SETI project is making. They're trying to use electromagnetic signals to detect civilizations, which if they are advanced beyond the barrier of the speed of light, will be beyond the electromagnetic spectrum as it is currently described.
 
 [02:02:13] Art Bell:  
-Well, they're currently correcting some of their some of the way they do biz. You know, they need to so forth. Yes. When you're on the side of Mount Shasta, communicating with something, what do you think you're communicating with? Well, I mean, have for example, a further question: Have you ever gone beyond you know light in response to light? Has it ever come down to even rudimentary forms of communication of ideas of any sort or concepts or anything?
+Well, they're currently correcting some of their some of the way they do biz. You know,
+
+[02:02:18] Steven M. Greer:  
+Yes, of course. They need to.
+
+[02:02:18] Art Bell:  
+They're looking for light and so forth. Yes. When you're on the side of Mount Shasta, communicating with something, what do you think you're communicating with?
+
+[02:02:29] Steven M. Greer:  
+Well,
+
+[02:02:29] Art Bell:  
+Do you have any... I mean, have for example, a further question: Have you ever gone beyond you know light in response to light? Has it ever come down to even rudimentary forms of communication of ideas of any sort or concepts or anything?
 
 [02:02:46] Steven M. Greer:  
-Yes, it has, and I think that this is gets into a whole question of how far do we want to take this at this time? Right. But the CSETI experiment, if you want to call it an experiment, has it has been to go all over the world where there have been credible reports of these objects, and see how far we can take it. Now we're doing this on $3.85. We don't have NASA's multi-billion-dollar budget, which is really flushing money down the toilet. But ouch! You know, I maybe shouldn't say that since my uncle was involved with NASA very heavily. But the point is, is that there are things that we are doing now, which are oriented towards at least mapping out what are the possibilities of contact. Now, if we're not alone in the universe, and if they're here, even though it's an humble approach, I mean, we don't have the resources to do what NASA is doing, or even that SETI is doing. Shouldn't we make some attempt in that direction? And you know, I remind people we've had some rather spectacular things happen. In the '90s, we had over the volcano Popo in Mexico an enormous triangular craft that came and circled and signaled with us, and it was fully materialized. We have here at Mount Shasta a couple of years ago, I think it was 1999, had a enormous triangular formation that was seen all over the United States. That it came right over the mountain, turned over us. We signaled to it; it signaled back. Now,
+Yes, it has, and I think that this is gets into a whole question of how far do we want to take this at this time?
+
+[02:02:52] Art Bell:  
+Right.
+
+[02:02:52] Steven M. Greer:  
+But the CSETI experiment, if you want to call it an experiment, has it has been to go all over the world where there have been credible
+
+[02:03:01] Art Bell:  
+Right.
+
+[02:03:01] Steven M. Greer:  
+Reports of these objects, and see how far we can take it. Now we're doing this on $3.85. We don't have NASA's multi-billion-dollar budget, which is really flushing money down the toilet. But ouch! You know, I maybe shouldn't say that since my uncle was involved with NASA very heavily. But the point is, is that there are things that we are doing now, which are oriented towards at least mapping out what are the possibilities of contact. Now, if we're not alone in the universe, and if they're here, even though it's an humble approach, I mean, we don't have the resources to do what NASA is doing, or even that SETI is doing. Shouldn't we make some attempt in that direction? And you know, I remind people we've had some rather spectacular things happen. In the '90s, we had over the volcano Popo in Mexico an enormous triangular craft that came and circled and signaled with us, and it was fully materialized. We have here at Mount Shasta a couple of years ago, I think it was 1999, had a enormous triangular formation that was seen all over the United States. That it came right over the mountain, turned over us. We signaled to it; it signaled back. Now,
 
 [02:04:12] Art Bell:  
-Doctor, people would say, "Well, why is that important? Why volcanoes?" is what I'd say.
+Doctor, why...
+
+[02:04:12] Steven M. Greer:  
+People would say, "Well, why is that important?"
+
+[02:04:14] Art Bell:  
+"Why volcanoes?" is what I'd say.
 
 [02:04:17] Steven M. Greer:  
 Well, that's a very good question. And by the way, this was way out in space. This particular object was enormous. I would say that there is a large body of evidence that these extraterrestrial vehicles have been around volcanic areas, and I don't believe it is a geophysical effect like quartz and minerals and what have you, because that piezoelectric effect is very well described. These are very different from that, and I believe it may be because they're concerned about the stability of the earth, the stability of the earth's crust. There may be other reasons we don't understand, but there is. I mean, it's true that when Mount Pinatubo was blowing in the Philippines, there were all kinds of craft seen. If you go to look at some of the videotape from Japan at Mount Unzen, this has been a phenomenon reported all over the world, and particularly around the Pacific Ring of Fire, as it's called.

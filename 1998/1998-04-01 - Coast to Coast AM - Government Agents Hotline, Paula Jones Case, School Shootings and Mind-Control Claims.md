@@ -118,25 +118,103 @@ Operation Golden Pheasant, the 82nd Airborne Division, remnants of it, right, we
 God, I remember that. I do remember that, as a matter of fact.
 
 [00:07:57] Caller 2:  
-Anyway, we were looking. There was this one Sandinista stronghold. It was causing a bunch of problems for us. We couldn't find it. We couldn't get it. Didn't know where it was. Somewhere in the mountains. Right. They called in. They said they were calling in a special aircraft To take the infrared picture of the jungle. Yes, sir. Point where it was. Uh huh. We went up patrol base, and we were briefed. Usually, by guys, they were in uniforms, nothing on them, but you knew that they weren't military.
+Anyway, we were looking. There was this one Sandinista stronghold. It was causing a bunch of problems for us. We couldn't find it. We couldn't get it. Didn't know where it was. Somewhere in the mountains.
+
+[00:08:11] Art Bell:  
+Right.
+
+[00:08:12] Caller 2:  
+They called in. They said they were calling in a special aircraft To take the infrared picture of the jungle.
+
+[00:08:21] Art Bell:  
+Yes, sir.
+
+[00:08:21] Caller 2:  
+Point where it was.
+
+[00:08:23] Art Bell:  
+Uh huh.
+
+[00:08:24] Caller 2:  
+We went up patrol base, and we were briefed. Usually, by guys, they were in uniforms, nothing on them, but you knew that they weren't military.
 
 [00:08:34] Art Bell:  
 Huh.
 
 [00:08:35] Caller 2:  
-They briefed us. They're gonna bring in the special craft. What we saw, especially this night, didn't. We never saw it. It never existed. This thing you didn't see that didn't exist.
+They briefed us. They're gonna bring in the special craft. What we saw, especially this night, didn't. We never saw it. It never existed.
 
-[00:08:49] Art Bell:  
-What did it look like?
+[00:08:47] Art Bell:  
+This thing you didn't see that didn't exist, what did it look like?
 
 [00:08:51] Caller 2:  
-Huh. This is about the size of a regular aircraft, a regular private or commercial military jet, right. About that size, maybe a little bigger. Not like the caller before you said. Not quite round. Kind of, not quite oval either. Okay. Color. This was a dark OD green. OD green. Right now, what we saw was also the tail set. What would have been the tail section.
+Huh. This is about the size of a regular aircraft, a regular...
+
+[00:08:58] Art Bell:  
+Private or commercial?
+
+[00:09:00] Caller 2:  
+Military.
+
+[00:09:01] Art Bell:  
+Military jet.
+
+[00:09:02] Caller 2:  
+Right.
+
+[00:09:02] Art Bell:  
+Okay.
+
+[00:09:02] Caller 2:  
+About that size,
+
+[00:09:03] Art Bell:  
+Right.
+
+[00:09:03] Caller 2:  
+Maybe a little bigger. Not like the caller before you said. Not quite round. Kind of, not quite oval either. Okay.
+
+[00:09:15] Art Bell:  
+Color?
+
+[00:09:17] Caller 2:  
+This was a dark OD green.
+
+[00:09:19] Art Bell:  
+OD green.
+
+[00:09:21] Caller 2:  
+Right. Now, what we saw was also the tail set. What would have been the tail section.
 
 [00:09:27] Art Bell:  
 Mm-hmm.
 
 [00:09:28] Caller 2:  
-Okay. There was a. If you were looking at it left to right on the side view, there would have been kind of like a hole. Kind of like a hole. Did you say? Right. Kind of like where what would have been a tail rotor if it had been a helicopter. Oh, I see what you say. Okay, but there was nothing there. No rotors, right? No rotors. No, no anything. No jet intake. No. No, no intakes. No.
+Okay. There was a. If you were looking at it left to right on the side view, there would have been kind of like a hole.
+
+[00:09:41] Art Bell:  
+Kind of like a hole, did you say?
+
+[00:09:42] Caller 2:  
+Right. Kind of like where what would have been a tail rotor if it had been a helicopter.
+
+[00:09:46] Art Bell:  
+Oh, I see what you say.
+
+[00:09:47] Caller 2:  
+Okay, but there was nothing there.
+
+[00:09:49] Art Bell:  
+No rotors.
+
+[00:09:50] Caller 2:  
+Right. No rotors. No, no anything.
+
+[00:09:52] Art Bell:  
+No jet intake, no...
+
+[00:09:55] Caller 2:  
+No, no intakes. No.
 
 [00:09:57] Art Bell:  
 Did you observe this thing in the air?
@@ -787,7 +865,13 @@ Okay, because I thought you were supposed to maybe do one in March, but that's o
 I know I meant to. I now here I am. I've got a time machine. Yeah, in order, I
 
 [00:59:22] Caller 8:  
-I know who you got it from. Well, I heard the show when you had him on the interview. He was pretty interesting. Yeah, but about that, I think that probably the interstellar time manipulator, if we might call it per se, when it's going to be invented, maybe later on in the year 2013, if that is to exist, I think there will be more possible.
+I know who you got it from. Well, I heard the show when you had him on the interview. He was pretty interesting.
+
+[00:59:29] Art Bell:  
+Yeah.
+
+[00:59:29] Caller 8:  
+But about that, I think that probably the interstellar time manipulator, if we might call it per se, when it's going to be invented, maybe later on in the year 2013, if that is to exist, I think there will be more possible.
 
 [00:59:41] Art Bell:  
 Wait a minute! Wait a minute! Wait a minute! How would you know that something's going to be invented in 2013 unless unless?
@@ -799,10 +883,40 @@ Okay, well,
 I mean, come clean.
 
 [00:59:51] Caller 8:  
-Okay, no, no, no, Mister. No, I'm calling from Quebec City. I said that I know, but no. Okay. Oh, it's a funny question to ask because I was well to tell you the truth, I was waiting for the 13th of March and see Mr. Starr assassinated because of that, because of the previous timeline he had before Christmas and he had well after Christmas. That didn't come true, did it?
+Okay, no, no, no, Mister. No, I'm calling from Quebec City.
 
-[01:00:12] Art Bell:  
-Yeah, it didn't come true. So, and he's the one who. Yeah, as a matter of fact, let me tell you something. You want to know something? Yes. The Secret Service called me. The FBI called me about that. Oh yeah. Yeah. Because I'm. Yeah, they did, and I said, I told the FBI, said, you know, and I said, this is going to take a minute. Let me explain to you. Actually, got two FBI agents called me about that. I said, look, this was a time traveler line that I had open. Do you understand that? A time traveler line, and this was a prediction made by a time traveler, and so the first agent said, "Thank you very much." Was very nice guy, hung up. Then the middle of the night, I get another call from another FBI agent. Direct, I'm telling you, and I said, I told him the same thing. I said, "Come on, this is a time traveler that said this." And finally, I guess they understood that it wasn't somebody who call up trying to make a threat or something. This was some sort of prediction. Which, by the way, it was already past the thirteenth when the guy called. I said, "I think Ken Starr is safe. The date is passed."
+[00:59:54] Art Bell:  
+You said that, I know, but...
+
+[00:59:55] Caller 8:  
+I know. Okay. Oh, it's a funny question to ask because I was well to tell you the truth, I was waiting for the 13th of March and see Mr. Starr assassinated because of that, because of the previous timeline he had before Christmas and he had well after Christmas.
+
+[01:00:10] Art Bell:  
+Well, that didn't... That didn't come true, did it?
+
+[01:00:12] Caller 8:  
+Yeah, it didn't come true. So, and he's the one who actually said...
+
+[01:00:14] Art Bell:  
+Yeah, as a matter of fact, let me tell you something. You want to know something?
+
+[01:00:17] Caller 8:  
+Yes.
+
+[01:00:17] Art Bell:  
+The Secret Service called me. The FBI called me about that.
+
+[01:00:21] Caller 8:  
+Oh yeah. Oh yeah?
+
+[01:00:22] Art Bell:  
+Yeah.
+
+[01:00:23] Caller 8:  
+Because I'm...
+
+[01:00:24] Art Bell:  
+Yeah, they did, and I said, I told the FBI, said, you know, and I said, this is going to take a minute. Let me explain to you. Actually, got two FBI agents called me about that. I said, look, this was a time traveler line that I had open. Do you understand that? A time traveler line, and this was a prediction made by a time traveler, and so the first agent said, "Thank you very much." Was very nice guy, hung up. Then the middle of the night, I get another call from another FBI agent. Direct, I'm telling you, and I said, I told him the same thing. I said, "Come on, this is a time traveler that said this." And finally, I guess they understood that it wasn't somebody who call up trying to make a threat or something. This was some sort of prediction. Which, by the way, it was already past the thirteenth when the guy called. I said, "I think Ken Starr is safe. The date is passed."
 
 [01:01:17] Caller 8:  
 Well, on top of everything else, they may have picked it up the time the last time I called you because I actually mentioned it, and I believe to be one of the only ones to mention it again because I listen to your show religiously.
@@ -1033,7 +1147,13 @@ Yeah.
 Yeah. It is one of the better April Fool's joke, a joke that Keith ever pulled. Last year, we tried to pull a joke on the FBI, but they got all upset with us. Actually, really upset with us. Actually, they threatened us, sort of. So we didn't go after the FBI this year. We did that joke, and it was that we had an automatic text to reverse speech conversion going, and a lot of people fell for it.
 
 [01:09:48] Caller 11:  
-Okay, I'll just do my two comments. You know how the reversals on that NASA guy said satellite seven was a lie or something? Yeah. Well, maybe Mars Observer was really like a nuclear missile to destroy the Cydonia region so a Surveyor wouldn't find anything.
+Okay, I'll just do my two comments. You know how the reversals on that NASA guy said satellite seven was a lie or something?
+
+[01:09:57] Art Bell:  
+Yeah.
+
+[01:09:58] Caller 11:  
+Well, maybe Mars Observer was really like a nuclear missile to destroy the Cydonia region so a Surveyor wouldn't find anything.
 
 [01:10:05] Art Bell:  
 Well, now don't you think that if Cydonia was destroyed by a nuclear detonation, somebody would notice?
@@ -1339,10 +1459,34 @@ Correct. And but that doesn't mean I take a lot of heat for that. That doesn't m
 Right.
 
 [01:33:47] Art Bell:  
-It just means that there's so much room for fraud that I can't separate the wheat from the chaff, and so I tend to sort of not deal with it. Right. Right. You know, I mean, I could go into a trance right now and believe me, I could sound like I'm channeling Ramtha. Right.
+It just means that there's so much room for fraud that I can't separate the wheat from the chaff, and so I tend to sort of not deal with it.
+
+[01:33:56] Caller 14 (Peter):  
+Right. Right.
+
+[01:33:57] Art Bell:  
+You know, I mean, I could go into a trance right now and believe me, I could sound like I'm channeling Ramtha.
 
 [01:34:04] Caller 14 (Peter):  
-Right. Have you heard of a book called The Only Planet of Choice? No. Please. I mean, I've read quite a bit of material. I find I'm very pragmatic. I don't. This one book completely changed the way I see things. It's a woman who's been channeling for 20 years the same entity. She has interest from high-level people. Somebody from Oxford, the Gene Roddenberry was involved. Right. A lot of serious academics and etc. And it's not a like a published book that you find. It's a very serious book. I think you should check it out.
+Right. Right. Have you heard of a book called The Only Planet of Choice?
+
+[01:34:09] Art Bell:  
+No.
+
+[01:34:10] Caller 14 (Peter):  
+Please. I mean, I've read quite a bit of material. I find I'm very pragmatic. I don't. This one book completely changed the way I see things. It's a woman who's been channeling for 20 years the same entity.
+
+[01:34:25] Art Bell:  
+Hmm.
+
+[01:34:26] Caller 14 (Peter):  
+She has interest from high-level people. Somebody from Oxford, the Gene Roddenberry was involved.
+
+[01:34:32] Art Bell:  
+Right.
+
+[01:34:33] Caller 14 (Peter):  
+A lot of serious academics and etc. And it's not a like a published book that you find. It's a very serious book. I think you should check it out.
 
 [01:34:45] Art Bell:  
 Okay. Do you understand though why I'm skeptical?
