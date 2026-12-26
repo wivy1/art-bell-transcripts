@@ -694,22 +694,22 @@ Right.
 For 30 years, they're the heart of the radio system of spacecraft going back to Ranger and Surveyor and Lunar Orbiter, and no one had ever, even in the, quote, primitive days of spaceflight, ever said turn off the radio to protect the TWTs. On this mission, for some reason, the mission rules said, you know, turn off the traveling-wave tube, which in essence made made the radio go silent, and have the onboard computer turn it back on in about 15 minutes after this event. That guaranteed, Art, that the engineers on Earth during that mysterious 15 minutes would never get any data at all coming down on the radio.
 
 [00:44:31] Art Bell:  
-I still don't understand what the fear was. Was it that the traveling-wave tube would be damaged when the bolts went, or that it would cause the explosive to detonate once it was armed, or no?
+I still don't understand what the fear was. Was it that the traveling-wave tube would be damaged when the bolts went, or that it would cause the explosive to detonate once it was armed, or-
 
 [00:44:41] Richard C. Hoagland:  
-It was vibration. It was like the old-style vacuum tubes. If they're hot, if they're energized, they're more susceptible to damage.
+No, it was vibration. It was like the old-style vacuum tubes. If they're hot, if they're energized, they're more susceptible to damage.
 
 [00:44:47] Art Bell:  
-Oh,
+Oh, okay.
 
 [00:44:47] Richard C. Hoagland:  
-Okay. During a vibratory event,
+During a vibratory event,
 
 [00:44:49] Art Bell:  
-I've
+I've got you.
 
 [00:44:50] Richard C. Hoagland:  
-Got. Than if they're cold.
+Than if they're cold.
 
 [00:44:50] Art Bell:  
 Right.
@@ -727,7 +727,13 @@ They'll know what we're talking about. You and I are not old enough to have thos
 Richard, I still have a tube radio in my closet.
 
 [00:45:06] Richard C. Hoagland:  
-Oh, but you don't turn it on, and you don't rarely drop it when it's on.
+Oh, but you don't turn it on, and you don't
+
+[00:45:09] Art Bell:  
+Rarely.
+
+[00:45:10] Richard C. Hoagland:  
+Drop it when it's on.
 
 [00:45:10] Art Bell:  
 No, you don't.
@@ -1840,13 +1846,31 @@ Yes,
 And beam the lasers down the tube like the little can and the candle. You can test it in orbit, provided somebody really wants to.
 
 [01:45:09] Art Bell:  
-All right. All right. Now let us leave this for a second, and let me ask you this: The Hubble is now sending back high-resolution photographs, so stunning images, so better
+All right. All right. Now let us leave this for a second, and let me ask you this: The Hubble is now sending back high-resolution photographs. So-
+
+[01:45:18] Richard C. Hoagland:  
+Stunning images.
+
+[01:45:19] Art Bell:  
+So in other words-
 
 [01:45:19] Richard C. Hoagland:  
-Than they were designed.
+Better than they were designed.
 
 [01:45:20] Art Bell:  
-Exactly. So in other words, we've got good imagery coming back. So what would stop them now from going back and looking at the Cydonia region of Mars?
+Exactly.
+
+[01:45:21] Richard C. Hoagland:  
+Yeah.
+
+[01:45:21] Art Bell:  
+So in other words, we've got good imagery coming back.
+
+[01:45:25] Richard C. Hoagland:  
+Yep.
+
+[01:45:25] Art Bell:  
+So what would stop them now from going back and looking at the Cydonia region of Mars?
 
 [01:45:31] Richard C. Hoagland:  
 Well, all right. Remember, from Earth orbit, from Hubble, the face itself is only one pixel. In other words, the Hubble was only used as a catcher's mitt to intercept the laser beam carrying the coded signal back across the solar system from the cameras on Mars Observer in Mars orbit.
@@ -3090,19 +3114,25 @@ Including a whole range of rather remarkable drugs that have been suddenly appea
 I have been hearing this,
 
 [02:46:12] Richard C. Hoagland:  
-And I've got some people that may be willing to talk to you. And we tried to get one of these into Christopher Reeve. All right, which documentably has helped two people I know who were quadriplegics hurt in sports accidents literally get up and walk when the doctors said they would never walk again, and there appears to be a very strange horror story going on around one of these drugs called Sygen, That if you take it, it will kill you. And my suspicious nature, after eleven years, twelve years doing this, I have developed a suspicious nature, Art, says, does someone not want Superman to get up and walk because he would tell the world how he got up and walked with this drug, and maybe this drug is too valuable and only a few people want to keep it secret? I've
+And I've got some people that may be willing to talk to you. And we tried to get one of these into Christopher Reeve. All right, which documentably has helped two people I know who were quadriplegics hurt in sports accidents literally get up and walk when the doctors said they would never walk again, and there appears to be a very strange horror story going on around one of these drugs called Sygen, That if you take it, it will kill you. And my suspicious nature, after eleven years, twelve years doing this, I have developed a suspicious nature, Art, says, does someone not want Superman to get up and walk because he would tell the world how he got up and walked with this drug, and maybe this drug is too valuable and only a few people want to keep it secret?
 
 [02:46:53] Art Bell:  
-Heard about Sygen. Now you're saying to cut through it that these drugs or the we have
+I've heard about Sygen.
+
+[02:46:54] Richard C. Hoagland:  
+All right.
+
+[02:46:54] Art Bell:  
+Now you're saying to cut through it that these drugs or the information-
 
 [02:46:59] Richard C. Hoagland:  
-Tried to get Sygen into Reeve, and I can tell you off the air a whole horror story of what the doctors at the University of Maryland Medical Center have been telling him, which is absolute crap.
+We have tried to get Sygen into Reeve, and I can tell you off the air a whole horror story of what the doctors at the University of Maryland Medical Center have been telling him, which is absolute crap.
 
 [02:47:09] Art Bell:  
-Well, now I
+Well, at any rate-
 
 [02:47:09] Richard C. Hoagland:  
-Think the doctors believe the crap, but I think that there are interesting wheels within wheels here, and it all goes back to what would you see on the visible landscape if Apollo was a program really designed to go to the moon, walk in the front door, bring home the goods, and those goods now are in the hands of a few people and are benefiting only a few and not the many.
+Now I think the doctors believe the crap, but I think that there are interesting wheels within wheels here, and it all goes back to what would you see on the visible landscape if Apollo was a program really designed to go to the moon, walk in the front door, bring home the goods, and those goods now are in the hands of a few people and are benefiting only a few and not the many.
 
 [02:47:29] Art Bell:  
 Okay, you think these - this information to create these drugs came from the same, quote, library, end quote, that the information to build the vehicles that we believe are flying around

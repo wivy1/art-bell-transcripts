@@ -463,8 +463,8 @@ The train is just a few yards in front of me, or parts of it anyway, twisted fro
 [00:54:39] Jason Walker:  
 An accident, not an act of terrorism. That's the word from Italian authorities after a small plane slammed into a skyscraper in Milan. At least three people were killed. Secretary of Defense Donald Rumsfeld paying tribute to members of the military. He says the troops have handled the situation in Afghanistan extremely well, saying that terrorist leaders are now having a much tougher time.
 
-[00:54:59] Donald Rumsfeld:  
-Apparently, we've put enough pressure on them that that their life is more difficult. It's harder for them to do what they do. It's harder to recruit. It's harder to raise money. It's harder to transfer money. It's harder to move between countries. It's harder to plan and execute terrorist acts.
+[00:54:59] Donald Rumsfeld (recording):  
+Certainly, we've put enough pressure on them that that their life is more difficult. It's harder for them to do what they do. It's harder to recruit. It's harder to raise money. It's harder to transfer money. It's harder to move between countries. It's harder to plan and execute terrorist acts.
 
 [00:55:15] Jason Walker:  
 Oh, the Army is paying tribute Friday in San Diego to three soldiers who were killed in Kandahar earlier this week. They died while trying to defuse enemy rockets. This is USA Radio News.
@@ -472,17 +472,17 @@ Oh, the Army is paying tribute Friday in San Diego to three soldiers who were ki
 [00:56:29] Jason Walker:  
 An arrest has been made in a celebrated murder case
 
-[00:56:32] Bernard Parks:  
+[00:56:32] Bernard Parks (recording):  
 At five thirty this afternoon. Detectives with the Los Angeles Police Department robbery homicide division arrested actor Robert Blake for the murder of his wife, 44-year-old Bonny Lee Bakley.
 
 [00:56:45] Jason Walker:  
 LA Police Chief Bernard Parks. Also arrested was Blake's bodyguard, but police say that Blake was the triggerman in the murder. Bakley was gunned down nearly a year ago. In the Ray Lewis civil assault case, an all-female jury has acquitted the football star, the Baltimore Ravens star linebacker, accused by two women of assaulting them in 1999. And the plaintiffs have been ordered to pay Lewis $5,000 each for malicious prosecution. Family members who lost loved ones on United Flight 93 have heard the chilling tape of the cockpit voice recorder. Some, however, chose not to listen after being warned by the FBI the tape was very graphic. This is USA Radio News.
 
 [00:57:59] Jason Walker:  
-Health officials warning of the possible dangers of the abortion drug known as RU-486. We have more on that story from USA's Jon Decker. The
+Health officials warning of the possible dangers of the abortion drug known as RU-486. We have more on that story from USA's Jon Decker.
 
 [00:58:07] Jon Decker:  
-FDA said it was unknown whether there is a causal relationship between a series of health problems and the use of the abortion pill known as mifepristone or misoprostol. The FDA said three women giving the abortion pill had ectopic pregnancies that ruptured, and one of the women died. Ectopic pregnancies are ones that develop outside the womb, often in the fallopian tubes. The FDA is advising doctors not to give the abortion pill to terminate ectopic pregnancies because it is not effective. The FDA also says it will continue to monitor the safety of the pill, which it approved in September 2000 over objections from pro-life groups. Jon Decker, USA Radio News, Washington.
+The FDA said it was unknown whether there is a causal relationship between a series of health problems and the use of the abortion pill known as Mifeprex or misoprostol. The FDA said three women giving the abortion pill had ectopic pregnancies that ruptured, and one of the women died. Ectopic pregnancies are ones that develop outside the womb, often in the fallopian tubes. The FDA is advising doctors not to give the abortion pill to terminate ectopic pregnancies because it is not effective. The FDA also says it will continue to monitor the safety of the pill, which it approved in September 2000 over objections from pro-life groups. Jon Decker, USA Radio News, Washington.
 
 [00:58:46] Jason Walker:  
 On Wall Street Thursday, the Dow lost 15 points. The Nasdaq was down eight. Jason Walker with news on the USA Radio Network.
@@ -1084,7 +1084,7 @@ Well, you're going for a ride. Thank you very much, hon. Here she is. This is Cr
 [01:54:00] Jason Walker:  
 News. I'm Jason Walker. Veteran actor Robert Blake arrested in connection with the murder of his wife. Bonny Lee Bakley was gunned down nearly a year ago. LA Police Chief Bernard Parks.
 
-[01:54:14] Bernard Parks:  
+[01:54:14] Bernard Parks (recording):  
 This is a case that has taken nearly a year to complete. More than 900 items of evidence linked to both Blake and Bakley, and they all have been carefully examined. Some of the evidence includes letters, records, photographs, and other physical evidence.
 
 [01:54:31] Jason Walker:  
@@ -1610,16 +1610,22 @@ Well, in places, you know, there are examples on Earth of where they have smashe
 It has come back. That's right. It's not a very promising picture, but it just seems like when maybe when the worst of it is coming into view, when people consider what kind of a world, what kind of a society their children are going to have in just say five years, and you've got all of these things coming to pass, the fullness of civilization, in other words, then maybe then it maybe the scales fall from people's eyes, and they have to get rid of the whole thing if they want to, if we want to you know, have a chance at some freedom and health, and I think that's what's going on. I mean, look at what kind of a society, for example, is it that virtually no one can get through the day without some kind of drug or drugs, legal, illegal, whatever? Where kids now, I mean, it's not enough to give kids Ritalin. Now, you know, kids as young as two are taking these heavy antidepressants. There's tens of millions of people on antidepressants, adults. That is, you know, the teenage suicide rate has tripled in the last 30 years.
 
 [02:45:33] Art Bell:  
-You're right. You're
+You're right. You're right.
 
 [02:45:33] John Zerzan:  
-On and on. I could give you two hours.
+I mean, on and on. I could give you two hours' worth of stuff.
 
 [02:45:35] Art Bell:  
-Oh, I know you could, but don't. I'm just
+Oh, I know you could, but don't. I'm just cur-
 
 [02:45:38] John Zerzan:  
-That's not politics. That's not what counts as a political issue in this country. So they're blocking out all of the real stuff.
+See, that's not politics. That's not what
+
+[02:45:40] Art Bell:  
+Okay.
+
+[02:45:41] John Zerzan:  
+Counts as a political issue in this country. So they're blocking out all of the real stuff.
 
 [02:45:45] Art Bell:  
 But John, don't you think that all drugs should be decriminalized?
@@ -1732,17 +1738,23 @@ Right now to reserve your copy of the April issue of the one and only After Dark
 [02:54:00] Jason Walker:  
 I'm Jason Walker. LA authorities contend Robert Blake shot and killed his wife last year outside a restaurant. Veteran actor and his bodyguard have been arrested. Police say Blake was the triggerman. Police Chief Bernard Parks says this was a sweeping investigation.
 
-[02:54:20] Bernard Parks:  
+[02:54:20] Bernard Parks (recording):  
 Detectives also interviewed over 150 witnesses, and the investigation has taken us all over the United States. In fact, detectives spent time in over 20 states since this investigation started. No other case in the department's history has required such an extensive travel.
 
 [02:54:38] Jason Walker:  
-Blake's attorney, Harlan Braun, says Blake is most concerned right now about his children. He says, "I'm a father. I've lived almost seventy years. I'm going to face what I have to face. I'm going to fight this. But what I don't want my children to do is to have their lives defined by me or by this particular event. Federal jury in Cincinnati convicting Clayton Lee Waagner on all six counts against him. He was charged with five weapons violations and possession of a stolen vehicle. He's also suspected of sending hundreds of fake anthrax letters to abortion clinics. The investigation is underway in Florida, where six people are dead after an Amtrak passenger train derailed. More than 90 people have been hurt. The so-called auto train carried more than 440 passengers and crew members and dozens of automobiles. This is USA Radio News.
+Blake's attorney, Harlan Braun, says Blake is most concerned right now about his children.
+
+[02:54:43] Harlan Braun (recording):  
+He says, "I'm a father. I've lived almost seventy years. I'm going to face what I have to face. I'm going to fight this. But what I don't want my children to do is to have their lives defined by me or by this particular event."
+
+[02:54:55] Jason Walker:  
+Federal jury in Cincinnati convicting Clayton Lee Waagner on all six counts against him. He was charged with five weapons violations and possession of a stolen vehicle. He's also suspected of sending hundreds of fake anthrax letters to abortion clinics. The investigation is underway in Florida, where six people are dead after an Amtrak passenger train derailed. More than 90 people have been hurt. The so-called auto train carried more than 440 passengers and crew members and dozens of automobiles. This is USA Radio News.
 
 [02:56:29] Jason Walker:  
-Four Pakistani men have been detained by French police that in connection with the investigation into alleged shoe bomber Richard Reid. The
+Four Pakistani men have been detained by French police that in connection with the investigation into alleged shoe bomber Richard Reid.
 
 [02:56:36] Paul Miller:  
-Men were picked up on the orders of a leading anti-terrorism judge. They're suspected of having fed and housed Mr. Reid before he boarded an American Airlines flight from Paris to Miami last December, and according to the U.S. indictment, tried to ignite the explosives in his shoes. He was prevented from doing so by flight attendants and passengers. Paul Miller, Paris.
+The men were picked up on the orders of a leading anti-terrorism judge. They're suspected of having fed and housed Mr. Reid before he boarded an American Airlines flight from Paris to Miami last December, and according to the U.S. indictment, tried to ignite the explosives in his shoes. He was prevented from doing so by flight attendants and passengers. Paul Miller, Paris.
 
 [02:56:59] Jason Walker:  
 Authorities say it was not an act of terrorism. Instead, simply an accident. Small plane slamming into a skyscraper in Milan, Italy. At least three people were killed. Israeli troops have now completed the withdrawal of Jenin, but they've now encircled that West Bank city to prevent Palestinians from leaving. Palestinian officials, meanwhile, claim that Israeli soldiers massacred hundreds of civilians. Israel denies the charge. This is USA Radio News.

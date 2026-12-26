@@ -259,10 +259,10 @@ The Democrats have the same problem on the other side. There are organizations t
 All right, what does Harry Browne say to the black voter?
 
 [00:52:35] Harry Browne:  
-Oh, there is so much to say to the black voter. In fact, somewhere during this campaign, I am going to issue a second emancipation proclamation of all of the things that we are going to do to free blacks from the inner city terror that they live in now. There are a number of things: end the war on drugs, so that their inner cities are no longer war zones; end welfare, not as we know it, but end federal welfare completely; end the minimum wage law, which keeps young blacks from getting on the first rung of the ladder, and so that they never do get a good job; end all of the end the income tax, of course, which is going to make more jobs available, but also the income tax as it stands now is a deterrent to getting off of welfare. Bring about a return of family values by repealing the income tax, so that families have the resources to raise their children in the values that they believe, and not Bill Clinton or Bill Doles. Pardon me, Bill Doles. Of values, keep getting these folks mixed
+Oh, there is so much to say to the black voter. In fact, somewhere during this campaign, I am going to issue a second emancipation proclamation of all of the things that we are going to do to free blacks from the inner city terror that they live in now. There are a number of things: end the war on drugs, so that their inner cities are no longer war zones; end welfare, not as we know it, but end federal welfare completely; end the minimum wage law, which keeps young blacks from getting on the first rung of the ladder, and so that they never do get a good job; end all of the end the income tax, of course, which is going to make more jobs available, but also the income tax as it stands now is a deterrent to getting off of welfare. Bring about a return of family values by repealing the income tax, so that families have the resources to raise their children in the values that they believe, and not Bill Clinton or Bill Dole's- Pardon me, Bob Dole's values. Keep getting these folks mixed up.
 
 [00:53:37] Art Bell:  
-Up. It's easy.
+It's easy.
 
 [00:53:39] Harry Browne:  
 There are so many things that we can do. It has been a tremendously cruel joke that has been played on blacks in this country by Democratic politicians, especially that have postured as friends of the black man, and yet everything that they do is designed, whether by hook or crook, or by intention, or by accident, or by ignorance, has been designed to keep the black people down in this country. Ending the war on drugs, for instance, would do so much just to restore the dignity of people in the black community who are being hassled by DEA officers, by local law enforcement. You know, a black man walks into an airport and pays cash for an airline ticket, and he's in real trouble. He's going to wind up in a detention room, searched. He's going to lose the money. He's going to have to sue the government to get it back. Why? Because any black man who's got $400 in his pocket in cash must be a drug dealer.
@@ -343,10 +343,10 @@ I suppose so, but I don't know why you would do so.
 Well, because I could undercut U.S. prices, no doubt.
 
 [01:08:01] Harry Browne:  
-Oh, well, you could do that with any product. That's always a possibility, but it usually works out that if you bring it back, it's going to cost you as much to do that as the difference in the price, and you're not really going to accomplish anything. The problem is that it's the illegality that creates the profits, that creates the market, that creates the problems in this. And if you just make marijuana legal, for instance, then all of the traffic in marijuana will suddenly switch over to cocaine. And then if you make cocaine legal, then all the traffic will switch over to crack and make crack legal, and it'll switch over to heroin. What you have to do is to make them all legal. And some people say, well, wouldn't you at least make it illegal for children? No, because if you make it illegal for children, then all of the criminal activity that is focused on adults today will be focused on children. And we are in a situation here where our cities are being destroyed. We can no longer afford to turn and look away from this. We have to face up to the fact that this is all a let's pretend game. That the war on drugs has done nothing except expand drug use in this country, and we can no longer afford it. We are destroying America. We are destroying American citizens. So you
+Oh, well, you could do that with any product. That's always a possibility, but it usually works out that if you bring it back, it's going to cost you as much to do that as the difference in the price, and you're not really going to accomplish anything. The problem is that it's the illegality that creates the profits, that creates the market, that creates the problems in this. And if you just make marijuana legal, for instance, then all of the traffic in marijuana will suddenly switch over to cocaine. And then if you make cocaine legal, then all the traffic will switch over to crack and make crack legal, and it'll switch over to heroin. What you have to do is to make them all legal. And some people say, well, wouldn't you at least make it illegal for children? No, because if you make it illegal for children, then all of the criminal activity that is focused on adults today will be focused on children. And we are in a situation here where our cities are being destroyed. We can no longer afford to turn and look away from this. We have to face up to the fact that this is all a let's pretend game. That the war on drugs has done nothing except expand drug use in this country, and we can no longer afford it. We are destroying America. We are destroying American citizens.
 
 [01:09:14] Art Bell:  
-Would end the war. Period.
+So you would end the war. Period.
 
 [01:09:15] Harry Browne:  
 Absolutely. When I was a child, I could walk through the small town outside of California where I lived at 10 o'clock at night without any fear whatsoever. There were no muggers. There were no gangs. There were no pushers. None of those things. Now crime has developed for reasons other than the war on drugs, but the war on drugs is obviously, without question, the biggest impetus that has created the crime wave that we have suffered in America the last 30 years.
@@ -451,13 +451,19 @@ Well, there are several things to be said about that, and I'll try to be as brie
 So you don't want to tinker under the hood. You want to just pull the hood up, detach it, yank the engine out, all together.
 
 [01:22:10] Harry Browne:  
-Right, and replace it with a smaller motor. That's it in a nutshell. One last thing about the FDA, if I may, because we've sort of left people hanging there with apparently no protection. We're not going to take medicines unless we have some assurance that those medicines are safe for us. So what are we going to do? We're going to ask our doctors. And what are our doctors going to do? They can't monitor every test themselves. Right. They in turn will find agencies that they will have confidence in, and those agencies probably will be backed up by insurance. So that if something does happen to you as a result of taking a medicine, you probably will be automatically insured by the product rather than your own insurance policy. The FDA does not take care of people when it makes mistakes. It just says, "Oops," and next time we'll do better. But private companies are put in the position where you will not do business with them unless they can prove to you that what they are offering you is safe.
+Right, and replace it with a smaller motor. That's it in a nutshell. One last thing about the FDA, if I may, because we've sort of left people hanging there with apparently no protection. We're not going to take medicines unless we have some assurance that those medicines are safe for us. So what are we going to do? We're going to ask our doctors. And what are our doctors going to do? They can't monitor every test themselves.
+
+[01:22:32] Art Bell:  
+Right.
+
+[01:22:33] Harry Browne:  
+They in turn will find agencies that they will have confidence in, and those agencies probably will be backed up by insurance. So that if something does happen to you as a result of taking a medicine, you probably will be automatically insured by the product rather than your own insurance policy. The FDA does not take care of people when it makes mistakes. It just says, "Oops," and next time we'll do better. But private companies are put in the position where you will not do business with them unless they can prove to you that what they are offering you is safe.
 
 [01:23:05] Art Bell:  
-Okay. So your position is, as a libertarian, there would be a period of anarchy is too strong a word, perhaps disruption. enjoyment of irresponsible, pagan-like behavior, no doubt for a while. But you
+Okay. So your position is, as a libertarian, there would be a period of anarchy is too strong a word, perhaps disruption. enjoyment of irresponsible, pagan-like behavior, no doubt for a while. But you think that-
 
 [01:23:22] Harry Browne:  
-Think that batters dancing in the street?
+Batters dancing in the street?
 
 [01:23:24] Art Bell:  
 Nah, that's right. That it would eventually though straighten itself out.
@@ -1066,10 +1072,10 @@ Well, a missile defense.
 What I'm saying is, you need intelligence.
 
 [02:27:37] Harry Browne:  
-Yes, a missile defense can't protect against everything. It can't make a baloney sandwich either. But that doesn't mean it should be discarded. Right, I
+Yes, a missile defense can't protect against everything. It can't make a baloney sandwich either. But that doesn't mean it should be discarded.
 
 [02:27:44] Art Bell:  
-Agree.
+Right, I agree.
 
 [02:27:45] Harry Browne:  
 But but you do need other things, of course. You you do need to try to stop that. But this is the, this is really no different from law enforcement in any any situation. It doesn't matter whether a terrorist has come in on a plane and landed at Kennedy and walked into New York City, or somebody has come in from New Jersey who's a mobster and walked into New York City. The situation is exactly the same. And I don't see where federal law enforcement agencies are any more efficient than local law enforcement are. But we do have a problem when we create federal law enforcement agencies, and that we wind up with less accountability, and it leads to things like Waco and Ruby Ridge.
@@ -1087,10 +1093,10 @@ Harry, I recently had James Collier on the show. He wrote a book called Vote Sca
 No, I haven't.
 
 [02:30:11] Art Bell:  
-No, read a lot
+No.
 
 [02:30:12] Harry Browne:  
-Of bad reviews of it.
+Read a lot of bad reviews of it.
 
 [02:30:14] Art Bell:  
 Yeah. Well, at one point Nixon turns to somebody after losing the election and said, "Look, we're not going to contest it. They stole it, fair and square." Now, do you believe that the voting structure in America is basically sound? Obviously, there's dead people vote in Chicago, that kind of thing. But I mean, do you think there are real problems? Are you worried about that?
@@ -1114,7 +1120,13 @@ Sure. Let's talk about tobacco.
 All right. I want to go to the stay with the phones for the remainder of the half hour here. On the first-time caller line, you're on the air with Harry Browne. Hi.
 
 [02:35:21] Caller 11:  
-Hello. Hello. Well, it's good to hear somebody can really talk about the Constitution.
+Hello.
+
+[02:35:22] Art Bell:  
+Hello.
+
+[02:35:22] Caller 11:  
+Harry, well, it's good to hear somebody can really talk about the Constitution.
 
 [02:35:26] Art Bell:  
 Yes, sir. Where are you?
@@ -1132,13 +1144,7 @@ And the question I've got is this: 1933 War and Emergency Powers Act. There was 
 Oh, Charles Collins. This year.
 
 [02:35:44] Caller 11:  
-Out of Georgia.
-
-[02:35:45] Harry Browne:  
-This
-
-[02:35:45] Caller 11:  
-Year.
+Out of Georgia. Just recently.
 
 [02:35:46] Harry Browne:  
 Yes. Yes. Sure. I know Charles Collins.
@@ -1165,16 +1171,16 @@ No, because once you sell it out, then you have lost the very thing that you're 
 So if I were to say, there would be enough people that would suddenly embrace the Libertarian Party, and you as the candidate, and this could be indeed the magic year, the way the election is going right now. If you would simply give up this insistence on legalization of drugs, you would say,
 
 [02:39:53] Harry Browne:  
-I would say that would be impossible, because then people would not know where I stand on every anything else. They would say, Well, gee, maybe he would give up the idea of repealing the income tax. Maybe he would figure the only way out of social security is to raise the social security tax or to cut benefits for our parents and grandparents. This is a cornerstone that the only way we are going to solve problems is by getting government out of these areas, not bringing government more deeply in. And we have to do something about crime in this country. This is a scandal that we can't walk through our cities in the evening or the middle of the night. It
+I would say that would be impossible, because then people would not know where I stand on every anything else. They would say, Well, gee, maybe he would give up the idea of repealing the income tax. Maybe he would figure the only way out of social security is to raise the social security tax or to cut benefits for our parents and grandparents. This is a cornerstone that the only way we are going to solve problems is by getting government out of these areas, not bringing government more deeply in. And we have to do something about crime in this country. This is a scandal that we can't walk through our cities in the evening or the middle of the night.
 
 [02:40:30] Art Bell:  
-Is yes.
+It is, yes.
 
 [02:40:32] Harry Browne:  
-If we care anything about our children, we have to repeal the the and end the war on drugs. Pardon me for interrupting
+If we care anything about our children, we have to repeal the the and end the war on drugs. Pardon me for interrupting you.
 
 [02:40:39] Art Bell:  
-You. No, that's all right. I almost have a romance with what you're saying, Harry. But you know, I worry a little that what you want for America could have been, but can't be now. And I I just, you know, 50 years ago, 40 years ago, it could have happened. I I just I I worry that it couldn't happen today. That things have gone too far, that we've gone too far, strayed too far, become too dependent. And what you want is what I want. But I I just I don't know that it would work in America now, and I'm sure you've given that a lot of thought.
+No, that's all right. I almost have a romance with what you're saying, Harry. But you know, I worry a little that what you want for America could have been, but can't be now. And I I just, you know, 50 years ago, 40 years ago, it could have happened. I I just I I worry that it couldn't happen today. That things have gone too far, that we've gone too far, strayed too far, become too dependent. And what you want is what I want. But I I just I don't know that it would work in America now, and I'm sure you've given that a lot of thought.
 
 [02:41:21] Harry Browne:  
 Well, in the first place, if I'm elected, it means that the majority of the people in this country want it, and they're going to do everything possible to make sure that it does work. They're going to be on our side. We're not going to be fighting the American people. We're going to have them on our side, trying in every way possible to make sure that the transition is proper and that the transition is peaceful and that the transition is prosperous for everybody concerned, because that is what they will want too. I understand well understand your feeling about when it becomes too late. I think there is a time when it becomes too late. I am convinced now that we have not arrived at that point yet, but that we may be at that point five years or ten years from now, and that's why we can't fool around anymore, wasting our votes on people who are going to make government bigger, who are going to add to the liabilities, who are going to make further promises that can't be kept, that are going to create resentments and can lead to rebellion and maybe even revolution in this country because of all the broken promises. So we have to do something about this now, and we can no longer afford to play games by voting against somebody to keep him out of the White House. We have to start voting for what we want,

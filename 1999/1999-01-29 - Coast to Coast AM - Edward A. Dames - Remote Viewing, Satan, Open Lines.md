@@ -326,10 +326,10 @@ And it's a good story. It's when I lived in northern New Mexico with my young so
 Yes.
 
 [00:37:20] Edward A. Dames:  
-So, about two days later, on a Saturday, I heard my young sons Enoch and Aaron screaming "fire." I ran out to the kitchen, and here was this demon toaster, not only on fire, but the two the flames coming from the two slots looked like the afterburners on an
+So, about two days later, on a Saturday, I heard my young sons Enoch and Aaron screaming "fire." I ran out to the kitchen, and here was this demon toaster, not only on fire, but the two the flames coming from the two slots looked like the afterburners on an F-15.
 
 [00:37:42] Art Bell:  
-F-15. What was what the hell was in there? Just bread,
+What was what the hell was in there? Just bread,
 
 [00:37:47] Edward A. Dames:  
 Pop Tarts,
@@ -338,7 +338,7 @@ Pop Tarts,
 Pop Tarts.
 
 [00:37:49] Edward A. Dames:  
-So I pulled it. I unplugged it.
+Okay? So I pulled it. I unplugged it and-
 
 [00:37:51] Art Bell:  
 Rocket fuel.
@@ -740,13 +740,19 @@ Well, this is not something that you're. This is not something that that the peo
 No, I hear you, and I want to do this. I want to give you a chance to plug your tapes. Was I don't know how long has been now? Two or three years ago? Two years ago? A year ago? I'm not even sure anymore. I'm losing track of time.
 
 [01:36:32] Edward A. Dames:  
-The tapes have been on the streets for about a year, I
+The tapes have been on the streets for about a year, I believe.
 
 [01:36:36] Art Bell:  
-Believe. About a year, and I guess we heard about them for good at least nine months before that, so I'm about right.
+About a year, and I guess we heard about them for good at least nine months before that, so I'm about right.
 
 [01:36:42] Edward A. Dames:  
-We added another tape, and we dropped the price by $70 to make it available to more people.
+We added another tape, and we dropped the price by $70
+
+[01:36:48] Art Bell:  
+What? When?
+
+[01:36:49] Edward A. Dames:  
+To make it available to more people.
 
 [01:36:50] Art Bell:  
 When?
@@ -755,22 +761,22 @@ When?
 I think about two weeks ago.
 
 [01:36:54] Art Bell:  
-Oh no! Kidding. So
+Oh, no kidding. So-
 
 [01:36:55] Edward A. Dames:  
-I just found out recently. I've been on a sabbatical here working this. So
+Yeah, I just found out recently. I've been on a sabbatical here working this. So
 
 [01:37:00] Art Bell:  
 I know. So there's a beginner's tape which is really, really good. That's what I always recommend everybody get first, who's considering remote viewing, because by the time you're done watching this tape, it's a very good production. You'll know whether you want to proceed or not, and that tape is the first module. You call it right?
 
 [01:37:24] Edward A. Dames:  
-Module one.
+Module one, yeah.
 
 [01:37:24] Art Bell:  
-Yeah. Module one. The
+Module one.
 
 [01:37:25] Edward A. Dames:  
-Tape that's just basic training,
+That's the ba- That's just basic training.
 
 [01:37:27] Art Bell:  
 And that one is how much?
@@ -809,10 +815,10 @@ Really?
 Yes.
 
 [01:39:08] Art Bell:  
-All right. Twenty-four
+All right. Twenty-four hours a day.
 
 [01:39:10] Edward A. Dames:  
-Hours a day. And or they can go to your website. Click over to our website. If people have an email to send me any hate mail, you're welcome to click on my name at the PSI TECH website under the contact section, and my email address is there.
+And they can- Or they can go to your website. Click over to our website. If people have an email to send me any hate mail, you're welcome to click on my name at the PSI TECH website under the contact section, and my email address is there.
 
 [01:39:27] Art Bell:  
 If you've got the guts, we'll be right back.
@@ -869,13 +875,19 @@ All right. Anytime you're ready. I mean, I, I, I. I mean, what was it like? Can 
 Most of the time, I'll tell you. I'll use an analogy, not an allegory, but an actual analogy. It's like sitting down in a war room, and I've been in many, very strategic war room, watching the commander in chief of the dark forces and his executive officer allow me to sit there, and just smile because they know I can't do anything about their plans. That's what it was like.
 
 [01:55:28] Art Bell:  
-Well, but Ed, if there's free will, and if you can affect, in effect, spy on the enemy, in this case Satan, and find out intentions, then with free will and voice, you can screw up his plans. Now, I
+Well, but Ed, if there's free will, and if you can affect, in effect, spy on the enemy, in this case Satan, and find out intentions, then with free will and voice, you can screw up his plans. Now-
 
 [01:55:47] Edward A. Dames:  
-Disagree. I think that the momentums. I think that they are dealing with events that are so fixed that the only thing that we could do is save a few lives here and there. That they're going to happen anyway. And I want to talk about some of those key stratagems and plans existing, current. And I don't think we're going to stop them. But there may be some lives that can be saved.
+I disagree. I think that the-
+
+[01:55:49] Art Bell:  
+Oh.
+
+[01:55:49] Edward A. Dames:  
+I think the momentums. I think that they are dealing with events that are so fixed that the only thing that we could do is save a few lives here and there. That they're going to happen anyway. And I want to talk about some of those key stratagems and plans existing, current. And I don't think we're going to stop them. But there may be some lives that can be saved.
 
 [01:56:11] Art Bell:  
-All right, let's
+All right, let's talk-
 
 [01:56:12] Edward A. Dames:  
 Let me talk to you about their successes throughout history.
@@ -1031,16 +1043,40 @@ All right. But there is hope for the individual.
 You as an individual can choose if you're armed with the right information. That's why remote viewing is so important to not participate in that event. See,
 
 [02:04:30] Art Bell:  
-I there's two at least that's hope for the individual some hope for the individual that's good. There's
+I-
+
+[02:04:30] Edward A. Dames:  
+There's two current-
+
+[02:04:31] Art Bell:  
+I do see it. At least that's hope for the individual, some hope for the
+
+[02:04:34] Edward A. Dames:  
+I agree.
+
+[02:04:35] Art Bell:  
+Individual. That's good.
+
+[02:04:36] Edward A. Dames:  
+I agree.
+
+[02:04:37] Art Bell:  
+But-
 
 [02:04:37] Edward A. Dames:  
-Two current strategies that these principles are prosecuting. One is an assassination. The contactee is an Iranian at state level, not a terrorist organization Hamas or Hezbollah, PLO leadership. This is an Iranian at state level whose directives carry a lot of weight, and we're talking here state supported terrorism. This individual has had certain ideas implanted in his mind. In other words, he's an unwitting contact with the devil. I hope this doesn't result in a fatwa against me, like Salman Rushdie has for allegedly blaspheming Allah.
+There's two current stratagems that these principals are prosecuting. One is an assassination. The contactee is an Iranian at state level, not a terrorist organization Hamas or Hezbollah, PLO leadership. This is an Iranian at state level whose directives carry a lot of weight, and we're talking here state supported terrorism. This individual has had certain ideas implanted in his mind. In other words, he's an unwitting contact with the devil. I hope this doesn't result in a fatwa against me, like Salman Rushdie has for allegedly blaspheming Allah.
 
 [02:05:21] Art Bell:  
-Oh no! I see what you mean by a price on your head. Yes. So you're saying there is somebody in Iran there
+Oh no! I see what you mean by a price on your head.
+
+[02:05:24] Edward A. Dames:  
+Mm-hmm.
+
+[02:05:24] Art Bell:  
+Yes. So you're saying there is somebody in Iran.
 
 [02:05:28] Edward A. Dames:  
-At the state level who the devil is manipulating like a puppet, and this person thinks that they have planned this. They're full of hatred. They think that they've planned this, but it is actually the devil's plan. They're sending a three man assassination team to target a popular Israeli cleric or cabinet official in Israel. So whether or not the Israelis become aware who sponsored this assassination team? I don't know. When did you become
+There at the state level who the devil is manipulating like a puppet, and this person thinks that they have planned this. They're full of hatred. They think that they've planned this, but it is actually the devil's plan. They're sending a three man assassination team to target a popular Israeli cleric or cabinet official in Israel. So whether or not the Israelis become aware who sponsored this assassination team? I don't know. When did you become
 
 [02:06:00] Art Bell:  
 Aware of this?
@@ -1102,11 +1138,23 @@ You're telling me that that Satan, you know, the devil, Satan, they're synonymou
 [02:28:12] Edward A. Dames:  
 No, absolutely not.
 
-[02:28:14] Art Bell:  
-They're
+[02:28:13] Art Bell:  
+No?
 
 [02:28:14] Edward A. Dames:  
-Not. No, Satan is somewhere else, and it's not physically his being is not physically here on Earth, but his mind is in communication with the devil, another angel, very powerful angel that is here physically.
+Absolutely not.
+
+[02:28:14] Art Bell:  
+They're not. All right.
+
+[02:28:14] Edward A. Dames:  
+No, Satan is somewhere else, and it's not physically his being is not physically here on Earth, but his mind is in communication with the devil, another angel,
+
+[02:28:32] Art Bell:  
+Fallen.
+
+[02:28:32] Edward A. Dames:  
+Very powerful angel that is here physically.
 
 [02:28:35] Art Bell:  
 And you're telling me the devil is at a biological warfare facility, occasionally.
@@ -1124,16 +1172,22 @@ I don't know. I actually didn't finish that work art. I know that the assassinat
 I mean, we all imagine Iran or Iraq, perhaps Gaddafi, maybe Syria, which is harboring quite a few terrorists right now. Syria would be probably a pretty good candidate.
 
 [02:29:34] Edward A. Dames:  
-Well, in my business, we don't go into a problem with armed with any preconceived notions. We go in clean. So, having identified this pet project of the commander in chief of the dark force, the devil here on Earth, we have to do more work. For instance, The tape trainees, the people who have been trained in technical remote viewing on tape, one of the there's shortcuts that they have been taught to take to be able to identify the country of origin. What is the target country? For instance, now you can't do this in basic training remote viewing. You can only do it if you know how. That's taught at intermediate skills. You can sketch the symbol of the flag that's associated with the country because symbols are very powerful to the unconscious. Yes, Carl Jung knew.
+Well, in my business, we don't go into a problem with armed with any preconceived notions. We go in clean. So, having identified this pet project of the commander in chief of the dark force, the devil here on Earth, we have to do more work. For instance, The tape trainees, the people who have been trained in technical remote viewing on tape, one of the there's shortcuts that they have been taught to take to be able to identify the country of origin. What is the target country? For instance, now you can't do this in basic training remote viewing. You can only do it if you know how. That's taught at intermediate skills. You can sketch the symbol of the flag that's associated with the country because symbols are very powerful to the unconscious.
+
+[02:30:25] Art Bell:  
+Yes.
+
+[02:30:26] Edward A. Dames:  
+As Carl Jung knew.
 
 [02:30:27] Art Bell:  
 Sure,
 
 [02:30:28] Edward A. Dames:  
-And the symbols can be sketched, and then you can go through a flag book and you can look for the flag. And that's one of the shortcuts that you can take in addition to describing the terrain, the geography, the physical characteristics, lay, the land, as well as the facility itself. The
+And the symbols can be sketched, and then you can go through a flag book and you can look for the flag. And that's one of the shortcuts that you can take in addition to describing the terrain, the geography, the physical characteristics, the lay of the land, as well as the facility itself.
 
 [02:30:44] Art Bell:  
-Other day, and I think this could be related, Ed. Let me ask it my way. The other day, our president said that it was time that we were going to be attacked. He felt there was a high probability by biological, chemical weapons, and the president is recommending we stockpile vaccines. And I thought, what an odd what odd timing for the president to have said that, in view of what you have said, Ed. It's kind of like the president knows.
+The other day, and I think this could be related, Ed. Let me ask it my way. The other day, our president said that it was time that we were going to be attacked. He felt there was a high probability by biological, chemical weapons, and the president is recommending we stockpile vaccines. And I thought, what an odd what odd timing for the president to have said that, in view of what you have said, Ed. It's kind of like the president knows.
 
 [02:31:20] Edward A. Dames:  
 The president does know that this was. I was in this business before this biological warfare business as an intel officer, very high levels of this government, and I know that that would be an impractical thing to do. And I'll tell you why: because all it's, it all it takes is just a little tweaking of an agent, and then your blocker or your vaccine is ineffective.
@@ -1157,25 +1211,37 @@ Yeah, I know. You know, the United States. It is rumored back channel told Iraq 
 That's exactly why the devil appears to be sitting on as a pet project a biological warfare facility for just that reason. Because, for instance, if you don't know, then what would be the backlash in Israel of just this assassination if the Israelis were not sure of who masterminded it and carried executed it?
 
 [02:33:54] Art Bell:  
-Well, if it
+Well, if it was all-
 
 [02:33:55] Edward A. Dames:  
-Was, it would be a clampdown. It
+It would be a clampdown.
+
+[02:33:57] Art Bell:  
+Yeah.
+
+[02:33:57] Edward A. Dames:  
+It would be-
 
 [02:33:58] Art Bell:  
-Would be a restriction at the very least. I would also expect the Mossad to begin planning an assassination of their own. As we well know, they do that. They don't put up with crap. They, if somebody shoots at them or assassinate somebody, as we well know, they don't hesitate to return it in kind.
+Yep, yep, yep.
+
+[02:33:58] Edward A. Dames:  
+A restriction.
+
+[02:34:00] Art Bell:  
+At the very least. I would also expect the Mossad to begin planning an assassination of their own. As we well know, they do that. They don't put up with crap. They, if somebody shoots at them or assassinate somebody, as we well know, they don't hesitate to return it in kind.
 
 [02:34:18] Edward A. Dames:  
-That's why these plans are fairly brilliant because it turns up the burner, it amps up the level of hatred and retaliation to the point where war happens, and that is the greatest success-a war
+That's why these plans are fairly brilliant because it turns up the burner, it amps up the level of hatred and retaliation to the point where war happens, and that is the greatest success-
 
 [02:34:35] Art Bell:  
-That begins
+A war that begins in-
 
 [02:34:36] Edward A. Dames:  
-Satanic force in the
+Satanic forces.
 
 [02:34:37] Art Bell:  
-Middle East
+In the Middle East?
 
 [02:34:38] Edward A. Dames:  
 Because of the amount of hatred there. Northern Ireland, for instance, has a lot of hatred, but not near as much as the amount and the force of the hatred in the Middle East.
@@ -1205,13 +1271,13 @@ Catalyzing
 Something that is going to happen. They essentially are the catalyst for the human part of the quickening.
 
 [02:37:14] Art Bell:  
-All right, the
+All right.
 
 [02:37:14] Edward A. Dames:  
-Social part of the
+The social part of the quickening.
 
 [02:37:15] Art Bell:  
-The devil, at a biowarfare facility somewhere. We don't know where. Do you have any sense of how far along In the project, this bio warfare facility is? In other words, how close are they getting to completion?
+The devil, the devil, at a biowarfare facility somewhere. We don't know where. Do you have any sense of how far along In the project, this bio warfare facility is? In other words, how close are they getting to completion?
 
 [02:37:35] Edward A. Dames:  
 I don't know. It's quite easy to find out for us. This is a this is just business as usual for us, and it was just one of the things that fell out of this project. If we turn our attention to that, it wouldn't take long at all to determine where it is, who is running it, even if they're somewhere else geographically, and the kind of agents that they are either researching, producing, or both. How are they weaponizing the agents? Are they delivering them up to a terrorist organization in thermos bottles, or are they putting them in warheads on scuds, those kind of things. It's pretty easy to do that for us, or that's just old hat.
@@ -1283,19 +1349,25 @@ It's difficult because mind is outside of time, and we work in the area of mind.
 Yes,
 
 [02:52:55] Edward A. Dames:  
-That works. You'll know you know what's going on present time. The idea of next in terms of temporally, the idea of a next event, yes,
+That works. You'll know you know what's going on present time. The idea of next in terms of temporally, the idea of a next event,
+
+[02:53:05] Art Bell:  
+Yes, right.
+
+[02:53:06] Edward A. Dames:  
+That works.
 
 [02:53:06] Art Bell:  
-Works. Right,
+Right.
 
 [02:53:07] Edward A. Dames:  
-That works. So other than that, we're not sure where we are in time, but sometimes that's good enough. I mentioned the next use of a nuclear weapon any number of times, and I'll
+That works. So other than that, we're not sure where we are in time, but sometimes that's good enough. I mentioned the next use of a nuclear weapon any number of times, and-
 
 [02:53:18] Art Bell:  
-Work
+Yes, you have.
 
 [02:53:19] Edward A. Dames:  
-On that.
+I'll work on that.
 
 [02:53:20] Art Bell:  
 Yes, you have. The concept of a lost soul or a soul that is actually gone is a hard one for people to discern because we've always toyed with the idea that our soul is energy which cannot be destroyed, cannot be dispersed, cannot be virtually made into nothing, and you're saying that's an incorrect concept.
@@ -1613,25 +1685,52 @@ Well, it's like the first thing is like, "Let there be light," and then everythi
 You know that she just said the line, "Let there be light," and I guess there was. And the only thing I would wonder is, I wonder if that was a real bright, white, cold light. Ed,
 
 [03:30:46] Edward A. Dames:  
-I can't answer that question. And
+I can't answer that question.
 
 [03:30:48] Art Bell:  
-If you could, I think I would avoid it anyway. East of the Rockies, you're on the air with Major Ed Dames. Good morning.
+And if you could, I think I would avoid it anyway. East of the Rockies, you're on the air with Major Ed Dames. Hello.
 
 [03:30:57] Caller 3:  
-I'm receiving you over WTAM Cleveland, even though I am in extremely rural Pennsylvania. Okay. My question is, what about card-carrying Church of Satan members? In your view, no pun intended. Maybe literally. Can they change their minds, or will their souls be lost and extinguished, as you mentioned before? And if they can change their mind, do you feel that Christianity is the only out?
+Good morning. I'm receiving you over WTAM Cleveland, even though I am in extremely rural Pennsylvania.
+
+[03:31:04] Art Bell:  
+Okay.
+
+[03:31:04] Caller 3:  
+My question is, what about card-carrying Church of Satan members? In your view, no pun intended. Maybe literally. Can they change their minds, or will their souls be lost and extinguished, as you mentioned before? And if they can change their mind, do you feel that Christianity is the only out?
 
 [03:31:34] Art Bell:  
 All right. Well, one at a time.
 
 [03:31:35] Edward A. Dames:  
-I don't think that the card-carrying members of the Church of Satan, all of them or most of them, are committing any sin. I don't think they. I realize what they're doing, and if that's the case, then they're really they're not conscious of committing sin. The ones that do, if there's torture of children involved or torture of adults, they are knowingly committing sin, and those are the ones who are endangered or endangering themselves.
+I don't think that the card-carrying members of the Church of Satan, all of them or most of them, are committing any sin. I don't think they. I realize what they're doing, and if that's the case, then they're really they're not conscious of committing sin. The ones that do, if there's torture of children involved or torture of adults,
+
+[03:31:56] Art Bell:  
+Mm-hmm.
+
+[03:31:56] Caller 3:  
+Right.
+
+[03:31:57] Edward A. Dames:  
+They are knowingly committing sin, and those are the ones who are endangered
+
+[03:32:01] Caller 3:  
+Hmm.
+
+[03:32:02] Edward A. Dames:  
+Or endangering themselves.
 
 [03:32:04] Caller 3:  
-So they would need to come to a realization that they
+So they would need to come to a realization that they were-
 
 [03:32:09] Edward A. Dames:  
-Were. I mean, I think it would be similar to myself as a young soldier carrying a gun and pointing it at another human being, pulling the trigger for my country. It all has to do with mom's apple pie and all of that. That that was an error, and judgment, and it was evil. But the ignorant, it did not condemn my soul.
+I mean, I think it would be similar to myself as a young soldier carrying a gun and pointing it at another human being, pulling the trigger for my country. It all has to do with mom's apple pie and all of that. That that was an error, and judgment, and it was evil.
+
+[03:32:27] Caller 3:  
+Right.
+
+[03:32:27] Edward A. Dames:  
+But the ignorant, it did not condemn my soul.
 
 [03:32:33] Caller 3:  
 So it all comes down to intent, right?

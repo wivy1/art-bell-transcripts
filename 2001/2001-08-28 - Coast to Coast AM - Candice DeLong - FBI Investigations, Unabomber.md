@@ -2441,25 +2441,25 @@ We made, we identified, apprehended, and convicted the extortionist. And for ver
 Wow.
 
 [02:24:28] Candice DeLong:  
-Yeah. So there's the one that got away, and the and when as I mentioned before, my son and I were talking about what stories would I put in the book, and I told my son the story. He had almost forgotten. He goes, Mom, don't tell people that the bad guys did not win, and I said, You know, Seth. I think I'm going to put this story in the book for two reasons. Number one, I want the public to know that sometimes our best efforts of the best minds in law enforcement and nothing but money being thrown at them to solve this case, we still can't catch the bad guy. That's one reason it's in the book, and the second reason it's in the book, and this is most important, more than any other crime, not in my law enforcement 20 years profession, in my life of 51 years, it is the only crime I can think of that the results of that crime changed the way we live our life today. Art, you cannot buy a tube of eye
+Yeah. So there's the one that got away, and the and when as I mentioned before, my son and I were talking about what stories would I put in the book, and I told my son the story. He had almost forgotten. He goes, Mom, don't tell people that the bad guys did not win, and I said, You know, Seth. I think I'm going to put this story in the book for two reasons. Number one, I want the public to know that sometimes our best efforts of the best minds in law enforcement and nothing but money being thrown at them to solve this case, we still can't catch the bad guy. That's one reason it's in the book, and the second reason it's in the book, and this is most important, more than any other crime, not in my law enforcement 20 years profession, in my life of 51 years, it is the only crime I can think of that the results of that crime changed the way we live our life today. Art, you cannot buy a tube of eye drops,
 
 [02:25:30] Art Bell:  
-Hardly anything, really.
+Anything. Hardly anything, really.
 
 [02:25:31] Candice DeLong:  
 Toothpaste or lipstick,
 
 [02:25:33] Art Bell:  
-Without it being sealed
+Without it being sealed-
 
 [02:25:34] Candice DeLong:  
-In plastic.
+That isn't sealed in plastic.
 
 [02:25:34] Art Bell:  
-And if it
+That's right.
 
 [02:25:35] Candice DeLong:  
-Isn't sealed in plastic, take it back.
+And if it isn't sealed in plastic, take it back.
 
 [02:25:37] Art Bell:  
 Yep.
@@ -2693,10 +2693,16 @@ Victor, and I'm in Kennewick, Washington.
 Okay, fire away, Victor.
 
 [02:40:49] Caller 12 (Victor):  
-I just wanted to say I'm really intrigued by the topic tonight. I'm also a Law and Order fan. Great show,
+I just wanted to say I'm really intrigued by the topic tonight. I'm also a Law and Order fan.
 
-[02:41:01] Art Bell:  
-Dynamite show. Yes, sir. Anyway, do you have a question?
+[02:41:00] Art Bell:  
+Great show. Dynamite show.
+
+[02:41:02] Caller 12 (Victor):  
+It is.
+
+[02:41:02] Art Bell:  
+Yes, sir. Anyway, do you have a question?
 
 [02:41:06] Caller 12 (Victor):  
 Well, more of a
@@ -2708,7 +2714,13 @@ Statement.
 Kind of a statement, a question statement, I guess.
 
 [02:41:14] Art Bell:  
-Okay, go for your guess. Go ahead. We don't have a lot of time, sir. Go ahead.
+Okay, go.
+
+[02:41:17] Caller 12 (Victor):  
+For your guest.
+
+[02:41:18] Art Bell:  
+Go ahead. We don't have a lot of time, sir. Go ahead.
 
 [02:41:19] Caller 12 (Victor):  
 About mentally ill people.

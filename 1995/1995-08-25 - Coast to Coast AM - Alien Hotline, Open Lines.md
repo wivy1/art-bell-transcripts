@@ -444,13 +444,13 @@ Wouldn't they get their butt chewed out for destroying evidence, more or less?
 Evidence.
 
 [00:35:28] Caller 6 (Mark):  
-Well, I mean, I
+Well, I mean, I mean-
 
 [00:35:29] Art Bell:  
-Mean. I mean, what crime are you charged with when you kill an alien? It's not. Well, I
+I mean, what crime are you charged with when you kill an alien? It's not-
 
 [00:35:33] Caller 6 (Mark):  
-Mean,
+Well, I mean-
 
 [00:35:33] Art Bell:  
 It's not killing a human being.
@@ -616,17 +616,17 @@ Yes, it would.
 [00:45:06] Art Bell:  
 I mean, there you are sleeping, and a meteor slams into your home.
 
-[00:45:10] Caller 8:  
-Bad
-
 [00:45:12] Art Bell:  
-News. Bad luck.
+Bad news. Bad luck.
 
 [00:45:13] Caller 8:  
 Well. Okay, and the other article was about the place that Gordon Michael Scallion said to watch in California, Mammoth Lakes.
 
-[00:45:24] Caller 8:  
-Yes. And it said that yesterday the U.S. Geological Survey scientists report that the
+[00:45:24] Art Bell:  
+Yes.
+
+[00:45:25] Caller 8:  
+And it said that yesterday the U.S. Geological Survey scientists report that the
 
 [00:45:30] Art Bell:  
 Outgassing.
@@ -831,16 +831,28 @@ And I'm saying, am I imposing my life anxieties? Am I neurotic? You know, but
 You may be listening to my program too much.
 
 [00:51:56] Caller 10 (Tanya):  
-Well, this could be true, but I mean, I did this before Kobe and Northridge and local earthquakes here in Santa Rosa, and I'm not saying earthquake, but I'm really curious.
+Well, this could be true, but I mean, I did this before Kobe and Northridge and local earthquakes here in Santa Rosa, and I'm not saying earthquake, but I'm really curious as to-
 
-[00:52:07] Caller 10 (Tanya):  
+[00:52:07] Art Bell:  
 Something.
 
 [00:52:08] Caller 10 (Tanya):  
-Yeah, I'm curious as to what the rest of your listeners. If I'm just losing it, or if I'm like in midlife crisis, oh God, I don't want to live to be 98. Or, but. I
+Yeah, I'm curious
+
+[00:52:09] Art Bell:  
+Something.
+
+[00:52:09] Caller 10 (Tanya):  
+As to what the rest of your listeners. If I'm just losing it, or if I'm like in midlife crisis,
+
+[00:52:16] Art Bell:  
+All right, well, I-
+
+[00:52:16] Caller 10 (Tanya):  
+Oh God, I don't want to live to be 98. Or, but-
 
 [00:52:20] Art Bell:  
-Think you're just having a midlife crisis.
+I think you're just having a midlife crisis.
 
 [00:52:22] Caller 10 (Tanya):  
 Does that mean I have to live 48 more years?
@@ -2058,22 +2070,28 @@ But, but I'm not done.
 Okay.
 
 [01:37:52] Art Bell:  
-They gather every morning in a circle around my property.
+They gather every morning
+
+[01:37:54] Caller 24 (Kim):  
+Uh-huh.
+
+[01:37:55] Art Bell:  
+In a circle around my property.
 
 [01:37:56] Caller 24 (Kim):  
-Oh.
+Uh-oh.
 
 [01:37:57] Art Bell:  
-And I mean, there's enough rabbit ears out there so that you can't see past them. Sometimes we're talking
+And I mean, there's enough rabbit ears out there so that you can't see past them sometimes. We're talking-
 
 [01:38:02] Caller 24 (Kim):  
-About killer bunnies.
+Attack of the killer bunnies.
 
 [01:38:03] Art Bell:  
 We're talking about Alfred Hitchcockville here, and so I go out and throw rocks at them.
 
 [01:38:08] Caller 24 (Kim):  
-Oh, that's not good. Well, I have a suggestion. Have you ever tried? Has anybody suggested dried blood? They use it in gardening and things like that. Because my mom uses it around her marigolds and things like that around her flowers.
+Uh-oh, that's not good. Well, I have a suggestion. Have you ever tried? Has anybody suggested dried blood? They use it in gardening and things like that. Because my mom uses it around her marigolds and things like that around her flowers.
 
 [01:38:22] Art Bell:  
 Yeah, sure, but I've got, you know, we're talking acres here, and
@@ -2082,7 +2100,7 @@ Yeah, sure, but I've got, you know, we're talking acres here, and
 Oh,
 
 [01:38:26] Art Bell:  
-That'd be, that'd be more blood than even your best vampire could come.
+That'd be, that'd be more blood than even your best vampire could come up with.
 
 [01:38:29] Caller 24 (Kim):  
 That's true. It doesn't smell very good either, but it does do the trick. Dried blood. But I just wanted to tell you how much I like your show.
@@ -3095,16 +3113,22 @@ Anyway, what's on your mind?
 Well, I tell you, all right. The other night when I got it through, I got so mixed up when you picked it up that I forgot what I was going to say. But I remember tonight. Chuck Harder the other night discussed Windows 95, and he doesn't want it on his computer either because apparently he's afraid the bugs will ruin his memory in, in his- So he doesn't have it either. He's using Windows 3.1.
 
 [02:17:01] Art Bell:  
-I would have imagined Chuck's worry would have been more, you know, conspiracy-oriented, like maybe the, you know, getting information from him and issues of privacy and the Council on Foreign Relations reviewing Chuck's computer. Well. Anyway,
+I would have imagined Chuck's worry would have been more, you know, conspiracy-oriented, like maybe the, you know, getting information from him and issues of privacy and the Council on Foreign Relations reviewing Chuck's computer.
+
+[02:17:19] Caller 35:  
+Oh-
+
+[02:17:20] Art Bell:  
+DOS and so forth.
 
 [02:17:20] Caller 35:  
-Art, that is one of the hidden problems in Windows 95. I heard on another program that.
+Yeah, well, anyway, Art, that is one of the hidden problems in Windows 95. I heard on another program that.
 
 [02:17:24] Art Bell:  
-That's why I said it. You
+That's why I said it, you know.
 
 [02:17:26] Caller 35:  
-Know, there is a feature in it that if you use the phone system to get Microsoft's online services, it'll send out a signal from the Windows program to read your computer and send back to headquarters your hardware and software.
+There is a feature in it that if you use the phone system to get Microsoft's online services, it'll send out a signal from the Windows program to read your computer and send back to headquarters your hardware and software.
 
 [02:17:41] Art Bell:  
 Yeah, but only, sir. Only if you- there are about eight steps that you've got to take to authorize their doing that, and it's not so that anybody can spy on you. It's so they can diagnose what you've got.
@@ -3116,10 +3140,10 @@ Well, I didn't know there was eight steps, and that they said that there was wit
 Unless you're Chuck Harder, and then it's automatic.
 
 [02:18:01] Caller 35:  
-Yeah, well, that's the impression I got on the-I listened to William Cooper on the shortwave broadcast, and he mentioned
+Yeah, well, that's the impression I got on the-I listened to William Cooper on the shortwave broadcast, and he mentioned this and-
 
 [02:18:10] Art Bell:  
-This. You're doing too much of this, sir. It's affecting you.
+You're doing too much of this, sir. It's affecting you.
 
 [02:18:13] Caller 35:  
 Well, actually, it, it gets- it makes a very incisive look at the world and a very clear, clear view of things to come. Art, but anyway, and for the aliens out there, perhaps one of them might have transported himself through a gamma ray time transport system using the Wheel of Fortune as a model of translating his ultrasonic language into English.
@@ -3151,10 +3175,10 @@ Yes. Well, at one time the Strait of Gibraltar was not there; it was closed off.
 Well, then, if your theory is correct, we have nothing to worry about because there is no global warming, right?
 
 [02:20:54] Caller 36 (Mickey):  
-Yes, there is. Anyway, that you
+Yes, there is. Anyway, that-
 
 [02:20:59] Art Bell:  
-Know, I think a lot of people believe in your theory because I remember driving around when I was a kid, and a lot of people had concrete boats in their front yards. Remember that?
+You know, I think a lot of people believe in your theory because I remember driving around when I was a kid, and a lot of people had concrete boats in their front yards. Remember that?
 
 [02:21:08] Caller 36 (Mickey):  
 Oh yes, yes. I used to know someone who had.
@@ -3309,13 +3333,25 @@ And the tail and the meteor itself, to me, where I was viewing it from, it was p
 I wonder how much- how, what size object it, it takes to produce something that spectacular.
 
 [02:29:36] Caller 38 (Ron):  
-I don't know. I've heard reports from astronomy professors that were interviewed on the news, and the woman from Erie earlier that said that an astronomy professor did witness that. That's incorrect. He was called from Penn State Erie after the fact. So
+I don't know. I've heard reports from astronomy professors that were interviewed on the news, and the woman from Erie earlier that said that an astronomy professor did witness that. That's incorrect. He was called from Penn State Erie after the fact.
 
 [02:29:58] Art Bell:  
-He was kind of a talking astronomical head on
+So he was kind of a talking astronomical head on the subject.
 
 [02:30:01] Caller 38 (Ron):  
-The right. Yeah, he just offered you know his knowledge on meteors and such, but he really didn't witness it. But the whole thing it was it's so spectacular. I mean, it just really lit up the sky.
+Right. Yeah.
+
+[02:30:02] Art Bell:  
+I've got you.
+
+[02:30:03] Caller 38 (Ron):  
+He just offered you know his knowledge on
+
+[02:30:06] Art Bell:  
+Sure.
+
+[02:30:06] Caller 38 (Ron):  
+Meteors and such, but he really didn't witness it. But the whole thing it was it's so spectacular. I mean, it just really lit up the sky.
 
 [02:30:16] Art Bell:  
 Well, if it was that big, I'm not saying it didn't burn up, but if it was that big, there's a good chance it didn't burn up, and I haven't heard anybody yet say they found a crash site. So maybe the sucker landed.
