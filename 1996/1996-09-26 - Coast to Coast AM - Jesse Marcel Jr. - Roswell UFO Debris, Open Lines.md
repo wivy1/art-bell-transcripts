@@ -103,8 +103,8 @@ Yes, sir.
 [00:07:22] Jesse Marcel Jr.:  
 No, you know, if you want to, oh, compare it to anything, it looked like a broken phonograph record. Yeah, pieces of you know the old broken records.
 
-[00:07:30] Unknown Speaker 1:  
-Huh.
+[00:07:30] Art Bell:  
+Uh-huh.
 
 [00:07:31] Jesse Marcel Jr.:  
 It didn't seem to be layered or anything like that.
@@ -880,7 +880,7 @@ WTMJ.
 [01:03:37] Art Bell:  
 WTMJ. All right, thank you very much. That would be my take on it. It was a unanimous vote. and the Republicans on that ethics committee, well understand the political implications of joining in such a vote at such a moment, just before the election. So my inclination is to think, and I certainly don't want to, but to think they obviously feel there is something substantial to this, or they would have gone out of their way not to join in. Does that make sense to you? So I don't know. Tax problems more from Mister Gingrich. We will see. You're listening to live, unscreened, open talk radio on a full moon night with magnetic storms and more. It should be a hoot. Stay right where you are.
 
-[01:05:14] Unknown Speaker 2:  
+[01:05:14] Unknown Speaker 1:  
 You're
 
 [01:06:01] Art Bell:  
@@ -905,10 +905,16 @@ What?
 You'd be giving that to millions of people. You don't want to do that.
 
 [01:07:39] Caller 4 (Mallory Cross):  
-Okay. Well, you mean I'm actually on the radio? Yeah, hear me. I'm calling about tomorrow night. The pyramids. Yes. Graham Hancock and Robert Duval.
+Okay. Well, you mean I'm actually on the radio? Yeah, hear me. I'm calling about tomorrow night. The pyramids.
 
-[01:07:48] Unknown Speaker 3:  
-Duval.
+[01:07:46] Art Bell:  
+Yes.
+
+[01:07:46] Caller 4 (Mallory Cross):  
+Graham Hancock and Robert Duval.
+
+[01:07:48] Art Bell:  
+Bauval.
 
 [01:07:49] Caller 4 (Mallory Cross):  
 I just moved here from Spain.
@@ -1215,13 +1221,13 @@ Oh yes.
 [01:14:48] Caller 8:  
 And I have been. I have read Graham
 
-[01:14:51] Caller 8:  
+[01:14:51] Art Bell:  
 Hancock's
 
 [01:14:53] Caller 8:  
-book, which was very intriguing. The fingerprints of the gods.
+Hancock's book, which was very intriguing. The fingerprints of the gods.
 
-[01:14:57] Unknown Speaker 4:  
+[01:14:57] Art Bell:  
 Yes.
 
 [01:14:58] Caller 8:  
@@ -1231,7 +1237,13 @@ Footprints of the gods. I'm sorry.
 Yeah, fingerprints actually.
 
 [01:15:01] Caller 8:  
-Fingerprints. Okay, I thought it was footprints, but okay, fingerprints. But anyway, from reading and then his other cohorts that he mentions in the book, something about Osiris. I read his other book. I'm trying to speak quickly so I don't take up too much of your time. But from all these different books about, I think it was serpent. I'm sorry, I can't think of all the. Sir, forget
+Fingerprints?
+
+[01:15:01] Art Bell:  
+Mm-hmm.
+
+[01:15:02] Caller 8:  
+Okay, I thought it was footprints, but okay, fingerprints. But anyway, from reading and then his other cohorts that he mentions in the book, something about Osiris. I read his other book. I'm trying to speak quickly so I don't take up too much of your time. But from all these different books about, I think it was serpent. I'm sorry, I can't think of all the. Sir, forget
 
 [01:15:34] Art Bell:  
 Forget the books. What are you trying to say?
@@ -1458,7 +1470,7 @@ All right,
 [01:24:10] Art Bell:  
 Thank you. We're talking about the recollections, I believe accurate and honest, of a young man who saw his father come home with what Doctor Marcel firmly today believes were pieces of an extraterrestrial craft, described calmly and as best he was able to recall. By the way, for those of you who did not hear it, and have seen the movie, no, I asked him about the material. You know, that supposedly crumpled and then opened right back up again, and Dr. Marcel recalls no such material, and did not personally attempt to do that, and did not see anybody else who did it. So, short of the movie, which I'm disinclined to to buy, I mean, I think it was had took some dramatic license. After all, they suggested that Dr. Marcel had a piece that he kept, which he did not. So it is possible that that supposed material that crumpled really never was, and that may be urban legend, myth, ufology myth, or something. At any rate, there you are. It was a very interesting, honest, open interview. We'll be right back.
 
-[01:26:59] Unknown Speaker 2:  
+[01:26:59] Unknown Speaker 1:  
 You're
 
 [01:27:37] Art Bell:  
@@ -1594,19 +1606,34 @@ That's what I was wondering if you could maybe commit to answering some question
 How could I? How could I answer that?
 
 [01:35:29] Caller 12 (Eddie):  
-Well, there's a
+Well, there's a lot of people out there that claim-
 
 [01:35:29] Art Bell:  
-Lot of questions that Eddie, Eddie, Eddie, Eddie, slow up, sorry. You said he was not very convincing. I rather thought he was. So did everyone?
+I mean, Eddie, Eddie, Eddie, Eddie, slow up, sorry.
+
+[01:35:32] Caller 12 (Eddie):  
+Yeah.
+
+[01:35:33] Art Bell:  
+You said he was not very convincing. I rather thought he was. So did everybody.
 
 [01:35:36] Caller 12 (Eddie):  
 Yes, he was convincing.
 
-[01:35:37] Unknown Speaker 5:  
-No,
-
 [01:35:37] Art Bell:  
-No, Eddie, Eddie, Eddie's. Please let me finish. I'm sorry. he was to me convincing, and to many of my listeners, because I got a million different paxes. But having said what you said, it seems to me you're offering up a significantly more implausible explanation without any proof.
+No, no, no, Eddie, Eddie, Eddie.
+
+[01:35:39] Caller 12 (Eddie):  
+Yes.
+
+[01:35:39] Art Bell:  
+Please let me finish.
+
+[01:35:40] Caller 12 (Eddie):  
+I'm sorry, sir.
+
+[01:35:42] Art Bell:  
+He was to me convincing, and to many of my listeners, because I got a million different paxes. But having said what you said, it seems to me you're offering up a significantly more implausible explanation without any proof.
 
 [01:35:59] Caller 12 (Eddie):  
 Yes, that might be true.
@@ -1647,7 +1674,7 @@ I'm doing.
 [01:36:41] Caller 13 (Tim):  
 I have a question for you.
 
-[01:36:42] Unknown Speaker 6:  
+[01:36:42] Art Bell:  
 Okay.
 
 [01:36:42] Caller 13 (Tim):  
@@ -1656,26 +1683,26 @@ If you're if you're driving along and somebody tails you in the car. What do you
 [01:36:53] Art Bell:  
 If I'm in a car and somebody is tailgating me, is that what you're asking?
 
-[01:36:56] Unknown Speaker 7:  
-Right,
-
 [01:36:56] Caller 13 (Tim):  
-And you pull into a restaurant
+Right, and you pull into a restaurant and-
 
 [01:36:58] Art Bell:  
-And
+Yes.
 
 [01:36:59] Caller 13 (Tim):  
-Yes, and you're in the parking lot of the restaurant and they pull in behind you and want you to get out of your car. What would you do? Strange question, isn't it?
+And you're in the parking lot of the restaurant and they pull in behind you and want you to get out of your car. What would you do? Strange question, isn't it?
 
 [01:37:07] Art Bell:  
-It is a strange question. I
+It is a strange question.
 
 [01:37:10] Caller 13 (Tim):  
-Know that you're probably you're probably packing.
+I know that you're probably you're probably packing.
 
-[01:37:13] Unknown Speaker 8:  
+[01:37:13] Caller 13 (Tim):  
 No.
+
+[01:37:14] Art Bell:  
+Um.
 
 [01:37:15] Caller 13 (Tim):  
 So I don't know. I.
@@ -1687,7 +1714,19 @@ Well, are you are you asking whether I would shoot somebody over over a tailgate
 No, no, no. I'm talking. Would you just drive away and and what would you do if he followed you? For for an amount.
 
 [01:37:28] Art Bell:  
-You know, I mean, if somebody look, if somebody came after me, I'm probably going to protect myself. Does that answer your question? Sure. That's all. I I doubt that I would provoke a fight, but I doubt that I would walk away from one either. I mean, if somebody takes a swing at me, I'm going to swing back and have.
+You know, I mean, if somebody look, if somebody came after me,
+
+[01:37:31] Caller 13 (Tim):  
+Mm-hmm.
+
+[01:37:32] Art Bell:  
+I'm probably going to protect myself. Does that answer your question?
+
+[01:37:39] Caller 13 (Tim):  
+Sure.
+
+[01:37:41] Art Bell:  
+That's all. I I doubt that I would provoke a fight, but I doubt that I would walk away from one either. I mean, if somebody takes a swing at me, I'm going to swing back and have.
 
 [01:37:55] Caller 13 (Tim):  
 I have I have one more question for you.
@@ -1845,14 +1884,20 @@ Okay.
 [01:44:22] Caller 15 (Jonathan):  
 And I was lucky enough to be standing there when I was just struck, just dumbfounded, because I literally was looking in the right direction at the right time, and it just started to spark slowly and then burn solidly, just at the horizon line, just above the horizon.
 
-[01:44:47] Unknown Speaker 9:  
+[01:44:47] Art Bell:  
 Mm-hmm.
 
 [01:44:47] Caller 15 (Jonathan):  
 And it followed almost a straight line across the horizon.
 
 [01:44:53] Art Bell:  
-Well, in that case, I would imagine the people up further north, in Canada, right? And then maybe even in Alaska got quite a quite a show. It probably came right up above them.
+Well, in that case, I would imagine the people up further north, in Canada,
+
+[01:44:58] Caller 15 (Jonathan):  
+Right.
+
+[01:44:59] Art Bell:  
+And then maybe even in Alaska got quite a quite a show. It probably came right up above them.
 
 [01:45:05] Caller 15 (Jonathan):  
 Right, it was it was my time. It was 4:42, and then I followed the CNN report from NASA, and it landed exactly 35 minutes later in Florida.
@@ -2072,11 +2117,11 @@ I've seen those commercials.
 [01:54:35] Art Bell:  
 It's actually, it's totally deadly. I mean, they feed you the best food.
 
-[01:54:40] Unknown Speaker 2:  
-The,
+[01:54:40] Caller 18:  
+Really?
 
 [01:54:40] Art Bell:  
-I mean, the best food in the world, all you want, any time of day or night, and there is no way to go on that cruise without coming back with more pounds.
+The- I mean, the best food in the world, all you want, any time of day or night, and there is no way to go on that cruise without coming back with more pounds.
 
 [01:54:52] Caller 18:  
 No, seriously. I mean, you know, the pyramids are there for many lifetimes. We only have you for one lifetime.
@@ -2394,16 +2439,19 @@ Narcolepsy sir is a, I believe a, an illness where people are prone to falling a
 Right, but I was told because I had the sleep paralysis for quite a long time, and I was told that it's like another form of narcolepsy. It's actually a mild form of epilepsy.
 
 [02:06:53] Art Bell:  
-Well, now that may be. It's been called a grand or minor mal seizure. huh. So that could be.
+Well, now that may be. It's been called a grand or minor mal seizure.
 
-[02:06:59] Unknown Speaker 10:  
-And
+[02:06:58] Caller 22 (Paul):  
+Uh-huh.
 
-[02:07:00] Caller 22 (Paul):  
-Yeah, and the the guest that you had on seems to. Well, every time that I had the the episodes, there's always been a a demon or or something dark that was poking at me or trying to get at me. So I was very skeptical about some of the the explanation
+[02:06:58] Art Bell:  
+So that could be.
+
+[02:06:59] Caller 22 (Paul):  
+And yeah, and the the guest that you had on seems to. Well, every time that I had the the episodes, there's always been a a demon or or something dark that was poking at me or trying to get at me. So I was very skeptical about some of the the explanation that he gave.
 
 [02:07:21] Art Bell:  
-That he gave. Well, an awful lot of people, sir, came on and verified exactly what it was that he said. If you listen carefully, an awful lot of people came on and verified, and I've had I don't know a million faxes and emails, people that have experienced it, people who said thank you. You know, I thought I was the only one, that kind of thing. First time caller line, you're on the air. Hello, hello. Turn your radio off.
+Well, an awful lot of people, sir, came on and verified exactly what it was that he said. If you listen carefully, an awful lot of people came on and verified, and I've had I don't know a million faxes and emails, people that have experienced it, people who said thank you. You know, I thought I was the only one, that kind of thing. First time caller line, you're on the air. Hello, hello. Turn your radio off.
 
 [02:07:47] Caller 23:  
 Getting there.
@@ -2483,7 +2531,7 @@ It sounds like that.
 [02:09:09] Art Bell:  
 All right, sir. Thank you very much. My I know my modem does not sound like that. No modem sounds like that. It may be that an alarm system look sounds like that, but modems are very distinctive. Slower speed modems with what appears to sound like a single tone, a very different sound for the higher speed modems. It's also not a fax tone. We'll be back.
 
-[02:09:51] Unknown Speaker 11:  
+[02:09:51] Unknown Speaker 2:  
 Dinard.
 
 [02:10:41] Art Bell:  
@@ -2516,11 +2564,17 @@ Yes.
 [02:15:01] Art Bell:  
 It's Art. It's Art Bell, Post Office Box, four seven five five.
 
-[02:15:09] Unknown Speaker 12:  
+[02:15:09] Caller 24:  
 Yes.
 
 [02:15:09] Art Bell:  
-In Pahrump. Don't laugh at that name. P a h r u m p. Okay. Nevada. Zip code eight nine zero four one dash four seven five five.
+In Pahrump. Don't laugh at that name. P a h r u m p.
+
+[02:15:16] Caller 24:  
+Okay.
+
+[02:15:16] Art Bell:  
+Nevada. Zip code eight nine zero four one dash four seven five five.
 
 [02:15:27] Caller 24:  
 Okay. Also, he had made that castle for his sweetheart.
@@ -2591,14 +2645,14 @@ I suppose that would be Tesla, California, right?
 [02:18:32] Caller 25 (Ed):  
 Yes, that's it. Was near Livermore, California.
 
-[02:18:36] Unknown Speaker 13:  
-Huh.
+[02:18:36] Art Bell:  
+Uh-huh.
 
 [02:18:37] Caller 25 (Ed):  
-That's all I know about, and was in the 1890s, and. And I
+That's all I know about, and was in the 1890s, and-
 
 [02:18:43] Art Bell:  
-Suppose the entire city runs on free power, right?
+And I suppose the entire city runs on free power, right?
 
 [02:18:45] Caller 25 (Ed):  
 Ah, well, I think the city disappeared. So I'm, I'm, I found a little bit about it, but city,
@@ -2724,28 +2778,31 @@ Of. Well, of course I've heard that. How does that account, though, for the hund
 Well, I mean, blood's a really good source of protein. I mean,
 
 [02:25:00] Art Bell:  
-Yes, but
+Yes, but even-
 
 [02:25:00] Caller 28:  
-Even
+Certainly a dog'll-
 
-[02:25:01] Unknown Speaker 14:  
-Yes,
-
-[02:25:01] Caller 28:  
-But
-
-[02:25:02] Art Bell:  
-You're missing the point, sir. With just two bite marks on the neck, there is no dog I know of that can drain all the blood from an animal.
+[02:25:01] Art Bell:  
+Yes, but, but you're missing the point, sir. With just two bite marks on the neck, there is no dog I know of that can drain all the blood from an animal.
 
 [02:25:09] Caller 28:  
 Well, I mean,
 
+[02:25:09] Art Bell:  
+Period.
+
 [02:25:10] Caller 28:  
-I think, I think you get a lot of hysteria, like you know, when you know someone talks about a goat sucker, and then suddenly every attack is associated with the chupacabra. Oh,
+I think, I think you get a lot of hysteria, like you know, when you know someone talks about a goat sucker, and then suddenly every attack is associated with the chupacabra, and-
 
 [02:25:19] Art Bell:  
-Sure, it's like UFOs. Not everything people see in the sky is an alien spaceship.
+Oh, sure.
+
+[02:25:19] Caller 28:  
+You know.
+
+[02:25:19] Art Bell:  
+It's like UFOs. Not everything people see in the sky is an alien spaceship.
 
 [02:25:24] Caller 28:  
 Yeah, I mean Jackie Gleason, you know, seeing extraterrestrials. What's up with that? I mean, I just you know, I, I just think it's funny how people are so quick to, sort of jump to all these conclusions, you know, like this new species of a goat sucker. I mean, like, like a new animal is going to suddenly appear or something.
@@ -2820,10 +2877,13 @@ Yeah, yeah.
 So it is not unreasonable to believe that there would be a creature that would sustain itself with the with protein and blood.
 
 [02:27:14] Caller 28:  
-Well, yeah, that's true, and a lot do. But why would it suddenly appear now? You know,
+Well, yeah, that's true, and a lot do. But why would it suddenly appear now? You know, I mean-
 
-[02:27:18] Unknown Speaker 15:  
-I mean. Well, I don't know.
+[02:27:19] Art Bell:  
+Well, I don't know.
+
+[02:27:19] Caller 28:  
+And why would it look so-
 
 [02:27:20] Art Bell:  
 I mean, why why are species becoming extinct now?
@@ -2901,13 +2961,10 @@ Black helicopters.
 Right. Well, yeah,
 
 [02:29:22] Art Bell:  
-I guess
+Mm.
 
-[02:29:22] Unknown Speaker 16:  
-The
-
-[02:29:23] Caller 29:  
-Black.
+[02:29:22] Caller 29:  
+I guess they're black. And-
 
 [02:29:23] Art Bell:  
 Have you have you? There is one important thing I must ask you.
@@ -2936,7 +2993,7 @@ Right, and number two, and I'll hang up and listen to you. I was told to ask wha
 [02:29:52] Art Bell:  
 Well, it is very interesting, and that's a very difficult question. But I'll try and answer it in a nutshell. Art's Parts were sent anonymously from Charleston, South Carolina, by a man who claims his father was on the retrieval team at Roswell, New Mexico, and he claims these parts are from a crashed extraterrestrial vehicle of some kind. We received them better than a half year ago, and we have been testing them all over the country in labs all over the country. We have a lot of anomalous results. As a matter of fact, right now we have got a video that you can get just by going up to my website. It will run on any 486 computer with a math co processor. You can download it. You can see the tests that were run at Redstone Arsenal down in Alabama, and they are completely anomalous, absolutely fascinating. We've had them at Carnegie in Washington. We've talked to rare metals manufacturers, and so far nobody knows what we've got. That's what we affectionately call Art's Parts. We'll be right back.
 
-[02:31:38] Unknown Speaker 17:  
+[02:31:38] Unknown Speaker 3:  
 Jesse Marcel
 
 [02:32:28] Art Bell:  

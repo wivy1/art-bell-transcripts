@@ -124,7 +124,7 @@ Oh, me too! My golly! For instance, I got interested in amateur radio teletype e
 [00:19:32] Art Bell:  
 There you go. One more example. A lot of jobs. It's been ham radio has been very, very good to me, Wayne. It brought me into commercial broadcasting. Now, we're going to break here at the bottom of the hour. But when we come back, Wayne, I'm going to ask you why people say you're crazy.
 
-[00:19:48] Unknown Speaker 1:  
+[00:19:48] Wayne Green:  
 Mm-hmm.
 
 [00:19:49] Art Bell:  
@@ -190,14 +190,14 @@ Right, and if hams had meant to be used CW, they would have learned to whistle.
 [00:23:10] Art Bell:  
 That's code, folks.
 
-[00:23:11] Unknown Speaker 2:  
+[00:23:11] Wayne Green:  
 Right.
 
-[00:23:12] Wayne Green:  
-And
+[00:23:12] Art Bell:  
+Mm-hmm.
 
 [00:23:13] Art Bell:  
-Also, what I very much remember, Wayne, is when computers began to come on the scene, and you started doing all kinds of articles, and then you even devoted a magazine to computers before computers were considered to be anything at all, and they thought you had lost your mind.
+And also, what I very much remember, Wayne, is when computers began to come on the scene, and you started doing all kinds of articles, and then you even devoted a magazine to computers before computers were considered to be anything at all, and they thought you had lost your mind.
 
 [00:23:31] Wayne Green:  
 Oh, of course. Well, my success with repeaters, which turned into cellular telephones, told me that hey, you can move the world a little bit with your magazine. So, when the first microcomputer came on the market, which was January 1975, I immediately started publishing articles on computers in 73 Magazine, and five months later, in May, I started putting together the first publication devoted entirely to computers, which was Byte magazine,
@@ -473,10 +473,16 @@ How does that work? how How might we duplicate that experiment?
 Well, you can do it with a couple of nickels in a sodium mixture, and put a little voltage on it, and you'll find that after a while, it begins to generate a lot more heat than you can account for. And you know, you can put a thermometer in there.
 
 [00:43:27] Art Bell:  
-Well, let's let's get down to specifics. You said a couple of nickels, so you would obviously attach one wire to each nickel,
+Well, let's let's get down to specifics. You said a couple of nickels.
 
-[00:43:33] Unknown Speaker 3:  
-Right?
+[00:43:30] Wayne Green:  
+Mm-hmm.
+
+[00:43:31] Art Bell:  
+So you would obviously attach one wire to each nickel.
+
+[00:43:33] Wayne Green:  
+Right.
 
 [00:43:34] Art Bell:  
 And then you put them in how much solution?
@@ -491,10 +497,10 @@ A glass. All right.
 Right.
 
 [00:43:45] Art Bell:  
-So you just
+So you put a-
 
-[00:43:46] Unknown Speaker 3:  
-Put it in a glass.
+[00:43:46] Wayne Green:  
+Just put it in a glass.
 
 [00:43:47] Art Bell:  
 And then apply how how much voltage?
@@ -677,10 +683,10 @@ Okay.
 And water.
 
 [00:51:52] Art Bell:  
-Okay. And put a
+Okay.
 
-[00:51:53] Unknown Speaker 3:  
-Couple of nickels in it.
+[00:51:53] Wayne Green:  
+And put a couple of nickels in it.
 
 [00:51:54] Art Bell:  
 Okay. I want to know how much sodium should be in the water mixed with water.
@@ -725,13 +731,13 @@ Okay, so solder onto a couple of nickels, defacing our government's currency.
 Oh, good Lord!
 
 [00:52:34] Art Bell:  
-And you? I
+And you apply-
 
-[00:52:35] Unknown Speaker 3:  
-Can hear the stormtroopers coming here with their SWAT team
+[00:52:35] Wayne Green:  
+I can hear the stormtroopers coming here with their SWAT team tomorrow.
 
 [00:52:37] Art Bell:  
-Tomorrow. Yeah, that's right. All right, and you apply about how much voltage?
+Yeah, that's right. All right, and you apply about how much voltage?
 
 [00:52:43] Wayne Green:  
 Oh, about thirty volts ought to do it.
@@ -1574,15 +1580,21 @@ Yes.
 Because I think there'd be a lot of people who like to see him dead.
 
 [01:35:53] Art Bell:  
-Well, there's great controversy surrounding all this. I've had Richard C. Hoagland on many times. You know Richard. Oh,
+Well, there's great controversy surrounding all this. I've had Richard C. Hoagland on many times. You know Richard, I suppose.
 
 [01:35:58] Wayne Green:  
-Yeah. huh. Yep, I've heard somebody sent me a tape of some of his talks.
+Oh, yeah.
+
+[01:35:59] Art Bell:  
+Uh-huh.
+
+[01:36:00] Wayne Green:  
+Yep, I've heard somebody sent me a tape of some of his talks.
 
 [01:36:03] Art Bell:  
 So he's got the new enterprise mission that claims to be going where someone has gone before.
 
-[01:36:08] Unknown Speaker 4:  
+[01:36:08] Wayne Green:  
 Mm-hmm.
 
 [01:36:09] Art Bell:  
@@ -2576,13 +2588,25 @@ Illinois.
 Illinois. All right.
 
 [02:10:59] Caller 10:  
-All right. I got a question for Wayne, your guest. Yes. Is is that booklet about money? Should I like send you a couple bucks or send five? Five
+All right. I got a question for Wayne, your guest.
+
+[02:11:02] Art Bell:  
+Yes.
+
+[02:11:03] Caller 10:  
+Is is that booklet about money? Should I like send you a couple bucks or-
+
+[02:11:08] Wayne Green:  
+Send five.
 
 [02:11:10] Art Bell:  
-Dollars.
+Five dollars.
+
+[02:11:10] Wayne Green:  
+Right.
 
 [02:11:10] Caller 10:  
-Right. And I got a couple questions.
+Okay. And I got a couple questions.
 
 [02:11:14] Wayne Green:  
 Why be cheap?
@@ -2599,17 +2623,20 @@ Sure. Okay. When I transfer the heat energy, I'm going to try that experiment. W
 [02:11:29] Wayne Green:  
 Well, you want to build a little something a little bit larger than a glass on the table for that.
 
-[02:11:33] Unknown Speaker 5:  
-Right.
-
 [02:11:35] Caller 10:  
-Right.
+Right, right.
 
 [02:11:36] Wayne Green:  
 And the best way is to have a you know some kind of a cell with your metal in it and the electrolyte and just exchange that into whatever you want to radiate the heat from.
 
 [02:11:51] Art Bell:  
-In other words, for example, caller seems to me you could you could build a unit and literally put it inside of a water heater, for example. Right. And heat the water for your house.
+In other words, for example, caller seems to me you could you could build a unit and literally put it inside of a water heater, for example.
+
+[02:12:02] Wayne Green:  
+Right.
+
+[02:12:02] Art Bell:  
+And heat the water for your house.
 
 [02:12:05] Caller 10:  
 Yep. Yeah, that's interesting. I might try that. I also got a question. Where can I get your cold fusion magazine?
@@ -3411,7 +3438,7 @@ No kidding. No kidding. Now you're going to get lots more mail, and your fax num
 [02:39:37] Art Bell:  
 Send as many pages as you want.
 
-[02:39:39] Unknown Speaker 6:  
+[02:39:39] Wayne Green:  
 Ah.
 
 [02:39:40] Wayne Green:  
@@ -3859,16 +3886,19 @@ No, we'll let you know. We're working on it. We're we're not doing it the slow, 
 Okay, thank you. Now, number two, there was a pill that you mentioned the other night. I believe it was on the Monday night program, or it could have been on Sunday's repeat about a pill for obese people
 
 [02:57:22] Art Bell:  
-That
+Yes.
 
 [02:57:22] Caller 31 (Val):  
-Tricks the brain. Now, is that has that that that has been approved by FDA? That's
+That tricks the brain. Now, is that-
 
-[02:57:28] Unknown Speaker 7:  
-Right.
+[02:57:24] Art Bell:  
+Yes.
+
+[02:57:24] Caller 31 (Val):  
+Has that that that has been approved by FDA?
 
 [02:57:28] Art Bell:  
-I believe FDA has or is in the process of approving it right now. Yes.
+That's right. I believe FDA has or is in the process of approving it right now. Yes.
 
 [02:57:34] Caller 31 (Val):  
 Huh. So it will be out within a matter of months.
