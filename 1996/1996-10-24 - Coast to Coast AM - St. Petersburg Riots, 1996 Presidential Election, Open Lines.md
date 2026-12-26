@@ -469,10 +469,10 @@ Hi, I just thought I'd give you kind of an off-the-wall suggestion as to what mi
 Oh, sure.
 
 [00:36:14] Caller 8:  
-Okay, I'm just wondering if the same species or alien or whatever that's mutilating the cattle and taking the blood out of animals and leaving no traces might be using that blood, getting DNA out of it, and doing bioengineering on
+Okay, I'm just wondering if the same species or alien or whatever that's mutilating the cattle and taking the blood out of animals and leaving no traces might be using that blood, getting DNA out of it, and doing bioengineering on us.
 
 [00:36:29] Art Bell:  
-Us. Well, you saw the same movie I did, didn't you?
+Well, you saw the same movie I did, didn't you?
 
 [00:36:32] Caller 8:  
 No, I just.
@@ -520,16 +520,22 @@ You don't remember the name of that movie?
 Oh, now, now it's starting to dawn on me.
 
 [00:37:19] Art Bell:  
-Jurassic Park. Yeah. Jurassic Park.
+Jur-
 
-[00:37:23] Caller 8:  
-Mm-hmm.
+[00:37:20] Caller 8:  
+Yeah.
+
+[00:37:21] Art Bell:  
+Jurassic Park.
+
+[00:37:22] Caller 8:  
+Yeah. Yeah. Mm-hmm.
 
 [00:37:24] Art Bell:  
-And they used. I
+And they used-
 
 [00:37:24] Caller 8:  
-Didn't see it, and I.
+I didn't see it, and I-
 
 [00:37:26] Art Bell:  
 They used a frog DNA to create the links for the portion of the DNA they did not have of the dinosaurs.
@@ -919,10 +925,10 @@ Well, I don't know. It just seems possible to me.
 But this is like the canary you take down in the mine. That's what they say about frogs because of their very permeable skin.
 
 [00:55:16] Caller 14:  
-Yeah, maybe since they're water and air, it's kind of a hint. I don't know. But yeah, 250 years or however many of industrialization. I don't know. Thought it's
+Yeah, maybe since they're water and air, it's kind of a hint. I don't know. But yeah, 250 years or however many of industrialization. I don't know. Thought it's possible.
 
 [00:55:27] Art Bell:  
-Possible. Well, maybe it's also an insidious plan by restaurants that are serving frog legs.
+Well, maybe it's also an insidious plan by restaurants that are serving frog legs.
 
 [00:55:33] Caller 14:  
 Yeah, and maybe everything's gonna blow up in two hours.
@@ -1312,16 +1318,22 @@ Okay, let me turn this up. You will hear Art a lot of contradictory statements t
 Yes.
 
 [01:18:34] Caller 21:  
-I don't know if you recall, but I read the book. He talked about that. There's a lot of apostasy in the church. Who is speaking for whom? We don't know anymore. It's just teachings that were valid all along are becoming contradictory. Well,
+I don't know if you recall, but I read the book. He talked about that. There's a lot of apostasy in the church. Who is speaking for whom? We don't know anymore. It's just teachings that were valid all along are becoming contradictory.
 
 [01:18:48] Art Bell:  
-It's Pope
+Well, it's Pope John-
 
 [01:18:48] Caller 21:  
-John. No, you have to go by your gut feeling, I guess.
+So you have to go by your gut feeling, I guess. Yeah.
 
 [01:18:51] Art Bell:  
-Pope John Paul II, and it's brand new, so
+Pope John Paul II, and-
+
+[01:18:52] Caller 21:  
+Yeah.
+
+[01:18:53] Art Bell:  
+It's brand new, so
 
 [01:18:54] Caller 21:  
 He's got Parkinson's.
@@ -1387,13 +1399,43 @@ Well, here's how it came down, my friend. There are only two of us who saw it.
 Yeah.
 
 [01:20:45] Art Bell:  
-Me, my wife. My wife is busily having a very rough asthma attack right now. Oh,
+Me, my wife. My wife is busily having a very rough-
+
+[01:20:51] Caller 22 (Tony):  
+Oh, how is she?
+
+[01:20:51] Art Bell:  
+Asthma attack right now.
 
 [01:20:53] Caller 22 (Tony):  
-She's
+Oh, sh- still?
 
 [01:20:53] Art Bell:  
-Still. No, it's still going on. And besides that, she was not yet quite having the asthma attack, and she said she wouldn't draw it. Now she's she can draw. Yeah, I can't. I would do a lousy, lousy job if I had somebody to draw what I told them to draw. I think we could do it.
+No, it's still going on. And-
+
+[01:20:54] Caller 22 (Tony):  
+Oh my-
+
+[01:20:56] Art Bell:  
+Besides that, she was not yet quite having the asthma attack, and she said she wouldn't draw it.
+
+[01:21:01] Caller 22 (Tony):  
+Oh.
+
+[01:21:01] Art Bell:  
+Now she's- she can draw.
+
+[01:21:03] Caller 22 (Tony):  
+Yeah.
+
+[01:21:03] Art Bell:  
+I can't. I would do a lousy, lousy job.
+
+[01:21:07] Caller 22 (Tony):  
+Mm-hmm.
+
+[01:21:07] Art Bell:  
+If I had somebody to draw what I told them to draw. I think we could do it.
 
 [01:21:12] Caller 22 (Tony):  
 Oh, great!
@@ -1401,8 +1443,11 @@ Oh, great!
 [01:21:13] Art Bell:  
 Now, I'll see what I can do about my wife, who I know is capable of doing it.
 
+[01:21:18] Caller 22 (Tony):  
+Uh-huh.
+
 [01:21:19] Art Bell:  
-Huh. And I would frankly be kind of interested, after all this time has passed, to see what she would draw.
+And I would frankly be kind of interested, after all this time has passed, to see what she would draw.
 
 [01:21:25] Caller 22 (Tony):  
 Yeah,
@@ -1785,10 +1830,10 @@ Mm-hmm.
 You know what I'd put on it?
 
 [01:37:30] Caller 27 (Jennifer):  
-What you put on it? U U
+What'd you put on it? What would you-
 
 [01:37:31] Art Bell:  
-S A F.
+U- U S A F.
 
 [01:37:33] Caller 27 (Jennifer):  
 Yeah. Well, this was in war. They were having war. They were practicing war. There were tanks on a frozen lake, and they were practicing war. There was no sound from them. They could move in any direction because of the shape of them. There was no sound whatsoever.
@@ -2166,10 +2211,10 @@ This guy's got some pretty pretty interesting theories about the relationship be
 How does one get hold of this?
 
 [01:56:15] Caller 33:  
-I believe he is a professor. I
+I believe he is a professor. I think-
 
 [01:56:23] Art Bell:  
-Can barely hear you.
+I can barely hear you, sir.
 
 [01:56:24] Caller 33:  
 I'm sorry. He's a professor at a university in California, and the name slips my mind. But his name is Robert Eisenman.
@@ -2247,13 +2292,13 @@ Okay.
 First of all, do these changes at Giza relate to Art's Parts?
 
 [01:57:50] Art Bell:  
-Well, I don't think so. I don't know. I mean, Richard C. Hoagland will not tell me what he's going to talk about, so I
+Well, I don't think so. I don't know. I mean, Richard Hoagland will not tell me what he's going to talk about, so I don't know.
 
 [01:57:59] Caller 34 (Tracy):  
-Don't know. Okay, and I haven't caught everything that you have talked about in terms of Art's Parts, and I'm really curious if he could maybe give me some quick and dirty information on what they
+Okay, and I haven't caught everything that you have talked about in terms of Art's Parts, and I'm really curious if he could maybe give me some quick and dirty information on what they are.
 
 [01:58:12] Art Bell:  
-Are. they are allegedly from a crash at Roswell, they or or at Socorro. Actually, we know where, but we haven't said yet. In that area, let's put it that way.
+They are allegedly from a crash at Roswell, they or or at Socorro. Actually, we know where, but we haven't said yet. In that area, let's put it that way.
 
 [01:58:23] Caller 34 (Tracy):  
 Okay.
@@ -2402,10 +2447,10 @@ Well, a lot of what he said has been said by others, not as specific as to the d
 Well, I missed that one. I only caught part of it.
 
 [02:03:39] Art Bell:  
-I'm
+Oh.
 
 [02:03:39] Caller 35 (Sandy):  
-Not too religious, so I wasn't sure what that was. I didn't think you kind
+I'm not too religious, so I wasn't sure what that was. I didn't think you kind
 
 [02:03:45] Art Bell:  
 Malachi Martin is a spokesman for the Vatican. Way inside the Vatican has advised several popes, and you should have listened to it, dear, because he said just about exactly what Ed Dames said.
@@ -3154,10 +3199,10 @@ Yeah, but you have heard the callers. They are accurately portraying his positio
 But I don't. I think he has a little bit more to say than.
 
 [02:36:02] Art Bell:  
-Well, that's what he
+Well, that's what he said whe-
 
 [02:36:03] Caller 46:  
-Said.
+At least he-
 
 [02:36:04] Art Bell:  
 That's what he said when he's been on the air.
@@ -3779,10 +3824,10 @@ They call it the gender gap.
 Yeah.
 
 [02:52:03] Art Bell:  
-And they they they talk about abortion, but the real truth may be they just don't like Bob Dole's face. I don't
+And they they they talk about abortion, but the real truth may be they just don't like Bob Dole's face. So-
 
 [02:52:12] Caller 51:  
-Know. I don't know. I I think that'd be a really you know.
+I don't know. I don't know. I I think that'd be a really, you know, if-
 
 [02:52:16] Art Bell:  
 So ask. I'll tell you what. Go back and ask your psychologically challenged girlfriend to elucidate further and get to the real truth.
@@ -3884,13 +3929,7 @@ Sounds cool.
 Yeah. Well, listen. I'm afraid my program is over. How would you like the honors?
 
 [02:54:16] Caller 52 (Rick):  
-I would be.
-
-[02:54:17] Art Bell:  
-I'd
-
-[02:54:18] Caller 52 (Rick):  
-Be honored.
+I would be- I'd be honored.
 
 [02:54:18] Art Bell:  
 You'd be honored. All right. Let's let's hear your best shot.

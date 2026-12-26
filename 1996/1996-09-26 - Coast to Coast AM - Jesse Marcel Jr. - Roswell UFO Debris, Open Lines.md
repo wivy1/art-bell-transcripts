@@ -122,16 +122,19 @@ Mm-hmm.
 And they were heading into the airbase with the material, and since our house was on the way to the airbase, he swung by the house to show it to my mother and myself, as he considered it to be so unusual.
 
 [00:08:19] Art Bell:  
-Did he want us to look at it?
+Did he-
+
+[00:08:19] Jesse Marcel Jr.:  
+So he wanted us to look at it.
 
 [00:08:20] Art Bell:  
 Right. Did he indicate there was a lot more debris out there, and he had only part of it, or was that it?
 
 [00:08:26] Jesse Marcel Jr.:  
-Yeah. No. My feeling was that this was only a small part of what was out
+Yeah. No. My feeling was that this was only a small part of what was out there.
 
 [00:08:31] Art Bell:  
-There. Okay. Did you, when your father then, how long? What once he left, did he gather up all the material? Did he leave some with you? I seem to recall in the movie that some had been left with you.
+Okay. Did you, when your father then, how long? What once he left, did he gather up all the material? Did he leave some with you? I seem to recall in the movie that some had been left with you.
 
 [00:08:47] Jesse Marcel Jr.:  
 Well, that was just part of the movie. No, he gathered it all up and we put it back in the boxes and back of the forty-two Buick, and then he left for the airbase, and I went back to bed, and that was the end of that.
@@ -464,13 +467,13 @@ And you know, right now they've built an addition to the house over where the sl
 Is there anything about all of this that you recollect that you have never told anybody from the press?
 
 [00:26:58] Jesse Marcel Jr.:  
-I think I've been pretty well drained of any kind
+I think I've been pretty well drained of any kind of information
 
 [00:27:01] Art Bell:  
-Of drive.
+Picked dry, huh?
 
-[00:27:01] Jesse Marcel Jr.:  
-I want to say yes.
+[00:27:02] Jesse Marcel Jr.:  
+I have on this thing, yes. Yeah.
 
 [00:27:09] Art Bell:  
 If I'm thinking of myself as your dad, and if I had found one thing, and and apparently when your dad came home, was he really excited?
@@ -854,19 +857,19 @@ Yes, sir.
 Could you tell me more about Newt Gingrich? I didn't catch anything about that.
 
 [01:02:04] Art Bell:  
-Well, he is accused, and it's not all out in the public right now, of maybe making some bad tax moves with regard to a course that he held, and they are investigating that, and apparently more because they're going to expand the investigation. So that's about all I know. There are tax questions, and the network coverage I saw last night on NBC seemed to feel it was really big trouble for Newt Gingrich. I don't know. I would say that right now. I don't
+Well, he is accused, and it's not all out in the public right now, of maybe making some bad tax moves with regard to a course that he held, and they are investigating that, and apparently more because they're going to expand the investigation. So that's about all I know. There are tax questions, and the network coverage I saw last night on NBC seemed to feel it was really big trouble for Newt Gingrich. I don't know I would say that right now. I don't know.
 
 [01:02:39] Caller 3 (John):  
-Know. With all the trouble that Clinton's been in,
+With all the trouble that Clinton's been in,
 
 [01:02:43] Art Bell:  
-Yeah,
+Yeah.
 
 [01:02:44] Caller 3 (John):  
-And
+And now they want to hammer him?
 
 [01:02:44] Art Bell:  
-Now they want to hammer him. It's good point. It's good point. Well, there is a certain revenge factor here. You may recall the last speaker of the House who had to leave. Holy. You may recall Newt Gingrich had quite a bit to do with that, and I think there is a big revenge factor here. However, it's worth bearing in mind that the ethics committee investigating voted unanimously to expand the investigation. That means all the Republicans on it as well. So maybe there is something here.
+No, it's a good point. It's a good point. Well, there is a certain revenge factor here. You may recall the last speaker of the House who had to leave. Holy. You may recall Newt Gingrich had quite a bit to do with that, and I think there is a big revenge factor here. However, it's worth bearing in mind that the ethics committee investigating voted unanimously to expand the investigation. That means all the Republicans on it as well. So maybe there is something here.
 
 [01:03:27] Caller 3 (John):  
 Okay, well, thanks, Art. I just want to let you know that I'm John calling from Milwaukee. On what station is this?
@@ -1171,10 +1174,16 @@ Yeah. They discovered another asteroid that's near the Earth, but they said that
 No, but they're always discovering asteroids that are going to be near misses. And what I always wonder is whether we're going to hear about the one that will get us.
 
 [01:13:31] Caller 7:  
-Yeah, well, I
+Yeah, well, well, there's gonna be-
 
 [01:13:32] Art Bell:  
-Mean, will there be an Associated Press story? Will Dan Rather sit there and say, "Well, scientists today discovered an asteroid 6 to 8 miles wide that is going to impact the Earth on Saturday." Oh. Think you think you'd hear about that?
+I mean, will there be an Associated Press story? Will Dan Rather sit there and say, "Well, scientists today discovered an asteroid 6 to 8 miles wide that is going to impact the Earth on Saturday."
+
+[01:13:44] Caller 7:  
+Oh, mm-hmm.
+
+[01:13:45] Art Bell:  
+Think you think you'd hear about that?
 
 [01:13:46] Caller 7:  
 I Believe so.
@@ -1774,10 +1783,10 @@ He does.
 He does.
 
 [01:39:14] Art Bell:  
-It wouldn't seem like the
+It wouldn't seem like-
 
 [01:39:15] Caller 13 (Tim):  
-Paranormal.
+The paranormal.
 
 [01:39:16] Art Bell:  
 Wouldn't seem like Dan Aykroyd's kind of thing. I thought he was a comedian.
@@ -1831,16 +1840,28 @@ Yeah, it could be
 One possibility.
 
 [01:40:50] Caller 14:  
-Yeah, and I wanted to comment about that that monster who said that stuff to Polycloth's father. I mean, that that guy he couldn't die soon enough, man. I mean, you're absolutely right. That guy. I mean, if he did that to my daughter, I would. There's
+Yeah, and I wanted to comment about that that monster who said that stuff to Polly Klaas's father. I mean-
+
+[01:40:58] Art Bell:  
+Yeah.
+
+[01:40:59] Caller 14:  
+That that guy he couldn't die soon enough, man. I mean, you're absolutely right. That guy. I mean, if he did that to my daughter, I would- There's some-
 
 [01:41:08] Art Bell:  
-Some kill him. I mean, there's you know there are conditions under which a reasonably well balanced person is capable of murder, and it would be murder. There's no question about that. But I would, I wouldn't hesitate.
+Kill him.
+
+[01:41:09] Caller 14:  
+Yeah.
+
+[01:41:09] Art Bell:  
+I mean, there's you know there are conditions under which a reasonably well balanced person is capable of murder, and it would be murder. There's no question about that. But I would, I wouldn't hesitate.
 
 [01:41:22] Caller 14:  
-I know, I wouldn't either. I mean, he's scum, and he, he, he'll, he'll be, he'll be seeing like Mr. Clark said. He'll be, he'll be seeing Hitler and Dahmer, all the rest in hell pretty
+I know, I wouldn't either. I mean, he's scum, and he, he, he'll, he'll be, he'll be seeing like Mr. Clark said. He'll be, he'll be seeing Hitler and Dahmer, all the rest in hell pretty soon.
 
 [01:41:33] Art Bell:  
-Soon. That's right. I believe that too. Thank you. Yeah, I. That affected me. Watching that encounter in the courtroom and listening to that bastard absolutely affected me, and it began a process of my thinking about killing. It's a pretty terrible thing to think about, isn't it? But I, I guarantee you, I guarantee you. Had I been that man, I could have I could have killed him, without a second thought, and I would have tried. And if somebody messed with somebody in my family and killed them or attempted to harm them, I would have no compunction. I guarantee you, I would take them out and deal with the consequences later. Thought about that? Have you ever? It's not a particularly pleasant thing to think about, but something like that causes you to do it. And I think most reasonable people, a well balanced, reasonable people under those circumstances, are absolutely capable of murder. Whatever you want to call it, I suppose the DA would call it murder and charge you. So be it. I think the average, well-balanced person is absolutely capable of it. How about you? First-time caller line, you're on the air. Hello.
+That's right. I believe that too. Thank you. Yeah, I. That affected me. Watching that encounter in the courtroom and listening to that bastard absolutely affected me, and it began a process of my thinking about killing. It's a pretty terrible thing to think about, isn't it? But I, I guarantee you, I guarantee you. Had I been that man, I could have I could have killed him, without a second thought, and I would have tried. And if somebody messed with somebody in my family and killed them or attempted to harm them, I would have no compunction. I guarantee you, I would take them out and deal with the consequences later. Thought about that? Have you ever? It's not a particularly pleasant thing to think about, but something like that causes you to do it. And I think most reasonable people, a well balanced, reasonable people under those circumstances, are absolutely capable of murder. Whatever you want to call it, I suppose the DA would call it murder and charge you. So be it. I think the average, well-balanced person is absolutely capable of it. How about you? First-time caller line, you're on the air. Hello.
 
 [01:42:54] Caller 15 (Jonathan):  
 Yes, Mr. Bell.
@@ -2136,13 +2157,13 @@ Uh huh. So you know, the reason I have to know is because I'm saving up to go to
 Oh, are you?
 
 [01:55:08] Caller 18:  
-Yeah, and that's
+Yeah, and that's-
 
 [01:55:09] Art Bell:  
 Going to become a remote viewer?
 
 [01:55:11] Caller 18:  
-Huh. I thought it was really cool. You know what I really like about it?
+Uh-huh. I thought it was really cool. You know what I really like about it?
 
 [01:55:14] Art Bell:  
 What?
@@ -2655,13 +2676,25 @@ That's all I know about, and was in the 1890s, and-
 And I suppose the entire city runs on free power, right?
 
 [02:18:45] Caller 25 (Ed):  
-Ah, well, I think the city disappeared. So I'm, I'm, I found a little bit about it, but city,
+Ah, well, I think the city disappeared. So I'm, I'm-
+
+[02:18:52] Art Bell:  
+The city-
+
+[02:18:52] Caller 25 (Ed):  
+I found a little bit about it, but it's-
 
 [02:18:54] Art Bell:  
-Excuse me, disappeared.
+City, excuse me, disappeared?
 
 [02:18:56] Caller 25 (Ed):  
-Disappeared. Huh. It was a coal mining area, and then became a ghost town. Now
+Disappeared.
+
+[02:18:57] Art Bell:  
+Huh.
+
+[02:18:57] Caller 25 (Ed):  
+Like, it was a coal mining area, and then became a ghost town. Now
 
 [02:19:01] Art Bell:  
 I see it's
@@ -2679,7 +2712,13 @@ Hey, Art.
 Hello.
 
 [02:19:16] Caller 26 (Mark):  
-Yeah, this is Mark in KEX slash KOMO Country. Yes, sir. Headed up there. Hey, when you go to Israel, you ought to go to the Tomb of the Patriarchs, and what town is that in? It's in a Hebron.
+Yeah, this is Mark in KEX slash KOMO Country.
+
+[02:19:19] Art Bell:  
+Yes, sir.
+
+[02:19:20] Caller 26 (Mark):  
+I'm headed up there. Say, when you go to Israel, you ought to go to the Tomb of the Patriarchs, and what town is that in? It's in a Hebron.
 
 [02:19:30] Art Bell:  
 Okay.
@@ -2769,10 +2808,10 @@ Hi. Yeah. About the chupacabra.
 Yes.
 
 [02:24:24] Caller 28:  
-Did you hear anything about a study that was done by some scientists in Central America where they looked at some of the victims of the so-called chupacabra and they found that like the bite marks and the nature of the attacks matched like the attacks typical of wild dogs and things like that and kind
+Did you hear anything about a study that was done by some scientists in Central America where they looked at some of the victims of the so-called chupacabra and they found that like the bite marks and the nature of the attacks matched like the attacks typical of wild dogs and things like that and kind of disprove-
 
 [02:24:43] Art Bell:  
-Of. Well, of course I've heard that. How does that account, though, for the hundreds or even thousands of animals that have been found with the bite marks on their neck and all the blood drained? Dogs don't drain blood.
+Well, I- of course I've heard that. How does that account, though, for the hundreds or even thousands of animals that have been found with the bite marks on their neck and all the blood drained? Dogs don't drain blood.
 
 [02:24:56] Caller 28:  
 Well, I mean, blood's a really good source of protein. I mean,
@@ -2829,19 +2868,25 @@ Yeah.
 So, so maybe you'd like to answer for us how it was done.
 
 [02:26:13] Caller 28:  
-I can't answer it, it, but I mean, I'm sure there's an explanation. I just,
+I can't answer it, but-
+
+[02:26:15] Art Bell:  
+Right.
+
+[02:26:15] Caller 28:  
+I mean, I'm sure there's an explanation. I just-
 
 [02:26:18] Art Bell:  
-I'm
+Mm-hmm.
 
 [02:26:18] Caller 28:  
-Just not really quick to believe, like you know, all this sort of.
+I'm just not really quick to believe, like you know, all this sort of-
 
 [02:26:24] Art Bell:  
-Well, I don't
+Well-
 
 [02:26:25] Caller 28:  
-Know. I'm not. I don't listen to the.
+I don't know. I'm not- I don't listen to the- I actually-
 
 [02:26:27] Art Bell:  
 Do you believe? Do you believe that animals become as species become extinct?
@@ -2889,25 +2934,25 @@ And why would it look so-
 I mean, why why are species becoming extinct now?
 
 [02:27:24] Caller 28:  
-Well, because man is taking away his habitat or animals' habitat. That's
+Well, because man is taking away his habitat or animals' habitat. It's-
 
 [02:27:30] Art Bell:  
-A very small cause. It is indeed a cause, or maybe it's a big cause. I don't know. But there are species that become extinct without the help or the hindrance of man.
+That's a very small cause. It is indeed a cause, or maybe it's a big cause. I don't know. But there are species that become extinct without the help or the hindrance of man.
 
 [02:27:41] Caller 28:  
-Yeah, that's true. Also, I mean, it's a natural process. Also, you there
+Yeah, that's true. Also, I mean, it's a natural process also, you know.
 
 [02:27:46] Art Bell:  
-Could be a new creature. I mean, it's like asking, why are there new diseases?
+So that there could be a new creature. I mean, it's like asking, why are there new diseases?
 
 [02:27:52] Caller 28:  
 Yeah, I mean, well, you have a good point, but I just, I think, you know, for a new sort of a new animal that's so different from anything that's previously been described that flies and jumps around like a little, you know,
 
 [02:28:08] Art Bell:  
-Some
+Mm-hmm.
 
 [02:28:09] Caller 28:  
-Sort of vampire dinosaur. I mean, the descriptions are so weird from a few of the things I've read. It just, I don't know. And you know, how is it suddenly, you know, how does it radiate so fast? It's seen in Mexico and then suddenly it's in, you know, New England or something. I don't know.
+Some sort of vampire dinosaur. I mean, the descriptions are so weird from a few of the things I've read. It just, I don't know. And you know, how is it suddenly, you know, how does it radiate so fast? It's seen in Mexico and then suddenly it's in, you know, New England or something. I don't know.
 
 [02:28:28] Art Bell:  
 Well, those those are questions I don't have answers for. Yeah. Okay.
@@ -2919,13 +2964,13 @@ Well,
 I haven't heard about New England. Where has it been seen there?
 
 [02:28:36] Caller 28:  
-Well, I thought I heard in Massachusetts or something.
+Well, I thought I heard in Massachusetts or something there was a sighting.
 
 [02:28:39] Art Bell:  
-There. Really? I mean, here you go now, spreading new information. I haven't heard it was in New England. There's
+Really? I mean, here you go now, spreading new information. I haven't heard it was in New England.
 
 [02:28:44] Caller 28:  
-An article in Outside Magazine. I think.
+There's an article in Outside Magazine. I think.
 
 [02:28:48] Art Bell:  
 Here we go. All right, sir. Thank you. All right, so the chupacabra now seen in New England. Tisk tisk, sir. Spreading rumors like that. East of the Rockies, you're on the air.

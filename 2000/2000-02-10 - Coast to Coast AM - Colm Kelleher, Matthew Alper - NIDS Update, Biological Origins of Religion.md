@@ -543,13 +543,13 @@ Yes.
 A fire truck.
 
 [01:03:00] Matthew Alper:  
-Yeah,
+Yeah.
 
 [01:03:01] Art Bell:  
-We
+In Af-
 
 [01:03:01] Matthew Alper:  
-Were in Togo at the time, and we had to drive the truck through Togo, through Benin, and then into Nigeria, and that was illegal. So that's kind of what what happened.
+We were in Togo at the time, and we had to drive the truck through Togo, through Benin, and then into Nigeria, and that was illegal. So that's kind of what what happened.
 
 [01:03:12] Art Bell:  
 Well, these African countries they have border checkpoints.
@@ -759,13 +759,13 @@ Right,
 Even though there's physical death, that electricity does not cease to exist.
 
 [01:13:45] Matthew Alper:  
-Well, I think you might be confusing philosophies where energy doesn't cease to exist. Actually,
+Well, I think you might be confusing philosophies where energy doesn't cease to exist. Actually-
 
 [01:13:50] Art Bell:  
-The electricity
+Right, right. Well, right.
 
-[01:13:51] Matthew Alper:  
-Itself will stop.
+[01:13:50] Matthew Alper:  
+The electricity itself will stop.
 
 [01:13:52] Art Bell:  
 Energy in that form.
@@ -774,16 +774,34 @@ Energy in that form.
 Right.
 
 [01:13:53] Art Bell:  
-Yes. Sorry. Okay. Because the
+Yes, all right.
 
 [01:13:54] Matthew Alper:  
-Electricity, the elect electrical impulses, the sodium ion pump will stop pumping when you die.
+Okay.
+
+[01:13:54] Art Bell:  
+Energy.
+
+[01:13:54] Matthew Alper:  
+Because the electricity, the elect electrical impulses, the sodium ion pump
+
+[01:13:58] Art Bell:  
+Yes.
+
+[01:13:58] Matthew Alper:  
+Will stop pumping
+
+[01:13:59] Art Bell:  
+Yes.
+
+[01:13:59] Matthew Alper:  
+When you die.
 
 [01:14:00] Art Bell:  
-Yes. We
+Yes, all right.
 
 [01:14:01] Matthew Alper:  
-Know that.
+We know that.
 
 [01:14:01] Art Bell:  
 Right. Energy.
@@ -1038,10 +1056,16 @@ That's a strong argument. That's a terribly strong argument. And if God were the
 That's right. Why if there's one God, why would He create a race of beings that perceive Him in so many different ways that it compels them to to you know constantly propel themselves into wars to kill one another, proving that theirs is the right one? That'd be a very whimsical and odd God.
 
 [01:29:56] Art Bell:  
-Yeah, there are a lot of people killed in His
+Yeah, there are a lot of people killed in His name.
 
 [01:29:58] Matthew Alper:  
-Name. Mm-hmm. And that that-that's why I wrote this book, because not until we can recognize this as an inherent impulse in us, will be will we be able to contain the more negative aspects of that influence. And that seems to be, you know, rampant discrimination and you know, hatred among peoples, and and leading to eventually, what we see time and time again, acts of genocide and war. And until we understand this impulse as exactly just that, and look at it from a rationalistic perspective, we're going to be an animal that continues to barbarize one another.
+Mm-hmm.
+
+[01:29:59] Art Bell:  
+Mm-hmm.
+
+[01:29:59] Matthew Alper:  
+And that that-that's why I wrote this book, because not until we can recognize this as an inherent impulse in us, will be will we be able to contain the more negative aspects of that influence. And that seems to be, you know, rampant discrimination and you know, hatred among peoples, and and leading to eventually, what we see time and time again, acts of genocide and war. And until we understand this impulse as exactly just that, and look at it from a rationalistic perspective, we're going to be an animal that continues to barbarize one another.
 
 [01:30:40] Art Bell:  
 Do you believe that there are people who have parapsychological powers in their living brain? That do you believe that?
@@ -1404,16 +1428,13 @@ Well, then I would imagine you suspect ultimately travel to distant galaxies, ev
 I don't think I said that.
 
 [02:04:55] Art Bell:  
-Well, you sort of did. You said that our conventional perceptions of space and time are being challenged.
-
-[02:05:05] Matthew Alper:  
-Right.
+Well, you sort of did. You said that our conventional perceptions of space and time are being challenged. Right?
 
 [02:05:06] Matthew Alper:  
-That doesn't mean that we can have time machines that send us into other. You
+Yeah, that doesn't mean that we can have time machines that send us into other, you know-
 
 [02:05:09] Art Bell:  
-Know. Why not? Why not? If if our perception of space and time is not accurate.
+Why not? Why not? If if our perception of space and time is not accurate.
 
 [02:05:14] Matthew Alper:  
 Because it's just our perception. That doesn't mean that we can actually take our molecular makeup and somehow place it in a different time. Is it a possibility? Maybe in some absolute form that other times are existing, you know, in correspondence with this present time as we perceive it. Can our present selves be transported into those other times? That I doubt.
@@ -1506,19 +1527,25 @@ Know that's what they said, but you don't honestly believe that he was singing a
 I don't. I just said that he's not ahead of his time. That those ideas have been around since the Communist Manifesto, and you know they're rapidly coming into well. That's what
 
 [02:11:29] Art Bell:  
-Everybody said about Lenin at the time when he sang that song. It sounds like it, but maybe maybe that isn't what he was singing about. Maybe he
+Everybody said about Lenin at the time when he sang that song. It sounds like it, but maybe maybe that isn't what he was singing about. Maybe he-
 
 [02:11:37] Caller 2:  
-Was putting it in poetic terms. That's all. No,
+Well, he was putting it in poetic terms. That's all.
+
+[02:11:39] Art Bell:  
+No.
+
+[02:11:40] Caller 2:  
+Well, anyway, may I-
 
 [02:11:40] Art Bell:  
-Well, no, you've got to imagine that he was singing about what Matthew Alper is talking about. He was singing about
+No, maybe- you've got to imagine that he was singing about what Matthew Alper is talking about.
 
-[02:11:47] Caller 2:  
-He
+[02:11:46] Caller 2:  
+He was singing about-
 
 [02:11:47] Matthew Alper:  
-Was singing the virtues of Stalinism.
+I don't think he was singing the virtues of Stalinism.
 
 [02:11:49] Caller 2:  
 He was singing about what he wanted, you know, and that's exactly what Marx wanted. But may I ask? I heard you mention natural selection, so I take it that you are you accept random evolution, Darwinism, in other words?
@@ -1560,22 +1587,28 @@ Oh, I don't think he would change his mind.
 Well, I know, but you read the book. He didn't. So give us give us a concept from the book that would argue with with Matthew's concept.
 
 [02:13:43] Matthew Alper:  
-Thank you, Art. You're much more reasonable than I
+Thank you, Art. You're much more reasonable than I am.
 
 [02:13:45] Caller 2:  
-Am. Oh well, the idea of irreducible complexity. Can I have 10 minutes?
+Oh well, the idea of irreducible complexity. Can I have 10 minutes?
 
 [02:13:54] Matthew Alper:  
 That's an argument of faith.
 
 [02:13:55] Caller 2:  
-That the
+What?
 
 [02:13:55] Matthew Alper:  
-World is so complex that it can't be reduced. No, that's
+That the world is so complex that it can't be reduced to-
 
-[02:14:00] Caller 2:  
-Not it. That's not it. Okay. Certain functions of a biological entity are need need certain like two or three at least, or maybe a thousand and of functioning things at one time to function, and therefore they could not have evolved. Each one of those things could not have evolved separately. That's the concept. Please, anybody on the air who wants to really get into this, read Darwin's Black Box. Don't listen to this man.
+[02:13:59] Caller 2:  
+No, that's not it. That's not it.
+
+[02:14:01] Matthew Alper:  
+Okay.
+
+[02:14:01] Caller 2:  
+Certain functions of a biological entity are need need certain like two or three at least, or maybe a thousand and of functioning things at one time to function, and therefore they could not have evolved. Each one of those things could not have evolved separately. That's the concept. Please, anybody on the air who wants to really get into this, read Darwin's Black Box. Don't listen to this man.
 
 [02:14:25] Art Bell:  
 All right. Well, how about both? I think this man makes a lot of sense, and I, for one, don't reject the concept that the thing that we regard as a miracle of complexity, all about us and within us, in fact, is not a product of evolution.
@@ -1847,35 +1880,35 @@ Well, it presumes that we have intelligence, and by the fact that we are here, i
 [02:28:36] Matthew Alper:  
 Again, these are all presumptions.
 
-[02:28:39] Caller 5:  
-Yeah. Well, no, we are here. If it isn't a presumption, bring them on down.
+[02:28:39] Art Bell:  
+Yeah.
 
-[02:28:43] Matthew Alper:  
-Bring them on down.
+[02:28:40] Matthew Alper:  
+Get him, get him-
+
+[02:28:40] Caller 5:  
+Well, no, we are here. If it isn't a presumption, we are here.
+
+[02:28:42] Matthew Alper:  
+Bring him on down. Bring him on down.
 
 [02:28:44] Caller 5:  
-Bring them on down.
+Bring him on down.
 
 [02:28:45] Matthew Alper:  
 Yeah, God.
 
 [02:28:47] Caller 5:  
-Well,
+Well, far beyond my powers.
 
 [02:28:47] Matthew Alper:  
-Then we'll
-
-[02:28:48] Caller 5:  
-Talk business.
-
-[02:28:49] Matthew Alper:  
-In the meantime, these are just presumptions.
+Then we'll talk business. In the meantime, these are just presumptions.
 
 [02:28:51] Caller 5:  
-Pardon
+Pardon me?
 
 [02:28:52] Matthew Alper:  
-Me. These are just presumptions you're making until that time, until you provide evidence that there is a God, not through some secondary means that well, there's order and therefore there must be an orderer. That's called the teleological argument of God, and I don't subscribe to it. That there must be, you know, that if there's organization in the universe, there must be an ultimate conscious organizer. Perhaps it's just the laws of nature, and we can't let go of the fact that maybe there is no protective force out there. There is no spiritual father looking over us.
+These are just presumptions you're making until that time, until you provide evidence that there is a God, not through some secondary means that well, there's order and therefore there must be an orderer. That's called the teleological argument of God, and I don't subscribe to it. That there must be, you know, that if there's organization in the universe, there must be an ultimate conscious organizer. Perhaps it's just the laws of nature, and we can't let go of the fact that maybe there is no protective force out there. There is no spiritual father looking over us.
 
 [02:29:29] Caller 5:  
 If there was no spiritual father looking over us, or something, I
@@ -2021,10 +2054,10 @@ Well, you know, then I would argue then that if evolution is true, if biological
 Yes,
 
 [02:37:54] Caller 6:  
-Then epistemological evolution is also true. That is, that our knowledge is constantly changing. Now, if that is the case, we have no metaphysical basis for making any value judgments on anything because our intellectual content is constantly morphing. How can we possibly make sense of anything? 100 years down the road, this whole conversation is irrelevant. Truth is laid waste in the whole process of things. It doesn't make any. Give this
+Then epistemological evolution is also true. That is, that our knowledge is constantly changing. Now, if that is the case, we have no metaphysical basis for making any value judgments on anything because our intellectual content is constantly morphing. How can we possibly make sense of anything? 100 years down the road, this whole conversation is irrelevant. Truth is laid waste in the whole process of things. It doesn't make any sense.
 
 [02:38:23] Matthew Alper:  
-Man a pulpit. He's good at saying it, but I don't know what he's saying.
+Give this man a pulpit. He's good at saying it, but I don't know what he's saying.
 
 [02:38:26] Caller 6:  
 Well, the fact is, it's very simple. If the doctrine of evolution is true, and it impacts my intelligence, it impacts ethics, and it impacts reason.
@@ -2033,10 +2066,16 @@ Well, the fact is, it's very simple. If the doctrine of evolution is true, and i
 And
 
 [02:38:38] Caller 6:  
-The fact is that the stuff that we're discussing in this very moment is going to be irrelevant and outdated and relative to this particular time. Only for an outdated species. Only
+The fact is that the stuff that we're discussing in this very moment is going to be irrelevant and outdated and relative to this particular time.
+
+[02:38:47] Matthew Alper:  
+Only for an outdated species.
+
+[02:38:48] Caller 6:  
+Nothing in the final and ultimate sense makes sense.
 
 [02:38:50] Matthew Alper:  
-For an outdated species. Otherwise, our chances are our wiring will still pretty much be the same, and our sense of ethics will be the same as it always has.
+Only for an outdated species. Otherwise, our chances are our wiring will still pretty much be the same, and our sense of ethics will be the same as it always has.
 
 [02:39:00] Caller 6:  
 Well, well. You don't have a metaphysical basis for ethics. How do you make sense of ethics
@@ -2045,28 +2084,34 @@ Well, well. You don't have a metaphysical basis for ethics. How do you make sens
 Biologically?
 
 [02:39:05] Caller 6:  
-How does an ethic of value like don't kill your neighbor and don't steal from your neighbor and don't commit adultery with your neighbor's wife? How do you ground that in chemical surges and firing synapses? That doesn't make any sense whatsoever. Well, it hasn't
+How does an ethic of value like don't kill your neighbor and don't steal from your neighbor and don't commit adultery with your neighbor's wife? How do you ground that in chemical surges and firing synapses? That doesn't make any sense whatsoever. It's a transcendent thing. It is a spiritual thing.
 
 [02:39:23] Matthew Alper:  
-Made sense yet to you because you have not read the guilt and morality function in my book, in which I discuss how, as a social organism, it became necessary for our species to be able to identify those actions which were destructive to the group as a whole, and as well as to be able to identify and discern those actions which are destructive to the whole. Colm,
+Well, it hasn't made sense yet to you because you have not read the guilt and morality function in my book, in which I discuss how, as a social organism, it became necessary for our species to be able to identify those actions which were destructive to the group as a whole, and as well as to be able to identify and discern those actions which are destructive to the whole.
 
 [02:39:46] Art Bell:  
-In a very elegant way, you just really said asked him the same question I did earlier. Then why would we not have a Mad Max world?
+Caller, in a very elegant way, you just really said asked him the same question I did earlier. Then why would we not have a Mad Max world?
 
 [02:39:54] Caller 6:  
 Indeed.
 
 [02:39:55] Art Bell:  
-Yeah, and he's
+Yeah, and-
 
 [02:39:56] Caller 6:  
-Making so many assumptions.
+And he's making so many assumptions. All of-
 
 [02:39:57] Art Bell:  
 But the answer to that is a pretty good one. It is that there has to be some order, some ethical behavior for the survival of the species.
 
 [02:40:09] Matthew Alper:  
-Right. And in my view, in my paradigm, we're wired for that too. We're a biological animal. We're made in our physiology, and our physiology, fortunately for us, is programmed in order, not anarchy. Who has wired? We can cooperate with one another, and what what you're calling good and evil, these absolutes that come from a God, I'm suggesting, are just the ways we discern one another's behavior. We promote that which we call good, and we condemn that which we call bad. Every culture, from the beginning of our species, has broken all action into what they call either good or bad behavior, and in a spiritual context, what we call good or evil. And it's again the way we're wired
+Right. And in my view, in my paradigm, we're wired for that too. We're a biological animal. We're made in our physiology, and our physiology, fortunately for us, is programmed in order, not anarchy.
+
+[02:40:24] Caller 6:  
+Who has wired-
+
+[02:40:25] Matthew Alper:  
+That we can cooperate with one another, and what what you're calling good and evil, these absolutes that come from a God, I'm suggesting, are just the ways we discern one another's behavior. We promote that which we call good, and we condemn that which we call bad. Every culture, from the beginning of our species, has broken all action into what they call either good or bad behavior, and in a spiritual context, what we call good or evil. And it's again the way we're wired
 
 [02:40:53] Art Bell:  
 For one of the most primal of all reasons, callers, survival.
