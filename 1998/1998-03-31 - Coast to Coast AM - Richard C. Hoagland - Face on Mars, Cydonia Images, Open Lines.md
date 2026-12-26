@@ -614,13 +614,13 @@ Okay.
 Now, if you were to photograph a mile of a city on Earth, a square mile, right? You would find stunning affirmation of artificiality. One of the things I was struck by a few years ago were the helicopter shots taken by the networks of the Homestead, Florida, after Hurricane Andrew had done its work. And although there was incredible amounts of debris and destruction and tragic scenes. What was stunning in the helicopter shots? And in fact, I used this on Good Morning America when I was interviewed. I actually had them going get the tape and run roll tape. You could see the square foundations of all the houses, the tract homes that had been literally blown away.
 
 [01:11:35] Art Bell:  
-All right, give us a little perspective. The original pictures, the ones that we are working with now, that are so old-what, thirty years old?
+All right, give us a little perspective. The original pictures, the ones that we are working with now, that are so old-what, 30 years old?
 
 [01:11:41] Richard C. Hoagland:  
 No, they're 22 years old.
 
 [01:11:42] Art Bell:  
-Twenty-two years old. Thank you. All right,
+22 years old. Thank you. All right,
 
 [01:11:43] Richard C. Hoagland:  
 '76.
@@ -1811,7 +1811,7 @@ So there are some serious people who are looking into this as statistically aber
 All right. Well, we'll leave it there. One more, and then we'll go back to the phones. Art. Is there any scenario that Richard could give in less than an hour where he would admit that he was simply wrong about the face on Mars? It seems Richard is attempting to set up a win win pictures and his good motive. Richard's entire career may be before him this week. I hope he's right. However, I believe people are just not going to buy into a conspiracy theory if the pictures prove him wrong.
 
 [02:52:48] Richard C. Hoagland:  
-Well, let me ask this factual question: If everything is so cut and dried, if there are no conspiracies, why did William Jefferson Clinton, as almost his first act when he gained office, ask his best friends to find out what happened to JFK? We have the Warren Commission. We have twenty-three volumes.
+Well, let me ask this factual question: If everything is so cut and dried, if there are no conspiracies, why did William Jefferson Clinton, as almost his first act when he gained office, ask his best friends to find out what happened to JFK? We have the Warren Commission. We have 23 volumes.
 
 [02:53:06] Art Bell:  
 That really is a good point.

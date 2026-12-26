@@ -1187,7 +1187,7 @@ I read then that he was put in solitary confinement for eight years, is what his
 Right.
 
 [01:31:57] Kent Walker:  
-So I think she's the oldest person in New York history to carry a shank. It's sixty-five years old.
+So I think she's the oldest person in New York history to carry a shank. It's 65 years old.
 
 [01:32:02] Art Bell:  
 Sixty-five.
@@ -1628,7 +1628,7 @@ How long have you been married?
 Been married for 17 years.
 
 [01:59:28] Art Bell:  
-Seventeen years. So your wife knew, probably always knew this moment could come.
+17 years. So your wife knew, probably always knew this moment could come.
 
 [01:59:35] Kent Walker:  
 Well, I learned at a young age to hide things, to keep it inside. You know, when I was younger, when I told people things that was going on, they thought I was a troubled young man.

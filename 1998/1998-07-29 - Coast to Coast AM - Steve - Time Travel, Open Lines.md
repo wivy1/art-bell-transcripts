@@ -3491,7 +3491,7 @@ Yeah, it was just the searchlights. However, I had a friend who worked at the lo
 Sure.
 
 [03:14:42] Caller 36 (Michael):  
-Well, they're in charge of answering the phones, and they took about twenty phone calls that night from people who were panicking. You know, like Orson Welles doing
+Well, they're in charge of answering the phones, and they took about 20 phone calls that night from people who were panicking. You know, like Orson Welles doing
 
 [03:14:52] Art Bell:  
 Sure

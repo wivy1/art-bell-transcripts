@@ -1268,7 +1268,7 @@ All you do is, in fact, what I did so that America would understand it in *Tea w
 Sure. And
 
 [02:02:03] Craig Winn:  
-You were to throw it up in the air on the Hudson River in a coffee can-sized container, New York would be uninhabitable for a century. A million people would die.
+You were to throw it up in the air on the Hudson River in a coffee can-sized container, New York would be uninhabitable for a century. 1 million people would die.
 
 [02:02:13] Art Bell:  
 That's a dirty bomb. a dirty bomb,

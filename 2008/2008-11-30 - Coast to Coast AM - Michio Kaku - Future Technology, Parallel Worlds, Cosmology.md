@@ -206,7 +206,7 @@ Yeah,
 A very interesting fast blast that just came in from Vicky in Muncie, Indiana. She says your discussion of the potential of the dreadful attacks on India ending in a possible nuclear exchange could come true. The surviving gunman, they have this one gunman, admits he is a member of the Wahhabist group linked to Pakistani intelligence, frightening and dangerous. Now, I don't have confirmation of what Vicky is telling me here, but I suspect she's telling me the real thing. And I'm curious, Professor. I know that you had an option to go work on nuclear weapons early in your career and didn't right. But suppose that what do you know about the nuclear capability of India and Pakistan? What if they did begin trading nuclear weapons?
 
 [00:43:45] Michio Kaku:  
-Well, I think it would be horrible for several reasons. India has perhaps on the order of maybe eighty atomic bombs, and Pakistan has perhaps on the order maybe about forty atomic bombs.
+Well, I think it would be horrible for several reasons. India has perhaps on the order of maybe 80 atomic bombs, and Pakistan has perhaps on the order maybe about 40 atomic bombs.
 
 [00:43:57] Art Bell:  
 Wow!
@@ -662,7 +662,7 @@ And it's like winding the clock's mainspring. If you wind the mainspring of a cl
 That's right. Yes.
 
 [01:41:19] Michio Kaku:  
-Well, the mainspring are like the magnetic field lines of the sun, which are being wound up as the sun rotates. So the field lines themselves are pretty static, but the sun itself rotates beneath them, and it's like winding up the mainspring of a clock. However, after eleven years, it's wound up so much it goes boing and then the north pole and the south pole flip, releasing a shock wave which hits the Earth every 11 years, and one day it's going to wipe out many of our satellites. We are still very early in the space age. So far, we've not had to bite the bullet, but it is dangerous for our astronauts who are in space during the 11-year cycle, and one of our astronauts in the space station had to go into a hardened area of the space station during one of these cycles because of the radiation.
+Well, the mainspring are like the magnetic field lines of the sun, which are being wound up as the sun rotates. So the field lines themselves are pretty static, but the sun itself rotates beneath them, and it's like winding up the mainspring of a clock. However, after 11 years, it's wound up so much it goes boing and then the north pole and the south pole flip, releasing a shock wave which hits the Earth every 11 years, and one day it's going to wipe out many of our satellites. We are still very early in the space age. So far, we've not had to bite the bullet, but it is dangerous for our astronauts who are in space during the 11-year cycle, and one of our astronauts in the space station had to go into a hardened area of the space station during one of these cycles because of the radiation.
 
 [01:42:13] Art Bell:  
 Right.

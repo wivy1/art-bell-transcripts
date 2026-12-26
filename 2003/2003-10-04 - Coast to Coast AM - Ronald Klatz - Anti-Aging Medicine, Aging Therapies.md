@@ -704,7 +704,7 @@ And just palliative care, gerontologists, at least old line, old school gerontol
 And you're also telling me, Doctor, aren't you, that there's a chance, or even today, we have the technology available to not just perhaps arrest the process or slow it down, but to actually reverse to
 
 [01:14:17] Ronald Klatz:  
-Reverse certain forms of it today, but in the future, I believe we're going to be able to reverse perhaps the whole thing, or at least put it on hold. My view of anti-aging will be that within the next thirty years or so, we'll have the technology to stop aging at about age fifty-five or sixty, and you'll be able to go on like that, so that you won't be able to really tell much difference between a healthy and athletic hundred and five-year-old versus a you know couch potato 55-year-old.
+Reverse certain forms of it today, but in the future, I believe we're going to be able to reverse perhaps the whole thing, or at least put it on hold. My view of anti-aging will be that within the next 30 years or so, we'll have the technology to stop aging at about age fifty-five or sixty, and you'll be able to go on like that, so that you won't be able to really tell much difference between a healthy and athletic hundred and five-year-old versus a you know couch potato 55-year-old.
 
 [01:14:51] Art Bell:  
 You know, this is probably a stupid question, but there have been stories and fiction throughout you know all of mankind's ability to write about such things of magic elixirs of things that people may have once discovered of people who may have lived much longer than they let on that sort of thing that there might be a secret thing that people in Hollywood who can afford it consume I don't know you know a million rumors out there
@@ -1237,7 +1237,7 @@ Okay. All right. That's a tough one.
 Oh yeah, it is. And and it's an interesting one to ask somebody like yourself.
 
 [01:50:14] Ronald Klatz:  
-Well, let me tell you what I really do believe in. I believe in a personal relationship with God, and I like to think that I'm helping to discover God's creation and helping to bring that into reality. And I believe that God wants us to live a long and healthy life as long as we have to to accomplish what we have to here on the earth. And for some people, maybe that's you know seventy years, and for other people, maybe it's 140 years. Now, with regard to the soul, I'm I suppose if I had absolute complete a belief that there was a soul and that there was a hereafter and another life that I was going to,
+Well, let me tell you what I really do believe in. I believe in a personal relationship with God, and I like to think that I'm helping to discover God's creation and helping to bring that into reality. And I believe that God wants us to live a long and healthy life as long as we have to to accomplish what we have to here on the earth. And for some people, maybe that's you know 70 years, and for other people, maybe it's 140 years. Now, with regard to the soul, I'm I suppose if I had absolute complete a belief that there was a soul and that there was a hereafter and another life that I was going to,
 
 [01:50:51] Art Bell:  
 Yes,
@@ -1702,7 +1702,7 @@ We need to do a radio telethon to raise the money to create a hospital based or 
 Well, I don't know. What do you say to ten to fifteen years. You clip that off, we'll talk.
 
 [02:18:03] Ronald Klatz:  
-We could clip off ten years right now.
+We could clip off 10 years right now.
 
 [02:18:07] Art Bell:  
 Can you really?
@@ -1714,7 +1714,7 @@ Yes, we. Maybe I don't know what kind of shape you're in, Art, because we never 
 Yes, I'd be in that category.
 
 [02:18:29] Ronald Klatz:  
-In the space of six months, it is quite common to see age regression on a laboratory basis, not just looking at them, but measure measurable on laboratory parameters by ten years.
+In the space of six months, it is quite common to see age regression on a laboratory basis, not just looking at them, but measure measurable on laboratory parameters by 10 years.
 
 [02:18:41] Art Bell:  
 But Doctor, I'm going to ask you the magic question: Do I have to give up all my fun?
@@ -1750,7 +1750,7 @@ It taken about thirty?
 What? And what has it done for you so far?
 
 [02:19:19] Ronald Klatz:  
-Well, biologically, people usually tell me I look about ten years younger than I am chronologically, and on laboratory analysis, my blood parameters are better than they were when I was in my late twenties, early thirties, and I'm in my late forties right now.
+Well, biologically, people usually tell me I look about 10 years younger than I am chronologically, and on laboratory analysis, my blood parameters are better than they were when I was in my late twenties, early thirties, and I'm in my late forties right now.
 
 [02:19:35] Art Bell:  
 You are,

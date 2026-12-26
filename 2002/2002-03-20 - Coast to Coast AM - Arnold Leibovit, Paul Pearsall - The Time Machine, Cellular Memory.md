@@ -674,7 +674,7 @@ Yeah, and I ran in, and he said, "I just got to tell you, I just finished your b
 Really?
 
 [00:52:21] Paul Pearsall:  
-About ten years ago, there was a doctor I don't remember his name who interviewed several several heart transplant surgeons. The only one who remained skeptical, even very negatively, so was Dr. DeBakey, who said, "It’s simply a pump." But you know what surprises me about that, Art?
+About 10 years ago, there was a doctor I don't remember his name who interviewed several several heart transplant surgeons. The only one who remained skeptical, even very negatively, so was Dr. DeBakey, who said, "It’s simply a pump." But you know what surprises me about that, Art?
 
 [00:52:38] Art Bell:  
 What?
@@ -1961,7 +1961,7 @@ Yeah, well, I'm in Ohio right now. I've worked in operating rooms for about eigh
 Right.
 
 [02:31:20] Caller 1:  
-You know they shut the machine down, we leave, and then they get the liver and the kidneys and all that. Well, we were done about 2, 3 in the morning, shut the room down and shut the OR down, locked it up, and we go into the lounge and we're eating our lunch. Well, about fifteen minutes later, this is a donor story. It's a little different than what you've been talking about tonight.
+You know they shut the machine down, we leave, and then they get the liver and the kidneys and all that. Well, we were done about 2, 3 in the morning, shut the room down and shut the OR down, locked it up, and we go into the lounge and we're eating our lunch. Well, about 15 minutes later, this is a donor story. It's a little different than what you've been talking about tonight.
 
 [02:31:45] Art Bell:  
 That's right.

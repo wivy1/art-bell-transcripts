@@ -1157,7 +1157,7 @@ Where one general is talking to another general about the biggest problem in the
 Oh,
 
 [01:19:02] Robert O. Dean:  
-I could show you letters typed on Air Force stationery that go back at least thirty years, where the Air Force itself, thirty forty years ago, made the determination that these objects were extraterrestrial spacecraft.
+I could show you letters typed on Air Force stationery that go back at least 30 years, where the Air Force itself, thirty forty years ago, made the determination that these objects were extraterrestrial spacecraft.
 
 [01:19:14] Art Bell:  
 Oh, you have that on Air Force stationery? Are you sure of the origin of the articles? In other words, the credibility of them?
@@ -1235,7 +1235,7 @@ And this crash, this craft went in early '64.
 Into the ocean?
 
 [01:21:40] Robert O. Dean:  
-No, it landed on land. Okay. But it didn't destruct. And the British engineer battalion was able to get on the scene and were able to take this thing apart and get inside. And when they got inside, they found twelve small bodies. And the photographs of the autopsies were pretty shaking, pretty earth shaking to me.
+No, it landed on land. Okay. But it didn't destruct. And the British engineer battalion was able to get on the scene and were able to take this thing apart and get inside. And when they got inside, they found 12 small bodies. And the photographs of the autopsies were pretty shaking, pretty earth shaking to me.
 
 [01:22:00] Art Bell:  
 How is it that you came to be able to see them?
@@ -1295,7 +1295,7 @@ When I left SHAPE? Oh, I signed an oath binding me for life, never to divulge an
 Under penalty of
 
 [01:24:40] Robert O. Dean:  
-Under penalty of $10,000 fine, 10 years in prison, and forfeiture of all pay and allowances. Now it depends on the degree of clearance as to how long they hold you to that. If you have only a secret, they'll only hold you for something like five years. If you have a top secret, then you're subject within ten years. But if you have cosmic, as we did over there at SHAPE, that was for life. And I signed it and I intended to follow it, Art. But after this mess with the sheriff's department, I said, "Screw this! I'm going to come out and talk about what I've seen, about what I know, and what I believe the American people have a right to have access to."
+Under penalty of $10,000 fine, 10 years in prison, and forfeiture of all pay and allowances. Now it depends on the degree of clearance as to how long they hold you to that. If you have only a secret, they'll only hold you for something like five years. If you have a top secret, then you're subject within 10 years. But if you have cosmic, as we did over there at SHAPE, that was for life. And I signed it and I intended to follow it, Art. But after this mess with the sheriff's department, I said, "Screw this! I'm going to come out and talk about what I've seen, about what I know, and what I believe the American people have a right to have access to."
 
 [01:25:22] Art Bell:  
 All right. You obviously are not the only one who was able to see this information. There are others.

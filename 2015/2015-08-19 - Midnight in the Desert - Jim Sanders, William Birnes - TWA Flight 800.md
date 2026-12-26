@@ -1355,7 +1355,7 @@ Sorry about that. Some technical gremlin. Sorry again this time. Pleasure to spe
 Oh, it's a really, really, really good question. In other words, do you fear for your lives, gentlemen?
 
 [02:12:40] Jim Sanders:  
-I don't think so. No. Seventy. I'm seventy years old. You're seventy years old. Bill's seventy-two or three years old. We've been through this, and Bill got run over too. He just didn't get indicted.
+I don't think so. No. Seventy. I'm 70 years old. You're 70 years old. Bill's seventy-two or three years old. We've been through this, and Bill got run over too. He just didn't get indicted.
 
 [02:12:55] William Birnes:  
 No, no, no. The FBI subpoenaed me, but look. After I have to tell you, after what I went through on UFO hunters with guys following us around and threats, and what happened in Europe when we were filming the Nazi UFO episode. After that, I'm really not afraid anymore.

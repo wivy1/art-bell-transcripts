@@ -7,7 +7,7 @@
 [00:00:00] Art Bell:  
 If you're in the Western time zone or further west in Hawaii, you have yet to know. But there was a show tonight, apparently on Nightline, that dealt with the new Europa information.
 
-And Ted Koppel did a committed a good act. Ted Koppel committed an honest act, and he gave Richard C. Hoagland credit for predicting that this is exactly what they would find on Europa seventeen years ago. Every now and then, Richard, they do something right.
+And Ted Koppel did a committed a good act. Ted Koppel committed an honest act, and he gave Richard C. Hoagland credit for predicting that this is exactly what they would find on Europa 17 years ago. Every now and then, Richard, they do something right.
 
 [00:00:34] Richard C. Hoagland:  
 Well, yesterday time and today Nightline, yes.

@@ -359,7 +359,7 @@ That your daughter had?
 Yeah, she's a ten-year-old. She showed it to me actually.
 
 [00:41:19] Art Bell:  
-She women. She's ten years old.
+She women. She's 10 years old.
 
 [00:41:21] Caller 8:  
 Yeah, it was about seven thirty in the evening, about two weeks ago, and it was a large rectangular object flying about jet altitude, maybe a little bit higher. And I was just wondering if maybe anyone else had ever had seen it. It was down in Tennessee.
@@ -656,7 +656,7 @@ Right, barely.
 So the computers would be absolutely, totally essential. And you say that you've got them pretty fortified against electromagnetic radiation and that sort of thing.
 
 [01:14:50] Paul Moller:  
-Right, because of course we have been flying for those who don't know the history of our company, we have been flying with computers in our aircraft for well over ten years now. Actually, it's about close to fifteen years now. Right, and we've never had a computer failure while we've been in the air. We've had, as I said, an odd engine failure, but and we've only at the beginning. Quite frankly, we only had one computer, so one failure was all we needed to be in trouble.
+Right, because of course we have been flying for those who don't know the history of our company, we have been flying with computers in our aircraft for well over 10 years now. Actually, it's about close to fifteen years now. Right, and we've never had a computer failure while we've been in the air. We've had, as I said, an odd engine failure, but and we've only at the beginning. Quite frankly, we only had one computer, so one failure was all we needed to be in trouble.
 
 [01:15:20] Art Bell:  
 What kind of fuel would this use?

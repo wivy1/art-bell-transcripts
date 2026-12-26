@@ -66,7 +66,7 @@ Well, why he showed up, I don't know.
 You know, I got that, but I mean, what the- How did he end up staying with you?
 
 [00:12:00] Caller 1 (Ronald):  
-I had Americana and Encyclopedia full set with all the yearbooks for ten years.
+I had Americana and Encyclopedia full set with all the yearbooks for 10 years.
 
 [00:12:06] Art Bell:  
 Yes,

@@ -1498,7 +1498,7 @@ That's right. Yes.
 Or fifteen hundred out of Minneapolis-Saint Paul.
 
 [01:18:11] Art Bell:  
-I believe we'll still be on the air in Kansas City for about another thirteen minutes.
+I believe we'll still be on the air in Kansas City for about another 13 minutes.
 
 [01:18:15] Caller 19 (Wendy):  
 Yes, yes, and I'm so glad I got to hear you. I mean, because I'm driving home from work, and I said, oh, I get to listen to this all the way. I mean, when I get home.

@@ -20,7 +20,7 @@ Relax. Don't listen to that. Don't call yet. We will get to a portion of the pro
 It's been a long time, Art.
 
 [00:10:31] Art Bell:  
-Been a long time, eighteen, twenty years ago, right? The first interview, and then eighteen years ago.
+Been a long time, eighteen, twenty years ago, right? The first interview, and then 18 years ago.
 
 [00:10:37] Michael Marcum:  
 Yep, something like that.
@@ -218,7 +218,7 @@ Okay, well obviously you needed more oomph. You needed more power, and I guess t
 Twenty one.
 
 [00:19:37] Art Bell:  
-Twenty one. Twenty one years old. And I think were you working then? I don't think you were.
+Twenty one. 21 years old. And I think were you working then? I don't think you were.
 
 [00:19:43] Michael Marcum:  
 Yeah. Actually, I was living. I was working at the local. I don't even remember the name of the industrial lumber sales. I think was the name of the place.
@@ -335,7 +335,7 @@ Yeah, well, that's why. Yeah, I mean, that's the reason I couldn't use one of th
 Yeah.
 
 [00:24:32] Michael Marcum:  
-Like fifty years, so.
+Like 50 years, so.
 
 [00:24:34] Art Bell:  
 So, so the one that you actually used was what?
@@ -605,7 +605,7 @@ So. Okay. Well, so he's part of the legend now.
 Yeah, and I didn't. Yeah, it's like I didn't make a basically a resist arrest, and basically we didn't hold, we don't hold. He was just doing his job, so I don't hold a grudge against him. So
 
 [00:42:08] Art Bell:  
-Yeah, so so the power company gets their transformers back. You go away for sixty days. That must have screwed up your life, but good, because by then I don't know you probably don't have a job anymore.
+Yeah, so so the power company gets their transformers back. You go away for 60 days. That must have screwed up your life, but good, because by then I don't know you probably don't have a job anymore.
 
 [00:42:21] Michael Marcum:  
 Yeah, my former employer thought I contaminated his plant with PCBs, so that's I don't think he wanted me to come back after that. So...
@@ -695,7 +695,7 @@ So.
 Okay. All right, so you we're now at a new location, and now you've got a warehouse, and you've got enough money to be dangerous. So you, at this point, start building what?
 
 [00:45:30] Michael Marcum:  
-Well, long story short, I realized that actually I did a lot of thinking in jail when I was in jail. What could have caused this? I mean, sixty days in jail that gives me a lot of time to think.
+Well, long story short, I realized that actually I did a lot of thinking in jail when I was in jail. What could have caused this? I mean, 60 days in jail that gives me a lot of time to think.
 
 [00:45:42] Art Bell:  
 It does.
@@ -893,10 +893,10 @@ Yeah,
 This is three million volts at an amp. Oh god. All right, so it took you how long to build this thing to the point where you're ready to test.
 
 [00:51:47] Michael Marcum:  
-Oh, geez, I would say probably eighteen months, I guess.
+Oh, geez, I would say probably 18 months, I guess.
 
 [00:51:51] Art Bell:  
-Eighteen months.
+18 months.
 
 [00:51:53] Michael Marcum:  
 Yeah. Well, yeah, but basically the guy that owned the warehouse, he originally he, well, the deal was like maybe three months or so, and it ended up he kept it like, well, this is pretty cool. Okay, I'll go ahead and let you stay a little longer. Go ahead and stay a little longer.
@@ -2658,7 +2658,7 @@ It's the. `InfoBarrel.com`.
 I bet there's a million rumors about what happened.
 
 [02:50:41] Michael Marcum:  
-Yeah. There's about half most of those stories don't take it word for word. Basically, what they're doing since I was more or less kept to myself for the past 15 years, so more or less people guessing what happened. And well, you know, you tell a story and you pass it to the next guy, and it changes a little bit. Well, fifteen years for that, it's going to be something totally different. Like I don't know where that cat came from. That cat story came from, but it didn't come from me. So
+Yeah. There's about half most of those stories don't take it word for word. Basically, what they're doing since I was more or less kept to myself for the past 15 years, so more or less people guessing what happened. And well, you know, you tell a story and you pass it to the next guy, and it changes a little bit. Well, 15 years for that, it's going to be something totally different. Like I don't know where that cat came from. That cat story came from, but it didn't come from me. So
 
 [02:51:09] Caller 19:  
 Anyhow, anyhow, I know we don't have a lot of time, so I'm just gonna. I just got a quick question for you here. Okay, now now you talk about about body mass, right? And maybe maybe you got projected two years into the future because your body mass is larger than like let's say a smaller animal, if you get what I'm saying. Like if you send something through, it appears a minute later. Yeah. If you're larger, you're going to get projected further.

@@ -797,7 +797,7 @@ The point is, are they know how to use these items to manufacture them in let's 
 Even a home? I know that you don't have a crystal ball. Certainly, there are many people saying that if we respond, which we will do shortly, one way or the other, there will be an attack after our response. Do you imagine there might be one even before that. In other words, are we just counting the hours to when there could be another one?
 
 [01:10:34] Craig O. Thompson:  
-Well, if I had that kind of crystal ball, we would have probably avoided what we had on September 11th. There is absolutely no way for us, other than the use through the use of absolutely good intelligence. In other words, espionage, which we have not been doing very well over the last ten years or so, at the expense of good get down in the trenches, get your fingernails dirty espionage. We've been really spending all of our money on high tech stuff in the sky and on the ground, which is useful at times, but certainly I think we grew a little too much in love with that stuff after the Gulf War.
+Well, if I had that kind of crystal ball, we would have probably avoided what we had on September 11th. There is absolutely no way for us, other than the use through the use of absolutely good intelligence. In other words, espionage, which we have not been doing very well over the last 10 years or so, at the expense of good get down in the trenches, get your fingernails dirty espionage. We've been really spending all of our money on high tech stuff in the sky and on the ground, which is useful at times, but certainly I think we grew a little too much in love with that stuff after the Gulf War.
 
 [01:11:12] Art Bell:  
 All right. Well, I you might want to take me where you want to go. In other words, I've got a million questions, but there's obviously a lot of questions that I haven't thought of, and things. For example, now here I am stuck. For example, the this Al Qaeda network. How much do we know about the Al Qaeda network?
@@ -1664,7 +1664,7 @@ All right. Well, we covered that earlier, but let's go ahead and answer it again
 Well, real quickly, about every six months, you know. But you should be using your stock regularly, particularly if it's not canned. Certainly, the water should be changed even more often.
 
 [02:40:05] Art Bell:  
-Now, you can buy a long term emergency products. You can buy products that have a shelf life of fifteen years.
+Now, you can buy a long term emergency products. You can buy products that have a shelf life of 15 years.
 
 [02:40:11] Craig O. Thompson:  
 Actually, you're absolutely right. They're out there. I do not get into commercially endorsing any of those. There's some wonderful products, and certainly they're available on the internet as well as through other suppliers. The Mormons are very very good, obviously, at doing this. Is and in fact, one of the wonderful things, and I'm not Mormon, but I can tell you that when there is a disaster, their supplies go out the door to help anybody they can.

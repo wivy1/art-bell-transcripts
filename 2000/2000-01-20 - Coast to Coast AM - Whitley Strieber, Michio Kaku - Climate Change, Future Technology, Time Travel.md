@@ -1177,7 +1177,7 @@ That's why we call it the first time caller.
 Well, the question I have is, Dr. Kaku was talking about computers becoming more advanced, and I'm an internet programmer myself. And people have always made the comment that as computers get more complex, the need for programmers are going to diminish. And I've always maintained the opposite that as computers get more complex, you're going to need programmers to deal with those complex systems. Say in 20 years, how does Dr. Kaku feel the role of programmers will fit into the scheme of things regarding computer advancements and development?
 
 [01:29:58] Michio Kaku:  
-Right, you're absolutely right. You know we can mass produce hardware. In fact, we'll be buying chips like we buy pork bellies. We'll be buying it by the ton. Chips will be as cheap as bubble gum wrappers and as ubiquitous as paper. However, you cannot mass produce the human brain. In order to create a software programmer, you have to give birth to one the old-fashioned way. Then have to change his diapers and send it to college. It takes twenty-five years to grow a software programmer.
+Right, you're absolutely right. You know we can mass produce hardware. In fact, we'll be buying chips like we buy pork bellies. We'll be buying it by the ton. Chips will be as cheap as bubble gum wrappers and as ubiquitous as paper. However, you cannot mass produce the human brain. In order to create a software programmer, you have to give birth to one the old-fashioned way. Then have to change his diapers and send it to college. It takes 25 years to grow a software programmer.
 
 [01:30:25] Caller 1 (Clay):  
 Oh yeah,

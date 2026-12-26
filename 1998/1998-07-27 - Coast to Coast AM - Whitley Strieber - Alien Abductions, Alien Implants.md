@@ -140,7 +140,7 @@ Well, we'll see. We find out soon.
 Yeah, we will. Thank you.
 
 [00:17:02] Caller 2 (Fritz):  
-Billy Meier brought it up very big time in twenty years ago, and everybody's spinning a story. So let's pay attention what Billy Meier had to say back 20 years ago.
+Billy Meier brought it up very big time in 20 years ago, and everybody's spinning a story. So let's pay attention what Billy Meier had to say back 20 years ago.
 
 [00:17:09] Art Bell:  
 All right, Fritz, as you well know, there are those who would be as adamantly objecting to any mention of Billy Meier and what Billy Meier had to say as you objected to what Bruce Goldberg had to say. East of the Rockies, you're on the air. Good morning. Where are you, please?
@@ -2105,7 +2105,7 @@ Yes.
 I wanted to ask Whitley. I think he just answered my question. The correlation between this and the contacts that he's had, and how long did he get to talk to gentleman? And I'll listen off the air for my answer.
 
 [02:15:21] Whitley Strieber:  
-All right. I talked to him. I think it was. It may have been as much as half an hour, but it was certainly no less than fifteen minutes. I wasn't keeping track of time.
+All right. I talked to him. I think it was. It may have been as much as half an hour, but it was certainly no less than 15 minutes. I wasn't keeping track of time.
 
 [02:15:32] Art Bell:  
 Could it have been a lot longer? Did you have any reference at all for time?
@@ -3174,4 +3174,4 @@ They were nice. Whitley, you take care.
 You too.
 
 [03:32:15] Art Bell:  
-Good night. That's it, folks. We are out of time. And listen, in the last fifteen minutes or so, my studio cam has pretty well been covered by clouds. Clouds moved over, so I'm going to try and pick another spot in the sky and take a final shot. Boy, has this been fun or what? You can actually see the clouds moving over. That's it from the High Desert tonight. Good night, all.
+Good night. That's it, folks. We are out of time. And listen, in the last 15 minutes or so, my studio cam has pretty well been covered by clouds. Clouds moved over, so I'm going to try and pick another spot in the sky and take a final shot. Boy, has this been fun or what? You can actually see the clouds moving over. That's it from the High Desert tonight. Good night, all.

@@ -1831,7 +1831,7 @@ Well, you know, I get the whole spectrum. There are a lot of I think that really
 So you do get some are receptive to what you're saying.
 
 [02:27:50] Peter Novak:  
-Yes, some are receptive, and some definitely are not. Some are very dyed in the wool. They have been taught what to believe, and I don't think they've ever actually considered things for themselves. They simply accepted what it is that they were taught by from generations past, and they've not tried to adapt that to any new information, any new data, such as we've seen in the last fifty years or so.
+Yes, some are receptive, and some definitely are not. Some are very dyed in the wool. They have been taught what to believe, and I don't think they've ever actually considered things for themselves. They simply accepted what it is that they were taught by from generations past, and they've not tried to adapt that to any new information, any new data, such as we've seen in the last 50 years or so.
 
 [02:28:22] Art Bell:  
 All right, Peter, what does the binary soul, the whole thing about the two, the division of the soul doctrine, tell us about American politics?

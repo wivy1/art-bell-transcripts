@@ -1781,13 +1781,13 @@ Oh dear, I got to go modernize.
 I thought you said you had a computer, right?
 
 [02:52:01] Stanton Friedman:  
-Oh, I do have a computer, and I do get lots of email every day. But I stay off the net. I get so disgusted, frankly. A couple years back, I used Deja News, Deja View, whatever it is. Right. News. Somebody had told me a friend had told me. Oh, I ran you through that, and there were over a hundred hits on you. Oh, that's interesting. You know, for the interest groups.
+Oh, I do have a computer, and I do get lots of email every day. But I stay off the net. I get so disgusted, frankly. A couple years back, I used Deja News, Deja View, whatever it is. Right. News. Somebody had told me a friend had told me. Oh, I ran you through that, and there were over 100 hits on you. Oh, that's interesting. You know, for the interest groups.
 
 [02:52:22] Art Bell:  
 Sure.
 
 [02:52:22] Stanton Friedman:  
-So I there were a hundred hits, and I downloaded the first ten. And I got so mad because it was so full of baloney. I was going to respond to each and every one of these idiots, and then I decided, what a wasted time it would be. You know, if they were interested in the facts, they wouldn't have put out the garbage in the first place. I want to change the world, not one at a time. You know, do it wholesale. Go on the Art Bell show. So, partly because of that, and partly because it's been one heck of a busy time. The news group stuff that I do see. There's so much junk out there.
+So I there were 100 hits, and I downloaded the first ten. And I got so mad because it was so full of baloney. I was going to respond to each and every one of these idiots, and then I decided, what a wasted time it would be. You know, if they were interested in the facts, they wouldn't have put out the garbage in the first place. I want to change the world, not one at a time. You know, do it wholesale. Go on the Art Bell show. So, partly because of that, and partly because it's been one heck of a busy time. The news group stuff that I do see. There's so much junk out there.
 
 [02:52:56] Art Bell:  
 I know.
@@ -2060,7 +2060,7 @@ Okay, they'll get a five page single space review of Case Closed. You know, The 
 Sure.
 
 [03:14:24] Stanton Friedman:  
-And the other one is a two pager, both sides of a sheet, which lists about twenty-five different items. A lot of my papers, the smaller papers, things like flying saucers and physics, or that's 20 pages, or the Zeta Reticuli incident, the star map work that tells us where some aliens originate, or my four scientific papers, which includes science fiction, science, and UFOs, and a scientific approach to UFO behavior, and Roswell revisited, and update on the Roswell story, the majestic twelve and the debunkers, a lot of other miscellaneous papers that you won't find anyplace else.
+And the other one is a two pager, both sides of a sheet, which lists about 25 different items. A lot of my papers, the smaller papers, things like flying saucers and physics, or that's 20 pages, or the Zeta Reticuli incident, the star map work that tells us where some aliens originate, or my four scientific papers, which includes science fiction, science, and UFOs, and a scientific approach to UFO behavior, and Roswell revisited, and update on the Roswell story, the majestic twelve and the debunkers, a lot of other miscellaneous papers that you won't find anyplace else.
 
 [03:15:07] Art Bell:  
 Boy, that's a lot of stuff.
@@ -2201,7 +2201,7 @@ Okay, now I have no familiarity or love or hate for Bob Lazar, but in some of th
 Oh yeah. Okay, not a lot of time, sir.
 
 [03:26:31] Caller 28:  
-I was contacted and proselytized. Whatever. Went to work as an insider. Ten years later, I went back to try to find some information because I had never received a W-2 or anything else as far as wages paid. Nobody that I contacted in any government agency had ever heard of me. Nobody had ever heard of the people that I was contacting.
+I was contacted and proselytized. Whatever. Went to work as an insider. 10 years later, I went back to try to find some information because I had never received a W-2 or anything else as far as wages paid. Nobody that I contacted in any government agency had ever heard of me. Nobody had ever heard of the people that I was contacting.
 
 [03:27:10] Stanton Friedman:  
 Don't misunderstand me about Bob Lazar. I am certainly in full agreement that the government won't tell you about classified work that people have done while working for the government. That isn't my problem with Bob. The problem is his claim for educational credentials at MIT and Caltech when instead he was going to Pierce Junior College. They ain't the same thing.

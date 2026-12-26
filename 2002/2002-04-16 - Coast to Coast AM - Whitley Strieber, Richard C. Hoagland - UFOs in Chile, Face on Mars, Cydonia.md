@@ -1628,7 +1628,7 @@ But you only need this, Art, if you're thinking men and women going with a big e
 So that would suggest to you that NASA is moving back toward a manned.
 
 [01:48:50] Richard C. Hoagland:  
-There was a nuclear propulsion program, as I said on an earlier show in NASA forty years ago, and it actually produced some very interesting technology. And they used to demonstrate it, test it, not far from where you live at a place called Jackass Flats, the Nevada test site out there a few miles from you.
+There was a nuclear propulsion program, as I said on an earlier show in NASA 40 years ago, and it actually produced some very interesting technology. And they used to demonstrate it, test it, not far from where you live at a place called Jackass Flats, the Nevada test site out there a few miles from you.
 
 [01:49:08] Art Bell:  
 Yes,

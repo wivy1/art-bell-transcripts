@@ -41,7 +41,7 @@ Well, it is difficult to know something that has not happened yet.
 That's right.
 
 [00:04:26] John Hogue:  
-But what we could probably get a sense of is what directions we are going, that the directions that are being born in this present moment, and that I think is in my work of twenty years of scholarship and prophecy. I'd like to kind of get the focus back to the present. So much prophecy scholarship makes one obsess on the future rather than reflect on what we're doing in the present to make that future.
+But what we could probably get a sense of is what directions we are going, that the directions that are being born in this present moment, and that I think is in my work of 20 years of scholarship and prophecy. I'd like to kind of get the focus back to the present. So much prophecy scholarship makes one obsess on the future rather than reflect on what we're doing in the present to make that future.
 
 [00:04:55] Art Bell:  
 Yes.
@@ -341,7 +341,7 @@ Yes, actually, that's probably why that comes up in history books, because there
 Okay.
 
 [00:36:55] John Hogue:  
-To the claim. Of course, what most short histories will say of Nostradamus is that he also wrote this series of ten volumes of four-line poems called quatrains in a book called The Centuries, which was a history of the future till the end of time. And they will say many people have attributed different interpretations to The Centuries, the last four and a half centuries, to this obscure work.
+To the claim. Of course, what most short histories will say of Nostradamus is that he also wrote this series of 10 volumes of four-line poems called quatrains in a book called The Centuries, which was a history of the future till the end of time. And they will say many people have attributed different interpretations to The Centuries, the last four and a half centuries, to this obscure work.
 
 And of course, the- this is in the new book. I expand on just looking at interpreting the prophecies and take a step back. And actually, my study of Nostradamus is about- is a 15-year study in three steps. The first book that was in 1987, was beginning from the usual homily point of view of narrative. The second book, this one that's released now, is a little more critical and a little more stepping back from mere interpreting and saying, "Well, what really is this phenomenon called Nostradamus? How many people have triggered a controversy that remains quite hot four and a half centuries later?" As many greater men have come and gone, whose controversies have died.
 
@@ -1645,7 +1645,7 @@ A nine?
 In the next 10 years.
 
 [02:22:45] Art Bell:  
-Ten years.
+10 years.
 
 [02:22:46] John Hogue:  
 Yeah.

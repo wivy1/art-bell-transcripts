@@ -213,7 +213,7 @@ Okay.
 Because you know they're the test site type people, right? EG&G, and so they're very public on one side and very very dark on the other side.
 
 [00:31:28] Caller 4 (Jim):  
-Okay. Forty years ago, I had a friend stationed at Fort Lewis, not too far from Seattle. His father showed up unbeknownst to him, and he asked his father, he says, "What are you doing out here?" He says, "I'm headed for Hanford." He says, "What are you doing in Hanford?" He says, "None of your damn business." And he looked at him for a little bit and he said, "Let's just say it's an unconventional flight." And there's absolutely nothing over at Hanford-just mile after mile of desert.
+Okay. 40 years ago, I had a friend stationed at Fort Lewis, not too far from Seattle. His father showed up unbeknownst to him, and he asked his father, he says, "What are you doing out here?" He says, "I'm headed for Hanford." He says, "What are you doing in Hanford?" He says, "None of your damn business." And he looked at him for a little bit and he said, "Let's just say it's an unconventional flight." And there's absolutely nothing over at Hanford-just mile after mile of desert.
 
 [00:32:00] Art Bell:  
 Well, yeah,
@@ -963,7 +963,7 @@ Person's free will, you have to continue it.
 Yes, if you're forcing somebody, then you've got to reinforce it. How? How often? For example,
 
 [01:15:54] Evelyn Paglini:  
-It depends on the strength of the practitioner. If they're a practitioner that's got at least fifteen years under their belt, I would have to say it would last possibly years. If they are a person that's a neophyte, a chela, an initiate, six months.
+It depends on the strength of the practitioner. If they're a practitioner that's got at least 15 years under their belt, I would have to say it would last possibly years. If they are a person that's a neophyte, a chela, an initiate, six months.
 
 [01:16:11] Art Bell:  
 Is doing such a thing to a person for your own satisfaction? Whatever. Yeah,

@@ -356,7 +356,7 @@ Okay.
 Okay. In the Edgar Cayce readings, he actually says as much that the sunspots are aggravated by the quote turmoil and strifes that have been and that are the sin of man. He says this repeatedly through a certain reading. It's reading number 5757-1.
 
 [00:34:23] Art Bell:  
-Well, do you think the sunspot cycle of eleven years then is actually a cycle created by the actions of mankind?
+Well, do you think the sunspot cycle of 11 years then is actually a cycle created by the actions of mankind?
 
 [00:34:30] Caller 8:  
 Not necessarily. There may be a sunspot cycle, and sunspots themselves may get aggravated and exaggerated by sinful activity on Earth.

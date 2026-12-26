@@ -1832,7 +1832,7 @@ Well, these things. Now, I actually pulled up the article where I talk about a l
 Way to get those plugs in.
 
 [02:29:57] Michael Fumento:  
-But it does talk about, for example, talks about Project BioShield, which is supposed to get $6 billion in funding over the next ten years to deal specifically with these things. Now, in this article, I do, in fact, talk about these companies that are trying to develop, as I put it, a single weapon to kill every type of bacterium. One's called Ibis, and one's Isis. I think they're both out. Yeah, they're both out in California. Website. What they're dealing with is something that would be strictly within a single human's body, for better or worse. You know, you would have to administer it to that human. It's not going to go beyond that human, any more than say tetracycline or Cipro is going to go beyond the person to whom you administer it.
+But it does talk about, for example, talks about Project BioShield, which is supposed to get $6 billion in funding over the next 10 years to deal specifically with these things. Now, in this article, I do, in fact, talk about these companies that are trying to develop, as I put it, a single weapon to kill every type of bacterium. One's called Ibis, and one's Isis. I think they're both out. Yeah, they're both out in California. Website. What they're dealing with is something that would be strictly within a single human's body, for better or worse. You know, you would have to administer it to that human. It's not going to go beyond that human, any more than say tetracycline or Cipro is going to go beyond the person to whom you administer it.
 
 [02:30:43] Caller 11:  
 Well, Michael, if

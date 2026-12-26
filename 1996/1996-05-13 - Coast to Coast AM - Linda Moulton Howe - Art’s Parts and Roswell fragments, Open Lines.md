@@ -1738,7 +1738,7 @@ I want to... Yeah, it's a large,
 Hamfest, yes.
 
 [02:07:02] Caller 38 (Jose):  
-Large hamfest. It's like how many, like fifty thousand hams in one place at one time?
+Large hamfest. It's like how many, like 50,000 hams in one place at one time?
 
 [02:07:07] Art Bell:  
 Oh yeah, it's a mob.

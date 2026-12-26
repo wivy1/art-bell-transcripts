@@ -554,7 +554,7 @@ You're saying, in other words, she was spying.
 She was a spy.
 
 [00:35:09] Art Bell:  
-Ah, is this one of those things that will be locked in a vault like the Kennedy information, only to be dispensed to us after fifty years have gone by?
+Ah, is this one of those things that will be locked in a vault like the Kennedy information, only to be dispensed to us after 50 years have gone by?
 
 [00:35:18] Wayne Green:  
 Well, sixty have gone by, and they still haven't released it.
@@ -1393,7 +1393,7 @@ That's a pretty rough contest. Which way do you think it's going to go, Wayne?
 Well, one of the things that you've made as a given is that we're not going to have any advance in technology in amateur radio, and I don't accept that. I believe that as we develop our satellites, that we will have the instant communication anywhere with any amateur that you want and without interference.
 
 [01:29:16] Art Bell:  
-Fine, I'm going to take the other side, and I'm going to say when people like me die, I'm going to be soon fifty-two years old. I've been a ham all my life, and I love it with every part of my being, Wayne. But I think when people about my age and a little younger, die. That's about it for ham radio.
+Fine, I'm going to take the other side, and I'm going to say when people like me die, I'm going to be soon 52 years old. I've been a ham all my life, and I love it with every part of my being, Wayne. But I think when people about my age and a little younger, die. That's about it for ham radio.
 
 [01:29:34] Wayne Green:  
 Well, I think you're right. I have been pushing the ARRL for several, for quite a few years, to advertise and promote the hobby, and it is virtually unknown. I give talks to college students all the time. I've lectured at Yale and Boston University and Case Western and so forth. And whenever I do that, I ask how many of you people are familiar with amateur radio, and two or three hands will go up, and I'll say, "Well, it's something like CB, isn't it? Yeah, I've never heard of it."

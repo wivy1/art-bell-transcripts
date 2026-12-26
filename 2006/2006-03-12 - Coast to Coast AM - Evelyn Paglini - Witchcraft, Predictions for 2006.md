@@ -269,10 +269,10 @@ Oh please!
 Oh come on!
 
 [00:20:17] Art Bell:  
-Thirteen years. Legend crap has got to stop.
+13 years. Legend crap has got to stop.
 
 [00:20:20] Caller 5:  
-Thirteen years I've grown up with you. Thirteen years of listening to you and being fascinated by your side, fighting with you by your side, laughing with you by your side, crying with you by your side. Not at all. You've done it all.
+13 years I've grown up with you. 13 years of listening to you and being fascinated by your side, fighting with you by your side, laughing with you by your side, crying with you by your side. Not at all. You've done it all.
 
 [00:20:38] Art Bell:  
 Well, I don't know. You're just trying. This is just a call to make me feel old, isn't it?

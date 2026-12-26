@@ -60,7 +60,7 @@ Yes, that form of communication is called ELF, or E-L-F, extremely low frequency
 Sure.
 
 [00:10:11] Officer X:  
-And so this slows the transmission rate considerably as opposed to sending something in the clear. And the low frequency, you know, further limits the amount of signal that you can transfer. ELF essentially sends five-letter groups that are random. For instance, G might be a five-letter group. A group of five letters on ELF might take as long as ten minutes to receive.
+And so this slows the transmission rate considerably as opposed to sending something in the clear. And the low frequency, you know, further limits the amount of signal that you can transfer. ELF essentially sends five-letter groups that are random. For instance, G might be a five-letter group. A group of five letters on ELF might take as long as 10 minutes to receive.
 
 [00:10:40] Art Bell:  
 Wow.
@@ -261,7 +261,7 @@ Oh yes, exactly.
 Okay.
 
 [00:28:15] Officer X:  
-So now, again, to compound the situation and make it even more, you know, unusual, is that we had a navigation officer who was essentially a department head and two steps below the captain. There's the captain, the executive officer, and then there are department heads like the navigations officer, the weapons officer, the engineering officer. The navigation officer was an older gentleman who had been passed up for command. In other words, he was older than the captain, perhaps by ten years, and he had been passed up for promotion and passed up for command of his own submarine. And he was kind of bitter about that. And he was not what I would call a very good officer. And in fact, I did not have a lot of respect for him, even though he was my superior. And he became very frightened. He assumed the worst, and you have to realize the situation was a lot more heated than any of you are aware of. You know what you heard in the media about what was going on was probably a fraction of what was really was going on.
+So now, again, to compound the situation and make it even more, you know, unusual, is that we had a navigation officer who was essentially a department head and two steps below the captain. There's the captain, the executive officer, and then there are department heads like the navigations officer, the weapons officer, the engineering officer. The navigation officer was an older gentleman who had been passed up for command. In other words, he was older than the captain, perhaps by 10 years, and he had been passed up for promotion and passed up for command of his own submarine. And he was kind of bitter about that. And he was not what I would call a very good officer. And in fact, I did not have a lot of respect for him, even though he was my superior. And he became very frightened. He assumed the worst, and you have to realize the situation was a lot more heated than any of you are aware of. You know what you heard in the media about what was going on was probably a fraction of what was really was going on.
 
 [00:29:17] Art Bell:  
 Well, I didn't know the Russians were particularly exercised over Muammar Gaddafi or what was occurring in Libya. I remember the strike, and I remember there was a lot of tension. But I don't particularly remember a whole lot of Russian public statements about it at the time.

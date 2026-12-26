@@ -304,7 +304,7 @@ Let me tell you what Americans do care about, and I don't mean to demean your co
 Nuclear situation.
 
 [00:37:48] Art Bell:  
-You betcha, twenty thousand nuclear warheads in Russia. If it were not for those, Luba, I'm sorry, but I don't think many Americans would care what happens in Russia. But but they are there, and so we must care. The whole situation. The whole world must care.
+You betcha, 20,000 nuclear warheads in Russia. If it were not for those, Luba, I'm sorry, but I don't think many Americans would care what happens in Russia. But but they are there, and so we must care. The whole situation. The whole world must care.
 
 [00:38:06] Luba Brezhneva:  
 Oh sure, the whole world absolutely. You know, Russia received more than twenty billions of dollars from America only for dismantling of nuclear weapons.
@@ -847,7 +847,7 @@ Yes.
 Okay.
 
 [01:13:00] Luba Brezhneva:  
-Yeah, I understand what you mean. That I don't see that it will possible that the monarchy will be back, because it seems to me that it's so far from Russia and you know more than about eighty years, and it seems to me that it's too late to restore the monarchy. Probably, if Russia will be completely in despair, will try different ways, and finally, will understand that it's only one way. Probably, they will be back, but I don't see any way. No, I'm not sure.
+Yeah, I understand what you mean. That I don't see that it will possible that the monarchy will be back, because it seems to me that it's so far from Russia and you know more than about 80 years, and it seems to me that it's too late to restore the monarchy. Probably, if Russia will be completely in despair, will try different ways, and finally, will understand that it's only one way. Probably, they will be back, but I don't see any way. No, I'm not sure.
 
 [01:13:37] Art Bell:  
 All right, east of the Rockies, you're on the air with Luba Brezhnev. Where are you calling from, please?

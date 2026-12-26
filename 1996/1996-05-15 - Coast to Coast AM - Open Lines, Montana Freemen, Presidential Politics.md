@@ -2245,7 +2245,7 @@ Ah, no.
 No.
 
 [02:16:13] Caller 37 (Carolyn):  
-Fifty years old.
+50 years old.
 
 [02:16:14] Art Bell:  
 Well, so what? Life isn't over at fifty. You can still. I'm sure you could still attract a monster.
@@ -2299,7 +2299,7 @@ A couple of things. We have an establishment here. It's in the northwest part of
 Yeah.
 
 [02:18:42] Caller 37 (Carolyn):  
-And here of late, in the last maybe ten years or so, it's been real closed up, barbed wire all around. And my son said he's not sure, but he thought he might have seen a HAARP array there. It's kind of an interesting thing. He's not really sure.
+And here of late, in the last maybe 10 years or so, it's been real closed up, barbed wire all around. And my son said he's not sure, but he thought he might have seen a HAARP array there. It's kind of an interesting thing. He's not really sure.
 
 [02:18:55] Art Bell:  
 You know, it is interesting. You are not the first one to tell me this
@@ -2626,7 +2626,7 @@ My comment is that.
 Get close to the phone and make it a good, strong comment, Dan.
 
 [02:39:08] Caller 42 (Dan):  
-My comment is that we should bring in the military and give them thirty minutes to surrender.
+My comment is that we should bring in the military and give them 30 minutes to surrender.
 
 [02:39:16] Art Bell:  
 Yes.

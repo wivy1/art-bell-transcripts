@@ -2292,7 +2292,7 @@ Some people notice it; they feel that it is exceptionally quiet, feels quiet, ev
 Well, this is not such a surprise, really, is it? Because there are a number of mammals that use well, birds, for example, use the Earth's magnetic field for migration, right, and so forth, right. So
 
 [02:36:50] Dean Radin:  
-Twenty years ago, it would have been considered laughable,
+20 years ago, it would have been considered laughable,
 
 [02:36:54] Art Bell:  
 But not today. I mean, we do know that, as a matter of fact,

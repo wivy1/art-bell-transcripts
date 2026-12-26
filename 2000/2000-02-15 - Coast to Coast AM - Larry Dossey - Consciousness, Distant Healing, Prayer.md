@@ -711,7 +711,7 @@ Okay. Now somebody in the present moment says, " I'm going to go back and try to
 And then here's what happens. Then the researchers go back and look at that magnetic tape, which recorded all of those growth rates and all of those test tubes, which should have been the same, generally on average, it should have been close to the same for all those test tubes. And by golly, half of those test tubes, which that person in the present moment tried to effect, were in fact slowed down.
 
 [01:15:05] Art Bell:  
-But if there had been a human consciously monitoring the growth all along in all of these test tubes, twenty-four hours a day, that effect could not have occurred.
+But if there had been a human consciously monitoring the growth all along in all of these test tubes, 24 hours a day, that effect could not have occurred.
 
 [01:15:16] Larry Dossey:  
 That's right.

@@ -266,7 +266,7 @@ You got Greg from the Big 550 KTRS in St. Louis.
 Oh yes.
 
 [00:26:09] Caller 5 (Greg):  
-Yeah, where they're setting everyone's in jeans around the water cooler with programs from Art Bell, Coast to Coast, and I was just wondering. I sent a certified package to you a few weeks ago on a three-day express mail, and it curiously took about ten days to get the card back that it was received. I was just wondering if you received that.
+Yeah, where they're setting everyone's in jeans around the water cooler with programs from Art Bell, Coast to Coast, and I was just wondering. I sent a certified package to you a few weeks ago on a three-day express mail, and it curiously took about 10 days to get the card back that it was received. I was just wondering if you received that.
 
 [00:26:38] Art Bell:  
 Well, I would imagine I did. What was it?

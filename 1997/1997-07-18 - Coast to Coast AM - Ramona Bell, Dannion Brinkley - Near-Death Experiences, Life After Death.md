@@ -1022,7 +1022,7 @@ Not after twice. Well, there was one. So then, how long between experience one a
 Fourteen years.
 
 [02:16:21] Art Bell:  
-Fourteen years. And your first experience was so rare. So few people have it. And here you've had two. You, it was a hard problem.
+14 years. And your first experience was so rare. So few people have it. And here you've had two. You, it was a hard problem.
 
 [02:16:34] Dannion Brinkley:  
 You know, it destroyed my whole life. I mean, it completely destroyed my whole life. A lot of people who go through near death experiences, it changes them.

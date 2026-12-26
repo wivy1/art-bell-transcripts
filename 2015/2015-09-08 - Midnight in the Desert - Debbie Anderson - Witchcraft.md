@@ -449,7 +449,7 @@ Yes.
 Okay.
 
 [00:32:23] Debbie Anderson:  
-Twenty four years as a in a formal coven structure.
+24 years as a in a formal coven structure.
 
 [00:32:28] Art Bell:  
 Yes, and Covenant of the Goddess, an officer and member of something. Is it.

@@ -293,7 +293,7 @@ Some people love it.
 CW came very easily to me. Very easily, but I hated it. It was slow, plotting. I'm a person of words. I like to get them out, and sitting there doing it. Even at twenty, I can still do twenty words a minute, but I hate it.
 
 [00:14:20] Wayne Green:  
-Well, I have never been a fan of Morse code either, but for a different reason. I unfortunately have a bent gene or something, which makes it so that I really hate taking orders. The Navy and I had some arguments over that, but because it is mandatory for having most of the ham licenses, I just automatically rebelled against it. And yes, it was easy for me to learn the code. I had no problem with it. As a matter of fact, when I was in the Boy Scouts, I had to know the code for a Boy Scout meeting, and so as I was getting dressed to go, I learned it, and I don't think it took me twenty minutes to learn the code enough to be able to use it.
+Well, I have never been a fan of Morse code either, but for a different reason. I unfortunately have a bent gene or something, which makes it so that I really hate taking orders. The Navy and I had some arguments over that, but because it is mandatory for having most of the ham licenses, I just automatically rebelled against it. And yes, it was easy for me to learn the code. I had no problem with it. As a matter of fact, when I was in the Boy Scouts, I had to know the code for a Boy Scout meeting, and so as I was getting dressed to go, I learned it, and I don't think it took me 20 minutes to learn the code enough to be able to use it.
 
 [00:15:05] Art Bell:  
 We're going to get a lot of static here. There's a lot of old timers who, you know, to them, CW is a religion. CW means code.
@@ -371,7 +371,7 @@ I have a booklet that I put out on how to learn the code so that you can pass th
 Literally, as soon as you memorize it, you can pass it.
 
 [00:22:08] Wayne Green:  
-Exactly, as I say, it took me about fifteen minutes to memorize the code, so I give them an hour maximum to be able to copy at five words a minute. So,
+Exactly, as I say, it took me about 15 minutes to memorize the code, so I give them an hour maximum to be able to copy at five words a minute. So,
 
 [00:22:19] Art Bell:  
 So
@@ -807,7 +807,7 @@ And it required a different kind of studio.
 Absolutely.
 
 [00:55:30] Wayne Green:  
-So I built my own, and pretty soon was making recordings and doing recordings for independent record companies, and we manufactured them for over a thousand different companies.
+So I built my own, and pretty soon was making recordings and doing recordings for independent record companies, and we manufactured them for over 1,000 different companies.
 
 [00:55:41] Art Bell:  
 Wow!
@@ -1870,7 +1870,7 @@ Well, of course that is also. Yes, we're working with that with regard to the, I
 Well, I'm really interested in that right now myself, and I'm working with someone on that. But one last point on what went wrong with America: Are you aware that the American Association of Pediatric Physicians published an article on the fact that breastfeeding creates rich dense dendrites at the you know in the cerebrum, and bottle feeding on cow's milk leaves very few twigs on our neural branches.
 
 [01:48:31] Wayne Green:  
-Oh yes, there's been as a matter of fact, I think there's an article in Newsweek this week about that. So yes, there's a good deal said about that. There's a wonderful book out that I recommended on how to teach your child in the womb about food, and you can teach it up to a hundred words that it can recognize even before it's born. So there's some marvelous books that I'm recommending.
+Oh yes, there's been as a matter of fact, I think there's an article in Newsweek this week about that. So yes, there's a good deal said about that. There's a wonderful book out that I recommended on how to teach your child in the womb about food, and you can teach it up to 100 words that it can recognize even before it's born. So there's some marvelous books that I'm recommending.
 
 [01:48:58] Art Bell:  
 All right, Wildcard Line, you're on the air with Wayne Green. Hi.

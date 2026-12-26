@@ -90,7 +90,7 @@ Well, it didn't. It brought, as a matter of fact, it kind of tore the right wing
 Oh, I assume that if the Democrats can't win this one after what the country has been through, then they're probably finished. But I think it'll be an easy win for Gore. I think the Republicans are flirting at the end of the 20th century with the kind of fate the Whigs were looking at at the end of the 18th century. They need a program and an agenda. Running against the president has gone about as far as it can go, I think.
 
 [00:17:11] Art Bell:  
-That's right, and I think a lot of people are just running away from that one now. Well, how's it going there? I mean, but look, there's a whole new audience. I keep forgetting. I probably have a hundred affiliates since the last time I talked to you. So maybe we ought to take a second, and you should tell everybody who Terence McKenna is.
+That's right, and I think a lot of people are just running away from that one now. Well, how's it going there? I mean, but look, there's a whole new audience. I keep forgetting. I probably have 100 affiliates since the last time I talked to you. So maybe we ought to take a second, and you should tell everybody who Terence McKenna is.
 
 [00:17:32] Terence McKenna:  
 Who Terence McKenna is?

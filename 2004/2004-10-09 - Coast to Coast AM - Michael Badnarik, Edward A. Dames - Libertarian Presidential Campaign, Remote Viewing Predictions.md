@@ -437,7 +437,7 @@ Not even close.
 And so, I mean, this has to make you know Americans think. I mean, certainly. In fact, I heard a quote. I can't verify it, but I was told that you know there are Iraqis who are now saying that they were better off under Saddam Hussein, as bad as he was.
 
 [00:36:32] Art Bell:  
-Yeah. Well, I mean, you know, if you don't have electricity or something, maybe you do feel that way. But it's really just nasty over there. I mean, nasty, nasty, nasty. Even the UN's afraid to be there. It's just a very hostile place that we are now occupying, and we might have to do it out here for ten years. So,
+Yeah. Well, I mean, you know, if you don't have electricity or something, maybe you do feel that way. But it's really just nasty over there. I mean, nasty, nasty, nasty. Even the UN's afraid to be there. It's just a very hostile place that we are now occupying, and we might have to do it out here for 10 years. So,
 
 [00:36:53] Michael Badnarik:  
 And we're not doing a very good job of it. We have almost no control of Fallujah, and even Baghdad, which is supposed to be the capital city, is is not clearly in American hands. So, I mean, really, the only other choice that we would have would be to go in there with far more troops, kill everybody in Iraq, and that way we could safely say that nobody in Iraq hates us anymore.

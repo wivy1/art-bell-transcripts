@@ -23,7 +23,7 @@ It's good to have you. You're here in the first half hour. Then we've got John B
 I'm sure all of our major cities are at this point. You know, this is the sort of thing that all of the intelligence community is acutely aware of: is the fact that there are sleeper cells probably in throughout the world that can be activated to do these types of terrorist attacks at almost any time on short notice.
 
 [00:04:35] Art Bell:  
-All right, there is a theory that you might want to comment on, and that is that we apparently turned jihadi John into little pieces with a strike. What was it, twenty four hours ago? If whoever did this had a cell ready in Paris, do you think it could be a reaction to that?
+All right, there is a theory that you might want to comment on, and that is that we apparently turned jihadi John into little pieces with a strike. What was it, 24 hours ago? If whoever did this had a cell ready in Paris, do you think it could be a reaction to that?
 
 [00:04:59] Richard S. Hahn:  
 Oh, there's no question that's certainly one of the more probable motives. But at this point, the fact that, as you point out, that ISIS has not claimed credit for this, you know, leaves us wondering at this point, speculating is that what group this could be. I mean, well,
@@ -776,7 +776,7 @@ Okay, she was this blind woman. She predicted a bunch of things. Again, like I o
 All right, what did she predict?
 
 [01:21:30] Caller 6 (Stephen):  
-She predicted she was a little off in her years, like in her like time frame, but something she's apparently been right about. She predicted that Europe would be attacked by the Muslims or by rather Muslims, and they would attack it with chemical weapons, and Europe would be basically decimated. The United States would be mostly fine. Eventually, in like over the course of like eighty, like something like, I think in like eighty years, like after like that course of events, a revolution would start basically in France, and that would pretty much start the end of like the reign of the Muslims, like in Europe.
+She predicted she was a little off in her years, like in her like time frame, but something she's apparently been right about. She predicted that Europe would be attacked by the Muslims or by rather Muslims, and they would attack it with chemical weapons, and Europe would be basically decimated. The United States would be mostly fine. Eventually, in like over the course of like eighty, like something like, I think in like 80 years, like after like that course of events, a revolution would start basically in France, and that would pretty much start the end of like the reign of the Muslims, like in Europe.
 
 [01:22:08] Art Bell:  
 Okay.

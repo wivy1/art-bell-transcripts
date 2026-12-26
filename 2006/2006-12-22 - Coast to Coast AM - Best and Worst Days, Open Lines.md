@@ -763,7 +763,7 @@ Yes, first of all, I'd like to say what an honor it is to speak with you, and ho
 Okay.
 
 [01:35:45] Caller 16 (Christopher):  
-First of all, I'm trying to keep myself composed. On six six oh six, my oldest son passed away, and then shortly thereafter, I lost eleven more friends in the last six months.
+First of all, I'm trying to keep myself composed. On six six oh six, my oldest son passed away, and then shortly thereafter, I lost 11 more friends in the last six months.
 
 [01:36:02] Art Bell:  
 God, that's a bad year.
@@ -969,7 +969,7 @@ How long?
 Yeah, if you don't mind me asking, that.
 
 [01:55:46] Art Bell:  
-Not at all. Better than fourteen years, sir.
+Not at all. Better than 14 years, sir.
 
 [01:55:49] Caller 20 (Stan):  
 Was that right? Did you have any children?
@@ -1134,7 +1134,7 @@ Yes, of course.
 Okay. Now I always thought you're going to go to the light, no problem. I went through so much darkness to get to that light. I was killing spiders. I was killing monsters. I was. It was unbelievable, unbelievable. But when I finally got to the light, it was like opening the door in the Wizard of Oz when Dorothy walked out of that house after that tornado.
 
 [02:12:00] Art Bell:  
-All right. Well, that's yet another story. There you go. As I said a little bit earlier, and it's one of the things that I have personally derived from this program in doing these twenty years or so and listening to story after story after story. And these are not things that people are making up. There is life after death. There is an existence after death. And I also believe that most times when you know people think that you're unconscious or dead, you have no life signs at all. You're not breathing. You have no respiration. You have no heartbeat. You have no blood pressure. But for some reason, inevitably, you're always continuing to hear what's going on around you, which is kind of strange. Can you imagine? Can you imagine being conscious, unable to move, and listening-actually listening-to people talk about your death, the fact that you're code blue, you're whatever it is, you're gone. Sorry, we've lost him or her. You're gone. Can you imagine hearing that? I believe that's true. I just got a and another interesting book that I'll tell you about shortly. West of the Rockies, Jem in Emeryville, California. You're on the air.
+All right. Well, that's yet another story. There you go. As I said a little bit earlier, and it's one of the things that I have personally derived from this program in doing these 20 years or so and listening to story after story after story. And these are not things that people are making up. There is life after death. There is an existence after death. And I also believe that most times when you know people think that you're unconscious or dead, you have no life signs at all. You're not breathing. You have no respiration. You have no heartbeat. You have no blood pressure. But for some reason, inevitably, you're always continuing to hear what's going on around you, which is kind of strange. Can you imagine? Can you imagine being conscious, unable to move, and listening-actually listening-to people talk about your death, the fact that you're code blue, you're whatever it is, you're gone. Sorry, we've lost him or her. You're gone. Can you imagine hearing that? I believe that's true. I just got a and another interesting book that I'll tell you about shortly. West of the Rockies, Jem in Emeryville, California. You're on the air.
 
 [02:13:21] Caller 26:  
 Hi, Art.

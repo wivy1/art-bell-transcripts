@@ -1282,7 +1282,7 @@ I'm sorry, A T A T L A N T I. Right. Yeah. And you've been in MUFON for how long
 Oh, about 11 years.
 
 [01:50:55] Art Bell:  
-Eleven years in MUFON. All right. So you've been interfaced with all of this evidence, a lot of which the public has not seen, specifically the videotape.
+11 years in MUFON. All right. So you've been interfaced with all of this evidence, a lot of which the public has not seen, specifically the videotape.
 
 [01:51:04] Shawn Atlanti:  
 That's correct.

@@ -1070,7 +1070,7 @@ But regardless of his response, there's no question that movie had political con
 All right. Well, the whole idea is to move the government toward more disclosure, or even full disclosure, or even partial disclosure. Now, the question is, what can the average person listening this morning do help?
 
 [02:36:45] Stephen Bassett:  
-There is something they can do. What has emerged out of this, what I call pooling of witnesses, is a petition drive which started in Roswell. This was launched. This was kind of given to the UFO community. Launched in the UFO community at Roswell by Bob and Cecilia Dean, who founded Stargate International and the Coalition for Honesty and Government. This petition is a non-proprietary petition which any group and individual can access and distribute. We're then going to collect the signatures at a single point. It'll be brought over to me, and then we're going to deliver these things in an appropriate fashion to Washington. We're shooting for a million signatures. If I may, I would like to very quickly read that petition, if I could.
+There is something they can do. What has emerged out of this, what I call pooling of witnesses, is a petition drive which started in Roswell. This was launched. This was kind of given to the UFO community. Launched in the UFO community at Roswell by Bob and Cecilia Dean, who founded Stargate International and the Coalition for Honesty and Government. This petition is a non-proprietary petition which any group and individual can access and distribute. We're then going to collect the signatures at a single point. It'll be brought over to me, and then we're going to deliver these things in an appropriate fashion to Washington. We're shooting for 1 million signatures. If I may, I would like to very quickly read that petition, if I could.
 
 [02:37:26] Art Bell:  
 Yes, please do, and tell us to whom would you deliver?
@@ -1115,7 +1115,7 @@ All right, but you're saying the petition. Just so I'm sure of what we're saying
 Right, you can.
 
 [02:42:05] Art Bell:  
-So if I put, I've got a big website that has about five million hits since the first of the year, so we can get it out to a lot of people. If I put a link to that site, people can go get the forum.
+So if I put, I've got a big website that has about 5 million hits since the first of the year, so we can get it out to a lot of people. If I put a link to that site, people can go get the forum.
 
 [02:42:15] Stephen Bassett:  
 Absolutely, or we can actually put the petition on your site so they don't even have to link.

@@ -158,7 +158,7 @@ Yeah. It was. It was. Of course, there was TV. It was certainly around. Yeah. It
 Yeah, fledgling. Yes. So, I wonder if it involved any modern technology married with some technology, perhaps very ancient.
 
 [00:33:55] John Chambers:  
-Yes, apparently that's exactly what it was. Although I don't know exactly the appropriate word here. Some kind of a combination of quantum physics and astral fluid metaphysics. Something that's he intimated these things. He kind of you know dropped hints about the guy had a degree in physics. He did a lot of experimentation. He and he had this very very really vast knowledge of very esoteric things having to do starting with ancient music. He wrote about a hundred books in his lifetime.
+Yes, apparently that's exactly what it was. Although I don't know exactly the appropriate word here. Some kind of a combination of quantum physics and astral fluid metaphysics. Something that's he intimated these things. He kind of you know dropped hints about the guy had a degree in physics. He did a lot of experimentation. He and he had this very very really vast knowledge of very esoteric things having to do starting with ancient music. He wrote about 100 books in his lifetime.
 
 [00:34:29] Art Bell:  
 Hundred books. All right, but still, there must have been this moment, John, when Father Ernetti had perfected to the degree that he had the chronovisor, and then he must have gone to the Vatican. He must have started upstairs, saying, "Look, I'm a priest, and I have invented a way to look at the past. What does the Vatican want me to do?"
@@ -969,7 +969,7 @@ Hello. Hello. Oh hi. I'm calling from the high desert. I listen to KFI in Los An
 Oh, the mighty 640.
 
 [01:25:32] Caller 6:  
-Yeah, and I wanted to say, with reference to a previous caller and your comment, also, you don't need a machine, Art. And if you could fly, why would you want to use an airplane? In Tom Brown's books, and he has two series: the Nature Skills series and an autobiographical series. And he was taught by Stalking Wolf, a Lipan Apache who had been raised in the traditional way, completely isolated from white men. And this man was very gifted from youth; he was recognized as having wonderful gifts, and he was trained as a shaman and a scout. And Tom was trained by Stalking Wolf, a fulfillment of one of Stalking Wolf's visions. And for ten years, Tom and Stalking Wolf and Stalking Wolf's grandson spent every moment they could in the Pineys of New Jersey.
+Yeah, and I wanted to say, with reference to a previous caller and your comment, also, you don't need a machine, Art. And if you could fly, why would you want to use an airplane? In Tom Brown's books, and he has two series: the Nature Skills series and an autobiographical series. And he was taught by Stalking Wolf, a Lipan Apache who had been raised in the traditional way, completely isolated from white men. And this man was very gifted from youth; he was recognized as having wonderful gifts, and he was trained as a shaman and a scout. And Tom was trained by Stalking Wolf, a fulfillment of one of Stalking Wolf's visions. And for 10 years, Tom and Stalking Wolf and Stalking Wolf's grandson spent every moment they could in the Pineys of New Jersey.
 
 [01:26:20] Art Bell:  
 You know, though.
@@ -1341,13 +1341,13 @@ Yeah. Right. Right number, then. I had a strange experience with time when I was
 Yes, sir.
 
 [01:44:54] Caller 12 (Gilbert):  
-I want to preface it with: I'm a born again Christian, an absolute believer, and what would happen is it started when I was about eight years old. I got my first motorcycle at ten years old, and I remember it must have been around I was around eight or nine. And
+I want to preface it with: I'm a born again Christian, an absolute believer, and what would happen is it started when I was about eight years old. I got my first motorcycle at 10 years old, and I remember it must have been around I was around eight or nine. And
 
 [01:45:09] Art Bell:  
 Did you say motorcycle?
 
 [01:45:11] Caller 12 (Gilbert):  
-Yeah, I got it when I was ten years old.
+Yeah, I got it when I was 10 years old.
 
 [01:45:13] Art Bell:  
 Your mama, your mama, you're telling me your mama let you have a motorcycle at ten?
@@ -1368,7 +1368,7 @@ And
 Anyway, okay, so.
 
 [01:45:35] Caller 12 (Gilbert):  
-But anyway, you know, want to prefix it about you know just the born again aspect about my honesty and the belief in honesty, but what would happen, and things would speed up, and that's the best way I can describe it. And I used to, my father used to very early on. He was into weights and measures and time, and he trained me how to be able to count very specifically, seconds to the minute, to where I could do it. I would practice it on a stopwatch or a second hand, and and be very accurate to the minute, you know, and to where if I didn't look out when I flipped the watch at sixty seconds, I'd be right at the minute. And things would start speeding up. Now this was I'm forty two now. This was in nineteen sixty seven, sixty eight, sixty nine, seventy, seventy one, seventy two, something like that. About four to five years, and things would speed up. And at first, I thought I tell you, I thought I was losing my mind or something, and I didn't know what was going on.
+But anyway, you know, want to prefix it about you know just the born again aspect about my honesty and the belief in honesty, but what would happen, and things would speed up, and that's the best way I can describe it. And I used to, my father used to very early on. He was into weights and measures and time, and he trained me how to be able to count very specifically, seconds to the minute, to where I could do it. I would practice it on a stopwatch or a second hand, and and be very accurate to the minute, you know, and to where if I didn't look out when I flipped the watch at 60 seconds, I'd be right at the minute. And things would start speeding up. Now this was I'm forty two now. This was in nineteen sixty seven, sixty eight, sixty nine, seventy, seventy one, seventy two, something like that. About four to five years, and things would speed up. And at first, I thought I tell you, I thought I was losing my mind or something, and I didn't know what was going on.
 
 [01:46:32] Art Bell:  
 Well, I haven't figured out yet what you mean by speeding up. Speeding up. Okay,

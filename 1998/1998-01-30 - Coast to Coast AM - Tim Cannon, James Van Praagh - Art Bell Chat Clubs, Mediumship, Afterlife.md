@@ -467,7 +467,7 @@ What about age? Now, many of us don't get this horrible illness; it takes us ear
 Well, you see, we're here to learn, aren't we? This is our schoolroom, and we never stop learning. That's why it's always wonderful because the soul is the mind is part of the soul, and every experiences is every experience we have is recorded in the mind. You see, the mind transcends, but the brain will die off. Everything is recorded in the mind.
 
 [00:34:15] Art Bell:  
-So what I said is really dumb. It's there's nothing physical about it on the other side. You don't translate at thirty years old. You die with a pretty body, and end up with the one on the other side. It doesn't work that way.
+So what I said is really dumb. It's there's nothing physical about it on the other side. You don't translate at 30 years old. You die with a pretty body, and end up with the one on the other side. It doesn't work that way.
 
 [00:34:25] James Van Praagh:  
 Well, what happens if you die at seventy or eighty or ninety, whatever? You usually will go back to the prime of your life. You should go back to that healthy time of your life, the prime of your life that you choose.

@@ -83,7 +83,7 @@ The reason they're doing-
 Hold on, just one sec. Let me interrupt you. Again, going back to the interview I did in the last half hour, Greg said nuclear submarines on which he was a crew member don't ping actively. You know, submarines hide; they don't give away their location. But surface ships, he said, ping like crazy. And he said he does nothing but listen to whales. That's most of what he did in his job. And any time a surface ship would ping with a lot of power, the whale would take off like a bat out of hell.
 
 [00:10:04] Dick Allgire:  
-Really? Well, the reason the Navy is doing this testing is they have a new sonar system to detect very quiet submarines. And apparently, what they're doing is they want to get an environmental impact statement and find out how this system will affect whales. My question is: I have two questions. Who has submarines? The Cold War is over. Is not the Russian submarine fleet in mothballs? And two, if they're telling us about something publicly and taking news crews out and showing them, isn't it fifteen years out of date already?
+Really? Well, the reason the Navy is doing this testing is they have a new sonar system to detect very quiet submarines. And apparently, what they're doing is they want to get an environmental impact statement and find out how this system will affect whales. My question is: I have two questions. Who has submarines? The Cold War is over. Is not the Russian submarine fleet in mothballs? And two, if they're telling us about something publicly and taking news crews out and showing them, isn't it 15 years out of date already?
 
 [00:10:45] Art Bell:  
 Did they invite you out, or did you?

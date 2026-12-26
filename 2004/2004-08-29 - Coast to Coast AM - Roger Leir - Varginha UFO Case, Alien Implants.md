@@ -200,7 +200,7 @@ Right.
 Now there was a couple of weeks, so you could say, well, it was a couple of weeks. I don't know if that's close enough to connect it. Pretty darn close, though.
 
 [00:31:55] Caller 5:  
-Yeah, but also the fact that they postponed talking about it for ten months or whatever it was on the news.
+Yeah, but also the fact that they postponed talking about it for 10 months or whatever it was on the news.
 
 [00:32:01] Art Bell:  
 So weird.

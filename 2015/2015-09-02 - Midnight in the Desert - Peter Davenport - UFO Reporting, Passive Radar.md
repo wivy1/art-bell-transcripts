@@ -245,7 +245,7 @@ And you connect all four of those antennas to a receiver. Doesn't have to be any
 Okay.
 
 [00:34:24] Peter Davenport:  
-From that receiver, you run the four signals coming into those antennas To a computer has to be a relatively sophisticated computer, and what I'm proposing would not have been possible in the hands of the average citizen until the last ten years or so.
+From that receiver, you run the four signals coming into those antennas To a computer has to be a relatively sophisticated computer, and what I'm proposing would not have been possible in the hands of the average citizen until the last 10 years or so.
 
 [00:34:43] Art Bell:  
 Okay, I still don't get how it works. I get that the signals from those four receiving antennas go to a computer, which does what?
@@ -929,7 +929,7 @@ Hi.
 Good evening.
 
 [02:02:29] Caller 1:  
-I have thirty years of radar system design. I've read your paper. I think that there are several ways that you could approach your passive radar system, and in fact, the paper that you cite out in Washington State was actually delivered at an IEEE conference on passive radar in Boston that I attended. So I am familiar with that particular system. Oh
+I have 30 years of radar system design. I've read your paper. I think that there are several ways that you could approach your passive radar system, and in fact, the paper that you cite out in Washington State was actually delivered at an IEEE conference on passive radar in Boston that I attended. So I am familiar with that particular system. Oh
 
 [02:02:57] Peter Davenport:  
 Yes.

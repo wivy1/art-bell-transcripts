@@ -241,7 +241,7 @@ That's a long name. Twenty-seven eighty-two D four. All right. Twenty-seven eigh
 I am 13 years old.
 
 [00:15:38] Art Bell:  
-Thirteen years old.
+13 years old.
 
 [00:15:39] Caller 2:  
 Mm-hmm.

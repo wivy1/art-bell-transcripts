@@ -2075,10 +2075,10 @@ And then a lot of different people started visiting me, like really, really unus
 Well, these are the risks you take when you wear a pyramid hat for how many years?
 
 [01:36:46] Caller 16 (John):  
-About ten years.
+About 10 years.
 
 [01:36:48] Art Bell:  
-Ten years.
+10 years.
 
 [01:36:48] Caller 16 (John):  
 And I make them and I paint them.
@@ -2663,7 +2663,7 @@ Yes, right.
 Total disaster. I mean, it's a trick beyond all reason.
 
 [02:08:47] Caller 23 (Jimmy):  
-Twelve years ago, I said on the radio, all over the stations I call, I said the Soviet collapse is fake. Under the guise of collapse, they arm Iran, Iraq, Syria, Libya with chemical, biological, nuclear weapons. When they get caught, they'll say that's proof we collapse. We no longer control our loose nukes. In other words, they negate the whole mutual assured destruction doctrine because they'll potentially be able to bomb us. Let's say from Iran, Iraq, we wipe Iran, Iraq off the map. The Soviets will lose nothing. They also had plans in '86. I have here their own document, information bulletin. This is their own meeting in 1986. This was their plan up to the year 2000. And in the section where they talk about economics, they talk about. I'm reading here: radical modernization of the fuel and energy complex is the keynote of the energy program. And it goes on and talks more.
+12 years ago, I said on the radio, all over the stations I call, I said the Soviet collapse is fake. Under the guise of collapse, they arm Iran, Iraq, Syria, Libya with chemical, biological, nuclear weapons. When they get caught, they'll say that's proof we collapse. We no longer control our loose nukes. In other words, they negate the whole mutual assured destruction doctrine because they'll potentially be able to bomb us. Let's say from Iran, Iraq, we wipe Iran, Iraq off the map. The Soviets will lose nothing. They also had plans in '86. I have here their own document, information bulletin. This is their own meeting in 1986. This was their plan up to the year 2000. And in the section where they talk about economics, they talk about. I'm reading here: radical modernization of the fuel and energy complex is the keynote of the energy program. And it goes on and talks more.
 
 [02:09:38] Art Bell:  
 You mean their? Are you talking about their energy program?

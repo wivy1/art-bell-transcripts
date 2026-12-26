@@ -302,7 +302,7 @@ No, I've, I've got it, sir.
 Ten- in other words, ten [unclear: rounds]-
 
 [00:38:37] Art Bell:  
-I, I, I've got it, sir. I've got it. I've got it. Thank you very much. Magazines that would hold over ten rounds and so forth and so on. The whole thing is so idiotic. Saturday Night Special. I mean, what is? I can't wait to see a real description of the Saturday Night Special. Does this mean that that we would disallow people who don't make a lot of money to have guns? It'll be cool to buy a Glock if you want to blow 800 bucks or something. But if you want to go buy a cheap gun, you can't have one of those. So the poor people then are economically deprived of a right to protect themselves. The whole argument stinks. East of the Rockies, you're on the air. Hi.
+I, I, I've got it, sir. I've got it. I've got it. Thank you very much. Magazines that would hold over 10 rounds and so forth and so on. The whole thing is so idiotic. Saturday Night Special. I mean, what is? I can't wait to see a real description of the Saturday Night Special. Does this mean that that we would disallow people who don't make a lot of money to have guns? It'll be cool to buy a Glock if you want to blow 800 bucks or something. But if you want to go buy a cheap gun, you can't have one of those. So the poor people then are economically deprived of a right to protect themselves. The whole argument stinks. East of the Rockies, you're on the air. Hi.
 
 [00:39:22] Caller 5 (Dan):  
 Hi, Art. This is Dan in Reno.

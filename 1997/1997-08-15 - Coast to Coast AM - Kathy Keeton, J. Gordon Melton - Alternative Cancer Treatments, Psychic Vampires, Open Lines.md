@@ -809,7 +809,7 @@ Hi. This is Daniel.
 Hi, Daniel.
 
 [00:34:54] Caller 7 (Daniel):  
-Hi, Kathy. I'm calling from Southeast Michigan. I refer to myself as east of the Rockies because I actually pick up the Art Bell station on thirteen different stations.
+Hi, Kathy. I'm calling from Southeast Michigan. I refer to myself as east of the Rockies because I actually pick up the Art Bell station on 13 different stations.
 
 [00:35:03] Art Bell:  
 Okay.
@@ -2428,7 +2428,7 @@ How long have you been such?
 It's been roughly 60 years.
 
 [02:08:30] Art Bell:  
-Sixty years?
+60 years?
 
 [02:08:31] Caller 23 (Claude):  
 Yes, sir.
@@ -4174,7 +4174,7 @@ I am physiologically 30 years old.
 And how many years do you, in fact, think you've been here?
 
 [03:03:57] Caller 37:  
-Thirty years, sir.
+30 years, sir.
 
 [03:03:58] Art Bell:  
 Thirty. Oh, so so. In other words, you are a vampire, but you have not yet begun to.

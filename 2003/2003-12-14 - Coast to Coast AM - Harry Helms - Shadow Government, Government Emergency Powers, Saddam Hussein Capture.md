@@ -2204,7 +2204,7 @@ I'm just curious. Something that's I've been researching the governmental realms
 You're going to have to speak up, good and loud. You're not.
 
 [02:36:08] Caller 31:  
-About ten years.
+About 10 years.
 
 [02:36:09] Art Bell:  
 Yes.

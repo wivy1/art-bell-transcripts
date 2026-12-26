@@ -1097,7 +1097,7 @@ And was your dream I spoke to him? Was your dream specifically with like you kno
 I don't know. See, it's. I wasn't given like a time or anything.
 
 [01:58:14] Art Bell:  
-All right, listen, both of you, I'm going to have to ask you to hold on. We are at the bottom of the hour, and there has been so much information in this program. So much that if you missed it and you want a tape? You can get one now. It's obviously going to be a four-hour length program, and it is available twenty-four hours a day, beginning right now by calling 1-800-917-4278. Once again, a copy of this program by calling 1-800-917-4278. We'll be right back. Hey, back now to Sean David Morton. Welcome back, Sean.
+All right, listen, both of you, I'm going to have to ask you to hold on. We are at the bottom of the hour, and there has been so much information in this program. So much that if you missed it and you want a tape? You can get one now. It's obviously going to be a four-hour length program, and it is available 24 hours a day, beginning right now by calling 1-800-917-4278. Once again, a copy of this program by calling 1-800-917-4278. We'll be right back. Hey, back now to Sean David Morton. Welcome back, Sean.
 
 [01:59:03] Sean David Morton:  
 Oh, thank you.
@@ -1319,4 +1319,4 @@ That's what we'll be doing.
 Take care.
 
 [02:16:49] Art Bell:  
-Okay. Good night, Sean. That's Sean David Morton. Everybody, what a program! If you want a copy of this program, and I can understand why you would, the number to call now, twenty four hours a day, or whenever you can manage to get through, is 1-800-917-4278. Again, that's 1-800-917-4278. Don't forget the website. I will be trying to send some pictures on almost a daily basis from Paris, if I can do it. I will try. All right. The Adventures of the Bells in Paris. So we'll try and send a little souvenir back every time we get the opportunity, if we can get online. And I'm going to miss y'all. I'm really going to miss you all. I hope I can handle it. Anyway, for now that's it. From the High Desert, I'm Art Bell. Good night.
+Okay. Good night, Sean. That's Sean David Morton. Everybody, what a program! If you want a copy of this program, and I can understand why you would, the number to call now, 24 hours a day, or whenever you can manage to get through, is 1-800-917-4278. Again, that's 1-800-917-4278. Don't forget the website. I will be trying to send some pictures on almost a daily basis from Paris, if I can do it. I will try. All right. The Adventures of the Bells in Paris. So we'll try and send a little souvenir back every time we get the opportunity, if we can get online. And I'm going to miss y'all. I'm really going to miss you all. I hope I can handle it. Anyway, for now that's it. From the High Desert, I'm Art Bell. Good night.

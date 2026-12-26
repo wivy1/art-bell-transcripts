@@ -1342,7 +1342,7 @@ Yes, well, of course, radio is the theater of the mind. But if you can give it t
 The things that jumped out at me, the things that seemed to clinch the matter for me, were the fact that the forger had not understood the way Foster made the letters. He was able, somewhat laboriously, to reproduce the shapes that Foster made on the paper, but not, for instance, the characteristic number of strokes or the characteristic movement of the hand. Foster will use one stroke for minuscule b, lowercase b. The forger uses three, and you can see that even from the photocopy, from where the letters are thickened on the page. Again, Foster's characteristic movement of the hand, and if any of your listeners are awake enough to do it, is to make a counterclockwise movement, so that when he writes I-N, for instance, he writes a series of what are called swags, that is saucer-shaped marks. He does it very elegantly, easy movement, rhythmic, really quite artistic to look at. Aesthetic it is. The forger, the forger's movement of the hand is quite contrary. He makes N with an arch more often than Foster does, and one has to count the number of letters and also makes copies of the documents and cuts them up into small pieces and puts them together so that you have... you're not being taken in by meaning on the page. Is that any help?
 
 [01:32:37] Art Bell:  
-Well, that is help. I also understand it was ripped, I guess, into twenty-eight pieces.
+Well, that is help. I also understand it was ripped, I guess, into 28 pieces.
 
 [01:32:42] Reginald E. Alton:  
 Oh, that's an immediate signal that one ought to look at, look with some suspicion at it. Any document which turns up unexpectedly, any manuscript, a literary manuscript, a valuable literary manuscript, anything which turns up unexpectedly and has been distressed, as the antique trade calls it, defaced,
@@ -1354,7 +1354,7 @@ Yes,
 Is immediately... should be immediately subject to suspicion.
 
 [01:33:10] Art Bell:  
-Well, what added to that also was the fact that how do you rip something into twenty-eight pieces without leaving fingerprints on just about every piece?
+Well, what added to that also was the fact that how do you rip something into 28 pieces without leaving fingerprints on just about every piece?
 
 [01:33:18] Reginald E. Alton:  
 Heaven knows, I'm not a fingerprint expert, so I don't know. I only deal with manuscripts. I don't know how you do it without leaving fingerprints.

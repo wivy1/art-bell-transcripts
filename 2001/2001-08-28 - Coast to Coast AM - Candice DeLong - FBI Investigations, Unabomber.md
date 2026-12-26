@@ -824,7 +824,7 @@ And you're in Southern California now.
 Yes.
 
 [00:45:35] Art Bell:  
-Okay. Why? Let's see. Twenty years. Let's see. You would have been then one of the first women FBI agents, period. Wouldn't you?
+Okay. Why? Let's see. 20 years. Let's see. You would have been then one of the first women FBI agents, period. Wouldn't you?
 
 [00:45:46] Candice DeLong:  
 Well, the first women came in in 1972. They admitted just one, and she was admitted a few hours after Hoover's soul ascended into heaven, assuming that's where it went. And then they just, it was just a trickle of women. One, and then two, and then three. And when I came in in 1980, there was only about 4% of the workforce was female, and that's where I was.
@@ -1106,7 +1106,7 @@ That's right. All right, Candice, hold on. We're at the bottom of the hour. We'l
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:04:30] Art Bell:  
-Good morning, everybody. Candice DeLong, twenty years in the FBI, is my guest, and we'll get right back to her. Twenty years in the FBI. Once again, here is Candice DeLong. All right, Candice. So you were in Montana. By then, you suspected strongly that Kaczynski was your person, your man.
+Good morning, everybody. Candice DeLong, 20 years in the FBI, is my guest, and we'll get right back to her. 20 years in the FBI. Once again, here is Candice DeLong. All right, Candice. So you were in Montana. By then, you suspected strongly that Kaczynski was your person, your man.
 
 [01:04:53] Candice DeLong:  
 Mm-hmm.
@@ -1478,7 +1478,7 @@ How tall are you?
 Five five.
 
 [01:27:29] Art Bell:  
-Five five. All right. Such a good-looking woman. Twenty years.
+Five five. All right. Such a good-looking woman. 20 years.
 
 [01:27:35] Candice DeLong:  
 Thank you.

@@ -1185,7 +1185,7 @@ I have never heard of this any other time.
 All right, ma'am. Hold on. Jeffrey?
 
 [01:28:19] Jeffrey Nyquist:  
-Yeah, no. In fact, in the Partners for Peace program that NATO had with Russia, the negotiations were that if Poland, the Czech Republic, and Hungary entered NATO, that certain assurances were given to the Russians that NATO would not be used as an aggressive alliance against Russia or its allies. And of course, what happens ten days or so after these countries enter NATO? What happens? But NATO attacks Russia's ally, Serbia.
+Yeah, no. In fact, in the Partners for Peace program that NATO had with Russia, the negotiations were that if Poland, the Czech Republic, and Hungary entered NATO, that certain assurances were given to the Russians that NATO would not be used as an aggressive alliance against Russia or its allies. And of course, what happens 10 days or so after these countries enter NATO? What happens? But NATO attacks Russia's ally, Serbia.
 
 [01:28:52] Art Bell:  
 Okay. Wildcard line, you're on the air with Jeffrey Nyquist. Hi.

@@ -1467,7 +1467,7 @@ Where are you calling from?
 I'm calling from Queen Creek, Arizona.
 
 [01:34:56] Art Bell:  
-Okay, well, this line is held for people east of the Rockies, sir, for about another forty-five minutes. Well, okay. Okay, thank you very much. And so you can call in at that time on this line, or use one of the other numbers. We do that so the people back east who have a much harder time dialing through can make it through. On the toll-free line, you're on the air. Good morning.
+Okay, well, this line is held for people east of the Rockies, sir, for about another 45 minutes. Well, okay. Okay, thank you very much. And so you can call in at that time on this line, or use one of the other numbers. We do that so the people back east who have a much harder time dialing through can make it through. On the toll-free line, you're on the air. Good morning.
 
 [01:35:20] Caller 26:  
 Hello, Art. Calling from Mississippi.
@@ -2102,7 +2102,7 @@ Yeah, there's going to be some.
 Everybody's got to keep an eye out for this guy because it'll he he will probably do the same thing that Byrd has done.
 
 [02:08:40] Art Bell:  
-Probably. Ah, good point, man. All right, thank you very much for the call. Good point. Of course, you've got to watch, but still, there's a very great deal of hope because remember, the Democrats have had the power now in the House for about 40 years. Forty years, so there's bound to be a good change. Yes, of course. Given enough time, the Republicans would eventually fall into the exact same trap that the Democrats have been in. But finally, we've made our move, and there is a change-a big change in the wind. So have hope. On the toll-free line, you're on the air. Good morning.
+Probably. Ah, good point, man. All right, thank you very much for the call. Good point. Of course, you've got to watch, but still, there's a very great deal of hope because remember, the Democrats have had the power now in the House for about 40 years. 40 years, so there's bound to be a good change. Yes, of course. Given enough time, the Republicans would eventually fall into the exact same trap that the Democrats have been in. But finally, we've made our move, and there is a change-a big change in the wind. So have hope. On the toll-free line, you're on the air. Good morning.
 
 [02:09:20] Caller 37 (Larry):  
 Hello, Art. Yes. That's Larry from Omaha.
@@ -3296,7 +3296,7 @@ Talk to you later.
 [02:59:31] Art Bell:  
 Thank you. She sends the most wonderful faxes. Y'all do that. Bob Crane and I have been exchanging weather pictures. It is so much fun. QFax is so much fun. I've been spending so much of my spare time playing with QFax. Oh God, it's great!
 
-Yeah, again, it's a computer board, full-size computer board. You put in your computer, and it's got a receiver, a VHF receiver on board. Anybody can use it if you know about computers. You just put the card in there, you load in the software, you put this little antenna outside. Takes about ten minutes to put together, and you put it up on top of your TV antenna, and you're getting pictures, photographs from space about every hour, more or less. A satellite comes over, one of many series, either American or Russian, and they take a picture, and it turns out to be a high, a high-definition picture that is written as a GIF file or TIFF file or whatever you want it written on your computer, and you get these incredible weather pictures. Oh, it has been fun. Ask Bob Crane about QFax.
+Yeah, again, it's a computer board, full-size computer board. You put in your computer, and it's got a receiver, a VHF receiver on board. Anybody can use it if you know about computers. You just put the card in there, you load in the software, you put this little antenna outside. Takes about 10 minutes to put together, and you put it up on top of your TV antenna, and you're getting pictures, photographs from space about every hour, more or less. A satellite comes over, one of many series, either American or Russian, and they take a picture, and it turns out to be a high, a high-definition picture that is written as a GIF file or TIFF file or whatever you want it written on your computer, and you get these incredible weather pictures. Oh, it has been fun. Ask Bob Crane about QFax.
 
 On the first-time caller line. You're on the air.
 
@@ -3994,7 +3994,7 @@ I think the one that bothered me the most, though, is-I don't know if you're fam
 No, I'm sorry, I'm not.
 
 [03:22:27] Caller 63:  
-To me, I had-he was-I think he leaves the ninth district here. Norm Dicks is my congress, but I mean, they elected guy over Mike Kreidler that-I mean, he's never-he's never had a paycheck in his life. Twenty-nine years old. Not that-that's a disclaimer. But I just couldn't understand it.
+To me, I had-he was-I think he leaves the ninth district here. Norm Dicks is my congress, but I mean, they elected guy over Mike Kreidler that-I mean, he's never-he's never had a paycheck in his life. 29 years old. Not that-that's a disclaimer. But I just couldn't understand it.
 
 I mean, you know, Art, what scares me the most-and me and you have agreed on one out of ten things-and but what scares me the most is somebody that's like me. I've never made more than fifty. I've always made more than $25,000 a year. I just get the feeling now. You know, are these guys my leaders now too? Am I included in this? Like, if I lose my job, is there going to be unemployment? If I lose a leg or an arm, is there going to be workman's comp?
 

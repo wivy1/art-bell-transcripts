@@ -3373,7 +3373,7 @@ I'll be fifty one in June.
 I just turned forty.
 
 [03:19:31] Art Bell:  
-Yeah. Well, there you are. Another 10 years. During the next ten years, you'll begin to think more and more about what you've done in your life.
+Yeah. Well, there you are. Another 10 years. During the next 10 years, you'll begin to think more and more about what you've done in your life.
 
 [03:19:39] Caller 53 (Larry):  
 Yeah.

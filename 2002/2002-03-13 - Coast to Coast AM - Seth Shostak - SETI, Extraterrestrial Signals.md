@@ -1353,7 +1353,7 @@ Would the show be ending?
 Yeah, that's right. Would you have to go?
 
 [01:53:31] Seth Shostak:  
-I don't think so. Curious as that sounds, it's because it's going to begin very sort of simply, very slowly, right? If if we get a signal, suppose we got the real signal. Suppose that happened in the next ten minutes.
+I don't think so. Curious as that sounds, it's because it's going to begin very sort of simply, very slowly, right? If if we get a signal, suppose we got the real signal. Suppose that happened in the next 10 minutes.
 
 [01:53:48] Art Bell:  
 Yes, suppose. What would happen?
@@ -1659,7 +1659,7 @@ So, so in other words, even with all the radio radiation we have, even the radar
 Right. No, they wouldn't know about it, but not so much that the signals are weak. Although they are pretty weak. Although our military radars are not so weak. The real problem is that if they're 100 light years away, the signals haven't gotten to them yet. That's the problem. We we we just kind of an expanding shell of information about humans that's reaching out into space, and of course it's moving out at the speed of light. But it's only been doing that for fifty, sixty, seventy years. You can work that out. That means about every every day or so, the information about our existence washes over yet another star system. So you know we're telling yet another couple of stars this week that we're here, but it's only a couple. It's going to be a while before we've told you know a few million stars that we're here.
 
 [02:20:46] Art Bell:  
-Now this is something that a lot of people don't like to consider because it's perhaps depressing. But let's say that twenty years goes by, we've got all the improvements, and then another eighty years goes by, and we've examined a very good percentage of what there is to examine out there, and we find absolutely nothing. Is is it reasonable to conclude or unreasonable to conclude that that it is possible that we are the only intelligent life for as far as we can see or imagine?
+Now this is something that a lot of people don't like to consider because it's perhaps depressing. But let's say that 20 years goes by, we've got all the improvements, and then another 80 years goes by, and we've examined a very good percentage of what there is to examine out there, and we find absolutely nothing. Is is it reasonable to conclude or unreasonable to conclude that that it is possible that we are the only intelligent life for as far as we can see or imagine?
 
 [02:21:25] Seth Shostak:  
 Well, it's a possibility. I mean, got to admit it. It is a possibility. I think Carl Sagan was the one who said that even that would be profound.
@@ -1994,7 +1994,7 @@ No, it's very interesting because if it's let's see, 40 light years away, and we
 Yeah, yeah, high, yeah, high powers.
 
 [02:41:54] Art Bell:  
-High power, right? So, so they would have been receiving the signal now for perhaps ten years, if they were looking,
+High power, right? So, so they would have been receiving the signal now for perhaps 10 years, if they were looking,
 
 [02:42:02] Seth Shostak:  
 That's right. But keep in mind that if even if they, as soon as they found it, they found that signal, they decided, hey, let's send them a reply.

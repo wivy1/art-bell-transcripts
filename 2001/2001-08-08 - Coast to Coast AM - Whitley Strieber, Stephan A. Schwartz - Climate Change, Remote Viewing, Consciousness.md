@@ -154,7 +154,7 @@ Well, from mankind's perspective, what you call a mini change, doesn't have to b
 Oh no, in terms of geologic time, I mean, these things go on for thousands of years.
 
 [00:15:21] Art Bell:  
-Forty years could bring down a civilization.
+40 years could bring down a civilization.
 
 [00:15:23] Whitley Strieber:  
 Yeah, well, it did in this case, and that's what we are: absolutely weather-dependent. And wherever you live in the world, when the climate changes, everything else is going to change too. Everything.
@@ -835,7 +835,7 @@ Think about that.
 Yes, indeed. Actually, wind power is cheaper than other power. About three cents per kilowatt hour, which is really inexpensive. But that is not, of course, the road we are taking right now. No. No. We seem absolutely intent on getting the last bit of oil out of the ground before turning our attention to anything else.
 
 [01:24:46] Stephan A. Schwartz:  
-Yeah. So we, the thing about we know that oil is going to run out. I mean, nobody argues about that. I mean, Prudhoe Bay is about gone, for instance. I mean, all of that that we went through for Prudhoe Bay, that's gone. I mean, I've forgotten how much is left, but it's very little. The ANWR that they want to open up now that's thirty years. I mean, thirty years. There's nothing. That's less than the you know a child born today won't even be in middle age yet, and that oil will be gone. We need to acknowledge. I think that somebody's got to control energy. I don't care if the oil people control energy. What I want them to do, it's like a smoker. I mean, I hope you're not a smoker. I don't know, but is I want them to. I want to. I like them. I don't want them to die. I don't want them to kill me either. I don't mind the fact that they want to control energy. I just want them to find an energy that doesn't pollute, because the long-range implications of that kind of pollution are expensive, deadly, cause horrible things to happen, and it's not fair to have a small group of people support their addiction and their short-term needs on the long-term to the long-term detriment of everybody else.
+Yeah. So we, the thing about we know that oil is going to run out. I mean, nobody argues about that. I mean, Prudhoe Bay is about gone, for instance. I mean, all of that that we went through for Prudhoe Bay, that's gone. I mean, I've forgotten how much is left, but it's very little. The ANWR that they want to open up now that's 30 years. I mean, thirty years. There's nothing. That's less than the you know a child born today won't even be in middle age yet, and that oil will be gone. We need to acknowledge. I think that somebody's got to control energy. I don't care if the oil people control energy. What I want them to do, it's like a smoker. I mean, I hope you're not a smoker. I don't know, but is I want them to. I want to. I like them. I don't want them to die. I don't want them to kill me either. I don't mind the fact that they want to control energy. I just want them to find an energy that doesn't pollute, because the long-range implications of that kind of pollution are expensive, deadly, cause horrible things to happen, and it's not fair to have a small group of people support their addiction and their short-term needs on the long-term to the long-term detriment of everybody else.
 
 [01:26:00] Art Bell:  
 Stephan, I'm a smoker.
@@ -1387,7 +1387,7 @@ Okay, so you remember the world before there were computers?
 Yes, I did.
 
 [02:23:50] Stephan A. Schwartz:  
-I mean, if you were twenty years old, then you that probably wouldn't be true, right? But you remember what it was like when people didn't have computers. Well, I mean, the head of IBM computer at one point is on record as saying he couldn't imagine more than 15, why there would have to be more than 15 computers, and yet look at how that revolution took place. And yes, there are disruptions that occurred as a result of it, but it took place over time, and it's still taking place. And the same thing is going to be true of energy. We don't need to be afraid of this.
+I mean, if you were 20 years old, then you that probably wouldn't be true, right? But you remember what it was like when people didn't have computers. Well, I mean, the head of IBM computer at one point is on record as saying he couldn't imagine more than 15, why there would have to be more than 15 computers, and yet look at how that revolution took place. And yes, there are disruptions that occurred as a result of it, but it took place over time, and it's still taking place. And the same thing is going to be true of energy. We don't need to be afraid of this.
 
 [02:24:20] Caller 2 (John):  
 No, we shouldn't. I agree wholeheartedly. And you know, I spend a couple hundred dollars a week on fuel, and it would be nice to have that in my pockets.

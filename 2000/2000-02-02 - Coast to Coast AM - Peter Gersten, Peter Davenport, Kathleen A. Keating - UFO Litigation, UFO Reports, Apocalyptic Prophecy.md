@@ -672,7 +672,7 @@ And you've been doing that for how long?
 Oh, you know, about 10 years in this particular area.
 
 [00:46:15] Art Bell:  
-Ten years.
+10 years.
 
 [00:46:16] Kathleen A. Keating:  
 Yeah. Long enough to know that maybe I shouldn't have gotten into it, but I can't let go of it now. There's just too much there.

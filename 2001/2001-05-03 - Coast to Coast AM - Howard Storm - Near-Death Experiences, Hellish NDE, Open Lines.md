@@ -2138,7 +2138,7 @@ Okay. Hey, I was calling about an experience I had, and I wanted to talk about h
 Sure.
 
 [02:48:36] Caller 22:  
-It was about 10 years ago. I was nineteen years old. I was—
+It was about 10 years ago. I was 19 years old. I was—
 
 [02:48:41] Art Bell:  
 You must be twenty-nine.

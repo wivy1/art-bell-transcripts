@@ -514,7 +514,7 @@ All right. Again, in England, we've got this horrid thing: cows being fed cows. 
 Oh yes, yes, definitely. There's no doubt. I've questioned the U.S. government and a number of veterinarians in the U.S. as far as could dogs and cats develop this disease, not only from eating dogs and cats, but from eating livestock in the U.S. Because the material that's going into the dog and cat food is well, the worst of the worst. And cats in England, there are over a hundred now that have died from this disease.
 
 [00:36:35] Art Bell:  
-Wait, wait, wait, wait! You didn't tell me that before. In England, there are over a hundred cats that have died of what disease?
+Wait, wait, wait, wait! You didn't tell me that before. In England, there are over 100 cats that have died of what disease?
 
 [00:36:43] Ann N. Martin:  
 Mad cow disease. The feline.

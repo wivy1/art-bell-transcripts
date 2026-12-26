@@ -1055,10 +1055,10 @@ Give it again.
 1-800-527-6248.
 
 [01:53:04] Art Bell:  
-And that is that's good. What, twenty-four hours?
+And that is that's good. What, 24 hours?
 
 [01:53:07] Bruce Goldberg:  
-Twenty four hours a day, every dimension, including the soul side.
+24 hours a day, every dimension, including the soul side.
 
 [01:53:11] Art Bell:  
 All right. Good evening. You're on the air with Dr. Goldberg. Where are you, please?

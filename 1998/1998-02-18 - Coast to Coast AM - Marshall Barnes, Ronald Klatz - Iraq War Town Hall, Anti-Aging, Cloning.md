@@ -443,7 +443,7 @@ Maybe a little bit less. You know, I'm always you know I say things that sound p
 I do.
 
 [00:48:42] Ronald Klatz:  
-That was a very popular national magazine. You know, I've been making predictions for the last ten years or so, and I'm always amazed at myself. My wildest predictions turn out to be conservative, and with the benefit of hindsight.
+That was a very popular national magazine. You know, I've been making predictions for the last 10 years or so, and I'm always amazed at myself. My wildest predictions turn out to be conservative, and with the benefit of hindsight.
 
 [00:48:57] Art Bell:  
 All right. Well, I, like much of my audience, I'm 52 now. Will be 53 in June, and in 20 years, I'll just be getting ready to retire. What do I have to look forward to in terms of what genetic therapy could do for me at the autumn of life?
@@ -719,7 +719,7 @@ Possibly.
 Yeah. How common a practice is that on the QT, on the quiet, between physicians and patients in America today?
 
 [01:14:23] Ronald Klatz:  
-Well, twenty years ago, or perhaps even less, it was a very common practice, and I believe that that was probably, I personally believe that was probably one of the major responsibilities of your personal physician to guarantee that you would not suffer needlessly, especially in the very last hours of life. Yes. However, because of the drug paranoia that has been foisted upon the American public by our government.
+Well, 20 years ago, or perhaps even less, it was a very common practice, and I believe that that was probably, I personally believe that was probably one of the major responsibilities of your personal physician to guarantee that you would not suffer needlessly, especially in the very last hours of life. Yes. However, because of the drug paranoia that has been foisted upon the American public by our government.
 
 [01:14:55] Art Bell:  
 Well, you've got that right.

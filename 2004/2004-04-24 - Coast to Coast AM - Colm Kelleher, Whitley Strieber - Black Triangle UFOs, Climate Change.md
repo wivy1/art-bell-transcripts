@@ -367,7 +367,7 @@ Yeah, that sounds like a really spectacular sighting. And it. What year was that
 I knew. I see. I knew you'd ask that. I. I don't remember. It. It could have been.
 
 [00:51:32] Colm Kelleher:  
-Ten years ago.
+10 years ago.
 
 [00:51:33] Art Bell:  
 You know what? About- Ramona will rush in eventually and tell me probably, but yeah, in that range, right?

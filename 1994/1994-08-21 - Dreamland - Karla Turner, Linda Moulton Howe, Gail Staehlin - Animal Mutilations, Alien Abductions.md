@@ -258,10 +258,10 @@ And he watched it, trying to figure out what the object might be-a weather ballo
 Wow. So then, how much time are we talking about?
 
 [00:16:53] Karla Turner:  
-Probably forty-five minutes or so.
+Probably 45 minutes or so.
 
 [00:16:56] Art Bell:  
-Forty-five minutes.
+45 minutes.
 
 [00:16:56] Karla Turner:  
 Yeah, probably somewhere around there. Depends on what time. We'd have to go back and look at, you know, measuring the times. We're just guessing because it was daylight when he went up there. It was almost dark when he turned around.
@@ -878,7 +878,7 @@ Is that correct?
 Yes, that's right.
 
 [01:04:17] Caller 1:  
-Now, what if, say, I was abducted twenty years ago? What are the odds of me receiving a phone call from Mars, collect, and somebody wanting child support? I mean, what you know? If I have a son that's twenty years old on some other planet, what are the odds that I might meet him?
+Now, what if, say, I was abducted 20 years ago? What are the odds of me receiving a phone call from Mars, collect, and somebody wanting child support? I mean, what you know? If I have a son that's 20 years old on some other planet, what are the odds that I might meet him?
 
 [01:04:39] Karla Turner:  
 Well, I think that's a humorous way to look at it, but I don't think you have to worry about it. If you were going to meet him, they'd probably make sure it took place.

@@ -2844,7 +2844,7 @@ Chupacabra.
 Oh, you've got it. All right.
 
 [03:07:31] Caller 43:  
-Okay. Twenty years ago, I worked for the State Department, and my area of expertise was South America. And in researching one of the projects I was going to work on, was in Paraguay. I remember reading some reports about the third generation of the Germans that were in Paraguay.
+Okay. 20 years ago, I worked for the State Department, and my area of expertise was South America. And in researching one of the projects I was going to work on, was in Paraguay. I remember reading some reports about the third generation of the Germans that were in Paraguay.
 
 [03:07:49] Art Bell:  
 Yes.

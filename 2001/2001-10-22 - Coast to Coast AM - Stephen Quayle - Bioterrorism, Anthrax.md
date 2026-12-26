@@ -623,7 +623,7 @@ Well, I think probably because it's again, and this is going to sound pretty off
 Yeah, a lot of people, by the way, who don't believe the good feeling guys on TV are going down to Mexico and buying the antibiotic. I saw a story the other night, and they were going to just start taking the antibiotic. Now that's stupid. Another
 
 [01:06:22] Stephen Quayle:  
-That is stupid. But here's the deal: you can get, and by the way, there are other antibiotics that work on anthrax and bubonic plague, which are both bacterias. For instance, doxycycline, penicillin, pen VK, you know, amoxicillin, a lot of the penicillin derivatives. So Cipro is absolutely not for kids. They don't recommend anyone under 19 take it because it interferes with the growth plates and the child's body, but the other reason is that Cipro is phenomenally expensive. I mean, in the United States and on the internet, goes for four to eight dollars, you know, per pill, and you're talking about needing, according to the experts, sixty days worth twice a day.
+That is stupid. But here's the deal: you can get, and by the way, there are other antibiotics that work on anthrax and bubonic plague, which are both bacterias. For instance, doxycycline, penicillin, pen VK, you know, amoxicillin, a lot of the penicillin derivatives. So Cipro is absolutely not for kids. They don't recommend anyone under 19 take it because it interferes with the growth plates and the child's body, but the other reason is that Cipro is phenomenally expensive. I mean, in the United States and on the internet, goes for four to eight dollars, you know, per pill, and you're talking about needing, according to the experts, 60 days worth twice a day.
 
 [01:07:00] Art Bell:  
 Yeah, very, very expensive.
@@ -1370,7 +1370,7 @@ By I know, no, I know, I understand that. Okay, my question being this: What's c
 I have- I have not seen it. I don't know what you're talking about.
 
 [02:32:03] Caller 15:  
-Okay, real quick, one thing. How come the Russians, when they invaded Afghanistan and killed over a million people, why didn't the Taliban and those people target the Russians? Why are they targeting us?
+Okay, real quick, one thing. How come the Russians, when they invaded Afghanistan and killed over 1 million people, why didn't the Taliban and those people target the Russians? Why are they targeting us?
 
 [02:32:18] Stephen Quayle:  
 Well, that's a good question. First of all, they did target the Russians, and you know they basically wasted a lot of Russians, and you know Russia left Afghanistan. The point is at that time in history, if you think back, you know you had the United States pretty much sponsoring the Afghanistan resistance, the Mujahideen, and the point being is that I think that Bin Laden was biding his time because he knew that in essence he had to deal with the Russians to get them out of there, and then he would be free to take on the United States.

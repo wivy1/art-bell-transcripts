@@ -1193,7 +1193,7 @@ Well, actually, I thought the criticism was rather muted because he said that an
 Well.
 
 [01:57:46] Art Bell:  
-Talk about. I mean, go find another job. Anybody else, throw them in jail for ten years.
+Talk about. I mean, go find another job. Anybody else, throw them in jail for 10 years.
 
 [01:57:51] Caller 19 (Bob):  
 He knows about aberrant behavior and and how you know if if you get away with it as governor you ought to be able to get away with it as president and so you go find another job.

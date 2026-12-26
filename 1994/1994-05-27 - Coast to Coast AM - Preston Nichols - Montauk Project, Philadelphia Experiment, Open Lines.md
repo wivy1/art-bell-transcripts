@@ -2665,7 +2665,7 @@ So by doing what he did, aside from the fact that I believe morally China is a y
 Whenever we make an ultimatum or a request or a demand, and they always win, and this just shows that they can basically do whatever they want, and shows other people in the world.
 
 [02:12:21] Art Bell:  
-Yes, it is for them the final victory, but it's a victory over a policy that should not have been. Look, sir, China has a billion people. In 15 years, China is going to be the world's largest economy.
+Yes, it is for them the final victory, but it's a victory over a policy that should not have been. Look, sir, China has 1 billion people. In 15 years, China is going to be the world's largest economy.
 
 There are certain things that we cannot ignore. Those that that believe me is one of them. We have certain choices in this world. Either we economically, that is, and either we're part of the solution, or in effect, we're going to be part of the problem.
 

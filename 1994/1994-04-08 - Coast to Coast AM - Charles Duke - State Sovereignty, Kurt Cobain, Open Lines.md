@@ -2805,7 +2805,7 @@ Obviously troubled.
 Yes.
 
 [02:58:29] Art Bell:  
-Do you think? Do you think it was because of? Do you think it's success? In other words, what? It's such an ultimate move to make. I love my wife, he said in the note. I love my child. Right. What in God's name? Somebody who's got that much money, that much influence, that much fame, that much going for him. Twenty-seven years old.
+Do you think? Do you think it was because of? Do you think it's success? In other words, what? It's such an ultimate move to make. I love my wife, he said in the note. I love my child. Right. What in God's name? Somebody who's got that much money, that much influence, that much fame, that much going for him. 27 years old.
 
 [02:58:48] Caller 41 (Judd):  
 Yeah. Well, that's really funny because in fact, me and my friends were talking about that tonight. I'm 25 years old, and we were laughing like, why at the pinnacle of your career would you want to do something such as you know as as drastic as that? And I think he he really he he is really against the idea of selling out, meaning being very popular and whatnot. And I think that tonight he probably sold out the worst in the worst way that he ever could, and that's by taking his own life. And I don't think that that was the right decision. I mean, as much money as he made, and as how popular he was with everybody, and he really is a voice of a generation, so to speak, to many people. That I think he copped out in the worst way, and I'm really saddened by that. But at the same time, you know, that's the way it goes, I guess.

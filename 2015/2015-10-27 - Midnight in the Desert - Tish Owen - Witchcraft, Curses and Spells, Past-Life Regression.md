@@ -708,7 +708,7 @@ I caused a lot of trouble with that story. I just want you to know that.
 Is that like in the middle of Nashville?
 
 [00:41:55] Tish Owen:  
-Yeah. Well, it's on the outskirts, but yeah. Now this has been probably ten years ago. I'm going to say it's been ten years ago. Maybe not that long. And so I was, as you can imagine, I was really mad. But you don't tell men with shotguns that you're mad at them.
+Yeah. Well, it's on the outskirts, but yeah. Now this has been probably 10 years ago. I'm going to say it's been ten years ago. Maybe not that long. And so I was, as you can imagine, I was really mad. But you don't tell men with shotguns that you're mad at them.
 
 [00:42:11] Art Bell:  
 No.
@@ -2412,7 +2412,7 @@ Hi, great show,
 Thank you.
 
 [02:11:33] Caller 12 (Scott):  
-So, talking about the out of body experience thing, ten years or so ago, I had a couple of out of body experiences and kept waking up at night, feeling vibrations and stuff, and it scared the horse poo out of me. And so I, one night when I was having these vibrations and it was disturbing my sleep, I sat up in bed and said, "Just leave me alone!" Out loud, and I never had it since then. But then I started having trouble sleeping, where it feels like I'll fall asleep and it's like I'm nodding off, and you talked about feeling like you're falling and waking up from that, and I feel like I'll wake up like I've been nodding off and you know falling type of thing over and over and over again to where I have to take sleeping pills for it. So is that related then to the out of body thing? Do you think or if it
+So, talking about the out of body experience thing, 10 years or so ago, I had a couple of out of body experiences and kept waking up at night, feeling vibrations and stuff, and it scared the horse poo out of me. And so I, one night when I was having these vibrations and it was disturbing my sleep, I sat up in bed and said, "Just leave me alone!" Out loud, and I never had it since then. But then I started having trouble sleeping, where it feels like I'll fall asleep and it's like I'm nodding off, and you talked about feeling like you're falling and waking up from that, and I feel like I'll wake up like I've been nodding off and you know falling type of thing over and over and over again to where I have to take sleeping pills for it. So is that related then to the out of body thing? Do you think or if it
 
 [02:12:34] Tish Owen:  
 I feel like it is.

@@ -416,7 +416,7 @@ Well, we're not quite ready. But what I said in this other context was, it's bee
 Yes, incredible movie. I've seen it several times.
 
 [00:57:47] Richard C. Hoagland:  
-Yeah, that epic journey of one American across the Atlantic paved the way for millions of Americans in 747s and 777s and whatever. And thirty years is all that separated that flight from the 707 or Sputnik. In the same thirty years from Apollo to now, we should have on that learning curve inherited the solar system, and instead we've just been marking time. Why? Because we got an agency called NASA sitting in the middle of the road.
+Yeah, that epic journey of one American across the Atlantic paved the way for millions of Americans in 747s and 777s and whatever. And thirty years is all that separated that flight from the 707 or Sputnik. In the same 30 years from Apollo to now, we should have on that learning curve inherited the solar system, and instead we've just been marking time. Why? Because we got an agency called NASA sitting in the middle of the road.
 
 [00:58:24] Art Bell:  
 Well, why?
@@ -476,7 +476,7 @@ Reach Art Bell in the Kingdom of Nye. From west of the Rockies, dial 1-800-618-8
 We are blessed to have with us two experts on spacecraft, space travel, energy, all the stuff that is really interesting. Richard C. Hoagland needs no introduction to you, I know, and Doctor Eugene Mallove, who's here to talk about energy systems and, no doubt, drives and I don't know about Arthur C. Clarke, Sir Arthur C. Clarke, and lots of other stuff. Hey, listen, I am so excited about this buzz thing. I finally got the photographs up. I don't have time to tell you about it all right now, but go take a look at it. It's on my website. Photographs, anyway. I took some photographs of Ramona on the Buzz. I've been waiting months to tell you about this. Months. We'll get back to cold fusion and the institutions, three of them, I guess, that tested it, and well, for them anyway, it didn't work. Well, maybe I'm jumping the gun a little when I say that it didn't work at these three institutions. Let me rephrase it and see which one is right. The three institutions that said it didn't work, Doctor Mallove.
 
 [01:05:22] Eugene Mallove:  
-Yes. Well, the three institutions that are most noted in the historical record and in the public mind, and certainly the media mind, were MIT, my alma mater, and I was the chief science writer, by the way, at the time of the cold fusion announcement, March 23rd, '89. That's twelve years, by the way, to the day. Well, nice program. MIT, Caltech, okay, on the west coast, east coast, and Harwell Laboratory in England. All three did cold fusion calorimetry experiments. That is the measurement of excess heat.
+Yes. Well, the three institutions that are most noted in the historical record and in the public mind, and certainly the media mind, were MIT, my alma mater, and I was the chief science writer, by the way, at the time of the cold fusion announcement, March 23rd, '89. That's 12 years, by the way, to the day. Well, nice program. MIT, Caltech, okay, on the west coast, east coast, and Harwell Laboratory in England. All three did cold fusion calorimetry experiments. That is the measurement of excess heat.
 
 [01:05:56] Art Bell:  
 Right.
@@ -563,19 +563,19 @@ All right. Well, then I've got another question for you, Doctor, and or Richard.
 Twelve years.
 
 [01:16:01] Art Bell:  
-Twelve years ago. All right. So Pons and Fleischmann, disgusted, I guess, split for Europe.
+12 years ago. All right. So Pons and Fleischmann, disgusted, I guess, split for Europe.
 
 [01:16:05] Eugene Mallove:  
 Right.
 
 [01:16:06] Art Bell:  
-Twelve years have gone by.
+12 years have gone by.
 
 [01:16:07] Richard C. Hoagland:  
 Well, they went.
 
 [01:16:08] Art Bell:  
-So where the hell is the cold fusion gigantic demonstration proving everybody to be a liar? Twelve years. Come on, they could have had it gone by now.
+So where the hell is the cold fusion gigantic demonstration proving everybody to be a liar? 12 years. Come on, they could have had it gone by now.
 
 [01:16:18] Eugene Mallove:  
 All right, please. Let's talk about- Look, right here in my kitchen in Bow, New Hampshire, where I am. I have in my hand the proceedings of the 8th International Conference on Cold Fusion, which was held in Lerici, Italy, last May of 2000. Fair, right?
@@ -587,7 +587,7 @@ Yes.
 This is printed right on the cover by the Italian Physical Society. Now, just because it's the Italian Physical Society doesn't mean it's right or wrong. Okay. I didn't read it. All right. Now, in here, the very first article is by Dr. Michael McKubre of SRI International. Remember, he was funded, and he and others-he was a primary funding-funded cold fusion group by the Electric Power Research Institute. That's the arm of the all the electric utilities which are now frying. Okay. They funded him, and in 1994, they held-they made a final report of the final report of the original experiments and said, "Look, we have proved Pons and Fleischmann. Period. End of story." Now we have further results, even better that show through better processes that have been developed, thanks to Dr. Les Case in New Hampshire, who has a catalytic cold fusion process that does it in high temperature gas, and it's much simpler than the original electrochemical method. Right here on page seven is a beautiful curve. It shows over numerous experiments the absolute correlation of the production of helium, the transmutation of heavy hydrogen from the water to helium. A straight line showing that very high correlations between the production of helium and the excess heat that they've got in those experiments, and it's irrefutable. Okay, fine. All right, now that's the proof of it. Now let's say what. Let's talk about what that means. That one graph, and then I want to switch to another one, which is even more remarkable. What this means is that in every gallon of water, whether it's from the brook, the lake, your snowbank, or your ocean, right? In every gallon of water, there's the equivalent of 300 gallons of gasoline. Period. That's the God's honest truth, and you can get it with no deadly radiation, as you would have if you ever succeeded in hot fusion.
 
 [01:18:36] Art Bell:  
-Where's the machine, Doctor? Not there. Why not? Twelve years. Why not? Because of spirit.
+Where's the machine, Doctor? Not there. Why not? 12 years. Why not? Because of spirit.
 
 [01:18:43] Eugene Mallove:  
 Because of-
@@ -665,7 +665,7 @@ Gentlemen, hold on. Richard, this one's for you. Okay. Okay. It's only fifty. I'
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:24:38] Art Bell:  
-That's got to be my theme. Good morning everybody. I'm Art Bell and this is Coast to Coast AM. Listen here, check out the Buzz on my website. I'm going to be talking more about it next hour. Somebody, I've been getting a million messages. Will it go on gravel? Yes, it will. We have done that on dirt as well. It's really cool, but it's really meant, you know, it's meant for the streets, like bicycles. Except it's got power. Anyway, Doctor Eugene Mallove and Richard C. Hoagland back in a moment. Back now to Doctor Eugene Mallove and Richard C. Hoagland. Doctor Mallove is in New Hampshire. Richard C. Hoagland, the mountains of New Mexico. Electronically, we're all together. And Doctor, he says it again. No machine. Where's the machine? Twelve years since Pons and Fleischmann left the shores, no machine yet, and I just want to clearly understand why not.
+That's got to be my theme. Good morning everybody. I'm Art Bell and this is Coast to Coast AM. Listen here, check out the Buzz on my website. I'm going to be talking more about it next hour. Somebody, I've been getting a million messages. Will it go on gravel? Yes, it will. We have done that on dirt as well. It's really cool, but it's really meant, you know, it's meant for the streets, like bicycles. Except it's got power. Anyway, Doctor Eugene Mallove and Richard C. Hoagland back in a moment. Back now to Doctor Eugene Mallove and Richard C. Hoagland. Doctor Mallove is in New Hampshire. Richard C. Hoagland, the mountains of New Mexico. Electronically, we're all together. And Doctor, he says it again. No machine. Where's the machine? 12 years since Pons and Fleischmann left the shores, no machine yet, and I just want to clearly understand why not.
 
 [01:25:37] Eugene Mallove:  
 All right, we were talking about that. Let me finish. That one company that did receive an offer from Motorola, this is public record, of about $15 million for a buyout. That was cheap, of course. They refused, but that company did not reduce its patented technology, which clearly produced excess heat and sustained heat after death reactions to the 20-watt level with zero input power. They didn't make demonstration cells. The personal computer revolution in 1975 was ignited by a demonstration device computer called Altair. Yeah, and once that was out, instead of selling 800 of these, okay, as the fellow in New Mexico originally thought he would do to save his electronics company, he sold 250 a day. Bill Gates flew in. All the smart boys and girls came flying in and took off when they saw it in their hands. The problem with cold fusion is this: there has been no commercially available demonstration cell for two reasons. One, it's been tough to do it. Two, when a demonstration cell approached significance, the companies typically that had them decided to just sit on it and get rich other ways.
@@ -1283,7 +1283,7 @@ So I am. Let us talk a little bit about this political issue, okay? We have had 
 What?
 
 [02:13:08] Eugene Mallove:  
-Mr. President? Will you please, and that all you have to do, Mr. President, is to announce that you're interested in the topic and that you will investigate. Now, Art and Richard, please. Is that too much to ask for the President of the United States after twelve years?
+Mr. President? Will you please, and that all you have to do, Mr. President, is to announce that you're interested in the topic and that you will investigate. Now, Art and Richard, please. Is that too much to ask for the President of the United States after 12 years?
 
 [02:13:28] Art Bell:  
 You're talking about a guy who wouldn't even say he's interested in solar power or wind power or ocean power or thermal power or.

@@ -1464,7 +1464,7 @@ Very little. In fact, it's a lot more incredible than that. It goes back to crea
 Well, how much of the brain were Adam and Eve using before the apple?
 
 [02:05:24] Carl Edward Baugh:  
-Now, now, we're getting down to serious discussion. You see, before you're born, you lose half your brain cells. Genetically, Art, you and I produced two hundred billion brain cells. What
+Now, now, we're getting down to serious discussion. You see, before you're born, you lose half your brain cells. Genetically, Art, you and I produced 200 billion brain cells. What
 
 [02:05:39] Art Bell:  
 If Adam was so damn smart? What? Why did he take the bite?
@@ -1476,7 +1476,7 @@ Because he had a choice, and he made the wrong choice.
 I know, but if he was using so much of his brain,
 
 [02:05:48] Carl Edward Baugh:  
-He wasn't using much of it at that time. But it was there for him to use. All two hundred billion brain cells, each with an average of fifty thousand neuron connections to other brain cells. So what that actually means is, when you add, when you multiply all the factors, that gives you eight billion quadrillion years to use your brain capacity, and now a publishing neurologist at the University of Arizona has found that every one of those neuron connections has the potential computing potential of a desktop computer, desktop, not laptop, meaning that that brain that we have, were it not for the rest of the body dying off so early, that brain that we have was designed to go on forever, assimilating information and functioning.
+He wasn't using much of it at that time. But it was there for him to use. All 200 billion brain cells, each with an average of fifty thousand neuron connections to other brain cells. So what that actually means is, when you add, when you multiply all the factors, that gives you eight billion quadrillion years to use your brain capacity, and now a publishing neurologist at the University of Arizona has found that every one of those neuron connections has the potential computing potential of a desktop computer, desktop, not laptop, meaning that that brain that we have, were it not for the rest of the body dying off so early, that brain that we have was designed to go on forever, assimilating information and functioning.
 
 [02:06:40] Art Bell:  
 Too bad our bodies are not. Doctor, hold on. We're at the top of the hour. I promise we'll be more into the phones this coming hour from the High Desert. I'm Art Bell. This is Coast.

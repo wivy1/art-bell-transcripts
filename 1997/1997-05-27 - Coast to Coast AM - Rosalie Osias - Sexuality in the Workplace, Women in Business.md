@@ -2092,7 +2092,7 @@ Grabbing my breasts?
 Oh. Well, you know, I may have been a little different than you. If he would have grabbed my breasts, I would have grabbed something of his also. I believe you should fight a tiger with another tiger, and not run away and be scared. If you would have done that to him, I'm sure that he would have backed off very, very quickly.
 
 [02:37:31] Caller 16 (Katie):  
-Twenty years later, I know that.
+20 years later, I know that.
 
 [02:37:36] Art Bell:  
 All right, you two. Let us move on. Thanks for the call. Wildcard line. You're on the air with Rosalie Osias. Hello.

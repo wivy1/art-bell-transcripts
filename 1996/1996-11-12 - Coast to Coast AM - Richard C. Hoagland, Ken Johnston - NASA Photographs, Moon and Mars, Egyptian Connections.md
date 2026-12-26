@@ -479,7 +479,7 @@ Well, the thing that was so interesting to me is that there we are at Cape Canav
 Well, why don't you answer that yourself? What in that is so offending that they would do that, Richard?
 
 [00:58:56] Richard C. Hoagland:  
-It's the truth. It's Brookings. It's what the Brookings report twenty years ago was highlighting, more than thirty years ago, which was this official NASA study commissioned when NASA was first formed, which basically forecast that at some point, as part of NASA's future activities from the perspective of 1959, that the agency might find evidence of ruins or actual intelligent beings elsewhere in the solar system, and then the same report, as we've said on the show many, many, many times, except for the folks in Chicago, it recommended that NASA not tell us if, in fact, it found such evidence, because it said there would be several major social groups that would be extremely disenchanted and disturbed by such information.
+It's the truth. It's Brookings. It's what the Brookings report 20 years ago was highlighting, more than thirty years ago, which was this official NASA study commissioned when NASA was first formed, which basically forecast that at some point, as part of NASA's future activities from the perspective of 1959, that the agency might find evidence of ruins or actual intelligent beings elsewhere in the solar system, and then the same report, as we've said on the show many, many, many times, except for the folks in Chicago, it recommended that NASA not tell us if, in fact, it found such evidence, because it said there would be several major social groups that would be extremely disenchanted and disturbed by such information.
 
 [00:59:47] Art Bell:  
 I agree with that, as you know.

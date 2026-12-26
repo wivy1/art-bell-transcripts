@@ -922,7 +922,7 @@ Sure, sure. The first part of your question, you know, is renewable energy enoug
 Okay, let's go to Bruce in Los Angeles. You're on the air with Dr. Ekwurzel.
 
 [02:23:43] Caller 19 (Bruce):  
-Yeah, doctor. They may be looking at it, but not doing anything about it because Iran and North Korea already have the nuclear bombs. Anyway, you mentioned scientific credibility. This has nothing to do with science, in my opinion. You mentioned satellites. We had satellites back in '75, which actually is 30 years ago that you had mentioned. Ironically, thirty years ago, we had all of the same players and institutions talking about global cooling and the next ice age, including the institution where you got your doctorate, Lamont-Doherty Earth Observatory at Columbia in 1998. Correct.
+Yeah, doctor. They may be looking at it, but not doing anything about it because Iran and North Korea already have the nuclear bombs. Anyway, you mentioned scientific credibility. This has nothing to do with science, in my opinion. You mentioned satellites. We had satellites back in '75, which actually is 30 years ago that you had mentioned. Ironically, 30 years ago, we had all of the same players and institutions talking about global cooling and the next ice age, including the institution where you got your doctorate, Lamont-Doherty Earth Observatory at Columbia in 1998. Correct.
 
 [02:24:24] Brenda Ekwurzel:  
 What we have is that there was a blip in recording some of the scientific research in some media articles, and then the scientific. If you follow all the journal articles, then that was resoundingly rejected by the scientific community.

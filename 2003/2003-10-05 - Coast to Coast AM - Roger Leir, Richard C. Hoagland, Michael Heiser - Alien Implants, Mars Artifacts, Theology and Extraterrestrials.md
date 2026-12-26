@@ -1985,7 +1985,7 @@ So what?
 We're not saying. You know, I'll speak for myself. I think Richard would agree, but we're not saying that the group that would be upset by this has gone away. What we are saying is that it's smaller.
 
 [01:56:58] Art Bell:  
-What What about the fundamentalist outlook has changed forty years ago to now?
+What What about the fundamentalist outlook has changed 40 years ago to now?
 
 [01:57:04] Michael Heiser:  
 I would say very little.

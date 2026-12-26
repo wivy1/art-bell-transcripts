@@ -59,7 +59,7 @@ By the way, well, my father smoked until he was about sixty-five and died twenty
 Eighty-seven. All right, that's a pretty damn good life.
 
 [00:07:35] Wayne Green:  
-The last ten years, run an oxygen bottle.
+The last 10 years, run an oxygen bottle.
 
 [00:07:38] Art Bell:  
 No, that's not so good.

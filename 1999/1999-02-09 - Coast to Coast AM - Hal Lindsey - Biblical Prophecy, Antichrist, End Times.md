@@ -1949,7 +1949,7 @@ And my name is Nancy. I called for another reason, but I had heard you speak ear
 Oh.
 
 [02:11:04] Caller 10 (Nancy):  
-So I had the belief in the Lord that I was going to go to see the Lord. I didn't think about demons or devils, or I just knew that I was going to see Jesus and be with Him. And where I went was so horrible, and I had searched when I came out of that, and for at least ten years for other people that had experienced these same things. And it wasn't until last week I heard you speak of this.
+So I had the belief in the Lord that I was going to go to see the Lord. I didn't think about demons or devils, or I just knew that I was going to see Jesus and be with Him. And where I went was so horrible, and I had searched when I came out of that, and for at least 10 years for other people that had experienced these same things. And it wasn't until last week I heard you speak of this.
 
 [02:11:31] Art Bell:  
 Yes, you don't find them because they don't talk about them.

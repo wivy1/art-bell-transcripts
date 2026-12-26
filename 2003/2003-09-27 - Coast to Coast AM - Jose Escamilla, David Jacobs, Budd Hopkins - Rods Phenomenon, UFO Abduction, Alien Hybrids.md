@@ -994,7 +994,7 @@ How long have they been going on?
 Well, if if this is intergenerational, what that means is that if a non-abductee you know marries a an abductee, then and they have four children, all four children will be abductees from what we've been able to tell, at least close to it. And so it's not normal genetics. It's sort of abnormal genetics. It's not like you know two will be and two won't be and all that sort of luck of the draw.
 
 [01:50:45] Art Bell:  
-We ever do the numbers on that one? It's kind of like putting a penny away and then doubling it every day. I forget what it is, but in forty five days or something, you're a millionaire.
+We ever do the numbers on that one? It's kind of like putting a penny away and then doubling it every day. I forget what it is, but in 45 days or something, you're a millionaire.
 
 [01:50:54] David Jacobs:  
 You're right. That's exactly it.

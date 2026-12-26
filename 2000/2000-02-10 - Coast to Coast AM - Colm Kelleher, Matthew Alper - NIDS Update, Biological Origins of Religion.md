@@ -513,7 +513,7 @@ No, no. It was just a strange combination of events, which is pretty much the st
 I mean, you don't just like get to Africa, or you don't go there to smuggle trucks. No,
 
 [01:01:46] Matthew Alper:  
-I was I was a fifth grade teacher at the time, and I decided that I needed to get away. I didn't really know what I wanted to do with my life, so I actually was able to convince a friend into coming along with me on an overland trip that would cross the continent of Africa with about twelve other people who were much more organized and responsible than we were. And about three months, four months into the trip, a I decided I wanted my independence because I felt that they were just rushing through the continent and there were more things I wanted to see.
+I was I was a fifth grade teacher at the time, and I decided that I needed to get away. I didn't really know what I wanted to do with my life, so I actually was able to convince a friend into coming along with me on an overland trip that would cross the continent of Africa with about 12 other people who were much more organized and responsible than we were. And about three months, four months into the trip, a I decided I wanted my independence because I felt that they were just rushing through the continent and there were more things I wanted to see.
 
 [01:02:21] Art Bell:  
 I know tourists stink.

@@ -838,7 +838,7 @@ Okay, so kid behind me, he puts the seat up. I don't know this, and I sit down. 
 Oh, I bet it did.
 
 [00:47:09] Caller 13 (Bob):  
-But I didn't want the kid to know it. Oh. I didn't want to give him the satisfaction of knowing. So I just put the seat down, sat down, and the pain got so bad, I put my head down on the desk and passed out. Next thing I knew, I came to. Could have been maybe five, ten minutes later. I think it was ten minutes later.
+But I didn't want the kid to know it. Oh. I didn't want to give him the satisfaction of knowing. So I just put the seat down, sat down, and the pain got so bad, I put my head down on the desk and passed out. Next thing I knew, I came to. Could have been maybe five, ten minutes later. I think it was 10 minutes later.
 
 [00:47:26] Art Bell:  
 Yes.

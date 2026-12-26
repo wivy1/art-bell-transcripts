@@ -1203,7 +1203,7 @@ There's a somebody sent this to me. Psychic News. Have you ever heard of that?
 Oh yes, I've been interviewed in Psychic News and many times.
 
 [01:28:08] Art Bell:  
-All right, it's the spiritualist newspaper with a hundred thousand readers. And I'm looking at a headline here. It says Vatican stands by spirit communication. Pope hears taped dead talks. Electronic voice phenomenon now accepted without reserve by the Vatican.
+All right, it's the spiritualist newspaper with 100,000 readers. And I'm looking at a headline here. It says Vatican stands by spirit communication. Pope hears taped dead talks. Electronic voice phenomenon now accepted without reserve by the Vatican.
 
 [01:28:23] James Van Praagh:  
 Interesting. I haven't seen that one. That's very interesting. We're going to see more of it.

@@ -62,7 +62,7 @@ Oh, there's a lot of guns.
 I've got my own share. Yep. And I think people do not have very much of an understanding of when they may and when they may not use a gun. State to state now, in a lot of the western states, some eastern, even in Florida, you can take a short course and carry a concealed weapon. But even that aside, millions of guns. How many guns are in America?
 
 [00:08:13] Alexander Jason:  
-Oh, I think there's more than a hundred million. I don't know. No one, no one really knows, but there's at least a hundred million guns sitting in homes,
+Oh, I think there's more than a hundred million. I don't know. No one, no one really knows, but there's at least 100 million guns sitting in homes,
 
 [00:08:21] Art Bell:  
 And we have a lot of shootings in America. So I guess that keeps people like you very busy. But for the listeners of this program, I would like them to know when they can and when they can't use deadly force.
@@ -1243,7 +1243,7 @@ It's what the bullet does.
 That's the important thing. That's correct. And earlier you were talking about the separation of the jacket and the core of the bullet. And Corbin has the. This is the first time I've ever heard anybody say that Evan Marshall is a hoax.
 
 [01:49:32] Alexander Jason:  
-Oh, I know. I know him for twenty years or something like that.
+Oh, I know. I know him for 20 years or something like that.
 
 [01:49:35] Caller 7 (Kevin):  
 You've known Evan Marshall for 20 years?
@@ -1477,7 +1477,7 @@ Okay.
 All right, one more hour. It is. My guest is Alex Jason. He's in the Bay Area, and he'll be back one more hour of this expert guesting. I guess that's what you'd call it. I don't know about that last call. Yeah, call him back. Come back here and get this head. this part of this head. Yuck. Not my kind of work. Ladies and gentlemen, stay right where you are. It keeps coming from the high desert. I'm Art Bell.
 
 [02:06:31] Art Bell:  
-It absolutely is. Good morning. A riveting program. Alexander Jason is my guest, and he is an expert, a certified senior crime scene analyst, was an investigator, police officer in San Francisco, qualified expert witness, has a background that would take me the next ten minutes to read, and we're talking about the use of deadly force when you can, when you can't, and attendant issues. Well, all right, Alex. Here, I've got a couple of faxes I want to read. All right. Art, Alex stated that using deadly force against your wife's ex-boyfriend was a different matter. My question is as follows: My wife-to-be's ex came to the house and just walked in. I didn't know him at the time. She was asleep on the couch. Now, if I would have had a gun and I had shot him, would I have gone to jail for murder?
+It absolutely is. Good morning. A riveting program. Alexander Jason is my guest, and he is an expert, a certified senior crime scene analyst, was an investigator, police officer in San Francisco, qualified expert witness, has a background that would take me the next 10 minutes to read, and we're talking about the use of deadly force when you can, when you can't, and attendant issues. Well, all right, Alex. Here, I've got a couple of faxes I want to read. All right. Art, Alex stated that using deadly force against your wife's ex-boyfriend was a different matter. My question is as follows: My wife-to-be's ex came to the house and just walked in. I didn't know him at the time. She was asleep on the couch. Now, if I would have had a gun and I had shot him, would I have gone to jail for murder?
 
 [02:07:40] Alexander Jason:  
 I don't know to give you a specific answer to that specific question. It depends on your state, state laws about that sort of thing. But what I was saying was, if some an intruder comes into your house, who's perceived to be a criminal, and it has criminal intent to burglarize your house or rob you or kill you,

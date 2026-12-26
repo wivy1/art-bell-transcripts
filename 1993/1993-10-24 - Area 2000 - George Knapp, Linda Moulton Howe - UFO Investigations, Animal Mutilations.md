@@ -1242,7 +1242,7 @@ But you were talking about a case of evidence for extraterrestrials. I think a l
 
 For example, our galaxy, the Milky Way galaxy, is a just a couple hundred thousand light-years in diameter, and we're in a what they call a local group of galaxies, which is 300 million light-years in diameter.
 
-Now, outside of this local group of galaxies, which is about 20 galaxies, there's a big void of space. But then you come across these galaxy clusters, which are clusters of the galaxies, like the Virgo Cluster that has a thousand galaxies in it.
+Now, outside of this local group of galaxies, which is about 20 galaxies, there's a big void of space. But then you come across these galaxy clusters, which are clusters of the galaxies, like the Virgo Cluster that has 1,000 galaxies in it.
 
 [01:40:08] Art Bell:  
 All right, you're doing a Carl Sagan to us. Where are you headed here?

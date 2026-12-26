@@ -1058,7 +1058,7 @@ All right, just, just one second Randolph. Where are you calling from, my friend
 All right. Uh. Alright. Well, listen on the air. Uh, Randolph, go ahead.
 
 [01:27:10] Randolph Winters:  
-We got, OK. I got a call a few years ago, uh, from a man who says, uh, my name's not important - if you want to see some NASA film footage, come to this address this afternoon at three o'clock. And, uh, I did, I showed up there. It was at a building, come around and parked in the back the way I was told, walked in, it was a dark room with a bunch of chairs - man said sit down, have your seat, we'll start in just a moment. And I looked around the room, there was about fifteen other people in there - none of whom that I knew. A film was played for us, it was about 10 minutes long, which showed one of our Apollo missions, uh, in a camera that was attached to the Apollo craft as it was leaving the Moon. And, on the film, what we saw were disks flying up around the Moon, and following the Apollo ship. Clearly disks! And, uh, the movie stopped, a voice in the back of the room says, uh, this is the NASA film clip that they don't want you to see, thank you for coming, and, uh, good-bye!
+We got, OK. I got a call a few years ago, uh, from a man who says, uh, my name's not important - if you want to see some NASA film footage, come to this address this afternoon at three o'clock. And, uh, I did, I showed up there. It was at a building, come around and parked in the back the way I was told, walked in, it was a dark room with a bunch of chairs - man said sit down, have your seat, we'll start in just a moment. And I looked around the room, there was about 15 other people in there - none of whom that I knew. A film was played for us, it was about 10 minutes long, which showed one of our Apollo missions, uh, in a camera that was attached to the Apollo craft as it was leaving the Moon. And, on the film, what we saw were disks flying up around the Moon, and following the Apollo ship. Clearly disks! And, uh, the movie stopped, a voice in the back of the room says, uh, this is the NASA film clip that they don't want you to see, thank you for coming, and, uh, good-bye!
 
 [01:28:32] Randolph Winters:  
 I still don't know who it was that invited me to that, and we weren't given any copies of it, but, uh, it, uh, this sort of thing I think happens frequently on the NASA missions, and uh, but they don't go public with it.
@@ -1136,7 +1136,7 @@ You do?
 Yeah, I do.
 
 [01:32:23] Randolph Winters:  
-They were given to me about, a, ten years ago, at a quiet, conversational lunch with a CIA agent, and a.
+They were given to me about, a, 10 years ago, at a quiet, conversational lunch with a CIA agent, and a.
 
 [01:32:32] Art Bell:  
 A quiet conversational lunch with a CIA agent. Right.

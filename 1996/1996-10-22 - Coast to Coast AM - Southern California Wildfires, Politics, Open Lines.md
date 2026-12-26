@@ -3801,7 +3801,7 @@ No, no,
 You're dead, no matter what you do.
 
 [02:45:10] Caller 52 (Rittmeister Gerhard) (recording):  
-The two hands are relatively close together. However, they are pointing in absolutely different directions. See, we need a Republican president to go with a Republican Congress, so we can undo the damage that has been done to this country, the damage that has been done to our Constitution by forty years.
+The two hands are relatively close together. However, they are pointing in absolutely different directions. See, we need a Republican president to go with a Republican Congress, so we can undo the damage that has been done to this country, the damage that has been done to our Constitution by 40 years.
 
 [02:45:33] Art Bell (recording):  
 What what damage? What damage would you are you referring to?

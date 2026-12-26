@@ -610,7 +610,7 @@ Now the hot fusion people who have had billions of dollars spent on their proces
 What do you mean by hot fusion?
 
 [01:03:09] Eugene Mallove:  
-All right, for fifty years.
+All right, for 50 years.
 
 [01:03:11] George Noory:  
 And don't get too technical. All right,
@@ -1465,7 +1465,7 @@ The astronomer Halton Arp has seen them. He's photographed them, and he's brough
 Is the Big Fizzle?
 
 [02:42:33] Eugene Mallove:  
-It's a Big Fizzle. This doesn't surprise me at all because, after all, a scientific establishment that dumps on cold fusion the way this one did, that buys fictions for over eighty years, such as special relativity, which has so many problems. In addition to the fact that it does have efficacy and goodness, in some of its formulas do do describe some things that are happening, but it's not the full picture.
+It's a Big Fizzle. This doesn't surprise me at all because, after all, a scientific establishment that dumps on cold fusion the way this one did, that buys fictions for over 80 years, such as special relativity, which has so many problems. In addition to the fact that it does have efficacy and goodness, in some of its formulas do do describe some things that are happening, but it's not the full picture.
 
 [02:43:06] George Noory:  
 Well, I've always I've always wondered, Doctor Mallove, about the Big Bang. They always say that something exploded.

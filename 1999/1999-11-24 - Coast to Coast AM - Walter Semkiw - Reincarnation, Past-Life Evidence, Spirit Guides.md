@@ -1480,7 +1480,7 @@ Yeah, where the planets are when you're born basically makes up your natal horos
 Oh yes, and they move on.
 
 [02:08:48] Walter Semkiw:  
-Right, and so they make angles, and in the same way that I sort of got into this reincarnation stuff by accident, I got into the astrology stuff by accident. And over the last twenty years or so, I've watched the transits, and they seem to work well. I went and saw James Van Praagh last weekend here in San Francisco, and he was communicating a message from a boy or young man who committed suicide.
+Right, and so they make angles, and in the same way that I sort of got into this reincarnation stuff by accident, I got into the astrology stuff by accident. And over the last 20 years or so, I've watched the transits, and they seem to work well. I went and saw James Van Praagh last weekend here in San Francisco, and he was communicating a message from a boy or young man who committed suicide.
 
 [02:09:15] Art Bell:  
 Yes,

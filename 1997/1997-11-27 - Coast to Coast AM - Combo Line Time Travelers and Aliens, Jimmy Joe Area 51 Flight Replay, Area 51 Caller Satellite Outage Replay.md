@@ -1783,7 +1783,7 @@ That's all right. I we understand. Plus you're retired, so I mean you're aging n
 Twenty years.
 
 [01:32:32] Art Bell:  
-Twenty years. You were a man in black.
+20 years. You were a man in black.
 
 [01:32:34] Caller 17 (Leroy Brown):  
 No, I was a C4I personnel. I really don't want to give my rank, but that's what I did.
@@ -2194,7 +2194,7 @@ What am I?
 Yep.
 
 [01:45:26] Caller 20:  
-I worked for the government for right around sixteen years or so.
+I worked for the government for right around 16 years or so.
 
 [01:45:30] Art Bell:  
 What aspect of the government?
@@ -3967,7 +3967,7 @@ You're going to love this, Art. I can tell you what the event is at the end of t
 You're right. I'm going to love this. What is it?
 
 [02:49:04] Caller 32 (Steve):  
-At the end of the quickening, which the Supreme Commandant calls the acceleration, there will be on July 20, 1998, a revealing of what happened twelve years earlier than that. That will be followed by a deceleration, and all of this is to begin on January 1, 1998. And the thing is, is that once it's revealed, it will negate all religions to the realm of superstitions. And
+At the end of the quickening, which the Supreme Commandant calls the acceleration, there will be on July 20, 1998, a revealing of what happened 12 years earlier than that. That will be followed by a deceleration, and all of this is to begin on January 1, 1998. And the thing is, is that once it's revealed, it will negate all religions to the realm of superstitions. And
 
 [02:49:37] Art Bell:  
 The only thing that I could imagine that could do that would be absolute evidence that the God of the Bible did not create us, but rather that other others did.

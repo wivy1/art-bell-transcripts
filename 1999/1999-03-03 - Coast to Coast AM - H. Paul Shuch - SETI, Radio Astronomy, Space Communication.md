@@ -571,7 +571,7 @@ Only if they have a warped sense of humor that we do.
 What is the best shot that we've got? If we imagine a civilization roughly in the same period of development as we are in right now, with regard to radio and television and microwave communications, the best shot would be what?
 
 [01:03:28] H. Paul Shuch:  
-Our most detectable signals during the fifty years or so that we have been radiating suitable signals for interstellar detection our best candidates, were our Cold War over the horizon search radars.
+Our most detectable signals during the 50 years or so that we have been radiating suitable signals for interstellar detection our best candidates, were our Cold War over the horizon search radars.
 
 [01:03:40] Art Bell:  
 Ah.
@@ -613,7 +613,7 @@ Thank you, Art. Before the break, we were talking about Project Phoenix, which w
 And of course, Phoenix, the symbol of rising from the ashes.
 
 [01:08:07] H. Paul Shuch:  
-Yes, it was beautiful symbolism. The name I think was very aptly chosen by our friends in California. The limitation to this wonderful science is when you do a targeted search, you're looking at only specific individual stars with very high gain, very narrow beam width antennas, and that means that if you guess wrong, if you're looking at a star and there's another star right next door with signals emanating from it, you'll miss those signals. That's inevitable. So you go through your list and you hope you picked right, and when you're done, when they're done with their list of a thousand stars, they will have looked with great sensitivity at one millionth of 1% of all the good candidate stars in our galaxy alone.
+Yes, it was beautiful symbolism. The name I think was very aptly chosen by our friends in California. The limitation to this wonderful science is when you do a targeted search, you're looking at only specific individual stars with very high gain, very narrow beam width antennas, and that means that if you guess wrong, if you're looking at a star and there's another star right next door with signals emanating from it, you'll miss those signals. That's inevitable. So you go through your list and you hope you picked right, and when you're done, when they're done with their list of 1,000 stars, they will have looked with great sensitivity at one millionth of 1% of all the good candidate stars in our galaxy alone.
 
 [01:08:52] Art Bell:  
 Wow, one millionth of 1%?
@@ -1873,7 +1873,7 @@ Well, first of all, Andy, if that information comes out, it won't come from the 
 Exactly. Exactly.
 
 [02:37:43] H. Paul Shuch:  
-In terms of when, I believe that SETI is at a crossroads right now. We have the technology to do a thorough search. If we are willing to devote the resources and the time, it'll probably take about twenty years or so to completely survey the sky.
+In terms of when, I believe that SETI is at a crossroads right now. We have the technology to do a thorough search. If we are willing to devote the resources and the time, it'll probably take about 20 years or so to completely survey the sky.
 
 [02:38:01] Caller 7 (Andy):  
 Fascinating.

@@ -51,7 +51,7 @@ How old was this somebody?
 This gentleman was about - what he looked like, he was about 40 years of age.
 
 [00:22:02] Art Bell:  
-Forty years of age, and you had to go show him how to pump gas.
+40 years of age, and you had to go show him how to pump gas.
 
 [00:22:04] Caller 1 (Teresa):  
 I had to show him how to do it. Obviously, first I went on the intercom, told him how to do it: lift the red lever, push the button, blah blah blah. He did not know how to do it. I had to go out. I was getting frustrated. It's like, haven't you ever pumped gas before? He said, "No, no big deal." So he pumped his gas. Came into the gas station. He took out, and you've got to understand something here. I've got this all on tape. Okay.

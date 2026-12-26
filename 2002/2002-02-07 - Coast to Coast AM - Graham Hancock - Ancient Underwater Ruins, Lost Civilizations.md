@@ -999,7 +999,7 @@ Well, yes. In the case of India, it's just rather charming and Zahi was from-
 Egypt.
 
 [01:45:24] Graham Hancock:  
-It's just rather charming and slow-moving. It's the sort of worst of British bureaucracy, tinged with sort of fifty years of the worst of Indian bureaucracy as well, and everything just takes a long time to happen. But in a very nice, polite way, and as long as you're patient, and there's no reason not to be patient with India because it's one of the oldest countries in the world. As long as you're patient, you will eventually get to do what you want to do, and that I did. Dived on this structure, filmed it, and we are returning there in a month's time with a full-scale expedition, again jointly with the National Institute of Oceanography, but with a lot of technical divers from Britain, in order to survey the other 27 structures that have been found nearby.
+It's just rather charming and slow-moving. It's the sort of worst of British bureaucracy, tinged with sort of 50 years of the worst of Indian bureaucracy as well, and everything just takes a long time to happen. But in a very nice, polite way, and as long as you're patient, and there's no reason not to be patient with India because it's one of the oldest countries in the world. As long as you're patient, you will eventually get to do what you want to do, and that I did. Dived on this structure, filmed it, and we are returning there in a month's time with a full-scale expedition, again jointly with the National Institute of Oceanography, but with a lot of technical divers from Britain, in order to survey the other 27 structures that have been found nearby.
 
 [01:46:12] Art Bell:  
 Oh my goodness!

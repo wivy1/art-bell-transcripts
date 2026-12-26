@@ -867,7 +867,7 @@ Well, intelligent life in our nearby sector of the galaxy. That's what the Terre
 That's still quite a few.
 
 [01:21:56] Michio Kaku:  
-Right? However, in the galaxy, the Milky Way galaxy has a hundred billion stars, and we believe that about half of them, up to half, may have solar systems. The other half are probably double stars and therefore uninteresting. But perhaps half of the hundred billion stars in our own backyard have planetary systems, of which maybe 10% have Earth-like planets.
+Right? However, in the galaxy, the Milky Way galaxy has 100 billion stars, and we believe that about half of them, up to half, may have solar systems. The other half are probably double stars and therefore uninteresting. But perhaps half of the hundred billion stars in our own backyard have planetary systems, of which maybe 10% have Earth-like planets.
 
 [01:22:19] Art Bell:  
 Why are the double stars uninteresting?
@@ -1844,13 +1844,13 @@ I think 100%. I bet the house on it.
 Well, I guess in a way you might be. You might be. Well, I mean, if you look at string theory, it almost, with the alternate universes, it almost demands it.
 
 [02:42:45] Michio Kaku:  
-That's right. You know, you can count the number of stars in the visible universe. There are a hundred billion stars in our galaxy.
+That's right. You know, you can count the number of stars in the visible universe. There are 100 billion stars in our galaxy.
 
 [02:42:51] Art Bell:  
 Yes.
 
 [02:42:52] Michio Kaku:  
-And we've counted. There are a hundred billion galaxies in the visible universe. So the entire universe consists of 10,000 billion billion stars. That is the total number of stars in the visible universe, as seen by astronomers. And it's hard to believe that we're the only ones with intelligent life on it among these one hundred billion times one hundred billion stars in a universe. And plus, if we have a multiverse of universes, many of these universes in the multiverse have stable DNA. They have autocatalytic self-replicating molecules like DNA, and they would have life forms on them too.
+And we've counted. There are 100 billion galaxies in the visible universe. So the entire universe consists of 10,000 billion billion stars. That is the total number of stars in the visible universe, as seen by astronomers. And it's hard to believe that we're the only ones with intelligent life on it among these one hundred billion times one hundred billion stars in a universe. And plus, if we have a multiverse of universes, many of these universes in the multiverse have stable DNA. They have autocatalytic self-replicating molecules like DNA, and they would have life forms on them too.
 
 [02:43:29] Art Bell:  
 The numbers almost seem with multiverses. The numbers go beyond calculation. Almost.

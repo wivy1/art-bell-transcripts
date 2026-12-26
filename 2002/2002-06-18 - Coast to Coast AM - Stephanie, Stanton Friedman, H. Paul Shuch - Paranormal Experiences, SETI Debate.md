@@ -1096,7 +1096,7 @@ As far as I've been able to find, they haven't looked yet.
 Excuse me, Doctor.
 
 [01:07:09] H. Paul Shuch:  
-Well, let me emphasize, Ben. There are two different approaches to doing SETI research. NASA SETI had a two-pronged program involving what's called a targeted search and also a sky survey technique. Now, the targeted search looks specifically with very narrow beam, very high gain antennas at particular candidate stars, and our friends at the SETI Institute in California have been using the Arecibo radio telescope to do one of the world's most powerful targeted searches, but with a catalog of a thousand stars.
+Well, let me emphasize, Ben. There are two different approaches to doing SETI research. NASA SETI had a two-pronged program involving what's called a targeted search and also a sky survey technique. Now, the targeted search looks specifically with very narrow beam, very high gain antennas at particular candidate stars, and our friends at the SETI Institute in California have been using the Arecibo radio telescope to do one of the world's most powerful targeted searches, but with a catalog of 1,000 stars.
 
 [01:07:41] Art Bell:  
 Narrow, right?
@@ -1640,7 +1640,7 @@ And we also, but we also found out, and here's the key thing, that those calcula
 All right. Let me quickly read from abcnews dot com. Astronomers may have found hints of a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star that appears to be shoving comets toward the inner solar system from an orbit three trillion miles away. This comes from two teams of scientists, one in England, one at the University of Louisiana at Lafayette, independently report this conclusion based on the highly elliptical orbits of so-called long period comets that originate from an icy cloud of debris far, far beyond Pluto. "We were driven to this by rejecting everything else we could think of," according to the University of Louisiana physicist Daniel Whitmire.
 
 [01:50:19] H. Paul Shuch:  
-Well, that's interesting, Art, because that's consistent with the Nemesis theory that's been articulated for the last twenty-five years or so by Muller at the University of California at Berkeley.
+Well, that's interesting, Art, because that's consistent with the Nemesis theory that's been articulated for the last 25 years or so by Muller at the University of California at Berkeley.
 
 [01:50:29] Art Bell:  
 Yeah.
@@ -1883,7 +1883,7 @@ All right, hold, both of you hold on. You agreeers, you hold on. I'm Art Bell fr
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:05:33] Art Bell:  
-These are two great men in their own fields: a nuclear physicist, Stanton Friedman, and Dr. Paul Shuch, who is headed. He has been head of the SETI League and continues to be involved in the SETI League. And they both, frankly, have a great deal in common. In fact, really, all three of us have a great deal in common in terms of what we're looking for, what we imagine might be true. So, what I think I'll do is to begin opening the phone lines for the audience and let them field your questions. That's coming right up. By the way, when I'm in the next hour, two a.m. Pacific time, in about I don't know forty-seven minutes or so from now, I will be myself radiating heavily on thirty-eight thirty on the seventy-five meter ham band. That's three eight three zero thirty-eight thirty on the seventy-five meter ham band. You might find it very very interesting. Ham radio is an awful lot of fun, as the good doctor I'm sure would would tell you, isn't it, doctor?
+These are two great men in their own fields: a nuclear physicist, Stanton Friedman, and Dr. Paul Shuch, who is headed. He has been head of the SETI League and continues to be involved in the SETI League. And they both, frankly, have a great deal in common. In fact, really, all three of us have a great deal in common in terms of what we're looking for, what we imagine might be true. So, what I think I'll do is to begin opening the phone lines for the audience and let them field your questions. That's coming right up. By the way, when I'm in the next hour, two a.m. Pacific time, in about I don't know 47 minutes or so from now, I will be myself radiating heavily on thirty-eight thirty on the seventy-five meter ham band. That's three eight three zero thirty-eight thirty on the seventy-five meter ham band. You might find it very very interesting. Ham radio is an awful lot of fun, as the good doctor I'm sure would would tell you, isn't it, doctor?
 
 [02:06:41] H. Paul Shuch:  
 Oh, absolutely. Ham radio is a training ground for all kinds of technological careers. I mean, you and I got our start in ham radio, and look where it's taken us.

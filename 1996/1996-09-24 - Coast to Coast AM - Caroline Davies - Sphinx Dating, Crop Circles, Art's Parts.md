@@ -2276,7 +2276,7 @@ I've also wondered. There have obviously been excavations around the structure. 
 Well, not so much. All right, sir. Not so much the dating, but the items within the secret chambers lying below the Sphinx. What do you think may lie below the Sphinx, Caroline?
 
 [02:19:47] Caroline Davies:  
-I know that there are an enormous amount of tunnels and chambers under the Giza Plateau. Edgar Cayce and many other mystics and seers have predicted that the you know infamous Hall of Records are underneath the Sphinx area. I think that when you think about the changing sands of time, and when you think about the ditch that only takes twenty years to be filled with sand.
+I know that there are an enormous amount of tunnels and chambers under the Giza Plateau. Edgar Cayce and many other mystics and seers have predicted that the you know infamous Hall of Records are underneath the Sphinx area. I think that when you think about the changing sands of time, and when you think about the ditch that only takes 20 years to be filled with sand.
 
 [02:20:15] Art Bell:  
 Yes,

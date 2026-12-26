@@ -754,7 +754,7 @@ And I would recommend when you send us email, say you heard about it on the Art 
 Good.
 
 [01:17:43] Michael Lindemann:  
-In addition, if you would like to call us on our toll-free number, you can dial 1-800-41-ISCNI. That's 1-800-41-ISCNI. All right. You will get an answering system. If it is busy, it's because it's clogged up. Please try again. It runs twenty-four hours a day. But if it's clogged up, you'll have to call again. We would be happy to send information. We can send free software for anyone who wants to try it out on America Online, and we can send any kind of information. And I'm sure that people, you know, some of your listeners will want to try this.
+In addition, if you would like to call us on our toll-free number, you can dial 1-800-41-ISCNI. That's 1-800-41-ISCNI. All right. You will get an answering system. If it is busy, it's because it's clogged up. Please try again. It runs 24 hours a day. But if it's clogged up, you'll have to call again. We would be happy to send information. We can send free software for anyone who wants to try it out on America Online, and we can send any kind of information. And I'm sure that people, you know, some of your listeners will want to try this.
 
 [01:18:19] Art Bell:  
 All right, Michael. Good. Tell us now about 20/20. What, what is 20/20 besides a great name and the name of a TV show and the name of an organization? What, what is 20/20?

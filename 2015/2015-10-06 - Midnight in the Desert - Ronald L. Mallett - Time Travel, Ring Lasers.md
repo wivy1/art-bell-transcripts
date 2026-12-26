@@ -252,7 +252,7 @@ Yeah. What one of the things that's important to realize is that when that sort 
 Yes.
 
 [00:43:03] Ronald L. Mallett:  
-Seriously, because the thing is, is that people were wondering what is this thing for, and how long it's taken you know ten years to build this thing, and it's costing you know billions of dollars to do it, and to try to keep those people's interest in it, they were talking about the finite possibility, probability, I should say, of black holes being created. Now you have to realize that this is another aspect of quantum mechanics, and the probability of that was so low that. Let me give you an example of a probability that is it's similar to. When the atomic scientists of the Manhattan Project were getting ready to set the bomb off, they actually did some calculations, and there was a finite probability, you know, that our atmosphere has hydrogen in it, that the fission bomb would cause a fusion of the hydrogen in the atmosphere, and turn our entire planet into one gigantic hydrogen bomb.
+Seriously, because the thing is, is that people were wondering what is this thing for, and how long it's taken you know 10 years to build this thing, and it's costing you know billions of dollars to do it, and to try to keep those people's interest in it, they were talking about the finite possibility, probability, I should say, of black holes being created. Now you have to realize that this is another aspect of quantum mechanics, and the probability of that was so low that. Let me give you an example of a probability that is it's similar to. When the atomic scientists of the Manhattan Project were getting ready to set the bomb off, they actually did some calculations, and there was a finite probability, you know, that our atmosphere has hydrogen in it, that the fission bomb would cause a fusion of the hydrogen in the atmosphere, and turn our entire planet into one gigantic hydrogen bomb.
 
 [00:44:12] Art Bell:  
 Yes.
@@ -630,7 +630,7 @@ That's very possible. The thing is, is that, and this is actually an important a
 Right.
 
 [01:31:23] Ronald L. Mallett:  
-If I turn the device on today, and I leave it on for ten years. I could travel back seven years, five years, all the way back up to the point the machine was turned on, but I can't travel earlier than that because you have to realize that it's the machine that's creating.
+If I turn the device on today, and I leave it on for 10 years. I could travel back seven years, five years, all the way back up to the point the machine was turned on, but I can't travel earlier than that because you have to realize that it's the machine that's creating.
 
 [01:31:40] Art Bell:  
 Oh yes.

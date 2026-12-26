@@ -835,7 +835,7 @@ You got it. I wanted to make a comment.
 That goes for everybody. Turn your radios off if you're calling.
 
 [02:38:56] Caller 1 (Tyrone):  
-Yeah. We had a gentleman that I knew a couple years ago who invented a basically a free power machine, and him and his partner basically were scooped up by the government, and on trumped up charges, essentially of mail fraud, is in prison now for ten years because of the device that he invented. And he talked with me. He was in our church, and just an outstanding man, very very brilliant and smart. And it's just sad to see this happen. That when people come up with these brilliant ideas, that the government just really doesn't want it to be brought out to the public, and it's just a sad sad state of affairs. It really is.
+Yeah. We had a gentleman that I knew a couple years ago who invented a basically a free power machine, and him and his partner basically were scooped up by the government, and on trumped up charges, essentially of mail fraud, is in prison now for 10 years because of the device that he invented. And he talked with me. He was in our church, and just an outstanding man, very very brilliant and smart. And it's just sad to see this happen. That when people come up with these brilliant ideas, that the government just really doesn't want it to be brought out to the public, and it's just a sad sad state of affairs. It really is.
 
 [02:39:42] Art Bell:  
 Okay, so he's still in jail.

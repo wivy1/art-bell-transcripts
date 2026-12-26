@@ -623,7 +623,7 @@ No, I went there.
 That's good. That was just a stroke of luck, actually, dumb luck. Time travel, professor, is I guess my favorite subject in all the world, actually, and I have been thinking so hard about it for years and years and years. Is time travel going to be eventually possible, in your opinion?
 
 [00:43:59] J. Richard Gott III:  
-Well, time travel to the future is possible. Einstein showed that in 1905, moving clocks tick slowly, and so if you wanted to visit the world in the year 3000. All you'd have to do is get on a spaceship and go at 99.995% the speed of light. Go out to a star 500 light-years away. Turn around, come back. When you got back, the Earth would be a thousand years older, but you would have only aged ten years. So this is how you can visit the future.
+Well, time travel to the future is possible. Einstein showed that in 1905, moving clocks tick slowly, and so if you wanted to visit the world in the year 3000. All you'd have to do is get on a spaceship and go at 99.995% the speed of light. Go out to a star 500 light-years away. Turn around, come back. When you got back, the Earth would be a thousand years older, but you would have only aged 10 years. So this is how you can visit the future.
 
 [00:44:41] Art Bell:  
 Well, that would be one way. That would be one way, but of course we can't go that fast just yet, can we?

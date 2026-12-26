@@ -475,7 +475,7 @@ Oh yes, I got stacks and stacks of this stuff. I got articles on the alternate s
 When did you first realize that you might be indeed the antichrist?
 
 [01:01:21] Caller 2:  
-Well, I had a I kind of grew a suspicion maybe twenty years ago because of my activities, or maybe twenty five years before. But then when I because my I was born June sixth, and I send my mother a letter just out of curiosity.
+Well, I had a I kind of grew a suspicion maybe 20 years ago because of my activities, or maybe twenty five years before. But then when I because my I was born June sixth, and I send my mother a letter just out of curiosity.
 
 [01:01:38] Art Bell:  
 How old are you now?

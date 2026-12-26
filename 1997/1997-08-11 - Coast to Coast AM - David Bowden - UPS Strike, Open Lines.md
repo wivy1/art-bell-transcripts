@@ -917,7 +917,7 @@ That's how it is here.
 Yeah, because they want they don't want to wait seven years to become a full timer, so they quit.
 
 [01:04:34] Caller 9:  
-Yeah, an average over here in Albuquerque is about ten years to be a full timer.
+Yeah, an average over here in Albuquerque is about 10 years to be a full timer.
 
 [01:04:39] Art Bell:  
 Yeah, 10 years. Wow.

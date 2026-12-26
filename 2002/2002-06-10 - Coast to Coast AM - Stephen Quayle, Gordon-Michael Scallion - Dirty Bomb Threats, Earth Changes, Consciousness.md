@@ -1073,7 +1073,7 @@ Yeah, we are ready, and not everybody. And that's why everybody opens up, you kn
 I remember you're coming on this program and saying that you saw a horrible earthquake in Southern California. You saw people streaming across the mountains toward me in Nevada and east.
 
 [02:02:37] Gordon-Michael Scallion:  
-Yes, yeah, that was over almost ten years ago that we talked about that.
+Yes, yeah, that was over almost 10 years ago that we talked about that.
 
 [02:02:40] Art Bell:  
 That's right.

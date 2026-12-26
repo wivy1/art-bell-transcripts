@@ -287,7 +287,7 @@ Well, I mean, if they don't like you, they would sic the medical society on you.
 Where was this?
 
 [00:27:11] Patch Adams:  
-Well, it was scattered in Virginia and West Virginia. Then we stopped seeing them and have devoted the last eighteen years to try to raise the money to build a model hospital, to our fantasy design, that would have all of those principles in it, and that we would operate this hospital on less than 5% of the national average, saving 95% of the cost by making it a service and not a business, and because we've designed such a fabulous design, doctors and nurses line up to work for $3,000 a year, which is why it's really important for us to get our hospital built.
+Well, it was scattered in Virginia and West Virginia. Then we stopped seeing them and have devoted the last 18 years to try to raise the money to build a model hospital, to our fantasy design, that would have all of those principles in it, and that we would operate this hospital on less than 5% of the national average, saving 95% of the cost by making it a service and not a business, and because we've designed such a fabulous design, doctors and nurses line up to work for $3,000 a year, which is why it's really important for us to get our hospital built.
 
 [00:27:49] Art Bell:  
 How many doctors, when they get out of medical school, are do you think on a path to do something like you're doing?
@@ -1334,7 +1334,7 @@ Yeah, you know, Patch is going about this thing all wrong.
 Oh, you think so?
 
 [01:44:37] Caller 5 (Jeff):  
-Yeah. What he should do? It's going to take him fifty years to build this thing the way he's going. He's going to die of old age before it ever happens. Now, what he should do?
+Yeah. What he should do? It's going to take him 50 years to build this thing the way he's going. He's going to die of old age before it ever happens. Now, what he should do?
 
 [01:44:45] Art Bell:  
 You really think so?

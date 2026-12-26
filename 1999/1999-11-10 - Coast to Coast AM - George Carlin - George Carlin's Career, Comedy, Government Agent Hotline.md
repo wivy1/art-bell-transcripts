@@ -1006,7 +1006,7 @@ Well, they screen out folks, except for folks like you. Art, folks like you can 
 Yeah.
 
 [01:25:25] George Carlin:  
-How about if I-I'm sixty-two, which is seventeen Celsius. How about if I take that stuff for sixty-three weeks? Will I be a fetus?
+How about if I-I'm sixty-two, which is seventeen Celsius. How about if I take that stuff for 63 weeks? Will I be a fetus?
 
 [01:25:36] Art Bell:  
 I-you might be. I've often thought that people-that it's all backwards. That we should not get older and more decrepit, going slowly away, but it should be reversed.
@@ -2122,7 +2122,7 @@ How how old do you say you were?
 I'm now 62. I'll be 63 in May.
 
 [02:34:51] Art Bell:  
-You know, I have the world's experts at longevity on the program, doctors, and they are telling me honestly, if you can hang on for another thirty years, there's every probability we can give you immortality.
+You know, I have the world's experts at longevity on the program, doctors, and they are telling me honestly, if you can hang on for another 30 years, there's every probability we can give you immortality.
 
 [02:35:09] George Carlin:  
 Well, I know about some of those projections. I don't know them in such a detailed fashion as I'm sure you do.
@@ -2131,7 +2131,7 @@ Well, I know about some of those projections. I don't know them in such a detail
 But you're kind of on the edge here.
 
 [02:35:17] George Carlin:  
-It's funny that you say thirty years because I have predicted for myself to live to ninety-four.
+It's funny that you say 30 years because I have predicted for myself to live to ninety-four.
 
 [02:35:22] Art Bell:  
 Really?

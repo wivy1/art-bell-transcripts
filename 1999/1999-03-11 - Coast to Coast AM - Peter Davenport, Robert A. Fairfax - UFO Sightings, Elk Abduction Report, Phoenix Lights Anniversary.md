@@ -676,7 +676,7 @@ Yeah, 14 witnesses is pretty good, Art.
 And anybody have any idea what they might want with an elk?
 
 [00:53:15] Robert A. Fairfax:  
-Well, of course there are all the mutilation cases, and we had heard that there was, and we did examine a dead elk that was not too far, maybe twenty minutes from the site.
+Well, of course there are all the mutilation cases, and we had heard that there was, and we did examine a dead elk that was not too far, maybe 20 minutes from the site.
 
 [00:53:26] Art Bell:  
 Oh.

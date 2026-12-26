@@ -411,7 +411,7 @@ That is absolutely correct.
 Okay, I can kind of buy into that. So you're just answering the question about why we live. We are God.
 
 [00:53:43] Maurice Cotterell:  
-We are God. We are - well, the soul inside is God. The body is the devil because the body is part of the physical universe. So we are half God and half devil, and we live for seventy years. If our voltage goes up, we go back to God because we can escape the Earth's gravity and the Earth's magnetic field. If our voltage goes down because we hate people, and it diminishes because we're not at peace, then when the body decays and dies, and it can no longer hold on to the soul, the soul will migrate to another set of cells which are beginning to divide and multiply, another organic piece of matter. Now, if the voltage has gone down, it could come back to the developing.
+We are God. We are - well, the soul inside is God. The body is the devil because the body is part of the physical universe. So we are half God and half devil, and we live for 70 years. If our voltage goes up, we go back to God because we can escape the Earth's gravity and the Earth's magnetic field. If our voltage goes down because we hate people, and it diminishes because we're not at peace, then when the body decays and dies, and it can no longer hold on to the soul, the soul will migrate to another set of cells which are beginning to divide and multiply, another organic piece of matter. Now, if the voltage has gone down, it could come back to the developing.
 
 [00:54:25] Art Bell:  
 I'm sorry to interrupt, Maurice, but you just went right past something. You said if our voltage goes up, we die and we essentially go to heaven. But if our voltage goes down, then it seems to me you just said that we reincarnate.

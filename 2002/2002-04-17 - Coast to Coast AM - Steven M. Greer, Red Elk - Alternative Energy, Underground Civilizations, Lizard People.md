@@ -827,7 +827,7 @@ Just out of curiosity, without intervention, without change, Red Elk, how close 
 If it goes all the wrong way, that's right. Again, I am overstretching because I am. I'm showing things. I'm told things, but I'm never given the time frame ever. And I, but I really, and I know this deep within my heart. I know, I mean, I'm way above knowing. I know that I'm correct. That we are within the time frame of within 25 years. Well within it.
 
 [01:44:07] Art Bell:  
-Twenty-five years. That's not very long, and that doesn't give people with children a lot of hope.
+25 years. That's not very long, and that doesn't give people with children a lot of hope.
 
 [01:44:17] Red Elk:  
 Well, there's so much hope out there. Everybody, you know, I tell the truth at least as I know it. By the way, I represent the inner, oh gosh, I'm tired. Inner Heyoka society. I do not represent any American Indian tribe or nation at all. This is my society that I belong to. And under that, I want to make it clear. Under that, this is why these things are being brought out.

@@ -141,7 +141,7 @@ All right. The other thing that we've got to know about, and we'll get out on th
 We need to talk to you Jaime about hotspots. Tell us about hotspots and what they may mean.
 
 [00:26:43] Jaime Maussan:  
-Yes, we have many hotspots, not just in the volcano, but in different areas. For example, here close to Mexico City, close to a volcano that erupted 2,000 years ago and sent enormous, very big amounts of lava to the lake of Mexico, two thousand years ago, very close to that, we had a hot spot, two hundred centigrade, just three or four weeks ago, and stayed there for almost a month. The people that walked over that point were completely burned. Even dogs and a donkey. We were very concerned because we know in that area there have been produced one hundred new volcanoes in the last one hundred thousand years. Then we have a new volcano every 1,000 years, and we haven't had one in two thousand.
+Yes, we have many hotspots, not just in the volcano, but in different areas. For example, here close to Mexico City, close to a volcano that erupted 2,000 years ago and sent enormous, very big amounts of lava to the lake of Mexico, two thousand years ago, very close to that, we had a hot spot, two hundred centigrade, just three or four weeks ago, and stayed there for almost a month. The people that walked over that point were completely burned. Even dogs and a donkey. We were very concerned because we know in that area there have been produced 100 new volcanoes in the last one hundred thousand years. Then we have a new volcano every 1,000 years, and we haven't had one in two thousand.
 
 [00:27:36] Art Bell:  
 Now Jaime, if I might, I didn't quite understand that. You said two hundred degrees centigrade on the ground. You said that animals and people have been burned.
@@ -840,7 +840,7 @@ Thank you, Art.
 Thank you very much, and take care. All right, now let's go back to General A. Well, as a matter of fact, another half hour has passed. So, gentlemen, hold on a moment. We'll be right back. Derrel Sims, Dr. Roger Leir, and General A are my guests. Something nuclear landed or crashed. There was a big military contingent. Some work was done on it, and then it left. I'm Art Bell. This is Coast to Coast AM.
 
 [01:44:26] Art Bell:  
-We have General A with us, as well as Derrel Sims and Dr. Roger Leir. A General A is known, in fact, to be exactly who he says he is, by Michael Lindemann of the 2020 Group. A General A is known to be who he says he is by Dr. Leir, who I have a great deal of trust in, and who has known him for 30 years. Thirty years. So we'll get back to these gentlemen in a moment. Next time you see a meteorite, well, let me correct that. Next time you see something crossing the atmosphere, some sort of fireball, whether it's in Colorado, Arizona, Greenland, or any part of the U.S. where they've been seen so frequently, so recently, and you hear on radio or TV that it was a meteorite, you might want to wait until they show it to you, until you believe it. All right. Somebody writes, I'm disappointed. I was expecting you to talk about the debate. You've hyped it for weeks, indeed. If you guys have taped it for sale, I'll be really angry. No, we did not. We certainly did not. It is we did not tape it for sale. If you want to know what occurred, one very important thing that occurred during the debate, simply go to my website and read the statement by John Anthony West and Graham Hancock. If I can get to it, I'll read it later. But I think you should read that; it's on the website right now, and it's going to begin a kind of a mini war here because there is a response being written now to it, which we will also place on the website. Despite the anguished cries of those who feel wounded by this statement from John Anthony West and Graham Hancock, back now to my guests and an absolutely remarkable story of what was thought to be a meteorite, but obviously was not. Was some sort of nuclear craft, which either crashed or landed, was serviced and/or fixed, and once again took off. Gentlemen, you're all back on the air. Doctor Leir, I'll leave it to you to give us direction here.
+We have General A with us, as well as Derrel Sims and Dr. Roger Leir. A General A is known, in fact, to be exactly who he says he is, by Michael Lindemann of the 2020 Group. A General A is known to be who he says he is by Dr. Leir, who I have a great deal of trust in, and who has known him for 30 years. 30 years. So we'll get back to these gentlemen in a moment. Next time you see a meteorite, well, let me correct that. Next time you see something crossing the atmosphere, some sort of fireball, whether it's in Colorado, Arizona, Greenland, or any part of the U.S. where they've been seen so frequently, so recently, and you hear on radio or TV that it was a meteorite, you might want to wait until they show it to you, until you believe it. All right. Somebody writes, I'm disappointed. I was expecting you to talk about the debate. You've hyped it for weeks, indeed. If you guys have taped it for sale, I'll be really angry. No, we did not. We certainly did not. It is we did not tape it for sale. If you want to know what occurred, one very important thing that occurred during the debate, simply go to my website and read the statement by John Anthony West and Graham Hancock. If I can get to it, I'll read it later. But I think you should read that; it's on the website right now, and it's going to begin a kind of a mini war here because there is a response being written now to it, which we will also place on the website. Despite the anguished cries of those who feel wounded by this statement from John Anthony West and Graham Hancock, back now to my guests and an absolutely remarkable story of what was thought to be a meteorite, but obviously was not. Was some sort of nuclear craft, which either crashed or landed, was serviced and/or fixed, and once again took off. Gentlemen, you're all back on the air. Doctor Leir, I'll leave it to you to give us direction here.
 
 [01:46:48] Roger Leir:  
 Yes, Art. I think that we need to go back to Derrel because I don't think that he finished the description of what we saw on those hills and fields that day.
@@ -1038,7 +1038,7 @@ How many years have you been on the air?
 I've been on the air for well, doing this current talk show, General, about 14 years.
 
 [02:03:19] General A:  
-I would say, let's say twenty years ago, you think someone like yourself would get sponsors or stay on the line very long?
+I would say, let's say 20 years ago, you think someone like yourself would get sponsors or stay on the line very long?
 
 [02:03:27] Art Bell:  
 Not a chance, General.
@@ -1107,7 +1107,7 @@ The general didn't have one.
 You might want to consider the possibility, because I have. I didn't ask him because I really didn't think I should ask him, but he may be a reserve general. Had that occurred to you?
 
 [02:07:43] Caller 2 (Ken):  
-He still should have his ID card, even if he's a reserve, as twenty-four hours a day.
+He still should have his ID card, even if he's a reserve, as 24 hours a day.
 
 [02:07:48] Art Bell:  
 No, the other thing is

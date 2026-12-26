@@ -59,10 +59,10 @@ Okay, very good. And they would call that same number in the U.S.
 Yes, that's correct.
 
 [00:04:15] Art Bell:  
-Okay, well, excellent. The number again, folks: 303-571-9301. That number will yield you something twenty-four hours a day. Correct, Bruce?
+Okay, well, excellent. The number again, folks: 303-571-9301. That number will yield you something 24 hours a day. Correct, Bruce?
 
 [00:04:27] Bruce Kettler:  
-That's correct. Twenty-four hours a day.
+That's correct. 24 hours a day.
 
 [00:04:29] Art Bell:  
 All right. Anything else?
@@ -1581,7 +1581,7 @@ Well, the hundred dollar fidget, specifically that I was thinking of when I said
 Yes.
 
 [01:19:36] Caller 9:  
-Took me twelve hours to build. The one dollar fidget took me 15 seconds.
+Took me 12 hours to build. The one dollar fidget took me 15 seconds.
 
 [01:19:43] Art Bell:  
 All right, that clears it up for me. I appreciate your call, and I'm going to now listen for others who are fidget holders. And who can confirm or deny your story? I mean, you said I will hear from many, many people who have these fidgets, and we'll see. What a night! All right, we're going to break here. I've been asked to play this by so many people. I love this thing. You know what it is, don't you? The theme from the movie Top Gun. Listen to the reference to a secret place in time. Fits right in, doesn't it?

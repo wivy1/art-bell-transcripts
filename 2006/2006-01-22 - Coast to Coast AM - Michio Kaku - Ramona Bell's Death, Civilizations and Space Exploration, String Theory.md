@@ -759,7 +759,7 @@ Well, what happens is every 10 years in string theory, there is a revolution as 
 Yeah.
 
 [01:32:07] Michio Kaku:  
-You know, it's human nature. It's human nature to say that well, you had your glory days, but what have you done for me recently? Right, and again, we've every ten years or so we've had these monumental sea changes in our understanding of string theory because it's evolving backwards. We discovered it by accident in 1968, totally by accident. We were not meant to see this theory really for another hundred years.
+You know, it's human nature. It's human nature to say that well, you had your glory days, but what have you done for me recently? Right, and again, we've every 10 years or so we've had these monumental sea changes in our understanding of string theory because it's evolving backwards. We discovered it by accident in 1968, totally by accident. We were not meant to see this theory really for another hundred years.
 
 [01:32:32] Art Bell:  
 All right, for the audience, the fastest version of what string theory is that you can logically present.

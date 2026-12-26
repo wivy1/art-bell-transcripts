@@ -110,7 +110,7 @@ She's a great. She's beautiful. Yeah.
 Oh, she certainly is. And so I guess that's right. Word. I've got a lot of admiration for women too. All right. You're doing a lot of work for the American farmers. What really is the situation now with a small family farmer, I mean things are really changing, aren't they?
 
 [00:08:18] Willie Nelson:  
-Well, yeah. Let me give you an example of what they once were. We used to have over eight million small family farmers, and this was like forty years ago. Now we're down to less than two million small family farmers, and we're losing five hundred a week. We had a couple of thousand black minority landowners and farmers left, and a couple of years they won't be any of those left. Native Americans are losing land. We're everybody's losing land.
+Well, yeah. Let me give you an example of what they once were. We used to have over eight million small family farmers, and this was like 40 years ago. Now we're down to less than two million small family farmers, and we're losing five hundred a week. We had a couple of thousand black minority landowners and farmers left, and a couple of years they won't be any of those left. Native Americans are losing land. We're everybody's losing land.
 
 [00:08:54] Art Bell:  
 Yeah.
@@ -1545,7 +1545,7 @@ Oh, I'm not getting sleepy. No, you want to stick around?
 Well, I'll stay with you a while if you don't care.
 
 [01:18:55] Art Bell:  
-No, I don't care. I'd love to have you. All right, cool. Then take a break. You got about ten minutes, and we'll be back.
+No, I don't care. I'd love to have you. All right, cool. Then take a break. You got about 10 minutes, and we'll be back.
 
 [01:19:02] Willie Nelson:  
 All right.
@@ -2823,7 +2823,7 @@ I was in London, and I was listening to the radio at about three and four in the
 Huh.
 
 [02:09:42] Willie Nelson:  
-So at that time he was in Los Angeles doing his first session that he'd ever done in this country, and when Mark ran down his manager and found out where he was, and they asked him if he wanted to do a song with Willie Nelson, he said yes. So he came to Austin, Texas, brought a track to all the girls to Austin, Texas, to my studio, and we went in there and I did my voice, he put on his voice, and then he went back to LA and spent another, I guess, ninety days working on his part because he wasn't satisfied with his English, and that's the way it happened.
+So at that time he was in Los Angeles doing his first session that he'd ever done in this country, and when Mark ran down his manager and found out where he was, and they asked him if he wanted to do a song with Willie Nelson, he said yes. So he came to Austin, Texas, brought a track to all the girls to Austin, Texas, to my studio, and we went in there and I did my voice, he put on his voice, and then he went back to LA and spent another, I guess, 90 days working on his part because he wasn't satisfied with his English, and that's the way it happened.
 
 [02:10:25] Art Bell:  
 Boy, classic. The whole thing has been classic, Willie. We're out of time.

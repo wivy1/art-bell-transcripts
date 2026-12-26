@@ -763,10 +763,10 @@ It could, given merely the words he has used and the phrases he has used and wha
 All right, Ed, do you want to hang on a little bit longer?
 
 [01:14:59] Edward A. Dames:  
-It's I'm digging in to Father Martin's time and I can hang in for another thirty minutes.
+It's I'm digging in to Father Martin's time and I can hang in for another 30 minutes.
 
 [01:15:05] Art Bell:  
-All right, why don't we do another another thirty minutes, Father? Is that all right with you?
+All right, why don't we do another another 30 minutes, Father? Is that all right with you?
 
 [01:15:09] Malachi Martin:  
 That's lovely.

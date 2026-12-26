@@ -2008,7 +2008,7 @@ I'd start seeing visions here in my studio, you know.
 Well, then maybe you'd have Gordon Michael Scali, and not the two of you could talk to the public.
 
 [03:05:37] Art Bell:  
-Away with you! Yes, I look. I don't deny that fasting is probably a very good thing for you, but you know, trying to do something like that while you're on the air-that'd work. First time caller line, you're on the air. Hello. Digestive difficulties. We used to have a sponsor for that, but they went off the air. Maybe we ought to try to get them back. Sad. You can imagine that guy going through that twenty-four hours a day. Be hard to live with, huh? Wildcard line, you're on the air. Hello.
+Away with you! Yes, I look. I don't deny that fasting is probably a very good thing for you, but you know, trying to do something like that while you're on the air-that'd work. First time caller line, you're on the air. Hello. Digestive difficulties. We used to have a sponsor for that, but they went off the air. Maybe we ought to try to get them back. Sad. You can imagine that guy going through that 24 hours a day. Be hard to live with, huh? Wildcard line, you're on the air. Hello.
 
 [03:06:15] Caller 23 (Rittmeister Gerhard):  
 Well, that's easy to follow.
@@ -2059,7 +2059,7 @@ So that was probably somebody on the ground. If it was anybody who indeed did do
 It's entirely possible.
 
 [03:07:26] Caller 23 (Rittmeister Gerhard):  
-We haven't used 45s for more than ten years now.
+We haven't used 45s for more than 10 years now.
 
 [03:07:28] Art Bell:  
 That's right.

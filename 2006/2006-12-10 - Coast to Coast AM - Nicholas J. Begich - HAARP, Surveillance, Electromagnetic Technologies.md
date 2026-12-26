@@ -184,7 +184,7 @@ There's there's no male.
 I think the way you have to say it is it's not the same there as it is here.
 
 [00:38:36] Caller 7 (David):  
-As it is here. There's no there's no male female. You know and and the soul wise gender is the word I was looking for. There's no gender. And so when we encounter the other one, the other soul, it's my experience has been it's much like the parts of my body. For example, I have ten fingers. I love all ten of them equally, and I don't distinguish between.
+As it is here. There's no there's no male female. You know and and the soul wise gender is the word I was looking for. There's no gender. And so when we encounter the other one, the other soul, it's my experience has been it's much like the parts of my body. For example, I have 10 fingers. I love all ten of them equally, and I don't distinguish between.
 
 [00:39:07] Art Bell:  
 Do you

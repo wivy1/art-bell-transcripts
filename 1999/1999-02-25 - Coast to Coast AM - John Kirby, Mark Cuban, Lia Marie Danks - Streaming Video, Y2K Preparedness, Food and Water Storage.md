@@ -2271,7 +2271,7 @@ I specialize in herbs, so I can. I've been curing myself of illnesses in my fami
 Do you have a question, Kathy?
 
 [01:54:33] Caller 8 (Kathy):  
-I just want to know one thing: Why do people continuously tell people to get great big bags of rice when you can get rice that you can cook for your whole family in a dinner? Low salt in boxes that'll keep for three years. In ten minutes, when you don't have a lot of space and you don't have a lot of time and a lot of gas, you've got to cook things fast.
+I just want to know one thing: Why do people continuously tell people to get great big bags of rice when you can get rice that you can cook for your whole family in a dinner? Low salt in boxes that'll keep for three years. In 10 minutes, when you don't have a lot of space and you don't have a lot of time and a lot of gas, you've got to cook things fast.
 
 [01:54:55] Art Bell:  
 Okay.

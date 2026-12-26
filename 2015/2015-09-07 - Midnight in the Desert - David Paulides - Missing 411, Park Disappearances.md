@@ -40,7 +40,7 @@ Okay, you were a cop?
 For 20 years, yeah.
 
 [00:07:56] Art Bell:  
-Twenty years, regular cop.
+20 years, regular cop.
 
 [00:07:59] David Paulides:  
 I worked street crimes, detectives, SWAT team.
@@ -1010,7 +1010,7 @@ So has he tried this or thought of trying this because that that seems to be a g
 Well, he's right, David. When when you get stubborn people in the federal government, generally going to Congress or a senator, if you can get them to help, gets rather immediate attention.
 
 [01:47:01] David Paulides:  
-You would think so. I went to a congressman on a case involving a girl who disappeared in Yosemite, Stacey Arras. She disappeared over 30 years ago. She was fourteen years old at the time. She lived in a city next to me when I lived in California. She lived in Saratoga, California.
+You would think so. I went to a congressman on a case involving a girl who disappeared in Yosemite, Stacey Arras. She disappeared over 30 years ago. She was 14 years old at the time. She lived in a city next to me when I lived in California. She lived in Saratoga, California.
 
 [01:47:19] Art Bell:  
 Right.

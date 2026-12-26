@@ -143,7 +143,7 @@ I don't have a really good background on you, or if I do, I haven't found it. Yo
 Well, I've been a freelance journalist for about 10 years.
 
 [00:22:10] Art Bell:  
-Ten years, all right. Doing no mainstream work.
+10 years, all right. Doing no mainstream work.
 
 [00:22:12] Sue Kovach:  
 Right, newspapers, magazines, and also TV producing for shows like Inside Edition, and American Journal, and America's Most Wanted. So I had come across a lot of cops over the years, and reporters and cops get to be friends.

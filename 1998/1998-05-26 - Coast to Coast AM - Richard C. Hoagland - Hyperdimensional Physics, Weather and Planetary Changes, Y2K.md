@@ -479,10 +479,10 @@ Do the wild thing at 702-727-1295.
 Ken Starr and the president, and I you know unlike Clinton, who should have said no, I'm saying no. Let's get on with seriousness.
 
 [00:31:28] Art Bell:  
-Yeah. Well, okay, but that does stand. I mean you're not even willing to devote like fifteen minutes to it.
+Yeah. Well, okay, but that does stand. I mean you're not even willing to devote like 15 minutes to it.
 
 [00:31:37] Richard C. Hoagland:  
-It's not worthy of fifteen minutes. It's not worthy of five. I've given it more time tonight than we have know, time for in a very
+It's not worthy of 15 minutes. It's not worthy of five. I've given it more time tonight than we have know, time for in a very
 
 [00:31:42] Art Bell:  
 Well. He does. He does write very cogent, albeit somewhat flaming. That's a
@@ -1217,7 +1217,7 @@ Well, remember what I said about an hour ago. I said if you look down on the sol
 Right.
 
 [01:26:14] Richard C. Hoagland:  
-And that's astrology. Now, what is the central tenet of astrology, which everyone, including Sagan, pooh-poohed and dismissed, and no, there's no way. There's no. I mean, the standard thing that Carl used to say was the gravitational force of the obstetrician standing next to the mother is a thousand times greater than the force of gravity from Mars. Right? The Gauquelin study, which was this husband and wife team of psychiatrists in France measuring something like eighty thousand subjects over several years, it's the classic astrology study of the last century. Published a few years ago, it's well known. John Anthony West wrote a whole book, you know, called the Science of Astrology or something, built around the Gauquelin study. The Gauquelin study of astrology showed that basically all of the zodiacal stuff that people believe in, the horoscopes and all that doesn't show up in any good data. What simply showed up were ascendants, meaning what is on the horizon when a kid is born, and what is at the nadir, and at the zenith, and at the other horizon, in other words, where things are setting.
+And that's astrology. Now, what is the central tenet of astrology, which everyone, including Sagan, pooh-poohed and dismissed, and no, there's no way. There's no. I mean, the standard thing that Carl used to say was the gravitational force of the obstetrician standing next to the mother is a thousand times greater than the force of gravity from Mars. Right? The Gauquelin study, which was this husband and wife team of psychiatrists in France measuring something like 80,000 subjects over several years, it's the classic astrology study of the last century. Published a few years ago, it's well known. John Anthony West wrote a whole book, you know, called the Science of Astrology or something, built around the Gauquelin study. The Gauquelin study of astrology showed that basically all of the zodiacal stuff that people believe in, the horoscopes and all that doesn't show up in any good data. What simply showed up were ascendants, meaning what is on the horizon when a kid is born, and what is at the nadir, and at the zenith, and at the other horizon, in other words, where things are setting.
 
 [01:27:32] Art Bell:  
 Yes.

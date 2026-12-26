@@ -2140,7 +2140,7 @@ Weapons technology.
 Weapons. What is that? What kind of non-lethal weapons we talking about? Squirt guns? I mean, what is it that he's involved in? What type of non-lethal? I mean, well, that would talk about war.
 
 [02:34:56] Art Bell:  
-Yeah, that would take a show to do with John Alexander, which by the way I have done and we will do another. It would take too much time right now. But weapons, sir, when they're talking about non-lethal weapons and you're talking about war, it is more desirable to, for example, take your enemy to cripple your enemy to hurt your enemy as opposed to killing. Now, if you and I are having a war and I've got a hundred guys and you've got a hundred guys,
+Yeah, that would take a show to do with John Alexander, which by the way I have done and we will do another. It would take too much time right now. But weapons, sir, when they're talking about non-lethal weapons and you're talking about war, it is more desirable to, for example, take your enemy to cripple your enemy to hurt your enemy as opposed to killing. Now, if you and I are having a war and I've got 100 guys and you've got 100 guys,
 
 [02:35:26] Caller 9 (Pat):  
 Right?

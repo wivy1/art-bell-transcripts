@@ -235,7 +235,7 @@ No, sir. I just find it's kind of strange that after the millennium, after espec
 Yeah, well, that's there's good reason for that. It's not true.
 
 [00:29:14] Caller 5 (Greg):  
-It's true. Yeah, it's not true, and it's sad to say that you know people that are doing that, making money off of you know three thousand innocent deaths, and you know I just really can't. All the people I know, they're so naive they buy into it that the government was behind it. Yeah,
+It's true. Yeah, it's not true, and it's sad to say that you know people that are doing that, making money off of you know 3,000 innocent deaths, and you know I just really can't. All the people I know, they're so naive they buy into it that the government was behind it. Yeah,
 
 [00:29:31] Art Bell:  
 I know. I'm not not one of them, sir. I I'm not one of them. I don't believe any of that baloney. I don't. I'm sorry. I'm our government is not angelic. Make no mistake about it. Our government is not angelic. I know we've done things. We've overthrown governments. We've had dictators assassinated. We've had bad guys swept away, as it were. We've done wet work. We're not, and we're not angels. But I also don't, for one second now, nor have I ever believed that we orchestrated nine eleven, that we somehow put together, even indirectly, in any way at all, aided, even slightly, in those that crashed airplanes into the twin towers and the Pentagon and so forth and so on. No, I don't believe that. Death camps in Indiana? No, I don't believe that either. All right, Maurice in Pennsylvania, wild card line, you're on the air.
@@ -681,7 +681,7 @@ Oh, okay. In a nutshell, then, what they're doing at Princeton is they have this
 Yes.
 
 [01:11:26] Art Bell:  
-Prior to these events, thirty minutes or so, everything starts going berserk. Now, how can that be?
+Prior to these events, 30 minutes or so, everything starts going berserk. Now, how can that be?
 
 [01:11:34] T. Lee Baumann:  
 You know, 30 years ago, I would have dismissed such experiments as you know nonsense.
@@ -1012,7 +1012,7 @@ No,
 He was spooky. I think it was spooky action at a distance. Exactly,
 
 [01:48:44] T. Lee Baumann:  
-Exactly. Something you know, quantum physics is so complicated and just so bizarre that we as humans-well, it took me twenty years to lend any credence to those concepts at all because they were just so fantastic. And that's what troubles so many people when I give my talks is the fact that if it's the first time that they have ever heard these concepts, you just can't buy them. They're just too ludicrous. It certainly took me 20 years, and that's not an extreme exaggeration at all. It took me twenty years to put and accept these concepts as being factual. You know, I would read about a study one day, and it would make perfect sense right at that time. The next morning, I'd wake up and review what I had just read, and it all of a sudden it didn't make any sense again. And I would have to go back and review it. Those concepts are just so challenging.
+Exactly. Something you know, quantum physics is so complicated and just so bizarre that we as humans-well, it took me 20 years to lend any credence to those concepts at all because they were just so fantastic. And that's what troubles so many people when I give my talks is the fact that if it's the first time that they have ever heard these concepts, you just can't buy them. They're just too ludicrous. It certainly took me 20 years, and that's not an extreme exaggeration at all. It took me 20 years to put and accept these concepts as being factual. You know, I would read about a study one day, and it would make perfect sense right at that time. The next morning, I'd wake up and review what I had just read, and it all of a sudden it didn't make any sense again. And I would have to go back and review it. Those concepts are just so challenging.
 
 [01:49:48] Art Bell:  
 Well, they are. Where does your research go now? Where does it go from here, Doctor?

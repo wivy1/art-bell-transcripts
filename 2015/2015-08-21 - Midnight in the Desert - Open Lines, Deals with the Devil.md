@@ -742,7 +742,7 @@ That you hunted tornadoes with.
 Yeah, that would be Lyn Whitlake.
 
 [00:39:17] Caller 9 (Matt):  
-Exactly, something I relate very much to that storm. Just hearing you, I guess probably a few hours before the storm hit. But it's kind of funny that you know Danny's kicking up out in the Atlantic right now, almost ten years to the day when Katrina.
+Exactly, something I relate very much to that storm. Just hearing you, I guess probably a few hours before the storm hit. But it's kind of funny that you know Danny's kicking up out in the Atlantic right now, almost 10 years to the day when Katrina.
 
 [00:39:32] Art Bell:  
 Currently category three, but nothing to be concerned about. It's going to run into a wall of dry air and dump a little bit of good rain on Puerto Rico, and that'll be about it.
@@ -940,7 +940,7 @@ Can you hold on during our break?
 Going back now to our caller. Hello there. You were telling us you had made a deal with the devil, right?
 
 [00:46:35] Caller 12:  
-Yes. Okay. Anyway, eighteen years ago, actually, on September 27, it'll be eighteen years. I was in the middle of childbirth, and it looked like neither of us were going to make it. And I'm not a religious person. I just remember as they were, all the medical teams were rallying around and doing everything they could. I just said, anyone, you can have whatever you want. You can have my soul. You can have any part of me. Just save this baby, and right about then, her heartbeat started picking up, and they were able to get to her. And as soon as they were able to get to her, she started crying.
+Yes. Okay. Anyway, 18 years ago, actually, on September 27, it'll be eighteen years. I was in the middle of childbirth, and it looked like neither of us were going to make it. And I'm not a religious person. I just remember as they were, all the medical teams were rallying around and doing everything they could. I just said, anyone, you can have whatever you want. You can have my soul. You can have any part of me. Just save this baby, and right about then, her heartbeat started picking up, and they were able to get to her. And as soon as they were able to get to her, she started crying.
 
 [00:47:37] Art Bell:  
 Well,

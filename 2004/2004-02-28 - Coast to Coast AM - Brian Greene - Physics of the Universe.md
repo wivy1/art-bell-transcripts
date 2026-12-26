@@ -875,7 +875,7 @@ His name is Edward Witten.
 Oh, really?
 
 [01:11:44] Brian Greene:  
-And he is the leading light in string theory and has been for two decades. And you know, I've had the privilege of working at the Institute for Advanced Study in Princeton, where he works, and we've interacted over many years on many projects, and I can tell you firsthand, there's nobody else on the planet like him. You can come to him with vague ideas, with insurmountable problems, and he can look at them and penetrate them in a way, in a creative way, in a powerful way that allows progress to be made where nobody else on the planet really would have been able to make progress. It's not to say that string theory is a one-man show. It's not. We have a thousand physicists around the world.
+And he is the leading light in string theory and has been for two decades. And you know, I've had the privilege of working at the Institute for Advanced Study in Princeton, where he works, and we've interacted over many years on many projects, and I can tell you firsthand, there's nobody else on the planet like him. You can come to him with vague ideas, with insurmountable problems, and he can look at them and penetrate them in a way, in a creative way, in a powerful way that allows progress to be made where nobody else on the planet really would have been able to make progress. It's not to say that string theory is a one-man show. It's not. We have 1,000 physicists around the world.
 
 [01:12:29] Art Bell:  
 But he's special. You're saying he's special.

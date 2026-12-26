@@ -955,7 +955,7 @@ Me either. Now listen.
 Consequence.
 
 [00:38:56] Art Bell:  
-All right, got you. Thank you very much. Well, you know, you don't need my permission or anybody else's permission to do an exorcism, brother. Get it on. Exorcise whatever you think is bad out. Or if you're Canadian, oot. But you know, just quit bothering the talk show hosts about it. Thirty hours. First time caller line. You're on the air. Hello.
+All right, got you. Thank you very much. Well, you know, you don't need my permission or anybody else's permission to do an exorcism, brother. Get it on. Exorcise whatever you think is bad out. Or if you're Canadian, oot. But you know, just quit bothering the talk show hosts about it. 30 hours. First time caller line. You're on the air. Hello.
 
 [00:39:21] Caller 15 (Doc):  
 Hey, I.

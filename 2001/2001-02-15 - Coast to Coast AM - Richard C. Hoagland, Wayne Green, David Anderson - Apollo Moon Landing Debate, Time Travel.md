@@ -116,7 +116,7 @@ And since Ken Johnston reports that he actually saw airbrushing of photographs, 
 That's the only reason I could imagine they would alter those photographs.
 
 [00:07:25] Richard C. Hoagland:  
-No, no, no. There's one other reason, and the other reason is the investigation we've been conducting for the last you know ten years or so, which is that NASA went to the moon, found stunning stuff, and they had to hide what they found.
+No, no, no. There's one other reason, and the other reason is the investigation we've been conducting for the last you know 10 years or so, which is that NASA went to the moon, found stunning stuff, and they had to hide what they found.
 
 [00:07:40] Art Bell:  
 So in other words, you think? So in other words, your position is you think the photos are fake? You agree with that?
@@ -1879,7 +1879,7 @@ Okay. Welcome.
 Thank you. Dr. Anderson, I was curious. I caught the earlier part of the show, and you were talking about your plasma generator, and I was wondering if it requires an MHD reactor.
 
 [02:07:52] David Anderson:  
-An MHD reactor? No. It's when I said a plasma generator, it's like a plasma generator. Typically, what we do is we use a rotational electromagnetic field in an open air environment. We inject a gas reagent into the center of the field, and then we use a laser array to excite that. Now, the combination of the laser array modulating the different twelve lasers and that electromagnetic field help us establish and open the field. It is like a plasma generator.
+An MHD reactor? No. It's when I said a plasma generator, it's like a plasma generator. Typically, what we do is we use a rotational electromagnetic field in an open air environment. We inject a gas reagent into the center of the field, and then we use a laser array to excite that. Now, the combination of the laser array modulating the different 12 lasers and that electromagnetic field help us establish and open the field. It is like a plasma generator.
 
 [02:08:24] Caller 1 (Anne):  
 They're just ionizing a gas field.
@@ -2305,7 +2305,7 @@ Well, if you could look at a single atom inside your field, what would you see? 
 Yes.
 
 [02:34:59] David Anderson:  
-Well, actually, it's you know it's a good question. But remember, we're talking about and you mentioned gravity, and when I talk about general a general relativistic effect, this is a whole theory about how gravity can affect and dilate time. When if when you have a field like this, or let's take the simple example of the high-speed rocket ship, where you have somebody traveling out in the space, coming back ten years and the earth has passed a thousand years. Right. That individual and his biochemical structure and his perception of time and his life and his body and his living organism have not experienced anything different. His atoms have not been altered. His electrons, his subatomic structure is still the same. His evolution of himself as a living organism has not changed any differently than if he was on the earth for ten years, assuming that all the you know the gravitational issues and all that that are the same. So the answer is no. I don't. We don't expect, nor do we see or expect any changes in structure, cellular structure, atomic structure. In the boundary layers, it's a totally different story. All bets are off there.
+Well, actually, it's you know it's a good question. But remember, we're talking about and you mentioned gravity, and when I talk about general a general relativistic effect, this is a whole theory about how gravity can affect and dilate time. When if when you have a field like this, or let's take the simple example of the high-speed rocket ship, where you have somebody traveling out in the space, coming back 10 years and the earth has passed a thousand years. Right. That individual and his biochemical structure and his perception of time and his life and his body and his living organism have not experienced anything different. His atoms have not been altered. His electrons, his subatomic structure is still the same. His evolution of himself as a living organism has not changed any differently than if he was on the earth for 10 years, assuming that all the you know the gravitational issues and all that that are the same. So the answer is no. I don't. We don't expect, nor do we see or expect any changes in structure, cellular structure, atomic structure. In the boundary layers, it's a totally different story. All bets are off there.
 
 [02:36:12] Caller 7:  
 Yeah, Art. Yeah. Can I throw in a philosophical comment here?

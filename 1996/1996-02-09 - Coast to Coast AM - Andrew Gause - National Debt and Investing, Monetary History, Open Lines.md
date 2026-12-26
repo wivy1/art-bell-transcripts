@@ -1024,13 +1024,13 @@ Well, I would say that's a lot if they're so interested in it. Yeah,
 I want to know how much gold is there.
 
 [01:08:42] Andrew Gause:  
-It's a big pile. It's one of the biggest finds in North America, and so, a matter of fact, studies show it would bring a hundred thousand jobs to your area. Am I right, ma'am?
+It's a big pile. It's one of the biggest finds in North America, and so, a matter of fact, studies show it would bring 100,000 jobs to your area. Am I right, ma'am?
 
 [01:08:52] Art Bell:  
 She's gone now.
 
 [01:08:53] Andrew Gause:  
-Oh yeah, the studies show it would bring a hundred thousand jobs to that region. You'd have miners making twice as much as the average monthly wage for the whole state. You know, a real shot in the arm to the local economy, and they've passed all the hurdles. It's not even in the park. It's like two miles outside of the park, but just every pressure has been brought to bear, and when it was clear that there was no domestic pressure that could stop this mine from opening, then the Interior Secretary asked the United Nations UNESCO to declare this park a World Heritage Site, meaning we, the people, no longer have sovereignty over the Yosemite National Park.
+Oh yeah, the studies show it would bring 100,000 jobs to that region. You'd have miners making twice as much as the average monthly wage for the whole state. You know, a real shot in the arm to the local economy, and they've passed all the hurdles. It's not even in the park. It's like two miles outside of the park, but just every pressure has been brought to bear, and when it was clear that there was no domestic pressure that could stop this mine from opening, then the Interior Secretary asked the United Nations UNESCO to declare this park a World Heritage Site, meaning we, the people, no longer have sovereignty over the Yosemite National Park.
 
 [01:09:33] Art Bell:  
 Yes, my question is, why are they doing this, Andrew?

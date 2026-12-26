@@ -518,13 +518,13 @@ This gentleman is a computer specialist. He sat down and created that image. It'
 Right.
 
 [00:54:42] Peter Davenport:  
-Very bright guy. He's lived in his area virtually all of his adult life. He knows the lay of the land quite well. Very good observer. Very precise reporter of what he saw, and apparently a very good memory of what he saw. Now his report fits in perfectly with about ten other reports, major reports we've received. We, in what we've posted to the website, if it's up there yet, it'll certainly be on our website tomorrow. We'll share it with you, Art.
+Very bright guy. He's lived in his area virtually all of his adult life. He knows the lay of the land quite well. Very good observer. Very precise reporter of what he saw, and apparently a very good memory of what he saw. Now his report fits in perfectly with about 10 other reports, major reports we've received. We, in what we've posted to the website, if it's up there yet, it'll certainly be on our website tomorrow. We'll share it with you, Art.
 
 [00:55:12] Art Bell:  
 Right.
 
 [00:55:14] Peter Davenport:  
-In addition to the eleven major reports that we've received so far, there have been other minor reports that tend to corroborate this incident. Again, in the first report we heard, the young lad reporting at 20 miles north of Seattle, he reports that it was blue. It is also blue over the submarine base. A matter of a few seconds later, we estimate. Later on, it turned green. It maneuvered. It went down. It went up. It streaked. It slowed, and it turned about 120 degrees to the left and shot up to Yakima.
+In addition to the 11 major reports that we've received so far, there have been other minor reports that tend to corroborate this incident. Again, in the first report we heard, the young lad reporting at 20 miles north of Seattle, he reports that it was blue. It is also blue over the submarine base. A matter of a few seconds later, we estimate. Later on, it turned green. It maneuvered. It went down. It went up. It streaked. It slowed, and it turned about 120 degrees to the left and shot up to Yakima.
 
 [00:55:48] Art Bell:  
 Well, no meteorite I can imagine could do any of that.

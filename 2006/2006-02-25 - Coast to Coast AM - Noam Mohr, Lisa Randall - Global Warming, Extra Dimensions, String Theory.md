@@ -1730,7 +1730,7 @@ Yes.
 What does she look at with the Jewish Kabbalah, talking about the ten Sephiroth and how those may relate to that? And then I have a follow up.
 
 [02:13:31] Lisa Randall:  
-You know, I think basically that has to do with the fact that we have ten fingers, so ten comes up a lot. But I don't think it has anything to do with that. You know, one is based on string theory, which was really only thought about in the 20th century. It's just a different theory, as far as I know. But I'm not that familiar with the Kabbalah, so I could be wrong.
+You know, I think basically that has to do with the fact that we have 10 fingers, so ten comes up a lot. But I don't think it has anything to do with that. You know, one is based on string theory, which was really only thought about in the 20th century. It's just a different theory, as far as I know. But I'm not that familiar with the Kabbalah, so I could be wrong.
 
 [02:13:53] Caller 7 (James):  
 And the other question I had for you was with the membranes in string theory. Is a better way to think about them as being interwoven or as being weaved in some manner that it's making people aware that it's, you know, undulating, and that there's always a possibility of movement. And anyway, that's what I had a question for you on.

@@ -281,7 +281,7 @@ And so much so that he had his family evacuated to the San Joaquin Valley from S
 Oh my God!
 
 [00:18:06] Jim Berkland:  
-And exactly ten years was something else for us to be concerned about. So, I think that Jack has something more going for him than just electronic signals.
+And exactly 10 years was something else for us to be concerned about. So, I think that Jack has something more going for him than just electronic signals.
 
 [00:18:18] Art Bell:  
 Well, Jim, I've been doing a lot of work in this big collective mind.
@@ -1393,7 +1393,7 @@ All right, that's what I wanted to know. Stay right there. We're at the bottom o
 We're about to go to phones with Professor Tierno. I'm Art Bell. Good morning, everybody. Stay right where you are.
 
 [02:28:51] Art Bell:  
-Doctor, my wife and I love Paris, France. It's our favorite city. Even if the French aren't our favorite people, Paris is beautiful. It's romantic. We go there when we can a lot. But you know, you get on a an airplane at Charles de Gaulle and you fly to Los Angeles. Inevitably, you get on the plane, no matter where you are, you're next to some lady who's got a little kid about like eight months old that's dumping in his diaper about every I don't know forty five minutes or so for the flight. And then you have another person very near you who's snorting all over the place, has obviously the flu or a terrible cold or whatever. And I have yet to take one transatlantic or Pacific flight and not come back sick as a dog. Airplanes are bad, aren't they?
+Doctor, my wife and I love Paris, France. It's our favorite city. Even if the French aren't our favorite people, Paris is beautiful. It's romantic. We go there when we can a lot. But you know, you get on a an airplane at Charles de Gaulle and you fly to Los Angeles. Inevitably, you get on the plane, no matter where you are, you're next to some lady who's got a little kid about like eight months old that's dumping in his diaper about every I don't know 45 minutes or so for the flight. And then you have another person very near you who's snorting all over the place, has obviously the flu or a terrible cold or whatever. And I have yet to take one transatlantic or Pacific flight and not come back sick as a dog. Airplanes are bad, aren't they?
 
 [02:29:43] Philip M. Tierno:  
 Well, unfortunately, to some degree, you're right. They are like trapping their guests, if you want to call them that.

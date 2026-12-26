@@ -2320,7 +2320,7 @@ Do you recall?
 You know what? I don't. I think a listener. I believe that a listener said you have got to interview this guy.
 
 [01:45:54] Caller 34:  
-And this has been what? Ten years ago? Five years ago?
+And this has been what? 10 years ago? Five years ago?
 
 [01:45:57] Art Bell:  
 Oh, good five years at least, sure.
@@ -4066,13 +4066,13 @@ I think we can expect more meteorological commotions as the ocean water heats up
 Yep,
 
 [02:36:28] Caller 51:  
-Resulting from the birth and death of stars. Sure. And also the displacement of stars due to solar collisions. Excuse me, which could send a rogue star system our way, impacting the Oort cloud as well, and displacing the jet stream. And if the system, and if the rogue system has an Oort cloud with up to a thousand comets, could enter the solar system, according to the Astronomy Magazine of this month.
+Resulting from the birth and death of stars. Sure. And also the displacement of stars due to solar collisions. Excuse me, which could send a rogue star system our way, impacting the Oort cloud as well, and displacing the jet stream. And if the system, and if the rogue system has an Oort cloud with up to 1,000 comets, could enter the solar system, according to the Astronomy Magazine of this month.
 
 [02:37:07] Art Bell:  
-A thousand comets?
+1,000 comets?
 
 [02:37:07] Caller 51:  
-Yes, a thousand comets. Yeah.
+Yes, 1,000 comets. Yeah.
 
 [02:37:10] Art Bell:  
 God, what a great title for a book, Night of a Thousand Comets.
@@ -4081,7 +4081,7 @@ God, what a great title for a book, Night of a Thousand Comets.
 We have been sending letters for over ten years to media personnel and government officials. Copies of which I'd be happy to send to you to post on your web page concerning such an event, such an eventuality, because it's not enough to depend upon a government that's able to act only after the fact with emergency funds. We need to embark upon a more preventive measure, and this people themselves will have to initiate.
 
 [02:37:42] Art Bell:  
-Sir, I guarantee you, if a thousand comets hit the earth, FEMA couldn't help at all.
+Sir, I guarantee you, if 1,000 comets hit the earth, FEMA couldn't help at all.
 
 [02:37:47] Caller 51:  
 Well, some of the atmospheric anomalies of recent times may be due to an approaching rogue system that is peripherals of an approaching rogue system, which could be such as the fireballs that we're seeing in increasing numbers, and the approach of a higher order could also be in evidence. So I think we need to be willing to make changes. We need to listen to broaden our concepts to adopt new priorities because far more than emergency funds are going to be required to provide the needed safeguards. Now, this may be the very reason why we are seeing so many " quote unquote" sightings of persons that are able and capable of assisting us through this period of trauma, which we are definitely going to go through.

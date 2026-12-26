@@ -620,7 +620,7 @@ And this year they will spend $70 billion. Yet the increase in demand has only g
 Mm.
 
 [00:38:52] Caller 11:  
-Ah, so the there's a three problem thing. One is that we have power companies exploiting the situation through the deregulation. The other is we have a San Onofre power plant down that supplies power to over a million customers.
+Ah, so the there's a three problem thing. One is that we have power companies exploiting the situation through the deregulation. The other is we have a San Onofre power plant down that supplies power to over 1 million customers.
 
 [00:39:07] Caller 11:  
 And the third is we have a government that is- does not respond to the disaster that they are participating in. This is like a very violent savings and loan debacle.
@@ -1469,7 +1469,7 @@ Right, and like in the case of the sub, the Soviet sub that went down.
 Yes.
 
 [01:30:46] Ginny Porter:  
-When we checked on that one, I know I you know at the time there were over a hundred sailors talking about the cursed sub. But when we checked it, as far as to see you know if there were any discarnates trapped on it.
+When we checked on that one, I know I you know at the time there were over 100 sailors talking about the cursed sub. But when we checked it, as far as to see you know if there were any discarnates trapped on it.
 
 [01:31:01] Art Bell:  
 Yes.

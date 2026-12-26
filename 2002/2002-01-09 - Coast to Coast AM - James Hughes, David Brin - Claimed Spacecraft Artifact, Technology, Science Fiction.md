@@ -71,7 +71,7 @@ Yes.
 This ad about asking if you pay nine million dollars for a piece of a UFO drive mechanism. Okay. Where did you get what what you think is maybe a piece of a UFO drive mechanism? That'd be my first question.
 
 [00:08:37] James Hughes:  
-Okay. Forty-four years ago, a friend of mine was down at a New Jersey dump on his motorcycle, and he saw a cigar-shaped UFO come in and hover over the dump. Then a door opened in the side, and he could hear a banging as if on radiator pipes. Then the.
+Okay. 44 years ago, a friend of mine was down at a New Jersey dump on his motorcycle, and he saw a cigar-shaped UFO come in and hover over the dump. Then a door opened in the side, and he could hear a banging as if on radiator pipes. Then the.
 
 [00:09:00] Art Bell:  
 You mean like the UFO then was making a deposit at the dump, sort of.
@@ -799,7 +799,7 @@ Listen, listen. We're ending up without any more time. I've got to go. So James,
 Yes.
 
 [00:38:16] Art Bell:  
-All right. Take care, James. That's James Hughes in Florida. They just opened the door, dumped it out forty four years ago. He's got it. He's got it. He's got it. He'd like nine million for it.
+All right. Take care, James. That's James Hughes in Florida. They just opened the door, dumped it out 44 years ago. He's got it. He's got it. He's got it. He'd like nine million for it.
 
 [00:38:33] Art Bell:  
 In a moment. In the moment, David Brin, a scientist, public speaker, and author. Several of his novels have been New York Times bestsellers, winning multiple Hugo, Nebula, and other awards. His eighty nine ecological thriller Earth foreshadowed global warming, cyber warfare, and near future trends like world like World Wide Web. A 1998 movie, directed by Kevin Costner, was loosely based on the Postman. His 15 novels have been translated into more than 20 languages. Several studio financed screenplays under pre-development consideration right now. Brin's 98 nonfiction book *The Transparent Society: Will Technology Force Us to Choose Between Freedom and Privacy?* deals with a wide range of threats and opportunities facing our wired society during this incredible information age we live in. His papers in scientific journals cover an eclectic range of topics from astronautics, astronomy, and optics to alternative dispute resolution, and it just goes on and on. His latest novel is called Kiln People. Kiln People, that's K I L N. Kiln People, released by Tor Books in December of 2001. We'll talk about that. He's also recently completed two major science fiction trilogies, with Heaven's Reach and Foundation's Triumph. The latter bringing to a grand finale Isaac Asimov's famed Foundation universe. So this is an interesting man. David Brin is his name, and in a moment he will be here.
@@ -1051,7 +1051,7 @@ Well, it just sure does make it go away because I am capable of looking at it an
 Well, there was a congressman or a senator the other day. I forget with who said he went. You know, he went to the airport. He had. He was forced to strip and then felt up like a a prized bull. I think he said, or something like that. As quote and you know, there's a lot of that going on now at the airports. Oh,
 
 [00:56:32] David Brin:  
-Sure. These things are happening to some degree, and they will always happen. Then, then there will be excessive overreactions. But take a look at how people feel about it. They don't like that, and we Americans have a tendency to get what we want over the course not of one year or two years, but over the course of ten years. You betcha. We tend to get what we want.
+Sure. These things are happening to some degree, and they will always happen. Then, then there will be excessive overreactions. But take a look at how people feel about it. They don't like that, and we Americans have a tendency to get what we want over the course not of one year or two years, but over the course of 10 years. You betcha. We tend to get what we want.
 
 [00:56:55] Art Bell:  
 So, what do you think we want in this regard? For example, with air safety, what do you think we want?
@@ -1326,7 +1326,7 @@ Oh yes, of course.
 And you'd need the dolphin vote.
 
 [01:16:59] David Brin:  
-Well, of course, and and this is just an extension of the process of inclusion that we've been engaged in, Republican and Democrat, for the last forty years. And that's one of the philosophical underpinnings deep underneath science fiction.
+Well, of course, and and this is just an extension of the process of inclusion that we've been engaged in, Republican and Democrat, for the last 40 years. And that's one of the philosophical underpinnings deep underneath science fiction.
 
 [01:17:15] Art Bell:  
 But here's why the dolphins would never get the vote because they would generally tend toward the the Democrat. Of course.

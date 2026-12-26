@@ -140,7 +140,7 @@ It was a series of 10 islands.
 10 islands,
 
 [00:14:53] Wendy Lockwood:  
-Ten large islands. Contrary to what Plato tells us, Plato's information is second hand. He didn't really have the information. It was theoretic more than anything else, but it was a series of 10 islands laid out and strung out through the Caribbean down to the coast of South America.
+10 large islands. Contrary to what Plato tells us, Plato's information is second hand. He didn't really have the information. It was theoretic more than anything else, but it was a series of 10 islands laid out and strung out through the Caribbean down to the coast of South America.
 
 [00:15:15] Art Bell:  
 Okay. Did the did South America at that time and North America as we know them exist?
@@ -3921,7 +3921,7 @@ I've been mailing them just regular mail. It works great. Just padded up, just l
 Yeah.
 
 [03:11:55] Mr. Fidget:  
-You know, I waited in line for forty five minutes to get that package out. I got there and they had me waiting. I wanted to say one other thing, Arthur. It's a fellow here that drove 40 miles to come and be here at the payphone where we're at, and he just wanted to say hi to Art Bell.
+You know, I waited in line for 45 minutes to get that package out. I got there and they had me waiting. I wanted to say one other thing, Arthur. It's a fellow here that drove 40 miles to come and be here at the payphone where we're at, and he just wanted to say hi to Art Bell.
 
 [03:12:09] Art Bell:  
 Real. All right. Here he is. Put him on.

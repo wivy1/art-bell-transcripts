@@ -186,7 +186,7 @@ Well, well, wait a minute. Wait a minute. I'll give you the rest of the story he
 Gotcha.
 
 [00:12:25] Philip Hoag:  
-We're saying, well, hello, we would like some civil defense literature, and this guy looks at us and he starts da da da da, you know, how did you get in here? Well, we just want some civil defense literature, and this guy's wetting his pants, you know, he's picking up the phone and calling different extensions, and he's trying to get somebody to come out and get rid of us. In the meantime, we're scoping this place out, looking at his, you know, his security monitors and looking at the hinges on his blast door and scoping things out. And it took him about ten minutes to get somebody to come out, you know, in a nice suit and tie. And he brings us out an application for literature. And he said, "Take this back to your state FEMA director, and if he gives signs an authorization, then we can give you some literature."
+We're saying, well, hello, we would like some civil defense literature, and this guy looks at us and he starts da da da da, you know, how did you get in here? Well, we just want some civil defense literature, and this guy's wetting his pants, you know, he's picking up the phone and calling different extensions, and he's trying to get somebody to come out and get rid of us. In the meantime, we're scoping this place out, looking at his, you know, his security monitors and looking at the hinges on his blast door and scoping things out. And it took him about 10 minutes to get somebody to come out, you know, in a nice suit and tie. And he brings us out an application for literature. And he said, "Take this back to your state FEMA director, and if he gives signs an authorization, then we can give you some literature."
 
 [00:13:13] Art Bell:  
 What the hell? Since when do you fill out applications for-
@@ -1642,7 +1642,7 @@ I was just kidding. You can make two comments. What's your other one?
 Okay, and this is my question. What do you think are the chances that in the next 10 years that we're going to get into war with another country?
 
 [01:35:04] Art Bell:  
-Huh? Well, almost 100%. Which ten years have we not been at war with some country? That was my answer. Which decade would you say was entirely free of conflict for the U.S.?
+Huh? Well, almost 100%. Which 10 years have we not been at war with some country? That was my answer. Which decade would you say was entirely free of conflict for the U.S.?
 
 [01:35:19] Caller 6 (Ben):  
 Well, there's probably a couple of them, but not very much.

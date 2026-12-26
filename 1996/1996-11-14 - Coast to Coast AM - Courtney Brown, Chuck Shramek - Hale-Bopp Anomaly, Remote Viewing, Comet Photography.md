@@ -1493,7 +1493,7 @@ The vision is within a few months we'll have a building. Within a few months we'
 Yes, sir.
 
 [02:42:35] Courtney Brown:  
-If we're going to transform the planet as an institute, we have the vision that we have to be transformed as well. Right now we're the biggest remote viewing place ever, but the point is, it's minuscule to what must be to must to what must happen in the future and in the very near future. We can't wait for ten years for this thing to occur. The Farsight Institute will have a facility, a place. It'll be a nonprofit, professional remote viewing institute that'll be serving a planetary educational purpose. And that is the vision. So never think that what we're currently doing now, as impressive and as interesting as it is on the web and other places, it's just the beginning of what's to come.
+If we're going to transform the planet as an institute, we have the vision that we have to be transformed as well. Right now we're the biggest remote viewing place ever, but the point is, it's minuscule to what must be to must to what must happen in the future and in the very near future. We can't wait for 10 years for this thing to occur. The Farsight Institute will have a facility, a place. It'll be a nonprofit, professional remote viewing institute that'll be serving a planetary educational purpose. And that is the vision. So never think that what we're currently doing now, as impressive and as interesting as it is on the web and other places, it's just the beginning of what's to come.
 
 [02:43:16] Art Bell:  
 All right. Now,

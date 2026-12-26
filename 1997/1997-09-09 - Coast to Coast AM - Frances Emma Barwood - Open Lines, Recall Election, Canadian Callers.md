@@ -3755,7 +3755,7 @@ And the network makes no money from it either.
 But it does cost money to get on the web. It was ever so aside from the other stuff on the computer.
 
 [03:13:01] Art Bell:  
-Well, these days, you can get on the web for, I mean, $19.95 flat rate. You can be on there twenty-four hours a day.
+Well, these days, you can get on the web for, I mean, $19.95 flat rate. You can be on there 24 hours a day.
 
 [03:13:11] Caller 43 (Steve):  
 Let me just say one more thing, Art. The bombs that are missing.

@@ -1060,7 +1060,7 @@ If people can understand that this sacrifice is needed so that your children can
 But this is the home of the free, land of the brave. Constitution, Bill of Rights. You.
 
 [01:43:25] John Hogue:  
-I know, but if your Bill of Rights, it'll be the home of the dead. The you know, by the dead and from the dead because it will cause wars in the 2020s with the same people in the future. If there's two billion more people on this planet, there are prophecies that are waiting to be fulfilled that will show that Armageddon came not because of what was going on in the Middle East, but because everybody's running out of water and food.
+I know, but if your Bill of Rights, it'll be the home of the dead. The you know, by the dead and from the dead because it will cause wars in the 2020s with the same people in the future. If there's 2 billion more people on this planet, there are prophecies that are waiting to be fulfilled that will show that Armageddon came not because of what was going on in the Middle East, but because everybody's running out of water and food.
 
 [01:43:53] Art Bell:  
 Oh gosh, John, there's going to be two billion people more on the planet very quickly.
@@ -1264,7 +1264,7 @@ Well, what is happening is yes, new religious movements are coming up. New ideas
 What do you imagine a new religion that might have success in bringing social behavior back into line again might be.
 
 [02:05:19] John Hogue:  
-Well, as I understand it will be a religion that brings responsibility for your divine nature back to yourself, and doesn't blame it or put it on anybody else's shoulders. And it will be a more scientifically based religion because the Aquarian Age in predictive astrology is an age of science. It's not an age of faith. In the last twenty centuries we evolved through the age of faith, where you believe and trust without knowing. The Aquarian Age, a lot of the prophecies show that a century from now, many of the religions we have today won't, even if they have the same names, will not be recognizable.
+Well, as I understand it will be a religion that brings responsibility for your divine nature back to yourself, and doesn't blame it or put it on anybody else's shoulders. And it will be a more scientifically based religion because the Aquarian Age in predictive astrology is an age of science. It's not an age of faith. In the last 20 centuries we evolved through the age of faith, where you believe and trust without knowing. The Aquarian Age, a lot of the prophecies show that a century from now, many of the religions we have today won't, even if they have the same names, will not be recognizable.
 
 [02:05:56] Art Bell:  
 See, maybe we'll begin to worship geneticists.

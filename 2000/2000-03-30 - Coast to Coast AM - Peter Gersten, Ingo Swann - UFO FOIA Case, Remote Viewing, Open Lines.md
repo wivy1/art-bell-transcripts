@@ -1358,7 +1358,7 @@ Yeah.
 Well, in 1975, I got it. Found myself invited into a very strange, remote viewing thing, and that's the whole story of that. Is the first part of my book, Penetration. And it turned out that I mean this was really, really strange, the way it went about and things. But it turned out that the guy involved was very obviously part of a larger system having deep concern in extraterrestrial matters. He wanted me to remote view certain locations on the moon, of all things. So I did that, and then he kept asking while we were doing this. It took about three days in an underground installation somewhere. It took about three days, and he kept introducing the topic of telepathy as a oh by the way type of thing. And so finally, I, you know, I can be really naive sometimes, and it took me about 48 hours to say this guy's not interested in remote viewing. He already knows what's on the moon. He's interested in the telepathic thing, you know. And so I said, "Come on, you guys have a problem, a telepathic problem with ETs, don't you?" And of course, I blew the cool of everybody. And I had promised not to talk about this for ten years.
 
 [01:44:34] Art Bell:  
-For ten years,
+For 10 years,
 
 [01:44:35] Ingo Swann:  
 No paper trail of this project or anything. But actually what had happened was, I briefly got on the inside of this super duper secret thing of dealing with ETs. And it turns out I didn't play my cards right. If I had played my cards better, I could have probably been taken into the whole thing and become a lifetime project. You know.

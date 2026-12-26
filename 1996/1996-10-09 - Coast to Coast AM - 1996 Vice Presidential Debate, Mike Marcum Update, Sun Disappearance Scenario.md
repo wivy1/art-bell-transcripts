@@ -1194,7 +1194,7 @@ In the day today, and he has begun going. He's about halfway through the first d
 Yeah, I bet. Finally, last question: What is the difference between Chancellor Broadcasting Company and Talk Radio Network?
 
 [01:32:03] Art Bell:  
-Well, they're different corporate entities. Chancellor Broadcasting Company is me. In other words, it is only my show, my program. Okay. TRN is an offshoot. Came after CBC and carries the rest of the twenty-four hours a day of programming.
+Well, they're different corporate entities. Chancellor Broadcasting Company is me. In other words, it is only my show, my program. Okay. TRN is an offshoot. Came after CBC and carries the rest of the 24 hours a day of programming.
 
 [01:32:23] Caller 16 (Michael):  
 Okay, so you are the only program that CBC carries.
@@ -2536,7 +2536,7 @@ Gore won. It's impossible. But but Gore one, and and I'll tell you something of 
 I have a prophecy that from a psychic friend who had some other psychic friend tell her that that the Clinton would be elected, but then he would be impeached, and I hate to hear that. So I hope we'll all try to do some prayers and not to have our country face that.
 
 [02:41:22] Art Bell:  
-Well, I agree with you. Thank you. I think that Mr. Clinton is going to be reelected, and I hope to hell he's not impeached. I mean, I've already faced this re-election business. I know that's going to occur. America going through an impeachment. You see, I went through the Richard Nixon years. Believe me, as many of you did. It is so horrible for a country that even with Mr. Clinton, it is the last thing you should ever want or ever hope for or wish for. An impeachment or even a threatened impeachment producing resignation is so terrible that it takes a nation thirty years Or a generation to recover from it. No, you don't want that. Wildcard line, you're on the air. Hi.
+Well, I agree with you. Thank you. I think that Mr. Clinton is going to be reelected, and I hope to hell he's not impeached. I mean, I've already faced this re-election business. I know that's going to occur. America going through an impeachment. You see, I went through the Richard Nixon years. Believe me, as many of you did. It is so horrible for a country that even with Mr. Clinton, it is the last thing you should ever want or ever hope for or wish for. An impeachment or even a threatened impeachment producing resignation is so terrible that it takes a nation 30 years Or a generation to recover from it. No, you don't want that. Wildcard line, you're on the air. Hi.
 
 [02:42:14] Caller 36:  
 Yeah, I've been listening to you for a while, and I'm surprised how rude you are to your callers and and your speech and how you talk to them. Just Goes to show what kind of a smoker face you really are.

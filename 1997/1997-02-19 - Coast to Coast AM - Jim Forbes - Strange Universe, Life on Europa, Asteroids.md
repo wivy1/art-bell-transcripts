@@ -1577,7 +1577,7 @@ Okay.
 Did you grab a camera?
 
 [01:49:32] Caller 14 (Sam Spy):  
-See, this is what I'm saying. I did not have enough time. It was this happened in an amount of thirty seconds. Yeah, I don't see it that way.
+See, this is what I'm saying. I did not have enough time. It was this happened in an amount of 30 seconds. Yeah, I don't see it that way.
 
 [01:49:42] Art Bell:  
 Yeah, I have sympathy with that, Jim. I saw one too in my life. I've only seen one, and there was no camera. It was at night. Even as a matter of fact, if I'd had a camera, it would not have captured what I saw. I might have got an image of a light or something, but that's not going to prove a thing. So, I have a lot of sympathy with people who have sightings, and you always ask, "Did you take a photograph?" No, no, of course not. It all occurred too quickly. But there are photographs out there.
@@ -2440,7 +2440,7 @@ Well, I've got actually another hour and ten minutes to go.
 Well, I'm gonna have to probably I'm picking you up from Kansas City. I'm in Houston.
 
 [02:34:12] Art Bell:  
-I understand. Well, you'll get it then for about another forty minutes in Kansas City. Wonder how did you people in Kansas City feel when you saw the first target of the asteroid was Kansas City? Moreover, I wonder how the people of Dallas felt. I mean, their city was utterly and totally destroyed. That was really something. You know, I've got to admit the special effects were pretty good. If only they could have done a better job of the second half of the story. Wildcard line, you're on the air, huh?
+I understand. Well, you'll get it then for about another 40 minutes in Kansas City. Wonder how did you people in Kansas City feel when you saw the first target of the asteroid was Kansas City? Moreover, I wonder how the people of Dallas felt. I mean, their city was utterly and totally destroyed. That was really something. You know, I've got to admit the special effects were pretty good. If only they could have done a better job of the second half of the story. Wildcard line, you're on the air, huh?
 
 [02:34:45] Caller 30:  
 Carson, California, Art. How you doing?

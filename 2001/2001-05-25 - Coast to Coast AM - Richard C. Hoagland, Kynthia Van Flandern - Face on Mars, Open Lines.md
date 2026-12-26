@@ -50,7 +50,7 @@ Well, first of all, in homage to my political friend who has been giving me insi
 Yes.
 
 [00:10:43] Richard C. Hoagland:  
-Ten years ago I said this thing was a puddy tat.
+10 years ago I said this thing was a puddy tat.
 
 [00:10:46] Art Bell:  
 You did say that at the UN, didn't you?

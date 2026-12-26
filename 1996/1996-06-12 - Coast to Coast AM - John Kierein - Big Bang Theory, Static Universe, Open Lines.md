@@ -1384,7 +1384,7 @@ I'm moving. I'm thinking of moving. I'm thinking of heading up towards Seattle. 
 Okay.
 
 [02:08:47] Caller 23 (Sam):  
-Thirty four years in this state. I think I've had it. Got to get out. But I got a theory here.
+34 years in this state. I think I've had it. Got to get out. But I got a theory here.
 
 [02:08:52] Art Bell:  
 You'll be back.

@@ -230,7 +230,7 @@ Exactly, and it's from the aviation industry, and we give those people special d
 Sure.
 
 [00:27:41] Peter Davenport:  
-In a nutshell, what this gentleman will describe is a very unusual event in Wisconsin, somewhere west of Eagle River. It generated apparently a number of reports or telephone calls to the local sheriff's office. I think this gentleman will mention the sheriff's office or the county of the sheriff and mentions a sonic boom and a mushroom cloud. I don't know what to make of this. I play it in part because if there's anybody out in Wisconsin who was witness to this event, we would certainly be most grateful for any kind of reports they could provide us over the internet. Let me just go to this audio cut. It runs only about thirty seconds or so. But-
+In a nutshell, what this gentleman will describe is a very unusual event in Wisconsin, somewhere west of Eagle River. It generated apparently a number of reports or telephone calls to the local sheriff's office. I think this gentleman will mention the sheriff's office or the county of the sheriff and mentions a sonic boom and a mushroom cloud. I don't know what to make of this. I play it in part because if there's anybody out in Wisconsin who was witness to this event, we would certainly be most grateful for any kind of reports they could provide us over the internet. Let me just go to this audio cut. It runs only about 30 seconds or so. But-
 
 [00:28:24] Art Bell:  
 All right.

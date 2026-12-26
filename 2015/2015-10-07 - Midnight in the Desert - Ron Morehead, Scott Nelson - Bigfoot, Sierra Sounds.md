@@ -52,7 +52,7 @@ Thank you.
 Thank you.
 
 [00:11:45] Art Bell:  
-Sorry, couldn't resist. So I'm not sure where to start. I have two, you know, bios and sets of questions here that look a lot alike. So we'll do it that way. Let us begin with Ron. And the question is, Ron, what is it? Forty years in this now?
+Sorry, couldn't resist. So I'm not sure where to start. I have two, you know, bios and sets of questions here that look a lot alike. So we'll do it that way. Let us begin with Ron. And the question is, Ron, what is it? 40 years in this now?
 
 [00:12:02] Ron Morehead:  
 Since 1971, so I guess it'd be more like 44 years.

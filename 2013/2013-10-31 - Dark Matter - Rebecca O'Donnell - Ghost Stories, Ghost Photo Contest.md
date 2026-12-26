@@ -310,7 +310,7 @@ Okay.
 This is a story about when my wife and I were newlyweds, and as newlyweds, kind of do around that time, they'll go visit their parents, you know, once a week or so. And my wife said she was going to go visit her mother. I said, "That's fine. I'm going to go ahead and just stay home. I'm in my pajamas." And about 40 minutes later, she came back and she said, "You're not going to believe what happened to me on the ride home," and being the foolish young husband, I said that sounds great, honey. But let me go ahead and just finish up this video game that I'm playing right now, and so that frustrated her.
 
 [00:28:42] Art Bell:  
-You're already like a husband of about ten years. Not a newlywed. A newlywed jumps up.
+You're already like a husband of about 10 years. Not a newlywed. A newlywed jumps up.
 
 [00:28:48] Caller 3 (Jason):  
 I was in hot water.

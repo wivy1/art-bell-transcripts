@@ -2004,7 +2004,7 @@ I suggest another flavor? How about cat flavor? Have you ever noticed New York c
 That's disgusting, sir. That's disgusting. That that that implies that cats would be cannibalistic.
 
 [02:04:06] Caller 37 (Jeff):  
-But that's really how they're always cleaning themselves, and you know they spend twenty three hours a day. That's really disgusting.
+But that's really how they're always cleaning themselves, and you know they spend 23 hours a day. That's really disgusting.
 
 [02:04:14] Art Bell:  
 Cleaning oneself does not translate to eating oneself.

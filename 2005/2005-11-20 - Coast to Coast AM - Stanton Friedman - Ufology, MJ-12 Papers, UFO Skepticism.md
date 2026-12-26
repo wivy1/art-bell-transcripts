@@ -866,7 +866,7 @@ Yes.
 Well, we're not going to be leaking a lot of stuff out there. They're assuming that there's no colonization, no migration, no travel. That the technology that's being used is such that we could pick up their signals and interpret them. And as they find nothing with their looking, they keep saying, "Well, maybe they're 500 light years away or 1,000 light years away."
 
 [01:25:03] Art Bell:  
-Interestingly, by the way, Stanton, they are beginning to say even we, meaning SETI, must perhaps get to the point in the next fifty years of looking that if we do not find something, we're going to have to conclude the possibility of there being nothing. They're actually beginning to say that.
+Interestingly, by the way, Stanton, they are beginning to say even we, meaning SETI, must perhaps get to the point in the next 50 years of looking that if we do not find something, we're going to have to conclude the possibility of there being nothing. They're actually beginning to say that.
 
 [01:25:22] Stanton Friedman:  
 Well, they're getting discouraged because they're you know it's an empty hole that they're looking down.
@@ -1381,7 +1381,7 @@ Yes, and as a matter of fact, in '52 there was an unbelievable number of militar
 Yes.
 
 [02:06:42] Stanton Friedman:  
-Came back. They did over a hundred missions over there. Must be pretty good pilots, don't you think?
+Came back. They did over 100 missions over there. Must be pretty good pilots, don't you think?
 
 [02:06:49] Art Bell:  
 Excellent.

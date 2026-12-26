@@ -2039,7 +2039,7 @@ Yes, he is. Been dead since...
 Okay. Okay. Well, we're talking...
 
 [01:40:29] Unknown Speaker 6 (recording):  
-Been dead for eleven years or so.
+Been dead for 11 years or so.
 
 [01:40:30] Unknown Speaker 5 (recording):  
 Oh, okay.

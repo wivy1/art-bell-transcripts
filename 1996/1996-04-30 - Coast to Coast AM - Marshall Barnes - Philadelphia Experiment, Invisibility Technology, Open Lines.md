@@ -2461,7 +2461,7 @@ Oh, my Comet.
 Yeah.
 
 [02:33:35] Art Bell:  
-Well, I heard a screech out of the other room here about twenty minutes ago that sounded like a chupacabra. And so they're having fun in there, chasing each other around the house like ponies.
+Well, I heard a screech out of the other room here about 20 minutes ago that sounded like a chupacabra. And so they're having fun in there, chasing each other around the house like ponies.
 
 [02:33:48] Caller 36 (Andy):  
 Okay. Have we gotten- have we gotten Comet anywhere near you?

@@ -194,7 +194,7 @@ I'd love to talk about it. I would love nothing better because it's you know to 
 Well, you've probably been on what the hospital virtually for a week or something.
 
 [00:20:18] Whitley Strieber:  
-Oh yeah, we're at the hospital most of the time, and we're but we you know we're right at the other end of the phone. We're ten minutes away from the hospital, and yes, I would like to very much talk about some of those the fascinating stuff that's going on. The stuff we had back in May, a rancher in South Texas shot a strange animal, and it's unfortunate. I mean,
+Oh yeah, we're at the hospital most of the time, and we're but we you know we're right at the other end of the phone. We're 10 minutes away from the hospital, and yes, I would like to very much talk about some of those the fascinating stuff that's going on. The stuff we had back in May, a rancher in South Texas shot a strange animal, and it's unfortunate. I mean,
 
 [00:20:43] Art Bell:  
 You know, is this one called the Elmendorf Beast?

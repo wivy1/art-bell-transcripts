@@ -1125,7 +1125,7 @@ Well, it's going on today with the congressman, which is taking all these gifts 
 The only point I want to make about this is that they're going back 20 years. You see, there is no statute limitations. In other words, someone can bring up a charge. some, and this is happening throughout the whole public, I guess. 15 or 20 years ago, somebody is going to bring up some kind of charge against you, and I don't really think that that's fair. That they should set some kind of.
 
 [01:50:31] Art Bell:  
-Well, some of what they're charging Rostenkowski with is very current. It's not all back twenty years. A lot of it's very current, sir.
+Well, some of what they're charging Rostenkowski with is very current. It's not all back 20 years. A lot of it's very current, sir.
 
 [01:50:41] Caller 16 (Martin):  
 There's other there's other trials.
@@ -2064,7 +2064,7 @@ Get the show.
 Oh, I see. I see as a kind of a, as a political event. Yes.
 
 [02:30:08] Caller 29:  
-Because we would have this for over twenty-two years.
+Because we would have this for over 22 years.
 
 [02:30:12] Art Bell:  
 Well,

@@ -2582,7 +2582,7 @@ That's a pretty ominous future you're painting there, buddy.
 Yeah, I mean, I guess it won't all happen within thirty, but I've heard estimates of fifty.
 
 [02:23:05] Art Bell:  
-Fifty years. And we'll just dream of the days when you could pop the top on a can of whatever it is you love and enjoy it.
+50 years. And we'll just dream of the days when you could pop the top on a can of whatever it is you love and enjoy it.
 
 [02:23:15] Caller 36:  
 No more lemons, limes, no more Sprite.

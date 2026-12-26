@@ -47,7 +47,7 @@ Well, that doesn't seem fair. Wait, I can start by saying that's one of the ques
 Fine, fine, fine. You were involved in some incredible work. I mean, I can't even imagine what it was like to go into Iraq, and we'll get that first. Though I want to talk about your book. I guess when you retire from the CIA, you live on whatever you get from the CIA, and if you did retire after twenty or however you, how many do you have to have anyway?
 
 [00:19:45] Charles Faddis:  
-If you're in the clandestine service doing what I was doing, you can retire at twenty years. I had been in the army before then, so you know you that that federal service is cumulative. Anyway, yes, I retire. I was able to retire from them, so I get a pension from them.
+If you're in the clandestine service doing what I was doing, you can retire at 20 years. I had been in the army before then, so you know you that that federal service is cumulative. Anyway, yes, I retire. I was able to retire from them, so I get a pension from them.
 
 [00:20:01] Art Bell:  
 I would imagine the odds are with them never having to pay pension if your work is dangerous enough.

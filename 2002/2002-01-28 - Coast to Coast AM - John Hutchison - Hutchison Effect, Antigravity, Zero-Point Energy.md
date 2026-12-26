@@ -409,7 +409,7 @@ I was highly fascinated by the Philadelphia experiment. I read some of the books
 What made you decide on, for example, 455 kilohertz?
 
 [00:21:08] John Hutchison:  
-Seems to be a magical frequency, the fundamental frequency of many things. I was basically for about ten years prior to the discovery. I didn't promote this, but ten years prior to this, I enjoyed playing with radio equipment, Tesla machines, and was quite immersed in it. Led quite a lonely lifestyle in Lynn Valley, North Vancouver. That's another part of Vancouver. Had a lot of time to play with these things.
+Seems to be a magical frequency, the fundamental frequency of many things. I was basically for about 10 years prior to the discovery. I didn't promote this, but 10 years prior to this, I enjoyed playing with radio equipment, Tesla machines, and was quite immersed in it. Led quite a lonely lifestyle in Lynn Valley, North Vancouver. That's another part of Vancouver. Had a lot of time to play with these things.
 
 [00:21:36] Art Bell:  
 You began at what age?
@@ -1453,7 +1453,7 @@ Hello. Hello, Art. This is Bob from Los Angeles.
 Yes, sir.
 
 [01:16:13] Caller 2 (Bob):  
-Yes, I've been following Mr. Hutchison's experiments for about ten years now, and I've been trying for five years to get him on your show. I thought he was sort of ended up like Tesla hit by a car in a street corner. But yeah, you're going the right way there with going after the military aspect and you know, supporting life. I mean, I was thinking that this is basically propulsion system for a craft that could virtually lift and leave this planet. I'm thinking that our atmosphere is thinning so much year by year that eventually we may need what you have designed to leave this planet and go elsewhere and probably end up saving life on this planet. You're aware of that, right?
+Yes, I've been following Mr. Hutchison's experiments for about 10 years now, and I've been trying for five years to get him on your show. I thought he was sort of ended up like Tesla hit by a car in a street corner. But yeah, you're going the right way there with going after the military aspect and you know, supporting life. I mean, I was thinking that this is basically propulsion system for a craft that could virtually lift and leave this planet. I'm thinking that our atmosphere is thinning so much year by year that eventually we may need what you have designed to leave this planet and go elsewhere and probably end up saving life on this planet. You're aware of that, right?
 
 [01:16:56] John Hutchison:  
 Yeah, I'm aware of that, and it also could be used for control of all the radioactive waste. There's some experiments there that I did some years ago that made radioactive material inert. It also could help sweep the atmosphere and make a resurrection of an environment. That's what I like to see happen also with this kind of technology.

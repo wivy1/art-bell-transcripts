@@ -1098,7 +1098,7 @@ And one of the, I guess, the offshoot you might say, was a program that aired on
 Okay, where are we going here?
 
 [00:52:28] Caller 9 (Johnny):  
-Okay, well, what I wanted to get around to you was there was a guest on this show, and usually the people who were came to the institute became guests on this show. This guy was an anthropologist or an archaeologist, and he said that you know they have a game that they play at the Society of Archaeology, and it's worldwide. Like, and if you come up with something that doesn't go along with the program, well, you have to suppress it. And he said there was over a hundred sites worldwide that they had found, not he himself, but people, different people had that had proof of civilized societies that went back 30 to 100 million years,
+Okay, well, what I wanted to get around to you was there was a guest on this show, and usually the people who were came to the institute became guests on this show. This guy was an anthropologist or an archaeologist, and he said that you know they have a game that they play at the Society of Archaeology, and it's worldwide. Like, and if you come up with something that doesn't go along with the program, well, you have to suppress it. And he said there was over 100 sites worldwide that they had found, not he himself, but people, different people had that had proof of civilized societies that went back 30 to 100 million years,
 
 [00:53:16] Art Bell:  
 Sure.
@@ -1782,7 +1782,7 @@ Yeah,
 They probably are going to be real concerned about somebody doing pirate broadcasting. Was it like a twenty four hour operation?
 
 [01:24:28] Pat Murphy:  
-Yes, it was. Yeah, see, most of these guys getting busted are doing twenty four hours around the clock, and but they've got a lot of people involved. If they're doing something that the local commercial broadcasters have long ago abandoned, and that is that they get the community involved in the station. They're talking about local people. We've gotten with the consolidation in commercial broadcasting, and with consultants who have mediocratized everything in broadcasting. Everything's at the lowest common denominator. They take chances. They do interesting radio, and the big chains don't do that anymore because they have one national program director who says, "Well, I'll do it this way."
+Yes, it was. Yeah, see, most of these guys getting busted are doing 24 hours around the clock, and but they've got a lot of people involved. If they're doing something that the local commercial broadcasters have long ago abandoned, and that is that they get the community involved in the station. They're talking about local people. We've gotten with the consolidation in commercial broadcasting, and with consultants who have mediocratized everything in broadcasting. Everything's at the lowest common denominator. They take chances. They do interesting radio, and the big chains don't do that anymore because they have one national program director who says, "Well, I'll do it this way."
 
 [01:25:09] Art Bell:  
 I know,
@@ -2040,7 +2040,7 @@ I think you're safe right now.
 [01:37:16] Art Bell:  
 All right, then. I'll hold the story and I'll tell it a little while and I'll trust you, and I'll send you a bill if I get in trouble. But first, let us cover what is probably very dangerous stuff for me because I am part of a gigantic conglomerate, Jacor which owns Rush Limbaugh, Dr. Laura Schlessinger, and myself.
 
-And I am on four hundred radio stations, and I am very mindful of the fact that there I am on 400 stations. That means four hundred local guys don't have a job. That means four hundred local stations are not originating programming in their town or their city, but rather running my show from satellite.
+And I am on 400 radio stations, and I am very mindful of the fact that there I am on 400 stations. That means 400 local guys don't have a job. That means 400 local stations are not originating programming in their town or their city, but rather running my show from satellite.
 
 [01:38:03] Pat Murphy:  
 Let me let me interrupt you for a second. I'd have to disagree with that because even in the beginning days of radio, they went to the networks. They went to NBC, CBS, NBC Blue. There was always some kind of a network entertainment that was coming in.

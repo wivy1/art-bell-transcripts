@@ -122,7 +122,7 @@ You became JG. Oh, you became a lieutenant.
 Yes, and then of course after Christmas we were assigned to the Institute of Advanced Study at Princeton, New Jersey.
 
 [00:09:25] Art Bell:  
-By the way, do you know that I was in the Air Force and second lieutenants were sort of like the bottom of the barrel. Ones who had come through these 90-day schools, Al. I mean, any enlisted man of any period at all in the service, there was no greater fear than somebody like you who just came out of ninety days and all of a sudden has all this power.
+By the way, do you know that I was in the Air Force and second lieutenants were sort of like the bottom of the barrel. Ones who had come through these 90-day schools, Al. I mean, any enlisted man of any period at all in the service, there was no greater fear than somebody like you who just came out of 90 days and all of a sudden has all this power.
 
 [00:09:48] Al Bielek:  
 Yes, there are many stories told about the ninety-day wonders. None of them were true, too.
@@ -680,7 +680,7 @@ That's right, it wasn't there. They knew it wasn't there, and of course they cou
 Yep, for their from their perspective, it was that was it. You were gone. Now tell me, at that moment, you said a blinding blue flash, obviously reported by observers. What about you? You were in the control room.
 
 [00:48:16] Al Bielek:  
-Oh, Duncan and I in the control room noticed after approximately thirty seconds or so that things weren't right, and we were getting strange, wavering effects in the light level of the 6L6s. They were getting brighter and they were getting dimmer, and this never had happened before, and any of the tests. And then we started to get what appeared to be high voltage jock over in the control room from various equipment, and there was no high voltage equipment in that control.
+Oh, Duncan and I in the control room noticed after approximately 30 seconds or so that things weren't right, and we were getting strange, wavering effects in the light level of the 6L6s. They were getting brighter and they were getting dimmer, and this never had happened before, and any of the tests. And then we started to get what appeared to be high voltage jock over in the control room from various equipment, and there was no high voltage equipment in that control.
 
 [00:48:43] Art Bell:  
 Brighter and dimmer, right? The 6L6 had a filament, a six volt filament, a red bright one. That's right. So they're getting brighter and dimmer, would indicate the filament voltage was changing. At least that's the first thing I would lead to, I guess.
@@ -1088,7 +1088,7 @@ Yes, I was the same age. Even though I traveled 40 years in time, I was still of
 So, for von Neumann and company, all those years had gone by. For you, it was but an instant.
 
 [01:23:11] Al Bielek:  
-Yes, but for him, he had gone through it the normal way and was forty years older.
+Yes, but for him, he had gone through it the normal way and was 40 years older.
 
 [01:23:15] Art Bell:  
 All right, that makes sense. Wildcard line, you're on the air with Al Bielek. Hi.

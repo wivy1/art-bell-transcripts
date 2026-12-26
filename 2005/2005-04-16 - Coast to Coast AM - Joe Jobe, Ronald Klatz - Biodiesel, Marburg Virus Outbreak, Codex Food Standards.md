@@ -407,7 +407,7 @@ Died a very mysterious death.
 I'm not surprised. Not for one second. You don't think that was as threatening then as it would be now? Sure, it was threatening. The oil companies probably. Well, then, of course. Well, we thought the oil would keep coming from the ground forever. In fact, you know what? There are people today who think that the oil wells, the oil. This is the truth, Joe. That you know, the oil that we pumped out of the ground is being magically replaced by Mother Nature. Have you heard that story?
 
 [00:40:28] Joe Jobe:  
-I have heard that theory, and it and it's pretty ridiculous. Everyone knows. Everyone that has seriously looked at this, the National Geological Survey, the Department of Energy, and all of the world's the preponderance of the evidence is clearly, mineral oil, fossil fuel is a finite resource. We know that we that it we're going to run out of it. But what is not known, what there is not general agreement on, is when estimates are anywhere from forty years out to you know we could be declining and reach peak oil production, you know, in the very near term. Some people think we may have already.
+I have heard that theory, and it and it's pretty ridiculous. Everyone knows. Everyone that has seriously looked at this, the National Geological Survey, the Department of Energy, and all of the world's the preponderance of the evidence is clearly, mineral oil, fossil fuel is a finite resource. We know that we that it we're going to run out of it. But what is not known, what there is not general agreement on, is when estimates are anywhere from 40 years out to you know we could be declining and reach peak oil production, you know, in the very near term. Some people think we may have already.
 
 [00:41:21] Art Bell:  
 Yes, we may be at peak oil right now.
@@ -545,7 +545,7 @@ Yeah, not not a not a good scenario. And this this this bug has to be contained.
 How rapid is the onset?
 
 [00:56:16] Ronald Klatz:  
-Well, the it can be a ten. It can be an incubation time of ten days, or it can be sooner.
+Well, the it can be a ten. It can be an incubation time of 10 days, or it can be sooner.
 
 [00:56:22] Art Bell:  
 That's like the flu.
@@ -987,7 +987,7 @@ Apparently so, and
 Wow,
 
 [01:35:52] Ronald Klatz:  
-You know, I and and not to you know, and I don't want people to stay up and you know have nightmares about Marburg coming to the United States anytime soon. I don't think that there's good reason to expect that. Not yet, anyway. But you know, you're absolutely right. There, you know, there, you know, this is a very troublesome issue. And you know, SARS is 75% fatal. Bird flu is 50% fatal. And the head of the World Health Organization is talking about a if a bird flu pandemic was to strike, and the bird flu was to that they're that they're fighting right now in Vietnam and in parts of Asia was to you know find its way around the globe, it could lead to perhaps a billion deaths
+You know, I and and not to you know, and I don't want people to stay up and you know have nightmares about Marburg coming to the United States anytime soon. I don't think that there's good reason to expect that. Not yet, anyway. But you know, you're absolutely right. There, you know, there, you know, this is a very troublesome issue. And you know, SARS is 75% fatal. Bird flu is 50% fatal. And the head of the World Health Organization is talking about a if a bird flu pandemic was to strike, and the bird flu was to that they're that they're fighting right now in Vietnam and in parts of Asia was to you know find its way around the globe, it could lead to perhaps 1 billion deaths
 
 [01:36:41] Art Bell:  
 If if it were to become airborne.
@@ -1470,7 +1470,7 @@ Our press
 Is usually anybody with anybody with a discerning mind should be asking the same questions you are, and I am, and and the problem is, I think the biggest problem is there's nowhere to go for these answers. You ask them, but they don't-they don't get answered.
 
 [02:07:36] Art Bell:  
-Yeah, we just have-you know-I-I just have the internet, which is going to give you a little more information. Frankly, in fact, maybe sometimes too much information. So much you can't discern what's true and what's BS. So at least it's a source outside the the regular American five minute newscast or thirty minute newscast, whatever you can fit in twenty two minutes or whatever it is, minus commercials. So there's a little bit overload of some information out there, but how does one pick through the wheat and the chaff and get to the kinds of answers to these questions that we need? I don't know, and and I guess you don't either, and that really scares me because that's your biz.
+Yeah, we just have-you know-I-I just have the internet, which is going to give you a little more information. Frankly, in fact, maybe sometimes too much information. So much you can't discern what's true and what's BS. So at least it's a source outside the the regular American five minute newscast or thirty minute newscast, whatever you can fit in 22 minutes or whatever it is, minus commercials. So there's a little bit overload of some information out there, but how does one pick through the wheat and the chaff and get to the kinds of answers to these questions that we need? I don't know, and and I guess you don't either, and that really scares me because that's your biz.
 
 [02:08:19] Ronald Klatz:  
 Well, well, maybe one of your listeners knows, Art?

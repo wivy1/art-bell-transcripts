@@ -326,7 +326,7 @@ Well, the days are periods of enlightenment or breakthroughs, and what we have h
 Indeed.
 
 [00:25:48] Ian Xel Lungold:  
-Twenty years later was the second day of the planetary cycle, and then the optical telegraph was developed by Paris-Lille in 1794.
+20 years later was the second day of the planetary cycle, and then the optical telegraph was developed by Paris-Lille in 1794.
 
 [00:26:05] Art Bell:  
 Okay.

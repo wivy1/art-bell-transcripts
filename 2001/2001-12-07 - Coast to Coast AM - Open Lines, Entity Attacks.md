@@ -3022,7 +3022,7 @@ Were you? Are you surprised to hear so many people with similar stories?
 Yes, because that's been happening to me for about 18 years.
 
 [02:28:21] Art Bell:  
-Eighteen years.
+18 years.
 
 [02:28:22] Caller 28 (Anne):  
 Yes, and it started happening when I got born again. And I should mention that I'm from a.

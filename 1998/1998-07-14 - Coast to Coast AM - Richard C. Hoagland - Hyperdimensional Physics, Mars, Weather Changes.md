@@ -1914,7 +1914,7 @@ Okay.
 Perhaps you remember I tried to speak with you several times there, and we never got a chance to really get into some of the deeper things that I wished to cover with you.
 
 [02:03:52] Richard C. Hoagland:  
-Okay, if you say so, it was a very crowded night. Two thousand folks showed up.
+Okay, if you say so, it was a very crowded night. 2,000 folks showed up.
 
 [02:03:57] Caller 7 (Carl):  
 Yeah, I just sent a letter to Miss Barwood and asked her to forward a copy of it to you.

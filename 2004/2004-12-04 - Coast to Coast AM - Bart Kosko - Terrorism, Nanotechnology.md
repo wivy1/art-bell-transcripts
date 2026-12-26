@@ -597,7 +597,7 @@ That's a great point, Art, and it brings up the subtlety involved in negative ev
 Sure.
 
 [00:54:13] Bart Kosko:  
-When you get to the SETI level and realize, you know, we have 400 billion or so stars in this galaxy, we've only really explored one. That well over a trillion galaxies we can tell in the entire universe. Just the enormity of that search space. I wouldn't say 30 years, but maybe 300. I think we then would have to say there's no pattern of emissions floating around out there that we can conclude that there's any kind of intelligent life, and that still is debatable. I don't think 30 years, but at some point you would say, look, we've largely searched library. The book is not in there.
+When you get to the SETI level and realize, you know, we have 400 billion or so stars in this galaxy, we've only really explored one. That well over 1 trillion galaxies we can tell in the entire universe. Just the enormity of that search space. I wouldn't say 30 years, but maybe 300. I think we then would have to say there's no pattern of emissions floating around out there that we can conclude that there's any kind of intelligent life, and that still is debatable. I don't think 30 years, but at some point you would say, look, we've largely searched library. The book is not in there.
 
 [00:54:48] Art Bell:  
 I don't think we're at that point with terrorism yet, though. I'm willing to accept your hypothesis as absolutely possible, but I think there's enough people who still think we're going to be attacked to say it's a very, very popular opinion. I'm not sure when that will begin to change if nothing continues to happen. But I suppose at some point it will. We're just not there yet.
@@ -1308,7 +1308,7 @@ No, I don't.
 But you do think they're dangerous, don't you?
 
 [01:52:07] Bart Kosko:  
-You know, the Swedes dropped a bomb on us last month, so to speak, using that terminology tonight. A new study out of Stockholm, a well-done study in the journal Epidemiology, came out, Art, saying that if you listen to a cell phone for ten years, and these were analog cell phones, because the only ones we've been listening to for 10 years, the Swedes have been doing that. If you do that, you've got twice the likelihood of developing a kind of benign tumor on your inner ear's nerve fiber there, the acoustical neuroma is called. And if you look at the study, and what happens if you look at the ear to which you hold the phone, you're four times as likely to get the tumor on that side, and you're normal on the other side. So it looks like there is now. This is a new study; has not been replicated.
+You know, the Swedes dropped a bomb on us last month, so to speak, using that terminology tonight. A new study out of Stockholm, a well-done study in the journal Epidemiology, came out, Art, saying that if you listen to a cell phone for 10 years, and these were analog cell phones, because the only ones we've been listening to for 10 years, the Swedes have been doing that. If you do that, you've got twice the likelihood of developing a kind of benign tumor on your inner ear's nerve fiber there, the acoustical neuroma is called. And if you look at the study, and what happens if you look at the ear to which you hold the phone, you're four times as likely to get the tumor on that side, and you're normal on the other side. So it looks like there is now. This is a new study; has not been replicated.
 
 [01:52:53] Art Bell:  
 What happens if you get this tumor? You said it was benign.
@@ -2201,7 +2201,7 @@ I've seen that. Yes.
 Yeah. Okay. Do you think that does anything to protect you?
 
 [02:51:22] Bart Kosko:  
-It should, if it's the strength of the electromagnetic field, and if you want to get that mouse you saw with the ear, we can tape it on there for ten years and see what happens. But it's hard to. If that's the issue of power strength, yeah. If it's not that, if it's a frequency or resonant frequency thing, then maybe not.
+It should, if it's the strength of the electromagnetic field, and if you want to get that mouse you saw with the ear, we can tape it on there for 10 years and see what happens. But it's hard to. If that's the issue of power strength, yeah. If it's not that, if it's a frequency or resonant frequency thing, then maybe not.
 
 [02:51:40] Art Bell:  
 Then maybe not. So life is sort of one big ongoing experiment. But I'm not sure how you change that. Are you?

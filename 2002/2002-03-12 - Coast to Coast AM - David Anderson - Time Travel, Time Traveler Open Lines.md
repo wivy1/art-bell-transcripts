@@ -53,7 +53,7 @@ Yeah,
 I really am serious. Although I can imagine that if I were, you can bet that if I traveled in time back within say the years that I've been on the air, or forward to whatever years I have left to be on the air, I sure as hell would want to call my show. Except I suppose that people would, they'd really doubt me, wouldn't they?
 
 [00:06:21] Caller 1 (Connor):  
-Yeah. I mean I'm waiting. You know, maybe hear like someone I know, or imagine hearing yourself on the radio. You know, twelve years in the future, or whenever someone's calling you, you know, a young kid or something, hearing yourself on the radio.
+Yeah. I mean I'm waiting. You know, maybe hear like someone I know, or imagine hearing yourself on the radio. You know, 12 years in the future, or whenever someone's calling you, you know, a young kid or something, hearing yourself on the radio.
 
 [00:06:33] Art Bell:  
 Yeah.
@@ -700,7 +700,7 @@ Yeah, I realize the canaries are dropping like flies. I realize that we've got g
 Right. So so so then, when does it get better?
 
 [00:26:51] Caller 4:  
-The better part is around the corner, and I would say maybe in ten years. What I saw was something that flashed upon me.
+The better part is around the corner, and I would say maybe in 10 years. What I saw was something that flashed upon me.
 
 [00:26:58] Art Bell:  
 So you didn't actually then you didn't really travel in time. You saw ahead in time, is what you did.
@@ -1018,7 +1018,7 @@ I thought I just should share it with you, and maybe you can ask.
 And how weird it must be to think that you are going to do it. I mean, this is something that lies in your fairly immediate future.
 
 [00:36:38] Caller 6 (Bob):  
-No, no, no. I have white hair, and the person I met. So I think it's probably thirty years.
+No, no, no. I have white hair, and the person I met. So I think it's probably 30 years.
 
 [00:36:44] Art Bell:  
 Well, thirty years, but there's thirty years, sir. Cosmically is a you know, it's a blink in time. There's nothing. It's nothing. All right. Well, listen. Thank you very, very much for calling.
@@ -1516,7 +1516,7 @@ Which means when three hours pass outside of the field, we can have, or when one
 Holy smokes!
 
 [01:24:51] David Anderson:  
-Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say about 35%, meaning that we could slow the time rate inside the field to that point, 35% of the reference time rate. So when a hundred minutes pass outside, we can have thirty-five minutes passing inside.
+Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say about 35%, meaning that we could slow the time rate inside the field to that point, 35% of the reference time rate. So when a hundred minutes pass outside, we can have 35 minutes passing inside.
 
 [01:25:09] Art Bell:  
 Well, that's incredible. Absolutely incredible! Oh my god! And so then when you take the clock out, there is in one instance a 300% difference, and you're sitting there looking at two clocks with that much difference.
@@ -1993,7 +1993,7 @@ Okay. Welcome.
 Thank you, Doctor Anderson. I was curious. I caught the earlier part of the show, and you were talking about your plasma generator, and I was wondering if it requires an MHD reactor.
 
 [02:01:24] David Anderson:  
-An MHD reactor? No, it's when I said plasma generator, it's like the plasma generator. Typically, what we do is is we use a rotational electromagnetic field in an open air environment. We inject a gas reagent into the center of the field, and then we use a laser array to excite that. Now, the combination of the laser array modulating the different twelve lasers and that electromagnetic field help us establish and open the field. It is like a plasma generator. You're just
+An MHD reactor? No, it's when I said plasma generator, it's like the plasma generator. Typically, what we do is is we use a rotational electromagnetic field in an open air environment. We inject a gas reagent into the center of the field, and then we use a laser array to excite that. Now, the combination of the laser array modulating the different 12 lasers and that electromagnetic field help us establish and open the field. It is like a plasma generator. You're just
 
 [02:01:56] Caller 7 (Anne):  
 Ionizing a gas field.
@@ -2416,7 +2416,7 @@ I agree.
 Yes.
 
 [02:27:47] David Anderson:  
-Well, actually, actually, you know, it's a good question. But remember, we're talking about, and you mentioned gravity, and when I talk about general, a general relativistic effect, this is a whole theory about how gravity can affect and dilate time. When, if, if, when you have a field like this, or let's take the simple example of the high-speed rocket ship, where you have somebody traveling out in the space, coming back ten years, and the Earth has has passed a thousand years.
+Well, actually, actually, you know, it's a good question. But remember, we're talking about, and you mentioned gravity, and when I talk about general, a general relativistic effect, this is a whole theory about how gravity can affect and dilate time. When, if, if, when you have a field like this, or let's take the simple example of the high-speed rocket ship, where you have somebody traveling out in the space, coming back 10 years, and the Earth has has passed a thousand years.
 
 [02:28:15] Art Bell:  
 Right.

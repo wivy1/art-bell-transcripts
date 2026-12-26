@@ -1580,7 +1580,7 @@ Yeah, absolutely.
 You pretty much told us yes.
 
 [01:35:07] Art Bell:  
-Yes, the answer to that is absolutely yes. In other words, I've dreamt all my fifty-four years to this point, and always afterwards, I know that I just had a dream,
+Yes, the answer to that is absolutely yes. In other words, I've dreamt all my 54 years to this point, and always afterwards, I know that I just had a dream,
 
 [01:35:18] Katia Romanoff:  
 Right?
@@ -1928,7 +1928,7 @@ It's like the sleeping pattern of a soldier.
 Yeah, maybe seven thirty, in the evening, from five to seven thirty or eight o'clock, even on if I'm lucky. And so that's my sleep schedule for the day, and so then I must pass through these various stages of sleep. A whole bunch of times.
 
 [01:56:09] Katia Romanoff:  
-Yes. Yes. That's going to bring you more psychic dreams too. Nap time when when when a person takes a nap in the afternoon, even if it's only for thirty minutes, some of the most psychic dreams. And when I say psychic, I mean of the soul. I don't mean the connotation that the word psychic has come to mean. I mean psychological. The most powerfully potent dreams will come during nap time. So you're kind of getting that. You're getting these naps. You're not deep getting into the deep layers of sleep where there's total dreamlessness.
+Yes. Yes. That's going to bring you more psychic dreams too. Nap time when when when a person takes a nap in the afternoon, even if it's only for 30 minutes, some of the most psychic dreams. And when I say psychic, I mean of the soul. I don't mean the connotation that the word psychic has come to mean. I mean psychological. The most powerfully potent dreams will come during nap time. So you're kind of getting that. You're getting these naps. You're not deep getting into the deep layers of sleep where there's total dreamlessness.
 
 [01:56:47] Art Bell:  
 The

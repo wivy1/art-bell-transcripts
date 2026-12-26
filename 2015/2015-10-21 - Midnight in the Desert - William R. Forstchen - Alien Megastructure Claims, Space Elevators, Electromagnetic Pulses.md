@@ -734,7 +734,7 @@ Well, there's the beauty of it because you're overcoming gravity when you're bui
 Okay. Other than the possibility of being halfway to anywhere, which certainly you would be, what would you tout as the economic benefits of this? What else could you do with it beyond launching elsewhere?
 
 [01:10:30] William R. Forstchen:  
-Me, the biggest thing of all, twenty years after becomes operational, and you start to put up solar arrays the size of Manhattan. Right. You can take most of the oil fields of the world and just cover them over and let them go back into the desert. You don't need that energy source anymore. You're harnessing the sun's energy because unlike a solar panel on Earth, you are getting pure, unfiltered, twenty-four-seven, three-sixty-five sunlight on solar panels in space. It makes the solar panel at last a truly economically viable energy source.
+Me, the biggest thing of all, 20 years after becomes operational, and you start to put up solar arrays the size of Manhattan. Right. You can take most of the oil fields of the world and just cover them over and let them go back into the desert. You don't need that energy source anymore. You're harnessing the sun's energy because unlike a solar panel on Earth, you are getting pure, unfiltered, twenty-four-seven, three-sixty-five sunlight on solar panels in space. It makes the solar panel at last a truly economically viable energy source.
 
 [01:11:07] Art Bell:  
 And so we really begin to yield the source or the power of our own sun.

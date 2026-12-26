@@ -460,7 +460,7 @@ Well, to begin with, that's a signal that we couldn't pick up, right? Because th
 Yeah, yeah, yeah. But once you get the carrier, you're going to be looking for the modulation real quick.
 
 [00:42:34] Seth Shostak:  
-Yeah, it's a completely different instrument to do that, and it would take ten years to build that.
+Yeah, it's a completely different instrument to do that, and it would take 10 years to build that.
 
 [00:42:37] Art Bell:  
 What?
@@ -469,7 +469,7 @@ What?
 Yep.
 
 [00:42:39] Art Bell:  
-You mean to tell me if you got a signal that amounted to a carrier of whatever nature, You couldn't examine it for any modulation for ten years? You serious?
+You mean to tell me if you got a signal that amounted to a carrier of whatever nature, You couldn't examine it for any modulation for 10 years? You serious?
 
 [00:42:51] Seth Shostak:  
 No, you could try, you could try. But the thing is, I mean, if they were just modulating the carrier, this is getting a little bit technical.
@@ -1744,7 +1744,7 @@ No, no.
 But the null hypothesis has to say
 
 [02:01:25] Seth Shostak:  
-All you can do is prove that it is true. You can't prove that it's not true. And by the way, I would say this. You know, I did say 2050. If we don't pick up a signal with our SETI experiments, I would say you know I'd be inclined to think, all right, are we doing the right experiment? But I think long before 2050, we're going to find life in space, and not of the intelligent variety necessarily. You know, it could be that we will find microbes, dead or alive, on Mars. But there's six other places in the solar system besides Mars that we know about already, where you could have life, microbial life. It's true. It's not going to be you know something that holds up its side of the conversation. But if you found biology, for example, on one of the moons of Jupiter or Saturn, you know what would that say? Well, they'd say, well, at least biology is not anything terribly special, because you know there's several worlds in our own solar system that have it, and there are a trillion planets in the galaxy, and a hundred billion other galaxies, each with a trillion planets. So I guess that's what I'm really saying when I say a miracle. When I say a miracle, you shouldn't interpret this as some sort of religious statement. It isn't that. What it is is saying, if you know, did we win an incredibly, you know, a lottery ticket out of ten thousand billion billion lottery tickets? We got the winner, or are there a lot of winners out there? That's really the question.
+All you can do is prove that it is true. You can't prove that it's not true. And by the way, I would say this. You know, I did say 2050. If we don't pick up a signal with our SETI experiments, I would say you know I'd be inclined to think, all right, are we doing the right experiment? But I think long before 2050, we're going to find life in space, and not of the intelligent variety necessarily. You know, it could be that we will find microbes, dead or alive, on Mars. But there's six other places in the solar system besides Mars that we know about already, where you could have life, microbial life. It's true. It's not going to be you know something that holds up its side of the conversation. But if you found biology, for example, on one of the moons of Jupiter or Saturn, you know what would that say? Well, they'd say, well, at least biology is not anything terribly special, because you know there's several worlds in our own solar system that have it, and there are 1 trillion planets in the galaxy, and a hundred billion other galaxies, each with 1 trillion planets. So I guess that's what I'm really saying when I say a miracle. When I say a miracle, you shouldn't interpret this as some sort of religious statement. It isn't that. What it is is saying, if you know, did we win an incredibly, you know, a lottery ticket out of ten thousand billion billion lottery tickets? We got the winner, or are there a lot of winners out there? That's really the question.
 
 [02:02:47] Caller 14:  
 But your statement was you want to prove it one way or the other, and wouldn't you agree that when Frank Drake first turned on his radio telescope or whatever he used, he expected probably within a week to hear half a dozen different ET signals, and it's been

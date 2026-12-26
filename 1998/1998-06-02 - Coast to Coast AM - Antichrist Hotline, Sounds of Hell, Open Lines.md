@@ -2224,7 +2224,7 @@ Sixty-five. Sixty-five. One sixty-two. One sixty-two. Sixty-five. Sixty-five. On
 One eighty-two. And those are the numbers that prove that you are the Antichrist.
 
 [01:50:08] Caller 31:  
-Now hold on now. Seventy-sixty-five. Okay, now out of those numbers, one eighty-seven and one eighty-two. You have to take Enoch's sixty-five years away, because when you total the total six numbers, it comes to seven hundred and thirty-one.
+Now hold on now. Seventy-sixty-five. Okay, now out of those numbers, one eighty-seven and one eighty-two. You have to take Enoch's 65 years away, because when you total the total six numbers, it comes to seven hundred and thirty-one.
 
 [01:50:22] Art Bell:  
 Yeah.
@@ -3349,7 +3349,7 @@ What's coming?
 That's right.
 
 [02:22:18] Caller 39:  
-Same thing that's been coming to us right now, but only worse. And you're looking at about 10 years tops. Ten years tops, and this place is going to be mine.
+Same thing that's been coming to us right now, but only worse. And you're looking at about 10 years tops. 10 years tops, and this place is going to be mine.
 
 [02:22:32] Art Bell:  
 Completely yours.

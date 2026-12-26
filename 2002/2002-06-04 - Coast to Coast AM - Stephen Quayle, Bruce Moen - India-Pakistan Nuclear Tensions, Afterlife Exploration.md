@@ -59,7 +59,7 @@ Absolutely. Russia, Russia is on India's side. Russia a week ago stated that the
 And we're basically probably behind the scenes backing India. I would bet.
 
 [00:09:19] Stephen Quayle:  
-Yes, we are. And the thing that's understand, Art, the the only one force that can really challenge China in the years to come would be a nuclear India with about a thousand warheads. That's a billion people to their billion too.
+Yes, we are. And the thing that's understand, Art, the the only one force that can really challenge China in the years to come would be a nuclear India with about 1,000 warheads. That's a billion people to their billion too.
 
 [00:09:32] Art Bell:  
 So in other words, in other words, I'm trying to look behind the scenes here, and we're beginning to do that. In other words, if the if if the balloon went up, we and the Russians probably would be on India's side, sorta, and the Chinese would be on Pakistan's side, sorta.
@@ -1829,7 +1829,7 @@ Correct.
 Well, you're going to get a lot of email.
 
 [02:24:34] Bruce Moen:  
-Well, you know, every time I turn the thing on, I get about thirty-five pieces of junk email and two or three pieces that are worth reading. Maybe I'll get more that's worth reading.
+Well, you know, every time I turn the thing on, I get about 35 pieces of junk email and two or three pieces that are worth reading. Maybe I'll get more that's worth reading.
 
 [02:24:43] Art Bell:  
 Actually, the internet is pretty much full of viruses right now, all forms of viruses right now. I think it's separating the idiots from the smart people, and all the idiots will open the viruses and they will be off the internet and off their computer for an extended period of time, and the smart ones will not. So it's sort of an evolutionary process on the internet. But you'll get a lot of real email from this. That's B A Boy America B A Moen M O E N at Afterlife dash or hyphen if you will Knowledge dot com. Very easy. I really really appreciate your being on the program this morning, Bruce, and we're going to have you back again. I'm certain. It's fascinating what you're doing. A little dangerous from my point of view, but fascinating.

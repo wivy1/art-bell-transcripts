@@ -540,7 +540,7 @@ Well, this is sounding like some hot new street thing, an awful lot of people se
 I think it's something that's been around for a long time, and people are just picking up on. And as far as the Middle East, fat boys for Baghdad and Tehran. See you later.
 
 [00:34:57] Art Bell:  
-All right, take care. Yeah, that's three callers now on that in just what thirty minutes or so. So something's going on there. Never had heard of this drug previously. First time caller line. You're on the air.
+All right, take care. Yeah, that's three callers now on that in just what 30 minutes or so. So something's going on there. Never had heard of this drug previously. First time caller line. You're on the air.
 
 [00:35:09] Caller 14 (Rich):  
 Yeah, Rich from Arizona.
@@ -1637,7 +1637,7 @@ Oh, I think that's fair. Yeah,
 China is just going wild, and so the energy pie is not just that we're using more. It's that the whole world is using more, and I wonder what percentage of that contributes to the larger global sort of future of doom if we don't change.
 
 [02:18:04] Mark Eberhart:  
-Yeah, the right now we use 25% of the world's oil to support 5% of its population. Now, if every country in the world, if every person in the world were to use the energy at the same rate as the average American, we would exhaust our oil supplies in a matter of ten years.
+Yeah, the right now we use 25% of the world's oil to support 5% of its population. Now, if every country in the world, if every person in the world were to use the energy at the same rate as the average American, we would exhaust our oil supplies in a matter of 10 years.
 
 [02:18:26] Art Bell:  
 Wow!

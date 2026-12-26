@@ -710,7 +710,7 @@ Long time ago.
 Well, give me an approximate time.
 
 [01:38:42] Art Bell:  
-Thirty years.
+30 years.
 
 [01:38:43] Caller 4:  
 That's what I was going to guess. Okay. And common sense just has made me wonder, like many people, it just totally stopped. They have regressed rather than progressed.

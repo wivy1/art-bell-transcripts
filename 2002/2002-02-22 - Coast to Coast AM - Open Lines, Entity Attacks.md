@@ -1540,7 +1540,7 @@ I've had hundreds, literally thousands of people try it. I've got a website that
 Okay.
 
 [01:32:51] Caller 18:  
-Twenty-five years ago, I did it.
+25 years ago, I did it.
 
 [01:32:53] Art Bell:  
 Listen, we don't have a lot of time, so I understand we're on a radio phone. What were the results? And by what percent?

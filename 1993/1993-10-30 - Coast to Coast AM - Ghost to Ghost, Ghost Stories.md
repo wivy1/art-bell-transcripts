@@ -367,7 +367,7 @@ If you're just tuning in, we are exploring areas that some would say we ought no
 [00:44:47] Caller 6:  
 Hi, thank you, Art. As we're seeing, the house out in Marinwood, after all this activity starts taking place in the house, now they haven't had any sightings. You don't have to see something to be haunted. A lot of poltergeist activity-they don't see things. But electrical sockets burning out, doors getting slammed. Her father came out to the house. He is in construction, contractor. Did some work on the sockets, and toasters would plug in and then they burn out.
 
-One day, a woman friend of hers came over to pay her a visit. Comes into the house, has a small three or four-year-old child. The child says he sees a lady in the hallway. A little while later, he's playing in the hallway. Door slams shut. The woman, the mother of the child, and the woman who owns the house, it takes him twenty minutes to get the door unstuck. At which point, the mother becomes hysterical. The little kid is scared because the lady was-he had felt or thought he had seen the lady there. They finally did get the door unstuck. There was no reason for the door being stuck. Mother and child left the house; haven't been back since.
+One day, a woman friend of hers came over to pay her a visit. Comes into the house, has a small three or four-year-old child. The child says he sees a lady in the hallway. A little while later, he's playing in the hallway. Door slams shut. The woman, the mother of the child, and the woman who owns the house, it takes him 20 minutes to get the door unstuck. At which point, the mother becomes hysterical. The little kid is scared because the lady was-he had felt or thought he had seen the lady there. They finally did get the door unstuck. There was no reason for the door being stuck. Mother and child left the house; haven't been back since.
 
 Theory, you were talking about how a lot of these people get separated from their bodies. The Indians and a lot of people believe that people who are addicted to drugs or drink alcohol get separated from their spirit.
 
@@ -2487,7 +2487,7 @@ Tell you about the shaman. That is really ridiculous.
 Well, now was that a kind thing to say about a sister city?
 
 [02:52:21] Caller 43:  
-Sister city? Oh, they think they own Alaska for God's sake. I've lived here all my life, sixty-five years in Fairbanks, and I don't like Alaska- Anchorage.
+Sister city? Oh, they think they own Alaska for God's sake. I've lived here all my life, 65 years in Fairbanks, and I don't like Alaska- Anchorage.
 
 [02:52:27] Art Bell:  
 Okay, you got her. Yeah, you know. Thank you very much for the call, sir. Never let them know who you are.

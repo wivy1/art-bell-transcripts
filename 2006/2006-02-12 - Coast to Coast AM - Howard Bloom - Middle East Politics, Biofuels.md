@@ -1094,7 +1094,7 @@ Right. Well, it's. I think it's a good idea because Mecca and Medina are very, v
 War mongering.
 
 [01:17:42] Howard Bloom:  
-That's exactly it. Now, if we had taken on Germany and Japan in 1936, we would have saved forty million lives because Germany at that point wasn't strong enough to stand up to us because of our newspapers, because of people who claimed that FDR was a war monger, they gave the Germans an extra three years in which to arm themselves, and the result was 40 million deaths. So who are the war mongers?
+That's exactly it. Now, if we had taken on Germany and Japan in 1936, we would have saved 40 million lives because Germany at that point wasn't strong enough to stand up to us because of our newspapers, because of people who claimed that FDR was a war monger, they gave the Germans an extra three years in which to arm themselves, and the result was 40 million deaths. So who are the war mongers?
 
 [01:18:13] Art Bell:  
 Well, there was a time when America never hit back until we were hit, even if we had to make it up, you know.
@@ -1142,7 +1142,7 @@ Well, okay, the most recent because the second most recent gets mixed in with al
 That's what I wanted. You know, to the average person, that sounds like a cave. It sounds like he's caving in.
 
 [01:22:32] Howard Bloom:  
-Well, but it's the opposite, because the tradition of Islam. First of all, the guy who started the militant tradition in Islam is Muhammad. In nine years, Muhammad was the commander of sixty-five military expeditions. He personally led twenty-seven of them. He, to use the words of the Ayatollah Khomeini, he killed and was killed. I mean, he was willing to be killed.
+Well, but it's the opposite, because the tradition of Islam. First of all, the guy who started the militant tradition in Islam is Muhammad. In nine years, Muhammad was the commander of 65 military expeditions. He personally led twenty-seven of them. He, to use the words of the Ayatollah Khomeini, he killed and was killed. I mean, he was willing to be killed.
 
 [01:22:57] Art Bell:  
 But I mean, since when do you make a deal with the devil?

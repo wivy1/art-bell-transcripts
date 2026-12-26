@@ -136,13 +136,13 @@ That's a long time ago, and what for fifty years ago?
 By our standards, yes,
 
 [00:25:57] Caller 1:  
-Over fifty years ago. But I'm just saying, don't you think in 50 years we would know what their intentions are?
+Over 50 years ago. But I'm just saying, don't you think in 50 years we would know what their intentions are?
 
 [00:26:05] Art Bell:  
 I don't know.
 
 [00:26:07] Caller 1:  
-I just can't see us working with someone for fifty years and not knowing what their intentions are. And if
+I just can't see us working with someone for 50 years and not knowing what their intentions are. And if
 
 [00:26:13] Art Bell:  
 Yes, if you assume that substantial contact occurred in Roswell, and we do know what their intentions are. Then, why are we proceeding to build weapons in space?
@@ -1068,7 +1068,7 @@ Well, mind, unconscious knows everything. You can't fool—conscious awareness i
 So that's all you gave him? That number you just gave us?
 
 [01:12:42] Edward A. Dames:  
-Right. And from that, he came up with—he knew in a matter of twenty minutes that he was working against an actual UFO instead of just an enigmatic cloud formation or something like that. And then I worked it myself front loaded. As a professional, I can get away with this. We came up with the same data and the same sketches and things like that. Now, that thing, let's just call it for as a beginning conversation a capsule. Let's just say that for now, okay. When you go inside that capsule, it appears like there's this frenetic, energetic form moving around, and an inexperienced viewer would not know what that is and assume it's some type of a life form they've never seen before that's made up of electricity. But in fact, what's happening is that this thing is spinning at relativistic speeds, and you, in order to really sketch and describe the life form, you have to stop it. You have to follow it back to its origin, which in this case, the origin of that particular capsule. I have more to say about capsule in a minute.
+Right. And from that, he came up with—he knew in a matter of 20 minutes that he was working against an actual UFO instead of just an enigmatic cloud formation or something like that. And then I worked it myself front loaded. As a professional, I can get away with this. We came up with the same data and the same sketches and things like that. Now, that thing, let's just call it for as a beginning conversation a capsule. Let's just say that for now, okay. When you go inside that capsule, it appears like there's this frenetic, energetic form moving around, and an inexperienced viewer would not know what that is and assume it's some type of a life form they've never seen before that's made up of electricity. But in fact, what's happening is that this thing is spinning at relativistic speeds, and you, in order to really sketch and describe the life form, you have to stop it. You have to follow it back to its origin, which in this case, the origin of that particular capsule. I have more to say about capsule in a minute.
 
 [01:13:44] Art Bell:  
 Yeah.

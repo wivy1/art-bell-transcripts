@@ -1097,7 +1097,7 @@ He's the seems to me the type of person that would be up late at night in his li
 Hold that thought. Hold that thought. We'll be right back to it, and that's why we're not taking snail mail here yet. You see, he probably listens to this program.
 
 [01:50:12] Art Bell:  
-Good morning, everybody. My guest is Candice DeLong. Twenty years with the FBI, and that's what we're talking about-the FBI and current situation in America that we're all putting up with every day. Now, we'll get back to it in a moment. Stay right there.
+Good morning, everybody. My guest is Candice DeLong. 20 years with the FBI, and that's what we're talking about-the FBI and current situation in America that we're all putting up with every day. Now, we'll get back to it in a moment. Stay right there.
 
 [01:50:53] Art Bell:  
 Now, once again, Candice DeLong, this is very interesting. It's from-you know what-I'm going to withhold his first name for obvious reasons. It's from a police officer in Chicago. Art, I'm a police officer in the metro area and work in narcotics. My supervisor can't find his way to the bathroom from his office without a map. It's both funny and kind of scary to see it exists at all levels. I guess it is funny and sad. There you go.

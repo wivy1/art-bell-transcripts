@@ -4591,7 +4591,7 @@ Yes. There's just from things I was reading, it doesn't.
 Can you give us some slim idea of the timeline on this? When are we going to be begin to have children without hands?
 
 [03:07:52] Caller 37:  
-That's going to be really not any time real soon, but I would say probably not in your lifetime, but people maybe ten years younger than you will see it.
+That's going to be really not any time real soon, but I would say probably not in your lifetime, but people maybe 10 years younger than you will see it.
 
 [03:08:06] Art Bell:  
 I remember in the song, Zager and Evans, "2525," they said your arms would hang slack at your side.

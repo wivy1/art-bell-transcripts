@@ -371,13 +371,13 @@ Ah, yes, Andrew. How are you?
 Okay, we've been out of power for the last ten hours or so, but
 
 [00:31:44] Art Bell:  
-Ten hours out of power.
+10 hours out of power.
 
 [00:31:45] Caller 6 (Andrew):  
 Yeah.
 
 [00:31:45] Art Bell:  
-Ten hours. Why?
+10 hours. Why?
 
 [00:31:47] Caller 6 (Andrew):  
 I don't know. It was something major, and apparently Mount Vernon, which is our main power source for this whole island, was actually out of power as well. So I don't know. It was a long time. You know, they fixed it in a half hour the first time it went out, and it was flashing last night.
@@ -2519,7 +2519,7 @@ I think it's going to be somewhere in between. There's going to be some places t
 So in other words, you obviously put your money where your thought pattern was, and
 
 [02:14:18] Edmund Pankau:  
-Listen. My daddy told me that an ounce of prevention was worth a fifth of cure, and I would recommend to everybody that they get some of the preserved foods that you're advertising, and they just have thirty days worth of stuff just in case.
+Listen. My daddy told me that an ounce of prevention was worth a fifth of cure, and I would recommend to everybody that they get some of the preserved foods that you're advertising, and they just have 30 days worth of stuff just in case.
 
 [02:14:37] Art Bell:  
 Just in case. All right. Well, I've got a million questions, but I've also got a million phone lines here. First time caller line, you're on the air with Ed Pankau. Hi.

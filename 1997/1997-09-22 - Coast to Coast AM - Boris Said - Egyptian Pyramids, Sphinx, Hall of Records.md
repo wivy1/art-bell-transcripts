@@ -443,7 +443,7 @@ Right,
 Or maybe even 46 feet, depending on who you believe. And to make a long story short, lo and behold, there was water in the well. And the Egyptians put a motor down there and a pump, and actually pumped water out of that well for 20 years.
 
 [00:58:14] Art Bell:  
-Twenty years.
+20 years.
 
 [00:58:15] Boris Said:  
 Well, for quite a while.
@@ -1580,7 +1580,7 @@ Yeah. My... I have questions that are related to one another. If it is not a sec
 All right. Well, one question at a time. Let's tackle them one at a time. The digging.
 
 [02:22:14] Boris Said:  
-Okay. The digging. It is very complicated to get an excavation permit in Egypt. It has to be done through an institution of higher learning. It's very costly. It's very complicated. They are very, and understandably, so careful about their artifacts, and it's not a simple process to get the right to dig. That's one of the reasons why we went to a more sophisticated means of looking under the ground. Now, I didn't just decide to look above the ground because they wouldn't let me dig. I've just became convinced through my exposure over nine years, and again, I have no PhDs. I'm not an educated person in any specific sense of the word in Egypt, but just the experience of being there and being confronted with these things, and examining the mathematics and the astronomy and the sonics and all of the different aspects of this, it just become apparent that it's fascinating and it's a lot more interesting to me than digging under the ground and finding some sort of a tablet that says you know this is what Atlantis was all about, which nobody's going to believe anyway for twenty years.
+Okay. The digging. It is very complicated to get an excavation permit in Egypt. It has to be done through an institution of higher learning. It's very costly. It's very complicated. They are very, and understandably, so careful about their artifacts, and it's not a simple process to get the right to dig. That's one of the reasons why we went to a more sophisticated means of looking under the ground. Now, I didn't just decide to look above the ground because they wouldn't let me dig. I've just became convinced through my exposure over nine years, and again, I have no PhDs. I'm not an educated person in any specific sense of the word in Egypt, but just the experience of being there and being confronted with these things, and examining the mathematics and the astronomy and the sonics and all of the different aspects of this, it just become apparent that it's fascinating and it's a lot more interesting to me than digging under the ground and finding some sort of a tablet that says you know this is what Atlantis was all about, which nobody's going to believe anyway for 20 years.
 
 [02:23:32] Caller 8:  
 The then following to that question, if you are trying to involve persons who might have other views, have you considered the fact that even when you look at the stars, especially along the equator and where you're seeking to look is not that far that there's almost millions of stars compared to what we might see in this hemisphere, and that there are different configurations. Therefore, the myth systems and the science would be different and growing out of a different concept, conceptual framework.

@@ -1484,7 +1484,7 @@ And we had 30,000 tactical and strategic nuclear weapons. So we had not just 100
 I guess what I was asking, though, Professor, is: Wouldn't there be a level of danger when it got too low? Do you follow me? Well, if it's psychology, if it sounds psychology that it's suicidal and that's why it hasn't happened yet, then bringing it to the point where it might be slightly less than suicidal wouldn't be bright necessarily, would it?
 
 [01:59:02] Michio Kaku:  
-Well, Robert McNamara, the late Secretary of Defense, advocated something called minimal deterrence, that is, maybe like a hundred warheads. So each side would have a hundred warheads, sufficient to perhaps destroy the Earth via nuclear winter, and that would then bring us down to you know a fairly low level of nuclear bombs, but sufficient again to cause havoc with the atmosphere and havoc on the planet Earth. Now that, of course, lets the cat out of the bag. These weapons are for political purposes. They're to threaten people.
+Well, Robert McNamara, the late Secretary of Defense, advocated something called minimal deterrence, that is, maybe like 100 warheads. So each side would have 100 warheads, sufficient to perhaps destroy the Earth via nuclear winter, and that would then bring us down to you know a fairly low level of nuclear bombs, but sufficient again to cause havoc with the atmosphere and havoc on the planet Earth. Now that, of course, lets the cat out of the bag. These weapons are for political purposes. They're to threaten people.
 
 [01:59:36] Art Bell:  
 Yes.

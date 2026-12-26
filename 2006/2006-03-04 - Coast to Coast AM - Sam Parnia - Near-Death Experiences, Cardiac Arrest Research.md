@@ -77,10 +77,10 @@ And it's my brother.
 Wait, excuse me. Wait a minute. How long ago?
 
 [00:17:07] Caller 1 (Mike):  
-Oh God! I mean, it had to be thirty years ago.
+Oh God! I mean, it had to be 30 years ago.
 
 [00:17:09] Art Bell:  
-Thirty years ago. Twenty-five,
+30 years ago. Twenty-five,
 
 [00:17:11] Caller 1 (Mike):  
 Thirty
@@ -380,7 +380,7 @@ All beings are immortals. When they live in mortal bodies, they are considered i
 Okay, I can accept that. So so again, you were going to get to why I.
 
 [00:32:16] Caller 6 (Commander Ashtar):  
-Okay, the reason what is taking place is this: planet Earth is in the process of undergoing the end of this age. But this is not the first age of the Earth that is about to be completely reconstructed. This is actually we're actually near the end of the twenty-third age of planet Earth. The Mayan calendar, by the way, it's not five. It's not a five million-year-old calendar. It's a five. I'm sorry. It's not a five thousand-year-old calendar. It's a five point three million-year-old calendar. Now, what the reason why 97% of every member of the human race today is feeling inside their bones that something is about to take place. For the past sixty-five months, approximately, is that the end of the twenty-third age on the planet is about to take place, and it will begin at the start of the end of the Mayan calendar. So the Mayans didn't just
+Okay, the reason what is taking place is this: planet Earth is in the process of undergoing the end of this age. But this is not the first age of the Earth that is about to be completely reconstructed. This is actually we're actually near the end of the twenty-third age of planet Earth. The Mayan calendar, by the way, it's not five. It's not a five million-year-old calendar. It's a five. I'm sorry. It's not a five thousand-year-old calendar. It's a five point three million-year-old calendar. Now, what the reason why 97% of every member of the human race today is feeling inside their bones that something is about to take place. For the past 65 months, approximately, is that the end of the twenty-third age on the planet is about to take place, and it will begin at the start of the end of the Mayan calendar. So the Mayans didn't just
 
 [00:33:24] Art Bell:  
 All right. All right. I'm sorry to interrupt, but I would like to know how it's going to manifest itself when this begins at the end of the Mayan calendar. What should we expect?
@@ -566,7 +566,7 @@ Yes.
 Is that person on the table still able to hear anything? Are they able to perceive anything? Do we know anything at all about the process and the length of time involved in the process once the heart stops beating?
 
 [00:45:29] Sam Parnia:  
-Yes, we do. We have quite a lot of information about that. There has been a lot of research carried out in studying the whole process of what happens during a cardiac arrest, which is essentially the same as what happens when we're dying. So, in other words, the heart stops beating, patient stops breathing, and then very quickly after that, because there's a lack of blood flow to the brain, of course the brain the brain then shuts down and it stops functioning as well. Now there have been lots of studies carried out both in humans and animals, and what they have indicated is that the brain shuts down in terms of its function in a range of time that varies between about two seconds up to about twenty seconds, and the average length of time is about ten seconds. So in that sort of range of time, the brain then ceases functioning for various obvious reasons, and that's measured by using various apparatus which measures the electricity going across the brain.
+Yes, we do. We have quite a lot of information about that. There has been a lot of research carried out in studying the whole process of what happens during a cardiac arrest, which is essentially the same as what happens when we're dying. So, in other words, the heart stops beating, patient stops breathing, and then very quickly after that, because there's a lack of blood flow to the brain, of course the brain the brain then shuts down and it stops functioning as well. Now there have been lots of studies carried out both in humans and animals, and what they have indicated is that the brain shuts down in terms of its function in a range of time that varies between about two seconds up to about twenty seconds, and the average length of time is about 10 seconds. So in that sort of range of time, the brain then ceases functioning for various obvious reasons, and that's measured by using various apparatus which measures the electricity going across the brain.
 
 [00:46:24] Art Bell:  
 So that once the electrical activity in the brain ceases, that person is dead.
@@ -716,7 +716,7 @@ And then the main priority, of course, of all the teams, are to try and resuscit
 Very rare, but I'm sure it happens. Have we learned anything from that?
 
 [00:57:50] Sam Parnia:  
-What that has demonstrated is that essentially, by about 10 seconds, first of all, as soon as the heart stops, the electrical waves in the brain slow down, and by about ten seconds, we get a flat line on the brain during that time. But beyond that, in terms of identifying specific points in the brain or areas in the brain, in humans, it's very difficult to do.
+What that has demonstrated is that essentially, by about 10 seconds, first of all, as soon as the heart stops, the electrical waves in the brain slow down, and by about 10 seconds, we get a flat line on the brain during that time. But beyond that, in terms of identifying specific points in the brain or areas in the brain, in humans, it's very difficult to do.
 
 [00:58:12] Art Bell:  
 What a flat line! That means everything stops.
@@ -812,7 +812,7 @@ Absolutely, there is. Yes, I mean, as I was touching on earlier, one of the crit
 Exactly.
 
 [01:04:13] Sam Parnia:  
-Of course, if it's really an indication of what happens when people are dying, then it should have been around as you pointed out for you know for as beginning of as for as long as mankind has been around. And certainly, there are many references. If we look in the historical literature, there are many references to near-death experiences. I mentioned that there's a reference in Plato's Republic. There's a very interesting painting which shows one. There's a very interesting article from a British admiral who almost drowned around 1795 off the British coast, and he describes his experience, which is very similar to what we now call a near-death experience. And in fact, the first study really of near-death experiences actually took place in 1892, and Albert Heim, a Swiss mountaineer and geologist, who himself had a near-fatal mountaineering accident and had a very interesting experience, then collected the cases of thirty other people and found that they had also had very similar, similar experiences to his own, which we would now call a near-death experience.
+Of course, if it's really an indication of what happens when people are dying, then it should have been around as you pointed out for you know for as beginning of as for as long as mankind has been around. And certainly, there are many references. If we look in the historical literature, there are many references to near-death experiences. I mentioned that there's a reference in Plato's Republic. There's a very interesting painting which shows one. There's a very interesting article from a British admiral who almost drowned around 1795 off the British coast, and he describes his experience, which is very similar to what we now call a near-death experience. And in fact, the first study really of near-death experiences actually took place in 1892, and Albert Heim, a Swiss mountaineer and geologist, who himself had a near-fatal mountaineering accident and had a very interesting experience, then collected the cases of 30 other people and found that they had also had very similar, similar experiences to his own, which we would now call a near-death experience.
 
 [01:05:18] Art Bell:  
 All right. So, to be clear, Doctor Moody wrote about the whole thing-the tunnel, people greeting you, all the rest of it. But you're saying, in these old documented, collected cases, the same rough experience was reported. Is that correct? Prior to Doctor Moody's book?
@@ -1532,7 +1532,7 @@ I'd like to submit something that may answer both of those questions: survival o
 Yes.
 
 [02:14:39] Caller 10:  
-I'll pray say it way down. Ten years ago, my sister passed on. She was very ill. Seven and a half weeks after that, I was wide awake. So I decided to read. You know, you can't just stare at walls. I was reading nothing more as strange than one of Emerson's essays, "Wide Awake." Almost as though some doctor had just injected me with sodium pentothal or whatever, I couldn't keep my eyes open. A sudden swish, like someone turned a switch. Two seconds later, I was floating above my body, and the next thing I knew, someone was-I'm getting chills even remembering it-holding my hand, and it was tangible, which means whatever body we were manifesting, it was my sister. And I said, "Jerry, it's you." She said, "Well, of course it is." Real matter-of-factly. I was-I and the first thing this shows I had consciousness. I said, "Am I dead? After all, if Jerry is dead and I'm there with her, I was." She said, "Ah, you know, come on, like like you, how foolish. No one is dead. No one dies." And we were actually flying to a place. Don't ask me where. It was like an alabaster illuminated gazebo, and she said, "Please tell everyone in the family that I knew you wouldn't be afraid," which she's correct. "Tell them everything is hunky dory." That was her favorite expression.
+I'll pray say it way down. 10 years ago, my sister passed on. She was very ill. Seven and a half weeks after that, I was wide awake. So I decided to read. You know, you can't just stare at walls. I was reading nothing more as strange than one of Emerson's essays, "Wide Awake." Almost as though some doctor had just injected me with sodium pentothal or whatever, I couldn't keep my eyes open. A sudden swish, like someone turned a switch. Two seconds later, I was floating above my body, and the next thing I knew, someone was-I'm getting chills even remembering it-holding my hand, and it was tangible, which means whatever body we were manifesting, it was my sister. And I said, "Jerry, it's you." She said, "Well, of course it is." Real matter-of-factly. I was-I and the first thing this shows I had consciousness. I said, "Am I dead? After all, if Jerry is dead and I'm there with her, I was." She said, "Ah, you know, come on, like like you, how foolish. No one is dead. No one dies." And we were actually flying to a place. Don't ask me where. It was like an alabaster illuminated gazebo, and she said, "Please tell everyone in the family that I knew you wouldn't be afraid," which she's correct. "Tell them everything is hunky dory." That was her favorite expression.
 
 [02:15:58] Art Bell:  
 Hunky dory.

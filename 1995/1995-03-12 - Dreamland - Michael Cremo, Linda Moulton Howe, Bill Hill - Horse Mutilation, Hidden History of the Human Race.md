@@ -38,7 +38,7 @@ My goal in doing the books and documentaries has been to share with as large a g
 Hey, Linda, I'm curious. How does it feel to go to a big bookstore and see your own books sitting there?
 
 [00:02:22] Linda Moulton Howe:  
-Well, it was, so to use the phrase, it made my heart sing because I don't think anybody could possibly know how difficult the last fifteen years of my life have been because I have chosen to explore these subjects.
+Well, it was, so to use the phrase, it made my heart sing because I don't think anybody could possibly know how difficult the last 15 years of my life have been because I have chosen to explore these subjects.
 
 [00:02:39] Art Bell:  
 I'm certain that's true, but I mean, to see your own work there in a major bookstore must have been a serious thrill.

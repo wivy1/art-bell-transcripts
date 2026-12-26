@@ -968,7 +968,7 @@ All right. Third wild card line would be Dan in Seattle, Washington. You're on w
 Yes, Art. This is Dan in the U District. It's been a long time since I've gotten through.
 
 [02:08:47] Art Bell:  
-Ten years, has been?
+10 years, has been?
 
 [02:08:48] Caller 13 (Dan):  
 Yes. And by the way, welcome home, Art.

@@ -266,7 +266,7 @@ Yeah, it's all for the truth, basically. So we had all this information. We had 
 Out of how big a lineup?
 
 [00:20:52] Mike:  
-I would say a variation of up to twenty different people.
+I would say a variation of up to 20 different people.
 
 [00:20:57] Art Bell:  
 All right. Well, that's pretty impressive.

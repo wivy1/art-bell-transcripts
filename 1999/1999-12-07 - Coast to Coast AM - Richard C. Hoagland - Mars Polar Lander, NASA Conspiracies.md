@@ -1109,7 +1109,7 @@ We use mathematics and analyses of radio and emission patterns and aircraft syst
 And her assessment is, give it to them again.
 
 [01:40:54] Richard C. Hoagland:  
-Her assessment is that based on you know thirty five forty years of NASA launches that were pre lunar, she restricted her initial investigation only to pre lunar and lunar missions, something like eighty five separate missions of which the Apollo program was part. Right. She found that the bottom line is that there are odds of over twenty trillion to one against this repeating nineteen point five and thirty three degree pattern for Sirius and Orion and Leo and Regulus and those key Egyptian ancient ritual stars coming up over and over and over and over again like they do, and they came up for Mars Polar Lander at the instant this spacecraft was supposed to land on Friday at twelve oh one Martian time. You know, allowing the 15 minutes for the signal to get back.
+Her assessment is that based on you know thirty five forty years of NASA launches that were pre lunar, she restricted her initial investigation only to pre lunar and lunar missions, something like 85 separate missions of which the Apollo program was part. Right. She found that the bottom line is that there are odds of over twenty trillion to one against this repeating nineteen point five and thirty three degree pattern for Sirius and Orion and Leo and Regulus and those key Egyptian ancient ritual stars coming up over and over and over and over again like they do, and they came up for Mars Polar Lander at the instant this spacecraft was supposed to land on Friday at twelve oh one Martian time. You know, allowing the 15 minutes for the signal to get back.
 
 [01:41:43] Art Bell:  
 Right.

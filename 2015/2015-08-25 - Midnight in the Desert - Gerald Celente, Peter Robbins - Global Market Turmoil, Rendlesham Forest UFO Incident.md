@@ -1435,7 +1435,7 @@ Well, publicly they were made on the night of December 28th, 2010, at a small co
 And this was how long after the incident?
 
 [02:04:27] Peter Robbins:  
-Thirty years, almost to the day. Thirty years.
+30 years, almost to the day. 30 years.
 
 [02:04:30] Caller 4:  
 Well, I have some criticism of that then, because

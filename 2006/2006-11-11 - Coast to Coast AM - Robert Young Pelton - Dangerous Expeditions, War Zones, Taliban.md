@@ -291,7 +291,7 @@ I was working on the first amplifier that I ever had, a radio amateur amplifier.
 Huh.
 
 [00:25:26] Art Bell:  
-It was for the hams out there, a pair of 813s, and they'll know what those are, and some of the older hams will anyway. And it was on an open chassis, you know, it wasn't closed. And I was working away on it, and I came into contact with the plate, the top of the tube head plate, and I came in contact with that and the chassis, and that put 2,500 volts at I can't recall, but it was oh I don't know a couple of amps at least, maybe an amp and a half through my body, and that should have been enough to kill me. But luckily, it threw me all the way across the room, plastered me up against the wall like in a cartoon, locked my jaw open, and I couldn't move for a long time. And then, as I mentioned back then, and now I say again. Now it took about thirty minutes to get my jaw unlocked.
+It was for the hams out there, a pair of 813s, and they'll know what those are, and some of the older hams will anyway. And it was on an open chassis, you know, it wasn't closed. And I was working away on it, and I came into contact with the plate, the top of the tube head plate, and I came in contact with that and the chassis, and that put 2,500 volts at I can't recall, but it was oh I don't know a couple of amps at least, maybe an amp and a half through my body, and that should have been enough to kill me. But luckily, it threw me all the way across the room, plastered me up against the wall like in a cartoon, locked my jaw open, and I couldn't move for a long time. And then, as I mentioned back then, and now I say again. Now it took about 30 minutes to get my jaw unlocked.
 
 [00:26:19] Caller 5 (Greg):  
 It should have killed you then.

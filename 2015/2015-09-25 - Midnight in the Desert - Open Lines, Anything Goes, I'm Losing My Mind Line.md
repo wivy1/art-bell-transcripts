@@ -866,7 +866,7 @@ Oh, okay. It's me then. Okay. My name is Russell. By the way,
 Russell. Welcome to the program. And why do you think you're losing your mind?
 
 [00:53:53] Caller 10 (Russell):  
-Well, it might have something to do with the fact I've been listening to you for thirty years or something like that. I don't know, but
+Well, it might have something to do with the fact I've been listening to you for 30 years or something like that. I don't know, but
 
 [00:53:59] Art Bell:  
 Humorous, Russell.

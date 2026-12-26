@@ -1564,7 +1564,7 @@ So everything gets better. Dr. Moller, back in 1990, I picked up a Popular Mecha
 I might miss you by a couple years, but we'll be there.
 
 [01:27:11] Caller 11 (Michael):  
-Yeah, yeah, a couple more years. I thought about ten years, but I knew eventually I would be flying one of those. So, and I also remember seeing a special or something on Beyond 2000, which used to be a program on the Discovery Channel.
+Yeah, yeah, a couple more years. I thought about 10 years, but I knew eventually I would be flying one of those. So, and I also remember seeing a special or something on Beyond 2000, which used to be a program on the Discovery Channel.
 
 [01:27:25] Paul Moller:  
 Right, right. We were on that many years ago.

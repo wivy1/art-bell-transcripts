@@ -1474,7 +1474,7 @@ No, no, and it's interesting because these are sort of at opposite ends of the s
 Semiconductor.
 
 [02:23:56] Stanton Friedman:  
-Semiconductor. Fifty years ago, we couldn't even have analyzed it well enough to find out all the stuff that's in there, and we certainly couldn't have duplicated it.
+Semiconductor. 50 years ago, we couldn't even have analyzed it well enough to find out all the stuff that's in there, and we certainly couldn't have duplicated it.
 
 [02:24:05] Art Bell:  
 Exactly.

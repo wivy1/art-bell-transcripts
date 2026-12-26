@@ -775,7 +775,7 @@ And that was a schematic of this machine.
 Yes.
 
 [00:39:49] Art Bell:  
-Now there is a man in Chicago who bought one of these machines, and he's gone. He's gone. You've sold a hundred machines.
+Now there is a man in Chicago who bought one of these machines, and he's gone. He's gone. You've sold 100 machines.
 
 [00:40:01] Steven Gibbs:  
 Over a hundred.

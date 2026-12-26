@@ -987,7 +987,7 @@ A couple of things. Let's get it clear what has been said. First, they have not 
 Right.
 
 [00:56:03] Gary North:  
-That money is said to be printed or will be printed over the next 13 months. What they did admit is what a lot of us had believed to be true for 20 years, and which was steadfastly denied and not discussed by the Fed, and that is that they had at least $150 billion in cash in reserve. That was not known as recently as last July, but in August the Fed announced it. Now the interesting thing is this, Art: it's not just the Fed that is announcing this. Australian central bank, it's been said that they're doing it. They're not talking about it. New Zealand has said yes, we're going to do it. We're saving the older paper money. The Bank of England has admitted they're doing it, and the Danish central bank has admitted that it has begun doing it. So central banks are finally beginning to wake up to the fact that the problem is going to exist. Basically, it's the numbers tell you this. There are about a hundred million households in the United States, approximately, pretty close to that.
+That money is said to be printed or will be printed over the next 13 months. What they did admit is what a lot of us had believed to be true for 20 years, and which was steadfastly denied and not discussed by the Fed, and that is that they had at least $150 billion in cash in reserve. That was not known as recently as last July, but in August the Fed announced it. Now the interesting thing is this, Art: it's not just the Fed that is announcing this. Australian central bank, it's been said that they're doing it. They're not talking about it. New Zealand has said yes, we're going to do it. We're saving the older paper money. The Bank of England has admitted they're doing it, and the Danish central bank has admitted that it has begun doing it. So central banks are finally beginning to wake up to the fact that the problem is going to exist. Basically, it's the numbers tell you this. There are about 100 million households in the United States, approximately, pretty close to that.
 
 [00:57:10] Art Bell:  
 All right.
@@ -1769,7 +1769,7 @@ This is Ron, and my question is, I think I might have missed a portion of the pr
 It's actually a very good, straightforward question.
 
 [02:05:55] Gary North:  
-Good question. And the answer to it is, as everybody will give you, it depends on the power grid. And in that field, all the experts say, when pressed, we're just not sure. Now, most of them say we think it'll make it. We're kind of confident, but they say we're not sure, and we have yet to see a successful transition of any power producer to compliance. If it's fifty years back, and let's be reasonable. Let's be real reasonable, folks. Let's just say let's go back to the introduction of the IBM 360. Let's take it back 35 years.
+Good question. And the answer to it is, as everybody will give you, it depends on the power grid. And in that field, all the experts say, when pressed, we're just not sure. Now, most of them say we think it'll make it. We're kind of confident, but they say we're not sure, and we have yet to see a successful transition of any power producer to compliance. If it's 50 years back, and let's be reasonable. Let's be real reasonable, folks. Let's just say let's go back to the introduction of the IBM 360. Let's take it back 35 years.
 
 [02:06:34] Art Bell:  
 Right.

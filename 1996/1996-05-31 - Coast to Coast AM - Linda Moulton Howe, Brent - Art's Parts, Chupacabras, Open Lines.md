@@ -629,7 +629,7 @@ Not, not in that particular application. I did some work for NASA a few years ba
 Well, how difficult do you think it would be to lay down 1 to 2 microns film of bismuth, and then two hundred to three hundred or one hundred to two hundred? It's millimeters of. Get my notes here. I get the microns. I don't want to get it just mixed up or off. But the layers are very small. Each one, 1 to 2 microns, is so small.
 
 [01:12:44] Brent:  
-Yeah, the as far as the technology today, we can do that. However, is not a cheap thing. Why anybody would would go about producing such a thing just to send it to art would be a real good question in itself. But if the parts are forty years old, I'm not sure that this technology existed in a much greater than laboratory benchtop scale.
+Yeah, the as far as the technology today, we can do that. However, is not a cheap thing. Why anybody would would go about producing such a thing just to send it to art would be a real good question in itself. But if the parts are 40 years old, I'm not sure that this technology existed in a much greater than laboratory benchtop scale.
 
 [01:13:12] Art Bell:  
 Is there any way, and I presume there is not. I'll ask you both to date these materials.
@@ -1393,10 +1393,10 @@ Well, I mean, before you were on the radio.
 You mean before I? Well, I've been.
 
 [02:13:54] Caller 18:  
-This is fifteen years ago.
+This is 15 years ago.
 
 [02:13:55] Art Bell:  
-Fifteen years ago. You know,
+15 years ago. You know,
 
 [02:13:57] Caller 18:  
 Pat Travis and Joe Travis.
@@ -2111,7 +2111,7 @@ Well, working with the psychic field myself, I have heard the same thing.
 Oh, I see.
 
 [02:54:24] Caller 33:  
-Actually, I've heard children who who themselves psychic say that they don't expect to live more than twelve years old. Recently been born within this decade. So it's amazing how this does come to pass. But the definite balance to it is that we have the ability to heal this planet. And what I wanted to tell you is on CNN today. They actually reported that scientists are saying that the ozone layer is restoring itself.
+Actually, I've heard children who who themselves psychic say that they don't expect to live more than 12 years old. Recently been born within this decade. So it's amazing how this does come to pass. But the definite balance to it is that we have the ability to heal this planet. And what I wanted to tell you is on CNN today. They actually reported that scientists are saying that the ozone layer is restoring itself.
 
 [02:54:47] Art Bell:  
 Yes, I heard that. Oh, yes.
@@ -2204,7 +2204,7 @@ Art, this made me really angry to hear them talking about a fellow that called i
 Why did it make you angry? That that is an accurate report.
 
 [02:58:55] Caller 36 (Mike):  
-Well, it may very well be, and it may very well be substantially correct. But you know, if you just think about it a little bit, allegedly ozone take, or excuse me, allegedly the CFCs, hydrochlorofluorocarbons, take twenty years to reach the upper stratosphere and also the ozone, allegedly. not been reducing our use of them for that long a period. You know, for that long a period of time. So, hypothetically, the stuff that we supposedly purged into the atmosphere 20 years ago or 15 years ago isn't even up there yet. If you see where I'm coming from.
+Well, it may very well be, and it may very well be substantially correct. But you know, if you just think about it a little bit, allegedly ozone take, or excuse me, allegedly the CFCs, hydrochlorofluorocarbons, take 20 years to reach the upper stratosphere and also the ozone, allegedly. not been reducing our use of them for that long a period. You know, for that long a period of time. So, hypothetically, the stuff that we supposedly purged into the atmosphere 20 years ago or 15 years ago isn't even up there yet. If you see where I'm coming from.
 
 [02:59:34] Art Bell:  
 I do, and I believe that is correct. But they have projected that that soon we will, or that we have either now or will soon have reached a peak, and that they understand how much continuing CFC rise there will be, and they're seeing some regeneration of ozone at the moment at those levels. So I mean it's a positive report. I wouldn't get angry about it.

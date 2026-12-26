@@ -2925,7 +2925,7 @@ However, Bill Clinton can beat Bill Clinton, and right now he's doing a good job
 Can I hang on?
 
 [02:20:47] Art Bell:  
-Sure. Hang. Bill Clinton can certainly do himself in, and the way they're handling a lot of this scandal right now is going to lead to real trouble. Depend on it. Contempt of Congress, up and coming, probably this week. There's about two thousand more files they need to hand over. The current scandal produced from the first thousand.
+Sure. Hang. Bill Clinton can certainly do himself in, and the way they're handling a lot of this scandal right now is going to lead to real trouble. Depend on it. Contempt of Congress, up and coming, probably this week. There's about 2,000 more files they need to hand over. The current scandal produced from the first thousand.
 
 [02:21:56] Art Bell:  
 Once again, here I am, and here's my caller. You're back on the air again, sir.

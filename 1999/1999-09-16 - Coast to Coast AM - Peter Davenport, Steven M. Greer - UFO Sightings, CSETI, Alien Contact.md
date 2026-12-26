@@ -491,7 +491,7 @@ It is definitely it's a demonstration of the highly interactive nature that huma
 All right, Doctor. Hold it right there. We'll be right back. Doctor Steven Greer of CSETI is my guest. This is Coast to Coast AM.
 
 [01:05:41] Art Bell:  
-Well, I'll tell you, there's nothing like an actual sighting to make you a convert, like the pastor last week, who was a sudden convert just before five o'clock in the morning. Remarkable. And what Dr. Greer and twenty other witnesses saw and photographed was remarkable. So, obviously something is with us, and that's what we're talking about with Dr. Steven Greer. He'll be right back.
+Well, I'll tell you, there's nothing like an actual sighting to make you a convert, like the pastor last week, who was a sudden convert just before five o'clock in the morning. Remarkable. And what Dr. Greer and 20 other witnesses saw and photographed was remarkable. So, obviously something is with us, and that's what we're talking about with Dr. Steven Greer. He'll be right back.
 
 [01:06:42] Art Bell:  
 Dr. Greer, welcome back.

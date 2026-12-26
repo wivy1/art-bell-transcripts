@@ -752,7 +752,7 @@ Well, now we have a couple of automakers who are producing vehicles that will be
 When you say self-driving,
 
 [00:54:36] Charles Shults III:  
-It has the ability to stay between the lines and keep your speed up and do emergency braking if it must. Now it will alert you every ten seconds to make certain your hands are on the wheel, so you don't fall asleep.
+It has the ability to stay between the lines and keep your speed up and do emergency braking if it must. Now it will alert you every 10 seconds to make certain your hands are on the wheel, so you don't fall asleep.
 
 [00:54:48] Art Bell:  
 Really?
@@ -917,7 +917,7 @@ Again, wow! So fighter pilots have a rather limited future.
 That's true.
 
 [01:03:35] Art Bell:  
-Twenty years from now,
+20 years from now,
 
 [01:03:37] Charles Shults III:  
 I don't see any fighter pilots in 20 years.

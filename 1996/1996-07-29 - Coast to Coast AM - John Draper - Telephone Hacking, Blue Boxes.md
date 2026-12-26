@@ -1034,7 +1034,7 @@ Well,
 Or something like that,
 
 [00:56:45] John Draper:  
-Or something like that. As far as I could tell, what happened next, the phone company basically contacted the Justice Department and the FBI. to set up grand jury investigations in about ten different cities all over the country.
+Or something like that. As far as I could tell, what happened next, the phone company basically contacted the Justice Department and the FBI. to set up grand jury investigations in about 10 different cities all over the country.
 
 [00:57:08] John Draper:  
 The purpose of the grand jury investigation was to subpoena these young kids, who they were able to trace back to quite a few people's phone lines that were on the two one one one conference. They then subpoenaed these people to testify before a grand jury.

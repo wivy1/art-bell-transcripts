@@ -926,7 +926,7 @@ Yeah, yeah. Oh my God. And he did not for days believe any of it. He didn't beli
 So it's like you knocked something out of him.
 
 [01:58:47] Gordon-Michael Scallion:  
-I don't know. I mean, I did not intentionally or consciously do anything. I just my insight was to go over and put my hand on his shoulder, not knowing why to do that. But after you've been in this field for twenty years, you kind of follow those things. And the only thing I could think about is that it just discharged the possessed entity that was there.
+I don't know. I mean, I did not intentionally or consciously do anything. I just my insight was to go over and put my hand on his shoulder, not knowing why to do that. But after you've been in this field for 20 years, you kind of follow those things. And the only thing I could think about is that it just discharged the possessed entity that was there.
 
 [01:59:11] Art Bell:  
 At that instant?
@@ -1100,7 +1100,7 @@ Yeah, she would. She would start off by talking Polish. Person who would, and I 
 Gordon, I had no idea you'd been doing this sort of thing.
 
 [02:25:33] Gordon-Michael Scallion:  
-I really don't do it. The reason I've never mentioned this is because I don't do it. I did this in the early days because I was going through so many changes myself that I didn't know what to do. I mean, I was working eighteen hours a day, training, meditating, praying, trying to figure out you know all this stuff. And so you know, I didn't have a life at that time. I mean, I had sold all my possessions, my house, everything, just so I could have to eat.
+I really don't do it. The reason I've never mentioned this is because I don't do it. I did this in the early days because I was going through so many changes myself that I didn't know what to do. I mean, I was working 18 hours a day, training, meditating, praying, trying to figure out you know all this stuff. And so you know, I didn't have a life at that time. I mean, I had sold all my possessions, my house, everything, just so I could have to eat.
 
 [02:26:02] Art Bell:  
 You were looking for your path.

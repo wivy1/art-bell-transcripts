@@ -636,7 +636,7 @@ Those fires, they were there to save lives.
 I do want to talk about, you know, a lot of people here say, and I guess from our perspective, Osama bin Laden is a madman, but I have this feeling that he's not really a madman, or is he?
 
 [01:01:56] David Hagberg:  
-You have to, I guess, you have to define what mad is. I mean, is it psychosis? Is it paranoid? Clinical paranoia or whatever? That I don't know. I know that he's a man of dedication. He's a man of great zeal. I made up in my book why I think he went from this young playboy with tons and tons of money, who gambled in London, who just jet setted around the world. I mean, this guy was living the high life, and he decided, as a lot of young men will do, when the Russians invaded Afghanistan, which is a fellow Islamic country, fine, let's go in and do what we can and have a good time, boys. Let's drink a few drinks and kill us some Russians. And he did that for ten years to the point that he became a hero of the people because he didn't live in some palace area. He was living right in the dirt and eating the same food that his soldiers eating. But somewhere along the line, he decided that America was the evil enemy. The West is the evil enemy.
+You have to, I guess, you have to define what mad is. I mean, is it psychosis? Is it paranoid? Clinical paranoia or whatever? That I don't know. I know that he's a man of dedication. He's a man of great zeal. I made up in my book why I think he went from this young playboy with tons and tons of money, who gambled in London, who just jet setted around the world. I mean, this guy was living the high life, and he decided, as a lot of young men will do, when the Russians invaded Afghanistan, which is a fellow Islamic country, fine, let's go in and do what we can and have a good time, boys. Let's drink a few drinks and kill us some Russians. And he did that for 10 years to the point that he became a hero of the people because he didn't live in some palace area. He was living right in the dirt and eating the same food that his soldiers eating. But somewhere along the line, he decided that America was the evil enemy. The West is the evil enemy.
 
 [01:03:07] Art Bell:  
 Yeah, I would like to try and understand how he made that decision. Hold on a moment, David. We're going to take a break here at the bottom of the hour. David Hagberg is my guest. If you want to see more about his book, Joshua's Hammer, check my website. I'm Art Bell.
@@ -954,7 +954,7 @@ Yeah, and this is a country that's starving to death, but by God, they get money
 Well, can there be any question that somebody who would do what just happened in New York would not even hesitate to light fuse on a nuke if he could?
 
 [01:37:01] David Hagberg:  
-Yes and no. Now we come into an even more difficult question of perception and philosophy. Sixty-five years ago or so, the United States was the only country ever to drop nuclear weapons on another country.
+Yes and no. Now we come into an even more difficult question of perception and philosophy. 65 years ago or so, the United States was the only country ever to drop nuclear weapons on another country.
 
 [01:37:14] Art Bell:  
 Right, right.
@@ -1490,7 +1490,7 @@ Well, the Q represents an airplane. The 33 represents two buildings. N represent
 Wow. And there's been a very great deal of symbolism surrounding this whole thing, David, and a lot of it is not an accident. Is there anything symbolic about September 11th other than 911?
 
 [02:16:34] David Hagberg:  
-No, and one dash one, and then one nine is the area country code. I think for Afghanistan or Saudi Arabia or something out there. No, but we are in the last I don't know ten years or so. This maybe the whole world, but especially the United States has come to an era of spirituality. Let's say we had drive-by shootings. Now we've got airplanes crashing. We've got you sit at McDonald's and get blown away. You've got road rage and people are becoming more spiritual. And one that do spirituality takes all sorts of forms. I mean, church attendance is way up. Divorce rate is way down. Crime rates are down, and numerology and these sorts of things are on the rise because people are trying to find
+No, and one dash one, and then one nine is the area country code. I think for Afghanistan or Saudi Arabia or something out there. No, but we are in the last I don't know 10 years or so. This maybe the whole world, but especially the United States has come to an era of spirituality. Let's say we had drive-by shootings. Now we've got airplanes crashing. We've got you sit at McDonald's and get blown away. You've got road rage and people are becoming more spiritual. And one that do spirituality takes all sorts of forms. I mean, church attendance is way up. Divorce rate is way down. Crime rates are down, and numerology and these sorts of things are on the rise because people are trying to find
 
 [02:17:22] Art Bell:  
 Meaning.
@@ -1724,7 +1724,7 @@ Yeah, 65 or 66.
 That's a lot of books.
 
 [02:38:18] David Hagberg:  
-It is a lot of books. I look at. I've got a bookcase in the living room. We've got about 4,000 or 5,000 books in this house. But I look at the one bookcase living room. It's all my stuff, and they're in about thirteen different countries and audio tapes and all that. And I look and I say, I don't remember writing half those books. And you know, it sounds like I'm tooting my own horn and patting myself on the back and breaking my arm in the process. But I'm pretty. I'm pretty pleased with what I've done.
+It is a lot of books. I look at. I've got a bookcase in the living room. We've got about 4,000 or 5,000 books in this house. But I look at the one bookcase living room. It's all my stuff, and they're in about 13 different countries and audio tapes and all that. And I look and I say, I don't remember writing half those books. And you know, it sounds like I'm tooting my own horn and patting myself on the back and breaking my arm in the process. But I'm pretty. I'm pretty pleased with what I've done.
 
 [02:38:45] Art Bell:  
 This one's a winner. I sure would love to. I'd really love to have an autograph version of this.

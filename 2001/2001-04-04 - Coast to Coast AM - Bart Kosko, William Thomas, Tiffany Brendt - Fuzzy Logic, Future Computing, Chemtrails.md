@@ -1106,13 +1106,13 @@ Right. For example, if we had an air conditioner that had a rule in it of the fo
 You know, I read an article from the BBC the other day that stated it may be a bit premature, but it said the first biological computer was born the other day, and they claimed to be using leeches, you know, the leeches, lousy little leeches, to compute. And they showed this jar full of leeches. It's a disgusting thing to think about, but are they on to something with that direction of development with biological?
 
 [00:54:03] Bart Kosko:  
-They certainly are. That's touching on the sister technology of fuzzy systems, and those are neural networks, or computers that are based on the brain that recognize patterns, and it's often fun to compare them or test them on the simplest neural organisms like worms and leeches and things like that, or to take the giant squid. It's been especially popular as a laboratory experimental device to see how signals propagate down fibers, and these systems don't have these creatures don't have a lot of neurons, unlike you and me. In your brain, you have over a hundred billion neurons, and by the way, it's easy to remember that number because that's roughly the number of stars in the Milky Way galaxy, which in turn is roughly the number of known galaxies in the universe.
+They certainly are. That's touching on the sister technology of fuzzy systems, and those are neural networks, or computers that are based on the brain that recognize patterns, and it's often fun to compare them or test them on the simplest neural organisms like worms and leeches and things like that, or to take the giant squid. It's been especially popular as a laboratory experimental device to see how signals propagate down fibers, and these systems don't have these creatures don't have a lot of neurons, unlike you and me. In your brain, you have over 100 billion neurons, and by the way, it's easy to remember that number because that's roughly the number of stars in the Milky Way galaxy, which in turn is roughly the number of known galaxies in the universe.
 
 [00:54:41] Art Bell:  
 Interesting coincidence.
 
 [00:54:43] Bart Kosko:  
-Yeah, and I think it's just that, but nevertheless, it's a big number. And by the way, each of those neurons-and I think we want to talk about this later-each of those neurons in your brain emits ones and zeros, in effect, but is connected on average to 10,000 others. And just imagine what's going on your head right now. You've got a hundred billion neurons emitting almost random ones and zeros, and sending that to 10,000 other neurons. You're talking quadrillions of signals propagating around there, without any central clock, without any kind of government, in effect, running everything. Somehow, this wonderful device has figured out how to self-organize.
+Yeah, and I think it's just that, but nevertheless, it's a big number. And by the way, each of those neurons-and I think we want to talk about this later-each of those neurons in your brain emits ones and zeros, in effect, but is connected on average to 10,000 others. And just imagine what's going on your head right now. You've got 100 billion neurons emitting almost random ones and zeros, and sending that to 10,000 other neurons. You're talking quadrillions of signals propagating around there, without any central clock, without any kind of government, in effect, running everything. Somehow, this wonderful device has figured out how to self-organize.
 
 [00:55:16] Art Bell:  
 Professor, what's my clock speed?
@@ -1397,7 +1397,7 @@ First, you're pumped with antifreeze, of glycerin, and-
 Antifreeze.
 
 [01:19:36] Bart Kosko:  
-Antifreeze, basically glycerin. It takes about ten days to cool you down to that level, and then you're frozen. The other alternative is bury or burn, which have zero chance in terms of the information loss of reconstruction. I mean, the real tragedy, Art, is that we all, in effect, have one car from the lot, and it's starting to fall apart. This idea here that we'd like to keep upgrading it, or in theory repairing the same car over and over. But nature didn't deal us that hand.
+Antifreeze, basically glycerin. It takes about 10 days to cool you down to that level, and then you're frozen. The other alternative is bury or burn, which have zero chance in terms of the information loss of reconstruction. I mean, the real tragedy, Art, is that we all, in effect, have one car from the lot, and it's starting to fall apart. This idea here that we'd like to keep upgrading it, or in theory repairing the same car over and over. But nature didn't deal us that hand.
 
 [01:20:02] Art Bell:  
 Or even get a brand new car ultimately.

@@ -29,7 +29,7 @@ Well the navy did.
 Who though? Who specifically?
 
 [00:03:35] John Carlin (recording):  
-I mean if you want to find out who, you'll have to go back, you know, a decade or so in terms of when the schedule was developed. I mean the main point is whatever's been done has been done as result of a schedule that by law authorizes the archivist to dispose of these records on a schedule agreed to, that was public — published appropriately and so forth. I want it reviewed. I don't like what I hear either. I made it clear to the admiral, you know, there might be something seriously wrong here. We send notices. We don't dispose of anything without sending a notice. The navy was notified ninety days regardless how old the schedule is. There's always an automatic notice and they said nothing.
+I mean if you want to find out who, you'll have to go back, you know, a decade or so in terms of when the schedule was developed. I mean the main point is whatever's been done has been done as result of a schedule that by law authorizes the archivist to dispose of these records on a schedule agreed to, that was public — published appropriately and so forth. I want it reviewed. I don't like what I hear either. I made it clear to the admiral, you know, there might be something seriously wrong here. We send notices. We don't dispose of anything without sending a notice. The navy was notified 90 days regardless how old the schedule is. There's always an automatic notice and they said nothing.
 
 [00:04:27] Linda Moulton Howe (recording):  
 But somebody must've known what they were.

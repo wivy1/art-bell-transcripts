@@ -40,7 +40,7 @@ Yes.
 Look here, sir. You got a great show. I've already, I've always loved your show, and you've always been a special place in my heart.
 
 [00:14:44] Art Bell:  
-All right, my friend. Thank you very much, and thank you for the birthday wish. Yeah, it seems like a big one. Sixty years of age. My friend Mac up in Idaho sent me a prosthetic device as a birthday present. It's a really cool cane. It's a nice cane. Maybe I'll use it. It has a little horn on it, and it also has a mirror. I've got a cane with a little horn and a mirror, so I can see behind me. West of the Rockies, you're on the air. Hi.
+All right, my friend. Thank you very much, and thank you for the birthday wish. Yeah, it seems like a big one. 60 years of age. My friend Mac up in Idaho sent me a prosthetic device as a birthday present. It's a really cool cane. It's a nice cane. Maybe I'll use it. It has a little horn on it, and it also has a mirror. I've got a cane with a little horn and a mirror, so I can see behind me. West of the Rockies, you're on the air. Hi.
 
 [00:15:25] Caller 2 (Jerry):  
 Hi, Art.
@@ -529,7 +529,7 @@ I'm so glad you've come back to New York.
 Well, listen, my dear, WABC was with me all my childhood, I grew up listening to Cousin Brucie.
 
 [00:35:18] Caller 14:  
-I've only started listening to the radio about ten years. I never listened to the radio.
+I've only started listening to the radio about 10 years. I never listened to the radio.
 
 [00:35:22] Art Bell:  
 Really?

@@ -194,7 +194,7 @@ Right.
 Yeah. They were. They were. What she's saying is that she seemed like they were attached to the front of something.
 
 [00:09:11] Jen:  
-Yes. That there was an object that there were headlights on the front of something, and in a V shape. And much to our surprise, we waited about another fifteen seconds.
+Yes. That there was an object that there were headlights on the front of something, and in a V shape. And much to our surprise, we waited about another 15 seconds.
 
 [00:09:26] Debby:  
 Well, probably 45 seconds.
@@ -533,7 +533,7 @@ Oh, I didn't see nothing. I'd be, I'd just kind of pacify them. Yeah, yeah, okay
 This went. This was over 15 years.
 
 [00:26:03] Caller 1 (Marshall):  
-Fifteen years, and see what really happened. We started remodeling the house, and it started progressively getting worse.
+15 years, and see what really happened. We started remodeling the house, and it started progressively getting worse.
 
 [00:26:11] Art Bell:  
 Well, that's because you were making it angry. It was- you were changing what it was used to.

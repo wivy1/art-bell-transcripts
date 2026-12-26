@@ -1551,7 +1551,7 @@ Oh, that is a good one. Thank you, caller, Mister Templar. The final days.
 I don't want to get pessimism here, and as I said, there's ways of fighting these entities, but we have to be aware of this, like everything else, and there is something going on. We can't ignore it, and we've got to ask for answers.
 
 [01:26:08] Art Bell:  
-Don't you though see some parallels, my friend? In other words, a lot of the religious people are constantly calling me. You're a listener to the show, so I know that you know it's so, and talking about prophecy and saying yes, these are the final days. And here's Mister Templar, not exactly your number one Christian, who's also saying, you know, the ball game may be over, or at least severely challenged inside of ten years, aren't these similar prophecies?
+Don't you though see some parallels, my friend? In other words, a lot of the religious people are constantly calling me. You're a listener to the show, so I know that you know it's so, and talking about prophecy and saying yes, these are the final days. And here's Mister Templar, not exactly your number one Christian, who's also saying, you know, the ball game may be over, or at least severely challenged inside of 10 years, aren't these similar prophecies?
 
 [01:26:37] James S. Templar:  
 Well, all ancient writings have these ending stories with them. There's very similarities, but I'm more concerned about getting some awful disease and dying of it, eating poisoned food and having my entire environment die out from under me.

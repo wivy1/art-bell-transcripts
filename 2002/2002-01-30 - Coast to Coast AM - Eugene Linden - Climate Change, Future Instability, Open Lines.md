@@ -886,7 +886,7 @@ Wow. You get it. You see a contraction, and we see that right now. I mean, the a
 So the instability experience after 9/11 would be like nothing compared to a rapid climate change.
 
 [01:06:01] Eugene Linden:  
-Absolutely, absolutely. Because everything else, or you know, a lot of other things change, but a lot of things remain the same. But when you think of how much is the effects of climate change, just in terms of water, if we have a shift in the rain belt, and that would happen in unpredictable ways, certain areas that are bread baskets might suffer, and other areas might gain. The tropics are probably going to have a deficit of moisture, and in fact, some predictions suggest that Mexico might suffer a 40% drop in rainfall as climate. Just think, a million people are coming off the land every year anyway in Mexico because of desertification.
+Absolutely, absolutely. Because everything else, or you know, a lot of other things change, but a lot of things remain the same. But when you think of how much is the effects of climate change, just in terms of water, if we have a shift in the rain belt, and that would happen in unpredictable ways, certain areas that are bread baskets might suffer, and other areas might gain. The tropics are probably going to have a deficit of moisture, and in fact, some predictions suggest that Mexico might suffer a 40% drop in rainfall as climate. Just think, 1 million people are coming off the land every year anyway in Mexico because of desertification.
 
 [01:06:48] Art Bell:  
 That's correct. Yes,

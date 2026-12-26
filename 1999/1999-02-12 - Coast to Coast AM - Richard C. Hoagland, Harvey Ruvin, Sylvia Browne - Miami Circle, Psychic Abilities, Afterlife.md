@@ -80,7 +80,7 @@ Yeah. For- excuse me, how long?
 Twenty years.
 
 [00:12:02] Art Bell:  
-Twenty years. Wow. All right. Now you are the clerk, and so you're present at all the meetings. You continue, in other words, to be in the same chamber.
+20 years. Wow. All right. Now you are the clerk, and so you're present at all the meetings. You continue, in other words, to be in the same chamber.
 
 [00:12:14] Harvey Ruvin:  
 Part of my function is to serve as the clerk for the county commission. Yes.
@@ -152,7 +152,7 @@ The Art Deco area.
 Absolutely.
 
 [00:17:05] Harvey Ruvin:  
-Well, I can tell you, twenty years ago, there was a real debate raging here, fifteen years ago, about whether those buildings ought to be leveled and beautiful new skyscraper hotels put there, and all of that. And thank goodness the people saw that there was value in this, and that it could be as well as an architectural treasure. It could be an economic engine for the area. It's one of the hottest places in America, probably in the world. And it's been, and it's because of the history there, and the fact that it makes us all relate back to another time that makes it so wonderful to be there. So all of us, this community, I think, if there was a poll in South Florida, well, usually the developers don't win polls, so maybe that's not really too fair. But I think that if there was a poll on approving the funding for what may be necessary here. That would be overwhelming support for it because the people here understand those that are paying attention to this and waking up to this discovery are a very enthusiastic group.
+Well, I can tell you, 20 years ago, there was a real debate raging here, 15 years ago, about whether those buildings ought to be leveled and beautiful new skyscraper hotels put there, and all of that. And thank goodness the people saw that there was value in this, and that it could be as well as an architectural treasure. It could be an economic engine for the area. It's one of the hottest places in America, probably in the world. And it's been, and it's because of the history there, and the fact that it makes us all relate back to another time that makes it so wonderful to be there. So all of us, this community, I think, if there was a poll in South Florida, well, usually the developers don't win polls, so maybe that's not really too fair. But I think that if there was a poll on approving the funding for what may be necessary here. That would be overwhelming support for it because the people here understand those that are paying attention to this and waking up to this discovery are a very enthusiastic group.
 
 [00:18:12] Richard C. Hoagland:  
 Harvey, can we use the E-word? Can we mention the word that no one seems to want to mention on that commission?

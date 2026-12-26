@@ -406,7 +406,7 @@ No, Neil. The truth should come out, and what I'm doing is I'm flying to a secre
 Well, you're serious?
 
 [00:27:00] Art Bell:  
-Yeah, yeah, yeah. I'm a good ten years. I'm ten years easily.
+Yeah, yeah, yeah. I'm a good 10 years. I'm 10 years easily.
 
 [00:27:06] Neil Slade:  
 I swear to God.

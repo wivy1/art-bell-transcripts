@@ -1254,7 +1254,7 @@ Yes,
 But I don't know if it's a conclusive case yet. You seem to feel it is.
 
 [02:19:08] William Thomas:  
-I do. The Europeans have looked at this extensively, and they say that after 60 seconds, for all you cell phone users out there, you have sixty seconds to complete your message because after that time, the blood brain barrier opens and toxins could enter your brain. That's European studies more than one, and that brought me up short. And that's just a sampling. I guess my bigger point is:
+I do. The Europeans have looked at this extensively, and they say that after 60 seconds, for all you cell phone users out there, you have 60 seconds to complete your message because after that time, the blood brain barrier opens and toxins could enter your brain. That's European studies more than one, and that brought me up short. And that's just a sampling. I guess my bigger point is:
 
 [02:19:35] Art Bell:  
 So you would not be in favor of two teenage girls walking down the sidewalk together, talking to each other side by side on a cell phone?

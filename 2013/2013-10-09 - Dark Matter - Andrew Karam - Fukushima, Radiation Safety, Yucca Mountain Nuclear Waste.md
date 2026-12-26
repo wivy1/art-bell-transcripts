@@ -225,7 +225,7 @@ Yeah, I had a couple different instruments with me. One identified the radioacti
 How long will cesium-137 last?
 
 [00:28:41] Andrew Karam:  
-That's around for a while. It's got a half life of thirty years, and as a rough rule of thumb, we assume that after ten half lives, the radiation is effectively gone. That takes it down to one tenth of 1% of what you started off with. So if we wait for it all to decay away, it's going to take a couple centuries.
+That's around for a while. It's got a half life of 30 years, and as a rough rule of thumb, we assume that after ten half lives, the radiation is effectively gone. That takes it down to one tenth of 1% of what you started off with. So if we wait for it all to decay away, it's going to take a couple centuries.
 
 [00:29:01] Art Bell:  
 Couple of centuries.
@@ -333,7 +333,7 @@ Oh, it did.
 It was in milk. It was in all kinds of things, right? And so, you know, you mentioned 137. We don't really know over the lifetime of the people that were exposed how many cancers we can really attribute or not attribute to Chernobyl. Do we?
 
 [00:42:11] Andrew Karam:  
-The World Health Organization estimated somewhere between four thousand to nine thousand cancers could occur from Chernobyl over fifty years post accident, and that there's no way that we can say that that's trivial or that that's a low number. That's a significant number.
+The World Health Organization estimated somewhere between four thousand to nine thousand cancers could occur from Chernobyl over 50 years post accident, and that there's no way that we can say that that's trivial or that that's a low number. That's a significant number.
 
 But what they also found out was that, and I can't remember the exact number, but it was in the thousands of people who were evacuated from the area have died as a result of substance abuse or depression, anxiety, suicide, and things like that. You know, basically, they felt that the mental stress from the accident was just as great, if not greater, than the actual the cancers caused by the radiation.
 
@@ -952,10 +952,10 @@ Well, you know, if that thinking might have had a tiny flaw in it, why can't we 
 We can, but it's going to take a while because we don't have the infrastructure set up to do that on a large scale. Which means that we would have to take the five or ten or fifteen years, however long it would take, to build the reprocessing plants if we do it here. Otherwise, we would have to ship the fuel overseas and let the French or the British or somebody else reprocess it for us and to send it.
 
 [01:35:02] Art Bell:  
-Yeah, but that's not that long. I mean, when you're talking even a hundred thousand or a million years, whatever, you know, what did you say? Twenty years to build it?
+Yeah, but that's not that long. I mean, when you're talking even a hundred thousand or a million years, whatever, you know, what did you say? 20 years to build it?
 
 [01:35:10] Andrew Karam:  
-True, but then we're switching between the geologic time frame and the congressional time frame, and I don't know that we can trust Congress to stay interested in something for twenty years.
+True, but then we're switching between the geologic time frame and the congressional time frame, and I don't know that we can trust Congress to stay interested in something for 20 years.
 
 [01:35:21] Art Bell:  
 Ah, well then, but and yet you're saying that, I mean, how can we trust them to be good oversight people for a hundred thousand years?
@@ -1688,7 +1688,7 @@ You're very welcome. That's a internet nickname. All right. So the fear factor, 
 [02:19:20] Andrew Karam:  
 Yeah. And when I was there, we got as close as 20 kilometers, so about 12 miles away. And as I mentioned before, I measured radiation dose rates there that were definitely higher than background. They were the units that we use as a millirem. At least in the U.S., we use millirem. And just to put it in perspective, we get about one millirem every day just from natural radiation on average. And the dose rates I was measuring there, the highest were from a quarter to a half of a millirem per hour. So significantly higher than background.
 
-On the other hand, I also did some calculations as to how much radiation dose I would get if I lived in that area for the rest of my life. And then I went ahead and extended that and said, well, what if I was just born there? You know, growing up in this area from a newborn all the way to death. Yeah, I gave myself eighty years just to be generous.
+On the other hand, I also did some calculations as to how much radiation dose I would get if I lived in that area for the rest of my life. And then I went ahead and extended that and said, well, what if I was just born there? You know, growing up in this area from a newborn all the way to death. Yeah, I gave myself 80 years just to be generous.
 
 [02:20:08] Art Bell:  
 Sure.

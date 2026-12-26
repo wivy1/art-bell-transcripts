@@ -944,7 +944,7 @@ That's right.
 So he dug all the stuff out of the archives and put it on display.
 
 [00:53:22] Art Bell:  
-So, you know, I remember, James, that I remember the president's speech, President Kennedy's speech, saying we were going to go to the moon, and America was electrified. America was behind it. We were going to do it by God, and we did. And we had this goal, we had this drive that we're missing now. The one thing that's missing in America today is a goal for everybody, and it seems to me that goal is in space, and we've not really stated it. Now I've heard Mr. Goldin say that he's contemplating a trip to Mars, but nobody's laid it down in stone. No president has said we're going to Mars and we're going to be there in the next ten years or whatever. It's missing and it's having a negative effect, I think, on everybody and they don't realize it.
+So, you know, I remember, James, that I remember the president's speech, President Kennedy's speech, saying we were going to go to the moon, and America was electrified. America was behind it. We were going to do it by God, and we did. And we had this goal, we had this drive that we're missing now. The one thing that's missing in America today is a goal for everybody, and it seems to me that goal is in space, and we've not really stated it. Now I've heard Mr. Goldin say that he's contemplating a trip to Mars, but nobody's laid it down in stone. No president has said we're going to Mars and we're going to be there in the next 10 years or whatever. It's missing and it's having a negative effect, I think, on everybody and they don't realize it.
 
 [00:54:18] James Oberg:  
 Sometimes with these kind of projects, you need to have a short term goal, exactly like you say are, because you look at projects that have worked, like Apollo, like the Manhattan Project, like other kinds of crises, and if they have a well defined technological challenge, they can often reach them within a short period of time because it is a dash, it is a race. On the other hand, some kind of goals like conquering cancer or these sorts of things don't have a real measurable finish line and you really can't get there. I think that there has to be more of a sense of urgency.
@@ -1193,7 +1193,7 @@ No.
 When did it change?
 
 [01:28:15] James Oberg:  
-Well, it wasn't always that way, and you can read when how when it wasn't in Gene Kranz's new book, Failure Is Not an Option. It just came out. It's got to be the bible of the way to get things back. It's for a cultural renaissance within the space program and space industry, I think it changed when politics got more involved with what you're saying. And I think in less than the past, mostly ten years, a lot of things have changed where everything is politicized. Everything is important for how it will make higher ups look. And it's very sad and a lot of bitter people out there. And you've got yourself a good example of a man there with the credentials and the courage to come talk to you.
+Well, it wasn't always that way, and you can read when how when it wasn't in Gene Kranz's new book, Failure Is Not an Option. It just came out. It's got to be the bible of the way to get things back. It's for a cultural renaissance within the space program and space industry, I think it changed when politics got more involved with what you're saying. And I think in less than the past, mostly 10 years, a lot of things have changed where everything is politicized. Everything is important for how it will make higher ups look. And it's very sad and a lot of bitter people out there. And you've got yourself a good example of a man there with the credentials and the courage to come talk to you.
 
 [01:28:58] Art Bell:  
 Sure, as you are, and NASA does not react well to criticism, does it?
@@ -1295,7 +1295,7 @@ Right, and so you invite it to occur again.
 Yeah. Well, there you go. And you keep saying you've learned all these lessons, and yet the only lessons we seem to have learned is that we shouldn't have taken this horrible price to learn things that we once already knew.
 
 [01:41:41] Art Bell:  
-Listen, they'd kill me if I didn't ask you this. Twenty-two years at Mission Control. Is there anything during all of those years, James, that the UFO community should really be interested in?
+Listen, they'd kill me if I didn't ask you this. 22 years at Mission Control. Is there anything during all of those years, James, that the UFO community should really be interested in?
 
 [01:41:54] James Oberg:  
 The what they should be interested in is how ordinary spaceflight phenomena can be misinterpreted and misrepresented by well people who should know more about spaceflight. Spaceflight is really unearthly and literally unearthly, and it's so new to our human consciousness that many things that occur on flights, you know, we interpret things around us through our everyday experience. We see things with our brains, not our eyes, so much. And when some things show up on those videos from space or pictures from space,

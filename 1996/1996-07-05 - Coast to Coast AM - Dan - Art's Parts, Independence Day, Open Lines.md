@@ -2636,7 +2636,7 @@ Ah, he's taken God. He's taken about four different ones. His boyfriend was taki
 Yep.
 
 [02:36:26] Caller 34 (Lynn):  
-And it gives him about twenty minutes a day. He's taking that.
+And it gives him about 20 minutes a day. He's taking that.
 
 [02:36:29] Art Bell:  
 Yep.

@@ -1338,7 +1338,7 @@ Mindset. An offensive mindset is like to where you're really pumping yourself up
 Right.
 
 [02:07:44] Caller 11 (Sam):  
-You know what I'm saying? And and Ali, in my opinion, Ali could have played chess and he would have been the greatest at it. I mean, guys like that come along once every fifty years, as far as I'm concerned. And another question I had for you was: Are you aware of a study that was done on a village in Milan, Italy, about a genetic base about where they were so healthy and everything that they live longevity-wise? Yeah. They did tests on them and everything like that. I found it very interesting. I was.
+You know what I'm saying? And and Ali, in my opinion, Ali could have played chess and he would have been the greatest at it. I mean, guys like that come along once every 50 years, as far as I'm concerned. And another question I had for you was: Are you aware of a study that was done on a village in Milan, Italy, about a genetic base about where they were so healthy and everything that they live longevity-wise? Yeah. They did tests on them and everything like that. I found it very interesting. I was.
 
 [02:08:10] Art Bell:  
 I remember reading about that.

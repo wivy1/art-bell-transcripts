@@ -1298,7 +1298,7 @@ The sun, by the way, doctor goes in eleven-year cycles.
 Wow!
 
 [01:32:31] Art Bell:  
-Or at least, at least it has been. There's some recent information very concerning about that, but generally, it goes in eleven-year cycles. A full year, a full cycle being 22 years, actually, but it'll be very active for eleven years and then not so active for eleven years.
+Or at least, at least it has been. There's some recent information very concerning about that, but generally, it goes in eleven-year cycles. A full year, a full cycle being 22 years, actually, but it'll be very active for 11 years and then not so active for 11 years.
 
 [01:32:47] Gillian Holloway:  
 Okay,
@@ -2158,7 +2158,7 @@ Thank you. I'm in Scotts Valley, California. Great to have you back, Art. I talk
 All right, well, I've got my finger close to the button, so go ahead.
 
 [02:18:50] Caller 18 (Ren):  
-I a few minutes ago, you had a call from a man who's claimed that he had a recurring dream over the course of twenty years, and that really seemed to surprise your guest and me. Well, I'm 62 now, and ever since my 18th year, I've had off and on a recurring dream, which I often feel has become its own, might be its own particular category of dream. It, when I was 18, my father died, which is the threshold there, and the dream, as I'm sure, is very very common for a lot of people, is that my father was still alive, which surprised us. You know, the hospital made a mistake; he was still there.
+I a few minutes ago, you had a call from a man who's claimed that he had a recurring dream over the course of 20 years, and that really seemed to surprise your guest and me. Well, I'm 62 now, and ever since my 18th year, I've had off and on a recurring dream, which I often feel has become its own, might be its own particular category of dream. It, when I was 18, my father died, which is the threshold there, and the dream, as I'm sure, is very very common for a lot of people, is that my father was still alive, which surprised us. You know, the hospital made a mistake; he was still there.
 
 [02:19:45] Art Bell:  
 Right.

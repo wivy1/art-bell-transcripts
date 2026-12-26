@@ -2424,7 +2424,7 @@ You know, a couple of days ago, we had this guy shoot a bunch of people on the E
 That's right.
 
 [02:27:44] Mel Waters:  
-The Empire State Building's been there for like sixty years or whatever. And today I heard that they put metal detectors in the Empire State Building.
+The Empire State Building's been there for like 60 years or whatever. And today I heard that they put metal detectors in the Empire State Building.
 
 [02:27:56] Art Bell:  
 Any figures?
@@ -2598,7 +2598,7 @@ They would establish a right to it.
 All right, here's Daryl in Rancho Mirage who says, " Kidding aside, Mel's hole. If in fact he is sitting on top of an access point to an extraordinary depth, he's also right on top of a whole bunch of trouble. The potential military scientific significance can go as deep as one's imagination allows. One thing is for sure, the government doesn't have this kind of response to retrieve an old refrigerator. I think Mel better get an attorney, Presto, if he doesn't have one already. Remember, if they accuse him of a drug-related violation, they can recoup that property in a flash.
 
 [02:34:36] Mel Waters:  
-That that is that is exactly what I believe. And again, I have something on the property. I have an old prowler trailer out there that's been gutted, and it's where I do a lot of the work I do with the plants I have. And you know, I have solvents there. I have alcohol there. I have drying equipment out there. And you know, it you know it would take them thirty seconds to make it look like a you know a methamphetamine lab or whatever it is. I mean, it it just you know it's already my lab. I mean, that's where I do my work.
+That that is that is exactly what I believe. And again, I have something on the property. I have an old prowler trailer out there that's been gutted, and it's where I do a lot of the work I do with the plants I have. And you know, I have solvents there. I have alcohol there. I have drying equipment out there. And you know, it you know it would take them 30 seconds to make it look like a you know a methamphetamine lab or whatever it is. I mean, it it just you know it's already my lab. I mean, that's where I do my work.
 
 [02:35:06] Art Bell:  
 I hear you. All right, first time caller line. You're on the air with Mel. Hello. Hello. Hello. Where are you?

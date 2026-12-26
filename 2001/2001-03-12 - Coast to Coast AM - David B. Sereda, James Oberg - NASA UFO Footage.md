@@ -1337,7 +1337,7 @@ What have I brought up in the past 10 minutes that's unfair?
 What's that?
 
 [01:57:35] James Oberg:  
-What have I brought up in the last ten minutes?
+What have I brought up in the last 10 minutes?
 
 [01:57:36] David B. Sereda:  
 Well, you just said to me that the nitrogen, sorry, the gas around the tether wasn't ionized, and that wasn't what caused it to glow. And I have it clearly in their report, very clearly you're saying it doesn't exist. Well, there's a lot of information.

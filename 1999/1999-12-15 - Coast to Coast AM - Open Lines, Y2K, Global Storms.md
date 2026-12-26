@@ -562,7 +562,7 @@ Yeah. Hi, Art. This is Bill in Burbank again.
 Hi, Bill.
 
 [01:12:57] Caller 10 (Bill):  
-I must apologize. I didn't hear your show the other night, and I was just wondering if you touched on the state of the art, and as far as what scientists are saying this week about glaciation and the fact that all of the recent studies-you know, the flash-frozen mammoths with the food fresh in their stomachs and mouths, et cetera-that all indicates to them that a very plausible scenario for these events taking place could transpire in not centuries as they thought before, or even decades, but just a matter of twenty years.
+I must apologize. I didn't hear your show the other night, and I was just wondering if you touched on the state of the art, and as far as what scientists are saying this week about glaciation and the fact that all of the recent studies-you know, the flash-frozen mammoths with the food fresh in their stomachs and mouths, et cetera-that all indicates to them that a very plausible scenario for these events taking place could transpire in not centuries as they thought before, or even decades, but just a matter of 20 years.
 
 [01:13:34] Art Bell:  
 Hello there, or even sooner. There's really no way to know. It's kind of like you know, waiting for the big one in Southern California. You don't. You just you know it's going to happen. You don't know when.
@@ -1209,7 +1209,7 @@ Well, now wait a minute. There is no government official admission of a conspira
 Mm-hmm.
 
 [01:47:16] Art Bell:  
-Well, the records involving all of that and a lot of other things are sealed and were sealed for fifty years, and until they come out, I don't think we're going to know. Not really.
+Well, the records involving all of that and a lot of other things are sealed and were sealed for 50 years, and until they come out, I don't think we're going to know. Not really.
 
 [01:47:29] Caller 15:  
 Mm-hmm. Well,

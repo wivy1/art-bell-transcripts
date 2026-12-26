@@ -19,7 +19,7 @@ All right, coming up now, David Darling, Doctor Darling, is a British astronomer
 In that darkest time, between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:09:15] Art Bell:  
-I think it's been about, I don't know, eleven years or so since I've spoken to Doctor Darling. So, 11 years, really. So, hello, Darling.
+I think it's been about, I don't know, 11 years or so since I've spoken to Doctor Darling. So, 11 years, really. So, hello, Darling.
 
 [00:09:30] David Darling:  
 Hi, Art. How you doing? Has been a while, isn't it?

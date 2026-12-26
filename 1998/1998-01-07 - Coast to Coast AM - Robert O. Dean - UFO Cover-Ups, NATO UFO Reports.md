@@ -314,7 +314,7 @@ In Europe. He had a crash of a big disc over in northern Germany about 1964.
 Uh huh.
 
 [00:13:24] Robert O. Dean:  
-A big 30 meter disc crashed up near the Baltic Sea, and when the British Army got inside the damn thing, they found twelve small bodies. They photographed it. They took it apart. They took the bodies out. I've seen the photos. I've read the autopsy reports, and it's pretty shocking.
+A big 30 meter disc crashed up near the Baltic Sea, and when the British Army got inside the damn thing, they found 12 small bodies. They photographed it. They took it apart. They took the bodies out. I've seen the photos. I've read the autopsy reports, and it's pretty shocking.
 
 [00:13:43] Art Bell:  
 All right, you say you had a top secret, a cosmic top secret clearance. What is that?
@@ -889,7 +889,7 @@ All right, let's talk for a second about the state of us, the Earth, and now I'v
 Yeah,
 
 [00:44:05] Art Bell:  
-And if you look around the Earth right now, I read a story. I bet you heard it about a hundred dolphins just tonight beaching themselves north of Caracas. You know, swimmers went out, tried to haul them back out to sea. They beat themselves and died, committed suicide. From our point of view, the environment is deteriorating all around us. There's no question about it. All kinds of things are going on that are not good. New viruses. Hey, I've got a fax here from somebody. I don't know. You know, there is a terrible virus going around in Southern California. Our Channel Four NBC News just reported that 500 people have died from the flu in L.A. They say it's spreading to San Diego, where elective surgery has now been canceled. Now, I don't know if this is true, but I can tell you this. This person goes on many many years who's very sick with what my private doctor is calling an unknown virus. They're calling it flu-like symptoms, and they're being very non-specific about it. We've got chicken flu, which takes about 25% of those that get sick and kills them. In China, all of this stuff going on. It's you know if you think about our type zero ness, it doesn't sound to me like we've got a real good shot right now at making type one. If you go along with Michio Kaku, and I kind of do.
+And if you look around the Earth right now, I read a story. I bet you heard it about 100 dolphins just tonight beaching themselves north of Caracas. You know, swimmers went out, tried to haul them back out to sea. They beat themselves and died, committed suicide. From our point of view, the environment is deteriorating all around us. There's no question about it. All kinds of things are going on that are not good. New viruses. Hey, I've got a fax here from somebody. I don't know. You know, there is a terrible virus going around in Southern California. Our Channel Four NBC News just reported that 500 people have died from the flu in L.A. They say it's spreading to San Diego, where elective surgery has now been canceled. Now, I don't know if this is true, but I can tell you this. This person goes on many many years who's very sick with what my private doctor is calling an unknown virus. They're calling it flu-like symptoms, and they're being very non-specific about it. We've got chicken flu, which takes about 25% of those that get sick and kills them. In China, all of this stuff going on. It's you know if you think about our type zero ness, it doesn't sound to me like we've got a real good shot right now at making type one. If you go along with Michio Kaku, and I kind of do.
 
 [00:45:35] Robert O. Dean:  
 Well, I see Michio's point, and he's a brilliant young man. But Art, I do believe we're going to make it. I think that we are at a crucial point in our evolution. I think we've reached that moment where we're either going to make it or we're not.
@@ -898,7 +898,7 @@ Well, I see Michio's point, and he's a brilliant young man. But Art, I do believ
 Well, you give me a reason to be optimistic. I've given you a reason to be pessimistic. It's in my nature. Give me a good reason to be optimistic that we'll get past all this.
 
 [00:45:57] Robert O. Dean:  
-Well, I've lived sixty-nine years, Art. I think I may have a few years on you.
+Well, I've lived 69 years, Art. I think I may have a few years on you.
 
 [00:46:01] Art Bell:  
 Are you really sixty-nine?
@@ -1982,7 +1982,7 @@ Yeah. All right. We'll get to that as soon as we get back on the air, Dick. Okay
 Well, I'm glad Dick brought the question up. I speak out pretty bluntly about this whenever I get a chance because this is another one of my major conclusions after over 35 years of research, that the spiritual component to the UFO matter is, in my opinion, the overriding major issue, which is probably why that it's so damn sensitive, and why the government does not know how to address this sort of thing. Some of the communications we've had with some of our friends out there, and I've seen quite a bit of it. They indicate to us that we are indeed immortal souls with temporary bodies. They call the bodies containers, and we've gotten that from a number of different sources. And you know, I don't know why that would shock the hell out of people.
 
 [01:57:03] Art Bell:  
-I've got to tell you something. I got that ten years ago. Yeah, ten years ago. You know who from?
+I've got to tell you something. I got that 10 years ago. Yeah, 10 years ago. You know who from?
 
 [01:57:09] Robert O. Dean:  
 Who?

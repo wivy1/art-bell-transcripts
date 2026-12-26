@@ -509,7 +509,7 @@ So I gave him the links to your page, and then he later emailed me back and than
 How old is Dennis Tito?
 
 [00:57:12] David Livingston:  
-I believe he's sixty years old.
+I believe he's 60 years old.
 
 [00:57:15] Art Bell:  
 Sixty. Do you know, I mean, we're going to discuss, I guess, why NASA has had such a problem. Goldin has made comments. Glenn has made comments. Some U.S. representatives have made derogatory comments. It's just been an absolute mess. I mean, it's been a mess, and I take it that you know, or you can help us out perhaps with some reasons.
@@ -797,16 +797,16 @@ Most of the good studies that I have seen say that we could have a passenger-cer
 Stay good and close to your phone for me, David.
 
 [01:20:59] David Livingston:  
-A spaceplane going up to low Earth orbit within ten years, and right now there are no standards on how to certify a passenger-carrying spaceplane. But there are people at the FAA looking into this and trying to come up with standards, and there are people within the aerospace industry doing this.
+A spaceplane going up to low Earth orbit within 10 years, and right now there are no standards on how to certify a passenger-carrying spaceplane. But there are people at the FAA looking into this and trying to come up with standards, and there are people within the aerospace industry doing this.
 
 [01:21:17] Art Bell:  
-Ten years, huh?
+10 years, huh?
 
 [01:21:19] David Livingston:  
-So probably within ten years, if we really you know put the will into it and the commitment to it.
+So probably within 10 years, if we really you know put the will into it and the commitment to it.
 
 [01:21:24] Art Bell:  
-Oh, gee, I could make it ten years. I could make it. All right. Let's bring on Richard C. Hoagland and engage him in the conversation. Good morning, Richard.
+Oh, gee, I could make it 10 years. I could make it. All right. Let's bring on Richard C. Hoagland and engage him in the conversation. Good morning, Richard.
 
 [01:21:34] Richard C. Hoagland:  
 Good morning, Art.
@@ -1259,7 +1259,7 @@ Well, I think that probably reasonably in five to eight years you could maybe be
 All right, let's deal with a thousand a pound. I want to go up for a week, like Tito did. What's my ticket?
 
 [01:57:08] David Livingston:  
-Well, hard to guess, but I a lot of people are estimating the cost would be down to $1 million to $1.5 million, and it'll stay that way for around fifteen years.
+Well, hard to guess, but I a lot of people are estimating the cost would be down to $1 million to $1.5 million, and it'll stay that way for around 15 years.
 
 [01:57:20] Art Bell:  
 Well, there's a lot of people. A lot of people ready to pony up that kind of money.
@@ -1691,7 +1691,7 @@ And that we couldn't find out what information.
 Right.
 
 [02:24:40] Richard C. Hoagland:  
-Well, one of our emailers sent us a specific list of who these people were and what they died of, ostensibly to dismiss the conspiracy idea they died under mysterious circumstances. But what he revealed was that one of the scientists who died was a young guy. He was, you know, ten years younger than I am. Was a Canadian scientist who happened to be the scientist in charge of the satellite uplink, which was the first news to the rest of the world of this magnetic anomaly found under Lake Vostok. And within a few days of them finding it and him sending the data to the rest of the world, he died in his sleep of a heart attack. Now, our emailer didn't think that was interesting or suspicious, or did he? In other words, we're. It looks like we're getting two tiers of information. That between the lines, we're getting interesting insights into things that are going on. And he also claimed that he had never heard of the fact that the NSA, the National Security Agency, has been funding research at the Antarctic for decades. And as you know, we have a you know an above board, credited source for that from JPL, Dr. Frank Carsey, who told us in a way that we could promulgate to anybody that wanted to hear it that from his perspective, from his firsthand knowledge, the NSA had been funding projects at the Antarctic for years, and their funding now was sorely missed. So the very people who are living at the South Pole, living at McMurdo, who claim that nothing could go on in these emails without them knowing about everything, they also at the same time claim not to have known a crucial part of the story, which is that the world's most secret security agency, you know, the one that eavesdrops on all conversations, all emails now, all phone conversations, all teletypes, all satellite radio, that they've been down there doing something for decades. Question: Of course, is what?
+Well, one of our emailers sent us a specific list of who these people were and what they died of, ostensibly to dismiss the conspiracy idea they died under mysterious circumstances. But what he revealed was that one of the scientists who died was a young guy. He was, you know, 10 years younger than I am. Was a Canadian scientist who happened to be the scientist in charge of the satellite uplink, which was the first news to the rest of the world of this magnetic anomaly found under Lake Vostok. And within a few days of them finding it and him sending the data to the rest of the world, he died in his sleep of a heart attack. Now, our emailer didn't think that was interesting or suspicious, or did he? In other words, we're. It looks like we're getting two tiers of information. That between the lines, we're getting interesting insights into things that are going on. And he also claimed that he had never heard of the fact that the NSA, the National Security Agency, has been funding research at the Antarctic for decades. And as you know, we have a you know an above board, credited source for that from JPL, Dr. Frank Carsey, who told us in a way that we could promulgate to anybody that wanted to hear it that from his perspective, from his firsthand knowledge, the NSA had been funding projects at the Antarctic for years, and their funding now was sorely missed. So the very people who are living at the South Pole, living at McMurdo, who claim that nothing could go on in these emails without them knowing about everything, they also at the same time claim not to have known a crucial part of the story, which is that the world's most secret security agency, you know, the one that eavesdrops on all conversations, all emails now, all phone conversations, all teletypes, all satellite radio, that they've been down there doing something for decades. Question: Of course, is what?
 
 [02:26:47] Art Bell:  
 Is what? All right. So all the infrared is down. You're right. That would tell the story. Anything with a any sort of heat signature at all would stand out like a sore thumb.
@@ -1898,7 +1898,7 @@ And it's possible. This is not pie in the sky, and we're not talking about anyth
 Go ahead, David.
 
 [02:43:33] David Livingston:  
-We're talking about precedents earlier about what the U.S. has done to help industries get off the ground. This is a prime example of how our government could use its money to help a space transportation system get off the ground that could help produce this industry that would be worth billions of dollars a year in ten years and would produce a return, create jobs. I mean, it would just be an incredible plus. And the technology is here, the designs are here, and there's absolutely no help from the government and no support from NASA. And again, I go back to these questions: Why is it that to get humans off this planet, we are treated differently. This industry is treated differently than every other new kind of industry that the U.S. government has stepped up to the plate and helped develop. It's mind-boggling to me that this is is going on and that nothing happened.
+We're talking about precedents earlier about what the U.S. has done to help industries get off the ground. This is a prime example of how our government could use its money to help a space transportation system get off the ground that could help produce this industry that would be worth billions of dollars a year in 10 years and would produce a return, create jobs. I mean, it would just be an incredible plus. And the technology is here, the designs are here, and there's absolutely no help from the government and no support from NASA. And again, I go back to these questions: Why is it that to get humans off this planet, we are treated differently. This industry is treated differently than every other new kind of industry that the U.S. government has stepped up to the plate and helped develop. It's mind-boggling to me that this is is going on and that nothing happened.
 
 [02:44:32] Art Bell:  
 Well, I go back to what Eisenhower said about the military-industrial complex. I think that's why and that's what's going on.

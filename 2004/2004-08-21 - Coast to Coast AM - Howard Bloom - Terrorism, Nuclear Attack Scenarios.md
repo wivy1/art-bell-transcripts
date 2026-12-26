@@ -716,7 +716,7 @@ The information is all over the place. All you have to do is enter Agosta 90B, A
 I've never heard. You're right about that because you're telling me something new here. I've never heard this, Howard.
 
 [01:24:04] Howard Bloom:  
-Well, not only did the French here's what the French did. First of all, these subs carry sixteen cruise missiles each. These are cruise missiles with a range of 165 miles, and according to the captain of the crew that piloted the first sub from Cherbourg Harbor over to Pakistan, that then piloted the second sub and helps build it in a next-generation shipyard that the French helped the Pakistanis build in Karachi.
+Well, not only did the French here's what the French did. First of all, these subs carry 16 cruise missiles each. These are cruise missiles with a range of 165 miles, and according to the captain of the crew that piloted the first sub from Cherbourg Harbor over to Pakistan, that then piloted the second sub and helps build it in a next-generation shipyard that the French helped the Pakistanis build in Karachi.
 
 [01:24:37] Art Bell:  
 Can these cruise missiles carry nuclear tips?
@@ -998,7 +998,7 @@ We all worked together on a joint project. It was to put together an army of peo
 Yes,
 
 [01:44:31] Howard Bloom:  
-Or Osama bin Laden. However, if you're Osama and I tell you be patient and I say you have a choice-you can be patient and wait another eighteen months, and I'll give you submarine number three-or you can take the two submarines and run with them immediately. That would be the choice you'd be up against. Let me give you one other historical example. Back in the 1930s, there was a country that was so staunchly democratic that it was ridiculous in the days of the Roaring Twenties and jazz, the flap. There were flappers in this country, and they were having wild dances with men in the middle of the night. It was a very, very American style scene. And then the but the military wasn't too fond of this. The military had an entirely different approach to how this country should be handled-a very disciplined, very structured, and very dangerous approach. An approach that really wanted to take on enemies. The military in this country, within the period of a couple of weeks, assassinated approximately seven key people in the government and took over the country's called Japan. And that country then went to take over as much of it could of China, and went to war with us.
+Or Osama bin Laden. However, if you're Osama and I tell you be patient and I say you have a choice-you can be patient and wait another 18 months, and I'll give you submarine number three-or you can take the two submarines and run with them immediately. That would be the choice you'd be up against. Let me give you one other historical example. Back in the 1930s, there was a country that was so staunchly democratic that it was ridiculous in the days of the Roaring Twenties and jazz, the flap. There were flappers in this country, and they were having wild dances with men in the middle of the night. It was a very, very American style scene. And then the but the military wasn't too fond of this. The military had an entirely different approach to how this country should be handled-a very disciplined, very structured, and very dangerous approach. An approach that really wanted to take on enemies. The military in this country, within the period of a couple of weeks, assassinated approximately seven key people in the government and took over the country's called Japan. And that country then went to take over as much of it could of China, and went to war with us.
 
 [01:45:43] Art Bell:  
 All true, yes.
@@ -1190,7 +1190,7 @@ Underwater without coming up. But again, if you're Osama, and you manage to gain
 Yes.
 
 [02:04:55] Howard Bloom:  
-And then when you need them, bring them out of hiding. You've still got an extra thirty days to go underwater without coming up for air.
+And then when you need them, bring them out of hiding. You've still got an extra 30 days to go underwater without coming up for air.
 
 [02:05:02] Art Bell:  
 Yeah, I can't dispute that technically what you're suggesting could be done. However, again, it would mean real war. We would know who was behind it. There would be a. Do you doubt there would be a nuclear response?

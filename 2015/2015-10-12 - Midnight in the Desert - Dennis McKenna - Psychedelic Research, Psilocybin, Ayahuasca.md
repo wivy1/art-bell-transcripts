@@ -650,7 +650,7 @@ Prohibition of consciousness, but we won't go right there right now. But is it u
 Well, okay, let's approach it from this direction. If a researcher like yourself came back from a trip and wrote in some peer-reviewed journal that he met aliens, they definitely were aliens or entities. He'd probably not be a credentialed researcher very much longer unless he had really good tenure.
 
 [01:10:21] Dennis McKenna:  
-This is true. Yes, this would not be a welcome message in peer-reviewed journals, you know. But you have to be honest about what you experience. I mean, you know, my friend and a person known to many people in the psychedelic community, you know, Doctor Rick Strassman, who was really a pioneer in DMT research. I mean, in the early nineties, he was the first physician psychiatrist in twenty years to actually get an FDA approved protocol to study a psychedelic drug, and the drug he chose was DMT, and he gave DMT by injection over a range of doses to more than 60 people over a period of time, and many of those people reported these near-death experiences, alien abduction experiences, all this crazy stuff, right? So poor Rick.
+This is true. Yes, this would not be a welcome message in peer-reviewed journals, you know. But you have to be honest about what you experience. I mean, you know, my friend and a person known to many people in the psychedelic community, you know, Doctor Rick Strassman, who was really a pioneer in DMT research. I mean, in the early nineties, he was the first physician psychiatrist in 20 years to actually get an FDA approved protocol to study a psychedelic drug, and the drug he chose was DMT, and he gave DMT by injection over a range of doses to more than 60 people over a period of time, and many of those people reported these near-death experiences, alien abduction experiences, all this crazy stuff, right? So poor Rick.
 
 [01:11:23] Art Bell:  
 I'm saying maybe crazy.
@@ -1525,7 +1525,7 @@ Yes.
 All right. First of all, thank you very much for your show. It's a wonderful show, and I'd like to make a statement, pose a question, and my statement is: This reminds me of a movement that used to be called Altered States, which was done by deprivation and drugs. But when you mentioned chemical compounds, my mind goes to the structure of atomic structures, the nucleus breaking through whole new dimensions. So my mind can't wrap around if you walk this out where it goes, because you seem to be implying chemical connections to the wonders of it all. So my question to you is this: that earlier you mentioned that you'd been doing this for four years, and I wonder if it's appropriate.
 
 [02:22:50] Dennis McKenna:  
-Forty years.
+40 years.
 
 [02:22:50] Art Bell:  
 Forty years, caller, forty years.

@@ -182,7 +182,7 @@ Now I hope you're wrong too. But based on how long, if you know, my memory's get
 It's going to be 11 years.
 
 [00:17:56] Art Bell:  
-Eleven years. That's an awful lot of predictions that have come true. Do you? Is there anything else looking ahead that you see? Well, you see the economy. I guess we all see the economy, and you hit the fires. Unfortunately, and
+11 years. That's an awful lot of predictions that have come true. Do you? Is there anything else looking ahead that you see? Well, you see the economy. I guess we all see the economy, and you hit the fires. Unfortunately, and
 
 [00:18:15] Evelyn Paglini:  
 They are going to continue through November, possibly into early December. There is going to be another tragedy or disaster before the year is out. I'm not sure if it's fire or if it's something else, but I am picking up that there is going to be another tragedy before the year is out.

@@ -860,13 +860,13 @@ Yeah, that
 You just moved on through the book, and skipped those kind of people.
 
 [01:37:02] David M. Jacobs:  
-Well, it's happened a couple of times. I once had a session arranged for one person, and I mean, for a first session with a person, and we had talked for long periods of time, and everything was set up, and she came with a friend of hers, and after about two minutes, she just decided, no, no, no, no, that she wasn't going to tell me this stuff. This was not she's not supposed to tell me this stuff. And she got up, and we never did do a session. And then I had another guy who I did ten sessions with, and on the eleventh session, I guess it was he, we were doing a regression, and he was pretty much used to it and pretty much into it and all that, and he just sat bolt upright and said I'm not supposed to tell you this,
+Well, it's happened a couple of times. I once had a session arranged for one person, and I mean, for a first session with a person, and we had talked for long periods of time, and everything was set up, and she came with a friend of hers, and after about two minutes, she just decided, no, no, no, no, that she wasn't going to tell me this stuff. This was not she's not supposed to tell me this stuff. And she got up, and we never did do a session. And then I had another guy who I did 10 sessions with, and on the eleventh session, I guess it was he, we were doing a regression, and he was pretty much used to it and pretty much into it and all that, and he just sat bolt upright and said I'm not supposed to tell you this,
 
 [01:37:46] Art Bell:  
 Really,
 
 [01:37:46] David M. Jacobs:  
-And he got up, he mailed me all his tapes that I'd given him back to me, wow, he came to several abductee get-togethers that I have, and then he sort of moved out of the area, and I've never he never left the forwarding address, and that was that, and we had ten sessions together beforehand, and then I've had another woman who was told in no uncertain terms that that what she was doing was wrong by telling me this that that this that she shouldn't be doing this, and I wrote this part up in the book that they told her that what she was doing was she was endangering future generations by going to a gynecologist by seeing me and that sort of stuff. In other words, she was hurting their program in some way. But they tried to instill a certain amount of guilt in her as opposed to just warning her or anything like that. I've had other people who say that who tell them I'm seeing Dave Jacobs and I'm telling him everything and he knows all about you and their answer is you know what do they care there is no answer couldn't care less
+And he got up, he mailed me all his tapes that I'd given him back to me, wow, he came to several abductee get-togethers that I have, and then he sort of moved out of the area, and I've never he never left the forwarding address, and that was that, and we had 10 sessions together beforehand, and then I've had another woman who was told in no uncertain terms that that what she was doing was wrong by telling me this that that this that she shouldn't be doing this, and I wrote this part up in the book that they told her that what she was doing was she was endangering future generations by going to a gynecologist by seeing me and that sort of stuff. In other words, she was hurting their program in some way. But they tried to instill a certain amount of guilt in her as opposed to just warning her or anything like that. I've had other people who say that who tell them I'm seeing Dave Jacobs and I'm telling him everything and he knows all about you and their answer is you know what do they care there is no answer couldn't care less
 
 [01:38:51] Caller 1 (Chris):  
 Dr. Jacobs
@@ -1049,7 +1049,7 @@ Right, but sometimes if you're seeing the same tape in the same way over and ove
 Well,
 
 [01:52:25] David M. Jacobs:  
-And there might be a gap of ten minutes difference or so if you turn it on the previous night.
+And there might be a gap of 10 minutes difference or so if you turn it on the previous night.
 
 [01:52:28] Caller 3:  
 This was a fresh tape.
@@ -1541,7 +1541,7 @@ Yes, I was driving. I was driving along the Palisades Parkway up here in New Yor
 Yes.
 
 [02:22:13] Caller 8:  
-During a very heavy snowstorm, it wasn't a lot of wind. It was just constantly falling, nice deep snow, and I was forced to get on the road to drive home from my girlfriend's house. It was about a 20-minute ride with no traffic, no snow, and it took me an hour and forty-five minutes to get home, whereas it should have taken maybe forty minutes to get home in the snow. The snow was about a foot deep, and I was actually driving along slowly in this virgin snow, kind of enjoying the fact that I was the only one on the road. On the other side of the patch of woods that that divides these two north-south lanes, comes this bright light that's pacing me at the same exact speed that I'm going at. But it's higher than a car; it's higher than any car, and it's not making a sound. As far as I could hear, I rolled down my window to listen to see what kind of a truck or snowmobile or device this was. It didn't make a sound, but there was this light. I slowed down. It would slow down. So it was sort of pacing me.
+During a very heavy snowstorm, it wasn't a lot of wind. It was just constantly falling, nice deep snow, and I was forced to get on the road to drive home from my girlfriend's house. It was about a 20-minute ride with no traffic, no snow, and it took me an hour and forty-five minutes to get home, whereas it should have taken maybe 40 minutes to get home in the snow. The snow was about a foot deep, and I was actually driving along slowly in this virgin snow, kind of enjoying the fact that I was the only one on the road. On the other side of the patch of woods that that divides these two north-south lanes, comes this bright light that's pacing me at the same exact speed that I'm going at. But it's higher than a car; it's higher than any car, and it's not making a sound. As far as I could hear, I rolled down my window to listen to see what kind of a truck or snowmobile or device this was. It didn't make a sound, but there was this light. I slowed down. It would slow down. So it was sort of pacing me.
 
 [02:23:18] Art Bell:  
 Right.
@@ -2030,7 +2030,7 @@ Well, what I understand with the greys is that they're a part of the Luciferian 
 Pretty soon, yes.
 
 [02:43:36] Caller 13 (Lynn):  
-Within the next ten years or whatever. And because if you look at all the clues, it's like putting all the dots together, and it's starting to become a picture. The other thing too is that.
+Within the next 10 years or whatever. And because if you look at all the clues, it's like putting all the dots together, and it's starting to become a picture. The other thing too is that.
 
 [02:43:47] Art Bell:  
 Is this Mrs. Hoagland?

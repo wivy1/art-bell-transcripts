@@ -20,7 +20,7 @@ Oh, welcome back. You're just back from Arecibo, right?
 I am. I've returned from the tropics to California, where I think it's actually a little warmer than it was in Puerto Rico.
 
 [00:04:03] Art Bell:  
-Apparently, it got too warm today because they had rolling blackouts. About a million people lost power for four hours.
+Apparently, it got too warm today because they had rolling blackouts. About 1 million people lost power for four hours.
 
 [00:04:08] Seth Shostak:  
 That's right. It made me- it made it difficult for me to get lunch. Actually, the restaurants were all shut down.

@@ -158,7 +158,7 @@ August 19th for Bill Clinton will be the beginning of the end of his political c
 Yes,
 
 [00:18:44] Sean David Morton:  
-I've done that a whole lot of times on this program, you know, over the course of the last I think twelve years or so, and in this case, there are so many fascinating things that are occurring in the timelines that I know it sounds wishy-washy, and I know it's much more spectacular to come out and say, you know, this is absolutely going to happen. The fascinating thing about what's going on and all the research that's coming together, whether or not you take the intuitive section of it, or the Bible code, or the Great Pyramid, all of these things, all of these prophetic timelines are all sort of starting to crash to some sort of great crescendo, if you will.
+I've done that a whole lot of times on this program, you know, over the course of the last I think 12 years or so, and in this case, there are so many fascinating things that are occurring in the timelines that I know it sounds wishy-washy, and I know it's much more spectacular to come out and say, you know, this is absolutely going to happen. The fascinating thing about what's going on and all the research that's coming together, whether or not you take the intuitive section of it, or the Bible code, or the Great Pyramid, all of these things, all of these prophetic timelines are all sort of starting to crash to some sort of great crescendo, if you will.
 
 [00:19:20] Art Bell:  
 Interesting.

@@ -623,7 +623,7 @@ Good to be back. It's been a while since we spoke.
 It has been, hasn't it? Actually, how long, Robert?
 
 [00:41:25] Robert O. Dean:  
-Oh, I think you had me on Art over ten years ago.
+Oh, I think you had me on Art over 10 years ago.
 
 [00:41:28] Art Bell:  
 Ten years ago.

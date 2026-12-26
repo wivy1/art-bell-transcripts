@@ -1163,7 +1163,7 @@ So, do you think you would do it, or are you going to go out and look for?
 Oh, I, you bet, I would do it. You bet.
 
 [01:00:49] Art Bell:  
-Even at fifty years,
+Even at 50 years,
 
 [01:00:50] James Cox:  
 I believe in my own workmanship, so I would, I'd be the first to do it.
@@ -1178,7 +1178,7 @@ Well, the ground testing, you know, in the field of engineering, rocket propulsi
 You're talking about the Moller Skycar, right?
 
 [01:01:16] James Cox:  
-Yes. Oh, yes. Although he's been thirty years, and of course he's a professor in mechanical engineering, so
+Yes. Oh, yes. Although he's been 30 years, and of course he's a professor in mechanical engineering, so
 
 [01:01:23] Art Bell:  
 I understand he's testing right now.
@@ -2048,7 +2048,7 @@ Yes,
 And in that newsletter, I take it you document everything we've talked about tonight and a whole lot more.
 
 [01:45:14] James Cox:  
-Right, the whole subject of anti-gravity, which gets to all the other inventors. There's almost a hundred other researchers who've looked at different areas of anti-gravity, and what I've done is build up a database. It's we're talking about 750, 800 pages over the last four years of documentation of the history of experimental anti-gravity.
+Right, the whole subject of anti-gravity, which gets to all the other inventors. There's almost 100 other researchers who've looked at different areas of anti-gravity, and what I've done is build up a database. It's we're talking about 750, 800 pages over the last four years of documentation of the history of experimental anti-gravity.
 
 [01:45:36] Art Bell:  
 And this is ten bucks a copy. So in other words, if somebody sends you ten bucks, they're going to get at least one issue and ten bucks each.
@@ -2570,7 +2570,7 @@ I hope so. And the thing is, it's green technology. It's this is friendly to the
 That's right. No.
 
 [02:08:50] James Cox:  
-And I don't want to get anybody mad at me, but we need to now, over the next ten years or so, start the path of transforming our technology over to reactionless propulsion.
+And I don't want to get anybody mad at me, but we need to now, over the next 10 years or so, start the path of transforming our technology over to reactionless propulsion.
 
 [02:09:06] Art Bell:  
 Okay. West of the Rockies, you're on the air with James Cox. Good morning. Hello. Oh, I didn't push the button. That damn button. All right, West of the Rockies. Now you're on the air. Hello.

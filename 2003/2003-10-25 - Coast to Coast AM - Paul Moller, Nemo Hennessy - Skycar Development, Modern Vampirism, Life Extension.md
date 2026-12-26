@@ -344,7 +344,7 @@ No, I think it's important during the test flight program, but I think in terms 
 All right, this coming year, you expect to build some Skycars. What it says on order here, but I don't know what that means. Does that mean that I could call you, a doctor, and order a Skycar, or does that mean the military has to order and you know call and order one or what?
 
 [00:40:08] Paul Moller:  
-Well, we already have a number of orders, well over a hundred orders with deposits.
+Well, we already have a number of orders, well over 100 orders with deposits.
 
 [00:40:13] Art Bell:  
 Oh.
@@ -734,7 +734,7 @@ Well, it depends. You know, you ask the question how why it's taken so long. The
 When you say we'll no longer be able to travel effectively on the roads that we have now, maybe in what another 10 years? That seems it not. I don't know. I just don't understand how everything's going to ground to a halt that quickly. Explain it.
 
 [01:15:05] Paul Moller:  
-Well, it is right now. I'll just, I'll speak for a local area, but it's not different from L.A. or Washington. You're talking around cities mostly, but of course, people live in cities or near cities for the most part, so they've got to get out of that area. Today, you know, 10 years ago, I could travel from Sacramento to San Francisco in an hour. So, right now, I could do the same trip, and it might, on one day, take three hours. If there's even a flat tire, the traffic comes to virtually a standstill for 10 miles. We're at what's called saturation, and it only takes a perturbation, a small incident to change it from a moving traffic system to a standstill, and that situation in even the last two years, I've seen the traffic increase to the point that near Davis, which is precisely where I live, coming to a standstill very often. So I have a very clear picture of what's going to happen, and I don't think it's going to be ten years. I think it's going to be more like three to four years in areas like this. Other areas will survive, of course, a lot longer without problems.
+Well, it is right now. I'll just, I'll speak for a local area, but it's not different from L.A. or Washington. You're talking around cities mostly, but of course, people live in cities or near cities for the most part, so they've got to get out of that area. Today, you know, 10 years ago, I could travel from Sacramento to San Francisco in an hour. So, right now, I could do the same trip, and it might, on one day, take three hours. If there's even a flat tire, the traffic comes to virtually a standstill for 10 miles. We're at what's called saturation, and it only takes a perturbation, a small incident to change it from a moving traffic system to a standstill, and that situation in even the last two years, I've seen the traffic increase to the point that near Davis, which is precisely where I live, coming to a standstill very often. So I have a very clear picture of what's going to happen, and I don't think it's going to be 10 years. I think it's going to be more like three to four years in areas like this. Other areas will survive, of course, a lot longer without problems.
 
 [01:16:17] Art Bell:  
 What contacts have you had with the military, Doctor?

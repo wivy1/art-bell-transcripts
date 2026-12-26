@@ -33,7 +33,7 @@ That's kind of the equivalent of the police going to pawn shops after a big burg
 Exactly.
 
 [00:02:20] Linda Moulton Howe:  
-Now, the president of the bank said, told me that he knows in his bank that he holds many invoices of cattle purchases by the rancher, Mr. Richardson, that would be equivalent to this number of animals. And he said that Mr. Richardson has been a rancher for thirty years and has developed a style of matching cows with their newborns as pairs, and then selling the cow and that calf, and that is his business. And that of the seventeen hundred, they were divided evenly between cows and their calves.
+Now, the president of the bank said, told me that he knows in his bank that he holds many invoices of cattle purchases by the rancher, Mr. Richardson, that would be equivalent to this number of animals. And he said that Mr. Richardson has been a rancher for 30 years and has developed a style of matching cows with their newborns as pairs, and then selling the cow and that calf, and that is his business. And that of the seventeen hundred, they were divided evenly between cows and their calves.
 
 The sheriff did confirm it would have taken at least twenty-five double trailer trucks to have moved that many animals. And his problem is that they have not been able to come up with any evidence whatsoever that any kind of truck activity occurred in Waurika. And the sheriff is doubly puzzled because they have not been able to find evidence that there were that many cattle in this particular pasture. But there are mixed data on that. The banker says that he has seen the number of cattle that the rancher had reported, or some form thereof, and as of Friday, this remains a mystery. And I learned two other details.
 

@@ -1525,7 +1525,7 @@ What I said was, and I'll try and reconstruct the question. What bit of knowledg
 Well, right now, I guess you could say I'm very well trained in underwater rescue training, which I didn't have 20 years ago.
 
 [01:36:30] Art Bell:  
-And if you'd had twenty years ago, you'd have been twenty years further along in your career.
+And if you'd had twenty years ago, you'd have been 20 years further along in your career.
 
 [01:36:35] Caller 21 (Greg):  
 Yes, probably with a different type of a position than I've got now.

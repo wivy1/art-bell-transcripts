@@ -26,10 +26,10 @@ Hey, Art, how are you doing this morning?
 Just fine, sir.
 
 [00:16:14] Caller 1:  
-Oh man, I've got a ghost story for you. I've waited thirty years to tell this.
+Oh man, I've got a ghost story for you. I've waited 30 years to tell this.
 
 [00:16:19] Art Bell:  
-Thirty years?
+30 years?
 
 [00:16:21] Caller 1:  
 Yes, sir. Okay. In 1970s, I worked with a seismograph company out of Oklahoma, and we worked all over the eastern side of the United States, and we were in Pennsylvania for quite a while. And my hometown is in Columbia, Mississippi. And we got a break to go home, so we were we come in, and I got into town about two o'clock in the morning. And there's this guy. He was him and his brother were kind of mental, you know. Everybody said, but they, you know, this guy sit on a courthouse square and he'd yell at everybody when they'd come by, and he'd wave, you know, and yell at them.

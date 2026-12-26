@@ -2903,7 +2903,7 @@ Well, I believe
 But it wasn't that way at all.
 
 [03:13:39] Caller 30:  
-They did issue like sixty thousand absentee ballots that weren't supposed to be issued, and up there, and so there's a lot of questions being asked about Arizona in particular.
+They did issue like 60,000 absentee ballots that weren't supposed to be issued, and up there, and so there's a lot of questions being asked about Arizona in particular.
 
 [03:13:50] Art Bell:  
 All right. Well, that may be, but look, I'm I'm not going along with this. You know, a lot of this is sour grapes, crap, hand counting, fine. Want a hand count? But I think you can reasonably look around the country in many, many areas where they were hand counted, and there are many, and there was no difference in the outcome. The rough percentages attained by Pat Buchanan were, though they varied a little from state area to area, roughly the same. You know, 25 at best, maybe 30% of the vote. So you are not demonstrating to me voter fraud, vote fraud. You're not demonstrating it, and I know a lot of people think, " Well, the whole thing was set up." Buchanan, he was he was knocked over by vote fraud bull. That's just not true. His voter base remains today, probably today, about what it was then. It hasn't changed. Those who support him support him adamantly and thoroughly, and I think would follow him to fight on the ice if that's what he's going to do. And if he does, all he's going to end up doing is knocking a hole in the ice for Mr. Dole to fall right through, along with the Republican Party. West of the Rockies, you're on the air. Hello.

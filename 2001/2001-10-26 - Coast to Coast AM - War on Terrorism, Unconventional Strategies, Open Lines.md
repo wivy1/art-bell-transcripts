@@ -490,7 +490,7 @@ No, but I just thought I'd mention.
 Okay. Well, instead, give me your out of the box idea.
 
 [00:33:45] Caller 8:  
-Have the last say twelve years. I've been doing remote viewing before I even knew what it was, and I don't do it. I put somebody under hypnosis, which, if they're psychic, they can they really can remote view once they're under. And I don't understand where the. I know the CIA used it in the past, and they found a dignitary or somebody over, and you know they had. So then,
+Have the last say 12 years. I've been doing remote viewing before I even knew what it was, and I don't do it. I put somebody under hypnosis, which, if they're psychic, they can they really can remote view once they're under. And I don't understand where the. I know the CIA used it in the past, and they found a dignitary or somebody over, and you know they had. So then,
 
 [00:34:07] Art Bell:  
 What is your idea that they use? They use remote viewing and
@@ -910,7 +910,7 @@ And some of these people that you've had on are, let's face it, they're out of t
 Oh, listen, Evelyn Paglini alone would probably raise the turban right off their heads.
 
 [00:54:35] Caller 15:  
-Yes, but I'm also thinking on the other end too. You've had a lot of religious leaders. You've had scientists who are very inventive. Just so many people, and I've listened to you for about ten years more. And I think perhaps even, you know, just to get some people together to get something that would work, because obviously the government is looking for people who have some ideas, and perhaps some of the scientists that you've had on would have some ideas about what.
+Yes, but I'm also thinking on the other end too. You've had a lot of religious leaders. You've had scientists who are very inventive. Just so many people, and I've listened to you for about 10 years more. And I think perhaps even, you know, just to get some people together to get something that would work, because obviously the government is looking for people who have some ideas, and perhaps some of the scientists that you've had on would have some ideas about what.
 
 [00:55:05] Art Bell:  
 Okay, excuse me. I've got it. Basically, unleashing my guests, which would be, in some cases, a truly cruel event indeed, upon those who did us dirty. West of the Rockies, you're on the air. Hello. Hello. Yes, turn your radio off, please.

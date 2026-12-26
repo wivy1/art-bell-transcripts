@@ -3256,7 +3256,7 @@ Anyway, I wanted to tell you something, Art. On January 5th, I flew down to Phoe
 Yes.
 
 [03:34:53] Caller 38:  
-Twenty minutes out of Phoenix, we were listening to a radio station, and they broke in to say that there was something falling out of airplanes all over people's cars and yards and bodies, and it was determined that it was fuel, kerosene.
+20 minutes out of Phoenix, we were listening to a radio station, and they broke in to say that there was something falling out of airplanes all over people's cars and yards and bodies, and it was determined that it was fuel, kerosene.
 
 [03:35:12] Art Bell:  
 Yes, jet fuel.

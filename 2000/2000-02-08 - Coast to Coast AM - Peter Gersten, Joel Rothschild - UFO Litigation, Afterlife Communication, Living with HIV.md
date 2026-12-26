@@ -369,7 +369,7 @@ Well, well, it depends. The judge might set certain limitations on my subpoena p
 Right.
 
 [00:31:39] Peter Gersten:  
-All right. Start out with Betty Good. You can start out with interrogatories. You can submit a hundred questions to the DOD. Okay, we can do that. You can subpoena your civilian researchers, or or submit a list of people you want to subpoena, and the U.S. Attorney or the DOD can select like ten. But me, I would start at the top, Secretary of Defense, if I had a choice.
+All right. Start out with Betty Good. You can start out with interrogatories. You can submit 100 questions to the DOD. Okay, we can do that. You can subpoena your civilian researchers, or or submit a list of people you want to subpoena, and the U.S. Attorney or the DOD can select like ten. But me, I would start at the top, Secretary of Defense, if I had a choice.
 
 [00:32:02] Art Bell:  
 They probably won't let you.
@@ -492,7 +492,7 @@ And you know, the best place to start is in the beginning. You know, there's ano
 Oh,
 
 [00:53:23] Joel Rothschild:  
-For ten years.
+For 10 years.
 
 [00:53:23] Art Bell:  
 Oh, really?

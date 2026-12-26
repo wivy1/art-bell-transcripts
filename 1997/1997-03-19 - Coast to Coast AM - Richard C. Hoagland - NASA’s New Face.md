@@ -29,7 +29,7 @@ Yeah, a lot of floodwaters have gone under the bridge.
 Oh, I see. You've been watching my friend John Holliman standing in the Ohio River Valley.
 
 [00:05:50] Art Bell:  
-Yeah, northwest part of the country too. It's been bad. Our president is on his way to Helsinki, racked with pain, wheelchair-bound, to meet a spry, jumping up and down Boris Yeltsin, who's looking about thirty years younger.
+Yeah, northwest part of the country too. It's been bad. Our president is on his way to Helsinki, racked with pain, wheelchair-bound, to meet a spry, jumping up and down Boris Yeltsin, who's looking about 30 years younger.
 
 [00:06:06] Art Bell:  
 That's right, lost about 50 pounds.
@@ -941,7 +941,7 @@ Okay, well I'm glad that we got a chance to address that. Now back to Hale-Bopp 
 Okay, Mr. Cooper.
 
 [01:17:48] Richard C. Hoagland:  
-Yeah, Mr. Cooper, when he rose above the signal to noise. First of all, Bill's background is fascinating. Naval intelligence. All right, that will become very, very apparent later on this morning. why naval intelligence is a key to solving finally to cracking this puzzle wide open. All right, he says something in that book, Pale Horse, which is the most perceptive thing he said. You can discount all the rest. He said after Roswell, which has been discussed on this show many, many times, people up to and including astronauts, Ed Mitchell, raised in Roswell, raises Roswell now to a new level, citing it as most likely to have happened, i.e., alien spacecraft crashes, U.S. government picks up pieces, hides same for fifty years, right?
+Yeah, Mr. Cooper, when he rose above the signal to noise. First of all, Bill's background is fascinating. Naval intelligence. All right, that will become very, very apparent later on this morning. why naval intelligence is a key to solving finally to cracking this puzzle wide open. All right, he says something in that book, Pale Horse, which is the most perceptive thing he said. You can discount all the rest. He said after Roswell, which has been discussed on this show many, many times, people up to and including astronauts, Ed Mitchell, raised in Roswell, raises Roswell now to a new level, citing it as most likely to have happened, i.e., alien spacecraft crashes, U.S. government picks up pieces, hides same for 50 years, right?
 
 [01:18:39] Art Bell:  
 Okay,
@@ -1625,7 +1625,7 @@ Yes.
 So you're connecting all of this.
 
 [02:02:55] Richard C. Hoagland:  
-Well, it will connect by itself. It's not that we're connecting. The data is converging, but I have been tracking on the significance of Finland and Helsinki for, would you believe, are ten years.
+Well, it will connect by itself. It's not that we're connecting. The data is converging, but I have been tracking on the significance of Finland and Helsinki for, would you believe, are 10 years.
 
 [02:03:09] Richard C. Hoagland:  
 And after the break, I'll explain what I mean by that. This is not something I just thought up yesterday. But what I do, what I've tried to do in our investigation, and try to get our other colleagues to do, is to not go public with things that are not supportable until they mature. You know, it's the old, you know, Orson Welles line for Paul Gallo: We make no wine before its time.

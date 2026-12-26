@@ -587,7 +587,7 @@ By comparison, this the gradients of this device operating analogously to a the 
 So one little component. So, take today's disk drive or today's read-only memory in a computer, or give me some an analogy.
 
 [01:07:04] Jack Shulman:  
-Yep. I think the working analogy we're working with that we've explained at this particular juncture would be: take a look at the common, everyday, ordinary mouse that we use to access a computer, the one that we use to move that little eye beam or the little arrow around on a computer terminal screen, or sure, you know, on a typical personal computer, and imagine something that size storing hundreds of buildings of information. Ninety billion characters of information.
+Yep. I think the working analogy we're working with that we've explained at this particular juncture would be: take a look at the common, everyday, ordinary mouse that we use to access a computer, the one that we use to move that little eye beam or the little arrow around on a computer terminal screen, or sure, you know, on a typical personal computer, and imagine something that size storing hundreds of buildings of information. 90 billion characters of information.
 
 [01:07:36] Art Bell:  
 Good Lord.

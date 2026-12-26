@@ -704,7 +704,7 @@ Take care.
 Good night. That's Nancy Sinatra. This is Nancy Sinatra. Right now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505, or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu, the secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
 
 [00:53:44] Jason Walker:  
-Radio Network News. I'm Jason Walker. It is a mess in Jacksonville, Florida. A power plant fire and problems with two transmission lines leaving nearly a million people without electricity. Officials say many have now had their power restored. The outage also caused a failure in the water pumping system. Residents being warned to boil water before cooking with it or drinking it. The state of Maryland has a long clean up ahead following Sunday's massive tornado. That twister, the state's strongest ever, winds in excess of 260 miles per hour. Three people were killed. Dozens have been hurt. President Bush says the United States is still a vulnerable nation and says much needs to be done to win the war against terrorism.
+Radio Network News. I'm Jason Walker. It is a mess in Jacksonville, Florida. A power plant fire and problems with two transmission lines leaving nearly 1 million people without electricity. Officials say many have now had their power restored. The outage also caused a failure in the water pumping system. Residents being warned to boil water before cooking with it or drinking it. The state of Maryland has a long clean up ahead following Sunday's massive tornado. That twister, the state's strongest ever, winds in excess of 260 miles per hour. Three people were killed. Dozens have been hurt. President Bush says the United States is still a vulnerable nation and says much needs to be done to win the war against terrorism.
 
 [00:54:46] George W. Bush:  
 We've got to reform the INS and bring it up to speed and make it a modern agency with the capacity to gather and disperse information in a modern way. But the best way to secure the homeland for America is to run these killers down one by one and bring them to justice.
@@ -1427,7 +1427,7 @@ This is USA Radio News.
 Gradually, power is being restored overnight in Jacksonville, Florida, following a massive outage. And it was a series of problems that caused the mess. First, tree branches became entangled in power lines. Then, a major power plant fire. Tom Francis with Jacksonville Fire and Rescue.
 
 [02:56:47] Tom Francis:  
-The city of Jacksonville was affected by this power outage, close to a million people, with the beaches vicinity actually free from any kind of harm. So, I would say the major metropolitan area of Jacksonville, limited that, was primarily the area that suffered the most.
+The city of Jacksonville was affected by this power outage, close to 1 million people, with the beaches vicinity actually free from any kind of harm. So, I would say the major metropolitan area of Jacksonville, limited that, was primarily the area that suffered the most.
 
 [02:57:03] Jason Walker:  
 Devastation widespread in southern Maryland following Sunday's twister. Tornado cut a path 24 miles long, leaving three people dead, scores injured, more than 100 homes and businesses damaged or destroyed. In Los Angeles, thousands gathering to mark a key anniversary in that city's history. It's been 10 years now since the riots began that eventually killed 54 people and injured more than 2,000. This is USA Radio News. Los Angeles Cardinal Roger Mahony listed in good condition after being hospitalized for a blood clot in the lungs. Doctor Lee Parson says Mahony recently had prostate surgery.
@@ -1751,7 +1751,7 @@ Yes, sir.
 This is Joe calling from East Los Angeles. Yes, I would like to discuss. There was a certain prophecy that Jesus stated that as it was in days of Noah, so shall it be in the last days of man, which is referring to as the Nephilim, the necromancy of demons into the human genome. And I would also like to discuss the two prophets that were supposed to come towards the end, and the Antichrist kills the two prophets, and then the prophets are resurrected by God Himself.
 
 [03:36:42] Hal Lindsey:  
-You've just introduced a subject that takes about ten hours to discuss. It's a really good one, and
+You've just introduced a subject that takes about 10 hours to discuss. It's a really good one, and
 
 [03:36:48] Caller 5 (Joe):  
 And then I want

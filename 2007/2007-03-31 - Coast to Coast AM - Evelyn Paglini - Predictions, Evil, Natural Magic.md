@@ -504,7 +504,7 @@ I spent a lot of time on that, Art.
 I remember.
 
 [00:47:47] Evelyn Paglini:  
-And now those people who heeded my warning, thank God, they got out. They got into a nice low fixed rate mortgage for 30 years. They pulled out a little bit more money and they paid off their debts. But right now, Art, there is going to be over a million homes that will be lost, that will go into foreclosure this year. The slump in housing is only just starting. There's going to be a major domino effect.
+And now those people who heeded my warning, thank God, they got out. They got into a nice low fixed rate mortgage for 30 years. They pulled out a little bit more money and they paid off their debts. But right now, Art, there is going to be over 1 million homes that will be lost, that will go into foreclosure this year. The slump in housing is only just starting. There's going to be a major domino effect.
 
 [00:48:18] Art Bell:  
 So it's going to get worse.

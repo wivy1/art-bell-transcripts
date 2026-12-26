@@ -638,7 +638,7 @@ All right.
 Look, I'm already very, very.
 
 [00:46:02] Art Bell:  
-Yeah. Let's tell them what's going on. All right. There's a rumor floating around on the internet. I can certainly do it this way, which says that Zahi Hawass has been removed from Giza. That in fact Zahi Hawass is now in a different part of Egypt, and this rumor goes on. I've received it from at least ten different people trying to confirm it. That the Fox News group camera crew, along with what's his name, Richard
+Yeah. Let's tell them what's going on. All right. There's a rumor floating around on the internet. I can certainly do it this way, which says that Zahi Hawass has been removed from Giza. That in fact Zahi Hawass is now in a different part of Egypt, and this rumor goes on. I've received it from at least 10 different people trying to confirm it. That the Fox News group camera crew, along with what's his name, Richard
 
 [00:46:35] Richard C. Hoagland:  
 Boris Said,

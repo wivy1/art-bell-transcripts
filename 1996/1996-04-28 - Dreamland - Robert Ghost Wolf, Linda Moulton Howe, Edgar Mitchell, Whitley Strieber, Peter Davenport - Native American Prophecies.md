@@ -563,7 +563,7 @@ The revelation will come through a an actual appearance and a worldwide disclosu
 Yeah, excuse me. Let's roll over that one one more time. Their part of the contract to them is us.
 
 [01:03:34] Robert Ghost Wolf:  
-Yes, we the governments of this world, and whoever the mysterious ones, whether they be the Illuminati, the Bergamites, the Gray Men, whatever term you want to use for them, basically made an exchange agreement with extraterrestrials for technology, and the agreement for the extraterrestrials was that they would have full rights to us, which is why there have been so many abductions. If in Westchester County, New York, over the past three years, there's been over five thousand missing children. Where do they go?
+Yes, we the governments of this world, and whoever the mysterious ones, whether they be the Illuminati, the Bergamites, the Gray Men, whatever term you want to use for them, basically made an exchange agreement with extraterrestrials for technology, and the agreement for the extraterrestrials was that they would have full rights to us, which is why there have been so many abductions. If in Westchester County, New York, over the past three years, there's been over 5,000 missing children. Where do they go?
 
 [01:04:08] Art Bell:  
 Well, some of it has terrestrial explanation, surely, but perhaps not all of it. All right, let's let's go back to the lines west of the Rockies. You're on the air with Robert Ghost Wolf. Good evening.

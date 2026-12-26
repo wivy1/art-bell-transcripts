@@ -1127,7 +1127,7 @@ Well, thank you very much, Art. It is my nickel, and I'm calling from the Beijin
 Well, I by the way, for the record, I have several times.
 
 [01:59:17] Caller 11 (Jeff):  
-Well, I'm sure you have, Art, since you've been close here in the Philippines. Here's my point: what you're not talking about is the radical impact of what capitalism and free markets have done here in China. It's just not a veneer. It has made radical, complete overhaul changes in the financial system and the way people are doing business here, and the overall attitude of the Chinese people. And you are right, Art, as you said earlier in your show, it is generational. You're not looking at the long term like the Chinese do. We look at things in quarters. The Chinese look at things over ten years span. So what I'm saying is, the changes are here. The government is going to change over time, and they believe they have democracy. You don't believe it. Your guest certainly doesn't. But you talk to the Chinese; they think they have it.
+Well, I'm sure you have, Art, since you've been close here in the Philippines. Here's my point: what you're not talking about is the radical impact of what capitalism and free markets have done here in China. It's just not a veneer. It has made radical, complete overhaul changes in the financial system and the way people are doing business here, and the overall attitude of the Chinese people. And you are right, Art, as you said earlier in your show, it is generational. You're not looking at the long term like the Chinese do. We look at things in quarters. The Chinese look at things over 10 years span. So what I'm saying is, the changes are here. The government is going to change over time, and they believe they have democracy. You don't believe it. Your guest certainly doesn't. But you talk to the Chinese; they think they have it.
 
 [02:00:03] Art Bell:  
 Yeah,
@@ -1412,7 +1412,7 @@ Not every U.S. city. I'm talking about every major U.S. city here.
 Right. I'm talking about every major U.S. city in the United States. Do you believe they have the capability, Charles?
 
 [02:23:18] Charles R. Smith:  
-In fact, they don't have a thousand missiles.
+In fact, they don't have 1,000 missiles.
 
 [02:23:22] Caller 18 (Robert):  
 Okay.
@@ -1547,7 +1547,7 @@ Thank you.
 And I have a question. That the Chinese launched a satellite a while back. I don't know when, but it supposedly broke up into different orbs and went all over the place, and is saddle and orbiting Earth now. Could they be EMP weapons developed there from Russia?
 
 [02:32:52] Charles R. Smith:  
-Now the ASAT was launched in February. That was a definitive test. It was one of five, the most successful one. We'd been monitoring that for a while. They hit a weather satellite of their own, broke it up into about nine hundred pieces at about 500 miles up. Not really smart move, frankly, because they also rely on satellites. Even their manned spacecraft are in those same orbital planes. The Chinese do have a nano satellite program that's associated with their manned space flight. The nano satellites we do suspect are anti satellite weapon systems. So we're going to keep a close eye on that one. That's for sure.
+Now the ASAT was launched in February. That was a definitive test. It was one of five, the most successful one. We'd been monitoring that for a while. They hit a weather satellite of their own, broke it up into about 900 pieces at about 500 miles up. Not really smart move, frankly, because they also rely on satellites. Even their manned spacecraft are in those same orbital planes. The Chinese do have a nano satellite program that's associated with their manned space flight. The nano satellites we do suspect are anti satellite weapon systems. So we're going to keep a close eye on that one. That's for sure.
 
 [02:33:36] Caller 24 (Stephen):  
 I thought so. Also, aren't they developing a six engine bomber?

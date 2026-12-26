@@ -326,7 +326,7 @@ Oh, it was terrible. It was absolutely terrible, and I could barely make my way 
 How long have you been here?
 
 [00:34:49] Caller 5:  
-Ah, ten years.
+Ah, 10 years.
 
 [00:34:50] Art Bell:  
 Have you ever seen one like this?
@@ -1097,7 +1097,7 @@ Yeah, yeah, definitely. Oh gosh, the damage. Anyway, that's nothing new to you, 
 Oh, going on almost 20 years.
 
 [01:09:06] Art Bell:  
-Twenty years? You're crazy.
+20 years? You're crazy.
 
 [01:09:09] Warren Faidley:  
 Blink of an eye.

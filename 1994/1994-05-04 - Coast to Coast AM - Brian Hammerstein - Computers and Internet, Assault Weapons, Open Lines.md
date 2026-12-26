@@ -2331,7 +2331,7 @@ I mean, there is no such thing as an assault weapon unless it's a fully automati
 But what what is the need for all these high capacity ammunition weapons? Why do you need these for sport? I mean, either you're a really horrible shot, or you're out to kill a lot more than just.
 
 [02:04:33] Caller 30:  
-Well, my plinking rifle carries sixteen rounds.
+Well, my plinking rifle carries 16 rounds.
 
 [02:04:38] Caller 29:  
 Right.
@@ -3173,7 +3173,7 @@ So what's the point of this whole thing? I just, I just am frustrated and had a 
 Well, I guess I'll tell you. There's a lot of pressure on those legislators to do something about crime. They don't have the money to build enough prisons and straighten out the justice system. That's too complicated. So they do.
 
 [02:40:55] Caller 42 (Al):  
-We're doing that. It's not they were putting a hundred thousand new police officers and building all sorts of new prisons out there.
+We're doing that. It's not they were putting 100,000 new police officers and building all sorts of new prisons out there.
 
 [02:41:01] Art Bell:  
 That's what they say. But I mean, even that is the crime is so far out of control. It's not really going to affect it that much, in my opinion. So they do something that doesn't cost any money. You can ban something. It hardly costs anything. You know, unless unless you're the manufacturer of an assault rifle,

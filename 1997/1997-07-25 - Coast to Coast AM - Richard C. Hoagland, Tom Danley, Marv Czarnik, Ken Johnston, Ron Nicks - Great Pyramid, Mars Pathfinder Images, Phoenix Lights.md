@@ -683,7 +683,7 @@ No, wait a minute. Oh, wait a minute. How could that have been taken on the twen
 Well, we don't know. The timeline here is very confusing, and if you compare various people, even the press in the news conferences could not follow the story. And one participant would give one reason for problems, and another one would give another reason. And Robin Cook, who is the chief engineer, basically said during one of his segments, he says, "I don't know why we couldn't communicate with it." He just said he didn't know.
 
 [01:08:03] Art Bell:  
-All right, what I heard on CNN, and maybe one of the other two gentlemen here, Marv or Ken, can comment on this, is that they had missed by 10 minutes the communication window with Pathfinder. Now, what is? How do they miss by ten minutes? A communication time.
+All right, what I heard on CNN, and maybe one of the other two gentlemen here, Marv or Ken, can comment on this, is that they had missed by 10 minutes the communication window with Pathfinder. Now, what is? How do they miss by 10 minutes? A communication time.
 
 [01:08:25] Ken Johnston:  
 Richard, let me jump in on that one, if I may. Art, back when we were doing the lunar flights, when we would have a spacecraft go behind the moon, we would be preparing for AOS or acquisition of signal. We could pinpoint right down to the fraction of a minute when the spacecraft would come around and it would be able to see the Earth, and we'd be able to acquire the signal. Now we're talking about twenty eight, thirty years ago that we were doing this with computers extremely crude compared to the modern laptop we have today.
@@ -2240,7 +2240,7 @@ Oh no, it's a half a mile out.
 It's far away. And it's big. Did the same camera take this picture, or did they send up another camera? I e. Why they had all the extra fuel on board?
 
 [02:55:44] Richard C. Hoagland:  
-Oh no, it's the same camera on the lander that we've all been seeing. The fuel question is a very good persistent question. I still don't understand. And Czarnik was going to comment, and we kind of bypassed it tonight. He can't understand, as a veteran of thirty five years with all these missions, why NASA would have put five times more fuel on this thing than it needed. I mean, it just doesn't make any sense.
+Oh no, it's the same camera on the lander that we've all been seeing. The fuel question is a very good persistent question. I still don't understand. And Czarnik was going to comment, and we kind of bypassed it tonight. He can't understand, as a veteran of 35 years with all these missions, why NASA would have put five times more fuel on this thing than it needed. I mean, it just doesn't make any sense.
 
 [02:56:11] Art Bell:  
 All right, east of the Rockies, you're on the air with Richard C. Hoagland. Where are you calling from?

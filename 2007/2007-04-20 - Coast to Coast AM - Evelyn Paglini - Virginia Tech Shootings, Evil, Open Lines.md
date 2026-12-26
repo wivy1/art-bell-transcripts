@@ -695,7 +695,7 @@ Hi. My name's Tammy, first time caller.
 Yes. Hi, Tammy.
 
 [01:22:29] Caller 12 (Tammy):  
-I wanted to talk to you about the evil coming into the world. One of the things I see, I am a practicing druid, that you have all of these metaphysics shops, which do some of them do some wonderful work, but you're running into children opening portals, playing games with magic, both high and low magic that you shouldn't touch without at least twenty years of experience.
+I wanted to talk to you about the evil coming into the world. One of the things I see, I am a practicing druid, that you have all of these metaphysics shops, which do some of them do some wonderful work, but you're running into children opening portals, playing games with magic, both high and low magic that you shouldn't touch without at least 20 years of experience.
 
 [01:23:03] Art Bell:  
 Well, that may well be, but it again begs the question: Is this something that they're cooking up in their own minds, or is it truly an external influence that they're allowing or even promoting to enter their minds?

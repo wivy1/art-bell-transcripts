@@ -53,7 +53,7 @@ Oh yeah.
 What was your take?
 
 [00:05:47] John Kirby:  
-Well, you know, I look at the Air Force report, and I try and keep an open mind about how people interpret all the data, but I think it is somewhat of a stretch to say that people are confusing memories over the space of ten years. When you look at it, they're claiming that it was a 1956 KC-97 airplane crash in which 11 Air Force members died, and also a 1959 manned balloon mishap, and they had pilots, and also were dropping test dummies. You know, I think I can remember exactly. Matter of fact, I do remember exactly where I was and what I was doing when I heard that President Kennedy died. Because these big events, you remember exactly where you were. I remember sitting in the sixth grade and the teacher coming in and saying the president just died, and I can tell you exactly the environment. And there's no question about when I where I was and what happened.
+Well, you know, I look at the Air Force report, and I try and keep an open mind about how people interpret all the data, but I think it is somewhat of a stretch to say that people are confusing memories over the space of 10 years. When you look at it, they're claiming that it was a 1956 KC-97 airplane crash in which 11 Air Force members died, and also a 1959 manned balloon mishap, and they had pilots, and also were dropping test dummies. You know, I think I can remember exactly. Matter of fact, I do remember exactly where I was and what I was doing when I heard that President Kennedy died. Because these big events, you remember exactly where you were. I remember sitting in the sixth grade and the teacher coming in and saying the president just died, and I can tell you exactly the environment. And there's no question about when I where I was and what happened.
 
 [00:06:29] Art Bell:  
 I was at Amarillo Air Force Base, John. So you must be a little younger than I am. How old are you?
@@ -1187,7 +1187,7 @@ This is Jim in Louisiana.
 Hi, Jim.
 
 [01:41:35] Caller 3 (Jim):  
-Yeah, I know you travel a lot, Art. I wanted to ask you a question. I was in Walmart the other day, and they have one of those little things for like for thirty seconds or whatever it is.
+Yeah, I know you travel a lot, Art. I wanted to ask you a question. I was in Walmart the other day, and they have one of those little things for like for 30 seconds or whatever it is.
 
 [01:41:43] Art Bell:  
 Yes.
@@ -2911,7 +2911,7 @@ That is correct.
 Okay. Yeah. Well, we get all of the Dreamland, but we don't get all. Well, I said we get all of it. We get it starting at one o'clock.
 
 [03:08:57] Art Bell:  
-I'm on there twenty eight hours a week.
+I'm on there 28 hours a week.
 
 [03:09:00] Caller 27 (Floyd):  
 Well, that's enough to keep a body pretty busy.

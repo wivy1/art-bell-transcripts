@@ -2274,7 +2274,7 @@ Yeah, I simplified it. I understand that, but still, it's an artifact or an abil
 Believe we are.
 
 [01:39:59] Art Bell:  
-Ten years from now,
+10 years from now,
 
 [01:40:02] Ron Fink:  
 I believe left to itself, the market would get around to it in 10 or 20 years. I think that the mere fact that we are turning this kind of really advanced technology, way out there stuff, into entertainment, means that the people who want to do this kind of stuff have a venue that they can finance their work with. For example, can you imagine going to a venture capitalist, and you're a garage guy, and you say, "Well, you know, with a few hundred thousand dollars, I think I can build this autonomous vehicle."

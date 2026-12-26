@@ -1205,7 +1205,7 @@ Of course.
 It looks like a gremlin, and what it can do that's interesting is it can reliably manipulate a human's position in a room. And the way it does it is, it looks really cute, and if you're standing too far away, it'll kind of squint its eyes and lean forward, and you just naturally, completely naturally, yes, go to it. You step forward because it can't see you, right? But it can. It's manipulating you. Some programmer said, "Let's see that this works." You know, if you step too close, it opens its eyes and it jerks its head back, and you step away. And it's amazing to watch videos of this thing manipulating where people stand, and it's doing it completely through very natural human social interaction.
 
 [01:58:13] Art Bell:  
-And so, if you take that and you project what could be done, and look at the next twenty years or so, I would imagine you could just about totally manipulate a person.
+And so, if you take that and you project what could be done, and look at the next 20 years or so, I would imagine you could just about totally manipulate a person.
 
 [01:58:25] Daniel H. Wilson:  
 Well, you know, those rules are there for a reason. It's so we can work together, and hopefully, it'll help robots work together with humans.
@@ -1242,7 +1242,7 @@ I have a question. I think you're both going to like. Have you tried using your 
 I will. I'll test it. I, you know, I can't answer that offhand. I'll give it a try.
 
 [02:01:59] Daniel H. Wilson:  
-Yeah, that would be very interesting to see if that works. I would say that that is a problem that you could solve with the same algorithms. The way that those things work is you sort of tell it you tell the learning algorithm what the answer pretty much is. You just give it an example of a face, and then you give it, you know, a thousand examples of faces.
+Yeah, that would be very interesting to see if that works. I would say that that is a problem that you could solve with the same algorithms. The way that those things work is you sort of tell it you tell the learning algorithm what the answer pretty much is. You just give it an example of a face, and then you give it, you know, 1,000 examples of faces.
 
 [02:02:25] Caller 10 (Don):  
 And are the ratios that different between people's faces and animal faces?

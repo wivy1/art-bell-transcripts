@@ -332,7 +332,7 @@ Right.
 No question about it. How is 73 going? Is it going well?
 
 [00:32:05] Wayne Green:  
-We're doing quite well. We've got about a hundred thousand readers, and we're moving along. I haven't made any major efforts to build a circulation or build advertising, but because I've been mostly interested in doing other things like this cold fusion project and so forth.
+We're doing quite well. We've got about 100,000 readers, and we're moving along. I haven't made any major efforts to build a circulation or build advertising, but because I've been mostly interested in doing other things like this cold fusion project and so forth.
 
 [00:32:24] Art Bell:  
 All right. Well, we're about to talk about that. But what is 73 doing these days? In other words, it's gone through various metamorphoses of computers and, as you pointed out, repeaters. And so today, what is your magazine concentrating on?
@@ -362,7 +362,7 @@ This this is a minimum, and that means that some of our and what we have a numbe
 You bet. As a matter of fact, I do a lot of eighty meter, seventy five meter work. All right, Wayne, where is it going from here? Where is ham radio going from here? I imagine by this time we would have geosynchronous satellites in orbit, and all sorts of things that have not happened.
 
 [00:36:01] Wayne Green:  
-Well, of course, geosynchronous satellites cost a lot of money, and there is no source for that money for amateur radio. We do have a couple dozen satellites up there, amateur radio satellites that we can use, but they're they're not all talking with each other, making it so that we can make contacts all around the world, twenty four hours a day.
+Well, of course, geosynchronous satellites cost a lot of money, and there is no source for that money for amateur radio. We do have a couple dozen satellites up there, amateur radio satellites that we can use, but they're they're not all talking with each other, making it so that we can make contacts all around the world, 24 hours a day.
 
 [00:36:26] Art Bell:  
 Let me do. Let me ask you a very controversial question about one of those artificial satellites, the Mir. The Mir space station now has on it a an American woman, and she is operating the Russian equipment, and it is my understanding, or there's been an allegation, that she is not a licensed ham. You know anything about that? You heard about that, Wayne?
@@ -2090,7 +2090,7 @@ Really?
 I can talk the language.
 
 [01:51:48] Art Bell:  
-Thirty years.
+30 years.
 
 [01:51:49] Wayne Green:  
 Yeah, I lived in Brooklyn for 30 years.
@@ -2927,7 +2927,7 @@ All right, Wayne, we're going to have to hold it there. Stay right there. We'll 
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:21:07] Art Bell:  
-It certainly is interesting item from Reuters News from Sydney, Australia. Gorillas and chimpanzees should be reclassified into the same species group as humans because of the closeness of their DNA, according to a team of Australian and New Zealand scientists. That's a new one. I've got more, and we'll get to it later. We're going to do another thirty minutes of phone calls and information with Wildman Green, then we'll do an hour of open line talk radio. All right, back now to Wayne Green, all the way to New Hampshire, where it's no doubt getting late in the morning, and the sun will be up soon. Is that about right?
+It certainly is interesting item from Reuters News from Sydney, Australia. Gorillas and chimpanzees should be reclassified into the same species group as humans because of the closeness of their DNA, according to a team of Australian and New Zealand scientists. That's a new one. I've got more, and we'll get to it later. We're going to do another 30 minutes of phone calls and information with Wildman Green, then we'll do an hour of open line talk radio. All right, back now to Wayne Green, all the way to New Hampshire, where it's no doubt getting late in the morning, and the sun will be up soon. Is that about right?
 
 [02:21:50] Wayne Green:  
 Yep, it should be up here in about. Well, I can just see it coming over the horizon, probably in about five, six minutes.
@@ -3451,7 +3451,7 @@ Ah.
 All right. Wonderful. Well, you're a pure joy to have on, Wayne.
 
 [02:39:49] Wayne Green:  
-Well, I've got so much more to talk about. We need another ten hours.
+Well, I've got so much more to talk about. We need another 10 hours.
 
 [02:39:52] Art Bell:  
 Yeah, well, we'll do it again. We'll do it again. No problem.

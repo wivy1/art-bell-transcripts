@@ -915,7 +915,7 @@ And as it faced me, I was just so scared. I just- I closed my eyes and opened my
 I'm curious. At that moment, you closed your eyes and opened them, and it was gone. A lot of people would say to themselves, you know, that means I was imagining it.
 
 [01:05:09] Caller 13:  
-Right. I, I, well, nothing like that had ever happened to me before. You know, I no traumas in my life to do anything like that. And when it turned to me, it fully was a matter of five or seven seconds. As it turned, I was watching it turn towards me, and it turned towards me, and it was gone. And I just sat there, you know, curled right next to the TV's until my parents came home. It had just gotten dark, and I just sat there for, you know, twenty minutes or so, just not moving, just shaking.
+Right. I, I, well, nothing like that had ever happened to me before. You know, I no traumas in my life to do anything like that. And when it turned to me, it fully was a matter of five or seven seconds. As it turned, I was watching it turn towards me, and it turned towards me, and it was gone. And I just sat there, you know, curled right next to the TV's until my parents came home. It had just gotten dark, and I just sat there for, you know, 20 minutes or so, just not moving, just shaking.
 
 [01:05:38] Art Bell:  
 I- no, I do understand, sir. During when this occurred, did you have a feeling of evil or fright, or how would you describe your emotions?

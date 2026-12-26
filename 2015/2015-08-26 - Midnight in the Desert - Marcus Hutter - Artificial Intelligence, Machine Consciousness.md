@@ -91,7 +91,7 @@ Okay, so that requires a long answer. So I could talk about the various applicat
 Do you think that is possible?
 
 [00:11:39] Marcus Hutter:  
-I don't think they will get there within the 10 years. They will make significant progress. Maybe it takes 20 or 30 years. Eventually, I think we will be able to get there. Ten years is a bit over ambitious. Yeah, but I like the goal in principle. So that's the neural network approach. I can talk more about that, but that's actually not my area of research, or I now tell you a little bit about the other approaches.
+I don't think they will get there within the 10 years. They will make significant progress. Maybe it takes 20 or 30 years. Eventually, I think we will be able to get there. 10 years is a bit over ambitious. Yeah, but I like the goal in principle. So that's the neural network approach. I can talk more about that, but that's actually not my area of research, or I now tell you a little bit about the other approaches.
 
 [00:12:04] Art Bell:  
 So, would you say the most interesting AI going on right now, or path toward AI, is probably in Britain, or is it there in your lab?
@@ -151,7 +151,7 @@ Ah, I couldn't rule it out. Yeah, I think that's possible.
 Oh well, it's it already to the average person seems a very smart place. And when you talk about a tenfold increase in either storage or information, that's really at the speed we're going, not that much. Actually, we can go tenfold in not very many years, I would think.
 
 [00:15:15] Marcus Hutter:  
-Yeah, in ten years or so.
+Yeah, in 10 years or so.
 
 [00:15:17] Art Bell:  
 Wow. Now, of course, there is the traditional people who talk about the marriage of artificial intelligence at some level and robotics. The way it's sounding, AI is going to be ready before the robotics are. What do you think?
@@ -1271,10 +1271,10 @@ Welcome.
 Thank you. I have a question about when I may have missed this earlier, but when does he project? What year does he project AI to become self-aware?
 
 [02:17:18] Art Bell:  
-Twenty-seven years.
+27 years.
 
 [02:17:20] Caller 10 (Tom):  
-About twenty-seven years.
+About 27 years.
 
 [02:17:22] Art Bell:  
 Kidding.

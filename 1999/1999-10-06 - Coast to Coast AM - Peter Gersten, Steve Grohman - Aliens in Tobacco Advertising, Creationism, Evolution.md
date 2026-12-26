@@ -815,7 +815,7 @@ Also, in the well, the Bible describes that. Also, there have been two and three
 That's a good point.
 
 [00:59:15] Steve Grohman:  
-You see, they would get really big. Today, they'll only live about thirty years, and they still grow every day of their life, and they'll get between five and six feet. And you know, everything is scaled down. They have found 12-foot human skeletons also in the fossil record. Well, we don't get 12 feet anymore either. So, you know, there are a number of issues at stake here, and we cover in great detail on maybe our session too on these types of issues also.
+You see, they would get really big. Today, they'll only live about 30 years, and they still grow every day of their life, and they'll get between five and six feet. And you know, everything is scaled down. They have found 12-foot human skeletons also in the fossil record. Well, we don't get 12 feet anymore either. So, you know, there are a number of issues at stake here, and we cover in great detail on maybe our session too on these types of issues also.
 
 [00:59:43] Art Bell:  
 That's amazing. When you show these to people, what do they say?
@@ -2210,10 +2210,10 @@ Huh?
 Is that part over now?
 
 [02:13:26] Caller 11 (Maya):  
-Oh, it's starting to leave, but yeah, I mean I'm like ten weeks.
+Oh, it's starting to leave, but yeah, I mean I'm like 10 weeks.
 
 [02:13:32] Art Bell:  
-Ten weeks. So you've probably been up chucking on a pretty regular basis.
+10 weeks. So you've probably been up chucking on a pretty regular basis.
 
 [02:13:36] Caller 11 (Maya):  
 That's true. My question is to you. I mean I've been like reading about out of body experiences, and I've had some pretty trippy dreams, you know, about like traveling through the United States and stuff. And I was wondering if it would be safe for me to do something like that while I'm pregnant. You know, because...

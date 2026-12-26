@@ -1535,7 +1535,7 @@ So obviously they didn't screen very carefully when you got in.
 They did. I worked for them for fifteen years, but fifteen years.
 
 [01:37:42] Art Bell:  
-Fifteen years with the DIA.
+15 years with the DIA.
 
 [01:37:44] Caller 8:  
 Well, before that NSA, and then before that I was Army Intelligence, and before that, you know.

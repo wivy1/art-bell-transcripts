@@ -362,7 +362,7 @@ Well, sir, I well something to that effect.
 I don't think so. Anytime from the very first moment we've talked about CWD here on the show, I've always taken it very seriously.
 
 [00:36:56] Caller 4 (Chuck):  
-This was ten years ago, or well, wouldn't you know, it's longer than that. But back when
+This was 10 years ago, or well, wouldn't you know, it's longer than that. But back when
 
 [00:37:02] Art Bell:  
 Don't remind me, I know how old. I'm sorry. I know how old I am.
@@ -893,7 +893,7 @@ Oh, I think what it is is I'm shifting it around in my hand, and I'll try not to
 Okay. So anyway, interbreeding.
 
 [01:14:58] Nancy Lieder:  
-Yes. We're our next leap forward is happening, you know, and it has been happening for at least fifty years or so. And they're creating a hybrid between the Zetas and the humans, who are volunteers. They're not picked up and their eggs harvested and all this stuff involuntarily. They may describe it was a scary situation, but the Zetas point out going to the dentist and even getting married can be a scary situation. Many people feel traumatized by it and have mixed feelings. So, and they mix this together sometimes with, and they tend to follow family lines. And the reason for that is, I'm told, there's a weaving of the genetics, and they may be missing a gene or two, or need to strengthen something, and so they blend it together over a number of generations, and that makes a trait stronger, or it brings it through true. So and that it's multiracial; it's not Caucasian or etc. One of the reasons.
+Yes. We're our next leap forward is happening, you know, and it has been happening for at least 50 years or so. And they're creating a hybrid between the Zetas and the humans, who are volunteers. They're not picked up and their eggs harvested and all this stuff involuntarily. They may describe it was a scary situation, but the Zetas point out going to the dentist and even getting married can be a scary situation. Many people feel traumatized by it and have mixed feelings. So, and they mix this together sometimes with, and they tend to follow family lines. And the reason for that is, I'm told, there's a weaving of the genetics, and they may be missing a gene or two, or need to strengthen something, and so they blend it together over a number of generations, and that makes a trait stronger, or it brings it through true. So and that it's multiracial; it's not Caucasian or etc. One of the reasons.
 
 [01:16:00] Art Bell:  
 Why is there a need for an interbreeding program? I'm not clear.
@@ -1082,7 +1082,7 @@ We could reschedule, and I could go to a different house, use a different line a
 But you can't do that tonight, huh?
 
 [01:29:32] Nancy Lieder:  
-Oh well, I'd have to go. It would take me ten minutes to get there. I'd have to wake up my sister, down the block.
+Oh well, I'd have to go. It would take me 10 minutes to get there. I'd have to wake up my sister, down the block.
 
 [01:29:38] Art Bell:  
 Wake up your sister.
@@ -2024,7 +2024,7 @@ All right. Yes. All right. This might seem a silly question, but to a lot it isn
 Most likely die in their cells. This is an individual thing in the hands of man. As our nuclear facilities, like nuclear power plants, there may be people that go and deactivate the power plant, so there isn't any spewing and pollution. Our nuke warheads, in fact, between America and Russia, we have far fewer than is being reported because there is a technique to deactivate. And I watched the Zetas present this to MJ12, and they had a radioactive tub, and the wand, and you know, was passed over it, very radioactive, and then they poured a chemical in there, and then within seconds, there was no radioactivity, because bottom line, it's a chemical reaction. And they've given this to the U.S. and Russia.
 
 [02:34:37] Art Bell:  
-I was going to say we could sure use that technology because they're getting ready to truck all this waste across the country to Yucca Mountain in about ten years or whatever it is, and we're not looking forward to that.
+I was going to say we could sure use that technology because they're getting ready to truck all this waste across the country to Yucca Mountain in about 10 years or whatever it is, and we're not looking forward to that.
 
 [02:34:46] Nancy Lieder:  
 I imagine so that actually something like a prison. If you had the guards let them go, then they'd be loose. If you had the guards run for the hills, then they'd die.

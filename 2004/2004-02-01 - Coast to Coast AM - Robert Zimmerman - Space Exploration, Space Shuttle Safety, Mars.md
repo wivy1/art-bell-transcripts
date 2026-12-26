@@ -956,7 +956,7 @@ There the people in Mission Control at the time really were not aware of the con
 How are we doing in the casualty and risk versus benefit category with our manned space program?
 
 [00:53:43] Robert Zimmerman:  
-Well, see, this is one of my pet peeves because, as tragic as the Columbia accident was, I think we're doing spectacular for rocket science and exploration. We've we launched a little over a hundred shuttle missions, and in that time we lost essentially 2% of those missions.
+Well, see, this is one of my pet peeves because, as tragic as the Columbia accident was, I think we're doing spectacular for rocket science and exploration. We've we launched a little over 100 shuttle missions, and in that time we lost essentially 2% of those missions.
 
 [00:54:05] Art Bell:  
 Right,

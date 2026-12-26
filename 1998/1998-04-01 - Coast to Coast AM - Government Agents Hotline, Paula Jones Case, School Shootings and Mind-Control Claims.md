@@ -457,7 +457,7 @@ Oh yeah, yeah.
 Yeah.
 
 [00:32:09] Caller 5:  
-With them being fifty years ahead of actually what they're telling us now, for sure they're going to, you know, they're using this stuff to their advantage, or they're trying to, or thinking it's their advantage. Well, we'll find out.
+With them being 50 years ahead of actually what they're telling us now, for sure they're going to, you know, they're using this stuff to their advantage, or they're trying to, or thinking it's their advantage. Well, we'll find out.
 
 [00:32:19] Art Bell:  
 I'm an interesting case. It'll be interesting to see how long they leave me on the air. Yep. Yeah. All right, sir. All right.

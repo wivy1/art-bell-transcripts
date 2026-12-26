@@ -154,7 +154,7 @@ Yes, Jack.
 I had a question. Some time ago, I heard about something like a million man march in Area 51. Well,
 
 [00:19:40] Art Bell:  
-I don't think they're going to muster a million people, but there is going to be a protest June sixth at Area 51.
+I don't think they're going to muster 1 million people, but there is going to be a protest June sixth at Area 51.
 
 [00:19:50] Caller 2 (Jack):  
 June sixth.

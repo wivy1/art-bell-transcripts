@@ -50,7 +50,7 @@ And being Dreamland and in my work as a television producer and a writer, I am t
 Well, with all of that conventional background and then sort of a plunge into the Strange Harvest, if you will, that's quite a change, Linda, and I'm kind of wondering what your colleagues, as you began to explore these other possibilities, began to say. You've been very conventional. Did they start kind of chuckling behind your back, or what's the reaction?
 
 [00:08:26] Linda Moulton Howe:  
-Well, I think I had won too many Emmys, had participated in a national Peabody, station Peabody Award, had received the highest honors in the journalism Sigma Chi. I had just won too many journalism awards in the 10 years prior to when I did A Strange Harvest. It was very difficult for people to basically to attack me or my work. Fortunately, I had ten years under my belt by the time I started on A Strange Harvest.
+Well, I think I had won too many Emmys, had participated in a national Peabody, station Peabody Award, had received the highest honors in the journalism Sigma Chi. I had just won too many journalism awards in the 10 years prior to when I did A Strange Harvest. It was very difficult for people to basically to attack me or my work. Fortunately, I had 10 years under my belt by the time I started on A Strange Harvest.
 
 I do remember one day on the sidewalk going to lunch that a reporter from a newspaper in Denver that I knew came up to me and said, "I hear that you're looking into these animal mutilations." And I said, "That's right." And he said, "Why are you doing that?" He said, "All you're going to end up doing is hurting your credibility. Don't you know that this is just all foolish? There's nothing to it but predator."
 

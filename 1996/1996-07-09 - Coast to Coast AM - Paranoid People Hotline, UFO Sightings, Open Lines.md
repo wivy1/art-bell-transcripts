@@ -757,7 +757,7 @@ You have the stuff in your family. Some long term chronic ailment in your family
 Well, I've always enjoyed salt myself, and people warn me about it. You know.
 
 [00:50:33] Caller 10 (Terrence):  
-I would like to send you a copy of something that would if you tried it, your wife's asthma would be gone thirty days.
+I would like to send you a copy of something that would if you tried it, your wife's asthma would be gone 30 days.
 
 [00:50:41] Art Bell:  
 Send it along.
@@ -4151,7 +4151,7 @@ Yeah, yeah, yeah, yeah, yeah.
 And so they charged them with having what?
 
 [02:53:30] Caller 54 (Valerie):  
-Well, let's see. With the sixteen pieces, he had sixteen pieces scattered on the table.
+Well, let's see. With the 16 pieces, he had 16 pieces scattered on the table.
 
 [02:53:35] Art Bell:  
 So they charged them with having 16 guns.

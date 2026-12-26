@@ -278,13 +278,13 @@ Yeah, it was a one-time thing. Have never.
 You mean the pot smoking or the seeing of the rods?
 
 [00:33:06] Caller 2 (Al):  
-The rods. God, I haven't smoked pot in about twenty years ago.
+The rods. God, I haven't smoked pot in about 20 years ago.
 
 [00:33:10] Art Bell:  
-Twenty years.
+20 years.
 
 [00:33:11] Caller 2 (Al):  
-Twenty-two years ago.
+22 years ago.
 
 [00:33:12] Art Bell:  
 Twenty-two. Well, in the three years that you still smoked, you never saw him again.
@@ -1580,7 +1580,7 @@ Well, it was kind of funny. It was- Jose came up from New Mexico before he had m
 Uh huh.
 
 [01:41:09] James A. Peters:  
-And I wasn't able to attend that night because my daughter had a school function, and Galen Sharp, one of our section directors, bought the tape that Jose had at the time, which was on the Midway UFO sightings. And at the very end of the tape, he had a few clips of rods because it was kind of new, and he kind of stuck it on the end. And so Galen said, "Hey, tell me what you think of this." And so he puts the tape in the VCR. He fast-forwards all the UFO stuff to the very end, and he goes, "What do you think of this?" And of course, you know, my reaction is what a lot of people do at first is you know you think insect or bug or something, but there was still something a little different about it. And it was- well, when Jose moved up, he attended one of our state meetings, and I found out that he not only moved to Colorado, but he moved to the same city that I lived in Lakewood, and was only about ten minutes away.
+And I wasn't able to attend that night because my daughter had a school function, and Galen Sharp, one of our section directors, bought the tape that Jose had at the time, which was on the Midway UFO sightings. And at the very end of the tape, he had a few clips of rods because it was kind of new, and he kind of stuck it on the end. And so Galen said, "Hey, tell me what you think of this." And so he puts the tape in the VCR. He fast-forwards all the UFO stuff to the very end, and he goes, "What do you think of this?" And of course, you know, my reaction is what a lot of people do at first is you know you think insect or bug or something, but there was still something a little different about it. And it was- well, when Jose moved up, he attended one of our state meetings, and I found out that he not only moved to Colorado, but he moved to the same city that I lived in Lakewood, and was only about 10 minutes away.
 
 [01:42:00] Art Bell:  
 So now it's irresistible.
@@ -2843,7 +2843,7 @@ A ripple. Yeah, and they can. They said they've got a video where you can actual
 Yeah, it's just like somebody shot a bullet into the water. That's the kind of bubble trail you can see it break the surface and it leaves a bubble trail that streams behind it.
 
 [02:47:17] Caller 10 (Cindy):  
-Yeah, and also one other thing. I ten years ago, I don't see them as often as I used to, but I used to see quite a bit of movement out of the corner of my eye, you know, peripheral vision.
+Yeah, and also one other thing. I 10 years ago, I don't see them as often as I used to, but I used to see quite a bit of movement out of the corner of my eye, you know, peripheral vision.
 
 [02:47:27] Art Bell:  
 Yep.

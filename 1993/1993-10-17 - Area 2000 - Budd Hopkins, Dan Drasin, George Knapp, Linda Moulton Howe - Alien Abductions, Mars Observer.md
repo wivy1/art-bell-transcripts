@@ -760,7 +760,7 @@ And an extremely bright bright flash that filled the room, and I remember waitin
 Mm.
 
 [01:08:58] Caller 2:  
-So it repeated itself in about ten minutes, and I walked out and back, and I didn't hear a sound. Everything seemed normal, but it you know I don't particularly connect it with anything. I feel that I shouldn't really try to interpret it in any way.
+So it repeated itself in about 10 minutes, and I walked out and back, and I didn't hear a sound. Everything seemed normal, but it you know I don't particularly connect it with anything. I feel that I shouldn't really try to interpret it in any way.
 
 [01:09:20] Budd Hopkins:  
 And so, all right, you said you walked out the back.

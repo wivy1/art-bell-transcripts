@@ -332,7 +332,7 @@ Well, Lindsey, let me stop you right there. Let's take up the subject of vaccina
 [00:30:45] Lindsey Williams:  
 I am so glad that you ask about vaccinations, and I'm going to read it right from a reputable MD who is practicing today in Indiana. His doctor's name is Doctor W. B. Clark. He is a practicing MD. Now, this is not a homeopath. This is not a chiropractor. I have nothing against those. But this is a man who is a graduate of a medical school. I'm going to quote from his recent article.
 
-Cancer was practically unknown until compulsory vaccination with cowpox vaccine began to be introduced. I have had to deal with at least 200 cases of cancer, and I never saw a case of cancer in an unvaccinated person. And it continues during the 1950s and '60s. Billions of people were injected with the polio vaccine that was contaminated with SV40 virus, admitted to it by the way. Twenty years later, SV40 is considered a powerful trigger of HIV, the name given to AIDS. And isn't it quite interesting that 25 years later, AIDS appeared on the scene? Now the statistics that you asked for.
+Cancer was practically unknown until compulsory vaccination with cowpox vaccine began to be introduced. I have had to deal with at least 200 cases of cancer, and I never saw a case of cancer in an unvaccinated person. And it continues during the 1950s and '60s. Billions of people were injected with the polio vaccine that was contaminated with SV40 virus, admitted to it by the way. 20 years later, SV40 is considered a powerful trigger of HIV, the name given to AIDS. And isn't it quite interesting that 25 years later, AIDS appeared on the scene? Now the statistics that you asked for.
 
 [00:31:51] Art Bell:  
 Yes.
@@ -762,7 +762,7 @@ I've been given the runaround by the city, by the county, the Department of Ag. 
 No, it is for real. Don't let them tell you that it's a figment of your mind or imagination. And many doctors would be more than happy to help you know just how realistic it is because thousands of people have the same problem.
 
 [01:10:28] Caller 2 (Diana):  
-I've spent $3,000 and I've been to at least twelve different doctors, and I can't find one.
+I've spent $3,000 and I've been to at least 12 different doctors, and I can't find one.
 
 [01:10:32] Art Bell:  
 All right, ma'am. We're going to hold it there, Lindsey. As you well know, we must be careful, and we cannot do any- will not do any diagnosis on the air. You are not a doctor. You don't prescribe, and you cannot prescribe here on the air. And I want the audience to be careful not to put you in a position of even asking.

@@ -1150,7 +1150,7 @@ I have, I lost count after the mishlap dozen.
 All right. In your capacity, Frank, what is it you can tell us about what happened today that you think we should know, or what is yet to happen?
 
 [01:32:35] Frank Jones:  
-Well, I am fortunate enough to be the principal for ODC Consulting Limited. We have endeavored for twelve years to provide a very fine edge in tactical consulting, special operations, security, and training, not only domestically but around the world. We function in a number of roles and capacities to proactively head off threats of this type for our clients, and we consult for government entities, diplomatic entities, as well as corporate entities.
+Well, I am fortunate enough to be the principal for ODC Consulting Limited. We have endeavored for 12 years to provide a very fine edge in tactical consulting, special operations, security, and training, not only domestically but around the world. We function in a number of roles and capacities to proactively head off threats of this type for our clients, and we consult for government entities, diplomatic entities, as well as corporate entities.
 
 [01:33:09] Art Bell:  
 Well, then maybe you could you'd be in a great position then to tell everybody how it could possibly be, Frank, that this many people would be involved in this intricate an operation, and they pulled it off with knives and airplanes. I mean, how could that happen?

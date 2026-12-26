@@ -851,7 +851,7 @@ Mm-hmm. Think you heard that before? I guess. They came here, after World War II
 Sounds like they were promoting the idea of war.
 
 [00:56:13] Caller 1 (Steve):  
-Oh no, they knew the outcome. You know, you can use primitive computer projections now to get some idea of some things, and they used computer projections of an advanced kind to determine the best possible outcome, and that they controlled a situation where you'd have a standoff. They needed desperately to have a Cold War standoff for forty years. That was the plan.
+Oh no, they knew the outcome. You know, you can use primitive computer projections now to get some idea of some things, and they used computer projections of an advanced kind to determine the best possible outcome, and that they controlled a situation where you'd have a standoff. They needed desperately to have a Cold War standoff for 40 years. That was the plan.
 
 [00:56:36] Art Bell:  
 Why?

@@ -1048,7 +1048,7 @@ Well, I'll give you an example. The underwater images that we determined was act
 Right.
 
 [01:41:34] Ed Dames:  
-That's a matter of forty minutes. In forty minutes, that's a very simple target. Forty minutes. The cause of an airline crash. Yeah, I suppose it's two hours.
+That's a matter of 40 minutes. In 40 minutes, that's a very simple target. 40 minutes. The cause of an airline crash. Yeah, I suppose it's two hours.
 
 [01:41:45] Art Bell:  
 Two hours. Okay. Well, the underwater city thing is a classic RV target. So easiest of the bunch, huh?

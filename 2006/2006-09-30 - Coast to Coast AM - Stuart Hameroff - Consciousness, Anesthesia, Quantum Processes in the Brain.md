@@ -298,7 +298,7 @@ Well, thank you.
 So, that's right. Go ahead.
 
 [00:42:22] Stuart Hameroff:  
-Well, I was going to say, as you mentioned, I it's part of my clinical practice every day of putting people to sleep for surgery and then waking them up. But it's also something I've studied for thirty years or so.
+Well, I was going to say, as you mentioned, I it's part of my clinical practice every day of putting people to sleep for surgery and then waking them up. But it's also something I've studied for 30 years or so.
 
 [00:42:34] Art Bell:  
 The toughest question is, I think, the first question, and that is one that I ask so many guests that I have on the show, and that is, "What is consciousness? What is your personal definition of consciousness?"
@@ -748,7 +748,7 @@ Yes, we started that in '97 or so with a grant from the Fetzer Institute to star
 Well, speaking of respectability, how has the rest of the scientific community? I mean, there is still an awful lot of resistance to all of this, isn't there?
 
 [01:50:57] Stuart Hameroff:  
-Yes, and I get flak. You know, Roger Penrose and I put out this theory of consciousness, the orchestrated objective reduction theory. It's called it. Basically, in a nutshell, we think there's a type of quantum computation going on inside these structures called microtubules in the dendrites, and people can look at my website if they want the details. But we began to attract flak immediately from conventional philosophers and computational neuroscientists and computer people who want the brain to be equivalent to a classical computer and didn't like the idea of that there was a necessity for quantum computation. Even though we point out that classical computing ideas cannot even begin to account for the many of the issues about consciousness. So, it's been quite a contentious and interesting, I guess, twelve years or so of this consciousness studies business.
+Yes, and I get flak. You know, Roger Penrose and I put out this theory of consciousness, the orchestrated objective reduction theory. It's called it. Basically, in a nutshell, we think there's a type of quantum computation going on inside these structures called microtubules in the dendrites, and people can look at my website if they want the details. But we began to attract flak immediately from conventional philosophers and computational neuroscientists and computer people who want the brain to be equivalent to a classical computer and didn't like the idea of that there was a necessity for quantum computation. Even though we point out that classical computing ideas cannot even begin to account for the many of the issues about consciousness. So, it's been quite a contentious and interesting, I guess, 12 years or so of this consciousness studies business.
 
 [01:51:57] Art Bell:  
 Well, I can understand why they would be upset. For example, the computer people here in the world obviously think that they are approaching real artificial intelligence, and if what you believe is true, they're not, and they're not going to get there until they get a quantum computer.

@@ -1666,7 +1666,7 @@ Right. Exactly right. All right. West of the Rockies, you're on the air with Jef
 Hi. Good morning. I was just wondering if our grief for our loved ones that have died can keep them enmeshed here.
 
 [02:31:19] Jeffrey Wands:  
-Oh, absolutely. I mean, I tell people it's so so important. Before you even get to anyone like myself, you have to go through a grief process, and until you've gone through that loss, I mean, the one great thing that I think that's really happened in the last, you know, twenty years or so, you have so many opportunities to go to groups. There are, you know, forever family. There are groups from hospitals and local organizations that help you deal with the grief process. And I tell people you have to go through an element of either talking to your priest, or your rabbi, or a counselor before you even get to that point because that will hold the, you know, the departed ones up.
+Oh, absolutely. I mean, I tell people it's so so important. Before you even get to anyone like myself, you have to go through a grief process, and until you've gone through that loss, I mean, the one great thing that I think that's really happened in the last, you know, 20 years or so, you have so many opportunities to go to groups. There are, you know, forever family. There are groups from hospitals and local organizations that help you deal with the grief process. And I tell people you have to go through an element of either talking to your priest, or your rabbi, or a counselor before you even get to that point because that will hold the, you know, the departed ones up.
 
 [02:31:57] Caller 22:  
 Well, will our, I guess, the intensity of our grief for them make it worse?

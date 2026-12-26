@@ -146,7 +146,7 @@ Okay. One large white strobing light right in the center of it, while it hovered
 Ah, Peter.
 
 [00:16:56] Peter Davenport:  
-Yeah, it's very interesting. We're going to have these reports posted to our website, and many, many others. Probably about two hundred new reports. Probably on Sunday when our webmaster gets back in town, and people will be able to see with their own eyes what has been reported to us over our website in the recent past.
+Yeah, it's very interesting. We're going to have these reports posted to our website, and many, many others. Probably about 200 new reports. Probably on Sunday when our webmaster gets back in town, and people will be able to see with their own eyes what has been reported to us over our website in the recent past.
 
 [00:17:14] Art Bell:  
 All right. We are way short on time, so I'm going to say donations to the National UFO Reporting Center are welcome and needed. That's what keeps them alive, up there, folks. You would simply send a check, if you or a few bucks, to the National UFO Reporting Center, P.O. Box 45623, University Station, in Seattle, Washington, zip code 98145. And I'll repeat that one more time: the National UFO Reporting Center, P.O. Box 45623, University Station, Seattle, Washington, 98145. And if you have something going on immediately, happening now. There is a hotline number for you to call. It is area code 206-722-3000. It's good 24 hours a day. Peter isn't, but it is. That's area code 206-722-3000. Peter, as always, incredible. And the follow up on this, I would like to talk. If you can get one of those crew members to come on and do an interview, I'd like to do that.

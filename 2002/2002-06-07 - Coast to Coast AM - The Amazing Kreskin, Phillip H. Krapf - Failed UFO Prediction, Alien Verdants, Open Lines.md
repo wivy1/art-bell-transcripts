@@ -164,7 +164,7 @@ But I'd like to finish.
 Go ahead.
 
 [00:12:16] The Amazing Kreskin:  
-What happened was that the prediction also stated that the phenomena would take place between the quarter of ten and midnight. That was the time that I mentioned many many times, and I told the audience in the theater. Now you understand. When we went outside, there were about a thousand other people there who were partying and drunk and so forth. I mean, they didn't really. They were they weren't even with it. The audience.
+What happened was that the prediction also stated that the phenomena would take place between the quarter of ten and midnight. That was the time that I mentioned many many times, and I told the audience in the theater. Now you understand. When we went outside, there were about 1,000 other people there who were partying and drunk and so forth. I mean, they didn't really. They were they weren't even with it. The audience.
 
 [00:12:39] Art Bell:  
 Actually, there were thousands. There were other locations where people gathered.
@@ -496,7 +496,7 @@ Wait a minute! Wait a minute! Wait a minute! This, this is—this is way too goo
 Magic.
 
 [00:42:12] Art Bell:  
-Ah, good morning, everybody. How are you? My guest right now is Phillip Krapf, and you know, when somebody with the bona fides this man has comes with a story like this, wild as it may be, I think you all should listen, and I certainly am listening. I mean, this is a man who was right at the copy desk of the L.A. Times for twenty-five years, nothing but straight-on journalism, folks. A part of a Pulitzer Prize team. A wild story, yeah, pretty wild by you know straight news standards. But since when did we ever adhere to those here? Now once again, here is Phil Krapf. Phil, welcome back.
+Ah, good morning, everybody. How are you? My guest right now is Phillip Krapf, and you know, when somebody with the bona fides this man has comes with a story like this, wild as it may be, I think you all should listen, and I certainly am listening. I mean, this is a man who was right at the copy desk of the L.A. Times for 25 years, nothing but straight-on journalism, folks. A part of a Pulitzer Prize team. A wild story, yeah, pretty wild by you know straight news standards. But since when did we ever adhere to those here? Now once again, here is Phil Krapf. Phil, welcome back.
 
 [00:43:16] Phillip H. Krapf:  
 Oh, thanks, Art.
@@ -511,7 +511,7 @@ A real short version.
 Sure.
 
 [00:43:39] Phillip H. Krapf:  
-Real short version. Mainstream guy didn't believe in this stuff. Retired from the L.A. Times after thirty years in journalism. In ninety three, in ninety seven, I had my own experience that I had been reading about other people having experiences that I didn't believe. Now I was a believer.
+Real short version. Mainstream guy didn't believe in this stuff. Retired from the L.A. Times after 30 years in journalism. In ninety three, in ninety seven, I had my own experience that I had been reading about other people having experiences that I didn't believe. Now I was a believer.
 
 [00:43:58] Art Bell:  
 What happened to you?
@@ -1105,7 +1105,7 @@ Because I'm old.
 Yeah, exactly. Wise, old and wise, and great. I love to hear you, man. You have a good night.
 
 [01:21:02] Art Bell:  
-All right, thank you very much. Take care. Yeah, I mean, and that is what it boils down to. I have been doing this so long now. I've been actually doing talk radio. I've been trying to think. Twenty-five, twenty-five or thirty years straight on now. That's a long time to be doing talk radio, and I don't necessarily have a great deal of knowledge, but I have a great deal of experience, and that is seen by some to be wisdom. I'm not even sure it's wisdom. It's just a hell of a long time doing this kind of program. But I tell you, in George Noory, I hear the seeds of me about twenty years ago. That's my point. I'm Art Bell, and from the High Desert, this is Coast to Coast AM, raging through the nighttime.
+All right, thank you very much. Take care. Yeah, I mean, and that is what it boils down to. I have been doing this so long now. I've been actually doing talk radio. I've been trying to think. Twenty-five, twenty-five or thirty years straight on now. That's a long time to be doing talk radio, and I don't necessarily have a great deal of knowledge, but I have a great deal of experience, and that is seen by some to be wisdom. I'm not even sure it's wisdom. It's just a hell of a long time doing this kind of program. But I tell you, in George Noory, I hear the seeds of me about 20 years ago. That's my point. I'm Art Bell, and from the High Desert, this is Coast to Coast AM, raging through the nighttime.
 
 [01:22:34] Art Bell:  
 Good morning, everybody. It is a Friday night, Saturday morning. It is actually my favorite night of the week. In a lot of ways, we do a lot of very, very serious interview work during the rest of the week, and then come Friday night, Saturday morning. Usually, we just open up the lines and see what's out there. So anything, anybody with anything really unusual for us, an unusual story is always welcome here. Is welcome to pick up the phone and begin dialing. More of whatever is out there in a moment.
@@ -2321,10 +2321,10 @@ That insanity test.
 Yes.
 
 [02:25:52] Caller 23 (Brandy):  
-What was it you had to go sixty seconds?
+What was it you had to go 60 seconds?
 
 [02:25:55] Art Bell:  
-I believe it was sixty seconds. Call for you.
+I believe it was 60 seconds. Call for you.
 
 [02:25:58] Caller 23 (Brandy):  
 I got about six.

@@ -53,7 +53,7 @@ Well, I'm not sure either. I can't remember the figures, but it's terrible stuff
 Why?
 
 [00:11:05] Stan Deyo:  
-And of course, everyone's been hanging out for water. Our Perth water supply, which is for a million people in the city here, will probably go on restriction if we don't have a break in this drought fairly shortly. They've already made a public announcement to stand by for water restrictions. So Holly and I thought, right, you know, you don't grow much of anything hydroponics or otherwise. You don't have some water. So we went to the weather bureau here for Australia and figured out using some of their maps for 140 years of back information and figured out which areas of the country, even in the worst droughts, had water at least underground that was drinkable. And we selected that area over in Victoria, which is 3,250 kilometers from where we are at the moment.
+And of course, everyone's been hanging out for water. Our Perth water supply, which is for 1 million people in the city here, will probably go on restriction if we don't have a break in this drought fairly shortly. They've already made a public announcement to stand by for water restrictions. So Holly and I thought, right, you know, you don't grow much of anything hydroponics or otherwise. You don't have some water. So we went to the weather bureau here for Australia and figured out using some of their maps for 140 years of back information and figured out which areas of the country, even in the worst droughts, had water at least underground that was drinkable. And we selected that area over in Victoria, which is 3,250 kilometers from where we are at the moment.
 
 [00:11:51] Art Bell:  
 So that's going to be a very very big move for you.

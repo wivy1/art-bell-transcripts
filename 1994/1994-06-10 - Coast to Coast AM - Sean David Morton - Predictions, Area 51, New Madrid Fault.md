@@ -212,7 +212,7 @@ All right, Sean, hold that thought. It's a good cliffhanger point. We'll come ba
 Okay.
 
 [00:20:39] Art Bell:  
-All right, Sean Morton is our guest at the moment. We're talking about an area right adjacent to the point from which I broadcast here in the high desert. In other words, Area 51, just more or less over the hill, as it were. All right. We'll pause for local station business here at the bottom of the hour, and we'll come back Morton, and more about Area 51, and then predictions and what we can look forward to for the next thirty years in this country. We'll be back.
+All right, Sean Morton is our guest at the moment. We're talking about an area right adjacent to the point from which I broadcast here in the high desert. In other words, Area 51, just more or less over the hill, as it were. All right. We'll pause for local station business here at the bottom of the hour, and we'll come back Morton, and more about Area 51, and then predictions and what we can look forward to for the next 30 years in this country. We'll be back.
 
 [00:21:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
@@ -492,7 +492,7 @@ The New Madrid Fault, on the other on the on the other hand, has the potential o
 Yeah, it's got a big reputation for storing up the energy.
 
 [00:49:37] Sean David Morton:  
-Yes, and it hasn't gone for a long time, and very few people realize that the most that the biggest quake in continental U.S. history was the New Madrid Fault. As I said, about I think it was about sixty years ago. There was like an eight six.
+Yes, and it hasn't gone for a long time, and very few people realize that the most that the biggest quake in continental U.S. history was the New Madrid Fault. As I said, about I think it was about 60 years ago. There was like an eight six.
 
 [00:49:53] Art Bell:  
 Did it really cause the Mississippi to run backwards?
@@ -520,7 +520,7 @@ And at first, before I was writing the newsletter, I would write registered lett
 All right, I want to know a little bit about your background. You lived in a Tibetan monastery, and in fact, you lived in the Dalai Lama's compound, that's pretty wild stuff. How in the world did you get from that to where you are today?
 
 [00:52:35] Sean David Morton:  
-Well, it was it was a it was a very very long journey, and it's just always been it's always been for me a constant seeking for what I felt was spiritual truth and spiritual reality. I was raised a good Irish Catholic. My parents then became Lutherans, and then from the time I was about ten years old or so, I studied fundamentalist Christianity, basically taking apart the Bible in the original languages and actually going back to the church where I studied and completing a course to the satisfaction of the reverend there to actually get my degree in theology.
+Well, it was it was a it was a very very long journey, and it's just always been it's always been for me a constant seeking for what I felt was spiritual truth and spiritual reality. I was raised a good Irish Catholic. My parents then became Lutherans, and then from the time I was about 10 years old or so, I studied fundamentalist Christianity, basically taking apart the Bible in the original languages and actually going back to the church where I studied and completing a course to the satisfaction of the reverend there to actually get my degree in theology.
 
 [00:53:10] Sean David Morton:  
 And then I was in the business world for a long time, and I ran very popular nightclubs in Southern California, and I just I got really sick of it all. I just was finding that there was no that I wasn't getting the kind of spiritual fulfillment that I needed. That you know it was it was a very fast scene. It was a very fast lifestyle. A lot of beautiful women, and you know the whole Hollywood deal, which I just started to find completely vapid and vacuous.
@@ -866,7 +866,7 @@ All right, let me try and pin down exactly how you predicted the quake, Sean. In
 [01:22:10] Sean David Morton:  
 I because we got on the air so quickly here, I sent a whole stack of material to you, newsletters and what have you.
 
-I published my newsletter on the fifteenth of October, nineteen ninety-three, and I had said that we were beginning to enter a phase where you would see massive fires in a ring around L.A. County, and I named the cities where they would up in Malibu and all the way around in a ring to Laguna Beach, and that at that point once the fire started, you would then get approximately a sixty-day cycle, and then within sixty days we would have a major event in Southern California, and I pinpointed the quake as being Northridge because I saw that was where the ELF testing was going on.
+I published my newsletter on the fifteenth of October, nineteen ninety-three, and I had said that we were beginning to enter a phase where you would see massive fires in a ring around L.A. County, and I named the cities where they would up in Malibu and all the way around in a ring to Laguna Beach, and that at that point once the fire started, you would then get approximately a sixty-day cycle, and then within 60 days we would have a major event in Southern California, and I pinpointed the quake as being Northridge because I saw that was where the ELF testing was going on.
 
 [01:22:48] Art Bell:  
 Okay, that's in print. In other words, I can go someplace and with the materials you send me, I'll read that you're predicting a quake in the Northridge area.
@@ -938,7 +938,7 @@ I didn't. No, I don't. I didn't have anything to do with Vance's predictions at 
 [01:29:22] Sean David Morton:  
 Vance and I were getting very much the same things. Vance had some access to some very high level military information, which which I needed for some research that I was doing, and I wrote the book basically in an interview format with Vance.
 
-Now, as far as the fifty predictions that he's put out, they did predict a massive earthquake in Southern California in late 1993, and of course they well missed that prediction by 17 days, which is close enough for a spitting contest, as they say. They did back in 1990 predict the Gulf War. They did predict the that the major gun laws would be passed in 1994, so they've been. You know, I mean, they keep coming true one by one. And of course, the next thing that Vance was seeing, that I was seeing, a lot of other people are seeing, is the is a major eruption of Mount Rainier, as far as the New Madrid fault going. As I said, you have to watch as far as the New Madrid fault goes. I mean, let me give you a list of what I see happening, and this is a specifically since we're talking about these predictions.
+Now, as far as the 50 predictions that he's put out, they did predict a massive earthquake in Southern California in late 1993, and of course they well missed that prediction by 17 days, which is close enough for a spitting contest, as they say. They did back in 1990 predict the Gulf War. They did predict the that the major gun laws would be passed in 1994, so they've been. You know, I mean, they keep coming true one by one. And of course, the next thing that Vance was seeing, that I was seeing, a lot of other people are seeing, is the is a major eruption of Mount Rainier, as far as the New Madrid fault going. As I said, you have to watch as far as the New Madrid fault goes. I mean, let me give you a list of what I see happening, and this is a specifically since we're talking about these predictions.
 
 First off, only God knows when most of this stuff is actually going to happen. What I see is that I see I see chains of events, and I see that when one thing happens, that a number of other things other things occur.
 
@@ -1128,7 +1128,7 @@ And so he has a group in Hinterschmidrüti of about ninety people or so. He's wr
 And he's working on another book called I think the Book of OM. And he's just he's leading a very quiet life and you know living with a group of people who are around him and doing his writing, and he just came out with volume three of Message from the Pleiades, which Wendell Stevens has published about 5,000 copies of.
 
 [01:45:07] Caller 4 (Fritz):  
-Well, thanks so much for the information. I'm sure the UFO community someday will have to give him the respect. I mean, they really dumped on him for the last twenty years, but his day will come.
+Well, thanks so much for the information. I'm sure the UFO community someday will have to give him the respect. I mean, they really dumped on him for the last 20 years, but his day will come.
 
 [01:45:16] Sean David Morton:  
 Well, he's he suffered a lot of blows in the UFO community here because of a disagreement that he had with MUFON many years ago. MUFON had contracts signed to represent the Billy Meier case, or was going to sign contracts to represent Billy in the United States. Those contracts, because of rights disagreements between Billy and a number of American investigators, fell through.
@@ -2496,7 +2496,7 @@ And I certainly see a return of the spiritual leaders in Tibet after many of the
 All right.
 
 [03:06:27] Sean David Morton:  
-Twenty years.
+20 years.
 
 [03:06:28] Art Bell:  
 That's going to do it. Half hour mark. Right back.
@@ -2898,7 +2898,7 @@ And that's exactly what the coroner found was Koresh and his main band were all 
 All right, Sean, we're out of time. Okay. One more time, give them your phone number.
 
 [03:25:50] Sean David Morton:  
-Okay, just to wrap up, my telephone number is 310-217-7579. It's PRI, the Prophecy Research Institute for the Delphi Associates newsletter, the Millennium Factor, or the Gulf Breeze Prophecies. You can write to PRI at 2207 Hermosa Avenue, H E R M O S A, Hermosa Beach, California 90254. Art, you're a prince. Thank you so much for having me. I know I was only supposed to be on for like twenty minutes, and I really appreciate you having me on the show.
+Okay, just to wrap up, my telephone number is 310-217-7579. It's PRI, the Prophecy Research Institute for the Delphi Associates newsletter, the Millennium Factor, or the Gulf Breeze Prophecies. You can write to PRI at 2207 Hermosa Avenue, H E R M O S A, Hermosa Beach, California 90254. Art, you're a prince. Thank you so much for having me. I know I was only supposed to be on for like 20 minutes, and I really appreciate you having me on the show.
 
 [03:26:19] Art Bell:  
 Thanks, Sean. Take care.

@@ -1404,7 +1404,7 @@ Good morning, gentlemen. Art, William, uh, Learjet Tim from Cold Lake, Alberta, 
 Yes.
 
 [02:40:00] Caller 14 (Tim):  
-Twenty years of living on Canadian airbases. Well, I landed in Tribute Bay in my ultralight back in the '80s. Flew across from Comox, Cumberland,
+20 years of living on Canadian airbases. Well, I landed in Tribute Bay in my ultralight back in the '80s. Flew across from Comox, Cumberland,
 
 [02:40:09] William Thomas:  
 Sure.

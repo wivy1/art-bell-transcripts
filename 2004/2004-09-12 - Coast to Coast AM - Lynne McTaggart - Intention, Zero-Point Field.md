@@ -733,7 +733,7 @@ Hi, Art. I'm in London.
 In London? Yeah,
 
 [00:46:51] Lynne McTaggart:  
-Yeah. I'm in Wimbledon. We're about ten minutes from the tennis courts.
+Yeah. I'm in Wimbledon. We're about 10 minutes from the tennis courts.
 
 [00:46:55] Art Bell:  
 It's remarkable, Lynne. We've got a better connection right now than I get with many who are right here, close by, and it's wonderful to have you. I love the title of your book. How'd you come up with that? The field.

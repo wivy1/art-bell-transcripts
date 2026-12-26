@@ -613,7 +613,7 @@ I know.
 So
 
 [00:49:45] Art Bell:  
-I know nothing's going to benefit us. Not only that, but here we are sending 22 billion dollars to the Russians to feed their people, and they're using money to end the night time with a hundred satellites. Now that's got to be very expensive.
+I know nothing's going to benefit us. Not only that, but here we are sending 22 billion dollars to the Russians to feed their people, and they're using money to end the night time with 100 satellites. Now that's got to be very expensive.
 
 [00:49:58] Alex Collier:  
 You would think so. I mean, I would think it'd be a hell of a lot more money to put those things up than to pay for lights, you know, street lights in Siberia where nobody lives.
@@ -628,7 +628,7 @@ Oh yeah,
 That is true, huh?
 
 [00:50:40] Alex Collier:  
-Oh yes, sir. It sure is. And you know, we're about to come out of the age of denial, I should say. You know, there's a lot going on, and there's going to be a lot going on. The bubble is about to burst. The conspiracy to keep all of us in the dark to hide our genetic past, our ancient past, is about to come to an end, and you know I have tried for ten years to educate people on a grassroots level about what's really been going on. At least what I've been taught.
+Oh yes, sir. It sure is. And you know, we're about to come out of the age of denial, I should say. You know, there's a lot going on, and there's going to be a lot going on. The bubble is about to burst. The conspiracy to keep all of us in the dark to hide our genetic past, our ancient past, is about to come to an end, and you know I have tried for 10 years to educate people on a grassroots level about what's really been going on. At least what I've been taught.
 
 [00:51:18] Art Bell:  
 All right, that's a great tease. See, I chewed up the half hour, so hold on. We'll get into the meat of all this when we come back in a moment. Alex Collier is my guest, and did you hear what he said? That all of this secrecy, all of this cover up, is about to come to an end. Hmm. I wonder if we can take it. I'm Art Bell, and this is Coast to Coast AM.
@@ -1300,7 +1300,7 @@ They puzzle after creation that precedes them, and they refer to it as the isnes
 The what?
 
 [01:48:09] Alex Collier:  
-Isness. They call it the isness. In other words, in relaying it to me, they would they refer to it as the isness. We call it God. There is a force, an energy, a consciousness that literally created the space which we call our universe, which is multidimensional, which according to the Andromedans has over a hundred trillion galaxies in it.
+Isness. They call it the isness. In other words, in relaying it to me, they would they refer to it as the isness. We call it God. There is a force, an energy, a consciousness that literally created the space which we call our universe, which is multidimensional, which according to the Andromedans has over 100 trillion galaxies in it.
 
 [01:48:38] Art Bell:  
 You know, there are many who are going to say that what you are saying is heresy. What you are saying, you have been misled. If you are not lying, then you are dealing with representatives of Satan.

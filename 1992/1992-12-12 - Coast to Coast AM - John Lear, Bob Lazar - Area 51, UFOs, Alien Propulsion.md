@@ -297,7 +297,7 @@ I don't remember that specific one, but there have occasionally been reports lik
 All right. What does John know? It goes on in the fax about the daily visit of a UFO in Mexico City. It's been going on for a couple of years now, and the only TV show to air this has been Sightings. What gives? Does he know why the news media has been kept quiet about this one.
 
 [00:39:02] John Lear:  
-I don't think. Again, I don't think the news media is kept quiet. There's certainly a lot of film where it started is about six months ago. There was an eclipse of the sun that could be viewed from Mexico City, and it just happened. Everybody had his video camera out filming the eclipse of the sun. Well, for some reason, there happened to be a lot of flying saucers out, and they got tremendous shots of these things. There was over a hundred videotapes collected by Lee Elders, who went down there and started contacting everybody that had them. He worked with the essentially the Mike Wallace of the 60 Minutes of Mexico, and they collected this, brought it back, and put it on Sightings. But as far as major networks, you know what you want them to do. Say, you know, here's a flying saucer. It's been seen in Mexico City. You know.
+I don't think. Again, I don't think the news media is kept quiet. There's certainly a lot of film where it started is about six months ago. There was an eclipse of the sun that could be viewed from Mexico City, and it just happened. Everybody had his video camera out filming the eclipse of the sun. Well, for some reason, there happened to be a lot of flying saucers out, and they got tremendous shots of these things. There was over 100 videotapes collected by Lee Elders, who went down there and started contacting everybody that had them. He worked with the essentially the Mike Wallace of the 60 Minutes of Mexico, and they collected this, brought it back, and put it on Sightings. But as far as major networks, you know what you want them to do. Say, you know, here's a flying saucer. It's been seen in Mexico City. You know.
 
 [00:39:53] Art Bell:  
 Well, you know what I do. In other words, the major networks have never really dealt with this subject seriously. They always do it with a little smile or a chuckle or something. There's never been a good network level investigation of all this. There was one, we both recall, but I did. I only viewed it as kind of mediocre. They've really never done a hard news look at this story. Why not?
@@ -3204,7 +3204,7 @@ Okay, I think that as far as the aliens go, until they come and have direct comm
 Thank you. Well, all right. That's actually almost a good question, John.
 
 [04:02:11] John Lear:  
-The caller was talking about technology that the public knows about, right? What the government has. Our technology base runs approximately thirty years ahead of what the public knows.
+The caller was talking about technology that the public knows about, right? What the government has. Our technology base runs approximately 30 years ahead of what the public knows.
 
 [04:02:22] Art Bell:  
 So there you go, sir. John, we'll be right back with yet a bit more. Stay right there. This is the CBC and BRN Radio Network.

@@ -1908,7 +1908,7 @@ Yes, thank you.
 You're the well, you're the best radio host, and I love you. It's awesome.
 
 [01:37:18] Art Bell:  
-All right, thank you. Look, that is such a false flag four times now. If you're going to call the I hate Art Bell line, for God's sakes, get up a little bit of real hate. Put some pizzazz into it. Don't use it just as a reason to get through. Yeah, I know it's easier to get through. And by the way, we will do during the last 10 minutes of the show tonight. People are asking for it. I've been doing it, so tonight we will do Fast Blast during about the last ten minutes. And that means everybody gets to call. You get about 10 seconds if you're lucky on the air. Maybe a sentence. I felt I should explain Fast Blast. Maybe a sentence. So if you have something you want to get across and it's really important, form it into a single sentence and get ready to say it during Fast Blast. All right, let's go to Kennewick. I think Washington. Hello.
+All right, thank you. Look, that is such a false flag four times now. If you're going to call the I hate Art Bell line, for God's sakes, get up a little bit of real hate. Put some pizzazz into it. Don't use it just as a reason to get through. Yeah, I know it's easier to get through. And by the way, we will do during the last 10 minutes of the show tonight. People are asking for it. I've been doing it, so tonight we will do Fast Blast during about the last 10 minutes. And that means everybody gets to call. You get about 10 seconds if you're lucky on the air. Maybe a sentence. I felt I should explain Fast Blast. Maybe a sentence. So if you have something you want to get across and it's really important, form it into a single sentence and get ready to say it during Fast Blast. All right, let's go to Kennewick. I think Washington. Hello.
 
 [01:38:18] Caller 21:  
 Teecha chaka no Wookiee, boon wanna teepi Art Bell. Ho, ho, ho, ho, ho!
@@ -2073,7 +2073,7 @@ Yes.
 How many plants would you say you have?
 
 [01:45:07] Caller 22 (Cynthia):  
-I don't have as much as I used to, but before I had kids, I had over a hundred plants in my apartment.
+I don't have as much as I used to, but before I had kids, I had over 100 plants in my apartment.
 
 [01:45:12] Art Bell:  
 A hundred in an apartment.

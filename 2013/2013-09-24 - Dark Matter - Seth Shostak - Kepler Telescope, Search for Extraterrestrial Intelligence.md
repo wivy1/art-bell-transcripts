@@ -1395,7 +1395,7 @@ Yeah, well, I think Donna's hit on the reason we haven't found a signal, or at l
 Okay. She also asked how much of the Allen Array has been completed and when will it be finished?
 
 [02:31:46] Seth Shostak:  
-Yeah. You know, I didn't answer her second question. How long will it take to do the entire sky? That depends mostly on money. Actually, if you had enough money, you could do certainly. You could look in almost all directions in the next several decades. You could look at a million stars in the next two dozen years. That's for sure. The Allen Telescope Array currently has 42 antennas. The design goal was 350. Money. It's just a money thing. If
+Yeah. You know, I didn't answer her second question. How long will it take to do the entire sky? That depends mostly on money. Actually, if you had enough money, you could do certainly. You could look in almost all directions in the next several decades. You could look at 1 million stars in the next two dozen years. That's for sure. The Allen Telescope Array currently has 42 antennas. The design goal was 350. Money. It's just a money thing. If
 
 [02:32:13] Art Bell:  
 Money, money, money.

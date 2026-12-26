@@ -524,7 +524,7 @@ Yeah, I realize the canaries are dropping like flies. I realize that we've got g
 Right. So then, when does it get better?
 
 [00:26:11] Caller 3:  
-The better part is around the corner, and I would say maybe in ten years, what I saw was something that flashed upon me.
+The better part is around the corner, and I would say maybe in 10 years, what I saw was something that flashed upon me.
 
 [00:26:18] Art Bell:  
 So you didn't actually then you didn't really travel in time. You saw ahead in time is what you did.
@@ -1247,7 +1247,7 @@ Well, again, what happens is to early on. Well, to maintain the field, as I ment
 You know, I understand radiation. Is the laser the modulating agent?
 
 [01:05:15] David Anderson:  
-The laser is used. We need a certain amount of energy in the field to maintain it, and that's what the lasers are used to do. Our first model our first actually our first model of our time warp field generator was included three lasers and one we call it an injector sensor array. Our current model we're using right now has twelve lasers and six injector sensor arrays on it. So we actually have twelve lasers that are used to maintain and modulate the field.
+The laser is used. We need a certain amount of energy in the field to maintain it, and that's what the lasers are used to do. Our first model our first actually our first model of our time warp field generator was included three lasers and one we call it an injector sensor array. Our current model we're using right now has 12 lasers and six injector sensor arrays on it. So we actually have 12 lasers that are used to maintain and modulate the field.
 
 [01:05:50] Art Bell:  
 To create such a field, Doctor, are there do you have any concerns about safety? Has that occurred to you as you've been moving through this obvious, this incredible experimentation that I think nobody knew about until now.

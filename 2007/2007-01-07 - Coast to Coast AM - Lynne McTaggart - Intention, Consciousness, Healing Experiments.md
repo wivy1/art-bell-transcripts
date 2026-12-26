@@ -915,7 +915,7 @@ And of course, nine eleven.
 Nine eleven, the biggest shift of all. So these are, but these are again, are lots of people thinking the same thought, but not making an intention to change. And so my intention experiment is really to start looking at you know intention to change and what we you know what we can do with it.
 
 [01:56:36] Art Bell:  
-All right. Well, what what blew me away about the nine eleven measurements at Princeton were that it occurred about 30 minutes before the actual event. And I've been running that through my head and running that through my head. I guess we all know the quantum world defies time as we understand it. How does that settle out with you? The fact that this great spike occurred just before, time-wise, thirty minutes before the actual event.
+All right. Well, what what blew me away about the nine eleven measurements at Princeton were that it occurred about 30 minutes before the actual event. And I've been running that through my head and running that through my head. I guess we all know the quantum world defies time as we understand it. How does that settle out with you? The fact that this great spike occurred just before, time-wise, 30 minutes before the actual event.
 
 [01:57:07] Lynne McTaggart:  
 There's a lot of evidence, Art, that we have an anticipatory effect here. When we're picking up news and bad news, we pick it up early, and they found that with a lot of studies, it's like you hear this signal early. There's no, there's no question that there's good evidence for precognition, is what they call it.

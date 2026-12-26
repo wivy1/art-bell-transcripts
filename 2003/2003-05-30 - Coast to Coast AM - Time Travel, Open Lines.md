@@ -70,7 +70,7 @@ Oh, no.
 Yes, it is. Okay.
 
 [00:25:56] Caller 1 (Steve):  
-And as this progressed through my lifetime, I am now pushing sixty years old.
+And as this progressed through my lifetime, I am now pushing 60 years old.
 
 [00:26:03] Art Bell:  
 You don't sound it. You don't sound it.
@@ -130,7 +130,7 @@ Feedback. Okay, there it is.
 Another subject.
 
 [00:27:17] Caller 1 (Steve):  
-Yes, there we go. Now I got. Okay, thank you. Yeah, well, the reason why I know this was time travel was because as I progressed through this dream over the last fifty-two years, because like I said, I'm pushing sixty.
+Yes, there we go. Now I got. Okay, thank you. Yeah, well, the reason why I know this was time travel was because as I progressed through this dream over the last 52 years, because like I said, I'm pushing sixty.
 
 [00:27:32] Art Bell:  
 Yeah, we don't have a lot of time. And I'm taking up, so we got to get to it here.
@@ -2117,7 +2117,7 @@ And actually, another couple was there.
 Okay, okay. Yeah, you put birds in.
 
 [02:12:08] Caller 22:  
-And he started up a generator, and it made a horrific noise, and it was like a lightning bolt. It was something that I can't even describe. I couldn't even see for about ten seconds after it, after it illuminated the in the corner of the backyard.
+And he started up a generator, and it made a horrific noise, and it was like a lightning bolt. It was something that I can't even describe. I couldn't even see for about 10 seconds after it, after it illuminated the in the corner of the backyard.
 
 [02:12:28] Caller 22:  
 Huh. And I thought it was a trick. I thought it was a magic trick, and I laughed. I thought this is fantastic. He's a magician.
@@ -2417,7 +2417,7 @@ She was talking about objects like not working and things like that.
 Yes.
 
 [02:22:47] Caller 23 (Vicky):  
-Well, I've been into Wicca for about thirty years, and there are just just for anyone's knowledge, there are practices you can do to ground that energy so that it won't affect, you know, objects. Some people it happens anyway, but if it is a result of ritual, there are things you can do in a meditative state.
+Well, I've been into Wicca for about 30 years, and there are just just for anyone's knowledge, there are practices you can do to ground that energy so that it won't affect, you know, objects. Some people it happens anyway, but if it is a result of ritual, there are things you can do in a meditative state.
 
 [02:23:11] Art Bell:  
 Yeah. Well, if anybody like that ever gets around me, I'm wrapping her up in ground. Yeah,
@@ -2540,7 +2540,7 @@ Right.
 Yes, sir. What's up?
 
 [02:30:06] Caller 25 (Phil):  
-Well, about forty-four years ago, I took a short time trip as a result of an accident.
+Well, about 44 years ago, I took a short time trip as a result of an accident.
 
 [02:30:13] Art Bell:  
 What kind of accident?

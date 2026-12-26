@@ -131,7 +131,7 @@ Right, Father, have you ever- in how long have you been a priest now? How many y
 Thirty-two years.
 
 [00:22:02] Art Bell:  
-Thirty-two years. In that time, have you ever had weak moments in your own faith, or have you felt your faith challenged? That's a hard question. You can say I'd rather not answer that.
+32 years. In that time, have you ever had weak moments in your own faith, or have you felt your faith challenged? That's a hard question. You can say I'd rather not answer that.
 
 [00:22:17] Michael Maginot:  
 Yeah, I mean there are always challenges, but I don't think anything that was really. I guess that probably the biggest time would have been when I did leave the seminary. There was I had a girlfriend, and so I left the seminary my sophomore year in college, and so I had to deal with that, and but I did come, you know, and ended up seeing that no, I was called to be a priest, and came back, but that was a difficult time.
@@ -830,7 +830,7 @@ Some things I'm prohibited, but the first exorcist. First of all, what the exorc
 Okay.
 
 [01:43:12] Michael Maginot:  
-And so I did that, and mainly the sign for Latoya was, you know, she would convulse when I put the crucifix on her. So when we got to that part of the rite on doing that, she would convulse. And what you're trying to do is to aggravate it so that it would leave or weaken it so that it would dissipate. But one thing you don't want it to do is to be consistent because it's not bothering it that much and you're actually hurting the person. And that's what was kind of happening during the minor rite of exorcism. I put the crucifix on her head. I probably keep it there maybe for thirty seconds or so, and there was no change. She was continual convulsion. Then I would take it off, and then she would stop. I did that three times, and it was the same. So it really was not effective.
+And so I did that, and mainly the sign for Latoya was, you know, she would convulse when I put the crucifix on her. So when we got to that part of the rite on doing that, she would convulse. And what you're trying to do is to aggravate it so that it would leave or weaken it so that it would dissipate. But one thing you don't want it to do is to be consistent because it's not bothering it that much and you're actually hurting the person. And that's what was kind of happening during the minor rite of exorcism. I put the crucifix on her head. I probably keep it there maybe for 30 seconds or so, and there was no change. She was continual convulsion. Then I would take it off, and then she would stop. I did that three times, and it was the same. So it really was not effective.
 
 [01:44:13] Art Bell:  
 Father, you're going to have to excuse me, but I've only seen movies, and in the movies they use holy water.

@@ -437,7 +437,7 @@ Well, obviously, and if they can possibly fix, as I said, they may have backup c
 Richard, we're building a new space station. The shuttle is pretty old stuff now.
 
 [00:46:38] Richard C. Hoagland:  
-Twenty-five years.
+25 years.
 
 [00:46:40] Art Bell:  
 Shouldn't we be building the next gen? What is the next generation, and where is it? Where is it? Is being developed, or what?
@@ -3386,7 +3386,7 @@ Not to mention everywhere else.
 But okay, aren't there always going to be hungry babies and hungry people and homeless people? I mean, there has to be.
 
 [03:45:39] Caller 27 (Brandi):  
-I mean, are our priorities completely skewed? I mean, this is what I'm. I've been for ten years. I've been fighting.
+I mean, are our priorities completely skewed? I mean, this is what I'm. I've been for 10 years. I've been fighting.
 
 [03:45:45] Art Bell:  
 Let me tell you this: in our society here in America, there are always going to be homeless people. Always, as long as America is what it is, which is a place where you're required to go out and work your way through life, there are going to be some people who choose not to work their way through life.

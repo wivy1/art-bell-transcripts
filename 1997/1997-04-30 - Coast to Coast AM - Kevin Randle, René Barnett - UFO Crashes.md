@@ -562,7 +562,7 @@ Well, the the Randle report is looking at UFO investigations in the 1990s and ho
 Yeah, but what's driving me nuts is they've done the analysis of Art's Parts, and we know enough. I mean, we've been underway with this for over a year now. It went to Carnegie, it re-radiated, and I forget. I'd have to get the report. Sixty times the amount of radiation that should have been coming from it. They at Carnegie in Washington, they've documented that for us. We paid for it, and nobody has been able to duplicate it. Nobody understands it. It's absolutely anomalous. But where have we gone with it? I mean, why hasn't somebody come and said, " My God, you've got something here, some hard physical evidence. It really is but they haven't.
 
 [00:53:17] Kevin Randle:  
-I think we take a look at the news media as a responsible entity, or or the scientific community. We have an awful lot of people out there who have spent their careers building their credibility, and they don't want to lose their credibility by investigating flying saucers for crying out loud. You're not telling me you believe in those little green men, are you? And that and what we see is when a story is assigned to a reporter about UFOs, we always find the reporter finding the the most un uncredible person to talk to. Like the Operation Right to Know did their march in Washington, and the reporters interviewed the lady who had manifested herself on sixteen alien spacecraft.
+I think we take a look at the news media as a responsible entity, or or the scientific community. We have an awful lot of people out there who have spent their careers building their credibility, and they don't want to lose their credibility by investigating flying saucers for crying out loud. You're not telling me you believe in those little green men, are you? And that and what we see is when a story is assigned to a reporter about UFOs, we always find the reporter finding the the most un uncredible person to talk to. Like the Operation Right to Know did their march in Washington, and the reporters interviewed the lady who had manifested herself on 16 alien spacecraft.
 
 [00:54:03] Art Bell:  
 They're going to go for somebody with a metal hat, a little twirly thing.
@@ -583,7 +583,7 @@ Eight two five five east of the Rockies at 1-800-825-5033. 1-800-825-5033. This 
 It is, and we're about to open the lines and let you ask Randle if you would like. He's been investigating UFOs a long time, so if you have a question, come now. All right, back now to Kevin Randle. Let us talk for a second about Heaven's Gate and the 39 suicides in Rancho Santa Fe. When that story broke, Kevin, most folks decided they were going to blame me because we had had Courtney Brown on and a series of photographs showing an apparent anomaly behind Hale-Bopp, which we of course proved to be a hoax long before the suicides. But never mind that. The press decided several things. They decided that they were going to make this story about UFOs, no matter what, despite the suicide note saying that whether or not there's a companion is irrelevant. Despite the fact that they've been going after it 22 years, despite all kinds of facts, like they said that the marker was the comet, all the rest of it. If you do just a little bit of due diligence and research into what was going on with that cult, you would have come up with a very different story. But that is not what the American press wanted. By God, they were going to have their UFO equals suicide story, no matter what. And I wonder if you kind of had the same take on it.
 
 [00:57:47] Kevin Randle:  
-You know, in twenty years ago, Applewhite and the cult came by my house.
+You know, in 20 years ago, Applewhite and the cult came by my house.
 
 [00:57:52] Art Bell:  
 Really?
@@ -1513,7 +1513,7 @@ Surely, there was a radio talk show I was listening to in 1979 on WLWL in Cincin
 [02:06:26] Caller 15:  
 Right?
 
-And a gentleman called in said in the early 1970s at a drive-in theater. I don't know if this was on a Friday or Saturday night, but there was approximately 200 people there, and this flying saucer just all of a sudden appeared out of nowhere and was flying all over the place like it'd go down a block and it'd fly back and then it go back down two blocks and fly back. But thirty minutes. Was you ever aware of this incident?
+And a gentleman called in said in the early 1970s at a drive-in theater. I don't know if this was on a Friday or Saturday night, but there was approximately 200 people there, and this flying saucer just all of a sudden appeared out of nowhere and was flying all over the place like it'd go down a block and it'd fly back and then it go back down two blocks and fly back. But 30 minutes. Was you ever aware of this incident?
 
 [02:06:51] Kevin Randle:  
 Not that one specifically, but I've heard similar things. A UFO made an appearance over a football game and 80,000 people saw it.

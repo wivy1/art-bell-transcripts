@@ -661,7 +661,7 @@ Yeah.
 That what was actually happening 10 years ago wouldn't necessarily be happening when you arrived in the machine?
 
 [01:13:24] Fred Alan Wolf:  
-When you go back 10 years in the machine and come out of the machine ten years younger,
+When you go back 10 years in the machine and come out of the machine 10 years younger,
 
 [01:13:29] Art Bell:  
 You might be in a different reality?
@@ -712,10 +712,10 @@ No.
 Well,
 
 [01:15:33] Art Bell:  
-In other words, what I guess I'm going to ask again: you would be transported into the past ten years. You would be-
+In other words, what I guess I'm going to ask again: you would be transported into the past 10 years. You would be-
 
 [01:15:42] Art Bell:  
-You would be ten years younger.
+You would be 10 years younger.
 
 [01:15:44] Fred Alan Wolf:  
 You sit in the thing, and you transport. You would go. You would get younger.
@@ -739,7 +739,7 @@ Yeah.
 And you could be in there for 10 minutes and come out ten years younger. And people will look at you and say, "Well, gee whiz, he's really changed." And they would have been 10 minutes older.
 
 [01:16:14] Art Bell:  
-They would only be ten minutes older?
+They would only be 10 minutes older?
 
 [01:16:17] Fred Alan Wolf:  
 If you were in for ten minutes, and during that ten minutes you went back in time 10 years.
@@ -751,7 +751,7 @@ Wait, wait, wait! I do have to grasp this. You go back 10 years.
 Yeah.
 
 [01:16:26] Art Bell:  
-So you're ten years younger, and but when you walk out, you're walking into the current timeline, or you
+So you're 10 years younger, and but when you walk out, you're walking into the current timeline, or you
 
 [01:16:32] Fred Alan Wolf:  
 No, current timeline. Nothing happens outside the machine.
@@ -763,13 +763,13 @@ So you're-
 Everything happens inside.
 
 [01:16:36] Art Bell:  
-Okay, so you're telling me you don't actually go back and begin to experience what happened 10 years ago. You just get ten years younger.
+Okay, so you're telling me you don't actually go back and begin to experience what happened 10 years ago. You just get 10 years younger.
 
 [01:16:43] Fred Alan Wolf:  
 That's different. Now let's talk about what you're experiencing in the machine as you're traveling back. You're also getting younger, and you're losing cognizance. Possibly, I'm not sure about this yet. That's got to be worked out. You may be losing cognizance of where you've been. You may actually start not only getting younger, but forgetting where you've come from. That's another possibility. I mean, you're actually wiping out. You could be wiping out memory.
 
 [01:17:09] Art Bell:  
-Ten years. Ten years of memory.
+10 years. 10 years of memory.
 
 [01:17:11] Fred Alan Wolf:  
 The 10 years, right? You may go back to a pre- So might, you know, get dumber. Certain fronts,

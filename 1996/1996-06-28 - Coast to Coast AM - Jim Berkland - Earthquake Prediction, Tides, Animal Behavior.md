@@ -248,7 +248,7 @@ Yes,
 Which is the second full moon in a single month, and it's only eight hours, I guess it's eighteen hours away from the closest approach of the moon for the last six months.
 
 [00:18:53] Art Bell:  
-Eighteen hours.
+18 hours.
 
 [00:18:53] Jim Berkland:  
 And this is producing tides all up and down the coast that will be the highest of the year, and the tide changes from high to low in just a six-hour period, and as this water comes sweeping up the estuaries and the bays, each foot of water weighs nearly 1,000,000 tons per square mile.
@@ -1450,7 +1450,7 @@ It can't happen here. We've heard that before. Yeah,
 And it did.
 
 [01:38:21] Jim Berkland:  
-Yes, yeah. Again, skepticism is the word of the day. We every earthquake is unique, and every earthquake is a learning experience, and our safety measures are about ten years behind Mother Nature. We came up with the the Field Act, which in California is the probably the single greatest safety act in seismic matters that ever occurred. And it followed the Long Beach earthquake of 1933, which occurred on March 10th on the day of the eclipse of the moon. And in researching that a few years ago in some old newspapers, I saw some startling information.
+Yes, yeah. Again, skepticism is the word of the day. We every earthquake is unique, and every earthquake is a learning experience, and our safety measures are about 10 years behind Mother Nature. We came up with the the Field Act, which in California is the probably the single greatest safety act in seismic matters that ever occurred. And it followed the Long Beach earthquake of 1933, which occurred on March 10th on the day of the eclipse of the moon. And in researching that a few years ago in some old newspapers, I saw some startling information.
 
 [01:39:07] Art Bell:  
 They
@@ -2042,7 +2042,7 @@ At least three.
 L.A., San Francisco area, and Washington near Seattle, in the in this period between now and July 6th, so that's really sticking your neck out.
 
 [02:13:35] Jim Berkland:  
-Sure. Well, I've been doing it monthly, but this one just happens to be the most probable. See, the the when the window is really transparent like this one with extremely high tides, the record tides of the year, the probabilities go up, but not necessarily the magnitudes. But if there are other indications as to the magnitudes, for example, if we saw a hundred missing dogs here instead of what I see now, 38, which is the highest in a couple of months, if I saw a hundred missing dogs, then boy, I would be calling every person that's called me in the past with all of these 50 different methods to try to pin down just where and how big. There be no doubt in my mind that something big was in the offing. Now, to show how this works in the lost and found column, the maximum number of missing dogs in the Mercury News ever was was July 9th, 1980, when there were eighty eight missing dogs in the ads. And then in 1982, on July 9th, there were eighty five missing dogs, but there was no quake to account for that. But the previous week, we know what happened to the dogs. They their senses were assailed by tremendous phenomenon called Independence Day, and it's just
+Sure. Well, I've been doing it monthly, but this one just happens to be the most probable. See, the the when the window is really transparent like this one with extremely high tides, the record tides of the year, the probabilities go up, but not necessarily the magnitudes. But if there are other indications as to the magnitudes, for example, if we saw 100 missing dogs here instead of what I see now, 38, which is the highest in a couple of months, if I saw 100 missing dogs, then boy, I would be calling every person that's called me in the past with all of these 50 different methods to try to pin down just where and how big. There be no doubt in my mind that something big was in the offing. Now, to show how this works in the lost and found column, the maximum number of missing dogs in the Mercury News ever was was July 9th, 1980, when there were 88 missing dogs in the ads. And then in 1982, on July 9th, there were 85 missing dogs, but there was no quake to account for that. But the previous week, we know what happened to the dogs. They their senses were assailed by tremendous phenomenon called Independence Day, and it's just
 
 [02:14:53] Art Bell:  
 like that's right. All the all the firecrackers.

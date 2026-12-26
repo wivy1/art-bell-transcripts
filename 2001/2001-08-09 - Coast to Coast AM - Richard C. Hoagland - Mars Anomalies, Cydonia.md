@@ -38,7 +38,7 @@ I remember you said you liked stories like that. Well, I've got the original guy
 Wait, wait, wait. Wait, wait. Hold. Sitting on a bicycle?
 
 [00:08:18] Caller 1:  
-On a bicycle tire. On a bicycle tire. Right, and it was suspended by about twenty weather balloons.
+On a bicycle tire. On a bicycle tire. Right, and it was suspended by about 20 weather balloons.
 
 [00:08:24] Art Bell:  
 Now, was this bicycle tire horizontal, allowing him to sit in it?
@@ -47,7 +47,7 @@ Now, was this bicycle tire horizontal, allowing him to sit in it?
 Yeah, he was sitting horizontally. Yeah.
 
 [00:08:31] Art Bell:  
-Suspended by twenty weather balloons.
+Suspended by 20 weather balloons.
 
 [00:08:33] Caller 1:  
 Yep.
@@ -119,7 +119,7 @@ Oh sure, yeah,
 And they had big full page spreads with him. They had an article in them, you know, two or three page article about the guy.
 
 [00:10:38] Art Bell:  
-You know, it's something I'd be tempted. I actually would love to try it myself. You figure it would take about twenty weather balloons, huh?
+You know, it's something I'd be tempted. I actually would love to try it myself. You figure it would take about 20 weather balloons, huh?
 
 [00:10:47] Caller 1:  
 Well, he's I don't remember not twenty years. So, and the thing of it is now I'd love to know whatever happened to the guy. He'd be a guy in his seventies probably now. And the Albany papers would have a story on it, or the Schenectady papers, New York, and probably

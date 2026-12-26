@@ -1669,7 +1669,7 @@ Then obviously everybody's telling some degree of the truth.
 Or collaborated.
 
 [02:26:42] William Louis McDonald:  
-But yet, some of these people either hadn't seen each other in fifty years or had never met.
+But yet, some of these people either hadn't seen each other in 50 years or had never met.
 
 [02:26:47] Art Bell:  
 Okay. On that note, east of the Rockies, you're on the air with Bill McDonald.

@@ -209,7 +209,7 @@ Yeah, see, that's a while ago.
 Yeah.
 
 [00:27:42] Art Bell:  
-Ten years ago now.
+10 years ago now.
 
 [00:27:44] Caller 4 (Red):  
 Well, according to the book, it involves a destroyer escort, which encountered a submarine UFO, it had a firefight with the UFO.

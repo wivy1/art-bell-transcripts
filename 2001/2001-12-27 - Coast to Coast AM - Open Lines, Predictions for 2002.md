@@ -2248,7 +2248,7 @@ Yes, I do.
 Yeah, I don't.
 
 [02:21:17] Caller 32:  
-And are our warheads back up and running? Because there was also something to the effect that they had shut down the silos, and it would take what, like twenty minutes or so to get them back to arming positions.
+And are our warheads back up and running? Because there was also something to the effect that they had shut down the silos, and it would take what, like 20 minutes or so to get them back to arming positions.
 
 [02:21:35] Art Bell:  
 So it was said.

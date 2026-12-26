@@ -1321,10 +1321,10 @@ Because we want to patent the psi switch, and we also want to interfere with, in
 All right, now I want to know something about those guys. How far ahead of us in this area are the Chinese?
 
 [01:24:16] Edward A. Dames:  
-Probably fifteen years, unfortunately.
+Probably 15 years, unfortunately.
 
 [01:24:20] Art Bell:  
-Fifteen years.
+15 years.
 
 [01:24:21] Edward A. Dames:  
 Yes.
@@ -1333,7 +1333,7 @@ Yes.
 All right.
 
 [01:24:24] Edward A. Dames:  
-In terms of remote interference, but they're fifteen years behind MIA in terms of expert remote viewing. So, you know, there's some cards on the table here.
+In terms of remote interference, but they're 15 years behind MIA in terms of expert remote viewing. So, you know, there's some cards on the table here.
 
 [01:24:37] Art Bell:  
 What I'm going to ask again: What would be a typical current capability of the Chinese team to interfere with something? Give me an example of what could actually be done. You said a navigation system.
@@ -1996,7 +1996,7 @@ Then you're giving permission for it to be destroyed, right, caller?
 Yes.
 
 [01:59:43] Edward A. Dames:  
-Yeah. It would take me forty minutes to achieve lock-on to make sure lock on, and then probably another fifteen to start the effect rolling. All right. I would use two other viewers in tandem.
+Yeah. It would take me 40 minutes to achieve lock-on to make sure lock on, and then probably another fifteen to start the effect rolling. All right. I would use two other viewers in tandem.
 
 [01:59:59] Art Bell:  
 All right. Let's do it. Let's do it, Ed. You don't even have to do it right now. I'll give you. I don't know. I'll give you a week.

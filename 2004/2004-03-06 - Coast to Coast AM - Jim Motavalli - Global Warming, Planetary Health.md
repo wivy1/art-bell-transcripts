@@ -1071,10 +1071,10 @@ Yes, I think we're already seeing signs of the very worrying signs that we're di
 If you were to make a guess at when we will see the dire effects, ones that will make the average person go, whatever. Damn, you know, this is really serious. More serious than terrorism or whatever. You know, get to that point that the Pentagon forecast. When when might that be? How far away?
 
 [01:31:49] Jim Motavalli:  
-Oh, I'd say within the next ten years we're going to see these things.
+Oh, I'd say within the next 10 years we're going to see these things.
 
 [01:31:52] Art Bell:  
-The next ten years. So that's not your
+The next 10 years. So that's not your
 
 [01:31:54] Jim Motavalli:  
 Ten, twenty years.
@@ -1556,7 +1556,7 @@ Yep. So do I. It's a great life we have, and is it sustainable?
 That's the big question. I mean, grilling on your barbecue in the summer is using charcoal briquettes that produces global warming gas. So in some ways, it isn't.
 
 [02:08:16] Art Bell:  
-It isn't sustainable. So, when do you think the American dream, as we know it, is no longer in practice sustainable? Meaning, the changes will be all around us. You think twenty years?
+It isn't sustainable. So, when do you think the American dream, as we know it, is no longer in practice sustainable? Meaning, the changes will be all around us. You think 20 years?
 
 [02:08:28] Jim Motavalli:  
 Well, I like to stay optimistic, Art, and see that we're going to evolve. We are going to evolve as a species, and we're going to develop sustainability. We're going to be able to figure out ways of preserving some semblance of the American lifestyle without harming the atmosphere, without generating carbon dioxide. I think if you look at the great sweep of human history, you'll end up seeing that the age of oil will be a very short time.
@@ -1672,7 +1672,7 @@ Ionosphere,
 D layer, and that's been forecasted as as far as a hundred years into the future. Just how you know your reliability of the you know ten-meter band. You know, there's a book you can buy a hundred years into the future, and so it on that anyway. That that that's just one thing.
 
 [02:19:11] Jim Motavalli:  
-Well, let me just give you another example. I saw a book recently that predicted the price structure for Barbie dolls fifty years in the future. We don't know what the price structure of that will be in fifty years. We don't. We couldn't begin to know that.
+Well, let me just give you another example. I saw a book recently that predicted the price structure for Barbie dolls fifty years in the future. We don't know what the price structure of that will be in 50 years. We don't. We couldn't begin to know that.
 
 [02:19:28] Caller 11:  
 Yeah. Well, the other thing I wanted to ask you, Jim, is have you ever heard of a top secret project called the Halo Project or Halo Project, in which satellite beams can be trained and concentrated in order to manipulate temperatures, melt ice.

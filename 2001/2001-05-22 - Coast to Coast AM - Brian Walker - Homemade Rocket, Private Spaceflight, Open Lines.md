@@ -635,7 +635,7 @@ Then, probably at around the 20-mile mark, actually is where I will separate the
 Now, how does that acceleration rate compare to that which, let's say, the shuttle people go through?
 
 [00:56:58] Brian Walker:  
-I believe, and again, don't quote me on this because I don't. I know this sounds a lot would sound a little funny to a lot of people, but I don't follow a whole lot of what goes on with NASA. Their acceleration, I believe, takes them. I think what ten minutes to reach orbit.
+I believe, and again, don't quote me on this because I don't. I know this sounds a lot would sound a little funny to a lot of people, but I don't follow a whole lot of what goes on with NASA. Their acceleration, I believe, takes them. I think what 10 minutes to reach orbit.
 
 [00:57:15] Art Bell:  
 Yes.

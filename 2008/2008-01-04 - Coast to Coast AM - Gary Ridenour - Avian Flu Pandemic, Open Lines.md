@@ -704,7 +704,7 @@ Well, the most the countries that are most developed will have take the hardest 
 Why?
 
 [00:56:47] Gary C. Ridenour:  
-Well, for example, like the United States, there may be a hundred million people in the United States that have never camped outside, have never started a fire or anything. When this virus hits, they will be shoved beyond the Stone Age. They will not know how to cook. They will not know how to catch an animal. They will not know how to stay warm. They're and they're totally dependent on the infrastructure. 1918, people still banking was done by hand. Mail was delivered by hand. People still had wood burning stoves. They could still go out and kill a chicken and things or whatever. And that's not today. We got ATMs. We're you know we're totally dependent on our electricity. There's you know we're just completely lost if we lose these things.
+Well, for example, like the United States, there may be 100 million people in the United States that have never camped outside, have never started a fire or anything. When this virus hits, they will be shoved beyond the Stone Age. They will not know how to cook. They will not know how to catch an animal. They will not know how to stay warm. They're and they're totally dependent on the infrastructure. 1918, people still banking was done by hand. Mail was delivered by hand. People still had wood burning stoves. They could still go out and kill a chicken and things or whatever. And that's not today. We got ATMs. We're you know we're totally dependent on our electricity. There's you know we're just completely lost if we lose these things.
 
 [00:57:42] Art Bell:  
 All right. There are people out there who say the bird flu scare is a hoax. I don't know if you've run into them.

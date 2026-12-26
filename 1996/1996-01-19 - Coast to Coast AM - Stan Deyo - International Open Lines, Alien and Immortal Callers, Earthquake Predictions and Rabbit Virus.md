@@ -578,7 +578,7 @@ How much at this time of year? How much daylight are you getting every day?
 Well, it's all it's basically dark. It's dark right now in the summertime, though it's very nice up here.
 
 [00:56:27] Art Bell:  
-Well, wait a minute, wait a minute, wait a minute, hold it, hold it. When you say basically dark, you mean dark twenty-four hours a day?
+Well, wait a minute, wait a minute, wait a minute, hold it, hold it. When you say basically dark, you mean dark 24 hours a day?
 
 [00:56:36] Caller 6:  
 Yeah, it doesn't. Well, it's not really, really totally dark. You can see, you can see the red horizon to the south of us.
@@ -2483,7 +2483,7 @@ Right.
 Yeah, but that's only two years, right? A couple years later.
 
 [02:24:53] Caller 20:  
-No, that's thirty-five years later.
+No, that's 35 years later.
 
 [02:24:55] Art Bell:  
 Oh my God, 35 years later! How can you be sure it was the same?
@@ -2501,7 +2501,7 @@ Yeah. So it didn't last all that long, and we got divorced. And thirteen years l
 I'd sure do. Yes.
 
 [02:25:20] Caller 20:  
-I was working security there at the Losers Lounge. And comes this girl with her daughter. But at the time, I was married to her. Was eleven years old. Now she's twenty-four. She looks like her daughter's sister. She hadn't aged a day since the last time I saw her.
+I was working security there at the Losers Lounge. And comes this girl with her daughter. But at the time, I was married to her. Was 11 years old. Now she's twenty-four. She looks like her daughter's sister. She hadn't aged a day since the last time I saw her.
 
 [02:25:36] Art Bell:  
 Wow.

@@ -3552,7 +3552,7 @@ I would say, as you pointed out, that the economy's cruising along now. I'll giv
 But as far as things going well, no, I don't think they are. I think socially we're absolutely a disaster and getting worse. Crime is bad, violent crime, and getting worse.
 
 [02:39:07] Caller 31 (Brian):  
-Crime- crime statistics are overblown. Obviously, it's a little disturbing now that 14-year-olds are committing murders. But on a whole, crime statistics have not gone up dramatically. If not, they've gone down a little bit in the last ten years.
+Crime- crime statistics are overblown. Obviously, it's a little disturbing now that 14-year-olds are committing murders. But on a whole, crime statistics have not gone up dramatically. If not, they've gone down a little bit in the last 10 years.
 
 [02:39:24] Art Bell:  
 Well, I think in all categories, but violent crime. In violent crime, it's gone up.
@@ -3576,7 +3576,7 @@ Right.
 New Orleans. And you're downplaying the crime thing?
 
 [02:39:46] Caller 31 (Brian):  
-Well, crime's obviously horrible right now, but violent crime on a whole has not gone up in the last ten years. Look at the statistic chart, Art.
+Well, crime's obviously horrible right now, but violent crime on a whole has not gone up in the last 10 years. Look at the statistic chart, Art.
 
 [02:39:56] Art Bell:  
 Yeah, all right. Look, I can look at the statistics from your city, sir.

@@ -1325,7 +1325,7 @@ None.
 None.
 
 [01:23:19] Art Bell:  
-Well, I guess I better get to getting one of those too. You know, almost everything you've named tonight-my my washer, my dryer-they're 10 years old. My refrigerator is ten years old. I don't heat water in the manner you described, and I guess I'm going to be a batch heater. And most solar distributors sell these things?
+Well, I guess I better get to getting one of those too. You know, almost everything you've named tonight-my my washer, my dryer-they're 10 years old. My refrigerator is 10 years old. I don't heat water in the manner you described, and I guess I'm going to be a batch heater. And most solar distributors sell these things?
 
 [01:23:45] Richard Perez:  
 Oh yes, oh yes. It's a specialized thing. In the solar world, we have two distinct groups: the solar electric people and the solar thermal people.

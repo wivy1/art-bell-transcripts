@@ -346,7 +346,7 @@ Sure, go ahead.
 [00:21:14] Richard C. Hoagland:  
 Okay. During that Viking summer, while the landers were on the surface, at the equivalent of Moscow and Mexico City, doing cores and you know surface samples and running atmosphere tests and trying to find little you know Mars bugs in the soil, which turned up nothing.
 
-Overhead the orbiters were orbiting, you know, very long orbits, 24 hours to take one orbit, closest point thousand miles up, and they took lots and lots of pictures. Over the four years, they probably amassed something like a hundred thousand images of Mars with the TV cameras, taken from orbit and radioed back to Earth to the computers at NASA.
+Overhead the orbiters were orbiting, you know, very long orbits, 24 hours to take one orbit, closest point thousand miles up, and they took lots and lots of pictures. Over the four years, they probably amassed something like 100,000 images of Mars with the TV cameras, taken from orbit and radioed back to Earth to the computers at NASA.
 
 [00:21:50] Art Bell:  
 Right.
@@ -2155,7 +2155,7 @@ Oh, thanks. Okay. Well, the Mars mission fax is 201-271-1703. That's 201-271-170
 And that's active right now.
 
 [01:57:09] Richard C. Hoagland:  
-That's twenty-four hours a day.
+That's 24 hours a day.
 
 [01:57:10] Art Bell:  
 In other words, you're sitting by it.
@@ -2863,7 +2863,7 @@ But it's, it's, yeah, it's good enough. It's good enough. What's still there. Tr
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:33:26] Art Bell:  
-Normally this program is very caller intensive. Obviously this morning it has not been, and my antenna has just been to get a very great deal of information out, and we certainly have accomplished that. And there is more, some critical information yet to come. A couple of quick announcements. One, if you want a copy of this program, I can understand that you would. You can get one now by calling 1-800-917-4278. Let me repeat that number: 1-800-917-4278. That line is open twenty-four hours a day, and you're going to want to request the Richard C. Hoagland program. Richard, all right. Let us try and begin moving quickly to cover information we've covered in previous shows. You have found large crystalline glass structures. I don't know whether you want to call them apartment buildings or office buildings or structures of some kind.
+Normally this program is very caller intensive. Obviously this morning it has not been, and my antenna has just been to get a very great deal of information out, and we certainly have accomplished that. And there is more, some critical information yet to come. A couple of quick announcements. One, if you want a copy of this program, I can understand that you would. You can get one now by calling 1-800-917-4278. Let me repeat that number: 1-800-917-4278. That line is open 24 hours a day, and you're going to want to request the Richard C. Hoagland program. Richard, all right. Let us try and begin moving quickly to cover information we've covered in previous shows. You have found large crystalline glass structures. I don't know whether you want to call them apartment buildings or office buildings or structures of some kind.
 
 [02:34:28] Richard C. Hoagland:  
 Well, let me give a generic characterization.

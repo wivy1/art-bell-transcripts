@@ -146,7 +146,7 @@ You were in for how long?
 I was in for 10 years.
 
 [00:09:31] Art Bell:  
-Ten years. So-
+10 years. So-
 
 [00:09:32] Deek Richards:  
 I got out, and I got- ah, you can say I went out on early retirement, out on my own.

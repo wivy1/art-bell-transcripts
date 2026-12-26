@@ -1307,7 +1307,7 @@ I'm in Wichita.
 Wichita, Kansas. Yes, sir. Yes.
 
 [01:51:13] Caller 7:  
-I work on Y2K projects, and he is right about the fact that there's an awful lot of source code out there that's obsolete. But the one thing about it, I do know because I work on IBM mainframes, that IBM has done an awful lot with the new upgrades to their operating system over the last ten years to force these companies into Y2K compliant. In fact, this is what we're doing right now for the company that I'm under contract to. Is we're in the process of converting all their software into full compliance with Y2K, and we'll be ready to go by oh by the end of this year, as far as the thing being productional.
+I work on Y2K projects, and he is right about the fact that there's an awful lot of source code out there that's obsolete. But the one thing about it, I do know because I work on IBM mainframes, that IBM has done an awful lot with the new upgrades to their operating system over the last 10 years to force these companies into Y2K compliant. In fact, this is what we're doing right now for the company that I'm under contract to. Is we're in the process of converting all their software into full compliance with Y2K, and we'll be ready to go by oh by the end of this year, as far as the thing being productional.
 
 [01:51:59] Art Bell:  
 Well, that's really good, but even if you are compliant, if all the people you deal with, your suppliers, the people who buy from you, if they have no electricity and no phones and no internet,

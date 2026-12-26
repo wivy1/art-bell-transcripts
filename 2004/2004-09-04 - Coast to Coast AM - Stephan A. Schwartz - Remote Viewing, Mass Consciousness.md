@@ -249,13 +249,13 @@ Yes,
 She had a prediction about Florida being hammered by hurricanes one after another for like the next 10 years. I think she said
 
 [00:17:30] Art Bell:  
-Ten years.
+10 years.
 
 [00:17:31] Caller 6 (Dave):  
 Yeah,
 
 [00:17:32] Art Bell:  
-I was worried about the next couple of weeks, but ten years.
+I was worried about the next couple of weeks, but 10 years.
 
 [00:17:35] Caller 6 (Dave):  
 Yeah, one right after another horrible hurricane season. So basically, Florida's incapacitated to like a big wasteland.
@@ -1550,7 +1550,7 @@ Yes, absolutely, I'm serious.
 Okay, fine. That-that would be the average person's fear, but you're going to tell me that's a CIA executive who needs to know secrets more than anything else in the world. He needs to know these things.
 
 [01:44:13] Stephan A. Schwartz:  
-Well, let me tell you, I've been doing this for twenty, almost thirty years now. Actually, for thirty years, and I have used the remote viewing and compared it against side scan sonar and magnetometers and satellite photographs, all kinds of other electronic remote sensing.
+Well, let me tell you, I've been doing this for twenty, almost thirty years now. Actually, for 30 years, and I have used the remote viewing and compared it against side scan sonar and magnetometers and satellite photographs, all kinds of other electronic remote sensing.
 
 [01:44:30] Art Bell:  
 Right.

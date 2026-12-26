@@ -227,10 +227,10 @@ Goldin's timetable. Yes,
 And women. Yes,
 
 [00:15:30] Richard C. Hoagland:  
-Was thirty years.
+Was 30 years.
 
 [00:15:33] Art Bell:  
-Thirty years.
+30 years.
 
 [00:15:33] Richard C. Hoagland:  
 What happened across this weekend to cut it down to ten? You don't suppose that the ending of the De Palma film is telling us what Goldin and company are going to drop on American people, as a way to spur the Congress to appropriate the money to do a John Kennedy within the ten-year time frame, which of course from this year would be 2010.
@@ -467,7 +467,7 @@ Sure. Oh, I agree. Yeah. I certainly agree. But I it was not to me as Contact wa
 Well, but remember, you deal with this subject matter almost every night. For most Americans, this will come as a startling revelation that Mars somehow reached into the nursery and affected, created, managed the origin and evolution of life on Earth, up to doing and including Homo sapiens. That is going to be a stunner for a lot of people. In fact, I said the other night when I was doing a show in Canada that it's going to make the evolutionists and the creationists pissed off at De Palma because he hits them both over the head. Well, for most people, that is a pretty amazing piece of film.
 
 [00:34:55] Art Bell:  
-I'll tell you a little secret, Richard. I was in a theater with only about ten other people here in Nevada. I went to a you know a midday noontime showing. There were about 10 people there. One of them I know personally, very much a religious fundamentalist, who I was quite surprised to see there. And he did not greet that film well. I glanced over several times during the film, and he was not a happy camper at all. I was surprised to see him at the film at all.
+I'll tell you a little secret, Richard. I was in a theater with only about 10 other people here in Nevada. I went to a you know a midday noontime showing. There were about 10 people there. One of them I know personally, very much a religious fundamentalist, who I was quite surprised to see there. And he did not greet that film well. I glanced over several times during the film, and he was not a happy camper at all. I was surprised to see him at the film at all.
 
 [00:35:26] Art Bell:  
 All right, both of you hold on. We'll be back to you after the break. We've got a break. You're at the top of the hour, so stay right where you are. This is Coast to Coast AM. Right back where we started from. Home, Cydonia. Stay right there.
@@ -890,7 +890,7 @@ Which you wrote how long ago?
 I started it 20 years ago.
 
 [01:04:54] Art Bell:  
-Twenty years ago,
+20 years ago,
 
 [01:04:55] Richard C. Hoagland:  
 And it has been in print now since '87 continuously. It's in its fourth edition because I've been updating and updating and updating. I'm in the process of writing a sequel, by the way, which is going to be called The Heritage of Mars. God, can you maybe guess what might be in that one?
@@ -1211,7 +1211,7 @@ Well, I didn't think there was any attempt to make it look real. It didn't look 
 You know, that's a really good point. They have a lot of sandstorms on Mars, and it should have been blasted to bits.
 
 [01:37:11] Kynthia:  
-It looked Mickey Mouse. It looked like a cartoon. That's why I think that they it was a deliberate, like a dream sequence seed that they're planting in our consciousness. And they know, I mean, Goldin's talking about ten years to Mars. A generation, just 10 years, will make such a difference. And the youth now that can't vote 10 years from now will, and they're slipping it in where it's safe, you know, just like it was safe to say that microbial life could be contained in meteors from Mars. This was a safe way to sneak in this concept. It was a safe way to sneak in the face where the ones that were looking wouldn't feel threatened, but it puts it in the dream mind of the collective that oh, this could be so, and it puts it in the mind of the youth to start inquiring, and that's why I think they slipped in the name Cydonia. I think that this film was deliberately pointed not only at the general audience but at the young people who 10 years from now are going to make a big difference.
+It looked Mickey Mouse. It looked like a cartoon. That's why I think that they it was a deliberate, like a dream sequence seed that they're planting in our consciousness. And they know, I mean, Goldin's talking about 10 years to Mars. A generation, just 10 years, will make such a difference. And the youth now that can't vote 10 years from now will, and they're slipping it in where it's safe, you know, just like it was safe to say that microbial life could be contained in meteors from Mars. This was a safe way to sneak in this concept. It was a safe way to sneak in the face where the ones that were looking wouldn't feel threatened, but it puts it in the dream mind of the collective that oh, this could be so, and it puts it in the mind of the youth to start inquiring, and that's why I think they slipped in the name Cydonia. I think that this film was deliberately pointed not only at the general audience but at the young people who 10 years from now are going to make a big difference.
 
 [01:38:14] Tom Van Flandern:  
 Art and Kynthia, there was on the first mission, the face was still covered over and eroded, and then they made a point in the second mission, of the rescue mission, of saying that that episode that happened during the first mission had had basically cleaned off the face and taken off all the dust and so on, and it was now this shiny, spectacular thing.
@@ -1718,7 +1718,7 @@ And I think I can say yes. And I will give you one fact tonight. It's kind of li
 Oh, yes.
 
 [02:27:58] Richard C. Hoagland:  
-Which of course was just the point when all the new missions kept disappearing, tried to go back and get new pictures. I think that Dan Goldin's change of heart, based on you know what he said Sunday about now ten years to go to Mars, the men and women. Yeah, he pulled that out of somehow. Has to be occasioned by something, and let's assume that we're dealing with sober skeptical science, which from '98 to now has taken every opportunity to get for a group of scientists, some kind of team inside the agency, the best pictures to analyze, so the administrator can basically build a case for a man mission to Mars.
+Which of course was just the point when all the new missions kept disappearing, tried to go back and get new pictures. I think that Dan Goldin's change of heart, based on you know what he said Sunday about now 10 years to go to Mars, the men and women. Yeah, he pulled that out of somehow. Has to be occasioned by something, and let's assume that we're dealing with sober skeptical science, which from '98 to now has taken every opportunity to get for a group of scientists, some kind of team inside the agency, the best pictures to analyze, so the administrator can basically build a case for a man mission to Mars.
 
 [02:28:35] Art Bell:  
 Hey Richard, how much would it cost us to put on a man mission to Mars?

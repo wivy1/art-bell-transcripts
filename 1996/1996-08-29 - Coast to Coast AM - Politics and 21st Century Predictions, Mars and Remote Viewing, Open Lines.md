@@ -2953,7 +2953,7 @@ It is a monster. It is big.
 Yeah.
 
 [03:04:52] Art Bell:  
-And that's right. They've got us on satellite. I understand now, twenty four hours a day.
+And that's right. They've got us on satellite. I understand now, 24 hours a day.
 
 [03:04:56] Caller 56 (Keith):  
 Galaxy five transponder eighteen.

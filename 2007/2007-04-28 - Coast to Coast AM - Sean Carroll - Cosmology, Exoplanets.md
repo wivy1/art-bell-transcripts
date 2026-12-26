@@ -295,7 +295,7 @@ And you mentioned that 95% of the bees were gone. You referenced a news story. I
 Way back with Terence, I said that?
 
 [00:32:17] Caller 5 (Corey):  
-Ten years ago.
+10 years ago.
 
 [00:32:18] Art Bell:  
 That might have been that. That might have been, sir, a regional thing, but certainly not national. With-
@@ -489,7 +489,7 @@ Okay, that's good.
 Exactly.
 
 [00:44:39] Sean Carroll:  
-In other words, we would not be surprised if it turned out that in the Milky Way galaxy there were a billion planets that satisfied these criteria.
+In other words, we would not be surprised if it turned out that in the Milky Way galaxy there were 1 billion planets that satisfied these criteria.
 
 [00:44:47] Art Bell:  
 Which-
@@ -735,7 +735,7 @@ It's not troubling. I mean, George Smoot, who won the Nobel Prize just last year
 Is our understanding of all of this accelerating at a great rate? It would seem so. As you mentioned, 100 years ago, what did we know compared to today? So, given another hundred or two hundred or five hundred years, the answer may be in that space.
 
 [01:15:31] Sean Carroll:  
-Well, absolutely, yeah. I'm on record myself as predicting that the greatest achievement of the next 50 years in cosmology will be that we will understand what happened at the Big Bang. I have no way of backing up that statement. It's a feeling and it's an optimistic hope. It's very hard to know what will happen in the future of science. We're very, very bad historically at predicting what will happen, even twenty years in the future. Fifty years ago, we weren't using computers to do science or to do much of anything else. And now, where would we be without computers? A hundred years ago, we didn't know about general relativity. We didn't know about nuclear physics. We didn't know what stars were. We knew they were far away and kind of like the sun, but we didn't know where they got their energy from. So there's been a tremendous amount of progress, a mind-boggling amount of progress. On the other hand, progress comes in fits and starts. It's not predictable.
+Well, absolutely, yeah. I'm on record myself as predicting that the greatest achievement of the next 50 years in cosmology will be that we will understand what happened at the Big Bang. I have no way of backing up that statement. It's a feeling and it's an optimistic hope. It's very hard to know what will happen in the future of science. We're very, very bad historically at predicting what will happen, even 20 years in the future. 50 years ago, we weren't using computers to do science or to do much of anything else. And now, where would we be without computers? A hundred years ago, we didn't know about general relativity. We didn't know about nuclear physics. We didn't know what stars were. We knew they were far away and kind of like the sun, but we didn't know where they got their energy from. So there's been a tremendous amount of progress, a mind-boggling amount of progress. On the other hand, progress comes in fits and starts. It's not predictable.
 
 [01:16:26] Art Bell:  
 Yes.

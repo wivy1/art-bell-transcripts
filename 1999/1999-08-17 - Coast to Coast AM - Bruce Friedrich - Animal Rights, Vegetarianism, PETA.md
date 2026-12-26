@@ -231,7 +231,7 @@ All right.
 Okay, thanks, Art.
 
 [00:27:28] Art Bell:  
-Take care and good night, and thank your husband again. That was the Babys. Now I was in rock and roll for a lot of years, folks. Twenty years. Twenty years I did that, and so I, you know, I remember almost everything, but somehow that one escaped me. I was no doubt out of the country, but there's no excuse because I was still in rock and roll. East of the Rockies, you're on the air. Good morning.
+Take care and good night, and thank your husband again. That was the Babys. Now I was in rock and roll for a lot of years, folks. 20 years. 20 years I did that, and so I, you know, I remember almost everything, but somehow that one escaped me. I was no doubt out of the country, but there's no excuse because I was still in rock and roll. East of the Rockies, you're on the air. Good morning.
 
 [00:27:55] Art Bell:  
 So I don't know how that one got away from me. Wildcard line, you're on the air. Hi.
@@ -1291,7 +1291,7 @@ They have less strokes that are related to blood flow, and again, I think it's a
 Well, look, I believe the weight loss. I just finished telling you, I think somewhere during the hour that most of the vegetarian, particularly women that I've known, look emaciated. Their hair is falling out more than it ought to. It's a lousy, sort of dull color.
 
 [01:22:52] Bruce Friedrich:  
-I think that's definitely the anomaly. A million people are turning vegetarian every year, and it's a diet adhered to by Shania Twain, Michael Eisner, CEO of Disney, Pamela Anderson Lee, Michael Milken, the junk bond king, Chelsea Clinton, Steve Jobs, one of the founders of Apple, Kim Basinger, Paul McCartney, Alanis Morissette. The list goes on and on and on. And these are not emaciated people. These are extremely healthy, vital people. And hey, for people who don't have web access, do let me toss out our toll-free vegetarian hotline, and we'll send people the Physicians Committee for Responsible Medicine pack. Also, our guide to animals in the meat industry. It's toll-free. It's 1-888-VEG-FOOD, 888-V-E-G-F-O-O-D.
+I think that's definitely the anomaly. 1 million people are turning vegetarian every year, and it's a diet adhered to by Shania Twain, Michael Eisner, CEO of Disney, Pamela Anderson Lee, Michael Milken, the junk bond king, Chelsea Clinton, Steve Jobs, one of the founders of Apple, Kim Basinger, Paul McCartney, Alanis Morissette. The list goes on and on and on. And these are not emaciated people. These are extremely healthy, vital people. And hey, for people who don't have web access, do let me toss out our toll-free vegetarian hotline, and we'll send people the Physicians Committee for Responsible Medicine pack. Also, our guide to animals in the meat industry. It's toll-free. It's 1-888-VEG-FOOD, 888-V-E-G-F-O-O-D.
 
 [01:23:41] Art Bell:  
 All right, you know, I've seen these hamburgers, for example, that they advertise. I forget it's is it Monsanto? Some big company, not Monsanto. I don't know who it is. They always advertise on Meet the Press. Hamburgers made out of some alternate substance.
@@ -1666,7 +1666,7 @@ Now, how long have you been a vegetarian?
 A little over 12 years.
 
 [01:43:36] Art Bell:  
-Twelve years. And how old are you?
+12 years. And how old are you?
 
 [01:43:38] Bruce Friedrich:  
 I'm just turned thirty, actually.

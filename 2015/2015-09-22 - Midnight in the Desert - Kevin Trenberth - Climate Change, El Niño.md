@@ -611,7 +611,7 @@ Let him finish, please.
 Yeah, there you go. There you go. I'm sorry.
 
 [01:41:41] Kevin Trenberth:  
-Well, methane is a more powerful greenhouse gas molecule for molecule, but there is a whole lot more carbon dioxide in the atmosphere than there is methane, and so carbon dioxide is responsible for about a quarter of the overall greenhouse effect, methane is responsible for about 8%, and the dominant component of the greenhouse effect is actually arises from water vapor, which is about what 60% of the overall contribution, something like that. And as I mentioned before, methane has a relatively short lifetime, so molecule for molecule, it's not just that factor. It's also the fact that methane only has a lifetime of about ten years or so before it again ends up as carbon dioxide.
+Well, methane is a more powerful greenhouse gas molecule for molecule, but there is a whole lot more carbon dioxide in the atmosphere than there is methane, and so carbon dioxide is responsible for about a quarter of the overall greenhouse effect, methane is responsible for about 8%, and the dominant component of the greenhouse effect is actually arises from water vapor, which is about what 60% of the overall contribution, something like that. And as I mentioned before, methane has a relatively short lifetime, so molecule for molecule, it's not just that factor. It's also the fact that methane only has a lifetime of about 10 years or so before it again ends up as carbon dioxide.
 
 [01:42:34] Art Bell:  
 Okay, caller.
@@ -822,7 +822,7 @@ Ex-hedge fund manager Martin Shkreli is in hot water after an overnight hike in 
 Hi, everybody. It's great to have you here tonight. It's a pretty spirited discussion, that's for sure. I've got to say this, Doctor. At the risk of sounding like, or have it sound Trump-like. If I understand the concept of a tax on carbon, and it may be the only way we can do it, but you know, the idiots that run this country, even if they get a tax, they won't even use it to fix potholes in our interstates. I'll bet you. I mean, they manage to waste everything they get their hands on, and so I do understand the conservative reluctance to have a big new tax. I also understand the need for it. So I don't know where that leaves me.
 
 [02:03:00] Kevin Trenberth:  
-The example you're really citing, in many respects, is the gas tax. The gas tax is supposed to go in order to support the infrastructure of bridges and roads and so on. And it hasn't increased for what twenty years or something like that. And I think it's completely irresponsible on the behalf of Congress not to at least keep that going.
+The example you're really citing, in many respects, is the gas tax. The gas tax is supposed to go in order to support the infrastructure of bridges and roads and so on. And it hasn't increased for what 20 years or something like that. And I think it's completely irresponsible on the behalf of Congress not to at least keep that going.
 
 [02:03:26] Art Bell:  
 It is completely irresponsible. That's why I said idiots run our country. Let's go. I don't know Monterey, California. How about that?

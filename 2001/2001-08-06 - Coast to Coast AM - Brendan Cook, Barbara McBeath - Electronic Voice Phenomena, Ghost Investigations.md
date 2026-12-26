@@ -2330,7 +2330,7 @@ And I think you commented it was you know like a fedora.
 Yes.
 
 [02:19:21] Caller 11:  
-Okay. Twenty years ago, I had the same experience.
+Okay. 20 years ago, I had the same experience.
 
 [02:19:27] Art Bell:  
 You saw one.

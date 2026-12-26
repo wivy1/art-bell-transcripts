@@ -80,7 +80,7 @@ They had what we call the visaport, which was where the oxygen was being pumped 
 Huh.
 
 [00:10:59] Vincent Lords:  
-The hardest thing was it was light in there twenty four hours a day because we had a light because we had cameras inside of the coffin so the public could see me on my crypt cam.
+The hardest thing was it was light in there 24 hours a day because we had a light because we had cameras inside of the coffin so the public could see me on my crypt cam.
 
 [00:11:11] Art Bell:  
 So your crypt cam.

@@ -65,7 +65,7 @@ Okay, anyway,
 You know, all right, fine. I'm glad to get the videotape, but let's put it aside for a second. You tell me, and you tell the audience how you think it's man-made.
 
 [00:31:14] Caller 1:  
-Well, what it amounts to is the Soviet Union is the one behind this. I have information that's like ten years old. They've been working on this.
+Well, what it amounts to is the Soviet Union is the one behind this. I have information that's like 10 years old. They've been working on this.
 
 [00:31:24] Art Bell:  
 Talking about the woodpecker.
@@ -983,7 +983,7 @@ Well, let me tell you, Art. I FedEx or pardon me, postal overnighted the package
 Well, I'm glad that you're not sending it UPS.
 
 [01:18:57] Caller 12 (Mr. Fidget):  
-No, as a matter of fact, the line at the post office was about forty-five minutes long.
+No, as a matter of fact, the line at the post office was about 45 minutes long.
 
 [01:19:01] Art Bell:  
 Oh my! You sent me five fidgets.
@@ -1652,7 +1652,7 @@ Midnight. I'm laying in bed, and I started hearing choppers at a distance. Well,
 Mhm.
 
 [02:05:59] David Shealy (recording):  
-So about two o'clock, I tried to go back to sleep, but it just kept getting louder and louder. Well, when I went and looked in my yard, I could see that was probably between six or eight helicopters, a mile and a half north of my campground, in the area where they had been having these sightings of this Bigfoot creature. So I watched for a little bit, and I went back inside. All I could see were lights moving around, like spotlight, searchlights. So I lay back down, and they keep getting closer. And the next thing I know, they were north of me. Then they're down further in the swamp to the east of me. And at three o'clock, they were south of my place, about a mile and a half. And at that point, at three o'clock, when I walked out on my back porch and looked out there, all of a sudden they all came together, and they put their lights down on the ground, and they hovered, and I figured they had spotted something, but they hovered there. It was incredible. They hovered stationary for forty five minutes.
+So about two o'clock, I tried to go back to sleep, but it just kept getting louder and louder. Well, when I went and looked in my yard, I could see that was probably between six or eight helicopters, a mile and a half north of my campground, in the area where they had been having these sightings of this Bigfoot creature. So I watched for a little bit, and I went back inside. All I could see were lights moving around, like spotlight, searchlights. So I lay back down, and they keep getting closer. And the next thing I know, they were north of me. Then they're down further in the swamp to the east of me. And at three o'clock, they were south of my place, about a mile and a half. And at that point, at three o'clock, when I walked out on my back porch and looked out there, all of a sudden they all came together, and they put their lights down on the ground, and they hovered, and I figured they had spotted something, but they hovered there. It was incredible. They hovered stationary for 45 minutes.
 
 [02:07:13] Linda Moulton Howe (recording):  
 And Art, I asked him what happened. He said that the helicopters then cut off their searchlights, flew away in the distance, and I asked him if he was able to go to that area where they converged. He said it is impossible. It's all government property. The government has restricted the use of airboats even there. The only way people can get in is to walk, and there's three feet of water, and nobody can get there.
@@ -3311,7 +3311,7 @@ Okay. Well, you do do that.
 I do.
 
 [03:16:40] Caller 29:  
-Yeah, I do. You do that. You do that. But that I have I've tagged on your website so many times, and I have a brother who was in Gulf War. He's sick now. You know, and I've been to Joyce Riley. I've listened to Richard C. Hoagland, Stan Deyo, and all these things that these people are talking about. I have been investigating for about just about twenty-one years.
+Yeah, I do. You do that. You do that. But that I have I've tagged on your website so many times, and I have a brother who was in Gulf War. He's sick now. You know, and I've been to Joyce Riley. I've listened to Richard C. Hoagland, Stan Deyo, and all these things that these people are talking about. I have been investigating for about just about 21 years.
 
 [03:17:17] Art Bell:  
 So you were pretty surprised to hear somebody else suddenly talking about.
@@ -3743,7 +3743,7 @@ That it's just important to drink a water. I've been up all night working on my 
 Yes.
 
 [03:28:32] Caller 32:  
-And then in the last twenty minutes, I realized that they built in an anti-theft device into the Kawasaki fifteen years ago, and there's another switch underneath the seat.
+And then in the last 20 minutes, I realized that they built in an anti-theft device into the Kawasaki 15 years ago, and there's another switch underneath the seat.
 
 [03:28:43] Art Bell:  
 Oh my God! What a waste of time, huh? I've done things dumber. Thanks for the call, sir. I've done things dumber. I. It's very embarrassing. When I first moved here, I've got a big satellite dish, a twelve and a half foot satellite dish, one of the many satellite dishes here, and I had a great big concrete pad poured. This is a very sad story, actually. It's like a ten foot by ten foot concrete pad, about six inches deep. We're talking serious amount of concrete here, because it's a big triangular mount for this great big satellite dish. Anyway, we were lagging into the concrete, and this is pretty embarrassing. And I had a really good drill, and it was some of the holes were easier to drill than others, because occasionally you know you'd sink your drill into a rock, you know, that was part of the concrete mix. And I was on my final hole, and I was drilling, and I was drilling, and I was drilling in the hole. It just wasn't even going into the concrete, and it just barely was going into the concrete. I was really getting angry, and I thought, this is a bad drill. You know, the drill is not any longer sharp. So I thought a little extra force is going to be required. So anyway, I was out there for like a half an hour. I sat on this drill, I stood on this drill. The drill was getting so hot you couldn't hold on to it anymore, and still the hole wasn't getting drilled. Every part of me hurt. My foot hurt. My butt hurt because I sat on the drill while it was drilling, figuring extra force would do it. I was really getting angry. It was hot. I was sweating all over, dirty, sore. My wife came out and said, "Aren't you supposed to throw the switch on the drill the other way?" I was trying to drill for all that time backwards, backwards. Almost cried. So these things happen in life, and they happen to teach us lessons, which during this short mortal existence we generally don't learn. West of the Rockies, you're on the air.

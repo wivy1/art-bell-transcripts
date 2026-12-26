@@ -256,7 +256,7 @@ Well, thank you, Art. It's great to be back and good to hear your voice again.
 Good to have you. All right. How in the world, Ryan, did you get involved with ufology in the very first place?
 
 [00:41:24] Ryan S. Wood:  
-Well, I can blame it on my father, or compliment him for it. He started studying UFOs when he was a research director at McDonnell Douglas, and you know, as a ten-year-old, I was exposed a little bit to it, and then when I was fifteen, Stan Friedman came to dinner, and I got a lot more exposure. And since that time, we've been working for the past fifteen years or so on UFO documents, primarily, and crashes, and so that's been a fun, you know, relationship with my father about UFOs.
+Well, I can blame it on my father, or compliment him for it. He started studying UFOs when he was a research director at McDonnell Douglas, and you know, as a ten-year-old, I was exposed a little bit to it, and then when I was fifteen, Stan Friedman came to dinner, and I got a lot more exposure. And since that time, we've been working for the past 15 years or so on UFO documents, primarily, and crashes, and so that's been a fun, you know, relationship with my father about UFOs.
 
 [00:42:07] Art Bell:  
 Okay, well, we're going to kind of divide this between UFO documents and crashes. Let's begin with the documents. You know, the Majestic Documents have been around a long time, and I wonder now. I've always wondered if they were legit, or if some are legit and some are not. How do you sift through that?
@@ -685,7 +685,7 @@ That's right.
 Roger, Doctor Roger Leir has parts. Reme Baca up in Gig Harbor, Washington has parts. There and there's three or four other people that have parts in various stages of testing and sophistication.
 
 [01:34:46] Art Bell:  
-Yes, and we're all in the same situation, and that is at the end of the day, anomalous as they might be, that's all they are. Now, you said that there are there've been roughly ten additional crashes since you've written your book. What else has happened that is of interest?
+Yes, and we're all in the same situation, and that is at the end of the day, anomalous as they might be, that's all they are. Now, you said that there are there've been roughly 10 additional crashes since you've written your book. What else has happened that is of interest?
 
 [01:35:05] Ryan S. Wood:  
 Well, the one of the other crashes that I'm that I've just became aware of was in Fort Hunter Liggett, which is army base outside of King City, California, sort of two-hour drive south of San Jose. In '72, there was a laser weapons test going on, and apparently, according to one witness, it's just one witness case, but a credible witness who has been interviewed by Kerry Cassidy and Bill Ryan. UFO appears. They shoot the laser at it. It crashes. We got some parts. We got several grays. Some were alive and in good health. So that's sort of an interesting kernel of a story. It needs a lot of additional follow-up and checking to, again, move the authenticity needle up. But it's a start of something interesting. Another one that I've been working on is was in Elk Mountain, Wyoming, in the summer of '71, where a UFO, flaming fireball, comes down, crashes, and burns up the hillside, and a lot of locals, you know, try to contain the fire. And NASA at the time shows up a few hours later, or as fast as they can, maybe eight or twelve hours later, with vehicles. With and they jam the entire town's RF output, so all the TV stations, radio stations, everything didn't work. And all the citizens remember this.
@@ -874,7 +874,7 @@ Yep, and that's when I become as paranoid and skillful as I possibly can.
 All right. Hypothetically, Ryan, let's say that you found something like that, or even bigger. How would you handle it? Have you thought about that? How in the world would you handle it?
 
 [01:55:49] Ryan S. Wood:  
-Well, there are lots of things to think about. Is it radioactive? How are you going to transport it? How are you going to isolate it? Do you know you want to fly it or drive it? Who do you tell? Who do you not tell? Do you slice up parts and send them in the mail to twenty different people? Do you get a piece? Do you do multiple videotaping? You wear gloves. You do lots of things like these to ensure that the evidence is secured credibly and forensically, as well as for the public good and your ultimate safety. So, I've thought about it a little bit.
+Well, there are lots of things to think about. Is it radioactive? How are you going to transport it? How are you going to isolate it? Do you know you want to fly it or drive it? Who do you tell? Who do you not tell? Do you slice up parts and send them in the mail to 20 different people? Do you get a piece? Do you do multiple videotaping? You wear gloves. You do lots of things like these to ensure that the evidence is secured credibly and forensically, as well as for the public good and your ultimate safety. So, I've thought about it a little bit.
 
 [01:56:43] Art Bell:  
 And then, how do you go public in a way that keeps you alive?

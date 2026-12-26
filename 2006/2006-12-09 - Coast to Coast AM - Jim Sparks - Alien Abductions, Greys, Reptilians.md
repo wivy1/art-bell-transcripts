@@ -377,10 +377,10 @@ Fifty-two. These experiences began when you were how old?
 Thirty-four.
 
 [00:43:22] Art Bell:  
-Eighteen years ago.
+18 years ago.
 
 [00:43:24] Jim Sparks:  
-Eighteen years ago, almost to the month, actually, as we speak.
+18 years ago, almost to the month, actually, as we speak.
 
 [00:43:28] Art Bell:  
 Okay. Then let's go back and let's go back to the very beginning. The first time, perhaps, if you recall, that it happened to you.
@@ -710,7 +710,7 @@ Yeah
 In other words, some of their technical equipment.
 
 [01:33:15] Jim Sparks:  
-Yeah thought the thought activated technology intrigued me and see gosh you know this is eighteen years ago seventeen sixteen years ago Art and I'm seeing things develop now even like I was saying even eighteen years ago that a time would come see I didn't even know what Windows was and all this stuff but you know I'd seen things akin to that, and I'm not saying we got that from them but just little hints of what we have today and we're talking eighteen years ago seventeen sixteen
+Yeah thought the thought activated technology intrigued me and see gosh you know this is eighteen years ago seventeen sixteen years ago Art and I'm seeing things develop now even like I was saying even 18 years ago that a time would come see I didn't even know what Windows was and all this stuff but you know I'd seen things akin to that, and I'm not saying we got that from them but just little hints of what we have today and we're talking eighteen years ago seventeen sixteen
 
 [01:33:42] Art Bell:  
 Right

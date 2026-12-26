@@ -532,7 +532,7 @@ I don't know if you're familiar about the original, the true Thirteenth Amendmen
 You mean an amendment that's not there now?
 
 [00:50:29] Caller 10 (Two Birds):  
-Right. There was an amendment that was ratified in on December 10, 1812, and through a conspiracy of cats and their agents, working to undermine the Constitution, they arranged to have it disappear over a period of seventy years.
+Right. There was an amendment that was ratified in on December 10, 1812, and through a conspiracy of cats and their agents, working to undermine the Constitution, they arranged to have it disappear over a period of 70 years.
 
 [00:50:56] Art Bell:  
 Wow!

@@ -377,7 +377,7 @@ Well, the circuit court appointed an attorney because we kept taking it all to t
 Right.
 
 [00:24:44] James Collier:  
-And and a few other famous. His most recent one is he was Kathy Willett, the lady who was in Fort Lauderdale, married to a cop, and she they got her in prostitution. But he pleaded that she was a had to have sex every ten minutes or something. I
+And and a few other famous. His most recent one is he was Kathy Willett, the lady who was in Fort Lauderdale, married to a cop, and she they got her in prostitution. But he pleaded that she was a had to have sex every 10 minutes or something. I
 
 [00:25:04] Art Bell:  
 Remember that. Yeah, I remember that.
@@ -1915,7 +1915,7 @@ I want to tell you a story about New Orleans.
 All right.
 
 [01:35:49] James Collier:  
-And on December third, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, seventy years old councilman in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. Forty one years old, and and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His nephew Anthony Giambelluca was found with a bullet in his head.
+And on December third, this last primary, the primary is the twenty first, three weeks before the election. Supervisor was found in the alley with a bullet in his head behind a dumpster. A woman named Sue Bernecker was running against the election supervisor's uncle. His name was Nick Giambelluca, seventy years old councilman in Jefferson Parish. He would fall asleep at council meetings. Sue was real popular. Polls showed she couldn't lose. 41 years old, and and so on election night she loses, and she goes down after the election, and she videotapes the computers in the warehouse, and she pushes a button, and it votes for her. She can tell because there's a liquid crystal display about thigh high that no one would ever look at, and she didn't either until she scanned the machine with the camera, and then she pushed it four times. It voted for her. The fifth, sixth, seventh, and eighth, it voted for Nick Giambelluca. His nephew Anthony Giambelluca was found with a bullet in his head.
 
 [01:36:52] Art Bell:  
 Well, you know,

@@ -518,7 +518,7 @@ Just like we used to do five decades ago. So why can't they? After all, they're 
 I don't think
 
 [00:43:30] Edward A. Dames:  
-We're fifty years ahead.
+We're 50 years ahead.
 
 [00:43:31] Art Bell:  
 I don't. I don't think we ever actually launched a nuclear weapon and detonated it by missile, did we?

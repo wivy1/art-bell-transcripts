@@ -596,10 +596,10 @@ Yeah, I was at a Clovernook Putt-Putt with my little two-year-old son when we sa
 And what did you see?
 
 [00:46:53] Caller 1:  
-We saw huge lights, huge lights. It wasn't just me. Probably about sixty other people over there saw it. I just looked up.
+We saw huge lights, huge lights. It wasn't just me. Probably about 60 other people over there saw it. I just looked up.
 
 [00:47:02] Art Bell:  
-Sixty other people?
+60 other people?
 
 [00:47:03] Caller 1:  
 Yeah, about sixty. They were at the putt putt. It's putt putt driving range as well.

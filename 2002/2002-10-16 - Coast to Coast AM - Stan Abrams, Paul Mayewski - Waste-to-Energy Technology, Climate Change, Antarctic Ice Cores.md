@@ -320,7 +320,7 @@ Wow, wow, that is a lot. How much fossil fuel do you believe that we have left i
 You know, it's hard to say. I'm not that. It's really kind of out of my field. But what I hear and what I see in speculation, without going into new fields right now, we're probably on a 40-year cycle.
 
 [00:26:56] Art Bell:  
-Yeah, 40 years. In forty years, essentially, we'll start to run out. Actually, run out, right?
+Yeah, 40 years. In 40 years, essentially, we'll start to run out. Actually, run out, right?
 
 [00:27:03] Stan Abrams:  
 Well, I would think we're going to get real close. You're going to see a lot of panic.

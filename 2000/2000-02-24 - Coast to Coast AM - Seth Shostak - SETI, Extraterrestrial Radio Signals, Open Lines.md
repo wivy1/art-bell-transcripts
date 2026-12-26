@@ -1454,7 +1454,7 @@ Okay, everybody, you can see Jill in the photograph with Seth, and actually the 
 Jill's been doing. How long have you been doing SETI, Jill? She's embarrassed to say twenty years. I think she's being modest there, but it's twenty five. It's going up.
 
 [01:43:02] Art Bell:  
-Twenty five years.
+25 years.
 
 [01:43:03] Seth Shostak:  
 Yes.
@@ -1487,7 +1487,7 @@ They go, you know, QTH or something, and and turn off their transmitter for a wh
 Well, that tells you and everybody else how much of a chance our great big three-minute transmission in the seventies has.
 
 [01:44:17] Seth Shostak:  
-Well, that's right, exactly right. So what you have to hope is that there are some transmitters out there that are on long periods of time. Now that's not so unreasonable. I mean, our television transmitters, for example, and our radio stations are on 24 hours a day, 365 days a year. But nonetheless, this has only been going on for a few decades, or you know, maybe fifty years.
+Well, that's right, exactly right. So what you have to hope is that there are some transmitters out there that are on long periods of time. Now that's not so unreasonable. I mean, our television transmitters, for example, and our radio stations are on 24 hours a day, 365 days a year. But nonetheless, this has only been going on for a few decades, or you know, maybe 50 years.
 
 [01:44:40] Art Bell:  
 Oh, and okay, and then back to the movie. You remember the opening sequence was unparalleled. I still sit and marvel at it, and it's just incredible in context that opening sequence as it pans back from Earth. And so, this is an honest question for you. With our radio, and our television, and all this RF noise emanating from Earth, microwave, all of it, as you pan back, if the movie had been realistic, where would it finally have faded out to nada, nothing?
@@ -1901,7 +1901,7 @@ Well, part of the problem is that when you're only using one telescope, you see,
 That's right.
 
 [02:12:28] Seth Shostak:  
-Okay, so that's gone for about 12 hours, and so you got to sit there and chew on your fingernails for twelve hours, waiting for it to come back up and continue looking at it.
+Okay, so that's gone for about 12 hours, and so you got to sit there and chew on your fingernails for 12 hours, waiting for it to come back up and continue looking at it.
 
 [02:12:37] Art Bell:  
 So that happened.
@@ -2042,7 +2042,7 @@ So.
 So that that's the way you feature it would occur.
 
 [02:16:41] Seth Shostak:  
-I think what'll happen is, yeah, if you ask me how it's going to happen. Now, mind you, this is a personal opinion, so you know, take it for what it's worth. But it's clear to me that because it takes a long time to really confirm a signal, it's going to take you know, on the order of a couple of days, because that's the amount of time it takes to get somebody at another observatory to stop what they're doing and check it out, and then confirm it. And you've always got this problem that, you know, maybe for twelve hours a day you can't see the star system because the Earth is rotating and all that. So, it's going to take a few days before you're sure. And during those few days, you're going to get more and more confident that this is the big one.
+I think what'll happen is, yeah, if you ask me how it's going to happen. Now, mind you, this is a personal opinion, so you know, take it for what it's worth. But it's clear to me that because it takes a long time to really confirm a signal, it's going to take you know, on the order of a couple of days, because that's the amount of time it takes to get somebody at another observatory to stop what they're doing and check it out, and then confirm it. And you've always got this problem that, you know, maybe for 12 hours a day you can't see the star system because the Earth is rotating and all that. So, it's going to take a few days before you're sure. And during those few days, you're going to get more and more confident that this is the big one.
 
 [02:17:21] Art Bell:  
 All right. If I got my normal email message saying SETI's got a hit, and I called you in the middle of the night, and you weren't yet ready to talk about it, you had not yet confirmed it. Would you tell me, yes, we've got something. No, we haven't quite confirmed it, but we're all real excited. Or would you say, listen, Art, call me in a couple of days, or I'll call you, or something like that.

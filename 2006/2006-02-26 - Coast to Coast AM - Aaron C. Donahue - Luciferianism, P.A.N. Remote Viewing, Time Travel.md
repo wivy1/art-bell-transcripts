@@ -2192,7 +2192,7 @@ Aren't you wonderful? Of course. There's so much more. Well...
 Excuse me.
 
 [02:30:05] Aaron C. Donahue:  
-I could go on for another ten hours.
+I could go on for another 10 hours.
 
 [02:30:07] Art Bell:  
 Well, it sounds like you could, and I'm sure we'll give you another opportunity to come back and do some more. Bless you. I appreciate it, and have a good night.

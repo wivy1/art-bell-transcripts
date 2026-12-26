@@ -2329,7 +2329,7 @@ It appears that, unfortunately, I did not want to believe this, nor did I for ma
 Wow!
 
 [02:59:23] Ed Dames:  
-But not from a pistol, from a device. How bizarre! That's sad because, of course, it confirms that there was a conspiracy, and that possibly. Well, let's use a hypothetical example. Suppose why are the records sealed for ninety nine years? Suppose you're an FBI agent, and suppose hypothetically that that Hoover, J. Edgar Hoover, was was part of this conspiracy. You'd want the records sealed because you'd be ineffective as an agent, flashing that badge anywhere.
+But not from a pistol, from a device. How bizarre! That's sad because, of course, it confirms that there was a conspiracy, and that possibly. Well, let's use a hypothetical example. Suppose why are the records sealed for 99 years? Suppose you're an FBI agent, and suppose hypothetically that that Hoover, J. Edgar Hoover, was was part of this conspiracy. You'd want the records sealed because you'd be ineffective as an agent, flashing that badge anywhere.
 
 [02:59:55] Caller 23 (Joe):  
 Certainly.

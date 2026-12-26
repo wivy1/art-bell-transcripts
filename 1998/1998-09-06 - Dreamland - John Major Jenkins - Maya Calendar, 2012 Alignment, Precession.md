@@ -269,7 +269,7 @@ All right, is there a suggestion? Now there is much debate about evolution, whet
 Yeah, I think that basically this alignment stimulates consciousness evolution on the planet. There is the new idea in evolutionary biology of punctuated evolution. Now that applies, of course, to the physical organism, and I think that a similar kind of model applies to the unfolding of human consciousness. I mean, I believe that you know consciousness is something that is unfolding. You know, it's the purpose of life is to grow, and we are something the universe does. And this alignment event is something that happens once every 26,000 years, and in a sense gives us a boost, sort of a kick in the butt from the creator, you know, to keep us moving on the path towards spiritual unfolding.
 
 [00:32:15] Art Bell:  
-And you think that this is not an instant change, as in that end calendar date, or do you hold out that that is possible, or that the change accelerates toward the date and then just continues past it another fifty years or whatever?
+And you think that this is not an instant change, as in that end calendar date, or do you hold out that that is possible, or that the change accelerates toward the date and then just continues past it another 50 years or whatever?
 
 [00:32:33] John Major Jenkins:  
 I think there's an acceleration of intensity towards that date, and then there's it's kind of like the full moon cycle. There's a waxing period where you know it's the process is building and building and building, and then it's full, and then the full opportunity and alignment is there and fully present, and then there's a waning aspect to the cycle as well.

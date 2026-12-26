@@ -68,7 +68,7 @@ Robert Duvall is producing and Billy Bob Thornton and Epperson are doing the scr
 Nineteen,
 
 [00:10:16] Merle Haggard:  
-And all of a sudden I'm there in a cell next to a guy named Caryl Chessman. You may remember who was twelve years in being put to death in the state of California,
+And all of a sudden I'm there in a cell next to a guy named Caryl Chessman. You may remember who was 12 years in being put to death in the state of California,
 
 [00:10:30] Art Bell:  
 I remember.
@@ -1082,7 +1082,7 @@ It gets better. It gets better. Yeah, Willie went ten ten days without eating. I
 Oof!
 
 [01:51:39] Merle Haggard:  
-And I'm telling you, your mind becomes so sharp, and your voice becomes so fine. And your ears become-you you hear things that so so much better, and your eyes, you see the leaves are more brilliantly. They look like they did when you were five years old, and things, everything changes, and when you go into a fast, and we recorded that album while we were taking while we were fasting, and he came in and woke me up after five days of being awake, you know, with him and doing this fast and everything. I'd laid down for 30 minutes. If you've ever been up for a long time and laid down for thirty minutes, you're really tired.
+And I'm telling you, your mind becomes so sharp, and your voice becomes so fine. And your ears become-you you hear things that so so much better, and your eyes, you see the leaves are more brilliantly. They look like they did when you were five years old, and things, everything changes, and when you go into a fast, and we recorded that album while we were taking while we were fasting, and he came in and woke me up after five days of being awake, you know, with him and doing this fast and everything. I'd laid down for 30 minutes. If you've ever been up for a long time and laid down for 30 minutes, you're really tired.
 
 [01:52:26] Art Bell:  
 Oh yes.

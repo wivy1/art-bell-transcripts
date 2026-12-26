@@ -1874,7 +1874,7 @@ Yeah, yeah. I have an entire other story. I know you don't have time for it now,
 Oh, you asked for that?
 
 [03:03:27] Caller 13:  
-Yeah, and it was pretty interesting what happened. I watched for about another ten minutes and they didn't do anything different. You know, they were just doing their regular dancing and moving around.
+Yeah, and it was pretty interesting what happened. I watched for about another 10 minutes and they didn't do anything different. You know, they were just doing their regular dancing and moving around.
 
 [03:03:39] Art Bell:  
 Yes.

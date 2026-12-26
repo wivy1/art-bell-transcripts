@@ -2367,7 +2367,7 @@ But it was so beautiful, and I wanted to stay. It was. I knew exactly that I had
 Oh my gosh.
 
 [03:38:10] Caller 25 (Barbara):  
-My hair never came in properly. I lost all everything, my money. For all the years, thirty years that I've been in this earth, I have had nothing but bad luck. Never gotten married. Had no children. It's been hell.
+My hair never came in properly. I lost all everything, my money. For all the years, 30 years that I've been in this earth, I have had nothing but bad luck. Never gotten married. Had no children. It's been hell.
 
 [03:38:28] Art Bell:  
 What a story! Out of curiosity, though, even with all of this negativity that's happened to you,

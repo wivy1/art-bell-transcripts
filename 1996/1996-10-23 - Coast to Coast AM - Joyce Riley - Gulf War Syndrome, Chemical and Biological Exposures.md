@@ -266,7 +266,7 @@ We're talking about men's lives. We're talking about their future. We're talking
 Right.
 
 [00:32:03] Joyce Riley:  
-So just so you take your suit off and your mask off, doesn't mean the biologicals have gone away. They're in the equipment. They're in your tents. They were in the scud missiles, so they're exploded everywhere. They're in the sand, and we now know that the silica binds to the biologicals bind to the silica in the sand for at least ten years. Ten years, and be up to forty years.
+So just so you take your suit off and your mask off, doesn't mean the biologicals have gone away. They're in the equipment. They're in your tents. They were in the scud missiles, so they're exploded everywhere. They're in the sand, and we now know that the silica binds to the biologicals bind to the silica in the sand for at least 10 years. Ten years, and be up to forty years.
 
 [00:32:28] Art Bell:  
 Really?
@@ -296,7 +296,7 @@ I have had no one that has been able to come back that or to deny that figure. I
 Oh my God!
 
 [00:34:20] Joyce Riley:  
-So I have also been told by Doctor Nicholson that an emissary from Iraq has stated that five hundred thousand Iraqi individuals, citizens, have already died of the Gulf War illness, and another million are sick. I have no personal way of documenting that, other than the reporter from the Beirut Times did tell me that she believes that that is appropriate. So we're talking about a problem not just in the United States; we are talking about a global problem.
+So I have also been told by Doctor Nicholson that an emissary from Iraq has stated that 500,000 Iraqi individuals, citizens, have already died of the Gulf War illness, and another million are sick. I have no personal way of documenting that, other than the reporter from the Beirut Times did tell me that she believes that that is appropriate. So we're talking about a problem not just in the United States; we are talking about a global problem.
 
 [00:34:44] Art Bell:  
 Apparently, all right. Let me stop you there, and now ask you this: because there are going to be a lot of people sitting out there saying, "Well, yeah, I'm really sorry about all the Gulf War vets, but you know, it doesn't affect me." That's not necessarily true, is it? In other words, whatever it is, is back here now in nearly every part of our geography because the Gulf War vets came home and went home to all parts of the U.S., Canada, Hawaii, Alaska, everywhere. Right? And so, what evidence is there that whatever the hell this is, it is now beginning to spread here.

@@ -320,7 +320,7 @@ Great.
 Rhiannon, why are you here, and what would you like to ask everybody to do?
 
 [00:48:17] Rhiannon:  
-Well, I'll tell you why I'm here, and then I'm like you said, I'm going to ask each and every one of you to do something. I'm here because I was at the May 1997 briefing with Dr. Greer and the witnesses when they first gave the VIP congressional briefing in Washington, D.C. I heard Dr. Greer and eleven military men and one woman who was a subcontractor to NASA. I heard them talk about what they know personally, what they've seen, what they've witnessed. The things they had to say were remarkable. But when you listened to these people and you heard the sincerity in their voice, you couldn't deny that they made this up. These were military men. These were very sincere, professional people, and they had information that I've been interested in for years, and it was coming out. And Dr. Greer and his volunteers put this together. And after I heard this, I decided that Congress needed to know about this. And there's only way, one way, that that'll happen.
+Well, I'll tell you why I'm here, and then I'm like you said, I'm going to ask each and every one of you to do something. I'm here because I was at the May 1997 briefing with Dr. Greer and the witnesses when they first gave the VIP congressional briefing in Washington, D.C. I heard Dr. Greer and 11 military men and one woman who was a subcontractor to NASA. I heard them talk about what they know personally, what they've seen, what they've witnessed. The things they had to say were remarkable. But when you listened to these people and you heard the sincerity in their voice, you couldn't deny that they made this up. These were military men. These were very sincere, professional people, and they had information that I've been interested in for years, and it was coming out. And Dr. Greer and his volunteers put this together. And after I heard this, I decided that Congress needed to know about this. And there's only way, one way, that that'll happen.
 
 [00:49:27] Art Bell:  
 Without telling us who you work for, have you, as a matter of interest, gone to your boss with any of this information?
@@ -938,7 +938,7 @@ Okay.
 Longest continuous broadcast is what this man is talking about.
 
 [01:40:49] Caller 6 (Rick):  
-Yeah. Yes. I never heard nothing else after the ninety hours. I didn't know if he got you or not.
+Yeah. Yes. I never heard nothing else after the 90 hours. I didn't know if he got you or not.
 
 [01:40:54] Art Bell:  
 Oh, sir, I was had years ago.

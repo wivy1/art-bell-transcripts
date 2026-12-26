@@ -206,7 +206,7 @@ Exactly. But hey, you know, as far as cloning goes, I think basically whenever y
 Yes,
 
 [00:34:55] Caller 5:  
-Usually I think you can just estimate just based on the fact that the military probably used it thirty years ahead of anyone else before it even came out to be used in public, and I find that you don't bring that up much. Well, the fact that it's probably been going on for so long anyway.
+Usually I think you can just estimate just based on the fact that the military probably used it 30 years ahead of anyone else before it even came out to be used in public, and I find that you don't bring that up much. Well, the fact that it's probably been going on for so long anyway.
 
 [00:35:13] Art Bell:  
 Well, the reason I don't bring it up is because I don't know it for sure.

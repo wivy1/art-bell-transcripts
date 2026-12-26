@@ -47,7 +47,7 @@ Well, that's certainly true. Unfortunately, AM radio, for example, it's good for
 That's right. I've got a lot of 50,000-watters. Believe me, that do a great job of getting us all around the country. But they do; they are reflected back to Earth. Thankfully, that of course, is for example, is not the case with a shorter wave. For example, in the FM band.
 
 [00:07:16] Seth Shostak:  
-That's absolutely right. So television, which of course is in the FM, does just go straight out into space. That's why you don't get the TV programs from the next town over if it's 100 miles away. Sure. Because those signals are going out into space, and what that means is, of course, that you know the early episodes of I Love Lucy have gone out forty or fifty light years. So that means they've reached on the order of a thousand nearby stars.
+That's absolutely right. So television, which of course is in the FM, does just go straight out into space. That's why you don't get the TV programs from the next town over if it's 100 miles away. Sure. Because those signals are going out into space, and what that means is, of course, that you know the early episodes of I Love Lucy have gone out forty or fifty light years. So that means they've reached on the order of 1,000 nearby stars.
 
 [00:07:42] Art Bell:  
 Have they done it fairly efficiently? In other words, would you need more than a pair of rabbit ears on Mars or Jupiter, or as we go on out? By the time you get to Pluto, would you need a real array? How far out could you legibly discern our TV signals?
@@ -608,7 +608,7 @@ Everyone. Everyone.
 Is this going 24 hours a day?
 
 [00:42:41] Seth Shostak:  
-No, I wish it were. It's not. It goes twenty four hours a day when we're on the telescope, but you know they're in Green Bank. We can only afford to pay for about a quarter of the telescope time that's available on that antenna. So that means that every couple of months we get a couple of weeks worth of observing time.
+No, I wish it were. It's not. It goes 24 hours a day when we're on the telescope, but you know they're in Green Bank. We can only afford to pay for about a quarter of the telescope time that's available on that antenna. So that means that every couple of months we get a couple of weeks worth of observing time.
 
 [00:42:59] Art Bell:  
 Oh my! Oh my! I say again, why, as a society, a civilized technological society, are we not looking full time with the best we have, Seth?
@@ -713,7 +713,7 @@ Well, you have to keep in mind that we average the signal over 10 minutes. We wh
 Gotcha.
 
 [00:51:10] Seth Shostak:  
-Okay, because you know that builds up sensitivity, but then you lose all the short-term information like flashing lights or moving cars. You know, you just get this. They all turn out to be streaks. So that's what we do in the radio. We sort of average the signal for ten minutes to build up the sensitivity.
+Okay, because you know that builds up sensitivity, but then you lose all the short-term information like flashing lights or moving cars. You know, you just get this. They all turn out to be streaks. So that's what we do in the radio. We sort of average the signal for 10 minutes to build up the sensitivity.
 
 [00:51:25] Art Bell:  
 Right.
@@ -857,7 +857,7 @@ Well, I don't know, but I'll tell you. What can I do? I can bet you a cup of cof
 Sure,
 
 [01:00:52] Seth Shostak:  
-They might find it first, and you know, it would surprise me if the Australian government was also nefarious, as it were, and shut this all down. And the other thing is, if you want to confirm this signal, if you want to be sure it's real, you need telescopes on the other side of the world because you know the Earth is rotating, and for twelve hours a day, probably this signal is going to disappear, and you don't want it to disappear. You want to monitor it twenty four hours a day, so you got to involve somebody on the other side of the world. And I just think there's going to be hundreds of people involved right away, and to shut them all down, shut them all up, seems to me not likely. Okay.
+They might find it first, and you know, it would surprise me if the Australian government was also nefarious, as it were, and shut this all down. And the other thing is, if you want to confirm this signal, if you want to be sure it's real, you need telescopes on the other side of the world because you know the Earth is rotating, and for 12 hours a day, probably this signal is going to disappear, and you don't want it to disappear. You want to monitor it 24 hours a day, so you got to involve somebody on the other side of the world. And I just think there's going to be hundreds of people involved right away, and to shut them all down, shut them all up, seems to me not likely. Okay.
 
 [01:01:35] Art Bell:  
 So the most excitement you've had has been SOHO, and then you mentioned an incident some months earlier.
@@ -1682,7 +1682,7 @@ I have an astronomy astrology question for the doctor. All right. I was wonderin
 All right. All right.
 
 [01:58:59] Seth Shostak:  
-Well, that last one's probably got me stumped, but I can maybe attack some of the others. Yeah, Pluto. You know, of course, ninth planet. It's the farthest one out there, and it's got this big moon, which is almost as big as it is. Carry on. But those, you know, we call them planets, and you could say, well, maybe they're just big asteroids that got captured into an orbit that makes them pretty much like a planet. The orbit of Pluto is a little bit unusual compared to the other planets, so there's some possibility that Pluto. I mean, it's even been suggested it was an escaped moon from Neptune and so forth. But let's call it a planet. If you go out beyond Pluto, there are other big rocks out there, okay? And something like a dozen have been discovered in the last 15 or 20 years. When I say big rocks, they're on the order of the size of a football field or a couple of miles across. Now, you're going to call those planets? Yes, almost a matter of definition. We don't. We call them asteroids. If you go further out, you hit the Oort cloud. Now, you can't really see the Oort cloud, but you know it's there. This is a big cloud of comets. When I say big cloud, I mean there are like maybe a hundred trillion comets out there. Small things, the big things. This comet that was visiting us last spring,
+Well, that last one's probably got me stumped, but I can maybe attack some of the others. Yeah, Pluto. You know, of course, ninth planet. It's the farthest one out there, and it's got this big moon, which is almost as big as it is. Carry on. But those, you know, we call them planets, and you could say, well, maybe they're just big asteroids that got captured into an orbit that makes them pretty much like a planet. The orbit of Pluto is a little bit unusual compared to the other planets, so there's some possibility that Pluto. I mean, it's even been suggested it was an escaped moon from Neptune and so forth. But let's call it a planet. If you go out beyond Pluto, there are other big rocks out there, okay? And something like a dozen have been discovered in the last 15 or 20 years. When I say big rocks, they're on the order of the size of a football field or a couple of miles across. Now, you're going to call those planets? Yes, almost a matter of definition. We don't. We call them asteroids. If you go further out, you hit the Oort cloud. Now, you can't really see the Oort cloud, but you know it's there. This is a big cloud of comets. When I say big cloud, I mean there are like maybe 100 trillion comets out there. Small things, the big things. This comet that was visiting us last spring,
 
 [02:00:10] Art Bell:  
 Hale-Bopp?
@@ -1865,7 +1865,7 @@ Well, that's a good question from Tom. Actually, we don't broadcast deliberately
 A lot of collective noise.
 
 [02:13:33] Seth Shostak:  
-There's a lot of noise, and the TV signals, you know, go on and off. The station runs on a rotating earth, so for twelve hours a day, you don't see it at all, and so forth. We don't deliberately broadcast, although there have been occasional attempts. There was one in 1974 using that big antenna down in Puerto Rico, the Arecibo telescope, and there was a message sent for 3 minutes into space. But it was sent to a big star cluster in our galaxy, a globular cluster called M13.
+There's a lot of noise, and the TV signals, you know, go on and off. The station runs on a rotating earth, so for 12 hours a day, you don't see it at all, and so forth. We don't deliberately broadcast, although there have been occasional attempts. There was one in 1974 using that big antenna down in Puerto Rico, the Arecibo telescope, and there was a message sent for 3 minutes into space. But it was sent to a big star cluster in our galaxy, a globular cluster called M13.
 
 [02:13:59] Art Bell:  
 Why M13? They must have had some great, interesting suspicion about M13 as a prime candidate.

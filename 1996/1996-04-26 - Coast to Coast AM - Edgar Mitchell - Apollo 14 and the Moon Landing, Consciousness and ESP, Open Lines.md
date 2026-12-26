@@ -852,13 +852,13 @@ You know what I want to know too?
 What's that?
 
 [01:02:57] Art Bell:  
-We went to the moon. Went to the moon. Went to the moon. Now we haven't gone to the moon in thirty years. How come?
+We went to the moon. Went to the moon. Went to the moon. Now we haven't gone to the moon in 30 years. How come?
 
 [01:03:03] Caller 18 (Charles):  
 Yeah, yeah, that's hit me.
 
 [01:03:04] Art Bell:  
-I'd love to hear the answer to that one. Thank you very much. Thirty years. We did it. We did it again and again and again. Then we just flat stopped. How come? There ought to be a good answer for that one, shouldn't there? We'll be right back.
+I'd love to hear the answer to that one. Thank you very much. 30 years. We did it. We did it again and again and again. Then we just flat stopped. How come? There ought to be a good answer for that one, shouldn't there? We'll be right back.
 
 [01:03:21] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

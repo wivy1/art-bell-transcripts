@@ -770,7 +770,7 @@ Well, what you do is you look at the way the signal is changing frequency with t
 Oh yes.
 
 [01:14:57] Seth Shostak:  
-And you know they take maybe ten minutes or something to go across the sky.
+And you know they take maybe 10 minutes or something to go across the sky.
 
 [01:15:01] Art Bell:  
 Oh, you're talking about polar orbiters, that kind of thing. Sure. But what about the ones that are virtually stationary?
@@ -800,10 +800,10 @@ All right. I said, is it at the beginning of the half hour? Is it possible you m
 Yeah, well, as I say, that's certainly a possibility, and it was more of a possibility. You always ended up in the old days, in the good old days of SETI, when you would go down to the telescope and record the data and come back and look at it later. You always sort of ended up with a drawer full of you know a few dozen signals that you got, and you say, well, you know, they look pretty good, and then you would go back to the telescope three months later, and you know you wouldn't find them again. So it's just you know one of those things. You could say, well, I don't know what it was. It wasn't there the second time, so I'm not going to win the Nobel Prize for that. And the Wow signal was kind of one of those deals, although they looked again a little over a minute after they first found it, because that particular telescope had actually, if you will, two receivers on it. And first one sweeps the sky, and then the other one sweeps the sky 70 seconds later, and the second one did not see it. So whatever it was, it was very very short-lived. Now that signal has been looked for again over and over by people using you know better telescopes, better receivers, and indeed one of the fellows who's been doing that, a guy by the name of Robert Gray in Chicago has asked if he and I could go up to the Allen Telescope Array this summer and look for the Wow signal again. So we'll do that, but all the efforts so far have unfortunately have not been quite so Wowy.
 
 [01:18:14] Art Bell:  
-Okay, all right, hold it right there. Other than the terrestrial broadcasting we do of radio and television, I think there was only one instance of our world transmitting a signal into outer space, and that lasted for all of about fifteen seconds or so. So I wonder why we imagine that other civilizations would do it for any extended period of time. I'm Art Bell.
+Okay, all right, hold it right there. Other than the terrestrial broadcasting we do of radio and television, I think there was only one instance of our world transmitting a signal into outer space, and that lasted for all of about 15 seconds or so. So I wonder why we imagine that other civilizations would do it for any extended period of time. I'm Art Bell.
 
 [01:18:38] Art Bell:  
-What I mentioned just prior to the break was I think it was about a fifteen second. I don't think it was fifteen minutes. I think it was about a 15 second signal that we once transmitted. Now, Arecibo is a receiving apparatus, basically, but at one point we apparently turned it into a transmitting apparatus, and I think transmitted a signal, a very strong signal, into space for about 15 seconds. When Seth gets back, we'll ask about that. Well, all right, Seth, is that true? Was it a 15 second burst transmission we made from Arecibo?
+What I mentioned just prior to the break was I think it was about a fifteen second. I don't think it was 15 minutes. I think it was about a 15 second signal that we once transmitted. Now, Arecibo is a receiving apparatus, basically, but at one point we apparently turned it into a transmitting apparatus, and I think transmitted a signal, a very strong signal, into space for about 15 seconds. When Seth gets back, we'll ask about that. Well, all right, Seth, is that true? Was it a 15 second burst transmission we made from Arecibo?
 
 [01:19:10] Seth Shostak:  
 Well, it was a little bit longer. Actually, it was three minutes, Art.
@@ -1277,7 +1277,7 @@ Well, the ones that come to mind are the ones made from the space shuttle, where
 Actually, I would probably say that the sightings really took off after we exploded the first atomic bomb, and that's about right.
 
 [01:54:11] Seth Shostak:  
-Well, that's okay too. All right, so that's another 2 years, right? 1945. So we've had sixty years of this, a little more than 60 years. Add sixty years to 1492, right? So now we're talking about you know 1552, and start asking the North American natives, "Do you think you're being visited by Europeans?" You know, they probably wouldn't be sitting around debating it and arguing the merits of the case. They knew.
+Well, that's okay too. All right, so that's another 2 years, right? 1945. So we've had 60 years of this, a little more than 60 years. Add sixty years to 1492, right? So now we're talking about you know 1552, and start asking the North American natives, "Do you think you're being visited by Europeans?" You know, they probably wouldn't be sitting around debating it and arguing the merits of the case. They knew.
 
 [01:54:41] Art Bell:  
 No. Although, actually, you can go right back to the Stone Age, and there were some interesting scrawlings, very interesting scrawlings in stone. So, these sightings may have been going on for as long as we're able to record them.

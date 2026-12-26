@@ -874,7 +874,7 @@ And that's you know the sky's the limit now. I mean that's very true because I w
 Yes, I know.
 
 [01:00:06] Albert Taylor:  
-That was you know what fifteen years ago.
+That was you know what 15 years ago.
 
 [01:00:09] Art Bell:  
 That's right.
@@ -1180,7 +1180,7 @@ thousand. I, you know, I would look like look almost looking down at a marble. I
 I think, yeah, I think I heard that.
 
 [01:12:52] Albert Taylor:  
-And yet this airplane was forty years old. I mean, think about that. It set a record and it's forty years old.
+And yet this airplane was 40 years old. I mean, think about that. It set a record and it's 40 years old.
 
 [01:12:57] Art Bell:  
 I am thinking about it. So

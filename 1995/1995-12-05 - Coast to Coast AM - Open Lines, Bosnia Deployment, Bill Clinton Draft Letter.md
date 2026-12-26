@@ -717,7 +717,7 @@ So a couple years ago, huh?
 Yeah, a couple years.
 
 [00:59:24] Caller 10 (Andy):  
-Oh, it's yeah. I think if you came back through here, you'd be surprised. It's grown a lot. There's you know, I'm right in the Salt Lake County area, and there's about a million people pretty close to it.
+Oh, it's yeah. I think if you came back through here, you'd be surprised. It's grown a lot. There's you know, I'm right in the Salt Lake County area, and there's about 1 million people pretty close to it.
 
 [00:59:38] Art Bell:  
 Well, I can. I can. Let me tell you, I can remember Salt Lake then downtown, the city had, like most cities, skyscrapers.
@@ -2610,7 +2610,7 @@ Well, I was very fortunate being a musician for most of my life. I got to meet h
 Really?
 
 [02:30:12] Caller 34 (Mike):  
-And and it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe ten minutes or so because I happened to be at a party that that some managers were throwing.
+And and it was she was one of those type of people that I don't know. It was very you just wanted to be in the room with her. Oh. And it was only for about maybe 10 minutes or so because I happened to be at a party that that some managers were throwing.
 
 [02:30:31] Art Bell:  
 There are certain things you remember all your life. I once got to kiss Olivia Newton-John.
@@ -2814,7 +2814,7 @@ Yeah,
 After I thought about it, I thought, well, if a camera is invasive, or I feel it is, and it throws me off my game, then it's invasive. I don't care whether it's the British camera or American camera doesn't matter. It's invasive.
 
 [02:39:46] Caller 36 (Chris):  
-Well, I was kind of interested that they were going to do a show on you because when I was over there, they're like almost ten years behind on TV shows in general. You know, they were like when I was there, they were just starting to show Charlie's Angels and stuff like that.
+Well, I was kind of interested that they were going to do a show on you because when I was over there, they're like almost 10 years behind on TV shows in general. You know, they were like when I was there, they were just starting to show Charlie's Angels and stuff like that.
 
 [02:39:58] Art Bell:  
 Really?

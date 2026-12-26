@@ -77,7 +77,7 @@ You could basically have the Earth go back to its natural luster because you'd p
 Boy,
 
 [00:17:20] Richard C. Hoagland:  
-Made perfect sense. So when I looked at these pictures fifteen years ago, God, has it been that long? Fifteen years ago, I'm looking at this complex and I'm seeing indications, just hints, on the Viking data that what we're looking at are huge versions of Paolo Soleri's vision. It's taken us now 15 years for me to sit here tonight, looking at this computer screen, looking at the absolute overwhelming confirmation of that model.
+Made perfect sense. So when I looked at these pictures 15 years ago, God, has it been that long? 15 years ago, I'm looking at this complex and I'm seeing indications, just hints, on the Viking data that what we're looking at are huge versions of Paolo Soleri's vision. It's taken us now 15 years for me to sit here tonight, looking at this computer screen, looking at the absolute overwhelming confirmation of that model.
 
 [00:17:51] Art Bell:  
 All right, the third set of photographs to be taken by the satellite were to be everybody had hoped of the fort. Yep. They didn't quite get that, did they?
@@ -803,7 +803,7 @@ Well, they can hit the button on your website that takes them over to our PSI TE
 What hours is that operative?
 
 [01:32:56] Edward A. Dames:  
-Twenty four hours a day.
+24 hours a day.
 
 [01:32:57] Art Bell:  
 Even now, anywhere, so Canada, excellent! 1-888-878-0333. It's an easy number. And how else they can go to the website?

@@ -4752,7 +4752,7 @@ It's all right.
 Yeah, I guess it just had to do with all the reminiscing that you were doing earlier in the show with your mother. I was wondering how you came to settle in a place called Pahrump, Nevada, and what it's like to live there. What's the topography? What- how big is it?
 
 [03:07:13] Art Bell:  
-It's about 23,000 population now, so it's grown tremendously. It is very serious desert. It's not far from Death Valley. I came to live here because I originally lived for almost a decade in Las Vegas, which is about 65 miles from here, and Las Vegas got to be too big for me. It was well over. It's now well over a million people, and that's a big city. Yeah, it is. Yeah. So this looked like the closest, and I commuted for a long time between here and Las Vegas.
+It's about 23,000 population now, so it's grown tremendously. It is very serious desert. It's not far from Death Valley. I came to live here because I originally lived for almost a decade in Las Vegas, which is about 65 miles from here, and Las Vegas got to be too big for me. It was well over. It's now well over 1 million people, and that's a big city. Yeah, it is. Yeah. So this looked like the closest, and I commuted for a long time between here and Las Vegas.
 
 [03:07:52] Caller 74 (John):  
 Do you have a high unemployment rate in Pahrump or?
@@ -5121,7 +5121,7 @@ Yeah, we have.
 Still pretty rural, though, huh?
 
 [03:25:01] Art Bell:  
-Yes, and it will be for some time. I mean, this valley is about twice the size of the Las Vegas Valley, where there are a million people.
+Yes, and it will be for some time. I mean, this valley is about twice the size of the Las Vegas Valley, where there are 1 million people.
 
 [03:25:10] Caller 80 (Don):  
 Yeah, you said well water, though, huh?

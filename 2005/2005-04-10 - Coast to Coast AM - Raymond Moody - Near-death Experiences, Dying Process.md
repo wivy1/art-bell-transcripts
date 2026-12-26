@@ -544,7 +544,7 @@ You know, back in the seventies, I actually heard quite a number of stories from
 Did any of them report they were able to block them in any way? In other words, become professionally detached to the point that they were not affected?
 
 [01:10:10] Raymond Moody:  
-Not to not that I don't remember ever hearing anyone say that. As a matter of fact, I remember a very nice oncologist I met back in about 1973 or four telling me that he had made it a routine that when his patient passed away, he would stay in the room with them for about thirty minutes or so, talking with them.
+Not to not that I don't remember ever hearing anyone say that. As a matter of fact, I remember a very nice oncologist I met back in about 1973 or four telling me that he had made it a routine that when his patient passed away, he would stay in the room with them for about 30 minutes or so, talking with them.
 
 [01:10:41] Art Bell:  
 Really?
@@ -766,10 +766,10 @@ I'm an emergency physician in Washington State.
 An emergency physician in Washington State for how long, Tom?
 
 [01:35:20] Tom:  
-Twenty-three years.
+23 years.
 
 [01:35:21] Art Bell:  
-Twenty-three years, and you have something you want to say?
+23 years, and you have something you want to say?
 
 [01:35:24] Tom:  
 I've been. I'm a board-certified emergency physician, and I've been doing this for a very long time, and have attended the deaths of an awful lot of people. And I can't believe that the story that your guest just told sort of meshes in with the story that happened to me. I was in the emergency department late one evening when a woman had a cardiac arrest at a restaurant, and she had completely collapsed, was unresponsive, and they called the ambulance. The ambulance drove down about six or eight blocks, got an elevator up the service elevator up to where she was at, and when they found her, she was completely unresponsive and in ventricular fibrillation. There was no blood flow to her brain at all. And when they arrived at the scene, they put a breathing tube in her and gave her some electric shocks, and her heart started beating. And it was about five minutes. It was at the very, very out, the very, very longest that people who suffer this kind of event come back with any kind of meaningful intellectual activity.

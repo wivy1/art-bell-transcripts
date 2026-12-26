@@ -178,7 +178,7 @@ Back now to John Ronner. John, John, I'm not sure how to approach this. There is
 Have you?
 
 [00:19:15] Art Bell:  
-And I have never this show, as a matter of fact, for ten years.
+And I have never this show, as a matter of fact, for 10 years.
 
 [00:19:19] John Ronner:  
 Oh, really?

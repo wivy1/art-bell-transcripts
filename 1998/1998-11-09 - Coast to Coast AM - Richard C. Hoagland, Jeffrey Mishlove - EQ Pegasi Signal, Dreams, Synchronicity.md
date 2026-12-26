@@ -922,7 +922,7 @@ Well, it's still controversial, even in the parapsychology community. Psychokine
 Over what period of time did you study Mr. Owens?
 
 [00:53:32] Jeffrey Mishlove:  
-I met him in 1976, and he died in 1987. So I was monitoring his demonstrations during that time, and I also acquired the historical records of demonstrations that he had been doing for about another ten years or so prior to that.
+I met him in 1976, and he died in 1987. So I was monitoring his demonstrations during that time, and I also acquired the historical records of demonstrations that he had been doing for about another 10 years or so prior to that.
 
 [00:53:51] Art Bell:  
 Prior to that, so for better than 20 years, really.

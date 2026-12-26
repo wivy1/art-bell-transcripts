@@ -1334,10 +1334,10 @@ You can download it.
 You can get to the NIDS website, folks. Right at my website, just go to the guest, and the website is right there. You can jump over to it right now and then bookmark it as you wish. There's a hotline number that we want to get out one more time for NIDS, and this is for anything that's going on, any physical evidence you have, or any current UFO sightings. Area code 702-798-1700. That's an easy number: 702-798-1700. It's open right now, although it's probably about to close. Right?
 
 [02:57:31] Colm Kelleher:  
-Well, yeah, fifteen minutes or so, you know.
+Well, yeah, 15 minutes or so, you know.
 
 [02:57:34] Art Bell:  
-Okay, another fifteen minutes. Then normally during the day, correct?
+Okay, another 15 minutes. Then normally during the day, correct?
 
 [02:57:37] Colm Kelleher:  
 Yeah, it's open from eight a.m. till nine p.m. every day, and then on Saturdays it's eight a.m. to five p.m. But there's messaging system so that an investigator will get back to anybody who calls any time, any, you know, seven, seven twenty, twenty-four.

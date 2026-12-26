@@ -592,7 +592,7 @@ Talk to the dead.
 I don't like that one already.
 
 [00:33:03] Brendan Cook:  
-And this is, you know, here's the thing. This is so old. If you remember when we do these tracks now, and for at least ten years, we loop these, so we will play them in context with you know the investigator speaking, the EVP, and then we'll cut the EVP out and play that twice by itself just for clarity.
+And this is, you know, here's the thing. This is so old. If you remember when we do these tracks now, and for at least 10 years, we loop these, so we will play them in context with you know the investigator speaking, the EVP, and then we'll cut the EVP out and play that twice by itself just for clarity.
 
 [00:33:26] Art Bell:  
 Yeah, and I'm going to do it one more time too. And again, the ghost voice says?

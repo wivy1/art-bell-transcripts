@@ -1369,7 +1369,7 @@ Yeah, it is. I mean, I'm you know I'm a little long in the tooth. Most people ta
 That's okay.
 
 [01:32:08] Caller 17 (Tom):  
-You know, I wanted to have a little adventure. My last thirty years of productivity or
+You know, I wanted to have a little adventure. My last 30 years of productivity or
 
 [01:32:15] Art Bell:  
 It? Okay, yes. What's it like living in China? Can you tell me? And everybody?

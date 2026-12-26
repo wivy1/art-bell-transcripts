@@ -755,7 +755,7 @@ Yeah. And so, being into the hobby you are, I guess a hobby now turning into a b
 Oh yes, yeah, yeah. Well, I've been doing this for a living now for 10 years.
 
 [00:47:38] Art Bell:  
-Ten years.
+10 years.
 
 [00:47:40] David John Oates:  
 I actually have quite a thriving practice in San Diego where I use this in therapy and counseling.

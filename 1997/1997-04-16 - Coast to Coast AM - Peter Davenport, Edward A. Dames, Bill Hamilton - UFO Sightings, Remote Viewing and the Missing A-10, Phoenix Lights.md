@@ -1343,7 +1343,7 @@ Okay,
 I hope I've been of some help.
 
 [01:40:43] Art Bell:  
-Thank you very much. Take care. It is a night of great mystery and concern. Why? we have been? Are we under an alert status for? Well, now in excess, I know personally of twelve hours when they began announcing it. About this time, actually on CNN.
+Thank you very much. Take care. It is a night of great mystery and concern. Why? we have been? Are we under an alert status for? Well, now in excess, I know personally of 12 hours when they began announcing it. About this time, actually on CNN.
 
 [01:41:50] Art Bell:  
 In a moment, the Assistant State Director for MUFON in Arizona, Bill Hamilton. He's the guy who got the good footage of the stuff going on over Arizona. You know, all those flares. Bill Hamilton coming up in a moment. Who just sent me a fax which says we have had sightings south of here near Chandler and College. I think it's C O L L I D G E College on the night of April 14th. There was a sighting in Tucson, April 12th, a UFO chased by jets going west. Last night at about nine thirty, there was a sighting over South Mountain in Phoenix. We've had reports in Arizona of stepped up military activity and military alerts. Don't know why. The sighting reports have been coming in nearly every night since last weekend. Bill Hamilton, he'll be here in a moment. Here from Phoenix, Arizona, is Bill Hamilton. And Bill, I had a caller a little while ago, who said, "You know this whole UFO thing. How come UFOs are never seen over urban areas?" I assume that you would argue with that.

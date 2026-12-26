@@ -915,7 +915,7 @@ We have. We've definitely heard of the vast amount of reports that are that have
 Yes.
 
 [01:30:15] Colm Kelleher:  
-I'm not sure if they're triangular. We had a case actually in the same region where eleven different eyewitnesses in four separate cars traveling at about 11:30 at night. They were driving in a convoy through a remote canyon. Now, three of these people hold high-level executive positions in an organization, and they're a couple of them are actually involved in local political office too.
+I'm not sure if they're triangular. We had a case actually in the same region where 11 different eyewitnesses in four separate cars traveling at about 11:30 at night. They were driving in a convoy through a remote canyon. Now, three of these people hold high-level executive positions in an organization, and they're a couple of them are actually involved in local political office too.
 
 [01:30:48] Art Bell:  
 Oh.

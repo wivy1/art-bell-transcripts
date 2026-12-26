@@ -920,7 +920,7 @@ I think that they might have to go through a review committee, but I'm pretty su
 They'd have to reconcile the House and Senate version.
 
 [00:32:53] Caller 5 (Tawasi):  
-I'm pretty sure it went through the Senate already. I'm not. I'm not sure on the specifics on it, but man. It's pretty alarming. The whole twenty-year plan for one power plant a week every week for twenty years.
+I'm pretty sure it went through the Senate already. I'm not. I'm not sure on the specifics on it, but man. It's pretty alarming. The whole twenty-year plan for one power plant a week every week for 20 years.
 
 [00:33:08] Art Bell:  
 Yeah, I'm not happy with it. Well, you know, I'm not happy with the direction that his planning is taking us. I think that it's we're at a critical juncture where we still need gas, we need oil. I'm a realist, but we also had better get busy on alternative sources, or we're dead meat.
@@ -2609,7 +2609,7 @@ Well, use your mind for me and push.
 Well, you have to find yourself a good chiropractor. Show him the MRIs, show him the X-rays, and that's what you must do. Because if you don't do it, it's just like having a dislocated finger that you don't pop back into place. It's going to stay that way.
 
 [02:24:19] Art Bell:  
-Okay, sir, I appreciate it. Thank you. But I am actively discouraging people from commenting on my back. If you would please, thank you. But he's right. I mean, it may be that remote healing of this sort of thing is possible. I don't know. Maybe some people out there would like to take your advice and give it a shot. I'm a willing subject if people want to try that. But I don't want to talk about it on the air, doctor. Hold on. We'll be right back and do another thirty minutes of calls. How's that?
+Okay, sir, I appreciate it. Thank you. But I am actively discouraging people from commenting on my back. If you would please, thank you. But he's right. I mean, it may be that remote healing of this sort of thing is possible. I don't know. Maybe some people out there would like to take your advice and give it a shot. I'm a willing subject if people want to try that. But I don't want to talk about it on the air, doctor. Hold on. We'll be right back and do another 30 minutes of calls. How's that?
 
 [02:24:48] Marilyn Schlitz:  
 Great.

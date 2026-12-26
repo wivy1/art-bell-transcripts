@@ -92,7 +92,7 @@ Well, as we're sitting there facing to the west, then it would be more to our so
 And it just repeated this half a dozen times.
 
 [00:19:43] Larry Riesel (recording):  
-Right, about the span of forty minutes.
+Right, about the span of 40 minutes.
 
 [00:19:45] Linda Moulton Howe (recording):  
 And when you looked at this object through binoculars, what did you see?

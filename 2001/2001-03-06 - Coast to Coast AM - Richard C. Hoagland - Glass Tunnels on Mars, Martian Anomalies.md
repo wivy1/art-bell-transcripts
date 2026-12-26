@@ -1174,7 +1174,7 @@ Might be able to get there,
 Would evolve. And if you go back to the early '60s, late '50s, they were projecting a man landing on Mars in the 1980s.
 
 [01:06:49] Art Bell:  
-All right, but twenty years. The basic central tenet of the Brookings report was basically put in a nutshell that if we had contact with extraterrestrials, we'd go crackers.
+All right, but 20 years. The basic central tenet of the Brookings report was basically put in a nutshell that if we had contact with extraterrestrials, we'd go crackers.
 
 [01:07:02] Richard C. Hoagland:  
 Oh, it's the classic, right, Jack Nicholson line.

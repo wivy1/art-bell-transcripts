@@ -328,7 +328,7 @@ Hi, Mark. I'm on this radio. I'm sitting here watching Rush on television.
 Rush, yes.
 
 [00:50:44] Caller 3:  
-Yeah, he's bashing Hillary too. I can't believe this. You know, it's election time, and it's that same old rhetoric again. You know, they're bringing up all these old bones out of the closet about Clinton. I mean, what president hasn't had this over the his, you know, try for president in the last fifty years. I mean,
+Yeah, he's bashing Hillary too. I can't believe this. You know, it's election time, and it's that same old rhetoric again. You know, they're bringing up all these old bones out of the closet about Clinton. I mean, what president hasn't had this over the his, you know, try for president in the last 50 years. I mean,
 
 [00:51:04] Art Bell:  
 All right, that's a fair question, Roger. How different is the trouble that Mr. Clinton is in from what other presidents have faced? Is this more serious? Is this potentially Watergate type serious, or is this just sort of electioneering ahead of time here?
@@ -546,7 +546,7 @@ Well, I think those have been very conventional foreign policy issues that you'r
 So I, you know, we we can debate Bill Clinton's policies as president. My point really was was very simple, which is that he hasn't had much time for better or for worse to devote to either domestic or foreign policy, because so much of the energy of this administration has been consumed by Whitewater and by Paula Jones and by scandals of the Arkansas past. He would have had a lot more time and a lot more energy to devote if he hadn't had such a corrupt record in Arkansas.
 
 [01:10:23] Art Bell:  
-All right, no matter what happens in Russia, and it looks like the deal is in, it's going to be Yeltsin again, and that I guess would be good for us because we've had all our eggs in his basket. But at best, about half the Russian people, or near half, basically, want a return to communism. So somewhere down the line, there could be a big problem with Russia. They've got twenty thousand nuclear weapons still, basically, either pointed at or that could be pointed at us very quickly. I'm sure they still are, frankly. If this president was ever faced with a really serious presidential kind of first strike, what do we do? Kind of decision. Would... how much trouble would we be in?
+All right, no matter what happens in Russia, and it looks like the deal is in, it's going to be Yeltsin again, and that I guess would be good for us because we've had all our eggs in his basket. But at best, about half the Russian people, or near half, basically, want a return to communism. So somewhere down the line, there could be a big problem with Russia. They've got 20,000 nuclear weapons still, basically, either pointed at or that could be pointed at us very quickly. I'm sure they still are, frankly. If this president was ever faced with a really serious presidential kind of first strike, what do we do? Kind of decision. Would... how much trouble would we be in?
 
 [01:11:07] Roger Morris:  
 I don't have very much confidence in Bill Clinton as a crisis manager. He never managed crises very well. And again, in his years as as governor of Arkansas, he hasn't had to confront, thank God, anything very earth shattering in these first three and a half years. But he is not known as a particularly cool customer. His aides are not particularly strong or brilliant in national security affairs. I think he would be a very political decision maker. He might well make his choices in terms of what his political fortunes were. That's the peril, of course, of being under siege at home as he is making a decision about a fateful foreign policy issue in terms of his popularity or in terms of the political problems of the moment, not in terms of the long range interests of the country.
@@ -1342,7 +1342,7 @@ I just kind of floated to a cab, and got in a cab and went back to the ship. Now
 Maybe you weren't, and maybe you were levitating. Well, there you go. Boy, you talk about levitation, and here come the levitators. Just walked, just floated about 6 inches above that teak deck, huh? West of the Rockies, you're on the air. Hello.
 
 [01:51:57] Caller 20:  
-Hi, Art. I was trying to call you for like forty minutes to find out what the object was you were doing with the viewing.
+Hi, Art. I was trying to call you for like 40 minutes to find out what the object was you were doing with the viewing.
 
 [01:52:05] Art Bell:  
 I just said that on the radio.

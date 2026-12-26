@@ -683,7 +683,7 @@ Yeah,
 And there are so many things in the prophecies that relate to our previously fixed agenda on what religion was and where everybody came from and how it happened that it would only result in great detrimental harm to the people who had the stories. There was also because of the persecution and the genocide that went on here in this country, and it went on all over the place. But what happened here? There were people who would speak about the prophecies, and they would literally have their eyes burned out or their tongues cut out. And we're not talking about a hundred years ago. I'm talking 30 years ago.
 
 [00:49:33] Art Bell:  
-Thirty years ago,
+30 years ago,
 
 [00:49:35] Robert Ghost Wolf:  
 Yes. And so at that time, nobody was willing to come out. It was too dangerous. But now we're at a point where I think that the elders are looking at what's going on in the world universally, especially what's happening with the children, because it's no longer an isolated situation that's happening somewhere far off the rez down in L.A. It's happening right on the reservation. It's happening in Canada. It's happening in Alaska. It's happening in China.

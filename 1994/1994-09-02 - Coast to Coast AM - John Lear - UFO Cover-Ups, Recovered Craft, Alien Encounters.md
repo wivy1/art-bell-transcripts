@@ -1051,10 +1051,10 @@ Art, great show. Question. Sounds like if the U.S. has some of this technology, 
 All right. What about it, John?
 
 [01:31:32] John Lear:  
-Well, it certainly can, and this may be the result of the breakdown of the Soviet Union. Maybe we told them what we got and which direction we want them to go in. I don't know that for a fact, but it's possible that happened. Our technology base is about thirty years of where everyone thinks it is. When you look at the space shuttle and all the satellites and the neat stuff we got going, our technology base is thirty years ahead of that.
+Well, it certainly can, and this may be the result of the breakdown of the Soviet Union. Maybe we told them what we got and which direction we want them to go in. I don't know that for a fact, but it's possible that happened. Our technology base is about 30 years of where everyone thinks it is. When you look at the space shuttle and all the satellites and the neat stuff we got going, our technology base is 30 years ahead of that.
 
 [01:31:59] Art Bell:  
-Thirty years ahead of that.
+30 years ahead of that.
 
 [01:32:01] John Lear:  
 Just to give you an example of what I'm talking about, about 25 years ago, you read in the paper about talking rock technology.

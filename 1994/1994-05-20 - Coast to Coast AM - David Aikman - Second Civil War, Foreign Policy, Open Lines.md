@@ -62,7 +62,7 @@ That's correct.
 How long have you been with Time, and what have you done?
 
 [00:05:30] David Aikman:  
-Well, I've been with Time 23 years. I've been most of that time a foreign correspondent in Middle East, Far East, Russia, and about sixty other countries. Seen some fairly remarkable events of our day, I guess.
+Well, I've been with Time 23 years. I've been most of that time a foreign correspondent in Middle East, Far East, Russia, and about 60 other countries. Seen some fairly remarkable events of our day, I guess.
 
 [00:05:44] Art Bell:  
 Well, I guess. What would you consider to be the high point of your career, or the high points of your career? Your favorite assignments?
@@ -2294,7 +2294,7 @@ Yeah, I was afraid you were going to say each day was going to be that long.
 It is. It is very exciting, though.
 
 [02:32:17] Caller 2 (Sunshine):  
-Yes, it certainly is, and to know that Dreamland is on, I just-I could kill myself for missing it last week. I've told my husband about it many times, and we've tried to hunt it down. Anyway, very dear friend, and thanks to our best men thirty years ago, as the retiree of the telephone company, of many years, and he and my husband have been phone talking, and I handed my husband listening. You can't tell what held the telephone bills all about anymore unless yours is different than ours. We keep trying to figure it out, you know, and hoping we aren't as stupid as we appear. But anyway, he's talking to Bill, and in the process, and he's he just. Pahrump. Who or what in the hell is Pahrump?
+Yes, it certainly is, and to know that Dreamland is on, I just-I could kill myself for missing it last week. I've told my husband about it many times, and we've tried to hunt it down. Anyway, very dear friend, and thanks to our best men 30 years ago, as the retiree of the telephone company, of many years, and he and my husband have been phone talking, and I handed my husband listening. You can't tell what held the telephone bills all about anymore unless yours is different than ours. We keep trying to figure it out, you know, and hoping we aren't as stupid as we appear. But anyway, he's talking to Bill, and in the process, and he's he just. Pahrump. Who or what in the hell is Pahrump?
 
 [02:33:04] Art Bell:  
 Well, I actually I think that's printed on a T-shirt that they sell here. But where the hell is Pahrump, or what the hell is Pahrump, or something or another?

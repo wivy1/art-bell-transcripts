@@ -1683,7 +1683,7 @@ Never ever feel safe anywhere, Art.
 Well, after that, you don't. Yeah, believe me.
 
 [02:19:48] Caller 3 (Kathy):  
-No. Well, keeping in topic form here, whenever people go to locations, Laurie, to do movies, many movies about poltergeist or just strange subjects about how about biographies about actors who are dead sixty years or so. Has there ever been a story that's good enough to tell about a haunting on a set?
+No. Well, keeping in topic form here, whenever people go to locations, Laurie, to do movies, many movies about poltergeist or just strange subjects about how about biographies about actors who are dead 60 years or so. Has there ever been a story that's good enough to tell about a haunting on a set?
 
 [02:20:09] Art Bell:  
 Oh, good question, Kathy, and I bet there is.

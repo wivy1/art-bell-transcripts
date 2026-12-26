@@ -371,7 +371,7 @@ Yeah, sure. That makes sense. You worked at last, worked I guess at Vandenberg A
 Right. I worked for the weather squadron at Vandenberg Air Force Base, and did that for something on the order of ten years.
 
 [00:14:54] Art Bell:  
-Ten years.
+10 years.
 
 [00:14:55] Steven M. Sambol:  
 Uh huh.

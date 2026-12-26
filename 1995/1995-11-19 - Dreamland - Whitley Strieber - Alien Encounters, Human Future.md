@@ -278,7 +278,7 @@ Frozen. You remember? I'll bet you saw the movie Langoliers, didn't you?
 No, I didn't.
 
 [00:29:20] Art Bell:  
-The TV. Okay. Well, simply, it was a TV movie about an airplane, and all of a sudden, everybody except those who had been asleep on the airplane were gone. I mean, they were gone, and what had occurred, without dragging this out, is they had slipped in time back about I don't know only fifteen minutes or whatever it was, but it was in a kind of a virtually frozen world where there wasn't activity and movement as we have it in you know as we go along the timeline. Everything's active. Everything there was sort of unreal and was slowly being destroyed, as in time not being forever. It is fascinating. Yeah, fascinating. If you get a chance to see The Langoliers, you ought to.
+The TV. Okay. Well, simply, it was a TV movie about an airplane, and all of a sudden, everybody except those who had been asleep on the airplane were gone. I mean, they were gone, and what had occurred, without dragging this out, is they had slipped in time back about I don't know only 15 minutes or whatever it was, but it was in a kind of a virtually frozen world where there wasn't activity and movement as we have it in you know as we go along the timeline. Everything's active. Everything there was sort of unreal and was slowly being destroyed, as in time not being forever. It is fascinating. Yeah, fascinating. If you get a chance to see The Langoliers, you ought to.
 
 [00:30:03] Whitley Strieber:  
 So, so anyway, what happened was this: I went forward in time a short distance, probably about twenty twenty five years, and saw myself and my wife in a garden picking. I mean, we were doing something fairly prosaic. We were picking pecans off the ground.

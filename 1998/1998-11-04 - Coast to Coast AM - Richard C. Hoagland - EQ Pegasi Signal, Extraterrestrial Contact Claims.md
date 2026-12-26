@@ -147,13 +147,13 @@ Publish a very comprehensive list of everything in orbit, down to nuts and bolts
 Well, you would think that would be the first thing they would do.
 
 [00:15:13] Richard C. Hoagland:  
-They do not. In fact, they say it might possibly be related, and then they never follow up on- Oh, by the way, this whopping signal, that incredible graph you're seeing on both our websites, it was a total of ten seconds of observation time.
+They do not. In fact, they say it might possibly be related, and then they never follow up on- Oh, by the way, this whopping signal, that incredible graph you're seeing on both our websites, it was a total of 10 seconds of observation time.
 
 [00:15:27] Art Bell:  
 10 seconds.
 
 [00:15:28] Richard C. Hoagland:  
-That's it, boys and girls. They devoted a full ten seconds to the possible discovery of the millennium.
+That's it, boys and girls. They devoted a full 10 seconds to the possible discovery of the millennium.
 
 [00:15:35] Art Bell:  
 And then we had another large site that- wasn't it in Germany?- that said that they found nothing. What was it? Their quote, "except for a few anomalies."
@@ -1653,7 +1653,7 @@ And you wouldn't get correlative data where you put together an amateur in Guern
 All right.
 
 [01:37:23] Richard C. Hoagland:  
-It is a nice excuse to get the public looking at 415, and I think that those guys are piggybacking on this story, to get the word out that I mean listening is listening. The other part of this, and we're symbolic now, is if you're flagging attention to a listening program to eavesdrop on Earth on U.S. citizens, you turn it around. The code here is, "Yes, we're listening to the signal." In other words, they didn't pick any old satellite; they picked this incredible eavesdropping system. So what does that tell us? We're eavesdropping officially on this signal. Pay attention. With a logo up there, still as of ten seconds ago.
+It is a nice excuse to get the public looking at 415, and I think that those guys are piggybacking on this story, to get the word out that I mean listening is listening. The other part of this, and we're symbolic now, is if you're flagging attention to a listening program to eavesdrop on Earth on U.S. citizens, you turn it around. The code here is, "Yes, we're listening to the signal." In other words, they didn't pick any old satellite; they picked this incredible eavesdropping system. So what does that tell us? We're eavesdropping officially on this signal. Pay attention. With a logo up there, still as of 10 seconds ago.
 
 [01:38:03] Art Bell:  
 It is up there now. That's absolutely astounding. I really almost ought to bring Keith on to tell you what we went through with the FBI and how quickly, by the way, we went through it. And I- the NSA, if anything, is spookier and meaner than the FBI. I don't mean that in a derogatory manner for the FBI, but I mean they're a pretty bad group. So hold on, Richard. We'll get back to you in a moment. Now, the story of what happened when we just played a simple little fun April Fool's joke is perhaps relevant to what's going on right now and still going on on this GeoCities site. This is really interesting. Whatever it is, it's interesting. From the High Desert, this is Coast to Coast AM.
@@ -1902,7 +1902,7 @@ Yep, I checked that earlier myself. I forgot to mention it. He's right.
 Why would that be?
 
 [01:58:13] Richard C. Hoagland:  
-Because they're looking and they don't want anyone to know they're looking. Look, we have to follow two roads here. Either we're looking at PhDs who spend a great deal of time and money getting doctorates and getting tenure and doing very cutting-edge things the rest of us would like to do and get paid for, and they turn out to be the dumbest turkeys on the planet- they miss it, all right- or they're a little bit deceptive. They're not being honest with us on the planet, and while they're telling us one thing, they're actually looking and doing what the science demands they do, which is when you see a "wow" signal, you go wow and you go chase it. I mean, go back to what I said several hours ago. If you look at what I posted last night in the wee hours of the morning, they spent all of ten seconds, Art, downloading that signal, ten seconds, and then they did nothing more. They didn't go check the NORAD index. They didn't go check what satellites were available. They didn't go check. They didn't check anything.
+Because they're looking and they don't want anyone to know they're looking. Look, we have to follow two roads here. Either we're looking at PhDs who spend a great deal of time and money getting doctorates and getting tenure and doing very cutting-edge things the rest of us would like to do and get paid for, and they turn out to be the dumbest turkeys on the planet- they miss it, all right- or they're a little bit deceptive. They're not being honest with us on the planet, and while they're telling us one thing, they're actually looking and doing what the science demands they do, which is when you see a "wow" signal, you go wow and you go chase it. I mean, go back to what I said several hours ago. If you look at what I posted last night in the wee hours of the morning, they spent all of ten seconds, Art, downloading that signal, 10 seconds, and then they did nothing more. They didn't go check the NORAD index. They didn't go check what satellites were available. They didn't go check. They didn't check anything.
 
 [01:59:15] Art Bell:  
 I agree. It doesn't make any sense.

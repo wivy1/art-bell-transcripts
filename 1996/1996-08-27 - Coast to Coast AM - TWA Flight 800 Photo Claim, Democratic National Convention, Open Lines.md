@@ -2384,13 +2384,13 @@ Yeah.
 He wants to bring it in. Yeah, I. You know, that's the worst scenario of them all. A foreign enemy, that we can handle. A domestic war, whether it be a race war, whether it be a revolutionary sort of war, the nutball cases out there, terrorists internally, whatever it is, it's the worst scenario. It will rip this country up faster than anything else I can think of.
 
 [02:48:51] Caller 42:  
-All you need is is thirty terrorists.
+All you need is is 30 terrorists.
 
 [02:48:53] Art Bell:  
 Yep.
 
 [02:48:54] Caller 42:  
-Thirty terrorists in the United States and the United States fall.
+30 terrorists in the United States and the United States fall.
 
 [02:48:56] Art Bell:  
 And money.

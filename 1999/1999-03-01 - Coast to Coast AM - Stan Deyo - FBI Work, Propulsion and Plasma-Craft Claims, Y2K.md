@@ -292,7 +292,7 @@ Nineteen. Well, it started 1971.
 1971\. So, tell us.
 
 [00:41:02] Stan Deyo:  
-And at that time, we already had fifty other projects that were doing similar type development of aircraft and spacecraft.
+And at that time, we already had 50 other projects that were doing similar type development of aircraft and spacecraft.
 
 [00:41:10] Art Bell:  
 What kind of spacecraft, Stan?

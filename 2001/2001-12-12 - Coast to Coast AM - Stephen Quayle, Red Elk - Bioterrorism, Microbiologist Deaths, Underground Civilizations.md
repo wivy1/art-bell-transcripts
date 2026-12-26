@@ -725,7 +725,7 @@ Right.
 But this is not held by the American, North American Indians alone. This is also held by the Laplanders, those in the steppes of Russia. This is held by all people of medicine and knowledge of people beyond doing evil, you know, sorcery. This is the knowledge of the people that try to do good and try to help the people here. Yes, it's worldwide. It has nothing to do with us alone on this continent.
 
 [00:57:00] Art Bell:  
-Might I ask you? You say you trained for forty years.
+Might I ask you? You say you trained for 40 years.
 
 [00:57:04] Red Elk:  
 Forty-one.

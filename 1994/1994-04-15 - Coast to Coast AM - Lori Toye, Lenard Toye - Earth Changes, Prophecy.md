@@ -1124,7 +1124,7 @@ Okay. You're talking about prophecy.
 Yes.
 
 [01:14:44] Caller 8 (Dick):  
-Well, you know, I don't know if you call this prophecy, but I've had an experience, and I don't know anybody else to have one quite like it. Let's say forty years ago, between September of 1953 and January 1954.
+Well, you know, I don't know if you call this prophecy, but I've had an experience, and I don't know anybody else to have one quite like it. Let's say 40 years ago, between September of 1953 and January 1954.
 
 Closest thing I can come to a word that I've seen printed is what they call time travel, which is it. Somehow my mind was out of the normal range of time, and I, in about five six months period of time, I saw everything is going to happen through the next 50 years, and that was 40 years ago.
 

@@ -428,7 +428,7 @@ How quickly is it actually going to lead to serious agricultural problems?
 Ten years.
 
 [00:27:01] Art Bell:  
-Ten years. That's fast. That's very fast.
+10 years. That's fast. That's very fast.
 
 [00:27:03] Edward A. Dames:  
 That's very fast. And we're talking many, many, many people dying of starvation. Many more than are dying presently in Africa, for instance. Water, for instance, well, particular the water is the problem. It's there's just not going to be water where it used to be. Nations will fight over water.

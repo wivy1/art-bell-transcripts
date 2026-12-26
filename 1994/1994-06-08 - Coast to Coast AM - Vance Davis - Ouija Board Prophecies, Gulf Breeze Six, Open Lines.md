@@ -853,7 +853,7 @@ Okay.
 Stand by, please. All right. Well, anyway, so you arrived in Atlanta, and then you went up to Tennessee, where you were waiting for a van. Then what?
 
 [00:37:13] Vance Davis:  
-Then from there, we went to Gulf Breeze to visit a couple women. One of them was a psychic that had worked with the FBI for almost ten years to ask her about a lot of these things.
+Then from there, we went to Gulf Breeze to visit a couple women. One of them was a psychic that had worked with the FBI for almost 10 years to ask her about a lot of these things.
 
 [00:37:23] Art Bell:  
 By then, how long had you been gone from Germany?
@@ -1148,10 +1148,10 @@ Yes. All except for Fort Knox for about eight days. We had our own building in F
 What did you think when you were in prison and there was waiting time, and you were probably sitting there thinking the worst? What did you think was going to happen to you?
 
 [00:50:56] Vance Davis:  
-By the time, well, in Fort Benning. Basically, we were ready to go to prison, to Fort Leavenworth, for about thirty years.
+By the time, well, in Fort Benning. Basically, we were ready to go to prison, to Fort Leavenworth, for about 30 years.
 
 [00:51:06] Art Bell:  
-Thirty years.
+30 years.
 
 [00:51:07] Vance Davis:  
 Yeah, we were already ready to go, and at the same time inside, it felt like we weren't going to go. Do you know what I mean?

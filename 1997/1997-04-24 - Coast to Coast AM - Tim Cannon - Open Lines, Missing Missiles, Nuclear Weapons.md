@@ -3936,7 +3936,7 @@ Yeah, try traveling to Asia or Europe without going to the bathroom. It doesn't 
 Oh my! Oh, that's right. Yeah. Well, that's it. I'm not going there.
 
 [02:29:32] Art Bell:  
-All right. Well, thanks for the call. That doesn't work. I mean, you're on an airplane for anywhere from eight to fifteen. You know, the last Asian trip, I'm fifteen hours in the air. Fifteen hours. Do you know what you feel like after fifteen hours in the air? West of the Rockies, you're on the air. Hi.
+All right. Well, thanks for the call. That doesn't work. I mean, you're on an airplane for anywhere from eight to fifteen. You know, the last Asian trip, I'm 15 hours in the air. 15 hours. Do you know what you feel like after 15 hours in the air? West of the Rockies, you're on the air. Hi.
 
 [02:29:48] Caller 52 (Tootie):  
 Hi. This is Tootie in Northern California.

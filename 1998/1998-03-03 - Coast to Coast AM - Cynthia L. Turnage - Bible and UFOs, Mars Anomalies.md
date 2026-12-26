@@ -1826,7 +1826,7 @@ It's because you're saying a lot of wild stuff. That's what's wrong.
 It's not just that. I know that I sound very young, but I'm 40 years old. I had a person I was on an interview the other night, and this poor old man called up and he said, "You sound like you're only about twenty-five. How can you know all this?" And I said, "Well, but I'm forty, you know.
 
 [01:35:22] Art Bell:  
-Yeah, fifteen years. You know, he's right. You don't sound forty, Cynthia.
+Yeah, 15 years. You know, he's right. You don't sound forty, Cynthia.
 
 [01:35:26] Cynthia L. Turnage:  
 I'm sorry, I don't look forty either. I look like I'm only about twenty-five, and people don't want to take me seriously.

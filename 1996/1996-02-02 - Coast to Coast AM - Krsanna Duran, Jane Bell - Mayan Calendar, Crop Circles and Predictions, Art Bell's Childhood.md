@@ -1427,10 +1427,10 @@ Yeah.
 So it's just unbelievable. What I mean.
 
 [01:40:33] Art Bell:  
-Fourteen years old, huh?
+14 years old, huh?
 
 [01:40:34] Caller 7 (Jake):  
-Fourteen years old.
+14 years old.
 
 [01:40:37] Art Bell:  
 Huh. I listen, my friend. I sympathize with everybody in Moses Lake. I'm sure they're in shock. They're in mourning.
@@ -2827,7 +2827,7 @@ KSTP
 Where it's very, very cold.
 
 [02:35:18] Caller 35 (Ken):  
-Oh yeah, definitely. This is the coldest I've ever remember in my thirty-two years. But anyway, the main question I had to ask was, no matter how many women you ever have, who's your number one gal in your life? Would it be mom?
+Oh yeah, definitely. This is the coldest I've ever remember in my 32 years. But anyway, the main question I had to ask was, no matter how many women you ever have, who's your number one gal in your life? Would it be mom?
 
 [02:35:37] Jane Bell:  
 That's not a fair question. No,
@@ -2972,7 +2972,7 @@ Well, I think he's about six two or.
 No, not that tall. About six one, maybe.
 
 [02:38:42] Caller 37 (Jim):  
-Six one. That's great. Well, enjoy your stay, and I think your son has got the best talk show on the air as long as I've been alive, and that's forty years. Thank you.
+Six one. That's great. Well, enjoy your stay, and I think your son has got the best talk show on the air as long as I've been alive, and that's 40 years. Thank you.
 
 [02:38:49] Jane Bell:  
 Thank you, sir.

@@ -1195,7 +1195,7 @@ Exactly something. So a on the most simple level I would fear punishment from my
 Do unto others that life is sacred.
 
 [01:52:29] Matthew Alper:  
-No, no, no, no, nothing like life is sacred. No, huh? My the rules that protect my neighbor from me protect me from all my neighbors. So it's like signing a mutual contract. I agree. I, Matthew Alper, agree not to harm my neighbor, regardless of my beliefs in heaven and hell, because by not doing so, they all sign the same contract, and I don't have to worry about where I'm only one person. You know, the four million other people that live in Brooklyn are going to start banging on my doors. Instead, I signed a social compact contract with my neighbors.
+No, no, no, no, nothing like life is sacred. No, huh? My the rules that protect my neighbor from me protect me from all my neighbors. So it's like signing a mutual contract. I agree. I, Matthew Alper, agree not to harm my neighbor, regardless of my beliefs in heaven and hell, because by not doing so, they all sign the same contract, and I don't have to worry about where I'm only one person. You know, the 4 million other people that live in Brooklyn are going to start banging on my doors. Instead, I signed a social compact contract with my neighbors.
 
 [01:53:06] Art Bell:  
 You want to? You want to? Hey, you want to test that out? Let's give out your address on the air.

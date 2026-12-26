@@ -1535,7 +1535,7 @@ Right.
 Although it's a little better, maybe a little better.
 
 [01:53:19] Scott Mandelker:  
-Well, I mean, isn't you know, isn't there some figure that a hundred million people were killed in wars in the twentieth century?
+Well, I mean, isn't you know, isn't there some figure that 100 million people were killed in wars in the twentieth century?
 
 [01:53:25] Art Bell:  
 Sure.

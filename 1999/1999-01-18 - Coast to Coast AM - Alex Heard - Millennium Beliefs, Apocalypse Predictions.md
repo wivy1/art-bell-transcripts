@@ -3458,7 +3458,7 @@ I'm a retired employee from the telecommunications industry.
 Oh.
 
 [02:38:11] Caller 14 (Dave):  
-Twenty-five years with Ameritech.
+25 years with Ameritech.
 
 [02:38:13] Art Bell:  
 Yes, sir.

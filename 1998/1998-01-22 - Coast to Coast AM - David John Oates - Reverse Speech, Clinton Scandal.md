@@ -68,7 +68,7 @@ I well, I would absolutely agree with you. I certainly think it's a fact, but fo
 Sure, go right ahead.
 
 [00:05:58] David John Oates:  
-Okay, this is my daughter in a bathtub. She's about ten months of age. She's trying to pick up a cup. She can't pick it up. She reaches out to me for help. Of course, I play this on your program many times.
+Okay, this is my daughter in a bathtub. She's about 10 months of age. She's trying to pick up a cup. She can't pick it up. She reaches out to me for help. Of course, I play this on your program many times.
 
 [00:06:19] Art Bell:  
 Yes, total baby gibberish. You would think listening to that.

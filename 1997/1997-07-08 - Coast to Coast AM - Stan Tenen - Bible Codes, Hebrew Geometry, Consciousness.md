@@ -503,7 +503,7 @@ Me too. Me too.
 You too.
 
 [01:19:29] Stan Tenen:  
-I mean, people say, Stan, haven't you done these meditations? You've been working on this for 30 years. I say, look, there are a lot of things that are really important in life that take more than thirty years to work on. I'm a coward with regards to pushing the limits here.
+I mean, people say, Stan, haven't you done these meditations? You've been working on this for 30 years. I say, look, there are a lot of things that are really important in life that take more than 30 years to work on. I'm a coward with regards to pushing the limits here.
 
 [01:19:45] Art Bell:  
 Me too.
@@ -1649,7 +1649,7 @@ Well, I don't want to call it that.
 I understand.
 
 [02:56:27] Caller 12 (Amadeus):  
-Okay. Okay. Because there's so many false and fraudulent people that call things channeling, but I received information that I didn't understand, and took me ten years to understand the information that I had spread out because I remembered everything that I had that I had spoken about. Yes, and the woman whose name was Estelle Prince had recorded it as well. Now the Mitchell-Hedges Crystal Skull is the greatest archaeological find in the history of humanity. It is not made by humans or extraterrestrial. It is divinely given. It is natural quartz crystal. You're familiar with it.
+Okay. Okay. Because there's so many false and fraudulent people that call things channeling, but I received information that I didn't understand, and took me 10 years to understand the information that I had spread out because I remembered everything that I had that I had spoken about. Yes, and the woman whose name was Estelle Prince had recorded it as well. Now the Mitchell-Hedges Crystal Skull is the greatest archaeological find in the history of humanity. It is not made by humans or extraterrestrial. It is divinely given. It is natural quartz crystal. You're familiar with it.
 
 [02:57:05] Art Bell:  
 I've heard of it. Yes.

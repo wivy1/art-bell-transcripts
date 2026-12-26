@@ -480,7 +480,7 @@ Oh yes, in fact, it's very big. It's a very big thing. It's in Clearwater, Flori
 Really?
 
 [00:35:10] Bill Miller:  
-They've had over a million visitors since December.
+They've had over 1 million visitors since December.
 
 [00:35:13] Art Bell:  
 Well, Captain, I have a kind of a theory about these things, and I don't know whether you want to hear it or not. It involves. I wrote a book called The Quickening, which, by the way, folks, please don't call. You cannot order it right now; it's not even available. It's all sold out. But the idea, Captain, is that things on this Earth, human behavior, social human behavior, the way we're treating each other, our economy, our ecology, the environment-in other words, everything, the weather, you name it-everything is getting faster. Everything is speeding up at an exponential rate, and we're headed toward an event. And as we get closer to this event, things like apparitions, Marian apparitions, and that sort of thing are increasing, and they definitely are. And that's my theory about that. I believe we're being given a message of some kind. I'm not exactly sure what or what we're being told, but I suspect it has something to do with straightening out our act, or else. You have any thoughts?

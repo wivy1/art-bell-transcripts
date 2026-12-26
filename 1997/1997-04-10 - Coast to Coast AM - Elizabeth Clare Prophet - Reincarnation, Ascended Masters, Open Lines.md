@@ -926,7 +926,7 @@ But on the other hand, you have a situation where a person is sent to the electr
 Exactly.
 
 [01:26:42] Elizabeth Clare Prophet:  
-They could be in their twenties. Because I believe in reincarnation, I see that if that person has received this judgment, that person could be in embodiment within a year or two years or three years as a baby in someone's womb, who will come forth, grow to maturity, and will have to deal with that karma. Now, if you let him rot in jail between his twenties and he's now he's eighty years old, it's a total waste. With reincarnation, he gets to come back again, re-embody again, meet the person that he murdered, have a resolution between the two, if indeed they can reach that that plane of brotherly love, and the one who was the victim and the one who was the murderer can move on now.
+They could be in their twenties. Because I believe in reincarnation, I see that if that person has received this judgment, that person could be in embodiment within a year or two years or three years as a baby in someone's womb, who will come forth, grow to maturity, and will have to deal with that karma. Now, if you let him rot in jail between his twenties and he's now he's 80 years old, it's a total waste. With reincarnation, he gets to come back again, re-embody again, meet the person that he murdered, have a resolution between the two, if indeed they can reach that that plane of brotherly love, and the one who was the victim and the one who was the murderer can move on now.
 
 [01:27:32] Art Bell:  
 Oh, that's very interesting. So, in other words, somebody who has been, say, electrocuted, does not, as a suicide, remain bound here.
@@ -947,7 +947,7 @@ He was put in the electric chair.
 Exactly. Oh, very very interesting. To
 
 [01:27:51] Elizabeth Clare Prophet:  
-Me, you see, to let people rot away in jail, to finally, finally pass on in their late years, then finally get to be born again, you're talking about maybe fifty years of a person's life and of institutions having to support people, whereas these people are going nowhere and they get into a lot of troubles in jail. In any case,
+Me, you see, to let people rot away in jail, to finally, finally pass on in their late years, then finally get to be born again, you're talking about maybe 50 years of a person's life and of institutions having to support people, whereas these people are going nowhere and they get into a lot of troubles in jail. In any case,
 
 [01:28:14] Art Bell:  
 They absolutely do and learn to be better criminals in my cases.

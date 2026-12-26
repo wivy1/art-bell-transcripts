@@ -233,7 +233,7 @@ Well, you know, nuclear energy had so much promise decades ago. Many futurists p
 Wow.
 
 [00:49:51] Michio Kaku:  
-Wow. So it's causing a national crisis. You know, that's the third largest economy on the planet, and all of a sudden, one of their main sources of energy is shut off. So it's caused a tremendous amount of disruption, and the cleanup will take about 40 years. Forty years. Chernobyl, by the way, back in 1986, it's still going on. You realize the core is still melting its way through the earth in outside Kiev, and that's been what 25 years in the making. So it'll take about forty years to clean up the Fukushima disaster.
+Wow. So it's causing a national crisis. You know, that's the third largest economy on the planet, and all of a sudden, one of their main sources of energy is shut off. So it's caused a tremendous amount of disruption, and the cleanup will take about 40 years. 40 years. Chernobyl, by the way, back in 1986, it's still going on. You realize the core is still melting its way through the earth in outside Kiev, and that's been what 25 years in the making. So it'll take about 40 years to clean up the Fukushima disaster.
 
 [00:50:29] Art Bell:  
 All right, on behalf of my wife and others, I want to ask this: I when it happened, when Fukushima happened, I was in the Philippines. You know, we were worried to death. Oh, the radiation's going to come this way. Of course, it went toward the U.S. instead, because that's where the prevailing winds, I guess, take it. Now, here's my question: They're pouring all of this water on the reactors to keep them from further, I guess, meltdown, and this water is running off. They're trying to capture it as best they can, but they're not doing a really good job. A lot of it's leaking into the Pacific Ocean.
@@ -311,7 +311,7 @@ And
 Right.
 
 [00:57:52] Michio Kaku:  
-Right now there's no single white knight. We would like to go with solar and renewable technology and clean technology, but solar is more expensive, and we're going to have to reduce the cost of solar. Now, further down the line, I think maybe within 5 to 10 years, in that framework, solar power gets cheaper and cheaper and slowly becomes more competitive with oil and coal. But on a ten-year time frame, fusion becomes possible. The French are bidding the store on the ITER fusion reactor that will hopefully go online in ten years or so. It'll be
+Right now there's no single white knight. We would like to go with solar and renewable technology and clean technology, but solar is more expensive, and we're going to have to reduce the cost of solar. Now, further down the line, I think maybe within 5 to 10 years, in that framework, solar power gets cheaper and cheaper and slowly becomes more competitive with oil and coal. But on a ten-year time frame, fusion becomes possible. The French are bidding the store on the ITER fusion reactor that will hopefully go online in 10 years or so. It'll be
 
 [00:58:30] Art Bell:  
 Safe.
@@ -1010,7 +1010,7 @@ Right, and so again, people are worried about a nation's developing missile tech
 I'm worried. I wouldn't have thought that something that small would have yielded that kind of yield. So, did you have any idea how many we made, how many they made, how many are hanging around somewhere?
 
 [02:05:02] Michio Kaku:  
-Well, at the height of the Cold War, both Russia and the United States made on the order of about thirty thousand nuclear weapons apiece. So total, at one point, approached about sixty thousand. That's a huge number.
+Well, at the height of the Cold War, both Russia and the United States made on the order of about 30,000 nuclear weapons apiece. So total, at one point, approached about sixty thousand. That's a huge number.
 
 [02:05:18] Art Bell:  
 It

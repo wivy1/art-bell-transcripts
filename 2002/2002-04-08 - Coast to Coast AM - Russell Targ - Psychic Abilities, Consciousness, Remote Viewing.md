@@ -188,7 +188,7 @@ Yes, sir.
 Boy, lucky you.
 
 [00:32:04] Caller 5:  
-Well, actually, and my house is about ten minutes away. We can go out. There's a group of us. There's a little park out the end of the street, and we just go down there and just watch the launches.
+Well, actually, and my house is about 10 minutes away. We can go out. There's a group of us. There's a little park out the end of the street, and we just go down there and just watch the launches.
 
 [00:32:12] Art Bell:  
 Oh, you're kidding! That must be, I guess. To you, does it ever get routine, or is it so cool every time?
@@ -797,7 +797,7 @@ I don't know the answer to that. In the work that Elisabeth did, she had only 60
 And does one see a linear progression in the ability of the healer from the time they take this on as their personal crusade in science? Do you see a linear progression in their abilities over a five, ten-year period, whatever?
 
 [01:18:44] Russell Targ:  
-I don't have experience in that regime. I can tell you that people learn to have better and better control of their psychic perception over the years. As I started with one of our army recruits, Joe McMoneagle, and I sat in the lab and we figured out together how he could do remote viewing. And ten years later, he has gotten more and more accurate and not lost ability, but gained ability. So he has gotten in touch with his own mental process, so that he has become one of the very most proficient remote viewers in the world. After ten years of practice, these things are an intellectual ability where you learn to separate memory and imagination and analysis from the psychic signals.
+I don't have experience in that regime. I can tell you that people learn to have better and better control of their psychic perception over the years. As I started with one of our army recruits, Joe McMoneagle, and I sat in the lab and we figured out together how he could do remote viewing. And ten years later, he has gotten more and more accurate and not lost ability, but gained ability. So he has gotten in touch with his own mental process, so that he has become one of the very most proficient remote viewers in the world. After 10 years of practice, these things are an intellectual ability where you learn to separate memory and imagination and analysis from the psychic signals.
 
 [01:19:35] Art Bell:  
 Here's what a lot of people are saying. It's a hot button question. If remote viewing can do all of these things, then why have we not yet found bin Laden? Can you explain, from a remote viewing point of view, why nobody's located bin Laden?
@@ -1190,7 +1190,7 @@ So this is a remote viewing conference. They just go to `rvconference.org`, and 
 You know, Doctor, I hate to ask you to even take any of his thunder, but damn, that's a good question. You know, most of my audience is pretty familiar with what remote viewing is, what it has done, and where it is today. And that's an awfully good question: where, what to do next, where to go next. You say he'll be addressing that. What would your answer to that be?
 
 [01:59:30] Russell Targ:  
-My answer is that the most, in a certain sense, I was a psychic spy for the CIA and found God. So it was my spiritual path came from sitting in the dark for 10 years, helping people learn to do remote viewing. And what you discover is, if you sit quietly for ten years in the dark, that your awareness is really beyond your physical body. It's just obvious. It's not a belief system. It's just something you experience and can demonstrate. So I think that the most important thing that a person can do with these abilities is to discover who they are, rather than finding car keys, making money in the stock market, doing finding parking places is pretty important. But next to parking places, if you can discover who you are, that there is something to you beyond your physical body, that is the most important thing you can do with these abilities. The whole thread running through our book, Miracles of Mind, is how to do remote viewing, how to quiet your mind, and how to discover who in the world you might be,
+My answer is that the most, in a certain sense, I was a psychic spy for the CIA and found God. So it was my spiritual path came from sitting in the dark for 10 years, helping people learn to do remote viewing. And what you discover is, if you sit quietly for 10 years in the dark, that your awareness is really beyond your physical body. It's just obvious. It's not a belief system. It's just something you experience and can demonstrate. So I think that the most important thing that a person can do with these abilities is to discover who they are, rather than finding car keys, making money in the stock market, doing finding parking places is pretty important. But next to parking places, if you can discover who you are, that there is something to you beyond your physical body, that is the most important thing you can do with these abilities. The whole thread running through our book, Miracles of Mind, is how to do remote viewing, how to quiet your mind, and how to discover who in the world you might be,
 
 [02:00:49] Art Bell:  
 And when you discover who you are, what do you know? I mean, what do you do?
@@ -1367,7 +1367,7 @@ Well, physicists have been saying that for at least a hundred years. Lord Kelvin
 That's indeed what he says. Yes.
 
 [02:16:51] Russell Targ:  
-Isn't that? That's a beautiful idea, but it's a silly idea because every year, as physics is about to explain what it sees, entirely new phenomena show up. That is, in the 1980s, Stephen Hawking, distinguished physicist, said that by the end of the century, we will explain everything we can see. Ten years later, they discovered that the universe is accelerating in its expansion. So everybody went back to the drawing board. There'll never be an end to physics because the universe is limitless. So the whole idea that there'll be an end to physics is logically incoherent. The Gödel theorem says that any system always contains things that can't be proven. And in addition to that,
+Isn't that? That's a beautiful idea, but it's a silly idea because every year, as physics is about to explain what it sees, entirely new phenomena show up. That is, in the 1980s, Stephen Hawking, distinguished physicist, said that by the end of the century, we will explain everything we can see. 10 years later, they discovered that the universe is accelerating in its expansion. So everybody went back to the drawing board. There'll never be an end to physics because the universe is limitless. So the whole idea that there'll be an end to physics is logically incoherent. The Gödel theorem says that any system always contains things that can't be proven. And in addition to that,
 
 [02:17:43] Art Bell:  
 Why would you think then such brilliant minds would come to that conclusion?

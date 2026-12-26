@@ -1596,7 +1596,7 @@ Well, now you're starting to scare me a little bit. I, you know, here I am liste
 Right. It's like they're not afraid of you. It's like they're almost just staring you down.
 
 [01:35:49] Art Bell:  
-Well, yes, that's never happened in my seventy years, Debbie. And here you are telling this story tonight, and you get to rats staring at you.
+Well, yes, that's never happened in my 70 years, Debbie. And here you are telling this story tonight, and you get to rats staring at you.
 
 [01:35:58] Deborah Moffitt:  
 Yeah.

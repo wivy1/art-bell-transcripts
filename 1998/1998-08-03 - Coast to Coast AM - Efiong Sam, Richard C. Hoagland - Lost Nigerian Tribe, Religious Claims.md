@@ -749,7 +749,7 @@ Ah, this is a very hard interview for me, Efiong, because I have no way of knowi
 You know, between now and the year 2000, we don't have some, we don't have so much. How many months? Maybe 18 months or so.
 
 [01:14:10] Art Bell:  
-Ten months or so.
+10 months or so.
 
 [01:14:11] Efiong Sam:  
 About 18 months.

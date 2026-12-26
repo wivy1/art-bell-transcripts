@@ -2170,7 +2170,7 @@ You know, a couple of days ago, we had this guy shoot a bunch of people on the E
 That's right.
 
 [01:33:29] Mel Waters:  
-The Empire State Building's been there for like sixty years or whatever, and today I heard that they put metal detectors on in the Empire State Building.
+The Empire State Building's been there for like 60 years or whatever, and today I heard that they put metal detectors on in the Empire State Building.
 
 [01:33:41] Art Bell:  
 Go figure.
@@ -2182,7 +2182,7 @@ Now, for 60 years, people believed that the Empire State Building was a safe pla
 Yeah.
 
 [01:33:56] Mel Waters:  
-You know, and that's how I view beliefs. You know, is should they've had a metal detector on it for sixty years?
+You know, and that's how I view beliefs. You know, is should they've had a metal detector on it for 60 years?
 
 [01:34:02] Art Bell:  
 All right. Look, let me ask you this: You have neighbors.
@@ -2344,7 +2344,7 @@ They would establish a right to it.
 All right, here's Daryl in Rancho Mirage who says, "Kidding aside, Mel's hole, if in fact he is sitting on top of an access point to an extraordinary depth, he's also right on top of a whole bunch of trouble. The potential military scientific significance can go as deep as one's imagination allows. One thing is for sure, the government doesn't have this kind of response to retrieve an old refrigerator. I think Mel better get an attorney, pronto, if he doesn't have one already. Remember, if they accuse him of a drug-related violation, they can recoup that property in a flash."
 
 [01:40:21] Mel Waters:  
-That is exactly what I believe. And again, I have something on the property. I have an old Prowler trailer out there that's been gutted, and it's where I do a lot of the work I do with the plants they have, and you know I have solvents there, I have alcohol there, I have drying equipment out there, and you know, it would take them thirty seconds to make it look like a you know a methamphetamine lab or whatever it is. I mean it just you know it's already my lab. I mean that's where I do my work.
+That is exactly what I believe. And again, I have something on the property. I have an old Prowler trailer out there that's been gutted, and it's where I do a lot of the work I do with the plants they have, and you know I have solvents there, I have alcohol there, I have drying equipment out there, and you know, it would take them 30 seconds to make it look like a you know a methamphetamine lab or whatever it is. I mean it just you know it's already my lab. I mean that's where I do my work.
 
 [01:40:51] Art Bell:  
 I hear you. All right, first time caller line, you're on the air with Mel. Hello. Hello. Hello. Where are you?

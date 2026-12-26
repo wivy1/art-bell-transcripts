@@ -154,7 +154,7 @@ The comet?
 Yeah. Oddly,
 
 [00:07:35] Chuck Shramek:  
-That's another odd aspect of my story, Whitley. And and I was so driven to get out there night after night after night. I mean, for months I was out there. And it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter. That's right. I know the twenty minutes or so in that picture was taken.
+That's another odd aspect of my story, Whitley. And and I was so driven to get out there night after night after night. I mean, for months I was out there. And it's almost as if my job's over, and I haven't I have not gone back out and imaged the comet. Another factors is that where I live here, the comet window of opportunity was getting shorter and shorter and shorter. That's right. I know the 20 minutes or so in that picture was taken.
 
 [00:08:03] Whitley Strieber:  
 Yeah.
@@ -232,7 +232,7 @@ And
 It is a great thing is quite a place on distance
 
 [00:12:17] Whitley Strieber:  
-Scales like that over a period of ten minutes.
+Scales like that over a period of 10 minutes.
 
 [00:12:20] Chuck Shramek:  
 Yeah, it's amazing.

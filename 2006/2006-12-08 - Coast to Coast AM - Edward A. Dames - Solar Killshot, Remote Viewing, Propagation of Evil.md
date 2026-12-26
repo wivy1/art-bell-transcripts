@@ -1050,7 +1050,7 @@ Listen, I want to give you a little bit of a different take on this wave of evil
 Okay.
 
 [02:11:18] Caller 21 (Jim):  
-Thirty-two years ago, I was duped into joining an, I guess you would say, an apocalyptic sect, religious cult, what you know, denomination, whatever you want to call it, because these people were predicting Armageddon. You know, the end of the world was going to come in 1975. I was raised in a very religious family, and I felt that I was being handed a sacred trust. So I joined with these people, looking to separate the sheep from the goats, in hopes that I could help save as many people as possible before the world came to an end.
+32 years ago, I was duped into joining an, I guess you would say, an apocalyptic sect, religious cult, what you know, denomination, whatever you want to call it, because these people were predicting Armageddon. You know, the end of the world was going to come in 1975. I was raised in a very religious family, and I felt that I was being handed a sacred trust. So I joined with these people, looking to separate the sheep from the goats, in hopes that I could help save as many people as possible before the world came to an end.
 
 [02:11:56] Caller 21 (Jim):  
 Well, I lasted in this belief system for about six years, before I discovered that I had basically been duped. I'd been a victim of a subtle form of mind control, and that's what I wanted to mention to you. What I see radical Islam doing is utilizing that same type of brainwashing technique to their followers. I'm not talking about, you know,

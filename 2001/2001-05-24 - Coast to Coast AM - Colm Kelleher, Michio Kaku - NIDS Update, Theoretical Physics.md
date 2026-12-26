@@ -263,7 +263,7 @@ Yeah. Well, I used to meet him twice a year when I was in college. He arranged f
 And you wouldn't concur with that, would you?
 
 [00:17:01] Michio Kaku:  
-Well, he's not the kind of person you would bring to a dinner party. He was very generous to me. I'll never forget the fact he was quite generous to me and made my career possible. However, you know, I have serious doubts about putting a thousand hydrogen warheads in outer space. I don't feel comfortable going to bed at night, knowing that if I look up, there will be a hydrogen bomb up there. I don't feel more secure knowing that.
+Well, he's not the kind of person you would bring to a dinner party. He was very generous to me. I'll never forget the fact he was quite generous to me and made my career possible. However, you know, I have serious doubts about putting 1,000 hydrogen warheads in outer space. I don't feel comfortable going to bed at night, knowing that if I look up, there will be a hydrogen bomb up there. I don't feel more secure knowing that.
 
 [00:17:26] Art Bell:  
 Would you, in some kind way, characterize him as frightening, a frightening man, some ways?

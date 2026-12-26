@@ -440,7 +440,7 @@ It's not. In fact, when what they call it is when they see what does to fish is 
 So, in other words, you're saying that even swimming in those waters that are infested, as you talk about in North Carolina and maybe elsewhere, if you had an open sore, it could get into your bloodstream and produce all of those symptoms. Yep. The botanist who did the work on this herself got sick, and somebody else you said got sick?
 
 [00:44:41] Rodney Barker:  
-Oh, in the laboratory they have had problems. Ten different researchers in six different labs have suffered from a range of symptoms similar to what we're talking about.
+Oh, in the laboratory they have had problems. 10 different researchers in six different labs have suffered from a range of symptoms similar to what we're talking about.
 
 [00:44:52] Art Bell:  
 We're killing ourselves. We're out of our minds. I all right. How many of the waterways in North Carolina would you estimate are affected?

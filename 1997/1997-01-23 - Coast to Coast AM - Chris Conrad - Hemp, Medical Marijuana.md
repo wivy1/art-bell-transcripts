@@ -114,7 +114,7 @@ Well, let's see. I think that a an acre of hemp roughly equates to about 14 tree
 14 trees.
 
 [00:11:39] Chris Conrad:  
-Right, but now you do that on annual basis. Say trees take the fastest growing trees that we have now take eight years to grow, right? And for real sustainable forestry, it's estimated at twenty years to grow it. And nature, of course, trees grow for hundreds of years. So you know, if you do that on annualized basis, that you see that your each acre of hemp is really over a period of time going to save acres and acres of forest land. Basically, the federal government in 1916 did a study of that very point, and they found that each acre of hemp, on a sustainable, continuous basis, produces as much fiber as 4.1 acres of forest land.
+Right, but now you do that on annual basis. Say trees take the fastest growing trees that we have now take eight years to grow, right? And for real sustainable forestry, it's estimated at 20 years to grow it. And nature, of course, trees grow for hundreds of years. So you know, if you do that on annualized basis, that you see that your each acre of hemp is really over a period of time going to save acres and acres of forest land. Basically, the federal government in 1916 did a study of that very point, and they found that each acre of hemp, on a sustainable, continuous basis, produces as much fiber as 4.1 acres of forest land.
 
 [00:12:17] Art Bell:  
 Holy mackerel! Somebody sent me an article a few years ago, and it was from the Wall Street Journal, and it estimated that if hemp was in full production, marijuana sold and taxed, the income to the federal government would be in the range of about $0.5 trillion a year. That's that's $500 billion. That's a lot of money.
@@ -1253,7 +1253,7 @@ And if people need more information about the, we will send information about th
 All right.
 
 [02:07:53] Chris Conrad:  
-One other thing though, there's stores that specialize in hemp products, and the Hemp Industries Association has over a hundred businesses in the United States and elsewhere, but primarily in the U.S. that produce and provide hemp products, and many of them also carry this book, these books. And so, if people go and if you find a hemp store in your area, you can always check there too, and or anybody who's working with the Hemp Industries Association will have an opportunity to get my book through them.
+One other thing though, there's stores that specialize in hemp products, and the Hemp Industries Association has over 100 businesses in the United States and elsewhere, but primarily in the U.S. that produce and provide hemp products, and many of them also carry this book, these books. And so, if people go and if you find a hemp store in your area, you can always check there too, and or anybody who's working with the Hemp Industries Association will have an opportunity to get my book through them.
 
 [02:08:20] Art Bell:  
 Are you doing this full time now, or do you have another job?

@@ -194,7 +194,7 @@ Well, they offed my partner that originally was working with me.
 See what I mean?
 
 [00:31:55] Caller 4:  
-Thirty years ago, and I've kept this off the market, afraid to bring it out. But I've had two heart attacks and died twice. Well, what are they going to do to me? We need to help humanity.
+30 years ago, and I've kept this off the market, afraid to bring it out. But I've had two heart attacks and died twice. Well, what are they going to do to me? We need to help humanity.
 
 [00:32:08] Art Bell:  
 Yeah, I know the feeling. I'm going through that right now with this godforsaken email. This Filipino hoax email that you can read about. If I guess there are so many people going there that we've broken the link, but again, you only live once. Well, look, what I would suggest to you is to email me the specifics again. I'll go over it. But I do recall, actually, I do recall the original email that you sent me and the original information. I appreciate you not having tried to stop by during that time. I'll tell you what, we're going to take a quick break and we'll get right back to open lines. This is Coast to Coast AM. Well, all right, back to open lines we go. That always happens to me. I get so involved in what I'm doing, I'm liable to blow a break. Wildcard line, you're on the air. Hi.

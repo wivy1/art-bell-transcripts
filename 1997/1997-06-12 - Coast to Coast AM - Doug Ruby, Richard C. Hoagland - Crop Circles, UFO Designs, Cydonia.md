@@ -1845,7 +1845,7 @@ What do they mean when they say four and a little more?
 Four and a little more.
 
 [02:58:31] Caller 16 (Dan):  
-Yeah, because it's $39.95 for twelve issues.
+Yeah, because it's $39.95 for 12 issues.
 
 [02:58:34] Art Bell:  
 Oh, foreign? No, they're saying foreign a little more. In other words, outside the country.

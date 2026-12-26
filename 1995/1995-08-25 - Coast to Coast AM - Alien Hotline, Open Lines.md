@@ -194,7 +194,7 @@ Yeah, I- yeah, I called you a couple months ago. I've been trying to get a stati
 Well, the thing to do is find a good news talk station in your area.
 
 [00:26:44] Caller 3 (Tom):  
-We don't have many, really. Believe it or not, it's the size of Columbus, a million people down here, and just like we don't have a professional team, we don't have a good talk radio station down here. We really don't.
+We don't have many, really. Believe it or not, it's the size of Columbus, 1 million people down here, and just like we don't have a professional team, we don't have a good talk radio station down here. We really don't.
 
 [00:26:54] Art Bell:  
 But you must have something.

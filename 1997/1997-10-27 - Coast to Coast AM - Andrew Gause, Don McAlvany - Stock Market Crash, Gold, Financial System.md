@@ -71,7 +71,7 @@ Right.
 So you know, another 40 years will take care of everything. I wouldn't worry too much.
 
 [00:12:56] Art Bell:  
-Oh, I'm sure that's right. But my argument, see, that's exactly the argument she made to me, and it's a good argument. But my argument back to her was, look, if I think I know this is coming, am I better off getting out now and taking my profits and waiting until there's a 1500 or 2000 point drop or more, and then getting back in, or am I better off having to wait forty years to recoup my losses?
+Oh, I'm sure that's right. But my argument, see, that's exactly the argument she made to me, and it's a good argument. But my argument back to her was, look, if I think I know this is coming, am I better off getting out now and taking my profits and waiting until there's a 1500 or 2000 point drop or more, and then getting back in, or am I better off having to wait 40 years to recoup my losses?
 
 [00:13:22] Andrew Gause:  
 I think you did the right thing, Art. I was pretty much tipped off by Mr. Rees-Mogg, who is the Queen's advisor, he started sending out a market letter back in late July, which incidentally is one of the most expensive market letters in the world, and his well-heeled advisor started selling late July, early August. So I would guess that the majority of the insiders were out of this market, and just like you know, you read about the crash of '29 now, and you see how Winston Churchill and Joe Kennedy and all these other guys who are supposedly smarter than the rest of everyone else managed to get out before the crash. You'll find in history that the very same thing has happened again. All those folks that are inside, all friends of Alan Greenspan and friends of those inside the financial system, had the foresight to sell their own stock, and certainly the little guy is going to take the brunt of this bat.
@@ -1349,7 +1349,7 @@ Sure.
 And so I think there's a tremendous economic relocation that is taking place, and we've been telling people for a long time, batten down the hatches, reduce yourself to fighting weight, reduce your debts. By the way, one of the important things that people need to do is they need to monitor their bank, their S&L, and their insurance company very closely. And there's a service called Weiss Research, which I think for about fifteen bucks they'll give you a rating on your bank, your insurance company, or your savings and loan. If it comes back C minus, D, E, or F, you want to move out of that and move to a stronger institution. You can call that same eight hundred number, and our guys they probably can't do it tonight, but they can help you get one of those ratings.
 
 [02:49:15] Art Bell:  
-By the way, is that number good twenty four hours a day?
+By the way, is that number good 24 hours a day?
 
 [02:49:19] Don McAlvany:  
 It is. Well, not always, but tonight I have people on because I figured some people would be calling.

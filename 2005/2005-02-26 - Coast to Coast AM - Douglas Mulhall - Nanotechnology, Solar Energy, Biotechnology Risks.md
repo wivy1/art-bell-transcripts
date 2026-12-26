@@ -944,7 +944,7 @@ Right. Well, one of the problems is -
 Unless you know, I mean, the sun is always shining somewhere in the world.
 
 [01:23:08] Douglas Mulhall:  
-That's right. And so what you want to do is you want to have a grid that takes advantage of that, so that when the sun is up on the East Coast, they can get that over to the West Coast when it's still dark and benefit from it. But you can't do that with today's current grid because the current grid is only designed to take the power from a limited number of centralized power sources, feed it through all these wires, and then have it go to the other end. The grid is not very good at all at accepting power from, say, three million different homes that are sitting there generating this power. Some of which they may not be using because everyone's at work during the day and their house isn't using that much energy.
+That's right. And so what you want to do is you want to have a grid that takes advantage of that, so that when the sun is up on the East Coast, they can get that over to the West Coast when it's still dark and benefit from it. But you can't do that with today's current grid because the current grid is only designed to take the power from a limited number of centralized power sources, feed it through all these wires, and then have it go to the other end. The grid is not very good at all at accepting power from, say, 3 million different homes that are sitting there generating this power. Some of which they may not be using because everyone's at work during the day and their house isn't using that much energy.
 
 [01:23:51] Art Bell:  
 Right.

@@ -421,7 +421,7 @@ I saw the sun do stuff that I didn't think the sun could do. I realized this is 
 A disc?
 
 [00:39:41] Michael H. Brown:  
-Like a disc that, not a UFO or anything, but just something that seemed to be shielding shielding the sunlight, so you could stare at the sun for ten minutes without blinking, and without seeing sunspots. And and instead of sunspots, at one point in association with Medjugorje, I saw these reddish, purplish hearts floating across my field of vision. And and just the we I saw other aerial phenomena while I was there, not UFOs, but rather more like the signs and wonders described in the New Testament.
+Like a disc that, not a UFO or anything, but just something that seemed to be shielding shielding the sunlight, so you could stare at the sun for 10 minutes without blinking, and without seeing sunspots. And and instead of sunspots, at one point in association with Medjugorje, I saw these reddish, purplish hearts floating across my field of vision. And and just the we I saw other aerial phenomena while I was there, not UFOs, but rather more like the signs and wonders described in the New Testament.
 
 And I think really the most impressive thing was just this feeling in your heart of peace. Here you are in the stony hinterlands of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during the cold months, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and buggy or horses to cart around their firewood.
 
@@ -1479,7 +1479,7 @@ No. What they're doing is they're taking from the school lunch program to pay fo
 Just about every pundit that I've heard, Charles, says that the president's budget is weak. The president could have done a great deal about the deficit, but he's projected two hundred billion dollar deficits, as they say, far as the eye can see. Why is the president not doing more, Charles?
 
 [02:23:15] Caller 13 (Charlie):  
-The president has done as has has done as much as any president in the last twenty years, and you know it. It's time for the Republicans to do something.
+The president has done as has has done as much as any president in the last 20 years, and you know it. It's time for the Republicans to do something.
 
 [02:23:25] Art Bell:  
 All right, and by God, they've done something, and they're sending the and they're sending these cuts to the president, and he's saying he's saying he's going to veto the.
@@ -1756,7 +1756,7 @@ Oh, great! How you doing, Art?
 I'm fine.
 
 [02:39:28] Caller 20:  
-Yeah, I was just going to talk. I've been trying to get hold of you for the last ten minutes. Here, I've been hanging on the line.
+Yeah, I was just going to talk. I've been trying to get hold of you for the last 10 minutes. Here, I've been hanging on the line.
 
 [02:39:32] Art Bell:  
 Oh, yes, sir.
@@ -2257,7 +2257,7 @@ You know, when you think about the miracle of Bernadette in 1858 in Lourdes, Fra
 Yes.
 
 [03:00:57] Caller 29:  
-Up until her death to prove that she did see her, and almost a million people saw the sun dance, you know, she was canonized a saint, and so on, blah, blah, blah. But then again, in Portugal in 1917, when another million people saw the sun dance at Fátima.
+Up until her death to prove that she did see her, and almost 1 million people saw the sun dance, you know, she was canonized a saint, and so on, blah, blah, blah. But then again, in Portugal in 1917, when another million people saw the sun dance at Fátima.
 
 [03:01:19] Art Bell:  
 Yes.

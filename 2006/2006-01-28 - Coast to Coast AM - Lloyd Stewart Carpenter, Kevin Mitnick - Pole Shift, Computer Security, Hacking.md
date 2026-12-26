@@ -590,7 +590,7 @@ I would suspect they even have really good voice recognition nowadays.
 That too.
 
 [00:49:05] Kevin Mitnick:  
-You know, you imagine that you're calling these companies up over the telephone, and their voice recognition systems are pretty well done. So you have to think that our government's ten years ahead.
+You know, you imagine that you're calling these companies up over the telephone, and their voice recognition systems are pretty well done. So you have to think that our government's 10 years ahead.
 
 [00:49:16] Art Bell:  
 So they probably are monitoring domestically as well as internationally. They're just monitoring, right?
@@ -1478,7 +1478,7 @@ Yeah,
 Right.
 
 [01:50:44] Kevin Mitnick:  
-Well, I mean in cities, I was recently in Washington, D.C., and it's like anywhere in this like five five square blocks, they had like public wireless internet. So basically, what they're doing is they're making internet available wirelessly to anybody in the area, but even with WEP, with their software out there, because of the weaknesses of that protocol, anybody with a laptop in the right software, it just takes twenty minutes to crack the key.
+Well, I mean in cities, I was recently in Washington, D.C., and it's like anywhere in this like five five square blocks, they had like public wireless internet. So basically, what they're doing is they're making internet available wirelessly to anybody in the area, but even with WEP, with their software out there, because of the weaknesses of that protocol, anybody with a laptop in the right software, it just takes 20 minutes to crack the key.
 
 [01:51:16] Art Bell:  
 Oh my gracious! Five to twenty minutes. So all these wireless hot points are sort of hotspots are sort of a magnet for modern computer pickpockets. Only now it's easier, and the pickpocket doesn't have to actually put his hand anywhere near the guy's pocket, so to speak.

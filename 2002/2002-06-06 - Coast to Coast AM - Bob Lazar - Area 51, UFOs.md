@@ -2228,7 +2228,7 @@ No, John's. I think John's rave now is about the dump up there at Yucca Mountain
 Yeah, sure.
 
 [02:00:07] Bob Lazar:  
-You know, that's the one thing I agree with, and John with John Lear is, you know, I know everyone in Las Vegas doesn't want it there, but if you're going to put it anywhere in the country, why not put it where you've already exploded a hundred atomic bombs? It's already a wasteland, you know, at that part of the test site. So,
+You know, that's the one thing I agree with, and John with John Lear is, you know, I know everyone in Las Vegas doesn't want it there, but if you're going to put it anywhere in the country, why not put it where you've already exploded 100 atomic bombs? It's already a wasteland, you know, at that part of the test site. So,
 
 [02:00:28] Art Bell:  
 Well, you're right. That's a big controversy. Anyway, listen, there was a big controversy about something called Element 115, which was said to be some kind of fuel, an element we don't have now on Earth. There was the fuel, or the what? What can you do?

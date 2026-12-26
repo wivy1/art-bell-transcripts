@@ -101,10 +101,10 @@ The late at night, ten thirty at night, they've taken the old the dog out for a 
 This is recent.
 
 [00:10:36] Whitley Strieber:  
-No, this isn't recent. This is ten years ago.
+No, this isn't recent. This is 10 years ago.
 
 [00:10:38] Art Bell:  
-Ten years ago.
+10 years ago.
 
 [00:10:39] Whitley Strieber:  
 Yeah, but it's absolutely typical.

@@ -433,7 +433,7 @@ No, I as my grandfather, I'm probably my grandfather, Dareany. I'm probably fool
 
 I am not trying to suggest that I can prophesize or predict the Hopi the Hopi way of life, the ancients' way of life is actually based on patterns. If every 10 years you have a major rainfall, it is safe then to predict that 10 years ahead, based on a pattern, there will be a rainfall, and so I'm going to suggest that the ancient peoples, from the Egyptians to the Hopi, to even you know societies that have disappeared, have seen the patterns, and that the year 2012 is not some psychic or intuitive date, but in fact is established in a pattern.
 
-That I'm even going to suggest that there is geologic evidence that we are right on that verge, on that cusp, and so I'm going to go out on a limb and say that certainly 2012, give or take a handful of years, I would love to say I am wrong, but I cannot, I cannot believe that. I do believe that we're well within about what twenty five years or so of that change.
+That I'm even going to suggest that there is geologic evidence that we are right on that verge, on that cusp, and so I'm going to go out on a limb and say that certainly 2012, give or take a handful of years, I would love to say I am wrong, but I cannot, I cannot believe that. I do believe that we're well within about what 25 years or so of that change.
 
 [01:09:02] Art Bell:  
 From Scott in Tempe, Arizona, I'm going to try to get the telephones here in a second. Question for Mister Morning Star: I have seen a video of the existence of the white buffalo. What significance does the Hopi tribe attribute to the emergence of the white buffalo?
@@ -796,7 +796,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 Scientists may one day be able to permanently reverse the effects of arthritis by altering a patient's DNA. I'm Jim Metzner, and this is the Pulse of the Planet. We're listening to the sounds of a sonicator, a device that breaks apart cells with high-frequency sound in order to study their DNA.
 
 [01:50:56] Paul Robbins:  
-Many patients with rheumatoid arthritis start coming down with this condition at very early ages, and will continue to have the disease for twenty or thirty or forty years, receiving drugs that have severe side effects. So a lot of people can take steroids, which actually have very good beneficial effects to the patients. However, if you take steroids for forty years, you'll have associated liver and kidney toxicity. So we like to try to find another form of treatment, and that's the reason why we went to gene therapy, that we thought might be avoiding toxicity.
+Many patients with rheumatoid arthritis start coming down with this condition at very early ages, and will continue to have the disease for twenty or thirty or forty years, receiving drugs that have severe side effects. So a lot of people can take steroids, which actually have very good beneficial effects to the patients. However, if you take steroids for 40 years, you'll have associated liver and kidney toxicity. So we like to try to find another form of treatment, and that's the reason why we went to gene therapy, that we thought might be avoiding toxicity.
 
 [01:51:24] Jim Metzner:  
 Paul Robbins is an assistant professor at the Pittsburgh School of Medicine. He's developing a way of altering the DNA of an arthritic patient to produce certain proteins that can block the disease.

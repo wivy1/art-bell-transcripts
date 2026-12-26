@@ -1525,7 +1525,7 @@ Well, of course they've messed with our civilization. I mean they've given us te
 Yes.
 
 [01:36:44] Caller 19 (John):  
-I mean, for me, I work, you know, forty hours a week. I don't have time to become spiritual or become a shaman or anything, you know. I have four little kids, and I have my hobby farm. I listen to you all night long, you know, and it may take some crisis in order for me to develop those abilities.
+I mean, for me, I work, you know, 40 hours a week. I don't have time to become spiritual or become a shaman or anything, you know. I have four little kids, and I have my hobby farm. I listen to you all night long, you know, and it may take some crisis in order for me to develop those abilities.
 
 [01:37:00] Art Bell:  
 Sort of shock you into it.

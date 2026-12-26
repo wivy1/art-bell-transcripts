@@ -697,7 +697,7 @@ It would have been a stupendous sight.
 Are we likely to get? I, you know, it's impossible to say. I suppose, but are we likely to get another comet as neat as Hale-Bopp is right now in our lifetime?
 
 [00:52:22] Alan Hale:  
-It's possible. Great comets tend to come about once every ten years or so, on the average. We had Comet West in 1976, which was a beautiful object in the morning sky, and then we didn't really have anything for 20 years, and then Comet Hyakutake came by a year ago. Although that was really more of an ordinary comet, which just happened to come very close to the Earth, and we were able to view the tail in such a way as to have a phenomenally long tail across the sky. But by my definition, that was certainly a great comet.
+It's possible. Great comets tend to come about once every 10 years or so, on the average. We had Comet West in 1976, which was a beautiful object in the morning sky, and then we didn't really have anything for 20 years, and then Comet Hyakutake came by a year ago. Although that was really more of an ordinary comet, which just happened to come very close to the Earth, and we were able to view the tail in such a way as to have a phenomenally long tail across the sky. But by my definition, that was certainly a great comet.
 
 [00:52:56] Art Bell:  
 Okay. Well, one of the things that I remember about that comet, and I do, I try to follow these things from a layman's point of view. I found it very interesting. They said, "Ooh, surprise, surprise! Hyakutake is emitting X rays." Why would a comet emit X rays?
@@ -871,7 +871,7 @@ But it only-I don't remember the exact percentage here, but I think it's somethi
 You know something about our space program? If there were an object out there, and let's say we had weeks of warning, several weeks of warning might be reasonable. Are we? And it occurred right now, today we found it. Would we be able to do anything significant about it?
 
 [01:06:36] Alan Hale:  
-Probably not. If you had years of warning, you could go out and perhaps stick a little rocket engine on the thing and give it a bit of a nudge. If you give it a bit of a nudge now, fifty years from now, that nudge makes a big difference. If, on the other hand, you have a few weeks of warning, there's probably not much you can do. Theoretically, you could maybe launch a few nuclear warheads at the thing. What's going to happen is you're going to break it into a few smaller fragments. So you have a choice: you have one real big object coming at you. Do you want a half dozen smaller ones coming at you?
+Probably not. If you had years of warning, you could go out and perhaps stick a little rocket engine on the thing and give it a bit of a nudge. If you give it a bit of a nudge now, 50 years from now, that nudge makes a big difference. If, on the other hand, you have a few weeks of warning, there's probably not much you can do. Theoretically, you could maybe launch a few nuclear warheads at the thing. What's going to happen is you're going to break it into a few smaller fragments. So you have a choice: you have one real big object coming at you. Do you want a half dozen smaller ones coming at you?
 
 [01:07:08] Art Bell:  
 Is there a big difference? In other words, would would one larger object be a total planet killer? If you divided that into six objects, then are you better off, or does it just take out more cities on more continents?
@@ -1156,7 +1156,7 @@ No, I'd just like to say that for all the listeners, get out and see this comet.
 Good for you.
 
 [01:25:41] Alan Hale:  
-If you're in Mongolia about this time, well, and actually in about the twenty hours from now, you will get to see both.
+If you're in Mongolia about this time, well, and actually in about the 20 hours from now, you will get to see both.
 
 [01:25:47] Art Bell:  
 Wow! I also understand that in the middle of March there will be a nearly full lunar eclipse. Will that be an interesting time to view the comet?
@@ -2982,7 +2982,7 @@ Well, well, we didn't realize it at the time, you know. You know, we kind of for
 That's really cruel, sir.
 
 [02:51:20] Caller 24:  
-Yeah, yeah. I mean, well, he was only in there for about maybe fifteen minutes, but he looked at us and turned around and walked back into the kitchen. Well, well, through the kitchen.
+Yeah, yeah. I mean, well, he was only in there for about maybe 15 minutes, but he looked at us and turned around and walked back into the kitchen. Well, well, through the kitchen.
 
 [02:51:30] Art Bell:  
 Well, did did you did you just hear the top sixteen signs that your cat may be planning to kill you?
@@ -3801,7 +3801,7 @@ Okay.
 Can you kind of give me a little bit of a highlight?
 
 [03:17:28] Art Bell:  
-No way with this much time. What I can do is tell you to get a copy of the program with Ed Dames, or the program with Joyce Riley, or the program with Dr. Alan Hale. Any of those. Call 1-800-917-4278. Now you can do that twenty four hours a day, including right now. That's 1-800-917-4278. West of the Rockies, you're on the air, but the show's over, and so you've only got time to do the honors.
+No way with this much time. What I can do is tell you to get a copy of the program with Ed Dames, or the program with Joyce Riley, or the program with Dr. Alan Hale. Any of those. Call 1-800-917-4278. Now you can do that 24 hours a day, including right now. That's 1-800-917-4278. West of the Rockies, you're on the air, but the show's over, and so you've only got time to do the honors.
 
 [03:18:04] Caller 40 (Magic Christian):  
 This is the Magic Christian, Art. Good night, America, and good night, Mrs. Calabash.

@@ -194,7 +194,7 @@ And when Mr. Hoover spoke, everybody listened.
 Oh, exactly, exactly.
 
 [00:10:45] Art Bell:  
-So this trailer then really exists. Twenty five years of cover up. It shows the actual face on Mars at Cydonia. And this, what does this mean to you that there are two trailers out there running, and even possibly two versions of the ending of the film? Could that be true?
+So this trailer then really exists. 25 years of cover up. It shows the actual face on Mars at Cydonia. And this, what does this mean to you that there are two trailers out there running, and even possibly two versions of the ending of the film? Could that be true?
 
 [00:11:06] David Giammarco:  
 It's. I checked out the film as I said. I saw it two weeks ago, and I checked it out again last night. And the print that was here in Toronto still was the exact same version I saw in L.A. So, as of last night, it was still the same print.

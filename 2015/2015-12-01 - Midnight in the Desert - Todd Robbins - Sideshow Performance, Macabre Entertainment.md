@@ -622,7 +622,7 @@ Yeah, yeah. If people don't, you know, flinch at that, then you know, you might 
 My producer follows up with, I get messages. You know, during the show, she says, "Yes, let him do it." You know, how old are you, Todd?
 
 [01:00:35] Todd Robbins:  
-Fifty-seven years old.
+57 years old.
 
 [01:00:37] Art Bell:  
 Fifty-seven, and you've had how many light bulbs in your life?

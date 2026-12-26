@@ -162,7 +162,7 @@ And here it is, folks.
 Autographed.
 
 [00:11:19] Richard C. Hoagland:  
-Autographed. I will personally sit here and work my little fingers to the bone for you guys. It's a 2001 edition. It's going to be the last edition of Monuments will do because the follow-on is going to be called Heritage. But I've got about a hundred new pages of neat stuff and things that no one's heard about or few have heard about. Some about 40 pages of new images, some of the stunning imagery that Mike Malin has, at great pains, been forced to give us, and that will be a kind of a collector's item. You know, now the most extraordinary thing to me is not only that I can include, you know, folks from your audience, you know, who would like to play in the sandbox, but we've been getting resumes from professionals, a lot of top drawer people, production people, camera people, actors.
+Autographed. I will personally sit here and work my little fingers to the bone for you guys. It's a 2001 edition. It's going to be the last edition of Monuments will do because the follow-on is going to be called Heritage. But I've got about 100 new pages of neat stuff and things that no one's heard about or few have heard about. Some about 40 pages of new images, some of the stunning imagery that Mike Malin has, at great pains, been forced to give us, and that will be a kind of a collector's item. You know, now the most extraordinary thing to me is not only that I can include, you know, folks from your audience, you know, who would like to play in the sandbox, but we've been getting resumes from professionals, a lot of top drawer people, production people, camera people, actors.
 
 [00:12:09] Art Bell:  
 Who would like to be involved?

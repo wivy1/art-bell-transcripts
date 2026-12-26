@@ -452,7 +452,7 @@ Well, if you see them, they have been several people run and hurt themselves. Th
 Yeah, I can understand that.
 
 [00:23:57] Stan Johnson:  
-Well, there was a guy not long ago, man, about. fifty-two years old, had a heart attack. Back up here in the mountains, not too far from where I live. Cause when stepped out in the path, him and his boy, 14-year-old boy, not the Sasquatch boy, but this guy was hiking, and this guy had the man had heart attack. The Sasquatch told the boy to go down, ask him if he had a radio in his their pickup about a quarter of a mile away, and he said yes. He said go call the paramedics. Just like that, I'll keep him alive till you get get back. The paramedics, two of them, they said they seen him there, and he said he's all yours. He's still alive, and he took off and just vanished because he went into another dimension.
+Well, there was a guy not long ago, man, about. 52 years old, had a heart attack. Back up here in the mountains, not too far from where I live. Cause when stepped out in the path, him and his boy, 14-year-old boy, not the Sasquatch boy, but this guy was hiking, and this guy had the man had heart attack. The Sasquatch told the boy to go down, ask him if he had a radio in his their pickup about a quarter of a mile away, and he said yes. He said go call the paramedics. Just like that, I'll keep him alive till you get get back. The paramedics, two of them, they said they seen him there, and he said he's all yours. He's still alive, and he took off and just vanished because he went into another dimension.
 
 [00:24:44] Art Bell:  
 So their lives, the lives that you're talking about, they have being married with children, all the rest of it.
@@ -754,7 +754,7 @@ I want to get get some reporter, a couple reporters, go up there Sometime this y
 All right, but you are connecting them, and that's what causes this man to say what he said. He said again, Bigfoot is no more related to aliens than a gorilla is.
 
 [00:36:59] Stan Johnson:  
-Yeah, Bigfoot is an alien. He had his own planet up there at one time, his own planet, and they was like we were with Russia, trying to see who could build the biggest bomb, and they blew up their planet. So the other planets, seventeen other planets, that's in our federation, we make eighteen. They went and picked them up, bought them off on their planet.
+Yeah, Bigfoot is an alien. He had his own planet up there at one time, his own planet, and they was like we were with Russia, trying to see who could build the biggest bomb, and they blew up their planet. So the other planets, 17 other planets, that's in our federation, we make eighteen. They went and picked them up, bought them off on their planet.
 
 [00:37:18] Art Bell:  
 Wait a minute, wait a minute, wait a minute. You said they blew up their planet.

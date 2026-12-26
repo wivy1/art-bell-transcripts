@@ -461,7 +461,7 @@ You have been doing this for a very long time, apparently.
 Thirty-three years.
 
 [00:42:39] Art Bell:  
-Thirty-three years. The first thing I want to know is how you got started. Why you got started? How did you fall into this?
+33 years. The first thing I want to know is how you got started. Why you got started? How did you fall into this?
 
 [00:42:52] Bryan Jameison:  
 That's kind of the way it felt, like I fell into it.

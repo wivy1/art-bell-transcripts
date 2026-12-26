@@ -2855,7 +2855,7 @@ She has the DNA of an old sheep.
 Right.
 
 [03:23:35] Malachi Martin:  
-And therefore, cloning a human being, if I say, oh, I want to clone, I want to clone me, so that that somebody like me, they're going to get seventy-six years of DNA, and as you know, DNA decreases with age. But that they're cloning and are going to clone, I am certain.
+And therefore, cloning a human being, if I say, oh, I want to clone, I want to clone me, so that that somebody like me, they're going to get 76 years of DNA, and as you know, DNA decreases with age. But that they're cloning and are going to clone, I am certain.
 
 [03:23:58] Art Bell:  
 I am certain too. Is this is this? is this something that man? I mean, is there some line, any line, anywhere that we should not be crossing? And if there is, is this one of them?

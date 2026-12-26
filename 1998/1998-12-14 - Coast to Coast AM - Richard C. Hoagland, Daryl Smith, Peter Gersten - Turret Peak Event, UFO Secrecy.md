@@ -1250,7 +1250,7 @@ Sure.
 Or have things said. The judge will instruct the jury to forget, and you know they won't.
 
 [01:15:56] Peter Gersten:  
-And so does the intelligence community. So the fact that they create a hoax in the beginning, whatever time period that people believe it's real, and then they prove that it's not. Ten years later, how many people are going to remember that it was a hoax? It's the mindset. It's the programming, and it's been continual from at least as far as I know, 1947 to the present. And there's a quickening. Look at all the hoaxes now, alleged hoaxes.
+And so does the intelligence community. So the fact that they create a hoax in the beginning, whatever time period that people believe it's real, and then they prove that it's not. 10 years later, how many people are going to remember that it was a hoax? It's the mindset. It's the programming, and it's been continual from at least as far as I know, 1947 to the present. And there's a quickening. Look at all the hoaxes now, alleged hoaxes.
 
 [01:16:19] Art Bell:  
 I know.
@@ -1354,7 +1354,7 @@ Well, then you know it's almost like Richard hasn't even gotten into it yet. But
 Sure.
 
 [01:29:32] Peter Gersten:  
-You should be on ten hours a day with this story until we find out exactly what's going on. I think this is a very important story. There is evidence to suggest that something very significant is happening and possibly about to increase.
+You should be on 10 hours a day with this story until we find out exactly what's going on. I think this is a very important story. There is evidence to suggest that something very significant is happening and possibly about to increase.
 
 [01:29:51] Richard C. Hoagland:  
 Well, Peter, we have even more evidence because one of the things that my friend Stan Tenen has said over the years, and Art has interviewed Stan, head of the Meru Foundation, a couple three times. Stan told me years ago that what kept him going for his 25 years of research through Meru was the difference between fake stuff and real stuff. Is that when you turn the crank on fake stuff, eventually the crank stops turning. It's like a engine runs down. When you turn the crank on real stuff, new information pops out. And the new information on the Turret Peak Pegasus EQ Paul Dore mystery was that we wound up looking at these radar plots not just from Sky Harbor for Arizona, but for the whole damn country.
@@ -2229,7 +2229,7 @@ Is - well, I guess it's ironic that I'm going to bring a lawsuit for these black
 Well, okay, but you are still pressing for information that may be contained within Area 51.
 
 [02:31:21] Peter Gersten:  
-Yeah, it's very possible, I guess, that there is a connection. But we will see. You see, the first two lawsuits, which is interesting, is that the government admitted they had documents. The CIA admitted that they had, you know, a thousand documents. They released 900 pages and they withheld 57 documents. The National Security Agency admitted they had 135 and refused to release any of them. And that was upheld by the court. In the lawsuit that CAUS brought, I think it was this year against the Department of Army for documents about what Colonel Corso was talking about in The Day After Roswell.
+Yeah, it's very possible, I guess, that there is a connection. But we will see. You see, the first two lawsuits, which is interesting, is that the government admitted they had documents. The CIA admitted that they had, you know, 1,000 documents. They released 900 pages and they withheld 57 documents. The National Security Agency admitted they had 135 and refused to release any of them. And that was upheld by the court. In the lawsuit that CAUS brought, I think it was this year against the Department of Army for documents about what Colonel Corso was talking about in The Day After Roswell.
 
 [02:31:57] Art Bell:  
 Yes.

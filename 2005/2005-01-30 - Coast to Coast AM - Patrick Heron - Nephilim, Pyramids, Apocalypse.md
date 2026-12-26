@@ -221,7 +221,7 @@ Well, you know, I just like to ask why people like this never mention the tyrant
 Isn't that a good point? I mean, the Saddam Husseins, the leaders of Cambodia, where the killing fields were, yes. Why not name some of those? Why is it always the U.S. and its policies?
 
 [00:30:52] Caller 4 (Stan):  
-Right. I mean, this guy murdered close to a million people.
+Right. I mean, this guy murdered close to 1 million people.
 
 [00:30:55] Art Bell:  
 Yeah, it's a very good point, sir. I take your point. There are those who just think we are the most evil thing that the world has ever seen. The U.S. We're not. There are many, many, many worse than we are. We— that is not to say we are not somewhat warlike people. We are. We are. The U.S. has generally been involved in one conflict or another, haven't we? So we are as warlike as any other, but we are not as bad as many. Would be the way to put it. West of the Rockies, you're on the air. Hi.

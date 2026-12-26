@@ -527,7 +527,7 @@ Yes, sir. What's up, John?
 Hello.
 
 [01:16:07] Caller 4 (John):  
-I just got a real quick one. About fifteen years ago, I was sleeping in my bedroom and the door was locked, and it was sort of early morning. Art.
+I just got a real quick one. About 15 years ago, I was sleeping in my bedroom and the door was locked, and it was sort of early morning. Art.
 
 [01:16:16] Art Bell:  
 Yes.

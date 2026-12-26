@@ -23,7 +23,7 @@ I want to talk to you a little bit since you worked for such a high profile. I m
 It ranks right up there, yes.
 
 [00:10:34] Art Bell:  
-Yeah. Twenty-five years editing in the city department. What was that like, Phillip? Was that an ulcer-producing job?
+Yeah. 25 years editing in the city department. What was that like, Phillip? Was that an ulcer-producing job?
 
 [00:10:47] Phillip H. Krapf:  
 It was. There are, of course, daily deadlines, and it's a high pressure job.

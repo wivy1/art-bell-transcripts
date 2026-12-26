@@ -1231,7 +1231,7 @@ Oh yes, in the opening of my book, I talk about that. How you know, if people in
 They'd see a car, or they'd see an airplane, and they'd have a heart attack.
 
 [01:53:33] John Hogue:  
-Yeah, absolutely. It, and that's the wonderful thing about studying prophecy for me is trying to get into the heads of people to see their perception of tomorrow and how that changes. I mean, in Nostradamus: The Complete Prophecies, I finally had enough room in a book of a thousand pages to look at how you take famous quatrains of Nostradamus and you look at how the people in the 17th century saw it, the 18th, 19th, 20th, and what you're really seeing is how is something about people in the past. Is often when you're looking at the future, the future is a mirror to reflect where people are at in their past.
+Yeah, absolutely. It, and that's the wonderful thing about studying prophecy for me is trying to get into the heads of people to see their perception of tomorrow and how that changes. I mean, in Nostradamus: The Complete Prophecies, I finally had enough room in a book of 1,000 pages to look at how you take famous quatrains of Nostradamus and you look at how the people in the 17th century saw it, the 18th, 19th, 20th, and what you're really seeing is how is something about people in the past. Is often when you're looking at the future, the future is a mirror to reflect where people are at in their past.
 
 [01:54:13] Art Bell:  
 Sure.

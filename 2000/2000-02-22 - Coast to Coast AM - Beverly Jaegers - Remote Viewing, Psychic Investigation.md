@@ -691,7 +691,7 @@ Yes, just like it is for them. There's a golden thirty six hours.
 Right.
 
 [00:34:55] Beverly Jaegers:  
-And if we get in, it's the same for us as it is for the police officers that we're working with. Because if if we're there at approximately sometime in that thirty six hours, it's easier for us to work.
+And if we get in, it's the same for us as it is for the police officers that we're working with. Because if if we're there at approximately sometime in that 36 hours, it's easier for us to work.
 
 [00:35:11] Art Bell:  
 Any idea why that is true? In the world, in the psychic world?
@@ -730,7 +730,7 @@ Got you. All right, Beverly, hold on. We're at the top of the hour. So in other 
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:37:55] Art Bell:  
-Well, good morning. Beverly Jaegers is here, and she is the real McCoy. A sensitive, a psychic. She didn't like that word. I don't know. We'll talk a little bit about that, the words, and the whole image thing. She works with police departments pro, pro bono, that means for free, and has for years. She's made people rich with her ability. She's solved crimes with her ability. She's predicted shuttle disasters with her ability, and that's what we're talking about this morning: her ability. Nothing different than you could could do. You could do it if you wanted to, and I'm sure she'll touch on that. All right, here we are again. Once again, the ageless Beverly Jaegers. All right. Listen, let's talk a little bit about emotions. In other words, you say close to the, like the police, there is the very best chance they will solve a crime in the first I don't know thirty six hours. After that, the trail starts getting cold, and you say it's roughly the same for you.
+Well, good morning. Beverly Jaegers is here, and she is the real McCoy. A sensitive, a psychic. She didn't like that word. I don't know. We'll talk a little bit about that, the words, and the whole image thing. She works with police departments pro, pro bono, that means for free, and has for years. She's made people rich with her ability. She's solved crimes with her ability. She's predicted shuttle disasters with her ability, and that's what we're talking about this morning: her ability. Nothing different than you could could do. You could do it if you wanted to, and I'm sure she'll touch on that. All right, here we are again. Once again, the ageless Beverly Jaegers. All right. Listen, let's talk a little bit about emotions. In other words, you say close to the, like the police, there is the very best chance they will solve a crime in the first I don't know 36 hours. After that, the trail starts getting cold, and you say it's roughly the same for you.
 
 [00:39:14] Beverly Jaegers:  
 Yes.
@@ -2295,7 +2295,7 @@ But the thing you have to remember is that the Clintons' new home is probably ma
 I was very close to Three Mile Island when it occurred, and I remember the BS they put out in the media to us, even locally, in the beginning. I mean, what a bunch of BS!
 
 [02:06:34] Caller 10 (John):  
-So the mayor of the local city wasn't informed until three hours, and no one knew about this until about twelve hours later. Typical.
+So the mayor of the local city wasn't informed until three hours, and no one knew about this until about 12 hours later. Typical.
 
 [02:06:41] Art Bell:  
 Yeah.
@@ -2849,7 +2849,7 @@ Yeah,
 And it's a radio transmitter.
 
 [02:28:17] Caller 18 (Debbie):  
-A colonel that had been in the the Air Force for twenty years with an impeccable record.
+A colonel that had been in the the Air Force for 20 years with an impeccable record.
 
 [02:28:23] Art Bell:  
 Right.
@@ -3131,7 +3131,7 @@ Well, fortunately, you survived that, and it sounds like a lot more. What I want
 That's right.
 
 [02:36:51] Caller 22 (Marcus):  
-I have to commend you. That first forty-five minutes, I mean, you should be at the United Nations negotiating. I mean, how you diplomatically? I mean, these people. All you were asking is, does God hear prayers from other people other than Christians? And they couldn't answer the question. Forty-five minutes you spent, you know, well, as polite as possible. Well, yes, it was a waste of time. They couldn't just come out with yes, no, or we don't know. You know.
+I have to commend you. That first forty-five minutes, I mean, you should be at the United Nations negotiating. I mean, how you diplomatically? I mean, these people. All you were asking is, does God hear prayers from other people other than Christians? And they couldn't answer the question. 45 minutes you spent, you know, well, as polite as possible. Well, yes, it was a waste of time. They couldn't just come out with yes, no, or we don't know. You know.
 
 [02:37:21] Art Bell:  
 But the fact of the matter is, in order for that to come across to you, the listener, I would like to point out, it is not necessary. to be jumping all over somebody. In fact, when you just do it calmly and reasonably, then the message couldn't come through stronger, as evidenced by your call just now.

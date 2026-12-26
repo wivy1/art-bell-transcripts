@@ -208,7 +208,7 @@ Right.
 From that standpoint, he was a hero. Now, having done that, what would you have him do? I mean, the government, of course, want him to turn himself in. But as someone who's done me a favor, I just wish him well. It's hard to say. It's you know, for the law enforcement agency, well, he's a criminal. But he did a heroic thing, and
 
 [00:22:28] Art Bell:  
-I'm guessing he would have been questioned for many cycles of twenty hours.
+I'm guessing he would have been questioned for many cycles of 20 hours.
 
 [00:22:33] John McAfee:  
 I'm sure he would have been, and it may not have been pleasant. And in spite of all of the Geneva Conventions that the U.S. has signed, I do not believe that that torture is absent within our government. So, in any case, I you know I wish him well. It was a mistake going to Russia, however, I would not have done that.

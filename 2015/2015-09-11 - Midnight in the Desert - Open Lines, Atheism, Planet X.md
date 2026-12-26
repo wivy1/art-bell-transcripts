@@ -351,7 +351,7 @@ How are they going to get off the planet?
 Well, I mean, if if if we're going on these conspiracies and all this kind of stuff that they know that this asteroid is coming and they're doing all this preparing and all this stuff, don't you think that they would? If all this is true, don't you think that they have some sort of method to get off the planet?
 
 [00:22:01] Caller 5 (Ronald):  
-Oh, I certainly agree that they're fifty years beyond any of the technology that we know of. I worked in the Department of Defense in the intelligence community for 13 years and held top secret clearance, and I understand what's really going on behind the scenes. That's why.
+Oh, I certainly agree that they're 50 years beyond any of the technology that we know of. I worked in the Department of Defense in the intelligence community for 13 years and held top secret clearance, and I understand what's really going on behind the scenes. That's why.
 
 [00:22:12] Caller 7 (Michelle):  
 So wouldn't it make sense that they would?
@@ -636,7 +636,7 @@ In other words, you were hedging your bets.
 I guess I didn't hear you correctly. Yeah. Art, so I see. I'm ready. Let's get the other side going.
 
 [00:38:34] Art Bell:  
-Well, I mean, what do you think about Ronald? He's packed up, ready to go. Twenty-three days, all over.
+Well, I mean, what do you think about Ronald? He's packed up, ready to go. 23 days, all over.
 
 [00:38:40] Caller 8:  
 I think Ronald's crazy. I think it's a bunch of hype.
@@ -2188,7 +2188,7 @@ And he, you know, he peeks out from the sleeping bag, and he said, "You know, I 
 It is a sad state of affairs that one has to imagine Bigfoot resorting to dumpster diving. But okay.
 
 [01:42:28] Caller 25 (Rory):  
-And I said, "Well, what did you do then?" He said, "Well, that's when I really broke out into a cold sweat, and just he said I curled myself up into a tiny little ball and prayed that nothing was going to happen to me." And he heard it walk away, and he waited like 15 minutes and went running back inside the house, and this was like at the time when I talked to him, he was. This was like thirty years before. I mean, 30 years ago, and he said from that point on, he's never been out camping ever since.
+And I said, "Well, what did you do then?" He said, "Well, that's when I really broke out into a cold sweat, and just he said I curled myself up into a tiny little ball and prayed that nothing was going to happen to me." And he heard it walk away, and he waited like 15 minutes and went running back inside the house, and this was like at the time when I talked to him, he was. This was like 30 years before. I mean, 30 years ago, and he said from that point on, he's never been out camping ever since.
 
 [01:43:05] Art Bell:  
 I see. Well, you know, I think that that Bigfoot is reduced to that, and if it is, there needs to be some sort of government program to help him out in some way. I mean, Bigfoot dumpster diving? Oh, please. Let's go on the phone to Texas. Hello.

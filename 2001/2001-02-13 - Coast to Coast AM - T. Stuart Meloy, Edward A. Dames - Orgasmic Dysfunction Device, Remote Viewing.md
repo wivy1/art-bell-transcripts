@@ -665,7 +665,7 @@ Oh yeah, it's very developed. The traffic problem is a problem now. In fact, I w
 Ed, why were you not able to foresee that and save yourself?
 
 [00:49:40] Ed Dames:  
-Split second. I need forty-five minutes to do a remote viewing session.
+Split second. I need 45 minutes to do a remote viewing session.
 
 [00:49:44] Art Bell:  
 I understand.

@@ -779,10 +779,10 @@ Of course. If you would like to learn how to remote view, PSI TECH has videotape
 Okay, these were actually edited and directed by an Oscar nominee, William Gazecki, and that, along with The Impossible Challenge, which is the story of PSI TECH, recently completed, are available at our website or on our 24-hour order line, which is 1-888-878-0333. There are live operators available too, but you can pick up the other number - Eastern Time, on that same number I just gave you, 1-888-878-0333.
 
 [00:57:53] Art Bell:  
-Twenty-four hours a day.
+24 hours a day.
 
 [00:57:55] Edward A. Dames:  
-Twenty-four hours a day, anywhere, or you could write us at P.O. Box 3762, Beverly Hills, California 90212
+24 hours a day, anywhere, or you could write us at P.O. Box 3762, Beverly Hills, California 90212
 
 [00:58:11] Art Bell:  
 I would be really hesitant if I could remote view to take on a project that has been said to be such a terrible thing by Father Malachi Martin. I mean, he doesn't take this lightly at all. He-

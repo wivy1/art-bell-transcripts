@@ -533,7 +533,7 @@ Yeah, just given now. Again, doesn't mean you can plug a chip into your brain th
 No, that wasn't the question. It was just with the processing power.
 
 [01:21:22] Bart Kosko:  
-Yeah, processing power-the sheer power of a hundred billion neurons doing their messy, chaotic thing-will easily pass that within 10 or 15 years. And sheer number crunching. But I mean, after all, you wouldn't want to run a race right now with a pocket calculator in terms of doing multiplication.
+Yeah, processing power-the sheer power of 100 billion neurons doing their messy, chaotic thing-will easily pass that within 10 or 15 years. And sheer number crunching. But I mean, after all, you wouldn't want to run a race right now with a pocket calculator in terms of doing multiplication.
 
 [01:21:37] Art Bell:  
 No.
@@ -1025,7 +1025,7 @@ Isn't that creation?
 It's a form of creation. It's a form of getting information, ultimately out of that wonderful stream of photons that we get for free from the sun. That seems to be the driving force.
 
 [02:04:31] Art Bell:  
-So one might only have to live another twenty years or so to get to that point, and if you don't, do you recommend cryogenic suspension?
+So one might only have to live another 20 years or so to get to that point, and if you don't, do you recommend cryogenic suspension?
 
 [02:04:42] Bart Kosko:  
 Cryonic suspension. I as one of the members of the science advisory board of the largest cryonic outfit, Alcor, that seems to me maybe not the best way to go, but so far the only way to do just to keep your brain intact for some point, because most of us probably won't make it at least to the point where computer replacements are efficient and inexpensive. It'll take a while, and why not do time in a bottle rather than the alternative?

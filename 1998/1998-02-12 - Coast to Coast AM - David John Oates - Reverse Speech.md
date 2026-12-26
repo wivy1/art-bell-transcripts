@@ -35,7 +35,7 @@ Good. All right. Reverse speech 101. Well, the basic theory I'm pursuing is that
 Does that mean like left or right brain, David?
 
 [00:06:03] David John Oates:  
-That means according to my theory, forward speech is coming from the left brain hemisphere. The actual words that we use are constructed by the left brain. Linguists will tell you that the emotional expressions in speech come from the right brain. Now I claim that the emotional expressions in speech that are coming from the right brain are constructed and put together in such a way that they're actually creating a separate communication backwards. And quite literally, your speech is recorded and played in reverse once every ten seconds or so. You can hear these very clear phrases, as some of them as clear as I'm talking to you now. That is coming from the unconscious mind. So forward speech is left brain and conscious. Reverse speech is right brain and unconscious.
+That means according to my theory, forward speech is coming from the left brain hemisphere. The actual words that we use are constructed by the left brain. Linguists will tell you that the emotional expressions in speech come from the right brain. Now I claim that the emotional expressions in speech that are coming from the right brain are constructed and put together in such a way that they're actually creating a separate communication backwards. And quite literally, your speech is recorded and played in reverse once every 10 seconds or so. You can hear these very clear phrases, as some of them as clear as I'm talking to you now. That is coming from the unconscious mind. So forward speech is left brain and conscious. Reverse speech is right brain and unconscious.
 
 [00:06:54] Art Bell:  
 And it's emotional. It's usually emotional.
@@ -47,7 +47,7 @@ Oh yes.
 And you don't have any control over it either.
 
 [00:06:58] David John Oates:  
-No, you have no control over it. Well, you have no control over the content of it. You can actually control the frequency of it. It's interesting to note that the more left brain one becomes in their speech, the more they can drop out any emotional content at all. The reversals drop off fairly substantially to you know where on average they're once every ten seconds they'll drop down to maybe once every 45 or 60 seconds.
+No, you have no control over it. Well, you have no control over the content of it. You can actually control the frequency of it. It's interesting to note that the more left brain one becomes in their speech, the more they can drop out any emotional content at all. The reversals drop off fairly substantially to you know where on average they're once every 10 seconds they'll drop down to maybe once every 45 or 60 seconds.
 
 [00:07:25] Art Bell:  
 So reverse speech is like a gigantic magungus truth teller.
@@ -128,7 +128,7 @@ I can assure you of that.
 All right, now there are there is the world of babies, and this one, folks, will blow you away because David maintains and will now prove that children, before they can speak it forward, when they still are just doing baby talk, however. Whatever babies do, ba ba ba ba ba, boo goo, actually produce reverse speech. In other words, they have learned in their right brain before they've learned in their left brain to say it forward. And we can prove that, and he'll prove it to you right now.
 
 [00:14:32] David John Oates:  
-Okay. Well, the first one I'll play is my daughter at ten months of age. She's in the bathtub. She's trying to pick up a cup. She can't pick it up, so she reaches out to me for help. We'll run it forward first.
+Okay. Well, the first one I'll play is my daughter at 10 months of age. She's in the bathtub. She's trying to pick up a cup. She can't pick it up, so she reaches out to me for help. We'll run it forward first.
 
 [00:14:40] Art Bell:  
 Right. Total baby gibberish.

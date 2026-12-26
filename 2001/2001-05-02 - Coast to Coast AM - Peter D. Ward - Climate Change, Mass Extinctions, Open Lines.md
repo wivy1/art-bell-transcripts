@@ -737,7 +737,7 @@ And this was an airburst. The way telescopes work, you can see the big ones, and
 Right.
 
 [01:14:59] Peter D. Ward:  
-And this is what happened in 1908. But that airburst has enough energy to duplicate several Hiroshima bombs. Now let's take that Tunguska and just change by several minutes the impact of that on the atmosphere either way, and if you're over Moscow or you're over London, then you would have killed, in either case, a million people instantly in 1908. Now the world is so much more populated. We have such an event every 100 years. We can expect a Tunguska-type event, and with the world being as populated as it is, over the next several centuries, to several thousand years, there will be million people deaths from meteor explosion.
+And this is what happened in 1908. But that airburst has enough energy to duplicate several Hiroshima bombs. Now let's take that Tunguska and just change by several minutes the impact of that on the atmosphere either way, and if you're over Moscow or you're over London, then you would have killed, in either case, 1 million people instantly in 1908. Now the world is so much more populated. We have such an event every 100 years. We can expect a Tunguska-type event, and with the world being as populated as it is, over the next several centuries, to several thousand years, there will be million people deaths from meteor explosion.
 
 [01:15:41] Art Bell:  
 Well, as a matter of just curiosity, since you talk to the fellows in government, obviously, if something were to detonate over Washington or Moscow or even one of the lesser cities in either country, would we- do we have enough safeguards in place that we would immediately understand we were not just attacked atomically and begin a retaliation? Do you think? Are there plenty of safe things in place for that?
@@ -1061,7 +1061,7 @@ I've been loving it. I actually got to go on *Nightline* and debate them. And th
 Sagan?
 
 [01:42:51] Peter D. Ward:  
-Carl Sagan has- because another Carl of my life, Carl Sagan suggested he thought there were a million civilizations in our Milky Way right now. Well, that- SETI has disproven that. Maybe there's ten.
+Carl Sagan has- because another Carl of my life, Carl Sagan suggested he thought there were 1 million civilizations in our Milky Way right now. Well, that- SETI has disproven that. Maybe there's ten.
 
 [01:43:05] Art Bell:  
 So intelligent life is rare.
@@ -1898,7 +1898,7 @@ In Hollywood, Florida, listening on News Radio 610 WIOD.
 That's the way to do it.
 
 [02:42:18] Caller 9:  
-That's the way to do it. Uh, Professor Ward, it's a great honor to hear a fellow geologist and scientific generalist speak so intelligently on a number of subjects. I earned my degree in geology at MIT and worked in the mining industry for more than thirty years, and I have some interesting parallels with your life too, Art. But that's another subject. Dr. Ward, I'd like to ask you: How do you maintain your equanimity, knowing the geologic certainties that you know? And where's your home going to be when Tumwater disappears under that pyroclastic flow?
+That's the way to do it. Uh, Professor Ward, it's a great honor to hear a fellow geologist and scientific generalist speak so intelligently on a number of subjects. I earned my degree in geology at MIT and worked in the mining industry for more than 30 years, and I have some interesting parallels with your life too, Art. But that's another subject. Dr. Ward, I'd like to ask you: How do you maintain your equanimity, knowing the geologic certainties that you know? And where's your home going to be when Tumwater disappears under that pyroclastic flow?
 
 [02:42:55] Peter D. Ward:  
 Well, first of all, I must say that you went to one of the greatest universities on earth. I think MIT and Caltech are to me the really great places for doing science.
@@ -2201,7 +2201,7 @@ Good morning. Hello, gentlemen. Another great show. This is Will, Madison, Wisco
 Thank you, Will.
 
 [03:00:29] Caller 13 (Will):  
-Ten years ago, I was with the Department of Geology, University of Helsinki, in Finland. When I was young in the '60s, I worked with Nobel Prize-winning geneticist Dr. Joshua Lederberg. I coined the term "mutator race" for creating via hypermutation the binding sites in antibodies. Also coined the term "fish and wildlife" for the Federal Fish and Wildlife Service.
+10 years ago, I was with the Department of Geology, University of Helsinki, in Finland. When I was young in the '60s, I worked with Nobel Prize-winning geneticist Dr. Joshua Lederberg. I coined the term "mutator race" for creating via hypermutation the binding sites in antibodies. Also coined the term "fish and wildlife" for the Federal Fish and Wildlife Service.
 
 [03:00:56] Peter D. Ward:  
 Well, it's a pleasure to speak to you, sir.

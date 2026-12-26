@@ -87,7 +87,7 @@ I know it is not, and let me tell you why it's not a joke.
 Oh,
 
 [00:21:52] Caller 1:  
-I drive a semi truck. I have for 30 years. I'm like fifty six years old. I'm not insane. I blew the radiator out of my Subaru car. I went over to a junkyard, which belongs to a friend of mine. Well, he said, "Well, just go out there in the yard and see if you can find one."
+I drive a semi truck. I have for 30 years. I'm like 56 years old. I'm not insane. I blew the radiator out of my Subaru car. I went over to a junkyard, which belongs to a friend of mine. Well, he said, "Well, just go out there in the yard and see if you can find one."
 
 [00:22:13] Art Bell:  
 Of course.
@@ -753,7 +753,7 @@ Well, it wouldn't because it's a particular isotope of argon, argon forty, which
 All right. So what did the guy on the airplane say to you? I mean, he got he got. Hold on, sorry, holding that in his hand. What did he say?
 
 [00:49:13] Hank Wesselman:  
-Well, he got progressively agitated, and once I began to describe the kind of work I've been doing for the last thirty years or so, and the kind of fossils I've been working with, and the kinds of humans we're actually finding in this range of time between four and five million years ago, he actually became very disturbed. Well,
+Well, he got progressively agitated, and once I began to describe the kind of work I've been doing for the last 30 years or so, and the kind of fossils I've been working with, and the kinds of humans we're actually finding in this range of time between four and five million years ago, he actually became very disturbed. Well,
 
 [00:49:33] Art Bell:  
 Of course.
@@ -2259,7 +2259,7 @@ And Gastaut published this back in the fifties in a French publication, a peer-r
 Well, why not? I mean, science is repetition. Why not try to repeat it at least?
 
 [02:27:54] Hank Wesselman:  
-They couldn't find anybody who could do it. Now, this guy Norman Don had been working in Brazil for the past eight years on an NIH grant. He had topographic brainwaves on over a hundred subjects in altered states of consciousness, psychics, trans mediums, shamans, and so forth and so on. And in this group, he found 13 individuals who could achieve these forty hertz brainwave states. And guess what?
+They couldn't find anybody who could do it. Now, this guy Norman Don had been working in Brazil for the past eight years on an NIH grant. He had topographic brainwaves on over 100 subjects in altered states of consciousness, psychics, trans mediums, shamans, and so forth and so on. And in this group, he found 13 individuals who could achieve these forty hertz brainwave states. And guess what?
 
 [02:28:22] Art Bell:  
 What?

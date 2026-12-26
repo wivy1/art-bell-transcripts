@@ -1093,7 +1093,7 @@ Well, that was a good idea.
 Look, whether you're working with animals, and that seems a valid way to work to me, Jim. Are you working with the tides and the moon, and all the rest of it? I mean, can you call? How closely can you call an earthquake? And when is it? How far are we from the point where a county or a state is going to issue some sort of a really official step out on a limb as a result of some of this research and make a prediction?
 
 [01:20:01] Jim Berkland:  
-Twenty years ago, we thought they were 10 years away.
+20 years ago, we thought they were 10 years away.
 
 [01:20:04] Art Bell:  
 Yes. Well.
@@ -1651,7 +1651,7 @@ It happened in 1966. There were a pair of five and a half magnitude quakes at Pa
 Yes.
 
 [02:05:08] Jim Berkland:  
-Drove me out of the motel, and we all exchanged. You know, wow, that was quite a shake. And then we went back inside, and another twenty minutes. We're outside again.
+Drove me out of the motel, and we all exchanged. You know, wow, that was quite a shake. And then we went back inside, and another 20 minutes. We're outside again.
 
 [02:05:16] Art Bell:  
 But this particular prediction, Jim, what, how did they make that?
@@ -1663,7 +1663,7 @@ Well, they knew that in 1966 it had happened, in 1934 it had happened, in 1922 i
 So this was historical information?
 
 [02:05:37] Jim Berkland:  
-Twenty-two years, but they had to ignore the fact that in 1922 to '34 it was only 12 years. But then, from '34 to '66, if you added the 12 years and the in the 30 years, you get 44 divided by two, you get twenty-two years.
+22 years, but they had to ignore the fact that in 1922 to '34 it was only 12 years. But then, from '34 to '66, if you added the 12 years and the in the 30 years, you get 44 divided by two, you get twenty-two years.
 
 [02:06:02] Art Bell:  
 So you're telling me they made this just on historical information?

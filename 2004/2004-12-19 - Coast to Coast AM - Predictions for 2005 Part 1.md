@@ -2247,7 +2247,7 @@ Yes, I'm reading a book right - So you think there's going to be a biological at
 Yes, yes.
 
 [01:57:11] Art Bell:  
-Okay, thank you. I'm reading a book right now that suggests some terrorists get hold of the smallpox. You know, there is a little bit left here and there, and that they manage to get hold of a stock of smallpox and then genetically managed to mix it with HIV, and then attack the West Coast of the U.S. specifically with a satellite that dispenses it. You know, as it comes across the atmosphere of Southern California, it just sort of sprays out this horrid, horrid little mixture that gives you one big surprise right away within ten days or so, and then another surprise a couple of years later. West of the Rockies. You're on the air. Hello.
+Okay, thank you. I'm reading a book right now that suggests some terrorists get hold of the smallpox. You know, there is a little bit left here and there, and that they manage to get hold of a stock of smallpox and then genetically managed to mix it with HIV, and then attack the West Coast of the U.S. specifically with a satellite that dispenses it. You know, as it comes across the atmosphere of Southern California, it just sort of sprays out this horrid, horrid little mixture that gives you one big surprise right away within 10 days or so, and then another surprise a couple of years later. West of the Rockies. You're on the air. Hello.
 
 [01:57:59] Caller 41 (Julie):  
 Hello. It's Julie calling from Vancouver.

@@ -461,7 +461,7 @@ First time caller, and thought I'd let you know that I have theories, but more t
 I know you were right on the line. I think when I talked to you, you said you were twenty blocks from the fire.
 
 [00:37:38] Caller 7 (Moody):  
-Right, and I did go up and spend a lot of time at our emergency operations center. Within the first hour after we saw the fire coming over the hill, we had over a hundred responders, emergency responders, sheriff's department, police departments from neighboring cities. It was just magnificent to see them come, and then the horror of watching people losing their homes and had, as we told them, they had to evacuate, mandatory evacuations.
+Right, and I did go up and spend a lot of time at our emergency operations center. Within the first hour after we saw the fire coming over the hill, we had over 100 responders, emergency responders, sheriff's department, police departments from neighboring cities. It was just magnificent to see them come, and then the horror of watching people losing their homes and had, as we told them, they had to evacuate, mandatory evacuations.
 
 [00:38:07] Art Bell:  
 Yes, yes.

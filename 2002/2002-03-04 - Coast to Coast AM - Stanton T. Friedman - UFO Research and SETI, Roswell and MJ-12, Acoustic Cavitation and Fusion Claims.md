@@ -605,7 +605,7 @@ That either you learn to live at peace with them or you get clobbered because ad
 Yep,
 
 [00:46:42] Stanton T. Friedman:  
-And so if they're coming here, they didn't get clobbered. Now the pessimist would say, yeah, they clobbered everybody else, you know. But they've had fifty-five years to clobber us. Probably they've been here for-
+And so if they're coming here, they didn't get clobbered. Now the pessimist would say, yeah, they clobbered everybody else, you know. But they've had 55 years to clobber us. Probably they've been here for-
 
 [00:46:56] Art Bell:  
 And they haven't done it yet. So that makes you believe that they are monitoring us.
@@ -653,7 +653,7 @@ But I'm focused on our local neighborhood. By that I mean within fifty-four ligh
 Okay.
 
 [00:55:34] Stanton T. Friedman:  
-There are a thousand stars, of which forty-six are similar to the sun and might be expected to have planets of life. Not too hot, not too cold, not too right, not too new.
+There are 1,000 stars, of which forty-six are similar to the sun and might be expected to have planets of life. Not too hot, not too cold, not too right, not too new.
 
 [00:55:45] Art Bell:  
 Right.
@@ -1589,10 +1589,10 @@ They're paying the stamp. What the heck?
 Yeah, there you go. That's very nice of you, though. Very, very, very nice. Do you get a lot of feedback from those things you send out?
 
 [02:04:57] Stanton T. Friedman:  
-Yes. As a matter of fact, one time, Art, and it really warmed my heart. I offered free information, send a self-addressed stamped envelope, etc. I got a thousand requests.
+Yes. As a matter of fact, one time, Art, and it really warmed my heart. I offered free information, send a self-addressed stamped envelope, etc. I got 1,000 requests.
 
 [02:05:08] Art Bell:  
-A thousand requests.
+1,000 requests.
 
 [02:05:09] Stanton T. Friedman:  
 Yeah, and all but five had the self-addressed stamped envelope, and there were about two hundred little post-it notes inside from people saying nice things. They've been following me for twenty years, thirty years, et cetera, et cetera. So I know there's a constituency out there. Incidentally, I wish I could all watch. There's going to be a documentary movie about me. Would you believe with the title "Stanton T. Friedman Is Real"?

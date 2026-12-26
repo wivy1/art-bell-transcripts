@@ -449,7 +449,7 @@ Yeah. People thought that well, this is Star Trek; it's science fiction, right? 
 No, I know.
 
 [00:48:06] Michio Kaku:  
-The projections given by you know the United Nations and other organizations show that the Earth is changing much more rapidly than anyone ever expected. That all the estimates done ten years ago-if you were to go back ten years ago-look at the estimates made then.
+The projections given by you know the United Nations and other organizations show that the Earth is changing much more rapidly than anyone ever expected. That all the estimates done 10 years ago-if you were to go back 10 years ago-look at the estimates made then.
 
 [00:48:22] Art Bell:  
 They were conservative.
@@ -644,7 +644,7 @@ Yeah, a fission reactor has nuclear waste inside. Tremendous amounts of nuclear 
 Yes,
 
 [01:04:14] Michio Kaku:  
-A fusion reactor has basically just hydrogen gas, and so you're not talking about hardly any waste products at all, except the steel. But you know, after thirty years, you have to decommission the steel. There's no nuclear waste like what you find in a meltdown. If you have a Class Nine meltdown, which is the maximum scenario for a fission reactor, you could wipe out the state of Pennsylvania.
+A fusion reactor has basically just hydrogen gas, and so you're not talking about hardly any waste products at all, except the steel. But you know, after 30 years, you have to decommission the steel. There's no nuclear waste like what you find in a meltdown. If you have a Class Nine meltdown, which is the maximum scenario for a fission reactor, you could wipe out the state of Pennsylvania.
 
 [01:04:39] Art Bell:  
 Oh, sure.
@@ -842,7 +842,7 @@ I would have said that the scientific community snickers and laughs at SETI beca
 Well, if I were Paul Allen, I would say, okay, that's fine and well, but make the case that you think they're there.
 
 [01:27:14] Michio Kaku:  
-Well, first, his name would be on it. His name would be in every single newspaper in the world because it was his telescope, radio telescope that found it. Sure. And second of all, most scientists, when they look at the numbers, believe they're out there. There are over a hundred billion stars in the Milky Way galaxy, and we've only scanned about a thousand of them. Get this: we've only scanned in detail about a thousand stars in one hundred billion stars in our own backyard, and there are a hundred billion galaxies within the range of our telescopes. So altogether, we even know how many stars there are in the visible universe: one hundred billion times a hundred billion. That's how many stars there are total in the visible universe, and we've only scanned a thousand of them. And of course, we're going to snicker at SETI. Of course, we're going to say this is kind of like a useless project because you know there's so many stars to scan, and we've only scanned a thousand of them, and we might even be scanning in the wrong frequency using wrong methods.
+Well, first, his name would be on it. His name would be in every single newspaper in the world because it was his telescope, radio telescope that found it. Sure. And second of all, most scientists, when they look at the numbers, believe they're out there. There are over 100 billion stars in the Milky Way galaxy, and we've only scanned about a thousand of them. Get this: we've only scanned in detail about a thousand stars in one hundred billion stars in our own backyard, and there are 100 billion galaxies within the range of our telescopes. So altogether, we even know how many stars there are in the visible universe: one hundred billion times a hundred billion. That's how many stars there are total in the visible universe, and we've only scanned a thousand of them. And of course, we're going to snicker at SETI. Of course, we're going to say this is kind of like a useless project because you know there's so many stars to scan, and we've only scanned a thousand of them, and we might even be scanning in the wrong frequency using wrong methods.
 
 [01:28:17] Art Bell:  
 We might.
@@ -860,13 +860,13 @@ Yeah, well, assuming that these civilizations are old, and assuming that they've
 Good point.
 
 [01:29:29] Michio Kaku:  
-We would expect to have made contact with some of them that are you know a few thousand light years from Earth, but like I said, we've only scanned a thousand nearby stars, and even then we've only looked at one frequency, which is the hydrogen frequency, and you know we're like ants in an ant hill trying to scan for intelligent life in outer space when there are you know huge construction crews working around you, and you are totally oblivious to the existence of humans because you're looking for other ants.
+We would expect to have made contact with some of them that are you know a few thousand light years from Earth, but like I said, we've only scanned 1,000 nearby stars, and even then we've only looked at one frequency, which is the hydrogen frequency, and you know we're like ants in an ant hill trying to scan for intelligent life in outer space when there are you know huge construction crews working around you, and you are totally oblivious to the existence of humans because you're looking for other ants.
 
 [01:30:03] Art Bell:  
 Okay, you said there are many scientists who believe that there is life out there, that it's abundant life. Are you one of them?
 
 [01:30:10] Michio Kaku:  
-Oh yeah, I think so. I think a minority says that the Earth is quite rare, and that life is so precious that it probably is has only sprung up a few times in the history of the galaxy. First of all, there are a hundred billion galaxies, and our own galaxy has a hundred billion stars. So I think the probability of intelligent life being in outer space is almost 100%. I think it's a no-brainer. Okay, the question, of course, is the distance. The distance between these stars is vast. Our own galaxy is 100,000 light years across. It takes 100,000 years for a telegram going at the speed of light from one end of the galaxy to the other end of the galaxy. And but again, the universe is quite old. The universe is 13.7 billion years. We know that number now to within 1% accuracy. Let me say that again: the universe is 13.7 billion years old. And for us, it only took us 100,000 years since modern humans walked the surface of the Earth to create all this technology that we have today. Most of it created just within the last hundred years.
+Oh yeah, I think so. I think a minority says that the Earth is quite rare, and that life is so precious that it probably is has only sprung up a few times in the history of the galaxy. First of all, there are 100 billion galaxies, and our own galaxy has 100 billion stars. So I think the probability of intelligent life being in outer space is almost 100%. I think it's a no-brainer. Okay, the question, of course, is the distance. The distance between these stars is vast. Our own galaxy is 100,000 light years across. It takes 100,000 years for a telegram going at the speed of light from one end of the galaxy to the other end of the galaxy. And but again, the universe is quite old. The universe is 13.7 billion years. We know that number now to within 1% accuracy. Let me say that again: the universe is 13.7 billion years old. And for us, it only took us 100,000 years since modern humans walked the surface of the Earth to create all this technology that we have today. Most of it created just within the last hundred years.
 
 [01:31:19] Art Bell:  
 Okay, let me ask this again: What are the chances that incidental transmissions of the kind that we're making, perhaps the one transmission from Arecibo aside, was very short. What are the chances of those incidental transmissions being detected out many, many, many, many light years? I'm only asking this so that I can imagine the reverse.
@@ -1544,7 +1544,7 @@ It's us, hands down. And if we open up, if we open up the militarization of spac
 No, but I bet we've got a lot of very secret backup satellites just sitting there in the blackness of space, black themselves, waiting for the eventuality you just discussed.
 
 [02:34:40] Michio Kaku:  
-Yeah, these are called dark satellites. I wouldn't put it past the Pentagon to have launched satellites with the capability of doing that. However, the Pentagon has not ever carried out such a test of a what is called ASAT or anti-satellite device, while the Chinese have, and they've got roundly condemned by everybody. Created an enormous amount of space debris in outer space by blowing up a satellite. You know, we track ten thousand pieces of debris, screwdrivers, pieces of old satellite booster rockets, screwdrivers and tools. We track ten thousand pieces of debris orbiting the Earth, left over from the space program. The Chinese simply polluted a lot more debris when they smashed one of their satellites. You can imagine what's going to happen if there's a killer satellite war in outer space. There'll be hundreds of thousands of pieces of debris in outer space. That's the end of the space program. Satellites will not, people will not be able to go through this belt of junk.
+Yeah, these are called dark satellites. I wouldn't put it past the Pentagon to have launched satellites with the capability of doing that. However, the Pentagon has not ever carried out such a test of a what is called ASAT or anti-satellite device, while the Chinese have, and they've got roundly condemned by everybody. Created an enormous amount of space debris in outer space by blowing up a satellite. You know, we track 10,000 pieces of debris, screwdrivers, pieces of old satellite booster rockets, screwdrivers and tools. We track 10,000 pieces of debris orbiting the Earth, left over from the space program. The Chinese simply polluted a lot more debris when they smashed one of their satellites. You can imagine what's going to happen if there's a killer satellite war in outer space. There'll be hundreds of thousands of pieces of debris in outer space. That's the end of the space program. Satellites will not, people will not be able to go through this belt of junk.
 
 [02:35:41] Art Bell:  
 Yeah, and you can't put up signs. Adopt a geosynchronous orbit.

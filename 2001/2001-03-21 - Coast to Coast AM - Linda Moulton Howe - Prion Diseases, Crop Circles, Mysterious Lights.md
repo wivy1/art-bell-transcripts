@@ -380,7 +380,7 @@ And I must tell you, your cellular phone sounds better than the cell phones I he
 I was really surprised how quickly I got through. The technology kind of amazes me sometimes, but yeah, we're happy with the service we've had with that too.
 
 [00:37:43] Art Bell:  
-Well, you got lucky because I went through about twenty phone calls during the break looking for Guam and got and finally got Guam just about when the break was over.
+Well, you got lucky because I went through about 20 phone calls during the break looking for Guam and got and finally got Guam just about when the break was over.
 
 [00:37:52] Caller 6 (Annie):  
 I'm very glad that I got through. I'm really happy to be talking to you.
@@ -485,7 +485,7 @@ Linda, why would just out of curiosity, why would this farmer or these farmers o
 Yeah, this is something that the reporter that I also am going to do an excerpt from said that he's been talking with these farmers for ever since they contested USDA last summer, yes, and they felt that they, as Americans, quote, had the right to keep their animals even if they were in quarantine because they were not convinced that there was enough evidence that they had real sickness. And when you get into the whole a very difficult area of when is an animal weak? When is an animal sick with a flu? When is an animal suffering wasting disease? When does an animal have BSE or something else? And this is where the farmers felt that the government of the United States had, quote unquote, no business coming onto their land and telling them that these expensive animals that they'd imported, that the government would kill on the basis of, remember, it was positive tests for antibodies, not necessarily full-blown sickness of any kind. And we're running into the same exact issue, Art, in Europe, where some of the farmers in England are so upset, so distraught that they want to fight anybody who comes on their land because they're saying that their animals are healthy.
 
 [00:51:32] Art Bell:  
-They may kill what, a million animals in Europe. Is that right?
+They may kill what, 1 million animals in Europe. Is that right?
 
 [00:51:36] Linda Moulton Howe:  
 Yes, it's horrible to try to control hoof and mouth disease. Which, for anybody listening who might be confused, hoof and mouth is a virus, like the way people will get flus and colds, foot and mouth is a very contagious virus. When we're talking about the BSE mad cow, it's a completely different organism. It is a protein. It is a protein that exists in every mammal, from humans to cows and other mammals.
@@ -647,7 +647,7 @@ No, Linda, that doesn't make sense.
 No.
 
 [01:07:17] Art Bell:  
-That doesn't make sense. Not killing a million animals. So, me, I guess I'm a little conspiratorial, but I don't think it takes a rocket scientist here to suggest they know something we don't. I mean, a million animals-that's an incredible financial burden. A million animals-I mean, come on. The only reason they'd be doing that, Linda, is because either it's mutated into some form that they really don't like and they're scared to death of-they haven't told us about-or there are repercussions that go way beyond basically an animal getting the flu and getting better. Yeah, they wouldn't kill a million for that. There's no. There's just it doesn't even make sense.
+That doesn't make sense. Not killing 1 million animals. So, me, I guess I'm a little conspiratorial, but I don't think it takes a rocket scientist here to suggest they know something we don't. I mean, a million animals-that's an incredible financial burden. A million animals-I mean, come on. The only reason they'd be doing that, Linda, is because either it's mutated into some form that they really don't like and they're scared to death of-they haven't told us about-or there are repercussions that go way beyond basically an animal getting the flu and getting better. Yeah, they wouldn't kill a million for that. There's no. There's just it doesn't even make sense.
 
 [01:07:55] Linda Moulton Howe:  
 Well, there's the political money side of everything, and that is that you've got countries pressuring countries that don't allow any of this to spread international markets because they don't want to deal with the inconvenience of sick animals. They don't want to lose money, and so there's a tremendous amount of pressure just to kill animals to keep them out of the supply.

@@ -367,7 +367,7 @@ Yes, I have.
 Then that qualifies you, I guess, as an ambassador. This communication is ongoing now.
 
 [00:44:16] James Gilliland:  
-It's ongoing. It's been going on for ten years, intensely, probably about fifteen years, and I had contacts ever since I was a child, but I didn't really understand the nature of the contacts until later on.
+It's ongoing. It's been going on for 10 years, intensely, probably about fifteen years, and I had contacts ever since I was a child, but I didn't really understand the nature of the contacts until later on.
 
 [00:44:31] Art Bell:  
 You had an NDE, right?

@@ -1165,7 +1165,7 @@ Well, I wrote a letter to Bill Gates to ask him for some money, and he never did
 He didn't write back to you.
 
 [01:27:30] Caller 22 (The Hammer):  
-No, but his people, his secretaries that answered the phone and all that, they thought it was a great idea, and I said, well, say a prayer that he would get it and you know like the ideas. But here's the main thing of it is, what I do is people that are sixty years and older.
+No, but his people, his secretaries that answered the phone and all that, they thought it was a great idea, and I said, well, say a prayer that he would get it and you know like the ideas. But here's the main thing of it is, what I do is people that are 60 years and older.
 
 [01:27:46] Art Bell:  
 Yes.

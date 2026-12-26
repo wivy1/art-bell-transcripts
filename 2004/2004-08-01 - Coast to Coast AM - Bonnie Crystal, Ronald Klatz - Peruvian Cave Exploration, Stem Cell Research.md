@@ -634,7 +634,7 @@ By the way, Art,
 Yes.
 
 [00:59:09] Ronald Klatz:  
-That's the average individual, and some unique individuals, and some people who are you know work a little bit harder at it, or you know, have some problems to begin with. We can see age regression by as much as twenty years.
+That's the average individual, and some unique individuals, and some people who are you know work a little bit harder at it, or you know, have some problems to begin with. We can see age regression by as much as 20 years.
 
 [00:59:22] Art Bell:  
 That's quite a bit, all right. Do you imagine the possibility, Doctor, someday, of the magic bullet of finding some magic genetic switch that could be thrown that would actually stop aging? Could that is that in the realm of conceivable?

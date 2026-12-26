@@ -1675,7 +1675,7 @@ None of that.
 Oh boy.
 
 [01:49:04] Caller 33:  
-They'd be stuck in their cells twenty-four hours a day and eat bread and water. They wouldn't have commissary TV, recreation, art classes, college classes, or anything like that.
+They'd be stuck in their cells 24 hours a day and eat bread and water. They wouldn't have commissary TV, recreation, art classes, college classes, or anything like that.
 
 [01:49:14] Art Bell:  
 My God, you'd make it a real prison.

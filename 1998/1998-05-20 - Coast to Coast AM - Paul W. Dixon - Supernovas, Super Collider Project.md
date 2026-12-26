@@ -881,7 +881,7 @@ Well, you can call your congressman, or in Canada, your parliamentary representa
 Well, while that's true, I think they now have a new dictator as opposed to elections. So I'm-I'm in regard-I'm very concerned that they're going to go ahead with this anyway. Are they showing any signs on your communication and worries, and what you had to say about all of this thus far, of slowing down or not doing it.
 
 [01:29:22] Paul W. Dixon:  
-Well, this again, we look at the actual halting of the development of the SSC, the Super Collider in Texas, and then the ability of the director, I believe, to keep Fermilab from its full energies for about ten years. 1.8 trillion electron volts would have could have done two trillion, and so I think that there's very good evidence that the people in charge are responsive to public pressure.
+Well, this again, we look at the actual halting of the development of the SSC, the Super Collider in Texas, and then the ability of the director, I believe, to keep Fermilab from its full energies for about 10 years. 1.8 trillion electron volts would have could have done two trillion, and so I think that there's very good evidence that the people in charge are responsive to public pressure.
 
 [01:29:53] Art Bell:  
 What is the ostensibly what is the scientific reason for going up in power the way they obviously intend to do. Why are they doing it?

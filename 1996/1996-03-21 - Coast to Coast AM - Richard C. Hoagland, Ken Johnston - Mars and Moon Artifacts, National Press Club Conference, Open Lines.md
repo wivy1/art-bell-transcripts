@@ -55,7 +55,7 @@ Well, the coverage is very intriguing because you're getting a lot of conflictin
 All right. Well, I was getting all kinds of reports about C-SPAN. C-SPAN said, "Well, we didn't cover it." Then they said, "We did cover it, but we're not going to broadcast it." This is what they were telling people.
 
 [00:06:24] Richard C. Hoagland:  
-Well, what I find bizarre is if if they're not going to broadcast it, why bother to show up? That's why. And why show up? You know, we started at nine a.m. They didn't show up till ten thirty. We went to eleven fifteen, actually eleven twenty, and then the press club had to, you know, ask us to close down because they had another event happening in 40 minutes. There was a major banquet taking place, and this was at the grand ballroom. This was the center stage of the press club, where lots of other events are scheduled. So they were very kind to us to give us another twenty minutes over the time that we had reserved. But why show up if you're not going to put it on the air?
+Well, what I find bizarre is if if they're not going to broadcast it, why bother to show up? That's why. And why show up? You know, we started at nine a.m. They didn't show up till ten thirty. We went to eleven fifteen, actually eleven twenty, and then the press club had to, you know, ask us to close down because they had another event happening in 40 minutes. There was a major banquet taking place, and this was at the grand ballroom. This was the center stage of the press club, where lots of other events are scheduled. So they were very kind to us to give us another 20 minutes over the time that we had reserved. But why show up if you're not going to put it on the air?
 
 [00:06:58] Art Bell:  
 I agree. I agree. And there were thousands of angry phone calls to C-SPAN. I know a few things. C-SPAN put in a special telephone response thing just for you. And so there was a very great deal going on. Did anybody tape that?
@@ -124,7 +124,7 @@ No, no, no, no,
 No.
 
 [00:11:08] Richard C. Hoagland:  
-Okay, but the coincidence that that's of all the you know it's like that old joke from Casablanca, of all the gin joints in all the world, The idea that Ken had placed these photographs outside NASA thirty years ago in that university, literally across the street.
+Okay, but the coincidence that that's of all the you know it's like that old joke from Casablanca, of all the gin joints in all the world, The idea that Ken had placed these photographs outside NASA 30 years ago in that university, literally across the street.
 
 [00:11:26] Ken Johnston:  
 It was just a few blocks down the street, and when I was in Oklahoma City, of course that area was cordoned off, and you couldn't drive next to it. But I was able to drive close enough that I could actually see the tragedy that had happened there, and of course the city was still in the state of shock.
@@ -2642,7 +2642,7 @@ We had just come back from the Boulder Dam. I had just taken my parents out ther
 Actually, I don't know if you've ever seen the video of that, but it looked exactly like a nuclear detonation.
 
 [03:15:47] Caller 28 (Keith):  
-Yes, it did, and the cloud was white because you know liquid propane more or less implodes rather than explodes. It's one of the most volatile substances in business, and I personally jumped up and down for joy because I figured I could not understand or believe that the powers to be in NASA would be able to pull Congress into rebuilding that plant to use a propulsion system for a space project. It was thirty years outdated.
+Yes, it did, and the cloud was white because you know liquid propane more or less implodes rather than explodes. It's one of the most volatile substances in business, and I personally jumped up and down for joy because I figured I could not understand or believe that the powers to be in NASA would be able to pull Congress into rebuilding that plant to use a propulsion system for a space project. It was 30 years outdated.
 
 [03:16:16] Art Bell:  
 No, all right, sir. I appreciate your call. I remember the explosion well. Boy, was that something! It was like a nuclear detonation, no question about it. If you ever get a chance to see the video clip of the explosion that occurred near Las Vegas, Henderson, Las Vegas, Green Valley, Henderson, actually, you're going to want to see it. It was amazing. It really did look like a nuclear detonation, and to many there, it felt like it too. Well, listen. Do you have pain? I know about pain. I've gone from thumb to bite marks to scratches, my poor hand. First time caller line, you're on the air. Good morning.

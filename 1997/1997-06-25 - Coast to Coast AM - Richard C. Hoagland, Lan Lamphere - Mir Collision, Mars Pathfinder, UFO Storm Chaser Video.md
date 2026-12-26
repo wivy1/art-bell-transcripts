@@ -959,7 +959,7 @@ Okay. Well, the Roswell thing in 1947. Who's to say when that craft crashed? Oka
 Yes.
 
 [01:43:25] Caller 5:  
-That our government Might be rebuilding these crafts and using them for whatever you know. They've had fifty years to do it. Come up with.
+That our government Might be rebuilding these crafts and using them for whatever you know. They've had 50 years to do it. Come up with.
 
 [01:43:40] Art Bell:  
 I wouldn't deny it. It's in absolutely possible.
@@ -1469,7 +1469,7 @@ All right. You see, what I mean by subjective, I mean witness. We have witnessed
 This is the scientific aspect. I'm trying to get. I'm trying to make a point. Astronomy is the one that accurately predicted exactly where that comet would hit and at what time, and have to take into consideration the time space continuum within those calculations.
 
 [02:20:26] Art Bell:  
-The one thing astronomy was unable to predict, though, was that that would break into about twenty one pieces. I believe it was.
+The one thing astronomy was unable to predict, though, was that that would break into about 21 pieces. I believe it was.
 
 [02:20:33] Caller 12:  
 Yeah, nineteen or twenty one, and it was the second piece that was the most had the largest impact. But the repercussions it take it takes light more than a half hour for us to have seen the actual occurrence because the speed of light is one hundred eighty six point two thousand miles per second. So it took over half an hour for us to see the light of that. Now Jupiter.

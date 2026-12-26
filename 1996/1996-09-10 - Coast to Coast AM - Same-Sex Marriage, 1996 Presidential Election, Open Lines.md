@@ -2641,7 +2641,7 @@ Even even worse. I mean, if you're lying there, say you're married to a man,
 Yeah,
 
 [03:15:15] Art Bell:  
-And you're laying there and you're you've got machines pumping you and needles in you and they're keeping you alive and there's nobody else to make a decision about what is to be done with you. Certainly, your partner of forty years can't come along and say pull the plug, even if that was your wish.
+And you're laying there and you're you've got machines pumping you and needles in you and they're keeping you alive and there's nobody else to make a decision about what is to be done with you. Certainly, your partner of 40 years can't come along and say pull the plug, even if that was your wish.
 
 [03:15:32] Caller 38 (George):  
 Mm-hmm.

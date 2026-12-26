@@ -833,7 +833,7 @@ Well, I can't guarantee you a world completely at peace, but I can guarantee you
 Hmm.
 
 [01:39:01] Harry Browne:  
-And getting people mad at us. The World Trade Center was bombed up by bombed by people who were upset with our foreign policy in the Middle East. America shouldn't have a foreign policy in the Middle East. We shouldn't be arming Israel Israel's enemies. Because we arm Israel's enemies, we have to arm Israel. Because we get on one side, then necessarily that side gets build up, and we find ourselves on the other side. We have armed over a hundred countries in the world since the end of the Second World War. Over a hundred countries have received arms from the United States government. It's true. It's unbelievable.
+And getting people mad at us. The World Trade Center was bombed up by bombed by people who were upset with our foreign policy in the Middle East. America shouldn't have a foreign policy in the Middle East. We shouldn't be arming Israel Israel's enemies. Because we arm Israel's enemies, we have to arm Israel. Because we get on one side, then necessarily that side gets build up, and we find ourselves on the other side. We have armed over 100 countries in the world since the end of the Second World War. Over 100 countries have received arms from the United States government. It's true. It's unbelievable.
 
 [01:39:35] Art Bell:  
 It is true. All right. What about this scenario? We withdraw, in essence, from all foreign adventure. Islamic extremism, which does not need a specific reason to dislike our existence, begins to build and spread throughout the world. Does Harry Browne's government do anything to prevent that, stop it, slow it, or just ignore it until it gets to Toledo or something?
@@ -1265,7 +1265,7 @@ Okay, I really didn't call you to talk about that. I called you to talk about so
 Right. What is it?
 
 [02:17:35] Caller 12:  
-Just eleven years after Darwin
+Just 11 years after Darwin
 
 [02:17:38] Art Bell:  
 Yes. What-
@@ -1777,7 +1777,7 @@ Oh yeah,
 Twel—twelve-year-old. I said, "Well, in Harry Browne's world, could you do that today?" And he said, "Yes."
 
 [02:49:02] Caller 20:  
-Okay, but not twelve years old. I don't think so.
+Okay, but not 12 years old. I don't think so.
 
 [02:49:05] Art Bell:  
 That's what he said, sir.

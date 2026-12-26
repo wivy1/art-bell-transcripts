@@ -926,7 +926,7 @@ Okay.
 And these little intelligent agents and spiders can be thought of as the same kind of software critter that the major search engines use to go out and index everything.
 
 [00:49:24] Art Bell:  
-Right. Search engines search the entire web, find websites and descriptions if they can, about what the general content is, and then list them on the search engines. But people don't know these search engines. Twenty four hours a day, they're out there scouring the web looking for stuff to list. Is that fair?
+Right. Search engines search the entire web, find websites and descriptions if they can, about what the general content is, and then list them on the search engines. But people don't know these search engines. 24 hours a day, they're out there scouring the web looking for stuff to list. Is that fair?
 
 [00:49:44] Clif High:  
 That's correct.

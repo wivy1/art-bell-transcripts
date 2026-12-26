@@ -92,7 +92,7 @@ Well, I have no explanation for something like this. In the case of Stonehenge, 
 This was the Stonehenge one.
 
 [00:06:11] Art Bell:  
-That's right. Fifteen minutes came back over the same area, and there it was.
+That's right. 15 minutes came back over the same area, and there it was.
 
 [00:06:15] Richard C. Hoagland:  
 Yeah, this was an RAF pilot.

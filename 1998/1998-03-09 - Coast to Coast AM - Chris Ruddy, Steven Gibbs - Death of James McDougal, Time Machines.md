@@ -860,7 +860,7 @@ Twenty. I use 21 gauge magnet wire. Of course, any type of would probably work, 
 Does that thing heat up, by the way?
 
 [00:57:49] Steven Gibbs:  
-Yeah, after about a space of twelve minutes, which is about the maximum amount of time you want to leave it operating. Right. Yeah, the electromagnet starts heating up, and then you got to let things cool down.
+Yeah, after about a space of 12 minutes, which is about the maximum amount of time you want to leave it operating. Right. Yeah, the electromagnet starts heating up, and then you got to let things cool down.
 
 [00:58:05] Art Bell:  
 That would figure. All right, so here we are, oil with our time coils around our forehead, rubbing plate work done, dials are set. Then what? What about the electromagnet? Where does that go?

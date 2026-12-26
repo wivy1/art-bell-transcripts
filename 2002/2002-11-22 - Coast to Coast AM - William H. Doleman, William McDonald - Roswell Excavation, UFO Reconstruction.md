@@ -1004,7 +1004,7 @@ Yeah.
 Maybe you did find one.
 
 [01:18:05] Art Bell:  
-Is it fair to say, even though we now know, of course, they identified the weather balloon as not being older than ten years, so it ruled it.
+Is it fair to say, even though we now know, of course, they identified the weather balloon as not being older than 10 years, so it ruled it.
 
 [01:18:11] William H. Doleman:  
 That was a wild guess on the part of a National Weather Service
@@ -1877,7 +1877,7 @@ Gotcha. All right. Listen, hold on, right there, Bill. We're at a break point he
 Good morning, everybody. Bill McDonald is here, and I imagine this is a program that's going to reside in your memory banks for a very long time. I'm Art Bell. We're going to actually take calls for Bill coming up in the next half hour. So if you have questions, we've got lines. Lies. Lies, lies, lies. My wife said it before I began the program tonight. I thought it was totally appropriate. She said, you know, after watching the Roswell show, she said, you know, technology has caught up with the Air Force, and I thought that was pretty observant of her. Technology seems to have caught up to the Air Force. Would that be your view, Bill?
 
 [02:28:51] William McDonald:  
-It's starting to get that way. Usually they're about thirty years ahead of us as far as what they have available in the way of processing power and microelectronics, but we're starting to get on par. Also with all these different vehicles, whether it be the Wave Rider, Stingray shape, or whether it be a classic disc, you're looking at the ultimate evolution of custom technology, to the point where the operating system and the technology regarding the mechanics of it are at the ultimate evolution possible.
+It's starting to get that way. Usually they're about 30 years ahead of us as far as what they have available in the way of processing power and microelectronics, but we're starting to get on par. Also with all these different vehicles, whether it be the Wave Rider, Stingray shape, or whether it be a classic disc, you're looking at the ultimate evolution of custom technology, to the point where the operating system and the technology regarding the mechanics of it are at the ultimate evolution possible.
 
 [02:29:29] Art Bell:  
 Well, I mean, it does seem just to the casual observer. That's all I am looking at your drawings of these craft, and then looking at you know this when you get these little sneak previews of the new stuff that we've got up there, and we know we've gotten is exactly the same. I swear to God, it's exactly the same as what you've got drawn, and so I mean, coincidental?

@@ -1061,7 +1061,7 @@ That's right.
 And they would have the power to tax us.
 
 [01:46:23] Andrew Gause:  
-That's right, the taxing power. You know, that's a. It's a good excuse to put like a buck. A you know, of course it would small. It would start very small. You know, well, we they're going to bail us out, and it's over twenty years, and we only have to pay a dollar a week or something. You know, something small.
+That's right, the taxing power. You know, that's a. It's a good excuse to put like a buck. A you know, of course it would small. It would start very small. You know, well, we they're going to bail us out, and it's over 20 years, and we only have to pay a dollar a week or something. You know, something small.
 
 [01:46:41] Art Bell:  
 Well, all right. On the day of the defaults, or if everybody saw it coming as inevitable,
@@ -1292,7 +1292,7 @@ Yes,
 And your reasons?
 
 [02:04:33] Andrew Gause:  
-Well, Richard Lugar is the only candidate that's talked about an honest system of taxation. You know, we're not going to get anywhere in this country until we stop taxing production and start taxing consumption. This notion that you continually tax an average wage worker-you know, if he works forty hours, he gets one paycheck. If he works forty-five hours, he might make less than he got for forty hours.
+Well, Richard Lugar is the only candidate that's talked about an honest system of taxation. You know, we're not going to get anywhere in this country until we stop taxing production and start taxing consumption. This notion that you continually tax an average wage worker-you know, if he works forty hours, he gets one paycheck. If he works 45 hours, he might make less than he got for 40 hours.
 
 [02:04:56] Art Bell:  
 Right.
@@ -1907,7 +1907,7 @@ I like credit unions only because it's honest banking. Commercial banks create m
 Okay.
 
 [02:36:08] Andrew Gause:  
-I would suggest if you have money in a credit union, understand that it's tied to your neighbor's thirty-year mortgage. If you don't mind having money in there for thirty years, it's a great place to put it. But if you're looking for a short-term out, you might get caught in a squeeze if a bunch of depositors start requesting their money back from a credit union and the credit union has it all loaned out in thirty-year bonds or thirty-year.
+I would suggest if you have money in a credit union, understand that it's tied to your neighbor's thirty-year mortgage. If you don't mind having money in there for 30 years, it's a great place to put it. But if you're looking for a short-term out, you might get caught in a squeeze if a bunch of depositors start requesting their money back from a credit union and the credit union has it all loaned out in thirty-year bonds or thirty-year.
 
 [02:36:29] Caller 11:  
 Right. So what? What are you saying that for a small, very small? For I own my own home. Does that matter?

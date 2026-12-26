@@ -152,7 +152,7 @@ And what I've been doing is compiling and synthesizing all of these little bits 
 All right. Now let's let's try and get to the basis of why you and Tom are buddies. Why is it that that Dr. Van Flandern's model is a pleasurable thing for you to contemplate, Richard? What does it confirm about what you believe, or vice versa?
 
 [00:14:18] Richard C. Hoagland:  
-Well, Tom, I mean, you got to understand, Tom, that I used to do astronomy and science when it was fun. It hasn't been a lot of fun over the last fifteen years to try to solve the mystery of Cydonia and find myself at times in a shooting war with our friendly local neighborhood space agency for simply trying to find the truth.
+Well, Tom, I mean, you got to understand, Tom, that I used to do astronomy and science when it was fun. It hasn't been a lot of fun over the last 15 years to try to solve the mystery of Cydonia and find myself at times in a shooting war with our friendly local neighborhood space agency for simply trying to find the truth.
 
 [00:14:38] Art Bell:  
 I know, but what is it about the exploded planet theory, Tom's, that lends itself to validating Cydonia or anything else that you believe?
@@ -191,7 +191,7 @@ And it's been that which has been the showstopper. Well, from our work and the w
 Well that was where I was going. Is a planet blowing up some sort of? Do you imagine it to be a natural process, or do you imagine, Richard, that somebody blew up a planet?
 
 [00:16:35] Richard C. Hoagland:  
-60s, and I'm going to do tonight what I do a lot of times. I will not answer your question directly because I have to give background. Like a lawyer, I have to lay foundation. In the 1960s, the U.S. Timing Service, the Naval Observatory where Tom worked, was looking for a better clock. Right, and they wound up inventing the maser and the laser. All right, and then about what? Ten years later, Tom, we found in interstellar space with radio astronomy that nature had already invented the maser and the laser. Under very unique natural conditions, these incredibly precise mechanisms to generate radio waves and light ordered, all in step, coherent is the term, can be created by nature. 
+60s, and I'm going to do tonight what I do a lot of times. I will not answer your question directly because I have to give background. Like a lawyer, I have to lay foundation. In the 1960s, the U.S. Timing Service, the Naval Observatory where Tom worked, was looking for a better clock. Right, and they wound up inventing the maser and the laser. All right, and then about what? 10 years later, Tom, we found in interstellar space with radio astronomy that nature had already invented the maser and the laser. Under very unique natural conditions, these incredibly precise mechanisms to generate radio waves and light ordered, all in step, coherent is the term, can be created by nature. 
 
 So whatever humans or intelligence can create in the way of a technology, we usually find that at some point the universe has figured out how to do it first before we thought of it. So if in fact an intelligence and it's almost like an oxymoron to think of intelligence blowing up its own planet, figured out a technology to blow up planets, then the odds are that the universe itself already has figured out how to blow up. All right. Either way, we
 

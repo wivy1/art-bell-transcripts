@@ -1670,7 +1670,7 @@ Right now, yeah, oh yeah, we got 20 girls on staff.
 And what's the deal? How much?
 
 [02:28:47] Sean David Morton:  
-It's $60 a year, and it's twelve issues. It's full color. You will get the Money Matters issue, so everything that we were talking about in regards to
+It's $60 a year, and it's 12 issues. It's full color. You will get the Money Matters issue, so everything that we were talking about in regards to
 
 [02:28:56] Art Bell:  
 Right, right, the market,
@@ -1766,7 +1766,7 @@ Thank you.
 The history is that somehow you met her through this program.
 
 [02:31:55] Sean David Morton:  
-Yeah, Melissa was a was actually a for about ten years or so she was a listener to your show.
+Yeah, Melissa was a was actually a for about 10 years or so she was a listener to your show.
 
 [02:32:00] Art Bell:  
 Yes.

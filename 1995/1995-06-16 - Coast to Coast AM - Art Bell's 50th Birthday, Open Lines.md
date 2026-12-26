@@ -1494,7 +1494,7 @@ Art, you are the greatest. You have reached me in a place where others have fail
 Art, you're the best man. Happy birthday from David Masters.
 
 [01:34:15] Roger Fredinburg (recording):  
-Ah, yes, Art Bell. Happy birthday, 50 years old. Art, you're fifty years old. I even talked to Ramona, and guess what? She told me you're not as good as you once were, but you're as good once as you ever were. The regular guy says, "Happy birthday."
+Ah, yes, Art Bell. Happy birthday, 50 years old. Art, you're 50 years old. I even talked to Ramona, and guess what? She told me you're not as good as you once were, but you're as good once as you ever were. The regular guy says, "Happy birthday."
 
 [01:34:27] Stephanie Smith (recording):  
 Hey, Art, fifty, sexy. Isn't that what they call an oxymoron? Well, I guess when I'm fifty, I'll look at it differently too. Happy birthday, Art. Stephanie Smith.
@@ -1745,7 +1745,7 @@ And I think that we have a situation now where there's too much specialization. 
 And you know, sir, it just occurred to me. I've been around now as long as a quarter as long as the country.
 
 [01:47:41] Caller 21 (Mike):  
-Yeah, well, I'm ten years behind you, and before you move on to your next caller, I kind of wanted to know what what's going to happen to me in my 40s, based on what happened to you in your 40s. How did you change between 40 and 50?
+Yeah, well, I'm 10 years behind you, and before you move on to your next caller, I kind of wanted to know what what's going to happen to me in my 40s, based on what happened to you in your 40s. How did you change between 40 and 50?
 
 [01:47:55] Art Bell:  
 Oh, now that is a deep question, and the answer is that I'm a much better person than I was at forty, and a much better person than I was at twenty. And when I was sixteen, I was just pure hell. So I am getting a little better in a lot of ways.
@@ -1891,7 +1891,7 @@ Well, oh, well, I have one that's named after me too. This is the old soul, youn
 There still is my dad. I should acknowledge that too. Yes, sir.
 
 [01:57:13] Caller 24:  
-I got one just like that too. Imagine that. Well, happy anniversary of your birth. I just want to remind you that the fifty years is just the chronological order of your husks aging, and has nothing to do with you, which is an eternal being. So think of it that way.
+I got one just like that too. Imagine that. Well, happy anniversary of your birth. I just want to remind you that the 50 years is just the chronological order of your husks aging, and has nothing to do with you, which is an eternal being. So think of it that way.
 
 [01:57:39] Art Bell:  
 I try to think of it that way. Indeed. I understand. That was very kind, sir. Thank you. Bye. Take care. Still, you know, I mean, there is little bumps and stuff in the road as you get older. There are little bumps, but hopefully, you acquire the wisdom as you go to deal with them with some temperance. And I think that's what you begin to acquire as you get older-some temperance. I will admit, when I was younger, I didn't have very much temperance. As a matter of fact, actually, very little temperance.

@@ -112,7 +112,7 @@ HAARP is going to play an important role in this.
 What is HAARP?
 
 [00:07:31] Art Bell:  
-HAARP. Last week, you say in your fax you obtained seventeen classified photos of Hale-Bopp.
+HAARP. Last week, you say in your fax you obtained 17 classified photos of Hale-Bopp.
 
 [00:07:37] Lee Shargel:  
 Yes.

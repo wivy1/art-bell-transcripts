@@ -1112,7 +1112,7 @@ You know you've seen them.
 Yep,
 
 [01:18:28] Mark McLaughlin:  
-And they'll come out and they'll lay them on your house and everything. They will put up the five grand to pay for the first for the ten thousand of the cost of the system, and then give you a low interest loan for the another ten years to pay off the balance.
+And they'll come out and they'll lay them on your house and everything. They will put up the five grand to pay for the first for the ten thousand of the cost of the system, and then give you a low interest loan for the another 10 years to pay off the balance.
 
 [01:18:39] Art Bell:  
 Uh-huh. And why are they doing that?

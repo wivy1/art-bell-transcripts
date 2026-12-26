@@ -27,7 +27,7 @@ I was up here to do some other radio interviews.
 I see. All right. Who is Bob Shell? Bob Shell, I guess, is a photo analyst. How long have you been doing this, Bob?
 
 [00:02:31] Bob Shell:  
-Well, I've been involved in photography in one aspect or another for over thirty years now.
+Well, I've been involved in photography in one aspect or another for over 30 years now.
 
 [00:02:38] Art Bell:  
 Okay. Kodak, with regard now to the alien autopsy thing, Kodak went on Fox and said there was a little square followed by a triangle. This will date the film to either 1927, '47 or '67 regarding the manufacture of the film. Now there is a lot of new information since then, and you're the guy who has got it.
@@ -773,7 +773,7 @@ He is the man referred to by Linda Moulton Howe on Sunday. He is a photo analyst
 All right, because we have so many joining us at this hour, here once again from Washington D.C. is a photo analyst whose name is Bob Shell. Bob, if you were to give us a sort of a brief rundown, a resume of what you have done, who you have worked for, why you have expertise in this area, I would appreciate it.
 
 [00:43:48] Bob Shell:  
-Well, I've been involved heavily in photography for more than thirty years, and I make my living these days writing about photography and doing freelance photographic consulting for a large number of different clients, including some of the camera companies. My original training is in zoology and photography, which gives me a double-edged sword with which to deal with this film. The film itself has passed the- what I call- preliminary stage of proving itself to be a valid document produced in 1947 or within two or three years of 1947.
+Well, I've been involved heavily in photography for more than 30 years, and I make my living these days writing about photography and doing freelance photographic consulting for a large number of different clients, including some of the camera companies. My original training is in zoology and photography, which gives me a double-edged sword with which to deal with this film. The film itself has passed the- what I call- preliminary stage of proving itself to be a valid document produced in 1947 or within two or three years of 1947.
 
 [00:44:34] Art Bell:  
 All right, let me challenge that with this fax, and maybe that'll give, give you an opening to launching into that. It says, "Art, your analyst has a couple of misconceptions. One, he says, you cannot authenticate the age of a film by the age of the film stock because unexposed film can last many decades if it's kept in cold storage. It would be a matter of locating stored film, which seems difficult, but I bet a thorough search would turn some up. I've read that film left in the Arctic by one of the early expeditions was usable many years later. Then, too, your expert is forgetting that Kodak never marketed a 16-millimeter nitrate film. 35-millimeter nitrate film was common until the late '40s, early '50s, but Kodak never sold nitrate 16 millimeter because the early acetates were good enough for that purpose." Jim in Portland.
@@ -1858,7 +1858,7 @@ What?
 I was just wondering what you thought about the possibility that this thing could turn out to be like a ninety-day wonder. I mean, I thought the fall of communism, as we knew it, was fairly earth-shattering, but a lot of the people I knew just didn't think it was that big a deal.
 
 [01:51:57] Art Bell:  
-No, it's a pretty good question, Bob. Whether this will be a big ninety-day wonder, and we're all excited about it, and then in ninety days it will just fade and go away.
+No, it's a pretty good question, Bob. Whether this will be a big ninety-day wonder, and we're all excited about it, and then in 90 days it will just fade and go away.
 
 [01:52:07] Bob Shell:  
 I suspect that, that the average person, you know, who goes- gets up in the morning and eats breakfast and goes to work and does their job and comes home at the end of the day, is not going to be directly affected that much by it. They're still going to go to the same job and still do the same thing and all the rest of that. So, in terms of the basic structure of society, I don't think it's going to change it radically, but the emotional aspect of society may change quite a bit. And that's something we can't even guess at the implications at this point.
@@ -2691,7 +2691,7 @@ Well, I know. But it's it's part of, you know, it's part of the hassle. But I st
 Yeah.
 
 [02:46:39] Art Bell:  
-Of course, you're on a toll-free line, so we're paying for it. But if I on the other lines, if I put people on hold, they'd be sitting there thirty minutes. When they got their phone bill, they'd be angry at me.
+Of course, you're on a toll-free line, so we're paying for it. But if I on the other lines, if I put people on hold, they'd be sitting there 30 minutes. When they got their phone bill, they'd be angry at me.
 
 [02:46:48] Caller 22:  
 Oh yeah.
@@ -2880,7 +2880,7 @@ Yeah, I didn't see a craft or anything. It was cloudy and overcast, and at first
 Right.
 
 [02:51:11] Caller 23 (Randy):  
-And I pulled my truck over the side of the road, got out, stood there and looked at it for about ten minutes, and realized there weren't no beams coming up from the ground.
+And I pulled my truck over the side of the road, got out, stood there and looked at it for about 10 minutes, and realized there weren't no beams coming up from the ground.
 
 [02:51:20] Art Bell:  
 So this was in the air.

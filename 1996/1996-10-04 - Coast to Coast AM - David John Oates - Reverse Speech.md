@@ -349,7 +349,7 @@ But I have custody of my kids, and they live with me now.
 Believe me, I understand obsessive behaviour.
 
 [00:29:01] David John Oates:  
-Yes, I'm sure. So, so I found from as early as four months, but the very first word I heard on my kids was where we were at a friend's house playing a game of Trivial Pursuit, and the kids have been crying for ten minutes or so, and they hadn't been attended to, and and then there was one particular cry that just prompted our attention. And when I later reversed that, it said " mummy," and that was the very first reverse word I heard on my children. And I'm sure a lot of parents that are listening to your program tonight can remember. There's those specific cries from the children that seem to pierce the seem to pierce the pierce the heart. There's one cry that will get your attention, one cry that won't.
+Yes, I'm sure. So, so I found from as early as four months, but the very first word I heard on my kids was where we were at a friend's house playing a game of Trivial Pursuit, and the kids have been crying for 10 minutes or so, and they hadn't been attended to, and and then there was one particular cry that just prompted our attention. And when I later reversed that, it said " mummy," and that was the very first reverse word I heard on my children. And I'm sure a lot of parents that are listening to your program tonight can remember. There's those specific cries from the children that seem to pierce the seem to pierce the pierce the heart. There's one cry that will get your attention, one cry that won't.
 
 [00:29:48] Art Bell:  
 That's right.
@@ -379,7 +379,7 @@ Correct. And backwards it says, "What's that?" And that's quite clear.
 Quite clear. What's that? And that is exactly how a child would say it.
 
 [00:31:21] David John Oates:  
-Oh, sure. It has the typical baby sound to it. Now let me move on and play another one on kids. This is at thirteen months of age, and let me set this scene up a little bit. My daughter was in the bath, and she was trying to pick up a cup, and she's pushing the cup along, and she couldn't pick it up, and then she looks up to me, reaches out her hands, and says forwards, "Daddy," okay?
+Oh, sure. It has the typical baby sound to it. Now let me move on and play another one on kids. This is at 13 months of age, and let me set this scene up a little bit. My daughter was in the bath, and she was trying to pick up a cup, and she's pushing the cup along, and she couldn't pick it up, and then she looks up to me, reaches out her hands, and says forwards, "Daddy," okay?
 
 [00:31:50] Art Bell:  
 Right.
@@ -520,7 +520,7 @@ Yeah, they were others as well.
 All right, they prompted this question before we move on. Would you ask David to comment on this? Your study of children's backward speech prompted this thought. For a long time, I believe that up until the age of two years old, children are still connected with a spiritual or etheric world. And about the time the terrible twos hit, they seem to lose that connection with the spiritual plane. Have you found any evidence that would support that theory?
 
 [00:41:16] David John Oates:  
-Ah, not specifically. No, reversals are very, very simple and basic, like they are in forward speech. You know, mummy, daddy, hungry, help. Metaphors begin at around about twelve months of age, and by metaphors I mean a very large proportion of the language in reverse speech is metaphorical in nature, speaking in pictures and images.
+Ah, not specifically. No, reversals are very, very simple and basic, like they are in forward speech. You know, mummy, daddy, hungry, help. Metaphors begin at around about 12 months of age, and by metaphors I mean a very large proportion of the language in reverse speech is metaphorical in nature, speaking in pictures and images.
 
 [00:41:45] Art Bell:  
 And as you get older, does the ethereal sound that we heard begin to change?
@@ -2108,7 +2108,7 @@ Yeah.
 And you've been working on this for
 
 [01:50:00] David John Oates:  
-Thirteen years. I started when I was twenty-seven.
+13 years. I started when I was twenty-seven.
 
 [01:50:02] Art Bell:  
 Thirteen years.

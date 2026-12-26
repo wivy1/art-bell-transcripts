@@ -2969,7 +2969,7 @@ That a B-52 bomber had been found. Have you heard that?
 Found.
 
 [03:20:51] Caller 38 (Ann):  
-They found it in Oregon. Two men yesterday. With the crew on it, it had gone down fifty one years ago, and I haven't heard another word.
+They found it in Oregon. Two men yesterday. With the crew on it, it had gone down 51 years ago, and I haven't heard another word.
 
 [03:21:01] Art Bell:  
 You've got to be kidding!
@@ -2981,7 +2981,7 @@ No, I'm not.
 It went down how long ago, huh?
 
 [03:21:04] Caller 38 (Ann):  
-Fifty-one years ago.
+51 years ago.
 
 [03:21:07] Art Bell:  
 No, that that that.
@@ -3026,7 +3026,7 @@ Let's turn this one over to the audience. How's that?
 Okay.
 
 [03:22:01] Art Bell:  
-All right. Thank you very much. A B-52 found in Oregon with the crew as skeletons from fifty two years ago. Isn't that what you said?
+All right. Thank you very much. A B-52 found in Oregon with the crew as skeletons from 52 years ago. Isn't that what you said?
 
 [03:22:17] Art Bell:  
 Quite sound right to me. East of the Rockies, you're on the air. Hello.

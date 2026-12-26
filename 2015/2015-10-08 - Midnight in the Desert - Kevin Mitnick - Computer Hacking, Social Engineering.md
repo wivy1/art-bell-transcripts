@@ -1943,7 +1943,7 @@ Hey, Art, how you doing? It's Kurt in Tolleson, Arizona.
 Yes, hi.
 
 [02:15:54] Caller 9 (Kurt):  
-I wanted to ask him. Just today, it was announced here in Phoenix that T-Mobile was hacked. About a million customers, all their information, everything about everybody.
+I wanted to ask him. Just today, it was announced here in Phoenix that T-Mobile was hacked. About 1 million customers, all their information, everything about everybody.
 
 [02:16:06] Art Bell:  
 Wow.

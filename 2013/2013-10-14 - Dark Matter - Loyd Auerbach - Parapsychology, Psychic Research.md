@@ -1318,7 +1318,7 @@ Because there is something that Ian Stevenson noted called cryptomnesia, which i
 Well, do you think any of it is real?
 
 [01:58:06] Loyd Auerbach:  
-I do. I don't know what it means. It certainly indicates a form of reincarnation. Whether it is some kind of whether it is the spirit or soul of the person that is being reborn, or something else from that person, a memory, you know, some sort of really intense memory engram, or something else. It's definitely not genetic because these this happens with families that have no connection whatsoever, and it happens fairly quickly too, which is the interesting thing. Most reincarnations in most parts of the world that the researchers have found, there's an average of fifteen months before conception of the death of the person, and that's not a lot of time.
+I do. I don't know what it means. It certainly indicates a form of reincarnation. Whether it is some kind of whether it is the spirit or soul of the person that is being reborn, or something else from that person, a memory, you know, some sort of really intense memory engram, or something else. It's definitely not genetic because these this happens with families that have no connection whatsoever, and it happens fairly quickly too, which is the interesting thing. Most reincarnations in most parts of the world that the researchers have found, there's an average of 15 months before conception of the death of the person, and that's not a lot of time.
 
 [01:58:45] Art Bell:  
 No,

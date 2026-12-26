@@ -110,7 +110,7 @@ It was so close that was the thing about it, John. I could see all the substance
 [00:13:20] John Lear:  
 Oh, well, that's one thing that doesn't make sense. Is they don't like to fly those things on any night when there's any kind of a moon, because it does let people see what they are.
 
-Also, the engines that we have, even though our technology base is about thirty years ahead of where the public thinks it is, we're kind of strapped to turbine and fan jet engines, and they do make some sound. So being at that low and that close, it would seem that they would make a noise. But it's just, I'm going to have to stick with that. It that it's a craft of ours. There's a lot of things they have. There's probably five or six airplanes that they have that the public doesn't know anything about.
+Also, the engines that we have, even though our technology base is about 30 years ahead of where the public thinks it is, we're kind of strapped to turbine and fan jet engines, and they do make some sound. So being at that low and that close, it would seem that they would make a noise. But it's just, I'm going to have to stick with that. It that it's a craft of ours. There's a lot of things they have. There's probably five or six airplanes that they have that the public doesn't know anything about.
 
 For instance, the F-19, which was built right along on the same assembly line as the F-117A, has been flying around for almost 12 years now. It's an Navy fighter with a delta wing planform. Very very strange looking aircraft, and the public doesn't know anything about that.
 

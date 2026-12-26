@@ -562,7 +562,7 @@ Well,
 How many end up like that?
 
 [00:44:30] Edmund Pankau:  
-Twenty-five years ago, there were a lot of people like that. When I first got in this business, most private investigators were people that either got fired from a police department or they left under bad circumstances, and most of them were little one-man agencies, and they were just like Humphrey Bogart. But today you've got people that come into the business from computing, from banking, from all types of other fields, and I've seen this business really grow up as a profession. And first off, now there's as many women private investigators as there are men.
+25 years ago, there were a lot of people like that. When I first got in this business, most private investigators were people that either got fired from a police department or they left under bad circumstances, and most of them were little one-man agencies, and they were just like Humphrey Bogart. But today you've got people that come into the business from computing, from banking, from all types of other fields, and I've seen this business really grow up as a profession. And first off, now there's as many women private investigators as there are men.
 
 [00:45:12] Art Bell:  
 Really?
@@ -2599,7 +2599,7 @@ Yes, I am, and they're asking me, you know, how can they go lower tech? How can 
 And what do you tell them?
 
 [02:59:42] Edmund Pankau:  
-I tell them basically that number one, you want to have sufficient survival materials: food, water, electric, this and that, and everything else available to yourself to get you through a minimum of ten days, just in case. And the other thing is your money. I would, number one, I would not want to have the government owing me money at that period of time. I would much, I would feel much better underpaying my taxes and then catching it all up in the end of the year than have some computer saying, "Dear sir, you're lost in the system. Within the next nine months, we'll get you straightened out."
+I tell them basically that number one, you want to have sufficient survival materials: food, water, electric, this and that, and everything else available to yourself to get you through a minimum of 10 days, just in case. And the other thing is your money. I would, number one, I would not want to have the government owing me money at that period of time. I would much, I would feel much better underpaying my taxes and then catching it all up in the end of the year than have some computer saying, "Dear sir, you're lost in the system. Within the next nine months, we'll get you straightened out."
 
 [03:00:25] Art Bell:  
 That really could happen, huh?

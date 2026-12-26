@@ -1155,7 +1155,7 @@ I don't understand that.
 Okay, I'm going to help you to understand. I had a news story. Okay. This last Friday night, Saturday morning, Reuters news, which indicate- indicates there is a scientist who is saying that right now the Antarctic ice cap is beginning to split and melt, and that it is indeed getting warmer. This is a scientific report. An Argentinian scientist. Yes.
 
 [01:08:16] Louis Turi:  
-The point is, this has been going on for already, if I remember, even something like ten years ago. We were already talking about it. There were rumors of those back in Europe ten years ago about the ice cap and so forth. So-
+The point is, this has been going on for already, if I remember, even something like 10 years ago. We were already talking about it. There were rumors of those back in Europe 10 years ago about the ice cap and so forth. So-
 
 [01:08:30] Art Bell:  
 Well, he has found a large new split. That's what he's saying, and we just wanted to ask you about that.
