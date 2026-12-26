@@ -74,21 +74,37 @@ Well, it fits in an interesting place because Warday was a Jim Kunetka and I. Wh
 EMP pulse.
 
 [00:06:46] Whitley Strieber:  
-Yeah, right. I mean, it's an EMP pulse, and that that caused interesting. And a lot of people in Congress did not know anything about EMP until they read Warday, and they started asking the Defense Department questions about whether or not the United States had a hard an EMP safe communication system, which it did not and does not. And so it caused that, and it caused some other repercussions because it became obvious that the idea, which was current in those days, that a limited nuclear war was winnable and survivable, was not a true idea, and there were some changes in strategic thinking at the time that were probably good because you remember back in those days we had a we were supposedly at at the the Soviet Union and the United States were ready ready to push the button at all times and one of the problems was that we'd been in a stalemate because for a long time the guy that pushed the button first was probably gonna gonna get himself blown all to hell
+Yeah, right. I mean, it's an EMP pulse, and that- that caused- interesting, and a lot of people in Congress did not know anything about EMP until they read Warday, and they started asking the Defense Department questions about whether or not the United States had a hard- an EMP-safe communication system, which it did not and does not. And so it caused that, and it caused some other repercussions because it became obvious that the idea, which was current in those days, that a limited nuclear war was winnable and survivable-
+
+[00:07:26] Art Bell:  
+Mm-hmm.
+
+[00:07:27] Whitley Strieber:  
+Was not a true idea, and there were some changes in strategic thinking at the time that were probably good, because you remember back in those days we had a- we were supposedly at- at the- the Soviet Union and the United States were ready, ready to push the button at all times. And one of the problems was that we'd been in a stalemate because for a long time the guy that pushed the button first was probably gonna- gonna get himself blown all to hell.
 
 [00:07:59] Art Bell:  
-Sure
+Sure.
 
 [00:08:00] Whitley Strieber:  
-And the difficulty was that if the one side became convinced that the other was gonna had to push the button first
+And the difficulty was that if the one side became convinced that the other was gonna- had to push the button first-
 
 [00:08:11] Art Bell:  
-Yes
+Yes.
 
 [00:08:11] Whitley Strieber:  
-Then they therefore would have to push the button first and we'd have a repeat of World War One, which would last about 10 minutes and end the world. A slightly different outcome, where, in other words, where in World War One, once the trains, once they started mobilizing, everybody had to fight.
+Then they therefore would have to push the button first, and we'd have a repeat of World War One, which would last about 10 minutes and end the world. A slightly different outcome. Where- in other words, where in World War One, once the trains- once they started mobilizing, everybody had to fight.
 
-There was no way to stop. Sure, that was the danger. That was what was so destabilizing about the limited nuclear war scenarios.
+[00:08:27] Art Bell:  
+Sure.
+
+[00:08:28] Whitley Strieber:  
+There was no way to stop.
+
+[00:08:29] Art Bell:  
+Sure. What-
+
+[00:08:31] Whitley Strieber:  
+That was the danger. That was what was so destabilizing about the limited nuclear war scenarios.
 
 [00:08:35] Art Bell:  
 From that day when you wrote that to today, when we supposedly have love and love and kisses between ourselves and the Soviets or the Russians, excuse me, and we've got Yeltsin hanging on by a thread, and the possibility of a military guy if Yeltsin should assume room temperature. Are we still at risk in reality?
@@ -379,13 +395,13 @@ Well, I don't think it matters anymore. I think it's gone so far that you're was
 You know, it's interesting. That's about where I got to with John Lear, and you know, he concluded. He still investigates ufology and follows it, but he's kind of retired. And his attitude, Whitley, is: look, enjoy your family, live your life, take it a day at a time. What's going to happen, you can't prevent.
 
 [00:37:22] Whitley Strieber:  
-Yeah, that's right. But I think that
+Yeah, that's right. But I think that-
 
 [00:37:25] Art Bell:  
 You sound just like him.
 
 [00:37:26] Whitley Strieber:  
-Well, yeah, I think that you do get a little bit more fatalistic as time goes on in that sense because the you you begin to see the scale of what's happening here it's so huge that you know this giant beyond world historical events I mean world historical events are it's beyond it's events larger than history in a sense that that in a sense in a way that what we're looking at is mankind in the process of reaching a state that's kind of beyond history where the mind of man has made an evolutionary leap so great that it is extratemporal and hyperphysical and this earth is simply a staging point
+Well, yeah, I think that you do get a little bit more fatalistic as time goes on in that sense, because the- you begin to see the scale of what's happening here. It's so huge that, you know, this gi- it's beyond world historical events. I mean, world historical events are- it's beyond- it's events larger than history, in a sense, that- in a sense, in a way, that what we're looking at is mankind in the process of reaching a state that's kind of beyond history, where the mind of man has made an evolutionary leap so great that it is extratemporal and hyperphysical, and this Earth is simply a staging point-
 
 [00:38:17] Art Bell:  
 All right.
@@ -819,16 +835,13 @@ What's changed was that I demanded that they show me what they did and they did 
 And while I admit that the fundamentalists always are saying to me, "Well, the demons could be very tricky," that's true. But what I found were people who were-I mean, when I say people, I'm talking about visitors who were just as scared and having just as much trouble in their own way with this as I was. Who were who were imperfect in the sense that that I could see lots of different ideologies of contact from different places around. I've read over 100,000 letters from people around the world having this experience, and it's different from place to place. It's not the same all over the world. It's like different visitors have different personalities and different personalities produce different types of contact experience.
 
 [01:12:48] Art Bell:  
-So you
-
-[01:12:50] Unknown Speaker 2:  
-You
+So, you- you would say-
 
 [01:12:50] Whitley Strieber:  
-In other words, it's more like humans than
+In other words, it's more like humans than-
 
 [01:12:52] Art Bell:  
-I'm saying. But you would say now you've got nothing more left than some nagging doubts.
+I understand. But you would say now you've got nothing more left than some nagging doubts.
 
 [01:12:57] Whitley Strieber:  
 No, I think that they are very tough and they are very difficult to deal with. But that we can get, I got things I consider incredibly valuable to me out of this, and there were two ways I did that. One was by working through my fears and coming to love the part of me that is afraid and not to try to push it away.

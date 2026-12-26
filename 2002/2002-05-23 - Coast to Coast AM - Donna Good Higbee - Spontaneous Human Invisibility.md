@@ -1274,22 +1274,40 @@ Well, might I add that it damn well better happen pretty soon because the presen
 Well, you know, you're looking at the one reality of the world here, what's happening here.
 
 [02:00:31] Art Bell:  
-I am looking at reality. Yes. Yeah. Yeah. So I don't know. I mean, if you.
+I am looking at reality.
+
+[02:00:32] Donna Good Higbee:  
+Yeah.
+
+[02:00:32] Art Bell:  
+Yes.
+
+[02:00:33] Donna Good Higbee:  
+Yeah.
+
+[02:00:34] Art Bell:  
+Yeah. So I don't know. I mean, if you take-
 
 [02:00:37] Donna Good Higbee:  
-Well, I think there's two overlapping realities happening here. I think there's the very one that you and I are now talking about the terrorism, the hatred, and all the really awful things that are the
+Well, I think there's two overlapping realities happening here. I think there's the very one that you and I are now talking about: the terrorism, the hatred, and all the really awful things that are going on here.
 
 [02:00:49] Art Bell:  
-Environmental degradation. All of that are awful.
+The environmental degradation and-
+
+[02:00:50] Donna Good Higbee:  
+All of that.
+
+[02:00:51] Art Bell:  
+Things are awful.
 
 [02:00:52] Donna Good Higbee:  
 That's a whole reality, but there are those people out there who are really changing. At least I run into some. Maybe not a huge number, but there are those who are attempting to grow in their consciousness and attempting to really love other people and you know making that a real attempt and so I think if we can just get enough of those hundredth monkey kind of thing if we can just get enough of those people and in fact if people go on the internet and I don't know the exact address but if they look up the HeartMath project I believe it is or the Heart Project of the HeartMath Institute
 
 [02:01:34] Art Bell:  
-Yes
+Yes.
 
 [02:01:35] Donna Good Higbee:  
-It will tell of a project that they're doing where they are trying to get people to do a meditation and to envision the planet in this more of a compassionate type of frame of mind
+It will tell of a project that they're doing where they are trying to get people to do a meditation and to envision the planet in this more of a compassionate type of frame of mind.
 
 [02:01:48] Art Bell:  
 Oh, now you're into yet another area and I, if you're listening to the show, you know the experiments I've done over the years. Do you?

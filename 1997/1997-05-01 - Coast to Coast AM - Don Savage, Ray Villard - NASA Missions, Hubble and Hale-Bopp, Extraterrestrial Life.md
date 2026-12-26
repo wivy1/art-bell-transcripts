@@ -134,13 +134,10 @@ Yes, I am.
 Okay. Would it, in your opinion, be true or not that we, meaning I guess you and NASA and the government, still operate on the or do operate on the basis of the conclusions of the Brookings report?
 
 [00:15:41] Don Savage:  
-Well,
-
-[00:15:42] Don Savage:  
-No, it's not. That's not even an. an operable document right now. It's basically an historical document. It was written for NASA, as the title implies, by the Brookings Institute back in 1960, or that's when it was published. The at the time NASA was being formed during you know from 1958, from pieced together from other agencies and given a charter to go explore space, kind of a you know somewhat vague charter. The Brookings Institute was asked to put together a team of very eminent scientists, thinkers, and philosophers, decide, you know, what it is, what should be the goals of an agency that would explore
+Well, no, it's not. That's not even an operable document right now. What- it's basically an historical document. It was written for NASA, as the title implies, by the Brookings Institute back in 1960, or that's when it was published. The- at the time NASA was being formed during, you know, from 1958, from- pieced together from other agencies and given a charter to go explore space, kind of a, you know, somewhat vague charter. The Brookings Institute was asked to put together a team of very eminent scientists, thinkers, and philosophers, and to decide, you know, what it is- what should be the goals of an agency that would explore space?
 
 [00:16:38] Art Bell:  
-Space,
+Yes.
 
 [00:16:39] Don Savage:  
 And what kinds of things should we do? And they came up with a blueprint looking at Earth orbiting satellites, weather satellites, communication satellites, man in space, explore the moon, explore other planets with unmanned probes, followed up by you know human exploration later. Sure. Basically, you know, kind of laid out a roadmap, which very I think you could say, you know, it was well thought out, and a lot of that has come to pass. The part that you're asking is whether this is NASA policy, and no, it is not. It was basically a think piece. Very well done, but
@@ -845,10 +842,10 @@ I just had a quick question and stuff. I just wanted to ask how closely does the
 All right. The question is, how closely does NASA work with the Air Force?
 
 [01:58:19] Don Savage:  
-Well, it depends on the particular research you're talking about. We were just talking a few minutes ago about our looking at near Earth asteroids, and we've been very fortunate in the last few years that a number of areas of their advanced technology and detectors and sky observing systems have become available to us. We have also worked with not just the Air Force, but with DOD and the Clementine mission, in which they were testing various technologies for deep space research, and realized that there could be a scientific bonus for you know something that NASA could do using the set of instruments they were sending out into space. And we worked with them and put together a science team to look at the data and suggest things they could look at with their instruments while they were testing them for the DOD use. Obviously, we have a number of astronauts that are military. We are working with them also to fly various payloads in the future on space shuttle. And there's a you know there's some crossover. In the past, we have also flown Air Force and DOD missions on the space shuttle. There was a period for a few years where they that is the the other services the the armed services that is determined to use Titans and and deltas and other kinds of rockets to launch their payloads rather than space
+Well, it depends on the particular research you're talking about. We were just talking a few minutes ago about our looking at near Earth asteroids, and we've been very fortunate in the last few years that a number of areas of their advanced technology and detectors and sky observing systems have become available to us. We have also worked with not just the Air Force, but with DOD and the Clementine mission, in which they were testing various technologies for deep space research, and realized that there could be a scientific bonus for you know something that NASA could do using the set of instruments they were sending out into space. And we worked with them and put together a science team to look at the data and suggest things they could look at with their instruments while they were testing them for the DOD use. Obviously, we have a number of astronauts that are military. We are working with them also to fly various payloads in the future on space shuttle. And there's a- you know, there's some crossover. In the past, we have also flown Air Force and DOD missions on the space shuttle. There was a period for a few years where they, that is, the other services, the armed services, that is, determined to use Titans and Deltas and other kinds of rockets to launch their payloads rather than space shuttle.
 
 [01:59:59] Art Bell:  
-Shuttle. Don one it was a very unusual news conference when they reported the discovery of water on the moon, and they said that the moon was used as a target for some of the SDI technology that was otherwise untested. So, I remember that news conference. They said it was used as a target. The moon was just a convenient target, and they located water on the moon. Where, Don, do you think that water came from? Was that commentary commentary from a comet, or could there be some other possible explanation for how water got up there? The
+Don, one recent mission claimed- it was a very unusual news conference when they reported the discovery of water on the moon, and they said that the moon was used as a target for some of the SDI technology that was otherwise untested. So, I remember that news conference. They said it was used as a target. The moon was just a convenient target, and they located water on the moon. Where, Don, do you think that water came from? Was that commentary commentary from a comet, or could there be some other possible explanation for how water got up there? The
 
 [02:00:39] Don Savage:  
 One of the theories that I heard was that it was probably deposited by a comet because they found it deep inside a crater, there had been, I guess, hints and suggestions based on radar analysis of this area from Earth before. That that there may have been, or there there may be something in there, and the Clementine spacecraft got even better look at that area because it was, you know, its orbit allowed it to get a much cleaner look at that area, and that is one of the leading theories of how ice may have been deposited there.
@@ -1207,32 +1204,32 @@ All right. It is Art Bell, Post Office Box 4755.
 [02:36:12] Caller 11 (Jerry):  
 4755.
 
-[02:36:16] Caller 11 (Jerry):  
-In P
-
-[02:36:18] Art Bell:  
-P
+[02:36:16] Art Bell:  
+In P- P-A-H.
 
 [02:36:20] Caller 11 (Jerry):  
-A H
+P-A-H.
 
-[02:36:20] Art Bell:  
-P-A-H-R-U-M-P, R-U-M-P, Nevada, ZIP code 89041.
+[02:36:21] Art Bell:  
+R-U-M-P.
+
+[02:36:22] Caller 11 (Jerry):  
+R-U-M-P.
+
+[02:36:24] Art Bell:  
+Nevada, ZIP code 89041.
 
 [02:36:28] Caller 11 (Jerry):  
-Eight nine
-
-[02:36:30] Caller 11 (Jerry):  
-Zero four one
+89041.
 
 [02:36:31] Art Bell:  
-Dash four seven five five dash
+Dash 4755.
 
-[02:36:35] Caller 11 (Jerry):  
-Four
+[02:36:34] Caller 11 (Jerry):  
+Dash 4755.
 
-[02:36:35] Art Bell:  
-Seven five five. That's it.
+[02:36:38] Art Bell:  
+That's it.
 
 [02:36:38] Caller 11 (Jerry):  
 Okay. Thank you, Art.
@@ -1361,16 +1358,16 @@ Some of the stellar and currently the plans for it to land are somewhere in a de
 Figures.
 
 [02:39:53] Caller 13:  
-Where that could be? That
+Wonder where that could be?
 
 [02:39:54] Art Bell:  
-Figures. Probably.
+That figures. Pahrump, probably.
 
 [02:39:55] Caller 13:  
-You might get your chance to do what you've always wanted to
+You might get your chance to do what you've always wanted to do. Talk one in.
 
 [02:39:58] Art Bell:  
-Do. Talk one in. Yeah, you're right. You're absolutely right, and Tim Burton will probably do a movie about it.
+Yeah, you're right. You're absolutely right, and Tim Burton will probably do a movie about it.
 
 [02:40:05] Caller 13:  
 You might have to come out of retirement. I don't think it's going to come back to about 2006.

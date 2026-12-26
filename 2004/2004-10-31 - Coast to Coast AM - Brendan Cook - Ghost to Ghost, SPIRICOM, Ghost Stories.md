@@ -755,13 +755,25 @@ Well, this story was told by my grandfather. He told me many times when I was a 
 Right.
 
 [01:32:03] Caller 7 (Scott):  
-And so him and his friend were out, and they were doing whatever all night long, and they were on their way back to wherever they were staying. And he admits that they had a little bottle and they were drinking, and they had finished it and his friend threw it over this wrought iron fence into these bushes and so the horse is going along this road and this he said this figure came out of this area behind the fence physically walked through this wrought iron fence and up to the horse where the reins of the horse were and grabbed onto the reins of the horse now he said they were he was shocked because the horse was his words were the horse was going along at a pretty good clip but the man was walking normally the man brought the horse to a stop
+And so him and his friend were out, and they were doing whatever all night long, and they were on their way back to wherever they were staying. And he admits that they had a little bottle and they were drinking, and they had finished it, and his friend threw it over this wrought iron fence into these bushes. And-
+
+[01:32:20] Art Bell:  
+Mm-hmm.
+
+[01:32:21] Caller 7 (Scott):  
+So the horse is going along this road, and this- he said this figure came out of this area behind the fence, physically walked through this wrought iron fence and up to the horse where the reins of the horse were-
+
+[01:32:37] Art Bell:  
+Mm.
+
+[01:32:38] Caller 7 (Scott):  
+And grabbed onto the reins of the horse. Now he said they were- he was shocked because the horse was- his words were, "The horse was going along at a pretty good clip," but the man was walking normally. The man brought the horse to a stop.
 
 [01:32:53] Art Bell:  
-Yes
+Yes.
 
 [01:32:53] Caller 7 (Scott):  
-Came back to the carriage and passed he they thought he was going to grab the guy's his buddy's boot, but he what he did was he passed his finger through the boot, and he turned, walked back through the wrought iron fence, and just into the bushes, into the darkness, and was gone. They went back to where they were, told all of their buddies, and I guess they were laughed at. He said nobody believed them. Well, the very next morning, he had to take his friend to sick call. His friend got very sick. What happened was he got blood poisoning in that leg and that foot.
+Came back to the carriage and passed- he- they thought he was going to grab the guy's- his buddy's boot, but he- what he did was he passed his finger through the boot, and he turned, walked back through the wrought iron fence, and just into the bushes, into the darkness, and was gone. They went back to where they were, told all of their buddies, and I guess they were laughed at. He said nobody believed them. Well, the very next morning, he had to take his friend to sick call. His friend got very sick. What happened was he got blood poisoning in that leg and that foot.
 
 [01:33:32] Art Bell:  
 Ooh, really?

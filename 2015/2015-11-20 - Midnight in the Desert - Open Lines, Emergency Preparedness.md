@@ -244,10 +244,16 @@ Right.
 Yes, he's passed away. You know.
 
 [00:27:26] Caller 3 (Ryan):  
-Yeah, I know. Okay. But at the time, it was pretty hectic when you were over there and didn't have much time for follow-up. And I was just wondering if you could talk a little bit about Roger Leir and some of the things that he discussed on that show. Some of the things that he discussed on that show included a really incredible UFO sighting that he had shortly before he passed and
+Yeah, I know.
+
+[00:27:27] Art Bell:  
+Okay.
+
+[00:27:28] Caller 3 (Ryan):  
+And- and- but at the time there wasn't- there- it was pretty hectic when you were over there and didn't have much time for follow-up. And I was just wondering if you could talk a little bit about Roger Leir and some of the things that he discussed on that show that were- some of the things that he discussed on that show included a really incredible UFO sighting that he had shortly before he passed, and-
 
 [00:27:58] Art Bell:  
-Well rather than me trying to reconstruct that show you know those were copied by the pirates every single one of them went up there so you can find that and listen to it yourself
+Well, rather than me trying to reconstruct that show, you know, those were copied by the pirates. Every single one of them went up there, so you can find that and listen to it yourself.
 
 [00:28:12] Caller 3 (Ryan):  
 Right right but the I talked to him shortly before he passed and there was quite a few UFOs seen when he was over there but I just wanted to see if you could you know it's sort of sad to see somebody like that gone because

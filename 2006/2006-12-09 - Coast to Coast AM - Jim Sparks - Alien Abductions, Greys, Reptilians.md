@@ -100,7 +100,7 @@ Okay. Now when I was 16 years old, this is a very uncommon fear for a 16-year-ol
 The again. Back away from the phone. My question for you: I want to stop you and ask a question. Anyway, so get further away from the phone. Do you think that you had a screen memory, in essence, installed? It's kind of a false memory of what happened.
 
 [00:24:52] Caller 2:  
-I think that that would definitely be a possibility. But I was told that I was programmed, and I was told that I was programmed to kill myself and destroy myself in different ways. And that
+I think that that would definitely be a possibility. But I was told that I was programmed, and I was told that I was programmed to kill myself and destroy myself in different ways. And that this-
 
 [00:25:04] Art Bell:  
 Oh my God, why?
@@ -704,28 +704,28 @@ So so there were a couple of categories of greys, and the higher ones you're cal
 Yeah, the taller ones are the flesh and blood, so to speak. If it's flesh or if it's blood, like ours, I can't say. But the smaller ones that people talk about, like the ones that are three three and a half feet tall and so forth, in my experience, those are the little robots, the half biological and and they just obey commands if they're
 
 [01:33:02] Art Bell:  
-Gotcha
+Gotcha.
 
 [01:33:03] Jim Sparks:  
-Programmed so
+Programmed, so-
 
 [01:33:04] Art Bell:  
-All right. I, I don't want to miss this, Jim. I want to go back because you said as a reward at one point they let you play with gizmos
+All right. I don't want to miss this, Jim. I want to go back because you said as a reward at one point they let you play with gizmos.
 
 [01:33:12] Jim Sparks:  
-Yeah
+Yeah.
 
 [01:33:13] Art Bell:  
 In other words, some of their technical equipment.
 
 [01:33:15] Jim Sparks:  
-Yeah thought the thought activated technology intrigued me and see gosh you know this is eighteen years ago seventeen sixteen years ago Art and I'm seeing things develop now even like I was saying even 18 years ago that a time would come see I didn't even know what Windows was and all this stuff but you know I'd seen things akin to that, and I'm not saying we got that from them but just little hints of what we have today and we're talking eighteen years ago seventeen sixteen
+Yeah. Thought- the thought-activated technology intrigued me. And see, gosh, you know, this is eighteen years ago, seventeen, sixteen years ago, Art, and I'm seeing things develop now. Even like I was saying, even 18 years ago, that a time would come- see, I didn't even know what Windows was and all this stuff, but, you know, I'd seen things akin to that, and I'm not saying we got that from them, but just little hints of what we have today. And we're talking eighteen years ago, seventeen, sixteen.
 
 [01:33:42] Art Bell:  
-Right
+Right.
 
 [01:33:43] Jim Sparks:  
-But on one particular session, I did real well, so I got to play with. First thing they did was put something like a ball, a little ball, like a little bit bigger than a marble, on the table, and I was told that I could think whatever direction I want that ball to roll, and it would. And that's exactly what I did. So I looked at it. I wanted it to roll up, and it rolled up. I wanted it to roll down. It wasn't my brain power, okay? It was the fact that they can interact with the brain waves somehow. These the technology, and and then there's some field is created. And and and look, I'm not a scientist. You understand? I take as much as the science approach as I can as a novice scientist. In a sense, I've learned to be throughout all of this, but it's thought activated, and I thought the ball to roll forward, and it did, or down, right, and left. Then they always challenge you, always challenge you. You know, just as you're getting used to something, they got to throw something else out there to make it harder. So they took the ball away, and they put a cube. Now they wanted me to think the cube rolling end over end. That was harder to do. That took a lot more focus. That took a lot more concentration, and then the cube would go plop, plop, plop. You know, a lot slower in whatever direction. What was interesting though is I did have to keep a pretty much of a focus on whatever the object was because if I like turn my head for a second or blink for a second, it would sometimes fly across the table or fly off the table. So whatever field or whatever force they were using to make it move that caught your thoughts, if you didn't have your concentration right, you would lose it and the thing would just fly off the table. And then the third object they threw down there was a something that looked like a little pyramid, and they wanted me to roll or turn the pyramid end over end, you know, point over point, which was much more difficult than just flopping the cube, and of course was five times more difficult than rolling, you know, something that was a little bigger than a marble. So so when I say play with gizmos, that's some of the stuff that I was able to do. Now These this thing evolved to where I all they wanted to. I got to see some of their handiwork. I got to see when I was able to move around, but it. But they were doing things to lead me to a point to where I would not harm them. As those early years progressed, and they did experiments with whether I would kill things or not, or hurt things or not, if I had the chance to do so.
+But on one particular session, I did real well, so I got to play with- first thing they did was put something like a ball, a little ball, like a little bit bigger than a marble, on the table, and I was told that I could think whatever direction I want that ball to roll, and it would. And that's exactly what I did. So I looked at it. I wanted it to roll up, and it rolled up. I wanted it to roll down. It wasn't my brain power, okay? It was the fact that they can interact with the brain waves somehow. These the technology, and and then there's some field is created. And and and look, I'm not a scientist. You understand? I take as much as the science approach as I can as a novice scientist. In a sense, I've learned to be throughout all of this, but it's thought activated, and I thought the ball to roll forward, and it did, or down, right, and left. Then they always challenge you, always challenge you. You know, just as you're getting used to something, they got to throw something else out there to make it harder. So they took the ball away, and they put a cube. Now they wanted me to think the cube rolling end over end. That was harder to do. That took a lot more focus. That took a lot more concentration, and then the cube would go plop, plop, plop. You know, a lot slower in whatever direction. What was interesting though is I did have to keep a pretty much of a focus on whatever the object was because if I like turn my head for a second or blink for a second, it would sometimes fly across the table or fly off the table. So whatever field or whatever force they were using to make it move that caught your thoughts, if you didn't have your concentration right, you would lose it and the thing would just fly off the table. And then the third object they threw down there was a something that looked like a little pyramid, and they wanted me to roll or turn the pyramid end over end, you know, point over point, which was much more difficult than just flopping the cube, and of course was five times more difficult than rolling, you know, something that was a little bigger than a marble. So so when I say play with gizmos, that's some of the stuff that I was able to do. Now These this thing evolved to where I all they wanted to. I got to see some of their handiwork. I got to see when I was able to move around, but it. But they were doing things to lead me to a point to where I would not harm them. As those early years progressed, and they did experiments with whether I would kill things or not, or hurt things or not, if I had the chance to do so.
 
 [01:36:30] Art Bell:  
 In what way? How did they? How was that expressed?
@@ -1191,13 +1191,31 @@ Have a, have a healthy suspicion. And I got to see if if there were 360 degrees,
 Okay.
 
 [02:40:07] Jim Sparks:  
-I got to experience firsthand two or three of those degrees, and and so not only do I do my best to look at things as logically as possible, keep it with technology, don't sway to the left too far, don't sway to the right, and and I have a business perspective, and there's one area that I. I'm right as 100% certain. For example, that they do farm mammals and humans, just not hurt us. Farm, but for raw materials to create various types of worker beings. These things are seen. I've seen the worker beings with reptilians. I've seen the worker beings on board with Greys, and I've seen them on board with our us people. I've seen the worker beings with humans, and this is another type of. I don't know if they're aliens or what, but they. They're. I think other people refer to these these type as blondes or something to that effect, but I
+I got to experience firsthand two or three of those degrees. And so not only do I do my best to look at things as logically as possible, keep it with technology, don't sway to the left too far, don't sway to the right-
+
+[02:40:22] Art Bell:  
+Mm-hmm.
+
+[02:40:23] Jim Sparks:  
+And I have a business perspective, and there's one area that I'm- hundred- I'm right at 100% certain, for example, that they do farm mammals and humans, just not herd us, farm, but for raw materials to create various types of worker beings. These things are seen. I've seen the worker beings with reptilians. I've seen the worker beings on board with Greys, and I've seen them on board with our us people. I've seen the worker beings with humans, and this is another type of- I don't know if they're aliens or what, but they- they're- I think other people refer to these type as blondes or something to that effect, but I-
 
 [02:41:20] Art Bell:  
-Nordics maybe
+Nordics, maybe?
 
 [02:41:21] Jim Sparks:  
-Yes, that's what it is, and I I've seen, but I've had one or two little short glimpses and experience with them. But they look like people. But I've seen the little worker beings running tabs for them. But the point being is that that's an investment, meaning that the raw materials necessary to make these things, you know, this the Earth is one of the places for them to get this stuff. And so, like any other farmer, I don't mean to be so crude, but I'm just going to put it in basics. If if you're a farmer and you have cattle, if and you and your cattle on pasture, and that those cattle is that's your livelihood, that's your life, and if they get sick, you're going to want to tend to their health. If to their, but if the pasture becomes polluted or dirty, you're going to do what you can to fix it. And if worse comes to worse, you may collect the semen and the ova from the best breed, store it, and then take it to another pasture. So to speak.
+Yes, that's what it is, and I-
+
+[02:41:23] Art Bell:  
+Okay.
+
+[02:41:23] Jim Sparks:  
+I've seen- but I've had one or two little short glimpses and experience with them. But they look like people. But I've seen the little worker beings running tasks for them.
+
+[02:41:32] Art Bell:  
+Mm.
+
+[02:41:32] Jim Sparks:  
+But the point being is that that's an investment, meaning that the raw materials necessary to make these things, you know, this the Earth is one of the places for them to get this stuff. And so, like any other farmer, I don't mean to be so crude, but I'm just going to put it in basics. If if you're a farmer and you have cattle, if and you and your cattle on pasture, and that those cattle is that's your livelihood, that's your life, and if they get sick, you're going to want to tend to their health. If to their, but if the pasture becomes polluted or dirty, you're going to do what you can to fix it. And if worse comes to worse, you may collect the semen and the ova from the best breed, store it, and then take it to another pasture. So to speak.
 
 [02:42:21] Art Bell:  
 Well, and occasionally a crop gets completely ruined and you plow it under. I'd rather not think about that one.

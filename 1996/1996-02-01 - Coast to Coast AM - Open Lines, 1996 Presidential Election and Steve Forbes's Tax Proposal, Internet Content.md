@@ -3615,19 +3615,31 @@ I mean,
 After all, sir. After all, look, if somebody disliked you politically, they could come after you with the IRS, the FBI, the ATF, and a million other agencies.
 
 [02:53:22] Caller 35:  
-Yeah, but with the IRS, I know that my taxes-I don't cheat on my taxes. I have records. I have an accountant that takes care of the stuff for me. I know that they can audit me, but
+Yeah, but with the IRS, I know that my taxes-I don't cheat on my taxes. I have records. I have an accountant that takes care of the stuff for me. I know that they can audit me, but-
 
 [02:53:32] Art Bell:  
-They're not
+And-
 
 [02:53:32] Caller 35:  
-Going to find
+They're not going to find anything wrong.
 
-[02:53:32] Art Bell:  
-Anything wrong. And, sir, as an internet provider, you can show that you did due diligence-due diligence in trying to prevent the passage of pornography. You did the best you could under those circumstances. They are not going to prosecute you. And
+[02:53:33] Art Bell:  
+And, sir, as an internet provider, you can show that you did due diligence-due diligence in trying to prevent the passage of pornography.
+
+[02:53:45] Caller 35:  
+I- I-
+
+[02:53:45] Art Bell:  
+You did the b- you did the best you could, and under those circumstances they are not going to prosecute you. And it's-
 
 [02:53:50] Caller 35:  
-it's-I believe that's a lot harder to prove and a lot less cleaner of a situation than with paper-numbered tax records.
+Well-
+
+[02:53:51] Art Bell:  
+It's-
+
+[02:53:51] Caller 35:  
+I believe that's a lot harder to prove and a lot less cleaner of a situation than with paper-numbered tax records.
 
 [02:53:57] Art Bell:  
 All right. All right. Thank you. We've got to leave it there. I sympathize with your position, but I don't agree with you. I think that in America we do have certain moral standards, and one of them happens to be that we do not pass child pornography. It is against the law to do so through the mails, and should be against the law to do so over the internet. We do not pass pornography to children, and I think it ought to be against the law to do so. I don't have a problem with it.
@@ -3739,22 +3751,31 @@ Possibly so, but there are the thing about it is I've read a lot about this part
 Right.
 
 [03:00:14] Caller 37 (Mark):  
-And and so
+And- and-
 
 [03:00:15] Art Bell:  
-What they do that on telephone now.
+So what? They do that on telephone now.
 
 [03:00:16] Caller 37 (Mark):  
-Well, I know I heard you talking about that the other day. It's true. The thing about it is is that most of the people on the net what they really look at this as is is a further erosion of privacy, and for not really a good reason because like there's only been in the last 10 years something like about eighty five successfully prosecuted cases against people who've actually been surveil had surveillance on them through
+Well, I know. I heard you talking about that the other day.
+
+[03:00:20] Art Bell:  
+It's true.
+
+[03:00:20] Caller 37 (Mark):  
+But the thing about it is, is that most of the people on the net, what they really look at this as is a further erosion of privacy, and for not really a good reason, because, like, there's only been in the last 10 years something like about eighty-five successfully prosecuted cases against people who've actually been surveil- had surveillance on them-
 
 [03:00:49] Art Bell:  
-Wiretaps
+Yes. Mm-hmm.
 
-[03:00:50] Unknown Speaker 8:  
-Yes
+[03:00:49] Caller 37 (Mark):  
+Through wiretaps.
+
+[03:00:50] Art Bell:  
+Yes.
 
 [03:00:50] Caller 37 (Mark):  
-And and there's there's just got to be a better way. And I, you know, I, I don't want to just debate it, but I mean, I just see both sides of the situation where a lot of people feel like that this particular bill is improperly written. It's too vague in a lot of ways. It gives a lot more.
+And- and there's- there's just got to be a better way. And I, you know, I don't want to just debate it, but I mean, I just see both sides of the situation where a lot of people feel like that this particular bill is improperly written. It's too vague in a lot of ways. It gives a lot more-
 
 [03:01:10] Art Bell:  
 Look, sir, in every area of society, laws that apply to pornography and children are vague. Of necessity, they are vague. A supreme, wait a minute. A Supreme Court justice even said, "I'm not exactly sure how to define pornography, but I know it when I see it."
