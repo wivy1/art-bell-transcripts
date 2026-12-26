@@ -3700,7 +3700,7 @@ That's right.
 They had a thing on Nightline. Did you are you realize about the Mir subsidies?
 
 [03:10:31] Art Bell:  
-Yes,
+Yes.
 
 [03:10:32] Caller 40 (Josie):  
 He was very defensive in his posture. I kind of think that's a good question.

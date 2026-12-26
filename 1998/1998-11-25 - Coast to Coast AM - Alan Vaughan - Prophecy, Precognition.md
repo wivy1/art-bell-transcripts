@@ -979,7 +979,7 @@ I think I knew it was going to happen.
 It's a spectrum of experience. It goes from one side to perceiving things completely outside of you, that the actors of someone that has nothing to do with you, or like my dream of Robert Kennedy being assassinated.
 
 [01:17:01] Art Bell:  
-Yes,
+Yes.
 
 [01:17:01] Alan Vaughan:  
 I had nothing to do with it. I felt guilty afterwards. But then going over to the right side of the spectrum, where you are praying for something to happen, you are exerting tremendous energy. And you do make it happen, and you're predicting it. Everybody knows about this, sort of.

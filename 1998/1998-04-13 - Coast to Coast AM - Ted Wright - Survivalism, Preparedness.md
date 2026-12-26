@@ -1379,7 +1379,7 @@ Put out the fires in Indonesia.
 That's correct.
 
 [01:41:18] Ted Wright:  
-Yes,
+Yes.
 
 [01:41:19] Art Bell:  
 They actually claim that now. Whether they're going to do it, whether they've tried to do it, I don't know.

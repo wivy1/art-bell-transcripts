@@ -210,7 +210,7 @@ Really?
 And this is really interesting. This came up in a the group that monitors spectrum assignments for the Department of Commerce that was dealing with the HAARP issue specific mentions that in one of their letters and you know and it's kind of interesting because I raised the question to a scientist and part of our research. He says you know wouldn't it make sense that if you you know so so above so below and in this case the reverse? And he said no. He didn't think that that would be the case. However, the whole idea of pumping in this amount of energy, Who knows what's going to happen? We've never done it before, so he didn't say absolutely not. He just said remain remains to be seen. But we don't know what's going to happen when you start pushing this kind of energy into this system, and we really don't know that much. We think we do, but you know, every few years they discover a little bit more. I mean, more recently in terms of atmospheric research, we have the blue sprites, red sprites that they discovered that are sort of at cloud tops during lightning storms.
 
 [00:51:03] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:51:04] Nicholas J. Begich:  
 And this is a new phenomenon. We didn't even know existed. In fact, it was discovered by the same geophysical institute that's dealing with this HAARP project right now. So you know, we really don't understand the full mechanism of the planet, and to think we do and to think we can get away with pumping in energy, we might get lucky, but then again, we might not. In our whole position on this project is this isn't something we can toy with. This is not a good time to be toying with a system that's already demonstrating huge, unprecedented releases of energy.

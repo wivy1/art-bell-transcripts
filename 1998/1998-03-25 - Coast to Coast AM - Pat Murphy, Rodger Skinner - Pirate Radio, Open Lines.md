@@ -190,7 +190,7 @@ Yeah.
 It was a secondary service. Well, back in 1980, when I applied for the license, the only way I could get bumped would be if a existing TV station were to move from one tower to another, and I became short spaced.
 
 [00:10:37] Art Bell:  
-Right,
+Right.
 
 [00:10:37] Rodger Skinner:  
 It was very unlikely, and I was willing to take that risk.
@@ -3008,7 +3008,7 @@ Some of it you could.
 A lot of it, in other words, Rush was saying things that even Howard couldn't say.
 
 [02:28:11] Pat Murphy:  
-Yes,
+Yes.
 
 [02:28:11] Art Bell:  
 I see.

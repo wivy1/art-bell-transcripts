@@ -577,7 +577,7 @@ All right. Hold it right there. I thought we could do this a little faster, but 
 Right, I got him back in my car.
 
 [00:36:05] Art Bell:  
-Right,
+Right.
 
 [00:36:05] Jonathan Reed:  
 I drove home to my house. It was about an hour, hour and fifteen minutes away.

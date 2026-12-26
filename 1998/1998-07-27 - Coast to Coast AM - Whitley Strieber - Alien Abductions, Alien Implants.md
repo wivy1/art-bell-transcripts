@@ -2258,7 +2258,7 @@ And the principle of least action would mean that no matter how hard the time tr
 Well, that's one thought. Another is, of course, there is. We discussed earlier the possibility of multiple dimensions.
 
 [02:25:40] Whitley Strieber:  
-Yes,
+Yes.
 
 [02:25:40] Art Bell:  
 And it may well be that if you were able to kill, you know, the classic paradox thing, if you were able to say kill your father, then you might suddenly not exist in one dimension, but you would continue to exist in another.

@@ -482,7 +482,7 @@ All right. Well, what's going on in this country? I mean, Pons and Fleischmann a
 So what's going on is that there's one very promising device out right now, and it's called the Patterson Power Cell.
 
 [01:02:20] Art Bell:  
-Right,
+Right.
 
 [01:02:20] Gerald Celente:  
 And what he's doing is he's neutralizing radioactive material in a matter of hours that would normally take billions of years to happen on its own.

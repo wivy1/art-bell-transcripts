@@ -121,7 +121,7 @@ No, no little puffs of smoke rising from Scientology headquarters or anything. I
 No, it's funny you mentioned that. I guess not. You know, it's just we're hardworking folks, and you know, we recognize that. No, I see what you're saying. No, I when you said the puffs of smoke, you know, I live here in L.A. and we've had riots and everything else and earthquakes. And I, for a second, I just shifted my attention. But I see what you're saying. No, there's no papal bull there. There's no no such thing. It's not a not something like that. I missed the humor for a second, but no, no, no. People who are in Scientology hold positions of trust based on their competence and their long long years of service.
 
 [00:14:02] Art Bell:  
-Okay,
+Okay.
 
 [00:14:03] Heber Jentzsch:  
 But it's not something where you know there's some sort of. I mean, I'm very direct. It's not a divine appointment or something like that. No.

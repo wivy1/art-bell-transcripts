@@ -64,7 +64,7 @@ Just listen to that.
 It was, sir, sir. It was a setup in a way because they put Pat Buchanan in there as the alternative to Bob Dole, and he was just too far out on the edge on too many things, and so the choice became easy or difficult depending on how you want to look at it. But it became Bob Dole.
 
 [00:26:14] Caller 1 (Stu):  
-Yeah,
+Yeah.
 
 [00:26:15] Art Bell:  
 That's how it happened.
@@ -787,7 +787,7 @@ I made a conditional statement last night. I said they, meaning the military, wo
 I don't know.
 
 [01:04:42] Caller 12:  
-Okay,
+Okay.
 
 [01:04:43] Art Bell:  
 I have no idea.

@@ -1745,7 +1745,7 @@ How high up were they?
 Well, I thought it was a low ceiling that night because I live off a main thoroughfare, and it's well lit, and you know, it was like an orange sky that night.
 
 [02:35:58] Art Bell:  
-Yes,
+Yes.
 
 [02:35:58] Caller 16 (Craig):  
 And so I thought that the ceiling was kind of low, and so I estimated that they were the size of a regular military jet.

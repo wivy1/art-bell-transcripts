@@ -644,7 +644,7 @@ Oh, yeah, that's not an implant. No, that was a fragment from the 1897 Aurora sp
 All right, Doctor Mack removed or had removed an implant, which I've had on my website for probably a better part of a year now.
 
 [01:19:28] Jim Marrs:  
-Right,
+Right.
 
 [01:19:28] Art Bell:  
 And we've got electron microscope photographs of this implant, and it looks very much like something biological itself.

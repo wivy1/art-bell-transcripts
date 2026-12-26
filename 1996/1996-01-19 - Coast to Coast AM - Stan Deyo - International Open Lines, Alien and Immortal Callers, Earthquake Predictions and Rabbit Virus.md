@@ -1229,7 +1229,7 @@ East coast of Trinidad, and you were dragging these devices behind you, measurin
 Yeah, it's called a thermistor V-fin. It looks like a. It's a big fiberglass thing, about eight feet wide. Looks kind of like a big yellow fiberglass kite, and it flies under the water, taking a continuous measuring of salinity, temperature, and depth, and that information is sent up to calibrate the computer so that the sound signal that we send down sends up accurate information. Anyway, this thing came flipping up to the surface with all kinds of alarms going off, and everybody ran up on the bridge. I happened to be on watch at this time. I just relieved the mate, and it was just getting dark. The sun had set and was starting to get dark, so we were moving at about three and a half knots towing all this stuff.
 
 [01:24:44] Art Bell:  
-Right,
+Right.
 
 [01:24:45] Caller 10 (John):  
 And about the time that the array of transducers, transponders, I should say, passed over the place where the thermistor had come up. The whole sea lit up back there.
@@ -3234,7 +3234,7 @@ That's a very useful ability.
 Well, unfortunately, it doesn't happen enough. But and she also knows I work as a machinist, and everything in a machine shop wants to cut you or kill you.
 
 [02:47:24] Art Bell:  
-Yeah,
+Yeah.
 
 [02:47:24] Caller 29 (Matt):  
 And she'll be able to tell when I get hurt, if I get you know anything that's extremely painful, like you know large lacerations that require stitches.

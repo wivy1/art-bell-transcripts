@@ -110,7 +110,7 @@ M2. All checking accounts. It's interesting. The phenomenon today. People were j
 Well, before today, what was the shape of the market? I viewed it as oversold, and I thought that any little excuse, whether it was inflation, some new comment by Mr. Greenspan, whatever it would be, any little thing would trip it and start it.
 
 [00:17:01] Andrew Gause:  
-Right,
+Right.
 
 [00:17:01] Art Bell:  
 And that's the condition I thought it was in. And so Asia is certainly a problem, but it's not the whole problem.

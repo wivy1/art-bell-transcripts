@@ -1233,7 +1233,7 @@ There used to be - again, sticking with my dark theme this evening - there used 
 No, I never said it was, Art, and in part that may well be that we're so many of people today have grown up with all of the violence on the media, and also the sort of comic book-like characteristic of death, and it's become sort of common. And the other thing is that most people don't have real death in their families anymore. Very often, that's a strange thing. We all used to live with our grandparents growing old and dying in our house.
 
 [01:44:33] Art Bell:  
-Yes,
+Yes.
 
 [01:44:34] Chet Snow:  
 And we don't do that anymore.

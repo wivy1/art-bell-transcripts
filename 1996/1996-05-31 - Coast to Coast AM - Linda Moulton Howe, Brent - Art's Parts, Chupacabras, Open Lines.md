@@ -445,7 +445,7 @@ We would love to do that, wouldn't we?
 Yeah, and in terms of the bats, because there's a great deal of confusion about bats, they would be like small furry animals with these strange bat-like wings. They all have fur or hair on their head, and when you go to the photograph, you can see that whatever that is, it's a smooth, slick skin.
 
 [00:55:46] Art Bell:  
-Yes,
+Yes.
 
 [00:55:46] Linda Moulton Howe:  
 And that's one of the reasons why it is definitely not anything in the bat category.

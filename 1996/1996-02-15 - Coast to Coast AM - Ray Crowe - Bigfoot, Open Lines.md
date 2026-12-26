@@ -54,7 +54,7 @@ Well, as a matter of fact, there's some scientist. It's a wire story that is now
 Uh-huh. Well, yes and no. The problem with this is the fellow that selected the hair was on Good Morning America once and said that he faked tracks, and so that you know we immediately wonder. Well, I wonder where the hair came from. He submitted some hair once before that turned out to be synthetic fibers.
 
 [00:09:48] Art Bell:  
-Right,
+Right.
 
 [00:09:48] Ray Crowe:  
 And so you know we're just holding our breath. You know we'll wait and see. You know even the worst drunk hoaxer, drug addict, whatever, could see a Bigfoot and could find Bigfoot evidence. So you know we're not writing him off completely, but we're keeping a pretty jaundiced eye on him.

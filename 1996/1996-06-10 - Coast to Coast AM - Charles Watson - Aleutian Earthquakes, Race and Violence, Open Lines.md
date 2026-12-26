@@ -210,7 +210,7 @@ Someone sent me. Oh, I know what it was. I remember now. Somebody sent me a piec
 Yeah, there was a creep meter, and creep meters are they measure the soil displacement across the fault. You know what's happening in the near surface, the real you know, like 10 meters or so, Thirty top thirty feet, and usually this moves right after rainstorms. You know, you wet the ground; the ground gets wet, and then the friction gives way, and it kind of surges maybe a centimeter or two.
 
 [00:15:13] Art Bell:  
-Sure,
+Sure.
 
 [00:15:14] Charles Watson:  
 I mean a centimeter surge really isn't a whole lot, but what happened was is there was something like 17 centimeters that surged during a brief two to three week period down near South Fremont someplace. I forget exactly where, but it was oh something like 2,000% over normal, and people got kind of concerned. There, one one report said that a utility line a a water water line was fractured during this surge.

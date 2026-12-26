@@ -1292,7 +1292,7 @@ Well, Fritz, this was a comedy, of course. I mean, it was so bad, it was a comed
 I mean, you really explained it nicely in your opening statement how ridiculous and how it sounded, and how they put this colonel up there. And I saw him 20 minutes ago again.
 
 [01:45:41] Art Bell:  
-Yeah,
+Yeah.
 
 [01:45:41] Caller 18 (Fritz):  
 And it's just a joke worldwide. They will get more attention than they really realized.

@@ -470,7 +470,7 @@ Exactly.
 But let's face it, facts, folks. The facts are that that an awful lot of the abduction syndrome describes intense interest in human reproduction.
 
 [00:54:07] Pamela Stonebrooke:  
-Absolutely,
+Absolutely.
 
 [00:54:07] Art Bell:  
 It actually many times women who tell the whole story tell of children that have been the product of a relationship with one of them.

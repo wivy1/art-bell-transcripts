@@ -434,7 +434,7 @@ So in 30 years, by 2000-2001, we will have our genes mapped. When will we be abl
 Probably another 10 to 15 years after that time. By say 2000, 2010, 2015, 2020, at the very latest, we will have reliable methods to actually reset our genetic endowment. There are the very beginnings of this technology. These gene therapies available today, and they're being used experimentally in people who have diabetes and muscular dystrophy and some other genetic diseases. But the tools to actually go in and reset the genes specifically to optimize your metabolism, those technologies are probably about 20 years out.
 
 [00:48:30] Art Bell:  
-Okay,
+Okay.
 
 [00:48:30] Ronald Klatz:  
 Maybe a little bit less. You know, I'm always you know I say things that sound pretty extreme, but in my history, I was the former medical editor of Longevity Magazine. I don't know if you remember that or not.

@@ -510,7 +510,7 @@ Well, intuitively reading through them in the remote viewing process. What I'm a
 We have never been able to do that. Our Soviet counterparts, the KGB team known as the Extra Sensors-that was the Russian term-they attempted to they attempted those kinds of things, mostly unsuccessfully. They tried to stop hearts by experimenting with frogs, stopping frogs' hearts, and attempting to move up and up the ante, but they were fairly unsuccessful. We never attempted anything like that, and as far as I know, we wouldn't be able to do it. I would not engage in that kind of thing.
 
 [00:58:55] Art Bell:  
-Okay,
+Okay.
 
 [00:58:55] Edward A. Dames:  
 It's a passive act; it collects information and downloads it very accurately.

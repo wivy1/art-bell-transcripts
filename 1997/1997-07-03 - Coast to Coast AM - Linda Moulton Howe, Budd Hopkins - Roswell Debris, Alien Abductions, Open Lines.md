@@ -2188,7 +2188,7 @@ About like a horse head. I don't know. It could be. I don't know. You know, I've
 I've heard that, but then I've heard other things too. Yeah. And I'm, you know, I mean, there have been things said. Let's face it, we have an allegation that Zahi, and it would have to involve Zahi, is proceeding with a secret dig from the king's to the queen's chamber, which would be a very serious thing if true.
 
 [02:52:36] Caller 26 (Brian):  
-Oh yeah,
+Oh yeah.
 
 [02:52:36] Art Bell:  
 And we've had other occasions to comment on Zahi, and not once can I recall was it necessarily or particularly favorable.

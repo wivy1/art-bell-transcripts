@@ -843,7 +843,7 @@ President Clinton recently announced that all children shall be vaccinated by th
 I'm horrified. I'm absolutely horrified. You have to be a fool not to open your eyes. You know, I'm offering people your show here tonight. I acknowledge you for hosting it. Is providing people with a flashlight to go through a very, very dark night. You can, as a listener, you can take this information and throw it out and not think anything of it, and you know you're welcome to walk into the darkness alone, or you can open your eyes to the facts. See the whole population control agenda has been furthered by the Rockefeller military medical industrial complex, and that the vaccines see that 1976 1974 experimental vaccine that I told you about earlier most plausibly brought AIDS to the world.
 
 [01:08:31] Art Bell:  
-Yes,
+Yes.
 
 [01:08:31] Leonard G. Horowitz:  
 That was produced by Merck Sharp & Dohme Laboratories in cooperation with the Food and Drug Administration, the Centers for Disease Control, and the National Institute of Allergy and Infectious Diseases. These are the same people that are promoting massive inoculation programs. They have known. We have documented facts obtained through some of it through the Freedom of Information Act that knew that these vaccines were contaminated, and they still know that these vaccines are contaminated. So you have to begin to wonder what is the agenda? It's only it's either money.

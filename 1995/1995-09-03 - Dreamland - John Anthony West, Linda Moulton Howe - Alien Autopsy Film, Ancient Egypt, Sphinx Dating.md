@@ -366,7 +366,7 @@ Well, the question, of course, is even if we are evolving, is it towards some so
 Hard to say, you know. Look, we're now just in the process of I think, you know, I think demonstrating that there was, for lack of a better word, call it Atlantis. I mean, there was a high civilization that went down. Now, why it went down, that it went down cataclysmically, I think that's pretty well demonstrated in two books in particular recently. by Graham Hancock, Fingerprints of the Gods, that big bestseller in England and Canada and doing very well over here. It came out about a month ago.
 
 [00:47:03] Art Bell:  
-Yes,
+Yes.
 
 [00:47:03] John Anthony West:  
 And that collects all of the information about when and where and how this happened. And then another book by two Canadian researchers, Rand and Rose Flem-Ath, called When the Sky Fell, which is out in Canada, and we'll be out here shortly. In fact, and they basically take the work of Charles Hapgood, who was a historian of science, who developed a theory called crustal shift, which, without going into a long song and dance, explains geologically and physically, or geophysically, what was responsible for this terrific cataclysm around the time Plato said it happened, about 9,600 B.C. And this was a theory that basically fell through the cracks. I mean, nobody paid much attention to it, though Hapgood somehow or another got into a into an interesting correspondence with Einstein at the time, shortly before Einstein's death. And Einstein thought that this was very plausible, difficult to prove, but you know that it was a well argued theory, and even with Einstein's imprimatur upon it, it simply fell through the cracks.

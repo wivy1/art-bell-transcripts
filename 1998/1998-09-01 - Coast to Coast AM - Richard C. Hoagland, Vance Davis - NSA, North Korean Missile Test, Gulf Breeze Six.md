@@ -1019,7 +1019,7 @@ In your case, Vance, what the hell difference would it make? I mean, if you can 
 That's where my attitude and my view of things, doing research over the past eight years, in the past three years, forming a company and late lately in the corporation. Yes, I have a policy that that I have always tried to follow, Art, and that is honesty, integrity, and truth. I believe in freedom of choice, and some people are not letting the public or letting certain people know that there are choices out there, and there's a perception of doom and gloom when all that can be when the people that live and work and give the government their hard-earned money have the right to make changes and demand truth. I mean, NSA was set up with their money. The intelligence community was set up with their money. Yet it's the most secretive organization, among other. Like you call the ABC government, okay, is what we call it. That's money that's from the taxpayers.
 
 [01:02:01] Art Bell:  
-I know,
+I know.
 
 [01:02:03] Vance Davis:  
 And we aren't told about them.

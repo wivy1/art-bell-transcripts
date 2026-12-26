@@ -1958,7 +1958,7 @@ You'd come back a vegetable, minus several very important organs. Or look, there
 Like I said, I do believe that there are. I'm just, you know, not really sure if they have been here or they haven't. But I've been on your web page and I've seen the like the Pleiadians and all that kind of stuff.
 
 [01:56:17] Art Bell:  
-Yes,
+Yes.
 
 [01:56:18] Caller 25:  
 I, you know, that's you know kind of all I've seen is a computer picture. So you know, nothing really you can say about that.

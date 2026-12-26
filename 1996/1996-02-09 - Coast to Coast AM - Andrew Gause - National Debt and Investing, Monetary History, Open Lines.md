@@ -280,7 +280,7 @@ In other words, they'd commit suicide.
 Exactly, and that's the way our forefathers intended. In other words, okay, you're the wise congressman. If you're going to authorize the creation of twice as much money as there currently exists, then the inflation is going to be felt on your watch. We're not going to allow you to issue bonds and then sell the bonds to the you know. Think about it: a bank that creates the money to buy the bonds, so that locks in the children and the grandchildren to the debt.
 
 [00:19:12] Art Bell:  
-Sure,
+Sure.
 
 [00:19:12] Andrew Gause:  
 They don't have a voice in it, and the political implications of creating that debt are not felt for 10 or 20 years.

@@ -152,7 +152,7 @@ Part of that thought piece was the suggestion that the public, even scientists, 
 Well, the report, in fact, said a number of things about the possible discovery of life and what what it what it might mean here on the earth to both to scientists and to the general public.
 
 [00:17:59] Art Bell:  
-Yes,
+Yes.
 
 [00:18:00] Don Savage:  
 And they covered a wide range of things. You know, saying that they're in some places. It depends on the cultures that you're talking about, but they would handle that kind of news in different ways.

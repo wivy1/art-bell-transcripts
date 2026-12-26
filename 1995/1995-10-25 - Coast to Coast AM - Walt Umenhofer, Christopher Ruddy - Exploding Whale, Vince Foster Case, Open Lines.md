@@ -1207,7 +1207,7 @@ Yes, huh? KSFO.
 Yes, sir. KSFO, KSRO, and boy, a whole bunch of others out here. You know, this is getting really, really interesting, and it's really funny to hear how people like Charlie squirm and twist and try to stay out of the way of the wind, even though they're up on the roof, you know it's. We talked last night about how we could grow brain for him, like that mouse was growing an ear for somebody.
 
 [01:40:40] Art Bell:  
-Yeah,
+Yeah.
 
 [01:40:41] Caller 12 (Rittmeister Gerhard):  
 I think we would need something larger than a mouse, like maybe a nice big fat rat or a possum, perhaps. But now there's little Betsy crawling on my back here. You hear little meow? Every time I get on the phone, this cat really wants to get close with me for some reason.

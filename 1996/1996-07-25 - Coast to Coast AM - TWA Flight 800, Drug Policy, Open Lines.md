@@ -3652,7 +3652,7 @@ Well, I would enjoy seeing that photograph if you want to pass it along.
 Oh, sure, I could do that.
 
 [02:50:45] Art Bell:  
-Sure,
+Sure.
 
 [02:50:45] Caller 45 (Kurt):  
 I'll get it on to you.

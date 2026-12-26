@@ -1259,7 +1259,7 @@ Of course.
 And I said in some of my interviews, leave the government alone; it'll cover itself up. You know, and that's true. That's what happened. That happened on my POW reports, missing POWs I sent from Japan. Kissinger, even and Scowcroft said that those reports didn't exist. Yet they were there. We found them later. They just people didn't want to do anything with them. When you touch UFOs, people run and hide for some reason.
 
 [01:33:02] Art Bell:  
-I know,
+I know.
 
 [01:33:03] Philip J. Corso:  
 And I guess it's still going on because I've been attacked. Minor attacks, all nothing of any consequence, and even Whitley Strieber, you know, the man of Communion.

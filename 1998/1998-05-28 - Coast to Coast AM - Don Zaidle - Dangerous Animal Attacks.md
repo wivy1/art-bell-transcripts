@@ -2069,7 +2069,7 @@ That's just instinctive.
 Yeah, vacuum cleaners too.
 
 [02:25:13] Don Zaidle:  
-Yeah,
+Yeah.
 
 [02:25:13] Art Bell:  
 But there really are stories of particularly dogs that have done things that go far beyond or seem to go far beyond instinctual to protect their owners to save their owners that kind of thing.

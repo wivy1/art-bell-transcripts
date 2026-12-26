@@ -44,7 +44,7 @@ I have to say it real fast.
 Yeah, that's right. $32 million. Oh my God. what? Yeah, I saw the piece on 60 Minutes a few weeks ago.
 
 [00:03:27] Willie Nelson:  
-Yeah,
+Yeah.
 
 [00:03:27] Art Bell:  
 And it was good, by the way. Did you enjoy doing that?
@@ -236,7 +236,7 @@ Well, what I'm asking is, how do you fit good work into 200 shows a year?
 Well, I try to do a better show tonight than I did last, and tomorrow night I'll try to do a better one than I did tonight. And each town, it's different. Each show is different. You got a different crowd.
 
 [00:19:20] Art Bell:  
-Yeah,
+Yeah.
 
 [00:19:20] Willie Nelson:  
 You're in a different mood. Everyone on the stage is a you know a different person or 24 years older. So everybody's different. So in order to get back to exactly where you were, close to where you were the night before, it requires-you know-it's a challenge. So, every day is a challenge to do as good as you can do.

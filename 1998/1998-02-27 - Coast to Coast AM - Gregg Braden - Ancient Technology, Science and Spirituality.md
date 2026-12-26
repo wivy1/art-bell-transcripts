@@ -1384,7 +1384,7 @@ Will this only benefit the next generation of humans, or will this be of any ben
 This is the key. There's actually an article in the San Jose Mercury News of a 12-year-old boy, and this is the researcher's own words that reprogrammed his own DNA to change his broken DNA that were giving was giving him a rare blood disorder they didn't know what to do with. He changed that, and they said he reprogrammed it on the fly from within. It's like an operating system on a computer repairing its own application programs. I believe the answer is yes, and this is why when I heard Dateline Wednesday night, and they were talking about all of these chemical and biological possibilities, and how we could never inoculate ourselves against each one of them individually, and what I believe-I don't think this is an excuse, and I'm certainly not justifying what's happening. I believe we have the capability within us to turn these codes on and render that kind of warfare render it useless. That's because whatever is happening in our world out there, we have to reconcile it within our bodies in here. That's what the ancient traditions were so focused on-a code of conduct. They called it compassion, and it's interesting how compassion now is being viewed as a vibratory technology that allows us to program the chemicals in our bodies to give us life.
 
 [01:44:27] Art Bell:  
-Okay,
+Okay.
 
 [01:44:28] Gregg Braden:  
 That's exciting for me.

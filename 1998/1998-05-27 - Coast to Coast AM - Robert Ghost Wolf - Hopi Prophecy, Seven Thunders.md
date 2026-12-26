@@ -1646,7 +1646,7 @@ A lot of strange formations that were not normally formed.
 Right. And we had some pictures up the last time you were on the program on the website. And thank you, bless you. You kept your word and you sent me copies of the photographs. And I rescanned one of them. I take it you've been up there and had an opportunity to see the rescan.
 
 [02:31:21] Robert Ghost Wolf:  
-Yes,
+Yes.
 
 [02:31:22] Art Bell:  
 And a lot of people have been asking about it. And if they go up there tonight, right now, to my website, sometime between tonight tomorrow, I assume it'll be up for 24 hours easily.

@@ -2636,7 +2636,7 @@ Well, you know, I was in L.A. not very long ago at all, and it looked just as sm
 Yeah, but this stuff here is, you know, they're claiming, you know, they're trying to blame boats and jet skis and stuff.
 
 [02:39:21] Art Bell:  
-Yeah,
+Yeah.
 
 [02:39:21] Caller 25:  
 But in water sources where there never has been any jet skis or boats, that stuff is showing up.

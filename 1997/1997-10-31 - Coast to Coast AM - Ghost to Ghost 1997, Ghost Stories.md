@@ -2491,7 +2491,7 @@ So anyway, what have you for us?
 Well, I was hoping you can help me with some. When I was seventeen, right before I went to military, I went to visit my grandfather, say goodbye, and I was asleep in my uncle's room. It was pitch black because he's on the mountain side, and he had windows boarded up from the rocks sliding down through it. And I woke up tingling all over; had a tingling sensation.
 
 [04:10:09] Art Bell:  
-Yes,
+Yes.
 
 [04:10:10] Caller 29:  
 And it woke me up, and I noticed something at the foot of my bed.

@@ -1609,7 +1609,7 @@ That's right.
 I dealt with this subject here again, as Art can check in my bibliography, back in the '60s when I wrote Worlds Before Our Own, and I've, we've gone to Peru, we've gone here, we've gone there, we've seen the various rocks and so forth. There does, I mean, it is a viable hypothesis that our species could have received some help along the way.
 
 [02:24:48] Art Bell:  
-Indeed,
+Indeed.
 
 [02:24:49] Brad Steiger:  
 But that does not preclude, and in my opinion, and I emphasize this, in every one of the books where I deal with this, and I've dealt with this in about six books, it does not preclude in any way God with the big G. So I don't think you need to spin your wheels. I think you need to accept this as one person's truth that was shared with you. If it feels right to you, fine. If not, reject it or question it or examine it.

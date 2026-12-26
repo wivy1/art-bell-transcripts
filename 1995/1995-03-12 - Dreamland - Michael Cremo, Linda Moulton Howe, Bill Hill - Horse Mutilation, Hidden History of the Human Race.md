@@ -537,7 +537,7 @@ Right?
 Because the geologist can tell them how old the strata of the Earth were in which those things were found. So they called in Virginia Steen-McIntyre of the U.S. Geological Survey.
 
 [00:51:15] Art Bell:  
-Yes,
+Yes.
 
 [00:51:15] Michael Cremo:  
 And she and three of her colleagues dated that site with four different methods, and each of the methods gave an age of about 250,000 years, which is unusual for two reasons. First of all, no human beings should have been in existence 250,000 years ago, anatomically modern human beings like us.

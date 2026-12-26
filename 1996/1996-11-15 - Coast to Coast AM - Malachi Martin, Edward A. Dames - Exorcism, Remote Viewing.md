@@ -1124,7 +1124,7 @@ Well, we did talk about politics earlier.
 Yes, we did. Yes, I know. I know. Well, that's ben trovato, as they say. That's a well-chosen remark. But it's never. No pope has ever said that, and therefore we will increase and multiply and have more Catholics than dominate the population of the world. I've not found that, but it's no shibboleth, chiefly because Catholics used to have orphanages, and with pregnant young pregnant women who were unmarried, they would adopt the child.
 
 [01:40:27] Art Bell:  
-Yes,
+Yes.
 
 [01:40:28] Malachi Martin:  
 And there has been many there have abuses in that regard. By the way, there was a recent 60-minute program on that, which was dreadfully distressing. The lengths to which they went in order to get the babies that were conceived illegitimately, as they used to say in those days. So, that's where I stand on the matter. I do not think that any invasion of that serves finally the glory of God.

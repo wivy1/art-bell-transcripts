@@ -636,7 +636,7 @@ It's an incredibly serious problem. And if I go ahead and finish writing, which 
 I will present data that is reputable. You cannot deny certain things that I will publish. I will have the proof of what I publish, and welcome anybody to see it. So I don't think I can be criticized for being honest and telling the truth.
 
 [01:08:10] Art Bell:  
-Indeed,
+Indeed.
 
 [01:08:10] John Altshuler:  
 I think I can be criticized for jumping to conclusions. I'm not going to do that.

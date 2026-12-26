@@ -26,7 +26,7 @@ I have not been following El Niño through previous years. Is this very abnormal
 No, that's not normal. Normally, they have about a four-year cycle between them.
 
 [00:08:51] Art Bell:  
-Right,
+Right.
 
 [00:08:51] Stan Deyo:  
 And then suddenly we had a couple back to back here, and the one we've just that we're in now and just coming out of is the highest recorded El Niño effect. The way they determine, anyway, the Southern Oscillation Index, it's the highest one we've had in recorded history.

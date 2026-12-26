@@ -35,7 +35,7 @@ I bet they wondered the same things that I wonder when I look at that sight, and
 Well, it's pretty frustrating. The laws of nature as given to us by Einstein and others seem, in fact, inviolate. We simply cannot go faster than the speed of light, and I think the evidence for that is quite compelling. Now, given the distances to the nearest stars, even which are the order of many light years, if we were to have a rocket that was to travel at, let us say 90% the speed of light. It would require a prodigious amount of energy, and yet require a very long time to do it. So I'm afraid it will be a long, ambitious journey. But I hope that we can take at least the first steps. You know, how will the history books, assuming people are still around 1,000 years from now, record our century? Here for the first time in human history, we stepped off of our planet gently, feebly, to the nearest neighbor, to the moon, and then we retreated back, sort of like a child stepping into the cold ocean and running home again.
 
 [00:08:32] Art Bell:  
-Yes,
+Yes.
 
 [00:08:32] Richard Berendzen:  
 It's a curious sort of retreat, and I hope that eventually we'll have the will, stamina, and the money to go back to the moon this time to stay, and then ultimately go on with robots and finally with human beings to Mars and I think maybe even before Mars to asteroids.
@@ -1854,7 +1854,7 @@ But what's known about the incident down there? You've got a two-page report. Yo
 Yeah, yeah, and just a self-addressed stamped envelope. Send it to Stan Friedman or UFO P.O. Box 958, Houlton, H-O-U-L-T-O-N, Maine, which is ME, folks, not MA. 04730-0958. And I know from past experience that there are a lot of people are going to send the envelope. That's why I say self-addressed stamped, please.
 
 [02:54:07] Art Bell:  
-Sure,
+Sure.
 
 [02:54:07] Stanton Friedman:  
 But it's the latest on Varginha that's available anyway. It's in English, and it may open a few eyes. And this is a story that's ongoing.

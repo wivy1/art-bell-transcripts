@@ -629,7 +629,7 @@ Right. This sounds like the typical gray. For example, that seen by Whitley Stri
 Yes, yes, looked very much like this, standing there, and coming down the torso, because that was my natural instinct to look at the entire torso.
 
 [00:30:20] Art Bell:  
-Of course,
+Of course.
 
 [00:30:21] K. T. Frankovich:  
 Coming down, the upper part of the torso did not match the bottom part. It looked like two different beings were attached. It was that obviously different. The upper part, there was no muscle tone in the arms. They were long and looked thin, almost emaciated looking. Came down to a hand which had six digits on it.

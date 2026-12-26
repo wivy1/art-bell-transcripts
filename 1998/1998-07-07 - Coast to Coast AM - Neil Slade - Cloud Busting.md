@@ -1172,7 +1172,7 @@ I was definitely in a very defensive state.
 It's a short circuit. It's like a circuit that's not completed, okay? And you feel bad because it is anti-survival.
 
 [01:09:05] Art Bell:  
-Yes,
+Yes.
 
 [01:09:05] Neil Slade:  
 You can't stay there. If you stay there, you will get sick and you will die.

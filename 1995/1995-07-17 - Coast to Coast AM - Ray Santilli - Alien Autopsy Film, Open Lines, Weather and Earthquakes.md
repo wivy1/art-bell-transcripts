@@ -2468,7 +2468,7 @@ Well, most of that is correct. We have approximately 30 minutes of viewable, goo
 28th of August.
 
 [02:23:43] Ray Santilli:  
-Yeah,
+Yeah.
 
 [02:23:44] Art Bell:  
 And so it'll be simultaneous everywhere?

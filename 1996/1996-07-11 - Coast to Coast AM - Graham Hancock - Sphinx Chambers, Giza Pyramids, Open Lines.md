@@ -629,7 +629,7 @@ Graham, many modern prophets, many, and I never know what to think of them, but 
 Well, I don't think it's sealed, but I think it's possible. I went into the whole issue of cataclysms in depth in my book *Fingerprints of the Gods*, and I reported many of the ancient traditions, including those of the Maya, which speak of the coming of a terrible cataclysm. But what all of these ancient traditions, every single ancient tradition in the world that speaks of a former cataclysm and of the great and of the destruction of a great antediluvian civilization, all these traditions indicate that we ourselves, mankind ourselves, played a role in bringing that cataclysm down on our heads.
 
 [01:19:50] Art Bell:  
-Yes,
+Yes.
 
 [01:19:51] Graham Hancock:  
 And the suggestion is very strongly the case that if there, if a former, if a future cataclysm will come, we ourselves will be instrumental in bringing it about, and therefore the possibility remains that we can change and transform our destiny, and that we need not confront a cataclysm.

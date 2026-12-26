@@ -1417,7 +1417,7 @@ Well, now we get to the book I wrote, *The Quickening*. I wrote that over two ye
 We're reaching crisis point.
 
 [01:55:03] Art Bell:  
-Yeah,
+Yeah.
 
 [01:55:03] Alex Collier:  
 We absolutely are. And people are stuck in old belief systems that have not served us. That were created and put into place to control us. And now we have created sophisticated technology. And you know, God bless Philip Corso for coming forward with this little piece of information that he had, and others like Richard Hoagland and Robert Morning Sky and all of them. You know, they've all contributed. If you put it all together, Art, you know, including your work, which I've not read, but what I've heard about, they're all pieces of the puzzle, and it shows clearly shows that what we've been taught has been the CliffsNotes version of the truth. That there is a whole other thing going on here. There absolutely is, and it isn't going to wait for us. It is coming anyway, because it's time for us to evolve. It absolutely is.

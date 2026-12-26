@@ -2198,7 +2198,7 @@ Kansas City.
 That's right. I just had a couple of quick comments on the guy that tried to kill himself before he got put to death.
 
 [02:00:22] Art Bell:  
-Yes,
+Yes.
 
 [02:00:22] Caller 32 (Brett):  
 I remember when I was young, I used to try and stick a book in my shorts before I got spanked too.

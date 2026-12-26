@@ -1259,7 +1259,7 @@ That's right.
 It was day and night when after the Carter administration, and let's not forget that Jimmy Carter was an ex- was a former submarine officer.
 
 [01:10:10] Art Bell:  
-Right,
+Right.
 
 [01:10:11] Howard Weinstein:  
 And he served on board the USS Nautilus, our first nuke. When Ronald Reagan came into office, the Navy had been decimated. Six months after Ronald Reagan was in office, it was like day and night. I - we were again proud to be in the Navy. Our pay had been bolstered. Our equipment was being-we were getting new equipment. Things were much better all around, and we started building more boats and more ships. And thank God that he did because that was part of defeating the Soviet Union. Did we overestimate their ability? If we did, I think it was part of the entire attack against the Soviet Union. Our capabilities today, or at that time to respond to any attack from them would have been equivalent. God, it's hard to say, Art. I think we did what we had to do, because in numbers they outnumbered us. Let's face it.

@@ -675,7 +675,7 @@ How much? You've said that surrounding these objects, there was a virtual neural
 There is little nerve end organs called proprioceptors. Those are the little things are that if you know you put your finger on a hot stove, your hand jerks away, but or your finger jerks away before you fry your finger.
 
 [00:52:47] Art Bell:  
-Of course,
+Of course.
 
 [00:52:47] Roger Leir:  
 And also it jerks away before you feel pain.

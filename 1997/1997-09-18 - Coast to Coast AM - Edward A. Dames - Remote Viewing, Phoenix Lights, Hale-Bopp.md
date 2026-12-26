@@ -797,7 +797,7 @@ All right. A couple of obligatory questions that I would like to ask on behalf o
 We've got most of the stragglers covered, but there's still some that are out there who haven't received the tapes. The demand has been so great for module one.
 
 [01:23:16] Art Bell:  
-Right,
+Right.
 
 [01:23:16] Edward A. Dames:  
 The delivery has gone from about 10 days to 30 days now, but that's not what we do. We have picked up most of the early orders, if and we are handling it. All I can say is that we're backed up to 30 days now. Module two is not it is in limited production at the end of October, early November, and that's only going to be mail on a first come first served basis. So the demand has been more than we ever expected, and we're doing the best that we can.

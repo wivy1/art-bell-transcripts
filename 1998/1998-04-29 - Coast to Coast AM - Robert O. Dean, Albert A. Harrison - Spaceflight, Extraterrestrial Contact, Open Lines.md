@@ -773,7 +773,7 @@ Unambiguous. Now, in the perfect world, you would imagine there would be a publi
 I think, Mr. Bell, I think you're right. We spend a huge amount of time at our meetings discussing protocols, procedures. The goal is to make this an event for all of humanity, not for one nation or another nation.
 
 [01:14:23] Art Bell:  
-Sure,
+Sure.
 
 [01:14:23] Albert A. Harrison:  
 The goal is to bring everybody in on it, and then you know work together to decide who replies. How you make this work in the day of emails, government eavesdropping, what have you? Nobody's for sure. So we recognize that it's the goal. I think there's quite a bit of suspicion, a concern on some people's parts that if a signal were detected, then perhaps governmental agencies would take over, and rather than being an achievement of science, it would sort of become one more you know governmental kind of operation. Now nobody can prove it, you know, one way or another. But I will say that I think that the official protocols have a long way to go, and whenever you're trying to get, who knows, 300 nations together and marching to the same drummer, you're guaranteed to have a lot of difficulties.

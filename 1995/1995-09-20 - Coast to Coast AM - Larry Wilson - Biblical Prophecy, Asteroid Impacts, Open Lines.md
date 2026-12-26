@@ -934,7 +934,7 @@ Well, Art, you've only heard one fifth of the story. The whole story is a rather
 Yeah, well, yeah, that's the problem in that order, and the close-in prediction that you're making about you know a big piece of rock slamming into Earth, the ocean, then the landmass, and a quarter of the Earth's people dying.
 
 [01:05:54] Larry Wilson:  
-Yes,
+Yes.
 
 [01:05:54] Art Bell:  
 That's the bad news. That's pretty bad news, Larry. I mean, in terms of a scale of one to ten, that's very bad news.

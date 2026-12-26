@@ -683,7 +683,7 @@ Now she's not the only one that they have done this to. And my question is, for 
 I hope out of that body. I will assume out of that body, and perhaps I would love to talk with her. I would love to know. I would love to do hypnosis with her and see what, in fact, if we could find out what she was doing during that 40 minutes, and perhaps she experienced what a great many people study and write about now called near-death experiences.
 
 [00:56:07] Art Bell:  
-Yes,
+Yes.
 
 [00:56:07] Elaine Stevens:  
 And that's an incredible life-changing experience of its own. Story certainly makes you applaud science and the things we can do to help people now. The story also makes me think we must have incredible assistance from many levels that we cannot even imagine to be able to do such a thing with someone.

@@ -938,7 +938,7 @@ That's the way I described it as floating, not flying. Floating. Now it did no u
 Now that's been seen in that area by many, many people. As far as why it's shaped like that, I have no idea, really. And I don't, of course, I don't know who built it. You know, there's a lot of government stuff in that area.
 
 [01:31:09] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:31:09] Marc Davenport:  
 Could be something of our own. You know, if Lazar and others are telling the truth about the fact that we are reverse engineering these things, then it's very possible that we could have figured out how they work and how to get them to stay in the air, and we could have built our own. Or it could be that these are simply from some different place, as I said once again, millions of different places they could be coming from, or as Carl Sagan would say, billions of different places.

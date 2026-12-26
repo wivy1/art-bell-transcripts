@@ -670,7 +670,7 @@ One outstanding one is that the Mars Observer did not cut out on us until after 
 So it went all the way up there, and it experienced that very same thing, by the way. They turned off the transmitters a couple of times before they got to Mars, and as you may know, it was turning off the transmitter that seemed to trigger the problem. When they tried to turn it back on again, they couldn't get signals back.
 
 [01:14:28] Art Bell:  
-Yes,
+Yes.
 
 [01:14:29] Stanley McDaniel:  
 But they had done that before on the way up, and for it to go out on us when it's about hours, literally hours away from orbit, and after the instructions that would put it into orbit had been given to it, was a very strange coincidence. In other words, it could then go into orbit, and we wouldn't know it.

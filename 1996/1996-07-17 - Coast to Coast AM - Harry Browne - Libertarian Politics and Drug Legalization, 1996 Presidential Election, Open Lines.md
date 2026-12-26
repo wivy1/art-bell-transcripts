@@ -928,7 +928,7 @@ One thing that very much shocked me about the Buchanan campaign was when it took
 Well, I can't say it surprised me in that it seemed to come this way gradually. It was step by step by step. It wasn't an overnight thing, in which case it would have surprised me and amazed me. But it seemed to have started in the late days of the 1992 campaign, and has just been moving steadily in that direction since then. So that now I don't think there is any fixed principle that guides him, and that doesn't mean that he does may not believe very heavily in what he is saying.
 
 [02:04:48] Art Bell:  
-Right,
+Right.
 
 [02:04:48] Harry Browne:  
 But it means that there is no single principle by which you can judge how he will come down on some issue tomorrow. The problem with me is that I'm so predictable. You know which side I'm going to be on on whatever the issue is that's going to come up tomorrow, next week, or next year.

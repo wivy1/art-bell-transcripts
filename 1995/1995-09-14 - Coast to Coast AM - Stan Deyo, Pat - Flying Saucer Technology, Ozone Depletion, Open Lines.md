@@ -175,7 +175,7 @@ John, I've never. I've talked to John a couple times on the phone, but I've neve
 Well, he says much the same kind of thing, Stan. That you really ought to perhaps live your life day to day, enjoy your life, and there are some things that you'd be better off not knowing, and that is in essence what you are saying.
 
 [00:30:41] Stan Deyo:  
-Yes,
+Yes.
 
 [00:30:42] Art Bell:  
 I want to know these things, Stan.

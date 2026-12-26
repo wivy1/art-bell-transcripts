@@ -27,7 +27,7 @@ Hi, Scott. You're going to have to yell at us.
 Okay, I'm sorry. It's a 900 megahertz phone, but it's not digital. I wanted to clear up something that you were talking to Doug last night on your show.
 
 [00:17:18] Art Bell:  
-Yes,
+Yes.
 
 [00:17:19] Caller 1 (Scott):  
 And you brought up the fact of Levitron.

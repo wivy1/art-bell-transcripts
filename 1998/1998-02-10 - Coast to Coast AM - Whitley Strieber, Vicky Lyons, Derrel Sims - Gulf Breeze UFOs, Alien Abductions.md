@@ -875,7 +875,7 @@ Do you believe your phone is tapped?
 Oh, I am not a paranoid person. People always ask me if the CIA is watching me all the time and all that, and I said no, they're not, but they were for quite a while for some other reasons. And I suspect that as we get closer and closer to real answers in ufology concerning hard evidence, in other words, out on the private sector, we're getting close to what they already obviously have, and then we don't have to rely upon them and come to wrong conclusions, and just have to deal with our ridiculous little debunkers and others out here.
 
 [01:23:44] Art Bell:  
-Yeah,
+Yeah.
 
 [01:23:45] Derrel Sims:  
 I think that they're going to always be paying attention to that, of course.

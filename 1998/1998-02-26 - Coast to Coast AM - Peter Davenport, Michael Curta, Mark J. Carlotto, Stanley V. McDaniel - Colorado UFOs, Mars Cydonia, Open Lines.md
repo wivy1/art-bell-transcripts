@@ -23,7 +23,7 @@ Yes, sir. Just wanted to be sure you were there. Go ahead, Peter.
 The incident started just over two hours ago here, Art. We took a call from a very sane and eloquent-sounding young woman, we may play just a short excerpt from her report to us just over two hours ago.
 
 [00:05:22] Art Bell:  
-Okay,
+Okay.
 
 [00:05:23] Peter Davenport:  
 She is on the west. She resides on the west side of Colorado Springs, in an area called Garden of the Gods. I think it is Michael may be able to describe it a little more accurately than I can. But she and her husband were looking to the west, over the mountains, to the west of Colorado Springs. This is in the vicinity of Pikes Peak and Cripple Creek and places that most Americans know. They saw what they described as being a huge blue-green fireball coming down. I gather it was almost vertical, but I'm not sure of the direction yet. They were looking. They think straight west. A blue-green fireball, and I was shocked to hear from her how large this was from their vantage point. She said it was as big or bigger than a full moon. That is a very, very sizable object in the night sky.

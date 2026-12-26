@@ -815,7 +815,7 @@ So you have not reported this. You didn't get on the phone and call.
 No, I, you know, I just thought, well, this is something kind of strange, and I did hear your show that night with Peter Davenport.
 
 [00:58:04] Art Bell:  
-Right,
+Right.
 
 [00:58:04] Caller 3 (Scott):  
 And that's when I went, wow, this obviously was really something strange.

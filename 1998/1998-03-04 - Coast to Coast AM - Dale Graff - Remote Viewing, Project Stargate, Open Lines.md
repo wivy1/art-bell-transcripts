@@ -1334,7 +1334,7 @@ Right.
 Just simply my personal observations. I made no attempt to go into the depth and get all the players and all that. That was beyond what I wanted to do. I did not want to do that, and I will not do something like that. It's just my perception, the activities I had, and some of my observations. So, a Stargate is a portion of the book, maybe 20%. The I have a portion in the back end, which might be another 20%, which goes into a description of how I think most people can experience what we call remote viewing or psychic dreaming or synchronicities, and I'll explain that in a moment. But the middle portion of the book is kind of the heart of the book, and it's a series of vignettes, short stories, where I try to illustrate, where I do illustrate what remote viewing is, what psychic dreaming is, and what synchronicities are.
 
 [01:58:41] Art Bell:  
-All right,
+All right.
 
 [01:58:41] Dale Graff:  
 I see these all as interrelated together.

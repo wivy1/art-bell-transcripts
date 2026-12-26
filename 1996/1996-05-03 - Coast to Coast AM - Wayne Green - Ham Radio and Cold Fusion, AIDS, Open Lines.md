@@ -1052,7 +1052,7 @@ He believes that there are many things that will cause it: toxins, recreational 
 Okay, let me talk a little bit about this whole thing.
 
 [01:08:26] Art Bell:  
-All right,
+All right.
 
 [01:08:27] Wayne Green:  
 I heard a couple of years ago that a fellow named Bob Beck had come up with a solution to the AIDS problem, and I had known him a little bit for several years. So I got in touch with him, and he faxed me a bunch of information, including a copy from Science News of the information that the Albert Einstein College of Medicine had discovered and announced that they had a cure for AIDS. And what they did was pass a small, a very small, electric current through the blood, and they claimed that this then prevented the white, the virus HIV virus from hooking on to the white cells, and that the virus would then die. So, they have gone ahead since then, and patented that process where they take the blood out of the arm, pass it through the electric current through it, and then put it back in the arm again. And of course, this is a way that can take six months or so to do that, and cost $20,000 to $50,000 in the process. It has a drawback in that the virus, whatever it is, seems to live in the lymph glands and stay there, kind of hold up in the lymph glands, and then come out after a period of years. So what Bob Beck did was said, well, now golly, if you want to pass electric current through the blood, you don't have to take it out to do that. You can just put a couple of electrodes on your arteries, and you don't want to pass electric current through the heart, so let's do it on the arteries down at the ankles, and put a small voltage on there. Takes actually about 25 volts, and this will pass the 50 microamperes of current through the blood that you want, and should clear it up. And indeed, according to the Albert Einstein Hospital, it clears up not only any virus, but any bacteria, fungus, parasites, or anything else that are living in the blood.
@@ -3778,7 +3778,7 @@ Read. You didn't. Well, it's it involves some boys in San Luis Obispo who tortur
 Well, that's Satanism.
 
 [02:49:35] Art Bell:  
-Yeah,
+Yeah.
 
 [02:49:36] Caller 27:  
 That's not the occult.

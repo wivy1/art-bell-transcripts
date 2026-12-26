@@ -2536,7 +2536,7 @@ Well, I can straighten them out.
 You can straighten them out.
 
 [02:33:24] Caller 37 (Rob):  
-Yeah,
+Yeah.
 
 [02:33:24] Art Bell:  
 And you can hang above the floor or the ground by several feet.

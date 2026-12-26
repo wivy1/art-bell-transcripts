@@ -211,7 +211,7 @@ All right, if you want to play them.
 Have you ever heard them?
 
 [00:07:52] Dan Doty:  
-Oh yes,
+Oh yes.
 
 [00:07:53] Art Bell:  
 You've heard them.

@@ -2361,7 +2361,7 @@ Fine.
 I hope that we can fit all this in because it's getting to the bottom of the hour.
 
 [02:25:34] Art Bell:  
-Right,
+Right.
 
 [02:25:34] Caller 3 (John):  
 But I have. It's a very powerful show tonight. It's fantastic, and my name is John, and I'm listening from Marshall, Michigan.

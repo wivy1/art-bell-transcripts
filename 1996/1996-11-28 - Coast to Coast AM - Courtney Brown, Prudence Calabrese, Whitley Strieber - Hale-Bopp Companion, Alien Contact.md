@@ -14,7 +14,7 @@ Art, I want to say it's a great honor, as always, to be on your show, and I than
 You bet. It's a big night, doctor, and I don't want to hold people in undue suspense here.
 
 [00:04:11] Courtney Brown:  
-I understand,
+I understand.
 
 [00:04:12] Art Bell:  
 But I do want to again reference Chuck Shramek, and you may recall that the world caved in on poor Chuck when he went public with what he had imaged.
@@ -482,7 +482,7 @@ Oh yes, easily clear.
 Exactly. Now there is one object that is right behind Hale-Bopp, which is not a star and it's not on any star chart. So if someone were to take this photograph and match it up with any of the catalogs or computer programs that generate a picture of the sky at that particular time, you would not find this object. It is very bright. It is as bright as the comet.
 
 [00:55:30] Art Bell:  
-Yes,
+Yes.
 
 [00:55:30] Prudence Calabrese:  
 And it is as large as the comet, and appears to be slightly larger in this particular photograph.

@@ -941,7 +941,7 @@ Well, the private sector effort. I think you're on the right track, Doctor. But 
 Of course, and this has always been the hangup, and that's why we have, you know, one of the things I promised these witnesses was that we would do everything within our power to get that subpoena from the Congress and immunity and release from their national security obligations. And my God, we have moved heaven and earth and the sacrifice and human effort in life and dollars is beyond what I can go into here, and we've tried to do that. I'm at the point now where I think that we're going to have a level one disclosure. All right, there may be a level two and three.
 
 [01:55:57] Art Bell:  
-Sure,
+Sure.
 
 [01:55:58] Steven M. Greer:  
 But we need to do a level one disclosure with those witnesses who are fed up enough to not play that game anymore to just simply step forward. And when I had an admiral sitting in the Joint Chiefs of Staff offices tell me, do it. I thought, all right, there it is. There are green lights coming on from the from those guys, from Pentagon people, and also by the way, from people in the White House and people in the Congress. Members of Congress have said, why don't you just bypass the Congress and the government, and do this. So, you know, I don't think there are going to be any negative repercussions to people who come forward. And I think that really every conversation I've had has indicated that they would like to see this just go ahead and be done by a civilian-led operation. And really, perhaps that's how our democracy really should work. And it's time for that to be put into play.
