@@ -1262,7 +1262,7 @@ Yes.
 Absolutely. Not just for about viral infections, but bacterial infections too. will ravage us.
 
 [01:35:19] Art Bell:  
-The environment seems to be producing, getting harsher and harsher. We surely the weather has changed. It's not just changing; it has changed, Ed. And we can talk about why that's happened. The sun is going nuts right now. I just looked at it a few minutes ago. We've got 320 rounded sunspots, and we're just really cranking up toward the peak. CNN has been running Ed a story saying the other Y two K problem, and they've been doing a lot on the sun. It's like
+The environment seems to be producing, getting harsher and harsher. We surely the weather has changed. It's not just changing; it has changed, Ed. And we can talk about why that's happened. The sun is going nuts right now. I just looked at it a few minutes ago. We've got 320 rounded sunspots, and we're just really cranking up toward the peak. CNN has been running, Ed, a story saying the other Y2K problem, and they've been doing a lot on the sun. It's like
 
 [01:35:52] Edward A. Dames:  
 Oh, they actually said forget Y two K, prepare for the solar maximum. They actually, PsiTech's been saying for two and a half years.
@@ -1271,16 +1271,16 @@ Oh, they actually said forget Y two K, prepare for the solar maximum. They actua
 You're dead right, Ed.
 
 [01:35:59] Edward A. Dames:  
-Dead
+Yeah.
 
 [01:36:00] Art Bell:  
-Right.
+Dead right.
 
 [01:36:00] Edward A. Dames:  
-We said with Eclipse Y2K, literally and figuratively.
+We said it would eclipse Y2K, literally and figuratively.
 
 [01:36:05] Art Bell:  
-Hold it right there. We'll be right back. I'm Art Bell.
+Yeah. Hold it right there. We'll be right back. I'm Art Bell.
 
 [01:37:28] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

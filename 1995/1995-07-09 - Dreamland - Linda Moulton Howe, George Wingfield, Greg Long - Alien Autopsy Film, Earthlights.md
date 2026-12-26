@@ -289,7 +289,7 @@ And so I went up and met Bill Vogel and began looking into his reports and looki
 In other words, he was like-he was kind of up on top of a hill or a mountain, overlooking a large area of forest and looking for fires. I mean, that's why he was there, right?
 
 [00:38:02] Greg Long:  
-Well, that's right. What he had is he had a network of observers. Actually, he was based down in Toppenish, which is down there in the middle of the reservation. But his fire lookouts would travel up to a number of peaks, three-thousand-, four-thousand-, five-thousand-foot-high peaks, and these peaks overlook the Indian lands there. Much of the Indian reservation is heavily forested, and of course during the summer there's the tendency for fires in the Pacific Northwest to the timber and forest up here.
+Well, that's right. What he had is he had a network of observers. Actually, he was based down in Toppenish, which is down there in the middle of the reservation. But his fire lookouts would travel up to a number of peaks, 3,000- to 4,000-, 5,000-foot-high peaks, and these peaks overlook the Indian lands there. Much of the Indian reservation is heavily forested, and of course during the summer there's the tendency for fires in the Pacific Northwest to the timber and forest up here.
 
 [00:38:31] Art Bell:  
 Sure, and you've got a photograph of one of the stations. Is it Sopelia?
