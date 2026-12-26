@@ -3515,7 +3515,7 @@ Yeah, I will do, Art.
 Okay.
 
 [02:50:47] Caller 33 (Gary):  
-Sign up for the newsletter, please.
+Find out about the newsletter, please.
 
 [02:50:49] Art Bell:  
 All right, I'll see what I can do. You watch the website, okay?
