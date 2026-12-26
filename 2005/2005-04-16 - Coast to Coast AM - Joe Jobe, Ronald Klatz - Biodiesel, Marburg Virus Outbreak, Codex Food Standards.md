@@ -756,16 +756,19 @@ If you were going to test a newer, deadlier version of Marburg with a very, very
 Now the good news is, there's a caveat, and the good news is, is that many of these biologicals are are are inactivated by sunlight. So if it was sprayed during the day and it was you know any reasonable exposure to you know high intensity sunlight that would tend to deactivate the virus.
 
 [01:17:05] Art Bell:  
-Well, then they wouldn't spray it during the
-
-[01:17:08] Art Bell:  
-Day.
+Well, then they wouldn't spray it during the day.
 
 [01:17:08] Ronald Klatz:  
 Well, okay. Well, let's hope they don't spray it ever.
 
 [01:17:11] Art Bell:  
-Well, I do hope that, but I'm. I mean, there's. I think there's reason to be concerned. My question was that if you wanted to test a new, even deadlier form of Marburg, which this certainly is, with the ability to spread through the air, as we now are learning, this can. Wouldn't you go right back to Africa, where horrible as it would be, the world would say, "Oh yeah, another outbreak in Africa. What else is new?"
+Well, I-
+
+[01:17:12] Ronald Klatz:  
+Go on.
+
+[01:17:13] Art Bell:  
+I do hope that, but I'm. I mean, there's. I think there's reason to be concerned. My question was that if you wanted to test a new, even deadlier form of Marburg, which this certainly is, with the ability to spread through the air, as we now are learning, this can. Wouldn't you go right back to Africa, where horrible as it would be, the world would say, "Oh yeah, another outbreak in Africa. What else is new?"
 
 [01:17:41] Ronald Klatz:  
 Well, that is a very sad fact. Is that the world doesn't really, you know, the world expects horrors to occur in Africa because they're happening all the time. Whether it be civil wars or disease outbreaks or famine or, you know, God only knows what other miseries and. Africa is probably a testbed, certainly a testbed for infectious disease. So could this be another example of it? Well, that's a good question, aren't?
@@ -1972,13 +1975,31 @@ I have. Nanobacteria is recent. Is is still controversial. They're very small, v
 But doctor, she just said nanobacteriological presence has been detected in humans on four continents. Good God!
 
 [02:47:07] Ronald Klatz:  
-Well, it's all it's throughout people. It's the article she's referring to is they've apparently found nanobacteria in clouds. that it's actually you know being you know it's actually raining down on in
+Well, it's all it's throughout people. It's the article she's referring to is they've apparently found nanobacteria in clouds. that it's actually you know being you know it's actually raining down on people.
 
 [02:47:19] Art Bell:  
-Clouds now. How is
+In clouds. Now, how would nano-
 
 [02:47:20] Ronald Klatz:  
-Nano? But this is a natural bug. It just goes as called nano bacteria. It's not something that somebody cooked up in the laboratory. This has been in the environment for forever. I see. We've just discovered it in the last oh fifteen years or so,
+But this is a natural bug. Just because it's called nanobacteria,
+
+[02:47:26] Art Bell:  
+Okay.
+
+[02:47:26] Ronald Klatz:  
+It's not something that somebody cooked up in the laboratory.
+
+[02:47:28] Art Bell:  
+All right. All right.
+
+[02:47:29] Ronald Klatz:  
+This has been in the environment for forever.
+
+[02:47:31] Art Bell:  
+I see.
+
+[02:47:32] Ronald Klatz:  
+We've just discovered it in the last oh fifteen years or so,
 
 [02:47:34] Art Bell:  
 And we're sure that what we've discovered is only natural.

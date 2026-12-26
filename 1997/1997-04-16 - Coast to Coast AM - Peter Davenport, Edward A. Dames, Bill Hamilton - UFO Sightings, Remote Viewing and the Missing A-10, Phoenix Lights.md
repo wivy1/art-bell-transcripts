@@ -1088,13 +1088,13 @@ You bet. I appreciate the time, Art. Just in closing, I would point out that you
 Well, it probably wouldn't.
 
 [01:21:57] Peter Davenport:  
-These events. It's. I've been to the press and tried to give them these facts. I
+These events. It's. I've been to the press and tried to give them these facts.
 
 [01:22:03] Art Bell:  
-Know. I know you don't. Just not
+I know. I know, you don't even-
 
 [01:22:04] Peter Davenport:  
-Interested.
+Just not interested.
 
 [01:22:05] Art Bell:  
 Yeah, you don't even need to say it.

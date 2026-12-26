@@ -132,16 +132,22 @@ Yeah, I sure did. Yeah, you got a great town. Yeah, you know, there's a beautifu
 And you look down over the valley, and it's covered in green, and there's a lot of farming here.
 
 [00:27:28] Caller 3 (Stephen):  
-Beautiful. Yeah, that's how I found Pahrump. I drove and drove and drove, and I thought I thought I was lost. I thought I passed it up, and I looked over to my left, and there was the green. Somebody was. I saw the farms, and that. There it was, the Ponderosa.
+Beautiful. Yeah, that's how I found Pahrump. I drove and drove and drove, and I thought I thought I was lost. I thought I passed it up, and I looked over to my left, and there was the green. Somebody was. I saw the farms, and that-
+
+[00:27:41] Art Bell:  
+There it was, the Ponderosa.
+
+[00:27:43] Caller 3 (Stephen):  
+There it was.
 
 [00:27:43] Art Bell:  
-There it was. The desert. Ponderosa
+The desert Ponderosa.
 
 [00:27:44] Caller 3 (Stephen):  
-In
+An oasis in the desert.
 
 [00:27:45] Art Bell:  
-Sir.
+Yes, sir.
 
 [00:27:46] Caller 3 (Stephen):  
 Well, Mr. Bell, I was wondering-is it if I'm being paranoid, or is it kind of unusual that somebody just-I don't know what their circumstances were-but somebody just thought up to flood the Grand Canyon and did it, or did they have studies to really consider the ramifications on either end of it, or?
@@ -360,16 +366,25 @@ It would, but I mean these guys here they've been asking for it for a while. I a
 I could not agree more, and
 
 [00:36:54] Caller 5 (Ed):  
-They don't, you know, they don't represent the mainstream of what's now the militia movement. I
+They don't, you know, they don't represent the mainstream of what's now the militia movement.
 
 [00:37:00] Art Bell:  
-Agree with that as well.
+I agree with that as well.
 
-[00:37:01] Art Bell:  
-You know, the question is though, you see, if it comes down to violence, which it may, then will the will the other militias stand by and say, look,
+[00:37:01] Caller 5 (Ed):  
+You know-
+
+[00:37:02] Art Bell:  
+The question is though, you see, if it comes down to violence, which it may,
+
+[00:37:09] Caller 5 (Ed):  
+It may.
+
+[00:37:09] Art Bell:  
+Then will the will the other militias stand by and say, look, hands off?
 
 [00:37:14] Caller 5 (Ed):  
-Hands off? Montana might, the Michigan militia might, but most of the other militias won't. I know for a fact because at least two of them have sent out notice, alerts their people to stay, to stay clear of it.
+The militia of Montana might, the Michigan militia might, but most of the other militias won't. I know for a fact because at least two of them have sent out notice, alerts their people to stay, to stay clear of it.
 
 [00:37:25] Art Bell:  
 So you're saying Montana might come to their aid?
@@ -730,28 +745,34 @@ Yeah, I was just wondering, Mr. Bell, if you'd like the opportunity to have on y
 Who would that be?
 
 [01:05:13] Caller 11 (David):  
-Mr.
+Mr. Irwin Schiff.
 
 [01:05:15] Art Bell:  
-Schiff.
+Irwin Schiff.
 
 [01:05:15] Caller 11 (David):  
-Absolutely. Irwin. Not only could he educate you, but millions of your listeners.
+Absolutely.
+
+[01:05:17] Art Bell:  
+Irwin Schiff.
+
+[01:05:17] Caller 11 (David):  
+Not only could he educate you, but millions of your listeners.
 
 [01:05:21] Art Bell:  
-Well, he could tell me things. I don't know that it would be an education. I
+Well, he could tell me things. I don't know that it would be an education. I know-
 
 [01:05:24] Caller 11 (David):  
-Know. No, it would be.
+Oh, it would be.
 
 [01:05:25] Art Bell:  
 I very well understand what Irwin Schiff stands for.
 
 [01:05:28] Caller 11 (David):  
-Absolutely, it would be an
+Absolutely, it would be an education.
 
 [01:05:32] Art Bell:  
-Education. Mm-hmm. I'm not opposed to the idea.
+Mm-hmm. I'm not opposed to the idea.
 
 [01:05:35] Caller 11 (David):  
 Yeah. Well, can I, in other words, I'll get off the air and give you his number and everything.
@@ -1457,10 +1478,10 @@ Well, yes, they were not charged, but the reason is that the proceeding was halt
 I understand that, but I think in the but so whatever their case, they weren't charged today.
 
 [01:47:46] Art Bell:  
-It
+Uh-huh.
 
 [01:47:46] Caller 19:  
-Was not that that did not come out.
+It was not- that did not come out.
 
 [01:47:48] Art Bell:  
 Well, gee, the press now is reporting that they created such a disturbance in the courtroom that the proceedings could not continue. Now, could that be the case?
@@ -1574,16 +1595,19 @@ They are, and they and they quote say we're not going in. You know, and I I quit
 I hope so,
 
 [01:54:58] Caller 20 (Murph):  
-Gentlemen. But basically, these were guys that just couldn't pay their taxes. They got into bad debt. Yep. And all
+Gentlemen. But basically, these were guys that just couldn't pay their taxes. They got into bad debt.
+
+[01:55:02] Art Bell:  
+Yep.
+
+[01:55:02] Caller 20 (Murph):  
+And-
 
 [01:55:04] Art Bell:  
-Right, but they're
-
-[01:55:04] Unknown Speaker 1:  
-Good
+All right, but-
 
 [01:55:04] Caller 20 (Murph):  
-Old boys. They're local guys, and I just hope that it. And so far, it's just been state and local.
+They're good old boys. They're local guys, and I just hope that it. And so far, it's just been state and local.
 
 [01:55:10] Art Bell:  
 All right, sir. Thank you very much for the call. Look, state and local. I don't think so. The FBI is there. That's confirmed by the mainstream press and by other people. The FBI is certainly there, and that's federal. Look here. There is always choices in life. Even if you owe the IRS money, even if you're in debt, there continue to be choices in life, and you don't have to choose to be holed up in a farmhouse somewhere or a compound, armed to the teeth, ready for a personal Armageddon. You just don't have to do that. There are other choices in life. There is bankruptcy. There's going out to get another job. Is going out to get into another career field. There is life generally, and life is not an easy path. Nobody ever said it was going to be a rose garden. It is not. So there are choices, and I disagree that these people have been forced into a situation where they have no choice left. They do have a choice, every step of the way. They've got a choice to walk out now and have this end peaceably. As far as I'm concerned, when I look at this situation, law enforcement has been very, very patient. In fact, maybe a little too much so for my taste, but very patient up until now. And I would like to prevent this becoming a cause célèbre. In other words, all the anti-government, anti-tax, anti-driver's license, anti-people, adjoining in with these people and having some sort of horrible incident, volatile. the caller said. Well, yes, it is very volatile right now. But they're making choices as we speak. Every minute, they've got an opportunity to make a choice, and right now, their choice is to stay, hold up, armed to the teeth, ready for a personal Armageddon, and eventually, it will no doubt come. Listen, a quick word about my book. I wrote a book, you know, a lot of you don't know because I know that there's an awful lot of new listeners out there. I wrote a book called The Art of Talk, and I wrote it to be, and I was bluntly honest. I was really, really bluntly honest, and I guess maybe too much so for some, because I have a lot of people who won't talk to me now. And one person who bought the book returned it to me. I got it today. She said, "I'm a Christian and I cannot abide the kind of behavior you wrote about in there." Well, I didn't think it was that bad. I just told the truth. Let those without without sin cast the first stone, and my book hit me in the head when it came back. So, she sent my book back and said, "I can't abide this. I read it, and I'm a Christian person, and I didn't think it was that bad." But she sent it back. So anyway, there you are. So I've got I got a free copy of my own book back. My it's the only one I've received back. It kind of startled me earlier today. I received my own book back. I said, "Wow, free copy of my book." It was a signed edition too. And she said she just couldn't tolerate the kind of behavior that I wrote about. Well, some of the rest of you read it. Is it was it that bizarre, that out of line, that it would cause you to say I I can't I can't abide this. I cannot have this evil book in my house. First time caller line, you're on the air. Hello.
@@ -1919,7 +1943,7 @@ Well, I think in Waco there is a certainty.
 [02:12:36] Caller 25 (Jim):  
 In any event, though, I think right now, I think the guys up in Montana, if what's being, you know, put over the airways is true, they're promoting anarchy.
 
-[02:12:45] Unknown Speaker 2:  
+[02:12:45] Caller 24 (Bob):  
 Well,
 
 [02:12:46] Caller 25 (Jim):  
@@ -1992,16 +2016,10 @@ Let me ask you, where does law come from?
 Government. Well, I believe I believe the government is the people. Ah, well, what were those seven people? Were they cornucopia? Were they cannibals? Well, I heard there were a hundred FBI men in the courtroom. Oh, I wonder how they would have voted.
 
 [02:14:34] Caller 24 (Bob):  
-There you have it. There's law. A guy with a gun that gets paid by a government.
+There you have it. There's law. A guy with a gun that gets paid by a government. No.
 
 [02:14:39] Caller 25 (Jim):  
-No.
-
-[02:14:39] Unknown Speaker 3:  
-Well,
-
-[02:14:40] Caller 25 (Jim):  
-I'll slap there myself and vote against those guys.
+Well, I'll fly up there myself and vote against those guys.
 
 [02:14:44] Caller 24 (Bob):  
 Excuse me. The law is with the people. It's with the citizens. We contract out the government, the guys with the guns, to help us get free.
@@ -2034,13 +2052,13 @@ Let's take your case there. They make their own money. Correct.
 From what I hear, well, I don't. You know, they pass something out, some negotiable instrument that somehow people accept as being worth something, and it turns out to be worthless.
 
 [02:15:30] Caller 24 (Bob):  
-And
+And you say-
 
 [02:15:30] Caller 25 (Jim):  
-You think
+You know, that money, I don't know.
 
-[02:15:30] Caller 24 (Bob):  
-That money? I don't know. And that's out there. You're saying this in your own words, and you say that's bad, and you say that's false, and you can't do it. Am I correct?
+[02:15:31] Caller 24 (Bob):  
+Okay, now wait a minute. And that's out there. You're saying this in your own words, and you say that's bad, and you say that's false, and you can't do it. Am I correct?
 
 [02:15:38] Caller 25 (Jim):  
 I'm sorry. Could you repeat that?
@@ -2079,10 +2097,16 @@ How do you know I like those judges? What judges? I don't even know what the lie
 And
 
 [02:16:55] Caller 25 (Jim):  
-They defaulted on the loan, supposedly, you know, I don't know how it is in Montana, but in the loan document, it states what's going to happen if you default. Wait a minute. If they signed it and agreed to it, and then and then they default,
+They defaulted on the loan, supposedly, you know, I don't know how it is in Montana, but in the loan document, it states what's going to happen if you default.
 
-[02:17:09] Unknown Speaker 4:  
-Washington,
+[02:17:06] Caller 24 (Bob):  
+Well, wait a minute.
+
+[02:17:06] Caller 25 (Jim):  
+If they signed it and agreed to it, and then and then they default,
+
+[02:17:08] Caller 24 (Bob):  
+What do you think Washington's doing?
 
 [02:17:09] Caller 25 (Jim):  
 They lose the property. That's the way it works, man.
@@ -2100,22 +2124,19 @@ Oh, they're not? You think they're defaulting?
 I believe they make their interest payments and they roll it over.
 
 [02:17:28] Caller 24 (Bob):  
-Well, well, you
+Well, well-
 
 [02:17:30] Caller 25 (Jim):  
-Know,
+You know, I believe. I mean, I can't say that with any certainty, but-
 
-[02:17:30] Unknown Speaker 5:  
-I believe.
-
-[02:17:30] Caller 24 (Bob):  
-I mean, I can't say that when they're empty. But see what's
+[02:17:33] Caller 24 (Bob):  
+See, what's good for the goose-
 
 [02:17:34] Caller 25 (Jim):  
-Good for the goose. Let me say this to
+But let me say this to you, please.
 
 [02:17:35] Caller 24 (Bob):  
-You. Under your logic,
+Not good for the gander under your logic.
 
 [02:17:37] Caller 25 (Jim):  
 Let me, Bob. Let me say this to you.
@@ -2156,14 +2177,8 @@ I never said that. Matter of fact, we are trying to use the laws. Matter of fact
 [02:18:39] Caller 25 (Jim):  
 That's what's crazy.
 
-[02:18:40] Unknown Speaker 6:  
-No,
-
-[02:18:41] Caller 24 (Bob):  
-No,
-
-[02:18:41] Unknown Speaker 6:  
-No.
+[02:18:40] Caller 24 (Bob):  
+No, no, no.
 
 [02:18:41] Caller 25 (Jim):  
 That's nuts.
@@ -2235,22 +2250,10 @@ Okay, whether it's driver's licenses, stop signs, income tax, license plates, wh
 I don't like authority, but man, you got to have some. It has to be legal authority, not just authority. Because if you have just authority, you have a dictatorship. I'm not saying complete. I'm not saying. I'm not saying rigid. I don't want a police state. I read an article in a paper out here where some lady wants to put 3,000 cameras in the streets, L.A. to for for crime.
 
 [02:20:43] Caller 24 (Bob):  
-Well, let's keep on point here. Let's keep on
-
-[02:20:45] Unknown Speaker 7:  
-With. A
+Well, let's keep on point here. Let's keep on with the IRS issue.
 
 [02:20:45] Caller 25 (Jim):  
-Big government, a
-
-[02:20:46] Caller 24 (Bob):  
-Lot
-
-[02:20:47] Unknown Speaker 8:  
-Of
-
-[02:20:47] Caller 25 (Jim):  
-It, a little of it, yes.
+No, I don't like government, a lot of it. A little of it, yes.
 
 [02:20:48] Caller 24 (Bob):  
 So let me let me ask you this: If I walked over to you and I opened up a book and I read you the law, and it said, "Hey, listen, you don't have to pay taxes," what would you say about that law?
@@ -2385,16 +2388,19 @@ Same here.
 All right. Well, so all right, but here's the thing: you don't pay your phone bill, they're going to shut off your phone.
 
 [02:27:25] Caller 24 (Bob):  
-Correct. But but the point is, when when you work and you buy into the American system, and all of a sudden you're poor. I mean, where did the term " the working poor" come from? Let me pass by a couple terms too: the Rust Belt, the X Generation, the Lesser Generation, the Hourglass Society. I
+Correct. But but the point is, when when you work and you buy into the American system, and all of a sudden you're poor. I mean, where did the term " the working poor" come from? Let me pass by a couple terms too: the Rust Belt, the X Generation, the Lesser Generation, the Hourglass Society.
 
 [02:27:45] Caller 25 (Jim):  
-Agree.
+I agree.
 
-[02:27:46] Caller 25 (Jim):  
-I said this on a radio out here in L.A. I think it's our overwhelming emphasis on money and not on the simple. There's a
+[02:27:47] Caller 24 (Bob):  
+This is America?
+
+[02:27:47] Caller 25 (Jim):  
+I've said this on a radio out here in L.A. I think it's our overwhelming emphasis on money and not on the simple things.
 
 [02:27:57] Caller 24 (Bob):  
-Leak in the American ship and our wealth. We're the richest nation in the cosmos, and our wealth is going someplace, but it's not going back to the middle class. That we know.
+There's a leak in the American ship and our wealth. We're the richest nation in the cosmos, and our wealth is going someplace, but it's not going back to the middle class. That we know.
 
 [02:28:06] Caller 25 (Jim):  
 I saw, I saw Steven Spielberg and company out here. What I like to say, extort the citizens of California out of tens of millions of dollars, so he put his plan here, so he could put us, put some people to work here. And God knows he doesn't need the money.
@@ -2498,22 +2504,16 @@ Turn my stereo down, partner. Please listen to me. You don't understand. I'm fro
 What about them?
 
 [02:33:28] Caller 26:  
-I can't believe I reach you. I've been trying to reach you for a long, long time. I won't get into about myself. I'm finally getting help. I stayed awake more hours. They were accusing me. Yes, I'm all for the Constitution. Matter of fact, the last few weeks I've been up every four o'clock, two o'clock in the morning, getting up, reading the book, and studying. I got to take these people. I mean, all the way as far as it goes. What? What?
+I can't believe I reach you. I've been trying to reach you for a long, long time. I won't get into about myself. I'm finally getting help. I stayed awake more hours. They were accusing me. Yes, I'm all for the Constitution. Matter of fact, the last few weeks I've been up every four o'clock, two o'clock in the morning, getting up, reading the book, and studying. I got to take these people. I mean, all the way as far as it goes.
 
-[02:33:57] Unknown Speaker 9:  
-What?
+[02:33:57] Art Bell:  
+What? What? What? What? What?
 
-[02:33:58] Art Bell:  
-What?
+[02:33:59] Caller 26:  
+I had-
 
-[02:33:58] Unknown Speaker 10:  
-What?
-
-[02:33:58] Caller 26:  
-I had. Wait! Wait!
-
-[02:34:00] Art Bell:  
-Who? What people?
+[02:33:59] Art Bell:  
+Wait! Wait! Who? What people?
 
 [02:34:02] Caller 26:  
 I have a different name for them. They want to act like it. I'm not going to call them. There's one in the city that I know of that I will call a public servant, a police officer, because when I was harassed two times on a bicycle, and now I have my Mark V Continental parked in my backyard because they're trying to steal it.
@@ -2626,11 +2626,11 @@ Ah, sir. Well, then you could knock me over with a feather. Here, I thought Cong
 [02:37:21] Caller 27 (Kevin):  
 Only under enumerated powers, they only have have limited scope of what they can do. That was the whole reason why we had the revolution. There was two gentlemen in Parliament named Pitt and Burke who were trying to come up with the consent theory for the British Parliament around 1775. Okay, and that was that a government was based on voluntary individual consent.
 
-[02:37:45] Unknown Speaker 11:  
-Voluntary.
+[02:37:45] Art Bell:  
+Voluntary individual consent.
 
 [02:37:46] Caller 27 (Kevin):  
-The British Parliament rejected that theory, and they said, "No, we have the compact theory. That means that the nobility can get together."
+And the British Parliament rejected that theory, and they said, "No, we have the compact theory. That means that the nobility can get together."
 
 [02:37:52] Art Bell:  
 Look, I don't care what they did or do in England.
