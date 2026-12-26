@@ -752,10 +752,22 @@ Right. I have a practice of medicine and actually specializing in ear, nose, and
 Now you were down in Roswell for the 50th anniversary celebration. What were your thoughts about that?
 
 [01:09:15] Jesse Marcel Jr. (recording):  
-Well, we just got back today, as a matter of fact. It was a quiet a carnival here, which was I guess was good for the Roswell Chamber of Commerce.
+Well, we just got back today, as a matter of fact. There was quite a carnival atmosphere, which was I guess was good for the Roswell Chamber of Commerce.
 
 [01:09:25] John Kirby:  
-Great comment, because it was good for the Roswell Chamber of Commerce. Sure, you've heard some of the stories, but no. The big thing is what did he do back in 1947? Right. I specifically asked to tell the story as best he could about what happened when his dad brought the debris home, and so this is what he told me.
+Great comment, because it was good for the Roswell Chamber of Commerce.
+
+[01:09:28] Art Bell:  
+Sure.
+
+[01:09:28] John Kirby:  
+I guess you've heard some of the stories, but no. The big thing is what did he do back in 1947?
+
+[01:09:35] Art Bell:  
+Right.
+
+[01:09:35] John Kirby:  
+Now, I specifically asked to tell the story as best he could about what happened when his dad brought the debris home, and so this is what he told me.
 
 [01:09:45] Jesse Marcel Jr. (recording):  
 Yep. Well, you know, as my as you know, my dad was a base intelligence officer, and as such, it was his job to investigate unusual events, you know, aircraft accidents things of this nature. And it wasn't too unusual for him to fill a house for a period of time. And that night in particular, I remember he woke my mother and myself up very excited because he found you know he was out to recover some debris from the desert out of Roswell, and he thought this was unusual enough that he wanted us to see it. So he then woke us up, and I think he said something like words like flags also, although I'm not sure about that. But I think that was the meaning he was giving to us.
@@ -1550,7 +1562,13 @@ So,
 But that doesn't stop people from thinking that callers are planted and all the rest of it. I get that accusation all the time.
 
 [02:03:52] Caller 8:  
-Yeah, I know her, so I guess I shouldn't have quite come out and set up. I just I did want to give my opinion, so I'm going to close my opinions. That was it, okay? Okay. Good night.
+Yeah, I know, Art, so I guess I shouldn't have quite come out and set up. I just I did want to give my opinion, so I'm going to close my opinions. That was it, okay?
+
+[02:03:59] Art Bell:  
+Okay.
+
+[02:03:59] Caller 8:  
+Yep. Good night.
 
 [02:04:00] Art Bell:  
 See you later. Good night. People think that I am a government agent, CIA informant, paid agent. They think I'm part of the Trilateral Commission. They think everything, everybody, and so I've just I've given up long time ago. I gave up on trying to dissuade people that I am not part of the government, not part of whatever current conspiracy they think is going on. And so instead of denying it, because you never get anywhere denying it. In fact, more people end up then being suspicious. I just admit it. Trilateral? Yeah, you bet. Every meeting, wouldn't miss one. CIA? Heck yeah, I'm inside. And that stops them. You know, when they call up and they say, well, we've heard your CIA. Somewhere here, I've got a long article that accuses me of being part of some great conspiracy. I'll have to dig it out and read it to you. It's a riot. West of the Rockies, you're on the air. Hi.
@@ -1574,7 +1592,13 @@ Well, I've read some of the stuff myself, and actually, you know, see what I rea
 No, I don't know that to be true either. I'm very careful about that. I we UFOs are real, case closed. We have UFOs, but I don't know what they are.
 
 [02:06:35] Caller 9 (Jeff):  
-Well, it's interesting, you know, because he makes every once in a while he lets slip out certain things like and some of these things I've heard on your show before. As far as he calls perhaps the beings fractal beings, you know, along the lines of quantum physics and such and so forth. The only thing that really disturbs me about his writing is, especially in the book Revelations, the case he makes. What he states basically is that a lot of what passes in the popular culture for the UFO phenomenon, some of the interpretation of that is basically government misinformation. But then the next step that he makes, you know, it's like he's building this whole case. You know, all this basically, it's conspiracy that the government is perpetuating. But then the reasons for the perpetuation really don't stand up, like military flying platforms. Well, whether they do or do not exist, I don't know. I don't see the government going to such great lengths to just cover up basic military secrets. Perhaps that's true. You know, perhaps Area 51 is nothing but, you know, advanced military technology. And I wouldn't be surprised if it was some amazingly incredible stuff, both electronically and otherwise stuff that that you know the American public has no idea about. You know, something which wouldn't come on the commercial market for say 15 or 20 years. So I don't know. I'm just kind of rambling, but I think it's very interesting the point he makes. That I think there is some government misinformation going on. Certainly, with as you've covered on your show, you know that that farce of a press conference that the Air Force put on, for instance, and other things. But
+Well, it's interesting, you know, because he makes every once in a while he lets slip out certain things like and some of these things I've heard on your show before. As far as he calls perhaps the beings fractal beings, you know, along the lines of quantum physics and such and so forth. The only thing that really disturbs me about his writing is, especially in the book Revelations, the case he makes. What he states basically is that a lot of what passes in the popular culture for the UFO phenomenon, some of the interpretation of that is basically government misinformation. But then the next step that he makes, you know, it's like he's building this whole case. You know, all this basically, it's conspiracy that the government is perpetuating. But then the reasons for the perpetuation really don't stand up, like military flying platforms. Well, whether they do or do not exist, I don't know. I don't see the government going to such great lengths to just cover up basic military secrets. Perhaps that's true. You know, perhaps Area 51 is nothing but, you know, advanced military technology. And I wouldn't be surprised if it was some amazingly incredible stuff, both electronically and otherwise stuff that that you know the American public has no idea about. You know, something which wouldn't come on the commercial market for say 15 or 20 years. So I don't know. I'm just kind of rambling, but I think it's very interesting the point he makes. That I think there is some government misinformation going on. Certainly, with as you've covered on your show, you know that that farce of a press conference that the Air Force put on,
+
+[02:08:21] Art Bell:  
+Yeah.
+
+[02:08:22] Caller 9 (Jeff):  
+for instance, and other things. But
 
 [02:08:24] Art Bell:  
 All right, sir. Well, I appreciate the call, and I agree with you and Mr. Vallée to that extent. There's obviously something going on, and people will frequently ask me in interviews, "Are you a believer?" Well, in what? I'm a believer in UFOs. I've seen them, and so have most Americans. And I can safely say that the majority of Americans have seen UFOs. Does that mean they are spacecraft from elsewhere? No. Am I a believer in the sense of it being almost a religion with me? Being a believer means you're making a leap in faith. In other words, you are believing in something that you cannot prove tangibly, and that is not me. I guess I am interested. I am an investigator. I am intrigued, but I am not a believer, and there is a big difference because there is almost a cult of ufology, of people who are desperately obsessed with the fact that they are here from elsewhere. I do not know that to be true, and so I don't believe. West of the Rockies, you're on the air. Good morning.
@@ -2905,7 +2929,13 @@ Oh, how was it?
 It was really funny.
 
 [03:09:48] Art Bell:  
-Was it? Yeah. I'm going to. Yeah, I've heard it's a riot. I'm going to actually have a guest on, who wrote a book called Men in Black, but it is serious, not funny.
+Was it?
+
+[03:09:50] Caller 28:  
+Yeah.
+
+[03:09:50] Art Bell:  
+I'm going to. Yeah, I've heard it's a riot. I'm going to actually have a guest on, who wrote a book called Men in Black, but it is serious, not funny.
 
 [03:09:57] Caller 28:  
 Really?

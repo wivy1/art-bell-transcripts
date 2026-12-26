@@ -1584,7 +1584,13 @@ I'm sure.
 And that it's been one of the most significantly changing the attitudes of those kids of any other social system that they've tried.
 
 [02:19:23] Art Bell:  
-All right, Dannion, we've got a million people calling. Can you afford to stay around another hour and answer questions? Yes. Cool. All right, Dannion Brinkley is my guest, and he will be back in a moment or a few moments, actually, as we endeavor to find out what's going on in this world of ours, ever-changing, ever-surprising, too. I'm Art Bell, and from the high desert, still dry at this moment in the south, this is the American CBC Radio Network.
+All right, Dannion, we've got a million people calling. Can you afford to stay around another hour and answer questions?
+
+[02:19:28] Dannion Brinkley:  
+Yes.
+
+[02:19:29] Art Bell:  
+Cool. All right, Dannion Brinkley is my guest, and he will be back in a moment or a few moments, actually, as we endeavor to find out what's going on in this world of ours, ever-changing, ever-surprising, too, isn't it? I'm Art Bell, and from the high desert, still dry at this moment in the south, this is the American CBC Radio Network.
 
 [02:20:23] Ross Mitchell (recording):  
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2124,10 +2130,19 @@ Yes, there was a sense of the physical, but it's a minute. Think of this as phys
 Sure.
 
 [03:04:13] Dannion Brinkley:  
-It's hollow. It's empty, but yet there is something that occupies that space. Some very even more minute particles. So when you deal with looking at this side as opposed to the other side, and looking at physical concepts, the basic physical component of this universe is an empty space called an atom. So when you say yes, was it physical? I mean, was it physical, Dannion? Yes. Is an atom physical? Yes. Does it make up everything that creates molecules that combine in molecules that create the densest concrete or steel in the universe? Yes. But what is its basic component? Basically, hollow with eight little shells around it.
+It's hollow. It's empty, but yet there is something that occupies that space. Some very even more minute particles. So when you deal with looking at this side as opposed to the other side, and looking at physical concepts, the basic physical component of this universe is an empty space called an atom.
+
+[03:04:35] Art Bell:  
+Hmm.
+
+[03:04:36] Dannion Brinkley:  
+So when you say yes, was it physical? I mean, was it physical, Dannion? Yes. Is an atom physical? Yes. Does it make up everything that creates molecules that combine in molecules that create the densest concrete or steel in the universe? Yes. But what is its base component? Basically, hollow with eight little shells around it.
+
+[03:05:00] Art Bell:  
+All right.
 
 [03:05:00] Dannion Brinkley:  
-All right. Pretty, pretty funny way to look at it, but still, that's the way it is.
+Pretty, pretty funny way to look at it, but still, that's the way it is.
 
 [03:05:04] Art Bell:  
 If we can do it quickly before the top of the hour, West of the Rockies, you're on the air with Dannion Brinkley. Hi.

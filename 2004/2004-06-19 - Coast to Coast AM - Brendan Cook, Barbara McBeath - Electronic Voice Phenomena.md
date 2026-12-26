@@ -369,10 +369,22 @@ It's great to have you. And if the two of you will hold on, we will proceed imme
 That's correct.
 
 [00:47:15] Art Bell:  
-That's Barbara, right? Yes. Everybody, speak up, good and loud, so I can hear you. Lots of gusto. Take a deep breath. You don't sell stuff. You record these voices. Originally, you did it on tape. And for the first few years of the show, we had some. Well, they were just poorer quality renderings because they were on tape for the most part, right?
+That's Barbara, right?
+
+[00:47:17] Barbara McBeath:  
+Yes.
+
+[00:47:17] Art Bell:  
+Everybody, speak up, good and loud, so I can hear you. Lots of gusto. Take a deep breath. You don't sell stuff. You record these voices. Originally, you did it on tape. And for the first few years of the show, we had some. Well, they were just poorer quality renderings because they were on tape for the most part, right?
 
 [00:47:40] Brendan Cook:  
-That's right. Yeah. We did originally have the theory that only tape would record these voices, and the reason we thought that was mainly because the working theory on EVP was that it was using the electromagnetic field that these spirits were using the electromagnetic field to imprint their voices.
+That's right.
+
+[00:47:40] Barbara McBeath:  
+Yes.
+
+[00:47:40] Brendan Cook:  
+Yeah. We did originally have the theory that only tape would record these voices, and the reason we thought that was mainly because the working theory on EVP was that it was using the electromagnetic field that these spirits were using the electromagnetic field to imprint their voices.
 
 [00:48:03] Art Bell:  
 Right,
@@ -2094,7 +2106,19 @@ I don't know what it's talking about. Maybe it's referring to the button.
 I don't know.
 
 [02:23:45] Art Bell:  
-Well, I mean that if it's contextual, then that's what you were talking about, right? If you push this or push that, right? Yes. So maybe it was referring to that. I mean, listen again; it's in context.
+Well, I mean that if it's contextual, then that's what you were talking about, right?
+
+[02:23:51] Barbara McBeath:  
+Yes.
+
+[02:23:51] Art Bell:  
+If you push this or push that, right?
+
+[02:23:53] Barbara McBeath:  
+Yes.
+
+[02:23:54] Art Bell:  
+So maybe it was referring to that. I mean, listen again; it's in context.
 
 [02:23:58] Barbara McBeath (recording):  
 Is the stop one I do? No.

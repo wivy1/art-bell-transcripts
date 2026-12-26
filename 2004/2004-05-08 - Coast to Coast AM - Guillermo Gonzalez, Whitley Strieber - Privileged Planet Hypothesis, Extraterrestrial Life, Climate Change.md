@@ -1500,10 +1500,16 @@ Yes. That's Clyde. You know, Robinson Landing, Oklahoma. I was wondering if, acc
 All right, in the Big Bang, kaboom, from something smaller than a quark into all that now is, and the things that would be closer to the middle of that bang would be younger than we are. He's suggesting, and the things further out, older than we are.
 
 [02:06:19] Guillermo Gonzalez:  
-Yeah, as we look back, as we look through a telescope at distant galaxies, we actually see them as they were, not as they are, because it takes light a certain amount of time to reach us. Andromeda galaxy, the nearest big galaxy to ours, is 2.2 million light-years away. So when we look at it in the night sky with a small telescope, we're actually seeing as it was 2.2 million years ago. And so astronomers only have the past. And so when we see these different distant galaxies in the Hubble fields, for example, the deep field that the Hubble Space Telescope took, we're seeing galaxies when they were very, very young. In fact, I argue that there is a cosmic habitable age. There's an age range of the universe where life is optimum. The habitability is optimized. It can't be too early on because there are too many supernovae, too many radiation events, and the heavy elements hadn't been built up enough yet from supernovae to build Earth-like planets. And you can't live too far into the future because, in particular, the radioactive elements that drive geology on the Earth, uranium and thorium and potassium-40, are declining as the universe ages, because the star formation rate is declining and these elements are produced in supernovae. And so, in the distant future history of the universe, these radioactive elements will simply have decayed away, and they won't be available to drive the internal motions of a planet that forms in the distant future, and provide take to plate tectonics.
+Yeah, as we look back, as we look through a telescope at distant galaxies, we actually see them as they were, not as they are, because it takes light a certain amount of time to reach us. Andromeda galaxy, the nearest big galaxy to ours, is 2.2 million light-years away. So when we look at it in the night sky with a small telescope, we're actually seeing as it was 2.2 million years ago. And so astronomers only have the past. And so when we see these different distant galaxies in the Hubble fields, for example, the deep field that the Hubble Space Telescope took, we're seeing galaxies when they were very, very young. In fact, I argue that there is a cosmic habitable age. There's an age range of the universe where life is optimum. The habitability is optimized. It can't be too early on because there are too many supernovae, too many radiation events, and the heavy elements hadn't been built up enough yet from supernovae to build Earth-like planets. And you can't live too far into the future because, in particular, the radioactive elements that drive geology on the Earth, uranium and thorium and potassium-40, are declining as the universe ages, because the star formation rate is declining and these elements are produced in supernovae. And so, in the distant future history of the universe, these radioactive elements will simply have decayed away, and they won't be available to drive the internal motions of a planet that forms in the distant future, and provide plate tectonics.
 
 [02:07:57] Art Bell:  
-And this is a stupid question, but help me understand it. Everything that we look at is in the past, right? Yeah. And essentially, further out from the center, that place where the Big Bang took place than are we. Wouldn't there be a way of looking at those things that are closer to the Big Bang, in a way than we are?
+And this is a stupid question, but help me understand it. Everything that we look at is in the past, right?
+
+[02:08:06] Guillermo Gonzalez:  
+Yes.
+
+[02:08:08] Art Bell:  
+And essentially, further out from the center, that place where the Big Bang took place than are we. Wouldn't there be a way of looking at those things that are closer to the Big Bang, in a way than we are?
 
 [02:08:26] Guillermo Gonzalez:  
 Well, they are closer to the Big Bang in time.
@@ -1512,7 +1518,7 @@ Well, they are closer to the Big Bang in time.
 In time.
 
 [02:08:29] Guillermo Gonzalez:  
-That's way.
+That's the best way of putting it.
 
 [02:08:30] Art Bell:  
 So they would in effect be younger, right?

@@ -149,16 +149,28 @@ Well, that's why the name was chosen. This used to be a NASA program up until 19
 You were due to receive like $100 million or something like that.
 
 [00:15:13] Seth Shostak:  
-Well, the total cost of the project over time might have amounted to that, but in fact it was running at about $10 million a year, and you know to put that in perspective, that was less than, you know, one-tenth of 1% of the NASA budget. It was something like 4¢ per year per taxpayer.
+Well, the total cost of the project over time might have amounted to that, but in fact it was running at about $10 million a year, and you know to put that in perspective, that was less than, you know, one-tenth of 1% of the NASA budget. It was something like 4¢ per year per taxpayer. That's-
 
 [00:15:29] Art Bell:  
-That's why did the budget get killed?
+Why did the budget get killed?
 
 [00:15:32] Seth Shostak:  
 Well, I mean that's politics, really, Art.
 
 [00:15:33] Art Bell:  
-I know, but it's something that I want to try and understand why. Why do you think it got killed? Was it because everybody can relate to the movie Contact, and you remember Jodie's boss? Yes. Is Jodie's boss the one that killed SETI from a government point of view?
+I know, but it's something that I want to try and understand why. Why do you think it got killed? Was it because everybody can relate to the movie Contact?
+
+[00:15:44] Seth Shostak:  
+Right.
+
+[00:15:44] Art Bell:  
+And you remember Jodie's boss?
+
+[00:15:46] Seth Shostak:  
+Yes.
+
+[00:15:46] Art Bell:  
+Is Jodie's boss the one that killed SETI from a government point of view?
 
 [00:15:51] Seth Shostak:  
 Well, not entirely. He was perhaps a cipher for him, but in fact, it wasn't a NASA official that killed SETI. NASA isn't against SETI at all. In fact, NASA was involved with SETI, of course.
@@ -1802,7 +1814,13 @@ Well, you know, I said I'm familiar with, but only vaguely. You said a glow. Yea
 Well, something like that. Yeah, when the universe was very young. I mean, you got to imagine. You know, the universe is a big expanding thing right now. I mean, the galaxies are flying apart from one another and so forth. But in your mind, sort of like maybe like a hand grenade explosion, we're just bits of shrapnel. You could imagine. So I think what you want to get at is who pulled the pin, perhaps. But
 
 [02:10:09] Art Bell:  
-Well, I have a very hard time comprehending the whole explanation of how the Big Bang occurred. I just read a really neat book by Richard Preston entitled "First Light," which is kind of a love letter to Palomar Observatory, and it was all about Palomar, its construction and use, and you know, it was suggested in there that at one time there was nothing, and that there was something smaller than the size of a cork, which then exploded into everything that now is that we can see. Yeah, I just can't buy it. I just can't buy it.
+Well, I have a very hard time comprehending the whole explanation of how the Big Bang occurred. I just read a really neat book by Richard Preston entitled "First Light," which is kind of a love letter to Palomar Observatory, and it was all about Palomar, its construction and use, and you know, it was suggested in there that at one time there was nothing, and that there was something smaller than the size of a cork, which then exploded into everything that now is that we can see.
+
+[02:10:47] Seth Shostak:  
+Yeah.
+
+[02:10:48] Art Bell:  
+I just can't buy it, Seth. I just can't buy it.
 
 [02:10:54] Seth Shostak:  
 It's not something you see every day. Well, let me just, I don't know.
@@ -1811,13 +1829,25 @@ It's not something you see every day. Well, let me just, I don't know.
 I guess the question is, how do you buy it?
 
 [02:11:03] Seth Shostak:  
-Well, all I can do is, you know, in astronomy, astronomy's it's an old science, but it's a peculiar science in one sense, in that it's mostly observational. You can't go out there and bring all the stuff into the lab and try it there. A lot of it. So all you can do is go by what you see, and what you see is the universe expanding. You can run that backwards. You can run that film backwards in your mind. That you can do, right? Right. Okay. So you run it back seven billion years or so, and how is the universe different? Well, all the galaxies are more or less half as far away as they are now.
+Well, all I can do is, you know, in astronomy, astronomy's it's an old science, but it's a peculiar science in one sense, in that it's mostly observational. You can't go out there and bring all the stuff into the lab and try it there. A lot of it. So all you can do is go by what you see, and what you see is the universe expanding. You can run that backwards. You can run that film backwards in your mind. That you can do, right?
+
+[02:11:26] Art Bell:  
+Right.
+
+[02:11:27] Seth Shostak:  
+Okay. So you run it back seven billion years or so, and how is the universe different? Well, all the galaxies are more or less half as far away as they are now.
 
 [02:11:35] Art Bell:  
 So it's crowded.
 
 [02:11:36] Seth Shostak:  
-It gets a little more crowded, not a heck of a lot more crowded. I mean, if Andromeda was half the distance it is now, instead of being two million light years away, be one million light years away, and that's not a big deal. But you know, then you run the film back a little farther, and things are getting more crowded. And you run it back to the point where the galaxies begin to intersect. You know, well, that isn't going to happen. They're going to get formed in reverse, as it were. You can just imagine running this picture backward. You can run it backward till the universe was the size of a grapefruit, and you still understand what's going on because physics tells you what the universe would be like if you squished it into the size of a grapefruit. You can run it back farther than that until it's about the size of an atom. You can run it farther, a little bit farther back than that, but there comes a limit when the universe is very tiny, very young, when the old uncertainty principle comes into play, and the physics doesn't work anymore. Right. And now that turns out to be about a number. I'll give you the number. It's ten to the minus forty three seconds after the Big Bang. So that's a decimal point forty two zeros and then a one second after the Big Bang. Anything earlier than that, the physics doesn't work anymore. Okay, so we're kind of stuck. We're up against a wall there, and of course, a lot of people are kind of interested in what happens at zero.
+It gets a little more crowded, not a heck of a lot more crowded. I mean, if Andromeda was half the distance it is now, instead of being two million light years away, be one million light years away, and that's not a big deal. But you know, then you run the film back a little farther, and things are getting more crowded. And you run it back to the point where the galaxies begin to intersect. You know, well, that isn't going to happen. They're going to get formed in reverse, as it were. You can just imagine running this picture backward. You can run it backward till the universe was the size of a grapefruit, and you still understand what's going on because physics tells you what the universe would be like if you squished it into the size of a grapefruit. You can run it back farther than that until it's about the size of an atom. You can run it farther, a little bit farther back than that, but there comes a limit when the universe is very tiny, very young, when the old uncertainty principle comes into play, and the physics doesn't work anymore.
+
+[02:12:25] Art Bell:  
+Right.
+
+[02:12:26] Seth Shostak:  
+And now that turns out to be about a number. I'll give you the number. It's ten to the minus forty three seconds after the Big Bang. So that's a decimal point forty two zeros and then a one second after the Big Bang. Anything earlier than that, the physics doesn't work anymore. Okay, so we're kind of stuck. We're up against a wall there, and of course, a lot of people are kind of interested in what happens at zero.
 
 [02:12:48] Art Bell:  
 Of course, or a millisecond before. So this is where you either embrace the concept of a creator, or wait until physics finds out something that it doesn't know now.
@@ -2039,10 +2069,28 @@ Well,
 An official announcement. How about that?
 
 [02:32:33] Seth Shostak:  
-Yeah, well, an official announcement. Okay, actually, it wasn't two days. It was only one day. All right, and it was a half a day into it that I got a call from, as I say, the New York Times, saying, "Hey, we heard you guys are following a signal." Now, what are you going to tell them? You're going to say, you know, you can't lie to them. Say, no, we're not following a signal. That's what you have to tell them at that point is just the truth, namely that, well, yeah, we're following a signal. Now, we don't know whether it's ET or a satellite, as it turned out to be, but now the ball's kind of in their court. What do they do with that information? They say, "Well, we're going to run a story or not." And you know, it's a reputable newspaper, and they say, "All right, well, give us a call back in a couple hours and let us know what the situation is then." As it turned out, within a few hours of that call, we knew that it was most likely a satellite, and they could, you know, kind of relax. But suppose your scenario took place? Yes. And you know, the signals continue to look good. I think that what would happen is that long before we had gone through the procedure of making sure that somebody somewhere else had checked it out, some even reputable newspaper would say, "SETI scientists are following an interesting signal which they think may be our first contact with an extraterrestrial civilization."
+Yeah, well, an official announcement. Okay.
+
+[02:32:34] Art Bell:  
+Yeah.
+
+[02:32:34] Seth Shostak:  
+Actually, it wasn't two days. It was only one day. All right, and it was a half a day into it that I got a call from, as I say, the New York Times, saying, "Hey, we heard you guys are following a signal." Now, what are you going to tell them? You're going to say, you know, you can't lie to them. Say, no, we're not following a signal. That's what you have to tell them at that point is just the truth, namely that, well, yeah, we're following a signal. Now, we don't know whether it's ET or a satellite, as it turned out to be, but now the ball's kind of in their court. What do they do with that information? They say, "Well, we're going to run a story or not." And you know, it's a reputable newspaper, and they say, "All right, well, give us a call back in a couple hours and let us know what the situation is then." As it turned out, within a few hours of that call, we knew that it was most likely a satellite, and they could, you know, kind of relax. But suppose your scenario took place?
+
+[02:33:25] Art Bell:  
+Yes.
+
+[02:33:26] Seth Shostak:  
+And you know, the signals continue to look good. I think that what would happen is that long before we had gone through the procedure of making sure that somebody somewhere else had checked it out, some even reputable newspaper would say, "SETI scientists are following an interesting signal which they think may be our first contact with an extraterrestrial civilization."
 
 [02:33:48] Art Bell:  
-Boy, would that be big news! Really, really big news. Yeah. And it's hard to even imagine how the world's press and then the people who would read that press and hear it in broadcast medium would handle it. Okay, first time caller line, you're on the air with Seth and Art. Good morning.
+Boy, would that be big news! Really, really big news.
+
+[02:33:55] Seth Shostak:  
+Yeah.
+
+[02:33:55] Art Bell:  
+And it's hard to even imagine how the world's press and then the people who would read that press and hear it in broadcast medium would handle it. Okay, first time caller line, you're on the air with Seth and Art. Good morning.
 
 [02:34:06] Caller 11 (Donna):  
 Hi. Good morning. Is this Art and Seth?

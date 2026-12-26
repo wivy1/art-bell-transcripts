@@ -1449,13 +1449,19 @@ Exactly, and that's what's wrong with the idea. I think it would disturb the orb
 Well, I don't know. You look at Mars, and something happened up there.
 
 [01:59:39] Seth Shostak:  
-Yeah, something happened to Mars, but you know, its orbit doesn't seem to have been radically altered, right? You know, that that sort of evidence, the solar system has a, you know, it tells you a lot of history. And to begin with, this thing being half a light year away, I mean, we could work out how often it's going to come to the inner solar system, right? Right. It's how often is he claiming it's coming to the inner solar system? Every three thousand six hundred years,
+Yeah, something happened to Mars, but you know, its orbit doesn't seem to have been radically altered, right? You know, that that sort of evidence, the solar system has a, you know, it tells you a lot of history. And to begin with, this thing being half a light year away, I mean, we could work out how often it's going to come to the inner solar system, right?
+
+[02:00:04] Art Bell:  
+All right.
+
+[02:00:04] Seth Shostak:  
+It's how often is he claiming it's coming to the inner solar system? Every three thousand six hundred years?
 
 [02:00:10] Art Bell:  
-Something like that.
+Something like that, yes.
 
 [02:00:11] Seth Shostak:  
-Yes. Yeah. Well, see, that doesn't make a whole lot of sense. I mean, that's just Newton's mechanics, if you will, Kepler's laws. Something that far away is only going to come to the inner solar system, if it does at all, you know, on the order of tens or hundreds of thousands of years.
+Yeah. Well, see, that doesn't make a whole lot of sense. I mean, that's just Newton's mechanics, if you will, Kepler's laws. Something that far away is only going to come to the inner solar system, if it does at all, you know, on the order of tens or hundreds of thousands of years.
 
 [02:00:26] Art Bell:  
 Could be.

@@ -4402,7 +4402,19 @@ Okay, have you noticed that that light seems very similar to the light people se
 Ah.
 
 [02:57:54] Caller 47:  
-Now you're getting the picture, aren't you? Yes. You see that light that people see after death, that is an astral parasite, and that is why John Lear said he's not going to go to it because the shadow government found this out, but they really just don't know how to tell anybody, because of course as soon as they do, they'll get labeled as what? The Antichrist.
+Now you're getting the picture, aren't you?
+
+[02:57:57] Art Bell:  
+Yes.
+
+[02:57:57] Caller 47:  
+You see that light that people see after death, that is an astral parasite, and that is why John Lear said he's not going to go to it because the shadow government found this out, but they really just don't know how to tell anybody, because of course as soon as they do,
+
+[02:58:15] Art Bell:  
+Sure.
+
+[02:58:15] Caller 47:  
+they'll get labeled as what? The Antichrist.
 
 [02:58:16] Art Bell:  
 Well, that's absolutely correct. There's no way they could tell people that. No way.

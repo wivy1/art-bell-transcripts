@@ -372,22 +372,22 @@ Yeah, I think you got some excellent guests, and I tell all my friends about you
 All right, my friend. Well, you deserve a lot of credit? First time caller line, you're on the air. Good morning.
 
 [00:35:07] Caller 6 (Gale):  
-Hey, art.
+Hey, Art.
 
 [00:35:09] Art Bell:  
 Hey, yes.
 
 [00:35:10] Caller 6 (Gale):  
-Hey,
+Hey, how old are you?
 
 [00:35:11] Art Bell:  
-How old are you? How old do you think I am?
+How old do you think I am?
 
 [00:35:13] Caller 6 (Gale):  
 Forty two.
 
 [00:35:15] Art Bell:  
-That's it.
+Yep, that's it.
 
 [00:35:16] Caller 6 (Gale):  
 No.

@@ -2082,13 +2082,28 @@ I am.
 Good, good. Glad to hear your internet's holding up, and it will until something bites through the cord. Let's go to Bill on Skype. Hello, Bill.
 
 [02:09:17] Caller 19 (Bill):  
-Hello, Art. Hello, Jeffrey. Why not, Art?
+Hello, Art. Hello, Jeffrey.
+
+[02:09:20] Jeffrey Scott Holland:  
+Hello.
+
+[02:09:20] Art Bell:  
+Hi.
+
+[02:09:20] Caller 19 (Bill):  
+Why not, Art?
 
 [02:09:21] Art Bell:  
 Why not?
 
 [02:09:21] Caller 19 (Bill):  
-Why not? Yeah. I really surprised this didn't come up when you had a guest on a year ago. Talked about biochemical warfare. How dangerously realistic it is. I'm an avid watcher of The Walking Dead, and if it really happens, The Walking Dead, I think, is the kind of zombies I want. They are so slow. I do not want World War Z zombies.
+Why not?
+
+[02:09:23] Art Bell:  
+Yeah.
+
+[02:09:24] Caller 19 (Bill):  
+I really surprised this didn't come up when you had a guest on a year ago. Talked about biochemical warfare. How dangerously realistic it is. I'm an avid watcher of The Walking Dead, and if it really happens, The Walking Dead, I think, is the kind of zombies I want. They are so slow. I do not want World War Z zombies.
 
 [02:09:47] Art Bell:  
 No, you don't want World War Z zombies. But and you're right, the zombies on Walking Dead are slow, but they still get a lot of people, and it's because of the numbers thing. You know, I mean, right?

@@ -2312,7 +2312,13 @@ Sounds like some kind of ritual.
 Yeah, it really does, you know.
 
 [02:57:25] Caller 9:  
-But do people do things like that? Yeah. I mean, it's a strange area. Y'all were talking about how maybe the on maps and how lands have some kind of connection to strange things. I don't know. I just a comment.
+But do people do things like that?
+
+[02:57:28] John A. Keel:  
+Yeah.
+
+[02:57:28] Caller 9:  
+I mean, it's a strange area. Y'all were talking about how maybe the on maps and how lands have some kind of connection to strange things. I don't know. I just a comment.
 
 [02:57:41] Art Bell:  
 All right. Well, it was a good comment. You have to be absolutely convinced, John, based on what you told me, that our government is really, really well aware that these things are going on, and maybe they don't understand them any better than we do, but they're sure investigating them.
@@ -2512,8 +2518,11 @@ What was I going to say here? But that night, I took some pictures in the house 
 [03:07:59] Art Bell:  
 Oh my!
 
-[03:08:00] Caller 11:  
-Really? Yes. We were in the front room. Had a wood stove was going. Like 80 degrees in there. She went in the kitchen, comes back in, and the room just turned ice cold.
+[03:08:00] John A. Keel:  
+Really?
+
+[03:08:01] Caller 11:  
+Yes. We were in the front room. I had a wood stove was going. Like 80 degrees in there. She'd went in the kitchen, comes back in, and the room just turned ice cold.
 
 [03:08:09] Art Bell:  
 Do you have my email address, sir?

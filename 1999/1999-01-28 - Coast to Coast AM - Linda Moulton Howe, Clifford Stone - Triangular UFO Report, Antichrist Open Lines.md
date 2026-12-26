@@ -1243,10 +1243,10 @@ Yeah, I am.
 You actually serve. Hail Satan the whole trip.
 
 [01:29:22] Caller 9 (Mike):  
-I hope so. Yeah. Otherwise, I'm doing this for nothing. I hope there's a payoff.
+I hope so. Yeah. Otherwise, I'm doing this for nothing. I hope there's a payoff. Yeah.
 
 [01:29:29] Art Bell:  
-Yeah, let me hear you say it. I want to hear you say it.
+Let me hear you say it. I want to hear you say it.
 
 [01:29:32] Caller 9 (Mike):  
 What's that? Hail Satan.
@@ -1261,19 +1261,25 @@ Hail Satan. Hail me. Hail you. Hail is going to hit you in the cornfields and al
 What the hail?
 
 [01:29:41] Caller 9 (Mike):  
-Yeah. What the? Yeah. He's Jewish. He has dual citizenship. Now,
+Yeah. What the? Yeah. His Jewish- He has dual citizenship, Israeli-
 
 [01:29:47] Art Bell:  
-Now I want to be careful here because you know I don't know that I want to give his name, so let's not do that.
+Now, now I want to be careful here
+
+[01:29:49] Caller 9 (Mike):  
+Okay.
+
+[01:29:49] Art Bell:  
+because you know I don't know that I want to give his name, so let's not do that.
 
 [01:29:52] Caller 9 (Mike):  
 Well, in Jewish it's Joshua.
 
 [01:29:54] Art Bell:  
-Ah,
+Ah, yes.
 
 [01:29:54] Caller 9 (Mike):  
-Yes. It's not. It's not.
+It's not. It's not.
 
 [01:29:57] Art Bell:  
 Is Jerry Falwell right? Is he alive now?
@@ -3172,7 +3178,13 @@ So then, all right, all right, fine. You say you are interested in the truth,
 Right?
 
 [02:26:49] Art Bell:  
-You say everything that's been said about you or thought about you is all wrong, right? So then, tell us about you. What is what? What is the truth?
+You say everything that's been said about you or thought about you is all wrong.
+
+[02:26:53] Caller 26:  
+Right.
+
+[02:26:53] Art Bell:  
+So then, tell us about you. What is what? What is the truth?
 
 [02:26:56] Caller 26:  
 Okay. Well, the truth is that everything that is on this planet right now is a deception, an illusion, and a movie playing out its screen. I have a part coming up in it, right? Okay. The thing is, what's going to be revealed is that everybody on this planet is in deception, and until they come out of the deception, until they wake up from the dream, this illusion that's given to you by your government, by your churches, by your religious organizations, by your morals and dogma that are issued on the media, then nobody's going to wake up. Everybody has to wake up, and that's what is happening at the end of this time. The deception is revealed. See, that's what has to happen. All right, and me being the Antichrist, yes, that's what I am. But the thing is, is that I am the good guy. Everything that you think about me is a lie, and the thing that you think that you are expecting-

@@ -1757,10 +1757,10 @@ Yeah, networking. So you're interfacing here.
 Well, I'm not so wild about it.
 
 [01:48:47] Katia Romanoff:  
-It's
+It's uncomfortable for you, yeah.
 
-[01:48:47] Art Bell:  
-Uncomfortable for you. It's really weird.
+[01:48:49] Art Bell:  
+It's really weird.
 
 [01:48:51] Lauri Quinn Loewenberg:  
 Are they still going on?
@@ -1769,13 +1769,22 @@ Are they still going on?
 Yes. May I ask you how many instances of what I have just described to you you've heard of before? Is it rare or common or what?
 
 [01:49:05] Katia Romanoff:  
-It's neither rare nor common. Somewhere in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to see how many have experienced it. Just two weeks ago, I had a similar report. Really? Yeah. And I thought, Wow.
+It's neither rare nor common. Somewhere in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to see how many have experienced it. Just two weeks ago, I had a similar report.
+
+[01:49:26] Art Bell:  
+Really?
+
+[01:49:27] Katia Romanoff:  
+Yeah. And I thought, Wow.
 
 [01:49:28] Art Bell:  
 Now, now I'm not a dream researcher, but I have never heard of this before. You know, until it happened to me, I'd not heard of it or any reports of it, or I'd never had anything about it on my show either. With people saying this was happening to them, I've never had that.
 
 [01:49:43] Katia Romanoff:  
 It may be happening more now as awareness grows. We all get, again, we're all connected. Our minds are thinking on the same same wavelengths. The whole cyclical time as we come back around to where we started from. Of course, I believe in linear time too. That's another argument.
+
+[01:50:05] Art Bell:  
+Well-
 
 [01:50:05] Lauri Quinn Loewenberg:  
 And these dreams could be happening more often than we all realize, because how many dreams during the night do you actually remember?
@@ -2939,13 +2948,37 @@ Name's Wolfe from Winnipeg, Manitoba, Canada.
 Welcome.
 
 [03:05:16] Caller 9 (Wolfe):  
-Hi. Got a story at reality. I was hoping you can help me. Is it sort of like your Paris trip you had years ago? Yes. But it was a conscious thing. I was going along one time with a buddy of mine hunting, And you-you
+Hi. Got a story to relate to you. I was hoping you can help me. Is it sort of like your Paris trip you had years ago?
+
+[03:05:27] Art Bell:  
+Yes.
+
+[03:05:30] Caller 9 (Wolfe):  
+But it was a conscious thing. I was going along one time with a buddy of mine hunting, and driving down the highway.
 
 [03:05:35] Art Bell:  
-Going to tell me you had an out-of-body experience while you were hunting?
+You had an out- you had a- are you going to tell me you had an out-of-body experience while you were hunting?
 
 [03:05:39] Caller 9 (Wolfe):  
-Well, no, we were going to the hunting lodge there. Yeah. Driving down the road in the pickup truck, I was a passenger. That's good. I was going along, and we were basically having a, you know, an Art Bell discussion, you know, UFOs, hunting, and such. So there may
+Well, no, we were going to the hunting lodge there.
+
+[03:05:43] Art Bell:  
+Yeah.
+
+[03:05:43] Caller 9 (Wolfe):  
+Driving down the road in the pickup truck, I was a passenger.
+
+[03:05:50] Art Bell:  
+That's good.
+
+[03:05:50] Caller 9 (Wolfe):  
+And I was going along, and we were basically having a, you know, an Art Bell discussion, you know, UFOs, hauntings, and such. So
+
+[03:06:00] Art Bell:  
+Yes. There may-
+
+[03:06:01] Caller 9 (Wolfe):  
+He-
 
 [03:06:01] Art Bell:  
 There may be your basic problem right there.
