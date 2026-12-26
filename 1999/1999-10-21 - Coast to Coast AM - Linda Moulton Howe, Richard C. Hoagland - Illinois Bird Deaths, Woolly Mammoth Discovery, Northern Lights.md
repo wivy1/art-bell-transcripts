@@ -287,13 +287,25 @@ You're listening to the Twin Cities Talk Station, AM 1500 KSTP.
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:19:18] Art Bell:  
-Good morning, everybody. I'm Art Bell. Richard C. Hoagland is here. And by the way, our woolly mammoth friend, perfectly preserved in ice, has been flown to guess where? Arizona. Now, I live in the American Southwest, as you well know from the recent earthquake info. And during the summer here, it can get to 118 degrees, as it does down in Arizona. And of course, Y2K is coming, and you know me. I always tend to sort of look at the negative side of things, and somehow in my mind, I picture this 118 degree day. Oh, Harry, better check it. The power has failed. The power has failed. Let's try it again. By the way, this coming Monday night, I am going to be here live, because toward the end of the week I'm going to be going to Mackinac Island in Michigan for the Somewhere in Time reunion. So live with Ghost to Ghost on Monday, and then Tuesday Chris Carter, executive producer of Harsh Realm and of course X-Files, and on and on and on is going to be here in the first hour. Second hour is going to be Uri Geller. So I thought I would pass that on to you once again, Richard C. Hoagland. Richard, you're back on the air. Hi there.
+Good morning, everybody. I'm Art Bell. Richard C. Hoagland is here. And by the way, our woolly mammoth friend, perfectly preserved in ice, has been flown to guess where? Arizona. Now, I live in the American Southwest, as you well know from the recent earthquake info. And during the summer here, it can get to 118 degrees, as it does down in Arizona. And of course, Y2K is coming, and you know me. I always tend to sort of look at the negative side of things, and somehow in my mind, I picture this 118 degree day. Oh, Harry, better check it. The power has failed. The power has failed. Let's try it again. By the way, this coming Monday night, I am going to be here live, because toward the end of the week I'm going to be going to Mackinac Island in Michigan for the Somewhere in Time reunion. So live with Ghost to Ghost on Monday, and then Tuesday Chris Carter, executive producer of Harsh Realm and of course X-Files, and on and on and on is going to be here in the first hour. Second hour is going to be Uri Geller. So I thought I would pass that on to you. Once again, Richard C. Hoagland. Richard, you're back on the air.
 
-[00:20:44] Richard C. Hoagland:  
-Hi. By the way, you know I live downwind of- weather systems go from west to east, Art.
+[00:20:43] Richard C. Hoagland:  
+Hi there.
+
+[00:20:44] Art Bell:  
+Hi. Um, I am -
+
+[00:20:45] Richard C. Hoagland:  
+By the way, you know I live downwind.
+
+[00:20:49] Art Bell:  
+Of?
+
+[00:20:49] Richard C. Hoagland:  
+Weather systems go from west to east, Art.
 
 [00:20:52] Art Bell:  
-That's right.
+That's right. Ariz-
 
 [00:20:52] Richard C. Hoagland:  
 Because it's coming this way.
@@ -310,8 +322,14 @@ Mm-hmm. You're wel- very welcome. But I mean, in Arizona, you know, Harry, the p
 [00:21:03] Richard C. Hoagland:  
 Yep. Well, actually, this is interesting because it means that we can actually kind of eavesdrop and look over these guys' shoulders and see what's really going on.
 
-[00:21:10] Art Bell:  
+[00:21:09] Art Bell:  
+Mm.
+
+[00:21:10] Richard C. Hoagland:  
 Not that far away.
+
+[00:21:11] Art Bell:  
+Mm.
 
 [00:21:11] Richard C. Hoagland:  
 You approach them from the west, and I'll approach them from the east.

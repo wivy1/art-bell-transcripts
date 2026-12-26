@@ -1979,7 +1979,13 @@ No, that came from my show, and that -
 Did it?
 
 [01:33:31] Art Bell:  
-Yes, it did, and that is not the hair sample or fur sample, if you will, or whatever it is that is presently being examined. That was another case.
+Yes, it did, and that is not the hair sample or fur sample, if you will,
+
+[01:33:37] Caller 20 (Mike):  
+Right.
+
+[01:33:37] Art Bell:  
+or whatever it is that is presently being examined. That was another case.
 
 [01:33:41] Caller 20 (Mike):  
 Okay.
