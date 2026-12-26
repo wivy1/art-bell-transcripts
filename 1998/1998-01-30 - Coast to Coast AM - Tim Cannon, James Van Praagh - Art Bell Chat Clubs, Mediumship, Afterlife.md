@@ -221,7 +221,13 @@ Because I know that I have hurt people. We all have. We're just not perfect.
 Exactly. We're not perfect.
 
 [00:16:04] Art Bell:  
-To go through that and to imagine that you would have to face up to what they felt that's really terrifying
+To go through that and to imagine that you would have to face up to what they felt-
+
+[00:16:09] James Van Praagh:  
+Wild, huh?
+
+[00:16:09] Art Bell:  
+That's- that's really terrifying.
 
 [00:16:11] James Van Praagh:  
 But then it forces you to start living your life on this earth in a different way, doesn't it?

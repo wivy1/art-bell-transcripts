@@ -271,7 +271,7 @@ When is he going to be a guest? I would like him to ask about that.
 Okay.
 
 [00:10:13] Caller 4 (Kane):  
-And let's see here. My name's Kane. I'm from Washington. Let's see. I'm over here.
+And let's see here. My name's Kane. I'm from Washington. Let's see. Kind of nervous here.
 
 [00:10:22] Ramona Bell:  
 I'll take a deep breath.

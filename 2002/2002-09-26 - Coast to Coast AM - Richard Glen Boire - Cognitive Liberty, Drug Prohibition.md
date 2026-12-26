@@ -250,7 +250,7 @@ We- I promise you we'll have you back on the air. Did you happen to hear what I 
 No.
 
 [00:32:08] Art Bell:  
-All right. Here's in a nutshell: if the framers thought that our right to absolute free speech was so important as to make it in the first important amendment to the Constitution, then why didn't they also include our, as you're suggesting, our inherent birthright to do as we will with our own bodies? I mean, why didn't they include that as a right, so as almost important as speech? So it could have been like the Second Amendment said of the gun thing, and then they could have the gun thing. In other words, if it's that important, why wasn't it right there?
+All right. Here's in a nutshell: if the framers thought that our right to absolute free speech was so important as to make it in the first important amendment to the Constitution, then why didn't they also include our, as you're suggesting, our inherent birthright to do as we will with our own bodies? I mean, why didn't they include that as a right, so as almost important as speech? So it could have been like the Second Amend- 'stead of, 'stead of the gun thing, and then they could have the gun thing. In other words, if it's that important, why wasn't it right there?
 
 [00:32:52] Richard Glen Boire:  
 Well, that's a good question. I think that there's a number of reasons. One, it was probably so self-evident, and at the time, the situation with respect to different scientific advancements and drugs and other pharmaceutical-

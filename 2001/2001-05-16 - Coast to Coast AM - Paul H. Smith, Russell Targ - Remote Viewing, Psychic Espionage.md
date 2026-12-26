@@ -360,7 +360,13 @@ Since there is- This is Russ Targ.
 Yes.
 
 [00:38:32] Russell Targ:  
-Since there is a mind-to-mind connection, that if I visualize something, then you have a good chance of learning how to pick up what I'm visualizing, and therefore my thoughts could have an effect on your thoughts, and that's mental telepathy. So consequently, I would have the opportunity to confuse you by sending you a confusing signal. And in the World Chess Championship with Bobby Fischer, there was concern that Russian parapsychologists were sitting in the front row, trying to confuse Bobby. Of course, really, of course, didn't work. He won anyway, but there was a Russian parapsychologist at the 1972 chess championship in Iceland.
+Since there is a mind-to-mind connection, that if I visualize something, then you have a good chance of learning how to pick up what I'm visualizing, and therefore my thoughts could have an effect on your thoughts, and that's mental telepathy. So consequently, I would have the opportunity to confuse you by sending you a confusing signal. And in the World Chess Championship with Bobby Fischer, there was concern that Russian parapsychologists were sitting in the front row, trying to confuse Bobby. Of course, it didn't-
+
+[00:39:06] Art Bell:  
+Really?
+
+[00:39:07] Russell Targ:  
+Of course, didn't work, 'cause he won anyway, but there was a Russian parapsychologist at the 1972 chess championship in Iceland.
 
 [00:39:17] Art Bell:  
 Did we have anybody there?

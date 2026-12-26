@@ -101,7 +101,19 @@ Basically, yes.
 Yes.
 
 [00:17:54] Kevin FitzGerald:  
-There are cells in our body and this is getting very, very esoteric and detailed on you but just to be accurate, there are cells in your body. For instance, your for men it would be the sperm cells that have only half the complement, right? Because they are going to be fused with egg cells, so the other half. Sure. Sure. That technically they don't. And the other is that in some of your immune system cells, genetic rearrangements occur so that they can do a particular job. You know, for make particular antibodies or whatever. And so, if you were to use one of your T cells or B cells for cloning like this, you would in fact have a sort of semi-impaired immune system.
+There are cells in our body and this is getting very, very esoteric and detailed on you but just to be accurate, there are cells in your body. For instance, your for men it would be the sperm cells that have only half the complement, right? Because they are going to be fused with egg cells,
+
+[00:18:14] Art Bell:  
+Sure.
+
+[00:18:14] Kevin FitzGerald:  
+Which have the other half, okay?
+
+[00:18:15] Art Bell:  
+Sure.
+
+[00:18:15] Kevin FitzGerald:  
+So that technically they don't. And the other is that in some of your immune system cells, genetic rearrangements occur so that they can do a particular job. You know, for make particular antibodies or whatever. And so, if you were to use one of your T cells or B cells for cloning like this, you would in fact have a sort of semi-impaired immune system.
 
 [00:18:41] Art Bell:  
 All right, but-

@@ -725,10 +725,22 @@ I would have done it with the propulsion system, but not the vehicle. Yes.
 What would you have used?
 
 [01:00:37] Ky Michaelson:  
-Oh, I would have built. I would have been a. I would have built a vehicle much different than that. You know, the the thing that where they ran the problems that I understand had a deadman switch where they had their he what he was doing he had a lever and he'd hold his arm forward and if he was to pass out of course his arm would come back and deploy the chute well when you get about five G's put on you're more than that there ain't no way you're going to be holding your hand out in front of you and what happened as soon as the rocket motor lit well I should have steam because it was actually steam with the motor his arm came back and the parachute opened up
+Oh, I would have built. I would have been a. I would have built a vehicle much different than that. You know, the the thing that where they ran the problems that I understand had a deadman switch where they had their he what he was doing he had a lever and he'd hold his arm forward and if he was to pass out of course his arm would come back and deploy the chutes. Well,
+
+[01:00:55] Art Bell:  
+Yeah.
+
+[01:00:56] Ky Michaelson:  
+When you get about five G's put on you, or more than that, there ain't no way you're going to be holding your hand out in front of you and what happened as soon as the rocket motor lit well I should have steam because it was actually steam with the motor his arm came back and the parachute opened up
 
 [01:01:09] Art Bell:  
-I see so it's not that it didn't necessarily work it's that they didn't think about five G's in his arm
+I see. So-
+
+[01:01:10] Ky Michaelson:  
+And that- that-
+
+[01:01:11] Art Bell:  
+It's not that it didn't necessarily work. It's that they didn't think about five G's in his arm.
 
 [01:01:18] Ky Michaelson:  
 That's right actually he came real close to going across the canyon the wind blew him back and I'll tell you what pulling that parachute was the most dangerous thing he ever did so well

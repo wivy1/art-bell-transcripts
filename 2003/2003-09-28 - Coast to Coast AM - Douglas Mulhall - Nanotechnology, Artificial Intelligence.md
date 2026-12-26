@@ -770,7 +770,19 @@ That can develop an air bubble in front of them and achieve subsonic speeds.
 In water?
 
 [01:16:00] Douglas Mulhall:  
-So what- of course, what that suggests, and I guess we'll get into it later in the program, is that we're about to have a military upheaval as well, because of course that spells the end of the aircraft carrier, the big ship, you know, and a lot of other things that are.
+So what- of course, what that suggests, and I guess we'll get into it later in the program, is that we're about to have a military upheaval as well, because of course that spells the end of-
+
+[01:16:14] Art Bell:  
+Well-
+
+[01:16:14] Douglas Mulhall:  
+The aircraft carrier,
+
+[01:16:15] Art Bell:  
+Yeah.
+
+[01:16:15] Douglas Mulhall:  
+The big ship, you know, and a lot of other things that are.
 
 [01:16:18] Art Bell:  
 And a lot of navy admirals would say, you know, the end of our ships has been forecast now for several wars, and guess what? They're still there.
