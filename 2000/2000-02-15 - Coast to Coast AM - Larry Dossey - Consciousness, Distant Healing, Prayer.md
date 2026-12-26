@@ -655,16 +655,19 @@ Yeah, there really are some interesting studies going on right now, which I thin
 How much evidence is there that it eclipses? And we were talking about time earlier that that it eclipses not just the physical manifestations we've talked about, but but time itself.
 
 [01:12:11] Larry Dossey:  
-Well, let me give an example of a paper that was published just this January in a journal of which I serve as executive editor, a journal called Alternative Therapies in Health and Medicine. This was published by a professor and research director at the Institute of Transpersonal Psychology in Palo Alto, Dr. William Braud, and he looked at all of the experiments that have been done on living things, from human beings to bacteria and test tubes, in which there was something that he calls a backward time displaced retro temporal influence. Now that yeah,
+Well, let me give an example of a paper that was published just this January in a journal of which I serve as executive editor, a journal called Alternative Therapies in Health and Medicine. This was published by a professor and research director at the Institute of Transpersonal Psychology in Palo Alto, Dr. William Braud, and he looked at all of the experiments that have been done on living things, from human beings to bacteria and test tubes, in which there was something that he calls a backward time displaced retro temporal influence. Now that, that-
+
+[01:12:46] Art Bell:  
+Woof!
 
 [01:12:47] Larry Dossey:  
-That's a that's a bunch of verbiage, which means that consciousness can operate into the past and affect and affect events which we presume have already happened.
+Yeah, that's a, that's a bunch of verbiage, which means that consciousness can operate into the past and affect and affect events which we presume have already happened.
 
-[01:12:58] Larry Dossey:  
-This
+[01:12:58] Art Bell:  
+Hmm.
 
 [01:13:00] Larry Dossey:  
-Gets to be pretty heavy duty to try to lay this out very simply in a short period of time, but the gist of this is that these studies, of which there are 19, which he was able to identify, show that consciousness can reach back into the past, and if an event has happened and has been measured, but and here's the key point, has not yet been observed by a human, then consciousness in the present can reach back and affect that event, even though we presume that it has already taken place, so this is hard evidence that.
+This gets to be pretty heavy duty to try to lay this out very simply in a short period of time, but the gist of this is that these studies, of which there are 19, which he was able to identify, show that consciousness can reach back into the past, and if an event has happened and has been measured, but and here's the key point, has not yet been observed by a human, then consciousness in the present can reach back and affect that event, even though we presume that it has already taken place, so this is hard evidence that.
 
 [01:13:36] Art Bell:  
 Wait a minute!

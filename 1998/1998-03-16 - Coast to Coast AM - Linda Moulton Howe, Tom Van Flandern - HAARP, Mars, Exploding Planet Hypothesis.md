@@ -1031,10 +1031,22 @@ Yes.
 And so far, that's not panning out with the observational evidence. On my website, which can be linked to from yours, a summary of the top ten problems with the Big Bang theory, and that's one of them. There are problems with the look back that things don't look younger necessarily as we find.
 
 [02:15:41] Art Bell:  
-All right. So, folks, you should go to my website immediately. I really mean this. And scroll on down to the guest names. You will see Dr. Van Flandern's name there. Click on that. You'll go right over to his website, which is fascinating. East of the Rockies, you're on the air with Dr. Van Flandern. Where are you, please? Hello.
+All right. So, folks, you should go to my website immediately. I really mean this. And scroll on down to the guest names. You will see Dr. Van Flandern's name there. Click on that. You'll go right over to his website, which is fascinating. East of the Rockies, you're on the air with Dr. Van Flandern.
+
+[02:15:59] Caller 3:  
+Hello?
+
+[02:15:59] Art Bell:  
+Where are you, please?
+
+[02:16:00] Caller 3:  
+Hello?
+
+[02:16:01] Art Bell:  
+Hello.
 
 [02:16:03] Caller 3:  
-Hello.
+Hello. Calling from Madison, New Hampshire.
 
 [02:16:05] Art Bell:  
 Yes, sir.
@@ -1045,11 +1057,11 @@ I'm a professor from Xavier University in Cincinnati.
 [02:16:10] Art Bell:  
 Yes, sir.
 
-[02:16:10] Caller 3:  
-Oh, yes. How are you? I, I just, I thought occurred, this business about the Great Stone Face or Old Man of the Mountain in New Hampshire. I think it's just a rock formation, but
+[02:16:10] Tom Van Flandern:  
+Oh, yes. How are you?
 
-[02:16:22] Caller 3:  
-it sure does look like a human face when you look at it from just the right angle. That's just a side remark I make that people might be able to test various criteria of whether it's natural or not. by using that example. But interestingly, if you once get evolution going any way you can, however you get it going, however you get it going, then of course it can go ahead and do things if you have the time. They're utterly fantastic because it can develop and develop. Now, to some of our graduate students, oh, about three decades ago, about cosmic engineering, the idea that you take the matter around a star instead of having concentrating small planets, from that star over a much larger area, rather than letting all of most of it, all of it go by missing the small surface of little globes. And he went so far as to suggest that if you had it spread out into large spheres, so you captured most of it, then evidence that there's such were going on would be you'd have a dim heat coming off from the outside of that because the energy would be being used along the way instead of allowing most of it to fly on by. Now, if evolution works and it works anywhere, then you wouldn't disintegrate by say electromagnetic radiation by say Walsh waves, which are not subject to the effects, as Professor John Hart pointed out quite some time ago, and you would then want to communicate the choice of one in four, choice of one in four, choice of one in four business. that way. And so, if you wanted to tell somebody in some distant place how to make something, how to put together, you'd give an operational definition of the molecules by transmitting through Walsh waves, which'd be invulnerable to the Doppler shift.
+[02:16:12] Caller 3:  
+I, I just, a thought occurred, this business about the Great Stone Face or Old Man of the Mountain in New Hampshire. I think it's just a rock formation, but it sure does look like a human face when you look at it from just the right angle. That's just a side remark I make that people might be able to test various criteria of whether it's natural or not. by using that example. But interestingly, if you once get evolution going any way you can, however you get it going, however you get it going, then of course it can go ahead and do things if you have the time. They're utterly fantastic because it can develop and develop. Now, to some of our graduate students, oh, about three decades ago, about cosmic engineering, the idea that you take the matter around a star instead of having concentrating small planets, from that star over a much larger area, rather than letting all of most of it, all of it go by missing the small surface of little globes. And he went so far as to suggest that if you had it spread out into large spheres, so you captured most of it, then evidence that there's such were going on would be you'd have a dim heat coming off from the outside of that because the energy would be being used along the way instead of allowing most of it to fly on by. Now, if evolution works and it works anywhere, then you wouldn't disintegrate by say electromagnetic radiation by say Walsh waves, which are not subject to the effects, as Professor John Hart pointed out quite some time ago, and you would then want to communicate the choice of one in four, choice of one in four, choice of one in four business. that way. And so, if you wanted to tell somebody in some distant place how to make something, how to put together, you'd give an operational definition of the molecules by transmitting through Walsh waves, which'd be invulnerable to the Doppler shift.
 
 [02:18:20] Art Bell:  
 Excuse me. Excuse me, Doctor Tom. Can you translate that for us?

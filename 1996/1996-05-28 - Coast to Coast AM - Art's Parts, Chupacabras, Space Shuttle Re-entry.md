@@ -2499,10 +2499,10 @@ Yeah. My name's Tim, and I'm from New Orleans.
 Yes, Tim.
 
 [02:13:23] Caller 40 (Tim):  
-Yeah, I just spent the last four years of my college career in Arkansas, and let me tell you, when they clapped when that man got elected as president, because I
+Yeah, I just spent the last four years of my college career in Arkansas, and let me tell you, when they clapped when that man got elected as president, because-
 
 [02:13:37] Art Bell:  
-Know they did.
+I know they did.
 
 [02:13:38] Caller 40 (Tim):  
 Oh, they-they all were like they all voted for him to get him out because everything it was it was so corrupt. I mean,

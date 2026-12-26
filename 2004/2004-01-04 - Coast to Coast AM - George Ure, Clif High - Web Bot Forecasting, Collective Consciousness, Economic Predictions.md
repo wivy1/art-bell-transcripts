@@ -2219,10 +2219,16 @@ Yeah. What ends up happening, Art, is if you think of the internet, and if you'r
 Sure.
 
 [02:32:48] George Ure:  
-Okay. What ends up happening with web bots is is if we're running a web bot run and do a snapshot while the run is still out there, people pick up things on my website, and like the Gold Anti-Trust Action Coalition or Antitrust Group has a
+Okay. What ends up happening with web bots is is if we're running a web bot run and do a snapshot while the run is still out there, people pick up things on my website, and like the, the Gold Anti-Trust Action Coalition or Antitrust Group
+
+[02:33:09] Clif High:  
+Action Committee, yeah.
 
 [02:33:09] George Ure:  
-Bunch of discussions going on at places like Lymnopole, and so pieces of my post about what the web bots are predicting show up at some of these financial sites,
+And has a bunch of, of discussions going on at places like Le Metropole, and so pieces of my post about what the web bots are predicting show up at some of these financial sites,
+
+[02:33:20] Art Bell:  
+Ah.
 
 [02:33:20] George Ure:  
 And then we go out and sweep that same stuff. Then then then we end up getting this feedback loop going. So we it it it's not really the kind of thing that you can put out there on a hey today here's here's the update on the web bots. You really need to.

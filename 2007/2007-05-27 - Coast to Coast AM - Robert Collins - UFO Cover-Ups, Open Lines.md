@@ -180,16 +180,16 @@ Hey, what's up, Art?
 You at the moment, sir.
 
 [00:21:18] Caller 4:  
-Great. Question for you. Haven't heard from the GIS in a while. Are they
+Great. Question for you. Haven't heard from the GIS in a while. Are they gonna be on-
 
-[00:21:25] Caller 4:  
-scheduled for a show very soon?
+[00:21:25] Art Bell:  
+Scheduled for a show very soon.
 
 [00:21:27] Caller 4:  
-Okay, wonderful. Okay, that's all I needed to know.
+Okay, wonderful. Okay, that's all I needed to know. Thank you.
 
 [00:21:31] Art Bell:  
-Thank you. All right. Well, thank you very much for the call and the question, I guess. I have yet, after all these years, to shoot any holes in what the GIS does, and therefore it is scary. It really is scary to hear those voices and not know where they're coming from, and you know there's a limited number of places they can be coming from. Wildcard line, you're on the air. Hello,
+All right. Well, thank you very much for the call and the question, I guess. I have yet, after all these years, to shoot any holes in what the GIS does, and therefore it is scary. It really is scary to hear those voices and not know where they're coming from, and you know there's a limited number of places they can be coming from. Wildcard line, you're on the air. Hello,
 
 [00:21:55] Caller 5 (Tommy):  
 Hello, Art. This is Tommy from Seattle.

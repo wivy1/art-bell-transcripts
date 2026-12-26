@@ -2360,19 +2360,25 @@ I saw you last year here in Mesa and Arizona at the Prophecy Conference.
 Yes.
 
 [04:40:27] Caller 23 (Carol):  
-And I've got the same goosebumps and my hair standing on the end just like it was then. It was a great
+And I've got the same goosebumps and my hair standing on the end just like it was then.
 
-[04:40:32] Caller 23 (Carol):  
-show.
+[04:40:32] Robert Ghost Wolf:  
+It was a great show.
 
 [04:40:33] Caller 23 (Carol):  
-Yeah, it was phenomenal. Here in Arizona, in the Valley of the Sun, there was an ancient people known as the Hohokam. Are you familiar with them?
+Yeah, it, it was phenomenal. Here in, in Arizona, in the Valley of the Sun, there was an ancient people known as the Hohokam. Are you familiar with them?
 
 [04:40:44] Robert Ghost Wolf:  
 A little.
 
 [04:40:46] Caller 23 (Carol):  
-An old myth that I have heard for years, and I don't know how true it is or or anything about because very little is known about the people because they just disappeared, you know. Mhm. And one of the things that the old myths are is that they went to the top of the superstitions superstition mountains, which are just east of the valley,
+An old myth that I have heard for years, and I don't know how true it is or or anything about because very little is known about the people because they just disappeared, you know.
+
+[04:40:58] Robert Ghost Wolf:  
+Mhm.
+
+[04:40:59] Caller 23 (Carol):  
+And one of the things that the old myths are is that they went to the top of the superstitions superstition mountains, which are just east of the valley,
 
 [04:41:09] Robert Ghost Wolf:  
 Right?

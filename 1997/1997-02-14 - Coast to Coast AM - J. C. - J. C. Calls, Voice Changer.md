@@ -191,13 +191,22 @@ Please obviously interrupted, Lester.
 I don't agree with everything that comes on, comes on the air, and I think you just agree with some
 
 [00:06:03] J. C.:  
-Of the satanic stuff, and and you you just casually agree with Satan. Well, you know, I don't agree with everything Satan does. I don't agree with the fact that Satan inhabits the bodies of serial killers and tortures people. But now, you know, some of the things that Satan does is all right. Is that what you are saying? That you can be a sometimes Christian, but
+Of the satanic stuff, and and you you just casually agree with Satan. Well, you know, I don't agree with everything Satan does. I don't agree with the fact that Satan inhabits the bodies of serial killers and tortures people. But now, you know, some of the things that Satan does is all right. Is that what you are saying?
+
+[00:06:17] Caller 1 (Cynthia):  
+No, sir.
+
+[00:06:17] J. C.:  
+That you can be a sometimes Christian,
 
 [00:06:18] Caller 1 (Cynthia):  
-I'm
+No, sir, I cannot-
+
+[00:06:19] J. C.:  
+A Sunday Christian?
 
 [00:06:20] Caller 1 (Cynthia):  
-Not Christian, sir. I cannot apply the same standard to non-Christians as to other Christians.
+Sir, I cannot apply the same standard to non-Christians as to other Christians.
 
 [00:06:25] J. C.:  
 What's that supposed to mean, non-Christians to other Christians? Either you're Christian or you're not. If you're a non-Christian,

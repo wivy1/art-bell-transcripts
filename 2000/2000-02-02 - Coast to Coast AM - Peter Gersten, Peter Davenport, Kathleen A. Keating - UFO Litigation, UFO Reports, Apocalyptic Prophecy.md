@@ -3373,16 +3373,19 @@ Never quite comes. And so I guess that's why I've been up listening to this. It'
 I think you're going to see that very soon. I think within the year.
 
 [03:08:36] Caller 20 (Marla):  
-And I find because I've been a very strong Catholic. I mean, I honestly go to like the Latin masses. I
+And I find because I've been a very strong Catholic. I mean, I honestly go to like the, the Latin masses.
+
+[03:08:45] Kathleen A. Keating:  
+Mm-hmm.
 
 [03:08:45] Caller 20 (Marla):  
-Haven't been to an English mass ever. And
+I haven't been to an English mass ever. And-
 
 [03:08:50] Kathleen A. Keating:  
-Well, you're a lot safer than those that
+Well, you're a lot safer than those that have.
 
 [03:08:52] Caller 20 (Marla):  
-Have. So I I found myself really having a hard time dealing with aliens. And and when you said okay, they are diabolical." Diabolical. I thought, "Okay, in my heart of hearts, that's what I've always thought." But I thought, "Well, okay, maybe they aren't because I hear these people say that." But it also makes you doubt your religion. It makes you doubt God.
+So I, I've found myself really having a hard time dealing with, with aliens. And and when you said okay, they are diabolical." Diabolical. I thought, "Okay, in my heart of hearts, that's what I've always thought." But I thought, "Well, okay, maybe they aren't because I hear these people say that." But it also makes you doubt your religion. It makes you doubt God.
 
 [03:09:17] Kathleen A. Keating:  
 That's the whole idea behind it.

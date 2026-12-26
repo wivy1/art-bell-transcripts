@@ -466,16 +466,16 @@ Really, why is that privileged?
 It is. I think it has been for over 25 years. I think.
 
 [00:56:21] Art Bell:  
-What what can you tell me? What privilege covers that? Another
+What, what, can you tell me what privilege covers that? In other words-
 
 [00:56:25] Candice DeLong:  
-Probably. Oh, the
+Probably. Oh, the Privacy Act.
 
 [00:56:26] Art Bell:  
-Privacy. I mean, I understand doctor-patient privilege. No,
+I mean, I understand doctor-patient privilege.
 
 [00:56:28] Candice DeLong:  
-It's the Privacy Act.
+No, it's the Privacy Act.
 
 [00:56:30] Art Bell:  
 The Privacy Act.
@@ -1403,10 +1403,10 @@ Yeah, any major terrorist action at all is going to really wreck the economy. I 
 Yeah, it's very worrisome, and I, you know, you have brought up a couple of points. One is in regards to another terrorist attack. It could be something as severe as a jetliner going into a building, or a dirty bomb, God forbid, or it could be a car bomb in front of a school-any number of things that we haven't thought of-that go on in Israel all the time. The effect not only is going to be devastating on the economy. One of the other things you've brought up is the foreign students in this country from what I would call criteria countries. I think are going to have to pack up and leave.
 
 [02:19:06] Art Bell:  
-I
+Pack up and-
 
 [02:19:06] Candice DeLong:  
-Can't imagine Americans being tolerant anymore.
+I can't imagine Americans being tolerant anymore.
 
 [02:19:09] Art Bell:  
 Pack up and leave.

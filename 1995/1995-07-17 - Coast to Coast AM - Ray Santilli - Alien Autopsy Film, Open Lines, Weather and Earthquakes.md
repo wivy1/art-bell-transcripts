@@ -37,9 +37,6 @@ All right, well I've got enough material. As as you know, Waco hearings get unde
 
 By the way, they dug down trying to find Jesse James, and guess what? So far, no Jesse James in the grave. They're going to dig more tomorrow, but I mean they're way down there now, and so far not even a bone. So a lot of people are starting to think maybe Jesse got away with it, faked his own death, and lived out his life, no doubt happily someplace or another. We'll be right back.
 
-[00:19:54] Unknown Speaker 1:  
-Ray Santilli;
-
 [00:20:38] Art Bell:  
 You're really going to love this one. Street gang activity that was once confined, by the way, is according to Newsweek. Street gang activity once confined to South Central L.A., Chicago, and New York's Harlem, has now been reported throughout. Guess where? The U.S. military. The magazine reported in its July 24th issue that notorious L.A. street gangs like the Crips, the Bloods, and Chicago's folk gangsters, are now active in all four branches of the armed services, and at more than fifty, count'em, fifty military bases around the U.S. It said most gang crimes, such as drug trafficking, robbery, assault, and at least 10 cases of homicide, have taken place off base and off duty. But it adds that Army enlisted men have been photographed flashing gang signs in the middle of the Gulf War. It also said some gangs stake out turf on aircraft carriers at sea. was a gang member that ran for office in Chicago. He didn't make it, but he ran, and now we hear they're in the U.S. military. That to me, that to me is actually unbelievable. I was in the Air Force, and to imagine gang activity in the military is about as unimaginable for me as anything I've ever heard. But there you are. That's Newsweek.
 
@@ -360,8 +357,8 @@ You know our two local papers, very liberal over the weekend, were discussing th
 [00:40:09] Art Bell:  
 I'm a strong supporter of it today, always have been. I agree. There would have been hundreds of thousands of U.S. casualties. And Jerry, I'll tell you something. I think the psychology then is applicable today under certain conditions, and I'll talk about that after the top of the hour, Jerry. I've got to run. We have news. Thank you very much. That's Jerry in Minneapolis from KSTP. I can't believe we're going to have KSTP and WSTP. That's really pretty cool. Anyway,
 
-[00:41:33] Unknown Speaker 2 (recording):  
-This is the CBC Radio Network.
+[00:41:13] Ross Mitchell:  
+Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:41:35] Art Bell:  
 It is. Good morning, everybody. Good to be with you. Live, unscreened talk radio throughout the nighttime right here, and we'd love to hear from you. So pick up a telephone and join in. I'll review the news next hour. I've got a couple of faxes here. “Art, concerning Bosnia. Bill Clinton seems to be echoing Lyndon Johnson. Remember, didn't Johnson say, "I'll not send young American boys to do a job that young Vietnamese boys ought to be doing for themselves"? We went anyway. However, in this case, they do want to do it themselves. The current situation is our fault for not allowing these poor people to defend themselves earlier. The reported atrocities and murder is on the heads of those who endorsed the arms embargo. It's like spotting someone who's drowning and not throwing them a life jacket. It's as simple as this: the UN peacekeeping forces shouldn't even be there anymore, 'cause there is no peace to keep. Get 'em out. Lift the damn arms embargo and let those people have the self-respect of defending themselves and their families. There, I made a decision. Does that qualify me to be president for a day?” Yes, actually it does, Eric. Up in Grants Pass, where he reiterates they're having to the south severe lightning weather. All across America is, to say the least, weird. 190 dead in Chicago. Projections, even though it's cooled, of as many as 300. I think it's weird. I know it's older people, and I know it's hot, and I know the power failed. But I'm telling you, that's not supposed to happen in America, is it? Back to the lines. West of the Rockies, you are on the air. Good morning.
@@ -1598,8 +1595,8 @@ Oh, you were disappointed.
 [01:39:59] Caller 22 (Wayne):  
 Well, I didn't get a very- you know, you see a really good movie, and at the end of it, you have a good feeling, you know. And then you see a movie that's not so good, and sometimes you might even have a, you know, kind of a bad feeling.
 
-[01:40:12] Unknown Speaker 3:  
-Yeah.
+[01:40:12] Art Bell:  
+Yep.
 
 [01:40:12] Caller 22 (Wayne):  
 And I kind of got that kind of feeling that after this one because of well, you know, the black guy that's on there, he's portrayed as a racist against white people, and or white people messed up black people.
@@ -2305,14 +2302,14 @@ Yes.
 [02:09:10] Art Bell:  
 Hello.
 
-[02:09:11] Unknown Speaker 4:  
-Oh.
+[02:09:11] Caller 31:  
+Oh. Yeah.
 
 [02:09:12] Art Bell:  
-Hello.
+Hello. Hello?
 
 [02:09:14] Caller 31:  
-Hello. Oh, Who is this?
+Oh, who is this?
 
 [02:09:15] Art Bell:  
 Well, who are you calling?
@@ -2549,23 +2546,29 @@ Yeah, I, you know, to be honest, I can't. I'm not an expert on clocks or telepho
 
 You know, people say to me, well, you know, do we think the film is a hoax? And the only thing I can say is that when we first got this footage and first acquired it here in January of this year, you know we could have sold it a hundred times over, taken some money and walked away in January, and with no further commitment at all. The only reason that we still have the film and that we're working with the film is is just a show of our confidence in the fact that it's genuine, and you know we will work with it because hopefully we will have something that will last a good few years and that will be of benefit to everyone.
 
-[02:30:21] Unknown Speaker 5:  
-Well,
+[02:30:21] Art Bell:  
+Well, I would, I would-
 
-[02:30:21] Ray Santilli:  
-I would,
+[02:30:22] Ray Santilli:  
+You know, of course we're in it-
 
 [02:30:22] Art Bell:  
-I would, listen, Ray. I also want to say to you that I don't blame you a bit. If I had film like that, you're not a ufologist. Your life is not devoted to trying to prove or disprove this one way or the other. And I don't blame you. I mean, if you can make some dollars from this, you paid dollars for it. There's nothing wrong with that.
+I would- Listen, Ray. I also want to say to you that
+
+[02:30:26] Ray Santilli:  
+Yeah.
+
+[02:30:26] Art Bell:  
+I don't blame you a bit. If I had film like that, you're not a ufologist. Your life is not devoted to trying to prove or disprove this one way or the other. And I don't blame you. I mean, if you can make some dollars from this, you paid dollars for it. There's nothing wrong with that.
 
 [02:30:39] Ray Santilli:  
 No, I, you know, there are a couple of things. Firstly, you know, there are elements of the UFO community that are very upset that you know that we have the film because we're a commercial organisation. Well, you know, we haven't spent you know years in the library or you know going through various books and researching the subject, and you know, so I can understand that you know that us having the film is probably not the ideal situation for them. But you know, if we hadn't been a commercial company, we wouldn't have found it in the first place.
 
-[02:31:06] Unknown Speaker 6:  
-That's
+[02:31:06] Art Bell:  
+That's right.
 
 [02:31:07] Ray Santilli:  
-Right. We only stumbled across this guy because of the commercial field that we're in.
+Yeah. We only stumbled across this guy because of the commercial field that we're in.
 
 [02:31:12] Art Bell:  
 I've got a report here from Dr. Milroy.
@@ -2586,13 +2589,16 @@ Yes,
 And it doesn't help, you know, because what's been happening in each instance, every time, you know, we bring in these professionals to look at it, and they'll give their best opinion. They're generally driven mad by some of the UFO community afterwards, and they find themselves having to step backwards from you know what the position they would probably like to take. But you know, I understand that you know it's a heated subject. It is highly controversial, but you know, Kodak have come back to us and they've said that as far as they're concerned, the film is manufactured in 1927, 47, or 67. Unfortunately, they repeated the code cycles every 20 years, but you know that's as close as they can get. And you know we're doing a chemical analysis on on one frame to you know to pinpoint the year. But
 
 [02:32:58] Art Bell:  
-Okay, okay, that's very important. Now I had not heard that before. Kodak has now come back and said the film was manufactured in 27, 47, or 60. Yeah,
+Okay, okay, that's very important. Now I had not heard that before. Kodak has now come back and said the film was manufactured in 27, 47, or 67.
 
-[02:33:07] Unknown Speaker 7:  
-So
+[02:33:07] Ray Santilli:  
+Yeah. Kodak released an official press statement three days ago because, or four days ago because they've analysed the film both in Hollywood, in London, and in Europe,
 
-[02:33:08] Ray Santilli:  
-Kodak released an official press statement three days ago because or four days ago because they've analysed the film both in Hollywood, in London, and in Europe, and they've come up with the film was manufactured in 1927, 47, or 67. Unfortunately, they used the same code sequence every 20 years, which meant that even they were unable using you know the regular technology to hand to date the film exactly.
+[02:33:17] Art Bell:  
+Uh-huh.
+
+[02:33:17] Ray Santilli:  
+And they've, they've come up with the film was manufactured in 1927, 47, or 67. Unfortunately, they used the same code sequence every 20 years, which meant that even they were unable using you know the regular technology to hand to date the film exactly.
 
 So what they've, what we've now done is that there's apparently another test, which is a chemical test, which involves the destruction of one frame. So that's going, that that will be attempted next, and hopefully we'll be able to pinpoint the year exactly.
 
@@ -2864,8 +2870,8 @@ You take care. That's Ray Santilli in London, England. And there you've got it. 
 [02:43:55] Art Bell:  
 You're listening to the CBC Radio Network out across America and beyond. We'll be right back.
 
-[02:44:54] Unknown Speaker 8 (recording):  
-Network.
+[02:44:32] Ross Mitchell:  
+Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:44:54] Art Bell:  
 Wasn’t that cool? That was Ray Santilli in London. God, we had a great connection.

@@ -1454,28 +1454,43 @@ I'm not familiar with. No.
 Okay. Operation Northwoods was released by the Freedom of Information Act. It was during the Kennedy administration when Lemnitzer, who was the chief of, you know, general staff, whatever, had this plan to create terrorism. Excuse me, terrorism within America to blame on the Cubans, and it entails. And you can get it. It's Freedom of Information.
 
 [02:13:18] Art Bell:  
-To to to what to what? Excuse me, dear. To what end to create terrorism in America for what?
+To, to, to what?
+
+[02:13:19] Caller 8:  
+He wanted to hijack-
+
+[02:13:20] Art Bell:  
+To, to- Excuse me, dear. To what end? To create terrorism in America for, for what reason?
 
 [02:13:23] Caller 8:  
-He was hijacking airplanes. He wanted to hijack airplanes to crash into buildings
+To, to- He was hijacking airplanes. He wanted to hijack airplanes to crash into buildings
 
 [02:13:27] Art Bell:  
-To
+Yeah.
 
 [02:13:27] Caller 8:  
-Build fear amongst the Americans so that they would be happy-not happy is the word-but frightened enough to invade Cuba, because Cuba was then the enemy. Kennedy vetoed that idea. They also wanted to sabotage Glenn. I'll get his name on John Glenn's orbit around the Earth. So that's Operation Northwoods. It was resurrected by the neocons, and the reason being that that Iraq was so high on the agenda. First of all, they went into Afghanistan. Now, Karzai was with.
+To build fear amongst the Americans so that they would be happy-not happy is the word-but frightened enough to invade Cuba, because Cuba was then the enemy. Kennedy vetoed that idea. They also wanted to sabotage Glenn. I always get his name wrong. John Glenn's orbit around the Earth. So that's Operation Northwoods. It was resurrected by the neocons, and the reason being that that Iraq was so high on the agenda. First of all, they went into Afghanistan. Now, Karzai was with-
 
-[02:14:02] Art Bell:  
-First-time callers, area code 775-727-1222. Blow up here a little bit. Okay, I
+[02:14:02] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[02:14:08] Art Bell:  
+Slow up here a little bit.
 
 [02:14:09] Caller 8:  
-Just don't want to take too much time.
+Okay, I just don't want to take too much time.
 
 [02:14:11] Art Bell:  
-Right. What I want you to do is to get to the core of what you're trying to say?
+Right. What I want you to do is to get to the core of what you're trying to say.
 
 [02:14:15] Caller 8:  
-Okay. The core of this is that you asked your guest what speech would have been made. I have an idea for that, but not to take up too much time. I will just give you the facts that I have researched, and they are facts; they've been verified.
+Okay. The core of this is that you asked your guest what speech would have been made. I have an idea for that, but not to take up too much time. I will just give you the facts that I have researched,
+
+[02:14:27] Art Bell:  
+All right.
+
+[02:14:27] Caller 8:  
+And they are facts; they've been verified.
 
 [02:14:29] Art Bell:  
 Yes, but nevertheless, my dear, why don't you? Since we've got you, what would you, as president, have suggested we do versus what the president did?

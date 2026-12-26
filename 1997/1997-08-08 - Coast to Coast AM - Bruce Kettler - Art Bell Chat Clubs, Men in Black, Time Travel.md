@@ -900,28 +900,46 @@ What do you call it-an air conditioner?
 Yeah.
 
 [00:54:07] Caller 5:  
-That's all it is. I was just turning it off occasionally to make a noise.
+That's all it is. I was just turning it off occasionally
+
+[00:54:10] Art Bell:  
+I see.
+
+[00:54:10] Caller 5:  
+So it wouldn't make a noise.
 
 [00:54:11] Art Bell:  
-Oh well, that's very honest of you. Have you got the right button this time?
+Oh, well, all right. That's very honest of you, Mr. MIB.
 
-[00:54:15] Caller 5:  
-There.
+[00:54:13] Caller 5:  
+Have you got the right button this time there?
 
 [00:54:15] Art Bell:  
-I do now, but I am. Yeah. So I was so disappointed. The man. Yeah.
+I, I do.
+
+[00:54:16] Caller 5:  
+Oh.
+
+[00:54:16] Art Bell:  
+Now, but I am-
+
+[00:54:17] Caller 5:  
+Yeah.
+
+[00:54:18] Art Bell:  
+So I was so disappointed. The man, the man-
 
 [00:54:21] Caller 5:  
-I really was afraid that somebody somewhere was coming after me on that one.
+Yeah, I really was afraid that somebody somewhere was coming after me on that one.
 
 [00:54:24] Art Bell:  
-Uh huh. The man asked about Phoenix. I've heard that
+Uh-huh. The, the man asked about Phoenix. Now-
 
-[00:54:28] Art Bell:  
-just a little bit.
+[00:54:27] Caller 5:  
+I heard that, just a little bit.
 
 [00:54:29] Art Bell:  
-Now the Phoenix lights are one of the most confusing.
+Now, now the Phoenix lights are one of the most confusing.
 
 [00:54:32] Caller 5:  
 Yes.
@@ -2906,10 +2924,10 @@ My father took me to West Virginia. Took me out into the mountains, camping trip
 Oh no!
 
 [02:15:04] Caller 21:  
-And
+And-
 
 [02:15:05] Art Bell:  
-the last thing you want to hear from your dad.
+It's the last thing you want to hear from your dad.
 
 [02:15:07] Caller 21:  
 Well, it's you know, this is I'm like, what are you talking about? This that was it's ridiculous. But to make a long story short, there in the middle of nowhere in the woods of West Virginia, where we were camping, a man in black appears at the campsite. And this man in black told me that what I what was to be expected of me was that I would go and bathe in a pool, just really nothing more than just a little hollow where a creek was running, and it filled up. I go into the pool,

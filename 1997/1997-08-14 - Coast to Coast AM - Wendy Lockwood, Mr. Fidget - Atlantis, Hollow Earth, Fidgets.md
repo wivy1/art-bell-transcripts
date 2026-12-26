@@ -2199,13 +2199,13 @@ Yeah, with a digital camera, he'd be able to do that.
 Yep. And oh, by the way, Art, too. Some of these photos, I don't know what you're going to get or not. I'm trying to kind of reserve my physical image. Okay, I want to be a cartoon character. Okay, because I want to be able to go into Denny's in five years and get a grand slam over medium with all bacon without having people go, "It's the Fidget guy," you know. And so I'll be cartoon, just like in the comic book. My voice and my persona will always be there.
 
 [02:07:13] Art Bell:  
-Well, what's going to happen though if he sends a picture of you at the phone there in Santa
+Well, what's going to happen though if he sends a picture of you at the phone there in Santa Cruz?
 
 [02:07:18] Mr. Fidget:  
-We had him take a picture of my hands and the phone, and we had him take pictures of you know so that my physical form could be you know it's like I'm not afraid of it, all right? But it's like you don't want to you don't want to
+No, no, we had him take a picture of my hands and the phone, and we had him take pictures of, you know, so that my physical form could be, you know, it's like I'm not afraid of it, Art, but it's like-
 
-[02:07:29] Art Bell:  
-Be you don't want to be a celebrity.
+[02:07:28] Art Bell:  
+You don't want to, you don't want to be, you don't want to be a celebrity.
 
 [02:07:32] Mr. Fidget:  
 Well, I'm well. It's not even I'm already a celebrity because the fidgets are coast to coast. But

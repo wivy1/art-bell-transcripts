@@ -3652,10 +3652,7 @@ In other words, you could be a counterbalance. Anyway, listen, I gotta go.
 Okay.
 
 [02:56:08] Art Bell:  
-All right. Bye. Ask and ye shall receive. Weird night, huh? Tomorrow, a submarine commander will be here. Boy, does he have some
-
-[02:56:30] Art Bell:  
-stories to tell you. This is Coast to Coast AM. I'm Art Bell.
+All right. Bye. Ask and ye shall receive. Weird night, huh? Tomorrow, a submarine commander will be here. Boy, does he have some stories to tell you. This is Coast to Coast AM. I'm Art Bell.
 
 [02:59:25] Art Bell:  
 Well, there you are. Nanu, nanu, my foot. Every now and then, I've just got to do that for fun. West of the Rockies. You're on the air. Good morning. Hello there. Oh, wait a minute. I've got to do this first. Now let's try it. We'll do East of the Rockies. You're on the air. Good morning.

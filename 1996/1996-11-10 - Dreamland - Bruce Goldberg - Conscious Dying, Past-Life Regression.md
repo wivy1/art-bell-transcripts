@@ -549,16 +549,28 @@ All right. I interviewed, and we'll interview again soon. Father Malachi Martin.
 Yes, as a matter of fact, there is. And let me just tell you why this wasn't. The reason why the parents, you have to understand, these were very Pentecostal type of people from the Midwest who were not very well educated, and assumed that a child who's speaking with the vocabulary of an adult
 
 [00:42:32] Art Bell:  
-And
+Yes.
 
 [00:42:33] Bruce Goldberg:  
-Talking about having cancer and having symptoms must be possessed. Of
+And talking about having cancer and having symptoms
+
+[00:42:34] Art Bell:  
+Is possessed. Of course, yes.
+
+[00:42:35] Bruce Goldberg:  
+Must be possessed.
 
 [00:42:36] Art Bell:  
-Course.
+Of course.
 
 [00:42:37] Bruce Goldberg:  
-Now, in reality, what possession is is there are demonic entities out there, and I will be the first to testify to those. There are many others who do it. This is This isn't the hell substantiation. What this is, there are entities out there that are not angels. They are not perfect entities. There are true demonic entities. I've only dealt with myself what we call the minor ones. I've not dealt with the ones that would cause people's head to spin, if you will.
+Now, in reality, what possession is is there are demonic entities out there, and I will be the first to testify to those. There are many others who do it.
+
+[00:42:43] Art Bell:  
+Oh?
+
+[00:42:44] Bruce Goldberg:  
+This is, this is different now. This isn't the hell substantiation. What this is, there are entities out there that are not angels. They are not perfect entities. There are true demonic entities. I've only dealt with myself what we call the minor ones. I've not dealt with the ones that would cause people's head to spin, if you will.
 
 [00:43:01] Art Bell:  
 Yeah.
@@ -801,10 +813,10 @@ Well, because first of all, the guides, the higher self or the angelic spirit, t
 West of the Rockies, you're on the air with Doctor Bruce Goldberg. Hello.
 
 [00:54:05] Caller 2:  
-I'm sorry, I got the wrong number. I thought it was Art
+Oh, I'm sorry, I got the wrong number. I thought it was Art Bell.
 
 [00:54:07] Art Bell:  
-Bell. It is Art Bell. Doctor Goldberg is my guest.
+It is Art Bell. Doctor Goldberg is my guest.
 
 [00:54:11] Caller 2:  
 Oh, okay. I'll turn my radio off.
@@ -812,14 +824,11 @@ Oh, okay. I'll turn my radio off.
 [00:54:13] Art Bell:  
 Yeah, by all means.
 
-[00:54:14] Caller 2:  
-I
-
 [00:54:14] Bruce Goldberg:  
-Haven't taken over the universe yet,
+I haven't taken over the universe yet, ma'am.
 
 [00:54:15] Art Bell:  
-Ma'am. Tell us where you're calling from, please.
+Tell us where you're calling from, please.
 
 [00:54:17] Caller 2:  
 Fresno, California.

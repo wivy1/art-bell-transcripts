@@ -1962,16 +1962,16 @@ Because I go, oh no, oh, it's, oh, I'm concentrating. it's gonna be St. Louis.
 Oh, it's gonna be close to a yard, one yard. Oh my God. Now, what do you think people would say if I presented that as genuine, huh? I'd have mud all over me.
 
 [02:33:18] Caller 20:  
-Well, but see, I'm questioning even with Ed remote remote viewing it a month in advance, and again saying, well, well, I
+Well, but see, I'm questioning even with Ed remote remote viewing it a month in advance, and again saying, now, well-
 
-[02:33:27] Art Bell:  
-Know, but at least
+[02:33:26] Art Bell:  
+Well, I know, but at least-
 
 [02:33:27] Caller 20:  
-Correct
+I didn't come up with the correct data because of the case-
 
-[02:33:27] Art Bell:  
-Data because of the case. Oh, come on now, but at least give me a break here. At least when you do it a month in advance, people can say, "Man, you screwed that one up, didn't you? " Wasn't a Florida team, was it? But remote viewing one in reverse-it's already happened. Right. I could give you yesterday's Dow Jones results and the Nasdaq too. What are you going to do with that? First time caller line, you're on the air.
+[02:33:29] Art Bell:  
+Oh, come on now, but at least give me a break here. At least when you do it a month in advance, people can say, "Man, you screwed that one up, didn't you? " Wasn't a Florida team, was it? But remote viewing one in reverse-it's already happened. Right. I could give you yesterday's Dow Jones results and the Nasdaq too. What are you going to do with that? First time caller line, you're on the air.
 
 [02:33:58] Caller 21 (Stan):  
 Hello.

@@ -2074,11 +2074,14 @@ Well, don't you wonder yourself then about? I mean, no apparent motive has been 
 [02:50:29] Michael Drosnin:  
 Of course, it has.
 
+[02:50:30] Art Bell:  
+Well-
+
 [02:50:30] Michael Drosnin:  
-Well, a wonderful thing has been achieved.
+A wonderful thing has been achieved.
 
 [02:50:33] Art Bell:  
-The truth is out.
+The truth is out?
 
 [02:50:34] Michael Drosnin:  
 The truth has been told. The burglar said to me, "What are you trying to do to me? Turn me into Daniel Ellsberg?"

@@ -536,14 +536,11 @@ Well, he mentioned the 1994 earthquake up there in Alaska. What he didn't mentio
 [01:50:03] Art Bell:  
 Are you aware of that, Doctor?
 
-[01:50:04] Caller 1:  
-The
-
 [01:50:04] Nicholas J. Begich:  
-1964 earthquake.
+The 1964 earthquake.
 
 [01:50:07] Art Bell:  
-64\.
+64, you mean, yes.
 
 [01:50:08] Nicholas J. Begich:  
 I was unaware of the deep nuclear blast. I'd not really seen that correlation.

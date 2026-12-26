@@ -1397,13 +1397,13 @@ Oh God!
 And it's been done. It's been done for centuries, Art. It's not something brand new.
 
 [01:21:29] Art Bell:  
-Well, you know, law enforcement tends to say that there's very little of that kind of thing actually going on. But why would they know about
+Well, you know, law enforcement tends to say that there's very little of that kind of thing actually going on. But on the other hand-
 
-[01:21:40] Art Bell:  
-it?
+[01:21:39] Evelyn Paglini:  
+Why would they know about it? I mean, they're not gonna-
 
 [01:21:41] Art Bell:  
-But on the other hand, Evelyn, there have been ritual killings, haven't there?
+But on the, on the other hand, Evelyn, there have been ritual killings, haven't there?
 
 [01:21:47] Evelyn Paglini:  
 Very much so, and the police force is not going to find out about it. They don't advertise it to the public. These are secret societies that have been around for centuries, and part of their ritual practices is sometimes the sacrificing of human.

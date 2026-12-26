@@ -800,7 +800,7 @@ The reality is there is strength of hallucinogens is not up and up. It's down an
 Okay, okay. Bottom line is you disagree on the first part of the question. Listen, we're at a break point again. Can you do one more hour?
 
 [01:26:35] Peter Gorman:  
-Yeah, you got it in you.
+Yeah, you got it in you?
 
 [01:26:36] Art Bell:  
 Oh,
@@ -809,19 +809,13 @@ Oh,
 Is your wife okay?
 
 [01:26:38] Art Bell:  
-I do five hours.
+Hey, I do five hours.
 
 [01:26:39] Peter Gorman:  
-I know, but
+I know, but you were saying you might say-
 
 [01:26:39] Art Bell:  
-I'm saying you
-
-[01:26:40] Peter Gorman:  
-Might say.
-
-[01:26:40] Art Bell:  
-Well, I don't know. I'm monitoring by the break, Peter. So we'll see. If you've got it, I've got it. Peter Gorman is my guest. This is Coast to Coast AM.
+Five hours- Well, I don't know. I'm monitoring by, by the break, Peter. So we'll see. If you've got it, I've got it. Peter Gorman is my guest. This is Coast to Coast AM.
 
 [01:28:29] Art Bell:  
 My guest is Peter Gorman. He's editor in chief of High Times magazine, and we'll get back to him and try and lay pretty heavily into the phones this hour.

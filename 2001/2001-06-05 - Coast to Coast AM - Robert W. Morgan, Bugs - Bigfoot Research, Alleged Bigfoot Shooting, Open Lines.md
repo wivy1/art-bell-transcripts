@@ -2551,13 +2551,22 @@ I think, as public as it is right now, sir, it is what it is. My dilemma is what
 I just hope that some way, somehow, that these two beings or whatever could contribute to, like Robert says, that we find out and they would be protected. That's in the future.
 
 [02:38:16] Robert W. Morgan:  
-That's the whole thing, and I couldn't agree with you more. And I hope that this somehow comes about and comes to pass, one way or the other. But I certainly I applaud you, sir, for wanting this to come to fruition. And certainly I'm ready to walk out and get in the van right now. But
+That's the whole thing, and I couldn't agree with you more. And I hope that this somehow comes about and comes to pass, one way or the other. But I certainly I applaud you, sir, for wanting this to come to fruition. And certainly I'm, I'm ready to, to walk out and get in the van right now. But-
+
+[02:38:37] Art Bell:  
+Well-
 
 [02:38:38] Robert W. Morgan:  
-we'll have to take it as to what it is.
+We'll have to take it as to one step at a time.
 
 [02:38:39] Art Bell:  
-That's up. That's up to Bugs. That's right. If Bugs decides he wants to trust you with this information, brother, it'll be on the way to you. Believe me. West of the Rockies, you're on the air with Robert W. Morgan and Art Bell. Hi. Oh no, I'm sorry, I didn't push that damn button. Sticks west of the Rockies with a sticking button. You're on the air. Hi.
+That's up. That's up to Bugs.
+
+[02:38:41] Robert W. Morgan:  
+That's right.
+
+[02:38:42] Art Bell:  
+If, if Bugs decides he wants to trust you with this information, brother, it'll be on the way to you. Believe me. West of the Rockies, you're on the air with Robert W. Morgan and Art Bell. Hi. Oh no, I'm sorry, I didn't push that damn button. Sticks west of the Rockies with a sticking button. You're on the air. Hi.
 
 [02:38:59] Caller 12:  
 Ah, you got me now.

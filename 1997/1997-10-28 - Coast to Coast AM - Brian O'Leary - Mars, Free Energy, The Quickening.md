@@ -632,10 +632,10 @@ Light?
 Yeah, it was is well, I call it a UFO.
 
 [00:56:28] Art Bell:  
-Okay, I heard there was something down that occurred down in Texas. What was
+Okay, I heard there was something down that occurred down in Texas. What was it?
 
 [00:56:33] Caller 9:  
-It? It well, they called it, they had it on the news, you know, and they said it was a shooting star. It was just it was a bright light in the sky, you know.
+It- Well, they, they called it, they had it on the news, you know, and they said it was a shooting star. It was just it was a bright light in the sky, you know.
 
 [00:56:43] Art Bell:  
 Oh yes, all right. Now this is the one that was seen across Texas, across parts of New Mexico, even Arizona.

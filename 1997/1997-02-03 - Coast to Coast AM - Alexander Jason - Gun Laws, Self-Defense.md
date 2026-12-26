@@ -1225,22 +1225,28 @@ No no
 They're
 
 [01:48:49] Alexander Jason:  
-Not. No, I'm very familiar. Evan Marshall is a fraud. This complete hoax. He doesn't have any data on this stuff. So what I'm saying is, if you shoot somebody, if I could give you a couple of cases, he said, and this with this bullet, this guy fell over immediately. With this bullet, this guy continued for 10 minutes. The important thing is where did it hit him? Sure, sure. A homogeneous situation. If you hit a guy in the spine, it's one thing. Do you shoot through his lung? That's a whole different story. Sure, I
+Not. No, I'm very familiar. Evan Marshall is a fraud. This complete hoax. He doesn't have any data on this stuff. So what I'm saying is, if you shoot somebody, if I could give you a couple of cases, he said, and this with this bullet, this guy fell over immediately. With this bullet, this guy continued for 10 minutes. The important thing is where did it hit him?
+
+[01:49:06] Caller 7 (Kevin):  
+Sure, sure.
+
+[01:49:07] Alexander Jason:  
+It's not a homogeneous situation. If you hit a guy in the spine, it's one thing. Do you shoot through his lung? That's a whole different story.
 
 [01:49:13] Caller 7 (Kevin):  
-Understand that. Not the bullet. So well,
+Sure, I understand that totally.
 
-[01:49:18] Alexander Jason:  
-It's
+[01:49:14] Alexander Jason:  
+It's not the bullet.
 
-[01:49:18] Caller 7 (Kevin):  
-Placement.
+[01:49:16] Caller 7 (Kevin):  
+So, well-
 
-[01:49:18] Alexander Jason:  
-It's what the bullet does.
+[01:49:17] Alexander Jason:  
+It's placement. It's what the bullet does. So that's the important thing.
 
-[01:49:20] Caller 7 (Kevin):  
-That's the important thing. That's correct. And earlier you were talking about the separation of the jacket and the core of the bullet. And Corbin has the. This is the first time I've ever heard anybody say that Evan Marshall is a hoax.
+[01:49:21] Caller 7 (Kevin):  
+That's correct. And earlier you were talking about the separation of the jacket and the core of the bullet. And Corbin has the. This is the first time I've ever heard anybody say that Evan Marshall is a hoax.
 
 [01:49:32] Alexander Jason:  
 Oh, I know. I know him for 20 years or something like that.
