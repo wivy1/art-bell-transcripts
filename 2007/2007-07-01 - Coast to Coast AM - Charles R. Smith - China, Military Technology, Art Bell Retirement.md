@@ -338,7 +338,7 @@ It's this this these are documented. They've.
 Do you have a car that does this?
 
 [00:39:29] Caller 10:  
-I do not. Yeah, I've my four thousand pound car can get 30 miles to the gallon with a simple device that's available to anyone.
+I do not. Yeah, I've my 4,000 pound car can get 30 miles to the gallon with a simple device that's available to anyone.
 
 [00:39:37] Art Bell:  
 All right. All right. Email me. We've got a break. Sorry, the hour is over. From the High Desert, I'm Art Bell. We'll be right back. Yes, indeed. Here I am. Cyber war columnist Charles R. Smith is one of America's leading experts on cyber technology and its implications for war, terrorism, privacy, and every way technology actually interacts interacts rather with our lives. He's an exclusive columnist for `Newsmax.com` as its cyber war expert and is currently president and CEO of Softwar, his own consulting company. He currently provides security software for medical information services and hospitals, encryption software for secure email, direct communications, electronic commerce, and internet website services. So, it should be a very interesting interview ahead, indeed. In a moment, Charles Smith, welcome to Coast to Coast AM.

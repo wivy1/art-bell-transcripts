@@ -797,7 +797,7 @@ Yeah, I will have it by the top of the hour, and I'll speak it verbatim and the 
 There's who the hell cares? I'm so sick of that stuff. There's
 
 [01:50:47] John Hogue:  
-230,000 Turkish soldiers that have been on the border with Kurdistan since May, and right as we speak, they are shelling back and forth on the border, about to go in to fight four thousand PKK Kurdish rebels, we have a situation there that alone could be the tripwire to a number of things escalating, and it's happening right now. And we're worried about whether Paris Hilton is seeing her shrink in the jail or not. Yeah, something that directly impact the area where all our fossil fuels, the majority of them, come, and affect and impact everybody's life in the world. If this thing should go unravel,
+230,000 Turkish soldiers that have been on the border with Kurdistan since May, and right as we speak, they are shelling back and forth on the border, about to go in to fight 4,000 PKK Kurdish rebels, we have a situation there that alone could be the tripwire to a number of things escalating, and it's happening right now. And we're worried about whether Paris Hilton is seeing her shrink in the jail or not. Yeah, something that directly impact the area where all our fossil fuels, the majority of them, come, and affect and impact everybody's life in the world. If this thing should go unravel,
 
 [01:51:33] Art Bell:  
 Of course it would. Yeah, of course it would.

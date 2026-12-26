@@ -610,7 +610,7 @@ Well, still a lot more than the UN.
 Yeah, that's true. And that's from as many different planets. Now, also, you know, the cosmos is a very, very large place, and so they would not be able to explore anything but a very, very, very small portion of it.
 
 [00:48:20] Art Bell:  
-You know, Phil, did they give you any indication at all of the species that they have studied? You know, I mean, twenty-seven thousand got in the club.
+You know, Phil, did they give you any indication at all of the species that they have studied? You know, I mean, 27,000 got in the club.
 
 [00:48:29] Phillip H. Krapf:  
 Right.

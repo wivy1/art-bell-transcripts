@@ -761,7 +761,7 @@ And I always give the example that really, you know, morals have very little to 
 They sure were.
 
 [01:02:06] Gerald Celente:  
-But you know, but hey, you know, number one, there's nothing there that we need, and number two, they're black. Go to Indonesia when there was with the dictator Suharto was ruling it, he slaughtered over three hundred thousand East Timorese. I think George Bush called them Timorians.
+But you know, but hey, you know, number one, there's nothing there that we need, and number two, they're black. Go to Indonesia when there was with the dictator Suharto was ruling it, he slaughtered over 300,000 East Timorese. I think George Bush called them Timorians.
 
 [01:02:24] Art Bell:  
 Even if I try to be the devil's advocate, if I try to be, I don't have anything good to respond to that with. I mean, you're dead right. If morality was the reason, then we would have been. Oh gee, we could have invaded Cambodia, for example, when the killing fields were underway. That should have certainly motivated us, right?
