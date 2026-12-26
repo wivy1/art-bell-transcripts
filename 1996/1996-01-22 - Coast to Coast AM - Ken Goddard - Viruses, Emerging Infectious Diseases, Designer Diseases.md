@@ -337,7 +337,19 @@ Yeah, wouldn't we all? But, but, but-
 You bring up-it's a wonderful question. What do we do? You know, do we take advantage of the technology, and what does that do to us as humans?
 
 [00:15:56] Art Bell:  
-Well, all right. Yesterday, when they announced this new definitive test for breast cancer, they said it raises some horrendous questions about whether people even ought to take the test. We like that we haven't got the cure yet. Well, so there's that. Now, being forewarned is forearmed, I suppose, and you could have breasts and ovaries removed.
+Well, all right. Yesterday, when they announced this new definitive test for breast cancer,
+
+[00:16:02] Ken Goddard:  
+Mm-hmm.
+
+[00:16:03] Art Bell:  
+They said it raises some horrendous questions about whether people even ought to take the test. We like that -
+
+[00:16:11] Ken Goddard:  
+We have - we haven't got the cure yet.
+
+[00:16:13] Art Bell:  
+Well, so there's that. Now, being forewarned is forearmed, I suppose, and you could have breasts and ovaries removed.
 
 [00:16:23] Ken Goddard:  
 Mm-hmm.
