@@ -110,16 +110,16 @@ And I had put on the web a kind of a list of what people should do when they wen
 Hm.
 
 [00:10:02] Richard C. Hoagland:  
-And folks from RKO Studios, and you know folks from our conference, some wonderful folks, and they asked some brilliant questions, which all got videotaped. Gibbs stammered and stuttered and drank a lot of water and sweated and really looked like he was the most uncomfortable man in the world because we came on this show. And
+And folks from RKO Studios, and you know folks from our conference, some wonderful folks, and they asked some brilliant questions, which all got videotaped. Gibbs stammered and stuttered and drank a lot of water and sweated and really looked like he was the most uncomfortable man in the world because we came on this show.
 
 [00:10:22] Art Bell:  
-Do you think
+And do you- do you think-
 
 [00:10:23] Richard C. Hoagland:  
-This is your democratic
+This is your democratic right.
 
 [00:10:23] Art Bell:  
-Right? Do you think that NASA then was responding to this fear of a repeat performance with national press, with without answers to give or what?
+Yeah. Do you think that NASA then was responding to this fear of a repeat performance with national press, with- without answers to give, or what?
 
 [00:10:35] Richard C. Hoagland:  
 Well-
@@ -1461,13 +1461,13 @@ So is your Republican governor and your Republican senator.
 That's correct. However, we are just Nevada, as we all know, and we don't have a lot of votes. We don't have a lot of political clout because we are few by comparison. And, you know, Senator Reid was making the point that actually he's not as concerned about the storage of it as he is the transportation of it. And I think you know he's trying to make a pretty good point that everybody in America should be concerned about this because the transportation of this is incredibly dangerous, actually, compared to the storage. Do you agree with that?
 
 [01:27:22] Harvey Wasserman:  
-Absolutely. Well, what you're doing is you're taking 70,000 tons of the most radioactive stuff, the deadliest substances known to humankind ever. I mean, you could take one of those- just one of those fuel rods and stick it in a room, and everybody in the room be dead in five minutes. This stuff is incredibly real
+Absolutely. Well, what you're doing is you're taking 70,000 tons of the most radioactive stuff, the deadliest substances known to humankind ever. I mean, you could take one of those- just one of those fuel rods and stick it in a room, and everybody in the room be dead in five minutes. This stuff is incredibly-
 
 [01:27:41] Art Bell:  
-Poisonous. Okay,
+Real poisonous. Okay.
 
 [01:27:41] Harvey Wasserman:  
-But how can you how can you put it on trucks and trains and send it thousands and thousands of shipments from all over the United States, passing by 30 million American homes within one mile on the freeways and the railways, and not expect these things to be sitting ducks for terrorists?
+And- and- but how can you- how can you put it on trucks and trains and send it thousands and thousands of shipments from all over the United States, passing by 30 million American homes within one mile on the freeways and the railways, and not expect these things to be sitting ducks for terrorists?
 
 [01:27:59] Art Bell:  
 Well, I tell you, Harvey, they ran a bunch of commercials here in Nevada, and in these commercials, I don't know who ran them, probably the Energy Department or somebody in the administration, I'm sure, but they would show us these canisters being blown up and you know kicked and run over and dumped out of the back of trucks and you know all these different things and assuring us Nevadans that why don't worry these containers are absolutely trouble proof.
@@ -2013,7 +2013,13 @@ No, I'm sorry. The Encyclopedia Britannica, and Karl- written by Karl Z. Morgan,
 Yes, but I mean, what you're saying, what you're saying is that if- if one particulate, you know, if one nucleus of strontium ninety shows up in Chicago, you are claiming that that's going to lead to someone's death.
 
 [02:05:34] Harvey Wasserman:  
-Well, it's not going to be one. It's going to be more than one, and there will be enough to go into people's lives. But how much? We saw that with Chernobyl. Do you mean you totally
+Well, it's not going to be one. It's going to be more than one, and there will be enough to go into people's lives.
+
+[02:05:40] Caller 1 (Brian):  
+But how much?
+
+[02:05:40] Harvey Wasserman:  
+We saw that with Chernobyl. Do you mean you totally
 
 [02:05:44] Caller 1 (Brian):  
 Different things. No,
@@ -2277,7 +2283,13 @@ And- and so what I'm getting at is that when you were talking about the overflig
 But- but, sir, Iraq is presently building, as fast as they are able, biological and nuclear weapons to be used against us, and that- that's fact. Harvey, how do you deal with that? How do you deal with a country that is building weapons of mass destruction, which are to be used on us, and that is what they're doing?
 
 [02:15:53] Harvey Wasserman:  
-It's a really devastating question, and you know, we at the top of the hour, I talked about talking about taking measures, and it's very, very difficult, and you know, nuclear and chemical and biological warfare on a whole other level, and there has to be an international authority that can bring these people to justice, and you know one one thing that really bothers me: what the Bush administration has done is
+It's a really devastating question, and, you know, we- at the top of the hour, I talked about-
+
+[02:15:59] Art Bell:  
+Assassination?
+
+[02:16:00] Harvey Wasserman:  
+You know, talked about taking measures, and it's very, very difficult. And, you know, nuclear and chemical and biological warfare on a whole other level, and there has to be an international authority that can bring these people to justice. And, you know, one- one thing that really bothers me, what the Bush administration has done is-
 
 [02:16:18] Art Bell:  
 We're the international authority. Even if the UN gets involved, who does the-

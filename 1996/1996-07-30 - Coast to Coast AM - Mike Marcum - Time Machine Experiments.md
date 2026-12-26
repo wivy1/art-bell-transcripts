@@ -425,7 +425,7 @@ Actually, it wasn't. It wasn't too bad because, well, well, basically, what happ
 Of course.
 
 [00:16:28] Mike Marcum:  
-And well, after I was arrested, I was pretty sure I was going to go to prison. So what I said was, I was going to go ahead and, because at the time I thought they had some sort like time machine apparatus or whatever. And I went and said, well, maybe I'll go and tell these guys I'm making a time machine. Don't think I'm crazy and stick me in the loony bin instead. So I went ahead and told them that, and they ended up basically the sheriff catches word of it. He tells the Albany newspaper, and the new- Albany newspaper puts it on AP wires, and before you know it, everybody knows.
+And well, after I was arrested, I was pretty sure I was going to go to prison. So what I said was, I was going to go ahead and, because at the time I thought they had some sort like time machine apparatus or whatever. And I went and said, well, maybe if I go ahead and tell these guys I'm making a time machine, they'll think I'm crazy and stick me in the loony bin instead. So I went ahead and told them that, and they ended up basically the sheriff catches word of it. He tells the Albany newspaper, and the new- Albany newspaper puts it on AP wires, and before you know it, everybody knows.
 
 [00:17:00] Art Bell:  
 Yeah, that's probably when we got in touch with you about then, huh?

@@ -278,16 +278,34 @@ Yeah, never went along. Never went along with the insanity business, and the res
 All right, so then you're telling me there was a meeting between Weber and Lutz. They sat down at lunch, was it?
 
 [00:31:56] Joel Martin:  
-They sat down at some meal time, lunch or early dinner.
+They sat down at some meal time, lunch or early-
+
+[00:31:59] Art Bell:  
+Yeah.
+
+[00:31:59] Joel Martin:  
+Dinner, yes.
 
 [00:32:00] Art Bell:  
-Yes, and they cooked all this up.
+And they cooked all this up.
 
 [00:32:01] Joel Martin:  
-Yes,
+Yes.
 
 [00:32:02] Art Bell:  
-And forward went the hoax, the story, the book, and then eventually the movie.
+And-
+
+[00:32:03] Joel Martin:  
+They cooked it up.
+
+[00:32:03] Art Bell:  
+And forward went the hoax, the story, the book, and then eventually-
+
+[00:32:06] Joel Martin:  
+They- they-
+
+[00:32:07] Art Bell:  
+The movie.
 
 [00:32:08] Joel Martin:  
 Frankly, that's it. That's exactly right. They cooked it up, and the idea was they were going to split whatever came from a book because there was more money in a book than there was in calling Ronnie insane when in fact it was going to be almost impossible to prove that. So here's what happens: they make up this arrangement where they're going to have a handshake deal.

@@ -368,7 +368,7 @@ Okay,
 But Project Awareness staffers are pursuing this investigation, and we also have a website, and we're putting all this on there, all the updates. It's `projectawareness.com`, and we'll have all this on there. But that is the video that you are actually seeing tonight. But I wanted to preface that with a description of my sighting because that is what I saw. And unfortunately, I didn't have a video camera in my car. But I was thrilled when I saw this on the news. You know, I just started jumping up and down. That's it.
 
 [00:31:11] Art Bell:  
-Of course, there's what I saw.
+Of course, of course, there's what I saw.
 
 [00:31:14] Vicki Lyons:  
 Right. It was wonderful. So there have been three of these daylight sightings, and now even as of this afternoon, we've had several calls of more sightings. So I really think that what is happening right now is that Gulf Breeze is right in the middle of another major flap. They're coming in faster than we can investigate them.
