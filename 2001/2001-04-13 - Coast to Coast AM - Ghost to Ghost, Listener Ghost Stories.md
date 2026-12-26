@@ -2122,16 +2122,34 @@ Thank you.
 Take care. West of the Rockies, you're on the air. Hello.
 
 [02:08:47] Caller 29:  
-Hello. Hello. Hi, Art. How are you?
+Hello.
+
+[02:08:48] Art Bell:  
+Hello.
+
+[02:08:49] Caller 29:  
+Hi, Art. How are you?
 
 [02:08:51] Art Bell:  
-Oh, progressively going downhill here lately. Well, I'm hanging in there. How are you doing?
+Oh, progressively going downhill here lately.
+
+[02:08:54] Caller 29:  
+Well-
+
+[02:08:54] Art Bell:  
+But I'm hanging in there. How are you doing?
 
 [02:08:56] Caller 29:  
 Well, actually, what I'm about to tell you actually goes back about 10 or 15 years, when I was in the Canal Zone.
 
 [02:09:04] Art Bell:  
-Oh, really? Panama Canal. Yes.
+Oh, really?
+
+[02:09:05] Caller 29:  
+Yeah.
+
+[02:09:05] Art Bell:  
+Panama Canal. Yes.
 
 [02:09:05] Caller 29:  
 Yeah, and my sister and I- she lived in Gamboa. She had a Ouija board, and yeah, this is going to get strange, but we kind of got to playing around. It's the first and the last time I ever played with one of those things, and we contacted a spirit, if you will, and asked where it was from, and it spelled out Culebra, which is the town of Culebra during the construction days. And my sister asked it to make- if it could make a presence, and it said yes.

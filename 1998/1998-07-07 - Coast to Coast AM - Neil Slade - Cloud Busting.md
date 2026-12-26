@@ -2240,19 +2240,43 @@ So you're actually using this ability for creative enhancement.
 Creating, right? I mean, you know, it all fits together in one big, you know, strawberry pie or whatever. But for me, you know, eventually you come back to just really enjoyment of the simple things in life, and you don't have to do magic every day. Just be going taking my dogs for a walk is the most glorious magical thing I can do. And so when you say how far have I taken it, the furthest anyone can take it is to enjoy life every single day. That's the best gift that you can have.
 
 [02:35:39] Art Bell:  
-I've got you. All right. First-time caller line, you're on the air with Neil Slade.
+I've got you. All right. First-time caller line, you're on the air with Neil Slade. Hi.
 
 [02:35:44] Caller 16:  
-Hi. Hello. Hello. Okay. Excuse my voice. I'm having a throat surgery here pretty quick.
+Hello?
+
+[02:35:44] Art Bell:  
+Hello.
+
+[02:35:45] Caller 16:  
+Okay. You have to excuse my voice. I'm having a throat surgery here pretty quick.
 
 [02:35:49] Art Bell:  
-Sorry to hear that. I hope it goes well. Oh, where are you, sir?
+Sorry to hear that. I hope it goes well. Oh, where-
+
+[02:35:51] Caller 16:  
+Yeah, I-
+
+[02:35:52] Art Bell:  
+Where, where are you, sir?
 
 [02:35:53] Caller 16:  
-I'm. I got a question from Neil Slade. I just started listening to your program.
+I'm- I got a question from Neil Slade.
+
+[02:35:55] Art Bell:  
+Oh-
+
+[02:35:55] Caller 16:  
+I just started listening to your program.
 
 [02:35:56] Art Bell:  
-Okay. Hold it. Hold it. Where are you?
+Okay. Hold it.
+
+[02:35:57] Caller 16:  
+I was-
+
+[02:35:57] Art Bell:  
+Hold it. Hold it. Where are you?
 
 [02:35:58] Caller 16:  
 I'm in Arizona.

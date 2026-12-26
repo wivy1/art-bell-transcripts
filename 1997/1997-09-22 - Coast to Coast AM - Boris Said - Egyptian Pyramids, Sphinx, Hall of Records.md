@@ -2609,31 +2609,61 @@ Good morning, Art, and good morning, Said.
 Good morning, sir.
 
 [03:06:44] Caller 23:  
-Beautiful program, Art. Really fantastic. I goosebumps all over. The Sphinx has been changed twice in the second dynasty, and I like to know if you get anything off the satellites. And another thing is try to get a version of the Holy Quran by Yusuf Ali, 1949. I've studied that in the dynasty and the dynasties and everything else, and you find a lot in there, if you can. I have a version of it. Pardon me.
+Beautiful program, Art. Really fantastic. I- goose pimples all over. The Sphinx has been changed twice in the second dynasty, and I like to know if you get anything off the satellites. And another thing is try to get a version of the Holy Quran by Yusuf Ali, 1949. I've studied that in the dynasty and the dynasties and everything else, and you find a lot in there, if you can. I had a version of it.
+
+[03:07:11] Boris Said:  
+By Uli?
+
+[03:07:12] Caller 23:  
+Pardon me?
 
 [03:07:13] Boris Said:  
 By Uli?
 
 [03:07:14] Caller 23:  
-No, Yusuf. Yusuf Ali. Yusuf Ali.
+No, Yusuf. Yusuf Ali.
+
+[03:07:15] Boris Said:  
+Yusuf.
+
+[03:07:16] Caller 23:  
+Yusuf Ali.
 
 [03:07:17] Boris Said:  
 Yusuf Ali. Okay.
 
 [03:07:18] Caller 23:  
-Right. All right. And look through there and study that, and you can get a lot of information out of that. Okay. All right. All right. Thank you for the good show, Said.
+Right.
+
+[03:07:19] Art Bell:  
+All right.
+
+[03:07:19] Caller 23:  
+And look through there and study that, and you can get a lot, a lot of information out of that.
+
+[03:07:24] Boris Said:  
+Okay.
+
+[03:07:24] Caller 23:  
+All right. All right. Thank you for the good show. Said, thank you.
 
 [03:07:27] Boris Said:  
-Thank you. Thank you, sir.
+Thank- Thank you, sir.
 
 [03:07:28] Caller 23:  
 Okay.
 
 [03:07:28] Art Bell:  
-Right. Take care. West of the Rockies. You're on the air with Boris Said.
+Right. Take care. West of the Rockies. You're on the air with Boris Said. Hello.
 
-[03:07:32] Caller 24:  
-Hello. Hello, Boris. Yes. Hello, Art.
+[03:07:33] Caller 24:  
+Hello, Boris.
+
+[03:07:34] Boris Said:  
+Yes.
+
+[03:07:34] Caller 24:  
+Hello, Art.
 
 [03:07:35] Art Bell:  
 Hi. Where are you?
@@ -2645,7 +2675,7 @@ I'm calling from Aspen.
 Aspen. Oh, Aspen, Colorado.
 
 [03:07:40] Caller 24:  
-Yeah, actually, Glenwood Springs down here a lot.
+Yeah, actually, Glenwood Springs down here a lot, and-
 
 [03:07:42] Art Bell:  
 All right.

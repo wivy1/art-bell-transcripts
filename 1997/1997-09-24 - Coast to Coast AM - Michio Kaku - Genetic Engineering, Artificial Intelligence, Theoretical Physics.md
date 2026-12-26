@@ -1820,7 +1820,19 @@ Well, it really is rather annoying to have such a short lifespan, so that we can
 Yes, and that's why it would be nice to lengthen the lifespan a bit, so that we could see some of the fantastic technologies that await us in the next several decades.
 
 [02:35:11] Art Bell:  
-I'm all for that. All right, wild card line, you're on the air with Dr. Kaku. Good morning. Hello. Hello. Yes, sir. Yes. Where are you?
+I'm all for that. All right, wild card line, you're on the air with Dr. Kaku. Good morning. Hello?
+
+[02:35:17] Caller 6:  
+Hello.
+
+[02:35:18] Art Bell:  
+Yes, sir.
+
+[02:35:18] Caller 6:  
+Yes.
+
+[02:35:18] Art Bell:  
+Where are you?
 
 [02:35:20] Caller 6:  
 I'm in Berkeley, California.

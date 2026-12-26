@@ -1563,10 +1563,16 @@ West of the Rockies.
 That's - well, aren't you west of the Rockies?
 
 [02:12:58] Caller 13 (Doug):  
-Yes, Seattle. Doug.
+Yes, Seattle.
 
 [02:12:59] Art Bell:  
-Well, that's west of the Rockies.
+Well, that's-
+
+[02:13:00] Caller 13 (Doug):  
+Doug.
+
+[02:13:00] Art Bell:  
+That's west of the Rockies.
 
 [02:13:01] Caller 13 (Doug):  
 Okay, I want to talk to you about grenades.

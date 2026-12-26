@@ -1958,7 +1958,13 @@ No, that's exactly right. And I think we were looking for a way to get into that
 Well, that may be. It may be that a geopolitical situation of the time was such that an American president would say we need to be in this and get it done. I understand that. Believe me, I understand that. But we should never. All things said, we are certainly in a different time. I think that's right. And I, in fact, during the interview, asked Philip to consider that situation. We are in a very different time, and the threat is probably the main threat is a little different than it was. But that doesn't mean you let your conventional. Now you see, we have our nuclear weapons are essentially conventional weapons. Now, in a way, they are the convention. It's what we would use. You don't let your guard down to the point where you would get punched, or invite the punch. Wildcard line, you're on the air. Hello.
 
 [02:32:53] Caller 17:  
-Hello. Hi. Yes. You know, I was listening to this. What's his name? Philip Hoag.
+Hello?
+
+[02:32:54] Art Bell:  
+Hi.
+
+[02:32:55] Caller 17:  
+Yes. You know, I was listening to this. What's his name? Philip Hoag?
 
 [02:32:58] Art Bell:  
 Yes.
