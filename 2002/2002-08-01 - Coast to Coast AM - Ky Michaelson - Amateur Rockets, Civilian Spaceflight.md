@@ -1098,7 +1098,7 @@ The wind. The wind itself. You got to realize at that point where was that was a
 Yeah.
 
 [01:19:13] Ky Michaelson:  
-It was hanging over the side, and the wind itself had snapped up on top. It came down like a million bullwhips. I mean, there wasn't this thing was snapping the pavement and chipping the the is actually marble. Is worth the the water is it's all different there because the ballpark there now, but they used to have this pond that was around there, and this stuff was dancing and snapping. I'll tell you, if we were still standing there, we would have been all cut in half. I mean, it was it was it was a scary, frightening thing.
+It was hanging over the side, and the wind itself had snapped up on top. It came down like a million bullwhips. I mean, there wasn't this thing was snapping the pavement and chipping the the is actually marble. Is worth the the water is it's all different there because the ballpark there now, but they used to have this pond that was around there, and this stuff was dancing and snapping. I'll tell you, if we were still standing there, we would have been all cut in half. I mean, it was a scary, frightening thing.
 
 [01:19:39] Art Bell:  
 And what did Dar have to say about all this? I mean, after?

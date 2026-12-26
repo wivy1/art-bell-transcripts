@@ -1093,7 +1093,7 @@ It would be amazing. I mean, I think that just from the point of view of us as h
 I wonder if they've done it yet. Do you know and can't say, or do you not?
 
 [01:30:30] Tess Gerritsen:  
-I am not aware of it having been done yet, and I, it is not a lot of privacy up there. Let's face it; it would it would it would be a public performance, I'm afraid.
+I am not aware of it having been done yet, and I, it is not a lot of privacy up there. Let's face it; it would be a public performance, I'm afraid.
 
 [01:30:43] Art Bell:  
 Well, I mean, there are sleep cycles for the crew, right?

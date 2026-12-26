@@ -286,7 +286,7 @@ Yeah, it starts, I think, noon on Friday. That's next Friday. Goes to about eigh
 Boy, it really is.
 
 [00:36:50] Don McAlvany:  
-It will give you more information than going to a movie, and so the price is right. It's in Seattle, and they do have people come from all over the country. They'll have people come in from Florida, from New York, from everywhere in the country for this. So it's a it's a it's a pretty cheap weekend of entertainment. It'll be a massive mind expander. Like listen to one of your programs, only more so because it goes on for two and a half days.
+It will give you more information than going to a movie, and so the price is right. It's in Seattle, and they do have people come from all over the country. They'll have people come in from Florida, from New York, from everywhere in the country for this. So it's a pretty cheap weekend of entertainment. It'll be a massive mind expander. Like listen to one of your programs, only more so because it goes on for two and a half days.
 
 So if you can come and join us, I would really encourage you to do so. You'll get a lot of information, get a lot of product information as to things you can do. I always go back with you know with trunks full of stuff from this thing because you know there's just a lot of good preparedness type stuff there.
 
@@ -410,7 +410,7 @@ It's the truth.
 [00:50:21] Don McAlvany:  
 But what he can't get through the Congress, they'll just do with executive orders, and they may use executive orders to put the national ID card through. But if you examine the executive orders that have been floated over the last few years, you realize that the dictatorship is there. They have given ironclad control over every aspect of the economy with a stroke of a pen. I believe that some excuse for a state of national emergency could be launched in the next - I don't know - I, maybe this fall, sometime in the next three, six, nine, twelve months, it could be rioting.
 
-Let's you know. Let's just take an example. What? The L.A. riots were classic. L.A. riots were not spontaneous. There were there were there were circulars circulated two weeks in advance before anybody knew whether Rodney King's - the police in the Rodney King case were going to be acquitted or found guilty. They were already preparing for the riots. Either way, they were going to have the riots. I think those riots were a test case, and I strongly suspect that the government and the establishment were very much involved in those to test martial law, see how the people would react when the federal troops were called in, et cetera, et cetera.
+Let's you know. Let's just take an example. What? The L.A. riots were classic. L.A. riots were not spontaneous. There were circulars circulated two weeks in advance before anybody knew whether Rodney King's - the police in the Rodney King case were going to be acquitted or found guilty. They were already preparing for the riots. Either way, they were going to have the riots. I think those riots were a test case, and I strongly suspect that the government and the establishment were very much involved in those to test martial law, see how the people would react when the federal troops were called in, et cetera, et cetera.
 
 Now, imagine that they rioted that way when Rodney King and in this Rodney King case, what happens if in the O.J. Simpson case, for example?
 

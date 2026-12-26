@@ -467,7 +467,7 @@ Thank you.
 I, you know, techno techno thrillers are my favorite, and you're like the top of the heap.
 
 [00:42:33] Dale Brown:  
-Thank you very much. That's a that's a that's a great tribute from you.
+Thank you very much. That's a great tribute from you.
 
 [00:42:39] Art Bell:  
 Listen, the first book I read was Flight of the Old Dog, and
@@ -533,7 +533,7 @@ No, no, absolutely, and there's no reason for them for them to do that. They kno
 Let me ask you this, Dale: Just looking practically at what you know about Iran, whether it's a how much of a military threat is Iran, whether it's to Israel or the U.S. or anybody else, how much of a threat are they to the United States?
 
 [00:52:07] Dale Brown:  
-A very, very small threat. It's a it's a it's a short-term economic threat to the United States because if they do lash out, if they do attack oil shipments transiting the to the Straits of Hormuz and the Persian Gulf, they could wreak a lot of short-term economic consequences on the West, and that's a very serious consideration in the short term. They don't have a capability of striking the United States, not like North Korea, not like not like Russia. So they don't threaten us directly. They can't change our way of life, unlike Russia, unlike China, other other nations. So they're not a direct threat to the United States in the short term. They could cause some confusion and some havoc, but just like nine eleven, we recovered from that after a relatively short period of time. They can do a lot of damage to American interests in the Middle East. They could do a lot of damage to American allies. Certainly Israel, possibly Turkey, possibly other nations in Western Europe. So, so that's a major consideration for the United States
+A very, very small threat. It's a short-term economic threat to the United States because if they do lash out, if they do attack oil shipments transiting the to the Straits of Hormuz and the Persian Gulf, they could wreak a lot of short-term economic consequences on the West, and that's a very serious consideration in the short term. They don't have a capability of striking the United States, not like North Korea, not like not like Russia. So they don't threaten us directly. They can't change our way of life, unlike Russia, unlike China, other other nations. So they're not a direct threat to the United States in the short term. They could cause some confusion and some havoc, but just like nine eleven, we recovered from that after a relatively short period of time. They can do a lot of damage to American interests in the Middle East. They could do a lot of damage to American allies. Certainly Israel, possibly Turkey, possibly other nations in Western Europe. So, so that's a major consideration for the United States
 
 [00:53:29] Art Bell:  
 On a region on a regional basis. I'm sorry, Dale, on a regional basis, not not threatening us directly, but on a regional basis. How much firepower does Iran possess? I mean, we hear stories about submarines, developing nuclear potential, chemical, biological, and so forth and so on. Regionally, how much of a threat are they?

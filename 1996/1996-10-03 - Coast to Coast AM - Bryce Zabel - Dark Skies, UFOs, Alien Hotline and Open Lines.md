@@ -3020,7 +3020,7 @@ Well, yeah, I was thinking of a Martian space rock, you know.
 I think some space rocks have called me.
 
 [02:40:37] Caller 35:  
-Yeah, yeah, I think they have. But more than likely, it was it was it was a bolide or a fireball meteor. But it just you know since they
+Yeah, yeah, I think they have. But more than likely, it was a bolide or a fireball meteor. But it just you know since they
 
 [02:40:50] Art Bell:  
 Well, my question is, you know, how do they know?

@@ -809,7 +809,7 @@ Talk 102.
 The computer has spawned a new medium that blends text, sound, pictures, and video. I'm Jim.
 
 [00:58:51] James R. Lewis:  
-You're right. You're right. Right, and so that would make you much more careful, careful, much more fearful, much more anxious. Yes. And so, certainly, that is that is that is a major factor in traditional societies.
+You're right. You're right. Right, and so that would make you much more careful, careful, much more fearful, much more anxious. Yes. And so, certainly, that is a major factor in traditional societies.
 
 I don't know. I mean, I guess where I tend to believe in magic is not in not in what we normally think of as magic, but more in terms of creative visualization. I mean, I think that the studies I've seen of people who are sick, for example, have something wrong with their foot, and if they visualize their foot being well, it gets better. Or if they, you know, are sending healing thoughts to somebody, they that's much more difficult to measure. I think that those that somehow those thoughts have an impact. It's as if thoughts or ideations- it's almost like you send out an energy. hard for me to.
 

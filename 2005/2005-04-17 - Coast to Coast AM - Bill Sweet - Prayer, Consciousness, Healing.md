@@ -1533,7 +1533,7 @@ Well, you see how complicated it became instantly. Now it's become very complica
 Yeah.
 
 [02:27:29] Bill Sweet:  
-That's true. Yeah, so it's a it's a it's a very difficult thing. And again, I would say that the way to pray about the present war situation, as long as that came up, would to be open ended about it, and let's see where it's going to go. Because really, nobody knows where it's going to go. So we might as well pray that way and go with the flow. And if we've made mistakes, we'll correct them. There's a way to correct them. We don't know how, but it'll come about.
+That's true. Yeah, so it's a very difficult thing. And again, I would say that the way to pray about the present war situation, as long as that came up, would to be open ended about it, and let's see where it's going to go. Because really, nobody knows where it's going to go. So we might as well pray that way and go with the flow. And if we've made mistakes, we'll correct them. There's a way to correct them. We don't know how, but it'll come about.
 
 [02:27:57] Art Bell:  
 Or, or the world will get even somehow.

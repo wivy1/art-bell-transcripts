@@ -349,7 +349,7 @@ And training airplanes and biplanes as well. So he finally caught up to the, alm
 Oh boy, other oh my!
 
 [00:36:01] Martin Caidin:  
-And they held they held full services for that pilot.
+And they held full services for that pilot.
 
 [00:36:06] Art Bell:  
 All right, that brings up the subject of time. Hold on, just one moment, Martin. We'll be right back to you. My guest is Martin Caidin, and it does bring up the subject of time, and we're going to talk a little bit about the nature of time in just a moment.

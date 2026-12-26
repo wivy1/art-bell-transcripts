@@ -266,7 +266,7 @@ The things that are going to happen that people need to know about is that the w
 Yes.
 
 [00:24:48] Gordon-Michael Scallion:  
-These are going to increase significantly. So, so people who, especially in the Northwest, Oregon, Washington coastal areas, and also Southern California, from L.A. down to the San Diego, those areas in particular, weather-wise, are going to go through a constant stress conditions. Rain is the keynote that I that I see for 1995 - massive flooding. And instead of when we had the floodings in the Mississippi, we're going to see floodings now throughout the country.
+These are going to increase significantly. So, so people who, especially in the Northwest, Oregon, Washington coastal areas, and also Southern California, from L.A. down to the San Diego, those areas in particular, weather-wise, are going to go through a constant stress conditions. Rain is the keynote that I see for 1995 - massive flooding. And instead of when we had the floodings in the Mississippi, we're going to see floodings now throughout the country.
 
 We're also going to move to three seasons in many parts of the country in 1995 instead of having four seasons.
 

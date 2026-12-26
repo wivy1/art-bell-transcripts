@@ -2748,7 +2748,7 @@ You mean down toward the capital?
 Ah, so in the southern part of Alaska, they're having snow.
 
 [02:33:14] Art Bell:  
-Well, that would that would that would make sense because the jet stream has come south. So it would make sense that Juneau would be getting dumped on. And by the way, we're going on the air, or we did in Juneau. I don't know which. I think we're going on the air, real soon in Juneau with Coast to Coast AM. They already take Dreamland, but we're going to be on the air. So we'll be hearing a lot from Juneau.
+Well, that would make sense because the jet stream has come south. So it would make sense that Juneau would be getting dumped on. And by the way, we're going on the air, or we did in Juneau. I don't know which. I think we're going on the air, real soon in Juneau with Coast to Coast AM. They already take Dreamland, but we're going to be on the air. So we'll be hearing a lot from Juneau.
 
 [02:33:37] Caller 35:  
 Well, this is by Catchcan.

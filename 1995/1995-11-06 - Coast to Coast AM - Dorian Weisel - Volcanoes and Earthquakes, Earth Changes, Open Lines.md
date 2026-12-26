@@ -918,7 +918,7 @@ Yes.
 If the if if the mountain were to begin to drain, and it has done this repetitively throughout its history, the last time in 1924, but realistically in 1790, it blew its top off. Kilauea blew its top off in as dramatic, if not greater, a bang than Mount St. Helens when it blew.
 
 [01:03:06] Art Bell:  
-Yeah, well, I don't know a lot about volcanoes, but they form they form domes, right, at times, and then that creates the pressure begins to build and build and build, just like in a bomb, really. Yeah,
+Yeah, well, I don't know a lot about volcanoes, but they form domes, right, at times, and then that creates the pressure begins to build and build and build, just like in a bomb, really. Yeah,
 
 [01:03:17] Dorian Weisel:  
 You're thinking of what we refer to as stratovolcanoes, or what you would understand as the volcanoes that occupy the entire Ring of Fire.

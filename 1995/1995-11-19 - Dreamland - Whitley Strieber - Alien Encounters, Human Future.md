@@ -609,7 +609,7 @@ Yes, The 12th Planet or
 Genesis Revised. Oh, Revisited. Yes, I had him on the air. Zecharia on the air. As a matter of fact, Whitley last week.
 
 [00:51:37] Whitley Strieber:  
-Well, I met him a few weeks ago, and he turns out to be really brilliant. Oh man. Oh yes, yes indeed. And I read his books, yes, and my thought is that Sitchin is is onto something for a very simple and straightforward reason. He's onto something because if you look at the historical record, you will find all of the greatest works in stone of mankind date from the beginning of civilization, when we supposedly could hardly even make a pot. What is that about? We it just doesn't make sense that the that the that the Baalbek platform has got stones in it that are so large that we still could not move them.
+Well, I met him a few weeks ago, and he turns out to be really brilliant. Oh man. Oh yes, yes indeed. And I read his books, yes, and my thought is that Sitchin is is onto something for a very simple and straightforward reason. He's onto something because if you look at the historical record, you will find all of the greatest works in stone of mankind date from the beginning of civilization, when we supposedly could hardly even make a pot. What is that about? We it just doesn't make sense that the Baalbek platform has got stones in it that are so large that we still could not move them.
 
 [00:52:28] Art Bell:  
 That's right.

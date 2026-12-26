@@ -813,7 +813,7 @@ All right.
 [01:12:43] Gordon-Michael Scallion:  
 The first thing, first thing that I see that happens is that it's a vertical thrust quake, very similar to Northridge. It runs or it tears the land for miles, miles and miles.
 
-The first impact that I that I can actually hear and see in the vision is that I saw a shuddering. It was almost like a shuddering, a calmness, and then I noticed that there was glitter in the streets, and I realized that it was glass that was totally covering automobiles that were parked in the city of Los Angeles. And we realized what had happened is that the glass windows had popped out of the skyscrapers and came crashing down, and it literally filled the street.
+The first impact that I can actually hear and see in the vision is that I saw a shuddering. It was almost like a shuddering, a calmness, and then I noticed that there was glitter in the streets, and I realized that it was glass that was totally covering automobiles that were parked in the city of Los Angeles. And we realized what had happened is that the glass windows had popped out of the skyscrapers and came crashing down, and it literally filled the street.
 
 I then noticed that the portions of the Imperial Valley literally were flooded. That water had come in. That the landmass had shifted so significantly and cracked. The elevations had changed and literally detoured water places around. There wasn't- I'm not sure if it was a secondary quake that happened later or after, but I observed- In fact, I observed the up in San Francisco. I observed the the Golden Gate that being damaged, and again I wasn't sure from this vision whether it was as a result of this quake or whether there was one that followed it.
 
