@@ -1478,7 +1478,7 @@ Is a plant.
 Is a plant. And when I was in Washington, when Gingrich was there, and it's really interesting to have interacted with him and see the unprincipled nature in which he maneuvered.
 
 [01:50:55] Art Bell:  
-Well, I'm no Gingrich fan. Frankly, I'm not a fan of the whole process of politics at all right now. I left the Republican Party, and I became a Libertarian. I just I couldn't handle it anymore because I could no longer see the difference between the way they govern, not the way they run for office, but the way they govern. No difference. And of course that points to what you have suggested with regard to a one world government. It really does. All right. I'd like you to stay around one more hour, if you would, because it's that hot of an issue. Can you do it?
+Well, I'm no Gingrich fan. Frankly, I'm not a fan of the whole process of politics at all right now. I left the Republican Party, and I became a Libertarian. I just I couldn't handle it anymore because I could no longer see the difference between the way they govern, not the way they run for office, but the way they govern. No difference. And of course that points to what you have suggested with regard to a one-world government. It really does. All right. I'd like you to stay around one more hour, if you would, because it's that hot of an issue. Can you do it?
 
 [01:51:33] Joel Skousen:  
 I think I can, Art.

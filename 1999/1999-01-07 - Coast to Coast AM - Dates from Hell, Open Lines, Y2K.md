@@ -607,7 +607,7 @@ He might. He might. But I really don't buy into the new world. Someday, though, 
 Well, you know, the New World Order. They might try to bring it out of the chaos. If there is chaos, you know, if all the power goes out, that would be the most opportune time. And I think you ought to look into this Ralph Epperson.
 
 [00:37:34] Art Bell:  
-Have you ever thought that a one world order might be a good thing?
+Have you ever thought that a one-world order might be a good thing?
 
 [00:37:40] Caller 7 (Vince):  
 I don't think it'll be so good.

@@ -2542,7 +2542,7 @@ found the exact same thing.
 Yeah, they run out of things to say. You know, unless they can talk about esoteric things like fiat money and the rest of it. When you get right down to it, and you say, "Well, you mean that it's okay then break laws?" Well, then they well, they run out. They sputter.
 
 [02:47:33] Caller 30 (Tony):  
-Right. Well, I wanted to tell you, I've been listening to you since about September. I started a late night job in September, and I'm quitting it in the next week or so. So I probably won't get a chance to listen to you much more or much after down.
+Right. Well, I wanted to tell you, I've been listening to you since about September. I started a late-night job in September, and I'm quitting it in the next week or so. So I probably won't get a chance to listen to you much more or much after down.
 
 [02:47:46] Art Bell:  
 You'll be back one day. Oh,

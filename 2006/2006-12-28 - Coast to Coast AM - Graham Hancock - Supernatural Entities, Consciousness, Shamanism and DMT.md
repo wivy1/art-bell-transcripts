@@ -17,7 +17,7 @@ Hello, Mr. Bell. My name is Rick. I'm a cab driver here in Vegas, and I just wan
 Ha ha! Right over right over the hill from me. Thank you, buddy. It's great to be here.
 
 [00:17:27] Caller 1 (Rick):  
-I have listened to you for ages. I used to own a couple of video stores here in Vegas, and my late night hours were with listening to you. And Area 51 hasn't been the same since you left.
+I have listened to you for ages. I used to own a couple of video stores here in Vegas, and my late-night hours were with listening to you. And Area 51 hasn't been the same since you left.
 
 [00:17:43] Art Bell:  
 Well, here I am, right back in Pahrump, my friend. So what a surprise, huh?

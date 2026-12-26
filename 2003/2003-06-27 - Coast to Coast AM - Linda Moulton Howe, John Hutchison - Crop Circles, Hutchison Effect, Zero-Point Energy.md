@@ -2218,7 +2218,7 @@ Yeah, actually, there is `heffect@infinet.net`, and I'm selling. Well, I'm selli
 And in these videos is I assume a compilation of video, visual, and audio evidence of all the things you're talking about tonight, right?
 
 [02:17:00] John Hutchison:  
-Exactly, a four hour long one done by a very professional, well respected scientist in Toronto for a very well respected individual. Who actually owns his own country?
+Exactly, a four hour long one done by a very professional, well-respected scientist in Toronto for a very well-respected individual. Who actually owns his own country?
 
 [02:17:11] Art Bell:  
 Well, budding scientists have to eat.

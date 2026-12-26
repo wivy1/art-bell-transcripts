@@ -40,7 +40,7 @@ I'm sorry. What did I say? I meant March 21st.
 March 21st.
 
 [00:07:53] Richard C. Hoagland:  
-Yeah. See, see what this late night stuff does to you.
+Yeah. See, see what this late-night stuff does to you.
 
 [00:07:56] Art Bell:  
 Yeah.

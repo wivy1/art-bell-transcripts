@@ -1736,7 +1736,7 @@ Oh yeah, it's not unusual for them to be well over 50,000 feet.
 So then that means it's right on it's going right through the jet stream.
 
 [02:13:51] Warren Faidley:  
-Oh yeah, absolutely, and that helps move the storms along. And again, it creates a lot of lift and moves them along. When you talk about the jet stream, you have to remember there are different types of jet streams. There's low level jets, what we call that sometimes set up in the plains coming from the south. So you have jet streams up through all levels of the atmosphere, and of course, depending on where you are on Earth, there are different levels and different intensities.
+Oh yeah, absolutely, and that helps move the storms along. And again, it creates a lot of lift and moves them along. When you talk about the jet stream, you have to remember there are different types of jet streams. There's low-level jets, what we call that sometimes set up in the plains coming from the south. So you have jet streams up through all levels of the atmosphere, and of course, depending on where you are on Earth, there are different levels and different intensities.
 
 [02:14:14] Art Bell:  
 You keep talking about the physics of all of this. Do we completely understand? Do we really completely understand the physics of all this? One would almost think no, or we'd be able to have completely accurate forecasts, which we certainly do not.
@@ -2684,7 +2684,7 @@ Has anybody ever seen the inside of a tornado?
 Yeah, actually, that's a good. Is a pretty good.
 
 [03:35:48] Warren Faidley:  
-There have been a couple eyewitness reports about looking up into a tornado, but I'll tell you the problem with that, and that is, I myself and a lot of other chasers will tell you when those clouds are very turbulent, you can look up and there's all kinds of circulation. It's not uncommon to look up and see swirls going right above you that are not necessarily tornadic swirls. They may just be the agitation in the clouds and some low level shear going on. There is one account I can't remember the specifics, but there was one account where there was actually a tornado with damage that moved over a location and the gentleman there described in the story how he looked up into the tornado. So that you know it's possible, but then again there's a lot of things that can fool you.
+There have been a couple eyewitness reports about looking up into a tornado, but I'll tell you the problem with that, and that is, I myself and a lot of other chasers will tell you when those clouds are very turbulent, you can look up and there's all kinds of circulation. It's not uncommon to look up and see swirls going right above you that are not necessarily tornadic swirls. They may just be the agitation in the clouds and some low-level shear going on. There is one account I can't remember the specifics, but there was one account where there was actually a tornado with damage that moved over a location and the gentleman there described in the story how he looked up into the tornado. So that you know it's possible, but then again there's a lot of things that can fool you.
 
 [03:36:34] Art Bell:  
 Would you if you had the opportunity? Would you get in a ditch and let one pass over?

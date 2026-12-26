@@ -579,7 +579,7 @@ Well, I'll put it this way. I try to keep an open mind on just about everything.
 
 You know the trilateralists and the Council of Foreign Relations and the Bilderbergers and the Illuminati and the Jason Society and you've got any number of conspiracy theories. Some, at least a few of these researchers have tried to tie them into you know the mother of all conspiracy theories, and they're all involved with the aliens. I just don't see a compelling case for that.
 
-Now there may be some other political agenda that's going on. I certainly believe that there is corrupt collaboration between certain governments on a UFO cover-up, but I don't see any plot to have the new world order, the one world government, to put us all in concentration camps. Or- and I certainly don't see any evidence that we've got secret treaties with aliens. There may have been communication at some point. I find that entirely possible. But aliens, if that's what you want to call them, don't need our permission, for example, to go ahead and abduct people because we couldn't stop them if they wanted to.
+Now there may be some other political agenda that's going on. I certainly believe that there is corrupt collaboration between certain governments on a UFO cover-up, but I don't see any plot to have the new world order, the one-world government, to put us all in concentration camps. Or- and I certainly don't see any evidence that we've got secret treaties with aliens. There may have been communication at some point. I find that entirely possible. But aliens, if that's what you want to call them, don't need our permission, for example, to go ahead and abduct people because we couldn't stop them if they wanted to.
 
 [01:01:18] Art Bell:  
 All right.

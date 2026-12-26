@@ -2667,7 +2667,7 @@ Well, I wouldn't put it past them.
 What a cruel allegation!
 
 [02:43:11] Caller 49:  
-Listen, Art, I need to tell you something. I have been watching late night TV for years and years until you came on the air on KAZM in Sedona, Arizona.
+Listen, Art, I need to tell you something. I have been watching late-night TV for years and years until you came on the air on KAZM in Sedona, Arizona.
 
 [02:43:22] Art Bell:  
 Oh, that's right.

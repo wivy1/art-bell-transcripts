@@ -518,7 +518,7 @@ It's not real.
 No.
 
 [00:55:11] Art Bell:  
-And that brings up another topic. You know, I like everybody else who watches late night television. I'm always up late. The psychic 900 lines now proliferate. Oh my gosh! Leo and oh, there are some pretty interesting advertisements on TV now for psychics.
+And that brings up another topic. You know, I like everybody else who watches late-night television. I'm always up late. The psychic 900 lines now proliferate. Oh my gosh! Leo and oh, there are some pretty interesting advertisements on TV now for psychics.
 
 [00:55:30] Sylvia Browne:  
 Oh, sure.

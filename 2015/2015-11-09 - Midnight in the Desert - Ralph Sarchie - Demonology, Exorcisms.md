@@ -161,7 +161,7 @@ Yes, it's a proven fact. There are a lot of things in this world that I believe 
 You said one world religion. What do you mean?
 
 [00:22:37] Ralph Sarchie:  
-Well, you heard Father Martin speak about the Luciferian wanting a one world religion where you know it's basically the state that's telling you what you can worship and how you can worship, and it's not going to be the God that I worship.
+Well, you heard Father Martin speak about the Luciferian wanting a one-world religion where you know it's basically the state that's telling you what you can worship and how you can worship, and it's not going to be the God that I worship.
 
 [00:23:00] Art Bell:  
 Yeah. So you think that one world religion could be the devil?

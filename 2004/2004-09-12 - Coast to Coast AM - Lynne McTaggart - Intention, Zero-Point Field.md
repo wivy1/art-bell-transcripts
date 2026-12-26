@@ -1258,7 +1258,7 @@ And many of the people doing paranormal experiments are working on certain thing
 But again, you would admit that it is not necessarily a consistent thing, not provable every single time, and repeatable for science every single time.
 
 [02:16:03] Lynne McTaggart:  
-Well, I think the reason it's not a consistent thing is comes back to what we were talking about, Art, about you know the effect of the energies on our own energy. We talked about the effect of the sun, but you know aside from having profound biological effects, it also seems to have a great effect on our ability to access the field to have psychic experiences. Some of the studies that have been done shown that when the Earth is, you know, when the sun is quiet, when it's a nice low level geomagnetic day,
+Well, I think the reason it's not a consistent thing is comes back to what we were talking about, Art, about you know the effect of the energies on our own energy. We talked about the effect of the sun, but you know aside from having profound biological effects, it also seems to have a great effect on our ability to access the field to have psychic experiences. Some of the studies that have been done shown that when the Earth is, you know, when the sun is quiet, when it's a nice low-level geomagnetic day,
 
 [02:16:36] Art Bell:  
 Yes.

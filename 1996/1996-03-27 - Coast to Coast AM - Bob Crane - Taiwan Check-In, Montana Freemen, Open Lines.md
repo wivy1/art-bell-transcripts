@@ -495,7 +495,7 @@ Well, you know, I think that hopefully in this country we're still allowed to be
 Well, I let him do that.
 
 [00:39:22] Caller 2:  
-Yeah. Oh, yeah. You certainly did a good job of that. I was curious. Now, what do you think of this thing about this conspiracy to take over the world with a one world government?
+Yeah. Oh, yeah. You certainly did a good job of that. I was curious. Now, what do you think of this thing about this conspiracy to take over the world with a one-world government?
 
 [00:39:34] Art Bell:  
 Wow. Well, how does that? You think that has to do with the free man?

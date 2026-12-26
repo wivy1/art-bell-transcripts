@@ -1194,7 +1194,7 @@ Yes.
 What about his point about getting rid of the blacks, Hispanics, and Jews to get back quote the America we lost?
 
 [01:23:11] Caller 21:  
-Well, I'm afraid I didn't see the whole interview. I just saw the excerpt on the late night news. Doesn't matter. I know he means forced, forced, you know, repatriation and all that stuff. I don't see any way to do that. I would just argue that we have to stop government policies that do things racially. That's what I would say we have to do.
+Well, I'm afraid I didn't see the whole interview. I just saw the excerpt on the late-night news. Doesn't matter. I know he means forced, forced, you know, repatriation and all that stuff. I don't see any way to do that. I would just argue that we have to stop government policies that do things racially. That's what I would say we have to do.
 
 [01:23:37] Art Bell:  
 Well, that isn't what he said. So I guess you don't qualify.

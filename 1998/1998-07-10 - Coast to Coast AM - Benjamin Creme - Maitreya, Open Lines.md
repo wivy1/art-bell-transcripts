@@ -2573,7 +2573,7 @@ They had a little insight. He plays on KSFO.
 Right, I know of him, but I, you know, I don't receive KSFO here, so I can't hear him.
 
 [02:48:05] Caller 27 (Mitch):  
-Right. Okay. Well, I kind of, I mean, I'm not the paranoid type, and I'll get to my point. Is that I think he went over there and to get the officers of the communistic China to get onto our battleships for eventually what might be a one world government.
+Right. Okay. Well, I kind of, I mean, I'm not the paranoid type, and I'll get to my point. Is that I think he went over there and to get the officers of the communistic China to get onto our battleships for eventually what might be a one-world government.
 
 [02:48:32] Art Bell:  
 Huh?

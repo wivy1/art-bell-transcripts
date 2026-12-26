@@ -929,7 +929,7 @@ Yeah, the earth was dented and erosion had you know it created an instability at
 I'll be darned.
 
 [01:15:36] William H. Doleman:  
-And I've got pictures of that. And it was them that pointed out to me, and I said, "Oh, come on, that's not it." And then I started looking at it, and you could kind of see subtle differences in the grass growing there, and you could see the subtle depression and all that kind of stuff. And our mapping of it was a pretty low level mapping of it. But I saw what they pointed out to me and photographed it. And so now we had a feature that was close to at least 200 feet long.
+And I've got pictures of that. And it was them that pointed out to me, and I said, "Oh, come on, that's not it." And then I started looking at it, and you could kind of see subtle differences in the grass growing there, and you could see the subtle depression and all that kind of stuff. And our mapping of it was a pretty low-level mapping of it. But I saw what they pointed out to me and photographed it. And so now we had a feature that was close to at least 200 feet long.
 
 [01:15:59] Art Bell:  
 And why not?

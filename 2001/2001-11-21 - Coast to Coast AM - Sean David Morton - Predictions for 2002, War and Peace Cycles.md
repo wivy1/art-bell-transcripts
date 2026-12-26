@@ -218,7 +218,7 @@ Yes, Mr. Bell.
 Yes, sir.
 
 [00:21:49] Caller 4:  
-I want to thank you for being so available, so many late night hours. I can't tell you how many times I've tuned into you, and you brought me right on through the dark hours. So thank you. I got a couple of questions for you on the bumper music. My son tells me it's Electric Light Orchestra that's playing a song. The guy starts very slowly, and it builds up, and it says something about flying.
+I want to thank you for being so available, so many late-night hours. I can't tell you how many times I've tuned into you, and you brought me right on through the dark hours. So thank you. I got a couple of questions for you on the bumper music. My son tells me it's Electric Light Orchestra that's playing a song. The guy starts very slowly, and it builds up, and it says something about flying.
 
 [00:22:23] Art Bell:  
 You're not talking about "Ride My See-Saw," are you?

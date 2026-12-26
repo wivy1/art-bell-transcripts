@@ -3071,7 +3071,7 @@ things like that. It's very it's a very delicate-
 Of course it is.
 
 [02:22:44] Caller 22 (Dave):  
-line of work. And when I first discovered your job, when I first started with the company, and I would get sent out for late night runs to pick up bodies and bring them back to the funeral parlor. And
+line of work. And when I first discovered your job, when I first started with the company, and I would get sent out for late-night runs to pick up bodies and bring them back to the funeral parlor. And
 
 [02:22:54] Art Bell:  
 while you were listening to my show,

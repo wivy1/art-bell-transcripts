@@ -1112,7 +1112,7 @@ The purpose of yes, it will, and the purpose of this dichotomy between the angel
 You know, I mean, what you say is going to be, you know, when you say it that we something like we must accept the darker, you know, the demonic. You're just driving people crazy out there, but the rest of what you say makes so damn much sense.
 
 [01:33:17] Aaron C. Donahue:  
-I know it, and it I can I go further. Wait till I start talking about the benefits of a one world order and 666 and what it means.
+I know it, and it I can I go further. Wait till I start talking about the benefits of a one-world order and 666 and what it means.
 
 [01:33:26] Art Bell:  
 Let's take a couple of things that I want to cover before we dive into that river. Okay. For example, Mars. You apparently have something to say about Mars. Now, we've got the rovers up there doing their thing, looking at rocks, and they seeing anything up there other than rocks?
@@ -1243,7 +1243,7 @@ Yes, warning everybody, there are some things I'm told on that website that Chri
 Yes, some might say that, but the opposite is true. That Lucifer is our only answer to the future. And by the way, all falsehood is reassuring, whereas truth is always disturbing, especially in these days. So if it is disturbing, you're probably within yourself, touching on some truth. But I'm not here to convert anyone. That's not my job. I can only live by example. And even then, I know that the vast majority of people. In fact, we do have a number: 5.3 billion are going to be dying soon.
 
 [01:46:48] Art Bell:  
-With respect to the new world order, the one world government, and all the rest of that, I take it you regard it as inevitable. You welcome it in view of what is coming. Is that
+With respect to the new world order, the one-world government, and all the rest of that, I take it you regard it as inevitable. You welcome it in view of what is coming. Is that
 
 [01:47:04] Aaron C. Donahue:  
 Enthusiastically?
@@ -1501,7 +1501,7 @@ Advertisers still?
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:05] Art Bell:  
-You could be listening to the theme song of the new world order and the one world government. If you ever stopped and really listened to the words. It could be their theme. I want to remind everybody: the very core of this program is to bring information to the fore that you don't hear elsewhere for your consideration, rejection, amusement, whatever it may be. The very reason for the existence of a program of this sort is to air material that you just won't hear anywhere else, and that's certainly Aaron Donahue. Aaron, welcome back.
+You could be listening to the theme song of the new world order and the one-world government. If you ever stopped and really listened to the words. It could be their theme. I want to remind everybody: the very core of this program is to bring information to the fore that you don't hear elsewhere for your consideration, rejection, amusement, whatever it may be. The very reason for the existence of a program of this sort is to air material that you just won't hear anywhere else, and that's certainly Aaron Donahue. Aaron, welcome back.
 
 [02:11:54] Aaron C. Donahue:  
 Thank you.
@@ -1711,7 +1711,7 @@ This is Jason from Cleveland, listening on WTAM.
 Yes, sir.
 
 [02:19:33] Caller 13 (Jason):  
-Okay, I am half asleep here, and I just would like to say, Aaron, I would like to establish contact with you in the future. A quick comment and a quick question. I'm pretty much right with you, except on the aspect of the one world government. But you know, I can let that slide. First, my quick comment is that a week ago, everything that you mentioned about consciousness being downloaded into a matrix, I actually had a very disturbing out-of-body experience in which something exactly like that was revealed to me. And my question, which I can, the answer to which I can listen to on the air, is: In what way would a Maitreya figure into this?
+Okay, I am half asleep here, and I just would like to say, Aaron, I would like to establish contact with you in the future. A quick comment and a quick question. I'm pretty much right with you, except on the aspect of the one-world government. But you know, I can let that slide. First, my quick comment is that a week ago, everything that you mentioned about consciousness being downloaded into a matrix, I actually had a very disturbing out-of-body experience in which something exactly like that was revealed to me. And my question, which I can, the answer to which I can listen to on the air, is: In what way would a Maitreya figure into this?
 
 [02:20:13] Aaron C. Donahue:  
 Yes, the Maitreya is the Buddhist version of the Messiah, and it's not all the Buddhist version of it, but it is a Buddhist version. And the Maitreya, again, is conceptual; it's not an actual person. It's what you think. It's what's in your forehead, not what is on your forehead. Are you with us?

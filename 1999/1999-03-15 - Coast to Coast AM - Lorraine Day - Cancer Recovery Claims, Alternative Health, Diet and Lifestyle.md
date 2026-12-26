@@ -68,7 +68,7 @@ Yeah. I have a question for you. You had a guest on. It was probably about two y
 Iron Butterfly.
 
 [00:23:02] Caller 1:  
-Right. Right. And they said they were developing a way to communicate with low level gravity waves, or something like that. And I was wondering, is there any follow-up to that at all?
+Right. Right. And they said they were developing a way to communicate with low-level gravity waves, or something like that. And I was wondering, is there any follow-up to that at all?
 
 [00:23:13] Art Bell:  
 No, as far as I know, he's still missing. There's been no change.

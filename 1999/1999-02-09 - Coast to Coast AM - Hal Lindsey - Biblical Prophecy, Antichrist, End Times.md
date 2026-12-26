@@ -962,7 +962,7 @@ Well, certainly he will. You know, he'll be articulate. He'll be religious.
 That's you so far,
 
 [01:12:20] Hal Lindsey:  
-And he will be a person that will have extraordinary powers, and he will have such extraordinary powers that he will be able to put together the, he will solve the Middle East crisis. He will negotiate a peace between them, and he will also negotiate peace with all of the various wars that are going on. So he'll be seen as a man of peace, and he will actually bring some extraordinary reform that's that is a good thing. And it's in this way that he gets Muslims, Hindus, Buddhists, everybody else to go into a one world religion, which he will head. So
+And he will be a person that will have extraordinary powers, and he will have such extraordinary powers that he will be able to put together the, he will solve the Middle East crisis. He will negotiate a peace between them, and he will also negotiate peace with all of the various wars that are going on. So he'll be seen as a man of peace, and he will actually bring some extraordinary reform that's that is a good thing. And it's in this way that he gets Muslims, Hindus, Buddhists, everybody else to go into a one-world religion, which he will head. So
 
 [01:13:06] Art Bell:  
 And that would in many ways I mean if you consider it now that sounds like a pretty good thing since we all kill each other because of our different belief systems. So that sounds like a pretty good deal, but I guess it's not, huh?

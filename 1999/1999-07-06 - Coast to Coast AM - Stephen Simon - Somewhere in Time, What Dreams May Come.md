@@ -580,7 +580,7 @@ That's what they feel. I respect that. I don't share it. Where I have a problem 
 And so the mail then reflected exactly the same kind of great disparity.
 
 [00:56:45] Stephen Simon:  
-It did, but it was not really no. We, you know- we actually got a fantastic review in a very well respected Christian magazine. I think they understood what we were trying to do. The people who had the strongly negative reactions to it were really principally people who felt an enormous amount of pain because of the suicide angle, having had families that members that had committed suicide, and that's something that I can only say I completely understand and completely respect, and I can feel that. And what we always tried to say to them was, look, it is the position of the movie that that is a choice made by every individual, and love can overcome it.
+It did, but it was not really no. We, you know- we actually got a fantastic review in a very well-respected Christian magazine. I think they understood what we were trying to do. The people who had the strongly negative reactions to it were really principally people who felt an enormous amount of pain because of the suicide angle, having had families that members that had committed suicide, and that's something that I can only say I completely understand and completely respect, and I can feel that. And what we always tried to say to them was, look, it is the position of the movie that that is a choice made by every individual, and love can overcome it.
 
 [00:57:22] Art Bell:  
 And not only that, but there is no, according to the movie, the way I read it, there was no automatic sentence to any hell at all.

@@ -148,7 +148,7 @@ Who basically said in the piece that I was crazy and there's nothing there and e
 Right.
 
 [00:12:17] Richard C. Hoagland:  
-Without a substantial amount of pressure, what is really important is, and I don't know what the crossover is, but I would doubt that there are a significant number of All Things Considered listeners in your audience, if for no other reason than the times don't fit. You know, you're a late night person, and people who are up listening to you are up at night.
+Without a substantial amount of pressure, what is really important is, and I don't know what the crossover is, but I would doubt that there are a significant number of All Things Considered listeners in your audience, if for no other reason than the times don't fit. You know, you're a late-night person, and people who are up listening to you are up at night.
 
 [00:12:40] Art Bell:  
 That's correct.

@@ -1616,7 +1616,7 @@ Well, I read the book, and I was didn't like the book. There were too many potsh
 It does. It has been said then, though, that if time travel is possible, where are the time travelers?
 
 [02:33:13] Stanton Friedman:  
-Well, you know, there's the old Fermi paradox. Enrico Fermi, great Italian scientist, set up the first nuclear chain reactor and reaction at the University of Chicago. One of the reasons I went there. He died while I was a student there. As a matter of fact, Fermi. Yes. So where are they? You know, and I think if we look, we'll see they're all over the place. Now they're not on, you know, late night television, and I don't think you've had any aliens on yet, have you?
+Well, you know, there's the old Fermi paradox. Enrico Fermi, great Italian scientist, set up the first nuclear chain reactor and reaction at the University of Chicago. One of the reasons I went there. He died while I was a student there. As a matter of fact, Fermi. Yes. So where are they? You know, and I think if we look, we'll see they're all over the place. Now they're not on, you know, late-night television, and I don't think you've had any aliens on yet, have you?
 
 [02:33:40] Art Bell:  
 Well, this show may be an exception.

@@ -1534,7 +1534,7 @@ Thank you very much, Art. Roswells.
 Thank you.
 
 [02:23:34] Caller 3:  
-I'm new to this late night stuff, and I have found this to be quite fascinating. In fact, I look forward each night to getting on Sirius Radio and listening to Dark Matter. Matt, I- It's a shame that people can't just listen to what you're trying to say. I don't really have any argument for you. I have found what you've said to be really fascinating. I'm not buying into all of it, but I do have a question for you, and I am interested in trying to learn a little bit about this.
+I'm new to this late-night stuff, and I have found this to be quite fascinating. In fact, I look forward each night to getting on Sirius Radio and listening to Dark Matter. Matt, I- It's a shame that people can't just listen to what you're trying to say. I don't really have any argument for you. I have found what you've said to be really fascinating. I'm not buying into all of it, but I do have a question for you, and I am interested in trying to learn a little bit about this.
 
 I am a recovering alcoholic. I have had what I call a spiritual experience, and I guess my proof is that I once could not stop drinking, and now I stop. I have stopped. I have recovered from that disease, which I believe now Dr. Silkworth was is a disease. How would you explain then what I bought into a higher power? How would you explain then where how that and I'm-
 

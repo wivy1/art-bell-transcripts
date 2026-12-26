@@ -978,7 +978,7 @@ Wow.
 Well,
 
 [01:42:39] Art Bell:  
-I take it you're not taking any late night walks right now.
+I take it you're not taking any late-night walks right now.
 
 [01:42:42] Caller 10:  
 Well, no. So, well, it's up in Parkland. It's away from me. So I'm not too worried about it.
@@ -1126,7 +1126,7 @@ I wouldn't think that a panther would go after a Lexus.
 Well, it might be something as like you know, saw that emblem on the side. How about it?
 
 [01:52:51] Art Bell:  
-How about you? You you going to take any late night walks out there?
+How about you? You you going to take any late-night walks out there?
 
 [01:52:54] Caller 13:  
 Well, no.

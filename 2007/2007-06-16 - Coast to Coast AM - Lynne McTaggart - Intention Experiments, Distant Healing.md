@@ -83,7 +83,7 @@ Well, for starters, there's not enough oxygen atmosphere to support a bird flyin
 Well, I know, but if they were to put them in a dome, so to speak, and try to oxygenate that area to see and experiment, like to get plants or any type of you know growth on the soil itself. I mean, there could be a possibility of doing that.
 
 [00:15:45] Art Bell:  
-Well, as I say, sir, I appreciate the guess, but it wouldn't have been my first. I think terraforming Mars would be a really fun topic to talk about, but I don't think you'd do it by putting biologicals on the planet. That'd be kind of like the last step. The first thing you'd want to do would be to put very low level plants, things that would create some oxygen. I'm, you know, I'm not an expert on how you'd terraform a planet, but I would think plants, moss. I don't know things that would start a slow process that would eventually result in terraforming. East of the Rockies, you're on the air. Good morning.
+Well, as I say, sir, I appreciate the guess, but it wouldn't have been my first. I think terraforming Mars would be a really fun topic to talk about, but I don't think you'd do it by putting biologicals on the planet. That'd be kind of like the last step. The first thing you'd want to do would be to put very low-level plants, things that would create some oxygen. I'm, you know, I'm not an expert on how you'd terraform a planet, but I would think plants, moss. I don't know things that would start a slow process that would eventually result in terraforming. East of the Rockies, you're on the air. Good morning.
 
 [00:16:31] Caller 4 (Terry):  
 Hi, this is Terry from Baltimore.

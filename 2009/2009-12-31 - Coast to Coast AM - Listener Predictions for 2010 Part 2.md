@@ -1363,7 +1363,7 @@ Right. Well,
 Well, there would have to be because the various currencies now against each other are, you know, all over the place in what they're worth.
 
 [01:35:11] Caller 31:  
-Well, if the- if it collapses, the whole world economy, then money is basically not going to be worth anything. So that'll be their solution: is to like get a one world currency, so that it will give people some hope that you know things are going to get better. And they're more-
+Well, if the- if it collapses, the whole world economy, then money is basically not going to be worth anything. So that'll be their solution: is to like get a one-world currency, so that it will give people some hope that you know things are going to get better. And they're more-
 
 [01:35:30] Art Bell:  
 What do you think a one-world dollar would look like?

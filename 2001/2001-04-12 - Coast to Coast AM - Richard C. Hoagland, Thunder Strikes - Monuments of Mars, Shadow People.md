@@ -2432,7 +2432,7 @@ Not for me.
 Not for you. So-
 
 [02:20:23] Thunder Strikes:  
-I'm definitely a late night person.
+I'm definitely a late-night person.
 
 [02:20:24] Art Bell:  
 You're good to go, huh?

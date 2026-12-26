@@ -223,7 +223,7 @@ Well, what do you think goes on at these meetings? I mean, somehow in my mind's 
 I think rituals have a lot to do with it. I think that there are certain spiritual values and knowledge which is held in common by the association, which is acted out in ritual. You know, as I said, the fire beneath the owl. There are obviously overtones. Occult symbols and emblems, which are, which have occult overtones.
 
 [00:21:37] Art Bell:  
-An obvious question would be: many of the rich and powerful are said to be interested in an international single order or the one world government, if you want. Is it somehow all related to that?
+An obvious question would be: many of the rich and powerful are said to be interested in an international single order or the one-world government, if you want. Is it somehow all related to that?
 
 [00:21:50] Jordan Maxwell:  
 I tend to believe, yes. I think so, and, and I, and even just a general business acumen would tell me that it's easier to manipulate one government than 250. So if you're going to manipulate government, why don't you just have one government and then you can control the entire world? And this is not so foolish as it might sound. It sounds like a melodrama for a movie, but-

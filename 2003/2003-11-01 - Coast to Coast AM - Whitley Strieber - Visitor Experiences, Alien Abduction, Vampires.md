@@ -1166,7 +1166,7 @@ Plain sight. I've been opening that drawer every day for years, and it wasn't ev
 Sure.
 
 [01:20:05] Whitley Strieber:  
-And this was the tape I had listened to that night before the abduction. And I tried listening to it again, and it was like a nightmare. It was, you know, a lot of old sort of quiet late night songs and I couldn't I thought I'll never listen to any of these songs again I threw it out and there it was lying beside the hypnosis tape in my drawer.
+And this was the tape I had listened to that night before the abduction. And I tried listening to it again, and it was like a nightmare. It was, you know, a lot of old sort of quiet late-night songs and I couldn't I thought I'll never listen to any of these songs again I threw it out and there it was lying beside the hypnosis tape in my drawer.
 
 [01:20:26] Art Bell:  
 Huh. So any thoughts on how that happened?

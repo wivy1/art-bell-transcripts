@@ -38,7 +38,7 @@ Yes.
 What caused you to start writing in this vein in the first place? Why?
 
 [00:07:48] Guy Finley:  
-Well, interestingly enough, Art, I was raised in a show business family. My father, his name is Larry Finley, was really is considered by many to be the pioneer of late night television talk show. Before Johnny Carson and Jack Paar here on the West Coast, he had a show called the Larry Finley Show, Strictly Informal, Music Is My Beat, and it was the prototype for these television variety talk shows.
+Well, interestingly enough, Art, I was raised in a show business family. My father, his name is Larry Finley, was really is considered by many to be the pioneer of late-night television talk show. Before Johnny Carson and Jack Paar here on the West Coast, he had a show called the Larry Finley Show, Strictly Informal, Music Is My Beat, and it was the prototype for these television variety talk shows.
 
 [00:08:23] Art Bell:  
 Was that a syndicated affair or on a single station?

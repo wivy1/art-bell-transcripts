@@ -1412,7 +1412,7 @@ Well, you could not have.
 That's right. Unless my mind was a time machine, and it is, and that relates to these children that we see in the future who are time machines. It will help world leaders make the proper decision. They'll have the informed choice about tomorrow's world. There's hope for us. We first must admit that we have a problem. We must admit that we got a problem we can't solve. We're not smart enough to. So we're going to have to go to a higher power. We have to go to the source. The human progenitor. The human progenitor is that source.
 
 [01:46:05] Art Bell:  
-When? When do you think the one world government will become absolutely apparent?
+When? When do you think the one-world government will become absolutely apparent?
 
 [01:46:11] Aaron C. Donahue:  
 It is apparent absolutely now.

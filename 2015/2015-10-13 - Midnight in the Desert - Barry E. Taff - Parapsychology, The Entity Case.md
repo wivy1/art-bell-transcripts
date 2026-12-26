@@ -323,7 +323,7 @@ And then it popped like a light bulb, like someone turned a light bulb off and i
 Good idea.
 
 [00:37:11] Barry E. Taff:  
-And we all saw the same thing with almost no variation. So we were shooting dozens of photographs of the apparition whatever it appeared to be, and they didn't show anything. There was no glowing apparition of a large male standing there. There was nothing. But wait a minute. We all saw the same thing. How did we see them all if there was nothing emitting light that we could observe? A little bit of a problem, you know. Michael Persinger's work. Well, we know for a fact that very low level electromagnetic fields can induce very intense audiovisual hallucinations in people, and it's an established fact. If that were the case in this instance, with up to 25 people in that little bedroom, you would expect a great deal of variation from one to the next.
+And we all saw the same thing with almost no variation. So we were shooting dozens of photographs of the apparition whatever it appeared to be, and they didn't show anything. There was no glowing apparition of a large male standing there. There was nothing. But wait a minute. We all saw the same thing. How did we see them all if there was nothing emitting light that we could observe? A little bit of a problem, you know. Michael Persinger's work. Well, we know for a fact that very low-level electromagnetic fields can induce very intense audiovisual hallucinations in people, and it's an established fact. If that were the case in this instance, with up to 25 people in that little bedroom, you would expect a great deal of variation from one to the next.
 
 [00:37:59] Art Bell:  
 You bet.

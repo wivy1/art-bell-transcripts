@@ -448,7 +448,7 @@ I am in Marshville, Pennsylvania. I'm listening to 1210, the Big Talker.
 Yes, sir. Out of Philadelphia, WPHT.
 
 [00:34:08] Caller 6:  
-You got it. First of all, I just want to say I listen to you as much as I can every night. I purposely go out and pick up some late night food to listen to you on purpose.
+You got it. First of all, I just want to say I listen to you as much as I can every night. I purposely go out and pick up some late-night food to listen to you on purpose.
 
 [00:34:19] Art Bell:  
 Really?

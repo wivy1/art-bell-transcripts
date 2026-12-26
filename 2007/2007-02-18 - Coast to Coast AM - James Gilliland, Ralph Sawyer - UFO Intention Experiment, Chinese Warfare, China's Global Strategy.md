@@ -631,7 +631,7 @@ Well, Michael Pillsbury, who's one of our leading thinkers and scholars on China
 With respect to this anti-satellite weapon they just demonstrated, Ralph, can you settle something for us? Was this a brilliant pebbles kind of thing, or was this a direct hit?
 
 [01:08:24] Ralph Sawyer:  
-As far as we understand, they you know they launched a vehicle up there and then they maneuvered it and struck it from the side, and causing it to shatter. It was not an explosive device, and it shows an ability to control a vehicle of unknown you know size and shape at the moment in space in this low level atmosphere. Whether they could do this at 12,000 miles and 24,000 miles where the GPS satellites are located is a totally different question. But without doubt, they now have good control of their vehicles.
+As far as we understand, they you know they launched a vehicle up there and then they maneuvered it and struck it from the side, and causing it to shatter. It was not an explosive device, and it shows an ability to control a vehicle of unknown you know size and shape at the moment in space in this low-level atmosphere. Whether they could do this at 12,000 miles and 24,000 miles where the GPS satellites are located is a totally different question. But without doubt, they now have good control of their vehicles.
 
 [01:09:01] Art Bell:  
 I should say so. If this was some kind of direct hit, Ralph, that's quite an achievement, actually.

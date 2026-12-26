@@ -1756,7 +1756,7 @@ Well, I don't necessarily believe. I don't know that we're going to go back to a
 It's true. I mean, I have an ISDN line to get on the internet here. If my ISDN line goes down, it's like part of life has been ripped from me.
 
 [01:40:47] Caller 8:  
-But isn't there a good chance that we could move forward as a one world government because of this?
+But isn't there a good chance that we could move forward as a one-world government because of this?
 
 [01:40:54] Art Bell:  
 Yeah, actually there is, but I wouldn't consider that to be a positive development, would you, Philip?

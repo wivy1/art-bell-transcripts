@@ -2231,10 +2231,10 @@ Well, it would seem to.
 Aha. And so here, that you've just said it so concisely because it means that the current nation state mechanisms are really not going to work to manage these risks.
 
 [02:50:28] Art Bell:  
-Oh, you know what we need? We need a one world control, Douglas.
+Oh, you know what we need? We need a one-world control, Douglas.
 
 [02:50:35] Douglas Mulhall:  
-Well, on the other hand, Art, let's look at what happened as a concrete example with SARS and the World Health Organization, which I don't think anyone would say that the World Health Organization is a one world mind control organization.
+Well, on the other hand, Art, let's look at what happened as a concrete example with SARS and the World Health Organization, which I don't think anyone would say that the World Health Organization is a one-world mind control organization.
 
 [02:50:48] Art Bell:  
 No.

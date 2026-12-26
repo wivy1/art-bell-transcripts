@@ -917,10 +917,10 @@ Exactly the same point. That's our biggest weapon. The question is, is it too la
 Well, when you say start a war, again, you've got to define what you mean by starting a war.
 
 [01:33:12] Charles R. Smith:  
-It depends if it's going to be a low level type of thing or if it's going to grind its way into something much larger.
+It depends if it's going to be a low-level type of thing or if it's going to grind its way into something much larger.
 
 [01:33:18] Art Bell:  
-Well, I'm willing to acknowledge we're already in a low level kind of asymmetrical situation with China. They're supplying some people we don't like. There's no question about it.
+Well, I'm willing to acknowledge we're already in a low-level kind of asymmetrical situation with China. They're supplying some people we don't like. There's no question about it.
 
 [01:33:29] Charles R. Smith:  
 Right, and we're already seeing a backlash here in the United States.
@@ -953,7 +953,7 @@ So one of the reasons why we can tell when they're really deadly serious is when
 I'm not sure there was a day certainly when we would have sent carrier battle groups to the rescue of Taiwan. I'm not sure that day remains. I'm not sure that we would go to the mat for Taiwan.
 
 [01:35:40] Charles R. Smith:  
-Well, we're also looking at other aspects of this. The low level war is going to continue. You're going to see another just a little notch up in the maneuver of its sophisticated weapons being distributed sometimes to third parties to terrorists and government
+Well, we're also looking at other aspects of this. The low-level war is going to continue. You're going to see another just a little notch up in the maneuver of its sophisticated weapons being distributed sometimes to third parties to terrorists and government
 
 [01:36:01] Art Bell:  
 That I can clearly see, Charles. That I can clearly see happening.

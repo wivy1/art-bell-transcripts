@@ -287,7 +287,7 @@ One of those animals had its left eye cored out, and the eyeball, in pristine co
 A ritual. All right. Now back to the thing that really bothers me. What does law enforcement say about the lack of any human artifact, you know, as in footprint or activity, or I mean, throughout the history of these mutilations, nobody's ever been caught and prosecuted, far as I know, right?
 
 [00:31:18] Colm Kelleher:  
-That's correct. And we've talked to FBI agents, we've talked to law enforcement people, and they all say that it's just really unusual to go 30 years, you know, multiple cases, hundreds, possibly even thousands of animals have gone down and been mutilated over the last 30 years, and not a single person has been caught or charged. They've investigated all of the low level cults, you know, the chickens and goats kind of people, right in the locales,
+That's correct. And we've talked to FBI agents, we've talked to law enforcement people, and they all say that it's just really unusual to go 30 years, you know, multiple cases, hundreds, possibly even thousands of animals have gone down and been mutilated over the last 30 years, and not a single person has been caught or charged. They've investigated all of the low-level cults, you know, the chickens and goats kind of people, right in the locales,
 
 [00:31:51] Art Bell:  
 Right.

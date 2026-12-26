@@ -1100,10 +1100,10 @@ Right?
 In order to get that bailout, so we would be forced to do the same thing. We're forced to funnel all of our tax revenues, say, through the World Bank or through the International Bank of Settlements or something on that order.
 
 [01:44:35] Art Bell:  
-One giant leap, in other words, toward the one world consolidation.
+One giant leap, in other words, toward the one-world consolidation.
 
 [01:44:41] Andrew Gause:  
-Well, certainly, if that you know if there are people out there who firmly believe that this nation is hell bent towards a one world government, and if you believe that, then you should pay particular attention to what would happen in the event of a default, because that would play right into that scenario. Certainly, one of the things you need to have a one world government is one world currency and elimination of trade borders.
+Well, certainly, if that you know if there are people out there who firmly believe that this nation is hell bent towards a one-world government, and if you believe that, then you should pay particular attention to what would happen in the event of a default, because that would play right into that scenario. Certainly, one of the things you need to have a one-world government is one world currency and elimination of trade borders.
 
 [01:45:06] Art Bell:  
 So that would be the way our phoenix would rise from the ashes.

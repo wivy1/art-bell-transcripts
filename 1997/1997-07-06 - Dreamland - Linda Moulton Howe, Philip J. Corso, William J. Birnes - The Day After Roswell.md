@@ -692,7 +692,7 @@ And later on, well, it was mine too, and I was in charge. But later on, like the
 When you went into an area where there was radiation,
 
 [01:39:35] Philip J. Corso:  
-Well, there was actually we had low level radiation because that was our atomic lab, the one we kept that they didn't take away from us.
+Well, there was actually we had low-level radiation because that was our atomic lab, the one we kept that they didn't take away from us.
 
 [01:39:42] Art Bell:  
 And so when it got into that area, it turned on.

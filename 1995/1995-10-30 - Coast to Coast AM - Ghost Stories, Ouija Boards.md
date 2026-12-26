@@ -1519,7 +1519,7 @@ The servant said that well, he would order them to take the corpse out every day
 Yeah,
 
 [01:49:48] Caller 16:  
-Ouija board. The servant said he would talk to the corpse every night and have conversations. And apparently, this was a jealous ghost. And the servants were horrified. They would not clean this room. They said that candles wouldn't light when they went up there. There was cold air. The candles would blow out. They could hear low level whispers, and they said objects would fall from the room, and at night they would. After a while, after a certain point, they would hear conversations between my uncle and some other voice.
+Ouija board. The servant said he would talk to the corpse every night and have conversations. And apparently, this was a jealous ghost. And the servants were horrified. They would not clean this room. They said that candles wouldn't light when they went up there. There was cold air. The candles would blow out. They could hear low-level whispers, and they said objects would fall from the room, and at night they would. After a while, after a certain point, they would hear conversations between my uncle and some other voice.
 
 [01:50:28] Art Bell:  
 Some other voice. The corpse, I presume. Oh, my God.

@@ -1285,7 +1285,7 @@ Yeah. Good morning, Art.
 Good morning, sir.
 
 [02:27:22] Caller 11:  
-Got a question for you. I heard the doctor talking about the Council on Foreign Relations and all that stuff while ago. Right. And I realize that that's not something you typically get into on your show. But a question that I've had for a number of years. I heard my grandfather talking about the CFR and all this stuff. This is back in the early '60s. And a question I have is, where does that stuff come from? That ideology of a one world government.
+Got a question for you. I heard the doctor talking about the Council on Foreign Relations and all that stuff while ago. Right. And I realize that that's not something you typically get into on your show. But a question that I've had for a number of years. I heard my grandfather talking about the CFR and all this stuff. This is back in the early '60s. And a question I have is, where does that stuff come from? That ideology of a one-world government.
 
 [02:27:48] Art Bell:  
 All right. All right. All right. All right. All right. We are going to a break now. So the good doctor and I will secretly pass information back and forth during the break about CFR, and then come back and talk about it. Doctor, stand by. We'll be right back to you.

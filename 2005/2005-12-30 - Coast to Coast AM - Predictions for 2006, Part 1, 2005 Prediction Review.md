@@ -2557,7 +2557,7 @@ Yeah, I'm calling from Toronto on Mojo 640.
 Yes, sir. Yes, sir.
 
 [01:51:09] Caller 48:  
-Okay. I like to. I think my prediction is going to be that 2006 they're going to go into a one world government, and I think they're going to use a UFO to kind of kick that into as a ruse to get the people off that frame of thinking, and by the time that they realize what had happened, it's going to be too late.
+Okay. I like to. I think my prediction is going to be that 2006 they're going to go into a one-world government, and I think they're going to use a UFO to kind of kick that into as a ruse to get the people off that frame of thinking, and by the time that they realize what had happened, it's going to be too late.
 
 [01:51:32] Art Bell:  
 Ah, you think all of this will be precipitated by some sort of close contact? You.

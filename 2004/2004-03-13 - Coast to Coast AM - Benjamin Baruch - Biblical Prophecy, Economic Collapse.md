@@ -2312,7 +2312,7 @@ Okay, so then when the market money wise falls here, do you perceive how soon it
 And the concentration camps would just be on the road to all of that, right, Benjamin?
 
 [02:19:57] Benjamin Baruch:  
-That would be correct, and I would say that the collapse of the United States, which will be the total collapse, will be the finale of World War III. We will see the one world government rise up out of those ashes almost immediately. The nations of the earth will tremble when they see the great America fall in one hour, and they'll quickly turn to any solution that's offered to them.
+That would be correct, and I would say that the collapse of the United States, which will be the total collapse, will be the finale of World War III. We will see the one-world government rise up out of those ashes almost immediately. The nations of the earth will tremble when they see the great America fall in one hour, and they'll quickly turn to any solution that's offered to them.
 
 [02:20:21] Art Bell:  
 In one hour, you're speaking metaphorically, then.

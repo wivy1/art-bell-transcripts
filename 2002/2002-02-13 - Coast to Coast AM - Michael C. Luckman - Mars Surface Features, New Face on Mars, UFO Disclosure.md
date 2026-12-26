@@ -1072,7 +1072,7 @@ I was disinvited.
 Yes, you were disinvited.
 
 [01:12:07] Michael C. Luckman:  
-Yes, let me explain what essentially what happened was interesting. Joan, a friend called me and told me that Joan was on her late night show talking about UFOs and wanting to talk about UFOs and asking callers to call in who knew anything about the subject.
+Yes, let me explain what essentially what happened was interesting. Joan, a friend called me and told me that Joan was on her late-night show talking about UFOs and wanting to talk about UFOs and asking callers to call in who knew anything about the subject.
 
 [01:12:25] Art Bell:  
 Really?

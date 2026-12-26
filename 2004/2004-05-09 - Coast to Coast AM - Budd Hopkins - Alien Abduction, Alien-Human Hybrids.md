@@ -424,7 +424,7 @@ First, I want to thank you for the last 10 years of keeping me company overnight
 We are creatures of the night.
 
 [00:34:11] Caller 7:  
-We're. I just think we're really shooting ourselves in the foot with the whole Iraqi situation. I just can't believe that this is not all part of just a bigger underlying situation. You know, there's so much talk about of this global government and this one world government that supposedly the Bushes are supposed to be part of and Cheney and Rumsfeld. Yeah,
+We're. I just think we're really shooting ourselves in the foot with the whole Iraqi situation. I just can't believe that this is not all part of just a bigger underlying situation. You know, there's so much talk about of this global government and this one-world government that supposedly the Bushes are supposed to be part of and Cheney and Rumsfeld. Yeah,
 
 [00:34:41] Art Bell:  
 Well, if there is some grand thing behind the scenes, you know, pulling strings, and they're doing a damn poor job of it.

@@ -1021,7 +1021,7 @@ Behind the scenes, A Current Affair was like being in a wild uninhibited newsroo
 You're kidding.
 
 [01:01:57] Burt Kearns:  
-And these guys literally reinvented television from the ground up. A Current Affair started as a late night show in New York City. It was on at 11:30 at night and it was live. And they filled the half hour the same way they would have filled the New York Post or filled any of the newspapers they were that they had run at the time. They just found the most interesting stories and they covered them in ways no one else had covered stories before. They were newspapermen and they were used to creating pictures with words. So when they were doing a story, they said, and they didn't have video for it. Well, why don't we reenact it? Why don't we create you know pictures with pictures? Why can't we do that? Well, that's against the rules. You don't do that in news. Well, why not?
+And these guys literally reinvented television from the ground up. A Current Affair started as a late-night show in New York City. It was on at 11:30 at night and it was live. And they filled the half hour the same way they would have filled the New York Post or filled any of the newspapers they were that they had run at the time. They just found the most interesting stories and they covered them in ways no one else had covered stories before. They were newspapermen and they were used to creating pictures with words. So when they were doing a story, they said, and they didn't have video for it. Well, why don't we reenact it? Why don't we create you know pictures with pictures? Why can't we do that? Well, that's against the rules. You don't do that in news. Well, why not?
 
 [01:02:41] Art Bell:  
 That's where the rules went out the door, huh?

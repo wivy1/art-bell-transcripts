@@ -607,7 +607,7 @@ Yeah.
 What do you know about that particular incident?
 
 [00:43:10] Colm A. Kelleher:  
-Well, over the last 12 months, we've had a few calls, mostly late night calls, from people who have seen different formations of lights over the Luxor Hotel and from the Strip. People calling in on their cell phones. There are some parallels with the alleged lights in Phoenix, but we haven't been able to go further than just getting the descriptions from the people because nobody has shot really good video footage.
+Well, over the last 12 months, we've had a few calls, mostly late-night calls, from people who have seen different formations of lights over the Luxor Hotel and from the Strip. People calling in on their cell phones. There are some parallels with the alleged lights in Phoenix, but we haven't been able to go further than just getting the descriptions from the people because nobody has shot really good video footage.
 
 [00:43:44] Art Bell:  
 Would you compare the two sightings though favorably? Would you say it was the same sort of thing with the sightings in Phoenix?

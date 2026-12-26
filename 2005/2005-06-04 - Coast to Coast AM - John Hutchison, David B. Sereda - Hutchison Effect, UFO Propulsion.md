@@ -1010,7 +1010,7 @@ Yeah.
 So when I well, how much electricity?
 
 [01:21:40] David B. Sereda:  
-It depends how radioactive the material is and how much energy, how many emissions the material is giving off because you have high-level radioactive waste you have low level waste.
+It depends how radioactive the material is and how much energy, how many emissions the material is giving off because you have high-level radioactive waste you have low-level waste.
 
 [01:21:51] Art Bell:  
 In other words, what would be a typical practical application? Could you put together something that would equal a large electrical plant today, a nuclear plant? What are we talking about?

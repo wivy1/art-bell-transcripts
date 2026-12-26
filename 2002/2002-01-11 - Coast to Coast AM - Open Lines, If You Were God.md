@@ -93,7 +93,7 @@ Now, just the language thing by itself is pretty good, sir. If what would it, ho
 Yeah, that would it would eliminate the miscommunication because we would, as we're speaking the words, we would understand them without trying to translate them in our minds.
 
 [00:17:25] Art Bell:  
-That could only be achieved, of course, with the you know what, sir, a one world government.
+That could only be achieved, of course, with the you know what, sir, a one-world government.
 
 [00:17:31] Caller 3 (Bill):  
 Well, that would be a well. We're talking about God taking His people that He has created And suddenly just And suddenly making them so that they're peaceful.

@@ -3154,7 +3154,7 @@ Sure.
 With tourists being able to travel there, the exposure elements of that. What if it's such a secret? What kind of weaponry could it be used for weaponry of mass destruction or?
 
 [02:37:02] Art Bell:  
-You mean the fact that there's radiation there? No, I think not. I'll answer for Richard. It was a very low level radiation compared to anything we'd be concerned about, and it's had plenty of time to for its half life to deteriorate. Right, Richard?
+You mean the fact that there's radiation there? No, I think not. I'll answer for Richard. It was a very low-level radiation compared to anything we'd be concerned about, and it's had plenty of time to for its half life to deteriorate. Right, Richard?
 
 [02:37:15] Richard C. Hoagland:  
 Yeah, I think it was only anomalous in a scientific sense. I think it came from whatever they you know packed around.

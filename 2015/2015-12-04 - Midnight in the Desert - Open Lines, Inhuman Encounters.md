@@ -559,19 +559,19 @@ So I just wanted I wanted to say something real quick, and then have a like a tw
 We'll see. Let's go with the question first.
 
 [00:39:03] Caller 6 (Justin):  
-Okay. So I was thinking. I think in the next 200 years, I think we may move, start moving to towards a one world government, and I think that we should. And I think we should do that. I think that would be good for peace. I think it's inevitable.
+Okay. So I was thinking. I think in the next 200 years, I think we may move, start moving to towards a one-world government, and I think that we should. And I think we should do that. I think that would be good for peace. I think it's inevitable.
 
 [00:39:16] Art Bell:  
 And you really think that will happen within 200 years?
 
 [00:39:20] Caller 6 (Justin):  
-Maybe more. I mean, you look at the European Union and what that's done for Europe after a lot of history of infighting between different countries. I think that one world government is going to happen sooner or later, and I think it could solve many conflicts. My two-part question is: Do you think ISIS wants to draw us out into combat, like what happened in?
+Maybe more. I mean, you look at the European Union and what that's done for Europe after a lot of history of infighting between different countries. I think that one-world government is going to happen sooner or later, and I think it could solve many conflicts. My two-part question is: Do you think ISIS wants to draw us out into combat, like what happened in?
 
 [00:39:42] Art Bell:  
 Absolutely, without question, they want American troops on the ground, yes.
 
 [00:39:47] Caller 6 (Justin):  
-Because yeah, because we saw that Iraq really sent our country into an economic depression. So maybe that's what they want. But on the other hand, do they want to divide Western countries so that they don't join into conflict against ISIS? Because that would, if Western countries were to join together, that might be moving towards that one world government.
+Because yeah, because we saw that Iraq really sent our country into an economic depression. So maybe that's what they want. But on the other hand, do they want to divide Western countries so that they don't join into conflict against ISIS? Because that would, if Western countries were to join together, that might be moving towards that one-world government.
 
 [00:40:06] Art Bell:  
 Sir, I'm going to say this again: the center of their ideological world, and I'm not talking about all Muslims. I'm talking about ISIS, is to initiate to begin the end of the world to bring about Armageddon. That's what they want.

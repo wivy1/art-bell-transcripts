@@ -377,7 +377,7 @@ Okay, well, you may well have been out of body.
 Yeah, I'd say that's a classic where you're up in a corner of a room and looking down. That's classical OBE. I felt like you had some angelic connections there too.
 
 [00:27:39] Art Bell:  
-All right, flying dreams. I have that. That is one thing I have a lot of is flying dreams, and I it's about the only category of dream that I can really say I like. I love to fly, and I have many. I've had every form of flying dream you can imagine, from being on top of the tallest building in New York City and having somebody sprinkle some sort of fairy dust on me, and just sort of floating out across the city, New York City, to flying over tree tops and houses and low level flying, and just really having a blast. Now, I in real life, I've tried to fly. I went hang gliding and broke my arm. I'm not a good flyer. I crash a lot.
+All right, flying dreams. I have that. That is one thing I have a lot of is flying dreams, and I it's about the only category of dream that I can really say I like. I love to fly, and I have many. I've had every form of flying dream you can imagine, from being on top of the tallest building in New York City and having somebody sprinkle some sort of fairy dust on me, and just sort of floating out across the city, New York City, to flying over tree tops and houses and low-level flying, and just really having a blast. Now, I in real life, I've tried to fly. I went hang gliding and broke my arm. I'm not a good flyer. I crash a lot.
 
 [00:28:25] Trish MacGregor:  
 But do you say you've never had an OBE, but that's what-that's basically what you've had.
