@@ -1583,13 +1583,19 @@ Well, the Martian Cydonia complex, where the pyramid is, as well as the face and
 Really,
 
 [02:47:46] Courtney Brown:  
-Yeah, when the it's a it's sort of like Pompeii when the volcano goes by, but also when the climatic problems start to occur, you see with the disruption of the city because they didn't have a high technology back in those days, and so they were really terribly affected, and so that's clearly the remnants of a city. Those those were what Richard C. Hoagland and others have been saying about those being ruins is true. Those are ruins, and that's very near term. You're not going to have to wait for your kids and grandkids to know that. You'll know that in your own lifetime. Now, the other thing is Mars and Egypt. You know, it seems very, very parallel because we indeed have a Sphinx, we have pyramids, and so on. And we have to remember that the word Cairo, the root of the word Cairo in Arabic, is Mars. Cairo means Mars. That's the root of the word. And there was a tremendous parallel in culture between the Egyptians 3,000 years ago and the ancient Martians that were destroyed. There may be a very specific link between Mars and the ancient Egyptian culture. I don't know that link. We haven't. We only have, and we're trying to get more remote viewers to solve so many of these problems. But the I don't believe in coincidences anymore. There's enough coincidental similarity to make me think that it's certainly worth a very good look. Because the word Cairo means Mars. The pyramids, the face, the same type of stuff, the same ruins. It's too reminiscent of. So
+Yeah, when the it's a it's sort of like Pompeii when the volcano goes by, but also when the climatic problems start to occur, you see with the disruption of the city because they didn't have a high technology back in those days, and so they were really terribly affected, and so that's clearly the remnants of a city. Those those were what Richard C. Hoagland and others have been saying about those being ruins is true. Those are ruins, and that's very near term. You're not going to have to wait for your kids and grandkids to know that. You'll know that in your own lifetime. Now, the other thing is Mars and Egypt. You know, it seems very, very parallel because we indeed have a Sphinx, we have pyramids, and so on. And we have to remember that the word Cairo, the root of the word Cairo in Arabic, is Mars. Cairo means Mars. That's the root of the word. And there was a tremendous parallel in culture between the Egyptians 3,000 years ago and the ancient Martians that were destroyed. There may be a very specific link between Mars and the ancient Egyptian culture. I don't know that link. We haven't. We only have, and we're trying to get more remote viewers to solve so many of these problems. But the I don't believe in coincidences anymore. There's enough coincidental similarity to make me think that it's certainly worth a very good look. Because the word Cairo means Mars. The pyramids, the face, the same type of stuff, the same ruins. It's too reminiscent of-
 
 [02:49:24] Art Bell:  
-These will be targets.
+So these will be targets.
 
 [02:49:26] Courtney Brown:  
-Yeah, these. But something like that has to be resolved in a project, and a project means a whole bunch of remote viewers. I understand. Remote doing something under tightly control, and you're dealing with professionals at this point, not just trainees.
+Yeah, these- but something like that has to be resolved in a project, and a project means a whole bunch of remote viewers-
+
+[02:49:31] Art Bell:  
+I understand.
+
+[02:49:31] Courtney Brown:  
+Remote viewing something under tightly control- and you're dealing with professionals at this point, not just trainees.
 
 [02:49:36] Art Bell:  
 Right.

@@ -1669,13 +1669,25 @@ For a sample issue.
 Yep.
 
 [02:05:41] Art Bell:  
-That's pretty good. Hobby Broadcasting, P.O. Box 642, Mont Alto, Pennsylvania 17237. Is that correct? Yep. Okay. All right. There's no phone number, I take it, to order.
+That's pretty good. Hobby Broadcasting, P.O. Box 642, Mont Alto, Pennsylvania 17237. Is that correct?
+
+[02:05:53] Andrew Yoder:  
+Yep.
+
+[02:05:53] Art Bell:  
+Okay. All right. There's no phone number, I take it, to order.
 
 [02:05:57] Andrew Yoder:  
 No.
 
 [02:05:58] Art Bell:  
-Okay. So you're not a gigantic operation, then?
+Okay.
+
+[02:05:59] Andrew Yoder:  
+Yeah.
+
+[02:05:59] Art Bell:  
+So you're not a gigantic operation, then?
 
 [02:06:01] Andrew Yoder:  
 No.

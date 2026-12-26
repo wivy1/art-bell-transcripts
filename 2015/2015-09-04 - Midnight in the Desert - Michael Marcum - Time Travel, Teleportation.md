@@ -1193,13 +1193,19 @@ Yeah. But ended up, I don't know. I guess I thought of it about a minute or two.
 So, well, why not? I mean, this is an obvious question to me. I would have some kind of cushioning, you know, like they do with stuntmen, where they have cardboard boxes and other stuff, so that if you did hit the floor, you might live.
 
 [01:09:30] Michael Marcum:  
-Well, keep well. Keep in mind, the only thing insulating the bottom of this was air. If I stuck anything below, there's between the between the top, the bottom of that thing, and the floor is basically 3 million volts trying to get to ground. It basically burned anything you set under. basically. You put it underneath it.
+Well, keep in mind, the only thing insulating the bottom of this was air. If I stuck anything below- there's between the top- the bottom of that thing, and the floor is basically 3 million volts trying to get to ground. It basically burned anything you set under- basically, you put it underneath it.
 
 [01:09:46] Art Bell:  
 Oh, that's right.
 
 [01:09:47] Michael Marcum:  
-So I mean, they're even with 35 feet of distance, you get a lot of corona. So
+So-
+
+[01:09:47] Art Bell:  
+So you-
+
+[01:09:47] Michael Marcum:  
+I mean, they're- well, even with 35 feet of distance, you get a lot of corona. So-
 
 [01:09:52] Art Bell:  
 Absolutely, well, 35 feet is definitely enough to kill you if you land the wrong way, and probably kill you no matter what.
