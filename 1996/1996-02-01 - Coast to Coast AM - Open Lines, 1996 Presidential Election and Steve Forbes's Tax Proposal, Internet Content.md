@@ -857,29 +857,29 @@ I appreciate the call. All right. We'll be right back.
 [00:52:41] Art Bell:  
 Interesting facts, Art-you may not have heard, but yesterday in San Diego, the U.S.-Mexican border crossing southbound was closed for five hours because of a near riot. A church apparently formed a group called Pastors for Peace. They organized an effort to get computers into Cuba to assist in medical care. U.S. Customs received info weeks back about the effort, challenged the church with potential criminal action should the group attempt the border crossing. said that due to longstanding embargoes, no computers go to Cuba. The church rented trucks, had over 300 computers, for what they say is to help the many people who are being seriously hurt by our embargo. So the whole border got closed down going southbound for about five hours. There are a lot of border guards. There is military. I think that we are anticipating some difficulties at the Mexican border. That's just my take on things. First-time caller line, you're on the air.
 
-[00:53:50] Caller 8:  
+[00:53:50] Art Bell:  
 Hi.
 
-[00:53:51] Unknown Speaker 1:  
+[00:53:51] Caller 8:  
 Hi.
 
 [00:53:51] Art Bell:  
 Hello.
 
 [00:53:51] Caller 8:  
-Great to talk to you.
+Art, great to talk to you.
 
 [00:53:52] Art Bell:  
 And to you, sir. Where are you?
 
 [00:53:54] Caller 8:  
-I'm in Wickenburg, Arizona, listening to you on the skip,
+I'm in Wickenburg, Arizona, listening to you on the skip-
 
 [00:53:59] Art Bell:  
-KOB
+Uh-
 
 [00:54:00] Caller 8:  
-Out of Albuquerque tonight.
+On KOB out of Albuquerque tonight.
 
 [00:54:02] Art Bell:  
 Well, that's the way to do it.
@@ -888,7 +888,13 @@ Well, that's the way to do it.
 You bet. I can't get KFYI. I'm not far from Phoenix, but because the AM.
 
 [00:54:08] Art Bell:  
-Well, you're probably in a weird area for direction.
+Well, you're probably in a weird area for-
+
+[00:54:11] Caller 8:  
+Yes.
+
+[00:54:11] Art Bell:  
+Direction from-
 
 [00:54:11] Caller 8:  
 Yeah, I'm about 60 miles out of Phoenix, and the AM power goes down. But I find you on the skip wherever you are.
@@ -897,7 +903,13 @@ Yeah, I'm about 60 miles out of Phoenix, and the AM power goes down. But I find 
 Well, KOB is a smasher.
 
 [00:54:19] Caller 8:  
-You bet. Hey, listen. A friend of mine called me a little earlier this evening and told me that a friend of his called him and was telling him about a mine, a mining operation north of West Yellowstone, Montana.
+You bet. Hey, listen. A friend of mine called me a little earlier this evening and told me that a friend of his called him-
+
+[00:54:30] Art Bell:  
+Mm-hmm.
+
+[00:54:30] Caller 8:  
+And was telling him about a mine, a mining operation north of West Yellowstone, Montana.
 
 [00:54:37] Art Bell:  
 Yes.
@@ -909,7 +921,19 @@ That had been shut down by the United Nations.
 Why?
 
 [00:54:43] Caller 8:  
-Well, I don't know. That's I was shocked when my friend called me, and I said, "Well, where did your friend hear this?" Yeah, and he said on the news. Uh huh. And he also said that the people in Butte, Montana, were very upset about it, and will I guess you know guns type thing. I have heard nothing, so I thought if anybody have heard anything about this, whether you or some of your listeners there in the Butte, Montana area or West Yellowstone, I'm sure they pick you up up in that country.
+Well, I don't know. That's I was shocked when my friend called me, and I said, "Well, where did your friend hear this?"
+
+[00:54:49] Art Bell:  
+Yeah.
+
+[00:54:49] Caller 8:  
+And he said on the news.
+
+[00:54:51] Art Bell:  
+Uh-huh.
+
+[00:54:52] Caller 8:  
+And he also said that the people in Butte, Montana, were very upset about it, and will I guess you know guns type thing. I have heard nothing, so I thought if anybody have heard anything about this, whether you or some of your listeners there in the Butte, Montana area or West Yellowstone, I'm sure they pick you up up in that country.
 
 [00:55:13] Art Bell:  
 They sure do.
@@ -921,13 +945,19 @@ And or Helena, you know, Great Falls, any of that area. I'm I go to Montana for 
 Maybe they found something weird and bizarre down there.
 
 [00:55:23] Caller 8:  
-I don't know, but this is what I heard. He told me he heard it from another friend of his that had called him. Said he heard this on the news about the United Nations shutting it down. I don't know what business it is that of theirs, but well, with the guy we have in the White House, nothing seems to surprise me as what goes on any longer.
+I don't know, but this is what I heard. He told me he heard it from another friend of his that had called him.
+
+[00:55:30] Art Bell:  
+Mm.
+
+[00:55:30] Caller 8:  
+Said he heard this on the news about the United Nations shutting it down. I don't know what business it is that of theirs, but well, with the guy we have in the White House, nothing seems to surprise me as what goes on any longer.
 
 [00:55:41] Art Bell:  
 Well, I never say never. So let us open up. You know, we'll open it as a question to the audience. See what we can find out.
 
 [00:55:49] Caller 8:  
-Thank you.
+Thank you, Art.
 
 [00:55:50] Art Bell:  
 All right.
@@ -951,7 +981,13 @@ I'm in Wichita, Kansas.
 All right.
 
 [00:56:28] Caller 9 (Mike):  
-The reason for my call is, I just got back from Australia last week.
+The reason for my call-
+
+[00:56:30] Art Bell:  
+Is?
+
+[00:56:30] Caller 9 (Mike):  
+I just got back from Australia last week.
 
 [00:56:32] Art Bell:  
 Oh, you did.
@@ -990,13 +1026,19 @@ Yes, 702-727-8499. Now, make a note: do not send including cover more than three
 I'll probably just have one page.
 
 [00:57:21] Art Bell:  
-Yeah, that's fine.
+Yeah, that's fine. That's fine.
 
 [00:57:22] Caller 9 (Mike):  
-That's fine. I'll just give you some information because I'm going to request. If you find it interesting enough, because in listening to this stuff, Ken Goddard was talking about virus control, disease control, species jump, etc.
+I'll just give you some information because I'm going to request. If you find it interesting enough, because in listening to this stuff, Ken Goddard was talking about virus control, disease control-
+
+[00:57:33] Art Bell:  
+That's right.
+
+[00:57:34] Caller 9 (Mike):  
+Species jump, etc.
 
 [00:57:34] Art Bell:  
-Yes,
+Yes.
 
 [00:57:35] Caller 9 (Mike):  
 I've got all those notes, and I've heard your conversation about it.
@@ -1008,10 +1050,10 @@ Yeah, well, I've got a little article here. Ken Goddard was saying that rabbits 
 Yes, they are. I saw that article as well.
 
 [00:57:57] Art Bell:  
-So I
+So-
 
 [00:57:58] Caller 9 (Mike):  
-Have my notes here, and I would like to send you a fax, and I can probably find Ken Goddard's number anyway. I know he's in. Where's my notes? He's not Eugene. He's in. Well, I got my notes here. But I would like to send you a fax regarding that because I just got back from Australia. I was there visiting, and I took a little trail to the outback, and I saw dump trucks full of dead rabbits.
+But I have my notes here, and I would like to send you a fax, and I can probably find Ken Goddard's number anyway. I know he's in. Where's my notes? He's not Eugene. He's in. Well, I got my notes here. But I would like to send you a fax regarding that because I just got back from Australia. I was there visiting, and I took a little trail to the outback, and I saw dump trucks full of dead rabbits.
 
 [00:58:25] Art Bell:  
 Yep, I know.
@@ -1504,11 +1546,11 @@ Yeah.
 [01:23:19] Caller 15 (Tony):  
 Bob Dole does. He just does not have the passion. I think a lot of the American people want the Republican Party to have. You know, Newt Gingrich has that passion very well, but he doesn't, of course, want to want to take the run.
 
-[01:23:32] Unknown Speaker 2:  
-You're
+[01:23:32] Art Bell:  
+You're correct.
 
 [01:23:33] Caller 15 (Tony):  
-Correct. Dole just, you know, he's too monotone.
+But Dole just, you know, he's too monotone.
 
 [01:23:38] Art Bell:  
 Well, so far, let me tell you what it really is. You remember the fondness that we all have for Walter Cronkite?
@@ -2617,11 +2659,11 @@ But wait a minute now, wait a minute. Bob Dole can hardly stay within 10 points 
 [02:02:17] Caller 26 (Charlie):  
 Well, I think well, Steve Forbes threw, you know, $10 million. $10 million at the guy of negative commercial.
 
-[02:02:24] Unknown Speaker 3:  
-Yeah.
+[02:02:24] Art Bell:  
+Yup.
 
 [02:02:24] Caller 26 (Charlie):  
-The thing. The thing about Steve Forbes is that Steve Forbes. I mean, he's a paper tiger. He's going to fall all apart. And the thing about Steve Forbes, you put Steve Forbes in there against Bill Clinton, you're talking about a slaughter. At least Bob Dole, I think, could hold his own. And so.
+But the thing- the thing about Steve Forbes is that Steve Forbes. I mean, he's a paper tiger. He's going to fall all apart. And the thing about Steve Forbes, you put Steve Forbes in there against Bill Clinton, you're talking about a slaughter. At least Bob Dole, I think, could hold his own. And so.
 
 [02:02:39] Art Bell:  
 Well, what you really think is that the election would be close, maybe eight points of four or five points even, and Clinton would win if it was Dole. And you're scared to death of Forbes, and you just won't admit it.
@@ -3258,7 +3300,7 @@ Say you might want to have some silver around as well.
 No, that's right. I'm sure you do. Thank you very much. That's well said. If things really went to hell, gold would be the coin of the realm, or whatever it is we had left. Gold has survived through the ages and will continue to. For as long as man has been trading with man, gold has been it. Now, don't translate that to mean I think we ought to go back to the gold standard. We are past that now. But I still believe in gold, for the individual, for your own protection. Turning into a big, big free commercial for North American Trading here, but it really is true. North American Trading or anybody else. It's a safety thing. Now, when you buy gold coins, there are several ways you can buy them. You can buy them for their numismatic value, a very high quality uncirculated gold coin, or you can buy kind of a scungy coin. And personally, for those who just want to hold gold, that's what I recommend. Buy a scungy coin. Doesn't matter. An ounce of gold is an ounce of gold, unless you are most particularly interested in the numismatic or collectible value. What you really want is an ounce of gold. Are you following me? So, if you buy kind of a scungy coin, you're going to buy it at very close to or just above the actual price of an ounce of gold. You'll get a little bit of numismatic value, but basically you're getting an ounce of gold. Are we tracking here? First-time caller line, you're on the air. Hi.
 
 [02:36:19] Caller 33:  
-Hi, Art. I had a plan for you there. How about a 10 for individuals, which would not be taxed on food, medical, you know, medical needs, medical supplies, etc. And a 20 on corporations and a 30 tariff flat across the board on all products imported into the U.S.
+Hi, Art. I had a plan for you there. How about a 10% for individuals, which would not be taxed on food, medical, you know, medical needs, medical supplies, etc., and a 20% on corporations and a 30% tariff flat across the board on all products imported into the U.S.?
 
 [02:36:48] Art Bell:  
 Then we would have a trade war.
@@ -3267,28 +3309,46 @@ Then we would have a trade war.
 Well, just the simple question. I'm an economics and finance.
 
 [02:36:54] Art Bell:  
-Well, I give you a simple answer. We'd have a trade war. You slap 30 on, everybody else will too, and we'll have a trade war. How would that help anybody?
+Well, I give you a simple answer. We'd have a trade war. You slap 30% on, everybody else will too, and we'll have a trade war. How would that help anybody?
 
 [02:37:02] Caller 33:  
-Well, we we might we might not. Again, again, the tax would be being paid by U.S. individuals, yes, and that would discourage purchase of foreign goods, and they may threaten to do the same thing. But Japan, right now, my brother-in-law lives in Japan, and they basically do that to us right now, and have, and we've been running in trade deficits.
+Well, we we might we might not. Again, again, the tax would be being paid by U.S. individuals, yes, and that would discourage purchase of foreign goods, and they may threaten to do the same thing. But Japan, right now, my brother-in-law lives in Japan-
+
+[02:37:21] Art Bell:  
+Yeah.
+
+[02:37:21] Caller 33:  
+And they basically do that to us right now, and have, and we've been running in trade deficits.
 
 [02:37:24] Art Bell:  
 Well, now I am in favor of doing what Clinton almost had the body parts to do, and that is raising import taxes here until they lower theirs. but
 
 [02:37:36] Caller 33:  
-Well, that that would be fine, but but it has a lot of long-term benefits. I mean, a thirty
+Well, that that would be fine, but but it has a lot of long-term benefits. I mean, a thirty percent-
 
 [02:37:41] Art Bell:  
-Percent. No, it doesn't.
+No, no, it doesn't.
 
 [02:37:43] Caller 33:  
 Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U.S. You know what's been published, in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
 
-[02:38:18] Unknown Speaker 4:  
-No,
+[02:38:18] Art Bell:  
+Uh-huh.
 
 [02:38:19] Caller 33:  
-Which which equates to about the deficit we've been running, and all of those dollars are leaving the country anyway, and doing us doing us no good in this country.
+And-
+
+[02:38:19] Art Bell:  
+No, I- I-
+
+[02:38:19] Caller 33:  
+Which- which equates to about the deficit we've been running, and all of-
+
+[02:38:23] Art Bell:  
+Mm.
+
+[02:38:23] Caller 33:  
+Those dollars are leaving the country anyway, and doing us doing us no good in this country.
 
 [02:38:28] Art Bell:  
 All right, sir, I appreciate your call, but I disagree with your premise. I am very, very much interested in continuing to expand, not contract trade. But I want fair trade. And as long as it is fair trade, then everybody ultimately is going to profit. We are, they are, the big they-the Japanese, the Mexicans, the Canadians. I'm a believer in trade. We have, that is how we have become what we are.
@@ -3343,7 +3403,13 @@ That's funny. He actually. How did Mohan treat him?
 Oh, real nice, you know. He's he has people who disagree with him quite often on there, you know.
 
 [02:42:16] Art Bell:  
-I know. Oh, I like Mohan. Yeah, he's a nice guy.
+I know. Oh, I like Mohan.
+
+[02:42:17] Caller 34 (Ernie):  
+Yeah.
+
+[02:42:18] Art Bell:  
+He's a nice guy.
 
 [02:42:18] Caller 34 (Ernie):  
 It's a good show, and he had this guy on there, and he was doing the same thing, and they're taught to raise their voices, you know, and keep talking faster, and
@@ -3354,14 +3420,20 @@ Right,
 [02:42:29] Caller 34 (Ernie):  
 And exactly what this character call your show does.
 
-[02:42:32] Unknown Speaker 5:  
-Yeah.
+[02:42:32] Art Bell:  
+Yup.
 
 [02:42:33] Caller 34 (Ernie):  
 This Charlie character, and I thought, you know, I bet that guy's got, and also, I was, you know, isn't there some sort of piece of equipment that these guys get that they can get into your show easier?
 
 [02:42:43] Art Bell:  
-No, there isn't. Well, I mean, you can get speed dialers, that kind of thing.
+No.
+
+[02:42:44] Caller 34 (Ernie):  
+There isn't?
+
+[02:42:44] Art Bell:  
+Well, I mean, you can get speed dialers, that kind of thing.
 
 [02:42:47] Caller 34 (Ernie):  
 Some sort of equipment that will speed dial.
@@ -3382,34 +3454,46 @@ Let me get the radio here.
 Yes, get the radio there.
 
 [02:43:46] Caller 35:  
-Okay. What I'm calling about is you're talking about censorship on the internet and how.
+Okay. What I'm calling about is you're talking about censorship on the internet and how you're-
 
 [02:43:52] Art Bell:  
 That's right.
 
 [02:43:52] Caller 35:  
-For it.
+For it. As an internet provider-
 
 [02:43:53] Art Bell:  
-No, no, no, no, no, no, no, no. I do not think that preventing. Turn your radio off, please. How many
+No, no, no, no, no, no, no, no. I do not think that preventing- Turn your radio off, please.
 
-[02:44:00] Unknown Speaker 6:  
-Other radio on the other room?
+[02:43:59] Caller 35:  
+I-
 
-[02:44:01] Unknown Speaker 7:  
-Yeah,
+[02:44:00] Caller 35:  
+Somebody have the radio on in the other room?
 
-[02:44:02] Art Bell:  
-Turn that down. Radio on the other room off. And and I hate to say it, but if it's not off soon, there's going to be censorship here because I've got I can't stay on the line with that radio on.
+[02:44:01] Art Bell:  
+Yeah, turn that damn radio in the other room off. And- and I hate to say it, but if it's not off-
+
+[02:44:08] Caller 35:  
+Let me- let me-
+
+[02:44:09] Art Bell:  
+Soon, there's going to be censorship here because I've got- I can't stay on the line with that radio on.
 
 [02:44:13] Caller 35:  
 Okay, got the radio.
 
 [02:44:14] Art Bell:  
-Right.
+All right.
 
 [02:44:15] Caller 35:  
-Okay, what my concern is, as I'm an internet provider in Seattle. Okay. Okay. Here's the basic problem. The bill is calling for forms of censorship that are technologically impossible to implement. I understand the desire to keep this material out of children, and I don't think that's an unreasonable desire. But the internet was developed for many years when it was just available to government and academia and the military.
+Okay, what my concern is, as I'm an internet provider in Seattle.
+
+[02:44:19] Art Bell:  
+Okay.
+
+[02:44:20] Caller 35:  
+Okay. Here's the basic problem. The bill is calling for forms of censorship that are technologically impossible to implement. I understand the desire to keep this material out of children, and I don't think that's an unreasonable desire. But the internet was developed for many years when it was just available to government and academia and the military.
 
 [02:44:45] Art Bell:  
 Right.

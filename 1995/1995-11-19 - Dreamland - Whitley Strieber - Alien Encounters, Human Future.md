@@ -162,22 +162,34 @@ Well, but wouldn't the primary motive have been Russian? Wouldn't the Soviets ha
 Absolutely.
 
 [00:14:07] Whitley Strieber:  
-Of course. I mean, there was certainly a windfall handed to the American defense industry, but I'm not. I don't think you can look that far for a conspiracy. I mean, they-they were-and-and also there's another factor in that that and that that the military buildup we we engaged in in those days may very well have been a destabilizing influence in the Soviet Union because it required them to spend so much of their more of their GNP on military. What I don't think we realized was it was probably far more effective than we ever dreamed it would be because they were much weaker than we thought they were.
+Of course. I mean, there was certainly a windfall handed to the American defense industry, but I'm not. I don't think you can look that far for a conspiracy. I mean, they-they were-and-and also there's another factor in that that and that that the military buildup we we engaged in in those days may very well have been a destabilizing influence in the Soviet Union because it required them to spend so much of their more of their GNP on military.
 
-[00:14:46] Unknown Speaker 1:  
+[00:14:36] Art Bell:  
+Mm-hmm.
+
+[00:14:37] Whitley Strieber:  
+What I don't think we realized was it was probably far more effective than we ever dreamed it would be because they were much weaker than we thought they were.
+
+[00:14:46] Art Bell:  
 Mm-hmm.
 
 [00:14:47] Art Bell:  
-However, having said all that, again, the present Russian government is incredibly unstable, and anything could happen any day. One of these days, we'd hear Yeltsin had a heart attack, and he didn't come out of this one. And here I am, taking over at the Kremlin, whoever it is. We have
+However, having said all that, again, the present Russian government is incredibly unstable, and anything could happen any day.
+
+[00:14:57] Whitley Strieber:  
+Yeah.
+
+[00:14:57] Art Bell:  
+One of these days, we'd hear Yeltsin had a heart attack, and he didn't come out of this one. And here I am, taking over at the Kremlin, whoever it is.
 
 [00:15:06] Whitley Strieber:  
-Absolutely no idea what will happen when Yeltsin, when Yeltsin's government falls or dies, or Yeltsin dies. I don't think that there's any meaningful information at all, inside or outside of Russia, about that. It's even true, by the way, that there's a secret society in Europe devoted to the restoration of the crowns in Eastern Europe. Trying to, they tried to get the Romanians to accept the return of their king recently, unsuccessfully, and they apparently are planning to get the Romanov heir into St. Petersburg if the government in Moscow falls into chaos and declare a new czar.
+We have absolutely no idea what will happen when Yeltsin, when Yeltsin's government falls or dies, or Yeltsin dies. I don't think that there's any meaningful information at all, inside or outside of Russia, about that. It's even true, by the way, that there's a secret society in Europe devoted to the restoration of the crowns in Eastern Europe. Trying to, they tried to get the Romanians to accept the return of their king recently, unsuccessfully, and they apparently are planning to get the Romanov heir into St. Petersburg if the government in Moscow falls into chaos and declare a new czar.
 
 [00:16:02] Art Bell:  
-Oh boy! So that that that
+Oh boy!
 
 [00:16:04] Whitley Strieber:  
-Would create if there was suddenly someone with the Romanov blood declaring a new czardom and saying there would be a constitutional monarchy, the picture would change again. I mean, who knows what's going to happen there?
+So that- that- that would create if there was suddenly someone with the Romanov blood declaring a new czardom and saying there would be a constitutional monarchy, the picture would change again. I mean, who knows what's going to happen there?
 
 [00:16:18] Art Bell:  
 All right, and all of that aside, there are also very strong rumors that Iran, possibly others, have obtained old Soviet nuclear devices. What's your best information on that one?
