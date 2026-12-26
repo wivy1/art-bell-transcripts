@@ -1904,7 +1904,7 @@ If they were, you'd probably get a flying frying pan in the head or something of
 Okay.
 
 [02:33:22] Art Bell:  
-All right. Good luck. Now listen, this monitoring on six point eight nine zero megahertz is going to go on for the next 48 hours. Now a little less, and so tomorrow night we will devote at least one line to results and tapes and people who have either heard or not heard, we may get nothing, something on six point eight nine zero during the day, during the night. We're going to try and monitor 24 hours a day on the international line. You're on the air.
+All right. Good luck. Now listen, this monitoring on 6.890 megahertz is going to go on for the next 48 hours. Now a little less, and so tomorrow night we will devote at least one line to results and tapes and people who have either heard or not heard, we may get nothing, something on 6.890 during the day, during the night. We're going to try and monitor 24 hours a day on the international line. You're on the air.
 
 [02:33:59] Caller 24 (Danae):  
 Hi, Art. This is Danae calling from Cairo, Egypt.

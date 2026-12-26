@@ -1682,7 +1682,7 @@ Okay. In essence, what was going on? The Glomar Explorer was a very specialized 
 Right.
 
 [02:38:34] Don Ecker:  
-A billion dollars, in order to go out publicly to do oil exploration, but in actuality, Hughes and the Central Intelligence Agency were going out in an attempt to recover a sunken Soviet submarine,
+$1 billion, in order to go out publicly to do oil exploration, but in actuality, Hughes and the Central Intelligence Agency were going out in an attempt to recover a sunken Soviet submarine,
 
 [02:38:53] Art Bell:  
 Right

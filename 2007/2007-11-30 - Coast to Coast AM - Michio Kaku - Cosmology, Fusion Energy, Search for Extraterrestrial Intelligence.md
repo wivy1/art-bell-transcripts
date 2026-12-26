@@ -1250,7 +1250,7 @@ Well, I'd say fifty-fifty. That the see our machine was called the Super Collide
 And we gave up.
 
 [02:09:56] Michio Kaku:  
-People are wondering how come it's a European machine? How come it's not an American machine? Well, Congress canceled our machine. The Congress gave us a billion dollars back in the '90s to dig a hole for this machine. Congress canceled our machine and gave us a second billion dollars to fill up the hole. I can't think of anything more stupid than giving scientists a billion dollars to dig a hole, canceling it, and giving us a second billion dollars to fill up that hole.
+People are wondering how come it's a European machine? How come it's not an American machine? Well, Congress canceled our machine. The Congress gave us $1 billion back in the '90s to dig a hole for this machine. Congress canceled our machine and gave us a second billion dollars to fill up the hole. I can't think of anything more stupid than giving scientists $1 billion to dig a hole, canceling it, and giving us a second billion dollars to fill up that hole.
 
 [02:10:22] Art Bell:  
 Isn't that what we do with most of our money, throwing holes?

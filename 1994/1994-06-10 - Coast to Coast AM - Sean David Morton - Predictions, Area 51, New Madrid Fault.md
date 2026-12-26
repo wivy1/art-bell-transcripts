@@ -529,7 +529,7 @@ And then I was in the business world for a long time, and I ran very popular nig
 And interesting, Ted Ted Ted Turner, Ted Turner, who owns CNN and a lot more, said once, "Success is actually kind of an empty bag."
 
 [00:53:46] Sean David Morton:  
-Oh yeah, yeah it is, it is. So in 1986, I had a lot of money. Actually, actually was in it was in '85, and I'd used a lot of my psychic abilities to make tens of thousands of dollars off the stock market, and I turned about 5,000 bucks into almost one hundred and fifty thousand dollars in about three years in the stock market.
+Oh yeah, yeah it is, it is. So in 1986, I had a lot of money. Actually, actually was in it was in '85, and I'd used a lot of my psychic abilities to make tens of thousands of dollars off the stock market, and I turned about 5,000 bucks into almost $150,000 in about three years in the stock market.
 
 [00:54:04] Sean David Morton:  
 So I managed to basically I just rented my house and sold a lot of stuff that I had, and I just started traveling around the world.
