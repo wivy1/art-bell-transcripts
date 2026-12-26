@@ -56,7 +56,7 @@ Well, he has to do everything because Saddam. It's actually a pretty sad day for
 He was. Saddam was doing that.
 
 [00:08:12] Caller 2 (Michael):  
-Yes,
+Yes.
 
 [00:08:13] Art Bell:  
 I think he was trying to free the planet mostly from his own citizens. You know, he slaughtered a lot of them.

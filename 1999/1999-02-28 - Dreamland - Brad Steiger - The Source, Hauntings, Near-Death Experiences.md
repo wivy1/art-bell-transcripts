@@ -1159,7 +1159,7 @@ All right, back now to Brad Steiger. Brad, how are you doing on signing books? A
 I'm afraid I am.
 
 [02:28:52] Art Bell:  
-Yeah,
+Yeah.
 
 [02:28:53] Brad Steiger:  
 I laughed at you before. I'm not laughing now.

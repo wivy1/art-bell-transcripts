@@ -1184,7 +1184,7 @@ Hey.
 Yes, I got a pretty good one for you, actually. Well, it is to me. It was at the time. I'm in my 50s now. Back when I was like oh, 21, one, 22.
 
 [01:12:01] Art Bell:  
-Yes,
+Yes.
 
 [01:12:01] Caller 17:  
 I was out rolling around in Portland in my Monte Carlo with the three guys that I'd just kind of piled into the car with. Marijuana wasn't really very legal back then, and neither was hash oil or anything like that.

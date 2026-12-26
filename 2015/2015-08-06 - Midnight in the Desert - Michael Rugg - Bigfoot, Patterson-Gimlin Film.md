@@ -1931,7 +1931,7 @@ Well, something about living with Daisy.
 Oh, well, yeah, he did. He talked about people claiming to live with them or spend time with them, talk to them, and all this stuff. And yes, there are people who have made those claims. And those claims are largely ignored by most, even people in the Bigfoot community who are convinced Bigfoot is real. They don't want to go so far as to suggest that it might be able to think and talk and all of these other things.
 
 [02:19:17] Art Bell:  
-All right,
+All right.
 
 [02:19:18] Michael Rugg:  
 And they think that that stuff is being made up by people.

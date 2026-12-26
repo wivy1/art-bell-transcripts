@@ -266,7 +266,7 @@ What I was going to ask: Could you measure it?
 Not all the time. We also- The temperature drop was also correlated with a disgusting odor of decomposing organic matter, like a body rotting.
 
 [00:32:20] Art Bell:  
-Right,
+Right.
 
 [00:32:21] Barry E. Taff:  
 And you know we smelled it. We didn't. We smelled it. We didn't. We brought in a Hewlett-Packard sniffer, and it couldn't pick up anything. Then we began seeing these strange pops of light. And we, what's this? And so we saw them. We then tried to control Doris's environment. We put up poster boards over the walls and ceiling and over the windows. This was happening primarily in her main bedroom.

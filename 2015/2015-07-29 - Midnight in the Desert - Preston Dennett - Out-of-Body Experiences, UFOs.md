@@ -109,7 +109,7 @@ That's the other thing. I mean, who says their method of propulsion is remotely 
 Right, but you can see it interacting with the cloud. You know, it clearly looks like a very large object at you know quite a distance from the cameras.
 
 [00:16:45] Art Bell:  
-Yes,
+Yes.
 
 [00:16:45] Preston Dennett:  
 It would be hard to fake for sure.

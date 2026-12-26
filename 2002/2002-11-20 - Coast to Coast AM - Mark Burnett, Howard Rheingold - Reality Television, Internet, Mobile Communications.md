@@ -1593,7 +1593,7 @@ I find that the collection plan that the government has is so vast that I don't 
 Do you believe that I actually have a little button here, and should I push it right now?
 
 [02:25:22] Caller 2 (Larry):  
-No,
+No.
 
 [02:25:22] Art Bell:  
 You probably wouldn't believe this, but if I were to push that, I could cause your heart to skip a beat.

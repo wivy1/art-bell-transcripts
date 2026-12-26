@@ -1325,7 +1325,7 @@ But I mean, that really does bring us back to what just happened to you. You got
 Yeah, I got stabbed pretty good. I got they. That was just that was the third attempt. What they do is when they send you in there, they give you a blanket and they give you a toothbrush and things like that. And they make the tooth they make knives or shanks out of toothbrushes.
 
 [01:22:03] Art Bell:  
-Yeah,
+Yeah.
 
 [01:22:03] Gabriel:  
 They hit me with one of them suckers. But they weren't smart enough to hit the heart.

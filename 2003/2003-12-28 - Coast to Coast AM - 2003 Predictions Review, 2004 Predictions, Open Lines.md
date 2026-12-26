@@ -1147,7 +1147,7 @@ You don't think so? You think they're all going the way of the Beagle and so man
 Well, I was listening to your Hoagland recap from the other night on Streamlink, and something from the Bible came to me about the angel at the Garden of Eden blocking the entrance for man to ever return again.
 
 [00:57:28] Art Bell:  
-Yes,
+Yes.
 
 [00:57:29] Caller 15 (Kevin):  
 Sounds like we're being blocked.

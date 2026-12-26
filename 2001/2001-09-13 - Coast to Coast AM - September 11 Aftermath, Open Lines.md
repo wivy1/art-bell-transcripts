@@ -1499,7 +1499,7 @@ You bet.
 And I think that these people who involuntarily were martyred by these despicable disciples of death. And it must be so difficult for the families and those people who loved the people who died. However, we cannot afford, as a world, to leave one stone unturned in the not only the retaliation but the extermination of the thought processes that allowed this evil act to manifest in the way that it did.
 
 [01:48:25] Art Bell:  
-I agree,
+I agree.
 
 [01:48:27] Caller 32:  
 And I think that it's not only could it and did it happen in New York, it could happen in London, Sydney, anywhere else that this type of mentality is allowed to breed and spawn into these evil acts.

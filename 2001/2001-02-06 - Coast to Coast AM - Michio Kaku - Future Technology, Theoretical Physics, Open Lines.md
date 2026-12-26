@@ -2084,7 +2084,7 @@ Well, you are correct. Correct, Doctor?
 That's right. He hit it. He hit the nail on the head. Individual photons, particles of light in a vacuum, always travel at 186,282 miles per second. The press got it wrong.
 
 [02:56:38] Art Bell:  
-Yeah,
+Yeah.
 
 [02:56:39] Michio Kaku:  
 It's the average speed of light that slowed to zero, because photons can be absorbed by atoms, and when they're absorbed by atoms, there's a delay factor as the atom pulsates and re-radiates a fraction of a second later, which gives you the apparent effect that the average velocity has been slowed. But the press never said that the average velocity of light can be slowed to zero. But as the listener pointed out, the speed of light of photons in a vacuum is the speed of light as postulated by Einstein.

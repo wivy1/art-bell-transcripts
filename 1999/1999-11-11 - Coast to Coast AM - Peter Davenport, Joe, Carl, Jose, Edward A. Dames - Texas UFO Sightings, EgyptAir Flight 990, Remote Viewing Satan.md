@@ -1904,7 +1904,7 @@ Oh, the more I would deny it, the more they would think that I do.
 It's true, Ed.
 
 [02:30:21] Edward A. Dames:  
-Yes,
+Yes.
 
 [02:30:22] Art Bell:  
 I know that to be true myself.

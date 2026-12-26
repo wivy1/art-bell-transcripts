@@ -256,7 +256,7 @@ You're on.
 Okay, I'm Matt calling from Auberry, California.
 
 [00:38:19] Art Bell:  
-Okay,
+Okay.
 
 [00:38:19] Caller 4 (Matt):  
 Near Fresno. You're on KMJ in Fresno.
@@ -1771,7 +1771,7 @@ While your husband was asleep next to you.
 Yes, we were both sleeping.
 
 [01:51:09] Art Bell:  
-Yes,
+Yes.
 
 [01:51:09] Caller 17:  
 We had arrived. We you know from the airport and we check into the hotel before we visit our family. So when we were sleeping, I was lifted up from the bed. My whole body was locked up, but my head-I can move my head.

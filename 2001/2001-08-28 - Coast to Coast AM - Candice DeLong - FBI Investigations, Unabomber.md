@@ -1166,7 +1166,7 @@ Did you read his manifesto?
 I had, yeah. When I needed to get to sleep, yeah, I couldn't get through it. I read it. To me, it was interesting parts of it, but it just it read like a doctoral dissertation.
 
 [01:10:02] Art Bell:  
-Yes,
+Yes.
 
 [01:10:02] Candice DeLong:  
 Was not. I just decided to wait till the movie came out.

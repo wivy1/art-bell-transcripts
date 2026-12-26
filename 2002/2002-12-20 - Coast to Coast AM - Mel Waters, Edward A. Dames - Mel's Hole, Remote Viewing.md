@@ -2611,7 +2611,7 @@ So somebody better get to it.
 Well, it'll still be on. It'll still be there. In relatively shallow water.
 
 [02:41:19] Art Bell:  
-Yeah,
+Yeah.
 
 [02:41:19] Edward A. Dames:  
 Just won't be off the coast of Kuria.

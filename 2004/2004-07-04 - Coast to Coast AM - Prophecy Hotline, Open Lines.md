@@ -205,7 +205,7 @@ That's a cute touch. That adds to it a little bit. All right, so.
 And then there was another one that backed it up. Before Hillary Clinton even announced her candidacy, there in New York. It was, this was February 11th. Both of these happened on an 11th.
 
 [00:27:05] Art Bell:  
-Yes,
+Yes.
 
 [00:27:07] Caller 2:  
 2000, and she's sitting behind a computer and she makes a statement. And then the next part of the vision is the nuclear rocket having a booster on it coming out of a cloud.

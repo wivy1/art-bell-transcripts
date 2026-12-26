@@ -1121,7 +1121,7 @@ This is a picture revisited. We had this on before, and it is remarkable in that
 And look at the geometry of the face.
 
 [01:08:40] Art Bell:  
-Yes,
+Yes.
 
 [01:08:41] Richard C. Hoagland:  
 That geometry is not the way mesas work. Not the way rocks, you know, sedimentary rocks pile up. Not the way geology splits things. This is anomalous in two ways. It's incredibly reflective before the sun is up, and it's incredibly geometric. In other words, it's look to me. This is the smoking gun image, Art, I have been working toward for 20.

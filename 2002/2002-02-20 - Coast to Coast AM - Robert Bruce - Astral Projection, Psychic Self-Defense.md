@@ -1052,7 +1052,7 @@ Do you believe that we are meant to understand this much of the nature of what w
 I think so. Yes, I think it's a part of man's natural evolution, spiritual, intellectual evolution, to understand these things. Out-of-body experience, for example, is a very natural thing that everybody does every night.
 
 [01:41:52] Art Bell:  
-Yes,
+Yes.
 
 [01:41:53] Robert Bruce:  
 They're just not aware of it. Normally, a person just floats out of their body, and if you, I've seen project. I've gone through people's houses and that, and I've seen people asleep in bed, and floating above their body a couple of feet away as their projected double, mimicking the sleeping position. That's what most people do.

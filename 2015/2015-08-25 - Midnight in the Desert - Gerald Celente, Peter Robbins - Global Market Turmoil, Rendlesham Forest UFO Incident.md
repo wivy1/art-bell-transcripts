@@ -359,7 +359,7 @@ Well, I'd rather have them there than here.
 So now going back to the migrant crisis.
 
 [00:37:35] Art Bell:  
-Yes,
+Yes.
 
 [00:37:35] Gerald Celente:  
 You're going to start seeing the same thing happening out of Venezuela, out of Colombia, out of Chile.

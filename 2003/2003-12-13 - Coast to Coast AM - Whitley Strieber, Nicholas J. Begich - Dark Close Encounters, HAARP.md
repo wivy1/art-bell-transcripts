@@ -920,7 +920,7 @@ That's right, and you know, and what I would say is we haven't seen anything yet
 Twenty, 25 years ago, it was unthinkable that they'd call off the Iditarod race because there wouldn't be enough snow.
 
 [01:38:52] Nick Begich:  
-Right,
+Right.
 
 [01:38:53] Art Bell:  
 It was just unthinkable.

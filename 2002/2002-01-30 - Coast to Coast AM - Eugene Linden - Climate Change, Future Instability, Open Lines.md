@@ -1051,7 +1051,7 @@ Well, if you listened carefully to the president the other night, and I assume y
 Well, I think any Iraq, particularly, I think there is strong advocates within the administration for going after Iraq.
 
 [01:23:42] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:23:42] Eugene Linden:  
 I talked to one of them the other day, so you know there are people in there pushing for that. And but the issue is that how does this relate to instability?

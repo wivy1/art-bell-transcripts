@@ -965,7 +965,7 @@ So in other words, we need an economic reason or a war.
 My read of history tells me that, and I wish it were not so. But that's and nobody wants a war, I presume. And so it means an economic reason. Now, does it mean finding oil on Mars? No, there are other ways you can construct an economic reason, as I hinted to earlier, where you just do it, and then the whole country, the world sees, wow, this is a cool thing to do. I want to discover as well. I want to explore. I want to innovate, and then everybody becomes an innovator in no matter what they do, and that would transform an economy. It'll transform a culture, and you'll turn the world into the world we all thought we'd be living in.
 
 [01:54:15] Art Bell:  
-All right,
+All right.
 
 [01:54:16] Neil deGrasse Tyson:  
 The tomorrow that never came. That's what we'd be living in.

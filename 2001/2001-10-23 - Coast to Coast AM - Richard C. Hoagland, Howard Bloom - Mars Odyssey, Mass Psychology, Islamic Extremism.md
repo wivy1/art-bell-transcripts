@@ -665,7 +665,7 @@ The evolutionary power of the odd. I'm writing that down.
 Well, yes, because there are kids like you and me are who are obsessed, and we don't belong in a normal culture. We tend to congregate. You and I do it on the telephone. We've done it once before.
 
 [00:56:14] Art Bell:  
-Yes,
+Yes.
 
 [00:56:15] Howard Bloom:  
 And it's a fortunate congregation. We empower each other. We eventually find each other, and what we create are basically mind tribes-new kinds of tribes that roam through cyber society and associate via electronics, via the movement of electrons. And what we give to society, we do the Promethean task of going to the mountaintop, grabbing fire, and giving it to men.

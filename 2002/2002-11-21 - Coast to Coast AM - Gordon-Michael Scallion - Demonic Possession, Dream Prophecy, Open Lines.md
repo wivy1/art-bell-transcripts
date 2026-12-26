@@ -287,7 +287,7 @@ I mean, how else do you look at a bug that can't be killed? I mean, that bottom 
 Yeah, and it's an enemy, and it's it'll destroy us if we don't find a way around it. I've got a suggestion for your guest tonight.
 
 [00:35:39] Art Bell:  
-Yes,
+Yes.
 
 [00:35:39] Caller 4:  
 That he might comment on either a spiritual dimension of the UFO and alien phenomenon, or an extraplanetary dimension of spiritual phenomenon like possessions.

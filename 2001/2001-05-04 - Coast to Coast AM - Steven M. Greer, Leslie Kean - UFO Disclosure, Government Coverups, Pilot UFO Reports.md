@@ -971,7 +971,7 @@ Yeah, I do agree with you. The social consequences may be more than Dr. Greer im
 Right, right, yeah. Just how humans interrelate with each other when someone is different.
 
 [02:04:50] Art Bell:  
-Yes,
+Yes.
 
 [02:04:50] Caller 6 (Mark):  
 Just goes to show, you know, because of the tribal instincts we all have.

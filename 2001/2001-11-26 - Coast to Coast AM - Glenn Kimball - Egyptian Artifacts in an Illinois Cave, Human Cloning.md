@@ -926,7 +926,7 @@ Holy mackerel! All right. How far down can your equipment provide imagery?
 Ah, that's really stretching it, right there. To be honest with you, it goes a little farther. They're on depending upon the terrain and the water tables and other things. We're lucky. This is a little bit of a rolling hill, and we were taking a sideways glance to it, so we're really not talking about the full 110 feet.
 
 [01:11:33] Art Bell:  
-Sure,
+Sure.
 
 [01:11:33] Glenn Kimball:  
 We're talking about a sideways view of it.

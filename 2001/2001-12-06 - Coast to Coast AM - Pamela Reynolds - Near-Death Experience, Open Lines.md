@@ -1211,7 +1211,7 @@ Does he? Does he also believe in that? That a positive attitude is really import
 Yes, he does.
 
 [01:00:01] Art Bell:  
-Yeah,
+Yeah.
 
 [01:00:01] Pamela Reynolds:  
 He certainly does.

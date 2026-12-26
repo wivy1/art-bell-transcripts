@@ -1300,7 +1300,7 @@ Yes, Art. Great to hear from you. I retired in July, and I heard you were coming
 Well, I started back up in July, so there you go.
 
 [02:15:08] Caller 13:  
-Yeah,
+Yeah.
 
 [02:15:08] Art Bell:  
 Synchronicity of some sort.

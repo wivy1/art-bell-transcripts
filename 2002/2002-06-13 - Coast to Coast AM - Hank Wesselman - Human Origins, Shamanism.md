@@ -915,7 +915,7 @@ Really?
 Yes. In fact, later this year, probably maybe late 2002, early 2003, there will most likely be a major suite of papers published in either Science or Nature, the two major scientific publications describing about 50% of a skeleton, which was found while I was in the field in nineteen ninety four ninety five.
 
 [00:55:38] Art Bell:  
-Yes,
+Yes.
 
 [00:55:39] Hank Wesselman:  
 And this is one of the major major major discoveries of the century. This skeleton is about a million and a half years older than Lucy, and it really looks like something which is half ape, half human in many ways. Now I can't say too much more about it than that at this point because it hasn't been published yet.
@@ -1696,7 +1696,7 @@ Well, maybe you can comment then on the behavior being exhibited right now by th
 Well, you know, it's interesting. You should ask that question. The last time we were on, I don't know if you remember, but I was scheduled to interview with you on the night of September the 11th.
 
 [01:48:46] Art Bell:  
-Yes,
+Yes.
 
 [01:48:47] Hank Wesselman:  
 And you know we mentioned that just in passing, and it gave us both pause for thought. You know, I had to teach a class that day. I came back from watching the World Trade Center go down, and you know, in my living room, and I had to go off and teach a class at one of the colleges where I teach. And I'm telling you, about half the students were there. Everybody was pretty damn somber.

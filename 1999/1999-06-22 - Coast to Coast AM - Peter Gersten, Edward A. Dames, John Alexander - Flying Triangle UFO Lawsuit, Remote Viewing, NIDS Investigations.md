@@ -2876,7 +2876,7 @@ No, but we're going to find out, aren't we?
 Well, computers are supposedly going to fail-safe.
 
 [03:11:56] Art Bell:  
-I know,
+I know.
 
 [03:11:57] Caller 11 (Rob):  
 And this is supposed to be so horrible. I study electronics, and I'm not real. I guess you'd say good, but I thought about this.

@@ -194,7 +194,7 @@ Yep, that's what I've been hearing. That it really is catastrophic. The nation r
 Well, it's difficult, you know, for them to see because they're not right in front. I had to take a I took a friend home yesterday, and I was probably ten fifteen minutes away from one of the main areas that were on fire. Old Waterman Canyon. That's one of the fires over here. It's basically off of the 18 freeway.
 
 [00:27:38] Art Bell:  
-Yes,
+Yes.
 
 [00:27:39] Caller 2:  
 And it's it. That one is tarred up about 300 homes or so.

@@ -62,7 +62,7 @@ See, I don't. I don't string calls. I mean, you're on the air. This is it. You k
 Okay. Now, the first comment I just wanted to make was I know what the you've had guests who've talked about like the Mayans.
 
 [00:16:35] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:16:35] Caller 1 (Mike):  
 And that they've worked with the pyramids. They make reference to them with the precise measurements and everything.

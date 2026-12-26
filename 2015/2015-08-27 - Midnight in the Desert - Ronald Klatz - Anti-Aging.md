@@ -836,7 +836,7 @@ No, no, no.
 There's plenty of cells in the amniotic fluid.
 
 [00:52:20] Art Bell:  
-Right,
+Right.
 
 [00:52:20] Ronald Klatz:  
 You can take stem cells from fat, which is adult stem cells. You can take stem cells from the placenta.

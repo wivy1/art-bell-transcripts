@@ -888,7 +888,7 @@ But wouldn't we, as earthlings, Professor, be inclined to view it that way, no m
 Yeah, well, that's the position that my colleagues Don Brownlee and Peter Ward take. That we're the recipients of the cosmic lottery.
 
 [01:16:15] Art Bell:  
-Yes,
+Yes.
 
 [01:16:16] Guillermo Gonzalez:  
 We're just the chance recipients of this habitable planet because, you know, it's a self-selection effect. We only find ourselves living on the planet that's compatible with our existence.

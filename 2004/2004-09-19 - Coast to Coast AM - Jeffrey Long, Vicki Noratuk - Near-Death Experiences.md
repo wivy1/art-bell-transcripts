@@ -2279,7 +2279,7 @@ Either way, you don't get an account.
 Yeah, either way, it doesn't work. And given the fact that I haven't heard of that from, you know, I'm heavily networked, of course, in the NDE community.
 
 [02:51:13] Art Bell:  
-Of course,
+Of course.
 
 [02:51:14] Jeffrey Long:  
 Just don't think it seems to be working.

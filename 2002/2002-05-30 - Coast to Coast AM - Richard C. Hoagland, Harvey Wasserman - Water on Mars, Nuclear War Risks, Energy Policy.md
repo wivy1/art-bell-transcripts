@@ -760,7 +760,7 @@ Yes.
 I have had such incredibly positive feedback because that's where our discussion moved, and I pointed out that you introduced the subject, that your heart is there the same as mine is, that there's a reason why this is important. There's a reason why we should care if there is life on Mars and structures and our government being honest with all of us about it, and the reason is that the planet is going to hell in a handbasket. Your intro tonight gives me the willies.
 
 [00:37:59] Art Bell:  
-Yeah,
+Yeah.
 
 [00:38:00] Richard C. Hoagland:  
 Watching these two nations poised on the brink of nuclear madness on a finite world where there are other guys that have nuclear weapons: South Africa, the Israelis, us, you know, the Soviet Union or Russia.

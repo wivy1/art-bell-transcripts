@@ -2573,7 +2573,7 @@ How bad are the dust storms on Mars, Richard?
 Well, they're not like in Nevada. The Nevada ones, you know, your 98 mile an hour winds the other night were really, really bad because we have a very dense atmosphere.
 
 [02:48:48] Art Bell:  
-Yes,
+Yes.
 
 [02:48:48] Richard C. Hoagland:  
 The atmosphere on Mars is one hundredth of the density of the air that you and I are breathing.

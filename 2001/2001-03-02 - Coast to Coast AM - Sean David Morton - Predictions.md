@@ -791,7 +791,7 @@ Well, actually, the biggest thing was is that the Chinese are in Iraq, and the C
 So, bottom line, you think we're going to have another war with Iraq, right?
 
 [01:18:21] Sean David Morton:  
-Yes,
+Yes.
 
 [01:18:21] Art Bell:  
 And this war will finish what was not finished the first time.

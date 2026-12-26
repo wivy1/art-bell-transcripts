@@ -1991,7 +1991,7 @@ All right, here's a question that everybody asks, and I've had people call me up
 Oh, I think someday you know you could have lasers or some type of energy that could be put into a storm. I mean, they tried dropping chemicals into storms to try to change. As a matter of fact, I think they tried it a couple years ago on a hurricane to try to cool it. You know, once you cool a thunderstorm, the heat that has a tendency to diminish it.
 
 [02:38:58] Art Bell:  
-Absolutely,
+Absolutely.
 
 [02:38:59] Warren Faidley:  
 But you know the problem with that is, is anytime you monkey with something like a thunderstorm, there is the other danger of unleashing even greater potential.

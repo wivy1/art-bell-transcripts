@@ -868,7 +868,7 @@ How many cases in Europe of mad cow human variety? That's where I want to go now
 Well, they only admit to about 84 to 90 cases, but they know that that have died. All right, but they know of many more that are infected. But I can tell you this: they're not. They never report those things. Over at a major hospital, not far from where I live, the University Medical Center, when they had a lot of Gulf War victims in there, they were only reporting. Apparently, according to somebody on the inside, they were only reporting about 10% of those as Gulf War syndrome when they died.
 
 [01:09:06] Art Bell:  
-I know,
+I know.
 
 [01:09:07] Lorraine Day:  
 And so to suggest that you can trust the people who are giving out the statistics, I learned long ago with my association with the government in the subject of the AIDS epidemic, they just lie and lie and lie.

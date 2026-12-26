@@ -811,7 +811,7 @@ Well, if you want the military scenario for what's going on, I mean, we've alrea
 All right, so you're saying the flag goes up October 16th, we will indeed remember that.
 
 [01:12:02] Sean David Morton:  
-Okay,
+Okay.
 
 [01:12:02] Art Bell:  
 And you're saying we will take and hold occupy those cities, and we will apparently go after Osama from that stronghold we establish.

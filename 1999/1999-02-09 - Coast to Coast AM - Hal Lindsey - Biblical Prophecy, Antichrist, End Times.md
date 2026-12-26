@@ -1766,7 +1766,7 @@ There is another thing to be concerned about. Gosh, I'm so sorry. I'm going to t
 Yes, I understand that they're about to create artificial intelligence.
 
 [02:03:52] Art Bell:  
-Yes,
+Yes.
 
 [02:03:53] Hal Lindsey:  
 I think that there will still have to be input from a human being, though. In other words, there's there will still have to be critical input. Now, I suppose that one of these things could go independent sometime. That's what Terminator Two and Terminator One was all about.

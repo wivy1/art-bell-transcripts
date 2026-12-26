@@ -1109,7 +1109,7 @@ What got you out alive?
 In South Korea. I had worked for many years with a very close friend, who in the book is identified as E Hyung Jin, which is not his real name. He, working with Jacques Defere and Interpol and other international agencies, arranged what's called a spy swap. There was a known North Korean mole within the South Korean secret service.
 
 [02:03:24] Art Bell:  
-Yes,
+Yes.
 
 [02:03:25] David Race Bannon:  
 They exposed him and traded him for me.

@@ -1342,7 +1342,7 @@ Okay, but we're looking for encounters with inhuman.
 Well, that's. I'm gonna use the pseudonym John.
 
 [01:23:40] Art Bell:  
-All right,
+All right.
 
 [01:23:40] Caller 15:  
 And it'll be apparent why. He, we came to find out, he was a clone.

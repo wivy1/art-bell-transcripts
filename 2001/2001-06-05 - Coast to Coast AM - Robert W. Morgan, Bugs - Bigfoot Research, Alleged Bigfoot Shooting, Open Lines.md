@@ -1429,7 +1429,7 @@ Okay, but what about the general? Was it more? Was it closer to a human than tha
 Oh yeah, this looks like an ape here.
 
 [01:36:13] Art Bell:  
-Yeah,
+Yeah.
 
 [01:36:13] Bugs:  
 This no, this first picture. Of course, like I say, it's loading up slow. All I've seen now is the eyes, but the eyes were sunken in. But the above the eyes, I guess you call the eyebrow area, it was flatter than that.

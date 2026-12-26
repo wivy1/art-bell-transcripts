@@ -803,7 +803,7 @@ Did you during the time that I assume that you went into a room with the childre
 No, actually, I was just going to take care of Latoya first.
 
 [01:41:58] Art Bell:  
-Okay,
+Okay.
 
 [01:41:58] Michael Maginot:  
 And as it turned out, once I took care of Latoya, it also cleared from the children as well.

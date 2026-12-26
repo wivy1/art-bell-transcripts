@@ -979,7 +979,7 @@ Okay, is that what it was? Every fifth one, or does it vary and become more comp
 It varies and becomes more complex. I'm just using that as an example. Let's say you're putting in you put in the word Rainier as an example because I've got that one right in front of me.
 
 [01:37:06] Art Bell:  
-All right,
+All right.
 
 [01:37:07] Sean David Morton:  
 And the and these are all up on the website by the way. We posted these.

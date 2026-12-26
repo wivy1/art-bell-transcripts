@@ -550,7 +550,7 @@ Yes. Yeah, I have seen it.
 That thing is wild. I wonder how far so called reality TV is gonna go. I mean, you take somebody completely naked, a man and woman, throw them in the middle of Borneo.
 
 [00:38:51] Joe Rogan:  
-Yeah,
+Yeah.
 
 [00:38:51] Art Bell:  
 Something bad's gonna happen.

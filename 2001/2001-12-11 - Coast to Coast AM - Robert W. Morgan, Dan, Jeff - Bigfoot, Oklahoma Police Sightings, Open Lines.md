@@ -260,7 +260,7 @@ Yeah, he probably is. Yes. Mm-hmm.
 I mean to take 15 men or so and bring them over here and keep them undercover for two years and all that.
 
 [00:35:16] Art Bell:  
-Yes,
+Yes.
 
 [00:35:16] Caller 5 (Dale):  
 And he's got some people under him that are, I'd say, their IQ is above average. Wouldn't you think?
@@ -971,7 +971,7 @@ Well, your hearing was probably impaired, right?
 That .44 Magnum is pretty loud.
 
 [01:30:49] Art Bell:  
-Yeah,
+Yeah.
 
 [01:30:50] Jeff:  
 But we'd decided to took a little bit of dinner. It was just before dusk, and we turned the radio on on the truck. And we're sitting back and we're eating, and it was starting to get dark. And Dan had pointed it out again to me, and that time I'd heard it, and it was just like a quiet rustling in the leaves. Probably I'd say no more than 50 yards over the edge of this berm, and it seemed like it was getting closer. And once it got, I would say probably 20 yards away from us, it actually seemed like it was starting to circle us.

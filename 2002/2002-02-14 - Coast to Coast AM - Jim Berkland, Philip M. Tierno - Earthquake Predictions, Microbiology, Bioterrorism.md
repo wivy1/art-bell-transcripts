@@ -415,7 +415,7 @@ Dumb question for you. Other than using the methods that you know you use and Ja
 I think it's a scientific ego. Many times, not born here syndrome. Like we try to emulate what the Chinese did with the animals and set up a four-year program, funded by the USGS and through Stanford Research.
 
 [00:30:41] Art Bell:  
-Right,
+Right.
 
 [00:30:42] Jim Berkland:  
 And it was called Earthquake Watch, and I was a member for three of those four years. Made some predictions that hit, and reported on animals that I was observing and that friends were telling me about. Towards the end of the program, their newsletter said there had been seven earthquakes in California, preceded by so many hotline calls, there was only one chance in thousands that it was accidental. Now this was the best program they had, and they dropped it immediately, right after that.

@@ -467,7 +467,7 @@ Not too much. Maybe I'll have to go to 7-Eleven, get a Slurpee and a money order
 Yeah, it's getting weird out there, folks.
 
 [00:49:35] Caller 3:  
-Yeah,
+Yeah.
 
 [00:49:36] Art Bell:  
 Big Brother is coming.

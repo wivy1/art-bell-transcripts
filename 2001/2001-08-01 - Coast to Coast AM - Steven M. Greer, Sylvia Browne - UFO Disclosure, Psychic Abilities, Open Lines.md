@@ -1779,7 +1779,7 @@ And your TV and your CD player and whatever else you've got.
 All right, I'd like to talk about the Disclosure book.
 
 [02:28:48] Art Bell:  
-All right,
+All right.
 
 [02:28:48] Caller 3:  
 I think Steven Greer kind of underplayed that, and it's not only got you know the flying saucer stuff, but in the last couple chapters, of course, there's the one big chapter on top secret testimony of government insiders, and then there's the you know the free technology chapter and all that.

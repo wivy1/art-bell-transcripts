@@ -1721,7 +1721,7 @@ No.
 I want to know if I sent because I called, I emailed your program when Mike Siegel was running it.
 
 [02:15:46] Art Bell:  
-Yes,
+Yes.
 
 [02:15:46] Caller 11:  
 I want to make sure that you get this thing because I really believe that it depicts human beings.

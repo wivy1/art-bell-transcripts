@@ -1703,7 +1703,7 @@ No, I wouldn't give it out.
 No. So basically, the best way to do it is through the website, but also for the people that your listeners that do not have access to the internet.
 
 [01:42:53] Art Bell:  
-Yes,
+Yes.
 
 [01:42:54] Peter Gersten:  
 They can subscribe to my offline newsletter called Cause and Effect, which is the highlights of what I write about online.

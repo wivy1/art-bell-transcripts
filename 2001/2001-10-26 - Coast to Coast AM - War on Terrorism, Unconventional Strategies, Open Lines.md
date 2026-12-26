@@ -3109,7 +3109,7 @@ You have heard, sir. Maybe with the line you're on, you're going to like this. Y
 Yeah, I've heard that on your show.
 
 [02:29:16] Art Bell:  
-Yes,
+Yes.
 
 [02:29:16] Caller 44:  
 I'm not against that, but my point-the basic thing with my point-is that with these flyers, things start to work on people's minds, like a blitzkrieg.

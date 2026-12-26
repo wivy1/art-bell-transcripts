@@ -2339,7 +2339,7 @@ Do you ever see what appear to be baby rods flying in formation with, dare I say
 Yeah, I haven't seen that I can think of off the top of my head. We have seen rods of similar size interacting with each other. I heard Jose mention earlier, like watching dolphins playfully swim, you know, and interacting with each other.
 
 [02:26:44] Art Bell:  
-Yes,
+Yes.
 
 [02:26:45] James A. Peters:  
 But those have been basically of the same size and stature. But you know, you could be exhibiting a playing activity as a youth or training of some way. The mind just goes and goes where you could talk about it, but rods of various sizes are pretty common. We had thought earlier that rods could might have been very big, but there's just physical limitations of that to kind of bring it down to a certain size.

@@ -188,7 +188,7 @@ Number one, it looks pretty big. Yeah. There's a lot of bulk to this creature, i
 Yeah, I think they're relatively heavy. If you look below some of the tall palmettos right there, you can see that either the foot or the leg reaches all the way to the bottom of the better picture, and then you have a pretty wide creature here.
 
 [00:25:10] Art Bell:  
-Yeah,
+Yeah.
 
 [00:25:11] Loren Coleman:  
 We're getting some measurements of those, but probably those plants are about four and a half feet tall. So this creature is about that high. But then in the second photograph where it backs up and stands up, you can see that it can increase its height.

@@ -1052,7 +1052,7 @@ How do they make the slavery case? By the way, I can see a lot of resolutions to
 Well, you know, at the time, I was kind of wrestling with that myself because if it was me going to trial for something like that, it'd probably be assault charges or something like that, or labor charges, but there was also a $30 million lawsuit filed against my stepfather, who was very wealthy. At the same time, there was tests, and I'm not sure exactly what the tests are for the trial.
 
 [01:22:51] Art Bell:  
-Yes,
+Yes.
 
 [01:22:52] Kent Walker:  
 But this case met the test because they proved that their freedom was actually taken away from them from by physical and emotional barriers.

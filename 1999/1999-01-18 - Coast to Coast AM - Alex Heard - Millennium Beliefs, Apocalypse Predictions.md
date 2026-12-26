@@ -218,7 +218,7 @@ And the antichrist is here on earth now, and he believes Christ will come back w
 Right, and the other part of that that was, I think, raised eyebrows was his statement that he's sure the antichrist is a male, which seems logical, and that he's certainly a Jewish male.
 
 [00:10:47] Art Bell:  
-Yes,
+Yes.
 
 [00:10:48] Alex Heard:  
 And a lot of people assumed instantly that that was an anti-Semitic comment, and I've been reviewing my antichrist materials, and oddly enough, from his perspective, it really isn't meant that way.
@@ -2534,7 +2534,7 @@ Well, I don't know about any single individual, but to paint all the Masons or t
 Well, Albert Pike is part of their ideology, it's one of the reasons one of the guys who leads their writings. But I want to talk about the Freemasons are planning an observance of the planets that will be aligned.
 
 [02:06:14] Art Bell:  
-Oh yes,
+Oh yes.
 
 [02:06:15] Caller 7:  
 The coming year, and that's a powerful symbology.

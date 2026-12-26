@@ -1103,7 +1103,7 @@ It's a technical term that simply means we don't understand what's going on.
 And you call it the singularity.
 
 [01:24:32] Brian Greene:  
-Yes,
+Yes.
 
 [01:24:33] Art Bell:  
 A single event which remains completely and utterly beyond your grasp.

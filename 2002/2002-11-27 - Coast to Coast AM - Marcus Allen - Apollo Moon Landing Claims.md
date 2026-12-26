@@ -1840,7 +1840,7 @@ A meteor impact is going to toss something off, and somehow it's going to make i
 It's certainly an interesting calculation to do. You know, what power of impact has to hit Mars for a rock to be sent out into free orbit.
 
 [01:56:21] Art Bell:  
-That's right,
+That's right.
 
 [01:56:22] Marcus Allen:  
 And for it to then land up on Antarctica or on Earth. I mean, we're talking stretch of the imagination here. But if these rocks have been examined, and if the results are relatively inconclusive, and the only report I have seen on any of the rocks which indicate that it might possibly have originated from another planetary body is the research which was done to indicate that the rock examined has never ever been in contact with water. Now we know water is the most common thing around on Earth, and everything gets in contact with water sooner or later.
@@ -1936,7 +1936,7 @@ Right.
 Okay. 400,000 people worked on the Apollo program at the time. They were all doing the very best job they could do. They were building the best rockets, the best landers, the best rovers, the best spacesuits. They were doing the best job they could, sure, knowing the conditions which were assumed at the time. At some point, somebody would have made a decision. But let's just backtrack from that decision. When you're practicing going to a different place like the moon, you will construct a simulation set.
 
 [02:02:24] Art Bell:  
-Absolutely,
+Absolutely.
 
 [02:02:25] Marcus Allen:  
 You will construct something that is as near to the conditions that you expect to meet.

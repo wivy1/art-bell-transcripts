@@ -2050,7 +2050,7 @@ It's. Yeah. Yes, it is.
 Oh, it's just on a little bit. Sorry about that.
 
 [01:39:02] Art Bell:  
-Right,
+Right.
 
 [01:39:02] Caller 28:  
 I can't get to it. It's way in the background.
@@ -3229,7 +3229,7 @@ Wow.
 Yeah, but I wanted to go into detail a little bit further about my friend with his ear bleeds. He's been communicating for 15 years with these UFOs. They come. They're summoned. You know, they'll come to us. He's been abducted many times, and now he's got something growing in his skull. And I went to Dr. Leir's website that I got from your website, and it mentioned in there about black spots on X-rays.
 
 [02:43:01] Art Bell:  
-Yes,
+Yes.
 
 [02:43:02] Caller 44 (Bond):  
 They could possibly be implants. Well, these problems have all been caused since his abductions, and he does indeed have a black spot on his X-rays and his MRIs. I've tried to contact Dr. Leir, but I haven't.

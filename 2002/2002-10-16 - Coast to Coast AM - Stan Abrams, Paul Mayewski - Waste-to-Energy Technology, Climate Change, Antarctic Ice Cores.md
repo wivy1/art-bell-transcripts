@@ -182,7 +182,7 @@ All right. All right. My question again. Go ahead. So I want to know is what's l
 Yes, it is, and we can get it down to just pure nitrogen if we strip everything that we want to strip out of it.
 
 [00:17:21] Art Bell:  
-Yes,
+Yes.
 
 [00:17:21] Stan Abrams:  
 And let me tell you something. We will be well under the EPA limits in all areas of CO, NOx, SO2, and the VOCs and the ash.

@@ -152,7 +152,7 @@ Yes, in fact, that's the way we do the searching too. Actually, they're all look
 30 million channels at once.
 
 [00:17:32] Seth Shostak:  
-Yeah,
+Yeah.
 
 [00:17:32] Art Bell:  
 That's incredible. That's really incredible. So the computer's come a long way, huh?

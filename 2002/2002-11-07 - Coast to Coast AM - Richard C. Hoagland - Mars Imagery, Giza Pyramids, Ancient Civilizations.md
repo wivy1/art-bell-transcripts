@@ -2398,7 +2398,7 @@ Yep.
 The upper green line.
 
 [02:03:13] Art Bell:  
-Yes,
+Yes.
 
 [02:03:13] Richard C. Hoagland:  
 The lower green line is the winter solstice sunset. So, as on Earth, if you sit as I do here in the wonderful New Mexico desert and watch sunsets out my windows, you can see the sun tracks back and forth along the horizon as the year progresses.

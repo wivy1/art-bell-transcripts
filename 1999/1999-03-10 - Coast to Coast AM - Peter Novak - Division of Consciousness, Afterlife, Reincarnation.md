@@ -2490,7 +2490,7 @@ You've got to at least, I guess, say they've got a sense of humor, or not? I don
 Well, hey, I really enjoy the program.
 
 [02:49:49] Art Bell:  
-All right,
+All right.
 
 [02:49:50] Caller 26 (Tim):  
 And I did meditate.

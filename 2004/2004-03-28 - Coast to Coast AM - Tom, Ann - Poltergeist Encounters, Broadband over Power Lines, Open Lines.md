@@ -509,7 +509,7 @@ Yeah, it was one of what I would describe as admiration as she was looking at me
 Interesting admiration.
 
 [00:25:22] Tom:  
-Yes,
+Yes.
 
 [00:25:23] Art Bell:  
 Admiration. Have there been any messages written from Sarah, other than her name?

@@ -533,7 +533,7 @@ So, I mean, you were abducted. You were beaten up. God knows what happened to yo
 Well, what happened was that when I had gone back and I was with my nephew, I found out that I had been served with legal papers that said that basically the terms of my divorce with my former wife were basically had been cancelled. I had lost my rights because of the various modifications that were made to the property after I was no longer using the property. Basically, septic systems were put in. There was various paving that was done and modifications that basically I was not allowed to do.
 
 [00:24:19] Art Bell:  
-Right,
+Right.
 
 [00:24:20] Mel Waters:  
 And so I no longer had any claim on that property, and that's basically where I'm left.
@@ -2585,7 +2585,7 @@ Yeah.
 So I just you know we just let it be. We had a tarp on the we just dumped the whole everything back into the hole where it came from. I didn't know what else to do. We again we thought about burying it, and it just didn't. I don't know. It just didn't seem right that I thought it would. So that's what we did. I want to tell you something that is is, I believe related to this experience.
 
 [01:46:33] Art Bell:  
-All right,
+All right.
 
 [01:46:34] Mel Waters:  
 And that is prior to going to Nevada. This was in late August. I was diagnosed with a particularly lethal form of esophageal cancer.

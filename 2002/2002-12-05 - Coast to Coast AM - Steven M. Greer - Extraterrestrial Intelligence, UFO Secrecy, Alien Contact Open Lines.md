@@ -2472,7 +2472,7 @@ I mean, more like more shocking than seeing Cher coming down the street.
 More shocking than seeing Marilyn Monroe come down the road naked.
 
 [02:37:17] Art Bell:  
-Okay,
+Okay.
 
 [02:37:17] Caller 21:  
 It was definitely unbelievable.

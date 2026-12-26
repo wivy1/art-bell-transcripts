@@ -767,7 +767,7 @@ And so again, all this time here, you know, what I have is a you know situation 
 Well, obviously, there's only one answer.
 
 [00:32:31] Mel Waters:  
-Yeah,
+Yeah.
 
 [00:32:32] Art Bell:  
 And it's that you were on this program talking about it.

@@ -2049,7 +2049,7 @@ And so, even though I'm really not away from everything, because that damn phone
 Have others? I, it's like a compulsion.
 
 [02:07:42] Chad Martin:  
-Yeah,
+Yeah.
 
 [02:07:43] Art Bell:  
 I guess. All right. Have others taken up your cause? In other words, do others know specifically where the phone booth is? Is it a crowd to get to that booth now to sit there and answer it?

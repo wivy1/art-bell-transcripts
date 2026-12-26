@@ -555,7 +555,7 @@ It's also a patent held by a UK company. But there are now, in fact, 34 other pa
 Now, they must, Pat, have some argument, some defense against the greed allegation.
 
 [00:56:47] Patrick Roy Mooney:  
-Sure,
+Sure.
 
 [00:56:48] Art Bell:  
 I mean, what is it they say?

@@ -1931,7 +1931,7 @@ Oh, I thought he was very interesting.
 Well, he's even-he was even more so back then. It was like his house was like a big theatrical complex, and it had a costume department. It had people working on it. He had something called a sensory overload chamber, where you got in this thing and it rocked and it went in all kinds of different directions, and you had flashing lights in it, and one of his movies would be playing on the inside of it. And one of the things he would do is they would go out in these costumes, and you know, like one of the things he had was this gorilla costume.
 
 [02:20:58] Art Bell:  
-Yes,
+Yes.
 
 [02:20:59] Caller 15:  
 He would go down National Airport and you know just pretend he was a baggage handler.

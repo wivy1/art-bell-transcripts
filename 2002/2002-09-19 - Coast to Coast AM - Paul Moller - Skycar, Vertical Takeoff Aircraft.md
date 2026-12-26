@@ -689,7 +689,7 @@ What does the 747 get per mile or per whatever?
 Well, of course, we all rate that in terms of passenger miles per gallon, which is you know the common denominator, and we actually are a little bit better than a and the best of the flight vehicles today, quite a bit better than the 747, but that's in passenger miles per gallon. Of course, they carry enormous amount of passengers.
 
 [01:17:10] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [01:17:11] Paul Moller:  
 They're very efficient in fuel. We are better than almost any vehicle out there that flies, including even some of the home built aircraft, which are quite efficient.

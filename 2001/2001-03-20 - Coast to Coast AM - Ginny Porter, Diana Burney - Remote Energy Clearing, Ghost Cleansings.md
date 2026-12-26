@@ -1562,7 +1562,7 @@ Is there a difference between your I don't know if I can say this average kind o
 Yes, I would say there's a difference. We call a possession, from our viewpoint, a takeover.
 
 [01:37:28] Art Bell:  
-Yes,
+Yes.
 
 [01:37:28] Diana Burney:  
 And we find those many times when people have been in comas or nursing home situations where they're in vegetative states. We find them too when there's been a horrific auto accident, and part of the person left and another entity came in.

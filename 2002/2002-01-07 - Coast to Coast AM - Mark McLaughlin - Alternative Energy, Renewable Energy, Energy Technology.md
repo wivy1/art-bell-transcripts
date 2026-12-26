@@ -1325,7 +1325,7 @@ But I'm also a realist.
 Yeah, I know. I know. I'm pragmatic too. I mean, I am, and it is. It's a frustrating thing, and that's the whole thing. If you just want status quo, look at jeez, look at the Bush-Cheney 2002 national energy policy.
 
 [01:27:57] Art Bell:  
-Yeah,
+Yeah.
 
 [01:27:57] Mark McLaughlin:  
 Talking about status quo.
@@ -1940,7 +1940,7 @@ Well, if we're going to limit ourselves to a fuel, I think we're going to be stu
 Okay, you just mentioned zero point energy.
 
 [01:55:36] Mark McLaughlin:  
-Yeah,
+Yeah.
 
 [01:55:36] Art Bell:  
 Fascinating. What do you know about that?

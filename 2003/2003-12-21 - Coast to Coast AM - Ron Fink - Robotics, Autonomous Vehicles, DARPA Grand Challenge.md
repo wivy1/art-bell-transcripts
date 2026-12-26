@@ -1527,7 +1527,7 @@ How will you now proceed? I mean, you still may get it based on what they said. 
 I think we'll burn that bridge when we come. I mean, sorry, cross that bridge when we come to it.
 
 [01:08:30] Art Bell:  
-Yes,
+Yes.
 
 [01:08:31] Ron Fink:  
 I think that where we really need to go now is what we did in the meantime, because that actually constitutes a rule change from DARPA. They didn't do what they said they were going to do.
@@ -1539,7 +1539,7 @@ In what respect?
 Well, we believed based on the rules that were posted on their website and the rules that they were going to operate by, that anybody who could put in a technical paper that would be acceptable, that show that their scientists would say this could work.
 
 [01:09:03] Art Bell:  
-Yes,
+Yes.
 
 [01:09:04] Ron Fink:  
 Would be allowed to enter the QID in March.
@@ -2184,7 +2184,7 @@ Oh, you don't?
 No, I'm one of the reasons they call me Mad Max.
 
 [01:36:58] Art Bell:  
-Yes,
+Yes.
 
 [01:36:59] Ron Fink:  
 I take on impossible projects and I bring them in on time.

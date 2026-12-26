@@ -1024,7 +1024,7 @@ All right, let me try this. From the time that you were hit with the light until
 You know that that's something that really bothered me because you know the time that I recall board the craft. You know, even though I was hysterical, and that kind of affects your perception of time.
 
 [00:59:03] Art Bell:  
-Sure,
+Sure.
 
 [00:59:04] Travis Walton:  
 Couldn't have been couldn't have been more than an hour or so at the most, probably less than an hour, In this span of time, even though I was missing for five days and six hours, I don't know where in there this conscious period occurred. Whether I was this coming to was soon after I was taken on board, or or later on.

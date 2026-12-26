@@ -1052,7 +1052,7 @@ There have been twelve, and in the category seven to nine, this is called catast
 Now another sign would be famines. There are isolated famines, of course, around the world right now. There are many hungry in the world.
 
 [02:09:40] Hal Lindsey:  
-Yes,
+Yes.
 
 [02:09:40] Art Bell:  
 But I have interviewed many climatologists here on the show, and people talking about this climate change and now rapid climate change that so many scientists now believe we're entering a period of rapid climate change.

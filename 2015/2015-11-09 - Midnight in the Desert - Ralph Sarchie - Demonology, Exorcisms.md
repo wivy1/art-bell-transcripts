@@ -677,7 +677,7 @@ That's fact. Yes, let me investigate that right now. Indeed, I had a man on Ralp
 Well, yeah, but to tell you the truth, Father Martin has never really wow gone into that detail with me. But like I said, Art, after the documentary, I was put in the path of certain people who were very close to Father Martin that I was not aware of. Father Martin had a way of keeping his friends separate from one another, which is a pretty smart tactic if you really think about it.
 
 [01:24:06] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:24:07] Ralph Sarchie:  
 It's a safe way to go through life, and it's usually when you're involved in something deep, you usually do that-you separate your friends.

@@ -395,7 +395,7 @@ It's going to be a hard summer, Robert.
 Oh, it's going to be terrible.
 
 [00:40:59] Art Bell:  
-Yeah,
+Yeah.
 
 [00:40:59] Caller 4 (Robert):  
 I know. I'm going to be out there helping everyone I can help, all of the elderly and everyone, because we're going to have a very hot summer.

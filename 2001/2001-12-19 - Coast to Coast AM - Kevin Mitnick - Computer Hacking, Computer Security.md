@@ -986,7 +986,7 @@ Yeah, it was a laptop. It had Windows 95 on it.
 95\. All right. Well, now here we are. We've got two gigahertz plus machines, incredible computers, and you can't get near them.
 
 [01:39:50] Kevin Mitnick:  
-Exactly,
+Exactly.
 
 [01:39:50] Art Bell:  
 That must be killing you.

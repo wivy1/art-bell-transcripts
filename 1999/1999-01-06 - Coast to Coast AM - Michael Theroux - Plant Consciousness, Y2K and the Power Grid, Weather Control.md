@@ -179,7 +179,7 @@ That too, and plus bring back instant replay. Damn it!
 Oh yes, that was I can't believe that that was totally outrageous.
 
 [00:23:45] Art Bell:  
-Yes,
+Yes.
 
 [00:23:46] Caller 2:  
 I would like to see 60 Minutes get those refs on and talk to them and have them look at the tapes and say that they made a reasonable fair call.

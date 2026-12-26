@@ -1682,7 +1682,7 @@ I agree with you there, but you know, there's other levels of communication that
 I don't deny that.
 
 [02:08:53] Caller 7:  
-Yeah,
+Yeah.
 
 [02:08:54] Art Bell:  
 But radio or electromagnetic radiation would seem such a common probability, you know, when life got to some certain complexity, that we ought to be here.

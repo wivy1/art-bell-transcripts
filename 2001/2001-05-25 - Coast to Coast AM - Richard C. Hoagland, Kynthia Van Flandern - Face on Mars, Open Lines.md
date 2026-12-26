@@ -1346,7 +1346,7 @@ Uh-huh.
 And right there, you can we have one of those above-ground plastic pool things.
 
 [01:33:45] Art Bell:  
-Right,
+Right.
 
 [01:33:45] Caller 2:  
 And on the ladder going into the pool, sitting down on the ladder, and I mean it looked just like how people have described it on the web and stuff, and it.

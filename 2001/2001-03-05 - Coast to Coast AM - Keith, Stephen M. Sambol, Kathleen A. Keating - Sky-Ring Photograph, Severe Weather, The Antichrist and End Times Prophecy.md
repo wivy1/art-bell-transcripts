@@ -1661,7 +1661,7 @@ A lot of people, of course, are scared by what you say. A lot of people are reac
 I don't judge anybody, and I certainly don't judge anybody that disagrees with me. If I'm wrong, that would be great. I understand where that person's coming from because this is very serious material and very hard to get across. You can hear all the cries of fear mongering and whatever.
 
 [01:38:12] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:38:13] Kathleen A. Keating:  
 And to sell books, that isn't the intent. I think the truth has to be told, and we have to get it out there. And if it turns out that I'm right in a year or two, well, then so be it. You'll at least heard of it. I don't care what you think of me; it isn't important. But what is going to happen is what's going to happen to your family. If this doesn't come down the way you think it is, what are you going to do?

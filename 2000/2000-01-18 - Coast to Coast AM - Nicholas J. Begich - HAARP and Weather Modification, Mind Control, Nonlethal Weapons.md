@@ -55,7 +55,7 @@ But until they find the meteorite, this is just so much spin. It's a presumption
 Yeah, it must have been a sight to see because you know the winter up there-they're in dark a little bit further north.
 
 [00:14:56] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:14:57] Caller 1 (Learjet Tim):  
 It must have been contrasted against the sky like like unbelievable.
