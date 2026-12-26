@@ -1070,7 +1070,7 @@ Well, we think we will have machines that will have common sense that you'll be 
 Yes.
 
 [02:01:18] Michio Kaku:  
-HAL 9000 was supposed to be turned on in the year 1997. Get this, 1997. We were supposed to have a robot so sophisticated it could commit murder. It could operate ships that would go to Jupiter. Have you could have interesting conversations with it, joke with it. We were way off. I went to MIT, and for my book Visions, I interviewed the people at the MIT Artificial Intelligence Laboratory, and also at Carnegie Mellon, and they tell me that we were off by thirty years. Thirty to forty more years, we will have HAL 9000, a computer that you can simply talk in ordinary English and have a conversation with, and treat it as a pal.
+HAL 9000 was supposed to be turned on in the year 1997. Get this, 1997. We were supposed to have a robot so sophisticated it could commit murder. It could operate ships that would go to Jupiter. Have you could have interesting conversations with it, joke with it. We were way off. I went to MIT, and for my book Visions, I interviewed the people at the MIT Artificial Intelligence Laboratory, and also at Carnegie Mellon, and they tell me that we were off by 30 years. 30 to 40 more years, we will have HAL 9000, a computer that you can simply talk in ordinary English and have a conversation with, and treat it as a pal.
 
 [02:02:02] Art Bell:  
 Will it be aware of itself?

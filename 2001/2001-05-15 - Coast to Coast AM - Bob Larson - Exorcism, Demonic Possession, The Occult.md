@@ -200,7 +200,7 @@ Right.
 And so the devil will take over someone to cause them to commit heinous acts, from murder to mayhem.
 
 [00:18:20] Art Bell:  
-Well, as you know, we're in a time in America now where, indeed, you can pick up a newspaper almost any day or any week, I guess I ought to say, and a child killing a child, a child killing a teacher, a child killing a parent. It's all. It's just when I was growing up in the '50s, I'm now fifty-five, soon fifty-six years old. That didn't happen. This is a relatively recent phenomena in the kind of numbers we're having right now, is it not?
+Well, as you know, we're in a time in America now where, indeed, you can pick up a newspaper almost any day or any week, I guess I ought to say, and a child killing a child, a child killing a teacher, a child killing a parent. It's all. It's just when I was growing up in the '50s, I'm now 55, soon 56 years old. That didn't happen. This is a relatively recent phenomena in the kind of numbers we're having right now, is it not?
 
 [00:18:52] Bob Larson:  
 Oh, absolutely. The kind of evil that I what I wrote a book about, called extreme evil, is very different. It's an evil over the edge that we've never known, certainly in our culture.

@@ -1547,7 +1547,7 @@ Absolutely not. And I think he's right on the money. To be honest with you, I'm 
 Stan Deyo.
 
 [02:22:46] Caller 9 (Dan):  
-Yes, and gone over through quite a few things with him and some of the other group that's there with Noah's Ark and the major. I just wish I wish you were twenty four more months off.
+Yes, and gone over through quite a few things with him and some of the other group that's there with Noah's Ark and the major. I just wish I wish you were 24 more months off.
 
 [02:22:59] Edward A. Dames:  
 I don't know if I'm not. Like I say, we don't know if the '99 event is the precursor or the big one. I'm going to plan as if it's the big one in order to protect myself and my family.

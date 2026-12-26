@@ -2264,7 +2264,7 @@ Okay.
 Harlot, I am a Dianic witch, and I'd like to go back to what you said about magic not being not natural and a supernatural force. The way I view magic and the way it works, it's a force that science has yet to quantify. Think about it. 200 years ago, the way we were talking would seem magical. Yesterday,
 
 [03:10:01] Harlot the Witch:  
-Two hundred years ago, the way we were talking.
+200 years ago, the way we were talking.
 
 [03:10:04] Caller 18:  
 Oh yeah, you and I would both be burned.

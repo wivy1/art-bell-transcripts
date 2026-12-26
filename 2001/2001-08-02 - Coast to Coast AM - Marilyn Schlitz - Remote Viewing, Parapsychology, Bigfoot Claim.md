@@ -1271,7 +1271,7 @@ Yeah, both. Both. We tried to design the experiments so that, rather than separa
 Right.
 
 [00:51:14] Marilyn Schlitz:  
-And we then agreed that on ten separate days, he would visit one of those sites randomly selected from the pool, and I would describe my impressions of where he was at that time. We then collected all of my impressions and his 10 sites and mixed them all up so that they were in a random order, and we presented them to five judges, five objective people who weren't part of the experiment.
+And we then agreed that on 10 separate days, he would visit one of those sites randomly selected from the pool, and I would describe my impressions of where he was at that time. We then collected all of my impressions and his 10 sites and mixed them all up so that they were in a random order, and we presented them to five judges, five objective people who weren't part of the experiment.
 
 [00:51:40] Art Bell:  
 Fair enough.

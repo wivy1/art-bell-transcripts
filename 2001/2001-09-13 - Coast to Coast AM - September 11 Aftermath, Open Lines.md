@@ -1829,7 +1829,7 @@ It doesn't matter what your beliefs are.
 I have been fortunate, sir, to have traveled all around the world. I've been around the world several times, and so I've been in a lot of countries, a lot of countries, and I can tell you right now that even the best-and there are some really good ones out there, as well as really bad ones-but even the best isn't even close to what we have.
 
 [02:21:11] Caller 38:  
-Yes, sir. And I'll be brief. I'm honestly taking up too much time. I understand, but and give me thirty more seconds. This is going to be very rough. And with what the president and secretary of state are saying, the conclusion that I see happening-it's not nuclear war. It's not laser-guided weapons. It's people like myself going in there as ground troops.
+Yes, sir. And I'll be brief. I'm honestly taking up too much time. I understand, but and give me 30 more seconds. This is going to be very rough. And with what the president and secretary of state are saying, the conclusion that I see happening-it's not nuclear war. It's not laser-guided weapons. It's people like myself going in there as ground troops.
 
 [02:21:39] Art Bell:  
 Gonna have to be.

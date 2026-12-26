@@ -236,7 +236,7 @@ Correct. That's exactly right. All right. And it goes for maybe 8 or 10 feet, th
 In other words, from old wall to new wall, new cut.
 
 [00:29:33] Richard C. Hoagland:  
-Yeah, the old tunnel is at least a hundred, maybe two hundred years old, or it.
+Yeah, the old tunnel is at least 100, maybe 200 years old, or it.
 
 [00:29:38] Art Bell:  
 Okay.

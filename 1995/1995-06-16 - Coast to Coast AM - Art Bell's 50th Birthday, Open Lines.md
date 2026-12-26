@@ -2284,7 +2284,7 @@ That is.
 I understand the technicality of what you're suggesting, but
 
 [02:14:24] Caller 30 (Jacqueline):  
-But get away from that. I wanted you to know something that someone told me when I turned fifty this last year. I wasn't real happy about it either. But actually, we have now entered the teenage years of the seniors, so you get to think of yourself as a teenager.
+But get away from that. I wanted you to know something that someone told me when I turned 50 this last year. I wasn't real happy about it either. But actually, we have now entered the teenage years of the seniors, so you get to think of yourself as a teenager.
 
 [02:14:40] Art Bell:  
 In other words, in my regression.

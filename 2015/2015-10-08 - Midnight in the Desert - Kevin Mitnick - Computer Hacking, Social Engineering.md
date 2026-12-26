@@ -896,7 +896,7 @@ Was arrested. I was put back into solitary confinement.
 Back in solitary,
 
 [01:04:37] Kevin Mitnick:  
-And then I was, you know, pretty much on this long road of dealing with the federal government for you know a number of years, and ended up being you know sent back to Los Angeles, and I sat in federal custody without a trial for about four and a half years. We finally settled the case with the government, and I ended up having to do about ten more months in custody, and then that case was over. Then basically that's kind of you know my troubles with the law at the time.
+And then I was, you know, pretty much on this long road of dealing with the federal government for you know a number of years, and ended up being you know sent back to Los Angeles, and I sat in federal custody without a trial for about four and a half years. We finally settled the case with the government, and I ended up having to do about 10 more months in custody, and then that case was over. Then basically that's kind of you know my troubles with the law at the time.
 
 [01:05:12] Art Bell:  
 And that is so you spent how long in jail second time?

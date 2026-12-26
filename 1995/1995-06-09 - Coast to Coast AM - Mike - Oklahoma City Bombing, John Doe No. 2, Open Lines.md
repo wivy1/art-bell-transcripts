@@ -1490,7 +1490,7 @@ Yes, yes, and we speculated. Really, I did, and Mike sort of agreed with me earl
 Fair to say, I definitely would not speculate on anything as far as that goes.
 
 [01:49:45] Art Bell:  
-All right, stay right where you are. Thirty more minutes, and we'll be done. Mike, a PI on the job in Oklahoma City, back in a moment.
+All right, stay right where you are. 30 more minutes, and we'll be done. Mike, a PI on the job in Oklahoma City, back in a moment.
 
 [01:51:27] Art Bell:  
 Good morning. My guest is a man named Mike, not his real name, a private investigator working, he says, with Jayna Davis on the crime story of the decade. There's no question about it. In a moment, we'll get back to him. He's putting a good closure on this week of talk radio. What a story it is!

@@ -2194,10 +2194,10 @@ Brendan's the tech guy, so he decides.
 Has your group remained for how many years with the same people?
 
 [02:05:56] Brendan Cook:  
-Ten years.
+10 years.
 
 [02:05:57] Art Bell:  
-Ten years.
+10 years.
 
 [02:05:58] Brendan Cook:  
 No, well, almost 10 years. '98 is what.

@@ -2405,7 +2405,7 @@ It is. It's exciting. It's interesting. Thank you. Is that what got you interest
 Well, I'd been exposed to this from oh, from my childhood really. This was really quite popular back in the '60s, and I remember magazine covers dealing with this, and it really looked, it did look exciting. It looked really fascinating, and when I found out that this is real, it was really being done, and I knew people doing it. I just had to be involved.
 
 [03:03:19] Art Bell:  
-I understand the compulsion. I have it in my own way too about my own things. All right, Brian, hold on. We've got thirty more minutes to do, and we will have gone the whole way. I'm Art Bell, the thermally challenged, huh?
+I understand the compulsion. I have it in my own way too about my own things. All right, Brian, hold on. We've got 30 more minutes to do, and we will have gone the whole way. I'm Art Bell, the thermally challenged, huh?
 
 [03:04:53] Art Bell:  
 Good morning, everybody. Cats in the cradle, or maybe the cats in the vat.

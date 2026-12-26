@@ -17,7 +17,7 @@ Good morning.
 Good morning, Doctor. I'm, you know, I've heard myth about you and Roswell. I've seen movies and I've read books, but I've never talked to you about it. I've never heard it from you, and so I guess I would like to find. How old were you when all this occurred?
 
 [00:02:42] Jesse Marcel Jr.:  
-Well, you know, I was almost 12 years old. This was in July of 1947. I was eleven then. I was twelve in August, so pretty close to being twelve.
+Well, you know, I was almost 12 years old. This was in July of 1947. I was 11 then. I was 12 in August, so pretty close to being 12.
 
 [00:02:51] Art Bell:  
 So about 12 years old.

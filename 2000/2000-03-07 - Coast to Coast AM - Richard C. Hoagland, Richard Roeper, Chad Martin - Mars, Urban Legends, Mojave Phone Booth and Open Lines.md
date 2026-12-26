@@ -21,7 +21,7 @@ Now, this is serious. This is very serious. What you're about to hear is very se
 Oh, almost 20 years ago.
 
 [00:04:32] Art Bell:  
-Thank you. All right, let me continue. Now, twenty years ago, *The Monuments of Mars*. Richard C. Hoagland was at one time an advisor to NASA. He worked with Walter C. Cronkite. Hello there, Walter C. Cronkite, Daddy, the man everybody trusted more than anybody else in the world. Richard C. Hoagland won the Angstrom Science Award. He's been a regular guest on my show for how long? Do you figure, Richard?
+Thank you. All right, let me continue. Now, 20 years ago, *The Monuments of Mars*. Richard C. Hoagland was at one time an advisor to NASA. He worked with Walter C. Cronkite. Hello there, Walter C. Cronkite, Daddy, the man everybody trusted more than anybody else in the world. Richard C. Hoagland won the Angstrom Science Award. He's been a regular guest on my show for how long? Do you figure, Richard?
 
 [00:05:06] Richard C. Hoagland:  
 Forever,

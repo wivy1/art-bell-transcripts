@@ -493,7 +493,7 @@ Amarillo, Texas. Oh, my old stomping grounds.
 Yeah, that's what I heard. I was talking with a station operator down here that evidently knew you way back when.
 
 [00:46:57] Art Bell:  
-Eighteen glorious months, year and a half at Amarillo.
+18 glorious months, year and a half at Amarillo.
 
 [00:47:02] Caller 8 (Chuck):  
 I understand you're going to have Richard C. Hoagland on. Is that correct?

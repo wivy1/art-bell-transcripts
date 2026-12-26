@@ -3971,7 +3971,7 @@ It hammered Tucson, Arizona.
 How so?
 
 [02:56:14] Caller 34 (Bill):  
-I was sitting here working on my computer, listening to the radio, and at exactly ten, maybe fifteen seconds before you lost your signal, I lost every bit of data in my computer.
+I was sitting here working on my computer, listening to the radio, and at exactly 10, maybe 15 seconds before you lost your signal, I lost every bit of data in my computer.
 
 [02:56:30] Art Bell:  
 You're kidding.

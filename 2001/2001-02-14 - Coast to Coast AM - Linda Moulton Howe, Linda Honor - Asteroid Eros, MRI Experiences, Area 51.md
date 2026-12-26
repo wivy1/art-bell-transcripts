@@ -35,7 +35,7 @@ That's right. If it's going to end, let's see what we can do.
 That's right.
 
 [00:04:53] Linda Moulton Howe:  
-Well, it took photographs all the way, and the last one before impact, plus several others, are at my website `www.earthfiles.com` in the science section. You can go to Earthfiles now and see those asteroid images, and there is a link to the NEAR site that has dozens more. And not only did the NEAR spacecraft land, it's still operating, much to the surprise of the engineers and scientists. And today, NASA announced that NEAR's work on the asteroid will be extended for up to ten more days to gather more science data.
+Well, it took photographs all the way, and the last one before impact, plus several others, are at my website `www.earthfiles.com` in the science section. You can go to Earthfiles now and see those asteroid images, and there is a link to the NEAR site that has dozens more. And not only did the NEAR spacecraft land, it's still operating, much to the surprise of the engineers and scientists. And today, NASA announced that NEAR's work on the asteroid will be extended for up to 10 more days to gather more science data.
 
 [00:05:29] Art Bell:  
 Wow.

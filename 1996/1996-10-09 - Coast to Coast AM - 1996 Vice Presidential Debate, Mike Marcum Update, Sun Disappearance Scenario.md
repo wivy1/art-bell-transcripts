@@ -2470,7 +2470,7 @@ Yeah, I'm calling from Rochester, New York. My name is Terry.
 Hi, Terry.
 
 [02:36:44] Caller 34 (Terry):  
-You've been off the air here for about an hour. Let me look here. Hour and eleven minutes.
+You've been off the air here for about an hour. Let me look here. Hour and 11 minutes.
 
 [02:36:49] Art Bell:  
 I understand.

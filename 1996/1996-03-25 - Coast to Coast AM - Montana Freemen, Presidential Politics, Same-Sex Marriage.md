@@ -1744,7 +1744,7 @@ That's right. And I, except for a few minutes there at the break, I heard most o
 Mm.
 
 [01:52:46] Caller 20 (Scott):  
-to actually visit them, either for a birthday or for Christmas, I get my daughter for maybe thirty minutes or an hour at a time.
+to actually visit them, either for a birthday or for Christmas, I get my daughter for maybe 30 minutes or an hour at a time.
 
 [01:52:54] Art Bell:  
 Well-

@@ -71,13 +71,13 @@ Am I still awake? Yes, I am. I hope you are.
 Excellent, and welcome to the program. So you sat in a commissioner's seat at one time. Is that correct?
 
 [00:11:58] Harvey Ruvin:  
-Twenty years.
+20 years.
 
 [00:11:59] Art Bell:  
 Yeah. For- excuse me, how long?
 
 [00:12:01] Harvey Ruvin:  
-Twenty years.
+20 years.
 
 [00:12:02] Art Bell:  
 20 years. Wow. All right. Now you are the clerk, and so you're present at all the meetings. You continue, in other words, to be in the same chamber.

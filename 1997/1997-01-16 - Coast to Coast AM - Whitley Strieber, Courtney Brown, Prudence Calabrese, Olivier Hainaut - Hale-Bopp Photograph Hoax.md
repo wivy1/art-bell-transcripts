@@ -273,7 +273,7 @@ Right.
 Now, does that mean that it could only have been taken on that day?
 
 [00:31:22] Olivier Hainaut:  
-Oh, it's much stronger than that. It means that it has been taken within, let's say, fifteen minutes, half an hour from the picture taken by Tholen. That the comet is moving, so the position of the comet with respect to the star background gives you really the time with a very good accuracy. So we know that it has been taken around 8 p.m. Hawaiian time on August 31st, '95.
+Oh, it's much stronger than that. It means that it has been taken within, let's say, 15 minutes, half an hour from the picture taken by Tholen. That the comet is moving, so the position of the comet with respect to the star background gives you really the time with a very good accuracy. So we know that it has been taken around 8 p.m. Hawaiian time on August 31st, '95.
 
 [00:31:52] Art Bell:  
 August 31, '95.

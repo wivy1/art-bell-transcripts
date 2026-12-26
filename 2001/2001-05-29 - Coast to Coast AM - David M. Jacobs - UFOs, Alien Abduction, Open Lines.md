@@ -32,7 +32,7 @@ All the heavyweights.
 Yeah, Michael Swords and Michael Persinger who did a sort of a negative article up in Ontario, and Ron Westrum and so forth. And I hope I didn't leave anybody out, but it's a really solid, well done, I think, book. And Michael Briggs at the University of Kansas Press was instrumental in making it into a first rate book, and so I'm very proud of it and pleased with it. And it's aimed at the academic community because you know most academics not only don't know anything about the subject, but they don't know that there is anything to know about the subject. They don't know that there's a there, as they say.
 
 [00:09:37] Art Bell:  
-Well, that's what we ought to talk about: whether there is a "there" there. Now, you've been doing this professionally. Thirty-five years, is that right? Thirty-five.
+Well, that's what we ought to talk about: whether there is a "there" there. Now, you've been doing this professionally. 35 years, is that right? 35.
 
 [00:09:47] David M. Jacobs:  
 Well, about that, yeah. I got interested in the subject in the mid 1960s, and by the late '60s, I was subscribing to Flying Saucer Review, and then I joined NICAP and APRO, and became a quote field investigator end quote for APRO back in the late '60s and early '70s, and that's when I- where I published my first words on the subject was through APRO, actually. And

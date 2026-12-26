@@ -1100,7 +1100,7 @@ All right, Linda, time wise, we've got to hold it. Stay right there. We'll be ri
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:42:37] Art Bell:  
-It certainly is. Good morning to you, everybody. I'm Art Bell. For thirty more minutes, and then we're going to let her go to sleep. Linda Moulton Howe is here. Kind of a special event in view of what's been discovered about the materials that were sent to me. Remarkable. All right, it's very late on the East Coast, so that's where Linda Moulton Howe is. In view of the careful scientific presentation with regard to the materials that I've got and the results thus far, Linda, I'm going to get a lot of inquiries because of this from the press and from scientific sources. You know, genuine inquiries, and I would like to be able to point them in your direction.
+It certainly is. Good morning to you, everybody. I'm Art Bell. For 30 more minutes, and then we're going to let her go to sleep. Linda Moulton Howe is here. Kind of a special event in view of what's been discovered about the materials that were sent to me. Remarkable. All right, it's very late on the East Coast, so that's where Linda Moulton Howe is. In view of the careful scientific presentation with regard to the materials that I've got and the results thus far, Linda, I'm going to get a lot of inquiries because of this from the press and from scientific sources. You know, genuine inquiries, and I would like to be able to point them in your direction.
 
 [01:43:20] Linda Moulton Howe:  
 Yeah.
@@ -2280,7 +2280,7 @@ My goodness, that's Mike from Boeuf, the hard earthquake country here, Washingto
 Yes, sir.
 
 [02:58:37] Caller 36 (Mike):  
-Art, this made me really angry to hear them talking about a fellow that called in about the ozone layer supposedly restoring itself. Twenty years. I'm a refrigeration mechanic up here, and yeah, you know, it's just.
+Art, this made me really angry to hear them talking about a fellow that called in about the ozone layer supposedly restoring itself. 20 years. I'm a refrigeration mechanic up here, and yeah, you know, it's just.
 
 [02:58:52] Art Bell:  
 Why did it make you angry? That that is an accurate report.

@@ -1739,7 +1739,7 @@ All right, I have just had a blast with you. I'm going to turn you over to the a
 All right, I'm always ready for anything.
 
 [01:52:56] Art Bell:  
-What an absolutely fascinating world, or a scary world, depending on how you look at it. Sir Charles Shults is presenting to us, and not 50 years from now, not a hundred years from now, but very imaginably soon-two, three, four, five years. A lot of the stuff described is right upon us now. Your turn to ask questions is coming up, and I imagine you have many, Sir Charles. Are you ready?
+What an absolutely fascinating world, or a scary world, depending on how you look at it. Sir Charles Shults is presenting to us, and not 50 years from now, not 100 years from now, but very imaginably soon-two, three, four, five years. A lot of the stuff described is right upon us now. Your turn to ask questions is coming up, and I imagine you have many, Sir Charles. Are you ready?
 
 [01:53:27] Charles Shults III:  
 Absolutely. Let's shoot for it.

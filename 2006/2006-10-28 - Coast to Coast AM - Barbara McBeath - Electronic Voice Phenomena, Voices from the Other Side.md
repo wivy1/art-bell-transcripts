@@ -798,7 +798,7 @@ That's right. They can defy a person's logic. They are able to do the impossible
 Okay, you're not a young lady, are you?
 
 [01:18:55] Barbara McBeath:  
-No. In fact, I just turned sixty this year.
+No. In fact, I just turned 60 this year.
 
 [01:18:58] Art Bell:  
 Did you?

@@ -1054,7 +1054,7 @@ I'm calling you from the Ottawa area in Canada.
 Yes, sir.
 
 [01:45:30] Caller 8:  
-I'm in Wakefield, Quebec. Actually, I'm over the river, about twenty minutes north of Ottawa.
+I'm in Wakefield, Quebec. Actually, I'm over the river, about 20 minutes north of Ottawa.
 
 [01:45:36] Art Bell:  
 Okay.

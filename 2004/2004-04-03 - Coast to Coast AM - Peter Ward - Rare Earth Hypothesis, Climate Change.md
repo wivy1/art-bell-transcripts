@@ -573,7 +573,7 @@ And hence, we produce a sudden global warming, or in this particular case of the
 Freezing.
 
 [01:02:01] Peter Ward:  
-And the thing about that particular type of climate change is that, from looking at ice core records from Antarctica and Greenland, we know that that has happened in the past, but at a minimum of ten and more usually twenty and sometimes fifty years. And the point is the point I made to Popular Science is that a 10-year event is far more dangerous and difficult to solve than a one-year event. A one-year event is like an earthquake. The earthquake shatters a city, people come to the aid, everything's back hunky-dory, and you fix it. No matter how bad the earthquake, within a year or two, you're fixing it.
+And the thing about that particular type of climate change is that, from looking at ice core records from Antarctica and Greenland, we know that that has happened in the past, but at a minimum of 10 and more usually 20 and sometimes 50 years. And the point is the point I made to Popular Science is that a 10-year event is far more dangerous and difficult to solve than a one-year event. A one-year event is like an earthquake. The earthquake shatters a city, people come to the aid, everything's back hunky-dory, and you fix it. No matter how bad the earthquake, within a year or two, you're fixing it.
 
 [01:02:37] Art Bell:  
 Right.

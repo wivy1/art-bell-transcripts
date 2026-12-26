@@ -2330,7 +2330,7 @@ Sure.
 It just seems so so strange to me that some little 5-year-old kid can remember when he was married to this woman and knows exactly where she's at.
 
 [01:58:33] Art Bell:  
-You know what? I also think that I believe in reincarnation. That'll get me in a lot of trouble. Cynthia, hold on. You've done very well. We've got thirty more minutes to do. You'll make that in a cakewalk. All right?
+You know what? I also think that I believe in reincarnation. That'll get me in a lot of trouble. Cynthia, hold on. You've done very well. We've got 30 more minutes to do. You'll make that in a cakewalk. All right?
 
 [01:58:44] Cynthia L. Turnage:  
 Okay.

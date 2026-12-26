@@ -14,7 +14,7 @@ I'm in Ruskin, Florida.
 Okay. Is that how far is that from Tampa?
 
 [00:00:44] Robert Bodell:  
-It's about maybe thirty minutes south. I'm on the very end of Tampa Bay.
+It's about maybe 30 minutes south. I'm on the very end of Tampa Bay.
 
 [00:00:51] Art Bell:  
 Oh, okay. So you're near Tampa.

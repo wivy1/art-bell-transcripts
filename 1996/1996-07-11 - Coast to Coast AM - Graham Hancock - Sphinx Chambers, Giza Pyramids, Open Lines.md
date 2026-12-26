@@ -2406,7 +2406,7 @@ Yeah, well, I've got one of my own.
 So you know,
 
 [03:10:27] Caller 35:  
-Seventeen years old.
+17 years old.
 
 [03:10:29] Art Bell:  
 Huh. The one of the funniest things I ever saw was a little. Have you ever seen it? It's a diagram of the cat brain, and have you ever seen that?

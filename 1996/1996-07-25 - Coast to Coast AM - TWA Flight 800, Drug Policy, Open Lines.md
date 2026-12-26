@@ -1607,7 +1607,7 @@ Yes, probably with a different type of a position than I've got now.
 I see.
 
 [01:36:42] Caller 21 (Greg):  
-But no, I evidently taken it wrong because I thought it was, you know, well, you know, what things have changed that were different twenty years ago.
+But no, I evidently taken it wrong because I thought it was, you know, well, you know, what things have changed that were different 20 years ago.
 
 [01:36:54] Art Bell:  
 Nobody, nobody gets my question right. Why is that? That's very discouraging. That nobody gets my question right. Nobody.

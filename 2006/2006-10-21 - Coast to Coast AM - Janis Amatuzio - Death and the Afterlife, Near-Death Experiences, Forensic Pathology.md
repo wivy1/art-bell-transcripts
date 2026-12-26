@@ -813,7 +813,7 @@ No, a lifetime.
 A lifetime.
 
 [01:26:00] Art Bell:  
-Okay, we have ten clear minutes, unless that was the story you were talking about.
+Okay, we have 10 clear minutes, unless that was the story you were talking about.
 
 [01:26:05] Janis Amatuzio:  
 No, no, let me tell you this story. You know, in every book there is a story. This story knocked my socks off. I was introduced to a woman named Patty Harvey by Brad Walton, a talk show host here on WCCO in the Twin Cities, and he said, "You need to talk with her." And here's what she told me. She told me about a couple named Kim and Mike, a couple that lived in Salt Lake City. They were awaiting a kidney and pancreas transplant because Mike had insulin dependent diabetes mellitus. He was 32 years old. He'd taken very good care of himself. They got a call from the Latter Day Saints Hospital in the spring of 1994, and they said, "We've got a match. Come to the hospital." So Mike was brought in. He was put under anesthesia. The surgery took about seven or eight hours because he got a kidney and a pancreas. And when his wife Kim went in to see him in the post-anesthetic recovery room, he barely opened his eyes. He held her hand, and he did not say "I love you, honey." He said, "Kim, my donor's name is Danny."

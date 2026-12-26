@@ -955,7 +955,7 @@ Mr. Bell. One minute.
 All right.
 
 [00:48:18] Single Seven:  
-I must. I will answer your questions. I just must. I only have about fifteen more minutes.
+I must. I will answer your questions. I just must. I only have about 15 more minutes.
 
 [00:48:24] Art Bell:  
 That's fine.

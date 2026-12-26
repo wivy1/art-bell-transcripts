@@ -724,7 +724,7 @@ Maybe we are. Thanks, Brad. Stay right there.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:56:44] Art Bell:  
-I've made a deal with Mr. Steiger. Thirty more minutes, he's all mine. Top of the hour after the news, he's all yours, and we'll open the lines then. Hang tight, everybody. We'll get there. Night.
+I've made a deal with Mr. Steiger. 30 more minutes, he's all mine. Top of the hour after the news, he's all yours, and we'll open the lines then. Hang tight, everybody. We'll get there. Night.
 
 [00:56:59] Art Bell:  
 All right, back now to the very much world famous Brad Steiger and Brad. We cut ourselves a little deal here. Your - I absolutely love - I'm an animal lover. I love cats and I guess your wife has authored. Did she author or co-author with you a book on animals?

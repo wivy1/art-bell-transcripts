@@ -463,7 +463,7 @@ Were there conflicts between his religion and the fact that he was a prophet? An
 Well, a lot of people didn't know what Dad did here. You know, when we first moved to the beach, it was a very small little fishing village. It wasn't the resort it is today. And most people thought he was a doctor. They used to call him Dr. Cayce, and they really didn't know what he did. And he was a very normal person in everyday life. And most of the people, except someone who had had a reading, well, they knew him as a in everyday life, and knew what a good carpenter he was, what a good gardener he was, and knew what a nice person he was, and he was he devoted his life to helping people.
 
 [00:42:11] Art Bell:  
-Mr. Cayce, we're at the bottom of the hour. We'll do just thirty more minutes, and I'd like to open the lines and let some of my audience ask you questions, if that'd be all right.
+Mr. Cayce, we're at the bottom of the hour. We'll do just 30 more minutes, and I'd like to open the lines and let some of my audience ask you questions, if that'd be all right.
 
 [00:42:19] Edgar Evans Cayce:  
 Certainly. A There is a number that people can call that.

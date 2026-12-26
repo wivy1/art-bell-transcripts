@@ -912,7 +912,7 @@ Okay.
 And so I just wanted to add this to the other thing. It's not quite as dramatic-
 
 [01:09:27] Art Bell:  
-Twenty minutes.
+20 minutes.
 
 [01:09:27] Caller 12 (Leslie):  
 As three and a half hours.

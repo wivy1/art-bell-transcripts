@@ -1975,7 +1975,7 @@ Are there sacred days and times?
 We have just begun to open the door to so many wonderful things that are going to be discovered. So many insights of ancient wisdom that are going to be displayed before us. Some will shock us. Some will shock us into reality. And yes, there is going to be many days that are in the months to come, including the twentieth of this month, that are going to hurl us into the future.
 
 [03:00:12] Art Bell:  
-All right. Well, that'll give them something to think about for a while. The discussion is about the craft. If you have questions, we've got thirty more minutes. We shall return.
+All right. Well, that'll give them something to think about for a while. The discussion is about the craft. If you have questions, we've got 30 more minutes. We shall return.
 
 [03:02:21] Art Bell:  
 Good morning. Evelyn Paglini, Doctor Evelyn Paglini, is my guest. We are discussing the craft. And final warning, I guess those of you who are disturbed by this should tune it out. Easy to do, the knob right there. So don't torture yourself. You know, go do something else. Updating you on the Mir situation. The embattled Mir space station suffered another blow Thursday, when the crew was making routine preparations to repair the Mir's already damaged power systems. They apparently accidentally disconnected a cable supplying power to the orientation system, which directs the solar panels to the sun. The error led to virtually a complete power cut in all systems. Must have scared the hell out of them. I'm getting late word that they have reconnected the power. It's back on, and in due course, the station will again stabilize and begin to track the sun. So that is the late news. Back now to my guest, Dr. Evelyn Paglini. Doctor.

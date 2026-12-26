@@ -1454,7 +1454,7 @@ All right. I've been listening a lot to the news about the children that are kil
 Yes.
 
 [02:31:02] Caller 19 (Bobby):  
-Eleven years old, six years old, and now I heard on the news just shortly ago about a four-year-old that held police off with a gun. Wouldn't it be very odd if these?
+11 years old, six years old, and now I heard on the news just shortly ago about a four-year-old that held police off with a gun. Wouldn't it be very odd if these?
 
 [02:31:12] Art Bell:  
 I excuse me, I didn't hear about that one. Where did that happen?

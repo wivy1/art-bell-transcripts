@@ -1097,7 +1097,7 @@ Oh boy, that's interesting. That's very.
 I would be. I think somebody told me that if you are not touching any keys on the keyboard or something after a certain period of time, it may time out on you, and so you might have to occasionally, you know, do something on the unit. But pretty much it calls up a little real audio window and can access the page. So
 
 [01:19:36] Art Bell:  
-Listen, we're coming to the top of the hour. You really ought to give us thirty more minutes for calls because these people really want to talk to you.
+Listen, we're coming to the top of the hour. You really ought to give us 30 more minutes for calls because these people really want to talk to you.
 
 [01:19:43] Caller 17:  
 Okay,

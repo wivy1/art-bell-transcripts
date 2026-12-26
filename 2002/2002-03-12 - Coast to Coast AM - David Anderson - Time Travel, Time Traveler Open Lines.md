@@ -503,7 +503,7 @@ Yes, I can hold on for just a little bit longer.
 Just a little longer?
 
 [00:19:22] Caller 2 (Robert):  
-Probably maybe ten more minutes. I really don't. I it's conspiracy. Conspiracy. I really don't like this.
+Probably maybe 10 more minutes. I really don't. I it's conspiracy. Conspiracy. I really don't like this.
 
 [00:19:29] Art Bell:  
 All right, all right, all right, all right. Give me 10 minutes. I'll be happy with that. Stand by, in this dimension. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.

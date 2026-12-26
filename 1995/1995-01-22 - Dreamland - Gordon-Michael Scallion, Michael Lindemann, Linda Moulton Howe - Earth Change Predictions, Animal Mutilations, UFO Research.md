@@ -741,10 +741,10 @@ It's a fabulous place. We're very pleased with our association with America Onli
 All of that has a place. All of it together in this environment, which has, for anyone involved with America Online, you can visit it for free, have a look around, join in the message board, look at our public library, have a look at our bookstore, all of that for the cost of the General America Online membership, which we all half a million and half people already there.
 
 [01:16:36] Art Bell:  
-Yeah, I think they give people ten free hours, don't they?
+Yeah, I think they give people 10 free hours, don't they?
 
 [01:16:38] Michael Lindemann:  
-Well, to start up, indeed you can look at you can join America Online for free for a month with ten free hours to have a look around. And then if you want to go further with ISCNI, as Linda mentioned, she is one of a number of well-known researchers offering courses, classes, special private study groups for people who become our members. And all of that information, I don't want to take you know the hour talking about this. I greatly appreciate your willingness to let me say this on the air.
+Well, to start up, indeed you can look at you can join America Online for free for a month with 10 free hours to have a look around. And then if you want to go further with ISCNI, as Linda mentioned, she is one of a number of well-known researchers offering courses, classes, special private study groups for people who become our members. And all of that information, I don't want to take you know the hour talking about this. I greatly appreciate your willingness to let me say this on the air.
 
 But if anyone would like more information, there are two easy ways to reach us. If you are already online on the internet or on America Online, you can contact us at ISCNI. This is our this is our our internet address ISCNI at AOL dot com. If you are on America Online already, simply punch in ISC and ISCNI. That is our email address. If you're on the internet, ISCNI at AOL dot com.
 

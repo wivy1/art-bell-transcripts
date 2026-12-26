@@ -1631,7 +1631,7 @@ You're living it right now. We stated earlier in the show, 2,000 years ago we ha
 We were at a ten two thousand years ago. We're now at 1 to 1.5, and the decrease has been exponential in say the last 100 years.
 
 [02:19:17] Gregg Braden:  
-Hundred years. That's from the Geo Monitor organization out of Pacific Northwest is the one that's tracking that, right? Okay.
+100 years. That's from the Geo Monitor organization out of Pacific Northwest is the one that's tracking that, right? Okay.
 
 [02:19:24] Caller 6:  
 As we get closer to the zero point, are you going to start seeing more problems with electronic devices, magnetic devices?

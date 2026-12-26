@@ -431,7 +431,7 @@ I came very close, Paul, to interviewing Tim toward the end. My problem was that
 Art, simply one of the most extraordinary and charismatic men of the second half of our century. A forward-thinking man, a visionary, a brilliant man, a sort of Pied Piper of an Irishman who led a generation, more than one generation, on an adventure into psychedelia and beyond, eventually to the world of computers and the internet. He had a roller coaster of a life, married many times, put in jail for 30-year sentence on two roaches of marijuana, very, very small amount of marijuana.
 
 [00:51:59] Art Bell:  
-They sentenced him for two roaches, thirty years.
+They sentenced him for two roaches, 30 years.
 
 [00:52:02] Paul Davids:  
 Yeah, the actual initial sentence was 10 years, but he didn't follow their dictates, escaped from jail, and the escape compounded the time.

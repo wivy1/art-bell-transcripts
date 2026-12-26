@@ -179,7 +179,7 @@ Yeah, and then some would linger for up to a year.
 Could that still happen today?
 
 [00:23:51] Scott Portzline:  
-Yes. The NRC has a problem with keeping up on their safety issues. Some of them not taken care of for over ten years, thermolag being one of them, which is a fire retardant. And what can happen during an accident is you can lose the ability to control the reactor because the wires and so forth that lead to the control systems can melt from the high pressures and temperatures. Those wires have never been tested under accident conditions, so they certainly don't meet that type of safety specification.
+Yes. The NRC has a problem with keeping up on their safety issues. Some of them not taken care of for over 10 years, thermolag being one of them, which is a fire retardant. And what can happen during an accident is you can lose the ability to control the reactor because the wires and so forth that lead to the control systems can melt from the high pressures and temperatures. Those wires have never been tested under accident conditions, so they certainly don't meet that type of safety specification.
 
 [00:24:24] Art Bell:  
 You lose the wires, you lose the control.
@@ -416,7 +416,7 @@ Yeah, and then some would linger for up to a year.
 Could that still happen today?
 
 [00:47:06] Scott Portzline:  
-Yes. The NRC has a problem with keeping up on their safety issues. Some of them not taken care of for over ten years, thermolag being one of them, which is a fire retardant. And what can happen during an accident is you can lose the ability to control the reactor because the wires and so forth that lead to the control systems can melt from the high pressures and temperatures. Those wires have never been tested under accident conditions, so they certainly don't meet that type of safety specification.
+Yes. The NRC has a problem with keeping up on their safety issues. Some of them not taken care of for over 10 years, thermolag being one of them, which is a fire retardant. And what can happen during an accident is you can lose the ability to control the reactor because the wires and so forth that lead to the control systems can melt from the high pressures and temperatures. Those wires have never been tested under accident conditions, so they certainly don't meet that type of safety specification.
 
 [00:47:39] Art Bell:  
 You lose the wires, you lose the control.
@@ -1703,7 +1703,7 @@ Can I describe the intrusion? Do I have time to do that?
 Yes, sure.
 
 [02:00:53] Scott Portzline:  
-Okay, just before seven o'clock in the morning on the 7th of February, 1993, a thirty-one-year-old man suffering from mental illness drove alongside the river towards the plant and goes past the unarmed guard at the north gate. You'll see the picture of the gate now with the new vehicle barrier. At that point, he's breached the outer level of security called the owner-controlled area. He continues across the bridge and crashes through a closed fenced gate, and he's now breached the inner, the second area called the protected area. His car pushes the bottom of the gate upward, pivoting upward, allows his car to pass through, and he drives another 190 feet or so, and literally crashes right through the turbine building door. The door falls down on his car. His car stops 63 feet inside the turbine building, and he now exits the vehicle. He hides in the darkened condenser, the darkened belly of the condenser pit, for nearly four hours before he's caught.
+Okay, just before seven o'clock in the morning on the 7th of February, 1993, a 31-year-old man suffering from mental illness drove alongside the river towards the plant and goes past the unarmed guard at the north gate. You'll see the picture of the gate now with the new vehicle barrier. At that point, he's breached the outer level of security called the owner-controlled area. He continues across the bridge and crashes through a closed fenced gate, and he's now breached the inner, the second area called the protected area. His car pushes the bottom of the gate upward, pivoting upward, allows his car to pass through, and he drives another 190 feet or so, and literally crashes right through the turbine building door. The door falls down on his car. His car stops 63 feet inside the turbine building, and he now exits the vehicle. He hides in the darkened condenser, the darkened belly of the condenser pit, for nearly four hours before he's caught.
 
 [02:01:52] Art Bell:  
 All right, I think you answered that perfectly, Scott. Scott, thank you for being with us this morning. You have informed many, many people. Thank you, my friend.

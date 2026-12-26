@@ -1687,7 +1687,7 @@ Got it. Hold it right there. We're at the bottom of the hour. From the high dese
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:31] Art Bell:  
-Living in the past, perhaps one day we're all going to be able to do exactly that. Or Doctor Wolf suggests hop into a machine and you're ten years younger or twenty years younger, does that idea appeal? If you could- If you could-
+Living in the past, perhaps one day we're all going to be able to do exactly that. Or Doctor Wolf suggests hop into a machine and you're 10 years younger or 20 years younger, does that idea appeal? If you could- If you could-
 
 [02:34:07] Art Bell:  
 Once again, Doctor Fred Alan Wolf. Doctor Wolf, your two books: Taking the Quantum Leap and The Yoga of Time Travel. Both available, I presume, `Amazon.com` bookstores, that kind of thing.

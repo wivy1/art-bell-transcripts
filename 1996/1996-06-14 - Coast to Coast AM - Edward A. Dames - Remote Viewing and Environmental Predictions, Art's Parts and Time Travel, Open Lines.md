@@ -1152,7 +1152,7 @@ Except say that our children's children will have to rebuild the planet, and tha
 Do you have children?
 
 [01:54:27] Edward A. Dames:  
-Yes, I have two, a twelve and a fourteen year old, and I have two stepdaughters.
+Yes, I have two, a 12 and a 14 year old, and I have two stepdaughters.
 
 [01:54:33] Art Bell:  
 Given the opportunity to have more children, would you?

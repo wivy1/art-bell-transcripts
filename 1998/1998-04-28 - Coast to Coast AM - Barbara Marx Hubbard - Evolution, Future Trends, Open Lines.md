@@ -953,7 +953,7 @@ You got it. 30 minutes of more call, more calls coming up. Thank you. Stay right
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [01:21:50] Art Bell:  
-Once again, here I am. My guest is Barbara Marx Hubbard, and she'll be right back to take more of your calls for at least thirty more minutes.
+Once again, here I am. My guest is Barbara Marx Hubbard, and she'll be right back to take more of your calls for at least 30 more minutes.
 
 [01:22:16] Art Bell:  
 If you listen carefully to the words about it, sort of fits right in with what we're talking about this morning. Good morning. I'm Art Bell. All right. Very quickly, Barbara, a fax. Barbara, the last 2,000 years of recorded human history is the best indicator of the path that mankind is following. If the world was going to embark on this happy global consciousness, it would have happened a millennium ago. The world grows more divided and complicated every day. Comments?

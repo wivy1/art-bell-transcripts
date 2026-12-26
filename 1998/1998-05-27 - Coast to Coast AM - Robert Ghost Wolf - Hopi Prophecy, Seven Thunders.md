@@ -692,7 +692,7 @@ There are many prophecies, many prophecies. I mean, I have two books out now tha
 Yeah.
 
 [00:48:55] Robert Ghost Wolf:  
-And there are so many things in the prophecies that relate to our previously fixed agenda on what religion was and where everybody came from and how it happened that it would only result in great detrimental harm to the people who had the stories. There was also because of the persecution and the genocide that went on here in this country, and it went on all over the place. But what happened here? There were people who would speak about the prophecies, and they would literally have their eyes burned out or their tongues cut out. And we're not talking about a hundred years ago. I'm talking 30 years ago.
+And there are so many things in the prophecies that relate to our previously fixed agenda on what religion was and where everybody came from and how it happened that it would only result in great detrimental harm to the people who had the stories. There was also because of the persecution and the genocide that went on here in this country, and it went on all over the place. But what happened here? There were people who would speak about the prophecies, and they would literally have their eyes burned out or their tongues cut out. And we're not talking about 100 years ago. I'm talking 30 years ago.
 
 [00:49:33] Art Bell:  
 30 years ago,

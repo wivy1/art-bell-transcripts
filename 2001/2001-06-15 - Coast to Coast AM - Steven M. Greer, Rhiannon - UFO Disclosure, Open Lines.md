@@ -926,7 +926,7 @@ I have a couple, maybe three questions for you, if you allow me.
 Go.
 
 [01:40:27] Caller 6 (Rick):  
-A couple weeks ago, I think on CNN's bottom line: a DJ in New Jersey was going after your record. He broadcast for ninety straight hours.
+A couple weeks ago, I think on CNN's bottom line: a DJ in New Jersey was going after your record. He broadcast for 90 straight hours.
 
 [01:40:37] Art Bell:  
 Oh, my dear sir, my record was broken many years ago.

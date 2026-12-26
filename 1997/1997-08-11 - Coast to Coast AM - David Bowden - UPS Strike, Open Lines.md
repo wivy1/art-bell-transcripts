@@ -896,7 +896,7 @@ Yes, I work in Albuquerque as a part timer.
 Albuquerque. All right. Well, you're on the air, sir. What do you have to contribute? Byron Moore here from Denver. He's a union rep.
 
 [01:03:21] Caller 9:  
-Well, I agree. I think we had to do something. We needed to do something to because I've been a part timer for six years, and I work an average of thirty hours a week, sometimes forty. I'm a cover driver and I'm a sorter also. And there's the opportunities there, but UPS isn't really giving us a chance. We want to work, but they're not giving us the chance. We don't think that's fair. And you know I don't have a beef with the wages. We make excellent money, but I don't know. We just want we want the opportunity.
+Well, I agree. I think we had to do something. We needed to do something to because I've been a part timer for six years, and I work an average of 30 hours a week, sometimes 40. I'm a cover driver and I'm a sorter also. And there's the opportunities there, but UPS isn't really giving us a chance. We want to work, but they're not giving us the chance. We don't think that's fair. And you know I don't have a beef with the wages. We make excellent money, but I don't know. We just want we want the opportunity.
 
 [01:03:54] Art Bell:  
 So you support the strike?

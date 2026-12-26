@@ -1613,7 +1613,7 @@ No, I know of three people. I haven't really investigated that much yet.
 Well, maybe there's one particular craft that abducts in your particular geographic area, and they brand their abductees.
 
 [01:39:40] Caller 21 (Morris):  
-That's what I'm thinking. Another thing that's happened where we just moved out here. There's a what do you call a radar site, government, and we'd hang out there at night listening to your show. One night we lost about an hour and a half. The kid in the back seat said there was something behind the truck, and I looked in my mirror and I saw some type of shadow. I looked behind the truck, nothing's there. I says, "Well, this is weird." I says, "Just open the doors up, hack with it," and we lost like an hour, twenty minutes or so, and we all three ended up with an injection, and the injection site was a big bump with a bruise around it.
+That's what I'm thinking. Another thing that's happened where we just moved out here. There's a what do you call a radar site, government, and we'd hang out there at night listening to your show. One night we lost about an hour and a half. The kid in the back seat said there was something behind the truck, and I looked in my mirror and I saw some type of shadow. I looked behind the truck, nothing's there. I says, "Well, this is weird." I says, "Just open the doors up, hack with it," and we lost like an hour, 20 minutes or so, and we all three ended up with an injection, and the injection site was a big bump with a bruise around it.
 
 [01:40:27] Art Bell:  
 Well, then you were probably abducted.

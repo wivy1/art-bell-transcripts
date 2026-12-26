@@ -92,7 +92,7 @@ Yeah, I know.
 What are the rates? What's the frequency? What's the total period between loss of signal and regaining it?
 
 [00:16:18] Art Bell:  
-About ten seconds, twelve seconds.
+About 10 seconds, 12 seconds.
 
 [00:16:21] Richard C. Hoagland:  
 What? Yeah, that means you're going either in and out of an antenna pattern off the solar panels very rapidly, or the whole thing could not be rotating in 10 seconds.

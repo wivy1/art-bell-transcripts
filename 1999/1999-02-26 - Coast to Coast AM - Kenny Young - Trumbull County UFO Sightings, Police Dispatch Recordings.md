@@ -1550,7 +1550,7 @@ And she wanted something to say on the radio. To her credit, she turned around a
 We haven't. The next segment is about a 14-minute segment. Do we have time for that?
 
 [01:12:53] Art Bell:  
-No, we don't have fourteen clear minutes. Okay. Okay. We sure don't. So that's going to be a hot segment. Yeah. Anyway, there's lots we can do here. I would like to set up a period of time where some people in the audience would have an opportunity to give you their observations. I mean, people are going to be itching to say what they think about this. So I might just sit here and take a couple of calls.
+No, we don't have 14 clear minutes. Okay. Okay. We sure don't. So that's going to be a hot segment. Yeah. Anyway, there's lots we can do here. I would like to set up a period of time where some people in the audience would have an opportunity to give you their observations. I mean, people are going to be itching to say what they think about this. So I might just sit here and take a couple of calls.
 
 [01:13:20] Kenny Young:  
 Sure.

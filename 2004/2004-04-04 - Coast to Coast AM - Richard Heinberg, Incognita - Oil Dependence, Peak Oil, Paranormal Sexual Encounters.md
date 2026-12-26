@@ -1337,7 +1337,7 @@ Yes.
 Probably not that much longer, because the natural gas crisis is beating down the door right now. We've only averted a, like a really serious, in-your-face natural gas crisis in the last-
 
 [02:07:58] Art Bell:  
-Ten years, 15 years, 20 years?
+10 years, 15 years, 20 years?
 
 [02:08:01] Richard Heinberg:  
 Oh, no, no, no, no. We're talking about within the next two or three years with natural gas.
