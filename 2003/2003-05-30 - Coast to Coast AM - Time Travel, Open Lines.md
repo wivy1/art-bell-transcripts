@@ -822,7 +822,7 @@ Well, I thought you did a good job of turning him around on that, but the thing 
 What about you? Well, what criterion would you lay down to say, aha, the hand of God intervened here?
 
 [00:56:08] Caller 8 (Michael):  
-Well, first of all, I wouldn't start at the other end of the macrocosmic. universal scale on the origin of the universe to do it. I would do as we do in science. We take the Einsteins of science. We key in on them, and we see what we can learn from them.
+Well, first of all, I wouldn't start at the other end of the macrocosmic, universal scale on the origin of the universe to do it. I would do as we do in science. We take the Einsteins of science. We key in on them, and we see what we can learn from them.
 
 [00:56:32] Art Bell:  
 Yeah, but there's always this possibility of terrible error. I mean, hindsight is 2020. As we look back at giant events in the world, it's very easy to say God intervened. You know, after Ronald Reagan said, "Tear down that wall," or any other major event in history. It's you know 2020 hindsight, right?
@@ -1037,7 +1037,7 @@ It doesn't happen very often. Just usually, and the effect goes away for a while
 I know, but being at the wrong place, wrong time, you could destroy thousands, if not tens of thousands, of dollars of electronic equipment just like that.
 
 [01:09:30] Caller 10 (Kimberly):  
-Yeah, well, it's freaky when it happens to me because it actually drains me to the point where I get sick usually because I've given so much back that you know, in terms of. what I've put out, it's just okay.
+Yeah, well, it's freaky when it happens to me because it actually drains me to the point where I get sick usually because I've given so much back that you know, in terms of what I've put out, it's just okay.
 
 [01:09:48] Caller 10 (Kimberly):  
 So you can have it back.

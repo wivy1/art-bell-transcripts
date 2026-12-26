@@ -90,7 +90,7 @@ Well, the first thing that happened was the administration. The secretary for fo
 I don't know how that goes to Con Ed though. I mean, that's not their energy source.
 
 [00:28:08] Caller 1 (Steve):  
-Right, but this is a local Phoenix problem. It's a broken pipeline. But anyway, the only solution he had for this was to declare that gasoline should be brought in under the utilities. That it should be made a utility, and the whole thing ties in together. If you simply mention Halliburton to come in and handle rebuilding the entire infrastructure of the utility grid. for hundreds and hundreds of trillions of dollars of kickbacks.
+Right, but this is a local Phoenix problem. It's a broken pipeline. But anyway, the only solution he had for this was to declare that gasoline should be brought in under the utilities. That it should be made a utility, and the whole thing ties in together. If you simply mention Halliburton to come in and handle rebuilding the entire infrastructure of the utility grid for hundreds and hundreds of trillions of dollars of kickbacks.
 
 [00:28:35] Art Bell:  
 Okay, well, I don't know that I can make that case, or that that anybody can. I appreciate your attempt, but I don't see the connection, frankly, at all. However, that is not to say that I don't see conspiracies in the energy field because I do. They will raise the price of gasoline just for any cause at all, sometimes no cause whatsoever. They'll just raise the price of gas. If a holiday is coming, it's automatic. They raise the price of gas. If they get up in the morning on the wrong side of the bed, they raise the price of gas, and we are at their mercy. Everybody always talks about let's boycott them. How are you going to do that? You got to get to work, right? You might cut out a little excess driving in order to put a little pressure on, but that's all it's going to be is a little bit of pressure. Bottom line, you still have to get work, right? First-time caller line, you're on the air. Cheerio.
@@ -1832,7 +1832,7 @@ However, I am absolutely willing to lay down my life if I can save millions, and
 You're sure. You're sure it's that grave. You're sure it's that grave.
 
 [02:35:29] Craig Winn:  
-Well, I'm positive. In fact, you are an extremely enlightened man. In fact, if there were more people with the levers of public opinion like yourself who were willing to engage in a discussion on this, the single most important issue of our day, the issue that's ultimately going to destroy America, then we could prevail. But because we won't, I am one of the few voices willing to expose Islam. I will gladly lay down my life to make Americans and Muslims alike. aware of the truth, so that we might save some from this hellish future.
+Well, I'm positive. In fact, you are an extremely enlightened man. In fact, if there were more people with the levers of public opinion like yourself who were willing to engage in a discussion on this, the single most important issue of our day, the issue that's ultimately going to destroy America, then we could prevail. But because we won't, I am one of the few voices willing to expose Islam. I will gladly lay down my life to make Americans and Muslims alike aware of the truth, so that we might save some from this hellish future.
 
 [02:36:07] Art Bell:  
 Well, let's see who Sammy Davis shook awake now. First-time caller line, you're on the air. Hello.

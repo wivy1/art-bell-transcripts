@@ -1196,7 +1196,7 @@ Why so little? I mean, why? It would seem such a natural thing to strive for, yo
 Because the gerontologic establishment, to this very day, takes the official position that aging is good. Let's celebrate aging. Hooray for aging. Nothing can be done about it. It is a natural event, and nothing should be done about it. And so, why bother to research anti-aging?
 
 [01:45:36] Art Bell:  
-On a personal level, I felt a little the same way. That is to celebrate aging. You know, I get gray in my hair. the hearing change-all the things that come along with aging, I've certainly noticed, and I've sort of, in a way, celebrated them, I guess. And
+On a personal level, I felt a little the same way. That is to celebrate aging. You know, I get gray in my hair, the hearing change-all the things that come along with aging, I've certainly noticed, and I've sort of, in a way, celebrated them, I guess. And
 
 [01:45:54] Ronald Klatz:  
 Well, hooray for arthritis, Art. I mean, you know, let's hear it for macular degeneration.

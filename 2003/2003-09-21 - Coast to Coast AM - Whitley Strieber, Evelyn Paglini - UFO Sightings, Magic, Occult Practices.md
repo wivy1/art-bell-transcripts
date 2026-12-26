@@ -425,7 +425,7 @@ Yes.
 How hard would it be for a chimpanzee to understand us, or to realize how many of us there were, to really grasp our existence at all? If there's another species here that is more intelligent and more proficient than we are, that we might have a lot of trouble really being aware of the fact that they're here, and they may be from here.
 
 [00:38:07] Art Bell:  
-Well, I've talked to people who have done some controlled experiments, for example, at the ranch where they've seen. portals opening, Whitley, and things literally crawling through them, and you know all of this mixes up together with me when I start thinking of aliens with our dead, portals. it it it almost seems you know, and you talk to the modern theoretical physicist, and he'll very quickly tell you, you bet, there's other dimensions, and they're not even sure how many, but many, eleven more, and so they could all be with us, even sharing the same space, but just one or two dimensions away.
+Well, I've talked to people who have done some controlled experiments, for example, at the ranch where they've seen portals opening, Whitley, and things literally crawling through them, and you know all of this mixes up together with me when I start thinking of aliens with our dead, portals. it it it almost seems you know, and you talk to the modern theoretical physicist, and he'll very quickly tell you, you bet, there's other dimensions, and they're not even sure how many, but many, eleven more, and so they could all be with us, even sharing the same space, but just one or two dimensions away.
 
 [00:38:52] Whitley Strieber:  
 Boy, I'm not so sure. I'd like to go where they are.
@@ -842,7 +842,7 @@ To some degree, you make your own luck as well as you can create your own destin
 Okay, well, this is not something that it seems like you just go to your local library and you know tools for good luck and how to cast spells and witchcraft and all the rest of it. If you wanted to learn this, and if you were willing to regard this as a natural thing, not not a not an abnormal type of thing that's really wicked in some way, but as part of the natural world, and you wanted to begin to experiment with this, how would you begin? How would you start to learn?
 
 [01:11:57] Evelyn Paglini:  
-The most important thing is to get a good foundation, and that would be to learn meditation and visualization. The development of the mind is foremost. Once that is accomplished, now you can enter into the knowledge of, let's say, candle burning, the psychology of color and its use. Then you can go into, as I had mentioned before, imitative and sympathetic magic. From then you can, if you really want to continue and you want to grow, then you're going to get involved with how to set up an altar, how to cast a circle, how to use your instruments and your tools. how to do evocation and summoning, how to call in the elements, the forces, and the vibrations, how to use the spirits of those elements, and then of course to go into other dimensions, and then to be able to use other spirits and entities in those dimensions and in those planes of existence in order to assist you.
+The most important thing is to get a good foundation, and that would be to learn meditation and visualization. The development of the mind is foremost. Once that is accomplished, now you can enter into the knowledge of, let's say, candle burning, the psychology of color and its use. Then you can go into, as I had mentioned before, imitative and sympathetic magic. From then you can, if you really want to continue and you want to grow, then you're going to get involved with how to set up an altar, how to cast a circle, how to use your instruments and your tools, how to do evocation and summoning, how to call in the elements, the forces, and the vibrations, how to use the spirits of those elements, and then of course to go into other dimensions, and then to be able to use other spirits and entities in those dimensions and in those planes of existence in order to assist you.
 
 [01:13:11] Art Bell:  
 Is there anything wrong with using magic to your own benefit, not just in the protective sense, for example, but in the enrichment sense?
@@ -2435,7 +2435,7 @@ Yes, I am.
 So in other words, it's the it's a play. It's not the place at all. And so that if he lost it when he left that other place, then he lost it because of something that he believed that wasn't necessarily true, and he just lost faith or what?
 
 [02:40:21] Evelyn Paglini:  
-He shut down. And so what he has to do is to reconnect. He has to reinforce himself. re-empower himself. Something must have gone on in his life that has made him question himself, and therefore he has shut down his abilities. But he can recap them. That's why I asked if he was proficient in meditation.
+He shut down. And so what he has to do is to reconnect. He has to reinforce himself, re-empower himself. Something must have gone on in his life that has made him question himself, and therefore he has shut down his abilities. But he can recap them. That's why I asked if he was proficient in meditation.
 
 [02:40:43] Art Bell:  
 Yes.

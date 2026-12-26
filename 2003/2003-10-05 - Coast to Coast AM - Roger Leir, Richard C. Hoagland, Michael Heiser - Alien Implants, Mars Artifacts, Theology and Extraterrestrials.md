@@ -92,7 +92,7 @@ Yep. Now we could have started tooting horns at any time, including right at tha
 Right. Of course.
 
 [00:11:14] Roger Leir:  
-So. specimens were very carefully taken in the manner which they should be taken, which wasn't done in the O.J. case, and we sent these sterile specimens to a very let's say world famous genetic researcher who I can't mention his name.
+So, specimens were very carefully taken in the manner which they should be taken, which wasn't done in the O.J. case, and we sent these sterile specimens to a very let's say world famous genetic researcher who I can't mention his name.
 
 [00:11:39] Art Bell:  
 That's right. Yeah, that's right.
@@ -209,7 +209,7 @@ Yeah, man, that's they're talking about multi-toss tests on this test and that.
 Yeah. Well, all right. Well, let's get to the bottom line because I do have a lot of other stuff I want to ask you about. I mean, the the bottom line here is
 
 [00:19:40] Roger Leir:  
-Okay. So we got a plan formulated to to what we were going to do is to get this results published in a small scientific journal that was peer reviewed, and then we talked about the criticism that we were going to get. We tried to obviate that and so on. You know, one jump ahead, and so things were going in that direction. We left the meeting and everybody was jazzed, and we thought we had the tiger by the tail on some you know very strange DNA. So. researcher number one, we'll call him, goes back to the lab and while NIDS is in the process of writing the article for the journal, my original friend decides to look at the RNA.
+Okay. So we got a plan formulated to to what we were going to do is to get this results published in a small scientific journal that was peer reviewed, and then we talked about the criticism that we were going to get. We tried to obviate that and so on. You know, one jump ahead, and so things were going in that direction. We left the meeting and everybody was jazzed, and we thought we had the tiger by the tail on some you know very strange DNA. So, researcher number one, we'll call him, goes back to the lab and while NIDS is in the process of writing the article for the journal, my original friend decides to look at the RNA.
 
 [00:20:33] Art Bell:  
 Hold it right there, Doc. That's a good hook. Bottom of the hour. I'm Art Bell. We'll be right back.
@@ -2779,7 +2779,7 @@ Now you're getting close to what I think is the real issue.
 Well, sure.
 
 [02:40:57] Richard C. Hoagland:  
-I read you that paragraph so that you could all out there listen to the overwhelming political fears inspired by Brookings. They're not concerned about Christians believing this or believing that. They're concerned about fundamentally religious people of many different stripes. enacting their beliefs at the ballot box.
+I read you that paragraph so that you could all out there listen to the overwhelming political fears inspired by Brookings. They're not concerned about Christians believing this or believing that. They're concerned about fundamentally religious people of many different stripes enacting their beliefs at the ballot box.
 
 [02:41:18] Art Bell:  
 Well, let me tell you something, brother. In our constitution, religion and the state are separated. But in reality, in politics, there is nothing at all separated. Well, look at Jerry Falwell. And politicians have to act all the time with religious belief in mind. Oh, you bet.

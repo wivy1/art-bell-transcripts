@@ -1406,7 +1406,7 @@ Yes. That is why it's so highly classified.
 Your problem. Yeah.
 
 [01:41:51] Edward A. Dames:  
-Now, do we have weapons like that? I'm not going to go into that because that's that I'm an American. But I'm just saying, this is a world without secrets. my world, and I'm showing you what we can do with it. Now this telegraphs the extent to which they're willing to go, and you bet it. Of course, if they launch that, and somehow we found out that they did, and we wouldn't, because they would do it very clandestinely and surreptitiously. But if we found out they did, all hell would come down on them very quickly. In terms of nuclear weapons,
+Now, do we have weapons like that? I'm not going to go into that because that's that I'm an American. But I'm just saying, this is a world without secrets, my world, and I'm showing you what we can do with it. Now this telegraphs the extent to which they're willing to go, and you bet it. Of course, if they launch that, and somehow we found out that they did, and we wouldn't, because they would do it very clandestinely and surreptitiously. But if we found out they did, all hell would come down on them very quickly. In terms of nuclear weapons,
 
 [01:42:25] Art Bell:  
 You think that if we found out they killed our wheat, we'd respond with nuclear weapons?

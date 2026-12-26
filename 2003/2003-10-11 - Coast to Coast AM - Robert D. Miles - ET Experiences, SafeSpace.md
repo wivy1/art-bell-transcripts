@@ -1272,7 +1272,7 @@ Oh, absolutely. And I was met there by the lady that had materialized in my stat
 Okay.
 
 [01:32:03] Robert D. Miles:  
-She was there to meet me and to greet me. And what was incredible was the fabulous array and the aura and the energy and the colors. that were there on the surface of the planet-it was the most-and the energy sensation was even heightened.
+She was there to meet me and to greet me. And what was incredible was the fabulous array and the aura and the energy and the colors that were there on the surface of the planet-it was the most-and the energy sensation was even heightened.
 
 [01:32:26] Art Bell:  
 Okay, so again, this energy and light show that you experienced in your cabin when all this began-you felt that same energy, any of the same light show going on.
@@ -1686,7 +1686,7 @@ That is our world, but that's also our manipulated world. That's the world that 
 Why are we conditioned to be that way?
 
 [01:59:09] Robert D. Miles:  
-Well, we're conditioned that way because of the level of implant technology. that has been employed on the planet, and that the whole power structure and the whole direction that our population has been directed-not only in the United States, but literally the world-is one of being under control, rather than being free.
+Well, we're conditioned that way because of the level of implant technology that has been employed on the planet, and that the whole power structure and the whole direction that our population has been directed-not only in the United States, but literally the world-is one of being under control, rather than being free.
 
 [01:59:37] Art Bell:  
 With regard to the aliens, and I will call them that, Robert. Ah, I-I just don't know how to put this to you, but there are a lot of people, Robert, who believe that the kind of thing that you're talking about-the kind of all will be roses and wonderful, and we can all get along-and and the human race just isn't this way. And it's going to be this rosy hand-holding world in the future. A lot of people think that they, whoever they are, are giving people like you these kinds of stories to cause the population to accept what should be the unacceptable, and that is the virtual enslavement of the human race. That yes, there are, as you suggest, implants going on. There are abductions and experiments that are being conducted on human beings. You know about all of that, right?
