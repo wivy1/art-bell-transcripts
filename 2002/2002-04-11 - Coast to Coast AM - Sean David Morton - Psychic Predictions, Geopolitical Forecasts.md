@@ -1445,10 +1445,16 @@ That's what the story says. He was one of our guys, right?
 It was an Egyptian scientist, but they, like I said, this guy will never see the light of day. There was one article that was done on it in American Free Press that talked about it. But she also intimated that we didn't have to worry about the you know the anthrax bombs anymore, or not the anthrax bombs, but the stuff that was being censored in the mail because they caught this guy. The guy's never going to see the light of day again. They're cutting some sort of deal with him, basically behind the scenes. He's going to spend the rest of his life in jail, but they're not going to make a public deal out of it.
 
 [02:09:26] Art Bell:  
-And your confidence level on this story,
+And your confidence level on this story?
 
 [02:09:30] Sean David Morton:  
-I'd say that's 100. Because as I said, that was not only that was not only leaked to the press, but you know there was an article, a very extensive article on who they believed it was. As I said in American Free Press magazine.
+I'd say that's 100%. Because as I said,
+
+[02:09:32] Art Bell:  
+Really?
+
+[02:09:32] Sean David Morton:  
+That was not only - that was not only leaked to the press, but you know there was an article, a very extensive article on who they believed it was. As I said in American Free Press magazine.
 
 [02:09:42] Art Bell:  
 Well, I've been very aware of the stories. I read one on the air, but I just, you know, I wasn't really sure of the validity, and I didn't know how much confidence really to have in it. You're saying high confidence,

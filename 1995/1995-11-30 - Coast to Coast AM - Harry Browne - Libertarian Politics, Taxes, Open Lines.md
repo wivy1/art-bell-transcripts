@@ -776,7 +776,7 @@ Yes, sir.
 And for Mister Browne, you realize, of course, that you have an army of accountants and lawyers out there who see you taking their bread and butter away from them.
 
 [01:33:55] Harry Browne:  
-True. You know that's interesting. I don't want to interrupt you and take away your question, and we will certainly get to it. But you make a very interesting point. The funny thing is that I would expect exactly that to be true, and yet I have not met a tax accountant or tax attorney yet who hasn't said, "I'm with you 100. I will find something else to do if you can get rid of the income tax because they have to pay the income tax too."
+True. You know that's interesting. I don't want to interrupt you and take away your question, and we will certainly get to it. But you make a very interesting point. The funny thing is that I would expect exactly that to be true, and yet I have not met a tax accountant or tax attorney yet who hasn't said, "I'm with you 100%. I will find something else to do if you can get rid of the income tax," because they have to pay the income tax too.
 
 [01:34:20] Art Bell:  
 Yep.

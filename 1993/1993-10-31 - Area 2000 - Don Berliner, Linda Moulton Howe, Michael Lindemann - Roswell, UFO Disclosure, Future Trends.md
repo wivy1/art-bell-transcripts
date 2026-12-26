@@ -73,7 +73,7 @@ Well, it's very difficult to be certain of that, but it I consider it a matter o
 No, it is true, and a lot more about Roswell is suddenly coming forward.
 
 [00:05:57] Michael Lindemann:  
-Right, and then there's the curious disclosure of MJ-12. Now MJ-12 came out of nowhere. No one has yet claimed a responsibility for it, and yet I would say the evidence is piling up that MJ-12 is actually a hoax. But it's a very important hoax. Okay, I'm still open to the possibility that it's real, but frankly, it's about a 95 hoax there.
+Right, and then there's the curious disclosure of MJ-12. Now MJ-12 came out of nowhere. No one has yet claimed a responsibility for it, and yet I would say the evidence is piling up that MJ-12 is actually a hoax. But it's a very important hoax. Okay, I'm still open to the possibility that it's real, but frankly, it's about a 95% hoax there.
 
 And the idea that it would come forward in a way that is extremely difficult to penetrate, that no one would claim would lay claim to it, and that despite the likelihood it's a hoax, it is so carefully constructed that it has all the appearance of a genuine document that has a signature on it of disinformation, very high level. Someone is trying to perpetrate a conversation in our culture about this material. Someone wants to nuance or spin the public understanding of this information, and I think MJ-12 is a very good example of that.
 

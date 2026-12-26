@@ -1827,7 +1827,13 @@ I can't answer the question.
 Yeah, I know. Jerry in New Mexico. You're on with Evelyn Paglini.
 
 [02:28:40] Caller 27 (Jerry):  
-Good morning, Art. First-time caller, long-time listener.
+Good morning, Art.
+
+[02:28:41] Art Bell:  
+Good morning.
+
+[02:28:41] Caller 27 (Jerry):  
+First-time caller, long-time listener.
 
 [02:28:43] Art Bell:  
 Yes, sir.
@@ -1854,7 +1860,7 @@ All right, sir. Thank you. Thank you very much. All right, take care, Evelyn. In
 Yes,
 
 [02:30:07] Art Bell:  
-Inevitably, whether it's a French study or other countries, you know, you'll hear that 75%, and that's a generous figure, or a realistic figure of the people that see these things. These can be explained away as weather phenomena, other very, I don't know, earthly phenomena that can be explained, and 25 anywhere between 1% and 25% simply cannot be explained. Now, in your world, in this world that we're talking about tonight, how many of these people that we've been listening to that think they may be getting attacked really are being attacked versus just a rough life?
+Inevitably, whether it's a French study or other countries, you know, you'll hear that 75%, and that's a generous figure, or a realistic figure of the people that see these things. These can be explained away as weather phenomena, other very, I don't know, earthly phenomena that can be explained, and 25% - anywhere between 1 and 25% - simply cannot be explained. Now, in your world, in this world that we're talking about tonight, how many of these people that we've been listening to that think they may be getting attacked really are being attacked versus just a rough life?
 
 [02:30:55] Evelyn Paglini:  
 I would have to say that there may be some people that are being attacked or visited by extraterrestrial beings, and there are also those that are being attacked by either those who have called upon spirits, entities, or beings and sent them forth as a spell or a curse onto a victim.

@@ -761,7 +761,7 @@ Yeah, and what it would be? He's right. He's absolutely right.
 All right, to Montrose, New York, and Dan, you're on with Doctor Greer. Hi.
 
 [02:16:40] Caller 4 (Dan):  
-Yes, Doctor Greer. I'm a fan of yours. I support the Disclosure Project 100. By the way, Art Bell, keep up the good work.
+Yes, Doctor Greer. I'm a fan of yours. I support the Disclosure Project 100%. By the way, Art Bell, keep up the good work.
 
 [02:16:46] Art Bell:  
 Yeah.

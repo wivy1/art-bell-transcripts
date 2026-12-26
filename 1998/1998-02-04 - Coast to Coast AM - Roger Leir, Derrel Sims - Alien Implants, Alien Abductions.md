@@ -1011,7 +1011,7 @@ I asked her. I said, "Is this merely the relief of apprehension?" Oh, I've been 
 Uh-huh. Here's somebody who says the amazing aspect of this phenomenon is not merely that it's happening, but the reluctance of science and the media to admit that it exists at all. The phenomenon of denial is truly amazing.
 
 [01:25:00] Roger Leir:  
-I agree with that 100, and part of it may be purposeful, and the other part by ignorance. If medical specialists, for example, let's take the biggest group of them, psychologists. If psychologists are not even aware that this phenomenon exists, or the possibility of it exists, or again, borrowing from Dr. Mack, suppose this is some undiscovered new kind of mental dissociative disorder that's now gone worldwide. I mean, wouldn't you at least, as a psychologist, be interested in that? Without going on even to define what it is, but they don't have a clue.
+I agree with that 100%, and part of it may be purposeful, and the other part by ignorance. If medical specialists, for example, let's take the biggest group of them, psychologists. If psychologists are not even aware that this phenomenon exists, or the possibility of it exists, or again, borrowing from Dr. Mack, suppose this is some undiscovered new kind of mental dissociative disorder that's now gone worldwide. I mean, wouldn't you at least, as a psychologist, be interested in that? Without going on even to define what it is, but they don't have a clue.
 
 [01:25:44] Art Bell:  
 I would be consumed by it.

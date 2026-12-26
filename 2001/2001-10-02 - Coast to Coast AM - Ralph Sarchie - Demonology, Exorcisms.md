@@ -560,7 +560,7 @@ And that's what we've seen here with the World Trade Center. But I'm a firm beli
 Well, right now, and we were talking about it a little bit last hour. The spiral coming out of all of that is affecting everything. It's affecting the economy. People are staying home. People aren't flying, despite the urgings of everybody concerned. They're kind of keeping the whole home fires burning right now, and the economy is suffering.
 
 [00:43:36] Ralph Sarchie:  
-Well, that's going to happen with something of this magnitude. Hopefully, with time, we'll be able to heal and get on. But this is a little something that's different. We still have a very strong possibility. I would say pretty much 100 that there are going to be more attacks.
+Well, that's going to happen with something of this magnitude. Hopefully, with time, we'll be able to heal and get on. But this is a little something that's different. We still have a very strong possibility. I would say pretty much 100% that there are going to be more attacks.
 
 [00:43:55] Art Bell:  
 I agree.

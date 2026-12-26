@@ -290,7 +290,7 @@ But here's the important political point: a NASA camera, actually, was the Malin
 It is bizarre.
 
 [00:15:50] Richard C. Hoagland:  
-Oh, absolutely! Unless boys and girls, we've been right all along. This is really something on Mars, and NASA has now got egg all over its face because somebody has pulled a real switcheroo. And Disney, which used to be in their camp, absolutely 100, 24 karat gold, has suddenly turned on NASA.
+Oh, absolutely! Unless boys and girls, we've been right all along. This is really something on Mars, and NASA has now got egg all over its face because somebody has pulled a real switcheroo. And Disney, which used to be in their camp, absolutely 100%, 24 karat gold, has suddenly turned on NASA.
 
 [00:16:09] Art Bell:  
 All right, on that note, gentlemen, hold on. Break here at the bottom of the hour. Oh, such intrigue! Well, that puts people in the theater, doesn't it? And I know I'll be there. Mission to Mars coming up, released tomorrow, everywhere.

@@ -781,10 +781,16 @@ Very kind, thank you.
 Lastly, though, I have never heard a softball interview from Art Bell the way I heard tonight.
 
 [02:00:54] Art Bell:  
-Okay, a couple. Well, it may be because I agree with the doctor, and I'm sure since you've been listening that long, you're fully aware that I agree with her.
+Okay.
+
+[02:00:55] Caller 14 (Michael):  
+A couple of questions for-
+
+[02:00:55] Art Bell:  
+Well, it may be because I agree with the doctor, and I'm sure since you've been listening that long, you're fully aware that I agree with her.
 
 [02:01:03] Caller 14 (Michael):  
-Absolutely, 100, and you're entitled to do that. But I do have a couple of questions that I'd like to put forward here.
+Absolutely, 100%, and you're entitled to do that. But I do have a couple of questions that I'd like to put forward here.
 
 [02:01:10] Art Bell:  
 Fire away.
