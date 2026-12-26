@@ -257,7 +257,7 @@ Yeah.
 Yeah. It was -
 
 [00:32:24] Caller 5 (Jamie):  
-Well my well you know we soon forget that not too long ago we were inundated with these photos that were taken of Iraqi prisoners. You know, well, obviously everybody kind of knows, and who's to say that this has not already been tested and that this was part of—
+Well my well you know we soon forget that not too long ago we were inundated with these photos that were taken of Iraqi prisoners. You know, well, obviously everybody kind of knows, and who's to say that this has not already been tested and that this was part of-
 
 [00:32:47] Art Bell:  
 Well, most of those photographs that you saw though were things that were done at gunpoint, so I doubt it was a result of a drug. However, I didn't even know they had anything that would do that. I mean, what do they do? Are they dropping the little blue pill or something? Or what? What did they contemplate doing? What could possibly? That laughter came from the other room. What? Well, I guess I'll not pursue that. International line, you're on the air. Hello.

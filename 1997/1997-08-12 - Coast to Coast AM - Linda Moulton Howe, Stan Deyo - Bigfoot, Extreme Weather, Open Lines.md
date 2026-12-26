@@ -2123,7 +2123,7 @@ I want to know when the next time you're going to be able to get Jeane Manning o
 Well, when—when I—next time I call them, I guess I could get them.
 
 [02:24:00] Caller 21:  
-I wou—
+I wou-
 
 [02:24:01] Art Bell:  
 Now, now, now, listen to this phone that you’re calling me with.
@@ -2147,7 +2147,7 @@ Well, I have to tend to agree with you. I like the last caller. I'm from Alaska.
 Oh, you are?
 
 [02:24:42] Caller 21:  
-And, uh—
+And, uh-
 
 [02:24:43] Art Bell:  
 Where?

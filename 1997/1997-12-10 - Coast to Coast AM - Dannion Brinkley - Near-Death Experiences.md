@@ -1182,7 +1182,7 @@ That fell through the.
 No, it got turned out and knocked over and thrown out in the yard when they turned over all the file cabinets, whatever they were looking for, and plundering through. They went through every box and every file cabinet and dumped the stuff out and broke the. You know, I just I did it the best that I could after getting up and coming to clean all this stuff up that they just dumped out everything.
 
 [01:57:43] Art Bell:  
-All right. So if you're one of the people who ordered a book and didn't get it—
+All right. So if you're one of the people who ordered a book and didn't get it-
 
 [01:57:48] Dannion Brinkley:  
 Send me a postcard, please.

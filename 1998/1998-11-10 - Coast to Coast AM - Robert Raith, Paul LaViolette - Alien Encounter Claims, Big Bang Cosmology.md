@@ -1998,7 +1998,7 @@ All right. Once again, Doctor LaViolette, if you would give out the numbers for 
 I gotta go.
 
 [03:18:47] Art Bell:  
-Okay, I, I, I guess the good doctor is on a—
+Okay, I, I, I guess the good doctor is on a-
 
 [03:18:50] Paul LaViolette:  
 Here, here. I'm back.

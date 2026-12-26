@@ -1314,7 +1314,7 @@ I know movies, and I've been on a bunch of sets. There's always a whole lot of t
 Now they there's a there's a lot of places to get them out here. Believe me,
 
 [01:31:33] Art Bell:  
-Yeah, I'm sure. That would be—
+Yeah, I'm sure. That would be-
 
 [01:31:36] Caller 7 (John):  
 So anyway, the thing I wanted to discuss with you is, you know, I was obviously you know horrified by the events of nine eleven like everybody else. But funny enough, I was actually going to Paramount that morning

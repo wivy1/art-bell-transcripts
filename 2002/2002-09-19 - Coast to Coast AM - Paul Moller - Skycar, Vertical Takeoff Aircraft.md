@@ -1355,7 +1355,7 @@ Yeah. Well, for example, we I wonder what kind of operating system you. I mean, 
 Well, I'm not familiar with that term, but I'm familiar enough with Microsoft that I choose to avoid it if I possibly could, because we've had a lot of in our own applications whenever we've used Microsoft, which we do quite often, just because it has such a great database.
 
 [02:17:01] Art Bell:  
-Oh, you must have seen that when something goes wrong, you get that blue screen where you got to reboot completely. I mean, it's just like—
+Oh, you must have seen that when something goes wrong, you get that blue screen where you got to reboot completely. I mean, it's just like-
 
 [02:17:08] Paul Moller:  
 Well, rebooting is a very common thing with Microsoft.

@@ -468,7 +468,7 @@ I'm actually saying that the beings that made us made humans.
 Yeah, I got it.
 
 [00:42:22] Caller 9 (Karina):  
-Are upset with how the things are, and right now—
+Are upset with how the things are, and right now-
 
 [00:42:25] Art Bell:  
 Yes.

@@ -2632,7 +2632,7 @@ Yeah, that's one of the key points. I think that if we assume the worst, if we a
 Yes,
 
 [02:43:21] Marcus Allen:  
-Then the astronauts have to live a lie. They have to be able to persuade not only themselves but anybody who asks about it, and obviously they're going to be asked about it a great deal. They have to persuade those people that what they are referring to actually happened. If they have to live a lie, and I do hope they don't have to live a lie, but if they do, it will cause over a long period of time a great deal of trouble for them psychologically. It would certainly cause me a lot of trouble psychologically if I had to live—
+Then the astronauts have to live a lie. They have to be able to persuade not only themselves but anybody who asks about it, and obviously they're going to be asked about it a great deal. They have to persuade those people that what they are referring to actually happened. If they have to live a lie, and I do hope they don't have to live a lie, but if they do, it will cause over a long period of time a great deal of trouble for them psychologically. It would certainly cause me a lot of trouble psychologically if I had to live-
 
 [02:43:52] Art Bell:  
 And so it has caused them. I mean, nobody would argue with that. We all know what the record is, and there was no such documentary that I'm aware of. In fact, it was all sort of quiet hush hush.

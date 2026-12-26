@@ -40,7 +40,7 @@ Actually, both, and I end up going to sleep very peacefully, listening to your s
 Do you really? I, I, I wouldn't. I'd go to sleep and have nightmares. Crap, I cover. Anyway, what's up?
 
 [00:14:24] Caller 1:  
-Well, I was wondering. I heard of a, a solution for the peace in Kosovo using—
+Well, I was wondering. I heard of a, a solution for the peace in Kosovo using-
 
 [00:14:31] Art Bell:  
 You, you mean a solution for the war, right? The conflict, the strike.

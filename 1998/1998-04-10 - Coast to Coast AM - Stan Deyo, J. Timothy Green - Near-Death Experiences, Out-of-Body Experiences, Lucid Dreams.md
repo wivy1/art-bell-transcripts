@@ -1964,7 +1964,7 @@ Well, the images that you get are especially as you're falling asleep are probab
 Oh yes. Oh oh yes. That's a fascinating area all by itself.
 
 [02:55:50] J. Timothy Green:  
-Thomas Edison used to take catnaps, and what he would do is hold—
+Thomas Edison used to take catnaps, and what he would do is hold-
 
 [02:55:54] Art Bell:  
 Hold for a sec, doctor. We're at the top of the hour. I've got one more hour. You want to do it?
@@ -2156,7 +2156,7 @@ Well, once again, another great show.
 Thank you.
 
 [03:07:04] Caller 14:  
-I don't know how you do it. I just wanted to bring something up. You seem to, from time to time, mention the ghost cycle, where it seems that something kind of repeats a—
+I don't know how you do it. I just wanted to bring something up. You seem to, from time to time, mention the ghost cycle, where it seems that something kind of repeats a-
 
 [03:07:19] Art Bell:  
 Well, there's several theories, you know, about ghosts. One is that they are spirits lingering here on Earth, real spirits, conscious spirits. The other is that it's some sort of horrid little repeating tape loop, you know, with something going through it again and again and again and again.
@@ -2399,7 +2399,7 @@ Hey, what kind of cigarettes does he smoke?
 Car—Carletons. Now stay on target here.
 
 [03:20:54] Caller 18:  
-Yeah. Yes, and I got a question for you because if you think about the diversity of life on Earth in general—
+Yeah. Yes, and I got a question for you because if you think about the diversity of life on Earth in general-
 
 [03:21:01] Art Bell:  
 Yes.

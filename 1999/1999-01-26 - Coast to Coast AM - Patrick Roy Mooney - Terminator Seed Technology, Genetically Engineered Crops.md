@@ -2133,7 +2133,7 @@ And she said that she has been noticing that people's blood pressure on an avera
 Oh, oh. How is she able to connect it to Y2K?
 
 [02:41:20] Caller 24 (Jennifer):  
-Well, she notices, like, people’s blood pressure in the community goes up, like, around holidays and—
+Well, she notices, like, people’s blood pressure in the community goes up, like, around holidays and-
 
 [02:41:27] Art Bell:  
 Now, I’ll tell you what might be interesting. What you would do is you would you'd have a patient in the little room, like where you wait for the doctor. When you go to the doctor, you know you got to sit there on that stupid thing and wait, right? So we could do a test, and we could have the person waiting, which normally elevates your blood pressure a little bit anyway, because you know you're going to the doctor and you're a little scared. He's going to say, "I'm sorry, you only have three months or something," and so you're scared. So you're sitting there, and your blood pressure is high anyway. But now, what we could do to test this theory would be to take the last program I did with Gary North, and while the patient is sitting there for an hour waiting for the doctor, play one hour of Gary North, and then check their blood pressure.

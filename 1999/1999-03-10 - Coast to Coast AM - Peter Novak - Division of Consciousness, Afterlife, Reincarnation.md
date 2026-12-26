@@ -1503,10 +1503,10 @@ No, wait a minute. You mean radio station was interviewing this?
 No, the television station was down there the next day.
 
 [02:02:42] Art Bell:  
-The television station was down here. Oh, oh, oh, oh, oh! You know what? I heard about that. That was somebody outside my house—
+The television station was down here. Oh, oh, oh, oh, oh! You know what? I heard about that. That was somebody outside my house-
 
 [02:02:51] Caller 12:  
-And he, he said—
+And he, he said-
 
 [02:02:52] Art Bell:  
 in the masses, and the TV station was looking for people to interview.
@@ -2061,7 +2061,7 @@ Yeah, I've been following that, particularly on your show too. And that seems to
 Oh, do I agree.
 
 [02:33:30] Caller 20 (Drew):  
-A lot of things happening, but—
+A lot of things happening, but-
 
 [02:33:31] Art Bell:  
 Well, a year and a half ago, people were ridiculing the hell out of Major Dames for talking about the sun possibly. How could you possibly talk about the sun having an event like that? Ridiculous! They laughed. Yeah, I don't know. Now, of course, Yale astronomers are saying, "Guess what, folks? It's happening out there." Yeah. and people like Mister Hill are sending us cryptic McCartney messages. It blows the mind. Thanks. Thanks for the call. You take care. Tomorrow may may rain, so I'll follow the sun. That's great.

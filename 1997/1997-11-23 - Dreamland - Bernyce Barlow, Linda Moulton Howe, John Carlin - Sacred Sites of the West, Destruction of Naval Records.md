@@ -188,7 +188,7 @@ Okay. Their latest report is if — how low are the Earth's magnetics — we put
 Yes.
 
 [00:34:39] Bernyce Barlow:  
-We are about 1 to 1.5 right now. And when we hit the lowest —
+We are about 1 to 1.5 right now. And when we hit the lowest-
 
 [00:34:45] Art Bell:  
 Excuse me. I really — I had a guest on who said exactly what you've just said recently.
@@ -212,7 +212,7 @@ That'll be fine.
 Yeah. And there's also a group that's out of England that is doing some real close research and has been since the early '80s. And, you know, it's not that difficult to really see the changes — the Earth changes just for yourself. There are certain types of equipment that isn't too expensive that you can take out to a site and actually monitor that site. And check out the — maybe not the exact statistics but definitely can measure the magnetism.
 
 [00:35:56] Art Bell:  
-I could understand, for example, if you were to go to an area where there was volcanic action, there would be no question about it. There's magma moving under the Earth. There would be magnetic disturbance that would be observable, measurable. But if you go to an area that is simply —
+I could understand, for example, if you were to go to an area where there was volcanic action, there would be no question about it. There's magma moving under the Earth. There would be magnetic disturbance that would be observable, measurable. But if you go to an area that is simply-
 
 [00:36:16] Bernyce Barlow:  
 Flat.

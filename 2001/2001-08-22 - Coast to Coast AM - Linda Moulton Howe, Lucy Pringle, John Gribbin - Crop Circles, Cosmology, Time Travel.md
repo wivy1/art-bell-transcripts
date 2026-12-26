@@ -2415,13 +2415,13 @@ Yes.
 With your back, but anyway, about the little boy, the picture that was on your website with the black mask on the little boy.
 
 [03:07:37] Art Bell:  
-Oh, I must tell you, ma'am, I received an email—
+Oh, I must tell you, ma'am, I received an email-
 
 [03:07:41] Caller 24 (Rhonda):  
 That's what I wanted to know.
 
 [03:07:43] Art Bell:  
-from another lady—
+from another lady-
 
 [03:07:45] Caller 24 (Rhonda):  
 Uh huh.

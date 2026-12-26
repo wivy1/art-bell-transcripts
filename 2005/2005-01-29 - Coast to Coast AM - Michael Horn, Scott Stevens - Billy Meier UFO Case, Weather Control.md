@@ -1859,7 +1859,7 @@ But, I mean, whether you believe it or not is irrelevant.
 When you really lay this on somebody, it's pretty seriously convincing. Let me put it that way. I hope a lot of the audience that's going to call in in the next hour has had an opportunity to look at these websites or this website and these photographs. Really, it's odd.
 
 [02:06:33] Scott Stevens:  
-And what took me so long to come out is that when you visit the other weather modification sites and with the anomalies, there just isn't the understanding of the meteorology, those processes, meteorology behind it, so the terminology is bad, the assumptions are bad, and that's probably what took me the two or three years to say—
+And what took me so long to come out is that when you visit the other weather modification sites and with the anomalies, there just isn't the understanding of the meteorology, those processes, meteorology behind it, so the terminology is bad, the assumptions are bad, and that's probably what took me the two or three years to say-
 
 [02:06:53] Art Bell:  
 All right, Scott, let's bring it all together.

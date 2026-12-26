@@ -1823,7 +1823,7 @@ Well, again, again, depends upon whether we're talking about our research in min
 Oh, I can believe that.
 
 [02:49:22] Gary E. Schwartz:  
-Good, and—
+Good, and-
 
 [02:49:22] Art Bell:  
 Oh, sure.

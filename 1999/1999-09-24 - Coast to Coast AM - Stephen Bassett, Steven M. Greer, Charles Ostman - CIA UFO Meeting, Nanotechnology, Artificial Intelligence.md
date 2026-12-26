@@ -1636,7 +1636,7 @@ Oh, you're kidding?
 Absolutely. I don't know. I just got a updated page or something. They process their data once a day at night, I guess maybe early evening.
 
 [02:51:25] Art Bell:  
-All right, well I'm still showing—
+All right, well I'm still showing-
 
 [02:51:27] Caller 4:  
 And I'm looking at the newly updated Join Art Team—
@@ -2106,7 +2106,7 @@ No, I don't think that their interests are the interests of the population of th
 Now, yeah, but their interests are the interests of people of the United States.
 
 [03:14:51] Caller 12:  
-They certainly are not the interest of the 99% of the population of this country who have no interest in capturing these—
+They certainly are not the interest of the 99% of the population of this country who have no interest in capturing these-
 
 [03:14:57] Art Bell:  
 Well, yeah, but that's ... isn't that your choice? Wait a minute now, wait a minute now, that's your choice. You can go invest or not.

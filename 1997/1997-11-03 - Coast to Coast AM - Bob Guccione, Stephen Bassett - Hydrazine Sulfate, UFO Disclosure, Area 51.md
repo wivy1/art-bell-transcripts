@@ -1328,7 +1328,7 @@ They basically brought his practice, his briefs, his records, his documents unde
 No, we're talking about a threat of a threat of jail.
 
 [02:28:53] Stephen Bassett:  
-For the last year and a half, he has had to then prosecute the case under that onus. His practice is still sealed. They also threatened to come down and take his briefs. They they said and they then said publicly in several newspapers that they never did that, but pretty sure that they did. At least it seems like the writers of these articles said that he did. Now I would like to point out—
+For the last year and a half, he has had to then prosecute the case under that onus. His practice is still sealed. They also threatened to come down and take his briefs. They they said and they then said publicly in several newspapers that they never did that, but pretty sure that they did. At least it seems like the writers of these articles said that he did. Now I would like to point out-
 
 [02:29:14] Art Bell:  
 This is a pretty rough road for a guy doing pro bono work.
@@ -1337,10 +1337,10 @@ This is a pretty rough road for a guy doing pro bono work.
 Everything, everything. But before I go forward, let me point out that everything I am telling you is public domain information. It is taken from articles on this, which I have an extensive. I have all the articles back on this. If anybody wants these, they can contact me again at paradigmrg@aol.com.
 
 [02:29:35] Art Bell:  
-Why do you—
+Why do you-
 
 [02:29:35] Stephen Bassett:  
-I'll be happy to send—
+I'll be happy to send-
 
 [02:29:36] Art Bell:  
 Why do you feel necessary to say that?
@@ -1394,7 +1394,7 @@ Yeah.
 Well, I don't know about a real Men in Black type situation, but obviously, if he got some extracurricular type threats, they had to come from some sort of organization.
 
 [02:32:49] Stephen Bassett:  
-I have no idea. Absolutely none. I, I, I, I have—
+I have no idea. Absolutely none. I, I, I, I have-
 
 [02:32:52] Art Bell:  
 I had to ask. I had to ask.

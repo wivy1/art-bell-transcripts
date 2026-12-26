@@ -17,7 +17,7 @@ Hi, Art. I think that you've just got to stop with this antichrist stuff. It's j
 Think so?
 
 [00:30:59] Caller 1 (Mark Russell Bell):  
-And I tried to talk to Barbara and John Hogue about this — but it's a metaphor. Therefore anyone —
+And I tried to talk to Barbara and John Hogue about this — but it's a metaphor. Therefore anyone-
 
 [00:31:07] Art Bell:  
 You know something I wondered about a lot and you might have some comment on this for me, alright? It was about a year ago. I was playing this. I wonder if you remember it. Do you know what that is?
@@ -65,7 +65,7 @@ Yeah, that's right.
 You're absolutely right. I'm not.
 
 [00:32:04] Caller 1 (Mark Russell Bell):  
-But —
+But-
 
 [00:32:05] Art Bell:  
 But you mean — even I know that.
@@ -77,13 +77,13 @@ Well —
 It's the apocalypse. The horsemen.
 
 [00:32:11] Caller 1 (Mark Russell Bell):  
-Well I've always thought —
+Well I've always thought-
 
 [00:32:13] Art Bell:  
 Concrete walls crumbling, homes and businesses coming down. Basically — the end of the world.
 
 [00:32:19] Caller 1 (Mark Russell Bell):  
-Well I think of it in terms of a metaphor so I think that we're all —
+Well I think of it in terms of a metaphor so I think that we're all-
 
 [00:32:26] Art Bell:  
 You don't need a metaphor for that. So, see, I was wondering some time ago when they're actually playing Gabe's horn like that might in itself be a social metaphor inserted into the public consciousness.
@@ -101,13 +101,13 @@ Are you confusing Gabriel and Michael?
 I might be. But Gabe was an angel.
 
 [00:32:52] Caller 1 (Mark Russell Bell):  
-So was Michael. And a lot of —
+So was Michael. And a lot of-
 
 [00:32:55] Art Bell:  
 So was Michael? I'm pretty sure it was Gabe's horn.
 
 [00:32:59] Caller 1 (Mark Russell Bell):  
-A lot of the archangel —
+A lot of the archangel-
 
 [00:33:01] Art Bell:  
 No, that was Gabe's horn.
@@ -149,7 +149,7 @@ Yes. 99 AM.
 Way to do it.
 
 [00:33:58] Caller 2 (Lee):  
-I don't know how much power we put out here but —
+I don't know how much power we put out here but-
 
 [00:34:02] Art Bell:  
 Enough for you to be hearing.
@@ -170,7 +170,7 @@ Yes.
 And that meaning being the end of the world? As I understand it, that's just the beginning of a new world.
 
 [00:34:32] Art Bell:  
-Or beginning of the end. I mean a lot of people —
+Or beginning of the end. I mean a lot of people-
 
 [00:34:36] Caller 2 (Lee):  
 Right. The end of the way we're living now and —

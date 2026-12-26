@@ -2546,7 +2546,7 @@ Since you asked, I mean, I wasn't going to say anything about this, but there ha
 You're a gentleman and a scholar, right?
 
 [02:58:33] Art Bell:  
-Well, you're—
+Well, you're-
 
 [02:58:34] Caller 17:  
 I won't tell anybody that.
@@ -3158,7 +3158,7 @@ There's a volcano under water off the Oregon coast, so we're looking at some ser
 Now let's see. This bulge is nine to twelve miles across, and presently they say about 4 inches high. That's a big bulge.
 
 [03:30:41] Caller 25 (Christopher):  
-Oh, that's—that's—that's a huge—
+Oh, that's—that's—that's a huge-
 
 [03:30:44] Art Bell:  
 Yeah. And were it to let go, which, by the way, they're not saying they think it will do, but they are concerned. They call it. Well, let's see. "There's nothing as striking as this one," said Scott. "This is quite a prominent uplift." But he goes on to say, "Nothing right now that makes us think there's an imminent danger of eruption." Usually, these are the kinds of things that are said about a day or two before it lets go.

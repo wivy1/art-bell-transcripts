@@ -371,10 +371,10 @@ No, it's this is the last you might say, Ragnarok or Armageddon. This is the las
 And we become pure spirit beings.
 
 [00:28:18] Wendy Lockwood:  
-Well, yes, you want to call them that. We just, we won't be—
+Well, yes, you want to call them that. We just, we won't be-
 
 [00:28:21] Art Bell:  
-Or do we just—
+Or do we just-
 
 [00:28:23] Wendy Lockwood:  
 We won't be hampered by these dark forces that we want to call them dark forces. It's all science, really, that are here to constantly cut us off at the pass all the time. We don't have a chance to advance, or we've seen this. We see we see the aliens coming in with very high technology, and they're not letting us have a bit of it. They're holding on to it like with white knuckles because it's a power thing; it's all part of the same great agenda, so to speak.
@@ -395,10 +395,10 @@ Well, we have about two years at the very very most before the great finale will
 Right.
 
 [00:29:46] Wendy Lockwood:  
-He doesn't like us, and so there's going to be a combination of allies between Mars, certain of the negative aliens. Most of the so-called quote-unquote aliens are from this Earth and from underground. They're coming to the surface from underground, but there's there are others that are coming from other outer space and—
+He doesn't like us, and so there's going to be a combination of allies between Mars, certain of the negative aliens. Most of the so-called quote-unquote aliens are from this Earth and from underground. They're coming to the surface from underground, but there's there are others that are coming from other outer space and-
 
 [00:30:08] Art Bell:  
-So there is a—
+So there is a-
 
 [00:30:09] Wendy Lockwood:  
 other dimensions.
@@ -593,7 +593,7 @@ I'm sorry. What?
 It was a wonderful book.
 
 [00:46:43] Caller 2 (Bruce):  
-Oh, it was wonderful. It—
+Oh, it was wonderful. It-
 
 [00:46:46] Art Bell:  
 Okay, Bruce. Anything else?

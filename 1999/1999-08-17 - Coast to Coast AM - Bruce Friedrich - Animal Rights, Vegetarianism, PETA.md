@@ -264,7 +264,7 @@ You're kidding.
 And I got to meet him.
 
 [00:28:14] Art Bell:  
-You got to—
+You got to-
 
 [00:28:14] Caller 3 (Lynne):  
 Got his autograph.
@@ -3103,7 +3103,7 @@ Well, a couple things. First off, I sent you a CD a couple weeks ago by artist b
 I have it. It's in a pile. I'm doing a lot of music work here.
 
 [03:00:31] Caller 14 (Scott):  
-Okay, and also, well, you know, great show with the vegan tonight. One of the things I would have liked to ask him, I guess I'll just throw it out there now, was it seemed to me that he thinks that humans are better adapted at consuming and digesting plant matter than—
+Okay, and also, well, you know, great show with the vegan tonight. One of the things I would have liked to ask him, I guess I'll just throw it out there now, was it seemed to me that he thinks that humans are better adapted at consuming and digesting plant matter than-
 
 [03:00:50] Art Bell:  
 Yeah, he would make the argument that's true, and there is some there's some horrid statistic that I heard once that human beings have like so many pounds of undigested beef or something or another in their intestinal tract, or I don't know what it is. Ah,
@@ -3325,7 +3325,7 @@ But meat tastes so darn good.
 That's right.
 
 [03:11:02] Caller 18:  
-And not only that, what I wanted to bring up—
+And not only that, what I wanted to bring up-
 
 [03:11:05] Art Bell:  
 It's also good for you, no matter what.
@@ -3358,7 +3358,7 @@ You bet they do.
 They get some color. But what I wanted to ask him, what I really wanted to ask him when he was on, was, what if he got his wish? What if he got his wish that, say, tomorrow morning, when everybody woke up, we were going to be these vegetarians?
 
 [03:11:51] Art Bell:  
-Well, you know what? Do you—do you remember what they did—
+Well, you know what? Do you—do you remember what they did-
 
 [03:11:52] Caller 18:  
 And, um, what would happen with all these animals?
@@ -3775,7 +3775,7 @@ In the world of vampires, AB, like you have, AB negative, you said?
 AB negative.
 
 [03:30:41] Art Bell:  
-Right, yeah. Oh, that is considered an absolute—
+Right, yeah. Oh, that is considered an absolute-
 
 [03:30:45] Caller 23:  
 Delicacy?

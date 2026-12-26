@@ -377,7 +377,7 @@ We're very curious about Europa in this dimension, thinking it might have some f
 Well, this is. I don't know quite how to explain it. This dimension, this dimension's probably it's fairly dangerous to go to.
 
 [00:15:40] Art Bell:  
-The one we're in. You're talking about the one—
+The one we're in. You're talking about the one-
 
 [00:15:42] Caller 2 (Robert):  
 Yes, yes, the one that we're in currently, Senator. Yes.

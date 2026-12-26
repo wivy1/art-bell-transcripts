@@ -2513,7 +2513,7 @@ $750, and I was able to buy it right from the Canadian Tire, which is my equival
 And so this is - it's solar panels plus what?
 
 [02:26:22] Caller 11:  
-Well, the solar panels come individually. The solar panels actually, this setup comes with conventional plug-ins, as well as plug-ins—
+Well, the solar panels come individually. The solar panels actually, this setup comes with conventional plug-ins, as well as plug-ins-
 
 [02:26:32] Art Bell:  
 Okay, okay. What is it? Hold it. Slow down. Stop. The solar panels plus what device?

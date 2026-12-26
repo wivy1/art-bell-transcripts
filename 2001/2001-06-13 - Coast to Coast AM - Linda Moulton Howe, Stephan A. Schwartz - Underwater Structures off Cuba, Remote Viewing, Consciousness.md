@@ -2143,7 +2143,7 @@ Right.
 Right. And believe it or not, they Jimmy could also take form and take shape into human bodies. I actually met him. I wanted my parents managed an apartment complex. We had the only key to a jacuzzi. I told him, "Well, if I'm going to meet him, I'm going to meet him somewhere where I know you're not putting me on." We locked all the doors, and lo and behold, 20 minutes later, a man walks in and introduces himself to me. We never left the room, and when he left, no doors were ever opened, so forth and so on. My cousin, by the time he was 14 years old, could speak eight languages fluently, including all the Chinese dialect.
 
 [02:49:19] Art Bell:  
-Crazy like a f—
+Crazy like a f-
 
 [02:49:20] Caller 12 (Steve):  
 I'm sorry?
@@ -2182,7 +2182,7 @@ Okay.
 All right.
 
 [02:50:11] Caller 12 (Steve):  
-I'd be very interested and, uh—
+I'd be very interested and, uh-
 
 [02:50:12] Art Bell:  
 All right.

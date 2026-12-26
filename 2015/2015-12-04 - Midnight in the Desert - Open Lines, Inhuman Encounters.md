@@ -1651,7 +1651,7 @@ So we went to the grocery store, and we were in the dairy aisle, and I was looki
 Wow!
 
 [01:37:33] Caller 17:  
-So she's starting to get really hysterical. So finally, I'm like, I gotta get her out of here. So I start walking her past the registers, and she is like crying hysterically. I'm like starting to get embarrassed, but I get her to the car. I look back because she keeps crying. As soon as we got there, she just let out a big cry and said, "He's still looking at me and all this." And I turn around, and this gives me chills. I saw this. It was a guy. He was he couldn't have been five foot tall, but he had the most grotesque face I had ever seen in my life, and but he had the these I don't know, I guess I would say—
+So she's starting to get really hysterical. So finally, I'm like, I gotta get her out of here. So I start walking her past the registers, and she is like crying hysterically. I'm like starting to get embarrassed, but I get her to the car. I look back because she keeps crying. As soon as we got there, she just let out a big cry and said, "He's still looking at me and all this." And I turn around, and this gives me chills. I saw this. It was a guy. He was he couldn't have been five foot tall, but he had the most grotesque face I had ever seen in my life, and but he had the these I don't know, I guess I would say-
 
 [01:38:17] Art Bell:  
 This is when you're in the car with your aunt. Is that correct?

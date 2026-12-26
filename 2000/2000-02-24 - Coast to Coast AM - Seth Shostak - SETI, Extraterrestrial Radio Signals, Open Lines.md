@@ -2495,7 +2495,7 @@ Next thing that's going to happen, of course, is that everybody who's got an ant
 Yeah, I suppose.
 
 [02:50:27] Seth Shostak:  
-Okay. And people with backyard satellite dishes and the ability to build a transmitter the way you can—
+Okay. And people with backyard satellite dishes and the ability to build a transmitter the way you can-
 
 [02:50:32] Art Bell:  
 That's right.
@@ -2768,7 +2768,7 @@ And they'll hear things that are much, much fainter than you could ever hear wit
 What was that?
 
 [03:12:22] Seth Shostak:  
-I think that was over in the telescope control here around the corner. Yeah, it has something to do with the telescope drive here. The operators, I, I could go up and look, but I'd have to leave the—
+I think that was over in the telescope control here around the corner. Yeah, it has something to do with the telescope drive here. The operators, I, I could go up and look, but I'd have to leave the-
 
 [03:12:31] Art Bell:  
 No, no, no, no. That's right.

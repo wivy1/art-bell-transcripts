@@ -2210,10 +2210,10 @@ I wanted to say one more thing.
 Yes.
 
 [03:26:11] Caller 11:  
-I think it'd be neat to have like on the A and E or one of the channels, like a brand new documentary on UFOs, because there are like—
+I think it'd be neat to have like on the A and E or one of the channels, like a brand new documentary on UFOs, because there are like-
 
 [03:26:22] Art Bell:  
-Well, you oughta—
+Well, you oughta-
 
 [03:26:23] Caller 11:  
 They run the old ones over and over for the last 10 years.

@@ -1073,10 +1073,10 @@ A little bit too much too fast.
 Well, all right. The idea of cosmic engineering that those who cosmic engineer would not want to let the power, the energy being released by a star, lose it. So you'd want to spread the matter out, which was eventually available to you, maybe in the form of planets, spread it out in a very thin, uh, but wide area, uh, uh, energy absorbers and users, rather than let it go by. Now the evidence that Professor Peterson pointed out was that of such things, then you'd have the glow, the dim glow of the, uh, large sphere of these energy using, surface-using, uh, uh, operations, the cosmic engineered ones, rather than just having the matter concentrated so tiny and losing most of it, and so you might be able to see evidence that such is going on. I say if there is such going on, and evolution is going there, and you want to send the specs, so to speak, of how to do this around, uh, you would send that specs by giving operational definitions of how to make things through a choice of one in four, choice of one in four, choice of one in four. Triplets, say, and do it that way, and use Walsh waves
 
 [02:19:50] Art Bell:  
-All right, Doctor. Doctor, you've sa—
+All right, Doctor. Doctor, you've sa-
 
 [02:19:52] Caller 3:  
-rather than sine waves because they're—
+rather than sine waves because they're-
 
 [02:19:53] Art Bell:  
 Yes, Doctor. Excuse me, Doctor. You, you, Doctor.

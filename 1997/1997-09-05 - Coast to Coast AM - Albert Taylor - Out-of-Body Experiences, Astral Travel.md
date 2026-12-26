@@ -497,7 +497,7 @@ Well, I seem to recall in a, I think it was a Star Trek, the way they had sex wa
 Right, right. And you have to think about what we really are, and people have sexual experiences and even orgasms during the sleep process, and that's without physically moving of any movement of any sort. So we have to really think about what really is it and what drives it, and where does it come from, and where is it centered? And I think, through all my understanding and limited research in the area, that it has very, very little to do with the physical. It's definitely, I'd say, 80 to 90% a mental experience.
 
 [00:56:33] Art Bell:  
-Well, I always wondered, in my limited physical way, about an afterlife. How could an afterlife be heaven if there were not women there? If there was no sex there? If they didn't have good beer? If there wasn't radio? You know, all the things that I enjoy and love. If they were gone, and all I did was float around on some stupid cloud somewhere—
+Well, I always wondered, in my limited physical way, about an afterlife. How could an afterlife be heaven if there were not women there? If there was no sex there? If they didn't have good beer? If there wasn't radio? You know, all the things that I enjoy and love. If they were gone, and all I did was float around on some stupid cloud somewhere-
 
 [00:56:59] Albert Taylor:  
 Playing a harp all day long.

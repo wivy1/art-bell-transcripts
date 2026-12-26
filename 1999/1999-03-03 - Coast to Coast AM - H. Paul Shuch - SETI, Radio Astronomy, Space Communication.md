@@ -2134,7 +2134,7 @@ Raise orchids.
 Now the other reason he's there is because as a writer, he has the luxury of being able to live anywhere, as long as he can reach his agent in New York and his brother in England. It doesn't matter where he lives, and the technology that he helped to invent has made that kind of communication possible.
 
 [02:50:09] Art Bell:  
-All right, doctor. Listen, I've got one more hour and a million people who want to ask you questions. Can you—
+All right, doctor. Listen, I've got one more hour and a million people who want to ask you questions. Can you-
 
 [02:50:13] H. Paul Shuch:  
 Great, I look forward to answering them.

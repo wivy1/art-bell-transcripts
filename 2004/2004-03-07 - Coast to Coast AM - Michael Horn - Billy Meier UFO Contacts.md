@@ -1508,7 +1508,7 @@ I think that when someone's going to say, "Well, this isn't good enough," and th
 Oh, they'll never be happy.
 
 [02:07:10] Michael Horn:  
-They'll never be happy. So—
+They'll never be happy. So-
 
 [02:07:11] Art Bell:  
 But it doesn't matter. Why not go after some negatives anyway?

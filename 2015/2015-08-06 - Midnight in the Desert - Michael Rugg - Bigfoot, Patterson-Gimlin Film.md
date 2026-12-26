@@ -742,13 +742,13 @@ No, no, I was just going to say the Patterson film is pretty much regarded as yo
 100%.
 
 [00:59:16] Art Bell:  
-All right. Did you hear me read the story at the beginning of the program about—
+All right. Did you hear me read the story at the beginning of the program about-
 
 [00:59:21] Michael Rugg:  
 Yeah.
 
 [00:59:22] Art Bell:  
-—the observation of a third person in the Patterson film?
+-the observation of a third person in the Patterson film?
 
 [00:59:25] Michael Rugg:  
 Yeah. You know, I've heard stories like this over the years. There have been stories put up where they show a bunch of men at the films, you know, in the mountains prior to Patterson being there, and they claim that there was a murder, a mass murder, and all these people buried the Sasquatch. There's been all kinds of wild and crazy stories told about that thing. But I can tell you this: if you get a book written by Bill Munns, which was just put out at the end of last year, it's the result of many years of work that he's done on the Patterson film, and Bill Munns has 30 years' experience in Hollywood as an artist, a makeup artist, and what have you. And he has designed and built costumes for movies, monsters.

@@ -455,7 +455,7 @@ Well, it's very simple. All the components are there. We had some oranges and we
 Yeah, lots of that.
 
 [00:47:14] Merle Haggard:  
-Yeah, so we just let it kind of, you know, the cheap way of making what we called eight-day beer. And it really wasn't all that big a sin, I don't think. We were playing guitars down in the yard, drinking this homemade beer, and we just got a little too much of it and uh right up on the uh shelf up there but it was the thing that scared the hell out of me when I looked around and really seen whoever was sitting among and where I was at, and how old I was and, uh—
+Yeah, so we just let it kind of, you know, the cheap way of making what we called eight-day beer. And it really wasn't all that big a sin, I don't think. We were playing guitars down in the yard, drinking this homemade beer, and we just got a little too much of it and uh right up on the uh shelf up there but it was the thing that scared the hell out of me when I looked around and really seen whoever was sitting among and where I was at, and how old I was and, uh-
 
 [00:47:50] Art Bell:  
 That was some kind of, uh, what was that officially? Isolation?

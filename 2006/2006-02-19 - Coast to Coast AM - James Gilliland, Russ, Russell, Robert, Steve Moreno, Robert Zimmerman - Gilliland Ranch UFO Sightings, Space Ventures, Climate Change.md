@@ -1633,7 +1633,7 @@ West of the Rockies. You're on the air with Robert Zimmerman.
 Hi, Art. Thank you for being a voice of reason on the issue of global climate change. I think it is entirely irresponsible and utterly outrageous that Mr. Zimmerman could state that the world scientific community is divided on the issue of whether or not humanity is contributing to the rise in global temperatures. Let me cite my source. Would you not agree that the National Academy of Sciences is the most esteemed body of scientific scholars in the world?
 
 [02:09:18] Robert Zimmerman:  
-If you're referring to the National Academy report that came out about, I mean, maybe it's now four years ago on the issue of global warming. I've read that report and—
+If you're referring to the National Academy report that came out about, I mean, maybe it's now four years ago on the issue of global warming. I've read that report and-
 
 [02:09:27] Caller 9:  
 Subsequent reports, and those reports are very clear in stating that it is a consequence of human activity.

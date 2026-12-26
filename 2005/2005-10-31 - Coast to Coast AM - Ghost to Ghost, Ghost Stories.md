@@ -835,7 +835,7 @@ Because he had responded on numerous occasions with this situation. Well, I told
 So you were driven from the house.
 
 [00:46:14] Caller 8 (Peggy):  
-Yes, I was driven from the house. That house would be like an icebox in the middle of summer. Just the one room. And I could always—
+Yes, I was driven from the house. That house would be like an icebox in the middle of summer. Just the one room. And I could always-
 
 [00:46:26] Art Bell:  
 I mean, this is something you must have talked over with your husband.

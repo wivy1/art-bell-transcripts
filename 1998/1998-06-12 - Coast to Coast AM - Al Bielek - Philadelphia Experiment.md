@@ -923,7 +923,7 @@ They could see through binoculars that there were serious problems. They sent a 
 Now there were some who went overboard, who were simply never heard from again anywhere, anytime?
 
 [01:09:31] Al Bielek:  
-Not to our knowledge. There were rumors. I knew of two that jumped overboard, and they disintegrated and disappeared. There were actually four who jumped overboard, other than Duncan and myself, and nothing has ever been heard of them. I presume that—
+Not to our knowledge. There were rumors. I knew of two that jumped overboard, and they disintegrated and disappeared. There were actually four who jumped overboard, other than Duncan and myself, and nothing has ever been heard of them. I presume that-
 
 [01:09:47] Art Bell:  
 What do you—why do you presume that?

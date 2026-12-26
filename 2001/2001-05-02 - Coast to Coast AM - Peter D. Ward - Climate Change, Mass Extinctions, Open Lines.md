@@ -1979,7 +1979,7 @@ Oh, he is indeed. Bill Calvin's tremendous.
 And, uh, he’s—he wrote a book called The Ascent of Mind, all about humans expanding their brain power after the ice ages.
 
 [02:46:04] Peter D. Ward:  
-Yep. No, he's just—
+Yep. No, he's just-
 
 [02:46:05] Art Bell:  
 All right, uh, perhaps you can put a word in for me, Professor.

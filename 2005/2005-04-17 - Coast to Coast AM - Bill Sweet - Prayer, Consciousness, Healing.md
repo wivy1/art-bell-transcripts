@@ -870,7 +870,7 @@ Yeah.
 Wow.
 
 [01:38:49] Bill Sweet:  
-And the point involved is that they didn't want to get the store where they bought the guns in trouble, so they went in a completely different direction out of a county. And it's very strange why they would go to such extreme. There were, there was, there's a whole list of things. One is that there might have been a threat against Spindrift, and that there is the perceived thing that a person is a quack if he prays for people, and—
+And the point involved is that they didn't want to get the store where they bought the guns in trouble, so they went in a completely different direction out of a county. And it's very strange why they would go to such extreme. There were, there was, there's a whole list of things. One is that there might have been a threat against Spindrift, and that there is the perceived thing that a person is a quack if he prays for people, and-
 
 [01:39:26] Art Bell:  
 Yeah, but this was nothing new. I mean, there was this intense, perhaps hatred of what Spindrift was doing.

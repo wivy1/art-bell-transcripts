@@ -430,7 +430,7 @@ The way things are going, I should predict the year of the virus. But I think th
 Another UFO what?
 
 [00:30:19] Caller 6:  
-Cult in April that—
+Cult in April that-
 
 [00:30:22] Art Bell:  
 As a matter of fact, there already is one.

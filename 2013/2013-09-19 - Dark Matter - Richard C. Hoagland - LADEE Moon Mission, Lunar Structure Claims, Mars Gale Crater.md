@@ -3065,7 +3065,7 @@ Richard. You don't have the frame number, do you?
 Not handy. I could. We have a break. I can go look.
 
 [03:07:36] Art Bell:  
-We'll have one more break. I don't know if—
+We'll have one more break. I don't know if-
 
 [03:07:39] Caller 15:  
 Okay, well, that's okay. I appreciate that information, and it's one thing sure that was not artificial, whatever it is, and I mean-

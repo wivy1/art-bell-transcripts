@@ -1415,7 +1415,7 @@ All right.
 That's right.
 
 [02:36:40] Stephen Bassett:  
-Now, Erskine Payton, I don't know very well. I had one encounter with him; it wasn't particularly pleasant. I don't think he knows much about the field, as near as I can tell. Mr. Motzer, I've had one encounter with. He approached me right after the news conference I presented for—
+Now, Erskine Payton, I don't know very well. I had one encounter with him; it wasn't particularly pleasant. I don't think he knows much about the field, as near as I can tell. Mr. Motzer, I've had one encounter with. He approached me right after the news conference I presented for-
 
 [02:36:52] Art Bell:  
 Mm.

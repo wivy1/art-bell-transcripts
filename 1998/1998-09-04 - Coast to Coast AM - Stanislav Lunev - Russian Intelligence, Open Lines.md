@@ -2375,7 +2375,7 @@ Other than that, I have nothing to offer other than.
 Okay, well then, simply contact me and arrange to have her contact me somehow. That's what you have to do. If that's the limit of what you have to offer, 2017, you want to hear about changes? Listen to Dreamland coming up Sunday. We talk about the Mayan calendar. 2012. You want to talk about changes? Tune in Sunday. East of the Rockies, you're on the air. Hi.
 
 [03:19:33] Caller 21:  
-Yeah, hi, Art. I called earlier on the other Stan thing. Could I—
+Yeah, hi, Art. I called earlier on the other Stan thing. Could I-
 
 [03:19:37] Art Bell:  
 No, you can't. Okay, I only. I appreciate the call. One call per customer per night. That's the rule. West of the Rockies, you're on the air. Hi. Going once, going twice, gone. International line, you're on the air. Good morning.
@@ -2555,7 +2555,7 @@ Why didn't they show it at that time?
 Well, because it happened. Because it was unavoidable. Because it was unavoidable. There they were over the Capitol. But look, consider.
 
 [03:28:56] Caller 25:  
-Have you seen those—
+Have you seen those-
 
 [03:28:57] Art Bell:  
 Yeah. Yes, I have.

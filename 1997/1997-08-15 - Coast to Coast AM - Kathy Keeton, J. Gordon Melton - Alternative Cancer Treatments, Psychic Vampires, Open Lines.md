@@ -1073,7 +1073,7 @@ I trade the S&P 500 index, so I'm constantly watching the market. And I think th
 I'm not sure it's a correction yet. You probably heard me on the air. I think that any little negative piece of news, though, will bring it on. This is it was very volatile. If you watched it, you know, over the last week, you know how volatile it was.
 
 [00:52:08] Caller 11 (Mike):  
-Yes, and it is true. As opposed to, let's say, two months ago, where the market basically would blow off any negative news and rally on any positive news. Right. Ever since really the beginning of the UPS strike, I say we kind of gone into a new phase where the market's going to correct on any bad news, and it's basically going to remain flat on any good news until that strike is resolved. And the reason being—
+Yes, and it is true. As opposed to, let's say, two months ago, where the market basically would blow off any negative news and rally on any positive news. Right. Ever since really the beginning of the UPS strike, I say we kind of gone into a new phase where the market's going to correct on any bad news, and it's basically going to remain flat on any good news until that strike is resolved. And the reason being-
 
 [00:52:38] Art Bell:  
 Boy, do I agree. And nobody, none of the commentators, the market commentators, are mentioning the UPS strike in connection with the market volatility at all. Isn't that strange?
@@ -1085,7 +1085,7 @@ It is strange, and you know the effect that it's going to have on the market won
 Well, all things considered, to me it is better, as I've said, getting out at the top and getting in at the bottom of any correction.
 
 [00:54:19] Caller 11 (Mike):  
-Yeah, and you certainly did that. I'm amazed that you got out Sunday. I personally felt it was going to correct because of the strike. And another thing—
+Yeah, and you certainly did that. I'm amazed that you got out Sunday. I personally felt it was going to correct because of the strike. And another thing-
 
 [00:54:27] Art Bell:  
 Believe me, I did it against the advice, the best advice of my financial advisor.

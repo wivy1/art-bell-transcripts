@@ -296,7 +296,7 @@ Yeah.
 That you can't explain by means of weird rock types.
 
 [00:23:02] Art Bell:  
-All right. Well, you probably are going to be—
+All right. Well, you probably are going to be-
 
 [00:23:03] Richard C. Hoagland:  
 I'd love to see real color shots of Cydonia to see what's down there.

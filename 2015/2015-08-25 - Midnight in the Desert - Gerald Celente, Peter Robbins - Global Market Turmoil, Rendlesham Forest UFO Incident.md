@@ -1080,7 +1080,7 @@ Okay. So, what did Charles say that is so bad?
 Yeah. For the last half hour of his talk, he simply switched gears, and he directed every comment, dozens and dozens of data points, at my co-author Larry Warren, who is the whistleblower? Who is the person that broke this case wide open, made it the situation happen that it went totally worldwide in October of 1983.
 
 [01:37:00] Art Bell:  
-Comments of what—
+Comments of what-
 
 [01:37:01] Peter Robbins:  
 Anybody can bear that out.

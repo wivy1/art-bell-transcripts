@@ -1660,7 +1660,7 @@ Yes.
 Dying, and he says, and I'm like, oh, upset because I'm not there to help, or I feel like I should be doing something, and of course, I can't get away because we're in the middle of this film thing, and he says, it's okay, honey. Everything's going to be all right. He goes, don't trust the aliens. This is my dad, you know, like Mr. Straight, and I'm like, okay, Dad, I know. I never have trusted him, you know. And I, my first sighting of a weird flying saucer type thing, I guess, was when I was 14 in Alaska. You know, that happened. I've seen other things. I've seen interdimensional beings. I've seen winged demons. I've seen all kinds of weird stuff. But I can tell you one thing: Zeph is a healer, and I knew that when I first met him. And now, more and more, I'm seeing that come to pass with a lot of people being blessed by what he does. He could read the phone book to somebody, and you know something will happen.
 
 [02:15:24] Art Bell:  
-All right, listen. I want to thank you for coming on the phone. Go ahead and hand it—
+All right, listen. I want to thank you for coming on the phone. Go ahead and hand it-
 
 [02:15:27] Caller 12 (Trish):  
 Well, it's great to talk to you, Art.

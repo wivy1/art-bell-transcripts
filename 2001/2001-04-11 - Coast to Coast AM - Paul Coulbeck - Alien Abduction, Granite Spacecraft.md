@@ -3251,7 +3251,7 @@ In other words, does any of this mesh with? I don't even know what your religion
 I believe in God, and yes, I would say I'm a religious person.
 
 [03:06:11] Art Bell:  
-Do you make biblical connections with what Daniel H is doing? And—
+Do you make biblical connections with what Daniel H is doing? And-
 
 [03:06:18] Paul Coulbeck:  
 Well, I found it interesting. He brought up a couple of ideas, like wheels within wheels. I hadn't even thought of anything like that. That was interesting, but there are other effects that they have told us that are going to be coming because of these shifts in magnetic fields and electrical fields and things that they said there would begin to be insanities on the earth, and that about that, you know-
@@ -3398,13 +3398,13 @@ Would they want to come? Yeah.
 Yeah, yeah. Are there any? Are there even any rumors since the details of the basic design of this engine has been known for a while, even though we've never seen pictures like this? But anyway, are there any rumors out there, Paul, about anybody who has successfully run the engine?
 
 [03:12:14] Paul Coulbeck:  
-Not that I'm aware of. But I'm searching for that. But like I said, I mean, if I had one and it started up and it ran and I got to another world—
+Not that I'm aware of. But I'm searching for that. But like I said, I mean, if I had one and it started up and it ran and I got to another world-
 
 [03:12:25] Art Bell:  
 Yes.
 
 [03:12:26] Paul Coulbeck:  
-Um—
+Um-
 
 [03:12:27] Art Bell:  
 You might not come back.
@@ -3542,7 +3542,7 @@ No, I—I, uh, this book came out at the end of 1999.
 So there could be others out there with—with books or information.
 
 [03:22:58] Caller 20 (Bob):  
-Well—
+Well-
 
 [03:22:58] Paul Coulbeck:  
 Could be.

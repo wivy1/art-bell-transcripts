@@ -1171,7 +1171,7 @@ So I'll find myself hovering in a helicopter this time, helping Scotland.
 Funny. I suppose you could put yourself out to the highest bidder.
 
 [01:34:30] Uri Geller:  
-Well, no, I have to—
+Well, no, I have to-
 
 [01:34:31] Art Bell:  
 But that's what you used to do, huh?

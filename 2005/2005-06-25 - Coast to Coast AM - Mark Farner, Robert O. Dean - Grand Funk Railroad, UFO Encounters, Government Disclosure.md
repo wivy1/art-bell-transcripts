@@ -1406,7 +1406,7 @@ Oh yes.
 And you know they simply don't know what the hell they're talking about. They've not done their homework. They really haven't.
 
 [01:22:07] Art Bell:  
-Well, but they see they have done their homework in the sense that they've been educated all their lives about what such a thing would be, and it's not their fault that that's their belief system. It's how they've been educated, literally, Robert. So I mean, they believe that these are devils, and there's a lot of people who believe this, Robert. Not just a few, but—
+Well, but they see they have done their homework in the sense that they've been educated all their lives about what such a thing would be, and it's not their fault that that's their belief system. It's how they've been educated, literally, Robert. So I mean, they believe that these are devils, and there's a lot of people who believe this, Robert. Not just a few, but-
 
 [01:22:33] Robert O. Dean:  
 Oh, I know.

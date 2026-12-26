@@ -1972,7 +1972,7 @@ No, but okay. But this is tying into what the doctors I believe are talking abou
 Well, I'm not sure of the. I'm not grasping the nature of your question.
 
 [02:36:59] Caller 11:  
-Well, are the doctors—
+Well, are the doctors-
 
 [02:37:02] Art Bell:  
 What is the nature of your question? Go ahead and just ask the question straight out.

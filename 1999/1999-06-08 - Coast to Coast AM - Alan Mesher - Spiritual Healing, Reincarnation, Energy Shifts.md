@@ -52,7 +52,7 @@ My first name is Torin.
 And you are from San Fran.
 
 [00:30:26] Caller 1 (Torin):  
-Yes, I am. And—
+Yes, I am. And-
 
 [00:30:26] Art Bell:  
 All right.
@@ -1003,7 +1003,7 @@ That's right.
 Not many, and it's the same with the healing. You can teach a lot of people to do some of it, but it takes a long time and a lot of talent to really to be as good in the healing field as those singers are in their field. So there's a common notion out there that anyone can heal if shown how to, and I'm actually going to start.
 
 [01:37:11] Art Bell:  
-All right, I have got a very serious question for—
+All right, I have got a very serious question for-
 
 [01:37:13] Alan Mesher:  
 Go.
@@ -1300,7 +1300,7 @@ This is Carrie in New York City.
 Hi, Carrie.
 
 [01:55:25] Caller 7 (Carrie):  
-It's quite fortuitous that I finally got through because I've been healed by a healer named Dean Kraft. And I also—
+It's quite fortuitous that I finally got through because I've been healed by a healer named Dean Kraft. And I also-
 
 [01:55:33] Alan Mesher:  
 Oh yeah, he's, uh, from L.A., isn't he?
@@ -1897,7 +1897,7 @@ Good morning.
 Yeah, I've got a real quick question for Art, and then I want to share my experience, and then I have two quick questions for Al.
 
 [02:45:23] Art Bell:  
-That's a lot. So—
+That's a lot. So-
 
 [02:45:24] Caller 13:  
 Uh, do you think I could just do that real quick then?
@@ -2275,7 +2275,7 @@ Wrestler, a professional wrestler, you know.
 Died. Yes. Mm-hmm.
 
 [03:24:04] Caller 20:  
-Yes, I had a dream and a little premonition before that about that incident and then, when it happened—
+Yes, I had a dream and a little premonition before that about that incident and then, when it happened-
 
 [03:24:11] Art Bell:  
 Do you have your radio on, sir?

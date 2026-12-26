@@ -2699,7 +2699,7 @@ Oh, it's just you know we're here. People are entitled to their beliefs.
 Exactly, exactly what I was going to say. We're here as talk radio to allow people to express those kind of beliefs, but I don't buy into it, and obviously you don't either.
 
 [03:28:11] Caller 25:  
-Oh, no. And the guilt. There may be people who do, but I can't make myself believe that there's anything that any woman in any city has done to cause this. And the other comment that I had, and it's nothing against that call, but someone had sort of criticized the mayor of New Orleans. I believe it was mayor earlier about not getting the word out fast enough to be able to—
+Oh, no. And the guilt. There may be people who do, but I can't make myself believe that there's anything that any woman in any city has done to cause this. And the other comment that I had, and it's nothing against that call, but someone had sort of criticized the mayor of New Orleans. I believe it was mayor earlier about not getting the word out fast enough to be able to-
 
 [03:28:38] Art Bell:  
 Well, not making the decision for mandatory fast enough. She was criticizing, yes.

@@ -1094,7 +1094,7 @@ The old days. Rather than bouncing around in a choppy plane, you would float, an
 Would it? Well, there's an interesting question. So at a couple of days to get there, that would mean you'd be traveling at a speed of what, roughly?
 
 [01:30:36] Charles Proser:  
-I don't know. It would take 62,000 divided by two or three days, but—
+I don't know. It would take 62,000 divided by two or three days, but-
 
 [01:30:43] Art Bell:  
 Well, somebody will do the math for us.

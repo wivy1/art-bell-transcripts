@@ -3148,7 +3148,7 @@ Oh, come on! The devil has a sense of humor.
 Yeah, probably very dry.
 
 [02:17:22] Caller 37:  
-Yeah, it's true. Dealing with him is isn't the most pleasant situation in the world. However, uh—
+Yeah, it's true. Dealing with him is isn't the most pleasant situation in the world. However, uh-
 
 [02:17:30] Art Bell:  
 I suspect the devil has a great sense of irony.
@@ -3325,13 +3325,13 @@ You really do.
 Do I sound like I'm kidding?
 
 [02:21:26] Caller 39:  
-I've listened to this show. I've listened to other shows, but I've never heard anybody—
+I've listened to this show. I've listened to other shows, but I've never heard anybody-
 
 [02:21:30] Art Bell:  
 That's right, because nobody has ever done it before.
 
 [02:21:32] Caller 39:  
-—actually, asked to talk to me.
+-actually, asked to talk to me.
 
 [02:21:35] Art Bell:  
 I'm well. I've done a lot of firsts. So I've got you, huh? You really are the you're the real McCoy.
@@ -3478,13 +3478,13 @@ My pure evil comes from. It's going to come from animals, insect, weather, crime
 You're going to turn it all against us.
 
 [02:25:46] Caller 39:  
-Of course. I can't believe that you have a talk show—
+Of course. I can't believe that you have a talk show-
 
 [02:25:54] Art Bell:  
 I do.
 
 [02:25:55] Caller 39:  
-—that actually asks to talk to me.
+-that actually asks to talk to me.
 
 [02:25:58] Art Bell:  
 Well, I, I do.

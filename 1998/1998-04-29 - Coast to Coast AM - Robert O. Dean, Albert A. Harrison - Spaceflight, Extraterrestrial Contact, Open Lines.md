@@ -1784,7 +1784,7 @@ probably a disguise.
 Could be. Could be. I don't know.
 
 [02:47:15] Art Bell:  
-And what they were actually—
+And what they were actually-
 
 [02:47:18] Caller 19 (Kevin):  
 Listening to your show, I’ve gotten very suspicious of it.
@@ -1835,7 +1835,7 @@ Which brings up your guest. He said that if he would contact another planet, tha
 Correct.
 
 [02:48:53] Caller 20 (Paul):  
-Well, that sounds like the crop circles to me. You know that we're having. They started out small, and now they're getting bigger and bigger and more and more complicated. And—
+Well, that sounds like the crop circles to me. You know that we're having. They started out small, and now they're getting bigger and bigger and more and more complicated. And-
 
 [02:49:00] Art Bell:  
 Well said.
@@ -1991,7 +1991,7 @@ Yeah.
 the odds are pretty good they might send something down to observe what's going on, wouldn't you think?
 
 [02:58:04] Caller 22 (Bud):  
-Oh, I would think so. Yeah, But I you know I just wondered if he had considered that as they're observing us, and you know there was a myriad of—
+Oh, I would think so. Yeah, But I you know I just wondered if he had considered that as they're observing us, and you know there was a myriad of-
 
 [02:58:14] Art Bell:  
 It's a valid—you know, it's a valid question, sir. Of course, I would think that a war would be something that they absolutely would observe. And I, you know, you've got to wonder what they would conclude. Fortunately, the right side, in our opinion, won. During the Second World War, maybe they went away and said, "Well, we'll check back on them later." I'm Art Bell. This is Coast to Coast AM.
@@ -2054,7 +2054,7 @@ I am in Chicago on the shores of Lake Michigan.
 Chicago, Chicago. Yes, sir.
 
 [03:06:53] Caller 24 (Kurt):  
-The reason I called, I wanted to—
+The reason I called, I wanted to-
 
 [03:06:55] Art Bell:  
 Would you please turn WLS off? I mean, you don't normally want to say that about one of your affiliates, but once you're on the air, you got to do that.
@@ -2084,7 +2084,7 @@ I see. So.
 So, he may or may not be back on. I have more names.
 
 [03:08:05] Caller 24 (Kurt):  
-By the way, I'm Kurt from Chicago, and I've been listening your show for about almost a year now, and I just—
+By the way, I'm Kurt from Chicago, and I've been listening your show for about almost a year now, and I just-
 
 [03:08:12] Art Bell:  
 Oh, you still sound relatively sane.

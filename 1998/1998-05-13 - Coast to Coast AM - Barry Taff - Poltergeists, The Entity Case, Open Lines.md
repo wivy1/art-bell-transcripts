@@ -2471,7 +2471,7 @@ So you never heard anything else about?
 I don't have them yet, but if you've got to imagine that they might show up one day unexpectedly.
 
 [03:22:27] Caller 27 (Jessie):  
-Okay, because I just thought that was a really, really interesting—
+Okay, because I just thought that was a really, really interesting-
 
 [03:22:29] Art Bell:  
 Oh, I did too.

@@ -365,7 +365,7 @@ Call the wildcard lines, area 702-727-1295.
 Now, that’s—that’s a word you can’t use on the air.
 
 [00:25:48] Caller 5 (Earl):  
-Excuse me. You scared me—
+Excuse me. You scared me-
 
 [00:25:51] Art Bell:  
 Let’s say. Let us say.
@@ -2751,7 +2751,7 @@ I have been experiencing what you were talking to the audience about, hearing wh
 Do you have a specific question?
 
 [03:04:09] Caller 19 (Queen):  
-Well, I want to know how, or will I ever be able to control this? It's kind of scary when you're hearing—
+Well, I want to know how, or will I ever be able to control this? It's kind of scary when you're hearing-
 
 [03:04:17] Whitley Strieber:  
 I don't. You know, there are people who can control it. I think, and who are real, who really can do it. There have been a few stories now and again about people who seem to have that ability, but it must be terribly rare. And in my own reaction to that, though, is I. It's not something I would have wanted to control. I would have personally. I felt I was intruding on others, and that I couldn't help it. It was like stumbling into someone a you know in a private moment in their lives, and it wasn't something that I wanted to do at all. It wasn't something I wanted to return to. It wasn't an ability I wanted to possess. And I'm just as glad that it faded away. I would think, though, that the idea that we might all possess that ability, if everyone had it, if the people I heard had the ability to hear me, I wouldn't have felt like I did. And it would be a very different world if it was like that. I think that the world would fill, in my impression, just of the little taste of this I had. The world would fill with compassion because normally just sort of jostle past people in a hotel, but they were all richly alive and filled with meaning for me on that morning. Very much so.
@@ -2946,7 +2946,7 @@ Then again, you do dream in these cases. You do dream, and I do have a big imagi
 Well, if these are beings that can travel through space and time, why couldn't they enter your dreams, your unconscious mind?
 
 [03:21:18] Whitley Strieber:  
-Well, I have letters from many people who say that the visitors walked into right into the middle of one of their dreams. It never happened to me, but I—
+Well, I have letters from many people who say that the visitors walked into right into the middle of one of their dreams. It never happened to me, but I-
 
 [03:21:27] Caller 22 (Mike):  
 I did write you once a long time ago. After reading, I think it was Transformation. But yes, it was a wonderful experience. After Transformation, I was laying in bed one night, and again, you know, I didn't. That was a scary experience for me because I was just laying in bed. I'd read your other book, and I was laying on my side, and no one was in the house but myself. And it was almost as if somebody took a finger and just poked me in the back. Well, needless to say, I freaked out. You know, I jumped up like ready to fist a cup. And that also means that maybe the reason they don't contact people so much is because I get the feeling that when that occurred to me that they were afraid of me and that our primitive, our conscious mind is maybe a little, little too primitive. Even though our technology is going at such a rapid pace right now, our psychology, our unconscious, our conscious is still a little primitive in some way, and that's why they don't communicate with us as well. Maybe I, and again, like you say, maybe it's all a dream.

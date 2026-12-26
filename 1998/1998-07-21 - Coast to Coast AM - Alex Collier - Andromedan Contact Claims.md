@@ -2596,7 +2596,7 @@ I'm listening to you on the telephone because the radio is going off the air.
 Right. Well, it's getting a little late on the East Coast. What's up, Frenchie?
 
 [03:12:39] Caller 22 (Frenchie):  
-So, an adjective, a word that shows action. If you could leave me on the phone for a while, I could—
+So, an adjective, a word that shows action. If you could leave me on the phone for a while, I could-
 
 [03:12:48] Art Bell:  
 No, I can't do that. But you can hear Alex's answer. That I can do. Go ahead and ask your question.

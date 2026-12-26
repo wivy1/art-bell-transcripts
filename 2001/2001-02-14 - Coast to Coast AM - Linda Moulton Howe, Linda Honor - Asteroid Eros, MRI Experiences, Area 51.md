@@ -2351,7 +2351,7 @@ I can't wait.
 Okay. You are weird.
 
 [03:30:29] Caller 16:  
-I am just. I know. But see, it makes me sort of. Well. I. They slide me in the—
+I am just. I know. But see, it makes me sort of. Well. I. They slide me in the-
 
 [03:30:36] Art Bell:  
 I know how it works.
@@ -2531,7 +2531,7 @@ Victoria, B.C. Alright. Are — so there you are on 5.
 Yeah. And that's in the interior. Just as you've taken off from Highway 16 out of Jasper and you branch off onto Highway 5. And I was traveling alone. It was around midnight. It was a wintery night, the end of December of 1981. And — traveling by myself — very little traffic around. I was practically the only one on the highway. And I was traveling over quite a long bridge which had a slight little turn in it at the end. And before I reached the end of the bridge I would be about two-thirds way over the bridge now — quite a long bridge. And I could see on my left-hand side something dark moving towards me. And so I brought my car to a stop right on the bridge and I didn't dare approach any closer to it because it was coming in my direction.
 
 [03:43:20] Art Bell:  
-Well what did it look like? Did it look like a car? A mass of —
+Well what did it look like? Did it look like a car? A mass of-
 
 [03:43:26] Caller 17:  
 Oh no, it was a living being.
@@ -2546,7 +2546,7 @@ It was not an automobile.
 Okay.
 
 [03:43:32] Caller 17:  
-It was huge. I'd say — well it was dark, black. If you can see it when you're driving in the mountains on a winter night with white snow everywhere —
+It was huge. I'd say — well it was dark, black. If you can see it when you're driving in the mountains on a winter night with white snow everywhere-
 
 [03:43:44] Art Bell:  
 Oh I can. I can.
@@ -2600,7 +2600,7 @@ Exactly. And they were walking along in the direction towards me. I was so terri
 Maybe they were out for an evening meal?
 
 [03:45:18] Caller 17:  
-Exactly. So I stayed where I was and I — I believe I even turned my lights off so that they wouldn't think that I was aggressive at all, anyway. But I could still see them coming and approaching towards —
+Exactly. So I stayed where I was and I — I believe I even turned my lights off so that they wouldn't think that I was aggressive at all, anyway. But I could still see them coming and approaching towards-
 
 [03:45:34] Art Bell:  
 In other words, why call attention to yourself, right?
@@ -2642,7 +2642,7 @@ Entire family. Entire family but I want to tell you more what I did. As soon as 
 And?
 
 [03:48:38] Caller 17:  
-But by that time they were in the tree line and there was nothing. I couldn't see them. But I — just hoped —
+But by that time they were in the tree line and there was nothing. I couldn't see them. But I — just hoped-
 
 [03:48:47] Art Bell:  
 You're lucky they didn't come down and beat the hell out of you for not dimming.
@@ -2651,7 +2651,7 @@ You're lucky they didn't come down and beat the hell out of you for not dimming.
 Well not only that — I've got laryngitis. I'm sorry, Art, I sound so terrible.
 
 [03:48:59] Art Bell:  
-That's alright. That's —
+That's alright. That's-
 
 [03:49:01] Caller 17:  
 But I want to tell you what I did. I stopped at the nearest community which was about 20 miles down the road. And I decided to stay there overnight because I was going to go back to the spot and see it in the daytime to see what kind of footprints. And I've been asked this question before: "Were there claws?" No, there weren't claws. "What size was the male foot?" I'd say about a size 12 times two, at least.
@@ -2747,7 +2747,7 @@ It featured a chair moving on its own. There was a heat photography image of an 
 Oh of course — Barry, of course. Yes, I know Barry very well.
 
 [03:56:27] Caller 19 (Mark Russell Bell):  
-And so — and then at the very end of the 30-minute special — a reporter asked the Entity—his name was Mighael—to give a sign, there was a howl in the distance, which was sort of establishing a connection to the animal's subconscious or Superconscious mind. But in my case what happened with me is that I had gone to Oklahoma to interview the family. And they were telling me stories about — different family members — like there was a Leader that they called one of the aliens. In fact, there was a Leader Creek in the area too — talk about synchronicity. And the aliens — there were also spirit manifestations — they said that the aliens had said that they were from Saturn. So when I returned home from Los Angeles, phenomena was still going on and I was at a party slideshow and one of my friends said very strangely — she said that the man in the Hawaiian shirt was the tour leader. And then soon after that, another friend, Patty, mentioned that her car was a Saturn. And I really felt as if my Entity or Angel was basically teaching me how to interact with It. When I listened to the tapes —
+And so — and then at the very end of the 30-minute special — a reporter asked the Entity—his name was Mighael—to give a sign, there was a howl in the distance, which was sort of establishing a connection to the animal's subconscious or Superconscious mind. But in my case what happened with me is that I had gone to Oklahoma to interview the family. And they were telling me stories about — different family members — like there was a Leader that they called one of the aliens. In fact, there was a Leader Creek in the area too — talk about synchronicity. And the aliens — there were also spirit manifestations — they said that the aliens had said that they were from Saturn. So when I returned home from Los Angeles, phenomena was still going on and I was at a party slideshow and one of my friends said very strangely — she said that the man in the Hawaiian shirt was the tour leader. And then soon after that, another friend, Patty, mentioned that her car was a Saturn. And I really felt as if my Entity or Angel was basically teaching me how to interact with It. When I listened to the tapes-
 
 [03:57:47] Art Bell:  
 At best, that's synchronicity so far.
@@ -2855,7 +2855,7 @@ No, it's — it's probably not clearer because I'm playing a tape.
 Well that — that might be it.
 
 [03:59:52] Caller 19 (Mark Russell Bell):  
-But if you go to the archive —
+But if you go to the archive-
 
 [03:59:55] Art Bell:  
 Was static on your radio. Why don't you get a decent radio? CCradio —
@@ -2864,10 +2864,10 @@ Was static on your radio. Why don't you get a decent radio? CCradio —
 Oh no, I have a — it's very clear. It's KFI in L.A.
 
 [04:00:06] Art Bell:  
-Well then why —
+Well then why-
 
 [04:00:07] Caller 19 (Mark Russell Bell):  
-I have a cheap tape recorder. But —
+I have a cheap tape recorder. But-
 
 [04:00:10] Art Bell:  
 Oh.
@@ -2942,7 +2942,7 @@ Excuse me?
 From Korea.
 
 [04:07:45] Art Bell:  
-Korea, okay. I can hear the time lag. What part of —
+Korea, okay. I can hear the time lag. What part of-
 
 [04:07:50] Caller 21:  
 I'm sorry about that.
@@ -2978,7 +2978,7 @@ That's right.
 That call scared the bejesus out of me, Art. I had a very, very similar experience happen to me 14 years ago.
 
 [04:09:01] Art Bell:  
-Actually it was an Email that I read. And I did —
+Actually it was an Email that I read. And I did-
 
 [04:09:05] Caller 21:  
 That's what it was.
@@ -3026,10 +3026,10 @@ Wise choice.
 And nobody questioned me and I have not told that story to anyone and it's just as creepy now as it was then.
 
 [04:12:14] Art Bell:  
-Boy, I sure appreciate your reaching out over this many miles to tell it. And plus —
+Boy, I sure appreciate your reaching out over this many miles to tell it. And plus-
 
 [04:12:21] Caller 21:  
-I was saving it for "Ghost to Ghost" but —
+I was saving it for "Ghost to Ghost" but-
 
 [04:12:25] Art Bell:  
 Plus it — this must —
@@ -3191,7 +3191,7 @@ So then we're at the — so when we got home — well actually before we got hom
 Okay, I'm about out of time. Is there a bottom line to this story?
 
 [04:18:13] Caller 22 (Travis):  
-Okay, the bottom line is that people should like stay away from —
+Okay, the bottom line is that people should like stay away from-
 
 [04:18:18] Art Bell:  
 Spirit bottles.
@@ -3221,7 +3221,7 @@ Yes. And I've got a story for you. My father — he's dead now but he was a Worl
 Yes.
 
 [04:19:03] Caller 23:  
-And I don't know if you ever heard of him but Commander Richard Marsenko of Seal Team Six. And —
+And I don't know if you ever heard of him but Commander Richard Marsenko of Seal Team Six. And-
 
 [04:19:11] Art Bell:  
 You know, somehow that's a familiar name.
@@ -3239,7 +3239,7 @@ In the '80s and it was — it ended in the '90s. He ended up in jail, whatnot, b
 Why did he end up in jail?
 
 [04:19:39] Caller 23:  
-Well the government went after him. They tried to get him for a lot — it was actually a headhunters group but they could only get him on other charges that dealt with abuse of money, etc. But I do have a plant on my left leg. It's like a chip or whatever and —
+Well the government went after him. They tried to get him for a lot — it was actually a headhunters group but they could only get him on other charges that dealt with abuse of money, etc. But I do have a plant on my left leg. It's like a chip or whatever and-
 
 [04:20:00] Art Bell:  
 You've been implanted?
@@ -3251,7 +3251,7 @@ Yes, I have. And a lot of these people that they think are aliens, they're demon
 So you think you've been implanted by a demonized human?
 
 [04:20:12] Caller 23:  
-Yeah, but it's those people with the dark glasses and all that work for the CIA. They're actually — there's —
+Yeah, but it's those people with the dark glasses and all that work for the CIA. They're actually — there's-
 
 [04:20:20] Art Bell:  
 So they're just — they may not exactly be demonized. They may be just like evil humans.
@@ -3305,10 +3305,10 @@ Yeah.
 And who's his son? None other than the current President of the United States.
 
 [04:21:13] Caller 23:  
-Well it's —
+Well it's-
 
 [04:21:14] Art Bell:  
-And if that's not enough —
+And if that's not enough-
 
 [04:21:16] Caller 23:  
 Yeah, I've witnessed this stuff. I mean I'm surprised I'm alive. I believe in guardian angels but I know that they do — I've seen a top-secret weapon that they have. I've seen a Huey helicopter appear out of the sky.
@@ -3377,7 +3377,7 @@ I don't know — I think this is more for "Ghost to Ghost" —
 No, we're not telling ghost stories tonight even though we've had a couple. I'm trying to avoid that. You know, we're sort staying within the limits of electro-magnetic radiation, time stories, encounters with aliens —
 
 [04:23:20] Caller 25 (Lee):  
-I don't know if this — I just want to say I don't know if this would be dimensional because it's not like —
+I don't know if this — I just want to say I don't know if this would be dimensional because it's not like-
 
 [04:23:29] Art Bell:  
 Well you might slip it under the dimensional label. Let's hear it.
@@ -3395,16 +3395,16 @@ So I get up to go to the bathroom. Now I don't know if this would be missing tim
 Was there anybody else in the house?
 
 [04:24:20] Caller 25 (Lee):  
-No, I was alone. They had went to Opalocka for Valentine's Day. And I tell you, it was enough to —
+No, I was alone. They had went to Opalocka for Valentine's Day. And I tell you, it was enough to-
 
 [04:24:28] Art Bell:  
 Are you talking about something that just happened?
 
 [04:24:31] Caller 25 (Lee):  
-No, this was just before I came to Texas. This was like in —
+No, this was just before I came to Texas. This was like in-
 
 [04:24:37] Art Bell:  
-Oh I see. Okay, well I mean, after all, it was Valentine's Day, right? So —
+Oh I see. Okay, well I mean, after all, it was Valentine's Day, right? So-
 
 [04:24:43] Caller 25 (Lee):  
 Yeah, I mean — yeah, this was about '94.
@@ -3440,7 +3440,7 @@ Well I mean did anything else happen? Like did you have a little beard growth yo
 No. No, I didn't.
 
 [04:26:13] Art Bell:  
-Well I —
+Well I-
 
 [04:26:14] Caller 25 (Lee):  
 I feel I was kind of dazed. I mean like I couldn't remember. You know, I remember walking back there and back but I don't remember — I don't know. Now, like I say, I was alone and.
@@ -3497,7 +3497,7 @@ Oh sir, I've been home with four unexpected children and without a phone and wit
 Well what happened to your other brain?
 
 [04:27:52] Caller 26 (Sandra):  
-Well it's in the other side. It was removed by a surgeon and dissected and sent wherever they put the actual material. But as far as its ether. I have a pretty good idea. And —
+Well it's in the other side. It was removed by a surgeon and dissected and sent wherever they put the actual material. But as far as its ether. I have a pretty good idea. And-
 
 [04:28:06] Art Bell:  
 So this was actually extracted from you in surgery?
@@ -3533,7 +3533,7 @@ Okay.
 Alright, well listen, you should've called me earlier in the show.
 
 [04:28:43] Caller 26 (Sandra):  
-I wish I could. I sit here on redial just — I can't —
+I wish I could. I sit here on redial just — I can't-
 
 [04:28:48] Art Bell:  
 I mean if you were Rush Limbaugh, you could take half your brain, put it behind you and still have a full brain.
@@ -3545,7 +3545,7 @@ Well I have it in black and white and there's me here —
 Send me — look. Send me some information. Email it to me, mail it to me — something.
 
 [04:29:09] Caller 26 (Sandra):  
-I'll do my best to —
+I'll do my best to-
 
 [04:29:11] Art Bell:  
 I'd like to read about what happened to you.

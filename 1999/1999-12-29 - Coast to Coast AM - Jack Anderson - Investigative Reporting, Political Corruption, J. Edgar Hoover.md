@@ -462,7 +462,7 @@ There is no question about it. We owe him our gratitude for that, and we can be 
 Well, what was it specifically that caused him to say you were lower than regurgitated filth of vultures? Now that's pretty bad.
 
 [00:55:04] Jack Anderson:  
-That's pretty bad, and I think that I think it was getting into his garbage. When Nixon came under fire, he sent his counsel. You don't remember his name, Art, but—
+That's pretty bad, and I think that I think it was getting into his garbage. When Nixon came under fire, he sent his counsel. You don't remember his name, Art, but-
 
 [00:55:23] Art Bell:  
 Are you talking about Magruder?
@@ -912,7 +912,7 @@ You win, and it costs you money. That's all there is to it. But the trouble is, 
 Oh, that's true.
 
 [01:28:27] Art Bell:  
-So, I don't know. It's like—
+So, I don't know. It's like-
 
 [01:28:29] Jack Anderson:  
 The real, the real tyrant in Washington is a benevolent tyrant, all right. The real tyrant is the bureaucrat. The bureaucrat in Washington is taking over. Increasingly, Americans have come to feel powerless and removed from the political process.
@@ -1062,7 +1062,7 @@ thousands of them.
 I talked to Yeltsin before he came to power. He was he he was in grave danger. He and I shared that feeling, except he was playing with much tougher people than I was. The KGB was after him because he had dared to defy Gorbachev. Gorbachev had tried to isolate him, and Yeltsin had run instead for had taken advantage of Perestroika, which was the reform that Gorbachev adopted. He also had taken advantage of it and had run against the communist deputy for the Supreme Soviet. They were just allowing a few people to do this. He wasn't supposed to do it. He won 90% of the vote, and they were after him. And he was afraid that he wasn't going to survive. And I said to him, "Why don't you come to America?" He had never been to America. He didn't speak English, and he felt that inhibited him. And I said, "Come to America, and establish a relationship with the political leaders there. It'll make it more difficult for the KGB to act against you." He kept me for two hours. At the end of the two hours, as he walked me to the elevator, he said the only made the only statement in English that he's made during the entire two hours. "I go to America," and he came to America, and he told audiences he came and delivered some speeches. He told audiences that he had come at my suggestion, and he after he came to power, he sent his ministers to see me for oh about the first two years. Every minister who came to Washington from the Soviet Union had orders to call upon me, and they did.
 
 [01:39:30] Art Bell:  
-Well, that's because you gave him advice that probably—
+Well, that's because you gave him advice that probably-
 
 [01:39:33] Jack Anderson:  
 That’s because I gave him advice.
@@ -1083,7 +1083,7 @@ Good morning. Jack Anderson is here. Columnist Jack Anderson. If you don't know 
 I'm. I'm afraid that we are living in a more dangerous world. I don't think that Yeltsin, as long as he's in charge, is going to pull anything like that.
 
 [01:42:31] Art Bell:  
-I don't, I don't either, but that might not—
+I don't, I don't either, but that might not-
 
 [01:42:32] Jack Anderson:  
 He's been talking tough.
@@ -1197,7 +1197,7 @@ Yeah, yeah. I'm. I. I'll tell you about two years ago or three years ago, Jack, 
 Well, you're right, but there is a difference. There's a difference in personality, if not in the method, in their approach.
 
 [01:48:23] Art Bell:  
-Well, I look—
+Well, I look-
 
 [01:48:24] Jack Anderson:  
 Bush was a reasonably honorable man.
@@ -1230,7 +1230,7 @@ But they vote for him because they're turned off on politics. This the danger. T
 I’ll lay it to you straight, the way I feel. If it turns out to be a Bush-Gore race, I'm opting out. I can't vote for either one of those men, Jack.
 
 [01:50:17] Jack Anderson:  
-Well, there's not a lot of, there's not a lot of difference between—
+Well, there's not a lot of, there's not a lot of difference between-
 
 [01:50:20] Art Bell:  
 Was—yeah, that's what I mean.

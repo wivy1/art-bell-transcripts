@@ -768,10 +768,10 @@ Yes, sir.
 Okay. I it's been a little frustrating, Derrel, in the sense that we hear about smoking guns and things ready to be tested, and but no more than that, and so let's see what the public thinks coming up in a moment. My guest is Derrel Sims, and we have certainly been, I guess, the right word is teased a little bit, huh? Do you feel teased? I certainly do, but I guess I understand, and I guess I understand the distrust. After all, I said it myself: the UFO community shreds itself on a regular basis. I'm Art Bell, and this is Coast to Coast AM. All right, those are the phone numbers. My guest tonight is Derrel Sims. He's been a UFO investigator for 38 years, and obviously, he's at a critical juncture in his own career where he's collected quite a bit of evidence. He's got a case that he's really hot about that he can't tell us about. And now it's your turn. So those are the portals to get in and interact with Derrel yourself and tell us what you think and or ask a question. Listen, just a reminder. Coming up after tomorrow is the yearly, the annual Ghost to Ghost program. So if you've got a really good ghost story, that'll be the night for that. In a moment, back with all of you and Derrel Sims. One question from the Fast Blast that I get, Derrel, before we go to the phones, comes from Mike in Auburn, Washington, who asks, "Please ask Derrel if he's investigated contactee James Gilliland. James Gilliland has claimed he's had a lot of warm, loving contacts with ETs. Does Derrel believe that this warm claim by James is just another screensaver implanted in his mind?" He is a pretty big name these days in what's going on out there.
 
 [02:00:41] Derrel Sims:  
-Yeah, there. I don't know him personally, but I do know of a case in England that is similar in that sense. The word they've their events actually started out horrific and with MIBs and all kinds of other things, and now the young man who is involved in that case is literally thanks to the best thing since ice cream. And I've talked to his mother at great length, and I said, "Young lady, I said, I you know I love you people to death, but I'm telling you, you're getting the wool pulled over your eyes. You have no idea what you're stepping into here." And there and that's fine. You know, I'm not here to try to convince anybody of anything different. I mean, if you're happy with your experience, hey, more power to you. But—
+Yeah, there. I don't know him personally, but I do know of a case in England that is similar in that sense. The word they've their events actually started out horrific and with MIBs and all kinds of other things, and now the young man who is involved in that case is literally thanks to the best thing since ice cream. And I've talked to his mother at great length, and I said, "Young lady, I said, I you know I love you people to death, but I'm telling you, you're getting the wool pulled over your eyes. You have no idea what you're stepping into here." And there and that's fine. You know, I'm not here to try to convince anybody of anything different. I mean, if you're happy with your experience, hey, more power to you. But-
 
 [02:01:24] Art Bell:  
-You just don't, you don't—
+You just don't, you don't-
 
 [02:01:25] Derrel Sims:  
 Not for me and my family. No, sir.
@@ -1184,7 +1184,7 @@ Oh, good, good. Oh, yes, Mr. Sims. I've been abducted in my teen years. Multiple
 Oh, yes.
 
 [02:35:02] Caller 19 (Larry):  
-And it would start with a loud electrical buzz in my head, which, as I came to, it was always in sleep. It would be like an electrical charge in my body, to where I could—
+And it would start with a loud electrical buzz in my head, which, as I came to, it was always in sleep. It would be like an electrical charge in my body, to where I could-
 
 [02:35:20] Art Bell:  
 Well, that's very much like the beginning of an OBE,

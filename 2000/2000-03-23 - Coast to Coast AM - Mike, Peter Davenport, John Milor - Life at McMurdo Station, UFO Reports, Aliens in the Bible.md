@@ -80,10 +80,10 @@ Did you say desert?
 Yes.
 
 [00:07:03] Art Bell:  
-Now most—
+Now most-
 
 [00:07:04] Mike:  
-Antarctica is—
+Antarctica is-
 
 [00:07:05] Art Bell:  
 Most people, we've got a little delay here. Most people think of Antarctica as all ice.
@@ -281,7 +281,7 @@ All right. This is absolutely amazing. Another thing that we have all been wonde
 Well, I don't understand it myself. I mentioned in my email that in terms of some of the technical parts of the whole situation down here, I'm fairly ignorant. I show up, I make some good food, and go home most days. I try to learn what I can, but things like satellite placement are a bit beyond my scope.
 
 [00:22:35] Art Bell:  
-Okay, well, um, anyway, we're doing it somehow, and—
+Okay, well, um, anyway, we're doing it somehow, and-
 
 [00:22:39] Mike:  
 Exactly.
@@ -1715,7 +1715,7 @@ I would like to remind everybody that the week coming up is going to be a little
 Thank you.
 
 [02:21:16] Art Bell:  
-There's a lot of speculation lately, John, that human life did not, in fact, begin at all on Earth that it began on Mars. In fact, a big movie about it here recently, which was consulted NASA consulted on the movie Mission to Mars. Probably haven't seen that yet, but—
+There's a lot of speculation lately, John, that human life did not, in fact, begin at all on Earth that it began on Mars. In fact, a big movie about it here recently, which was consulted NASA consulted on the movie Mission to Mars. Probably haven't seen that yet, but-
 
 [02:21:40] John Milor:  
 Yeah, I did.
@@ -2102,7 +2102,7 @@ John, good answer.
 People are going to say that I'm nuts, and I get people telling me I'm nuts because I believe God communicates things to me. But I think if they're going to say that, they're going to have to categorize every Christian into that same boat because God speaks to me, and God speaks to anybody that says they have a relationship with Jesus.
 
 [02:35:23] Art Bell:  
-So—
+So-
 
 [02:35:23] John Milor:  
 And I believe that God conveyed that to me because I don't see how else I could do anything so nuts.

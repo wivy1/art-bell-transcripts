@@ -28,7 +28,7 @@ Two questions. First, when might we expect another program with Bonnie Crystal?
 I don't know. I haven't talked to Bonnie in a while. She's really, really, really involved in the business side of what she's doing very heavily right now. So we don't even get talked to on the ham radio because she's so damn busy. So
 
 [00:25:58] Caller 1 (Jim):  
-her program was so fascinating with the deep, deep—
+her program was so fascinating with the deep, deep-
 
 [00:26:02] Art Bell:  
 Caves. We'll get back to Bonnie when she has the time.
@@ -73,7 +73,7 @@ Oh, I wouldn't read it if I didn't try it.
 I believe that.
 
 [00:26:59] Art Bell:  
-That's right. I don't—
+That's right. I don't-
 
 [00:27:00] Caller 1 (Jim):  
 I believe that.

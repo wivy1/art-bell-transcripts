@@ -2141,7 +2141,7 @@ Appreciate it, Art.
 Thank you, sir.
 
 [02:34:43] Caller 16 (Lee):  
-Have a good m—
+Have a good m-
 
 [02:34:43] Art Bell:  
 Bye. But if it's raining near Dallas, no kidding. Yeah, we are trying experiment the grand experiment part two, and what I'm asking the audience to do is to simply concentrate. I know it sounds real new agey and all that. But meditate, concentrate, just a simple concentration on the state of Texas, and the forming of clouds, and the gathering of moisture, and rain. And let us see if we can actually cause it to rain. You might try and concentrate on the Dallas area, and you might face Texas just symbolically, face Texas, and actually go into a period of concentration, and see if we can cause it to rain in Texas. It worked in Florida. Why not try it in Texas? So over the next 24 hours, I'm asking as many millions of you as are willing to participate to try and create rain in Texas. West of the Rockies, you're on the air.
@@ -2927,10 +2927,10 @@ Would you know it?
 Would you know it?
 
 [03:06:30] Art Bell:  
-I, I think the answer to that is yes, but—
+I, I think the answer to that is yes, but-
 
 [03:06:32] Caller 27:  
-I think the answer is yes also, but—
+I think the answer is yes also, but-
 
 [03:06:33] Art Bell:  
 That's just a guess.

@@ -2822,7 +2822,7 @@ as a matter of fact, the rack probably, a tool of the Inquisition, wouldn't have
 I'm sorry, my timeline was off. All right, so there you were, tall and out of place.
 
 [02:10:40] Caller 20 (Christopher):  
-I was found myself in what is present day Gloucester. The Latin term in those days was glavium. Again, it was a hodgepodge of language. They called me the Krieger. They called me—
+I was found myself in what is present day Gloucester. The Latin term in those days was glavium. Again, it was a hodgepodge of language. They called me the Krieger. They called me-
 
 [02:10:56] Art Bell:  
 They called you the Krieger?
@@ -3065,7 +3065,7 @@ But yeah, it was pretty exciting. I first found your show. I don't want to say w
 I understand
 
 [02:22:40] Caller 22 (Dave):  
-things like that. It's very it's a very delicate—
+things like that. It's very it's a very delicate-
 
 [02:22:42] Art Bell:  
 Of course it is.

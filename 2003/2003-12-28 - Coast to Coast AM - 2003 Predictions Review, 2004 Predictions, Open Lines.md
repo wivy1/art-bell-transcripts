@@ -1942,7 +1942,7 @@ Well, if there's a crossroads for the whole world, depending on what's going on,
 That'll be the day.
 
 [01:36:02] Caller 26 (Susan):  
-Well—
+Well-
 
 [01:36:03] Art Bell:  
 But that will be the day.
@@ -3262,10 +3262,10 @@ Then I don't know how you could be saying this.
 Why?
 
 [02:39:30] Art Bell:  
-Well, because what we have here is good. I mean—
+Well, because what we have here is good. I mean-
 
 [02:39:35] Caller 44 (Rick):  
-It's good materially, but remember where—
+It's good materially, but remember where-
 
 [02:39:37] Art Bell:  
 No, no. You missed what I was going to say. It's good in every measurable way, almost. I mean, we have freedom. We have honest to God, freedom. Now I know you can get down and argue some points, but compared to other countries, and baby, I've been in a lot of them, we've got freedom, and that's a biggie.

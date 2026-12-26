@@ -2210,7 +2210,7 @@ Saskatchewan.
 You know where that is?
 
 [02:13:23] Art Bell:  
-I don't think I—
+I don't think I-
 
 [02:13:24] Caller 27 (Mike):  
 Right about the middle of Canada.
@@ -2678,7 +2678,7 @@ Pennsylvania, all right, welcome.
 Welcome yourself. I'll tell you what. You know, I heard that story of your UFO experience for about, what, five or six times now.
 
 [02:25:30] Art Bell:  
-Well, I'm sorry. I, I—
+Well, I'm sorry. I, I-
 
 [02:25:31] Caller 30 (Fred):  
 No, no, no. Don't be sorry. They, they requested. I just want to tell you— tell your listeners that from the first time I've heard that story, it has not deviated one iota.

@@ -1290,7 +1290,7 @@ This isn't a test. This is a program.
 A pro? Yeah, obviously. And it's at least we know it's in North America. Do we know it's beyond?
 
 [02:30:03] William Thomas:  
-We know that it's in some 14 allied nations, and that's a very compelling statement. Allied countr—
+We know that it's in some 14 allied nations, and that's a very compelling statement. Allied countr-
 
 [02:30:09] Art Bell:  
 It certainly is. Allied countries.

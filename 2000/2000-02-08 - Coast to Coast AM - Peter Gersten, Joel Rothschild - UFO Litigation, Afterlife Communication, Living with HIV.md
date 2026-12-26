@@ -1508,7 +1508,7 @@ The bulk of my experiences happened a year after Albert was already dead, and I 
 Yeah, but you were mentally set for it. I mean, at the moment you were holding his dead body, and you got that message. From that moment on, you would be unlikely to ignore any other message you would get. I would think.
 
 [02:07:13] Joel Rothschild:  
-Yeah, I still was. I was in a cloud. I mean, you know, you go through death. You're holding, you know, a dead body. I was wrecked. I had lost my best friend, so I was grieving then, and I, I did. You know, it was. I didn't give that whole situation a lot of thought. I, you know, for years I looked back and analyzed hopping that wall and getting that note, and I thought about it time and time again, but at that point in time, I didn't think about it. It just, you know, I just was reacting. And that that night that he came to me, I was just, you know, it planted a seed of hope. I didn't digest it for years. I didn't think that—
+Yeah, I still was. I was in a cloud. I mean, you know, you go through death. You're holding, you know, a dead body. I was wrecked. I had lost my best friend, so I was grieving then, and I, I did. You know, it was. I didn't give that whole situation a lot of thought. I, you know, for years I looked back and analyzed hopping that wall and getting that note, and I thought about it time and time again, but at that point in time, I didn't think about it. It just, you know, I just was reacting. And that that night that he came to me, I was just, you know, it planted a seed of hope. I didn't digest it for years. I didn't think that-
 
 [02:07:54] Art Bell:  
 When you— when you say he came to you, do you mean you were mentally aware of his presence? Do you mean you saw something? Do you mean-
@@ -2343,7 +2343,7 @@ Yeah, re, re the Pope. I'm not really for her views on it and stuff, but I have 
 You're not for her views? What does that mean?
 
 [03:03:47] Caller 22:  
-Well, her views on religion in general, but that's— I just wanted to—
+Well, her views on religion in general, but that's— I just wanted to-
 
 [03:03:52] Art Bell:  
 How, how do yours differ in meaningful ways?
@@ -2358,10 +2358,10 @@ Yes?
 Just, I don't, I don't. I think a couple of the callers had the same same point of view, where you know, everybody that's not Christian is not going to be, you know, going up to heaven then.
 
 [03:04:21] Art Bell:  
-Actually, actually—
+Actually, actually-
 
 [03:04:22] Caller 22:  
-Well—
+Well-
 
 [03:04:23] Art Bell:  
 She didn't really say that.
@@ -2907,7 +2907,7 @@ and they were asking. Well, basically, a conversation was going on as to whether
 Back in, back in your body.
 
 [03:18:54] Caller 28:  
-Back in my body, and—
+Back in my body, and-
 
 [03:18:55] Art Bell:  
 Maybe you were not a bright enough light.

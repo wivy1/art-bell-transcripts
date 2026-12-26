@@ -225,7 +225,7 @@ How are you?
 I'm fine.
 
 [00:35:54] Caller 5:  
-Great. Thank you for allowing me to answer the questions, Mr. Bell. First of all, I'd like to say—
+Great. Thank you for allowing me to answer the questions, Mr. Bell. First of all, I'd like to say-
 
 [00:35:59] Art Bell:  
 Okay, this is Art. There's no one else here. I'm the only one, so.
@@ -824,7 +824,7 @@ Well, I believe that it's. I believe it's both. I believe that there is a conspi
 Yeah, and at what price? At what price would your life change?
 
 [01:09:33] Caller 11 (Scott):  
-Roughly $4 a gallon, I would say, vastly. I would have—
+Roughly $4 a gallon, I would say, vastly. I would have-
 
 [01:09:37] Art Bell:  
 We do a lot of commuting in this country.

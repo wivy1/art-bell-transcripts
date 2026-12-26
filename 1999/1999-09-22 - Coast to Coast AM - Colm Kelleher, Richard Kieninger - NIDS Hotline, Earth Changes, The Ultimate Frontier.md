@@ -429,7 +429,7 @@ Oh, it was horrid, horrid, horrid, horrid. And I guess my question to you is: Wi
 Well, I'm not an actual prediction business myself. Most of this information is things that are being passed along by me from people who I call my teachers. I mean, a number of gentlemen who've shown up at different times in my life and kind of passed along this information to me. I would say that we are beginning to see some hints. The number of earthquakes worldwide has about doubled every decade since the '50s, and we haven't seen too much in the way of these very, very large earthquakes. And that, I think, is what we're going to be starting to see more of.
 
 [00:50:21] Art Bell:  
-Will it be—you… You expect a pole reversal, I am told. Is that—
+Will it be—you… You expect a pole reversal, I am told. Is that-
 
 [00:50:28] Richard Kieninger:  
 No. That's not. That's not what I've been told. The principal thing is that the Earth will stay pretty much the same. It might change very slightly insofar as a pole tilt relative to the plane of the ecliptic.
@@ -1341,7 +1341,7 @@ Yeah, and The Hidden Christ, a little different pricing. However, that's $8.95 p
 By today's standards for book prices, that's nothing.
 
 [02:01:08] Richard Kieninger:  
-Well, as I said, we're not doing this in order to get rich, but to—
+Well, as I said, we're not doing this in order to get rich, but to-
 
 [02:01:13] Art Bell:  
 To get the information out.
@@ -1508,7 +1508,7 @@ Well, there are there's like the Nag Hammadi texts and literally a book called t
 Well, what's the difference, if you don't mind, between what we're most of us are taught and what you are talking about right now? What's the big difference?
 
 [02:16:49] Caller 6 (Brad):  
-Well, the big difference is most of these are Christian writings that are not included in either the King James Version or the Vulgate or the Greek Orthodox faith, or—
+Well, the big difference is most of these are Christian writings that are not included in either the King James Version or the Vulgate or the Greek Orthodox faith, or-
 
 [02:17:07] Art Bell:  
 All right. Well, if you would like to send me something, I'd be glad to follow up. Believe me, I'd be glad to follow up. No problem at all. I gotta go.
@@ -1553,13 +1553,13 @@ Yeah, that way the cat would just hang in mid air, and the weight of his body wo
 Yeah, but what you want here is you want that rotation, I think.
 
 [02:21:49] Caller 7 (Pat):  
-Yeah, well, this would kind of create a little more stable situation, I think. I couldn't do anything about the, uh—
+Yeah, well, this would kind of create a little more stable situation, I think. I couldn't do anything about the, uh-
 
 [02:21:57] Art Bell:  
-Yeah, I do see what you're driving at. In other words—
+Yeah, I do see what you're driving at. In other words-
 
 [02:21:59] Caller 7 (Pat):  
-Yeah, the—
+Yeah, the-
 
 [02:21:59] Art Bell:  
 Each paw, you've got a… you've got a four… you've got support a sort of an even support on each paw. Yeah, that makes sense.

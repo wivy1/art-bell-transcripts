@@ -362,7 +362,7 @@ Oh yeah, yeah, yeah, yeah. I was calling about that. That I guess an email you g
 Yeah, it's an email, and I consider it to be completely legitimate. And I also can't understand. See, that's when you know something is really evil.
 
 [00:30:12] Caller 5:  
-Yeah, that is evil because I have a cat and a dog, and I would never do anything to my—
+Yeah, that is evil because I have a cat and a dog, and I would never do anything to my-
 
 [00:30:17] Art Bell:  
 They're innocent animals, and in some ways, in some ways—and I know people really go berserk when someone says this, but I'll tell you something. If somebody did that to one of my animals, I think I'd kill them.

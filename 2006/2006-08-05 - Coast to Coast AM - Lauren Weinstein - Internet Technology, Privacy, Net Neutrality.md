@@ -1083,7 +1083,7 @@ Right?
 And he is paying the show. He is paying Premiere, for example, for access to those streams. Now he's also paying for his internet access. Should the phone company who is providing the DSL circuit say, "Hey, wait a minute, wait a minute here. That's a popular show. I want a cut of the money that Premiere is making. Premiere, you better start paying me. I want 10% of every dollar that you - that people use to access Streamlink to access Coast to Coast"? That's the problem.
 
 [02:18:59] Art Bell:  
-Is that going—
+Is that going-
 
 [02:19:00] Lauren Weinstein:  
 That's a different situation.

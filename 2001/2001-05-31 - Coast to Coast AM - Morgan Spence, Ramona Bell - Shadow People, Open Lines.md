@@ -2201,7 +2201,7 @@ It rains a lot. We—the rain’s about four degrees warmer in the summertime, a
 Well, you get serious points as my first caller ever from Scotland. That's well,
 
 [03:00:31] Caller 14:  
-Art Bell, you get serious points with me for being the best guy on the internet and the radio when I am back in the—
+Art Bell, you get serious points with me for being the best guy on the internet and the radio when I am back in the-
 
 [03:00:38] Art Bell:  
 Ah, thank you. Tell me something. How were you able to get through? What hoops did you have to jump through to call? Okay,
@@ -2657,13 +2657,13 @@ Why are you chuckling?
 Well, because I played hangman a lot.
 
 [03:23:44] Caller 17 (Lisa):  
-Okay. But only they're like a prism color rainbow—
+Okay. But only they're like a prism color rainbow-
 
 [03:23:49] Art Bell:  
 Yes.
 
 [03:23:49] Caller 17 (Lisa):  
-—thing.
+-thing.
 
 [03:23:50] Art Bell:  
 Right.

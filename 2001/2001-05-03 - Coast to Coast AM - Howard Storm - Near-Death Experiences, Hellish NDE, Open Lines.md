@@ -872,7 +872,7 @@ Yeah. Too personal.
 I, you know, I only in this area have movies as a reference and a very great man that I interviewed named Father Malachi Martin, who's now passed away. But during- he was an exorcist, a Catholic priest, and he said that frequently during an exorcism, the kind of personal psychological battle that you're talking about would occur. Very, very personal, you know, hitting all the hottest buttons that you could possibly hit. Yeah, that kind of thing, then?
 
 [01:16:27] Howard Storm:  
-Uh-huh. Yep, and eventually I was just so broken, physically and emotionally, that I was in- trying to make myself as small as possible, sort of trying to form a ball on the ground of that place, and people were kicking me, and I was so weakened by all of this and exhausted by all of this that I could barely even moan, and I heard my voice, but I didn't say it, and I don't know how this happened. But I heard what sounded like my voice say, "Pray to God," and I thought to myself, "What a stupid idea! I don't believe in God." And in fact, I had probably said my last prayer when I was a teenager. This was more than 20 years later, so that just wasn't part of who I was or what I did. And then a second time, the same thing. I heard a voice, my voice, say, "Pray to God," and I thought, "I don't even know how to pray. I don't know how. I don't know how to ask for help." And part of the person that I was was someone who never asked anybody for help. You know, I was an independent, self-sufficient guy who didn't need people. And a third time, "Pray to God," and I was thinking, "What did I say when I was a kid?" And I got all confused because I thought that to pray was to recite some memorized verses. That's what I'd done as a child, and I was trying to remember what that was. Without intending it—
+Uh-huh. Yep, and eventually I was just so broken, physically and emotionally, that I was in- trying to make myself as small as possible, sort of trying to form a ball on the ground of that place, and people were kicking me, and I was so weakened by all of this and exhausted by all of this that I could barely even moan, and I heard my voice, but I didn't say it, and I don't know how this happened. But I heard what sounded like my voice say, "Pray to God," and I thought to myself, "What a stupid idea! I don't believe in God." And in fact, I had probably said my last prayer when I was a teenager. This was more than 20 years later, so that just wasn't part of who I was or what I did. And then a second time, the same thing. I heard a voice, my voice, say, "Pray to God," and I thought, "I don't even know how to pray. I don't know how. I don't know how to ask for help." And part of the person that I was was someone who never asked anybody for help. You know, I was an independent, self-sufficient guy who didn't need people. And a third time, "Pray to God," and I was thinking, "What did I say when I was a kid?" And I got all confused because I thought that to pray was to recite some memorized verses. That's what I'd done as a child, and I was trying to remember what that was. Without intending it-
 
 [01:18:20] Art Bell:  
 Something official.
@@ -1517,7 +1517,7 @@ Yes, and the density gets less, and therefore it would sink because it's less th
 But how does that translate into? I could understand that as standing and moving with the ocean as the ocean would move, but here you can clearly see the movement. Do you have a radio on there?
 
 [02:23:34] Caller 11:  
-There's a TV on in the base—
+There's a TV on in the base-
 
 [02:23:35] Art Bell:  
 TV, okay.
@@ -1718,7 +1718,7 @@ Oh no! Not not for me.
 Not for you. You go the whole way, huh?
 
 [02:35:48] Caller 15 (Walter):  
-Oh yeah! I've dreamt literally that people have pointed guns at me, and I have felt—
+Oh yeah! I've dreamt literally that people have pointed guns at me, and I have felt-
 
 [02:35:54] Art Bell:  
 I was—I was gonna ask you how you died. So you've been shot.
@@ -2081,7 +2081,7 @@ Yes, sir.
 Another one of those death dreams. Suicide, though.
 
 [02:46:52] Art Bell:  
-You dreamed of—
+You dreamed of-
 
 [02:46:53] Caller 21 (Andrew):  
 I killed myself in my dream.
@@ -2102,7 +2102,7 @@ Two weeks ago, I remember this dream. I never remember my dreams.
 And, and then after the moment of the, the...
 
 [02:47:05] Caller 21 (Andrew):  
-Well, it was weird because you know how you're—
+Well, it was weird because you know how you're-
 
 [02:47:06] Art Bell:  
 The trigger gets pulled and then what?

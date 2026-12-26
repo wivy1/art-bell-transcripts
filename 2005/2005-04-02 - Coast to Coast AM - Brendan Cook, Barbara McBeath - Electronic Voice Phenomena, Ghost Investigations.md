@@ -2151,7 +2151,7 @@ Well, there you have it. I think that's right. I was working is exactly what was
 In that location, that's true.
 
 [02:31:20] Art Bell:  
-And you think because it was a mental hospital that is why we came up with such a non-responsive—
+And you think because it was a mental hospital that is why we came up with such a non-responsive-
 
 [02:31:27] Brendan Cook:  
 Well, I think that, I mean, I think definitely there was a lot of residual energy in this location, and obviously a lot of these tracks, like you mentioned, don't seem to be responding to us.

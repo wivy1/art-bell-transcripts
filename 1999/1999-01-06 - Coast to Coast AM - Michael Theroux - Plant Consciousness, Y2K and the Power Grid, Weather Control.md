@@ -2428,7 +2428,7 @@ Mhm.
 2773.
 
 [03:05:19] Art Bell:  
-Okay, that's 1-888-825-2773. Next obvious question: What do you have in publication that would be interesting for—
+Okay, that's 1-888-825-2773. Next obvious question: What do you have in publication that would be interesting for-
 
 [03:05:27] Michael Theroux:  
 Well, we publish a quarterly journal. It's been going on since 1945. I have contributed to a number of books that we have in our catalog too, and you can get a free catalog from us by calling that number.

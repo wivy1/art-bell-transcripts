@@ -455,7 +455,7 @@ Well, that too, and it also leads to questions like, in the sense of manipulatin
 There they are, and it looks like this world is directly ahead. I mean, when you get a news story that says the first quantum computer, albeit kind of like a Commodore 64 or something, by comparison is here and available to be purchased now. Well, we've all watched what's happened to regular computers, so you just know in the next-well, I don't know what next decade or less-that we'll be able to. Well, I'm not even going to venture a guess. It may be that in the next decade we'll have that Matrix you just talked about.
 
 [00:38:38] Caller 8:  
-Yeah, I see it as a total possibility, and it also raises—
+Yeah, I see it as a total possibility, and it also raises-
 
 [00:38:42] Art Bell:  
 A good one or a bad one, sir?
@@ -1234,7 +1234,7 @@ Jennifer, hold it right there. We're at a break. I have to break here. We'll be 
 Here I am. Let me set this up a little. I'm well aware that we're all traveling in time. We're all moving along at exactly the speed of time, right? So we're traveling in time from the present into the future. We're constantly doing that. I'm also aware that if we fire ourselves off in a rocket and go light years out and come back, we have essentially traveled in time. But I'm eternally curious whether, save those two possibilities, time travel will ever be possible. I speak now of a machine with levers and knobs, and probably lots of energy that'll take us backward in time, or into the future. In a moment, we'll ask. Okay, Jennifer, a time machine.
 
 [01:39:55] Jennifer Ouellette:  
-Ah, well, you know I'm as fascinated by time travel as you are, but we're not going to get Doctor Who's TARDIS anytime soon. But I actually do love the idea of being able to travel, you know, back in time. You had talked about, you know, special relativity and how if you travel faster and faster, you can actually travel into the future. Traveling back—
+Ah, well, you know I'm as fascinated by time travel as you are, but we're not going to get Doctor Who's TARDIS anytime soon. But I actually do love the idea of being able to travel, you know, back in time. You had talked about, you know, special relativity and how if you travel faster and faster, you can actually travel into the future. Traveling back-
 
 [01:40:19] Art Bell:  
 Do you have a cell phone?

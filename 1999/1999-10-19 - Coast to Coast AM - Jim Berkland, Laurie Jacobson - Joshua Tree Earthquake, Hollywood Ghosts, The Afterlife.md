@@ -33,7 +33,7 @@ Yeah.
 Because I knew if it were that way, they would really be in bad shape up there.
 
 [00:09:57] Art Bell:  
-Yeah, that really I really did have time to think those two things. First, I was not sure we were going to survive it because it just kept building in waves, and pictures were tilting on the wall, and you know this place was really rocking. And I've got a giant building up here, a racquetball court, which is you know like twenty some odd feet in the air. I've got a 100-foot tower out there. I was visualizing it, a sort of... You imagine what—
+Yeah, that really I really did have time to think those two things. First, I was not sure we were going to survive it because it just kept building in waves, and pictures were tilting on the wall, and you know this place was really rocking. And I've got a giant building up here, a racquetball court, which is you know like twenty some odd feet in the air. I've got a 100-foot tower out there. I was visualizing it, a sort of... You imagine what-
 
 [00:10:24] Jim Berkland:  
 Oh, sure. Well, the Anchorage Tower went down in the Good Friday earthquake in Alaska.
@@ -267,7 +267,7 @@ I do think I do recall you said something like that.
 Yeah.
 
 [00:23:46] Art Bell:  
-Well, I'm not all happy I did, frankly. Look, CNN is running quite a few stories now on how many 7.0 or greater earthquakes are going on in sort of a spate right now around the world. Is there—
+Well, I'm not all happy I did, frankly. Look, CNN is running quite a few stories now on how many 7.0 or greater earthquakes are going on in sort of a spate right now around the world. Is there-
 
 [00:24:02] Jim Berkland:  
 We went about two months with none. Now we're up to 12, which is right on schedule for the annual average of about 15.
@@ -426,7 +426,7 @@ And if you're in any earthquake-prone area, that's a truism.
 So is it true then that without the little quakes, the pressure is not relieved in small amounts, and you get a big release?
 
 [00:30:53] Jim Berkland:  
-Well, it's a common feeling, but remember, it takes a million fours to equal one eight, or a thousand fours to equal one six, because of the 32 times for each full magnitude level rise. And so, if you skip a magnitude, it's about 1,000 times. And so, it takes an awful lot of little ones. We don't get that many little ones. And my seismology professor Perry Byerly just used to say, "Well, it's just an indication that something still has unease down below." And so, the little ones don't do much help, but they do help point out sometimes after a long drought period that something's brewing. So if you get a little rash of small ones, this is how the Chinese one of the ways besides the animals that the Chinese evacuated Haicheng in 1975, and that was on the first public reaction, public pronouncement I had made about the likely seismic window, and on the last day of that window, when that quake hit, and that was also following an eclipse. You know, you probably saw maybe saw some of the pictures of the Blue Mosque in Istanbul, and some of the reading magazines that showed the, um—
+Well, it's a common feeling, but remember, it takes a million fours to equal one eight, or a thousand fours to equal one six, because of the 32 times for each full magnitude level rise. And so, if you skip a magnitude, it's about 1,000 times. And so, it takes an awful lot of little ones. We don't get that many little ones. And my seismology professor Perry Byerly just used to say, "Well, it's just an indication that something still has unease down below." And so, the little ones don't do much help, but they do help point out sometimes after a long drought period that something's brewing. So if you get a little rash of small ones, this is how the Chinese one of the ways besides the animals that the Chinese evacuated Haicheng in 1975, and that was on the first public reaction, public pronouncement I had made about the likely seismic window, and on the last day of that window, when that quake hit, and that was also following an eclipse. You know, you probably saw maybe saw some of the pictures of the Blue Mosque in Istanbul, and some of the reading magazines that showed the, um-
 
 [00:32:12] Art Bell:  
 Oh, yes. Oh, yes.

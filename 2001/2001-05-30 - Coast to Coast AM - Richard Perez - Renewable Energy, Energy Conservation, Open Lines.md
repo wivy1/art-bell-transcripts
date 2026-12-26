@@ -3278,7 +3278,7 @@ Hi. Oh, wow, Art, I got through.
 Yes.
 
 [03:18:33] Caller 35:  
-What do you suppose? Now we have what they consider to be sonic whistles that we use to retrieve our dogs. Sonic. Now, in the Philadelphia experiment, those sounds, the harmonic sounds that they produce, were theoretically used to imitate the Earth's own sound. And what I've been applying is amplifying that against the sound of amplified recordings of light in increased speed at light, you should say. And I've been having some pretty good results with the shifting, the shifting of time. I feel that I've increased within 30 seconds minimum, and I just want to see see what what you and maybe some other callers might—
+What do you suppose? Now we have what they consider to be sonic whistles that we use to retrieve our dogs. Sonic. Now, in the Philadelphia experiment, those sounds, the harmonic sounds that they produce, were theoretically used to imitate the Earth's own sound. And what I've been applying is amplifying that against the sound of amplified recordings of light in increased speed at light, you should say. And I've been having some pretty good results with the shifting, the shifting of time. I feel that I've increased within 30 seconds minimum, and I just want to see see what what you and maybe some other callers might-
 
 [03:19:23] Art Bell:  
 You're claiming—hold it, hold it. You're claiming through your cell phone misery there that you have shifted time by 30 seconds. Is that correct?
@@ -3590,7 +3590,7 @@ I. And it wasn't a dream because I've had lots of wet dreams. I've had lots. I'v
 Yes.
 
 [03:28:24] Caller 37:  
-So, I mean, well, do you think—
+So, I mean, well, do you think-
 
 [03:28:25] Art Bell:  
 You're not alone.

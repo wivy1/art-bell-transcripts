@@ -86,7 +86,7 @@ I was the officer on duty the night when this incident happened. I mean, I was t
 Okay.
 
 [00:05:40] Chris:  
-It's normally not my task to do things for the Air Force in general, but—
+It's normally not my task to do things for the Air Force in general, but-
 
 [00:05:45] Art Bell:  
 Chris, I don't know how much you can tell us. For example, can you tell us what base you were at?

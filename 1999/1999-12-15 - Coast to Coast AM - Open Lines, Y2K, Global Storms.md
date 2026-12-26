@@ -334,7 +334,7 @@ Well, I can assure you, you are not your average born again, because I have talk
 East of the Rockies, you're on the air. Hi.
 
 [00:55:44] Caller 5 (Linda):  
-Hi. I was wondering—
+Hi. I was wondering-
 
 [00:55:45] Art Bell:  
 You're gonna have to yell at us, dear. Where are you?
@@ -760,7 +760,7 @@ How did I find that out exactly?
 Oh man!
 
 [01:19:19] Caller 11:  
-Yeah, basically, it really shook me up pretty much last year, and I was hoping to talk to the minister that was regularly there, and he wasn't there, and—
+Yeah, basically, it really shook me up pretty much last year, and I was hoping to talk to the minister that was regularly there, and he wasn't there, and-
 
 [01:19:30] Art Bell:  
 Oh, too bad, because I was about to ask you to get hold of this minister and have him call me.
@@ -1125,7 +1125,7 @@ Well, she was probably screaming, actually.
 Just a step—no, no, I mean, that was before birth.
 
 [01:40:51] Art Bell:  
-Women—
+Women-
 
 [01:40:51] Caller 14:  
 Before birth.
@@ -1137,7 +1137,7 @@ Women actually can't be talked to during the labor process, and they generally b
 No, but I'm talking long before birth.
 
 [01:41:03] Art Bell:  
-I see. You—so you're talking about actually in the womb itself while you were—
+I see. You—so you're talking about actually in the womb itself while you were-
 
 [01:41:07] Caller 14:  
 Yes, I have memories of that.
@@ -1215,7 +1215,7 @@ Well, the records involving all of that and a lot of other things are sealed and
 Mm-hmm. Well,
 
 [01:47:31] Art Bell:  
-I mean, I'll—
+I mean, I'll-
 
 [01:47:32] Caller 15:  
 I tend to. I. I. You know what? I agree with you completely, but I also tend to think that if this is forgotten, it will be completely forgotten. I think it's something that needs to be kept in the public's mind. It needs to be out there, and you know, working for mainstream media, it isn't always easy to do that, but I think your show provides a perfect venue for that. I mean,

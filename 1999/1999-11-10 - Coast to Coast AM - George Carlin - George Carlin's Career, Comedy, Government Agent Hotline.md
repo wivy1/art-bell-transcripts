@@ -694,7 +694,7 @@ Okay. Well, the problem is this would be an excellent forum, but it's so hard to
 But you really are a federal agent.
 
 [01:03:41] Caller 7:  
-I really am, and not only am I, I think I could probably help you in authenticating and screening some of the callers with two questions, probably per caller, which would open the lines for legitimate—
+I really am, and not only am I, I think I could probably help you in authenticating and screening some of the callers with two questions, probably per caller, which would open the lines for legitimate-
 
 [01:03:55] Art Bell:  
 Good. Let's have them.
@@ -1303,7 +1303,7 @@ Yes.
 What do you think of Las Vegas now?
 
 [01:37:41] George Carlin:  
-Well, I'm kind of separate from this culture here. The one good thing, and I'll get back to your the basic part of your question. The one good thing these days here is that there are really a lot of first-class restaurants now. There might be 20 to 30 restaurants where you can really count on the food, but this is this is what it what it shows itself to be. I don't, you know, I work in theaters primarily. I do about a hundred or 120 theaters and concert halls a year. Most of them are about 2,500 seaters, and that is my general career along with my HBO shows. And I come here about 10 or 12 weeks a year to give a little rest to those markets that I'm usually going to Seattle and Miami and Pittsburgh. And you have to rest them a little bit. You can't be going back every year. So I get down. I can earn a little money here, and I can stay in one place for two or three weeks at a time. I don't have to pack every day. I can write. Oh, sure. Yeah. So that's my reason for being here. But and that's the only reason I can tolerate it because it does something for me. It's tit for tat. I'm not a schmoozer. I'm not a hangout guy. I never hung out with show business people. I don't know many of them. I don't have a lot of industry friends. I have a small circle of friends. Most of them are unrelated to show business. So here I'm a kind of alien. There's a topic for us. I'm a kind of alien, and I—
+Well, I'm kind of separate from this culture here. The one good thing, and I'll get back to your the basic part of your question. The one good thing these days here is that there are really a lot of first-class restaurants now. There might be 20 to 30 restaurants where you can really count on the food, but this is this is what it what it shows itself to be. I don't, you know, I work in theaters primarily. I do about a hundred or 120 theaters and concert halls a year. Most of them are about 2,500 seaters, and that is my general career along with my HBO shows. And I come here about 10 or 12 weeks a year to give a little rest to those markets that I'm usually going to Seattle and Miami and Pittsburgh. And you have to rest them a little bit. You can't be going back every year. So I get down. I can earn a little money here, and I can stay in one place for two or three weeks at a time. I don't have to pack every day. I can write. Oh, sure. Yeah. So that's my reason for being here. But and that's the only reason I can tolerate it because it does something for me. It's tit for tat. I'm not a schmoozer. I'm not a hangout guy. I never hung out with show business people. I don't know many of them. I don't have a lot of industry friends. I have a small circle of friends. Most of them are unrelated to show business. So here I'm a kind of alien. There's a topic for us. I'm a kind of alien, and I-
 
 [01:39:12] Art Bell:  
 Do you find you withdraw more and more and more?
@@ -1555,13 +1555,13 @@ Embedded chips in power companies across America.
 Right.
 
 [01:52:32] Art Bell:  
-If the power were to go off—
+If the power were to go off-
 
 [01:52:34] George Carlin:  
 Yeah.
 
 [01:52:35] Art Bell:  
-for two weeks, or a month—
+for two weeks, or a month-
 
 [01:52:38] George Carlin:  
 Right.
@@ -2023,7 +2023,7 @@ Really? Yeah. Art, you know, my biggest sadness is that I do go to sleep. Not my
 Okay, then listen to me. Tomorrow night,
 
 [02:26:21] George Carlin:  
-I don't—
+I don't-
 
 [02:26:22] Art Bell:  
 Have you ever heard of Ed Dames?
@@ -2845,10 +2845,10 @@ News Watch Magazine, yes. And they say it's coming.
 Yes.
 
 [03:07:26] Art Bell:  
-Well, how does that—
+Well, how does that-
 
 [03:07:27] Caller 15:  
-And the reason I—
+And the reason I-
 
 [03:07:28] Art Bell:  
 But how does that prove it? I mean, a lot of magazines say a lot of things.

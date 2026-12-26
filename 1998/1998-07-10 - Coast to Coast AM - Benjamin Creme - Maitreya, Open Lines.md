@@ -422,13 +422,13 @@ Oh, gosh we walked for an hour and a half.
 I found it in about 10 minutes.
 
 [00:32:28] Art Bell:  
-Well, you probably got straight—
+Well, you probably got straight-
 
 [00:32:29] Caller 3 (Jeff):  
 You just look at the markings on the wall.
 
 [00:32:30] Art Bell:  
-You probably got straight—
+You probably got straight-
 
 [00:32:30] Caller 3 (Jeff):  
 Follow the cobblestone up.

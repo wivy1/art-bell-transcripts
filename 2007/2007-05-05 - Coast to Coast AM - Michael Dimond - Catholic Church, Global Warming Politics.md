@@ -1339,7 +1339,7 @@ That's why the high priest said he's committed blasphemy. He claimed to be God.
 Have you seen the movie or read the book? Da Vinci Code. We don't do we don't plot against the Christianity, and we don't twist things around and rewriting books and searching for Jesus Christ's grave and digging bones and all that. I mean, it's ridiculous. Leave it alone.
 
 [02:20:28] Michael Dimond:  
-But the problem is, if you accept him as a prophet, you have to accept—
+But the problem is, if you accept him as a prophet, you have to accept-
 
 [02:20:34] Art Bell:  
 Okay, only one person can talk at a time.

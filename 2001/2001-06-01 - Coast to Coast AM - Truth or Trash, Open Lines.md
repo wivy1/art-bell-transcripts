@@ -3148,7 +3148,7 @@ Yeah.
 Good God. Anyway, Vic. I mean, I can. I can.
 
 [02:03:47] Caller 70 (Vic):  
-The rest of my story is—
+The rest of my story is-
 
 [02:03:48] Art Bell:  
 I can submit it to a jury right now, Vic.
@@ -4123,7 +4123,7 @@ Right. And I'm going. Oh my god.
 Ha ha ha ha.
 
 [02:40:20] Caller 84:  
-Now, sir—
+Now, sir-
 
 [02:40:20] Art Bell:  
 The judge here is going to handle this himself, and I'm going to say true.

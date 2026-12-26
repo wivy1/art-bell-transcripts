@@ -227,7 +227,7 @@ I see. All right. Well, keep those eyes on the road.
 Yeah. Thank you for not shriveling up.
 
 [00:25:38] Art Bell:  
-I'll see you—
+I'll see you-
 
 [00:25:38] Caller 3:  
 When you, when you quote-unquote retired.
@@ -452,7 +452,7 @@ P-H-D. I don't have a computer.
 You don't have a computer.
 
 [00:36:15] Caller 8 (Steve):  
-This guy is a PhD. He's a creator of—
+This guy is a PhD. He's a creator of-
 
 [00:36:17] Art Bell:  
 You mean you can't go to a library, sir, a library and get to a computer?

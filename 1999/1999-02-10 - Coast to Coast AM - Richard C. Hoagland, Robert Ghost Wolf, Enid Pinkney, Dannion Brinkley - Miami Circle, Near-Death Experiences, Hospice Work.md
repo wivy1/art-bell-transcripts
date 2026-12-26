@@ -2534,10 +2534,10 @@ Yeah, see, that's exactly what I've been telling them in sort of a less elegant 
 But see, listen, guys, hospice doesn't. You don't have to tell them there's an afterlife. You can tell them that you don't know. They need to process the end of their life. They need somebody to listen. They need to go back through a lot of things. It doesn't just require being able to tell person there's a life after death. It requires that there's a quality of their life right then, and that you've come to bear witness to that fact so that they can process. A lot of people who are just by themselves and they're lying in a hospital bed or in a VA, they got no one except to keep boiling that stuff over in their minds. You walk in and you just sit down and let them talk. You'll be amazed at what you learn, and you'll be amazed at what that person got to process something that you could just think about. I don't. I have a lot of hospice friends who I never bring up the afterlife. I never even bring it up because I'm not trying to push anything on anybody. I want that person to know that the dignity of their life and who they are is appreciated, and that's what you know. We train volunteers, we train people how to handle every type of situation, and so you know when to shut up, or you know when to bring up something, or when not to. I mean, this is we one of our parts of our training is how to be a good listener, and it doesn't, you know, the quality and the dignity of that person's life means something, and they have somebody to help them in it. And maybe, you know, a lot of times you hear about what they wish they had done, and if they could live their life over. And there are questions that you can ask that that person really gets to review their life, and you never talk about it. You can just say, "Look, I don't know if there's a life after death. I just want you to be able to tell me your life story."
 
 [02:54:56] Art Bell:  
-Yeah, but I would want to be able to say that, Dan. I would want to be able to say that I have knowledge. That's the kind of comfort you can really give to somebody. You've been there and back. I haven't. This caller—
+Yeah, but I would want to be able to say that, Dan. I would want to be able to say that I have knowledge. That's the kind of comfort you can really give to somebody. You've been there and back. I haven't. This caller-
 
 [02:55:09] Dannion Brinkley:  
-Does not like to think about—
+Does not like to think about-
 
 [02:55:10] Art Bell:  
 Yeah, and this caller hasn't, and so you've got to shift your perspective a little to understand the hesitancy that we would feel in that kind of situation, not being able to give the kind of assurance that you can give. Tough, it's tough.
@@ -2611,7 +2611,7 @@ Yes. Final segment here, and here we go. First-time caller line. You're on the a
 Cedar Rapids, Iowa.
 
 [03:00:01] Art Bell:  
-Cedar Rapids, Iowa. Okay, you're going to—
+Cedar Rapids, Iowa. Okay, you're going to-
 
 [03:00:03] Dannion Brinkley:  
 I can't hear her, Art.

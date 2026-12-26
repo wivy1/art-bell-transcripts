@@ -1607,7 +1607,7 @@ Oh yes.
 But Art your program? Some you sometimes infuriate me, but you have the data. You name the subject. Last couple nights ago with the ham, wonderful material you present.
 
 [02:31:39] Art Bell:  
-Well, and I, I—
+Well, and I, I-
 
 [02:31:40] Caller 10 (Jake):  
 Except your ego.
@@ -2006,7 +2006,7 @@ Yeah, I'm killing my radio. Hi, Art.
 Hi there.
 
 [02:55:05] Caller 16 (Kathy):  
-This is Kathy in Oklahoma City, and—
+This is Kathy in Oklahoma City, and-
 
 [02:55:07] Art Bell:  
 Yes, ma’am.

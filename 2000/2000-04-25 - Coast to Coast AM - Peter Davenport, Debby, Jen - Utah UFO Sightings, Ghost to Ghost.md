@@ -815,7 +815,7 @@ And from what the neighbors said, he was building it himself, and it was never r
 Boy, here we go again.
 
 [00:42:43] Caller 3 (Steve):  
-And then it was purchased from that family by a madam, who—
+And then it was purchased from that family by a madam, who-
 
 [00:42:51] Art Bell:  
 A madam?

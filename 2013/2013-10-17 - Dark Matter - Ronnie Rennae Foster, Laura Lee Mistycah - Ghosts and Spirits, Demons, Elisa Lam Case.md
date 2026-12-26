@@ -1157,7 +1157,7 @@ And you can see them all over the place, and they're not afraid, and you can't i
 Well, I would say they were well intentions, well intentioned, but not particularly well organized.
 
 [01:43:15] Laura Lee Mistycah:  
-The indigos, or—
+The indigos, or-
 
 [01:43:16] Art Bell:  
 No, the occupiers who were indigos.

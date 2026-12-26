@@ -2521,7 +2521,7 @@ And they don't say Arctic plants; they say what were tropic plants, tropical pla
 There, there's like there is no papers that say that.
 
 [02:38:11] Art Bell:  
-Well, yes—
+Well, yes-
 
 [02:38:11] Caller 8 (John):  
 That's the problem. It's a myth. That's a myth.

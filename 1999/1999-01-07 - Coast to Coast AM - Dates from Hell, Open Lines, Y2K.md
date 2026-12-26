@@ -2299,7 +2299,7 @@ Yeah, so it was. She ended up storming out of the pool hall, and I kicked myself
 So you, you, you, in misery, did go to the other. You went to the other girl.
 
 [01:45:58] Caller 26:  
-Yeah, well, we. She wanted to watch a movie. She ended up dating my best friend anyway, so—
+Yeah, well, we. She wanted to watch a movie. She ended up dating my best friend anyway, so-
 
 [01:46:03] Art Bell:  
 So you— Oh, yeah?
@@ -2308,7 +2308,7 @@ So you— Oh, yeah?
 Nothing came of— yeah, nothing came of that.
 
 [01:46:04] Art Bell:  
-So you never, you never saw this woman, this beautiful—
+So you never, you never saw this woman, this beautiful-
 
 [01:46:08] Caller 26:  
 No, she, she disappeared from the face of the

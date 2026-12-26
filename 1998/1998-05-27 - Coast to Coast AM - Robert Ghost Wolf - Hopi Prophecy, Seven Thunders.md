@@ -1001,7 +1001,7 @@ We start to see the fish dying. We start to see the oceans start to die. We see 
 Yes.
 
 [01:17:01] Robert Ghost Wolf:  
-And you go to Arizona, and you go and you go and fish, and you get these little eight-inch trout because they dump them in the lakes every year. Otherwise, there would be no trout. You go along the banks and the shores of the creeks, up and through Canada, and up and through New England, and up through Montana, and you see a lot of the vegetation that used to grow there not there anymore. That's part of the waters dying. The waters also support the plants that grow along the riverbanks. The fish aren't are dying. The frogs are disappearing. We're seeing this all over. And—
+And you go to Arizona, and you go and you go and fish, and you get these little eight-inch trout because they dump them in the lakes every year. Otherwise, there would be no trout. You go along the banks and the shores of the creeks, up and through Canada, and up and through New England, and up through Montana, and you see a lot of the vegetation that used to grow there not there anymore. That's part of the waters dying. The waters also support the plants that grow along the riverbanks. The fish aren't are dying. The frogs are disappearing. We're seeing this all over. And-
 
 [01:17:35] Art Bell:  
 All, all of that is well underway. Has been for some time.

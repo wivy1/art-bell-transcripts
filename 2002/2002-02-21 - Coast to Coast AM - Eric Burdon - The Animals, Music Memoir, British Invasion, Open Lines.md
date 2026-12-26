@@ -1022,7 +1022,7 @@ Oh yeah. There are certain gigs, certain places, and at certain times, of course
 You know when you're in the zone, right?
 
 [01:01:56] Eric Burdon:  
-Yeah. Yeah. You just look out there and you see these faces lit up. You know, eyes wide open. Everybody's just lit up by what you're doing. That's—
+Yeah. Yeah. You just look out there and you see these faces lit up. You know, eyes wide open. Everybody's just lit up by what you're doing. That's-
 
 [01:02:05] Art Bell:  
 That's it. Eric, hold on. We're at the bottom of the hour. We'll be right back. I've got Eric Burdon here. I'm Art Bell. This is Coast to Coast AM.
@@ -2045,7 +2045,7 @@ Pretty good.
 I had a couple of comments about Jimi Hendrix and a question about Jimi, really quickly. Yeah. The comments are: I've been researching Jimi's life and music and everything for pushing 25 years, and I thoroughly believe that Jimi was murdered. It's next to impossible for someone to drown themselves in red wine, and I just you know there's so such a focus on a lot of the drugs and so forth around Jimi's life, and every opportunity I get, I try to, if you will, resurrect some of Jimi's reputation. It doesn't bring him back, but he was such an incredible person, living out his potential that this narrow focus it seems to be pervasive. The other thing that I found out, and while I understand that Jimi experimented with heroin, he was not a junkie and was actually terrified of needles.
 
 [02:21:12] Eric Burdon:  
-I believe that's true, yes, sir. But you know, there was so much light around the guy, but he attracted so much darkness in those last days in London. And I, the first night he turned up to jam with me at Ronnie Scott's Club, right? He definitely, I definitely could smell it. He was okay, out of control. But the next night, as I say, he came back and he was totally straight. He was totally straight. So that, to me, that proves he was dabbling and chipping. But I don't think he was, um … and, um—
+I believe that's true, yes, sir. But you know, there was so much light around the guy, but he attracted so much darkness in those last days in London. And I, the first night he turned up to jam with me at Ronnie Scott's Club, right? He definitely, I definitely could smell it. He was okay, out of control. But the next night, as I say, he came back and he was totally straight. He was totally straight. So that, to me, that proves he was dabbling and chipping. But I don't think he was, um … and, um-
 
 [02:21:49] Caller 14 (Brian):  
 Mike and Major—my, my last thing here really quickly is that I've definitely experienced Jimi's spirit before, and I don't do drugs at all. Over the last years, I've had some really more vivid and real than this world with Jimi. And my question to you is: Do you ever have you experienced Jimi's spirit being with you or coming to you and being connected with you?
