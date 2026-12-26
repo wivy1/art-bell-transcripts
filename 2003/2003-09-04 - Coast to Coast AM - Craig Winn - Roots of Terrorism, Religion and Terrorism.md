@@ -605,13 +605,19 @@ The first group I met with was a political group of terrorists. They were member
 Well, you mentioned they had some M16s.
 
 [01:09:39] Craig Winn:  
-And the two lieutenants said, "And we were trained by the CIA in America, in Virginia. No
+And the two lieutenants said, "And we were trained by the CIA in America, in Virginia."
 
 [01:09:47] Art Bell:  
-Figures.
+That figures.
 
 [01:09:47] Craig Winn:  
-And when I came back and was debriefed by the CIA, they said, "Yes, in fact, we did supply the the guns. We supplied them on orders from Bill Clinton, following the Oslo Accords. Yasser Arafat said, 'I'm going to need a police department to be able to hunt down the the terrorists and do my job.'
+And when I came back and was debriefed by the CIA, they said, "Yes, in fact, we did supply the the guns. We supplied them on orders from Bill Clinton, following the Oslo Accords. Yasser Arafat said, 'I'm going to need a police department
+
+[01:10:01] Art Bell:  
+Mm.
+
+[01:10:01] Craig Winn:  
+To be able to hunt down the the terrorists and do my job.'
 
 [01:10:04] Art Bell:  
 That's true.

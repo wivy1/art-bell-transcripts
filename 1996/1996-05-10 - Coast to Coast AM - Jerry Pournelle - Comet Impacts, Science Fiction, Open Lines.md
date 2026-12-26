@@ -2779,11 +2779,14 @@ Wow!
 [02:36:48] Caller 39 (Jimmy):  
 The state epidemiologist explains that there is some question as to the validity of the results of these tests due to high algae levels, which can sometimes present false results. However, because the risk which may be posed to individuals who are more susceptible to infection, such as HIV-positive individuals or cancer patients receiving chemotherapy, makes issuance of a warning a necessity.
 
+[02:37:10] Art Bell:  
+Hmm.
+
 [02:37:11] Art Bell:  
-So you,
+So you-
 
 [02:37:12] Caller 39 (Jimmy):  
-You said this may well end up being a false alarm, but we can't take any chances. Further testing will be ongoing over the weekend. They hope to have results by Monday, so they can say yes or no.
+The epidemiologist said this may well end up being a false alarm, but we can't take any chances. Further testing will be ongoing over the weekend. They hope to have results by Monday, so they can say yes or no.
 
 [02:37:25] Art Bell:  
 When did this news break?
@@ -2792,16 +2795,22 @@ When did this news break?
 Sometime this evening. I was asleep myself.
 
 [02:37:30] Art Bell:  
-Oh, okay. So it's late news then. Six o'clock. Yeah. Okay.
+Oh, okay. So it's late news then.
+
+[02:37:33] Caller 39 (Jimmy):  
+Six o'clock.
+
+[02:37:34] Art Bell:  
+Yeah. Okay.
 
 [02:37:34] Caller 39 (Jimmy):  
-Or.
+Or so.
 
 [02:37:35] Art Bell:  
 That's very unsettling.
 
 [02:37:37] Caller 39 (Jimmy):  
-I guess everybody's in a panic out here.
+And I guess everybody's in a panic out here.
 
 [02:37:39] Art Bell:  
 Yeah.

@@ -654,10 +654,40 @@ But the more we think about these things ahead of time, this is my job to think 
 Right?
 
 [01:13:59] Wil McCarthy:  
-To anticipate problems in the future, and to write about them partly to entertain people, but also partly to sort of warn them about what's coming. And this is one of the one of the jobs that science fiction performs. One of the one of the social goods that science fiction does is to warn people about things that are coming down the pipe, like cloning, for example, so that we can prepare ourselves, so that we can think about the moral implications and decide what we'd like to do well in advance. Now, you're probably right that programmable matter will be introduced before any means of protecting it, and then you know there may be a few occurrences of some malicious hacking, which causes undesired consequences, and then the protections will be added in later. The fortunate thing with programmable matter, as opposed to nanotechnology, is that nanotechnology really could cause sort of widespread harm.
+To anticipate problems in the future, and to write about them partly to entertain people, but also partly to sort of warn them about what's coming, and-
+
+[01:14:09] Art Bell:  
+Mm-hmm.
+
+[01:14:09] Wil McCarthy:  
+And this is one of the jobs that science fiction performs. One of the social goods that science fiction does
+
+[01:14:19] Art Bell:  
+Does it mean-
+
+[01:14:19] Wil McCarthy:  
+Is to warn people about things that are coming down the pipe, like cloning, for example,
+
+[01:14:24] Art Bell:  
+Ah.
+
+[01:14:24] Wil McCarthy:  
+So that we can prepare ourselves, so that we can think about the moral implications and decide what we'd like to do well in advance.
+
+[01:14:32] Art Bell:  
+Mm-hmm.
+
+[01:14:32] Wil McCarthy:  
+Now, you're probably right that programmable matter will be introduced before any means of protecting it, and then you know there may be a few occurrences of some malicious hacking, which causes undesired consequences, and then the protections will be added in later. The fortunate thing with programmable matter, as opposed to nanotechnology, is that nanotechnology really could cause sort of widespread harm.
 
 [01:15:01] Art Bell:  
-Well, you know, I mean, right now we've got nuclear proliferation. We've got North Korea counting the bombs they're making, and eventually nanotechnology, the hacking of atoms, the programming of atoms. All of this will eventually get into almost all hands. I mean, if atomic weapons can do that, then these technologies too, if they're not born there, and we can hope they'll be born here, in the better place, will eventually get there. And so, won't there come a time? I mean, imagine this, Wil, as a science fiction writer. There is going to come a time when the ability destroy the world reaches the hands of people who have the will to destroy the world, isn't that inevitable?
+Well-
+
+[01:15:01] Wil McCarthy:  
+If you-
+
+[01:15:03] Art Bell:  
+You know, I mean, right now we've got nuclear proliferation. We've got North Korea counting the bombs they're making, and eventually nanotechnology, the hacking of atoms, the programming of atoms. All of this will eventually get into almost all hands. I mean, if atomic weapons can do that, then these technologies too, if they're not born there, and we can hope they'll be born here, in the better place, will eventually get there. And so, won't there come a time? I mean, imagine this, Wil, as a science fiction writer. There is going to come a time when the ability destroy the world reaches the hands of people who have the will to destroy the world, isn't that inevitable?
 
 [01:15:58] Wil McCarthy:  
 Yes and no. If you let it, if you simply let technology disperse freely, well,

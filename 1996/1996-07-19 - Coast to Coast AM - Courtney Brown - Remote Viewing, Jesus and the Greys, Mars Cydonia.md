@@ -228,13 +228,25 @@ We have found out that in other in the subspace side of life, since you don't di
 I was honored to interview Robert Monroe before he died.
 
 [00:36:51] Courtney Brown:  
-He's a great being, and when at the Monroe Institute, they have found out using different technology, but technology that has also been extensively used by the U.S. military, that when people graduate from the human school, from the human experience, when they go on and they finally have had enough, they are extremely well respected out there. Basically, when it's one of these situations, you find someone that no longer comes back into human form, no longer needs the experience, goes on and does other bigger, better things. I mean, infinity is a long time to be alive, so they have to keep on doing things, but when other beings interact with someone who's graduated from the human experience, the word has it that they're incredibly impressed. It's like it's sort of like you bump into them and say, "Wow, you're a very impressive person. Where'd you come from?" And the person would say, "Well, I'm just so and so, but I, I used to be a human. I don't do that anymore." And the and the other person would say, "A human? You mean you you graduated from the human stuff? I mean, you became basically self realized while you were a human. You became you became aware of who you were inside the human limited form." And the person would say, "Yeah, that's what I did." And then the other person would say, "Well, now wait a sec. This is like amazing. Like start in the beginning. We have to know everything about how do how'd you do this? You were born, all.
+He's a great being, and when at the Monroe Institute, they have found out using different technology, but technology that has also been extensively used by the U.S. military, that when people graduate from the human school, from the human experience, when they go on and they finally have had enough, they are extremely well respected out there. Basically, when it's one of these situations, you find someone that no longer comes back into human form, no longer needs the experience, goes on and does other bigger, better things. I mean, infinity is a long time to be alive, so they have to keep on doing things, but when other beings interact with someone who's graduated from the human experience, the word has it that they're incredibly impressed. It's like it's sort of like you bump into them and say, "Wow, you're a very impressive person. Where'd you come from?" And the person would say, "Well, I'm just so and so, but I, I used to be a human. I don't do that anymore." And the and the other person would say, "A human? You mean you you graduated from the human stuff? I mean, you became basically self realized while you were a human. You became you became aware of who you were inside the human limited form." And the person would say, "Yeah, that's what I did." And then the other person would say, "Well, now wait a sec. This is like amazing. Like start in the beginning. We have to know everything about how do how'd you do this? You were born, all right?
 
 [00:38:14] Art Bell:  
-Right? And then what happens? It's like like a monkey can suddenly talk.
+It's like-
+
+[00:38:15] Courtney Brown:  
+And then what happens?"
+
+[00:38:16] Art Bell:  
+It's like a monkey can suddenly talk.
 
 [00:38:20] Courtney Brown:  
-Yeah, it's a very impressive thing when someone graduates from the human experience. That's what we that's what Bob Monroe and their institute have found out extensively, and we fairly rare occurrence. Pardon me,
+Yeah, it's a very impressive thing when someone graduates from the human experience. That's what we that's what Bob Monroe and their institute have found out extensively, and we've corroborated much of that.
+
+[00:38:28] Art Bell:  
+Fairly rare occurrence.
+
+[00:38:30] Courtney Brown:  
+Pardon me?
 
 [00:38:30] Art Bell:  
 Fairly rare occurrence.
@@ -252,16 +264,40 @@ That's what the human experience basically is.
 Yes, indeed. But in terms of rising beyond or even approaching graduation, you're speeding these souls, these people, toward that end. And have you ever been concerned that you are indulging an unnatural process?
 
 [00:40:01] Courtney Brown:  
-No, we're learning, and it's not unnatural at all because we're not doing anything that's unnatural, other than learning in the remote viewing sense to shift the awareness to something that is already there, something that has already been there since the beginning of time. It's just a flavor of information, a sense of data that is coming across that is mostly ignored, except in those intuitive moments. For example, if a woman with children, any mother will tell you that if something's wrong with her kids-I mean, seriously wrong with one of her children-she'll know it in her heart. She'll will have no ambiguity. Something's wrong. Or if something's wrong with a person's spouse, the other person often knows, as in the heart, something's going on. And what that is is the subspace side of life that the soul does, the subspace being that aspect is picking up remote viewing in a sense, and in a very crude way, bludgeoning through all the electrochemical apparatus that's genetically that's genetically programmed, bludgeoning through that awareness into the physical electrochemical brain so that it comes through finally that something's wrong, and we pick it up as an intuition. What remote viewing is, scientific remote viewing, the version that we use here at the Farsight Institute, is a way of writing down those intuitions in a scientifically controlled fashion,
+No, we're learning, and it's not unnatural at all because we're not doing anything that's unnatural, other than learning in the remote viewing sense to shift the awareness to something that is already there, something that has already been there since the beginning of time. It's just a flavor of information, a sense of data that is coming across that is mostly ignored, except in those intuitive moments. For example, if a woman with children, any mother will tell you that if something's wrong with her kids-I mean, seriously wrong with one of her children-she'll know it in her heart.
+
+[00:40:38] Art Bell:  
+She'll know it. Yes.
+
+[00:40:39] Courtney Brown:  
+She'll will have no ambiguity. Something's wrong. Or if something's wrong with a person's spouse, the other person often knows, as in the heart, something's going on. And what that is is the subspace side of life that the soul does, the subspace being that aspect is picking up remote viewing in a sense, and in a very crude way, bludgeoning through all the electrochemical
+
+[00:41:00] Art Bell:  
+Mm.
+
+[00:41:00] Courtney Brown:  
+Apparatus that's genetically-
+
+[00:41:01] Art Bell:  
+Yes.
+
+[00:41:02] Courtney Brown:  
+That's genetically programmed, bludgeoning through that awareness into the physical electrochemical brain so that it comes through finally that something's wrong, and we pick it up as an intuition. What remote viewing is, scientific remote viewing, the version that we use here at the Farsight Institute, is a way of writing down those intuitions in a scientifically controlled fashion,
 
 [00:41:26] Art Bell:  
-Disciplined to get
+Disciplined.
 
 [00:41:27] Courtney Brown:  
-The accuracy up.
+So to get the accuracy up.
 
 [00:41:28] Art Bell:  
-Disciplined would be a good word, wouldn't it, for that? In other words, a disciplined intuition.
+Disciplined
+
+[00:41:30] Courtney Brown:  
+Mm-hmm.
+
+[00:41:30] Art Bell:  
+Would be a good word, wouldn't it, for that? In other words, a disciplined intuition.
 
 [00:41:35] Courtney Brown:  
 That's a good way of writing. That's a good way of talking about it. You might also add to it a discipline with a involved set of mechanical procedures. So it's not that you simply have to be disciplined like an army sergeant, but you're following a set of procedures. We know how the we've got the bugs worked out of these procedures. In fact, the procedures that we now use at the Farsight Institute, scientific remote viewing, are much more evolved than the early military version. Everything changes as it proceeds, and I'm a scientist more than anything else.
