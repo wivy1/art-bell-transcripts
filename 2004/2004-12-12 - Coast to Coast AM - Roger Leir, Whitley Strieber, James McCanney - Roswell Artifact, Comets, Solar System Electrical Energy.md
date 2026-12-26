@@ -1384,10 +1384,10 @@ Yes, my guess would be they wouldn't.
 Great, and this has come over, and I know astronomers go, oh, we would certainly tell everybody right away. Well, I'm sorry, but I don't see it that way.
 
 [01:47:12] Art Bell:  
-Or it would be spun very differently by our government. If they had no choice but to comment, they'd find a spin for it that
+Or it would be spun very differently by our government. If they had no choice but to comment, they'd find a spin for it that-
 
 [01:47:20] James McCanney:  
-Right, and that-
+Right, and that's-
 
 [01:47:21] Art Bell:  
 Would keep everybody calm.

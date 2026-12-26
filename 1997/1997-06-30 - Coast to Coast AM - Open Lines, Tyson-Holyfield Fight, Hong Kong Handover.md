@@ -122,10 +122,16 @@ Fine. Where are you?
 Canada.
 
 [00:24:59] Art Bell:  
-You're in Alberta, Canada.
+You're in-
+
+[00:24:59] Caller 2:  
+Alberta.
+
+[00:25:00] Art Bell:  
+Alberta, Canada. All right.
 
 [00:25:01] Caller 2:  
-All right. It's our birthday tomorrow.
+It's our birthday tomorrow.
 
 [00:25:05] Art Bell:  
 Canada's birthday.
@@ -281,7 +287,13 @@ Sioux Falls, yes, sir.
 I was listening last week, and you were saying something about one of the guys who featured the call. One thing had been proven true already, and you were checking into another one.
 
 [00:30:03] Art Bell:  
-Actually, I think both came true. Okay, it was the time traveler.
+Actually, I think both came true.
+
+[00:30:06] Caller 4 (Ron):  
+Okay.
+
+[00:30:06] Art Bell:  
+It was the time traveler.
 
 [00:30:09] Caller 4 (Ron):  
 I think it was 2035.
@@ -383,10 +395,16 @@ All right, sir. Well, look, I appreciate all the information, but I fail to unde
 Yes. Good morning. Hi, Art. This is Scott from Des Moines, Iowa.
 
 [00:36:51] Art Bell:  
-Hello, Scott. KXDK.
+Hello, Scott.
 
-[00:36:53] Caller 6 (Scott):  
-KXDK. Yes, sir. I had a question for you, and maybe you can mention this to Richard Hoagland next time he's on. I met a person from Mexico who had told me about a book that was censored in the United States, and the author of the name is J.J. Benítez, and he wrote a book called The Trojan's Horse.
+[00:36:52] Caller 6 (Scott):  
+KXTK. KXTK.
+
+[00:36:54] Art Bell:  
+Yes, sir.
+
+[00:36:55] Caller 6 (Scott):  
+I had a question for you, and maybe you can mention this to Richard Hoagland next time he's on. I met a person from Mexico who had told me about a book that was censored in the United States, and the author of the name is J.J. Benítez, and he wrote a book called The Trojan's Horse.
 
 [00:37:18] Art Bell:  
 Never heard of it.

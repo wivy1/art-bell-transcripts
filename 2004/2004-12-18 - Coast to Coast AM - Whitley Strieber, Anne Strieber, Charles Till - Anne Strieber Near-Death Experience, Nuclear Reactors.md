@@ -1859,7 +1859,13 @@ Good morning. I have a question about disposing of the nuclear waste. I don't kn
 The sun. Yes, this is my favorite question, Dr. Till. People like this gentleman who think that perhaps it might be all right to load it all on a rocket and launch it into the sun, or perhaps in onto the moon, or whatever.
 
 [02:41:28] Charles Till:  
-Yeah, yeah, yeah. You hear that from time to time, don't you? But
+Yeah, yeah, yeah. You hear that from time to time-
+
+[02:41:32] Art Bell:  
+You do.
+
+[02:41:32] Charles Till:  
+Don't you? But-
 
 [02:41:33] Art Bell:  
 Yes.
@@ -1874,13 +1880,25 @@ And occasionally rockets seem to blow up.
 That's what I mean.
 
 [02:41:45] Art Bell:  
-Yeah, so
+Yeah, so-
+
+[02:41:45] Charles Till:  
+I mean-
+
+[02:41:46] Art Bell:  
+That might-
 
 [02:41:46] Charles Till:  
-If you're not safe,
+If you're not safe-
 
 [02:41:48] Art Bell:  
-Then you'd really have it. I mean, you'd have this real high-level waste, and you'd be launching it. Then you would get up into the atmosphere.
+Then you'd really have it. I mean, you'd have this real high-level waste, and you'd be launching it-
+
+[02:41:52] Charles Till:  
+Then you would have-
+
+[02:41:52] Art Bell:  
+And it would get up into the atmosphere.
 
 [02:41:53] Charles Till:  
 You would have a classic dirty bomb, I think.
@@ -1901,7 +1919,7 @@ An idea that you-
 Okay, got it. East of the Rockies, you're on the air with Dr. Till. Hello.
 
 [02:42:04] Caller 8 (Bob):  
-Hello, this is Bob in Houston again.
+Hello, Art. This is Bob in Houston again.
 
 [02:42:06] Art Bell:  
 Hello, Bob.

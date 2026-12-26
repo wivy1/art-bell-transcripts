@@ -528,7 +528,13 @@ Oh yes.
 Well, thank you very much.
 
 [00:40:38] Art Bell:  
-Okay, my friend. Thank you. Take care. First-time caller line, you're on the air. Hi.
+Okay, my friend.
+
+[00:40:39] Caller 4 (Mike):  
+All right.
+
+[00:40:39] Art Bell:  
+Thank you. Take care. First-time caller line, you're on the air. Hi.
 
 [00:40:44] Caller 5:  
 Hi, Art. I'm calling about the guy who called earlier about his apocalyptic vision of Washington, D.C.
@@ -615,7 +621,19 @@ It's gangs-
 It's gangs, yeah. That's right. It's black on black, black on white. You name it. It's a mixture of whoever's got the bucks that you can hit on the head. So people try to turn it into something racial. It's not. It's just crime.
 
 [00:42:51] Caller 6:  
-It was - my father did investment banking and was all over Africa, and Nigeria was so bad that in the harbors you had to have armed guards on your ships with AK-47s. And this is most of Africa now is just basically unvisitable.
+It was - my father did investment banking and was all over Africa, and Nigeria was so bad that in the harbors you had to have armed guards on your ships
+
+[00:43:05] Art Bell:  
+Yep.
+
+[00:43:05] Caller 6:  
+With AK-47s.
+
+[00:43:06] Art Bell:  
+Sure.
+
+[00:43:07] Caller 6:  
+And this is most of Africa now is just basically unvisitable.
 
 [00:43:11] Art Bell:  
 No, you're quite correct. And it was some danger in doing what we did. We were well protected.

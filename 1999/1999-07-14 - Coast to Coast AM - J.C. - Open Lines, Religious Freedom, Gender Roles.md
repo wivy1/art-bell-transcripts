@@ -329,7 +329,13 @@ And I'm gonna- I want to get one of those night visions because you've been stal
 Stalking you?
 
 [00:10:32] J.C.:  
-Yes, harassing me, calling my phone at all hours of the morning.
+Yes, harassing me, calling my phone-
+
+[00:10:34] Art Bell:  
+No-
+
+[00:10:34] J.C.:  
+At all hours of the morning.
 
 [00:10:35] Art Bell:  
 That's an outright lie. You know, I remember you said you thought I was calling you, didn't you?
@@ -350,7 +356,13 @@ What kind of-
 The Lord's directing them to me. And I want to say how glad I am to finally hear that the CIA is taking care of that commie, pinko, left-wing, liberal, homosexual platform, KPFA. I am so glad that that station is going to go off the air. I hate that station. I have been familiar with them for years, and I've heard the dribble coming out of that filthy filth in Berkeley.
 
 [00:11:10] Art Bell:  
-Well, you know the way you characterize it, J.C.- Don't you think that's a little extreme? Don't you think that there's a place in America for all kinds of views, radical views, everything?
+Well, you know the way you characterize it, J.C.- Don't you think that's a little extreme? Don't you think that there's a place in America for all kinds of views-
+
+[00:11:20] J.C.:  
+No.
+
+[00:11:20] Art Bell:  
+Radical views, everything?
 
 [00:11:21] J.C.:  
 No! America, we don't-

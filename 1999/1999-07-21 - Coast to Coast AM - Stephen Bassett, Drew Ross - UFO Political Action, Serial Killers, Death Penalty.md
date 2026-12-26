@@ -1220,7 +1220,13 @@ Yeah.
 Does that surprise you?
 
 [02:09:52] Drew Ross:  
-No, not really. I'd like to know more about it, but I can't say it completely surprises me from the story. The second part of our question is the issue of
+No, not really. I'd like to know more about it, but I can't say it completely surprises me from the story.
+
+[02:09:58] Art Bell:  
+Mm-hmm. All right.
+
+[02:10:00] Drew Ross:  
+The second part of our question is the issue of-
 
 [02:10:04] Art Bell:  
 Drugs.
@@ -1232,10 +1238,16 @@ Of mind-altering drugs
 Yes.
 
 [02:10:07] Drew Ross:  
-And surgeries, and I believe that the question is using those as a sort of a form of correction of the behavior problems, such that the person doesn't have to be held in jail. The answer to that is kind of a complicated one, but the issue is the efficacy, the how effective are these? How effective would a surgery be to sort of guarantee that the person is not violent while still allowing them to be functional? Obviously, one of the difficulties is historically the past use of prisoners as guinea pigs for experimentation would make this a big issue of you know
+And surgeries, and I believe that the question is using those as a sort of a form of correction of the behavior problems, such that the person doesn't have to be held in jail. The answer to that is kind of a complicated one, but the issue is the efficacy, the how effective are these? How effective would a surgery be to sort of guarantee that the person is not violent while still allowing them to be functional? Obviously, one of the difficulties is historically the past use of prisoners as guinea pigs for experimentation would make this a big issue of, you know-
 
 [02:10:52] Art Bell:  
-Frontal lobotomies, frontal lobotomies.
+Frontal lobotomies.
+
+[02:10:52] Drew Ross:  
+Ethics and stuff.
+
+[02:10:53] Art Bell:  
+Frontal lobotomies.
 
 [02:10:53] Drew Ross:  
 Right, frontal lobotomy story would certainly come back into question. And the other question is just how effective can that be? I'm not a neurosurgeon, but I think there's issues there. The second thing is drugs. The person would have to still take the drug after they left.
@@ -1472,7 +1484,13 @@ It's a controversial issue because it depends on how hard you look. If you do hi
 All right. I've got a question, and then we'll go back to the phones. You know, so often we hear, "Oh my God! Look, another killing, and look at this. That the person was on Prozac," and they blame Prozac. Now, my take on that has always been, well, if they're on Prozac, it's because they've already been diagnosed to have a serious problem. So, obviously, you're going to come up with a higher percentage of people who are somebody's attempting to medicate, and it perhaps just simply isn't working. So, you're going to have a higher percentage of people committing crimes who are taking Prozac than not, and so for that reason I don't throw the baby with the bathwater. What's your attitude about Prozac and like drugs?
 
 [02:39:54] Drew Ross:  
-I pretty much agree with what you've said. Prozac was the first of a new generation of antidepressants. It was very hot, very touted for being almost a cure-all for a lot of things. And once something gets that high in the press's esteem, it then becomes news if there's anything negative on it. So Prozac has taken a whole lot of
+I pretty much agree with what you've said. Prozac was the first of a new generation of antidepressants. It was very hot, very touted for being almost a cure-all for a lot of things. And once something gets that high in the press's esteem, it then becomes news if there's anything negative on it. So Prozac has-
+
+[02:40:15] Art Bell:  
+Sure.
+
+[02:40:15] Drew Ross:  
+Taken a whole lot of-
 
 [02:40:16] Art Bell:  
 Big beating.
@@ -1490,7 +1508,7 @@ A negative change, right.
 Right.
 
 [02:41:08] Drew Ross:  
-Negative change
+A negative change.
 
 [02:41:08] Art Bell:  
 Because what you want with Prozac is you're trying to achieve a change.
@@ -1499,7 +1517,7 @@ Because what you want with Prozac is you're trying to achieve a change.
 Well, it's not a personality, not in your overall personality, but in your mood, you still want to be the same style of person in general. But you want to, you want your mood to be restored. The other thing, of course, is when you have a situation. There was a case recently on Maui in which Prozac was raised. It was a murder-suicide case, and I don't, you know, I didn't work on that case. I'm not giving any inside information here. But one wonders in those kind of situations whether the surviving family wants to find something to, you know, something external to focus on,
 
 [02:41:48] Art Bell:  
-To hang on,
+To hang it on.
 
 [02:41:48] Drew Ross:  
 Because it's really hard for anyone to deal with the possibility that a relative, you know, did something violent. And there is often when someone is brought to light as being accused or convicted of a serious crime. Those people who knew them pretty often are looking for some kind of external cause because it's really hard to fathom that somebody that you knew or somebody that you trusted may have done something so, so difficult. And it's a pretty understandable human reaction that may not necessarily be sort of scientifically valid.

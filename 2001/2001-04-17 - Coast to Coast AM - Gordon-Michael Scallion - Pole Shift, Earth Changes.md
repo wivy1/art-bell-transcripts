@@ -29,7 +29,19 @@ This is Bob from Monterey County.
 Hi, Bob.
 
 [00:23:05] Caller 1 (Bob):  
-I was listening to your program the other night, and you had talked about the fog that was over Las Vegas and such. Haze.
+I was listening to your program the other night, and you had talked about the fog that was over Las Vegas and such.
+
+[00:23:13] Art Bell:  
+Haze.
+
+[00:23:13] Caller 1 (Bob):  
+The haze.
+
+[00:23:14] Art Bell:  
+Haze.
+
+[00:23:14] Caller 1 (Bob):  
+Yeah, actually-
 
 [00:23:15] Art Bell:  
 Yellow Mongolian haze.
@@ -98,22 +110,40 @@ All right, I appreciate your call, sir. Thank you.
 Thank you.
 
 [00:24:50] Art Bell:  
-Yes, Mongolian dust, Mongolian dust, delivered by the jet stream and dumped right on us, just like- Well, now you don't suppose it was directed at us in some way, do you? You don't suppose the jet stream could be manipulated in some way by something like, with initials that start with an H? That could never happen. Wildcard line, you're on the air. Hello. Hello. Hello. Hello. Yes. Hello. Yes. Hello.
+Yes, Mongolian dust, Mongolian dust, delivered by the jet stream and dumped right on us, just like- Well, now you don't suppose it was directed at us in some way, do you? You don't suppose the jet stream could be manipulated in some way by something like, with initials that start with an H? Nah, that could never happen. Wildcard line, you're on the air. Hello. Hello?
+
+[00:25:21] Caller 2:  
+Hello.
+
+[00:25:22] Art Bell:  
+Hello. Yes?
+
+[00:25:23] Caller 2:  
+Hello.
+
+[00:25:23] Art Bell:  
+Yes, hello.
 
 [00:25:24] Caller 2:  
-All right.
+Art?
 
 [00:25:25] Art Bell:  
 Shall we dance?
 
 [00:25:26] Caller 2:  
-Hello. Hello. How are you doing?
+Hello.
+
+[00:25:27] Art Bell:  
+Hello.
+
+[00:25:27] Caller 2:  
+How are you doing?
 
 [00:25:28] Art Bell:  
-I'm doing all right. Ha ha!
+I'm doing all right.
 
 [00:25:32] Caller 2:  
-Listen, I wanted to say I love the show.
+Ha ha! Listen, I wanted to say I love the show.
 
 [00:25:34] Art Bell:  
 Thank you.
@@ -134,10 +164,16 @@ But we are going to have- Oh, thank you for reminding me about internet. We're g
 Well, that's good because, hey, anything you can do to, you know, better your website and your streaming audio would be great.
 
 [00:26:28] Art Bell:  
-Also, we got confirmation. Thank you very much. We got confirmation. Gosh, all kinds of things to tell you that we're going up on C-band. We have reached an agreement with a C-band provider, and so probably within two weeks we're going to have a clear feed up on C-band. Probably Telstar 5, actually, that you all can listen to. We've been working really, really hard on that. So, so there you are. Then there was something else I wanted to tell you about the internet too, and now I got all excited about that and forgot what it was. So many things going on with respect to the internet. Damn it! Well, it'll come to me. East of the Rockies, you're on the air. Hi. Hello.
+Also, we got confirmation. Thank you very much. We got confirmation. Gosh, all kinds of things to tell you that we're going up on C-band. We have reached an agreement with a C-band provider, and so probably within two weeks we're going to have a clear feed up on C-band. Probably Telstar 5, actually, that you all can listen to. We've been working really, really hard on that. So, so there you are. Then there was something else I wanted to tell you about the internet too, and now I got all excited about that and forgot what it was. So many things going on with respect to the internet. Damn it! Well, it'll come to me. East of the Rockies, you're on the air. Hi.
+
+[00:27:18] Caller 3:  
+Hello.
+
+[00:27:18] Art Bell:  
+Hello.
 
 [00:27:20] Caller 3:  
-Hello. How you doing tonight?
+How you doing tonight?
 
 [00:27:21] Art Bell:  
 I'm doing.
@@ -224,10 +260,10 @@ Okay. Well, I appreciate your call, sir.
 Thanks a lot.
 
 [00:29:51] Art Bell:  
-Right. Take care. Oh boy. It will happen. The human race, of course, is going to be challenged by eventually something - a biologic, or perhaps more likely a machine, or God help us, a combination thereof. West of the Rockies, you're on the air. Good morning. Oh, not until you push the button there. Now I think you're on the air. West of the Rockies. Hi.
+Right. Take care. Oh boy. It will happen. The human race, of course, is going to be challenged by eventually something - a biologic, or perhaps more likely a machine, or God help us, a combination thereof. West of the Rockies, you're on the air. Good morning. Oh, not until you push the button. There, now I think you're on the air. West of the Rockies. Hi.
 
 [00:30:21] Caller 4 (Bill):  
-Good morning, Art. Bill for me, also.
+Good morning, Art. Bill from Rialto.
 
 [00:30:22] Art Bell:  
 Hi, Bill.
@@ -341,7 +377,7 @@ You have a good one.
 Take care. Wildcard line, you're on the air. Good morning.
 
 [00:34:08] Caller 6 (David):  
-Okay, David from Vancouver.
+Oh, good. David from Vancouver.
 
 [00:34:10] Art Bell:  
 Yes, hello, David.
