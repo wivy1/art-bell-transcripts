@@ -671,19 +671,43 @@ And I have I have my own unique method. I am not going to reveal to coast to coa
 Well darn.
 
 [00:55:48] Caller 4:  
-Okay, so the first night I used my signaling method. Overhead came just as dusk came a huge circular craft, massive in size, hovered silently above my head for about three minutes, and moved landbound. I stayed on the beach, kept signaling, nothing. As darkness fell, a very strange thing. I'm flashing my light on the shoreline. I saw.
+Okay, so the first night I used my signaling method. Overhead came just as dusk came a huge circular craft, massive in size, hovered silently above my head for about three minutes, and moved landbound. I stayed on the beach, kept signaling, nothing. As darkness fell, a very strange thing. I'm flashing my light on the shoreline. I saw a-
 
 [00:56:18] Art Bell:  
-Aha! You just told us. So you-it's a light, a flashing light. You're using.
+Aha! You just told us. So you-it's a light, a flashing light-
+
+[00:56:21] Caller 4:  
+Oh, man!
+
+[00:56:21] Art Bell:  
+You're using.
 
 [00:56:22] Caller 4:  
-God, am I stupid? God, I just.
+God, am I stupid?
+
+[00:56:23] Art Bell:  
+Huh.
+
+[00:56:24] Caller 4:  
+God, I just really messed up.
 
 [00:56:24] Art Bell:  
-Well, you know that's not new. I mean, look, there are a number of. Really, are a number of organizations that try to make contact using a flashing light. Okay. Dr. Greer's organization, for example, is no big deal. All right, cut out
+Well, you know that's not new. I mean, look, there are a number of- really are a number of organizations that try to make contact using a flashing light.
+
+[00:56:34] Caller 4:  
+Okay.
+
+[00:56:34] Art Bell:  
+Dr. Greer's organization,
+
+[00:56:36] Caller 4:  
+All right. Okay.
+
+[00:56:36] Art Bell:  
+For example. So it's no big deal.
 
 [00:56:37] Caller 4:  
-Of the bag. At any rate.
+All right, the cat's out of the bag. At any rate.
 
 [00:56:38] Art Bell:  
 All right.

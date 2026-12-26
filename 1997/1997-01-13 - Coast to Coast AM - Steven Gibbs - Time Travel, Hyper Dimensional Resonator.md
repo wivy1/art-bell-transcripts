@@ -494,19 +494,19 @@ Okay. And we're not going to give your exact location, or maybe you are. I don't
 Well, if people wish to, you know,
 
 [00:26:11] Art Bell:  
-But you're out of
+But you're out on a-
 
 [00:26:12] Steven Gibbs:  
-The catalog or something, you know.
+Request a catalog or something, you know.
 
 [00:26:14] Art Bell:  
-You have a. Oh, my
+You have a- Oh, you-
 
-[00:26:15] Steven Gibbs:  
-Address
+[00:26:14] Steven Gibbs:  
+I can give my address.
 
 [00:26:15] Art Bell:  
-Oh, you have a catalog.
+Oh, you have a catalog?
 
 [00:26:17] Steven Gibbs:  
 Yeah, yeah.

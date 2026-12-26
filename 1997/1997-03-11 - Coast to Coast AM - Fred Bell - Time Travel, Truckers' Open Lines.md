@@ -185,7 +185,13 @@ All right.
 Yeah. I'm not the biggest internet surfer, but I'm learning. You know.
 
 [00:12:56] Art Bell:  
-All right. On my. Okay. On my website, I take it your wife is there with you.
+All right. On my-
+
+[00:12:57] Fred Bell:  
+Yeah, go ahead.
+
+[00:12:58] Art Bell:  
+Okay. On my website, I take it your wife is there with you.
 
 [00:13:02] Fred Bell:  
 Yeah, she's here.

@@ -3776,16 +3776,28 @@ Oh, it's going to be terrible.
 Yeah, but see, actually, most of the people on Earth, when you really press these folks, are going to die.
 
 [02:28:06] Dallas Thompson:  
-Have third or more.
+A third or more... population.
 
 [02:28:07] Art Bell:  
-Population third or more.
+That's a third or more. Yeah, but that's-
 
 [02:28:09] Dallas Thompson:  
-Yeah, that's why I'm doing everything I can to.
+That's why I'm doing everything I can to get the word out.
 
 [02:28:11] Art Bell:  
-Five, six billion people. That's you know, like two billion people are going to die at the very least. That's a lot of. Yeah, it's a lot. Souls to be shooting up at once.
+See, five, six billion people. That's you know, like two billion people are going to die at the very least. That's-
+
+[02:28:16] Dallas Thompson:  
+Yeah.
+
+[02:28:16] Art Bell:  
+A lot of-
+
+[02:28:17] Dallas Thompson:  
+Yeah, it's a lot.
+
+[02:28:18] Art Bell:  
+Souls to be shooting up at once.
 
 [02:28:20] Dallas Thompson:  
 And we got to make sure that the ones that were awake are saved, so they can transfer the frequencies and DNA into the next generation.

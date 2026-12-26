@@ -1924,10 +1924,10 @@ Top of the morning.
 Did you miss me?
 
 [02:30:33] Art Bell:  
-I did.
+I beg-
 
 [02:30:34] Caller 31:  
-You know what? Happy birthday.
+I did a- You know what? Happy birthday.
 
 [02:30:36] Art Bell:  
 Thank you. It's coming up Monday.
@@ -1936,10 +1936,10 @@ Thank you. It's coming up Monday.
 I know. Am I the first person to tell you that?
 
 [02:30:42] Art Bell:  
-Well, maybe not the first, but. We're all the first
+Well, maybe not the first, but-
 
-[02:30:44] Caller 31:  
-Person on the radio.
+[02:30:43] Caller 31:  
+Well, the first person on the radio?
 
 [02:30:45] Art Bell:  
 Some of the first, yes.

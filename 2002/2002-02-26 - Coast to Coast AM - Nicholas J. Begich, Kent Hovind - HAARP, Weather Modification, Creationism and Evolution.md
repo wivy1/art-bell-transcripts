@@ -2188,17 +2188,20 @@ Well, Noah being 600 years old when he built this boat was certainly smart enoug
 [02:10:45] Caller 12:  
 Babies, okay. Sure, babies. How is he going to feed a baby? That's a certain kind of food. You need the mother.
 
-[02:10:52] Kent Hovind:  
-Well, this guy just got weaned. Okay,
+[02:10:52] Art Bell:  
+Well, it was a busy ark.
+
+[02:10:53] Kent Hovind:  
+Okay, let's get one that just got weaned. Okay, here we have a pers-
 
 [02:10:55] Caller 12:  
-Here we have a. Oh, he's got weaned.
+Oh, he just got weaned.
 
 [02:10:56] Kent Hovind:  
 He's looking. This guy's looking for any excuse to be skeptical of God's word.
 
 [02:10:59] Caller 12:  
-He's so bogus.
+Because it's so bogus.
 
 [02:11:00] Art Bell:  
 All right, well, listen. Hold on, we're at the bottom of the hour. Both of you, hold on. Even with babies, you know, it really seems that 8,000 of those big nostril guys, even as babies, that would have been some chore for Noah, even though he lived to be 900. As the caller points out, all that feeding and care during all that time on the ark, that ark that just couldn't have held that. How could hold that many? Anyway, we'll be back.

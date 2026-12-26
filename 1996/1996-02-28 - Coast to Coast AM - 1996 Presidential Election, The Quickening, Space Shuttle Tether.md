@@ -582,22 +582,58 @@ Yes.
 Oh, very good.
 
 [00:51:30] Art Bell:  
-Sure. They are the guys who are talking to the stations, so makes sense they would have it.
+Sure. They are the guys who are talking to the stations, so-
+
+[00:51:34] Caller 9:  
+Uh-huh.
+
+[00:51:35] Art Bell:  
+Makes sense they would have it.
 
 [00:51:36] Caller 9:  
-Right. Okay. I really, really like your show, there, Art. Thank you, my friend. And oh, another thing should talk to your buddy Bob Crane at C. Crane, yeah, get him to make something that will. It's just like a phone, except it will keep dialing the number over and over again like a modem one. Modem is one of the. They're
+Right.
+
+[00:51:37] Art Bell:  
+Okay.
+
+[00:51:37] Caller 9:  
+Okay, well, I really, really like your show, there, Art.
+
+[00:51:39] Art Bell:  
+Thank you, my friend. And-
+
+[00:51:40] Caller 9:  
+Oh, oh, another thing-
+
+[00:51:41] Art Bell:  
+Hmm?
+
+[00:51:41] Caller 9:  
+Is you should talk to your buddy Bob Crane at C. Crane.
+
+[00:51:44] Art Bell:  
+Yes.
+
+[00:51:44] Caller 9:  
+And get him to make something that will- It's just like a phone, except it will keep dialing the number over and over again like a modem when- modem is when it's busy.
 
 [00:51:52] Art Bell:  
-Called they're called devil dialers, sir.
+They're called, they're called devil dialers, sir.
 
 [00:51:53] Caller 9:  
-Yeah. Do they sell them or anything?
+Yeah, yeah.
+
+[00:51:54] Art Bell:  
+Mm-hmm.
+
+[00:51:55] Caller 9:  
+Do they sell them or anything?
 
 [00:51:57] Art Bell:  
-Of course. C. Crane
+Of course. You have to-
 
-[00:51:59] Caller 9:  
-Sells those.
+[00:51:58] Caller 9:  
+C. Crane sells those?
 
 [00:51:59] Art Bell:  
 Yes, but you have to be licensed to have one.

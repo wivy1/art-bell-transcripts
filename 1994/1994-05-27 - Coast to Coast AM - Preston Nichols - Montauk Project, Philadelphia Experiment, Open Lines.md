@@ -3589,10 +3589,16 @@ When you take my weapons, you're going to kill me. When you take the American pe
 The American people, the American people will voluntarily give up their weapons. And you want to know why?
 
 [02:50:47] Caller 41:  
-How many people have turned them over in California, sir?
+How many people-
+
+[02:50:48] Caller 38 (Charlie, Big C):  
+They will give up their weapons.
+
+[02:50:48] Caller 41:  
+Have turned them over in California, sir?
 
 [02:50:50] Caller 38 (Charlie, Big C):  
-They will give up their.
+They will give up their weapons.
 
 [02:50:51] Caller 41:  
 How many people have turned them in California, percentage-wise, since California has banned them?

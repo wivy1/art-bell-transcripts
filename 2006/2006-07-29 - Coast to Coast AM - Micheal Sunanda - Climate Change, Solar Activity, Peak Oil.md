@@ -1095,19 +1095,55 @@ Hello. Good afternoon, Art.
 Hi.
 
 [02:14:37] Caller 20 (Michael):  
-You're coming in pristine, as if you're still in the high desert from the Kingdom of Nye.
+You're coming in pristine, as if you're still in the high desert from the Kingdom of Nye. It's a pleasure.
 
 [02:14:43] Art Bell:  
-It's a pleasure. Isn't technology absolutely amazing?
+Isn't technology absolutely amazing?
 
 [02:14:46] Caller 20 (Michael):  
-I've got to tell you something. You could be right next door. That's how pure you sound. Good. I only wanted to speak about Michael, your guest, a little bit. Sure. We've had some shows on Coast, and you know, thank God for Premiere and Coast. Not a criticism, but there are a lot of guests that come on that seem to want us to go back to the earth and to plant and to do a lot of things that would wipe out pharmaceuticals. Which you know, I have high blood pressure and I take Plavix, and a lot of. I had a stent put in my heart last July, sure. And a lot of things that really, if we didn't have them, I wouldn't be talking to you right now. And it just seems as if there's a movement here to bring us towards a Marxist system. And I know you're a libertarian. I'm a libertarian, and it troubles me when indirectly guests like that sort of want to take down the system that we have. Although we have flaws, you know, Art, we've always had flaws in our political systems. But there are people who would just like to disassemble all of this and march us back to the eighth century, you know. And -
+I've got to tell you something. You could be right next door. That's how pure you sound.
+
+[02:14:52] Art Bell:  
+Good.
+
+[02:14:52] Caller 20 (Michael):  
+I only wanted to speak about Michael, your guest, a little bit.
+
+[02:14:57] Art Bell:  
+Sure.
+
+[02:14:58] Caller 20 (Michael):  
+We've had some shows on Coast, and you know, thank God for Premiere and Coast. Not a criticism, but there are a lot of guests that come on that seem to want us to go back to the earth and to plant-
+
+[02:15:15] Art Bell:  
+Mm-hmm.
+
+[02:15:15] Caller 20 (Michael):  
+And to do a lot of things that would wipe out pharmaceuticals. Which you know, I have high blood pressure and I take Plavix, and a lot of- I had a stent put in my heart last July.
+
+[02:15:29] Art Bell:  
+Sure.
+
+[02:15:30] Caller 20 (Michael):  
+And a lot of things that really, if we didn't have them, I wouldn't be talking to you right now. And it just seems as if there's a movement here to bring us towards a Marxist system. And I know you're a libertarian. I'm a libertarian, and it troubles me when indirectly guests like that sort of want to take down the system that we have. Although we have flaws, you know, Art, we've always had flaws in our political systems. But there are people who would just like to disassemble all of this-
+
+[02:16:08] Art Bell:  
+Mm-hmm.
+
+[02:16:09] Caller 20 (Michael):  
+And march us back to the eighth century, you know.
+
+[02:16:13] Art Bell:  
+Mm-hmm.
+
+[02:16:13] Caller 20 (Michael):  
+And -
 
 [02:16:14] Art Bell:  
 Well, Michael, I'm not one of those people.
 
 [02:16:16] Caller 20 (Michael):  
-Oh, I know that, Art, and that's why I felt comfortable talking to you about it because we get a lot of them on and a lot of people. You know, it sounds good, but you know, let's not drive cars anymore. Let's not burn energy. You know, turn off your air conditioner, you know, and it sounds so good, but a lot of people don't realize that some of these people really just want to march us back into the dark ages. And -
+Oh, I know that, Art, and that's why I felt comfortable talking to you about it because we get a lot of them on and a lot of people. You know, it sounds good, but you know, let's not drive cars anymore. Let's not burn energy. You know, turn off your air conditioner, you know, and it sounds so good, but a lot of people don't realize that some of these people really just want to march us back into the dark ages. And it's troubling.
 
 [02:16:42] Art Bell:  
 Well, I'm in sympathy. I'm certainly in sympathy. Thank you with you, Michael, with regard to the fact that you might not even be here right now if it were not for the pharmaceuticals. I think we can find more efficient ways to burn the energy that we do have, and ways to create more efficient energy to use for the future. And we're sadly lacking. Should have been doing that many, many years ago. But with regard to pharmaceuticals, you're absolutely right. I mean, we march forward, we save lives, we find new ways to have people deal with medicines that, and to obtain medicines that save lives. And no, I'm in no hurry to suddenly go backwards. West of the Rockies, you're on the air. Hi.
