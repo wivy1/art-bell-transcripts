@@ -7,7 +7,7 @@
 [00:00:00] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Be- Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[00:00:44] Art Bell:  
+[00:01:21] Art Bell:  
 From the high desert and the great American Southwest, I bid you all good evening or good morning, as the case may be, across all these expansive time zones, from the Tahitian and Hawaiian island chains all the way eastward to the Caribbean and U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet, this is Coast to Coast AM live talk radio-not regurgitated recycled talk radio, but live, as you're about to find out in a moment. Because of the topical nature of what we're going to be discussing, good morning everybody. I'm Art Bell. I'd like to welcome a station that's not on the air. It's KAOK AM in Lake Charles, Louisiana, normally occupying 1400 on the dial with a kilowatt. Covering Lake Charles in a grand fashion. This is the home of my good old friend Lyn Whitlake, the weather guy. Remember Lynn and I? Lynn and I used to chase tornadoes together. And I called Lynn earlier, and he was on sharp alert. And they were getting, well, they had tornado warnings and violent thunderstorms and 65 mile an hour winds. Another case, violent downdrafts, and it looks like my affiliate KAOK on this Friday night, Saturday morning is off the air now. It may well be that when I repeat this program on Monday night, Tuesday morning, they'll be on the air by then, or even later this morning. So whenever you guys make it back on after the big wind, welcome to the network as well, WGBF AM in Henderson, Kentucky, covering Evansville, Indiana, for example. Great to have you along. Twelve eighty on the dial in those cities. Good to have you on board. What are we going to do? What is this program all about? Hard to explain. We're going to do two things tonight. Robert Ghost Wolf will join us in about an hour. In about an hour, we have moved our schedule a little bit because of what has occurred. You're not going to believe what has happened. NASA, for whatever insane reason, has ruled out sending a probe to Jupiter's icy moon, Europa. It's unbelievable. A Europa, where just recently on Nightline there was a big show and everybody was excited and NASA was having press conferences and they were saying, "My God, there's water, there's an ocean, there's more water than there is on Earth. What a fascinating place." And they just canceled the idea of sending a probe to Europa. It is absolutely unbelievable. Arthur C. Clarke is haunting us. Remember that? Go anywhere you want, but leave Europa alone. I mean, this is just beyond belief. So, Richard C. Hoagland, Angstrom Science Award winner, advisor to NASA, and Walter Cronkite at one time, is going to be here in a moment to try and tell us why. I mean, this blew my mind. I've got the article here, and I'll read a little bit about it in a moment to try and explain why this is occurring and whether we can do anything about it. It's unbelievable. And then in about an hour, we will have Native American Robert Ghost Wolf, who will talk to us about Native American prophecy. So it is going to all the way around be a very, very interesting evening. I suggest you stay put. All of that begins in a moment. All right. The article is entitled NASA Rules Out Probe to Jupiter's Icy Moon Europa. Dateline Cape Canaveral. Two weeks after crowing about mind blowing photographs of a possible life-sustaining ocean on Europa, NASA officials decided that Jupiter's icy moon wasn't worth the trip. In what space experts called a strange decision, NASA on Wednesday passed over two proposals to send probes to Europa. And the article goes on. According to Richard Berendzen, it's kind of a strange decision. He said he had appeared two weeks prior on Nightline and was one of those whooping it up over what they had found, and it's just absolutely beyond reason to me that now they have decided we shall not go to Europa. And one of the principal people I'm sure disturbed about this is Richard C. Hoagland, whose birthday happens to be today, and he's 52 years old, and that makes him my elder.
 
 [00:09:43] Richard C. Hoagland:  
@@ -199,7 +199,7 @@ And maybe it should be our decision and not theirs.
 [00:23:22] Art Bell:  
 And maybe you're right. All right, it is our tax dollars after all. Are you surprised? A decision, a firm one, apparently, not to go to the most interesting place we've found called Europa. Unbelievable.
 
-[00:29:14] Ross Mitchell (recording):  
+[00:29:18] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:29:40] Art Bell:  
@@ -607,7 +607,7 @@ Thousands of people remain out of their flooded homes along the Red River in Gra
 [01:00:02] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[01:00:44] Ross Mitchell (recording):  
+[01:01:19] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:43] Art Bell:  
@@ -833,7 +833,7 @@ This is Art Bell. Find out what they don't want you to know: government conspira
 [01:24:25] Art Bell:  
 This week on Dreamland, Brad Steiger, author of Totems and co-author of Mother Mary Speaks to Us, it examines two areas of human experience at the edge: is there life after death, and are we alone in the universe? I'm Art Bell. The program is-
 
-[01:29:14] Ross Mitchell (recording):  
+[01:29:18] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:29:45] Art Bell:  
@@ -1035,7 +1035,7 @@ We, in March, did see sales down a little bit, but we think that could be more w
 [01:59:17] Dave Michaels:  
 Walter Molony is a spokesman for the National Association of Realtors. He says home sales are still relatively healthy and he expects them to continue at about this rate. Thousands of people remain out of their flooded homes along the Red River. Some of the residents of Grand Forks, North Dakota, did return to their homes on Friday. The rest of the school year in that city has been canceled because of the flooding. Dave Michaels with News on the USA Radio Network.
 
-[01:59:59] Unknown Speaker 1 (recording):  
+[02:00:01] Unknown Speaker 1 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:01:18] Ross Mitchell (recording):  
@@ -1139,7 +1139,7 @@ And they seem to be taking on their own intelligence, which is another thing tha
 [02:23:05] Art Bell:  
 Well, probably like most things, Robert, they have a purpose, and increasingly that purpose seems to be less friendly to us, harder to get hold of. We're beginning to get more disease, which we cannot control with traditional methods. Simply can't control. And penicillins don't work anymore. That sort of thing. We'll be right back. We're at the bottom of the hour. My guest is Robert Ghost Wolf. I'm Art Bell.
 
-[02:29:14] Ross Mitchell (recording):  
+[02:29:30] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:29:51] Art Bell:  
@@ -1604,7 +1604,7 @@ First off, I'd like to say that I did some personal experimentation with lucid d
 Pyramids here are all over the world. Robert, hold on, and caller, hold on. Pyramids we're finding now are all over our world. Now you tell me. You explain to me how it is that in such ancient times, different continents and areas could communicate to the degree that they would build identical structures. When you can explain that, then maybe you can explain a lot.
 
 [03:29:17] Ross Mitchell (recording):  
-Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [03:32:05] Art Bell:  
 Back now to my guest, Robert Ghost Wolf. Robert, welcome back.
@@ -1910,7 +1910,7 @@ That's Republican Congressman Dan Miller. In releasing the annual report, Health
 [04:00:02] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[04:00:44] Ross Mitchell (recording):  
+[04:01:18] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [04:01:43] Art Bell:  
@@ -2276,7 +2276,7 @@ Oh yeah. Good morning, yes, gentlemen. Yes, I've seen a V-shaped object like you
 We will discuss when we come back premonitions that's a good question visions premonitions that sort of thing when we come back from the high desert you're listening to the American CBC Radio Network. I
 
 [04:29:17] Ross Mitchell (recording):  
-Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [04:29:39] Art Bell:  
 That sounds all right.
