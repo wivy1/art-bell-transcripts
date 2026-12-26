@@ -687,7 +687,7 @@ All right.
 When your time comes and you pass, what will happen to the Monroe Institute, and will the work continue?
 
 [01:02:06] Robert Monroe:  
-That is very specifically in has been set up to do to do that. There's much too many people involved in it, not just here, but as you said, worldwide. I can give you a number of illustrations, but it is being set up so that it will have a support system to continue well into the 21st century.
+That is very specifically in has been set up to do that. There's much too many people involved in it, not just here, but as you said, worldwide. I can give you a number of illustrations, but it is being set up so that it will have a support system to continue well into the 21st century.
 
 [01:02:37] Art Bell:  
 Well, that's wonderful to hear, and I know a lot of people have wondered about it. If we could, Mr. Monroe, very quickly, let's try and begin to take a couple of calls here on our toll-free line. You're on the air with Robert Monroe.

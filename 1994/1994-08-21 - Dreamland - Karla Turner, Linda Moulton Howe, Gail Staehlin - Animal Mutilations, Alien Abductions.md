@@ -895,7 +895,7 @@ So I wouldn't worry about any little babies out there. As far as having living, 
 Wow!
 
 [01:05:23] Karla Turner:  
-Instead of making hybrid children as the point of their work, it may be a resource for their- for their slave system, their machine system, their industrial equivalent, whatever you'd like to call.
+Instead of making hybrid children as the point of their work, it may be a resource for their slave system, their machine system, their industrial equivalent, whatever you'd like to call.
 
 [01:05:34] Art Bell:  
 All right, thank you. So, Doctor, the Grays, as we call them, you may regard as sort of worker bees?

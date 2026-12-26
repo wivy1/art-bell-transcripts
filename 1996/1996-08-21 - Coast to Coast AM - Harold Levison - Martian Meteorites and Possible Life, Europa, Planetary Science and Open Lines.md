@@ -2338,7 +2338,7 @@ Yeah.
 And that would be a wonderful time for you to call up and ask about that very question. What do you think?
 
 [03:11:06] Caller 22:  
-Yeah, it seems I don't know. I'm a first-time caller, but and I've been listening for to this program for quite a while, but I've never ever been able to get to get through.
+Yeah, it seems I don't know. I'm a first-time caller, but and I've been listening for to this program for quite a while, but I've never ever been able to get through.
 
 [03:11:21] Art Bell:  
 Well, one of these days you'll make it.

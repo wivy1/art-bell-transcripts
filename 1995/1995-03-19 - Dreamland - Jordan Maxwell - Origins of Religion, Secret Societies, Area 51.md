@@ -44,7 +44,7 @@ Burbank. All right. Jordan, I don't have a bio on you. I have a little bit of in
 [00:02:53] Jordan Maxwell:  
 Well, I am an author and a teacher and a lecturer, and I've dealt for many years on the- with the subject of the occult societies, ancient theologies, secret societies, and their influence on us today in our modern day world, and especially how it influences our theological and political concepts and belief systems. I believe that the more we change, the more we stay the same, that so much of what we believe and understand today has been around for thousands and thousands of years.
 
-And as you introduced me a while ago, I really wasn't interested in talking about the book necessarily, but I do have a book out with Steve Allen called "The Book Your Church Does Not Want You to Read." It's a general anthology on the- on the background of ancient, ancient religions and where a lot of the concepts and ideas have come from.
+And as you introduced me a while ago, I really wasn't interested in talking about the book necessarily, but I do have a book out with Steve Allen called "The Book Your Church Does Not Want You to Read." It's a general anthology on the background of ancient, ancient religions and where a lot of the concepts and ideas have come from.
 
 [00:03:48] Art Bell:  
 Well, we're going to get to the part that the church doesn't want us to know about, I'm sure, and I'm sure that it involves the way we were placed on Earth.

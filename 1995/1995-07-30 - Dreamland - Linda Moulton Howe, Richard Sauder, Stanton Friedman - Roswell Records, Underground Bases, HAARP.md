@@ -756,7 +756,7 @@ You know, you're asking the wrong man. As I said, I don't really have any substa
 Okay. One would imagine them as possible ways, though, of reaching deep underground locations.
 
 [01:13:51] Richard Sauder:  
-Well, I will say this: in an area where you have extinct volcanoes, you would certainly have lava tubes that would have had all of the lava evacuated out of them as the- as the- as the volcano ceased erupting.
+Well, I will say this: in an area where you have extinct volcanoes, you would certainly have lava tubes that would have had all of the lava evacuated out of them as the volcano ceased erupting.
 
 [01:14:05] Art Bell:  
 Precisely.

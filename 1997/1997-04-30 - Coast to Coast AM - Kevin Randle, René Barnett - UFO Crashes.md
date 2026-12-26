@@ -251,7 +251,7 @@ Sightings!
 Oh, so in other words,
 
 [00:17:52] René Barnett:  
-See Kevin on the on the piece.
+See Kevin on the piece.
 
 [00:17:54] Art Bell:  
 We'll get to see Kevin. All right.

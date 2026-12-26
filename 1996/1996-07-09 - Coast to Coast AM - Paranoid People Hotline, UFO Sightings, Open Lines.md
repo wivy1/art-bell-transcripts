@@ -805,7 +805,7 @@ Well, that means that it's a sensing device that's fed into the computer of the 
 The computer of the machine.
 
 [00:53:17] Caller 11:  
-Of the of the saucer to correct the polarity and the strength of the magnetic field.
+Of the saucer to correct the polarity and the strength of the magnetic field.
 
 [00:53:24] Art Bell:  
 Well, that may be.

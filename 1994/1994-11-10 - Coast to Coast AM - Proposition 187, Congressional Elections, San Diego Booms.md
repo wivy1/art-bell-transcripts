@@ -3719,7 +3719,7 @@ You better believe it.
 [03:11:19] Art Bell:  
 All right, thanks, Don. Well, then that sort of makes the argument there. You see, it's not some people will vote on a single issue, but not everybody. And it's just like Gingrich. I'm really ticked off at Gingrich and always will be about the vote on the crime bill. That was a big old sellout. But you know, there's going to be other issues and other fights, and it may well be that I will choose to be on Mister Gingrich's side on some other issue. I don't have any choice about the matter. I mean, if it's a matter of deep philosophical belief and I'm in agreement, I'm not going to walk away from him and join some Democrat over on the other side. I mean, let's have some common sense here.
 
-On the toll-free line, you're on the air. Hi. No, you're not. On the on the on the wildcard line, you are on the air. Hello.
+On the toll-free line, you're on the air. Hi. No, you're not. On the wildcard line, you are on the air. Hello.
 
 [03:12:12] Caller 59 (José):  
 Good morning, Art Bell.

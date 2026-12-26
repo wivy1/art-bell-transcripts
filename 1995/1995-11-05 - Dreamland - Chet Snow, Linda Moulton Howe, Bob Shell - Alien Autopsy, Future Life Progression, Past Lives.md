@@ -659,7 +659,7 @@ Well, Doctor Moody's work with the psychomanteum isn't laboratory conditions eit
 But it is closer to a controlled experiment.
 
 [01:00:48] Chet Snow:  
-Yes, I suppose so. In that, in that he has put together a certain number of physical, you know, attributes to like certain things in a room and a chair placed at a certain angle, exactly, and is getting pretty good success with this. But my grandmother didn't wait for all that.
+Yes, I suppose so. In that he has put together a certain number of physical, you know, attributes to like certain things in a room and a chair placed at a certain angle, exactly, and is getting pretty good success with this. But my grandmother didn't wait for all that.
 
 [01:01:03] Chet Snow:  
 She came on her own time.

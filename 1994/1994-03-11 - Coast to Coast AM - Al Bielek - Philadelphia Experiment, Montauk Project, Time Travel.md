@@ -1315,7 +1315,7 @@ Partially correct. However, in the first test, the ship disappeared from sight a
 Right.
 
 [01:39:22] Al Bielek:  
-The ship, however, was still there in the harbor. But what they found in the process of the observation was that the waterline, which would show where the ship should be, was much larger than the ship, and there was an apparent hole in the in the bay, much larger than the ship itself, and they couldn't see the bottom of it through binoculars from the observing personnel on the carrier,
+The ship, however, was still there in the harbor. But what they found in the process of the observation was that the waterline, which would show where the ship should be, was much larger than the ship, and there was an apparent hole in the bay, much larger than the ship itself, and they couldn't see the bottom of it through binoculars from the observing personnel on the carrier,
 
 [01:39:45] Art Bell:  
 A hole in the bay.

@@ -669,7 +669,7 @@ Under no circumstances have I been trying to have fun with this. It is fun to ha
 Not exactly because it began as fun, right?
 
 [01:03:36] Patrick Combs:  
-Right, but when it went to the media, it's not something I'm trying to have fun with because I seriously want the bank to help to help me resolve this, but they're not calling.
+Right, but when it went to the media, it's not something I'm trying to have fun with because I seriously want the bank to help me resolve this, but they're not calling.
 
 [01:03:48] Art Bell:  
 Okay, what do you want? Let's try that.

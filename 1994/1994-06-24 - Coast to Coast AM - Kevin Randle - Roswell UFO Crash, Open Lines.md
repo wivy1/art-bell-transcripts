@@ -225,7 +225,7 @@ Oh.
 [00:19:56] Kevin Randle:  
 And what's interesting about this one is the Air Force actually broke the sighting into two parts. Part of it over Utah. Part of it over Nevada, so they have two separate sightings. But if you take a look at it, it's one single event, and the Air Force card from the Nellis Air Force Base said it was seen on radar, but there was no visual sighting.
 
-If you go back to the Las Vegas Sun for, I believe it's April 19, 1962, the banner headline says, "Brilliant Red Explosion Flares in Las Vegas Sky," and there are eyewitnesses who talk about this, including the staff photographer of the newspaper at the time, who saw this thing in the sky as it as it detonated.
+If you go back to the Las Vegas Sun for, I believe it's April 19, 1962, the banner headline says, "Brilliant Red Explosion Flares in Las Vegas Sky," and there are eyewitnesses who talk about this, including the staff photographer of the newspaper at the time, who saw this thing in the sky as it detonated.
 
 [00:20:33] Art Bell:  
 Well, oh, as it detonated, as it actually...
@@ -2730,7 +2730,7 @@ You can always recognize shows that have that because they will say, "John from 
 
 And as I've said, the best argument against a prepared point of view or a managed point of view is, is not managing. That's the best argument against it. It's what we do here. It's a braver form of talk radio, and I'm not saying that I'm that much braver than anybody else. I'm just saying that it's a good way to do it, and it's a good argument against regulation. That's all, and it's my way.
 
-On the toll-free line, you're on the, on the air. Hello.
+On the toll-free line, you're on the air. Hello.
 
 [02:56:47] Caller 38 (Christine):  
 Ah, yes.

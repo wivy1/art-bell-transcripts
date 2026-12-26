@@ -3073,7 +3073,7 @@ Oh, this is Phyllis in Valley Center. I'm a little overwhelmed. I finally got th
 Yes, you did.
 
 [03:08:43] Caller 36 (Phyllis):  
-Oh, on the on the subjects tonight.
+Oh, on the subjects tonight.
 
 [03:08:46] Art Bell:  
 Yes, ma'am.

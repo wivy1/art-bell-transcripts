@@ -2523,7 +2523,7 @@ And and another question of mine was, besides the people like me who can't sleep
 My mom.
 
 [02:32:33] Caller 39:  
-But I'm glad you had the “Flowers on the Wall” song because I've never really listened to it before, and I find I've had it on the on the soundtrack for Pulp Fiction, and so I listened to it, and I really liked the lyrics a lot. I'm not much of a country western fan, but
+But I'm glad you had the “Flowers on the Wall” song because I've never really listened to it before, and I find I've had it on the soundtrack for Pulp Fiction, and so I listened to it, and I really liked the lyrics a lot. I'm not much of a country western fan, but
 
 [02:32:49] Art Bell:  
 But that song, huh?

@@ -1248,7 +1248,7 @@ I don't know if I would say that it's inevitable. It's hard to say what's inevit
 Yes.
 
 [01:37:16] Brian Greene:  
-Somebody in the audience yelled out, "You're discussing hell," and and I responded, "I don't think I'm discussing hell at all." In fact, I think that response merely means that some people are too attached to the particular biological makeup of the of the human body, what's so special about the gray thing in our head that makes it somehow superior to or would be contaminated by interfacing with something of our own synthetic makeup?
+Somebody in the audience yelled out, "You're discussing hell," and and I responded, "I don't think I'm discussing hell at all." In fact, I think that response merely means that some people are too attached to the particular biological makeup of the human body, what's so special about the gray thing in our head that makes it somehow superior to or would be contaminated by interfacing with something of our own synthetic makeup?
 
 [01:37:44] Art Bell:  
 We don't know yet. I mean, to some people, that is a description of hell. You know, and of course, you know about six six six and all the rest of that stuff. And hey, a lot of people believe that. And so,

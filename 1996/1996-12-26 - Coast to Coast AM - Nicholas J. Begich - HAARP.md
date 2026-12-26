@@ -935,7 +935,7 @@ Doctor. I referenced it earlier. It simply basically says that the government ca
 Well, listen, I called you once before, Art, in regards to this. I have a friend, and he's in a lawsuit against the government right now, in regards to a radiation experiment that were done on him back
 
 [02:20:47] Caller 8 (Frank):  
-In the in the '60s. Okay.
+In the '60s. Okay.
 
 [02:20:49] Art Bell:  
 Right. Right.

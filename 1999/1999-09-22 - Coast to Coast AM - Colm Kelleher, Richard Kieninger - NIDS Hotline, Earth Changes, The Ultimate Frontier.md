@@ -1562,7 +1562,7 @@ Yeah, I do see what you're driving at. In other words—
 Yeah, the—
 
 [02:21:59] Art Bell:  
-Each paw, you've got a… you've got a four… you've got support a sort of an even support on each on each paw. Yeah, that makes sense.
+Each paw, you've got a… you've got a four… you've got support a sort of an even support on each paw. Yeah, that makes sense.
 
 [02:22:07] Caller 7 (Pat):  
 Yeah, yeah, I can't do anything about the decibel level, but you know, that's something they'll have to work on some kind of muzzle, I guess. I don't know. I've been trying to reach you ever since you brought out the book, The Quickening.

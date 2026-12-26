@@ -556,7 +556,7 @@ Yeah, I'm sure it is. So, what do you say to that?
 Well, I mean, I just don't. I don't know if any such. I'm not familiar with any such conspiracy. I mean, Mr. Rockefeller is somebody that has been interested in human consciousness, human development, a very quite a progressive, unusual thinker. But I don't know if he's been part of any. I know he's interested in the UFO phenomenon, and I, but I don't know if any, is being part of any kind of conspiracy.
 
 [00:54:17] Art Bell:  
-All right, good. On the on the toll-free line, you're on the air with Doctor Mack. Hello, where are you calling from, please? Hello there. No, you're not on the first-time caller line. You're on the air with Doctor Mack.
+All right, good. On the toll-free line, you're on the air with Doctor Mack. Hello, where are you calling from, please? Hello there. No, you're not on the first-time caller line. You're on the air with Doctor Mack.
 
 [00:54:29] Caller 9:  
 Yes, I have two questions.

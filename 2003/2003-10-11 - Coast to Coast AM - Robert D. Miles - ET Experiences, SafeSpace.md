@@ -1674,7 +1674,7 @@ Well, hopefully that that would not occur.
 Well, aha, there's a but here, isn't there? But if it does, that is what it's for. Am I getting that correctly?
 
 [01:57:39] Robert D. Miles:  
-No, it's not really for that. It could be used as a safe space for people, but there also would be island communities, and there would also be organic farms, and there would also be, well, if you would call them model cities, where people would be doing the same thing. Not everyone wants to go to go to sea, and as the conditions change, and things get better, the lifestyle on the planet becomes totally different. It becomes one of harmony and people working together, and those things those things can take place. There's, you, I'm sure you realize that just in a matter of a few days, the whole consciousness.
+No, it's not really for that. It could be used as a safe space for people, but there also would be island communities, and there would also be organic farms, and there would also be, well, if you would call them model cities, where people would be doing the same thing. Not everyone wants to go to sea, and as the conditions change, and things get better, the lifestyle on the planet becomes totally different. It becomes one of harmony and people working together, and those things those things can take place. There's, you, I'm sure you realize that just in a matter of a few days, the whole consciousness.
 
 [01:58:32] Art Bell:  
 But you're not talking about. I mean, unless you're talking about dumping mass Valium or something. We live on a planet where people agitate, fight, have disagreements with each other, have gigantic political disagreements, have large-scale disagreements that we call wars. I mean, this is our world today.

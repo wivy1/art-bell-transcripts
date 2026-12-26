@@ -547,7 +547,7 @@ Yes. And an anti-sniper, got me. My A-gunner ended up getting him.
 Hit you in the leg?
 
 [00:52:40] Caller 9:  
-Yeah, in the in the knee.
+Yeah, in the knee.
 
 [00:52:41] Art Bell:  
 In the oh god.

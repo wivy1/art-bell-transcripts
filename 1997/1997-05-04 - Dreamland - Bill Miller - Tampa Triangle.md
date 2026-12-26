@@ -399,7 +399,7 @@ Smoke, but they don't go up in flames. And we're talking about curtains and drap
 I know. So the implication is it really is internal or it begins internally in the human body. What about this particular case? What happened?
 
 [00:29:33] Bill Miller:  
-Well, Mary Reeser was a widow. Her husband was a doctor, and when he died, she moved down to St. Petersburg, Florida, to live to live near her son, who was also a doctor.
+Well, Mary Reeser was a widow. Her husband was a doctor, and when he died, she moved down to St. Petersburg, Florida, to live near her son, who was also a doctor.
 
 [00:29:44] Art Bell:  
 Sure.

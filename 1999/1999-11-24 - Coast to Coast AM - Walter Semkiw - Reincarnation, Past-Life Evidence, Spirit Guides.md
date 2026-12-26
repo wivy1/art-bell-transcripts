@@ -101,7 +101,7 @@ Contrails,
 You know it. Yeah. And it's still ongoing. In fact, actually, in Montana, I would think with the view and vista you have, you could see the contrails slowly oozing from the sky for literally hundreds of miles.
 
 [00:20:17] Caller 1 (Mike):  
-I got to tell you something interesting. I got the notion of how to get to get some public officials' attention. I went to the Flathead County Sheriff's Department and asked to speak to their emergency response coordinator.
+I got to tell you something interesting. I got the notion of how to get some public officials' attention. I went to the Flathead County Sheriff's Department and asked to speak to their emergency response coordinator.
 
 [00:20:31] Art Bell:  
 Oh, I bet you got a great response.

@@ -95,7 +95,7 @@ Yes.
 Cruising the junk. Okay. Well, all right. So a cigar-shaped something or another, came over and what? Pause. Stopped at the over the.
 
 [00:09:49] James Hughes:  
-Yes, it hovered over the over the dump, and a door opened in the side, and some pieces of metal were thrown out. Then the door closed, and the UFO flew away.
+Yes, it hovered over the dump, and a door opened in the side, and some pieces of metal were thrown out. Then the door closed, and the UFO flew away.
 
 [00:10:01] Art Bell:  
 Well, sure sounds like they were dumping.

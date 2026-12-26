@@ -1089,7 +1089,7 @@ All right, and it's the fact that we exist over there. We do, and we send a part
 Okay. No, I can buy that. All right.
 
 [01:15:45] Dannion Brinkley:  
-And so as I as I watched it, and I'm looking at it, another one of those freedoms, and as this being gave me a sense of that I was not alone, that I personally, as Dannion Brinkley, was not alone, just just as I am as a person, I was not alone.
+And so as I watched it, and I'm looking at it, another one of those freedoms, and as this being gave me a sense of that I was not alone, that I personally, as Dannion Brinkley, was not alone, just just as I am as a person, I was not alone.
 
 [01:16:06] Art Bell:  
 Okay.

@@ -77,7 +77,7 @@ Yeah.
 And that is done on that higher plane.
 
 [00:08:16] Michael Newton:  
-Yes, it is. It's done with members of our council and our spirit guides, and in a number of ways, in terms of how we choose between lives to analyze the mistakes we've made in previous lives, and how we can better ourselves in terms of enlightenment by the use of the next body that we choose to come to come to Earth with.
+Yes, it is. It's done with members of our council and our spirit guides, and in a number of ways, in terms of how we choose between lives to analyze the mistakes we've made in previous lives, and how we can better ourselves in terms of enlightenment by the use of the next body that we choose to come to Earth with.
 
 [00:08:36] Art Bell:  
 All right. Here's perhaps a silly and obvious question. I'm not sure, but I'll ask it. We, I think, generally assume that the bad guys, the Charlie Mansons, so forth and so on, would be on the lower strata, would be very early on, would not have learned much in life, and that the very good people, the Mother Teresas and so forth, are very nearly through with the physical and ready for something else. Is that a good generalization?

@@ -759,7 +759,7 @@ If by deception we're saying that the ETs at time find it useful or necessary, f
 Or, or, or, or, Doctor, deception in order to cloak their- the reality of their presence.
 
 [01:15:56] Richard Boylan:  
-Yes. Well, they certainly can do invisibility technology at both the- at the individual and at the- at the craft level.
+Yes. Well, they certainly can do invisibility technology at both the- at the individual and at the craft level.
 
 In fact, that's part of what bedevils our military is that they have no defense against the extraterrestrials. The extraterrestrials can cross into any base. They can walk through walls into a room. Security means nothing to them. They can take on the appearance of a highly placed Air Force colonel and walk in, and everybody salutes them. And-
 

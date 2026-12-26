@@ -1923,7 +1923,7 @@ How you doing?
 Ah, very well.
 
 [03:05:20] Caller 12:  
-Uh, uh, may I correct you on your on your quote about those voice changers? There would be misuses that would be immoral.
+Uh, uh, may I correct you on your quote about those voice changers? There would be misuses that would be immoral.
 
 [03:05:31] Art Bell:  
 Well, yes,

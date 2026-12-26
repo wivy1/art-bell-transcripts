@@ -3118,7 +3118,7 @@ Well, who knows?
 Yeah.
 
 [02:34:49] Art Bell:  
-All right. Well, thank you. Yeah, that's. I did hear that, and I thought at the time, and it's just sort of musings. But how can you have sexual harassment when you have when you volunteered to go to go to bed with somebody?
+All right. Well, thank you. Yeah, that's. I did hear that, and I thought at the time, and it's just sort of musings. But how can you have sexual harassment when you have when you volunteered to go to bed with somebody?
 
 Now, maybe there's the charge that she did it or had to do it to keep her job. But you know, there's free will too, isn't there?
 

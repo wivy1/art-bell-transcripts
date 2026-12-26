@@ -1471,7 +1471,7 @@ You know, I get it. I get this a lot. A lot of that, sure.
 Yeah, I want to go. I want the experience. And now that we've added the sex to it, I imagine we're going to have. Well, anyway.
 
 [01:29:58] Michelle LaVigne:  
-But generally, I get it from 15-year-olds who want to play Star Trek. To be honest with you, no, seriously. But I really don't know how to get to get somebody abducted. I mean, I never really gave it a lot of thought.
+But generally, I get it from 15-year-olds who want to play Star Trek. To be honest with you, no, seriously. But I really don't know how to get somebody abducted. I mean, I never really gave it a lot of thought.
 
 [01:30:11] Art Bell:  
 Well, I've always thought I'd run the other way.

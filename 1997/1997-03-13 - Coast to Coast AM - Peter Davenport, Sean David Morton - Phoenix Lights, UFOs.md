@@ -573,7 +573,7 @@ And then right between the paws it's just a you know it's just a hole.
 All right. Now how do we know they found what's the chamber business? Five chambers under the Sphinx.
 
 [00:59:08] Sean David Morton:  
-Well, as far as far as the chambering goes, supposedly the Japanese did, and they're not sharing information with anyone, so that's why I'm saying supposedly, the Japanese did a series of soundings around the area and did find some chambers underneath there. Now, as far as the drilling goes, they did hit something to the east of the plateau on three separate occasions, and there is something very very hard about I'd say about 30 feet down.
+Well, as far as the chambering goes, supposedly the Japanese did, and they're not sharing information with anyone, so that's why I'm saying supposedly, the Japanese did a series of soundings around the area and did find some chambers underneath there. Now, as far as the drilling goes, they did hit something to the east of the plateau on three separate occasions, and there is something very very hard about I'd say about 30 feet down.
 
 [00:59:38] Art Bell:  
 Now the story here is that a diamond headed drill broke.

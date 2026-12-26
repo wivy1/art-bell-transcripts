@@ -523,7 +523,7 @@ No heaven, no hell.
 Okay.
 
 [00:54:24] Art Bell:  
-Do you think that that which you describe? You said you believe in God. Then you said, "Well, God is kind of nature, or maybe nature." Do you think that nature or God looks upon white people in a in a more kindly way than it does those of other skin colors?
+Do you think that that which you describe? You said you believe in God. Then you said, "Well, God is kind of nature, or maybe nature." Do you think that nature or God looks upon white people in a more kindly way than it does those of other skin colors?
 
 [00:54:43] William Pierce:  
 And now you're You're making God anthropomorphic. I am here, and I don't look at it that way at all. I am a person of European ancestry. I value more the things that my people have done. I value things like Western civilization and the values that are at the root of Western civilization. I value the history of my own people. I value the great men of my own people more than I do the values and the people and the history associated with other racial groups. Okay. I can't. I can't speak for God.

@@ -1688,7 +1688,7 @@ Can I put it another way?
 You mean that’s not accurate?
 
 [02:55:55] Caller 17:  
-Well, can I put it this way? If you took $150 billion, which is approximately what he says we are going in deficit, how many years would it take you to accrue a trillion on the on the national debt?
+Well, can I put it this way? If you took $150 billion, which is approximately what he says we are going in deficit, how many years would it take you to accrue a trillion on the national debt?
 
 [02:56:10] Art Bell:  
 Go and take a look at the interest on the national debt and how that accrues, sir.

@@ -2211,7 +2211,7 @@ Yep. Well, no, the list of the stuff that I have is free. That's a free- a 12-pa
 Oh, really? It's free. So what do they do? Send a self-addressed, stamped envelope like this?
 
 [02:15:32] Wayne Green:  
-Oh, just send me a call in on the on the eight hundred number or drop me a line, and I'll send you the booklet. All right. Twelve-page booklet listing all of the different things that I have. Because I've got reprints of my editorials, and I have a book of my World War II submarine adventures, a 96-page book, and I have a couple of books of my travels on the expeditions and so forth and things like that. And oh, one of a ham a hunting safari is in the works, and I'll have that out shortly. Where three of us went over to Africa and shot everything that moved, and had a wonderful trip over there. That I got into that because of a ham and heena talked me into it. He was the communication elite.
+Oh, just send me a call in on the eight hundred number or drop me a line, and I'll send you the booklet. All right. Twelve-page booklet listing all of the different things that I have. Because I've got reprints of my editorials, and I have a book of my World War II submarine adventures, a 96-page book, and I have a couple of books of my travels on the expeditions and so forth and things like that. And oh, one of a ham a hunting safari is in the works, and I'll have that out shortly. Where three of us went over to Africa and shot everything that moved, and had a wonderful trip over there. That I got into that because of a ham and heena talked me into it. He was the communication elite.
 
 [02:16:24] Art Bell:  
 All right, so anyway, the list is a freebie.

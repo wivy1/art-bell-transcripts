@@ -1692,7 +1692,7 @@ Right. And the question becomes, what are, what is the system designed for me as
 But at the very fact that you could stand roughly at your moment of death and look back again says it must be preordained. I mean you're looking at what occurred plus what is going to occur between now and that moment of death. That sounds awfully preordained to me.
 
 [02:13:45] Edward A. Dames:  
-Yes, as a as a probable future. Yeah.
+Yes, as a probable future. Yeah.
 
 [02:13:47] Art Bell:  
 Yeah.

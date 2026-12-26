@@ -53,7 +53,7 @@ That's what happened. It happened at about 39 minutes past midnight on the morni
 This was a police helicopter, Peter.
 
 [00:10:41] Peter Davenport:  
-This was a law enforcement helicopter, and you're going to hear this gentleman describe what they were doing. They were actually pursuing a couple of suspects, and when this incident, alleged incident, we have only one source on this, but I think after our listeners hear the voice of the person who reported this to us, I think they'll understand the caliber of report that it appears to be. Why don't I just go to this to this audio cut? Art, again, it's a little bit longer than usual. It's about four minutes and 20 seconds, but I think once you start hearing it, you'll understand the value of this report. It is very, very interesting.
+This was a law enforcement helicopter, and you're going to hear this gentleman describe what they were doing. They were actually pursuing a couple of suspects, and when this incident, alleged incident, we have only one source on this, but I think after our listeners hear the voice of the person who reported this to us, I think they'll understand the caliber of report that it appears to be. Why don't I just go to this audio cut? Art, again, it's a little bit longer than usual. It's about four minutes and 20 seconds, but I think once you start hearing it, you'll understand the value of this report. It is very, very interesting.
 
 [00:11:20] Art Bell:  
 All right, let's rock.

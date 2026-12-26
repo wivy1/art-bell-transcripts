@@ -3151,7 +3151,7 @@ And the cops came. And the paramedics came right soon after that. And they could
 Laughing?
 
 [02:13:18] Caller 86 (Gary):  
-What's the matter? What's the matter? You know. So she said- Well, evidently she had done some shopping, came back out, and and she remembered that she had left. Yeah, forgotten something. Went back into the store, but to get to get the thing that she forgot, and she had a couple quarters left, so she played a couple of games on the slot machine.
+What's the matter? What's the matter? You know. So she said- Well, evidently she had done some shopping, came back out, and and she remembered that she had left. Yeah, forgotten something. Went back into the store, but to get the thing that she forgot, and she had a couple quarters left, so she played a couple of games on the slot machine.
 
 [02:13:38] Art Bell:  
 Yeah.
@@ -4389,7 +4389,7 @@ Between meat and fish?
 Yeah.
 
 [02:56:01] Art Bell:  
-Well, there is a difference. I don't know exactly what it is. One is from a from a mammal, and the other is call the wild card lines. Area 702-727-1295. West of the Rockies, you're on the air.
+Well, there is a difference. I don't know exactly what it is. One is from a mammal, and the other is call the wild card lines. Area 702-727-1295. West of the Rockies, you're on the air.
 
 [02:56:19] Caller 159:  
 Hi, Art. I just wanted to say that the Liberals are sucking the fun out of Fourth of July. They have banned real fireworks in the United States. In most states, only a few states have real fireworks like bottle rockets and firecrackers. And God bless those states. Who do you think was lighting off the bombs bursting in air? It wasn't some pyrotechnic company. It was the founding fathers.

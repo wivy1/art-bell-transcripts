@@ -2944,7 +2944,7 @@ The it was just an arm, in other words.
 But with a pajama thing on.
 
 [02:44:23] Caller 35:  
-But with a with a pattern of a torn pajama arm on it.
+But with a pattern of a torn pajama arm on it.
 
 [02:44:27] Art Bell:  
 Oh man! Now,

@@ -155,7 +155,7 @@ We we there again. There is actually a division of labor that's agreed upon at t
 Yes.
 
 [00:25:52] Ed Dames:  
-It's a fuel tank on a on a satellite.
+It's a fuel tank on a satellite.
 
 [00:25:55] Art Bell:  
 It's a fuel tank on a satellite.

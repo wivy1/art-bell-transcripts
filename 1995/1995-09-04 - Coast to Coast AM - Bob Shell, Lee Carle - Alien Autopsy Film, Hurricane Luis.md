@@ -818,7 +818,7 @@ Uh-huh. Oh, I see.
 That's the only place where you can store something and limit the exposure to cosmic radiation. But even at that, when you're dealing with a very sensitive film, which this was for its time, it was one of the fastest films made at the time. You're dealing with a situation where after just a few years, the film has built up enough cosmic radiation exposure to show measurable fogging, which this film does not show.
 
 [00:47:37] Art Bell:  
-All right. And again, your work for this audience has at least on a preliminary basis, pinned down the year not to '27 or '67, but to 1947 or 1949, somewhere in that, in that range.
+All right. And again, your work for this audience has at least on a preliminary basis, pinned down the year not to '27 or '67, but to 1947 or 1949, somewhere in that range.
 
 [00:47:55] Bob Shell:  
 We pinned down the year of manufacture of the film.

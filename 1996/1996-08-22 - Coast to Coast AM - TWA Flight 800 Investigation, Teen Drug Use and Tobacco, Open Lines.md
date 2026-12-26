@@ -2056,7 +2056,7 @@ What do you know?
 Well, 25 years of research. I know there's drugs in roots and barks, stems and flowers and leaves, and they're good medicine. And I think some drugs that are illegal now should be made available by prescription, especially the mind-altering drugs like LSD, peyote, and mushrooms.
 
 [02:34:26] Art Bell:  
-Why would you make them available, and to what to what end? Generally, prescription drugs are made available to people in order to treat ailments or to lessen pain. And so, how would you fit that in?
+Why would you make them available, and to what end? Generally, prescription drugs are made available to people in order to treat ailments or to lessen pain. And so, how would you fit that in?
 
 [02:34:40] Caller 30 (Chief Full of Reality and Humor):  
 Well, mind expanding drugs help eliminate illusions that people have and help them see propaganda that they've been programmed with.

@@ -807,7 +807,7 @@ You start on the real strong ones.
 Yeah, and I smoke these non-cigarettes. I mean, right? People actually embarrass me. They'll say, "Have you got a smoke?" I'll say, "Sure," and I'll hand them one of these. I and they'll say, "No, I mean a real cigarette."
 
 [01:03:55] Caller 10:  
-That's right. I've had the same experience. But you know, if you start on like the fourteens at the at the most, or maybe even the sevens,
+That's right. I've had the same experience. But you know, if you start on like the fourteens at the most, or maybe even the sevens,
 
 [01:04:03] Art Bell:  
 I'm going for the sevens. I've got a pack of the sevens here.
