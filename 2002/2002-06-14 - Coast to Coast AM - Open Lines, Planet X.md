@@ -650,7 +650,13 @@ Huh. Yeah. Exactly. I got it. That's my philosophy on that. Some would say that 
 And and getting a little metaphysical, I was wondering if a global consciousness might be the one thing that could save us.
 
 [00:58:19] Art Bell:  
-Maybe push away Planet X. You know, a mass consciousness experiment to top them all and just push on Planet X until it finally begins to change orbit, and saves Earth. Well, there's a scenario for you. How about that? First, first time callers, area code 775-727-1222. John, I'm going to have to bleep you out. You're only allowed to give your first name on the air. So, let us begin anew. Your first name is John. And where are you?
+Maybe push away Planet X. You know, a mass consciousness experiment to top them all and just push on Planet X until it finally begins to change orbit, and saves Earth. Well, there's a scenario for you. How about that? First, first time callers, area code 775-727-1222. John, I'm going to have to bleep you out. You're only allowed to give your first name on the air. So, let us begin anew. Your first name is?
+
+[00:58:52] Caller 11 (John):  
+John.
+
+[00:58:53] Art Bell:  
+And where are you?
 
 [00:58:54] Caller 11 (John):  
 I'm in a little town called Onalaska, Texas.

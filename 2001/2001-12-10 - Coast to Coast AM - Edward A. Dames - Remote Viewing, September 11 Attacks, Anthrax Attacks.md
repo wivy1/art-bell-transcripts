@@ -1769,13 +1769,31 @@ I don't care, David. If it involves contact, I'm interested.
 Oh yeah, it's the reason we're not hearing anything. The universe is teeming with not only life but intelligent life, but they're using standards that are different than what we than the electromagnetic energy.
 
 [03:34:23] Art Bell:  
-All right, that's a good teaser. First-time caller line, you're on the air with Major Ed. First time callers, area code 775-727-1222. You're not allowed to use your last name.
+All right, that's a good teaser. First-time caller line, you're on the air with Major Ed.
+
+[03:34:27] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[03:34:33] Art Bell:  
+You're not allowed to use your last name.
 
 [03:34:35] Caller 11 (Ariel):  
-Oh, I'm not.
+Oh, I'm not? I'm sorry.
 
 [03:34:35] Art Bell:  
-So you made me bleep that out. Oh, oh, that's all right. I'm sorry, I had to bleep that out. Just your first name, please.
+So you made me bleep that out.
+
+[03:34:37] Caller 11 (Ariel):  
+Oh!
+
+[03:34:39] Art Bell:  
+So I'm-
+
+[03:34:39] Caller 11 (Ariel):  
+Oh, that's all right.
+
+[03:34:40] Art Bell:  
+I'm sorry, I had to bleep that out. Just your first name, please.
 
 [03:34:42] Caller 11 (Ariel):  
 Name is Ariel.
@@ -2057,10 +2075,16 @@ Really?
 Yeah, with on that paradigm. But once you're on your own and you're an expert and you're doing you're working alone, then it starts to surround you and you no longer have that gun to hold on to or that uniform and you start to realize, whoa, you know, maybe what some of the masters in history have been saying might be true about these kinds of things that we call New Age. And for a soldier, that's not very comfortable.
 
 [03:48:46] Art Bell:  
-Yeah, you know, I think probably most of us inside at some level know it's true. It's just that we have this world we live in that's violent and real, and we have to deal with it. But yeah, I think most of us know deep inside that's absolutely true. We might have time for one quick question. Wildcard line, you're on the air. Hi.
+Yeah, you know, I think probably most of us inside at some level know it's true. It's just that we have this world we live in that's violent and real, and we have to deal with it. But yeah, I think most of us know deep inside that's absolutely true. We might have time for one quick question. Wildcard line, you're on the air.
 
 [03:49:09] Caller 16:  
-Hi. I'd like to thank Major Dames for keeping us appraised of the target. Do the wild thing at 775-727-1295. I'm sure for many others listed. Well, as you know, it was diverted from that. Thank God and thank Major Dames.
+Hi.
+
+[03:49:09] Art Bell:  
+Hi.
+
+[03:49:10] Caller 16:  
+I'd like to thank Major Dames for keeping us appraised of the target. Do the wild thing at 775-727-1295. I'm sure for many others listed. Well, as you know, it was diverted from that. Thank God and thank Major Dames.
 
 [03:49:27] Art Bell:  
 Thank God is right.

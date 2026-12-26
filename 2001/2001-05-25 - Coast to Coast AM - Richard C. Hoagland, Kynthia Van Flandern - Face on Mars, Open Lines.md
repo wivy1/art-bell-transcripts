@@ -2362,8 +2362,8 @@ Right.
 [02:26:42] Caller 13 (Mars Revealer):  
 And even...
 
-[02:26:43] Unknown Speaker 1:  
-First time callers, area code 775-727-1222.
+[02:26:43] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
 
 [02:26:49] Art Bell:  
 I'm going to have to ask you... I had to bleep that out. We don't allow you to give out URLs on the air.

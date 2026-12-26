@@ -2117,7 +2117,7 @@ I can. I take you know 20 to 30 milligrams a day.
 [02:23:13] Art Bell:  
 Hold on, Dannion. I'm Art Bell. We're going to take calls in a minute for Dannion Brinkley. Stay right where you are.
 
-[02:28:54] Ross Mitchell:  
+[02:28:54] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:29:30] Art Bell:  
@@ -2165,7 +2165,7 @@ On principle. I know you do. I know you do. Mike said, “P.S. Tell Dannion he w
 [02:35:56] Dannion Brinkley:  
 That's a-
 
-[02:35:57] Unknown Speaker 5:  
+[02:35:57] Unknown Speaker 5 (recording):  
 East of the Rockies, call toll free, 1-800-825-5033.
 
 [02:36:02] Dannion Brinkley:  
@@ -2283,7 +2283,13 @@ Well,
 I watch you. People can tell when you get them. You what is so much fun about? Yeah, but
 
 [02:40:19] Art Bell:  
-See, Dan, no, Dan, no, that's not the way I do it. I don't get them. I let them get themselves. Absolutely. All you do is let out enough rope, and eventually they get the right configuration, get it around their neck, and they're hanging and swinging in the breeze.
+See, Dan, no, Dan, no, that's not the way I do it. I don't get them. I let them get themselves.
+
+[02:40:27] Dannion Brinkley:  
+Absolutely.
+
+[02:40:28] Art Bell:  
+All you do is let out enough rope, and eventually they get the right configuration, get it around their neck, and they're hanging and swinging in the breeze.
 
 [02:40:35] Art Bell:  
 Here come the calls, Dan. First time caller. First time callers, area code 775-727-1222. Yeah, okay, hold it. I'm going to. I'm sorry, dear. I'm going to have to bleep that out. We don't allow last names on the air. So let's try it all over again. Your first name is

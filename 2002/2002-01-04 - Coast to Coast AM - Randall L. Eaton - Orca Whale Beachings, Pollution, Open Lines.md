@@ -1011,10 +1011,13 @@ You have satanic feminist Olympics.
 [01:31:01] Caller 10 (Deborah):  
 Yes, satanic feminist Olympics. Our first contest is the fastest goat beheading. Our second is the fastest goat skinner.
 
-[01:31:09] Art Bell:  
-First time caller, area code 775-727-1222. You why?
+[01:31:09] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
 
-[01:31:15] Caller 10 (Deborah):  
+[01:31:16] Art Bell:  
+You why?
+
+[01:31:17] Caller 10 (Deborah):  
 We also give an honorary award to the best goat ass kisser.
 
 [01:31:20] Art Bell:  

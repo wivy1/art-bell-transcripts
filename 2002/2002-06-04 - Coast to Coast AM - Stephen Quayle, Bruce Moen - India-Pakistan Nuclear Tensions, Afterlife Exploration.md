@@ -1793,7 +1793,19 @@ That's fine. I was wondering, Bruce, do you ever get people? I mean, excuse me. 
 I'm glad you asked that question. I'm not a medium. I'm not someone like John Edward or Van Praagh who does this for people. I'm the kind of person who teaches others how to do it for themselves or to do it for others,
 
 [02:20:17] Art Bell:  
-Makes absolute sense. First-time caller line, not a lot of time. First time callers, area code 775-727-1222. Linda, I'm going to have to bleep that out. The one rule we have here is you're not allowed to use your last name on the air. So no problem. Let's begin again. You are Linda, and where are you?
+Makes absolute sense. First-time caller line, not a lot of time.
+
+[02:20:22] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[02:20:28] Art Bell:  
+Linda, I'm going to have to bleep that out. The one rule we have here is you're not allowed to use your last name on the air. So
+
+[02:20:34] Caller 5 (Linda):  
+No problem.
+
+[02:20:34] Art Bell:  
+Let's begin again. You are Linda, and where are you?
 
 [02:20:37] Caller 5 (Linda):  
 I'm in Scottsdale.

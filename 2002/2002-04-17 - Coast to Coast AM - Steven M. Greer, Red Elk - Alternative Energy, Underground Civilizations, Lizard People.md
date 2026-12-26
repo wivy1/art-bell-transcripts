@@ -1030,8 +1030,14 @@ Manufacturer of abortion pill RU-486 warning U.S. doctors: One woman has died, a
 [01:59:00] Art Bell (recording):  
 Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505. For just $39.95, you get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
-[02:00:39] Ross Mitchell:  
-Good morning everybody. Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[02:00:33] Art Bell:  
+Doing this for Red Elk.
+
+[02:00:39] Art Bell:  
+Good morning everybody.
+
+[02:00:41] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:01:17] Art Bell:  
 Actually, in song, I couldn't get much closer than Seattle. He's not in Seattle, of course. He's closer to Mel's Hole, but this is close as I can get. Good morning, everybody. Red Elk, who's a Native American contrarian, an interesting turn of a phrase there, eh? Is my guest, and we're talking about talking to rocks at the moment. We're going to get right back there too. Stay right where you are. All right, I can't leave this rock thing for a moment. I do have something on mirrors, but I really, you know, of course, that when you begin talking about this kind of thing, even though theoretical physicists are now beginning to say that things have memory and that memory one day will be retrieved, I mean that's right at the very edge of our theoretical physics in hard science right now, Red Elk. But here you are saying
@@ -1378,11 +1384,11 @@ But that means that everything we now know our big cities, our industrial might,
 [02:38:50] Red Elk:  
 The same thing, my brother, that took down the city of Atlantis two, not one, down there in the Bahamas. Number one is in under ice in South Pole. The main Atlantis was an island country, stretching all the way across, most underwater. It now or under ice, and it will be Earthship or.
 
-[02:39:19] Art Bell:  
-First time callers, area code 775-727-1222.
+[02:39:19] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
 
 [02:39:25] Red Elk:  
-Guys, my lips are dry.
+And, uh... Oh, gosh, my lips are dry.
 
 [02:39:27] Art Bell:  
 I understand. Take a good deep breath. That's right. Take a good deep breath and take a drink of water.

@@ -290,72 +290,129 @@ Good morning. Hey, I don't know if you heard about the. I was watching this one 
 There are a lot of people also worried that the frozen methane gas that you speak of, if released, would add quickly and rapidly to greenhouse gases. A-it's perhaps a great danger.
 
 [00:35:18] Caller 6:  
-Yeah, I heard about that too.
+Yeah, I heard about that too, but-
 
 [00:35:19] Art Bell:  
-But did you? Well, imagine that occurring-all that methane at once getting into the atmosphere. That could certainly tip the balance if it already has not been. West of the Rockies, you're on the air. Good morning. Good morning. Yes, sir. Where are you? First time callers, area code 775-727-1222. Okay, well, I'm going to have to eliminate that. You're not allowed to use your last name on the air, folks. No last names, please. First-time caller line, you're on the air.
+Did you? Well,
 
-[00:35:48] Caller 7 (Rachel):  
+[00:35:20] Caller 6:  
+Yeah.
+
+[00:35:20] Art Bell:  
+Imagine that occurring-all that methane at once getting into the atmosphere. That could certainly tip the balance if it already has not been. West of the Rockies, you're on the air. Good morning.
+
+[00:35:31] Caller 7:  
+Good morning.
+
+[00:35:32] Art Bell:  
+Yes, sir. Where are you?
+
+[00:35:34] Caller 7:  
+Uh-
+
+[00:35:35] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[00:35:40] Art Bell:  
+Okay, well, I'm going to have to eliminate that. You're not allowed to use your last name on the air, folks. No last names, please. First-time caller line, you're on the air.
+
+[00:35:48] Caller 8 (Rachel):  
 Hi.
 
 [00:35:48] Art Bell:  
 Hi.
 
-[00:35:49] Caller 7 (Rachel):  
+[00:35:49] Caller 8 (Rachel):  
 My name is Rachel. I'm calling from Tucson, and I have several points to make. You were talking about the frogs earlier, as if the problems with the mutations was not a problem anymore, and they certainly are still finding many frogs like that.
 
 [00:36:07] Art Bell:  
 No, hon, I didn't say that at all. What I said,
 
-[00:36:09] Caller 7 (Rachel):  
+[00:36:09] Caller 8 (Rachel):  
 Well, that's what it sounded like.
 
 [00:36:10] Art Bell:  
 No, no, no, no, no, no, no. What I said was that they have just discovered that bullfrog skin.
 
-[00:36:16] Caller 7 (Rachel):  
+[00:36:16] Caller 8 (Rachel):  
 No, no, I heard that. I heard that, but you were saying something about how frogs.
 
 [00:36:20] Art Bell:  
 Yeah, I said if they're still here, which meant there are still problems out there, and eventually we may not have frogs.
 
-[00:36:27] Caller 7 (Rachel):  
-Right, because
+[00:36:27] Caller 8 (Rachel):  
+Right, because they are-
 
 [00:36:28] Art Bell:  
-They are. And so many people, why so many people called up and said, at the time, what the hell do we need frogs for? So what if frogs disappear? That was during the big thing with frogs, and here we have a good reason to have frogs now.
+And so many people, why so many people called up and said, at the time, what the hell do we need frogs for?
 
-[00:36:41] Caller 7 (Rachel):  
-Exactly, but that sort of thing falls out of the news, but it's still going on. They're still having the problem.
+[00:36:34] Caller 8 (Rachel):  
+Right.
+
+[00:36:34] Art Bell:  
+So what if frogs disappear? That was during the big thing with frogs,
+
+[00:36:38] Caller 8 (Rachel):  
+Mm-hmm.
+
+[00:36:38] Art Bell:  
+And here we have a good reason to have frogs now.
+
+[00:36:41] Caller 8 (Rachel):  
+Exactly, but that sort of thing falls out of the news, but it's still going on.
+
+[00:36:45] Art Bell:  
+Oh, I know.
+
+[00:36:45] Caller 8 (Rachel):  
+They're still having the problem.
 
 [00:36:46] Art Bell:  
 Oh, I'm very well aware.
 
-[00:36:48] Caller 7 (Rachel):  
-But also, I wanted to say about the whole Timothy McVeigh thing. I just recently read a book by Danny Coulson, who you may remember is the FBI hostage rescue team founder or first commander of it. He wrote his memoirs, and he explains very thoroughly and gives all the evidence of how they caught Timothy McVeigh and how the possible John Doe two came about. And what happened was that the mechanic at the Ryder rental place. Did see somebody. Oh yes, I recall. Looked like that, but it was the day before. The person rented a truck the day before Timothy McVeigh, who also looked like him. He had somebody with him, and Timothy McVeigh did not. And the owner of the shop thought that that Timothy McVeigh had this guy with him when he confused him with the other guy.
+[00:36:48] Caller 8 (Rachel):  
+But also, I wanted to say about the whole Timothy McVeigh thing. I just recently read a book by Danny Coulson, who you may remember is the FBI hostage rescue team founder or first commander of it. He wrote his memoirs, and he explains very thoroughly and gives all the evidence of how they caught Timothy McVeigh and how the possible John Doe two
+
+[00:37:21] Art Bell:  
+Yep.
+
+[00:37:22] Caller 8 (Rachel):  
+Came about. And what happened was that the mechanic at the Ryder rental place did see somebody
+
+[00:37:33] Art Bell:  
+Oh yes, I recall.
+
+[00:37:33] Caller 8 (Rachel):  
+Looked like that,
+
+[00:37:34] Art Bell:  
+Yes.
+
+[00:37:34] Caller 8 (Rachel):  
+But it was the day before. The person rented a truck the day before Timothy McVeigh, who also looked like him. He had somebody with him, and Timothy McVeigh did not. And the owner of the shop thought that that Timothy McVeigh had this guy with him when he confused him with the other guy.
 
 [00:37:53] Art Bell:  
 Well, I still have a hard time believing that McVeigh, in essence, acted alone. I really do. One accomplice not enough. That was a large act. That involved an awful lot. So the earlier caller I thought had a pretty interesting point about a delay and the reason for a delay. You never know. So a wild card line. You're on the air. Hello.
 
-[00:38:18] Caller 8 (Jeff):  
+[00:38:18] Caller 9 (Jeff):  
 Yo, can you hear me, Art?
 
 [00:38:20] Art Bell:  
 Ah, yes, I hear you and me and your truck.
 
-[00:38:23] Caller 8 (Jeff):  
-Yeah, I understand. I'm going down the road. I'll try to keep you as close as I can. My name is Jeff. I live in Duenweg, Missouri. But anyway, I was calling. Remember the military guy reported picking up the triangular shape shift?
+[00:38:23] Caller 9 (Jeff):  
+Yeah, I understand. I'm going down the road. I'll try to keep you as close as I can. My name is Jeff. I live in Duenweg, Missouri. But anyway, I was calling. Remember the military guy reported picking up the triangular-shaped ship?
 
 [00:38:35] Art Bell:  
 Yes.
 
-[00:38:37] Caller 8 (Jeff):  
+[00:38:37] Caller 9 (Jeff):  
 Haven't they seen them things all over the world, flying at treetop level, very slow, like they were looking for something?
 
 [00:38:42] Art Bell:  
 Yes. Well, I don't know about like they were looking for something. That's supposition. But yes, they've been seen at treetop level and flying very low all over the world. Actually.
 
-[00:38:55] Caller 8 (Jeff):  
+[00:38:55] Caller 9 (Jeff):  
 Yeah, that was. I just kind of put. I was just speculating that maybe they're looking for the downed one.
 
 [00:39:03] Art Bell:  

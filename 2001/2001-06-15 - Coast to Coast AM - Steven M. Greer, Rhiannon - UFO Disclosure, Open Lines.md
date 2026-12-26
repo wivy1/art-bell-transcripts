@@ -1799,13 +1799,31 @@ Well, how about this one? Maybe they're observing us, and certainly the way we s
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:12] Art Bell:  
-Good morning, everybody. This song is just so haunting to me, always has been. Unlike any other Presley song ever sung, I don't know. There's just something about it. It's definitely different. Anyway, we're in open lines for the remainder of the program tonight. Anything you've got is fair game. Well, I will write. I'll write a letter. I have signed affidavits. I've done all sorts of things for court cases with regard to this sort of thing. But I will definitely write a letter, and I hope you will too. If you want to get hold of your local representative, there's a phone number you can call if you don't have the address, and you probably don't. Then there's a phone number you can call. What's it going to cost you? Few cents, actually. Make the phone call, and then a little money to send the letter, try and personalize it if you can. We want open investigate, you know, a good open congressional hearing on the matter. It's area code 202-224-3121. They will tell you who to write to and what the address is. That's area code 202-224-3121. First-time caller line, you are on the air. First time callers, area code 775-727-1222. No, I'm going to have to bleep that out. We don't. That's one thing we don't allow last names on the air. So let's start all over again. And your first name only is?
+Good morning, everybody. This song is just so haunting to me, always has been. Unlike any other Presley song ever sung, I don't know. There's just something about it. It's definitely different. Anyway, we're in open lines for the remainder of the program tonight. Anything you've got is fair game. Well, I will write. I'll write a letter. I have signed affidavits. I've done all sorts of things for court cases with regard to this sort of thing. But I will definitely write a letter, and I hope you will too. If you want to get hold of your local representative, there's a phone number you can call if you don't have the address, and you probably don't. Then there's a phone number you can call. What's it going to cost you? Few cents, actually. Make the phone call, and then a little money to send the letter, try and personalize it if you can. We want open investigate, you know, a good open congressional hearing on the matter. It's area code 202-224-3121. They will tell you who to write to and what the address is. That's area code 202-224-3121. First-time caller line, you are on the air.
+
+[02:30:27] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[02:30:32] Art Bell:  
+No, I'm going to have to bleep that out. We don't. That's one thing we don't allow last names on the air. So
+
+[02:30:37] Caller 18 (Kerry):  
+I'm sorry.
+
+[02:30:37] Art Bell:  
+Let's start all over again. And your first name only is?
 
 [02:30:40] Caller 18 (Kerry):  
 Kerry.
 
 [02:30:41] Art Bell:  
-Kerry. Excellent. Okay.
+Kerry. Excellent.
+
+[02:30:42] Caller 18 (Kerry):  
+Sorry.
+
+[02:30:42] Art Bell:  
+Okay.
 
 [02:30:43] Caller 18 (Kerry):  
 Yes, I'm from Southern California.

@@ -1401,13 +1401,25 @@ Stay in touch, please. There's obviously going to be a lot of investigation goin
 I've got the hotline for that. I'm going to call these people, and I'm going to email you also a video that I took while this was in progress. Now it's not a very good video, but like you said many times on your program, it's either too good, it's too good, or it's not good enough.
 
 [02:20:11] Art Bell:  
-That's right. All right. No, by all means, email it to me, and I'll get it up on the website. I'll sure do it. All right, thank you very much. Thank you very much for the call. Okay, take care. It was you that made the call, but thank you. Well, whatever happened to radio station WJKM in Hartsville, and the newspaper, and about a quarter mile radius, is not easily explained. Birds were destroyed. They were, in fact, if you look at the photographs on my website and the way I guess I had to tell you how to get there, just in case you couldn't find them. If you go to program and tonight's guest info, and you just go down to Ted Randall's name, and you click on there's photo number 1 and photo number 2, they're both birds. Click on photo number 2, and God, you know, here's a small bird. Its legs fully intact. Its wings burned from its body. Its wings burned from its body. And these birds, according Ted, came out of midair. They were fried like this in midair, along with everything that happened to the newspaper, the radio station, the incredible amount of damage. These birds were plucked out of midair, and burned. And nobody has even the slightest idea what could cause this. It was some kind of energy pulse, an EMP pulse, a HAARP-type pulse. Who knows? But somebody out there is quite obviously doing it, or somebody's, or our government, or maybe the Russian government. You heard what I just read you, right? So, what the hell? Wildcard line, you're on the air. Hello. Going once. Hello.
+That's right. All right. No, by all means, email it to me, and I'll get it up on the website. I'll sure do it. All right, thank you very much. Thank you very much for the call. Okay, take care. It was you that made the call, but thank you. Well, whatever happened to radio station WJKM in Hartsville, and the newspaper, and about a quarter mile radius, is not easily explained. Birds were destroyed. They were, in fact, if you look at the photographs on my website and the way I guess I had to tell you how to get there, just in case you couldn't find them. If you go to program and tonight's guest info, and you just go down to Ted Randall's name, and you click on there's photo number 1 and photo number 2, they're both birds. Click on photo number 2, and God, you know, here's a small bird. Its legs fully intact. Its wings burned from its body. Its wings burned from its body. And these birds, according Ted, came out of midair. They were fried like this in midair, along with everything that happened to the newspaper, the radio station, the incredible amount of damage. These birds were plucked out of midair, and burned. And nobody has even the slightest idea what could cause this. It was some kind of energy pulse, an EMP pulse, a HAARP-type pulse. Who knows? But somebody out there is quite obviously doing it, or somebody's, or our government, or maybe the Russian government. You heard what I just read you, right? So, what the hell? Wildcard line, you're on the air. Hello. Going once.
 
 [02:22:05] Caller 3 (Mark):  
-Yes, hello. Art, how are you? I'm.
+Hello.
+
+[02:22:05] Art Bell:  
+Yes, hello.
+
+[02:22:06] Caller 3 (Mark):  
+Art, how are you?
 
 [02:22:07] Art Bell:  
-First time caller is area code 775-727-1222. I've got to ask you to try again here. The only thing that we don't allow on the air is people giving their last names.
+I'm-
+
+[02:22:07] Unknown Speaker 5 (recording):  
+First-time callers, area code 775-727-1222.
+
+[02:22:13] Art Bell:  
+I've got to ask you to try again here. The only thing that we don't allow on the air is people giving their last names.
 
 [02:22:18] Caller 3 (Mark):  
 Oh, I'm sorry about that.
@@ -1685,7 +1697,7 @@ Thank you much.
 [02:31:41] Art Bell:  
 All right, thank you, and take care. Program. Thank you. All right, I'm going to endeavor to do one more hour, as my back seems to be under some control at the moment. So we'll see what we can do here. Anything you've got, we're in open lines for the remainder of the show. Anything at all, absolute open lines. Anything can happen. Talk radio. I'm Art Bell from the High Desert, where it's clear and the moon may be moving through the triangle shortly. By the way, their entire web page is devoted to me and the Masons, and I just can't figure out why they're doing that. Whole web pages devoted to Art Bell and the Masons, and they think I'm a Mason. Well, I might be. Good morning.
 
-[02:32:38] Ross Mitchell:  
+[02:32:44] Ross Mitchell (recording):  
 Wanna take a ride? This is Coast to Coast AM with Art Bell.
 
 [02:32:48] Art Bell:  

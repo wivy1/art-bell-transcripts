@@ -335,7 +335,19 @@ How you doing, Tyler?
 Good. Quick question for you. Sure. I'm a huge fan of your show. And up until recently, I've been a huge fan of the X-Files. But I've been noticing that they've sort of been having some difficulty with the writing on the show lately. So very quickly, I was wondering: Have you been approached to be a consultant for paranormal and conspiracy style stories for that show? Number one, and the second question is: I understand you had a interview with Chris Carter a while back, which is legendary. I've never heard it. Is there any chance that that might get rebroadcast sometime in the future?
 
 [00:33:43] Art Bell:  
-Ah, there's always a chance, sure. Yeah, that was good interview. That was a lot of fun. Sure, I'll see what I can do about that. With respect to your first question, no. Well, we did talk. I did talk to Chris a little bit about the X-Files, but I don't. You know, I'm not doing television. I have been approached is the wrong word. I have been besieged by people wanting me to do television shows. You know, big networks, and I won't even name them here. Big networks. And I've thought really long and hard. Believe me, I've thought long and hard about it, and I don't want to do it. The formats that are offered, even in for television. What's a long form format? You know, an hour. It's not enough. It's not enough to do what I do. What I do is well, I don't know what I do. Is whatever I do here on the radio and television just is not suited. It's built into these little segments. It's rehearsed, and even if you have a live show, you know it's pretty well planned out ahead exactly what's going to happen. I can't handle that. I want the unexpected, the unknown, and so I've turned down television many, many, many, many times, and they just cannot understand it. It seems like the more you say no, the more they come after you. But I'm just not going to do it. I've really thought hard about this. This is my medium, this long-form radio stuff, where you can really get your teeth into something, and television just doesn't allow that. You know, they need the visuals, they need a lot of things, and they just can't afford the luxury of sitting back sometimes and just contemplating a subject for a long time. That's not TV. You know, TV's minute by minute. West of the Rockies, you're on the air. Hello. East of the Rockies, called toll free 1-800-825-5033. Oh no, now see, made me bleep that out. We don't allow people to give last names on the air, Richard. Yes. So I bleep that out. Your name is Richard.
+Ah, there's always a chance, sure. Yeah, that was good interview. That was a lot of fun. Sure, I'll see what I can do about that. With respect to your first question, no. Well, we did talk. I did talk to Chris a little bit about the X-Files, but I don't. You know, I'm not doing television. I have been approached is the wrong word. I have been besieged by people wanting me to do television shows. You know, big networks, and I won't even name them here. Big networks. And I've thought really long and hard. Believe me, I've thought long and hard about it, and I don't want to do it. The formats that are offered, even in for television. What's a long form format? You know, an hour. It's not enough. It's not enough to do what I do. What I do is well, I don't know what I do. Is whatever I do here on the radio and television just is not suited. It's built into these little segments. It's rehearsed, and even if you have a live show, you know it's pretty well planned out ahead exactly what's going to happen. I can't handle that. I want the unexpected, the unknown, and so I've turned down television many, many, many, many times, and they just cannot understand it. It seems like the more you say no, the more they come after you. But I'm just not going to do it. I've really thought hard about this. This is my medium, this long-form radio stuff, where you can really get your teeth into something, and television just doesn't allow that. You know, they need the visuals, they need a lot of things, and they just can't afford the luxury of sitting back sometimes and just contemplating a subject for a long time. That's not TV. You know, TV's minute by minute. West of the Rockies, you're on the air. Hello.
+
+[00:35:40] Unknown Speaker 1 (recording):  
+East of the Rockies, call toll free, 1-800-825-5033.
+
+[00:35:45] Art Bell:  
+Oh no, now see, made me bleep that out. We don't allow people to give last names on the air, Richard.
+
+[00:35:52] Caller 6 (Richard):  
+Yes.
+
+[00:35:53] Art Bell:  
+So I bleeped that out. Your name is Richard?
 
 [00:35:56] Caller 6 (Richard):  
 Yes, calling from Las Vegas.
@@ -613,8 +625,8 @@ $300 million of damage. And how they got to that number, is remember that I look
 [01:01:43] Art Bell:  
 Kevin, Kevin, we're at break point. Sure, hold on, we're at the bottom of the hour. $300 million. Ooh, that's a lot of money. I don't think he agrees with the figure, though. We'll find out when we get back from the high desert. I'm Art Bell. This is Coast to Coast AM.
 
-[01:02:13] Ross Mitchell:  
-Call Art Bell from West of the Rockies 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+[01:02:54] Ross Mitchell (recording):  
+Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:03:30] Art Bell:  
 It is, and my guest is Kevin Mitnick, somebody so dangerous that he can go. And it's the night Chicago died. We'll get back to Kevin in a moment. Once again, Kevin Mitnick, $300 million, $300 million. People have been killed for a lot less than that, Kevin.
@@ -2048,13 +2060,22 @@ You know, I thought about that too. That people are jealous of Bill Gates. A lot
 That's right. That's exactly right. I mean, they were on the wrong side of the federal government, not as wrong as you were, but wrong, and they ran into a lot of the same stuff in a lot of ways. They knew. And then
 
 [02:39:24] Kevin Mitnick:  
-Yeah, then you think about these companies like Oracle that do competitive intelligence, and they actually hire PIs to go dig around in Microsoft's garbage cans to you know for you know to do to be competitive. And you have
+Yeah, then you think about these companies like Oracle that do competitive intelligence, and they actually hire PIs to go dig around in Microsoft's garbage cans to you know for you know to do to be competitive. And you have-
 
-[02:39:36] Art Bell:  
-First time callers area code 775-727-1222. Right. Wildcard line, you are on the air with Kevin Mitnick. Hi,
+[02:39:36] Unknown Speaker 1 (recording):  
+First-time callers, area code 775-727-1222.
+
+[02:39:41] Art Bell:  
+Right. Wildcard line, you are on the air with Kevin Mitnick. Hi.
 
 [02:39:46] Caller 14 (Damian):  
-Hi, Kevin. Hi, hi. This is Damian in Pomona. Remember the six six six guy? Do you remember me at all, Art?
+Hi, Art. Hi, Kevin.
+
+[02:39:47] Kevin Mitnick:  
+Hi!
+
+[02:39:48] Caller 14 (Damian):  
+Hi. This is Damian in Pomona. Remember the six six six guy? Do you remember me at all, Art?
 
 [02:39:55] Art Bell:  
 Vaguely, sir.
