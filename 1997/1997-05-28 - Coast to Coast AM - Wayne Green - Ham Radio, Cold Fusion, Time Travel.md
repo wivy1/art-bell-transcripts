@@ -3647,7 +3647,7 @@ He's depressed.
 Yeah, I am now.
 
 [03:12:09] Caller 15:  
-I have kind of a complicated situation here. I injured my knee at work in December, and I was supposed to have surgery May 1. After hurting my knee, I guess it hurt so much while I was sleeping, I started grinding my teeth real bad and broke off two of my back teeth.
+Okay, I have kind of a complicated situation here. I injured my knee at work in December, and I was supposed to have surgery May 1. After hurting my knee, I guess it hurt so much while I was sleeping, I started grinding my teeth real bad and broke off two of my back teeth.
 
 [03:12:26] Art Bell:  
 Oh boy.

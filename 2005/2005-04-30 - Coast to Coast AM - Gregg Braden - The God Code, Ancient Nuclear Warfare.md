@@ -1223,7 +1223,7 @@ It's not that particular page is not on the website. It is in the book. It's not
 Okay.
 
 [01:45:16] Gregg Braden:  
-As we go into the deeper layers of the code, however, I will share that on the website as soon as we know and I can confirm what that is because my sense is that the significance of that message is something that we all would like to see as quickly as.
+As we go into the deeper layers of the code, however, I will share that on the website as soon as we know and I can confirm what that is because my sense is that the significance of that message is something that we all would like to see as quickly as possible.
 
 [01:45:32] Art Bell:  
 If you were to speculate, which you probably won't, but if you were to even guess about what might lie ahead in the rest of the message, what do you think it might be?
@@ -1625,7 +1625,7 @@ And the best way to do this, I had people ask me to do it as a very technical wh
 But it would conclusively point to intelligent design.
 
 [02:22:30] Gregg Braden:  
-And this is when we go back into Darwin's work. So many people like to quote Darwin as being in favor of his own theories, and in fact, in his book Origin of Species, he questions his own theories. He said, "Even I believe that the complexity of life is almost too great to have come purely from natural selection." And he uses the example of an eye, where he says to assume that the eye arose purely by natural selection. His term is absurd. He said, "There's something else going on." Darwin said that himself. So people like to quote Darwin to support their theories of evolution, when in fact Darwin was very open when he said, "There's probably something else going on." Francis Crick says the same thing.
+Precisely, and this is when we go back into Darwin's work. So many people like to quote Darwin as being in favor of his own theories, and in fact, in his book Origin of Species, he questions his own theories. He said, "Even I believe that the complexity of life is almost too great to have come purely from natural selection." And he uses the example of an eye, where he says to assume that the eye arose purely by natural selection. His term is absurd. He said, "There's something else going on." Darwin said that himself. So people like to quote Darwin to support their theories of evolution, when in fact Darwin was very open when he said, "There's probably something else going on." Francis Crick says the same thing.
 
 [02:23:16] Art Bell:  
 All right. Now we have decoded our genetic mystery, and we are now on the edge of tampering with our genetic mystery. And if, in fact, it is as you suggest, written by our designer, then our tampering with that message-well, I don't know. It just would seem inadvisable. The caller used the word blasphemy.

@@ -1017,7 +1017,13 @@ Yes, and also if the house has a lot of north-facing windows.
 Richard, I want to stop you. Is there a way that you can help me understand what these R ratings mean? In other words, for example, the difference between a .3 and a 3, or something like that. What does it mean?
 
 [01:03:15] Richard Perez:  
-It's huge. Well, it is roughly a tenth the transmission of heat.
+It's huge.
+
+[01:03:17] Art Bell:  
+Well?
+
+[01:03:18] Richard Perez:  
+It is roughly a tenth the transmission of heat.
 
 [01:03:22] Art Bell:  
 In other words, an R3 would be about a tenth the transmission of a .3.
@@ -1977,10 +1983,16 @@ Hi, this is Ian. I'm Silver Spring, Maryland.
 Okay, Ian, welcome. What's your question?
 
 [02:16:37] Caller 13 (Ian):  
-Okay, now, realistically speaking, for myself and probably a few other people at this time and in the foreseeable future, I live in an apartment, so it's I've been thinking about this as I've been listening. Good. So, one thing that occurs to me is that I don't know what option is there. That's the question. I was thinking some kind of big wind up kind of thing. That is something like that available? Is there a solar option for someone like myself?
+Okay, now, realistically speaking, for myself and probably a few other people at this time and in the foreseeable future, I live in an apartment, so it's I've been thinking about this as I've been listening.
+
+[02:16:55] Art Bell:  
+Good.
+
+[02:16:56] Caller 13 (Ian):  
+So, one thing that occurs to me is that I don't know what option is there. That's the question. I was thinking some kind of big wind up kind of thing. That is something like that available? Is there a solar option for someone like myself?
 
 [02:17:15] Art Bell:  
-Right, that's a look. Super question, actually. All right, Richard, he represents millions of Americans. He lives in an apartment, so what can he do? What should he do?
+All right. That's a - look, super question, actually. All right, Richard, he represents millions of Americans. He lives in an apartment, so what can he do? What should he do?
 
 [02:17:29] Richard Perez:  
 Well, the first thing is all the energy efficient appliances, for example, lighting. For example, save energy by not using it. And I'm not talking doing without. I'm just talking doing whatever you're doing efficiently. For example, television sets, VCRs, microwave ovens sit around and suck up power 24/7. Put them on a plug strip. Shut them off when you're not using them. Things such as that. You can go one step further. We ran an article in Home Power about folks who lived in an apartment. They put two modules off the balcony, out into the sun. Put in a small utility intertie inverter, plugged it in the wall. There you go. They're not making a lot of power, just a few hundred watts, but they're making something.

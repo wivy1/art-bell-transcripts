@@ -683,10 +683,16 @@ Yes, sir.
 If you abstract the problem, if you're not looking for the, you know, the golden arches or the Statue of Liberty, if you simply look at a planet and look for regular geometry, which nature does not produce except in very limited specific circumstances, that is your criteria. That is your rule of thumb. And tonight, in this image strip across the city, as Ron can attest, there is overwhelming regular geometry that just don't belong down there.
 
 [01:33:18] Art Bell:  
-All right, I'm on the site. Where on the site is it? Is it on the Enterprise Mission?
+All right, I'm on the site. Where on the site is it? Is it on the Enterprise Mission site?
 
 [01:33:22] Richard C. Hoagland:  
-The Enterprise Mission site is the first new thing. It says "Lawn Furniture, Anyone?" with a smile. Okay. We are tipping our hat to the good doctor tonight.
+The Enterprise Mission site is the first new thing. It says "Lawn Furniture, Anyone?" with a smile.
+
+[01:33:27] Art Bell:  
+Okay.
+
+[01:33:29] Richard C. Hoagland:  
+We are tipping our hat to the good doctor tonight.
 
 [01:33:32] Art Bell:  
 All right. I'm looking for that now, and maybe I've run into a cache problem here.

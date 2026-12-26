@@ -3164,7 +3164,13 @@ Hi, Art.
 Hi, sir.
 
 [02:45:42] Caller 6 (recording):  
-Pam, I'd like to ask a question, if possible, you say you were out for the operation for an hour. Approximately how long, or if they told you how long, were you in recovery before you were actually able to speak again?
+Pam, I'd like to ask a question, if possible, you say you were out for the operation for an hour.
+
+[02:45:50] Pamela Reynolds (recording):  
+Yeah.
+
+[02:45:51] Caller 6 (recording):  
+Approximately how long, or if they told you how long, were you in recovery before you were actually able to speak again?
 
 [02:45:59] Pamela Reynolds (recording):  
 I spoke immediately.

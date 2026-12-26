@@ -572,7 +572,13 @@ What helped me with my feral cat was my other cats. I've got two other cats, ver
 Yeah, and I have a Weimaraner, an old Weimaraner dog that has done that, and she's been around quite a few of the wolves, and I think every time I have had a wolf to do you always looked at me and said, "Oh my God, not another wolf!" Not another wolf. Because the, you know, the cubs, you know, if I don't generally get them as cubs, usually people don't want them somewhere between six months and a year old when they find out how destructive they are.
 
 [00:43:00] Art Bell:  
-In other words, a wild wolf taken as a cub is okay and cute for a while, and runs around and does what a puppy would almost do, and maybe a little more. But then, as it begins growing, instead of taming, it goes the other way and begins to get destructive.
+In other words, a wild wolf taken as a cub is okay and cute for a while.
+
+[00:43:05] Teresa Martino:  
+Yeah.
+
+[00:43:06] Art Bell:  
+And runs around and does what a puppy would almost do, and maybe a little more. But then, as it begins growing, instead of taming, it goes the other way and begins to get destructive.
 
 [00:43:20] Teresa Martino:  
 Well, what they're doing, their destructiveness is really exploring. In the wild, they need that ability and that intelligence and curiosity in order to live. And they're the type of animals that you know just won't chew on the arm of your couch. They'll tear the entire couch apart, piece by piece. In fact, the people I always have to keep these animals, you know, amused. I have somebody was taking some sofa cushions to the dump, and I said, "Well, can I have the sofa cushions?" And so I brought them to the wolves, and the wolves had a great time. They just shredded them.
@@ -617,7 +623,7 @@ And then there's also, you know, animals are stillborn and there's more chance f
 So you knew then.
 
 [00:46:18] Teresa Martino:  
-Yeah, I knew then. And then she did follow us part way back, and you know I kind of mentally you know had a conversation with her, you know saying you know Do you want to come with me or not? You come with me, that's fine. If you don't want to, that's fine too.
+Yeah, I knew then. And then she did follow us part way back, and you know I kind of mentally you know had a conversation with her, you know saying you know Do you want to come with me or not? If you come with me, that's fine. If you don't want to, that's fine too.
 
 [00:46:33] Art Bell:  
 Were you sad? Happy?

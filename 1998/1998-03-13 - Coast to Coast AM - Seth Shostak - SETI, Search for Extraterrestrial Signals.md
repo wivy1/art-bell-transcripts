@@ -2207,13 +2207,25 @@ Okay. I'm sorry. I'm a first time caller.
 But all right, where are you?
 
 [02:37:24] Caller 12 (Dave):  
-I'm Dave from Goshen, Indiana, between South Bend and Fort Wayne. And Art, I would like to say first of all that you have a very interesting show, and I've been listening off and on for about two years now.
+I'm Dave from Goshen, Indiana, between South Bend and Fort Wayne.
+
+[02:37:29] Art Bell:  
+Okay.
+
+[02:37:30] Caller 12 (Dave):  
+And Art, I would like to say first of all that you have a very interesting show, and I've been listening off and on for about two years now.
 
 [02:37:39] Art Bell:  
 Thank you.
 
 [02:37:42] Caller 12 (Dave):  
-And you have a very interesting guest tonight. Yes. Astronomy, physics, and geology are three of my favorite sciences, and I have four brief questions for your guest.
+And you have a very interesting guest tonight.
+
+[02:37:45] Art Bell:  
+Yes.
+
+[02:37:46] Caller 12 (Dave):  
+Astronomy, physics, and geology are three of my favorite sciences, and I have four brief questions for your guest.
 
 [02:37:55] Art Bell:  
 All right.

@@ -563,10 +563,10 @@ Yes, and everyone is through their own fears, religious training, hopes. They're
 Uh-huh. This one plant or this one drug that you described,
 
 [01:06:40] Terence McKenna:  
-Dimethyltryptamine.
+Dimethyltryptamine. Yeah.
 
 [01:06:41] Art Bell:  
-DMT. I don't know what that is.
+Yeah, DMT. I don't know what that is.
 
 [01:06:45] Terence McKenna:  
 Well, what makes it so attractive in a discussion like this, Art, is it's one of the most powerful of all the psychedelics, but it only lasts five minutes.
@@ -2238,7 +2238,19 @@ Well, that would be natural though, wouldn't it? I mean, he is probably Tim Lear
 Well, I just wanted to say that you know I've never taken any drugs at all, and I found his comments to be very interesting and very enlightening.
 
 [02:59:14] Art Bell:  
-Well, look. He was obviously extremely literate, extremely articulate, and you can argue with the premises presented, but I don't think you can make a case that his brain has been frizzed.
+Well, look. He was obviously extremely literate, extremely articulate,
+
+[02:59:21] Caller 27:  
+Sure.
+
+[02:59:21] Art Bell:  
+And you can argue with the premises presented,
+
+[02:59:24] Caller 27:  
+Mm-hmm.
+
+[02:59:24] Art Bell:  
+But I don't think you can make a case that his brain has been frizzed.
 
 [02:59:32] Caller 27:  
 Right. Well, I think.

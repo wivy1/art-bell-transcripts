@@ -1404,13 +1404,13 @@ Michael.
 Okay. Now I got to tell you, I don't. I get your dad much closer to you right now than your mom, which is very interesting. And isn't there someone else with the name Michael? Another person with that name?
 
 [01:33:24] Caller 3 (Pat):  
-I have a brother, but he's not deceased.
+Yeah, I have a brother, but he's not deceased.
 
 [01:33:26] James Van Praagh:  
 That doesn't matter. I'm just asking if there's someone else with that name.
 
 [01:33:31] Caller 3 (Pat):  
-Huh.
+Uh-huh.
 
 [01:33:31] James Van Praagh:  
 Because I've been being told there's someone else named after him, like a junior. And is there also someone with the name of Joseph, please?
@@ -2112,13 +2112,43 @@ Right, but all four of them together.
 Mm-hmm.
 
 [01:53:52] Caller 6 (Carol):  
-And I'm wondering if they're trying to tell me something. Mm-hmm. So, is there anything about a smoke detector?
+And I'm wondering if they're trying to tell me something.
+
+[01:53:55] James Van Praagh:  
+Mm-hmm.
+
+[01:53:56] Caller 6 (Carol):  
+So, is there anything about a smoke detector?
 
 [01:54:00] James Van Praagh:  
-Hold on one second. Let me just say that the easiest way for a spirit to communicate with someone is through the dream state, and that is because you're on an alpha level, in a higher level vibration, and it's almost like you can meet them halfway. We do leave our bodies at night; we go to sleep, and we can travel around the astral. And the spirit body is connected to the physical body by what's called the silver cord, which is also referred to in the Bible,
+Okay, hold on one second. Let me just say that the easiest way for a spirit to communicate with someone is through the dream state.
+
+[01:54:06] Caller 6 (Carol):  
+Okay.
+
+[01:54:06] James Van Praagh:  
+And that is because you're on an alpha level, in a higher level vibration, and it's almost like you can meet them halfway.
+
+[01:54:11] Caller 6 (Carol):  
+Mm-hmm.
+
+[01:54:12] James Van Praagh:  
+We do leave our bodies at night; we go to sleep.
+
+[01:54:14] Caller 6 (Carol):  
+Mm-hmm.
+
+[01:54:14] James Van Praagh:  
+And we can travel around the astral. And the spirit body is connected to the physical body by what's called the silver cord.
+
+[01:54:19] Caller 6 (Carol):  
+Mm-hmm.
+
+[01:54:20] James Van Praagh:  
+Which is also referred to in the Bible, of course.
 
 [01:54:21] Caller 6 (Carol):  
-Cord. Right.
+Right.
 
 [01:54:22] James Van Praagh:  
 And that, at time of death, what happens is that severs, and the spirit is released, and the consciousness is aware.

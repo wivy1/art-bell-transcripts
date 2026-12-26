@@ -350,7 +350,7 @@ So yeah, let's come together. We have the opportunity of finding a judicial solu
 Well, you remember what Rodney King said. Maybe your line should be, "Can't we all just testify?"
 
 [00:23:45] Peter Gersten:  
-Right. Let's just come forward and you know what how easy it is. The more people you tell, the more protected you are. Of course.
+Yeah, right. Let's just come forward and you know what how easy it is. The more people you tell, the more protected you are. Of course.
 
 [00:23:54] Art Bell:  
 I know. Yes, I know.
@@ -545,7 +545,7 @@ Do you really think you've got a good chance of breaking this open this way?
 Well, there are different reasons I bring these lawsuits. Number one, to get information, and lately we're not getting that information. They've closed the file cabinets and they keep it locked under the theory that it's not reasonable to go into those file cabinets. And all they have to do is be reasonable. But there's a second reason, and that is to bring attention to what CAUS is all about. To try to bring these people out of the closets to share their experiences, and that's what the CAUS updates and the CAUS website does. That's what CAUS is all about. Any way to end secrecy. The more people you have in an organization, the easier it is to get whatever objectives you want to achieve.
 
 [00:32:18] Art Bell:  
-I remember my question.
+I remember my question now.
 
 [00:32:19] Peter Gersten:  
 Okay.
@@ -854,7 +854,7 @@ Well-
 Those people were killers, and they had actually killed other people. And one of the people that they killed was buried in Montana.
 
 [00:51:27] Art Bell:  
-Do you know? Oh, so that's how that came.
+Do you know? Oh, so that's how that came out?
 
 [00:51:29] Edward A. Dames:  
 We slipped looking for the bad guys. I was- This is my, again, my analytical mistake. I was so intent on getting the bad guys that I slipped onto the- to someone else that they had killed.

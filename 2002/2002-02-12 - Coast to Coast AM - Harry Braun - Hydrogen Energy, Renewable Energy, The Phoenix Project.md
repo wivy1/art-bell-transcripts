@@ -654,7 +654,7 @@ Exponentially, huh? It's got a lot of implications. If people virtually begin to
 That is correct. And even if you die, you could still theoretically get frozen and still make it.
 
 [00:50:19] Art Bell:  
-You really do believe that?
+Okay, you really do believe that?
 
 [00:50:21] Harry Braun:  
 Oh, absolutely.
@@ -1618,10 +1618,22 @@ Like it is in Germany, that's right.
 And then if hydrogen's $2 a gallon, everybody will go, gee, that's cheap stuff. I'm going to get my hydrogen.
 
 [01:41:03] Art Bell:  
-And okay, okay. What about this? Let's think for a second about what would happen if it went to say $5 a gallon for some period of time. When we had a gas shortage and when prices went way up here recently, we slipped into a recession, and prices haven't really gone up at all compared to what you're talking about, right?
+And okay, okay. What about this? Let's think for a second about what would happen if it went to say $5 a gallon
+
+[01:41:14] Harry Braun:  
+Okay.
+
+[01:41:14] Art Bell:  
+For some period of time.
+
+[01:41:15] Harry Braun:  
+Sure.
+
+[01:41:16] Art Bell:  
+When we had a gas shortage and when prices went way up here recently, we slipped into a recession, and prices haven't really gone up at all compared to what you're talking about, right? We didn't get anywhere -
 
 [01:41:30] Harry Braun:  
-Well, they were as high as gasoline was $2.30 a gallon in some parts of the country.
+Well, they were as high as - it was - gasoline was $2.30 a gallon in some parts of the country.
 
 [01:41:35] Art Bell:  
 Yes, sir, I saw it myself.

@@ -1436,10 +1436,16 @@ What is your near-term schedule?
 My which?
 
 [02:01:42] Art Bell:  
-Near-term schedule, in other words, where are you going to be?
+Near-term schedule, in other words, where are you going to be shortly?
 
 [02:01:45] Bob Larson:  
-Where am I going to be immediately? Well, as I said, I'm going to be in Vancouver, British Columbia, this weekend on Friday and Saturday, and then I'll take a week off for Memorial Day. After that, on the first and the second, I'm going to be in Las Vegas, Nevada. Take a week off for my wife to have a baby, and then I'm going to be in Dallas, Montreal, Midland, Texas, and then the second week of July, a huge California tour, four cities in Southern California.
+Where am I going to be immediately?
+
+[02:01:46] Art Bell:  
+Yeah.
+
+[02:01:46] Bob Larson:  
+Well, as I said, I'm going to be in Vancouver, British Columbia, this weekend on Friday and Saturday, and then I'll take a week off for Memorial Day. After that, on the first and the second, I'm going to be in Las Vegas, Nevada. Take a week off for my wife to have a baby, and then I'm going to be in Dallas, Montreal, Midland, Texas, and then the second week of July, a huge California tour, four cities in Southern California.
 
 [02:02:11] Art Bell:  
 Did you see a movie called The Devil's Advocate?

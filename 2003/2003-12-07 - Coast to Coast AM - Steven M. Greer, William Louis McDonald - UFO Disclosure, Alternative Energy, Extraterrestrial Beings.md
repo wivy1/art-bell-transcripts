@@ -1097,7 +1097,13 @@ And have you ever stuck your finger inside a sea anemone?
 I, you know, I hope that we got more than just Velcro from all of this.
 
 [02:02:55] William Louis McDonald:  
-Yeah, but you can feel those tentacles, even though the nematocysts can't sting your finger because your skin is too thick, you can feel them gripping into you with their little barbs and holding you. Now the aliens' uniforms, their jumpsuits, were made out of a spun metal that would have corresponded perfectly with these little grippers. Thus, being in a fluid environment and gripped in their crash couches in this way, it's better than having a seatbelt system for a fighter pilot.
+Yeah, but you can feel those tentacles, even though the nematocysts can't sting your finger because your skin is too thick.
+
+[02:03:03] Art Bell:  
+Yes.
+
+[02:03:03] William Louis McDonald:  
+You can feel them gripping into you with their little barbs and holding you. Now the aliens' uniforms, their jumpsuits, were made out of a spun metal that would have corresponded perfectly with these little grippers. Thus, being in a fluid environment and gripped in their crash couches in this way, it's better than having a seatbelt system for a fighter pilot.
 
 [02:03:27] Art Bell:  
 Yeah, I suppose so. Let me jump ahead and ask you, Bill, where you think this spacecraft? Obviously, you know the beings are long gone, dead, but the spacecraft. Now that we've still got someplace or another, right?

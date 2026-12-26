@@ -323,7 +323,13 @@ Yeah, I'm around tonight.
 What are known as the seven thunders. You don't want to miss it.
 
 [00:29:42] Caller 4:  
-Right. Well, they talk about the weather changing and everything, and about the computers. They say the Antichrist was born in '63 in the Gaza Strip.
+Right. Well, they talk about the weather changing and everything, and-
+
+[00:29:47] Art Bell:  
+Yes.
+
+[00:29:47] Caller 4:  
+And about the computers. They say the Antichrist was born in '63 in the Gaza Strip.
 
 [00:29:55] Art Bell:  
 Well, I'm told that he is alive now.

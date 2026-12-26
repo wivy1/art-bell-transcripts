@@ -695,7 +695,7 @@ Some organization, and he puts down the government. He's suspecting his governme
 Oh yeah. Well.
 
 [01:12:11] Courtney Brown:  
-Now listen. The object is known by the government due to satellite satellite and reconnaissance photos. They don't know what it is for. I'm assuming he's talking now about the the Hubble telescope, which we've not been getting clear pictures of since May. But believe me, they've got good photos. But then he then he's finally getting really close, and he says the target object is a big, and he underlined big and in capital letters. Object. It is subspace and physical. All beings are involved. Then he says, humans assisted in the technology in the days of Atlantis. Oh my lord, we're probably talking. We may be talking Zecharia Sitchin's 12th planet. I mean, something's. It's a very huge object.
+Now listen. The object is known by the government due to satellite satellite and reconnaissance photos. They don't know what it is for. I'm assuming he's talking now about the the Hubble telescope, which we've not been getting clear pictures of since May. But believe me, they've got good photos. But then he then he's finally getting really close, and he says the target object is a big, and he underlined big and in capital letters. Object. It is subspace and physical. All beings are involved. Gosh. Then he says, humans assisted in the technology in the days of Atlantis. Oh my lord, we're probably talking. We may be talking Zecharia Sitchin's 12th planet. I mean, something's. It's a very huge object. Anyway,
 
 [01:13:00] Art Bell:  
 Well, whatever this is, yes, it's big.

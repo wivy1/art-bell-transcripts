@@ -765,7 +765,19 @@ Ed Dames.
 That's right. Major.
 
 [00:59:46] Caller 13:  
-Right, Major Ed Dames. And it had reminded me about a book that I had read a few years back called The Mind Race, and that had detailed some of the research up at Stanford Research Institute. And so it got me interested again, and I started doing some research, and found a guy on the internet who was in the military unit who teaches this now, and scheduled some classes with him. And actually went back and took the classes, and I just thought you might want to know how it went.
+Right, Major Ed Dames. And it had reminded me about a book that I had read a few years back called The Mind Race, and that had detailed some of the research up at Stanford Research Institute. And so it got me interested again, and I started doing some research,
+
+[01:00:04] Art Bell:  
+Right.
+
+[01:00:04] Caller 13:  
+And found a guy on the internet who was in the military unit who teaches this now,
+
+[01:00:13] Art Bell:  
+Right.
+
+[01:00:13] Caller 13:  
+And scheduled some classes with him. And actually went back and took the classes, and I just thought you might want to know how it went.
 
 [01:00:21] Art Bell:  
 Well, how did it go?

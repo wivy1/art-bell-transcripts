@@ -1416,7 +1416,7 @@ I don't know. I'm not really up too much on it. I don't know. It is a lot of mon
 Well here here's the $64,000 question. I'll move back in time. Have we received our value from the space shuttle? And in answering that question, you really answer whether or not a space station that's going to cost a whole lot more is worth doing.
 
 [02:48:47] James Erjavec:  
-Question.
+Good question.
 
 [02:48:49] Jim Marrs:  
 Well, let me throw two cents worth in here. During the Cold War, I questioned down here in Texas where there's a lot of military bases and there was a lot of big defense contractors like General Dynamics at the time, Ling-Temco-Vought, and they were. And I know at the time of the TFX scandal, which turned out to be the F-111, which was imposed on both the Air Force and the Navy, and both of them, both those services said they really didn't want it, but they got it anyway, and it had a very checkered career and was quite controversial. And I questioned people down here in those industries about, you know, why are we continuing to throw this money into this? And in that particular instance, their rationale was that these were people who were holdovers from World War II, and they said, "Look, we went through the experience of being sneak attacked at Pearl Harbor. We'll never let that happen again. We have to keep these industries intact and operating, whether we need them or not, so that if we need them, we'll have them."

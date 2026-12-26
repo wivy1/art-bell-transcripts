@@ -1531,25 +1531,25 @@ Tell you something interesting, Ed, and we'll get back to the robots on Mars and
 Which Ingo Swann also remote viewed.
 
 [01:53:38] Art Bell:  
-Yeah, I found that a lot of other remote viewers are really hesitant to get into the areas that you talk about it. And when I ask them about it, it's they don't say that you're not right. They just say they would prefer not to discuss that sort of thing. That's pretty much what they say. It's
+Yeah, I found that a lot of other remote viewers are really hesitant to get into the areas that you talk about it. And when I ask them about it, it's they don't say that you're not right. They just say they would prefer not to discuss that sort of thing. That's pretty much what they say.
 
 [01:54:01] Edward A. Dames:  
-Pretty dire, but you know why I do it, Art?
+It's pretty dire, but you know why I do it, Art?
 
 [01:54:05] Art Bell:  
 Why?
 
 [01:54:05] Edward A. Dames:  
-It reprioritizes our life. Life is really short, you know. Oh,
+'Cause it reprioritizes our life. Life is really short, you know. So -
 
 [01:54:09] Art Bell:  
-That it is.
+Oh, that it is.
 
 [01:54:09] Edward A. Dames:  
-Yeah. So let's let's get our priorities straight while we're around. And you know the doom and gloom stuff. Hey, there's only so many ways to die, and we're all going to die.
+Yeah. So let's let's get our priorities straight while we're around. And you know the doom and gloom stuff. Hey, there's only so many ways to die, and we're all going to die. So -
 
 [01:54:18] Art Bell:  
-So. Yeah. Lately, it seems like there's just an endless supply of ways. Ed, hold hold on. We're at the top of the hour, and when we get back, we will indeed get the lines open and let you talk with Major Ed Dames. On any given night, you just never know what to expect from this man, and tonight is certainly no exception. I'm Art Bell.
+Yeah, and lately, it seems like there's just an endless supply of ways. Ed, hold hold on. We're at the top of the hour, and when we get back, we will indeed get the lines open and let you talk with Major Ed Dames. On any given night, you just never know what to expect from this man, and tonight is certainly no exception. I'm Art Bell.
 
 [01:54:44] Art Bell:  
 Okay. Once again, here's Major Ed Dames.

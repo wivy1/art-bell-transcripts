@@ -1205,7 +1205,7 @@ Boy, then where are we?
 We are way low.
 
 [01:09:52] Art Bell:  
-Yeah.
+Yeah. Sheesh.
 
 [01:09:55] Caller 8:  
 Yeah, but where are we going? Let me tell you where we're going.
@@ -1475,13 +1475,19 @@ First time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. T
 I rather lean toward the tearing down and starting again part. Good morning, everybody. I'm Art Bell. We're talking about secret societies. 9595? Oh, I don't think so. I'm pretty curious right now about 2000, and it's almost here. By the way, we're working on a replacement for that noise that I'm playing for some stations out there who have to have it. So we're working on a silent stealth replacement for it. Now it'll be a little while, but we're going to get it done. We are working hard. God, I love secrets. I really love secrets. So that's what I want to hear tonight: secrets. People who are willing to blab, maybe blab and run. I don't know. Anyway, we'll kind of intersperse that with some regular phone traffic like this. East of the Rockies, you're on the air. Hello.
 
 [01:21:38] Caller 9:  
-Hello, Mr. Bell. Hi. Masonic Lodge. What do you want to know?
+Hello, Mr. Bell.
+
+[01:21:40] Art Bell:  
+Hi.
+
+[01:21:41] Caller 9:  
+Masonic Lodge. What do you want to know?
 
 [01:21:43] Art Bell:  
 Everything.
 
 [01:21:45] Caller 9:  
-Well, first of all, let me start off by saying I am not a Mason.
+Okay, well, first of all, let me start off by saying I am not a Mason.
 
 [01:21:48] Art Bell:  
 Well, then how could you know everything?

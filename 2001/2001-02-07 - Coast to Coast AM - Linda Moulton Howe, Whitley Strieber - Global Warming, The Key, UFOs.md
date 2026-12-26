@@ -275,31 +275,67 @@ You did.
 It seemed like the right thing. It seemed.
 
 [00:33:58] Art Bell:  
-I mean, somebody, a stranger who's weird at best, hands you some white stuff and says, "Here, drink this."
+I mean, somebody, a stranger who's
+
+[00:34:00] Whitley Strieber:  
+Yeah.
+
+[00:34:00] Art Bell:  
+Weird at best, hands you some white stuff and says, "Here, drink this."
 
 [00:34:04] Whitley Strieber:  
-Well, he didn't hand it to me exactly. He got a glass. He went into the john, and I thought he'd go into the john, and he comes out with this glass with this white liquid in it, and starts drinking it. And first, I said, "Of course, I'm not going to do this." I was just, it was ridiculous. Yes. But then I remember doing it before, sometime in my life, and I finally I did it. I guess, in the interest of it, didn't it seemed innocuous enough, and I was
+And you, you - well, he didn't hand it to me exactly. He got a glass. He went into the john, and I thought he'd go into the john, and he comes out with this glass with this white liquid in it, asks me to drink it. And at first, I said, "Of course, I'm not going to do this." I was just, it was ridiculous.
 
-[00:34:29] Art Bell:  
+[00:34:18] Art Bell:  
+It is.
+
+[00:34:19] Whitley Strieber:  
+But then I remember doing it before, sometime in my life, and I finally I did it.
+
+[00:34:23] Art Bell:  
+Mm-hmm.
+
+[00:34:24] Whitley Strieber:  
+I guess, in the interest of - it didn't - it seemed innocuous enough, and I was - afterwards -
+
+[00:34:31] Art Bell:  
 Oh, Whitley. And what did it taste like?
 
 [00:34:33] Whitley Strieber:  
-I have absolutely no memory whatsoever.
+I have absolutely no memory whatsoever till the next morning.
 
 [00:34:37] Art Bell:  
-No memory. It was probably wiped right after that.
+It was probably wiped right after that.
 
 [00:34:40] Whitley Strieber:  
 It wiped me out. Of course, that was one of the purposes.
 
 [00:34:43] Art Bell:  
-Oh, brother! Yeah. Oh, Whitley, you're something else. Only Whitley would do this.
+Oh, brother!
+
+[00:34:44] Whitley Strieber:  
+Yeah.
+
+[00:34:45] Art Bell:  
+Oh, Whitley, you're something else. Only Whitley would do this.
 
 [00:34:49] Whitley Strieber:  
-Only Whitley. That's what my wife said. You drank it? Yeah. Because I called her the next morning and I said this had happened. I told her the whole story and I said to her, "Never let me describe this. Did not happen because it happened. I've got the note. I've got it right here."
+Only Whitley. That's what my wife said. She said, "You drank it?"
+
+[00:34:53] Art Bell:  
+Yeah.
+
+[00:34:53] Whitley Strieber:  
+Because I called her the next morning and I said this had happened. I told her the whole story and I said to her, "Never let me decide this did not happen, because this happened." But I've got the notes. I've got them right here.
 
 [00:35:04] Art Bell:  
-Mm-hmm. And all right, he told you many things, but I would like to understand. He told you mankind is trapped, and he wanted to help you spring the trap. Now, what did he mean by trap?
+Mm-hmm.
+
+[00:35:05] Whitley Strieber:  
+And -
+
+[00:35:07] Art Bell:  
+All right, he told you many things, but I would like to understand. He told you mankind is trapped, and he wanted to help you spring the trap. Now, what did he mean by trap?
 
 [00:35:19] Whitley Strieber:  
 I think the trap here on the Earth that we are not, we do not have the capacity to expand into the solar system and beyond in large numbers.

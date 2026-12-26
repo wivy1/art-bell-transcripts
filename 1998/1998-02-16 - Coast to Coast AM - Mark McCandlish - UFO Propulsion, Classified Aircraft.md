@@ -785,7 +785,13 @@ If I could kind of elaborate, one of the ways that I tried to test the idea of t
 Right,
 
 [01:38:01] Mark McCandlish:  
-Asked them to describe what, if any, propulsion system components they had seen, and in every single case where I found what I believed to be a legitimate example of the abduction phenomenon, I had people describing central column that was wound by copper coils that had some kind of a liquid or gas flowing through it. There was some kind of a flywheel mechanism that was either mounted halfway up the column or at its base. That there were copper coils that wrapped around the exterior of the crew compartment. That was in the immediate vicinity of this column. And basically, what you were looking at there are the primary and the secondary windings of a Tesla coil with excuse me with some kind of a generator in the middle of that central column. Now, in the case of the military system, and I've acquired this information in interfacing with Dr. Fred Bell, who you've had on your show a number of times. It turns out that the military version of this vehicle is a lot more sophisticated than what I'm proposing. I mean, it goes far beyond using a Van de Graaff generator and a couple electric motors and batteries. The military version uses a plutonium dioxide 238 power source, which when you have just enough material below critical mass, the radioactive decay of the material will actually cause a ball, say eleven and a half or twelve pounds of this material, to glow red hot, and you can generate steam with that. And when you generate steam, you can drive a turbine, which goes through a transmission, turns the flywheel to stabilize the vehicle, but it also drives a high voltage electrical generator that you then power the Tesla coil with, etc.
+Asked them to describe what, if any, propulsion system components they had seen, and in every single case where I found what I believed to be a legitimate example of the abduction phenomenon, I had people describing central column that was wound by copper coils that had some kind of a liquid or gas flowing through it. There was some kind of a flywheel mechanism that was either mounted halfway up the column or at its base. That there were copper coils that wrapped around the exterior of the crew compartment. That was in the immediate vicinity of this column. And basically, what you were looking at there are the primary and the secondary windings of a Tesla coil with excuse me with some kind of a generator in the middle of that central column. Now, in the case of the military system, and I've acquired this information in interfacing with Dr. Fred Bell, who you've had on your show a number of times.
+
+[01:38:59] Art Bell:  
+Indeed.
+
+[01:39:00] Mark McCandlish:  
+It turns out that the military version of this vehicle is a lot more sophisticated than what I'm proposing. I mean, it goes far beyond using a Van de Graaff generator and a couple electric motors and batteries. The military version uses a plutonium dioxide 238 power source, which when you have just enough material below critical mass, the radioactive decay of the material will actually cause a ball, say eleven and a half or twelve pounds of this material, to glow red hot, and you can generate steam with that. And when you generate steam, you can drive a turbine, which goes through a transmission, turns the flywheel to stabilize the vehicle, but it also drives a high voltage electrical generator that you then power the Tesla coil with, etc.
 
 [01:39:43] Art Bell:  
 Which again is exactly what you described earlier as what will be anti-gravity. All right, I interviewed Doctor Fred Bell, and I found him to be a fascinating individual. Yes, his claim is that he has built a time machine. Now, his claim further is that he took this machine probably 30 seconds into the future and operated it one time. And I said, Doctor, what was there? What was 30 seconds in the future? And his answer was absolutely nothing. Blackness, a void. Are you familiar with that aspect of Doctor Bell?
@@ -1214,13 +1220,25 @@ I work out at the concrete plant. That's out at the.
 Oh, so you're right off the runway.
 
 [02:17:18] Caller 9 (Jeff):  
-Yeah, and I guess it was probably about 1989 or so. Had a real early start time, and being about three of the other drivers, saw this aircraft take off, and it was going so fast. But actually, the only thing I really noticed about it was the wheels, the landing gear.
+Yeah, and I guess it was probably about 1989 or so. Had a real early start time,
+
+[02:17:26] Mark McCandlish:  
+Mm-hmm.
+
+[02:17:27] Caller 9 (Jeff):  
+And me and about three of the other drivers saw this aircraft take off, and it was going so fast. But actually, the only thing I really noticed about it was the wheels,
+
+[02:17:39] Mark McCandlish:  
+Mm-hmm.
+
+[02:17:39] Caller 9 (Jeff):  
+The landing gear.
 
 [02:17:40] Mark McCandlish:  
 Right.
 
 [02:17:40] Caller 9 (Jeff):  
-They looked like they had like steel braid on.
+They looked like they had like steel braid on them.
 
 [02:17:43] Mark McCandlish:  
 That's right. You're exactly right. That is.
@@ -1229,12 +1247,27 @@ That's right. You're exactly right. That is.
 Am I close?
 
 [02:17:46] Mark McCandlish:  
-The aircraft you're talking about is the Aurora. That was. That was the one.
+The aircraft you're talking about is the Aurora.
+
+[02:17:49] Caller 9 (Jeff):  
+That was it.
+
+[02:17:49] Mark McCandlish:  
+That was the one.
 
 [02:17:50] Caller 9 (Jeff):  
-Well, what do you know? Show. It was November 12th, 1988.
+Well, what do you know?
 
-[02:17:55] Mark McCandlish:  
+[02:17:51] Mark McCandlish:  
+We did that show.
+
+[02:17:52] Caller 9 (Jeff):  
+Okay.
+
+[02:17:53] Mark McCandlish:  
+And it was November 12th, 1988.
+
+[02:17:55] Caller 9 (Jeff):  
 Well, there you go.
 
 [02:17:58] Art Bell:  
@@ -1253,7 +1286,7 @@ And the fuel system consists of what they call slush hydrogen, or it's almost li
 Wow!
 
 [02:20:56] Mark McCandlish:  
-And it does that in like a tenth of a second. And it's got of those babies inside.
+And it does that in like a tenth of a second. And it's got 121 of those babies inside.
 
 [02:21:02] Art Bell:  
 Mark, don't you worry that describing in detail the way you are a lot of these things is going to cause somebody to come knocking on your door.

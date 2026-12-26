@@ -809,7 +809,7 @@ Ah, so
 It's and but it would be Catch-22. Even if we could prove it was theirs, they would invoke. There's a discretionary I forgot power associated with sovereign immunity. They're allowed to test certain devices, certain experimental devices, without the responsibility of any injury.
 
 [00:50:59] Art Bell:  
-Reflecting on last hour's testimony, eyewitness testimony about what happened at Turret Peak, one could begin to talk about not only a single person's rights, but many, many, many people's rights not to be experimented upon without their knowledge. Yes? No?
+Now, reflecting on last hour's testimony, eyewitness testimony about what happened at Turret Peak, one could begin to talk about not only a single person's rights, but many, many, many people's rights not to be experimented upon without their knowledge. Yes? No?
 
 [00:51:20] Peter Gersten:  
 Well, of course, but we've seen this in throughout our entire history as a species, as recently as the Second World War, and even more recently with the quote-unquote alien abduction phenomena. We see cruelty. We see experimentation. It's been going on, as far as I know. I was born in '42, and it was going on. I guess around that time, and probably you know sooner than before that. So that's a common you know factor in whatever this program is that we are part of.

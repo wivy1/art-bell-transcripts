@@ -1046,7 +1046,16 @@ And the slave species, it's the other way around. The ones that keep slaves, the
 Okay, that's really really interesting, and I was unaware of that actually, but I have to say that ants as you have different lifestyles for different sorts of ants and in any I mean the reason I used it, my version was actually obviously oversimplified and part of the reason I brought it up was to show that the individual the organism is not necessarily what you should expect to be competing and surviving. It's really the information.
 
 [02:02:01] Caller 7 (Mike):  
-Your point is correct about their genes being parasites on the individual. Sometimes they're doing what's best for themselves at the expense and some of these are of retrovirus origin, and this is very true. So you're quite correct in-
+Your point is correct about their genes being parasites on the individual. Sometimes they're doing what's best for themselves at the expense and some of these are of retrovirus origin,
+
+[02:02:12] Charles Seife:  
+Mm-hmm.
+
+[02:02:12] Caller 7 (Mike):  
+And this is very true. So you're quite correct in that.
+
+[02:02:15] Charles Seife:  
+Yeah.
 
 [02:02:15] Art Bell:  
 Okay, you had something else.

@@ -2510,7 +2510,13 @@ You know, you go into that call armed.
 Yeah, really. Well, what I like, what the guy says is, "I'll wait right over here."
 
 [02:14:31] Art Bell:  
-Yeah, like he's on television, and he's pointing to the spot.
+Yeah, like he's on television,
+
+[02:14:34] Leland Gregory:  
+Exactly.
+
+[02:14:35] Art Bell:  
+And he's pointing to the spot.
 
 [02:14:36] Leland Gregory:  
 I'll wait right over here.
@@ -2525,7 +2531,7 @@ That is more than true.
 I, you know, I would love to have had a camera in the cop car that went to open the lady's beer.
 
 [02:15:00] Leland Gregory:  
-Wouldn't that be funny?
+Yeah, wouldn't that be funny?
 
 [02:15:01] Art Bell:  
 Yeah,

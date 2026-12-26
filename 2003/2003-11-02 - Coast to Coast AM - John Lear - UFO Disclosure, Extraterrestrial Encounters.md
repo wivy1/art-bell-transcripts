@@ -836,7 +836,7 @@ Well, refresh my memory.
 Huh. Well, let's see. You're going gonna test me. I do remember there were brick walls, and now you're calling me to test. What were they? Well, I don't know if I ever asked you about what people are calling chemtrails, but since you're a commercial pilot, that'd be a cool question.
 
 [01:50:30] John Lear:  
-You know, I don't know too much about that, and I didn't follow it closely. The one thing that I did read was that apparently somebody found something. The FAA found something at Boeing in Seattle in the production line of the 737, and there was going to be an investigation of what in the world all that stuff was that was not conforming to the drawings, and you know reason why it was there, and I didn't hear a thing after that.
+You know, I don't know too much about that, and I didn't follow it closely. The one thing that I did read was that apparently somebody found something. The FAA found something at Boeing in Seattle in the production line of the 737, and there was going to be an investigation of what in the world all that stuff was that was not conforming to the drawings, and you know reason why it was there, and I didn't hear a thing after that. Now-
 
 [01:51:00] Art Bell:  
 Well, you would know a lot more about contrails than the average person, being a commercial pilot. Probably, somehow or another, you'd know a lot about contrails. And has there been in recent years something in contrails that is abnormally normal? That's different.
@@ -914,7 +914,7 @@ It was dangerous, and you know we were briefed at the beginning. If you get into
 Don't call us.
 
 [02:00:39] John Lear:  
-No, that's the deal. That's the deal. That's why you get all that money. Don't call
+No, that's the deal. That's the deal. That's why you get all that money. Don't call us.
 
 [02:00:46] Art Bell:  
 Over the years, John, how aware of by air drug and gun running have you been?

@@ -772,10 +772,28 @@ See, that was never brought up on the show last night.
 Well, you know, look all the way across the board, whether it be civilian or military, the good doctor is saying your signed papers and your oaths don't mean anything. The Constitution means more.
 
 [00:54:30] Caller 12 (Mitch):  
-Well, I was wondering if you know they were talking about civilian subcontractors, or if they were talking about military uniform personnel who were disregarding orders, because that was never made clear during your show.
+Well, I was wondering if you know they were talking about civilian subcontractors,
+
+[00:54:35] Art Bell:  
+Both.
+
+[00:54:35] Caller 12 (Mitch):  
+Or if they were talking about
+
+[00:54:37] Art Bell:  
+Both.
+
+[00:54:37] Caller 12 (Mitch):  
+Military uniform personnel who were disregarding orders,
+
+[00:54:41] Art Bell:  
+Both.
+
+[00:54:42] Caller 12 (Mitch):  
+Because that was never made clear during your show.
 
 [00:54:44] Art Bell:  
-Both, both, both.
+Both.
 
 [00:54:45] Caller 12 (Mitch):  
 Okay.

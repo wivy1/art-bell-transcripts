@@ -578,7 +578,19 @@ Oh yeah, it was no problem for Chase, but I was completely thrown. However, my n
 Right.
 
 [00:59:23] Carol Bowman:  
-And she got very excited and said, "Mommy, that wrist where Chase was shot is the same wrist as where he has his eczema." And in the excitement of the moment, I had forgotten that since Chase had been about nine months old, he had a chronic and severe eczema on that spot on his wrist. And the upshot of all this was that within two days, that eczema, which had not responded to medical treatment at all, I had taken him to about three doctors, the eczema completely disappeared, and his phobia of loud noises disappeared. We noticed within time, and when he was exposed to those sounds again, they didn't bother him.
+And she got very excited and said, "Mommy, that wrist where Chase was shot is the same wrist as where he has his eczema." And in the excitement of the moment, I had forgotten that since Chase had been about nine months old, he had a chronic and severe eczema on that spot on his wrist. And the upshot of all this was that within two days, that eczema, which had not responded to medical treatment at all, I had taken him to about three doctors, the eczema completely disappeared.
+
+[00:59:57] Art Bell:  
+Wow.
+
+[00:59:58] Carol Bowman:  
+And his phobia of loud noises disappeared.
+
+[01:00:00] Art Bell:  
+All right.
+
+[01:00:00] Carol Bowman:  
+We noticed within time, and when he was exposed to those sounds again, they didn't bother him.
 
 [01:00:06] Art Bell:  
 All right, Carol, hold it right there. We'll be right back with Carol Bowman.

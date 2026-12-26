@@ -1191,10 +1191,34 @@ Listening. Okay. And that's hello.
 Yeah.
 
 [01:18:39] Caller 20 (Dwayne):  
-I'm sorry. And that's good. What I think about this bombing is a lot of people out here in this so-called America don't feel like a part of America. I'm a black man here in Chicago myself, born and raised on the South Side. All I've seen is images. 70% of the images I've seen on the television are white faces, white heroes, white. And I know I'm gonna get a beaten for that, but so be it. You see so much of. Don't get me wrong. I know somebody's gonna call in and say, "Well, hey, you know, we saw a Bryant Gumbel here, or you know, granted." Understandable. No, no, no, no.
+I'm sorry. And that's good. What I think about this bombing is a lot of people out here in this so-called America don't feel like a part of America. I'm a black man here in Chicago myself, born and raised on the South Side. All I've seen is images. 70% of the images I've seen on the television are white faces, white heroes, white. And I know I'm gonna get a beaten for that, but so be it. You see so much of. Don't get me wrong. I know somebody's gonna call in and say, "Well, hey, you know, we saw a Bryant Gumbel here, or you know, granted." Understandable.
 
 [01:19:22] Art Bell:  
-Wait a minute. Even I'll jump in here and have my little say. Okay. I've seen now a million pictures of the workers. You know those heroes down there pulling all that rubble apart, and I've seen every kind of color. And New York is every kind of color. Come on, New York is. Yes. It's just a total melting pot. Walk down the streets of New York, sir. You're going to run into everything.
+No, no, no, no.
+
+[01:19:22] Caller 20 (Dwayne):  
+But-
+
+[01:19:22] Art Bell:  
+Wait a minute. Even I'll jump in here and have my little say.
+
+[01:19:26] Caller 20 (Dwayne):  
+Okay.
+
+[01:19:27] Art Bell:  
+I've seen now a million pictures of the workers. You know those heroes down there pulling all that rubble apart,
+
+[01:19:34] Caller 20 (Dwayne):  
+Okay.
+
+[01:19:34] Art Bell:  
+And I've seen every kind of color. And New York is every kind of color. Come on, New York is-
+
+[01:19:40] Caller 20 (Dwayne):  
+Yes.
+
+[01:19:41] Art Bell:  
+It's just a total melting pot. Walk down the streets of New York, sir. You're going to run into everything.
 
 [01:19:47] Caller 20 (Dwayne):  
 Okay, Art, granted. You're right there. But when we in America say melting pot, that in itself is a problem. We don't want to be a part of a melting pot. When you melt things in a pot, it all is together and you can't tell the difference. We want to be as individuals, as different races. Whether you're Arab, whether you're Asian, whether you're if you speak Tagalog from the Philippines, if you are a Black American, you want to be appreciated for your differences, not tolerated for your differences. And in the black community, you earn-
@@ -1730,16 +1754,28 @@ Yes.
 Well, one of the reasons is at the present time.
 
 [01:58:53] Art Bell:  
-Well, now he didn't exactly say he wasn't allowed. He said, if you're referring to the one, I think you are. He, in fact, got there. Are you talking about the one that got there? And he said there's really nothing that we could do.
+Well, now he didn't exactly say he wasn't allowed. He said, if you're referring to the one, I think you are. He, in fact, got there. Are you talking about the one that got there?
+
+[01:59:04] Caller 30:  
+Yes.
+
+[01:59:04] Art Bell:  
+And he said there's really nothing that we could do?
 
 [01:59:07] Caller 30:  
-The one prior to that, about an hour ago.
+No, the one prior to that, about an hour ago.
 
 [01:59:10] Art Bell:  
 Okay, all right.
 
 [01:59:11] Caller 30:  
-A police officer went down there and he said, "No, we go back home." You know, his senior officers wouldn't let him go down there, even on his off-duty time. Yeah. Well, the reason is it's still a rescue site. When it comes to rescues, a lot so much debris over there. You have to be trained because if you lift the wrong block,
+A police officer went down there and he said, "No, we go back home." You know, his senior officers wouldn't let him go down there, even on his off-duty time.
+
+[01:59:19] Art Bell:  
+Yeah.
+
+[01:59:20] Caller 30:  
+Well, the reason is it's still a rescue site. When it comes to rescues, a lot so much debris over there. You have to be trained because if you lift the wrong block,
 
 [01:59:28] Art Bell:  
 Okay. But again, I said to a caller not that long ago that gosh, they've got stockbrokers in there, you know, volunteering and down there working.

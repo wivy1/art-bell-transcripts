@@ -1277,7 +1277,13 @@ You're very kind. Thank you.
 And Dr. Moller, I'm currently studying to be a recording engineer in Minneapolis, and I overheard the comments about the noise cancellation through phase shifting. Interesting stuff. My question is, what type of transducers would you be using exactly to cancel that noise at that extent or that level? I guess.
 
 [01:56:14] Paul Moller:  
-Well, normally you have to use a number of microphones because, of course, you're dealing with a number of different frequencies. So you end up doing what's called a Fourier analysis, picking up the dominant frequencies, and then tuning those individual microphones for-
+Well, normally you have to use a number of microphones because, of course, you're dealing with a number of different frequencies.
+
+[01:56:21] Caller 11:  
+Sure.
+
+[01:56:22] Paul Moller:  
+So you end up doing what's called a Fourier analysis, picking up the dominant frequencies, and then tuning those individual microphones for-
 
 [01:56:30] Caller 11:  
 Okay.
@@ -1286,7 +1292,19 @@ Okay.
 You won't get rid of all the noise unless you have an infinite number, almost an infinite number of microphones. But that's right. Necessary, as you know, sound is a logarithmic thing, so most of the energy is carried in very few frequencies.
 
 [01:56:41] Caller 11:  
-Right. And so, is there a certain transducer you would use? A cardioid polar pattern, or something?
+Right.
+
+[01:56:42] Paul Moller:  
+And so I-
+
+[01:56:43] Caller 11:  
+Is there a certain transducer you would use? A cardioid-
+
+[01:56:47] Paul Moller:  
+No, I-
+
+[01:56:47] Caller 11:  
+Cardioid polar pattern, or something?
 
 [01:56:49] Paul Moller:  
 I'm not an expert in that, but I have people around me who are, and I've got consultants who I work with who would do this, and they certainly would know more about it than I. So I'm sorry I can't answer that specific question.

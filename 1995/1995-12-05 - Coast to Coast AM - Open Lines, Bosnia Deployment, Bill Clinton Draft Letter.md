@@ -1938,7 +1938,7 @@ Yeah, sure would. And another thing about drafting-you said you drafted behind a
 Is that what it's called?
 
 [02:01:39] Caller 26 (Mike):  
-It's called drafting. Now, there's no feasible way that a truck could pull you if you're on a downhill slope, and you get in his draft pattern, you could stay with him. His truck will pull you a little ways, but it won't pull you very far. If you're on level ground.
+Yeah, it's called drafting. Now, there's no feasible way that a truck could pull you if you're on a downhill slope, and you get in his draft pattern, you could stay with him. His truck will pull you a little ways, but it won't pull you very far. If you're on level ground.
 
 [02:01:54] Art Bell:  
 I did this on level ground in the Midwest.

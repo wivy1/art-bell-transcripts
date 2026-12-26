@@ -722,7 +722,7 @@ Yes.
 Why?
 
 [00:39:58] Chris:  
-The government was taken. The people I fought during the war is in power now. So it's for me to explain the easiest way. I'm not going to sleep in the same bed as the enemy, because the enemy is as the one I fought during the war, and they're the ones who are really doing a lot of damage to people like me.
+Remember, the government was taken - the people I fought during the war is in power now. So it's for me to explain the easiest way. I'm not going to sleep in the same bed as the enemy, because the enemy is as the one I fought during the war, and they're the ones who are really doing a lot of damage to people like me.
 
 [00:40:30] Art Bell:  
 So even though you're in this country. The reach of the South African government could be a deadly one for you if you don't stop moving.
@@ -794,7 +794,7 @@ I know, but you're spending your own money on this, right?
 Yes, we spend a lot of money on this, but you'd be exploiting the ghosts that are good enough to talk to us.
 
 [00:48:53] Art Bell:  
-And that, that my you two is exactly why I keep having you back on the program because I just I can't find a hole. I can't find a hole in all of this. Your intentions, your motivations. I can't find a hole in any of it. And frankly, I don't think there's any bigger question for life on Earth right now than whether it's going to continue some form of what we call our consciousness, or whether it all just ends. Meaning, but you know, without meaning, it would be kind of meaningless, wouldn't it? In a way, if it was just all a big blank at the end of it,
+And that, that my you two is exactly why I keep having you back on the program because I just I can't find a hole. I can't find a hole in all of this. Your intentions, your motivations. I can't find a hole in any of it. And frankly, I don't think there's any bigger question for life on Earth right now than whether it's going to continue some form of what we call our consciousness, or whether it all just ends. Meaning, but you know, without meaning, it would be kind of meaningless, wouldn't it? In a way, if it was just all a big blank at the end of it all?
 
 [00:49:25] Barbara McBeath:  
 It would be very meaningless.
@@ -809,7 +809,19 @@ It's a continuous journey.
 Can you give me and the audience, please, a little history of EVP? When did it begin? Who did it?
 
 [00:49:40] Brendan Cook:  
-Well, EVP has been around oh since the '50s. It originally started by a man who was actually not recording for voices, obviously, because this hadn't been heard of before. Right. He was actually recording bird calls in the woods, right? And when he brought the tape back and was listening to these calls that he had just recorded, all of a sudden he started hearing these human voices, and he was alone by himself in the woods. And he had at one time thought he had heard his father calling out to him, and it really ever since then, has gone. I mean, even farther to the point where we're at today, where I mean, the equipment has advanced so much.
+Well, EVP has been around oh since the '50s. It originally started by a man who was actually not recording for voices, obviously, because this hadn't been heard of before.
+
+[00:49:53] Art Bell:  
+Right.
+
+[00:49:54] Brendan Cook:  
+He was actually recording bird calls in the woods.
+
+[00:49:57] Art Bell:  
+Right.
+
+[00:49:57] Brendan Cook:  
+And when he brought the tape back and was listening to these calls that he had just recorded, all of a sudden he started hearing these human voices, and he was alone by himself in the woods. And he had at one time thought he had heard his father calling out to him, and it really ever since then, has gone. I mean, even farther to the point where we're at today, where I mean, the equipment has advanced so much.
 
 [00:50:25] Art Bell:  
 All right. When I first met you two, and you first began appearing on the show, you only used tape recorders, you know, with audio tape. And the example you gave of man in the woods was of audio tape, right?

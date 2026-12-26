@@ -995,10 +995,16 @@ And where do you see the evidence of this being underway already?
 Well, I think that what's happening right now, and this is you know partially personal, partially anecdotal, you know observational, talking to a lot of people, and also I've been you know studying the crop circles in England, and I think that you know that's like one indication on the level that basically material reality is becoming subtly less physically dense and subtly more psychically responsive, and that people are experiencing this over time through increases in synchronizations. You sort of think about somebody, they call you up, you have a dream about something. It happens, you know. As one of the one of my friends who's studying the crop circle said, it's kind of like the karmic rubber band is snapping back faster and faster. People seem to be getting rewarded and punished. It's like there's this kind of sense of incredible psychic acceleration taking place, and you know, it's something that I've just experienced over every day in my own life. So I know that it's the case, and you know, that's the way I look at it. You know, it's a change in the kind of vibrational frequency of the planet.
 
 [01:42:36] Art Bell:  
-Do you see it as an evolutionary event for the human race pending?
+Do you see it as a-
+
+[01:42:37] Daniel Pinchbeck:  
+Of the planet Earth.
+
+[01:42:38] Art Bell:  
+Do you see it as a- fully as an evolutionary event for the human race pending?
 
 [01:42:45] Daniel Pinchbeck:  
-Definitely. No doubt about it in my mind.
+Yes, definitely. No doubt about it in my mind.
 
 [01:42:48] Art Bell:  
 An evolutionary step, and you still, but you don't know for sure whether it's going to be a very quick event or it's going to be something that just.

@@ -1007,7 +1007,19 @@ I'm just saying it's controversial, Sir Charles.
 Oh, absolutely, it's controversial, and that's what makes it so interesting because people are going to be driven to find out the truth, or to completely run and scream and turn their back on it. I mean, there's basically not much middle ground if it comes to something that challenges your most fundamental beliefs.
 
 [01:34:47] Art Bell:  
-Yes, sir. That's a non-trivial matter, challenging fundamental beliefs. I don't know how you know. I don't know other religions well enough to know how it would challenge them. Perhaps some not so much as Christianity or some parts. Oh, please save me from the emails. Some parts of Christianity.
+Yes, sir. That's
+
+[01:34:49] Charles Shults III:  
+Oh.
+
+[01:34:49] Art Bell:  
+A non-trivial matter,
+
+[01:34:52] Charles Shults III:  
+Absolutely.
+
+[01:34:52] Art Bell:  
+Challenging fundamental beliefs. I don't know how you know. I don't know other religions well enough to know how it would challenge them. Perhaps some not so much as Christianity or some parts. Oh, please save me from the emails. Some parts of Christianity.
 
 [01:35:09] Charles Shults III:  
 Well, it's interesting you mention that because in many cultures in the world, in many religions, there is a firm belief that there are beings on other worlds and that we've been visited by them.

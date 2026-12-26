@@ -2775,7 +2775,13 @@ The fellow they called the time traveler from 2012.
 Yes.
 
 [03:10:48] Caller 30 (Robert):  
-He sounds pretty credible, or he's just a damn good actor. But if he's listening, I'd like to suggest that just so he understands, I know what I'm talking about. Back in the 70s, it's no longer top secret, but there was an analytical program which, through computers, was called PROS with the United States Army and TRW. Well, the funding wasn't there. The Army discontinued it, but the program would have basically represented mathematically the problem solving, which would normally take about eight teams of mathematic mathematicians many many weeks, like eight to twelve weeks, to solve one problem, this program could solve in a matter of seconds. It has progressed, and if this man, if he really has accomplished what he says, what he needs to do between now and the year two thousand, throughout, he's not going to get his answers in Utah, in Los Alamos, out of Dallas, Texas. IBM has their offices there, which in the building, which is high security, on each floor.
+He sounds pretty credible, or he's just a damn good actor. But if he's listening, I'd like to suggest that just so he understands, I know what I'm talking about. Back in the 70s, it's no longer top secret, but there was an analytical program which, through computers, was called PROS with the United States Army and TRW. Well, the funding wasn't there. The Army discontinued it, but the program would have basically represented mathematically the problem solving, which would normally take about eight teams of mathematic mathematicians many many weeks, like eight to twelve weeks, to solve one problem.
+
+[03:11:28] Art Bell:  
+Right.
+
+[03:11:29] Caller 30 (Robert):  
+This program could solve in a matter of seconds. It has progressed, and if this man, if he really has accomplished what he says, what he needs to do between now and the year two thousand, throughout, he's not going to get his answers in Utah, in Los Alamos, out of Dallas, Texas. IBM has their offices there, which in the building, which is high security, on each floor.
 
 [03:11:53] Art Bell:  
 You know what I'm saying about IBM is correct.

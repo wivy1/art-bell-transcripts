@@ -959,13 +959,19 @@ My name is Virginia, and I'm in British Columbia.
 Okay.
 
 [01:25:18] Caller 1 (Virginia):  
-And the question that I have for Dan is: I want to know what his dream state is like now. Is he still receiving communications through his
+And the question that I have for Dan is: I want to know what his dream state is like now. Is he still receiving communications through his dreams?
 
 [01:25:29] Art Bell:  
-Well, did he ever receive them through his dreams? That would be a good way to start. Okay, all right.
+Well, did he ever receive them through his dreams?
+
+[01:25:33] Caller 1 (Virginia):  
+That would be a good way to start.
+
+[01:25:35] Art Bell:  
+Okay, all right.
 
 [01:25:36] Dan Sherman:  
-Virginia, I didn't actually. I never received communications via dreams, but it's interesting that you should bring that up because right after, or Darian, and right after I was going through school and I was awakening this ability, I was having incredibly lucid dreams, more so than I've ever had, and it was very interesting. I explain it in the book, but it's it was like I was it was a dream within a dream. I would be dreaming that I was dreaming in reality within my dream, and I would wake up and wonder, okay, now is this part of my dream? Because my dreams are so lucid, parts of it were so lucid that I would think that I was still awake. It was very, very confusing, and I had never gone through that prior to that date. And I'd say about two or three months after I got out of the school, they subsided and it didn't happen anymore.
+Virginia, I didn't actually. I never received communications via dreams, but it's interesting that you should bring that up because right after, or during and right after I was going through school and I was awakening this ability, I was having incredibly lucid dreams, more so than I've ever had, and it was very interesting. I explain it in the book, but it's it was like I was it was a dream within a dream. I would be dreaming that I was dreaming in reality within my dream, and I would wake up and wonder, okay, now is this part of my dream? Because my dreams are so lucid, parts of it were so lucid that I would think that I was still awake. It was very, very confusing, and I had never gone through that prior to that date. And I'd say about two or three months after I got out of the school, they subsided and it didn't happen anymore.
 
 [01:26:36] Art Bell:  
 Oh, I'm sorry, ma'am. Repeat that, please.

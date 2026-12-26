@@ -258,7 +258,7 @@ That's right.
 And that the ones closest to the Earth were the darker realms. People who have seen ghosts, yes, I believe that there are spirits trapped here on Earth, and what traps them here is their unwillingness to give up the temporal cravings, the appetites that we are all endowed with, that they are still attached to the things of this Earth.
 
 [00:29:53] Art Bell:  
-Well, that implies some kind of choice.
+Okay, well, that implies some kind of choice.
 
 [00:29:56] David Scott:  
 Yes.
@@ -476,41 +476,41 @@ That- that's even a remote possibility.
 [00:44:59] Art Bell:  
 All right.
 
-[00:45:00] David Scott:  
-You have to recognize that when one gets started searching for something, you run into, for example, mountain ranges. I searched for 35 years, and I went to geologists. I went to all kinds of people to get some kind of an indication of what caused mountain ranges. God caused mountain ranges.
+[00:45:00] Unknown Speaker 2:  
+One, you have to recognize that when one gets started searching for something, you run into, for example, mountain ranges. I searched for 35 years, and I went to geologists. I went to all kinds of people to get some kind of an indication of what caused mountain ranges. God caused mountain ranges.
 
 [00:45:28] Art Bell:  
 That's the answer you got?
 
-[00:45:29] David Scott:  
-Yeah.
+[00:45:29] Unknown Speaker 2:  
+Yeah. Okay?
 
-[00:45:29] Art Bell:  
-Yeah. Okay. Okay.
+[00:45:31] Art Bell:  
+Okay.
 
 [00:45:32] Unknown Speaker 2:  
-No.
-
-[00:45:32] Art Bell:  
-Fine.
-
-[00:45:33] David Scott:  
-Okay. Then who is God? All right. If you want to go that route, that's wonderful. The unfortunate thing about that type of thing is, there's a long history in our past where misinformation has become born, and that's what I become concerned about.
+No. Fine. Okay. Then who is God? All right. If you want to go that route, that's wonderful. The unfortunate thing about that type of thing is, there's a long history in our past where misinformation has become born, and that's what I become concerned about.
 
 [00:45:59] Art Bell:  
-All right. Well, I'm a big boy. I can face up to facts the way they- they really are, and you- you tell me. I mean, you don't believe in the Big Bang. You, in- in essence, tell me that everything always has and always will be here, and the only constant is change. That's a very difficult concept for most people, me included. Always has been, and always will be.
+All right. Well, I'm a big boy. I can face up to facts the way they- they really are, and
 
-[00:46:29] David Scott:  
-Okay. Let's take one more step into what
+[00:46:09] Unknown Speaker 2:  
+For example-
 
-[00:46:32] Art Bell:  
-What
+[00:46:09] Art Bell:  
+You- you tell me. I mean, you don't believe in the Big Bang. You, in- in essence, tell me that everything always has and always will be here, and the only constant is change. That's a very difficult concept for most people, me included. Always has been, and always will be.
 
-[00:46:33] David Scott:  
-We mean by there's no- by change. All right, all right. We know for a fact now the Hubble-
+[00:46:29] Unknown Speaker 2:  
+Okay. Let's take one more step into what, what we mean by there's no- by change.
+
+[00:46:40] Art Bell:  
+All right.
+
+[00:46:40] Unknown Speaker 2:  
+All right. We know for a fact now the Hubble-
 
 [00:46:56] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Four. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:47:26] Art Bell:  
 From Provo, Utah, my guest is David H. Scott, and he's here talking about the world unseen. I guess it's another book title, but indeed it is the world unseen. But I guess you can know about it, and we're talking about it, and we'll talk more about it with David in just a moment. First, 800-
@@ -1246,16 +1246,31 @@ Oh, really?
 Yes. Everything that the Father has created, He created spiritually first. Everything that you can ever imagine has always been created spiritually first. The Earth is in itself going through its own probationary existence. When it has finished with this particular existence, it will then become cleansed and purified, and become the home of all the people who inherit the highest realm. This, in essence, will become the highest realm for those spirits who inherit that at the final time.
 
 [01:37:00] Art Bell:  
-Let me see if I'm getting this right. Are you suggesting that matter has its own spirituality?
+Let me see if I'm getting this right. Are you suggesting that matter
+
+[01:37:04] David Scott:  
+Mm-hmm.
+
+[01:37:04] Art Bell:  
+Has its own spirituality?
 
 [01:37:07] David Scott:  
-Yes, it does.
-
-[01:37:08] Unknown Speaker 3:  
-Yes.
+Yes, it does. Yes.
 
 [01:37:08] Art Bell:  
-Oh. Yes. Oh, that's something new. And then its own vibration, as does our soul, you said?
+Oh.
+
+[01:37:09] David Scott:  
+Yes.
+
+[01:37:10] Art Bell:  
+Oh, that's something new. And then its own vibration, as does
+
+[01:37:16] David Scott:  
+Mm-hmm.
+
+[01:37:16] Art Bell:  
+Our soul, you said?
 
 [01:37:17] David Scott:  
 That's correct. When you consider that everything is composed of matter, including us, each particle of matter inherits automatically the light of Christ or the light of our Heavenly Father.
@@ -1345,7 +1360,7 @@ Yes.
 [01:42:14] Caller 15 (David):  
 Same state, just up the road away.
 
-[01:42:17] Unknown Speaker 4:  
+[01:42:17] David Scott:  
 Yes.
 
 [01:42:17] Caller 15 (David):  
@@ -1353,7 +1368,7 @@ Been reading an interesting book by another local author by the name of James L.
 
 And you've touched on a couple of the issues regarding UFOs and the relationship to the spiritual world. My personal opinion: I don't deny the fact that we may have visitors from other- other places in the universe visiting us. I think where you see a lot of the things with abductions and some of the things interfering with free will, I think you may be seeing manifestations of what you've been calling some of the darker realms. Maybe.
 
-[01:42:58] Unknown Speaker 5:  
+[01:42:58] David Scott:  
 Could be.
 
 [01:43:01] Caller 15 (David):  
@@ -1483,29 +1498,62 @@ Hi.
 [01:49:59] Caller 19:  
 I had a problem with some of the things that David was saying about father, always associating with father. I know that's a very Christian concept in terms of certain theologies, but there is a concept of mother as being sacred.
 
-[01:50:15] Unknown Speaker 6:  
+[01:50:15] David Scott:  
 Oh, yes, and you're absolutely correct.
 
 [01:50:17] Caller 19:  
 Or God without gender association. In fact, higher creative forces really are beyond gender identification.
 
 [01:50:25] David Scott:  
-Well, I don't agree with that. But you see, that's the wonderful thing. I don't. I don't have to be right. I'm just interested in the truth.
+Well, I don't agree with that. But you see, that's the wonderful thing. I don't. I don't have to be right. I'm just interested in the truth. And-
 
 [01:50:34] Caller 19:  
-And that doesn't make me wrong. I feel that right. There is gender, and there is that which is beyond gender. We deal with those forces that create universes, galaxies, dimensions, and the infinitesimally small beings that exist on this planet and many planets, and the larger beings as well. It's enormous project. I think dividing it by gender and alienating and identifying only with one gender. Well, you see, limited.
+That doesn't make me wrong. I feel that
+
+[01:50:37] David Scott:  
+Right.
+
+[01:50:37] Caller 19:  
+There is gender, and there is that which is beyond gender.
+
+[01:50:41] David Scott:  
+Right.
+
+[01:50:41] Caller 19:  
+We deal with those forces that create universes, galaxies, dimensions, and the infinitesimally small beings that exist on this planet and many planets, and the larger beings as well.
+
+[01:50:52] David Scott:  
+Mm-hmm.
+
+[01:50:52] Caller 19:  
+It's enormous project. I think dividing it by gender and alienating and identifying only with one gender
+
+[01:51:00] David Scott:  
+Mm-hmm. Well, you see-
+
+[01:51:02] Caller 19:  
+Limited.
 
 [01:51:06] David Scott:  
 Well, I fully understand and appreciate what you are saying. I think though that it doesn't really matter.
 
 [01:51:17] Art Bell:  
-Yeah, that's what I was going to say too. Why does it matter? Yeah, father is just a term that you are using.
+Yeah, that's what I was going to say too. Why does it matter?
+
+[01:51:19] David Scott:  
+Yeah.
+
+[01:51:20] Art Bell:  
+Father is just a term that you are using.
 
 [01:51:23] David Scott:  
-I am referring to my my God as my father.
+I am referring to my my God
 
-[01:51:27] Unknown Speaker 7:  
+[01:51:25] Art Bell:  
 Yes.
+
+[01:51:26] David Scott:  
+As my father. Yes.
 
 [01:51:28] Art Bell:  
 And somehow or another, if this entity is what we all think it's cracked up to be, she wouldn't mind.
@@ -1555,7 +1603,7 @@ How, though, as a matter of curiosity, do you think the Mormon Church would reac
 [01:53:31] Art Bell:  
 I'm Art Bell. Stay right where you are.
 
-[01:53:39] Unknown Speaker 8 (recording):  
+[01:53:39] Unknown Speaker 3 (recording):  
 Radio Network.
 
 [01:53:39] Art Bell:  
@@ -1634,11 +1682,8 @@ All right.
 [01:59:22] Caller 22:  
 Okay, Mr. Scott, the spiritual planes or realms that you're referring to, do you think of them as the same as parallel dimensions?
 
-[01:59:32] Unknown Speaker 9:  
-No.
-
 [01:59:32] David Scott:  
-Well, yeah, that's a good question because they do exist on different vibrational levels or in different dimensions.
+No. Well, yeah, that's a good question because they do exist on different vibrational levels or in different dimensions.
 
 [01:59:43] Caller 22:  
 Do you get circles within circles on this? I'm trying to define your concept.
@@ -1848,7 +1893,7 @@ I love Debussy.
 [02:08:22] Caller 26:  
 Oh, that is so cool. Can I ask you, if you have any comments on the infinite nature of the overtone series? I'd be glad to hear them. Thank you.
 
-[02:08:32] Unknown Speaker 10:  
+[02:08:32] Art Bell:  
 All right.
 
 [02:08:34] David Scott:  

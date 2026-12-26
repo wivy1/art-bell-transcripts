@@ -389,7 +389,13 @@ And there were a few things that were made indelible in my memory. The first was
 Right.
 
 [00:57:32] J. Bond Johnson:  
-That was the first thing. And why would they put this on the general's nice carpet? And then Colonel DuBose met me and ushered me into the office, and it was in Wrapped up in some like meat wrapper paper, there were several packages around there. One of them, I guess the largest one, had been opened, but it was just kind of in a pile of stuff that didn't look like anything. So my task was to try to make a picture there, to pose a picture. If you were and it was so, I started laying it out like a Erector set or a jigsaw puzzle or something, trying to make something so it would show up in a picture. I was. I remember that I was disappointed.
+That was the first thing. And why would they put this on the general's nice carpet? And then Colonel DuBose met me and ushered me into the office, and it was in Wrapped up in some like meat wrapper paper, there were several packages around there. One of them, I guess the largest one, had been opened, but it was just kind of in a pile of stuff that didn't look like anything. So my task was to try to make a picture there, to pose a picture, if you were.
+
+[00:58:04] Art Bell:  
+Sure.
+
+[00:58:05] J. Bond Johnson:  
+And it was - so I started laying it out like a Erector set or a jigsaw puzzle or something, trying to make something so it would show up in a picture. I was. I remember that I was disappointed.
 
 [00:58:17] Art Bell:  
 Can you remember the nature of the materials since you handled these materials? What were you handling?
@@ -1958,7 +1964,13 @@ All right. Yes, let me stop you, Jaime, and tell you a little story. And I've to
 We got a draft at one point of the briefing that he was given, and he was shown the fact that there was an alien had been in our possession, so to speak, but it really wasn't our possession. You know, it was almost as a liaison, and that the technology level was advancing; that there were projects underway to determine all of those things, that there was a an emergency release program, and that there was a gradual release, which was the best possible way to not damage institutions, not frighten people, and let this thing begin to assimilate into the general public. The main thing being to get people to exercise the thinking that it could indeed be real.
 
 [03:18:23] Art Bell:  
-So the genesis of that Brookings report, or of that slow release idea, in other words, Brookings suggested were we to find out all at once, disruption of institutions and scientists and blah blah blah, all the rest would be tremendous. So instead, we get a slow capsule release form of information. So they told Jimmy Carter that he simply couldn't release it all at once.
+So the genesis of that Brookings report, or of that slow release idea, in other words, Brookings suggested were we to find out all at once, disruption of institutions and scientists and blah blah blah, all the rest would be tremendous. So instead, we get a slow capsule release form of information.
+
+[03:18:45] Jaime Shandera:  
+Right.
+
+[03:18:47] Art Bell:  
+So they told Jimmy Carter that he simply couldn't release it all at once.
 
 [03:18:53] Jaime Shandera:  
 Simply can't do it, right? And what the president also finds out at that point is the president doesn't have the ability to do anything about it. As long as they're controlling that information and is that subject area, the president does not even have direct access to the information.
