@@ -110,7 +110,7 @@ Mm.
 The event at Guyra, and the other half would be attempting to communicate with you.
 
 [00:13:26] Art Bell:  
-For sure, you're in a kind of a stress situation where you're on the air and and your mind would be on the program. So, but you're well trained enough that you could potentially do it.
+For sure, you're in a kind of a stress situation where you're on the air and your mind would be on the program. So, but you're well trained enough that you could potentially do it.
 
 [00:13:36] Edward A. Dames:  
 Yes, in fact, I might get that a crack tonight. That would be a fun thing for me to do because I have a lot of fun in my work too. It's a very powerful tool, but it's still it is fun. That's why this this month marks the tenth anniversary since I founded the company 10 years ago. So we're looking at what we want to do for the next 10 years, and I'd like to take the Doctor Doom hat off, although it's kind of glued to my head.

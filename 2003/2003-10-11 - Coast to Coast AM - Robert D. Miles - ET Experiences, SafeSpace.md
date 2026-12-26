@@ -1206,7 +1206,7 @@ Right, we landed.
 Do you actually remember any process of? Well, you felt no acceleration, so you wouldn't feel deceleration, I suppose. But could were you viewing anything that you were approaching?
 
 [01:24:17] Robert D. Miles:  
-No, I didn't. I actually was looking around the cabin area, and and the attendant came, you know, came back towards me, and she said, "We'll be landing and disembarking, and you'll be met as you disembark from the craft."
+No, I didn't. I actually was looking around the cabin area, and the attendant came, you know, came back towards me, and she said, "We'll be landing and disembarking, and you'll be met as you disembark from the craft."
 
 [01:24:37] Art Bell:  
 That's a very good place to hold everybody up. So relax, Robert. You're doing fine. The ability to describe in as much detail as I've pushed him for so far, this kind of thing is absolutely incredible. I mean, this happens to people, folks. What you're hearing about actually happens to people. They are taken sometimes. They go willingly sometimes, not so willingly. At any rate, we'll explore what happened to Robert Miles in depth and in detail. You're going to the briefing, in fact, shortly.
@@ -2051,7 +2051,7 @@ And as far as
 Well, I hate to appear cynical, Robert, but boy, I don't see it. I don't see this new reality that you're talking about. I see what is going around the world, you know, on around the world. I read about it every night, as you suggested earlier, or at least, you know, twice a week. I can read about everything that's going on, and the world is headed in a disastrous direction right now. I haven't seen it turn from that. I haven't seen it deviate from that. I see us going squarely down a real rough road, Robert.
 
 [02:24:25] Robert D. Miles:  
-Well, I agree with you completely, and and I think that's why there's the urgency of getting the word out now, and the urgency of coming together through the digital network and through shows like you have, and through examples of things that are working and things that can improve the planet,
+Well, I agree with you completely, and I think that's why there's the urgency of getting the word out now, and the urgency of coming together through the digital network and through shows like you have, and through examples of things that are working and things that can improve the planet,
 
 [02:24:45] Art Bell:  
 But what do you think is going to cause people to believe you? What about this ship that, if it's built, will cause people to believe you or change anything?

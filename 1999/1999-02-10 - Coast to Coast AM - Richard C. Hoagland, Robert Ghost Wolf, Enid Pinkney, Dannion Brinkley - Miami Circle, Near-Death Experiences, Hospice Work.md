@@ -1800,7 +1800,7 @@ Oh no, I have another. I know I have another round of near death. I probably, I 
 That's it.
 
 [02:12:54] Dannion Brinkley:  
-Yeah, and and I know that the last year will be horrendous, and people say, "Daniel, don't say that. Don't don't put that mindset in place." And I said, "Well, I've already seen it. You know, what people? I nineteen."
+Yeah, and I know that the last year will be horrendous, and people say, "Daniel, don't say that. Don't don't put that mindset in place." And I said, "Well, I've already seen it. You know, what people? I nineteen."
 
 [02:13:08] Art Bell:  
 Yeah, I saw you when you were there, so I know.

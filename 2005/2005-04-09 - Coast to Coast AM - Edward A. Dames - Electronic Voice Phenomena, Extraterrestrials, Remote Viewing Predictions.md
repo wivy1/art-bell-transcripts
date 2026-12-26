@@ -403,7 +403,7 @@ Deep,
 Throbbing dislike.
 
 [00:54:04] Edward A. Dames:  
-Oh, and I used to brief at the old executive office of the White House. I mentioned this before. the The staffers, the White House staffers, were tired of hearing about Russian megatonnage and throw weights in terms of nuclear weapons. But when I briefed, I briefed on extremely exotic, futuristic weapons that were very painful and and and would kill you and not vaporize you, but kill you very slowly and extremely painfully.
+Oh, and I used to brief at the old executive office of the White House. I mentioned this before. the The staffers, the White House staffers, were tired of hearing about Russian megatonnage and throw weights in terms of nuclear weapons. But when I briefed, I briefed on extremely exotic, futuristic weapons that were very painful and would kill you and not vaporize you, but kill you very slowly and extremely painfully.
 
 [00:54:30] Art Bell:  
 Oh!

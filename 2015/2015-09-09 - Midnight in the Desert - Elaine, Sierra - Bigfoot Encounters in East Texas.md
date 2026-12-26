@@ -335,7 +335,7 @@ Right. I try anyway. I try to keep up with him. I think he keeps up with me bett
 Okay, let's get. There's something scary here. Apparently this Bigfoot has attacked somebody in the past. Can you please tell me that story?
 
 [00:30:33] Elaine:  
-Yeah. Sorry, I had to get a drink. All right. I had and I saw another one of these creatures years ago when we lived here before, and I was coming home from bringing my son home from kindergarten, and it was a brown one, and he was tall and lanky, and we were on a dirt road about a mile off of the main highway, and we were just coming on down the road, and all of a sudden he jumped a barbed wire fence and sprinted across this little dirt road and was over another fence, and he was gone, and I didn't. He had on a blue flannel shirt of all things. This guy had on a shirt. Yeah, he had on a shirt and and nothing else.
+Yeah. Sorry, I had to get a drink. All right. I had and I saw another one of these creatures years ago when we lived here before, and I was coming home from bringing my son home from kindergarten, and it was a brown one, and he was tall and lanky, and we were on a dirt road about a mile off of the main highway, and we were just coming on down the road, and all of a sudden he jumped a barbed wire fence and sprinted across this little dirt road and was over another fence, and he was gone, and I didn't. He had on a blue flannel shirt of all things. This guy had on a shirt. Yeah, he had on a shirt and nothing else.
 
 [00:31:29] Art Bell:  
 Then how do you know this was a Bigfoot, not a human?

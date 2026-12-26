@@ -782,7 +782,7 @@ Social security and retirement. How will we cope with intergenerational tensions
 How would the AMA handle the loss?
 
 [01:09:08] Vernon A. Howard:  
-Exactly, and you know, underlying a good deal of what Dr. Klatz is saying, and and and I fully agree with him. In this is a revolution in medical science, namely a redressing of the imbalance as between the emphasis on cure and prevention. As I think Dr. Klatz says somewhere, anti-aging medicine is now growth or preventive medicine and sports medicine.
+Exactly, and you know, underlying a good deal of what Dr. Klatz is saying, and I fully agree with him. In this is a revolution in medical science, namely a redressing of the imbalance as between the emphasis on cure and prevention. As I think Dr. Klatz says somewhere, anti-aging medicine is now growth or preventive medicine and sports medicine.
 
 [01:09:35] Art Bell:  
 But
@@ -794,7 +794,7 @@ It's the next step up.
 But it's also a social revolution in every way you can imagine.
 
 [01:09:41] Vernon A. Howard:  
-Exactly, and and and I can tell you from personal experience, as a university teacher in what four countries, that our higher education system is not prepared to meet this new challenge, and you know, aside from all the things we've just mentioned, in other words, as credentialing institutions, what's it going to be like when you have someone who is 65 years old and is looking to pick up a PhD and become a professor of Romance languages after a career in accounting?
+Exactly, and I can tell you from personal experience, as a university teacher in what four countries, that our higher education system is not prepared to meet this new challenge, and you know, aside from all the things we've just mentioned, in other words, as credentialing institutions, what's it going to be like when you have someone who is 65 years old and is looking to pick up a PhD and become a professor of Romance languages after a career in accounting?
 
 [01:10:16] Art Bell:  
 Well, I see here that you co-founded and co-directed Harvard's Philosophy of Education Research Center in 1983. It also says it also says that you talk to graduates on life after college. I mean, wouldn't that change your speech?
@@ -1345,7 +1345,7 @@ Well, I'm told that the guy who invented the carburetor that gets a thousand mil
 Yeah, it it is kind of scary that the you know the implications. So far, I haven't had to knock on the door by anyone in black suits, but I expect that'll be coming sooner than later.
 
 [01:53:03] Art Bell:  
-Yeah, so do I, and and and I suspect that they will take you to someone who will talk to you about who gets the pill.
+Yeah, so do I, and I suspect that they will take you to someone who will talk to you about who gets the pill.
 
 [01:53:12] Ronald Klatz:  
 Well, you know that's what happened with Tesla, isn't it?
@@ -2227,7 +2227,7 @@ Right, and it's just an issue of whether the FDA will allow prescription drugs t
 If we get an anti-aging drug, a really good anti-aging drug, they're going to be testing that until all of us are pushing up the daisies.
 
 [03:10:28] Ronald Klatz:  
-So that's another story, and and and certainly the human growth hormone story fits that equation very well. But we'll have to save that for another night because it's a long story.
+So that's another story, and certainly the human growth hormone story fits that equation very well. But we'll have to save that for another night because it's a long story.
 
 [03:10:38] Art Bell:  
 I bet it is. East of the Rockies, you are on the air with Doctor Howard and Doctor Klatz. Hi there.

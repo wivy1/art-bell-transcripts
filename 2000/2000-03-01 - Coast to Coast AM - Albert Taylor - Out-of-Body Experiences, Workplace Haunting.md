@@ -3520,7 +3520,7 @@ Yes. Yes. I like. I know. I. I like repeatability, as any scientist would.
 Sure.
 
 [03:30:40] Albert Taylor:  
-If I repeat it and and it comes out a certain number every time I repeat it, then I don't go looking for other answers until something pops up to indicate that, you know, that is justified.
+If I repeat it and it comes out a certain number every time I repeat it, then I don't go looking for other answers until something pops up to indicate that, you know, that is justified.
 
 [03:30:50] Art Bell:  
 Okay, ma'am.

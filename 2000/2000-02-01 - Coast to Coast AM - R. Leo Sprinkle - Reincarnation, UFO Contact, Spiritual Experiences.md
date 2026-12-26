@@ -1125,7 +1125,7 @@ I'm sorry.
 It wasn't goofy. It was actually very well done.
 
 [01:50:12] Caller 5:  
-The trailers were goofy. But my point being that if you know if you know that that it's temporary, I mean, really consciously in this life, and you haven't done the meditation and you haven't done all these things, then you can get by because it's a blink of an eyelash, and and and so you really don't have a life experience.
+The trailers were goofy. But my point being that if you know if you know that that it's temporary, I mean, really consciously in this life, and you haven't done the meditation and you haven't done all these things, then you can get by because it's a blink of an eyelash, and so you really don't have a life experience.
 
 [01:50:44] R. Leo Sprinkle:  
 Good point that we can fear the possibility of another incarnation and what we might have to learn, or we can try to stay in the middle. Like in the army, if someone came out and said we need volunteers to help serve the meal, Well, some people would turn away and they'd get caught. Some people would look at the sergeant and get caught. But the people who were sharp, they looked just off to one side. And in the same way, some people they don't want to rock the boat, so to speak, and so they just drift along from lifetime to lifetime. But sooner or later, according to the theory, well, the lessons will be learned.

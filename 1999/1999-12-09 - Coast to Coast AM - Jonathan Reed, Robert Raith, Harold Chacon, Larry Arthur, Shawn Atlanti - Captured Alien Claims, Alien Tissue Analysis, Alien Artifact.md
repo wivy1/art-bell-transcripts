@@ -1405,7 +1405,7 @@ Some paranoia is justified, and with what he's been through.
 And and he he he mentioned, you know, when he when he got to the lecture hall, and he says, "Well, I hope I don't get shot." And I says, "You're not going to get shot in front of you know all these witnesses, or you know." So I assured him, and you know, just just so people out there think this isn't a big act, you know, when he was on the lecture stand, you know, he was nervous and stressed, and you could see that, you know, although everything came off fine, and you know, afterwards, you know, he says, "Man, is my stomach going?" You know, wow, you know, like those are all like, but those are emotional reactions that are important, though. Okay, to me as a researcher.
 
 [01:56:20] Art Bell:  
-I understand, and and and these reactions were pretty much shared by the other MUFON members that saw it.
+I understand, and these reactions were pretty much shared by the other MUFON members that saw it.
 
 [01:56:26] Shawn Atlanti:  
 Well, they were pretty yeah, they were pretty impressed. Okay, I mean, relatively, but I haven't been in touch. I'm in touch with one of them. I didn't get a chance to talk to him today, but they're a little more into the hard evidence and analysis, and that's been a little of the problem is that I think a lot of these type of people wanted to see the video analyzed, the photos analyzed, and the results. Okay.
@@ -2729,7 +2729,7 @@ I do indeed.
 And that's exactly what we have here. Another case where, and people say, "Well, Art, and well, Doctor Reed, why don't you do this? Why don't you do that?" It's not that simple. It's never that simple. And in a case as serious as this one, it's impossible. One of the things help.
 
 [03:08:59] Art Bell:  
-Well, I think let me tell you two something. I think one of the reasons you get a very angry reaction to your story is because it's so well documented. In other words, most stories of this kind are just sort of told, and you you've got to believe this, you've got to believe a description, you've got to believe this or that. With your story, you've got photographs, you've got physical evidence, you've got witnesses, you've got a lot, and and and so it's such a strong story that for those who don't believe in this sort of thing, they get angry.
+Well, I think let me tell you two something. I think one of the reasons you get a very angry reaction to your story is because it's so well documented. In other words, most stories of this kind are just sort of told, and you you've got to believe this, you've got to believe a description, you've got to believe this or that. With your story, you've got photographs, you've got physical evidence, you've got witnesses, you've got a lot, and so it's such a strong story that for those who don't believe in this sort of thing, they get angry.
 
 [03:09:37] Robert Raith:  
 They get absolutely furious because they're grasping at fumes. What was that fax that came over your show the other day when Richard was on your show about, "Well, this can't be real. Richard has too much information"?

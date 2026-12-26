@@ -1916,7 +1916,7 @@ In fact, it's ironic that I you know I've been on your show now for three years.
 Yes,
 
 [02:30:28] Edward A. Dames:  
-Since October 3 years ago, and I talked about UFOs and what the government knew, what it didn't know, and and and there had always been the hope that someone would come out from the sanctum sanctorum and talk about these things. But then when you do, then it's a firestorm of condemnation and accusations.
+Since October 3 years ago, and I talked about UFOs and what the government knew, what it didn't know, and there had always been the hope that someone would come out from the sanctum sanctorum and talk about these things. But then when you do, then it's a firestorm of condemnation and accusations.
 
 [02:30:51] Art Bell:  
 That's correct.
@@ -2075,7 +2075,7 @@ Dreaming and hoping.
 Well, he was a dreamer.
 
 [02:43:55] Edward A. Dames:  
-The songs of the '60s. Remember, they were about people and love, and and that was a decade that was pretty unique.
+The songs of the '60s. Remember, they were about people and love, and that was a decade that was pretty unique.
 
 [02:44:03] Art Bell:  
 But not what lies ahead for us.
@@ -2251,7 +2251,7 @@ That's surmise. That that you don't know that you've heard that, but that is sur
 Oh, let's let's take let's just set you up here with a scenario. Let's say Ed that you discovered that there was a nuclear device in Chicago. Okay. Let's say just just for the sake of argument, we're not saying there really is one, but you found one and you found it in Chicago. What the hell could you do with that information? What would you do with it?
 
 [02:57:54] Edward A. Dames:  
-FBI, the FBI, the Department of Energy, the White House, the Defense Intelligence Agency, and the Central Intelligence Agency would get a copy of PsiTech's reports, and we call these. If if it looks like a terror, if it was a hidden weapon, we would just report the location and and and other things. If it were a terrorist attempt, we would issue an intent to detonate warning report, and that would be an urgent report that would go to those agencies. All
+FBI, the FBI, the Department of Energy, the White House, the Defense Intelligence Agency, and the Central Intelligence Agency would get a copy of PsiTech's reports, and we call these. If if it looks like a terror, if it was a hidden weapon, we would just report the location and other things. If it were a terrorist attempt, we would issue an intent to detonate warning report, and that would be an urgent report that would go to those agencies. All
 
 [02:58:27] Art Bell:  
 Right, hold on, Ed. We'll be right back, and we'll try and get to the phones in this final segment coming up. I'm Art Bell.

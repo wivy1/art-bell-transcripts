@@ -959,7 +959,7 @@ Armstrong.
 Neil Armstrong, yes.
 
 [01:02:14] Richard Roeper:  
-And that that. For some reason, that one's really been making the rounds again lately. And big time. Yeah, we'll try to go through this delicately, Art. But the story basically is that when Neil Armstrong, when man walked on the moon back in 1969, of course, there was the famous saying that's a one small step for a man and one giant leap for mankind. That if you if you study the transcripts, that the next thing uttered by Neil Armstrong it was "Good luck, Mr. Gorsky," and then he goes on to talk about technical things up on the moon. And and for years, people tried to dissect what did he mean with this "Good luck, Mr. Gorsky" deal. And there were theories that maybe that was a
+And that that. For some reason, that one's really been making the rounds again lately. And big time. Yeah, we'll try to go through this delicately, Art. But the story basically is that when Neil Armstrong, when man walked on the moon back in 1969, of course, there was the famous saying that's a one small step for a man and one giant leap for mankind. That if you if you study the transcripts, that the next thing uttered by Neil Armstrong it was "Good luck, Mr. Gorsky," and then he goes on to talk about technical things up on the moon. And for years, people tried to dissect what did he mean with this "Good luck, Mr. Gorsky" deal. And there were theories that maybe that was a
 
 [01:02:53] Art Bell:  
 Before we go on.

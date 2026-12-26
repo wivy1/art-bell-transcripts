@@ -2004,7 +2004,7 @@ It's shocking.
 Tell me it ain't true.
 
 [02:14:05] Caller 20:  
-I'm sorry, and and I'm such a fan. I have to go out at night and walk the dog and listen to it on Northern American stations in order to be able to hear you.
+I'm sorry, and I'm such a fan. I have to go out at night and walk the dog and listen to it on Northern American stations in order to be able to hear you.
 
 [02:14:14] Art Bell:  
 Well, eventually we will prevail.

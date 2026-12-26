@@ -140,7 +140,7 @@ And my issue was that I'm paraplegic right now.
 Yes, sir.
 
 [00:27:18] Caller 3 (Norman):  
-And and and you had someone speaking about that the other day. Talked about what was it? Gene, not Gene Sells.
+And you had someone speaking about that the other day. Talked about what was it? Gene, not Gene Sells.
 
 [00:27:28] Art Bell:  
 Oh. Well, it's a show I didn't do, so I'm not familiar with it. What was the point?
@@ -683,7 +683,7 @@ Well, first off, prophecy is not written in stone.
 Okay.
 
 [01:31:58] John Hogue:  
-But people are very stony in the way they repeat things, and and it appears often that prophecy is written in stone because people we are essentially it's a subject of conditioning. People are born into certain societies to accept certain ideas of religion, social, moral concepts, and interspersed with that conditioning regimen of identifying with the society, your name, your background, your god, and the way you look at it, are a number of habits that are got more noble names like traditions that that are kind of pre-programming people en masse to do things that precipitate predictable events.
+But people are very stony in the way they repeat things, and it appears often that prophecy is written in stone because people we are essentially it's a subject of conditioning. People are born into certain societies to accept certain ideas of religion, social, moral concepts, and interspersed with that conditioning regimen of identifying with the society, your name, your background, your god, and the way you look at it, are a number of habits that are got more noble names like traditions that that are kind of pre-programming people en masse to do things that precipitate predictable events.
 
 [01:32:58] Art Bell:  
 Okay, John, do you believe that Iran is currently that the leadership of Iran is willing to make that nation a martyr to tip off a wider war between Islam and the West?
@@ -749,7 +749,7 @@ Yeah, and Abbas, taken aback, recovered and said, "But these are our brothers. T
 See that, yeah.
 
 [01:48:09] John Hogue:  
-And and basically, after some wrangling back and forth, Bush got Abbas to say, "Well, okay, I'll only talk to them." Is the first step for them disarming, which is understandable. And then he suddenly leaned in at the end of the meeting and started saying, "I can find the exact quote for you."
+And basically, after some wrangling back and forth, Bush got Abbas to say, "Well, okay, I'll only talk to them." Is the first step for them disarming, which is understandable. And then he suddenly leaned in at the end of the meeting and started saying, "I can find the exact quote for you."
 
 [01:48:31] Art Bell:  
 Please do.

@@ -725,7 +725,7 @@ Okay, so she's she had come over here a few times, trying to get rid of this thi
 Taking it off.
 
 [00:40:35] Ken:  
-Anyway, Sherry and and Wendy were outside at the tree out there, and Sherry's going, "I really feel something out here by this tree." So to humor them, I went out and dug a hole, and I a friend of mine, he's a search and rescue, and I worked with him for years, did doing search and rescue.
+Anyway, Sherry and Wendy were outside at the tree out there, and Sherry's going, "I really feel something out here by this tree." So to humor them, I went out and dug a hole, and I a friend of mine, he's a search and rescue, and I worked with him for years, did doing search and rescue.
 
 [00:40:52] Art Bell:  
 You wait a minute. You dug a hole.

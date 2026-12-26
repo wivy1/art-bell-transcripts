@@ -508,7 +508,7 @@ That's what this story sounds like, though.
 Well,
 
 [00:57:39] Art Bell:  
-Now, how would you? I mean, if let's just what if? What if the story is true? If it's true, would that give you pause? In other words, I understand we're in a war, and and and it's going to be hard to know when we've gone too far, when we have begun to destroy the very things we say we're fighting to protect. Right,
+Now, how would you? I mean, if let's just what if? What if the story is true? If it's true, would that give you pause? In other words, I understand we're in a war, and it's going to be hard to know when we've gone too far, when we have begun to destroy the very things we say we're fighting to protect. Right,
 
 [00:58:02] Candice DeLong:  
 Right. I you know, what I'm thinking is that, and this I'm just this is a guesstimate here, based on 20 years with the bureau and having been involved in library projects myself.
@@ -1748,7 +1748,7 @@ Well, right, but they had to pick a moment. I mean, they weren't going to do it.
 Well, it's a good question, Candice. Would they, if they hit us again, would they be going too far with all those repercussions that would close their opportunity for warfare down? Would that stop them from hitting us again?
 
 [02:44:48] Candice DeLong:  
-I don't. I think that this gentleman has thought of some things that perhaps the terrorists haven't. You know, you're right. It's not in the terrorist's best interest to hit us hard again. However, let's not forget that when Congress voted whether or not to go to war, every single one of them-liberal and conservative, Democrat and Republican-with the exception of one lone dissenting vote-voted to go get them. And there was no ifs, ands, or buts. I don't really think the terrorists have thought all of these things through. And if we stop all student visas and and and kick everybody out of the country that we think doesn't belong here, they're still going to find that's not going to bother them. They're still going to find another way to infiltrate and to get in. Look at this, Jose Padilla. I hate to you know beat a drum here, but here's an American, born and bred in America, raised on the streets of Chicago, and he was recruited. That's how they'll do it.
+I don't. I think that this gentleman has thought of some things that perhaps the terrorists haven't. You know, you're right. It's not in the terrorist's best interest to hit us hard again. However, let's not forget that when Congress voted whether or not to go to war, every single one of them-liberal and conservative, Democrat and Republican-with the exception of one lone dissenting vote-voted to go get them. And there was no ifs, ands, or buts. I don't really think the terrorists have thought all of these things through. And if we stop all student visas and kick everybody out of the country that we think doesn't belong here, they're still going to find that's not going to bother them. They're still going to find another way to infiltrate and to get in. Look at this, Jose Padilla. I hate to you know beat a drum here, but here's an American, born and bred in America, raised on the streets of Chicago, and he was recruited. That's how they'll do it.
 
 [02:45:55] Art Bell:  
 First-time caller line, you're on the air with Candice DeLong. Good morning. Hello.

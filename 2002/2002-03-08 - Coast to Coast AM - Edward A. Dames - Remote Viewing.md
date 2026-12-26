@@ -888,7 +888,7 @@ We're being cloyed. We're becoming hardened and inured to.
 Oh, you were right when I said I wouldn't. When you said I wouldn't like it, you were right.
 
 [01:10:33] Edward A. Dames:  
-Yeah, and that's how we're. That's how the system out there looks at us and wants to show us that way. Not. It doesn't land on the White House lawn and say you guys are butchers. It uses these physical metaphors and allegories this way, and and there's many more of them that are out there in terms of phenomenology and enigma, and I think it's best. In let's say 2500 years ago, it's written in the Bible about Enoch, whose eyes were anointed by angels, and Enoch was allowed to see into the future and saw everything, saw the wars and the horror of what the things that mankind inflicts upon his fellow man, and and was able to tolerate that, except for one thing that he was not able to tolerate. Enoch said, "Please don't show me any more. I can't stand this. In fact, I won't be able to live another day, unless you, the angels or or God, whoever anointed his eyes, shows him a point." There's one thing that Enoch couldn't couldn't stand. He saw the earth in agony, and Enoch says, "You must show me a time when the earth will no longer be in agony." And so this God said, "Okay, take a look at this." Enoch said, "Okay, now I can go back to work." So it wasn't the war and the horror of that. Is what that it was the horror and and the agony that this man was feeling that he could that he he could not feel if his eyes were not anointed that the earth was undergoing this kind of agony.
+Yeah, and that's how we're. That's how the system out there looks at us and wants to show us that way. Not. It doesn't land on the White House lawn and say you guys are butchers. It uses these physical metaphors and allegories this way, and and there's many more of them that are out there in terms of phenomenology and enigma, and I think it's best. In let's say 2500 years ago, it's written in the Bible about Enoch, whose eyes were anointed by angels, and Enoch was allowed to see into the future and saw everything, saw the wars and the horror of what the things that mankind inflicts upon his fellow man, and and was able to tolerate that, except for one thing that he was not able to tolerate. Enoch said, "Please don't show me any more. I can't stand this. In fact, I won't be able to live another day, unless you, the angels or or God, whoever anointed his eyes, shows him a point." There's one thing that Enoch couldn't couldn't stand. He saw the earth in agony, and Enoch says, "You must show me a time when the earth will no longer be in agony." And so this God said, "Okay, take a look at this." Enoch said, "Okay, now I can go back to work." So it wasn't the war and the horror of that. Is what that it was the horror and the agony that this man was feeling that he could that he he could not feel if his eyes were not anointed that the earth was undergoing this kind of agony.
 
 [01:12:01] Art Bell:  
 And you ask me why I might not want to look ahead. All right, we got a lot to cover, Ed. I'm going to be thinking a long time about what you just said about cattle mutilations. Mark Hazlewood and many others have, going back to Sitchin and others, have always talked about a tenth planet. This is going to be another task if you don't have anything to tell me on it right now.
@@ -1381,7 +1381,7 @@ Oh no no, it's a it's not an experiment, it's a demonstration in case you needed
 What were you proposing to do to my clock? Let me just ask that.
 
 [01:52:20] Edward A. Dames:  
-Well, mine, the psychokinetic effect, sort of a big PK party on the air, and and your clock would be the recipient of this. would be to turn all your listening audience's attention to the magnet in the clock, because the psychokinetic effect is is is very influential in magnetic fields. There's what I call a pre-quantum field, and just just below the magnetic field, there's an effect. And everybody's mind that turn if everyone turned their attention, if for instance to your clock when I said go,
+Well, mine, the psychokinetic effect, sort of a big PK party on the air, and your clock would be the recipient of this. would be to turn all your listening audience's attention to the magnet in the clock, because the psychokinetic effect is is is very influential in magnetic fields. There's what I call a pre-quantum field, and just just below the magnetic field, there's an effect. And everybody's mind that turn if everyone turned their attention, if for instance to your clock when I said go,
 
 [01:52:57] Art Bell:  
 Yes,
@@ -1741,7 +1741,7 @@ Yes, Major Dames. Yes.
 Fire away.
 
 [02:18:29] Caller 9:  
-Yes. The question I have, I believe myself to be clairvoyant. I'm a 25-year police officer, and I've had a real strange thing happen to me within the last five years. You familiar with mercury lights and how they come on at dusk and and and of course go off when the sun comes up.
+Yes. The question I have, I believe myself to be clairvoyant. I'm a 25-year police officer, and I've had a real strange thing happen to me within the last five years. You familiar with mercury lights and how they come on at dusk and of course go off when the sun comes up.
 
 [02:18:47] Edward A. Dames:  
 Yeah. So when you get near them, they go off and they turn back on, right?
@@ -2211,7 +2211,7 @@ We can give what we do in our projects is we run controls. For instance, I have 
 All right, well Ed, we're coming to the end of it once again. Always absolutely fascinating tonight, definitely no exception. What a pleasure to have you on the air.
 
 [02:40:26] Edward A. Dames:  
-Pleasure is mine. I'm glad your back's going to get better, and and I'm glad we had the opportunity to do that.
+Pleasure is mine. I'm glad your back's going to get better, and I'm glad we had the opportunity to do that.
 
 [02:40:31] Art Bell:  
 All right, well you've got. I hope you've been making notes because we've been onto several very interesting things that we'll definitely make up the next program.

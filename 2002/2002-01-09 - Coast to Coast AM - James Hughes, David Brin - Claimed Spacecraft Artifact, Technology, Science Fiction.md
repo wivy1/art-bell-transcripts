@@ -1344,7 +1344,7 @@ I don't know. How do you know they won't be great entrepreneurs? Or you balance 
 Well, I'm just sort of presuming the obvious that they would they'd be really ecologically concerned, so they'd tend toward the Democrats. And Republicans would never let them have the vote because they'd know exactly where that vote was going to go.
 
 [01:17:43] David Brin:  
-Well, you know, they're making assumptions about that. People made the same assumptions about Catholics and and Hispanics.
+Well, you know, they're making assumptions about that. People made the same assumptions about Catholics and Hispanics.
 
 [01:17:49] Art Bell:  
 Yeah, that's a good point.

@@ -1559,7 +1559,7 @@ Well, the problem was that there were heresies in those days, and they often wou
 Okay, Father Amy Melinda Wilson. You know what? I just read read her whole name, and so now I'm not going to be able to do the the the. Well, yes, I will. What the heck? Amy says the guest had me until he started talking about women in the roles. Women have been priests in shamanic religions for thousands of years, and even God is female in many of them because she's the creator and giver of life. How dare him be so sexist?
 
 [01:45:48] Rama P. Coomaraswamy:  
-Well, first of all, I'm not sexist. I have the greatest respect for women, and I mean, I think they're absolutely wonderful. Even though I am a celibate Catholic priest, I happen to have been married for some almost getting on to 60 years, and not quite. And I have great great grandchildren, so I have nothing but the greatest respect for my wife. And I look back at my daughter in law and who has four children, and I am amazed at the virtues that she shows in the way of patience and and and love. I mean, this is a not a sexist attitude on my part.
+Well, first of all, I'm not sexist. I have the greatest respect for women, and I mean, I think they're absolutely wonderful. Even though I am a celibate Catholic priest, I happen to have been married for some almost getting on to 60 years, and not quite. And I have great great grandchildren, so I have nothing but the greatest respect for my wife. And I look back at my daughter in law and who has four children, and I am amazed at the virtues that she shows in the way of patience and love. I mean, this is a not a sexist attitude on my part.
 
 [01:46:44] Art Bell:  
 Okay, some view it though as sexist on the church's part, as you well know.

@@ -1295,7 +1295,7 @@ Well, you know, you bet where your heart is.
 Well, yeah, but a lot of times that's a lousy bet. I tried that with the NFL, and I bet the teams I love. You know, I love the Raiders, I love the Chargers, and these bets, boy, you lose them all the time, Bruce.
 
 [01:39:32] Bruce Moen:  
-And maybe in losing, we can still learn more about what it means to experience and express unconditional love to an ever greater degree. And and and aside from that, yeah, we may blow our physical world to bits, but we are more than our physical bodies, in my opinion.
+And maybe in losing, we can still learn more about what it means to experience and express unconditional love to an ever greater degree. And aside from that, yeah, we may blow our physical world to bits, but we are more than our physical bodies, in my opinion.
 
 [01:39:55] Art Bell:  
 Yeah, that's an interesting road to go down for a second. What? Of course, you've had conversations with the dead, so I was about to ask you what makes you. What is your understanding of the nature of our soul?

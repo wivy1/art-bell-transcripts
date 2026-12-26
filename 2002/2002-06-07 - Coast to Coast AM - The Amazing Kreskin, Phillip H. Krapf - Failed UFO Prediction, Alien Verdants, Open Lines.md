@@ -83,7 +83,7 @@ Let's. You sent me a press release today, or your people did.
 Yeah.
 
 [00:09:42] Art Bell:  
-You know, your people originally contacted me to get on there, and that's fine. And and then today I got this press release, and what the press release says in part, quoting you, "My original intention was to demonstrate a scenario how an enemy possessing the same skill and abilities as myself might create a mass happening on an even larger scale and over a much greater territorial area," said Kreskin. Now, so in other words, your original intention was deception.
+You know, your people originally contacted me to get on there, and that's fine. And then today I got this press release, and what the press release says in part, quoting you, "My original intention was to demonstrate a scenario how an enemy possessing the same skill and abilities as myself might create a mass happening on an even larger scale and over a much greater territorial area," said Kreskin. Now, so in other words, your original intention was deception.
 
 [00:10:12] The Amazing Kreskin:  
 My original intention was using psychological persuasion to show how.
@@ -2285,7 +2285,7 @@ Of course, she even met my father.
 And of course, all of this. Yeah, I'm sure they just sat there. They knew all this, so they just sat there and their jaws hit their chests, huh?
 
 [02:19:18] Caller 21 (Andre):  
-Yeah, and and my mother said, "Well, how do you know? How did you know this?" I said, "Well, I was I was there. I saw you."
+Yeah, and my mother said, "Well, how do you know? How did you know this?" I said, "Well, I was I was there. I saw you."
 
 [02:19:24] Art Bell:  
 How did they react to all this?

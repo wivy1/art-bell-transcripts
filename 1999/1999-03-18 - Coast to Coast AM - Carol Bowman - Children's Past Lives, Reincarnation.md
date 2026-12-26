@@ -2369,7 +2369,7 @@ Yeah. Anyway, I was listening to your guest earlier tonight, and it was very int
 Wow!
 
 [03:14:31] Caller 22 (Mike):  
-And, and what had happened was I was being ordered by my grandfather to take her, and I was just a child at the time, and I refused, and he said that I was killing the house, and I told them that the house was already dead, and I woke up, and when I told my wife about this, she dug out her history books and stuff, and it turned out that this same situation happened in Japan, like in 700, the year 700, and it was very intriguing.
+And what had happened was I was being ordered by my grandfather to take her, and I was just a child at the time, and I refused, and he said that I was killing the house, and I told them that the house was already dead, and I woke up, and when I told my wife about this, she dug out her history books and stuff, and it turned out that this same situation happened in Japan, like in 700, the year 700, and it was very intriguing.
 
 [03:15:05] Art Bell:  
 Indeed, I appreciate the call, sir. Thank you. There are more stories like that than you would imagine. There really are, and people don't tell them because, oh, I don't know, because I guess they're afraid they will offend somebody's religious sensibilities somehow or another, or they'll be thought of as a crackpot. But if you don't treat people that way, it's amazing how the stories flow, isn't it? International line, you're on the air. Hi.

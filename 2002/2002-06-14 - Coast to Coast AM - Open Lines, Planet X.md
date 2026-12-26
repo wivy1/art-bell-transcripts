@@ -1831,7 +1831,7 @@ Well, we're looking at with my family, and unfortunately, everyone in our family
 Yeah. You know, the whole subject of this thing might be nuts.
 
 [01:52:04] Caller 25 (Mary):  
-Right. And and my daughters, I've got one like nineteen and one twenty-three, and they're thinking, "Oh, mom, you and dad, y'all are so crazy." But I worked out at NASA for two and a half years, and anyone that works for, I guess, a government agency.
+Right. And my daughters, I've got one like nineteen and one twenty-three, and they're thinking, "Oh, mom, you and dad, y'all are so crazy." But I worked out at NASA for two and a half years, and anyone that works for, I guess, a government agency.
 
 [01:52:18] Art Bell:  
 Excuse me. Did you say I worked for NASA?

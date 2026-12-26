@@ -1017,7 +1017,7 @@ Maybe somebody knows something more than I do.
 God, it's so easy to read between your careful lines. Regarding what you believe and what you think, I mean, you're obviously very suspicious about what's going on, aren't you?
 
 [01:37:39] Ronald Klatz:  
-Well, we we live in we live in dangerous times, Art, and it doesn't make me feel comfortable. And and and I just wonder if it really needs to be that way. And certainly, there's no clear answers out there, and you know, so all you're left with is speculation. But you know, signs point towards not as rosy and as promising a future as we could expect as as you know as as as I thought the world would be just you know five years ago.
+Well, we we live in we live in dangerous times, Art, and it doesn't make me feel comfortable. And I just wonder if it really needs to be that way. And certainly, there's no clear answers out there, and you know, so all you're left with is speculation. But you know, signs point towards not as rosy and as promising a future as we could expect as as you know as as as I thought the world would be just you know five years ago.
 
 [01:38:15] Art Bell:  
 Would you travel to Africa now?

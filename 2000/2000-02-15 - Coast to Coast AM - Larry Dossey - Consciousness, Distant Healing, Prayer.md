@@ -96,7 +96,7 @@ That's right.
 And so what we need is a comprehensive model that doesn't force us to deny our own experience, such as your experience you just described, and also the data from actual experiments, which I hope we can talk about.
 
 [00:15:12] Art Bell:  
-I hope we can. Well, we definitely can. All right. Our own, our consciousness, as we generally describe it, depends on space and time having certain laws that are repeatable and scientific, and and time being a linear thing that we can measure. We have clocks. We look at it. Time passes. We get old. We die, and so forth and so on. A linear time scale. But in the non-localized area of the mind, this same linear time isn't-it isn't the same, is it?
+I hope we can. Well, we definitely can. All right. Our own, our consciousness, as we generally describe it, depends on space and time having certain laws that are repeatable and scientific, and time being a linear thing that we can measure. We have clocks. We look at it. Time passes. We get old. We die, and so forth and so on. A linear time scale. But in the non-localized area of the mind, this same linear time isn't-it isn't the same, is it?
 
 [00:15:50] Larry Dossey:  
 No, it isn't. The experience of it is totally different. I suppose the commonest experience that people have of this non-linear, non-local aspect of space and time is during dreams. For example, during dreams, there's the sense that things take place. I mean, we have dream events, but there's no sense that time is going anywhere. This is completely unlike the sense of flowing time that dominates waking experience. And this is viewed, of course, as a kind of a bogus experience of time as not real and so on. But there are other areas of the world where where people dwell very comfortably with this non-local, non-linear, non-flowing sense of time. If you get past the Suez Canal, it's not difficult to, you know, traveling eastward to find culture after culture where they believe that that view of time is the real one, and that the one we experience in our waking life is the illusion.
@@ -451,7 +451,7 @@ Then, what does that say about the nature of time? If there could be interventio
 [00:51:46] Larry Dossey:  
 What it means, in my judgment, is that time for this factor of the consciousness is not absolute; it's entirely relative. It is not linear and unidirectional. Time may be absolute and linear for that atomic clock you were describing earlier in the program, but for this aspect of the mind, timelessness, not time, is the premier factor.
 
-Let me give you an example of how this was made real to me in my practice. This way of knowing in which people can acquire information outside the senses and bring it back in ways that may make them help them make smart decisions about their health. I had a patient who came into my office one morning, and she said, "I need your help. I'm scared to death." She said, "Last night I had a dream in which I saw three little white spots on my left ovary," and she said, "I'm afraid that that means cancer." This woman's examination was normal, so we decided to do a sonogram for pelvis. So I took her back and introduced her to the radiologist, and she made the mistake of telling him her dream, and he wasn't exactly into dreams, and and he ridiculed her.
+Let me give you an example of how this was made real to me in my practice. This way of knowing in which people can acquire information outside the senses and bring it back in ways that may make them help them make smart decisions about their health. I had a patient who came into my office one morning, and she said, "I need your help. I'm scared to death." She said, "Last night I had a dream in which I saw three little white spots on my left ovary," and she said, "I'm afraid that that means cancer." This woman's examination was normal, so we decided to do a sonogram for pelvis. So I took her back and introduced her to the radiologist, and she made the mistake of telling him her dream, and he wasn't exactly into dreams, and he ridiculed her.
 
 [00:53:04] Art Bell:  
 Right.
@@ -873,7 +873,7 @@ Yes, I did.
 And so there you are, wildcard line. You're on the air with Dr. Larry Dossey. Hi.
 
 [01:26:38] Caller 2:  
-Hi. Yes. Good evening to both of you and to the good Dr. Larry Dossey. Hi. And by the way, Art, it's hormones, not hormones. I keep hearing you advertise hormones. H A R. Anyhow, I'm calling. I'm going to make a quick comment about Matthew Alper, who you talk about a lot. I don't give him two figs for what he says about having to protect ourselves, and we have to invent a god, and so on. You would not have small children, pets going around, ghost figures, and and and you would just not have people who would be responding in the way that Larry Dossey's experiments that he talks about, people who are semi-conscious, don't even know they're being prayed about, prayed for, having these healings.
+Hi. Yes. Good evening to both of you and to the good Dr. Larry Dossey. Hi. And by the way, Art, it's hormones, not hormones. I keep hearing you advertise hormones. H A R. Anyhow, I'm calling. I'm going to make a quick comment about Matthew Alper, who you talk about a lot. I don't give him two figs for what he says about having to protect ourselves, and we have to invent a god, and so on. You would not have small children, pets going around, ghost figures, and you would just not have people who would be responding in the way that Larry Dossey's experiments that he talks about, people who are semi-conscious, don't even know they're being prayed about, prayed for, having these healings.
 
 [01:27:25] Art Bell:  
 Well, dear lady, that's why I'm having the good doctor on after
@@ -2326,7 +2326,7 @@ And where's the young bucks that are out bringing home the bacon? You know, they
 That's right.
 
 [02:40:57] Caller 26:  
-You know, and you go on with this concept here, you know, how the guys who had a better concept about death weren't as depressed as much, so they were better providers and and and better breeders, you know.
+You know, and you go on with this concept here, you know, how the guys who had a better concept about death weren't as depressed as much, so they were better providers and better breeders, you know.
 
 [02:41:12] Art Bell:  
 Listen, before we go any further down this trail, which we shouldn't anyway. The show is over. Tell everybody out there good night.

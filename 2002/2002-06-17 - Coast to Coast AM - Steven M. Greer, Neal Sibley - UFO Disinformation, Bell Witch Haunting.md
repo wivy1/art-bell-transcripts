@@ -1952,7 +1952,7 @@ No, no, it it didn't come.
 That's the way you're supposed to get it.
 
 [02:27:37] Neal Sibley:  
-But you know, I was also... I reached a point where I was very cautious. I knew. You know, I didn't. I didn't compromise. I was constantly being pulled by Hollywood to compromise the story, the biblical elements, and and I basically told them, "You people don't have enough money." Okay, it's going to be the way it is.
+But you know, I was also... I reached a point where I was very cautious. I knew. You know, I didn't. I didn't compromise. I was constantly being pulled by Hollywood to compromise the story, the biblical elements, and I basically told them, "You people don't have enough money." Okay, it's going to be the way it is.
 
 [02:27:58] Art Bell:  
 You were told it had to be that way.

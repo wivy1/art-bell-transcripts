@@ -1251,7 +1251,7 @@ That's fascinating. So, no, we don't. Do you? Was honestly was a response.
 I'm that's paraphrasing it, but that's certainly what was relayed to me.
 
 [01:12:59] Art Bell:  
-I don't think so. Having seen it personally, I do believe that the odds are very heavily that it was an extraterrestrial craft. And and by the way, the newspaper reports with regard to the object that I saw, Nick, came out. Oh, I don't know, about a week later in our newspaper. Many people, not just myself and my wife, had seen this, but many people here in the valley, and they contacted the military. And and the military's response was really funny. They the newspaper article said, "yes. The military said there had been a secret mission which may have overflown the Pahrump Valley where I live here, and that the aircraft involved was a C-130.
+I don't think so. Having seen it personally, I do believe that the odds are very heavily that it was an extraterrestrial craft. And by the way, the newspaper reports with regard to the object that I saw, Nick, came out. Oh, I don't know, about a week later in our newspaper. Many people, not just myself and my wife, had seen this, but many people here in the valley, and they contacted the military. And the military's response was really funny. They the newspaper article said, "yes. The military said there had been a secret mission which may have overflown the Pahrump Valley where I live here, and that the aircraft involved was a C-130.
 
 [01:13:39] Nick Pope:  
 Yeah.

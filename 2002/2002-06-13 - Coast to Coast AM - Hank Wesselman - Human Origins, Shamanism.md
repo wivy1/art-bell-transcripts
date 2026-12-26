@@ -1510,7 +1510,7 @@ Oh brother, oh brother. Yep. You are describing what thousands of people have no
 That's it.
 
 [01:33:15] Art Bell:  
-And and you know this has led to a lot of speculation on this program about vibration and frequency, and the fact that we may be beginning as a human race to evolve in some way, in some way our vibrational level is changing, and we're beginning to see occasionally into a new spectrum, and more and more into that new spectrum, something is perhaps evolution is underway.
+And you know this has led to a lot of speculation on this program about vibration and frequency, and the fact that we may be beginning as a human race to evolve in some way, in some way our vibrational level is changing, and we're beginning to see occasionally into a new spectrum, and more and more into that new spectrum, something is perhaps evolution is underway.
 
 [01:33:48] Hank Wesselman:  
 Now we're getting into the evolutionary sleepers. You see,
@@ -1546,7 +1546,7 @@ Uh huh.
 But those individuals who have experienced them, you know, whether through hallucinogens or through physiological or psychological or social techniques, they really stand before us as markers, as signposts, as prototypes in a way of what humankind may actually become when the whole population wakes up and makes the jump. And when I say making the jump, what I'm really talking about here is crossing an evolutionary threshold and becoming a new species.
 
 [01:35:17] Art Bell:  
-Yes. Well, here's an interesting question for you, Professor. Think about this. That's one evolutionary track that I think you're dead right about. But there is another underway as well, and there's a kind of a race going on right now. And you know, we have element 92. We have the atomic bomb. We have biological poisons that just could take everybody out. We have environmental erosion that could make it untenable for the human race to live on Earth if it keeps up. We have all these other negative things racing along, and it's like a race between that and what you're talking about. And you've got to wonder: Will we evolve and and and rise above it all first, or will we blow ourselves to smithereens first?
+Yes. Well, here's an interesting question for you, Professor. Think about this. That's one evolutionary track that I think you're dead right about. But there is another underway as well, and there's a kind of a race going on right now. And you know, we have element 92. We have the atomic bomb. We have biological poisons that just could take everybody out. We have environmental erosion that could make it untenable for the human race to live on Earth if it keeps up. We have all these other negative things racing along, and it's like a race between that and what you're talking about. And you've got to wonder: Will we evolve and rise above it all first, or will we blow ourselves to smithereens first?
 
 [01:36:10] Hank Wesselman:  
 That's a good question.

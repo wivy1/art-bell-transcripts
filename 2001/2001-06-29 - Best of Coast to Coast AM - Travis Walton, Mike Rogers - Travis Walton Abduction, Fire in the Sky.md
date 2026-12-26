@@ -686,7 +686,7 @@ Well, there were people who thought that almost immediately. In fact, you know, 
 Right.
 
 [00:38:29] Mike Rogers:  
-This was another composite character. In reality, there were two brothers. One's name is Dwayne, and the other's name is Don. And Dan was a name in between, combined the two brothers together. In reality, one brother was very supportive because he believed this because he had had an experience himself a few years before that, where he had seen something fairly close range in the woods while he was hunting. The other brother was totally the opposite. He was hot, mad. He was certain that that foul play was involved. That his brother had been murdered, and there were some confrontations between him, and and us, the crew.
+This was another composite character. In reality, there were two brothers. One's name is Dwayne, and the other's name is Don. And Dan was a name in between, combined the two brothers together. In reality, one brother was very supportive because he believed this because he had had an experience himself a few years before that, where he had seen something fairly close range in the woods while he was hunting. The other brother was totally the opposite. He was hot, mad. He was certain that that foul play was involved. That his brother had been murdered, and there were some confrontations between him, and us, the crew.
 
 [00:39:12] Art Bell:  
 Well, I'm sorry to say it, but I can I I have sympathy with that. I mean, if somebody, by the way, you too. I've seen a craft myself, so I have a lot of sympathy with the story you're telling. But if you came back with a story that sorry, your brother's gone, may may be dead. We saw him hit. He looked like he was dead, and it was aliens. You know that story's not going to go down real easily.
@@ -1698,7 +1698,7 @@ Yeah.
 Well, you're both-
 
 [01:38:59] Travis Walton:  
-You know, and and a lot of people here in the town, you know, over the years, it's grown more and more in favor of it because, as one theory after another just sort of fades away, I mean, the evidence against it comes forward, you know, people are faced forced to face the facts, and and you know, belief has grown.
+You know, and and a lot of people here in the town, you know, over the years, it's grown more and more in favor of it because, as one theory after another just sort of fades away, I mean, the evidence against it comes forward, you know, people are faced forced to face the facts, and you know, belief has grown.
 
 [01:39:20] Art Bell:  
 Well, I imagine it would, particularly with the latest lie detector tests.
@@ -2469,7 +2469,7 @@ And so I resolved to not tamper with that anymore. I went to see if I could open
 Where am I? Who the hell are you?
 
 [02:34:43] Travis Walton:  
-Yeah, where? Yeah, sure. What are these things in here? You know, get me out of here, kind of a basically. It was just babbling, really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me, or maybe couldn't speak because of that. So when he wanted to take me with him and and and took me by the arm and led me out of there, I went with him. You know, I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, I, you know, take to be some kind of an airlock thing, to the left, and when we got outside of that, at this point, we were inside of a large room, a huge domed, curved ceiling room. It was very much easier to breathe outside there. The air was much fresher and cooler, and the light was brighter, and it was a lot like sunlight in a way.
+Yeah, where? Yeah, sure. What are these things in here? You know, get me out of here, kind of a basically. It was just babbling, really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me, or maybe couldn't speak because of that. So when he wanted to take me with him and took me by the arm and led me out of there, I went with him. You know, I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, I, you know, take to be some kind of an airlock thing, to the left, and when we got outside of that, at this point, we were inside of a large room, a huge domed, curved ceiling room. It was very much easier to breathe outside there. The air was much fresher and cooler, and the light was brighter, and it was a lot like sunlight in a way.
 
 Anyway, he took me down the ramp onto floor below, and I tried to look around because there were other craft, disc-shaped object, large ones inside of here that were sort of different than the one we came out of. But he just hurried me on out of this room, and you know while we were moving quickly, I didn't. I keep trying to ask questions, but he took me down this hallway, out out of this room, down a hallway to another room, and there were some people in there who looked. They were dressed like him,
 
@@ -2477,7 +2477,7 @@ Anyway, he took me down the ramp onto floor below, and I tried to look around be
 Right?
 
 [02:36:41] Travis Walton:  
-Basically human-looking people. He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. But they didn't answer me and they started taking me over towards this table, and they started putting me up on this table. And I was starting to, you know, have second thoughts about was that had I been rescued? You know, they weren't answering my questions, and I was. Their silence was very, very upsetting, you know. So I started to resist, and and and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table, although I did able I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
+Basically human-looking people. He sat me in the chair and went on out the door on the other side. They came over to me and I started, you know, asking them all these questions again, thinking, you know, that since they didn't have helmets on, that maybe they could hear me and would be able to speak to me. But they didn't answer me and they started taking me over towards this table, and they started putting me up on this table. And I was starting to, you know, have second thoughts about was that had I been rescued? You know, they weren't answering my questions, and I was. Their silence was very, very upsetting, you know. So I started to resist, and there was just too many of them, and I was still very weak, and they didn't have too much trouble putting me down onto this table, although I did able I was able to get my hand free. They put this mask over my face, and I almost was able to pull it away before I blacked out and just lost consciousness.
 
 [02:37:46] Art Bell:  
 So there was some kind of anesthetic,

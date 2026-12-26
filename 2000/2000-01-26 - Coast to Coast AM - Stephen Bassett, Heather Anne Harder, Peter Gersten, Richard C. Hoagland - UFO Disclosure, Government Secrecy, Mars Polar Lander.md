@@ -1493,7 +1493,7 @@ First of all, we don't know anything about how UHF would duct or propagate on Ma
 No,
 
 [02:14:36] Art Bell:  
-I never do. No, no, no, no. But wouldn't they make the assumption with a lander lost that it might have come down at some or any other site with an atmospheric problem? It could have literally come down anywhere. So, wouldn't they be testing and and commanding and listening?
+I never do. No, no, no, no. But wouldn't they make the assumption with a lander lost that it might have come down at some or any other site with an atmospheric problem? It could have literally come down anywhere. So, wouldn't they be testing and commanding and listening?
 
 [02:14:53] Richard C. Hoagland:  
 No, no, no, because of that red corridor. In other words, the Newton's laws being what they are, and the trajectory calculations being what they were that morning, they had a very narrow ellipse of where they knew it came down. In other words, if it was following the stated mission flight plan, it had to be within that very narrow ellipse that was marked on all the maps that we've seen all over television.
@@ -2097,7 +2097,7 @@ So if you want, if you're an amateur radio astronomer, you can find everything y
 Four thirty seven point one. Oh yes, that's different.
 
 [02:47:50] Richard C. Hoagland:  
-And and they involved amateurs in the early relay test back in '96. And there's a whole listing there in QSO did something or QSL.
+And they involved amateurs in the early relay test back in '96. And there's a whole listing there in QSO did something or QSL.
 
 [02:47:58] Art Bell:  
 Sure, I can listen to that with high gain. Okay. All right. Listen, Richard. Here's some hard questions.

@@ -1307,7 +1307,7 @@ Well, it's not specifically. The name of the book is The Mysterious North Shore,
 Okay.
 
 [01:44:17] Caller 31 (Bill):  
-But anyway, it's not the only thing. I'm covering all kinds of phenomenon, but this one is so big, and and and the more that we go into it, there's so much information here, and so many sightings up here, and so many reports. And we talked to a deputy sheriff tonight that was willing to go on the record, give his name, as seeing something as big as a jet airliner, you know, right over his head back in the '70s, and that changed his life, you know.
+But anyway, it's not the only thing. I'm covering all kinds of phenomenon, but this one is so big, and the more that we go into it, there's so much information here, and so many sightings up here, and so many reports. And we talked to a deputy sheriff tonight that was willing to go on the record, give his name, as seeing something as big as a jet airliner, you know, right over his head back in the '70s, and that changed his life, you know.
 
 [01:44:43] Art Bell:  
 Yeah, it's been pretty. It's been pretty quiet, with the exception of South America, where there's been all kinds of things going on. Your area has been a hotspot for quite a while now. No question about it.
@@ -1538,7 +1538,7 @@ Got it. No, that's a good prediction. That's right along the lines of the kind o
 Yeah, good. Okay. And happy New Year to you and your wife.
 
 [02:00:09] Art Bell:  
-And and a very happy New Year to you. I wish now. Of course, I'm going to be here on the air on New Year's Eve. I kind of wish I would have the opportunity to take Airyn into Las Vegas and see the madness, the wildness that goes on in Las Vegas on New Year's Eve. But instead, we will be here with all of you. It should be quite a night indeed. All right. East of the Rockies is Dottie in Missouri.
+And a very happy New Year to you. I wish now. Of course, I'm going to be here on the air on New Year's Eve. I kind of wish I would have the opportunity to take Airyn into Las Vegas and see the madness, the wildness that goes on in Las Vegas on New Year's Eve. But instead, we will be here with all of you. It should be quite a night indeed. All right. East of the Rockies is Dottie in Missouri.
 
 [02:00:37] Caller 36 (Dottie):  
 Hi, Art.

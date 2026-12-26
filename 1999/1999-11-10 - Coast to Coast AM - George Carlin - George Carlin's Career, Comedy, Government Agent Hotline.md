@@ -1672,7 +1672,7 @@ Well, I drive home from here every time I leave here, and I leave here four or f
 Have you ever seen anything in that great sky that you cannot explain?
 
 [01:57:32] George Carlin:  
-No, you know, I'm a little disappointed in what we'll call the world of the paranormal or or the extra normal or whatever is a proper way to phrase it. I kind of root for and I wish for a sighting, a visitation, an experience of a ghost or an afterlife or a previous life or something. I've never had any of them. I have a fairly good intellect and I'm very open to these things. I have my skepticism. I have that part. I do respect science and and you know, repeatable scientific experiments.
+No, you know, I'm a little disappointed in what we'll call the world of the paranormal or or the extra normal or whatever is a proper way to phrase it. I kind of root for and I wish for a sighting, a visitation, an experience of a ghost or an afterlife or a previous life or something. I've never had any of them. I have a fairly good intellect and I'm very open to these things. I have my skepticism. I have that part. I do respect science and you know, repeatable scientific experiments.
 
 [01:58:06] Art Bell:  
 Are you really open to these things, though, or are you more of a control freak?

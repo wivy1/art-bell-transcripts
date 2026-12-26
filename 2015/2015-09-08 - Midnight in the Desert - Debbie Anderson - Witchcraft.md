@@ -1097,7 +1097,7 @@ All right, but here's the problem with reincarnation. Since nobody has seemingly
 I would say that I disagree with you on not remembering a previous life, at least parts of it. When I met Fred, as far as I knew, that was the first time I'd ever laid eyes on him in this lifetime. But I knew him, and I there is no question in my mind, but that we have been together for many, many lifetimes.
 
 [01:19:37] Art Bell:  
-I shouldn't laugh at that. I just recently saw a movie and I can't remember the name. I can't remember that it was about eyes and reincarnation. And if you haven't seen it, the name will occur to me, or I will look it up. But it was absolutely an astounding, astounding movie. So I'll get you the name, and and I think you'd be very interested. In the meantime, somebody named Maple is here on Skype. Hello,
+I shouldn't laugh at that. I just recently saw a movie and I can't remember the name. I can't remember that it was about eyes and reincarnation. And if you haven't seen it, the name will occur to me, or I will look it up. But it was absolutely an astounding, astounding movie. So I'll get you the name, and I think you'd be very interested. In the meantime, somebody named Maple is here on Skype. Hello,
 
 [01:20:10] Caller 5 (Maple):  
 Hello, Art. Can you hear me?

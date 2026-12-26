@@ -685,7 +685,7 @@ Because most of the time we're dealing with a body that is in a homogeneous terr
 Mm.
 
 [00:53:15] Edward A. Dames:  
-Far from the madding crowd, and there are very few terrain features that allow us to get a grasp on where we are. Now, when if we were in the bounty hunting business, and let's say we go to America's Most Wanted and we take a photo of a criminal, that's a cakewalk. That is a cakewalk because it takes us just a little while to pinpoint the general location of someone, and then we can send a team on the ground, armed or not. And we have that we have a bounty hunting team that we can work with. Send them to the on the ground, and they can go to the place. Let's say, for instance, in the Chandra Levy case, we were looking for a criminal who has a face is on a wanted poster? We send the team to a restaurant. It's a simple matter of walking in and and and holding the wanted poster up to see if anybody in that place looks like that. In the case of Chandra Levy's murderer, we're going to have to sketch the face and make sure we've got the right restaurant. And then we don't have 100% proof. We've got to get the police next to us and point out who we're saying is the killer and hope that they have interviewed this person before or something like that.
+Far from the madding crowd, and there are very few terrain features that allow us to get a grasp on where we are. Now, when if we were in the bounty hunting business, and let's say we go to America's Most Wanted and we take a photo of a criminal, that's a cakewalk. That is a cakewalk because it takes us just a little while to pinpoint the general location of someone, and then we can send a team on the ground, armed or not. And we have that we have a bounty hunting team that we can work with. Send them to the on the ground, and they can go to the place. Let's say, for instance, in the Chandra Levy case, we were looking for a criminal who has a face is on a wanted poster? We send the team to a restaurant. It's a simple matter of walking in and holding the wanted poster up to see if anybody in that place looks like that. In the case of Chandra Levy's murderer, we're going to have to sketch the face and make sure we've got the right restaurant. And then we don't have 100% proof. We've got to get the police next to us and point out who we're saying is the killer and hope that they have interviewed this person before or something like that.
 
 [00:54:30] Art Bell:  
 If we assume that Chandra Levy's body was and has always been exactly where they found it, there in the park, how would you get a miss that would show the Potomac and a bridge and water, as opposed to greenery and solid earth and park?
@@ -919,7 +919,7 @@ Now now now remember, this what the hypothesis that I'm giving you is secret. Th
 Yeah, of course.
 
 [01:09:54] Edward A. Dames:  
-So the scenario I'm suggesting to you would be very secret. We would do it, and and and it would just happen, and Pakistan would lose all its queen off the chessboard in one fell swoop. But that's a better scenario. That's a better situation. And in fact, I'm submitting to you that that is probably going to be what would happen if they start arming and fueling those missiles. That's a whole lot better situation than any other situation, including Kashmir being overrun.
+So the scenario I'm suggesting to you would be very secret. We would do it, and it would just happen, and Pakistan would lose all its queen off the chessboard in one fell swoop. But that's a better scenario. That's a better situation. And in fact, I'm submitting to you that that is probably going to be what would happen if they start arming and fueling those missiles. That's a whole lot better situation than any other situation, including Kashmir being overrun.
 
 [01:10:24] Art Bell:  
 You know, I look at the news, and you hear troops are withdrawing. Then you hear another country's troops are advancing, and I don't really trust any of the news I'm getting out of there right now. I don't have a clue, but certainly when they step in and say time for Americans to leave, I know for sure when they step in and say here's aircraft, Americans are ordered to leave, then flag's about to go up.
@@ -1177,7 +1177,7 @@ Know it is wild.
 And and you know it really does seem possible that's way it could have been done. I never thought about it.
 
 [01:27:44] Edward A. Dames:  
-If you look at those devices and the photographs, those are a lot of those are electric pumps and gearboxes, and the guy built them himself. He was a mechanical genius, and and and the method itself was ingenious. And of course, there's no water, so it reminds me of the Sherlock Holmes episode, the icicle murder, where the murder weapon was an icicle.
+If you look at those devices and the photographs, those are a lot of those are electric pumps and gearboxes, and the guy built them himself. He was a mechanical genius, and the method itself was ingenious. And of course, there's no water, so it reminds me of the Sherlock Holmes episode, the icicle murder, where the murder weapon was an icicle.
 
 [01:28:04] Art Bell:  
 Yes,
@@ -2168,7 +2168,7 @@ Right. Well, I appreciate your call. Thank you very much. Actually, this may be 
 It's probably be the last time, but I'm glad I could accommodate your listeners at least for once. Yeah,
 
 [02:29:39] Art Bell:  
-That's very nice. And yes, I would like to know what that creature is that I've got a picture of on the website. I'd very much like to know. And and and if you want another project, there are various MPEG videos of really, really, really good UFO sightings, and I'd sure love to know what they are. So, if you want to fool around with all of that a little bit, I'd actually very much appreciate it, Ed. Okay,
+That's very nice. And yes, I would like to know what that creature is that I've got a picture of on the website. I'd very much like to know. And if you want another project, there are various MPEG videos of really, really, really good UFO sightings, and I'd sure love to know what they are. So, if you want to fool around with all of that a little bit, I'd actually very much appreciate it, Ed. Okay,
 
 [02:30:07] Edward A. Dames:  
 We'll take a look. Again, these are advanced student sessions, and they're perfect targets for advanced students. We work normal stuff, but we also work the fun stuff too.

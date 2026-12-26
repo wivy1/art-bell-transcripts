@@ -1787,7 +1787,7 @@ It's just coming out. Your listeners can get it at a special price.
 Oh, really?
 
 [01:50:07] Kathleen A. Keating:  
-Yeah. If they want to order now, I can give them a number, and and they get it.
+Yeah. If they want to order now, I can give them a number, and they get it.
 
 [01:50:11] Art Bell:  
 Go ahead and give me a number now. We'll repeat it after the
