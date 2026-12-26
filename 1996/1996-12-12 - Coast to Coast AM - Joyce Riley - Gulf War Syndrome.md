@@ -750,7 +750,7 @@ I'd like to. I caught Joyce on your when you had her on the show last time. I wa
 That's all right. Just say what you want to say, sir.
 
 [01:24:37] Caller 6 (Matt):  
-Well, that show really got me going. I, I'd, I'd like to thank Joyce for what she's doing. Here just a couple days ago, I just I recently received her information, her tapes, and so forth in the mail, and. I just I just really want to thank her. There was a lot of information on that show that just went to the heart of a lot of things that I've been wondering about.
+Well, that show really got me going. I, I'd, I'd like to thank Joyce for what she's doing. Here just a couple days ago, I just I recently received her information, her tapes, and so forth in the mail, and I just I just really want to thank her. There was a lot of information on that show that just went to the heart of a lot of things that I've been wondering about.
 
 [01:25:01] Art Bell:  
 I'm thankful. All right, sir. Thank you very much.

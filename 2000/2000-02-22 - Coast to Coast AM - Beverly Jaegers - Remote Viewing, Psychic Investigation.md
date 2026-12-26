@@ -2954,7 +2954,7 @@ I'm calling from Las Vegas, and I really enjoyed the show. I even ordered her bo
 Yeah, that was one of those. You get done with it, and you keep thinking about it for a long time. Shows.
 
 [02:31:42] Caller 20 (Julie):  
-Yeah, I've been wanting my husband to listen to the show, but. He's kind of afraid to. To listen to that kind of stuff,
+Yeah, I've been wanting my husband to listen to the show, but he's kind of afraid to. To listen to that kind of stuff,
 
 [02:31:52] Art Bell:  
 Not a lot of people are.

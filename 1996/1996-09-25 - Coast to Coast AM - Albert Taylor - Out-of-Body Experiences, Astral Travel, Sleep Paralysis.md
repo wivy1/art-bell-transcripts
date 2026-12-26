@@ -2422,7 +2422,7 @@ Hi, this is Christy from the Tri Cities, Washington.
 Yes, Christy.
 
 [03:35:40] Caller 11 (Christy):  
-And I, when I was 16, I used to have out-of-body experiences, and with the buzzing you were talking about, I didn't really. I had that, but I also, after I left my body, I'd be like up above. I felt like, and I felt like I was spinning around really fast. I don't know what that was, and. I didn't really know a whole lot about it, but I didn't really go anywhere. I kind of went around my house and that, the simple things. And then after I read about it and I started getting into it more, I something else started happening. I would go into you know the paralysis and go beyond that, and I would go into like a dream. It wasn't like an out-of-body experience. It was more, you know, like a dream. Weird things would go on. You know, just you know how dreams are.
+And I, when I was 16, I used to have out-of-body experiences, and with the buzzing you were talking about, I didn't really. I had that, but I also, after I left my body, I'd be like up above. I felt like, and I felt like I was spinning around really fast. I don't know what that was, and I didn't really know a whole lot about it, but I didn't really go anywhere. I kind of went around my house and that, the simple things. And then after I read about it and I started getting into it more, I something else started happening. I would go into you know the paralysis and go beyond that, and I would go into like a dream. It wasn't like an out-of-body experience. It was more, you know, like a dream. Weird things would go on. You know, just you know how dreams are.
 
 [03:36:35] Albert Taylor:  
 And

@@ -2229,7 +2229,7 @@ Yeah.
 And when I walk away from the computer and look at it,
 
 [02:59:17] Art Bell:  
-I had more concern about what appears to be coming out of the mouth, but. I see what you're talking about.
+I had more concern about what appears to be coming out of the mouth, but I see what you're talking about.
 
 [02:59:23] Caller 22 (Stan):  
 Yeah.

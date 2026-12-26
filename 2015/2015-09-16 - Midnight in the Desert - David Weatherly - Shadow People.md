@@ -1114,7 +1114,7 @@ Yeah, yeah. I thought I'd share with you guys my story. It occurred when I was a
 Right.
 
 [02:05:37] Caller 11 (Mario):  
-And I just watched it, and it just slowly started walking towards the door and faded into nothing, just absolutely nothing. And I didn't know what to do. I was just literally just didn't have a clue. But anyway, it slowly caught my breath and ended up going back to sleep, but. The interesting part is in the morning. I had a look.
+And I just watched it, and it just slowly started walking towards the door and faded into nothing, just absolutely nothing. And I didn't know what to do. I was just literally just didn't have a clue. But anyway, it slowly caught my breath and ended up going back to sleep, but the interesting part is in the morning. I had a look.
 
 [02:06:04] Art Bell:  
 People always say that you know they always say I went back to sleep, and I don't get that. I didn't sleep at all. I don't know how you could.

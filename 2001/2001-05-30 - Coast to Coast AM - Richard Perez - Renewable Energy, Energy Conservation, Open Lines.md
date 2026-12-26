@@ -698,7 +698,7 @@ Oh, great! Hi, this is Art from Anaheim.
 Yes, Art.
 
 [00:39:33] Caller 9 (Art):  
-Well, I just I was just listening to your shadow person. Ooh, I'm excited. I was in living in Whittier, and. I was with my girlfriend. We're laying in the we're laying in bed, and the lights were on. I was sorry, I'm getting a little excited here. We were watching TV, and well,
+Well, I just I was just listening to your shadow person. Ooh, I'm excited. I was in living in Whittier, and I was with my girlfriend. We're laying in the we're laying in bed, and the lights were on. I was sorry, I'm getting a little excited here. We were watching TV, and well,
 
 [00:40:03] Art Bell:  
 What were you watching?

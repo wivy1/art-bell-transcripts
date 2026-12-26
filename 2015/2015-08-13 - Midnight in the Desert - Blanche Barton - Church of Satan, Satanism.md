@@ -688,7 +688,7 @@ I have again. I my mind is open to reincarnation, quite frankly.
 Really?
 
 [01:21:55] Blanche Barton:  
-Because personally, I have had some interesting experiences along those lines, like you with the Ouija board. I don't need to go into them, but. My mind is open to a lot of things, you know. Like Lewis Carroll said, I try to believe three unbelievable things before breakfast, you know.
+Because personally, I have had some interesting experiences along those lines, like you with the Ouija board. I don't need to go into them, but my mind is open to a lot of things, you know. Like Lewis Carroll said, I try to believe three unbelievable things before breakfast, you know.
 
 [01:22:11] Art Bell:  
 Wow, your mind is open to reincarnation. That's a path unto itself. All right, here's something Donnie sends on the computer. Donnie in Sedalia, ask your guest about Anton LaVey's deathbed confession and accepting Jesus Christ on his deathbed. It's all over YouTube and the internet. So if the Church of Satan, if this is true, the Church of Satan is bunk.

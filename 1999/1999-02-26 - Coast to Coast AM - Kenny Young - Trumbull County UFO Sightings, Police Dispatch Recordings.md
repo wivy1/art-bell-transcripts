@@ -3707,7 +3707,7 @@ Now I agree with you absolutely. I thought that also was a very dramatic moment,
 He was shaken. He did tell me that in a phone conversation. You know, he was shaken by this. Had his car affected? Blinding light. I guess that would shake anyone.
 
 [02:31:05] Art Bell:  
-It would, and. It just isn't typical of what Venus would do. First-time caller line. You're on the air with Kenny Young and Art Bell. Hi.
+It would, and it just isn't typical of what Venus would do. First-time caller line. You're on the air with Kenny Young and Art Bell. Hi.
 
 [02:31:17] Caller 9:  
 Hi.

@@ -2428,7 +2428,7 @@ In some type of war, and I think the country just started is not with Iran. I th
 Think all of this? Do you think it would turn into a broader Middle East conflict?
 
 [01:45:49] Caller 45 (Chris):  
-I think it's going to be a more. It's going to be type. It's going to be a more of a war motivated by religious beliefs, of course, and. It's going to be all because the Palestinians want the ultimate land of Israel, and the Muslims want them to be off the map.
+I think it's going to be a more. It's going to be type. It's going to be a more of a war motivated by religious beliefs, of course, and it's going to be all because the Palestinians want the ultimate land of Israel, and the Muslims want them to be off the map.
 
 [01:46:13] Art Bell:  
 Yeah, that would.

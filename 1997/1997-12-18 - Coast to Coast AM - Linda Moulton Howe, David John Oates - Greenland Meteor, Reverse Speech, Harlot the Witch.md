@@ -818,7 +818,7 @@ Oh yeah, a very very angry woman, and the next reversal just really goes to illu
 If you go through your scriptures and you find out in the beginning of Adam and Eve, and so forth and so on. Their eyes were pretty much closed, only opened to what God wanted them to see at that point.
 
 [01:01:39] David John Oates:  
-And reversal is they'll force the venom. Force the venom. Force the venom. Force the venom. Unusual pronunciation on venom. I almost didn't play it, but in the long run, well, obviously I decided to. Let's just run that just again once. Force the venom. Okay. Close. Not sure. Right. Like I said, a little bit unusual, but I thought it was significant enough to play. All right. This next one is fascinating. She was talking about a birthmark that she had on an intimate part of her, and. This is quite a stunning reversal, and we'll run it forwards right now.
+And reversal is they'll force the venom. Force the venom. Force the venom. Force the venom. Unusual pronunciation on venom. I almost didn't play it, but in the long run, well, obviously I decided to. Let's just run that just again once. Force the venom. Okay. Close. Not sure. Right. Like I said, a little bit unusual, but I thought it was significant enough to play. All right. This next one is fascinating. She was talking about a birthmark that she had on an intimate part of her, and this is quite a stunning reversal, and we'll run it forwards right now.
 
 [01:02:25] Harlot (recording):  
 And it bothered quite a few people that Mark began to slowly disappear as I grow older. I still have it, but not in the fulfilment that it was at birth.

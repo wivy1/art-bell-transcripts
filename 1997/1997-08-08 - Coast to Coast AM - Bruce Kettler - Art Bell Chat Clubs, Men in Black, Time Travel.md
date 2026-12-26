@@ -2312,7 +2312,7 @@ And so, I mean, what did I have to lose? I've always wanted to know. I mean, I r
 All right. What is a general description, job description of what you do?
 
 [01:53:59] Caller 19:  
-Well, you know, I listened to some of the other people you had had on about the hierarchy and this and that, and. We are basically out there.
+Well, you know, I listened to some of the other people you had had on about the hierarchy and this and that, and we are basically out there.
 
 [01:54:12] Art Bell:  
 Yes.

@@ -3647,7 +3647,7 @@ It'll be interesting to see.
 It was as. Did you hear the? You probably didn't hear the moment that it failed.
 
 [02:42:07] Tony Howell:  
-I. I actually did, and. Well, I've just re-listened to it, and it. You can hear it slightly lose lock when the caller was. Talking at the end of his conversation.
+I. I actually did, and well, I've just re-listened to it, and it. You can hear it slightly lose lock when the caller was. Talking at the end of his conversation.
 
 [02:42:20] Art Bell:  
 All right, Tony. Bless your heart. I thank you for coming on the air and telling us about this. I still don't fully understand, nor believe. I guess we'll see the written report. Thank you, Tony.

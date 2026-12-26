@@ -276,7 +276,7 @@ Dummies, nobody's buying it.
 Yeah, he said dummies in the 50s trying to explain the 40s. He says, what in the world? He says they finally got our attention. Well, maybe that's the ultimate irony.
 
 [00:38:55] Art Bell:  
-I did a show last night, Linda, with Jaime Shandera, and. A very very interesting individual named Bond Johnson, Doctor Bond Johnson, who worked for the Star Telegram down in Texas, and actually went into General Ramey's office and took the photographs.
+I did a show last night, Linda, with Jaime Shandera, and a very very interesting individual named Bond Johnson, Doctor Bond Johnson, who worked for the Star Telegram down in Texas, and actually went into General Ramey's office and took the photographs.
 
 [00:39:18] Linda Moulton Howe:  
 Oh really?
@@ -1633,7 +1633,7 @@ And she took it to the London's Natural History Museum, and they found out it wa
 Well, I don't know if there's any relationship, but boy, what a story!
 
 [02:29:07] Caller 18 (Nick):  
-Yeah, it sure is. It was published here in this Albuquerque Tribune, and. They have this little section of the paper that they publish every Saturday, and it's called Earth Week.
+Yeah, it sure is. It was published here in this Albuquerque Tribune, and they have this little section of the paper that they publish every Saturday, and it's called Earth Week.
 
 [02:29:25] Art Bell:  
 Earth Week. Oh yes, I get that. I get that by electronic means.

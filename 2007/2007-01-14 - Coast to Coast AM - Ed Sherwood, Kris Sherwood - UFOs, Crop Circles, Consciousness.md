@@ -218,7 +218,7 @@ A few months back, I heard something about an explosion on the moon, and I was w
 Not at all. I hadn't heard about it. What kind of explosion?
 
 [00:30:36] Caller 5 (Mike):  
-Some type of small explosion on the moon, and I heard it over the radio. And I'm 100% sure I heard it, and. I'm thinking maybe it was possibly one of the batteries or something from the from one of the rovers on the one of the vehicles on the moon. You know, shorted out.
+Some type of small explosion on the moon, and I heard it over the radio. And I'm 100% sure I heard it, and I'm thinking maybe it was possibly one of the batteries or something from the from one of the rovers on the one of the vehicles on the moon. You know, shorted out.
 
 [00:30:57] Art Bell:  
 Well, the rovers are on Mars. It's possible that something hit the moon. After all, the moon is cratered, and that comes from a long history of things having hit it. All right, to David in San Diego, how are you feeling down there, David?

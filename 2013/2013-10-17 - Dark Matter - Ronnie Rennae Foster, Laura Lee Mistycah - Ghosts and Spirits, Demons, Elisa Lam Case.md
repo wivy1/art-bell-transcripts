@@ -2667,4 +2667,4 @@ Thank you, Art. It's been great.
 You have a good night.
 
 [03:27:24] Art Bell:  
-Good night. That's it, folks. I'm sorry we're out of time. For those who are asking, many people ask who is that angelic voice at the end of your program? This is Crystal Gayle, and she sang this song for me many years ago, and. That's the lady with really long hair, Crystal Gayle. Good night, everybody. See you next week.
+Good night. That's it, folks. I'm sorry we're out of time. For those who are asking, many people ask who is that angelic voice at the end of your program? This is Crystal Gayle, and she sang this song for me many years ago, and that's the lady with really long hair, Crystal Gayle. Good night, everybody. See you next week.

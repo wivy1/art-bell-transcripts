@@ -950,7 +950,7 @@ No, no. I would be glad to talk about it. I'm under no constraints whatsoever, a
 Can you give any hints of the area of the work?
 
 [01:20:56] Edgar Mitchell:  
-Well, it's along the lines you're just talking about, and. Some of the animal abduction and mutilation phenomenon has reared its head again.
+Well, it's along the lines you're just talking about, and some of the animal abduction and mutilation phenomenon has reared its head again.
 
 [01:21:07] Art Bell:  
 Very real,

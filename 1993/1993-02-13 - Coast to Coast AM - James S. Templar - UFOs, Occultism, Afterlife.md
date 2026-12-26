@@ -2981,7 +2981,7 @@ Hi. I've only been listening since 5 o'clock, so I feel like I missed a lot of g
 You did.
 
 [02:46:42] Caller 56:  
-I did. I probably missed what I wanted to know, but I keep since five o'clock. I noticed that, and I wondered if you noticed this. Whenever it comes to anything spiritual, Christians seem to get all undone and afraid, and you know, and they question it and they don't understand it, and. My idea of Christ was that He was trying to constantly teach us and impress on us how spiritual we are. Do you get that?
+I did. I probably missed what I wanted to know, but I keep since five o'clock. I noticed that, and I wondered if you noticed this. Whenever it comes to anything spiritual, Christians seem to get all undone and afraid, and you know, and they question it and they don't understand it, and my idea of Christ was that He was trying to constantly teach us and impress on us how spiritual we are. Do you get that?
 
 [02:47:18] Art Bell:  
 Well, ma'am, look. Let me jump in here. Anytime you challenge anybody's belief system, their faith, what they believe to be faith and true, you're going to engender the kind of comments that we've had this morning. People are going to be upset, angry, not at all tolerant, and think you are the heel of the world.

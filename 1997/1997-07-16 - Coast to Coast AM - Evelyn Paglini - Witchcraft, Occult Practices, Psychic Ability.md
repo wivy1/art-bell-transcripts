@@ -1700,7 +1700,7 @@ Yes, it is. It has always been here, and it always will be.
 Do you think it- I think I asked this earlier, but it's such a good question. Will it begin to wane as science begins to take over, and we start cloning people and doing all the things they're talking about doing now? Will that be the new magic, or will the old magic, the spiritual magic, come to the forefront?
 
 [02:38:46] Evelyn Paglini:  
-I feel that both, as always, will be in a little bit of a tug of war, but. The more that science experiments and receives, the more spirituality will step in. There needs to be a balance always in the world, and when one gets out of balance, the other shall always rise to the occasion. That's part and parcel of the yin and the yang.
+I feel that both, as always, will be in a little bit of a tug of war, but the more that science experiments and receives, the more spirituality will step in. There needs to be a balance always in the world, and when one gets out of balance, the other shall always rise to the occasion. That's part and parcel of the yin and the yang.
 
 [02:39:10] Art Bell:  
 Ah, doctor, I have one more hour of airtime available, and you are welcome to it if you're still awake and willing.

@@ -676,7 +676,7 @@ Right now I'm up in Spokane, Washington.
 Spokane, Washington. All right, KGA Country. All right, if you would fill the audience in on your background. Who is Robert Ghost Wolf?
 
 [01:06:04] Robert Ghost Wolf:  
-Robert Ghost Wolf is a curious individual who has got mixed blood. I am not representing any nation or any particular people with what I speak with. My background comes from working with many tribes and many elders, including Sioux, Lakota, Apache, Hopi, Ojibwa, and Osage. And I've spent 25 years now working with the Native American ways and doing ceremonies from Alaska down to South America, and. Now I'm here on your show.
+Robert Ghost Wolf is a curious individual who has got mixed blood. I am not representing any nation or any particular people with what I speak with. My background comes from working with many tribes and many elders, including Sioux, Lakota, Apache, Hopi, Ojibwa, and Osage. And I've spent 25 years now working with the Native American ways and doing ceremonies from Alaska down to South America, and now I'm here on your show.
 
 [01:06:47] Art Bell:  
 You were with the Navajo. Why were you with the Navajo?

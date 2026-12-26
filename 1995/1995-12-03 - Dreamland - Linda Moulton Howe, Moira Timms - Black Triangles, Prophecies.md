@@ -665,7 +665,7 @@ Testament. May I just address the caller?
 Yes.
 
 [01:07:13] Moira Timms:  
-I've felt a little bit of pressure because of the commercials, and we've had trouble with my phone, so I'm having to speak extra loud. You know, and. Sometimes things get said that need to be gone into in more depth, so the full picture doesn't really come out, but in my book I do devote an entire chapter to the Bible. I talk about the prophets. I quote the prophets. I quote Jesus, and I put it in a very positive light. So I think if you would browse through a copy in a bookstore, you would see that I do set the record straight for Jesus. Okay.
+I've felt a little bit of pressure because of the commercials, and we've had trouble with my phone, so I'm having to speak extra loud. You know, and sometimes things get said that need to be gone into in more depth, so the full picture doesn't really come out, but in my book I do devote an entire chapter to the Bible. I talk about the prophets. I quote the prophets. I quote Jesus, and I put it in a very positive light. So I think if you would browse through a copy in a bookstore, you would see that I do set the record straight for Jesus. Okay.
 
 [01:07:50] Caller 1:  
 Well, do you feel that Jesus was a prophet, or was he the Son of God, incarnate? Fair question.

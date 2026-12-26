@@ -2477,7 +2477,7 @@ Scales,
 Yeah. Very reptilian.
 
 [03:22:20] Peter von Puttkamer:  
-But there is a sort of school of thought about this that talks about fur, and it seemed a little didn't seem to quite fit to me, but. I could be wrong.
+But there is a sort of school of thought about this that talks about fur, and it seemed a little didn't seem to quite fit to me, but I could be wrong.
 
 [03:22:34] Art Bell:  
 Your show, the one that you put together, how can it be seen? Where can it be seen?

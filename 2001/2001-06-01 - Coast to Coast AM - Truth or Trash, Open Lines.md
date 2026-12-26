@@ -3895,7 +3895,7 @@ Yes, I have a cat story for you. Kind of a sad one. It was actually a visitation
 Good name.
 
 [02:27:41] Caller 82:  
-But Bud came into the house and he had been shot. Took him to the vet. Had to put him to sleep. Well, later on, I was in the hospital. I had a very bad infection in my back, and. I was in a lot of pain, and they had me on an antibiotic, and the doctor was going to prescribe a pain thing, but I wasn't on any pain meds as of yet. And I was laying in bed, and all of a sudden I heard-I just-I'm blind, and so I didn't see anything, but I felt this big thump next to me. Right. And I reached out, and there was my beautiful Budweiser. And at first I didn't realize it was Bud; I thought it was another cat.
+But Bud came into the house and he had been shot. Took him to the vet. Had to put him to sleep. Well, later on, I was in the hospital. I had a very bad infection in my back, and I was in a lot of pain, and they had me on an antibiotic, and the doctor was going to prescribe a pain thing, but I wasn't on any pain meds as of yet. And I was laying in bed, and all of a sudden I heard-I just-I'm blind, and so I didn't see anything, but I felt this big thump next to me. Right. And I reached out, and there was my beautiful Budweiser. And at first I didn't realize it was Bud; I thought it was another cat.
 
 [02:28:29] Art Bell:  
 A ghost cat.

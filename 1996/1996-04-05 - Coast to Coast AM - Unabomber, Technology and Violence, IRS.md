@@ -3073,7 +3073,7 @@ Brian, first-time caller from Holberg up here in beautiful British Columbia.
 Well, welcome to the program.
 
 [03:03:04] Caller 53 (Brian):  
-And my wife's going to kill me for making a long-distance call, but. Holberg's the north end of Vancouver Island, about 300 miles north of Victoria.
+And my wife's going to kill me for making a long-distance call, but Holberg's the north end of Vancouver Island, about 300 miles north of Victoria.
 
 [03:03:12] Art Bell:  
 Wow.

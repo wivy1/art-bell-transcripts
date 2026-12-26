@@ -1786,7 +1786,7 @@ For the first week, most of the people that were writing in, we had a huge bulle
 Oh man, it fired up the whole internet. We put a link up on our site. I thought it was so good that I put a link up. You're absolutely correct.
 
 [01:38:39] Caller 10 (Scott Nourse):  
-Well, thanks for the link because it got us cool site of the day, and from that point, you know, it launched a 12 months successful show. So, thanks for that. But the interesting thing for me in the whole process was how there were continual spikes of people that would come in who really would believe this stuff, and. I think part of it was because we went out of our way to try to make it as convincing as possible.
+Well, thanks for the link because it got us cool site of the day, and from that point, you know, it launched a 12 months successful show. So, thanks for that. But the interesting thing for me in the whole process was how there were continual spikes of people that would come in who really would believe this stuff, and I think part of it was because we went out of our way to try to make it as convincing as possible.
 
 [01:39:05] Art Bell:  
 Oh yes, you did.

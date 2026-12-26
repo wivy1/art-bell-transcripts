@@ -1298,7 +1298,7 @@ I want to. I personally, I need a venue to help relieve suffering and pain, and 
 Well, there's a good answer. I want some chips when I check out. That's a good answer, Ed. I understand that answer. That well, that was a good answer to it. All right. We are going to open up the phone lines shortly, and you're just going to be peppered with these kinds of questions, and probably some of the usual. People are looking. In fact, I've got a really cool picture of Mars up right now on my webcam that I'm very. I didn't do it, but I'm awed by it, so I put it up there. What's the latest on Mars, Ed? They think they see signs of life, you know, this methane and all the rest of it. I guess you're following that.
 
 [02:00:17] Edward A. Dames:  
-I am. I am to a certain degree, but it's. But basically, I'm still. We're still looking at the same situation. There's something under the planet, robotic in nature. There are machines underground on Mars, and. We talked about that a lot on the show.
+I am. I am to a certain degree, but it's. But basically, I'm still. We're still looking at the same situation. There's something under the planet, robotic in nature. There are machines underground on Mars, and we talked about that a lot on the show.
 
 [02:00:32] Art Bell:  
 We have, and the discovery of methane, of course, really suggests life at some level, either was or is on Mars.

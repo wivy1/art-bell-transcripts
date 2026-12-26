@@ -340,7 +340,7 @@ Yes. Now, you said a word that I want to touch on. You said reacting rationally 
 There's rational anger and there's irrational anger.
 
 [00:34:41] Guy Finley:  
-All right. I would say, is it not possible? And will you not think this through with me, Art, for the benefit of ourselves and everyone that's listening? Could it be that there is something higher that a man can do at a given moment, beyond that which is that flood of thoughts and feelings that come up in him? And I'm going to say to you again, Art, I empathize. I know what that would feel like. I've had similar situations happen. People do the stupidest things. It's almost unbelievable that they could do that, but. Does it make any sense for me to then hurt myself because they did something?
+All right. I would say, is it not possible? And will you not think this through with me, Art, for the benefit of ourselves and everyone that's listening? Could it be that there is something higher that a man can do at a given moment, beyond that which is that flood of thoughts and feelings that come up in him? And I'm going to say to you again, Art, I empathize. I know what that would feel like. I've had similar situations happen. People do the stupidest things. It's almost unbelievable that they could do that, but does it make any sense for me to then hurt myself because they did something?
 
 [00:35:23] Art Bell:  
 No, I don't feel that way. I don't feel as though I hurt myself at all. If there have been a number of instances, some which I really can't go on to here in the air, in which people have wronged me in some severe way, and believe me, I went back and I got them, and when it was over, I felt real good about it, Guy.

@@ -1498,7 +1498,7 @@ I know.
 Again, I have to put it right up there and say, I'm sorry, guys, but you're failing yourself.
 
 [01:54:58] Art Bell:  
-I well look, I know, but once again, it's easy for you to say, and it's easy for you to call for responsible moral behavior. But my God, if you've got a family, you've got an established career. You know where do your loyalties lie? Well, my answer would be with your family. I think your loyalties belong with your family, and. I know that's not the right answer. But it is the answer, and it's just the way the world works. That's all. Wildcard line, you're on the air. Hello,
+I well look, I know, but once again, it's easy for you to say, and it's easy for you to call for responsible moral behavior. But my God, if you've got a family, you've got an established career. You know where do your loyalties lie? Well, my answer would be with your family. I think your loyalties belong with your family, and I know that's not the right answer. But it is the answer, and it's just the way the world works. That's all. Wildcard line, you're on the air. Hello,
 
 [01:55:37] Caller 13:  
 Hello, Art.

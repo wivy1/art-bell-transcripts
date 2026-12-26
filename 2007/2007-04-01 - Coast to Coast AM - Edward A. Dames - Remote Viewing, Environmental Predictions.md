@@ -339,7 +339,7 @@ Yes, sir.
 How are you? I had a question regarding the human race coming from another planet. Okay. And I heard from-I recently moved to Georgia, and I met this interesting. Okay, I'm going to approach this a different way, if you don't mind. Actually, I've heard a few times, even the other night, someone talking about the possibility of the human race, or at least humans, coming to this Earth that we live on from another planet or another. Well, yes, another planet. But I've also heard variations in which someone told me that Caucasians were the only ones who came to this planet from some other planet, and that African Americans are the original inhabitants of the Earth.
 
 [00:36:38] Art Bell:  
-Okay, sir, you're on a cell phone that became unstable. You know, I hate to. I'll avoid it. I hate cell phones, and I have one by the way. Nobody should be without one. They really save lives, but. Boy, I'll tell you what: using them to call in talk shows. I don't know, but I realize it's easy and tempting, and probably unavoidable. But they have degraded the quality of audio on talk radio programs across the world. Wildcard line, you're on the air. Hello.
+Okay, sir, you're on a cell phone that became unstable. You know, I hate to. I'll avoid it. I hate cell phones, and I have one by the way. Nobody should be without one. They really save lives, but boy, I'll tell you what: using them to call in talk shows. I don't know, but I realize it's easy and tempting, and probably unavoidable. But they have degraded the quality of audio on talk radio programs across the world. Wildcard line, you're on the air. Hello.
 
 [00:37:15] Caller 11 (Bill):  
 Hi. This is Bill from RKO in Boston.

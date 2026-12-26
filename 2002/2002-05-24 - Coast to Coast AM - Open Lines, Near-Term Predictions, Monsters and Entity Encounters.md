@@ -2071,7 +2071,7 @@ Yes, yes. I mean, this is someone I see on a very regular basis, and I also see 
 Oh my God!
 
 [02:11:12] Caller 19:  
-So and sent here to kill people and stuff, and. I'm really concerned that I may have seen some things that have happened, and I don't really know how to confirm these things or really what to do about this. But I was just wondering, you know, what happens if you are killed like by someone while you're on the astral level? I mean, can someone like really kill your soul? I mean, and how does that affect your everyday life?
+So and sent here to kill people and stuff, and I'm really concerned that I may have seen some things that have happened, and I don't really know how to confirm these things or really what to do about this. But I was just wondering, you know, what happens if you are killed like by someone while you're on the astral level? I mean, can someone like really kill your soul? I mean, and how does that affect your everyday life?
 
 [02:11:35] Art Bell:  
 Yeah, all I can tell you is what almost every researcher on OBEs has said to me, which I personally don't happen to believe, and that is that you're always safe. That no matter what would happen to you on the astral plane, if something awful happens, you snap right back into your body. It's the one thing that I've never completely bought into, as far as these researchers are concerned,

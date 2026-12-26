@@ -2357,7 +2357,7 @@ I just anytime you pit an ass like you know this thing going on with Marty Stouf
 Right, right. I just I couldn't be a part of any of it really. Right, but I guess I'm just soft.
 
 [02:23:02] Caller 39 (Jim):  
-And also I think you sound identical on the phone too. The guy from New Orleans called Friday talking about it, and then I and I have to say I almost said it a couple of times, but. I don't see any difference.
+And also I think you sound identical on the phone too. The guy from New Orleans called Friday talking about it, and then I and I have to say I almost said it a couple of times, but I don't see any difference.
 
 [02:23:17] Art Bell:  
 All right, sir. Thank you very much. We're going to have a great controversy about everything. How I sound on the phone compared to how I sound on the radio. Some think it's totally different. Some say it's exactly the same. It's not really worth arguing about. We'll be back.

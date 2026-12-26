@@ -860,7 +860,7 @@ Well, to be honest, I really don't find any. I do find reversals that sometimes 
 These are harder for the audience, right?
 
 [01:14:46] David John Oates:  
-And I don't play those ones on the air usually. Victor's got a few of those that actually do make sense. I'm going to play a couple of those when I get to him. And those ones I tend not to play because they get a bit obscure, but. It's really the convincer for me about this whole technology. Quite frankly, is that the reversals relate directly to what's being spoken forward, and that is so in practically every case. There are the exceptions, as I said, but they are rare exceptions.
+And I don't play those ones on the air usually. Victor's got a few of those that actually do make sense. I'm going to play a couple of those when I get to him. And those ones I tend not to play because they get a bit obscure, but it's really the convincer for me about this whole technology. Quite frankly, is that the reversals relate directly to what's being spoken forward, and that is so in practically every case. There are the exceptions, as I said, but they are rare exceptions.
 
 [01:15:23] Art Bell:  
 All right, if you don't mind, key up the last one you did again. It's so significant, David. There is life. Oh, okay. Give it to me forward and reverse, please.

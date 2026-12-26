@@ -5083,7 +5083,7 @@ Let me let me think that over. All right.
 Okay.
 
 [03:16:15] Art Bell:  
-All right, thank you. Of course, I would love to get them, but. I really, really worry when it's you know a one of a kind thing, and you're sending it, and you want to get it back. That please don't do that. You know, I never thought of that. Go out and buy a scanner, scan the stuff, and take the scanner back the next day.
+All right, thank you. Of course, I would love to get them, but I really, really worry when it's you know a one of a kind thing, and you're sending it, and you want to get it back. That please don't do that. You know, I never thought of that. Go out and buy a scanner, scan the stuff, and take the scanner back the next day.
 
 [03:16:34] Caller 70 (Pat):  
 No.

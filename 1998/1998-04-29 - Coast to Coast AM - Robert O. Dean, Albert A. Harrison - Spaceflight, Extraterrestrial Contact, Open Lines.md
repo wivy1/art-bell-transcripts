@@ -1937,7 +1937,7 @@ Okay. This, I mean, this is the first time I've really got to listen to your sho
 Ah, very sick, sir. Very. Yeah.
 
 [02:55:50] Caller 21:  
-Yeah. Okay. Yeah. I. I'm glad he's all right. We've. I've been praying for him and everything, and. I heard him on your show one time, and that was last time I heard your show, and then tonight I was listening to it.
+Yeah. Okay. Yeah. I. I'm glad he's all right. We've. I've been praying for him and everything, and I heard him on your show one time, and that was last time I heard your show, and then tonight I was listening to it.
 
 [02:56:05] Art Bell:  
 Well, I'll tell you what. Give me a good big toot on the horn there.

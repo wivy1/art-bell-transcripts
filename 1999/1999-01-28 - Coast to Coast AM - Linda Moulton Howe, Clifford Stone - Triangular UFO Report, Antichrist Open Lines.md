@@ -2518,7 +2518,7 @@ What would I do?
 Yes.
 
 [02:06:20] Caller 19:  
-Well, first off, I would. I would eliminate all the scientists. I mean, I guess they have given mankind some good, but. I feel they've given more bad than good.
+Well, first off, I would. I would eliminate all the scientists. I mean, I guess they have given mankind some good, but I feel they've given more bad than good.
 
 [02:06:37] Art Bell:  
 Even so, you would take out the scientists before the lawyers, even.
