@@ -2275,7 +2275,7 @@ Yeah, I was trying, but she paged me 10 or 11 times.
 Oh.
 
 [01:45:03] Caller 26:  
-So I finally excused myself and went and called her and said, " Hey, what's going on? Where are you?" Like pool hall.
+So I finally excused myself and went and called her and said, "Hey, what's going on?" "Where are you?" Like, "Pool hall?"
 
 [01:45:11] Art Bell:  
 You told her where you were?
