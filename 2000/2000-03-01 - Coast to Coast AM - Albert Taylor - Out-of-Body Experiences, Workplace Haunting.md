@@ -203,7 +203,7 @@ Oh.
 I just started my own company, and then it just seemed like the it got violent tonight for some reason.
 
 [00:28:01] Art Bell:  
-Maybe. Well, now wait a minute. Let's think about this causal relationship. You-you say you turned in your notice. You're quitting, and you just did that, and here you got pushed.
+Maybe. Well, now wait a minute. Let's think about this causal relationship. You say you turned in your notice. You're quitting, and you just did that, and here you got pushed.
 
 [00:28:14] Caller 1:  
 Right.

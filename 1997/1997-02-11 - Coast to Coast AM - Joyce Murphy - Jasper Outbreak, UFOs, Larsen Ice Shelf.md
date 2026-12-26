@@ -3617,7 +3617,7 @@ Yeah, but what does that have to do with the shoot down of a civilian plane?
 Well, I believe there's a lot of gung-ho fighter pilots out there that just coming up, you know, against some of these passenger airlines. I really think that you know that shouldn't happen at all.
 
 [03:02:02] Art Bell:  
-So you think some some gung-ho fighter pilot shot it down?
+So you think some gung-ho fighter pilot shot it down?
 
 [03:02:07] Caller 42 (Italian Stallion):  
 Shot it. I really believe that, and our government will never admit it.

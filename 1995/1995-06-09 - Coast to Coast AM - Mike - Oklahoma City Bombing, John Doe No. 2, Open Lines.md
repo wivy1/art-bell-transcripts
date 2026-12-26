@@ -473,7 +473,7 @@ Well, now wait a minute. You, you assume they are. Do you know for sure whether 
 [00:37:02] Mike:  
 Art, if I knew, I couldn't- I wouldn't tell you, nor I could I tell you.
 
-But I can tell you this: everything we give, every videotape we get, it is requested from us by the FBI, and we voluntarily turn it into the FBI. I can, I can, I can assure you that we have not been told we're in the wrong. We, you know, all the FBI can neither confirm nor deny because it is an active investigation, and we, we question them no more on that.
+But I can tell you this: everything we give, every videotape we get, it is requested from us by the FBI, and we voluntarily turn it into the FBI. I can, I can, I can assure you that we have not been told we're in the wrong. We, you know, all the FBI can neither confirm nor deny because it is an active investigation, and we question them no more on that.
 
 [00:37:27] Art Bell:  
 All right, Mike, hold on just a moment. We'll be right back to you. Wow.

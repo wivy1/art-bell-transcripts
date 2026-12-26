@@ -1058,7 +1058,7 @@ Andrew Gause, Andrew, suppose this is just a what if. I know that we've got a de
 Right
 
 [01:41:55] Art Bell:  
-Now, I think both you and I agree that they're not crazy enough, or maybe smart enough-I don't know which would be. When I think about it, to allow default to occur, there are some who would argue you might as well let it crash and burn and rise from the ashes like the phoenix and come up with a real system. However, they won't do that. I'm sure we agree on that. They'll do what they-they are going to call the responsible thing.
+Now, I think both you and I agree that they're not crazy enough, or maybe smart enough-I don't know which would be. When I think about it, to allow default to occur, there are some who would argue you might as well let it crash and burn and rise from the ashes like the phoenix and come up with a real system. However, they won't do that. I'm sure we agree on that. They'll do what they are going to call the responsible thing.
 
 [01:42:23] Andrew Gause:  
 I agree with you. Yes.

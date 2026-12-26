@@ -812,7 +812,7 @@ Yeah, and the inconclusive one, of course, was the Allen Dalis, but not because 
 He might have been afraid they were going to ask him something he didn't want to answer.
 
 [00:47:50] Mike Rogers:  
-Right. He-he was really on the spot, and he was concerned about being in that position. And I guess that something happened. Never have heard the complete explanation, but know these lie detector tests. It's not just like they ask you a series of questions once. They actually go through it at least three, and maybe four, and even five times. The entire each test actually involves several series of questioning. Each series of questioning is pretty much identical, but the whole thing altogether per person took two hours or more.
+Right. He was really on the spot, and he was concerned about being in that position. And I guess that something happened. Never have heard the complete explanation, but know these lie detector tests. It's not just like they ask you a series of questions once. They actually go through it at least three, and maybe four, and even five times. The entire each test actually involves several series of questioning. Each series of questioning is pretty much identical, but the whole thing altogether per person took two hours or more.
 
 [00:48:24] Art Bell:  
 Oh boy.
@@ -2116,7 +2116,7 @@ Right. Yeah, we pretty much walked all over him. By then, I mean, you know, we w
 Sure, of course not.
 
 [02:09:58] Mike Rogers:  
-The point is, is that they couldn't find his tracks anywhere in any of the roads or anywhere up and down there. They couldn't find any any part of him, no lead of any kind. But they were skeptical, you know. They hadn't seen what we'd seen, and the sheriff seemed to be somewhat fair about it. In fact, him coming out there the way he did, right from Holbrook, there on such short notice, in the early evening like that, was kind of unusual. But
+The point is, is that they couldn't find his tracks anywhere in any of the roads or anywhere up and down there. They couldn't find any part of him, no lead of any kind. But they were skeptical, you know. They hadn't seen what we'd seen, and the sheriff seemed to be somewhat fair about it. In fact, him coming out there the way he did, right from Holbrook, there on such short notice, in the early evening like that, was kind of unusual. But
 
 [02:10:25] Art Bell:  
 Well, now what was his attitude? You said it was sheriff. Now look, you know, our buddy Travis ran out. He got under this flying saucer and it zapped him. That automatically sounds a little suspicious.

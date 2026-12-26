@@ -269,7 +269,7 @@ Now, getting funding it's a very competitive thing, and if you were to write up 
 Doing. Very good. All right, Doctor, we're at the top of the hour, so you're going to have several minutes-maybe ten, twelve minutes-to relax, go get a cup of coffee, cup of tea, whatever you would like. Okay. I know you're just back. You were on a show in New York, is that right?
 
 [00:43:02] Kevin FitzGerald:  
-Yeah, I was on. Well, no, actually, that-that I didn't go to. They-they ended up choosing to go in a different direction, so I didn't have to go.
+Yeah, I was on. Well, no, actually, that-that I didn't go to. They ended up choosing to go in a different direction, so I didn't have to go.
 
 [00:43:11] Art Bell:  
 Oh, so you didn't.

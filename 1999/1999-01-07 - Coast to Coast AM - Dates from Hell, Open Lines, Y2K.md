@@ -2476,7 +2476,7 @@ Yeah, actually, you know, the Church does not do this lightly. So you must have 
 I think I did. That I was not capable, due to causes of psychic nature, of assuming the essential obligations of matrimony, citing Canon 1095, Article 3.
 
 [01:51:28] Art Bell:  
-I wouldn't know 1095, Article 3 from 1092, Article 7, but I do know that they-they don't like to do that in the church. And so, whatever you did, you must have been a real basket case, because they-they just don't do that. I mean, a lot of people have requested what you have requested, and they just don't do it. First,
+I wouldn't know 1095, Article 3 from 1092, Article 7, but I do know that they don't like to do that in the church. And so, whatever you did, you must have been a real basket case, because they just don't do that. I mean, a lot of people have requested what you have requested, and they just don't do it. First,
 
 [01:51:54] Caller 29:  
 Art Bell?

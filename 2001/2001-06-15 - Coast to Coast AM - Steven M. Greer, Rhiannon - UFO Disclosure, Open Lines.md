@@ -1781,7 +1781,7 @@ What? Oh, you mean aliens?
 Yes. Because let's face it, they obviously have more power than we do. Maybe they told you know. Maybe they have spoken with the government. Maybe the government's afraid of them because if they want to be known, I think they can be known.
 
 [02:25:34] Art Bell:  
-Yeah, you-you are the second person who said that, and I think it carries some weight. I think you're right. That might be one explanation. They don't want it known yet.
+Yeah, you are the second person who said that, and I think it carries some weight. I think you're right. That might be one explanation. They don't want it known yet.
 
 [02:25:44] Caller 17:  
 That they want to do what they want to do until they're ready to let us know that they're here. I mean, because so many people don't believe in it, and I think they want to keep it that way.

@@ -2513,7 +2513,7 @@ Flares. We kind of because we were making a lot of noise and it was about 11 o'c
 The Phoenix of the North.
 
 [02:19:38] Caller 28:  
-That's right. So we we took off. We didn't want to look stupid. But remember the guy called in earlier from he said he doesn't believe in UFOs and stuff.
+That's right. So we took off. We didn't want to look stupid. But remember the guy called in earlier from he said he doesn't believe in UFOs and stuff.
 
 [02:19:48] Art Bell:  
 Yeah.

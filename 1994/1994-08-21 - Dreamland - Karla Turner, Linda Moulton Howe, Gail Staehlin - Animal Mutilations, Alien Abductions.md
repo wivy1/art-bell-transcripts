@@ -290,7 +290,7 @@ What happened was that we both began to develop intense stress symptoms, physica
 Sure.
 
 [00:18:50] Karla Turner:  
-And we each went to separate counselors because we worked in different cities. And my counselor taught me to do self-hypnosis to relax the physical symptoms I was having. His counselor didn't. They simply talked about whatever they could come up with. And after about three or four sessions, the counselor told him that, frankly, he couldn't find a specific problem for them to work on. He-he couldn't tell him what the cause of the stress was. And it was at that point that I offered to show him how to do hypnosis so he could relax the symptoms.
+And we each went to separate counselors because we worked in different cities. And my counselor taught me to do self-hypnosis to relax the physical symptoms I was having. His counselor didn't. They simply talked about whatever they could come up with. And after about three or four sessions, the counselor told him that, frankly, he couldn't find a specific problem for them to work on. He couldn't tell him what the cause of the stress was. And it was at that point that I offered to show him how to do hypnosis so he could relax the symptoms.
 
 He was having a number of physical symptoms, including numbness in the leg where he had had the cut on the back of his leg-all the way down, that entire leg to the foot would have pain and numbness and tingling. He had vision problems, headaches, stomach aches, back problems, just extraordinary number of stress symptoms.
 

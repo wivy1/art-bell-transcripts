@@ -2764,13 +2764,13 @@ Yeah, he's murdering their souls, really, their souls, really, making it easy fo
 I don't know. Will he meet the souls of those he dispatched?
 
 [02:22:45] Malachi Martin:  
-God only knows, but one speculates that yes, he will, but in a very warm place. But I mean, he-he is doing the work of the devil, there's no doubt.
+God only knows, but one speculates that yes, he will, but in a very warm place. But I mean, he is doing the work of the devil, there's no doubt.
 
 [02:23:04] Art Bell:  
 Boy, I hate to imagine that those souls that he dispatched, those suffering souls.
 
 [02:23:10] Malachi Martin:  
-Well, see, yes, you are right, Art. You-you have a good compassion about it. It may be that they were suffering so much that they lost their reason. Do you understand me? They grasped at any straw.
+Well, see, yes, you are right, Art. You have a good compassion about it. It may be that they were suffering so much that they lost their reason. Do you understand me? They grasped at any straw.
 
 [02:23:21] Art Bell:  
 I do, but the doctor retaining his health. You don't think that he's got the same chance?

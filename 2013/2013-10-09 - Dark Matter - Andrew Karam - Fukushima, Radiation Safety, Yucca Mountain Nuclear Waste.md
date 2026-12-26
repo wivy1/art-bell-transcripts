@@ -1325,7 +1325,7 @@ Hello.
 Fukushima. Those diesel generators-is that what caused the whole thing?
 
 [01:55:39] Andrew Karam:  
-Yeah, that was a really big factor, and that is where they-they just made a mistake. The diesel generators were in a place where they could be flooded out, and what happens? Well, first of all, the reactor did what it was supposed to at first. It had a huge shock; it shut itself down. But then there's still all this radioactivity in the fuel rods, and those heat them up. So you've got to keep circulating water through there. And when they lost all of the, when they started losing the water, that's when the diesel generator comes on. Well, or actually, the diesel generator comes on when they lose power, and that's to keep the pumps running to keep pushing water through the core, and also to pump new water in to make up for the water that's lost. Without the diesel generators, they just couldn't do that, and the core melted.
+Yeah, that was a really big factor, and that is where they just made a mistake. The diesel generators were in a place where they could be flooded out, and what happens? Well, first of all, the reactor did what it was supposed to at first. It had a huge shock; it shut itself down. But then there's still all this radioactivity in the fuel rods, and those heat them up. So you've got to keep circulating water through there. And when they lost all of the, when they started losing the water, that's when the diesel generator comes on. Well, or actually, the diesel generator comes on when they lose power, and that's to keep the pumps running to keep pushing water through the core, and also to pump new water in to make up for the water that's lost. Without the diesel generators, they just couldn't do that, and the core melted.
 
 [01:56:26] Caller 8:  
 Right, they scrammed at the appropriate time, but if the generators were up higher, it would have. I heard a lot about this when it first happened, and then nothing months after that. Is it TEPCO? The generators should have been higher up, or.
@@ -1379,7 +1379,7 @@ Well, thank you. Yeah, and if I can just say one thing about the training that y
 The one thing that we've covered tonight, Andy, that I just can't seem to wrap my mind around is this recycling thing-it just doesn't seem like enough to say. Well, you know, we've got a different kind of yard in psychology over here, and so we're not doing it. I just doesn't seem like enough of an answer about why we're not recycling. What do you think?
 
 [01:59:31] Andrew Karam:  
-To tell you the truth, that answer is not all that satisfying to me either. But everything that I've read on it basically comes back to the same thing-that Carter was trying to set a good example for everybody else, and instead of trying to cut back on the proliferation risk through treaties and everything else, he just figured that if we set a good example for everybody, they would follow us. And he-he made a mistake.
+To tell you the truth, that answer is not all that satisfying to me either. But everything that I've read on it basically comes back to the same thing-that Carter was trying to set a good example for everybody else, and instead of trying to cut back on the proliferation risk through treaties and everything else, he just figured that if we set a good example for everybody, they would follow us. And he made a mistake.
 
 [01:59:59] Art Bell:  
 Okay, John in Arizona, your turn with Andy.

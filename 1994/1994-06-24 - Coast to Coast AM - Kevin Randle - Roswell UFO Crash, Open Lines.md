@@ -926,7 +926,7 @@ The best information we have is part of the debris went to the Los Alamos Nation
 
 The information we have now is the craft, the bodies are located in a special facility in the middle of Nevada, which is not part of the Groom Lake, Dreamland, Area 51 complex, but, but that information about it being in Nevada is pretty speculative.
 
-We can trace the stuff in '47 to the bases in Ohio, and we've got evidence it was there for a period after that, and then, then we, we have other things that tell us where it may have gone or where it may be still. But of course, you don't dispose of unique samples, so they're somewhere.
+We can trace the stuff in '47 to the bases in Ohio, and we've got evidence it was there for a period after that, and then, then we have other things that tell us where it may have gone or where it may be still. But of course, you don't dispose of unique samples, so they're somewhere.
 
 [01:07:49] Art Bell:  
 So the best guess is it's here in Nevada. Nearly anything anybody can't explain seems to end up in Nevada. All right, caller, thank you very much. We are the repository, in some cases the suppository, for a great deal of the nation's ills.

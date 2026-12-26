@@ -331,7 +331,7 @@ My perception is is that it allowed me to tune my physical form to that layer of
 All right, why you?
 
 [00:21:06] Joy Gilbert:  
-Oh, I don't think it is just me, Art. You know, I mean, you go around the world. You know, I listen. All the people that come up to me when I lecture-it's just stunning the amount of people who are having exactly the same kinds of experiences I have. Only there's such a stigma and so much fear surrounding this phenomena that they're afraid to come out and even talk about the fact that they feel love for these beings and they're having powerfully spiritual awakenings inside themselves. I mean, they're just-you know-I mean-they're so used to all this negative hurrah, you know, surrounding the phenomena that they-they don't want to come forward. Well. but you know.
+Oh, I don't think it is just me, Art. You know, I mean, you go around the world. You know, I listen. All the people that come up to me when I lecture-it's just stunning the amount of people who are having exactly the same kinds of experiences I have. Only there's such a stigma and so much fear surrounding this phenomena that they're afraid to come out and even talk about the fact that they feel love for these beings and they're having powerfully spiritual awakenings inside themselves. I mean, they're just-you know-I mean-they're so used to all this negative hurrah, you know, surrounding the phenomena that they don't want to come forward. Well. but you know.
 
 [00:21:47] Art Bell:  
 Well, I, I, thinking about it objectively now, I don't think I've had an experience, at least none that I remember, and I really don't want one.

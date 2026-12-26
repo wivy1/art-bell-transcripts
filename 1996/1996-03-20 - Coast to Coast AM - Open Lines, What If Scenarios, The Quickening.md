@@ -1490,7 +1490,7 @@ Most definitely, especially since it's been bred from gutter weed to
 Well, a
 
 [01:59:24] Caller 22 (Sub Boy):  
-Kind. Anyway, and the other thing, what Charlie was talking about-I mean, you-you caught onto this, I'm sure-about bomb tracing and such, fertilizer. Charlie didn't know what he was talking about. I'm sure you, being on the internet, you found out that there's a lot of bomb recipes out there.
+Kind. Anyway, and the other thing, what Charlie was talking about-I mean, you caught onto this, I'm sure-about bomb tracing and such, fertilizer. Charlie didn't know what he was talking about. I'm sure you, being on the internet, you found out that there's a lot of bomb recipes out there.
 
 [01:59:45] Art Bell:  
 Oh yes.

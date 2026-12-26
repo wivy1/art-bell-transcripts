@@ -938,7 +938,7 @@ No, I'm saying that I don't see any theological reason that would work. Again, w
 Well, then, why does- why do we single out? Why then does the first work or seem to?
 
 [01:37:22] Michael Heiser:  
-Okay, again, it's not a question of does it always work. It's a question of it can, but it may not. And I-it's just-it's the old-it's the whole question of evil, you know. Why do good people suffer? Why-why is there evil in the world? Why does God some sometimes bail us out, other times allow us to go through, you know, very bad things? Okay, you-you can't put God in a box and say if I utter this incantation, God, you know, hop to it. All right, and that-that I think is-is what some Christians are superstitiously doing, and I just think it's poor theology.
+Okay, again, it's not a question of does it always work. It's a question of it can, but it may not. And I-it's just-it's the old-it's the whole question of evil, you know. Why do good people suffer? Why-why is there evil in the world? Why does God some sometimes bail us out, other times allow us to go through, you know, very bad things? Okay, you can't put God in a box and say if I utter this incantation, God, you know, hop to it. All right, and that-that I think is-is what some Christians are superstitiously doing, and I just think it's poor theology.
 
 [01:37:55] Art Bell:  
 They're just saying that it works.

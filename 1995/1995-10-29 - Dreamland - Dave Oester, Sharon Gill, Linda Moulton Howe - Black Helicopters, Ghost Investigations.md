@@ -753,7 +753,7 @@ Well, there are many stories. I too, thank you very much, was in Vietnam, and th
 Yes, they do. Well, our example. When we say hauntings, now these people like the story you have in the book about the Vietnam vet and his fallen comrades, and when each one after a firefight, each one, each one of them came back and made, he made him promise to fulfill some obligation, and at time he didn't realize they were dead, because they looked just like, you know, you and I did, and when he discovered they were dead, it took him 25 years to fulfill his commitment of his promises to them. There are times when these entities will appear in human form, just like they did in real life, and there are other times where you simply don't see them. They're a mist or a cloud or simply a feeling you get, sensation.
 
 [01:02:40] Art Bell:  
-That it's very confusing, and it, it makes you wonder whether you're dealing with sort of a remnant of a soul or remnant of something, a person, or you're actually dealing with their soul which is trapped here on Earth, or maybe a little bit of both. The whole area is fascinating and confusing, and let's take a few phone calls. West of the Rockies, you're on the air with Dave and Sharon. Hello.
+That it's very confusing, and it makes you wonder whether you're dealing with sort of a remnant of a soul or remnant of something, a person, or you're actually dealing with their soul which is trapped here on Earth, or maybe a little bit of both. The whole area is fascinating and confusing, and let's take a few phone calls. West of the Rockies, you're on the air with Dave and Sharon. Hello.
 
 [01:03:06] Caller 1:  
 Hello.
@@ -971,7 +971,7 @@ And I think I figured it out. Now, some time after that, my younger brother fell
 Interesting. Again, typical, you two?
 
 [01:14:23] Dave Oester:  
-Yes, it is. Yes, it shows very much a protective. You know, when an older lady passes on, she still is very concerned about her, her possessions, her home, her things until, until they're resolved.
+Yes, it is. Yes, it shows very much a protective. You know, when an older lady passes on, she still is very concerned about her possessions, her home, her things until, until they're resolved.
 
 [01:14:38] Art Bell:  
 In other words, in the near afterlife, our concerns are very much like they were here.

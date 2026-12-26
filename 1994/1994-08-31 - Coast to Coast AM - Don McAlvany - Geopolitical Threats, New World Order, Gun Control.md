@@ -1098,7 +1098,7 @@ All right,
 Well, the thinking of these idiots - obviously, that's not the case.
 
 [02:05:01] Art Bell:  
-All right, you-you touched on Korea. Korea, make a prediction for me now. The way I looked at it, Don, we've been played for absolute suckers in Korea. They've played us for time. We bought it hook, line, and sinker. Are the Koreans suddenly giving it up? Are they going to be nice all of a sudden, or what's going on behind the scenes in Korea?
+All right, you touched on Korea. Korea, make a prediction for me now. The way I looked at it, Don, we've been played for absolute suckers in Korea. They've played us for time. We bought it hook, line, and sinker. Are the Koreans suddenly giving it up? Are they going to be nice all of a sudden, or what's going on behind the scenes in Korea?
 
 [02:05:21] Don McAlvany:  
 Well, there are no nice guys in North Korea. They're the nastiest communists in the world. Although communists are communists everywhere, I, you know, I think that we're going to have potential conflict there.

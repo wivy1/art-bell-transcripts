@@ -2269,7 +2269,7 @@ I won't talk about it. Do you believe that actually happened?
 Yes.
 
 [04:08:27] Caller 12 (Tom):  
-Oh my God. Oh my God. I've called several talk show hosts on that, and they, they don't believe it.
+Oh my God. Oh my God. I've called several talk show hosts on that, and they don't believe it.
 
 [04:08:34] Art Bell:  
 Mm-hmm.

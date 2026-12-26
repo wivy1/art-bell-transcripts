@@ -466,7 +466,7 @@ Oh.
 No, I mean we can sure.
 
 [00:40:47] Caller 7:  
-Yeah. It seemed to remind me of something that was, well, it's been pretty much made obsolete by integrated circuits. But back in the '70s, when we first started studying electronics, they had something called a magnetic amplifier. And what this does is, it's a broadband amplifier that passes sinusoidal waves, but it it blocks and attenuates sharp pulses, spikes. you know the things that make up noise.
+Yeah. It seemed to remind me of something that was, well, it's been pretty much made obsolete by integrated circuits. But back in the '70s, when we first started studying electronics, they had something called a magnetic amplifier. And what this does is, it's a broadband amplifier that passes sinusoidal waves, but it blocks and attenuates sharp pulses, spikes. you know the things that make up noise.
 
 [00:41:17] Art Bell:  
 Yeah.

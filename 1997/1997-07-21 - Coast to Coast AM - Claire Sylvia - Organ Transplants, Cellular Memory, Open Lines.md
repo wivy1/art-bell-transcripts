@@ -1588,7 +1588,7 @@ Boy, you would think it would be absolutely incumbent on any physician to tell y
 But I know that's not what happened, and that's kind of the way it's been all through the course of my illness, and then even about getting the transplant. And the big lesson I learned was really to take charge of one's own life and take responsibility, not leave it in the hands entirely of others.
 
 [01:24:22] Art Bell:  
-So I take it over the years, then it-it began to get progressively more serious.
+So I take it over the years, then it began to get progressively more serious.
 
 [01:24:28] Claire Sylvia:  
 The disease, yeah, was going. Well, I had a three-year respite because my brother-in-law, who had found, did some research in New York and found a drug for me called Procardia, which is commonly used for hypertension. I finally persuaded the doctors to let me use that, and found that that almost made my life normal for about three years.
@@ -1660,7 +1660,7 @@ A Change of Heart, and that's generally available in bookstores, right?
 It's in all the bookstores. Yes, it's been out since May. I did a book tour of the United States and England and Ireland, and it's on tape also. And William Novak is the one who wrote Iacocca. Magic Johnson, Nancy Reagan story.
 
 [01:29:24] Art Bell:  
-There are some very, very profound issues raised by your case, and I want to know if I have got it straight. Finally, I guess the beeper went off, the helicopter ride, and you-you got a transplant.
+There are some very, very profound issues raised by your case, and I want to know if I have got it straight. Finally, I guess the beeper went off, the helicopter ride, and you got a transplant.
 
 [01:29:38] Claire Sylvia:  
 No, no, no, actually, that's another incredible thing that happened. That didn't really happen that way. I never got called for the transplant into Johns Hopkins. I had heard that a young surgeon was coming from Stanford, California, to open up a center to do lung transplants in New England at Yale, they were never done in New England before. You always had to go out to Pittsburgh or Stanford or Johns Hopkins. I found out about him, and I got down for an evaluation Memorial Day weekend of 1988. They, I was told, I was yes, I was sick enough. I was one of four candidates at the time, but they hadn't gotten official permission to do the transplants yet. I was told to go home. It might be a long wait, as I knew it could be. It could be a couple of years. When they got official permission, they'd list me officially, and I'd be eventually put on a beeper system. Well, I went home that day. The next day, I was in my home telling my friend what had happened, and the phone rang, and it was the transplant coordinator I had seen the day before, and she said, “Claire, we got official permission to do the transplant 17 hours ago. We listed you last night, and we have a donor for you today.”

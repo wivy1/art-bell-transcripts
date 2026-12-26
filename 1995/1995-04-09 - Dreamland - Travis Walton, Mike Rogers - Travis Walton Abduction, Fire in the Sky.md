@@ -863,7 +863,7 @@ See, and you know, in the movie, they made him look like Mister Friendly, and ev
 [00:42:28] Mike Rogers:  
 He- today he sort of looks like Mister Friendly, you know, 20 years later. But back at the time, he looked pretty stern, and he acted real stern, and he was very intimidating.
 
-And there was a little conference that went on before they started early in the morning. It was a-a Monday morning, and he-he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for the lie detector test, some of the guys, including myself, were feeling just a little bit uncertain. We were a little bit afraid that just by the way this guy acted, the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
+And there was a little conference that went on before they started early in the morning. It was a-a Monday morning, and he really had us intimidated pretty bad there, to the point to where after he went to set up the machines for the lie detector test, some of the guys, including myself, were feeling just a little bit uncertain. We were a little bit afraid that just by the way this guy acted, the intimidating manner in which he talked to us there, we were afraid maybe there was some government involvement.
 
 [00:43:22] Art Bell:  
 Oh!
@@ -899,7 +899,7 @@ Yeah, and the inconclusive one, of course, was Allen Dalis, but not because he w
 He might have been afraid they were going to ask him something he didn't want to answer.
 
 [00:45:11] Mike Rogers:  
-Right. He-he was really on the spot and he was concerned about being in that position. And I guess that something happened. I never have heard the complete explanation.
+Right. He was really on the spot and he was concerned about being in that position. And I guess that something happened. I never have heard the complete explanation.
 
 But you know, these lie detector tests, it's not just like they ask you a series of questions once. They actually go through it at least three and maybe four and even five times. The entire- Each test actually involves several series of questioning. Each series of questioning is pretty much identical, but the whole thing altogether per person took two hours or more.
 
@@ -1434,7 +1434,7 @@ Jerry Black was a personal friend of some major skeptics, although he himself is
 
 And then after launching eventually a whole new investigation into the thing, because Jerry Black is a UFO investigator, he came to the point to where he thought, well, what we need now is, is some new tests because the first tests, everybody took them, everybody passed, even Allen Dalis, of course, according to the police report that was- finally came through after all these years, showed that Allen passed the part of the test that he took, but what Jerry Black wanted for his own personal conclusion to his investigation was a new lie detector test for me and Travis and Allen Dalis, who he considered to be the lead characters of the thing. Allen, because Allen was not only a lead character but was the one who had an inconclusive test in 1975.
 
-So in February, first week of February in 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner, Cyrus Gilson, who then had, you know, 20 years’ experience, something like that. He, he had been in it all these years since then, and he was a very experienced examiner at the time in 1975.
+So in February, first week of February in 1993, just a month and a half before the movie came out, we all submitted to a new lie detector test, and Jerry Black chose the same state police polygraph examiner, Cyrus Gilson, who then had, you know, 20 years’ experience, something like that. He had been in it all these years since then, and he was a very experienced examiner at the time in 1975.
 
 And by this time, Cy Gilson had worked to develop equipment and machinery that is unbeatable and is computer-assisted in analysis. And Jerry Black was very convinced that, that the last niche in this investigation was these new polygraph tests. It would, you know, just polish it off.
 

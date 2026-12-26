@@ -1252,7 +1252,7 @@ I had a question about intent with your guest. I know that there's a big group g
 Yeah.
 
 [02:02:20] Caller 9 (James):  
-And I wanted to get her her take on that. It's becoming quite a global effort, I believe, right now, and I just wanted to get her her beliefs on that and to find out if there's any way that we could track some global statistics on. Oh, I don't know, deaths around that time, maybe within three days before and three days after.
+And I wanted to get her take on that. It's becoming quite a global effort, I believe, right now, and I just wanted to get her beliefs on that and to find out if there's any way that we could track some global statistics on. Oh, I don't know, deaths around that time, maybe within three days before and three days after.
 
 [02:02:38] Lynne McTaggart:  
 I think it's a wonderful event, and we support it too. We'll be supporting it on our website, and I mean, there's several things we can do. We can track it first of all with the Global Consciousness Project, which has got those REG machines around the world. We can see what happens there if they get slightly knocked off their random course. That will demonstrate there's some sort of collective effect. There's also a very similar thing, the Global Resonance Project, and I can speak to them. They're tracking any geomagnetic effects, and we can see whether or not all of this conscious intent has an effect on geomagnetics too. And there might be some way to look at some statistics. I can talk with some of our scientists. I think that's a wonderful idea.

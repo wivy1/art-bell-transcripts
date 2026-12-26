@@ -3255,7 +3255,7 @@ Well, she does have some. In
 Other words, that'd be a good practical application, you would think.
 
 [02:47:56] Caller 29 (Matt):  
-Right, you know, and if if she ever got it down to the point where she could tune it, I think she'd be able to do that. She she does have bad feelings sometimes in visions. One time in particular, we were going to take a trip up to Portland to visit her grandparents.
+Right, you know, and if if she ever got it down to the point where she could tune it, I think she'd be able to do that. She does have bad feelings sometimes in visions. One time in particular, we were going to take a trip up to Portland to visit her grandparents.
 
 [02:48:12] Art Bell:  
 Oh yes,

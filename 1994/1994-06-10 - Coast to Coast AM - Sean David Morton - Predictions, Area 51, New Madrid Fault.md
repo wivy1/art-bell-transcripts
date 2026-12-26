@@ -178,7 +178,7 @@ Do you think if you had not cooperated and had pressed forward, they would have 
 I don't know. It would have been a call because I was on public land. I mean, I wasn't on their land. I was in the middle of the valley. On on that's the only reason why I got belligerent and walked, got out of my car and started walking towards them in the first place.
 
 [00:18:01] Sean David Morton:  
-That's the only real run-in I've had with the guys. Other than, I mean, actually, you can't-they're not allowed to talk to you. You can run after the Wackenhut guys, and they'll run away because they-they can't do anything to you without the sheriff. And of course, now 51 is. Well, I wasn't sure if this was the topic for tonight. I mean, I can.
+That's the only real run-in I've had with the guys. Other than, I mean, actually, you can't-they're not allowed to talk to you. You can run after the Wackenhut guys, and they'll run away because they can't do anything to you without the sheriff. And of course, now 51 is. Well, I wasn't sure if this was the topic for tonight. I mean, I can.
 
 [00:18:21] Art Bell:  
 Well, I'm not sure it is either. We're going to cover all kinds of things, but right now we are on this. It's interesting.

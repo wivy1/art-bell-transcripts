@@ -266,7 +266,7 @@ Oh yeah. Yeah.
 Was it heavy as in iron?
 
 [00:15:15] Jesse Marcel Jr.:  
-No, no. It was a very light. You know, I don't recall any any weight to it or mass to it at all. Just being like this, like feather. You know, I don't remember something that wasn't there though. I mean, but in my recollection, it was a very light light structure.
+No, no. It was a very light. You know, I don't recall any weight to it or mass to it at all. Just being like this, like feather. You know, I don't remember something that wasn't there though. I mean, but in my recollection, it was a very light light structure.
 
 [00:15:34] Art Bell:  
 Did your father, in later conversations, ever sit down and tell you the whole story, or did he hold this essentially to the end?

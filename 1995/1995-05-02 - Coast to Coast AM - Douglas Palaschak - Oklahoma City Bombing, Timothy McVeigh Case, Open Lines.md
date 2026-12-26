@@ -225,7 +225,7 @@ Well, Douglas, first of all, first of all, Douglas, I don't know they had automa
 All right, then maybe they didn't have anything.
 
 [00:18:18] Art Bell:  
-Well, they, they had weapons, but, but, but I've not seen any evidence of automatic weapons. I've seen evidence of semi-automatic weapons, assault weapons, that sort of thing, legal as far as I know. But we're we're not really here, Douglas, to argue a Waco, even though it's sort of part of this, because of apparently the way the defense is going to be presented. We're here to talk about Timothy McVeigh's deed.
+Well, they had weapons, but, but, but I've not seen any evidence of automatic weapons. I've seen evidence of semi-automatic weapons, assault weapons, that sort of thing, legal as far as I know. But we're we're not really here, Douglas, to argue a Waco, even though it's sort of part of this, because of apparently the way the defense is going to be presented. We're here to talk about Timothy McVeigh's deed.
 
 So, hang on. We'll come back and open the phone lines in just a moment. Here he is, an attorney in California, Douglas Palaschak, who wants to defend Timothy McVeigh. If you would like a word with him, that's what you're going to have a chance to have next.
 

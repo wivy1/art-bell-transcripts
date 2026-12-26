@@ -1051,7 +1051,7 @@ I had no idea this could be done.
 Oh yes, that's really the ultimate way to start over.
 
 [01:05:05] Art Bell:  
-But you-you don't advise taking family members. That one will do you in, huh?
+But you don't advise taking family members. That one will do you in, huh?
 
 [01:05:11] Edmund Pankau:  
 Well, it will lead back to you. I mean, if unless you've done something truly heinous, something that they're going to pursue you to the ends of the earth for, you know, you can bring your family, and you just maintain a low profile. But if you've done something that someone really, really wants you for, then you've got to sit back and say, you know, do I really need to bring them now?

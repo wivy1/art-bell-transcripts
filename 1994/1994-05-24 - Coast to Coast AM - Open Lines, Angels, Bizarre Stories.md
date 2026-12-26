@@ -178,7 +178,7 @@ Yes, and lowered gently to the ground.
 And your father witnessed that?
 
 [00:25:14] Caller 2:  
-He did not. He saw me get hit, and I'm not sure if he noticed how far I flew or anything like that. And he didn't see, you know, any any physical being at all. But after I was laying on the ground on my back, then this, and I'll call him a guy. I mean, you know, but he held my head in his lap.
+He did not. He saw me get hit, and I'm not sure if he noticed how far I flew or anything like that. And he didn't see, you know, any physical being at all. But after I was laying on the ground on my back, then this, and I'll call him a guy. I mean, you know, but he held my head in his lap.
 
 [00:25:39] Art Bell:  
 It was a guy angel.

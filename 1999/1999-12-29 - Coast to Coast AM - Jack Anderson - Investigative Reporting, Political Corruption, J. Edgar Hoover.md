@@ -1839,7 +1839,7 @@ Oh, I do.
 But it makes some sense.
 
 [02:30:46] Art Bell:  
-It makes a whole lot of sense, Jack. What doesn't make sense? You know, the old Occam's razor thing. The most likely scenario is probably the right one. And when you look up in the night sky, all those pinpricks of light-they're all suns, and they-they have planets going around them. We now know, and so there's life out there. And I wouldn't think that we've yet earned our way into the club. I have Michio, Doctor Michio Kaku, one of the best theoretical physicists in our nation, on the air, and he says if we make it past the discovery of element 92 without destroying ourselves, then we will progress.
+It makes a whole lot of sense, Jack. What doesn't make sense? You know, the old Occam's razor thing. The most likely scenario is probably the right one. And when you look up in the night sky, all those pinpricks of light-they're all suns, and they have planets going around them. We now know, and so there's life out there. And I wouldn't think that we've yet earned our way into the club. I have Michio, Doctor Michio Kaku, one of the best theoretical physicists in our nation, on the air, and he says if we make it past the discovery of element 92 without destroying ourselves, then we will progress.
 
 [02:31:32] Jack Anderson:  
 Well, I add to that the what these ancient scriptures say: the wickedness and violence are spiritual pollutions can foul the delicate mechanisms that cause the universe to run so precisely as it does, and this may be the reason that the earth has been isolated.

@@ -1301,7 +1301,7 @@ Okay. Then the second thing I needed to tell is there was a woman from - I've ha
 Well, do you mean the crop circles that have been reported in the Portland area over the last couple of weeks? The recent reports?
 
 [01:46:17] Caller 10:  
-Yeah, because in Wisconsin, back in, I think it was about '89 or 1990, they were having a lot of crop circles in their land too, and they sounded dignified, like this former caller that just called and thought it was a bunch of crap that there were UFOs. It was a small town and a lot of dignified folks, and they, they saw these vessels and they saw circles in their croplands.
+Yeah, because in Wisconsin, back in, I think it was about '89 or 1990, they were having a lot of crop circles in their land too, and they sounded dignified, like this former caller that just called and thought it was a bunch of crap that there were UFOs. It was a small town and a lot of dignified folks, and they saw these vessels and they saw circles in their croplands.
 
 [01:46:48] Art Bell:  
 All right, thank you. Yes, we're very well aware of the Portland crop circles, aren't we, Michael?

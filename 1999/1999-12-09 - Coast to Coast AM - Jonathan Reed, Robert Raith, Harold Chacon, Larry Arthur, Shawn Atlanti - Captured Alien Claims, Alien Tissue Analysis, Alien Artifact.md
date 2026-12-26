@@ -2505,7 +2505,7 @@ Right.
 And I said, "No, I think I'm okay. I'm okay." He says, "No, you're not. There's blood all over your arm." And I-that's the first time I realized that I had gotten shot.
 
 [03:01:59] Art Bell:  
-Mm-hmm. That happens to a lot of people. They-they really don't realize at first they've been shot.
+Mm-hmm. That happens to a lot of people. They really don't realize at first they've been shot.
 
 [03:02:05] Jonathan Reed:  
 Well, I thought, you know, I thought I felt the heat of the gun.

@@ -908,7 +908,7 @@ Most people who come back say that love for self, love for others, love of God, 
 That would imply that there is not predestination. In other words, and I guess that would be your view that we can modify our lives as we will, or do you think it is all preordained?
 
 [01:25:39] Leo Sprinkle:  
-I think it's both. Some people, one poet said it very nicely, that we can't choose the tide on which we ride, but we can choose the wave, and I think that we have some some influence, some control.
+I think it's both. Some people, one poet said it very nicely, that we can't choose the tide on which we ride, but we can choose the wave, and I think that we have some influence, some control.
 
 I tend to share the view of many mentors and teachers who say that rather than thinking each person on his or her own merit graduates, maybe we all have to graduate, and if that's true, ouch, we have a long way to go to become enlightened, but it may well be that there are groups of people who come and go, families, nations, and each individual life then would be important, just like one student in class is important, but not so overwhelmingly important.
 

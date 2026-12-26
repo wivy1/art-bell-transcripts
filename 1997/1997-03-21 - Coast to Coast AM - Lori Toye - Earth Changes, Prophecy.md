@@ -1706,7 +1706,7 @@ Well, I know about 20 years ago, I started going to church. I'm not going to get
 All right, my friend. Thank you so very much. Yeah, it's kind of odd, and in a way, you forced me to think about it for the first time, Lori. I've heard so many prophecies that are very much like yours, knowing what's going to occur here, and yet I'm comfortable-even comfortable. I can use that word. staying where I am, knowing it's going to happen.
 
 [01:59:24] Lori Toye:  
-Yeah, because when you begin to understand the other side of the prophecy, you see how it works together. That ultimately it will be for a greater good, and you know, as we discussed prior before, you know, about our spiritual immortality, and the fact that you know we we could possibly be reborn again on a new earth.
+Yeah, because when you begin to understand the other side of the prophecy, you see how it works together. That ultimately it will be for a greater good, and you know, as we discussed prior before, you know, about our spiritual immortality, and the fact that you know we could possibly be reborn again on a new earth.
 
 [01:59:46] Art Bell:  
 Yeah, I can consider myself part of the solution. West of the Rockies, you're on the air with Lori Toye. Where are you calling from, please?

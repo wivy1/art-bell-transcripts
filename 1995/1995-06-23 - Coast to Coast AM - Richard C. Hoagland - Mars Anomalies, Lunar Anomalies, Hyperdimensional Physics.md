@@ -1163,7 +1163,7 @@ Well,
 [01:09:11] Richard C. Hoagland:  
 But in the '50s, when academia and science still meant something, when scientists were valued as people looking for truth first and maybe money second, and that really we did go through that era.
 
-All right, when these academics made their recommendations to NASA, and there wasn't any money in it because basically it was almost a labor of love. They were serving God and country, and you know a new administration coming in, the Kennedy administration. When they made these recommendations, the policy people, the bureaucrats, the politicos really listened, and I think frankly that their recommendations scared some people to death. They really thought, because they respected the academics as knowing more than they did. All right, that this would destroy civilization, and what you have now, I believe, is a perpetuating myth, which has been used and abused and manipulated for the benefit of a few. And whenever anybody inside maybe says, "Well, maybe we ought to tell them," somebody else will say, "Remember Brookings? You know." And they don't really believe Brookings anymore because, of course, they've seen Star Trek and they they know that we're much more sophisticated.
+All right, when these academics made their recommendations to NASA, and there wasn't any money in it because basically it was almost a labor of love. They were serving God and country, and you know a new administration coming in, the Kennedy administration. When they made these recommendations, the policy people, the bureaucrats, the politicos really listened, and I think frankly that their recommendations scared some people to death. They really thought, because they respected the academics as knowing more than they did. All right, that this would destroy civilization, and what you have now, I believe, is a perpetuating myth, which has been used and abused and manipulated for the benefit of a few. And whenever anybody inside maybe says, "Well, maybe we ought to tell them," somebody else will say, "Remember Brookings? You know." And they don't really believe Brookings anymore because, of course, they've seen Star Trek and they know that we're much more sophisticated.
 
 [01:10:19] Art Bell:  
 But it's become like settled law.
@@ -1705,7 +1705,7 @@ Because I'm not an expert working for Hubble. I don't have the smoking gun. I do
 Right.
 
 [01:41:09] Richard C. Hoagland:  
-Maybe he was set up. Maybe he tried to launch an investigation. Maybe he tried to, you know, get hold of somebody at Justice, and so- I mean, we, we can play all kinds of scenario games. The fact is, he wound up at the other end of the state in a roadside rest, which is an ideal place, by the way, to pass information to somebody.
+Maybe he was set up. Maybe he tried to launch an investigation. Maybe he tried to, you know, get hold of somebody at Justice, and so- I mean, we can play all kinds of scenario games. The fact is, he wound up at the other end of the state in a roadside rest, which is an ideal place, by the way, to pass information to somebody.
 
 How many times are you driven by roadside rest? You guys out there on the road tonight? You know, when you come up on your next roadside rest, look in, look to the side, you know, in your mirror, out that window, and just ask yourself what's going on out there that you don't know about.
 

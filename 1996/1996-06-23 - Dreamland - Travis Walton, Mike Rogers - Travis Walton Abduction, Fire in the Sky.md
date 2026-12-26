@@ -347,7 +347,7 @@ Right. Yeah, we pretty much walked all over, and by then, I mean, you know, we w
 Sure. Of course not.
 
 [00:24:27] Mike Rogers:  
-The point is, is that they couldn't find his tracks anywhere in any of the roads or anywhere up and down there. They couldn't find any any part of him, no lead of any kind. But they were skeptical, you know. They hadn't seen what we'd seen, and the sheriff seemed to be somewhat fair about it. In fact, him coming out there the way he did, right from Holbrook, there on such short notice in the early evening like that, was kind of unusual. But
+The point is, is that they couldn't find his tracks anywhere in any of the roads or anywhere up and down there. They couldn't find any part of him, no lead of any kind. But they were skeptical, you know. They hadn't seen what we'd seen, and the sheriff seemed to be somewhat fair about it. In fact, him coming out there the way he did, right from Holbrook, there on such short notice in the early evening like that, was kind of unusual. But
 
 [00:24:54] Art Bell:  
 Well, now what was his attitude? You said it was sheriff. Now look, you know, our buddy Travis ran out. He got under this flying saucer and it zapped him. That automatically sounds a little suspicious.

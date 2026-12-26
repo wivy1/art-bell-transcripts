@@ -1926,7 +1926,7 @@ Well, there was-I forget what it's called. It was used during World War II. Some
 Are you saying your father was in a business that brought this kind of thing on? Don't tell me. I guess what he was doing, but some business or.
 
 [02:24:32] Caller 11:  
-Yeah, a couple times. Yeah, and he-he wanted to bug out of it. He's passed away now, but they then they set up a sting operation. So I mean, everything that basically he was into, I think you know they work for the government. And my aunt and uncle do. They did a lot of the testing for their psychiatrists, and they did a lot of the drug testing in the '50s with like LSD and stuff. And they still deny doing that.
+Yeah, a couple times. Yeah, and he wanted to bug out of it. He's passed away now, but they then they set up a sting operation. So I mean, everything that basically he was into, I think you know they work for the government. And my aunt and uncle do. They did a lot of the testing for their psychiatrists, and they did a lot of the drug testing in the '50s with like LSD and stuff. And they still deny doing that.
 
 [02:24:57] Art Bell:  
 Well, okay, I guess that this kind of thing has been going on forever, ever since we've had the capability of doing it. It's just that in this modern day and age, it's an awful lot easier. And so, really, Roger, other than physical symptoms, for example, as awful as that would be, you don't. Other than calling someone like you, there's no way to know if you're bugged, is there?

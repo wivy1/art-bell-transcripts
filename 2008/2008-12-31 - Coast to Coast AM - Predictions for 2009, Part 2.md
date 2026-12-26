@@ -1261,7 +1261,7 @@ I take it that somebody would-I don't know-go to the White House maybe and say, 
 Could be an international conference call, most likely. You got Moscow and D.C. and Basra and all the rest of these places on the call at once.
 
 [01:06:22] Art Bell:  
-What about all these people? I mean, a lot of them have called in tonight who would, you know, take to arms and there'd be a rebellion, and they-they fear exactly what you're just talking about.
+What about all these people? I mean, a lot of them have called in tonight who would, you know, take to arms and there'd be a rebellion, and they fear exactly what you're just talking about.
 
 [01:06:32] Caller 23:  
 Well, I'm sure they do, and fear is rampant. As you know, there's been a lot of fear mongering going on.

@@ -4036,7 +4036,7 @@ Yeah, no kidding. I don't know. It kind of, kind of bothers me.
 It bothers me too, and that's why I don't do a lot of it. That's why I try and offer something a little different in the night.
 
 [02:47:28] Caller 59 (Peerless):  
-Well, you're wonderful, Art, and thanks for your, your keeping me awake all night.
+Well, you're wonderful, Art, and thanks for your keeping me awake all night.
 
 [02:47:32] Art Bell:  
 All right, my friend. Take care, and report immediately to the John Birch Society. All right. Well, we're going to pause here. And again, if you want proof of my power in my recent trilateral association, check out the Las Vegas Sun newspaper. I ordered them to print an article. You'll see it.

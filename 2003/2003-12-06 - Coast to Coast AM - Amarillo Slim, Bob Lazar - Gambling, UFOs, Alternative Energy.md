@@ -527,7 +527,7 @@ Yep.
 Because it creates new players, and now those blanket-ass Indians have opened up a casino. Everybody that's got a you-bang-em tab, has got a gambling license, and I don't think the poor old Indians are winding up with them. But there must be-I hosted opening of 14 different Indian casinos the last two years, so they're everywhere. And I think, I really and truly think they'll break the whole world.
 
 [00:37:02] Art Bell:  
-Do you think Las Vegas? Of course, you know Las Vegas used to be an adult playground. Now it's like Disney Vegas. I mean, it's changed. I mean, they-they used to throw around the drinks and the cigarettes, and it was just a different kind of place. And now
+Do you think Las Vegas? Of course, you know Las Vegas used to be an adult playground. Now it's like Disney Vegas. I mean, it's changed. I mean, they used to throw around the drinks and the cigarettes, and it was just a different kind of place. And now
 
 [00:37:21] Amarillo Slim:  
 It was a better place then.

@@ -3177,7 +3177,7 @@ And?
 And I saw a vision of America being Babylon and the tool of Babylon with that seal. And I-I-I saw a vision, and I never wrote about it until later in my second book because it was just people wouldn't believe it.
 
 [03:20:13] Art Bell:  
-Stan, we-we have to hold it there. We're out of time. The show is over. So, all the way from Australia, I'm going to give you the honor of saying good night, America.
+Stan, we have to hold it there. We're out of time. The show is over. So, all the way from Australia, I'm going to give you the honor of saying good night, America.
 
 [03:20:23] Stan Deyo:  
 Good night, America.

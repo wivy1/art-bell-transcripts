@@ -430,7 +430,7 @@ Hi, Art.
 Hi.
 
 [00:34:40] Caller 7:  
-I was reading through a Newsweek article on the Unabomber, and I just kind of came across something kind-I thought was kind of amusing. Yeah, see, they-they want to try him in California or New Jersey, where he can get the death penalty.
+I was reading through a Newsweek article on the Unabomber, and I just kind of came across something kind-I thought was kind of amusing. Yeah, see, they want to try him in California or New Jersey, where he can get the death penalty.
 
 [00:34:57] Art Bell:  
 Right.

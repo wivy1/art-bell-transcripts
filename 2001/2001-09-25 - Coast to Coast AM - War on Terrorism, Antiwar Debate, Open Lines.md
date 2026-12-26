@@ -566,7 +566,7 @@ There's a part in the movie when the main character goes and tells his-I don't k
 Right.
 
 [00:31:47] Caller 5 (Dan):  
-And you know, they're spraying water in these people's faces, hitting them on the butt with brooms, and this type of thing. And they-they literally could not get people to fight back. And I'm just wondering if that's sort of the, you know, the attitude of a lot of these people, these sort of pampered liberals that just aren't willing to fight and die for this country.
+And you know, they're spraying water in these people's faces, hitting them on the butt with brooms, and this type of thing. And they literally could not get people to fight back. And I'm just wondering if that's sort of the, you know, the attitude of a lot of these people, these sort of pampered liberals that just aren't willing to fight and die for this country.
 
 [00:32:05] Art Bell:  
 Do you think they're mainly liberals, and from a you know political philosophy point of view?

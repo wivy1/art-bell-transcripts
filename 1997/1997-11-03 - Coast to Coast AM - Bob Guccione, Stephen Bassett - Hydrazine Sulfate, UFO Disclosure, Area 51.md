@@ -1274,7 +1274,7 @@ in a sense. In a sense, they were saying in other words, we're not going to give
 All right, is that-is that what the decision of a federal judge in this case was?
 
 [02:26:37] Stephen Bassett:  
-Yeah, eventually the judge agreed to that and agreed that the State Secrets Act protected them, and they-they couldn't pursue the case because any information that might come out regarding these people's medical condition would jeopardize national security at a very profound level.
+Yeah, eventually the judge agreed to that and agreed that the State Secrets Act protected them, and they couldn't pursue the case because any information that might come out regarding these people's medical condition would jeopardize national security at a very profound level.
 
 [02:26:53] Art Bell:  
 All right, so that got it shut down, but that did not shut down the opposition, which now is going to the Ninth U.S. Circuit Court of Appeals on Wednesday.

@@ -855,7 +855,7 @@ Well, under that category, yeah, it fits right in.
 Now there was something else I was thinking of your questions about the nature of religion and faith. I am not a particularly religious person, but I can.
 
 [01:44:18] Art Bell:  
-Nor am I, and I didn't. I, by the way, I really want to make clear: I did not intend, nor do I want, this to turn into some sort of religious show. We're not that. We we touch on these topics because they're part of the paranormal. But I don't, by any means, want to turn this into a Bible quoting show. That's, in fact, I used to not allow Bible quotes, and I really don't want to now either.
+Nor am I, and I didn't. I, by the way, I really want to make clear: I did not intend, nor do I want, this to turn into some sort of religious show. We're not that. We touch on these topics because they're part of the paranormal. But I don't, by any means, want to turn this into a Bible quoting show. That's, in fact, I used to not allow Bible quotes, and I really don't want to now either.
 
 [01:44:42] Caller 14 (Jim):  
 Oh well, don't worry. I wasn't going in that direction, but I was thinking of something that you would probably qualify as an expert on, and that is the nature of radio. And there's there are a lot of things that that we take for granted about that, but you know, we take things on faith. Having you know, I've never I've never observed a radio wave, but I know how to tune into them and make use of them in a practical daily manner.

@@ -2738,7 +2738,7 @@ No, I really-it was a terrible setup. I had a lot of noisy drug addict neighbors
 I see. Anyway, what's on your mind?
 
 [03:04:02] Caller 32 (Steve):  
-Okay, what's on my mind? I'll tell you what's on my mind. That-that lady that just called before the first one, she-she was a tad irritating. I've gone out with women like that, and they do put words in your mouth. You're not warlike. We have to. Let me get to the airplane. That's what I'm thinking of. That was blowing up. Okay.
+Okay, what's on my mind? I'll tell you what's on my mind. That-that lady that just called before the first one, she was a tad irritating. I've gone out with women like that, and they do put words in your mouth. You're not warlike. We have to. Let me get to the airplane. That's what I'm thinking of. That was blowing up. Okay.
 
 [03:04:20] Art Bell:  
 All right. Try to soundtrack here.

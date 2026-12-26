@@ -911,7 +911,7 @@ Well, I was-I went up there. I, you know, there's all sorts of media image infla
 You think they blamed you unfairly for what happened up there?
 
 [01:40:55] John Zerzan:  
-Well, yeah, they-they had this whole scenario, and it was all Eugene, and it was somehow I was behind some of it, and you know, that's really not the way things really happen, especially among anarchists.
+Well, yeah, they had this whole scenario, and it was all Eugene, and it was somehow I was behind some of it, and you know, that's really not the way things really happen, especially among anarchists.
 
 [01:41:08] Art Bell:  
 Okay, well, let's talk a little bit about what's going on. Aren't you fighting a natural course of evolution? In other words, probably as isolated tribes early in human civilization, and if you look at how it occurred, we went from tribes to you know little organizations to little towns to little cities, and pretty soon cities and towns were trading with each other, products exchanging products and services, and then pretty soon regions began exchanging products, states you know one state to another when we had states, and then regions began to do trading, and then countries began to do trading back and forth, and soon, as you point out, it's headed toward a global economy. I mean, isn't this a natural evolution of our path?

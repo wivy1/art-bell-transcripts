@@ -2493,7 +2493,7 @@ Even
 A good person would do that. Trapped.
 
 [02:26:46] Art Bell:  
-That's true. It is kind of a spiritual equivalent to kidnapping. Right. However, I think you're safe as far as any law would go. Certainly, you you really couldn't be convicted of doing something for which there is no there is no law. I mean, there's a law covering kidnapping people, but not spirits.
+That's true. It is kind of a spiritual equivalent to kidnapping. Right. However, I think you're safe as far as any law would go. Certainly, you really couldn't be convicted of doing something for which there is no there is no law. I mean, there's a law covering kidnapping people, but not spirits.
 
 [02:27:08] Art Bell:  
 Huh. Uh huh. So I think you're safe, except perhaps cosmically. East of the Rockies, you're on the air with Rodney. Hello.

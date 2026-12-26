@@ -3259,7 +3259,7 @@ There's no way that these people can make money with it. So there's not a lot of
 I can imagine.
 
 [02:43:41] William Buhlman:  
-And they-they refused to have me in because I was too out there. It was-it wasn't considered valid self-improvement according to their standards.
+And they refused to have me in because I was too out there. It was-it wasn't considered valid self-improvement according to their standards.
 
 [02:43:53] Art Bell:  
 Well, plus in the mind of the administration, it may represent a form of escape.

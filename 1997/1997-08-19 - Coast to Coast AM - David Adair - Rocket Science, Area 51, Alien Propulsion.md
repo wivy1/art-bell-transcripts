@@ -98,7 +98,7 @@ It came back within about a half mile radius of where I launched it. But the fir
 Oh,
 
 [00:15:37] David Adair:  
-I turned around and looked at my friends, fellow 12-year-old friends, and we weren't really allowed to play with matches. And here I just threw a fireball about the size of a schoolyard, and I turned around and they-they were gone. They were just dust where they were standing. And
+I turned around and looked at my friends, fellow 12-year-old friends, and we weren't really allowed to play with matches. And here I just threw a fireball about the size of a schoolyard, and I turned around and they were gone. They were just dust where they were standing. And
 
 [00:15:51] Art Bell:  
 Eighty thousand feet-that's a hazard to all navigation.

@@ -308,7 +308,7 @@ Last year
 Yes.
 
 [00:22:25] Jim Berkland:  
-on the day of the full moon in January of '95, and the reports finally begin to gather. They they wanted one way to check on the old water, but they hadn't been doing it, the monitoring it. So they just got the bottled water that had dates on it, uncapped it, and
+on the day of the full moon in January of '95, and the reports finally begin to gather. They wanted one way to check on the old water, but they hadn't been doing it, the monitoring it. So they just got the bottled water that had dates on it, uncapped it, and
 
 [00:22:41] Art Bell:  
 Huh!
