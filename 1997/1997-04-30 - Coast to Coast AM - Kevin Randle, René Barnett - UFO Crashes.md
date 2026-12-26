@@ -1565,13 +1565,26 @@ Yes.
 [02:05:23] Caller 15:  
 The government claims what crashed in Roswell was a top secret balloon.
 
-[02:05:29] Art Bell:  
-Yeah, a balloon train they call it.
+[02:05:31] Art Bell:  
+Yeah, a balloon train they call it. Yeah.
 
 [02:05:33] Caller 15:  
-Yeah, it was actually actually the balloon itself was not top secret. The project that it was assigned to was top secret. What the government and the Air Force has done very carefully is suggest there was something special about these balloons when in fact there weren't. They were regular weather balloons and Raywind targets, easily identifiable. In fact, they were of such little intelligence value that two days after the Roswell event was announced in the newspaper in Roswell, newspapers around the country carried pictures of one of those balloon trains and a ladder. In one of the pictures, Charles Moore, who was one of the project members, told me that they bought that ladder from Petty Cash, so it was of such little intelligence value. We got photographs published in the newspapers two days after the event. I've got one other thing, and I'll let you go.
+Well, it was, it was-
 
-Surely, there was a radio talk show I was listening to in 1979 on WLWL in Cincinnati. Was an open forum.
+[02:05:34] Art Bell:  
+We know.
+
+[02:05:34] Kevin Randle:  
+Actually, actually, the balloon itself was not top secret. The project that it was assigned to was top secret. What the government and the Air Force has done very carefully is suggest there was something special about these balloons when in fact there weren't. They were regular weather balloons and Raywind targets, easily identifiable. In fact, they were of such little intelligence value that two days after the Roswell event was announced in the newspaper in Roswell, newspapers around the country carried pictures of one of those balloon trains and a ladder. In one of the pictures, Charles Moore, who was one of the project members, told me that they bought that ladder from Petty Cash, so it was of such little intelligence value. We got photographs published in the newspapers two days after the event.
+
+[02:06:15] Caller 15:  
+I've got one other thing, and I'll let you go.
+
+[02:06:17] Kevin Randle:  
+Surely.
+
+[02:06:18] Caller 15:  
+There was a radio talk show I was listening to in 1979 on WLWL in Cincinnati. Was an open forum.
 
 [02:06:26] Art Bell:  
 Right.
