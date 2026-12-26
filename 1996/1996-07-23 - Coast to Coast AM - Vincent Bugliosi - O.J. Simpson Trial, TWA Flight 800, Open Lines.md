@@ -1096,7 +1096,7 @@ On our six o'clock news tonight, they were showing some pool enclosures, the alu
 Right.
 
 [01:52:14] Caller 13:  
-Not they were kind of knocked over. It's like something heavy got on top of them, and they were saying something's been trying to get in at dogs and stuff in houses this way.
+They were kind of knocked over. It's like something heavy got on top of them, and they were saying something's been trying to get in at dogs and stuff in houses this way.
 
 [01:52:25] Art Bell:  
 Into houses?

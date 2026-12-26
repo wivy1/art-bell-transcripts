@@ -1616,10 +1616,10 @@ An area like Area 51? Well, not too far down the road here, we've got what's cal
 Well, I know. Yeah, it's a long time ago. No, I mean something current where they do secret stuff.
 
 [01:54:00] Caller 21:  
-Oh, secret stuff. Has to do with UFOs, or well, now you're looking for a nuclear bomb. Like nothing's not out of the realm of trouble like that. I can't dismiss it, so I would say that exists. But I don't believe in outer space aliens. It's a gimmick for selling television.
+Oh, secret stuff. That has to do with UFOs, or well, now you're looking for a nuclear bomb. Like nothing's not out of the realm of trouble like that. I can't dismiss it, so I would say that exists. But I don't believe in outer space aliens. It's a gimmick for selling television, radio commercials.
 
 [01:54:25] Art Bell:  
-You really really think so?
+You really, you really think so, huh?
 
 [01:54:27] Caller 21:  
 Yes, I believe that.

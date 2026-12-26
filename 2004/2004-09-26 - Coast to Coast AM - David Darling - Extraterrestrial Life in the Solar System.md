@@ -71,7 +71,13 @@ You're a time traveler.
 Well, I've done it once. I would say.
 
 [00:18:59] Art Bell:  
-Well, once, hey, once counts. Time traveler. Once absolutely counts. Yeah. And what was the manner of your travel? Machine or?
+Well, once, hey, once counts.
+
+[00:19:00] Caller 3:  
+Traveler.
+
+[00:19:01] Art Bell:  
+Once absolutely counts. And what was the manner of your travel? Machine or?
 
 [00:19:06] Caller 3:  
 Well, I'm on it right now.
@@ -89,7 +95,19 @@ Ah, oh, wonderful. So you're here in 2004, and you came from whence?
 3030\.
 
 [00:19:24] Art Bell:  
-Third thirty thirty thirty thirty. Well, boy, you've got just all kinds of things you could tell us, or or can you not tell us for fear that you know you would set off some sort of terrible time twist?
+Thirty thirty?
+
+[00:19:26] Caller 3:  
+Yeah.
+
+[00:19:26] Art Bell:  
+Thirty thirty. Well, boy, you've got just all kinds of things you could tell us, or-
+
+[00:19:30] Caller 3:  
+Oh, I-
+
+[00:19:31] Art Bell:  
+Or can you not tell us for fear that you know you would set off some sort of terrible time twist?
 
 [00:19:39] Caller 3:  
 Well, to safeguard against that, they've come up with a lot of things. I'm set up here like kind of like your radio station is your 7-second delay.

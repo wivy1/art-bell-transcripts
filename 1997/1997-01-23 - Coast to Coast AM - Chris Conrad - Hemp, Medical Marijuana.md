@@ -78,7 +78,7 @@ There are an awful - morphine might do it, yes. But there are an awful lot of in
 Right.
 
 [00:09:13] Art Bell:  
-Those are narcotics, are they?
+Those are narcotics, aren't they?
 
 [00:09:15] Chris Conrad:  
 Well, the problem again is that the definition of the word narcotic has been grossly changed by the lawmakers in this country. So there's there isn't really the scientific definition isn't applied the way it used to be.
@@ -525,7 +525,13 @@ Right.
 Where do you think it's going to go, and how's it going to end up?
 
 [01:02:15] Chris Conrad:  
-It's going to depend upon that doctor's recommendation. If the doctor comes in and says that they did recommend it, then it would be up to the jury. And I think the juries are going to be pretty broad-minded to tell you the truth. I don't think that they're going to see this as having to be last resort or near death situation because people don't really see that much of a danger caused by marijuana, and I think rightfully that that is the case. So I think it's going to be expanded when those cases arrive. What the real problem we have right now is that it does require a specific doctor's recommendation. Since the Drug czar has made his threats and the Attorney General has made her threats, doctors are afraid to give that recommendation. So what you're really going to have is a patient who has AIDS or cancer or glaucoma, for example, growing their own marijuana. Their doctor won't recommend it, but they know it'll help them, so they're going to grow it anyway. And then when it goes into court, then the question is going to be, you don't have a doctor's recommendation. Now, will the jury be allowed to hear the testimony about that glaucoma, or are they not going to? That's made the Massachusetts situation interesting. The legislature there is proposing a state certification of certain conditions. Like if you had glaucoma, you could get certified with the state of Massachusetts that you have glaucoma, and then just because you have a condition that marijuana is known to benefit, then you would be exempt from the marijuana laws. However, that has been passed or anything. This is in the discussion stage. What's going on here in California? Back to this is that we have new legislation that's been introduced to the state legislature that tightens up some of the loose areas. The language of the initiative,
+It's going to depend upon that doctor's recommendation. If the doctor comes in and says that they did recommend it, then it would be up to the jury. And I think the juries are going to be pretty broad-minded to tell you the truth. I don't think that they're going to see this as having to be last resort or near death situation because people don't really see that much of a danger caused by marijuana, and I think rightfully that that is the case. So I think it's going to be expanded when those cases arrive. What the real problem we have right now is that it does require a specific doctor's recommendation. Since the Drug czar has made his threats and the Attorney General has made her threats, doctors are afraid to give that recommendation. So what you're really going to have is a patient who has AIDS or cancer or glaucoma, for example, growing their own marijuana. Their doctor won't recommend it, but they know it'll help them, so they're going to grow it anyway. And then when it goes into court, then the question is going to be, you don't have a doctor's recommendation. Now, will the jury be allowed to hear the testimony about that glaucoma, or are they not going to? That's made the Massachusetts situation interesting. The legislature there is proposing a state certification of certain conditions. Like if you had glaucoma, you could get certified with the state of Massachusetts that you have glaucoma, and then just because you have a condition that marijuana is known to benefit, then you would be exempt from the marijuana laws. However, that hasn't been passed or anything. This is in the discussion stage. What's going on here in California, back to this,
+
+[01:03:46] Art Bell:  
+Yes.
+
+[01:03:46] Chris Conrad:  
+Is that we have new legislation that's been introduced to the state legislature that tightens up some of the loose areas. The language of the initiative,
 
 [01:03:54] Art Bell:  
 Right?

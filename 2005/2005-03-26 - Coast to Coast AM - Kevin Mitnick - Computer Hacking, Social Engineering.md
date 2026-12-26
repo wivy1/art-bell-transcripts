@@ -194,19 +194,19 @@ Thank you.
 And may the Easter bunny bring you many unidentified flying Easter eggs. You know, Art, I was thinking about this Terri Schiavo thing. I saw some Fox update before your show came on. I guess that they're even talking about now the that Terri Schiavo may not even be able to be buried, with by her family. That Michael Schiavo is going to take full control over even her burial.
 
 [00:33:48] Art Bell:  
-Well, I understood that there was to be a. He had wanted a cremation, is that correct?
+Well, I understood that there was to be a. He had wanted a cremation, isn't that correct?
 
 [00:33:52] Caller 3 (Emily):  
 Absolutely, absolutely, and that the dignity would not even be for the family. That she would not even be able to go to where Terri Schiavo's parents would be buried. And the man is not married; has the two kids. And also, you know, you look at it-the judicial tyranny that's happening.
 
 [00:34:12] Art Bell:  
-You know, through all this, you got to wonder why didn't he just divorce her? Absolutely. And then, then, then the whole. So,
+You know, through all this, you got to wonder why didn't he just divorce her?
 
-[00:34:21] Caller 3 (Emily):  
-You
+[00:34:16] Caller 3 (Emily):  
+Absolutely.
 
-[00:34:21] Art Bell:  
-Know, could money have anything to do with this?
+[00:34:16] Art Bell:  
+And wouldn't- then, then, then the whole- So, you know, could money have anything to do with this?
 
 [00:34:24] Caller 3 (Emily):  
 It could have very well have had something because, of course, the $1.5 million that he did receive initially for the suit as she did have that accident that fatal accident that

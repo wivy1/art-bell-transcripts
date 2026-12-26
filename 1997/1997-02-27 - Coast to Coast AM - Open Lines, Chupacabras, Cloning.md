@@ -1190,7 +1190,7 @@ No, actually, I really don't. And every time I look in the mirror, I get disgust
 That bad, huh?
 
 [01:29:18] Caller 15:  
-Well, it can't be.
+Well, it can be.
 
 [01:29:19] Art Bell:  
 I mean, are you are you what? The average person would look at you and go, "Ugly."

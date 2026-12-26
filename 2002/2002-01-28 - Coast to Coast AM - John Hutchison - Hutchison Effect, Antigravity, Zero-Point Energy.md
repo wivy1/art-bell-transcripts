@@ -254,7 +254,7 @@ Okay.
 And we were trying to find target areas, and we found this particular target area to be extremely active. So, I was holding the camera with, and actually kind of scared too, because you don't know where these things are going to land.
 
 [00:13:03] Art Bell:  
-Well, yeah, I was going to take take the wrench for example. This thing takes off and just flies straight up. Now, where did it go?
+Well, yeah, I was going to ask you. Take the wrench for example. This thing takes off and just flies straight up. Now, where did it go?
 
 [00:13:12] John Hutchison:  
 Sometimes the samples would hit the beams on top and bounce off onto another angle onto the floor, or they would simply. It appears that the movement of the earth has something to do with the slight slant movement of these things.

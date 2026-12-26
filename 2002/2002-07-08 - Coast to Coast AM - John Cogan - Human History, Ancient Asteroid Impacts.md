@@ -95,7 +95,7 @@ Oh yes.
 Yes, this is Mark calling from Indianapolis.
 
 [00:28:58] Art Bell:  
-Yes, Mark. I get a lot of emails about dying birds.
+Yes, Mark. I get a lot of emails about not dying birds.
 
 [00:29:02] Caller 2 (Mark):  
 Well, I was thinking, isn't that what you would expect when there are escaping gases prior to a volcanic and earthquake activity?
