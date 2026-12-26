@@ -1333,7 +1333,7 @@ A first lieutenant.
 Yes.
 
 [01:37:30] Caller 11:  
-She is. She being a.
+She is. She being a-
 
 [01:37:34] Art Bell:  
 All right. Second. Second instruction is turn your radio off, please.
@@ -1551,7 +1551,7 @@ By any means, frequently tossing their cookies or whatever else it takes.
 Right, and they're also on the cutting edge. So whether it's a good fat or a bad, they tend to be on the forefront of it.
 
 [01:54:37] Art Bell:  
-Yeah, but I don't think it has all that much to do with heroin. That's that's my.
+Yeah, but I don't think it has all that much to do with heroin. That's that's my-
 
 [01:54:42] Caller 14:  
 Oh no, no, it doesn't.

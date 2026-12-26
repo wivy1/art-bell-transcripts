@@ -269,7 +269,7 @@ Yeah, it looks like a huge, huge area. Already. Yeah, they said it was going to 
 It is expected to strengthen rapidly, and again, thank you, El Nino.
 
 [00:36:05] Caller 5:  
-Right, but the changes I'm talking about, beside the weather, is going to be unfortunately man-made changes too. I feel that there's going to be a.
+Right, but the changes I'm talking about, beside the weather, is going to be unfortunately man-made changes too. I feel that there's going to be a-
 
 [00:36:16] Art Bell:  
 What makes you think the weather is not changing because of what we have done?
@@ -653,7 +653,7 @@ Okay.
 Now, when you did this, when you remote viewed this, you could not possibly have gone into it presupposing something of this sort.
 
 [01:06:33] Edward A. Dames:  
-No, I actually personally, I went in with the predisposition. Of course, this all goes away once you once the technical remote viewing protocols are set into motion. Once your pen hits the paper, all of your preconceived notions go out the window. You start tracking right, right along the.
+No, I actually personally, I went in with the predisposition. Of course, this all goes away once you once the technical remote viewing protocols are set into motion. Once your pen hits the paper, all of your preconceived notions go out the window. You start tracking right, right along the-
 
 [01:06:52] Art Bell:  
 Yeah, but you must have had an obvious, just like we did, probably some sort of UFO, extraterrestrial something, or military experimentation of some sort. I mean, those are the two obvious.

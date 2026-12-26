@@ -326,7 +326,7 @@ Yep. Yeah, it's certainly not hewn out with the precision of most of the other p
 Now, Tom, this is all done by hand. Describe the conditions under which you found yourself.
 
 [00:33:09] Tom Danley:  
-Well, it's this would have been really hard to do. Just crawling through there once raises a big cloud of dust, and these guys would have had to have worked for I would guess quite a long time in these you know choking dust conditions. And with the miner's light on, it's crawling out. That was it was kind of cool because it was like a laser beam because it was so dusty cutting through the.
+Well, it's this would have been really hard to do. Just crawling through there once raises a big cloud of dust, and these guys would have had to have worked for I would guess quite a long time in these you know choking dust conditions. And with the miner's light on, it's crawling out. That was it was kind of cool because it was like a laser beam because it was so dusty cutting through the-
 
 [00:33:41] Richard C. Hoagland:  
 Now this was in November, right?

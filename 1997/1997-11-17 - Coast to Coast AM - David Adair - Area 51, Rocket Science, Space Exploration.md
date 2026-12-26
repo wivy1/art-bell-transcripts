@@ -2768,7 +2768,7 @@ Yeah.
 So even now, David, there are some things that you would prefer not to discuss.
 
 [02:49:57] David Adair:  
-Right. There was a. It was lifelong exchange of information, you might say. So there was a.
+Right. There was a. It was lifelong exchange of information, you might say. So there was a-
 
 [02:50:06] Art Bell:  
 I understand. You need not say another word. Well, west of the Rockies, you are on the air with David Adair and Art Bell. Good morning.

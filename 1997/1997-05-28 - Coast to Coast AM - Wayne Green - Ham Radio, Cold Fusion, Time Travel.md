@@ -3422,7 +3422,7 @@ No, I haven't read the book. I mean, I think that was a fair thing to do to open
 Oh, sure. No, I was glad to hear that because that's not my opinion. It's not just the opinion of Doctor Meinig, and so forth. But Doctor William Douglass has been saying this for quite some time, and coming up with one proof after another.
 
 [02:57:27] Art Bell:  
-I've got a lot of mercury in there, I know, and I've got a lot of root canals because I'm going through my.
+I've got a lot of mercury in there, I know, and I've got a lot of root canals because I'm going through my-
 
 [02:57:31] Wayne Green:  
 Well, you may be able to think of cleaning that up and doing some chelation to get that out of the-

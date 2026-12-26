@@ -294,7 +294,7 @@ Exactly. And the other part of all of this is when you're talking about technolo
 Oh, brother!
 
 [00:42:16] Nicholas J. Begich:  
-In fact, there's a.
+In fact, there's a-
 
 [00:42:17] Art Bell:  
 Okay, doctor, hold that thought. We're at the bottom of the hour again. We'll be right back. Doctor Nick Begich is my guest.

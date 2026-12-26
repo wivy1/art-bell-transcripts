@@ -1799,7 +1799,7 @@ Thing and I was the guy that was the infantry soldier in Panama who basically sm
 Yes.
 
 [02:12:36] Caller 14 (Brian):  
-Yeah. Well, I never got to really finish the story on that. It toward the end of that deal, once we once I my me and my entire squad had the.
+Yeah. Well, I never got to really finish the story on that. It toward the end of that deal, once we once I my me and my entire squad had the-
 
 [02:12:47] Art Bell:  
 What does a chupacabra smell like, by the way?
@@ -1883,7 +1883,7 @@ You'd have the equivalent of a very sickly child on your hand. Remember that com
 Let me tell you a little more about this computer they just turned on or awakened. Their word. It says the prototype used two modules able to operate at a speed of 12.8 billion cells per second. Eventually, the architecture will support 10,000 modules, updating all 1 million neurons in real time.
 
 [02:17:05] Caller 15 (Marcus):  
-Right. Well, the answer to that is simply have somebody standing by the plug in the wall ready to yank the.
+Right. Well, the answer to that is simply have somebody standing by the plug in the wall ready to yank the-
 
 [02:17:11] Art Bell:  
 Well, that's we covered that with Charles. You see, there wouldn't be a plug. Right now, there is no plug. If you wanted to turn off the internet, right now, let's say you said, "Oh my God, something's loose on the internet,"

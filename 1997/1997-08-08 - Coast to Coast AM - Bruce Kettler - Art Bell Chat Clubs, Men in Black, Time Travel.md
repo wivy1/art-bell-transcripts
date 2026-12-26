@@ -1856,7 +1856,7 @@ It's a new show. I've never heard of the program before in my life.
 Right, same here.
 
 [01:36:22] Caller 13:  
-Ed Begley Jr. was on there, and he basically went over the same things that Colonel Ed Dames did, but he was not an.
+Ed Begley Jr. was on there, and he basically went over the same things that Colonel Ed Dames did, but he was not an-
 
 [01:36:32] Art Bell:  
 No, it's Major Ed Dames.

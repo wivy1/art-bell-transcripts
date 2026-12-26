@@ -373,7 +373,7 @@ In Phoenix, Arizona.
 Phoenix, yes.
 
 [00:26:28] Caller 4:  
-And he was a bomber pilot during World War II, and after the war, he got out and worked for the OSS, and in those days, it wasn't CIA. And he was chasing UFOs, and he was in on the.
+And he was a bomber pilot during World War II, and after the war, he got out and worked for the OSS, and in those days, it wasn't CIA. And he was chasing UFOs, and he was in on the-
 
 [00:26:51] Art Bell:  
 How do you do that? I mean, I'm 48 years old. I'm 48. I'm 52 years old, and until I got until I was 48, I had never seen one in my whole life. So how the hell do you chase them?

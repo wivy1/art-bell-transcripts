@@ -569,7 +569,7 @@ Let's push it up a little bit and call it an even million.
 I don't think I could resist that.
 
 [00:33:55] Art Bell:  
-Uh huh. I wanted to test the threshold of your.
+Uh huh. I wanted to test the threshold of your-
 
 [00:33:58] Caller 7:  
 I don't think I could because I'm a musician, and that sounds like someplace I'd go for a contract like that.
@@ -1163,7 +1163,7 @@ This is August. Now, here's another strange thing too: is that, I mean, because 
 Well, I'll tell you, it makes me sick to my stomach to hear that because so many other people have said it. Hold on, Sean David Morton is my guest. He will be back momentarily. Hearing about the sun, hearing about the Schumann resonance frequency, which is the frequency of the Earth, hearing about all that does give me the heebie-jeebies, no question about it. The sun, huh? And Well, I don't know that's what I wanted to hear at all. This, of course, is Crystal. I'm Art Bell, and this is Coast to Coast AM. Morton, Sean, this thing about the sun really is bugging me. We recently had an ejecta, fortunately not aimed toward the Earth, but it looks like the action is building on the sun.
 
 [01:40:31] Sean David Morton:  
-Well, there's some kind of solar flare activity that's building. It's. I think it might be. I mean, everything is now. Focusing whether or not it's El Nino or whether or not it's everything's all coming together, for this heat wave or I hate to call it a firestorm, but it's a.
+Well, there's some kind of solar flare activity that's building. It's. I think it might be. I mean, everything is now. Focusing whether or not it's El Nino or whether or not it's everything's all coming together, for this heat wave or I hate to call it a firestorm, but it's a-
 
 [01:40:50] Art Bell:  
 Okay, well, we have had we're in the ascension phase now, I believe, of solar cycle 23, and we've been through many other solar cycles. But what you are predicting is very different than anything that has ever occurred before.

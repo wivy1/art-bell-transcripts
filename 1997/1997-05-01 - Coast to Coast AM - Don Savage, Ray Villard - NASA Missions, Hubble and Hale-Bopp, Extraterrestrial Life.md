@@ -1484,7 +1484,7 @@ I had listened to your show on a Fisher RSV 737 surround receiver.
 Yes, sir.
 
 [02:42:15] Caller 15 (Jess):  
-And on this system, the sound of the engines is apparent. Well, the slightest split seconds before and after he starts every word. There's a.
+And on this system, the sound of the engines is apparent. Well, the slightest split seconds before and after he starts every word. There's a-
 
 [02:42:28] Art Bell:  
 I know. I know. I also heard that, and you're the first one to call public attention to it. But I heard that too, and of course I'm sitting here with headphones on and really hearing the original thing, so-

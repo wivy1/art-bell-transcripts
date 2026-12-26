@@ -910,7 +910,7 @@ Well, I can give you Red Hodges's telephone number. He's in Tustin, California. 
 All right. Well, I'll tell you.
 
 [00:59:39] Caller 17:  
-The way to do it is to chelate out the.
+The way to do it is to chelate out the-
 
 [00:59:41] Art Bell:  
 All right. I'll tell you what. I'll tell you what. You provide that to me privately, and I don't know that that's proven yet. To chelate that you're able to chelate anything out, but it would be an interesting avenue to explore. In other words, to slowly take all that out, if it's possible. I don't think they know that just yet. East of the Rockies, you're on the air. Hi.

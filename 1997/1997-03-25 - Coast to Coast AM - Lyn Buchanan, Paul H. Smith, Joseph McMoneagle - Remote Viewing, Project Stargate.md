@@ -1496,7 +1496,7 @@ I'm in St. Louis, Missouri.
 St. Louis. All right.
 
 [02:25:43] Caller 3 (Beverly Jaegers):  
-I was with the CIA program in 1978 in doing some remote viewing. I didn't continue with the program. I did prepare a learning program for them, which I don't know whether they ever used or not. Maybe Mr. Buchanan does. Most of my work has been in remote viewing. The future. You may be familiar with my.
+I was with the CIA program in 1978 in doing some remote viewing. I didn't continue with the program. I did prepare a learning program for them, which I don't know whether they ever used or not. Maybe Mr. Buchanan does. Most of my work has been in remote viewing. The future. You may be familiar with my-
 
 [02:26:08] Art Bell:  
 Well, give, give, ma'am, give enough specifics of your program so he might be able to recognize it.

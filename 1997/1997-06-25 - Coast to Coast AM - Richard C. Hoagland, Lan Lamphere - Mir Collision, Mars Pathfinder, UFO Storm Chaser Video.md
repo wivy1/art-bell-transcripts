@@ -1670,7 +1670,7 @@ It was a fiction's fun, but reality rules. How about this? Richard C. Hoagland h
 What author?
 
 [02:29:21] Caller 15:  
-The author of a.
+The author of a-
 
 [02:29:23] Art Bell:  
 Yeah, what's the name of the author?
@@ -1898,7 +1898,7 @@ Yeah. Am I turned on?
 It call the wildcard lines area 702-727-1295 until after midnight.
 
 [02:41:10] Caller 19:  
-Yep. And I'm wondering, is that signal from here strong enough to come through a mobile home, or would have to be outside to pick it up on a.
+Yep. And I'm wondering, is that signal from here strong enough to come through a mobile home, or would have to be outside to pick it up on a-
 
 [02:41:21] Art Bell:  
 Oh, I would guess you'd probably have to be outside.

@@ -119,7 +119,7 @@ But I thought Contact at least was a serious attempt to try to tell people that 
 Would theoretically such a machine be possible?
 
 [00:22:57] Michio Kaku:  
-Yes. However, the catch, and this is where I would disagree with how Carl Sagan treated it in his book. We told Carl Sagan when he first approached us physicists about the concept of opening up a hole in space that the energy necessary to harness this is ten to the 19 billion electron volts. That's a quadrillion times greater than the super collider, which Congress canceled, which was to be built outside Dallas, Texas. It was supposed to be the biggest scientific machine ever built in history, bigger than the.
+Yes. However, the catch, and this is where I would disagree with how Carl Sagan treated it in his book. We told Carl Sagan when he first approached us physicists about the concept of opening up a hole in space that the energy necessary to harness this is ten to the 19 billion electron volts. That's a quadrillion times greater than the super collider, which Congress canceled, which was to be built outside Dallas, Texas. It was supposed to be the biggest scientific machine ever built in history, bigger than the-
 
 [00:23:31] Art Bell:  
 I'm sorry, I missed the figure. How many times greater than the super collider?
@@ -1611,7 +1611,7 @@ Good morning, Mr. Bell. This is Robert in the San Joaquin Valley in the shaky st
 Yes.
 
 [02:50:48] Caller 9 (Robert):  
-Yes, it's a pleasure to really to listen to this program and the doctor on your show. I really am appreciating it very much. But Mr. Bell, I wanted to mention something to you. I think you'll appreciate this Thursday morning, 5:20 a.m., August 21st. Tom Fenton of CBS interviewed Mr. Trevor Baylis, the inventor of the.
+Yes, it's a pleasure to really to listen to this program and the doctor on your show. I really am appreciating it very much. But Mr. Bell, I wanted to mention something to you. I think you'll appreciate this Thursday morning, 5:20 a.m., August 21st. Tom Fenton of CBS interviewed Mr. Trevor Baylis, the inventor of the-
 
 [02:51:09] Art Bell:  
 Oh yes, I'm well aware of that. Yes.

@@ -773,7 +773,7 @@ Still, how do I look? Because the sun's so bright.
 Right.
 
 [01:15:12] John Bro Wilkie:  
-Now, the idea, the method of this is not to look directly at the sun, but we are creating an artificial eclipse. The elimination of the direct sunlight is-I cannot stress that enough-safety first. So, on the.
+Now, the idea, the method of this is not to look directly at the sun, but we are creating an artificial eclipse. The elimination of the direct sunlight is-I cannot stress that enough-safety first. So, on the-
 
 [01:15:28] Art Bell:  
 How do you do that? How do you create an artificial eclipse?

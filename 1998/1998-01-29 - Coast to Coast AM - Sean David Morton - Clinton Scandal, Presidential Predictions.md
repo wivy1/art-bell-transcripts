@@ -583,7 +583,7 @@ Killing each other, yeah. It's just you know they're all they've all been at eac
 I know.
 
 [01:08:41] Sean David Morton:  
-European community would say, "Oh my God, those crazy Americans! They're going to destroy everything for this big myth." And he's absolutely right. Nobody has been able to present him with any empirical evidence or information that there's anything underneath the Giza Plateau. But at the same time, he's not letting them look for anything either. I mean, considering the fact that he still won't let the German professor with the Upuaut go up the star shaft again with another robot to find out what's underneath the.
+European community would say, "Oh my God, those crazy Americans! They're going to destroy everything for this big myth." And he's absolutely right. Nobody has been able to present him with any empirical evidence or information that there's anything underneath the Giza Plateau. But at the same time, he's not letting them look for anything either. I mean, considering the fact that he still won't let the German professor with the Upuaut go up the star shaft again with another robot to find out what's underneath the-
 
 [01:09:11] Art Bell:  
 Oh, I got a call from Gantenbrink the other day, as a matter of fact.

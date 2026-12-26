@@ -2252,7 +2252,7 @@ I absolutely do. I think that's why I woke up to them, because I had been. I'm a
 Obviously.
 
 [02:10:32] Pamela Stonebrooke:  
-And in another way, I'm a sensationalist. So whatever comes my way, I will try to deal with it and be an equal to that experience. And I, you know, that's just something that I've been taught through my.
+And in another way, I'm a sensationalist. So whatever comes my way, I will try to deal with it and be an equal to that experience. And I, you know, that's just something that I've been taught through my-
 
 [02:10:46] Art Bell:  
 All right, but I think it's important that everybody understand that your astral projection and your physical encounter are two entirely different things.

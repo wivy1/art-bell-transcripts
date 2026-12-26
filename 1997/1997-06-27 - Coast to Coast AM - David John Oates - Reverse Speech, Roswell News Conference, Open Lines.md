@@ -98,7 +98,7 @@ Very common.
 Very common.
 
 [00:16:25] Art Bell:  
-Yeah. And that that of course would clearly prevent reversals from becoming particularly public, at least in a broadcast medium or a.
+Yeah. And that that of course would clearly prevent reversals from becoming particularly public, at least in a broadcast medium or a-
 
 [00:16:37] David John Oates:  
 Yeah, you know one of the most amusing reversals I have got that I just would I'm dying to play it on the air. I don't get in the music or songs very often, but Popeye the Sailor Man, the theme song of Popeye the Sailor Man, when you run that in reverse, it says extremely clearly, "Give me an F, give me an F now."

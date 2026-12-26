@@ -254,7 +254,7 @@ Huh?
 I wish I had.
 
 [00:10:40] Robert O. Dean:  
-Well, I've asked him that same thing, and he says that he knew absolutely nothing, and all Greer did was give him a little background briefing about what we have learned and what we had prepared. Now, I had helped prepare some of this material. I had helped put this together for Greer, and that he gave a package of it over to the.
+Well, I've asked him that same thing, and he says that he knew absolutely nothing, and all Greer did was give him a little background briefing about what we have learned and what we had prepared. Now, I had helped prepare some of this material. I had helped put this together for Greer, and that he gave a package of it over to the-
 
 [00:11:00] Art Bell:  
 Well, then you must know some of what was in it. I'm sorry, you must then know some of what was in it.

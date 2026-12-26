@@ -2870,7 +2870,7 @@ The drivers.
 Well, no. If they can't find the truck, I'm sure they can't find the drivers. Now, if they find the driver, they find the truck, or at least they get to ask a lot of good questions, like where's your truck?
 
 [01:54:10] Caller 37 (Tom):  
-Okay. Well, I just wanted your audience there to think about if the missiles are gone from the military's inventory, and there was a missile shot at Flight 800. This is their method, or this is their way of hiding the fact that someone did take these missiles out of our.
+Okay. Well, I just wanted your audience there to think about if the missiles are gone from the military's inventory, and there was a missile shot at Flight 800. This is their method, or this is their way of hiding the fact that someone did take these missiles out of our-
 
 [01:54:32] Art Bell:  
 Well, I know, but Flight 800 was a very long time ago. Well, I see what you're saying. You're trying to say the missiles were missing a long time ago, and they're just saying it now, so that in some sort of inventory, they can account for the missing, but not related to Flight 800. I finally see what you're talking about there. Wildcard line, you're on the air. Good morning.

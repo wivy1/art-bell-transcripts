@@ -1901,7 +1901,7 @@ And back what she says in a very clear English statement: I'm that person. I'm i
 Not only is it clear as day, but it's got that ethereal little sound to it too.
 
 [01:44:37] David John Oates:  
-Yep. And let's run that whole track backwards, and you'll hear the gibberish first, followed by this very clear phrase right in the middle of the.
+Yep. And let's run that whole track backwards, and you'll hear the gibberish first, followed by this very clear phrase right in the middle of the-
 
 [01:44:46] Art Bell:  
 All right, so it's the whole thing.

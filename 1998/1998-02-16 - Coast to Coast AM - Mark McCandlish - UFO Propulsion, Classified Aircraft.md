@@ -1268,7 +1268,7 @@ Well, cool. Then you know where I'm talking about.
 Yes.
 
 [02:17:13] Caller 9 (Jeff):  
-I work out at the concrete plant. That's out at the.
+I work out at the concrete plant. That's out at the-
 
 [02:17:17] Mark McCandlish:  
 Oh, so you're right off the runway.

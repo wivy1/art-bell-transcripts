@@ -1020,7 +1020,7 @@ Yes, you've got us all.
 Hi, Dave.
 
 [01:06:07] Caller 7 (Dave):  
-I used to be a bridge tender back at the time when the boat that he was talking about that crashed into the.
+I used to be a bridge tender back at the time when the boat that he was talking about that crashed into the-
 
 [01:06:13] Art Bell:  
 Oh, you know about that?

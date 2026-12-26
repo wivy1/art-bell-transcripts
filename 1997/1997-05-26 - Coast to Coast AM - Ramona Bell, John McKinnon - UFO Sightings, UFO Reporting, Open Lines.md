@@ -1946,7 +1946,7 @@ We- they ran it through their device, and instead of going for low pitch, they w
 I understand, and-
 
 [01:54:29] Caller 27 (Floyd):  
-And it worked. The other thing was, Art, I just caught the tail end last night of a deal where the man up in Seattle, the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a.
+And it worked. The other thing was, Art, I just caught the tail end last night of a deal where the man up in Seattle, the Flying Saucer Reporting Bureau, said that in West Palm they had people on their knees praying about a-
 
 [01:54:45] Art Bell:  
 Yep, and there's been a follow-up to that. I got a fax today saying that within hours of that, the West Palm Beach Sheriff's Department had to be evacuated because the Halon system went off, and they don't for absolutely no reason whatsoever, and that just doesn't happen with Halon.
@@ -2036,7 +2036,7 @@ No, no, no, no. But and
 You took me all the way through that just to get there, huh?
 
 [01:56:48] Caller 28:  
-Yeah. Well, the blessed mother. See, she's a.
+Yeah. Well, the blessed mother. See, she's a-
 
 [01:56:50] Art Bell:  
 I know.
@@ -2096,7 +2096,7 @@ And I just wanted to know. I wanted to know that that wasn't my purpose, though.
 No, I didn't. I never said that. I've read it several times. I see. I don't know where you're getting this stuff.
 
 [01:57:52] Caller 28:  
-No, you you said on the.
+No, you you said on the-
 
 [01:57:53] Art Bell:  
 No, sir. I never said that. I read the.
@@ -3507,7 +3507,7 @@ Yeah, I was calling you to let you know about something I saw about a month ago.
 Yep.
 
 [03:09:51] Caller 50 (Dave):  
-So I was just thinking. About a couple years ago, I had read in Newsweek that they were developing this anti-sound with these microprocessors that made a.
+So I was just thinking. About a couple years ago, I had read in Newsweek that they were developing this anti-sound with these microprocessors that made a-
 
 [03:10:03] Art Bell:  
 Well, it's sound cancellation, sir.

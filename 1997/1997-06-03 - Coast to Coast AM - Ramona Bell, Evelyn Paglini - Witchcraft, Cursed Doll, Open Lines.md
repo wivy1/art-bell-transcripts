@@ -3434,7 +3434,7 @@ What is the source of the power? Do you think? Do you
 The source of power is always God, sir.
 
 [03:00:27] Art Bell:  
-Even in the.
+Even in the-
 
 [03:00:29] Evelyn Paglini:  
 Well, you can call up nature and the elements. You can call up an entity. You can do deal with the hierarchy of evil, there is evocation and summation. There are those people who decide to wield power in the dark side. They do gain power, and they can be very treacherous.

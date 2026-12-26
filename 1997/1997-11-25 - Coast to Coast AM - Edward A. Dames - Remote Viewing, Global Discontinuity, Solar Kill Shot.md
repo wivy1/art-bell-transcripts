@@ -1424,7 +1424,7 @@ You wouldn't be moving to Denver, or if you were somewhere where there were cave
 Great. So, out here where I am, in the middle of the desert, the high desert, where we have a lot of sun, where it gets very hot, where we have a lot of sun exposure, not your prime area to move to.
 
 [02:12:18] Edward A. Dames:  
-Probably not. I don't know what kind of caves you have there. How far away are Carlsbad Caverns or Yucca Flats? Go in the, go down in there with the.
+Probably not. I don't know what kind of caves you have there. How far away are Carlsbad Caverns or Yucca Flats? Go in the, go down in there with the-
 
 [02:12:28] Art Bell:  
 Well, I'm not sure you'd want to. I mean, climbing down into the caves in Yucca Flats would be probably just as bad as staying above ground.

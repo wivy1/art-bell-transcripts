@@ -2617,7 +2617,7 @@ Thank you. One other thing about what I've, you know, I opened up in a big way y
 And so then in the with the remaining two dollars, you will retire to a lush South Pacific island,
 
 [02:14:50] Caller 24 (Mr. Fidget):  
-One could say, and that's not an exact figure. I'm going to have a business planning consultant person put this all together because it's outside of my area of expertise to deal with national marketing and product liability insurance and the.
+One could say, and that's not an exact figure. I'm going to have a business planning consultant person put this all together because it's outside of my area of expertise to deal with national marketing and product liability insurance and the-
 
 [02:15:04] Art Bell:  
 Well, what liability insurance? What could you do with a fidget? I mean, you might pinch yourself, I suppose.

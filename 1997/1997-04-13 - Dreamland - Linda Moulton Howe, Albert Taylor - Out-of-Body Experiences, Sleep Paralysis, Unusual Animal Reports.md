@@ -1864,7 +1864,7 @@ Okay, it's going to have to be quick.
 Okay. One time, I had a dream in which I felt my body levitating above the bed, and to make it simple, when I woke up, my head was down at the foot of the bed and my feet were up at the head. Now, what would you make of that?
 
 [02:19:01] Albert Taylor:  
-Your physical head was down at the.
+Your physical head was down at the-
 
 [02:19:03] Caller 10 (Don):  
 Yes, my body was physically turned 180 degrees.

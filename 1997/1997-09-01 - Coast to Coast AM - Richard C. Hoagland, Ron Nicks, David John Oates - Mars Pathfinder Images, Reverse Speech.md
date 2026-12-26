@@ -1325,7 +1325,7 @@ Yeah, I am now looking at this thing you call an ancient gyroscopic unit on Mars
 I haven't seen what's on the website, so I don't know what image he put up there. Art, but it's a black and white image, and I'm sure it's the same one that you've been looking at.
 
 [01:51:12] Richard C. Hoagland:  
-Problem. It's one of those composites I've been creating with the lettering and the arrows and the.
+Problem. It's one of those composites I've been creating with the lettering and the arrows and the-
 
 [01:51:16] Ron Nicks:  
 Oh, all right.

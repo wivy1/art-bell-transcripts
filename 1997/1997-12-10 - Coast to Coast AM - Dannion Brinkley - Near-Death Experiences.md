@@ -1176,7 +1176,7 @@ Thousands. But you're calculating there are about 75 books.
 I know there is out there, and I don't know who you are.
 
 [01:57:19] Art Bell:  
-That fell through the.
+That fell through the-
 
 [01:57:21] Dannion Brinkley:  
 No, it got turned out and knocked over and thrown out in the yard when they turned over all the file cabinets, whatever they were looking for, and plundering through. They went through every box and every file cabinet and dumped the stuff out and broke the. You know, I just I did it the best that I could after getting up and coming to clean all this stuff up that they just dumped out everything.

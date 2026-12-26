@@ -869,7 +869,7 @@ Yes, absolutely. Also, interestingly, some recent studies have shown. You know, 
 All right. So number one, human growth hormone, which is now available. Then what?
 
 [01:30:12] Ronald Klatz:  
-Okay. Well, well, I guess we don't start with human growth hormone. We probably want to start with proper nutrition and proper exercise. You know, eat right, exercise right. You know, avoid the.
+Okay. Well, well, I guess we don't start with human growth hormone. We probably want to start with proper nutrition and proper exercise. You know, eat right, exercise right. You know, avoid the-
 
 [01:30:22] Art Bell:  
 Wait a minute. Wait a minute. You're running right past that. Eat right. What does that mean?

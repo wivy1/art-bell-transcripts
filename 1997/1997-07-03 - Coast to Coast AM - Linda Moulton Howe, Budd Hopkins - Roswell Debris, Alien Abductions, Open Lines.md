@@ -1253,7 +1253,7 @@ The guy that says he's got that that Roswell stuff, gear or something like that,
 Who?
 
 [02:04:49] Caller 12:  
-I'm not sure the guy's name, but he was on the.
+I'm not sure the guy's name, but he was on the-
 
 [02:04:52] Art Bell:  
 Well, it sounds like you may be talking about somebody else entirely.

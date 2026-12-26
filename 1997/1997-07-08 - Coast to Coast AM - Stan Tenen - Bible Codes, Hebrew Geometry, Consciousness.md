@@ -1409,7 +1409,7 @@ Yeah, Art, I missed the show Friday night, and I briefly caught part of the repl
 Oh, yes, yes, yes, yes.
 
 [02:47:01] Caller 8:  
-And I just caught a brief snippet that Richard was talking about. There might be a connection with Dallas and Phoenix, and I was just wondering if you could give me a little bit of that. And I also had some information on that building with the.
+And I just caught a brief snippet that Richard was talking about. There might be a connection with Dallas and Phoenix, and I was just wondering if you could give me a little bit of that. And I also had some information on that building with the-
 
 [02:47:14] Art Bell:  
 No, he gave me no more than you heard. Now, I have had some email responses indicating that people believe that is the new AudioNet site in Dallas.

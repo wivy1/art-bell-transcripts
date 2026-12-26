@@ -1774,7 +1774,7 @@ Okay. Now forget us up. Now forget us up. Yeah, doubtful they'll give us that. T
 You bet it's doubtful they'd give us that. Anybody who's going to be in a war with anybody is going to use what they have. War is war.
 
 [02:09:55] David John Oates:  
-Absolutely. Now this one's a very significant. This next one, I've actually probably of all the reversals in this transcript, this is the one I've pondered the.
+Absolutely. Now this one's a very significant. This next one, I've actually probably of all the reversals in this transcript, this is the one I've pondered the-
 
 [02:10:04] Art Bell:  
 Oh no, you don't. No, you don't. Here's how I hang people up, David. A extremely significant reversal coming up from Colonel Corso, right after the news and commercials. That's how it's done in radio, David. Stay right there. Nominated for a Nobel, huh? David John Oates is my guest. We're talking about reverse speech right now. That of Colonel Corso.

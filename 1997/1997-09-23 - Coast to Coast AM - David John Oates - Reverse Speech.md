@@ -3165,7 +3165,7 @@ And backwards he says, denied the habits, and I said, dang you! And you got that
 All right. Well, I'll tell you what. Now, to be absolutely fair, let us do the one where George Bush got fired.
 
 [02:37:14] David John Oates:  
-Oh yes. Okay. Let's find that one. And this is Bill Clinton's inauguration, and it's a commentator introducing Clinton. No, introducing the.
+Oh yes. Okay. Let's find that one. And this is Bill Clinton's inauguration, and it's a commentator introducing Clinton. No, introducing the-
 
 [02:37:29] Art Bell:  
 Now everybody should recall as they listen to this that the country, in effect, did fire George Bush. Somehow or another, they were just fed up. They'd had enough. He ran a lousy campaign, and it was more or less a firing. Okay, go ahead, David.
