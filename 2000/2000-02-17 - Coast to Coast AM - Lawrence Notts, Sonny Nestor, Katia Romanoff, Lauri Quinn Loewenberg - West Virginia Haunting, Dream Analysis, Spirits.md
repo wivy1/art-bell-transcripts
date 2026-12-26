@@ -830,7 +830,7 @@ How old are you, Lawrence?
 I'm forty-nine.
 
 [00:47:19] Art Bell:  
-Forty-nine. during any of this, Lawrence, did you worry that you might get killed?
+Forty-nine. During any of this, Lawrence, did you worry that you might get killed?
 
 [00:47:29] Lawrence Notts:  
 Well, yes, it was it was frightful. After I talked to Todd Barker, I sort of tried to laugh it off, and he said, "Don't take this as a joke." He said, "These things, when they show up, he said, 'They more showed up in the United States this year than ever before.' But he said, "When they get tired playing mind games with, he said, 'They'll kill you.'" He says, "It's not unusual to have several people killed where these things is at." And that's that. gave me a new outlook on things, and I said, "Well, what can I do to save myself?" He said, "I can't guarantee you nothing, but wear a cross." He said, "Everybody messes with demon ghosts wears crosses." He said, "I can't guarantee it won't keep you alive, but he said, '

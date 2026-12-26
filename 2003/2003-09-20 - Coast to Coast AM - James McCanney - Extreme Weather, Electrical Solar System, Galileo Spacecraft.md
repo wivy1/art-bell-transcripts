@@ -1121,7 +1121,7 @@ That's the weather report. But definitely, the sun is much more active, and here
 And science has recently confirmed that for you.
 
 [01:43:08] James McCanney:  
-Yes, yes, it has, it has, and the the Russians did a very interesting experiment in the mid '90s where they scanned across the sun with an X-ray detector, and as they scanned in from the edge, they would subtract off what they knew was coming from the outer regions, and as they scanned and got deeper into the solar atmosphere, the X-rays got cooler, not hotter. Which basically, and they said they even found at a certain level there was a cool core. In other words, there was some kind of a planetary core to the sun, and literally the fusion was up in the atmosphere, which right there confirmed everything I said.
+Yes, yes, it has, it has, and the Russians did a very interesting experiment in the mid '90s where they scanned across the sun with an X-ray detector, and as they scanned in from the edge, they would subtract off what they knew was coming from the outer regions, and as they scanned and got deeper into the solar atmosphere, the X-rays got cooler, not hotter. Which basically, and they said they even found at a certain level there was a cool core. In other words, there was some kind of a planetary core to the sun, and literally the fusion was up in the atmosphere, which right there confirmed everything I said.
 
 [01:43:50] Art Bell:  
 Very near the end of the disk or the edge of the disk, all the way around.
@@ -1268,7 +1268,7 @@ Right.
 So I don't just dismiss all of this out of hand. But do you? Is it your view that there is a Planet X coming, or has been here in the past?
 
 [01:58:30] James McCanney:  
-Well, for example, the the 3,600 year time frame that people keep quoting is actually related to the Venus event, which was you know what Velikovsky was talking about. And if if it became the planet Venus, then it's not out there to come back again. So true that you know a lot of people mix stuff together is what I'm saying, not realizing that they're contradicting themselves in doing so. So, but it does appear from old you know the Sumerian, the the Egyptian, obviously when Solon went back and talked to the Egyptians from Greece, they told him, yeah, this has happened to us, and it's a major catastrophe. It comes from outside,
+Well, for example, the 3,600 year time frame that people keep quoting is actually related to the Venus event, which was you know what Velikovsky was talking about. And if if it became the planet Venus, then it's not out there to come back again. So true that you know a lot of people mix stuff together is what I'm saying, not realizing that they're contradicting themselves in doing so. So, but it does appear from old you know the Sumerian, the the Egyptian, obviously when Solon went back and talked to the Egyptians from Greece, they told him, yeah, this has happened to us, and it's a major catastrophe. It comes from outside,
 
 [01:59:19] James McCanney:  
 And the Hopi Indians from your area of the world talk about that. In fact, I was listening to Robert Ghost Wolf one night. You were talking with him, and of course, being a comet guy, I was listening, and he's talking about the seven levels of Earth change, and

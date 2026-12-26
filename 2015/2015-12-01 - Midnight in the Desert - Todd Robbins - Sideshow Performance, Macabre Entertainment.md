@@ -1019,7 +1019,7 @@ Discovery used to be a really straight-laced network, and it was almost like you
 No.
 
 [01:29:41] Art Bell:  
-Well, you can, but I-I mean, the truth is that most people decry it, but watch it.
+Well, you can, but I mean, the truth is that most people decry it, but watch it.
 
 [01:29:47] Todd Robbins:  
 Yeah, yeah, and I, you know, with there's darkness in us all, and if you acknowledge that, Carl Jung said that the best way to understand the darkness of others is to come to grips with the darkness in yourself, and I think if you understand it's there, that's the best way of dealing with it. That so you don't go down the road of these dark people that we chronicle in True Nightmares, and that you see doing awful things all around us. It just reminds us that we all have that potential, and we should celebrate the fact that we haven't gone down that road and we haven't made those choices.

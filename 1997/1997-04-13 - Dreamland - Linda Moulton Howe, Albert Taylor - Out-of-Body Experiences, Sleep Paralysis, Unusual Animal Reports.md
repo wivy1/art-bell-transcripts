@@ -167,7 +167,7 @@ Hi. Thank you very much. That was great.
 Well, it was great actually, and of you, not me. I just read it, Albert. I have all my life, all my life, it has been my dream to fly.
 
 [00:37:11] Art Bell:  
-I mean, there is no dream that I've ever had, including the sexual ones, that I I more treasure than my flying dreams. And I'm talking about that kind of flying, you know, over the houses and the power poles, and not real high, but skimming along.
+I mean, there is no dream that I've ever had, including the sexual ones, that I more treasure than my flying dreams. And I'm talking about that kind of flying, you know, over the houses and the power poles, and not real high, but skimming along.
 
 [00:37:27] Albert Taylor:  
 Right.

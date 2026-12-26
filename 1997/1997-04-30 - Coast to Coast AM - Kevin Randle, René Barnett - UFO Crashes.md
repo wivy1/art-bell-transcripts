@@ -308,7 +308,7 @@ Oh, that that aired on Strange Universe. Correct. And I think, again, I'm dubiou
 All right.
 
 [00:22:38] René Barnett:  
-Speaking Speaking of that alien interview, as it's called by Rocket Pictures, who who owns the the full two minutes and fifty five seconds of available footage on that. We're doing a follow up on that next Tuesday on Strange Universe. Oh really? Right, and we're still continuing to continuing our investigation into that and seeking out any evidence that anyone might have to corroborate this or to disprove it. Okay.
+Speaking Speaking of that alien interview, as it's called by Rocket Pictures, who who owns the full two minutes and fifty five seconds of available footage on that. We're doing a follow up on that next Tuesday on Strange Universe. Oh really? Right, and we're still continuing to continuing our investigation into that and seeking out any evidence that anyone might have to corroborate this or to disprove it. Okay.
 
 [00:23:09] Art Bell:  
 Another category, then, and this is probably the most important to me of them all, and it is hard physical evidence, evidence that can be examined, analyzed, and all the rest of it. Now, I happen to be in possession of something affectionately called Art's Parts, made up of two shipments. We got one of aluminum pieces, which are extremely pure, but not very interesting beyond the fact of their purity. The second shipment, though, was of material made up of bismuth and magnesium.

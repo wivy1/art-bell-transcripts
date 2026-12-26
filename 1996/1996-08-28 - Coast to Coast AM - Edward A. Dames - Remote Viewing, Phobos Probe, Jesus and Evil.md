@@ -431,7 +431,7 @@ I think there would be one instance where that might be the case, and that was w
 Oh of course.
 
 [00:42:03] Edward A. Dames:  
-The Hanta virus. There was another problem that that aggravated the the Hanta virus epidemic, and that was what was called an algal bloom. And my company picked up on the growth in the cisterns, particularly in the Navajo lands and in the pueblos along the Rio Grande. The cisterns were... had an overgrowth of blue-green algae. Blue-green algae produces an extremely deadly toxin. That toxin suppressed the immune systems of many people and led to aggravation of the toxicological insult by the hantavirus. We were pretty sure that this was going to and I did. I I was on the phone with the Center for Disease Control and other agencies, but not quickly enough.
+The Hanta virus. There was another problem that that aggravated the Hanta virus epidemic, and that was what was called an algal bloom. And my company picked up on the growth in the cisterns, particularly in the Navajo lands and in the pueblos along the Rio Grande. The cisterns were... had an overgrowth of blue-green algae. Blue-green algae produces an extremely deadly toxin. That toxin suppressed the immune systems of many people and led to aggravation of the toxicological insult by the hantavirus. We were pretty sure that this was going to and I did. I I was on the phone with the Center for Disease Control and other agencies, but not quickly enough.
 
 [00:42:55] Art Bell:  
 All right, Wildcard Line, you're on the air with Major Ed Dames.

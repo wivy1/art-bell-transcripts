@@ -937,7 +937,7 @@ How are you?
 Fine.
 
 [01:06:40] Caller 12 (Al):  
-I've been wanting to reach you for quite some time, and I'm surprised I got through. But anyway, I've been listening to the show for well over a year now, and what's held my interest were the the Egyptian discussions on the artifacts.
+I've been wanting to reach you for quite some time, and I'm surprised I got through. But anyway, I've been listening to the show for well over a year now, and what's held my interest were the Egyptian discussions on the artifacts.
 
 [01:06:55] Art Bell:  
 Yes.

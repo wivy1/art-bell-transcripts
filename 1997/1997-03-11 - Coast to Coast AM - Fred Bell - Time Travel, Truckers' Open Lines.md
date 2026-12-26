@@ -4111,7 +4111,7 @@ I've got you.
 You said the other day that someone asked you if you were going to buy the tapes, but I didn't hear your answer.
 
 [03:14:39] Art Bell:  
-The answer is, I'm thinking about it. I don't know if I want to remote view. I I probably wouldn't even have to buy them. I'm sure Ed would send them if I asked. I'm thinking about it. That's my answer.
+The answer is, I'm thinking about it. I don't know if I want to remote view. I probably wouldn't even have to buy them. I'm sure Ed would send them if I asked. I'm thinking about it. That's my answer.
 
 [03:14:52] Caller 56 (Rob):  
 I mean, you can immediately prove to your best friend who says it's not true. My buddy Dirk, he says that you know it's not true. There's no way. It's just a just a gimmick. And I'm thinking, well, I'll get the tape for 250. You know, 300, 350 Canadian, whatever exchange is.

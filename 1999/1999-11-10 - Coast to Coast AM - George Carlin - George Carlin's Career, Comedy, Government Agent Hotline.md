@@ -2722,7 +2722,7 @@ I don't know. I they they left again.
 What'd you do with it?
 
 [03:02:38] Caller 14:  
-Well, we went to a fourth level security code. The base was shut down. The black Blackhawks came in and I was surrounded by probably about ten Humvees, and that's when I had to go into debriefing. And they pulled me they pulled me in and they sat me down with a team of people. They probed me and they really wanted to know what was going on. They had some artist render sketches, and they became very concerned. And evidently, there is a race of alien species that that maybe is from another planet, but they definitely are involved in the politics of mankind on an international scale. Apparently, that's one of the the dual purposes of NATO is is also for some of these you know some of these things that happen, and it's pretty scary to see how advanced we are as a culture technically already, and some things that we don't do for the inhabitants of the planet. I just began to become upset thinking that you know I didn't have the IQ some of these people had, and they knew all these things. And see, I have a degree. I'm educated.
+Well, we went to a fourth level security code. The base was shut down. The black Blackhawks came in and I was surrounded by probably about ten Humvees, and that's when I had to go into debriefing. And they pulled me they pulled me in and they sat me down with a team of people. They probed me and they really wanted to know what was going on. They had some artist render sketches, and they became very concerned. And evidently, there is a race of alien species that that maybe is from another planet, but they definitely are involved in the politics of mankind on an international scale. Apparently, that's one of the dual purposes of NATO is is also for some of these you know some of these things that happen, and it's pretty scary to see how advanced we are as a culture technically already, and some things that we don't do for the inhabitants of the planet. I just began to become upset thinking that you know I didn't have the IQ some of these people had, and they knew all these things. And see, I have a degree. I'm educated.
 
 [03:04:03] Art Bell:  
 Okay, so we've got to get down to it. So you left the organization with the purple crystal in tow, I take it, and so that's what got you threatened.
@@ -2764,7 +2764,7 @@ Hi, Art.
 Hello.
 
 [03:06:02] Caller 15:  
-I just want this to say. I I used to like George Carlin, but after hearing his comments, he's whacked.
+I just want this to say. I used to like George Carlin, but after hearing his comments, he's whacked.
 
 [03:06:13] Art Bell:  
 Think so?

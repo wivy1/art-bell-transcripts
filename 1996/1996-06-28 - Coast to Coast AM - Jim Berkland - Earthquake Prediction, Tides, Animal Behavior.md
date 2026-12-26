@@ -1163,7 +1163,7 @@ No, I just was aware of what they're doing up in the Tehachapi's, and it was int
 That's right. And
 
 [01:19:45] Jim Berkland:  
-I said, "Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and drowned.
+I said, "Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and drowned.
 
 [01:20:16] Unknown Speaker 3:  
 Yep.

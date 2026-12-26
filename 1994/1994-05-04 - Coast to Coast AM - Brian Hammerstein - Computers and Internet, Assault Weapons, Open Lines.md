@@ -1627,7 +1627,7 @@ Right.
 I sure don't want talk to disappear.
 
 [01:35:53] Art Bell:  
-Boy, I don't either. I hope this sale doesn't mean it's going to. But I-I don't think so, and I'll tell you why. If you look at the surveys of Seattle right now, KVI is so much on top of it that nobody in their right mind, with any business sense at all, would tamper with such a thing.
+Boy, I don't either. I hope this sale doesn't mean it's going to. But I don't think so, and I'll tell you why. If you look at the surveys of Seattle right now, KVI is so much on top of it that nobody in their right mind, with any business sense at all, would tamper with such a thing.
 
 [01:36:13] Caller 18 (Barb):  
 Well, that's business sense. How about political motivation?

@@ -233,7 +233,7 @@ Yes, and if the person is alive, then we'll locate the present position of the p
 I don't have that answer.
 
 [00:30:34] Ed Dames:  
-If this were if he were I mean if you were he or if you wanted to drop off the face of the earth, I'm not sure you want you would want former psychic spies hunting you down and locating you, so I'm not sure about the the ethicalness of this. We're going to do it, but I'm a little bit questioning.
+If this were if he were I mean if you were he or if you wanted to drop off the face of the earth, I'm not sure you want you would want former psychic spies hunting you down and locating you, so I'm not sure about the ethicalness of this. We're going to do it, but I'm a little bit questioning.
 
 [00:30:53] Art Bell:  
 How frequently are ethics an issue in remote viewing? In other words, how many time, what percentage of the time when people or companies, individuals come to you and they want you to do a job, how many times does it appear to be an ethical problem to you?

@@ -249,7 +249,7 @@ That's absolutely true. The phone company's underground installation. Evidently,
 A lot of what we do that's underground uses that same reasoning, doesn't it?
 
 [00:34:23] Richard Sauder:  
-A certain amount of it, not all of it by any means, but some of it, particularly what the Defense Department is doing, or at least that is what one would gather from the documentation that has been put out for public consumption. The the AT&T facilities, I understand, have living and survival headquarters. If what I've been told is true, it's a bit on the Spartan side.
+A certain amount of it, not all of it by any means, but some of it, particularly what the Defense Department is doing, or at least that is what one would gather from the documentation that has been put out for public consumption. The AT&T facilities, I understand, have living and survival headquarters. If what I've been told is true, it's a bit on the Spartan side.
 
 [00:34:52] Art Bell:  
 Figures. If the rest of us fry, at least the phone company survives, huh?

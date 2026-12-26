@@ -710,7 +710,7 @@ And I guess my question is: Well, I guess first of all, I've heard the ABC repor
 That that may or may not have any relationship.
 
 [01:03:19] Caller 3 (Alex):  
-Well, that's what I was saying. I didn't hear them say North Carolina in particular. They they didn't mention that in the the ABC news report that I heard. But in any way, my question with the hepatitis outbreak that you know that everybody's hearing about with the strawberries and that kind of deal, you know, that came from Mexico, right?
+Well, that's what I was saying. I didn't hear them say North Carolina in particular. They they didn't mention that in the ABC news report that I heard. But in any way, my question with the hepatitis outbreak that you know that everybody's hearing about with the strawberries and that kind of deal, you know, that came from Mexico, right?
 
 [01:03:38] Art Bell:  
 Right.

@@ -1953,7 +1953,7 @@ I wanted to talk to you about the Richard Hoagland experiments.
 Yes,
 
 [02:28:38] Caller 19 (Brian):  
-indeed. And thank you for making a believer out of me. I hadn't or partook in any of the other experiments because I just thought they wouldn't happen or really matter. And I heard about Richard and his experiment that you were going to do, and I decided it couldn't hurt. So I, I concentrated and lit a candle and everything. And
+indeed. And thank you for making a believer out of me. I hadn't or partook in any of the other experiments because I just thought they wouldn't happen or really matter. And I heard about Richard and his experiment that you were going to do, and I decided it couldn't hurt. So I concentrated and lit a candle and everything. And
 
 [02:28:58] Art Bell:  
 Well, now we all have to wonder. Richard went through horrid surgery, no question about that, and the heart attack surely could have killed him. But we have to wonder.

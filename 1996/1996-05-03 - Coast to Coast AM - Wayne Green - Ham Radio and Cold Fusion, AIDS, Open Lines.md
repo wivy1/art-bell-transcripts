@@ -443,7 +443,7 @@ That's one of the reasons I'm crazy. By the way, is that I do look into these th
 Well, that makes me crazy.
 
 [00:39:18] Art Bell:  
-Right. In 1989, two research chemists announced they had triggered a nuclear fusion reaction at room temperature, cold fusion. Now, I recall that there was a big hubbub, and I mean, it was sort of like, "Here it comes, the savior for the world, cold fusion, cheap, available power." It was on all the the networks, and then, it all fell apart. Other labs tried to duplicate it. Is my recollection is, and they couldn't. And we had story after story after story saying no, it's a mistake. Cold fusion does not work, and it's still being debated today. But but what do you say? Does cold fusion work?
+Right. In 1989, two research chemists announced they had triggered a nuclear fusion reaction at room temperature, cold fusion. Now, I recall that there was a big hubbub, and I mean, it was sort of like, "Here it comes, the savior for the world, cold fusion, cheap, available power." It was on all the networks, and then, it all fell apart. Other labs tried to duplicate it. Is my recollection is, and they couldn't. And we had story after story after story saying no, it's a mistake. Cold fusion does not work, and it's still being debated today. But but what do you say? Does cold fusion work?
 
 [00:40:10] Wayne Green:  
 Yes, it works, and boy does it work. And of course, yes, there were a few labs that were unable to duplicate the results that doctors Pons and Fleischmann reported back in 1989. But we found now that some of those labs budge their figures
@@ -881,7 +881,7 @@ Right.
 Anyway, this is fascinating, and so this is real. It works. The people can go see for themselves, try it for themselves, and I guess we need to do something about it.
 
 [00:55:48] Wayne Green:  
-One of the major funders, excuse me, in this field is Toyota, and indeed, doctors Pons and Fleischmann were so humiliated by the media response to the few laboratories that said, "Oh, this is baloney," and of course, the the newspapers love anything negative like that and played it up big. Well, Toyota came along to Pons and Fleischmann and said, "Look, we'll build you the laboratory of your dreams anywhere in the world. Where would you like it?" And they are now in a $25 million laboratory over in the French Riviera. Thank you.
+One of the major funders, excuse me, in this field is Toyota, and indeed, doctors Pons and Fleischmann were so humiliated by the media response to the few laboratories that said, "Oh, this is baloney," and of course, the newspapers love anything negative like that and played it up big. Well, Toyota came along to Pons and Fleischmann and said, "Look, we'll build you the laboratory of your dreams anywhere in the world. Where would you like it?" And they are now in a $25 million laboratory over in the French Riviera. Thank you.
 
 [00:56:25] Art Bell:  
 Well, they've got good taste. Now, how are they doing? I mean, are we getting any reports, or is it all now proprietary information?

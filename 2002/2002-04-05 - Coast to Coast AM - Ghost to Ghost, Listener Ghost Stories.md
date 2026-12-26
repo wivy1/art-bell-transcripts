@@ -1453,7 +1453,7 @@ Yes, yes, yes. He had cancer.
 I understand.
 
 [02:17:11] Caller 13:  
-And the next day, the next morning, just as I was waking up, I-I mean, I physically felt like a hug. The heat comes like next to your skin, and someone stroking my hair. Well, there was no one else in our home, and it-it really kind of freaked me out. Like I said, I'm very skeptical of anything. So when I went back to work, I told my partner. He was the only person I would tell, and he said, you know, you really need to just put this out of your mind and go on with it. Well, I kept thinking about it, and actually went to my director and told him what had happened and requested a lie detector test, which we do on a regular basis.
+And the next day, the next morning, just as I was waking up, I mean, I physically felt like a hug. The heat comes like next to your skin, and someone stroking my hair. Well, there was no one else in our home, and it-it really kind of freaked me out. Like I said, I'm very skeptical of anything. So when I went back to work, I told my partner. He was the only person I would tell, and he said, you know, you really need to just put this out of your mind and go on with it. Well, I kept thinking about it, and actually went to my director and told him what had happened and requested a lie detector test, which we do on a regular basis.
 
 [02:17:52] Art Bell:  
 That is interesting.

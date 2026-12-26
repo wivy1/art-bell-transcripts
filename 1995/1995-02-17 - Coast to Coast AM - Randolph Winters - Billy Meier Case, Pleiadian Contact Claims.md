@@ -893,7 +893,7 @@ Are you now a disciple of Billy Meier?
 [01:13:01] Randolph Winters:  
 No, I don't. I was never quite a disciple. As a matter of fact, I went going over there. I made three trips over there over a three-year period to stay for several months each time to learn what I could. It was just for my own path. And, and getting involved with the group over there. I became a member and finally caught myself getting caught up in member stuff. You know, being only being able to do this, only being able to talk about Billy material, and so I quit.
 
-And I'm not a follower type. I'm not much for one to get into groups in that kind of close-minded situation, so once I quit the group, which was in '90, that kind of cut me off from privileged information from the group. So I, I haven't gone over there since.
+And I'm not a follower type. I'm not much for one to get into groups in that kind of close-minded situation, so once I quit the group, which was in '90, that kind of cut me off from privileged information from the group. So I haven't gone over there since.
 
 [01:13:41] Art Bell:  
 All right, are you convinced beyond a reasonable doubt, to use an OJism, that all of this is real?

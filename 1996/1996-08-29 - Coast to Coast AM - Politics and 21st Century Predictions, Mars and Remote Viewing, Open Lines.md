@@ -3344,7 +3344,7 @@ Yeah. Your show keeps me sane, so thanks a lot. Well,
 You're welcome.
 
 [03:09:57] Caller 58 (Vicky):  
-I'm surprised by the number of people that listen to you. I I talk about how I didn't get much sleep the night before because I listened to the Art Bell show and and it just shocks me. So many people say, "Oh, you listen to Art Bell," and it's and I just don't think you realize how many listeners you really have.
+I'm surprised by the number of people that listen to you. I talk about how I didn't get much sleep the night before because I listened to the Art Bell show and and it just shocks me. So many people say, "Oh, you listen to Art Bell," and it's and I just don't think you realize how many listeners you really have.
 
 [03:10:13] Art Bell:  
 Well, I try not to think about it.

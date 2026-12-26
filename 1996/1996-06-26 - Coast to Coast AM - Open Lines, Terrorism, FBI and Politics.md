@@ -745,7 +745,7 @@ Pretty pretty good looking gal.
 Yes, oh, very nice looking. She said that that file, that list, was in the vault, and she said it was distinct, Secret Service computer printout, green and white.
 
 [00:58:56] Art Bell:  
-You know, I I know, but the the Secret Service, sir, said it could not possibly have. They specifically said, as a matter of fact, it could not possibly have come from any of their computers. You know what? It's getting to the point where I don't care. How about that? It's getting to the point. I swear to you, where I don't care. It's not going to make any difference. Obviously, nobody's going to get nailed. Livingstone has quit, and I'm feeling very apathetic about it once again. And I'm tempted to read this about Bob Dole again. It's pretty. It's pretty eerily and hurtfully right on. And maybe after the bottom of the hour, maybe at the top, I'll read it. First time caller line, you're on the air.
+You know, I I know, but the Secret Service, sir, said it could not possibly have. They specifically said, as a matter of fact, it could not possibly have come from any of their computers. You know what? It's getting to the point where I don't care. How about that? It's getting to the point. I swear to you, where I don't care. It's not going to make any difference. Obviously, nobody's going to get nailed. Livingstone has quit, and I'm feeling very apathetic about it once again. And I'm tempted to read this about Bob Dole again. It's pretty. It's pretty eerily and hurtfully right on. And maybe after the bottom of the hour, maybe at the top, I'll read it. First time caller line, you're on the air.
 
 [00:59:46] Caller 12 (Mark):  
 Hey, how's it going there, Mr. Bell?

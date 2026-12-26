@@ -18,7 +18,7 @@ Now I'm going up to Oregon, and I'm not sure where in Oregon we'll ask. A place 
 Good evening. How are you, Art?
 
 [00:06:42] Art Bell:  
-Oh, just fine. Thank you for taking the time to join us this evening, Ray, I have been desperately seeking information-good information-on the whole Bigfoot thing. We've heard so much about it. I've even got a Bigfoot sound, a yell that purports to be Bigfoot, and I-I frankly think might be. I don't know. First of all, Ray, how did you get involved? What's the Western Bigfoot Association, and what's it all about?
+Oh, just fine. Thank you for taking the time to join us this evening, Ray, I have been desperately seeking information-good information-on the whole Bigfoot thing. We've heard so much about it. I've even got a Bigfoot sound, a yell that purports to be Bigfoot, and I frankly think might be. I don't know. First of all, Ray, how did you get involved? What's the Western Bigfoot Association, and what's it all about?
 
 [00:07:15] Ray Crowe:  
 Well, Western Bigfoot Society is just one of those things that popped up out of nowhere. I have a little used book shop, and one of my customers was interested in Bigfoot, and they actually got me interested in it back in the summer of '91.

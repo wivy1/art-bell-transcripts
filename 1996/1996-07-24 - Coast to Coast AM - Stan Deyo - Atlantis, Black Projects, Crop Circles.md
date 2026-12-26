@@ -305,7 +305,7 @@ You see what I'm talking about? You know that circular thing?
 I do. Yes.
 
 [00:32:05] Stan Deyo:  
-And I looked at the the photo, and I thought, "Good grief, he's right. I wonder if there's some kind of a connection, language-wise, with just the image of that spiraling or that spiral disc like that,
+And I looked at the photo, and I thought, "Good grief, he's right. I wonder if there's some kind of a connection, language-wise, with just the image of that spiraling or that spiral disc like that,
 
 [00:32:15] Art Bell:  
 Wow!

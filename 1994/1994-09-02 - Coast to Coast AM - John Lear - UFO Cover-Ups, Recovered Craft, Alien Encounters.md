@@ -1644,7 +1644,7 @@ I'm trying. Second of all, without getting very in depth at all about religion, 
 All right, that's a reasonable question, sir. John, do these beings themselves have a religious faith that we are aware of?
 
 [01:58:25] John Lear:  
-Well, in answer to your question, let me tell you what Whitley Strieber said about that when he was abducted, and he's absolutely horrendously terrified, and he's screaming and he's saying, "Oh God, oh God, help me! God, God, please help me!" And the the little greys are looking down, and very coolly they said, "Why do you call for their God? For your God? There's only us up here."
+Well, in answer to your question, let me tell you what Whitley Strieber said about that when he was abducted, and he's absolutely horrendously terrified, and he's screaming and he's saying, "Oh God, oh God, help me! God, God, please help me!" And the little greys are looking down, and very coolly they said, "Why do you call for their God? For your God? There's only us up here."
 
 [01:58:54] Art Bell:  
 That that will certainly serve as a as an answer. No question about it. On the wild card line, you're on the air with John Lear. Good morning.

@@ -2059,7 +2059,7 @@ Yes, sir. My name's A.J. from Huffman, Texas.
 Yes, A.J.
 
 [01:54:39] Caller 35 (A.J.):  
-And I'm a first-time caller, but seems to me like if Douglas is going to help this man at all, he needs to know something about some of the cases. He says he knows something about Waco, and if he knew anything about Waco, he would have known that the jury found the people innocent, the judge overturned it, the and as far as who shot first, most people, and in the courtroom, it came out that the the ATF shot first. The ATF didn't serve a warrant, didn't have the warrant, didn't have a legal warrant anyhow.
+And I'm a first-time caller, but seems to me like if Douglas is going to help this man at all, he needs to know something about some of the cases. He says he knows something about Waco, and if he knew anything about Waco, he would have known that the jury found the people innocent, the judge overturned it, the and as far as who shot first, most people, and in the courtroom, it came out that the ATF shot first. The ATF didn't serve a warrant, didn't have the warrant, didn't have a legal warrant anyhow.
 
 [01:55:20] Art Bell:  
 Well, we're not here to reargue Waco, sir.

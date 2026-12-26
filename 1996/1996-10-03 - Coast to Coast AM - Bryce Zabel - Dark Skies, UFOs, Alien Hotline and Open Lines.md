@@ -2945,7 +2945,7 @@ Well, a pleasant good morning to you from Oklahoma.
 Yes, sir.
 
 [02:40:06] Caller 35:  
-Yes, sir. I, I suspected when I heard about this bolide tonight that you would figure it out what it was, and you're going to hold your lines open next half hour, are you?
+Yes, sir. I suspected when I heard about this bolide tonight that you would figure it out what it was, and you're going to hold your lines open next half hour, are you?
 
 [02:40:16] Art Bell:  
 Oh yes.

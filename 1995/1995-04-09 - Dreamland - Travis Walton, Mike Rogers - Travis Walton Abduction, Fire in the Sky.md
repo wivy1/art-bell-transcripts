@@ -625,7 +625,7 @@ I've got you.
 That was done several times in the movie because the movie involved a lot more characters everywhere along, and they had to simplify that, I guess, is the only explanation I know of. But it makes sense that they would do that.
 
 [00:30:04] Art Bell:  
-Well, there was one point there where I guess just before the the law arrived, you said, "Look, we're going to stick with our story," or somebody said, "We're going to stick with our story." Was there a general agreement to do that?
+Well, there was one point there where I guess just before the law arrived, you said, "Look, we're going to stick with our story," or somebody said, "We're going to stick with our story." Was there a general agreement to do that?
 
 [00:30:17] Mike Rogers:  
 Well, it's funny. I think the movie was trying to play kind of a murder mystery type of thing to the audience.

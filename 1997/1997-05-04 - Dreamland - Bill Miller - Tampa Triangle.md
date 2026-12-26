@@ -426,7 +426,7 @@ Right.
 We're not flammable, particularly. So it's just flat impossible. Do you have any ideas? I mean, I thought I would ask you what you think could do that.
 
 [00:31:35] Bill Miller:  
-Well, the the FBI came in and examined the case, and and they their finding was that it was unusual and improbable. They determined that no known chemical agents were involved. It wasn't smoking.
+Well, the FBI came in and examined the case, and and they their finding was that it was unusual and improbable. They determined that no known chemical agents were involved. It wasn't smoking.
 
 [00:31:47] Art Bell:  
 Unusual and improbable is that the actual.

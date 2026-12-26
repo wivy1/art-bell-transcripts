@@ -199,7 +199,7 @@ Okay. That was coming directly from the FBI. We taped it. We have where police o
 Within a few hours after that, the the APB out for the Middle Eastern connection kind of died off. You know, inside law enforcement sources say the FBI, you know, told them specifically pull the APB from the Middle Eastern man off. Quit giving it away. Okay, quit quit asking for him.
 
 [00:17:55] Art Bell:  
-All right, let me stop you there. I, I remember a report - maybe that's further down line - that two Pakistanis, I believe it was Pakistanis, were detained and questioned by the FBI for a period of time and then let go. Now, do you recall that?
+All right, let me stop you there. I remember a report - maybe that's further down line - that two Pakistanis, I believe it was Pakistanis, were detained and questioned by the FBI for a period of time and then let go. Now, do you recall that?
 
 [00:18:14] Mike:  
 I, I don't- I, I recall.

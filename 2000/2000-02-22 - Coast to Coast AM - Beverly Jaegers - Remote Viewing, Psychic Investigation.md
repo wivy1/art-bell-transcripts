@@ -1480,7 +1480,7 @@ Some in the group are more or less medical intuitives, if you want to use a term
 Yes, I, I, to be honest with you, my dear, I cannot think of a single profession, it wouldn't be bettered by learning this.
 
 [01:26:18] Caller 1:  
-Really, I find everything so interesting. Like I, I chose biochemistry because I like physics and math and biological functions and everything. So I'm really interested in knowing about everything. And it seems like this really gives you an opportunity to touch on things that you can't, you know, always get from the book.
+Really, I find everything so interesting. Like I chose biochemistry because I like physics and math and biological functions and everything. So I'm really interested in knowing about everything. And it seems like this really gives you an opportunity to touch on things that you can't, you know, always get from the book.
 
 [01:26:37] Art Bell:  
 Well,

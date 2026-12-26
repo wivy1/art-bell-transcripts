@@ -392,7 +392,7 @@ Yes,
 [00:51:48] Greg Long:  
 And has had them all analyzed and has shown clearly that it's not an owl. They do share the same frequency band and similarities, and they seem to be the same sound.
 
-Now, the the interesting thing about this particular tape that you have is that it was recorded in April of 1975, and at the same time in the same month on the Yakima Indian Reservation, which would have been several hundred miles to the east, Bill Vogel was receiving reports of beeping sounds. And in fact, I interviewed a witness on the reservation who himself had heard these. I found it's extremely interesting because here we have independent witnesses, we had a recording, and then most recently, as I mentioned, there have been some other recordings that have surfaced of the same sound. So, yes,
+Now, the interesting thing about this particular tape that you have is that it was recorded in April of 1975, and at the same time in the same month on the Yakima Indian Reservation, which would have been several hundred miles to the east, Bill Vogel was receiving reports of beeping sounds. And in fact, I interviewed a witness on the reservation who himself had heard these. I found it's extremely interesting because here we have independent witnesses, we had a recording, and then most recently, as I mentioned, there have been some other recordings that have surfaced of the same sound. So, yes,
 
 [00:52:36] Art Bell:  
 But it appears to be associated with something that he's seeing. I mean, clearly from what he said, he was seeing. He said an object.

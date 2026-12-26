@@ -2921,7 +2921,7 @@ Yeah. Well, I'll be sure to catch that.
 All right, sir. Okay. Right. Take care. Yes, the answer to that is yes, and I hope that some of you will crank out recorders. I know that you didn't expect it tonight. I didn't, so you weren't prepared for it. Tomorrow night, get out your recorders. Fine, record it, tear it apart, listen to it. At least that way, you'll have the facts, or you'll have them as they were given. And so we don't have to try to remember what he said. We'll hear again what he said, and you'll be able to record it. And if you wish, transcribe it and tear it apart. East of the Rockies, you're on the air.
 
 [02:52:37] Caller 44:  
-Yes, I'm calling about the the Bigfoot story.
+Yes, I'm calling about the Bigfoot story.
 
 [02:52:42] Art Bell:  
 Yes, sir.

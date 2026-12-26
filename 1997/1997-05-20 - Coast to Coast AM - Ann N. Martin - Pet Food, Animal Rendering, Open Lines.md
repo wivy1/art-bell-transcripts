@@ -1003,7 +1003,7 @@ I know. No, nobody's blaming you, sir.
 No, that wasn't the renderers. We were just trying to discourage that process because the pet food companies got wind of it after a while. They they they wouldn't accept our product, so we had to discontinue taking the dogs and the cats.
 
 [01:00:33] Art Bell:  
-All right. I I appreciate the call, and Ann. Hold on for a moment. We'll do another half hour of calls. Did any of you know this was going on? Apparently, those like this gentleman who have worked in such plants, no. I sure didn't. I won't sleep as well. I wonder what we can do about it. And again, I ask, if anybody out there in the press with the proper body parts would contact Ann Martin. It sounds to me like you'd have quite a story.
+All right. I appreciate the call, and Ann. Hold on for a moment. We'll do another half hour of calls. Did any of you know this was going on? Apparently, those like this gentleman who have worked in such plants, no. I sure didn't. I won't sleep as well. I wonder what we can do about it. And again, I ask, if anybody out there in the press with the proper body parts would contact Ann Martin. It sounds to me like you'd have quite a story.
 
 [01:02:45] Art Bell:  
 Wonderful world, is it a wonderful world? Good morning, everybody. I'm Art Bell. My guest is Ann Martin, and she's in Canada, actually, and she's talking to you about something that is not going on just in Canada. It's going on here. It's actually going on worldwide. We're feeding our pets to our pets. Think about it for a minute. It's cannibalism.
@@ -2125,7 +2125,7 @@ Well, I like you had not heard anything about this until your show last week, an
 Yeah, but they wouldn't know, J J.
 
 [02:18:52] Caller 22 (JJ):  
-Well, well, what was odd is that the the lady knew all about it. She said, "Well, we do carry pet-free pet food." And I said, "What did you say?" And and I had her expound on it, and I couldn't believe that she knew about it.
+Well, well, what was odd is that the lady knew all about it. She said, "Well, we do carry pet-free pet food." And I said, "What did you say?" And and I had her expound on it, and I couldn't believe that she knew about it.
 
 [02:19:05] Art Bell:  
 Well, apparently, thank you. Some people do know about it. Very, very few people know about it. Pet-free pet food. And and I hope after tonight, a hell of a lot more people know about it. And I hope a lot of you take the time and trouble to order that tape, spread it about, so more people know about it. And maybe, despite the fact that we're butting our heads up against probably a multi-billion-dollar industry, people will do something about it. Eventually, if the news gets out, somebody will do something about it. It's wrong. It's just wrong. You know it. I know it, and I suspect the people doing it know it.

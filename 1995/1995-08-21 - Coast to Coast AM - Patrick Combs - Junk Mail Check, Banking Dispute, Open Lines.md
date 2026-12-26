@@ -678,7 +678,7 @@ Okay, what do you want? Let's try that.
 I have, Art. I have always wanted to give the money back, and I'll tell you why, because my life is far bigger than $95,000. I feel very fortunate because early on, somewhere along the line of my life, I learned principles of success that make any person feel far more valuable than $100,000. I'm sure you know this yourself, right? You would not leave the country for a hundred thousand.
 
 [01:04:15] Art Bell:  
-No, I wouldn't. I would not. Exactly. But but what if legally the the hundred thousand could be yours?
+No, I wouldn't. I would not. Exactly. But but what if legally the hundred thousand could be yours?
 
 [01:04:23] Patrick Combs:  
 Well, you know, I don't think that that a person you know I don't think that that you should do what you have the right to do, I think you should do the right thing.

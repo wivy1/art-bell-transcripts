@@ -3361,7 +3361,7 @@ That happens, yeah.
 Yeah.
 
 [02:39:11] Caller 41 (Kendra):  
-Well, that's okay, but you know, I I also want to tell you that I would like to strangle that woman the other night. That was quite rude to you, and didn't have a clue, and proceeded to tell you what you thought, and and I thought that was like way out of line, and I would have slapped her if I could have found her.
+Well, that's okay, but you know, I also want to tell you that I would like to strangle that woman the other night. That was quite rude to you, and didn't have a clue, and proceeded to tell you what you thought, and and I thought that was like way out of line, and I would have slapped her if I could have found her.
 
 [02:39:31] Art Bell:  
 I like the word strangulation.

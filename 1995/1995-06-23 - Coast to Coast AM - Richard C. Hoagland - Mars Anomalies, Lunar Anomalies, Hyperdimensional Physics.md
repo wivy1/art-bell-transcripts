@@ -2647,7 +2647,7 @@ Which basically winds up with a piece of the Pacific being ejected as a new moon
 Okay.
 
 [02:20:53] Richard C. Hoagland:  
-It's called a "Crack in the World", and the the idea basically is that in an experiment gone wrong, you know, the military guys basically create a crack that races around the world, and it's diverted into a circle and it winds up ejecting a plug of material from the Pacific.
+It's called a "Crack in the World", and the idea basically is that in an experiment gone wrong, you know, the military guys basically create a crack that races around the world, and it's diverted into a circle and it winds up ejecting a plug of material from the Pacific.
 
 [02:21:09] Art Bell:  
 So that could have been the way the moon formed.

@@ -1437,7 +1437,7 @@ Yeah.
 All right. Well, this year it's number eighty-seven.
 
 [01:40:29] Caller 35 (Bud):  
-Number eighty-seven. and could I say something else? I was listening to one of your callers while I was hanging on the phone here, and he's talking about your smoking.
+Number eighty-seven. And could I say something else? I was listening to one of your callers while I was hanging on the phone here, and he's talking about your smoking.
 
 [01:40:37] Art Bell:  
 Yes,

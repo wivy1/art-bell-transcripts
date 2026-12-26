@@ -338,7 +338,7 @@ Well, that is a really outgrown scenario. The new scenario for nuclear war is pr
 Really?
 
 [00:36:07] Philip Hoag:  
-And this is, you know, government studies. And so, when I started studying into this and finding out, you know, what the real story was, I started building shelter systems that had longer duration. A lot of the FEMA brochures are based on the the 14 day to 30 day stay scenario. Most of the structures that I've built and been involved in, we built them to go maybe a year and a half.
+And this is, you know, government studies. And so, when I started studying into this and finding out, you know, what the real story was, I started building shelter systems that had longer duration. A lot of the FEMA brochures are based on the 14 day to 30 day stay scenario. Most of the structures that I've built and been involved in, we built them to go maybe a year and a half.
 
 [00:36:33] Art Bell:  
 That's a long time in a shelter.

@@ -1223,7 +1223,7 @@ Yeah, and art, if I could, in the original web bot work, we did get some directi
 In Las Vegas.
 
 [01:15:20] George Ure:  
-In Las Vegas, so so so we you know, needless to say, it was it was mind-boggling to me when I woke up on my sailboat in San Francisco, where I was at the time, my wife and I were there. I woke up the the morning of 9/11, watched it in the aft cabin of the boat, and called my friends and called Clif and said, "Did you see what happened? Yeah, and we're both sitting back going, "Wow, cool."
+In Las Vegas, so so so we you know, needless to say, it was it was mind-boggling to me when I woke up on my sailboat in San Francisco, where I was at the time, my wife and I were there. I woke up the morning of 9/11, watched it in the aft cabin of the boat, and called my friends and called Clif and said, "Did you see what happened? Yeah, and we're both sitting back going, "Wow, cool."
 
 [01:15:49] Clif High:  
 Well, I was particularly crushed because I lost my entire legal and patent team in the incident. They worked at Sidley Austin, which was pretty well.

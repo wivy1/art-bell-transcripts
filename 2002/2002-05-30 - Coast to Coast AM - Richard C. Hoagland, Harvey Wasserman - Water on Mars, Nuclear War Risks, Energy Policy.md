@@ -1149,7 +1149,7 @@ Well, actually, I think the most serious threat we have is the an attack on a nu
 Well, yeah, all right, all right, all right.
 
 [01:07:33] Harvey Wasserman:  
-And that that remains the the number one threat as far as I'm concerned.
+And that that remains the number one threat as far as I'm concerned.
 
 [01:07:37] Art Bell:  
 Even that will do, Harvey, in terms of an argument about what kind of response we would have now.

@@ -1166,7 +1166,7 @@ Well, the reason why we haven't done this is realize that anti-aging research, t
 And you're saying the forces arrayed against this are so big and so powerful.
 
 [01:44:02] Ronald Klatz:  
-It has been the death. It has been the mark of death for a researcher's career until the last, maybe the last four or five years to even delve into the issues of anti-aging medicine. anti-aging medicine has developed as a science by serendipity, pure serendipity. Everything that we do has come out of cardiological, cardiac research, out of research in genetic engineering and cell biology, and all these other specialties. The National Institute on Aging, which is the U.S. government agency that spends money on aging research, their budget in 2002 was about a billion dollars or so. How much of that do you think they spent on anti-aging clinical research?
+It has been the death. It has been the mark of death for a researcher's career until the last, maybe the last four or five years to even delve into the issues of anti-aging medicine. Anti-aging medicine has developed as a science by serendipity, pure serendipity. Everything that we do has come out of cardiological, cardiac research, out of research in genetic engineering and cell biology, and all these other specialties. The National Institute on Aging, which is the U.S. government agency that spends money on aging research, their budget in 2002 was about a billion dollars or so. How much of that do you think they spent on anti-aging clinical research?
 
 [01:44:49] Art Bell:  
 How much?

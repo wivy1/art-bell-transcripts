@@ -319,7 +319,7 @@ We have some information that we could pass to Kathy post taste. We'd like to ge
 Kathy.
 
 [00:32:51] Kathy Kramer:  
-Huh. Yeah, I want would like to know more the details because this is one of the the very possible scenarios and and it just I I have some ideas on this as well.
+Huh. Yeah, I want would like to know more the details because this is one of the very possible scenarios and and it just I I have some ideas on this as well.
 
 [00:33:04] Edward A. Dames:  
 Well, you should never tell us your ideas because that's your control. That's a control, and by control I mean a control in an experiment. It's a way for you to know to test the credibility, the veracity, and the credibility of PSI TECH information. Don't tell us what you know. We'll tell you what we know.

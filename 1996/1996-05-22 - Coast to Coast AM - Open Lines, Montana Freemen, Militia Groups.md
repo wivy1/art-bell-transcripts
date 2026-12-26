@@ -2389,7 +2389,7 @@ But on this this Freemen thing,
 Yes.
 
 [02:33:29] Caller 36 (Russell):  
-Yeah, these people are, you know, they're coming way out of left field when they start interjecting the the Bible and God into this stuff. Because I mean, if there's anything Christ made clear, it's that you know that His kingdom was not of this world. And because His disciples said, "Oh, we're going to take up," you know, when Peter cut off the ear of the when they're getting ready to crucify him, Peter cut off one of the ears of one of the soldiers, and Jesus said, "Put the sword down," because you know, my kingdom's not of this world. So
+Yeah, these people are, you know, they're coming way out of left field when they start interjecting the Bible and God into this stuff. Because I mean, if there's anything Christ made clear, it's that you know that His kingdom was not of this world. And because His disciples said, "Oh, we're going to take up," you know, when Peter cut off the ear of the when they're getting ready to crucify him, Peter cut off one of the ears of one of the soldiers, and Jesus said, "Put the sword down," because you know, my kingdom's not of this world. So
 
 [02:34:01] Art Bell:  
 Well, well, there's also something about rendering to Caesar what Caesar's.

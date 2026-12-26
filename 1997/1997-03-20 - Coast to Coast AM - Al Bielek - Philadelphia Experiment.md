@@ -367,7 +367,7 @@ Not by a great deal because they were not using very high power on the ship. It 
 All right, we know how much RF. We talked about the RF extensively. What about the electric field? Do you know roughly what, how high a static voltage they were producing?
 
 [00:25:08] Al Bielek:  
-They weren't really. Excuse me. They weren't really producing a static voltage per se. It was the the RF field which has two components, electric and magnetic, and they were only concerned with the electric field effect, which would be measured in so many volts per meter, typically.
+They weren't really. Excuse me. They weren't really producing a static voltage per se. It was the RF field which has two components, electric and magnetic, and they were only concerned with the electric field effect, which would be measured in so many volts per meter, typically.
 
 [00:25:22] Art Bell:  
 Right.

@@ -83,7 +83,7 @@ And I think the evidence speaks for itself. I think, I for one, I am caught beca
 Very significant indeed. And even on the Hale-Bopp web page itself, there is a photograph on our web page now, along with all the others, of two identical, identically bright objects side by side. And we pulled that from the Hale-Bopp web site itself, and it is one of many, many, many photographs that, no matter how you feel about this controversy, you absolutely just can't ignore there is something there. Now it may be there may be a perfectly good scientific explanation for why something is there in many photographs and not there in many other photographs. I don't know what it is. I just do a talk show. I just know it's there.
 
 [00:13:02] Robert Morning Sky:  
-Well, that's right, and I think that that's one of the the contradictions of the people that are involved in let us say the other side because there's something there even on their website. The evidence is there, and so I just I am amazed at the retaliation that the two of you suffered, and I cannot say enough thank you guys for getting the ball going. Thank you very much.
+Well, that's right, and I think that that's one of the contradictions of the people that are involved in let us say the other side because there's something there even on their website. The evidence is there, and so I just I am amazed at the retaliation that the two of you suffered, and I cannot say enough thank you guys for getting the ball going. Thank you very much.
 
 [00:13:29] Art Bell:  
 All right, thank you. Back in August, you predicted the companion, but there's a lot more to it than that. Event one on your sheet, and I've got it here. The events of the procession, the parade will begin with the appearance of the twins.

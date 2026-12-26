@@ -2285,7 +2285,7 @@ Well, I guess without absolute knowledge, you have to be somewhat vague. But he 
 Yeah. All right. Thank you very much.
 
 [02:03:00] Art Bell:  
-Thank you very much. It's always been one of my favorite topics too, and I-I wonder, Mr. Templar, with people not having any conscious memory from alleged lifetime to lifetime in the process of reincarnation, how one is to improve if or come closer to perfection, as it is said, you're supposed to do, without conscious recollection of prior mistakes, how do you improve yourself?
+Thank you very much. It's always been one of my favorite topics too, and I wonder, Mr. Templar, with people not having any conscious memory from alleged lifetime to lifetime in the process of reincarnation, how one is to improve if or come closer to perfection, as it is said, you're supposed to do, without conscious recollection of prior mistakes, how do you improve yourself?
 
 [02:03:34] James S. Templar:  
 Well, again, you're taught where you generally you're supposed to, as the reincarnation theory goes, that you pick what you do and the person you want to be. So you actually you're forced to learn the lesson that you didn't learn or a new lesson you need to learn. So you've made the conscious decision beforehand that you will learn what you need to learn from when you reincarnate.

@@ -395,7 +395,7 @@ And so we're constantly in this junkyard of cosmic debris,
 Right? But generally, it burns in the atmosphere.
 
 [00:33:06] Larry Wilson:  
-When I was in Vietnam back in the late '60s, as a soldier, I remember at night watching the shooting stars. I I marvelled back then at how many there actually were when there was no other light source.
+When I was in Vietnam back in the late '60s, as a soldier, I remember at night watching the shooting stars. I marvelled back then at how many there actually were when there was no other light source.
 
 [00:33:24] Art Bell:  
 Yes, I have. I'm out here in the middle of the desert, and we see them like that here. There are many, as you point out, even at times of non-meteor showers, there are many, but they're small, and as long as they burn up, they're harmless. The ones we're talking about, or the ones you're talking about, are big and very harmful.
@@ -431,7 +431,7 @@ It was six point seven. I think
 Six point seven. All right. Well, that just adds to the list. And is this is the weather change in your view, and the earth movement we're experiencing now, some sort of message as well?
 
 [00:35:19] Larry Wilson:  
-Absolutely, absolutely. The the Earth is waxing old, if you will. It bears a very incredible burden. The even the volcanic activity. I was surprised recently to learn that there is a volcano right out of Mexico City, and also Mount Vesuvius, I believe, in Italy, and a number of others that have seismologists extremely worried because of the building pressures. Seem to indicate that a major, like Mount Pinatubo in the Philippines, a major eruption is forthcoming.
+Absolutely, absolutely. The Earth is waxing old, if you will. It bears a very incredible burden. The even the volcanic activity. I was surprised recently to learn that there is a volcano right out of Mexico City, and also Mount Vesuvius, I believe, in Italy, and a number of others that have seismologists extremely worried because of the building pressures. Seem to indicate that a major, like Mount Pinatubo in the Philippines, a major eruption is forthcoming.
 
 [00:36:14] Art Bell:  
 The eruption of Vesuvius would fulfill yet another Scallion prophecy. Are you aware of that?

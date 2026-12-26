@@ -411,7 +411,7 @@ And so I don't know how that part of it came out, but he knew. I mean, he, he kn
 And, and that started the healing process for me, which which lasted up until 1991, and and at that time, all of the healing work that I had done from, from, from '82 to, to '91 stopped. It just stopped abruptly.
 
 [00:36:24] Art Bell:  
-But the the word kind of got out, I guess somehow or another, underground or above ground. You might be able to tell me that, that you had this power, and people, I'm sure, began coming to you, and during that period of time, how did you handle that? What did you do?
+But the word kind of got out, I guess somehow or another, underground or above ground. You might be able to tell me that, that you had this power, and people, I'm sure, began coming to you, and during that period of time, how did you handle that? What did you do?
 
 [00:36:41] Gordon-Michael Scallion:  
 We started to just to see people and people, you know, started sending other people, and I felt that as long as, you know, as long as this thing was fairly quiet, you know, if it wasn't a lot of fanfare with it, that I would continue with it if it was helping people,
@@ -561,7 +561,7 @@ Has that, with regard to the Earth changes that you've seen, how's the batting a
 [00:50:06] Gordon-Michael Scallion:  
 It's changed significantly since actually since '91 when all this all this changed. Part of it is, I think, because I'm totally focused in one area now. Because when other things, the personal healing stopped and focused into the earth, I obviously became more aware.
 
-But I I noticed a big shift in the year 1987 because even in the '80s I was seeing visions of the earth, but they were scattered visions. They would come now and then, and and I would in 1982 I actually saw what the United States would look like at the turn of the century, and I sketched out and actually made a map in 1982, and and it was so far fetched that even I didn't believe it, and the reaction to people who I shared it with was so negative that I just withdrew it, and I said I said well this this is no place to spend my energy.
+But I noticed a big shift in the year 1987 because even in the '80s I was seeing visions of the earth, but they were scattered visions. They would come now and then, and and I would in 1982 I actually saw what the United States would look like at the turn of the century, and I sketched out and actually made a map in 1982, and and it was so far fetched that even I didn't believe it, and the reaction to people who I shared it with was so negative that I just withdrew it, and I said I said well this this is no place to spend my energy.
 
 [00:51:00] Art Bell:  
 Is that the map you now call the Earth Changes map?

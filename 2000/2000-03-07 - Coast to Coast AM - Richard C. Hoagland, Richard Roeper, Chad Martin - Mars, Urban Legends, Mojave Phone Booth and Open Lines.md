@@ -1001,7 +1001,7 @@ Well, there's no way, is there? I mean, but but this was, of course, these went 
 It really would. You'd think, you'd think that the authors, if you will, the creators of these urban legends, would step forward. But you know, trying to track the source of an urban legend is like trying to find the bottom of a bottomless pit. You know, you just keep spiraling downward, and you never find ground zero. And even with you know some of these warnings we talked about, where you know they're telling you about this or that virus or whatever the case may be, nobody has ever stepped forward to my knowledge and said, you know what, I'm the author of this urban legend.
 
 [01:06:41] Art Bell:  
-Well, even if they did, who would believe them? Would believe them? I mean, if you consider the the Kennedy assassination, right? If any person were to go to a microphone and have a press conference, and tell the real story of the conspiracy that killed Kennedy, yep, it would just go on the pile of ten thousand others,
+Well, even if they did, who would believe them? Would believe them? I mean, if you consider the Kennedy assassination, right? If any person were to go to a microphone and have a press conference, and tell the real story of the conspiracy that killed Kennedy, yep, it would just go on the pile of ten thousand others,
 
 [01:06:59] Richard Roeper:  
 Yeah,
@@ -3298,7 +3298,7 @@ No, but you know, I'm not so sure that's an urban legend.
 It's got to be one of the longest-lived ones.
 
 [03:02:18] Art Bell:  
-Yeah, there probably really is a Jersey Devil. I, I kind of question that when I first heard it too, but I had too many people call me with real stories.
+Yeah, there probably really is a Jersey Devil. I kind of question that when I first heard it too, but I had too many people call me with real stories.
 
 [03:02:26] Caller 17 (Dago Dave):  
 Really?

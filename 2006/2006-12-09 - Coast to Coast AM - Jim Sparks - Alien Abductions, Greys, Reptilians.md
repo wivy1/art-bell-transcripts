@@ -1415,7 +1415,7 @@ Hello, Art. Hello, Jim.
 Hi, Teresa.
 
 [03:06:56] Caller 9 (Teresa):  
-I didn't see. I didn't hear the whole show, so I, I might have missed this part. But I was curious if the aliens gave you any information about what we can do as individuals. It feels rather overwhelming, especially when our government is in denial or suppression about the whole subject. Sure, sure.
+I didn't see. I didn't hear the whole show, so I might have missed this part. But I was curious if the aliens gave you any information about what we can do as individuals. It feels rather overwhelming, especially when our government is in denial or suppression about the whole subject. Sure, sure.
 
 [03:07:15] Art Bell:  
 You're right about that. Yeah.

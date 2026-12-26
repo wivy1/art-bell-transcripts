@@ -380,7 +380,7 @@ Okay, you know, my uncle designed the damn thing that took Neil Armstrong there.
 All right, we'll hold it right there. We're at the bottom of the hour. Relax. We'll be back to you. And when we do get back, I'm going to ask you, because that's what we all want. I would much prefer they'd be nice guys than bad guys. I think we all would. But we should look rationally at what evidence there is for that, which is what we will do in a moment.
 
 [00:56:56] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. Participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:57:20] Art Bell:  
 It certainly is. I'm Art Bell, and my guest for CSETI is Dr. Steven M. Greer. Back in a moment.  In just a moment more, Doctor Greer is back.  Well, all right, a very very compelling case from Dr. Greer. See, said he's Dr. Greer, and Dr. Before I ask you another question, I would like you to, if you don't mind, I know that you've got some things that the average person materials that they can order, or purchase, or whatever. What have you got?

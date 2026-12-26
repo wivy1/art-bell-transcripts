@@ -2352,7 +2352,7 @@ Hey, it's nice to talk to you.
 Good to have you. What's up?
 
 [02:26:28] Caller 26:  
-Well, I really don't have a lot of time. I I can see we're running out of time, so I can't really get into my story. But
+Well, I really don't have a lot of time. I can see we're running out of time, so I can't really get into my story. But
 
 [02:26:33] Art Bell:  
 Well, you can give me a capsule version.

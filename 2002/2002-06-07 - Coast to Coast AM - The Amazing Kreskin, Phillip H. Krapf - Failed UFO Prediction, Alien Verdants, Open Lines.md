@@ -2333,7 +2333,7 @@ I know.
 And-
 
 [02:22:56] Art Bell:  
-I know. You're one of thousands, sir. I mean, look, since the the mid '80s, you know, when all of this came down, thousands of people have gone up there, and particularly in the earlier years, the sightings are legion. There's no question about the fact that kind of stuff is and has been flying up there. Period. It's the truth. It is flying up there.
+I know. You're one of thousands, sir. I mean, look, since the mid '80s, you know, when all of this came down, thousands of people have gone up there, and particularly in the earlier years, the sightings are legion. There's no question about the fact that kind of stuff is and has been flying up there. Period. It's the truth. It is flying up there.
 
 [02:23:18] Caller 22:  
 Oh yeah, yeah. I've gotten to see several things flying around up there that I have no explanation for. And living up there was absolutely terrific because you got to go up, go out there at night, and it was kind of like fishing-just wait to see what pops up. I often came in contact with the security personnel out there from time to time, and it's no longer Wagon Hut who has the contract. Not sure who has it.

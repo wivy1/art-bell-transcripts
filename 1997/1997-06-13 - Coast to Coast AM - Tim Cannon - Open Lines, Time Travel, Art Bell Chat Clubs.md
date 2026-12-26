@@ -3061,7 +3061,7 @@ I know, it's amazing.
 I know, wasn't what our founding fathers intended.
 
 [02:54:11] Art Bell:  
-Probably not. I-I frequently wondered if our founding fathers, some of them, could come forward in time and take a good look around 1997, look at the judicial system and so forth and so on.
+Probably not. I frequently wondered if our founding fathers, some of them, could come forward in time and take a good look around 1997, look at the judicial system and so forth and so on.
 
 [02:54:22] Caller 32 (Curtis):  
 They're rolling in their graves.

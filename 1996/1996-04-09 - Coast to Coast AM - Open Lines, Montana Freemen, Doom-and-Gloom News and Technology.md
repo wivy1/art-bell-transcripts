@@ -597,7 +597,7 @@ You know, you may be right because they-they certainly didn't have any. Well, an
 What do you think? I-I thought I was asking a rather good question. If women are not even allowed to testify for men, and there was a woman who could give witness to the fact that a freeman did not commit murder, do you think he would have a courtroom conversion and allow her testimony, or maintain until the end that her equipment wasn't right?
 
 [00:50:50] Caller 9:  
-Well, I-I think these guys are just sleazeballs, so they'll have the conversion.
+Well, I think these guys are just sleazeballs, so they'll have the conversion.
 
 [00:50:54] Art Bell:  
 All right, sir. Thank you very much for the call. We'll be right A wild card line. You're on the air. Hello.

@@ -2374,7 +2374,7 @@ That's about it. You give out something you can't get back. Otherwise, you don't
 Does that help you, caller?
 
 [03:44:17] Caller 9:  
-Well, I I just we can want to humbly say that that there is that one infinite spirit of love that is inexhaustible. That's right. That's right. My but but the question that I had, you know, in my studying of metaphysics, and I try to, I I do, stay within, you know, the the matrix of Christian principles. Yes, yes. I you know, but I come to realize that throughout Christendom that there is much phenomena to be studied. You know, from the Appalachian people who handle serpents and drink poison in the name of Christ and Gnosticalia and the church of the Demons and these exorcisms and apparitions and...
+Well, I I just we can want to humbly say that that there is that one infinite spirit of love that is inexhaustible. That's right. That's right. My but but the question that I had, you know, in my studying of metaphysics, and I try to, I I do, stay within, you know, the matrix of Christian principles. Yes, yes. I you know, but I come to realize that throughout Christendom that there is much phenomena to be studied. You know, from the Appalachian people who handle serpents and drink poison in the name of Christ and Gnosticalia and the church of the Demons and these exorcisms and apparitions and...
 
 [03:45:09] Art Bell:  
 So your question is?

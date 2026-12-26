@@ -3760,7 +3760,7 @@ And and there's there's just got to be a better way. And I, you know, I, I don't
 Look, sir, in every area of society, laws that apply to pornography and children are vague. Of necessity, they are vague. A supreme, wait a minute. A Supreme Court justice even said, "I'm not exactly sure how to define pornography, but I know it when I see it."
 
 [03:01:28] Caller 37 (Mark):  
-Yeah, yeah, agree, and I don't disagree with your premise on pornography specifically, or and specifically to children. I I just think it shouldn't be allowed. It's not allowed through the mails. It's not allowed to be openly sold over a counter, even if it's a specialty shop or anything like that. But it's some of the other writing that's actually in this law
+Yeah, yeah, agree, and I don't disagree with your premise on pornography specifically, or and specifically to children. I just think it shouldn't be allowed. It's not allowed through the mails. It's not allowed to be openly sold over a counter, even if it's a specialty shop or anything like that. But it's some of the other writing that's actually in this law
 
 [03:01:53] Art Bell:  
 That covers it. Give me give me a specific objection.

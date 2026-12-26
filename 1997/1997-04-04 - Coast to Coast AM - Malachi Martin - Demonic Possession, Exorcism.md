@@ -2504,7 +2504,7 @@ Ah, tis indeed. Good morning, everybody. Listen, the VTEC 900 NDL telephone is. 
 Yes, of course, I am.
 
 [03:08:20] Art Bell:  
-All right, Father. The the Vatican has a very, very great deal of power.
+All right, Father. The Vatican has a very, very great deal of power.
 
 [03:08:28] Malachi Martin:  
 That's right.

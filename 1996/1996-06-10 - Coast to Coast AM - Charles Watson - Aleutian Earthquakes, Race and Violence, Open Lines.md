@@ -39,7 +39,7 @@ Yeah, so they upped it a few points from the 7.7 they released earlier. Huh. So 
 Let's. Not everybody knows where the Aleutians are. Where are the Aleutians?
 
 [00:05:32] Charles Watson:  
-The Aleutians are a string of islands that stretch between Alaska and the Kamchatka Peninsula and on eastern Russia. The Bering Sea on one side and the Pacific Ocean on the other. It's where the the Pacific plate is being forced under the the North American plate rather brutally, and every now and again it sticks and jars and spits and sputters and then finally it just goes.
+The Aleutians are a string of islands that stretch between Alaska and the Kamchatka Peninsula and on eastern Russia. The Bering Sea on one side and the Pacific Ocean on the other. It's where the Pacific plate is being forced under the North American plate rather brutally, and every now and again it sticks and jars and spits and sputters and then finally it just goes.
 
 [00:06:00] Art Bell:  
 Well. Now and again is now.
@@ -63,7 +63,7 @@ Well, the quake happened last night, Alaska Standard Time or Aleutian Standard T
 Right.
 
 [00:06:37] Charles Watson:  
-And as you head down the the Alaska Peninsula, there's the the Fox Island chain. There's the Andreanof Islands, the Rat Islands, the Near Islands, then the Russian Islands take over, which is the Komandorsky. Then you get into the Kamchatka Peninsula. So it's about right in the center of the main Aleutian Islands. And so in this little Aleutian Islands, it's a little group of islands called the Andreanof. And this place just got rock and roll. There's not much out there, Art.
+And as you head down the Alaska Peninsula, there's the Fox Island chain. There's the Andreanof Islands, the Rat Islands, the Near Islands, then the Russian Islands take over, which is the Komandorsky. Then you get into the Kamchatka Peninsula. So it's about right in the center of the main Aleutian Islands. And so in this little Aleutian Islands, it's a little group of islands called the Andreanof. And this place just got rock and roll. There's not much out there, Art.
 
 [00:07:07] Art Bell:  
 I understand.
@@ -1302,7 +1302,7 @@ Okay. And this group caught my attention about oh eight or nine years ago, if I 
 All right. What would you state their basic belief to be?
 
 [01:19:35] Caller 10:  
-Their belief is based on if you go back into Genesis and you find the the 13 tribes of Israel. Okay. It's really quite simple If you start from there, and there, where all of these you know children-Benjamin, Levi-okay,
+Their belief is based on if you go back into Genesis and you find the 13 tribes of Israel. Okay. It's really quite simple If you start from there, and there, where all of these you know children-Benjamin, Levi-okay,
 
 [01:19:51] Art Bell:  
 We can't afford to go through the whole thing.
@@ -3674,7 +3674,7 @@ Just fine. I was just calling. This is my way. I guess you know it's the first t
 Yes, sir.
 
 [03:25:19] Caller 47 (Lee):  
-There's two books I found. One, it's it's About LSD actually, but they get into some really strange things about the CIA. It's called Acid Dreams by a man named Bruce Shlain, I think his name is. But they get into some real interesting things about the CIA involvement and things like the SDS and the Weatherman and all the the big activist groups in late '60s.
+There's two books I found. One, it's it's About LSD actually, but they get into some really strange things about the CIA. It's called Acid Dreams by a man named Bruce Shlain, I think his name is. But they get into some real interesting things about the CIA involvement and things like the SDS and the Weatherman and all the big activist groups in late '60s.
 
 [03:25:43] Art Bell:  
 Yes.

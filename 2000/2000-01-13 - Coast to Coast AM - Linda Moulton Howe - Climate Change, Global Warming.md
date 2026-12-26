@@ -1580,7 +1580,7 @@ Somebody gets the farm. Yeah, I see. They, in other words, they drive you broke 
 [02:16:58] Art Bell:  
 It's conjecture right now about weather control. I thought very interesting conjecture about the chemtrails that we had last week. Very, very, very interesting. But I don't know about the Nazis and the Italians and the real estate people in Italy.
 
-I think the the majority of the weather modification technology has been occurring right here in River City. As a matter of fact, the Air Force, as you know, made a statement that we will own the weather.
+I think the majority of the weather modification technology has been occurring right here in River City. As a matter of fact, the Air Force, as you know, made a statement that we will own the weather.
 
 Seems interesting statement to make, huh? Wildcard line, you're on the air.
 

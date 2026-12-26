@@ -1058,7 +1058,7 @@ Yeah, I know.
 You know, amazes everybody. And here's this enormous triangle hovering over a bunch of policemen who are trained at observing, making notes, being accurate, and the papers of this audacity to pretend like it's a meteor-it's ridiculous.
 
 [01:44:21] Art Bell:  
-Oh, I know. The latest explanation here is returning rocket boosters from Russia, re-entering rocket boosters. We're getting a lot of that, but I-I mean, it's really becoming overwhelming. And when you have commercial airline pilot crews, two at a time, reporting exactly the same thing, it seems to me it's going to get more and more difficult for the Air Force or whoever tries to explain these things to explain. Did you see the Roswell thing? You know, when they tried to explain Roswell.
+Oh, I know. The latest explanation here is returning rocket boosters from Russia, re-entering rocket boosters. We're getting a lot of that, but I mean, it's really becoming overwhelming. And when you have commercial airline pilot crews, two at a time, reporting exactly the same thing, it seems to me it's going to get more and more difficult for the Air Force or whoever tries to explain these things to explain. Did you see the Roswell thing? You know, when they tried to explain Roswell.
 
 [01:44:51] Stuart Wilde:  
 Yes.
