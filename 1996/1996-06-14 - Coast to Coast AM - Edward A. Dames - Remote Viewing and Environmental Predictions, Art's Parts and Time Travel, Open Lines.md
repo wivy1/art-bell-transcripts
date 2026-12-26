@@ -1485,16 +1485,16 @@ Hey, hey, hey.
 Yeah. Well, I must say, all these vicious attacks on Bill Clinton seem to temporarily be giving that elderly gentleman some some hope.
 
 [02:16:18] Art Bell:  
-Vicious attacks by people like Mr. Free of the FBI. Is that you're
+Vicious attacks by people like Mr. Freeh of the FBI? Is that you're referring to?
 
 [02:16:22] Caller 3 (Charlie):  
-Referring to? Attacks by the Republicans.
+Well, vicious attacks by the Republicans.
 
 [02:16:24] Art Bell:  
-The FBI. Well, now the FBI said they were victimized. Well,
+The FBI. Well, now the FBI said they were victimized. And-
 
 [02:16:27] Caller 3 (Charlie):  
-The thing is, is that
+Well, I think the thing is, is that
 
 [02:16:28] Art Bell:  
 Victimized by whom?

@@ -817,10 +817,16 @@ There's no abomination being taking place here.
 Well, as far as I can see, if you're if you're saying that homosexuality is okay and you should be able to get married and be able to live that type of life, that's exactly what you're professing.
 
 [01:20:39] Caller 15 (Ryan):  
-I profess to be a Christian. I also profess that marriage is not solely a religious ceremony in this country. It is a legal thing, and the fact is that you can get as he said before, you can get married in a courthouse without any legal, without any religious ramifications. You know what I'm saying? I
+I profess to be a Christian. I also profess that marriage is not solely a religious ceremony in this country. It is a legal thing, and the fact is that you can get as he said before, you can get married in a courthouse without any legal, without any religious ramifications. You know what I'm saying? And-
 
 [01:21:08] Caller 16 (John):  
-Understand that point. I'll go back there because that's your stronger the two. But I'm kind of curious. How do you reconcile the fact of an abomination as far as I'm going back there? How do you, as a Christian?
+I was just- I understand that point. I'll go back there because that's your stronger the two. But-
+
+[01:21:12] Caller 15 (Ryan):  
+Yeah.
+
+[01:21:12] Caller 16 (John):  
+I'm kind of curious. How do you reconcile the fact of an abomination as far as I'm going back there? How do you, as a Christian?
 
 [01:21:19] Caller 15 (Ryan):  
 I don't. I don't believe that the Bible ever spoke of homosexuality persistently as an abomination.
@@ -1302,13 +1308,22 @@ Oh no, not at all.
 Is there something wrong with them loving? Do you know how rare it is for people to actually go out and make a conscious choice to love nowadays? There's people dying everywhere across this country and
 
 [01:38:35] Caller 18 (Alice):  
-Call it. I mean, you know, I just don't. There's just a lot of things I don't. I don't want. Well, I'm not going to get into politics or anything like that. But anyway, I have other subjects.
+Call it. I mean, you know, I just don't. There's just a lot of things I don't. I don't want. Well, I'm not going to get into politics or anything like that.
 
-[01:38:45] Caller 18 (Alice):  
-You
+[01:38:43] Caller 17 (Anson):  
+Yeah.
 
-[01:38:45] Caller 17 (Anson):  
-Have those beliefs, and I'm going to disagree with a lot of other people. You should live by them by yourself. You should not try to force them on other people. We have. There's a thing in our country, well, supposed to be. I don't think it actually exists. The separation of church and state. The state can go ahead and let people get married. They're choosing to love. They want to. They want to share that. They want to know that that more people recognize it than just themselves. That their country is behind them. That's what the separation's there for. Not because Christianity says, "Well, the hell with that," and stomps their foot down. No, it's not any of their business. It's the state's business and it's the couple's business. And Alice, if they're choosing love, you just let them love, honey. And you go do whatever it is that you do, and and they won't bug you. And you don't bug. How could it hurt you? How could it hurt anyone in this country to allow gay couples to get married? Who in this world is going to get hurt because of that? Tell me that. No one. And don't give me that crap about spreading AIDS.
+[01:38:43] Caller 18 (Alice):  
+But anyway, I have other subjects, you know,
+
+[01:38:44] Caller 17 (Anson):  
+Alice, you have- It's good that you have those beliefs, and you should keep those to yourself, Alice.
+
+[01:38:46] Caller 18 (Alice):  
+That I'm going to disagree with a lot of other people on, you know.
+
+[01:38:48] Caller 17 (Anson):  
+You should live by them by yourself. You should not try to force them on other people. We have. There's a thing in our country, well, supposed to be. I don't think it actually exists. The separation of church and state. The state can go ahead and let people get married. They're choosing to love. They want to. They want to share that. They want to know that that more people recognize it than just themselves. That their country is behind them. That's what the separation's there for. Not because Christianity says, "Well, the hell with that," and stomps their foot down. No, it's not any of their business. It's the state's business and it's the couple's business. And Alice, if they're choosing love, you just let them love, honey. And you go do whatever it is that you do, and and they won't bug you. And you don't bug. How could it hurt you? How could it hurt anyone in this country to allow gay couples to get married? Who in this world is going to get hurt because of that? Tell me that. No one. And don't give me that crap about spreading AIDS.
 
 [01:39:40] Art Bell:  
 Well, no, no, no. Wait a minute. Anson. Let her answer one of the questions. You're answering your own questions, so Alice. If you've got an answer for that, who's it going to hurt? Answer.
@@ -1346,13 +1361,13 @@ I cannot be-
 I don't think there should be a law to make us all open-minded either.
 
 [01:40:48] Caller 18 (Alice):  
-I cannot be. I'm open-minded about this, but I cannot say that it's correct or that it's right.
+I cannot be. I'm open-minded about this, but I cannot say that it's correct or that it's right. Okay?
 
 [01:40:55] Caller 17 (Anson):  
-Okay. Maybe according to your beliefs, it's not. But as far as the as far
+Maybe according to your beliefs, it's not. But as far as the state having a say whether people
 
 [01:40:59] Caller 18 (Alice):  
-As the state having to say whether people
+No. Yeah, my belief is God, okay?
 
 [01:41:01] Caller 17 (Anson):  
 Can legally be married or not, it has nothing to do with beliefs. That doesn't. Your beliefs have no ramification in that realm. None. That's that. That deals with the people who are getting married. It's their beliefs, not yours, Alice. Not not the people like you. It's the people that are getting married in the state. It's their beliefs. It's none of our business. None of it.
@@ -1684,16 +1699,22 @@ Well. Yes, but you must have certain visitation rights.
 On paper, I do. The thing is, the you know the boy is is registered as being from the state of Washington, and this is where this thing was handled. They're living in Ohio under a different set of rules, and it's like
 
 [01:53:32] Art Bell:  
-You got
+I hear you.
 
 [01:53:33] Caller 20 (Scott):  
-To buy attorneys back there, you got buy attorneys here.
+You got to buy attorneys back there, you got buy
+
+[01:53:35] Art Bell:  
+I know.
+
+[01:53:35] Caller 20 (Scott):  
+Attorneys here.
 
 [01:53:36] Art Bell:  
-I
+I know.
 
 [01:53:36] Caller 20 (Scott):  
-Know. And I'm going back to school to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in a situation like this. Most most women that I have met, most women who who call in to somebody like you, who get on the radio or get on the talk shows, their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
+And I'm going back to school to get a better career in a different field, so I can take better care of the kids. And I didn't know if you've ever dealt in a situation like this. Most most women that I have met, most women who who call in to somebody like you, who get on the radio or get on the talk shows, their attitude is, you know, I would love to have an ex-husband that wants to take an interest in the kids. I would I would love to be able to communicate and work things out. This is an individual where it's like this was a grandmaster scheme and a plan to begin with, way up front.
 
 [01:54:16] Art Bell:  
 Well, look, she's probably manifesting her dislike, active dislike, even hatred for you, by punishing you by not allowing you to see the children. So I don't think you're going to get anywhere with her. You're doing the right thing. Get yourself a career going, afford a lawyer, hire one in Ohio, and go after her. That's all you can do.
