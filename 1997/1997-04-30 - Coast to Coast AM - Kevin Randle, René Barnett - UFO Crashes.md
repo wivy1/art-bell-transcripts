@@ -577,7 +577,7 @@ All right, well I want to talk to you about Heaven's Gate, and I want to talk to
 Don't touch that dial.
 
 [00:55:43] Ross Mitchell (recording):  
-Eight two five five east of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+Eight two five five. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:56:11] Art Bell:  
 It is, and we're about to open the lines and let you ask Randle if you would like. He's been investigating UFOs a long time, so if you have a question, come now. All right, back now to Kevin Randle. Let us talk for a second about Heaven's Gate and the 39 suicides in Rancho Santa Fe. When that story broke, Kevin, most folks decided they were going to blame me because we had had Courtney Brown on and a series of photographs showing an apparent anomaly behind Hale-Bopp, which we of course proved to be a hoax long before the suicides. But never mind that. The press decided several things. They decided that they were going to make this story about UFOs, no matter what, despite the suicide note saying that whether or not there's a companion is irrelevant. Despite the fact that they've been going after it 22 years, despite all kinds of facts, like they said that the marker was the comet, all the rest of it. If you do just a little bit of due diligence and research into what was going on with that cult, you would have come up with a very different story. But that is not what the American press wanted. By God, they were going to have their UFO equals suicide story, no matter what. And I wonder if you kind of had the same take on it.

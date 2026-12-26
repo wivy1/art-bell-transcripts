@@ -1494,7 +1494,7 @@ Even though many of us would go to church and mass on a Sunday, and at least you
 [01:57:47] Art Bell:  
 All right, Ed, hold on. When we get back, I've got something to ask you about something kind of dark that goes back to last Christmas. I have some very, very, very serious questions about that. We'll see what kind of answers we get. My guest is Major Ed Dames. PsiTech's Major Ed Dames. And by the way, if you're curious about technical remote viewing, we will we'll tell you how to get the tapes that will teach you to do what Ed can do. Any of you out there, virtually any of you, can do this if you want to. Whether or not you want to is something you need to give some fairly serious thought to. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[01:58:48] Ross Mitchell (recording):  
+[01:59:12] Ross Mitchell (recording):  
 First time callers may reach Art Bell in the Kingdom of Nye at 1-775-727-1222. This is coast to coast AM with Art Bell.
 
 [01:59:23] Art Bell:  

@@ -1340,10 +1340,16 @@ Did Princeton move in this direct direction of a research, or have you begun to 
 In PEAR Inc., we're looking at this. We're looking at a set of experiments, which you know, unfortunately, we still have to get fully funded. But one of them is to look at a very primitive cell that loves light, called Euglena, and these cells are like a precursor of both plant and animals. In other words, they're very old evolutionary-wise, and they would have. They're the kind of cells they can live in the dark, like any other cell, like a bacteria. But is but in the light, they have chloroplasts and they will immediately be convert photons to energy, and they love light. And so we're they're looking at an experiment where we take a culture of these cells in the presence of the switch, and see if they can keep the lights on the room longer than if the switch was in there alone without the cells. This experiment done like this with chicks. Chicks will imprint light at a certain point. They like light, and a French investigator is showing whether one of these random devices, a random device robot. That the robot will normally be in all quadrants of its base if it's not influenced by the chicks. But if you have the chicks there, and you put a light on top of the robot, 70% of the time the robot stays next to the chicks. And that's what we're seeing with the raccoons. And so I would like to see it at the cellular level because it's the neurons that we learn to use. In other words, if a human were to in my model, if a human were to really be successful at this, you'd want to know how to mobilize the greatest coherent that is a cluster of activated neurons that are working together. Like God, this is interesting.
 
 [02:01:55] Art Bell:  
-Yeah, very interesting, Doctor. Relax again. We're at the top of the hour. I would like to allow some of the audience to ask you questions. All right. Great. Doctor John Haaland is my guest. How about it, folks? Do we have you thinking?
+Yeah, very interesting, Doctor. Relax again. We're at the top of the hour. I would like to allow some of the audience to ask you questions. Would you-
 
-[02:02:57] Ross Mitchell (recording):  
-1-800-825-5033. This is the CBC Radio Network.
+[02:02:04] John E. Haaland:  
+All right.
+
+[02:02:05] Art Bell:  
+Great. Doctor John E. Haaland is my guest. How about it, folks? Do we have you thinking?
+
+[02:02:45] Ross Mitchell (recording):  
+Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:03:09] Art Bell:  
 That's exactly who we are. Good morning. I'm Art Bell. My guest. My guest is an amazing man, Dr. John Haaland. He's working in areas that I've, frankly, never even imagined. The mind switch. Well, we're going to catch up with Dr. Haaland in a moment. All right. As we go back to Dr. Haaland, just a couple of faxed items. As a matter of fact, we'll just go with one right now, Dr. Haaland. To put your statement of 20 to 30% right out of one in a billion chance. To put this in perspective, if a person was able to win the California Super Lotto, that is one in eighteen million chance. Only 1% of the time, it would be the most publicized, investigated event of the entire century. Is that a fair comment?

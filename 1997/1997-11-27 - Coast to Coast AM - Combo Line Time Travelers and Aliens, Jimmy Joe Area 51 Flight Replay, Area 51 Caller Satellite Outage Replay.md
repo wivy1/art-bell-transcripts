@@ -909,14 +909,20 @@ I don't know what he's going to do here. He's rocking his wings at me right now.
 [00:56:46] Art Bell:  
 Well, there it was. You just heard it. That was the saga of Jimmy Joe, and he flew into Area 51. If you believe what you just heard, and you know what kind of convinced me that that was real. I'll tell you, it was. It was. It was the way the phone connection was beginning to break up. I mean, it was obviously some sort of radio cellular connection. There was no doubt about it. And so, I don't know, was it real or not? It's up to you. Just about everything like this needs to be taken with a grain of salt, as most of what I do should be taken with a grain of salt. All right, we are doing some interesting things this night. We have a combo line open, what I call a combo line, which will allow people, beings who are well. Let me just rattle it off. If you are one of the following, you can call this line. If you are not, you cannot. If you are a time traveler, if you are a Men in Black, Man in Black, one of the Men in Black, an Area 51 employee, past or present, a werewolf, a vampire, or an alien, you are welcome to call. Area code 702-727-1222. That's right, 702-727-1222. And I am also going to hold a couple of other lines open for specific people. Those people listening in Lima, Ohio, or the listeners of WABC in New York, I'm going to hold open two lines for that group, my East of the Rockies line at 1-800-825-5033, or my wild card line at area code 702-727-1295. Because I did not properly give enough time to welcoming either one of those groups, the WABC New York people, or the Lima, Ohio people. So in honor of their joining the network in recent days, they're both welcome to call either one of those two lines. And of course, again the combo line. Now remember, I'm going to be very strict about that, and I don't want to appear to be mean because I'm not mean. It's just that you really have to be one of those people, not a friend of one of those people, not somebody who travels. You know, if you're a time traveler, you've got to actually be a mechanical lever pulling, button pushing time traveler, that kind of time traveler. So there you have it. That's what we're doing, and I've got one more little goodie for you coming up in the next half hour that happened recently that ended up taking us off satellite. It was really weird. Anyway, from the high desert, it's going to be that kind of night. This is Coast to Coast AM.
 
-[01:00:34] Ross Mitchell:  
+[01:00:46] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222.
 
 [01:01:03] Art Bell:  
 Not true.
 
-[01:01:04] Ross Mitchell:  
-702-727-1222. Special line. This is Coast to Coast AM with Art Bell.
+[01:01:04] Ross Mitchell (recording):  
+702-727-1222.
+
+[01:01:08] Art Bell:  
+Special line.
+
+[01:01:08] Ross Mitchell (recording):  
+This is Coast to Coast AM with Art Bell.
 
 [01:01:11] Art Bell:  
 It is, but you know that's not true. We are eliminating the first-time caller line tonight in favor of the combo line. Time travelers, MIBs, Area 51 employees, werewolves, vampires, and aliens. Area code 702-727-1222. Only if you are one of those people should you call that line. Then I am further holding other lines open. Anybody from Lima, Ohio. Really, is hard to say without thinking about Lima beans and or listening to WABC in New York, the monster from New York. Then you can call either the East of the Rockies line at 1-800-825-5033, or the Wildcard line at area code 702-727-1295. On my combo line, you are on the air. Good morning.

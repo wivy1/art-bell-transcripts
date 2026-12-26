@@ -697,8 +697,8 @@ I'd love it.
 [01:22:15] Art Bell:  
 Coming up. Stay right there. Whitley Strieber is my guest. His latest book is The Key, and you've got to call to get it. It's not in bookstores, and it's a very special book. Believe me. That number is 1-800-898-0284. That's 1-800-898-0284. This is Coast to Coast AM.
 
-[01:22:38] Ross Mitchell (recording):  
-East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[01:22:44] Ross Mitchell (recording):  
+25-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:23:10] Art Bell:  
 Well, this is pretty interesting stuff. Whitley Strieber is my guest. He has written a book, a very unusual book called The Key. This is the book you're going to want to get. Everybody I've talked to has said, "Hot stuff, Art, really hot stuff." You can't get it in stores. Only at 1-800-898-0284, and it's a good reasonable price. Now, Benny from Houston says, "You know, sounds like the story Satan told Eve, and Whitley bit the apple." And that wasn't me. That's him, Whitley. Anyway, welcome back. In a moment, we'll get to your calls with Whitley Strieber. Stay right there. All right, to the phones here in a moment. Mark in Stony Point, New York, asks on the net: Is this a Conversation with God-type book? And no, it really isn't at all. Is it, Whitley?

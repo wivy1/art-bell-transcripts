@@ -967,7 +967,7 @@ Okay, it's a good question. I mean, can she put on some metal helmet or somethin
 I think what I have seen in the among contemporary psychologists who give possession some degree of serious attention, what they say is that the people who are most likely to be possessed are people who are very negative, who you know, right off from the get go, don't feel very positive about this life, or people who are involved in some other kind of escapism like drugs, in some ways they have already taken a step back from this life, and that that allows a space, so to speak, a vacuum, right, for another spirit, entity, soul, whatever, to step into that vacuum.
 
 [01:10:49] Art Bell:  
-You know what? That might sell better than just say no. Doctor, stay right there. We'll be right back to you. You're listening to Dreamland. I'm Art Bell, North American.
+You know what? That might sell better than just say no. Doctor, stay right there. We'll be right back to you. You're listening to Dreamland. I'm Art Bell.
 
 [01:11:00] Ross Mitchell (recording):  
 727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.

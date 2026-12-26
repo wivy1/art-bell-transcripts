@@ -4,8 +4,14 @@
 **Guest:** Richard Boylan  
 **Topics:** Close ET Encounters, Animal Mutilation Reports, Art's Parts and Crop Circles  
 
-[00:00:18] Art Bell (recording):  
-Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
+[00:00:18] Art Bell:  
+Welcome to Dreamland.
+
+[00:00:20] Unknown Speaker 1:  
+This is a prerecorded, previously broadcast program.
+
+[00:00:20] Art Bell:  
+A program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe, but don't see. This is Dreamland.
 
 [00:00:40] Art Bell:  
 Good evening, everybody. It's Sunday evening. Welcome to another Dreamland. I'm Art Bell, and there's a bunch of news to catch you up on, and a couple of programming notes, and we'll launch as usual with Linda Moulton Howe this evening, parked in Denver, Colorado.
@@ -32,57 +38,66 @@ By itself?
 Well, there was nothing. I mean, this was the astonishing part of this eyewitness account, and you're going to hear this in a moment. He is- he's- he's standing there, there near the mutilated animal and a dead animal nearby, and suddenly one of the cows in the pasture is- just comes into his view, moving toward and- and with- simultaneously with a very odd and loud intense sound that is coming from a nearby canyon, and he has a .30-06 rifle, because he's out hunting, as you will hear him explain, he's out hunting some bears- a .30-06, and he ends up trying to shoot at the sound, and this stops the animal moving, but it's still a very strange story as you will hear as I play this excerpt.
 
 [00:05:05] Art Bell:  
-Oh.
-
-[00:05:05] Unknown Speaker 1 (recording):  
-Right,
+All right.
 
 [00:05:06] Art Bell:  
 Wow.
 
-[00:05:08] Larry Gardea (recording):  
-And I went up into the mountain because I was hunting bears. I was walking through the through the canyon, and it's about oh, I'd say half a mile away from the from the house. And when I came upon that cow, when I saw it, it had that hole, and it kind of freaked me out. And it kept on getting closer. I saw another cow, but it didn't have a hole. It didn't didn't have the the mouth, you know, inlaid or anything. And I was just looking at it, and all of a sudden, I heard that noise.
+[00:05:08] Larry Gardea:  
+And I went up into the mountain because I was hunting bears. I was walking through the through the canyon, and it's about oh, I'd say half a mile away from the from the house. And when I came upon that cow, when I saw it, it had that hole, and it kind of freaked me out. And it kept on getting closer. I saw another cow, but it didn't have a hole. It didn't didn't have the the mouth, you know, inlaid or anything. And I was just looking at it, and all of a sudden, I heard that noise. And-
 
-[00:05:44] Linda Moulton Howe (recording):  
-And can you describe? Can you describe the noises, Mr. Cam?
+[00:05:43] Linda Moulton Howe:  
+Can you describe-
 
-[00:05:46] Larry Gardea (recording):  
+[00:05:43] Larry Gardea:  
+I heard that noise. Pardon me?
+
+[00:05:44] Linda Moulton Howe:  
+Can you describe the noise as best you can?
+
+[00:05:46] Larry Gardea:  
 The noise to me sounded I've heard it before, or you know, when a birdie bird came here in the middle of the day, about two o'clock in the evening, two or three. But it didn't freak me. You know, I didn't think about it, and I just ignored it. I looked out and I looked up toward the canyon, but it was the same area, like the opposite, and the area where I came out. And I I heard that noise, you know, when I really got here about a month or two months ago. And I didn't pay attention. I thought it was somebody working, a night welder or somebody working. And it sounds like a night weld sound, you know, or something like that. But it to me, it sounded like a night weld. And that was the first thing that came to my mind. And those two seconds, you know, it just came to my mind about that noise. And all at the same time, everything like happened so quick, you know. When I heard that noise, then all of a sudden I heard the cows that I had passed. I was looking up the canyon. I had passed those cows. There's quite a few cows, and I looked back, and I heard the running of the steps. And I turned around, and I saw them all running the opposite direction. So when I turned, both sides of I turned back and looked at the deer, you know, or looked towards the where that sound was coming from. And as soon as I saw that, I see this cow that was at the other side of the bench. And when I saw it being pulled, it was on the other side of the bench, but it was being pulled right through the top of the brush, or right through the brush. And I see the cow at a good maybe 50 feet being dragged, and and I'm making a, oh, oh, it wasn't like it was like a an animal that was being tortured or or being a, how can I say? Explain it. It wasn't like a regular, you know, mooing of a cow, you know.
 
-[00:07:50] Linda Moulton Howe (recording):  
+[00:07:50] Linda Moulton Howe:  
 It was like an animal being tortured.
 
-[00:07:53] Unknown Speaker 1 (recording):  
-Yeah, it sounded like that. It was being hurt or or injured or like it was being tortured or something. All right. Yeah.
+[00:07:53] Larry Gardea:  
+Yeah, it sounded like that. It was being hurt or or injured or like it was being tortured or something.
 
-[00:08:03] Linda Moulton Howe (recording):  
-And now, to get this clear, when you say it's being dragged, do you mean that it's floating off the ground or it's being dragged on the ground?
+[00:08:01] Linda Moulton Howe:  
+Bellowing.
 
-[00:08:15] Larry Gardea (recording):  
-And it's being, like, just, uh, uh, it wasn't— it was being dragged, not in the air, because the cow was able to touch the ground with its feet, but sideways. The cow was going sideways.
-
-[00:08:29] Linda Moulton Howe (recording):  
-Okay, now when you say sideways, do you mean that its back-
-
-[00:08:33] Larry Gardea (recording):  
-The back was going towards the the ground. The front part of the cow.
-
-[00:08:38] Linda Moulton Howe (recording):  
-Okay.
-
-[00:08:38] Larry Gardea (recording):  
-It get up, but it couldn't get up.
-
-[00:08:41] Linda Moulton Howe (recording):  
-Okay, now what you mean is it's literally lying on the ground, moving sideways. Right.
-
-[00:08:49] Larry Gardea (recording):  
+[00:08:02] Larry Gardea:  
 Yeah.
 
-[00:08:49] Linda Moulton Howe (recording):  
+[00:08:03] Linda Moulton Howe:  
+And now, to get this clear, when you say it's being dragged, do you mean that it's floating off the ground or it's being dragged on the ground?
+
+[00:08:15] Larry Gardea:  
+And it's being, like, just, uh, uh, it wasn't— it was being dragged, not in the air, because the cow was able to touch the ground with its feet, but sideways. The cow was going sideways.
+
+[00:08:29] Linda Moulton Howe:  
+Okay, now when you say sideways, do you mean that its back-
+
+[00:08:33] Larry Gardea:  
+The back was going towards the the ground. The front part of the cow.
+
+[00:08:38] Linda Moulton Howe:  
+Okay.
+
+[00:08:38] Larry Gardea:  
+It get up, but it couldn't get up.
+
+[00:08:41] Linda Moulton Howe:  
+Okay, now what you mean is it's literally lying on the ground, moving sideways. Right.
+
+[00:08:49] Larry Gardea:  
+Yeah.
+
+[00:08:49] Linda Moulton Howe:  
 Did you see tracks on the ground where that animal had been dragged?
 
-[00:08:54] Larry Gardea (recording):  
+[00:08:54] Larry Gardea:  
 There were no tracks.
 
 [00:08:57] Linda Moulton Howe:  
@@ -189,7 +204,7 @@ Okay.
 [00:19:37] Art Bell:  
 And so stay right there. Doctor Richard Boylan is my guest. Close Extraterrestrial Encounters, his book. More in a moment.
 
-[00:20:04] Ross Mitchell (recording):  
+[00:20:04] Ross Mitchell:  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:20:35] Art Bell:  
@@ -362,8 +377,11 @@ All right, Doctor, we've got to hold it there. We're at the top of the hour. Sta
 [00:42:36] Unknown Speaker 2:  
 Talk 102.
 
-[00:42:45] Ross Mitchell (recording):  
+[00:42:45] Ross Mitchell:  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell.
+
+[00:42:52] Unknown Speaker 1:  
+This is a prerecorded, previously broadcast program.
 
 [00:42:55] Ross Mitchell:  
 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
@@ -487,13 +505,16 @@ Gradually, in the modern era, we've seen a program of gradualistic exposure of t
 All right, we're at about a break point here, Doc.
 
 [01:02:53] Richard Boylan:  
-Yeah, and you know, the '70s we started having close encounters. The '80s we had videotape of them, and now in the '90s, all hell is breaking loose. We have flaps all over the place, right over Sacramento, where I am. Last night there was a slow-moving green light with
+Yeah, and you know, the '70s we started having close encounters. The '80s we had videotape of them, and now in the '90s, all hell is breaking loose. We have flaps all over the place, right over Sacramento, where I am. Last night there was a slow-moving green light with a long green tail.
 
 [01:03:11] Art Bell:  
-Long tail. Hold it, hold, Doctor. Hold it right there for a moment. We'll be right back with Dr. Richard Boylan.
+Hold it, hold, Doctor. Hold it right there for a moment. We'll be right back with Dr. Richard Boylan.
 
-[01:03:31] Unknown Speaker 3:  
-Radio net.
+[01:03:24] Unknown Speaker 1:  
+This is a prerecorded, previously broadcast program.
+
+[01:03:35] Ross Mitchell:  
+Radio Net-
 
 [01:03:35] Art Bell:  
 It absolutely is. I'm Art Bell, and this is Dreamland on a Sunday evening. My guest is Dr. Richard Boylan. He is a clinical psychologist with extensive credentials. His book, Close Extraterrestrial Encounters: Positive Experiences with Mysterious Visitors.
@@ -510,7 +531,13 @@ Well, good evening again. And what I would like to do, if you're up for it, is o
 Yeah, that's just fine.
 
 [01:04:20] Art Bell:  
-So let us do that. Let's see what's out there on the toll-free line. You are on the air with Dr. Boylan. Hi. Hello there. Yes. Yes, sir. You're on the air. Where are you calling from?
+So let us do that. Let's see what's out there on the toll-free line. You are on the air with Dr. Boylan. Hi. Hello there.
+
+[01:04:28] Caller 1:  
+Yes.
+
+[01:04:28] Art Bell:  
+Yes, sir. You're on the air. Where are you calling from?
 
 [01:04:32] Caller 1:  
 San Diego.
@@ -540,12 +567,9 @@ And our zip code.
 Eight nine zero five one.
 
 [01:04:55] Art Bell:  
-No four one, sir. Four
+No four one, sir. Four one.
 
 [01:04:57] Caller 1:  
-One.
-
-[01:04:57] Unknown Speaker 4:  
 Four one.
 
 [01:04:57] Art Bell:  
@@ -807,9 +831,6 @@ Almost nobody have heard anything.
 
 [01:23:50] Art Bell:  
 Okay, Doctor, we've got to pause here. Every line is lit. Stay right where you are. We'll be right back. Doctor Richard Boylan is my guest coming up on the hour.
-
-[01:29:12] Unknown Speaker 5:  
-Richard
 
 [01:29:16] Art Bell:  
 And of course, one world political order, and then one world government.
@@ -1113,8 +1134,8 @@ I always enjoy it, Art, and thank you for wonderful hosting here.
 [01:55:08] Art Bell:  
 Take care, Doctor Richard Boylan. Boy, time goes quickly, doesn't it? If you would like a copy of this particular program, and I'll bet you do, you can get it by calling 1-800-917-4-ART beginning right now. That's this evening's Dreamland at 1-800-917-4-ART. I'm Art Bell from the High Desert. Good night.
 
-[01:55:40] Art Bell (recording):  
+[01:55:40] Art Bell:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.
 
-[01:56:20] Unknown Speaker 6:  
+[01:56:20] Unknown Speaker 3:  
 WTAZ, Morton-Peoria.

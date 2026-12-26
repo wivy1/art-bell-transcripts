@@ -2258,7 +2258,7 @@ And she was running a mile a minute you know back to the car and she had tears r
 Well, I too lived there many years, sir, at Kadena first Kadena Air Force Base, then Naha, and I can tell you, there were many bloody battles on that island. Many people died. Very violent deaths on that island. That's Okinawa, and it's a haunted island. We will be back.
 
 [01:57:44] Ross Mitchell (recording):  
-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:58:12] Art Bell:  
 Ghost to Ghost, it's the real thing, and that's why it's scary. How can you listen to all of this and not believe? Or perhaps you're beginning to change your opinion as the evening goes on. I'm Art Bell, and we'll get back to our stories from you. Nothing you want to meet in the woods late at night, believe me. East of the Rockies, you're on the air. Good morning. Where are you calling from, please?

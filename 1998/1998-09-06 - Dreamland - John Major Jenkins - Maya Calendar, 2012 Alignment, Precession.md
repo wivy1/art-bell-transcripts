@@ -4,7 +4,7 @@
 **Guest:** John Major Jenkins  
 **Topics:** Maya Calendar, 2012 Alignment, Precession  
 
-[00:00:33] Ross Mitchell (recording):  
+[00:00:23] Ross Mitchell (recording):  
 First-time callers to Dreamland may reach Art Bell at area code 702-727-1222. That's area code 702-727-1222. Now, here again is Art Bell.
 
 [00:00:41] Art Bell:  
