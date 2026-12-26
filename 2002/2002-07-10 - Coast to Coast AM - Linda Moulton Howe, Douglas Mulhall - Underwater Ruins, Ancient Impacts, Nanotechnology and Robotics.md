@@ -359,7 +359,7 @@ Well, there are several different ways to do it, but the principal way that was 
 Wow!
 
 [00:51:58] Douglas Mulhall:  
-And this was first done by the IBM labs actually in Zurich, Switzerland. And people may recall many years ago seeing the word IBM spelled out in xenon atoms, and it was on the front page of a lot of the newspapers many many years ago. And that was the beginning of nanoscale technology. Now, since then, a lot of other technologies related to these scanning tunneling microscopes have developed that are a lot more sophisticated that allow us to move these atoms around a lot more easily, and...
+And this was first done by the IBM labs actually in Zurich, Switzerland. And people may recall many years ago seeing the word IBM spelled out in xenon atoms, and it was on the front page of a lot of the newspapers many, many years ago. And that was the beginning of nanoscale technology. Now, since then, a lot of other technologies related to these scanning tunneling microscopes have developed that are a lot more sophisticated that allow us to move these atoms around a lot more easily, and...
 
 [00:52:34] Art Bell:  
 So in other words, you're rearranging atomic structure.

@@ -3111,7 +3111,7 @@ Right, but on the
 Big Eimac, old Eimac tubes.
 
 [03:04:07] Caller 53 (Brian):  
-Sure. Oh yeah. Well, they're neat. I mean, I I don't I appreciate the kind of stuff, but I lost my sight in '66, and so microelectronics and solid state chips and all that kind of was out of the picture for me. And I've gotten into computers, but not on internet. And I really really enjoy your show. A friend of mine bought me a radio and sent it out here in December, and I've started tuning in for the first time then. And I get you on KEX Portland, on KOMO in Seattle, and on K M Let's see K N P
+Sure. Oh yeah. Well, they're neat. I mean, I I don't I appreciate the kind of stuff, but I lost my sight in '66, and so microelectronics and solid state chips and all that kind of was out of the picture for me. And I've gotten into computers, but not on internet. And I really, really enjoy your show. A friend of mine bought me a radio and sent it out here in December, and I've started tuning in for the first time then. And I get you on KEX Portland, on KOMO in Seattle, and on K M Let's see K N P
 
 [03:04:45] Art Bell:  
 W K P N W

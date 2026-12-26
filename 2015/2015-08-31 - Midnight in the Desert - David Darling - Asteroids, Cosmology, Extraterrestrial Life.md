@@ -390,7 +390,7 @@ That we are being- Yeah, of course.
 I would think a number of your colleagues wouldn't be happy with you saying that at all.
 
 [00:57:35] David Darling:  
-Well, I don't think they would have a problem with the idea behind it. They might have a problem with the actual evidence itself. To say they might say, "Well, yes, okay, maybe we are being observed. Show me the evidence that I can actually believe." And that's when the problems start. Because a lot of it is personal evidence. The whole issue behind UFOs is that these are- this is a phenomenon that is only occasionally observed and almost at random. So you have personal testimony to back it up. You don't often see very large groups of people seeing the same thing with very very good photographic evidence.
+Well, I don't think they would have a problem with the idea behind it. They might have a problem with the actual evidence itself. To say they might say, "Well, yes, okay, maybe we are being observed. Show me the evidence that I can actually believe." And that's when the problems start. Because a lot of it is personal evidence. The whole issue behind UFOs is that these are- this is a phenomenon that is only occasionally observed and almost at random. So you have personal testimony to back it up. You don't often see very large groups of people seeing the same thing with very, very good photographic evidence.
 
 [00:58:14] Art Bell:  
 Yes, but

@@ -169,7 +169,7 @@ Yeah, that's it.
 So, and gradients in between. So there will be no photograph that they would say, "Wow, looks like the real thing."
 
 [00:27:29] Timothy Good:  
-Yeah, and you know, online I sort of check every day. I get sort of Google alerts to the UFO situation stories in the press and media generally and everything, and it's very interesting. An awful lot of photographs are quite obviously birds that just happen to fly by in mid-flap and get caught in the camera. And unfortunately, you can look at those online every day, and people think, "Oh, you know, I didn't see anything at the time." Well, you wouldn't normally if you're you know if a bird zooms by, but people do capture them, and a bird like a seagull in mid-flap looks like a disc on edge. So it's no you know it's no wonder people are fooled. So one has to be very very careful. But as you know, over the years, some great photographs and film have been taken.
+Yeah, and you know, online I sort of check every day. I get sort of Google alerts to the UFO situation stories in the press and media generally and everything, and it's very interesting. An awful lot of photographs are quite obviously birds that just happen to fly by in mid-flap and get caught in the camera. And unfortunately, you can look at those online every day, and people think, "Oh, you know, I didn't see anything at the time." Well, you wouldn't normally if you're you know if a bird zooms by, but people do capture them, and a bird like a seagull in mid-flap looks like a disc on edge. So it's no you know it's no wonder people are fooled. So one has to be very, very careful. But as you know, over the years, some great photographs and film have been taken.
 
 [00:28:30] Art Bell:  
 Oh, I know, I know, I know. Do you have a favorite? I mean, of all the things that you've researched, do you have a favorite one that just sails over every bar that you set?
@@ -529,7 +529,7 @@ Yes, and this information came to me from Paul LaViolette, an excellent excellen
 Ah, yes.
 
 [01:12:59] Timothy Good:  
-I forgot the title of it, but I've cited it in my book, and I've met the guy, and he's very very convincing, and he says that you know there have been regular shuttle flights by Air Force U.S. Air Force Space Command to Mars. So you know, not everything we're told is true. And I think I believe Paul LaViolette and the information that he's acquired over years.
+I forgot the title of it, but I've cited it in my book, and I've met the guy, and he's very, very convincing, and he says that you know there have been regular shuttle flights by Air Force U.S. Air Force Space Command to Mars. So you know, not everything we're told is true. And I think I believe Paul LaViolette and the information that he's acquired over years.
 
 [01:13:29] Art Bell:  
 Oh, okay. So you believe that we have bases on Mars? What about the moon?

@@ -1561,7 +1561,7 @@ That's a good question.
 I know. That's why I asked it. What do you think?
 
 [01:36:15] Hank Wesselman:  
-Well, you know, recent surveys have shown that as ma- as many as one out of every two of us have had some kind of paranormal or anomalous experience at some time in our lives. I was at a conference last weekend, the Prophets Conference in Santa Fe, very very successful venue, and when the audience of four to five hundred people were asked how many people have had a paranormal anomalous experience, virtually everybody at that conference put up their hand.
+Well, you know, recent surveys have shown that as ma- as many as one out of every two of us have had some kind of paranormal or anomalous experience at some time in our lives. I was at a conference last weekend, the Prophets Conference in Santa Fe, very, very successful venue, and when the audience of four to five hundred people were asked how many people have had a paranormal anomalous experience, virtually everybody at that conference put up their hand.
 
 [01:36:45] Art Bell:  
 Well, sure, but I mean, look at the conference on that. I mean, unless-

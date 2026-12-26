@@ -1337,7 +1337,7 @@ All right. Well, all right. There you go, Professor Ward. There's the accusation
 Well, I recommend you go on the website. There's the Scientific American article that I wrote that has an awful lot of the data explaining. And go buy my new book, where all the data is laid out. Well, the scientific references are there, and I think you can see the arguments more clearly than trying to express it on the radio. October 2006, Scientific American.
 
 [01:56:21] Art Bell:  
-Well, I had a very very good professor on not long ago who again said, "Look, if you're looking for funding, there's a lot more funding available very quickly if you're willing to sacrifice what you believe and come and speak out against global warming." That there are oil companies and such that have quite a bit of money available for that sort of thing.
+Well, I had a very, very good professor on not long ago who again said, "Look, if you're looking for funding, there's a lot more funding available very quickly if you're willing to sacrifice what you believe and come and speak out against global warming." That there are oil companies and such that have quite a bit of money available for that sort of thing.
 
 [01:56:47] Peter Ward:  
 Well, the funding that we get is small, and we certainly get it because we're looking at geological events. But I think what's new about our group is we're trying to at least tie up the past with the present and the future, and I think we ignore the rock record and we ignore the past history of this planet at our peril. Now, the last listener, I don't know if he's accusing me of being one of these guys the FBI should pick up and carry away. You know, you call them the way you see them.

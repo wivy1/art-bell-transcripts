@@ -590,7 +590,7 @@ Yes, Art. I was just listening to your comment about the gentleman called somewh
 No, he was saying that all the murdering that's going on is all the white man's fault. All the blood is on the white man's hands. Ridiculous.
 
 [00:38:54] Caller 10 (Phil):  
-Well, I feel that maybe he jumped too far, and perhaps he made this jump without explaining himself. I've done some research and I've listened to your show quite often, and I really really do enjoy it. And you bring up so much subjects that that I can appreciate. I don't hear on the news, and I'm a little excited right now. I didn't expect to get on this quickly, but I feel that sometimes you I get aggravated when I feel some people don't get to be heard enough. And there was another instance where a lady called in. It was quite some time ago. She talked about the sky being green, a green tinge, and you said, "Oh, well, that's kind of like nonsensical." But I was reading,
+Well, I feel that maybe he jumped too far, and perhaps he made this jump without explaining himself. I've done some research and I've listened to your show quite often, and I really, really do enjoy it. And you bring up so much subjects that that I can appreciate. I don't hear on the news, and I'm a little excited right now. I didn't expect to get on this quickly, but I feel that sometimes you I get aggravated when I feel some people don't get to be heard enough. And there was another instance where a lady called in. It was quite some time ago. She talked about the sky being green, a green tinge, and you said, "Oh, well, that's kind of like nonsensical." But I was reading,
 
 [00:39:41] Art Bell:  
 No, it isn't. Well, I mean, there are northern lights that regularly turn the sky to a green tint.

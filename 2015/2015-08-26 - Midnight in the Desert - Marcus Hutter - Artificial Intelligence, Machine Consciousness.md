@@ -562,7 +562,7 @@ But not the judge.
 Not the judge. Not for a long, much longer time.
 
 [01:00:49] Art Bell:  
-But many many times, Professor, cases are won or lost. I'll say won in this case, on emotional pleas made to juries that the silicon lawyer you're describing wouldn't be able to make.
+But many, many times, Professor, cases are won or lost. I'll say won in this case, on emotional pleas made to juries that the silicon lawyer you're describing wouldn't be able to make.
 
 [01:01:08] Marcus Hutter:  
 I'm not so sure whether it could not make it.

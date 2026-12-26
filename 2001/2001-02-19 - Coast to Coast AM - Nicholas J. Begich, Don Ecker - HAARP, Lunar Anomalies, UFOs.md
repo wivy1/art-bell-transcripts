@@ -912,7 +912,7 @@ While McDaniel was preparing a critique of NASA in reference with the Cydonia qu
 Sure.
 
 [01:35:18] Don Ecker:  
-And they asked me if I would look if I could locate a document that they thought had been prepared for the then brand new NASA back in the early '60s that dealt with the peaceful pursuit of exploration of outer space. I found the document. It was a document prepared for the then brand new NASA by the Brookings Institute. And in this document, among some of the people that assisted in writing this, and it's several hundred pages in length, was Margaret Mead. Now that's a very very famous name in anthropology.
+And they asked me if I would look if I could locate a document that they thought had been prepared for the then brand new NASA back in the early '60s that dealt with the peaceful pursuit of exploration of outer space. I found the document. It was a document prepared for the then brand new NASA by the Brookings Institute. And in this document, among some of the people that assisted in writing this, and it's several hundred pages in length, was Margaret Mead. Now that's a very, very famous name in anthropology.
 
 [01:35:57] Art Bell:  
 Okay. Yes.
@@ -1172,7 +1172,7 @@ You can see sunlight streaming beneath the end of the bridge. It's spanning over
 Right.
 
 [01:57:53] Don Ecker:  
-Now, let me give you the rest of the background on this. So O'Neill was shocked to see this, and he did something that was very very ethical. What many people in his position would not have done. He reported it to the American Astronomical Society or the Lunar and Planetary Observers. And as he expected, within the next month he was attacked by a number of astronomers that said, "Hey, you're crazy. You're full of blueberry muffins. There's no such thing up there." However, the attacks ceased a month later when two British authorities, world renowned, verified his observations. Dr. H. P. Wilkins, and Patrick Moore, who's probably one of the most famous living astronomers today, they both told him that hey, or they both told the public, hey, there really is something there. Now, how it got there is anybody's guess. But what's even more astonishing with this photograph is if you look at the crater where the bridge is, you follow the rim around, you'll come to another arrow between the 9 and 10 o'clock positions on the rim of the crater.
+Now, let me give you the rest of the background on this. So O'Neill was shocked to see this, and he did something that was very, very ethical. What many people in his position would not have done. He reported it to the American Astronomical Society or the Lunar and Planetary Observers. And as he expected, within the next month he was attacked by a number of astronomers that said, "Hey, you're crazy. You're full of blueberry muffins. There's no such thing up there." However, the attacks ceased a month later when two British authorities, world renowned, verified his observations. Dr. H. P. Wilkins, and Patrick Moore, who's probably one of the most famous living astronomers today, they both told him that hey, or they both told the public, hey, there really is something there. Now, how it got there is anybody's guess. But what's even more astonishing with this photograph is if you look at the crater where the bridge is, you follow the rim around, you'll come to another arrow between the 9 and 10 o'clock positions on the rim of the crater.
 
 [01:59:09] Art Bell:  
 I see it.

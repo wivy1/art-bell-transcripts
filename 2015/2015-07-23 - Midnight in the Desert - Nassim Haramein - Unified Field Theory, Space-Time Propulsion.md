@@ -146,7 +146,7 @@ Yeah, such an energetic event. Yeah, as a black hole. Right. That's a really, re
 Well, I've heard it's speculated that there are very small, relatively small black holes that one could even, for example, pass through the Earth, and we might not even know it. Is that possible?
 
 [00:24:46] Nassim Haramein:  
-Absolutely, absolutely, and you know there is there has been a certain amount of search for some of these very small black holes even inside our solar system. I you know this might sound shocking, but as a result of the mathematics that I wrote, which predicted very very accurately, actually more accurately than any other theory on Earth today, the mass and radius of a proton, which is the nucleus of an atom or matter, you know I've been able to say or to show very very clearly that actually what we think of the nucleus of an atom acts very much like the nucleus of a galaxy, which is you know a black hole structure.
+Absolutely, absolutely, and you know there is there has been a certain amount of search for some of these very small black holes even inside our solar system. I you know this might sound shocking, but as a result of the mathematics that I wrote, which predicted very, very accurately, actually more accurately than any other theory on Earth today, the mass and radius of a proton, which is the nucleus of an atom or matter, you know I've been able to say or to show very, very clearly that actually what we think of the nucleus of an atom acts very much like the nucleus of a galaxy, which is you know a black hole structure.
 
 [00:25:38] Art Bell:  
 That kind of makes sense, actually.

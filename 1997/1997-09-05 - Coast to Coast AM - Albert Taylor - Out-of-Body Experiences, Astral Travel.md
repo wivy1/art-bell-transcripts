@@ -230,7 +230,7 @@ She had an out-of-body experience, and I kind of after doing that, what I had no
 So does she now consider that to be a good thing?
 
 [00:34:08] Albert Taylor:  
-Initially, it was very frightening because when you're out of body, you're very, you know, it's a it's not like being in the physical, just floating above the body. You are completely weightless. You many many avenues open up to you. Many many sensations, many many feelings, voices. You can see things. I mean, it can be terribly overwhelming if it's your first time. So initially, yes, it was very frightening to her.
+Initially, it was very frightening because when you're out of body, you're very, you know, it's a it's not like being in the physical, just floating above the body. You are completely weightless. You many many avenues open up to you. Many, many sensations, many, many feelings, voices. You can see things. I mean, it can be terribly overwhelming if it's your first time. So initially, yes, it was very frightening to her.
 
 [00:34:35] Art Bell:  
 All right. Let us describe the lower level. It is possible, Al. Mm. And correct me if I'm wrong, but to travel within the boundaries of this world. Yeah. I mean, for example, to go to Paris. Oh yes. The south of France, perhaps sounds good. Or wherever you want to travel, you can physically actually go there. And what, when you are in that condition on this plane, do you see? Do you see things as I see them now? I'm looking at my cart, machines, my tape player, my cup of coffee with a straw in it, my board. Do you see things that way?

@@ -161,7 +161,7 @@ Well, the only way I can base it on really is my experience, isn't it? I mean, t
 You bet.
 
 [00:15:35] James Van Praagh:  
-And I would just have to go based upon my the readings I've been in, the sessions I've been in, information which is really it just blows me away half the time because many many times people will still see me doing sessions and public demonstrations and I bring things through and I get exhilarated. I'm excited. I just say that's amazing. It still amazes me because it's a miracle each time.
+And I would just have to go based upon my the readings I've been in, the sessions I've been in, information which is really it just blows me away half the time because many, many times people will still see me doing sessions and public demonstrations and I bring things through and I get exhilarated. I'm excited. I just say that's amazing. It still amazes me because it's a miracle each time.
 
 [00:15:58] Art Bell:  
 All right. I understand you've got a two-year waiting list for individual consultation, lectures, interviews, that kind of thing.

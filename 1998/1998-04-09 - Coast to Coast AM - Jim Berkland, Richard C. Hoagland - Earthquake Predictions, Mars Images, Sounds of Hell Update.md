@@ -725,7 +725,7 @@ The grayscale thing reduces it. So basically, we're dealing with an image which 
 Okay, how do you prove this with the data going on your website?
 
 [00:51:48] Richard C. Hoagland:  
-If you look at the graph I prepared, I have a series of scans which Fred prepared of the of one of many many images, high res images that Malin has on his website. The one we chose was eight zero zero three dot jpg from orbit eighty.
+If you look at the graph I prepared, I have a series of scans which Fred prepared of the of one of many, many images, high res images that Malin has on his website. The one we chose was eight zero zero three dot jpg from orbit eighty.
 
 [00:52:06] Art Bell:  
 Right.

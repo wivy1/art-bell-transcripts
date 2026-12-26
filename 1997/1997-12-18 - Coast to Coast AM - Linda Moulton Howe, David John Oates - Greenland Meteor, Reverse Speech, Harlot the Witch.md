@@ -164,7 +164,7 @@ Yeah I can hear that right at the end. Yeah. Yep yep yep it's there. And that's 
 David, it's almost like something coming from beyond the grave, right?
 
 [00:16:50] David John Oates:  
-And I think that's why it's got the satanic label many many years ago. I mean, this first came to the forefront back well actually really really right back in the late '60s with the Beatles, but the fundamentalists picked up the bandwagon in the mid '70s and early '80s.
+And I think that's why it's got the satanic label many, many years ago. I mean, this first came to the forefront back well actually really really right back in the late '60s with the Beatles, but the fundamentalists picked up the bandwagon in the mid '70s and early '80s.
 
 [00:17:07] Art Bell:  
 Yeah, but everybody out there needs to understand that was backwards masking. It was done intentionally and has nothing to do with what we're talking about now, reverse speech.
@@ -1706,7 +1706,7 @@ Yeah.
 It's like we open up our brains, and you know, so I kind of thought after hearing the first program with you on, that that possibly maybe because we're opening up our brains and we're you know exuding information out, that you know somehow maybe when we're speaking we're also communicating back to the brain.
 
 [02:01:01] David John Oates:  
-Let me just to help you with that reversal. But I want to tell you something that happened to me many many years ago. When I first started doing reverse speech, I was fairly active in churches. I was a youth pastor, and I had some reversals on me. Oh, this was probably back in '88, '89. That really slammed my whole belief system. It was devastating to me, absolutely devastating. I went into shutdown for several months. It caused me to completely rethink my whole approach to life and my faith. And I mean, reverse speech is not easy. When you get down to the deeper levels, it's like a two-edged sword that pierces your soul, and it really causes us to rethink things. You know, I don't see, and also too, it's difficult to draw a argument just based on one reversal. You could actually be referring to Satan in that reversal, but
+Let me just to help you with that reversal. But I want to tell you something that happened to me many, many years ago. When I first started doing reverse speech, I was fairly active in churches. I was a youth pastor, and I had some reversals on me. Oh, this was probably back in '88, '89. That really slammed my whole belief system. It was devastating to me, absolutely devastating. I went into shutdown for several months. It caused me to completely rethink my whole approach to life and my faith. And I mean, reverse speech is not easy. When you get down to the deeper levels, it's like a two-edged sword that pierces your soul, and it really causes us to rethink things. You know, I don't see, and also too, it's difficult to draw a argument just based on one reversal. You could actually be referring to Satan in that reversal, but
 
 [02:02:07] Caller 4:  
 Well, I'm not as bold as to say that you know, like I'm not looking to I guess make certain excuses, but I did feel the need right away to speak with you because one of the questions I had wanted to ask you was, did you find any other reversals on during that time?

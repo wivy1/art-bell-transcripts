@@ -4238,7 +4238,7 @@ You remember that thunder and lightning?
 Yeah.
 
 [03:09:12] Caller 37 (Lady of Knik):  
-Well, I was sitting across Cook Inlet when I was thinking about you when you was coming in. And what's really really strange is how many people think you got listening out there across the world.
+Well, I was sitting across Cook Inlet when I was thinking about you when you was coming in. And what's really, really strange is how many people think you got listening out there across the world.
 
 [03:09:23] Art Bell:  
 Millions.

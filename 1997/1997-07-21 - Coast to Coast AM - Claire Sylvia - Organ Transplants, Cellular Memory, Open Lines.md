@@ -1891,7 +1891,7 @@ Well, I did that, especially with the nightmares and the dreams that that began.
 Well, what did you find?
 
 [01:50:21] Claire Sylvia:  
-We found that yes, other people were feeling who had the heart and lung transplants that they too were living with the presence of another, and that they were having different kinds of personality traits come through after their transplant, different food cravings that they couldn't account for, like into what they had yeah like before, and we've collected many many anecdotes.
+We found that yes, other people were feeling who had the heart and lung transplants that they too were living with the presence of another, and that they were having different kinds of personality traits come through after their transplant, different food cravings that they couldn't account for, like into what they had yeah like before, and we've collected many, many anecdotes.
 
 [01:50:46] Art Bell:  
 Do you think you were dreaming the dreams of another?

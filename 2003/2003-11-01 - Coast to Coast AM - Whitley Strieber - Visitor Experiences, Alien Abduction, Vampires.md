@@ -932,7 +932,7 @@ Big. It's very big.
 Why? What's got? Well, sorry, I shouldn't ask you that.
 
 [01:08:48] Whitley Strieber:  
-That's the Mars effect. Mars came very close to us. I predicted last October on my website that I say I wrote a journal entry called "The Year of the Alien," and to get these journals, you click on Mindframe on the top of my website, and you'll see them. Anyway, the year of the will 2003 be the year of the alien. And the reason I wrote that was very simple: Mars, as you well know, came extremely close to Earth, and there is one consistent cycle in the UFO phenomenon, and that is when Mars is closest to Earth, UFO activity rises. And we had this very very close Mars opposition, and a great deal of UFO activity. At the height of the Mars opposition, there occurred probably the single best documented close encounter experience in history.
+That's the Mars effect. Mars came very close to us. I predicted last October on my website that I say I wrote a journal entry called "The Year of the Alien," and to get these journals, you click on Mindframe on the top of my website, and you'll see them. Anyway, the year of the will 2003 be the year of the alien. And the reason I wrote that was very simple: Mars, as you well know, came extremely close to Earth, and there is one consistent cycle in the UFO phenomenon, and that is when Mars is closest to Earth, UFO activity rises. And we had this very, very close Mars opposition, and a great deal of UFO activity. At the height of the Mars opposition, there occurred probably the single best documented close encounter experience in history.
 
 [01:09:38] Art Bell:  
 Oh, can you relate that?

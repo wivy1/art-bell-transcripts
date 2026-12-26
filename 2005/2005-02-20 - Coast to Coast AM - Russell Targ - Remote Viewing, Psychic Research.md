@@ -1072,7 +1072,7 @@ Yes, I know.
 And we had those at CIA also.
 
 [01:39:54] Art Bell:  
-I know. I listen. I definitely don't underestimate the number of fundamentalists in America. I very well know how many there are, and there are many. Russell, I get zillions of email from fundamentalists, and that's exactly what they believe, and that's a very very strong force in America right now politically. It's a gigantic force.
+I know. I listen. I definitely don't underestimate the number of fundamentalists in America. I very well know how many there are, and there are many. Russell, I get zillions of email from fundamentalists, and that's exactly what they believe, and that's a very, very strong force in America right now politically. It's a gigantic force.
 
 [01:40:18] Russell Targ:  
 That was very amazing for us at the CIA. We were doing good work that even hired Pat Price away from us to work for the CIA, and at that time there were still people within the CIA said there couldn't be anything like that. It doesn't make any sense. And other people saying, yes, we know this is ESP, but it's satanic, so we shouldn't be doing it. It's really hard for a physicist to know what to do, caught between those powerful forces. What we do is we teach everybody we can find how to do this, and eventually, with 365,000 remote viewing sites, we will simply overwhelm the naysayers because they look around and discover that everybody around them is psychic, making use of remote viewing, except them.

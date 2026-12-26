@@ -179,7 +179,7 @@ I think he found us on the website. If I'm not mistaken, if you go to Google and
 Oh, they get you.
 
 [00:19:21] Peter Davenport:  
-Do a search. There are about 1.3 million websites dedicated to ufology, and unless things have changed in the last three or four days, I think we're number one. We're at the top of the list, so it's not too difficult for people to find the National UFO Reporting Center these days. So he found us on the web, and he did exactly the right thing. He called the FAA. He called the newspaper, which, as you heard, is almost a waste of time. The irony of this case, Art, we started talking about the press at the beginning of this program. The irony of this case is that these objects, and we're going to hear another very very interesting witness who got an even better sighting of them over New York City.
+Do a search. There are about 1.3 million websites dedicated to ufology, and unless things have changed in the last three or four days, I think we're number one. We're at the top of the list, so it's not too difficult for people to find the National UFO Reporting Center these days. So he found us on the web, and he did exactly the right thing. He called the FAA. He called the newspaper, which, as you heard, is almost a waste of time. The irony of this case, Art, we started talking about the press at the beginning of this program. The irony of this case is that these objects, and we're going to hear another very, very interesting witness who got an even better sighting of them over New York City.
 
 [00:20:04] Art Bell:  
 All right.

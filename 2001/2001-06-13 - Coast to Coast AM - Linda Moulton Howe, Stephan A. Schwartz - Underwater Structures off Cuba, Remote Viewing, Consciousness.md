@@ -954,7 +954,7 @@ Probability,
 The probability that an event is going to occur at that particular snapshot moment when the question is asked, but it does not mean that it is predestined. I mean, what it tells us is is that we are in a much more fluid situation than we think we are. We think of ourselves as trapped in time space. Personally, I think that this is the realm of the will, and that time space is the longitude and latitude of intention.
 
 [01:39:02] Art Bell:  
-All right, I interview frequently Dr. Michio Kaku, Professor Kaku, and he suggested that he believes time travel indeed will be possible one day, and that if you were to go back in time and change something, the classic case of killing your grandfather or whatever, that indeed what would happen would be, and you know they're now talking about many many dimensions.
+All right, I interview frequently Dr. Michio Kaku, Professor Kaku, and he suggested that he believes time travel indeed will be possible one day, and that if you were to go back in time and change something, the classic case of killing your grandfather or whatever, that indeed what would happen would be, and you know they're now talking about many, many dimensions.
 
 [01:39:27] Stephan A. Schwartz:  
 Right.

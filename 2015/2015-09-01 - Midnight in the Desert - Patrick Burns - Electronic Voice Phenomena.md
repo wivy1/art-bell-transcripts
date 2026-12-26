@@ -1064,7 +1064,7 @@ BlackBerry Curve from 2009, actually. I haven't really worked as much on my Andr
 Okay, I hear you. I hear you. I'm gonna lay off the BlackBerry. All right, somebody out there, give me the name of a really good app and what are the qualities you say?
 
 [01:21:56] Patrick Burns:  
-I say you don't want anything that has noise reduction or attenuates or zeroes out when there's no spoken word going because EVP, as we've demonstrated, is very very often at a lower fidelity, lower amplitude.
+I say you don't want anything that has noise reduction or attenuates or zeroes out when there's no spoken word going because EVP, as we've demonstrated, is very, very often at a lower fidelity, lower amplitude.
 
 [01:22:08] Art Bell:  
 Right.
@@ -1487,7 +1487,7 @@ Yes. Yes.
 The voices were kind of squeaky.
 
 [01:47:36] Patrick Burns:  
-Those are when you're hearing that trickling sound. That's a that's. Those are called artifacts. When you apply noise reduction to an audio file to clean it up to get rid of some of that background hiss, it's not 100% effective, and you will have remnants that that remain that are called artifacts. It doesn't remove all the voice, and it can very very frequently sound like water running, or it'll sound like wind chimes, or like you said, birds chirping.
+Those are when you're hearing that trickling sound. That's a that's. Those are called artifacts. When you apply noise reduction to an audio file to clean it up to get rid of some of that background hiss, it's not 100% effective, and you will have remnants that that remain that are called artifacts. It doesn't remove all the voice, and it can very, very frequently sound like water running, or it'll sound like wind chimes, or like you said, birds chirping.
 
 [01:48:05] Art Bell:  
 Marcy, what are you listening on?
@@ -1940,7 +1940,7 @@ Yeah. First point is, you thought some guy. You thought you heard him say Chuck 
 Oh, absolutely. Good question.
 
 [02:02:09] Patrick Burns:  
-Yeah. Yeah, that concept is what they call real time EVP. It's not quite real time. There are recorders that have been modified, and what they do basically is they inject a it's like a delay, it's like a digital delay. You'll say something and you'll hear it a few seconds later. So you're hearing the recording, the playback in near real time. The problem is I haven't had the real time EVP recorders that I've worked with. I haven't had really good success with, and it's also very disconcerting and confusing to your brain if that makes any sense to listen to this constant delay in your voice as you're trying to talk. You know you're trying to keep up with yourself as you're talking, and it gets to be very very confusing and it's mentally exhausting to listen to one of these devices for any length of time.
+Yeah. Yeah, that concept is what they call real time EVP. It's not quite real time. There are recorders that have been modified, and what they do basically is they inject a it's like a delay, it's like a digital delay. You'll say something and you'll hear it a few seconds later. So you're hearing the recording, the playback in near real time. The problem is I haven't had the real time EVP recorders that I've worked with. I haven't had really good success with, and it's also very disconcerting and confusing to your brain if that makes any sense to listen to this constant delay in your voice as you're trying to talk. You know you're trying to keep up with yourself as you're talking, and it gets to be very, very confusing and it's mentally exhausting to listen to one of these devices for any length of time.
 
 [02:03:01] Art Bell:  
 Right.

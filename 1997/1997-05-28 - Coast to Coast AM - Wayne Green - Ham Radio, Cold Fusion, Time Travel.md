@@ -2465,7 +2465,7 @@ No.
 But you know, where does gun control stop? They don't seem to. Well, we have any any any problems with automatic weapons.
 
 [02:15:45] Art Bell:  
-What do you mean? What do you mean? You've got to have. Look, Wayne. Automatic weapons. Let's take that as a case. They have been not legal to own for many many years. Although you can own one with a specific federal license.
+What do you mean? What do you mean? You've got to have. Look, Wayne. Automatic weapons. Let's take that as a case. They have been not legal to own for many, many years. Although you can own one with a specific federal license.
 
 [02:16:01] Wayne Green:  
 Oh, I was under the impression that the NRA was opposed to that.

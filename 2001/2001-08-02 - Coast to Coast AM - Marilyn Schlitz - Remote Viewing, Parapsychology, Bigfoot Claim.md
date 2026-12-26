@@ -1085,7 +1085,7 @@ All right, bless your heart.
 Thank you, Art.
 
 [00:38:53] Art Bell:  
-Thank you, thank you, and take care. Yeah, one of you psychics out there should have warned me, “Art, don't go on vacation.” I don't have a good history with the vacations. I mean, I've got a really really bad history. For those who have been listening for, you know, a lot of years, you know that something always always happens. Something of great magnitude occurs when I go on vacation, either to me or others of the world. First-time caller line, you're on the air. Hi.
+Thank you, thank you, and take care. Yeah, one of you psychics out there should have warned me, “Art, don't go on vacation.” I don't have a good history with the vacations. I mean, I've got a really, really bad history. For those who have been listening for, you know, a lot of years, you know that something always always happens. Something of great magnitude occurs when I go on vacation, either to me or others of the world. First-time caller line, you're on the air. Hi.
 
 [00:39:23] Caller 7:  
 Yeah, hi, Art. Hello. You were you had a hurt back. I'm sorry to hear about that.

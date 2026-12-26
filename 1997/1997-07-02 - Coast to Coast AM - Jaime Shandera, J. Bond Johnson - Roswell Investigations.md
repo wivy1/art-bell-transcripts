@@ -1763,7 +1763,7 @@ This is Paul in Cameron Park, California.
 Yes, sir.
 
 [02:58:21] Caller 9 (Paul):  
-Yeah, I've been listening to the show for quite some time, and what especially interests me is the you know the extraterrestrials and the aliens and My wife has given up on me. She's thrown my pillow out in the garage. So, you know. But you know, I think that the United States government has known about this for many many years. If you look at the technology from the 1900s to the 1950s, and then from the '50s to now to present, we've come a long ways. I think we've had some help.
+Yeah, I've been listening to the show for quite some time, and what especially interests me is the you know the extraterrestrials and the aliens and My wife has given up on me. She's thrown my pillow out in the garage. So, you know. But you know, I think that the United States government has known about this for many, many years. If you look at the technology from the 1900s to the 1950s, and then from the '50s to now to present, we've come a long ways. I think we've had some help.
 
 [02:58:53] Jaime Shandera:  
 Well, there's no question. There's been a reverse engineering projects going on all along the way.

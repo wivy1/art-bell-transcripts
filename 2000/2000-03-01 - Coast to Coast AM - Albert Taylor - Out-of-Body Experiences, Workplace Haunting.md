@@ -1096,7 +1096,7 @@ No. That's just a designator. But I can say this: that we definitely don't put p
 No, of course not.
 
 [01:09:03] Albert Taylor:  
-No. There's many many areas who specialize in their own way of testing their product.
+No. There's many, many areas who specialize in their own way of testing their product.
 
 [01:09:11] Art Bell:  
 Then there's something else that I should ask you about. Maybe you want to venture some words on this. Maybe not. There, there's this thing been going on for a while now called that people are calling chemtrails. I know you've heard about it. You would have had to have heard about it.

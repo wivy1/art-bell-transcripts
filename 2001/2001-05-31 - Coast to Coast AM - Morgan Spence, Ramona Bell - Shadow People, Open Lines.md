@@ -2774,7 +2774,7 @@ you sound like you're next door.
 Well, are you sound like like I'm talking to somebody just down the hall? It's just fabulous.
 
 [03:29:23] Art Bell:  
-Precisely. I get calls that are much much worse than this in quality that come from 25 miles away.
+Precisely. I get calls that are much, much worse than this in quality that come from 25 miles away.
 
 [03:29:30] Caller 18 (George):  
 Mm No, it's isn't technology wonderful?

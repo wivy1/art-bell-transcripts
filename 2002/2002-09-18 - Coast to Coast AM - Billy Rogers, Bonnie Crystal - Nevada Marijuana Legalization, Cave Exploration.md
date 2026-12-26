@@ -73,7 +73,7 @@ I see.
 But my guess is he doesn't want to get in line on Southwest.
 
 [00:09:09] Art Bell:  
-You make a very very good point. The U.S. tax dollars then are being used to effectively do what you're being paid to do on the other side.
+You make a very, very good point. The U.S. tax dollars then are being used to effectively do what you're being paid to do on the other side.
 
 [00:09:18] Billy Rogers:  
 Well, absolutely. I mean, we have to you know we have to go out and raise money, and we have to report all of our contributions and all of our expenditures, and the federal government doesn't have to do that. And we've already had the Drug czar out here one time. We've had the head of the DEA out here one time, campaigning against this. The good news is most Nevadans really don't care what they think, and Nevadans don't like being told how to vote, especially by a couple of Washington bureaucrats.
@@ -1812,7 +1812,7 @@ Well, the caves can go down maybe a mile down. You have other places like the de
 Well, my question was, where does that transition usually begin? Is it 100 feet, 200 feet, 500 feet, 1,000 feet? Where does it begin to get hotter than cooler?
 
 [02:20:26] Bonnie Crystal:  
-Well, it depends a lot on where you start and which part of the globe you're on and what part of the geology, the local geology is. Some places the magma is closer to the surface than others. Even a couple hundred feet to 1,000 feet deep, you can start to notice it starting to get hotter. And in some cases, you know, it can be much much deeper than that that you notice it.
+Well, it depends a lot on where you start and which part of the globe you're on and what part of the geology, the local geology is. Some places the magma is closer to the surface than others. Even a couple hundred feet to 1,000 feet deep, you can start to notice it starting to get hotter. And in some cases, you know, it can be much, much deeper than that that you notice it.
 
 [02:20:48] Art Bell:  
 Other than the lava or the steam venting areas you talked about that I wouldn't touch with a ten-foot pole, how hot can it get? In other words, when you're as deep as you're going to go, and it's starting to get hot. What do you mean by hot? Is it?
@@ -1977,7 +1977,7 @@ Well, caves are very fascinating because some types of caves you go down and you
 I'd love to get my hands on a rebreather. How much does a rebreather run?
 
 [02:31:50] Bonnie Crystal:  
-Ah, they're pretty expensive and they're very very bulky and thousands of dollars.
+Ah, they're pretty expensive and they're very, very bulky and thousands of dollars.
 
 [02:31:56] Art Bell:  
 What is the what's the concept behind a rebreather, Bonnie? What is it?

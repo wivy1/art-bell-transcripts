@@ -1985,7 +1985,7 @@ Yeah
 News for you.
 
 [02:21:14] Caller 8 (Steve):  
-That should be easy. I mean, look at the group Anonymous. They're able to hack the whole entire internet, and they're just a group of you know people in some basement somewhere. If there is a super intelligent alien race, they should be able to hack our satellite communications with no problem and blanket the Earth with a blanket statement very very easily.
+That should be easy. I mean, look at the group Anonymous. They're able to hack the whole entire internet, and they're just a group of you know people in some basement somewhere. If there is a super intelligent alien race, they should be able to hack our satellite communications with no problem and blanket the Earth with a blanket statement very, very easily.
 
 [02:21:32] Art Bell:  
 There you go. All right. Thank you. I agree with that. Something of that.

@@ -2631,7 +2631,7 @@ We declare war on the Antarctic. Well, that would be like declaring war on the U
 Too.
 
 [02:01:49] Art Bell:  
-I understand. That's right. There are many many countries we could start a full world war that way. Now you're really talking.
+I understand. That's right. There are many, many countries we could start a full world war that way. Now you're really talking.
 
 [02:01:57] Caller 39 (Reagan):  
 Okay. And one other thing, I found out who is in control of our business cycle. He is a Chinaman. The name is Sun Dumluck.

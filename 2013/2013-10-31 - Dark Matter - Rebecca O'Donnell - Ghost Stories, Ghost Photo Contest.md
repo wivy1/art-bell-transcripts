@@ -1071,7 +1071,7 @@ Oh, I hear you. Maybe you should go into the field of EVP investigation.
 I'd rather not. I'd rather leave that be.
 
 [01:29:24] Art Bell:  
-All right. Thank you very very much for the call. That's pretty weird. That's a completely uninvited EVP. A television just playing white noise in the background. It is the ideal medium for EVPs. Did you know that? The ideal medium.
+All right. Thank you very, very much for the call. That's pretty weird. That's a completely uninvited EVP. A television just playing white noise in the background. It is the ideal medium for EVPs. Did you know that? The ideal medium.
 
 [01:29:44] Art Bell:  
 All right. Let's go to Texas and Roland. Hi.
@@ -2199,7 +2199,7 @@ I met my one and only ghost in 1978 in a lighthouse in New in Long Island Sound,
 Yes,
 
 [03:10:15] Caller 33 (Scott):  
-And at one point he said, "Hey, how about you come on out to the lighthouse for some weekend?" And I said, "Sure, that sounds great." So I got together with a buddy and we picked up a bunch of groceries and we went across the river from Groton, where Sub school is to New London, and we he picked us up in the Zodiac and took us out to the lighthouse and showed us all around and it was great, and we're having a good time out of the lighthouse and it's a Saturday night, and there's four of us who are watching TV there. It's the two Coast Guardsmen who are on duty, and myself and my friend from sub school, and we're watching Saturday Night Live and we hear this big thumping, bumping noise from upstairs, really really loud, and so we go upstairs to see what it is, and we don't really see much except a bunch of free weights like for weightlifting you know the big round heavy ones.
+And at one point he said, "Hey, how about you come on out to the lighthouse for some weekend?" And I said, "Sure, that sounds great." So I got together with a buddy and we picked up a bunch of groceries and we went across the river from Groton, where Sub school is to New London, and we he picked us up in the Zodiac and took us out to the lighthouse and showed us all around and it was great, and we're having a good time out of the lighthouse and it's a Saturday night, and there's four of us who are watching TV there. It's the two Coast Guardsmen who are on duty, and myself and my friend from sub school, and we're watching Saturday Night Live and we hear this big thumping, bumping noise from upstairs, really, really loud, and so we go upstairs to see what it is, and we don't really see much except a bunch of free weights like for weightlifting you know the big round heavy ones.
 
 [03:11:10] Art Bell:  
 Oh yes.

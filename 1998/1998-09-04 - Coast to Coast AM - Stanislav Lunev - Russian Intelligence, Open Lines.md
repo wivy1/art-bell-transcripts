@@ -929,7 +929,7 @@ Yes.
 So usually they are neutral. But from my previous experience, when I worked operationally against this country, I had much better chance to understand what does it mean American intelligence and counterintelligence agencies. So only by this reason I am disputing with you from time of my experience before defection and after defection. So before defection it was much more realistic assessment about American intelligence.
 
 [01:12:21] Art Bell:  
-Very interesting. Did you have many many secrets that you were able to give our intelligence, or did the work, your work in Russia in the Soviet Union, was it compartmentalized so you did not know too much, or did you have a broad knowledge?
+Very interesting. Did you have many, many secrets that you were able to give our intelligence, or did the work, your work in Russia in the Soviet Union, was it compartmentalized so you did not know too much, or did you have a broad knowledge?
 
 [01:12:46] Stanislav Lunev:  
 Actually, I had enough secrets. Enough secrets. I had many secrets, and not only because in former Soviet Union. When I stay in Moscow, I had very high position in my former organization, but because of very special job which I did before in my previous experience and expertise.

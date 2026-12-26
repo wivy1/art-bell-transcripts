@@ -689,7 +689,7 @@ You got it.
 And
 
 [01:09:49] Edward A. Dames:  
-It turned, you know, it's not really difficult to do. We've put all the we wire diagram this at work with some really really good experts, and less than way less than two watts power per laser will do it for you. Some of your engineers out there know, but it's just not it's not a very functionally useful thing. Although it really worked for these guys, it snookered a whole lot of people.
+It turned, you know, it's not really difficult to do. We've put all the we wire diagram this at work with some really, really good experts, and less than way less than two watts power per laser will do it for you. Some of your engineers out there know, but it's just not it's not a very functionally useful thing. Although it really worked for these guys, it snookered a whole lot of people.
 
 [01:10:18] Art Bell:  
 Well, there's an additional strange thing about the whole Phoenix light situation. I mean, the basic occurrence on March 13th was reported on, but barely covered, but barely not covered really by the networks to speak of. And then two months later, two months later, maybe at an important rating time, I don't know. All of a sudden, everybody covered it. I mean, all the networks, CNN, all the biggies jumped on that story like it had happened the night before. That was something we couldn't figure out.

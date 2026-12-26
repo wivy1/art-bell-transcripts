@@ -796,7 +796,7 @@ They produce heat and light, and most of your light bulbs produce far more heat 
 If you doubt that, go touch your 100-watt light bulb after it's been on for about 10 minutes.
 
 [00:58:21] Richard C. Hoagland:  
-Okay. Many many years ago, maybe 100 years ago, there was a he wasn't Swedish. He was I think Norwegian, a guy named Kamerlingh Onnes was a physicist in Scandinavia, who discovered by cooling mercury, just the liquid metal mercury,
+Okay. Many, many years ago, maybe 100 years ago, there was a he wasn't Swedish. He was I think Norwegian, a guy named Kamerlingh Onnes was a physicist in Scandinavia, who discovered by cooling mercury, just the liquid metal mercury,
 
 [00:58:42] Art Bell:  
 Right?

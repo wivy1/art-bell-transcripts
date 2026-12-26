@@ -1505,7 +1505,7 @@ Go ahead. Yeah.
 Go ahead.
 
 [02:19:51] Daniel Pinchbeck:  
-Oh no, I mean, for me, that's just become very commonplace. I mean, many many people I've spoken to. People talk about the one phrase I heard, which I really liked, was the synchronicity drop. You know that for a while it's like your kind of psychic, you know, voltage meter is amped up, and these things are kind of you know things start flowing, synchronicities happen, and then you know you get a little too self confident or ego involved in the whole thing, and the whole thing kind of collapses on you.
+Oh no, I mean, for me, that's just become very commonplace. I mean, many, many people I've spoken to. People talk about the one phrase I heard, which I really liked, was the synchronicity drop. You know that for a while it's like your kind of psychic, you know, voltage meter is amped up, and these things are kind of you know things start flowing, synchronicities happen, and then you know you get a little too self confident or ego involved in the whole thing, and the whole thing kind of collapses on you.
 
 [02:20:15] Caller 7 (Jeremy):  
 Exactly, and I had another question. I am I'm from the south, obviously, and down here, method of choice is usually hallucinogenic mushrooms. I was wondering, as far as research is concerned, where can I look for to find information about the original uses of that down here in this area?

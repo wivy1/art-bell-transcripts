@@ -488,7 +488,7 @@ Just dead water. Well, because many of the organisms that live in the water, the
 Well, dead water, widespread dead water, would lead to dead people.
 
 [00:45:26] Edward A. Dames:  
-Well, here we're only we're talking about lush green plant growth surrounding ponds and streams that have nothing in them. The plants are going to love this. Many many plants will thrive under these in these circumstances. And you know what else will thrive? That blue-green algae.
+Well, here we're only we're talking about lush green plant growth surrounding ponds and streams that have nothing in them. The plants are going to love this. Many, many plants will thrive under these in these circumstances. And you know what else will thrive? That blue-green algae.
 
 [00:45:45] Art Bell:  
 Mm.

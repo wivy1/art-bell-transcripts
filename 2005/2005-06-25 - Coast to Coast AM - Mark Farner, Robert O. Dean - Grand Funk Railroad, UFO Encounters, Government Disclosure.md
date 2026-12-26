@@ -1487,7 +1487,7 @@ Well, Bobby Ray, as you maybe remember, was a. I think he was a director of the 
 Yes, indeed.
 
 [01:27:36] Robert O. Dean:  
-And he was a deputy director of CIA, and in his position over the years, he was deeply involved in not only the reality, but the cover up, and now he's working for one of the largest aerospace industry organizations on the planet. And as I said, if anybody is a member of you know Majestic 12, Bobby Ray is, and I really do believe that he is probably in the policy making level. But he, we've never been able to get him to come forward. I mean, he's been very courteous, but he won't you know he's very very cool. He won't say very much.
+And he was a deputy director of CIA, and in his position over the years, he was deeply involved in not only the reality, but the cover up, and now he's working for one of the largest aerospace industry organizations on the planet. And as I said, if anybody is a member of you know Majestic 12, Bobby Ray is, and I really do believe that he is probably in the policy making level. But he, we've never been able to get him to come forward. I mean, he's been very courteous, but he won't you know he's very, very cool. He won't say very much.
 
 [01:28:18] Art Bell:  
 What attempts have you made?

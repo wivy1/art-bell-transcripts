@@ -1670,7 +1670,7 @@ Sure, you get something by default.
 We sneezed.
 
 [01:40:53] Mark McLaughlin:  
-I thought it was ironic from a personal level that because in California they're rolling blackouts, and I understand businesses. I mean, that's some businesses that this may be a really really big deal. But for the average guy to have the power go out for one hour during the course of the day is
+I thought it was ironic from a personal level that because in California they're rolling blackouts, and I understand businesses. I mean, that's some businesses that this may be a really, really big deal. But for the average guy to have the power go out for one hour during the course of the day is
 
 [01:41:09] Art Bell:  
 Catastrophic.

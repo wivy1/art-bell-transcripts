@@ -1187,7 +1187,7 @@ Well, one of the things that I've tried to do in organizing enterprise over the 
 Sure.
 
 [01:39:22] Richard C. Hoagland:  
-That's what leadership is all about. And so, you know, I have several tests that I run. I have you know Susan Caravan, and I make many many jokes about the Caravan test. If I can show Susan something on a screen and she recognizes it, then I know it'll fly in Poughkeepsie. Well, Ron, as a professional, you know, thirty plus years in the field, he became the professional test. If he could see this stuff and could agree with me that it was pretty damn interesting, then I knew we had something to go with.
+That's what leadership is all about. And so, you know, I have several tests that I run. I have you know Susan Caravan, and I make many, many jokes about the Caravan test. If I can show Susan something on a screen and she recognizes it, then I know it'll fly in Poughkeepsie. Well, Ron, as a professional, you know, thirty plus years in the field, he became the professional test. If he could see this stuff and could agree with me that it was pretty damn interesting, then I knew we had something to go with.
 
 [01:39:52] Art Bell:  
 All right. Well, you've got to begin by taking the public from A to B, because so far the public is going to probably be like me. And of all the photographs I've seen, save the Twin Peaks that we did a whole show on, most of what I've seen, Richard, are rocks.

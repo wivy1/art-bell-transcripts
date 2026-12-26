@@ -295,7 +295,7 @@ There's a lot of weird stuff up there, boy. There's a lot
 Of weird stuff everywhere, Art.
 
 [00:39:38] Art Bell:  
-Yes, sir. Thank you very much. He's he's making a very good, but short wave is really really neat, and you really need to get into it. If you're not listening to shortwave, you need to. You can hear these weird little political stations down in Central America, and they transmit horrendously libelous stuff. Of course, they do it from the sanctity of hiding. They string up antennas and do their transmitting, and then scurry away later, and they go to different locations. And so it's kind of fun to listen to. There's a lot of pirates up there and stuff like that. Then international broadcasting itself is very interesting. Shortwave is a blast. East of the Rockies, you're on the air. Hello.
+Yes, sir. Thank you very much. He's he's making a very good, but short wave is really, really neat, and you really need to get into it. If you're not listening to shortwave, you need to. You can hear these weird little political stations down in Central America, and they transmit horrendously libelous stuff. Of course, they do it from the sanctity of hiding. They string up antennas and do their transmitting, and then scurry away later, and they go to different locations. And so it's kind of fun to listen to. There's a lot of pirates up there and stuff like that. Then international broadcasting itself is very interesting. Shortwave is a blast. East of the Rockies, you're on the air. Hello.
 
 [00:40:22] Caller 6 (Steve):  
 Hi, Art. Steve from South Dakota. Hi,

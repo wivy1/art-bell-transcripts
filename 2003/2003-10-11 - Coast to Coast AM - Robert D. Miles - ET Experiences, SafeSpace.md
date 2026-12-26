@@ -1488,7 +1488,7 @@ I I saw.
 In other words, they showed you images of Lemuria, for example, prior to the great flood.
 
 [01:42:22] Robert D. Miles:  
-Exactly, and the tilting of the planet, which was the method that that has been used to tilt the Earth on its axis, which devastates the populations and you know changes the whole eco structure. Had been used many many times on Earth, and if and you know yourself, you probably studied Earth changes, And how many times the Earth has gone through these cycles?
+Exactly, and the tilting of the planet, which was the method that that has been used to tilt the Earth on its axis, which devastates the populations and you know changes the whole eco structure. Had been used many, many times on Earth, and if and you know yourself, you probably studied Earth changes, And how many times the Earth has gone through these cycles?
 
 [01:42:47] Art Bell:  
 Yes.

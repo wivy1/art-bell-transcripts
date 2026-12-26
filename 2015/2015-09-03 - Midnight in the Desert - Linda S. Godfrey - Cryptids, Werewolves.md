@@ -1328,7 +1328,7 @@ I have seen ghosts, and shockingly enough, it was when I was looking for them. I
 You know anything about EVPs?
 
 [02:07:45] Linda S. Godfrey:  
-EVPs scare me even more than mountain lions. And I've heard some really good ones. I, you know, I don't know for sure what they are, but I think there's some credence to the idea that there are things floating in some other reality. I'm not sure if they're from actual dead people or if they are other entities. I don't know that either. That are pretending that are pretending to be dead people. But what I've heard, and I've heard some really creepy ones from, people at different conferences, they're usually really really frightening and scary the things that these things are saying. And if anything ever seemed demonic to me, it's EVP.
+EVPs scare me even more than mountain lions. And I've heard some really good ones. I, you know, I don't know for sure what they are, but I think there's some credence to the idea that there are things floating in some other reality. I'm not sure if they're from actual dead people or if they are other entities. I don't know that either. That are pretending that are pretending to be dead people. But what I've heard, and I've heard some really creepy ones from, people at different conferences, they're usually really, really frightening and scary the things that these things are saying. And if anything ever seemed demonic to me, it's EVP.
 
 [02:08:26] Art Bell:  
 Okay, James on Skype. Hello there, you're on the air with Linda Godfrey.

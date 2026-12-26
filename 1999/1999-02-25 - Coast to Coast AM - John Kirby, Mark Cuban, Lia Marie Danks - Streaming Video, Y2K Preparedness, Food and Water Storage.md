@@ -2940,7 +2940,7 @@ Yes, I do, and I'm trying to figure. I've heard there is a way that you can get 
 There is a hand. I've seen it in one of the either Lehman's or Cumberland General Catalog. They're both mentioned in my book. How to get them? And I believe there is a way that you can even in a small opening well, you know, that was drilled for electric pumps, that you can lower this by hand and raise it. It would be laborious, you know, it would take a long time to get much water up. But yeah, you could do.
 
 [02:27:56] Art Bell:  
-Well, here in Pahrump, to give you an example, even though they drill down to about 160 feet, they actually hit water, or the water level is much much higher than that, and so the water level in the well actually rises. I think to, I'm no expert in this area, but 90 feet, 80 feet, something like that.
+Well, here in Pahrump, to give you an example, even though they drill down to about 160 feet, they actually hit water, or the water level is much, much higher than that, and so the water level in the well actually rises. I think to, I'm no expert in this area, but 90 feet, 80 feet, something like that.
 
 [02:28:18] Caller 14 (Cindy):  
 Well, Art, there's someone that's talking about some kind of device that you can use, and you supposedly can call somebody in town. I don't have all the information on it.

@@ -970,7 +970,7 @@ I see.
 The magnetic polarity.
 
 [01:25:56] Art Bell:  
-I see. Well, that could come and do one of many many things. I mean, it could be as innocuous as, well, the compass suddenly points south instead of north. It could be that innocuous, and nothing more would occur, and then others believe that entire continents would shift their locations. Now, of course, there is evidence to point to the fact that entire continents have done that before. In fact, if you take the landmasses of the world and you push them all together, like puzzle pieces, they pretty much fit together real well, telling us that at one time they were one, and they're puzzle pieces now. So, who knows? Wildcard line, you're on the air. Good morning.
+I see. Well, that could come and do one of many, many things. I mean, it could be as innocuous as, well, the compass suddenly points south instead of north. It could be that innocuous, and nothing more would occur, and then others believe that entire continents would shift their locations. Now, of course, there is evidence to point to the fact that entire continents have done that before. In fact, if you take the landmasses of the world and you push them all together, like puzzle pieces, they pretty much fit together real well, telling us that at one time they were one, and they're puzzle pieces now. So, who knows? Wildcard line, you're on the air. Good morning.
 
 [01:26:48] Caller 3:  
 Good morning, Art. Nice to hear your voice again.

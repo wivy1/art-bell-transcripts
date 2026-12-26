@@ -547,7 +547,7 @@ Yes.
 Tourist jaunts to the far side of the moon, and then all of the solar system becomes our backyard. And you're going to have to innovate to make all of that happen. And then once those frontiers are touched and the routines are established, then you cede that to private industry, which then makes a buck off of it. And then the solar system becomes our intellectual and vacation playground.
 
 [01:04:11] Art Bell:  
-Well, listen, Hollywood's still all aglow with it. And as an example, The Martian drew in hundreds of millions of dollars. It did very well. That indicates the American public is still very very interested. So it's just like a lack of a goal. We don't have a goal. Oh, and that interstate system you talked about-we've got potholes in it. Potholes.
+Well, listen, Hollywood's still all aglow with it. And as an example, The Martian drew in hundreds of millions of dollars. It did very well. That indicates the American public is still very, very interested. So it's just like a lack of a goal. We don't have a goal. Oh, and that interstate system you talked about-we've got potholes in it. Potholes.
 
 [01:04:37] Neil deGrasse Tyson:  
 Well, yeah, I mean, it's the infrastructure. That's a whole other conversation, of course.
@@ -765,7 +765,7 @@ Right, right.
 So there's a definite social trend as well as a scientific technological trend. And look at how many people go to Comic-Con. Have you been? Maybe you've been. Surely you've been to San Diego during Comic-Con. You can't even believe it. Hundreds of thousands of people show up there, and it surely began as just a small illustrators conference, you know, decades ago. Now look at what it is. It by the way, I said this before. I have this fear that we have actually been visited by aliens, but they happen to land in San Diego during Comic-Con, and nobody noticed.
 
 [01:31:34] Art Bell:  
-That's possible. All right. So when I asked about the reaction to StarTalk, it wasn't so much about the awards, though. I'm very very pleased that you came close to getting it. What I meant is, are you getting a lot of emails? I hope from young people inspired by it.
+That's possible. All right. So when I asked about the reaction to StarTalk, it wasn't so much about the awards, though. I'm very, very pleased that you came close to getting it. What I meant is, are you getting a lot of emails? I hope from young people inspired by it.
 
 [01:31:53] Neil deGrasse Tyson:  
 Yes, yes. There are people, and of course, a good news for you as well as others. The fact that people spend time in cars and in fitness centers and other places, the audio medium has previously, I think, was given up for dead a few years back, has risen. The growth of podcasts and ways that people obtain information today may be primarily through just the audio medium. And so there are many people who say, "I listen to you in my drive and I listen to you on the treadmill," because each of these shows that go to National Geographic Channel also airs as an audio podcast and on SiriusXM radio as well.

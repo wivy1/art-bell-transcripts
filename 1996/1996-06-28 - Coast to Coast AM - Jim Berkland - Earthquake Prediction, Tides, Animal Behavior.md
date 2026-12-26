@@ -2396,7 +2396,7 @@ produce radio signals. It's like the Earth is saying SOS, SOS, and we have been 
 And so we get great balls of fire.
 
 [02:31:41] Jim Berkland:  
-Yeah, yeah, many many reports of strange lights before earthquakes.
+Yeah, yeah, many, many reports of strange lights before earthquakes.
 
 [02:31:46] Art Bell:  
 All right, and those great balls of fire would be radiating tremendous amounts of electromagnetic energy or radio waves.

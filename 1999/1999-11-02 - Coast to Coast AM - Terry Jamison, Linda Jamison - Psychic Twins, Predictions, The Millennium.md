@@ -1136,7 +1136,7 @@ Yeah.
 And actually, astrology does support this in some of my research. So it's very likely. Now, prophecy is a prediction of events based on the present, and it's not really a fixed thing. In other words, we do have free will; we can change our destiny. We totally believe this.
 
 [01:22:02] Art Bell:  
-I have, I have interviewed many many prophets, ladies, and some of the best: Gordon Michael Scallion and Lori Toye, and a lot of the very best out there. And they all say the same thing: that prophecy is not fixed in stone; that it can change. But as you get closer to an event, it begins to get locked into stone. As you get very close to the event, you believe that's true.
+I have, I have interviewed many, many prophets, ladies, and some of the best: Gordon Michael Scallion and Lori Toye, and a lot of the very best out there. And they all say the same thing: that prophecy is not fixed in stone; that it can change. But as you get closer to an event, it begins to get locked into stone. As you get very close to the event, you believe that's true.
 
 [01:22:29] Unknown Speaker 2:  
 Yes, I do. Absolutely. We believe strongly as we're Buddhists, actually, and we've been practicing Buddhism for 15 years, and we believe that we can collectively change a destiny, as it were. We can change our collective karma or destiny.

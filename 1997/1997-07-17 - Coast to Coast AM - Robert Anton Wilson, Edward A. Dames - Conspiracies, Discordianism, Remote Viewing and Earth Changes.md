@@ -2805,7 +2805,7 @@ The fellow they called the time traveler from 2012.
 Yes.
 
 [03:10:48] Caller 30 (Robert):  
-He sounds pretty credible, or he's just a damn good actor. But if he's listening, I'd like to suggest that just so he understands, I know what I'm talking about. Back in the '70s, it's no longer top secret, but there was an analytical program which, through computers, was called PROS with the United States Army and TRW. Well, the funding wasn't there. The Army discontinued it, but the program would have basically represented mathematically the problem solving, which would normally take about eight teams of mathematic mathematicians many many weeks, like 8 to 12 weeks, to solve one problem.
+He sounds pretty credible, or he's just a damn good actor. But if he's listening, I'd like to suggest that just so he understands, I know what I'm talking about. Back in the '70s, it's no longer top secret, but there was an analytical program which, through computers, was called PROS with the United States Army and TRW. Well, the funding wasn't there. The Army discontinued it, but the program would have basically represented mathematically the problem solving, which would normally take about eight teams of mathematic mathematicians many, many weeks, like 8 to 12 weeks, to solve one problem.
 
 [03:11:28] Art Bell:  
 Right.

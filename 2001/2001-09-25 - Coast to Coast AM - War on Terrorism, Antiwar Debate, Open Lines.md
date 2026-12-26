@@ -1270,7 +1270,7 @@ Why? Did you say? To the country, he quoted a psalm: "Though I walk through the 
 Right, that was a pretty innocuous one, I think.
 
 [01:03:51] Caller 11 (Tony):  
-Well, but yet he and he puts himself, you know, he even used the word crusade in his speech. I'm just really really afraid of the you know the potential. Now we got to look for solutions.
+Well, but yet he and he puts himself, you know, he even used the word crusade in his speech. I'm just really, really afraid of the you know the potential. Now we got to look for solutions.
 
 [01:04:04] Caller 10 (Brian):  
 We are afraid of the potential. Yes, but you're speaking as a reasonable person sitting in the lap of freedom. Yes, freedom to express those opinions.

@@ -983,7 +983,7 @@ That there had been an actual collision and damage between a UFO and a commercia
 Oh yes, I was aware of that.
 
 [01:38:25] Art Bell:  
-An actual collision and many many close encounters.
+An actual collision and many, many close encounters.
 
 [01:38:29] Whitley Strieber:  
 Many close encounters. Pilots were quite disturbed about it for a period of time because of the fact that some of them also had to take evasive maneuvers at times.

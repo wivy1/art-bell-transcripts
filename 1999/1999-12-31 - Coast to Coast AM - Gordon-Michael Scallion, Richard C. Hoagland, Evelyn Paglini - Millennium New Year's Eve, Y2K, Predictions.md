@@ -695,7 +695,7 @@ Yeah. We had to go. It had to be four of them. Four of them. Yeah. It was like a
 And people say, well, you know, it never happened. Well, most of it happened actually.
 
 [01:31:27] Gordon-Michael Scallion:  
-Eleven of the 12 happened, but the 12th one did not happen. It happened, but the yield was much much less. There was a scenario that was active during '97, '98, and that scenario probably still is active. I have not seen it recently, but it says that if there is a quake in the Indian Ocean that's greater than seven, then that triggers through the internal mechanism of the Earth quakes that would occur in Japan, then South America, then the West Coast of the United States.
+Eleven of the 12 happened, but the 12th one did not happen. It happened, but the yield was much, much less. There was a scenario that was active during '97, '98, and that scenario probably still is active. I have not seen it recently, but it says that if there is a quake in the Indian Ocean that's greater than seven, then that triggers through the internal mechanism of the Earth quakes that would occur in Japan, then South America, then the West Coast of the United States.
 
 [01:32:01] Art Bell:  
 Do you now think that scenario less likely or?

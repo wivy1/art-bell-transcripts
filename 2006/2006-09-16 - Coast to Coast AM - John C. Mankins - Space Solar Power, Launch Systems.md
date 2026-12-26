@@ -425,7 +425,7 @@ Oh, it's true. But it would almost take some kind of a you know one in a trillio
 But okay, well, so did you argue even all that just said you were basically arguing against it, but perhaps not for that reason.
 
 [01:05:49] John C. Mankins:  
-But you should well just because even if it's an infinitesimal risk, that doesn't mean you should take it needlessly. And if you've got really good other options, especially options that could be cheaper, like solar arrays have become much much cheaper in recent years. Then you should use those other options. They're if they're safer and they're viable and they're also cheaper, then you should use them.
+But you should well just because even if it's an infinitesimal risk, that doesn't mean you should take it needlessly. And if you've got really good other options, especially options that could be cheaper, like solar arrays have become much, much cheaper in recent years. Then you should use those other options. They're if they're safer and they're viable and they're also cheaper, then you should use them.
 
 [01:06:13] Art Bell:  
 Well, certainly I agree with that, and I think most people do. What are these deep space examinations of places where we've only got 10% of the light? Let's say so important as to even take that small risk.
@@ -1019,7 +1019,7 @@ It's true, and you're wise to pay attention to what it is that the organization 
 Yes, yes, and I guess that's why NASA at its very beginning was, I don't know, electrically propelled forward. I mean, just so forward looking, and everything could be solved and everything could be done, and I just don't know if that's a mindset there anymore.
 
 [01:57:46] John C. Mankins:  
-Well, also, well, another aspect of the first decade of the agency, since almost everything that was going to be accomplished was new and was really really hard. Of necessity, accomplishing those objectives led to a tremendous amount of innovation.
+Well, also, well, another aspect of the first decade of the agency, since almost everything that was going to be accomplished was new and was really, really hard. Of necessity, accomplishing those objectives led to a tremendous amount of innovation.
 
 [01:58:03] Art Bell:  
 Remember, after Challenger, John, they talked a lot about the culture at NASA, and they shook up the culture at NASA. Did they shake it so hard, John, that they shocked it into inaction?
@@ -1385,7 +1385,7 @@ Now, clearly, if the just going to the latter one, since the U.S. has invested t
 Yeah, let me ask you a very I'm sorry, a very loaded question, John. Let's assume that we did not have the International Space Station where it is now; that there was nothing there, and that you, for example, were going in front of a congressional committee, and you were asked to provide good, solid reasoning why we should begin to build the space station at perhaps $100 billion or more cost? Could you justify it? Would you justify it, or would you argue against it?
 
 [02:29:27] John C. Mankins:  
-If you were starting from scratch, I would argue for a space station. But I would I personally would probably argue for a space station along more modular lines. So you one in which you would build multiple copies of similar modules, rather than the current architecture from the early '80s. So I would make the argument for a space station. So I don't think I don't but I don't think the cost would need to be as high as it is. It in fact has turned out to be. The line of arguments I would probably make would involve all of the new technologies that I need to demonstrate and to do so cost effectively. Things like electric propulsion and advanced robotics and in space power systems and the fact that I can use the space station as a as an engineering research laboratory and as a test bed for all of these individual experiments. And when I put them all together, the net cost the total cost of the collection of experiments is going to be much much cheaper than if I had to fly each one individually.
+If you were starting from scratch, I would argue for a space station. But I would I personally would probably argue for a space station along more modular lines. So you one in which you would build multiple copies of similar modules, rather than the current architecture from the early '80s. So I would make the argument for a space station. So I don't think I don't but I don't think the cost would need to be as high as it is. It in fact has turned out to be. The line of arguments I would probably make would involve all of the new technologies that I need to demonstrate and to do so cost effectively. Things like electric propulsion and advanced robotics and in space power systems and the fact that I can use the space station as a as an engineering research laboratory and as a test bed for all of these individual experiments. And when I put them all together, the net cost the total cost of the collection of experiments is going to be much, much cheaper than if I had to fly each one individually.
 
 [02:30:36] Art Bell:  
 Okay, wildcard line, you're on the air with John Mankins. Hi,

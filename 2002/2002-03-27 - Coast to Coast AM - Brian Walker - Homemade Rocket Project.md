@@ -1475,7 +1475,7 @@ No. Actually, when we started corresponding, it was through the emails, and she 
 Translate, yeah.
 
 [01:51:54] Brian Walker:  
-And we actually had for the first six months, our email communications was our major, obviously just about our only way of communicating, and was very very easy to understand each other.
+And we actually had for the first six months, our email communications was our major, obviously just about our only way of communicating, and was very, very easy to understand each other.
 
 [01:52:06] Art Bell:  
 Uh-huh.

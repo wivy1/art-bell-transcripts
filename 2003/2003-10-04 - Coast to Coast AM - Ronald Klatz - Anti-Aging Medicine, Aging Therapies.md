@@ -293,7 +293,7 @@ Highway fifteen. I got to run, sir. Thanks.
 All right, have a good one.
 
 [00:41:48] Art Bell:  
-Right, take care. Be right back. What do you think? Could we? Have you ever done that? Have you ever? Have you ever flown? Have you ever suspended yourself in midair in any way at all? There might be a couple times when I was much much younger when I might remember I don't know a little something like that, a little extra suspension than one would expect. Coming up in a moment, boy, do we have a show for you! Ronald Klatz, Doctor Ronald Klatz is here. He's the physician founder and president of the American Academy of Anti-Aging Medicine. It's real McCoy, science-wise. Anybody out there want to live to
+Right, take care. Be right back. What do you think? Could we? Have you ever done that? Have you ever? Have you ever flown? Have you ever suspended yourself in midair in any way at all? There might be a couple times when I was much, much younger when I might remember I don't know a little something like that, a little extra suspension than one would expect. Coming up in a moment, boy, do we have a show for you! Ronald Klatz, Doctor Ronald Klatz is here. He's the physician founder and president of the American Academy of Anti-Aging Medicine. It's real McCoy, science-wise. Anybody out there want to live to
 
 [00:42:44] Art Bell:  
 Whether you're

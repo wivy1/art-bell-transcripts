@@ -500,7 +500,7 @@ Well, I can tell you, we're working long hours. It's starting to subside now. Bu
 Yeah. What's New York like now? Have things begun to resemble anything approaching normal now, or you know, you can kind of feel a beat of the street, and you're on the street all the time. So, what's it like?
 
 [00:38:07] Ralph Sarchie:  
-Well, the work crews down there are doing a fantastic job. They're really really working around the clock, seven days a week, we have firemen and police officers coming from all over the country. It's pretty amazing to see the Los Angeles County Police Department walk by with their rescue efforts. And the one thing that I noticed the most is the outpouring of support and love from the people in New York City. They're actually feeding us, clothing us, giving us places to sleep. It's the support is something that I've never seen.
+Well, the work crews down there are doing a fantastic job. They're really, really working around the clock, seven days a week, we have firemen and police officers coming from all over the country. It's pretty amazing to see the Los Angeles County Police Department walk by with their rescue efforts. And the one thing that I noticed the most is the outpouring of support and love from the people in New York City. They're actually feeding us, clothing us, giving us places to sleep. It's the support is something that I've never seen.
 
 [00:38:48] Art Bell:  
 I guess in a way that is kind of what I was asking about. In other words, you're out on the street on a you know on a daily basis when you're working when you don't have the night off. What are people like? Do you notice a difference in people since September 11th?
@@ -886,7 +886,7 @@ No, we would go for as long as the bishop deemed necessary, and then we would st
 Does a demon try to break your faith, your spirit?
 
 [01:11:50] Ralph Sarchie:  
-Well, yeah, that's where one of the attacks come. If it's spiritual, you'll start to think about, you'll start to doubt your faith, and this is a very very dangerous area for the exorcist to go through. If he starts to doubt his faith, he could wind up basically losing his life, if not become a possessed himself. So the exorcist himself has to be of unwavering faith, and nothing can enter into his thoughts during the time of the exorcism, except he must keep his eyes, his mind on God. Read the Roman ritual and ask certain questions that have to be asked.
+Well, yeah, that's where one of the attacks come. If it's spiritual, you'll start to think about, you'll start to doubt your faith, and this is a very, very dangerous area for the exorcist to go through. If he starts to doubt his faith, he could wind up basically losing his life, if not become a possessed himself. So the exorcist himself has to be of unwavering faith, and nothing can enter into his thoughts during the time of the exorcism, except he must keep his eyes, his mind on God. Read the Roman ritual and ask certain questions that have to be asked.
 
 [01:12:31] Art Bell:  
 So, in other words, sir, and he, the exorcist, if he begins to doubt his own faith, he begins to then exhibit the same weaknesses that allowed the possession to occur in the person they're trying to exorcise, and that's the danger, right? It could jump.
@@ -1783,7 +1783,7 @@ This is Marcia from Sacramento.
 Hello, Marcia.
 
 [02:14:07] Caller 21 (Marcia):  
-Hi. I have kind of a serious question here. Many many years ago, I was working one evening and a man had come into where I was working and ordered a glass of red wine. And when I went to collect his money, he took my hand and he says, "Tell your mother we're watching over you." And of course I come back because I thought, "Who is this person?" And in the end, he had given me a card that said, "Devil may care." And I've been fighting this for approximately 23 years. They've been working on me a lot, and I'm pretty strong. I've you know they've worked at my kids. I keep I've been to Monsignor. I've had protection around me, and stuff.
+Hi. I have kind of a serious question here. Many, many years ago, I was working one evening and a man had come into where I was working and ordered a glass of red wine. And when I went to collect his money, he took my hand and he says, "Tell your mother we're watching over you." And of course I come back because I thought, "Who is this person?" And in the end, he had given me a card that said, "Devil may care." And I've been fighting this for approximately 23 years. They've been working on me a lot, and I'm pretty strong. I've you know they've worked at my kids. I keep I've been to Monsignor. I've had protection around me, and stuff.
 
 [02:15:05] Art Bell:  
 What's bringing it up right now?

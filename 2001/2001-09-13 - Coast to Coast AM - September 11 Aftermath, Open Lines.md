@@ -75,7 +75,7 @@ Yeah, well, is there any way you believe this is over? When you
 Oh no no this is only the beginning. You know it started you know back when they were when they tried the World Trade Center once before and didn't succeed and everybody went into jail. Now it's like they're doing it again. They succeeded this time, like the press said. They tried once before. Now they succeeded. I mean, that got to a lot of people's hearts right there.
 
 [00:07:16] Art Bell:  
-Yep, I agree. Thank you very very much for the call. We're going to be in open lines all night long. As I've said in previous nights, I could recite to you and sit here and sort of do a reporting job and try to do a weak CNN, but they're doing a great job-just a great job of what they're doing. And so, instead, I thought just to give you a voice and to sort of take the temperature of America. That's what I'm doing. Taking the temperature of the nation, and I think it's up two or three degrees already this morning. West of the Rockies, you're on the air. Hello.
+Yep, I agree. Thank you very, very much for the call. We're going to be in open lines all night long. As I've said in previous nights, I could recite to you and sit here and sort of do a reporting job and try to do a weak CNN, but they're doing a great job-just a great job of what they're doing. And so, instead, I thought just to give you a voice and to sort of take the temperature of America. That's what I'm doing. Taking the temperature of the nation, and I think it's up two or three degrees already this morning. West of the Rockies, you're on the air. Hello.
 
 [00:07:51] Caller 2:  
 Hi. How you doing?

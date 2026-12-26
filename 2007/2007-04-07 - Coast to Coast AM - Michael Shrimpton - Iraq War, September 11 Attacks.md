@@ -224,7 +224,7 @@ Great fun, Art. It's a pleasure to be on the show. Good evening to you, listener
 What led to the opportunity for you to do that?
 
 [00:42:14] Michael Shrimpton:  
-Well, that was I was a guest of the United States Navy on the distinguished visitor program, and it so happened a very nice U.S. admiral extended the invitation in London. I just about bit his arm off. There was a Royal Navy one star standing next to me when the invitation was extended, and he nearly dropped his cup of coffee. As you said, that was a big ticket invitation. I was very grateful to the United States Navy. It was very very kind of them.
+Well, that was I was a guest of the United States Navy on the distinguished visitor program, and it so happened a very nice U.S. admiral extended the invitation in London. I just about bit his arm off. There was a Royal Navy one star standing next to me when the invitation was extended, and he nearly dropped his cup of coffee. As you said, that was a big ticket invitation. I was very grateful to the United States Navy. It was very, very kind of them.
 
 [00:42:38] Art Bell:  
 All right.
@@ -368,7 +368,7 @@ Exactly.
 Sense.
 
 [01:17:21] Michael Shrimpton:  
-You've got huge problems with the intelligence community. If the administration had gone public with what it with what you guys knew about Iraq and 9/11, almost certainly the CIA would have been fighting a media war as they fought over the Valerie Plame case, briefing against the administration, making it almost impossible for the administration to get its case out. Practically, it would I think have been very very difficult. Now I agree with you, Art. It had been me taking the decisions. I'd have said, guys, we go with the Iraq 9/11 link. We've got solid intelligence linking Iraq to 9/11. We've got solid intelligence linking Iraq to Al Qaeda. My advice would have been to declare war on Iraq, making the casus belli Iraq's involvement in 9/11 as early as October 2001. And had we done that, then all of these problems over Iraq would have been avoided. The British and American publics would have been told the truth, and there would have been overwhelming public support for the war.
+You've got huge problems with the intelligence community. If the administration had gone public with what it with what you guys knew about Iraq and 9/11, almost certainly the CIA would have been fighting a media war as they fought over the Valerie Plame case, briefing against the administration, making it almost impossible for the administration to get its case out. Practically, it would I think have been very, very difficult. Now I agree with you, Art. It had been me taking the decisions. I'd have said, guys, we go with the Iraq 9/11 link. We've got solid intelligence linking Iraq to 9/11. We've got solid intelligence linking Iraq to Al Qaeda. My advice would have been to declare war on Iraq, making the casus belli Iraq's involvement in 9/11 as early as October 2001. And had we done that, then all of these problems over Iraq would have been avoided. The British and American publics would have been told the truth, and there would have been overwhelming public support for the war.
 
 [01:18:20] Art Bell:  
 You've heard. Which is actually very, very, very hard to understand why they did not do so. In fact, the president has actually said that, as far as he knows, there was no connection.

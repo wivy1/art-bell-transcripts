@@ -776,7 +776,7 @@ Well, the answer I believe is that, well, first of all, Wall Street needs to be 
 Sure, but as you pointed out, we've had quite a few rockets explode, and that would be a concern of any investor, right?
 
 [01:15:01] David Livingston:  
-Well, it would be, but we don't send too many commercial payloads up on a Titan. We the best missile to use for most of the commercial payloads is a Russian Proton, which has a very very good success rate. Although there are barriers because of legislation in the United States to use the Russian missiles, especially after all the China problems and the bill that was passed in 1998. But also the largest and most popular selling commercial rocket in the world is Ariane, which is from the French.
+Well, it would be, but we don't send too many commercial payloads up on a Titan. We the best missile to use for most of the commercial payloads is a Russian Proton, which has a very, very good success rate. Although there are barriers because of legislation in the United States to use the Russian missiles, especially after all the China problems and the bill that was passed in 1998. But also the largest and most popular selling commercial rocket in the world is Ariane, which is from the French.
 
 [01:15:33] Art Bell:  
 Right.

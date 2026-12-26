@@ -1397,7 +1397,7 @@ And she said, "It's gone." And she said, "It was here a moment ago. I mapped it,
 Why I really need that drink.
 
 [02:12:10] Caller 9:  
-It was really upsetting. I mean, I left there and I was very very upset. And actually, I got the guides saying, you know, should we just not do this anymore? And I was like, no, no, I'm sorry, you know. And I was just kind of praying to God. No, let the guides continue to help. It's just that I was too shaken by the accusatory nature of the doctor. She said, "Did you do something?" I said, "I didn't do anything." I was very upset, you know.
+It was really upsetting. I mean, I left there and I was very, very upset. And actually, I got the guides saying, you know, should we just not do this anymore? And I was like, no, no, I'm sorry, you know. And I was just kind of praying to God. No, let the guides continue to help. It's just that I was too shaken by the accusatory nature of the doctor. She said, "Did you do something?" I said, "I didn't do anything." I was very upset, you know.
 
 [02:12:40] Art Bell:  
 Doctor, I don't know. I it doesn't get any better than that, does it?

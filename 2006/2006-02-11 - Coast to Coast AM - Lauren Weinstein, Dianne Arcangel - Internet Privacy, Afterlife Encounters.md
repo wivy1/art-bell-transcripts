@@ -1185,7 +1185,7 @@ Huh?
 Did you by any chance?
 
 [01:36:44] Art Bell:  
-You know, I don't. I don't know that I noticed that. I was so freaked out, to be honest with you. I as I said, I just turned on the shower and went in there until and made it hot. It was, but I had a very very strong sense that she was here, and you know, so that brings me back again to this. When somebody has just passed, is there appears to be a greater likelihood that they will make an attempt at contact? That it's very desperate to them to make contact, and there's sort of a window when they can, and then maybe they can't later. Or do you not believe that?
+You know, I don't. I don't know that I noticed that. I was so freaked out, to be honest with you. I as I said, I just turned on the shower and went in there until and made it hot. It was, but I had a very, very strong sense that she was here, and you know, so that brings me back again to this. When somebody has just passed, is there appears to be a greater likelihood that they will make an attempt at contact? That it's very desperate to them to make contact, and there's sort of a window when they can, and then maybe they can't later. Or do you not believe that?
 
 [01:37:26] Dianne Arcangel:  
 I don't believe that, and again, it goes back to my research and what I found is in doing the first study that I did, which was a five-year international study, which over 3,000 people submitted their surveys to me. What I recognized was a pattern. Art, some of these encounters had taken place 40, 50 years ago, and yet they were still rated on the highest scale for comfort, and the people said they remembered them as if they happened yesterday.

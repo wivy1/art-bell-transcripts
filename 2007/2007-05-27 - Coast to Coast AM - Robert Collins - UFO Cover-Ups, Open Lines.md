@@ -1233,7 +1233,7 @@ Right.
 And you're certain of the authenticity of the documents?
 
 [01:27:17] Robert Collins:  
-Well, here we. I'm not certain of anything. I don't know if the documents are really really authentic. But the FBI did make a visit to Kit Green about me.
+Well, here we. I'm not certain of anything. I don't know if the documents are really, really authentic. But the FBI did make a visit to Kit Green about me.
 
 [01:27:32] Art Bell:  
 All right. Kit Green. Who's that?

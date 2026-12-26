@@ -636,7 +636,7 @@ Well, I think you know anybody with new ideas, whether they turn out to be prove
 East of the Rockies, you're on the air with Doctor O'Leary. Hello. Hello there. Going once, twice, gone. Wild card line. You're on the air with Doctor O'Leary. Hello.
 
 [01:07:47] Caller 3:  
-Hi, Art Bell. Great show. Thank you. Just one question for your guests or comment is that the industry would be very industry would be really happy to have a free energy device because it would help reduce their cost quite significantly. And although I can see the utility industry going against that, there's many many industries that would be in favor of it. For example, the automobile industry and industry could use a lot of energy. Maybe you could comment. I'll hang up.
+Hi, Art Bell. Great show. Thank you. Just one question for your guests or comment is that the industry would be very industry would be really happy to have a free energy device because it would help reduce their cost quite significantly. And although I can see the utility industry going against that, there's many, many industries that would be in favor of it. For example, the automobile industry and industry could use a lot of energy. Maybe you could comment. I'll hang up.
 
 [01:08:19] Art Bell:  
 All right, thank you. Yeah, it's the eternal question. I don't understand it either. While you understand there are a lot of energy producing industries that would probably come and run you off the road and make you go over a cliff or something if you really had something, there are enough other industries and people with money, and entrepreneurs and people who want to get rich that somehow these devices would make it.

@@ -708,7 +708,7 @@ Well, visitation dreams or after death communication dreams are qualitatively ve
 So that is almost a verified way of actually communicating with those who have passed away. And wow, yeah, what leads you down the path of authenticity makes you believe it's real?
 
 [00:51:20] Gillian Holloway:  
-Well, it's the number of regular dreams that I've been able to see and work with over the years. I mean, certainly 50,000 anyway. And after death communication dreams are very very different on all points. Visually, they're different. The conversation is different. The lucidity is different. People usually know they're dreaming. Like I said at the start of our conversation, they're like, "But aren't you dead?" I mean, they know. "Am I dreaming?" They're asking. This is part of the conversation.
+Well, it's the number of regular dreams that I've been able to see and work with over the years. I mean, certainly 50,000 anyway. And after death communication dreams are very, very different on all points. Visually, they're different. The conversation is different. The lucidity is different. People usually know they're dreaming. Like I said at the start of our conversation, they're like, "But aren't you dead?" I mean, they know. "Am I dreaming?" They're asking. This is part of the conversation.
 
 [00:51:57] Art Bell:  
 If you can push yourself to the lucid state within that dream, then yes, right?

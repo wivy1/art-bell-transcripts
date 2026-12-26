@@ -208,7 +208,7 @@ So that was my what was promised to me, and they had a script written by a wonde
 Oh man!
 
 [00:21:33] Tess Gerritsen:  
-Yeah, that was a good movie. So the script came back, and there was a little concern because the third he followed the book very very closely, and that was part of the problem was the third act in the book, as maybe you remember, is really medical. A procedure is done on the heroine and saves her life, and that's not really cinematic. So I said, "Hey, I can fix your third act," and I wrote, rewrote the third act. And in my third act, a satellite is shot down. The debris destroys the International Space Station, and the heroine is left drifting in her spacesuit.
+Yeah, that was a good movie. So the script came back, and there was a little concern because the third he followed the book very, very closely, and that was part of the problem was the third act in the book, as maybe you remember, is really medical. A procedure is done on the heroine and saves her life, and that's not really cinematic. So I said, "Hey, I can fix your third act," and I wrote, rewrote the third act. And in my third act, a satellite is shot down. The debris destroys the International Space Station, and the heroine is left drifting in her spacesuit.
 
 [00:22:09] Art Bell:  
 Wow!

@@ -800,7 +800,7 @@ And each one of these sections of our brain has a specific function.
 All right. Would you agree? As I listen to you talk about this, it sounds as though you're talking about what would be the process of evolution.
 
 [01:02:38] Neil Slade:  
-Yes. Absolutely. Many what is I don't have the number of years memorized, but many many eons ago, the reptiles first evolved on the planet, and the fish came out of the ocean. If you are to believe in evolution, and the reptiles populated the planet. Okay. Now, this part, these animals, and if we look at reptiles that exist today, they, the reptile brain computes a certain type of behavior and consciousness, and that type of behavior is 100% competitive consciousness. Okay. The reptiles.
+Yes. Absolutely. Many what is I don't have the number of years memorized, but many, many eons ago, the reptiles first evolved on the planet, and the fish came out of the ocean. If you are to believe in evolution, and the reptiles populated the planet. Okay. Now, this part, these animals, and if we look at reptiles that exist today, they, the reptile brain computes a certain type of behavior and consciousness, and that type of behavior is 100% competitive consciousness. Okay. The reptiles.
 
 [01:03:27] Art Bell:  
 Wait a minute. Competitive consciousness.

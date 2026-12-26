@@ -1079,7 +1079,7 @@ Oh, I'm glad you brought that back up because we don't believe in hell, and we d
 I can kind of buy that.
 
 [01:34:21] Ronnie Rennae Foster:  
-Yes, it's kind of like the movie What Dreams May Come with Robin Williams many many years ago. Dannion said that really explains it perfectly.
+Yes, it's kind of like the movie What Dreams May Come with Robin Williams many, many years ago. Dannion said that really explains it perfectly.
 
 [01:34:31] Art Bell:  
 Sure.

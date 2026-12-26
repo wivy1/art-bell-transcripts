@@ -435,7 +435,7 @@ But what I did is I would go to bed about ten o'clock at night, I'd set my alarm
 Yes,
 
 [00:45:05] Albert Taylor:  
-I'd get out of the bed and I'd just reach over and turn it off because I noticed when I couldn't sleep sometimes and I wake up in the middle of the night and go back to bed. That's when I would have the experience. So I'd get out of the bed, stay up for about an hour, drink water, don't eat anything, just drink water, and then go back to bed and then lay it perfectly still. And this is really important: lay perfectly, perfectly still and relax every part of portion of your body from head to toe. Okay, what's going to happen here is if have you ever been really really tired and you were driving a car and for that brief second you nodded out just a brief second and it's rattled.
+I'd get out of the bed and I'd just reach over and turn it off because I noticed when I couldn't sleep sometimes and I wake up in the middle of the night and go back to bed. That's when I would have the experience. So I'd get out of the bed, stay up for about an hour, drink water, don't eat anything, just drink water, and then go back to bed and then lay it perfectly still. And this is really important: lay perfectly, perfectly still and relax every part of portion of your body from head to toe. Okay, what's going to happen here is if have you ever been really, really tired and you were driving a car and for that brief second you nodded out just a brief second and it's rattled.
 
 [00:45:46] Art Bell:  
 Yes, yes, and when you come back to consciousness, it is sheer terror.
@@ -789,7 +789,7 @@ Okay, I'm trying to digest this. That you can actually meet with people who have
 Yes, yes. If it's meant to be, there's a lot going on. But if it's meant to be, and you're capable, you can have an encounter with someone who's passed. It. I don't hear a lot of people have because everybody differs on their ability. But the ones that I have heard of, and especially I have to talk about Robert Monroe. He has had describes in his three books incredible experiences with formerly living human beings and non human beings that have lived because not every entity or entity that you encounter will have had a human life.
 
 [01:11:30] Art Bell:  
-Doctor Taylor, do you think that you have a genetic predisposition to this that gives you a really really big advantage over other people trying to do OBEs?
+Doctor Taylor, do you think that you have a genetic predisposition to this that gives you a really, really big advantage over other people trying to do OBEs?
 
 [01:11:46] Albert Taylor:  
 No, no. I think maybe I'm the kind of I'm the person that when Bigfoot or the monster is running at you, I'm the person that doesn't put the camera down. So that may be a defect, all right, rather than a bonus.

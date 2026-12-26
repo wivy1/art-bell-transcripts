@@ -683,7 +683,7 @@ Well,
 Is that the idea?
 
 [00:32:21] Richard C. Hoagland:  
-21 bit. Now let's go down to the final line, and I have to get my graph up here myself because I don't want to blow this one. This is really really interesting. One of our colleagues named Jim Gressrud did this afternoon. I want to give him credit. He looked at the lines, and a lot of people sent us emails and faxes and said, "Look at the solar system line. It's different." And if you can go down to the bottom,
+21 bit. Now let's go down to the final line, and I have to get my graph up here myself because I don't want to blow this one. This is really, really interesting. One of our colleagues named Jim Gressrud did this afternoon. I want to give him credit. He looked at the lines, and a lot of people sent us emails and faxes and said, "Look at the solar system line. It's different." And if you can go down to the bottom,
 
 [00:32:46] Art Bell:  
 I'm looking

@@ -713,7 +713,7 @@ Over and over and over.
 So what went wrong at Snake Canyon?
 
 [00:59:59] Ky Michaelson:  
-Well, they didn't test that particular rocket. Actually, the fellow that built the rocket motor itself is a pretty sharp guy. But the vehicle design was horrible. I mean, I saw that vehicle and I just kind of shook my head. But the fact is that Evel did jump into that and he did push the button. My hats off to him on that. And that that took a lot of guts to do that. But you know, he stuck his neck out there many many times in your life.
+Well, they didn't test that particular rocket. Actually, the fellow that built the rocket motor itself is a pretty sharp guy. But the vehicle design was horrible. I mean, I saw that vehicle and I just kind of shook my head. But the fact is that Evel did jump into that and he did push the button. My hats off to him on that. And that that took a lot of guts to do that. But you know, he stuck his neck out there many, many times in your life.
 
 [01:00:26] Art Bell:  
 Now, knowing as much about rockets as you do, you would not have done that. Oh, you might have.

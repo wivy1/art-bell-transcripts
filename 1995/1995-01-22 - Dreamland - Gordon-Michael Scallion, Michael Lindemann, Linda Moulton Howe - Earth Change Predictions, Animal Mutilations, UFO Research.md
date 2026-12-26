@@ -188,7 +188,7 @@ No, I do not.
 [00:18:43] Art Bell:  
 In other words, okay, good.
 
-I guess everybody out there knows that lately we have had some extreme - the Japan earthquake is just awful. I was talking to you before the show about it, and we both feel the same way. It's horrible. The death toll up now around 5,000 or over. It may be over by now, and just tremendous human misery. And so earthquakes are on many many minds out there. I have your predictions for 1995, and I must say, Gordon, this kind of scares me a little bit, and I don't scare that easily. And I guess you would say, "Don't be scared. Be prepared." So we're going to talk a little bit, if if we can, out of the bottom of the hour here, about what you believe is coming, and about how you feel about all of this.
+I guess everybody out there knows that lately we have had some extreme - the Japan earthquake is just awful. I was talking to you before the show about it, and we both feel the same way. It's horrible. The death toll up now around 5,000 or over. It may be over by now, and just tremendous human misery. And so earthquakes are on many, many minds out there. I have your predictions for 1995, and I must say, Gordon, this kind of scares me a little bit, and I don't scare that easily. And I guess you would say, "Don't be scared. Be prepared." So we're going to talk a little bit, if if we can, out of the bottom of the hour here, about what you believe is coming, and about how you feel about all of this.
 
 There must be a terrible, weighty feeling of responsibility to be able to diagnose people's ills, or even more so now, being able to predict earth changes. It must be a crushing responsibility. Have you learned to deal with it?
 

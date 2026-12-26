@@ -396,7 +396,7 @@ The the bellowing of heat. There's a volcano that's going off. I think about 100
 You have, and we've made people aware of what's going on off the coast of Oregon, Coos Bay, actually. I think pretty much off Coos Bay.
 
 [00:44:29] Robert Ghost Wolf:  
-And I just came back from doing ceremony with the Hopi a few weeks ago, and we asked questions in ceremony about what we should look from that could be happening in the immediate future that we should be concerned with. And much to our surprise, and the elders that I was with, a lot of what we got was directed from other dimensional beings, not spirits. We're talking about other dimensional beings. We're talking about extraterrestrials, which at this point, if you're ready, I'll tell you. I'm ready. Hope from the Hopi. I think that you could. You're going to see a lot more interaction between us and what I call the star beings. They come from many many galaxies. The two probably most influential at this point in protecting us, if you will, have to do with the Syrians from Cygnus A and the Andromedans. There's a star that we just all watched over the last few weeks called the Blue Comet, and everybody was outside looking at it. Well. sort of goes back to last was it the summer of '94 when the comet hit Jupiter?
+And I just came back from doing ceremony with the Hopi a few weeks ago, and we asked questions in ceremony about what we should look from that could be happening in the immediate future that we should be concerned with. And much to our surprise, and the elders that I was with, a lot of what we got was directed from other dimensional beings, not spirits. We're talking about other dimensional beings. We're talking about extraterrestrials, which at this point, if you're ready, I'll tell you. I'm ready. Hope from the Hopi. I think that you could. You're going to see a lot more interaction between us and what I call the star beings. They come from many, many galaxies. The two probably most influential at this point in protecting us, if you will, have to do with the Syrians from Cygnus A and the Andromedans. There's a star that we just all watched over the last few weeks called the Blue Comet, and everybody was outside looking at it. Well. sort of goes back to last was it the summer of '94 when the comet hit Jupiter?
 
 [00:45:51] Art Bell:  
 Yes.
@@ -844,7 +844,7 @@ Well, we have two distinct views. One is going to be repeated tonight. I ran the
 [01:24:33] Robert Ghost Wolf:  
 My view is that it's a total artificial satellite.
 
-It was brought here many, many, many years ago, and there was there are many many stories in our history in Native American history, of when there were two moons, and one of those moons is now orbiting Mars. Well, one of the original moons from here is now orbiting Mars.
+It was brought here many, many, many years ago, and there was there are many, many stories in our history in Native American history, of when there were two moons, and one of those moons is now orbiting Mars. Well, one of the original moons from here is now orbiting Mars.
 
 [01:24:55] Art Bell:  
 Wouldn't be Phobos, would it?

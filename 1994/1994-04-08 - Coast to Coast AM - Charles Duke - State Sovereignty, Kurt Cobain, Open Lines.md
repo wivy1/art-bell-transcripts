@@ -1502,7 +1502,7 @@ Art, just oh, I'm calling from Seattle, KVI.
 Yes, sir.
 
 [01:59:08] Caller 20:  
-Just real quickly, if you would ask Representative Duke, and maybe you could discuss with him the idea of incorporating the term or the word specifically in powers granted to the federal government, the lack of that word specifically is what the courts use to begin to enumerate many many powers to themselves.
+Just real quickly, if you would ask Representative Duke, and maybe you could discuss with him the idea of incorporating the term or the word specifically in powers granted to the federal government, the lack of that word specifically is what the courts use to begin to enumerate many, many powers to themselves.
 
 The other thing is the point you were making about Representative Duke being at risk. The fellow who stood up and asked Clinton at a town meeting, "Have you ever heard of any country taxing itself into prosperity?" Within three or four weeks of that time, he had a complete IRS audit, et cetera, et cetera. And it's not beyond Clinton and people like him to use whatever tactics are necessary to quiet people.
 

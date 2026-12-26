@@ -512,7 +512,7 @@ Dreary, foggy, rainy. It's a wonderful day.
 Well, basically, if you can't take a joke, you shouldn't be living here.
 
 [00:48:29] Art Bell:  
-That's right. Well, all right. This is a very very interesting article. The one appeared in the Telegraph, and you of course were quoted in here.
+That's right. Well, all right. This is a very, very interesting article. The one appeared in the Telegraph, and you of course were quoted in here.
 
 [00:48:41] Marcus Allen:  
 I was. I was indeed.

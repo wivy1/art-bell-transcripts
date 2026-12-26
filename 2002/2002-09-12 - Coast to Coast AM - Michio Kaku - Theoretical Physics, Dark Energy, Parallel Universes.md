@@ -212,7 +212,7 @@ Well, it keeps going up. I'm talking. I'm giving you a potential, a gradient. A 
 But how big would you have to get before you would have a usable amount of energy that's coming virtually out of the air?
 
 [00:35:04] Caller 4 (Ed):  
-You starve the wire too fast. You get tremendous volt. I said 300 to 400 volts by the time you go up to the ionosphere. But you're only going to draw microamps of current. So what's your net power? Your net power is very very small.
+You starve the wire too fast. You get tremendous volt. I said 300 to 400 volts by the time you go up to the ionosphere. But you're only going to draw microamps of current. So what's your net power? Your net power is very, very small.
 
 [00:35:21] Art Bell:  
 I agree.

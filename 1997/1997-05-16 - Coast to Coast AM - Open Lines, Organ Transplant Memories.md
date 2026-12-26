@@ -777,7 +777,7 @@ So you tell me what's going on.
 The that red tide, you know, it's something, you know.
 
 [00:58:25] Art Bell:  
-The red tide now reported not just in North Carolina, but many many parts of the world. Fish kills, yeah.
+The red tide now reported not just in North Carolina, but many, many parts of the world. Fish kills, yeah.
 
 [00:58:32] Caller 10:  
 Uh huh. That is something else. Tell you, I don't. I'm just, I'm just, I just love your show, and I think it's real, real, real, real cool.

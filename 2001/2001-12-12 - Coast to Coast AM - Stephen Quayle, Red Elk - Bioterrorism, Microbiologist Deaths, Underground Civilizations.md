@@ -500,7 +500,7 @@ Well, how to do just about. How do I say it? That there's no. Let me break this 
 All right. The tunnels again. So the information about where they were was passed down to you in this manner. Can you actually go into these tunnels physically?
 
 [00:46:07] Red Elk:  
-Yes. Spiritually, it's much much more easier. They're so vast that.
+Yes. Spiritually, it's much, much more easier. They're so vast that.
 
 [00:46:13] Art Bell:  
 But you can go either way, spiritually or physically.

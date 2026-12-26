@@ -1441,7 +1441,7 @@ Yeah, because one time I went to this. It was all the Buddhist monks, and I had 
 Mm-hmm. That's a reasonable. That's a good one, Grant. What do you think?
 
 [02:12:18] Grant Cameron:  
-Absolutely. I'm very interested, and I would ask the caller to make sure she writes all this kind of stuff down and documents this. This is very. This is much more common than people think it is. And I actually wrote this manuscript where I go through Nobel prizes. I go through the concept of Google came in a dream. You know the theory of relativity came in a dream. This is very very common that people are getting downloads through dreams. You know musicians and stuff like that. It's very very common, and that's why I say it's so important to look at, rather than watching lights in the sky or caring about what the government is doing.
+Absolutely. I'm very interested, and I would ask the caller to make sure she writes all this kind of stuff down and documents this. This is very. This is much more common than people think it is. And I actually wrote this manuscript where I go through Nobel prizes. I go through the concept of Google came in a dream. You know the theory of relativity came in a dream. This is very, very common that people are getting downloads through dreams. You know musicians and stuff like that. It's very, very common, and that's why I say it's so important to look at, rather than watching lights in the sky or caring about what the government is doing.
 
 [02:12:55] Caller 10 (Claudia):  
 Yes.

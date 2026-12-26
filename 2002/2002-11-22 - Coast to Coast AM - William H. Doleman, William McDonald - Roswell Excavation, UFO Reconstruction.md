@@ -728,7 +728,7 @@ Dr. Doleman, welcome back.
 Good evening again. Good morning.
 
 [01:06:32] Art Bell:  
-Oh yes, good morning. I know it's the end of a very very long day for you. I understand that. During the course of the program, when they first showed where they thought the debris field was, they followed very closely thereafter with you discovering a second furrow, it showed you almost like running over there and saying, "Oh my God," or whatever plane pilots say just before they auger in or whatever, you know, a big expletive. If you told me this was it, I'd have gone, "Oh my God," right away, or something like that. Yeah. You know, so I mean, that's pretty close. They said it was like quarter mile, and there was an obvious big long something in the ground, right?
+Oh yes, good morning. I know it's the end of a very, very long day for you. I understand that. During the course of the program, when they first showed where they thought the debris field was, they followed very closely thereafter with you discovering a second furrow, it showed you almost like running over there and saying, "Oh my God," or whatever plane pilots say just before they auger in or whatever, you know, a big expletive. If you told me this was it, I'd have gone, "Oh my God," right away, or something like that. Yeah. You know, so I mean, that's pretty close. They said it was like quarter mile, and there was an obvious big long something in the ground, right?
 
 [01:07:16] William H. Doleman:  
 Yeah, it was a little closer to half a mile, but if you connect the dots between the furrow skip site debris field area where we worked and the final crash site, coordinates for which were given to me by Tom Carey. This thing that you're discussing, in which I discovered, is pretty much right on the line. Those dots.
@@ -2168,7 +2168,7 @@ Yeah. If anybody's interested in ghosts, my wife Lori McDonald is a ghost hunter
 All in the family, huh, Bill?
 
 [02:45:26] William McDonald:  
-Yeah, and also we are available if you've been abducted or if there is a really really good vehicle that you saw up close. We're always looking for new spacecraft to you know reconstruct and composite using proper detective methods and standards.
+Yeah, and also we are available if you've been abducted or if there is a really, really good vehicle that you saw up close. We're always looking for new spacecraft to you know reconstruct and composite using proper detective methods and standards.
 
 [02:45:45] Art Bell:  
 We'll do it before I leave. Thank you again, Bill. Thank you so much for being here.

@@ -1184,7 +1184,7 @@ Yes, I am. As a matter of fact, I know what they did is that they were trying to
 But also as I heard you describe what created the field, the alarm bells were going off saying, "Ding ding ding ding." That sounds somewhat similar.
 
 [00:52:30] David Anderson:  
-Yeah. You know, sometimes I wish I didn't have to say those four words, but it is an important part. What we found out was, when we induce a field, the most important part is establishing the right core environment, getting the gas reagent distributed properly, and then firing our laser array into the field. And like I said, it's very very similar to high energy plasma experimentation. We found out though that the rotational magnetic field helped us solve some stability problems. It's a key component, but it's not a driving element.
+Yeah. You know, sometimes I wish I didn't have to say those four words, but it is an important part. What we found out was, when we induce a field, the most important part is establishing the right core environment, getting the gas reagent distributed properly, and then firing our laser array into the field. And like I said, it's very, very similar to high energy plasma experimentation. We found out though that the rotational magnetic field helped us solve some stability problems. It's a key component, but it's not a driving element.
 
 [00:53:03] Art Bell:  
 Holy smokes, well, excuse me, but this is going to be breaking news for a lot of people, Doctor. I mean, that we can even do this. It's certainly news for me, and I didn't expect you to tell me this tonight. I thought you would be a theoretical research group only, not actually involved in the hardware. And so, what you're saying tonight is a total blow away for a lot of people. You understand that?
@@ -1208,7 +1208,7 @@ Oh, absolutely, absolutely. For us, it's kind of interesting. Our biggest from o
 Well, of course it would be. It would be. You know, Mr. Anderson's one step for mankind. Neil Armstrong's one step, your Anderson for mankind. A giant leap for mankind is what it would be, to be able to preserve organs with actual time. Time travel might not be the right phrase for it, huh?
 
 [00:55:10] David Anderson:  
-That's why I carefully use the word time control technology. Like I said, we all here have a passion that someday we might be able to build that great machine of fiction. But for now, we see the short-term applications being very very different.
+That's why I carefully use the word time control technology. Like I said, we all here have a passion that someday we might be able to build that great machine of fiction. But for now, we see the short-term applications being very, very different.
 
 [00:55:27] Art Bell:  
 If you look 50 years, 100 years ahead. If you project your research out 100 years, would there be, could there be, a time machine?
@@ -2219,7 +2219,7 @@ Well, hi there.
 And I got everything broken down real simple. Can be either expressed in space, atoms, or opinions. As for you, Art, and I got a question for the doctor, yes. In the EMR radiation spectrum, you got ionizing radiation, which is X rays, UVs, visual, and non-ionizing radiation, which is radio, microwave, VDTs, and even in the non-ionizing frequency, you know, ELF is a hundred hertz frequency down to ten, you know, which will attack and rupture the organic molecules in the human cells. I'm just curious of what frequency are you testing at?
 
 [02:14:01] Art Bell:  
-All right, that's a really good question. Hold the answer, doctor. In fact, you stay on the line, caller. We've got a break here, but that's a really really good question. In what frequency range? Now that may be proprietary. I don't know. We'll find out. But it's a really good question. I know in the case of the Philadelphia experiment, I know what the range was there. So we'll find out here in a moment. I'm Art Bell.
+All right, that's a really good question. Hold the answer, doctor. In fact, you stay on the line, caller. We've got a break here, but that's a really, really good question. In what frequency range? Now that may be proprietary. I don't know. We'll find out. But it's a really good question. I know in the case of the Philadelphia experiment, I know what the range was there. So we'll find out here in a moment. I'm Art Bell.
 
 [02:15:51] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks,

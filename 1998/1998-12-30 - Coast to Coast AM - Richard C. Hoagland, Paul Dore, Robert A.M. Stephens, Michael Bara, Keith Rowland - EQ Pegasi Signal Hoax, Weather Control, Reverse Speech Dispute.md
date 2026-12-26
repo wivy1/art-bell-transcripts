@@ -1733,7 +1733,7 @@ Right. I don't get paid, but I don't go to conferences talking about the issue.
 I don't get. No, wait a minute. And I don't get. We have in this country something called the First Amendment. I don't. You don't have it written.
 
 [01:12:41] Art Bell:  
-Paul, to be fair, it is not a surprise that Richard C. Hoagland, he has done many many conferences over the years, would have the Pegasus hoax as the subject of one of the conferences. That's logical. It's one of the top ten stories of the year.
+Paul, to be fair, it is not a surprise that Richard C. Hoagland, he has done many, many conferences over the years, would have the Pegasus hoax as the subject of one of the conferences. That's logical. It's one of the top ten stories of the year.
 
 [01:12:57] Paul Dore:  
 But I’m just saying, he got nothing to lose. He has. I've got lots to lose. I've lost two days' work through all this. I don't get sleep, and all I want to know.

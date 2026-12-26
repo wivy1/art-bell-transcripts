@@ -1708,7 +1708,7 @@ I don't know about all the all that, but yeah.
 Maybe it's you know I think it's actually come to the point where if the radio and TV announced there was an actual beginning of a zombie apocalypse, nobody'd be surprised or yeah they'd be shocked. But judging from the calls I've been getting, the American people are nearly expecting it.
 
 [01:47:47] Caller 13 (Gabriel):  
-Yeah, it'd be really really something else. It'd be something else. But I think I'd be prepared.
+Yeah, it'd be really, really something else. It'd be something else. But I think I'd be prepared.
 
 [01:47:52] Art Bell:  
 You would be prepared? Why?

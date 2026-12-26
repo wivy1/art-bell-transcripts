@@ -175,7 +175,7 @@ And you know, I just heard you talking about the bees in San Diego, and I was ta
 So there you are. So apparently there are a lot of bees in San Diego. Maybe they flew south from elsewhere. Anything else? Have you seen them?
 
 [00:25:23] Caller 6 (Rory):  
-I have not. I have not recently. But that isn't the reason why I was calling you. I wanted to tell you something that happened to me when I was very, very young. When I was very very young, my mom was on The Price Is Right and actually won a bunk bed, and myself and my brother used to sleep in it. And I had a vision. I used to get really sick, and I had fevers, and I used to have nightmares all the time. And I had this vision of these three blue faces on the ceiling of the bunk beds, and I never really thought much of it. It wasn't really scary, and they were, and my the limited memory that I have of them, they were trying to communicate with me, but I couldn't hear anything, and they looked kind of like holograms.
+I have not. I have not recently. But that isn't the reason why I was calling you. I wanted to tell you something that happened to me when I was very, very young. When I was very, very young, my mom was on The Price Is Right and actually won a bunk bed, and myself and my brother used to sleep in it. And I had a vision. I used to get really sick, and I had fevers, and I used to have nightmares all the time. And I had this vision of these three blue faces on the ceiling of the bunk beds, and I never really thought much of it. It wasn't really scary, and they were, and my the limited memory that I have of them, they were trying to communicate with me, but I couldn't hear anything, and they looked kind of like holograms.
 
 [00:26:19] Art Bell:  
 Were they the famous blue men?

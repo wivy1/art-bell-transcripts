@@ -569,7 +569,7 @@ Yeah, I wanted to ask a question about maybe a less serious subject.
 Okay.
 
 [00:32:47] Caller 7:  
-I remember hearing you talk about some really really great pizza sauce.
+I remember hearing you talk about some really, really great pizza sauce.
 
 [00:32:51] Art Bell:  
 Oh yes. Found

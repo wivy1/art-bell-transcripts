@@ -638,7 +638,7 @@ There's some people in that that nation who are day in and night praying for the
 Yes.
 
 [01:04:19] Efiong Sam:  
-That and trying to fulfill the prophecy at the end time, many many lost tribes will be returning to the state of Israel. So you know, and God is not. I don't think God is sitting down quietly. This man I'm just telling you about, he knows his children wherever they are, because he made that promise at the end time everybody. And I don't, we don't even the state of Israel. We still think that after the year 2000, they themselves will be moving to Nigeria.
+That and trying to fulfill the prophecy at the end time, many, many lost tribes will be returning to the state of Israel. So you know, and God is not. I don't think God is sitting down quietly. This man I'm just telling you about, he knows his children wherever they are, because he made that promise at the end time everybody. And I don't, we don't even the state of Israel. We still think that after the year 2000, they themselves will be moving to Nigeria.
 
 [01:04:53] Art Bell:  
 All right. On that note, hold it right there. We're coming to the bottom of the hour break. My guest is Efiong Sam. He's Nigerian. I'm Art Bell. This is Coast to Coast AM.

@@ -2435,7 +2435,7 @@ When you say evolutionary, do you mean like an individual, individual, over a lo
 Well, actually, where I got that term was from a book by Gopi Krishna. I believe that's how he pronounced that, and that that was a title of a book that he had had. He was supposed to be an individual that you know. Well, actually, you're supposed to have a yogi or a teacher, you know, so to speak, to help you raise this energy and he did this on his own, and I don't know where to go from that. So.
 
 [03:13:52] John E. Haaland:  
-Well, I think you know, as I've looked into the Kundalini effect, it's one I think when you read about and hear about it seems to be culturally, it is derived from a certain culture, but the actual experience of it is pretty independent of culture. People are experiencing this type of energy rise and this and kind of experience in many many cultures and places, and it's one of the things that need to do is you have to learn how to cope with it, and it helps to have someone who knows and has done it before to help you sort of not get lost with it.
+Well, I think you know, as I've looked into the Kundalini effect, it's one I think when you read about and hear about it seems to be culturally, it is derived from a certain culture, but the actual experience of it is pretty independent of culture. People are experiencing this type of energy rise and this and kind of experience in many, many cultures and places, and it's one of the things that need to do is you have to learn how to cope with it, and it helps to have someone who knows and has done it before to help you sort of not get lost with it.
 
 [03:14:29] Art Bell:  
 All right. Wildcard line, you're on the air with Doctor Haaland. Good morning.

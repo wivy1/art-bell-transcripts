@@ -53,7 +53,7 @@ Or consciousness, collective consciousness, really. That would be one model I co
 Well, they're looking at deviations in the random noise background
 
 [00:04:13] Art Bell:  
-In randomness, which we believe conjecture would be. We believe is produced by many many people thinking of the same thing, in essence, at the same time.
+In randomness, which we believe conjecture would be. We believe is produced by many, many people thinking of the same thing, in essence, at the same time.
 
 [00:04:25] Richard C. Hoagland:  
 A more coherent something.
@@ -1888,7 +1888,7 @@ Yes, sir.
 I participated in that, and if all the scriptures of all the major religions-Buddhist, Hindu, Muslim, Christian, Jewish-they all refer to the exact thing that you're participating in, and it's the use of conscious benefit of the universe for the goodness of the universe, and whatever power or whatever, however you want to define it or name it or anything, when you put your will with the will of the universe to benefit it and the things in it, good is going to come of it.
 
 [02:22:30] Art Bell:  
-Right, then let me try this out on you. Okay, I don't know if the power that a witch would wield with black magic would be comparable in any way to this, but I have heard that it is possible to place on somebody a curse, for example, and that would be absolutely, from that person's point of view, the cursey. It would be a negative thing, a very very negative thing, and yet I am told that it does work.
+Right, then let me try this out on you. Okay, I don't know if the power that a witch would wield with black magic would be comparable in any way to this, but I have heard that it is possible to place on somebody a curse, for example, and that would be absolutely, from that person's point of view, the cursey. It would be a negative thing, a very, very negative thing, and yet I am told that it does work.
 
 [02:23:01] Caller 28 (Keith):  
 Well, I think that generalology there is God hates witchcraft. If I may quote out of the Bible, and what they're doing is they believe that what they're doing, even though it's out of the darkness or the black power, or the negative, or whatever you want to call it, is to benefit their clients by putting an end to whatever is disturbing or coming against them. So, in the realm of reality, is we're all born with a higher consciousness to recognize what is beneficial for our own well being, and when we participate in that, then good things come about. It. I think what you're concerned about, and what I'm concerned about also, is the mechanics of it. And I think if we just get into putting the positive energy into the universe and let the universe work out the details for it, like Rush's ears. You know.

@@ -1965,7 +1965,7 @@ Tysha.
 Tysha, it is Tysha. T-Y-S-H-A. That's unusual. Very unusual.
 
 [01:48:25] Caller 19 (Tysha):  
-Absolutely. It's very nice to talk to you. My husband's been a fan for many many years.
+Absolutely. It's very nice to talk to you. My husband's been a fan for many, many years.
 
 [01:48:33] Art Bell:  
 Well, hello there to your husband. Okay, you probably have a device on in the background that will confuse you mightily. You need to turn it off, or you won't make sense.

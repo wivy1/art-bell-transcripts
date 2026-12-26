@@ -520,7 +520,7 @@ And and it works.
 It's worked.
 
 [00:45:02] Art Bell:  
-You're a very valuable person. Have you ever? So you've consciously tested this theory many many times since you were a child.
+You're a very valuable person. Have you ever? So you've consciously tested this theory many, many times since you were a child.
 
 [00:45:15] Caller 7 (Mary):  
 I just thought everybody could do this.

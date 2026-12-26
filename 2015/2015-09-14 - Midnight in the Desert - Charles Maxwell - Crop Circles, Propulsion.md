@@ -1393,7 +1393,7 @@ Okay. Well, see, I don't know.
 It's a place north of Melbourne. That's about 150 k.
 
 [01:49:36] Art Bell:  
-All right, that was a very important part of the story. Oh my goodness, what a story! Good one too. Yeah. All right, buddy. Thank you very very much. He left out the part that suddenly made you go, "Oops! My goodness, Chris, somewhere or another." Hello,
+All right, that was a very important part of the story. Oh my goodness, what a story! Good one too. Yeah. All right, buddy. Thank you very, very much. He left out the part that suddenly made you go, "Oops! My goodness, Chris, somewhere or another." Hello,
 
 [01:49:52] Caller 14 (Chris):  
 Hello, Art.

@@ -1275,7 +1275,7 @@ So you know, I mean, if you look at HAARP, if they were to actually announce tha
 Absolutely, and that's kind of you know when I said earlier it's sort of a metaphor because you know it happens every time there's a tsunami, an earthquake, anything. You know, now, you know, people want to blame this one system, and yet there are many technologies that have been spoken about in the open literature that could create the same kinds of effects. It's really when you think about it, it's maybe simpler than we imagine. When you, you know, I have, we were talking about Tesla in one of the earlier programs, and I have all of his published papers in English. And when you read them and you start to think about what that was all about and what's really going on, is it was all about energy, oscillating energy fields and manipulating them for very specific effects.
 
 [02:21:34] Art Bell:  
-I've got a question for you. I'm really really interested in Tesla, of course, and I guess I would like your view. If you've done all of that reading, Doctor, was Tesla, was he a mad scientist?
+I've got a question for you. I'm really, really interested in Tesla, of course, and I guess I would like your view. If you've done all of that reading, Doctor, was Tesla, was he a mad scientist?
 
 [02:21:51] Nicholas J. Begich:  
 No, not at all.

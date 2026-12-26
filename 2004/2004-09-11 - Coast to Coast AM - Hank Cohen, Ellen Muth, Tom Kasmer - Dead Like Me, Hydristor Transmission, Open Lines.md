@@ -266,7 +266,7 @@ Right.
 But when you think back on it, you realize, and you know, these writers are so good at, and the actors too, obviously, but at setting it up early on, kind of what it's going to be about, and then you just enjoy the story, and at the end, it all ties up, and not in a pretty bow, but just in a sort of full circle sort of way.
 
 [00:15:36] Art Bell:  
-There's one show that really really sticks out in my mind. I was at the time retired. I've been in and out of radio a bunch of times, and I was getting ready to come back in and do the weekend program for the network, and I had a lot of fans, and so I simply went up to a website, and I posted the phrase "mysterious and reassuring." Oh wow! They went berserk, speculating about when I was coming back and all the rest of it. I just fell in love with that phrase, "mysterious and reassuring." That would be the show where you had the photo album, which was not a scrapbook, and entitled it "Mysterious and Reassuring," and I thought that was such a classic piece while you were going through how these people met their endings.
+There's one show that really, really sticks out in my mind. I was at the time retired. I've been in and out of radio a bunch of times, and I was getting ready to come back in and do the weekend program for the network, and I had a lot of fans, and so I simply went up to a website, and I posted the phrase "mysterious and reassuring." Oh wow! They went berserk, speculating about when I was coming back and all the rest of it. I just fell in love with that phrase, "mysterious and reassuring." That would be the show where you had the photo album, which was not a scrapbook, and entitled it "Mysterious and Reassuring," and I thought that was such a classic piece while you were going through how these people met their endings.
 
 [00:16:20] Ellen Muth:  
 Yeah, that was funny.
@@ -392,7 +392,7 @@ I hope so.
 I hope so. Well, that's another thing. It is a huge hit, huge hit. And I guess how did it go, Hank? Did it start off with a roar, or was it more likely certain people began discovering it as it went along,
 
 [00:27:46] Hank Cohen:  
-I think a little of both. I mean, we came out of the box very strongly, and you know we've continued to grow. We're doing you know very very good and strong numbers right now, and you know it is a show that you can't say is across the board for everybody because there are certain people, a very very small percentage, hopefully, that would just make them too uncomfortable to watch it. But I will tell you, when you go on the website, and as I said before, I am proud of all our shows. But you see what people write about this. This is a deep deep emotional connection to this show. Yeah, I was actually pretty blown away, Art, when we were down at Comic-Con, the big comic book convention, a couple months ago in San Diego, and Ellen and a couple of the cast members were on the panel, and I was moderating it. People were standing up, and it was almost like a revival. I mean, they were talking about life's experiences. One woman, and I was really moved by this. She said after she watched the pilot, she went right to the phone and called her mother, and she hadn't talked to her in 15 years. And told her mother, "You know what? We have to stop this fight."
+I think a little of both. I mean, we came out of the box very strongly, and you know we've continued to grow. We're doing you know very, very good and strong numbers right now, and you know it is a show that you can't say is across the board for everybody because there are certain people, a very, very small percentage, hopefully, that would just make them too uncomfortable to watch it. But I will tell you, when you go on the website, and as I said before, I am proud of all our shows. But you see what people write about this. This is a deep deep emotional connection to this show. Yeah, I was actually pretty blown away, Art, when we were down at Comic-Con, the big comic book convention, a couple months ago in San Diego, and Ellen and a couple of the cast members were on the panel, and I was moderating it. People were standing up, and it was almost like a revival. I mean, they were talking about life's experiences. One woman, and I was really moved by this. She said after she watched the pilot, she went right to the phone and called her mother, and she hadn't talked to her in 15 years. And told her mother, "You know what? We have to stop this fight."
 
 [00:28:45] Art Bell:  
 Is it sobering for you, Ellen, to realize how deeply this affects people? Just as Hank's saying,
@@ -1603,7 +1603,7 @@ Well, it was charged with electricity because at that point in time, it was stil
 No kidding.
 
 [01:37:26] Caller 8 (Jason):  
-They would play back like planet modeling and stuff. It was very very interesting.
+They would play back like planet modeling and stuff. It was very, very interesting.
 
 [01:37:30] Art Bell:  
 I love that movie.

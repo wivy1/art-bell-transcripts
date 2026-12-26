@@ -938,7 +938,7 @@ Hold it right there. We're at a break point. This is a perfect place to pick up,
 Okay, Gordon, you were beginning to talk about protection and the positioning of a bed. Nevada, interestingly, in Fernley, Nevada, somebody named Nevada, says when Edgar Cayce was preparing to do or go into one of his trance like readings, he always made sure that his he was lying down with his bed oriented north south, his head to the north. True?
 
 [01:38:48] Gordon-Michael Scallion:  
-I don't know that. I've never heard that. But I do know in many traditions, such as Native American, in and I have many many friends, many elders who subscribe to the same principle. The interesting thing is that you know when I started you know in the early '80s and I was doing research work on magnetism and magnetic motors and looking for the alternative energy thing of the future.
+I don't know that. I've never heard that. But I do know in many traditions, such as Native American, in and I have many, many friends, many elders who subscribe to the same principle. The interesting thing is that you know when I started you know in the early '80s and I was doing research work on magnetism and magnetic motors and looking for the alternative energy thing of the future.
 
 [01:39:19] Art Bell:  
 Right.

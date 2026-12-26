@@ -2354,7 +2354,7 @@ I just close off the vent that comes down in my bedroom because I'm not in there
 Well, I'm going to look into it.
 
 [02:32:12] Caller 16 (Nancy):  
-It's really well worth it. It's come a far distance from the old systems that you're probably familiar with, and the straw and the stuff the paper that you put in there. Yes, it's this stuff is very very hard, and it's like I said, it's about 8 inches thick, and there's only one panel. There's not.
+It's really well worth it. It's come a far distance from the old systems that you're probably familiar with, and the straw and the stuff the paper that you put in there. Yes, it's this stuff is very, very hard, and it's like I said, it's about 8 inches thick, and there's only one panel. There's not.
 
 [02:32:28] Art Bell:  
 All right, listen, I've got to run. Okay, I'll check into it. Thank you very much, and I will check into it. I've been dying to try it.

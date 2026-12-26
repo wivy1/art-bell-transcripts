@@ -2901,7 +2901,7 @@ There you go.
 Waiting for your safeguards to be built?
 
 [02:36:43] Jan Newcombe Hodges:  
-Yeah. Let's say all the contracts that are out now for a number of mandates that have been put out for all these passive tags and other things. All of a sudden, these this technology comes out, and the companies that have put out these contracts say, "Wait a minute, there's a new technology coming here. I don't want to use your guys' stuff. Well, let's hold on until we see this." That could disrupt a very burgeoning, very very wonderful technology that's happening right now, and I don't want to be responsible for that. So, it'll be phased in. It will have its place, and that's about all I can say on that.
+Yeah. Let's say all the contracts that are out now for a number of mandates that have been put out for all these passive tags and other things. All of a sudden, these this technology comes out, and the companies that have put out these contracts say, "Wait a minute, there's a new technology coming here. I don't want to use your guys' stuff. Well, let's hold on until we see this." That could disrupt a very burgeoning, very, very wonderful technology that's happening right now, and I don't want to be responsible for that. So, it'll be phased in. It will have its place, and that's about all I can say on that.
 
 [02:37:22] Caller 18 (Dave):  
 Yeah. Do you have any idea how long it'll be before something like this comes out? We've been. I'm in the retail. I supply to the retail industry, and they warned us that it's coming and you will supply packaging that.

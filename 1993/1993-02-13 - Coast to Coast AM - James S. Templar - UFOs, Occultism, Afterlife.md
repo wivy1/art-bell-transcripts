@@ -1288,7 +1288,7 @@ Well, it's interesting because it says you know covers just about everything you
 All right. Well, he's covering an awful lot of territory there, Mr. Templar. As a rift during those years in the space-time continuum produced by whatever.
 
 [01:13:38] James S. Templar:  
-Well, there's a lot of things that have happened. Again, it's really hard to document that those actual experiments did anything. There's a lot of different experiments going on, and there's a lot of manifestations that are going on now that are in such great quantities that something has happened between the spirit world and this regular world, and the alien, you know, everything is coming together as ahead here, and but there are devices that have been used for many many years that radionics type devices and these so forth that have been proven to have all sorts of different effects. And there's nothing-it's science. There's nothing great occultness about it.
+Well, there's a lot of things that have happened. Again, it's really hard to document that those actual experiments did anything. There's a lot of different experiments going on, and there's a lot of manifestations that are going on now that are in such great quantities that something has happened between the spirit world and this regular world, and the alien, you know, everything is coming together as ahead here, and but there are devices that have been used for many, many years that radionics type devices and these so forth that have been proven to have all sorts of different effects. And there's nothing-it's science. There's nothing great occultness about it.
 
 [01:14:14] Art Bell:  
 Will science and the occult ever absolutely meet in the sense that science will be able to verify what so many say about the occult?

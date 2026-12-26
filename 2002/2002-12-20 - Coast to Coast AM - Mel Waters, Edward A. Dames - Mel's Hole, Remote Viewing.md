@@ -1366,7 +1366,7 @@ And you can imagine that if you have a tool, you have a team of world class remo
 Yes.
 
 [01:17:35] Edward A. Dames:  
-You're certainly going to turn your attention to that, and we have. But because we have limited resources, what do we look at? Over the years, the last seven years or so that I've been on your show, you can we've talked about many many things that remote viewers have looked at. These are the UFO ET phenomena, right?
+You're certainly going to turn your attention to that, and we have. But because we have limited resources, what do we look at? Over the years, the last seven years or so that I've been on your show, you can we've talked about many, many things that remote viewers have looked at. These are the UFO ET phenomena, right?
 
 [01:17:54] Art Bell:  
 Mm-hmm.

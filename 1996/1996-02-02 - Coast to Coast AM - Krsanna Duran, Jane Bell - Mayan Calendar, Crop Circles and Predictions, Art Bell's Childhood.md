@@ -4318,7 +4318,7 @@ It had a little smiling face on it, and I talked about how much Art's wife has b
 I remember. Yeah,
 
 [03:17:41] Caller 58 (Mike):  
-And and that I felt that you were, and I'm really really glad to hear you. I have kind of one question. Well, maybe two. How many things did Art Bell tear apart like electronically and stuff when he was younger?
+And and that I felt that you were, and I'm really, really glad to hear you. I have kind of one question. Well, maybe two. How many things did Art Bell tear apart like electronically and stuff when he was younger?
 
 [03:17:58] Jane Bell:  
 He has never been far away from electricity. And if you could see the house we're in now, everything is either blinking or it's plugged in. I mean, they're. The electronics

@@ -52,7 +52,7 @@ Still?
 Yes. Really. The answer to your question is absolutely yes. I have a little office. I have a little office here, and what I do is I darken it down and pull the shades. I've got mini blinds. I put those in first, followed by dark curtains, so I can make it like midnight in here.
 
 [00:26:28] Caller 1:  
-Mr. Bell, I can't tell you how much of a thrill this was for me. What a pleasure to be able to speak with you. One of the highlights of my life. I've read all of your books, and I'm going to listen till the day I die. Thank you very very much for Coast to Coast.
+Mr. Bell, I can't tell you how much of a thrill this was for me. What a pleasure to be able to speak with you. One of the highlights of my life. I've read all of your books, and I'm going to listen till the day I die. Thank you very, very much for Coast to Coast.
 
 [00:26:41] Art Bell:  
 Thank you, my friend, and take care. Thank you. Let's go. Let's go east of the Rockies. Let's see if I can release that line. It doesn't seem like I can release that line, but I am going to try to go east of the Rockies. Oh, I see what's happening. All right, east of the Rockies. You are on the air. Hello.

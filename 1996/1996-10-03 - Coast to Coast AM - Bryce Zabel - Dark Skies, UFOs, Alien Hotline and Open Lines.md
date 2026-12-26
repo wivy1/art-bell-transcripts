@@ -1100,7 +1100,7 @@ All right.
 Three quick ones. Do you thinking about maybe putting something to do with the Apollo 13 flight?
 
 [01:15:30] Bryce Zabel:  
-Well, I'll tell you one of the things that just to give you sort of an insight into how Dark Skies approaches its story selection. Apollo 13's already had a big movie done about it, and a lot of people are talking about it. Our attempt would be probably to if we can't find something really really cool to do about Apollo 13, we have another take. And we in fact, how many Apollo flights were there? There were supposed to be 17, right? Apollo 17. We will do the story of Apollo 18.
+Well, I'll tell you one of the things that just to give you sort of an insight into how Dark Skies approaches its story selection. Apollo 13's already had a big movie done about it, and a lot of people are talking about it. Our attempt would be probably to if we can't find something really, really cool to do about Apollo 13, we have another take. And we in fact, how many Apollo flights were there? There were supposed to be 17, right? Apollo 17. We will do the story of Apollo 18.
 
 [01:15:58] Art Bell:  
 Ah, of course, of course. And you know, I have a guest frequently. You may know his name, Richard C. Hoagland.

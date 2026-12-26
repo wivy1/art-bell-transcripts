@@ -208,7 +208,7 @@ Yeah, you know, to a certain degree, I that you know the. But on the other, the 
 Okay, right. Well, the craziness. So what I asked you before the break was: Is there any real magic? Now, I investigate the paranormal, every aspect of it you can imagine. I have come to believe that a great deal of it is true, and some of it's baloney. But if I ask you about magic, have you ever encountered real magic?
 
 [00:29:33] Todd Robbins:  
-I've encountered many mysterious things, coincidences, or whatever you know. However, you want to define them, but there's there have been many many strange things that have happened through the years that make you wonder. And I love mystery. That's one of the reasons I love this show and have listened to you for so many years because I love mystery because it's just things yet to be understood.
+I've encountered many mysterious things, coincidences, or whatever you know. However, you want to define them, but there's there have been many, many strange things that have happened through the years that make you wonder. And I love mystery. That's one of the reasons I love this show and have listened to you for so many years because I love mystery because it's just things yet to be understood.
 
 [00:30:01] Art Bell:  
 That's true. Well, how do you define magic? As that as things yet to be understood?

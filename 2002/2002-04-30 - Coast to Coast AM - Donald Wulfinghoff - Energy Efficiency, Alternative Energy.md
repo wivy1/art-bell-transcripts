@@ -956,7 +956,7 @@ So we want to minimize our glass area. So put glass in where you want a view, an
 Right.
 
 [01:24:33] Donald Wulfinghoff:  
-A, and if you're going to be on the east side, awnings are very very effective. You don't basically you don't want direct sunlight ever to hit any glass. Now people say, "Gee, that's extreme." No, it isn't. You can make that happen.
+A, and if you're going to be on the east side, awnings are very, very effective. You don't basically you don't want direct sunlight ever to hit any glass. Now people say, "Gee, that's extreme." No, it isn't. You can make that happen.
 
 [01:24:50] Art Bell:  
 Yes, you can. Just a nice long southern type porch. That's what I put in here. That'll do.

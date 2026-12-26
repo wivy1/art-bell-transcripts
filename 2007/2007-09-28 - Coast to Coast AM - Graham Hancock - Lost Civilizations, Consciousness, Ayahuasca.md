@@ -766,7 +766,7 @@ All right, listen, Graham. Listen, Graham. I've got to go to the phones. A milli
 Thank you, Mister Bell, for doing the show, Mister Hancock. I just wanted to say that I've experienced with psilocybin mushrooms, and the commonality, Mister Bell, he is absolutely correct. I have met the Earth Goddess was what I had called it several times, and just I just wanted to thank you very much for doing the show and keep up the good work.
 
 [02:07:38] Graham Hancock:  
-Thank you for that comment. It's much much appreciated and helps to add to our knowledge and understanding of these mysteries.
+Thank you for that comment. It's much, much appreciated and helps to add to our knowledge and understanding of these mysteries.
 
 [02:07:45] Art Bell:  
 It does, and it seems to me that the commonality screams out for science, and science just walks away from this one. Apparently,

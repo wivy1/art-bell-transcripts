@@ -2027,7 +2027,7 @@ It's kind of a eerie greenish color. A lot of people see that before a storm, an
 And you're well, I'd like to. You're telling me that that produced softball size.
 
 [01:50:53] Warren Faidley:  
-They weren't softballs in that particular storm. They were just under baseball size. And you know it started out with rain, and this was all captured on videotape. It started out as rain, and then it kind of went to small pea size hail, and you can hear me speaking on the microphone as the tape's rolling. And the hail just gets rapidly went from pea size up to marble. You could see it in the road, and then it was golf ball, very very hard hail. Sometimes hail's soft, but you could see it hitting the road, and it was pretty much staying intact. So you knew you were in trouble.
+They weren't softballs in that particular storm. They were just under baseball size. And you know it started out with rain, and this was all captured on videotape. It started out as rain, and then it kind of went to small pea size hail, and you can hear me speaking on the microphone as the tape's rolling. And the hail just gets rapidly went from pea size up to marble. You could see it in the road, and then it was golf ball, very, very hard hail. Sometimes hail's soft, but you could see it hitting the road, and it was pretty much staying intact. So you knew you were in trouble.
 
 [01:51:26] Art Bell:  
 Aye aye aye.

@@ -656,7 +656,7 @@ So somebody must have tenderly held or moved that child. How in the world could 
 It's very weird, and like I said, I'm not the type of person to believe this, but this comes from my mother, who's never lied. She's a Pentecostal pastor, and it's very hard for me to.
 
 [00:46:07] Art Bell:  
-Oh, I believe you. I just don't understand, or even begin to understand the forces involved, and in hearing the voices of those who have passed, as we've been doing, is really really creepy to me.
+Oh, I believe you. I just don't understand, or even begin to understand the forces involved, and in hearing the voices of those who have passed, as we've been doing, is really, really creepy to me.
 
 [00:46:21] Caller 3 (Israel):  
 Oh, and Mister Bell, if I can add, I remember an old show with the GIS that they had the bathtub. If you remember, it really freaked you out.

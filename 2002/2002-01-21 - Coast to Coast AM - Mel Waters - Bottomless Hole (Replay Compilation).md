@@ -3741,7 +3741,7 @@ I had at the property. I had both civilian and military people that were there.
 Yeah, that would.
 
 [02:28:24] Mel Waters:  
-But I got to tell you something. I mean, I you know I was in the army many many years ago, and I you know I know to green, you know, uniform looks like, and you know, and the fatigues and so forth. But I got to tell you something. When I'm thinking about it, there, I couldn't tell you which army they were.
+But I got to tell you something. I mean, I you know I was in the army many, many years ago, and I you know I know to green, you know, uniform looks like, and you know, and the fatigues and so forth. But I got to tell you something. When I'm thinking about it, there, I couldn't tell you which army they were.
 
 [02:28:41] Art Bell:  
 Which army?

@@ -842,7 +842,7 @@ All sorts of things. I think most of them are Earth-based telescopes, actually.
 Really?
 
 [01:22:48] Richard Massey:  
-Because yeah, you just need to use look at the same star stars many many times to watch them over time and detect these wobbles. And the Hubble Telescope is just very oversubscribed; that everybody wants to use it.
+Because yeah, you just need to use look at the same star stars many, many times to watch them over time and detect these wobbles. And the Hubble Telescope is just very oversubscribed; that everybody wants to use it.
 
 [01:23:04] Art Bell:  
 I take it you had time on the Hubble.
@@ -1322,7 +1322,7 @@ Yeah, it's an honor, Art, to be on your show. I have one question, Professor. Do
 Uh-huh.
 
 [02:08:48] Richard Massey:  
-Yeah. So okay, Bob, that's a really good question. That there might, in fact, be multiple universes, and this is one of the very interesting explanations of why we find ourselves in a universe that's so finely tuned to support life, and I said before that dark energy and dark matter are undergoing this tug of war to both fight out whether the universe gets bigger or gets smaller, and with everything's just right, that we find ourselves in just the right kind of universe that's lasted long enough to be able to have us evolve and observe it. Now, one of the explanations for this is this sort of really fine tuning, which is in itself kind of unlikely. One of the explanations for this is that we find ourselves in only one of very very many universes, and those other universes might not necessarily be able to support life. But as is, and of course, we find ourselves in one that is able to. And I find it a very compelling compelling theory. The problem with it, in terms of science, is just that it's very difficult to prove. If we're trying to find things outside our universe, then how on earth do we look for them? And we haven't found a good way yet to prove that or not. So it's a really interesting theory, and I'm very excited by it. But I don't necessarily believe it one way or another yet.
+Yeah. So okay, Bob, that's a really good question. That there might, in fact, be multiple universes, and this is one of the very interesting explanations of why we find ourselves in a universe that's so finely tuned to support life, and I said before that dark energy and dark matter are undergoing this tug of war to both fight out whether the universe gets bigger or gets smaller, and with everything's just right, that we find ourselves in just the right kind of universe that's lasted long enough to be able to have us evolve and observe it. Now, one of the explanations for this is this sort of really fine tuning, which is in itself kind of unlikely. One of the explanations for this is that we find ourselves in only one of very, very many universes, and those other universes might not necessarily be able to support life. But as is, and of course, we find ourselves in one that is able to. And I find it a very compelling compelling theory. The problem with it, in terms of science, is just that it's very difficult to prove. If we're trying to find things outside our universe, then how on earth do we look for them? And we haven't found a good way yet to prove that or not. So it's a really interesting theory, and I'm very excited by it. But I don't necessarily believe it one way or another yet.
 
 [02:10:04] Art Bell:  
 Couldn't it be that dark matter would be able to move perhaps between dimensions?

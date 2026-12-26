@@ -1468,7 +1468,7 @@ Oh, we have a lot of things to talk about. This is just the prelude to some of t
 Oh, you're kidding!
 
 [02:24:07] Peter Davenport:  
-And it is a fascinating case. That and many many other cases that we'll be talking about during the upcoming hour or hour and a half because it's been an exciting year, and I'm delighted to have an opportunity to bring these cases to our listeners tonight.
+And it is a fascinating case. That and many, many other cases that we'll be talking about during the upcoming hour or hour and a half because it's been an exciting year, and I'm delighted to have an opportunity to bring these cases to our listeners tonight.
 
 [02:24:22] Art Bell:  
 Peter, has, in the time that I've been off the air, and that you've been continuing with your work, has the government's attitude or the FAA's attitude? The FAA is pretty good, actually, but has the government's attitude changed at all?

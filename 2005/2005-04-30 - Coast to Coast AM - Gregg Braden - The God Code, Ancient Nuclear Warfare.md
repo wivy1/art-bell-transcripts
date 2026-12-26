@@ -410,7 +410,7 @@ Then I take it the demo I did a little while ago on XM was very clear.
 Oh yes, it was a clear and definite the difference between the two of them.
 
 [00:37:39] Art Bell:  
-There you are. All right. Thank you very very much, and take care. It's true. The makers of this new game Prey contacted me, and I said, "Sure, you know it sounds like fun." At this point in my career, I just take on projects that are, you know, sound like they're going to be fun. And I've never been in a. Well, actually, I have been featured in a video game, I think, but my voice has never been in one, so that'll be new. West of the Rockies, you're on the air. Hi.
+There you are. All right. Thank you very, very much, and take care. It's true. The makers of this new game Prey contacted me, and I said, "Sure, you know it sounds like fun." At this point in my career, I just take on projects that are, you know, sound like they're going to be fun. And I've never been in a. Well, actually, I have been featured in a video game, I think, but my voice has never been in one, so that'll be new. West of the Rockies, you're on the air. Hi.
 
 [00:38:04] Caller 8:  
 Hi.

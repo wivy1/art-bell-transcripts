@@ -172,7 +172,7 @@ The subtitle of it is the conspiracy reader.
 All right.
 
 [00:26:56] Caller 3 (Chris):  
-So, but in any case, it's a it's about it's a five-page article on the chupacabras, and there's some really really great information in here that you might not have heard about. One of the most interesting that I found was it says that they took samples of its blood in Champo Rico in Canovanas. I'm assuming this is Mexico.
+So, but in any case, it's a it's about it's a five-page article on the chupacabras, and there's some really, really great information in here that you might not have heard about. One of the most interesting that I found was it says that they took samples of its blood in Champo Rico in Canovanas. I'm assuming this is Mexico.
 
 [00:27:18] Art Bell:  
 There's a let me tell you, sir. There's a lot of news that we don't get about chupacabra in Mexico. I was delivered a videotape earlier today. Unfortunately, this fellow taped my show. You know, by plugging the audio into his VCR and running it in the six-hour mode, and what he caught was an apparent video of what is purported to be on Mexican television-a dead chupacabra. I've got it, but it's in the six-hour mode, which means it's lousy reproduction. And I may try to convert a picture and get it up on the website, but it would purport to be the first photograph of a chupacabra. And I'll tell you one thing: this sucker is ugly.

@@ -1759,7 +1759,7 @@ These computers are spitting out random number patterns. They're all connected b
 Oh, I rem I did read something on this.
 
 [01:47:50] Art Bell:  
-Yes, the way they do the measurement is all of a sudden these computers become they start to become non-random. They start spitting out random lines of numbers, essentially random, and it all reports back to the mainframe. And the mainframe is kind of like a chart. And 30 minutes before 9/11, it just went off the chart. Now there were they also tracked many many other incidents going back a long way. Each time it would go off the chart. Sometimes 30 minutes before the event. Sometimes when the event itself began.
+Yes, the way they do the measurement is all of a sudden these computers become they start to become non-random. They start spitting out random lines of numbers, essentially random, and it all reports back to the mainframe. And the mainframe is kind of like a chart. And 30 minutes before 9/11, it just went off the chart. Now there were they also tracked many, many other incidents going back a long way. Each time it would go off the chart. Sometimes 30 minutes before the event. Sometimes when the event itself began.
 
 [01:48:26] Albert Taylor:  
 Right.
