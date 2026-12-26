@@ -437,7 +437,7 @@ Probably another 10 to 15 years after that time. By say 2000, 2010, 2015, 2020, 
 Okay,
 
 [00:48:30] Ronald Klatz:  
-Maybe a little bit less. You know, I'm always you know I say things that sound pretty extreme, but in my history, I was the former medical editor of Longevity Magazine. If you remember that or not,
+Maybe a little bit less. You know, I'm always you know I say things that sound pretty extreme, but in my history, I was the former medical editor of Longevity Magazine. I don't know if you remember that or not.
 
 [00:48:41] Art Bell:  
 I do.
@@ -1745,10 +1745,10 @@ All right. So how does all this possible future technology apply to him?
 Well, the human genome project, which has apparently marked out the gene pathway that leads to this disease, that now allows for early detection. So certainly we can detect people who are going to develop this disease earlier in life, so intervention can be taken if, in fact, there is intervention that can be effective. Beyond that, we may be able to actually insert a change in the gene that would alter the gene such that this syndrome of blindness would not occur.
 
 [02:38:06] Art Bell:  
-But that's 20 years from now. That's a ways from now.
+But that's 20 years from now, is-
 
-[02:38:10] Ronald Klatz:  
-Right now he's blind. I'm very sorry to hear that. There is work going on with being able to essentially regenerate the optic nerve and be able to do essentially eye transplants. Though it's at its very early stages and no one has achieved great success. There's a researcher at University of New York who has been able to take a mouse and essentially get and make an eyeball transplant work in the mouse. But the only thing he's been able to prove is that the mouse could see the difference between light and dark. He wasn't able to prove that the mouse could actually, you know, see anything beyond that. And we're probably a ways away from being able to regenerate an eyeball. Though I mean, we have the cloning technology. I would imagine in a few years we could probably clone this gentleman's new eyes. But how can we make those eyes connect? That's a little bit of a ways away, but maybe there'll be a breakthrough. Maybe you'll get lucky, and in five years, when cloning technology is available, maybe there'll be a way to connect those cloned eyes.
+[02:38:08] Ronald Klatz:  
+That's a ways from now. Right now he's blind. I'm very sorry to hear that. There is work going on with being able to essentially regenerate the optic nerve and be able to do essentially eye transplants. Though it's at its very early stages and no one has achieved great success. There's a researcher at University of New York who has been able to take a mouse and essentially get and make an eyeball transplant work in the mouse. But the only thing he's been able to prove is that the mouse could see the difference between light and dark. He wasn't able to prove that the mouse could actually, you know, see anything beyond that. And we're probably a ways away from being able to regenerate an eyeball. Though I mean, we have the cloning technology. I would imagine in a few years we could probably clone this gentleman's new eyes. But how can we make those eyes connect? That's a little bit of a ways away, but maybe there'll be a breakthrough. Maybe you'll get lucky, and in five years, when cloning technology is available, maybe there'll be a way to connect those cloned eyes.
 
 [02:39:13] Art Bell:  
 Okay, here's another social question for you. We are quickly mapping the human genome, as you have said already. 2000, 2001 will be done, and when we are, and before we get to another 20 or 30 years when we can actually begin to put it practical use, there is going to be a period of time, doctor, when literally everything will be known about you, with nothing more than a sample of your DNA. When you're going to get cancer, have a heart attack, whether you're alcohol prone, violence prone, on down the list, they'll be able to map you as a human being, know everything there is to know. They're already collecting blood samples from our military for that purpose.

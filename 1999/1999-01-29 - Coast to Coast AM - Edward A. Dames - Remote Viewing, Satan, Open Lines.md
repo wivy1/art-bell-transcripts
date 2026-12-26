@@ -1979,13 +1979,43 @@ Well, we're running out of time. We're coming down. We sure are.
 We sure are. If you don't get to it, so I'm asking you again, what is it they say that calls for?
 
 [04:06:20] Caller 8:  
-Can I ask you one question, Art? Remember when Richard Hoagland went against Ken Collier about the did we land on the moon?
+Can I ask you one question, Art? Remember when Richard Hoagland went against-
+
+[04:06:24] Art Bell:  
+Yes.
+
+[04:06:24] Caller 8:  
+Ken Collier about the did we land on the moon? Did we not?
 
 [04:06:28] Art Bell:  
 Yes. Yes. Yes. Yes.
 
 [04:06:30] Caller 8:  
-Do you remember when he went against Doré? Yes. I'm telling you, if you had Peter Gersten and you're wasting my time. Versus. You already said this. Versus.
+Do you remember when-
+
+[04:06:30] Art Bell:  
+Yes.
+
+[04:06:31] Caller 8:  
+He went against Doré?
+
+[04:06:33] Art Bell:  
+Yes.
+
+[04:06:34] Caller 8:  
+I'm telling you, if you had Peter Gersten and Major Dames-
+
+[04:06:38] Art Bell:  
+You're wasting my time.
+
+[04:06:39] Caller 8:  
+Versus-
+
+[04:06:40] Art Bell:  
+You already said this.
+
+[04:06:41] Caller 8:  
+Versus-
 
 [04:06:43] Art Bell:  
 Goodbye, goodbye, goodbye, goodbye. Too bad I couldn't get him to get to the meat of what should have been said. Ed, do you have any idea why there should be a debate?

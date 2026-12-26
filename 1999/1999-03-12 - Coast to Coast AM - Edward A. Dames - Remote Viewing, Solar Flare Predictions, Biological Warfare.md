@@ -347,7 +347,7 @@ All right.
 Three years of warning are over. So, in terms of predictive intelligence indicators and warning, Project Sunburst, which is what PSI TECH has called this, is coming to an end.
 
 [00:35:02] Art Bell:  
-All right. As we may be. Well, I told you some of the material you were going to hear was going to be a little sobering, scary, and so if you didn't believe me then, believe me now. Handle this kind of information, or you have children in the room, then act responsibly as a parent. Get them out. And if you can't handle it, turn it off. Otherwise, my guest is Ed Dames, PSI TECH's Major Ed Dames, and he'll be right back.
+All right. As we may be. Well, I told you some of the material you were going to hear was going to be a little sobering, scary, and so if you didn't believe me then, believe me now. If you can't handle this kind of information, or you have children in the room, then act responsibly as a parent. Get them out. And if you can't handle it, turn it off. Otherwise, my guest is Ed Dames, PSI TECH's Major Ed Dames, and he'll be right back.
 
 [00:35:40] Art Bell:  
 I want to get on the air. It's a faxed question from Rusty in Tampa, Florida, and says, "Art, would you please ask Major Dames if by using his tapes, a person with no skill at all can learn TRV, technical remote viewing? In other words, can hard work overcome a handicap? Can anyone learn TRV?" Rusty in Tampa. Ed, what about that?
@@ -641,25 +641,43 @@ But there's not a lot of cavities below the earth that are immediately accessibl
 They wouldn't say anything.
 
 [00:53:58] Edward A. Dames:  
-They might not say anything.
+They might not say anything, yes.
 
 [00:54:00] Art Bell:  
-Means exactly the same thing you hear on most flight recorders just before the pilot hits the ground.
+Big S probably means exactly the same thing you hear on most flight recorders just before the pilot hits the ground.
+
+[00:54:05] Edward A. Dames:  
+Correct.
+
+[00:54:06] Art Bell:  
+Oh shoot!
 
 [00:54:07] Edward A. Dames:  
-Oh shoot! So what? What? What we're going to do in PSI TECH, although we're capacity constrained and we can't do everything as professionals, we are trying to teach the public to do it for themselves. We are going to look at the net at the series of events this year, the next one up, and attempt to determine where it will where the damage will be incurred and to what degree. That's what we're going to try to do this year because we know it's coming.
+So what? What? What we're going to do in PSI TECH, although we're capacity constrained and we can't do everything as professionals, we are trying to teach the public to do it for themselves. We are going to look at the net at the series of events this year, the next one up, and attempt to determine where it will where the damage will be incurred and to what degree. That's what we're going to try to do this year because we know it's coming.
 
 [00:54:37] Art Bell:  
 No way to put a more refined date on it?
 
 [00:54:41] Edward A. Dames:  
-I'm sorry, there isn't. It's just it's the same problem that we face. Mind is outside of time. We can see this event. See, I use the term "see" figuratively, of course. We can perceive a large event on the horizon in our mind's eye using these very accurate techniques. But we cannot gauge the distance effectively. That's why we're still waiting for this North Korean nuke to happen. We know it's going to happen. We can perceive it. We see the next nuclear weapon being used in anger on the Korean Peninsula. Years ago, we could see that, but we can't gauge the distance and time to that mountain.
+I'm sorry, there isn't. It's just it's the same problem that we face. Mind is outside of time. We can see this event. See, I use the term "see" figuratively, of course. We can perceive a large event on the horizon in our mind's eye using these very accurate techniques. But we cannot gauge the distance effectively. That's why we're still waiting for this North Korean nuke to happen. We know it's going to happen. We can perceive it. We see the next nuclear weapon being used in anger on the Korean Peninsula.
+
+[00:55:16] Art Bell:  
+And that will occur-
+
+[00:55:16] Edward A. Dames:  
+Two years ago, we could see that, but we can't gauge the distance and time to that mountain.
 
 [00:55:22] Art Bell:  
-Can you tell that that mountain or that spike is prior to the event on the-
+Can you tell that that mountain or that spike is prior to the event on the sun?
 
 [00:55:30] Edward A. Dames:  
-And a half ago, we thought it was yes. In terms of the kill shot, yes, yes, yes. That the use of a nuclear weapon on the Korean Peninsula happens prior to what we are calling the kill shot. Now, the kill shot may be the first of a number of kill shots. And we also have an ozone loss problem, which is causing tremendous amounts of damage, especially allowing a lot of diseases to occur. I mean, we're getting a lot of mutations, and we're getting a lot of diseases that are starting to pop up. And as I've said before, these will become, you know, a tremendously difficult problem for mankind. Disease.
+A year and a half ago, we thought it was. Yes. In terms of the kill shot, yes.
+
+[00:55:35] Art Bell:  
+Yes.
+
+[00:55:36] Edward A. Dames:  
+Yes. That the use of a nuclear weapon on the Korean Peninsula happens prior to what we are calling the kill shot. Now, the kill shot may be the first of a number of kill shots. And we also have an ozone loss problem, which is causing tremendous amounts of damage, especially allowing a lot of diseases to occur. I mean, we're getting a lot of mutations, and we're getting a lot of diseases that are starting to pop up. And as I've said before, these will become, you know, a tremendously difficult problem for mankind. Disease.
 
 [00:56:18] Art Bell:  
 And I just got a notification. I'm a ham operator, and I got a notification on another HAARP test. HAARP is in Alaska. I think most people in my audience know what HAARP is. On the 26th and the 27th of this month, they'll be testing on 3.4 megahertz and 6.99 megahertz. Have you ever taken a look at HAARP?
@@ -1406,7 +1424,7 @@ Yes, yes, agree with Revelation per that description. I think that you know thin
 I'm curious, Ed, when you tell us things are going to happen, and then a year or two later they begin happening, how does that settle in on you when you pick up a newspaper and you read headlines about frogs dying, or you pick up a newspaper and you see scientists talking about the sun doing the things you're talking about it doing? Does that affect you in some strange way, or do you just sort of go, "Yep"?
 
 [01:52:22] Edward A. Dames:  
-I've changed the way it's affected me over the years, but I still feel, even though I out, really stuck our necks out in a lot of ways. I mean,
+I've changed the way it's affected me over the years, but I still feel, even though I think that we've stuck our neck out, really stuck our necks out in a lot of ways. I mean,
 
 [01:52:34] Art Bell:  
 Oh, I know.

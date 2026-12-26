@@ -56,40 +56,52 @@ Well,
 That's ridiculous.
 
 [00:25:00] Caller 1:  
-No, I don't know. I don't know. I think that that everybody, you know, their peers, and in fact, in
+No, I don't know. I don't know. I think that that everybody, you know, their peers, and in fact, in the Constitution-
 
 [00:25:05] Art Bell:  
-Oh well, okay then, let's let's both to be people that Knew your character and knew who you were. Well, look, does that mean that if you've got a purse snatcher, why the government is going to have to go out and get twelve purse snatchers?
+Oh well, okay then, let's-
+
+[00:25:07] Caller 1:  
+The peers were supposed to be people that knew your character and knew who you were.
+
+[00:25:09] Art Bell:  
+Yeah, nah, nah, nah. Well, look, does that mean that if you've got a purse snatcher, why the government is going to have to go out and get twelve purse snatchers?
 
 [00:25:20] Caller 1:  
 Well, of course, their character would have to be questioned also, and if it was twelve purse snatchers that was on the jury, I don't think you'd have that.
 
 [00:25:28] Art Bell:  
-Okay, well then, shall we go find 12 people who have floated hot checks? Would that be? Oh no,
+Okay, well then, shall we go find 12 people who have floated hot checks? Would that be a jury?
 
 [00:25:33] Caller 1:  
-Not at all. Actually, I don't think it was really hot checks they were doing. I think
+Oh no, not at all. Actually, I don't think it was really hot checks they were doing. I think
 
 [00:25:37] Art Bell:  
-They were filing
+Sure it was.
 
 [00:25:38] Caller 1:  
-Deeds and no, they
+They were filing deeds and-
 
 [00:25:39] Art Bell:  
-Were filing liens and then and then and then writing checks on funds that had not been received.
+No, they were filing liens and then-
+
+[00:25:41] Caller 1:  
+Liens, right.
+
+[00:25:42] Art Bell:  
+And then writing checks on funds that had not been received.
 
 [00:25:46] Caller 1:  
 A lot like the Federal Reserve does.
 
 [00:25:48] Art Bell:  
-Well,
+Well, nevertheless, look-
 
 [00:25:48] Caller 1:  
-That's nevertheless point was was the debt on debt kind of
+That's what the whole point was, was the debt on debt kind of thing.
 
 [00:25:51] Art Bell:  
-Thing. Yeah. All right. Well, thanks. Look, that's trying to justify one perceived wrong, or a perceived wrong or a real wrong with a perceived wrong or a real wrong. In other words, you can't do that. No, they those were hot checks. You put a lien on somebody that is not legal anyway, and they don't yield up the money to the lien, and you write checks on what you think is going to be deposited that you know damn well really never will be. That's a hot check, folks. Now the question is how best to get them to come out. Now the Roseanne Barr thing, while effective, does seem inhuman and cruel to me. Cutting off their TV-that's close to inhuman and cruel. East of the Rockies, whoops, you would have been on the air. West of the Rockies, you're on the air.
+Yeah. All right. Well, thanks. Look, that's trying to justify one perceived wrong, or a perceived wrong or a real wrong with a perceived wrong or a real wrong. In other words, you can't do that. No, they those were hot checks. You put a lien on somebody that is not legal anyway, and they don't yield up the money to the lien, and you write checks on what you think is going to be deposited that you know damn well really never will be. That's a hot check, folks. Now the question is how best to get them to come out. Now the Roseanne Barr thing, while effective, does seem inhuman and cruel to me. Cutting off their TV-that's close to inhuman and cruel. East of the Rockies, whoops, you would have been on the air. West of the Rockies, you're on the air.
 
 [00:26:52] Caller 2 (Ed):  
 Oh, hi, Art. This is Ed in Southern California.

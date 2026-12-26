@@ -284,7 +284,13 @@ All right. Have how many families do you need before you can start moving?
 I think we need one.
 
 [00:37:10] Art Bell:  
-Just one. Are there any families out there, Bob, who would have the records, any sort of medical record documentation at all?
+Just one?
+
+[00:37:11] Bob Guccione:  
+Just one, yeah.
+
+[00:37:13] Art Bell:  
+Are there any families out there, Bob, who would have the records, any sort of medical record documentation at all?
 
 [00:37:21] Bob Guccione:  
 Everyone who's been in touch with us and said we don't know whether we qualify, but this is what we remember and so on. We wrote back to them and said, Go to the your family doctor, go to your family lawyer, and see if there isn't a consent form lodged with them. Because the patient who was your father or whoever was had to have signed a consent form, so that exists somewhere, and these people are looking for it. As soon as somebody finds something, we go to town.
@@ -1589,10 +1595,16 @@ He's raised a point that I'll mention. That is that one of the problems is this,
 Yeah.
 
 [02:50:32] Stephen Bassett:  
-It's less obvious. You can have a little bit more of a reasonable discussion without getting it quote in bold italics. And so that's what I'm doing. It's not easy for these people to simply have some of the top researchers, UFO celebrities as it were, walk into their office, have people notice that, have it possibly it's impossible.
+It's less obvious. You can have a little bit more of a reasonable discussion without getting it quote in bold italics. And so that's what I'm doing. It's not easy for these people to simply have some of the top researchers, UFO celebrities as it were, walk into their office, have people notice that, have it possibly get in the press.
 
-[02:50:53] Art Bell:  
-Just take a name. I don't mind a name. Jim Dilettoso. I've interviewed him many times. Really like Jim. It's like saying Jim would take his material and go and walk into a congressman's office with no knowledge whatsoever of how it's done in Washington. And so the caller, point made. I'll drop it right there. East of the Rockies. You're on the air with Stephen Bassett. Hello. Hello there. Hello. Yes, you're on the air.
+[02:50:51] Art Bell:  
+Look, it's impossible. Just take a name. I don't mind a name. Jim Dilettoso. I've interviewed him many times. Really like Jim.
+
+[02:50:58] Stephen Bassett:  
+Mm-hmm.
+
+[02:50:59] Art Bell:  
+It's like saying Jim would take his material and go and walk into a congressman's office with no knowledge whatsoever of how it's done in Washington. And so the caller, point made. I'll drop it right there. East of the Rockies. You're on the air with Stephen Bassett. Hello. Hello there. Hello. Yes, you're on the air.
 
 [02:51:20] Caller 3:  
 Oh, okay.
