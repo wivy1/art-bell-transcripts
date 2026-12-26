@@ -379,10 +379,10 @@ Well, all right. Let me try it from a different approach. What is it they could 
 Okay, what will prove to you that this is a genuine experience is to receive the baptism of the Holy Ghost, and to do that you will have to repent of your sins. You'll have to get baptized in the name of Jesus Christ for the remission of those sins.
 
 [00:29:43] Art Bell:  
-All right, all right, but what
+All right, all right, but what, in the way...
 
 [00:29:45] Caller 3:  
-In where? That's very important.
+Now, that's very important.
 
 [00:29:46] Art Bell:  
 All right, but again, in substantial proof.

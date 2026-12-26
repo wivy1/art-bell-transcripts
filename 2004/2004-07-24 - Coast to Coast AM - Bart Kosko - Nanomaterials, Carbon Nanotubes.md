@@ -479,10 +479,16 @@ Really?
 Yeah, it's more of a gimmick, but it does have some Teflon or other particles in it.
 
 [01:02:10] Art Bell:  
-And what do neon pants or
+And what do neon pants, or...
 
 [01:02:12] Bart Kosko:  
-Nano pants? The particles, little ceramic-like particles, basically, are woven into the cotton fibers, and they feel fine, but they don't really stain. That's their advantage. It's not a big breakthrough, but they-they
+Nano pants?
+
+[01:02:12] Art Bell:  
+Nano pants, I'm sorry.
+
+[01:02:13] Bart Kosko:  
+The particles, little ceramic-like particles, basically, are woven into the cotton fibers, and they feel fine, but they don't really stain. That's their advantage. It's not a big breakthrough, but they-they
 
 [01:02:25] Art Bell:  
 No-they-they don't what?

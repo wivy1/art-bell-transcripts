@@ -604,22 +604,34 @@ Extraction? I think it's certain that there'll be a private pre-opening. Yes. Ye
 That's a very serious charge. The mine would be salted.
 
 [01:29:00] Graham Hancock:  
-It is possible that the mine will be salted,
+It is possible that the mine will be salted.
 
 [01:29:02] Art Bell:  
-And what with
+And what... And...
+
+[01:29:03] Graham Hancock:  
+Zahi Hawass,
+
+[01:29:04] Art Bell:  
+Yes.
 
 [01:29:04] Graham Hancock:  
-The individual who it is possible. I'm saying it's possible that it will be salted.
+the individual who... It is possible. I'm saying it's possible
 
 [01:29:06] Art Bell:  
-And what would
+All right.
 
-[01:29:07] Graham Hancock:  
-You yes? And
+[01:29:06] Graham Hancock:  
+that it will be salted
+
+[01:29:07] Art Bell:  
+And, and what would you...
+
+[01:29:08] Graham Hancock:  
+because of the secrecy.
 
 [01:29:08] Art Bell:  
-What would you imagine they would salt it with?
+Yes, and what would you imagine they would salt it with?
 
 [01:29:11] Graham Hancock:  
 Well, let me tell you that Zahi Hawass, the individual who has been involved in granting these licenses, recently made an announcement in the Egyptian press concerning the work that is being done around the Sphinx and the secret tunnels under the Pyramid Plateau, and he said that he expected them to find a large statue of the Pharaoh Khafre there, the Khafre, the Pharaoh who is favoured by Egyptologists.

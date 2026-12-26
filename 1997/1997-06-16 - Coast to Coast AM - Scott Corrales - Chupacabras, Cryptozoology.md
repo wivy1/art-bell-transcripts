@@ -278,10 +278,16 @@ Ah, yes. Well, that's when you begin losing your organs and your blood, so it wo
 You know, the very first reported human attack was in May of '96. The victim was a woman named Theodora Yala in Mexico. But otherwise, there have been no attacks on humans. People claim to have been pursued by the chupacabras, as in the case of two fishermen in Canóvanas, Puerto Rico. But fortunately, it's never demonstrated interest in humans. It seems to concentrate on animals, which, curiously enough, and if you can, a little bit of levity into the matter, was explained by psychic who invited himself into Chupacabras research, saying that human blood has had too many toxins in it, and Chupacabras preferred something less polluted.
 
 [00:26:29] Art Bell:  
-Really, great. You know, it sounds too. It sounds real. I'm afraid. No doubt, we have toxins that would kill the little beastie. The other worrisome thing that I've heard about a chupacabra is its ability to go. Some people have said 50, 60 miles per hour. Is there anything to
+Really, great. You know, it sounds too. It sounds real. I'm afraid. No doubt, we have toxins that would kill the little beastie. The other worrisome thing that I've heard about a chupacabra is its ability to go. Some people have said 50, 60 miles per hour. Is there anything to that?
 
 [00:26:55] Scott Corrales:  
-That? That's the first time I've heard. Certainly, I'd never heard that it had an endurance record or speed record either. Most of the cases that that I've read about, the cases that I had the pleasure of assisting Jorge Martín with when I was in Puerto Rico, seem to just involve the creature appeared, was either heard in the night emitting these horrifying screams.
+That's the first time I've heard.
+
+[00:26:57] Art Bell:  
+Ah.
+
+[00:26:57] Scott Corrales:  
+Certainly, I'd never heard that it had an endurance record or speed record either. Most of the cases that that I've read about, the cases that I had the pleasure of assisting Jorge Martín with when I was in Puerto Rico, seem to just involve the creature appeared, was either heard in the night emitting these horrifying screams.
 
 [00:27:20] Art Bell:  
 Screams.

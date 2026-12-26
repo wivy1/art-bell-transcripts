@@ -700,7 +700,7 @@ No. I no, I couldn't verify that that's what I heard.
 [00:40:33] David John Oates:  
 Yeah, okay, no, that's fine. It's a radio interview way back then. So, okay, well look, let's move on to kids, okay?
 
-[00:40:42] Unknown Speaker 1:  
+[00:40:42] Art Bell:  
 All right.
 
 [00:40:43] David John Oates:  

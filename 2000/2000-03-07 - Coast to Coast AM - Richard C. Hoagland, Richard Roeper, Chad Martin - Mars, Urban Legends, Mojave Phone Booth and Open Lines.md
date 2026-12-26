@@ -1295,16 +1295,10 @@ For somebody, yeah, and there are all kinds of stories about European snuff film
 So, so to the best of your knowledge, there's no such thing as a snuff movie, a real one.
 
 [01:32:02] Richard Roeper:  
-That is absolutely true. To the best of my knowledge, and if anybody's got evidence to the contrary, you know, obviously I'd want to know about it. But it
+That is absolutely true. To the best of my knowledge, and if anybody's got evidence to the contrary, you know, obviously I'd want to know about it. But...
 
 [01:32:10] Art Bell:  
-Would be
-
-[01:32:10] Richard Roeper:  
-A
-
-[01:32:10] Art Bell:  
-Big story.
+It would be a big story.
 
 [01:32:11] Richard Roeper:  
 It would be a big story.

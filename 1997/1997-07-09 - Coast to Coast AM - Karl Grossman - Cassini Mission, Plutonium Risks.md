@@ -707,7 +707,7 @@ Oh, come on.
 What do you think? What do you think comes through dimensional doors, dear? Not baby carriages. Things with long teeth.
 
 [01:12:20] Caller 4:  
-So it was probably, you know, fireworks left over, or lightning, or something. Is that
+So it was probably, you know, fireworks left over, or lightning, or something. Is that...
 
 [01:12:25] Art Bell:  
 Fireworks? You think fireworks shut off your phone and your power?

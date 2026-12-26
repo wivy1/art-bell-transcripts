@@ -202,7 +202,10 @@ And so it makes me, you know, it could be a, you know how we want how they want 
 The two of you, you've been doing this a long time. There's more than two of you, but you two have been doing it a long time. Are you? Has it relieved your concern of death?
 
 [00:33:37] Unknown Speaker 1:  
-Your
+Uh...
+
+[00:33:37] Art Bell:  
+Fear, fear of death?
 
 [00:33:38] Barbara McBeath:  
 Mine? I've never had a concern about death. I, kind of. The older I get, I'm looking forward to it. I am concerned about my loved ones. You know, I- But I don't have a concern about death.

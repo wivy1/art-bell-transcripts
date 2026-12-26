@@ -542,10 +542,19 @@ Well, who are you? Uh huh. Who are you? And I asked that and screamed that and y
 Sure.
 
 [01:09:43] Jim Sparks:  
-And so if I was a good laboratory mouse and I cooperated, then they would answer. So one particular evening, I knew I had done well with some ambiguous puzzles and symbols, and I could tell that they have no emotions. If they do, they're not emotions that I can understand. But I could sense that they were pleased with it. So I screamed out, you know, who are you? And of course, I gave him a snotty snide answer after they told me because I didn't like the answer. They and it was so corny, but they said, "We're star people." Okay, star people. That's what I said. "Star people? You're star people?" I said, "I'm a people. You're not a people. You can't. The star part, I can believe, but people, you are not people." So I still wasn't embracing in
+And so if I was a good laboratory mouse and I cooperated, then they would answer. So one particular evening, I knew I had done well with some ambiguous puzzles and symbols, and I could tell that they have no emotions. If they do, they're not emotions that I can understand. But I could sense that they were pleased with it. So I screamed out, you know, who are you? And of course, I gave him a snotty snide answer after they told me because I didn't like the answer. They and it was so corny, but they said, "We're star people."
 
-[01:10:38] Jim Sparks:  
-Alien ways, clearly at that point. So they referred themselves as star people. Another time during the course of that first six years, bearing in mind while all of this was going on, or they would do some bizarre emotional experience experiments to see how I would react to things like killing, in particular, and also semen extraction was always part of an abduction experience. It's like you know you couldn't go home without you know donating semen, whether you liked it or not. So that was a constant with this. Also,
+[01:10:21] Art Bell:  
+Okay.
+
+[01:10:21] Jim Sparks:  
+And I... Star people. That's what I said. "Star people? You're star people?" I said...
+
+[01:10:26] Art Bell:  
+Yeah.
+
+[01:10:26] Jim Sparks:  
+I said, "I'm a people. You're not a people. You can't. The star part, I can believe, but people, you are not people." So I still wasn't embracing alien ways, clearly at that point. So they referred themselves as star people. Another time during the course of that first six years, bearing in mind while all of this was going on, Art, they would do some bizarre emotional experience experiments to see how I would react to things like killing, in particular, and also semen extraction was always part of an abduction experience. It's like you know you couldn't go home without you know donating semen, whether you liked it or not. So that was a constant with this. Also,
 
 [01:11:17] Art Bell:  
 There are many, many, many, including my best friend Whitley Strieber, of course, who tearfully related that he was very embarrassed by it, and so I guess it seems to be integral to the abduction experience. And there are many people who draw an inference from that that the motivation behind all of this is somehow genetic, that it's related to genetics.
@@ -1161,10 +1170,10 @@ Jim, welcome back.
 Oh, thank you.
 
 [02:39:42] Art Bell:  
-All right, I asked you if you believe they have our best interests at heart, and it was sort of a mixed answer, is that
+All right, I asked you if you believe they have our best interests at heart, and it was sort of a mixed answer. Is that...
 
 [02:39:51] Jim Sparks:  
-Have a have a healthy suspicion? And I got to see if if there were 360 degrees, separate degrees to their let's say when I say they let's talk about the Greys and reptilians combined to their agenda.
+Have a, have a healthy suspicion. And I got to see if if there were 360 degrees, separate degrees to their let's say when I say they let's talk about the Greys and reptilians combined to their agenda.
 
 [02:40:07] Art Bell:  
 Okay.
@@ -1495,8 +1504,11 @@ All right. So you're aware of technology. You know you have some of their techno
 [03:15:14] Jim Sparks:  
 Yeah, and I've
 
+[03:15:15] Art Bell:  
+You know how.
+
 [03:15:15] Jim Sparks:  
-Seen people. I I've seen another time another show, but if it's possible, I can tell you about people, the human beings that were gifted with the ability to create something that, and I've seen it with my own eyes because of the contact I've had. I even worked for six months with a defense contractor, military defense contractor.
+seen people. I I've seen... Another time, another show, but if it's possible, I can tell you about people, the human beings that were gifted with the ability to create something that, and I've seen it with my own eyes because of the contact I've had. I even worked for six months with a defense contractor, military defense contractor.
 
 [03:15:41] Art Bell:  
 Okay, we'll hold that for next show.

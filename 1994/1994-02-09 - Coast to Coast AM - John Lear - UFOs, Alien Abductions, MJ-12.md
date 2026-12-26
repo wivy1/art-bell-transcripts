@@ -1351,13 +1351,13 @@ If this kind of information disturbs you, and it does many, reach over and turn 
 [01:40:35] Caller 16 (Bob):  
 People, not phony-baloney type people. And of course, I lost touch with them then.
 
-But I wonder if he's familiar. Johnny familiar with Gurdjieff's book All and Everything, where he talks about Karnak, Gurdjieff Karnak.
+But I wonder if he's familiar. John, are you familiar with Gurdjieff's book All and Everything, where he talks about Karnak, Gurdjieff Karnak.
 
 [01:40:53] John Lear:  
-I'm not catching the last name. What
+I'm not catching the last name. What...
 
 [01:40:55] Caller 16 (Bob):  
-Gurdjieff? Man named Gurdjieff. He has groups that are working.
+With Gurdjieff. Man named Gurdjieff. He has groups that are working.
 
 [01:40:58] Art Bell:  
 Say the name slowly, Bob.

@@ -3406,19 +3406,22 @@ Yes, sir.
 You know, I've been listening to your program for about a month now. I think. I'm for the most part, I'm transfixed. Every now and then, as you say, there are things that are really questionable. But no, it's an intriguing program.
 
 [02:50:10] Art Bell:  
-I call toll free 1-800-618-8255.
+I...
+
+[02:50:10] Unknown Speaker 1 (recording):  
+Call toll free 1-800-618-8255.
 
 [02:50:16] Caller 43 (Clay):  
-Take
+Take your end...
 
 [02:50:17] Art Bell:  
-Your
+No, sir, you... Wait, wait, wait.
 
 [02:50:17] Caller 43 (Clay):  
-End,
+Really questionable as well.
 
-[02:50:17] Art Bell:  
-Sir. Well, really questionable is the language you just used. You're not allowed to say that on the air. That's one of the seven deadly words.
+[02:50:20] Art Bell:  
+Well, really questionable is the language you just used. You're not allowed to say that on the air. That's one of the seven deadly words.
 
 [02:50:26] Caller 43 (Clay):  
 Oh, sorry. Did you bleep me?

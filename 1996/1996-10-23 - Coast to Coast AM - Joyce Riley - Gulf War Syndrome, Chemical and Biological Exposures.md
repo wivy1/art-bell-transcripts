@@ -1367,10 +1367,10 @@ And the voicemail, which is presently full, and it's going to be completely out 
 Okay, and let me give out a one eight hundred number if you want to order the video with a one eight hundred number two zero one seven eight nine two. That's 1-800-201-7892 to get the video or the document package. The document package is about 100 pages, and we ask for a $10 donation, and that's the document that I have been telling you about. The support, the information that I'm giving you. Okay,
 
 [01:54:34] Art Bell:  
-And you've got all the things you've been talking about this morning, the the bill numbers, and do you also include evidence like the lot numbers of that stuff that went to
+And you've got all the things you've been talking about this morning, the the bill numbers, and do you also include evidence like the lot numbers of that stuff that went to Saddam?
 
 [01:54:46] Joyce Riley:  
-Saddam. Yes, I do.
+Yes, I do.
 
 [01:54:47] Art Bell:  
 You do.
@@ -1379,10 +1379,16 @@ You do.
 Yes, I do. I want everyone to have this, and please make plenty of copies of it. The issue is to get the story out. We are going to demand of the Pentagon that they now treat our Gulf War veterans. It is a shame that we have to spend our life savings to prove that they have been lying to us and covering up this disease. But we will do it because we've got other lives that are at stake, and this disease is passing into the general population.
 
 [01:55:10] Art Bell:  
-What has this done to your
+What has this done to your life?
 
 [01:55:13] Joyce Riley:  
-Life? My life is not like it used to be. I can assure you. This is my obsession. This is my passion right now, and it is not easy. I will tell you that the phone starts ringing at six o'clock in the morning, and it doesn't end until the wee hours of the morning. There are Gulf War veterans that are sick and have no one to turn is the problem: is that they are now learning how sick they are. They are learning their families are sick, and they are learning that their country has known about this, and they are now learning that they have to get treatment themselves and pay for it by themselves. One figure I didn't give you, and a government document that I include in this packet, Art.
+My life is not like it used to be. I can assure you. This is my obsession. This is my passion right now, and it is not easy. I will tell you that the phone starts ringing at six o'clock in the morning, and it doesn't end until the wee hours of the morning. There are Gulf War veterans that are sick and have no one to turn to. Here is the problem, is that they are now learning how sick they are.
+
+[01:55:35] Art Bell:  
+Yeah.
+
+[01:55:35] Joyce Riley:  
+They are learning their families are sick, and they are learning that their country has known about this, and they are now learning that they have to get treatment themselves and pay for it by themselves. One figure I didn't give you, and a government document that I include in this packet, Art.
 
 [01:55:50] Art Bell:  
 Yes.

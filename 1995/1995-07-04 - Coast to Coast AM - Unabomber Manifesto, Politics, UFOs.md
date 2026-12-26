@@ -1653,13 +1653,28 @@ Mean, well, you can call the phone company.
 Well, I call local lines, and I don't have that problem.
 
 [02:35:08] Art Bell:  
-Well, naturally not. You're going all the way across the country. It depends. I'll tell you how it is. It's the luck of the Irish. In other words, one time you dial, you'll get a clean line. Another time, you'll get a noisy line, and you can go and raise hell with the phone company if you want to, but you might as well go bash your head against the wall if you want to get a data line.
+Well, naturally not. You're going all the way across the country. It depends. I'll tell you how it is. It's the luck of the Irish. In other words, one time you dial, you'll get a clean line. Another time, you'll get a noisy line, and you can go and raise hell with the phone company if you want to, but you might as well go bash your head against the wall, if you want to know the truth.
+
+[02:35:26] Caller 23 (Larry):  
+Yeah, they'll just tell me to get a data line.
 
 [02:35:28] Art Bell:  
 Well, yeah, that's right.
 
 [02:35:30] Caller 23 (Larry):  
-Yeah. Well, I sure enjoy your show, Art, and I'm glad you caught the little critter outside there.
+Yeah. Well, I sure enjoy your show, Art, and
+
+[02:35:34] Art Bell:  
+Thank you.
+
+[02:35:34] Caller 23 (Larry):  
+I'm glad you caught the little critter
+
+[02:35:36] Art Bell:  
+Good.
+
+[02:35:36] Caller 23 (Larry):  
+outside there.
 
 [02:35:37] Art Bell:  
 You heard him, okay? Did you?
@@ -2059,16 +2074,10 @@ Hi, Art. How are you this evening?
 Just fine.
 
 [03:13:47] Caller 28:  
-Glad you got the cat. Smarter
+Glad you got the cat.
 
 [03:13:50] Art Bell:  
-Than
-
-[03:13:50] Caller 28:  
-A
-
-[03:13:50] Art Bell:  
-Cat.
+Smarter than a cat.
 
 [03:13:51] Caller 28:  
 Well, we were worried about him getting stuck under there, and

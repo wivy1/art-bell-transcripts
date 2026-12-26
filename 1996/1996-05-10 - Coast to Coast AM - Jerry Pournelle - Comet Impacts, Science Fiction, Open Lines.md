@@ -974,13 +974,13 @@ We will deter. All that is being determined now. It's in a lab.
 Because the speculations I have heard on the Roswell incident, about which I know no more than I've seen the movies, were that possibly there were some new plastics involved, and plastics were not common in 1947.
 
 [01:09:58] Art Bell:  
-Well, these metals are so light that they are not aluminum, but they're also not plastic. So I don't,
+Well, these metals are so light that they are not aluminum, but they're also not plastic. So I don't...
 
 [01:10:05] Jerry Pournelle:  
-You
+Uh-huh. Uh-huh.
 
 [01:10:05] Art Bell:  
-Know, layman.
+You know, a layman, I...
 
 [01:10:05] Jerry Pournelle:  
 I mean, if it's conductive and a metal and it's very, I mean, that would be very interesting. Ted Sturgeon used to say that the only thing that would convince him of the existence of flying saucers would be wreckage and bodies, and he'd have to see it himself. I don't know. I took the trouble to talk to a couple of the chaps involved in making the special effects for the first Star Wars.
@@ -1940,16 +1940,22 @@ Yeah, is that what it's really called?
 That's what it's really called.
 
 [01:54:23] Caller 20:  
-Well, I was at a friend's house today. She lives in a very nice condo, and she had to have a locksmith come in and adjust her lock because the place is always shifting so much. Yes. And just from earth shifting, you know. But that in itself is not bad. I mean, it's like a flagpole; it has to give. I want to ask you really quickly. I've heard you over the past few months saying, "Do you think I'm the Antichrist?" No,
+Well, I was at a friend's house today. She lives in a very nice condo, and she had to have a locksmith come in and adjust her lock because the place is always shifting so much.
+
+[01:54:37] Art Bell:  
+Yes.
+
+[01:54:37] Caller 20:  
+And just from earth shifting, you know. But that in itself is not bad. I mean, it's like a flagpole; it has to give. I want to ask you really quickly. I've heard you over the past few months saying, "Do you think I'm the Antichrist?" No,
 
 [01:54:53] Art Bell:  
 No, no, no, no, no, no, no. Well, you said somebody. No, no, no, no, no. The way it happened is Jerry. We gotta get this straight here. Okay. Some fellow called me. It's a now famous call. It's even on the internet, and called me, the devil's mouthpiece.
 
 [01:55:08] Caller 20:  
-The
+Hmm.
 
 [01:55:09] Art Bell:  
-Devil's mouthpiece.
+The devil's mouthpiece.
 
 [01:55:10] Caller 20:  
 Well, you know what?

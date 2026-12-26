@@ -802,10 +802,10 @@ Chlorella is a as a species of green algae, and let me tell you that before I go
 Ed, can you tell me how long the out years will last? You are describing what is going to begin in the summer of 1998, which is only next year.
 
 [01:34:36] Edward A. Dames:  
-The
+Mm-hmm.
 
 [01:34:36] Art Bell:  
-Beginning of it. How many years of out are we talking about before things begin to get better?
+The beginning of it. How many years of out are we talking about before things begin to get better?
 
 [01:34:42] Edward A. Dames:  
 I don't know. We have we're running into this wall that I mentioned before. Somewhere between 1999 and 2001 is this idea of this discontinuity, this event that happens globally, worldwide, all at once. Something very mysterious happens to people, and we're having a difficult time seeing around that.
@@ -1000,13 +1000,13 @@ Right.
 And when they saw that I did not, they began to squeak, but many of the people that were involved in the unit were only-they were either involved in an administrative capacity, or they were merely remote viewers. They did not know how to analyze their own work, nor did they know how to engineer a problem to be successfully executed. But I was both their training officer-I trained them-and I was the operations officer for the unit, so I had both skills. So again, we're dealing with with
 
 [01:49:21] Art Bell:  
-Actually lots
+Actually, Ed...
 
 [01:49:22] Edward A. Dames:  
-Of
+Lots of problems.
 
 [01:49:22] Art Bell:  
-Problems. Actually, Ed, it's not at all unlike MUFON itself or many many other organizations. I have been dealing with ufologists for years, and they're all at each other's throats, constantly accusing each other of being CIA agents and disinformation agents. A lot of
+Actually, Ed, it's not at all unlike MUFON itself or many many other organizations. I have been dealing with ufologists for years, and they're all at each other's throats, constantly accusing each other of being CIA agents and disinformation agents. A lot of
 
 [01:49:43] Edward A. Dames:  
 Internecine warfare.
@@ -1075,7 +1075,13 @@ The agencies that are behind that particular special delivery package are are no
 Strange,
 
 [01:54:19] Edward A. Dames:  
-Far far beyond strange. And I think that it's I'm not sure about the rest of the agenda. Comments are harbingers, historically harbingers of things to come and change. And this is a big comments, a big change. All those kinds of things. It reminds me in certain ways of tactical situations in a nice tactic, a way to to. to infiltrate special forces into a battlefield is to fly them above a bomb drop and drop and have the parachutes exit the aircraft while the bombs are in front of them. The bombs hit the ground, the paratroopers land, and they can virtually pack up and leave. And people are so shook up they they don't they can't see and their heads are still rattling. And by the time they can see straight, the paratroopers have infiltrated into the woodwork. Well, this reminds me of this thing hitching a ride on the back or on the on on the comet itself. There are certain analogies there that are similar to that tactical situation.
+Far far beyond strange. And I think that it's I'm not sure about the rest of the agenda. Comets are harbingers, historically harbingers of things to come and change.
+
+[01:54:33] Art Bell:  
+Yes.
+
+[01:54:33] Edward A. Dames:  
+And this is a big comet, so big change. All those kinds of things. It reminds me in certain ways of tactical situations in a nice tactic, a way to to. to infiltrate special forces into a battlefield is to fly them above a bomb drop and drop and have the parachutes exit the aircraft while the bombs are in front of them. The bombs hit the ground, the paratroopers land, and they can virtually pack up and leave. And people are so shook up they they don't they can't see and their heads are still rattling. And by the time they can see straight, the paratroopers have infiltrated into the woodwork. Well, this reminds me of this thing hitching a ride on the back or on the on on the comet itself. There are certain analogies there that are similar to that tactical situation.
 
 [01:55:29] Art Bell:  
 Ed.
@@ -1084,19 +1090,19 @@ Ed.
 Yes.
 
 [01:55:36] Art Bell:  
-I'm trying to. I'm sorry. I'm trying to think of exactly. Let me talk to you about
+I'm trying to. I'm sorry. I'm trying to think of exactly
 
 [01:55:41] Edward A. Dames:  
-The food.
+Let me talk to you about the food.
 
 [01:55:41] Art Bell:  
-How to phrase this? Well, we certainly can get to that. But this again, this object that is quickly headed our way. You, I believe, referred, and I'm trying to be careful here, but I think you referred to us once as a virus or a cancer. And this is
+how to phrase this. Well, we certainly can get to that. But this again, this object that is quickly headed our way. You, I believe, referred, and I'm trying to be careful here, but I think you referred to us once as a virus or a cancer.
 
 [01:56:02] Edward A. Dames:  
-The
+And this is the antidote.
 
 [01:56:03] Art Bell:  
-Antidote. And that this is the well, the antidote or the penicillin for Mother Earth.
+And that, and that, and that this is the, well, the antidote or the penicillin for Mother Earth.
 
 [01:56:11] Edward A. Dames:  
 Yes, we're very anthropocentric. We're very human-oriented thinking that we're on the top of the food chain, and that we can destroy the very the very ground that we stand on that gives us life. And this is an antidote for Earth. That's our perspective in house, an antibiotic, antibio, and is going to have a very great curative effect. It's going to take away the food supply for the disease.
@@ -1731,10 +1737,10 @@ Okay, good night.
 That's Major PSI TECH Major Ed Dames.
 
 [02:39:20] Art Bell:  
-That is indeed what we are. Good morning, everybody. Glad to be with you. I'm Art Bell. An hour of open lines just ahead. If you want to comment on what Ed Dames said, you're certainly welcome to. But let me say this: there is no reason. Whether Ed Dames or any of the guests is here, you can ask hard, penetrating questions if you wish. But there is no reason to be rude, and I deal with a very lot of a very lot of a very great deal of controversial subjects on this program, without a doubt. But I would like for us to be not a Dr. Moreau's island, but rather an island of civility, if possible. If you disagree with somebody, there is no reason why you need to be rude about it. And there is nothing that more quickly gets my dander up than that. I am not rude to my guests, and I don't want you to be rude to my guests. And you will not be on these lines long if you are. I realize that generally in the world, there is a deterioration of civility, which is part of what I call the quickening. But I will not tolerate it here, because there is no need for it. Disagreement, a penetrating, hard questions, all welcome. Challenges, very direct challenges, welcome. You do not have to preface it though, with rude, uncivil remarks, and when you do, you will not be very long lived on this program. There is nothing particularly earth-shaking in the news, with the exception of the weather, and that is big news. Ohio, Kentucky, devastated counties, tens of counties, with declared emergencies. National Guard troops are being called
+That is indeed what we are. Good morning, everybody. Glad to be with you. I'm Art Bell. An hour of open lines just ahead. If you want to comment on what Ed Dames said, you're certainly welcome to. But let me say this: there is no reason. Whether Ed Dames or any of the guests is here, you can ask hard, penetrating questions if you wish. But there is no reason to be rude, and I deal with a very lot of a very lot of a very great deal of controversial subjects on this program, without a doubt. But I would like for us to be not a Dr. Moreau's island, but rather an island of civility, if possible. If you disagree with somebody, there is no reason why you need to be rude about it. And there is nothing that more quickly gets my dander up than that. I am not rude to my guests, and I don't want you to be rude to my guests. And you will not be on these lines long if you are. I realize that generally in the world, there is a deterioration of civility, which is part of what I call the quickening. But I will not tolerate it here, because there is no need for it. Disagreement, a penetrating, hard questions, all welcome. Challenges, very direct challenges, welcome. You do not have to preface it though, with rude, uncivil remarks, and when you do, you will not be very long lived on this program. There is nothing particularly earth-shaking in the news, with the exception of the weather, and that is big news. Ohio, Kentucky, devastated counties, tens of counties, with declared emergencies. National Guard troops are being called out.
 
 [02:41:41] Art Bell:  
-out. In Louisville, they are sandbagging as fast as they can, anticipating a rise of the river beyond flood stage. Many, many without homes. There have just been winds in excess of 60 miles per hour in New York City, over 70 in some parts of Massachusetts. The weather is bad and getting worse, and I think that is becoming a very, very clear to me. One interesting note on the Reuters newscast that I have sitting in my hot little palm: an advisory panel has told NASA, told them Thursday, yesterday, that future samples-get this, folks-that future samples taken from Mars should be isolated when they're brought back Earth, scientists serving on the panel say, " Isolation of Martian rock and soil, retrieved by spacecraft, would be a prudent precaution," because of the possible existence of living or dormant organisms. The concern is, again quoting Reuters, that Martian life could contaminate life on Earth. NASA announced last August it may have found fossilized traces of microscopic life on a meteorite from Mars. The panel will conclude there is little risk of contamination from samples from Mars, but this is called " Let's play it safe." So the balance of this hour is yours. Whatever you would like to discuss is is up to you. I would remind you that tomorrow evening, Alan Hale, the co-discoverer of the Hale-Bopp comet, will be here at the beginning of the program, first hour, and we'll probably do a couple of hours with Alan, and the main thrust of which is going to be the remarkable comet that is now in our sky. And if you have not yet seen this comet, don't let it go. You will not get another opportunity, in my opinion, to see a comet as spectacular as the one, crossing the heavens in front of us at the moment. It is, truly, remarkable. So there you are, on my international line. You are on the air. Good morning.
+In Louisville, they are sandbagging as fast as they can, anticipating a rise of the river beyond flood stage. Many, many without homes. There have just been winds in excess of 60 miles per hour in New York City, over 70 in some parts of Massachusetts. The weather is bad and getting worse, and I think that is becoming a very, very clear to me. One interesting note on the Reuters newscast that I have sitting in my hot little palm: an advisory panel has told NASA, told them Thursday, yesterday, that future samples-get this, folks-that future samples taken from Mars should be isolated when they're brought back Earth, scientists serving on the panel say, " Isolation of Martian rock and soil, retrieved by spacecraft, would be a prudent precaution," because of the possible existence of living or dormant organisms. The concern is, again quoting Reuters, that Martian life could contaminate life on Earth. NASA announced last August it may have found fossilized traces of microscopic life on a meteorite from Mars. The panel will conclude there is little risk of contamination from samples from Mars, but this is called " Let's play it safe." So the balance of this hour is yours. Whatever you would like to discuss is is up to you. I would remind you that tomorrow evening, Alan Hale, the co-discoverer of the Hale-Bopp comet, will be here at the beginning of the program, first hour, and we'll probably do a couple of hours with Alan, and the main thrust of which is going to be the remarkable comet that is now in our sky. And if you have not yet seen this comet, don't let it go. You will not get another opportunity, in my opinion, to see a comet as spectacular as the one, crossing the heavens in front of us at the moment. It is, truly, remarkable. So there you are, on my international line. You are on the air. Good morning.
 
 [02:44:29] Caller 13 (Tim):  
 How you doing, Art?

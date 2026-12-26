@@ -2864,16 +2864,22 @@ Well, now the money is kept for the project.
 Yes, I oh I understand, but what I don't understand, Dallas, is in order to get this funding, people like yourself have to go to the investors, whoever they might be, and explain what they're going to do.
 
 [02:00:11] Dallas Thompson:  
-Well, we did that the first movie we were involved in after Kahuna died.
+Well, we did that the first movie we were involved in. After Kahuna died,
 
 [02:00:15] Art Bell:  
-Why is
+Why it's worth...
 
 [02:00:15] Dallas Thompson:  
-Worth? Contact with a lot of artifacts that are worth.
+we came in contact with a lot of artifacts that are worth a lot.
 
 [02:00:17] Art Bell:  
-Why it's worth investing in? So when you went to your investors on this project, going down into the hole of the North Pole,
+Why it's worth investing in.
+
+[02:00:18] Dallas Thompson:  
+And...
+
+[02:00:19] Art Bell:  
+So when you went to your investors on this project, going down into the hole of the North Pole,
 
 [02:00:25] Dallas Thompson:  
 Right?

@@ -299,16 +299,28 @@ Radon gas. Yeah, he measured radon gas. Used to call my program and with eerie a
 I'm afraid so, and they even detected it in the spring water in Japan before the big quake there in you know January 17th.
 
 [00:22:24] Art Bell:  
-I recall
+I recall that.
 
 [00:22:24] Jim Berkland:  
-That last year on the day of the full moon in January of '95, and the reports finally begin to gather. They they wanted one way to check on the old water, but they hadn't been doing it, the monitoring it. So they just got the bottled water that had dates on it, uncapped it, and analyzed each bottle,
+Last year
+
+[00:22:25] Art Bell:  
+Yes.
+
+[00:22:25] Jim Berkland:  
+on the day of the full moon in January of '95, and the reports finally begin to gather. They they wanted one way to check on the old water, but they hadn't been doing it, the monitoring it. So they just got the bottled water that had dates on it, uncapped it, and
+
+[00:22:41] Art Bell:  
+Huh!
+
+[00:22:41] Jim Berkland:  
+analyzed each bottle
 
 [00:22:42] Art Bell:  
-Its
+Interesting.
 
 [00:22:43] Jim Berkland:  
-Sequence, and found the radon peaked out about a week before the big quake.
+in sequence, and found the radon peaked out about a week before the big quake.
 
 [00:22:48] Art Bell:  
 So there is something to that.
