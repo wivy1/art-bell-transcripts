@@ -1055,7 +1055,7 @@ As a matter of fact, I worked for many years with the person who produced the Jo
 Did you!
 
 [01:13:25] Art Bell:  
-Oh yes! Uh, so, yeah sure, I know of Joe Pine. I mean, you, you appeared with Joe Pine?
+Oh yes! Uh, so, yeah sure, I know of Joe Pine. I mean, you appeared with Joe Pine?
 
 [01:13:35] Frank E. Stranges:  
 Oh, many, many times on radio and on TV.

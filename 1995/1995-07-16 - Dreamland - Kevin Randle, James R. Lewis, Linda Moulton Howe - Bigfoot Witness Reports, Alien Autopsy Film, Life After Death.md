@@ -759,7 +759,7 @@ Okay, this comes very close to. Are you familiar with Dr. Monroe and the Monroe 
 Yeah,
 
 [00:51:50] Art Bell:  
-Many levels, and you you concur with that?
+Many levels, and you concur with that?
 
 [00:51:52] James R. Lewis:  
 I I that's the way I tend to view things in terms of a spectrum, if you will, of of level.

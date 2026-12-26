@@ -290,7 +290,7 @@ Yes, it is. If you go to any natural history museum, and you'll see those little
 That's right.
 
 [00:21:58] Michael Cremo:  
-That's one of the textbooks. You, you look on the television specials. Walter Cronkite, Carl Sagan, they'll all be saying that. They'll all be repeating the standard dogma, but the actual facts that scientists have uncovered over the past 150 years simply don't support that.
+That's one of the textbooks. You look on the television specials. Walter Cronkite, Carl Sagan, they'll all be saying that. They'll all be repeating the standard dogma, but the actual facts that scientists have uncovered over the past 150 years simply don't support that.
 
 [00:22:16] Art Bell:  
 All right. Well, let's say Michael Cremo were to set up a demonstration, a little demonstration of the same exact thing, except following what you believe to be the case during that whole span, with all those little beings slowly becoming man. What would Michael Cremo's display look like?
@@ -819,7 +819,7 @@ Well, I know, but they hardly even have to bother with that, Michael.
 Right.
 
 [01:07:27] Art Bell:  
-You know, given what you've given them, I mean, it- it makes it easy for them, doesn't it?
+You know, given what you've given them, I mean, it makes it easy for them, doesn't it?
 
 [01:07:32] Michael Cremo:  
 Well, I think there's another whole area of knowledge suppression going on, and that has to do with anything connected with the paranormal or the extraterrestrial, supernatural, whatever, whatever you want to call it.

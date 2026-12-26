@@ -180,7 +180,7 @@ Well, we'll certainly get to that. But if you were in intelligence work, and you
 I actually have no, no ideas at all. The stories seem to make no logical sense whatsoever. According to FAA regulations and all other regulations, if you have an aircraft, it has got to have a number on it and has got to be flown in accordance with FAA regulations. And these things seem to violate all those regulations. I just- I don't know what's going on.
 
 [00:17:57] Art Bell:  
-Do you get reports of them? In other words, I'm sure very much like we do here. You, you are in a circle of people that hears about this kind of stuff, and so do you also get reports of these black helicopters?
+Do you get reports of them? In other words, I'm sure very much like we do here. You are in a circle of people that hears about this kind of stuff, and so do you also get reports of these black helicopters?
 
 [00:18:10] Kevin Randle:  
 Oh, absolutely, absolutely. People from all over. In fact, up in Portland, Oregon, I was working with John Kirby and Don Newman up there, and the first time we ever met with them, they told us a number of stories about black helicopters, and I confess they just make no sense to me at all.

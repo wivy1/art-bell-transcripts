@@ -2947,7 +2947,7 @@ Well, that's putting your money where your dreams are.
 Yeah.
 
 [02:56:30] Jim Berkland:  
-Well, did you you put in about the flooding, your floods of the century? This last winter. Yes,
+Well, did you put in about the flooding, your floods of the century? This last winter. Yes,
 
 [02:56:35] Caller 20 (Denise):  
 I know. And one of the reasons why I think we've been having a lot of floodings. Is a few several months back, Art had a gentleman on or a whole bunch of people talking about. Remember when they were saying they felt that the earth shifted and all this stuff? Just about the same time the earth shifted, our weather changed dramatically here.

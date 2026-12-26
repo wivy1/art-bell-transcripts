@@ -505,7 +505,7 @@ Oh, no, no, you and I - I was talking about "Coming of Age in the Cosmic Neighbo
 That's right.
 
 [00:52:33] Michael Lindemann:  
-There we go. I'm sorry. You, you got me a little bit confused there. "Coming of Age in the Cosmic Neighborhood" is actually the name of a lecture that I am going to be giving in several places around the Southwest during the month of July.
+There we go. I'm sorry. You got me a little bit confused there. "Coming of Age in the Cosmic Neighborhood" is actually the name of a lecture that I am going to be giving in several places around the Southwest during the month of July.
 
 [00:52:49] Art Bell:  
 All right. Where are you going to be, and what is it all about?

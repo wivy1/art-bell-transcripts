@@ -2347,7 +2347,7 @@ And walked past it. There was no flashing lights. There was none of this big, yo
 Well, it's worthy of Hollywood. Believe me, it definitely is.
 
 [02:29:05] Caller 40 (Tom):  
-But it wasn't. But it, it wouldn't make a dime on Hollywood because it wasn't the big flashing lights kind of stuff we're all used to seeing. You know what I'm saying? Does that make sense to you?
+But it wasn't. But it wouldn't make a dime on Hollywood because it wasn't the big flashing lights kind of stuff we're all used to seeing. You know what I'm saying? Does that make sense to you?
 
 [02:29:14] Art Bell:  
 Well, with today's special effects, believe me, they could dramatize that. They could show you whizzing to work, right? I mean, just blowing through lights, and then they-oh,

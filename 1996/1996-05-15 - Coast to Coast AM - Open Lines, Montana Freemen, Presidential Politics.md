@@ -3529,7 +3529,7 @@ Uh huh.
 But you know, I've been studying the Declaration of Independence.
 
 [03:15:02] Art Bell:  
-Well, that's Good, sir. You should continue to do that and also read our laws. Listen, the program is over, so you you get the honors. All right. You know how to do it. Say. Do you know? Do know how to do it?
+Well, that's Good, sir. You should continue to do that and also read our laws. Listen, the program is over, so you get the honors. All right. You know how to do it. Say. Do you know? Do know how to do it?
 
 [03:15:19] Caller 56:  
 Yeah.

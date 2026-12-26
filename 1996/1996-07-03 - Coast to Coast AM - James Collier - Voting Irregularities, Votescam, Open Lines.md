@@ -2907,7 +2907,7 @@ And actually, I come from Reno, so it's unfortunate that KKOH is not on the inte
 On the internet, yes. Anyway, I appreciate the fact that you picked up so quickly. What's going on there? That's interesting.
 
 [02:22:24] Art Bell:  
-You mean you you haven't heard about the war?
+You mean you haven't heard about the war?
 
 [02:22:27] Caller 28:  
 Which war? Is there a war?

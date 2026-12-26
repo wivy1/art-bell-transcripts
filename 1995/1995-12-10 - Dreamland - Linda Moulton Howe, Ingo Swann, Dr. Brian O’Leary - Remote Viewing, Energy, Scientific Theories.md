@@ -207,7 +207,7 @@ No, it's, I see a lot of these federal agencies: NASA, the Department of Energy,
 What do you think happened to our vision, Doctor? We did have a vision. I mean, Kennedy inspired it. We're going to the moon, and then we were going to go to Mars. And now, you know, we barely even can get excited about putting up a shuttle.
 
 [00:16:55] Dr. Brian O'Leary:  
-I know. It's very sad. It's very sad to see of the loss of vision, and I think it was because basically, well, Kennedy was murdered, and it was his vision, and so it just kind of floundered. It it just kind of died. Other politicians like Johnson and Spiro Agnew and Richard Nixon tried to stimulate some interest, but
+I know. It's very sad. It's very sad to see of the loss of vision, and I think it was because basically, well, Kennedy was murdered, and it was his vision, and so it just kind of floundered. It just kind of died. Other politicians like Johnson and Spiro Agnew and Richard Nixon tried to stimulate some interest, but
 
 [00:17:17] Art Bell:  
 By then the peak interest had waned. There's so many things wrong with our country now, Doctor, that not having a goal, not having a vision, used to unify us as a country, and we just, you know, the biggest goal for most people now is to make it to Friday.

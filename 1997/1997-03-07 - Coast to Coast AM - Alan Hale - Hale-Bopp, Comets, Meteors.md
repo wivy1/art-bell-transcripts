@@ -2011,7 +2011,7 @@ This is Clyde in Tampa, Florida.
 All right. Hi, Clyde.
 
 [02:17:54] Caller 10 (Clyde):  
-I wasn't expecting you to answer so soon. Sorry. I'm the score two for Velikovsky. Are you you aware of any of the that Velikovsky theorem of the Planet X?
+I wasn't expecting you to answer so soon. Sorry. I'm the score two for Velikovsky. Are you aware of any of the that Velikovsky theorem of the Planet X?
 
 [02:18:05] Art Bell:  
 Oh yeah. Why yes, I am.

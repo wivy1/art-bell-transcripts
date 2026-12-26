@@ -2515,7 +2515,7 @@ How far?
 Well, only a few feet, and it's only for a couple seconds.
 
 [02:33:05] Art Bell:  
-Do you mean you you plunge down, or you come down easily?
+Do you mean you plunge down, or you come down easily?
 
 [02:33:09] Caller 37 (Rob):  
 Well, you know it depends, because the way my power works is I kind of bend at the knee and forcefully exert myself up.

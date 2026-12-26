@@ -3254,7 +3254,7 @@ Well, where the
 Beta carotene, you would think they turn orange.
 
 [03:41:25] Caller 25:  
-I never got up high enough with the beta carotene to turn orange. A million units, that's a lot. Yeah, that's a lot, but it- it was eaten up by the microorganism.
+I never got up high enough with the beta carotene to turn orange. A million units, that's a lot. Yeah, that's a lot, but it was eaten up by the microorganism.
 
 [03:41:38] Art Bell:  
 So, so your feet turned gray, and all the skin fell off.

@@ -642,7 +642,7 @@ All right.
 But I need to tell you two things first. Okay. The first is that another law that I read about is final is called final payment, and it says that when a bank gives a cashier's check for the exact same amount as a deposit that it received, courts consider that end of story. A bank's, you know, they look at and say that's the bank's way of saying, sure, your check is absolutely good. Called final payment.
 
 [01:02:30] Art Bell:  
-Well, okay. So there's a couple of attitudes you could take here. One is, you know, you you tried to give the money back apparently pretty hard, right?
+Well, okay. So there's a couple of attitudes you could take here. One is, you know, you tried to give the money back apparently pretty hard, right?
 
 [01:02:40] Patrick Combs:  
 No, I didn't.

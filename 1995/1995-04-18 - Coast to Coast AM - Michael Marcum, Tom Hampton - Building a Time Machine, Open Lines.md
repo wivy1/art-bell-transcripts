@@ -992,7 +992,7 @@ What would be the legality of your using them if you bought them? Would that be 
 Should be. I mean, as long as I don't like, no, I'm like, might get into EPA violations if I like take them apart and like get oil all over the place and stuff like that. But as long as I don't do anything like that.
 
 [00:35:52] Art Bell:  
-You mentioned you lost your job. How did your employer think you polluted his workplace with PCBs? I mean, you, you had not taken these apart, right?
+You mentioned you lost your job. How did your employer think you polluted his workplace with PCBs? I mean, you had not taken these apart, right?
 
 [00:36:00] Michael Marcum:  
 Well, one of them I couldn't use, and I didn't really want to like take it back there and like get caught taking it back, so I figured I might as well strip the copper out of it and sell the copper.
@@ -1299,7 +1299,7 @@ Eight of you.
 Yes. There's one officer in Stanberry, and we had county deputies in Missouri Highway Patrol.
 
 [00:50:14] Art Bell:  
-Let me back up a little, officer. Well, you, you got a search warrant, obviously because you, you know you suspected something was going on. What was the basis of the warrant? What did you think was going on there?
+Let me back up a little, officer. Well, you got a search warrant, obviously because you, you know you suspected something was going on. What was the basis of the warrant? What did you think was going on there?
 
 [00:50:24] Caller 2 (Tom Hampton):  
 We had received information that Michael had these transformers in his residence and that they were, had been stolen. And after checking with my local utility, which we have our own utility service here in Stanberry, we found that they were from here.
@@ -1768,7 +1768,7 @@ And see if it came back intact, and then maybe a kitty cat, and then maybe Micha
 Well, if I'd look for a volunteer and he didn't make it back, I'd be - I'd make me guilty of murder, and I already had like 60 days in jail, and that was plenty enough for me.
 
 [01:11:20] Art Bell:  
-So you, you wouldn't want to be on trial like O.J.?
+So you wouldn't want to be on trial like O.J.?
 
 [01:11:25] Michael Marcum:  
 No.

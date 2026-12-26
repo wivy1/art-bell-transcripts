@@ -1901,7 +1901,7 @@ Hmm.
 I laugh. It's not. It's not funny, but, you know, you-
 
 [01:52:29] Art Bell:  
-No, it's not. But I, I really appreciate your call, and we will continue with this topic. No, it's not. There's nothing funny about it at all, except the irony of it, to me. With my, no doubt, as some of you would describe, limited understanding of Christianity, how it would fit together with white supremacist beliefs, I, I just, I don't compute that. I don't think many Christians would. It's an amazing thing that they can mix the two. And apparently believe that God looks on white people in some favorable, superior way. How do you come to believe these things? I wonder. I mean, no matter what you might cite in the way of a study about this or that or the bell curve or anything else, you you would have to look at then the apparent superiority of Asians over whites intellectually. How would you account for that? I mean, the whole thing is just ridiculous. 
+No, it's not. But I, I really appreciate your call, and we will continue with this topic. No, it's not. There's nothing funny about it at all, except the irony of it, to me. With my, no doubt, as some of you would describe, limited understanding of Christianity, how it would fit together with white supremacist beliefs, I, I just, I don't compute that. I don't think many Christians would. It's an amazing thing that they can mix the two. And apparently believe that God looks on white people in some favorable, superior way. How do you come to believe these things? I wonder. I mean, no matter what you might cite in the way of a study about this or that or the bell curve or anything else, you would have to look at then the apparent superiority of Asians over whites intellectually. How would you account for that? I mean, the whole thing is just ridiculous. 
 
 So much time in America now appears to be wasted hating, hating, and for anybody to imagine that they would achieve anything, like in the fax, quote, keeping the niggers in their place, end quote. That's insane. The only thing you do when you burn somebody's place of worship is get them going, and make them very, very, very, very angry. That's you know it's equivalent of stomping on the flag or something to a patriot. You don't you don't do that. It's a it's a war cry. You know you'll end up with a race war. Maybe that's what this is all about. West of the Rockies, you're on the air. Hello.
 
@@ -2727,7 +2727,7 @@ Really, are you a white supremacist?
 No, I'm not. I'm a Christian, but I think the Kingdom Identity movement is just a, it's a doctrine. It's a way of interpreting the Bible, and it's a kind of a subcurrent throughout Christianity and certain certain sects, like in certain Protestant and Catholic, you know, sects of Christianity throughout. You know, the ever since the time of Christ, really, it's been a movement, but it's not a new thing.
 
 [02:31:12] Art Bell:  
-All right. Well, it's a growing thing, apparently. It's a growing thing, and I, I believe these church fires are, you know, I. There was one pastor yesterday during the news conference who suggested this is a tinderbox. It's beginning to get to be a tinderbox, and it is. It surely is. If this is a general movement in this country, we've really lost it. We have really lost it. I'm not sure what's happened to America, but whatever it is, it, it absolutely is not good, is it?
+All right. Well, it's a growing thing, apparently. It's a growing thing, and I, I believe these church fires are, you know, I. There was one pastor yesterday during the news conference who suggested this is a tinderbox. It's beginning to get to be a tinderbox, and it is. It surely is. If this is a general movement in this country, we've really lost it. We have really lost it. I'm not sure what's happened to America, but whatever it is, it absolutely is not good, is it?
 
 [02:32:25] Art Bell:  
 West of the Rockies, you're on the air. Hi. Going once, going twice. Go on. East of the Rockies, you're on the air. Good morning.
@@ -3227,7 +3227,7 @@ Well, of those that have been arrested thus far, they're white.
 Right. Right. And I think you'll find criminal element in just about any culture or philosophy.
 
 [02:56:47] Art Bell:  
-Oh, no doubt. But you, you don't honestly embrace the concept. The blacks are just burning up their own churches, do you?
+Oh, no doubt. But you don't honestly embrace the concept. The blacks are just burning up their own churches, do you?
 
 [02:56:54] Caller 38 (Steve):  
 No, I don't, and I don't think that every anti-abortionist is a doctor killer either.

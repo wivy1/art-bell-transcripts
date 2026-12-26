@@ -1111,7 +1111,7 @@ It's terribly serious. You see, there's no doubt about it. A demon can have info
 I've already learned that.
 
 [02:12:56] Malachi Martin:  
-Yeah, they can know things. You you need to be under the protection of God, and you need the authority of Christ to get rid of any harassing or obsessing angels in your life. Because you don't sound as if you're possessed, but you do sound harassed.
+Yeah, they can know things. You need to be under the protection of God, and you need the authority of Christ to get rid of any harassing or obsessing angels in your life. Because you don't sound as if you're possessed, but you do sound harassed.
 
 [02:13:16] Caller 1 (Eva):  
 Yes, sir.

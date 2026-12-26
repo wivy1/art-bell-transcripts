@@ -264,7 +264,7 @@ That photograph was taken September 1, 1995. Is that correct?
 Yes.
 
 [00:31:01] Art Bell:  
-All right. Let us go through the points. You you begin by saying that "a careful comparison of the central region of the original image shows the comet in the same position with respect to the background stars."
+All right. Let us go through the points. You begin by saying that "a careful comparison of the central region of the original image shows the comet in the same position with respect to the background stars."
 
 [00:31:16] Olivier Hainaut:  
 Right.

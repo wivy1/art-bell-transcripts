@@ -646,7 +646,7 @@ If you go in and talk about Paul, which the manager really doesn't like to do be
 Oh, brother!
 
 [00:48:47] Sharon Gill:  
-So it, it was a real impact, but there was butter everywhere, and that had never happened before.
+So it was a real impact, but there was butter everywhere, and that had never happened before.
 
 [00:48:54] Dave Oester:  
 And yet, when NBC came out and did a story the next morning, when the manager or the next afternoon when the manager opened up for the evening, the popcorn had already been popped for him. There's really no rhyme or reason.
@@ -734,9 +734,9 @@ I see. Well, that would make sense. All right. Now I asked you prior to the brea
 Would it individually?
 
 [00:57:28] Sharon Gill:  
-Well, I can honestly say that the most hair-raising experience I had was at the Liberty Theatre in Astoria, and the manager told us that she would take us on a tour under the stage. Now this building opened for their first opera in 1925, so it's quite old, and it's like stepping back in time when you go through the front doors. The air is different; the atmosphere is totally different, like you stepped into another dimension or something. And going under the stage, the walls are signed by people like Al Capone. It was quite a prominent theater in its time, and there were a lot of a famous people that that attended various shows. But going under the stage, it was not only dark, it was eerie. The air was heavy. It, it was a real strange feeling. A place that the further down you went, the more you didn't feel like you wanted to be there.
+Well, I can honestly say that the most hair-raising experience I had was at the Liberty Theatre in Astoria, and the manager told us that she would take us on a tour under the stage. Now this building opened for their first opera in 1925, so it's quite old, and it's like stepping back in time when you go through the front doors. The air is different; the atmosphere is totally different, like you stepped into another dimension or something. And going under the stage, the walls are signed by people like Al Capone. It was quite a prominent theater in its time, and there were a lot of a famous people that that attended various shows. But going under the stage, it was not only dark, it was eerie. The air was heavy. It was a real strange feeling. A place that the further down you went, the more you didn't feel like you wanted to be there.
 
-As you go further under the stage, there are tunnels that run like a maze under the town. It's like a town built on a town because the town is actually burned to the ground a couple of times. But it was a place that made me feel very uncomfortable, and I told Dave that I felt like we probably need to go back upstairs because it, it didn't make me feel good at all.
+As you go further under the stage, there are tunnels that run like a maze under the town. It's like a town built on a town because the town is actually burned to the ground a couple of times. But it was a place that made me feel very uncomfortable, and I told Dave that I felt like we probably need to go back upstairs because it didn't make me feel good at all.
 
 [00:59:17] Art Bell:  
 Okay, Dave.

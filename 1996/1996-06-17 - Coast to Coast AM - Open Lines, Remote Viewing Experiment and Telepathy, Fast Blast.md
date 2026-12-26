@@ -2161,7 +2161,7 @@ I'm. You're absolutely right. I mean, from bottle to bottle, it's an eternity.
 Right. It's it time. We perceive time is subjective. It's not objective to us.
 
 [01:44:45] Art Bell:  
-Well, it's cruel. It really ought to go the other way. It it ought to start out going fast and then end up going slow.
+Well, it's cruel. It really ought to go the other way. It ought to start out going fast and then end up going slow.
 
 [01:44:54] Caller 33 (Barbie):  
 Well, that's only if you're a mork.

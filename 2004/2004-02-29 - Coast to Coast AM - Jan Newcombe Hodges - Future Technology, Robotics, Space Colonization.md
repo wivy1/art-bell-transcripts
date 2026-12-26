@@ -2067,7 +2067,7 @@ Visibility. I thought so. Okay. All right. So embedded visibility that would mea
 Right.
 
 [01:56:15] Art Bell:  
-And you, you control the technology, and you're going to what? What? Just control it and not allow it out? Is that what you're worried about?
+And you control the technology, and you're going to what? What? Just control it and not allow it out? Is that what you're worried about?
 
 [01:56:24] Jan Newcombe Hodges:  
 To a certain degree, let's say I walk into Singapore with a United States $1 bill, and they put it in a Coke machine. The Coke machine reads that number without touching it, without seeing it, has tracked that dollar bill from the moment it was made.

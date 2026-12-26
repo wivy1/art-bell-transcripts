@@ -323,7 +323,7 @@ You know the movie we were talking about that I have so much respect for. That w
 No, I haven't seen the movie. I've heard about it.
 
 [00:40:57] Art Bell:  
-You, you should go and see that really soon. Believe me. I
+You should go and see that really soon. Believe me. I
 
 [00:41:03] R. Leo Sprinkle:  
 Understand. It's a good one.

@@ -1678,7 +1678,7 @@ Yes.
 Art, ask David if he ever tried this on someone speaking in tongues, like the Pentecostals do.
 
 [01:24:11] David John Oates:  
-Yes, I have. I've done. I did quite a lot of work on it all about 10 years ago. Recording speaking tongues or glossolalia is the correct term for it. It it has the same type of reversals as normal forward speech. I've found reversals that praise God. I've found reversals that say I'm possessed by Satan, and I've found reversals that talk about the roast in the oven waiting for him after the church service.
+Yes, I have. I've done. I did quite a lot of work on it all about 10 years ago. Recording speaking tongues or glossolalia is the correct term for it. It has the same type of reversals as normal forward speech. I've found reversals that praise God. I've found reversals that say I'm possessed by Satan, and I've found reversals that talk about the roast in the oven waiting for him after the church service.
 
 [01:24:36] Art Bell:  
 Do you actually have one that you can pick out when the break comes here that says I am possessed by Satan?

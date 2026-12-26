@@ -725,7 +725,7 @@ It would be invisible.
 [01:07:24] Marc Davenport:  
 Could be invisible under certain conditions. It could be invisible, so that the people who are in other directions and who were at different at further distances or nearer distances may have been able to see something there, whereas the dock workers may have seen nothing.
 
-Recently, Bob Lazar, who says that he was, you know, employed to reverse engineer these things, he was asked a question up at the Little A'Le'Inn there near you. If you had one of these things and you had this gravity field around it, and you you had the field to such an extent it was strong enough that you could actually bend light around it, could it become invisible? And he said, yes, it is. He says if you if you're underneath the thing and you're looking directly up at it, you see the sky above it.
+Recently, Bob Lazar, who says that he was, you know, employed to reverse engineer these things, he was asked a question up at the Little A'Le'Inn there near you. If you had one of these things and you had this gravity field around it, and you had the field to such an extent it was strong enough that you could actually bend light around it, could it become invisible? And he said, yes, it is. He says if you if you're underneath the thing and you're looking directly up at it, you see the sky above it.
 
 [01:08:17] Art Bell:  
 Right,

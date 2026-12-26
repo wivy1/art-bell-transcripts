@@ -345,7 +345,7 @@ From a ground plane, you mean the Earth, or do you mean right? Simply the Earth 
 No, simply the Earth is what would be used under his original concept. He was to have one of these magnifying transmitters, variously at about every 50 miles. They would be effective in a 25-mile radius.
 
 [00:31:13] Art Bell:  
-Okay, but but again, you you say from the Earth now? Did he have some sort of ground ground plane, ground wires running here to establish a ground, or how did he do that?
+Okay, but but again, you say from the Earth now? Did he have some sort of ground ground plane, ground wires running here to establish a ground, or how did he do that?
 
 [00:31:26] J.W. McGinnis:  
 The Earth is acting as a capacitor. The Earth is charged now. It has all of this juice in it, and now we're going to bring a corresponding charge down to it, and that will complete the circuit, and there will be light. And that is what he demonstrated here in Colorado in 1900. And this is something that has never been repeated by nobody. Unfortunately, the very craft in which he developed with this here is just amongst a lot of other papers that were seized by the FBI upon his death in 1943. And I feel it gives rise to a lot of people that will speculate out of hand and maybe out of heart. They won't have the real information, if you know what I mean.
@@ -1320,7 +1320,7 @@ All right, we're going to have to do another show and get into this. Sounds like
 About a week after this, several of our neighbors said they received visits from men in dark blue cars, asking about the property that this station is located on, things like who has access to the area, and who the other people in the area are. It was weird, and I've never thought about it till now. Thanks." And he's a ham radio operator, as am I in Billings, Montana. What do you think they found?
 
 [01:37:49] J.W. McGinnis:  
-Well, I'll tell you, they could have easily have found some sort of transmitting device that may have been working. The idea that intrigues me is that it, it did have a probe on it, did have some directional quality to it, and then when they say they have intercepted that, that, that wave, they're experiencing what I've experienced. Exactly. Could be some early work in that field, Art.
+Well, I'll tell you, they could have easily have found some sort of transmitting device that may have been working. The idea that intrigues me is that it did have a probe on it, did have some directional quality to it, and then when they say they have intercepted that, that, that wave, they're experiencing what I've experienced. Exactly. Could be some early work in that field, Art.
 
 [01:38:17] Art Bell:  
 And then, and then, you know, very interesting. You got guys in blue suits. They don't move for small reasons, you know.

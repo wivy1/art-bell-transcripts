@@ -226,7 +226,7 @@ Dr. Boylan, are you there, Doctor?
 Oh yes.
 
 [00:20:45] Art Bell:  
-All right. You, you said that you do not believe the recent announcement by the Air Force regarding what happened so long ago back in 1947. Why don't you believe?
+All right. You said that you do not believe the recent announcement by the Air Force regarding what happened so long ago back in 1947. Why don't you believe?
 
 [00:21:00] Richard Boylan:  
 Well, I've got three reasons. First of all, in 1947, the Army Air Corps Intelligence Office put out a news release on the National Wire Service that they had captured a downed extraterrestrial vehicle and took the vessel and its dead occupants into custody. Next day, they issued a retraction saying it was a weather balloon with a radar target dangling from it that fighter pilots would use for target practice.

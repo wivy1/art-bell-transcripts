@@ -222,7 +222,7 @@ And and when I had reached over to get that bottle, I had jerked so hard that I 
 The two IV bottles are swinging back and forth, and these symbols now are just filling the room, and they seem to be moving closer to me. They're still pretty much at a perimeter around the bed, at the end of the bed, but they're not. They're not close to me. They're still like six feet away.
 
 [00:17:28] Art Bell:  
-You, you remember all this, Gordon, in such remarkable detail. Did you have to sit down and reconstruct this, or is this one of those things that, as it occurred, was being indelibly imprinted on your mind?
+You remember all this, Gordon, in such remarkable detail. Did you have to sit down and reconstruct this, or is this one of those things that, as it occurred, was being indelibly imprinted on your mind?
 
 [00:17:41] Gordon-Michael Scallion:  
 Yeah, I think if any experience in my life, this is the one that I have recalled so many times. It was it was it was like it was the closest thing that I've ever experienced to actually shock. And and I realized that later, you know, that the next day, the greatest thing I was fearful of is that that it wasn't phenomena. It wasn't that I was seeing phenomena that was bothering me as much as I felt that that my God, I really have lost it. This is this is what mental illness is like.
@@ -1446,7 +1446,7 @@ This may sound silly, but they recently built a casino in Las Vegas that is the 
 [02:13:11] Gordon-Michael Scallion:  
 I'm not sure. I'm not aware of what happened in Nevada, but I can only speak about what happened with my experience in Egypt at the Giza Plateau. The pyramid, the specific pyramid, the Giza pyramid, or also called Cheops, is 2,300,000 blocks, and each block weighing almost as much as an automobile, and they're manufactured with the precision, jeweler's precision, incredible structure.
 
-And it does two things that I observe with my vision. One is it it structures magnetic fields. I actually watch the fields themselves contour in. It actually extends it. The second thing I observed is it's a collector. It collects energy from it, and I can see the energy just emanating. So I would call it a cosmic energy. It's life force, prana force, whatever we want to call it.
+And it does two things that I observe with my vision. One is it structures magnetic fields. I actually watch the fields themselves contour in. It actually extends it. The second thing I observed is it's a collector. It collects energy from it, and I can see the energy just emanating. So I would call it a cosmic energy. It's life force, prana force, whatever we want to call it.
 
 [02:14:12] Art Bell:  
 Is that energy what is manifesting the change in the magnetic field?

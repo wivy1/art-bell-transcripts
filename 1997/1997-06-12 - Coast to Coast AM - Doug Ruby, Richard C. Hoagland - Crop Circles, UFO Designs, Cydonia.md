@@ -2454,7 +2454,7 @@ Okay. Now you take a clothes hanger, you build it into like a horseshoe, put a r
 Yes.
 
 [03:23:01] Caller 26 (Bill):  
-Hold it tight, seal it, and put rattlesnake eggs in there on the envelope. Hand it to somebody, you'll get your rattlesnake sound. And on your commercial break, there, you know, I got to give you a lot of credit. You, you are really hot on those. You messed up that one time, and as those seven-second delays, I tell you, you're quick on that button. You need to give yourself a pat on the back for that.
+Hold it tight, seal it, and put rattlesnake eggs in there on the envelope. Hand it to somebody, you'll get your rattlesnake sound. And on your commercial break, there, you know, I got to give you a lot of credit. You are really hot on those. You messed up that one time, and as those seven-second delays, I tell you, you're quick on that button. You need to give yourself a pat on the back for that.
 
 [03:23:25] Art Bell:  
 Well, I appreciate that. Give us a good blast on that horn.

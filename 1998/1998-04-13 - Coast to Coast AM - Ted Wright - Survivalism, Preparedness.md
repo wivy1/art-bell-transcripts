@@ -2873,7 +2873,7 @@ You see, I rest my case.
 Well, I haven't. So I still don't know about the Tacoma abduction central connection, though.
 
 [02:43:32] Art Bell:  
-Well, I mean, there you are. You, you already have admitted you have abnormal numbers of freckles. In other words, marks on your body, and you don't remember where you got them. My God.
+Well, I mean, there you are. You already have admitted you have abnormal numbers of freckles. In other words, marks on your body, and you don't remember where you got them. My God.
 
 [02:43:44] Caller 27 (Leslie):  
 I thought that they were just angel kisses.

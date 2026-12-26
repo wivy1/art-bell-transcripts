@@ -685,7 +685,7 @@ Ah, certainly.
 [01:22:58] Art Bell:  
 Okay. In doing that, we have often, frequently, in fact, we've made mistakes.
 
-I saw a movie recently called "At Play in the Fields of the Lord." Have you all seen that? No, no. It's a it's a simple and a complicated story all at once. It's a wonderful movie. It it might be disturbing for you, but it follows some Christians who go into the Amazon jungle to convert heathens. And skipping across a lot of important plot, the end of the story is they end up infecting them with a flu, which ends up killing them. Now, they thought they had converted them, but in fact they really had not converted them at all. And their beliefs at the time of crisis, as they died of this flu, remain their original beliefs. So we do make some mistakes when we try to bring the word elsewhere.
+I saw a movie recently called "At Play in the Fields of the Lord." Have you all seen that? No, no. It's a it's a simple and a complicated story all at once. It's a wonderful movie. It might be disturbing for you, but it follows some Christians who go into the Amazon jungle to convert heathens. And skipping across a lot of important plot, the end of the story is they end up infecting them with a flu, which ends up killing them. Now, they thought they had converted them, but in fact they really had not converted them at all. And their beliefs at the time of crisis, as they died of this flu, remain their original beliefs. So we do make some mistakes when we try to bring the word elsewhere.
 
 Coming from the rainforest recently has been a number of emerging diseases that would seem to be, or I guess you could look at it as a kind of karmic reaction to our plowing down through the rainforest. Any any comments?
 

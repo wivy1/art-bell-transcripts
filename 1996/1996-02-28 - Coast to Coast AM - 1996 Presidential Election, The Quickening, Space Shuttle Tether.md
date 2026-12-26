@@ -507,7 +507,7 @@ You got my email.
 Not only did I get it, but I passed it on to the network.
 
 [00:50:01] Caller 9:  
-Awesome. Hey, I haven't received a reply though. You you do replies or what?
+Awesome. Hey, I haven't received a reply though. You do replies or what?
 
 [00:50:06] Art Bell:  
 Well, that's an interesting subject. Not always. Uh huh. You've got to understand. I'm getting 150 to 200 pieces regular snail mail a day.

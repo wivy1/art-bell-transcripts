@@ -1040,7 +1040,7 @@ From Phoenix, Arizona.
 Phoenix, yes, sir.
 
 [02:01:50] Caller 4:  
-Hi, I have a couple questions for Mr. McAlvany, but first I want to say that recently I've come in contact with a lot of information, like the Vampire Killer 2000 and the Police Against the New World Order. And I've been making copies of that thing and trying to get out to as many people as I can, and to several police officers I've given it to. And it, it seems like a lot of them just seems that it's too terrible to be true, and they don't really want to accept the whole fact and, you know, are happy in their own little world.
+Hi, I have a couple questions for Mr. McAlvany, but first I want to say that recently I've come in contact with a lot of information, like the Vampire Killer 2000 and the Police Against the New World Order. And I've been making copies of that thing and trying to get out to as many people as I can, and to several police officers I've given it to. And it seems like a lot of them just seems that it's too terrible to be true, and they don't really want to accept the whole fact and, you know, are happy in their own little world.
 
 [02:02:19] Art Bell:  
 All right, sir, we don't have much time. Do you have a question?

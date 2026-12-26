@@ -1389,7 +1389,7 @@ Yeah.
 Here and there.
 
 [01:08:33] Art Bell:  
-If you were to guess, and I know it is just speculation, but again, you, you think it was just all sort of happenstance? Do you have any guesses about what they did with you for that time?
+If you were to guess, and I know it is just speculation, but again, you think it was just all sort of happenstance? Do you have any guesses about what they did with you for that time?
 
 [01:08:45] Travis Walton:  
 Well, it- for a long time it was just something that, you know, there was just a- it was like there was just a fragment of things, and you couldn't- didn't really have enough information to go on and it was just something that would have just driven me nuts, you know, to try to piece something together from what I remembered at the time.

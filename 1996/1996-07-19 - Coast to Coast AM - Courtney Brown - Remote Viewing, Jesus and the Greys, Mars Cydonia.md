@@ -1227,7 +1227,7 @@ I'm up for it, and we should also get to the E.T.s. The book Cosmic Voyage is al
 Believe me, we will. And if you knew how much what you just said sounds like what Major Dames said. I guess you'd probably start digging.
 
 [02:08:32] Art Bell:  
-I understand. Alright. ETs. You, you did make a serious professional project of Mars, didn't you.
+I understand. Alright. ETs. You did make a serious professional project of Mars, didn't you.
 
 [02:08:38] Courtney Brown:  
 Well I studied two ET species. Remember, with remote viewing, you can perceive anything, but you only know, you only know what you looked at. There may be many other ET species, uh, some of which may be interacting with humans, but I only know -- in _detail_ -- about two. And those two species are a species called the Greys, uh, there's written, been written extensively by uh, about by Whitley Strieber, as well as John Mack, David Jacobs, professor of History at uh, Temple University

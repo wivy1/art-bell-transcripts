@@ -1154,7 +1154,7 @@ I know you're... Yeah, I know. But I wanted to kind of bring up Gingrich because
 I remember you.
 
 [01:37:46] Caller 15 (Radio Free Oklahoma):  
-And you know, but Gingrich is. It's not only the crime bill and the assault weapon ban, but GATT and NAFTA. I know you you were for NAFTA, but you said now that you would, you know, you changed your stance on NAFTA.
+And you know, but Gingrich is. It's not only the crime bill and the assault weapon ban, but GATT and NAFTA. I know you were for NAFTA, but you said now that you would, you know, you changed your stance on NAFTA.
 
 [01:37:57] Art Bell:  
 Yeah, but that doesn't mean that I change. I would change my vote given the same conditions when NAFTA was passed. I said because of the devaluation, we ought to get the hell out of NAFTA now.

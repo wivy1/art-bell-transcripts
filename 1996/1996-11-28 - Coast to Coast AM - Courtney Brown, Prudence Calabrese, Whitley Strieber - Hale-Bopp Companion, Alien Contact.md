@@ -808,7 +808,7 @@ Relation to the Earth, and at that point, you know, Hale-Bopp is still so far aw
 123 million miles. Correct.
 
 [01:13:49] Prudence Calabrese:  
-Exactly. That that we wouldn't we we would be able to see it visually, but it wouldn't have that kind of effect on Earth. Now, we don't know if this object is going to disappear. It it sometimes is seen, sometimes it isn't seen. We don't know if it's going to change its course all of a sudden and go somewhere else, or if it's going to come closer. And we don't understand the complete nature of this object. It could be something that that breaks apart into multiple pieces as well. There are just so many unknowns that it is just impossible to predict what this thing is going to do.
+Exactly. That that we wouldn't we we would be able to see it visually, but it wouldn't have that kind of effect on Earth. Now, we don't know if this object is going to disappear. It sometimes is seen, sometimes it isn't seen. We don't know if it's going to change its course all of a sudden and go somewhere else, or if it's going to come closer. And we don't understand the complete nature of this object. It could be something that that breaks apart into multiple pieces as well. There are just so many unknowns that it is just impossible to predict what this thing is going to do.
 
 [01:14:32] Art Bell:  
 All right, you are also a trained remote viewer. Aside from your scientific background, you're a trained remote viewer. Are you comfortable that this object has benign intentions?

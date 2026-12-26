@@ -1224,7 +1224,7 @@ Well, a lot of people said they felt it without hearing it.
 Yeah, yeah, yeah. We felt it here too.
 
 [01:21:54] Art Bell:  
-And you're saying you you heard it?
+And you're saying you heard it?
 
 [01:21:55] Caller 21 (John Vasquez):  
 Yeah.
@@ -1827,7 +1827,7 @@ I tried to get through Tuesday night. I know that Doc got through, and I was ama
 I did not hear any humble pie eating there at all.
 
 [01:51:08] Caller 30 (the Representative Republic):  
-Well, you know what I'm saying. You you got to understand one thing. One thing for sure, the Republicans are going to do a number. And what I'm looking forward to is the Watergate hearings. And I know that D'Amato is going to do something about that.
+Well, you know what I'm saying. You got to understand one thing. One thing for sure, the Republicans are going to do a number. And what I'm looking forward to is the Watergate hearings. And I know that D'Amato is going to do something about that.
 
 [01:51:21] Art Bell:  
 Well, sir, the Watergate hearings occurred back in the Nixon administration.

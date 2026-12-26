@@ -1196,7 +1196,7 @@ Oregon.
 Oregon, okay.
 
 [01:35:07] Caller 18 (Wayne):  
-And you, you seem to be confused on taxation.
+And you seem to be confused on taxation.
 
 [01:35:11] Art Bell:  
 Am I?

@@ -2080,7 +2080,7 @@ Yeah, this is Gary from Richland, Washington.
 Yes, sir.
 
 [01:43:17] Caller 19 (Gary):  
-And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you you know dang well you're the coolest guy. I was just wondering, though. What are some of the newer singer songwriters today that you respect or listen to, and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
+And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you know dang well you're the coolest guy. I was just wondering, though. What are some of the newer singer songwriters today that you respect or listen to, and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
 
 [01:43:47] Willie Nelson:  
 Well, first of all, yeah, Steve Earle is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristofferson is still a young guy so but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
@@ -2458,7 +2458,7 @@ No, don't hang up. We'll be right back.
 That because it seems like no matter how good a person or bad a person you are, if you're public enough, there's somebody who doesn't like you enough to probably try to do you harm. And do you think about that?
 
 [01:56:35] Willie Nelson:  
-No, I can't afford to think about that. You know, the thoughts do come by, and you you have to say, well, am I going to worry about this, or am I going to go ahead with my life? So, no, I don't.
+No, I can't afford to think about that. You know, the thoughts do come by, and you have to say, well, am I going to worry about this, or am I going to go ahead with my life? So, no, I don't.
 
 [01:56:50] Art Bell:  
 You can't.

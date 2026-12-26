@@ -2233,7 +2233,7 @@ A live person, meaning someone who's like projecting at you or into you, so to s
 Let's go for any way at all.
 
 [02:39:15] Albert Taylor:  
-I haven't had that experience where someone outside of my guides were affecting my thoughts. You, you can read when you're in that state. You could perceive what they may be thinking, but they have no more control over you than you have over them. The pulling that you felt-don't be afraid of it. Don't perceive it as something negative because it is not negative. If you perceive it as negative, you're just going to scare yourself. They're just trying to pull you out, and they do that all the time to you. To you, but only a few times you're consciously able to remember, so don't be afraid. It's okay.
+I haven't had that experience where someone outside of my guides were affecting my thoughts. You can read when you're in that state. You could perceive what they may be thinking, but they have no more control over you than you have over them. The pulling that you felt-don't be afraid of it. Don't perceive it as something negative because it is not negative. If you perceive it as negative, you're just going to scare yourself. They're just trying to pull you out, and they do that all the time to you. To you, but only a few times you're consciously able to remember, so don't be afraid. It's okay.
 
 [02:39:47] Art Bell:  
 All right. Hi, Art Albert. There are many different types of out of body experiences (OBEs). Some are indeed dangerous. Others are very safe. You have a misconception of what soul travel is. What you are describing is astral projection. Is there a difference, Albert, between astral projection as described by many and soul travel as described by you?

@@ -502,7 +502,7 @@ Mm-hmm. And I, I thought, ah, you know, you. I got in the left-hand lane, and I 
 That's not fun.
 
 [00:44:36] Art Bell:  
-No, no, I'm not. But you, you can do 70 and a 50, go right past a cop, no problem.
+No, no, I'm not. But you can do 70 and a 50, go right past a cop, no problem.
 
 [00:44:42] Caller 7 (Mary):  
 I've been able to do it more than one time. And apparently, I can do that when someone else is driving too, because my husband has really heavy lead foot.

@@ -1528,7 +1528,7 @@ So I said, you know, "What's wrong? What's going on?" She says, "Don't do that t
 Oh, boy. I- I- I- I guess I'd have done the same thing. I'd be up and out.
 
 [01:43:14] Caller 21 (Mick):  
-Well, I guess so. Anyway, apparently, I sat and carried on this conversation with a little boy and a woman, with my mouth not moving, being as stiff as a board and as cold as the freezer, for about 5 or 10 minutes, and she sat there and listened to a little bit of it, and then went out in the living room, and she could hear all of us talking, and it definitely spooked her, and it- it affected our relationship considerably.
+Well, I guess so. Anyway, apparently, I sat and carried on this conversation with a little boy and a woman, with my mouth not moving, being as stiff as a board and as cold as the freezer, for about 5 or 10 minutes, and she sat there and listened to a little bit of it, and then went out in the living room, and she could hear all of us talking, and it definitely spooked her, and it affected our relationship considerably.
 
 Most of the conversation concerned whether or not the woman that she could hear, where she had left her glasses, why she wasn't wearing them, and what it all hinged from was six months earlier: My wife, our son, and her mother were all killed in a car accident.
 
@@ -2066,7 +2066,7 @@ Anyway, other members of the Oregon delegation saw me running. There's a wooded 
 No one had reported the vandalism. I believe to this very day that the woman wanted someone to see what had happened in there.
 
 [02:21:11] Art Bell:  
-Wow, what a story! And you- you swear this is a true story?
+Wow, what a story! And you swear this is a true story?
 
 [02:21:16] Caller 31 (Rick):  
 Art, I can see her looking at me. That first glance, to this very day, it's a snapshot that is in my mind forever.

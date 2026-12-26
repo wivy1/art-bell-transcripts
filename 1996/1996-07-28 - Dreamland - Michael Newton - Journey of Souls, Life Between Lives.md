@@ -613,7 +613,7 @@ Well, let me just say, and I'm glad you brought it up because there are differen
 Right.
 
 [00:57:55] Michael Newton:  
-You are not condemned, I find, when returning to the spirit world for ending a life that has no further purpose, and by that I mean one in which you cannot function because you are so seriously ill, you you can't leave your bed or you can't leave your chair in the living room. Add to that terrible, unnecessary pain, of which the illness is so severe that there is no cure. All we can do is keep you drugged up. Yep. You know, you have a whole different set of circumstances than the young man who is tired of the world and doesn't want to assume responsibility and is in perfect health who ends his life, there's a big difference, and the difference is very clear upon entering the spirit world. I mean, it's not looked upon as the same thing at all.
+You are not condemned, I find, when returning to the spirit world for ending a life that has no further purpose, and by that I mean one in which you cannot function because you are so seriously ill, you can't leave your bed or you can't leave your chair in the living room. Add to that terrible, unnecessary pain, of which the illness is so severe that there is no cure. All we can do is keep you drugged up. Yep. You know, you have a whole different set of circumstances than the young man who is tired of the world and doesn't want to assume responsibility and is in perfect health who ends his life, there's a big difference, and the difference is very clear upon entering the spirit world. I mean, it's not looked upon as the same thing at all.
 
 [00:58:45] Art Bell:  
 All right.

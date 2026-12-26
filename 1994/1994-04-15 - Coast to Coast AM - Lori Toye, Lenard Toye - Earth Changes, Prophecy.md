@@ -875,7 +875,7 @@ Oh no, you may not. That's kind of rude.
 This is business. She's doing a business on your show.
 
 [01:00:10] Art Bell:  
-Well, I know, but there are limits. I mean, you you can certainly ask whether it's a high-profit item or you know whatever you want, but I'm not going to have her.
+Well, I know, but there are limits. I mean, you can certainly ask whether it's a high-profit item or you know whatever you want, but I'm not going to have her.
 
 [01:00:18] Caller 3:  
 All right, then I have another question for her. You said that these are you're claiming to be a prophet now. You're taking notes as being a prophet simply because you feel a prophet, according to your definition, is because of your inner a prophet is something that's inside of you.

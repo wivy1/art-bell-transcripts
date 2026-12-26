@@ -2510,7 +2510,7 @@ Radio Free America.
 Hello.
 
 [02:56:59] Caller 26 (Woody):  
-Yeah, I don't like it much either, but that's the way it's working. Unfortunately, you know, we we they didn't even ask the questions, Art. You you got to ask the question: Why wasn't Sarah Bain called to testify? The jury forewoman in the trial in Santa.
+Yeah, I don't like it much either, but that's the way it's working. Unfortunately, you know, we we they didn't even ask the questions, Art. You got to ask the question: Why wasn't Sarah Bain called to testify? The jury forewoman in the trial in Santa.
 
 [02:57:14] Art Bell:  
 Well, don't give up the ship yet. This is going to be an important day.

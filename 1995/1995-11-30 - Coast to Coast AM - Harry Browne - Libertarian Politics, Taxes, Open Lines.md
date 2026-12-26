@@ -2221,7 +2221,7 @@ That's impossible. I mean, they have the right to believe in whatever they want.
 And they are upset that I am comfortable with what I believe in, Robert.
 
 [03:07:51] Caller 26 (Robert):  
-By the way, for those people who haven't read the book, if you don't go get the book, you must be insane. It, it is absolutely one of the best things I've ever read.
+By the way, for those people who haven't read the book, if you don't go get the book, you must be insane. It is absolutely one of the best things I've ever read.
 
 [03:07:59] Art Bell:  
 Thank you.

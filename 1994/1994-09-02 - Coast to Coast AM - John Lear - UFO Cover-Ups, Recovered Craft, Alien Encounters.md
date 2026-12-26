@@ -2581,7 +2581,7 @@ But the way it works is called the instantaneous propagation of gravity. Science
 Space is actually a fabric. It can be pulled this way and that. We think of it as nothing. We think it is something that has just one hydrogen atom per square meter.
 
 [02:42:06] Art Bell:  
-You know, John. In a sense, then you're not really traveling through the space to get from A to B. You you are jumping across an area.
+You know, John. In a sense, then you're not really traveling through the space to get from A to B. You are jumping across an area.
 
 [02:42:13] John Lear:  
 Correct. You are pulling space towards you and coalescing or uniting with space that's maybe hundreds of light years away. But that's why they invent wormholes because they're trying. They know that it can be done. They're just trying to figure out a way that it can be done.
@@ -2956,7 +2956,7 @@ You want to talk about that?
 Sure. What's there to talk about?
 
 [02:59:29] Art Bell:  
-You, you transported or were about to transport some material to Iran.
+You transported or were about to transport some material to Iran.
 
 [02:59:39] John Lear:  
 Yes.

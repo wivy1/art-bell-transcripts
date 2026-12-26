@@ -350,7 +350,7 @@ No, as far as the audio part of his interview with the photographer.
 Oh, that I can't answer. It depends on what he gets, sir. I have no way of knowing. He will talk to the photographer and either give us secondhand or give us access to the photographer or give us a recorded interview from the photographer, and I have no way of knowing what he's going to do.
 
 [00:25:34] Caller 2:  
-These pictures you say you you received from this anonymous contributor, does the pictures by chance show the part that Mr. Shell was talking about that was in these other films, the portion that shows the communication receiver?
+These pictures you say you received from this anonymous contributor, does the pictures by chance show the part that Mr. Shell was talking about that was in these other films, the portion that shows the communication receiver?
 
 [00:25:50] Art Bell:  
 Yes, sir. Are you referring to the box?
@@ -389,7 +389,7 @@ And I'll give credit to Dr. Arlan Andrews at Sandia National Laboratories who ca
 All right, smart bricks. Let's explore the notion for a second. Let's say we had a smart brick. What have we got on our hands here? Do we have a machine or do we have a some kind of living organism?
 
 [00:29:14] Elton Elliott:  
-We we have we have something we're going to have to come up with a new term. It's not specifically a living organism. It it is a little different than a machine. I would say it's the difference between hardware and software. Hardware once again is bulk technology, but a software program in a computer is actually, as far as I'm concerned, the first beginnings of the notion of molecular technology happened with computer software.
+We we have we have something we're going to have to come up with a new term. It's not specifically a living organism. It is a little different than a machine. I would say it's the difference between hardware and software. Hardware once again is bulk technology, but a software program in a computer is actually, as far as I'm concerned, the first beginnings of the notion of molecular technology happened with computer software.
 
 [00:29:40] Art Bell:  
 You're stretching my mind. Another in other words, let's say with a brick. In other words, how does the brick? Okay. How is the brick programmed or different from a normal brick in its ability to let air through?

@@ -624,7 +624,7 @@ Let us bring on the gentleman that did the reporting. Let's see if we've got eve
 Yes, sir. Good evening.
 
 [00:45:03] Art Bell:  
-Welcome to the program. Thank you very, very much for coming on. As a matter of fact, this is the first time I've ever had the pleasure of having a captain of a big airline come on to report something like this. Can you you tell us a little bit about yourself, Captain? You flew, I guess, for the Air Force.
+Welcome to the program. Thank you very, very much for coming on. As a matter of fact, this is the first time I've ever had the pleasure of having a captain of a big airline come on to report something like this. Can you tell us a little bit about yourself, Captain? You flew, I guess, for the Air Force.
 
 [00:45:24] Captain Carl:  
 Sure. Yeah, I'm retired military. Flew fighters for 25 years and retired from the reserves in '96.

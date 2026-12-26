@@ -1371,7 +1371,7 @@ Then why should we double the stupidity by not letting Japanese cars in here whe
 Because we'll end up with a gigantic trade deficit.
 
 [02:51:45] Harry Browne:  
-No, a trade deficit cannot exist exist in reality. It cannot exist in isolation. I should have said, a trade deficit is also always offset by a capital surplus. And what happens is the Japanese earn these dollars and then they turn around and invest them in the United States, which creates jobs in the United States. And if you raise tariffs, what happens is you you wind up with the same trade deficit, except that you have higher tariffs and nothing has been accomplished. Actually,
+No, a trade deficit cannot exist exist in reality. It cannot exist in isolation. I should have said, a trade deficit is also always offset by a capital surplus. And what happens is the Japanese earn these dollars and then they turn around and invest them in the United States, which creates jobs in the United States. And if you raise tariffs, what happens is you wind up with the same trade deficit, except that you have higher tariffs and nothing has been accomplished. Actually,
 
 [02:52:14] Art Bell:  
 That is true, Harry, because they came and bought a lot of real estate and buildings in New York, and they took a bath. We got a lot.

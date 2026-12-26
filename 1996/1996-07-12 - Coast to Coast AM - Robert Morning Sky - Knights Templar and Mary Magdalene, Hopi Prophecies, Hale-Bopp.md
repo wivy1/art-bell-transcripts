@@ -2126,7 +2126,7 @@ Sure.
 All right. Thank you very much. And Robert, what to say to you, my friend? You're embarking, obviously, on a new life. Your life is going to change. If you're careful, it will continue. Thank you.
 
 [02:41:35] Robert Morning Sky:  
-Yes, fine. That's the consideration again. My family, my daughter, and of course others that I care about, and I will do what I can. This program has gone. I mean, it's played no small part in convincing me that you know my estimation of mankind is true. That that we really are a compassionate race. We really do want the truth, and we're tired of the garbage that we've been fed. And I thank you very, very much. You you really were the first phone call that I accepted this morning, and I'm so pleased to be able to talk with you and to share with you. And you do the same. Take care and be very careful. Thank you very, very much from both me and my family.
+Yes, fine. That's the consideration again. My family, my daughter, and of course others that I care about, and I will do what I can. This program has gone. I mean, it's played no small part in convincing me that you know my estimation of mankind is true. That that we really are a compassionate race. We really do want the truth, and we're tired of the garbage that we've been fed. And I thank you very, very much. You really were the first phone call that I accepted this morning, and I'm so pleased to be able to talk with you and to share with you. And you do the same. Take care and be very careful. Thank you very, very much from both me and my family.
 
 [02:42:13] Art Bell:  
 Take care, Robert, and all of you. Be safe. That's Robert Morning Sky, and that's a wrap for thirty or whatever it is you say.

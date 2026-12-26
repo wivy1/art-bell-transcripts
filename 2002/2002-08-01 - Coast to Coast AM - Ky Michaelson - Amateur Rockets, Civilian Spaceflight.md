@@ -2241,7 +2241,7 @@ Yeah, it'd be the first private civilian,
 You know, amateur, amateurs, yes,
 
 [02:30:03] Art Bell:  
-Launch into space. Yep. And you, you are willing, you think, to donate it to the Smithsonian.
+Launch into space. Yep. And you are willing, you think, to donate it to the Smithsonian.
 
 [02:30:09] Ky Michaelson:  
 Well, yeah, that's where we're damned up, potentially. Yes.

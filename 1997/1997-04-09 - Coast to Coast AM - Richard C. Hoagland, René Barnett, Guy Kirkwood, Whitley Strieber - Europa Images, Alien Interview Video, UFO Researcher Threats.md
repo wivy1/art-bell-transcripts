@@ -640,7 +640,7 @@ All right. Again, you received that call when on Sunday
 Sunday night, about ten thirty.
 
 [00:40:44] Art Bell:  
-Sunday night. All right. I didn't air the business with David Oates until last night. Were you aware? I guess you you know David Oates.
+Sunday night. All right. I didn't air the business with David Oates until last night. Were you aware? I guess you know David Oates.
 
 [00:40:54] Guy Kirkwood:  
 Yes, I do know. I've known David since he lived in Dallas some few years ago.

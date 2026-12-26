@@ -1400,7 +1400,7 @@ And Art Art provides the greatest service. You people should be calling Art ever
 It has to start from the heart and from the soul and from the sword that is about to be forged in each and every single one of us that is going to be used to fight to get back our freedoms, back our personal responsibility. But how many people want that?
 
 [01:58:29] Art Bell:  
-Actually, Sean, there is there are a number of movements already underway to recoup sovereignty for states. Colorado, I believe, Florida, Hawaii, certainly. You mentioned them earlier. You you see kind of a split coming, don't you?
+Actually, Sean, there is there are a number of movements already underway to recoup sovereignty for states. Colorado, I believe, Florida, Hawaii, certainly. You mentioned them earlier. You see kind of a split coming, don't you?
 
 [01:58:47] Sean David Morton:  
 Those movements will be responsible for the salvation of this country. Those movements are going to be responsible for giving power back to the individual, giving power back to the people involved. And as I said, once the natural catastrophes begin to occur, and everything I'm talking about between now and about 1996 or so is filler for much larger, much more substantial earthquakes to occur, starting up in Seattle, going along the western coast of the United States, Mount Rainier goes, Mount Pelée goes, and Martinique, which is going to cause a lot of ruptures in Florida and the underbelly of the United States.

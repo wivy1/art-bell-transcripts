@@ -1045,7 +1045,7 @@ Right?
 Then do we have, and I know we keep records, a ratio of heterosexual to homosexual abduction experiences?
 
 [01:51:51] David Jacobs:  
-Well, it it mirrors the society. It's just exactly the same.
+Well, it mirrors the society. It's just exactly the same.
 
 [01:51:55] Art Bell:  
 It does.

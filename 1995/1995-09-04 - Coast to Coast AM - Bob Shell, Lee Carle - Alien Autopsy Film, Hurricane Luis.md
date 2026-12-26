@@ -568,7 +568,7 @@ Okay. Last Monday night, a caller misspoke and said that this alien had no nippl
 It is untrue. There are nipples. They're very, very difficult to see, but they are there.
 
 [00:30:52] Caller 2:  
-It, it seemed like they were there, but very light color.
+It seemed like they were there, but very light color.
 
 [00:30:55] Bob Shell:  
 Well, that is still not a resolved question.

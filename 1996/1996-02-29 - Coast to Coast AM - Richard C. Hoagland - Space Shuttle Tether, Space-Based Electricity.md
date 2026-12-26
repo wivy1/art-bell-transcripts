@@ -26,7 +26,7 @@ Well, it's simple celestial mechanics. That, that, I mean,
 That can't be.
 
 [00:00:48] Richard C. Hoagland:  
-It, it just doesn't make any sense. Right. See, all right. Let me start at the beginning on this. The reason this physics is important is because ultimately, the physics I'm talking about is a physics that allows you to intervene in the terrestrial environment in a meaningfully positive way, and effect change that will preserve the environment.
+It just doesn't make any sense. Right. See, all right. Let me start at the beginning on this. The reason this physics is important is because ultimately, the physics I'm talking about is a physics that allows you to intervene in the terrestrial environment in a meaningfully positive way, and effect change that will preserve the environment.
 
 [00:01:10] Art Bell:  
 Okay, that's

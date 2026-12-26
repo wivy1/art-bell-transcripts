@@ -1240,7 +1240,7 @@ That's correct.
 Which of course is the you know you don't want you don't want to say the next best thing too, but the closest thing to a nuclear detonation, and I suppose would look very much the same with a big cloud and all that.
 
 [02:07:38] Edward A. Dames:  
-Yeah, we didn't explore it any further. We automatically assumed that. See, this is where analysis can be can really get you. Your remote viewing can be dead on, and it better be if you work for my company. But Analysis can be faulty, and in this case, it was my mistake, and I take respons I took responsibility for to our to our client that it it was indeed a fuel air explosive. But that was many years ago, and we have installed all kinds of cross checks now to make sure that doesn't happen again.
+Yeah, we didn't explore it any further. We automatically assumed that. See, this is where analysis can be can really get you. Your remote viewing can be dead on, and it better be if you work for my company. But Analysis can be faulty, and in this case, it was my mistake, and I take respons I took responsibility for to our to our client that it was indeed a fuel air explosive. But that was many years ago, and we have installed all kinds of cross checks now to make sure that doesn't happen again.
 
 [02:08:08] Art Bell:  
 All right, east of the Rockies, you're on the air with Major Ed Dames. Hello.

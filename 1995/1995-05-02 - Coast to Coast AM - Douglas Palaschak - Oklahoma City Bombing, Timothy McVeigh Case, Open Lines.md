@@ -1981,7 +1981,7 @@ No, I'm not saying that either, Douglas. I'm saying that you don't think the gov
 Oh, they do have the authority. It's got out of hand, though.
 
 [01:47:24] Art Bell:  
-Oh, to the degree that somebody would be justified in not putting a license plate on their car? You, you did say that too, or are you backtracking on that one now too?
+Oh, to the degree that somebody would be justified in not putting a license plate on their car? You did say that too, or are you backtracking on that one now too?
 
 [01:47:34] Douglas Palaschak:  
 I think I'll backtrack a little bit on that one. There are reasons for and against driving rules, but I'm saying in California, it's you you can see it's getting way out of hand.

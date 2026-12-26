@@ -627,7 +627,7 @@ Those people were the hitchhikers?
 Yes, sir.
 
 [00:58:14] Michael H. Brown:  
-Not the ones I interviewed. No, but you know, I can't speak for the others who are claiming this. Often, it seems like a rehashed myth. In other words, often you you can't get to the base of the rumor of these hitchhikers because they're really just inaccurately reporting a story they heard, you know, thirdhand from somebody who also heard it thirdhand. So it's often just a rumor. But there have been some cases that are that I believe are legitimate.
+Not the ones I interviewed. No, but you know, I can't speak for the others who are claiming this. Often, it seems like a rehashed myth. In other words, often you can't get to the base of the rumor of these hitchhikers because they're really just inaccurately reporting a story they heard, you know, thirdhand from somebody who also heard it thirdhand. So it's often just a rumor. But there have been some cases that are that I believe are legitimate.
 
 [00:58:45] Art Bell:  
 All right, Michael, hold on. We'll get back to you in just a moment.

@@ -3280,7 +3280,7 @@ Well, I know that it doesn't. There is no eternal damnation for it. Suicide is s
 Actually, you know, Dan, maybe that makes sense. If you had a life review, then maybe with the suicide, as you point out, the trauma would be seeing what you could have done.
 
 [03:34:04] Dannion Brinkley:  
-Yeah, but it wouldn't be a trauma. I mean, you know, you you made a decision. I'm not for euthanasia. I'm against suicide. I do not advocate suicide or euthanasia in any shape, form, or fashion. No matter how good I tell you it is on the other side, no matter how good anybody else tells you it is over there, you choose to come here, and you're chosen to come here. You've come for breath, breathe in for you, and out for spiritual enfolding. And 25 years of studying the panoramic life review and still watching the vision come true and still making it happen.
+Yeah, but it wouldn't be a trauma. I mean, you know, you made a decision. I'm not for euthanasia. I'm against suicide. I do not advocate suicide or euthanasia in any shape, form, or fashion. No matter how good I tell you it is on the other side, no matter how good anybody else tells you it is over there, you choose to come here, and you're chosen to come here. You've come for breath, breathe in for you, and out for spiritual enfolding. And 25 years of studying the panoramic life review and still watching the vision come true and still making it happen.
 
 [03:34:35] Art Bell:  
 All right,

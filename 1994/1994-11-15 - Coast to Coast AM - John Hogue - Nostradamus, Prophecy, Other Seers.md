@@ -207,7 +207,7 @@ At 8 p.m. in all time zones.
 Oh, no kidding. Isn't that unusual?
 
 [00:23:33] John Hogue:  
-Yeah, I guess it- it would be good to check any of your time zones just to be sure.
+Yeah, I guess it would be good to check any of your time zones just to be sure.
 
 [00:23:39] Art Bell:  
 All right, as we begin this half hour, John, welcome back. Now, to the question with regard to your book and the seven years since you've written it, would you change anything?

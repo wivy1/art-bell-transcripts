@@ -1059,7 +1059,7 @@ That basically the primitive culture suffers; it becomes extinct; it goes away. 
 Literally goes away, Richard, or is absorbed.
 
 [01:02:53] Richard C. Hoagland:  
-Well, it, it is made extinct. It is- there's genocide. There's mass genocide. People are killed in all kinds of various ways, and their culture is trampled, and ultimately, there isn't even a damp spot left. And there are pale little stories of what they used to do and what they used to believe.
+Well, it is made extinct. It is- there's genocide. There's mass genocide. People are killed in all kinds of various ways, and their culture is trampled, and ultimately, there isn't even a damp spot left. And there are pale little stories of what they used to do and what they used to believe.
 
 And Margaret Mead firmly believed and said so in this report, along with many other prestigious scientists, that if NASA were to discover evidence of either active life out there on the Moon, Mars, or Venus, they even were specific in terms of where, by manned missions or unmanned probes, or even their ruins, Art, that the result could be that kind of catastrophe for civilization on this planet.
 

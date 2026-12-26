@@ -219,7 +219,7 @@ Yes, they're not very widely publicized, David. But I was going to bring that up
 [00:26:30] David Scott:  
 Yes, I just completed a book that a friend of mine suggested to me. It's called "To Hell and Back" by a man who who actually died and went to hell, called Maurice- Doctor Maurice S. Rawlings.
 
-In his book, I wouldn't really highly recommend it because it- it doesn't go into the depth that you would think it would. It has an agenda to it, and his agenda in the book is to literally scare, scare, scare the hell out of you, but he describes several instances in which people died, and instead of waking up in a brilliant paradise pasture, they were in hell, and they- their experience so terrified them that they wouldn't talk about it, they- when they got back in their bodies. Or there was one instance in there where on the operating table the guy was resuscitated, and he begged the doctors, "Don't let me die! Don't let me die! I am in hell!" And you know that sort of experience lets you understand that what we do here is so much the more important.
+In his book, I wouldn't really highly recommend it because it doesn't go into the depth that you would think it would. It has an agenda to it, and his agenda in the book is to literally scare, scare, scare the hell out of you, but he describes several instances in which people died, and instead of waking up in a brilliant paradise pasture, they were in hell, and they- their experience so terrified them that they wouldn't talk about it, they- when they got back in their bodies. Or there was one instance in there where on the operating table the guy was resuscitated, and he begged the doctors, "Don't let me die! Don't let me die! I am in hell!" And you know that sort of experience lets you understand that what we do here is so much the more important.
 
 [00:27:40] Art Bell:  
 Well, it does put that slant on it. Yes. What is the best description you've heard of what hell may be? I mean, surely people have told us, have they not?
@@ -1302,7 +1302,7 @@ Right.
 So where is our free will in this?
 
 [01:39:10] David Scott:  
-Okay, well, you- you still have your free will, but you- I have to be very careful on how I address this question because when you're speaking to someone who has been violently abused in their lives in some way or another, and to place the expectation of living their life in a normal manner as though they were raised in a perfect environment is unreasonable.
+Okay, well, you still have your free will, but you- I have to be very careful on how I address this question because when you're speaking to someone who has been violently abused in their lives in some way or another, and to place the expectation of living their life in a normal manner as though they were raised in a perfect environment is unreasonable.
 
 On the other hand, though, that individual, whoever they may be, came into this world to learn a certain thing, and that thing may have been that the only way they can learn it is by going through such an experience, and if they grasp the principle or grasp the understanding of their existence here on Earth, they can turn every negative into a positive in their life, and so they have a choice to make.
 
@@ -1319,7 +1319,7 @@ Therefore, they're programmed.
 I have the same exact problem. On the one hand, you're saying everything is predestined, and they're going to have to learn this lesson. That's the one hand, but the other hand, you're saying there's free choice, and they don't have to do it that way.
 
 [01:40:24] David Scott:  
-No, there- there is absolutely no predestination at all. You- you have certain weaknesses, certain characteristics that you're inherently born with. Certain things that you need to learn and understand. Those things may- certain incidences in your life may be permitted to occur in order for you to have a greater understanding or learn a greater lesson. It's not like you come to this Earth and it's already planned out every experience, everything that's going to happen, as though that it was set in motion. And that's astrology. Well,
+No, there- there is absolutely no predestination at all. You have certain weaknesses, certain characteristics that you're inherently born with. Certain things that you need to learn and understand. Those things may- certain incidences in your life may be permitted to occur in order for you to have a greater understanding or learn a greater lesson. It's not like you come to this Earth and it's already planned out every experience, everything that's going to happen, as though that it was set in motion. And that's astrology. Well,
 
 [01:41:09] Caller 14:  
 How about the chemical imbalance and so forth? Like they've tested if you have a high dosage of testosterone, you know that you do become violent and aggressive, and you know if we're all comprised of chemicals, and I don't believe we're all the same. You know, you have varying degrees from one spectrum to the other. That some people come into this world with violence already imbruted in them.

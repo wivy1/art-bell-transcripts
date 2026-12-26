@@ -1089,7 +1089,7 @@ How you doing down there in the Philippines, man?
 Doing okay, Dave.
 
 [02:15:35] Caller 22 (Dave):  
-Hey, glad to hear about your little kitty too. I'm a cat person myself. Hey, listen, Art, I got a couple for you. As far as the good and evil thing, okay? I'm kind of a Jungian guy, you know. I mean, I believe in the duality of the universe. You know, I mean, when you get right down to it, Art, you know, there's it's up, down, left, right, yes, no, guilty, innocent, black, white. You know what I mean? You know, I mean that's the way it is. You know, you can, you know, you can come in with gray matter, you know, or gray arguments, you know, and you know, you you mess around and OJ gets free, right? I mean, you know.
+Hey, glad to hear about your little kitty too. I'm a cat person myself. Hey, listen, Art, I got a couple for you. As far as the good and evil thing, okay? I'm kind of a Jungian guy, you know. I mean, I believe in the duality of the universe. You know, I mean, when you get right down to it, Art, you know, there's it's up, down, left, right, yes, no, guilty, innocent, black, white. You know what I mean? You know, I mean that's the way it is. You know, you can, you know, you can come in with gray matter, you know, or gray arguments, you know, and you know, you mess around and OJ gets free, right? I mean, you know.
 
 [02:16:05] Art Bell:  
 Yes, but Dave, what I'm saying is, while it's yes, no, black, white, and all the rest of it, right now it's more evil than good.

@@ -1852,7 +1852,7 @@ I put my cat in there.
 You put your cat in there?
 
 [02:06:59] Rodney:  
-And it it hunched all up and hissed for about five minutes straight. It wouldn't move. I finally went out and got my fishing net out of the garage, and it's got a handle on it, and I stuck it in there and pulled it out, and I haven't seen the cat since.
+And it hunched all up and hissed for about five minutes straight. It wouldn't move. I finally went out and got my fishing net out of the garage, and it's got a handle on it, and I stuck it in there and pulled it out, and I haven't seen the cat since.
 
 [02:07:11] Art Bell:  
 You had to capture your cat with a net,
