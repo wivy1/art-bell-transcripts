@@ -2278,10 +2278,16 @@ Oh.
 So I finally excused myself and went and called her and said, " Hey, what's going on? Where are you?" Like pool hall.
 
 [01:45:11] Art Bell:  
-You told her where you were.
+You told her where you were?
 
 [01:45:13] Caller 26:  
-Well, it's you know the other end of town. It's not like she could have made it there in time. All right. So, and it's about midnight. So she said, "Well, I thought you were going to come up and watch movies." I'm like, "Yeah." So I went back, and she she kept asking me who's calling. Well, my friends want me to go watch a movie. Who are your friends? Well, are you gay? No, I'm not.
+Well, it's you know the other end of town. It's not like she could have made it there in time.
+
+[01:45:17] Art Bell:  
+All right.
+
+[01:45:18] Caller 26:  
+So, and it's about midnight. So she said, "Well, I thought you were going to come up and watch movies." I'm like, "Yeah." So I went back, and she she kept asking me who's calling. Well, my friends want me to go watch a movie. Who are your friends? Well, are you gay? No, I'm not.
 
 [01:45:36] Art Bell:  
 Yeah, she's probably thinking, here I am, a knockout, and this guy's talking about. Yeah, I've got you.

@@ -581,7 +581,7 @@ Yeah, I am enjoying the freedom, and I'm making the best of it.
 John, John, hold on. We're at the top of the hour. Just hang in there. We'll be right back. This is CBC.
 
 [00:41:26] Unknown Speaker 1:  
-Purchase all five hours of tonight's interview with hacker Captain Crunch, all without commercial interruptions, dial 1-800-917-4278 and ask for tape number nine seven zero two zero six C. The cost is $33.50. That number is 1-800-917-4278. And now that's the best of Art Bell.
+To purchase all five hours of tonight's interview with hacker Captain Crunch, all without commercial interruptions, dial 1-800-917-4278 and ask for tape number nine seven zero two zero six C. The cost is $33.50. That number is 1-800-917-4278. And now back to the best of Art Bell.
 
 [00:41:54] Art Bell:  
 All right, back now to the captain, Captain Crunch, who found out a way years ago, many years ago now, to defeat the telephone company's internal system, and he did things like locking up trunk systems, having meetings with his friends in these big party chat trunk basements. He was so far into the phone company it wasn't even funny. John, are you there?
@@ -1824,31 +1824,31 @@ All right, and so are we, and we will continue after this break. Captain Crunch,
 [01:21:39] Art Bell:  
 Here's a modern modern day tribute to the computer world. I love this thing. Listen to this.
 
-[01:21:49] Unknown Speaker 2 (recording):  
+[01:21:49] Unknown Speaker 2:  
 From the producers of Airport 1975 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
 
-[01:21:58] Unknown Speaker 3 (recording):  
+[01:21:58] Unknown Speaker 3:  
 Product support, how may I help you?
 
-[01:22:02] Unknown Speaker 4 (recording):  
+[01:22:02] Unknown Speaker 4:  
 Please, I can't save my document. I need your help.
 
-[01:22:04] Unknown Speaker 3 (recording):  
+[01:22:04] Unknown Speaker 3:  
 Damn, I'll have to duck you down. You see the save icon? You have to click it once!
 
-[01:22:12] Unknown Speaker 4 (recording):  
+[01:22:12] Unknown Speaker 4:  
 I can't! I'm scared!
 
-[01:22:14] Unknown Speaker 3 (recording):  
+[01:22:14] Unknown Speaker 3:  
 Damn it, woman! You've got to try!
 
-[01:22:16] Unknown Speaker 4 (recording):  
+[01:22:16] Unknown Speaker 4:  
 Okay. Okay. I'll click it twice. I mean once. I mean no.
 
-[01:22:20] Unknown Speaker 5 (recording):  
+[01:22:20] Unknown Speaker 5:  
 No. We're rebooting. We're gonna crash. So complicated.
 
-[01:22:28] Unknown Speaker 2 (recording):  
+[01:22:28] Unknown Speaker 2:  
 Charlton Heston, Karen Black, and George Kennedy as billionaire Bill Gates. Windows 95.
 
 [01:22:39] Art Bell:  
@@ -2023,13 +2023,10 @@ Yeah, go ahead.
 Excuse me.
 
 [01:30:35] Art Bell:  
-That's
+That's right. Go ahead.
 
-[01:30:35] Unknown Speaker 6:  
-Right.
-
-[01:30:35] Caller 2 (Steve):  
-Go ahead. There was a publication put out by the Yippies through the late '60s through 1980 called and Tap,
+[01:30:36] Caller 2 (Steve):  
+...so presumptive. There was a publication put out by the Yippies through the late '60s through 1980 called and Tap,
 
 [01:30:46] John Draper:  
 Yeah,
@@ -2043,23 +2040,17 @@ So, what is your question?
 [01:31:13] Caller 2 (Steve):  
 My question is, what did you do about that?
 
-[01:31:16] Unknown Speaker 7:  
-All right,
+[01:31:16] Art Bell:  
+All right. Fair enough.
 
-[01:31:17] Art Bell:  
-What did
-
-[01:31:17] Caller 2 (Steve):  
-I do about it? I did nothing about it. Tap was
-
-[01:31:21] John Draper:  
-This technology, technology American Party or whatever they call themselves,
+[01:31:17] John Draper:  
+What did I do about it? I did nothing about it. Tap was this technology, technology American Party or whatever they call themselves,
 
 [01:31:27] Caller 2 (Steve):  
-And
+Well, but you were a resource for them.
 
 [01:31:28] John Draper:  
-I put in my views and their views differ in many respects. They have asked me on occasion to write several articles on certain things, and I thought about it, and I wrote a few things, but I didn't write anything that was very detrimental to American society. If you know what I mean.
+And I put... and, uh, and my views and their views differ in many respects. They have asked me on occasion to write several articles on certain things, and I thought about it, and I wrote a few things, but I didn't write anything that was very detrimental to American society. If you know what I mean.
 
 [01:31:51] Art Bell:  
 All right. Look, here's a friend of yours, Captain. It says, "God bless you, man. You have my hero, Ma Bell's Antichrist." I'm just 23 years old, but I am a student of hacker and computer history, and they still sell the whistle. Read the magazine, 2600. You find a lot of interesting stuff. And by the way, he says, "Art, you're in the latest Wired magazine." I am in Wired, and They they they want to ask you the following or give you credit for the following and see if you want to take credit for it. Had Captain Crunch not done what he did, it would not have led to Steve Jobs, and we would not have the Mac computer. And as a dedicated Mac user, I'd like to say thanks to Crunch, Bill in Portland. Would you take credit for that?
@@ -2805,11 +2796,8 @@ I've heard about a box. I don't know what they call them-blue, red, or purple-bu
 [01:55:30] Caller 11:  
 The phones into a home into microphones without having to bug the home.
 
-[01:55:34] Unknown Speaker 8:  
-Yeah,
-
-[01:55:35] John Draper:  
-Let's call it an infinity bug. It requires some wiring on the phone in order to work.
+[01:55:34] John Draper:  
+Yeah, let's call it an infinity bug. It requires some wiring on the phone in order to work.
 
 [01:55:39] Art Bell:  
 Oh, so they can't just do that from the office then?
@@ -2878,16 +2866,28 @@ But a really good tap.
 A really good tap that was that that was placed on the phone line at the central office would be almost undetectable. Would be virtually undetectable.
 
 [01:57:02] Art Bell:  
-Yeah, and it's funny, you know. As much as we sit here and talk about a click on the phone or whatever, you'd never, you'd never hear a click. No, that's true. My guess is that plenty of offices are listening to us right this moment. I'm sure the people, John, Captain, do you think that people in the phone company-this is really a hard question-but those with idle time on their hands, do you think that, for example, this program right now-they know we're connected on a line, right?
+Yeah, and it's funny, you know. As much as we sit here and talk about a click on the phone or whatever, you'd never-
 
-[01:57:33] Unknown Speaker 9:  
+[01:57:07] John Draper:  
+No...
+
+[01:57:07] Art Bell:  
+You'd never hear a click.
+
+[01:57:09] John Draper:  
+No, that's true.
+
+[01:57:11] Art Bell:  
+My guess is that plenty of offices are listening to us right this moment. I'm sure the people, John, Captain, do you think that people in the phone company-this is really a hard question-but those with idle time on their hands, do you think that, for example, this program right now-they know we're connected on a line, right?
+
+[01:57:33] John Draper:  
 Mm-hmm.
 
 [01:57:33] Art Bell:  
-Do you think that they occasionally listen to this or that? Oh, I'm
+Do you think that they occasionally listen to this or that?
 
 [01:57:39] John Draper:  
-Sure of it. I mean, but they're not going to tell anybody. Certainly not going to tell their boss. However, the phone company the phone company also has got a pretty effective, so they claim, a pretty effective way of monitoring their employees.
+Oh, I'm sure of it. I mean, but they're not going to tell anybody. Certainly not going to tell their boss. However, the phone company the phone company also has got a pretty effective, so they claim, a pretty effective way of monitoring their employees.
 
 [01:57:54] John Draper:  
 It's not uncommon for the phone company to monitor the operators and how they perform by doing spot check monitoring of calls.
@@ -4594,7 +4594,16 @@ No, I don't. I don't want to get into that. That'll get us in trouble. I know ab
 Oh, oh, right, right. Well, the data encryp...
 
 [02:48:00] Art Bell:  
-No, no. Call us toll free at 1-800-618-8255. I I bleeped that out, Captain.
+No, no.
+
+[02:48:01] Unknown Speaker 6:  
+Call us toll free at 1-800-618-8255.
+
+[02:48:07] John Draper:  
+...stuff.
+
+[02:48:08] Art Bell:  
+I I bleeped that out, Captain.
 
 [02:48:09] John Draper:  
 I'm sorry. You're talking about HBO stuff.
@@ -4827,7 +4836,7 @@ Huh?
 [02:55:52] John Draper:  
 In other words, social engineering. You know, calling the switching office and say, "Hey, I got a box on this phone line. Do you have the phone number?" Say, "Let me go check."
 
-[02:56:01] Unknown Speaker 10:  
+[02:56:01] Unknown Speaker 7:  
 Ah.
 
 [02:56:02] Art Bell:  
