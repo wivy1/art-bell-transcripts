@@ -136,7 +136,7 @@ Yeah, and it's going to be interesting as we continue to move into the spring. R
 Good Lord!
 
 [00:14:42] Linda Moulton Howe:  
-One reef experienced a death rate of 62%. It means more than half the coral is dead. Dr. Porter said that quote: "Nearly all of the killing pathogens are new to science. Corals are like the canary in the mine. They are telling us that the water where they live is becoming suboptimal for their existence. We don't know if what we are seeing is a natural cycle or if it is being caused by what human beings are doing to the planet. " Unquote.
+One reef experienced a death rate of 62%. It means more than half the coral is dead. Dr. Porter said that quote: "Nearly all of the killing pathogens are new to science. Corals are like the canary in the mine. They are telling us that the water where they live is becoming suboptimal for their existence. We don't know if what we are seeing is a natural cycle or if it is being caused by what human beings are doing to the planet." Unquote.
 
 [00:15:15] Art Bell:  
 Linda, you're also aware, aren't you, of the whale problem in California?

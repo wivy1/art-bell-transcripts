@@ -202,7 +202,7 @@ I do not know what's going on regarding Sarah and Brian Lamb, but tomorrow I wil
 How would you characterize Sarah McClendon's absorption of this information?
 
 [00:16:14] Richard C. Hoagland:  
-You know, I am continually amazed at how darn sharp an 85-year-old lady is, and we're having such fun now because we're kind of throwing little jokes back and forth. She has said flatly that this is the most important story she has ever come across. And because I respect her so highly, I think that speaks reams as to what we have done in terms of the data, and to what we have done in terms of communicating the political importance. And it was really funny last night because I went on for like three hours in this meeting that she had set up at the National Press Club, and there were some very interesting events that went down around the meeting, which we'll probably get into after the next commercial. But the bottom line is, she said at the end of the meeting, she says, "Okay, Dick. Now she says, ' Tell us why is this important? Why should I care?'" You know, she's a very bottom line kind of person.
+You know, I am continually amazed at how darn sharp an 85-year-old lady is, and we're having such fun now because we're kind of throwing little jokes back and forth. She has said flatly that this is the most important story she has ever come across. And because I respect her so highly, I think that speaks reams as to what we have done in terms of the data, and to what we have done in terms of communicating the political importance. And it was really funny last night because I went on for like three hours in this meeting that she had set up at the National Press Club, and there were some very interesting events that went down around the meeting, which we'll probably get into after the next commercial. But the bottom line is, she said at the end of the meeting, she says, "Okay, Dick. Now she says, 'Tell us why is this important? Why should I care?'" You know, she's a very bottom line kind of person.
 
 [00:17:03] Art Bell:  
 Sure.
@@ -483,7 +483,7 @@ That's why we have experts. That's why we had a panel there at the press club of
 Yes.
 
 [00:36:15] Richard C. Hoagland:  
-And basically said to a man and a woman, " This is important. We've given this four years of study in various venues over a long period of time. We've looked at them in the raw form. We looked at them in the computerized form. We have followed the progress of this research. We have seen it deepen and broaden and get more serious. And we now believe, with our collective wisdom, that there's something here that demands attention.” The idea that anybody can come in yesterday and look at these and make a snap decision.
+And basically said to a man and a woman, "This is important. We've given this four years of study in various venues over a long period of time. We've looked at them in the raw form. We looked at them in the computerized form. We have followed the progress of this research. We have seen it deepen and broaden and get more serious. And we now believe, with our collective wisdom, that there's something here that demands attention.” The idea that anybody can come in yesterday and look at these and make a snap decision.
 
 [00:36:46] Art Bell:  
 Sure,
@@ -962,7 +962,7 @@ Okay, thanks. I was sort of disturbed and really surprised at NPR today because 
 Yes.
 
 [01:18:15] Caller 8 (Steve):  
-And the interviewer was really sort of he asked him sort of in a clownish way, you know, about it, and Buzz Aldrin said, "Absolutely not! It's ridiculous." And he said, "The interviewer said, ' That thanks you, you know, saved my career.'" Yeah.
+And the interviewer was really sort of he asked him sort of in a clownish way, you know, about it, and Buzz Aldrin said, "Absolutely not! It's ridiculous." And he said, "The interviewer said, 'That thanks you, you know, saved my career.'" Yeah.
 
 [01:18:35] Art Bell:  
 You mean his career was threatened by his comedy routine?

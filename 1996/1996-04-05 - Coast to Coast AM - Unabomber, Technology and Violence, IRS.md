@@ -385,7 +385,7 @@ Food.
 Yeah.
 
 [00:37:20] Art Bell:  
-No, I've become rather possessive of my hand, and it's healing now, and I have no desire to send it through another cycle. So I'm letting, I'm going to let Comet come to me, and he slowly is venturing forth. It is the most amazing thing that you've ever seen in your whole life. Watching a completely wild animal begin to say to himself, " eternal food. What an interesting concept. Eternal water. Eternal soft places to sleep. perhaps this will be all right. You know, from that first, I'll kill anybody who gets in my way. Kind of reaction.
+No, I've become rather possessive of my hand, and it's healing now, and I have no desire to send it through another cycle. So I'm letting, I'm going to let Comet come to me, and he slowly is venturing forth. It is the most amazing thing that you've ever seen in your whole life. Watching a completely wild animal begin to say to himself, "eternal food. What an interesting concept. Eternal water. Eternal soft places to sleep. perhaps this will be all right. You know, from that first, I'll kill anybody who gets in my way. Kind of reaction.
 
 [00:38:07] Caller 7 (Dan):  
 Sure. Yeah, it's really neat to see that happen. And I, I'm, you're to be commended for doing that and putting up with all the, you know, the pain that goes with it.

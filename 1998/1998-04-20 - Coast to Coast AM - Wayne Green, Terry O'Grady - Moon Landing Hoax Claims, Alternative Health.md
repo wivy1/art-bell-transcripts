@@ -935,7 +935,7 @@ Well, they're made up of us, but us also includes Radovan Karadzic and a lot of 
 Yeah, I know. All right. Well, that's us. That's us. All right. Well, you said something that really did kind of blow me away before the top of the hour. You said you believed in reincarnation. You have hypnotized people and taken them to prior lives.
 
 [00:48:02] Wayne Green:  
-One of the things that I'm going to send you is my guide to books that you're absolutely crazy if you don't read. And there's a couple in there on reincarnation and past lives and so forth. And I think that you'll find. And I review these books in there. These are not books that I sell. These are books that I've read, and I say, " Gee,
+One of the things that I'm going to send you is my guide to books that you're absolutely crazy if you don't read. And there's a couple in there on reincarnation and past lives and so forth. And I think that you'll find. And I review these books in there. These are not books that I sell. These are books that I've read, and I say, "Gee,
 
 [00:48:24] Art Bell:  
 You just recommend them.

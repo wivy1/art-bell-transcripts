@@ -997,7 +997,7 @@ More governors come and go, leaving unceremoniously.
 I know.
 
 [01:09:39] Richard C. Hoagland:  
-And the Secretary of State sliding into the governorship. So in essence, this is really, guys and gals, an election for possibly the next governor of the state of Arizona. Now, can you imagine a person with Frances Barwood's integrity and mettle and strength of character and determination to serve, being in a position of being governor of one of the 50 states and being able to say to the federal government, " You open the files. You tell me why we're doing this and this and this. Why you're flying over our seventh largest city in the United States, et cetera, et cetera.
+And the Secretary of State sliding into the governorship. So in essence, this is really, guys and gals, an election for possibly the next governor of the state of Arizona. Now, can you imagine a person with Frances Barwood's integrity and mettle and strength of character and determination to serve, being in a position of being governor of one of the 50 states and being able to say to the federal government, "You open the files. You tell me why we're doing this and this and this. Why you're flying over our seventh largest city in the United States, et cetera, et cetera.
 
 [01:10:13] Art Bell:  
 I know.

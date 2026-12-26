@@ -611,7 +611,7 @@ And the two lieutenants said, " And we were trained by the CIA in America, in Vi
 Figures.
 
 [01:09:47] Craig Winn:  
-And when I came back and was debriefed by the CIA, they said, " Yes, in fact, we did supply the the guns. We supplied them on orders from Bill Clinton, following the Oslo Accords. Yasser Arafat said, ' I'm going to need a police department to be able to hunt down the the terrorists and do my job.'
+And when I came back and was debriefed by the CIA, they said, " Yes, in fact, we did supply the the guns. We supplied them on orders from Bill Clinton, following the Oslo Accords. Yasser Arafat said, 'I'm going to need a police department to be able to hunt down the the terrorists and do my job.'
 
 [01:10:04] Art Bell:  
 That's true.

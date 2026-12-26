@@ -686,7 +686,7 @@ Aren't you curious why some of these people who know exactly what you did and wh
 I have no knowledge of that. I don't know who, how the selection came, who invited the media that were there. I don't know what the criteria. You know, I have no knowledge.
 
 [01:29:32] Jaime Shandera:  
-Well, you know, there's another little factor that that sneaks its ugly head in here, and that is that some of the people that talked to Bond have determined, to their own guesswork and ambiguous nature of questions, that Bond actually wrote the cover story that appeared in the paper with the pictures. Ah. Now there are certain researchers that say that Bond indeed, that General Ramey said to Bond, " Oh, this is balsa wood and aluminum foil and burned rubber. Now Bond never said that, and Ramey never said that to him. That was part of the cover story that came out on the ninth.
+Well, you know, there's another little factor that that sneaks its ugly head in here, and that is that some of the people that talked to Bond have determined, to their own guesswork and ambiguous nature of questions, that Bond actually wrote the cover story that appeared in the paper with the pictures. Ah. Now there are certain researchers that say that Bond indeed, that General Ramey said to Bond, "Oh, this is balsa wood and aluminum foil and burned rubber. Now Bond never said that, and Ramey never said that to him. That was part of the cover story that came out on the ninth.
 
 [01:30:09] Art Bell:  
 Yes, and just prior to the end of the hour, Doctor Johnson said that he believed that General Ramey would have resigned rather than have his picture taken with a weather balloon. Correct, Doctor?

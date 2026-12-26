@@ -1615,7 +1615,7 @@ And that's where my wife would get up there and do her channeling. But we had a 
 Okay.
 
 [02:00:35] Rodney:  
-Trying to block off any exit. Well, that didn't work," she said. " That he exited through a upper corner of the room.
+Trying to block off any exit. Well, that didn't work," she said. "That he exited through a upper corner of the room.
 
 [02:00:44] Art Bell:  
 In other words, you didn't have it all covered,

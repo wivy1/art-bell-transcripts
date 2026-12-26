@@ -2517,7 +2517,7 @@ Yeah, Roswell case closed. Ha ha.
 Exactly. When they said case closed, it was just.
 
 [02:45:20] Art Bell:  
-Well, the part that got me was where he talked about the missing six years, the six years difference between the film he had and 1947, and he said, " Well, I
+Well, the part that got me was where he talked about the missing six years, the six years difference between the film he had and 1947, and he said, "Well, I
 
 [02:45:29] Caller 36 (Super):  
 You know

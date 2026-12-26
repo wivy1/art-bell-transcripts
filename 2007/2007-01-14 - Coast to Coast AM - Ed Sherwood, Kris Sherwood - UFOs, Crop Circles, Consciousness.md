@@ -262,7 +262,7 @@ Hi, Art. How are you?
 Very well.
 
 [00:34:30] Caller 8 (Tiffany):  
-Good. Hey, my question, and I don't know if it kind of sounds stupid, but I've been seeing a lot of like the `Ready.gov` ads with like Bill Clinton and President Bush, and they don't tell you what you're supposed to be getting ready for. But not only that, I see it all around me, like preparedness things and like 24-hour kits. All the churches in my area have these signs up saying like " Be Survivor" or " Learn Come Here on Sunday to Learn How to Survive." And then the weirdest thing is my 12-year-old daughter tells me the other night that she had a dream that the world ended, and I didn't tell her that all the other signs I'd been seeing, but it's just one more thing. I'm like, oh my gosh, what is going on? I just feel like an impending something impending that maybe we're just being kind of conditioned to prepare for, but not really told what we're preparing for.
+Good. Hey, my question, and I don't know if it kind of sounds stupid, but I've been seeing a lot of like the `Ready.gov` ads with like Bill Clinton and President Bush, and they don't tell you what you're supposed to be getting ready for. But not only that, I see it all around me, like preparedness things and like 24-hour kits. All the churches in my area have these signs up saying like "Be Survivor" or "Learn Come Here on Sunday to Learn How to Survive." And then the weirdest thing is my 12-year-old daughter tells me the other night that she had a dream that the world ended, and I didn't tell her that all the other signs I'd been seeing, but it's just one more thing. I'm like, oh my gosh, what is going on? I just feel like an impending something impending that maybe we're just being kind of conditioned to prepare for, but not really told what we're preparing for.
 
 [00:35:28] Art Bell:  
 Well, you began the conversation by saying ads with our president and President Clinton. Is that correct?
@@ -292,7 +292,7 @@ I feel that way. Maybe it's the other signs that I see in addition to just that.
 All right.
 
 [00:36:26] Art Bell:  
-You know what? I'm on that website right now. It's ready. There's a little check mark there, and it says "Prepare, Plan, Stay Informed." Then it says " Important News Update: New Resolve to be ready in 2007 banners for downloading. Ready. Learn how you and your family can be prepared for emergencies. `www.ready.gov`. You're right. So don't really
+You know what? I'm on that website right now. It's ready. There's a little check mark there, and it says "Prepare, Plan, Stay Informed." Then it says "Important News Update: New Resolve to be ready in 2007 banners for downloading. Ready. Learn how you and your family can be prepared for emergencies. `www.ready.gov`. You're right. So don't really
 
 [00:36:52] Caller 8 (Tiffany):  
 Tell you too much, or

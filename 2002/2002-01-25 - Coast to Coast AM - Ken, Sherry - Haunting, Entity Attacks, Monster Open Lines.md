@@ -863,7 +863,7 @@ Try and calm ourselves down. My kids were at my folks' for the weekend, and so w
 She's in the basement.
 
 [00:49:26] Ken:  
-She's in the basement in that room with a shovel and a flashlight, going, " I'm going to get you.
+She's in the basement in that room with a shovel and a flashlight, going, "I'm going to get you.
 
 [00:49:31] Art Bell:  
 Oh my God!
@@ -1780,7 +1780,7 @@ Where are you now? Right now, I'm in Syracuse, New York.
 Syracuse. So you were out there on vacation or something, or what?
 
 [01:36:58] Caller 5 (Jason):  
-I went to college there for a whole semester there. I see. In in Mesa, and we had gone camping that weekend, and the weekend before we went out there to swim in Canyon Lake, and and we were like, " Well, let's go back camping and watch the sun come up, " because out there you can see all the stars and stuff.
+I went to college there for a whole semester there. I see. In in Mesa, and we had gone camping that weekend, and the weekend before we went out there to swim in Canyon Lake, and and we were like, "Well, let's go back camping and watch the sun come up," because out there you can see all the stars and stuff.
 
 [01:37:13] Art Bell:  
 Oh yes,
@@ -2134,7 +2134,7 @@ Yeah, I was in my car. I drive a Nissan.
 All right.
 
 [01:52:09] Caller 8 (Jay):  
-And I had just come around the corner, and there was a rig off to the side of the road. You know, when I drove by him, and he was just sitting there. And when I drove by him, he blew his truck horn. It, you know, which I thought was kind of strange. So I looked back, and I just saw him, like, you know, just brr, and he made the sound. And I looked around, and I'm like, " Oh, this is weird. I don't know what he's doing, you know. And I had I looked ahead, and all of a sudden, in the middle of the road was a. I just saw the black outline of it, and it looked just like the thing that I forget his name. That guy had found a UFO when I think it was Washington, and the alien attacked him.
+And I had just come around the corner, and there was a rig off to the side of the road. You know, when I drove by him, and he was just sitting there. And when I drove by him, he blew his truck horn. It, you know, which I thought was kind of strange. So I looked back, and I just saw him, like, you know, just brr, and he made the sound. And I looked around, and I'm like, "Oh, this is weird. I don't know what he's doing, you know. And I had I looked ahead, and all of a sudden, in the middle of the road was a. I just saw the black outline of it, and it looked just like the thing that I forget his name. That guy had found a UFO when I think it was Washington, and the alien attacked him.
 
 [01:52:45] Art Bell:  
 Ah, Doctor Reed.

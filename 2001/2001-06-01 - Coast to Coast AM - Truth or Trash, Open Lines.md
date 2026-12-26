@@ -493,7 +493,7 @@ I was stationed at Altus Air Force Base, working there as a firefighter in the A
 Okay.
 
 [00:36:19] Caller 11:  
-At this point, we're all kind of looking at each other, going, ' Okay. This guy knows this stuff beforehand.' Anyway, so he says, ' When you get this call, if you get this call, and you go there, you're going to find that the ship or the craft does not look normal. But don't worry, there will be human pilots. So go ahead and perform a normal rescue. Oh, by the way, you're not allowed to tell anybody about this.
+At this point, we're all kind of looking at each other, going, 'Okay. This guy knows this stuff beforehand.' Anyway, so he says, 'When you get this call, if you get this call, and you go there, you're going to find that the ship or the craft does not look normal. But don't worry, there will be human pilots. So go ahead and perform a normal rescue. Oh, by the way, you're not allowed to tell anybody about this.
 
 [00:36:51] Art Bell:  
 Oh, by the way,

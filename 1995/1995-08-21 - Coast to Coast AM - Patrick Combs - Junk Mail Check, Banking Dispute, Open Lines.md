@@ -993,7 +993,7 @@ Yes.
 Oh my.
 
 [01:21:49] Patrick Combs:  
-Do you know what the last conversation I had with the bank was? Was like this. It took every ounce of hardest phone call I've ever made in my life, and I called them and I said, "It was the day I was. They expected me to return the money, and I said, ' I'm not going to give the money back unless we reach a different agreement because I know that I gained a legal right to that money, and I am upset because of the way that I've been treated in this situation. And and what I asked him for, and he was in complete agreement to get it get it for me, was a letter, an official letter from the bank, and some new ATM cards.
+Do you know what the last conversation I had with the bank was? Was like this. It took every ounce of hardest phone call I've ever made in my life, and I called them and I said, "It was the day I was. They expected me to return the money, and I said, 'I'm not going to give the money back unless we reach a different agreement because I know that I gained a legal right to that money, and I am upset because of the way that I've been treated in this situation. And and what I asked him for, and he was in complete agreement to get it get it for me, was a letter, an official letter from the bank, and some new ATM cards.
 
 [01:22:24] Art Bell:  
 And in other words, you wanted your account restored.

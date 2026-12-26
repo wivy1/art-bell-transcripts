@@ -1135,7 +1135,7 @@ Yes.
 Oh, hi. Listen, I was really confused by the lady that committed suicide, and even though she met her family, she chose to come back.
 
 [02:10:23] Janis Amatuzio:  
-Yes, she chose to come back. And let me tell you the rest of the story. I'm sorry, I forgot that. She said, "I came back. It took me six months to heal. I divorced my husband. I've straightened out my life," and she had become a counselor now. And she said, ' I had the opportunity now to take care of myself.' And she said, ' Remember, a lifetime is a phenomenal gift.' So she had seen,
+Yes, she chose to come back. And let me tell you the rest of the story. I'm sorry, I forgot that. She said, "I came back. It took me six months to heal. I divorced my husband. I've straightened out my life," and she had become a counselor now. And she said, 'I had the opportunity now to take care of myself.' And she said, 'Remember, a lifetime is a phenomenal gift.' So she had seen,
 
 [02:10:53] Caller 13:  
 But if she had stayed on the other side, she would have been with your family?

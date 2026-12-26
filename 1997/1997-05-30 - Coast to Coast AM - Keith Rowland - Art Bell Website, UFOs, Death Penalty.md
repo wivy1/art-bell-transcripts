@@ -632,7 +632,7 @@ No, I didn't tell anybody what I was going to do, so I could pull one on you too
 Was right after Heaven's Gate.
 
 [00:44:13] Keith Rowland:  
-Yes, it said, " Quote: The Art Bell website `www.artbell.com` has been removed pending an investigation initiated by the San Diego field office commander John Wasajoke. Lead special agents are conducting the investigation as fast as possible into the connections to the Heaven's Gate suicide case. We will return the website into operation after determination of the amount of involvement of the parties who operate this website and the material presented. If you have any information pertaining to the involvement of the website operators and the Heaven's Gate membership, please contact Special Agent Ms. May I pull your leg at our San Diego field office? And for more information on this case and others, see our website. And I gave that address. I gave the address of the San Diego FBI building. And then at the bottom, I said, ' P.S. If you're still with us, you may happy to know that this is really a joke, and you can click here to visit the real home page.
+Yes, it said, "Quote: The Art Bell website `www.artbell.com` has been removed pending an investigation initiated by the San Diego field office commander John Wasajoke. Lead special agents are conducting the investigation as fast as possible into the connections to the Heaven's Gate suicide case. We will return the website into operation after determination of the amount of involvement of the parties who operate this website and the material presented. If you have any information pertaining to the involvement of the website operators and the Heaven's Gate membership, please contact Special Agent Ms. May I pull your leg at our San Diego field office? And for more information on this case and others, see our website. And I gave that address. I gave the address of the San Diego FBI building. And then at the bottom, I said, 'P.S. If you're still with us, you may happy to know that this is really a joke, and you can click here to visit the real home page.
 
 [00:45:06] Art Bell:  
 Now, having said all of that, Keith, even so, when I saw it with all the names in there and with the even the disclaimer at the bottom, I still just about had a heart attack, and I can tell you, so did a lot of my audience, because of course you only sort of you quickly read something, no doubt something you were depending on, and you get shocked, and it worked very well indeed, and I had hundreds of messages. Yes,
@@ -3485,7 +3485,7 @@ I have two quick sides.
 It's got to be quick because the program is ending.
 
 [03:17:10] Caller 77:  
-Santa Claus. At least the kids still have to say " Mommy, daddy, presents, and so forth. Uncle Sam, they turn into jackbooted men in black with injections, helicopters, and tanks.
+Santa Claus. At least the kids still have to say "Mommy, daddy, presents, and so forth. Uncle Sam, they turn into jackbooted men in black with injections, helicopters, and tanks.
 
 [03:17:27] Art Bell:  
 You're my kind of gal. Tell everybody good night.

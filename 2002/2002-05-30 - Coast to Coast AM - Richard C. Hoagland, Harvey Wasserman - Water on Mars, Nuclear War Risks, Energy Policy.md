@@ -68,7 +68,7 @@ Precisely.
 They're not going to comment.
 
 [00:08:44] Richard C. Hoagland:  
-They avoided everybody who would ask them a hard question, such as, " What does this now do for the chances of life? What does it do for the chances of intelligence? What about Arthur's bushes and all the other evidence? What about a man mission? What about the economics? What about the timetable? Yes. All of these they duck. Now remember, on what was it? Three nights ago, two nights ago, you and I sat here on the air in front of our dear 20 million people.
+They avoided everybody who would ask them a hard question, such as, "What does this now do for the chances of life? What does it do for the chances of intelligence? What about Arthur's bushes and all the other evidence? What about a man mission? What about the economics? What about the timetable? Yes. All of these they duck. Now remember, on what was it? Three nights ago, two nights ago, you and I sat here on the air in front of our dear 20 million people.
 
 [00:09:10] Art Bell:  
 Yes.

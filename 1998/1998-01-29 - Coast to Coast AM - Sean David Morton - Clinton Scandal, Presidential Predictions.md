@@ -1113,7 +1113,7 @@ He's getting active again,
 And oh, that's great.
 
 [02:02:38] Art Bell:  
-You know what he said? He said, "He said, Art, I talked to Bob Lazar, and I pointed all these things out on the moon that I'm seeing that I've documented, and Lazar said, ' Look, if there's stuff up there on the moon, the stuff you show you've got there, I'll kill myself.' And he wrote that down on piece of paper. Lazar did, and then he went and did research, and he found a whole bunch of stuff on the moon. Came back to John. Said, "Look, look what I've got." Of course, John said, "Well, then you've got to kill yourself." And Lazar said, "No, that's the stuff you found on the moon. This is the stuff I found on the moon."
+You know what he said? He said, "He said, Art, I talked to Bob Lazar, and I pointed all these things out on the moon that I'm seeing that I've documented, and Lazar said, 'Look, if there's stuff up there on the moon, the stuff you show you've got there, I'll kill myself.' And he wrote that down on piece of paper. Lazar did, and then he went and did research, and he found a whole bunch of stuff on the moon. Came back to John. Said, "Look, look what I've got." Of course, John said, "Well, then you've got to kill yourself." And Lazar said, "No, that's the stuff you found on the moon. This is the stuff I found on the moon."
 
 [02:03:11] Sean David Morton:  
 There's so much stuff up there; it's not even funny. I'm just I'm glad John's active again because he's one of the great grand old men of this entire field, and everybody owes him a debt.

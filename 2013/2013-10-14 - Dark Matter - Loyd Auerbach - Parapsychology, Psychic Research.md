@@ -1729,7 +1729,7 @@ Anyways, yeah, me and my dad would drive the Blue Diamond Highway every night an
 Right, right.
 
 [02:38:18] Caller 4 (Ali):  
-Right. When I was about 15 years old, I kept telling my mom, "I don't feel like I belong here. I don't feel like I belong in this era. I feel like I'm supposed to be born at a different time." And she goes, "That is so funny that you said that because when you were young, you used to talk about the things you did when you were an adult." Like when I was really little, she would say, ' You would come to me and say, when I was 35, I rode a motorcycle from California to New York.'
+Right. When I was about 15 years old, I kept telling my mom, "I don't feel like I belong here. I don't feel like I belong in this era. I feel like I'm supposed to be born at a different time." And she goes, "That is so funny that you said that because when you were young, you used to talk about the things you did when you were an adult." Like when I was really little, she would say, 'You would come to me and say, when I was 35, I rode a motorcycle from California to New York.'
 
 [02:38:53] Art Bell:  
 Oh my,

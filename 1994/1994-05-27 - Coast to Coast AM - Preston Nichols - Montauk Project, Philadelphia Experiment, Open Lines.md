@@ -1129,7 +1129,7 @@ Well,
 I guess.
 
 [00:55:21] Art Bell:  
-Also, you remember the old Preston. You remember the old expression: " Once they've seen something or another, Paree, how you going to keep them down on the farm? Once they've experimented with mind control or imagine, or know they can control minds. How are you ever going to stop them?
+Also, you remember the old Preston. You remember the old expression: "Once they've seen something or another, Paree, how you going to keep them down on the farm? Once they've experimented with mind control or imagine, or know they can control minds. How are you ever going to stop them?
 
 [00:55:34] Preston Nichols:  
 Only way I can see stopping them is get the population aware enough that it just doesn't work.

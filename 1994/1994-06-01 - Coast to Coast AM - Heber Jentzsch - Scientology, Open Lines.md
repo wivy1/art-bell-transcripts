@@ -42,7 +42,7 @@ In fact, on October the 1st in 1993, the Church of Scientology has got full reco
 Why did you have that war, Reverend? I mean, what was the contention of the IRS?
 
 [00:04:26] Heber Jentzsch:  
-Well, it was interesting. We had gotten into a long-term battle based on the fact that in 1950, 21 days after Mr. Hubbard wrote the book "Dianetics: Modern Science of Mental Health," the American Money Association, better known probably as the American Medical Association, along with the American Psychiatric Association, got together and issued papers and letters to each other at first, saying, " I don't know what this is, but we don't like it. Let's get rid of it."
+Well, it was interesting. We had gotten into a long-term battle based on the fact that in 1950, 21 days after Mr. Hubbard wrote the book "Dianetics: Modern Science of Mental Health," the American Money Association, better known probably as the American Medical Association, along with the American Psychiatric Association, got together and issued papers and letters to each other at first, saying, "I don't know what this is, but we don't like it. Let's get rid of it."
 
 They felt that if psychosomatic illnesses could be resolved, in which they could by the man in the street who had now, for the first time, workable technology which dealt with the mind, it would encroach upon a very lucrative area of their control.
 
@@ -2972,7 +2972,7 @@ And they're telling people to be very careful. My
 Another cluster? Huh?
 
 [02:59:50] Caller 38 (Marie):  
-Yeah. My daughter had just four days ago. Her roommate has a little boy, and she was going to expose him to the measles, chickenpox, and I told her, " No, don't.
+Yeah. My daughter had just four days ago. Her roommate has a little boy, and she was going to expose him to the measles, chickenpox, and I told her, "No, don't.
 
 [03:00:00] Art Bell:  
 No, I wouldn't choose this. Boy, Oh, boy, that's really something.

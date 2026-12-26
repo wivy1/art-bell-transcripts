@@ -906,7 +906,7 @@ I'd like to close by saying something that was said before this country was even
 All right.
 
 [01:12:22] Caller 8 (Bob):  
-Okay. And this was a statement: " The poorest man may, in his cottage, bid defiance to all the forces of the crown. It may be frail; its roof may shake, the wind may blow through it, the storm may enter, the rain may enter, but the king of England may not enter. All his forces dare not cross the threshold of the ruined tenement. We have rights. These rights come from God. They aren't granted by the government. As soon as we give the government supreme authority in this country, then they will tell us what rights we have and don't have. But as long as God rules this country, our rights come from God, and the government is subservient to us.
+Okay. And this was a statement: "The poorest man may, in his cottage, bid defiance to all the forces of the crown. It may be frail; its roof may shake, the wind may blow through it, the storm may enter, the rain may enter, but the king of England may not enter. All his forces dare not cross the threshold of the ruined tenement. We have rights. These rights come from God. They aren't granted by the government. As soon as we give the government supreme authority in this country, then they will tell us what rights we have and don't have. But as long as God rules this country, our rights come from God, and the government is subservient to us.
 
 [01:13:03] Caller 9 (Steve):  
 God helps those who help themselves too, and people who help themselves establish a system of rules so that chaos does not abound, and that our personal safety and our the integrity of this country does not be compromised. The way the three men will surely compromise it if this president holds true and other people follow their lead backwards into chaos.
@@ -1496,7 +1496,7 @@ And the one two days ago that wasn't the one.
 Okay.
 
 [01:45:07] Caller 19 (Janey):  
-Okay. The other thing is two nights ago, about eleven thirty. It's been raining all day. I remembered my new aviaria birds outside, and I wanted to go out and check on them. It's about eleven thirty at night, dark, cold, rainy, and I hear something rattling in the bushes. So I'm not afraid, and I just say, "Who's out there?" And I start going out to see what's in the bushes, and and I'm going, " Show yourself or get out of here. And all of a sudden, I remembered you talking about sending somebody into the woods, and I started laughing so hard I practically sat down in the mud.
+Okay. The other thing is two nights ago, about eleven thirty. It's been raining all day. I remembered my new aviaria birds outside, and I wanted to go out and check on them. It's about eleven thirty at night, dark, cold, rainy, and I hear something rattling in the bushes. So I'm not afraid, and I just say, "Who's out there?" And I start going out to see what's in the bushes, and and I'm going, "Show yourself or get out of here. And all of a sudden, I remembered you talking about sending somebody into the woods, and I started laughing so hard I practically sat down in the mud.
 
 [01:45:46] Art Bell:  
 You mean the inevitable woman in a low-cut blouse?

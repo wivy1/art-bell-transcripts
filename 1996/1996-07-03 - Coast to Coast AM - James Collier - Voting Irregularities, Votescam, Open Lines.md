@@ -413,7 +413,7 @@ There's no statute on fraud, and even if there had been a two-year statute on th
 All right. So you were well within, or not well within, but barely within whatever limit there would have been had there been a two-year limit. Right,
 
 [00:26:38] James Collier:  
-But there is none on fraud. But anyway, she, Alice, eventually writes an affidavit saying that he told her to do her duty, and she says to him, "This is what he's willing to admit, but more happened than this. That she said, ' Ellis, if I do this, it'll bring down everybody in Dade County. I'm going to do it, but she didn't do it, and that's why she's in the Justice Department now, protecting vote rigging across the country.
+But there is none on fraud. But anyway, she, Alice, eventually writes an affidavit saying that he told her to do her duty, and she says to him, "This is what he's willing to admit, but more happened than this. That she said, 'Ellis, if I do this, it'll bring down everybody in Dade County. I'm going to do it, but she didn't do it, and that's why she's in the Justice Department now, protecting vote rigging across the country.
 
 [00:27:09] Art Bell:  
 All right. Now, you say that the same kind of machines that you just talked about are in 30% of the precincts across America.
@@ -422,7 +422,7 @@ All right. Now, you say that the same kind of machines that you just talked abou
 Right. There's a woman in Waterloo, Iowa, who read the book, and then she had a public access TV show there, and she was on the school board, and she went to the election supervisor there and said, "I want to look in the back of the machines and see what's on those printomatic that piece of paper in there." And he said, "When hell freezes over." And the Waterloo, Iowa Courier vilified her, and and told everybody in editorials, "Don't read Votescam. It's not true. Don't read it." And I called up the guys over there, the head editorial writer and Eric Wolson, and I had a long talk with him and explained just like I'm explaining to you. And he'd read the book and all that. And I said, "You know, this is wrong what you're doing." And he says, "I know, but I'll never get the other guys on the board to to allow you a rebuttal."
 
 [00:28:11] Art Bell:  
-Well, in every in every case, you've got a candidate, an incumbent, usually, and you've got a challenger at least. Now, when a vote comes out a certain way, you would think if there was vote fraud, and with your material out there, the guy who lost would be inclined to say, " look, look at Collier's material. They did. It was it was stolen from me.
+Well, in every in every case, you've got a candidate, an incumbent, usually, and you've got a challenger at least. Now, when a vote comes out a certain way, you would think if there was vote fraud, and with your material out there, the guy who lost would be inclined to say, "look, look at Collier's material. They did. It was it was stolen from me.
 
 [00:28:34] James Collier:  
 Right, that's happening.

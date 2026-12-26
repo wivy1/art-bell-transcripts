@@ -2206,7 +2206,7 @@ All right. And group that designed that flag is based in the Arctic. By the way,
 You have, me? Did you said the Mars flag?
 
 [02:54:09] Caller 5 (Dave):  
-The title of the article was " Mars Flag Unfurled in Space," and that was that was the last shuttle mission. Remember, every
+The title of the article was "Mars Flag Unfurled in Space," and that was that was the last shuttle mission. Remember, every
 
 [02:54:17] Richard C. Hoagland:  
 Yeah, no, our this is very true. There is an official Mars flag for the first man Mars mission that was flown quietly with both end fair on the last shuttle mission to repair the Hubble.

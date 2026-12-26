@@ -1416,7 +1416,7 @@ Hi, Art.
 This in Virginia, right?
 
 [01:48:03] Caller 17 (Michael):  
-Yes. This story-we're currently living in Virginia, but the story took place about a haunted home that we purchased in Ohio. And I'm convinced that the house actually picked us because we had spent weeks looking through these little realtor magazines. One evening, my wife said, "At about 2:30 in the morning, she said, ' I found a place.'" I said, "You know, funny, I found a place." She said, "Well, our spot-we'll look at in the morning." So that next morning, we had picked the same house. So, and we missed some of the early clues about you know this house, like the sage on the mantel when we moved in.
+Yes. This story-we're currently living in Virginia, but the story took place about a haunted home that we purchased in Ohio. And I'm convinced that the house actually picked us because we had spent weeks looking through these little realtor magazines. One evening, my wife said, "At about 2:30 in the morning, she said, 'I found a place.'" I said, "You know, funny, I found a place." She said, "Well, our spot-we'll look at in the morning." So that next morning, we had picked the same house. So, and we missed some of the early clues about you know this house, like the sage on the mantel when we moved in.
 
 [01:48:43] Art Bell:  
 Right.

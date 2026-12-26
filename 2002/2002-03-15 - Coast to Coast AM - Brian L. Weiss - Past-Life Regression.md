@@ -1592,7 +1592,7 @@ Well, the thing that kind of scares me is I've had general anesthesia twice for 
 Sure.
 
 [02:22:57] Caller 7 (John):  
-And it was instantaneous. And you would think that during that one day, I've read one place that your you actually brain waves go flat because they put you all the way under. You know, they don't want you to. You know, and it was instantaneous. In other words, they say count one to five, and you're sitting there on four, and then you're fixing to say five, and they say, "Mr. Williams, can you move?" I said, "You know, you want to say, ' Sure, I can move.'" And
+And it was instantaneous. And you would think that during that one day, I've read one place that your you actually brain waves go flat because they put you all the way under. You know, they don't want you to. You know, and it was instantaneous. In other words, they say count one to five, and you're sitting there on four, and then you're fixing to say five, and they say, "Mr. Williams, can you move?" I said, "You know, you want to say, 'Sure, I can move.'" And
 
 [02:23:28] Art Bell:  
 But you can't.

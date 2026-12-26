@@ -1462,7 +1462,7 @@ All right. It was probably oh, 10 years ago. I was married with my first wife, a
 Indeed.
 
 [01:29:22] Jeffrey Long:  
-Oh, it was bizarre. The cashier just saw me staring at these Buffalo nickels, just in silence, and said, ' Well, if you want them, they're a nickel a piece.' And so I still have those Buffalo nickels to this day, as they're a very reminder of how my life was beginning to change.
+Oh, it was bizarre. The cashier just saw me staring at these Buffalo nickels, just in silence, and said, 'Well, if you want them, they're a nickel a piece.' And so I still have those Buffalo nickels to this day, as they're a very reminder of how my life was beginning to change.
 
 [01:29:38] Art Bell:  
 Well, that's what a lot of people would call synchronicity.

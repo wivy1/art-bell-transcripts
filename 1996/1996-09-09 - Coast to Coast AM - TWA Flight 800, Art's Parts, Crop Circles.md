@@ -250,7 +250,7 @@ I have thought from the very beginning that this was probably a missile that bro
 Right.
 
 [00:31:20] Caller 4:  
-He said, " I thoroughly agree." He said, " Aviation Week and Space Technology, which is a magazine that you honestly have heard of, oh
+He said, "I thoroughly agree." He said, "Aviation Week and Space Technology, which is a magazine that you honestly have heard of, oh
 
 [00:31:27] Art Bell:  
 Yes,
@@ -445,7 +445,7 @@ Thank you very much. Take care. Oh, yes, I'm very pleased about that, and and I 
 So you might enjoy a little bit of the real thing. I don't know why. I guess I'm like everybody else. I kind of like this dumb song.
 
 [00:42:45] Art Bell:  
-This is actually the real, the real Macarena, and it is catchy. All right, here's a fax from Montgomery, Alabama. It says, "Hey, Art, a man walks into an antique store and begins looking around. All of a sudden, he spies a huge brass rat in the corner. He falls in love with it instantly. So he takes it to the cashier. The old grizzly cashier says, ' The rat, eh? Yeah, how much?' Replies our friend, ' Well, 5 bucks for the rat, but $200 for the story.' He replies. So the customer obviously says, "Well, I'll just take the rat, forget the story." He leaves the store, his precious brass rat tucked under his arm. Soon, he begins to notice that a few rats are following him. So he walks a few more blocks, and the number of rats behind him is increased. This continues until there are virtually millions and millions of rats behind him. Afraid of this mass following, the man runs to the sea and throws his brass rat in. All of the rats plunged in after it and met their watery, twitching deaths. The man ran back to the antique store. Of course, the old cashier was chuckling to himself. So, do you now want the story? No, the man says. But have you have you got any brass Democrats? East of the Rockies, you're on the air. Hello.
+This is actually the real, the real Macarena, and it is catchy. All right, here's a fax from Montgomery, Alabama. It says, "Hey, Art, a man walks into an antique store and begins looking around. All of a sudden, he spies a huge brass rat in the corner. He falls in love with it instantly. So he takes it to the cashier. The old grizzly cashier says, 'The rat, eh? Yeah, how much?' Replies our friend, 'Well, 5 bucks for the rat, but $200 for the story.' He replies. So the customer obviously says, "Well, I'll just take the rat, forget the story." He leaves the store, his precious brass rat tucked under his arm. Soon, he begins to notice that a few rats are following him. So he walks a few more blocks, and the number of rats behind him is increased. This continues until there are virtually millions and millions of rats behind him. Afraid of this mass following, the man runs to the sea and throws his brass rat in. All of the rats plunged in after it and met their watery, twitching deaths. The man ran back to the antique store. Of course, the old cashier was chuckling to himself. So, do you now want the story? No, the man says. But have you have you got any brass Democrats? East of the Rockies, you're on the air. Hello.
 
 [00:44:27] Caller 7 (Bruce):  
 Hey, how you doing?
@@ -2604,7 +2604,7 @@ Good morning, Mr. Bell. This is a socialist from Kansas City.
 Mmm.
 
 [02:23:48] Caller 32 (Socialist from Kansas City):  
-That's a bunch of crap about Gingrich. They don't malign him. Gingrich comes out when Susan Smith kid's drug died. Of course they, of course they, the left. Of course they, when that baby was cut out of that mother's womb, Gingrich said. " That's the that's a the ideal of the New Deal. You know, he's a master at using words for manipulation.
+That's a bunch of crap about Gingrich. They don't malign him. Gingrich comes out when Susan Smith kid's drug died. Of course they, of course they, the left. Of course they, when that baby was cut out of that mother's womb, Gingrich said. "That's the that's a the ideal of the New Deal. You know, he's a master at using words for manipulation.
 
 [02:24:08] Art Bell:  
 The Democrats have had an attack out on Gingrich since day one. Who you Gingrich

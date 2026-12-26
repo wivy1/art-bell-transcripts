@@ -436,7 +436,7 @@ Yes. In this one blow by blow, two storms back to back. No one disputes the pola
 Oh my!
 
 [00:47:04] Linda Moulton Howe:  
-In December, various scientific reports confirmed that 40% of the Arctic North Pole ice has melted in the past 30 years. That ice melt is diluting some Atlantic Ocean currents, which could end up affecting the North Atlantic Drift, which brings warm water from the tropics to the British Isles. And the strange possibility exists that, in a steadily warming world, Europe could become cooler. The National Oceanic and Atmospheric Administration, known as NOAA, and the United Kingdom Meteorological Office in London recently issued a joint alert about global warming trends, which was reprinted January 6 in USA Today. The official letter states, " Quote: The rapid rate of warming since 1976 of 0.35 degrees Fahrenheit per decade is consistent with the projected rate of warming based on human-induced effects.
+In December, various scientific reports confirmed that 40% of the Arctic North Pole ice has melted in the past 30 years. That ice melt is diluting some Atlantic Ocean currents, which could end up affecting the North Atlantic Drift, which brings warm water from the tropics to the British Isles. And the strange possibility exists that, in a steadily warming world, Europe could become cooler. The National Oceanic and Atmospheric Administration, known as NOAA, and the United Kingdom Meteorological Office in London recently issued a joint alert about global warming trends, which was reprinted January 6 in USA Today. The official letter states, "Quote: The rapid rate of warming since 1976 of 0.35 degrees Fahrenheit per decade is consistent with the projected rate of warming based on human-induced effects.
 
 [00:48:05] Art Bell:  
 Linda, one thing that so many in the audience don't understand, maybe you can make it simple, is why global warming, and they get that fixed in their mind a little bit warmer all the time, ultimately would cause cold. They can't figure that out.
@@ -548,7 +548,7 @@ That's right, exactly. And when Dr. Baker and Mr. Ewins write these, this kind o
 Oh, good. Maybe Matt Lauer will be listening. Let us us continue then with our interview.
 
 [01:03:47] Linda Moulton Howe:  
-Yes, and before the break, I had asked Dr. Baker, "What about the insurance companies? What happens when they start saying to coastal residents, ' We cannot afford to insure anymore'?" Now I'm continuing with Dr. Baker.
+Yes, and before the break, I had asked Dr. Baker, "What about the insurance companies? What happens when they start saying to coastal residents, 'We cannot afford to insure anymore'?" Now I'm continuing with Dr. Baker.
 
 [01:04:06] James Baker (recording):  
 Question: That the insurance companies are very concerned. The losses due to weather-related disasters have been rapidly rising. You have more people living on the coast. We've got more expensive homes, and so this is something where the insurance companies are vulnerable. They have been helping us in terms of doing research and trying to understand the systems and trying to improve our forecast. This is a segment of industry that is very concerned, the insurance company is a very important part of our economic stability in the United States, and they're being listened to.
@@ -655,7 +655,7 @@ Right, you are listening to an interview with one of our nation's top climatolog
 That's true, especially in the coastal areas. He was focusing on that-that we're going to have huge changes in some parts of the world, such as Bangladesh, where there are millions and millions of people who will be affected. And depending upon what the sea level rise rate is over the next decades, it will affect storm surges coming into coastlines completely around the world.
 
 [01:20:47] Linda Moulton Howe:  
-And I was asking him before the break, " What about humans who have been contributing to global warming, turning around at some point with technology and artificially controlling weather systems of the Earth, and this is continuing with Dr. Tom Wigley, climatologist at NCAR in Boulder.
+And I was asking him before the break, "What about humans who have been contributing to global warming, turning around at some point with technology and artificially controlling weather systems of the Earth, and this is continuing with Dr. Tom Wigley, climatologist at NCAR in Boulder.
 
 [01:21:08] Art Bell:  
 So, can we take control of this? Is the question.
@@ -697,7 +697,7 @@ Yeah.
 To do any sort of scaling exercise, you'd have to look at weather now compared with the weather 100 years ago. So then you say, well, are the winds much stronger now compared with what they were 100 years ago? And the answer is not noticeably. You know, are hurricanes more intense now than they were 100 years ago? And the answer is not noticeably.
 
 [01:23:58] Linda Moulton Howe:  
-And, Art, a sign of the times on January seventh, two thousand, the Waukegan News Sun in Illinois had this headline: "Quote, Nicor buys insurance against warm weather." Nicor is a natural gas company headquartered in West Chicago. The story went on: " Quote, for the first time, Nicor said it has purchased a weather insurance policy designed to protect the company from losses in the event of unusually warm weather. The one-year policy, which became effective January first, will pay Nicor when the weather is more than 6.5% warmer than normal.
+And, Art, a sign of the times on January seventh, two thousand, the Waukegan News Sun in Illinois had this headline: "Quote, Nicor buys insurance against warm weather." Nicor is a natural gas company headquartered in West Chicago. The story went on: "Quote, for the first time, Nicor said it has purchased a weather insurance policy designed to protect the company from losses in the event of unusually warm weather. The one-year policy, which became effective January first, will pay Nicor when the weather is more than 6.5% warmer than normal.
 
 [01:24:39] Art Bell:  
 Wow.

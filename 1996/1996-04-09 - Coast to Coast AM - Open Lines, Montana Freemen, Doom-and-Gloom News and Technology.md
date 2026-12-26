@@ -1204,7 +1204,7 @@ Yeah.
 The Unabomber, yes.
 
 [01:14:27] Caller 16 (Rick):  
-You know, another good thing he could have done is instead of sending bombs, he could have just sent letters that said " boom."
+You know, another good thing he could have done is instead of sending bombs, he could have just sent letters that said "boom."
 
 [01:14:34] Art Bell:  
 Well, he could have. I doubt that it would have engendered the same sort of a response that he's received so far.

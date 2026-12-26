@@ -626,7 +626,7 @@ Yes, indeed, I do. I had to call Social Security this past week on the eighth, i
 Mm-hmm.
 
 [00:34:08] Caller 5 (Carol):  
-And our office in West Palm Beach came on and said this office is closed. And I said, " Mm. So I tried it again, and I had the same deal. On a whim on Monday, I tried it again, and by golly, somebody picked up.
+And our office in West Palm Beach came on and said this office is closed. And I said, "Mm. So I tried it again, and I had the same deal. On a whim on Monday, I tried it again, and by golly, somebody picked up.
 
 [00:34:24] Art Bell:  
 Yes.

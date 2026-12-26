@@ -1066,7 +1066,7 @@ And her mom says, "You can tell the doctor everything." And she said, "Well, I k
 I, I, I.
 
 [01:19:43] Paul Pearsall:  
-How'd she know that? Well, that isn't even the story yet, because then the mother says, ' Go ahead.' I guess this was kind of an insult.
+How'd she know that? Well, that isn't even the story yet, because then the mother says, 'Go ahead.' I guess this was kind of an insult.
 
 [01:19:51] Art Bell:  
 May I ask? May I stop you? And I, are you sure that there would have been no way that she was notified by parents or a physician of the name of her donor?

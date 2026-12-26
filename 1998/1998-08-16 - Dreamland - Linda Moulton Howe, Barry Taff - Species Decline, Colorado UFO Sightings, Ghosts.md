@@ -206,7 +206,7 @@ Right.
 After all these years, do you want to take a fast guess at what it is?
 
 [00:25:38] Linda Moulton Howe:  
-Well, in my work and in this newest book out, " Glimpses of Other Realities, Volume Two: High Strangeness," that's `Amazon.com`, Barnes and Noble, and bookstores, are some of the best military voices discussing not only who or what could be interacting with this planet, but even possibly why.
+Well, in my work and in this newest book out, "Glimpses of Other Realities, Volume Two: High Strangeness," that's `Amazon.com`, Barnes and Noble, and bookstores, are some of the best military voices discussing not only who or what could be interacting with this planet, but even possibly why.
 
 [00:26:01] Art Bell:  
 And all right. So, then summed up, you do believe this is an extraterrestrial presence.

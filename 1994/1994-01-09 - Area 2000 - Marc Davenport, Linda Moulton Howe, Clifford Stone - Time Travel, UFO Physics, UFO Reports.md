@@ -953,7 +953,7 @@ Well, Mr. Sagan is a brilliant man, or Doctor Sagan, I guess it is.
 Yes.
 
 [01:32:01] Marc Davenport:  
-He is a brilliant man. He, as a matter of fact, I credited him in the acknowledgments in my first book, which is called " Dear Mr. President: One Hundred Earth-Saving Letters,"
+He is a brilliant man. He, as a matter of fact, I credited him in the acknowledgments in my first book, which is called "Dear Mr. President: One Hundred Earth-Saving Letters,"
 
 because he was one of the people who convinced the world that we should not use nuclear weapons because of nuclear winter.
 

@@ -840,7 +840,7 @@ At the very end, what did McNamara say? He said, "It we misunderstood. We did no
 Yes.
 
 [01:51:26] Caller 7:  
-That's what he said, and that's what the commander from Vietnam told him was, ' You were wrong. That was not. It was a civil war that we were fighting, just like America fought a civil war.'
+That's what he said, and that's what the commander from Vietnam told him was, 'You were wrong. That was not. It was a civil war that we were fighting, just like America fought a civil war.'
 
 [01:51:38] Art Bell:  
 And in Iraq,

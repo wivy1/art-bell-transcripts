@@ -3417,7 +3417,7 @@ Okay. About 20 years ago, I lived in Raleigh, North Carolina, and I'm a musician
 I'm sure.
 
 [01:57:37] Caller 46 (Ryan):  
-And I'm like, "Okay, well, I gave him a couple of suggestions. I was like, ' Look, man, you know, if you're you know really wanting to do this, we can come up with a way to make it happen. How big do you want to go? And he's like, well, I was thinking 100, 150 feet per character.
+And I'm like, "Okay, well, I gave him a couple of suggestions. I was like, 'Look, man, you know, if you're you know really wanting to do this, we can come up with a way to make it happen. How big do you want to go? And he's like, well, I was thinking 100, 150 feet per character.
 
 [01:57:56] Art Bell:  
 Right.

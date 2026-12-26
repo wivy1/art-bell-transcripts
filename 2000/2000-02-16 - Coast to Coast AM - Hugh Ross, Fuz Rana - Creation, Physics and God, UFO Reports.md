@@ -1154,7 +1154,7 @@ Now, my own father had that kind of experience where his dead father quote came 
 By what manner did he recognize it years later as not benevolent?
 
 [02:09:40] Hugh Ross:  
-Well, I mean, for one thing, there was contradictions. My quote: "Grandfather was saying that he was visiting from the other side, but one of the things he told my father: ' If anybody tells you there's anything like life after death, don't believe him.' Well, I mean, there's an internal contradiction going on there.
+Well, I mean, for one thing, there was contradictions. My quote: "Grandfather was saying that he was visiting from the other side, but one of the things he told my father: 'If anybody tells you there's anything like life after death, don't believe him.' Well, I mean, there's an internal contradiction going on there.
 
 [02:10:02] Art Bell:  
 Many have studied these near-death experiences where people report the typical tunnel and the relatives and the light, the very bright light, and these people have, you know, they have virtually had no life signs at all, and they've had these incredible experiences that seem so similar. Have you investigated these, and what do you make of them?

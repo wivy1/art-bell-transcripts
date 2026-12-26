@@ -413,7 +413,7 @@ I have a lot of respect for Dr. Jacobs.
 Thinks that there's some hybrid program going on, and I tend to agree that maybe this not the word all shouldn't be used because maybe different strokes for different folks.
 
 [00:34:34] Art Bell:  
-Well, what I respect about Dr. Jacobs is he's one of the very few people who has said, with regard to aliens, " Hey, wait a minute! Now, all this warm fuzzy stuff-you know-they may not be our friends, and we don't really know. And you've got to admit, we don't really know what they're doing. And so, I'd say it's even money on whether it's good for us or perhaps not so good for us.
+Well, what I respect about Dr. Jacobs is he's one of the very few people who has said, with regard to aliens, "Hey, wait a minute! Now, all this warm fuzzy stuff-you know-they may not be our friends, and we don't really know. And you've got to admit, we don't really know what they're doing. And so, I'd say it's even money on whether it's good for us or perhaps not so good for us.
 
 [00:34:58] Roger Leir:  
 Yeah, I think you hit the nail on the head, and it just goes back to what I said before. If any one of us claims to have the answers, you better put your fingers in your ears and run because we don't.

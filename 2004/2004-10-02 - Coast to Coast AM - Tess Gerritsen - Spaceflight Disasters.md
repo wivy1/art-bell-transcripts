@@ -561,7 +561,7 @@ And NASA is the ones who want space for all of mankind.
 Yes.
 
 [00:54:18] Tess Gerritsen:  
-Well, I mean, part of it is the tax dollar. They are competing for the same tax dollars. But you're right. There is a different mindset. When you drive into the NASA parking lot in Johnson Space Center, you do see a lot of bumper stickers that talk about " Beam Me Up, Scotty," and you can tell that these are men who grew up loving Star Trek with this grander vision of humankind as one race, as you know, one being.
+Well, I mean, part of it is the tax dollar. They are competing for the same tax dollars. But you're right. There is a different mindset. When you drive into the NASA parking lot in Johnson Space Center, you do see a lot of bumper stickers that talk about "Beam Me Up, Scotty," and you can tell that these are men who grew up loving Star Trek with this grander vision of humankind as one race, as you know, one being.
 
 [00:54:43] Art Bell:  
 Yes.
@@ -1867,7 +1867,7 @@ I did, and you know, after a couple of months after the book came out, I got thi
 Yes.
 
 [02:14:53] Tess Gerritsen:  
-And he said, " Hi, I'm an engineer down here at Johnson Space Center, and I read Gravity, and I just wanted to say you got something wrong,
+And he said, "Hi, I'm an engineer down here at Johnson Space Center, and I read Gravity, and I just wanted to say you got something wrong,
 
 [02:15:00] Art Bell:  
 Oh,

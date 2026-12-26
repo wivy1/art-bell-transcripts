@@ -251,7 +251,7 @@ The guy from the everybody come up. This jeep arrived with all these hard hat of
 Yeah.
 
 [00:18:19] Walt Umenhofer:  
-They said, "Well, come on to our office." I said, "I'm not going to your office. I said, ' I'm going to call the governor.'"
+They said, "Well, come on to our office." I said, "I'm not going to your office. I said, 'I'm going to call the governor.'"
 
 [00:18:24] Art Bell:  
 The governor,
@@ -293,7 +293,7 @@ It's worse. It's worse than it's ever been. You know, right after this happened,
 Really?
 
 [00:19:56] Walt Umenhofer:  
-I was living in Louisville then, and they want to know, you know, if I had any objections to them doing this story on this whale. And I said, I have no objections at all. So the fellow he worked on it. I still have a copy of it somewhere, and he called me. It was midnight in Louisville, and he called me from Eugene, and he said he had just come back from Florence or wherever this George lived. And he says, "I just have to tell you what he said." And I said, "What did he say?" He says, "Well, as typical bureaucrat, he says, ' I didn't use enough powder. He says, ' If I had used more dynamite, there wouldn't have been any big."
+I was living in Louisville then, and they want to know, you know, if I had any objections to them doing this story on this whale. And I said, I have no objections at all. So the fellow he worked on it. I still have a copy of it somewhere, and he called me. It was midnight in Louisville, and he called me from Eugene, and he said he had just come back from Florence or wherever this George lived. And he says, "I just have to tell you what he said." And I said, "What did he say?" He says, "Well, as typical bureaucrat, he says, 'I didn't use enough powder. He says, 'If I had used more dynamite, there wouldn't have been any big."
 
 [00:20:36] Art Bell:  
 All right, it is the bottom of the hour, Walt. Hold on. When we come back, I've got a couple more questions for you, and I've got the Channel Two rendition.

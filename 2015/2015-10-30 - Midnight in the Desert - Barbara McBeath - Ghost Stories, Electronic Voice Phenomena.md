@@ -1130,7 +1130,7 @@ I don't.
 All right. All right. Number eleven.
 
 [01:09:51] Barbara McBeath:  
-You're going to hear Barry and Brendan. This is still at the Rawlins prison. They were walking into the solitary confinement area, and they hear Roger talking in another section of the building. And Brendan asks Roger - you're going to hear Brendan ask Barry, "Who's Roger talking with? You know who's he with?" And Barry responds sarcastically, ' He could be talking to somebody and have nobody with him.' The voice that recorded, it sounds it's upset and it says, "You lose again, coward."
+You're going to hear Barry and Brendan. This is still at the Rawlins prison. They were walking into the solitary confinement area, and they hear Roger talking in another section of the building. And Brendan asks Roger - you're going to hear Brendan ask Barry, "Who's Roger talking with? You know who's he with?" And Barry responds sarcastically, 'He could be talking to somebody and have nobody with him.' The voice that recorded, it sounds it's upset and it says, "You lose again, coward."
 
 [01:10:34] Art Bell:  
 Really? Okay, here we go.
@@ -2210,7 +2210,7 @@ All right. You remember the Stock Exchange Building where the drowning episode t
 Right.
 
 [02:17:04] Barbara McBeath:  
-And you are going to hear. I think it's Brendan. He says, "Okay, this is our second recording from the building. We are now getting ready to leave," and an EVP is recorded here, and it says, ' It's dead.'
+And you are going to hear. I think it's Brendan. He says, "Okay, this is our second recording from the building. We are now getting ready to leave," and an EVP is recorded here, and it says, 'It's dead.'
 
 [02:17:24] Art Bell:  
 It's dead. Okay.
@@ -2369,7 +2369,7 @@ And the woman that was on staff that night, she was showing us around, and she s
 Right?
 
 [02:23:56] Barbara McBeath:  
-And she said - you're going to hear her say, ' This is, yeah, this was the main guy. It's Doctor Edward Woodruff and his wife.' And then this EVP says, ' Very feisty.'
+And she said - you're going to hear her say, 'This is, yeah, this was the main guy. It's Doctor Edward Woodruff and his wife.' And then this EVP says, 'Very feisty.'
 
 [02:24:10] Art Bell:  
 Very feisty, really. Well, that's a new one.

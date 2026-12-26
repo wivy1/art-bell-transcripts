@@ -2585,7 +2585,7 @@ Yeah, yeah, very interesting indeed. In fact, I'm going to be very interested in
 That's a familiar name.
 
 [03:27:23] Caller 20 (Steve):  
-He wrote several books. I think what was one of them, " The Lucidity Dreaming," and what was *Exploring the World of Lucid Dreaming*. And he's the founder of something called the the Lucidity Institute, and they've got newsletters and they do all kinds of scientific research and whatnot. Anyway, if I can get a number or something to you, I heard your message there before about trying to get up guests on and whatnot. I'll try to fax that off to you a contact number or something.
+He wrote several books. I think what was one of them, "The Lucidity Dreaming," and what was *Exploring the World of Lucid Dreaming*. And he's the founder of something called the the Lucidity Institute, and they've got newsletters and they do all kinds of scientific research and whatnot. Anyway, if I can get a number or something to you, I heard your message there before about trying to get up guests on and whatnot. I'll try to fax that off to you a contact number or something.
 
 [03:27:52] Art Bell:  
 By all means, and any any work you can do to get a number for me would be a really big help.

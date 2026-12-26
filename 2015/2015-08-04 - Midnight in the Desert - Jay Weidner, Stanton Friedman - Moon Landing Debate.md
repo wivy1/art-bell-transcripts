@@ -319,7 +319,7 @@ This is true. And I asked him to please, if he could close his eyes and think ab
 Yep.
 
 [00:41:44] Art Bell:  
-And he said, "You know what? It's a funny thing. I don't remember much of it. " And I, it stopped me cold. So that much I can verify. Stanton, had you heard that?
+And he said, "You know what? It's a funny thing. I don't remember much of it." And I, it stopped me cold. So that much I can verify. Stanton, had you heard that?
 
 [00:41:57] Stanton Friedman:  
 I hadn't heard that. As a matter of fact, Edgar wrote the foreword to my book, Flying Saucers and Science, and certainly I don't consider him a liar. Now you're not calling him a liar,

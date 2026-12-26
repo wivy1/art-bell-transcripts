@@ -653,7 +653,7 @@ I know you are. I know you are. Everybody hold tight. This is CBC.
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:09] Art Bell:  
-Here's somebody who sent me email saying, " If the end is coming, of what possible value or interest would an autographed copy of your book be?" It is a point well taken, actually. Except that no man shall know the day, and that includes me. So, you never know. You never know. You can get an autographed copy of The Quickening for however long that value lasts by calling 1-800-864-7991, 1-800-864-7991. Lots of people with a sense of humor out there, David.
+Here's somebody who sent me email saying, "If the end is coming, of what possible value or interest would an autographed copy of your book be?" It is a point well taken, actually. Except that no man shall know the day, and that includes me. So, you never know. You never know. You can get an autographed copy of The Quickening for however long that value lasts by calling 1-800-864-7991, 1-800-864-7991. Lots of people with a sense of humor out there, David.
 
 [01:02:50] David John Oates:  
 That's hilarious.
@@ -2585,7 +2585,7 @@ And there was one that David came up with where he had Courtney Brown saying ver
 Yeah, I remember that one.
 
 [03:17:52] Caller 13 (Daniel):  
-It was in reference to, " I am the attorney who faxed him the urgent demand that he call me immediately and not reveal the name, and I happen to know that I am not a mystic.
+It was in reference to, "I am the attorney who faxed him the urgent demand that he call me immediately and not reveal the name, and I happen to know that I am not a mystic.
 
 [03:18:04] Art Bell:  
 All right. On that note, we're going to have to end it, David. I want to thank you. We're out of time. Thank you. We're governed by the clock. We have no choice. Thank you, my friend.

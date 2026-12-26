@@ -449,7 +449,7 @@ It started off with the UFO Casebook in 1989, and then UFO Crash at Roswell, whi
 All right, I've got a copy of Roswell, the movie. How accurate was it?
 
 [00:40:19] Kevin Randle:  
-What the director said to me was, " Hey, it's a movie. They weren't making a documentary. They were making a film. If they could remain faithful to the truth, they did so, but they invented a interesting framework for the film. Jesse Marcel, the air intelligence officer, trying to piece together this story, which of course didn't happen in real life, but it was a way of bringing that information to the to the forefront. So they they attempted to remain faithful to the film. And if you look quickly, you can actually see me in that film.
+What the director said to me was, "Hey, it's a movie. They weren't making a documentary. They were making a film. If they could remain faithful to the truth, they did so, but they invented a interesting framework for the film. Jesse Marcel, the air intelligence officer, trying to piece together this story, which of course didn't happen in real life, but it was a way of bringing that information to the to the forefront. So they they attempted to remain faithful to the film. And if you look quickly, you can actually see me in that film.
 
 [00:40:54] Art Bell:  
 Oh, you're in there.
@@ -1659,7 +1659,7 @@ I have a short story for you guys, real quick.
 All right.
 
 [02:16:39] Caller 17:  
-A friend of mine went into a local health food store a couple of weeks ago, and he said he saw this lady pull up behind him with Texas license plate. Well, he got out, went inside the store. The lady got out, followed him in, and while my friend was looking around at for whatever he wanted to buy, he heard the lady go up to the cash, the lady at the cash register say, " where's the best place to see aliens? Well, you know, in Roswell, there.
+A friend of mine went into a local health food store a couple of weeks ago, and he said he saw this lady pull up behind him with Texas license plate. Well, he got out, went inside the store. The lady got out, followed him in, and while my friend was looking around at for whatever he wanted to buy, he heard the lady go up to the cash, the lady at the cash register say, "where's the best place to see aliens? Well, you know, in Roswell, there.
 
 [02:17:10] Caller 17:  
 Yeah, yeah. Well, the best place is the concession. Well,

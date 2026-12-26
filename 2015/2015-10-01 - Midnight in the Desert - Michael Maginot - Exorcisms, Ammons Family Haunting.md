@@ -1192,7 +1192,7 @@ Yeah, yeah. So we're we were they were that's why the policemen were doing this.
 I see.
 
 [02:19:44] Michael Maginot:  
-Then the next thing we found was this weight, and it weighed about it was heavy metal, 10 pounds or so. All corroded, been there a long time. Had a little hook like thing at the top. We're trying to figure out what it was, and the thing is that weight to a grandfather's clock, but that house didn't seem like that kind of type, and was it wasn't that big. And then they were kind of saying the Gary policemen said, "You know, in these old houses, they used to, for the cord to open the drapes, they would put this weight on it and hold the cord down." And then the next thing we found, they was this long brown thing. And now they were thinking, ' Oh, this looks like a bone.' You know, and so they were going very carefully, taking pictures,
+Then the next thing we found was this weight, and it weighed about it was heavy metal, 10 pounds or so. All corroded, been there a long time. Had a little hook like thing at the top. We're trying to figure out what it was, and the thing is that weight to a grandfather's clock, but that house didn't seem like that kind of type, and was it wasn't that big. And then they were kind of saying the Gary policemen said, "You know, in these old houses, they used to, for the cord to open the drapes, they would put this weight on it and hold the cord down." And then the next thing we found, they was this long brown thing. And now they were thinking, 'Oh, this looks like a bone.' You know, and so they were going very carefully, taking pictures,
 
 [02:20:38] Art Bell:  
 Yes.

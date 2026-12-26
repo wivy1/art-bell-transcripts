@@ -1364,7 +1364,7 @@ But the Soyuz can only carry three people, so instead of having a seven-person c
 Right.
 
 [02:03:16] Richard C. Hoagland:  
-So it turns out that the way Dennis Tito got his flight is the Russians basically said, and I'm paraphrasing now, they said to NASA, " You got three guys up there, right? And you got a Soyuz, which is getting kind of old. It's getting close to its six-month limit because the rocket fuels tend to decompose, and you can't trust them.
+So it turns out that the way Dennis Tito got his flight is the Russians basically said, and I'm paraphrasing now, they said to NASA, "You got three guys up there, right? And you got a Soyuz, which is getting kind of old. It's getting close to its six-month limit because the rocket fuels tend to decompose, and you can't trust them.
 
 [02:03:39] David Livingston:  
 Right.

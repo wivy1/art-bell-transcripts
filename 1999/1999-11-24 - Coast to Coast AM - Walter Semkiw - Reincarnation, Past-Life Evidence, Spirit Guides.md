@@ -253,7 +253,7 @@ Listen. I've got a new book coming out.
 Oh, great!
 
 [00:31:26] Art Bell:  
-That maybe you don't know about with Whitley Strieber called " The Coming Global Superstorm, and if you want something that'll scare the heck out of you, read that book.
+That maybe you don't know about with Whitley Strieber called "The Coming Global Superstorm, and if you want something that'll scare the heck out of you, read that book.
 
 [00:31:38] Caller 3:  
 I will.

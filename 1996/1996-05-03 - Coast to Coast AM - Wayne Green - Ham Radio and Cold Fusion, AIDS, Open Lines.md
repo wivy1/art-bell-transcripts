@@ -239,7 +239,7 @@ Well, how come you get all these things launched, and yet you don't get a piece 
 Well, I never pay much attention to that. I get them launched, and then a major publisher comes along and says we want to buy it, and I say okay, go ahead, you buy it, and I do well.
 
 [00:26:14] Art Bell:  
-All right, let's let's see. For a man so into computers, here's a piece of email from a ham. Says, " I really like old Wayne. Read his magazine because of his editorials. He's always talking about keeping up with the latest, even fusion. We'll talk about cold fusion. But I don't see any email address in 73 Magazine. You ought to chide him about it. Why is there no email address for Wayne Green?
+All right, let's let's see. For a man so into computers, here's a piece of email from a ham. Says, "I really like old Wayne. Read his magazine because of his editorials. He's always talking about keeping up with the latest, even fusion. We'll talk about cold fusion. But I don't see any email address in 73 Magazine. You ought to chide him about it. Why is there no email address for Wayne Green?
 
 [00:26:36] Wayne Green:  
 Well, I don't need the aggravation. You can reach me through Design Seventy Three at AOL dot com, but don't.

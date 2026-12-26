@@ -665,7 +665,7 @@ Yes.
 God, that's exciting. All of this is so exciting. What happened to us, anyway?
 
 [01:05:24] William R. Forstchen:  
-We seem to have lost our will in the last 30 to 40 years. This belief that Jack Kennedy-remember his challenge was, " Why are we going to do it? Because we're Americans and we can do it. That's all we need. That's all we need to go.
+We seem to have lost our will in the last 30 to 40 years. This belief that Jack Kennedy-remember his challenge was, "Why are we going to do it? Because we're Americans and we can do it. That's all we need. That's all we need to go.
 
 [01:05:39] Art Bell:  
 Oh, we're still Americans. Yeah, we're still Americans, but we just don't have that. I don't know. We don't have that will, and I hate to say it, but maybe we need Trump, somebody just a wild man up there,

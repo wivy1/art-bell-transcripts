@@ -488,7 +488,7 @@ Children told the story many times, but there is absolutely no doubt in my mind 
 Okay, Budd. Let me ask you this: with respect to Witnessed, the story you told us, with respect to Zimbabwe, the one you just told us, two incidents when people saw something happen, many witnesses, many not about us yet. But most times there are no witnesses. So, what kind of conclusion do you come to when you begin thinking about that? In other words, are they only seen, Budd, when they wish to be seen?
 
 [01:08:43] Budd Hopkins:  
-Well, in the case of Witnessed, that's what seems to have happened. They seem to have put on a display deliberately to attract attention, rather than to conceal what they were doing. The woman on the Brooklyn Bridge told me that she, as she watched this thing unfold, and these brilliant lights and these figures floating out of a twelve-story window," she said. " All I could think of was that somebody's making a movie that she was seeing somebody's special effects."
+Well, in the case of Witnessed, that's what seems to have happened. They seem to have put on a display deliberately to attract attention, rather than to conceal what they were doing. The woman on the Brooklyn Bridge told me that she, as she watched this thing unfold, and these brilliant lights and these figures floating out of a twelve-story window," she said. "All I could think of was that somebody's making a movie that she was seeing somebody's special effects."
 
 [01:09:07] Art Bell:  
 Sure.
@@ -806,7 +806,7 @@ Yeah, he said there had been some hostilities from the aliens, which was one rea
 Give you a response, and then Budd, will I? I would say that what our government cannot control and does not understand, it will not admit exists. That's just a quick one from me. What do you think? Did you hear? Did you read Corso's book? Have you heard Corso? What do you think?
 
 [01:37:50] Budd Hopkins:  
-Incidentally, one quick thing: Allen Hynek used to have a cartoon which he showed, which showed a couple of overweight Air Force generals leaning over the shoulder of a radar operator who was showing these blips on the screen. And he said, "One officer said to the other, ' I don't know.' He said, ' Why don't we shoot one down and see if they're friendly?'" But the thing here is that, as far as hostile we have some cases, especially one that occurred off of Cuba. It was picked up by our listening devices, I believe, NSA operatives, of a couple of Cuban MiGs intercepting a UFO. And when one of them was ordered to, when it got a radar lock on, to fire fires missiles, the plane disintegrated. Which would seem to be, from the point of view of the UFO, a where did that defensive? Yeah. Now,
+Incidentally, one quick thing: Allen Hynek used to have a cartoon which he showed, which showed a couple of overweight Air Force generals leaning over the shoulder of a radar operator who was showing these blips on the screen. And he said, "One officer said to the other, 'I don't know.' He said, 'Why don't we shoot one down and see if they're friendly?'" But the thing here is that, as far as hostile we have some cases, especially one that occurred off of Cuba. It was picked up by our listening devices, I believe, NSA operatives, of a couple of Cuban MiGs intercepting a UFO. And when one of them was ordered to, when it got a radar lock on, to fire fires missiles, the plane disintegrated. Which would seem to be, from the point of view of the UFO, a where did that defensive? Yeah. Now,
 
 [01:38:50] Art Bell:  
 Where did you get that report, Budd?

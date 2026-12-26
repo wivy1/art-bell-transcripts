@@ -1208,7 +1208,7 @@ Well, I think a great deal of it has to do with the fact that the clergy are not
 Wow.
 
 [01:22:43] Rama P. Coomaraswamy:  
-I would like to tell you a very interesting story. I had a young girl who was possessed, and actually Malachi was the one who saw her and made this diagnosis. I had been treating her as having schizophrenia, and other psychiatrists had treated her for various diagnoses. But I became suspicious. In any event, she said to me one day, " You don't understand pedophilia, and I was somewhat taken aback because, after all, I'm the expert. And so I said to her, "Well, tell me, what don't I understand?" And she said, "The joy of pedophilia is the destruction of innocence." And I found that a very striking statement.
+I would like to tell you a very interesting story. I had a young girl who was possessed, and actually Malachi was the one who saw her and made this diagnosis. I had been treating her as having schizophrenia, and other psychiatrists had treated her for various diagnoses. But I became suspicious. In any event, she said to me one day, "You don't understand pedophilia, and I was somewhat taken aback because, after all, I'm the expert. And so I said to her, "Well, tell me, what don't I understand?" And she said, "The joy of pedophilia is the destruction of innocence." And I found that a very striking statement.
 
 [01:23:37] Art Bell:  
 I do too. I, pedophilia is the destruction of innocence. I think that's certainly accurate.

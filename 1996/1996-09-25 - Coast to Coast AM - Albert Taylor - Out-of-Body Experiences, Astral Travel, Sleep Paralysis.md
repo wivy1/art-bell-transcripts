@@ -1345,7 +1345,7 @@ I tell you, after a while, you will look forward. You will look for the paralysi
 All right, good, good, good. Let me try that angle. Suppose I'm. I like that. Suppose I'm having paralysis and I want out. How do I come out?
 
 [02:17:54] Albert Taylor:  
-Okay, and that's what I was going to share. My cousin, I sat for hours and explained to her, " Wow, you can be off on your own jaunts, flying around and all that, and she looked at me and she said, "Why would I want to do that?" She says, "I just want to connect and get out of the paralysis." Yep. So this is what I tell people: if you find yourself in the paralysis and you dread it and you want to get out of it, first of all, just relax, calm down. There's nothing going to happen, but think about moving a part, a small part of your body. Don't try to move everything. Just think about maybe your hand, your little finger, your foot. Just think about moving that.
+Okay, and that's what I was going to share. My cousin, I sat for hours and explained to her, "Wow, you can be off on your own jaunts, flying around and all that, and she looked at me and she said, "Why would I want to do that?" She says, "I just want to connect and get out of the paralysis." Yep. So this is what I tell people: if you find yourself in the paralysis and you dread it and you want to get out of it, first of all, just relax, calm down. There's nothing going to happen, but think about moving a part, a small part of your body. Don't try to move everything. Just think about maybe your hand, your little finger, your foot. Just think about moving that.
 
 [02:18:29] Art Bell:  
 It's a

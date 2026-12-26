@@ -224,7 +224,7 @@ It was in transit.
 All right.
 
 [00:27:56] Philip J. Corso:  
-I'll tell you how I do that. Now I went in and I picked up the tarp, and I saw this body. Of course, I turned a little bit. At first, I thought it was a young, you know, baby or something. Then I got a little bit turned, like you do in combat. You know, when something like that happens, your stomach gets upset, but you recover fast. And I told the sergeant, " Sergeant, get out of here because since the raid, I don't want you in trouble. Go out to your post, and I'll be out in a second. I put the tarp back down. Tarp. Now this only lasted 10 or 15 seconds.
+I'll tell you how I do that. Now I went in and I picked up the tarp, and I saw this body. Of course, I turned a little bit. At first, I thought it was a young, you know, baby or something. Then I got a little bit turned, like you do in combat. You know, when something like that happens, your stomach gets upset, but you recover fast. And I told the sergeant, "Sergeant, get out of here because since the raid, I don't want you in trouble. Go out to your post, and I'll be out in a second. I put the tarp back down. Tarp. Now this only lasted 10 or 15 seconds.
 
 [00:28:28] Art Bell:  
 And what do you recall seeing? You say you saw a body, Colonel.
@@ -788,7 +788,7 @@ Well, there was a piece of metal, about a piece of postcard, and the atoms were 
 The atoms were aligned.
 
 [01:03:22] Philip J. Corso:  
-Aligned. That made it give it terrific strength. Radiation wouldn't pass through. And he gave me instruction. He said he told me one day. He said, "Phil, I'm going to form a special team, and you're in charge. And the general that John just talked about knows about that team because he was there at the time. He was a colonel with me, and That that that team. He told me this. He said, " Phil, this is bigger than Los Alamos. Space vehicles, light as a feather, can travel space. No radiation can penetrate it, and nothing can harm them. Because it was paper thin, but the strength was terrific. It couldn't dent it. We couldn't scratch it or anything. Of course, and he told me also, if you find anybody is even coming close to this, fund it. And I had the German scientist work with me on that.
+Aligned. That made it give it terrific strength. Radiation wouldn't pass through. And he gave me instruction. He said he told me one day. He said, "Phil, I'm going to form a special team, and you're in charge. And the general that John just talked about knows about that team because he was there at the time. He was a colonel with me, and That that that team. He told me this. He said, "Phil, this is bigger than Los Alamos. Space vehicles, light as a feather, can travel space. No radiation can penetrate it, and nothing can harm them. Because it was paper thin, but the strength was terrific. It couldn't dent it. We couldn't scratch it or anything. Of course, and he told me also, if you find anybody is even coming close to this, fund it. And I had the German scientist work with me on that.
 
 [01:04:14] Art Bell:  
 So at that point, you took that and you tried to turn it over to somebody in industry and funded them because you had that power.

@@ -112,7 +112,7 @@ Bye.
 Bye.
 
 [00:21:43] Art Bell:  
-Good morning. Can you feel the influence of the full moon? It sort of bears down on you. There's a physical difference that occurs when we have a full moon, and that difference is apparent right now. Stand right where you are; it's going to be a full night. Here is an actual fax that I received, warning me. It says, "Mr. Bell, they are coming for you and your callers. The Official Secrets Act may become a reality by next week, according to the Washington Times article, ' The Big Chill.' That's what it's called. He goes on. If this becomes law, Area 51 lines, government secrets lines, and so forth, will only be in dreamland. Maybe they'll get you for publicizing remote viewing. Well, now on the one hand, I don't believe this. I don't believe they'll get me, but they might. They might. I don't know if I'm included in this or not. To be honest with you, so I thought, well, what the hell? Be on the safe side. We'll open up the Area 51 government worker line tonight. You know, before next week. Probably doesn't pertain to me. Or does it mean the suits will be here again? On my Area 51 government worker line, you're on the air. Hello.
+Good morning. Can you feel the influence of the full moon? It sort of bears down on you. There's a physical difference that occurs when we have a full moon, and that difference is apparent right now. Stand right where you are; it's going to be a full night. Here is an actual fax that I received, warning me. It says, "Mr. Bell, they are coming for you and your callers. The Official Secrets Act may become a reality by next week, according to the Washington Times article, 'The Big Chill.' That's what it's called. He goes on. If this becomes law, Area 51 lines, government secrets lines, and so forth, will only be in dreamland. Maybe they'll get you for publicizing remote viewing. Well, now on the one hand, I don't believe this. I don't believe they'll get me, but they might. They might. I don't know if I'm included in this or not. To be honest with you, so I thought, well, what the hell? Be on the safe side. We'll open up the Area 51 government worker line tonight. You know, before next week. Probably doesn't pertain to me. Or does it mean the suits will be here again? On my Area 51 government worker line, you're on the air. Hello.
 
 [00:23:05] Caller 3:  
 Hello.
@@ -355,7 +355,7 @@ Everybody laughed. There were even people on the carrier listening who were laug
 Yes.
 
 [00:32:59] Caller 6 (Matt):  
-But the CO said, "Well, Ivan, that's the way you put it. But if you go down there and you encounter something, don't say they didn't warn you. But they said, ' Ah, we'll see you later next time.'" And they tracked the bear off radar, and then they came back to the carrier. The next day, they got a message from Atlantic Fleet in Norfolk asking for the last known position of the bear. Its course
+But the CO said, "Well, Ivan, that's the way you put it. But if you go down there and you encounter something, don't say they didn't warn you. But they said, 'Ah, we'll see you later next time.'" And they tracked the bear off radar, and then they came back to the carrier. The next day, they got a message from Atlantic Fleet in Norfolk asking for the last known position of the bear. Its course
 
 [00:33:24] Art Bell:  
 Had to be. Went down, right?

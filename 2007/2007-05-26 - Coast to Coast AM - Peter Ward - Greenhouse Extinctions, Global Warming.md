@@ -1523,7 +1523,7 @@ I'll tell you what, Professor. We're at the top of the hour. Hold the bee questi
 I think that to one degree or another, most all of us, whether we want to admit it or not, see the changes going on around us now. Professor, it's just asking you for a guess, but is it possible that this horrible thing going on with the bees is somehow climate related?
 
 [02:18:00] Peter Ward:  
-Well, yeah, I think it might be. Again, I was talking to friends about this today because it's everywhere, isn't it? It's not just here. We were in Australia for four months. Just came back with my family, and the honey bee problem is there. It's in Europe. A bee expert who happens to be here with me right now suggests it's viral. And I asked, "What about the parasites? " There's also a parasite dealing with these, and he thinks it's the virus. Well, viral attacks on populations-you know-they rise and they fall, but they certainly could be stimulated by something that's new or strange. So why not say change in climate?
+Well, yeah, I think it might be. Again, I was talking to friends about this today because it's everywhere, isn't it? It's not just here. We were in Australia for four months. Just came back with my family, and the honey bee problem is there. It's in Europe. A bee expert who happens to be here with me right now suggests it's viral. And I asked, "What about the parasites?" There's also a parasite dealing with these, and he thinks it's the virus. Well, viral attacks on populations-you know-they rise and they fall, but they certainly could be stimulated by something that's new or strange. So why not say change in climate?
 
 [02:18:38] Art Bell:  
 I had actually heard that Australia was one of the rare places where it wasn't going on, so it's there now too.

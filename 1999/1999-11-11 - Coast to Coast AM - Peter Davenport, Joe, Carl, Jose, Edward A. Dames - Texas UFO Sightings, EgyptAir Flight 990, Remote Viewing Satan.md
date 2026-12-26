@@ -888,7 +888,7 @@ Yeah. Doesn't bother me. We all saw something. We all have a pretty consistent v
 In your years of flying, have you seen anything like it before?
 
 [01:03:17] Captain Carl:  
-I never have. I've been doing this for about 31 years now, and I've never seen anything that I could label a UFO or or anything that couldn't be explained, at least you know, in some fashion. And when I called Mr. Davenport the other day, I think one of the first things I said to him is, " I said I never thought I'd be calling UFO Reporting Center Hotline, you know, because it's I'm not sure that I I believe in these kinds of things, but at the same time, I'm pretty open minded about just about everything, and I think there's a lot of things that are
+I never have. I've been doing this for about 31 years now, and I've never seen anything that I could label a UFO or or anything that couldn't be explained, at least you know, in some fashion. And when I called Mr. Davenport the other day, I think one of the first things I said to him is, "I said I never thought I'd be calling UFO Reporting Center Hotline, you know, because it's I'm not sure that I I believe in these kinds of things, but at the same time, I'm pretty open minded about just about everything, and I think there's a lot of things that are
 
 [01:04:01] Art Bell:  
 Possible. And U F I S.

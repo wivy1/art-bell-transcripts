@@ -2171,7 +2171,7 @@ All right, give give the address again. Nobody ever gets it first time.
 Yeah, Post Office Box nine five eight, Houlton H O U L T O N, Maine M E O four seven three zero dash O nine five eight. And my web address is my website address is on yours of `www.v-j-enterprises.com/sfpage.html`.
 
 [02:30:43] Art Bell:  
-Oh my God, go to my website. Yeah, hit the link. Listen, Raymond in San Leandro asks both of you, " What about nobody ever seems to talk about these ocean cases? We have people who have been on Navy ships, aircraft carriers, who have seen large UFOs emerge from or or dive into our ocean. Now you've got to remember we've got more water than we've got land on the world, and and this is a whole separate class of UFOs. Comments?
+Oh my God, go to my website. Yeah, hit the link. Listen, Raymond in San Leandro asks both of you, "What about nobody ever seems to talk about these ocean cases? We have people who have been on Navy ships, aircraft carriers, who have seen large UFOs emerge from or or dive into our ocean. Now you've got to remember we've got more water than we've got land on the world, and and this is a whole separate class of UFOs. Comments?
 
 [02:31:17] H. Paul Shuch:  
 I need to comment that when people ask, "Do UFOs exist?", I have to say, absolutely. By definition, UFO means something that is in the sky that you cannot identify, and certainly this phenomenon fits that description. Whether it is an extraterrestrial manifestation or not, I don't know. But certainly, it is unknown, unidentified. It is a flying object, therefore worthy of study.

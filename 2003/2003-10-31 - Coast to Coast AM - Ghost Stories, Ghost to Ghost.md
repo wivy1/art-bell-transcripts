@@ -757,7 +757,7 @@ And on like hot dog packages, they have the little Wienermobile on. If you ever 
 Yes.
 
 [00:45:59] Caller 6 (Cindy):  
-And she said, ' If that isn't a message from Dad, you know, I don't know what is because we didn't get to say goodbye to him. And so I said, ' Well, that is really strange because most people in their lifetime will never see this car that drives around with a big hot dog on top. And so that kind of tweaked her out, but she felt it was a message. Well, I'm a school teacher, and after the funeral, I came back to Dallas, and my first day back at school, I'm a high school art teacher. One of my students was looking through a big box of old magazines for an idea for an art project, and just this was my first day back from the funeral. Out of the blue, the student says to me, "I don't know why, but I just found a picture in an old magazine of a Wienermobile."
+And she said, 'If that isn't a message from Dad, you know, I don't know what is because we didn't get to say goodbye to him. And so I said, 'Well, that is really strange because most people in their lifetime will never see this car that drives around with a big hot dog on top. And so that kind of tweaked her out, but she felt it was a message. Well, I'm a school teacher, and after the funeral, I came back to Dallas, and my first day back at school, I'm a high school art teacher. One of my students was looking through a big box of old magazines for an idea for an art project, and just this was my first day back from the funeral. Out of the blue, the student says to me, "I don't know why, but I just found a picture in an old magazine of a Wienermobile."
 
 [00:46:41] Art Bell:  
 I know that might do it for me.

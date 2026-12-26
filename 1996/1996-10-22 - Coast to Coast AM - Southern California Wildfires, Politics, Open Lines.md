@@ -606,7 +606,7 @@ Well, everyone you've spoken to. The poor guy who called about the airliner down
 Yes, I believe he asked me, sir, if the if this latest statement didn't blow Richard C. Hoagland's theory out of the water. And I said no, because it was not a determination. It simply is how they are leaning. Now, where did you detect rudeness in that?
 
 [00:32:50] Caller 8:  
-Oh well, I thought that that was a reasonable response. But when the poor guy said it was a doctor, so and so, and he said, "Well, I thought he was a doctor," and he said, " No, sir,
+Oh well, I thought that that was a reasonable response. But when the poor guy said it was a doctor, so and so, and he said, "Well, I thought he was a doctor," and he said, "No, sir,
 
 [00:32:57] Art Bell:  
 He is not a doctor. That is correct."

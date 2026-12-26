@@ -1358,7 +1358,7 @@ What a week! First we had the Mars landing, then we had a Roswell celebration, a
 Well, that's well. That was really something, huh?
 
 [01:47:46] Caller 5 (Fritz):  
-And that was just falling into place, and it's going to stay in the mainstream. Now I had a quick, briefly conversation with William Birnes, and I ask him what are the chances to have this book made in a television special. And his reply was, " A hundred percent. This will be a motion picture.
+And that was just falling into place, and it's going to stay in the mainstream. Now I had a quick, briefly conversation with William Birnes, and I ask him what are the chances to have this book made in a television special. And his reply was, "A hundred percent. This will be a motion picture.
 
 [01:48:06] Art Bell:  
 Really?

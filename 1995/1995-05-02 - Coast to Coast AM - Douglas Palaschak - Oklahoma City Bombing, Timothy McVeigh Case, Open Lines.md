@@ -1625,7 +1625,7 @@ Oh, I've heard that comparison. I have an answer to that.
 All right. Okay, go ahead. Go ahead.
 
 [01:30:26] Douglas Palaschak:  
-The answer is that since Timothy McVeigh and the Patriots are such small groups, they have to use sneak attacks and surreptitious strategies, just as our forefathers hid behind trees and didn't march down like the Redcoats did. It's defensive action. If they went out and said, " we're going to bomb the federal building, he'd be in prison already.
+The answer is that since Timothy McVeigh and the Patriots are such small groups, they have to use sneak attacks and surreptitious strategies, just as our forefathers hid behind trees and didn't march down like the Redcoats did. It's defensive action. If they went out and said, "we're going to bomb the federal building, he'd be in prison already.
 
 [01:30:48] Caller 24 (Keith):  
 Well, thank God. I mean, what if he pulled up and said, "Okay, you people, you've got 51 days to get out of the federal building." Do you think they would have come out, or would they have stayed in?

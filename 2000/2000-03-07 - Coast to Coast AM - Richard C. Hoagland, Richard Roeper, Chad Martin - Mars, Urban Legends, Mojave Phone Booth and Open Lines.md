@@ -992,7 +992,7 @@ Isn't that the truth? Somebody could step forward with a film of themselves with
 So, in other words, if you could do it, you would likely get down to somebody who said, "All I did was write up what Fred told me."
 
 [01:07:50] Richard Roeper:  
-Yeah, and Fred would tell you, "Hey, I heard the joke in a bar one night, and the bartender would say, ' Well, a guy walked in the other day, swore it was true.' You know, I mean, you just keep going and going, and there has to be a beginning point. But I don't even know if sometimes the person who created it knows what they've wrought.
+Yeah, and Fred would tell you, "Hey, I heard the joke in a bar one night, and the bartender would say, 'Well, a guy walked in the other day, swore it was true.' You know, I mean, you just keep going and going, and there has to be a beginning point. But I don't even know if sometimes the person who created it knows what they've wrought.
 
 [01:08:07] Art Bell:  
 Well, there's a beginning point, all right, though we'll never find it. What I wonder is whether there's ever any ending point. In other words, these urban legends, like the Gorsky thing, for example, they'll go away for a while, and then they come back with a vengeance, and a whole new generation of people buys off on it.

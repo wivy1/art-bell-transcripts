@@ -311,7 +311,7 @@ So, Dr. Klatz, welcome back.
 Oh well, thank you, Art.
 
 [00:28:45] Art Bell:  
-All right. So, a listener has a comment, and then we'll launch. But really, this is relevant. It's John, and he said, "Art, I remember from one of the old interviews that you did with Dr. Klatz that he said something like, ' If you can hold out for another 30 years, then the technology for infinite life extension will be here.'" Now, that might have been.
+All right. So, a listener has a comment, and then we'll launch. But really, this is relevant. It's John, and he said, "Art, I remember from one of the old interviews that you did with Dr. Klatz that he said something like, 'If you can hold out for another 30 years, then the technology for infinite life extension will be here.'" Now, that might have been.
 
 [00:29:12] Ronald Klatz:  
 I don't think I said infinite life extension.

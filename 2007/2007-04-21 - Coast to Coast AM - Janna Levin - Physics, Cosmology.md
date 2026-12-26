@@ -1160,7 +1160,7 @@ Hi. I have a bunch of questions, but probably don't have time for them. I was wo
 Oh well, it's a good question, really. I mean, by universe, I really mean space time. So it's actually it's a good question because if I imagine that this what we're used to calling a universe, that is to say this plume, this bubble, or this expanding space time from what looked like a hot, early, rapidly expanding what we now call Big Bang type of episode, if that is really just like the a branch off a tree, or if I imagine the ginger root, just a bubble off the ginger root, and then there are loosely speaking other universes out there, other bubbles and other plumes. I'm inclined to call all of them one big universe, a megaverse, so to speak, and just to say that this is our patch of the megaverse, and this might be the only patch that we'll ever be able to know about or ever be able to communicate with, but it is smoothly connected in some sense to a larger spacetime. So to me, the universe is spacetime, and any continuous flow between spacetime.
 
 [02:35:32] Art Bell:  
-Doctor, it has been such a pleasure having you on the program. You've really been a joy. You've got two books: "A Madman Dreams of Turing Machines" and " How the Universe Got Its Spots: Diary of a Finite Time in a Finite Space." So, doctor, thank you, and surely we will have you back again.
+Doctor, it has been such a pleasure having you on the program. You've really been a joy. You've got two books: "A Madman Dreams of Turing Machines" and "How the Universe Got Its Spots: Diary of a Finite Time in a Finite Space." So, doctor, thank you, and surely we will have you back again.
 
 [02:35:50] Janna Levin:  
 Thank you so much, Art. It was really a lot of fun.

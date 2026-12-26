@@ -2861,7 +2861,7 @@ Right.
 The easier they are to punish because they tend to confess very quickly, just like that guy.
 
 [01:53:50] Leland Gregory:  
-Mm-hmm. I had a case for from my book, "The Stupid Crook Book." It was a a lady was brought in for to to identify her perpetrator, so she's standing on one side of the one-way mirror with the detective, and there's the you know the bad guy and several other people on the other side of the one-way mirror. So the detective gets on the microphone and says, "When I call out your number, take one step forward and repeat exactly what the criminal said. He said, ' Give me all your money or I'll shoot you.'" Well, one of the guys in line jumped up and said, "Hey, I didn't say that." So that there's your stupid confession right there.
+Mm-hmm. I had a case for from my book, "The Stupid Crook Book." It was a a lady was brought in for to to identify her perpetrator, so she's standing on one side of the one-way mirror with the detective, and there's the you know the bad guy and several other people on the other side of the one-way mirror. So the detective gets on the microphone and says, "When I call out your number, take one step forward and repeat exactly what the criminal said. He said, 'Give me all your money or I'll shoot you.'" Well, one of the guys in line jumped up and said, "Hey, I didn't say that." So that there's your stupid confession right there.
 
 [01:54:29] Art Bell:  
 Yeah, yeah, that is stupid.

@@ -380,7 +380,7 @@ Yes, there are.
 I would imagine there are many where the spirit has simply won, and is in firm control. I would think that the people who come to you are those who are sort of in the middle of a giant battle.
 
 [00:43:58] Malachi Martin:  
-That's right. When you find some, you know the typical things of somebody throwing themselves on the ground or cursing and spitting and protesting and defecating, urinating, and all sorts of protest. What they're doing is protesting, saying, " Help me!
+That's right. When you find some, you know the typical things of somebody throwing themselves on the ground or cursing and spitting and protesting and defecating, urinating, and all sorts of protest. What they're doing is protesting, saying, "Help me!
 
 [00:44:11] Art Bell:  
 Yes,
@@ -440,7 +440,7 @@ Well, let me gently but firmly sort of put in a corrective there, Art, from the 
 So they are punished for their failure.
 
 [00:49:28] Malachi Martin:  
-That's right. They're punished, and that's why in the Gospels, for instance, you have this the evil spirit saying to Jesus, " No, no, don't don't send us back to hell. Send us into these pigs. Do you remember the the swine of Gerasene?
+That's right. They're punished, and that's why in the Gospels, for instance, you have this the evil spirit saying to Jesus, "No, no, don't don't send us back to hell. Send us into these pigs. Do you remember the the swine of Gerasene?
 
 [00:49:41] Art Bell:  
 Yes.

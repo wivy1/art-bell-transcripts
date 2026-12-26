@@ -1504,7 +1504,7 @@ Right?
 Baloney! Baloney! If it is leading in the kind of serious areas that you and the major talked about, how could they not be doing it?
 
 [02:16:42] Dr. Rod Lewis:  
-Oh well, they are. In fact, Stan Friedman and Larry King's Area 51 special. He said, " Quote: The government spends $34 billion a year on black projects.
+Oh well, they are. In fact, Stan Friedman and Larry King's Area 51 special. He said, "Quote: The government spends $34 billion a year on black projects.
 
 [02:16:54] Art Bell:  
 Yes,

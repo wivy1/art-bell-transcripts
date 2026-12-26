@@ -2286,7 +2286,7 @@ All right, hold it right there. That's your answer, caller. We'll be right back 
 For all I've said, the truth of the matter is, I know it's possible to leave your body because I've done it. So, a little advice from me: get out a paper and a pencil, and we'll tell you. Soul Traveler, the book, is virtually an instruction manual on how to do this. A lot of you I know have been close to it. Some of you have already done it. Some of you are terribly fearful of it. You put me in that category. But the fact of the matter is, it is absolutely real, and this book will tell you how to do it. So if you want to know how to travel outside your body, get a paper and a pencil ready. We're about to tell you how it's done. How you can get the book.
 
 [02:29:51] Art Bell:  
-By the way, requalifying with all I've said, even though I know it's possible to leave your body. I'm still not convinced that there may not be a negative aspect to it, but I know it is possible, and truthfully, most people do report good experiences. All that said, the book's " Soul Traveler" is the key to figuring out how to do it, and that's Al's book. And I presume you can probably get it at `Amazon.com`. Is that true?
+By the way, requalifying with all I've said, even though I know it's possible to leave your body. I'm still not convinced that there may not be a negative aspect to it, but I know it is possible, and truthfully, most people do report good experiences. All that said, the book's "Soul Traveler" is the key to figuring out how to do it, and that's Al's book. And I presume you can probably get it at `Amazon.com`. Is that true?
 
 [02:30:20] Albert Taylor:  
 Yes, definitely. You can. Matter of fact, you can go to either your website or my website at `www.alberttaylor.com`.
@@ -3151,7 +3151,7 @@ Something was on my front lawn. There was something parked out on the front lawn
 You should be talking to Whitley.
 
 [03:19:16] Caller 16 (Steve):  
-I'm beginning to think so. I'm not sure whether these things were, you know, like the strange thing was. All of a sudden, I woke up again, and I'm sitting up in the bed next to my wife, and I'm going, " Where the hell was I just now? " There
+I'm beginning to think so. I'm not sure whether these things were, you know, like the strange thing was. All of a sudden, I woke up again, and I'm sitting up in the bed next to my wife, and I'm going, "Where the hell was I just now? " There
 
 [03:19:30] Albert Taylor:  
 Wasn't any mud on your shoes, was there?

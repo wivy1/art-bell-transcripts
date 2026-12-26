@@ -400,7 +400,7 @@ Thank you.
 My prediction, real quick, is that by the end of the year, the government will either announce or let leak out that they have had Osama bin Laden, Osama bin Laden, in custody for a while.
 
 [00:44:28] Art Bell:  
-Well, okay, so we'll say government gets Osama or announces it. So why? Listen, if they got Osama bin Laden, wouldn't they been they'd be shouting that from the rooftops? I mean, don't you remember when we got the guy in the bunker there, down the hole in the ground? You know, we announced that immediately. We had a press conference, and they smiled and they said, "Actually, the words were, ' We got him.'"
+Well, okay, so we'll say government gets Osama or announces it. So why? Listen, if they got Osama bin Laden, wouldn't they been they'd be shouting that from the rooftops? I mean, don't you remember when we got the guy in the bunker there, down the hole in the ground? You know, we announced that immediately. We had a press conference, and they smiled and they said, "Actually, the words were, 'We got him.'"
 
 [00:44:58] Caller 11 (Peter):  
 Yes, and they kept the war going with all the conspiracy theory, so Bush could get reelected. So to hold back Osama's capture, then there would be no real reason to have Bush reelected because there'd be no real reason for the war. Because hence, that's what we were supposed to go to the war for.

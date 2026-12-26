@@ -394,7 +394,7 @@ Yes. Chili. I couldn't believe it. The guy sitting across from me was from Texas
 I bet he could believe it.
 
 [00:21:42] Caller 4 (Burke):  
-Oh yeah, he said something like, " Oh boy, chili! They knew I was coming.
+Oh yeah, he said something like, "Oh boy, chili! They knew I was coming.
 
 [00:21:46] Art Bell:  
 Uh huh.

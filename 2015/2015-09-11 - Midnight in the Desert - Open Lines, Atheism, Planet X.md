@@ -2182,7 +2182,7 @@ And one guy was telling me he was like 12 years old, and every spring and summer
 Yes.
 
 [01:41:20] Caller 25 (Rory):  
-So one night he's sleeping, and then he hears crashing and clanging coming from the garbage pails. And he looks up, and he told me he goes, "I see this big hairy shape." And I said, "Well, what did you do?" He goes, "Well, I thought it was a bear, so I just curled up in a tiny ball and just said, ' You'll go away.'" Well, then after a few minutes, he heard this grunting sound, and he said it wasn't a bear; it sounded more human-like. Close, probably close enough.
+So one night he's sleeping, and then he hears crashing and clanging coming from the garbage pails. And he looks up, and he told me he goes, "I see this big hairy shape." And I said, "Well, what did you do?" He goes, "Well, I thought it was a bear, so I just curled up in a tiny ball and just said, 'You'll go away.'" Well, then after a few minutes, he heard this grunting sound, and he said it wasn't a bear; it sounded more human-like. Close, probably close enough.
 
 [01:41:58] Art Bell:  
 Okay.

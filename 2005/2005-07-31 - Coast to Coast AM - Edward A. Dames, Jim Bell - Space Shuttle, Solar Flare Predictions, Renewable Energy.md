@@ -1946,7 +1946,7 @@ Yeah, definitely.
 All right, this is a worthwhile book. And where can you get it? Once again, your website is
 
 [01:52:55] Jim Bell:  
-`www.jimbell.com`. I like the way you say it better. And then you click on Jim's new book, which is first page that comes up on the left-hand side. You know, there's something at the top. I mean, that's the opening page, and then you click on Jim's new book. Then the title comes up, which is " Creating a Sustainable Economy and Future on Our Planet: The San Diego-Tijuana Region: A Case Study." So this gets into the nuts and bolts of you know how to do this. You know, and really to a certain degree, it's almost like a perspective to sell this to the public, to sell this to the average taxpayer and voter, that here's a wonderful opportunity that not only that we can take advantage of, but pretty much anywhere in the planet, you know, short of Antarctica.
+`www.jimbell.com`. I like the way you say it better. And then you click on Jim's new book, which is first page that comes up on the left-hand side. You know, there's something at the top. I mean, that's the opening page, and then you click on Jim's new book. Then the title comes up, which is "Creating a Sustainable Economy and Future on Our Planet: The San Diego-Tijuana Region: A Case Study." So this gets into the nuts and bolts of you know how to do this. You know, and really to a certain degree, it's almost like a perspective to sell this to the public, to sell this to the average taxpayer and voter, that here's a wonderful opportunity that not only that we can take advantage of, but pretty much anywhere in the planet, you know, short of Antarctica.
 
 [01:53:40] Art Bell:  
 And you're doing this completely on a non-profit basis, huh?

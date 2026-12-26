@@ -985,7 +985,7 @@ Sell the battle. Sell the battle.
 Yeah, I pondered on that one for a while, and I can't come up with a possible meaning for it. But the sell is is sell this to the public. But why the word battle? It's you know I don't pretend to have all the answers with reverse speech. I document what I hear. Most of it is very logical. That one's a little bit vague.
 
 [01:25:33] Art Bell:  
-I have begun. I've begun to find out that a lot of times, David, after you're on the air, reversals that you're unsure of, people out there glom onto and they attach meaning to them or think they know. And I get a lot of faxes and email, and people will say, "Here's what David missed," or " Here's what they were actually saying."
+I have begun. I've begun to find out that a lot of times, David, after you're on the air, reversals that you're unsure of, people out there glom onto and they attach meaning to them or think they know. And I get a lot of faxes and email, and people will say, "Here's what David missed," or "Here's what they were actually saying."
 
 [01:25:56] David John Oates:  
 Right.

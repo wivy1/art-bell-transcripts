@@ -389,7 +389,7 @@ I worked on the Peacekeeper missile from '85 until '90. Was my-
 What I'm curious, Gregg. We're going to get off to the side here, but I can't help but ask. I've never talked to anybody who did that. What sort of mental processes does one experience as you work on a world-ending weapon?
 
 [00:33:22] Gregg Braden:  
-The first thing I asked myself was, " Why me? Of all people, with my background, my beliefs, my understandings in peace and compassion.
+The first thing I asked myself was, "Why me? Of all people, with my background, my beliefs, my understandings in peace and compassion.
 
 [00:33:31] Art Bell:  
 Yes.
@@ -425,7 +425,7 @@ I know it was. I should have taken a minute to laugh. It was. It was a really ve
 Yeah, Peacekeeper.
 
 [00:34:40] Gregg Braden:  
-I thought Peacekeeper, you know, that sounds great. What's that? And they said, "Well, it's what we call the MX missile," and I thought, " My God,
+I thought Peacekeeper, you know, that sounds great. What's that? And they said, "Well, it's what we call the MX missile," and I thought, "My God,
 
 [00:34:47] Art Bell:  
 Nuclear winter generator.

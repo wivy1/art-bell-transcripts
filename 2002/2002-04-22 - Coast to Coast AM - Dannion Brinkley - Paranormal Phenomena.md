@@ -627,7 +627,7 @@ No, that's really interesting
 Because everything is connected in an energy field, like we float in this.
 
 [00:38:59] Art Bell:  
-Okay, did you at that point have the kind of consciousness that would allow you to say to yourself, " Wow, look at me, look at them. I'm lying there, and look at them. And what's happened? I mean, were you thinking at that? Did you have that kind of rational thought process at that time? Or you were no, just sort of detached, not even thinking about it, watching?
+Okay, did you at that point have the kind of consciousness that would allow you to say to yourself, "Wow, look at me, look at them. I'm lying there, and look at them. And what's happened? I mean, were you thinking at that? Did you have that kind of rational thought process at that time? Or you were no, just sort of detached, not even thinking about it, watching?
 
 [00:39:23] Dannion Brinkley:  
 Just detached observation. Where I was, where I was comfortable and safe. And remember, my mindset-if I wasn't on fire and burning

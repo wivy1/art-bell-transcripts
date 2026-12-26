@@ -26,7 +26,7 @@ I went to my GP for checkup six weeks beforehand, and he told me I was completel
 Six weeks.
 
 [00:05:46] Kathy Keeton:  
-My gynecologist remarked to me, " Was I wish I had your blood profile? And you're fine. There's nothing on the scan. And away I went. And then I started to feel tired, and just that was all I felt to begin with. Just tired, very, very, very tired.
+My gynecologist remarked to me, "Was I wish I had your blood profile? And you're fine. There's nothing on the scan. And away I went. And then I started to feel tired, and just that was all I felt to begin with. Just tired, very, very, very tired.
 
 [00:06:03] Art Bell:  
 Before we even move there, Kathy, what is your opinion of mammograms?

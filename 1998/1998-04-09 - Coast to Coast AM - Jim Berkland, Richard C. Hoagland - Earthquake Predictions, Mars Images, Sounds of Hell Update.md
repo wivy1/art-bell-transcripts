@@ -1379,7 +1379,7 @@ Well, it has twice the effect that the sun has. Let me get hold of this dog here
 Just a moment. My guest is Jim Berkland, a geologist. And the moon, Jim, the moon. Oh boy!
 
 [01:37:12] Jim Berkland:  
-Well, it doesn't take anything to get him chasing those bottles around. So this has been known for a hundred years. Galileo, his superior, and said, "You know, I think the tides and the seas have something to do with the size of the moon." And Galileo shut him down and said, " that's nothing but astrological nonsense. So Kepler had his own problems.
+Well, it doesn't take anything to get him chasing those bottles around. So this has been known for a hundred years. Galileo, his superior, and said, "You know, I think the tides and the seas have something to do with the size of the moon." And Galileo shut him down and said, "that's nothing but astrological nonsense. So Kepler had his own problems.
 
 [01:37:34] Art Bell:  
 It's always been like this, hasn't it?

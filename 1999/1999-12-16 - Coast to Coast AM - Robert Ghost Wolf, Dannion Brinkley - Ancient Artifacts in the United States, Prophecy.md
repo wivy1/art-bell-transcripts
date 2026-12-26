@@ -590,7 +590,7 @@ Oh yeah, there's no question about it. The other thing is, I'd like to say this:
 That could easily be true. I don't discount that thought at all. And the sun has an effect on our weather, which has an effect on the shifts that occur. It all works together. Now, let me turn to Robert for a second. Robert, what are your? You have a late publication, don't you? Two, two. What are they?
 
 [00:35:23] Robert Ghost Wolf:  
-One of them is called " Through the Eye of the
+One of them is called "Through the Eye of the
 
 [00:35:27] Art Bell:  
 Shaman."

@@ -2877,7 +2877,7 @@ I nominate me.
 You nominate yourself, huh?
 
 [02:42:46] Caller 44 (Paul):  
-Yes, I'll even sleep with the with a comet. You know, I mean, you know, or motel station or whatever. And thirdly, the other day I was listening to the radio, and another talk show host on another network was slamming you. Well, I have to let you know I called and dragged him out about it, and I said, " Hey, you know,
+Yes, I'll even sleep with the with a comet. You know, I mean, you know, or motel station or whatever. And thirdly, the other day I was listening to the radio, and another talk show host on another network was slamming you. Well, I have to let you know I called and dragged him out about it, and I said, "Hey, you know,
 
 [02:43:09] Art Bell:  
 I get slammed all the time.

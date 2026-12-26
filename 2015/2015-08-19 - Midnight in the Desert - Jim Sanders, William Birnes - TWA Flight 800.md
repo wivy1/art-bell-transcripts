@@ -47,7 +47,7 @@ I remember that. I remember the report of that.
 Right, right, and it actually was bought by someone that we believe was NBC, but we can't prove it. But we do have circumstantial evidence that it was because all these years that I've gone around talking, people swear they actually saw it once, and they were glued to the TV the rest of the night and never showed up again. All
 
 [00:11:43] Art Bell:  
-Right, right. I hate to do this to you two guys because I've got to. On my Facebook, I announced we were going to do sort of blow open the whole TWA 800 story, and inevitably somebody popped in and wrote, " what's TWA eight hundred? So, you know enough time has gone by, guys, that we've got people who don't even remember this. So tell them where that flight started, who was on it, where it was going.
+Right, right. I hate to do this to you two guys because I've got to. On my Facebook, I announced we were going to do sort of blow open the whole TWA 800 story, and inevitably somebody popped in and wrote, "what's TWA eight hundred? So, you know enough time has gone by, guys, that we've got people who don't even remember this. So tell them where that flight started, who was on it, where it was going.
 
 [00:12:14] William Birnes:  
 Jim,
@@ -416,7 +416,7 @@ Exactly? Right.
 It's just like that. It's like somebody hands it to you and says, "Okay, check this out for evidence," and then you're doomed.
 
 [00:50:47] William Birnes:  
-So that's piece one. Then piece two is when Jim and Liz, through their attorneys, go into court and say to the judge, " Well, this was a whole journalistic enterprise, I'm protected under the First Amendment. The judge then goes into contortions to throw out a First Amendment defense and say, "Well, you're really a souvenir hunter. You're not a journalist. You're a souvenir hunter. You're telling somebody to send you souvenirs from a plane crash, and so you get no journalistic defense." So she actually throws First Amendment out of the court. And so once you throw First Amendment out of the court, when you're a journalist, where is your defense? And then she taints the jury pool so nobody believed the government could engage in a conspiracy. So you can see what kind of a trial that was.
+So that's piece one. Then piece two is when Jim and Liz, through their attorneys, go into court and say to the judge, "Well, this was a whole journalistic enterprise, I'm protected under the First Amendment. The judge then goes into contortions to throw out a First Amendment defense and say, "Well, you're really a souvenir hunter. You're not a journalist. You're a souvenir hunter. You're telling somebody to send you souvenirs from a plane crash, and so you get no journalistic defense." So she actually throws First Amendment out of the court. And so once you throw First Amendment out of the court, when you're a journalist, where is your defense? And then she taints the jury pool so nobody believed the government could engage in a conspiracy. So you can see what kind of a trial that was.
 
 [00:51:36] Art Bell:  
 So you're saying that in voir dire, they actually made it a point that the juror would have to believe that the government could not possibly engage in a cover up before they were on the jury.

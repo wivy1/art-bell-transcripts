@@ -617,7 +617,7 @@ KTRH, Houston, Texas.
 Houston,
 
 [00:45:47] Caller 9:  
-Yes, sir. Yes, you are the scariest, coolest, scariest person I ever heard. You open up the show saying you could care less that your phone was tapped, and then you said, " No,
+Yes, sir. Yes, you are the scariest, coolest, scariest person I ever heard. You open up the show saying you could care less that your phone was tapped, and then you said, "No,
 
 [00:45:59] Art Bell:  
 No, I from a personal point of view, I don't give a rat's patootie, right? I really don't. But however, there is this thing about our Constitution and Bill of Rights, and you know the Fourth Amendment kind of that Fourth Amendment thing, First Amendment, and rest of them. So from that point of view, it's important, I think. Personally, I don't care.

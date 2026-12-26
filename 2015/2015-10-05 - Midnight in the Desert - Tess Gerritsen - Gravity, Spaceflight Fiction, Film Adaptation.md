@@ -959,7 +959,7 @@ Yeah, it's it is a it's a religious text which was not accepted as part of the r
 Ah, we're all right.
 
 [01:09:41] Tess Gerritsen:  
-Okay, so I come across this interesting quote: the Book of Enoch. Enoch, by the way, is a really holy, wonderful man who was said to have walked with God. He is in the line from Adam. I think he's like six or seven generations away from Adam, and he talks about these things called fallen angels. And the quote is like this: "And it came to pass when the children of men had multiplied that in those days were born unto them beautiful and comely daughters, and the angels, the children of the heavens, saw and lusted after them, and said to one another, ' Come, let us choose us wives from among the children of men and beget children.'"
+Okay, so I come across this interesting quote: the Book of Enoch. Enoch, by the way, is a really holy, wonderful man who was said to have walked with God. He is in the line from Adam. I think he's like six or seven generations away from Adam, and he talks about these things called fallen angels. And the quote is like this: "And it came to pass when the children of men had multiplied that in those days were born unto them beautiful and comely daughters, and the angels, the children of the heavens, saw and lusted after them, and said to one another, 'Come, let us choose us wives from among the children of men and beget children.'"
 
 [01:10:21] Art Bell:  
 That's right.

@@ -955,7 +955,7 @@ Hey, I just wanted to talk a little bit about the reverse speech.
 Okay. What about it?
 
 [01:09:15] Caller 17 (Jim):  
-Well, anyway, that program is really intriguing. Me and my girlfriend really like it, and we have a little four-track recorder here at the house. And the other night, what we did after hearing the program was, we had a little kind of a relationship clearing, you know, with the four-track. Yes. We taped it, okay, and then played it backwards, and we actually got some quite interesting things. Like my girlfriend asked me, for instance, " What do you love about me? You know, and I told her all the things I love about her, and then we played it backwards, and a lot of other things came out-the things that I love about her-that I didn't say forward.
+Well, anyway, that program is really intriguing. Me and my girlfriend really like it, and we have a little four-track recorder here at the house. And the other night, what we did after hearing the program was, we had a little kind of a relationship clearing, you know, with the four-track. Yes. We taped it, okay, and then played it backwards, and we actually got some quite interesting things. Like my girlfriend asked me, for instance, "What do you love about me? You know, and I told her all the things I love about her, and then we played it backwards, and a lot of other things came out-the things that I love about her-that I didn't say forward.
 
 [01:09:57] Art Bell:  
 Ah, you didn't say anything like, except for your big teeth and your crooked nose.

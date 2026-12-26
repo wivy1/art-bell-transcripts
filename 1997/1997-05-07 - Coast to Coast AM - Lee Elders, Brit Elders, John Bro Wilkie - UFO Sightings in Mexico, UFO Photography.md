@@ -1055,7 +1055,7 @@ I think so. I agree with you. I think they know what's going on in the skies, bu
 Yeah. Once you have seen it and know what's going on, we covered this earlier, and you cannot defend against it. Then you really have to tell the public that you don't know what it is, but it's not a threat to national security, so you're not going to investigate it.
 
 [01:31:20] Caller 2:  
-Well, they did this in 1952. They held a press conference. It was the first and last press conference held by General Samford, and he said, " we don't know what. Basically, he said we don't know what is out there. We know something is there. We don't consider it a threat, and that's the end of the discussion.
+Well, they did this in 1952. They held a press conference. It was the first and last press conference held by General Samford, and he said, "we don't know what. Basically, he said we don't know what is out there. We know something is there. We don't consider it a threat, and that's the end of the discussion.
 
 [01:31:39] Art Bell:  
 Yeah. All right. East of the Rockies, you're on the air with Lee and Brit Elders. Where are you, please? Hello? No, I guess we missed them. Let's try it again. West of the Rockies, you're on the air with Lee and Brit Elders. Hello?

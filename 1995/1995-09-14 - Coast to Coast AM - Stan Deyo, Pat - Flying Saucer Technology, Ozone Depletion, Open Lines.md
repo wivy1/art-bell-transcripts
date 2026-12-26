@@ -37,7 +37,7 @@ Well, what I was doing was in my own private lab at home. A lot of mathematics a
 All right. How did that? As they approached you, on what basis did they take you way down to Australia?
 
 [00:13:53] Stan Deyo:  
-Well, Maxfield, Doctor Maxfield's exact words were something to the effect of, " My boy, don't ask now. Just understand that Australia is the place for you to finish your research. Not here. We're going to make everything available for you there and send you down there,” which they did do.
+Well, Maxfield, Doctor Maxfield's exact words were something to the effect of, "My boy, don't ask now. Just understand that Australia is the place for you to finish your research. Not here. We're going to make everything available for you there and send you down there,” which they did do.
 
 [00:14:09] Stan Deyo:  
 Look, they had had over 50 projects like this since the mid '50s in the United States, at least started there. Some had moved offshore down to the South Pole and into Australia, apparently in near the center of Australia. I did not know about those until they told me. I didn't even know they existed until these guys, you know, collared me. I still don't to this day know how they found out what I was doing.

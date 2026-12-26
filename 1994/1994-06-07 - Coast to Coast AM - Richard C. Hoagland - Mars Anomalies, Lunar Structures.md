@@ -1965,7 +1965,7 @@ And they will tell me, oh, and they'll tell me things they haven't told someone 
 [01:43:47] Art Bell:  
 All right, hold that thought. We're at the bottom of the hour. We'll be back. Got to get phone lines open here, Richard. All right, everybody, stand by. We'll get phone lines open coming next.
 
-My guest is Richard C. Hoagland, and he's blowing people away this morning. No question about that, blowing people away. As a matter of fact, I've got some faxes here, and we're about to get back to Richard C. Hoagland. One of them says, " Wow, wow, wow!" in giant letters at the top. Richard, I know you're listening, so contemplate this while I do a little work.
+My guest is Richard C. Hoagland, and he's blowing people away this morning. No question about that, blowing people away. As a matter of fact, I've got some faxes here, and we're about to get back to Richard C. Hoagland. One of them says, "Wow, wow, wow!" in giant letters at the top. Richard, I know you're listening, so contemplate this while I do a little work.
 
 What is the single most compelling piece of evidence that you have? Is it possible these reflections were just light on the camera lens itself, or perhaps defects in the film? That's one, Richard.
 
