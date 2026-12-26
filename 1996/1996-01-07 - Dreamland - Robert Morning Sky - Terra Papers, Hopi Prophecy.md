@@ -371,7 +371,7 @@ And I believe that many, many things are going to be happening-not just the eart
 And you're giving me a lot of news here. I've not heard a word about this. Where has this begun to occur?
 
 [00:43:59] Robert Morning Sky:  
-These have been reported on the Navajo reservation, which is in the Four Corners area here in the Southwest. My understanding is that there are some reports like this in Alaska. I will be happy to contact the individual and have them forward this to you, but I don't have them right here on hand, but I will have them faxed to you. But there are reports of six fingered children. I have photographs of some children. One that was born in the United States, not to a Native American family, but the granddaughter of a very, very close friend. And I promise you, it is unrecognizable. You know, as a six finger, you simply would have to be looking carefully in order to see it.
+These have been reported on the Navajo reservation, which is in the Four Corners area here in the Southwest. My understanding is that there are some reports like this in Alaska. I will be happy to contact the individual and have them forward this to you, but I don't have them right here on hand, but I will have them faxed to you. But there are reports of six-fingered children. I have photographs of some children. One that was born in the United States, not to a Native American family, but the granddaughter of a very, very close friend. And I promise you, it is unrecognizable. You know, as a six finger, you simply would have to be looking carefully in order to see it.
 
 [00:44:43] Art Bell:  
 All right. Well, then we have to talk quickly about Roswell or Socorro, whichever it was, and the Santilli footage with the six digits, fingers, and on the feet.

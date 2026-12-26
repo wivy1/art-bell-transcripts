@@ -1678,7 +1678,7 @@ You know. So there are different things that you can come up with. There was a w
 Do you have any idea the source of this anthrax attack?
 
 [02:05:33] Sean David Morton:  
-It's got it's governmental. I mean, if it's inhaled anthrax, it's got to be something that comes from a government. And I'm convinced that they're going to eventually track it down to Saddam, because you know he's got enough of this stuff actually going around that is weapons grade anthrax.
+It's got it's governmental. I mean, if it's inhaled anthrax, it's got to be something that comes from a government. And I'm convinced that they're going to eventually track it down to Saddam, because you know he's got enough of this stuff actually going around that is weapons-grade anthrax.
 
 [02:05:50] Art Bell:  
 Yeah, I think we know now. It's certainly weapons grade that has been said. I mean, fierce stuff, bad stuff.

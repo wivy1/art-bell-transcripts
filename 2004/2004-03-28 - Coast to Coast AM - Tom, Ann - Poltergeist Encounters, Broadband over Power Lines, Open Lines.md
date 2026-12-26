@@ -2425,7 +2425,7 @@ So you want to see him?
 Yeah.
 
 [02:16:52] Art Bell:  
-Okay. All right. Well, you've said it. So they were from the stars. Well, not all six fingered people are from the stars. I guess quite a few of them are right here on Earth, born on Earth, human beings, simply with six fingers. West of the Rockies, you're on the air. Hello.
+Okay. All right. Well, you've said it. So they were from the stars. Well, not all six-fingered people are from the stars. I guess quite a few of them are right here on Earth, born on Earth, human beings, simply with six fingers. West of the Rockies, you're on the air. Hello.
 
 [02:17:10] Caller 23 (Dennis):  
 Yeah. Hello, Art.

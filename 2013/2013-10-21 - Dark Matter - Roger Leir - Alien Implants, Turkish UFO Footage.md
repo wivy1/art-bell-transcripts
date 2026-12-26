@@ -767,7 +767,7 @@ Right on the nail's head.
 Okay.
 
 [01:47:49] Roger Leir:  
-Now I want to modify that by saying, you know, we yeah I've got thousands of abductee cases and a lot of them see grays, the typical you know bumper sticker black eyed grays.
+Now I want to modify that by saying, you know, we yeah I've got thousands of abductee cases and a lot of them see grays, the typical you know bumper sticker black-eyed grays.
 
 [01:48:07] Art Bell:  
 Right, right.

@@ -143,7 +143,7 @@ Oh, I can't believe I'm on here.
 You are.
 
 [00:28:42] Caller 3 (Eric):  
-Yeah. Oh, hello, Art. It's great to talk to you. Today I saw a triangular shaped aircraft in the air about eight o'clock today.
+Yeah. Oh, hello, Art. It's great to talk to you. Today I saw a triangular-shaped aircraft in the air about eight o'clock today.
 
 [00:28:50] Art Bell:  
 They're out there, all right.

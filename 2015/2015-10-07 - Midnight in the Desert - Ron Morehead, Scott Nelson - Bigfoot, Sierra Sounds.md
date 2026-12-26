@@ -2147,7 +2147,7 @@ But I did do that. I just want to let you know. I called every major radio stati
 All right, sir. Thank you. Yes. Do you have a question for my guest?
 
 [02:33:36] Caller 14:  
-Yes, sir. One thing. Tell that guy he don't believe that the Lord make any weird noises. Tell him to go down to the Houston Zoo and look at the gorillas. And also tell him to go and look at Our Lady of Fatima when that saucer shaped sun came down to Earth and went back to 70,000 people.
+Yes, sir. One thing. Tell that guy he don't believe that the Lord make any weird noises. Tell him to go down to the Houston Zoo and look at the gorillas. And also tell him to go and look at Our Lady of Fatima when that saucer-shaped sun came down to Earth and went back to 70,000 people.
 
 [02:33:55] Art Bell:  
 Well, the Lord would never do anything like that.

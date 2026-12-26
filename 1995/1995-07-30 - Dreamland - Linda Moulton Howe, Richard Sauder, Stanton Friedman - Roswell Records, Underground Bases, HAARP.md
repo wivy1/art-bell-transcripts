@@ -654,7 +654,7 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 All right,
 
 [01:06:25] Richard Sauder:  
-The only kind of information that there is a that there are in reality some of these nuclear powered tunneling machines in use and that work making tunnels here and there.
+The only kind of information that there is a that there are in reality some of these nuclear-powered tunneling machines in use and that work making tunnels here and there.
 
 Now, this is the kind of extremely soft information which I have been very careful to keep out of my book Underground Bases and Tunnels. I am not very fond of this kind of information. Which, by the way, is well, the UFO field is well.
 
@@ -792,7 +792,7 @@ Yeah.
 So you agree with that?
 
 [01:15:01] Richard Sauder:  
-My best guess would be that there could easily be these nuclear powered tunneling machines that are being secretly employed. However, I cannot document that.
+My best guess would be that there could easily be these nuclear-powered tunneling machines that are being secretly employed. However, I cannot document that.
 
 [01:15:12] Art Bell:  
 Yeah, I know, Richard. It's on the edge, but I mean, what about all these reports of hum in Taos, here in the valley? I think we talked about it last time. A lot of people who- I know a guy who sank a porch. I think I told you this story, and it hums so badly he had to tear the damn thing down.

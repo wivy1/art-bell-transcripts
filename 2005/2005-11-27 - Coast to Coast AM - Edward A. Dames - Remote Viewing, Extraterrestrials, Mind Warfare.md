@@ -792,7 +792,7 @@ And anything that could support that in terms of you know of defense against whe
 I'm listening.
 
 [00:58:50] Edward A. Dames:  
-Okay, the ultimate high ground is not orbiting nuclear weapons or things like that. Though anything in orbit, Art, is so vulnerable. You have no idea how vulnerable things are these days without getting the classified stuff. Something hanging out there in space it's vulnerable to space weapons that may or may not be there, directed energy weapons, and it's vulnerable to weapons, ground based weapons too.
+Okay, the ultimate high ground is not orbiting nuclear weapons or things like that. Though anything in orbit, Art, is so vulnerable. You have no idea how vulnerable things are these days without getting the classified stuff. Something hanging out there in space it's vulnerable to space weapons that may or may not be there, directed energy weapons, and it's vulnerable to weapons, ground-based weapons too.
 
 [00:59:13] Art Bell:  
 Still makes a hell of a first strike weapon.

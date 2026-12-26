@@ -1931,7 +1931,7 @@ Hello, Art. This is Bob in Houston again.
 Hello, Bob.
 
 [02:42:07] Caller 8 (Bob):  
-Hi. I was curious about. I've heard about nuclear powered lasers, especially satellite based lasers.
+Hi. I was curious about. I've heard about nuclear-powered lasers, especially satellite based lasers.
 
 [02:42:14] Art Bell:  
 Oh yes.

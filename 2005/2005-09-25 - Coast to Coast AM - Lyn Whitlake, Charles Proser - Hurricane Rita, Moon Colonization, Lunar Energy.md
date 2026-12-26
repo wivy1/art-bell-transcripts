@@ -1997,7 +1997,7 @@ Yes.
 Um, I, I-
 
 [02:28:24] Caller 18:  
-And that's really what needs to be focused on, is really stopping this poisoning from carbon based fuels, whether it's there or not. Even if we get it, that's where the earth has given us the warning. We've got to look someplace else. What really surprises me in all of this discussion is that we don't hear on Coast to Coast, and I listen quite regularly. And incidentally, I will say ditto to everyone else who gives you such compliments. It's a great, great service that you render.
+And that's really what needs to be focused on, is really stopping this poisoning from carbon-based fuels, whether it's there or not. Even if we get it, that's where the earth has given us the warning. We've got to look someplace else. What really surprises me in all of this discussion is that we don't hear on Coast to Coast, and I listen quite regularly. And incidentally, I will say ditto to everyone else who gives you such compliments. It's a great, great service that you render.
 
 [02:28:54] Art Bell:  
 Thank you.

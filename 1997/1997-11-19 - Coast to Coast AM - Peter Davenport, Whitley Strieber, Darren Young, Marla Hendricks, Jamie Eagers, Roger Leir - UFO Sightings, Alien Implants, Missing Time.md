@@ -416,7 +416,7 @@ Yes, the cloud is very unusual. It is a it has a number of different lights, lik
 The cloud formation aside, though, there is an object, isn't there?
 
 [00:56:23] Whitley Strieber:  
-That's right. An object. Actually, there are more objects than you can see in the snap on the website, in the Snappy picture on the website. Some objects move into the cloud from below and then out of the cloud from above. And in the Snappy, we've got one of those objects that moves out of the cloud from above is captured in the Snappy, moving very rapidly, little triangular shaped object.
+That's right. An object. Actually, there are more objects than you can see in the snap on the website, in the Snappy picture on the website. Some objects move into the cloud from below and then out of the cloud from above. And in the Snappy, we've got one of those objects that moves out of the cloud from above is captured in the Snappy, moving very rapidly, little triangular-shaped object.
 
 [00:56:47] Art Bell:  
 So you've got that videotape.

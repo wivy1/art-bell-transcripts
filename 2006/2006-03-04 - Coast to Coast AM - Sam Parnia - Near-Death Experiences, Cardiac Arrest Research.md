@@ -38,7 +38,7 @@ I have the same feeling, but I had-I think it has more to do with people like Al
 I hope you're right, because trust me when I tell you, anything Al Qaeda could do would pale in comparison to what Mother Nature could visit on us.
 
 [00:15:18] Caller 1 (Mike):  
-You're absolutely right about that. The second thing is, I watched the Discovery Channel the other night, and they had a documentary on that incident in, I believe it was Illinois, about the four or five police departments that saw the triangular shaped object with the lights on it.
+You're absolutely right about that. The second thing is, I watched the Discovery Channel the other night, and they had a documentary on that incident in, I believe it was Illinois, about the four or five police departments that saw the triangular-shaped object with the lights on it.
 
 [00:15:35] Art Bell:  
 Oh, my friend, I interviewed those police officers. I know all about it. Yes.
@@ -65,7 +65,7 @@ What do you think?
 I guess you know it's as good a theory as any I've heard.
 
 [00:16:52] Caller 1 (Mike):  
-You know, my brother, my brother saw. I'm guessing 30 years ago. He told me about three triangular shaped objects going to the sky silently.
+You know, my brother, my brother saw. I'm guessing 30 years ago. He told me about three triangular-shaped objects going to the sky silently.
 
 [00:17:01] Art Bell:  
 Yes.

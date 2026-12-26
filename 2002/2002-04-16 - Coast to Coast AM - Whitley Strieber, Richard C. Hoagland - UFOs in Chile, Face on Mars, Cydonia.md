@@ -3047,7 +3047,7 @@ Now you have two.
 All right, go get them, sir. Listen. So what? I mean, the chlorophyll thing really is important. In your opinion, what are the odds that what's been uncovered is in fact chlorophyll, Richard?
 
 [03:19:16] Richard C. Hoagland:  
-Well, the Russians reported from ground based studies evidence of chlorophyll. I wrote in the new edition of Monuments that Odyssey could find chlorophyll if they would ever give us a damn color image. And notice that we have no color images from Odyssey,
+Well, the Russians reported from ground-based studies evidence of chlorophyll. I wrote in the new edition of Monuments that Odyssey could find chlorophyll if they would ever give us a damn color image. And notice that we have no color images from Odyssey,
 
 [03:19:32] Art Bell:  
 Right?

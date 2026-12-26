@@ -147,7 +147,7 @@ No, it's our technology and probably burns liquid hydrogen or maybe liquid metha
 Uh huh. I understand that it is triangular in shape.
 
 [00:20:12] John Lear:  
-Well, that story comes from somebody saw it, I think, working on an oil rig in the North Sea, and it may be. But the thing that's interesting about this story is this guy saw a triangular shaped aircraft either refueling from a C-130 or being paced by a C-130. And I can assure you that a Mach 8 aircraft could probably not do that.
+Well, that story comes from somebody saw it, I think, working on an oil rig in the North Sea, and it may be. But the thing that's interesting about this story is this guy saw a triangular-shaped aircraft either refueling from a C-130 or being paced by a C-130. And I can assure you that a Mach 8 aircraft could probably not do that.
 
 We not fly that slow.
 

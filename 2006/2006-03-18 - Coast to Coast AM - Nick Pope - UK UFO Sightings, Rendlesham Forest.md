@@ -1027,7 +1027,7 @@ And and this UFO was seen, as I say, all around the country. But it was particul
 Yes.
 
 [00:58:50] Nick Pope:  
-RAF Cosford and RAF Shawbury, and it was seen by a patrol of Air Force police officers at the first military base. They made an official report to me afterwards, and the interesting thing is, then it headed towards the other base, which was just a few miles away, and the meteorological officer there took a phone call to say there's a UFO coming your way, and the base was pretty much shut down at night. It was just skeleton crew, so he walked out of his office and looked across the fields, and sure enough, he saw a bright light in the distance, and this thing got closer and closer until he saw that it wasn't a light, but it was the lights on the underside of a massive triangular shaped craft.
+RAF Cosford and RAF Shawbury, and it was seen by a patrol of Air Force police officers at the first military base. They made an official report to me afterwards, and the interesting thing is, then it headed towards the other base, which was just a few miles away, and the meteorological officer there took a phone call to say there's a UFO coming your way, and the base was pretty much shut down at night. It was just skeleton crew, so he walked out of his office and looked across the fields, and sure enough, he saw a bright light in the distance, and this thing got closer and closer until he saw that it wasn't a light, but it was the lights on the underside of a massive triangular-shaped craft.
 
 [00:59:43] Art Bell:  
 Oh God!

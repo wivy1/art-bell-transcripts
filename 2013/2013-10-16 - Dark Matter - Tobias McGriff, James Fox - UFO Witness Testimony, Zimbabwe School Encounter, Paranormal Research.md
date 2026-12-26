@@ -1382,7 +1382,7 @@ That's a pretty specific scenario. I've never heard of that specifically, but I'
 Oh yes.
 
 [03:00:49] James Fox:  
-Yeah, there was a lot of triangles. They had triangles, I think, over Phoenix. But there were some triangle footage that came out of Fresno a couple of years ago. Very impressive, actually. That seemed to be a very large triangular shaped platform, and some people had said that it was something that the military was responsible for flying. I'm not saying that all of them are, but I'm just saying that called the Tr three or the Tr three b something like this. Yeah. Heard of that?
+Yeah, there was a lot of triangles. They had triangles, I think, over Phoenix. But there were some triangle footage that came out of Fresno a couple of years ago. Very impressive, actually. That seemed to be a very large triangular-shaped platform, and some people had said that it was something that the military was responsible for flying. I'm not saying that all of them are, but I'm just saying that called the Tr three or the Tr three b something like this. Yeah. Heard of that?
 
 [03:01:18] Art Bell:  
 No, not by that designation. But I had one right over my head.

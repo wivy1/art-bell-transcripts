@@ -2975,7 +2975,7 @@ In what? What's in the package?
 Some information about the Hopi elders, about certain star signs.
 
 [03:17:32] Art Bell:  
-If you're a six fingered alien, send me a photograph.
+If you're a six-fingered alien, send me a photograph.
 
 [03:17:37] Caller 40:  
 Well, I had the fingers removed when I was born.

@@ -107,7 +107,7 @@ Definitely.
 Yeah, definitely. All right. So, if government, if some government did this from a plane with some new experimental technology, why would they do this? I mean, why would they do this? Why would they provide an answer to what was sent from Arecibo? Why would a government do that? I can see they might make circles. They might do other things, but why would they? Why would they do this? That doesn't make sense.
 
 [00:10:30] Colm Kelleher:  
-Well, I think you could certainly look at it from the humor because really, you know, the particularly the humanoid figure stuck in there with the large head, which is very classical Hollywood. You could also point out that silicon has been for decades has been discussed in the science fiction literature as the alternative to carbon based life.
+Well, I think you could certainly look at it from the humor because really, you know, the particularly the humanoid figure stuck in there with the large head, which is very classical Hollywood. You could also point out that silicon has been for decades has been discussed in the science fiction literature as the alternative to carbon-based life.
 
 [00:10:58] Art Bell:  
 I was in the Air Force, and there wasn't a lot of humor there. I mean, really.

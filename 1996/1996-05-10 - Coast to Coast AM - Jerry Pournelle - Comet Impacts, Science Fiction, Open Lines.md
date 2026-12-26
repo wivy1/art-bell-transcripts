@@ -593,7 +593,7 @@ Put an atom bomb under it and blow it off. That sucker'll move. And if you keep 
 Yes.
 
 [00:50:25] Jerry Pournelle:  
-And obviously, you have a ship on top of you have a dome, you have some springs to keep it from shaking everything to death. But you can have a several million pound spaceship, and in footfall, that's what we do. The in order to try to fight the aliens, we essentially build a space going nuclear powered battleship. There is nothing in that concept that wouldn't work. But it's you can't do it. The Treaty of Moscow prevents atmospheric nuclear weapons tests, and you certainly are talking about putting ten or fifteen nuclear weapons in the atmosphere to get it out of the atmosphere.
+And obviously, you have a ship on top of you have a dome, you have some springs to keep it from shaking everything to death. But you can have a several million pound spaceship, and in footfall, that's what we do. The in order to try to fight the aliens, we essentially build a space going nuclear-powered battleship. There is nothing in that concept that wouldn't work. But it's you can't do it. The Treaty of Moscow prevents atmospheric nuclear weapons tests, and you certainly are talking about putting ten or fifteen nuclear weapons in the atmosphere to get it out of the atmosphere.
 
 [00:51:06] Art Bell:  
 So it's kind of like putting on a firecracker under can when you were a kid.

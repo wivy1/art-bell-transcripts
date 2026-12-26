@@ -1289,7 +1289,7 @@ All right, back into the night with all of you, and again we're depending on you
 Yes, well, anyway, getting to about for him. The other time he worked there for 15 years, and he was a centrifuge operator, one of the senior master sergeant Air Force. And he would send me from time to time pictures and stuff that he had taken, and nothing really out of this world type of thing. The different saucers they craft, they were working on.
 
 [02:21:33] Art Bell:  
-That's pretty out of this world. He sent you pictures of saucer shaped stuff they were working on at Area 51.
+That's pretty out of this world. He sent you pictures of saucer-shaped stuff they were working on at Area 51.
 
 [02:21:38] Caller 7:  
 Yeah,

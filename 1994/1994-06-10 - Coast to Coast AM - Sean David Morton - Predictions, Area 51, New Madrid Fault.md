@@ -399,7 +399,7 @@ I don't know. That's the one piece of information I need to find out. If their s
 So I don't go out there as much as I did simply because there's not as much happening now on encounters. The one thing that we are going to cover is that there have been reports, and I've got some videotape on this that has been taken by some friends who've been out there. That the stuff that is actually being handled, that if there is any saucer stuff going on still out there, that the only way it can be seen, and this is a hint for all you Area 51 watchers, is you need second generation night scope equipment.
 
 [00:40:52] Sean David Morton:  
-And that if you went out there, if you go out there with infrared and night scopes, apparently, well, from this video, the people standing in the video didn't know what was going on. The camera was set up in such a way that there was a video camera with the night scope on it. No one was looking in it; it was just pointing at the sky. But there are these disc shaped objects moving all around, relatively close to the camera, and they were invisible to the naked eye.
+And that if you went out there, if you go out there with infrared and night scopes, apparently, well, from this video, the people standing in the video didn't know what was going on. The camera was set up in such a way that there was a video camera with the night scope on it. No one was looking in it; it was just pointing at the sky. But there are these disc-shaped objects moving all around, relatively close to the camera, and they were invisible to the naked eye.
 
 [00:41:13] Art Bell:  
 Some of the second generation Russian stuff available on the market is pretty reasonable.

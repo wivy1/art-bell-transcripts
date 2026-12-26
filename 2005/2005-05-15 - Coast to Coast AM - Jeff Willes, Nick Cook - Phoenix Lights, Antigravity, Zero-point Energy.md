@@ -538,7 +538,7 @@ Okay. On that note, you know, personally, I tend to think that they are most of 
 By that you mean extraterrestrial craft?
 
 [00:37:46] Caller 6:  
-Correct. Yes, extraterrestrial craft. And with that thought in mind, you know, as long as the government, I don't doubt that they do have experimental aircraft. But as long as people have been reporting seeing these triangular shaped craft,
+Correct. Yes, extraterrestrial craft. And with that thought in mind, you know, as long as the government, I don't doubt that they do have experimental aircraft. But as long as people have been reporting seeing these triangular-shaped craft,
 
 [00:38:04] Art Bell:  
 Yes.

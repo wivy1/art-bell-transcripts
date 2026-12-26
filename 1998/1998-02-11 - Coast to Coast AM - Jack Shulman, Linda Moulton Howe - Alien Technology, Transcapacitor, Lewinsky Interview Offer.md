@@ -1400,7 +1400,7 @@ Yeah, that may have been another witness.
 And then also tried to somehow correlate it to Sky Station, which is not that big.
 
 [02:29:03] Art Bell:  
-Which, by the way, any offensive space based platform would be a treaty buster, and anybody getting in the way of that would be in trouble.
+Which, by the way, any offensive space-based platform would be a treaty buster, and anybody getting in the way of that would be in trouble.
 
 [02:29:12] Jack Shulman:  
 Yeah, well, that's for sure, and in fact, interestingly or oddly, we've had a rather substantial controversy over its identity, what in fact it does, just in the last couple of days. Because, you know, rumors have been flying that this thing was re-tasked in July to move it to a parking orbit near the Gulf. In fact, for the purposes of both observation and or potentially assault, and that would time itself fairly precisely to it being needed for an assignment that might have related to our present controversial footing with the country of Iraq.

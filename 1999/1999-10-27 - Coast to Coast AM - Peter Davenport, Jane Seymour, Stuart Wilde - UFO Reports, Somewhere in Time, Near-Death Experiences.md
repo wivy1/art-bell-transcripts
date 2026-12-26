@@ -98,7 +98,7 @@ That's the biblical interpretation, or what the Koran says. I hope I'm wrong, Ar
 It's that serious. That busy.
 
 [00:13:59] Peter Davenport:  
-It's pretty busy. It fluctuates from day to day, of course, but yesterday was very busy. This is what our listeners have heard is only one report of the five reports we had. Five major reports, four of which were reporting triangular, very large triangular shaped objects. We took also another report from the state of Mississippi. Very good report from a gentleman who is a commercial pilot. He's a ham radio operator. He and his sons were standing outside at 23:12 Central Daylight Time last night, Tuesday night, and they saw a very very large object come at them.
+It's pretty busy. It fluctuates from day to day, of course, but yesterday was very busy. This is what our listeners have heard is only one report of the five reports we had. Five major reports, four of which were reporting triangular, very large triangular-shaped objects. We took also another report from the state of Mississippi. Very good report from a gentleman who is a commercial pilot. He's a ham radio operator. He and his sons were standing outside at 23:12 Central Daylight Time last night, Tuesday night, and they saw a very very large object come at them.
 
 [00:14:40] Art Bell:  
 We've got time. Go ahead.

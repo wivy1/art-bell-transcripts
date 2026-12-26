@@ -554,7 +554,7 @@ Well, it just seems to me that the environment from then till now has radically 
 Well, you're right. Of course, nobody was talking about global warming back then and polluting the heck out of the place.
 
 [01:03:39] Art Bell:  
-And the weather changing before our eyes. All of these things from fossil fuels. So it would seem to me the environment now today might be very different. So do you expect any day now to see some initiative from the president for nuclear powered stuff?
+And the weather changing before our eyes. All of these things from fossil fuels. So it would seem to me the environment now today might be very different. So do you expect any day now to see some initiative from the president for nuclear-powered stuff?
 
 [01:03:55] Stanton Friedman:  
 Well, he's talked about nuclear power plants, and there is around the world. The price of uranium has gone up steadily the last two years, and that reflects the fact that people around the world are pushing nuclear power plants because of that $60 barrel of oil, among other things.

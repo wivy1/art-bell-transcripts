@@ -803,7 +803,7 @@ Well, again, Art, that's when you have to kind of employ the filters that you bu
 What did you see there and then?
 
 [01:52:36] Nick Cook:  
-They were experimenting with these disc shaped metal plates, which when collapsed at a very, very high rate produced a microwave pulse. These were actually techniques that were developed by the Russians, but in back in the early 1990s, the Russians were emigrating or being kind of lured to the States by money. In a kind of strange reflection of what was happening in Nazi Germany in 1945, only this time the allure was money and not the fact that we actually conquered these guys. But you know, through technology like that, we know that the capability to develop this weaponry exists, so you have to then marry that up with what you are being told by people who, as you say, may have some advantage to gain from leaking you the information in the first place.
+They were experimenting with these disc-shaped metal plates, which when collapsed at a very, very high rate produced a microwave pulse. These were actually techniques that were developed by the Russians, but in back in the early 1990s, the Russians were emigrating or being kind of lured to the States by money. In a kind of strange reflection of what was happening in Nazi Germany in 1945, only this time the allure was money and not the fact that we actually conquered these guys. But you know, through technology like that, we know that the capability to develop this weaponry exists, so you have to then marry that up with what you are being told by people who, as you say, may have some advantage to gain from leaking you the information in the first place.
 
 [01:53:26] Art Bell:  
 But based on what you know and the pieces of the puzzle you put together, not just based on what you've been told by some sources, but other information, you do believe this weapon exists.
@@ -964,7 +964,7 @@ Well, either that, or you've got to take the device out the ICBM in the lift pha
 Yes, I mean this is another thing that's being developed: the airborne laser by Boeing and others, which is a massive laser in a Boeing 747 aircraft, which would stooge off a nation of threat, say Iraq, and would catch the Scud as it is rising in its boost phase.
 
 [02:13:59] Art Bell:  
-Gee, either that, Nick, or a space based weapon that would do essentially the same thing with more dispatch, more easily. That might be all the way out at 22,300 miles, you know, at the Clarke Belt or something, just waiting now. We're sort of backing away from treaties in this country where we said we weren't going to develop this kind of stuff. But what do you know? Are we proceeding full steam ahead, or what?
+Gee, either that, Nick, or a space-based weapon that would do essentially the same thing with more dispatch, more easily. That might be all the way out at 22,300 miles, you know, at the Clarke Belt or something, just waiting now. We're sort of backing away from treaties in this country where we said we weren't going to develop this kind of stuff. But what do you know? Are we proceeding full steam ahead, or what?
 
 [02:14:31] Nick Cook:  
 Well, I think again we're talking here about proliferation, and I think there is a great reluctance on the part of the U.S. and quite rightly so in some ways to militarize space. The moment you start militarizing space, I mean, we already have reconnaissance satellites up there. We have communication satellites up there that are military.

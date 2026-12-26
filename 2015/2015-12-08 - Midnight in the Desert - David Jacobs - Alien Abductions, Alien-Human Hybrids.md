@@ -139,7 +139,7 @@ They just refer them to local organizations, and they will accept UFO reports fr
 Yes.
 
 [00:20:49] David Jacobs:  
-The interesting thing is that the UFO phenomenon is exactly the same as it always was. It's although sometimes people say that they see more triangular shaped objects and larger objects than they used to in those days, but nothing has affected the UFO phenomenon itself. It is in no relation to the society or what the society thinks or the news media or television or anything like that.
+The interesting thing is that the UFO phenomenon is exactly the same as it always was. It's although sometimes people say that they see more triangular-shaped objects and larger objects than they used to in those days, but nothing has affected the UFO phenomenon itself. It is in no relation to the society or what the society thinks or the news media or television or anything like that.
 
 [00:21:13] Art Bell:  
 Well, God knows we're shielded from our own news. So here's a question for you: Is the phenomenon just an American one, or is it worldwide?
@@ -755,7 +755,7 @@ Welcome from KBET in Las Vegas, Art. I'd like to ask the doctor a question about
 Okay, it's a good question. It's a fair enough question. People try to imagine when you say insectoid. What? Go ahead, doctor.
 
 [01:38:03] David Jacobs:  
-Most people describe them as looking like, sort of like praying mantises. They have a triangular shaped head. The eyes point straight down. There's no mouth to speak of. From what I can gather, there's no ears, there's no nose or anything like that, and they're very, very thin. Sometimes they wear robes of all things. I do not know why, but people will report this every once in a while. And sometimes these robes have like high collars on the back of their necks. I don't understand it because aliens don't have a sense. Because everything is telepathic, they don't have a sense of music. They don't have a sense of beauty. They don't have a sense of art, literature. They don't have a sense of anything like that. So everything inside is sterile. And the way that hybrids dress while on board is extremely plain. A beige, a pair of pants for the males and a pullover shirt, a beige dress for the females with three-quarter length sleeves, and that's it.
+Most people describe them as looking like, sort of like praying mantises. They have a triangular-shaped head. The eyes point straight down. There's no mouth to speak of. From what I can gather, there's no ears, there's no nose or anything like that, and they're very, very thin. Sometimes they wear robes of all things. I do not know why, but people will report this every once in a while. And sometimes these robes have like high collars on the back of their necks. I don't understand it because aliens don't have a sense. Because everything is telepathic, they don't have a sense of music. They don't have a sense of beauty. They don't have a sense of art, literature. They don't have a sense of anything like that. So everything inside is sterile. And the way that hybrids dress while on board is extremely plain. A beige, a pair of pants for the males and a pullover shirt, a beige dress for the females with three-quarter length sleeves, and that's it.
 
 [01:39:19] Art Bell:  
 Okay. How tall are they?

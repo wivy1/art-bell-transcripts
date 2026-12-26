@@ -1112,7 +1112,7 @@ We know that the ranch is not particularly special. In other words, one of the f
 In what sort of radius?
 
 [01:30:18] Colm A. Kelleher:  
-We went out to between half a mile to one mile, maybe a couple of miles, and many of the neighbors in that area. Obviously, a certain percentage refused to talk for whatever reason. A lot of people want to maintain their privacy up in northeastern Utah. But the ones that did talk, there was a lot of confirmation, a lot of corroboration of the kinds of things that were documented on this property were happening in the general area, and that includes everything from animal mutilations to silvery discs that were seen during daylight, to large black triangular shaped objects, small black triangular shaped objects, and then a whole variety intermixed with these craft, a whole variety of paranormal phenomena, things appearing, disappearing, almost like poltergeists.
+We went out to between half a mile to one mile, maybe a couple of miles, and many of the neighbors in that area. Obviously, a certain percentage refused to talk for whatever reason. A lot of people want to maintain their privacy up in northeastern Utah. But the ones that did talk, there was a lot of confirmation, a lot of corroboration of the kinds of things that were documented on this property were happening in the general area, and that includes everything from animal mutilations to silvery discs that were seen during daylight, to large black triangular-shaped objects, small black triangular-shaped objects, and then a whole variety intermixed with these craft, a whole variety of paranormal phenomena, things appearing, disappearing, almost like poltergeists.
 
 [01:31:11] Art Bell:  
 What is the present state at the ranch? Is this still going on?

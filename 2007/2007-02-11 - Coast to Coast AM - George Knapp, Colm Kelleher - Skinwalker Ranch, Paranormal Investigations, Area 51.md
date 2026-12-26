@@ -1151,7 +1151,7 @@ Yeah, yeah, and I suppose there might be a vault somewhere, but it's not a vault
 Jason in San Diego, you're on with George Knapp. Hi.
 
 [02:23:58] Caller 18 (Jason):  
-Well, I'd like to say that there are nuclear powered aircraft. In fact, the U-2 and the SR-71 are both nuclear powered. And I also want to say this: that in 1989,
+Well, I'd like to say that there are nuclear-powered aircraft. In fact, the U-2 and the SR-71 are both nuclear powered. And I also want to say this: that in 1989,
 
 [02:24:08] Art Bell:  
 Wait, wait, wait, stop, stop there. I'm not aware they're nuclear powered. No,

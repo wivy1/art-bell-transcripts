@@ -2065,7 +2065,7 @@ Look, look, we the world now knows how to build H bombs, right?
 Oh
 
 [02:13:07] Richard C. Hoagland:  
-Yes. And there are a bunch of people running around the Soviet Union trying to sell weapons grade plutonium to the highest bidder,
+Yes. And there are a bunch of people running around the Soviet Union trying to sell weapons-grade plutonium to the highest bidder,
 
 [02:13:14] Art Bell:  
 Right? Yes, indeed.

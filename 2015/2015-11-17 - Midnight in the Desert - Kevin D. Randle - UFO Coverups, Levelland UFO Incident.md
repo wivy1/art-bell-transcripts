@@ -495,7 +495,7 @@ Well, it's the same investigative problem that we've always had. It comes back t
 Okay. Well, there's been some of that. Look at Phoenix and the lights in Phoenix. How about that one?
 
 [00:54:02] Kevin D. Randle:  
-But you've got you could not put together the triangulation that you could if you've got a still footage. There were problems with some of it. Some of it was clearly flares. Some of it was clearly a huge triangular shaped craft moving across the state of Arizona, and the photographic footage you could not use it to triangulate that way, unfortunately. But we need something like that where you've got the people at multiple locations photographing the same thing at the same time, and you independently discovering these witnesses. So you could get their stories. You could get measurements from the photographs that they made, and we just don't get that sort of thing. And I was wondering, there was a picture taken of a meteor skipping over the skipping back out of the atmosphere, taken over the Grand Tetons. Oh, and I don't know how long ago I've seen the picture.
+But you've got you could not put together the triangulation that you could if you've got a still footage. There were problems with some of it. Some of it was clearly flares. Some of it was clearly a huge triangular-shaped craft moving across the state of Arizona, and the photographic footage you could not use it to triangulate that way, unfortunately. But we need something like that where you've got the people at multiple locations photographing the same thing at the same time, and you independently discovering these witnesses. So you could get their stories. You could get measurements from the photographs that they made, and we just don't get that sort of thing. And I was wondering, there was a picture taken of a meteor skipping over the skipping back out of the atmosphere, taken over the Grand Tetons. Oh, and I don't know how long ago I've seen the picture.
 
 [00:55:05] Art Bell:  
 Yeah,
@@ -1039,7 +1039,7 @@ So the thing is, is I was coming back from a science competition in Yuma, Arizon
 Okay,
 
 [01:45:45] Kevin D. Randle:  
-There were quite a number of reports throughout Arizona, from Tucson, I think, all the way up to Kingman, of an object, a triangular shaped object. Sometimes it was brightly lighted, sometimes it wasn't. But there's a number of reports about that that object, and I think of the some of the footage from Phoenix itself that probably were flares, but there were a lot of other sightings in the area around Phoenix and throughout Arizona of a larger object that traversed the entire state. So there's a some good information and evidence of this whole thing.
+There were quite a number of reports throughout Arizona, from Tucson, I think, all the way up to Kingman, of an object, a triangular-shaped object. Sometimes it was brightly lighted, sometimes it wasn't. But there's a number of reports about that that object, and I think of the some of the footage from Phoenix itself that probably were flares, but there were a lot of other sightings in the area around Phoenix and throughout Arizona of a larger object that traversed the entire state. So there's a some good information and evidence of this whole thing.
 
 [01:46:24] Caller 3 (Troy):  
 Wow, yeah, no, that's exactly that sounds pretty close to what I remember seeing. And I was in a car with other people, and we've talked about it since then. But I just had no other idea for there other stuff going on. So thank you. That's awesome.

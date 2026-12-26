@@ -1268,7 +1268,7 @@ Yeah.
 But transporting it from fifty different places to one place, well, it has its own set of problems.
 
 [01:51:17] Andrew Karam:  
-Yeah, there's that too. I, as I mentioned before, I grew up in Ohio, and they used to trans or transfer the weapons grade uranium from the uranium enrichment plant there to wherever it was the next step to make the nuclear weapons, and they did that without any of those shipments getting stolen. You know, we can transport it safely, but obviously nothing is perfect. You know, what we have to do is to try to reduce the risks as much as we can, and then hopefully have enough contingencies built in or well enough trained people to try to cope with the unexpected.
+Yeah, there's that too. I, as I mentioned before, I grew up in Ohio, and they used to trans or transfer the weapons-grade uranium from the uranium enrichment plant there to wherever it was the next step to make the nuclear weapons, and they did that without any of those shipments getting stolen. You know, we can transport it safely, but obviously nothing is perfect. You know, what we have to do is to try to reduce the risks as much as we can, and then hopefully have enough contingencies built in or well enough trained people to try to cope with the unexpected.
 
 [01:51:54] Art Bell:  
 Okay, Dan in Canada, way up north, you're on the air with Andy. Hi.
@@ -1787,7 +1787,7 @@ Now, believe it or not, they built a nuclear airplane back in the '60s.
 Is it car?
 
 [02:25:53] Andrew Karam:  
-Oh, yeah, but well, okay. So I guess I'm generalizing again, figuring if it's up in the air and flying that it counts. But they did have a flying nuclear powered aircraft in the '60s, and the problem was it had just put out too much radiation. And the reason for that is because you got the weight constraints. If you are going to make something that puts out enough power, but is light enough to get up into the air. You got to do away with a lot of the shielding and the other support systems that keep the outside or the rest of the world safe. And they couldn't figure out how to do that. Yeah, but
+Oh, yeah, but well, okay. So I guess I'm generalizing again, figuring if it's up in the air and flying that it counts. But they did have a flying nuclear-powered aircraft in the '60s, and the problem was it had just put out too much radiation. And the reason for that is because you got the weight constraints. If you are going to make something that puts out enough power, but is light enough to get up into the air. You got to do away with a lot of the shielding and the other support systems that keep the outside or the rest of the world safe. And they couldn't figure out how to do that. Yeah, but
 
 [02:26:27] Art Bell:  
 Isn't it you know distributed into the air and sort of melts into the air, right?

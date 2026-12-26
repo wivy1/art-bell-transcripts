@@ -872,7 +872,7 @@ Well, myth with the map. Yeah, is it all started back in the 1930s when Edgar Ca
 Right.
 
 [01:45:40] John Hogue:  
-This is based on a dream a waking dream he had where he saw himself two lives from now in the year 2100 A.D. being taken in a silver cigar shaped hovering ship.
+This is based on a dream a waking dream he had where he saw himself two lives from now in the year 2100 A.D. being taken in a silver cigar-shaped hovering ship.
 
 [01:45:52] Art Bell:  
 I've never heard of those.

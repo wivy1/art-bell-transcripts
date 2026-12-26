@@ -1487,7 +1487,7 @@ Yeah, I think preparation is always a good thing. Again, I grew up around grandp
 Oh yeah.
 
 [01:55:33] Cody Lundin:  
-That when preparation is done in fear, when it's done in a fear based thing, it's temporary at best. And so, if people want to be a part of the prepping movement because they really dig simplifying their lives and being more self-reliant and not being a slave and you know, turning their kids on to how a tomato really grows and that it's actually you know a plant before it's a vegetable, I think that's great, and I'll totally support that. What I won't support is the fearmongering BS.
+That when preparation is done in fear, when it's done in a fear-based thing, it's temporary at best. And so, if people want to be a part of the prepping movement because they really dig simplifying their lives and being more self-reliant and not being a slave and you know, turning their kids on to how a tomato really grows and that it's actually you know a plant before it's a vegetable, I think that's great, and I'll totally support that. What I won't support is the fearmongering BS.
 
 [01:56:02] Art Bell:  
 Okay, well, all right. So here's a straight-up question for you: If you live on the 50th floor of a high-rise in any major city, doesn't matter, and the power goes out, that place short of generators is a tomb, right?
