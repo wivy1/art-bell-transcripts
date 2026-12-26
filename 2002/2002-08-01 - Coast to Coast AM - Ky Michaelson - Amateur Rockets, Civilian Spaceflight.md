@@ -12,9 +12,6 @@ There was an occurrence while I was away that not enough attention was paid to, 
 
 Stop! This is the LAPD. The recording says, " We have just taken your photograph. We will use that photograph to prosecute you. Leave now." Similar cameras are planned for use in South Los Angeles location. Some mounted near abandoned buildings to discourage squatters. So, what do you think, folks? Stop! We have your picture. We'll use it to prosecute you. We are the police. We have you on tape. You're dead meat. We'll be right back.
 
-[00:20:59] Unknown Speaker 1:  
-Time with
-
 [00:23:01] Art Bell:  
 Boy, it feels good to be back. I'll tell you. By the way, one more medical addendum, and my doctor doubled my dose of anti-inflammatories. I take a very, very strong anti-inflammatory, and now I'm taking twice as much. Coming up at the top of the hour is Ky Michaelson. He's a guy who built all the rockets for the movie *October Sky*. Remember that awesome movie? Ky Michaelson, top of the hour tonight.
 
@@ -52,19 +49,25 @@ I just started listening to you the last eight months. I'll make this as quick a
 I know.
 
 [00:25:26] Caller 1 (Teresa):  
-And he says, "An awesome guy on the radio. You've got to hear him." I turned you on once, and I've been addicted ever since.
+And he says, "An awesome guy on the radio. You've got to hear him." I turned you on once, and
+
+[00:25:31] Art Bell:  
+All right.
+
+[00:25:31] Caller 1 (Teresa):  
+I've been addicted ever since.
 
 [00:25:32] Art Bell:  
-Let's hear the episode.
+Let's hear the
 
-[00:25:34] Caller 1 (Teresa):  
+[00:25:33] Caller 1 (Teresa):  
 Okay.
 
-[00:25:34] Unknown Speaker 2:  
-Okay.
+[00:25:33] Art Bell:  
+episode that...
 
 [00:25:34] Caller 1 (Teresa):  
-What happened to me was a fellow came into the gas station. He couldn't pump his gas. I had to instruct him. Make a long story short, go out and show him how to do it.
+Okay. What happened to me was a fellow came into the gas station. He couldn't pump his gas. I had to instruct him. Make a long story short, go out and show him how to do it.
 
 [00:25:43] Art Bell:  
 You had to show him how to pump gas.
@@ -796,16 +799,19 @@ And by the way, when you finally saw *October Sky*, were you as moved by that mo
 Very much so. I've seen at least ten times. Very much. Ten times. Yeah, I've seen it going on probably ten times.
 
 [01:04:00] Art Bell:  
-All right, Ky Michaelson, hold it right there. He built most of the rockets in October Sky. What a movie that was! And he's planning to launch a rocket into space. And I've got to go look at the big Kahuna. For years, I have wanted to put a really big rocket right out on my front lawn. And I didn't know if I'd need a license for that. But I guess if, like a gun, it's not loaded, there's nobody around here to know cool out there. So that's what I'm going to be doing, I guess, building a rocket. I'm Art Bell, and this is Coast to Coast AM, through the night like a freight train.
-
-[01:05:59] Unknown Speaker 1:  
-Now
+All right, Ky Michaelson, hold it right there. He built most of the rockets in October Sky. What a movie that was! And he's planning to launch a rocket into space. And I've got to go look at the big Kahuna. For years, I have wanted to put a really big rocket right out on my front lawn. And I didn't know if I'd need a license for that. But I guess if, like a gun, it's not loaded, there's nobody around here to know that. So cool out there. So that's what I'm going to be doing, I guess, building a rocket. I'm Art Bell, and this is Coast to Coast AM, through the night like a freight train.
 
 [01:06:45] Art Bell:  
-Oh, I've got to ask real quick. Hey, Ky, the front of your website there-that that rocket where it says Rocket Man-is that Big Kahuna?
+Oh, I've got to ask real quick. Hey, Ky, the front of your website there,
+
+[01:06:49] Ky Michaelson:  
+Yeah.
+
+[01:06:49] Art Bell:  
+that that rocket where it says Rocket Man-is that Big Kahuna?
 
 [01:06:53] Ky Michaelson:  
-No, you got to dig into dig into that.
+No, you got to dig into, dig into that right there.
 
 [01:06:56] Art Bell:  
 All right, all right, stay right there.
@@ -817,7 +823,13 @@ You'll see different models in there.
 All right, we'll go to Big Kahuna in a minute. I got to see that. That's going in my front yard. No question about it.
 
 [01:07:31] Art Bell:  
-Once again, here's Ky Michaelson. All right, Ky, I'm on your website, and I see where it says like rocket kits. Yeah. Is that what I click on?
+Once again, here's Ky Michaelson. All right, Ky, I'm on your website, and I see where it says like rocket kits.
+
+[01:07:37] Ky Michaelson:  
+Yeah.
+
+[01:07:37] Art Bell:  
+Is that what I click on?
 
 [01:07:38] Ky Michaelson:  
 Click onto there, and you'll see the Big Kahuna in there.
@@ -832,19 +844,16 @@ If you click on if on the left hand side, you go in. There's the hybrid dart, DR
 Skyhog. Enter of elephant. Let's see. I'm kind of where do I actually click on these? I see all these different rockets here.
 
 [01:08:04] Ky Michaelson:  
-Well, if you click right onto that, it's in blue,
-
-[01:08:07] Unknown Speaker 3:  
-Light
+Well, if you click right onto that, it's in blue, light blue.
 
 [01:08:09] Art Bell:  
-Blue, light blue,
+Light blue.
 
 [01:08:10] Ky Michaelson:  
-Dark blue, and the light blue on top of it. Okay.
+Dark blue, and the light blue on top of it.
 
 [01:08:13] Art Bell:  
-Well, going to keep trying. I'll keep trying because I want to see this thing. All right, I'll just keep trying. All right, look. You attached. I guess before you built rockets, you built bombs, or did you?
+Okay, well, going to keep trying. I'll keep trying because I want to see this thing. All right, I'll just keep trying. All right, look. You attached. I guess before you built rockets, you built bombs, or did you?
 
 [01:08:25] Ky Michaelson:  
 Ah, boy, yeah. I probably shouldn't talk about that. Well, you know, I had a chemistry set. I was young. You know, nowadays you can't talk. Nowadays you can't even think pipe bombs because you know back in the fifties and the sixties, kids played with that kind of stuff, and it was no big deal. But now you have a lot of you know people out there that want to hurt people. But yeah, you know, back then it was no big deal to you know to make things like that.
@@ -1199,14 +1208,23 @@ And he had high heels on, and when they when the they were all the band band wou
 [01:26:24] Art Bell:  
 High heels. Ky Michaelson, hold it right there. All right, we're going to take a break. We'll be right back from the High Desert. I'm Art Bell. This is Coast to Coast AM, screaming across the nation at speed of light.
 
-[01:28:24] Unknown Speaker 1:  
-Guilty
-
 [01:29:20] Art Bell:  
 Well, I found it, the Big Kahuna. Here it is. Let's see, it weighs 55 pounds. Its diameter is 11 feet 41 inches. It's 19 feet 7 inches tall. That's perfect. It's got three fins. And you can read all about it as Big Kahuna, and that just go oh so well in my front yard. It's according to his website, $875. That that one's going right out front, baby, right out front. I'm Art Bell. My guest is Ky Michaelson. He'll be right back.
 
 [01:32:19] Art Bell:  
-Once again, here is Ky Michaelson. Ky, welcome back. How you doing there? I'm doing just fine. And now, listen. I'm told that you are getting ready to or preparing to launch a rocket actually out of the atmosphere, actually into space. Can you tell us about that?
+Once again, here is Ky Michaelson. Ky, welcome back.
+
+[01:32:24] Ky Michaelson:  
+How you doing there, Art?
+
+[01:32:25] Art Bell:  
+I'm doing just fine.
+
+[01:32:26] Ky Michaelson:  
+Great.
+
+[01:32:27] Art Bell:  
+And now, listen. I'm told that you are getting ready to or preparing to launch a rocket actually out of the atmosphere, actually into space. Can you tell us about that?
 
 [01:32:40] Ky Michaelson:  
 Yeah, we were just out there, June 26th, 27th, and 28th. And unfortunately, we had really high winds.
@@ -1851,13 +1869,13 @@ Well, yeah. Well, no, not now because I have too much to lose. I have a home, I 
 Your young wife would hate that. My wife has what she calls veto power, you know, and I occasionally want to do things that hang gliding. I'm big on hang gliding, and oh well, yeah, I know, but she extends this veto power, and I'm wondering if your wife is. Oh
 
 [02:10:12] Ky Michaelson:  
-Yeah, she's in the kind of the veto power right now. I promised her last October that I wasn't going to spend any more money on this project, and yet,
+Yeah, she's in the kind of the veto power right now. I promised her last October that I wasn't going to spend any more money on this project, and...
 
 [02:10:21] Art Bell:  
-And yet you have, Ky. Hold on a second, okay.
+And yet, and yet you have, Ky. Hold on a sec, okay?
 
-[02:11:16] Unknown Speaker 1:  
-Mind.
+[02:10:23] Ky Michaelson:  
+Sure.
 
 [02:12:34] Art Bell:  
 Okay, we're about to do it, everybody. Ky Michaelson is my guest, stuntman, rocket guy. If you've got any questions about rocketry, putting things into space, stunts, what he's done his life, his entire life. Now we're about open phone lines. You can ask questions. So you've got the numbers. You know where they are. Let's rock.
@@ -2171,26 +2189,23 @@ And I understand that the physics involved in that and the math involved in it m
 [02:29:29] Ky Michaelson:  
 Yes, we have a program to figure that out, and I mean, we even had for the government we had to do a thousand simulations of what if situations if they if something happened, a thousand of them.
 
-[02:29:42] Caller 11:  
+[02:29:42] Art Bell:  
 Wow.
 
-[02:29:42] Ky Michaelson:  
+[02:29:42] Caller 11:  
 Really?
 
 [02:29:44] Caller 11:  
-So you're pretty confident you're going to be able to recover it then? Oh yeah,
+So you're, you're pretty confident you're going to be able to recover it then?
 
 [02:29:47] Ky Michaelson:  
-Sure. Yeah.
+Oh yeah, sure. Yeah. Oh yeah.
 
 [02:29:48] Caller 11:  
-Oh
-
-[02:29:48] Unknown Speaker 4:  
-Yeah.
+Oh, that's...
 
 [02:29:48] Ky Michaelson:  
-Very much so. I mean, that's our whole goal is to recover. I mean, that's a pretty good trophy that someday will probably be in the Smithsonian because it'll be a part of history. I mean, it's very important that we.
+Very much so. I mean, that's our whole goal is to recover it. I mean, that's a pretty good trophy that someday will probably be in the Smithsonian because it'll be a part of history. I mean, it's very important that we.
 
 [02:29:58] Art Bell:  
 Yeah, it'd be the first private civilian,

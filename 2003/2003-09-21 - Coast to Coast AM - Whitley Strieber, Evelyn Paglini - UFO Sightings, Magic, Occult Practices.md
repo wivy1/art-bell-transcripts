@@ -769,17 +769,14 @@ I mean, they can't believe it, but once they first evoke and conjure and create 
 [01:03:01] Art Bell:  
 Well, when we get back in a moment, we're at we're at a break point here. When we get back, we'll continue talking about. We're not going to exclusively now, mind you, talk about the wicked sides of magic, but we are going to cover an awful lot of it. I had no idea it was out out there on the highways and the interstates across our nation. Fascinating. My guest is Evelyn Paglini.
 
-[01:03:44] Unknown Speaker 1:  
-Now.
-
-[01:04:29] Unknown Speaker 2:  
-About anything.
-
-[01:04:51] Ross Mitchell (recording):  
+[01:05:01] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks
 
 [01:05:38] Art Bell:  
-From the high desert town of Pahrump, Nevada. Good morning, everybody, and it is morning in most time zones we're serving, but not all. My guest is a witch, Doctor Evelyn Paglini, and we are talking about the craft. You can stay right where you are. There is much ahead. fact, not all of you may be aware of. My wife Ramona is a practitioner to some degree of the craft, and when I go into our backyard, aside from that which is growing that I love and eat on frequent basis, she grows those for me. There's this gigantic field of herbs. I mean, Evelyn, we have herbs growing from stem to stern out there. All kinds of strange herbs that give off a very unusual, not bad, but a very unusual smell. And she's taken to growing all these herbs. Are they one of the tools? Are they not of the craft? What do herbs do? What is what's it all about?
+From the high desert town of Pahrump, Nevada. Good morning, everybody, and it is morning in most time zones we're serving, but not all. My guest is a witch, Doctor Evelyn Paglini, and we are talking about the craft. You just stay right where you are. There is much ahead.
+
+[01:06:05] Art Bell:  
+A fact not all of you may be aware of. My wife Ramona is a practitioner to some degree of the craft, and when I go into our backyard, aside from that which is growing that I love and eat on frequent basis, she grows those for me. There's this gigantic field of herbs. I mean, Evelyn, we have herbs growing from stem to stern out there. All kinds of strange herbs that give off a very unusual, not bad, but a very unusual smell. And she's taken to growing all these herbs. They're one of the tools, are they not, of the craft? What do herbs do? What is what's it all about?
 
 [01:06:47] Evelyn Paglini:  
 Well, I'll tell you one thing. They've always had roots and herbs and barks and spices, and they've been used by, oh God, the wise men to replenish their energies and to cure the sick. You can nourish the body. You can also present it to your deities. They have a vibration. They have an energy, and when tapped into, they can be utilized as a tool, as an aid. If you want to protect your home, you could use some rue or some five finger grass or some bodo leaves.

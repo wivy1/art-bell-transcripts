@@ -13,7 +13,7 @@ This is KOMO. KOMO. KOMO. News Talk 1000.
 [00:00:59] Unknown Speaker 2:  
 ABC's Barbara Starr at the Pentagon.
 
-[00:01:49] Unknown Speaker 3:  
+[00:01:49] Unknown Speaker 3 (recording):  
 Coast to Coast with Art Bell now on KOMO News Talk 1000.
 
 [00:01:54] Art Bell:  
@@ -286,7 +286,7 @@ This is KOMO. KOMO. KOMO. News Talk 1000.
 [00:28:35] Jeff French:  
 At 10:33, the KOMO 24-hour traffic network reports no problems on our roadways. State Patrol saying no accidents, no stalls to hamper your drive this late Friday evening. The KOMO Weather Center forecast rain developing overnight with gusty southeasterly winds, our low near 40. Saturday, the rains turn to showers and the showers will decrease in the afternoon with the high tomorrow approaching the 50-degree range.   I'm Jeff French with Art Bell on KOMO News Talk 1000.
 
-[00:29:21] Unknown Speaker 3:  
+[00:29:21] Unknown Speaker 3 (recording):  
 Wow, Art Bell's now on when you're actually awake. Coast to Coast with Art Bell now starts at 7 p.m. on KOMO News Talk 1000.
 
 [00:30:41] Ross Mitchell (recording):  
@@ -585,7 +585,7 @@ Hello, Art Bell.
 [00:50:38] Art Bell:  
 That's me.
 
-[00:50:40] Ross Mitchell:  
+[00:50:40] Ross Mitchell (recording):  
 Call us toll free at 1-800-618-8255.
 
 [00:50:45] Art Bell:  
@@ -645,7 +645,7 @@ Excuse me, but you said it about a month ago, and I have called at least a half 
 [00:52:21] Art Bell:  
 Well, it's your only solution, my dear. So I suggest you keep at it, and if they can do it, they will. From the High Desert, this is Coast to Coast AM. Sylvia Browne next.
 
-[00:53:34] Unknown Speaker 4 (recording):  
+[00:54:34] Unknown Speaker 4 (recording):  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic and weather station, and the home of the Huskies.
 
 [00:54:44] Unknown Speaker 5:  
@@ -654,14 +654,17 @@ From ABC News.
 [00:54:47] Gil Fox:  
 I'm Gil Fox, and what are we gonna do now?
 
-[00:54:51] John Warner:  
+[00:54:51] John Warner (recording):  
 We gotta forget about President Clinton and think about the country and the job we've got to do.
 
 [00:54:56] Gil Fox:  
 Virginia Republican Senator John Warner, after the vote acquitting President Clinton in the Senate impeachment trial, the Republicans did not get even a simple majority on either of the two articles of impeachment. And when all was said and done, ABC News polling analyst Gary Langer says the public was not happy to have had a trial in the first place.
 
 [00:55:13] Gary Langer:  
-Average Americans are greeting the end of the Clinton impeachment saga with a resounding raspberry. Majorities in this poll say the case never should have come to trial. It weakened their faith in the system, and the final Senate vote was just more partisan politics. The only silver lining is in public support for the outcome, with six in ten favoring the Senate vote to acquit the president, but no one comes out a hero. Nearly half the public thinks that when Mr. Clinton apologized again after the vote, he was not being sincere. The poll has an error margin of plus or minus four and a half percentage points.
+Average Americans are greeting the end of the Clinton impeachment saga with a resounding raspberry. Majorities in this poll say the case never should have come to trial. It weakened their faith in the system, and the final Senate vote was just more partisan politics. The only silver lining is in public support for the outcome, with six in ten favoring the Senate vote to acquit the president, but no one comes out a hero. Nearly half the public thinks that when Mr. Clinton apologized again after the vote, he was not being sincere.
+
+[00:55:39] Gil Fox:  
+The poll has an error margin of plus or minus four and a half percentage points.
 
 [00:55:43] Gil Fox:  
 The president is moving on, it seems, planning on sending U.S. troops with a NATO force to Yugoslavia to police a peace treaty if one is negotiated. This is ABC's Barbara Starr in Washington.
@@ -672,7 +675,7 @@ Under the current plan, the U.S. Marine Corps would send about 2,200 troops into
 [00:56:24] Gil Fox:  
 If no peace treaty is agreed on, NATO has threatened military measures against both sides. The decision may come in the morning in the pilots' dispute with American Airlines. The judge is to decide if the union's guilty of contempt for not bringing pilots back to work. The job action over pay has caused thousands of flights to be canceled, hundreds of thousands of travelers stranded all across the nation. You're listening to ABC News.
 
-[00:56:42] Unknown Speaker 3:  
+[00:56:42] Unknown Speaker 3 (recording):  
 Best news in the morning. Best talk all day. KOMO News Talk 1000.
 
 [00:56:50] Jeff French:  
@@ -681,7 +684,7 @@ At 11:02, I'm Jeff French with our top local story. A few thousand gallons of ad
 [00:59:45] Unknown Speaker 6:  
 Your used car, van, or pickup will help. Your used RV will help also, and so will your boat or motorcycle. Your donation to Seattle Emergency Housing Service will make life better for families with children who are homeless and who need a clean, affordable, and safe place to live until they can get back on their feet again. They'll turn your donated car, RV, boat, pickup, or motorcycle into cash to help them provide housing for families in need. With your donation, they'll keep families with children from being homeless, provide meaningful activities for youth, and help people secure permanent and affordable housing. And your sharing and caring will help to make our community a better place for everyone. Donate your used car, boat, RV, van, truck, or motorcycle to Seattle Emergency Housing Service. They'll take it whether it runs or not. There's no cost to you because they'll pay for the towing. You can even get a tax break for the fair market value of your vehicle. Call Seattle Emergency Housing Service today to make arrangements at 206-461-3660. 206-461-3660. Seattle Emergency Housing Service.
 
-[01:00:40] Unknown Speaker 3:  
+[01:00:40] Unknown Speaker 3 (recording):  
 Coast to Coast with Art Bell. Now on KOMO News Talk 1000.
 
 [01:01:30] Ross Mitchell (recording):  
@@ -914,11 +917,11 @@ It's interesting. A fellow called just before the top of the hour and said, "Dan
 [01:27:26] Jeff French:  
 At 11:33, the KOMO 24-hour traffic network reports an accident southbound 509 approaching Cloverdale. That's taking up a lane. The KOMO Weather Center forecast: rain developing overnight. The low near 40 with gusty southeasterly winds. Saturday expect the rain to turn to showers. The showers to decrease in the afternoon with the high tomorrow near 50. Mostly cloudy with scattered showers overnight Saturday and then morning clouds becoming partly sunny by Sunday afternoon. The high near 50.   I'm Jeff French with Art Bell on KOMO News Talk 1000.
 
-[01:28:13] Unknown Speaker 3:  
+[01:28:13] Unknown Speaker 3 (recording):  
 Coast to Coast with Art Bell now starts at 7 p.m. only in Seattle on KOMO News Talk 1000.
 
-[01:28:30] Ross Mitchell:  
-From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call us at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. And you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[01:28:37] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. And you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:29:15] Art Bell:  
 Again. Here I am. Sylvia Browne is my guest, and tonight, because we're not doing readings, no readings, we will find out about Sylvia Browne. We'll find out about what Sylvia Browne believes about the other side, and she apparently knows quite a bit. And then there's one aspect of one of the other sides that we haven't yet talked about, and we certainly will. She'll be right back. Let me tell you about an exciting new documentary. It's called Millennium Factor: The Truth About Y2K. It is the definitive expose on the Y2K issue. Watch high-level officials from both government and industry discuss how Y2K will affect the nation's power grids, healthcare system, banking, and air travel. Millennium Factor is guaranteed to convert even the most skeptical on Y2K. Only $19.95 plus shipping and handling. Call 1-800-559-4488. That's 1-800-559-4488.
@@ -1208,7 +1211,7 @@ KOMO. This is Seattle's news, traffic and weather station. KOMO News Talk 1000.
 [01:57:37] Leonard Nimoy:  
 This is Leonard Nimoy with news of hope for anyone who's been diagnosed with cancer. The Rory Foundation has recently launched an exhaustive resource for cancer information, available free of charge on the internet at `www.cancer411.com`. There you'll find journals, newsletters, resources, conventional treatments, and alternatives that could extend or save your life. With information and choice, there's hope. Visit the Rory Foundation website at `cancer411.com`. And if you're able to support this life-giving flow of information, I invite you to contact the Rory Foundation at 1-877-411-CANCER or visit them online at `cancer411.com` to support the work of this nonprofit organization. I urge you to contact the Rory Foundation at 1-877-411-CANCER. Help us, help you to survive. Call 1-877-411-CANCER.
 
-[01:59:34] Unknown Speaker 3:  
+[01:59:34] Unknown Speaker 3 (recording):  
 Coast to Coast with Art Bell now on KOMO News Talk 1000.
 
 [02:00:00] Ross Mitchell (recording):  
@@ -1571,13 +1574,13 @@ Two great emotions can't occupy the mind at the same time. If you have fear, you
 [02:20:49] Art Bell:  
 All right, good. Hold it right there. We'll be right back. We are at the half hour point. Sylvia Browne is my guest. If you wanted to know about Sylvia Browne tonight, you're finding out. I'm Art Bell. This is Coast to Coast AM.
 
-[02:21:04] Unknown Speaker 1 (recording):  
+[02:21:11] Unknown Speaker 1 (recording):  
 KOMO News Talk 1000.
 
 [02:25:37] Tom Daniel:  
 At 12:33, the 24-hour traffic network reports no blocking accidents or stalls. The KOMO Weather Center forecast this morning: rain developing with lows near 40. Later today, we'll see the rain changing to showers. They'll decrease by the afternoon. Highs 45 to 50. And tonight, mostly cloudy with scattered evening showers ending. Lows 35 to 40.   I'm Tom Daniel with Art Bell on KOMO News Talk 1000.
 
-[02:26:14] Unknown Speaker 3:  
+[02:26:14] Unknown Speaker 3 (recording):  
 Wow, Art Bell's now on when you're actually awake. Coast to Coast with Art Bell now starts at 7 p.m. on KOMO News Talk 1000.
 
 [02:26:57] Art Bell:  
@@ -1955,8 +1958,8 @@ Well, I think we have to always remember too that God still has the guardianship
 [02:49:19] Art Bell:  
 Some very pure motivation for doing something of that magnitude. All right, you too. Thank you very much, Sylvia. Hold on, we'll be right back from the High Desert. This is Coast to Coast AM with Sylvia C. Browne.
 
-[02:51:34] Unknown Speaker 1 (recording):  
-First, fast, KOMO News Talk 1000, K O-M-O, Seattle's news, traffic, and weather station.
+[02:51:34] Unknown Speaker 4 (recording):  
+First, fast, now, KOMO News Talk 1000, K-O-M-O, Seattle's news, traffic, and weather station.
 
 [02:51:44] Unknown Speaker 5:  
 From ABC News.
@@ -1982,13 +1985,13 @@ Going down to let Grandma see the baby, and we bend backwards and everything to 
 [02:53:26] Gil Fox:  
 That woman and hundreds of other people have been stranded around the country as American Airlines canceled thousands of flights over the past week or so. In Miami, they nearly had a riot when American canceled flights, and cruise lines in Florida say they had trouble with passengers not arriving or not having flights home. The pilots are in the midst of a pay dispute with American. You're listening to ABC News.
 
-[02:53:45] Unknown Speaker 3:  
+[02:53:45] Unknown Speaker 3 (recording):  
 The top news first. Seattle's Morning News on KOMO News Talk 1000.
 
 [02:53:53] Tom Daniel:  
 At 1:02, I'm Tom Daniel with the top local story. A Seattle tugboat is at the scene of a disabled freighter off the North Vancouver Island coast to tow the ship further out to sea. The 800-foot Hanjin Elizabeth lost power Thursday on her way to Seattle from Tokyo. The ocean going tug Sea Victory is there. A Canadian Coast Guard vessel is standing by to assist. And the KOMO 24-hour traffic network reports no blocking accidents or stalls. Currently, the KOMO Weather Center forecast for this morning: we'll see some rain developing later today. It'll change to showers. Those showers will decrease by the afternoon. We'll see highs 45 to 50. Tonight, mostly cloudy with scattered evening showers ending.   Art Bell is next on KOMO News Talk 1000.
 
-[02:57:41] Unknown Speaker 3:  
+[02:57:41] Unknown Speaker 3 (recording):  
 Coast to Coast with Art Bell. Now on KOMO News Talk 1000.
 
 [02:57:51] Ross Mitchell (recording):  
@@ -2278,7 +2281,7 @@ All right. We're going to break. Sylvia Browne is my guest, and we have- I wonde
 [03:23:56] Tom Daniel:  
 At 1:33, the 24-hour traffic network reports no blocking accidents or stalls on our roadways. The KOMO Weather Center forecast for this morning: we'll see some rain developing later today. It'll change to showers. Those showers should decrease by the afternoon. We'll see highs 45 to 50. Tonight, mostly cloudy. A few scattered evening showers ending, and lows to 40.   I'm Tom Daniel with Art Bell on KOMO News Talk 1000.
 
-[03:25:03] Unknown Speaker 3:  
+[03:25:03] Unknown Speaker 3 (recording):  
 Coast to Coast with Art Bell now starts at 7 p.m. Only in Seattle on KOMO News Talk 1000.
 
 [03:25:30] Ross Mitchell (recording):  
@@ -2890,7 +2893,7 @@ All right.
 [03:47:47] Art Bell:  
 All right. Stay right there, Sylvia Browne, who I think just about everybody knows is my guest, and she will be here. Therefore, this will be a four-hour program. I repeat, a four-hour program. To get a copy of this program, you may call 24 hours a day, 1-800-917-4278. That's 1-800-917-4278. This is Coast to Coast AM.
 
-[03:50:14] Unknown Speaker 4 (recording):  
+[03:50:25] Unknown Speaker 4 (recording):  
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of the Huskies.
 
 [03:50:38] Unknown Speaker 5:  
@@ -2902,11 +2905,8 @@ I'm Gil Fox. Glad it's over. That's what most in Congress say, and polls show Am
 [03:50:50] Jon Bascom:  
 A lot of people have been affected by this scandal of the last 13 months. Not the least of which is Illinois Congressman Henry Hyde, who led the unsuccessful House impeachment effort. He said this has been a downer from A to Z. He said he used to enjoy getting up and going to work every day, and now he doesn't.
 
-[03:51:07] Gil Fox:  
-Moving on now,
-
-[03:51:08] Vic Ratner:  
-Both parties plan events in the next few weeks to talk about their legislative priorities. Democrats want to talk about saving Social Security and Medicare. Republicans want to focus on tax cuts, improving education, and beefing up the military. In fact, the first piece of legislation the Senate will consider when lawmakers get back to town is a pay hike and benefits increase for men and women of the armed forces.
+[03:51:07] Vic Ratner:  
+Moving on now, both parties plan events in the next few weeks to talk about their legislative priorities. Democrats want to talk about saving Social Security and Medicare. Republicans want to focus on tax cuts, improving education, and beefing up the military. In fact, the first piece of legislation the Senate will consider when lawmakers get back to town is a pay hike and benefits increase for men and women of the armed forces.
 
 [03:51:31] Gil Fox:  
 And ABC's Vic Ratner says the president has his mind on the military as well. It's said he's planning on sending U.S. troops to Yugoslavia to police a peace treaty should one be negotiated between Serbs and Albanians in Kosovo. Secretary of State Madeleine Albright will be at the peace talks on Kosovo. She will try to push those talks in France through a very difficult phase: the agreement on withdrawal of Serb military and police forces from Kosovo, and the disarming of the ethnic Albanian guerrillas. Sometime today, a judge in Dallas is supposed to come up with a decision on whether or not American Airlines pilots are guilty of contempt for not ending their sickout against the airline. The dispute over contracts and pay has meant the cancellation of thousands of flights and the stranding of hundreds of thousands of passengers around the nation, many of whom claim they will never fly American Airlines again. But travel agent Lois Leggy says
@@ -2917,7 +2917,7 @@ People say they're never going to fly American again. With their route structure
 [03:52:29] Gil Fox:  
 You're listening to ABC News.
 
-[03:52:31] Unknown Speaker 3:  
+[03:52:31] Unknown Speaker 3 (recording):  
 Traffic every 6 minutes in the morning on KOMO News Talk 1000.
 
 [03:52:38] Tom Daniel:  
@@ -2926,7 +2926,7 @@ At 2:02, I'm Tom Daniel with the top local story. The impeachment trial vote was
 [03:55:35] Gary Justice:  
 In 1997, King County shelters said no to the homeless over 100,000 times. Hello, this is Gary Justice for Seattle's Union Gospel Mission. It's a sad fact Seattle does not have enough beds for all the homeless. The city is short 1,000 shelter beds. There is good news, of course. In 1997, the Union Gospel Mission, with its four locations, provided safe shelter for the homeless in Seattle 140,000 times. Dozens of men desperate for a new direction in their life found recovery and sobriety and graduated from mission programs. Over 100 men and women found jobs, and hundreds of homeless family members moved into permanent housing. The mission does this without receiving any government funds. It relies solely on help from people like you and me. For more information on how you can help, please call 206-722-HOME. That's 206-722-HOME. This is Gary Justice. Thank you for Seattle's Union Gospel Mission.
 
-[03:56:33] Unknown Speaker 3:  
+[03:56:33] Unknown Speaker 3 (recording):  
 Coast to Coast with Art Bell now on KOMO News Talk 1000.
 
 [03:56:45] Ross Mitchell (recording):  

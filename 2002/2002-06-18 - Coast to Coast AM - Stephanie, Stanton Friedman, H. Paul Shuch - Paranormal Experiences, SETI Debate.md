@@ -1862,7 +1862,19 @@ Yeah, SETI League. Absolutely, SETI League plug time.
 Now, to do that, you would ideally have a satellite dish, maybe one of the big C-band twelve-foot satellite dishes, and that would be enough, right? Along with some few conversions or something.
 
 [02:02:07] H. Paul Shuch:  
-Well, that's what our hundred and fifteen stations around the world are using right now: converted backyard satellite TV dishes in the three to five meter diameter range, that's ten to fifteen feet or so. You add some electronics, which we help our members to construct, and we identify sources. Right. Our SETI League tech manual gives you a lot of this information, and there's detailed construction information in my new hypertext book, *Tune In The Universe!*, which is available through the non-profit SETI League and also linked from the Art Bell website.
+Well, that's what our hundred and fifteen stations around the world are using right now: converted backyard satellite TV dishes in the three to five meter diameter range, that's ten to fifteen feet or so. You add some electronics, which we help our members to construct,
+
+[02:02:23] Art Bell:  
+Right.
+
+[02:02:23] H. Paul Shuch:  
+and we identify sources.
+
+[02:02:24] Art Bell:  
+Right.
+
+[02:02:24] H. Paul Shuch:  
+Our SETI League tech manual gives you a lot of this information, and there's detailed construction information in my new hypertext book, *Tune In The Universe!*, which is available through the non-profit SETI League and also linked from the Art Bell website.
 
 [02:02:40] Unknown Speaker 4:  
 Huh.
