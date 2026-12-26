@@ -374,9 +374,6 @@ Well, if you're talking about-
 [00:38:28] Art Bell:  
 Gentlemen, listen, we're at the hour, so let's pick up on this after the break. Stay right there. My guests are Dr. Ross, Dr. Hugh Ross, and Dr. Fuz Rana from Reasons to Believe. I'm Art Bell.
 
-[00:39:44] Unknown Speaker 1:  
-Art.
-
 [00:40:36] Art Bell:  
 And we have with us this night the internationally known organization called Reasons to Believe, with Doctor Hugh Ross and Doctor Fuz Rana. We'll get right back to them. All right, Doctors Hugh Ross and Fuz Rana, back once again, and we were talking about the fossil record, I think, and you know the how many years, hundreds of thousands or millions of years, and you don't think that man, as we know him now, or even remotely as we know him now, has been around that long?
 
@@ -679,9 +676,6 @@ That's two shures. All right, then stay right where you are, and we'll be right 
 [01:19:36] Art Bell:  
 Two very learned gentlemen with perhaps a different point of view than yours. I'm Art Bell, and this is Coast to Coast AM, where that happens.
 
-[01:20:59] Unknown Speaker 2:  
-Out.
-
 [01:21:55] Art Bell:  
 Representing the internationally known, well-respected Reasons to Believe, my guests this morning are indeed an interesting pair, Doctor Hugh Ross and Doctor Fuz Rana. And they'll be back in a moment. And we're about to open the phone lines. Just one little question before we do that. All right. Once again, Doctor Hugh Ross and Doctor Fuz Rana, gentlemen, welcome back. Just one quick question. Going back to this factual matter that Christians are, in fact, the minority. The biggest minority, I concede, but nevertheless a minority in terms of religious belief among the current population of six billion plus on the planet. We proselytize. We try and convert. That is something that Christians do. Is that fair to say?
 
@@ -889,11 +883,8 @@ All right, doctors, hold on. Bottom of the hour, we'll be right back. This is Co
 [01:41:26] Art Bell:  
 Doctors Hugh Ross and Fuz Rana are here from Reasons to Believe.
 
-[01:41:40] Unknown Speaker 1 (recording):  
-Never to step on that line.
-
-[01:41:48] Art Bell:  
-Good morning, everybody. We'll get back to our guests in one moment. Stay right where you are.
+[01:41:47] Art Bell:  
+Never to step on that line. Good morning, everybody. We'll get back to our guests in one moment. Stay right where you are.
 
 [01:42:00] Art Bell:  
 Doctors, I'm not going to say this the way she said it, but I was in the other room talking to my wife, and without going in any detail, because it's really not necessary, we have been dealt in our life some really serious tragedies, some of which my audience is aware of, some of which they're not aware of. I mean, really serious, terrible stuff, doctors. And at the same time, we have been dealt some blessings. But really, truly, at both extremes, and so the temptation at times is to think that God doesn't give a damn, that He took the human race and just sort of threw us up in the air, and some of us landed on our head and got concussions. Others died. Some picked themselves up and blasted their brother till they got rich. That there just is no direction to it at all, and sometimes life feels that way.
@@ -1297,9 +1288,6 @@ What's essential for that savage is to come to the recognition that number one, 
 [02:21:37] Art Bell:  
 All right, Doctor, hold on.
 
-[02:22:56] Unknown Speaker 1:  
-I feel so to
-
 [02:23:37] Art Bell:  
 Ah, there are maybe some angels left on Earth, and this certainly would be one of them. Her name is Crystal Gayle. Good morning, my guests from Reasons to Believe, Dr. Hugh Ross and Dr. Fuz Rana, and we'll get back to them in a moment with a couple of very, very, very, very, very interesting questions. Don't touch that right. Once again, back to my guests, Dr. Hugh Ross and Dr. Fuz Rana, gentlemen.
 
@@ -1529,7 +1517,4 @@ Well, it's been fun, and the calls and your questions have been really excellent
 [02:40:50] Art Bell:  
 Well, thank you very much, and so then, good night, Dr. Ross. Good night, Dr. Rana. Good night, all. That's it. We're out of time.
 
-A lot to think about for anybody who is a thinking person. You've got a lot to think about from the show. For those who say, " My goodness, what are you doing?" Well, then listen to next hour or tomorrow night. What I'm doing is pretty much indiscernible from night to night. It's different every single night. That's how I intended it to be.
-
-[02:41:59] Unknown Speaker 3:  
-Just do it.
+A lot to think about for anybody who is a thinking person. You've got a lot to think about from the show. For those who say, " My goodness, what are you doing?" Well, then listen to next hour or tomorrow night. What I'm doing is pretty much indiscernible from night to night. It's different every single night. That's how I intended it to be. Good night, all.

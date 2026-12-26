@@ -129,14 +129,14 @@ And that's what I'm trying to find out. And when we come back from the commercia
 [00:20:01] Art Bell:  
 All right, Linda Moulton Howe, our guest for the full Dreamland program this week. We'll be talking about this and a lot more. Actually, her knowledge is very wide-ranging, and so stay tuned. There's a lot more to come. You're listening to Dreamland on the CBC Radio Network.
 
-[00:20:23] Unknown Speaker 2:  
+[00:20:26] Unknown Speaker 2:  
 Two FM.
 
-[00:20:27] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 727-1222, or the wildcard line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
+[00:20:42] Ross Mitchell (recording):  
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [00:21:14] Art Bell:  
-Now again, here I am. Linda Moulton Howe. Linda Moulton Howe is my guest, and we're going to get back to her and some phone calls following her report in just a moment. Linda?
+Now again, here I am. Linda Howe. Linda Moulton Howe is my guest, and we're going to get back to her and some phone calls following her report in just a moment. Linda?
 
 [00:21:25] Linda Moulton Howe:  
 Art.
@@ -720,8 +720,11 @@ Phoenix.
 [01:11:39] Caller 6:  
 Yes, sir. I have two questions. Have either of you seen the movie Overlords of the UFO?
 
-[01:11:45] Unknown Speaker 3:  
-No. No.
+[01:11:45] Linda Moulton Howe:  
+No.
+
+[01:11:45] Art Bell:  
+No.
 
 [01:11:46] Caller 6:  
 Okay. All right. I might send that to you. And the second question is, what is your opinion? I've been hearing more like Bible preachers saying that these things are real. There's no doubt about it, but it's like from Satan's-
@@ -752,7 +755,7 @@ Hi, Martin. We've talked lots of times.
 [01:15:13] Caller 7 (Martin):  
 I'm also a researcher in this subject, Linda, and am writing a book on extraterrestrial life, UFOs, from a theological perspective.
 
-[01:15:24] Unknown Speaker 4:  
+[01:15:24] Linda Moulton Howe:  
 Right.
 
 [01:15:24] Caller 7 (Martin):  
@@ -1074,17 +1077,17 @@ And when Budd worked with hypnosis with that farmer, when he got to that part of
 [01:42:58] Art Bell:  
 All right. What I'm going to do is ask you both to hold on. The caller has one more question, so hang on. We'll be back to you in a moment. You're listening to Dreamland on the CBC Radio Network. My guest is Linda Moulton Howe, normally featured at the beginning of each one of these programs on a weekly basis. So stay right where you are. There is more to come.
 
-[01:43:26] Unknown Speaker 5:  
+[01:43:26] Unknown Speaker 2:  
 ...two FM.
 
-[01:43:27] Unknown Speaker 6:  
+[01:43:27] Unknown Speaker 1:  
 ...for broadcast at this time.
 
 [01:43:46] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wild card line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:44:17] Art Bell:  
-Now again, here I am. Back to Linda Moulton Howe in just a moment. Now to Linda Moulton Howe. Linda?
+Now again, here I am. Back to Linda Howe in just a moment. The al- Now to Linda Moulton Howe. Linda?
 
 [01:44:21] Linda Moulton Howe:  
 Yeah.
