@@ -2342,7 +2342,7 @@ Each time they learned a little bit from the past.
 Yes.
 
 [02:55:18] Caller 22 (Brian):  
-And each time. they finally learned from their mistakes, and they were able to learn from that to where, not to think logically, but to take what they've learned and go on and you know, and live, live on.
+And each time, they finally learned from their mistakes, and they were able to learn from that to where, not to think logically, but to take what they've learned and go on and you know, and live, live on.
 
 [02:55:34] Art Bell:  
 You know, sir. Since I've been a baby, you know, my favorite food has been

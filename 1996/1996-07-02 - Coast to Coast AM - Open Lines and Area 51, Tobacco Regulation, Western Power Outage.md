@@ -1742,7 +1742,7 @@ They would. They would believe a grain of truth in some of these scandals, but i
 I know.
 
 [01:52:23] Caller 32 (James):  
-Politically based, and they just don't want to believe it anymore. And like you said before, the. economy's good, people are working, and I think people do vote their pocketbook.
+Politically based, and they just don't want to believe it anymore. And like you said before, the economy's good, people are working, and I think people do vote their pocketbook.
 
 And unless we go into some kind of a deep recession between now and November, which is pretty unlikely,
 

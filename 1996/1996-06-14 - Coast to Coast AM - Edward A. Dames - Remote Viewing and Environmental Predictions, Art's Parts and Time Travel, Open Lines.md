@@ -1074,7 +1074,7 @@ You'll recall that we've both the the Russians and the Americans have lost their
 I recall.
 
 [01:48:20] Edward A. Dames:  
-And PSI TECH has published a report. We actually did a contract for the Russians. The Russians approached PSI TECH asking what happened to Phobos Two in 1989. What that this was a spacecraft the Russians launched called Phobos Two, second in a series, and it was it met its demise shortly after entering Martian. orbit in the spring of 1989, and PSI TECH was contracted to look at and see what happened to that spacecraft.
+And PSI TECH has published a report. We actually did a contract for the Russians. The Russians approached PSI TECH asking what happened to Phobos Two in 1989. What that this was a spacecraft the Russians launched called Phobos Two, second in a series, and it was it met its demise shortly after entering Martian orbit in the spring of 1989, and PSI TECH was contracted to look at and see what happened to that spacecraft.
 
 [01:48:55] Art Bell:  
 And what did you see?

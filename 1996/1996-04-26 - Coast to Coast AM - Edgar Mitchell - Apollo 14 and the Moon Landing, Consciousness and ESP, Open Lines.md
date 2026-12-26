@@ -2611,7 +2611,7 @@ Yep.
 To realize that minus that that that would be you burning off and going by the windshield.
 
 [03:30:54] Edgar Mitchell:  
-Yeah, we fortunately we have a pretty good. thermal control system, but it does start to warm up, and it has to work.
+Yeah, we fortunately we have a pretty good thermal control system, but it does start to warm up, and it has to work.
 
 [03:31:00] Art Bell:  
 Oh, I was going to ask that. Did it? In other words, it doesn't remain a constant, pretty 70 degrees inside.

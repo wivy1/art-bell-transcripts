@@ -1048,7 +1048,7 @@ I'm in Las Vegas.
 All right.
 
 [01:31:58] Caller 2:  
-I'm holding some reservations open to this thing because you know, basically, I'm going on the radio waves if we can get some proof of that. But if it's hollow, it could be a transport or a pickup. And I get the distinct impression that the people of this planet should be looking. towards incidents of atmosphere-bound meteors and activities that are happening happening right now as we speak, pretty much. And that this thing they're talking about is is you know rather than take the word of an astronomer who won't even come out and admit he's the discoverer.
+I'm holding some reservations open to this thing because you know, basically, I'm going on the radio waves if we can get some proof of that. But if it's hollow, it could be a transport or a pickup. And I get the distinct impression that the people of this planet should be looking towards incidents of atmosphere-bound meteors and activities that are happening happening right now as we speak, pretty much. And that this thing they're talking about is is you know rather than take the word of an astronomer who won't even come out and admit he's the discoverer.
 
 [01:32:33] Art Bell:  
 Well, he is going to do that next week, sir.

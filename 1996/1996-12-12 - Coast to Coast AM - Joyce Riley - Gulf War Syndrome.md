@@ -768,7 +768,7 @@ Hi, Joyce. This is Mitch in Seattle.
 Hi, Mitch.
 
 [01:25:13] Caller 7 (Mitch):  
-Hi. I'm an expat. I was stationed in Riyadh, Saudi Arabia during the Gulf War. Scud hit about three clicks from my compound. So I guess I just wanted to give a voice to all the expatriates in the area during the time. You haven't mentioned anything about us. I do remember on your last show you mentioned that it was airborne and that it could travel. hundreds of miles, so if you could just give a little information about that, myself I have come down with some of the symptoms, such as the rash, chronic fatigue, and some other ailments. But I've been too nervous to speak about it myself.
+Hi. I'm an expat. I was stationed in Riyadh, Saudi Arabia during the Gulf War. Scud hit about three clicks from my compound. So I guess I just wanted to give a voice to all the expatriates in the area during the time. You haven't mentioned anything about us. I do remember on your last show you mentioned that it was airborne and that it could travel hundreds of miles, so if you could just give a little information about that, myself I have come down with some of the symptoms, such as the rash, chronic fatigue, and some other ailments. But I've been too nervous to speak about it myself.
 
 [01:25:51] Art Bell:  
 Well, there were a lot of scuds blown up over the Riyadh area as well, or that were destroyed one way or the other, or impacted. Joyce, he's got a good point.

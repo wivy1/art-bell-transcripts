@@ -191,7 +191,7 @@ You could just look at it. See, with the layers about half an inch thick, half a
 So, wow! First time you noticed. Oh. Yes, it is, and. And because of your theory, you think that this layered structure may represent part of some sort of drive mechanism to.
 
 [00:14:47] James Hughes:  
-Yeah, I think it does. I used to before observing the layers myself. I suspected strongly that. was part of the drive mechanism. My part of some part of the drive to the drive mechanism. It could have been auxiliary to the drive mechanism. But after I saw the layered structure, now I have a great deal of confidence in the idea that this does contain the secret of anti-gravity.
+Yeah, I think it does. I used to before observing the layers myself. I suspected strongly that was part of the drive mechanism. My part of some part of the drive to the drive mechanism. It could have been auxiliary to the drive mechanism. But after I saw the layered structure, now I have a great deal of confidence in the idea that this does contain the secret of anti-gravity.
 
 [00:15:21] Art Bell:  
 That's a pretty serious secret, all right. Have you made any? Have you ever had it to a lab to determine?

@@ -264,7 +264,7 @@ Yeah, just a little bit of an accent.
 Yeah.
 
 [00:34:53] Caller 3 (Tony):  
-The part of the country I'm from is known very well for its ghost stories and UFO sightings and things of that nature. Uh huh. On this particular night, me and a couple of my high school buddies decided we were going to go to this place that was reputed to be a haunted house. up there and went inside and was messing around, you know, just goofing off, doing typical high school guy things.
+The part of the country I'm from is known very well for its ghost stories and UFO sightings and things of that nature. Uh huh. On this particular night, me and a couple of my high school buddies decided we were going to go to this place that was reputed to be a haunted house up there and went inside and was messing around, you know, just goofing off, doing typical high school guy things.
 
 [00:35:22] Art Bell:  
 You need not describe them. I recall.

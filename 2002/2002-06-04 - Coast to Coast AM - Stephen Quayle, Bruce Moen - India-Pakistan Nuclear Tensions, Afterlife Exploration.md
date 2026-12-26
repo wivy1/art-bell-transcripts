@@ -1451,7 +1451,7 @@ In my view, yes. And you know, when I was a little kid, I tried to get a handle 
 Right.
 
 [01:49:48] Bruce Moen:  
-And at that point, I knew there was this thing called the universe that was very large. And so, in my child's way of understanding, I decided that that God must be like a big brain that's slightly larger than the universe, and that everything in the universe is just a thought in the mind of God. And I can't really say I've improved on that much. And yes, I would say that both heavens and hells are. part of God.
+And at that point, I knew there was this thing called the universe that was very large. And so, in my child's way of understanding, I decided that that God must be like a big brain that's slightly larger than the universe, and that everything in the universe is just a thought in the mind of God. And I can't really say I've improved on that much. And yes, I would say that both heavens and hells are part of God.
 
 [01:50:20] Art Bell:  
 That's fascinating. Are you ready to speak with the public?

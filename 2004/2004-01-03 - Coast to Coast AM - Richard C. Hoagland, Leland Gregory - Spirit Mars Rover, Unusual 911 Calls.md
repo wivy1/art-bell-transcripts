@@ -4161,7 +4161,7 @@ Go to the website and go to `realwacky.com`. Send me your stories.
 All right, give us one to go out with here. Pick one to go out with here.
 
 [02:37:19] Leland Gregory:  
-Let's see what would be a fun one. Okay, either number twelve, a beer opening. or number twenty-five. I'm crazy.
+Let's see what would be a fun one. Okay, either number twelve, a beer opening, or number twenty-five. I'm crazy.
 
 [02:37:36] Art Bell:  
 It's twelve or twenty-five.

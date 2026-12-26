@@ -526,7 +526,7 @@ You mean you consider it to be a cohesive, together country.
 I think no. I think that back in the '60s and '70s, we actually were bringing the country together. We were desperately trying to bring it together. The young people, especially, they saw what was going wrong, and it was like their last great stand. And then they just kind of gave up and turned into the baby boomer generation.
 
 [00:36:33] Art Bell:  
-Well, yeah. As compared to today, it was together then, even with all the protest. It was together. There were causes worth fighting for. Today, we seem. aimlessly lost, without major goals, except to get Friday and have a good weekend. And I don't know. Maybe it's my age showing.
+Well, yeah. As compared to today, it was together then, even with all the protest. It was together. There were causes worth fighting for. Today, we seem aimlessly lost, without major goals, except to get Friday and have a good weekend. And I don't know. Maybe it's my age showing.
 
 [00:36:56] Caller 7 (Tim):  
 And exactly, mine too. The evening that I received my After Dark this month's issue, I was turning to it and tuning you in about the time the airplane had been shot down or bombed or whatever.

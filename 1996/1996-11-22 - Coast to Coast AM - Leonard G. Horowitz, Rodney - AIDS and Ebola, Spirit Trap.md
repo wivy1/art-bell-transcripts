@@ -1391,7 +1391,7 @@ Possibly.
 All right. Well, I, Doctor, I've been talking to a lot of people. In fact, this acquaintance of mine who's got hepatitis C, absolutely no idea how they contracted it. Absolutely no idea. Some blood transfusions many years ago. Other than that, and that that blood was supposedly safe. No idea. I mean, people are contracting these strange diseases these days, who have no idea how they got them.
 
 [01:44:46] Leonard G. Horowitz:  
-Well, I'm certain that you can thank the Rockefeller Foundation and Rockefeller University and the New York City Blood Bank and their affiliated pharmaceutical industry. for all of these current and coming plagues. I mean, that's the evidence is just so overwhelming. You have to be a fool not to open your eyes to it.
+Well, I'm certain that you can thank the Rockefeller Foundation and Rockefeller University and the New York City Blood Bank and their affiliated pharmaceutical industry for all of these current and coming plagues. I mean, that's the evidence is just so overwhelming. You have to be a fool not to open your eyes to it.
 
 [01:45:09] Art Bell:  
 Well, I would think this is also overwhelming that other than political action, the only thing a person can do is to take individual action to protect themselves and their families.

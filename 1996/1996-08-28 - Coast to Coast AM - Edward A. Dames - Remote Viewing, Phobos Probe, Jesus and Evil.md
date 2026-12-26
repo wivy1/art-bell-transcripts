@@ -353,7 +353,7 @@ Well, we would take something like that as a target. For instance, if I were to 
 I take you regard Courtney as an advanced student.
 
 [00:33:11] Edward A. Dames:  
-Courtney is not an advanced student. He did not complete the one year product established rigorous double checks that I insist upon in terms of PSI TECH. A number of my graduates have gone off to teach this. It's an extremely life-changing type of a skill. You can. You're obviously very enthusiastic as a graduate. Both my some of my European graduates and American graduates have gone off to attempt to teach this. But that would be like if I were a flight instructor. giving you a solo flight lesson after 40 hours of flight training, and having you go off and act as an instructor pilot, the same kinds of problems would ensue. If something went wrong, you are in big trouble, and more importantly, you would not know, as an inexperienced pilot, that something was going wrong.
+Courtney is not an advanced student. He did not complete the one year product established rigorous double checks that I insist upon in terms of PSI TECH. A number of my graduates have gone off to teach this. It's an extremely life-changing type of a skill. You can. You're obviously very enthusiastic as a graduate. Both my some of my European graduates and American graduates have gone off to attempt to teach this. But that would be like if I were a flight instructor giving you a solo flight lesson after 40 hours of flight training, and having you go off and act as an instructor pilot, the same kinds of problems would ensue. If something went wrong, you are in big trouble, and more importantly, you would not know, as an inexperienced pilot, that something was going wrong.
 
 [00:34:05] Art Bell:  
 That's true.

@@ -542,7 +542,7 @@ Pardon me?
 Avidly, I said.
 
 [01:11:50] Caller 9 (Terry):  
-And apparently he doesn't really take any stock in the quickening, which I do. I may not be calling it the quickening, but calling it something similar to it, and you know, and what they refer to as the last days. One interesting thing that pastor of mine has brought to my attention. One thing. real quick, is I'm an entertainer in Las Vegas, and recently a born-again Christian.
+And apparently he doesn't really take any stock in the quickening, which I do. I may not be calling it the quickening, but calling it something similar to it, and you know, and what they refer to as the last days. One interesting thing that pastor of mine has brought to my attention. One thing, real quick, is I'm an entertainer in Las Vegas, and recently a born-again Christian.
 
 [01:12:16] Art Bell:  
 Huh.

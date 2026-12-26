@@ -788,7 +788,7 @@ They're all gone. Complete. The demon has departed. And the psychologist we've h
 All right, Father, let us move then to the why. I'm sure that any person so possessed, at some point, would ask you or the exorcist, "Why me?"
 
 [01:08:36] Malachi Martin:  
-Well, "Why me?" is one question. "Why ever anybody at all?" is something else. And why? What did the demon get out of it? And why do they want to leave once they're there? First of all, "Why me?" We tried our, we did our best over a period of years, and with all the data at our disposal, we had a very good database, as we say nowadays in our computer language. to create a profile of the possessable person.
+Well, "Why me?" is one question. "Why ever anybody at all?" is something else. And why? What did the demon get out of it? And why do they want to leave once they're there? First of all, "Why me?" We tried our, we did our best over a period of years, and with all the data at our disposal, we had a very good database, as we say nowadays in our computer language, to create a profile of the possessable person.
 
 [01:09:04] Art Bell:  
 Ah. I mean,

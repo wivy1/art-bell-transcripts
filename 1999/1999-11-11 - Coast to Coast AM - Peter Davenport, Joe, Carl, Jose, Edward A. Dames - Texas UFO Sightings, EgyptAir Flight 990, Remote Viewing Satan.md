@@ -1016,7 +1016,7 @@ I would go the same way and think with that whole situation. It does awaken me a
 It might do you both good to know that the air traffic control. I asked the air traffic controller that we had on in the first hour if there was any official channel for him to report this to within the federal government. He works for the federal government. He said no. There really isn't.
 
 [01:11:01] Captain Carl:  
-Right. I think the Air Force dropped Project Blue Book, which was the memory serves, which was the official UFO reporting office, if you will, and they dropped that some years ago. whether it be for funding or whatever, but they discontinued Operation Blue Book at least, as far as I know, as far as the public is concerned, that was done away with some years ago.
+Right. I think the Air Force dropped Project Blue Book, which was the memory serves, which was the official UFO reporting office, if you will, and they dropped that some years ago, whether it be for funding or whatever, but they discontinued Operation Blue Book at least, as far as I know, as far as the public is concerned, that was done away with some years ago.
 
 [01:11:27] Art Bell:  
 Well, gee whiz! If for no other reason than safety, maybe we ought to have it going again. If we keep getting these reports with this kind of frequency from people like you,
