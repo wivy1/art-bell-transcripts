@@ -2066,7 +2066,7 @@ I wonder what happened to my favorite caller, the Perfect Ten.
 Good question. She hasn't. She hasn't managed to get through for a long time now.
 
 [03:41:53] Caller 14 (Jay):  
-Yeah,
+Yeah.
 
 [03:41:54] Art Bell:  
 But it's hard. There's a lot of people trying to get through.

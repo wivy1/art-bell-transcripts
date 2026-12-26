@@ -95,7 +95,7 @@ Right?
 And he was prepared to take me to the site and dig these things up, Loren. But by the end of the night, my audience had so freaked him out that he just disappeared.
 
 [00:13:20] Loren Coleman:  
-Yeah,
+Yeah.
 
 [00:13:21] Art Bell:  
 I mean, he was scared to death, and he thought he'd be charged with murder. And frankly, I couldn't tell him he wouldn't.

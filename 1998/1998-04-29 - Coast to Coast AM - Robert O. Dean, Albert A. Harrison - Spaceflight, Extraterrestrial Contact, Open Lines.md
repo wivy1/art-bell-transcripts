@@ -701,7 +701,7 @@ Actually, the movie Contact with Jodie Foster was fairly intriguing in terms of 
 That's one possibility, and the movie sure makes it look good. But it may also be that we intercept something that we have to really work to get the information. But there's another part to my answer, and that is, it seems to me that there would be a good likelihood that we would not be the first society that this other society contacted. That would just be too large a coincidence for two neophytes to encounter each other for the first time.
 
 [01:06:04] Art Bell:  
-Yes,
+Yes.
 
 [01:06:05] Albert A. Harrison:  
 And one possibility here-it's a convenient possibility, I admit. One possibility here is that this other society is going to have had a lot of experience in dealing with new cultures, and that whereas we can't just sort of sit back and take what they offer us, that the process will be eased by virtue of their experience. In the book After Contact, as a matter of fact, I have a better part of a chapter talking about some of the dangers of technology transfer and some of the social consequences. For instance, suppose that we had the medical skills to keep everybody alive and healthy for 1,000 years. At first, that sounds really good. Well, start thinking about it. How long you've been able to go without having a divorce? Do you think you could make another 700 years? Can you remember your grandchildren's names now? These are meant to be, you know, humorous examples. But in fact, there can be unintended consequences, things that we do not foresee when we receive, you know, advanced technology that we don't really understand.
@@ -941,7 +941,7 @@ Ah, all right. And one more. This one's from me. It seems to me, Professor, that
 That's a very legitimate concern, and one that SETI scientists are aware of. One of the reasons that we do radio telescope searches is that we're able to do so. At present, it is my understanding that the SETI Institute is considering other types of searches that could be mounted. One could look for light communication, for instance.
 
 [01:45:47] Art Bell:  
-Indeed,
+Indeed.
 
 [01:45:48] Albert A. Harrison:  
 One can look for energy signatures of spaceships, and then of course, there's always been the idea of the supercivilizations that consume monstrous amounts of energy and can be detected. So that's a very valid point. It may be that radio does go on forever, but we need to expand the search, and we need to look closer to home, I think, for robot probes.

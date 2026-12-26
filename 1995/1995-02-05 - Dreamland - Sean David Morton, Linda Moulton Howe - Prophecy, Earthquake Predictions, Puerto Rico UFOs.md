@@ -858,7 +858,7 @@ It has to do with an increase in the hyperbaric pressure because the hyperbaric 
 I don't know what hyperbaric pressure is. I know there have been scientists, Sean, that have theorized that we're warming up. The planet is warming up, and of course, as the planet gets warmer, there is more energy available for hurricanes to build.
 
 [01:20:10] Sean David Morton:  
-Yes,
+Yes.
 
 [01:20:11] Art Bell:  
 And so I've heard that, but I'm not familiar with hyperbaric pressure.

@@ -275,7 +275,7 @@ Well, I would imagine I did. What was it?
 I was talking about the story of the German U-boat U-909 and Mengele's trip from Ammerhausen to Montevideo.
 
 [00:26:53] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:26:54] Caller 5 (Greg):  
 And I'm sure it must have been Mengele because that's where he wound up in Uruguay.

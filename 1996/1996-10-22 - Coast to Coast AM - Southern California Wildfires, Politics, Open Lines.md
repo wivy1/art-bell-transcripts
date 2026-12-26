@@ -346,7 +346,7 @@ Okay, it's off.
 That's good. Somehow it came back on.
 
 [00:23:32] Caller 4:  
-Yes,
+Yes.
 
 [00:23:33] Art Bell:  
 It must be a different kind of radio. So, anyway, you're worried they may take over.

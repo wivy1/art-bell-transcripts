@@ -2087,7 +2087,7 @@ All right.
 But the 300, I mean, you could probably bring down an elephant with it.
 
 [01:36:47] Art Bell:  
-Okay,
+Okay.
 
 [01:36:48] Caller 14 (Bugs):  
 It's probably the most powerful rifle there is in this part of the world, outside of an elephant gun. And the animal got up, stood on its hind feet, started to run away from us, and we fired again and again. It was just like something pushed him down. We knocked him down, and again we thought he wasn't going to get up. And we opened our doors. I did and stepped outside, and bird dog come around the front, and he jumped up and he took off again. And this is when we fired the third time, and we hit him again because he kind of learns forward, but he was far enough out that he went across. He hit the fence, and went and it just rolled across the fence, and he got down into the river there, and he was gone.

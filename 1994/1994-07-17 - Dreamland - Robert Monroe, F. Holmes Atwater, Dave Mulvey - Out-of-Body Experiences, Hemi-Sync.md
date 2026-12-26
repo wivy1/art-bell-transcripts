@@ -797,7 +797,7 @@ Mr. Monroe. I recall he mentioned Shirley MacLaine.
 Yeah, oh, another thing that reminds me, I got very amused that in Shirley's movie, in her picture, I think she was the one that went into a bookstore looking for something, and right in front of her eyes was my book Far Journeys, I think it was.
 
 [01:11:35] Art Bell:  
-Yes,
+Yes.
 
 [01:11:36] Robert Monroe:  
 That was very funny, and I thought, huh.

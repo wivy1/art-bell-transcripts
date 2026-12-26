@@ -2132,7 +2132,7 @@ Okay.
 Just look at the pattern.
 
 [02:35:15] Art Bell:  
-Yes,
+Yes.
 
 [02:35:16] Richard C. Hoagland:  
 The pattern can be counted upon because the pattern is reconstructible by anybody.

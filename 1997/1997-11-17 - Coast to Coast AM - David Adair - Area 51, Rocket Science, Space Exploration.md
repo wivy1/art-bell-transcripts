@@ -221,7 +221,7 @@ Really?
 Yes, you do not keep it like you know. You can stay seasick for a week on a ship.
 
 [00:18:13] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [00:18:14] David Adair:  
 That will not happen up there. You'll have seasick. If you do get space sickness, it's going to hang with you about the first day and a half, and then after that, it will dissipate and will not come back.

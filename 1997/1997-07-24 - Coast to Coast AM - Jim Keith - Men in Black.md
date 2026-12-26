@@ -251,7 +251,7 @@ Would you then jump to the conclusion that they might have been the source?
 You know, it's quite possible, and there are other ways that we could look at this as well. You know, to me, one thing that I've looked at is that reality is maybe a little bit more edgy and malleable than we normally give it credit for, and I'm thinking that the men in black and perhaps a lot of other paranormal circumstances manifest as a reaction to trauma. And my guess is that probably the days of the plague in the Middle Ages were pretty traumatic.
 
 [00:35:47] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:35:48] Jim Keith:  
 But in a way, I think that we may externalize and really shape the horror of a UFO encounter or of a plague encounter or of a death encounter into a true, a and a real exterior event that takes place. Now, I'm not saying it's not real, and I'm not saying that this is an hallucination. But I think that exterior reality reflects far more our interior reality, and particularly our reality of trauma, than we imagine.

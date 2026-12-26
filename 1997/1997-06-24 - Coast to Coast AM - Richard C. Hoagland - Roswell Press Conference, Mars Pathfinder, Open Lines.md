@@ -1732,7 +1732,7 @@ All right, folks, stop calling CFUN. They get the point.
 I did not see that program you're talking about today on Roswell.
 
 [02:10:53] Art Bell:  
-Yes,
+Yes.
 
 [02:10:54] Caller 25 (Juanita):  
 But I think we'll eventually see it on Dick Clark's Duper program.

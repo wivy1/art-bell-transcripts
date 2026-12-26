@@ -187,7 +187,7 @@ You know, what do you think of that idea? On the night of the debates, assuming 
 I think that's a good idea.
 
 [00:29:22] Art Bell:  
-Yeah,
+Yeah.
 
 [00:29:23] Caller 3 (Mark):  
 I like the idea.

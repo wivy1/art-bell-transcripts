@@ -920,7 +920,7 @@ Can you give us any timeline on that? Timelines are the again, folks.
 No, actually, and we're not going to look anymore. We've had enough, and we are, you know, we're going to back out. We've already identified actions that we in the company are going to take, based upon this knowledge. And I have recommended to all the people who've learned remote viewing to use this to discern where their families and they as individuals should go and what to do, rather than trying to find the Lost Dutchman Mine or something like that. Time is limited, so I'm not going to invest any more time in this. I think you know we can see that what you've described as the quickening is now accelerating.
 
 [01:05:13] Art Bell:  
-Yes,
+Yes.
 
 [01:05:14] Ed Dames:  
 These events are on us, and it's time to hunker down and start taking care of ourselves.

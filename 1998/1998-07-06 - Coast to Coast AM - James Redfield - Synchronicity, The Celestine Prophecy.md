@@ -728,7 +728,7 @@ Oh, and that couldn't happen.
 Well, it possibly could happen, but the thing about it is it won't happen as long as it you know if there are enough people in every place that's coming to this awareness. So it's like in Russia when the during the coup, you know, when the you know they tried to you know they tried to suppress the drive toward democracy. At one point, the soldiers and the tanks just refused to drive.
 
 [01:11:11] Art Bell:  
-That's right,
+That's right.
 
 [01:11:12] James Redfield:  
 And that's what you know. That's what can happen in any of these very negative, fearful institutions that comprise what we might call secret government? You know, they can get it. They may be the last to get it, but they can get it. I think it's important to hold that vision. You know, I think our you know all this discussion about you know the secret government and what's you know us against them is very very important to get the information out. But then after that, it has to be, hey, these are souls just like us that can be reached through prayer and can be reached through a kind of positive you know energy force that we can beam to them. But we can't do that if we say they're enemies. You know, we have to say they're souls that can turn around and help us save this thing.
@@ -788,7 +788,7 @@ The fact that we didn't go to war, I thought, was a miracle. And I also thought 
 Well, I think you're right, and I think that you know, I mean, let's face it. You know, a lot of that is target practice.
 
 [01:17:13] Art Bell:  
-Yeah,
+Yeah.
 
 [01:17:14] James Redfield:  
 And it's arms race stuff. In my opinion, you know, I mean, but it's you know it's also you know has the potential for great harm.
@@ -881,7 +881,7 @@ I don't claim to, you know, to be inside his inspired mind. I think it is an ins
 Well, I agree with you with regard to abortion. I don't know in my own mind. I'm not particularly comfortable with the concept of abortion, but I'm also sensitive to how many people are on Earth and will be shortly on Earth.
 
 [01:27:51] James Redfield:  
-Yes,
+Yes.
 
 [01:27:52] Art Bell:  
 And it seems to me that a religious policy against birth control is insane. In other words, why force people into the abortion decision? Why not prevent the occurrence in the first place? And the Catholic Church, of course, is right up front in causing this problem. What in the world do we do about it?
@@ -2057,7 +2057,7 @@ Pelee, Vesuvius, Etna, Popo down in Mexico, Montserrat in the Caribbean-they're 
 I didn't realize Vesuvius and Pelee were active.
 
 [02:39:52] Art Bell:  
-Yep,
+Yep.
 
 [02:39:53] Caller 22 (Mike):  
 I thought they were dormant for quite a few years.
@@ -2708,7 +2708,7 @@ Ah, that's very strange. Other than that, what do you think about the latest gov
 Ah, well, they're not doing a very good job.
 
 [03:09:08] Caller 35 (Pierce):  
-Yeah,
+Yeah.
 
 [03:09:09] Art Bell:  
 That'd be my comment. The Air Force, of course, had that press conference where that poor Colonel was trotted out, and I think they did more harm to their cause than good.

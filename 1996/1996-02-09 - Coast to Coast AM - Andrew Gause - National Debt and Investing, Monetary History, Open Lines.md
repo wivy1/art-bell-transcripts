@@ -239,7 +239,7 @@ Absolutely, it will. And the recent interest rate drop should show the fire bein
 All right, so we are like out here. We are like the lobsters in the slowly heating, soon to be boiling water.
 
 [00:16:28] Andrew Gause:  
-That's right,
+That's right.
 
 [00:16:29] Art Bell:  
 And we really don't know what's happening to us.
@@ -713,7 +713,7 @@ Yeah, I don't think that the Federal Reserve, as a primary holder. See, the Fede
 All right. If you have a choice between gold and or silver, I remember the Hunt Brothers episode with silver.
 
 [00:50:09] Andrew Gause:  
-Sure,
+Sure.
 
 [00:50:11] Art Bell:  
 Silver has it's gone up a few pennies or so, but it has not matched the recent rise of gold.

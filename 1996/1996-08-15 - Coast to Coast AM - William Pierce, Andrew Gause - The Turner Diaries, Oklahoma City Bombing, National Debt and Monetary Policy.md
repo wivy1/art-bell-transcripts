@@ -686,7 +686,7 @@ Not when it's done by anybody else.
 But not when it's done by somebody else, so that it weakens my people and affects my people. Now, if a group of people in their own part of the world do this, it's not my concern. I don't worry about it. I don't resent it. But the German people did resent the situation that had developed in Germany, and they set about to change that situation. They instituted from 1933, when Hitler became chancellor, they instituted a program to essentially de-Judaize German society.
 
 [01:17:24] Art Bell:  
-Indeed,
+Indeed.
 
 [01:17:26] William Pierce:  
 They rooted the Jews out of the teaching profession. That is, Jews could remain in the teaching profession, but they could only teach Jews in Jewish schools. They rooted them out of journalism. Jews could still publish newspapers, but only newspapers for the Jewish community. They rooted them out of entertainment. They rooted them out of German economic life. And the result of this was that the Jews began to see Germany as a place without a future for them, and they began leaving the country. There were some 600,000 Jews in Germany in 1933 when Hitler became chancellor. That number had decreased to approximately two hundred thousand by 1939 when the Second World War broke out. Two thirds of the German Jews had physically left Germany, and their influence over German life had virtually been neutralized.

@@ -460,7 +460,7 @@ And then, of course, there's safe sex and AIDS and all the rest of that too.
 Yes, and some people feel that as men age and they're it is inevitable that they're going to be confronted with prostate problems.
 
 [00:45:54] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:45:55] Caller 5:  
 And many, many doctors feel that if those matters aren't taken care of, that can accelerate the point in time when someone is confronted with that difficulty. So so and also and this is I think it qualifies both as weird and also beneficial, but the Venus II can produce and deliver orgasms even for men who are impotent.

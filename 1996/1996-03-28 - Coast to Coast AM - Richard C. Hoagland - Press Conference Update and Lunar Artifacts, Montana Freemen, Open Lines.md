@@ -2181,7 +2181,7 @@ Well, you'd have to be a great intellect to write that. I, you know, it was asto
 Oh, definitely. It's more of a you know people kind of they walk out of it and they don't quite know what to think. It's almost a movie they have to watch twice. But it basically is just a psychological thriller.
 
 [02:33:06] Art Bell:  
-Yeah,
+Yeah.
 
 [02:33:07] Caller 19:  
 And the gore is almost unbearable.

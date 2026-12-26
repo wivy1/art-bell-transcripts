@@ -971,7 +971,7 @@ That'll do it.
 And then one night the beings came through the wall, woke the little boy up, and little boy was terribly frightened, and he looked, and the black light, of course, was on, was lighting up the black light wall with the picture that his father had painted.
 
 [01:30:52] Art Bell:  
-Right,
+Right.
 
 [01:30:53] Derrel Sims:  
 But he saw a brilliant, bright green fluorescence in places on those beings' white skin.

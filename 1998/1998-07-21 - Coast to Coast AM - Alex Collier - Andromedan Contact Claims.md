@@ -508,7 +508,7 @@ Really?
 And if they saw some smoke, the first thing they would do is go and smell it to see if it was a cigar or something like that. You and if it was, they didn't worry about it because somebody was standing too close.
 
 [00:33:44] Art Bell:  
-Yeah,
+Yeah.
 
 [00:33:45] Caller 8 (John):  
 But that's what they used back then.

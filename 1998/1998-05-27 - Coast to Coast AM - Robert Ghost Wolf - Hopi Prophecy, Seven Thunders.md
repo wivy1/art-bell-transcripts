@@ -1052,7 +1052,7 @@ No, it's right. We just keep getting the stories, and we sort of, on a daily bas
 Now we sit and we're dealing with these little demons, which was a very good word for them, and we're talking about the fungus. Now, why did I say fungus? Well, a lot of the disease that's going on now, and there's a tremendous outbreak of tuberculosis. Everybody is suffering from respiratory things.
 
 [01:20:20] Art Bell:  
-Yes,
+Yes.
 
 [01:20:21] Robert Ghost Wolf:  
 The smoke that's coming up from Mexico is coming from fields that have been sprayed. The smoke that came down through Montana and Wyoming.

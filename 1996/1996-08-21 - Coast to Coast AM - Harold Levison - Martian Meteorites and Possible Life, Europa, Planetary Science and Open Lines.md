@@ -2239,7 +2239,7 @@ But when we do, if we do eventually get it, it would be quite a power to harness
 That's right. A lot of energy packed in a very little amount of mass, which is exactly what you want to do for spacecraft. After all, to get something into orbit, a little, let's say, you know, something that weighs a few pounds, most of the energy goes into transporting half the fuel half the way.
 
 [02:53:26] Art Bell:  
-Sure,
+Sure.
 
 [02:53:27] Harold Levison:  
 And so if you could find a more efficient way to pack the fuel, so that the amount of energy you get out per gram, let's say, is a lot higher, then you're much more efficient. So I can see, you know, I mean, in a sort of a very tenuous way, that we'll be able to make use of that. There's still a lot of, you know, huge amount of technical questions, and we're nowhere near being able to do that.

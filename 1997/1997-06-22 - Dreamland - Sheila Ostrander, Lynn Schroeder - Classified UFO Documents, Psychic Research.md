@@ -26,7 +26,7 @@ All right.
 That it starts to withdraw two or three days before death, and it moves from the feet up to the head. Now, some American psychics have seen that too. Eileen Garrett, who is a very famous American psychic and head of the Parapsychology Institute in New York, she also saw this. And as this started to move, and something most many people have noticed, the patient, instead of thinking they were dying necessarily, seemed to get more cheerful, seemed to almost rally, and a lot of people do that just before they die.
 
 [00:01:34] Art Bell:  
-Yes,
+Yes.
 
 [00:01:35] Lynn Schroeder:  
 And what they saw, his psychics reported that this fluid or this body moved out, and it saw light. There was always light around. Now, this is very close to the near-death experience. You're saying that?

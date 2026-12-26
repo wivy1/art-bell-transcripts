@@ -62,7 +62,7 @@ Oh, I know about Ouija board.
 Yes, and no, and this kind of thing, and it turned out that leading up to this particular weekend, my brother and I were there. They had actually done some historical research in the archives in Boston and other places to try and find out about the history of the building, and they found among other things that in the 1870s, Provincetown had been a big whaling village. There was a lot of whaling going on up and down the eastern seaboard.
 
 [00:18:49] Art Bell:  
-Right,
+Right.
 
 [00:18:50] Caller 1:  
 And on one occasion, one of these whaling vessels had run aground on the sandbars off of Provincetown in a major storm, and a number of people had been killed. Well, the lumber that was salvaged from the wreck of the ship was used to build the Provincetown Inn.

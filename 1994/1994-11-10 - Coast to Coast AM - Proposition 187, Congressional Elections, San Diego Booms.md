@@ -869,7 +869,7 @@ We don't need to talk about it. Ross Perot, no question about it.
 Well, would he agree with this-that no one has the absolute right to reside in another country? They just simply must prove they deserve the privilege of living there.
 
 [01:02:44] Art Bell:  
-Of course,
+Of course.
 
 [01:02:45] Caller 14:  
 That's great. Anyways, a couple of other things regarding the Pope's predictions for the year 2000.

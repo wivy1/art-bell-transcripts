@@ -929,7 +929,7 @@ That's wonderful.
 And one of the things that it'll do will be to drill down about a meter or two and see an answer to the question if the water may be in a permanently frozen state there. There are a number of us who think that there could be a permafrost layer down under the visible surface of Mars. Now, if that's the case, that's really quite exciting, because even though Mars is quite a ways from the sun, about 50% further out than the Earth is, and it's therefore rather chilly, about the same as Antarctica here on Earth. Realize that life is teeming in Antarctica.
 
 [01:32:59] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:33:00] Richard Berendzen:  
 And I'm not just talking about the penguins and so on, but there's microbial life forms in abundance there. So you could imagine that a meter or so down underneath the Martian soil, nobody's expecting and finding a little Martian being walking around, but you could have at least primitive prebiotic Martian chemistry going on, and that in itself would be very exciting.

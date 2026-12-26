@@ -3542,7 +3542,7 @@ Obviously, I think the submarine and the technology there is far in advance of w
 All right, Howard, do you stay in contact with any of your old shipmates?
 
 [03:09:34] Howard Weinstein:  
-Oh yes,
+Oh yes.
 
 [03:09:35] Art Bell:  
 You do. Have you considered yourself writing a book?

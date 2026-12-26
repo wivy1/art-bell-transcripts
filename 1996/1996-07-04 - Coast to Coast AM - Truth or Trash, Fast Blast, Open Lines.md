@@ -3496,7 +3496,7 @@ You don't have to give us the names.
 Well, the book is copyrighted 1875.
 
 [02:26:18] Art Bell:  
-Okay,
+Okay.
 
 [02:26:19] Caller 95 (Seth):  
 This guy's long dead.

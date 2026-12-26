@@ -386,7 +386,7 @@ I don't either.
 But oh, on your subject of what? What do I wish that I would have known 20 years ago?
 
 [00:31:56] Art Bell:  
-Yes,
+Yes.
 
 [00:31:57] Caller 5 (Bob):  
 I wish that I would have known how easy it was to break your body.

@@ -80,7 +80,7 @@ Wow.
 What, as far as that question, one could say the same thing of Nostradamus.
 
 [00:10:43] Art Bell:  
-Absolutely,
+Absolutely.
 
 [00:10:44] Robert Ghost Wolf:  
 One could say the same thing of some of the contemporary prophets, and I think that's part of what we're going to get into a little later with the project that I'm working on now with the elders, and we call ourselves basically the Mountain Brotherhood because it's made up of many people from many tribes. And the information that we got was answering that question as far as why is it that sometimes these prophecies don't seem to come to be when they're supposed to be, or they happen later, right? How come we'll get a prophecy that a comet's supposed to come and it hasn't come? And it's all got to do with understanding what's going on now with time, with the nature of reality, with the shifting of the electromagnetic poles, and that subject can be approached either metaphorically, metaphysically, or it can be explored through what I call left brain scientific technology. I try to do a little blend of both. A lot of what I do has been backed up by things already happening.

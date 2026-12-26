@@ -884,7 +884,7 @@ I'll ask Graham about that.
 He's welcome to come visit me in Bimini. You have to pick a nice place for a vacation if you're going to do this sort of thing.
 
 [01:54:47] Art Bell:  
-Yes,
+Yes.
 
 [01:54:48] Douglas G. Richards:  
 But the situation is very different there because in Egypt, there's no difficulty at all in finding ancient ruins; they're all over the place.

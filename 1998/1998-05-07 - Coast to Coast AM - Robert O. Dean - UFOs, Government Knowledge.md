@@ -2729,7 +2729,7 @@ Oh, how much is it?
 It's I think it's $39.95 or something like that.
 
 [03:03:11] Art Bell:  
-Okay,
+Okay.
 
 [03:03:12] Robert O. Dean:  
 But I've been told by people who've seen it that they were quite pleased with it.

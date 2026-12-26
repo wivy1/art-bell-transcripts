@@ -1190,7 +1190,7 @@ None. None. Okay.
 And when you came on tonight, and at the top of the show, the part that a lot of the country doesn't hear, announced that you were planning to go to Africa, and you had considered seriously Nigeria.
 
 [01:42:14] Art Bell:  
-Yeah,
+Yeah.
 
 [01:42:15] Richard C. Hoagland:  
 That was an even further level of the synchronicity.

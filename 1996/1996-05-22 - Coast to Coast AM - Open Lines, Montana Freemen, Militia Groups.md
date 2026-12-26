@@ -169,7 +169,7 @@ I shall consider it.
 And I'll tell you one of those when you're in business because they relate to the sunflower family, and they apparently grow like a weed, and they're wonderful. They can be stored in the winter and just dig them up in the winter as you need them. That's what I was told. And there's another thing. I was watching some TV recently about Nevada, that Area 51 is known as Dreamland.
 
 [00:30:03] Art Bell:  
-Yes,
+Yes.
 
 [00:30:04] Caller 3:  
 And they've named a highway. I've forgotten the number.

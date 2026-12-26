@@ -752,7 +752,7 @@ No, no. He spoke to me in English. Now, I did not see any lip movement. What I d
 But at least with a parrot, I think you see a beak open, and the sound is, of course, emulated internally, so you don't see it actually talking.
 
 [00:53:16] Phillip H. Krapf:  
-Yes,
+Yes.
 
 [00:53:17] Art Bell:  
 But in this case, you say their lips didn't even move or open.

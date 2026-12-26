@@ -162,7 +162,7 @@ Because it turns out that the electromagnetic spectrum that we deal with is only
 We're going to be posting in the physics lab of Enterprise experiments and papers and actual video clips from people who have done a remarkable job of documenting this physics, without in many cases knowing what they were documenting. And one of the most remarkable to me is well, it came to me about three or four years ago from the work of Dr. Bruce DePalma, a name that I'm sure we have discussed on your show from time to time.
 
 [00:10:52] Art Bell:  
-Yes,
+Yes.
 
 [00:10:53] Richard C. Hoagland:  
 Bruce is the brother of the famous Hollywood director Brian De Palma, which is kind of interesting. I found that out a couple years ago and was quite intrigued because creativity definitely does run in the family. Except Bruce's is in physics and Brian's, of course, is in the creative arts and sciences of the National Academy. You know, which gives out the Academy Awards.

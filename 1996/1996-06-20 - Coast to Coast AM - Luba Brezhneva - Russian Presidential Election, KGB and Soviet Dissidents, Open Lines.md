@@ -256,7 +256,7 @@ I saw on sixty minutes, and I'm sure you saw it a couple of weeks ago, I think, 
 Yes, its country is dying, and probably because of this, we can explain why some people made a decision to give the vote to the communists.
 
 [00:30:46] Art Bell:  
-Yes,
+Yes.
 
 [00:30:47] Luba Brezhneva:  
 The people have the choice between hate and between fear. The people really hate the so-called democrats, and they are afraid of communists. They are in despair just right now. And you know the threat of return of a return of communist rule is still present, and it's possibly, it's absolutely possible that the communists will rise to power. Ironically, this threat was called by the so-called democrats through their failed policies. And I hope that even Americans understand that perestroika and democracy are failed in Russia. And what is the worst that if the communists will rise to power, it seems to me that the Russian, the Russia, will will give up on the democracy for many many years.

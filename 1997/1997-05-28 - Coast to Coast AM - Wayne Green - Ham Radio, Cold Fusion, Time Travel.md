@@ -2807,7 +2807,7 @@ Oh, wait a minute! One comment, one thing at a time. Here, we've got time, Wayne
 Okay, yeah, I have a thought on that. During the time of war, where we were at war with major power powers, there was a justification for developing ever larger weapons.
 
 [02:27:15] Art Bell:  
-Yes,
+Yes.
 
 [02:27:16] Wayne Green:  
 I think that that rationalization no longer holds. And we're talking about a weapon here.

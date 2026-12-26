@@ -2761,7 +2761,7 @@ The third class, and the one that's that that the broadcasters are saying, wait 
 Now, I'd like to point out that this power level was the old class A for standard FM broadcast stations. It was the lowest broadcast station there was on FM. It wasn't fifty thousand watts nor hundred thousand, but these folks, a lot of them, found that three kilowatts just wasn't cutting it. So they've gotten it raised to six thousand watts now.
 
 [02:16:33] Art Bell:  
-Right,
+Right.
 
 [02:16:34] Rodger Skinner:  
 And so we may not get three thousand watts. I'm the first to realize that.

@@ -3002,7 +3002,7 @@ It's. It's actually a couple of pages.
 Well, well, he goes on a couple of pages in general, talking about diversity.
 
 [02:55:36] Art Bell:  
-Yes,
+Yes.
 
 [02:55:37] Caller 61 (Bob):  
 And he uses the internet as an example, and that got me thinking too. And gee, I don't know, you know. And then Richard Ogden, you brought it up to him, and he thought, no, that's not right. And maybe, wonder if you get Michael Crichton on and talk to him about that.

@@ -979,7 +979,7 @@ Just like everybody else.
 Yeah. I mean, this is almost too much for my poor little mind to deal with. That that and I and I'm trying to imagine, what. What the left is going to say about this? Now they ought to come out, of course, if they're true to their ideology, which they're not, roaring and screaming and screeching and yelling that this is awful, like they did last time.
 
 [01:33:03] Caller 15 (Charles):  
-Yes,
+Yes.
 
 [01:33:04] Art Bell:  
 I mean, after all, you know, some of these arms stuck and didn't go through Iran. You know, a lot of these arms went directly to a nation that calls us the Great Satan and would kill us. I'm using the same arguments they used then, and our own president, in contravention of his own policy, sent arms to Iran.

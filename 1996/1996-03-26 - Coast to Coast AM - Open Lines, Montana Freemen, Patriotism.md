@@ -1697,7 +1697,7 @@ Cool. That ought to be. That ought to be. Will the moon? In what phase will the 
 At that point, it will be at its fullest point. It goes full at twelve o seven.
 
 [02:00:08] Art Bell:  
-Yes,
+Yes.
 
 [02:00:09] Caller 21 (Jason):  
 And then by 12:10 Eastern, the Earth will totally shadow the Moon.

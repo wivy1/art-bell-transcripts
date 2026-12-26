@@ -518,7 +518,7 @@ Right.
 And this had been again a year before that this murder would have occurred, and who knows how many times that floor might have been washed.
 
 [00:45:08] Art Bell:  
-Of course,
+Of course.
 
 [00:45:09] Sue Kovach:  
 But they were still picking it up, and they continued to spray the luminol and found a trace that led to a wall, which when the officer looked at it, he thought, well, if someone tried to hose this floor down, there might have been some backsplash of water. It would have gone all the way to the opposite wall and splashed, and then gone to the drain, where they had seen a lot of traces around the drain in the floor.

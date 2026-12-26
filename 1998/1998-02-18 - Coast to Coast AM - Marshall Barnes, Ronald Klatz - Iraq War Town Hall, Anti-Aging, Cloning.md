@@ -638,7 +638,7 @@ All right, this brings me to my next topic. If you watch the news, CNN and the n
 Well, it's a difficult issue.
 
 [01:09:03] Art Bell:  
-Yeah,
+Yeah.
 
 [01:09:04] Ronald Klatz:  
 It's a very difficult issue because you see the media is hungry for a story, any story. I shouldn't say any story. The worse the news, the better the media likes.

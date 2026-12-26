@@ -487,7 +487,7 @@ Of course.
 In Doctor Bentley's case, we were able to get some information on his diet, and friends of his told us that he'd spent the last two years of his life subsisting solely on a diet of shredded wheat and coffee. Now, if we were Doctor Bentley's body, we think just out of spite, we you know flashed back in fiery rage at him for subjecting us to such a horrible diet.
 
 [00:55:35] Art Bell:  
-Yes,
+Yes.
 
 [00:55:36] Larry Arnold:  
 But facetiousness aside, you know there may be some organic process that went on in Doctor Bentley's body with that accumulation of caffeine and fiber and some other factors that you know could have helped biochemically to his body to suddenly burst into a fiercely raging inferno that lasted probably for only seconds.

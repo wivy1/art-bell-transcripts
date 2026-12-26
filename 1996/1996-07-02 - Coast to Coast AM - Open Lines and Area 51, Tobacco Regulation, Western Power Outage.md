@@ -247,7 +247,7 @@ I don't ascribe any power behind it. I just observe it. In other words, maybe it
 Well, I've thought about this point a bit. I have a few observations. The thing that I've always understood is that technology. The physical background tends to drive our culture, meaning what we can do, our possi-the things the things that are possible for us to do, that sort of thing, like you know how how large our world is, what we can see, what we can do, and the thing is is that the technology is changing so quickly. I think that's what sort of drive that's what tends to be driving our culture, and you see things that I've heard people describe as sort of half jokingly as bad craziness, like you mentioned the twelve the mother with the two boys.
 
 [00:31:26] Art Bell:  
-Yes,
+Yes.
 
 [00:31:27] Caller 4:  
 And it's always been my thought that what's happening is that the technology is moving so quickly that our culture just doesn't have time to adjust, and what needs to occur is some sort of cultural transformation. We need to be able to have a culture that can adjust itself.

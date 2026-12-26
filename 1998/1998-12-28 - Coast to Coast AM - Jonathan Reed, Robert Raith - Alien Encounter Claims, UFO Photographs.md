@@ -193,7 +193,7 @@ Can you from memory describe at that point from the top of the hill what it appe
 My first impression was that it was probably a child because it was childlike in size.
 
 [00:12:41] Art Bell:  
-Okay,
+Okay.
 
 [00:12:42] Jonathan Reed:  
 It had two arms, two legs, and a head, and I was approximately 25 feet away from it at that point, and it was moving very, very fast, very rapid motion. And I think in my mind at that moment, even though it was standing in a fixed position, it was vibrating somewhat like a can of paint in a paint shaker.

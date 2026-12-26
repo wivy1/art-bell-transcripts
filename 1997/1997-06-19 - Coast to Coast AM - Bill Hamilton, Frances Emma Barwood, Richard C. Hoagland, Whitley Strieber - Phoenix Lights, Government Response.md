@@ -551,7 +551,7 @@ Okay.
 That's four fifty, fifty-one in the afternoon in Greenwich.
 
 [01:00:49] Art Bell:  
-Right,
+Right.
 
 [01:00:50] Richard C. Hoagland:  
 And nothing fit, nothing significant.

@@ -2311,7 +2311,7 @@ To us being more like a just one one grain of sand on the beach.
 Right. Right. And what you'll find is that the church tends to catch up with popular science as these things are introduced and proven.
 
 [02:15:03] Art Bell:  
-Right,
+Right.
 
 [02:15:04] Caller 36 (Scott):  
 And then again, the Bible tends to explain things that science hasn't yet proved.
@@ -2451,7 +2451,7 @@ Well, if we do, Elizabeth, it's like the phoenix; it'll come from the ashes.
 Well, they didn't entirely kill it off. It's still there, and you know we'll get we'll get morality, we'll get civility back, we'll get our politics back, we'll get conservatism back.
 
 [02:23:29] Art Bell:  
-Yep,
+Yep.
 
 [02:23:30] Caller 38 (Elizabeth):  
 It'll be wonderful. I'm looking forward to it.

@@ -1939,7 +1939,7 @@ Until we get to the bottom of it, it's a big story. Now maybe it'll turn out to 
 Without a doubt. And then, just like you think, say you'd think that with 50 people getting sick, there's several other stories in the last 15 years where something's occurred, and you continue to hear about it, and they go to you. Get to the bottom of what actually happened.
 
 [01:46:33] Art Bell:  
-Yep,
+Yep.
 
 [01:46:34] Caller 17 (Frank):  
 That's what makes you think that the government has something to do with it, even though it may sound way out there. But it makes you think the government must have something to do with it because we're not hearing about it.

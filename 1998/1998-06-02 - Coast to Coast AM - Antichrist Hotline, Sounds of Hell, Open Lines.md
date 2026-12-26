@@ -4216,7 +4216,7 @@ Yeah, try and listen to the different ones.
 Right, and really, he was the only one that I felt might have been credible, and I felt I really did feel sorry for him that he might be up against that. But as I was looking at my computer screen, we have Windows 95 with the clouded sky background.
 
 [02:50:57] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [02:50:59] Caller 46:  
 There's an image in that, and it I saw it tonight, and it's a face of a man.

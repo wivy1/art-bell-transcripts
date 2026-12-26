@@ -650,7 +650,7 @@ The point is, I had to do that because Timothy wanted it left absolutely ambiguo
 I'm sure he's right about that. Now, now, now, I do know because I have interviewed people, Paul, from cryogenic labs, who, for a price, will freeze either your head or your entire body.
 
 [01:10:43] Paul Davids:  
-Yeah,
+Yeah.
 
 [01:10:44] Art Bell:  
 And the entire body is quite a bit more expensive to freeze. But one would have to imagine if that's what Timothy had wanted, he would have had the money to have done it.

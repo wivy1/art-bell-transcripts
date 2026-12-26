@@ -2523,7 +2523,7 @@ I think I do.
 If you if someone were able to take Richard's comments and the entire part of the Area 51, I think it would be quite interesting to see how it correlates. So, and then when you had John David Morton on, you mentioned that Neptune was in the house of Aquarius, and that would be strongly affecting the electroelectric magnetic field.
 
 [02:32:40] Art Bell:  
-Yes,
+Yes.
 
 [02:32:41] Caller 6:  
 And I was thinking that might be affecting why the animals matter, you know, been beaching themselves.

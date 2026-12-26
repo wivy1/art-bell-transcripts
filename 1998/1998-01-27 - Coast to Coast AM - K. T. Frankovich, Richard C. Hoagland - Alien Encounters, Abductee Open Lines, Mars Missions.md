@@ -1741,7 +1741,7 @@ All right. Well, let's get Richard to comment on that, Monica Lewinsky, the whol
 You know, we're living in a world of ambiguity. It would be wonderful if we had crystal clear evidence, but we're living in this world where you have to make reasoned judgments. I know that our January 5th show, where we basically laid out the case for this administration, interested in this subject matter that was not generally known, confirmed by Webster Hubbell's book, confirmed by Steven Greer briefing the head of the CIA. All right, whether it's real ignorance of the issue or feigned ignorance in an effort of the administration to get out in front, you know they call it plausible deniability.
 
 [02:02:19] Art Bell:  
-Absolutely,
+Absolutely.
 
 [02:02:20] Richard C. Hoagland:  
 It almost doesn't matter. The fact is that there was a positioning of the administration in a public way that was setting us up for potentially an open door, and we walked through that door and we did one hell of a show that night. Everyone participating, right?

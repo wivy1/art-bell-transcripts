@@ -646,7 +646,7 @@ Well, all I can say is that I'm a middle of the road type of person. Like I said
 Do you remember the movie Flatliners?
 
 [01:08:58] Albert Taylor:  
-Yes,
+Yes.
 
 [01:09:00] Art Bell:  
 They induced clinical death to determine what was on the other side. That occurs naturally every day. People with heart attacks, strokes, you know, near death, right?

@@ -566,7 +566,7 @@ Well, this is how it came about. We have a wonderful television station here in 
 Oh, let me stop you right there.
 
 [00:53:09] Neil Slade:  
-Sure,
+Sure.
 
 [00:53:10] Art Bell:  
 There are people who claim they can diagnose and know what's wrong with another. As a matter of fact, one of my guests coming up tomorrow night is a fellow named Dannion Brinkley.

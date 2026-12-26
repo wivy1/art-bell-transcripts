@@ -150,7 +150,7 @@ Yeah. How do we then tie that to when California falls in the ocean?
 I don't know. But don't know, but but I got to tell you, all right. This this has been real exciting for the month of June. We normally issue about twenty bulletins a month on an average, and for the first 10 days, I've issued twenty-two so far in the month of June.
 
 [00:10:44] Art Bell:  
-Yes,
+Yes.
 
 [00:10:45] Charles Watson:  
 I mean it's really coming unglued. April. Let me give you some numbers real quick.

@@ -824,7 +824,7 @@ Well, who stops it?
 The Egyptian government is the sovereign power in Egypt.
 
 [01:51:49] Art Bell:  
-Yes,
+Yes.
 
 [01:51:50] Graham Hancock:  
 They have the power to stop this if they want to do so. But they need to be persuaded. They need to be persuaded to stop it. Very powerful, wealthy individuals are behind these projects. They seem to have connections to certain high officials in Egypt, particularly the official whose name I mentioned earlier, Zahi Hawass, who is responsible for the pyramids and the Sphinx. And higher up figures in the Egyptian government have to take the necessary steps. This will happen if there's if a public inquiry is called for, if the public of the world, if our mass media, all our television programs, so-called investigative TV newspapers endlessly regurgitate the standard Egyptological line. Let them consider that they may be looking here at a vastly bigger story than even the opening of Tutankhamun's tomb in the 1920s. That they should be. They have a responsibility to investigate this story. If they investigate it, if they put the individuals under the spotlight, if they ask them harsh questions and demand answers, if they inquire into this, then the veil of secrecy will be lifted and these projects will be stopped. And then we have a possibility for proper research to be done.

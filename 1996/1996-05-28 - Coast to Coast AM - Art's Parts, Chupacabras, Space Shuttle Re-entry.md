@@ -481,7 +481,7 @@ Okay.
 So think about that one. The next thing is the Colorado referendum or measure against tax tax exempt organizations.
 
 [00:42:07] Art Bell:  
-Yes,
+Yes.
 
 [00:42:08] Caller 8 (Scott):  
 I think that that is an explicit attempt by liberal interest to gain further control of welfare and charity.

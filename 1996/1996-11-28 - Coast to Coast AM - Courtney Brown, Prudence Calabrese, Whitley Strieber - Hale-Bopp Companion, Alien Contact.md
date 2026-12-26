@@ -1704,7 +1704,7 @@ An eight out of ten.
 Yeah, and I'll tell you why.
 
 [02:33:01] Art Bell:  
-All right,
+All right.
 
 [02:33:02] Whitley Strieber:  
 We don't know. First of all, we don't know what the object is. It could be a starship filled with creatures, and they and and and they could be coming in great droves. I know that Peter Davenport of the UFO Hotline, the UFO Sighting Center, told me just yesterday that he's having absolutely a wave of sightings being reported worldwide since November the 15th, and I noticed that from Southern Florida up into the Atlantic to Europe and the Pyrenees, there have been all kinds of aerial explosions heard. There are meteoric events taking place. There's activity, UFO activity, building up again in Mexico. There's been a huge wave of UFO sightings in Australia. There has been now a big UFO scene and videoed in Korea. This is probably the most extensive period of UFO sightings in history taking place right now since November the 15th.

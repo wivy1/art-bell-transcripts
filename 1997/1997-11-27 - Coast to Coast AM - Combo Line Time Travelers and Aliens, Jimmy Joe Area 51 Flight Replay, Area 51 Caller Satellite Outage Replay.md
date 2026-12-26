@@ -4885,7 +4885,7 @@ It's nice to know he's alive, but you know I get the feeling that he's in a cage
 Ah, yeah, horrible way to exist.
 
 [03:15:45] Art Bell:  
-I agree,
+I agree.
 
 [03:15:46] Caller 45 (Russell):  
 But if you can't replay it, you know that's okay. I was just wondering if you could because there's somebody I would really like to hear it who is not in my area and I need to record it.

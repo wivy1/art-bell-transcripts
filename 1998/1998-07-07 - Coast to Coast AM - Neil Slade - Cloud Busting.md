@@ -1856,7 +1856,7 @@ I'm generally face that way now.
 All the energy in the universe is coming to you. It's landing at your feet. It's coming in all your senses. It's entering through your eyes, your ears, even your taste buds. Okay. So you have an energy flow into your body. Direct the energy flow to your amygdala. Click it forward. Click it out of your frontal lobes and send it up into the air. And as it enters into this super collective consciousness, let it merge with the energy, the positive energy of all other 15 million listeners. Okay, right now we've got 15 million people thinking the same image. Okay, we are all telepathically merging our collective consciousness right now. We're going to move that positive energy because it's positive, constructive energy that's coming out of the frontal lobes. And imagine that with your hands, we have a giant set of hands over the state of Florida.
 
 [02:02:07] Art Bell:  
-Yes,
+Yes.
 
 [02:02:08] Neil Slade:  
 We're very gently condensing water vapor over the northeast corner of Florida. We're condensing, the water vapor so that clouds form, and that a good amount of useful, nonviolent rain falls on this part of the state. And motion with your hands, even.
@@ -1901,7 +1901,7 @@ So I have a right brain picture of a heart, and I even have a little smiley face
 Now the people in Northeast Florida are also listening to you tonight.
 
 [02:10:48] Neil Slade:  
-Yes,
+Yes.
 
 [02:10:49] Art Bell:  
 We have heavy coverage there. How do they participate?

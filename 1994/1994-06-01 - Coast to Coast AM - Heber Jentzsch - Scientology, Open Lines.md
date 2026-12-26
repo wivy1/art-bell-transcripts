@@ -3047,7 +3047,7 @@ Right.
 And my sister has an apartment in Laramie, but it's in Eugene on a street down by the university, and we go there and suddenly I realize I forgot my backpack. I'm fretting over this. Everything I have in this world is in this backpack. I am so stressed out. We got to get back to the Greyhound station.
 
 [03:02:28] Art Bell:  
-Yes,
+Yes.
 
 [03:02:29] Caller 39 (Bronx Prophet):  
 We're running down the street. A helicopter knocks over a bunch of power lines. We can't cross the street. We got to go a mile out of our way. I'm just my backpack. My did I leave it on the bus? Did I leave it in the Greyhound station? Did someone pick it up? Did someone steal it? Did they turn it in? Get back to the Greyhound station. I'm looking for my backpack.

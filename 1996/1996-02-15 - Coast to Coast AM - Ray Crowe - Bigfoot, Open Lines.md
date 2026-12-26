@@ -2015,7 +2015,7 @@ But like any good soup, if you throw too many wild ingredients in, you run the c
 Another thing you may recall a lady that called you earlier in the week, and she was sharing with you about a rainbow she saw.
 
 [02:45:05] Art Bell:  
-Oh yes,
+Oh yes.
 
 [02:45:06] Caller 24 (Jim):  
 And I had the fortune to live in West Texas in Alpine, where you may remember there was an earthquake.
