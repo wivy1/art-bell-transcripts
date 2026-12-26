@@ -724,11 +724,17 @@ Yeah, he's correct. The Yucca Mountain is not ready. The nuclear industry is the
 [01:12:47] Art Bell:  
 Great. East of the Rockies, you're on the air with Scott Portzline. Hi.
 
-[01:12:51] Caller 5:  
-Yes, sir. How you doing, John? In Houston. Hi, John. Yes, there's one. Is he make a comment about the all the activity, like the fault lines, stuff there in California and everything, you know, unsettling volcanic activity out there, seismic activity. What do you think that would be on the nuclear plants? All right, it
+[01:12:51] Caller 5 (John):  
+Yes, sir. How you doing? I'm John in Houston.
 
-[01:13:12] Art Bell:  
-Is a reasonable question, John. Seismic activity, Scott. How many nuclear reactors do we have in this country that are in seismically unsafe locations?
+[01:12:54] Art Bell:  
+Hi, John.
+
+[01:12:55] Caller 5 (John):  
+Yes, I was wondering, uh, if he could make a comment about the, uh, all the activity, like the fault lines, stuff there in California and everything, you know, unsettling volcanic activity out there, seismic activity. What the effect that would be on, uh, the, uh, nuclear plants?
+
+[01:13:11] Art Bell:  
+All right, it is a reasonable question. Yup. Seismic activity, Scott. How many nuclear reactors do we have in this country that are in seismically unsafe locations?
 
 [01:13:24] Scott Portzline:  
 I can't answer that question, and I don't know a great deal about the safety aspects of nuclear plants. I've spent many years going into great detail about sabotage. But what I do know is I see reports every week from the NRC saying that certain equipment at this or that plant, and the names of plants all around the country, have not had sufficient checks for a certain piece of equipment against an earthquake, and things will shake apart. In fact, there's just a fine issue today against a nuclear power plant. I can't name it, so I won't. Where they altered their plan and did not take into account what would happen if the dam on the river broke due to an earthquake and the water level went down, and they would lose the river water intake because of that earthquake.
@@ -2158,25 +2164,97 @@ I talked to you yesterday.
 Yes, Sam.
 
 [02:31:54] Caller 34 (Sam):  
-Yeah. I wanted to discuss some possibilities. since you're very open-minded. Go ahead. well, I was just talking to you about this book I read about the extraterrestrial king Akunatan about Egypt. Yes. And I was wondering the possibility about the connection with Hale Bob and Egypt. Hale Bob, sir. B O B O P P.
+Yeah. I wanted to discuss some possibilities, um, since you're very open-minded.
 
-[02:32:22] Art Bell:  
-B
+[02:32:01] Art Bell:  
+Go ahead.
+
+[02:32:02] Caller 34 (Sam):  
+Um, well, I was discus- um, talking to you about this book I read about the extraterrestrial king Akunatan about Egypt.
+
+[02:32:12] Art Bell:  
+Yes.
+
+[02:32:13] Caller 34 (Sam):  
+And, um, I was wondering the possibility about the connection with Hale Bob and Egypt. Hale Bob, sir. B O-
+
+[02:32:21] Art Bell:  
+B O P P.
 
 [02:32:22] Caller 34 (Sam):  
-O P P.
+B O P B?
 
 [02:32:24] Art Bell:  
-P P like
+P P, like-
 
 [02:32:26] Caller 34 (Sam):  
-Bob.
+Bopp.
 
 [02:32:26] Art Bell:  
-Yes. B O P P. Bop. Like a bop on the
+Yes. Paul.
+
+[02:32:28] Caller 34 (Sam):  
+Yep.
+
+[02:32:28] Art Bell:  
+B O P P. Bopp. Like a bop on the head.
 
 [02:32:31] Caller 34 (Sam):  
-Head. Oh, bop. Okay. Yes. Hale Bob. Yes. I know I'm so green. I'm just learning about this stuff. So I was wondering how they all connect and if. As far as I know, they don't. No. Well. Well, if they do, tell me how. Well, well, I was reading this this book. Right. By Daniel Blair Stewart. Right. I think you might find it interesting. It's a nonfiction nonfiction book, and you know how you read a book, and it seems more real than reading something that is fiction. Yes. Well, this book really tickled something inside of me, and something that you were discussing about about Egypt and what they will find in the tomb. Yes. Once they uncover it, well, in this book, it explains some some things and possibilities what they might find. Like what? Like they will probably find like the king still there in meditation.
+Oh, Bopp. Okay.
+
+[02:32:33] Art Bell:  
+Yes.
+
+[02:32:34] Caller 34 (Sam):  
+Hale-Bopp.
+
+[02:32:35] Art Bell:  
+Yes.
+
+[02:32:35] Caller 34 (Sam):  
+I know I'm so green. I'm just learning about this stuff. So I was wondering how they all connect and if-
+
+[02:32:44] Art Bell:  
+As far as I know, they don't.
+
+[02:32:45] Caller 34 (Sam):  
+Hmm? No? Well-
+
+[02:32:48] Art Bell:  
+Well, if they do, tell me how.
+
+[02:32:51] Caller 34 (Sam):  
+Well, well, I was reading this this book.
+
+[02:32:53] Art Bell:  
+Right.
+
+[02:32:54] Caller 34 (Sam):  
+Um, by Daniel Blair Stewart.
+
+[02:32:55] Art Bell:  
+Right.
+
+[02:32:56] Caller 34 (Sam):  
+I think you might find it interesting. Um, it's a nonfiction book, and you know how you read a book, and it seems more real than reading something that is, uh, um, fiction?
+
+[02:33:07] Art Bell:  
+Yes.
+
+[02:33:08] Caller 34 (Sam):  
+Well, this book really tickled something inside of me, and something that you were discussing about about Egypt and what they will find in the tomb-
+
+[02:33:17] Art Bell:  
+Yes.
+
+[02:33:18] Caller 34 (Sam):  
+Once they uncover it. Um, well, in this book explains some some things and possibilities what they might find.
+
+[02:33:29] Art Bell:  
+Like what?
+
+[02:33:30] Caller 34 (Sam):  
+Like, uh, they will probably find like the king still there in meditation.
 
 [02:33:41] Art Bell:  
 Well, if you listen very carefully, Richard Hoagland, the last time he was on, suggested they have already found the statue of a black man holding an ankh. That was how long ago was that? About three weeks. Has it been three weeks? I would say.

@@ -772,10 +772,19 @@ Let me turn down my.
 Turn it off.
 
 [01:05:26] Caller 9 (Robert):  
-Yeah, there we go. I'm with Army Intelligence currently. I was involved in the SR-71 program back in the '70s, and anyway, I got to review a lot of the material on the Philadelphia experiment when it was declassified. When it
+Yeah, there we go. I'm with Army Intelligence currently. I was involved in the SR-71 program back in the '70s.
+
+[01:05:35] Marshall Barnes:  
+Mm-hmm.
+
+[01:05:36] Caller 9 (Robert):  
+And, um, anyway, I got to review a lot of the material on the Philadelphia experiment when it was declassified.
 
 [01:05:42] Marshall Barnes:  
-Was declassified.
+But when was it declassified?
+
+[01:05:42] Caller 9 (Robert):  
+Top secret.
 
 [01:05:43] Art Bell:  
 When was it declassified?
@@ -1654,16 +1663,22 @@ Okay.
 Is that if you can a little background on that, and that possibly yeah I inquired about that new movie Independence Day, and I'm taping now so I can relay to friends. Oh yeah, by the way, the AT and T people are still playing the games with the counting your rings there.
 
 [01:51:43] Art Bell:  
-Oh, they're we too. They ever since I've been on the air, so that's nothing new.
+No, they always do.
+
+[01:51:44] Caller 21:  
+Yeah.
+
+[01:51:44] Art Bell:  
+They have, uh, ever since I've been on the air, so that's nothing new.
 
 [01:51:46] Caller 21:  
-Oh, I didn't know that. I thought maybe that was some reason to.
+Oh, I didn't know that. I thought maybe that was some recent, uh-
 
 [01:51:49] Art Bell:  
-Nah, it's been
+Nah, it's been going on forever.
 
-[01:51:49] Caller 21:  
-Going on forever. Business or whatever the case is that yeah some background on the dinosaur business there and and if Mister Barnes could, if he's going to be in the Florida area, make sure as well as Mister Hoagland, those presentations would be, I'm sure, well received. A lot of college students out there, even junior college people, we like to get neat little bits and pieces here and there, and more than that.
+[01:51:50] Caller 21:  
+Business or whatever the case is that yeah some background on the dinosaur business there and and if Mister Barnes could, if he's going to be in the Florida area, make sure as well as Mister Hoagland, those presentations would be, I'm sure, well received. A lot of college students out there, even junior college people, we like to get neat little bits and pieces here and there, and more than that.
 
 [01:52:13] Art Bell:  
 All right. Well, I very much enjoyed his presentation. I thought the way he came at it was logical and well grounded, and I thought that he built from the bottom and showed us exactly why the armed services would have a stupendous interest in developing that technology. And if they didn't take it to the degree that would culminate in the Philadelphia experiment, and no doubt far more since then. Then they would have been neglectful of national security. So do I think there was an experiment? Experiment of that sort? You bet I do. West of the Rockies, you're on the air.
