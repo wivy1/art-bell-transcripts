@@ -2476,7 +2476,13 @@ And we must affect our future in the present. And you know how we think and feel
 Well, one of the things he said, sir, was that he we should put ourselves. Essentially, he said we should put ourselves in the shoes of the terrorists and see things as they see them and understand them, perhaps as we understand them, and that goes a little far for me. I, I'm still very reptilian-like, and as I'm sure you could gather from listening, and I see these people as single-minded, wanting to not deal with us nor change our policies, but kill us, just kill us.
 
 [02:24:21] Caller 35:  
-Art, you know the old saying that sunlight is the greatest disinfectant, right? Yeah. Now listen. Now I think that the greatest tool or weapon that we have to combat fanatic Islam, and that's what we're at war against. We're not at war against terrorism. That's just a means of aggression.
+Art, you know the old saying that sunlight is the greatest disinfectant, right?
+
+[02:24:25] Art Bell:  
+Yeah.
+
+[02:24:27] Caller 35:  
+Now listen. Now I think that the greatest tool or weapon that we have to combat fanatic Islam, and that's what we're at war against. We're not at war against terrorism. That's just a means of aggression.
 
 [02:24:39] Art Bell:  
 Atomic detonations are good disinfectants too.

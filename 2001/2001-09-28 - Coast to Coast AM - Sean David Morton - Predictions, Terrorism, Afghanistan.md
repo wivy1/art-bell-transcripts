@@ -1070,7 +1070,13 @@ Yeah, the vig or the Ponzi or whatever.
 The Ponzi. That's right.
 
 [01:47:56] Sean David Morton:  
-But the eleventh coin, which is the payment, the beginning of the Babylonian system- is forbidden. I mean, expressly by God in the Old Testament. It's forbidden by Moses. I mean, there's a reason why Jesus drove the money changers out of the temple. Of course, Muhammad strictly forbids it, and they practice no interest banking in Iran or any of the fundamentalist countries. Now, here's what's interesting, though. Here's the caveat: is that if you were a Hebrew or a Muslim, you could loan money at interest to an infidel, to somebody who was not of your race or not of your religion, because it was considered a way to enslave that person by loaning them money at interest. So here they build the Tower of Babel, and the Lord comes along, and scatters them over the surface of the whole country, and they abandon the building of the city. They therefore call it's named Babel, which means confusion, because it was there that the Lord confused the designs of the country, and thus from there the Lord scattered them all over the surface of the land, and that's directly out of Genesis chapter 11. Right. Now here's the creepy part that really freaks me out is I'm looking at it going, okay, the land of Shinar is where the first tower of Babel was built, and I thought, well, what does Shinar mean? And I get out an Aramaic Strong's Concordance of the Bible, and anybody out there who's a Bible fiend can you know look this up themselves. And I looked up the word Shinar. You know what Shinar actually means in Aramaic? No. It means bush land.
+But the eleventh coin, which is the payment, the beginning of the Babylonian system- is forbidden. I mean, expressly by God in the Old Testament. It's forbidden by Moses. I mean, there's a reason why Jesus drove the money changers out of the temple. Of course, Muhammad strictly forbids it, and they practice no interest banking in Iran or any of the fundamentalist countries. Now, here's what's interesting, though. Here's the caveat: is that if you were a Hebrew or a Muslim, you could loan money at interest to an infidel, to somebody who was not of your race or not of your religion, because it was considered a way to enslave that person by loaning them money at interest. So here they build the Tower of Babel, and the Lord comes along, and scatters them over the surface of the whole country, and they abandon the building of the city. They therefore call it's named Babel, which means confusion, because it was there that the Lord confused the designs of the country, and thus from there the Lord scattered them all over the surface of the land, and that's directly out of Genesis chapter 11. Right. Now here's the creepy part that really freaks me out is I'm looking at it going, okay, the land of Shinar is where the first tower of Babel was built, and I thought, well, what does Shinar mean? And I get out an Aramaic Strong's Concordance of the Bible, and anybody out there who's a Bible fiend can you know look this up themselves. And I looked up the word Shinar. You know what Shinar actually means in ancient Aramaic?
+
+[01:49:16] Art Bell:  
+No.
+
+[01:49:17] Sean David Morton:  
+It means bush land.
 
 [01:49:18] Art Bell:  
 Oh. Does it really? Bush land.
@@ -1506,10 +1512,22 @@ Hey, George.
 Yeah, a lot of it has got to do with that sleeping and can't think, and it's got to do with they got their generators turned up, the mind control ones. Started up. Hey, it sounds crazy.
 
 [02:22:24] Sean David Morton:  
-Well, at least they stopped the chemtrails, but they turned the mind control.
+Well, at least they stopped the chemtrails, but they turned the mind control generators up, right?
 
 [02:22:27] Caller 17 (George):  
-You know, they turned them up because you know it's that ringing in your ear, yeah. You know, now it's gone to both of them, and they're going a lot louder, right? Yeah. And Art, well, I'll tell you, they've been. I guess that's kind of doing a lot with your back too, you know.
+Well, you know, they turned them up because you notice that ringing in your ear?
+
+[02:22:30] Art Bell:  
+Yeah.
+
+[02:22:31] Caller 17 (George):  
+You know, now it's gone to both of them, and they're going a lot louder, right?
+
+[02:22:34] Art Bell:  
+Yeah.
+
+[02:22:35] Caller 17 (George):  
+And Art, well, I'll tell you, they've been. I guess that's kind of doing a lot with your back too, you know.
 
 [02:22:43] Art Bell:  
 Well, you never know. I appreciate the call, sir. You never know. You know, maybe we could take mind-controlled generators as symbology for, you know, something up in Alaska. They've cranked up. Who knows? First-time caller line. You're on the air with Sean David Morton. Hello.

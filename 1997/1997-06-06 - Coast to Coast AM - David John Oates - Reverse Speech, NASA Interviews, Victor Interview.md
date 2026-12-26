@@ -347,7 +347,28 @@ Well, good morning everybody. It's great to be here. I'm Art Bell. David John Oa
 Well, all right. Back now or back in a moment to David John Oates. I want to tell you again, my book The Quickening is selling out. Second printing is selling out, selling out, selling out. I'm telling you, don't wait if you want a first edition copy of The Quickening autographed. You can still get it, but at the rate it's going, don't wait. Do not wait. The number to call is 1-800-864-7991, that's 1-800-864-7991. Now we have described it to you before, but there was a fire at Reverse Speech. To be frank, the building was burned to the ground, and David later discovered, interestingly, a tape that was running while the fire was burning. And David, I'll let you tell them about it. Let's go to that and find out exactly what occurred. What was on that tape that surprised you?
 
 [00:44:13] David John Oates:  
-Well, what surprised me was the fact that after everyone was out of the house, there was at least one person, probably two people, still in the house, rummaging through filing cabinets, opening drawers. The amazing thing is, I don't know how they were in there unless they were wearing fire breathing equipment, because you know within three minutes, anyone in there would have choked, but they were in there for 15 minutes. So I want to play just one section of that, but before I do that, I want to play probably what is one of the most stunning reversals I have found in my career, and that is right at the time the fire broke out. And I'm going to play this tape now. You'll hear me in session with a client, and then my secretary suddenly runs into the room and says, "David, the house is on fire." Yes. What? Okay. Now, when we run that in reverse, I mean, you can hear the emotion in her voice.
+Well, what surprised me was the fact that after everyone was out of the house, there was at least one person, probably two people, still in the house, rummaging through filing cabinets, opening drawers. The amazing thing is, I don't know how they were in there unless they were wearing fire breathing equipment, because you know within three minutes, anyone in there would have choked, but they were in there for 15 minutes. So I want to play just one section of that, but before I do that, I want to play probably what is one of the most stunning reversals I have found in my career, and that is right at the time the fire broke out. And I'm going to play this tape now. You'll hear me in session with a client, and then my secretary suddenly runs into the room and says, "David, the house is on fire."
+
+[00:45:08] David John Oates (recording):  
+The sense of what?
+
+[00:45:09] Unknown Speaker 2 (recording):  
+David!
+
+[00:45:10] David John Oates (recording):  
+Yes?
+
+[00:45:11] Unknown Speaker 2 (recording):  
+The house is on fire!
+
+[00:45:12] David John Oates (recording):  
+What?
+
+[00:45:13] Unknown Speaker 2 (recording):  
+The house is on fire!
+
+[00:45:16] David John Oates:  
+Okay. Now, when we run that in reverse, I mean, you can hear the emotion in her voice.
 
 [00:45:20] Art Bell:  
 Yes.
@@ -359,7 +380,31 @@ Extremely obvious. And when you run that backwards, she says, "The house is on f
 Oh my God, that's perfectly clear, David.
 
 [00:45:37] David John Oates:  
-Perfectly clear. And you'll and I'll play it again, and you'll hear me say, " No, I'll just run it forwards and backwards. Here it is, forwards. And backwards. Stunning reversal! And obviously she wasn't lying. Obviously. Obviously, our house is on fire. She was trying to communicate that as best as she could. Now I'm just going to play one other section. A lot of the filing cabinets being shuffled is very difficult to hear, primarily because.
+Perfectly clear. And I'll play it again, and you'll hear me say, "No! No!" Amazing reversal.
+
+[00:45:49] Art Bell:  
+Oh my.
+
+[00:45:50] David John Oates:  
+Yeah. I'll just run it forwards and backwards. Here it is, forwards.
+
+[00:45:53] Unknown Speaker 2 (recording):  
+The house is on fire!
+
+[00:45:54] David John Oates (recording):  
+What?
+
+[00:45:55] Unknown Speaker 2 (recording):  
+The house is on fire!
+
+[00:45:57] David John Oates:  
+And backwards. Stunning reversal! And obviously she wasn't lying.
+
+[00:46:06] Art Bell:  
+Obviously.
+
+[00:46:07] David John Oates:  
+Obviously, our house is on fire. She was trying to communicate that as best as she could. Now I'm just going to play one other section. A lot of the filing cabinets being shuffled is very difficult to hear, primarily because.
 
 [00:46:22] Art Bell:  
 Oh, just before you play it, I've got a piece of email here. I want to read you. It says, " Dear Art, get real. How can there really be words in reverse? Does this mean that everything that I was taught about music when I was little is true? I want to believe. I can hear it, but I can't believe it. Keep up the good work, Art. So, how do you answer him?
@@ -527,16 +572,70 @@ Yeah, just a wonderful reversal. And here's another one coming up. This is on th
 David, I've got to ask again because here it is again. I just don't understand this. That when you do babies, when you do children, we get this eerie, ethereal, weird sound that that comes from it, that just eat, you know. And people are going to suggest the ethereal sound comes from the fact that you're in a bathroom, you're getting an echo, but it just ain't so. Because I've heard you do adults in echoey rooms, right? And you don't get that same sound.
 
 [00:59:35] David John Oates:  
-It's just something about the language construction of kids that I don't understand myself. And hopefully, when the academic community finally begin to take my work seriously, they'll be able to come up with an answer for that very thing. You know, so here's one that someone emailed me, and I actually just got this one this week, and it's a kid who's getting his diaper changed okay because I think that's why his answer's falling down here then I got a diaper for you yeah and where the baby says a diaper in this. Diaper. Oh. Well, actually, that was the forwards a diaper, and backwards it help me out. Help me out.
+It's just something about the language construction of kids that I don't understand myself. And hopefully, when the academic community finally begin to take my work seriously, they'll be able to come up with an answer for that very thing. You know, so here's one that someone emailed me, and I actually just got this one this week, and it's a kid who's getting his diaper changed.
+
+[00:59:57] Art Bell:  
+Okay.
+
+[00:59:58] Unknown Speaker 3 (recording):  
+Because I think that's why his pants are falling down. Here then, I got a diaper for you.
+
+[01:00:05] Unknown Speaker 4 (recording):  
+A diaper?
+
+[01:00:06] Unknown Speaker 3 (recording):  
+Yeah.
+
+[01:00:07] David John Oates:  
+And where the baby says a diaper in this.
+
+[01:00:10] Unknown Speaker 4 (recording):  
+A diaper?
+
+[01:00:11] Art Bell:  
+Oh.
+
+[01:00:12] David John Oates:  
+Well, actually, that was the forwards, "A diaper," and backwards it, "Help me out."
+
+[01:00:17] Unknown Speaker 4 (recording):  
+Help me out.
 
 [01:00:18] Art Bell:  
 Oh man. Oh, David, isn't that amazing? Oh, that's so amazing. I want to hear it again. Do it again.
 
 [01:00:25] David John Oates:  
-Okay, here it is: forwards, backwards. A diaper followed by help me out. Diaper. Backwards. Help me out. Oh, that is so clear. Isn't that amazing? A little kid wants his diaper changed. Here it is. Help me out.
+Okay, here it is: forwards, backwards. A diaper followed by help me out.
+
+[01:00:30] Unknown Speaker 4 (recording):  
+A diaper?
+
+[01:00:31] David John Oates:  
+And backwards.
+
+[01:00:32] Unknown Speaker 4 (recording):  
+Help me out.
+
+[01:00:33] Art Bell:  
+Oh, that is so clear.
+
+[01:00:36] David John Oates:  
+Isn't that amazing? A little kid wants his diaper changed. Here it is.
+
+[01:00:39] Unknown Speaker 4 (recording):  
+Help me out.
+
+[01:00:40] David John Oates:  
+Amazing.
 
 [01:00:42] Art Bell:  
-Amazing. Help me out. If that doesn't rock people back in their chair, then they're just not listening, David. Oh, I know. That's awesome. Are there more children? Do you have more children?
+Help me out. If that doesn't rock people back in their chair, then they're just not listening, David.
+
+[01:00:47] David John Oates:  
+Oh, I know.
+
+[01:00:48] Art Bell:  
+That's awesome. Are there more children? Do you have more children?
 
 [01:00:53] David John Oates:  
 Oh yeah, I got a few more here.
@@ -589,8 +688,17 @@ Well, to use my favorite expression, yikes!
 [01:04:01] David John Oates:  
 Yeah, right. Okay, and here's another one. This is the same kid who had the diaper problem, and I think I actually don't know the circumstances behind this, but I presume his pants weren't staying up because something broke or something.
 
-[01:04:14] Unknown Speaker 2 (recording):  
-Not crying, baby. Not crying, baby. Yeah, you're a very you're a not crying baby. You're a happy baby. Your baby's little pants are gonna tear.
+[01:04:14] Unknown Speaker 4 (recording):  
+Not crying baby.
+
+[01:04:15] Unknown Speaker 3 (recording):  
+You are not.
+
+[01:04:16] Unknown Speaker 4 (recording):  
+Not crying baby.
+
+[01:04:17] Unknown Speaker 3 (recording):  
+Yeah, you're a very- you're a not crying baby. You're a happy baby. You're a baby whose pants are gonna stay up.
 
 [01:04:27] David John Oates:  
 That's pretty good forward. And backwards he says it broke, it broke, mommy. Hear that?
@@ -874,7 +982,7 @@ And okay, now he's obviously upset. Europa was canceled, and he says in reverse,
 [01:22:12] Art Bell:  
 All right, David, I'll hold it right there, and that is a good place to hold it. And we will be right back. David John Oates is my guest. You're listening to Reverse Speech. Man, oh man, oh man. We'll be right back.
 
-[01:22:26] Unknown Speaker 3 (recording):  
+[01:22:26] Unknown Speaker 5 (recording):  
 KSTP, St. Paul, Minneapolis.
 
 [01:22:30] Ross Mitchell (recording):  
@@ -968,10 +1076,52 @@ Okay. So let's move on to Mars, the face on Mars.
 Well, scientific position, I guess, is that we have a very limited data set. We've got, I think, about nine images from the Viking era, which was the Viking missions were orbiting and also two landers, but two orbiters of Mars.
 
 [01:31:49] David John Oates:  
-Okay, so you talk about the Viking missions, right? Correct. This reversal had me off my seat. I heard it immediately, first shot. Mars set this ray gun. Mars set this ray gun. Mars set this ray gun. And you can hear that one, okay? Quite clearly. Mars set this ray gun. Now, what on earth does that mean? I've got other reversals that say they were warned away from approaching the face on Mars. Or, oh, really? Yes. And you know, there's rumours that the Viking probe was shot down. I don't know whether that's true or not. But we have some very pointed reversals and coming up as to what they're doing when they're going back there. And some of this, when I come onto it, has some independent confirmation for this week.
+Okay, so you talk about the Viking missions, right?
+
+[01:31:52] Art Bell:  
+Correct.
+
+[01:31:53] David John Oates:  
+This reversal had me off my seat. I heard it immediately, first shot. Mars set this ray gun.
+
+[01:32:01] Don Savage (recording):  
+Mars set this ray gun.
+
+[01:32:03] Art Bell:  
+Hmm.
+
+[01:32:04] Don Savage (recording):  
+Mars set this ray gun.
+
+[01:32:06] David John Oates:  
+And you can hear that one, okay?
+
+[01:32:07] Art Bell:  
+Quite clearly.
+
+[01:32:08] David John Oates:  
+Yeah.
+
+[01:32:09] Don Savage (recording):  
+Mars set this ray gun.
+
+[01:32:11] David John Oates:  
+Now, what on earth does that mean? I've got other reversals that say they were warned away from approaching the face on Mars.
+
+[01:32:18] Art Bell:  
+Or, oh, really?
+
+[01:32:19] David John Oates:  
+Yes. And you know, there's rumours that the Viking probe was shot down. I don't know whether that's true or not. But we have some very pointed reversals and coming up as to what they're doing when they're going back there. And some of this, when I come onto it, has some independent confirmation for this week.
 
 [01:32:36] Art Bell:  
-David, David, David. Yes. When you're doing these, I know it's a long, arduous process. Are you sure that you don't enter it and proceed in the project with a bias that you form? In other words, you hear a couple of reversals. They seem to be not congruent with, for example, the NASA guys. These are terrible. And so are you sure that you don't reject the ones that show congruence and begin to form your own bias and then pick the ones that show incongruence?
+David, David, David.
+
+[01:32:37] David John Oates:  
+Yes.
+
+[01:32:37] Art Bell:  
+When you're doing these, I know it's a long, arduous process. Are you sure that you don't enter it and proceed in the project with a bias that you form? In other words, you hear a couple of reversals. They seem to be not congruent with, for example, the NASA guys. These are terrible. And so are you sure that you don't reject the ones that show congruence and begin to form your own bias and then pick the ones that show incongruence?
 
 [01:33:12] David John Oates:  
 That's obviously a very good question, and there is you know, and obviously like all people, I do have some bias when I approach my work. I document everything that I find, whether it agrees with my position or not. There could be an argument said that if something doesn't personally agree with my belief system, I may not hear that, and that's a valid argument the one could put forward. But the face on Mars reversals, in order to overcome my bias, I did this in front of the whole class. We did this on we had about I think fifteen students on the weekend analyzing this tape. So we had many different point of views. And I the bias I had approaching the Mars project, quite frankly, was well, you know that this was that. Well, when I first heard the Mars set this ray gun, I quite frankly didn't believe it. I could not believe what I was hearing, and I questioned myself. This is crazy. What can this be? And I was shocked by it. So if I had a bias on the Mars one, it was I don't believe this. I don't want to play this publicly because I just don't. It's not something that I've tried to present my technology in a neutral manner. In my previous programs, you will recall I played reversals at least controversy as possible. Yes, sir. Because I don't want to get involved in UFO conspiracy theories, even though it's a field I'm interested in or UFOs as such. But I that's the best way I can answer the question. There obviously there is a bias, and as much as that has stopped me from hearing reversals that contradict my belief system, I try to get my students to analyze this.
@@ -1052,12 +1202,18 @@ Oh yeah. Just stunning reversals. And the sense that I'm getting is they're far 
 Well, now hold on, hold on, hold on. I don't want to do this till after the bottom of the hour. You're saying this is pretty good one.
 
 [01:39:17] David John Oates:  
-Oh yeah, we're still getting to the good stuff.
+Oh yeah.
+
+[01:39:18] Art Bell:  
+Oh yeah?
+
+[01:39:18] David John Oates:  
+We're still getting to the good stuff.
 
 [01:39:20] Art Bell:  
 Oh really? Okay. All right. Hold on, David. David John Oates, the discoverer of reverse speech, the master of reverse speech, I would say, is my guest. And if you were doubting at the beginning, how can you be doubting now? How? Ah, still there will be those who will doubt, but I think this is-it's stunning, is what it is. I'm Art Bell, and we are the Independent Americans CBC Radio Network. Yikes!
 
-[01:40:01] Unknown Speaker 4 (recording):  
+[01:40:01] Unknown Speaker 6 (recording):  
 The talk station, AM 1500 KSTP.
 
 [01:40:41] Ross Mitchell (recording):  
@@ -1253,16 +1409,58 @@ Right, okay. I'll just do it one more time. See a surf yonder way, Earth, then i
 And for the record, I think it's interesting that if you look at some Mars pictures, you find Kermit the Frog and a couple smiley faces on Mars. Personally, I've never been convinced with this.
 
 [01:56:45] David John Oates:  
-Isaac, and backwards, there's two reversals here. First one says these ships are on it, but nobody's getting answered. You shift to on the conversation yet? You shift to on the conversation yet? You hear that one, okay?
+Isaac, and backwards, there's two reversals here. First one says these ships are on it, but nobody's getting answered.
+
+[01:56:54] Ray Villard (recording):  
+You shift to on the conversation yet? You shift to on the conversation yet?
+
+[01:56:59] David John Oates:  
+You hear that one, okay?
 
 [01:57:00] Art Bell:  
-Yeah,
+Yes, sir.
 
 [01:57:01] David John Oates:  
-I mean, what ships? And what? Who's not getting answered? And the next one says Orbiter on Mars. This is a present tense reversal. I didn't think there was any many spacecraft up there right now. All of us here on Earth. All of us here on Earth. You hearing that one? Okay. Orbiter on Mars. Yeah. Orbiter on Mars. Are they already up there now? I don't know. It's a present tense. All of us here on Earth. And again. All of us here on Earth. A little bit of distortion on that one too. Yeah. Okay.
+Yeah, I mean, what ships? And what? Who's not getting answered? And the next one says Orbiter on Mars. This is a present tense reversal. I didn't think there was any many spacecraft up there right now.
 
-[01:57:37] Art Bell:  
-All right. Where are we going to move on to now? Well, how close are we? Are we? Are we? Do you have more on NASA, or are
+[01:57:13] Ray Villard (recording):  
+All of us here on Earth. All of us here on Earth.
+
+[01:57:17] David John Oates:  
+You hearing that one okay?
+
+[01:57:18] Art Bell:  
+Orbiter on Mars.
+
+[01:57:19] David John Oates:  
+Yeah.
+
+[01:57:20] Art Bell:  
+Orbiter on Mars.
+
+[01:57:22] David John Oates:  
+Are they already up there now? I don't know. It's a present tense.
+
+[01:57:26] Ray Villard (recording):  
+All of us here on Earth.
+
+[01:57:28] David John Oates:  
+And again.
+
+[01:57:29] Ray Villard (recording):  
+All of us here on Earth.
+
+[01:57:30] David John Oates:  
+A little bit of distortion on that one too.
+
+[01:57:33] Art Bell:  
+Yeah.
+
+[01:57:35] David John Oates:  
+Okay. All right. Where are we going to move on to now?
+
+[01:57:40] Art Bell:  
+Well, how close are we? Are we? Are we? Do you have more on NASA, or are
 
 [01:57:45] David John Oates:  
 We're almost done on NASA. Let me just. Do we have time for a couple more?
@@ -1277,10 +1475,40 @@ Yeah, okay. Here, here's a funny one. Well, I'll just skip a couple. There, that
 Is this a natural change, a climactic change, or is this something that that we're doing to the planet? We just don't know. And it does help to understand how planets change and our two nearest neighbors, Venus and Mars.
 
 [01:58:21] David John Oates:  
-Okay, this is funny. Two reversals. First one says announced that it's new in orbit. But the new in all. No, no, but the new in all. No, no, but the new in all. So the question is, what's new in all? But well, this man doesn't know himself. Reversal says, announce what my answer now? What was it? Announce what? My answer no. What Thursday? What was it? Announce what? My answer no. What Thursday? Okay. So obviously something's up there that they saw and they didn't know what it was. And let's just do one more on NASA. And I'm just giving out some here.
+Okay, this is funny. Two reversals. First one says announced that it's new in orbit.
+
+[01:58:30] Don Savage (recording):  
+But the new in all.
+
+[01:58:32] Art Bell:  
+Hmm.
+
+[01:58:32] Don Savage (recording):  
+No, no, but the new in all. No, no, but the new in all.
+
+[01:58:36] David John Oates:  
+So the question is, what's new in orbit? Well, this man doesn't know himself. Reversal says, announce what my answer now? What was it?
+
+[01:58:47] Don Savage (recording):  
+Announce what? My answer no. What Thursday?
+
+[01:58:50] Art Bell:  
+What was it?
+
+[01:58:51] Don Savage (recording):  
+Announce what? My answer no. What Thursday?
+
+[01:58:55] David John Oates:  
+Okay. So obviously something's up there that they saw and they didn't know what it was. And let's just do one more on NASA. And I'm just skipping out some here.
 
 [01:59:04] Art Bell:  
-What freaks me out about all of this so far is that while a lot of them do relate to things we can understand and be suspicious about, a lot of it, although is clearly of things that we don't understand, which is what you would expect. But it is still congruent with the material. Correct. Really freaky.
+What freaks me out about all of this so far is that while a lot of them do relate to things we can understand and be suspicious about, a lot of it, although is clearly of things that we don't understand, which is what you would expect. But it is still congruent with the material.
+
+[01:59:23] David John Oates:  
+Correct.
+
+[01:59:24] Art Bell:  
+Really freaky.
 
 [01:59:24] David John Oates:  
 Well, I think it's. It's. I don't think they understand themselves, and what you're getting is their own questions.
@@ -1454,12 +1682,15 @@ There has been no vocal communication?
 The aliens do not speak.
 
 [02:17:04] David John Oates:  
-Hey, listen to this one. It's from the Pleiades. You're unfamiliar with this.
+Hey, listen to this one. It's from the Pleiades.
+
+[02:17:08] Victor (recording):  
+You're unfamiliar with this.
 
 [02:17:10] Art Bell:  
 Oh my God.
 
-[02:17:12] David John Oates:  
+[02:17:12] Victor (recording):  
 You're unfamiliar with this.
 
 [02:17:14] Art Bell:  
@@ -1469,16 +1700,34 @@ Have that again several times at regular speed.
 I thought you'd want to hear that one again.
 
 [02:17:19] Art Bell:  
-Yes, On the Pleiades.
+Yes.
+
+[02:17:20] Victor (recording):  
+On the Pleiades.
 
 [02:17:22] David John Oates:  
-And we'll do it again. The UFO buffs will love this one. On the Pleiades. Oh, oh, oh, oh. What do you say? On the Pleiades. I mean, what do you say? You know, what do you say?
+And we'll do it again. The UFO buffs will love this one.
+
+[02:17:27] Victor (recording):  
+On the Pleiades.
+
+[02:17:29] Art Bell:  
+Oh, oh, oh, oh.
+
+[02:17:31] David John Oates:  
+Yeah, what do you say?
+
+[02:17:32] Victor (recording):  
+On the Pleiades.
+
+[02:17:34] David John Oates:  
+I mean, what do you say? You know, what do you say?
 
 [02:17:37] Art Bell:  
-Huh? Okay. Okay.
+Huh?
 
-[02:17:41] David John Oates:  
-Now these next two reversals I'm going to play you now are the only two reversals that made me suspect there's something fishy about the video itself. While the information he's giving is obviously true, these two reversals have me wondering about the video.
+[02:17:39] David John Oates:  
+Okay. Okay. Now these next two reversals I'm going to play you now are the only two reversals that made me suspect there's something fishy about the video itself. While the information he's giving is obviously true, these two reversals have me wondering about the video.
 
 [02:17:58] Victor (recording):  
 That that was another statement that.
@@ -1525,7 +1774,7 @@ And backwards, it's on the Pleiades. I mean, you told me you tell me that's not 
 [02:19:33] Art Bell:  
 You know, no, that's there, David. That's there. I mean, this is clear as day. That's gonna floor a lot of people out there. All right, David, stand by. We'll be right back. Holy mackerel! Of all things to hear in reverse, the Pleiades. I'm Art Bell, and this is CBC.
 
-[02:19:55] Unknown Speaker 4 (recording):  
+[02:19:55] Unknown Speaker 6 (recording):  
 The Talk Station, AM 1500 KSTP.
 
 [02:20:26] Ross Mitchell (recording):  
@@ -1607,13 +1856,52 @@ And backwards, he says, I actually think this is a very significant reversal for
 Sorry, no, not as clearly as I should.
 
 [02:29:30] David John Oates:  
-Right, because you've got the processor sound in it, which is why I wasn't. So I actually did it again with the processor taken out. That little S in the middle. So the next version I'm playing you has been changed by me. All right. So, so I'm just making that caveat up front. Okay. Yep. Yeah, I took the processor sound out.
+Right, because you've got the processor sound in it, which is why I wasn't. So I actually did it again with the processor taken out. That little S in the middle. So the next version I'm playing you has been changed by me.
+
+[02:29:44] Art Bell:  
+All right.
+
+[02:29:45] David John Oates:  
+So, so I'm just making that caveat up front. Okay?
+
+[02:29:51] Art Bell:  
+Yep. Yep.
+
+[02:29:53] David John Oates:  
+Yeah, I took the processor sound out.
 
 [02:29:54] Art Bell:  
 Yeah, I could hear the difference.
 
 [02:29:55] David John Oates:  
-Yeah. Okay. All right. You asked him a very pointed question about the emotions. What did he feel when he was with them? And this actually one reversal was. If I had had any doubt, this one clenched it. Did you feel odd? Did you feel sorrow? Did you feel elated? What did you feel? He pauses. Oh, I should have kept anyway. I suppose I felt sorrow. I felt anger. I felt sorrow. You hear that long pause there? Yes. Okay. Reversal says I felt lost. What's the world? Oh, the world.
+Yeah. Okay. All right. You asked him a very pointed question about the emotions. What did he feel when he was with them? And this actually one reversal was. If I had had any doubt, this one clenched it.
+
+[02:30:12] Art Bell (recording):  
+Did you feel odd? Did you feel sorrow? Did you feel elated? What did you feel?
+
+[02:30:21] David John Oates:  
+He pauses. Oh, I should have kept anyway.
+
+[02:30:24] Victor (recording):  
+I suppose I felt sorrow. I felt anger.
+
+[02:30:27] David John Oates:  
+I felt sorrow. You hear that long pause there?
+
+[02:30:30] Art Bell:  
+Yes.
+
+[02:30:30] David John Oates:  
+Okay. Reversal says I felt lost.
+
+[02:30:33] Victor (recording):  
+What's the world?
+
+[02:30:35] Art Bell:  
+Oh.
+
+[02:30:35] Victor (recording):  
+The world.
 
 [02:30:35] Art Bell:  
 Oh my God, that's clear.
@@ -1643,7 +1931,25 @@ Two two reversals here, not in complete context, what he's saying for. So this o
 They have appeared in an incomprehensible panoply of circumstances in front of five individuals who have been left metaphorically speaking wandering in the wilderness.
 
 [02:33:21] David John Oates:  
-And he speaks metaphorically backwards. Reverse says, "Send a whirlwind, you know, E.T.s, your friend." Send a whirlwind, you know, when we hit your girlfriend. Send a whirlwind, you know, when we hit your girlfriend. You hear that? Okay. Yes, clearly. Yeah, a little bit slow. Send a whirlwind, you know, when we hit your girlfriend. Okay, let me if I've got a little bit. Let me just quickly try to whirlwind. It's an extremely important metaphor in reverse speech. Reverse speech goes into great depth about the human senses that we have and our functions and how that all inter relates. And the metaphor whirlwind refers to what reverse speech describes as a fifth energy force that surrounds the earth. Reverse speech goes into great detail about it, about how all of us are connected spiritually or metaphorically to everyone else through an energy field that surrounds the planet. And some of the my own private research I've done with UFOs talk about how the ETs or aliens use this whirlwind to fly the craft and to communicate telepathically, and it's a strong theme in Reverse that I've done a lot of private work on and I've never released any of my findings on that. And so when he's saying send a whirlwind, you know ET's your friend. He's saying connect up telepathically, go back to source, so to speak, if that makes any sense. Okay, are you with me, still?
+And he speaks metaphorically backwards. Reverse says, "Send a whirlwind, you know, E.T.s, your friend."
+
+[02:33:29] Victor (recording):  
+Send a whirlwind, you know, when we hit your girlfriend. Send a whirlwind, you know, when we hit your girlfriend.
+
+[02:33:35] David John Oates:  
+You hear that okay?
+
+[02:33:36] Art Bell:  
+Yes, clearly.
+
+[02:33:37] David John Oates:  
+Yeah, a little bit slower.
+
+[02:33:38] Victor (recording):  
+Send a whirlwind, you know, when we hit your girlfriend.
+
+[02:33:42] David John Oates:  
+Okay, let me if I've got a little bit. Let me just quickly try to explain the significance of whirlwind. It's an extremely important metaphor in reverse speech. Reverse speech goes into great depth about the human senses that we have and our functions and how that all inter relates. And the metaphor whirlwind refers to what reverse speech describes as a fifth energy force that surrounds the earth. Reverse speech goes into great detail about it, about how all of us are connected spiritually or metaphorically to everyone else through an energy field that surrounds the planet. And some of the my own private research I've done with UFOs talk about how the ETs or aliens use this whirlwind to fly the craft and to communicate telepathically, and it's a strong theme in Reverse that I've done a lot of private work on and I've never released any of my findings on that. And so when he's saying send a whirlwind, you know ET's your friend. He's saying connect up telepathically, go back to source, so to speak, if that makes any sense. Okay, are you with me, still?
 
 [02:34:57] Art Bell:  
 Well, I'm listening. I'm you know when we get into these metaphoric things, I don't know that I understand them, and but I'm with you.
@@ -1709,7 +2015,13 @@ It. Yeah. Oh yeah. Yeah. I was just done with these reverses. I've been. You can
 That's chomping at the bit.
 
 [02:38:32] David John Oates:  
-Yeah. I'm sorry. Chomping at the bit. That's my Aussie. What can I say? Okay. How are we going?
+Yeah. I'm sorry. Chomping at the bit.
+
+[02:38:34] Art Bell:  
+Itching at the bit.
+
+[02:38:34] David John Oates:  
+That's my Aussie. What can I say? Okay. How are we going?
 
 [02:38:42] Art Bell:  
 What kind of mental changes did you go through as you did NASA and then Victor?
@@ -1732,7 +2044,7 @@ Yeah, I'd love to take some calls on this one.
 [02:40:01] Art Bell:  
 You'll get some calls, all right? I'm sure. All right, David, hang tough, and we'll be back. And I mean hang tough because this has been some pretty rough stuff. If you want a copy of this program and you ought to want one, you can get it at 1-800-917-4278. It will be a total of a five hour show. That's 1-800-917-4278. I'm Art Bell and this is CBC.
 
-[02:40:29] Unknown Speaker 4 (recording):  
+[02:40:29] Unknown Speaker 6 (recording):  
 The talk station, AM 1500, KSTP. You know the man.
 
 [02:41:01] Ross Mitchell (recording):  
@@ -1981,7 +2293,7 @@ Maybe. Maybe it's a clue. What he said. Remember, he said, "I'm going to kill my
 [02:56:35] Art Bell:  
 Yeah. Yeah, I remember. The problem was that it was very, very indistinct. Even forward, that particular line was very indistinct. But it's always worth a shot, I suppose. Okay, we're going to break here, and we'll be right back. David Oates is my guest, and again, if you want a copy of this very significant program, it's 1-800-917-4278. That's 1-800-917-4278. If you have a question, lines are open now.
 
-[02:57:09] Unknown Speaker 4 (recording):  
+[02:57:09] Unknown Speaker 6 (recording):  
 The talk station, AM 1500 KSTP.
 
 [02:57:44] Ross Mitchell (recording):  
@@ -2296,5 +2608,5 @@ And you too.
 [03:18:20] Art Bell:  
 Take care. All right, that's it, folks. We're out of time. From the High Desert, I'm Art Bell. Good night.
 
-[03:18:28] Unknown Speaker 4 (recording):  
+[03:18:28] Unknown Speaker 6 (recording):  
 The Talk Station, AM 1500, KSTP.

@@ -293,7 +293,13 @@ Was not a raw picture.
 All right.
 
 [00:23:44] Richard C. Hoagland:  
-I'm talking hard science, and I can't say any more right now. But it's pretty damn good evidence. I've seen it. My evaluation is it really could be a smoking gun that we're not dealing with raw data. Now it's against that backdrop I'm having these continuing conversations with Kent, right? Yes. And then he started telling me about his brother and the documents and the fact that his Wells Fargo friend turned out to be a JPL security friend and that the reason they had come down on him. Remember the two Feds I told you about that supposedly greeted him back at his apartment after he tried to fax us these documents.
+I'm talking hard science, and I can't say any more right now. But it's pretty damn good evidence. I've seen it. My evaluation is it really could be a smoking gun that we're not dealing with raw data. Now it's against that backdrop I'm having these continuing conversations with Kent, right?
+
+[00:24:03] Art Bell:  
+Yes.
+
+[00:24:14] Richard C. Hoagland:  
+And then he started telling me about his brother and the documents and the fact that his Wells Fargo friend turned out to be a JPL security friend and that the reason they had come down on him. Remember the two Feds I told you about that supposedly greeted him back at his apartment after he tried to fax us these documents.
 
 [00:24:32] Art Bell:  
 Yes.
@@ -767,31 +773,58 @@ You'll hear it in the reversal. Now listen carefully out there and fax. If you k
 You got the eyebrows there, and then you got two eye sockets there. You got the nose. You got the two holes there where the nostrils go, and then you got the mouth.
 
 [00:53:14] David John Oates:  
-And once again, reversal out of left field. The Bagish, B A G G I S H, is how I spelled it. Warned the bloody earth. The baggy shore and the baggy earth. And again, the baggy shore and the baggy earth.
+And once again, reversal out of left field. The Bagish, B A G G I S H, is how I spelled it. Warned the bloody earth.
 
-[00:53:29] Art Bell:  
-Okay. Mmm. I don't know that I heard " bloody" clearly.
+[00:53:24] Kent (recording):  
+The baggy shore and the baggy earth.
+
+[00:53:26] David John Oates:  
+And again.
+
+[00:53:28] Kent (recording):  
+The baggy shore and the baggy earth.
+
+[00:53:29] David John Oates:  
+Okay?
+
+[00:53:31] Art Bell:  
+Mmm. I don't know that I heard " bloody" clearly.
 
 [00:53:36] Richard C. Hoagland:  
 Oh, I didn't either.
 
-[00:53:38] Art Bell:  
-Huh? Okay. I think that's David's Aussie accent. Let's see.
+[00:53:38] David John Oates:  
+Huh? Okay.
+
+[00:53:39] Art Bell:  
+I think that's David's Aussie accent.
 
 [00:53:41] David John Oates:  
-Let's flat it down.
+Let's see. Let's slow that down.
 
 [00:53:43] Kent (recording):  
 The baggy shore and the baggy earth.
 
-[00:53:47] Art Bell:  
+[00:53:45] David John Oates:  
 Well, what else would it say, Richard?
 
 [00:53:48] Richard C. Hoagland:  
-It sounds like the Bagish warned the baggy earth. Something like that.
+It sounds like the Bagish warned the baggy earth.
 
-[00:53:52] Art Bell:  
-The baggy shore and the baggy earth. Yeah, I agree.
+[00:53:51] Art Bell:  
+Something like that.
+
+[00:53:52] Kent (recording):  
+The baggy shore and the baggy earth.
+
+[00:53:53] Art Bell:  
+Yeah.
+
+[00:53:54] David John Oates:  
+Okay.
+
+[00:53:54] Art Bell:  
+I agree.
 
 [00:53:54] Kent (recording):  
 The baggy shore and the baggy earth.

@@ -1107,7 +1107,13 @@ Quite frankly, I prefer not to have either one, because we all know that depth p
 It's still a fair question, officer. If sobriety is not an option,
 
 [01:56:00] Caller 9 (Monty):  
-Well, I don't see how you can. Even if I can't choose somebody who might be sober, right? Right. I guess I'd have to say I honestly don't know on that particular point.
+Well, I don't see how you can. Even if I can't choose somebody who might be sober, right?
+
+[01:56:06] Art Bell:  
+Right.
+
+[01:56:09] Caller 9 (Monty):  
+I guess I'd have to say I honestly don't know on that particular point.
 
 [01:56:13] Chris Conrad:  
 Okay, well, the Department of Transportation says that marijuana is much safer for drivers, and again, this is not my advocating that people drive, but I just think that you know the the dangers of alcohol, which is legal, and it's illegal for teenagers, and the relative dangers of marijuana in society they don't even really begin to compare. And so, back to your first set of questions here, having to do with the, how important is hemp now compared to what it used to be? I think this is an example where the private sector has more of a right, I think, to make that determination than groups of government bureaucrats. And I'm sure you're a good police officer, and I'm not criticizing anyone's intentions on this, but have we stopped cutting down trees because we don't need wood and building supplies and paper anymore? No,

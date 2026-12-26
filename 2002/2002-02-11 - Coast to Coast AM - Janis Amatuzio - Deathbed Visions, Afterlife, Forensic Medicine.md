@@ -1258,7 +1258,13 @@ I have heard that. I've not experienced it personally, but I've heard it from se
 We're back to stories here, but I mean those are some stories.
 
 [02:08:13] Janis Amatuzio:  
-Those really are. There's certainly more than meets the eye here, isn't there? Yes. I read a quote once that might fit here. It said, "There's more in this universe, seen and unseen, than the imagination can hold or the heart can fathom." It might have been Shakespeare. I'm not certain, but we're at that point here.
+Those really are. There's certainly more than meets the eye here, isn't there?
+
+[02:08:21] Art Bell:  
+Yes.
+
+[02:08:22] Janis Amatuzio:  
+I read a quote once that might fit here. It said, "There's more in this universe, seen and unseen, than the imagination can hold or the heart can fathom." It might have been Shakespeare. I'm not certain, but we're at that point here.
 
 [02:08:34] Art Bell:  
 Yes, we are. First-time caller line, you're on the air with Dr. Janis Amatuzio.

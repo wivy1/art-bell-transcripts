@@ -2293,7 +2293,13 @@ Oh, oh, an email address.
 Yes. So they can email me directly if they wish.
 
 [02:31:34] Art Bell:  
-Oh, really? Okay. Go ahead. Go ahead.
+Oh, really? Okay.
+
+[02:31:35] Robert W. Morgan:  
+Sure.
+
+[02:31:35] Art Bell:  
+Go ahead. Go ahead.
 
 [02:31:36] Robert W. Morgan:  
 Yes. R-W-M.
@@ -2977,10 +2983,10 @@ That's even a bigger hint, see?
 Exactly. We exited that area.
 
 [03:01:25] Art Bell:  
-I carried this massive thing up here and I put it on your tent.
+I carried this massive thing up here and I put it on your tent, see?
 
 [03:01:29] Caller 15:  
-See? Yeah. Well, it wasn't a fun trip. We weren't successful.
+Yeah. Well, it wasn't a fun trip. We weren't successful.
 
 [03:01:32] Art Bell:  
 That's incredible, Robert. Again, this kind of behavior.
