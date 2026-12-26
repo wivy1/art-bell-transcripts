@@ -1676,7 +1676,7 @@ Prediction.
 Oh, would you like a different one?
 
 [02:05:05] Art Bell:  
-No, no, I'll take that one. Only one prediction per per person, and I didn't even like that one. I'm going to blow out my light bulbs.
+No, no, I'll take that one. Only one prediction per person, and I didn't even like that one. I'm going to blow out my light bulbs.
 
 [02:05:13] Art Bell:  
 Huh.

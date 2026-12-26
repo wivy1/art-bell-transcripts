@@ -973,7 +973,7 @@ And you know Michael Salla, you know with the Exopolitics, and Angela Whitecliff
 Okay, I'm convinced very quickly. If you want to, is there a phone number or some way people can find out about it?
 
 [02:02:08] James Gilliland:  
-Yes, the best way is to go to the website when it gets back up, which is ECETI, E-C-E-T-I dot org, or they - or they can go to call 509-395-2092.
+Yes, the best way is to go to the website when it gets back up, which is ECETI, E-C-E-T-I dot org, or they can go to call 509-395-2092.
 
 [02:02:20] Art Bell:  
 509-395. What was the rest of it?

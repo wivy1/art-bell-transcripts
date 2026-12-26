@@ -2406,7 +2406,7 @@ But what we do have is something somewhat well. It is more insidious in a way be
 Well, correct.
 
 [02:25:10] Harvey Wasserman:  
-And so, but now we have you know people flying airplanes into into buildings, and two countries, India and Pakistan, that have seem to have no sense whatsoever. And and and you're framing it very
+And so, but now we have you know people flying airplanes into buildings, and two countries, India and Pakistan, that have seem to have no sense whatsoever. And and and you're framing it very
 
 [02:25:23] Art Bell:  
 Well, yes. So that's what I mean. In a way, it's back.

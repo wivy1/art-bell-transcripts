@@ -248,7 +248,7 @@ Yes.
 How much longer are you going to continue to actively do what you do?
 
 [00:24:21] Malachi Martin:  
-As long as the good Lord gives me the strength, and there's work to be done, and people to be helped, and people to be counselled and consoled and strengthened. And I'll tell you, the particular avocation that I follow, the need for ministration in these matters has only increased. For instance, I've been working in the field of exorcism in the northeast corner since since 1970 in Britain. I came over in 1965, but by 1970 I was hard at work. These occurrences and happenings, people needing help, needing ministration, counseling, needing exorcism, the number-these mere numbers alone-the number has increased by about 800%. Art, 800%.
+As long as the good Lord gives me the strength, and there's work to be done, and people to be helped, and people to be counselled and consoled and strengthened. And I'll tell you, the particular avocation that I follow, the need for ministration in these matters has only increased. For instance, I've been working in the field of exorcism in the northeast corner since 1970 in Britain. I came over in 1965, but by 1970 I was hard at work. These occurrences and happenings, people needing help, needing ministration, counseling, needing exorcism, the number-these mere numbers alone-the number has increased by about 800%. Art, 800%.
 
 [00:25:13] Art Bell:  
 In what period of time, Father?

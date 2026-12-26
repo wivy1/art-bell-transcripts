@@ -636,7 +636,7 @@ What is that?
 Yeah. What is that that resonated inside? What What do you think we've got, Dan?
 
 [00:51:45] Dan:  
-Well, I think you have portions of what I describe as a lifting body, or portions of the skin of a lifting body. I was exposed to material that was virtually identical to what you're discussing, and have been discussing. It turns out that the material was layered about 30 layers of alternating pure bismuth interlaced with primarily magnesium, with about three to four microns of the bismuth, with about 20 to 25 microns of the magnesium compound, and then that was interlaced all the way up through through the body of the material, or through the entire mass of the material.
+Well, I think you have portions of what I describe as a lifting body, or portions of the skin of a lifting body. I was exposed to material that was virtually identical to what you're discussing, and have been discussing. It turns out that the material was layered about 30 layers of alternating pure bismuth interlaced with primarily magnesium, with about three to four microns of the bismuth, with about 20 to 25 microns of the magnesium compound, and then that was interlaced all the way up through the body of the material, or through the entire mass of the material.
 
 [00:52:32] Art Bell:  
 All right, Linda Moulton Howe interviewed you to play back this last Sunday. We didn't play it back on purpose, so it didn't air this last Sunday. She's got that interview with you though, and may play it for all I know this Sunday. I don't know, Dan. But what I do know is you've been in private conversations with her, as I have been with her, and by fax with you. Now, all of a sudden, something's happened. You had guys show up today.

@@ -2634,7 +2634,7 @@ Okay, well that's somebody who's a believer in what they're doing on the. Well,
 I'm like interacting with people.
 
 [02:32:27] Art Bell:  
-Well, here's a here's a person on the international line. You're on the air with John. Where are you calling from, please?
+Well, here's a person on the international line. You're on the air with John. Where are you calling from, please?
 
 [02:32:34] Caller 5 (Jeff):  
 Hello, Art. It's Jeff. I'm calling from the UK.

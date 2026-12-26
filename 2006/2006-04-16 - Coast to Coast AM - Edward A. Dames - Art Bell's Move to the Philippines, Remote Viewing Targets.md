@@ -143,7 +143,7 @@ Well, congratulations.
 What? It'll be 16 years we've been married coming up this July 4th.
 
 [00:23:04] Art Bell:  
-Well, would you like to try and explain to the audience something that is very difficult for me? There is such a large difference in our cultures and the way a Filipina thinks than than we think. Can you explain the difference in culture?
+Well, would you like to try and explain to the audience something that is very difficult for me? There is such a large difference in our cultures and the way a Filipina thinks than we think. Can you explain the difference in culture?
 
 [00:23:19] Caller 3:  
 Oh, absolutely.

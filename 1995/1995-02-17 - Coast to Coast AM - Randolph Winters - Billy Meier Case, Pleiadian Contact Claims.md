@@ -730,7 +730,7 @@ And now he lives in Las Vegas, no doubt, and makes wagers. All right, on the wil
 Hi there. I have a real quick question, Randolph. Did I understand you to say that Billy Meier had been in a similar role in previous lifetimes on Earth?
 
 [01:00:01] Randolph Winters:  
-Yes, that's what he believes. He thinks it's happened several times. He thinks his first lifetime was about, about 11,000 years back, and has had many lifetimes as a capacity as a contactee. In my book I've got out, The Pleiadian Mission, He told me that he was also Galileo, and had lived that lifetime and had served that one function in you know trying to convince man as Galileo did, you know, that the- we were round and you know we were revolving around the sun.
+Yes, that's what he believes. He thinks it's happened several times. He thinks his first lifetime was about 11,000 years back, and has had many lifetimes as a capacity as a contactee. In my book I've got out, The Pleiadian Mission, He told me that he was also Galileo, and had lived that lifetime and had served that one function in you know trying to convince man as Galileo did, you know, that the- we were round and you know we were revolving around the sun.
 
 So he believes that he's had many lifetimes in a similar capacity, and he believes that he will have six more here on Earth, and then he thinks that he will be returning to the planet that he came from.
 

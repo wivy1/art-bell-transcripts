@@ -1094,7 +1094,7 @@ Well, that's what the check was. There was one of the Freemen that live in the c
 Well, what is your attitude about what they're doing? Simple, straightforward. They are breaking the law.
 
 [01:24:22] Caller 15:  
-Well, yes. You know, I feel that everyone has the right to their own views and to voice their views. But when you step out on the other side and threaten violence against law enforcement officers or anyone of authority, then that's stepping over over the line.
+Well, yes. You know, I feel that everyone has the right to their own views and to voice their views. But when you step out on the other side and threaten violence against law enforcement officers or anyone of authority, then that's stepping over the line.
 
 [01:24:44] Art Bell:  
 What makes this so damn touchy is that there are all these militia groups now, and all of these anti-government or even anti-law enforcement organizations that are kind of on the edge. And I'm not talking about the mainline militias now, but groups that might be inclined to come to the aid of these people. And there's always the possibility of a, you know, of a violent confrontation. And it looks to me like the government, the FBI, law enforcement, is going out of their way to try to avoid that. Maybe even too far out of their way. I don't know. I think that we just can't allow this kind of thing to go on. And yet things are very sensitive today. Buildings are blowing up in our country. People are very upset with the government for some good cause. But I just fear what's going to happen, and I think getting out the truth about what's going on here will prevent such a problem.

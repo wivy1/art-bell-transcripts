@@ -1797,7 +1797,7 @@ But well, Stan has to rely on the internet down there in Australia, don't you, S
 I certainly do. I listen to it on headphones while we're on the air. But it's yeah, it's unbelievable the way the internet's going.
 
 [01:52:58] Caller 25 (Shane):  
-But actually, why I'm calling is I'm looking for a good radio, and I was kind of frustrated because you had advertised one over over your show many times, and it had a one eight hundred number that would not work here in Canada.
+But actually, why I'm calling is I'm looking for a good radio, and I was kind of frustrated because you had advertised one over your show many times, and it had a one eight hundred number that would not work here in Canada.
 
 [01:53:09] Art Bell:  
 Ah, yes, I can give you the Canadian telephone number. I think. boy! I should be able to give it to you. I tell you what-I'll do. I promise to get that Canadian phone number on the air for you. I just don't happen to have it right here this moment, okay?

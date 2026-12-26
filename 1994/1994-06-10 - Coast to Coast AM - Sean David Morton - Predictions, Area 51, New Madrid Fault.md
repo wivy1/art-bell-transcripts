@@ -151,7 +151,7 @@ But you'll see pieces of it on Encounters because we're going to do that and say
 I see. All right. Well, that's the negative side of it, and I'm glad you're doing that kind of work. But nevertheless, with all these things you've investigated, you still conclude with 90% reliability there is something going on.
 
 [00:15:48] Sean David Morton:  
-Oh, there's something out there, definitely something out there. Yeah. And I, one of my probably biggest claims to fames was the investigations that I've done into into Area 51, and finding that hilltop. And I found this in May of 1991. I climbed up this hill near the base that you can actually look down on the facility, and I videotaped the facility and, you know, snuck up there several times and actually got objects coming and going and things landing and what have you. Oh yes. And of course now that hilltop has become a big deal. I mean it was, you know, the military has just confiscated 4,000 acres. They're planning on closing down Groom Road. I mean this was just because myself and my goofy friends were, you know, climbing up the top of this hill and watching things going on.
+Oh, there's something out there, definitely something out there. Yeah. And I, one of my probably biggest claims to fames was the investigations that I've done into Area 51, and finding that hilltop. And I found this in May of 1991. I climbed up this hill near the base that you can actually look down on the facility, and I videotaped the facility and, you know, snuck up there several times and actually got objects coming and going and things landing and what have you. Oh yes. And of course now that hilltop has become a big deal. I mean it was, you know, the military has just confiscated 4,000 acres. They're planning on closing down Groom Road. I mean this was just because myself and my goofy friends were, you know, climbing up the top of this hill and watching things going on.
 
 [00:16:33] Art Bell:  
 How many times did you meet up with Wackenhut?
@@ -1032,7 +1032,7 @@ Yeah,
 But nevertheless, we're talking about the safety of the president.
 
 [01:39:07] Sean David Morton:  
-Right. So you can't bump off a king without having the cooperation of the palace guard. So anyway, we gave the warning, and we felt it was going to happen between between the 1st of June and the 25th of July, and that it would have something to do with Serbia, that it could in fact be a Serbian who assassinates President Clinton, possibly. And this is weird because it fits into a whole other pattern with him getting involved in Serbia.
+Right. So you can't bump off a king without having the cooperation of the palace guard. So anyway, we gave the warning, and we felt it was going to happen between the 1st of June and the 25th of July, and that it would have something to do with Serbia, that it could in fact be a Serbian who assassinates President Clinton, possibly. And this is weird because it fits into a whole other pattern with him getting involved in Serbia.
 
 McKinley in the 1890s, who was elected in 1892, who was the eighth president after the after Lincoln, was assassinated by a Serbian.
 
@@ -1456,7 +1456,7 @@ Which means that if the people do their job and if sections of Seattle are going
 Okay, reading I asked sir, if Spokane has got a lot of volcanic old rock around it, yes. My geology teacher at Eastern Washington University said that Spokane is not earthquake prone, you know. But I tend to disagree because how can they tell, you know, so deep under the earth, you know?
 
 [02:01:39] Sean David Morton:  
-Well, it's not earthquake. What I was saying early in the program is the fact that that the quakes that Klamath Falls and those areas are having, those aren't real earthquakes. Those are expansions and contractions of the magma flues that run from Rainier down to Mount St. Helens, down to Hood, Lassen, Mount Shasta, and then go all the way down the center part of California, ending up. Well, then they go down into Mammoth, and then those go all the way down into into Mexico, specifically Mount Mount Popocatépetl in Mexico, all the way in southern Mexico.
+Well, it's not earthquake. What I was saying early in the program is the fact that that the quakes that Klamath Falls and those areas are having, those aren't real earthquakes. Those are expansions and contractions of the magma flues that run from Rainier down to Mount St. Helens, down to Hood, Lassen, Mount Shasta, and then go all the way down the center part of California, ending up. Well, then they go down into Mammoth, and then those go all the way down into Mexico, specifically Mount Mount Popocatépetl in Mexico, all the way in southern Mexico.
 
 [02:02:11] Caller 8 (Al):  
 Well, you know, Idaho had an earthquake last week. You know, 5.5.

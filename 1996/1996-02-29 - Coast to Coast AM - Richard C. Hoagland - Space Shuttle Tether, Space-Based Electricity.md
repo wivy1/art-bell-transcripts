@@ -233,7 +233,7 @@ You don't have to be anywhere anymore, folks. You can be a planetary consciousne
 I know it.
 
 [00:14:34] Richard C. Hoagland:  
-That's, it's quite amazing. It's really amazing. Anyway, so Bruce worked out these numbers. It turns out that the actual force between the satellite, 12 miles over over the shuttle, because it deployed it up, so the shuttle was closer to the Earth, and the satellite was farther away, right?
+That's, it's quite amazing. It's really amazing. Anyway, so Bruce worked out these numbers. It turns out that the actual force between the satellite, 12 miles over the shuttle, because it deployed it up, so the shuttle was closer to the Earth, and the satellite was farther away, right?
 
 [00:14:51] Art Bell:  
 Uh huh.

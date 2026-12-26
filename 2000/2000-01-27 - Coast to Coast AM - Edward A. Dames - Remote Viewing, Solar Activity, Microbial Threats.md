@@ -1027,7 +1027,7 @@ So in the scientific community, you don't talk about things like that. Those are
 Why
 
 [01:27:28] Edward A. Dames:  
-I bet. The TRV is a skill, and and watched what was happening. And what was happening was the individual himself, who was praying for this little girl, had no effect. There was no connection directly to the little girl, but at the little girl and inside of her was an angel working on this tumor. This light being that was working on this tumor each night as this little girl slept. So as as if the person who is praying facilitates or flips a switch somewhere if they're connected, and facilitates this healing where angels become the engineers of the prayer, the effectors.
+I bet. The TRV is a skill, and and watched what was happening. And what was happening was the individual himself, who was praying for this little girl, had no effect. There was no connection directly to the little girl, but at the little girl and inside of her was an angel working on this tumor. This light being that was working on this tumor each night as this little girl slept. So as if the person who is praying facilitates or flips a switch somewhere if they're connected, and facilitates this healing where angels become the engineers of the prayer, the effectors.
 
 [01:28:09] Art Bell:  
 Oh, that's really interesting. The only thing it brings up is really where you were a little while ago, and that is why one little girl's tumor would be taken by an angel, and so many other innocents, prayers, intense prayers of relatives, so many innocents die unaccountably.

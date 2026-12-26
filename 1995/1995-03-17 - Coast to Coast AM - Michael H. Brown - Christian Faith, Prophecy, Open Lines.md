@@ -149,7 +149,7 @@ Yeah, and I started to have experiences indicating to me that it was a real forc
 Catholic? You returned.
 
 [00:14:37] Michael H. Brown:  
-I returned to the church very quickly in 1983 after after this dream I had, and in which I saw an evil face.
+I returned to the church very quickly in 1983 after this dream I had, and in which I saw an evil face.
 
 [00:14:47] Art Bell:  
 Why? All right, yeah. Let's talk about that a little. Oh, an evil face. So your dream? Yeah. Tell us about your dream. I guess we ought to understand what it is that made you turn this corner so dramatically.
@@ -1263,7 +1263,7 @@ Well, the Medjugorje visionaries said that they're going to live to see the secr
 
 So, I mean, I think in our lifetimes, if we're in our forties and fifties, certainly, but I think that as far as I think, even this decade, we're seeing things already. We're going to see more and more as this decade and as this century, as this millennium, starts to approach its uncertain conclusion. So, I'm not saying something's going to happen in the year 2000. I want to make that clear. We can, as you said, get into this millennial madness, but but I think and I think the next few years are going to be very interesting.
 
-And I think I got to tell you, Art, I'll tell you straight from the shoulder because that's the way I like to talk when I get in this realm. If America doesn't change course, and it's a good country with good people with a good heart and a good spirit, it was founded on Christianity and even Washington had an alleged apparition of a angelic or a female being, a beautiful being. If it doesn't change current course, America as we know it is going to basically dissemble. It's going to fall apart. It's not going to be recognizable in 25 to 30 years through through not just natural disasters, but through societal chaos and rioting and economic problems.
+And I think I got to tell you, Art, I'll tell you straight from the shoulder because that's the way I like to talk when I get in this realm. If America doesn't change course, and it's a good country with good people with a good heart and a good spirit, it was founded on Christianity and even Washington had an alleged apparition of a angelic or a female being, a beautiful being. If it doesn't change current course, America as we know it is going to basically dissemble. It's going to fall apart. It's not going to be recognizable in 25 to 30 years through not just natural disasters, but through societal chaos and rioting and economic problems.
 
 And I and I think that I think you're going to see some very interesting economic things in the future as well as all of these other events. I would again keep an eye on all kinds of events occurring in parts of the country as being precursors for larger storms and larger, larger societal chaos, larger crimes.
 

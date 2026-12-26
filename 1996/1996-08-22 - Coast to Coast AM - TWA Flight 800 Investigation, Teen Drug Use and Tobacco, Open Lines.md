@@ -1360,7 +1360,7 @@ Let me say lastly on the on the on this thing. It just goes down to this. Okay, 
 Why? Why did Bill? Why did Bill Clinton speak about bucks? Why did Bill Clinton slash and burn the drug interdiction and so forth budget?
 
 [01:51:14] Caller 19 (Charlie):  
-Look, I happen to work at a drug interdiction facility, and I hate to bust your bubble on this, but we are interdicting just as much cocaine now under Bill Clinton using less funds, mind you, than we did under under Ronald Reagan and George Bush. The whole thing is a big whitewash. We don't throw money at problems, but again, it's funny how conservatives, when they want to stand on something, they want to throw money at stuff and then turn around and when Democrats and liberals want to do it, they say, "Oh, you don't throw money at problems. That's not how you solve things."
+Look, I happen to work at a drug interdiction facility, and I hate to bust your bubble on this, but we are interdicting just as much cocaine now under Bill Clinton using less funds, mind you, than we did under Ronald Reagan and George Bush. The whole thing is a big whitewash. We don't throw money at problems, but again, it's funny how conservatives, when they want to stand on something, they want to throw money at stuff and then turn around and when Democrats and liberals want to do it, they say, "Oh, you don't throw money at problems. That's not how you solve things."
 
 [01:51:48] Art Bell:  
 I'm asking again, Charlie. Charlie, I'm asking again. Why did they slash the budget like that?

@@ -990,7 +990,7 @@ Well, I think that I will reiterate, as I mentioned earlier in the program, I th
 Do you personally believe the consequences are adding up to something catastrophic?
 
 [01:29:08] Richard Sauder:  
-Could be. Could be between- between the nuclear contamination and agrochemical contamination, by the way, which is equally as pervasive. Some of the agrochemicals are extremely long-lived, very powerful, and, by the way, have a profound impact on our biochemistry. And I think between radioactive contamination and chemical contamination, environment from dioxins and agrochemicals and a whole, which is brew, of organic chemicals that have been developed for the most part in the 20th century, in which are widely used now all over the world, that we are surely undergoing a period of great change, which is maybe not so apparent to us because we're living in the middle of it,
+Could be. Could be between the nuclear contamination and agrochemical contamination, by the way, which is equally as pervasive. Some of the agrochemicals are extremely long-lived, very powerful, and, by the way, have a profound impact on our biochemistry. And I think between radioactive contamination and chemical contamination, environment from dioxins and agrochemicals and a whole, which is brew, of organic chemicals that have been developed for the most part in the 20th century, in which are widely used now all over the world, that we are surely undergoing a period of great change, which is maybe not so apparent to us because we're living in the middle of it,
 
 [01:30:00] Art Bell:  
 Doctor.

@@ -620,7 +620,7 @@ Yes,
 And and maybe ultimately that's what it's going to be. Dale, is that your view?
 
 [01:09:43] Dale Brown:  
-That's what it is. That's exactly what it is. It's the same thing that that we were when we're fighting communism during the Cold War. It's the same thing we're fighting Nazism during during World War II. It's the very same thing, and for some reason, people are afraid to categorize it because we're talking about a religion and the idea that the United States would go to war against a religion is just offensive to a lot of Americans. But it's not a religion. It's a bastardization of a religion that that that goes beyond religious tenets.
+That's what it is. That's exactly what it is. It's the same thing that that we were when we're fighting communism during the Cold War. It's the same thing we're fighting Nazism during World War II. It's the very same thing, and for some reason, people are afraid to categorize it because we're talking about a religion and the idea that the United States would go to war against a religion is just offensive to a lot of Americans. But it's not a religion. It's a bastardization of a religion that that that goes beyond religious tenets.
 
 [01:10:24] Art Bell:  
 How much of Islam, in your opinion, Dale, is radicalized? I mean, that's a very, very important question.

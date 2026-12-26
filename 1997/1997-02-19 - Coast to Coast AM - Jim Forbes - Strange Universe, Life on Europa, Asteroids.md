@@ -1691,7 +1691,7 @@ Yes, Pat.
 Around the corner from us. I'm sorry. That's around the corner from us.
 
 [01:54:36] Caller 16 (Pat):  
-Oh, great! I'm in beautiful downtown Burbank here. I have two proposals for you. One, the particle beam that was talked about about on your show the other night. That they aimed at a mountain, and when they saw that it made it totally disappear forever, as the words were, they destroyed it and buried the notes. I'd like to see a story done on that. And the other thing I'd like to ask is, I'm kind of tired of all talk and no action radio. I'd like to propose the Art Bell War Room.
+Oh, great! I'm in beautiful downtown Burbank here. I have two proposals for you. One, the particle beam that was talked about on your show the other night. That they aimed at a mountain, and when they saw that it made it totally disappear forever, as the words were, they destroyed it and buried the notes. I'd like to see a story done on that. And the other thing I'd like to ask is, I'm kind of tired of all talk and no action radio. I'd like to propose the Art Bell War Room.
 
 [01:55:10] Art Bell:  
 War Room?

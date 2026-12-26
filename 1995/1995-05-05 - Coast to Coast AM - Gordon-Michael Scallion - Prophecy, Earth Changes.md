@@ -1420,7 +1420,7 @@ Wow!
 [02:11:24] Gordon-Michael Scallion:  
 It- last three- In fact, it was such a dynamic thing that the last three issues of the Earth Changes Report, I share that whole experience so that I felt that other people might recall it through their subconscious mind.
 
-But it was a structure that was built, and it was built over over 12,000 years ago, and it was built as a form of a time machine. It was a large machine. Now that's much different than the other pyramids that were built as tombs. This one wasn't.
+But it was a structure that was built, and it was built over 12,000 years ago, and it was built as a form of a time machine. It was a large machine. Now that's much different than the other pyramids that were built as tombs. This one wasn't.
 
 [02:11:58] Art Bell:  
 As a time-

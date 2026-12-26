@@ -215,7 +215,7 @@ Well, the prophecies that we were shown, you know, getting back to the story whe
 That's the one in our sky now.
 
 [00:24:31] Lori Toye:  
-Yeah, Hale-Bopp and after after that comes the red star, and the red star is the asteroid which is prophecy to hit somewhere, as you know, in the Nevada desert.
+Yeah, Hale-Bopp and after that comes the red star, and the red star is the asteroid which is prophecy to hit somewhere, as you know, in the Nevada desert.
 
 [00:24:45] Art Bell:  
 Yes.

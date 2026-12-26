@@ -283,7 +283,7 @@ Six in the truck and Travis-
 Out there under the craft.
 
 [00:10:58] Art Bell:  
-So there's Travis under the craft. How much time went by, Travis, before- before your memory either ends or that bolt of light hit you?
+So there's Travis under the craft. How much time went by, Travis, before your memory either ends or that bolt of light hit you?
 
 [00:11:10] Travis Walton:  
 It was just seconds because as soon as it started to move, you know, I jumped for cover, and resolved, I made up my mind to get out of there and get back to the truck like they were saying.

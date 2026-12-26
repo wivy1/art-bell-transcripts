@@ -239,7 +239,7 @@ I have seen about eight or nine minutes of the film. I've seen part of the autop
 Sure, I I'd I'd like your take on first the photographs. You've seen them. Do they pretty well coincide with what you saw in the movie, or did you see a different segment?
 
 [00:13:47] Kevin Randle:  
-No, the photographs are clearly from the autopsy scene taken. I guess they claim in Dallas at, you know, 30 days after after the crash. The photographs are clearly from that segment of the film.
+No, the photographs are clearly from the autopsy scene taken. I guess they claim in Dallas at, you know, 30 days after the crash. The photographs are clearly from that segment of the film.
 
 [00:14:01] Art Bell:  
 Okay, good. Well, at least we have that established. Now your view of what you saw.

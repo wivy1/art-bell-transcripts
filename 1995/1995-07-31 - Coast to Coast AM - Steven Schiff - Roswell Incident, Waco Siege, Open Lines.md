@@ -196,7 +196,7 @@ And go looking for this. I said, you know, if you have other requests that someo
 As you can get it done, yes.
 
 [00:15:35] Steven Schiff:  
-Exactly. And that brings us to the, I suppose, to the other end now, to yesterday, as a matter of fact, or Friday, excuse me, Friday. The GAO gave me their report, and under under their regulations, I had 30 days to keep it secret, essentially, while I, you know, to do whatever I wanted to do with it, and before it became public,
+Exactly. And that brings us to the, I suppose, to the other end now, to yesterday, as a matter of fact, or Friday, excuse me, Friday. The GAO gave me their report, and under their regulations, I had 30 days to keep it secret, essentially, while I, you know, to do whatever I wanted to do with it, and before it became public,
 
 [00:16:00] Art Bell:  
 Right.

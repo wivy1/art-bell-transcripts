@@ -673,7 +673,7 @@ And I know that the new study just came out on the cell phone usage, and they're
 Well, you're on a cell phone right now, aren't you?
 
 [02:17:30] Caller 12 (Michael):  
-Yeah, that's my only means of communication. That's what I'm saying. If you took them out of the hands of everybody, they'd go they'd go broke. The phone communications would go down the world. So, are they giving us the facts on these?
+Yeah, that's my only means of communication. That's what I'm saying. If you took them out of the hands of everybody, they'd go broke. The phone communications would go down the world. So, are they giving us the facts on these?
 
 [02:17:43] Art Bell:  
 Okay, well I see the reason for your question, Doctor.

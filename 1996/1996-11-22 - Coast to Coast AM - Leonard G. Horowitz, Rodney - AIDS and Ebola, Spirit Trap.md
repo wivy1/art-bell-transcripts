@@ -260,7 +260,7 @@ In Zaire, for example.
 Right.
 
 [00:22:56] Art Bell:  
-And here we are, possibly about to send a whole bunch of American troops into into Zaire, and I wonder if you feel there is any particular danger for them from either AIDS or Ebola.
+And here we are, possibly about to send a whole bunch of American troops into Zaire, and I wonder if you feel there is any particular danger for them from either AIDS or Ebola.
 
 [00:23:12] Leonard G. Horowitz:  
 Well, my take is on regard to the Ebola that they have been re-releasing Ebola. There's a tremendous amount of both circumstantial and scientific evidence to show that.

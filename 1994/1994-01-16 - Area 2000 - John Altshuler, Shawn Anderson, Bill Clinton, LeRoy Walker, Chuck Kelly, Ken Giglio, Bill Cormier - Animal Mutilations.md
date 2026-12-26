@@ -1029,7 +1029,7 @@ The second one is the area in which people have had quote implants, and there ha
 
 And I saw a presentation by a noted author in the area of UFO work who claims, in fact, who had an implant. And when he showed this CAT scan on the screen, I couldn't see it. I it could have easily been part of a bone, there was a little bit thickened. I couldn't. I wasn't convinced that he had an implant at all, but he claimed, swore up and down, he did.
 
-There have been a lot of people that have claimed that have had implants that have had nosebleeds following following the event of implantation of an implant. Who knows what for? Nobody really knows.
+There have been a lot of people that have claimed that have had implants that have had nosebleeds following the event of implantation of an implant. Who knows what for? Nobody really knows.
 
 [01:31:49] Art Bell:  
 Doctor, we are utterly out of time.
