@@ -171,10 +171,16 @@ Think of the end of the movie 2001. Those of your baby boomers out there might r
 It. Yes.
 
 [00:12:12] Bruce Goldberg:  
-The end of that movie, you saw these colors, just beautiful dynamics of cinematography blashing by you, right? And people thought they were on an LSD trip, is what my friends used to tell me about it. But what that really is is symbolic of the idea of traveling from the earth plane to the astral plane to the causal plane, mental, etheric, and all the way to the soul plane. In fact, even some of your listeners who may have read like the Eckankar books or the movement of spiritual inner awareness, those other culty type books, will describe that very accurately. The same experiences as will the Eastmen as the Indians and the Chinese too. So it's really very much universally described as lights and sounds. And of course, Ray Moody's core experience-he described a buzzing sound as one of his core experiences.
+The end of that movie, you saw these colors, just beautiful dynamics of cinematography blashing by you, right? And people thought they were on an LSD trip, is what my friends used to tell me about it. But what that really is is symbolic of the idea of traveling from the earth plane to the astral plane to the causal plane, mental, etheric, and all the way to the soul plane. In fact, even some of your listeners who may have read like the Eckankar books or the movement of spiritual inner awareness, those other culty type books, will describe that very accurately. The same experiences as will the Eastmen as the Indians and the Chinese too. So it's really very much universally described as lights and sounds. And of course, Ray Moody's core experience-he described a buzzing sound
+
+[00:12:55] Art Bell:  
+Mm-hmm.
+
+[00:12:55] Bruce Goldberg:  
+As one of his core experiences.
 
 [00:12:56] Art Bell:  
-Right,
+That's right.
 
 [00:12:57] Bruce Goldberg:  
 And that's one that's been underrated. You don't hear about that as much as the white light in the tunnel and and the and the other aspects of it.

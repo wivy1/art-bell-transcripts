@@ -290,10 +290,16 @@ Not a bit. In my knowledge of the Holy Father, knowing what he is, now we better
 What is the political reason?
 
 [00:31:44] Malachi Martin:  
-Political reason is that the more powerful cardinals in his Roman court, his Roman, in his Vatican, and the more powerful academicians in his church, whom he has fomented, by the way, they are all evolutionists, and therefore he wants to play it very safe with them. He does belong to what is called a bit too long to explain, like this, unless you want a dump, which we can do. He belongs himself to the French school of thought in this matter. He is very sympathetic. By the way, Poland has always been sympathetic with France and France with Poland on account of the help that France gave to Poland while it was in the grip of Russia or Prussia or Germany. That's past history. I mean, Chopin is the example of that.
+Political reason is that the more powerful cardinals in his Roman court, his Roman, in his Vatican, and the more powerful academicians in his church, whom he has fomented, by the way, they are all evolutionists, and therefore he wants to play it very safe with them. He does belong to what is called a bit too long to explain, like this, unless you want a dump, which we can do. He belongs himself to the French school of thought in this matter. He is very sympathetic. By the way, Poland has always been sympathetic with France and France with Poland on account of the help that France gave to Poland while it was in the grip of Russia or Prussia or Germany. That's past history. I mean, Chopin
+
+[00:32:33] Art Bell:  
+Yes.
+
+[00:32:34] Malachi Martin:  
+Is the example of that.
 
 [00:32:35] Art Bell:  
-Indeed,
+Indeed.
 
 [00:32:36] Malachi Martin:  
 There was great connection between Paris and Warsaw always, and the French school of thought, which is a very, very brilliant school of thought in the 17th, 18th, 19th, and early 20th century, has a huge influence on Polish intellectuals. And the Pope is a creature of that intellectual. He is not a Thomist, if you know what that is. He is not a follower of Thomas Aquinas. He is a French intellectual.

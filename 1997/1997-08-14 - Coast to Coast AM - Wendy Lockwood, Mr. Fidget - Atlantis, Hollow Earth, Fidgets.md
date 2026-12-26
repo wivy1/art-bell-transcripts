@@ -932,7 +932,7 @@ A starter book.
 Well, you start. You go. You go into the libraries and get yourself some information on. Secret societies of the world. I'm not talking about what's happened to the Masons and all like that. I'm talking about some of the other societies, and a lot of them will have some of the ancient teachings. Many of them have their own publishing companies. The society that the Theosophical Society, which was led by Dr. Helena Blavatsky, that's back east someplace, but the Theosophical Society, the secret societies, you will find that they have preserved a lot of the ancient teachings in very excellent book form.
 
 [01:05:07] Art Bell:  
-Okay,
+Okay?
 
 [01:05:08] Wendy Lockwood:  
 That's one excellent way to look for them, and then go ahead and correlate materially, mentally, everything you can find. Ancient Greece, the entire Greek alphabet is the story of the rise, or let's say the beginning, the rise, and the fall of Atlantis.

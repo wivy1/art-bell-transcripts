@@ -1231,16 +1231,10 @@ Well.
 Give me an idea.
 
 [01:16:53] Caller 11:  
-Well, I was I stayed in a mobile in a trailer, and Mom and Dad lived in the house. In the house, the house is haunted.
-
-[01:17:02] Art Bell:  
-Okay,
-
-[01:17:03] Caller 11:  
-I won't stay there by myself.
+Well, I was I stayed in a mobile in a trailer, and Mom and Dad lived in the house. The house is haunted. Okay? I won't stay there by myself.
 
 [01:17:05] Art Bell:  
-No, not not okay. I mean, haunted house.
+No, not not okay. I mean, haunted how?
 
 [01:17:08] Caller 11:  
 It is. We hear footsteps at night. We I've seen I've seen black like black shadows, and the girl that stayed there, she's seen three women at the back door, and she went out and they were gone.

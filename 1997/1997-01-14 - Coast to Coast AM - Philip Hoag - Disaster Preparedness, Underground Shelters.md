@@ -50,13 +50,13 @@ Really?
 And be out of there before people started seeing the symptoms, and you could kill several million people. Now, if you really wanted to be effective, you get a DC-8 aircraft and you load that up and you just fly over and spray large metropolitan areas.
 
 [00:09:57] Art Bell:  
-Yes,
+Yikes.
 
 [00:09:59] Philip Hoag:  
-I mean this is done well researched by government agencies. It's a real threat.
+I mean, this has been well researched by government agencies. It's a real threat. And-
 
 [00:10:06] Art Bell:  
-And do we have detectors for this? In other words, if a DC-8 was up there spraying cities as it went,
+Do we have detectors for this? In other words, if a DC-8 was up there spraying cities as it went,
 
 [00:10:14] Philip Hoag:  
 No,

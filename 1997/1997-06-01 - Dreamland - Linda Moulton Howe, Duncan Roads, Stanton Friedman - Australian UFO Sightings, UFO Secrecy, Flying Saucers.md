@@ -413,10 +413,10 @@ Interesting question. Assuming that, and it was very difficult to judge altitude
 Ooh, okay, so this is a big one.
 
 [01:13:29] Art Bell:  
-Yeah,
+Yeah.
 
-[01:13:31] Stanton Friedman:  
-Could you hear the jet?
+[01:13:30] Stanton Friedman:  
+And I presume- could you hear the jet?
 
 [01:13:33] Art Bell:  
 Ah, no, it was at enough. As I was saying to you, it was really, really at a high altitude and going up fast. But this thing stopped dead. Stopped dead.

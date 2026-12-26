@@ -343,16 +343,22 @@ Really?
 Has the consensus from your callers been positive?
 
 [00:33:00] Art Bell:  
-Yes,
+Yes.
 
-[00:33:02] Caller 7:  
-I really wanted to see that movie, and I was so excited, but just boring.
+[00:33:01] Caller 7:  
+Mm. I really wanted to see that movie, and I was so excited, but just boring.
 
 [00:33:06] Art Bell:  
 Really?
 
 [00:33:07] Caller 7:  
-Listen, out of a two-hour movie, there's about maybe 25 minutes of real fun, clever stuff, but there's like whole scenes that just don't work, whole characters that just don't even belong there and don't mean anything to the plot.
+Listen, out of a two-hour movie,
+
+[00:33:09] Art Bell:  
+Yep.
+
+[00:33:09] Caller 7:  
+There's about maybe 25 minutes of real fun, clever stuff, but there's like whole scenes that just don't work, whole characters that just don't even belong there and don't mean anything to the plot.
 
 [00:33:21] Art Bell:  
 Well, it sure is doing well in the box office.
@@ -3301,7 +3307,7 @@ Well, isn't it a little presumptuous of those back in Washington to presume they
 Yeah, exactly. Everything else, it's okay for us to get our votes approved as long as it's okay with them.
 
 [02:12:11] Art Bell:  
-Yeah,
+Yeah.
 
 [02:12:12] Caller 43:  
 And that's what they're saying.
@@ -3313,7 +3319,13 @@ Well, they're making a big mistake.
 Oh yeah.
 
 [02:12:16] Art Bell:  
-They really are. This time, they're making a big mistake because this time it's not the courts stepping in so much. I mean, they may certainly get involved. This time, it's the federal government stepping in, and there's going to be a lot more resentment. Mark my words.
+They really are.
+
+[02:12:16] Caller 43:  
+Well-
+
+[02:12:17] Art Bell:  
+This time, they're making a big mistake because this time it's not the courts stepping in so much. I mean, they may certainly get involved. This time, it's the federal government stepping in, and there's going to be a lot more resentment. Mark my words.
 
 [02:12:33] Caller 43:  
 That's right. It's pretty scary because I see in the future that if they think they can get away with it this time, then it's going to keep happening. Has there ever been in history a time when the government or a judge has overturned a people's vote-that you know of?

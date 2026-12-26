@@ -832,19 +832,25 @@ It is.
 And what that is, and a lot of people will be able to relate to this because they do it and without knowing. What you do is you go to sleep about maybe ten o'clock at night, and you set your alarm to wake up about one thirty. And when your alarm goes off, you get out of bed. You don't just cut off the alarm and lay there. You get out of bed and go watch television, read a book.
 
 [01:16:44] Art Bell:  
-How about
+How about listening? How about-
 
 [01:16:44] Albert Taylor:  
-Listening? How about how about
+Stay up for about two hours.
 
 [01:16:46] Art Bell:  
-Listening to my program for an hour?
+How about listening to my program for an hour?
 
 [01:16:47] Albert Taylor:  
-That's fine. It's going to be at that time of the morning. Don't put them to sleep now.
+Well, that's fine.
+
+[01:16:49] Art Bell:  
+It's going to be at that time of the morning. Might as well listen.
+
+[01:16:50] Albert Taylor:  
+As long as you don't put them to sleep now.
 
 [01:16:51] Art Bell:  
-All right,
+All right.
 
 [01:16:52] Albert Taylor:  
 But that's fine. You know, as long as you stay up for two hours, but don't eat. You can drink water. Don't eat anything because the body uses energy to process food. So then, when you go back to sleep about maybe three thirty, four o'clock. Don't do this on the day you don't have to go to work.

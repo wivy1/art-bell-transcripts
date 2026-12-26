@@ -2192,10 +2192,16 @@ right?
 You know, whatever.
 
 [02:07:18] Wayne Green:  
-Well, it's going to if the Earth suddenly changes like that, it's going to bring us a Noah-like flood.
+Well, it's going to if the Earth suddenly changes like that,
+
+[02:07:22] Art Bell:  
+Yes.
+
+[02:07:22] Wayne Green:  
+It's going to bring us a Noah-like flood.
 
 [02:07:25] Art Bell:  
-Yes,
+Yes.
 
 [02:07:26] Wayne Green:  
 And you know that is going to sweep the world. And of course, if you've read some of the books on history, you'll find that virtually every ancient civilization has a record of huge floods. So it's happened before. Apparently, the last one was ten thousand five hundred years ago, and that seems to be kind of the magic number.

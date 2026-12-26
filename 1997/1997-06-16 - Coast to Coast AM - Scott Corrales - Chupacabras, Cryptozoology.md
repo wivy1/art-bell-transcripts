@@ -908,10 +908,16 @@ No, a photograph is going to sell a lot of newspapers and a lot of magazine arti
 You're quite correct. They're going to say it is somebody in a suit, or they're going to say it is a photographic manipulation. And frankly, that's true of any photograph of any unusual phenomena, from ghosts to UFOs, to photographs of creatures and all the rest of it. We have come into an age where nobody is going to believe a damn thing, photograph or not. So, next question: With regard to Bigfoot, there is a reputable scientist in the Northwest who says the first Bigfoot that we can kill, we should kill, and then there should be the death penalty for anybody who would kill a second one. In other words, he's saying, in effect, we want one so that we know we've got this creature. We put it on the endangered species list. We examine it. We dissect it. We cut it into little pieces and find out what makes it tick, and then we kill no more.
 
 [01:25:02] Scott Corrales:  
-I've heard that contention, and certainly you have the argument that until you kill one, no one will know that it's real. You have the opposing view, which is we're talking about a sentient creature in any way, shape, or form.
+I've heard that contention, and certainly you have the argument that until you kill one, no one will know that it's real. You have the opposing view, which is if we're talking about a sentient creature
+
+[01:25:13] Art Bell:  
+Yes.
+
+[01:25:13] Scott Corrales:  
+In any way, shape, or form.
 
 [01:25:14] Art Bell:  
-Yes,
+Yes.
 
 [01:25:15] Scott Corrales:  
 We're killing one of our relatives, one of our primate relatives.

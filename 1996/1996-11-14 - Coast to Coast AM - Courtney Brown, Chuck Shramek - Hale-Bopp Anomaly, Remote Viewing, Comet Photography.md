@@ -818,7 +818,7 @@ And what did she tell you?
 She told me there had been other calls about it, and just Richard was busy at the moment, but I informed her of the web page address, and they apparently got over to it.
 
 [01:25:32] Art Bell:  
-All right,
+All right. And-
 
 [01:25:33] Chuck Shramek:  
 I have not spoken to Richard tonight.

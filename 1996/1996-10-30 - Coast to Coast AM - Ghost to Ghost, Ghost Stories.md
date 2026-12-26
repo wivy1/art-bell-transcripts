@@ -3014,19 +3014,19 @@ And with a friend on our Schwinns or single speed bikes, and it's dark near the 
 In other words, a normal San Francisco resident. Just kidding. I mean, even with a sickle and everything.
 
 [02:32:01] Caller 33 (Pat):  
-I couldn't believe it, Art. I couldn't believe it, and of course he comes out of it just as we pass. And the arms, the arm goes up. I'm screaming by now.
+I couldn't believe it, Art. I couldn't believe it, and of course he comes out of it just as we pass. And the arms, the arm goes up. I'm screaming by now. Oh my God!
 
-[02:32:14] Art Bell:  
-Oh my!
+[02:32:15] Art Bell:  
+You're on a Schwinn.
 
 [02:32:15] Caller 33 (Pat):  
 He's screaming, my buddy, pedaling like hell.
 
 [02:32:18] Art Bell:  
-Yeah,
+Yeah.
 
 [02:32:19] Caller 33 (Pat):  
-I go like right under his arm. The Cape touches me.
+And I go like right under his arm. The cape touches me.
 
 [02:32:22] Art Bell:  
 Oh man!

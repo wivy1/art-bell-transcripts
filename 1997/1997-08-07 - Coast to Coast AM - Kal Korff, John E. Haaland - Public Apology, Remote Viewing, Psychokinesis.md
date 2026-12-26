@@ -1271,13 +1271,19 @@ Let's make a perfectly random physical process, and make it in such a way that w
 Wait wait a minute. You're losing me a little bit. Are you talking about amplification?
 
 [01:54:19] John E. Haaland:  
-Yes, you are amplification of thought. We're talking about amplification of a deviation from chance that's caused by intention.
+Yes.
+
+[01:54:20] Art Bell:  
+You are. Amplification of thought.
+
+[01:54:23] John E. Haaland:  
+We're talking about amplification of a deviation from chance that's caused by intention.
 
 [01:54:29] Art Bell:  
-All right,
+All right, but some-
 
 [01:54:30] John E. Haaland:  
-But I don't like to use the word thought because then you get into this verbal thinking, which doesn't work well. And it is-it's interesting because it is like a very deep need.
+Now, I don't like to use the word thought because then you get into this verbal thinking, which doesn't work well. And it is-it's interesting because it is like a very deep need.
 
 [01:54:39] Art Bell:  
 Are you using a device to enhance this inherent capability in human beings?
