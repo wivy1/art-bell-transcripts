@@ -1819,19 +1819,19 @@ All right. And hearing twelve ten like a bomb, I imagine.
 Like a bomb. Actually, it's the first time I ever heard you guys, and I've been enjoying the show.
 
 [01:53:53] Art Bell:  
-It's a little weird and a little different. It's going to take people time to adjust to it. We talk about things that are. weird,
+It's a little weird and a little different. It's going to take people time to adjust to it. We talk about things that are weird.
 
 [01:54:03] Caller 34:  
-Little off the beaten
+Little off the beaten-
 
 [01:54:04] Art Bell:  
-Yeah,
+Yeah.
 
 [01:54:05] Caller 34:  
-Beaten path
+Beaten path.
 
 [01:54:05] Art Bell:  
-Yeah
+Yeah.
 
 [01:54:06] Caller 34:  
 Yeah. I just want to let you guys know that I thought it was kind of interesting to hear all the different topics, and I was wondering if how you felt about Gerry Adams winning a seat in Parliament.
@@ -1840,10 +1840,22 @@ Yeah. I just want to let you guys know that I thought it was kind of interesting
 How do I feel about Gerry Adams winning a seat in Parliament? I think that I think the British are not going to accept this very well. I think that eventually, it's going to eventually there'll be peace. I hope there'll be peace. I I don't know what else to say other than that. What do you think?
 
 [01:54:44] Caller 34:  
-I don't know I think it seems like sort of a good idea but you know you never know how they're going to react or whether I just want to see everything everybody stop shooting each other and blowing up and stuff
+I don't know. I think it seems like sort of a good idea, but, you know, you never know how they're going to react or whether- I just want to see everything- everybody stop shooting each other and blowing up and stuff.
 
 [01:54:56] Art Bell:  
-I would I would like that and you know what I'm scared to death of I'm scared to death of you know this whole militia thing in this country I'm scared that it's going to lead finally to America becoming kind of like Belfast where you're afraid to walk down the street for fear you might get shot or blown up or whatever just because there's a sort of a cycle of violence that begins and it's been going on since Waco and one of these days a spark is going to happen and there's going to begin a cycle we can't stop and that's kind of what happened in Belfast.
+I would- I would like that. And you know what I'm scared to death of? I'm scared to death of, you know, this whole militia thing in this country.
+
+[01:55:04] Caller 34:  
+Mm-hmm.
+
+[01:55:05] Art Bell:  
+I'm scared that it's going to lead finally to America becoming kind of like Belfast,
+
+[01:55:10] Caller 34:  
+Mm.
+
+[01:55:10] Art Bell:  
+where you're afraid to walk down the street for fear you might get shot or blown up or whatever, just because there's a sort of a cycle of violence that begins. And it's been going on since Waco, and one of these days a spark is going to happen and there's going to begin a cycle we can't stop. And that's kind of what happened in Belfast.
 
 [01:55:30] Caller 34:  
 Yeah, well, I hope I hope everything calms down over there, and I hope it calms down over here too.
@@ -3723,19 +3735,25 @@ Right.
 If you want to make a stupid decision, then you ought to be able to make it.
 
 [03:06:57] Caller 64 (Tony):  
-But one of the key issues in the entire thing that I have discovered in dealing with this is that although there are many people who will say, "Go get help, go get counseling," for those that have been in that position and have tried to go get counseling, It isn't as existent as those as a lot of people believe. There are
+But one of the key issues in the entire thing that I have discovered in dealing with this is that although there are many people who will say, "Go get help, go get counseling," for those that have been in that position and have tried to go get counseling,
+
+[03:07:10] Art Bell:  
+Mm-hmm.
+
+[03:07:11] Caller 64 (Tony):  
+it isn't as existent as those- as a lot of people believe. There are-
 
 [03:07:16] Art Bell:  
 Oh, there's a lot of hotlines.
 
 [03:07:17] Caller 64 (Tony):  
-Yeah, the hotlines, and you call them, and if you don't, if you're not ready to kill yourself right then and there, they don't want to talk to you. You know, there are no open lines of communication for just
+Yeah, the hotlines, and you call them, and if you don't, if you're not ready to kill yourself right then and there, they don't want to talk to you. You know, there are no open lines of communication just to air out-
 
 [03:07:26] Art Bell:  
-People for who are you mean who are thinking about
+For just people, for- who are, you mean, who are thinking about it?
 
 [03:07:29] Caller 64 (Tony):  
-It. Right. Sometimes you just need to air it out.
+Right. Sometimes you just need to air it out.
 
 [03:07:31] Art Bell:  
 Listen, you want to hold on?
@@ -3795,7 +3813,7 @@ Right.
 But
 
 [03:12:51] Caller 64 (Tony):  
-When people call in and they're telling you, you know, all these people they're sick. This, they were really negative about those of us who deal with that inner turmoil, and I just wanted to let people know that for people such as me, I can't speak for everybody, but I'm sure that there are some like me that would love to be able to have some assistance, some help somewhere down the road, and it's a drag when you hear dial this eight hundred number, this suicide line,
+When people call in and they're telling you, you know, all these people they're sick. This, they were really negative about those of us who deal with that inner turmoil, and I just wanted to let people know that for people such as me, I can't speak for everybody, but I'm sure that there are some like me that would love to be able to have some assistance, some help somewhere down the road, and it's a drag when you hear, "Dial this eight hundred number, this suicide line,"
 
 [03:13:15] Art Bell:  
 Yeah.
@@ -4101,28 +4119,40 @@ Yeah, it was great shows always with Mr. Hoagland. I wonder, are you familiar, o
 Never heard of it.
 
 [03:21:23] Caller 69 (Devin):  
-Ah, that's now. So they just had a. press release was a couple months ago about it, the new their rocketless space vehicles that they're going to start testing. I think in '99. They had something on the web about it, but I don't know if it was Mister Hoagland or somebody mentioned that you know when they do
+Ah, that's NASA. They just had a press release, was a couple months ago, about it, the new- their rocketless space vehicles that they're going to start testing,
+
+[03:21:34] Art Bell:  
+Mm-hmm.
+
+[03:21:35] Caller 69 (Devin):  
+I think in '99. They had something on the web about it, but I don't know if it was Mister Hoagland or somebody mentioned that, you know, when they do-
 
 [03:21:42] Art Bell:  
-Rocketless space vehicles,
+Rocketless space vehicles?
 
 [03:21:43] Caller 69 (Devin):  
-Right? And there was something on the web on you know I think was boy now I can't think of it. What
+Right. And there was something on the web on, you know, I think was- boy, now I can't think of it.
 
 [03:21:50] Art Bell:  
-Is the means of propulsion?
+What is the means of propulsion?
 
 [03:21:56] Caller 69 (Devin):  
-Well, I'm at work, so I don't have the specifics in front of me, but it was something with well now see what confused me because it says something about ram air or
+Well, I'm at work, so I don't have the specifics in front of me, but it was something with- well, now, see, what confused me, because it says something about ram air-
 
 [03:22:05] Art Bell:  
-Ramjet technology.
+Oh, ramjet technology.
 
 [03:22:07] Caller 69 (Devin):  
-But then they said they were space vehicles, so
+But then they said they were space vehicles, so-
 
 [03:22:09] Art Bell:  
-Well out of the atmosphere. okay. Thank you. I think that what you're referring to is an engine that, even in the upper recesses of the atmosphere, is capable of blasting itself along. It's not exactly a rocket, and it's not exactly a jet. I'm not an expert in the field, but it does operate in the upper reaches of the atmosphere, and then may actually be able to leave the atmosphere and go to a yet another mode of propulsion. Very interesting stuff. West of the Rockies, you're on the air. Hi.
+Well, I-
+
+[03:22:10] Caller 69 (Devin):  
+Out of the atmosphere, I don't know.
+
+[03:22:11] Art Bell:  
+Okay. Thank you. I think that what you're referring to is an engine that, even in the upper recesses of the atmosphere, is capable of blasting itself along. It's not exactly a rocket, and it's not exactly a jet. I'm not an expert in the field, but it does operate in the upper reaches of the atmosphere, and then may actually be able to leave the atmosphere and go to a yet another mode of propulsion. Very interesting stuff. West of the Rockies, you're on the air. Hi.
 
 [03:22:48] Caller 70 (Chris):  
 Hey, Art. My name is Chris. I'm in San Diego.

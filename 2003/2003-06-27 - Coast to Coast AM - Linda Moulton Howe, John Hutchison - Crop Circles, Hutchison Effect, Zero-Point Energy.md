@@ -997,22 +997,22 @@ They put out about one volt, and then will drive a small motor. These are the bi
 And are they? In what manner do they receive and then store the energy you're talking about? How do they get the energy?
 
 [01:20:00] John Hutchison:  
-I can sort of relate it in a way that perhaps like it'll collect zero-point energy that is around us all, everywhere through the universe, supposedly according to certain scientists that have Nobel Prize winners
+I can sort of relate it in a way that perhaps, like, it'll collect zero-point energy that is around us all, everywhere through the universe, supposedly, according to certain scientists that have Nobel Prize winners.
 
 [01:20:16] Art Bell:  
-Collects it how
+Collects it how?
 
 [01:20:17] John Hutchison:  
-Through simple processes called little Casimir plates of metal
+Through simple processes called little Casimir plates of metal.
 
 [01:20:23] Art Bell:  
-Yes
+Yes.
 
 [01:20:23] John Hutchison:  
 Micro Casimir plates metal because basically the zero-point energy was discovered by Casimir using metal plates that were charged and these little plates would come together and on their own and somehow produce more energy that was given to them in the beginning so my idea was well gee okay I just had an idea what if I had ground up materials special metals that are very electrically active
 
 [01:20:51] Art Bell:  
-Yes
+Yes.
 
 [01:20:51] John Hutchison:  
 And mix it in with a very electrically active minerals which it did do with water and then boil out all the hydro components from this material and put in a little container, and see if I basically, if I could charge it with about 20,000 volts of direct current, give it a memory.
@@ -2389,37 +2389,43 @@ And so they hauled the guy away.
 Yeah.
 
 [02:21:34] Art Bell:  
-With him screaming about your technology
+With him screaming about your technology.
 
 [02:21:36] John Hutchison:  
-And the film crew people, which was
+And the film crew people, which was-
 
 [02:21:38] Art Bell:  
-And the film
+And the film-
 
 [02:21:39] John Hutchison:  
 Griffin Productions.
 
 [02:21:41] Caller 2:  
-Also, I was curious about John. Is oh
+Also, I was curious about, John, is-
 
 [02:21:43] John Hutchison:  
-Dear,
+Oh, dear.
 
 [02:21:43] Caller 2:  
-Had had anybody suffered, or was were there any ill effects to any persons within the proximity of the device or
+Had- had anybody suffered, or was- were there any ill effects to any persons within the proximity of the device
+
+[02:21:53] Art Bell:  
+Uh-huh.
+
+[02:21:53] Caller 2:  
+or
 
 [02:21:54] John Hutchison:  
-Physical
+No-
 
-[02:21:55] Caller 2:  
-Operations?
+[02:21:54] Caller 2:  
+physical operations?
 
 [02:21:56] John Hutchison:  
-All the
+All the team members-
 
 [02:21:56] Caller 2:  
-Team members. Since the human body, the your bloodstream is comprised of iron.
+Human body- since the human body, the- your bloodstream is comprised of iron.
 
 [02:22:04] Art Bell:  
 Yeah, I mean, look what happened with the Philadelphia Experiment, for example. There were, you know, if if all of that is true, some real tragedies occurred, and that's got to be something you thought about every time you turn on that field.

@@ -916,19 +916,25 @@ Oh, I was going to ask about that.
 Yeah, a comet does not have enough mass to do anything like that. A comet's kind of been described one way as about as close to nothing as you can get and still be something. I mean, the mass that these things have is almost negligible.
 
 [01:08:56] Art Bell:  
-Well, let's try the question the other way around, though. It does the orbit of the comet does become influenced by planets it and suns and so forth does it not as it
+Well, let's try the question the other way around, though. It does- the orbit of the comet does become influenced by planets, it- and suns and so forth, does it not, as it-
 
 [01:09:07] Alan Hale:  
-Yeah yeah I mean Hale-Bopp's orbit was changed somewhat when it came by Jupiter a year ago so yes the planets do gravity does affect the comets
+Yeah, yeah. I mean, Hale-Bopp's orbit was changed somewhat when it came by Jupiter a year ago. So yes, the planets do- gravity does affect the comets.
 
 [01:09:17] Art Bell:  
-Is there a chance that the orbit of a comet Hale-Bopp or some other large comet could be perturbed in an annoying way from our point of view
+Is there a chance that the orbit of a comet, Hale-Bopp or some other large comet, could be perturbed in an annoying way from our point of view?
 
 [01:09:27] Alan Hale:  
-By one of the large planets yes and it's certainly possible I mean look what happened with Shoemaker-Levy 9 and Jupiter
+By one of the large planets, yes, and it's certainly possible. I mean, look what happened with Shoemaker-Levy 9 and Jupiter.
 
 [01:09:33] Art Bell:  
-Yes yes all right a number of questions for you by fax and then we'll get to the phones at the top of the hour at what speed is Hale-Bopp traveling
+Yes.
+
+[01:09:34] Alan Hale:  
+Mm-hmm.
+
+[01:09:34] Art Bell:  
+Yes. All right, a number of questions for you by fax, and then we'll get to the phones at the top of the hour. At what speed is Hale-Bopp traveling?
 
 [01:09:45] Alan Hale:  
 You know, I get that question all the time, and I never really sit and bother to try to figure figure that out. The speed will change depending on where it is in its orbit. The closer it gets to the sun, the faster it's moving. The further away from it, the slower it's moving. Right now, it is slightly beyond the Earth's distance from the sun, so it's moving at slightly less than the Earth's orbital velocity. And the Earth is moving at 18 miles a second in its orbit around the sun, if I remember the numbers correctly. So right now, I'd put the figure for Hale-Bopp at 12 to 15 miles a second. That's a number I'm pulling out of the air.
@@ -2670,13 +2676,19 @@ Is that a
 Secret?
 
 [02:43:24] Art Bell:  
-No, no. I had several people who thought the same thing, and there were similarities in the tonal qualities of the voice
+No, no. I had several people who thought the same thing, and there were similarities in the tonal qualities of the voice,
 
 [02:43:33] Caller 22:  
-And
+Uh-huh.
 
 [02:43:34] Art Bell:  
-The sort of whiny aspect of the voice, but it was not the same guy.
+and the sort of whiny aspect of the voice,
+
+[02:43:36] Caller 22:  
+Uh-huh.
+
+[02:43:37] Art Bell:  
+but it was not the same guy.
 
 [02:43:38] Caller 22:  
 No, I don't believe it. I'm sorry.
