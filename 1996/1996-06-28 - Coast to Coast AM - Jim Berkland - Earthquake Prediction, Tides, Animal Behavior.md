@@ -3296,7 +3296,7 @@ They had heard that the seven was a foreshock to a nine, and I said, No, no, no,
 I've always wanted to know about that. Are there foreshocks? We talk about aftershocks all the time, but we don't talk so much about foreshocks. How frequently do you have a, say, a six point that's followed by a seven point?
 
 [03:12:58] Jim Berkland:  
-Well, then, then the six was a foreshock, yes. But you don't, you, you never can recognize a foreshock until you've had the main shock. And a lot of this is, it's pretty hard to pigeonhole. About half of the California quakes of five magnitude or more have foreshocks.
+Well, then, then the six was a foreshock, yes. But you don't, you never can recognize a foreshock until you've had the main shock. And a lot of this is, it's pretty hard to pigeonhole. About half of the California quakes of five magnitude or more have foreshocks.
 
 [03:13:13] Art Bell:  
 Oh, they do.

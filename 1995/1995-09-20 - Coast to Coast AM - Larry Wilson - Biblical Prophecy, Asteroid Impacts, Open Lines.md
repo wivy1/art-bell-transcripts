@@ -703,7 +703,7 @@ Yeah.
 But I've just got a general sense of great unease, Larry. That that the other shoe, kind of like the other shoe is about to come down, something like that.
 
 [00:53:05] Larry Wilson:  
-You're almost, you know, you you keep looking at the TV daily to wonder if it has fallen. You know, the other shoe has literally come down.
+You're almost, you know, you keep looking at the TV daily to wonder if it has fallen. You know, the other shoe has literally come down.
 
 [00:53:13] Art Bell:  
 I know, and some days it feels like it's got it's on the way. A wild card line. You're on the air with Larry Wilson. Hi,

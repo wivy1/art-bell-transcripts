@@ -251,7 +251,7 @@ That's a dumb question, huh?
 Yeah, that's a dumb question. Yeah, I've got a satellite dish here, so I'll put it on Fox and grab it off satellite.
 
 [00:42:11] Caller 6 (Jim):  
-Good deal. Let me ask you, Art. You were talking about this UFO thing earlier. You know, you were saying how you, you would have to say no to believing in it. Well, let me ask you this. Well, all of the stuff we always see and read about and pictures and stuff, albeit a lot of it's probably, you know, not UFOs or hoaxes or whatever. Do you leave open the possibility that they could there could be an existence of them?
+Good deal. Let me ask you, Art. You were talking about this UFO thing earlier. You know, you were saying how you would have to say no to believing in it. Well, let me ask you this. Well, all of the stuff we always see and read about and pictures and stuff, albeit a lot of it's probably, you know, not UFOs or hoaxes or whatever. Do you leave open the possibility that they could there could be an existence of them?
 
 [00:42:38] Art Bell:  
 Of course.

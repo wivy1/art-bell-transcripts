@@ -2056,7 +2056,7 @@ Okay, my dreams are usually related to sound or voice. You know, I hear somethin
 But you don't see objects. You don't. You don't, or do you in your dreams? Do you ever see objects, things, or shapes?
 
 [01:41:26] Caller 31:  
-No, you don't. Usually, it's either you feel, you you touch or feel something, or there it's described to you. I don't know how.
+No, you don't. Usually, it's either you feel, you touch or feel something, or there it's described to you. I don't know how.
 
 [01:41:36] Art Bell:  
 So as your sensory input is in life, so you dream.

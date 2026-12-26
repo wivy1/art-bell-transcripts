@@ -3020,7 +3020,7 @@ And I have a lot of reasons for thinking that, and we don't have time to go into
 And then we never went back because, of course, you'd never want anybody to find out what was there. If Brookings or something like it was in operation, you would take this stuff, you'd try to mold it into a secret program, mine the technology, mine the information, produce things, and lo and behold, 30 years later we suddenly have STS-48 with spacecraft able to accelerate off toward the moon at 14,000 g's without rockets. You think maybe there could be a connection, Art?
 
 [02:42:21] Art Bell:  
-I take it you you don't buy their explanation, and I remember the explanation about STS-48 very well.
+I take it you don't buy their explanation, and I remember the explanation about STS-48 very well.
 
 [02:42:27] Richard C. Hoagland:  
 As ice crystals?

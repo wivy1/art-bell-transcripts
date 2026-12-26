@@ -316,7 +316,7 @@ At what frequency, David?
 If I knew that, I wouldn't be talking to you right now.
 
 [00:33:46] Art Bell:  
-Now, there you are. I was going to say, like, like Dan Rather, people are going to be stopping you on the street saying, "What's the frequency?" This is true. So we don't really know, but you believe that at some level it- it vibrates at a frequency.
+Now, there you are. I was going to say, like, like Dan Rather, people are going to be stopping you on the street saying, "What's the frequency?" This is true. So we don't really know, but you believe that at some level it vibrates at a frequency.
 
 [00:34:03] David Scott:  
 Well, you see, what happens is is that when you come here to Earth, you come here with a certain agenda. To- it's personal for each individual who's ever lived, who is living now, who will live in the future. You come here with a certain agenda, and that agenda primarily is to create your own spirituality, to progress spiritually. And as you progress spiritually, you raise your vibrational level just a little bit, and just a little bit more, and just a little bit more, and then eventually you're going to be able to see around you the spirits that are tied to this Earth, or you're going to be able to receive direct communication from your spiritual servers or your heavenly father. And you're going to be a clear conduit in that regard. Yes, everything vibrates that way.

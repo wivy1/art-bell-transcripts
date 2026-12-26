@@ -1400,7 +1400,7 @@ So do I.
 Power surge or something.
 
 [01:08:40] Art Bell:  
-That's right. It, it was never explained to this day. It has not been explained. I mean, I heard power company people, Adam, coming on the air saying, "Well, you know, the- this surge did that and this closed that down." But how it could go across the entire West with no protection, no isolation, and shut everything down? I don't buy it.
+That's right. It was never explained to this day. It has not been explained. I mean, I heard power company people, Adam, coming on the air saying, "Well, you know, the- this surge did that and this closed that down." But how it could go across the entire West with no protection, no isolation, and shut everything down? I don't buy it.
 
 [01:09:03] Caller 17:  
 And this latest one was it last night? Or there was something on the news about something some seen in the sky last night?
@@ -3330,7 +3330,7 @@ Wow!
 And the tail and the meteor itself, to me, where I was viewing it from, it was purely- you could see a red fireball. I didn't see any green or blue to it at all.
 
 [02:29:29] Art Bell:  
-I wonder how much- how, what size object it, it takes to produce something that spectacular.
+I wonder how much- how, what size object it takes to produce something that spectacular.
 
 [02:29:36] Caller 38 (Ron):  
 I don't know. I've heard reports from astronomy professors that were interviewed on the news, and the woman from Erie earlier that said that an astronomy professor did witness that. That's incorrect. He was called from Penn State Erie after the fact.

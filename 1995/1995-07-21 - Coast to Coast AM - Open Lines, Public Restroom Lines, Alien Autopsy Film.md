@@ -2788,7 +2788,7 @@ Yes.
 If they've never been there before, they don't know if there's doors on the stalls or if the lock on the door is broke, and women are a lot more modest than men, and they don't like for other ladies to open the door and walk in on them.
 
 [03:08:45] Art Bell:  
-Yeah. Well, nobody likes that. Think men like that? They don't like that either. There's easy ways to handle that. You, you put your foot up there and- or your hand, and you just hold it closed. That's all.
+Yeah. Well, nobody likes that. Think men like that? They don't like that either. There's easy ways to handle that. You put your foot up there and- or your hand, and you just hold it closed. That's all.
 
 [03:08:57] Caller 40 (PJ):  
 Well, sometimes there's not enough room to put your hand up there and still fit on it.

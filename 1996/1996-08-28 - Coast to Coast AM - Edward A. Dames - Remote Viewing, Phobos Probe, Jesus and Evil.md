@@ -1565,7 +1565,7 @@ How those trapdoors were put out on the streets because the Department of Defens
 Yes, Sir.
 
 [02:10:18] Edward A. Dames:  
-Suppose you had a material, the origin from whence you you did not understand, and all of your in house assets could not figure out what this what the debris, perhaps was?
+Suppose you had a material, the origin from whence you did not understand, and all of your in house assets could not figure out what this what the debris, perhaps was?
 
 [02:10:31] Art Bell:  
 Yes.
