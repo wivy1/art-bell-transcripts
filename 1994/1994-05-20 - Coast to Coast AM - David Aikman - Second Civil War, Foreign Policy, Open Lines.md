@@ -974,7 +974,19 @@ Well, I absolutely understand that. I think many Americans, particularly very st
 And so, what you have is with gun control advocacy, you have people who are genuinely concerned at the anarchy in the streets of the big cities, with youngsters as young as nine years old being able to buy these things and use them indiscriminately. And you have people out in the hinterland who have owned and used guns for years, in most cases entirely peacefully, but who are very concerned with the constitutional antecedents of the Second Amendment being infringed upon.
 
 [01:13:38] Art Bell:  
-So tell me, David, how far do you think it's going to go? I mean, we've got Brady. Now we've got the assault ban. I heard there was a survey released the other day about the increase in the percentage of handgun violence. Right. To a lot of us who have been watching the handgun business or the gun control business closely. Yeah. This would seem to be a kind of a warning, if you will, that the next object is going to be handguns, and they're going to go after handguns. So, how far is this going to go?
+So tell me, David, how far do you think it's going to go? I mean, we've got Brady. Now we've got the assault ban. I heard there was a survey released the other day about the increase in the percentage of handgun violence.
+
+[01:13:52] David Aikman:  
+Right.
+
+[01:13:53] Art Bell:  
+To a lot of us who have been watching the handgun business, or the, uh, the gun control business closely-
+
+[01:13:58] David Aikman:  
+Yeah.
+
+[01:13:59] Art Bell:  
+Uh, this would seem to be a kind of a warning, if you will, that the next object is going to be handguns, and they're going to go after handguns. So, how far is this going to go?
 
 [01:14:10] David Aikman:  
 I don't think there's any sort of line in the sand beyond which gun control advocacy will not pass. I mean, you have a very differing philosophy.

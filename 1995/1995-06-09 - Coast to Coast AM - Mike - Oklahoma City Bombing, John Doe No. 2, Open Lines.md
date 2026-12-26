@@ -2326,7 +2326,13 @@ Hello, Steve.
 I sent the original fax there to you, and I kind of feel slightly responsible for some of the contents of it. There, I wish I could have gotten through when Mike was there. What I was going on, part of that, was some of the stuff that was found in the Brad Edwards report that just followed the other report by Jayna Davis.
 
 [02:40:22] Art Bell:  
-Well, let's see. You just, I presume you heard. all three hours of Mike. Yeah, sure. Did you regard him as a credible individual? Do you think—
+Well, let's see. You, uh, just- I presume you heard all three hours of, uh, Mike?
+
+[02:40:27] Caller 27 (Steve):  
+Yeah, sure.
+
+[02:40:28] Art Bell:  
+Did you regard, uh, him as a credible individual? Do you think—
 
 [02:40:31] Caller 27 (Steve):  
 Oh, I sure did. Yeah.

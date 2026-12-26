@@ -2005,13 +2005,31 @@ Oh, okay. Well, thank you.
 All right, you're welcome. I hope I didn't lead you astray, and I hope your computer does not crash. West of the Rockies, I'm a fine one to be giving advice. You're on the air. Hello.
 
 [02:25:34] Caller 24:  
-Good morning. I love your show, first of all. Thank you. Secondly, oh, I'm calling from the blowtorch of the Northwest KDX land.
+Good morning. Hey, I love your show, first of all.
+
+[02:25:37] Art Bell:  
+Thank you.
+
+[02:25:37] Caller 24:  
+Secondly, I'm- oh, I'm calling from, uh, the blowtorch of the Northwest, KEX land.
 
 [02:25:42] Art Bell:  
 Yes, sir.
 
 [02:25:42] Caller 24:  
-Okay. I have a question for you. Several months ago, you had a guy on there, a writer. somebody who apparently I think he was Vietnam, that sharpshooter, and he's a Oklahoma State policeman. No wonder. Oh yes, yes, yes. What's his name?
+Okay. I have a question for you. Several months ago, you had a guy on there, uh, a writer, um, Robert somebody who, uh, apparent- I think he was a, um, Vietnam, uh, vet, sharpshooter, uh, and, uh, he's a Oklahoma State policeman. I'm under-
+
+[02:26:08] Art Bell:  
+Oh, yes, yes, yes, yes.
+
+[02:26:09] Caller 24:  
+What's his name?
+
+[02:26:10] Art Bell:  
+Um.
+
+[02:26:11] Caller 24:  
+Robert-
 
 [02:26:11] Art Bell:  
 I think his first name was Chris.
@@ -2023,13 +2041,13 @@ Was it Chris?
 I'm not. I I can't. I'm sorry, I don't remember.
 
 [02:26:18] Caller 24:  
-He writes. Or he's writing presently, apparently, about a serial killer who kills police officers.
+Yeah. He writes, uh, or he's writing presently, apparently, about a serial killer who kills police officers.
 
 [02:26:24] Art Bell:  
-Yes, that's right.
+Yes, that's right. Mm-hmm.
 
 [02:26:26] Caller 24:  
-Okay, I'll be listening. If anybody can think of his name, I thought his name was Robert, but I cannot remember.
+Yeah. Okay, I'll be listening. If anybody can think of his name, I thought his name was Robert, but I cannot remember.
 
 [02:26:30] Art Bell:  
 Maybe you're right. Somebody else will definitely come up with it.

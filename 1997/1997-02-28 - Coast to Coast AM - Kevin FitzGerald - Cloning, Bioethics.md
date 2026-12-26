@@ -1254,13 +1254,31 @@ I'm very, very aware of his case, and he's been asking to come on the program. A
 Yeah, you kind of have to ask yourself why.
 
 [02:34:37] Art Bell:  
-Yeah, I am asking myself why, and I will ask him why next week. So how about that?
+Yeah, I am asking-
+
+[02:34:39] Caller 11:  
+Uh-huh.
+
+[02:34:39] Art Bell:  
+Myself why, and I will ask him why next week. So-
+
+[02:34:43] Caller 11:  
+Mm-hmm.
+
+[02:34:43] Art Bell:  
+How about that?
 
 [02:34:44] Caller 11:  
-Can I okay? Can I mention one other thing? Yep. and also I know haven't you had Dr. Leonard Horowitz on your program? I
+Can I- okay, can I mention one other thing?
+
+[02:34:46] Art Bell:  
+Yep.
+
+[02:34:47] Caller 11:  
+Um, and also, I know- haven't you had Dr. Leonard Horowitz on your program?
 
 [02:34:51] Art Bell:  
-Have indeed.
+I have indeed.
 
 [02:34:51] Caller 11:  
 And of course Joyce Riley.
@@ -1269,7 +1287,13 @@ And of course Joyce Riley.
 Oh, of course.
 
 [02:34:55] Caller 11:  
-And they make a pretty good argument, especially Dr. Horowitz in his book Emerging Viruses: AIDS and Ebola: Nature Accident or Intentional? Yep. That AIDS could have likely been intentionally created by our government. So then you have to ask yourself, you know, the whole series of events. So now we're having to do this cloning research and genetic research to cure AIDS. Well, if we actually made AIDS, you know, you know what I mean. What's the whole purpose of it?
+And they make a pretty good argument, especially Dr. Horowitz in his book Emerging Viruses: AIDS and Ebola: Nature Accident or Intentional?
+
+[02:35:03] Art Bell:  
+Yep.
+
+[02:35:03] Caller 11:  
+That AIDS could have likely been intentionally created by our government. So then you have to ask yourself, you know, the whole series of events. So now we're having to do this cloning research and genetic research to cure AIDS. Well, if we actually made AIDS, you know, you know what I mean. What's the whole purpose of it?
 
 [02:35:21] Art Bell:  
 I know, I know, I know exactly.

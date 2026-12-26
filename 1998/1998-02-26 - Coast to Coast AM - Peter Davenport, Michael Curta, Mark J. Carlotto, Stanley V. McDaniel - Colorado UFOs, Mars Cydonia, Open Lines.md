@@ -3170,7 +3170,19 @@ You agree with that?
 I think there is bad in all. We have the possibility of having good and bad. Whether they're basically all bad or all good, but I
 
 [03:17:34] Art Bell:  
-Well, that's a healthy attitude. I just I've had it with people who think that they're going to be our saviors. going to come down here, and yeah, that's not me.
+Well, that's a healthy attitude. I just I've had it with people who think that they're going to be our saviors.
+
+[03:17:42] Caller 23:  
+No.
+
+[03:17:42] Art Bell:  
+They're, uh, going to come down here and-
+
+[03:17:44] Caller 23:  
+No.
+
+[03:17:44] Art Bell:  
+Uh, yeah, that's not me.
 
 [03:17:46] Caller 23:  
 No, I don't agree with that either. But I do believe in a bad, quote-unquote, race of species coming. That they are coming, and I think sometimes.

@@ -821,22 +821,28 @@ Good morning. Where are you?
 Fairbanks, Alaska.
 
 [01:56:01] Art Bell:  
-Fairbanks, Alaska. All right. Do you have a question? Yes,
+Fairbanks, Alaska. All right. Do you have- do you have a question?
 
 [01:56:05] Caller 2:  
-I do. I'm wondering if their decision not to come on opposite Richard Hoagland was their individual decision or if it came from higher up the chain of command.
+Yes, I do. I'm wondering if their decision not to come on opposite Richard Hoagland was their individual decision or if it came from higher up the chain of command.
 
 [01:56:12] Art Bell:  
 All right. Good. I'm glad. I'm glad you brought that up. I found, and I asked both these gentlemen, I guess Don actually, if they would be willing to come on with Richard Hoagland or, for that matter, Tom Van Flandern. And their response to me was, I thought, very reasonable, and that is that, well, actually, no, that those gentlemen had been on by themselves, and that they would like to have the opportunity to present their case to the public alone. And I found that a compelling argument, and that's why it is the way it is right now. But I will ask you gentlemen whether you would be willing to appear with anybody who would of of that sort, Richard Hoagland, Tom Van Flandern, or perhaps somebody else who would take a different side and have an adult debate. Would either one of you or both of you consider that?
 
 [01:57:10] Don Savage:  
-Well, let me take that. I think that's a very good question. This is I'm Don Savage from NASA. I certainly wouldn't rule that out. I am not qualified to debate scientific merits of theories and things of that nature, but I would certainly be happy to talk to anybody about what our policies are and what our missions are and the kinds of things that we have done in terms of research and the things we plan to do with space astronomy and and. Okay, that's not. like to engage in debate. I don't know what would be gained by that, but I certainly would have a good exchange of ideas. I wouldn't rule it out.
+Well, let me take that. I think that's a very good question. This is I'm Don Savage from NASA. I certainly wouldn't rule that out. I am not qualified to debate scientific merits of theories and things of that nature, but I would certainly be happy to talk to anybody about what our policies are and what our missions are and the kinds of things that we have done in terms of research and the things we plan to do with space astronomy, and- and, uh-
+
+[01:57:43] Art Bell:  
+Okay, that's a-
+
+[01:57:43] Don Savage:  
+Again, I- it- it would- I- I don't really like to engage in debates. I don't know what would be gained by that, but I certainly would have a good exchange of ideas. I wouldn't rule it out.
 
 [01:57:54] Art Bell:  
-Okay, that's a maybe at least. East of the Rockies, you're on the air with Don Savage and Ray Villard. Where are you, please? Yeah,
+Okay, that's a maybe at least. East of the Rockies, you're on the air with Don Savage and Ray Villard. Where are you, please?
 
 [01:58:02] Caller 3:  
-I'm from Chicago, Illinois.
+Yeah, I'm, uh, from Chicago, Illinois. I just had-
 
 [01:58:03] Art Bell:  
 Chicago. Yes, sir.
@@ -1585,15 +1591,31 @@ Yeah.
 You don't want to advertise that ahead of time.
 
 [02:45:41] Caller 16 (Chris):  
-Well, let them be surprised like Porky did with the mountain, you know. don't want to be that cruel to people.
+Well-
 
+[02:45:41] Art Bell:  
+Let them be surprised like Porky did with the mountain, you know.
+
+[02:45:44] Caller 16 (Chris):  
+Oh, I don't want to be that cruel to people.
+
+[02:45:47] Art Bell:  
+Ha, ha, ha.
+
+[02:45:47] Caller 16 (Chris):  
 Oh, there's no farmers up here to fly out to.
 
 [02:45:49] Art Bell:  
-Well, why not? I think the people of Fairbanks would get a big kick out of it. Of course, you might have to hide for a while,
+Well, why not? I think the people of Fairbanks would get a big kick out of it. Of course, you might have to hide for a while, but-
 
 [02:45:57] Art Bell:  
-But we're right now. We're taking a careful voice print of everything you say.
+We're- we're- we're-
+
+[02:45:58] Caller 16 (Chris):  
+Yeah.
+
+[02:45:58] Art Bell:  
+We're right now, we're taking a careful voice print of everything you say.
 
 [02:46:02] Caller 16 (Chris):  
 Oh, okay. So the voice scrambler, is it working? This isn't my real voice. You don't think that, do you?

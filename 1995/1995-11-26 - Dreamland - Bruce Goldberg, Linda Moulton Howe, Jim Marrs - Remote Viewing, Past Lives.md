@@ -143,22 +143,52 @@ Well, it'd be a lot easier for me to assimilate that remark if it referred to a 
 Oh, what we can do remote viewing would make a difference. But see, remote viewing is also relevant too because what happens is the title of your show, Dreamland. You see, when you deal with dreams, every time we have a dream when we go into the sleep cycle at night, the REM cycle or the fifth phase phase of the five-stage sleep cycle is a dream. What we call dream level, which really is a form of an out-of-body experience. So really, every night we go to remote viewing when we go to sleep.
 
 [00:14:30] Art Bell:  
-All right, I want to ask you a question. Sure. I have because of the nature of the work I do. I do Dreamland Sunday nights. Then I do an all night show during the week.
+All right, I want to ask you a question.
+
+[00:14:32] Bruce Goldberg:  
+Sure.
+
+[00:14:33] Art Bell:  
+I have because of the nature of the work I do. I do Dreamland Sunday nights. Then I do an all night show during the week.
 
 [00:14:38] Bruce Goldberg:  
 Coast to Coast.
 
 [00:14:39] Art Bell:  
-That's right. All right. When I get off the air at 4 a.m. Pacific time on coast, the adrenaline's pumping. You know, I've been drinking coffee, sitting here and smoking cigarettes, doing politically incorrect stuff all night, and so I'm pretty hyped up. About two hours later, I generally try to go to sleep to get a couple, two or three hours sleep, so I'm up during the middle of the day and I can conduct a little bit of normal business. Right. I have discovered this particular period of sleep is very troubled, subject to constant dreaming and nightmares, frankly. Mm-hmm. and then my sleep later in the day is just fine. Now, I take it that I'm in and out of a very shallow area of sleep because no doubt of the chemicals in my body, all the coffee.
+That's right. All right. When I get off the air at 4 a.m. Pacific time on Coast, the adrenaline's pumping.
+
+[00:14:46] Bruce Goldberg:  
+Mm-hmm.
+
+[00:14:47] Art Bell:  
+You know, I've been drinking coffee, sitting here and smoking cigarettes, doing politically incorrect stuff all night.
+
+[00:14:52] Bruce Goldberg:  
+Right.
+
+[00:14:52] Art Bell:  
+And so I'm pretty hyped up. About two hours later, I generally try to go to sleep to get a couple, two or three hours sleep, so I'm up during the middle of the day and I can conduct a little bit of normal business.
+
+[00:15:05] Bruce Goldberg:  
+Right.
+
+[00:15:06] Art Bell:  
+I have discovered this particular period of sleep is very troubled, subject to constant dreaming and nightmares, frankly.
+
+[00:15:16] Bruce Goldberg:  
+Mm-hmm.
+
+[00:15:16] Art Bell:  
+Um, and then my sleep later in the day is just fine. Now, I take it that I'm in and out of a very shallow area of sleep because no doubt of the chemicals in my body, all the coffee.
 
 [00:15:29] Bruce Goldberg:  
 Well, also because of the latency. More importantly than that, yes, that's true. But that would be equivalent to somebody on a more normal, quote, normal or regular life cycle who maybe goes to bed 11 o'clock and maybe drinking coffee at 9 p.m. or something and then goes to bed two hours later. But your problem here isn't so much the chemicals, although I don't recommend those as the ideal way to sleep. But your problem here is you're only getting what two or three hours of sleep.
 
 [00:15:52] Art Bell:  
-Well, that's right. Yes. Right.
+Well, that's right. Yes.
 
 [00:15:53] Bruce Goldberg:  
-So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's the way the problem. Secondly, you have to superimpose when you do Coast to Coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
+Right. So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's the way the problem. Secondly, you have to superimpose when you do Coast to Coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
 
 [00:16:13] Art Bell:  
 No, that's true.
@@ -891,7 +921,13 @@ Radio that makes a difference. Talk radio.
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:14:45] Art Bell:  
-The one is the very same. Back to Dr. Goldberg in just a moment. Again, there's a very, very, very narrow window-a special opportunity for you to get a an autographed copy of my book. They made me do a thousand of them, and Between now and December fourth, you can get one. Make a good Christmas present for you or somebody else, I suppose. If you would like a an autographed copy of my book, The Art of Talk, behind the scenes for 11 years of this talk program and a whole lot more, you've got a call right now. Supplies will be exhausted shortly. I'm sure I'll be coming on before December fourth and telling you that it's all over. And so that's a caveat. If they're sold out, they're sold out. But they will be able to tell you when you call whether or not you can get one. The number is 1-800-864-7991. We can ask Dr. Goldberg about this. There are several ways this currency change definitely can affect your savings, your investments, and all the rest of it. So pick up the phone and get the free information they offer. The number is use my name. The number is 1-800-877-9799. No obligation, no cost, just free information. 1-800-877-9799. Back now to Doctor Goldberg, Doctor. Yes. we we kind of left off at the top of the hour, in the middle of this. In other words, I was asking, and so in a way was the caller, whether or not as a clinician, you in effect at times consciously or even unconsciously, and I'm sure you've mull this over, lead a patient?
+The one is the very same. Back to Dr. Goldberg in just a moment. Again, there's a very, very, very narrow window-a special opportunity for you to get a an autographed copy of my book. They made me do a thousand of them, and Between now and December fourth, you can get one. Make a good Christmas present for you or somebody else, I suppose. If you would like a an autographed copy of my book, The Art of Talk, behind the scenes for 11 years of this talk program and a whole lot more, you've got a call right now. Supplies will be exhausted shortly. I'm sure I'll be coming on before December fourth and telling you that it's all over. And so that's a caveat. If they're sold out, they're sold out. But they will be able to tell you when you call whether or not you can get one. The number is 1-800-864-7991. We can ask Dr. Goldberg about this. There are several ways this currency change definitely can affect your savings, your investments, and all the rest of it. So pick up the phone and get the free information they offer. The number is use my name. The number is 1-800-877-9799. No obligation, no cost, just free information. 1-800-877-9799. Back now to Doctor Goldberg. Doctor?
+
+[01:16:12] Bruce Goldberg:  
+Yes.
+
+[01:16:13] Art Bell:  
+Um, we we kind of left off at the top of the hour, in the middle of this. In other words, I was asking, and so in a way was the caller, whether or not as a clinician, you in effect at times consciously or even unconsciously, and I'm sure you've mulled this over, lead a patient?
 
 [01:16:34] Bruce Goldberg:  
 Well, I can, I can speak for myself, and in fact, you know, when I tape, I do a lot of, as you know, television interviews and radio interviews where I do live regressions on the air and live on tape as well on television. And what I do is, and I love doing that because it shows that it's like you know, it's like being in court. The way I do not ask leading questions. In fact, I will say, where are you? What do you perceive? I don't say you're in 1820 in an English carriage right now, aren't you? See, that's leading. What I I simply say, where are you? What's going on? What do you see? What do you perceive? What's what's happening? And I just ask them the questions, and they give me the answers. So in reality, now, am I thinking? Am I tuning into them psychically? I'll tell you right now, no, because I never get any visions or any intonations what a patient is going to tell me. Patients very often will read my mind. In fact, that telepathy is one of the characteristics of a medium level hypnotic trance.

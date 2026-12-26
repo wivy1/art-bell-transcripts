@@ -1793,7 +1793,13 @@ Good night, and looking forward to see you once more.
 You bet.
 
 [02:55:57] Art Bell:  
-Well, that was certainly something, wasn't it? I'm, you know, I'm I'm very sensitive to what the caller who called himself Mr. X, or who I dubbed Mr. X after he was gone, said. In other words, that what we could be hearing is essentially right-wing industrial military complex propaganda. But it didn't really come across that way, and a lot of the questions that I asked Stan-if that's what, in fact, we were being fed-he gave the wrong answers all the way down the line. Well, not all the way down the line, but pretty far down the line. I would have expected a very reactionary answers to a lot of the questions regarding the control of nuclear weapons, the present political situation in Russia, and many other items. If I was being fed that kind of propaganda, you might suggest, well, it is more subtle, and maybe it is. You never know what you're hearing for sure. But if it was propaganda, it was not particularly obvious. It's open lines, straight ahead. Anything you want to talk about is fair game. If you want to reflect on what you've heard, fine. If you want to bring up another subject, fine. Open lines, no screeners. Rip and roar time. East of the Rockies, you're on the air. Hi. Rip and Rory says, and he doesn't get anybody. Are you there? Going once, going twice, gone. West of the Rockies, you're on the air. Good morning. We've got a radio. That's a beginning. Yes, hello.
+Well, that was certainly something, wasn't it? I'm, you know, I'm I'm very sensitive to what the caller who called himself Mr. X, or who I dubbed Mr. X after he was gone, said. In other words, that what we could be hearing is essentially right-wing industrial military complex propaganda. But it didn't really come across that way, and a lot of the questions that I asked Stan-if that's what, in fact, we were being fed-he gave the wrong answers all the way down the line. Well, not all the way down the line, but pretty far down the line. I would have expected a very reactionary answers to a lot of the questions regarding the control of nuclear weapons, the present political situation in Russia, and many other items. If I was being fed that kind of propaganda, you might suggest, well, it is more subtle, and maybe it is. You never know what you're hearing for sure. But if it was propaganda, it was not particularly obvious. It's open lines, straight ahead. Anything you want to talk about is fair game. If you want to reflect on what you've heard, fine. If you want to bring up another subject, fine. Open lines, no screeners. Rip and roar time. East of the Rockies, you're on the air. Hi. Rip and Rory says, and he doesn't get anybody. Are you there? Going once, going twice, gone. West of the Rockies, you're on the air. Good morning. We've got a radio. That's a beginning.
+
+[02:57:37] Caller 14 (Kevin):  
+Hello?
+
+[02:57:38] Art Bell:  
+Yes, hello.
 
 [02:57:38] Caller 14 (Kevin):  
 Hey, Art. This is Kevin from Rancho Cordova, California.
@@ -1802,16 +1808,22 @@ Hey, Art. This is Kevin from Rancho Cordova, California.
 Hi there.
 
 [02:57:42] Caller 14 (Kevin):  
-Hey, Don. I want to talk to talk to you about the Y2K.
+How you doing? I want to talk- talk to you about the Y2K.
 
 [02:57:46] Art Bell:  
 Sure.
 
 [02:57:47] Caller 14 (Kevin):  
-Okay. Well, just tonight, you know, I'm running a 48666 computer.
+Okay. Well, just tonight, you know, I'm running a 486-66 computer.
 
 [02:57:54] Art Bell:  
-A what? Oh, a 48666.
+A what?
+
+[02:57:55] Caller 14 (Kevin):  
+Uh-
+
+[02:57:55] Art Bell:  
+Oh, a 486-66.
 
 [02:57:58] Caller 14 (Kevin):  
 Yes.
@@ -1826,7 +1838,13 @@ Okay.
 Yes.
 
 [02:58:01] Caller 14 (Kevin):  
-You know, and well, anyway, you know, I bought it in 1995, and I'm running. Well, you know, I went from three one to ninety five. Windows ninety five, I'm talking about, to Windows ninety eight.
+You know, and well, anyway, you know, I bought it in 1995-
+
+[02:58:06] Art Bell:  
+Yes.
+
+[02:58:06] Caller 14 (Kevin):  
+And I'm running- well, you know, I went from three one to ninety five. Windows ninety five, I'm talking about, to Windows ninety eight.
 
 [02:58:15] Art Bell:  
 Really?
@@ -1835,19 +1853,19 @@ Really?
 Yeah. And I'm able to run Windows ninety eight.
 
 [02:58:18] Art Bell:  
-Are you really on a 48666? That's amazing.
+Are you really on a 486-66? That's amazing.
 
 [02:58:22] Caller 14 (Kevin):  
-Yeah. Yeah. Well, I'm running. well, I have 32. 32 megs of RAM too.
+Yeah. Yeah. Well, I'm running, uh- well, I have 32, uh, 32 megs of RAM too.
 
 [02:58:28] Art Bell:  
 Okay.
 
 [02:58:28] Caller 14 (Kevin):  
-That worked great.
+I've upgraded-
 
 [02:58:29] Art Bell:  
-What is your question?
+What- what- what is your question?
 
 [02:58:30] Caller 14 (Kevin):  
 Well, my question is, well, I've updated the time. Just tonight, I did this. I put the time to December 31st, eleven eleven, you know, PM eleven fifty nine PM.

@@ -1641,16 +1641,34 @@ Hi. This is Jerry in L.A.
 Yes, Jerry.
 
 [03:02:17] Caller 12 (Jerry):  
-Hey, you know, the Hale-Bopp comet has been estimated to be last time around 4,200 years ago. Yep. you were talking about the pyramid. You know, in the pyramid, you know, the descending passage, there's a score line that points to Alcyone, and it's and it's the date is 2141. I think that's pretty close. That's only 62 years off. the 4,200. Yep. So, would you have a comment on that?
+Hey, you know, the Hale-Bopp comet has been estimated to be last time around 4,200 years ago.
+
+[03:02:27] Art Bell:  
+Yep.
+
+[03:02:27] Caller 12 (Jerry):  
+Uh, you were talking about the pyramid. You know, in the pyramid, you know, the descending passage, there's a scored line that points to Alcyone, and it's and it's the date is 2141. I think that's pretty close. That's only 62 years off, uh, the, uh, 4,200, uh-
+
+[03:02:47] Art Bell:  
+Yep.
+
+[03:02:48] Caller 12 (Jerry):  
+So, uh, would you have a comment on that?
 
 [03:02:53] Sean David Morton:  
-I was under the impression that Hale-Bopp. Now, let me ask you a question, Art. Sure. I was under the impression that Hale-Bopp, that they had estimated that the last time it came around was nearly was nearly 8,000 years ago, or was that Hyakutake? I'm getting my comet.
+I was under the impression that Hale-Bopp- now, let me ask you a question, Art.
+
+[03:02:56] Art Bell:  
+Sure.
+
+[03:02:56] Sean David Morton:  
+I was under the impression that Hale-Bopp, that they had estimated that the last time it came around was nearly was nearly 8,000 years ago, or was that Hyakutake? I'm getting my comet.
 
 [03:03:05] Art Bell:  
-No, I think it was forty two hundred. I talked to Alan Hale the other night. We interviewed him. I think it was forty two hundred, but even I can't remember now.
+No, I think it was forty two hundred. I talked to Alan Hale the other night. We interviewed him. I think it was forty two hundred, but even I can't remember now, so-
 
 [03:03:13] Sean David Morton:  
-So, Alan Hale or David Hale?
+Alan Hale or David Hale?
 
 [03:03:14] Art Bell:  
 Alan Hale. Alan Hale, the co-discoverer of the comet.

@@ -2136,7 +2136,19 @@ Well, anyway, it's tough listening to you on KEX.
 Yes, sir.
 
 [02:23:40] Caller 23:  
-Yesterday I was listening to your friend Steve. Seven point eight. That's that's the killer. I everything. I've been playing with time travel for oh years now, and the protocols and rules that control time travel. got all wrong, but the thing is that mechanism. You've got it all right. No, well, no. What I'm saying is that that our relationship is between energy and mass, and electromagnetism is a dimension outside of ours. A dimension is defined by infinity, an infinite quality, a finite quality, and a base, and that's what defines a dimension. Well, electromagnetism doesn't have its infinite quality that you can measure in our dimension. In our relationship, we're a phase between two dimensions. When he jumps into this machine, I don't know what's going on. But the thing is that our relationship is that that magic seven point eight, which you you know you touched on. Am I getting confusing?
+Yesterday I was listening to your friend Steve. Seven point eight. That's that's the killer. I everything. I've been playing with time travel for oh years now, and the protocols and rules that control time travel, um, he's got all wrong. But the thing is that, um-
+
+[02:24:44] Art Bell:  
+And you, you-
+
+[02:24:44] Caller 23:  
+The mechanism-
+
+[02:24:45] Art Bell:  
+You've got it all right.
+
+[02:24:46] Caller 23:  
+No, what- well, no. What I'm saying is that that our relationship is between energy and mass, and electromagnetism is a dimension outside of ours. A dimension is defined by infinity, an infinite quality, a finite quality, and a base, and that's what defines a dimension. Well, electromagnetism doesn't have its infinite quality that you can measure in our dimension. In our relationship, we're a phase between two dimensions. When he jumps into this machine, I don't know what's going on. But the thing is that our relationship is that that magic seven point eight, which you you know you touched on. Am I getting confusing?
 
 [02:25:07] Art Bell:  
 To me, you are. Yes. I mean, the 7.8. I certainly understand that frequency, but beyond that, I'm not sure.
@@ -2148,13 +2160,7 @@ Okay. Let me make an interesting thought. Okay. There's a distinct difference be
 Well, what if you're in New York on Tuesday?
 
 [02:25:46] Caller 23:  
-That's the whole point. We are. That's where we are. That's- consciousness occupies a place between two dimensions. We're the relationship between two distinctly different things. Your body has- occupies inches and feet. Your mind, which is the synaptic connections, the dendrites and axons, they- I mean, your mind is not a thing that occupies space. It occupies relationships,
-
-[02:26:24] Art Bell:  
-Like time does.
-
-[02:26:25] Caller 23:  
-Like energy does.
+That's the whole point. We are. That's where we are. That's- consciousness occupies a place between two dimensions. We're the relationship between two distinctly different things. Your body has- occupies inches and feet. Your mind, which is the synaptic connections, the dendrites and axons, they- I mean, your mind is not a thing that occupies space. It occupies relationships, like time does, like energy does.
 
 [02:26:26] Art Bell:  
 Okay, okay, okay. Let- look. I'm not understanding all of this. So, let us cut to the chase.

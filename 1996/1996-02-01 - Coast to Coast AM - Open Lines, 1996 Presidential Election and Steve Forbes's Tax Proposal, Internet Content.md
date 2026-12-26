@@ -2609,19 +2609,25 @@ First of all, I'm going to say this slowly for those in the audience who are exc
 Say it slowly, Charlie, so you get it right.
 
 [02:01:05] Caller 26 (Charlie):  
-Obviously. du Pont
+Obviously.
 
 [02:01:07] Art Bell:  
-Excited about du Pont? Is that what you said, Charlie? You need to slow down a little more. I think.
+Du Pont? Excited about du Pont? Is that what you said, Charlie? You need to slow down a little more. I think.
 
 [02:01:12] Caller 26 (Charlie):  
-Not du Pont Forbes. I get all those rich Republicans.
+Not du Pont. Forbes. I get all those rich Republicans confused.
 
 [02:01:14] Art Bell:  
-Just slow down. du Pont
+Just slow down. Take a deep breath.
 
 [02:01:16] Caller 26 (Charlie):  
-Forbes Bush. They're all yuppies. From you know, born into wealth and not knowing anything about the common guy. Of course, that's I guess that's true with most conservatives anyway, whether they were born that way or not, isn't it? Well, let me just say about the this Forbes guy that.
+Du Pont, Forbes, Bush.
+
+[02:01:17] Art Bell:  
+Yeah, yeah.
+
+[02:01:18] Caller 26 (Charlie):  
+They're all yuppies. From you know, born into wealth and not knowing anything about the common guy. Of course, that's I guess that's true with most conservatives anyway, whether they were born that way or not, isn't it? Well, let me just say about the this Forbes guy that.
 
 [02:01:31] Art Bell:  
 How you doing down at the border, Charlie?
