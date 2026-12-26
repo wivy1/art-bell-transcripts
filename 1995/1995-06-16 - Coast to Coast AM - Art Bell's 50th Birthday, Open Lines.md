@@ -1516,16 +1516,16 @@ Happy birthday, Art. Yeah, yeah, yeah. Love your show, Art. Yeah, yeah, yeah. I'
 Art, in commemoration of your birthday, I'm doing something I would never ever do before: sit behind a microphone. But because it's your birthday, happy birthday from DeLani Conrad, technical director.
 
 [01:35:04] Alex (recording):  
-Hey Art, happy birthday. This is Alex, KB7HCO, 73s, and by the way, I'm glad you made it to thirty-five.
+Hey, Art, happy birthday. This is Alex, KB7HCO, 73s, and by the way, I'm glad you made it to thirty-five.
 
 [01:35:12] Unknown Speaker 6 (recording):  
 It's okay. Fifty doesn't mean anything. It just means that you've lived an entire half of a century. Happy fiftieth birthday from [unclear: Daniel], your new board op.
 
 [01:35:19] Omar (recording):  
-Hi Art, this is Omar over at CBC. I'm the guy who cuts all your promos. Happy fiftieth birthday.
+Hi, Art, this is Omar over at CBC. I'm the guy who cuts all your promos. Happy fiftieth birthday.
 
 [01:35:24] Little Tony Howell (recording):  
-Hey Art, this is LTH, better known as Little Tony Howell. If you have any problems with this production, call Alan. It's his fault. No, I produced it, and well, since you're listening to this, I'd like to play you a compilation of all of my best commercials. Nah, just kidding. Have a happy birthday.
+Hey, Art, this is LTH, better known as Little Tony Howell. If you have any problems with this production, call Alan. It's his fault. No, I produced it, and well, since you're listening to this, I'd like to play you a compilation of all of my best commercials. Nah, just kidding. Have a happy birthday.
 
 [01:35:45] Chancellor Broadcasting Staff (recording):  
 Happy birthday, dear Art. Happy birthday to you.

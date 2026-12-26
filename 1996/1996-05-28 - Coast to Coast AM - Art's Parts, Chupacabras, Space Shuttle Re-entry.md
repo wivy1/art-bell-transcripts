@@ -439,7 +439,7 @@ Well, it looks like something from a bad sci fi movie, but it is scary. It is ev
 Hey, Art.
 
 [00:41:33] Art Bell:  
-Hey sir.
+Hey, sir.
 
 [00:41:34] Caller 8 (Scott):  
 Hey, I got through.
@@ -451,7 +451,7 @@ You did. Where are you?
 This is Scott. I listened to you at KEX in Portland.
 
 [00:41:40] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [00:41:41] Caller 8 (Scott):  
 I'm calling. There's three items in your news today that I wanted to comment on.

@@ -691,7 +691,7 @@ Wichita. Yes, and your radio station there is.
 KFH thirteen thirty.
 
 [00:54:24] Art Bell:  
-KFH, yes sir.
+KFH, yes, sir.
 
 [00:54:26] Caller 8:  
 I'd like to talk about angels. I believe in angels myself.

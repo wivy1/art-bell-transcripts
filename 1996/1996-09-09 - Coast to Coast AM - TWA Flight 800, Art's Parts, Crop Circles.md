@@ -1146,7 +1146,7 @@ All right, Steve. Thanks. The web is just great for that. I mean, it's just grea
 Yes, sir, Mr. Bell. It's a pleasure to speak with you again. I'm calling from Galveston, Texas.
 
 [01:13:31] Art Bell:  
-Galveston, yes sir.
+Galveston, yes, sir.
 
 [01:13:34] Caller 14:  
 I was wondering when you ever have Stanton Friedman on again. I thought he was a very interesting man.

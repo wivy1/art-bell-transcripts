@@ -1307,7 +1307,7 @@ Fine. Where are you?
 I'm in Los Angeles.
 
 [01:12:06] Art Bell:  
-KVEG, yes sir.
+KVEG, yes, sir.
 
 [01:12:07] Caller 6:  
 Yeah, I got a question. Well, I got a comment for the doctor.

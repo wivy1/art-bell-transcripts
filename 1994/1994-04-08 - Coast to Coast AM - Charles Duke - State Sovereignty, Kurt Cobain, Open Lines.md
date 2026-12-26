@@ -349,7 +349,7 @@ Call toll-free 1-800-618-8255. Yeah. Okay, sir. You take care. See, then that's 
 Saint Louis KSD five fifty.
 
 [00:36:17] Art Bell:  
-The mighty KSD, yes sir.
+The mighty KSD, yes, sir.
 
 [00:36:19] Caller 5:  
 It is a powerhouse. I am a postal worker.

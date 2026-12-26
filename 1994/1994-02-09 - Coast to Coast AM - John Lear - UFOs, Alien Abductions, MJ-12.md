@@ -2127,7 +2127,7 @@ Huh. All right, very good. Let's go here on the wild card line. You're on the ai
 Ah yeah, this is Greg from Nikiski, Alaska.
 
 [02:08:33] Art Bell:  
-Nikiski, Alaska. Yes sir.
+Nikiski, Alaska. Yes, sir.
 
 [02:08:35] Caller 30 (Greg):  
 Right. Anyway, I missed the first couple hours because Katie and I doesn't play those until after you're over.

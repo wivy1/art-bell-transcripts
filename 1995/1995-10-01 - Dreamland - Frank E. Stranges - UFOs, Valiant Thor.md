@@ -20,7 +20,7 @@ Thank you very much. My pleasure.
 I think I will start at the end and work my way back to the beginning, which I rarely do, but I would like to flat out ask you, what, in your opinion, are UFO's?
 
 [00:00:31] Frank E. Stranges:  
-Well sir, the term itself, Unidentified Flying Objects, speaks for itself because UFO represents an unknown object not readily identifiable as a conventional aircraft or any other aerial phenomena.
+Well, sir, the term itself, Unidentified Flying Objects, speaks for itself because UFO represents an unknown object not readily identifiable as a conventional aircraft or any other aerial phenomena.
 
 [00:00:46] Art Bell:  
 Alright. That answer would definitely qualify you for the Clinton administration.
@@ -74,7 +74,7 @@ Third, they could be some vehicles created by Russians using some German intelli
 You do?
 
 [00:03:58] Frank E. Stranges:  
-Yes sir. And we also have number 5, some of these could be originating from the inner earth. And Admiral Byrd's ledgers and some of his secret diaries have come to light in the past 5 years would strongly indicate that there is a race of giants on the inside of this planet. And in the 6th place, they could be time travelers. And in the seventh place, they could be some vehicles from outer space. Now you lump all these together, all seven categories, I believe that some of them come from all of these seven points of origin.
+Yes, sir. And we also have number 5, some of these could be originating from the inner earth. And Admiral Byrd's ledgers and some of his secret diaries have come to light in the past 5 years would strongly indicate that there is a race of giants on the inside of this planet. And in the 6th place, they could be time travelers. And in the seventh place, they could be some vehicles from outer space. Now you lump all these together, all seven categories, I believe that some of them come from all of these seven points of origin.
 
 [00:04:48] Art Bell:  
 One moment, Dr. Seems to me that from your perspective, there should have been 8 possibilities?
@@ -170,7 +170,7 @@ A people. A people who looked like us and talked like us and were just as crazy 
 Of this earth?
 
 [00:10:42] Frank E. Stranges:  
-Yes sir.
+Yes, sir.
 
 [00:10:44] Art Bell:  
 There are a lot of people who believe that, as a matter of fact.
@@ -1349,7 +1349,7 @@ Uh huh. Alright. Uh, wild card line, you're on the air with Dr. Stranges. Hi.
 Hi there. I'm calling from San Diego.
 
 [01:26:24] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [01:26:25] Caller 7:  
 I have a couple quick questions and I'll just hang up and listen.
@@ -1382,7 +1382,7 @@ OK.
 One third of the angels.
 
 [01:27:24] Caller 7:  
-Yes sir. And my question is how is it, uh, I'd just like you to explain or describe briefly how they could, uh, adopt physical form and manipulate things so directly in the physical realm.
+Yes, sir. And my question is how is it, uh, I'd just like you to explain or describe briefly how they could, uh, adopt physical form and manipulate things so directly in the physical realm.
 
 [01:27:43] Art Bell:  
 Alright.
@@ -1403,7 +1403,7 @@ Yeah. Dr., hold on. We'll come back to you in just a moment. Fascinating Dreamla
 Back now to Dr. Stranges. Dr.?
 
 [01:30:04] Frank E. Stranges:  
-Yes sir.
+Yes, sir.
 
 [01:30:06] Art Bell:  
 Um, beginning next month, well this month, now, it is the 1st of October. Um, next week, for example, we will kick off a whole series on ghosts and things that go bump in the night. And my guest next week is going to be Brad Steiger.
@@ -1634,7 +1634,7 @@ Alright. Thank you. Interesting. Very interesting. Wild card line, you're on the
 Uh, hello, Art. KABC, Los Angeles.
 
 [01:44:33] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [01:44:35] Caller 11:  
 Uh, Dr. Stranges.
@@ -1754,7 +1754,7 @@ Alright. Back now to, uh, Dr. Stranges and, uh, here we go once again. East of t
 Ah, yes. This is Austin, Texas.
 
 [01:53:31] Art Bell:  
-Austin, Texas. Yes sir.
+Austin, Texas. Yes, sir.
 
 [01:53:34] Caller 13:  
 Uh, yeah. I had, uh, two questions basically. Um, first of all, um, this gentleman that he speaks to from Venus, is he basically, uh, just saying what the Bible is saying is true? Or, is he saying anything different about maybe the purpose of life or what this is all about?
@@ -2069,7 +2069,7 @@ I'm telling you. This is fantastic.
 You're in New Orleans?
 
 [02:10:34] Caller 16 (Sky):  
-Yes sir.
+Yes, sir.
 
 [02:10:36] Frank E. Stranges:  
 I spoke to the Catholic University there just about half a year ago.
@@ -2207,7 +2207,7 @@ OK. West of the Rockies, you're on the air with Dr. Stranges. Hi.
 Hi. I'm calling from San Diego.
 
 [02:16:50] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [02:16:52] Caller 17:  
 Yes. What's in our future here on earth for us humans that the aliens want us to have? And do these aliens look and speak like us humans?
@@ -2321,7 +2321,7 @@ Alright. East of the Rockies, you're on the air with Dr. Stranges. Where are you
 Houston.
 
 [02:20:58] Art Bell:  
-Houston, Texas. Yes sir.
+Houston, Texas. Yes, sir.
 
 [02:21:00] Caller 19:  
 Yes. I wanted to, uh, also say I like your music, Art.
@@ -2471,7 +2471,7 @@ Well, it sounds like it because all of the forests would fall. Uh, I mean that m
 Yeah. Art?
 
 [02:27:34] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [02:27:36] Caller 21:  
 Yeah. I, uh, was, uh, not figuring that I would get through. Uh, what I wanted to ask the Dr. is, uh, and you might have, being on, uh, on some part of the show that I didn't hear, but has he ever, uh, read, uh, Graham Hancock's "Fingerprints of the Gods?"

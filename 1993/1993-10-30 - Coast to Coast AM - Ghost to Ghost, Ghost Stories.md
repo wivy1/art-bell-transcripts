@@ -935,7 +935,7 @@ Thank you, Pavo. That is Pavo who is in Canada. He's up in the Edmonton area, I 
 Morning, Mr. Bell, calling from Albuquerque.
 
 [01:18:39] Art Bell:  
-Albuquerque, yes sir.
+Albuquerque, yes, sir.
 
 [01:18:40] Caller 17:  
 Just a real quick story, not quite as heavy as most of them, but I guess I was about two years old. My father told me about this. I had a favorite uncle, and I can't really remember his name right now because again I was two years old. Well, let's call him Uncle Joe.

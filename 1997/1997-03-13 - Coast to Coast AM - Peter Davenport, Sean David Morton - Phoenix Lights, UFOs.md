@@ -1113,7 +1113,7 @@ Hi.
 Hey, Art. This is John from Martinez, California.
 
 [02:18:28] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [02:18:29] Caller 2 (John):  
 I'm also 84 Eagle One, the guy with the rocket experiments who's been trying to get in touch with you.

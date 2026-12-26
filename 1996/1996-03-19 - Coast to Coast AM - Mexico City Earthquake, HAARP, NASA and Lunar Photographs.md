@@ -19,7 +19,7 @@ Hello there.
 I'm sorry, talk doesn't know I got in. This is Tamara in Wichita.
 
 [00:24:40] Art Bell:  
-Wichita, yes ma'am.
+Wichita, yes, ma'am.
 
 [00:24:41] Caller 1 (Tamara):  
 And first of all, I had two things to say. First of all, I had to say God bless you and your wife for taking that poor cat in.

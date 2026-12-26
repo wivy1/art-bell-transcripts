@@ -1760,7 +1760,7 @@ What I don't understand, thank you, is good luck to you by the way. What I don't
 Hey, Art, this is Billy in Birmingham listening on WAPI 1070.
 
 [01:55:32] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [01:55:33] Caller 16 (Billy):  
 Listen, I just wanted to let you know they did do some changes in that bill that protects a doctor who is delivering a baby and runs into complications and must unexpectedly abort the baby or the fetus.
