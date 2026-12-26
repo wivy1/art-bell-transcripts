@@ -967,7 +967,7 @@ Well, I'm in Denver, Art. I can't listen that late on Sundays here.
 No, I understand. Go right ahead. Okay.
 
 [01:09:02] Caller 14:  
-Well, I don't know how scary this is, but it's true. One night I was sleeping and I woke up to, to find myself- you talk about feeling a presence, and it wasn't a divine presence, but it felt kind of ominous to me. In fact, I was kind of frightened, but I felt like a weight on top of my body, and I started feeling myself spinning on the bed, which, like I said, it did frighten me, and I wasn't having any of it, so I started. Not that I'm particularly, well, I am religious, but anyway, I started reciting the Lord's Prayer, but it wasn't having any effect, and I said to myself, "Well, geez, what a good this does, you know." And-
+Well, I don't know how scary this is, but it's true. One night I was sleeping and I woke up to find myself- you talk about feeling a presence, and it wasn't a divine presence, but it felt kind of ominous to me. In fact, I was kind of frightened, but I felt like a weight on top of my body, and I started feeling myself spinning on the bed, which, like I said, it did frighten me, and I wasn't having any of it, so I started. Not that I'm particularly, well, I am religious, but anyway, I started reciting the Lord's Prayer, but it wasn't having any effect, and I said to myself, "Well, geez, what a good this does, you know." And-
 
 [01:09:52] Art Bell:  
 Oh, ye of little faith! Tempted to say. In other words, you tried the Lord's Prayer once, and when the weight was still-
@@ -2102,7 +2102,7 @@ Hello, Art. This is Greg in Lynnwood, Washington.
 Hi, Greg.
 
 [02:23:58] Caller 32 (Greg):  
-And I got pretty unique story that happened to me when I was living in- in the vicinity of Oakland, California.
+And I got pretty unique story that happened to me when I was living in the vicinity of Oakland, California.
 
 [02:24:11] Art Bell:  
 Yes.

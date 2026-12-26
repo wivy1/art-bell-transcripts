@@ -3456,7 +3456,7 @@ Well, you know, what what what what you kind of keyed in on his talk was about m
 It's a very important question.
 
 [02:44:32] Caller 46:  
-Yeah, and it it seemed clear to me that that he was unaware of something that is a foundation of you know anything that that deals with the matter energy time and space you know and I guess in physics they call it action, reaction, or
+Yeah, and it seemed clear to me that that he was unaware of something that is a foundation of you know anything that that deals with the matter energy time and space you know and I guess in physics they call it action, reaction, or
 
 [02:44:52] Art Bell:  
 Right.
