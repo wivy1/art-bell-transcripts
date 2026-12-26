@@ -1479,7 +1479,7 @@ And if he's willing to talk, we'll get him on the air. How's that?
 All right.
 
 [01:41:33] Art Bell:  
-All right. Thank you very very much for the call and take care. So there's something, many somethings out there, scurrying about the desert. Great. East of the Rockies, you're on the air. Hello.
+All right. Thank you very, very much for the call and take care. So there's something, many somethings out there, scurrying about the desert. Great. East of the Rockies, you're on the air. Hello.
 
 [01:41:48] Caller 7 (Laura):  
 Hi.

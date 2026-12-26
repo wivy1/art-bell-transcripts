@@ -919,7 +919,7 @@ Very distinguishable.
 Not from the ground up.
 
 [00:40:01] Caller 11 (Bill):  
-Well, this was not a sonic boom to us. We heard nothing. We're in a pristine, remote 1856 homestead area. Lots of woods around us. No power lines. Very very quiet. About the only sound we get is the birds and the trout stream. There was no sonic boom to us. No sound. No noise. Nothing. My wife did see a military aircraft two and a half hours later go by. There were no chase planes on this event.
+Well, this was not a sonic boom to us. We heard nothing. We're in a pristine, remote 1856 homestead area. Lots of woods around us. No power lines. Very, very quiet. About the only sound we get is the birds and the trout stream. There was no sonic boom to us. No sound. No noise. Nothing. My wife did see a military aircraft two and a half hours later go by. There were no chase planes on this event.
 
 [00:40:29] Art Bell:  
 Well, gee, maybe something came up from down below.
@@ -1687,7 +1687,7 @@ Yes, and again tonight I just read a report from someone who was controlling a c
 Yes,
 
 [01:35:51] Neil Slade:  
-We know that that pain can be controlled in the body with very minute amounts of electrical stimulus. So, if you go into the brain and start directly manipulating through your own internal manipulation of electrical conductivity within the brain, it follows very very logically that that you can that you can control the amount of pain and lessen considerably the amount of pain that you experience from some type of chronic disease. What typically will happen when a person starts clicking forward, they begin to see the causal effects of any problems that they may have. In other words, you can directly control the pain that you are experiencing, but then you also see through your increased ability to, through your increased analytical ability, you see well, oh, I'm doing this, which is causing this particular disease in my body.
+We know that that pain can be controlled in the body with very minute amounts of electrical stimulus. So, if you go into the brain and start directly manipulating through your own internal manipulation of electrical conductivity within the brain, it follows very, very logically that that you can that you can control the amount of pain and lessen considerably the amount of pain that you experience from some type of chronic disease. What typically will happen when a person starts clicking forward, they begin to see the causal effects of any problems that they may have. In other words, you can directly control the pain that you are experiencing, but then you also see through your increased ability to, through your increased analytical ability, you see well, oh, I'm doing this, which is causing this particular disease in my body.
 
 [01:37:00] Art Bell:  
 You are aware, are you not, of the work going on at Princeton that is studying the brain's ability to? It's actually really PK, in other words, affecting random number generators with your brain.

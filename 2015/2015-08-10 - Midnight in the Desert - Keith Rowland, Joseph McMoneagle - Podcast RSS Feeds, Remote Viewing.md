@@ -224,7 +224,7 @@ Was the Secret Service. Oh, of course, you did cover the labs, and I've also don
 You see, I can't resist. You say you worked with the NSA, right, and the Secret Service. Now, I have had some dealings with the Secret Service because every time somebody predicts that a president will get assassinated, two Secret Service guys come to see me, and I've noted that these guys absolutely have no sense of humor whatsoever. Is it that way with the NSA? You know, other agencies.
 
 [00:17:26] Joseph McMoneagle:  
-Well, maybe it depends on what the subject matter is. In terms of the Secret Service, their primary job, their only job, is of course protecting the president of the United States. So they take even the most ridiculous threat very very seriously, and that's why they come and see you, and that's why they will continue to come and see you probably whenever somebody makes that kind of a statement or something on the air.
+Well, maybe it depends on what the subject matter is. In terms of the Secret Service, their primary job, their only job, is of course protecting the president of the United States. So they take even the most ridiculous threat very, very seriously, and that's why they come and see you, and that's why they will continue to come and see you probably whenever somebody makes that kind of a statement or something on the air.
 
 [00:17:56] Art Bell:  
 I don't let that I won't let be said any more, Joe, for that exact reason. I mean, they come and they sit on the couch, and I say, you know, it's a little old lady in Missouri. She didn't mean it really. We don't even know who she is, and you know, then I'll say something funny. They don't even crack a smile.

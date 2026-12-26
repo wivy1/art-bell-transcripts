@@ -1165,7 +1165,7 @@ Okay, I'm going to try a- and objectively listen to it this time, not necessaril
 Not so bad that you can't see, but dark.
 
 [01:30:09] Art Bell:  
-Boy, I guess the power of suggestion is very very strong because even though I tried to objectively listen, I really heard he's complaining again. So who knows? And again, I think the way these are listened to, you sort of sit us you know, around as a group, and you listen to them, and whoever gets the most votes for what was said is what you put down. But it's interesting to see if somebody wants to fast blast me and tell me what they heard in that one. I'd love to hear it. So onward we go. Cut fourteen.
+Boy, I guess the power of suggestion is very, very strong because even though I tried to objectively listen, I really heard he's complaining again. So who knows? And again, I think the way these are listened to, you sort of sit us you know, around as a group, and you listen to them, and whoever gets the most votes for what was said is what you put down. But it's interesting to see if somebody wants to fast blast me and tell me what they heard in that one. I'd love to hear it. So onward we go. Cut fourteen.
 
 [01:31:04] Barbara McBeath:  
 All right, this is still in that same museum, and you'll hear Brendan say, "Okay, there's some odd humming in the background. It's the furnace, and I've heard some banging. No big deal. That also comes from the furnace. Other than that, I haven't noticed anything weird." And then he recorded, it sounds like the same woman's voice, but in a- it sounds like it's in a different language singing.

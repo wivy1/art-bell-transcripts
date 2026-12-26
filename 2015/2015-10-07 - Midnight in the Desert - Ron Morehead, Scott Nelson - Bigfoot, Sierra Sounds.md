@@ -470,7 +470,7 @@ Any of them involving Bigfoot?
 Yes, a few. We had some. We've had things thrown at us. We've had strange sounds around the camp. Ron heard a morphing scream in the middle of the night, which we were unable to record. Oh yeah, there's a lot of activity up there.
 
 [00:44:54] Art Bell:  
-I have a very very famous Bigfoot scream that Linda Moulton Howe recorded. I'm sure you guys have heard it, right? Is that a yes?
+I have a very, very famous Bigfoot scream that Linda Moulton Howe recorded. I'm sure you guys have heard it, right? Is that a yes?
 
 [00:45:04] Ron Morehead:  
 I know her. I've heard the scream. I've heard a lot of screams.

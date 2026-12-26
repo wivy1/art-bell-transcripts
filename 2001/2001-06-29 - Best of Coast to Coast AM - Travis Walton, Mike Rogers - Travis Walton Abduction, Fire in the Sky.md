@@ -908,7 +908,7 @@ I understand, Travis. What do you remember?
 Well, you know, there were certain things that occurred in the movie that, you know, sort of symbolized things that I underwent, left you with the same kinds of emotions. But as far as the actual events were concerned, none of it was really there, you know, except in symbolic form. There was no cocoons. There was no. The ship itself looked very clean and hospital like. It was not all trashy and organic-looking.
 
 [00:54:12] Art Bell:  
-Oh my! That's yeah. That's very different. Very very different. So you know you lost consciousness obviously when the light hit you.
+Oh my! That's yeah. That's very different. Very, very different. So you know you lost consciousness obviously when the light hit you.
 
 [00:54:21] Travis Walton:  
 Right.

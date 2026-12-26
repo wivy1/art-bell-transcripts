@@ -14,7 +14,7 @@ Hey, Art. Yep, I delayed posting my predictions for the year because the same th
 That would be us. Yes,
 
 [00:05:26] Whitley Strieber:  
-That would be us. It's exactly correct, and that gets to immediately in my mind to the death wish. And in the journal entry on my website, which is `unknowncountry.com`, if there's anyone who doesn't know that, the death wish is when there have been experiments, quite a number of them, where rats have been confined in a very very small space, lots and lots of rats, and they go through a series of events in their little world that are very much like the 20th century and like our society is now, because this planet is badly overpopulated and we feel it deep down inside ourselves.
+That would be us. It's exactly correct, and that gets to immediately in my mind to the death wish. And in the journal entry on my website, which is `unknowncountry.com`, if there's anyone who doesn't know that, the death wish is when there have been experiments, quite a number of them, where rats have been confined in a very, very small space, lots and lots of rats, and they go through a series of events in their little world that are very much like the 20th century and like our society is now, because this planet is badly overpopulated and we feel it deep down inside ourselves.
 
 [00:06:18] Art Bell:  
 Don't don't the rats end up killing them each other?
@@ -1522,7 +1522,7 @@ Well, we are at a critical juncture right now. But let's just for a second cast 
 Listeners.
 
 [02:21:31] John Lash:  
-Of delight and fear, and that is the year 1947. We all know that that was a very very big year in terms of the UFO phenomenon, wasn't that?
+Of delight and fear, and that is the year 1947. We all know that that was a very, very big year in terms of the UFO phenomenon, wasn't that?
 
 [02:21:41] Art Bell:  
 Yes, absolutely.

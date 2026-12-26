@@ -854,7 +854,7 @@ Absolutely.
 We've got a situation here. I'll be right back. Everybody, stay where you are. I'm just gonna play a little bit of music, and I'll be right back. All right.
 
 [01:19:28] Art Bell:  
-We're back, listen, folks. What's happened is there were shots fired here in my area. Somebody driving by, probably drunk, and probably hunting for meat. I don't know, but shots fired, quite a number of them. And I guess the police are on the way, and that sort of thing. So got my attention called home. Family's safe. Everybody's okay, including myself at this hour. So probably that's all there is to it. Be aware out there. We are very very well armed, and my wife is a really good shot, and I'm at least a fair shot. Professor, welcome back.
+We're back, listen, folks. What's happened is there were shots fired here in my area. Somebody driving by, probably drunk, and probably hunting for meat. I don't know, but shots fired, quite a number of them. And I guess the police are on the way, and that sort of thing. So got my attention called home. Family's safe. Everybody's okay, including myself at this hour. So probably that's all there is to it. Be aware out there. We are very, very well armed, and my wife is a really good shot, and I'm at least a fair shot. Professor, welcome back.
 
 [01:20:12] William R. Forstchen:  
 I admire your phlegmatic attitude.

@@ -251,7 +251,7 @@ So now, all the challenges involve you know a fair, equal amount of each in each
 In the show Survivor, how long is it for a group that begins to get hungry and is having a hard time to begin to forget that the cameras are in their face? Does that happen?
 
 [00:25:59] Mark Burnett:  
-Oh, in Survivor and Eco-Challenge, in both cases, it happens within a couple of hours. They could care less about the cameras. The experience is so real. In the case of Eco-Challenge, it's very very hard, and they're racing against the clock, so they really don't even think about the cameras. In Survivor, the peer pressure situation, the social dynamics is so great. They're far more worried about what the other 15 people are thinking about them than some, you know, plastic and metal camera happens to be there. It's a minor annoyance, and it works beautifully.
+Oh, in Survivor and Eco-Challenge, in both cases, it happens within a couple of hours. They could care less about the cameras. The experience is so real. In the case of Eco-Challenge, it's very, very hard, and they're racing against the clock, so they really don't even think about the cameras. In Survivor, the peer pressure situation, the social dynamics is so great. They're far more worried about what the other 15 people are thinking about them than some, you know, plastic and metal camera happens to be there. It's a minor annoyance, and it works beautifully.
 
 [00:26:32] Art Bell:  
 I wonder how many come back and watch each one and have their head in their hands, going, Oh my God, was that me?

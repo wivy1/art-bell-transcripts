@@ -2028,7 +2028,7 @@ Little tragedies, not. I think not. Without
 Comparing them.
 
 [02:41:44] Art Bell:  
-Well, it's a very brave thing you've done. In my opinion, coming forward, very very brave, and I don't know. I guess as Spock would say, all I can say to you is I hope you sell a lot of books. I hope a lot of people read them because those who have responded said they got a lot out of it. It really helped them, and as Spock would say, live long and prosper.
+Well, it's a very brave thing you've done. In my opinion, coming forward, very, very brave, and I don't know. I guess as Spock would say, all I can say to you is I hope you sell a lot of books. I hope a lot of people read them because those who have responded said they got a lot out of it. It really helped them, and as Spock would say, live long and prosper.
 
 [02:42:04] Joel Rothschild:  
 And if Spock Spock had one thing that I always wanted to have that I couldn't do with my book, the mind probe. Yeah. Nothing would be a greater gift than to be able to hook up that way, let other people simultaneously know these experiences are real. That's it. I wish I would have had it.

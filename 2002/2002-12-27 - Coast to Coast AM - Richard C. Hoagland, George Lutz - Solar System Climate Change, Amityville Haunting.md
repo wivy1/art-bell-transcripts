@@ -188,7 +188,7 @@ Well, a few years ago, I mean, we have Hubble in orbit, and it can take images o
 Way out there.
 
 [00:12:49] Richard C. Hoagland:  
-Way out there. It's four billion plus miles. It's actually it's it comes inside the orbit of Neptune for a period of time, and then it goes back out. It's a very elliptical orbit, tilted very very significantly to the rest of the.
+Way out there. It's four billion plus miles. It's actually it's it comes inside the orbit of Neptune for a period of time, and then it goes back out. It's a very elliptical orbit, tilted very, very significantly to the rest of the.
 
 [00:13:04] Art Bell:  
 Yeah, well, it's way out there. What evidence do we have there's warming on Pluto?

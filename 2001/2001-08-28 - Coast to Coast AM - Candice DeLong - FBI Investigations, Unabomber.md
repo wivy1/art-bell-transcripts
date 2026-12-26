@@ -1511,7 +1511,7 @@ Someone, I was driving in my bureau car one day, and over the bureau radio not t
 Over the bureau radio,
 
 [01:28:28] Candice DeLong:  
-Over the bureau radio, and believe me, you can't even swear over the bureau radio, let alone talk very very dirty. And I thought, oh my God, you know somebody's gotten hold of one of our radios. Is either in a bureau car or stole a handy talkie, which is the same frequency.
+Over the bureau radio, and believe me, you can't even swear over the bureau radio, let alone talk very, very dirty. And I thought, oh my God, you know somebody's gotten hold of one of our radios. Is either in a bureau car or stole a handy talkie, which is the same frequency.
 
 [01:28:42] Art Bell:  
 Right.

@@ -988,7 +988,7 @@ All right. Let's go to Robert in Irvine, California. You're on with Professor Wa
 Hello. I would like to ask whether the guest, what does he think about the chemtrails with regard to how they're trying to global cooling? I said attempt.
 
 [02:12:55] Art Bell:  
-All right, all right. I don't know about global cooling, but Professor Ward, we have in the past covered a subject called chemtrails. I'm sure you've heard about them, and there have been some very very interesting reports. They indeed do not seem like contrails, the normal contrails that we're used to in the sky. They seem a little different. We've had reports. There was a very interesting one, a AP story from Iowa, I believe it was, where they actually dissected what was in one of these chemtrails, and it was pretty awful. I mean, there were viruses and just all kinds of awful things contained in these chemtrails. You've heard about them? You discount them, or what?
+All right, all right. I don't know about global cooling, but Professor Ward, we have in the past covered a subject called chemtrails. I'm sure you've heard about them, and there have been some very, very interesting reports. They indeed do not seem like contrails, the normal contrails that we're used to in the sky. They seem a little different. We've had reports. There was a very interesting one, a AP story from Iowa, I believe it was, where they actually dissected what was in one of these chemtrails, and it was pretty awful. I mean, there were viruses and just all kinds of awful things contained in these chemtrails. You've heard about them? You discount them, or what?
 
 [02:13:41] Peter Ward:  
 Actually, I haven't, and so this is news to me. And I will certainly, after this program, take a look. I do not know about these.

@@ -239,7 +239,7 @@ Souls.
 Really? That's true. That's what the book said. The book said that when people die, or if you knew somebody that was
 
 [00:40:09] Art Bell:  
-Listen, I talked to a lady very very seriously who actually was in a room with a dying relative and lay when the relative was actually passing away, she laid over his body and she felt his soul move right through him.
+Listen, I talked to a lady very, very seriously who actually was in a room with a dying relative and lay when the relative was actually passing away, she laid over his body and she felt his soul move right through him.
 
 [00:40:24] Caller 3 (Hannah):  
 That's enough to send shivers up my spine.

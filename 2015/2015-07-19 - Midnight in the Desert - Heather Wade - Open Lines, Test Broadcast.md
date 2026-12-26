@@ -1129,7 +1129,7 @@ In what universe?
 You know, costs go up the farther you get away from the United States when you're still, you know, inside a quote-unquote United States territory.
 
 [01:12:41] Art Bell:  
-Boy, ain't that the truth? All right, brother. Thank you very very much, and I don't know. Take care out there. The seas can get rough.
+Boy, ain't that the truth? All right, brother. Thank you very, very much, and I don't know. Take care out there. The seas can get rough.
 
 [01:12:51] Caller 9 (Netscape):  
 I'm fine.

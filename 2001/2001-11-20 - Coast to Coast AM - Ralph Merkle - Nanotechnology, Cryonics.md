@@ -925,7 +925,7 @@ Well, there are a lot of philosophical arguments about that. People have really 
 All right, my best shot is self-awareness.
 
 [00:58:59] Ralph Merkle:  
-Well, the reason that I say define consciousness, of course, is that it's very very hard to define it. Is self-awareness consciousness? I mean, have we got a circular definition here?
+Well, the reason that I say define consciousness, of course, is that it's very, very hard to define it. Is self-awareness consciousness? I mean, have we got a circular definition here?
 
 [00:59:10] Art Bell:  
 I'm aware. I'm aware of my own existence. Are you not? You're aware of your existence.

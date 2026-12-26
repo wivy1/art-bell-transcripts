@@ -1561,7 +1561,7 @@ No, they're not. And the scientific community is the worst here. The mainstream 
 But where does a person who's been abducted, has missing time or whatever, and wants to find out what really happened to them, where does that person go?
 
 [02:45:29] Budd Hopkins:  
-Well, we have a website which is `intrudersfoundation.org`. Very easy to get to `intrudersfoundation.org`. They can contact us there. There's information about how to get in touch with us through email. The numbers of people who are doing the work that I'm doing, and David Jacobs and John Carpenter and John Mack and a number of other people are doing, are very very few, unfortunately.
+Well, we have a website which is `intrudersfoundation.org`. Very easy to get to `intrudersfoundation.org`. They can contact us there. There's information about how to get in touch with us through email. The numbers of people who are doing the work that I'm doing, and David Jacobs and John Carpenter and John Mack and a number of other people are doing, are very, very few, unfortunately.
 
 [02:46:00] Art Bell:  
 Well, you mentioned Dr. Jacobs. He's one of my favorite interviews.

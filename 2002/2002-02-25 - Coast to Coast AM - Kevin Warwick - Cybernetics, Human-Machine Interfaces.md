@@ -370,7 +370,7 @@ Yeah, as I mean, I think most people would. And ethically, should we stop now be
 Just as a matter of simple curiosity, you said you're going to use an old 486 to interface with. Why not a Pentium 4, two-gigahertz, downtown, rip-'em-tear-'em fast machine?
 
 [00:29:04] Kevin Warwick:  
-To be honest, I think it doesn't matter which. The interface is all sorted out, so the actual computer is really the one that's nearest me. Perfectly frank, but the technology in terms of what we're using is in a sense not such a critical thing. So I was maybe being a trifle a little bit flippant. The actual terminal can be a very very simple thing. It can be even simpler than that an old fashioned.
+To be honest, I think it doesn't matter which. The interface is all sorted out, so the actual computer is really the one that's nearest me. Perfectly frank, but the technology in terms of what we're using is in a sense not such a critical thing. So I was maybe being a trifle a little bit flippant. The actual terminal can be a very, very simple thing. It can be even simpler than that an old fashioned.
 
 [00:29:35] Art Bell:  
 You could be a dummy terminal.
@@ -784,7 +784,7 @@ And so they built the robot, and how it was operating was essentially tracking m
 Sure.
 
 [01:04:54] Kevin Warwick:  
-On the day of the half marathon, very very sunny, Roger followed me for about one mile, and then caught sight of the sun and went hurtling off towards the sun because it was picking up the infrared as fast as it could go.
+On the day of the half marathon, very, very sunny, Roger followed me for about one mile, and then caught sight of the sun and went hurtling off towards the sun because it was picking up the infrared as fast as it could go.
 
 [01:05:11] Art Bell:  
 So Roger was running for the sun.

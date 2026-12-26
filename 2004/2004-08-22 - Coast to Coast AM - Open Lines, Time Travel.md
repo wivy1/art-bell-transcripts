@@ -1870,7 +1870,7 @@ If you were to make another jump, where or when, more likely would you go?
 I'm thinking I'd like to get past 2025.
 
 [02:21:38] Art Bell:  
-I hope we all get past 2025. And thank you very very much for the call, or 2012, for that matter. Now you see that call and calls like that are the reason that I leave such lines open. That was a scratch your head kind of call, wasn't it? It sounded real, didn't it? It didn't sound made up. It sounded, it came rolling off too easily and too well, and the aspects of what he said seemed too logical. And well, if there were time travel and it was known, at least by an elite few, there might be an organization that would monitor such movements for fear of what might occur. Well, that's absolutely fascinating. That was a good call. Wildcard line, you're on the air. Hi.
+I hope we all get past 2025. And thank you very, very much for the call, or 2012, for that matter. Now you see that call and calls like that are the reason that I leave such lines open. That was a scratch your head kind of call, wasn't it? It sounded real, didn't it? It didn't sound made up. It sounded, it came rolling off too easily and too well, and the aspects of what he said seemed too logical. And well, if there were time travel and it was known, at least by an elite few, there might be an organization that would monitor such movements for fear of what might occur. Well, that's absolutely fascinating. That was a good call. Wildcard line, you're on the air. Hi.
 
 [02:22:26] Caller 24 (Crystal):  
 Hello. Hello. This is Crystal.

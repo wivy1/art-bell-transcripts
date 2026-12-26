@@ -587,7 +587,7 @@ Okay, when I say I was seeing stuff about the stuff working, I meant actual rand
 Okay, well I've heard some critics of it saying the experiments were not as controlled as the people who were criticizing them would have had them be.
 
 [00:44:25] Lynne McTaggart:  
-Well, I as I say, there was one review, what they call a meta-analysis of all the big studies of spiritual healing, and they found they felt that 57% were actually you know effective and well done, and so that was and these are real skeptics looking at this, so that meant that the bulk of the evidence was right. So I think that if you look at something like that, the sheer number certainly suggests that spiritual healing works, and there have been some good studies that I've looked at individual studies that are very very compelling.
+Well, I as I say, there was one review, what they call a meta-analysis of all the big studies of spiritual healing, and they found they felt that 57% were actually you know effective and well done, and so that was and these are real skeptics looking at this, so that meant that the bulk of the evidence was right. So I think that if you look at something like that, the sheer number certainly suggests that spiritual healing works, and there have been some good studies that I've looked at individual studies that are very, very compelling.
 
 [00:45:02] Art Bell:  
 All right, can you quote perhaps some of your favorite studies and tell us how they came out?

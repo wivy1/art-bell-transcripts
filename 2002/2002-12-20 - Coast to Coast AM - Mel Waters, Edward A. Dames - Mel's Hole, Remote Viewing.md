@@ -1072,7 +1072,7 @@ The continental United States is not really under a great threat. Art, the popul
 Well, in what sense? In other words, as far as I knew, to you could absorb it with your skin, for example. The stuff they got in Washington, some absorbed through their skin, some was inhaled. It took very little, apparently, but both of those ways.
 
 [00:55:45] Edward A. Dames:  
-No, it isn't absorbed with skin, Art. It has to go through a cut, it's or inhaled, particularly inhaled too. And you, what you can do is essentially put it in a vat and just like you breed a dog, make a strain that's very very infective. And you can also manipulate the strain so that if you had, let's say, a vaccine for the weapon that you were developing,
+No, it isn't absorbed with skin, Art. It has to go through a cut, it's or inhaled, particularly inhaled too. And you, what you can do is essentially put it in a vat and just like you breed a dog, make a strain that's very, very infective. And you can also manipulate the strain so that if you had, let's say, a vaccine for the weapon that you were developing,
 
 [00:56:08] Art Bell:  
 Right?

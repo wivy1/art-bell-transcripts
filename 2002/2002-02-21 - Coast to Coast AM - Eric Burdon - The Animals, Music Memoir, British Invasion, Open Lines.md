@@ -1844,7 +1844,7 @@ Well, I didn't write it. It's traditional from way back. I believe it was an Eng
 What's it like when you release a song like that, and then you watch it, and it begins to grow, and it was like a snowball going downhill, gathering snow around it, just getting bigger and bigger and bigger, and pretty soon someone walks in and says, "Guess what? Number one, look, Billboard number one." Must be a strange feeling.
 
 [02:11:55] Eric Burdon:  
-Yeah, I can remember the night that it went to number one is crystal clear, like it was yesterday. It was just very very special buzz in the room, and all of these young kids' faces were just lit up as we took the stage, and great, it was a great feeling, and I still get a kick out of singing that song. I mean, I improvise within the structure of the chords, and yeah, it's still an attractive song to sing today.
+Yeah, I can remember the night that it went to number one is crystal clear, like it was yesterday. It was just very, very special buzz in the room, and all of these young kids' faces were just lit up as we took the stage, and great, it was a great feeling, and I still get a kick out of singing that song. I mean, I improvise within the structure of the chords, and yeah, it's still an attractive song to sing today.
 
 [02:12:34] Art Bell:  
 All right, to the phones here. Here we go. Wildcard line, you're on the air with Eric Burdon. Where are you, please?

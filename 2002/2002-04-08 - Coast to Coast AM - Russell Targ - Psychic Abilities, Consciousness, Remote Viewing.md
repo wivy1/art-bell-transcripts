@@ -1337,7 +1337,7 @@ Well, certainly, as we chat with each other through the night on the internet, i
 Indeed, indeed. But as you see, you know, if you project where the internet is going, and you project where our increasing knowledge of nonlocality is going. As computers begin to get quantum on us, there's going to be a meeting out there somewhere. It seems like, and perhaps an interface. I don't know.
 
 [02:14:31] Russell Targ:  
-If I were going to spend my time, I'd put my money on consciousness rather than the internet. I think that the personal payoff. See, our consciousness is limitless. We can know that Google works very very well. It's a great source of entertainment and information, like the great encyclopedia that connects us all together.
+If I were going to spend my time, I'd put my money on consciousness rather than the internet. I think that the personal payoff. See, our consciousness is limitless. We can know that Google works very, very well. It's a great source of entertainment and information, like the great encyclopedia that connects us all together.
 
 [02:14:54] Art Bell:  
 Yeah, but it's still like a child. I mean, you know, Google will give you if you put in a subject, it'll return, you know, 10,000 hits on something or another, for example, and 9,990 might not be the ones you want. Now, there's no limit like that. With the great non-locality,

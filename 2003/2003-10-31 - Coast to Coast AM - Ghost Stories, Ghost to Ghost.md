@@ -904,7 +904,7 @@ You really want to?
 Well, yeah, sure, I do. And you know, there's many ghosts there, and there's many stories. And some, I have a resident who won't even sleep in her bed. She's been there for over two years, and she refuses to sleep in the bed because she swears the bed moves when she's in it. And to prove to her, you know, that there is nothing wrong with the bed, I lay down in it, and I was like, okay, well, this is a normal bed; it doesn't move. But you know, it's the Alzheimer's patients mostly, and I often think, you know, do they have some connection that we don't?
 
 [00:52:55] Art Bell:  
-Boy, there's a really good question. Thank you very very much. As a really good question, do you suppose in life that when we begin losing some of our faculties, as would have been the case in the story she just told, and with the people she deals with, that our brain in some way makes up for the loss of those faculties by giving us some additional ability, as in, I see a dead person. Maybe not dead people, but a dead person, one who's been in residence here since he died here. Wildcard line, you're on the air. Ghost to Ghost AM. Hi.
+Boy, there's a really good question. Thank you very, very much. As a really good question, do you suppose in life that when we begin losing some of our faculties, as would have been the case in the story she just told, and with the people she deals with, that our brain in some way makes up for the loss of those faculties by giving us some additional ability, as in, I see a dead person. Maybe not dead people, but a dead person, one who's been in residence here since he died here. Wildcard line, you're on the air. Ghost to Ghost AM. Hi.
 
 [00:53:39] Caller 8 (Pat):  
 Hi, Art.

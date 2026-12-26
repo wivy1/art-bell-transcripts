@@ -749,7 +749,7 @@ It was I was so, and I have been for years. I mean, this happened in '79, so we'
 Right.
 
 [01:10:05] Gordon-Michael Scallion:  
-But it was happening very very rapidly, and I was I remember thinking, how am I going to remember all of this? This is impossible. And then I would see you know large waterways in Europe, where you know most of Europe and Paris and other France and other lands were now there were waterways, and as this thing rotated, everything just looked different. And then the next thing you know, I know is that she's talking in my head again, and those images go away.
+But it was happening very, very rapidly, and I was I remember thinking, how am I going to remember all of this? This is impossible. And then I would see you know large waterways in Europe, where you know most of Europe and Paris and other France and other lands were now there were waterways, and as this thing rotated, everything just looked different. And then the next thing you know, I know is that she's talking in my head again, and those images go away.
 
 [01:10:34] Art Bell:  
 And you had no way of really knowing whether you were looking at the future or the past, would you? I guess.

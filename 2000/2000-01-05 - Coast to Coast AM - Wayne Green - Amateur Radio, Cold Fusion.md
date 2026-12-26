@@ -3215,7 +3215,7 @@ Great. Glad to hear that. And by the way, the weather up here?
 Yes.
 
 [03:05:40] Caller 25 (Ron):  
-Very cold. We're in the we're finally in the winter. We had a very very mild fall right up to about Christmas time, eh? Oh well, it turned cold after Christmas.
+Very cold. We're in the we're finally in the winter. We had a very, very mild fall right up to about Christmas time, eh? Oh well, it turned cold after Christmas.
 
 [03:05:49] Art Bell:  
 Where? Where are you?

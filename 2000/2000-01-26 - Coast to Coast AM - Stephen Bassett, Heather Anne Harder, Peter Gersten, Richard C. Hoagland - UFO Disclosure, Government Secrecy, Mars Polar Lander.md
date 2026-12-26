@@ -312,7 +312,7 @@ And Doctor, if just for the heck of it, if you were to get elected, and and we b
 And perhaps if they didn't get it, they didn't want it. The easiest way not to deal with something is to either not know it exists or pretend that you don't know that exists, which is what
 
 [00:37:03] Heather Anne Harder:  
-Happens in a lot of cases. You know, I don't want to know because then if I know, I've got to take responsibility for it. And I want to know. My prayers have always been to know truth and the courage to act in those truths. And I think whether it's through prayer or affirmation or visualization, I think forth truth, we're going to collectively see all the lies and deceptions that have been going on in Washington for a very very long time. I think Kennedy's assassination just drew it to a head where people could not accept the magic bullet theory, and I think the cynicism has grown from that point.
+Happens in a lot of cases. You know, I don't want to know because then if I know, I've got to take responsibility for it. And I want to know. My prayers have always been to know truth and the courage to act in those truths. And I think whether it's through prayer or affirmation or visualization, I think forth truth, we're going to collectively see all the lies and deceptions that have been going on in Washington for a very, very long time. I think Kennedy's assassination just drew it to a head where people could not accept the magic bullet theory, and I think the cynicism has grown from that point.
 
 [00:37:37] Art Bell:  
 So you think the assassination was a lie?

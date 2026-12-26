@@ -1070,7 +1070,7 @@ No, no, it can't be. And like I said, we haven't crossed that bridge yet. And yo
 Okay, Max on Skype, you're on the air. Good evening.
 
 [01:56:39] Caller 11 (Max):  
-Good evening, gentlemen. Ralph, I want to start off by saying that I am a ex Christian. I'm an atheist at this time, and I find you very very credible. I was raised to fear this sort of thing, to not talk about it, to not think about it, lest you know we summon the dark lord himself. And I've got to say I put it out of my mind completely and tonight I'm thinking about it again. Your you mentioned there was a video of a girl, a young girl that was fluently speaking Latin, or there was a case where there was a video of a young girl fluently speaking Latin inexplicably. Yes, is there any video of that or any recording anything?
+Good evening, gentlemen. Ralph, I want to start off by saying that I am a ex Christian. I'm an atheist at this time, and I find you very, very credible. I was raised to fear this sort of thing, to not talk about it, to not think about it, lest you know we summon the dark lord himself. And I've got to say I put it out of my mind completely and tonight I'm thinking about it again. Your you mentioned there was a video of a girl, a young girl that was fluently speaking Latin, or there was a case where there was a video of a young girl fluently speaking Latin inexplicably. Yes, is there any video of that or any recording anything?
 
 [01:57:21] Ralph Sarchie:  
 I have it.

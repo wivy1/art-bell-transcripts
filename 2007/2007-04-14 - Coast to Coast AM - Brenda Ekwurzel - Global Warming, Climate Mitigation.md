@@ -883,7 +883,7 @@ Okay, well, anyway, I think you hit it right between the eyes. Between 180 and 3
 That's right.
 
 [02:16:48] Art Bell:  
-Well, that answers it for me. All right, doctor, hold tight right where you are. We've got one more segment to go, and I appreciate your staying up this late with me. Doctor Brenda Ekwurzel is my guest. She really does know what she's talking about. If you've got a question that bears on what we're discussing, a very very serious matter for the whole world, you know the numbers.
+Well, that answers it for me. All right, doctor, hold tight right where you are. We've got one more segment to go, and I appreciate your staying up this late with me. Doctor Brenda Ekwurzel is my guest. She really does know what she's talking about. If you've got a question that bears on what we're discussing, a very, very serious matter for the whole world, you know the numbers.
 
 [02:17:11] Art Bell:  
 Here I am. My guest is Dr. Brenda Ekwurzel, and she's laying it out very carefully for you. Global warming is real. What's happening around the world right now is real. Now, any small weather matter, whether it's a hurricane or whether it's you know hot today or cold today, is not what we're talking about. We're talking about a worldwide temperature hike that's going to continue unless we change our ways and the implications of that, which are quite severe and rather immediate from in the larger scheme of things, rather immediate. We'll be right back.

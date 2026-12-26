@@ -1082,7 +1082,7 @@ Well, that's the thing. It was first believed that it would take hundreds of yea
 Yes.
 
 [02:01:32] Nassim Haramein:  
-And then some of the latest data is showing no, it can happen very very quickly in a matter of a few days. So you know it can be very rapid.
+And then some of the latest data is showing no, it can happen very, very quickly in a matter of a few days. So you know it can be very rapid.
 
 [02:01:45] Art Bell:  
 Okay. All right, caller, does that answer?

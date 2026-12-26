@@ -859,7 +859,7 @@ But nothing after that.
 Oh my gosh, Art! I've seen so many things. I could go on a whole show about the Lake Erie mysteries.
 
 [00:55:25] Art Bell:  
-No, firefly story was sufficient. Thank you very very much, and take care. It would be pretty weird if fireflies just sort of followed you around. I mean, every time you look back, there is a little swarm of light, sort of tailing away from you. Yeah, I suppose I'd eventually ask too.
+No, firefly story was sufficient. Thank you very, very much, and take care. It would be pretty weird if fireflies just sort of followed you around. I mean, every time you look back, there is a little swarm of light, sort of tailing away from you. Yeah, I suppose I'd eventually ask too.
 
 [00:55:48] Art Bell:  
 On our encounter line, you are on the air. Hello.

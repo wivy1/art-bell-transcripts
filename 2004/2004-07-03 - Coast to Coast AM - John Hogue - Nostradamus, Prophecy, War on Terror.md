@@ -776,7 +776,7 @@ And after 30 years, my conclusion at this point is that it only appears to be pr
 Yes.
 
 [01:16:17] John Hogue:  
-Now you have to have a whole lot of individual and collective factors over centuries that allows that to happen. So it's very very hard to say, like Nostradamus did back in 1558 that in 1792 the king would be deposed by the vulgar advent of the peasants of France.
+Now you have to have a whole lot of individual and collective factors over centuries that allows that to happen. So it's very, very hard to say, like Nostradamus did back in 1558 that in 1792 the king would be deposed by the vulgar advent of the peasants of France.
 
 [01:16:37] Art Bell:  
 Can I ask you an off the wall question, John?

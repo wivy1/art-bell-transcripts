@@ -566,7 +566,7 @@ Now, when you look at those two two images side by side, it's very easy to see t
 Right.
 
 [00:48:57] Kynthia:  
-Now, in this case, what we're looking at is on one side has been carved away, and on the other side, it is overflowing with sand. Now you can't see detail through sand. It would be, you know, we shouldn't even be expecting it, but you can see the structure, and that is very obvious. For example, let's take details here. When you zoom in close on this high resolution, which by the way is very similar to the High Viking, it is not far from the High Viking. It's very very similar. The details line up almost to the key. I mean, it's the camera angle is a little bit to the side, so you have to rectify it to get it to be exactly like the High Viking. But the basic features that are in the High Viking are still here.
+Now, in this case, what we're looking at is on one side has been carved away, and on the other side, it is overflowing with sand. Now you can't see detail through sand. It would be, you know, we shouldn't even be expecting it, but you can see the structure, and that is very obvious. For example, let's take details here. When you zoom in close on this high resolution, which by the way is very similar to the High Viking, it is not far from the High Viking. It's very, very similar. The details line up almost to the key. I mean, it's the camera angle is a little bit to the side, so you have to rectify it to get it to be exactly like the High Viking. But the basic features that are in the High Viking are still here.
 
 [00:49:53] Art Bell:  
 Yes.

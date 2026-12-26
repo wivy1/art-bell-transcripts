@@ -1368,7 +1368,7 @@ Yeah, and as for the Republicans, we just talked about the fact all they want to
 Yes, yes, and religious right may even be getting control. But the fact of the matter is they're defined, they have a path, they're well on it, and their opposition, as you just pointed out, is confused, fragmented, and doesn't have a message.
 
 [02:08:44] Howard Bloom:  
-And has one third the funding. But I'll tell you something positive about the environmental movement, and the Democratic Party is very very strongly allied with the environmental movement. Environmentalism is turning a corner. Environmentalism is becoming what I call eco techno pioneering, and by that I mean it's got techno lust, and techno lust is really what drives human advancement.
+And has one third the funding. But I'll tell you something positive about the environmental movement, and the Democratic Party is very, very strongly allied with the environmental movement. Environmentalism is turning a corner. Environmentalism is becoming what I call eco techno pioneering, and by that I mean it's got techno lust, and techno lust is really what drives human advancement.
 
 [02:09:08] Art Bell:  
 Techno lust?

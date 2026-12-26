@@ -635,7 +635,7 @@ And in order to be safe, they had to put their spacesuits on.
 That's right.
 
 [00:53:46] Marcus Allen:  
-And one of the shots. This is a very very small shot. Was as they were getting into their spacesuits, of zipping them up. Now there was no reason to have that shot in the film at all. The point I'm making is that how can you pressurize a zipper?
+And one of the shots. This is a very, very small shot. Was as they were getting into their spacesuits, of zipping them up. Now there was no reason to have that shot in the film at all. The point I'm making is that how can you pressurize a zipper?
 
 [00:54:03] Art Bell:  
 Well, you probably can't.
@@ -1325,7 +1325,7 @@ They'd be very dead. They're not. The Apollo 16 astronauts are not. So these, th
 Sure.
 
 [01:25:02] Marcus Allen:  
-And it is very very difficult to get accurate figures.
+And it is very, very difficult to get accurate figures.
 
 [01:25:05] Art Bell:  
 But you're sure about that M-class flare?

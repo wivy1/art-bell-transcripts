@@ -1397,7 +1397,7 @@ Several years ago, this is something that has been I've been ruminating on for a
 Oh yes.
 
 [02:43:49] Peter Davenport:  
-The continuous wave I'm sure is a very very clean signal as they call it in radio. You know much, much more about that than I do. And number two, it stretches from San Diego to Fort Stewart, Georgia. I believe is the easternmost terminus of the system. So we have a broad area over which we have access to a very powerful signal, and you could put any number of stations on both sides of the fence and time synchronize them, and you're going to get a whopping amount of data out of space and out of the atmosphere.
+The continuous wave I'm sure is a very, very clean signal as they call it in radio. You know much, much more about that than I do. And number two, it stretches from San Diego to Fort Stewart, Georgia. I believe is the easternmost terminus of the system. So we have a broad area over which we have access to a very powerful signal, and you could put any number of stations on both sides of the fence and time synchronize them, and you're going to get a whopping amount of data out of space and out of the atmosphere.
 
 [02:44:24] Art Bell:  
 Yes, and ultimately, you're going to need volunteers receiving sites, and they're going to be able to need to communicate instantly, probably by the internet or whatever.

@@ -1904,7 +1904,7 @@ I know. I appreciate that, everyone. Thank you.
 One never knows.
 
 [02:13:42] Aaron C. Donahue:  
-First time. This is very popular, by the way. I have thousands of people from all over who are just dying to meet me. They there I had. This is very very popular, and this is a movement that will take over the four great religions, guaranteed. We're on the very ground floor of this thing. I'm just beginning to explain it now.
+First time. This is very popular, by the way. I have thousands of people from all over who are just dying to meet me. They there I had. This is very, very popular, and this is a movement that will take over the four great religions, guaranteed. We're on the very ground floor of this thing. I'm just beginning to explain it now.
 
 [02:14:01] Art Bell:  
 And for those, of course, who don't join in, they'll have to go to re-education camps.

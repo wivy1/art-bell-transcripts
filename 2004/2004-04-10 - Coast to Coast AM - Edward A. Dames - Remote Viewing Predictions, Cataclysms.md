@@ -512,7 +512,7 @@ One more thing. Now, this is not a geophysical event, but I've been saying it fo
 Yep.
 
 [00:56:09] Edward A. Dames:  
-Okay. Now, I'm not saying a nuclear slugfest. I'm saying that the North Koreans have emplaced a nuclear weapon and will detonate it when ground when hostilities start on the ground, and that short war will end very very quickly without a slugfest. Okay, but that event is going to be eclipsed by this grand catastrophe that I've talked about that I've been trying to get my teeth into for a long long time, even before I did your show.
+Okay. Now, I'm not saying a nuclear slugfest. I'm saying that the North Koreans have emplaced a nuclear weapon and will detonate it when ground when hostilities start on the ground, and that short war will end very, very quickly without a slugfest. Okay, but that event is going to be eclipsed by this grand catastrophe that I've talked about that I've been trying to get my teeth into for a long long time, even before I did your show.
 
 [00:56:41] Art Bell:  
 Well, all right, stop before we get to that. Let's stick with Korea for just a moment, Ed. If the North Koreans were to detonate a nuclear weapon in South Korea,

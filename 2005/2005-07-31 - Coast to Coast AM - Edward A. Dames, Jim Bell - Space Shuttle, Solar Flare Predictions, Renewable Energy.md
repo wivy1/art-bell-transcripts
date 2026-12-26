@@ -78,7 +78,7 @@ The shower peaks on my birthday, August 11th, 12th, and it starts it begins thou
 Yes.
 
 [00:14:27] Edward A. Dames:  
-Beginning of the kill shot sequence that ah and because of the very very interesting solar activity last week on the backside of the sun very severe solar flares and right and watch out this week just what watch it.
+Beginning of the kill shot sequence that ah and because of the very, very interesting solar activity last week on the backside of the sun very severe solar flares and right and watch out this week just what watch it.
 
 [00:14:43] Art Bell:  
 So it is a confluence of events. That was that accurately described it. We have the sun, and it is going berserk. We just had a whopper of an X, and there's some big bad stuff on the other side. So we've got that. We've got the space shuttle up with a lot of troubles. We've got the space shuttle very close to a meteor shower, if not in it. What a day or so. What's the most dangerous period? Is it very close to the time they're coming home, Ed?

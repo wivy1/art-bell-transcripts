@@ -390,7 +390,7 @@ Of course
 The television program that that Hollywood has yet to improve on, in my opinion. But they apparently, John Wayne and James Arness, I believe, according to this story I've heard, used to talk about UFOs up in Alaska, and apparently, James Arness may have seen one or more up there.
 
 [00:25:38] Peter Davenport:  
-And John Wayne invited him, recommended him as the actor. And I don't know whether James Arness had done any acting to that point, but that was close to the beginning of his very very successful acting.
+And John Wayne invited him, recommended him as the actor. And I don't know whether James Arness had done any acting to that point, but that was close to the beginning of his very, very successful acting.
 
 [00:25:51] Art Bell:  
 Well, for those who didn't see the thing, that's exactly what they had. They had this big ring in the ice, and they began to dig down. And I don't want to ruin the movie for anybody who hasn't seen it, but that was a big ring in the ice, and you could see the scientists all standing around it, and it went from there. Okay, Peter, a lot to get in. What else? What else have you in your basket?

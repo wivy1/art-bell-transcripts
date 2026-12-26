@@ -2410,7 +2410,7 @@ Right.
 And I'm on California, and I'm going to go predict that Ed Dames will be judged on air on Coast to Coast via a critical mass. I'll leave that open to be whether which way he'll be judged, but I think he'll be judged on Coast to Coast, good or bad.
 
 [02:30:50] Art Bell:  
-All right, I'll put that down. Ed Dames judged on the air. Well, I suppose that occurs every time he comes on the air in a way. And you know, I will again give Ed Dames credit for always sticking to his guns, as it were, particularly over the issue of the sun and what he calls the kill shot. The sun has been acting very very strangely. Not that it's been erupting strangely, but there has been lack of any action from the sun. It's been just totally weird. I think I've got time for one more call.
+All right, I'll put that down. Ed Dames judged on the air. Well, I suppose that occurs every time he comes on the air in a way. And you know, I will again give Ed Dames credit for always sticking to his guns, as it were, particularly over the issue of the sun and what he calls the kill shot. The sun has been acting very, very strangely. Not that it's been erupting strangely, but there has been lack of any action from the sun. It's been just totally weird. I think I've got time for one more call.
 
 [02:31:24] Art Bell:  
 Wildcard line. You're on the air. Hello.

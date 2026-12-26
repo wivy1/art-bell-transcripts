@@ -1835,7 +1835,7 @@ Once it's spread, once it's gone from the original source to other entities, it'
 So you that, but you can't unring that bell right now. In other words, she might be getting internet solicitations for porn from now until she dies.
 
 [02:39:49] Lauren Weinstein:  
-You can deal with the credit cards. You can deal with the credit reports. You can deal with the banks. Those kinds of things. It's a hassle and a half, but it's doable. But in terms of solicitations and things like that, that's going to be more problematic. In some cases, when it's physical mail, you can go to the Postal Inspection Service, right? And for those kinds of situations, they will try to help, but it's a very very difficult situation.
+You can deal with the credit cards. You can deal with the credit reports. You can deal with the banks. Those kinds of things. It's a hassle and a half, but it's doable. But in terms of solicitations and things like that, that's going to be more problematic. In some cases, when it's physical mail, you can go to the Postal Inspection Service, right? And for those kinds of situations, they will try to help, but it's a very, very difficult situation.
 
 [02:40:15] Art Bell:  
 What about law enforcement? She said, "Look, I went to the FBI. That sort of thing. Are they equipped to handle the massive amount of things like this that are going on? People are doing to other people."

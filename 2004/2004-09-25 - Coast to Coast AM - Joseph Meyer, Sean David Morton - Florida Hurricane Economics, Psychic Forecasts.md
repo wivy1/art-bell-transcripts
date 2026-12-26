@@ -1611,7 +1611,7 @@ Biggest miss. I think the biggest. I think it's let's well let's talk about the 
 Right?
 
 [02:19:57] Sean David Morton:  
-Which hasn't happened. I think that you know over the course of 10 years, I've got about a 90% hit rate on the markets, and you know last year, as far as predicting specifically what the market would do, I you know was not exemplary. I you know I was just flat out wrong a couple of times. My I think my greatest strength has been though is that every stock, specific stock that I've recommended to people, you know, we talked about, you know, XM Radio, and I predicted that you would get very seriously involved in it, and you know, the stock would skyrocket. I've talked about Palatin Pharmaceuticals as being as doing very very well, and people have made a great deal of money off that. I've talked about Pixar, about Apple.
+Which hasn't happened. I think that you know over the course of 10 years, I've got about a 90% hit rate on the markets, and you know last year, as far as predicting specifically what the market would do, I you know was not exemplary. I you know I was just flat out wrong a couple of times. My I think my greatest strength has been though is that every stock, specific stock that I've recommended to people, you know, we talked about, you know, XM Radio, and I predicted that you would get very seriously involved in it, and you know, the stock would skyrocket. I've talked about Palatin Pharmaceuticals as being as doing very, very well, and people have made a great deal of money off that. I've talked about Pixar, about Apple.
 
 [02:20:37] Art Bell:  
 You're like a politician. See, you've turned the question around. Your greatest successes. I wanted. I want. Remember now. I wanted your greatest failures.
@@ -1978,7 +1978,7 @@ Specifically, the New Madrid Fault.
 Yes.
 
 [02:46:46] Sean David Morton:  
-This is where I think that even though this is where I think the Bible code is very very interesting, and I know that's come under a lot of fire recently, but the best Bible codes that we've managed to find using the Unlocking the Bible Codes CD-ROM that we have on the Delphi Associates website is when we actually put in an event like New Madrid Fault, USA, and put that code into the Bible code itself. And the best codes that we found have been codes that have repeating years. In other words, if it's predicted it happening in the past, and then we get an event in the future. Those are the best codes. So, for example, we put in New Madrid Fault, USA, and we actually got the year 1811, which was actually when the New Madrid Fault went the last time, and actually there were a couple of quakes. Actually, 1811, and
+This is where I think that even though this is where I think the Bible code is very, very interesting, and I know that's come under a lot of fire recently, but the best Bible codes that we've managed to find using the Unlocking the Bible Codes CD-ROM that we have on the Delphi Associates website is when we actually put in an event like New Madrid Fault, USA, and put that code into the Bible code itself. And the best codes that we found have been codes that have repeating years. In other words, if it's predicted it happening in the past, and then we get an event in the future. Those are the best codes. So, for example, we put in New Madrid Fault, USA, and we actually got the year 1811, which was actually when the New Madrid Fault went the last time, and actually there were a couple of quakes. Actually, 1811, and
 
 [02:47:33] Art Bell:  
 With regard to the future,

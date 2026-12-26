@@ -3101,7 +3101,7 @@ I would like to comment on the pictures that I saw tonight. Please. First of all
 Yeah, yeah.
 
 [02:58:17] Caller 12 (Tim):  
-Well, they're so fleeting, people aren't really sure what they're reading if they're reading what they're actually seeing with their eyes or it's an intuitive thing. Well, you know, one of the there is a Cherokee story where they talk about airfish and you know, I heard it from my grandmother when I was very very young, and you know, she was talking about this airfish thing, and I never really understood what she meant.
+Well, they're so fleeting, people aren't really sure what they're reading if they're reading what they're actually seeing with their eyes or it's an intuitive thing. Well, you know, one of the there is a Cherokee story where they talk about airfish and you know, I heard it from my grandmother when I was very, very young, and you know, she was talking about this airfish thing, and I never really understood what she meant.
 
 [02:58:41] Art Bell:  
 Hold on, somebody just dropped a phone.

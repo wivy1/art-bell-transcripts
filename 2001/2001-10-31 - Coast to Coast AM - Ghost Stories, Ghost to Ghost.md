@@ -1939,7 +1939,7 @@ My name is Mark, and I'm calling from Bradley, Illinois, and I'm listening to yo
 WLS, of course. Go ahead.
 
 [01:36:59] Caller 21 (Mark):  
-Yes. My story goes back to 1989 in the summer when I was 14, and the house that my mom and I moved into late November of '87, there in Paw Paw, Michigan, was a 110-year-old house, and it was very very spooky. It was across the street from a cemetery, and well, in the summer of 1989, I was watching the Bulls lose, and I walked from the living room to the kitchen, and the door to the upstairs was always kind of a scary place. And the damn thing, it opened by itself.
+Yes. My story goes back to 1989 in the summer when I was 14, and the house that my mom and I moved into late November of '87, there in Paw Paw, Michigan, was a 110-year-old house, and it was very, very spooky. It was across the street from a cemetery, and well, in the summer of 1989, I was watching the Bulls lose, and I walked from the living room to the kitchen, and the door to the upstairs was always kind of a scary place. And the damn thing, it opened by itself.
 
 [01:37:42] Art Bell:  
 The door did as you were approaching?

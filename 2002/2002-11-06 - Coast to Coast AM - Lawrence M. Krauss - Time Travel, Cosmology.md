@@ -902,7 +902,7 @@ Oh yeah, no hold on.
 Okay,
 
 [01:21:39] Lawrence M. Krauss:  
-Yeah, exactly. But the point is, when things get very very dense, it could be that what we mean by time, the whole notion of time breaks down, and time itself may have begun in the Big Bang, and so there was no sense of time before the Big Bang.
+Yeah, exactly. But the point is, when things get very, very dense, it could be that what we mean by time, the whole notion of time breaks down, and time itself may have begun in the Big Bang, and so there was no sense of time before the Big Bang.
 
 [01:21:54] Art Bell:  
 Well, how could there be? Must there not be two objects with relative velocity to each other to have the beginning of measurement? So, if there was nothing, there could not be time.
@@ -1559,7 +1559,7 @@ Well, in fact, you are correct in the sense that they, it's not that they get ar
 Yeah, I agree with you.
 
 [02:29:04] Lawrence M. Krauss:  
-I mean, it's very very difficult to imagine it scaled up to human size, or anything beyond a very carefully prepared quantum mechanical system, which is generally of order atomic size.
+I mean, it's very, very difficult to imagine it scaled up to human size, or anything beyond a very carefully prepared quantum mechanical system, which is generally of order atomic size.
 
 [02:29:15] Caller 7 (Jeff):  
 Sure. Thanks so much. And I have read your book. It's a very good book. Thank you.

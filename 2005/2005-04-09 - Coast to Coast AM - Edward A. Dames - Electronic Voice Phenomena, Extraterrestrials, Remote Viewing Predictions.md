@@ -1108,7 +1108,7 @@ I'd say most everybody.
 Really?
 
 [01:43:49] Edward A. Dames:  
-Yeah, most everybody, except very very confident people. For instance, I have a part a business partner and extremely good remote viewer Brent Miller. He has no problem remote viewing his death, and when I have a problem remote viewing mine, but he's one individual has no problem whatsoever. He's very confident about life and death, so he's an exception.
+Yeah, most everybody, except very, very confident people. For instance, I have a part a business partner and extremely good remote viewer Brent Miller. He has no problem remote viewing his death, and when I have a problem remote viewing mine, but he's one individual has no problem whatsoever. He's very confident about life and death, so he's an exception.
 
 [01:44:17] Art Bell:  
 Could a person, this is a key question, of course, remote view the manner of their own death, and if it amounted to something other than, oh, for example, a fatal disease, if it amounted to walking in front of a truck or being in an airplane crash or something that could be prevented by taking an action, can you change?
@@ -1743,7 +1743,7 @@ So the skill sets can continue to improve with practice. Is that correct?
 Oh yeah, our confidence level goes way up, way up. That's why people like me have no problem sitting down in front of a television camera doing this in Tokyo next month. They can give us any target we want as long as it's correctly ginned up, as long as the search term is correct, whether it's a missing child or an event or something like that or what's broken on the subway. We have no problem sitting down, you know, and working the problem, knowing that we'll get the right answer, especially with more time we put on the target.
 
 [02:32:10] Art Bell:  
-I've heard that young physicists, for example, have a very short shelf life of brilliance that people in various fields, they use you know intellectual prowess, have a very short shelf life, and they have a very few years where they're really very very good. And I wonder just a quick answer because we're coming up in the break if that's true of RVing as well. That there's a sort of a few years of extreme ability, and then does it trail off or does it keep getting better?
+I've heard that young physicists, for example, have a very short shelf life of brilliance that people in various fields, they use you know intellectual prowess, have a very short shelf life, and they have a very few years where they're really very, very good. And I wonder just a quick answer because we're coming up in the break if that's true of RVing as well. That there's a sort of a few years of extreme ability, and then does it trail off or does it keep getting better?
 
 [02:32:42] Edward A. Dames:  
 It keeps getting better.

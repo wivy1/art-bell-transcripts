@@ -1303,7 +1303,7 @@ No, I think it's a very good question. I think I know what you're talking about.
 [02:31:31] Dean Radin:  
 Yeah, yeah. I the issue about very long-term precognition is a tricky one because, as I mentioned before, that the from now until later, wherever however long later is, there's so many possible paths to get from here to there that it becomes very difficult to predict beyond a matter of a couple of days. 
 
-On the other hand, if there is something like a certain current of history that has a certain extremely strong endpoint to it, that it's conceivable that somebody might be able to predict even thousands of years ahead something that has this very very strong attractor at the end, in which case you can make a plausibility case for why some prophets may have predictions of some important endpoint, but they may not actually get the interpretation of it right. In other words, they get that something very important is coming, but they don't know exactly what it's going to be.
+On the other hand, if there is something like a certain current of history that has a certain extremely strong endpoint to it, that it's conceivable that somebody might be able to predict even thousands of years ahead something that has this very, very strong attractor at the end, in which case you can make a plausibility case for why some prophets may have predictions of some important endpoint, but they may not actually get the interpretation of it right. In other words, they get that something very important is coming, but they don't know exactly what it's going to be.
 
 [02:32:35] Art Bell:  
 Remote viewers like Joe McMoneagle are they using the same, for lack of a better word, ether the same mode of transmission that are that's ultimately received by the eggs?
